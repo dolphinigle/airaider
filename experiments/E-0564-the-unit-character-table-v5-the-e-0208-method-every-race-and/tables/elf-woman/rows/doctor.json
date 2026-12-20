@@ -51,8 +51,8 @@
   "mark": "",
   "heightCm": 181,
   "clothingFamily": "uniform, body-hugging",
-  "clothingSubtype": "fitted surgeon's coat",
-  "clothes": "a narrow deep teal wool surgeon's coat cut close from shoulder to knee, buttoned up the centre with a single row of small silver buttons to a high standing collar, thin citron piping along the seams, long scalpel-silver kid gloves drawn up over the tight sleeves to the elbow, a slim silver-buckled belt, close deep teal trousers and flat black ankle boots",
+  "clothingSubtype": "side-tied surgeon's smock over a narrow dress",
+  "clothes": "a sleeveless scalpel-silver waxed-linen surgeon's smock cut close to the body, with a high square neck and a hem at mid-thigh, tied snug in neat bows at both sides of the waist; under it a fitted deep teal wool dress with long tight sleeves and a narrow ankle-length skirt; citron cuffs turned back over the wrists, a thin citron band tying her hair at the nape, slim deep teal kid gloves and flat black ankle boots",
   "palette": [
    [
     "deep teal",
@@ -148,35 +148,35 @@
   "group": "doctor",
   "job": "Doctor (work skill)",
   "id": "doctor-5",
-  "name": "Elf bathhouse masseuse",
-  "archetypeFamily": "lusty",
-  "twist": "A frank, flushed elf masseuse who eases sore muscles in the bathhouse and flirts with every guest.",
-  "personality": "frank, sensual, merry, generous",
-  "expression": "deeply flushed, with a slow, inviting smile",
-  "face": "an adult elf face with bronzed skin and flushed cheeks, long pointed ears with small gold hoops, a broad soft nose, a wide mouth and full parted lips; damp dark-brown hair in a loose top knot with wet strands falling at the neck; inviting green eyes, heavy-lidded under thick dark brows",
+  "name": "Elf field surgeon",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A steady, silent elf field surgeon who treats the wounded through every battle without flinching.",
+  "personality": "steady, silent, unflinching, protective, patient",
+  "expression": "a calm, level gaze with her mouth set in a quiet line",
+  "face": "an adult elf face with warm golden skin, long pointed ears, a soft rounded jaw, a straight nose with a gentle bridge, full unpainted lips and a small cleft in the chin; soft wavy rose-brown hair gathered into a loose low bun with a few waves falling free at the temples; warm, wide-set amber eyes under straight dark brows",
   "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a soft waist, round hips and strong masseuse's shoulders and hands; bronzed skin with a light sheen of oil",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, smooth golden skin on strong bare forearms",
   "mark": "",
-  "heightCm": 169,
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "two-piece bath wrap",
-  "clothes": "a hibiscus cotton band top knotted at the front, shoulders, arms and midriff bare, a short bath teal wrap skirt tied at one hip with a hibiscus cord over fitted teal shorts, a steam white towel tucked through the cord at the other hip, a thin gold anklet and wooden bath sandals with hibiscus straps",
+  "heightCm": 172,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "wrap-front surgeon's dress with a leather bib apron",
+  "clothes": "a loose ankle-length plum blossom linen surgeon's dress wrapped high across the chest and tied at the side, long sleeves rolled above the elbow to bare her forearms, a wide cedar brown oiled-leather bib apron from collarbone to shin with deep front pockets, a mist white linen kerchief knotted at the throat, a mist white cloth band around her bun, sturdy cedar brown lace-up ankle boots",
   "palette": [
    [
-    "steam white",
-    "#eef5f3"
+    "plum blossom",
+    "#d98aa6"
    ],
    [
-    "hibiscus",
-    "#e8386d"
+    "cedar brown",
+    "#8a5a3c"
    ],
    [
-    "bath teal",
-    "#58b7ad"
+    "mist white",
+    "#eef2f0"
    ]
   ],
-  "kit": "a stoppered glass flask of golden massage oil and a small wooden tray of smooth, dark hot stones",
-  "variant": "massage oil, hot stones",
-  "work": "Doctor: massages the bathhouse guests and eases strained muscles and stiff joints"
+  "kit": "a surgeon's bone saw with a polished wooden handle and a rolled leather suture kit of curved steel needles and waxed thread",
+  "variant": "bone saw",
+  "work": "Doctor: surgeon of the infirmary, setting bones and stitching wounds"
  }
 ]

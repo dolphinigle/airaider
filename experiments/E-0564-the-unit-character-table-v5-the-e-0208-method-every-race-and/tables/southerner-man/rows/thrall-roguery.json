@@ -101,48 +101,49 @@
   "group": "thrall-roguery",
   "job": "Roguery (top skill of a thrall)",
   "id": "thrall-roguery-3",
-  "name": "Indian living river-god thrall",
-  "archetypeFamily": "divine entity",
-  "twist": "A haughty Indian river god who receives Salon guests as worshippers and expects their bows.",
-  "personality": "haughty, serene, regal, demanding",
-  "expression": "a calm, lofty gaze down a raised chin",
-  "face": "an Indian face, fair warm skin, long straight black hair threaded with small pearls, luminous dark almond eyes under strong arched brows, a fine high-bridged nose, full sculpted lips",
-  "body": "bara",
-  "bodyText": "broad bara build, fair smooth chest and sculpted abs, heavy shoulders and powerful arms",
+  "name": "Indian court-poet thrall",
+  "archetypeFamily": "showman",
+  "twist": "A flamboyant older Indian poet who recites love verses to Salon guests with sweeping, theatrical gestures.",
+  "personality": "theatrical, romantic, warm, a little vain, wistful",
+  "expression": "a wistful, sweeping look, brows lifted and lips parted mid-verse",
+  "face": "an Indian face, tanned skin, silver hair swept back to the nape, a trimmed silver beard and moustache, expressive kohl-lined brown eyes, a high-bridged nose, fine laugh lines at the eyes, strong elegant cheekbones",
+  "body": "mature",
+  "bodyText": "a mature, broad-shouldered build, a firm tanned chest, strong arms, a waist just beginning to soften",
   "mark": "",
-  "heightCm": 185,
+  "heightCm": 179,
   "bulge": "none",
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "bare-chested with a hip wrap",
-  "clothes": "tattered faded river-blue silk dhoti-style wrap draped low on the hips to the knees, a pearl-strung waist chain, tarnished gold armlets on both upper arms, bare chest and feet",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long patched saffron-grey cotton robe falling loose to the ankles with a frayed hem, open in a deep V at the neck over his tanned chest, a dull plum sash wound at the waist with a faded rose silk kerchief tucked into it, bare feet",
   "palette": [
    [
-    "faded river blue",
-    "#4e6f9a"
+    "faded saffron grey",
+    "#a79a7c"
    ],
    [
-    "tarnished gold",
-    "#a68841"
+    "dull plum",
+    "#6e4a5e"
    ],
    [
-    "pearl",
-    "#e6e1d6"
+    "rose",
+    "#c08a8e"
    ]
   ],
-  "kit": "a tall silver water ewer with a curved spout",
-  "variant": "silver water ewer",
-  "work": "Roguery: Salon courtier, receiving guests and pouring water for them",
+  "kit": "a small hide-bound book of verse",
+  "variant": "hide-bound verse book",
+  "work": "Roguery: reciting love verses to guests as a Salon courtier",
   "heritage": "indian",
-  "skin": "fair",
+  "skin": "tanned",
   "dress": "southern",
-  "disposition": "Captured noble",
-  "before": "A temple-raised youth hailed as the river's living god",
-  "clothesKind": "worn-out",
-  "ragsCut": "",
+  "disposition": "Dramatic",
+  "before": "A court poet who wrote love verses for a prince",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
   "restraintWeight": "light",
-  "restraint": "A pair of rough dark iron cuffs, one on each wrist, sit below the gold armlets with no chain between them.",
-  "jobPiece": "silver water ewer",
-  "keepsake": ""
+  "restraint": "A thin hammered dark iron collar circles his neck, its front smooth and plain all the way round.",
+  "jobPiece": "small hide-bound book of verse",
+  "keepsake": "a faded rose silk kerchief",
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",

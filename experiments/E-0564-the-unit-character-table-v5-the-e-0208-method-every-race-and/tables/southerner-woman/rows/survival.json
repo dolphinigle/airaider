@@ -43,38 +43,38 @@
   "group": "survival",
   "job": "Survival (work skill)",
   "id": "survival-2",
-  "name": "Island reef spearfisher",
-  "archetypeFamily": "kuudere",
-  "twist": "A cool, silent Island reef spearfisher who hunts the shallows alone and wastes no movement.",
-  "personality": "calm, quiet, self-reliant, precise",
-  "expression": "cool, heavy-lidded, unreadable gaze",
-  "face": "a Polynesian islander face, deep brown skin, long salt-tangled dark curls falling past the shoulders, dark eyes with a calm heavy-lidded look, a broad soft nose, full lips",
+  "name": "Island crab trapper",
+  "archetypeFamily": "tomboy",
+  "twist": "An easy-going Island crab trapper who hauls her pots on the reef and laughs with the fishermen.",
+  "personality": "easy-going, sporty, friendly, blunt, hardy",
+  "expression": "a wide lopsided grin, one brow raised",
+  "face": "a Polynesian islander face, deep sun-tanned skin, a broad soft nose, a strong square jaw with deep dimples, thick straight dark brows, bright brown eyes, shaggy straight jaw-length brown hair with sun-bleached tips and a choppy side-swept fringe",
   "body": "curvy",
-  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, sun-warmed brown shoulders and legs",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; deep tanned bare midriff, arms and legs",
   "mark": "",
   "heightCm": 166,
   "clothingFamily": "skimpy",
-  "clothingSubtype": "two-piece",
-  "clothes": "reef-blue leather bandeau tied at the back, short coral laced breeches cut high on the thigh, sand-coloured braided rope belt, bare midriff and bare legs",
+  "clothingSubtype": "knotted crop top with short trunks",
+  "clothes": "salt-white and kelp-olive striped short-sleeved cotton top knotted tight at the ribs, bare midriff, short crab-orange canvas trunks with rolled hems on a knotted rope belt, woven reef sandals",
   "palette": [
    [
-    "reef blue",
-    "#1d8fb3"
+    "kelp olive",
+    "#6b7a34"
    ],
    [
-    "coral",
-    "#f06b5b"
+    "crab orange",
+    "#e86b33"
    ],
    [
-    "sand",
-    "#ead7ae"
+    "salt white",
+    "#f4f1ea"
    ]
   ],
-  "kit": "a long bone-tipped barbed fishing spear and a shark-tooth gutting knife",
-  "variant": "bone-tipped spear",
-  "work": "Survival: spearfishing the reef and cleaning the catch for the camp",
+  "kit": "a long iron-tipped crab hook and a woven rattan reef trap on a rope",
+  "variant": "crab hook and reef trap",
+  "work": "Survival: traps crabs and spiny lobsters on the reef for the kitchen",
   "heritage": "beach",
-  "skin": "brown",
+  "skin": "tanned",
   "dress": "southern"
  },
  {

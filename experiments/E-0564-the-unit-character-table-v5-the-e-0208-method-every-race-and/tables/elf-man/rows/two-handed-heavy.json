@@ -79,38 +79,37 @@
   "group": "two-handed-heavy",
   "job": "Two-handed heavy (Melee fighting style)",
   "id": "two-handed-heavy-3",
-  "name": "Elf greatsword champion",
-  "archetypeFamily": "golden himbo",
-  "twist": "A cheerful elf who fights with a greatsword as big as himself and thanks his opponents.",
-  "personality": "cheerful, friendly, simple-hearted, fearless",
-  "expression": "a wide, sunny grin",
-  "face": "a handsome, open adult elf face with golden skin, long pointed ears, a clean-shaven strong chin, a straight nose and dimpled cheeks; short, windswept pale gold hair; bright, cheerful green eyes",
-  "body": "hunk",
-  "bodyText": "tall and athletic with a full muscular chest, defined abs, strong round shoulders and powerful thighs, smooth golden skin",
+  "name": "Elf arena strongman",
+  "archetypeFamily": "showman",
+  "twist": "A booming elf strongman who swings a huge spiked maul and plays to the cheering arena.",
+  "personality": "loud, proud, jovial, generous, fearless",
+  "expression": "a huge open-mouthed grin under his moustache, brows raised high, eyes bright and daring",
+  "face": "long pointed elf ears with heavy gold rings in the lobes, tanned skin, a big broad adult face with a strong hooked nose, wide cheekbones and a heavy square jaw, thick black brows, bright brown eyes with laugh lines, a thick black handlebar moustache curled at the tips, long glossy black hair pulled up into a high topknot bound with a royal-blue cord",
+  "body": "musclegut",
+  "bodyText": "huge and heavy with massive rounded shoulders, thick powerful arms, a deep broad chest and big muscles with a big round belly, smooth tanned skin",
   "mark": "",
-  "heightCm": 188,
-  "bulge": "large",
+  "heightCm": 192,
+  "bulge": "none",
   "clothingFamily": "skimpy",
-  "clothingSubtype": "bare-chested, single pauldron on a strap",
-  "clothes": "a single polished silver pauldron shaped like overlapping leaves, held by one sunflower-yellow strap across a bare chest, silver leaf bracers, a slim yellow belt with nothing hanging from it, tight sky-blue cotton breeches, knee-high pale leather boots with silver shin leaves",
+  "clothingSubtype": "bare-chested strongman with a short cape and wrestling trunks",
+  "clothes": "a short scarlet cape fastened at the collarbone with a round gold clasp and falling only to the shoulder blades, a fully bare chest and belly, high-waisted sun-yellow wrestling trunks with a broad royal-blue waistband and royal-blue side stripes, bare thick thighs, wide scarlet leather wrist cuffs studded in gold, laced royal-blue wrestling boots to mid-calf",
   "palette": [
    [
-    "sky blue",
-    "#62b0ea"
+    "scarlet",
+    "#d8263a"
    ],
    [
-    "silver leaf",
-    "#d3d9dc"
+    "sun yellow",
+    "#f6c936"
    ],
    [
-    "sunflower",
-    "#f5c933"
+    "royal blue",
+    "#2343a8"
    ]
   ],
-  "kit": "an enormous broad-bladed greatsword as long as he is tall, with a leaf-shaped silver crossguard and a yellow-wrapped grip",
-  "variant": "enormous broad greatsword",
-  "work": "Athletics: splits and stacks firewood at the Work Yard",
-  "lowerGarment": "tight sky-blue cotton breeches"
+  "kit": "a huge two-handed maul with a round iron head ringed by short blunt spikes, on a long haft wrapped in royal-blue leather",
+  "variant": "spiked maul",
+  "work": "Athletics: hauls and stacks heavy logs in the Work Yard"
  },
  {
   "kind": "merc",

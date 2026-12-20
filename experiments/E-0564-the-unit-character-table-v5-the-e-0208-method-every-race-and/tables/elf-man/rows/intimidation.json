@@ -4,37 +4,37 @@
   "group": "intimidation",
   "job": "Intimidation (work skill)",
   "id": "intimidation-1",
-  "name": "Elf prison warden",
-  "archetypeFamily": "ruthless pragmatist",
-  "twist": "A practical elf warden who uses fear, food or silence, whichever works fastest.",
-  "personality": "practical, unsentimental, observant, efficient",
-  "expression": "flat, measuring look, mouth level",
-  "face": "fair, lightly lined skin, long pointed elf ears, salt-and-pepper hair cropped close, a short trimmed grey beard, flat grey eyes under straight dark brows, a narrow high-bridged nose, hollow cheeks",
-  "body": "mature",
-  "bodyText": "a fit older man's build, firm chest and solid shoulders, trim waist, fair skin",
-  "mark": "",
-  "heightCm": 179,
+  "name": "Elf thrall master",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent, scary-looking elf thrall master who keeps order with one cold stare and few words.",
+  "personality": "silent, stern, watchful, controlled, fair",
+  "expression": "a level, unblinking one-eyed stare with a hard, closed mouth",
+  "face": "a hard, handsome adult elf face with deep bronze-brown skin, long pointed ears, black hair cropped close at the sides and left longer on top, swept straight back, one pale grey eye under a low straight black brow, the left eye scarred shut by an old pale slash running from brow to cheek, high angular cheekbones, a narrow high-bridged nose and a strong clean-shaven jaw",
+  "body": "hunk",
+  "bodyText": "tall and broad-shouldered with a firm chest, flat hard stomach, strong arms and long muscled legs, deep bronze-brown skin",
+  "mark": "eye: left eye scarred shut by an old pale slash",
+  "heightCm": 187,
   "bulge": "none",
   "clothingFamily": "skintight",
-  "clothingSubtype": "laced hide coat",
-  "clothes": "a plain pewter-lilac hide coat cut close to the body and laced up the front to a high closed collar, ending at the hip, tight black-oxblood leather gloves to mid-forearm, close pewter-lilac hide breeches, a narrow sour-olive belt and plain black-oxblood boots",
+  "clothingSubtype": "high-necked laced hide jerkin with chest straps",
+  "clothes": "a high-necked oxblood hide jerkin fitted close over the chest and waist, laced tight up both sides, with long tight sleeves to the wrists, two dull jade leather straps with bone-white horn buckles crossing the chest and drawing it snug, fitted dull jade hide breeches tucked into tall oxblood boots with bone-white horn buckles at the ankles, a narrow dark leather belt",
   "palette": [
    [
-    "pewter lilac",
-    "#9c90ad"
+    "oxblood",
+    "#5c1e22"
    ],
    [
-    "black oxblood",
-    "#4a1a1c"
+    "dull jade",
+    "#6fa08a"
    ],
    [
-    "sour olive",
-    "#a9a83a"
+    "bone",
+    "#e2d8c0"
    ]
   ],
-  "kit": "a short ring of iron cell keys and a short dark wooden baton",
-  "variant": "short baton",
-  "work": "Intimidation: thrall master, questioning new captives and settling them into obedience"
+  "kit": "an iron-studded oak cudgel and a ring of iron shackle keys",
+  "variant": "studded oak cudgel",
+  "work": "Intimidation: thrall master who keeps the thrall quarters in order and sets the day's work"
  },
  {
   "kind": "merc",
@@ -78,37 +78,38 @@
   "group": "intimidation",
   "job": "Intimidation (work skill)",
   "id": "intimidation-3",
-  "name": "Elf arena-door sentinel",
-  "archetypeFamily": "stoic warrior",
-  "twist": "A still, watchful elf who stands at the arena door and moves only when he must.",
-  "personality": "still, watchful, disciplined, fair",
-  "expression": "calm, unblinking stare",
-  "face": "dusky deep brown skin, very long pointed elf ears, straight white hair to the middle of the back with a clean centre part, pale silver eyes, white brows, high carved cheekbones, a broad straight nose, full closed lips",
-  "body": "hunk",
-  "bodyText": "tall and powerful, wide shoulders, deep chest, long muscular legs, dusky deep brown skin",
+  "name": "Elf pit trainer",
+  "archetypeFamily": "golden himbo",
+  "twist": "A sunny, muscular elf pit trainer who shows every recruit each move and cheers them on.",
+  "personality": "cheerful, encouraging, simple, energetic, warm-hearted",
+  "expression": "a wide open-mouthed grin with bright, eager eyes",
+  "face": "long pointed elf ears, sun-bronzed skin, a broad open adult face with high round cheekbones, a cleft chin and a short straight nose, short spiky golden-blond hair standing up in sharp tufts, thick dark-gold brows, bright sky-blue eyes, a light golden stubble along the jaw",
+  "body": "bara",
+  "bodyText": "massive and sculpted, a huge chest, broad shoulders, thick arms and hard ridged abs, sun-bronzed skin",
   "mark": "",
-  "heightCm": 194,
-  "bulge": "none",
-  "clothingFamily": "armored",
-  "clothingSubtype": "leaf plate with mail skirt",
-  "clothes": "plum-black plate armour shaped in overlapping leaves over the chest, shoulders and arms, a high closed gorget up to the jaw, a long moon-silver mail skirt split at both sides over dark plum trousers, turquoise cords knotted at the shoulders and waist, plated plum-black boots",
+  "heightCm": 191,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "ring harness over a bare torso with wrestling trunks",
+  "clothes": "a sky-turquoise leather harness of one band around the chest under the pecs and two straps rising over the shoulders, joined by a round sand-gold ring at the breastbone, chest, abs and back bare, tight deep brown wrestling trunks trimmed with a thin sky-turquoise band at the waist and thighs, a slim sand-gold belt with nothing hanging from it, sand-gold padded wraps on both wrists, laced deep brown wrestling boots to mid-calf",
   "palette": [
    [
-    "plum black",
-    "#2e1f38"
+    "sky turquoise",
+    "#3cc2c9"
    ],
    [
-    "cold turquoise",
-    "#5cc4c0"
+    "sand gold",
+    "#e6c06a"
    ],
    [
-    "moon silver",
-    "#c3cad4"
+    "deep brown",
+    "#4b2f22"
    ]
   ],
-  "kit": "a shoulder-high dark wooden staff shod with iron at both ends",
-  "variant": "iron-shod staff",
-  "work": "Intimidation: Training Pit trainer, teaching new fighters to hold their nerve and facing down troublemakers"
+  "kit": "a long padded sparring staff wrapped in brown leather with sky-turquoise padded ends",
+  "variant": "padded sparring staff",
+  "work": "Intimidation: trains new recruits in the Training Pit",
+  "lowerGarment": "tight deep brown wrestling trunks trimmed with a thin sky-turquoise band at the waist and thighs"
  },
  {
   "kind": "merc",

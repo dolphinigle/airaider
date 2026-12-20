@@ -85,40 +85,41 @@
   "group": "frost",
   "job": "Frost (Magic fighting style)",
   "id": "frost-3",
-  "name": "Korean snow warden",
-  "archetypeFamily": "scary softie",
-  "twist": "A grim Korean snow warden with a terrible glare who digs travellers out of every drift.",
-  "personality": "grim, dependable, gruff, kind",
-  "expression": "fierce glare under a heavy frown",
-  "face": "a Korean face with fair, wind-reddened skin, a broad square shape, wide flat cheekbones, a strong blunt nose, heavy low black brows, narrow single-lidded pale brown eyes; thick, rough black hair pushed back from the forehead and a full black beard white with frost at the ends",
+  "name": "Korean ice-cliff clansman",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A roaring Korean ice-cliff clansman who hurls frozen spears and laughs into every blizzard.",
+  "personality": "roaring, fearless, merry, wild",
+  "expression": "a loud, open-mouthed laugh",
+  "face": "a Korean face with fair skin wind-reddened across the cheeks and nose, high wide cheekbones, a short broad nose, a firm wide mouth and a heavy stubbled jaw with a cleft chin; wild bright dark single-lidded eyes under thick straight black brows; shaggy black hair falling to the shoulders, tied loosely at the nape with a crimson cord, loose rough strands rimed white with frost",
   "body": "bara",
-  "bodyText": "massive shoulders, a thick neck, a huge chest, sculpted abs and powerful arms; fair skin, reddened by wind at the neck and hands",
+  "bodyText": "broad fair, wind-reddened chest and shoulders, heavy sculpted pecs and abs, thick powerful arms, a narrow waist and massive thighs",
   "mark": "",
-  "heightCm": 185,
-  "bulge": "none",
-  "clothingFamily": "non-revealing, plain",
-  "clothingSubtype": "winter furs with hide hood",
-  "clothes": "a huge knee-length coat of shaggy drift-grey fur closed with big carved bone toggles, a dark brown hide hood lying back on the shoulders, a wide bright rescue-green wool sash around the waist, dark fur mittens hanging on a cord from the collar, thick dark hide trousers, fur-wrapped boots; only the face, neck and hands show",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crossed chest straps with a short fur cape",
+  "clothes": "two dark wolf-brown hide straps crossed over his bare chest and back, joined at the breastbone by a round glacier-blue iron disc, a short shaggy wolf-brown fur cape over the shoulders reaching only the shoulder blades, fastened with a blood-crimson cord, a plain wide hide belt with nothing hanging from it, fitted glacier-blue wool breeches, shaggy fur-wrapped boots laced with blood-crimson thongs, bare arms and abs",
   "palette": [
    [
-    "drift grey",
-    "#b3bcc4"
+    "wolf brown",
+    "#6b4a33"
    ],
    [
-    "dark fur",
-    "#4a403d"
+    "glacier blue",
+    "#7fc0e8"
    ],
    [
-    "rescue green",
-    "#2fae4a"
+    "blood crimson",
+    "#9a1830"
    ]
   ],
-  "kit": "a broad wooden snow shovel and rolling walls of packed snow",
-  "variant": "rolling snow walls",
-  "work": "Survival: hunts winter game and brings in hides for the camp",
+  "kit": "a hide javelin case holding three long javelins of clear glacier ice with jagged frozen points, frost mist curling off them",
+  "variant": "frozen javelins",
+  "work": "Athletics: splits logs and hauls firewood in the work yard",
   "heritage": "korean",
   "skin": "fair",
-  "dress": "wolfkin"
+  "dress": "northern",
+  "lowerGarment": "fitted glacier-blue wool breeches"
  },
  {
   "kind": "merc",

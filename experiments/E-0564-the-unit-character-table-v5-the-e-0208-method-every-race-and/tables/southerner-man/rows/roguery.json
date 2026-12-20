@@ -165,39 +165,39 @@
   "group": "roguery",
   "job": "Roguery (work skill)",
   "id": "roguery-5",
-  "name": "Mediterranean hand-kissing heartbreaker",
-  "archetypeFamily": "bad boy",
-  "twist": "A teasing Mediterranean heartbreaker who kisses hands, steals glances and promises nothing to anyone.",
-  "personality": "teasing, confident, flirtatious, restless, untamed",
-  "expression": "smouldering half-smile, one brow raised",
-  "face": "a Mediterranean face, light olive skin, a strong slightly hooked nose, heavy-lidded smouldering brown eyes, dark thick brows, a sharp stubbled jaw, tumbling black shoulder-length curls, a small gold ring in one ear",
-  "body": "hunk",
-  "bodyText": "lean-muscled hunk build, light olive chest and abs bared by the open shirt",
+  "name": "Mediterranean salon wit",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sardonic Mediterranean salon wit who mocks every noble guest and somehow leaves them all charmed.",
+  "personality": "sardonic, witty, cynical, charming, composed",
+  "expression": "a cool, mocking half-smile under one raised brow",
+  "face": "a Mediterranean face, smooth olive skin, sleek black hair drawn back into a long low ponytail, a thin neat black moustache, cool pale grey eyes under finely arched brows, a long straight nose, high sculpted cheekbones, a narrow pointed chin",
+  "body": "slender",
+  "bodyText": "tall slender build, long olive neck and fine long-fingered olive hands, narrow shoulders and waist",
   "mark": "",
-  "heightCm": 180,
+  "heightCm": 182,
   "bulge": "none",
-  "clothingFamily": "revealing",
-  "clothingSubtype": "open chest",
-  "clothes": "a loose candle-cream lace shirt open to the waist with full sleeves, fitted midnight-wine velvet breeches, rose-red silk sash knotted at the hip, tall dark boots",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "salon livery coat",
+  "clothes": "a long deep-sapphire silk livery coat falling straight to the ankles, a high stiff standing collar fastened at the throat, pale-silver dragon-scale embroidery spreading over the shoulders and deep turned-back cuffs, a row of small pale-silver scale buttons down the front, slim ink-black trousers, ink-black velvet slippers",
   "palette": [
    [
-    "candle cream",
-    "#f8e8c6"
+    "deep sapphire",
+    "#1f3f8f"
    ],
    [
-    "midnight wine",
-    "#3c1029"
+    "pale silver",
+    "#d4d7dc"
    ],
    [
-    "rose red",
-    "#cf2348"
+    "ink black",
+    "#16141c"
    ]
   ],
-  "kit": "a long-stemmed red rose and a gold wine goblet",
-  "variant": "rose and goblet",
-  "work": "Roguery: Salon courtier, charming and flirting with the evening's guests",
+  "kit": "a black-lacquered folding fan painted with silver scales and a slender silver wine goblet",
+  "variant": "lacquered folding fan",
+  "work": "Roguery: entertaining noble guests with cutting conversation in the Salon",
   "heritage": "mediterranean",
   "skin": "olive",
-  "dress": "western"
+  "dress": "dragonkin"
  }
 ]

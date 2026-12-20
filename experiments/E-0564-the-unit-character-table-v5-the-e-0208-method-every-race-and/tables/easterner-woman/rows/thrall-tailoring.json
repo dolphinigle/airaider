@@ -145,47 +145,47 @@
   "group": "thrall-tailoring",
   "job": "Tailoring (top skill of a thrall)",
   "id": "thrall-tailoring-4",
-  "name": "Korean ribbon-seller thrall",
-  "archetypeFamily": "gyaru",
-  "twist": "A chatty Korean ribbon seller who makes even patched clothes look fashionable and compliments everybody.",
-  "personality": "chatty, stylish, generous, cheerful",
-  "expression": "a playful, dazzling grin with a lively, admiring look",
-  "face": "a Korean face, a grown woman in her twenties; evenly tanned skin, a slim face with high cheekbones and a neat pointed chin, turquoise eyes with long dark lashes and soft pink eye paint, and glossy full lips; ash-blonde hair in long crimped waves to the waist",
+  "name": "Japanese button-maker thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A timid Japanese button maker who avoids every quarrel but speaks up when others are wronged.",
+  "personality": "timid, conscientious, kind, quietly brave",
+  "expression": "a wary, anxious look with worried brows and lips pressed together",
+  "face": "a Japanese adult woman's face with pale fair skin, a soft oval shape tapering to a small rounded chin, a gently upturned nose, faint freckles across the cheekbones and thin straight brows; large, slightly downturned dark brown eyes; dark brown hair in a straight shoulder-length bob with blunt bangs, tucked behind one ear",
   "body": "slender",
-  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle; tanned shoulders, midriff and thighs",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle; slim pale fair shoulders and arms",
   "mark": "",
-  "heightCm": 171,
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "crop top with a short skirt",
-  "clothes": "a faded hot-pink sleeveless crop top laced up the front with washed-lilac ribbon over a solid cream lining, and a pleated patchwork mini skirt in pink, lilac and cream over short cream shorts, the pleats worn and neatly re-stitched; shoulders, midriff and long legs show",
+  "heightCm": 166,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long faded lilac linen smock to the ankles with a wide boat neck and elbow-length sleeves, patched at the hem and elbows, covered by a pinafore pieced from sewn offcut strips in button bone and soft moss, tied at the waist with a frayed moss cord; collarbones, forearms and bare feet show",
   "palette": [
    [
-    "faded hot pink",
-    "#cf7a98"
+    "faded lilac",
+    "#9c8aa8"
    ],
    [
-    "washed lilac",
-    "#a997bf"
+    "button bone",
+    "#ddd2bc"
    ],
    [
-    "cream",
-    "#ebdfc8"
+    "soft moss",
+    "#77805a"
    ]
   ],
-  "kit": "a large wooden spool wound with bright pink ribbon",
-  "variant": "ribbon spool",
-  "work": "Tailoring: trims clothes with ribbon, lace and needlework at the tailor's workshop",
-  "heritage": "korean",
-  "skin": "tanned",
-  "dress": "western",
-  "disposition": "Cheerful survivor",
-  "before": "A ribbon seller on a busy market street",
-  "clothesKind": "worn-out",
-  "ragsCut": "",
+  "kit": "a shallow wooden tray of carved horn buttons with a needle and thread",
+  "variant": "button tray",
+  "work": "Tailoring: sews buttons onto coats and mends worn clothes",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Fearful",
+  "before": "A button carver in a small market-town workshop",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
   "restraintWeight": "very light",
-  "restraint": "She wears only a thin plain cord tied round one ankle.",
-  "jobPiece": "a large wooden spool of bright pink ribbon",
-  "keepsake": "a short string of coloured glass beads round her neck"
+  "restraint": "She wears a thin rawhide cord tied loosely round her neck, its ends hanging short at the side.",
+  "jobPiece": "a wooden tray of horn buttons",
+  "keepsake": ""
  },
  {
   "kind": "thrall",

@@ -4,44 +4,44 @@
   "group": "thrall-spirit",
   "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
   "id": "thrall-spirit-1",
-  "name": "Elf ghost-scholar thrall",
-  "archetypeFamily": "otaku / NEET",
-  "twist": "A timid elf ghost scholar who studies her own spirits and talks more easily to them.",
-  "personality": "timid, bookish, curious, gentle",
-  "expression": "shy sidelong glance, lips slightly parted, a faint blush",
-  "face": "a fine-boned adult elf face with long pointed ears, very pale cool skin, high cheekbones, a slim straight nose and faint shadows under large pale green eyes; unbrushed dark-indigo hair falling in heavy tangled lengths to her knees, with a loose uneven fringe",
+  "name": "Elf village shaman thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A gentle elf shaman who never wanted to fight but calls her ancestors when the arena demands it.",
+  "personality": "gentle, soft-spoken, reluctant, kind, resigned",
+  "expression": "lowered soft eyes and a small, tired, accepting smile",
+  "face": "a narrow, gentle adult elf face with long pointed ears, pale fair skin, delicate high cheekbones, a small straight nose, long dark lashes, softly curved lips, soft brown eyes under fine level brows, moss-green hair drawn back from a centre parting into one long single plait falling to the small of her back",
   "body": "slender",
-  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, very pale smooth skin",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle in slim arms, smooth pale fair skin",
   "mark": "",
-  "heightCm": 171,
+  "heightCm": 176,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "an enormous faded-indigo sackcloth robe that covers her from collarbone to ankle, its sleeves hanging past her hands, its hem frayed and patched in dust grey, gathered at the narrow waist with several turns of dust-grey string; worn dust-grey cloth slippers",
+  "clothes": "an ankle-long dun hemp tunic-dress, loose and covering, with a plain round neck and long wide sleeves frayed at the cuffs, gathered at the waist by a knotted cord of frayed bone-pale twine, faded ochre spirals painted in a band round the hem, worn thin and patched at one knee, bare feet",
   "palette": [
    [
-    "faded indigo",
-    "#56608a"
+    "hemp dun",
+    "#b9a98a"
    ],
    [
-    "dust grey",
-    "#a29d94"
+    "faded ochre",
+    "#b68a45"
    ],
    [
-    "pale spirit green",
-    "#a3c4a8"
+    "bone",
+    "#ddd3bd"
    ]
   ],
-  "kit": "a round glass spirit jar with a cloth-tied lid, a pale green ghost light glowing inside it",
-  "variant": "spirit jar",
-  "work": "Spirit: gladiator drills, calling her ghosts out of the jar and back",
-  "disposition": "Shy",
-  "before": "A scholar who catalogued ghosts in an old manor",
+  "kit": "a carved bone rattle bound with faded ochre thread, a faint pale-green wisp of ancestor spirit curling round it",
+  "variant": "bone rattle and ancestor wisp",
+  "work": "Spirit: fights exhibition bouts for show in the arena",
+  "disposition": "Resigned",
+  "before": "A village shaman who tended the ancestor stones",
   "clothesKind": "rags",
   "ragsCut": "covered",
   "restraintWeight": "light",
-  "restraint": "A thin collar of rough dark iron sits close round her neck above the robe, its front smooth and plain all the way round.",
-  "jobPiece": "glowing spirit jar",
-  "keepsake": ""
+  "restraint": "A cuff of rough dark iron sits on each bare ankle, the two not joined.",
+  "jobPiece": "a carved bone rattle",
+  "keepsake": "a small carved bone owl pendant on a cord round her neck"
  },
  {
   "kind": "thrall",

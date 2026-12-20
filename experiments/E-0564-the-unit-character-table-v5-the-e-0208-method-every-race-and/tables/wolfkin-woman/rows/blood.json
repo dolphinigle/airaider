@@ -112,35 +112,35 @@
   "group": "blood",
   "job": "Blood (Magic fighting style)",
   "id": "blood-4",
-  "name": "Wolfkin crimson-bond warden",
-  "archetypeFamily": "stoic warrior",
-  "twist": "A solemn wolfkin warden who lends her own strength to the wounded through a steady red light.",
-  "personality": "solemn, steadfast, protective, quiet",
-  "expression": "a calm, grave look with steady eyes and closed lips",
-  "face": "brown skin, a strong adult face with broad cheekbones, a wide straight nose and thick dark brows; dark grey hair drawn back from the forehead into one long, heavy braid; dark grey wolf ears; solemn, deep-set garnet eyes",
+  "name": "Wolfkin crimson-fist brawler",
+  "archetypeFamily": "delinquent",
+  "twist": "A rowdy, fearless wolfkin street brawler who fights with glowing crimson fists and stands by her crew.",
+  "personality": "rowdy, fearless, loyal, quick-tempered, generous",
+  "expression": "a wide, challenging grin with one brow cocked",
+  "face": "a wide adult face with tanned skin, high round cheekbones, a slightly crooked nose and a full lower lip; thick black hair in a loose shoulder-length tumble with a heavy fringe pushed back off the brow; charcoal-grey wolf ears; bright amber eyes under low dark brows",
   "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm shoulders and strong arms, smooth brown skin, a thick dark grey wolf tail",
-  "mark": "",
-  "heightCm": 173,
-  "clothingFamily": "uniform, plain",
-  "clothingSubtype": "warden's long robe and tabard",
-  "clothes": "a loose ankle-length garnet wool robe with a plain round collar and wide sleeves turned back to the forearm, a straight warden-slate tabard hanging to the knee front and back, a plain mint-grey rope belt knotted at one side, mint-grey linen undersleeves, flat slate leather boots",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and strong arms; tanned skin; crimson thorn-vine tattoos winding down her bare left arm; a charcoal-grey wolf tail with a white tip",
+  "mark": "tattoo: crimson thorn vines down her bare left arm",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped hood-cowl over a bandeau",
+  "clothes": "sleeveless ash-violet wool hood-cowl cropped just below the chest with the hood down, a crimson leather bandeau laced shut beneath it, bare shoulders, arms and midriff, a low-slung sand-coloured brigand's kilt of heavy wool panels to mid-thigh on a plain leather belt, ash-violet cloth wraps on both shins and scuffed sand-brown ankle boots",
   "palette": [
    [
-    "garnet",
-    "#911e32"
+    "crimson",
+    "#c41e3a"
    ],
    [
-    "warden slate",
-    "#465f87"
+    "ash violet",
+    "#8a7a9c"
    ],
    [
-    "mint grey",
-    "#afc8b4"
+    "sand",
+    "#d9c39a"
    ]
   ],
-  "kit": "broad, steady bonds of crimson light that link her open palms to her allies, and a plain iron warden's ring hung from her belt",
-  "variant": "strength-sharing bonds",
-  "work": "doctor: tends the weakest patients in the infirmary and steadies their pulse through recovery"
+  "kit": "both bare fists sheathed in rising crimson light, with plain iron knuckle rings on each hand",
+  "variant": "crimson-light fists",
+  "work": "Athletics: hauls water and stacks logs in the Work Yard"
  }
 ]

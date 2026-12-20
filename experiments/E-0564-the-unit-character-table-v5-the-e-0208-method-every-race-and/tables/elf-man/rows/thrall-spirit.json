@@ -4,45 +4,46 @@
   "group": "thrall-spirit",
   "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
   "id": "thrall-spirit-1",
-  "name": "Elf hermitage-keeper thrall",
-  "archetypeFamily": "innocent sweetheart",
-  "twist": "A soft, trusting elf hermitage keeper whose little sunbeam spirit follows him into every bout.",
-  "personality": "trusting, gentle, devoted, hopeful",
-  "expression": "a warm, open smile with soft, adoring eyes",
-  "face": "a handsome adult elf face with fair, rosy skin, full round cheeks, a soft strong jaw and a straight nose; long pointed ears; a fluffy golden bob to the jaw; gentle brown eyes under thick golden brows",
-  "body": "chubby",
-  "bodyText": "a big soft belly, round shoulders and thick soft arms, little visible muscle, fair rosy skin",
-  "mark": "",
-  "heightCm": 173,
+  "name": "Elf hornet-caller gladiator thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A scornful elf gladiator who calls a hornet spirit and sneers at every master and every crowd.",
+  "personality": "scornful, bitter, sharp-tongued, proud",
+  "expression": "a cold sneer, his good eye narrowed, lip curled at one corner",
+  "face": "a sharp, striking adult elf face with ash-grey dusky skin, long pointed ears swept back, a narrow aquiline nose, hollow cheeks and a lean clean-shaven jaw, narrow pale yellow eyes, the left one scarred half-closed under a healed pale line, long straight black hair worn loose past the shoulders with the right side braided tight to the scalp",
+  "body": "hunk",
+  "bodyText": "lean, hard hunk build, ash-grey dusky skin, a defined chest, tight ridged abs, long roped arms and strong thighs",
+  "mark": "eye: his left eye scarred half-closed",
+  "heightCm": 186,
   "bulge": "none",
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a roomy butter-yellow homespun tunic to mid-thigh with rounded soft-white patches, a drooping wide collar showing his throat and wide sleeves pushed to the elbows, over soft loose homespun-brown trousers with frayed hems",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth with a shoulder strap",
+  "clothes": "a faded dull-amber gladiator's loin wrap knotted at the hip over short smudged-black hide trunks, one cracked hide-tan strap from the left shoulder to the belt across his bare chest, a frayed smudged-black belt, worn hide-tan sandals laced to the calf",
   "palette": [
    [
-    "butter yellow",
-    "#d3b96f"
+    "smudged black",
+    "#353338"
    ],
    [
-    "homespun brown",
-    "#94795a"
+    "dull amber",
+    "#b4893f"
    ],
    [
-    "soft white",
-    "#ded8c8"
+    "hide tan",
+    "#9c7a55"
    ]
   ],
-  "kit": "a short wooden staff topped with a carved sun disc, with a tiny round sunbeam spirit of warm golden light beside him",
-  "variant": "carved sun staff",
-  "work": "Spirit: a gladiator who drills and fights for show with his sunbeam spirit",
-  "disposition": "Devoted",
-  "before": "A keeper of a hermitage for travellers",
-  "clothesKind": "rags",
-  "ragsCut": "covered",
-  "restraintWeight": "none",
-  "restraint": "none",
-  "jobPiece": "a short wooden staff topped with a carved sun disc",
-  "keepsake": ""
+  "kit": "a carved dark wooden hornet-nest totem, with a hornet spirit of glowing amber light the size of a hawk",
+  "variant": "hornet spirit totem",
+  "work": "Spirit: fights spirit bouts for show in the arena",
+  "disposition": "Resentful",
+  "before": "A forest beekeeper who cursed the lord's tax men",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A single rough dark iron cuff is locked round his right wrist, with no chain.",
+  "jobPiece": "a carved hornet-nest totem",
+  "keepsake": "",
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",
@@ -94,45 +95,46 @@
   "group": "thrall-spirit",
   "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
   "id": "thrall-spirit-3",
-  "name": "Elf shrine-dancer thrall",
-  "archetypeFamily": "masked mystery",
-  "twist": "A nameless masked elf shrine dancer who sends out his fox spirit whenever a voice commands.",
-  "personality": "silent, obedient, graceful, distant",
-  "expression": "blank and calm, lips slightly parted, eyes unfocused",
-  "face": "a beautiful adult elf face with pale skin, a plain white fox half-mask over the brow and nose, a sharp clean jaw and full still lips below it; long pointed ears; straight black hair to the waist, tied low with a red cord; vacant pale-red eyes behind the mask",
+  "name": "Elf hawk-caller gladiator thrall",
+  "archetypeFamily": "ambitious",
+  "twist": "A hungry, calculating elf gladiator who calls a hawk spirit and plans to become the arena's champion.",
+  "personality": "ambitious, calculating, confident, patient",
+  "expression": "a knowing half-smile, eyes keen and measuring",
+  "face": "a handsome, clean-cut adult elf face with sun-bronzed skin, long pointed ears, a straight fine nose, high cheekbones and a smooth squared jaw, sharp gold-flecked brown eyes under level dark brows, dark auburn hair cropped short at the back with a long fringe swept to one side",
   "body": "hunk",
-  "bodyText": "a dancer's muscular build with firm shoulders, defined arms, a narrow waist and long strong legs, smooth pale skin",
+  "bodyText": "athletic hunk build, sun-bronzed skin, broad shoulders, a firm chest, flat defined abs and strong arms",
   "mark": "",
-  "heightCm": 185,
+  "heightCm": 183,
   "bulge": "none",
   "clothingFamily": "armored",
-  "clothingSubtype": "lacquered half-plate over shrine cloth",
-  "clothes": "a cracked white lacquer chest plate and two chipped white shoulder plates tied with dusk-grey cords, over a faded shrine-red sleeveless robe with a frayed knee-length hem, his upper arms bare, with dusk-grey cloth wraps on the forearms and shins and worn straw sandals",
+  "clothingSubtype": "one-shouldered scale armour",
+  "clothes": "scuffed dull-bronze scale armour over the right shoulder and chest, the left shoulder and arm bare, a battered plated bronze belt, faded pine-green fitted trousers patched at one knee, hawk-grey cloth wraps on the forearms, worn brown ankle boots",
   "palette": [
    [
-    "cracked white",
-    "#d8d3c8"
+    "dull bronze",
+    "#9a7a4a"
    ],
    [
-    "shrine red",
-    "#a84c42"
+    "faded pine",
+    "#5e7058"
    ],
    [
-    "dusk grey",
-    "#66646c"
+    "hawk grey",
+    "#8a8580"
    ]
   ],
-  "kit": "a wide folding fan hung with small brass bells, with a slim white fox spirit trailing pale red light at his side",
-  "variant": "bell-hung fan",
-  "work": "Spirit: a gladiator who drills and fights for show with his fox spirit",
-  "disposition": "Brainwashed",
-  "before": "A masked dancer at a fox shrine",
+  "kit": "a hawk-feather spirit fetish bound with bronze wire, with a hawk spirit of grey-gold light",
+  "variant": "hawk spirit fetish",
+  "work": "Spirit: fights spirit bouts for show in the arena",
+  "disposition": "Schemer",
+  "before": "A hill hawk-caller sold to the arena for debt",
   "clothesKind": "worn-out",
   "ragsCut": "",
-  "restraintWeight": "light",
-  "restraint": "A broad flat iron collar sits round his neck, its front smooth and plain all the way round.",
-  "jobPiece": "a folding fan hung with small brass bells",
-  "keepsake": ""
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a hawk-feather spirit fetish",
+  "keepsake": "",
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",

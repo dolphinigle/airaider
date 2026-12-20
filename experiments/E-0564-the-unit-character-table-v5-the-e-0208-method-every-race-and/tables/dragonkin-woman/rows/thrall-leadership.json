@@ -4,87 +4,87 @@
   "group": "thrall-leadership",
   "job": "Leadership (top skill of a thrall)",
   "id": "thrall-leadership-1",
-  "name": "Dragonkin crown-heiress thrall",
-  "archetypeFamily": "ojou-sama",
-  "twist": "A majestic dragonkin crown heiress who assigns the day's work as calmly as royal decrees.",
-  "personality": "majestic, composed, proud, fair-minded",
-  "expression": "a cool, level royal gaze with the faintest gracious smile",
-  "face": "an elegant adult face with pale gold human skin, high cheekbones, a straight refined nose and full calm lips; large sapphire eyes with slit pupils under fine arched brows; sunlit blonde hair in a braided coronet with long loose lengths falling behind; a crown-like cluster of short polished gold horns rising behind the coronet; a few tiny gold scales at the temples",
-  "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, pale gold skin, a scatter of small gold scales over the shoulders, a thick royal blue scaled tail",
+  "name": "Dragonkin tavern-landlady thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm, capable dragonkin, once a tavern landlady, who keeps the work rota fair and everyone fed.",
+  "personality": "warm, capable, teasing, unhurried, fair",
+  "expression": "an easy, knowing smile with laughing eyes",
+  "face": "an adult dragonkin woman's round, open face with rich brown skin, a light dusting of darker freckles across a short wide nose, plump high cheeks and a wide, generous mouth; laughing brown eyes with slit pupils under thick straight brows; thick springy black curls gathered in a loose high bun, short curls loose at the nape; wide curved horns in dark amber sweeping out from the temples; small marigold scales at the temples",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, solid rounded arms; rich brown skin, marigold scales across the tops of the shoulders, a thick amber-scaled tail",
   "mark": "",
-  "heightCm": 175,
+  "heightCm": 172,
   "clothingFamily": "revealing",
-  "clothingSubtype": "off-shoulder gown with a parted skirt",
-  "clothes": "a torn, faded imperial-blue coronation gown with bare shoulders, a structured dulled-gold bodice whose jewel settings are all empty, frayed ivory lining at the neckline, and a long heavy skirt parted at the front to mid-thigh with a ragged hem, over worn ivory stockings and scuffed blue slippers",
+  "clothingSubtype": "off-shoulder blouse under a laced corset",
+  "clothes": "a faded marigold wool corset laced up the front and scuffed at the edges, over a worn linen-white blouse pulled off both shoulders with a low gathered neckline and loose sleeves pushed to the elbow, a long dark plum-brown skirt to the ankle with a mended hem and a patched hip, scuffed brown ankle boots; bare shoulders and collarbones show",
   "palette": [
    [
-    "faded imperial blue",
-    "#51699a"
+    "faded marigold",
+    "#c8994f"
    ],
    [
-    "dulled gold",
-    "#b0945a"
+    "worn linen white",
+    "#ddd5c4"
    ],
    [
-    "worn ivory",
-    "#ddd3bd"
+    "dark plum-brown",
+    "#5e4448"
    ]
   ],
-  "kit": "a rolled work roster of plain parchment tied with cord",
-  "variant": "rolled roster",
-  "work": "Leadership: steward who assigns the household's daily work",
-  "disposition": "Captured noble",
-  "before": "A crown heiress taken before her coronation",
+  "kit": "a wooden-framed slate duty board marked only with plain chalk tally strokes",
+  "variant": "slate duty board",
+  "work": "Leadership: steward who sets the daily work rota and the meal turns",
+  "disposition": "Unruffled",
+  "before": "A landlady who ran a busy roadside tavern",
   "clothesKind": "worn-out",
   "ragsCut": "",
-  "restraintWeight": "middle",
-  "restraint": "Rough dark iron manacles with a hammered ridge pattern on both wrists, joined by a short chain, and a hinged iron collar round her neck, its front smooth and plain all the way round.",
-  "jobPiece": "a rolled work roster",
-  "keepsake": "a broken gold royal signet ring on a thin cord at her waist"
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a slate duty board with chalk tally strokes",
+  "keepsake": ""
  },
  {
   "kind": "thrall",
   "group": "thrall-leadership",
   "job": "Leadership (top skill of a thrall)",
   "id": "thrall-leadership-2",
-  "name": "Dragonkin militia-leader thrall",
-  "archetypeFamily": "born leader",
-  "twist": "A fearless dragonkin militia leader who steps in front of every blow meant for her people.",
-  "personality": "fearless, protective, stubborn, warm to her own",
-  "expression": "a burning, angry glare with a set jaw and a fang just showing",
-  "face": "a strong, handsome adult face with weathered bronze human skin, a firm square jaw, a bold straight nose and thick copper brows; burning green eyes with slit pupils; copper hair in a thick wind-tossed mane to the shoulder blades; strong iron-grey horns sweeping forward over the brow; small dark green scales along the cheekbones",
-  "body": "athletic",
-  "bodyText": "toned, powerful muscle with firm broad shoulders, a hard flat stomach and strong thighs, weathered bronze skin, dark green scales on the forearms, a heavy dark green tail",
+  "name": "Dragonkin rebel-empress thrall",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A theatrical dragonkin, once a self-proclaimed rebel empress, who drills the work gangs as her loyal legion.",
+  "personality": "theatrical, proud, loud, commanding, tireless",
+  "expression": "a wide, grandiose grin with blazing eyes",
+  "face": "an adult dragonkin woman's bold, strong-jawed face with pale ivory skin, a proud aquiline nose, sharp cheekbones and a wide grinning mouth; fierce crimson eyes with slit pupils under dark slanted brows; a band of glossy black scales running across the brow; long violet-black hair pulled into a high, swinging tail bound with a crimson rag; tall swept-back black horns rising like a crown, no more than a hand above her head",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm shoulders; pale ivory skin, black scales along the outer arms, a thick black-scaled tail",
   "mark": "",
-  "heightCm": 182,
-  "clothingFamily": "armored",
-  "clothingSubtype": "scale armour",
-  "clothes": "a dented sleeveless jack of battered dark-green metal scales, belted close at the waist with several scales missing, one scratched dull-steel spaulder on the left shoulder, the right arm bare, a torn dirty-white neckcloth, snug patched grey riding breeches and mud-stained tall boots",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a torn faded crimson banner-cloth tunic split open in a plunging V over a tightly wrapped bone-white cloth chest band, a smoke-black rag sash knotted at the waist, its ragged hem falling to mid-thigh over short smoke-black cloth shorts, bare legs and bare feet",
   "palette": [
    [
-    "battered green",
-    "#566a54"
+    "faded banner crimson",
+    "#9b4a4c"
    ],
    [
-    "dull steel",
-    "#8b9093"
+    "smoke black",
+    "#423e40"
    ],
    [
-    "dirty white",
-    "#cdc5b3"
+    "bone white",
+    "#cfc6b0"
    ]
   ],
-  "kit": "a carved wooden crew whistle on a short cord",
-  "variant": "crew whistle",
-  "work": "Leadership: drill trainer who calls the work crews together and sets their pace",
-  "disposition": "Defiant",
-  "before": "A militia leader who defended her valley's villages",
-  "clothesKind": "worn-out",
-  "ragsCut": "",
+  "kit": "a short wooden drill baton capped with dull iron",
+  "variant": "drill baton",
+  "work": "Leadership: drill trainer who marches and orders the work gangs",
+  "disposition": "Dramatic",
+  "before": "A rebel leader who crowned herself empress of the hills",
+  "clothesKind": "rags",
+  "ragsCut": "open",
   "restraintWeight": "heavy",
-  "restraint": "One rough iron chain crosses her torso, over the right shoulder and under the left arm, drawn taut across the scale jack, with a heavy iron cuff on each wrist and a broad riveted iron collar round her neck.",
-  "jobPiece": "a wooden crew whistle",
+  "restraint": "A heavy wooden neck-and-wrist stock banded in rough dark iron locks her neck and both wrists in one board before her chest, and rough iron fetters joined by a short chain sit on her bare ankles.",
+  "jobPiece": "a short drill baton",
   "keepsake": ""
  },
  {

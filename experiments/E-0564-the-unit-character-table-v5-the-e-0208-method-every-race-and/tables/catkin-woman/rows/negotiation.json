@@ -112,36 +112,36 @@
   "group": "negotiation",
   "job": "Negotiation (work skill)",
   "id": "negotiation-4",
-  "name": "Catkin carpet seller",
-  "archetypeFamily": "brat",
-  "twist": "A pampered catkin carpet seller who mocks poor offers and nearly always gets her price.",
-  "personality": "spoiled, sharp-tongued, proud, quick-witted",
-  "expression": "a smug smirk with one raised brow",
-  "face": "light brown skin, a narrow adult face with a pointed chin, a small straight nose and sharp cheekbones, vivid blue upturned eyes with slit pupils, apricot-tinted lips, plum-black hair in two long braids looped up and pinned behind the ears with peacock ribbons, cream Siamese ears darkening to deep brown at the tips",
-  "body": "slender",
-  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, light brown skin, a slim cream tail darkening to deep brown at the end",
+  "name": "Catkin wool broker",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A diligent catkin wool broker who checks every bale herself and always keeps her prices honest.",
+  "personality": "diligent, honest, careful, warm, steady",
+  "expression": "a small, sincere smile with focused, attentive eyes",
+  "face": "a gently square adult face with light brown skin, a firm rounded chin, a straight slim nose, full dark brows and full lips; deep dark brown eyes with slit pupils under thick lashes; dark chestnut hair parted in the middle and worn in two long, smooth braids to the hips, tied with cream wool cord; brown-and-cream calico cat ears with cream inner fur",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, smooth light brown skin, light brown forearms, a long calico tail patched brown and cream",
   "mark": "",
-  "heightCm": 167,
-  "clothingFamily": "skintight",
-  "clothingSubtype": "side-buttoned brocade tunic with tight trousers",
-  "clothes": "a sleeveless high-necked carpet crimson brocade tunic, cut close and fastened down one side with small gold buttons, ending at the upper thigh, over tight peacock trousers embroidered with apricot vines, a narrow apricot sash and curled-toe crimson ankle boots; bare arms, every line of the waist and legs showing",
+  "heightCm": 166,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "merchant's work dress",
+  "clothes": "a long, loose woad-blue wool work dress with a high square neckline and long sleeves turned back to the elbow in saffron cuffs, an ankle-length full skirt, an undyed grey linen half-apron tied at the waist with rows of sewn pockets, a short undyed grey hooded wool capelet buttoned at the collarbone, a saffron-dyed leather belt pouch and sturdy grey-brown leather ankle boots; covered, with light brown forearms showing",
   "palette": [
    [
-    "carpet crimson",
-    "#a81e3a"
+    "woad blue",
+    "#3e5c9a"
    ],
    [
-    "peacock",
-    "#137f8e"
+    "saffron wool",
+    "#e8a83a"
    ],
    [
-    "apricot",
-    "#f7b27e"
+    "undyed grey",
+    "#b8b4ac"
    ]
   ],
-  "kit": "two small rolled carpets with fringed ends, and a pattern book of painted carpet designs",
-  "variant": "rolled carpets",
-  "work": "Negotiation: trader who sells carpets and fine weavings and haggles over the price"
+  "kit": "a brass hanging balance scale with a wool hook, and a bundle of notched wooden tally sticks tied with cord",
+  "variant": "hanging wool scale",
+  "work": "Negotiation: weighs, grades and trades bales of wool with drovers and buyers at the trading post"
  },
  {
   "kind": "merc",

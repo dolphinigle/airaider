@@ -185,44 +185,45 @@
   "group": "thrall-roguery",
   "job": "Roguery (top skill of a thrall)",
   "id": "thrall-roguery-5",
-  "name": "Orc toastmaster thrall",
-  "archetypeFamily": "showman",
-  "twist": "A magnetic orc toastmaster who flatters every Salon guest and makes small parties feel splendid.",
-  "personality": "magnetic, flattering, confident, generous",
-  "expression": "a dazzling, knowing smile with one brow raised",
-  "face": "rich fern-green orc skin, a full, strong-jawed face with a bold nose, pointed ears, large tusks curling upward, thick swept-up copper hair, a waxed copper moustache with curled tips, expressive copper brows, lively teal eyes",
-  "body": "musclegut",
-  "bodyText": "big muscles with a big round belly, a heavy broad chest, thick arms and wide shoulders, rich fern-green skin",
+  "name": "Orc inn-host thrall",
+  "archetypeFamily": "daddy",
+  "twist": "A warm, easygoing older orc Salon companion who listens to weary guests and makes them feel at home.",
+  "personality": "warm, easygoing, patient, steady, kind",
+  "expression": "a soft, crinkle-eyed smile, calm and unhurried",
+  "face": "a weathered, ruggedly handsome older orc face with olive-green skin, a broad rounded nose, deep laugh lines and a strong square jaw; short tusks worn smooth and blunt; silver-grey hair cut short at the sides and swept back on top, a neat short full silver beard; kind crinkled brown eyes under thick silver brows",
+  "body": "mature",
+  "bodyText": "a firm, broad-shouldered older build with a solid chest and strong forearms, weathered olive-green skin",
   "mark": "",
-  "heightCm": 190,
+  "heightCm": 184,
   "bulge": "none",
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "an old crimson tablecloth cut down into a sleeveless knee-length coat with a frayed hem and a worn candle-cream fringe along its edges, hanging wide open over a bare chest and belly, snug patched cork-brown trousers, a plain candle-cream cloth waistband, bare feet",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a faded honey brocade waistcoat with worn silver buttons, scuffed and patched at one pocket, left unbuttoned over a bare chest, slim dusk-plum wool trousers frayed at the hems, soft scuffed plum cloth shoes; chest, arms and shoulders bare",
   "palette": [
    [
-    "tablecloth crimson",
-    "#96414a"
+    "faded honey",
+    "#b99556"
    ],
    [
-    "cork brown",
-    "#7c5c44"
+    "dusk plum",
+    "#5e4a5c"
    ],
    [
-    "candle cream",
-    "#ddcfae"
+    "worn silver",
+    "#9a9ca0"
    ]
   ],
-  "kit": "a tall silver goblet",
-  "variant": "silver goblet",
-  "work": "Roguery: gives toasts, flatters guests and leads the parties as a courtier in the Salon",
-  "disposition": "Charmer",
-  "before": "A toastmaster at guild feasts and rich weddings",
-  "clothesKind": "rags",
-  "ragsCut": "open",
+  "kit": "a small glazed clay bowl of sugared dates",
+  "variant": "bowl of sugared dates",
+  "work": "Roguery: keeps weary Salon guests company with easy talk and sweets",
+  "disposition": "Enduring",
+  "before": "A roadside inn host who sat up with tired travellers",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
   "restraintWeight": "very light",
-  "restraint": "A thin rope bracelet knotted round one wrist.",
-  "jobPiece": "a tall silver goblet",
-  "keepsake": ""
+  "restraint": "A narrow plaited rawhide collar sits close round his thick neck, its front smooth and plain all the way round.",
+  "jobPiece": "a small bowl of sugared dates",
+  "keepsake": "a tiny worn silver locket on a fine chain",
+  "lowerGarment": ""
  }
 ]

@@ -40,36 +40,36 @@
   "group": "single-weapon",
   "job": "Single weapon (Melee fighting style)",
   "id": "single-weapon-2",
-  "name": "Wolfkin backsword cavalry officer",
-  "archetypeFamily": "rival",
-  "twist": "A fiercely driven wolfkin cavalry officer who trains her backsword daily to beat one old comrade.",
-  "personality": "competitive, disciplined, intense, honest",
-  "expression": "a burning, level stare with a tight, confident half-smile",
-  "face": "a grown woman's sharp, angular face with olive skin, high cheekbones, a firm jaw, a strong straight nose and thick dark brows; intense blue eyes; dark brown hair pulled into a tight high tail with a few short strands loose at the brow; upright dark brown wolf ears, small sharp fangs",
-  "body": "athletic",
-  "bodyText": "toned, sporty muscle, firm shoulders, a flat hard stomach, long strong rider's thighs; warm olive skin; a sleek dark brown wolf tail",
+  "name": "Wolfkin rapier duellist",
+  "archetypeFamily": "lusty",
+  "twist": "A flushed, cruel wolfkin duellist who fences with a slender rapier and enjoys making rivals beg.",
+  "personality": "cruel, sultry, proud, teasing, merciless",
+  "expression": "a flushed, hungry smirk with heavy-lidded eyes and a deep blush across the cheeks",
+  "face": "a sharp, sensual adult face with creamy fair skin flushed deep pink across the cheeks and nose, a pointed chin, high fine cheekbones, a small upturned nose and full dark-red lips curled at one corner; glossy black hair in long loose ringlets swept over one shoulder, the other side pinned back with a champagne comb; tall black wolf ears with dark inner fur; heavy-lidded crimson eyes under long black lashes and thin arched brows",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a cinched waist, wide hips and soft strong thighs; creamy fair skin on bare shoulders and arms; a long glossy black wolf tail",
   "mark": "",
-  "heightCm": 175,
-  "clothingFamily": "military",
-  "clothingSubtype": "fitted cavalry uniform",
-  "clothes": "waist-length bright green cavalry jacket cut close and fully buttoned, with sky-blue cuffs, stand collar and braid loops, a sky-blue waist sash, snug burgundy riding breeches, one dark leather sword gauntlet, tall black riding boots with steel spurs",
+  "heightCm": 172,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "boned leather corset with fitted breeches",
+  "clothes": "crimson boned leather corset laced up the front with champagne cord over a crimson leather panel, shoulders and arms bare, tight midnight-teal suede breeches fitted to the leg, glossy crimson thigh-high boots with champagne buckles, a short midnight-teal shoulder cape lined in crimson and pinned at one shoulder, crimson fingerless duelling gloves",
   "palette": [
    [
-    "cavalry green",
-    "#3c913c"
+    "crimson",
+    "#a3122b"
    ],
    [
-    "clear sky",
-    "#8cc8f5"
+    "midnight teal",
+    "#133a44"
    ],
    [
-    "burgundy",
-    "#781932"
+    "champagne",
+    "#e6c98a"
    ]
   ],
-  "kit": "a straight single-edged backsword with a steel basket hilt lined in burgundy leather, and a plain steel-tipped scabbard on a sword belt",
-  "variant": "basket-hilted backsword",
-  "work": "Animal Handling: grooms, feeds and exercises the company's riding horses in the stables"
+  "kit": "a long needle-thin rapier with a swept champagne-gold basket hilt and a crimson-wrapped grip, and a slim teal leather scabbard",
+  "variant": "needle-thin rapier",
+  "work": "Roguery: entertains Salon guests as a courtier with sharp, teasing wit"
  },
  {
   "kind": "merc",

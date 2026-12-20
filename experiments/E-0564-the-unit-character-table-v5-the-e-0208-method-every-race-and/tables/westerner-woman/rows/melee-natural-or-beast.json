@@ -4,40 +4,40 @@
   "group": "melee-natural-or-beast",
   "job": "Beast form (Melee fighting style)",
   "id": "melee-natural-or-beast-1",
-  "name": "European black-wolf poacher",
-  "archetypeFamily": "delinquent",
-  "twist": "A brash European poacher who becomes a black wolf beast and laughs at every locked gate.",
-  "personality": "brash, fearless, rowdy, loyal to her own",
-  "expression": "a wide, cocky grin with one brow raised",
-  "face": "a European face with fair skin, a strong straight nose, sharp cheekbones and a pointed chin; narrow yellow-green eyes under thick dark brows; slightly long canines in a wide mouth; black hair in a shaggy layered mane to the shoulders, rough strands falling over the brow",
+  "name": "Roman fox-beast courier",
+  "archetypeFamily": "genki",
+  "twist": "A bright, tireless Roman courier who becomes a great russet fox beast and laughs as she runs.",
+  "personality": "bright, tireless, cheerful, quick, loyal",
+  "expression": "a wide open grin, bright eager eyes",
+  "face": "a Roman face, an adult woman's oval with fair skin, a long narrow straight nose, high arched auburn brows, a softly pointed chin and a wide bright smile; vivid green eyes with long lashes; glossy auburn ringlets gathered in a long high tail that falls to mid-back, tied with a cornflower ribbon",
   "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a tight waist and round hips, firm thighs and wiry forearms, fair skin",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips and strong runner's legs, fair skin",
   "mark": "",
-  "heightCm": 169,
-  "clothingFamily": "skintight",
-  "clothingSubtype": "laced hide suit, ragged",
-  "clothes": "a close-fitting raven-black hide suit, laced up the front and down both outer legs with bone toggles and cords, a low neckline edged in black wolf fur, ripped open at the shoulders, one side of the waist and both thighs, a feral-green cloth sash knotted on one hip, soft black hide boots",
+  "heightCm": 166,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "striped knit courier's tunic with fitted breeches",
+  "clothes": "a snug long-sleeved fox-russet knit tunic with narrow cornflower stripes, a high round neck and a hem at mid-thigh, close over her figure; a wide cornflower silk sash patterned with wheat diamonds, wrapped twice at the waist and knotted at the hip, its tasselled ends hung with small brass bells; fitted wheat wool breeches tucked into tall laced russet leather running boots; only face and hands show",
   "palette": [
    [
-    "raven",
-    "#1f1f24"
+    "fox russet",
+    "#c8562a"
    ],
    [
-    "bone",
-    "#e1d5b9"
+    "cornflower",
+    "#6b8fd6"
    ],
    [
-    "feral green",
-    "#6f9a3d"
+    "wheat",
+    "#ead39a"
    ]
   ],
-  "kit": "bare fists in bone-laced black hide hand wraps, a coil of snare cord on her belt",
-  "variant": "black wolf beast",
-  "work": "survival: snares game and prepares the hides for the camp",
-  "heritage": "european",
+  "kit": "a small curled brass post horn and a sealed leather message tube on a cord",
+  "variant": "fox beast form",
+  "work": "Animal Handling: feeds and grooms the camp's messenger ponies",
+  "transform": "a great lithe russet fox beast running on all fours, thick russet fur with a cream chest and black-socked legs, a huge white-tipped brush tail, tall pointed ears and bright green eyes, her striped tunic and belled sash stretched across its shoulders",
+  "heritage": "roman",
   "skin": "fair",
-  "dress": "wolfkin",
-  "transform": "a tall, powerful black wolf woman with sleek raven fur, a thick shaggy mane, long dark claws, white fangs, a sweeping tail and bright yellow-green eyes, the black hide suit stretched tight on its bone laces"
+  "dress": "catfolk"
  },
  {
   "kind": "merc",

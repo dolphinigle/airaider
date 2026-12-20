@@ -40,36 +40,36 @@
   "group": "melee-natural-or-beast",
   "job": "Natural weapons (Melee fighting style)",
   "id": "melee-natural-or-beast-2",
-  "name": "Catkin pouncing brawler",
-  "archetypeFamily": "genki",
-  "twist": "A springy catkin who pounces with bright claws and lands laughing on her feet.",
-  "personality": "cheerful, energetic, friendly, fearless",
-  "expression": "a wide open grin with one small fang, eyes bright",
-  "face": "an adult woman's face with warm peach skin, full cheeks, a short upturned nose and a wide mouth with one small fang; large leaf-green eyes with slit pupils and lively arched brows; a bouncy chin-length orange bob with black streaks and a side-swept fringe; orange tiger-striped cat ears with cream insides",
-  "body": "curvy",
-  "bodyText": "smooth peach skin, an hourglass figure with a full bust, a clear waist, round hips and springy strong legs; a long orange tail with black tiger stripes",
+  "name": "Catkin street fighter",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A cold, practical catkin street fighter who wins with claws, fangs and tail by any means.",
+  "personality": "cold, practical, watchful, blunt, unforgiving",
+  "expression": "a flat, level stare with a tight, unsmiling mouth",
+  "face": "a strong adult face with warm medium-brown skin, a square jaw, wide cheekbones, a broad straight nose and a firm full mouth; cold pale green eyes with slit pupils under low, straight dark brows; a choppy, uneven jaw-length shag of ice-white hair with a heavy fringe swept to one side; tall tawny-grey lynx ears with long black tufts at the tips; small sharp upper fangs",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, firm bare brown arms and shoulders, a short thick tawny-grey lynx tail with a black tip",
   "mark": "",
-  "heightCm": 164,
+  "heightCm": 172,
   "clothingFamily": "skintight",
-  "clothingSubtype": "short laced jumpsuit",
-  "clothes": "a close-fitting sleeveless short jumpsuit of soft hide in wide tiger-orange and cream stripes, high round neck, laced down both sides with leaf-teal cord over narrow strips of bare skin, legs ending at the upper thigh; a leaf-teal cloth belt; elbow-length orange gloves with thick cream fur paw cuffs and open fingertips; soft leaf-teal ankle boots with cream fur tops",
+  "clothingSubtype": "laced hide jerkin and breeches",
+  "clothes": "a sleeveless night-violet hide jerkin, close-fitted and stiffened at the chest, laced up the front and down both sides with frost-blue cord, a high standing collar, arms and shoulders bare; tight night-violet hide breeches laced along the outer legs in frost blue; a wide copper-rust leather belt with a plain buckle, copper-rust leather wrist cuffs and soft night-violet hide boots to the knee",
   "palette": [
    [
-    "tiger orange",
-    "#f58220"
+    "night violet",
+    "#2e1f4a"
    ],
    [
-    "cream stripe",
-    "#fff0cc"
+    "frost blue",
+    "#a9c7e6"
    ],
    [
-    "leaf teal",
-    "#1f8a70"
+    "copper rust",
+    "#b25a2e"
    ]
   ],
-  "kit": "her own short, bright, curved claws, showing through open-fingered paw-cuffed gloves",
-  "variant": "quick pouncing claws",
-  "work": "Athletics: hauls water barrels and stacks logs in the Work Yard"
+  "kit": "her own long hooked black claws, sharp fangs and short heavy tail, no other weapon",
+  "variant": "hooked claws",
+  "work": "Survival: hunts hares and skins and scrapes hides for the camp's drying racks"
  },
  {
   "kind": "merc",

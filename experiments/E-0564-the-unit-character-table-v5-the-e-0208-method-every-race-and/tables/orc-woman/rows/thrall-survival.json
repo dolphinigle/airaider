@@ -4,44 +4,44 @@
   "group": "thrall-survival",
   "job": "Survival (top skill of a thrall)",
   "id": "thrall-survival-1",
-  "name": "Orc cliff-egg gatherer thrall",
-  "archetypeFamily": "genki",
-  "twist": "A fearless, laughing orc cliff-egg gatherer who climbs fast and brings back breakfast for all.",
-  "personality": "fearless, cheerful, energetic, generous",
-  "expression": "a wide open laugh, bright eager eyes",
-  "face": "an adult orc face with sunny green skin, a light dusting of darker green freckles over a straight nose, strong cheekbones and a broad smiling mouth with two small neat tusks; sunflower-blonde hair in a short windblown bob; lively green eyes under thick blonde brows; pointed ears",
-  "body": "athletic",
-  "bodyText": "toned, sporty climber's build, firm shoulders, strong forearms and thighs, sunny green skin",
+  "name": "Orc mushroom-forager thrall",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A bookish orc mushroom forager who knows every fungus and talks happily only about them.",
+  "personality": "shy, studious, absorbed, gentle, quietly eager",
+  "expression": "a shy, sidelong glance with a faint blush and a small hopeful smile",
+  "face": "a sweet adult orc face with cool slate-green skin, a soft heart-shaped jaw, a small rounded nose, a full lower lip, two small neat tusks just showing, pointed ears tucked under the hair, large round green eyes behind small round wire spectacles, and a messy chin-length dark teal bob with thick blunt bangs falling to the spectacle rims",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, soft strong thighs, cool slate-green skin",
   "mark": "",
-  "heightCm": 174,
+  "heightCm": 166,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a gull-grey rough linen climbing tunic with frayed cropped sleeves, belted snug at the waist with several turns of cliff-brown rope, over close cliff-brown knee trousers with sunny yellow patches; forearms, calves and feet bare",
+  "clothes": "a snug moss-brown linen tunic wrapped across the front and belted tight with a frayed loam-brown cord, sleeves torn short above the elbow, hem at the upper thigh, close moss-brown cloth-wrapped breeches bound at the calves with loam strips, a row of small loam-brown cloth pouches tied round the waist, and bare feet wrapped in rags; forearms and the line of her figure show",
   "palette": [
    [
-    "gull grey",
-    "#9ea3a3"
+    "moss brown",
+    "#6e6449"
    ],
    [
-    "cliff brown",
-    "#7b624c"
+    "loam",
+    "#4e4236"
    ],
    [
-    "sunny yellow",
-    "#c7a748"
+    "toadstool red",
+    "#a8483d"
    ]
   ],
-  "kit": "a round wicker basket of speckled seabird eggs bedded in straw",
-  "variant": "egg-gathering basket",
-  "work": "Survival: gathers wild eggs and other food for the household",
-  "disposition": "Cheerful survivor",
-  "before": "An egg gatherer who climbed sea cliffs for her village",
+  "kit": "a round wicker basket heaped with wild mushrooms",
+  "variant": "mushroom basket",
+  "work": "Survival: gathering wild mushrooms and herbs",
+  "disposition": "Shy",
+  "before": "A village forager who gathered and sold rare mushrooms",
   "clothesKind": "rags",
   "ragsCut": "fitted",
   "restraintWeight": "light",
-  "restraint": "A plain rough iron band is locked round each bare ankle, the two not joined by any chain.",
-  "jobPiece": "a basket of seabird eggs",
-  "keepsake": ""
+  "restraint": "A cuff of rough hide tied with cord sits on each wrist, the two cuffs separate with nothing joining them.",
+  "jobPiece": "a round wicker basket of wild mushrooms",
+  "keepsake": "a small carved wooden toadstool charm on a red string"
  },
  {
   "kind": "thrall",

@@ -82,39 +82,39 @@
   "group": "faith",
   "job": "Faith (Spirit fighting style)",
   "id": "faith-3",
-  "name": "Mediterranean convent abbess",
-  "archetypeFamily": "onee-san",
-  "twist": "A cheerful, warm Mediterranean abbess who keeps a generous table and comforts everyone.",
-  "personality": "warm, cheerful, teasing, motherly, capable",
-  "expression": "broad warm smile, soft amused eyes",
-  "face": "a Mediterranean face, light olive skin, dark wavy hair escaping a loose cream veil, warm brown eyes, thick dark brows, a strong straight nose, full rosy cheeks and a beauty mark by the lips",
+  "name": "Mediterranean temple guard",
+  "archetypeFamily": "blind loyalist",
+  "twist": "A devoted Mediterranean temple guard who follows her high priestess's every word without a doubt.",
+  "personality": "devoted, earnest, unquestioning, gentle, brave",
+  "expression": "a soft devoted smile, wide steady green eyes",
+  "face": "a Mediterranean face, light olive skin, a straight classical nose, full rounded lips, dark straight brows, soft dimpled cheeks and a rounded chin, clear green eyes, long dark-brown hair drawn up in a high tail bound with a trailing cobalt ribbon",
   "body": "voluptuous",
-  "bodyText": "a very full bust, wide hips, soft strong thighs; light olive arms and shoulders",
+  "bodyText": "a very full bust, wide hips, soft strong thighs; light olive bare shoulders, arms and one bare side from ribs to hip",
   "mark": "",
-  "heightCm": 167,
+  "heightCm": 171,
   "clothingFamily": "revealing",
-  "clothingSubtype": "gown with laced open sides",
-  "clothes": "a sleeveless midnight-green linen abbess's gown with a deep square neckline and peach-blossom lacing down both open sides; a wide gold-leaf cord belt, a loose cream veil over the hair, and sandals",
+  "clothingSubtype": "sleeveless chiton with side cutout",
+  "clothes": "a deep crimson linen chiton pinned at both shoulders with small bronze discs, arms bare, cinched under the bust with a crossed laurel-green cord, cut open down one side from the ribs to the hip over bare olive skin, the knee-length skirt slit to mid-thigh over pale-gold linen shorts, pale-gold-laced bronze-studded sandals",
   "palette": [
    [
-    "midnight green",
-    "#12403a"
+    "deep crimson",
+    "#8a1c2c"
    ],
    [
-    "peach blossom",
-    "#f4b4a0"
+    "laurel green",
+    "#6a8a3a"
    ],
    [
-    "gold leaf",
-    "#c8a24a"
+    "pale gold",
+    "#e8d48a"
    ]
   ],
-  "kit": "bronze relic censer on a short chain, smoking sweetly with blessed incense",
-  "variant": "relic censer",
-  "work": "Lore: barkeep who pours and serves at the company tavern",
+  "kit": "a pierced bronze reliquary lantern on a short chain glowing with warm devotional light, and a short leaf-bladed spear",
+  "variant": "reliquary lantern and short spear",
+  "work": "Lore: curator who keeps and catalogues the relics in the camp's archive hall",
   "heritage": "mediterranean",
   "skin": "olive",
-  "dress": "western"
+  "dress": "southern"
  },
  {
   "kind": "merc",

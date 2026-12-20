@@ -140,45 +140,46 @@
   "group": "thrall-survival",
   "job": "Survival (top skill of a thrall)",
   "id": "thrall-survival-4",
-  "name": "Catkin ice-fisher thrall",
-  "archetypeFamily": "stoic warrior",
-  "twist": "A tranquil catkin ice fisherman who waits for hours and takes only what is needed.",
-  "personality": "tranquil, patient, modest, strong",
-  "expression": "a calm, level gaze with a closed, peaceful mouth",
-  "face": "a white tiger face with soft charcoal stripes over the brow and cheeks, a broad white muzzle, a pink nose, full cheek ruffs, small round ears and clear blue eyes; short sleek striped fur over his crown, no head hair",
-  "body": "musclegut",
-  "bodyText": "massive musclegut furry build with big muscles and a big round belly, thick arms and broad back, pale white fur with charcoal stripes, pure white chest and belly, thick ringed tail",
+  "name": "Catkin fur-trapper thrall",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A weary catkin trapper who expects nothing from anyone and still brings in fine pelts.",
+  "personality": "weary, dry, resigned, quietly skilled",
+  "expression": "a flat, tired half-lidded look with a faint dry frown",
+  "face": "a long, lean adult serval face, warm golden fur with bold black spots and dark stripes running back over the brow, a narrow cream muzzle and chin, very tall broad ears with black backs and white spots, a slim dark nose, sharp cheekbones, long pale whiskers, tired amber eyes under heavy lids; short sleek spotted fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "tall, rangy hunk furry build, long muscular arms and legs, a firm cream-furred chest and flat belly, golden fur with black spots and stripes down the shoulders and flanks, a short black-ringed tail",
   "mark": "",
-  "heightCm": 186,
+  "heightCm": 184,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a padded blanket-blue wool jerkin without sleeves, wrapped snugly over his round belly and tied at the side with cord, close quilted-grey trousers with mismatched patches, brown fur-scrap wrist warmers and stuffed cloth boots; his thick striped arms are bare",
+  "clothes": "a long, loose patched-grey wool smock to the knees with no cape, its hood thrown back, sleeves rolled to the elbow over spotted forearms, sides slit to the hip, smoke-brown wool patches on the shoulders and hem, cinched at the waist with a dull pine-green cord; snug smoke-brown leggings tied below the knee and at the ankle with cord; bare feet",
   "palette": [
    [
-    "blanket blue",
-    "#7389a0"
+    "patched grey",
+    "#85827b"
    ],
    [
-    "quilted grey",
-    "#9c9a94"
+    "smoke brown",
+    "#5d4e42"
    ],
    [
-    "fur brown",
-    "#73594a"
+    "dull pine",
+    "#4f6050"
    ]
   ],
-  "kit": "a cord strung with silver lake fish",
-  "variant": "string of fish",
-  "work": "Survival: catches fish through the ice for the mess hall",
-  "disposition": "Serene",
-  "before": "An ice fisherman on a far northern lake",
+  "kit": "a tied bundle of thick red fox pelts",
+  "variant": "fox pelt bundle",
+  "work": "Survival: traps foxes in the woods and brings back cleaned pelts for the tannery",
+  "disposition": "Resigned",
+  "before": "A fur trapper working the northern pine woods",
   "clothesKind": "rags",
-  "ragsCut": "fitted",
+  "ragsCut": "covered",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "a string of silver fish",
-  "keepsake": ""
+  "jobPiece": "a bundle of fox pelts",
+  "keepsake": "",
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",

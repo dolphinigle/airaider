@@ -125,39 +125,40 @@
   "group": "dual-wield",
   "job": "Dual wield (Melee fighting style)",
   "id": "dual-wield-4",
-  "name": "Mediterranean twin-cleaver brawler",
-  "archetypeFamily": "bishop cynic",
-  "twist": "A scornful Mediterranean brawler with two heavy cleavers who mocks heroes and covers their retreat.",
-  "personality": "scornful, sardonic, stubborn, protective underneath",
-  "expression": "crooked sneer, one brow raised",
-  "face": "a Mediterranean face, light olive skin, a long slash scar from the left brow down to the jaw, a strong hooked nose, heavy-lidded sneering brown eyes, rough black stubble, shaggy black hair falling to the collar",
-  "body": "musclegut",
-  "bodyText": "musclegut build, thick light olive forearms and heavy shoulders, a big round firm belly",
-  "mark": "face scar: long slash from brow to jaw",
-  "heightCm": 175,
-  "bulge": "none",
-  "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "tight waistcoat over straining shirt",
-  "clothes": "fitted plum leather waistcoat with embossed leaf panels and a high elven collar, buttoned tight over a straining oat-grey linen shirt with sleeves rolled to the elbow, copper-brown buttons, snug oat-grey hose, short boots",
+  "name": "Mediterranean harbour butcher",
+  "archetypeFamily": "berserker",
+  "twist": "A calm Mediterranean harbour butcher who fights with two heavy hatchets and turns wild once battle starts.",
+  "personality": "calm, steady, patient, fierce in battle",
+  "expression": "a level, steady gaze with a faint calm smile",
+  "face": "a Mediterranean face, light olive skin, a strong high-bridged nose, heavy dark brows over steady hazel eyes, a broad square jaw under a thick short black beard, dark brown hair cropped close to the head",
+  "body": "bara",
+  "bodyText": "big bara build, broad olive chest and shoulders, sculpted abs, heavy arms, a long pale scar slanting across his bare chest",
+  "mark": "body scar: a long pale scar slanting across his bare chest",
+  "heightCm": 186,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "harness over a bare torso",
+  "clothes": "bare chest under a tar-black leather harness joined by heavy iron rings, a single butcher-red riveted hide pauldron on the left shoulder, snug iron-blue wool breeches, a wide tar-black belt with an iron buckle and nothing hanging from it, butcher-red leather bracers studded with iron, heavy black boots",
   "palette": [
    [
-    "plum leather",
-    "#5a2a4a"
+    "butcher red",
+    "#a3243b"
    ],
    [
-    "oat grey",
-    "#b8b2a0"
+    "iron blue",
+    "#3e4f6b"
    ],
    [
-    "copper",
-    "#b87333"
+    "tar black",
+    "#1c1a1a"
    ]
   ],
-  "kit": "two heavy square butcher's cleavers",
-  "variant": "twin cleavers",
-  "work": "Cooking: the camp butcher, jointing meat for the kitchen",
+  "kit": "a pair of heavy butcher's hatchets with broad iron heads and short ash hafts",
+  "variant": "twin butcher's hatchets",
+  "work": "Cooking: butchering meat and carving joints for the mess hall",
   "heritage": "mediterranean",
   "skin": "olive",
-  "dress": "elven"
+  "dress": "orcish",
+  "lowerGarment": "snug iron-blue wool breeches"
  }
 ]

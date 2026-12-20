@@ -136,43 +136,43 @@
   "group": "thrall-lore",
   "job": "Lore (top skill of a thrall)",
   "id": "thrall-lore-4",
-  "name": "Dragonkin barkeep thrall",
-  "archetypeFamily": "lazy / laid-back",
-  "twist": "A languid dragonkin barkeep who pours slowly and remembers every old tale told across her counter.",
-  "personality": "easy-going, unhurried, warm, observant",
-  "expression": "a slow, sleepy smile, eyes half closed",
-  "face": "an adult dragonkin woman's full, soft-cheeked face, sun-kissed tan skin with a few amber scales at the temples, tousled butterscotch hair in a bun that is falling down, heavy drooping curled amber-brown horns, half-closed teal eyes with slit pupils, a broad soft nose, a wide, relaxed mouth",
-  "body": "voluptuous",
-  "bodyText": "a very full bust, wide hips, soft strong thighs, rounded arms; sun-kissed tan skin, a few amber scales across the bare shoulders, a thick amber scaled tail",
+  "name": "Dragonkin chancery-clerk thrall",
+  "archetypeFamily": "ambitious",
+  "twist": "An ambitious dragonkin chancery clerk who copies every record perfectly and means to run the archive one day.",
+  "personality": "ambitious, precise, calculating, patient, proud",
+  "expression": "a thin, knowing smile with cool, measuring eyes",
+  "face": "an adult dragonkin woman's sharp oval face with light olive skin, a narrow high-bridged nose, high angled cheekbones and thin, precise lips; cool grey eyes with slit pupils under straight dark brows; long straight ink-black hair parted at the side, tucked behind one ear and falling sleek to mid-back; short straight slate horns rising up and slightly back; tiny slate scales at the temples",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle; light olive skin, a fine line of slate scales down the spine, a slim black-scaled tail",
   "mark": "",
-  "heightCm": 177,
+  "heightCm": 173,
   "clothingFamily": "revealing",
-  "clothingSubtype": "off-shoulder dress with a pinned-up skirt",
-  "clothes": "a worn-out taproom dress in faded amber wool, sagging off both shoulders with a low gathered linen neckline, full sleeves pushed to the elbows, a loosely laced ale-brown cloth corselet, a full patched skirt pinned up over one bare knee, old brown ankle boots",
+  "clothingSubtype": "open-back coat-dress",
+  "clothes": "a faded slate-blue wool clerk's coat-dress buttoned high at the front to a short standing collar, long fitted sleeves ending in frayed yellowed lace cuffs smudged with ink, the back cut open to the waist, a slim skirt to mid-calf trimmed with worn ink-black piping, scuffed black buttoned ankle boots",
   "palette": [
    [
-    "faded amber",
-    "#bd8c4c"
+    "faded slate blue",
+    "#6f8198"
    ],
    [
-    "ale brown",
-    "#6f4c36"
+    "yellowed lace",
+    "#d9cfb3"
    ],
    [
-    "linen",
-    "#d9cbac"
+    "ink black",
+    "#3d3a40"
    ]
   ],
-  "kit": "a big dented pewter ale jug",
-  "variant": "pewter ale jug",
-  "work": "Lore: barkeep, pouring ale and telling old tales in the tavern",
-  "disposition": "Unruffled",
-  "before": "A barkeep at an old crossroads tavern",
+  "kit": "a sheaf of copied deeds with blank seals and a reed pen",
+  "variant": "reed pen and deed sheaf",
+  "work": "Lore: copies and files records as the archive's scribe",
+  "disposition": "Schemer",
+  "before": "A chancery clerk copying deeds for a city court",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "a pewter ale jug",
+  "jobPiece": "a sheaf of copied deeds and a reed pen",
   "keepsake": ""
  },
  {

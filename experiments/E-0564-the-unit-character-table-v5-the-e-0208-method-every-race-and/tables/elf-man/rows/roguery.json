@@ -41,37 +41,37 @@
   "group": "roguery",
   "job": "Roguery (work skill)",
   "id": "roguery-2",
-  "name": "Elf masked Salon dancer",
-  "archetypeFamily": "masked mystery",
-  "twist": "A masked elf companion who dances with every guest and never once gives his name.",
-  "personality": "mysterious, graceful, playful, private",
-  "expression": "a faint, secret smile under the mask",
-  "face": "a fine-boned adult elf face with dusky violet-grey skin, long slender pointed ears, a raven-teal feathered mask around the eyes, glowing pink eyes, long pale lilac hair pinned to one side and falling over one shoulder, high cheekbones, a narrow chin and soft dark lips",
-  "body": "slender",
-  "bodyText": "tall and willowy, long legs, narrow waist, light dancer's muscle, smooth dusky violet-grey skin",
+  "name": "Elf Salon host",
+  "archetypeFamily": "nice guy",
+  "twist": "A warm, attentive elf Salon host who puts shy guests at ease and makes them laugh.",
+  "personality": "warm, attentive, kind, easygoing, gently funny",
+  "expression": "a wide, warm smile showing both dimples, soft crinkled eyes",
+  "face": "long pointed elf ears, fair rosy skin with flushed cheeks, a handsome oval adult face with a softly rounded jaw and a slim straight nose, deep dimples in both cheeks, gently arched light brown brows, warm grey eyes with smile lines, soft wavy light brown hair falling loose to the jaw and tucked behind one ear, clean-shaven",
+  "body": "hunk",
+  "bodyText": "tall and well built with broad shoulders, a firm chest, strong arms and a trim waist, fair rosy skin",
   "mark": "",
-  "heightCm": 179,
+  "heightCm": 186,
   "bulge": "none",
-  "clothingFamily": "skintight",
-  "clothingSubtype": "laced silk bodice-vest with close trousers",
-  "clothes": "a midnight-violet silk bodice-vest laced tight down the front to a narrow waist, sheer frost-pink sleeves gathered at the wrists, close-fitting raven-teal trousers, soft midnight-violet dancing boots to the knee, a raven-teal feathered eye mask; collarbones bare, arms showing through the sheer sleeves",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long closed wrap coat with wide sleeves",
+  "clothes": "a long lavender wool-silk wrap coat falling to the shins, crossed high over the chest to a closed collar and wrapped closed down the front, broad bell sleeves hanging past the wrists with charcoal-plum lining showing at the cuffs, a wide honey-gold sash wound twice around the waist and tied in a flat knot at the side, loose charcoal-plum trousers beneath, soft charcoal-plum ankle boots; fully covered, the coat loose over the body",
   "palette": [
    [
-    "midnight violet",
-    "#33204f"
+    "lavender",
+    "#b49ad6"
    ],
    [
-    "raven teal",
-    "#14515a"
+    "honey",
+    "#e0a74a"
    ],
    [
-    "frost pink",
-    "#efc9d6"
+    "charcoal plum",
+    "#3d2f3f"
    ]
   ],
-  "kit": "a large folding fan of frost-pink and raven-teal feathers",
-  "variant": "feathered dance fan",
-  "work": "Roguery: dancing companion of the Salon, partnering guests through the evening and keeping them intrigued"
+  "kit": "a round lacquered tea tray with a small honey-glazed teapot and two cups, and a fanned deck of playing cards painted with flowers and stars",
+  "variant": "tea tray and playing cards",
+  "work": "Roguery: hosts the Salon's guests with tea and friendly card games"
  },
  {
   "kind": "merc",

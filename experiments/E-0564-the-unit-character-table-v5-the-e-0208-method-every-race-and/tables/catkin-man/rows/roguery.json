@@ -116,37 +116,37 @@
   "group": "roguery",
   "job": "Roguery (work skill)",
   "id": "roguery-4",
-  "name": "Catkin stoic tea courtier",
-  "archetypeFamily": "stoic warrior",
-  "twist": "A quiet catkin courtier who pours tea with perfect calm and listens without judging.",
-  "personality": "quiet, calm, attentive, discreet",
-  "expression": "a composed, level gaze with a closed mouth",
-  "face": "a black panther's face, matt black fur with a softer charcoal muzzle, a heavy square jaw, a broad straight nose, strong brow, steady silver eyes, rounded ears, short sleek fur over his crown, no head hair",
+  "name": "Catkin etiquette master",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A precise, elegant catkin master of etiquette who perfects every bow and teaches Salon courtesy with care.",
+  "personality": "precise, elegant, demanding, patient, courteous",
+  "expression": "a composed, appraising look with one brow lifted and a faint approving smile",
+  "face": "a broad, handsome British-blue cat's face, dense plush slate-grey fur, a pale silver muzzle and chin, full rounded cheeks over a strong square jaw, a short broad dark-grey nose, small rounded ears set wide apart, steady deep green eyes under neat straight brows; short silver-grey hair growing out of his crown fur, combed into a crisp side parting with one smooth wave, clear of his ears",
   "body": "bara",
-  "bodyText": "huge bara furry build, very broad shoulders, massive chest, thick arms and sculpted abs, dense matt black fur with a charcoal chest, a long heavy black tail",
+  "bodyText": "bara furry build, a broad deep chest, sculpted abs, thick arms and powerful thighs; dense slate-grey fur with a pale silver furry chest, a thick plush slate-grey tail",
   "mark": "",
-  "heightCm": 189,
+  "heightCm": 190,
   "bulge": "none",
   "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "fitted brocade jacket",
-  "clothes": "a fitted slate brocade jacket with a low standing collar, fastened down one side with pale jade clasps and drawn tight across his chest and upper arms, long sleeves turned back in pale jade silk cuffs, a flat dark cherry waist sash, straight fitted dark cherry trousers, plain black cloth shoes",
+  "clothingSubtype": "tailored long court coat",
+  "clothes": "a forest-green long court coat cut close over his broad chest and narrow waist, buttoned high with a row of old-gold buttons, flaring into stiff knee-length skirts with deep old-gold-embroidered cuffs, over a carnation-pink silk waistcoat and a neatly folded carnation-pink cravat at the throat; fitted forest-green breeches buckled at the knee, white silk stockings and polished black buckled shoes",
   "palette": [
    [
-    "slate brocade",
-    "#4f5f73"
+    "forest green",
+    "#24563f"
    ],
    [
-    "pale jade",
-    "#bfe0cb"
+    "old gold",
+    "#c39a45"
    ],
    [
-    "dark cherry",
-    "#611c2c"
+    "carnation pink",
+    "#e98aa0"
    ]
   ],
-  "kit": "a pale jade porcelain teapot with matching small cups on a dark lacquered tray",
-  "variant": "porcelain tea set",
-  "work": "roguery: a courtier of the Salon, serving tea and hearing guests' confidences"
+  "kit": "a silver-tipped ebony walking cane and a pair of white kid gloves",
+  "variant": "silver-tipped walking cane",
+  "work": "Roguery: teaches courtly etiquette, bows and Salon manners to the courtiers"
  },
  {
   "kind": "merc",

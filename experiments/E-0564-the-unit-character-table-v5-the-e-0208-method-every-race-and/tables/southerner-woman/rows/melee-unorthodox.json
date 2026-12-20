@@ -4,38 +4,38 @@
   "group": "melee-unorthodox",
   "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
   "id": "melee-unorthodox-1",
-  "name": "Indian chai-kettle brawler",
-  "archetypeFamily": "joker",
-  "twist": "A clowning Indian chai-stall cook who fights with a heavy brass kettle on a chain and laughs through every brawl.",
-  "personality": "playful, loud, warm, quick-witted, generous",
-  "expression": "a wide, mischievous grin",
-  "face": "an Indian face, tanned warm-brown skin, a long glossy black braid over one shoulder, bright brown eyes, full cheeks with deep laugh dimples, a straight nose, small gold hoop earrings",
+  "name": "Indian war-fan dancer",
+  "archetypeFamily": "idol / diva",
+  "twist": "A dazzling Indian stage dancer who fights with steel-ribbed fan blades and never loses her smile.",
+  "personality": "radiant, proud, graceful, showy, warm",
+  "expression": "a brilliant stage smile, one brow lifted",
+  "face": "an Indian face, rich brown skin, large heavy-lidded dark eyes lined thick with kohl, a fine straight nose, a sharp elegant jaw, full dark-rose lips, gold ear cuffs climbing both ears, very long glossy black hair in one thick braid to the hips wound with gold ornaments",
   "body": "curvy",
-  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, tanned brown forearms and throat",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; rich brown bare arms, collarbones and one long leg",
   "mark": "",
-  "heightCm": 163,
-  "clothingFamily": "uniform, plain",
-  "clothingSubtype": "cook's coat",
-  "clothes": "a long chilli-red cotton cook's kurta with rolled sleeves and a high side slit, a lime half-apron knotted at the hip, cocoa-brown churidar trousers, worn leather sandals",
+  "heightCm": 166,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "dance gown with a cleavage window and thigh slit",
+  "clothes": "fitted mango silk dance gown with a high collar and a keyhole cleavage window, sleeveless, the bodice close to the waist, a full knife-pleated skirt to the ankle slit to mid-thigh on one side, a broad ruby border along every hem, a smoke-violet silk sash knotted at the hip, gold arm cuffs, bare feet with a gold toe ring",
   "palette": [
    [
-    "chilli red",
-    "#c0262d"
+    "mango",
+    "#f39c2a"
    ],
    [
-    "lime",
-    "#b5cc3a"
+    "ruby",
+    "#9b1238"
    ],
    [
-    "cocoa",
-    "#5a3a2a"
+    "smoke violet",
+    "#6c5b86"
    ]
   ],
-  "kit": "a heavy brass chai kettle on a long iron chain, a small clay cup at her belt",
-  "variant": "chained brass kettle",
-  "work": "Cooking: brews spiced tea and fries snacks for the mess hall",
+  "kit": "two folding war fans with steel ribs and razor-edged steel tips, their leaves of mango and ruby silk",
+  "variant": "twin steel war fans",
+  "work": "Artistry: dances for the camp's evening shows",
   "heritage": "indian",
-  "skin": "tanned",
+  "skin": "brown",
   "dress": "southern"
  },
  {

@@ -16,19 +16,19 @@
   "heightCm": 178,
   "clothingFamily": "revealing",
   "clothingSubtype": "open greatcoat over a low-cut dress",
-  "clothes": "a floor-length dark sable fur greatcoat worn open over a deep turquoise velvet dress with a low square neckline, a fitted waist and a side slit to mid-thigh, salt-white satin piping and long white gloves, a rounded sable fur hat, heeled dark boots; collarbones, cleavage and one thigh show",
+  "clothes": "a floor-length silver-fox fur greatcoat worn open over a deep garnet velvet dress with a low square neckline, a fitted waist and a side slit to mid-thigh, pale-gold satin piping and long pale-gold gloves, a rounded silver-fox fur hat, heeled dark boots; collarbones, cleavage and one thigh show",
   "palette": [
    [
-    "salt white",
-    "#eef0ee"
+    "silver fox",
+    "#b9b8b4"
    ],
    [
-    "sable",
-    "#4a3428"
+    "garnet",
+    "#8a1c3a"
    ],
    [
-    "deep turquoise",
-    "#0b7f93"
+    "pale gold",
+    "#e3c98a"
    ]
   ],
   "kit": "a pair of silver merchant's hand scales and a small carved casket of white salt crystals",
@@ -121,39 +121,39 @@
   "group": "negotiation",
   "job": "Negotiation (work skill)",
   "id": "negotiation-4",
-  "name": "Slavic honey seller",
+  "name": "Nordic army wool buyer",
   "archetypeFamily": "airhead",
-  "twist": "A cheerful, forgetful Slavic honey seller who gives away samples until the jars are nearly empty.",
-  "personality": "cheerful, generous, forgetful, trusting",
-  "expression": "a bright open smile, eyes wide and a little dreamy",
-  "face": "a Slavic face with light golden-tanned skin, broad soft cheekbones, a rounded nose, dimples and a full smiling mouth, round hazel-green eyes with long lashes, loose honey-brown curls to the middle of the back with small lavender flowers tucked in",
+  "twist": "A sunny, dreamy Nordic army buyer who bargains for wool and grain with a warm, easy smile.",
+  "personality": "sunny, dreamy, warm, easy-going, kind",
+  "expression": "a soft, dreamy smile with half-lowered eyes",
+  "face": "a Nordic face with fair, rosy skin and a light spray of freckles over the nose and cheeks, broad high cheekbones, a short straight nose, a softly rounded jaw and a wide, sweet mouth; pale grey-green eyes with fair lashes; long loose strawberry-blond waves past the shoulders with a soft side fringe sweeping over one brow",
   "body": "voluptuous",
-  "bodyText": "soft and lush, a very full bust, a smooth soft waist, wide hips, plump strong thighs, light golden-tanned skin",
+  "bodyText": "a very full bust, wide hips and soft strong thighs; fair, rosy freckled skin at her throat and hands",
   "mark": "",
-  "heightCm": 169,
-  "clothingFamily": "revealing",
-  "clothingSubtype": "one-shouldered dress with side cutouts",
-  "clothes": "a light lavender linen market dress draped over one shoulder and gathered at the bust, wide cutouts baring both sides of the waist, a loose calf-length skirt, a fringed honey-yellow scarf knotted around the hips, olive green hem bands, flat olive leather sandals; one shoulder, both arms and the waist are bare",
+  "heightCm": 171,
+  "clothingFamily": "military",
+  "clothingSubtype": "regimental quartermaster's jacket open at the collar over a full skirt",
+  "clothes": "a short slate-navy wool quartermaster's jacket cut to the waist with rows of mustard frogging across the front and mustard cuffs, fitted at the waist and open at the collar over a cream linen blouse with a modest scooped neck, a full heather-rose wool skirt to mid-calf gathered at the waist, dark navy laced leather boots; throat and collarbones show",
   "palette": [
    [
-    "honey",
-    "#e9a520"
+    "slate navy",
+    "#2f3e5c"
    ],
    [
-    "lavender",
-    "#c4b0e3"
+    "mustard",
+    "#d9b13b"
    ],
    [
-    "olive",
-    "#6f7230"
+    "heather rose",
+    "#c47a92"
    ]
   ],
-  "kit": "a shallow wicker tray of unlabelled glass honey jars and a carved wooden honey dipper",
-  "variant": "honey jars",
-  "work": "Negotiation: trader, sells honey and wins buyers over with free tastes",
-  "heritage": "slavic",
-  "skin": "tanned",
-  "dress": "southern"
+  "kit": "a bundle of wool sample swatches tied with cord and a fat leather coin purse",
+  "variant": "wool swatches",
+  "work": "Negotiation: buys wool and grain for the company stores",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern"
  },
  {
   "kind": "merc",

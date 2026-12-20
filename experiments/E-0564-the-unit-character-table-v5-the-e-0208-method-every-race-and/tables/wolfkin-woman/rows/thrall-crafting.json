@@ -48,44 +48,44 @@
   "group": "thrall-crafting",
   "job": "Crafting (top skill of a thrall)",
   "id": "thrall-crafting-2",
-  "name": "Wolfkin spoon-carver thrall",
-  "archetypeFamily": "sweetheart",
-  "twist": "A gentle wolfkin spoon carver who joined the household willingly and carves for everyone at its table.",
-  "personality": "gentle, generous, devoted, quietly firm",
-  "expression": "a soft, warm smile with kind, steady eyes",
-  "face": "light olive skin with a rosy warmth on the cheeks, a soft oval adult face with a rounded nose, full lips and gently arched brows; deep brown eyes; long milk-brown hair in a loose braid with wisps at the temples; fawn wolf ears with cream inner fur, tipped slightly outward",
-  "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, light olive skin, a soft fawn wolf tail",
+  "name": "Wolfkin toymaker thrall",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A shut-in wolfkin toymaker who builds clever wooden puzzles and talks happily only about them.",
+  "personality": "shy, absorbed, clever, quietly cheerful",
+  "expression": "a shy downward glance with a small, pleased half-smile",
+  "face": "a grown woman's narrow face with pale skin and light freckles across the nose and cheeks, a small straight nose, a softly pointed chin and a closed mouth with a fuller upper lip; wide sleepy violet eyes half hidden by a heavy uneven fringe; messy shoulder-length ash-brown hair sticking out at the ends; ash-brown wolf ears turned slightly down",
+  "body": "slender",
+  "bodyText": "tall and willowy, with long legs, a narrow waist and light muscle, pale freckled skin on the collarbones and forearms; a bushy ash-brown wolf tail",
   "mark": "",
-  "heightCm": 160,
+  "heightCm": 171,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a soft moss-grey peasant smock-dress falling loose to mid-calf, a square beech-tan yoke, full sleeves gathered at the wrists, hand-darned patches along the frayed hem, simple cloth shoes",
+  "clothes": "an oversized faded-mustard sackcloth smock to mid-thigh, hood down, patched all over with mismatched squares of pale pine-cream and dull indigo cloth, its wide neck slipping to show the collarbones and its frayed sleeves falling past the knuckles; loose dull indigo trousers rolled at the ankle; scuffed wooden-soled sandals",
   "palette": [
    [
-    "moss grey",
-    "#8c927c"
+    "faded mustard",
+    "#b9a160"
    ],
    [
-    "beech",
-    "#c7a67a"
+    "pine shaving",
+    "#d2bf98"
    ],
    [
-    "faded rose",
-    "#bf8d8b"
+    "dull indigo",
+    "#4f5875"
    ]
   ],
-  "kit": "a half-carved wooden spoon",
-  "variant": "carved spoon",
-  "work": "Crafting: carves spoons, bowls and other woodenware in the workshop",
-  "disposition": "Willing",
-  "before": "A village spoon carver who sold at fairs",
+  "kit": "a small wooden puzzle box of interlocking sliding blocks",
+  "variant": "puzzle box",
+  "work": "Crafting: carves wooden puzzles and toys in the workshop",
+  "disposition": "Shy",
+  "before": "A toymaker who sold wooden puzzles from her back room",
   "clothesKind": "rags",
   "ragsCut": "covered",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "a half-carved wooden spoon",
-  "keepsake": "a faded rose handkerchief embroidered with small flowers, tucked into one sleeve cuff"
+  "jobPiece": "wooden puzzle box",
+  "keepsake": ""
  },
  {
   "kind": "thrall",

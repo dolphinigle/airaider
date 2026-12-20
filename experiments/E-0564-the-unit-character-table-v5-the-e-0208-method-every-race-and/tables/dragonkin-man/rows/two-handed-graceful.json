@@ -4,74 +4,74 @@
   "group": "two-handed-graceful",
   "job": "Two-handed graceful (Melee fighting style)",
   "id": "two-handed-graceful-1",
-  "name": "Dragonkin penitent longswordsman",
-  "archetypeFamily": "penitent",
-  "twist": "A remorseful dragonkin swordsman who once killed for a tyrant and now guards the roads for free.",
-  "personality": "remorseful, humble, protective, quiet",
-  "expression": "sorrowful, gentle, eyes slightly lowered",
-  "face": "a handsome dragon face with matt ash-grey scales and a white lower jaw, a long straight snout, strong cheekbones, one swept-back dark grey horn and the other cut off flat at the root, long grey hair growing from his crown and tied low at the nape with a few loose strands by the cheek, sorrowful deep-set blue eyes",
+  "name": "Dragonkin zweihander knight",
+  "archetypeFamily": "gentleman",
+  "twist": "A courteous dragonkin knight who duels with a zweihander and turns frightening only when angered.",
+  "personality": "courteous, composed, honourable, quietly dangerous",
+  "expression": "a polite, gentle half-smile with steady, watchful eyes",
+  "face": "a handsome adult dragon face with polished steel-blue scales and a pale grey lower jaw and throat, a long straight refined snout, a clean sharp jawline, a smooth brow ridge, elegant slate horns swept back in a long graceful curve, a short neat frill of fin-like spines behind each jaw, calm violet eyes with slit pupils; no head hair: smooth scales over his crown between the horns",
   "body": "hunk",
-  "bodyText": "tall, muscular anthro dragon build, matt ash-grey scales all over, a smooth white scaled chest and belly with defined abs, broad shoulders, a narrow waist, a long heavy grey tail",
+  "bodyText": "tall hunk build, broad shoulders, firm chest and arms, a trim waist, steel-blue scales all over, pale grey scaled chest and belly, a long tapering tail",
   "mark": "",
-  "heightCm": 189,
+  "heightCm": 191,
   "bulge": "none",
-  "clothingFamily": "revealing",
-  "clothingSubtype": "robe dropped to the waist, bare torso",
-  "clothes": "plain ash-white robe dropped off both shoulders and hanging from the waist, scaled chest, back and arms bare, deep navy pleated hakama, thick hemp rope belt knotted at the side, simple straw sandals",
+  "clothingFamily": "armored",
+  "clothingSubtype": "full plate, fluted, under a surcoat",
+  "clothes": "polished fluted steel plate with a ridged breastplate, rounded pauldrons, articulated gauntlets and greaves, worn under a sleeveless deep teal-blue velvet surcoat open at the sides and edged in pale gold braid, a slim dark chestnut leather sword belt at the waist, chestnut-lined steel sabatons",
   "palette": [
    [
-    "ash white",
-    "#dedad2"
+    "deep teal-blue",
+    "#0f5f8a"
    ],
    [
-    "deep navy",
-    "#1b2440"
+    "pale gold",
+    "#f0d98a"
    ],
    [
-    "hemp",
-    "#b39b6c"
+    "dark chestnut",
+    "#3a2218"
    ]
   ],
-  "kit": "a long plain executioner's longsword with a broad straight blade, a squared-off tip and a hemp-wrapped two-hand grip",
-  "variant": "executioner's longsword",
-  "work": "doctor: washes and dresses patients' wounds in the infirmary"
+  "kit": "a long two-handed zweihander with a wavy-free straight blade, side rings at the guard, a dark chestnut leather ricasso wrap and a pale gold pommel",
+  "variant": "zweihander",
+  "work": "Negotiation: brokers contracts and prices for the company with visiting traders"
  },
  {
   "kind": "merc",
   "group": "two-handed-graceful",
   "job": "Two-handed graceful (Melee fighting style)",
   "id": "two-handed-graceful-2",
-  "name": "Dragonkin masked crescent-glaive dancer",
-  "archetypeFamily": "masked mystery",
-  "twist": "A masked dragonkin who fights with a long crescent glaive and speaks only through small bows.",
-  "personality": "silent, courteous, graceful, secretive",
-  "expression": "unreadable behind the mask, a calm closed mouth",
-  "face": "glossy black scales, a polished gold dragon mask covering his brow, eyes and upper snout, a faint red glow in its narrow eye slits, a sleek black jaw and deep red throat showing below it, long elegant S-curved black horns, no head hair: smooth scales over his crown",
+  "name": "Dragonkin nodachi samurai",
+  "archetypeFamily": "cool guy",
+  "twist": "A cool, unhurried dragonkin samurai who draws his long nodachi with perfect grace and an easy half-smile.",
+  "personality": "cool, unhurried, self-assured, quietly amused",
+  "expression": "an easy, lopsided half-smile under lowered lids",
+  "face": "a striking adult dragon face with lustrous pearl-white scales and a soft grey lower jaw and throat, a slim tapered snout, fine high cheek ridges with a faint blush-pink sheen, long branching antler-like horns in pale gold, long glossy black hair growing from his crown between the horns and tied in a high tail with a plum cord that falls down his back, dark near-black eyes with slit pupils",
   "body": "hunk",
-  "bodyText": "tall, muscular anthro dragon build with long limbs, glossy black scales all over, a deep red scaled chest and belly, broad shoulders, a long slim black tail",
+  "bodyText": "lithe hunk build, broad shoulders, defined arms and abs, pearl-white scales all over, soft grey scaled chest and belly, a long slender tail",
   "mark": "",
-  "heightCm": 192,
+  "heightCm": 187,
   "bulge": "none",
-  "clothingFamily": "non-revealing, plain",
-  "clothingSubtype": "layered court robes",
-  "clothes": "layered floor-length dark maroon robes with wide hanging sleeves, a high crossed sea-jade under-collar, a wide sea-jade sash edged in gold, black cloth gloves, soft black boots, only the jaw, throat and tail showing",
+  "clothingFamily": "armored",
+  "clothingSubtype": "samurai armour, lamellar over hakama",
+  "clothes": "a plum-black lacquered lamellar cuirass laced in cherry-blossom pink cord, broad matching shoulder guards, bare scaled upper arms, plum lacquered forearm guards, a cherry-blossom ash obi knotted at the waist, wide loose sage-teal hakama to the ankle, black split-toe sandals",
   "palette": [
    [
-    "dark maroon",
-    "#4f1527"
+    "cherry-blossom ash",
+    "#d8a8b0"
    ],
    [
-    "mask gold",
-    "#d6a936"
+    "lacquer plum",
+    "#3a2a3e"
    ],
    [
-    "sea jade",
-    "#5f9c94"
+    "sage teal",
+    "#5f9e8f"
    ]
   ],
-  "kit": "a long glaive with a crescent moon blade, a dark maroon shaft and a short sea-jade silk tassel",
-  "variant": "crescent moon glaive",
-  "work": "artistry: performs silent masked dances for the company"
+  "kit": "a very long nodachi with a gently curved blade, a plain round iron guard and a long plum-corded grip, in a black lacquered scabbard",
+  "variant": "nodachi",
+  "work": "Lore: curates the company's archive of old maps, scrolls and trophies"
  },
  {
   "kind": "merc",

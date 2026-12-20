@@ -43,38 +43,38 @@
   "group": "cooking",
   "job": "Cooking (work skill)",
   "id": "cooking-2",
-  "name": "Island shore-grill cook",
-  "archetypeFamily": "onee-san",
-  "twist": "A warm, teasing Island cook who runs the shore grill and looks after the whole mess.",
-  "personality": "warm, teasing, capable, generous",
-  "expression": "knowing, teasing smile",
-  "face": "a Polynesian islander face, rich brown skin, long black waves with a red hibiscus behind one ear, dark eyes, high wide cheekbones, a broad soft nose, a wide generous mouth",
-  "body": "voluptuous",
-  "bodyText": "a very full bust, wide hips, soft strong thighs, smooth rich brown arms and shoulders",
+  "name": "Island earth-oven cook",
+  "archetypeFamily": "genki",
+  "twist": "A bright, tireless Island earth-oven cook who digs out roast pork and yams with a cheer.",
+  "personality": "cheerful, tireless, loud, generous",
+  "expression": "a big laughing grin, cheeks lifted",
+  "face": "a Polynesian islander face, warm sun-tanned skin, a strong square jaw softened by deep dimples, wide-set bright brown eyes under thick straight brows, a short wide nose, full lips; sun-streaked dark brown hair piled into a high messy bun pinned with a carved wooden stick, loose strands at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; sun-tanned bare arms, shoulders and midriff",
   "mark": "",
-  "heightCm": 172,
-  "clothingFamily": "revealing",
-  "clothingSubtype": "cleavage window",
-  "clothes": "lime cotton blouse with a low laced neckline open over the cleavage, short puffed sleeves, ankle-length tiered rust-brown skirt, powder-blue waist apron tied at the hip, bare feet with shell anklets",
+  "heightCm": 166,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "band top under an open sleeveless jacket",
+  "clothes": "open sleeveless ember-red canvas cook's jacket with rolled armholes worn loose over a snug leaf-green band top, bare midriff, low-slung coconut-brown wrap shorts tied at one hip with a knotted cord, bare legs, woven sandals",
   "palette": [
    [
-    "lime",
-    "#b5d33d"
+    "banana leaf",
+    "#4f9a3b"
    ],
    [
-    "rust brown",
-    "#8b4513"
+    "ember red",
+    "#c8412c"
    ],
    [
-    "powder blue",
-    "#a7c7e7"
+    "coconut husk",
+    "#8b6b45"
    ]
   ],
-  "kit": "a long two-pronged iron grill fork and a banana-leaf serving platter",
-  "variant": "grill fork and platter",
-  "work": "Cooking: runs the mess hall's grill and serves the evening meal",
+  "kit": "long wooden fire tongs and a stack of banana-leaf food bundles tied with twine",
+  "variant": "earth-oven tongs and leaf bundles",
+  "work": "Cooking: roasts pork and yams in the mess hall's earth oven",
   "heritage": "beach",
-  "skin": "brown",
+  "skin": "tanned",
   "dress": "southern"
  },
  {
@@ -160,36 +160,36 @@
   "group": "cooking",
   "job": "Cooking (work skill)",
   "id": "cooking-5",
-  "name": "Mediterranean tavern roast cook",
-  "archetypeFamily": "lusty",
-  "twist": "A frank, flushed Mediterranean tavern cook who roasts lamb and flirts with every guest.",
-  "personality": "frank, merry, bold, flirtatious",
-  "expression": "flushed cheeks, bold half-lidded grin",
-  "face": "a Mediterranean face, light olive skin flushed pink, wild dark curls tumbling loose, warm brown eyes, thick dark brows, a strong Roman nose, full red lips",
-  "body": "curvy",
-  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth light olive shoulders and arms",
+  "name": "Mediterranean pastry cook",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A haughty Mediterranean pastry cook who bakes honey cakes fit for a doge and expects applause.",
+  "personality": "proud, refined, demanding, secretly pleased by praise",
+  "expression": "a cool, satisfied half-smile, chin raised",
+  "face": "a Mediterranean face, light olive skin, heavy-lidded almond amber-brown eyes, strong dark winged brows, a straight elegant nose, full rose lips with a small beauty mark above the corner; glossy chestnut curls pinned high in an elaborate updo with a honey-gold ribbon",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs; light olive throat and hands",
   "mark": "",
-  "heightCm": 168,
-  "clothingFamily": "revealing",
-  "clothingSubtype": "off-shoulder blouse with laced bodice",
-  "clothes": "sage-green peasant blouse pulled off both shoulders, aubergine laced corset bodice, tangerine skirt hitched to the knee at one side over fitted aubergine breeches, low leather boots",
+  "heightCm": 171,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted gown with apron",
+  "clothes": "fitted apricot silk gown with a square neckline and tight long sleeves cut close to the arm, the bodice seamed snug to the waist and the skirt falling to the ankle, a cocoa-brown linen apron edged in cocoa lace tied with a honey-gold bow at the back, soft cocoa leather slippers",
   "palette": [
    [
-    "aubergine",
-    "#4b2c4f"
+    "apricot",
+    "#f2a56b"
    ],
    [
-    "tangerine",
-    "#f39c3d"
+    "cocoa",
+    "#4e3027"
    ],
    [
-    "sage",
-    "#a3b18a"
+    "honey",
+    "#e6b84a"
    ]
   ],
-  "kit": "a deep iron roasting pan of herbed lamb, a long carving fork and a clay wine jug",
-  "variant": "roasting pan and fork",
-  "work": "Cooking: roasts the meat for the mess hall in the kitchen",
+  "kit": "a fluted copper pastry mould and a cloth piping cone",
+  "variant": "pastry mould and piping cone",
+  "work": "Cooking: bakes honey cakes and pastries for the mess hall",
   "heritage": "mediterranean",
   "skin": "olive",
   "dress": "western"

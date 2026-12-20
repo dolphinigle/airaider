@@ -150,48 +150,49 @@
   "group": "thrall-animal-handling",
   "job": "Animal Handling (top skill of a thrall)",
   "id": "thrall-animal-handling-4",
-  "name": "European hound-master thrall",
-  "archetypeFamily": "heartless sellsword",
-  "twist": "An icy European hound master who once tracked runaways for coin and feels no regret.",
-  "personality": "cold, precise, unsentimental, watchful",
-  "expression": "a flat, icy stare, lips closed and unmoved",
-  "face": "a European face, adult and lean, pale fair skin; short black hair brushed back from a sharp widow's peak, clean-shaven; icy blue eyes under low straight brows, hollow cheeks, high cheekbones, a narrow straight nose",
-  "body": "hunk",
-  "bodyText": "tall hunk build with square shoulders, a firm chest, a tight waist and long strong legs, pale fair skin",
+  "name": "European master-shearer thrall",
+  "archetypeFamily": "craftsman",
+  "twist": "A proud European master shearer who takes every fleece off whole and works with steady care.",
+  "personality": "proud, patient, careful, hardworking",
+  "expression": "a focused, steady look with a quiet proud set to the mouth",
+  "face": "a European face, fair weathered skin with freckles across the nose, honey-brown hair tied back in a short low tail, a short trimmed honey-brown beard, grey eyes deep-set under a strong brow, a straight nose, a firm wide mouth",
+  "body": "bara",
+  "bodyText": "sculpted heavy muscle, a broad deep chest and defined abs, thick shoulders and arms, fair weathered skin with freckled forearms",
   "mark": "",
   "heightCm": 183,
   "bulge": "none",
   "clothingFamily": "skintight",
-  "clothingSubtype": "laced hide suit",
-  "clothes": "a close-fitted olive-black hide suit laced up the front and down the outer thighs, cut tight to the chest, waist and legs, with a high stiff collar, worn-brown patches on the elbows and ribs and tarnished pewter eyelets; scuffed worn-brown riding boots to the knee",
+  "clothingSubtype": "laced hide jerkin and breeches",
+  "clothes": "a scuffed worn-tan sleeveless hide jerkin laced tight up both sides, the lacing showing strips of bare ribs and waist, snug over his broad chest, its hem patched with faded juniper-green cloth, tight darker tan hide breeches with juniper-green patches on both knees, fleece-white wool tufts caught in the seams, scuffed hide ankle boots",
   "palette": [
    [
-    "olive black",
-    "#3f4233"
+    "worn saddle tan",
+    "#9a6f45"
    ],
    [
-    "worn brown",
-    "#74583f"
+    "faded juniper",
+    "#5b7064"
    ],
    [
-    "pewter",
-    "#8d8f8e"
+    "fleece white",
+    "#d9d0bc"
    ]
   ],
-  "kit": "a bundle of plaited dog leads with pewter clips",
-  "variant": "dog leads",
-  "work": "Animal Handling: feeds, grooms and trains the hounds in the kennels",
+  "kit": "a pair of iron sheep shears",
+  "variant": "sheep shears",
+  "work": "Animal Handling: shears the sheep in the pens and rolls each fleece for the store",
   "heritage": "european",
   "skin": "fair",
   "dress": "western",
-  "disposition": "Cold",
-  "before": "A hound master who tracked runaways for coin",
+  "disposition": "Earnest worker",
+  "before": "A master shearer on a great wool estate",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "middle",
-  "restraint": "A dark iron manacle on each wrist, joined by a short iron chain, and a hinged iron collar closed over the suit's high collar, its front smooth and plain all the way round.",
-  "jobPiece": "a bundle of dog leads",
-  "keepsake": "a slim pewter dog whistle on a cord at the chest"
+  "restraint": "A length of coarse rope is tied round each ankle with a short slack span between them, and a rough dark riveted iron collar circles his neck, a short iron chain hanging from its front.",
+  "jobPiece": "a pair of iron sheep shears",
+  "keepsake": "",
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",

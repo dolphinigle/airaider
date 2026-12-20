@@ -86,37 +86,37 @@
   "group": "crossbow",
   "job": "Crossbow (Ranged fighting style)",
   "id": "crossbow-3",
-  "name": "Nordic gatekeeper crossbowman",
-  "archetypeFamily": "nice guy",
-  "twist": "A friendly Nordic gatekeeper who keeps watch with his crossbow and knows everyone who passes.",
-  "personality": "friendly, dependable, patient, good-humoured",
-  "expression": "open, welcoming smile with crinkled eyes",
-  "face": "a Nordic face with rosy fair skin, a broad rounded nose, full ruddy cheeks and light freckles; friendly blue eyes under bushy light red brows; short light red hair showing beneath a kettle helm, a big soft light red beard",
-  "body": "bear",
-  "bodyText": "broad, heavy bear build with a solid round belly, thick arms and a wide back, rosy fair skin, thick light red hair over chest and belly",
+  "name": "Nordic arbalest wall-guard",
+  "archetypeFamily": "lazy slacker",
+  "twist": "A lazy, easygoing Nordic crossbowman who loafs on the wall yet never misses a shot.",
+  "personality": "easygoing, unhurried, good-humoured, quietly sharp",
+  "expression": "a drowsy half-lidded grin",
+  "face": "a Nordic face with ruddy, weather-reddened skin, broad high cheekbones, a broad flat-bridged nose and a heavy rounded jaw; drowsy green eyes under thick copper-red brows, laugh lines at their corners; flame-red hair in a messy, uncombed shag over the brow and ears, a scruffy full flame-red beard",
+  "body": "musclegut",
+  "bodyText": "big strong shoulders and thick arms over a round, firm belly, ruddy weathered skin under thick flame-red chest and belly hair",
   "mark": "",
-  "heightCm": 183,
+  "heightCm": 186,
   "bulge": "none",
   "clothingFamily": "armored",
-  "clothingSubtype": "mail over a gambeson",
-  "clothes": "a short-sleeved steel mail shirt sitting round over his big shoulders and belly, a thick quilted yellow gambeson showing at the sleeves and below the hem to mid-thigh, a warm red wool hood lying around his neck, a broad brown belt, loose brown wool trousers, sturdy turned-down boots and a plain wide-brimmed steel kettle helm",
+  "clothingSubtype": "brigandine jack, half-buckled",
+  "clothes": "a loose sleeveless brigandine jack of faded-brick canvas riveted with weathered steel plates, only the top two buckles fastened so it hangs open over his round belly and hairy chest, a honey-brown linen shirt beneath with its sleeves rolled above the elbows, a wide brown leather belt with a bolt case, loose dark grey wool trousers tucked into scuffed brown leather boots, a weathered steel gorget at the throat",
   "palette": [
    [
-    "gambeson yellow",
-    "#e2c04a"
+    "weathered steel",
+    "#8e969c"
    ],
    [
-    "kettle steel",
-    "#8f979d"
+    "honey ale",
+    "#c99a3f"
    ],
    [
-    "warm red",
-    "#b2453a"
+    "faded brick",
+    "#a5533f"
    ]
   ],
-  "kit": "a sturdy plain ash-wood crossbow with an iron foot stirrup, a hide quiver of bolts on his belt",
-  "variant": "stirrup crossbow",
-  "work": "Nature: gardener, growing beans, onions and herbs in the farm's garden",
+  "kit": "a heavy steel-limbed arbalest with a goat's-foot lever and a leather case of thick bolts",
+  "variant": "heavy arbalest with goat's-foot lever",
+  "work": "Survival: catches fish with net and line for the camp kitchen",
   "heritage": "nordic",
   "skin": "fair",
   "dress": "northern",

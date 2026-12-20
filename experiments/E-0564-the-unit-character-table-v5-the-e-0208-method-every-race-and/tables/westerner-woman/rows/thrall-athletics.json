@@ -4,47 +4,47 @@
   "group": "thrall-athletics",
   "job": "Athletics (top skill of a thrall)",
   "id": "thrall-athletics-1",
-  "name": "Roman aqueduct-hauler thrall",
-  "archetypeFamily": "onee-san",
-  "twist": "A calm Roman aqueduct hauler who steadies the rope crew and teases them through hard days.",
-  "personality": "calm, warm, teasing, dependable",
-  "expression": "a relaxed, knowing half-smile",
-  "face": "a Roman face, an adult woman with warm fair skin, a high-bridged straight nose, full lips and a soft rounded jaw; soft hazel eyes under level dark brows; wavy chestnut hair in a loose bun at the nape, a few waves falling by her cheeks",
+  "name": "European shield-bearer thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A weary, steady European former shield-bearer who stacks the camp's logs quietly and rarely lifts her gaze.",
+  "personality": "weary, steady, quiet, dutiful, withdrawn",
+  "expression": "a lowered, distant gaze with a still, closed mouth",
+  "face": "a European face, a handsome grown woman with fair skin, a broad clean jaw, a straight strong nose, full lips and low level brows; quiet grey eyes under heavy lids; dark-gold hair in a long loose braid over one shoulder, a few strands slipping free at the temple; an old burn scar running down her left cheek and along the jaw",
   "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm rope-hauler's arms, warm fair skin on her shoulders, arms and legs",
-  "mark": "",
-  "heightCm": 171,
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a water-stained draped linen tunic in pale linen and water grey, sleeveless and pinned at both shoulders, its loose front falling low to show cleavage, a thick rope girdle at the waist, the skirt tucked up above the knees on a faded teal cloth strip, flat rope sandals",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, with strong shoulders and arms from years of carrying a shield; fair skin on her bare arms",
+  "mark": "face scar: an old burn scar down her left cheek and jaw",
+  "heightCm": 170,
+  "clothingFamily": "armored",
+  "clothingSubtype": "riveted brigandine vest over a sleeveless shirt",
+  "clothes": "a dented faded-oxblood brigandine vest, cloth-covered and riveted with rows of dull iron studs, closed snug from collarbone to hip with rough hide side straps, over a faded washed-blue linen shirt with the sleeves torn off at the shoulder, fitted dull grey wool breeches, a worn hide belt with nothing hanging from it and scuffed hide boots to the calf; arms bare",
   "palette": [
    [
-    "water grey",
-    "#8b979a"
+    "faded oxblood",
+    "#7a4440"
    ],
    [
-    "linen",
-    "#cfc3a8"
+    "dull iron",
+    "#6e7072"
    ],
    [
-    "faded teal",
-    "#5d8583"
+    "washed blue",
+    "#7f93a6"
    ]
   ],
-  "kit": "a thick coil of hemp hauling rope",
-  "variant": "hauling rope",
-  "work": "Athletics: hauls water and heavy loads by rope in the Work Yard",
-  "heritage": "roman",
+  "kit": "a heavy iron log hook with a worn ash-wood handle",
+  "variant": "iron log hook",
+  "work": "Athletics: stacks split logs into the Work Yard's woodpiles",
+  "heritage": "european",
   "skin": "fair",
   "dress": "western",
-  "disposition": "Unruffled",
-  "before": "A rope-crew leader who hauled stone for aqueducts",
-  "clothesKind": "rags",
-  "ragsCut": "open",
-  "restraintWeight": "none",
-  "restraint": "none",
-  "jobPiece": "a coil of hauling rope",
-  "keepsake": ""
+  "disposition": "Broken will",
+  "before": "Shield-bearer in a mercenary company's front line",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A rough dark iron cuff closes round each wrist on its own, the two not joined, biting into her strong forearms.",
+  "jobPiece": "a log hook",
+  "keepsake": "a faded blue company ribbon tied round her upper arm"
  },
  {
   "kind": "thrall",

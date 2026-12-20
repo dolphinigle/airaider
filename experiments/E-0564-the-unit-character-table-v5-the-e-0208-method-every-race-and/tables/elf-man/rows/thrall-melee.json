@@ -95,46 +95,45 @@
   "group": "thrall-melee",
   "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
   "id": "thrall-melee-3",
-  "name": "Elf star-gladiator thrall",
-  "archetypeFamily": "showman",
-  "twist": "A dazzling elf gladiator who whirls twin hooked swords and salutes every row of the stands.",
-  "personality": "dramatic, charming, vain, generous, bold",
-  "expression": "a brilliant, theatrical smile with one brow raised",
-  "face": "golden skin, long pointed ears with small gold hoops in both lobes; a short white-blond crest swept up from the brow; bright emerald eyes with pale lashes; a clean-shaven, sharply cut jaw, high cheekbones, a wide smiling mouth",
-  "body": "hunk",
-  "bodyText": "gleaming golden hunk build, a full round chest, clear-cut abs, a narrow waist and powerful thighs, golden skin",
-  "mark": "",
-  "heightCm": 181,
-  "bulge": "large",
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "loincloth with an open gladiator kilt",
-  "clothes": "a snug ribbon-white loincloth, left fully uncovered in front by a faded emerald pleated gladiator kilt that hangs only over the hips and back; a wide tarnished-gold belt with nothing hanging from it; scuffed tarnished-gold greaves over strapped sandals; bare chest, bare arms and bare thighs",
+  "name": "Elf marsh champion thrall",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A fierce elf marsh-clan champion who fights with a bearded war axe and lunges at every guard.",
+  "personality": "fierce, proud, wild, quick to rage",
+  "expression": "a bared-teeth snarl, brows drawn down hard, green eyes blazing",
+  "face": "a fierce, handsome adult elf face with deep sun-bronzed skin, long pointed ears, a high hawkish nose, sharp angular cheekbones and a lean jaw under a short rough dark red beard, fierce green eyes under heavy slanted brows, dark red hair shaved close at the sides with the top grown long and twisted into one thick rope braid down his back",
+  "body": "bara",
+  "bodyText": "massive sculpted bara build, deep sun-bronzed skin, a broad heavy chest and sharply cut abs, thick roped arms and powerful thighs, bold dark green tribal swirl tattoos across his chest and shoulders",
+  "mark": "tattoo: bold dark green tribal swirls across his chest and shoulders",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short ragged smoked-hide breechclout tied at the hips with a twisted dull woad-blue cord, frayed strips of woad-blue cloth wound round both forearms, bare feet; chest, abs and thighs bare",
   "palette": [
    [
-    "faded emerald",
-    "#4a8a68"
+    "smoked hide",
+    "#6b4c38"
    ],
    [
-    "tarnished gold",
-    "#b38f43"
+    "dull woad",
+    "#5a6a86"
    ],
    [
-    "ribbon white",
-    "#ddd6c6"
+    "old bone",
+    "#c9b995"
    ]
   ],
-  "kit": "a matched pair of hooked swords, steel blades curling to a hook at the tip, with tarnished-gold crescent hand guards",
-  "variant": "twin hooked swords",
-  "work": "Melee: gladiator drills and show fights in the arena",
-  "disposition": "Dramatic",
-  "before": "A star gladiator of a great city arena",
-  "clothesKind": "worn-out",
-  "ragsCut": "",
-  "restraintWeight": "light",
-  "restraint": "A wide hinged cuff of rough dark iron is locked round each wrist, with no chain between them.",
-  "jobPiece": "twin hooked swords",
-  "keepsake": "",
-  "lowerGarment": "a snug ribbon-white loincloth"
+  "kit": "a bearded war axe with a long hooked iron head and a dark ash haft wrapped in woad cord",
+  "variant": "bearded axe",
+  "work": "Melee: fights gladiator bouts with his war axe for the arena crowd",
+  "disposition": "Violent",
+  "before": "A marsh-clan champion taken in a border raid",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "One rough dark iron chain runs over his left shoulder and under his right arm, pulled taut across his bare chest, a broad riveted iron collar round his neck trails a short broken chain, and rough dark iron fetters on both ankles are joined by a short chain.",
+  "jobPiece": "a bearded war axe",
+  "keepsake": "a necklace of carved old bone beads"
  },
  {
   "kind": "thrall",

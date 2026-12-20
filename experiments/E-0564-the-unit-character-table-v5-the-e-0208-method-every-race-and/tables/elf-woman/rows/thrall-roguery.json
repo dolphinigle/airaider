@@ -15,8 +15,8 @@
   "mark": "",
   "heightCm": 174,
   "clothingFamily": "revealing",
-  "clothingSubtype": "open-front dressing gown over an opaque slip",
-  "clothes": "a faded cherry satin dressing gown, rubbed dull at the elbows and slipping off one shoulder, hanging open over an opaque peach satin slip with a low neckline and a frayed black lace hem at mid-thigh, worn black lace garters and scuffed cherry satin slippers; her shoulders, cleavage and legs show",
+  "clothingSubtype": "off-shoulder chemise with waist corset and bustled tavern skirt",
+  "clothes": "a faded peach cotton chemise with a wide drawstring neckline pulled low off both shoulders and limp puffed short sleeves; over it a short faded-cherry velvet waist corset laced with fraying black ribbon, rubbed bald at the edges; a cherry ruffled skirt bustled up behind into loose swags and cut short in front to just above the knee over a frayed black lace petticoat; worn black lace fingerless mitts and scuffed cherry heeled shoes; her shoulders, cleavage and calves show",
   "palette": [
    [
     "faded cherry",
@@ -92,44 +92,44 @@
   "group": "thrall-roguery",
   "job": "Roguery (top skill of a thrall)",
   "id": "thrall-roguery-3",
-  "name": "Elf ambassador thrall",
-  "archetypeFamily": "schemer",
-  "twist": "A polished elf ambassador who entertains the powerful and quietly learns what each one wants.",
-  "personality": "polished, observant, patient, calculating",
-  "expression": "a small, knowing smile with one brow slightly raised",
-  "face": "a mature-featured elf woman's heart-shaped face with high cheekbones, long pointed ears with small ivory drop earrings, golden skin, black hair in a sleek looped bun with one smooth lock at the temple, almond-shaped jade eyes, a straight nose and plum-brown painted lips",
-  "body": "curvy",
-  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, smooth golden skin and an upright carriage",
+  "name": "Elf courtesan thrall",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A languid elf courtesan who lounges on Salon cushions and charms guests without ever hurrying.",
+  "personality": "easy-going, unhurried, warm, unflappable, quietly charming",
+  "expression": "a slow, lazy half-smile under half-lidded eyes, completely at ease",
+  "face": "a soft, broad adult elf face with smooth golden-tan skin, long pointed ears that sweep gently back, full rounded cheeks over high cheekbones, a short straight nose, a wide, relaxed mouth with full coral-tinted lips, heavy half-lidded teal eyes under thick, softly arched dark-rose brows, dusky rose-pink hair in loose, heavy waves gathered over one shoulder to the waist and held at the temple with a lapis-blue glass hairpin",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, a soft round waist, smooth golden-tan skin on her bare arms and sides",
   "mark": "",
   "heightCm": 172,
-  "clothingFamily": "skintight",
-  "clothingSubtype": "fitted brocade dress with a high collar",
-  "clothes": "a faded jade brocade dress cut close from its high collar to the ankle, long tight sleeves, antique ivory piping rubbed thin along the slanted front fastening, short side slits to just above the knee, a neatly darned seam at the waist and worn plum-brown heeled slippers; only her hands, face and a glimpse of her calves show",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "side cutouts: a tunic open at both sides over full-length trousers",
+  "clothes": "a thigh-length faded coral silk tunic, rubbed dull and frayed at the hem, sleeveless with a soft rounded neckline, open down both sides from the armpit to the hip and caught at the waist by a single thin knotted coral cord, over a snug, firmly wrapped worn-ivory linen chest band, loose worn-ivory silk trousers gathered at the ankles and tied low on the hips, scuffed flat ivory slippers; her bare arms, sides and a strip of waist show",
   "palette": [
    [
-    "faded jade",
-    "#5b8d76"
+    "faded coral",
+    "#c97a6a"
    ],
    [
-    "antique ivory",
-    "#e5d8ba"
+    "worn ivory",
+    "#e8ddc8"
    ],
    [
-    "plum brown",
-    "#5f3f47"
+    "lapis",
+    "#4d6aa0"
    ]
   ],
-  "kit": "a small folding game board of carved dark wood with ivory playing pieces",
-  "variant": "carved game board",
-  "work": "Roguery: Salon courtier who entertains powerful guests over board games and conversation",
-  "disposition": "Schemer",
-  "before": "An ambassador at three foreign courts",
+  "kit": "a painted silk hand fan on slim bamboo sticks, painted with ink pictures of curling waves",
+  "variant": "painted silk hand fan",
+  "work": "Roguery: keeps Salon guests at ease with slow, warm conversation and court charm",
+  "disposition": "Unruffled",
+  "before": "A pampered courtesan of a seaside pleasure house",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "carved game board",
-  "keepsake": ""
+  "jobPiece": "a painted silk hand fan",
+  "keepsake": "a lapis-blue glass hairpin in her hair"
  },
  {
   "kind": "thrall",

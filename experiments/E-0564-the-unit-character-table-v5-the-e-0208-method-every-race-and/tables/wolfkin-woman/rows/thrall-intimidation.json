@@ -48,43 +48,43 @@
   "group": "thrall-intimidation",
   "job": "Intimidation (top skill of a thrall)",
   "id": "thrall-intimidation-2",
-  "name": "Wolfkin mountain-raider thrall",
-  "archetypeFamily": "berserker",
-  "twist": "A savage wolfkin mountain raider whose growl alone makes new captives straighten their backs.",
-  "personality": "savage, fearless, short-tempered, proud",
-  "expression": "a low snarl with bared fangs and a burning glare",
-  "face": "a fierce, handsome adult face with weathered tan skin, a strong jaw, a broad nose and thick dark brows; burning amber wolf eyes; one broad healed sword slash running across the cheek and the bridge of the nose; a huge wild rust-brown mane of hair to the waist; dark brown wolf ears",
-  "body": "athletic",
-  "bodyText": "a tall, hard, athletic body with broad shoulders, defined arms, a toned bare midriff and powerful thighs, weathered tan skin, a bristling dark brown wolf tail",
-  "mark": "face scar: one broad healed sword slash across the cheek and nose",
-  "heightCm": 179,
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a torn goat-grey goat-hair wrap bound firmly round the chest, a jagged dried-blood-brown hide loin kilt over short brown breeches, shins bound in bone-coloured cloth strips; shoulders, midriff and thighs bare, feet bare",
+  "name": "Wolfkin prison-matron thrall",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A stern wolfkin, once a prison matron, who sets the captives' rules and enforces every one exactly.",
+  "personality": "stern, exact, dutiful, fair, unbending",
+  "expression": "a cold, level stare with her lips pressed into a thin line",
+  "face": "a grown woman's composed oval face with pale fair skin, a fine straight nose, a small firm chin and a neat narrow mouth; cold ice-blue eyes under thin arched dark brows; dark brown hair woven into a tight coiled braid pinned flat at the crown, not one strand loose; upright steel-grey wolf ears with paler inner fur",
+  "body": "voluptuous",
+  "bodyText": "a full, upright figure with a very full bust, a cinched waist, wide hips and soft strong thighs, pale fair skin at the throat and hands; a thick steel-grey wolf tail held straight",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "matron's fitted coat-dress",
+  "clothes": "a faded slate-blue wool matron's coat-dress cut close from shoulder to hip and buttoned to the throat with a row of black iron buttons, a dingy white standing collar and turned-back white cuffs gone grey at the edges, darned patches at both elbows, its skirt flaring to mid-calf with a frayed hem; scuffed black hide ankle boots; only the face and hands bare",
   "palette": [
    [
-    "goat grey",
-    "#8c857b"
+    "faded slate blue",
+    "#586a7e"
    ],
    [
-    "dried-blood brown",
-    "#6b3b32"
+    "dingy white",
+    "#d7d2c6"
    ],
    [
-    "bone",
-    "#cfc1a3"
+    "black iron",
+    "#3a3a3c"
    ]
   ],
-  "kit": "a heavy knotted wooden training club",
-  "variant": "training club",
-  "work": "Intimidation: the Training Pit's trainer, hardening new captives against fear",
-  "disposition": "Violent",
-  "before": "A mountain raider who led attacks on guarded caravans",
-  "clothesKind": "rags",
-  "ragsCut": "bare",
-  "restraintWeight": "heavy",
-  "restraint": "A dark iron chain loops round each shoulder and through each armpit to a ring between her shoulder blades, pulled taut over her bare shoulders, with an iron manacle on each wrist joined by a short chain and a thick weighted iron collar on her neck.",
-  "jobPiece": "a heavy training club",
+  "kit": "a heavy ring of old iron keys",
+  "variant": "key ring",
+  "work": "Intimidation: keeps the captives' rules and roll calls in the thrall pens",
+  "disposition": "Earnest worker",
+  "before": "A prison matron who kept a women's gaol in order",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough hemp rope binds her wrists together in front of her waist with a short slack length hanging down, and a riveted dark iron collar sits snug over her high white collar, its front smooth and plain all the way round.",
+  "jobPiece": "ring of heavy iron keys",
   "keepsake": ""
  },
  {

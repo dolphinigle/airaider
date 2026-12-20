@@ -76,36 +76,36 @@
   "group": "polearm",
   "job": "Polearm (Melee fighting style)",
   "id": "polearm-3",
-  "name": "Dragonkin war-lance gatekeeper",
-  "archetypeFamily": "kuudere",
-  "twist": "An icy dragonkin lancer who holds the gate in perfect silence and never repeats a warning.",
-  "personality": "icy, composed, silent, unyielding",
-  "expression": "a cool, level stare with closed lips",
-  "face": "fair adult face, a smooth oval with a long straight nose, sculpted cheekbones and pale full lips; long silver-blue hair, straight and loose past the shoulder blades with a centre parting; frozen blue eyes with slit pupils under straight brows; smooth blade-like horns swept back; a fine line of violet-grey scales at each temple",
-  "body": "voluptuous",
-  "bodyText": "a tall, stately figure with a very full bust, a defined waist, wide hips and soft strong thighs; fair skin, violet-grey scales over the shoulders, a heavy violet-grey scaled tail",
+  "name": "Dragonkin town-watch halberdier",
+  "archetypeFamily": "genki",
+  "twist": "A loud, sunny dragonkin town-watch guard who spins her halberd and greets every passer-by by name.",
+  "personality": "loud, sunny, friendly, energetic, dutiful",
+  "expression": "a big open grin with crinkled bright eyes",
+  "face": "warm tan skin with a light dusting of freckles over the nose and a few sky-blue scales on the cheeks; an adult face with a firm square jaw, straight honey brows, a short strong nose and a wide grinning mouth with a dimple at one corner; bright sky-blue eyes with slit pupils; short tousled honey-blonde hair falling loose over the brow, with one thin braid at the left temple; small dark bronze horns curving forward over the brow",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, strong arms and strong thighs; warm tan skin with a scatter of sky-blue scales on the shoulders; a thick azure scaled tail",
   "mark": "",
-  "heightCm": 182,
-  "clothingFamily": "armored",
-  "clothingSubtype": "full plate with a split surcoat",
-  "clothes": "polished violet-sheened steel full plate with a smooth closed breastplate, fitted waist, layered pauldrons and slim gauntlets, edged in pale ice enamel; a sleeveless dark burgundy surcoat belted over it, split at the front and sides and falling to the ankle over plated legs; only her head is bare",
+  "heightCm": 176,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted town-watch coat, infantry",
+  "clothes": "a fitted town azure wool watch coat buttoned to the waist and cut close to her shoulders and waist, with apricot collar, cuffs and front facings, brass buttons, and short split tails behind; a wide apricot sash knotted at the hip; close-fitting charcoal breeches tucked into tall charcoal boots fastened with brass buckles; a low charcoal watch cap with an apricot band",
   "palette": [
    [
-    "violet steel",
-    "#8583b8"
+    "town azure",
+    "#3d7fc4"
    ],
    [
-    "pale ice",
-    "#dcecf5"
+    "apricot",
+    "#f2a65e"
    ],
    [
-    "dark burgundy",
-    "#4a1528"
+    "charcoal",
+    "#2d2b30"
    ]
   ],
-  "kit": "a long tapered steel-tipped war lance with a round hand guard and a burgundy grip",
-  "variant": "tapered war lance",
-  "work": "Lore: curates the museum's arms and armour and keeps its catalogue"
+  "kit": "a town-watch halberd with a broad axe blade, a spear point and a back hook on an ash shaft wound with azure cord",
+  "variant": "halberd",
+  "work": "Athletics: hauls timber and stacks logs in the Work Yard"
  },
  {
   "kind": "merc",

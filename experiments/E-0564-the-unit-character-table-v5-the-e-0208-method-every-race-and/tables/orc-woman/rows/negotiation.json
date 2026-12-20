@@ -4,36 +4,36 @@
   "group": "negotiation",
   "job": "Negotiation (work skill)",
   "id": "negotiation-1",
-  "name": "Orc star auctioneer",
-  "archetypeFamily": "idol / diva",
-  "twist": "A radiant orc auctioneer whose ringing voice makes every buyer feel like the guest of honour.",
-  "personality": "radiant, confident, generous, theatrical",
-  "expression": "a dazzling open smile, eyes bright and inviting",
-  "face": "rich emerald skin with a soft sheen, a heart-shaped adult face, high round cheekbones, full fuchsia-painted lips, small polished white tusks, long-lashed violet eyes under arched brows, glossy black hair in a high tail of big curls, gold drop earrings",
-  "body": "voluptuous",
-  "bodyText": "tall and lush, a very full bust, a defined waist, wide hips, soft strong thighs, smooth rich emerald skin",
+  "name": "Orc ransom broker",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A weary, gentle orc veteran who brokers ransoms and prisoner exchanges and brings every soldier home.",
+  "personality": "gentle, patient, weary, steadfast, kind",
+  "expression": "a soft, tired smile, warm eyes",
+  "face": "a warm, handsome mature orc face with dusky olive skin, a wide rounded face with full cheeks and a soft chin, a broad gentle nose, smile lines at the mouth and fine lines at the corners of kind grey-green eyes, soft arched dark brows, full lips, two short rounded tusks capped in faded brass, long pointed ears with small brass hoops; wavy ash-brown hair threaded with grey, gathered in a loose low bun with soft curls escaping at the temples and nape",
+  "body": "curvy",
+  "bodyText": "a full hourglass figure with a full bust, a clear waist and round hips, soft strong arms and shoulders, dusky olive skin",
   "mark": "",
-  "heightCm": 181,
+  "heightCm": 178,
   "clothingFamily": "revealing",
-  "clothingSubtype": "open-front coat-dress with a plunging collar",
-  "clothes": "a gilded yellow brocade coat-dress, fitted at the waist, with a wide fuchsia satin collar plunging to a midnight teal sash, its full skirt open at the front over short midnight teal hose, bare thighs above teal knee boots with gold heels",
+  "clothingSubtype": "coat-dress with a cleavage window",
+  "clothes": "a fitted midnight-blue velvet coat-dress to mid-calf, high-collared at the throat and opening below it into a keyhole cleavage window laced across with faded brass cord over a structured inner bodice, a row of faded brass buttons from the waist to the hem, long sleeves with wide turned-back candle-lilac silk cuffs, candle-lilac lining showing at the hem's front split to the knee, dark blue stockings and low buckled brown boots; the throat window and upper chest show",
   "palette": [
    [
-    "gilded yellow",
-    "#e0b020"
+    "ransom blue",
+    "#1c2a5a"
    ],
    [
-    "fuchsia",
-    "#c2187e"
+    "faded brass",
+    "#b39250"
    ],
    [
-    "midnight teal",
-    "#0b3b45"
+    "candle lilac",
+    "#b8a3d6"
    ]
   ],
-  "kit": "a polished dark wood auction gavel with gold bands and a small brass hand bell",
-  "variant": "auction gavel",
-  "work": "Negotiation: auctioneer, sells the company's goods to the highest bidder at the trading house"
+  "kit": "a thick leather-bound ransom ledger with faded brass corners and a bundle of folded letters tied with lilac ribbon, each sealed with a plain wax seal",
+  "variant": "ransom ledger and sealed letters",
+  "work": "Negotiation: brokers ransoms and prisoner exchanges at the trading post"
  },
  {
   "kind": "merc",

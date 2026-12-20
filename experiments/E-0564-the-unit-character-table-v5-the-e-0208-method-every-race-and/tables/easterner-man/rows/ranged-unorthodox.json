@@ -84,41 +84,40 @@
   "group": "ranged-unorthodox",
   "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
   "id": "ranged-unorthodox-3",
-  "name": "Chinese bladed-plate acrobat",
-  "archetypeFamily": "showman",
-  "twist": "A dazzling Chinese acrobat who flings bladed plates and catches them on one finger.",
-  "personality": "dazzling, playful, confident, flirtatious, daring",
-  "expression": "a bright showman's grin with one brow raised",
-  "face": "a Chinese face with light tan skin, high cheekbones, a clean sharp jaw, a straight nose and playful upturned brown eyes lined in purple; glossy black hair with purple ends, swept off the brow into twin short tails at the nape; small silver hoop earrings",
-  "body": "hunk",
-  "bodyText": "a compact acrobat's hunk build with a defined chest, cut abs, round firm shoulders and strong springy thighs, smooth-toned light tan skin",
+  "name": "Chinese meteor-hammer rival",
+  "archetypeFamily": "rival",
+  "twist": "A fiercely competitive Chinese who whirls a meteor hammer and must beat one rival archer at everything.",
+  "personality": "competitive, proud, restless, fiery, honest",
+  "expression": "a fierce, challenging smirk",
+  "face": "a Chinese face with fair skin, a sharp lean oval shape, high cheekbones, a narrow straight nose, thin determined lips and fierce upturned dark eyes under sleek angled brows; glossy black hair pulled into a high spiked tail bound with a gold ring, clean-shaven",
+  "body": "lean",
+  "bodyText": "a long-limbed, wiry fair-skinned chest and shoulders, sharply defined abs, a narrow waist and corded forearms",
   "mark": "",
-  "heightCm": 173,
-  "bulge": "large",
+  "heightCm": 176,
+  "bulge": "none",
   "clothingFamily": "skimpy",
-  "clothingSubtype": "acrobat trunks with a silk collar",
-  "clothes": "a wide acrobat-purple silk collar edged in lime with silver tassels and small round bells over the shoulders, chest and belly bare; short fitted lime cotton acrobat trunks with purple cloud patterns down the sides, a flat silver-sequinned waistband with nothing hanging from it; purple wrist wraps, belled anklets and soft purple slippers, thighs bare",
+  "clothingSubtype": "crossed silk sash over a bare chest with breeches",
+  "clothes": "a long flame-coral silk sash crossed over his bare chest and wound twice round the waist with the ends tucked in at the hip, fitted jade-black cotton breeches tucked into black cloth wrap boots, wide polished gold cuffs on both forearms, a gold ring in his hair, his arms, shoulders and abs bare",
   "palette": [
    [
-    "acrobat purple",
-    "#9a2fc4"
+    "jade black",
+    "#12302a"
    ],
    [
-    "lime silk",
-    "#c3e04a"
+    "champion gold",
+    "#f2c230"
    ],
    [
-    "sequin silver",
-    "#d3d7de"
+    "flame coral",
+    "#f06e4a"
    ]
   ],
-  "kit": "a set of polished steel spinning plates with sharpened rims and a slim bamboo spinning rod",
-  "variant": "bladed spinning plates",
-  "work": "Artistry: performs plate spinning, juggling and tumbling for the tavern crowd",
+  "kit": "a twin-weighted meteor hammer: two round gilded iron weights joined by a long coral silk-wrapped cord",
+  "variant": "meteor hammer",
+  "work": "Athletics: splits and stacks firewood in the work yard",
   "heritage": "chinese",
-  "skin": "light tan",
-  "dress": "catfolk",
-  "lowerGarment": "short fitted lime cotton acrobat trunks with purple cloud patterns down the sides"
+  "skin": "fair",
+  "dress": "eastern"
  },
  {
   "kind": "merc",

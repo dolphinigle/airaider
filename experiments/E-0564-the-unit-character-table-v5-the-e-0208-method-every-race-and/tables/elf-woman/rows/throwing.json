@@ -76,36 +76,36 @@
   "group": "throwing",
   "job": "Throwing (Ranged fighting style)",
   "id": "throwing-3",
-  "name": "Elf phantom thief",
-  "archetypeFamily": "trickster",
-  "twist": "A grinning elf phantom thief who throws steel stars and always leaves by the window.",
-  "personality": "playful, daring, quick-witted, vain",
-  "expression": "sly one-sided grin, one brow raised",
-  "face": "a foxlike adult elf face with long pointed ears, fair skin, sharp cheekbones, a pointed chin and arched brows; platinum hair in a short tousled cut swept across the forehead; teasing purple eyes with long lashes; a small silver hoop in one ear",
-  "body": "slender",
-  "bodyText": "lithe and long-legged, a narrow waist, a supple bare back, light muscle, smooth fair skin",
+  "name": "Elf iron-dart scavenger",
+  "archetypeFamily": "tough survivor",
+  "twist": "A wary elf scavenger who survives on her wits and throws heavy iron darts with deadly calm.",
+  "personality": "wary, calm, resourceful, self-reliant",
+  "expression": "a cool, level stare with her lips pressed in a faint, unimpressed line",
+  "face": "a striking adult elf face with tanned skin, long pointed ears, wide-set sea-grey eyes under low level brows, a narrow straight nose, a small cleft chin and a full lower lip; tousled dark ash-brown hair to the shoulders with a few small braids threaded with rust-orange clay beads",
+  "body": "curvy",
+  "bodyText": "a curvy build with an hourglass figure, a full bust, a clear waist and round hips, smooth tanned skin on a bare midriff, shoulders and thighs",
   "mark": "",
-  "heightCm": 175,
-  "clothingFamily": "revealing",
-  "clothingSubtype": "open-backed bodice with a phantom thief's cape",
-  "clothes": "a moonlit-white satin bodice with a high halter collar and firm boned front, fully open down the back to the waist, a short night-blue cape with a rose-violet silk lining fastened at one shoulder and falling to the ribs, slim high-waisted night-blue trousers, a rose-violet silk sash knotted at one side, white wrist-length gloves, a narrow rose-violet eye mask with both eyes clearly showing, soft night-blue knee boots",
+  "heightCm": 172,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "hide two-piece under an open vest",
+  "clothes": "a flint-brown hide chest band laced firmly up the front with rust-orange cord and patched with rust-orange leather, short flint-brown hide shorts with mismatched patches, a short open flint-brown hide vest trimmed with thick frost-grey fur at the collar and hem, a wide belt hung with dart loops, frost-grey wool leg wraps to the knee and soft hide boots; her midriff, shoulders and thighs bare",
   "palette": [
    [
-    "moonlit white",
-    "#eef0fa"
+    "flint brown",
+    "#6e5a46"
    ],
    [
-    "rose violet",
-    "#b0479a"
+    "rust orange",
+    "#c8622a"
    ],
    [
-    "night",
-    "#20203a"
+    "frost grey",
+    "#cdd3d6"
    ]
   ],
-  "kit": "a fan of slim, four-pointed steel throwing stars, with more in a flat pouch on her sash",
-  "variant": "steel throwing stars",
-  "work": "Roguery: charms noble guests as a courtier in the Salon"
+  "kit": "a set of heavy weighted iron throwing darts with short leather-wrapped grips and rust-orange fletching, more in the loops at her belt",
+  "variant": "weighted iron darts",
+  "work": "Survival: hunts game and skins the hides"
  },
  {
   "kind": "merc",

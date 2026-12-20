@@ -49,45 +49,46 @@
   "group": "thrall-leadership",
   "job": "Leadership (top skill of a thrall)",
   "id": "thrall-leadership-2",
-  "name": "Dragonkin standard-captain thrall",
-  "archetypeFamily": "blind loyalist",
-  "twist": "A devoted dragonkin standard captain who lives by his master's word and never questions it.",
-  "personality": "devoted, fervent, obedient, brave",
-  "expression": "fervent and proud, chin up, a burning stare",
-  "face": "dark bronze metallic scales with an orange lower jaw and throat, a short blunt snout, a heavy jaw with two lower fangs showing, a ridged brow, tall straight horns, no head hair: a low row of bronze spines over his crown, burning amber eyes",
+  "name": "Dragonkin temple-steward thrall",
+  "archetypeFamily": "zealot",
+  "twist": "A humble dragonkin temple steward who believes honest work is holy and keeps every crew fed.",
+  "personality": "devout, humble, calm, generous, steadfast",
+  "expression": "a serene, gentle half-smile, soft grey eyes lowered in quiet content",
+  "face": "a calm, handsome dragon face with sand-gold scales and an ivory lower jaw and throat, a long gently tapered snout, smooth rounded brows, fine scale ridges along the jaw, long ivory horns sweeping back in a slow even curve, long dark brown hair growing from his crown and tied back between the horns in a low tail, calm grey eyes",
   "body": "bara",
-  "bodyText": "huge bara build with a barrel chest, thick neck, powerful arms and hard sculpted abs, dark bronze scales all over, orange scaled chest and belly, heavy spined tail",
+  "bodyText": "massive bara build, huge chest and shoulders, thick arms, sculpted abs, heavy thighs; sand-gold scales all over, ivory scaled chest and belly, a thick sand-gold tail with an ivory underside",
   "mark": "",
-  "heightCm": 197,
+  "heightCm": 190,
   "bulge": "none",
-  "clothingFamily": "armored",
-  "clothingSubtype": "lacquered cuirass with missing plates",
-  "clothes": "a chipped crimson lacquered cuirass moulded to his chest, several side plates missing so bronze scales show at the ribs, worn padded ochre sleeves, a frayed dark iron-grey waistcloth over patched iron-grey trousers",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "hooded steward's robe",
+  "clothes": "a long faded russet steward's robe falling to the ankles, worn thin across his broad chest and shoulders, wide sleeves frayed at the hems and patched at one elbow, a frayed ash-grey hood lying back on his shoulders, a plain ash-grey cloth belt knotted at the waist, bare clawed feet",
   "palette": [
    [
-    "chipped crimson",
-    "#8c352f"
+    "faded russet",
+    "#8e5a44"
    ],
    [
-    "padded ochre",
-    "#b18a4a"
+    "ash grey",
+    "#8f8a82"
    ],
    [
-    "dark iron",
-    "#4a4948"
+    "saffron cord",
+    "#c49a45"
    ]
   ],
-  "kit": "a short wooden signal baton with a plain iron cap at each end",
-  "variant": "short signal baton",
-  "work": "Leadership: drill trainer who teaches the household guard to move on signal",
-  "disposition": "Blind loyalty",
-  "before": "A captain who carried his lord's battle standard",
+  "kit": "a wide wicker basket of round bread loaves",
+  "variant": "bread basket",
+  "work": "Leadership: steward who plans the stores and feeds the work crews",
+  "disposition": "Serene",
+  "before": "A temple steward who ran its kitchens and storerooms",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "very light",
-  "restraint": "He wears one thin rough-hide collar close around his neck, its front smooth and plain all the way round.",
-  "jobPiece": "short iron-capped signal baton",
-  "keepsake": "a folded scrap of his old red standard tucked into the edge of the cuirass"
+  "restraint": "A single thong of rough rawhide tied snugly round his thick left forearm.",
+  "jobPiece": "a wide basket of bread loaves",
+  "keepsake": "a faded saffron cord tied round his left horn",
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",

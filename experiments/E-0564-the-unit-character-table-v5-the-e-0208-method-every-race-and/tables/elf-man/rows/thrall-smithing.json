@@ -140,45 +140,46 @@
   "group": "thrall-smithing",
   "job": "Smithing (top skill of a thrall)",
   "id": "thrall-smithing-4",
-  "name": "Elf village-tinsmith thrall",
-  "archetypeFamily": "reluctant hero",
-  "twist": "A timid elf village tinsmith who jumps at loud noises and still finishes every lamp.",
-  "personality": "timid, gentle, careful, dutiful",
-  "expression": "wide, worried eyes and a small nervous smile",
-  "face": "fair freckled skin, long pointed elf ears tilted low, a flat mousy-brown fringe, a soft short brown beard, large grey eyes, a rounded nose, full cheeks with a faint blush",
-  "body": "musclegut",
-  "bodyText": "fair freckled skin, big muscles with a big round belly, thick forearms, broad sloping shoulders",
+  "name": "Elf blade-smith thrall",
+  "archetypeFamily": "zealot",
+  "twist": "A fierce, devout elf blade smith who forges with burning resolve and turns on anyone who mocks his faith.",
+  "personality": "fervent, fierce, single-minded, quick to violence",
+  "expression": "a burning glare, brows drawn hard, teeth bared in a low snarl",
+  "face": "a narrow, intense, handsome adult elf face with light olive-golden skin, long pointed ears, hollow cheeks, a long high-bridged nose and a sharp clean-shaven jaw, intense dark amber eyes under thin slanting black brows, long straight black hair pulled into a high tight knot with a long tail falling from it to his shoulder blades",
+  "body": "hunk",
+  "bodyText": "lean-muscled hunk build, light olive-golden skin, a hard defined chest, tight ridged abs, sinewy forge-strong forearms and shoulders",
   "mark": "",
-  "heightCm": 173,
+  "heightCm": 186,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a loose mouse-brown work gown to mid-calf, patched in dull yellow at the elbows and hem, oversized sleeves pinned back to show thick forearms, a pewter-grey hide bib apron over the round belly, worn cloth shoes",
+  "clothes": "a singed sleeveless flax sackcloth shirt split down the front to the waist, showing the chest and abs, a dull vermilion cloth wound tight round the waist, loose coal-grey linen trousers tucked into rough coal-grey foot wraps, bare arms",
   "palette": [
    [
-    "mouse brown",
-    "#8a7763"
+    "singed flax",
+    "#b39a72"
    ],
    [
-    "pewter",
-    "#8f9395"
+    "coal grey",
+    "#4c4a4e"
    ],
    [
-    "dull yellow",
-    "#b9a05b"
+    "dull vermilion",
+    "#a24e3a"
    ]
   ],
-  "kit": "a punched-tin lamp with a pattern of small round holes",
-  "variant": "punched-tin lamp",
-  "work": "Smithing: cuts and solders tin lamps and pails at the forge",
-  "disposition": "Fearful",
-  "before": "A village tinsmith pushed into leading the militia",
+  "kit": "a heavy cross-peen forging hammer with a soot-blackened iron head and a worn ash-wood handle",
+  "variant": "cross-peen hammer",
+  "work": "Smithing: draws out and shapes sword blades at the forge",
+  "disposition": "Violent",
+  "before": "A temple guard who forged the order's ceremonial blades",
   "clothesKind": "rags",
-  "ragsCut": "covered",
+  "ragsCut": "open",
   "restraintWeight": "middle",
-  "restraint": "A rough iron cuff on each ankle is joined to the other by a short chain, and a thin hammered iron collar sits round his neck, its front smooth and plain all the way round.",
-  "jobPiece": "punched-tin lamp",
-  "keepsake": ""
+  "restraint": "Rough dark iron manacles close round both wrists, joined by a short iron chain, and a hinged rough iron collar locks round his neck with a short chain hanging from its front.",
+  "jobPiece": "a cross-peen hammer",
+  "keepsake": "",
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",

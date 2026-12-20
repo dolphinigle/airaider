@@ -4,37 +4,37 @@
   "group": "crossbow",
   "job": "Crossbow (Ranged fighting style)",
   "id": "crossbow-1",
-  "name": "Elf wagon-guard crossbowman",
-  "archetypeFamily": "gentle giant",
-  "twist": "An enormous, calm elf who guards the supply wagons and always lets weary travellers pass first.",
-  "personality": "calm, patient, protective, generous",
-  "expression": "a warm, quiet smile with soft eyes",
-  "face": "a broad, handsome elf face with fair skin and ruddy cheeks, long pointed ears showing through long bushy light brown hair, a big full light brown beard, thick soft brows, a strong wide nose and kindly blue eyes",
-  "body": "bear",
-  "bodyText": "enormous heavy build, huge round shoulders, a broad thick chest, a big solid belly and massive arms, fair ruddy skin",
-  "mark": "",
-  "heightCm": 194,
+  "name": "Elf noble crossbow hunter",
+  "archetypeFamily": "gentleman",
+  "twist": "A courteous elf crossbow hunter who bows to every rival and turns frightening when insulted.",
+  "personality": "courteous, proud, composed, dangerous when crossed",
+  "expression": "a polite, faint smile with cool, watchful eyes",
+  "face": "light olive-tanned skin, long pointed elf ears with the top half of the left ear gone in a healed, clean edge, a lean angular adult face with a sharp jaw and a firm cleft chin, clean-shaven, a straight narrow nose, dark slanted brows, calm grey eyes under heavy lids, neat short silver-white hair swept straight back from the brow, close-trimmed at the sides",
+  "body": "hunk",
+  "bodyText": "tall and broad-shouldered with a strong chest, defined arms and a trim waist, light olive-tanned skin",
+  "mark": "fang or ear: the top half of his left ear gone",
+  "heightCm": 187,
   "bulge": "none",
   "clothingFamily": "armored",
-  "clothingSubtype": "leather armour, sheepskin-lined",
-  "clothes": "thick wagon-teal leather plates laced over a cream padded shirt, rounded shoulder plates lined with curly cream sheepskin, a wide teal belly guard buckled with bright moss-green straps, upper arms bare above heavy teal bracers, roomy dark teal trousers and fleece-topped boots",
+  "clothingSubtype": "polished cuirass over a riding coat",
+  "clothes": "a mirror-polished steel cuirass shaped to the chest and buckled at the sides, worn over a hunter-teal wool riding coat with a high standing collar, long close sleeves and long split skirts falling to the knee, a short mulberry velvet cape clasped over the left shoulder with a round steel brooch, a single polished steel couter at each elbow, brown leather hunting gloves, fitted dark teal breeches and tall polished brown riding boots",
   "palette": [
    [
-    "wagon teal",
-    "#1f5f6a"
+    "polished steel",
+    "#b8c0c8"
    ],
    [
-    "sheepskin",
-    "#efe4cb"
+    "hunter teal",
+    "#1f5f5a"
    ],
    [
-    "bright moss",
-    "#a4b83c"
+    "mulberry",
+    "#6e2a55"
    ]
   ],
-  "kit": "a massive windlass crossbow with a thick oak stock and iron crank, and a big hide quiver of heavy bolts",
-  "variant": "massive windlass crossbow",
-  "work": "Animal Handling: feeds, waters and grooms the draught oxen in the stables"
+  "kit": "an engraved walnut hunting crossbow with a steel bow and leaf-and-stag carving on the stock, and a mulberry leather quiver of slim bolts",
+  "variant": "engraved hunting crossbow",
+  "work": "Roguery: entertains guests as a courtier in the Salon"
  },
  {
   "kind": "merc",

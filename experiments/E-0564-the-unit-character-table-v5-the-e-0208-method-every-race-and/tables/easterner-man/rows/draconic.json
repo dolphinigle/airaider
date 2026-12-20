@@ -4,41 +4,41 @@
   "group": "draconic",
   "job": "Draconic (Spirit fighting style)",
   "id": "draconic-1",
-  "name": "Japanese storm-dragon wrestler",
-  "archetypeFamily": "wild barbarian",
-  "twist": "A roaring Japanese who wrestled a storm dragon, befriended it and now fights with its claws.",
-  "personality": "wild, loud, fearless, loyal, warm-hearted",
-  "expression": "a wide, fierce open-mouthed grin",
-  "face": "a Japanese face with light tan skin, a strong square jaw, a broad straight nose, thick slanting black brows, high cheekbones and single-lidded, slit-pupilled gold eyes; a long wild teal-black mane swept back from the forehead and falling past the shoulders; clean-shaven",
+  "name": "Korean dragon-spirit house guard",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A devoted Korean house guard whose ancestral dragon spirit stands watch over his lord with him.",
+  "personality": "devoted, steady, protective, solemn",
+  "expression": "a steady, watchful calm with a faint proud set to the mouth",
+  "face": "a Korean face with fair skin, a long face with wide flat cheekbones, a straight high-bridged nose, a firm cleft chin and a wide, level mouth; steady single-lidded dark brown eyes under straight black brows; long glossy black hair drawn up into a high knot bound with a dragon-red cord, the tail of it falling to his shoulder blades; clean-shaven",
   "body": "bara",
-  "bodyText": "huge, heavily muscled build with light tan skin, a massive chest, sculpted abs, thick arms and powerful thighs",
-  "mark": "",
-  "heightCm": 184,
+  "bodyText": "massive fair-skinned chest and shoulders, sculpted abs, thick arms and heavy, powerful thighs; dragon-scale tattoo markings in black and violet running from his right shoulder to his wrist",
+  "mark": "tattoo: dragon-scale markings from shoulder to wrist on his right arm",
+  "heightCm": 183,
   "bulge": "large",
   "clothingFamily": "skimpy",
-  "clothingSubtype": "loincloth, bare-chested",
-  "clothes": "bare chest and arms, a snug rain-silver sailcloth loincloth, a thick roar-orange ship's-rope sash wound high around the waist with nothing hanging from it, scaled greaves in dragon sea-green verdigris bronze from knee to ankle, bare thighs and bare feet",
+  "clothingSubtype": "scale shoulder mantle with a loincloth",
+  "clothes": "a short black-lacquered shoulder mantle of overlapping dragon-scale plates over both shoulders, lined in dragon red and ending just above his bare chest, fastened at the collarbone with a round gold clasp; broad gold arm bands on both upper arms; imperial-gold silk wraps at the wrists; a fitted dragon-red wrapped loincloth with no front flap, held by a plain jet-black cord belt with nothing hanging from it; black-lacquered scale shin guards over bare legs and plain black cloth shoes",
   "palette": [
    [
-    "rain silver",
-    "#a9b4ba"
+    "jet black",
+    "#1a1a1e"
    ],
    [
-    "dragon sea-green",
-    "#12806e"
+    "dragon red",
+    "#c8322e"
    ],
    [
-    "roar orange",
-    "#f2662a"
+    "imperial gold",
+    "#d9a62a"
    ]
   ],
-  "kit": "large spectral sea-green dragon claws formed around both hands, lent by his storm dragon spirit",
-  "variant": "spectral dragon claws",
-  "work": "Animal Handling: feeds and grooms the strange beasts at the zoo",
-  "heritage": "japanese",
-  "skin": "light tan",
+  "kit": "a tiger-sized ancestral dragon spirit of pale golden mist, long and serpentine, with a flowing dragon-red mane and calm golden eyes",
+  "variant": "ancestral guardian dragon spirit",
+  "work": "Leadership: steward who keeps the camp's guard rota and household duties",
+  "heritage": "korean",
+  "skin": "fair",
   "dress": "dragonkin",
-  "lowerGarment": "a snug rain-silver sailcloth loincloth"
+  "lowerGarment": "a fitted dragon-red wrapped loincloth with no front flap"
  },
  {
   "kind": "merc",

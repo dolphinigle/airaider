@@ -92,44 +92,44 @@
   "group": "thrall-smithing",
   "job": "Smithing (top skill of a thrall)",
   "id": "thrall-smithing-3",
-  "name": "Wolfkin gunsmith thrall",
-  "archetypeFamily": "otaku / NEET",
-  "twist": "A shy wolfkin gunsmith who adores fine flintlocks and forgets her fear when explaining them.",
-  "personality": "shy, clever, absorbed, precise, gentle",
-  "expression": "a bashful sideways look with a faint blush and a small smile",
-  "face": "pale skin, a fine-boned adult face with a long slim nose, soft lips and slightly tired eyes; frizzy dark-brown hair in two loose braids with wisps escaping all round; round brass-rimmed spectacles; dark-brown wolf ears tilted back; large hazel eyes",
-  "body": "slender",
-  "bodyText": "tall and willowy, with long legs, a narrow waist, light muscle and slim, nimble hands; pale skin; a puffed-up dark-brown wolf tail",
+  "name": "Wolfkin chain-smith thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent, enduring wolfkin chain smith who forges link after link without a word of complaint.",
+  "personality": "silent, enduring, patient, steady",
+  "expression": "a level, closed-mouthed calm with a steady gaze",
+  "face": "a grown woman's strong, calm face with tanned skin smudged with soot, a square jaw, a straight nose with a slight bump at the bridge, straight dark brows and a firm full mouth; steady steel-grey eyes; jet-black hair drawn up into a long high tail falling past her shoulder blades; black wolf ears tipped with silver",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, strong rounded shoulders and firm forearms, tanned skin streaked with soot across the arms and belly; a thick black wolf tail tipped with silver",
   "mark": "",
-  "heightCm": 168,
+  "heightCm": 172,
   "clothingFamily": "",
-  "clothingSubtype": "baggy workshop gown",
-  "clothes": "a baggy powder-grey wool workshop gown falling loose to mid-calf, with a thick rolled collar worn low on the neck, deep walnut-brown patch pockets heavy with small tools, wide sleeves tied in at the forearms with walnut cord, small dull brass buttons down the front, soft walnut felt slippers; only neck, hands and ankles show",
+  "clothingSubtype": "",
+  "clothes": "a breast cloth of scorched undyed linen wrapped firmly and knotted behind the neck and at the back, its edges singed brown; a short soot-brown hide kilt split up both sides to mid-thigh over snug linen shorts, on a cord belt with dull copper rings; shoulders, midriff and legs bare; soot-blackened cloth foot wraps",
   "palette": [
    [
-    "powder grey",
-    "#8c8d90"
+    "scorched linen",
+    "#b9a988"
    ],
    [
-    "walnut",
-    "#77573f"
+    "soot brown",
+    "#4f4038"
    ],
    [
-    "brass",
-    "#b8954c"
+    "dull copper",
+    "#a2683f"
    ]
   ],
-  "kit": "a steel flintlock pistol lock and a slim hand file",
-  "variant": "pistol lock and file",
-  "work": "Smithing: files and fits flintlock locks, triggers and springs in the armoury",
-  "disposition": "Shy",
-  "before": "A gunsmith who built fine pistols in a back workshop",
+  "kit": "a coil of fresh dark iron chain with heavy hand-forged links",
+  "variant": "chain coil",
+  "work": "Smithing: forges chain links at the camp forge",
+  "disposition": "Enduring",
+  "before": "A chain maker at a harbour ironworks",
   "clothesKind": "rags",
-  "ragsCut": "covered",
-  "restraintWeight": "very light",
-  "restraint": "A thin collar of rough hide sits close round her neck, its front smooth and plain all the way round.",
-  "jobPiece": "flintlock pistol lock and slim file",
-  "keepsake": "a brass flintlock screw on a cord round her neck"
+  "ragsCut": "bare",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron fetters close round both ankles, joined by a short heavy chain, and a broad flat iron collar sits snug at her throat, its front smooth and plain all the way round.",
+  "jobPiece": "coil of fresh iron chain",
+  "keepsake": ""
  },
  {
   "kind": "thrall",

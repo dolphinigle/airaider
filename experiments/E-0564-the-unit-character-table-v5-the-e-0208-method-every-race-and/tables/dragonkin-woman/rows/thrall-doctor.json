@@ -180,43 +180,43 @@
   "group": "thrall-doctor",
   "job": "Doctor (top skill of a thrall)",
   "id": "thrall-doctor-5",
-  "name": "Dragonkin hot-spring-attendant thrall",
-  "archetypeFamily": "onee-san",
-  "twist": "A relaxed, teasing dragonkin hot-spring attendant who soaks away aches and orders everyone to rest.",
-  "personality": "relaxed, teasing, caring, self-assured",
-  "expression": "a lazy, knowing smile with one brow raised",
-  "face": "a handsome mature adult face with glowing tan skin, a strong soft jaw, a slightly arched nose and wide, full lips; mellow orange eyes with slit pupils and long dark lashes; damp black-violet hair piled up loosely with wet ends falling at the nape and cheeks; broad plum-coloured horns curving upward; glossy violet scales at the temples",
-  "body": "voluptuous",
-  "bodyText": "tall, with a very full bust, wide hips and soft strong thighs; glowing tan skin, glossy violet scales along the bare shoulders, a heavy violet tail",
+  "name": "Dragonkin field-surgeon thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A calm, steady dragonkin field surgeon who sets broken bones without flinching and stays with the badly hurt.",
+  "personality": "calm, steady, patient, quietly enduring",
+  "expression": "a level, unhurried gaze with her jaw set and lips softly closed",
+  "face": "an adult dragonkin woman's oval face with warm sand-brown skin, a long straight nose, wide-set steady brown eyes with slit pupils under soft dark brows, a full lower lip and a small cleft in the chin; dark chestnut hair cropped to the jaw and tucked neatly behind the ears; thick short bronze horns curving down beside the temples; a few glossy bronze scales at the hairline",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, strong capable hands; warm sand-brown skin, bright bronze scales running down both forearms, a thick bronze-scaled tail",
   "mark": "",
-  "heightCm": 182,
-  "clothingFamily": "revealing",
-  "clothingSubtype": "yukata with bare shoulders and a slit",
-  "clothes": "a faded plum cotton yukata with a worn steam-white wave pattern, slipped off both shoulders to a low crossed neckline, held firmly by a broad cedar-brown sash, loose sleeves frayed at the cuffs, the hem tucked up above one knee to bare that leg, and scuffed wooden sandals",
+  "heightCm": 172,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long faded slate sackcloth surgeon's smock falling to the shin, closed high at the throat with a bone-linen drawstring, its sleeves rolled above the elbow and stained iodine-brown at the cuffs, a bone-linen cloth belt tied snug at the waist to show her figure, a frayed hem and worn flat cloth shoes; forearms bare",
   "palette": [
    [
-    "faded plum",
-    "#85607c"
+    "faded slate",
+    "#6e7a82"
    ],
    [
-    "steam white",
-    "#dcd6ca"
+    "bone linen",
+    "#d5ccb8"
    ],
    [
-    "cedar",
-    "#9c6c4c"
+    "dull iodine",
+    "#a8753f"
    ]
   ],
-  "kit": "a long-handled cedar bath ladle",
-  "variant": "wooden bath ladle",
-  "work": "Doctor: runs healing soaks for sore and injured bodies in the bathhouse",
-  "disposition": "Unruffled",
-  "before": "An attendant at a mountain hot-spring house",
-  "clothesKind": "worn-out",
-  "ragsCut": "",
-  "restraintWeight": "none",
-  "restraint": "none",
-  "jobPiece": "a long-handled wooden bath ladle",
+  "kit": "a wooden splint and a roll of linen bandage",
+  "variant": "wooden splint and linen bandage",
+  "work": "Doctor: sets broken bones and dresses wounds in the infirmary",
+  "disposition": "Enduring",
+  "before": "A field surgeon who followed a mercenary army",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "Rough rope binds both her wrists, a slack length hanging between them, and a thick iron band collar sits round her neck with a short broken chain hanging from it.",
+  "jobPiece": "a wooden splint and a roll of linen bandage",
   "keepsake": ""
  }
 ]

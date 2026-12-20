@@ -78,37 +78,37 @@
   "group": "dark",
   "job": "Dark (Magic fighting style)",
   "id": "dark-3",
-  "name": "Orc night-cloaked protector",
-  "archetypeFamily": "gentle giant",
-  "twist": "A kind, enormous orc whose quiet darkness hides frightened people from those who hunt them.",
-  "personality": "kind, calm, patient, protective",
-  "expression": "soft, reassuring smile with lowered eyes",
-  "face": "deep pine-green orc skin, a wide gentle face with full cheeks and a strong rounded chin, a broad soft nose, large smooth ivory tusks, thick relaxed brows over gentle amber eyes, long thick black curls spilling past the shoulders",
+  "name": "Orc funeral mourner",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A somber orc mourner who draws darkness from old grief and expects little comfort from anyone.",
+  "personality": "somber, quiet, cynical, steady",
+  "expression": "a heavy-lidded, unimpressed half-frown",
+  "face": "a broad, heavy-boned handsome adult orc face with slate grey-green skin, a wide clean-shaven square jaw, a low strong brow, a broad straight nose, full unsmiling lips, two small neat tusks, heavy-lidded storm-grey eyes and long straight black hair worn loose to the shoulders with a centre parting",
   "body": "bara",
-  "bodyText": "enormous, heavily muscled build with very wide shoulders, a deep chest, sculpted abs and huge hands, deep pine-green skin",
+  "bodyText": "a huge sculpted chest, hard defined abs, broad heavy shoulders and thick arms, smooth slate grey-green skin",
   "mark": "",
-  "heightCm": 200,
+  "heightCm": 194,
   "bulge": "none",
   "clothingFamily": "non-revealing, plain",
-  "clothingSubtype": "hooded wool cloak and long tunic",
-  "clothes": "vast dusk-purple wool cloak falling to the calves in heavy folds, a soft deep cowl lying around the neck, two big lantern-amber toggles joined by a cord at the collar, a loose long mist-grey tunic to the knees with wide sleeves, dusk-purple wool trousers, soft grey felt boots",
+  "clothingSubtype": "long greatcoat buttoned high",
+  "clothes": "a long mourning-black wool greatcoat falling to the shins, double-breasted and buttoned high to the throat with cold-silver buttons, broad shoulders and a tall turned-up collar, deep cuffs turned back to show lily-violet silk lining, a cold-silver silk cravat tied at the neck, black trousers and black buckled boots",
   "palette": [
    [
-    "dusk purple",
-    "#5a4a8c"
+    "mourning black",
+    "#16151b"
    ],
    [
-    "mist",
-    "#b7c9d0"
+    "cold silver",
+    "#c8ccd4"
    ],
    [
-    "lantern amber",
-    "#f2b04c"
+    "lily violet",
+    "#9a7cc8"
    ]
   ],
-  "kit": "a soft, sheltering veil of darkness that spreads from the folds of his cloak",
-  "variant": "sheltering darkness",
-  "work": "nature: gardener who grows mushrooms and shade vegetables on the farm"
+  "kit": "a black iron funeral lantern on a short ring handle, a single pale violet flame inside it pouring out slow coils of darkness",
+  "variant": "funeral lantern",
+  "work": "Lore: curator who keeps the old relics and records of the company"
  },
  {
   "kind": "merc",

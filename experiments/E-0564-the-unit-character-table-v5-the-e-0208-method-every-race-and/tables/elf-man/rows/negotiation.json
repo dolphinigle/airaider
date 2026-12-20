@@ -4,74 +4,74 @@
   "group": "negotiation",
   "job": "Negotiation (work skill)",
   "id": "negotiation-1",
-  "name": "Elf peace broker",
-  "archetypeFamily": "smiling schemer",
-  "twist": "A soft-voiced, smiling elf who brokers peace between rivals and profits quietly from both.",
-  "personality": "polite, patient, observant, calculating",
-  "expression": "a soft closed-lip smile, eyes curved shut",
-  "face": "fair porcelain skin, long slender pointed ears, a narrow adult face with high cheekbones, a fine straight nose and thin smiling lips; eyes curved shut in a smile, green when they open; pale green hair, long, straight and glossy, parted in the centre",
-  "body": "slender",
-  "bodyText": "tall and willowy, narrow waist, long neck and limbs, light lean muscle under smooth fair skin",
+  "name": "Elf supply broker",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A hard elf supply broker who closes every deal the fastest way and spares no sentiment.",
+  "personality": "cold, efficient, decisive, blunt",
+  "expression": "a flat, level stare with a faint, unimpressed set to the mouth",
+  "face": "long pointed elf ears, warm brown skin, a lean angular adult face with high sharp cheekbones, a straight narrow nose, a firm clean-shaven jaw and a thin hard mouth; cold pale green eyes, very bright against the skin, under straight black brows; short black hair slicked straight back under the cap",
+  "body": "hunk",
+  "bodyText": "broad-shouldered and well muscled, a firm chest, strong arms and a trim waist, warm brown skin",
   "mark": "",
   "heightCm": 186,
   "bulge": "none",
-  "clothingFamily": "non-revealing, plain",
-  "clothingSubtype": "layered ambassador's robe",
-  "clothes": "floor-length pearl-grey ambassador's robe in three loose layers, ink-dark under-robe showing at the crossed collar and hem, very wide sleeves falling past the fingertips, a long absinthe-green silk stole hanging straight down the front, flat ink-dark sash; only face and neck show",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted quartermaster's coat, infantry cut",
+  "clothes": "a single-breasted ink-green quartermaster's coat cut close over the chest and arms and ending at the hip, a single row of polished steel buttons from throat to waist, a high brick-red standing collar and brick-red turned-back cuffs, a low flat-topped ink-green peaked cap with a steel badge and a short black visor, a narrow black leather cross belt with a steel buckle, fitted steel-grey wool breeches and tall polished black riding boots",
   "palette": [
    [
-    "pearl grey",
-    "#c6c8ce"
+    "ink green",
+    "#1f3b33"
    ],
    [
-    "absinthe",
-    "#9fb83b"
+    "steel buckle",
+    "#a7adb3"
    ],
    [
-    "ink",
-    "#23263a"
+    "brick red",
+    "#a8402e"
    ]
   ],
-  "kit": "a slim ink-lacquered treaty scroll case with silver caps and a plain wax seal stamp on an absinthe cord",
-  "variant": "treaty scroll case",
-  "work": "Negotiation: brokers truces and treaty terms between rival houses at the trading office"
+  "kit": "a heavy brass abacus with dark wooden beads and a tied bundle of plain rolled requisitions closed with brick-red wax seals",
+  "variant": "brass abacus",
+  "work": "Negotiation: buys and sells the camp's supplies as its broker"
  },
  {
   "kind": "merc",
   "group": "negotiation",
   "job": "Negotiation (work skill)",
   "id": "negotiation-2",
-  "name": "Elf fine-food trader",
-  "archetypeFamily": "foodie",
-  "twist": "A merry, round elf who trades in cheese, wine and honey and samples everything with joy.",
-  "personality": "merry, generous, sociable, shrewd about quality",
-  "expression": "a wide, rosy-cheeked grin",
-  "face": "rosy fair skin, long pointed ears flushed pink at the tips, a round handsome adult face with full cheeks, a dimpled chin and a short rounded nose; merry brown eyes with laugh lines, thick brows; short, curly brown hair",
-  "body": "chubby",
-  "bodyText": "a big soft belly, soft chest, thick arms and thighs, little visible muscle, rosy fair skin",
+  "name": "Elf spice trader",
+  "archetypeFamily": "genki",
+  "twist": "A bubbly elf spice trader who calls out to every buyer and never runs out of energy.",
+  "personality": "bubbly, loud, tireless, friendly, quick",
+  "expression": "a wide open-mouthed grin with bright, eager eyes",
+  "face": "long pointed elf ears, golden-tanned skin, a long slim adult face with high cheekbones, a fine slightly hooked nose and a wide laughing mouth, clean-shaven; bright hazel eyes under arched chestnut brows; curly chestnut hair tied back in a short bouncy tail, loose curls springing at the temples",
+  "body": "slender",
+  "bodyText": "tall, slim and long-limbed, a light lean chest and a flat stomach, golden-tanned skin",
   "mark": "",
-  "heightCm": 170,
+  "heightCm": 181,
   "bulge": "none",
-  "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "stretched waistcoat",
-  "clothes": "plum wool waistcoat stretched snug over a big soft belly, its honey-gold buttons straining, over a biscuit linen shirt with full puffed sleeves and tight cuffs, a honey-yellow neckcloth, snug plum knee breeches, biscuit stockings and buckled brown shoes",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, long sleeveless merchant's vest",
+  "clothes": "a long sleeveless saffron silk vest falling to mid-thigh, worn open over the bare chest and stomach, its edges and deep armholes embroidered in cinnamon vine patterns, a wide sash striped in saffron, cinnamon and indigo wound twice round the waist, loose indigo-night trousers gathered tight at the ankles, plain gold cuffs on both upper arms, soft cinnamon leather slippers with turned-up toes",
   "palette": [
    [
-    "plum",
-    "#7b3563"
+    "saffron",
+    "#f2a12e"
    ],
    [
-    "honey",
-    "#eab64c"
+    "cinnamon",
+    "#8a4126"
    ],
    [
-    "biscuit",
-    "#e9d5ae"
+    "indigo night",
+    "#23285a"
    ]
   ],
-  "kit": "a shallow silver tasting cup on a neck chain and a small wooden sample crate of cheese wedges, honey jars and little wine bottles with no labels",
-  "variant": "tasting cup, sample crate",
-  "work": "Negotiation: buys and sells cheese, wine and honey at the trading post, setting prices by taste"
+  "kit": "a small brass hanging spice scale with two shallow pans and a string of little cloth sample pouches of bright red, yellow and brown spices",
+  "variant": "spice scale",
+  "work": "Negotiation: sells spices and buys in new stock at the trading stall"
  },
  {
   "kind": "merc",

@@ -150,48 +150,49 @@
   "group": "thrall-survival",
   "job": "Survival (top skill of a thrall)",
   "id": "thrall-survival-4",
-  "name": "Island reef-fisherman thrall",
-  "archetypeFamily": "old hand",
-  "twist": "A seasoned Island reef fisherman who teaches beginners his nets and likes his settled days.",
-  "personality": "seasoned, patient, easy-going, kindly",
-  "expression": "crinkled warm half-smile",
-  "face": "a Polynesian islander face, sun-tanned skin, short grey curls, white stubble, crinkled brown eyes, a broad soft nose, deep laugh lines",
-  "body": "mature",
-  "bodyText": "mature sturdy build, tanned weathered chest and strong forearms",
+  "name": "Island shell-diver thrall",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A young, nervous Island shell diver who startles at loud voices and still brings back full baskets.",
+  "personality": "nervous, earnest, hardworking, gentle, eager to please",
+  "expression": "wide, wary hazel eyes and a shy, hopeful half-smile",
+  "face": "a Polynesian islander face, tanned golden skin, shaggy sun-streaked brown hair falling to the jaw, wide shy hazel eyes under soft brows, a freckled broad soft nose, full lips, a clean-shaven rounded jaw",
+  "body": "hunk",
+  "bodyText": "a toned swimmer's build, broad tanned shoulders, a firm tanned chest, a flat stomach, long strong legs",
   "mark": "",
-  "heightCm": 174,
+  "heightCm": 178,
   "bulge": "none",
-  "clothingFamily": "revealing",
-  "clothingSubtype": "open chest",
-  "clothes": "faded orange fishing shirt unbuttoned and hanging open, sleeves rolled to the elbow, salt-grey trousers rolled to the calf, bare feet",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short dull-blue cotton diver's wrap shirt crossed and tied snug at the waist with a frayed sand-coloured cord, arms bare from the shoulder, a sliver of tanned stomach showing above frayed faded-sand short trousers cut at mid-thigh, bare legs and feet",
   "palette": [
    [
-    "faded orange",
-    "#c97f48"
+    "dull blue",
+    "#5c7392"
    ],
    [
-    "salt grey",
-    "#a7a49d"
+    "faded sand",
+    "#c1ad87"
    ],
    [
-    "palm green",
-    "#6f8a50"
+    "conch pink",
+    "#e0aaa0"
    ]
   ],
-  "kit": "a round casting net with a ring of small lead weights",
-  "variant": "weighted cast net",
-  "work": "Survival: reef fishing with a cast net",
+  "kit": "a woven palm-leaf fish basket",
+  "variant": "woven fish basket",
+  "work": "Survival: diving for shellfish and netting reef fish for the camp kitchen",
   "heritage": "beach",
   "skin": "tanned",
   "dress": "southern",
-  "disposition": "Enduring",
-  "before": "A reef fisherman who taught his whole bay",
-  "clothesKind": "worn-out",
-  "ragsCut": "",
+  "disposition": "Fearful",
+  "before": "A shell diver on his village's reef",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
   "restraintWeight": "very light",
-  "restraint": "A thin rawhide collar tied with cord, its front smooth and plain all the way round.",
-  "jobPiece": "casting net",
-  "keepsake": "woven palm bracelet in palm green"
+  "restraint": "A thin plaited cord is tied round his right ankle.",
+  "jobPiece": "woven palm-leaf fish basket",
+  "keepsake": "a pale pink conch-shell bead on a cord",
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",

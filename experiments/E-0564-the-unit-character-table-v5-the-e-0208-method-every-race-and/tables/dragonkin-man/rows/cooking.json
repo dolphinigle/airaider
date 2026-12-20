@@ -41,37 +41,37 @@
   "group": "cooking",
   "job": "Cooking (work skill)",
   "id": "cooking-2",
-  "name": "Dragonkin sauce cook",
-  "archetypeFamily": "bishop cynic",
-  "twist": "A sour dragonkin sauce cook who insults every palate and quietly feeds the beggars at the door.",
-  "personality": "sour, sharp-tongued, proud, secretly kind",
-  "expression": "a disdainful half-sneer with one brow raised",
-  "face": "an anthro dragon head with charcoal scales and a dull gold lower jaw and throat; a lean, angular snout, high sharp cheek ridges, slanted brows; thin black horns curling tightly back beside his head; no head hair: sleek scales over his crown; sharp, narrow yellow eyes",
+  "name": "Dragonkin pastry chef",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool, quiet dragonkin pastry chef who decorates cakes with flawless calm and rarely smiles.",
+  "personality": "cool, quiet, precise, patient, quietly kind",
+  "expression": "a calm, level gaze with a closed, unsmiling mouth",
+  "face": "smooth pale ice-blue scales with a snow-white jaw and throat, a long slender tapered snout, a fine narrow jaw, a row of small neat spines down the back of the head, slim dark lilac horns curving smoothly back, cool pale grey eyes under straight brows; no head hair: smooth scales over his crown between the horns",
   "body": "hunk",
-  "bodyText": "athletic hunk build, square shoulders, firm pecs, a trim waist and defined abs; smooth charcoal scales, a dull gold scaled chest and belly, a slim charcoal tail",
+  "bodyText": "tall hunk build, broad shoulders, firm chest and toned arms, smooth pale ice-blue scales all over, white-scaled chest and belly, long slim tail",
   "mark": "",
-  "heightCm": 181,
+  "heightCm": 186,
   "bulge": "none",
   "clothingFamily": "uniform, body-hugging",
-  "clothingSubtype": "fitted cook's jacket",
-  "clothes": "a fitted pepper-grey cook's jacket with two rows of coal-black buttons, cut close to his chest and waist, a mustard neckerchief knotted at the throat, sleeves turned back once, narrow coal-black trousers and polished black ankle boots",
+  "clothingSubtype": "fitted pastry chef's jacket",
+  "clothes": "a fitted glacé-lilac double-breasted pastry chef's jacket with cocoa-black buttons, cut snug across his chest and shoulders, sleeves pushed to the elbow over pale scaled forearms, a narrow sugar-pink neckerchief at the collar, slim cocoa-black trousers and polished black leather shoes",
   "palette": [
    [
-    "pepper grey",
-    "#6c6a6b"
+    "glacé lilac",
+    "#c7b6e3"
    ],
    [
-    "mustard",
-    "#cf9f22"
+    "cocoa black",
+    "#2a1f24"
    ],
    [
-    "coal",
-    "#26252a"
+    "sugar pink",
+    "#f2a9c4"
    ]
   ],
-  "kit": "a long-handled copper saucepan and a wire whisk",
-  "variant": "saucepan and whisk",
-  "work": "cooking: makes the sauces and gravies in the kitchen"
+  "kit": "a cloth piping bag filled with pink icing and a slim steel palette knife",
+  "variant": "piping bag and palette knife",
+  "work": "Cooking: bakes, pipes and decorates cakes and pastries in the camp kitchen"
  },
  {
   "kind": "merc",
@@ -129,25 +129,25 @@
   "bulge": "large",
   "clothingFamily": "skimpy",
   "clothingSubtype": "bare-chested with hide shorts",
-  "clothes": "bare scaled chest and arms, a singed red headcloth tied across his brow below the horns, fitted soot-black heatproof hide shorts, a wide ash-grey leather belt with nothing hanging from it, ash-grey cloth wraps round his forearms and shins, bare clawed feet",
+  "clothes": "bare scaled chest and arms, a cobalt-blue headcloth tied across his brow below the horns, fitted oxblood-brown heatproof hide shorts, a wide saffron-dyed leather belt with nothing hanging from it, saffron cloth wraps round his forearms and shins, bare clawed feet",
   "palette": [
    [
-    "singed red",
-    "#b5301f"
+    "cobalt",
+    "#2f4fa8"
    ],
    [
-    "ash",
-    "#a59c94"
+    "saffron",
+    "#e8a72a"
    ],
    [
-    "soot",
-    "#332c2a"
+    "oxblood",
+    "#5a1a1e"
    ]
   ],
   "kit": "a long iron roasting spit holding a browned joint of meat, and his own fire breath to roast it",
   "variant": "fire-breath roasting spit",
   "work": "cooking: roasts the meat for the kitchen over his own fire breath",
-  "lowerGarment": "fitted soot-black heatproof hide shorts"
+  "lowerGarment": "fitted oxblood-brown heatproof hide shorts"
  },
  {
   "kind": "merc",

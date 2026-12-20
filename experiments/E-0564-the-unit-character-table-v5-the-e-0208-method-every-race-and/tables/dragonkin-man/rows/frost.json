@@ -116,36 +116,36 @@
   "group": "frost",
   "job": "Frost (Magic fighting style)",
   "id": "frost-4",
-  "name": "Dragonkin glacier-cave ice warden",
-  "archetypeFamily": "stoic warrior",
-  "twist": "A silent dragonkin from the glacier caves who raises walls of blue ice and stands behind none.",
-  "personality": "silent, brave, steadfast, self-controlled",
-  "expression": "a calm, steady gaze with a firm jaw",
-  "face": "glossy glacier-blue scales with a silver jaw and throat, a heavy square snout, a strong wide jaw, a low ridged brow, short silver fins behind the cheeks, thick translucent blue horns curving up and back like clear ice, deep blue eyes; no head hair: a low ridge of smooth scales over his crown",
-  "body": "bara",
-  "bodyText": "towering, heavily muscled build with a deep chest, sculpted abs and enormous shoulders and arms, glossy glacier-blue scales, a silver scaled chest and belly, a thick powerful tail",
+  "name": "Dragonkin frost-ward guardian",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, soft-spoken dragonkin who coats his comrades in frost armour and takes every blow for them.",
+  "personality": "gentle, soft-spoken, steadfast, protective, patient",
+  "expression": "a soft, reassuring half-smile with calm, lowered eyes",
+  "face": "a broad, square adult dragon face with matt silver-white scales and a pale ice-blue lower jaw and throat, a short wide snout with a blunt nose, a heavy rounded brow, frost-white lashes, two broad blunt horns in pale pearl-grey jutting straight back from the temples like short tusks, soft clear blue eyes; no head hair: a low row of small frost-tipped spines over his crown",
+  "body": "bear",
+  "bodyText": "massive bear build, broad heavy shoulders, thick strong arms, a big solid round belly, matt silver-white scales all over, pale ice-blue scaled chest and belly, a long thick tail",
   "mark": "",
-  "heightCm": 199,
+  "heightCm": 195,
   "bulge": "none",
   "clothingFamily": "armored",
-  "clothingSubtype": "sleeveless layered plate with a plated skirt",
-  "clothes": "a sleeveless cuirass of broad overlapping deep-sea blue plates with frosted silver edges, moulded to his chest, bare scaled upper arms, large blue forearm plates, a very wide grey-brown fur belt, a knee-length skirt of matching blue plates over dark blue padded trousers, and silver-edged greaves",
+  "clothingSubtype": "scale coat over gambeson",
+  "clothes": "a thick knee-length coat of overlapping pale rime-blue steel scales rimed with white frost at the edges, short-sleeved and closed down the front over his round belly, worn over a quilted mulberry gambeson that shows at the high collar, the forearms and the hem, a wide hoarfrost-white leather belt with a plain round buckle, fitted mulberry wool trousers, hoarfrost-white fur-topped boots",
   "palette": [
    [
-    "glacier blue",
-    "#15557d"
+    "rime blue",
+    "#8fbcd4"
    ],
    [
-    "frosted silver",
-    "#c9d7df"
+    "mulberry",
+    "#6b2d4f"
    ],
    [
-    "fur belt",
-    "#8d7b68"
+    "hoarfrost",
+    "#e8eef2"
    ]
   ],
-  "kit": "thick walls of clear blue ice raised by his magic, and heavy silver-clawed gauntlets",
-  "variant": "blue ice walls",
-  "work": "mining: cuts and hauls building stone at the quarry"
+  "kit": "a broad round shield of thick clear blue ice rimmed in mulberry leather, with thin plates of glowing frost armour forming around his free hand",
+  "variant": "ice shield and frost ward",
+  "work": "Animal Handling: feeds, brushes and beds down the shaggy cattle in the winter barn"
  }
 ]

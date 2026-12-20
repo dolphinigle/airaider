@@ -117,73 +117,73 @@
   "group": "roguery",
   "job": "Roguery (work skill)",
   "id": "roguery-4",
-  "name": "Dragonkin devoted Salon host",
-  "archetypeFamily": "loyal retainer",
-  "twist": "A devoted dragonkin Salon host who remembers each guest's favourite seat and guards their privacy.",
-  "personality": "devoted, attentive, discreet, warm",
-  "expression": "a composed, welcoming half-smile",
-  "face": "glossy chestnut-brown scales with a peach lower jaw and throat, a neat tapered snout with a clean jawline, short dark horns polished to a shine and curving close to the head, fine darker scales like brows over attentive deep-brown eyes; no head hair: smooth chestnut scales over his crown",
+  "name": "Dragonkin Salon tease courtier",
+  "archetypeFamily": "sadistic villain",
+  "twist": "A cruel, handsome dragonkin courtier who teases Salon guests with sweet words and enjoys every blush.",
+  "personality": "cruel, charming, patient, teasing, self-assured",
+  "expression": "a slow, knowing smile with half-lowered eyes",
+  "face": "a handsome adult dragon face with satin dark violet scales and a soft lilac lower jaw and throat, a sleek tapered snout with a fine pointed chin, smooth high cheek ridges, sharp pewter-grey horns swept straight back from the brow, narrow gold eyes with slit pupils; sleek silver hair growing from his crown and falling in straight bangs over his left eye, cut short behind",
   "body": "hunk",
-  "bodyText": "trim, muscular hunk build covered in glossy chestnut scales, square shoulders, a firm peach-scaled chest and flat peach abs, a narrow waist, a smooth chestnut tail",
+  "bodyText": "tall hunk build, broad shoulders, firm chest, narrow waist, satin dark violet scales all over, lilac-scaled throat and chest, long slim tail",
   "mark": "",
-  "heightCm": 181,
+  "heightCm": 188,
   "bulge": "none",
-  "clothingFamily": "uniform, body-hugging",
-  "clothingSubtype": "host's tailcoat",
-  "clothes": "a fitted cocoa-brown tailcoat with old-silver buttons cut close to his shoulders and waist, a snug peach waistcoat over a white high-collared shirt, spotless white gloves, slim cocoa trousers, polished dark brown shoes",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced velvet doublet, slim hose",
+  "clothes": "a midnight-blue velvet doublet laced tight up both sides with scarlet cord and moulded to his chest and waist, its high collar left open in a deep V that bares the lilac scales of his throat and upper chest, close-fitting sleeves slashed at the shoulders to show scarlet silk, slim midnight hose, pewter-buckled black ankle boots open at the clawed toes",
   "palette": [
    [
-    "cocoa",
-    "#4b2e27"
+    "midnight velvet",
+    "#2a2350"
    ],
    [
-    "peach",
-    "#f6b99a"
+    "rakish scarlet",
+    "#d2384a"
    ],
    [
-    "old silver",
-    "#a9a9a6"
+    "pewter",
+    "#9aa0a8"
    ]
   ],
-  "kit": "a closed leather guest book with a plain cover and an old-silver candlestick with one lit candle",
-  "variant": "guest book and candlestick",
-  "work": "Roguery: host at the Salon, receiving the guests, seating them and keeping their visits private"
+  "kit": "a folded black silk hand fan with pewter ribs and a crystal wine glass of dark red wine",
+  "variant": "silk hand fan",
+  "work": "Roguery: entertains guests at the Salon as a charming courtier, with flattery and conversation"
  },
  {
   "kind": "merc",
   "group": "roguery",
   "job": "Roguery (work skill)",
   "id": "roguery-5",
-  "name": "Dragonkin ice-silk courtier",
-  "archetypeFamily": "kuudere",
-  "twist": "An expressionless dragonkin courtier whose few quiet words are treasured by everyone who hears them.",
-  "personality": "cool, quiet, observant, secretly tender",
-  "expression": "calm and unreadable, with a level gaze",
-  "face": "pale ice-blue scales with a white lower jaw and throat, a long, slim, elegant snout, slender crystal-clear horns rising in a gentle backward curve, a few glassy scales along the cheekbones, narrow frosty-blue eyes; long, perfectly straight silver hair growing from his crown between the horns and falling down his back",
-  "body": "hunk",
-  "bodyText": "tall, sleek hunk build covered in pale ice-blue scales, broad shoulders, a defined white-scaled chest and abs, a tight waist, long legs, a slim ice-blue tail with clear spines",
+  "name": "Dragonkin Salon wine host",
+  "archetypeFamily": "daddy",
+  "twist": "A warm, easy-going dragonkin host who pours the wine and makes every Salon guest feel at home.",
+  "personality": "warm, easy-going, generous, attentive, fatherly",
+  "expression": "a broad, welcoming smile with crinkled eyes",
+  "face": "a warm, handsome adult dragon face with glossy metallic bronze scales and a cream lower jaw and throat, a short rounded snout, full soft cheeks with small fan-shaped cheek frills, smooth heavy brows, dark chocolate ram horns curled in a full spiral beside each ear, kind amber eyes with laugh creases; no head hair: smooth bronze scales over his crown between the horns",
+  "body": "musclegut",
+  "bodyText": "big musclegut build, thick arms and broad chest over a big round belly, glossy metallic bronze scales all over, cream-scaled chest and belly, thick heavy tail",
   "mark": "",
-  "heightCm": 188,
+  "heightCm": 186,
   "bulge": "none",
-  "clothingFamily": "skintight",
-  "clothingSubtype": "fitted silk sheath tunic",
-  "clothes": "a silver-blue high-necked silk sheath tunic with long sleeves, fitted to every line of his chest and waist and falling to mid-thigh with a slit at each side, pale orchid knotted clasps down one side, close deep-teal trousers, soft deep-teal slippers",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "host's waistcoat and tailcoat",
+  "clothes": "a dusty-rose brocade waistcoat buttoned snug and straining over his chest and round belly, a fitted chocolate wool tailcoat with satin lapels cut tight across the shoulders and thick arms, a sky-blue silk cravat at the throat, white shirt cuffs at the wrists, close chocolate trousers and polished brown buckle shoes",
   "palette": [
    [
-    "silver blue",
-    "#a5bdd3"
+    "host rose",
+    "#c9848a"
    ],
    [
-    "winter teal",
-    "#0f5f73"
+    "chocolate",
+    "#4a2c24"
    ],
    [
-    "pale orchid",
-    "#d3a6dc"
+    "sky silk",
+    "#9cc4e4"
    ]
   ],
-  "kit": "a small carved ivory game board with a pouch of teal and white playing pieces",
-  "variant": "ivory game board",
-  "work": "Roguery: courtier at the Salon, playing quiet board games with guests and keeping them company"
+  "kit": "a cut-crystal wine decanter of pale gold wine and a pair of crystal goblets",
+  "variant": "crystal decanter",
+  "work": "Roguery: hosts the Salon evenings, pouring wine and putting every guest at ease"
  }
 ]

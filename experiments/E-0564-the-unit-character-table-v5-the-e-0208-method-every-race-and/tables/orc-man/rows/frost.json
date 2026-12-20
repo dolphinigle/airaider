@@ -116,36 +116,36 @@
   "group": "frost",
   "job": "Frost (Magic fighting style)",
   "id": "frost-4",
-  "name": "Orc winter-court envoy",
-  "archetypeFamily": "smiling schemer",
-  "twist": "A courteous orc envoy whose warm smile never melts the ice beneath his rivals' feet.",
-  "personality": "courteous, charming, calculating, patient",
-  "expression": "warm, knowing smile, eyes slightly narrowed",
-  "face": "smooth pale jade skin, silver hair falling sleek and straight to the shoulders, smiling violet eyes with long silver lashes, fine arched brows, high cheekbones, a clean-shaven elegant jaw, small neat polished tusks, pointed ears",
-  "body": "hunk",
-  "bodyText": "tall, well-cut muscular build, broad shoulders tapering to a trim waist, smooth pale jade skin",
-  "mark": "",
-  "heightCm": 188,
+  "name": "Orc frost officer",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sharp-tongued orc frost mage who teases his comrades cruelly and freezes anyone who harms them.",
+  "personality": "sarcastic, sharp, cold-tempered, fiercely protective",
+  "expression": "a thin, mocking half-smile",
+  "face": "a square, handsome adult orc face with cool sage-green skin, a clean-shaven hard jaw, high flat cheekbones, a straight broad nose, two long straight ivory tusks, ice-pale hair slicked straight back from a high brow, straight pale brows, a sharp pale blue right eye and the left eye clouded white by old frostbite, long pointed ears",
+  "body": "bara",
+  "bodyText": "huge sculpted muscle, a broad deep chest, thick arms and shoulders, a narrow hard waist with sculpted abs, smooth cool sage-green skin",
+  "mark": "eye: left eye clouded white by old frostbite",
+  "heightCm": 193,
   "bulge": "none",
   "clothingFamily": "military",
-  "clothingSubtype": "fitted diplomatic dress coat",
-  "clothes": "a fitted periwinkle officer's dress coat nipped at the waist, with wide smoky-white fur lapels, silver buttons and slim silver shoulder cords, a smoky-white high-collared shirt with a deep berry cravat, smoky-white gloves, close deep berry breeches, tall polished black boots",
+  "clothingSubtype": "fitted winter officer coat",
+  "clothes": "a deep teal wool winter officer's coat cut close over his broad chest and arms, buttoned high to a short stand collar and falling to mid-thigh, rows of frost-lilac braided frogging across the chest, frost-lilac cuffs, a sunrise-orange silk sash knotted at the waist, close deep teal wool breeches, tall polished black riding boots, pale grey leather gloves",
   "palette": [
    [
-    "periwinkle",
-    "#7f8fe0"
+    "deep teal",
+    "#13414a"
    ],
    [
-    "smoky white",
-    "#e8e6ee"
+    "frost lilac",
+    "#c2b4e0"
    ],
    [
-    "deep berry",
-    "#9c1f52"
+    "sunrise orange",
+    "#e88a3a"
    ]
   ],
-  "kit": "a slim silver-topped envoy's cane and his frost magic: sheets of glossy black ice and fine creeping frost",
-  "variant": "hidden black ice",
-  "work": "roguery: a courtier of the Salon who charms noble guests with polished conversation"
+  "kit": "no weapon, only his frost magic: volleys of long, razor-sharp clear blue icicles",
+  "variant": "razor icicles",
+  "work": "Doctor: sets broken bones and packs swellings with ice in the infirmary"
  }
 ]

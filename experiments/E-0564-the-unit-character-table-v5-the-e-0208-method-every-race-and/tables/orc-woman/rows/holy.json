@@ -40,36 +40,36 @@
   "group": "holy",
   "job": "Holy (Spirit fighting style)",
   "id": "holy-2",
-  "name": "Orc sun-mace crusader",
-  "archetypeFamily": "hot-blooded",
-  "twist": "A thunderous orc crusader who charges with a shining mace and prays at full volume.",
-  "personality": "fiery, fearless, loud, sincere",
-  "expression": "a fierce, tusked battle grin",
-  "face": "a strong, handsome adult orc face with vivid green skin, pointed ears, sturdy upright tusks, a square jaw, a broad straight nose and thick dark red brows; blazing gold eyes; short fiery red-orange hair swept back from the forehead in rough, flame-like locks",
-  "body": "athletic",
-  "bodyText": "toned, powerful muscle, broad firm shoulders, strong bare arms, solid thighs, vivid green skin",
+  "name": "Orc paladin princess",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A gracious, proud orc paladin princess who fights in gleaming white plate with a sun-bright sabre.",
+  "personality": "gracious, proud, refined, brave, a little haughty",
+  "expression": "poised, gracious smile, chin lifted",
+  "face": "a lovely adult orc woman's face with pale moss-green skin, a soft heart shape, a small straight nose, a faint cleft in the chin and full rose-tinted lips; small pearl-white tusks; large violet eyes with long dark lashes under softly arched honey brows; long pointed ears with small gold sunburst studs; honey-blonde hair in long ringlet curls falling past the shoulders, worn half up under a slim gold circlet",
+  "body": "voluptuous",
+  "bodyText": "a tall, very full-busted figure with wide hips, soft strong thighs and firm sword-arm shoulders, pale moss-green skin",
   "mark": "",
-  "heightCm": 184,
+  "heightCm": 182,
   "clothingFamily": "armored",
-  "clothingSubtype": "full enamelled plate",
-  "clothes": "full crusade-red enamelled plate from throat to toe, a rounded breastplate with a raised sun-yellow sunburst, layered pauldrons with sun-ray edges, complete plated arms and plate-grey gauntlets, short overlapping steel tassets over plated thighs, winged knee guards and pointed plate-grey steel boots, plate-grey mail showing at the joints; only her head is bare",
+  "clothingSubtype": "white-and-gold paladin plate with a long silk tabard skirt",
+  "clothes": "a polished white plate breastplate moulded to the figure and etched with a gold sunburst, its sweetheart top edge lined in dawn-rose silk with the collarbones bare; rounded white pauldrons and vambraces trimmed in gold, white gauntlets, a gold-plated fauld at the waist, a long sweeping dawn-rose silk tabard skirt falling to the ankle and slit at the front to mid-thigh, white plate greaves and gold-edged sabatons",
   "palette": [
    [
-    "crusade red",
-    "#d7301f"
+    "paladin white",
+    "#f5f3ec"
    ],
    [
-    "sun yellow",
-    "#ffd54a"
+    "radiant gold",
+    "#e0b13a"
    ],
    [
-    "plate grey",
-    "#b7bcc2"
+    "dawn rose",
+    "#c8566e"
    ]
   ],
-  "kit": "a heavy steel mace with two broad, wing-like flanges, its head blazing with sun-yellow light",
-  "variant": "radiant two-flanged mace",
-  "work": "Athletics: splits logs and stacks the firewood in the Work Yard"
+  "kit": "a curved cavalry sabre with a gilded basket hilt, its blade shining with warm golden sunlight, in a white scabbard with gold fittings",
+  "variant": "cavalry sabre",
+  "work": "Roguery: hosts and charms the noble guests in the Salon as its courtier"
  },
  {
   "kind": "merc",

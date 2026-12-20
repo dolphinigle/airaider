@@ -83,39 +83,39 @@
   "group": "alchemy",
   "job": "Alchemy (work skill)",
   "id": "alchemy-3",
-  "name": "Tribal arrow-poison brewer",
-  "archetypeFamily": "ruthless pragmatist",
-  "twist": "A practical Tribal poison brewer who asks only for the dose and the payment.",
-  "personality": "practical, blunt, unhurried, coolly professional",
-  "expression": "a level, unimpressed stare, mouth set flat",
-  "face": "a Tribal face, deep brown skin, tight straight-back cornrows ending at the nape, sharp amber eyes under heavy straight brows, high wide cheekbones, a broad nose, a strong square jaw",
+  "name": "Tribal salve maker",
+  "archetypeFamily": "tsundere",
+  "twist": "A sharp-tongued Tribal salve maker who scolds clumsy helpers and slips each of them a pot of balm anyway.",
+  "personality": "sharp-tongued, proud, caring, hard-working",
+  "expression": "a stern frown with a faint blush, one brow raised",
+  "face": "a Tribal face, rich brown skin, a soft round face with full cheeks, wide-set dark brown eyes under straight thick brows, a broad rounded nose, full lips pursed in a pout, black coiled hair gathered in a big high puff bound with a rose wrapped band, small cream bead earrings",
   "body": "curvy",
-  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; deep brown hands and throat",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; rich brown bare shoulders, arms and calves",
   "mark": "",
-  "heightCm": 172,
+  "heightCm": 167,
   "clothingFamily": "skintight",
-  "clothingSubtype": "fitted shinobi garb",
-  "clothes": "a close black cross-collared shinobi jacket bound tight at the waist with a poison-green obi sash, tight black leggings wrapped at the shins with bone-white bindings, bone-white tekko arm guards over the backs of the hands, cords of bone beads at the hip, black tabi socks and straw sandals",
+  "clothingSubtype": "wrapped cloth sheath",
+  "clothes": "deep emerald cotton cloth wound snug in overlapping bands from a firm wrapped band across the bust down to the knee, laced up both sides with crossed coral cords, bare shoulders and arms, a shea-cream knotted cord belt, cream bead anklets, bare feet",
   "palette": [
    [
-    "black",
-    "#161616"
+    "deep emerald",
+    "#1f6b4f"
    ],
    [
-    "poison green",
-    "#6abf3a"
+    "coral",
+    "#f08070"
    ],
    [
-    "bone",
-    "#e9e0c9"
+    "shea cream",
+    "#f1e4c3"
    ]
   ],
-  "kit": "a stoppered gourd of poison-green seed paste, small gourd vials on a cord, a stone mortar and pestle",
-  "variant": "seed-paste gourds",
-  "work": "Alchemy: grinds and brews arrow poisons and their antidotes in the workshop",
+  "kit": "a carved wooden salve paddle and a cluster of small stoppered gourd pots on a cord",
+  "variant": "salve paddle and gourd pots",
+  "work": "Alchemy: works shea butter and herbs into healing salves and balms in the workshop",
   "heritage": "tribal",
   "skin": "brown",
-  "dress": "eastern"
+  "dress": "southern"
  },
  {
   "kind": "merc",

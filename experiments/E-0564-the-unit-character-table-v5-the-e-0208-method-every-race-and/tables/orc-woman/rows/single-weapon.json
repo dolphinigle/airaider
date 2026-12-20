@@ -4,36 +4,36 @@
   "group": "single-weapon",
   "job": "Single weapon (Melee fighting style)",
   "id": "single-weapon-1",
-  "name": "Orc falchion war captain",
-  "archetypeFamily": "born leader",
-  "twist": "A commanding orc captain who raises her broad falchion and pulls the whole line forward.",
-  "personality": "commanding, brave, confident, generous",
-  "expression": "a proud, sure smile with a steady gaze",
-  "face": "a handsome adult orc face with strong emerald-green skin, long pointed ears, a broad straight nose, high strong cheekbones, a firm square chin and full lips; two sturdy polished lower tusks; bold arched black brows over golden eyes; thick black hair pulled into a high tail that falls in heavy waves past her shoulders",
-  "body": "voluptuous",
-  "bodyText": "a tall, powerful, voluptuous build with a very full bust, wide hips, soft strong thighs and broad shoulders, smooth emerald-green skin",
+  "name": "Orc scimitar duellist",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A fiery, loud orc duellist who fights with a broad scimitar and charges every challenge head-on.",
+  "personality": "fiery, loud, bold, eager, big-hearted",
+  "expression": "wide fierce grin, blazing eyes, brows raised in challenge",
+  "face": "a sharp, heart-shaped adult orc face with bright jade-green skin, high angular cheekbones, a narrow chin, a slightly hooked nose and a wide grinning mouth; slim upcurved lower tusks; long pointed ears with gold cuffs along the rims; blazing amber eyes under straight dark-orange brows; flame-orange hair in a spiky high ponytail falling to the shoulder blades, both sides shaved short",
+  "body": "athletic",
+  "bodyText": "a toned, sporty build with firm shoulders, defined arms, a flat hard stomach and strong thighs, bright jade-green skin",
   "mark": "",
-  "heightCm": 187,
-  "clothingFamily": "military",
-  "clothingSubtype": "fitted cavalry captain's coat",
-  "clothes": "a knee-length crimson war-captain's coat, fitted at the waist and flared below, with rows of gold frogging, dark bronze buttons and a thick cream fur collar open at the throat; a wide dark bronze-brown leather belt, snug cream-white riding breeches, crimson-cuffed leather gloves and tall dark brown boots",
+  "heightCm": 178,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide duelling jerkin, fitted breeches",
+  "clothes": "a close-fitted sleeveless sunset-orange hide duelling jerkin with a high collar, laced tight down the front and both sides with charcoal-brown cord, ending at the hip; tight charcoal-brown hide breeches tucked into tall charcoal-brown boots with turquoise turned-down cuffs; a wide turquoise sash knotted at the hip, a charcoal-brown leather guard on the sword forearm, both shoulders and arms bare",
   "palette": [
    [
-    "captain's crimson",
-    "#ba1f2d"
+    "sunset orange",
+    "#f07a2a"
    ],
    [
-    "cream",
-    "#f5ead0"
+    "charcoal brown",
+    "#3a2a24"
    ],
    [
-    "dark bronze",
-    "#7c5a2a"
+    "turquoise",
+    "#2bb7b0"
    ]
   ],
-  "kit": "a broad, heavy-bladed officer's falchion with a dark bronze knuckle guard, and a plain leather scabbard on her belt",
-  "variant": "broad officer's falchion",
-  "work": "Leadership: drill trainer, teaching recruits to march, hold a line and follow orders"
+  "kit": "a broad scimitar with a heavy curved blade widening toward the point, a brass crossguard and a turquoise-wrapped grip, in a charcoal-brown leather scabbard",
+  "variant": "broad scimitar",
+  "work": "Athletics: chops, splits and stacks firewood in the work yard"
  },
  {
   "kind": "merc",

@@ -76,36 +76,36 @@
   "group": "fae",
   "job": "Fae (Spirit fighting style)",
   "id": "fae-3",
-  "name": "Wolfkin winter-fairy knight",
-  "archetypeFamily": "kuudere",
-  "twist": "A cool wolfkin knight of the winter fairies who keeps every bargain to the letter.",
-  "personality": "composed, honourable, exact, reserved, quietly loyal",
-  "expression": "a level, unreadable gaze with closed lips",
-  "face": "an adult long oval face with fair, cool-toned skin; straight, glossy pale-green hair falling to the hips from a centre parting, a small sprig of holly berries pinned at one side; narrow, upright silver-grey wolf ears; clear holly-green eyes with silver lashes, high cheekbones, a slim straight nose, pale lips",
+  "name": "Wolfkin fae-glamour lady",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A haughty wolfkin lady who wears a circlet of fairy glamour and expects every glade to bow.",
+  "personality": "haughty, poised, imperious, refined",
+  "expression": "a cool, lofty half-lidded gaze with a faint superior smile",
+  "face": "a long, narrow adult face with pale ivory skin, sharp high cheekbones, a slim straight nose, a pointed chin and fine silver-lilac brows; long straight silver-lilac hair parted in the middle and falling smooth to the waist, crowned by a thin circlet of silver thorns with tiny glowing pale-gold buds; tall, sleek snow-white wolf ears; rose-pink eyes under long pale lashes",
   "body": "slender",
-  "bodyText": "tall and willowy with long legs, a narrow waist and light sword-trained muscle; fair skin, a sleek silver-grey wolf tail",
+  "bodyText": "tall and willowy with long legs, a narrow waist, slim straight shoulders and light muscle; pale ivory skin; a long, sleek snow-white wolf tail",
   "mark": "",
   "heightCm": 176,
   "clothingFamily": "skintight",
-  "clothingSubtype": "bodysuit with leaf-shaped armour plates",
-  "clothes": "a close silver-green bodysuit of quilted silk with a high neck, long sleeves and full legs, overlapping holly-green enamelled leaf plates at the shoulders and hips, a slim holly-green belt with a red berry clasp, a long holly-green half-cape lined in berry red hanging from one shoulder, knee-high silver-green boots; fully covered, every line of her figure showing",
+  "clothingSubtype": "halter-neck moth-silk sheath with a petal hem",
+  "clothes": "a pale-gold moth-silk sheath dress with a high halter collar, fitted close from throat to knee, bare shoulders, arms and back, ending at mid-calf in short layered foxglove-pink petal ruffles shaped like hanging bells, a narrow deep-moss velvet sash knotted at the hip, thin silver thorn armlets on both upper arms, deep-moss laced heeled sandals",
   "palette": [
    [
-    "silver green",
-    "#a3b9a8"
+    "pale gold",
+    "#e6d58a"
    ],
    [
-    "holly",
-    "#1f4d36"
+    "foxglove",
+    "#b04e95"
    ],
    [
-    "holly berry",
-    "#c32c3a"
+    "deep moss",
+    "#304a2a"
    ]
   ],
-  "kit": "a slender longsword whose blade is made of overlapping clear glass leaves rimmed with frost, its hilt bound in holly-green cord with a glowing red oath-berry",
-  "variant": "glass-leaf frost sword",
-  "work": "crafting: carves and fits fine wooden bowls, boxes and chair joints in the woodshop"
+  "kit": "a slender forearm-long silver wand wound with thorned silver briars, a pale-gold glowing bud at its tip, with small drifting fairy lights around it",
+  "variant": "thorned silver wand",
+  "work": "Roguery: the Salon's courtier, greeting and charming noble guests with fine court manners"
  },
  {
   "kind": "merc",

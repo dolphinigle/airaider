@@ -79,38 +79,37 @@
   "group": "artistry",
   "job": "Artistry (work skill)",
   "id": "artistry-3",
-  "name": "Orc belly dancer",
-  "archetypeFamily": "lecher",
-  "twist": "A shameless, smiling orc belly dancer who picks his favourites in the crowd every night.",
-  "personality": "shameless, flirtatious, confident, playful",
-  "expression": "a slow, hungry smile with heavy-lidded eyes and a warm flush",
-  "face": "warm olive green skin, a handsome long face with high cheekbones, full lips and a clean-shaven jaw, two medium tusks capped in gold, heavy-lidded amber eyes lined in dark kohl, long oiled black waves falling down his back",
+  "name": "Orc clan sword dancer",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent orc who performs the slow clan sword dance and never once smiles at the applause.",
+  "personality": "silent, disciplined, proud, patient",
+  "expression": "a still, unsmiling calm",
+  "face": "a broad, calm adult orc face with dark jade skin, wide-set steady black eyes under thick level brows, a broad slightly flat nose, a deep cleft chin with a short trimmed black jaw beard, two medium polished ivory tusks, and long black hair drawn into a high topknot whose tail falls loose to his waist",
   "body": "bara",
-  "bodyText": "big bara build with a huge chest, sculpted abs, thick arms and powerful hips, smooth oiled warm olive green skin",
+  "bodyText": "massive sculpted muscle, heavy pecs, deep-cut abs and thick bare arms, smooth dark jade skin",
   "mark": "",
-  "heightCm": 188,
-  "bulge": "large",
-  "clothingFamily": "revealing",
-  "clothingSubtype": "sheer panels, closed gauze dancer's top",
-  "clothes": "a closed sheer wine-red gauze top with a high neck and long full sleeves caught in gold cuffs, his chest and abs showing clearly through it, a dusky-rose embroidered band at the throat, its hem tucked into tight low satin-gold trousers gathered at the ankle, a slim gold chain belt with nothing hanging from it, bare feet with gold anklets",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "sleeveless lamellar over a pleated kilt",
+  "clothes": "a sleeveless deep-jade lamellar vest of small lacquered plates laced with dawn-coral cord, cut short at the ribs, with a stiff high jade collar, bare shoulders and arms, a wide dawn-coral sash at the waist, a knee-length pleated ink-indigo kilt, ink-indigo cloth shin wraps, bare feet",
   "palette": [
    [
-    "wine",
-    "#8a1538"
+    "deep jade",
+    "#1f7a5a"
    ],
    [
-    "satin gold",
-    "#e2b04a"
+    "dawn coral",
+    "#f08c7a"
    ],
    [
-    "dusky rose",
-    "#d88b94"
+    "ink indigo",
+    "#262a5c"
    ]
   ],
-  "kit": "two pairs of small brass finger cymbals",
-  "variant": "finger cymbals",
-  "work": "artistry: performs belly dances with finger cymbals for the tavern's evening crowd",
-  "lowerGarment": "tight low satin-gold trousers gathered at the ankle"
+  "kit": "a long, blunt-edged dancing sword with a dark jade grip and a dawn-coral silk cord tied at the pommel",
+  "variant": "blunt dancing longsword",
+  "work": "Artistry: performs the slow clan sword dance for an audience"
  },
  {
   "kind": "merc",

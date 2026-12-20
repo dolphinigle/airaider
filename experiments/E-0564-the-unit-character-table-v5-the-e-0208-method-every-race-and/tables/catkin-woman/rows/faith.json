@@ -40,36 +40,36 @@
   "group": "faith",
   "job": "Faith (Spirit fighting style)",
   "id": "faith-2",
-  "name": "Catkin temple banner guard",
-  "archetypeFamily": "blind loyalist",
-  "twist": "An unwavering catkin temple guard who carries the high priest's banner and questions nothing.",
-  "personality": "obedient, unwavering, devout, formal",
-  "expression": "a composed, distant gaze with a faint, certain smile",
-  "face": "an elegant adult woman's oval face with light tan skin, a straight narrow nose, high smooth cheekbones and a small composed mouth; blank pale grey eyes with slit pupils under thin level brows; black hair, perfectly straight and parted in the centre, falling to the waist; white cat ears with round orange spots showing through a cloth cap",
-  "body": "slender",
-  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, a very upright back, light tan skin, a smooth orange cat tail",
+  "name": "Catkin relic keeper",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A reclusive catkin relic keeper who knows every holy relic and draws quiet strength from her reliquary.",
+  "personality": "reclusive, devoted, knowledgeable, soft-spoken, stubborn",
+  "expression": "a small, absorbed half-smile, eyes lowered over her spectacles",
+  "face": "a soft round adult face with fair skin, full rosy cheeks, a small straight nose with round wire spectacles perched low on it, full lips and a dimpled chin; warm hazel eyes with slit pupils under thick dark brows; dark brown hair piled in a messy loose bun held by a wooden hairpin, a long side-swept fringe falling over one lens; brown tabby cat ears with cream inner fur",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, smooth fair skin, a long brown tabby tail with dark rings",
   "mark": "",
-  "heightCm": 174,
+  "heightCm": 163,
   "clothingFamily": "uniform, plain",
-  "clothingSubtype": "temple guard's robe",
-  "clothes": "a long straight sky-blue temple robe of heavy cotton, closed to the throat and falling to the ankle, with wide marigold cuffs, a broad marigold sash wound flat around the waist, a soft sky-blue cloth cap with a marigold band and two ear openings, dark brown wooden shoulder guards and plain dark leather shoes, only the hands and face uncovered",
+  "clothingSubtype": "archivist's hooded robe",
+  "clothes": "a loose, ankle-length dusk-teal wool archivist's robe with wide sleeves rolled back to the forearm, a deep hood lying down at the back and two deep patch pockets at the hips, over a high-necked beeswax-yellow linen underdress showing at the collar and cuffs, cinched at the waist by a wide walnut leather belt hung with small pouches, and soft walnut leather ankle boots",
   "palette": [
    [
-    "temple sky",
-    "#4aa3e0"
+    "dusk teal",
+    "#2e5f6b"
    ],
    [
-    "marigold",
-    "#f2a21c"
+    "beeswax",
+    "#e8c978"
    ],
    [
-    "dark wood",
-    "#4f3524"
+    "walnut",
+    "#5a3b2a"
    ]
   ],
-  "kit": "a short dark wooden banner staff, shoulder-high, with a small marigold banner bearing a plain sunburst, and a palm-sized carved wooden shield charm on a cord that casts a pale gold ward",
-  "variant": "banner and shield charm",
-  "work": "Crafting: carves wooden charms, banner poles and bowls in the woodworking shop"
+  "kit": "a small brass reliquary box on a fine chain, glowing a soft warm gold through its pierced lid",
+  "variant": "reliquary box",
+  "work": "Lore: curator who catalogues, cleans and keeps the company's old relics and treasures"
  },
  {
   "kind": "merc",
@@ -123,8 +123,8 @@
   "mark": "",
   "heightCm": 176,
   "clothingFamily": "skintight",
-  "clothingSubtype": "fitted vestment gown",
-  "clothes": "a floor-length vestment gown of heavy violet silk, seamed close from shoulder to knee and flaring at the hem, with long tight sleeves, a tall stiff collar lined in altar white, dense gold embroidery of curling smoke down the front panel, a narrow white stole edged in gold hanging from the shoulders, a slim gold chain belt and gold-heeled violet slippers, covered from throat to floor",
+  "clothingSubtype": "mermaid gown with a temple collar",
+  "clothes": "a sleeveless, high-necked mermaid gown of heavy violet silk, boned, lined and seamed tight from bust to knee, then flaring into a wide fishtail of pleated altar-white silk edged in gold; a broad gold collar of small linked plates over the shoulders, its edge hung with tiny gold bells; a floor-length pleated altar-white silk mantle falling from the back of the collar; gold cuffs on both bare upper arms and gold-heeled violet slippers",
   "palette": [
    [
     "vestment violet",

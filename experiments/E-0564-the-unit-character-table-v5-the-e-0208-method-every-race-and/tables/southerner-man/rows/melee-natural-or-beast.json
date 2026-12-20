@@ -4,41 +4,41 @@
   "group": "melee-natural-or-beast",
   "job": "Beast form (Melee fighting style)",
   "id": "melee-natural-or-beast-1",
-  "name": "Indian white-tiger prince",
-  "archetypeFamily": "aloof prince",
-  "twist": "A proud Indian prince who becomes a white-striped tiger beast and expects everyone to admire it.",
-  "personality": "proud, cool, refined, vain, quietly brave",
-  "expression": "half-lidded, faintly bored smile",
-  "face": "an Indian face, fair skin, long smooth black hair streaked with platinum, icy blue eyes under straight dark brows, a fine high-bridged nose, sharp cheekbones, a clean-shaven jaw, gold hoops in pierced ears",
-  "body": "hunk",
-  "bodyText": "tall, broad-shouldered and sculpted, fair smooth-skinned chest and flat abs bare under the open coat",
+  "name": "Indian river ferryman",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A world-weary Indian ferryman who becomes a great crocodile beast and expects little from anyone.",
+  "personality": "world-weary, dry, unhurried, quietly dependable",
+  "expression": "a dry, unimpressed half-lidded look",
+  "face": "an Indian face, deep brown skin, grey-streaked black hair tied back in a low knot, heavy salt-and-pepper stubble, heavy-lidded dark eyes, a strong hooked nose, thick dark brows, deep lines beside the mouth",
+  "body": "musclegut",
+  "bodyText": "big musclegut build, heavy deep brown arms and broad shoulders over a big round belly",
   "mark": "",
-  "heightCm": 184,
+  "heightCm": 183,
   "bulge": "none",
-  "clothingFamily": "revealing",
-  "clothingSubtype": "open chest",
-  "clothes": "long tiger-ivory brocade court coat with a high collar and imperial-violet lining, worn open over a bare chest, slim stripe-black breeches, soft ivory ankle boots, a violet silk sash",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long kurta with loose trousers",
+  "clothes": "a long faded river-mud cotton kurta to the knee, buttoned at the neck, sleeves rolled to the elbow, a kingfisher-blue cotton cloth draped over one shoulder, loose ghat-stone grey trousers, worn brown leather sandals",
   "palette": [
    [
-    "tiger ivory",
-    "#f7efdc"
+    "river mud",
+    "#6f5b45"
    ],
    [
-    "stripe black",
-    "#23202a"
+    "ghat stone",
+    "#b7aea0"
    ],
    [
-    "imperial violet",
-    "#6d3fb0"
+    "kingfisher blue",
+    "#1b8fb0"
    ]
   ],
-  "kit": "bare hands with gold claw-tipped finger rings",
-  "variant": "claw rings",
-  "work": "Lore: curator of the company's trophy hall",
+  "kit": "a short iron-shod bamboo ferry staff",
+  "variant": "ferry staff",
+  "work": "Survival: fishing the river with nets and reed traps",
+  "transform": "a great crocodile beast: a towering heavy-bellied crocodilian brute with thick dark olive-green armoured scales, a pale gold belly, a long toothy snout, heavy clawed hands, a ridged tail and slit amber eyes",
   "heritage": "indian",
-  "skin": "fair",
-  "dress": "western",
-  "transform": "a tall, sleek white tiger-man, ivory fur with black stripes, long curved claws, icy blue eyes, his coat stretched over his shoulders"
+  "skin": "brown",
+  "dress": "southern"
  },
  {
   "kind": "merc",

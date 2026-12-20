@@ -84,41 +84,40 @@
   "group": "intimidation",
   "job": "Intimidation (work skill)",
   "id": "intimidation-3",
-  "name": "Korean thunder-fisted pit trainer",
-  "archetypeFamily": "berserker",
-  "twist": "A soft-voiced Korean pit trainer whose calm breaks like thunder once a real fight begins.",
-  "personality": "soft-spoken, patient, intense, explosive in battle",
-  "expression": "a quiet, heavy stare with a burning edge",
-  "face": "a rugged Korean face with light tan skin, broad cheekbones, a strong flat-bridged nose and a heavy square jaw; burning gold-brown eyes, the left one half-closed under an old healed cut through brow and lid; a thick shaggy rust-dyed mane down to the shoulders, black at the roots",
-  "body": "bara",
-  "bodyText": "light tan skin over massive muscle: a huge bare chest, sculpted abs, boulder shoulders and thick arms",
-  "mark": "eye: left eye half-closed under an old cut",
-  "heightCm": 182,
-  "bulge": "large",
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "bare-chested with trousers",
-  "clothes": "bare chest and arms, a broad raw-hide waist-guard laced at the side and sitting above the hips with nothing hanging from it, long blood-orange linen wraps from knuckles to elbows, fitted charcoal wool trousers, hide boots with storm-grey fur tops",
+  "name": "Chinese pit trainer",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned Chinese pit trainer who drills fighters the hard way and is quietly proud of them.",
+  "personality": "seasoned, demanding, gruff, quietly proud, fair",
+  "expression": "a stern, level stare with the hint of an approving smile",
+  "face": "a mature Chinese face with fair skin, a broad square jaw, high flat cheekbones, a short straight nose and deep lines across the brow; sharp dark eyes, the right one half-closed under an old pale scar running from brow to cheek; grey-streaked black hair pulled into a tight topknot bound with an ivory cord, a short clipped grey beard along the jaw",
+  "body": "mature",
+  "bodyText": "a solid mature build with fair skin, broad strong shoulders, thick forearms, a firm chest and a little weight at the waist",
+  "mark": "eye: right eye half-closed under an old pale scar",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted quilted training jacket",
+  "clothes": "a snug oxide-green quilted wool training jacket with long sleeves, crossed left over right and fitted close over his chest and thick arms, a broad lead-grey cloth belt wrapped twice and knotted flat at the side, fitted lead-grey wool trousers tucked into ivory shin wraps, ivory cloth wraps round both wrists, flat black cloth shoes, only the neck, face and hands showing",
   "palette": [
    [
-    "raw hide",
-    "#a5774a"
+    "oxide green",
+    "#3f5e4a"
    ],
    [
-    "storm grey",
-    "#4d5563"
+    "lead grey",
+    "#6c6f74"
    ],
    [
-    "blood orange",
-    "#d9502a"
+    "ivory",
+    "#ece6d6"
    ]
   ],
-  "kit": "bare fists in long linen wraps, and a rope-bound wooden training post",
-  "variant": "wrapped fists",
-  "work": "Intimidation: the Training Pit's trainer, who teaches fist fighters to stand firm under pressure",
-  "heritage": "korean",
-  "skin": "light tan",
-  "dress": "northern",
-  "lowerGarment": "fitted charcoal wool trousers"
+  "kit": "a pair of worn ivory-canvas padded striking mitts and a heavy shoulder-high ironwood staff with lead-grey grip wraps",
+  "variant": "striking mitts and ironwood staff",
+  "work": "Intimidation: trains fighters in the Training Pit",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
  },
  {
   "kind": "merc",

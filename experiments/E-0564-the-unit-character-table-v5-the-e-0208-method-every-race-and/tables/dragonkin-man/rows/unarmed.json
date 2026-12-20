@@ -42,38 +42,37 @@
   "group": "unarmed",
   "job": "Unarmed (Melee fighting style)",
   "id": "unarmed-2",
-  "name": "Dragonkin harbour wrestler",
-  "archetypeFamily": "golden himbo",
-  "twist": "A sunny, simple dragonkin wrestler, once a harbour porter, who lifts every opponent with a grin.",
-  "personality": "sunny, simple, generous, proud of his strength",
-  "expression": "a wide, open grin",
-  "face": "an anthro dragon's face with polished pearl-white scales and a coral chin and throat; a broad friendly snout, thick upward-curving ivory horns with deep natural rings, cheerful green eyes; short spiky copper hair growing out of his crown between the horns",
-  "body": "bara",
-  "bodyText": "towering bara build with a huge scaled chest, sculpted abs, very thick arms and a strong tail; polished pearl-white scales, coral chest and belly",
+  "name": "Dragonkin open-palm prince",
+  "archetypeFamily": "aloof prince",
+  "twist": "A proud, distant dragonkin prince who fights with flowing open palms and rarely glances at his foes.",
+  "personality": "proud, distant, composed, graceful",
+  "expression": "a cool, half-lidded look down his snout",
+  "face": "an anthro dragon's face with burnished metallic gold scales and an ivory jaw and throat, a medium straight snout, a fine raised ridge along the brow, long branching horns of darker antique gold swept up and back, cool pale grey eyes with slit pupils; long white hair swept back from his crown between the horns and bound into one thick braid with pale gold rings",
+  "body": "hunk",
+  "bodyText": "tall hunk build, broad shoulders, defined pecs and abs, burnished gold scales all over, smooth ivory-scaled chest and belly, long tapering tail",
   "mark": "",
-  "heightCm": 197,
-  "bulge": "large",
+  "heightCm": 188,
+  "bulge": "none",
   "clothingFamily": "revealing",
-  "clothingSubtype": "toga drape",
-  "clothes": "a white linen wrestler's wrap over one shoulder that leaves half the scaled chest and both arms bare, tucked flat into a wide tan-gold leather lifting belt with nothing hanging from it, tight turquoise wool breeches to the knee, tan-gold wrist straps, bare clawed feet",
+  "clothingSubtype": "open chest, high-collared sleeveless vest",
+  "clothes": "a high-collared sleeveless aquamarine silk vest with pale gold frog clasps fastened only at the collar, open down the bare scaled chest and abs, a narrow royal maroon silk sash at the waist, fitted royal maroon trousers bound at the shins with pale gold cloth wraps, pale gold silk bands at the wrists, bare clawed feet",
   "palette": [
    [
-    "wrap white",
-    "#f7f7f2"
+    "aquamarine silk",
+    "#6fc6c0"
    ],
    [
-    "wrestler turquoise",
-    "#19b5b0"
+    "royal maroon",
+    "#6c1b2e"
    ],
    [
-    "tan gold",
-    "#d9a35b"
+    "pale gold",
+    "#e6cf8a"
    ]
   ],
-  "kit": "bare open hands with tan-gold leather wrist straps",
-  "variant": "bear-hug wrestling",
-  "work": "mining: hauls heavy baskets of ore and stone out of the mine",
-  "lowerGarment": "tight turquoise wool breeches to the knee"
+  "kit": "bare open palms, wrists bound in pale gold silk bands",
+  "variant": "open-palm strikes",
+  "work": "Artistry: performs a slow, flowing open-palm dance for the camp's evening crowd"
  },
  {
   "kind": "merc",
@@ -129,8 +128,8 @@
   "heightCm": 180,
   "bulge": "none",
   "clothingFamily": "skintight",
-  "clothingSubtype": "laced hide fighting suit",
-  "clothes": "a sleeveless skintight fighting suit of soft matt hide, split down the middle into a violet half and an orange half, laced up both sides and cut off below the knees, bare scaled arms, a flat violet waistband, sage cloth strips wound around the wrists, ankles and clawed feet",
+  "clothingSubtype": "one-shouldered hide top with fitted leggings",
+  "clothes": "a skintight orange hide fighting top cut on a slant from the left shoulder to under the right arm, laced up the back, his right shoulder and both arms bare, skintight violet hide leggings to mid-calf with stitched orange knee pads, a flat violet waistband, sage cloth strips wound around the wrists, ankles and clawed feet",
   "palette": [
    [
     "fighter violet",

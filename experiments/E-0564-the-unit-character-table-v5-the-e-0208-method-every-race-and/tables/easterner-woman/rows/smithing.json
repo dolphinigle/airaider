@@ -82,39 +82,39 @@
   "group": "smithing",
   "job": "Smithing (work skill)",
   "id": "smithing-3",
-  "name": "Chinese battle-axe smith",
-  "archetypeFamily": "hot-blooded",
-  "twist": "A blazing Chinese axe smith who shouts over the bellows and loves impossible orders.",
-  "personality": "passionate, loud, fearless, generous",
-  "expression": "a fierce, open grin with blazing eyes",
-  "face": "a Chinese face with tan skin, a strong square jaw, broad cheekbones, a straight low-bridged nose, thick dark brows and upturned golden eyes; fiery orange hair shaved close on one side, the rest swept over in a thick choppy fall to the jaw, a small iron ring in one ear",
-  "body": "athletic",
-  "bodyText": "toned, sporty muscle, firm round shoulders, defined arms, a flat hard stomach and strong thighs, tan skin all over",
+  "name": "Chinese noble armourer",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A proud Chinese armourer of noble blood who forges only for officers and expects their gratitude.",
+  "personality": "proud, exacting, gracious, demanding",
+  "expression": "a cool, satisfied half-smile with one brow raised",
+  "face": "a Chinese face, a striking adult beauty with fair, cool-toned skin, a defined jaw and a firm chin, a high-bridged nose, narrow sharp dark brown eyes with a slight upward tilt under straight decisive black brows, and a firm mouth in dark berry red; long jet-black hair braided into a high crown pinned with plain gold pins, the rest falling in one straight glossy tail to the small of her back",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, fair smooth skin, strong forearms and capable hands",
   "mark": "",
-  "heightCm": 173,
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "backless leather bib with low-slung trousers",
-  "clothes": "a stiff flame-red leather forge bib riveted with dull steel, covering the chest to the ribs and held by broad straps crossed over a bare back, waist and sides bare, heavy ochre work trousers slung low on a wide iron-buckled belt and tucked into scuffed steel-capped boots, one dull-steel plated guard from shoulder to wrist, the other arm bare",
+  "heightCm": 170,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted hussar officer's coat over a forge apron",
+  "clothes": "a tailored imperial blue hussar officer's coat buttoned to the waist and flaring to the hip, champagne gold frogging across the chest, a high standing collar edged in gold, small gold epaulettes, the sleeves turned back to the elbow over gold-braided cuffs to bare the forearms; over it a long oxblood leather forge apron from chest to shin on a gold-buckled strap; fitted cream breeches and tall polished oxblood riding boots; fully covered, cut close to the figure",
   "palette": [
    [
-    "flame red",
-    "#f1301b"
+    "imperial blue",
+    "#24418f"
    ],
    [
-    "dull steel",
-    "#7e8a93"
+    "champagne gold",
+    "#e4c27a"
    ],
    [
-    "ochre",
-    "#c99a2e"
+    "oxblood leather",
+    "#5e1d1d"
    ]
   ],
-  "kit": "a heavy double-faced sledgehammer and a rough-forged bearded axe head hung from the belt",
-  "variant": "double-faced sledgehammer",
-  "work": "Smithing: forges war axes and hammers at the forge and armoury",
+  "kit": "an ornate gilded armourer's planishing hammer with an engraved head and a small horned bench anvil, with a polished steel officer's breastplate",
+  "variant": "planishing hammer",
+  "work": "Smithing: forges, shapes and fits officers' breastplates in the armoury",
   "heritage": "chinese",
-  "skin": "tan",
-  "dress": "orcish"
+  "skin": "fair",
+  "dress": "western"
  },
  {
   "kind": "merc",

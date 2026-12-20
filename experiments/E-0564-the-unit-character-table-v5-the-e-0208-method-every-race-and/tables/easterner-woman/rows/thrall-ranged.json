@@ -192,46 +192,46 @@
   "group": "thrall-ranged",
   "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
   "id": "thrall-ranged-5",
-  "name": "Japanese phantom-thief thrall",
-  "archetypeFamily": "trickster",
-  "twist": "A showy Japanese phantom thief who throws bladed cards and bows after each perfect hit.",
-  "personality": "theatrical, sly, playful, confident",
-  "expression": "a sly, sparkling smile with one brow raised",
-  "face": "a Japanese adult woman's face with fair skin, a delicate pointed chin, high cheekbones, a small straight nose and a curved, knowing mouth; lilac hair in a long curled side tail with a swept fringe; playful magenta eyes with long dark lashes",
+  "name": "Korean arena-archer thrall",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned Korean arena archer who trains the young gladiators roughly and is quietly proud of them.",
+  "personality": "gruff, patient, enduring, quietly proud",
+  "expression": "a steady, weathered half-smile with a set jaw",
+  "face": "a Korean adult woman's face with fair, weathered ruddy skin, a strong angular jaw, high flat cheekbones, a straight low-bridged nose and faint lines at the corners of the eyes; narrow single-lidded grey-brown eyes under straight dark brows; dark hair streaked with grey in a thick single braid down her back",
   "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, fair skin on her bare shoulders and upper arms",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, firm archer's shoulders and fair ruddy arms",
   "mark": "",
-  "heightCm": 166,
+  "heightCm": 168,
   "clothingFamily": "skintight",
-  "clothingSubtype": "corset-vest and fitted breeches, phantom thief",
-  "clothes": "a faded black satin corset-vest with tarnished gold buttons and a low square neckline, laced close to the waist, tight black-and-pale-violet striped breeches patched at one knee, a torn black half-cape to the waist with a pale violet lining, and scuffed tall black boots; shoulders bare under the cape",
+  "clothingSubtype": "laced hide jerkin-dress, one arm bare",
+  "clothes": "a scuffed, patched oxblood hide archer's jerkin-dress with a high collar, laced close down the left side from bust to hip and ending at mid-thigh with short side slits, its left sleeve long and fitted, the right arm bare to the shoulder; a worn belt with dull bronze buckles at the waist, fitted faded dusk-green breeches and battered dark hide knee boots",
   "palette": [
    [
-    "faded satin black",
-    "#3b3840"
+    "worn oxblood",
+    "#6e3236"
    ],
    [
-    "pale violet",
-    "#a79ac0"
+    "dull bronze",
+    "#94763f"
    ],
    [
-    "tarnished gold",
-    "#b29556"
+    "dusk green",
+    "#4f6151"
    ]
   ],
-  "kit": "a fan of thin steel throwing cards with sharpened edges and plain blank faces",
-  "variant": "steel throwing cards",
-  "work": "Ranged: a gladiator who fights for show in the arena with her throwing cards",
-  "heritage": "japanese",
+  "kit": "a heavy horn-backed short bow and a worn hip quiver of grey-fletched arrows",
+  "variant": "horn-backed short bow",
+  "work": "Ranged: shoots archery bouts for show in the arena and drills the young gladiators",
+  "heritage": "korean",
   "skin": "fair",
-  "dress": "western",
-  "disposition": "Dramatic",
-  "before": "A masked thief who robbed wealthy mansions",
+  "dress": "eastern",
+  "disposition": "Enduring",
+  "before": "An archery instructor at a provincial garrison",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "heavy",
-  "restraint": "Heavy rough iron bracers cover both forearms, joined by a thick iron chain, and a broad dark iron collar sits round her neck, its front smooth and plain all the way round.",
-  "jobPiece": "a fan of steel throwing cards",
-  "keepsake": "a worn black velvet eye mask hanging from her belt"
+  "restraint": "She wears a riveted iron collar, rough and dark, its front smooth and plain all the way round, with one dark iron chain running down from it across her laced bodice to a heavy iron cuff on her left wrist and another to a heavy iron cuff on her right wrist, and rough iron fetters on her left and right ankles joined by a short chain.",
+  "jobPiece": "a heavy horn-backed short bow",
+  "keepsake": ""
  }
 ]

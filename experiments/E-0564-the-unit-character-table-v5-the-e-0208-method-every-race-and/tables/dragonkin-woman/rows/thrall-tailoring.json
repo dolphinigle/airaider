@@ -4,43 +4,43 @@
   "group": "thrall-tailoring",
   "job": "Tailoring (top skill of a thrall)",
   "id": "thrall-tailoring-1",
-  "name": "Dragonkin veil-maker thrall",
-  "archetypeFamily": "kuudere",
-  "twist": "A cold, exact dragonkin veil maker who hems the finest gauze without one wasted movement.",
-  "personality": "cold, exact, quiet, self-possessed",
-  "expression": "a cool level gaze, lips closed, no smile",
-  "face": "an adult face with pale ashen skin, high cheekbones, a narrow straight nose and thin arched brows; pale violet eyes with slit pupils; platinum hair in a smooth low chignon; thin backswept crystal-white horns; a few small lilac scales at the temples",
-  "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, pale ashen skin, small lilac scales on the shoulders, a thick smooth lilac-scaled tail",
+  "name": "Dragonkin indigo-dyer thrall",
+  "archetypeFamily": "mysterious",
+  "twist": "A quiet, mysterious dragonkin dyer who works the indigo vats alone and keeps her recipes to herself.",
+  "personality": "quiet, guarded, watchful, self-possessed",
+  "expression": "a cool, level gaze under the fringe, lips closed",
+  "face": "an adult dragonkin woman's long oval face with deep umber skin, a straight broad nose, full dark lips and a strong smooth jaw; dark violet eyes with slit pupils, half hidden under a heavy blunt fringe; straight blue-black hair falling past the hips; long smooth blue-black horns swept back low along the head; a few glossy indigo scales at the temples",
+  "body": "voluptuous",
+  "bodyText": "a very full figure with wide hips, soft strong thighs and round shoulders; deep umber skin, indigo scales at the wrists, hands stained faintly blue, a thick blue-black scaled tail",
   "mark": "",
   "heightCm": 176,
   "clothingFamily": "",
-  "clothingSubtype": "pieced sheath with detached sleeves",
-  "clothes": "a close calf-length sheath pieced from muslin-grey remnants with neat hidden darts down the front, a straight bone-coloured neckband and a short back slit, separate faded-lilac tube sleeves from upper arm to wrist leaving the shoulders bare, flat grey cloth shoes",
+  "clothingSubtype": "",
+  "clothes": "a loose ankle-length smock of undyed linen soaked through in patchy stained-indigo blotches, its deep hood fallen back on the shoulders, a high rounded neckline, long sleeves bound at the wrists with faded blue-grey strips, a frayed blue-grey cord tied low at the hips, bare feet",
   "palette": [
    [
-    "muslin grey",
-    "#a5a5a2"
+    "stained indigo",
+    "#3f4b72"
    ],
    [
-    "faded lilac",
-    "#9b8ea8"
+    "faded blue-grey",
+    "#7d8899"
    ],
    [
-    "bone",
-    "#d9d0bd"
+    "undyed linen",
+    "#cfc4ad"
    ]
   ],
-  "kit": "a folded length of fine bone-white gauze with a threaded needle pinned in its edge",
-  "variant": "gauze and needle",
-  "work": "Tailoring: hems veils and fine curtains at the sewing table",
+  "kit": "a long wooden dye paddle, its blade stained deep indigo and dripping",
+  "variant": "indigo dye paddle",
+  "work": "Tailoring: dyes cloth at the indigo vats",
   "disposition": "Cold",
-  "before": "A veil maker for noble brides",
+  "before": "A dyer who guarded her guild's secret indigo recipes",
   "clothesKind": "rags",
-  "ragsCut": "fitted",
-  "restraintWeight": "light",
-  "restraint": "A plain rough iron cuff sits on each wrist over the end of the sleeve, the two cuffs separate with no chain between them.",
-  "jobPiece": "a folded length of gauze",
+  "ragsCut": "covered",
+  "restraintWeight": "heavy",
+  "restraint": "A riveted collar of rough dark iron sits round her neck, a chain running down from it to a rough iron manacle on her left wrist and another on her right wrist, and a rough iron fetter on each ankle is joined to the other by a short chain.",
+  "jobPiece": "a long indigo-stained dye paddle",
   "keepsake": ""
  },
  {

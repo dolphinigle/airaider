@@ -52,48 +52,49 @@
   "group": "thrall-alchemy",
   "job": "Alchemy (top skill of a thrall)",
   "id": "thrall-alchemy-2",
-  "name": "Desert perfume-hawker thrall",
-  "archetypeFamily": "showman",
-  "twist": "A booming, cheerful Desert perfume hawker who praises every bottle and laughs through the hardest days.",
-  "personality": "loud, cheerful, generous, flamboyant",
-  "expression": "a broad, booming grin",
-  "face": "a Desert face, warm brown skin, oiled black curls, a curled moustache, bright dark eyes, a strong hooked nose, a wide laughing mouth",
+  "name": "Desert lamp-oil presser thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sour Desert lamp-oil presser who expects the worst of every master and still presses clean oil.",
+  "personality": "sour, weary, dry, dependable, quietly proud of his craft",
+  "expression": "a tired, unimpressed half-lidded look, mouth set in a flat line",
+  "face": "a Desert face, warm tanned skin, black hair cropped short, a close-trimmed black beard along a broad jaw, heavy-lidded dark brown eyes under thick straight brows, a strong hooked nose, full lips turned down at the corners",
   "body": "musclegut",
-  "bodyText": "big muscular arms and shoulders over a round, solid belly, warm brown skin",
+  "bodyText": "a big, heavy-muscled build, thick tanned arms and broad shoulders, a full chest over a big round hard belly, sturdy legs",
   "mark": "",
-  "heightCm": 178,
+  "heightCm": 181,
   "bulge": "none",
   "clothingFamily": "",
-  "clothingSubtype": "open vest",
-  "clothes": "faded rose vest stitched from silk scraps, hanging open over a bare brown chest and round belly, snug patched brown trousers, a dull gold cord tied at the waist",
+  "clothingSubtype": "",
+  "clothes": "a long sackcloth-tan tunic falling to the shins, sleeves torn off at the shoulders to bare his thick arms, streaked with dark oil stains and lamp-soot smudges down the front, cinched over his belly with a frayed rope belt, bare feet",
   "palette": [
    [
-    "faded rose",
-    "#b88488"
+    "lamp soot",
+    "#4a4642"
    ],
    [
-    "patched brown",
-    "#66513f"
+    "dull oil amber",
+    "#a5843f"
    ],
    [
-    "dull gold",
-    "#b5934c"
+    "sackcloth",
+    "#bfae8c"
    ]
   ],
-  "kit": "a wooden tray of small glass perfume vials",
-  "variant": "perfume vial tray",
-  "work": "Alchemy: blending perfume oils and scented waters in the alchemy workshop",
+  "kit": "a round clay jar of pressed amber lamp oil with a cloth-stoppered neck",
+  "variant": "clay oil jar",
+  "work": "Alchemy: pressing and filtering lamp oil in the alchemy workshop",
   "heritage": "desert",
-  "skin": "brown",
+  "skin": "tanned",
   "dress": "southern",
-  "disposition": "Cheerful survivor",
-  "before": "A loud bazaar hawker selling caravan perfumes",
+  "disposition": "Resigned",
+  "before": "A lamp-oil presser in a caravan town",
   "clothesKind": "rags",
-  "ragsCut": "open",
+  "ragsCut": "covered",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "tray of perfume vials",
-  "keepsake": ""
+  "jobPiece": "clay jar of pressed lamp oil",
+  "keepsake": "",
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",

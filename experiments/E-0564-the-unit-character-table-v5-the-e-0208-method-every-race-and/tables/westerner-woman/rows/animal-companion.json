@@ -43,39 +43,39 @@
   "group": "animal-companion",
   "job": "Animal companion (Spirit fighting style)",
   "id": "animal-companion-2",
-  "name": "European wolfhound partner",
-  "archetypeFamily": "genki",
-  "twist": "A noisy, loving European who charges into battle beside her enormous wolfhound and praises her constantly.",
-  "personality": "loud, affectionate, tireless, brave",
-  "expression": "a huge open-mouthed grin with bright, excited eyes",
-  "face": "a European face with fair skin flushed pink by cold on the cheeks and nose, a short upturned nose, a broad smiling mouth and a firm, rounded adult jaw; joyful green eyes under thick, lively brows; light brown hair in a wind-tossed bob that flicks out at the jaw",
-  "body": "curvy",
-  "bodyText": "a sturdy hourglass figure with a full bust, a clear waist, round hips and strong thighs; cold-flushed fair skin",
+  "name": "Roman panther huntress",
+  "archetypeFamily": "femme fatale",
+  "twist": "A seductive Roman huntress who walks with a black panther and charms enemies within its reach.",
+  "personality": "seductive, patient, cool, watchful, sure of herself",
+  "expression": "a slow knowing half-smile under heavy lids",
+  "face": "a Roman face, an adult woman's long elegant oval with smooth fair skin, a high-bridged nose, strong straight brows and a full, softly curved mouth tinted dusky plum; heavy-lidded cool grey eyes lined in dark kohl; black hair drawn back tight from the brow into one long sleek braid down her back, wound with thin gold cord and ending in a small gold cap",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, smooth fair shoulders and arms",
   "mark": "",
-  "heightCm": 163,
-  "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "fitted knitted jumper and tight breeches",
-  "clothes": "a snug jumper-blue wool jumper with a band of white and lingonberry-red star patterns across the yoke, sleeves pushed to the elbow; close-fitting wolfhound-grey wool breeches trimmed with shaggy grey fur at the knee, a broad brown leather dog-harness belt with iron rings, lingonberry knitted stockings and stout laced ankle boots",
+  "heightCm": 174,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wound linen bands over a laced bodice",
+  "clothes": "night-plum linen bands wound close around her from bust to ankle over a firmly laced night-plum linen bodice, each band edged with a thin saffron stripe, one side slit to mid-thigh, shoulders and arms bare; a narrow belt of jade glass plaques at the hips, saffron cord armlets with small jade beads on both upper arms, and flat gold-strapped leather sandals laced to the calf",
   "palette": [
    [
-    "jumper blue",
-    "#2c7fd0"
+    "night plum",
+    "#3b1f3f"
    ],
    [
-    "wolfhound grey",
-    "#8a8d8e"
+    "saffron",
+    "#e8a33d"
    ],
    [
-    "lingonberry",
-    "#e03a55"
+    "jade",
+    "#3f9e86"
    ]
   ],
-  "kit": "an enormous shaggy grey female wolfhound in a wide lingonberry-red leather battle collar; a coiled lead and a pouch of dried meat on her belt",
-  "variant": "giant wolfhound",
-  "work": "Athletics: hauls water and drags cut logs to the stacks in the Work Yard with the wolfhound in harness",
-  "heritage": "european",
+  "kit": "a sleek black panther with gold-green eyes in a thin saffron leather collar set with one jade stone",
+  "variant": "black panther",
+  "work": "Roguery: entertains guests as a courtier in the Salon",
+  "heritage": "roman",
   "skin": "fair",
-  "dress": "northern"
+  "dress": "southern"
  },
  {
   "kind": "merc",

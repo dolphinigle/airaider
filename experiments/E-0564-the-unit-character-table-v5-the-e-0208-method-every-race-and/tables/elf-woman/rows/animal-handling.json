@@ -112,36 +112,36 @@
   "group": "animal-handling",
   "job": "Animal Handling (work skill)",
   "id": "animal-handling-4",
-  "name": "Elf beast-empress zookeeper",
-  "archetypeFamily": "chuunibyou",
-  "twist": "A theatrical elf zookeeper who commands strange beasts and calls herself their dark empress.",
-  "personality": "theatrical, proud, fearless, devoted to her beasts",
-  "expression": "a grand, knowing smirk with one brow raised",
-  "face": "an adult elf face with pale fair skin, very long pointed ears, sharp high cheekbones, a narrow chin and dark painted lips; black hair with crimson under-layers, long and cut in sharp layers with a pointed fringe; intense crimson eyes lined in black",
+  "name": "Elf mews falconer",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A precise elf falconer who trains the camp's hawks to perfect obedience and expects the same.",
+  "personality": "precise, demanding, composed, patient, proud",
+  "expression": "a cool, appraising stare with lips pressed thin",
+  "face": "a long, angular adult elf face with fair skin, long pointed ears with tiny brass falcon-bell earrings, a slightly hooked aquiline nose, a sharp pointed chin and hollowed cheeks under high cheekbones; dark auburn hair drawn into a sleek, tight high bun with one small tawny feather pinned through it; keen green eyes under sharp, straight dark brows",
   "body": "slender",
-  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle; smooth pale fair skin",
+  "bodyText": "a tall, willowy build with long legs, a narrow waist and light, wiry muscle in the forearms, fair skin at the neck and wrists",
   "mark": "",
   "heightCm": 182,
-  "clothingFamily": "costume",
-  "clothingSubtype": "ringmaster",
-  "clothes": "a fitted carnival-crimson ringmaster's tailcoat with gold braid across the chest, wide pointed lapels and long midnight-violet-lined tails, over a midnight-violet satin waistcoat and a high gold-pinned cravat, tight midnight-violet breeches, black thigh-high boots with rows of gold buckles, violet gloves, a low gold circlet with two short curved horns",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "tailored falconer's riding jacket with tails",
+  "clothes": "a mews-navy wool falconer's jacket tailored tight from shoulder to waist, a tall stiff tawny-edged collar, a double row of small brass buttons, flared split tails falling to the back of the knee, close-fitting sleeves with the right cuff turned back in tawny, a thick tawny leather gauntlet reaching past the left elbow, heath-green breeches fitted close down the legs, a narrow tawny belt with a small lure pouch at the hip, polished mews-navy boots to mid-calf",
   "palette": [
    [
-    "carnival crimson",
-    "#b80f2e"
+    "mews navy",
+    "#233a5e"
    ],
    [
-    "midnight violet",
-    "#2f1b4f"
+    "falcon tawny",
+    "#c08a42"
    ],
    [
-    "gold",
-    "#e7b83c"
+    "heath green",
+    "#7fa06a"
    ]
   ],
-  "kit": "an iron feeding hook with a short wooden handle and a gold-capped ringmaster's baton",
-  "variant": "hook and baton",
-  "work": "Animal Handling: feeds, handles and keeps the strange beasts at the zoo"
+  "kit": "a hooded peregrine falcon with a tooled leather hood and brass jesses on her gauntlet, and a feathered leather swing lure on a cord",
+  "variant": "hooded peregrine falcon",
+  "work": "Animal Handling: keeps and trains the falcons in the mews"
  },
  {
   "kind": "merc",

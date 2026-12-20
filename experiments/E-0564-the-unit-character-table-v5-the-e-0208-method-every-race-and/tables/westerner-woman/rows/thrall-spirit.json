@@ -4,47 +4,47 @@
   "group": "thrall-spirit",
   "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
   "id": "thrall-spirit-1",
-  "name": "Roman dove-spirit healer thrall",
+  "name": "European forest-hermit thrall",
   "archetypeFamily": "holy saint",
-  "twist": "A serene Roman healer whose white dove spirit forgives every opponent before the fighting begins.",
-  "personality": "serene, forgiving, gentle, steadfast",
-  "expression": "a calm, faint smile with soft, level eyes",
-  "face": "a Roman face with clear pale ivory skin, a straight high-bridged nose, a long graceful oval shape and fine arched brows; tranquil blue eyes; smooth chestnut hair falling straight to the waist under a thin undyed cloth band",
-  "body": "slender",
-  "bodyText": "tall and willowy with a long neck, a narrow waist, long legs and light muscle, pale ivory skin on her arms and shoulders",
+  "twist": "A serene European hermit whose ancient tortoise spirit shields her in the arena and never strikes first.",
+  "personality": "serene, compassionate, patient, steadfast",
+  "expression": "a calm, faint smile with soft, half-lowered eyes",
+  "face": "a European face, grown and gentle, with fair skin, a long straight nose, softly rounded cheekbones, a small cleft chin and full, quiet lips; light auburn hair, fine and straight, parted in the centre and falling loose to her waist; calm grey-green eyes under level light brows",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips; fair skin on her bare forearms, throat and feet",
   "mark": "",
-  "heightCm": 173,
+  "heightCm": 168,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a frayed ivory sacking mantle draped broadly over both shoulders, over a straight ankle-long dove-grey shift with wide loose sleeves, tied at the waist with a plain faint-gold cord girdle, patched at the hem, only her hands, neck and sandalled feet bare",
+  "clothes": "a long faded sage-green wool robe, closed to the collarbones, with wide sleeves turned back to the elbow, drawn in at the waist by a knotted bark-brown cord so the curves show, the hem frayed and torn up one side to the shin, bare feet; forearms, throat and one shin show",
   "palette": [
    [
-    "ivory sack",
-    "#d9cfb6"
+    "faded sage",
+    "#8f9e86"
    ],
    [
-    "dove grey",
-    "#a7a8a6"
+    "bark brown",
+    "#6b5845"
    ],
    [
-    "faint gold",
-    "#c7ae72"
+    "pale jade",
+    "#8fbfa8"
    ]
   ],
-  "kit": "a plain shoulder-high olive-wood staff, with a small glowing white dove spirit",
-  "variant": "olive-wood staff",
-  "work": "Spirit: gladiator drills, practising shielding and calming spirit calls for arena bouts",
-  "heritage": "roman",
-  "skin": "fair, pale ivory",
+  "kit": "a polished round tortoiseshell shield with a bark-brown wooden rim, with a small glowing pale-jade tortoise spirit no bigger than the shield, its shell lined with soft light",
+  "variant": "tortoiseshell shield and tortoise spirit",
+  "work": "Spirit: fights for show as an arena gladiator, guarding with her tortoise spirit",
+  "heritage": "european",
+  "skin": "fair",
   "dress": "western",
   "disposition": "Serene",
-  "before": "A healer who tended pilgrims at a hillside spring",
+  "before": "A hermit healer who lived alone in the forest hills",
   "clothesKind": "rags",
   "ragsCut": "covered",
   "restraintWeight": "middle",
-  "restraint": "Two rough dark iron manacles, one on each wrist, are joined by a short iron chain, and a plain flat rawhide collar sits round her neck.",
-  "jobPiece": "a plain olive-wood staff",
-  "keepsake": ""
+  "restraint": "Rough dark iron manacles close round each wrist, joined by a long slack chain hanging to her knees, and a thin hammered iron collar sits at her throat, its front smooth and plain all the way round.",
+  "jobPiece": "a tortoiseshell shield",
+  "keepsake": "a pale jade glass bead on a thin cord at her neck"
  },
  {
   "kind": "thrall",

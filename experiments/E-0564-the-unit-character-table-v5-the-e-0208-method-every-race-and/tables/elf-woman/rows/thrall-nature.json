@@ -4,44 +4,44 @@
   "group": "thrall-nature",
   "job": "Nature (top skill of a thrall)",
   "id": "thrall-nature-1",
-  "name": "Elf seed-gatherer thrall",
-  "archetypeFamily": "free spirit",
-  "twist": "A wandering elf seed gatherer who tends the fields and looks often at the far hills.",
-  "personality": "restless, gentle, dreamy, independent",
-  "expression": "a wistful, faraway look with softly parted lips",
-  "face": "an ageless adult elf face with sun-bronzed skin, high cheekbones, a slim straight nose and full soft lips; long pointed ears; wide-set hazel eyes under straight fair brows; wheat-blonde hair, waist-long and loose, with a few small plaits running through it",
-  "body": "slender",
-  "bodyText": "tall and willowy, long bronzed legs, a narrow waist, light muscle on sun-bronzed arms and a smooth bronzed midriff",
+  "name": "Elf ploughwoman thrall",
+  "archetypeFamily": "tomboy",
+  "twist": "An easy-going elf ploughwoman who loves the heaviest field work and jokes with the other hands.",
+  "personality": "easy-going, hardy, cheerful, tireless, friendly",
+  "expression": "a wide, easy grin with eyes creased in good humour",
+  "face": "an open, sun-weathered adult elf face with long pointed ears, warm tanned skin, a square jaw, a short broad nose, heavy straight dark brows and deep dimples in both cheeks, green-gold eyes, dark brown hair in a short shaggy crop with uneven tufts sticking out round the ears",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm broad shoulders, hard forearms, strong thighs and calves, smooth tanned skin across the shoulders and bare midriff",
   "mark": "",
   "heightCm": 177,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a short oat-linen sackcloth wrap top crossed firmly over the front and knotted behind the neck, leaving her shoulders and midriff bare, with a moss-brown wrap skirt tied low at one side, its frayed hem ending at the knee and its overlap opening to mid-thigh, bare feet",
+  "clothes": "a rough burlap halter knotted at the left shoulder and wound snug and double-layered over the bust, the right shoulder, back and whole midriff bare, ragged dull-clay field shorts frayed short at the upper thigh, held up by a few turns of plain twine knotted at the hip, bare legs, burlap strips wrapped round the feet",
   "palette": [
    [
-    "oat linen",
-    "#c9b68f"
+    "burlap",
+    "#a68b62"
    ],
    [
-    "moss brown",
-    "#6b6243"
+    "dull clay",
+    "#8e5d47"
    ],
    [
-    "faded teal",
-    "#4f8583"
+    "faded sunflower",
+    "#d1ae4d"
    ]
   ],
-  "kit": "a shallow round woven-reed seed basket filled with mixed golden grain and wildflower seed",
-  "variant": "seed basket",
-  "work": "Nature: sows the fields and gathers seed on the farm",
-  "disposition": "Longing",
-  "before": "A wanderer who gathered and traded wild seeds",
+  "kit": "a heavy grub hoe with a broad square iron blade and a long, worn ash-wood handle",
+  "variant": "broad grub hoe",
+  "work": "Nature: breaks new ground and hoes the grain fields into rows",
+  "disposition": "Masochistic",
+  "before": "A ploughwoman on a border farmstead",
   "clothesKind": "rags",
   "ragsCut": "bare",
   "restraintWeight": "middle",
-  "restraint": "Her wrists are tied in front with rough rope, a short length left between them, and a thin rawhide collar sits close round her neck, its front smooth and plain all the way round.",
-  "jobPiece": "a woven-reed seed basket",
-  "keepsake": "a faded teal ribbon tied round one ankle"
+  "restraint": "Her bare ankles are roped together with a short slack length of rough hemp, and a plain collar of rough hide sits at her throat, its front smooth and plain all the way round.",
+  "jobPiece": "a heavy grub hoe",
+  "keepsake": "a faded sunflower-yellow kerchief tied as a headband round her shaggy hair"
  },
  {
   "kind": "thrall",

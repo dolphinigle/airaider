@@ -4,37 +4,37 @@
   "group": "lightning",
   "job": "Lightning (Magic fighting style)",
   "id": "lightning-1",
-  "name": "Tribal storm-god thunderbird caller",
-  "archetypeFamily": "divine entity",
-  "twist": "A playful old Tribal storm god who enjoys drums, offerings and the sound of his own thunder.",
-  "personality": "playful, generous, proud, booming, warm",
-  "expression": "a broad amused grin, eyes glowing",
-  "face": "a Tribal face with deep brown skin, a broad strong nose, high wide cheekbones and full lips; ageless and handsome; long white-streaked black hair that floats as if in a storm wind; glowing yellow eyes; a short white-flecked beard along the jaw",
-  "body": "bara",
-  "bodyText": "huge sculpted bara build, broad deep-brown chest and arms with a faint yellow glow under the skin, carved abs",
+  "name": "Tribal lightning spear warrior",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A fiery Tribal spear warrior who calls lightning to his spear tip and charges first into every fight.",
+  "personality": "fiery, brave, loyal, impatient",
+  "expression": "a wide, fierce grin",
+  "face": "a Tribal face, warm brown skin, high wide cheekbones, a broad straight nose, full lips, bright fierce dark eyes under strong straight brows, long black locs gathered up high on the crown and bound with silver rings",
+  "body": "hunk",
+  "bodyText": "hunk build, broad brown shoulders and chest, a hard defined stomach, strong brown thighs",
   "mark": "",
-  "heightCm": 188,
+  "heightCm": 185,
   "bulge": "none",
   "clothingFamily": "skimpy",
-  "clothingSubtype": "feather mantle with loincloth",
-  "clothes": "a storm-teal feather mantle around the shoulders and upper back, bare chest, a short sunset-red loincloth with a yellow zigzag pattern, teal feather cuffs at the ankles",
+  "clothingSubtype": "loincloth",
+  "clothes": "bare chest, a short savanna-rust hide breechclout on a braided rust hide cord, a collar of spark-cyan glass beads at the throat, night-violet cords wound round both upper arms and both ankles, bare feet",
   "palette": [
    [
-    "storm teal",
-    "#1f6e86"
+    "spark cyan",
+    "#3fd6f0"
    ],
    [
-    "bolt yellow",
-    "#fff04a"
+    "savanna rust",
+    "#a9512f"
    ],
    [
-    "sunset red",
-    "#d1493a"
+    "night violet",
+    "#2d2048"
    ]
   ],
-  "kit": "crackling thunderbird shapes of yellow lightning rising from his open hands",
-  "variant": "thunderbird lightning",
-  "work": "Nature: calls the rain over the farm fields and sows the grain",
+  "kit": "a long ash-wood war spear with a broad leaf-shaped iron head crackling with cyan lightning",
+  "variant": "lightning war spear",
+  "work": "Smithing: forging spearheads and arrowheads at the forge",
   "heritage": "tribal",
   "skin": "brown",
   "dress": "southern"
@@ -85,40 +85,40 @@
   "group": "lightning",
   "job": "Lightning (Magic fighting style)",
   "id": "lightning-3",
-  "name": "Island storm-spear sailor cadet",
-  "archetypeFamily": "earnest rookie",
-  "twist": "An eager Island sailor-cadet who catches storm sparks on his spear and thanks every teacher.",
-  "personality": "eager, polite, hard-working, hopeful",
-  "expression": "a bright, eager smile",
-  "face": "a Polynesian islander face with sun-tanned skin, a broad soft nose, round cheeks and full lips; short fluffy brown hair; wide eager blue-green eyes; clean-shaven young adult face",
-  "body": "hunk",
-  "bodyText": "athletic hunk build, tanned shoulders and firm chest, defined muscle",
+  "name": "Island navy deserter",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sneering Island navy deserter who scoffs at every cause yet calls lightning down for his crew.",
+  "personality": "sneering, cynical, sharp-tongued, quietly loyal",
+  "expression": "a crooked, mocking sneer",
+  "face": "a Polynesian islander face, sun-tanned skin, messy sun-bleached brown hair to the shoulders, rough stubble, narrowed grey-green eyes, a broad soft nose, sharp cheekbones, a thin wry mouth",
+  "body": "lean",
+  "bodyText": "lean build, a wiry tanned chest and flat stomach, long ropy tanned arms",
   "mark": "",
   "heightCm": 178,
   "bulge": "none",
   "clothingFamily": "military",
-  "clothingSubtype": "naval cadet, fitted",
-  "clothes": "a short fitted aqua eastern-style cadet jacket with a mandarin collar and frog buttons, a lemon-yellow sash at the waist, fitted russet trousers, dark sandals",
+  "clothingSubtype": "naval officer's coat open over the chest",
+  "clothes": "a salt-stained squall-navy naval officer's coat to the knee with tarnished brass buttons and frayed lightning-lilac piping on the cuffs and lapels, worn open over his bare chest with no shirt, a loose lightning-lilac neckerchief, fitted dark navy breeches, scuffed black boots to the calf",
   "palette": [
    [
-    "cadet aqua",
-    "#5fd0c5"
+    "squall navy",
+    "#1e2b4a"
    ],
    [
-    "lemon spark",
-    "#f9e03c"
+    "tarnished brass",
+    "#b8953f"
    ],
    [
-    "russet",
-    "#a2452f"
+    "lightning lilac",
+    "#c9b8f2"
    ]
   ],
-  "kit": "a short sailor's spear with yellow storm sparks caught crackling on its head",
-  "variant": "spark-caught spear",
-  "work": "Doctor: orderly in the infirmary, carrying water and changing bandages",
+  "kit": "a brass-hilted boarding cutlass with pale lilac storm lightning running along the blade",
+  "variant": "lightning cutlass",
+  "work": "Survival: netting, gutting and smoking fish for the camp",
   "heritage": "beach",
   "skin": "tanned",
-  "dress": "eastern"
+  "dress": "western"
  },
  {
   "kind": "merc",

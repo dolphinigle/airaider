@@ -43,116 +43,116 @@
   "group": "weapon-and-shield",
   "job": "Weapon and shield (Melee fighting style)",
   "id": "weapon-and-shield-2",
-  "name": "Mediterranean arena shieldmaiden",
-  "archetypeFamily": "genki",
-  "twist": "A bouncy Mediterranean gladiator who salutes the crowd before every thrilling fight.",
-  "personality": "bubbly, showy, brave, tireless, crowd-loving",
-  "expression": "wide bright grin",
-  "face": "a Mediterranean face, light olive skin, sparkling hazel eyes, thick dark brows, a strong straight nose, dimpled cheeks; dark curls pulled into a high bouncing tail with a red cord",
-  "body": "voluptuous",
-  "bodyText": "a very full bust, wide hips, soft strong thighs; light olive shoulders, midriff and legs",
+  "name": "Mediterranean hoplite",
+  "archetypeFamily": "hero worshipper",
+  "twist": "An eager Mediterranean hoplite who copies her old captain's every stance behind her round bronze shield.",
+  "personality": "eager, earnest, admiring, brave, a little proud",
+  "expression": "a keen, shining look, chin up",
+  "face": "a Mediterranean face, warm olive skin, a high-bridged Greek nose, strong straight dark brows, a firm square chin, almond-shaped brown eyes, a small beauty mark beside the mouth, dark brown hair pulled into a high tail tied with a long blue ribbon",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; olive bare shoulder, arms and thighs",
   "mark": "",
-  "heightCm": 172,
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "two-piece with arena armour",
-  "clothes": "red leather two-piece of a structured bust band and a short pleated arena skirt over shorts, a wide bronze-studded belt, a small bronze shoulder guard on the shield arm, bronze greaves on both shins, white wrist wraps, bare midriff and thighs",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shoulder tunic baring the shoulder and thighs",
+  "clothes": "short Aegean-blue wool exomis pinned at one shoulder with a wheat-gold brooch, baring the other shoulder and arm over a linen-white breast band, hem at mid-thigh, wide brown leather strap belt with gold studs and nothing hanging from it, polished bronze greaves, laced leather sandals",
   "palette": [
    [
-    "bronze",
-    "#a7702e"
+    "Aegean blue",
+    "#2b6cb0"
    ],
    [
-    "arena red",
-    "#b4232a"
+    "wheat gold",
+    "#d9b860"
    ],
    [
-    "white",
-    "#fafafa"
+    "linen white",
+    "#f3eee3"
    ]
   ],
-  "kit": "a leaf-bladed short sword and a big round bronze hoplon shield with a red-painted rim",
-  "variant": "short sword and hoplon",
-  "work": "artistry: performs tumbling and crowd-rousing arena shows",
+  "kit": "a round bronze aspis shield with a plain blue-painted rim and a leaf-bladed xiphos short sword",
+  "variant": "aspis and xiphos",
+  "work": "Athletics: hauls water and stacks logs in the Work Yard",
   "heritage": "mediterranean",
   "skin": "olive",
-  "dress": "western"
+  "dress": "southern"
  },
  {
   "kind": "merc",
   "group": "weapon-and-shield",
   "job": "Weapon and shield (Melee fighting style)",
   "id": "weapon-and-shield-3",
-  "name": "Desert noblewoman duellist",
-  "archetypeFamily": "ojou-sama",
-  "twist": "A proud Desert noble who fights behind a gilded shield and demands proper bows.",
-  "personality": "haughty, refined, proud, sharp, secretly generous",
-  "expression": "lifted chin, cool small smile",
-  "face": "a Desert face, fair skin, kohl-lined amber eyes, a high-bridged nose, high cheekbones, a small beauty mark under one eye; long black hair in loose glossy curls held by a thin gold chain",
-  "body": "slender",
-  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle; fair skin on the arms and chest",
+  "name": "Desert caravan shieldmaiden",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A capable Desert caravan guard who stumbles over her own feet but never lets a blow past her shield.",
+  "personality": "clumsy, anxious, earnest, kind, steady when it counts",
+  "expression": "a nervous little smile, brows lifted in worry",
+  "face": "a Desert face, sun-tanned skin, a slender aquiline nose, long dark lashes, soft brows that knot with worry, a small mole under one eye, soft brown eyes, long brown hair in a loose side braid with strands escaping around her face",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; tanned forearms and throat",
   "mark": "",
-  "heightCm": 175,
-  "clothingFamily": "revealing",
-  "clothingSubtype": "court coat-dress with a sheer scale yoke",
-  "clothes": "a high-collared black-violet court coat-dress fitted to the waist and embroidered with fine gold scales, a sheer aqua scale-patterned yoke over the shoulders and upper chest, bare arms, the skirts parting from the waist in a long front split over slim pearl-blush silk trousers, gold scale cuffs, gilded slippers",
+  "heightCm": 162,
+  "clothingFamily": "armored",
+  "clothingSubtype": "scale coat over loose trousers",
+  "clothes": "knee-length short-sleeved scale coat of enamelled ink-black scales edged in saffron gold, split front and back for riding, cinched at the waist with a saffron sash, loose coral-pink cotton trousers tucked into soft black leather boots, black leather bracers",
   "palette": [
    [
-    "pearl blush",
-    "#f2d7d0"
+    "saffron gold",
+    "#e4a72a"
    ],
    [
-    "black-violet",
-    "#2a1e3a"
+    "ink black",
+    "#1d1d24"
    ],
    [
-    "aqua",
-    "#5cc8c8"
+    "coral pink",
+    "#f08a8a"
    ]
   ],
-  "kit": "a jewelled shamshir sabre and a small round gilded kalkan shield enamelled in aqua",
-  "variant": "shamshir and kalkan",
-  "work": "negotiation: brokers horse and silk deals for the company",
+  "kit": "a curved shamshir sword and a round steel shield with a short central spike",
+  "variant": "shamshir and spiked round shield",
+  "work": "Animal Handling: feeds and grooms the camp's camels and mules",
   "heritage": "desert",
-  "skin": "fair",
-  "dress": "dragonkin"
+  "skin": "tanned",
+  "dress": "southern"
  },
  {
   "kind": "merc",
   "group": "weapon-and-shield",
   "job": "Weapon and shield (Melee fighting style)",
   "id": "weapon-and-shield-4",
-  "name": "Island fisherwoman shield fighter",
-  "archetypeFamily": "reluctant hero",
-  "twist": "A grumbling Island fisherwoman who raises her shield whenever trouble finds her.",
-  "personality": "grumbling, practical, stubborn, loyal, braver than she admits",
-  "expression": "a scowl with a tired sigh",
-  "face": "a Polynesian islander face, deep brown skin, dark heavy-lidded eyes, a broad soft nose, full lips, freckles across the cheeks; short tight curls under a lime bandana",
-  "body": "curvy",
-  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; deep brown sun-warmed forearms",
+  "name": "Island marine",
+  "archetypeFamily": "genki",
+  "twist": "A bright, tireless Island marine who charges ahead with cutlass and buckler and cheers her whole line on.",
+  "personality": "loud, cheerful, tireless, bold, warm",
+  "expression": "a big laughing grin, eyes wide and bright",
+  "face": "a Polynesian islander face, deep warm brown skin, high wide cheekbones, a strong wide nose, deep dimples, thick straight black brows, bright dark eyes, thick black curls gathered in a high puff under a small black tricorne",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs; warm brown bare forearms and calves",
   "mark": "",
-  "heightCm": 165,
-  "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "snug jersey and fitted trousers",
-  "clothes": "snug faded-navy knitted fisher's jersey with sleeves pushed to the elbow, close-fitting salmon canvas trousers belted with rope, bare feet",
+  "heightCm": 172,
+  "clothingFamily": "military",
+  "clothingSubtype": "naval marine jacket",
+  "clothes": "short fitted lobster-red wool marine jacket with brass buttons, buttoned at the ribs and open at the collar over a sail-white linen shirt laced at the neck, sleeves pushed to the elbow, crossed sail-white leather belts, sea-glass canvas breeches rolled below the knee, bare calves, buckled black shoes",
   "palette": [
    [
-    "faded navy",
-    "#3c4f6e"
+    "lobster red",
+    "#cf3b2c"
    ],
    [
-    "lime",
-    "#a5c64a"
+    "sail white",
+    "#f5f3ec"
    ],
    [
-    "salmon",
-    "#f08b6b"
+    "sea glass",
+    "#8ccfc0"
    ]
   ],
-  "kit": "a hardwood fish-club and a round woven pandanus shield",
-  "variant": "fish-club and woven shield",
-  "work": "tailoring: mends nets and sails",
+  "kit": "a brass-hilted cutlass and a round iron buckler",
+  "variant": "cutlass and buckler",
+  "work": "Crafting: splices rope and mends the camp's cordage",
   "heritage": "beach",
   "skin": "brown",
-  "dress": "southern"
+  "dress": "western"
  }
 ]

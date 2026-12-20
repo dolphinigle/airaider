@@ -4,37 +4,37 @@
   "group": "dark",
   "job": "Dark (Magic fighting style)",
   "id": "dark-1",
-  "name": "European black knight",
-  "archetypeFamily": "blind loyalist",
-  "twist": "An unquestioning European black knight whose lord's word is the only light he follows.",
-  "personality": "obedient, silent, steadfast, fearless",
-  "expression": "blank and calm, a level empty stare",
-  "face": "a European face with pale skin, a heavy square jaw, a straight strong nose and a cleft chin, clean-shaven; dark brown hair in a short soldier's crop; straight thick brows over empty grey eyes",
-  "body": "bara",
-  "bodyText": "huge bara build, massive shoulders and chest, sculpted abs, thick arms and thighs, pale skin",
+  "name": "European shadow-legend enthusiast",
+  "archetypeFamily": "hero otaku",
+  "twist": "An excited European who loves every dark legend and wields shadow magic like his storybook heroes.",
+  "personality": "excitable, earnest, dramatic, warm-hearted, bookish",
+  "expression": "eager, bright-eyed grin",
+  "face": "a European face with fair skin, a narrow straight nose, high angular cheekbones, a wide eager grin and a sharp clean-shaven jaw; jet-black hair cut to the nape and swept dramatically over his right eye; bright grey eyes under dark, arched, expressive brows",
+  "body": "hunk",
+  "bodyText": "broad-shouldered and fit, a firm chest and strong arms, fair skin, a trim waist and long legs",
   "mark": "",
-  "heightCm": 188,
+  "heightCm": 182,
   "bulge": "none",
-  "clothingFamily": "armored",
-  "clothingSubtype": "full plate, black knight",
-  "clothes": "smooth, mirror-polished obsidian-black full plate with large rounded pauldrons, a narrow waist and cold-steel edges, a wide lord-crimson silk sash tied around the waist, a plain black visored helm with the visor raised to show his face",
+  "clothingFamily": "costume",
+  "clothingSubtype": "theatrical shadow lord",
+  "clothes": "a theatrical knee-length shadow-plum coat with a tall stiff collar lined in spectral cyan, worn open over a fitted shadow-plum waistcoat and a spectral-cyan cravat, loops of pale gold chain draped across the chest from shoulder to shoulder, a single pale-gold clawed gauntlet on his left hand, slim shadow-plum trousers and tall polished black boots with gold buckles",
   "palette": [
    [
-    "obsidian",
-    "#141519"
+    "shadow plum",
+    "#2a1630"
    ],
    [
-    "lord crimson",
-    "#a3142a"
+    "spectral cyan",
+    "#3fc7c0"
    ],
    [
-    "cold steel",
-    "#8693a0"
+    "pale gold",
+    "#e9d48a"
    ]
   ],
-  "kit": "a heavy black flanged mace, its steel head wrapped in thick, slow-burning shadow",
-  "variant": "shadow-headed mace",
-  "work": "Intimidation: trainer at the Training Pit, keeping the thralls in line",
+  "kit": "two swirling ravens made of living shadow with spectral-cyan eyes, and a black-bound book of legends with a blank gold clasp",
+  "variant": "shadow ravens",
+  "work": "Lore: curator who keeps and catalogues the company's collection of old legends and relics",
   "heritage": "european",
   "skin": "fair",
   "dress": "western"
@@ -57,22 +57,22 @@
   "bulge": "none",
   "clothingFamily": "revealing",
   "clothingSubtype": "open chest, Gothic court coat",
-  "clothes": "a long noir-violet velvet court coat worn open over his bare chest and abs, poison-green silk lining, pale-orchid lace spilling from the cuffs, a pale-orchid ribbon tied at the bare throat, slim high-waisted noir-violet trousers and polished black heeled boots",
+  "clothes": "a long ink-navy velvet court coat worn open over his bare chest and abs, bottle-emerald silk lining, silver lace spilling from the cuffs, a silver ribbon tied at the bare throat, slim high-waisted ink-navy trousers and polished black heeled boots",
   "palette": [
    [
-    "noir violet",
-    "#2b1238"
+    "ink navy",
+    "#1a2348"
    ],
    [
-    "poison green",
-    "#7fd14a"
+    "bottle emerald",
+    "#17604a"
    ],
    [
-    "pale orchid",
-    "#d8b3d6"
+    "silver",
+    "#c0c6cc"
    ]
   ],
-  "kit": "a pair of ornate manacles made of living shadow, joined by long, drifting black chains",
+  "kit": "a pair of ornate manacles made of living shadow, joined by long, drifting ink-navy chains",
   "variant": "shadow manacles",
   "work": "Intimidation: thrall master, breaking in the most stubborn new arrivals",
   "heritage": "european",

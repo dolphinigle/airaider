@@ -95,45 +95,46 @@
   "group": "thrall-tailoring",
   "job": "Tailoring (top skill of a thrall)",
   "id": "thrall-tailoring-3",
-  "name": "Dragonkin felt-maker thrall",
-  "archetypeFamily": "reluctant hero",
-  "twist": "A timid dragonkin felt maker who flinches at shouting but always finishes his share of the work.",
-  "personality": "timid, dutiful, kind, braver than he thinks",
-  "expression": "a worried, wide-eyed look with a small uncertain smile",
-  "face": "soft matt sage-green scales, an oat-coloured muzzle and throat, a short blunt snout, full cheeks, a broad adult jaw, small blunt horns, low-drooping ear frills, wide amber eyes under raised brows, no head hair: smooth scales over his crown",
+  "name": "Dragonkin glove-maker thrall",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A precise, hard-working dragonkin glove maker who measures every hand twice and takes pride in each seam.",
+  "personality": "precise, diligent, patient, quietly proud of his craft",
+  "expression": "a focused, earnest look with narrowed eyes and a small satisfied smile",
+  "face": "an adult dragon's face with matt deep slate-blue scales and a pale grey lower jaw and throat, a broad blunt rounded snout, heavy straight brow ridges, a strong square jaw, short thick horns curling forward beside his head, sharp pale yellow eyes with slit pupils; no head hair: smooth matt scales over his crown between the horns",
   "body": "bear",
-  "bodyText": "big, broad bear scaled build, thick arms, heavy chest, a soft round oat-coloured belly, sage-green scales over the back, a short stout tail",
+  "bodyText": "big bear build, broad heavy shoulders, thick strong arms, a deep chest and a round solid belly, heavy thighs; matt slate-blue scales all over, a pale grey scaled chest and belly, a thick slate-blue tail with a grey underside",
   "mark": "",
-  "heightCm": 187,
+  "heightCm": 186,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a lumpy grey-green felt tunic to mid-thigh with drooping shoulders and long uneven sleeves, felt-cream patches at the elbows and hem, thick loose peat-brown trousers, round-toed cream felt slippers worn thin at the toes",
+  "clothes": "a short-sleeved oat-grey wool tunic taken in neatly at the sides to sit close over his chest and belly, mended with ruler-straight faded-navy darns at the shoulder and hem, a plain round neckline, close faded-navy wool trousers patched square at the knees, a narrow rope belt, bare clawed feet",
   "palette": [
    [
-    "grey-green",
-    "#7b8471"
+    "oat grey",
+    "#a39d8f"
    ],
    [
-    "felt cream",
-    "#cbc0a5"
+    "faded navy",
+    "#48516a"
    ],
    [
-    "peat",
-    "#564639"
+    "thimble silver",
+    "#b3b4b2"
    ]
   ],
-  "kit": "a thick roll of cream wool felt under one arm",
-  "variant": "roll of felt",
-  "work": "Tailoring: presses and cuts felt for boots, hats and blankets",
-  "disposition": "Fearful",
-  "before": "A village felt maker who made winter boots",
+  "kit": "a half-sewn hide glove and a bone needle",
+  "variant": "hide glove and bone needle",
+  "work": "Tailoring: cuts and sews hide work gloves at the needle table",
+  "disposition": "Earnest worker",
+  "before": "A glove maker who sewed fine gloves for nobles",
   "clothesKind": "rags",
-  "ragsCut": "covered",
+  "ragsCut": "fitted",
   "restraintWeight": "light",
-  "restraint": "A wide collar of rough brown hide, tied closed at the side of his neck with cord, its front smooth and plain all the way round.",
-  "jobPiece": "a thick roll of cream felt",
-  "keepsake": ""
+  "restraint": "A hinged dark iron collar closes snugly round his thick scaled neck above the tunic's neckline, its front smooth and plain all the way round.",
+  "jobPiece": "a half-sewn hide glove and a bone needle",
+  "keepsake": "a dented silver thimble on a thin cord at his neck",
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",

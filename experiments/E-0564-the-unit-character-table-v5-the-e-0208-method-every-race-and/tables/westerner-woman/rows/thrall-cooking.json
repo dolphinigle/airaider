@@ -98,47 +98,47 @@
   "group": "thrall-cooking",
   "job": "Cooking (top skill of a thrall)",
   "id": "thrall-cooking-3",
-  "name": "European tearoom waffle-maker thrall",
-  "archetypeFamily": "dandere",
-  "twist": "A bashful European waffle maker who speaks softly and serves the crispest golden breakfast in the house.",
-  "personality": "shy, gentle, careful, soft-spoken",
-  "expression": "a small, hesitant smile with a blush, glancing up through her fringe",
-  "face": "a European face, adult and fine-boned, with fair skin, a slender pink-tipped nose, scattered freckles, a long soft jawline and a small bow-shaped mouth; shy green eyes; a soft light-brown bob curving in at the chin, its fringe brushing her lashes",
-  "body": "slender",
-  "bodyText": "tall and willowy, with long legs, a narrow waist, graceful arms and light muscle, fair skin freckled over the shoulders",
+  "name": "Roman ship's-cook thrall",
+  "archetypeFamily": "penitent",
+  "twist": "A quiet Roman ship's cook who carries an old wrong and feeds every hand before herself.",
+  "personality": "quiet, remorseful, selfless, patient, steady",
+  "expression": "a soft, lowered gaze with a faint tired half-smile",
+  "face": "a Roman face, adult and softly round, with fair skin reddened by sea wind across the cheeks and nose, a straight strong nose, broad gentle cheekbones, heavy dark brows and a wide full mouth with a small mole above the lip; calm slate-grey eyes under thick lashes; dense black curls tied up in a loose bun wrapped in a faded sea-blue cloth, short curls escaping at her nape and temples",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs; fair skin on her bare forearms and throat, wind-reddened at the cheeks",
   "mark": "",
   "heightCm": 167,
-  "clothingFamily": "uniform, plain",
-  "clothingSubtype": "tearoom serving dress",
-  "clothes": "a faded hazelnut cotton tearoom dress with a round cream yoke, loose elbow-length sleeves and a full mid-calf skirt, worn thin and darned at the seams, under a long cream apron crossed at the back and patched in faded sky blue; scuffed flat hide shoes",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long, loose dress of sea-faded undyed sailcloth reaching the ankles, with a plain round neck and full sleeves rolled above the elbows, mended with coarse stitches at the hem, under a long faded sea-blue apron stained with grease and brine, tied at the waist with a cord; bare forearms, throat and bare feet show",
   "palette": [
    [
-    "hazelnut",
-    "#9a7656"
+    "sailcloth",
+    "#cbbf9f"
    ],
    [
-    "cream",
-    "#ead9b8"
+    "faded sea blue",
+    "#5f7b8a"
    ],
    [
-    "faded sky",
-    "#8ca7b5"
+    "tin",
+    "#9a9c9a"
    ]
   ],
-  "kit": "a long-handled, hinged cast-iron waffle iron with a golden waffle in its open plates",
-  "variant": "waffle iron",
-  "work": "Cooking: makes the waffles and breakfasts in the kitchen",
-  "heritage": "european",
-  "skin": "fair",
+  "kit": "a round wooden trencher stacked with hard ship's biscuit",
+  "variant": "wooden trencher of ship's biscuit",
+  "work": "Cooking: bakes biscuit and ladles out stew in the mess hall",
+  "heritage": "roman",
+  "skin": "fair, sea-reddened",
   "dress": "western",
-  "disposition": "Shy",
-  "before": "A waffle maker in a quiet town tearoom",
-  "clothesKind": "worn-out",
-  "ragsCut": "",
-  "restraintWeight": "light",
-  "restraint": "A thin rawhide cuff tied with cord round each wrist, the two cuffs not joined.",
-  "jobPiece": "a long-handled waffle iron",
-  "keepsake": ""
+  "disposition": "Resigned",
+  "before": "Cook aboard a Roman merchant galley",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "Rough hemp rope binds both her bare ankles with a short slack between them, and a riveted dark iron collar sits snug around her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a trencher of ship's biscuit",
+  "keepsake": "a small tin ship's whistle on a thin cord at her neck"
  },
  {
   "kind": "thrall",

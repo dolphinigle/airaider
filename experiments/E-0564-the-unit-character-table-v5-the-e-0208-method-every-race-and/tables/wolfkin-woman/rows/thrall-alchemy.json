@@ -4,43 +4,43 @@
   "group": "thrall-alchemy",
   "job": "Alchemy (top skill of a thrall)",
   "id": "thrall-alchemy-1",
-  "name": "Wolfkin palace-distiller thrall",
-  "archetypeFamily": "kuudere",
-  "twist": "A blank, obedient wolfkin distiller who repeats each recipe calmly and never spills a drop.",
-  "personality": "blank, obedient, precise, calm",
-  "expression": "a smooth, empty calm, lips barely parted, gaze fixed straight ahead",
-  "face": "an adult wolfkin woman's oval face with pale cool skin, high smooth cheekbones, a straight narrow nose and pale lips; perfectly straight ice-blue hair to the waist, centre parted and tucked behind the shoulders; upright white-blue wolf ears; pale, empty-looking blue eyes under thin, level brows",
-  "body": "slender",
-  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, pale cool skin, a smooth white-blue wolf tail hanging motionless",
+  "name": "Wolfkin soap-boiler thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A big, gentle wolfkin soap boiler who stirs the great lye vats and speaks softly to everyone.",
+  "personality": "gentle, soft-spoken, patient, obedient",
+  "expression": "a soft, bashful smile with lowered eyes",
+  "face": "a grown woman's broad, round face with light brown skin, full soft cheeks, a small rounded nose, a wide gentle mouth and a dimpled chin; soft hazel eyes under low, level brows; long chestnut hair in one thick plait over the shoulder, a few wisps loose at the temples; big cream-and-chestnut wolf ears",
+  "body": "thick",
+  "bodyText": "a tall, heavy-set and soft build with a round belly, broad hips and thick strong thighs, light brown skin over big soft arms and shoulders; a bushy cream-and-chestnut wolf tail",
   "mark": "",
-  "heightCm": 171,
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a plain sleeveless sheath of bleached linen to mid-calf, wrapped close to the figure by flat pale-blue cloth tapes at three even heights, over a thin linen undershirt with close wrist-length sleeves, the hem frayed and faintly stained glass green, flat cloth shoes",
+  "heightCm": 178,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "soap-house smock-dress with bib apron",
+  "clothes": "a loose faded sea-foam linen smock-dress to mid-calf with short gathered sleeves rolled above the elbow, a suds-white bib apron tied at the back and blotched with lye stains, patched at one knee and frayed at the hem; a sea-foam kerchief knotted over the crown behind her ears, the plait hanging free; scuffed lye-brown hide clogs",
   "palette": [
    [
-    "bleached linen",
-    "#d9d4c6"
+    "faded sea-foam",
+    "#9cbcb0"
    ],
    [
-    "pale blue",
-    "#9cb2bf"
+    "suds white",
+    "#e2ded2"
    ],
    [
-    "glass green",
-    "#8fae9d"
+    "lye brown",
+    "#7d6650"
    ]
   ],
-  "kit": "a long-necked glass distilling flask half full of clear pale-green spirit",
-  "variant": "distilling flask",
-  "work": "Alchemy: distils clear spirits and flower waters for the workshop's potions",
-  "disposition": "Brainwashed",
-  "before": "A palace distiller trained to obey every order",
-  "clothesKind": "rags",
-  "ragsCut": "fitted",
+  "kit": "a long wooden vat paddle, its blade pale and worn smooth",
+  "variant": "vat paddle",
+  "work": "Alchemy: boils lye and fat into soap in the workshop",
+  "disposition": "Docile",
+  "before": "A soap boiler at a busy town bathhouse",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
   "restraintWeight": "light",
-  "restraint": "A broad flat band of dark rough iron sits round her neck as a collar, its front smooth and plain all the way round.",
-  "jobPiece": "a long-necked glass distilling flask",
+  "restraint": "A broad flat rawhide collar sits snug round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "long wooden vat paddle",
   "keepsake": ""
  },
  {

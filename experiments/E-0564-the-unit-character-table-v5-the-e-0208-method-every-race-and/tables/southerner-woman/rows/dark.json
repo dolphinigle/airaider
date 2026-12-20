@@ -4,39 +4,39 @@
   "group": "dark",
   "job": "Dark (Magic fighting style)",
   "id": "dark-1",
-  "name": "Mediterranean shadow oracle",
-  "archetypeFamily": "mysterious",
-  "twist": "An enigmatic Mediterranean shadow mage who reads riddles in the shadow of her sundial and answers every question with another.",
-  "personality": "enigmatic, calm, perceptive, quietly amused",
-  "expression": "a faint knowing smile, heavy-lidded gaze",
-  "face": "a Mediterranean face, warm olive skin, long dark brown hair falling loose and straight from a centre part, heavy-lidded green eyes, a straight high-bridged nose, full lips, a small beauty mark under one eye",
+  "name": "Mediterranean shadow noblewoman",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A haughty Mediterranean noblewoman who drapes her foes in velvet shadow and expects them to kneel.",
+  "personality": "proud, imperious, elegant, cool-headed, demanding",
+  "expression": "a faint superior smile, chin raised, eyes half-lidded",
+  "face": "a Mediterranean face, warm olive skin, thick straight black brows, a narrow elegant nose, full dark-rose lips, a small pointed chin, hazel eyes with long lashes, black hair in a sleek low chignon held by a jewelled antique-gold comb",
   "body": "curvy",
-  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth olive shoulders and arms",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; warm olive throat, shoulders and arms",
   "mark": "",
   "heightCm": 170,
   "clothingFamily": "skintight",
-  "clothingSubtype": "sheath gown",
-  "clothes": "a black-green velvet sheath gown moulded from collarbone to ankle with one bare shoulder, a wine-rose silk sash knotted low on the hip, pale gold cuffs on both upper arms",
+  "clothingSubtype": "mermaid gown with high lace collar",
+  "clothes": "black satin mermaid gown fitted close from bust to knee and flaring into a pooled train, a high sheer silver lace collar over the throat, silver lace cap sleeves leaving the arms bare, emerald piping down the seams and along the hem, short silver silk gloves, emerald drop earrings",
   "palette": [
    [
-    "black-green",
-    "#1e2e26"
+    "black",
+    "#15121a"
    ],
    [
-    "wine rose",
-    "#8a3a5a"
+    "silver",
+    "#c4c8d0"
    ],
    [
-    "pale gold",
-    "#d8c38a"
+    "emerald green",
+    "#1e7a58"
    ]
   ],
-  "kit": "a pale gold sundial pendant on a long chain, its cast shadow pulled loose into curling living shadow",
-  "variant": "sundial shadow",
-  "work": "Lore: archivist and scribe who keeps the company's star charts and old contracts",
+  "kit": "a slim silver-headed black cane and soft veils of velvet shadow drifting from her gloved hand",
+  "variant": "shadow veils and silver-headed cane",
+  "work": "Roguery: entertains noble guests as the Salon's courtier",
   "heritage": "mediterranean",
   "skin": "olive",
-  "dress": "southern"
+  "dress": "western"
  },
  {
   "kind": "merc",

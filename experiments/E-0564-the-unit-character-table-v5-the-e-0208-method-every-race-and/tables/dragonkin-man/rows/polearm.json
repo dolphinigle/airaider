@@ -4,37 +4,37 @@
   "group": "polearm",
   "job": "Polearm (Melee fighting style)",
   "id": "polearm-1",
-  "name": "Dragonkin winged-spear stair guard",
-  "archetypeFamily": "stoic warrior",
-  "twist": "A silent dragonkin who holds the stair with his winged spear and lets nobody pass.",
-  "personality": "silent, steadfast, watchful, disciplined",
-  "expression": "level, unblinking stare, mouth firmly closed",
-  "face": "adult anthro dragon head with matt dark green scales, a gold underjaw and throat, a long strong snout with a straight bridge, two thick dark horns running straight back from the brow, a heavy level brow ridge, unmoving gold eyes; no head hair: smooth scales over his crown between the horns",
+  "name": "Dragonkin gate halberdier",
+  "archetypeFamily": "tsundere",
+  "twist": "A prickly dragonkin halberdier who scowls at every compliment yet always stands first at the gate.",
+  "personality": "prickly, proud, dutiful, secretly kind",
+  "expression": "a stubborn scowl with a faint flush across the snout",
+  "face": "smooth dark blue scales with a silver jaw and throat, a strong medium-length squared snout, short neat swept-back silver-tipped horns, a firm straight brow ridge, stormy grey eyes under lowered brows, a tight set mouth with one fang peeking out; no head hair: smooth dark blue scales over his crown between the horns",
   "body": "bara",
-  "bodyText": "massive bara build, huge shoulders and scaled chest, sculpted abs, thick arms and thighs, matt dark green scales all over, gold scales from throat to belly, a long heavy tail",
+  "bodyText": "broad bara build, wide heavy shoulders and thick arms, sculpted abs, smooth dark blue scales all over, a broad silver-scaled chest and belly, a thick dark blue tail",
   "mark": "",
-  "heightCm": 193,
+  "heightCm": 192,
   "bulge": "none",
-  "clothingFamily": "armored",
-  "clothingSubtype": "lacquered plate armour",
-  "clothes": "broad, smooth deep green lacquered plates moulded to his chest and abs and tied at the sides with black cord, a high polished bronze gorget, square green shoulder plates, bare scaled upper arms, bronze-edged forearm guards, overlapping green scaled thigh guards over close black trousers, black cord bindings round the shins",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted infantry livery",
+  "clothes": "a fitted waist-length livery doublet split down the middle in saffron and black, buttoned to the throat and pulled tight over his broad chest and arms, puffed and slashed upper sleeves showing black under saffron, a polished silver steel gorget at the neck, a black leather sword belt, fitted black wool breeches, tall black boots, a low flat black cap with a short saffron plume",
   "palette": [
    [
-    "lacquer green",
-    "#0f4a33"
+    "livery saffron",
+    "#e8b22c"
    ],
    [
-    "gorget bronze",
-    "#9d7433"
+    "livery black",
+    "#1b1b22"
    ],
    [
-    "black cord",
-    "#23211f"
+    "gorget silver",
+    "#c4c9cf"
    ]
   ],
-  "kit": "a broad-bladed winged spear with two bronze side lugs and a black cord-bound shaft",
-  "variant": "winged spear",
-  "work": "Leadership: drill trainer, teaching new guards to hold formation and keep their watch"
+  "kit": "a broad-bladed steel halberd with a back spike and a black ash shaft bound in saffron cord",
+  "variant": "broad-bladed halberd",
+  "work": "Crafting: saws and planes oak planks for the camp's gates and fences"
  },
  {
   "kind": "merc",
@@ -127,8 +127,8 @@
   "heightCm": 186,
   "bulge": "large",
   "clothingFamily": "skimpy",
-  "clothingSubtype": "gladiator trunks with a single arm guard",
-  "clothes": "bare scaled chest and belly, a segmented polished bronze guard covering the right arm from shoulder to wrist and held by one slim strap across the chest, a narrow bronze belt with nothing hanging from it, snug sea-green scale-patterned cloth trunks with sunset-orange side bands, bare thighs, sunset-orange calf wraps, strapped bronze-buckled sandals",
+  "clothingSubtype": "arena trunks with a short cape and greaves",
+  "clothes": "bare scaled chest, belly and arms, a short sunset-orange silk cape clasped at the throat with a round bronze medallion and falling behind to the waist, wide polished bronze wrist cuffs, snug sea-green scale-patterned cloth trunks on a narrow bronze belt with nothing hanging from it, bare thighs, tall polished bronze greaves over both shins tied with sunset-orange cord, bare clawed feet",
   "palette": [
    [
     "arena sea-green",
@@ -146,6 +146,6 @@
   "kit": "a long gilded arena trident with three slender barbed prongs and a sunset-orange grip wrap",
   "variant": "gilded arena trident",
   "work": "Artistry: performs staff-spinning dances and juggling tricks for the tavern crowd",
-  "lowerGarment": "snug sea-green scale-patterned cloth trunks with sunset-orange side bands"
+  "lowerGarment": "snug sea-green scale-patterned cloth trunks"
  }
 ]

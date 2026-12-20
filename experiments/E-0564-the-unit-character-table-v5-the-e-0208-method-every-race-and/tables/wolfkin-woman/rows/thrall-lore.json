@@ -136,87 +136,87 @@
   "group": "thrall-lore",
   "job": "Lore (top skill of a thrall)",
   "id": "thrall-lore-4",
-  "name": "Wolfkin war-chronicler thrall",
-  "archetypeFamily": "haunted veteran",
-  "twist": "A grave wolfkin war chronicler who writes down every fallen comrade so that none is forgotten.",
-  "personality": "grave, steadfast, dutiful, quietly kind",
-  "expression": "a sombre, steady gaze with a firmly set mouth",
-  "face": "a handsome, tired adult face with fair skin, faint shadows under the eyes, a strong straight nose, hollowed cheeks and a firm jaw; deep-set, shadowed blue eyes under heavy dark brows; shoulder-length dark grey hair tied loosely at the nape with strands falling free; thick iron-grey wolf ears",
+  "name": "Wolfkin opera-singer thrall",
+  "archetypeFamily": "idol / diva",
+  "twist": "A grand, theatrical wolfkin opera singer who copies old songbooks and sings each verse aloud.",
+  "personality": "grand, theatrical, passionate, vain, warm-hearted",
+  "expression": "a bold, sweeping look with chin raised and lips parted as if mid-aria",
+  "face": "a grown woman's striking face with olive-tan skin, a strong straight nose, full wide lips and dramatic dark brows; bold amber eyes with long sweeping lashes; a big cloud of dark wine-red curls piled loosely high on her head, a few springy ringlets falling at the temples, a dusty-gold curtain tassel tied into them; black wolf ears tipped in wine red",
   "body": "curvy",
-  "bodyText": "a sturdy hourglass figure with a full bust, a clear waist, round hips and firm soldier's shoulders; fair skin; a heavy iron-grey wolf tail",
+  "bodyText": "a full hourglass figure with a full bust, a clear waist, round hips and strong thighs, olive-tan skin over the shoulders, belly and legs; a black wolf tail tipped in wine red",
   "mark": "",
-  "heightCm": 169,
+  "heightCm": 170,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a long trench-brown cloak-dress sewn from an old army cloak, double-fronted and closed from throat to shin, with a wide upturned storm-grey collar, storm-grey hide elbow patches, a broad cloth belt, loose sleeves with ink-marked cuffs and a ragged hem over bare ankles and flat worn shoes",
+  "clothes": "a short wrap top torn from faded curtain-red velvet, knotted under the bust with the shoulders and midriff bare; a short skirt of the same velvet wrapped and tied at one hip over a smoke-grey linen underlayer, its edges frayed and its old gold fringe hanging in tufts; bare legs and bare feet",
   "palette": [
    [
-    "trench brown",
-    "#6c5a49"
+    "faded curtain red",
+    "#a8484e"
    ],
    [
-    "storm grey",
-    "#7d8288"
+    "smoke grey",
+    "#8a8682"
    ],
    [
-    "faded crimson",
-    "#96454a"
+    "dusty gold",
+    "#bfa261"
    ]
   ],
-  "kit": "a thick hide-bound chronicle with a blank cover and a grey goose quill",
-  "variant": "chronicle and quill",
-  "work": "Lore: writes the chronicle and copies old war records as a scribe in the library",
-  "disposition": "Enduring",
-  "before": "A regiment's chronicler through a long border war",
+  "kit": "an unmarked songbook with a plain cover and a goose quill",
+  "variant": "songbook and quill",
+  "work": "Lore: copies old songbooks as the archive's scribe",
+  "disposition": "Dramatic",
+  "before": "A famous opera singer of a city stage",
   "clothesKind": "rags",
-  "ragsCut": "covered",
-  "restraintWeight": "middle",
-  "restraint": "A dark riveted iron collar sits round her neck inside the open upturned collar, its front smooth and plain all the way round, and rope is bound round each ankle with a short rope lead between them.",
-  "jobPiece": "a thick chronicle and a goose quill",
-  "keepsake": "a faded crimson regiment ribbon pinned to her chest"
+  "ragsCut": "bare",
+  "restraintWeight": "light",
+  "restraint": "a rough dark iron cuff closed round each bare ankle, the two unjoined and no chain between them",
+  "jobPiece": "songbook and quill",
+  "keepsake": "a dusty-gold curtain tassel tied in her hair"
  },
  {
   "kind": "thrall",
   "group": "thrall-lore",
   "job": "Lore (top skill of a thrall)",
   "id": "thrall-lore-5",
-  "name": "Wolfkin hymn-keeper thrall",
-  "archetypeFamily": "holy saint",
-  "twist": "A peaceful wolfkin keeper of old hymns who forgives her captors and teaches anyone who asks.",
-  "personality": "peaceful, forgiving, patient, generous",
-  "expression": "a soft, calm smile with gentle eyes",
-  "face": "a serene adult face with deep brown skin, smooth high cheekbones, a softly rounded nose and full lips; gentle gold eyes with long pale lashes under arched brows; white-gold hair in long soft coils falling past the chest; cream wolf ears with pale gold inner fur",
-  "body": "slender",
-  "bodyText": "tall and willowy with a long neck, a narrow waist, long legs and light muscle; smooth deep brown skin; a long flowing cream wolf tail",
+  "name": "Wolfkin duchess thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A proud wolfkin duchess who once owned a great library and now catalogues its books with grace.",
+  "personality": "proud, composed, cultured, exacting, quietly sad",
+  "expression": "a cool, level gaze with a faint haughty lift of the chin",
+  "face": "a grown woman's aristocratic face with porcelain-fair skin, a long refined jaw, a slim straight nose, a small firm mouth and a small beauty mark above the lip; cool sapphire eyes under fine arched brows; long honey-blonde hair gathered in a heavy loose chignon at the nape, a few soft ringlets escaping at the temples; cream wolf ears",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous figure with a very full bust, wide hips and soft strong thighs, porcelain-fair skin at the throat and hands; a plush cream wolf tail",
   "mark": "",
-  "heightCm": 177,
+  "heightCm": 174,
   "clothingFamily": "non-revealing, plain",
-  "clothingSubtype": "layered hooded robes",
-  "clothes": "layered hymn keeper's robes worn thin with age, a loose floor-length aged-cream under-robe beneath a faded azure open over-robe with wide elbow-length sleeves and darned edges, a broad dove-grey hood resting back on the shoulders, the waist gathered with a plain dove-grey cord, and simple sandals",
+  "clothingSubtype": "court gown",
+  "clothes": "a faded burgundy brocade court gown with long sleeves and a full skirt to the floor, a high yellowed lace collar standing to the jaw and matching lace at the cuffs, one cuff torn, the brocade worn shiny at the elbows and the hem frayed and dust-grey; scuffed burgundy slippers; only her face and hands bare",
   "palette": [
    [
-    "aged cream",
-    "#e0d6bf"
+    "faded burgundy",
+    "#7f3d4a"
    ],
    [
-    "faded azure",
-    "#8fb0c4"
+    "yellowed lace",
+    "#ddd0b2"
    ],
    [
-    "dove",
-    "#a8a5a0"
+    "tarnished silver",
+    "#9b9c9a"
    ]
   ],
-  "kit": "a rolled music scroll of plain aged parchment tied with a thread",
-  "variant": "music scroll",
-  "work": "Lore: curates the old hymn scrolls in the library and teaches the songs to others",
-  "disposition": "Serene",
-  "before": "Keeper of the hymn scrolls at a mountain sanctuary",
+  "kit": "a thick bound catalogue book with a blank cover",
+  "variant": "catalogue book",
+  "work": "Lore: catalogues the archive's books as its curator",
+  "disposition": "Captured noble",
+  "before": "A duchess who owned a great library",
   "clothesKind": "worn-out",
   "ragsCut": "",
-  "restraintWeight": "light",
-  "restraint": "A cuff of rough hide tied with cord sits round each wrist, the two cuffs separate and unchained.",
-  "jobPiece": "a rolled music scroll",
-  "keepsake": ""
+  "restraintWeight": "heavy",
+  "restraint": "a rough dark iron chain loops round each shoulder and through each armpit, pulling taut over the brocade across her full chest to a ring between her shoulder blades, with a rough iron cuff closed on each wrist and a riveted iron collar over her lace collar, its front smooth and plain all the way round",
+  "jobPiece": "catalogue book",
+  "keepsake": "a tarnished silver signet ring"
  }
 ]

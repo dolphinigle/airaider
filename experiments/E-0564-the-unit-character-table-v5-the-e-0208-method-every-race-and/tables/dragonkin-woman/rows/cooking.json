@@ -4,36 +4,36 @@
   "group": "cooking",
   "job": "Cooking (work skill)",
   "id": "cooking-1",
-  "name": "Dragonkin campfire skewer griller",
-  "archetypeFamily": "genki",
-  "twist": "A bright, tireless dragonkin who grills skewers over the campfire and calls everyone to eat while hot.",
-  "personality": "bright, tireless, loud, generous",
-  "expression": "a wide open grin, eyes shining",
-  "face": "a lively adult woman's face with warm tan skin, a strong rounded jaw, a broad smile with one small fang and thick orange brows; flame-orange hair in two short tails with loose bangs; stubby curled dark red horns; a few red scales at the temples; sunny yellow eyes with slit pupils",
+  "name": "Dragonkin noodle maker",
+  "archetypeFamily": "kuudere",
+  "twist": "A calm, exact dragonkin noodle maker who pulls every strand to the same width without a word.",
+  "personality": "calm, exact, reserved, patient, quietly proud",
+  "expression": "a still, composed face with level eyes and closed lips",
+  "face": "porcelain-fair skin with a few pale pearl scales along the cheekbones; a soft heart-shaped adult face, a small straight nose, full lips and a faint natural blush; still pale gold eyes with slit pupils under straight black brows; glossy black hair in a straight blunt bob, longer at the front and tucked behind one ear, no fringe; short straight ivory horns rising from the hairline",
   "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm arms and strong thighs; warm tan skin, small red scales on the shoulders, a thick red scaled tail",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and strong forearms; porcelain-fair skin, a few pale scales over the shoulders; a sleek black scaled tail",
   "mark": "",
-  "heightCm": 169,
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "tied crop top with short shorts",
-  "clothes": "a sleeveless tomato-red cook's top tied in a firm knot at the front, bare midriff, short rolled leaf-green cloth shorts under a short flour-white half-apron, a leaf-green neckerchief, flat brown leather sandals",
+  "heightCm": 167,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted high-collared cook's tunic",
+  "clothes": "a flour-white cook's tunic cut close to the figure from a tall stand collar to the hip, fastened along the right shoulder and side with small chili-red buttons, long sleeves buttoned snug at the wrist, a narrow chili-red belt band at the waist, a short ink-slate half-apron tied flat at the front, fitted ink-slate trousers and plain black cloth shoes",
   "palette": [
    [
-    "tomato",
-    "#e2452f"
-   ],
-   [
     "flour white",
-    "#f8f3e8"
+    "#f4f1ea"
    ],
    [
-    "leaf green",
-    "#5aa33c"
+    "ink slate",
+    "#3a4350"
+   ],
+   [
+    "chili red",
+    "#c8352c"
    ]
   ],
-  "kit": "long iron grill tongs and a small iron rack of meat and vegetable skewers",
-  "variant": "skewer grill",
-  "work": "Cooking: grills meat and vegetable skewers for the mess hall"
+  "kit": "a broad wooden noodle board dusted with flour, a lump of soft dough and a bundle of long, even hand-pulled noodles",
+  "variant": "hand-pulled noodles",
+  "work": "Cooking: pulls fresh noodles by hand and cooks the noodle soups in the mess hall kitchen"
  },
  {
   "kind": "merc",

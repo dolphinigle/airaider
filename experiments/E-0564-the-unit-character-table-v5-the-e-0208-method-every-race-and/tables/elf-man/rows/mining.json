@@ -78,75 +78,74 @@
   "group": "mining",
   "job": "Mining (work skill)",
   "id": "mining-3",
-  "name": "Elf coal-pit bruiser",
-  "archetypeFamily": "scary softie",
-  "twist": "A frightening elf coal digger who shouts at careless miners and feeds the tunnel ponies apples.",
-  "personality": "gruff, loud, protective, secretly tender",
-  "expression": "a fierce scowl with bared teeth",
-  "face": "brown skin, long pointed ears, a rough short black mohawk with the sides shaved, fierce yellow eyes under thick angled brows, a wide healed burn scar over the left cheek and jaw, a broad strong nose and a heavy clean-shaven chin",
-  "body": "bara",
-  "bodyText": "massive bara build, huge chest and shoulders, sculpted abs, thick arms and thighs, smooth brown skin smudged with coal dust",
-  "mark": "face scar: wide healed burn over the left cheek and jaw",
-  "heightCm": 194,
-  "bulge": "large",
+  "name": "Elf mine engineer",
+  "archetypeFamily": "genius scientist",
+  "twist": "A brilliant elf mine engineer who designs pumps and tunnel props and tests each one himself.",
+  "personality": "brilliant, focused, bold, restless",
+  "expression": "a quick, confident half-smile with sharp, measuring eyes",
+  "face": "long pointed elf ears, light golden skin, a clean-cut handsome adult face with a straight nose, high angular cheekbones and a firm clean-shaven chin, sharp bright green eyes under thin straight brows, short dark auburn hair swept up off the forehead with a pair of round brass goggles pushed up into it",
+  "body": "hunk",
+  "bodyText": "tall and well-built with broad shoulders, a firm muscular chest, defined abs and strong arms, light golden skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
   "clothingFamily": "skimpy",
-  "clothingSubtype": "bare-chested with tight breeches and spiked guards",
-  "clothes": "bare chest, an apple-green neckerchief knotted at the throat, a broad rust leather belt with iron studs and nothing hanging from it, tight dark violet wool breeches, rust leather knee guards with short iron spikes, rust wrist straps, heavy dark violet boots",
+  "clothingSubtype": "tool harness over a bare torso",
+  "clothes": "a deep-plum leather tool harness crossing his bare chest and back, fastened at the breastbone by a large round bright brass buckle, small brass-riveted loops for tools along the straps, pale ice-blue cloth wraps around both forearms, fitted deep-plum wool breeches tucked into tall dark plum laced work boots",
   "palette": [
    [
-    "pit violet",
-    "#3f2d5a"
+    "deep plum",
+    "#4a2238"
    ],
    [
-    "apple green",
-    "#93c23e"
+    "bright brass",
+    "#e0c040"
    ],
    [
-    "rust",
-    "#c0663a"
+    "pale ice blue",
+    "#b8dcef"
    ]
   ],
-  "kit": "a huge broad-bladed iron coal shovel",
-  "variant": "huge coal shovel",
-  "work": "Mining: digs coal at the pit face and loads the coal carts",
-  "lowerGarment": "tight dark violet wool breeches"
+  "kit": "a brass survey compass with a hinged lid and a long iron pump wrench with a deep-plum leather-wrapped grip",
+  "variant": "survey compass and pump wrench",
+  "work": "Mining: designs and builds the mine's water pumps and timber tunnel props"
  },
  {
   "kind": "merc",
   "group": "mining",
   "job": "Mining (work skill)",
   "id": "mining-4",
-  "name": "Elf silver-vein miner",
-  "archetypeFamily": "bishop cynic",
-  "twist": "A sneering elf silver miner who trusts no mine owner and stands up for every worker.",
-  "personality": "scornful, sharp-tongued, stubborn, principled",
-  "expression": "a cold sneer with one raised brow",
-  "face": "dusky violet-grey skin, long pointed ears, choppy white hair cut to the jaw with uneven bangs, scornful pale yellow eyes, thin arched white brows, a sharp clean-shaven jaw and a narrow high-bridged nose",
-  "body": "hunk",
-  "bodyText": "tall muscular build with wide shoulders, a firm chest and a tight waist, dusky violet-grey skin",
+  "name": "Elf gem miner",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold elf gem miner who digs for whoever pays best and keeps his eyes on the stones.",
+  "personality": "cold, calculating, patient, self-serving",
+  "expression": "a flat, unsmiling look with cool, appraising eyes",
+  "face": "long pointed elf ears, fair skin with freckles across the nose and cheeks, a broad heavy adult face with a wide jaw, a straight blunt nose and a heavy brow, cold pale blue eyes under thick low brows, thick sandy-brown hair pulled back and tied at the nape, a short neat sandy-brown beard",
+  "body": "bear",
+  "bodyText": "big and heavy with broad thick shoulders, thick arms, a wide chest and a solid round belly over strong muscle, fair freckled skin",
   "mark": "",
-  "heightCm": 188,
+  "heightCm": 191,
   "bulge": "none",
-  "clothingFamily": "armored",
-  "clothingSubtype": "one-shouldered plate over padding",
-  "clothes": "dented tarnished-silver chest guard and one large silver shoulder plate strapped over a fitted midnight-blue padded jacket, silver plated gloves, a candle-yellow neck scarf, close midnight-blue padded trousers, dark blue boots with silver toe caps",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open vest over a bare chest and belly",
+  "clothes": "a sleeveless slate-indigo leather vest hanging open over his bare chest and belly, its edges stitched in quartz-white thread, a broad dark indigo belt set with rows of small white quartz studs, loose ochre-dust canvas work trousers, heavy indigo-brown leather boots to mid-calf",
   "palette": [
    [
-    "tarnished silver",
-    "#8e959c"
+    "slate indigo",
+    "#39406a"
    ],
    [
-    "midnight",
-    "#1f2740"
+    "quartz white",
+    "#e6e8ea"
    ],
    [
-    "candle yellow",
-    "#f0c75a"
+    "ochre dust",
+    "#b8893a"
    ]
   ],
-  "kit": "a slim silver-headed pick and a hooded candle lantern",
-  "variant": "slim silver pick",
-  "work": "Mining: follows silver veins and cuts out the ore in the deep galleries"
+  "kit": "a short steel gem pick with a narrow point and a small hooded brass lantern",
+  "variant": "gem pick",
+  "work": "Mining: digs out gemstones and sorts them by quality at the mine"
  },
  {
   "kind": "merc",

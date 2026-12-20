@@ -16,8 +16,8 @@
   "heightCm": 187,
   "bulge": "none",
   "clothingFamily": "skintight",
-  "clothingSubtype": "laced hide coat",
-  "clothes": "a cracked ink-green hide coat laced tight from the collarbones to the hips, moulded to his chest and waist, with tarnished silver eyelets and scuffed elbows, torn black fingerless gloves, narrow faded-black trousers and worn black boots",
+  "clothingSubtype": "ribbed body-shirt with a pointed capelet",
+  "clothes": "a faded ribbed ink-green wool body-shirt fitted to every line of his chest, waist and arms, its long sleeves reaching the knuckles, a short black hide shoulder capelet cut in sharp points, a broad black hide cummerbund closed with three tarnished silver buckles, close black hose darned at the knees, worn black slippers",
   "palette": [
    [
     "ink green",
@@ -40,7 +40,7 @@
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "heavy",
-  "restraint": "A rough dark iron chain is wound several times round his chest and upper arms, pinning the upper arms to his sides and leaving his forearms free, and he wears a broad iron collar, its front smooth and plain all the way round.",
+  "restraint": "A rough dark iron chain is wound several times round his chest and upper arms over the capelet, pinning the upper arms to his sides and leaving his forearms free, and he wears a broad iron collar, its front smooth and plain all the way round.",
   "jobPiece": "a coiled whip",
   "keepsake": ""
  },
@@ -62,7 +62,7 @@
   "bulge": "large",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "torn iron-grey cloth trunks, snug on the hips and ragged at the thighs, held by a twisted brown rag waistband with nothing hanging from it, shins wrapped in blood-rust rope, bare scaled chest, bare arms and bare clawed feet",
+  "clothes": "short snug iron-grey felt breeches cut from an old saddle blanket, ending high on the thigh with the blanket's stitched border running round both hems, a broad flat rag-brown leather strap round the waist with nothing hanging from it, a torn blood-rust cloth wound round his neck under the collar, bare scaled chest, bare arms, bare shins and bare clawed feet",
   "palette": [
    [
     "iron grey",
@@ -88,7 +88,7 @@
   "restraint": "A heavy iron chain loops round each shoulder and through each armpit to a ring between his shoulder blades, framing his bare chest, with a thick weighted iron collar on his neck and iron fetters joined by a short chain on his ankles.",
   "jobPiece": "a spiked training post",
   "keepsake": "",
-  "lowerGarment": "torn iron-grey cloth trunks"
+  "lowerGarment": "short snug iron-grey felt breeches cut from an old saddle blanket, ending high on the thigh"
  },
  {
   "kind": "thrall",
@@ -140,46 +140,46 @@
   "group": "thrall-intimidation",
   "job": "Intimidation (top skill of a thrall)",
   "id": "thrall-intimidation-4",
-  "name": "Dragonkin harbour-racketeer thrall",
-  "archetypeFamily": "bad boy",
-  "twist": "A mocking dragonkin harbour racketeer who stares new captives down and laughs at every order.",
-  "personality": "mocking, defiant, streetwise, confident",
-  "expression": "a crooked, scornful sneer and a hard stare",
-  "face": "a rakish adult dragon face with a short, strong snout and a heavy underbite, two lower fangs showing, glossy turquoise scales, a black jaw and throat, backswept horns fitted with plain iron rings, narrow lime eyes; a short black crest of hair growing from his crown between the horns",
-  "body": "hunk",
-  "bodyText": "hard, athletic muscle with a broad scaled chest, cut abs and a tight waist, glossy turquoise scales over the arms and back, a sleek black chest and belly, a strong whip-like tail",
-  "mark": "",
-  "heightCm": 180,
-  "bulge": "large",
+  "name": "Dragonkin warlord-guard thrall",
+  "archetypeFamily": "blind loyalist",
+  "twist": "A grim, obedient dragonkin, once a warlord's guard, who keeps the captives in line at one word.",
+  "personality": "grim, obedient, unquestioning, steady, watchful",
+  "expression": "a blank, steady stare from his one open eye, jaw set, waiting for the order",
+  "face": "an adult dragon's face with matt charcoal-black scales and a dull red lower jaw and throat, a long lean wedge-shaped snout, a hard straight brow ridge, a row of short blunt spines down each cheek, long forked horns sweeping back in two prongs each, a single steady amber eye with a slit pupil, the left eye scarred shut by an old blade; no head hair: matt scales over his crown between the forked horns",
+  "body": "bara",
+  "bodyText": "massive bara build, broad heavy shoulders, thick arms, a deep chest, sculpted abs, powerful thighs; matt charcoal-black scales all over, a dull red scaled chest and belly, a long heavy black tail with a dull red underside",
+  "mark": "eye: left eye scarred shut by an old blade",
+  "heightCm": 193,
+  "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a sleeveless tar-black shirt split down to the waist and hanging open at the sides over his black scaled chest, a small faded-turquoise neckcloth knotted at the throat, low-slung tight sailcloth trousers with a plain drawstring waist and nothing hanging from it, frayed at the ankles, bare clawed feet",
+  "clothes": "a short sleeveless dusty-charcoal sackcloth jerkin ending above the waist, laced loosely down the front with frayed bone-coloured cord over his bare scaled chest and abs, its armholes cut wide and ragged over his bare shoulders and arms, close faded rust wool trousers tied at the waist with a bone-coloured rope, bare clawed feet",
   "palette": [
    [
-    "tar black",
-    "#3a3533"
+    "dusty charcoal",
+    "#4c4846"
    ],
    [
-    "sailcloth",
-    "#b4a98e"
+    "rust",
+    "#8a4f36"
    ],
    [
-    "faded turquoise",
-    "#5c8f8f"
+    "dull bone",
+    "#c4b69a"
    ]
   ],
-  "kit": "a short, knotty wooden cudgel with a cord-wrapped grip",
-  "variant": "wooden cudgel",
-  "work": "Intimidation: stares down and toughens new fighters as a Training Pit trainer",
-  "disposition": "Defiant",
-  "before": "A racketeer who ran the harbour docks",
+  "kit": "a short, thick wooden cudgel bound with dark iron bands",
+  "variant": "short iron-banded cudgel",
+  "work": "Intimidation: keeps the captives in line for the thrall master",
+  "disposition": "Blind loyalty",
+  "before": "A warlord's bodyguard who obeyed every order without question",
   "clothesKind": "rags",
   "ragsCut": "open",
   "restraintWeight": "middle",
-  "restraint": "He wears a rough iron manacle on each wrist, the chain between them broken so that a short length hangs from each, and a riveted iron collar just above his neckcloth.",
-  "jobPiece": "a wooden cudgel",
+  "restraint": "A rough dark iron cuff closes round his left wrist and another round his right wrist, joined by a short heavy chain that pulls taut between his thick forearms, and a broad flat iron collar sits round his neck with a short length of chain hanging from its front down over his bare scaled chest.",
+  "jobPiece": "a short iron-banded cudgel",
   "keepsake": "",
-  "lowerGarment": "low-slung tight sailcloth trousers"
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",

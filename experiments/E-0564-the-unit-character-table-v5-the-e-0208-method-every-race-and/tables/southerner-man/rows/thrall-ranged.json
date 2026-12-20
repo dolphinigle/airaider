@@ -4,48 +4,49 @@
   "group": "thrall-ranged",
   "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
   "id": "thrall-ranged-1",
-  "name": "Island sling-hunter thrall",
-  "archetypeFamily": "lazy slacker",
-  "twist": "A laid-back Island slinger who whirls stones lazily and is content with arena life.",
-  "personality": "easygoing, unhurried, good-natured, content",
-  "expression": "a drowsy, easy half-smile",
-  "face": "a Polynesian islander face, warm tanned skin, a broad soft nose, full lips, round cheeks, messy long black curls falling past his jaw, heavy-lidded drowsy brown eyes",
+  "name": "Island harpoon-thrower thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A big, mild Island harpoon thrower who throws true in the arena and hates seeing anyone hurt.",
+  "personality": "mild, obedient, kind-hearted, patient, soft-spoken",
+  "expression": "a soft, apologetic half-smile, eyes lowered",
+  "face": "a Polynesian islander face, tanned skin, close-cropped black hair, a thick short black beard, gentle dark eyes under heavy lids, a broad soft nose, a wide calm mouth, a broad rounded jaw",
   "body": "musclegut",
-  "bodyText": "big tanned shoulders and arms over a round, solid belly, a broad tanned chest",
+  "bodyText": "a huge, heavy-muscled build, a broad tanned chest, big round belly, thick powerful arms and shoulders, sturdy legs",
   "mark": "",
-  "heightCm": 178,
+  "heightCm": 186,
   "bulge": "none",
   "clothingFamily": "",
-  "clothingSubtype": "rags: open shirt",
-  "clothes": "a faded hibiscus-print cotton shirt with its sleeves cut off, hanging open over his tanned chest and round belly, and snug sand-coloured trousers rolled to the knee",
+  "clothingSubtype": "",
+  "clothes": "a loose sleeveless sackcloth shirt hanging open over his broad chest and round belly, frayed at the armholes, faded sea-blue cotton trousers rolled to mid-calf, a net-brown cord belt, bare feet",
   "palette": [
    [
-    "faded hibiscus",
-    "#b8606a"
+    "sackcloth",
+    "#bcaa86"
    ],
    [
-    "sand",
-    "#c8b58f"
+    "faded sea blue",
+    "#6684a0"
    ],
    [
-    "dull teal",
-    "#567f7c"
+    "net brown",
+    "#6b5844"
    ]
   ],
-  "kit": "a long braided cord sling and a dull teal cloth pouch of smooth river stones",
-  "variant": "long braided sling",
-  "work": "Ranged: ranged drills and sling bouts for show in the arena",
+  "kit": "a long barbed wooden harpoon with a bone point and a coil of net-brown cord",
+  "variant": "barbed wooden harpoon",
+  "work": "Ranged: throwing harpoons at targets in arena shows",
   "heritage": "beach",
   "skin": "tanned",
   "dress": "southern",
-  "disposition": "Content in slavery",
-  "before": "A reef-island bird hunter who slung stones at gulls",
+  "disposition": "Docile",
+  "before": "A village whale-hunter who harpooned from an outrigger canoe",
   "clothesKind": "rags",
   "ragsCut": "open",
   "restraintWeight": "light",
-  "restraint": "A pair of rough dark iron cuffs, one on each thick wrist, with no chain between them.",
-  "jobPiece": "long braided cord sling and a pouch of stones",
-  "keepsake": ""
+  "restraint": "A rough dark iron ankle iron on his left ankle and another on his right ankle, no chain between them.",
+  "jobPiece": "barbed wooden harpoon",
+  "keepsake": "",
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",

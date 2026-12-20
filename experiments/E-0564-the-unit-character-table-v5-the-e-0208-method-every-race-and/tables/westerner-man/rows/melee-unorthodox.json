@@ -4,40 +4,41 @@
   "group": "melee-unorthodox",
   "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
   "id": "melee-unorthodox-1",
-  "name": "European court jester rattle-mace brawler",
-  "archetypeFamily": "joker",
-  "twist": "A grinning European court jester who fights with a giant rattle-mace and terrible puns.",
-  "personality": "playful, loud, good-humoured, fearless",
-  "expression": "a wide, cheeky grin with one eyebrow raised",
-  "face": "a European face with fair, rosy skin, round cheeks with deep dimples, a broad rounded nose, a strong clean-shaven jaw, bright blue eyes with laugh lines, and honey-brown curls spilling out under a soft belled cap",
-  "body": "musclegut",
-  "bodyText": "big muscles with a big round belly, thick arms and heavy shoulders, fair skin flushed rosy over the chest",
-  "mark": "",
-  "heightCm": 177,
-  "bulge": "none",
-  "clothingFamily": "costume",
-  "clothingSubtype": "court jester",
-  "clothes": "a motley jester's doublet split down the middle in green and pink, snug over the round belly, with a pointed collar tipped in gold bells, puffed sleeves in swapped colours, a wide gold-buckled belt, one green and one pink hose leg, soft curled-toe shoes, and a low two-pointed cap with gold bells",
+  "name": "European war-scythe harvester",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A hard-headed European harvest hand who fights with a war scythe and does whatever wins.",
+  "personality": "hard-headed, practical, blunt, tireless",
+  "expression": "flat, unimpressed half-squint",
+  "face": "a European face with fair, sun-reddened skin, a broad flat-bridged nose, a heavy square jaw under dark stubble, wind-chapped cheeks and a deep line between the brows; dark brown hair buzzed short to the head; flinty grey eyes under thick straight brows",
+  "body": "bara",
+  "bodyText": "massive sculpted muscle with hard abs, fair skin sun-reddened across the shoulders and forearms, a broad deep chest, thick bare arms with a band of black knotwork tattooed around the right upper arm, heavy thighs",
+  "mark": "tattoo: a band of black knotwork around the right upper arm",
+  "heightCm": 186,
+  "bulge": "large",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide, sleeveless",
+  "clothes": "sleeveless midnight-blue hide jerkin laced up both sides with poppy-red cord and fitted tight over his chest and abs, bare shoulders and arms, tight oatmeal-grey wool breeches, a plain midnight-blue leather belt with nothing hanging from it, poppy-red linen wraps at the wrists and sturdy midnight-blue calf boots",
   "palette": [
    [
-    "motley green",
-    "#3fae5a"
+    "midnight blue",
+    "#1f2a4a"
    ],
    [
-    "motley pink",
-    "#ee6fa5"
+    "poppy red",
+    "#d9442c"
    ],
    [
-    "bell gold",
-    "#e9c03e"
+    "oatmeal grey",
+    "#c9c2b0"
    ]
   ],
-  "kit": "a giant two-handed rattle-mace with a round, ribbed gold head full of iron shot, ringed with bells, on a green-and-pink striped wooden shaft",
-  "variant": "giant rattle-mace",
-  "work": "Artistry: performs juggling, tumbling and comic songs for the company's evening shows",
+  "kit": "a war scythe: a long curved steel blade set straight on a shoulder-high ash-wood haft with a leather-wrapped grip",
+  "variant": "war scythe",
+  "work": "Athletics: scythes the camp's hay meadows and hauls and stacks the bales in the Work Yard",
   "heritage": "european",
   "skin": "fair",
-  "dress": "western"
+  "dress": "western",
+  "lowerGarment": "tight oatmeal-grey wool breeches"
  },
  {
   "kind": "merc",

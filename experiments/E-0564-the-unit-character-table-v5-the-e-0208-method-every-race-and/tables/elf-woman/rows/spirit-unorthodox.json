@@ -112,35 +112,35 @@
   "group": "spirit-unorthodox",
   "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
   "id": "spirit-unorthodox-4",
-  "name": "Elf spirit-bell attendant",
-  "archetypeFamily": "brainwashed",
-  "twist": "A placid elf servant who carries an obedient spirit bell and smiles at every order.",
-  "personality": "placid, obedient, courteous, tireless",
-  "expression": "a small, serene smile with blank eyes",
-  "face": "a smooth, oval adult elf face with pale fair skin, long slender pointed ears held level, fine cheekbones, a narrow nose, thin arched brows and pale rose lips; smooth ash-blonde hair in a perfect shoulder-length cut with a centre parting, tucked behind both ears; blank light-blue eyes",
+  "name": "Elf spirit puppeteer",
+  "archetypeFamily": "brat",
+  "twist": "A smug elf puppeteer whose small spirit marionette fights for her while she sneers at foes.",
+  "personality": "smug, spoiled, sharp-tongued, proud, clever",
+  "expression": "a smug half-lidded smirk with her chin tilted up",
+  "face": "a sharp, pretty adult elf face with smooth golden skin, defined high cheekbones, a narrow straight nose and small glossy cherry lips, long pointed ears each ringed with two small silver hoops, platinum-pink hair in two long braids looped up into rings at the back of her head with a wispy short fringe, cool ice-blue eyes with long dark lashes",
   "body": "slender",
-  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, pale fair skin",
+  "bodyText": "a tall, willowy slender build with long legs, a narrow waist and light muscle, smooth golden skin on her bare back, sides, arms and legs",
   "mark": "",
-  "heightCm": 168,
-  "clothingFamily": "uniform, plain",
-  "clothingSubtype": "attendant's dress",
-  "clothes": "a spotless blank-white attendant's dress of matte linen, long-sleeved and straight-cut to mid-calf with crisp pressed pleats and a small round collar, a flat lead-grey ribbon tied at the throat and another at the waist, muted-rose cuffs and hem band, short white cotton gloves, opaque white stockings and plain lead-grey buckled shoes",
+  "heightCm": 176,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "halter short dress with bare back and laced side cutouts",
+  "clothes": "an apricot-cream satin halter dress with a high frilled collar fastened by a raspberry bow at the throat, a fitted covered bodice, the whole back bare to the waist, open side cutouts laced across with raspberry ribbon, a short bell skirt in three apricot-cream frill tiers over fitted deep-teal shorts, bare arms and legs, deep-teal heeled ankle boots with raspberry laces",
   "palette": [
    [
-    "blank white",
-    "#f3f4f6"
+    "apricot cream",
+    "#f8d3a8"
    ],
    [
-    "muted rose",
-    "#d8a0a6"
+    "deep teal",
+    "#0f4c5c"
    ],
    [
-    "lead grey",
-    "#6f747c"
+    "raspberry",
+    "#c2185b"
    ]
   ],
-  "kit": "a lead-grey spirit-binding hand bell with a rose ribbon on its handle, a small pale wisp of spirit light tethered to it",
-  "variant": "spirit-binding hand bell",
-  "work": "Cooking: cooks the porridge and serves meals in the mess hall"
+  "kit": "a forearm-length jointed wooden marionette knight glowing with pale apricot spirit light, hung on fine silver strings from a raspberry-lacquered control bar",
+  "variant": "spirit marionette",
+  "work": "Artistry: puts on puppet shows for the camp"
  }
 ]

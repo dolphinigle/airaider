@@ -78,37 +78,37 @@
   "group": "single-weapon",
   "job": "Single weapon (Melee fighting style)",
   "id": "single-weapon-3",
-  "name": "Dragonkin smallsword butler",
-  "archetypeFamily": "loyal retainer",
-  "twist": "A faithful dragonkin butler whose slim sword appears only when his lord is threatened.",
-  "personality": "faithful, composed, attentive, protective",
-  "expression": "a calm, polite look with watchful eyes",
-  "face": "a refined adult dragon face with glossy amethyst scales, a white lower jaw and throat, a straight, even snout, smooth cheeks, watchful deep violet eyes with slit pupils, short polished dark horns curving neatly back; black head hair growing from his crown between the horns, short at the sides and slicked smoothly back",
-  "body": "bara",
-  "bodyText": "big, powerful build with a deep full chest, sculpted abs, thick arms and strong thighs; glossy amethyst scales all over, white scaled chest and belly, a smooth, tapering amethyst tail",
+  "name": "Dragonkin roving rapier duellist",
+  "archetypeFamily": "free spirit",
+  "twist": "A carefree dragonkin duellist who roams the roads with a slim rapier and laughs off every rule.",
+  "personality": "carefree, cheerful, restless, quick-witted, brave",
+  "expression": "a wide, easy grin with bright, laughing eyes",
+  "face": "glossy jade-green scales with a pale mint lower jaw and throat, a slim tapering snout, a short fan-like frill behind each jaw, fine brow ridges, bright laughing blue eyes with slit pupils, slim pale horns swept smoothly back; no head hair: smooth jade scales over his crown between the horns",
+  "body": "hunk",
+  "bodyText": "tall hunk build, broad shoulders, a firm chest and flat abs, long legs, glossy jade-green scales all over, a pale mint scaled chest and belly, a long slim tail",
   "mark": "",
-  "heightCm": 192,
+  "heightCm": 185,
   "bulge": "none",
-  "clothingFamily": "uniform, body-hugging",
-  "clothingSubtype": "butler's tailcoat",
-  "clothes": "a deep butler-violet tailcoat cut close over his broad shoulders and thick arms, a pale lemon waistcoat buttoned tight across the chest, a crisp white high-collared shirt with a dark violet neckcloth, spotless white gloves, fitted dark violet trousers and polished black shoes",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced leather fencing jerkin, fitted breeches",
+  "clothes": "a saffron leather fencing jerkin fitted tight from the high collar to the hips and laced up the front with ocean-blue cord, close sleeves to the wrist, tall dusky-rose leather gauntlet gloves reaching mid-forearm, slim ocean-blue breeches fitted to the thigh, a narrow dusky-rose belt, and tall saffron-trimmed ocean-blue boots",
   "palette": [
    [
-    "butler violet",
-    "#40295f"
+    "wanderer saffron",
+    "#efb02e"
    ],
    [
-    "pale lemon",
-    "#f5eca8"
+    "ocean blue",
+    "#2b7fb0"
    ],
    [
-    "glove white",
-    "#f9f9f7"
+    "dusky rose",
+    "#c27a86"
    ]
   ],
-  "kit": "a slim straight smallsword with a small polished silver shell guard, with its plain black scabbard",
-  "variant": "straight smallsword",
-  "work": "Leadership: runs the household staff as steward of the company's headquarters"
+  "kit": "a slim swept-hilt rapier with a dusky-rose grip and a gilded basket of curved bars, with its blue leather scabbard",
+  "variant": "swept-hilt rapier",
+  "work": "Tailoring: stitches and mends the company's leather jerkins and cloaks at the needle bench"
  },
  {
   "kind": "merc",

@@ -136,87 +136,87 @@
   "group": "thrall-alchemy",
   "job": "Alchemy (top skill of a thrall)",
   "id": "thrall-alchemy-4",
-  "name": "Orc siege-fire maker thrall",
-  "archetypeFamily": "haunted veteran",
-  "twist": "A sombre orc siege-fire maker who now brews burn salve for the people her work hurt.",
-  "personality": "sombre, patient, remorseful, steady",
-  "expression": "a tired level gaze, lips closed, faintly sad",
-  "face": "a handsome mature orc face with ashy olive skin, hollow cheeks, a long straight nose, a strong narrow jaw and two slim ivory tusks; smoky white hair cut to the chin with uneven ends; weary burnt-orange eyes with faint shadows beneath; long pointed ears",
+  "name": "Orc candle-maker thrall",
+  "archetypeFamily": "aesthete",
+  "twist": "A refined orc candle maker who pours slender scented candles and judges every flame by its beauty.",
+  "personality": "refined, theatrical, fussy, proud, sensitive",
+  "expression": "a pained, theatrical sigh under lifted brows",
+  "face": "a refined adult orc face with pale sage-green skin, a heart-shaped face narrowing to a delicate chin, a short fine straight nose, a small downturned mouth with soft dusky lips, small neat white tusks, long pointed ears, dark violet eyes under finely arched silver brows, and long silver-lilac hair smoothed back into a low knot at the nape",
   "body": "slender",
-  "bodyText": "tall and spare, ashy olive skin, long limbs, a narrow waist, lean wiry muscle in the shoulders and arms",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, long graceful arms and fine hands, pale sage-green skin",
   "mark": "",
   "heightCm": 182,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a singed sand-coloured linen under-tunic, hip-length and close to the body, held by two smoke-grey cloth bands crossed over the front and tied at the waist, the short sleeves scorched at the hem, smoke-grey cloth wraps on the forearms, narrow smoke-grey trousers with dull flame-orange knee patches, plain cloth shoes; neck and upper arms bare",
+  "clothes": "a narrow ankle-length sheath of dusky violet linen, sleeveless and high-necked, wrapped snug to the body and spotted with cream wax drips, cinched at the waist by a wax-cream cord, a frayed slit at one side to mid-thigh, bare feet; arms and shoulders bare",
   "palette": [
    [
-    "singed sand",
-    "#ae9874"
+    "dusky violet",
+    "#6e5f78"
    ],
    [
-    "smoke",
-    "#625d5a"
+    "wax cream",
+    "#d6c9a8"
    ],
    [
-    "dull flame",
-    "#a85a35"
+    "pale glass blue",
+    "#8fb0bf"
    ]
   ],
-  "kit": "a heavy grey stone mortar and pestle with pale green salve in it",
-  "variant": "mortar and pestle",
-  "work": "Alchemy: grinds and brews burn salve in the alchemy workshop",
-  "disposition": "Enduring",
-  "before": "A maker of siege fire for an orc army",
+  "kit": "a bundle of tall beeswax candles",
+  "variant": "beeswax candles",
+  "work": "Alchemy: pouring scented candles in the alchemy workshop",
+  "disposition": "Dramatic",
+  "before": "A chandler who made scented candles for noble halls",
   "clothesKind": "rags",
   "ragsCut": "fitted",
   "restraintWeight": "middle",
-  "restraint": "Rough rope is tied round each wrist over the cloth wraps, with a long slack length of rope between them, and a riveted dark iron band collar sits round her neck, its front smooth and plain all the way round.",
-  "jobPiece": "a mortar and pestle",
-  "keepsake": ""
+  "restraint": "Rough rope is tied round each wrist with a long slack length hanging between them, and a thin hammered dark iron ring collar sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a bundle of tall beeswax candles",
+  "keepsake": "a pale blue glass bead on a thread"
  },
  {
   "kind": "thrall",
   "group": "thrall-alchemy",
   "job": "Alchemy (top skill of a thrall)",
   "id": "thrall-alchemy-5",
-  "name": "Orc tonic-inspector thrall",
-  "archetypeFamily": "strict disciplinarian",
-  "twist": "A meticulous orc tonic inspector who tests each bottle honestly and teaches others to do likewise.",
-  "personality": "meticulous, honest, strict, fair",
-  "expression": "a cool appraising look, one brow raised, lips pressed firm",
-  "face": "a sharp, elegant adult orc face with smooth moss-jade skin, a high-bridged nose, a defined square jaw, a firm mouth and two short even tusks; dark violet hair in a tight, smooth French twist; exacting clear blue eyes under straight brows; neat pointed ears",
+  "name": "Orc salve-maker thrall",
+  "archetypeFamily": "yandere",
+  "twist": "A sweet, possessive orc salve maker who mixes soothing balms for one beloved soldier alone.",
+  "personality": "sweet, devoted, attentive, possessive, jealous",
+  "expression": "a soft, dreamy smile with an adoring, unblinking gaze",
+  "face": "a sweet, soft adult orc face with jade-green skin, a round face with full cheeks, a small upturned nose, a gentle rosebud mouth, small blunt tusks, long pointed ears, deep red eyes with heavy lashes under soft rounded brows, and long glossy black hair side-parted with no fringe, worn in two low tails tied with balm-green ribbons",
   "body": "curvy",
-  "bodyText": "an upright hourglass figure, smooth moss-jade skin, a full bust, a firm narrow waist, round hips, toned calves",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, soft careful hands, jade-green skin",
   "mark": "",
-  "heightCm": 172,
+  "heightCm": 170,
   "clothingFamily": "uniform, body-hugging",
-  "clothingSubtype": "fitted dispenser's waistcoat and skirt",
-  "clothes": "a faded violet wool dispenser's waistcoat, closely tailored and neatly darned, over a high-necked white cotton blouse with dark brown sleeve garters, a narrow dark brown skirt buttoned down the side to below the knee, scuffed laced brown boots; covered to the throat, the fit close",
+  "clothingSubtype": "a fitted apothecary's dress with a bib apron",
+  "clothes": "a faded rosewood apothecary's dress cut close through the bodice and long sleeves, buttoned to the throat with small horn buttons, darned at the cuffs, the skirt fitted to the knee, a worn ivory bib apron smeared with balm-green salve, scuffed brown hide ankle boots; fully covered, the figure showing",
   "palette": [
    [
-    "faded violet",
-    "#6f6192"
+    "faded rosewood",
+    "#9a6a6e"
    ],
    [
-    "white",
-    "#ddd8cb"
+    "balm green",
+    "#8ea383"
    ],
    [
-    "dark brown",
-    "#4d3b33"
+    "worn ivory",
+    "#d9d0bc"
    ]
   ],
-  "kit": "a small wooden carrying rack of corked medicine bottles, plain glass with no labels",
-  "variant": "medicine bottle rack",
-  "work": "Alchemy: tests tonics and potions and trains helpers in the alchemy workshop",
-  "disposition": "Earnest worker",
-  "before": "A tonic inspector for a city apothecaries' guild",
+  "kit": "a small clay pot of salve",
+  "variant": "salve pot",
+  "work": "Alchemy: mixing salves and balms in the alchemy workshop",
+  "disposition": "Obsessive",
+  "before": "A camp salve maker devoted to one soldier",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "very light",
-  "restraint": "A neat narrow rawhide band is tied round her right wrist over the blouse cuff.",
-  "jobPiece": "a rack of medicine bottles",
+  "restraint": "A thin braided cord is knotted round her left wrist.",
+  "jobPiece": "a small clay pot of salve",
   "keepsake": ""
  }
 ]

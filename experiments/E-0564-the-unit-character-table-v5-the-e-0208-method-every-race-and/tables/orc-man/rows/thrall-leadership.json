@@ -4,45 +4,46 @@
   "group": "thrall-leadership",
   "job": "Leadership (top skill of a thrall)",
   "id": "thrall-leadership-1",
-  "name": "Orc river-dam foreman thrall",
-  "archetypeFamily": "daddy",
-  "twist": "A fatherly orc river-dam foreman who shares out the chores fairly and guards his workers' rest.",
-  "personality": "fatherly, fair, patient, protective",
-  "expression": "a warm, tired half-smile with steady eyes",
-  "face": "a broad, handsome middle-aged orc face with warm olive-brown skin, broad old ivory tusks, a salt-and-pepper crop, a thick full beard streaked with grey, heavy brows, laugh lines and kind amber eyes",
-  "body": "musclegut",
-  "bodyText": "big muscles with a big round belly, thick forearms, wide sloping shoulders, warm olive-brown skin",
+  "name": "Orc hall-steward thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, soft-spoken orc hall steward who sets out the household's day gently and obeys every order.",
+  "personality": "gentle, soft-spoken, obedient, patient, orderly",
+  "expression": "a small, mild smile, eyes lowered and calm",
+  "face": "a broad, long-jawed adult orc face with soft moss-green skin, high rounded cheekbones, a straight broad nose and a deep cleft chin, clean-shaven; small blunt tusks; long dark brown hair drawn back from a high forehead into one thick loose braid down his back; gentle amber eyes under low, softly arched brows",
+  "body": "bara",
+  "bodyText": "huge sculpted muscle with a broad chest, sculpted abs and thick arms, soft moss-green skin",
   "mark": "",
-  "heightCm": 190,
+  "heightCm": 197,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a thick loam-brown sackcloth tunic to mid-thigh with frayed hems and river-clay patches, sleeves rolled above the thick forearms, a broad muted-teal cloth sash wound under the round belly, sturdy clay-brown trousers, bare feet",
+  "clothes": "a wide undyed linen hall tunic falling to the knee with a round plain neck, sleeves rolled above the elbow to show thick forearms, drawn in at the waist by a soft hearth-brown rope belt, loose dull-moss linen trousers beneath and bare feet",
   "palette": [
    [
-    "loam brown",
-    "#6c5140"
+    "undyed linen",
+    "#cdc2a8"
    ],
    [
-    "river clay",
-    "#a7876b"
+    "hearth brown",
+    "#6a5040"
    ],
    [
-    "muted teal",
-    "#577274"
+    "dull moss",
+    "#737a5c"
    ]
   ],
-  "kit": "a wooden work-tally board marked with rows of plain strokes",
-  "variant": "wooden tally board",
-  "work": "Leadership: steward who shares out the household's daily chores and rest hours",
-  "disposition": "Enduring",
-  "before": "A foreman who built and kept a river dam",
+  "kit": "a slate tablet marked with tally strokes and a stub of white chalk",
+  "variant": "slate tally tablet",
+  "work": "Leadership: steward who plans the household's chores and hands out the day's tasks",
+  "disposition": "Docile",
+  "before": "A chieftain's hall steward who kept the feast days",
   "clothesKind": "rags",
   "ragsCut": "covered",
-  "restraintWeight": "light",
-  "restraint": "A plain, rough dark iron cuff sits on each ankle, the two not joined.",
-  "jobPiece": "a wooden work-tally board marked with rows of plain strokes",
-  "keepsake": "a small teal knitted scrap of an old family scarf, tucked into the sash"
+  "restraintWeight": "very light",
+  "restraint": "A single loose loop of rough hemp rope hangs round his thick neck, knotted at the back.",
+  "jobPiece": "a slate tally tablet",
+  "keepsake": "",
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",
@@ -139,45 +140,46 @@
   "group": "thrall-leadership",
   "job": "Leadership (top skill of a thrall)",
   "id": "thrall-leadership-4",
-  "name": "Orc gate-commander thrall",
-  "archetypeFamily": "blind loyalist",
-  "twist": "A devoted orc gate commander who lives by his master's word and expects equal obedience.",
-  "personality": "devoted, unquestioning, commanding, disciplined",
-  "expression": "a proud, unwavering stare with a firm mouth",
-  "face": "a strong, handsome orc face with dark moss skin, a heavy clean-shaven jaw, strong squared tusks, a broad straight nose, thick level brows, black hair in cropped rows tight to the skull and unwavering brown eyes",
-  "body": "bara",
-  "bodyText": "a massive, sculpted build, huge chest and shoulders, hard defined abs, thick neck and thighs, dark moss skin",
-  "mark": "",
-  "heightCm": 197,
+  "name": "Orc estate-steward thrall",
+  "archetypeFamily": "sadistic villain",
+  "twist": "A cruel, silky-voiced orc estate steward who enjoys watching the servants hurry at his word.",
+  "personality": "cruel, silky, proud, watchful, cold",
+  "expression": "a slow, thin-lipped smile with narrowed, mocking eyes",
+  "face": "a lean, sharp adult orc face with dark slate-green skin, hollow cheeks, a narrow hooked nose and a pointed clean-shaven chin; long elegant tusks, the left one capped in gold; glossy black hair slicked straight back to the nape; narrow pale yellow eyes under thin, sharply arched brows",
+  "body": "hunk",
+  "bodyText": "tall, broad-shouldered and well muscled, a firm chest and defined abs, dark slate-green skin",
+  "mark": "fang: his left tusk capped in gold",
+  "heightCm": 191,
   "bulge": "none",
-  "clothingFamily": "armored",
-  "clothingSubtype": "scale coat",
-  "clothes": "a scratched olive-steel scale coat to the hips, moulded to the huge chest, with gaps where scales are missing, over patched padded dun sleeves, a frayed white waistcloth hanging over heavy dun trousers, dented olive-steel shin guards and worn boots",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a scuffed wine-black velvet frock coat worn open over a bare chest and abs, its faded ivory silk lining frayed at the cuffs and tails and two tarnished gold buttons missing, slim faded-ivory breeches gone grey at the knees, worn black hide riding boots",
   "palette": [
    [
-    "olive steel",
-    "#6a705c"
+    "wine black",
+    "#3e2a31"
    ],
    [
-    "dun",
-    "#a08e6d"
+    "faded ivory",
+    "#d6ccb5"
    ],
    [
-    "worn white",
-    "#d6d0c0"
+    "signet gold",
+    "#b8994f"
    ]
   ],
-  "kit": "a heavy, shoulder-high wooden household staff with a plain iron foot",
-  "variant": "heavy household staff",
-  "work": "Leadership: steward of the household gate who directs the porters and watchmen",
-  "disposition": "Blind loyalty",
-  "before": "A commander who held a fortress gate for years",
+  "kit": "a black steward's cane with a silver knob",
+  "variant": "steward's cane",
+  "work": "Leadership: steward who runs the estate's servants and sets the household's work",
+  "disposition": "Menacing",
+  "before": "A lord's estate steward who ruled the servants harshly",
   "clothesKind": "worn-out",
   "ragsCut": "",
-  "restraintWeight": "very light",
-  "restraint": "A thin rope bracelet round the left wrist, with one small, blank lead seal hanging from it.",
-  "jobPiece": "a heavy, shoulder-high wooden household staff with a plain iron foot",
-  "keepsake": ""
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles close round both wrists, joined by a short chain, and a broad rawhide collar sits snug round his neck, tied at the nape with cord.",
+  "jobPiece": "a black steward's cane",
+  "keepsake": "a gold signet ring on his little finger",
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",

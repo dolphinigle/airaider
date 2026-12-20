@@ -82,39 +82,39 @@
   "group": "spirit-nature",
   "job": "Nature (Spirit fighting style)",
   "id": "spirit-nature-3",
-  "name": "Korean mountain tree-spirit priestess",
-  "archetypeFamily": "holy saint",
-  "twist": "A serene Korean mountain priestess whose great tree spirit shelters anyone who asks.",
-  "personality": "serene, generous, patient, steadfast",
-  "expression": "a calm, tender gaze with a faint smile",
-  "face": "a Korean face, mature and graceful, with clear fair skin, high smooth cheekbones, a straight slender nose and a soft rounded chin; peaceful, single-lidded deep brown eyes with long lashes; dark brown hair, very long and straight to the thighs, centre-parted and bound along its length with white cords",
+  "name": "Korean owl shaman",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A dramatic Korean shaman who proclaims the great owl spirit of the night forest chose her alone.",
+  "personality": "theatrical, proud, devoted, intense, secretly warm",
+  "expression": "a grand, knowing half-smile under one raised brow",
+  "face": "a Korean face, adult and full-featured, light warm skin with a soft gold undertone, a rounded heart-shaped face with full cheeks, a small softly rounded nose and full dusky-rose lips; wide golden-amber eyes, single-lidded with a slight upward tilt and thick dark lashes, low straight brows; long ash-silver hair parted in the centre and woven into two thick twin braids to the hips, small grey-and-white owl feathers threaded through them",
   "body": "voluptuous",
-  "bodyText": "tall and full-figured, a very full bust, wide hips and soft strong thighs, with smooth fair shoulders and rounded fair arms",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, light warm smooth skin on the shoulders and arms, a soft round waist and full calves",
   "mark": "",
   "heightCm": 171,
-  "clothingFamily": "revealing",
-  "clothingSubtype": "bare-shouldered robe with side slits",
-  "clothes": "a floor-length white priestess robe wrapped straight across above a high waist, shoulders bare, with separate long white sleeves tied on at the upper arms; thick cedar-green cords knotted around the waist, slits to mid-thigh on both sides, a bark-brown woven hem and brown straw sandals",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced leaf-silk bodice dress",
+  "clothes": "a long sleeveless dress of night-blue silk printed with darker leaf veins, fitted closely from the chest to the knees by a firmly boned bodice laced up the front with owl-amber cords, the skirt slit on one side to mid-thigh and flaring into a short train behind; a broad stand-up collar of overlapping silver feathers framing the neck and bare shoulders, long fitted night-blue gloves to above the elbow, a thin silver chain belt, and soft dark blue ankle boots",
   "palette": [
    [
-    "priestess white",
-    "#f6f7ef"
+    "night blue",
+    "#1c2547"
    ],
    [
-    "cedar green",
-    "#2c6b4f"
+    "owl amber",
+    "#e8a630"
    ],
    [
-    "bark",
-    "#8a6b52"
+    "silver feather",
+    "#c7ccd6"
    ]
   ],
-  "kit": "an ancient tree spirit with a calm wooden face and a leafy crown, no taller than her shoulder, and a carved wooden bowl of glowing healing sap",
-  "variant": "ancient tree spirit",
-  "work": "Doctor: nurses the infirmary's patients and dresses their wounds with healing sap",
+  "kit": "a great horned owl spirit of silver-blue light with glowing amber eyes, and a short carved yew wand tipped with a fan of grey owl feathers",
+  "variant": "owl spirit",
+  "work": "Nature: weeds, waters and harvests the herb beds in the farm's garden",
   "heritage": "korean",
-  "skin": "fair",
-  "dress": "eastern"
+  "skin": "light",
+  "dress": "elven"
  },
  {
   "kind": "merc",

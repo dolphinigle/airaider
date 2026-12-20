@@ -4,44 +4,44 @@
   "group": "thrall-cooking",
   "job": "Cooking (top skill of a thrall)",
   "id": "thrall-cooking-1",
-  "name": "Elf pastry cook thrall",
-  "archetypeFamily": "sweetheart",
-  "twist": "A gentle elf pastry cook who bakes for the whole house and remembers everyone's favourite.",
-  "personality": "gentle, devoted, attentive, generous, quietly strong",
-  "expression": "a tender, welcoming smile with soft eyes",
-  "face": "a soft oval adult elf face with long pointed ears, fair skin with a warm flush on high cheekbones, large warm brown eyes under gently arched brows, a full smiling mouth, chestnut hair in a loose thick side braid with wisps free at the temples",
-  "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, soft fair arms, smooth fair skin",
+  "name": "Elf army mess-cook thrall",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned elf army mess cook who teaches new kitchen hands the hard way and feeds everyone well.",
+  "personality": "seasoned, gruff, patient, generous, enduring",
+  "expression": "a wry, knowing half-smile with steady, unhurried eyes",
+  "face": "a handsome, weathered, ageless adult elf face with long pointed ears, smooth deep brown skin, broad high cheekbones, faint laugh lines at the eyes, a strong straight nose, full lips, warm amber eyes under thick level silver brows, short silver-white hair in tight close curls cropped neatly to the head",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, sturdy forearms from years at the kettle, smooth deep brown skin",
   "mark": "",
-  "heightCm": 168,
+  "heightCm": 176,
   "clothingFamily": "uniform, plain",
-  "clothingSubtype": "pastry cook's dress",
-  "clothes": "a faded pale butter-yellow cotton pastry cook's dress with short puffed sleeves, a square neckline and a full mid-calf skirt, patched at the elbows and hem, under a worn cream bib apron with a scalloped edge and cinnamon-brown ties, a soft gathered cream cap, darned cream stockings and scuffed cinnamon-brown cloth shoes",
+  "clothingSubtype": "regimental cook's smock-coat",
+  "clothes": "a faded army-blue regimental cook's smock-coat, loose and hip-length, buttoned up one side with dull tin buttons to a low square collar, its sleeves rolled above the elbow and its cuffs frayed, a long patched canvas apron tied high under the bust and reaching the shins, a full faded army-blue wool skirt to the ankle with a mended hem, scuffed low dark hide boots, forearms bare",
   "palette": [
    [
-    "pale butter",
-    "#e8d591"
+    "faded army blue",
+    "#5a6b86"
    ],
    [
-    "cream",
-    "#f0e6d0"
+    "patched canvas",
+    "#c8b48e"
    ],
    [
-    "cinnamon",
-    "#9a6240"
+    "tin",
+    "#9fa1a3"
    ]
   ],
-  "kit": "a wooden tray of small golden honey cakes",
-  "variant": "honey cake tray",
-  "work": "Cooking: bakes the bread, pies and sweet cakes in the kitchen",
-  "disposition": "Devoted",
-  "before": "A pastry cook with a busy village bakery",
+  "kit": "a big dented iron camp kettle with a bail handle and a wooden stirring paddle",
+  "variant": "iron camp kettle and stirring paddle",
+  "work": "Cooking: cooks big kettles of stew and porridge for the mess hall",
+  "disposition": "Enduring",
+  "before": "A mess cook for an elven army regiment",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "a wooden tray of honey cakes",
-  "keepsake": ""
+  "jobPiece": "a dented iron camp kettle",
+  "keepsake": "a tin campaign medal on a faded army-blue ribbon pinned to her coat"
  },
  {
   "kind": "thrall",

@@ -180,43 +180,43 @@
   "group": "thrall-animal-handling",
   "job": "Animal Handling (top skill of a thrall)",
   "id": "thrall-animal-handling-5",
-  "name": "Elf cavalry-rider thrall",
-  "archetypeFamily": "haunted veteran",
-  "twist": "A weary elf cavalry rider who grooms the old warhorses and sleeps best near the stables.",
-  "personality": "weary, steady, patient, quiet",
-  "expression": "a calm, tired gaze with a closed, level mouth",
-  "face": "a handsome adult elf face with fair skin, long pointed ears, high cheekbones, slightly hollow cheeks and a long straight nose; tired dark-blue eyes with heavy lids; thick steel-grey hair cut blunt and straight at the shoulder, parted in the middle",
+  "name": "Elf snake-keeper thrall",
+  "archetypeFamily": "femme fatale",
+  "twist": "A sultry elf snake keeper who tends the menagerie's serpents and charms every visitor with a glance.",
+  "personality": "sultry, patient, poised, alluring, watchful",
+  "expression": "a slow, knowing smile under heavy-lidded eyes",
+  "face": "a sultry, ageless adult elf face with long pointed ears hung with small copper hoops, deep brown skin, sharp high cheekbones, a narrow arched nose, a pointed chin and full plum lips; heavy-lidded gold eyes with long black lashes; jet-black hair cut in a blunt straight fringe across the brow, the rest in long sleek waves swept over one shoulder to the waist",
   "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, a straight back and a rider's firm thighs, fair skin",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth deep brown skin on bare arms and shoulders",
   "mark": "",
-  "heightCm": 178,
+  "heightCm": 174,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a heavy blanket-brown wool tunic to mid-thigh with long sleeves turned back at the wrist, a plain round neck, straw-coloured patches at the elbows and coarse straw stitching, belted with a strip of faded-blue cloth, loose straw-coloured stable trousers frayed above the ankle, worn brown cloth shoes",
+  "clothes": "an ankle-long sleeveless gown of rough dull charcoal-green cloth, frayed at the hem, wound high and snug about the throat and draped in loose folds to the floor, gathered at the waist by a knotted strip of faded mustard cloth, arms and shoulders bare, bare feet",
   "palette": [
    [
-    "blanket brown",
-    "#715b48"
+    "dull charcoal green",
+    "#4c5649"
    ],
    [
-    "straw",
-    "#c9b27a"
+    "faded mustard",
+    "#b39a4f"
    ],
    [
-    "faded blue",
-    "#566b88"
+    "copper",
+    "#a8693f"
    ]
   ],
-  "kit": "a round wooden grooming brush and a folded polishing cloth",
-  "variant": "brush and cloth",
-  "work": "Animal Handling: grooms, feeds and beds down the old warhorses",
-  "disposition": "Enduring",
-  "before": "A lancer whose cavalry troop was lost in war",
+  "kit": "a round covered wicker snake basket with a fitted woven lid",
+  "variant": "covered wicker snake basket",
+  "work": "Animal Handling: feeds, cleans and handles the serpents kept in the camp menagerie",
+  "disposition": "Charmer",
+  "before": "A snake keeper for a noble house's menagerie",
   "clothesKind": "rags",
   "ragsCut": "covered",
   "restraintWeight": "light",
-  "restraint": "A plain rough iron cuff sits round each ankle, with no chain between them.",
-  "jobPiece": "a round wooden grooming brush and a cloth",
-  "keepsake": "a faded-blue cavalry ribbon tied round her left upper arm"
+  "restraint": "A plain cuff of rough dark iron sits on each bare wrist, the two not joined.",
+  "jobPiece": "a covered wicker snake basket",
+  "keepsake": "a coiled copper snake armlet on her left upper arm"
  }
 ]

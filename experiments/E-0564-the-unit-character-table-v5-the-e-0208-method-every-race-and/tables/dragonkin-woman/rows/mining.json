@@ -4,36 +4,36 @@
   "group": "mining",
   "job": "Mining (work skill)",
   "id": "mining-1",
-  "name": "Dragonkin ruby digger",
-  "archetypeFamily": "lusty",
-  "twist": "A bawdy, flushed dragonkin who digs for rubies and praises good stones and good arms alike.",
-  "personality": "bawdy, merry, frank, warm-hearted",
-  "expression": "flushed cheeks, heavy-lidded eyes, a slow open smile",
-  "face": "a grown woman's full, handsome face with light brown skin and a deep flush over the cheeks and nose; tumbling dark red hair in thick loose waves past the shoulders; thick ram-curled dark horns with plain gold rings; heavy-lidded amber eyes with slit pupils, full lips, a soft rounded jaw, a few ruby scales at the temples",
-  "body": "voluptuous",
-  "bodyText": "a very full bust, wide hips and soft strong thighs, firm digger's forearms; flushed light brown skin with ruby scales over the shoulders; a thick ruby-scaled tail",
+  "name": "Dragonkin coal hewer",
+  "archetypeFamily": "gruff grump",
+  "twist": "A grumbling dragonkin coal hewer who complains about every seam and still digs more than anyone.",
+  "personality": "grumbling, stubborn, hardworking, blunt, quietly reliable",
+  "expression": "a narrow-eyed scowl with a downturned mouth",
+  "face": "ruddy fair skin smudged with coal dust across one cheek and the brow, a few freckles over the nose; a round, broad-cheeked adult face with a short upturned nose, a strong chin and full lips pressed tight; narrowed hazel eyes with slit pupils under thick dark brows; thick dark-brown hair twisted into a messy low bun with loose strands at the neck; short blunt black horns set close above the brow",
+  "body": "thick",
+  "bodyText": "heavy-set and soft, a round belly, broad hips and thick strong thighs, broad shoulders and heavy forearms; ruddy fair skin with a scatter of black scales on the forearms; a heavy black scaled tail",
   "mark": "",
-  "heightCm": 175,
-  "clothingFamily": "revealing",
-  "clothingSubtype": "off-shoulder laced shirt with a split skirt",
-  "clothes": "a loose ruby-red linen work shirt with full sleeves, worn off both shoulders and unlaced low at the front, held by a tan hide waist-cincher; a long smoke-grey wool skirt split to mid-thigh on one side, tall tan hide boots; bare shoulders, cleavage and one leg show",
+  "heightCm": 166,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "work shirt straining over the arms with belted work trousers",
+  "clothes": "a buttoned rust-red wool work shirt straining across the shoulders and arms, sleeves rolled to the elbow, a knotted linen neckerchief, thick slate-blue canvas trousers on a wide dark leather belt, linen-colour leather knee pads and heavy hobnailed boots; bare coal-dusted forearms show",
   "palette": [
    [
-    "ruby",
-    "#b3152f"
+    "rust red",
+    "#9e3b26"
    ],
    [
-    "tan hide",
-    "#b98a5c"
+    "slate blue",
+    "#4a5d78"
    ],
    [
-    "smoke",
-    "#5a5558"
+    "linen",
+    "#e6dcc6"
    ]
   ],
-  "kit": "a narrow-headed ruby pick with a worn ash handle and a round wooden gem sieve holding rough red stones",
-  "variant": "ruby pick, sieve",
-  "work": "Mining: digs and sieves rubies at the gem mine"
+  "kit": "a short-hafted coal pick with a chipped iron head and a broad iron coal shovel",
+  "variant": "coal pick",
+  "work": "Mining: hews coal from the seam and shovels it into carts for the forge and the kitchens"
  },
  {
   "kind": "merc",
@@ -124,19 +124,19 @@
   "heightCm": 173,
   "clothingFamily": "armored",
   "clothingSubtype": "breastplate and shoulder plates over work clothes",
-  "clothes": "a dented old-copper breastplate with broad rounded shoulder plates over a slate-violet linen shirt, sleeves rolled above the elbow; a thick moss-green wool work skirt to mid-calf on a wide leather tool belt, copper knee guards over violet hose, heavy hobnailed boots; bare forearms show",
+  "clothes": "a dented ochre-brass breastplate with broad rounded shoulder plates over a coal-grey linen shirt, sleeves rolled above the elbow; a thick smoke-blue wool work skirt to mid-calf on a wide leather tool belt, brass knee guards over coal-grey hose, heavy hobnailed boots; bare forearms show",
   "palette": [
    [
-    "old copper",
-    "#b56a3a"
+    "ochre",
+    "#c48a2a"
    ],
    [
-    "moss green",
-    "#6c8a3c"
+    "coal grey",
+    "#2e2c2e"
    ],
    [
-    "slate violet",
-    "#4b4466"
+    "lamp-smoke blue",
+    "#8aa6c4"
    ]
   ],
   "kit": "a short-handled tunnel pick with a well-worn head and a round brass oil lamp",
@@ -148,35 +148,35 @@
   "group": "mining",
   "job": "Mining (work skill)",
   "id": "mining-5",
-  "name": "Dragonkin emerald heiress",
-  "archetypeFamily": "ojou-sama",
-  "twist": "A proud dragonkin heiress who digs emeralds herself because nobody else handles them with enough respect.",
-  "personality": "proud, exacting, refined, hard-working",
-  "expression": "chin high, a cool satisfied smile",
-  "face": "an elegant oval adult face with clear fair skin; golden-blonde hair in a thick, perfectly pinned crown braid with one loose curl by the ear; slender ivory horns in an elegant double curve, up and back; bright green eyes with slit pupils and long lashes, fine arched brows, a straight narrow nose, rose lips, small emerald scales at the temples like set stones",
+  "name": "Dragonkin moonstone digger",
+  "archetypeFamily": "mysterious",
+  "twist": "A softly spoken, mysterious dragonkin who mines glowing moonstone deep below and keeps her paths to herself.",
+  "personality": "quiet, secretive, calm, watchful, gentle",
+  "expression": "a faint, knowing half-smile with lowered eyes",
+  "face": "dusky brown skin with a few pearly scales at the temples; a soft oval adult face with wide-set eyes, a broad gently rounded nose, a small full mouth and rounded cheeks; pale luminous lilac eyes with slit pupils and heavy lashes; straight silver-lilac hair falling to the waist with a blunt fringe cut level at the brows; long slender pearl-white horns swept straight back from the temples",
   "body": "voluptuous",
-  "bodyText": "a stately figure with a very full bust, a defined waist, wide hips and soft strong thighs; fair skin with a few emerald scales on the shoulders; a long glossy emerald-scaled tail",
+  "bodyText": "a very full bust, wide hips and soft strong thighs; dusky brown skin with a few pearly scales along the shoulders and ribs; a long deep violet scaled tail",
   "mark": "",
   "heightCm": 178,
-  "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "fitted riding jacket and long narrow skirt",
-  "clothes": "a closely tailored emerald velvet riding jacket buttoned in antique gold to a high cream cravat, long narrow sleeves with gold-corded cuffs; a fitted cream wool skirt, long and straight to the ankle with a short back vent, a slim gold-buckled belt, fine cream gloves and polished dark green boots; fully covered, the figure shows through the cut",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sleeveless hooded tunic-dress with laced side cutouts over leggings",
+  "clothes": "a hooded sleeveless plum-night wool tunic-dress to mid-thigh, its hood resting back on the shoulders, laced moonstone-blue cords crossing open side cutouts from the ribs to the hip, a narrow glow-teal braided belt, fitted moonstone-blue leggings and soft plum ankle boots; bare arms, shoulders and skin along the sides show",
   "palette": [
    [
-    "emerald",
-    "#0f7a53"
+    "plum night",
+    "#2e2343"
    ],
    [
-    "cream",
-    "#f5ecd7"
+    "moonstone blue",
+    "#b9c8e6"
    ],
    [
-    "antique gold",
-    "#b98f3c"
+    "glow teal",
+    "#7fe3d0"
    ]
   ],
-  "kit": "a slim gem pick with an engraved silver head and a drawstring velvet pouch of rough emeralds",
-  "variant": "silver gem pick, pouch",
-  "work": "Mining: digs and selects emeralds at the gem mine"
+  "kit": "a small silver-headed gem pick and a hand lamp of clear crystal shining soft teal, with a few pale moonstones in a cloth pouch",
+  "variant": "gem pick",
+  "work": "Mining: digs moonstone and gems from deep veins and sorts the stones for the trader"
  }
 ]

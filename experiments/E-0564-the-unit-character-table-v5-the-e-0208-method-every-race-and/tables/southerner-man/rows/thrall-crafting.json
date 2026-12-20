@@ -149,96 +149,97 @@
   "group": "thrall-crafting",
   "job": "Crafting (top skill of a thrall)",
   "id": "thrall-crafting-4",
-  "name": "Island canoe-builder thrall",
-  "archetypeFamily": "hot-blooded hero",
-  "twist": "A fiery Island canoe builder who led his crew's escape and still shouts for freedom.",
-  "personality": "fiery, brave, loud, loyal to his crew",
-  "expression": "an angry fierce glare, teeth bared",
-  "face": "an Island face, sun-tanned golden-brown skin, a broad soft nose, wide high cheekbones, a strong jaw, fierce brown eyes under thick brows, spiky black hair",
+  "name": "Island rope-maker thrall",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A smooth Island rope maker who smiles at every overseer and quietly trades favours for comfort.",
+  "personality": "smooth, charming, patient, calculating",
+  "expression": "a sly, easy half-smile, one brow raised",
+  "face": "a Polynesian islander face, tanned skin, a broad soft nose, high wide cheekbones, amused dark eyes under relaxed brows, long wavy black hair tied back in a loose knot, a short black beard",
   "body": "bara",
-  "bodyText": "huge sculpted build, broad tanned chest, deep-cut abs, thick arms and shoulders",
+  "bodyText": "a huge, heavily sculpted build, a broad tanned chest, hard ridged abs, thick arms and forearms, powerful thighs",
   "mark": "",
-  "heightCm": 188,
+  "heightCm": 186,
   "bulge": "large",
   "clothingFamily": "revealing",
   "clothingSubtype": "open chest",
-  "clothes": "a faded turmeric shirt ripped open to the waist with its tails torn off above the belt, tight patched dark navy breeches, a plain rope belt with nothing hanging from it, bare feet",
+  "clothes": "a faded sail-cream sailcloth jerkin cut short at the waist, laced loosely open to the navel over his bare chest, patched at one shoulder, fitted sea-grey breeches to the calf, a worn teal cloth belt with nothing hanging from it, bare feet",
   "palette": [
    [
-    "faded turmeric",
-    "#c99a3a"
+    "faded sail cream",
+    "#d6ccb2"
    ],
    [
-    "patched navy",
-    "#333d52"
+    "sea grey",
+    "#6f7a80"
    ],
    [
-    "sea green",
-    "#4c8070"
+    "worn teal",
+    "#3f6f6c"
    ]
   ],
-  "kit": "a stone-headed adze with a sea-green cord wrapped round the handle",
-  "variant": "stone adze",
-  "work": "Crafting: hews planks and dugout hulls in the work yard",
+  "kit": "a coil of twisted coconut-fibre rope and a wooden rope-laying top",
+  "variant": "coconut-fibre rope coil",
+  "work": "Crafting: twisting and laying coconut-fibre rope in the workshop",
   "heritage": "beach",
   "skin": "tanned",
   "dress": "southern",
-  "disposition": "Defiant",
-  "before": "A canoe builder who led his crew's escape",
+  "disposition": "Schemer",
+  "before": "A harbour rope maker who smuggled goods for captains",
   "clothesKind": "worn-out",
   "ragsCut": "",
-  "restraintWeight": "heavy",
-  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit, crossing at a ring between his shoulder blades and pulled taut across his broad chest; a hinged dark iron collar, its front smooth and plain all the way round; a dark iron fetter on each ankle, joined by a short chain.",
-  "jobPiece": "stone adze",
+  "restraintWeight": "light",
+  "restraint": "A rough dark iron cuff on his left wrist and another on his right wrist, biting into his thick forearms, no chain between them.",
+  "jobPiece": "coil of coconut-fibre rope",
   "keepsake": "",
-  "lowerGarment": "tight patched dark navy breeches"
+  "lowerGarment": "fitted sea-grey breeches to the calf"
  },
  {
   "kind": "thrall",
   "group": "thrall-crafting",
   "job": "Crafting (top skill of a thrall)",
   "id": "thrall-crafting-5",
-  "name": "Tribal reed-mat weaver thrall",
-  "archetypeFamily": "lazy slacker",
-  "twist": "An easygoing Tribal mat weaver who works slowly and lets no scolding hurry him.",
-  "personality": "easygoing, unhurried, good-natured, unbothered",
-  "expression": "a lazy calm half-smile, sleepy eyes",
-  "face": "a Tribal face, deep warm brown skin, a broad soft nose, full lips, round high cheekbones, sleepy dark eyes under heavy lids, shaggy short locs falling over his brow",
-  "body": "musclegut",
-  "bodyText": "big strong build, heavy brown arms and shoulders, a big round firm belly",
+  "name": "Tribal mask-carver thrall",
+  "archetypeFamily": "showman",
+  "twist": "A grand Tribal mask carver who sings over every finished mask and shows it off to anyone.",
+  "personality": "theatrical, warm, proud, loud",
+  "expression": "a wide, beaming grin, eyes bright",
+  "face": "a Tribal face, deep brown skin, short twisted locs gathered up into a high crown, bright dark eyes under lively arched brows, a wide grin, high cheekbones, a broad nose, a clean-shaven strong jaw",
+  "body": "hunk",
+  "bodyText": "a tall, well-built frame, broad deep brown shoulders, a firm chest, defined arms, long strong legs",
   "mark": "",
-  "heightCm": 179,
+  "heightCm": 184,
   "bulge": "none",
   "clothingFamily": "",
-  "clothingSubtype": "open",
-  "clothes": "a loose reed-fibre vest sliding off both shoulders and open over his bare belly, baggy dull clay trousers rolled to the calf, a faded teal cloth tied loose at the waist",
+  "clothingSubtype": "",
+  "clothes": "a short dull-indigo-stained bark-cloth wrap bound tight round him from the ribs to mid-thigh with bark-tan cord, frayed at the hem, shoulders, arms and legs bare, bare feet",
   "palette": [
    [
-    "reed",
-    "#b2a174"
+    "dull indigo",
+    "#44506e"
    ],
    [
-    "dull clay",
-    "#8f6650"
+    "bark tan",
+    "#9a7c5a"
    ],
    [
-    "faded teal",
-    "#5b7f7b"
+    "ochre bead",
+    "#b58a45"
    ]
   ],
-  "kit": "a half-woven reed mat and a bundle of split reeds",
-  "variant": "reed mat",
-  "work": "Crafting: weaves reed mats and twists rope in the workshop",
+  "kit": "a carved wooden festival mask and a small iron-bladed adze",
+  "variant": "mask-carving adze",
+  "work": "Crafting: carving wooden masks and bowls in the workshop",
   "heritage": "tribal",
   "skin": "brown",
   "dress": "southern",
-  "disposition": "Unruffled",
-  "before": "A village mat weaver who never hurried",
+  "disposition": "Dramatic",
+  "before": "A village mask carver who led festival dances",
   "clothesKind": "rags",
-  "ragsCut": "open",
-  "restraintWeight": "none",
-  "restraint": "none",
-  "jobPiece": "half-woven reed mat",
-  "keepsake": ""
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle on his left wrist and another on his right wrist, joined by a short chain; a hinged iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "carved wooden mask",
+  "keepsake": "a carved ochre wooden bead on a cord",
+  "lowerGarment": ""
  }
 ]

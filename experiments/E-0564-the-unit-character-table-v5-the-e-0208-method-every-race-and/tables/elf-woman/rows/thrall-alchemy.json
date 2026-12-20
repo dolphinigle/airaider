@@ -4,43 +4,43 @@
   "group": "thrall-alchemy",
   "job": "Alchemy (top skill of a thrall)",
   "id": "thrall-alchemy-1",
-  "name": "Elf perfumer thrall",
-  "archetypeFamily": "mysterious",
-  "twist": "An enigmatic elf perfumer who blends strange scents and meets every question with calm silence.",
-  "personality": "enigmatic, calm, observant, quietly confident",
-  "expression": "a faint closed-lip smile, one steady unreadable eye",
-  "face": "an ageless adult elf face with smooth ash-grey skin, long pointed ears, high cheekbones and a narrow straight nose; long black-violet hair falling in a sleek sweep over one eye; a half-lidded pale gold eye, thin arched brows and full dusky-rose lips",
+  "name": "Elf soap-boiler thrall",
+  "archetypeFamily": "sweetheart",
+  "twist": "A kind elf soap boiler who makes gentle soaps and serves her household with quiet devotion.",
+  "personality": "kind, gentle, devoted, attentive, quietly steadfast",
+  "expression": "a soft, attentive smile with warm, eager eyes",
+  "face": "a sweet adult elf face with long pointed ears that sweep straight back, light golden skin, a soft rounded jaw, full cheeks, a short straight nose and a small full mouth; warm brown eyes with thick dark lashes under softly curved brows; soft lavender hair in a loose, thick side braid over her left shoulder, a few wavy strands escaping along her cheek, and short wispy bangs",
   "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, smooth ash-grey skin on her shoulders and long arms",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth light golden skin on her arms and shoulders",
   "mark": "",
-  "heightCm": 174,
-  "clothingFamily": "skintight",
-  "clothingSubtype": "laced corset bodice with a narrow skirt",
-  "clothes": "a faded aubergine cloth bodice laced tight up the front with worn old-gold cord, its straight neckline and shoulder straps rubbed pale at the edges; a long narrow aubergine skirt fitted to the knee and falling to the ankle, with a patched seam and a scuffed smoky-rose hem band; elbow-length fingerless smoky-rose silk gloves with pulled threads; flat worn cloth slippers",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose, rose-washed linen smock dress falling to the calf, with a high gathered round neckline, wide elbow-length sleeves pushed up her forearms and a frayed, uneven hem; a long narrow apron strip of soap-cream linen tied at the waist, flecked with dried soap and patched at one corner; a dull-teal cloth strip knotting the end of her braid; bare forearms and plain linen foot wraps",
   "palette": [
    [
-    "faded aubergine",
-    "#54395a"
+    "washed rose",
+    "#c39a96"
    ],
    [
-    "smoky rose",
-    "#a77b80"
+    "soap cream",
+    "#e5dcc5"
    ],
    [
-    "old gold",
-    "#ad9150"
+    "dull teal",
+    "#6a8e8c"
    ]
   ],
-  "kit": "a round stoppered scent bottle of smoky glass with a tarnished gold neck",
-  "variant": "scent bottle",
-  "work": "Alchemy: blends perfumes and scented oils in the alchemy workshop",
-  "disposition": "Unruffled",
-  "before": "A perfumer who supplied noble houses",
-  "clothesKind": "worn-out",
-  "ragsCut": "",
+  "kit": "a wooden tray of fresh pale soap cakes",
+  "variant": "tray of soap cakes",
+  "work": "Alchemy: boils tallow and lye into soap and cuts the cakes",
+  "disposition": "Devoted",
+  "before": "A soap maker for a noble elven household",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
   "restraintWeight": "very light",
-  "restraint": "A thin dark hide collar sits close round her neck, its front smooth and plain all the way round.",
-  "jobPiece": "a stoppered scent bottle",
+  "restraint": "A thin collar of plaited hemp cord sits close round her throat, its front smooth and plain all the way round.",
+  "jobPiece": "a wooden tray of fresh soap cakes",
   "keepsake": ""
  },
  {

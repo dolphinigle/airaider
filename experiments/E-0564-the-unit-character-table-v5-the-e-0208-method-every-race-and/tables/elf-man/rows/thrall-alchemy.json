@@ -4,45 +4,46 @@
   "group": "thrall-alchemy",
   "job": "Alchemy (top skill of a thrall)",
   "id": "thrall-alchemy-1",
-  "name": "Elf temple oil-keeper thrall",
-  "archetypeFamily": "zealot",
-  "twist": "A serene elf temple oil keeper who treats pressing lamp oil as a quiet prayer.",
-  "personality": "serene, devout, patient, gentle",
-  "expression": "a calm, faint smile with a clear, steady gaze",
-  "face": "an ageless adult elf face with long pointed ears, dusky brown skin, high cheekbones, a long straight nose and full lips; head shaved at the sides, the white hair on top drawn back into one long braid; white brows over clear gold eyes",
-  "body": "slender",
-  "bodyText": "tall and slender with long limbs, a lightly muscled dusky brown chest, a flat stomach and a narrow waist, pale ash on both hands",
+  "name": "Elf salve-maker thrall",
+  "archetypeFamily": "sadistic villain",
+  "twist": "A cruel, smiling elf salve maker who brews stinging ointments and enjoys watching others wince.",
+  "personality": "cruel, patient, precise, quietly amused",
+  "expression": "a thin, cool smile, narrowed crimson eyes looking down with quiet relish",
+  "face": "a sharp, elegant, handsome adult elf face with pale fair skin, long pointed ears, a long straight nose, hollow cheeks under high cheekbones and a narrow clean-shaven jaw, a small dark beauty mark below the right eye, narrow crimson eyes under thin arched black brows, long sleek jet-black hair gathered in a low tail down his back with long bangs falling over one eye",
+  "body": "hunk",
+  "bodyText": "hard, athletic hunk build, pale fair skin, a defined chest, flat ridged abs, strong shoulders and lean muscled arms",
   "mark": "",
-  "heightCm": 183,
+  "heightCm": 184,
   "bulge": "none",
-  "clothingFamily": "",
-  "clothingSubtype": "draped loincloth",
-  "clothes": "a knee-length draped loincloth of lamp-smoke-grey linen with a frayed undyed white edge, held low on the hips by an oil-dark cord belt with dull oil-gold stains along the knot; chest, arms, legs and feet bare",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped silk under-robe",
+  "clothes": "a faded dusky-orchid silk under-robe wrapped skin-close across his chest and waist, its front crossing low to show a narrow strip of bare chest, the narrow sleeves frayed and torn at the forearms, wound tight round the waist with frayed black and pale-gold cords, the robe ending at the hip over fitted frayed-black breeches and worn black hide slippers",
   "palette": [
    [
-    "lamp smoke",
-    "#6f6b69"
+    "dusky orchid",
+    "#7b5a7a"
    ],
    [
-    "oil gold",
-    "#b7954a"
+    "frayed black",
+    "#2f2d33"
    ],
    [
-    "undyed white",
-    "#d4cbb5"
+    "pale gold",
+    "#c2a868"
    ]
   ],
-  "kit": "a sealed round clay jar of lamp oil with a wax stopper",
-  "variant": "lamp oil jar",
-  "work": "Alchemy: presses and filters lamp oil in the alchemy workshop",
-  "disposition": "Serene",
-  "before": "Keeper of the lamp oil in an elf temple",
-  "clothesKind": "rags",
-  "ragsCut": "bare",
-  "restraintWeight": "very light",
-  "restraint": "A thin rough cord is tied round his left ankle, with nothing hanging from it.",
-  "jobPiece": "a sealed clay oil jar",
-  "keepsake": ""
+  "kit": "a heavy grey stone mortar and pestle stained with green salve",
+  "variant": "mortar and pestle",
+  "work": "Alchemy: grinds herbs and brews stinging salves and liniments in the alchemy workshop",
+  "disposition": "Menacing",
+  "before": "A noble house's apothecary who brewed punishing salves",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit, crossing at a ring between his shoulder blades and framing his chest, a broad flat rawhide collar tied with cord sits round his neck, its front smooth and plain all the way round, and rough iron manacles close round both wrists, joined by a short chain.",
+  "jobPiece": "a stone mortar and pestle",
+  "keepsake": "",
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",

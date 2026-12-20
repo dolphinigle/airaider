@@ -41,37 +41,37 @@
   "group": "blood",
   "job": "Blood (Magic fighting style)",
   "id": "blood-2",
-  "name": "Elf blood-shield officer",
-  "archetypeFamily": "haunted veteran",
-  "twist": "A sleepless elf officer who learned blood magic to save his men and arrived too late.",
-  "personality": "weary, dutiful, protective, quiet",
-  "expression": "a tired, steady look with a faint frown",
-  "face": "a handsome, worn adult elf face with fair skin, long pointed ears, a strong jaw under light brown stubble, a straight nose and faint shadows beneath deep-set red-brown eyes; heavy straight brows; light brown hair, loose and wavy to the shoulder, falling across his forehead",
+  "name": "Elf blood mage mentor",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned elf blood mage who drills young casters the hard way and quietly praises their progress.",
+  "personality": "seasoned, demanding, steady, quietly proud",
+  "expression": "a stern, level gaze with the faint hint of an approving smile",
+  "face": "long pointed elf ears, pale ash-grey skin, a lean, seasoned adult face with defined cheekbones, a strong straight nose and a firm clean-shaven jaw, faint lines at the corners of the eyes, pale red eyes under level black brows, long straight black hair falling smooth to the shoulder blades and tied low at the nape with a plain bone clasp, a single thin silver streak at the left temple",
   "body": "hunk",
-  "bodyText": "broad-shouldered soldier's build with a full firm chest, strong arms and a trim waist, fair skin",
+  "bodyText": "tall and well built with broad shoulders, a firm muscled chest, strong arms and a narrow waist, pale ash-grey skin",
   "mark": "",
   "heightCm": 187,
   "bulge": "none",
-  "clothingFamily": "military",
-  "clothingSubtype": "infantry field uniform, worn and half unbuttoned",
-  "clothes": "worn lake-blue field jacket fitted over the shoulders, its top buttons missing so the collar falls open on a pale straw shirt unfastened at the throat, crimson mourning armband on the left sleeve, straw cross-belt, fitted lake-blue breeches, scuffed brown knee boots",
+  "clothingFamily": "armored",
+  "clothingSubtype": "sleeveless scale hauberk",
+  "clothes": "a sleeveless black scale hauberk fitted close over the chest and ending at mid-thigh, split at both sides, every edge bound in garnet-red leather, a broad dusk-mauve silk sash wound twice around the waist and knotted at the hip, bare grey arms with laced bone-white leather bracers from wrist to elbow, fitted black wool breeches, tall black boots with garnet-red stitching",
   "palette": [
    [
-    "worn lake blue",
-    "#4f86a0"
+    "dusk mauve",
+    "#8a6a8e"
    ],
    [
-    "crimson",
-    "#a01a2c"
+    "garnet",
+    "#8c1c2e"
    ],
    [
-    "pale straw",
-    "#d9c98a"
+    "bone",
+    "#e8dfcc"
    ]
   ],
-  "kit": "a broad round shield of glowing crimson mist",
-  "variant": "crimson mist shield",
-  "work": "Doctor: keeps the night ward at the infirmary, steadying weak pulses and changing dressings"
+  "kit": "a floating round shield of many small glowing crimson droplets of blood magic",
+  "variant": "droplet shield",
+  "work": "Leadership: steward who keeps the company's rosters and duty rotas"
  },
  {
   "kind": "merc",

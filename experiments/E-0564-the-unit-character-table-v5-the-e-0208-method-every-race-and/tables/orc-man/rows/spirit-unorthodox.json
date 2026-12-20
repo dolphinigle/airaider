@@ -4,37 +4,37 @@
   "group": "spirit-unorthodox",
   "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
   "id": "spirit-unorthodox-1",
-  "name": "Orc hero-ghost summoner",
-  "archetypeFamily": "hero otaku",
-  "twist": "An excited orc who summons the ghosts of famous heroes and asks them endless questions.",
-  "personality": "excitable, curious, friendly, talkative",
-  "expression": "wide-eyed, delighted open grin",
-  "face": "light jade skin, a broad adult face with full cheeks and a soft double chin, a wide flat nose, small blunt tusks, thick eyebrows, short brown sideburns, a round messy mop of brown hair, huge sparkling green eyes, long pointed ears",
-  "body": "chubby",
-  "bodyText": "a big soft belly, round shoulders, thick soft arms and thighs, little visible muscle, smooth light jade skin",
+  "name": "Orc masked bone-reader",
+  "archetypeFamily": "masked mystery",
+  "twist": "A masked orc bone-reader who rattles carved ancestor bones and never says what they told him.",
+  "personality": "calm, secretive, watchful, patient",
+  "expression": "a still, unreadable gaze through the mask",
+  "face": "a lean, handsome adult orc face with ash-green skin, a carved pale bone half-mask shaped like an ancestor's brow covering the forehead and around the eyes, calm amber eyes behind its round eyeholes, high sharp cheekbones, a straight nose, a firm clean-shaven jaw, two small neat tusks, a smoothly shaved head with one small dark topknot tied with coral cord, pointed ears",
+  "body": "hunk",
+  "bodyText": "tall and broad-shouldered with firm, defined muscle, a narrow waist and long strong legs, smooth ash-green skin",
   "mark": "",
-  "heightCm": 176,
+  "heightCm": 189,
   "bulge": "none",
   "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "tunic straining over the belly",
-  "clothes": "a tight coral wool tunic with pale-blue piping stretched over his soft belly, short sleeves snug on thick arms, a wide pale-blue belt with stitched stars, close berry-red hose, soft brown ankle boots",
+  "clothingSubtype": "close wrap tunic",
+  "clothes": "a long-sleeved spirit-ultramarine wrap tunic crossed over the chest and wound close to the shoulders, chest and waist, bound round the waist, forearms and calves with ember-coral cords, fitted ash-lavender wool trousers, soft ultramarine wrapped boots, a carved pale bone half-mask over the brow and eyes",
   "palette": [
    [
-    "storybook coral",
-    "#f0503c"
+    "spirit ultramarine",
+    "#2a3a9a"
    ],
    [
-    "star blue",
-    "#a8d8ff"
+    "ember coral",
+    "#ee6b4d"
    ],
    [
-    "berry hose",
-    "#8c2468"
+    "ash lavender",
+    "#b8aed0"
    ]
   ],
-  "kit": "a long cord of palm-sized bronze medallions, each with a hero's portrait in relief, giving off small wisps of pale-blue ghost light",
-  "variant": "hero ghost medallions",
-  "work": "lore: curator who sorts and cares for old heroes' relics in the museum"
+  "kit": "a bundle of small carved ancestor bones strung on a coral cord, with faint lavender spirit light flickering between them",
+  "variant": "ancestor bones",
+  "work": "Animal Handling: feeds, grooms and minds the company's pack mules"
  },
  {
   "kind": "merc",
@@ -78,38 +78,37 @@
   "group": "spirit-unorthodox",
   "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
   "id": "spirit-unorthodox-3",
-  "name": "Orc ancestor-possessed berserker",
-  "archetypeFamily": "berserker",
-  "twist": "A timid orc who carries an angry ancestor inside and cannot always keep him quiet.",
-  "personality": "timid, gentle, anxious, explosive when roused",
-  "expression": "uneasy, apologetic half-smile",
-  "face": "clay-brown skin, a handsome adult face with high cheekbones, a strong chin and a short broad nose, slim white tusks of medium length, soft worried brows, ragged chin-length black hair falling unevenly around the jaw, one brown eye and one glowing green eye",
-  "body": "hunk",
-  "bodyText": "a muscular, well-cut build, full pecs, defined abs, a narrow waist and strong thighs, warm clay-brown skin",
+  "name": "Orc spirit-puppet bearer",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, shy orc whose small carved spirit puppet speaks and fights bravely for him.",
+  "personality": "shy, gentle, kind, quietly brave",
+  "expression": "a bashful half-smile with a faint blush",
+  "face": "a broad, boyishly handsome adult orc face with pale sage skin, shaggy light-brown hair falling over his brow and ears, soft green eyes under gentle sloping brows, dimpled cheeks, a light dusting of freckles across a wide rounded nose, a strong square jaw with short light-brown stubble, two small blunt tusks, pointed ears",
+  "body": "bara",
+  "bodyText": "massive sculpted muscle with a huge chest, thick arms and a hard flat stomach, smooth pale sage skin",
   "mark": "",
-  "heightCm": 184,
-  "bulge": "large",
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "loincloth with bead harness",
-  "clothes": "an open net of white bone beads over his bare chest and shoulders, a snug rust-dyed wrapped loincloth under a narrow hide belt with nothing hanging in front, a fierce white ancestor mask tied to the back of the belt, green cord wraps on his forearms, bare thighs, rust-brown hide foot wraps",
+  "heightCm": 198,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "sweater straining over the chest",
+  "clothes": "a snug heather-plum cable-knit wool sweater stretched tight over his huge chest and arms, sleeves pushed to the forearms, a long buttercup knitted scarf wound once round the neck, fitted moss-green corduroy trousers, a plain brown leather belt, sturdy brown lace-up boots",
   "palette": [
    [
-    "ancestor rust",
-    "#bb4a24"
+    "heather plum",
+    "#7a4a7e"
    ],
    [
-    "mask white",
-    "#f4efe4"
+    "buttercup",
+    "#f2d24a"
    ],
    [
-    "spirit green",
-    "#49c96d"
+    "moss green",
+    "#5a7a3a"
    ]
   ],
-  "kit": "bare fists wreathed in the green, claw-shaped flames of his ancestor's spirit",
-  "variant": "raging ancestor possession",
-  "work": "tailoring: needleworker who sews beads and mends clothes in the tailor's workshop",
-  "lowerGarment": "a snug rust-dyed wrapped loincloth"
+  "kit": "a small carved wooden fox hand puppet with a buttercup cloth collar, its painted eyes glowing with warm spirit light",
+  "variant": "spirit hand puppet",
+  "work": "Tailoring: knits wool sweaters and scarves for the company"
  },
  {
   "kind": "merc",

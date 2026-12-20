@@ -4,36 +4,36 @@
   "group": "mining",
   "job": "Mining (work skill)",
   "id": "mining-1",
-  "name": "Elf tunnel-crew survivor",
-  "archetypeFamily": "tough survivor",
-  "twist": "A hardened elf miner who has outlived bad tunnels and always brings her crew back up.",
-  "personality": "hardy, watchful, dependable, blunt",
-  "expression": "a steady, level look with a faint tired half-smile",
-  "face": "a lean adult elf face with sun-bronzed skin, long pointed ears, high cheekbones, a straight nose and a firm jaw; dark ash-brown hair in a rough crop, short at the sides with a choppy fringe pushed off her brow; steady grey eyes under straight dark brows",
-  "body": "athletic",
-  "bodyText": "toned, hard-working muscle, firm shoulders, defined arms and a flat strong stomach, strong thighs, sun-bronzed skin all over",
+  "name": "Elf copper-ore digger",
+  "archetypeFamily": "lusty",
+  "twist": "A bawdy, flushed elf ore digger who swings her pick with gusto and flirts with the whole crew.",
+  "personality": "bawdy, merry, bold, hardworking, openly affectionate",
+  "expression": "deeply flushed cheeks and a wide, wicked grin with half-lidded eyes",
+  "face": "a lively adult elf face with fair freckled skin and a deep rosy flush across the cheeks and nose, long pointed ears flushed pink at the tips with small copper stud earrings, a strong straight nose, a wide generous mouth with a full lower lip and a dimple in one cheek; tumbling chestnut waves loosely pinned up at the back of the head with stray curls falling around the neck and temples; warm hazel eyes under thick dark brows",
+  "body": "voluptuous",
+  "bodyText": "a tall voluptuous build with a very full bust, wide hips and soft strong thighs, fair freckled skin on the throat, collarbones and bare forearms",
   "mark": "",
   "heightCm": 174,
   "clothingFamily": "skintight",
-  "clothingSubtype": "laced hide overalls",
-  "clothes": "tight coal-black hide overalls laced down both sides and patched in dust grey at the knees and thighs, one shoulder strap undone and hanging, a snug dust-grey cloth chest wrap beneath, bare arms and shoulders, a lamp-amber neckerchief, worn black hide fingerless gloves and heavy coal-black ankle boots",
+  "clothingSubtype": "laced hide corset over a clinging shirt with tight breeches",
+  "clothes": "a coal-blue hide corset laced tight up the front with copper cord and riveted at the edges, worn over a clinging candle-yellow linen shirt with an open collar to the collarbones and sleeves rolled above the elbow, tight copper-brown canvas breeches smooth along the hips and thighs and tucked into scuffed coal-blue leather knee boots, a wide copper-brown work belt with nothing hanging from it, and a candle-yellow kerchief knotted loosely at the throat",
   "palette": [
    [
-    "coal",
-    "#2a2a2c"
+    "coal blue",
+    "#2c3a4f"
    ],
    [
-    "lamp amber",
-    "#f0a83a"
+    "copper ore",
+    "#c46a2e"
    ],
    [
-    "dust grey",
-    "#a9a298"
+    "candle flame",
+    "#f6c25b"
    ]
   ],
-  "kit": "a short-handled iron pick with a cloth-wrapped grip and a small brass oil lamp with an amber flame",
-  "variant": "short-handled pick",
-  "work": "Mining: leads the crew at the ore face, digging iron ore and setting the tunnel props"
+  "kit": "a heavy double-headed miner's pick with an ash-wood haft and a copper-banded grip",
+  "variant": "double-headed pick",
+  "work": "Mining: digs copper ore in the mine"
  },
  {
   "kind": "merc",

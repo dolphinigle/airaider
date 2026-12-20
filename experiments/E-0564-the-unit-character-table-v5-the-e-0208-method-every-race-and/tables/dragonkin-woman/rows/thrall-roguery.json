@@ -4,43 +4,43 @@
   "group": "thrall-roguery",
   "job": "Roguery (top skill of a thrall)",
   "id": "thrall-roguery-1",
-  "name": "Dragonkin opera-house spy thrall",
-  "archetypeFamily": "femme fatale",
-  "twist": "A velvet-voiced dragonkin spy who flatters powerful Salon guests and remembers everything they let slip.",
-  "personality": "seductive, observant, patient, calculating",
-  "expression": "a slow half-smile under cool, attentive eyes",
-  "face": "an adult face with smooth porcelain skin, high cheekbones, a narrow straight nose and a small beauty mark below the left eye; blue-black hair in a sleek side wave falling past one shoulder; dark red eyes with slit pupils and long lashes; full dark red lips; slender onyx-black horns swept back from the temples, a few ruby scales beside each one",
-  "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; porcelain skin, small ruby scales on the shoulders, a thick ruby-scaled tail",
+  "name": "Dragonkin etiquette-tutor thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool, poised dragonkin etiquette tutor who corrects Salon guests with one glance and never raises her voice.",
+  "personality": "composed, exacting, reserved, quietly proud",
+  "expression": "a cool level gaze, one brow faintly raised, lips closed",
+  "face": "an adult dragonkin woman's narrow, elegant face with porcelain-pale skin, high fine cheekbones, a long straight nose and a small composed mouth; pale blue eyes with slit pupils under thin arched platinum brows; straight platinum hair cut blunt at the shoulders, its bangs cut straight across the brow and tucked behind one ear; slender straight silver horns rising back from the hairline; small silver scales along the jaw and down the throat",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle; porcelain-pale skin, a few silver scales along the jaw and throat, a sleek silver scaled tail",
   "mark": "",
   "heightCm": 176,
   "clothingFamily": "skintight",
-  "clothingSubtype": "fishtail evening gown",
-  "clothes": "a faded onyx satin opera gown fitted closely from bodice to knee, with a sweetheart neckline, bare shoulders, a back laced in dull ruby cord and a draped fishtail hem lined in worn ruby silk; long smoke-silver satin gloves, thin at the fingertips; scuffed black heeled shoes",
+  "clothingSubtype": "fitted riding habit",
+  "clothes": "a faded ice-grey velvet riding jacket fitted close to the waist and buttoned to a high stand collar, its nap rubbed bare along the seams and elbows, a short flared basque at the hips, a dusty lilac cravat at the neck, close faded navy wool riding breeches and tall scuffed navy hide riding boots to the knee",
   "palette": [
    [
-    "faded onyx",
-    "#434046"
+    "ice grey",
+    "#b4b8bd"
    ],
    [
-    "dull ruby",
-    "#86414d"
+    "faded navy",
+    "#4c5470"
    ],
    [
-    "smoke silver",
-    "#a3a1a3"
+    "dusty lilac",
+    "#a493ad"
    ]
   ],
-  "kit": "a pair of small brass opera glasses on a slim handle",
-  "variant": "opera glasses",
-  "work": "Roguery: a courtier in the Salon who flatters powerful guests and draws out their confidences",
-  "disposition": "Schemer",
-  "before": "A spy who worked the royal opera boxes",
+  "kit": "a small silver hand bell with a slim turned handle",
+  "variant": "silver hand bell",
+  "work": "Roguery: teaches Salon guests court manners as the Salon's etiquette courtier",
+  "disposition": "Cold",
+  "before": "A court etiquette tutor to noble daughters",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "light",
-  "restraint": "A narrow, rough dark iron collar sits close round her neck, its front smooth and plain all the way round.",
-  "jobPiece": "brass opera glasses",
+  "restraint": "A thin hinged iron collar sits close round her neck over the high velvet collar, its front smooth and plain all the way round.",
+  "jobPiece": "a small silver hand bell",
   "keepsake": ""
  },
  {
@@ -48,43 +48,43 @@
   "group": "thrall-roguery",
   "job": "Roguery (top skill of a thrall)",
   "id": "thrall-roguery-2",
-  "name": "Dragonkin wine-salon hostess thrall",
-  "archetypeFamily": "onee-san",
-  "twist": "A serene, amused dragonkin wine-salon hostess who makes every guest feel they have come home.",
-  "personality": "serene, warm, teasing, attentive",
-  "expression": "a soft, amused smile with relaxed eyes",
-  "face": "a mature adult face with warm caramel skin, a soft oval jaw, a gently rounded nose and full lips; long chocolate-brown hair gathered into one slow, heavy curl over her shoulder; gentle amber eyes under softly arched brows; wide, smooth ivory horns curving out and up like crescents, a few rose scales along the hairline",
-  "body": "voluptuous",
-  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs; warm caramel skin, scattered rose scales on the forearms, a thick rose-scaled tail",
+  "name": "Dragonkin lady-in-waiting thrall",
+  "archetypeFamily": "blind loyalist",
+  "twist": "A devoted dragonkin, once a royal lady-in-waiting, who serves Salon guests exactly as the household wishes.",
+  "personality": "devoted, gentle, attentive, obedient, graceful",
+  "expression": "a soft, serene smile with attentive downcast eyes",
+  "face": "an adult dragonkin woman's soft oval face with smooth brown skin, rounded cheekbones, a gently rounded nose and full, softly curved lips; gentle amber eyes with slit pupils and long dark lashes; long dark auburn hair gathered in a neat low chignon at the nape, a few smooth waves framing the brow; small curled pale cream horns; peach-gold scales scattered along the collarbones",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; soft brown skin, peach-gold scales along the collarbones and shoulders, a cream scaled tail",
   "mark": "",
-  "heightCm": 173,
+  "heightCm": 168,
   "clothingFamily": "revealing",
-  "clothingSubtype": "deep-V wrap gown with a side slit",
-  "clothes": "a faded burgundy-rose velvet wrap gown with the nap worn thin, crossed into a deep V front that shows cleavage, loose draped sleeves to the elbow, a wide dusky-brown sash tied at the waist, a champagne silk lining showing at the edges and a side slit to mid-thigh; flat brown velvet slippers",
+  "clothingSubtype": "open-back court gown",
+  "clothes": "a faded peach silk court gown with a structured boned bodice and a low square neckline, long fitted sleeves, its back open to the waist behind a frayed dove-grey lace panel, a dull cornflower ribbon round the waist, a long straight skirt to the floor with a scuffed, darned hem and worn dove-grey slippers",
   "palette": [
    [
-    "faded burgundy rose",
-    "#96545f"
+    "faded peach",
+    "#d4a58c"
    ],
    [
-    "champagne",
-    "#d8c39c"
+    "worn dove grey",
+    "#9c9a98"
    ],
    [
-    "dusky brown",
-    "#6a4a42"
+    "dull cornflower",
+    "#7489b2"
    ]
   ],
-  "kit": "a round-bellied crystal decanter of red wine with a glass stopper",
-  "variant": "wine decanter",
-  "work": "Roguery: a courtier in the Salon who welcomes guests, pours their wine and puts them at ease",
-  "disposition": "Unruffled",
-  "before": "The owner of a well-loved city wine salon",
+  "kit": "a small silver serving tray holding two stemmed wine cups",
+  "variant": "silver serving tray",
+  "work": "Roguery: serves wine and attends guests as a Salon courtier",
+  "disposition": "Devoted",
+  "before": "A royal lady-in-waiting to the queen",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "crystal wine decanter",
+  "jobPiece": "a silver tray with two wine cups",
   "keepsake": ""
  },
  {

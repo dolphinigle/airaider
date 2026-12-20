@@ -101,96 +101,98 @@
   "group": "thrall-magic",
   "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
   "id": "thrall-magic-3",
-  "name": "Tribal rain-caller thrall",
-  "archetypeFamily": "bishop cynic",
-  "twist": "A scornful Tribal lightning mage who mocks the arena lords and shields weaker fighters.",
-  "personality": "sarcastic, weary, sharp-witted, protective",
-  "expression": "a dry, tired smirk",
-  "face": "a Tribal face, deep brown skin, short dark locs to the ears, high wide cheekbones, a strong straight nose, sharp narrowed dark eyes, a dry half-smile",
+  "name": "Tribal mercenary mage thrall",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold Tribal ex-mercenary earth mage who raises stone in the arena and cares little who wins.",
+  "personality": "cold, detached, weary, unbothered",
+  "expression": "a flat, unbothered stare, mouth set in a thin line",
+  "face": "a Tribal face, deep brown skin, a smooth shaved head, a short dark beard close along the jaw, flat unbothered black eyes, a broad nose, high wide cheekbones, full lips",
   "body": "bara",
-  "bodyText": "sculpted bara build, thick shoulders and forearms, deep brown skin",
+  "bodyText": "a huge, heavily sculpted build, broad deep brown shoulders and chest, hard ridged abs, thick heavy arms and thighs",
   "mark": "",
-  "heightCm": 184,
+  "heightCm": 186,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "long storm-grey bark-cloth robe to the ankles, frayed sleeves to the elbow, a plain cord belt, open a hand's width at the throat",
+  "clothes": "a long sleeveless clay-red sackcloth tunic to the knees, split high at both sides showing his thick thighs, a dust-brown rope belt, ash-grey cloth wraps bound round the shins, bare heavy arms, bare feet",
   "palette": [
    [
-    "storm grey",
-    "#6f737a"
+    "clay red",
+    "#8c4a37"
    ],
    [
-    "bark",
-    "#846a50"
+    "dust brown",
+    "#6a5745"
    ],
    [
-    "dull violet",
-    "#6b5a7d"
+    "ash",
+    "#8b8780"
    ]
   ],
-  "kit": "a carved wooden rain stick crackling with small blue-white sparks",
-  "variant": "lightning rain stick",
-  "work": "Magic: gladiator, fighting for show in the arena",
+  "kit": "a carved stone focus disc, a ring of small rough stones floating up from its face",
+  "variant": "stone focus disc",
+  "work": "Magic: gladiator, fighting arena bouts for show with raised stone",
   "heritage": "tribal",
   "skin": "brown",
   "dress": "southern",
   "disposition": "Resigned",
-  "before": "A rain caller who scolded his own chiefs",
+  "before": "A mercenary earth mage who sold his spells to warlords",
   "clothesKind": "rags",
   "ragsCut": "covered",
   "restraintWeight": "middle",
-  "restraint": "His wrists are locked in rough dark iron manacles, the left cuff and the right cuff joined by a short chain.",
-  "jobPiece": "carved rain stick",
-  "keepsake": ""
+  "restraint": "His wrists are roped together in front with rough cord biting into his thick forearms, and a coarse rope collar sits round his neck, knotted at the nape.",
+  "jobPiece": "carved stone focus disc",
+  "keepsake": "",
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",
   "group": "thrall-magic",
   "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
   "id": "thrall-magic-4",
-  "name": "Indian court illusionist thrall",
-  "archetypeFamily": "showman",
-  "twist": "A theatrical Indian illusionist of coloured fire who bows deeply after every spell.",
-  "personality": "theatrical, vain, warm, expressive",
-  "expression": "a grand delighted smile",
-  "face": "an Indian face, fair skin, long glossy black hair worn loose, a waxed curled moustache, an aquiline nose, arched brows, bright kohl-lined dark eyes",
+  "name": "Indian street conjurer thrall",
+  "archetypeFamily": "sly rogue",
+  "twist": "A charming Indian wind conjurer who fights in the arena with a grin and always has a plan.",
+  "personality": "charming, cunning, playful, patient",
+  "expression": "a crooked half-smile, dark eyes narrowed in amusement",
+  "face": "an Indian face, tanned skin, loose wavy black hair to the shoulders with a few strands over his brow, light stubble along a lean jaw, sly dark brown eyes with long lashes, a high-bridged nose, sharp cheekbones, a crooked smile",
   "body": "hunk",
-  "bodyText": "tall hunk build, broad shoulders, a firm chest, fair skin",
+  "bodyText": "a tall, well-muscled build, a broad tanned chest, firm defined abs, strong arms",
   "mark": "",
   "heightCm": 180,
   "bulge": "none",
-  "clothingFamily": "costume",
-  "clothingSubtype": "stage magician",
-  "clothes": "faded crimson knee-length stage magician's coat with a high sherwani collar and peeling gold star appliqués, unbuttoned over a fitted cream under-shirt, slim midnight-blue trousers",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest: silk vest open over a bare chest",
+  "clothes": "a faded peacock-blue silk vest frayed at the hems and hanging open over his bare chest and belly, loose dull rose silk trousers torn at one knee and gathered at the ankles, a thin silver-threaded sash gone dull at the waist, bare feet",
   "palette": [
    [
-    "faded crimson",
-    "#9e3c42"
+    "faded peacock",
+    "#3f6f80"
    ],
    [
-    "peeling gold",
-    "#b8963e"
+    "dull rose",
+    "#b07882"
    ],
    [
-    "midnight",
-    "#2e3350"
+    "silver",
+    "#b3b3ae"
    ]
   ],
-  "kit": "a brass stage lamp giving off small flames of rose, green and violet fire",
-  "variant": "coloured-fire lamp",
-  "work": "Magic: gladiator, fighting for show in the arena",
+  "kit": "a peacock-feather fan focus, a thin swirl of pale wind curling off its edge",
+  "variant": "peacock-feather fan focus",
+  "work": "Magic: gladiator, fighting arena bouts for show with gusts of wind",
   "heritage": "indian",
-  "skin": "fair",
+  "skin": "tanned",
   "dress": "southern",
-  "disposition": "Dramatic",
-  "before": "A travelling illusionist who played a prince's court",
+  "disposition": "Schemer",
+  "before": "A travelling street conjurer who swindled a prince",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "very light",
-  "restraint": "A thin red cord tied round his right wrist.",
-  "jobPiece": "brass stage lamp",
-  "keepsake": ""
+  "restraint": "A thin hide cord is tied round his left wrist.",
+  "jobPiece": "peacock-feather fan focus",
+  "keepsake": "a small silver ring on a cord round his neck",
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",

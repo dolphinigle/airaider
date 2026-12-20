@@ -92,44 +92,44 @@
   "group": "thrall-survival",
   "job": "Survival (top skill of a thrall)",
   "id": "thrall-survival-3",
-  "name": "Wolfkin hunt-baroness thrall",
-  "archetypeFamily": "ojou-sama",
-  "twist": "A grand wolfkin baroness of the hunt who treats gathering herbs as a personal tragedy.",
-  "personality": "grand, theatrical, proud, easily offended",
-  "expression": "a wounded, haughty look with lifted chin",
-  "face": "an elegant adult woman's face with fair rose skin, high cheekbones, a fine straight nose, arched brows and full lips; long-lashed emerald eyes; long champagne-blond curls pinned high with a few fallen loose at the neck; groomed champagne wolf ears",
+  "name": "Wolfkin mushroom-forager thrall",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A diligent wolfkin mushroom forager who searches every hillside from dawn and fills each basket carefully.",
+  "personality": "diligent, careful, earnest, patient, warm",
+  "expression": "an intent, eager look with a small hopeful smile",
+  "face": "a grown woman's broad, open face with golden-brown skin and a dusting of freckles across a wide, soft nose, high round cheekbones, a full mouth and a rounded chin; earnest leaf-green eyes under thick dark brows; thick near-black espresso-brown hair in two long braids looped up and tied together at the nape with twine; dark brown wolf ears with tan inner fur",
   "body": "voluptuous",
-  "bodyText": "tall and full-figured, a very full bust, a clear waist, wide hips and soft strong thighs; smooth fair rose skin; a lavish champagne wolf tail",
+  "bodyText": "a full, strong figure with a very full bust, wide hips and soft strong thighs, golden-brown skin on the forearms and calves; a thick dark brown wolf tail",
   "mark": "",
-  "heightCm": 172,
-  "clothingFamily": "revealing",
-  "clothingSubtype": "off-shoulder hunting gown with a skirt tied aside",
-  "clothes": "a faded russet velvet hunting gown with a structured boned bodice, bare shoulders and a neckline edged in bent ivory plumes, long close sleeves rubbed bare at the elbows, a mud-torn skirt tied aside at mid-thigh with a moss-velvet sash over a worn ivory petticoat, scuffed tall riding boots",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long hooded smock of faded moss-dyed wool falling loose to the shin, the hood down behind her shoulders, its wide sleeves tied back above the elbow with damp-bark cord to bare her forearms, a rope belt of bark-brown twine at the waist, a chanterelle-yellow patch sewn on one hip, the hem frayed and mud-stained, bare ankles above plain bark-brown cloth foot wraps",
   "palette": [
    [
-    "faded russet",
-    "#9c5b41"
+    "faded moss",
+    "#6e7a58"
    ],
    [
-    "moss velvet",
-    "#65704a"
+    "damp bark",
+    "#5e4b3c"
    ],
    [
-    "ivory",
-    "#e0d4ba"
+    "chanterelle",
+    "#c89a48"
    ]
   ],
-  "kit": "a shallow woven herb basket filled with fresh green sprigs",
-  "variant": "herb basket",
-  "work": "Survival: gathers wild herbs for the healers and the kitchen",
-  "disposition": "Dramatic",
-  "before": "A baroness who hosted the great autumn hunts",
-  "clothesKind": "worn-out",
-  "ragsCut": "",
+  "kit": "a flat woven basket heaped with golden chanterelle and brown forest mushrooms",
+  "variant": "mushroom basket",
+  "work": "Survival: gathers mushrooms and wild herbs for the camp kitchen",
+  "disposition": "Earnest worker",
+  "before": "A village mushroom forager who sold her baskets at market",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
   "restraintWeight": "light",
-  "restraint": "A hinged collar of dark rough iron closes round her neck, its front smooth and plain all the way round.",
-  "jobPiece": "a herb basket",
-  "keepsake": "an ivory brooch shaped like a hunting horn, pinned to her bodice"
+  "restraint": "a rough rope cuff tied snug round each bare wrist, the two left unjoined, the coarse cord pressing into her forearms",
+  "jobPiece": "flat woven mushroom basket",
+  "keepsake": ""
  },
  {
   "kind": "thrall",

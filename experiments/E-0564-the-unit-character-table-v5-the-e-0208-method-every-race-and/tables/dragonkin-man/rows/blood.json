@@ -17,22 +17,22 @@
   "bulge": "none",
   "clothingFamily": "non-revealing, body-hugging",
   "clothingSubtype": "fitted healer's wrap jacket straining over the belly",
-  "clothes": "close sage-green linen healer's wrap jacket crossed over the chest and tied at one hip, stretched snug over his round belly and thick arms, deep wine-red turned-back cuffs, fitted mustard-tan wool trousers, soft mustard-tan ankle boots",
+  "clothes": "close dove grey-blue linen healer's wrap jacket crossed over the chest and tied at one hip, stretched snug over his round belly and thick arms, deep teal turned-back cuffs, fitted walnut-brown wool trousers, soft walnut-brown ankle boots",
   "palette": [
    [
-    "linen sage",
-    "#a9c9b0"
+    "dove grey-blue",
+    "#8fa3b8"
    ],
    [
-    "cuff wine-red",
-    "#8f2f4a"
+    "deep teal",
+    "#1a6e6a"
    ],
    [
-    "tan mustard",
-    "#9a6f1f"
+    "walnut brown",
+    "#5a3e2b"
    ]
   ],
-  "kit": "fine steadying threads of glowing crimson light, a small linen healer's satchel",
+  "kit": "fine steadying threads of glowing crimson light, a small walnut-brown linen healer's satchel",
   "variant": "steadying crimson threads",
   "work": "doctor: tends the weak and the newly recovered in the infirmary"
  },
@@ -41,37 +41,38 @@
   "group": "blood",
   "job": "Blood (Magic fighting style)",
   "id": "blood-2",
-  "name": "Dragonkin crimson-chain noble outcast",
-  "archetypeFamily": "bad boy",
-  "twist": "A sneering dragonkin duke's bastard who fights with red chains of light and answers to nobody.",
-  "personality": "insolent, proud, reckless, sharp-tongued",
-  "expression": "a lazy sneer with one fang showing",
-  "face": "glossy black scales with a deep red sheen, a dark grey jaw and throat, a long lean snout, high sharp cheek ridges, wicked hooked black horns, insolent bright red eyes; tousled black hair with red tips growing out of his crown between the horns and falling over one brow",
-  "body": "hunk",
-  "bodyText": "tall athletic build with broad shoulders, defined chest and abs and a narrow waist, glossy black-red scales, a dark grey scaled chest and belly, a long sleek tail",
+  "name": "Dragonkin blood-ward bodyguard",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A devoted dragonkin bodyguard whose crimson light rises into a shield whenever his master is threatened.",
+  "personality": "devoted, watchful, steady, protective, quietly proud",
+  "expression": "a level, watchful gaze with a firm, calm mouth",
+  "face": "deep maroon scales with a dusky rose jaw and throat, a long tapered snout with a smooth bridge, a crest of short rose-tipped spines running from the brow back over the head, thick dark horns curving down and back behind the jaw like a ram's, a straight noble brow, steady red eyes; no head hair: smooth maroon scales over his crown between the horns",
+  "body": "bara",
+  "bodyText": "tall bara build, huge rounded shoulders and arms, deep chest, sculpted abs, deep maroon scales all over, broad dusky rose-scaled chest and belly, long thick tail",
   "mark": "",
-  "heightCm": 188,
-  "bulge": "none",
-  "clothingFamily": "skintight",
-  "clothingSubtype": "ribbed laced hide vest and tight studded trousers",
-  "clothes": "skintight black ribbed hide vest with a high collar, laced up the front and both sides in bright red cord, bare scaled arms, black fingerless hide gloves, close-fitted bold turquoise trousers with black studs down the outer seams, tall black boots with red laces",
+  "heightCm": 194,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, sleeveless long coat",
+  "clothes": "a sleeveless guard-black long coat with a high stiff collar and rose quartz lining, worn open over the bare scaled chest and abs and cut away at the waist in front into long tails behind, steel-violet trim along the edges, fitted steel-violet wool breeches, a plain narrow black belt with nothing hanging from it, black leather bracers and tall black boots",
   "palette": [
    [
-    "rib black",
-    "#1e1719"
+    "guard black",
+    "#1a1418"
    ],
    [
-    "lacing red",
-    "#e01e37"
+    "rose quartz",
+    "#e8a0b0"
    ],
    [
-    "bold turquoise",
-    "#2fb8b0"
+    "steel violet",
+    "#6a6898"
    ]
   ],
-  "kit": "long chains of glowing crimson light with hooked end links",
-  "variant": "crimson light chains",
-  "work": "negotiation: bargains for wine and horses at the trading post and drives noble sellers down"
+  "kit": "a tall kite-shaped ward of glowing crimson light rising over his open palm",
+  "variant": "crimson light-ward",
+  "work": "Athletics: hauls water barrels and stacks logs in the Work Yard",
+  "lowerGarment": "fitted steel-violet wool breeches"
  },
  {
   "kind": "merc",
@@ -128,24 +129,24 @@
   "bulge": "large",
   "clothingFamily": "skimpy",
   "clothingSubtype": "bare painted chest with ragged breeches",
-  "clothes": "bare scaled chest and shoulders painted with broad crimson bands, fitted ragged sand-coloured wool breeches torn off at the knee, a plain narrow sand-coloured belt with nothing hanging from it, heavy blue-steel bangles on both wrists and one ankle, bare clawed feet",
+  "clothes": "bare scaled chest and shoulders painted with broad crimson bands, fitted ragged soot-black wool breeches torn off at the knee, a plain narrow soot-black belt with nothing hanging from it, heavy verdigris-bronze bangles on both wrists and one ankle, bare clawed feet",
   "palette": [
    [
     "painted crimson",
     "#cf1b2b"
    ],
    [
-    "ragged sand",
-    "#d8c08a"
+    "soot black",
+    "#2a2826"
    ],
    [
-    "bangle blue-steel",
-    "#5f7fa0"
+    "verdigris bronze",
+    "#4f9a7a"
    ]
   ],
   "kit": "his own long claws sheathed in blazing crimson light",
   "variant": "crimson-light claws",
   "work": "mining: digs and hauls coal in the mine for the company's furnaces",
-  "lowerGarment": "fitted ragged sand-coloured wool breeches torn off at the knee"
+  "lowerGarment": "fitted ragged soot-black wool breeches torn off at the knee"
  }
 ]

@@ -78,37 +78,38 @@
   "group": "leadership",
   "job": "Leadership (work skill)",
   "id": "leadership-3",
-  "name": "Catkin puma recruiter",
-  "archetypeFamily": "bishop cynic",
-  "twist": "A blunt, sneering catkin recruiter who tells every volunteer the ugly truth about war.",
-  "personality": "blunt, scornful, honest, secretly caring",
-  "expression": "a crooked sneer with one fang showing",
-  "face": "a heavy-jawed puma's face with brown-grey fur, a pale ash muzzle edged in dark brown, a broad dark nose and full cheeks; narrow, scornful yellow eyes with dark rims; rounded dark-backed ears; messy dark brown hair growing out of his crown fur and falling over one eye",
-  "body": "musclegut",
-  "bodyText": "big musclegut furry build, thick arms, a heavy chest and a big round firm belly, short brown-grey fur, a pale ash muzzle, chest and belly, a long dark-tipped tail",
+  "name": "Catkin lion recruiter",
+  "archetypeFamily": "golden himbo",
+  "twist": "A sunny, beaming catkin recruiter whose easy confidence makes every young farmhand want to sign up.",
+  "personality": "sunny, confident, friendly, easygoing, simple",
+  "expression": "a wide, beaming grin with bright, eager eyes",
+  "face": "a broad, handsome lion's face with warm golden fur, a pale cream muzzle and chin, a big blunt tawny-pink nose and a strong square jaw; a full, thick honey-gold mane framing the face and spilling down the neck, rounded ears set clear inside it; warm amber eyes under heavy golden brows",
+  "body": "bara",
+  "bodyText": "bara furry build, a huge sculpted chest, massive shoulders and arms, sculpted abs, a thick neck; warm golden fur, cream furry chest and abs, a long tail ending in a honey-gold tuft",
   "mark": "",
-  "heightCm": 181,
-  "bulge": "none",
-  "clothingFamily": "revealing",
-  "clothingSubtype": "belly window",
-  "clothes": "a sleeveless plum wool tunic with a wide oval window cut over the round belly and loosely crossed with brass-tipped laces, a broad plum leather belt with a tarnished brass buckle under the belly, loose parchment-coloured trousers tucked into scuffed brown ankle boots; thick arms bare and the pale belly fur showing through the lacing",
+  "heightCm": 192,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a broad shoulder sash and a short half-cape",
+  "clothes": "a broad sunflower-yellow silk sash running from his right shoulder across his bare chest to the left hip, edged in peach-cream fringe and tucked flat at the hip, a short deep sea blue half-cape pinned on the left shoulder with a round brass clasp and falling only down his back; snug deep sea blue wool breeches, a plain peach-cream leather belt with nothing hanging from it, tall tan buckled boots; bare arms, abs and back",
   "palette": [
    [
-    "plum",
-    "#6f2f5f"
+    "sunflower",
+    "#f6c83a"
    ],
    [
-    "parchment",
-    "#eadfbf"
+    "deep sea blue",
+    "#1f4f6e"
    ],
    [
-    "tarnished brass",
-    "#97803f"
+    "peach cream",
+    "#f7dcc4"
    ]
   ],
-  "kit": "a thick recruitment roll of blank parchment on a brass rod and a long grey quill",
-  "variant": "recruitment roll, quill",
-  "work": "Leadership: recruiter, questions volunteers and signs on the ones fit to serve at the recruiting table"
+  "kit": "a small deep sea blue recruiting drum with two drumsticks, a goose quill and a blank rolled enlistment scroll",
+  "variant": "recruiting drum",
+  "work": "Leadership: recruiter, signs up new mercenaries for the company",
+  "lowerGarment": "snug deep sea blue wool breeches"
  },
  {
   "kind": "merc",

@@ -92,43 +92,43 @@
   "group": "thrall-mining",
   "job": "Mining (top skill of a thrall)",
   "id": "thrall-mining-3",
-  "name": "Dragonkin iron-mine convict thrall",
-  "archetypeFamily": "delinquent",
-  "twist": "A savage dragonkin iron-mine convict who bares her teeth at overseers and swings twice as hard.",
-  "personality": "savage, reckless, proud, hot-tempered",
-  "expression": "a furious glare over a bared-teeth snarl",
-  "face": "a fierce adult woman's face with sun-browned skin, a sharp chin, a short strong nose and a wide mouth with small pointed fangs; furious yellow eyes with thin slit pupils under thick slanted brows; ragged scarlet hair hacked off unevenly at the jaw, rough strands falling across the forehead; thick dark horns swept out sideways like a bull's, with upturned tips; dark red scales at the temples",
+  "name": "Dragonkin salt-cutter thrall",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A diligent dragonkin salt miner who cuts the most blocks each shift and helps the slow ones finish.",
+  "personality": "diligent, kind, steady, determined",
+  "expression": "an earnest, focused look with a small encouraging smile",
+  "face": "an adult dragonkin woman's open, round-cheeked face with golden-tan skin, broad soft cheekbones, a straight nose with a rounded tip, a firm chin and a dimple in one cheek; warm hazel eyes with slit pupils under thick level brows; dark brown hair in two thick braids looped up and pinned at the back of the head, short wisps loose at the nape; short curved rose-grey horns sweeping back close to the head",
   "body": "curvy",
-  "bodyText": "sun-browned skin, an hourglass figure with a full bust, a clear waist and round hips, hard wiry arms and a tight midriff, dark red scales over the shoulders, a thick dark red scaled tail",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and strong working arms; golden-tan skin, rose-pink scales across the shoulders and upper arms, a thick rose-grey scaled tail",
   "mark": "",
-  "heightCm": 173,
+  "heightCm": 170,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a shredded ore-red canvas jerkin with the sleeves torn off and its front hooks undone, hanging open over tightly wound dirty-linen chest bindings and a bare midriff, with soot-black trousers belted low with a strip of cloth, one leg ripped away above the knee and the other frayed at the ankle, and battered soot-black work boots",
+  "clothes": "a knee-length salt-white linen shift with short capped sleeves, crusted with salt at the hem, bound snug to the body by dull rock-pink cords crossing from below the bust to the hips, a frayed grey-brown underhem showing at the knee, worn grey-brown cloth wrappings round the feet and shins; bare forearms and calves show",
   "palette": [
    [
-    "ore red",
-    "#8a4a3a"
+    "salt white",
+    "#d8d4c9"
    ],
    [
-    "soot black",
-    "#3e3a38"
+    "dull rock pink",
+    "#b8928a"
    ],
    [
-    "dirty linen",
-    "#b7aa92"
+    "worn grey-brown",
+    "#7a6a5c"
    ]
   ],
-  "kit": "a heavy iron pickaxe with a rough, worn wooden haft",
-  "variant": "iron pickaxe",
-  "work": "Mining: breaks iron ore from the rock face",
-  "disposition": "Violent",
-  "before": "A street brawler sentenced to the iron mines",
+  "kit": "a broad-bladed salt pick with a worn ash handle",
+  "variant": "broad salt pick",
+  "work": "Mining: cuts and squares blocks of rock salt",
+  "disposition": "Earnest worker",
+  "before": "A rock-salt cutter in a small family mine",
   "clothesKind": "rags",
-  "ragsCut": "open",
-  "restraintWeight": "heavy",
-  "restraint": "She wears a thick, rough iron collar with one chain running down to an iron cuff on her left wrist and another to an iron cuff on her right wrist, both drawn taut over her bare arms, and an iron fetter on each ankle joined by a short chain.",
-  "jobPiece": "a heavy iron pickaxe",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a broad salt pick",
   "keepsake": ""
  },
  {

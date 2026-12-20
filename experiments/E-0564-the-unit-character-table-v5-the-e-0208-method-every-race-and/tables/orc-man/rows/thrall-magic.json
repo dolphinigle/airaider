@@ -4,44 +4,44 @@
   "group": "thrall-magic",
   "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
   "id": "thrall-magic-1",
-  "name": "Orc moss-mage thrall",
-  "archetypeFamily": "gentle giant",
-  "twist": "A huge, kind orc moss mage who grows soft walls between fighters and hates bruises.",
-  "personality": "kind, patient, obedient, soft-spoken",
-  "expression": "a soft, gentle smile with lowered eyes",
-  "face": "a broad, handsome adult orc face with velvety moss-green skin, a wide flat nose, a strong rounded jaw and heavy soft brows; large drooping ivory tusks; long green-brown hair with a few loose plaits; long pointed ears; gentle moss-gold eyes",
+  "name": "Orc frost-mage gladiator thrall",
+  "archetypeFamily": "aesthete",
+  "twist": "A graceful orc frost mage gladiator who fights only in beautiful patterns and scorns an ugly win.",
+  "personality": "graceful, proud, theatrical, exacting, disdainful",
+  "expression": "a lofty half-lidded look, one brow raised, lips curled in a showy smile",
+  "face": "an elegant, long adult orc face with cool jade-grey skin, high sharp cheekbones, a fine straight nose and a chiselled clean-shaven jaw; slender upright tusks; long pale silver-blue hair loose in waves to the shoulder blades; ice-blue eyes under fine arched brows",
   "body": "bara",
-  "bodyText": "towering, massively muscled build, huge shoulders and thick arms, deep chest and sculpted abs, velvety moss-green skin",
+  "bodyText": "massive sculpted muscle, a broad deep chest and hard ridged abs, thick arms, cool jade-grey skin",
   "mark": "",
-  "heightCm": 199,
+  "heightCm": 192,
   "bulge": "none",
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a broad leaf-green dyed wool poncho to the knees with fringed, fraying edges and mushroom-beige patches, his thick forearms showing below it, loose bark-brown trousers worn thin at the knees, bare feet",
+  "clothingFamily": "armored",
+  "clothingSubtype": "scale cuirass with one shoulder plate",
+  "clothes": "a battered silvered scale cuirass fitted close over the chest and waist, its frost-blue enamelled edges chipped and dented, a single silvered shoulder plate on the right shoulder, the left arm and both forearms bare, fitted dull-navy wool breeches worn thin at the knees, scuffed dark hide boots",
   "palette": [
    [
-    "leaf dye",
-    "#6b7f4d"
+    "tarnished silver",
+    "#8f959b"
    ],
    [
-    "bark brown",
-    "#5f4a38"
+    "chipped frost blue",
+    "#7ea0b6"
    ],
    [
-    "mushroom",
-    "#b5a48d"
+    "dull navy",
+    "#3d4a5e"
    ]
   ],
-  "kit": "a tall living root staff, shoulder-high, with fresh moss and small leaves growing from its twisted head",
-  "variant": "living root staff",
-  "work": "Magic: arena drills, raising thick moss walls to shield and separate fighters",
-  "disposition": "Docile",
-  "before": "A forest mage who mended riverbanks with moss",
-  "clothesKind": "rags",
-  "ragsCut": "covered",
+  "kit": "a slim frost-crystal wand with a twist of pale cold mist at its tip",
+  "variant": "frost-crystal wand",
+  "work": "Magic: fights showy frost-magic bouts for the crowd in the arena",
+  "disposition": "Dramatic",
+  "before": "A frost mage who duelled for show at noble feasts",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
   "restraintWeight": "light",
-  "restraint": "A thick rough-hide collar sits round his neck, its front smooth and plain all the way round.",
-  "jobPiece": "living root staff",
+  "restraint": "A heavy rough dark-iron cuff locked round his left ankle above the boot.",
+  "jobPiece": "a slim frost-crystal wand",
   "keepsake": ""
  },
  {

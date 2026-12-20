@@ -94,45 +94,46 @@
   "group": "thrall-magic",
   "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
   "id": "thrall-magic-3",
-  "name": "Elf dust-mage thrall",
-  "archetypeFamily": "jaded cynic",
-  "twist": "A defeated elf dust mage who lifts his tired hands and expects nothing from victory.",
-  "personality": "weary, bitter, quiet, resigned",
-  "expression": "tired and empty, eyes lowered, mouth slack",
-  "face": "weathered tan skin, long pointed ears, a handsome, lined older face with hollow cheeks, a strong hooked nose and heavy brows; dim hazel eyes with deep shadows under them; long unkempt grey hair falling across part of his face and a rough full grey beard",
-  "body": "mature",
-  "bodyText": "a tall older man's frame with broad, slightly sloping shoulders, a solid chest and lean corded forearms in weathered tan skin",
+  "name": "Elf arena frost-mage thrall",
+  "archetypeFamily": "lazy slacker",
+  "twist": "A sleepy, easygoing elf frost mage who wins his arena bouts without hurrying and dozes between them.",
+  "personality": "easygoing, unhurried, drowsy, quietly capable",
+  "expression": "drowsy and unbothered, heavy lids half closed, a lazy little smile",
+  "face": "a broad, handsome adult elf face with pale fair skin, long pointed ears, wide soft cheekbones, a straight nose, a small cleft in a firm clean-shaven chin and full relaxed lips, heavy-lidded ice-blue eyes under pale silver brows, messy silver-white hair falling over his forehead in soft waves to the jaw",
+  "body": "musclegut",
+  "bodyText": "big, solid musclegut build, pale fair skin, broad heavy shoulders, thick arms, a deep chest and a big round firm belly",
   "mark": "",
-  "heightCm": 181,
+  "heightCm": 188,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a shapeless dust-coloured wrap of several frayed layers reaching the shins, a drooping hood lying back on his shoulders, long threadbare trailing sleeves, a faded lavender cloth layer showing at the neck and hem, and dry-brown foot wraps",
+  "clothes": "a patched quilt worn as a hooded thigh-length poncho, faded frost-blue and oatmeal squares stitched together with dark slate seams, falling loose over his broad shoulders and round belly, baggy dark slate trousers gathered at the ankles, bare feet",
   "palette": [
    [
-    "desert dust",
-    "#b5a184"
+    "faded frost blue",
+    "#8ca3b3"
    ],
    [
-    "dry brown",
-    "#75604d"
+    "quilt oatmeal",
+    "#c4b594"
    ],
    [
-    "faded lavender",
-    "#8f869b"
+    "dark slate",
+    "#555d66"
    ]
   ],
-  "kit": "a cracked shoulder-high wooden staff bound with cord, a thin stream of dust circling its top",
-  "variant": "dust staff",
-  "work": "Magic: fights for show in the arena with dust magic and drills his dust storms with the other gladiators",
-  "disposition": "Broken will",
-  "before": "A desert mage who guarded caravans from sandstorms",
+  "kit": "a frost-rimed driftwood wand, a thin curl of pale frost mist rising from its tip",
+  "variant": "driftwood wand",
+  "work": "Magic: fights frost-magic bouts for show in the arena",
+  "disposition": "Unruffled",
+  "before": "A frost conjurer who kept a lord's icehouse cold",
   "clothesKind": "rags",
   "ragsCut": "covered",
-  "restraintWeight": "middle",
-  "restraint": "Rough rope binds his wrists with a short length of slack between them, and a heavy, broad iron collar sits round his neck with a short loose chain hanging from its front.",
-  "jobPiece": "cracked wooden staff",
-  "keepsake": ""
+  "restraintWeight": "very light",
+  "restraint": "A thin rawhide thong is tied round his right ankle.",
+  "jobPiece": "a frost-rimed driftwood wand",
+  "keepsake": "",
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",

@@ -4,49 +4,49 @@
   "group": "thrall-intimidation",
   "job": "Intimidation (top skill of a thrall)",
   "id": "thrall-intimidation-1",
-  "name": "Island shark-wrestler thrall",
-  "archetypeFamily": "berserker",
-  "twist": "A brooding Island shark wrestler who trains pit fighters and loses himself in every bout.",
-  "personality": "brooding, quiet, explosive, fierce",
-  "expression": "a low, wild-eyed snarl",
-  "face": "a Pacific islander face, warm brown skin, a broad strong nose, heavy brows, a square jaw, black hair shaved at the sides with the long top tied back, wild dark eyes",
+  "name": "Island pearl-diver thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool, unreadable Island pearl diver turned pit trainer who corrects fighters with one glance.",
+  "personality": "cool, reserved, exacting, unreadable",
+  "expression": "a flat, level stare under heavy lids, mouth set and still",
+  "face": "a Polynesian islander face, dark brown skin, sleek black hair slicked straight back from a high brow, clean-shaven, cool pale grey-green eyes under heavy lids, a wide flat nose, full lips, a strong square jaw",
   "body": "bara",
-  "bodyText": "huge sculpted bara build, warm brown chest and arms, deep-cut abs, thick wrestler's neck",
+  "bodyText": "a huge, heavily sculpted swimmer's build, a massive deep brown chest, broad rounded shoulders, hard ridged abs, thick dark brown arms and calves",
   "mark": "",
   "heightCm": 186,
-  "bulge": "large",
+  "bulge": "none",
   "clothingFamily": "",
-  "clothingSubtype": "open",
-  "clothes": "shredded shark-grey sackcloth shirt with the sleeves torn off, hanging open over his bare chest, tight cut-off sackcloth trousers ending above the knee, frayed dull-red cord belt with nothing hanging from it",
+  "clothingSubtype": "",
+  "clothes": "a long salt-grey sailcloth smock to the knees, stiff with salt stains and blotched sea-stain blue at the hem, its sleeves torn off at the shoulder to bare his massive arms, the neck slit a little open at the collarbone, a dark rope-brown cord tied at the waist, bare calves and feet",
   "palette": [
    [
-    "shark grey",
-    "#6f767a"
+    "salt grey",
+    "#a9a69e"
    ],
    [
-    "sackcloth",
-    "#b4a588"
+    "sea-stain blue",
+    "#5d7286"
    ],
    [
-    "dull red",
-    "#8c3a34"
+    "dark rope",
+    "#6e5a41"
    ]
   ],
-  "kit": "a weighted wooden training club bound with dark iron bands",
-  "variant": "weighted training club",
-  "work": "Intimidation: Training Pit trainer, wrestling new pit fighters into shape",
+  "kit": "a short smooth wooden training baton",
+  "variant": "short wooden training baton",
+  "work": "Intimidation: training fighters in the Training Pit",
   "heritage": "beach",
   "skin": "brown",
   "dress": "southern",
-  "disposition": "Violent",
-  "before": "An island shark wrestler famed at harbour festivals",
+  "disposition": "Cold",
+  "before": "A pearl diver on the deep outer reefs",
   "clothesKind": "rags",
-  "ragsCut": "open",
+  "ragsCut": "covered",
   "restraintWeight": "heavy",
-  "restraint": "A heavy dark iron wrist bar locks both wrists apart across his chest, a riveted iron collar sits on his thick neck, its front smooth and plain all the way round, and rough iron fetters close round each ankle on a short chain.",
-  "jobPiece": "weighted training club",
+  "restraint": "A rough wooden wrist stock locks both his thick wrists together before him, its dark iron pins driven through the wood; a broad flat dark iron collar sits close round his neck, its front smooth and plain all the way round; a rough dark iron fetter on his left ankle and another on his right ankle, joined by a short chain.",
+  "jobPiece": "short wooden training baton",
   "keepsake": "",
-  "lowerGarment": "tight cut-off sackcloth trousers ending above the knee"
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",

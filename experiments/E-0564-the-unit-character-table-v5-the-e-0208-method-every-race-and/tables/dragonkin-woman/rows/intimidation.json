@@ -220,35 +220,35 @@
   "group": "intimidation",
   "job": "Intimidation (work skill)",
   "id": "intimidation-7",
-  "name": "Dragonkin war-weary cell guard",
-  "archetypeFamily": "haunted veteran",
-  "twist": "A hollow-eyed dragonkin, once a prisoner of war, who guards the cells firmly and without cruelty.",
-  "personality": "quiet, firm, fair, guarded",
-  "expression": "a tired, level gaze, mouth set",
-  "face": "an adult, lean face with sallow fair skin, hollow cheeks, a narrow high-bridged nose and pale lips; dull blonde hair cropped to the jaw and tucked behind one ear; shadowed blue slit-pupilled eyes with dark circles beneath; dark pine-grey horns swept back, one pointed and one filed blunt; a few matt grey-green scales at the temples",
-  "body": "slender",
-  "bodyText": "tall and spare, with long legs, a narrow waist, a modest bust and light wiry muscle; sallow fair skin with matt grey-green scales on the forearms; a slim grey-green tail",
+  "name": "Dragonkin spear arms-mistress",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A stern, exacting dragonkin arms mistress who drills Pit fighters to perfect form and forgives no sloppy footwork.",
+  "personality": "stern, exacting, tireless, fair, proud",
+  "expression": "a level, unimpressed stare with firmly set lips",
+  "face": "light golden skin with a few iron-blue scales along the cheekbones; a strong, square-jawed adult face, heavy straight black brows, a short straight nose and a full, firm mouth; sharp steel-grey eyes with slit pupils; jet-black hair pulled into a tight high bun bound with a saffron cord, a short blunt fringe across the brow; long straight horns raked back from the temples, iron-blue at the tips",
+  "body": "voluptuous",
+  "bodyText": "a tall, powerful figure with a very full bust, wide hips and soft strong thighs; light golden skin on her arms and neck, a scatter of iron-blue scales over the shoulders; a thick iron-blue scaled tail",
   "mark": "",
-  "heightCm": 179,
-  "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "fitted tunic with tight hose",
-  "clothes": "a dull-mauve wool guard's tunic fitted closely from its plain round neck to the upper thigh, long snug sleeves with lichen-green cuffs, a wide dark pine leather belt, tight dark pine wool hose, a short lichen-green neck scarf and worn flat knee boots",
+  "heightCm": 178,
+  "clothingFamily": "armored",
+  "clothingSubtype": "polished half-plate cuirass over an arming doublet",
+  "clothes": "a polished iron-blue half-plate cuirass with copper-enamelled edges and matching pauldrons, over a fitted black quilted arming doublet with long close sleeves, a broad copper sash knotted at the hip, close iron-blue wool breeches, steel knee cops and tall black leather boots; covered, the cuirass shaped close over her figure",
   "palette": [
    [
-    "dull mauve",
-    "#8e6f86"
+    "iron blue",
+    "#3b4a63"
    ],
    [
-    "lichen",
-    "#b5bd8a"
+    "burnished copper",
+    "#c4632a"
    ],
    [
-    "dark pine",
-    "#25423a"
+    "black",
+    "#141418"
    ]
   ],
-  "kit": "a plain shoulder-high wooden staff shod with iron at both ends",
-  "variant": "iron-shod staff",
-  "work": "Intimidation: guards the thrall master's captives, keeping order without cruelty"
+  "kit": "a blunted ash practice spear with a padded leather tip and a round iron-rimmed wooden buckler",
+  "variant": "padded practice spear and buckler",
+  "work": "Intimidation: Training Pit trainer, drilling fighters in footwork, guard and spear form"
  }
 ]

@@ -17,22 +17,22 @@
   "bulge": "none",
   "clothingFamily": "uniform, body-hugging",
   "clothingSubtype": "court physician's tunic",
-  "clothes": "fitted bone-white court physician's tunic buttoned down one side, high crimson collar, long crimson gloves to above the elbow, narrow grey belt, slim grey trousers, polished grey ankle boots; covered to the throat, cut close along his lean waist",
+  "clothes": "fitted soot-black court physician's tunic buttoned down one side, high rose-madder collar, long rose-madder gloves to above the elbow, narrow pale-gold belt with a pale-gold buckle, slim soot-black trousers, polished soot-black ankle boots with pale-gold buckles; covered to the throat, cut close along his lean waist",
   "palette": [
    [
-    "surgeon bone",
-    "#ebe4d6"
+    "soot black",
+    "#1e1b1f"
    ],
    [
-    "glove crimson",
-    "#b5122b"
+    "rose madder",
+    "#b8435a"
    ],
    [
-    "instrument grey",
-    "#848b93"
+    "pale gold",
+    "#e6cf8a"
    ]
   ],
-  "kit": "floating anatomical diagrams of a heart and veins drawn in glowing crimson light, with a slim steel pointer",
+  "kit": "floating anatomical diagrams of a heart and veins drawn in glowing rose-red light, with a slim gold-tipped steel pointer",
   "variant": "blood-light diagrams",
   "work": "Doctor: examines patients and sets broken bones in the infirmary"
  },
@@ -41,37 +41,37 @@
   "group": "blood",
   "job": "Blood (Magic fighting style)",
   "id": "blood-2",
-  "name": "Orc heart-warming blood mage",
-  "archetypeFamily": "lecher",
-  "twist": "A hungry-eyed, laughing orc who warms the blood of everyone he flirts with.",
-  "personality": "lustful, merry, bold, generous",
-  "expression": "flushed, open-mouthed grin with hungry, half-lidded eyes",
-  "face": "a broad, handsome adult orc face with warm olive-green skin and flushed cheeks, a wide nose, full lips, thick rounded tusks with a rose-gold ring on one, laughter lines, hungry amber eyes under heavy brows, thick wavy black hair swept back to the nape, a dense short black beard",
-  "body": "bear",
-  "bodyText": "big, heavy bear build with a wide, thick chest, a solid round belly, burly arms and warm olive-green skin",
-  "mark": "",
-  "heightCm": 181,
+  "name": "Orc blood-ward battle mage",
+  "archetypeFamily": "daddy",
+  "twist": "A warm, fatherly orc battle mage whose crimson blood light shields every young soldier near him.",
+  "personality": "warm, protective, steady, patient, proud",
+  "expression": "a calm, reassuring half-smile",
+  "face": "a strong, handsome adult orc face with moss-green skin, a square jaw, a straight broad nose, small neat ivory tusks, warm amber eyes under thick level brows, faint laugh lines, a short trimmed black beard, black hair shaved at the sides into a short braided crest along the top",
+  "body": "hunk",
+  "bodyText": "broad-shouldered and well-muscled, a firm chest and defined abs, strong arms, smooth moss-green skin with bold red tribal markings across the shoulders and chest",
+  "mark": "tattoo: bold red tribal markings across the shoulders and chest",
+  "heightCm": 191,
   "bulge": "none",
-  "clothingFamily": "revealing",
-  "clothingSubtype": "cutouts, halter waistcoat with a heart-shaped opening",
-  "clothes": "a midnight-teal velvet halter waistcoat fastened high round the neck with a rose-gold clasp, a large heart-shaped opening edged in rose-gold braid baring the middle of his chest, his back, shoulders and burly arms bare, the waistcoat buttoned snugly over his round belly, loose coral trousers gathered at the ankle, soft teal shoes",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "harness over a bare torso",
+  "clothes": "a raw-umber hide harness of two broad straps crossed over his bare chest and joined at a round bronze ring on the sternum, raw-umber leather bracers, fitted verdigris-teal wool breeches, a plain umber leather belt, tall umber hide boots; his chest, abs, shoulders and arms bare",
   "palette": [
    [
-    "midnight teal",
-    "#1d4a55"
+    "verdigris teal",
+    "#2a7f74"
    ],
    [
-    "blood coral",
-    "#f0604d"
+    "raw umber",
+    "#6b4a2e"
    ],
    [
-    "rose gold",
-    "#dba58c"
+    "blood scarlet",
+    "#d0213a"
    ]
   ],
-  "kit": "a curling cloud of warm, glowing crimson mist",
-  "variant": "warm crimson mist",
-  "work": "Roguery: courtier at the Salon, charming guests with flattery and close company"
+  "kit": "a broad shimmering ward of glowing blood-scarlet light rising from both open palms",
+  "variant": "blood-light shield",
+  "work": "Athletics: hauls water and stacks logs in the work yard"
  },
  {
   "kind": "merc",
@@ -90,8 +90,8 @@
   "heightCm": 191,
   "bulge": "none",
   "clothingFamily": "military",
-  "clothingSubtype": "officer's coat draped as a cape",
-  "clothes": "long slate-violet officer's coat draped over the shoulders with empty sleeves, red cords looped across its front, fitted black shirt with the collar open at the throat and cuffs neatly folded to show his forearms, slate-violet sash, pressed black trousers with a red side cord, tall black boots",
+  "clothingSubtype": "short asymmetric shell jacket",
+  "clothes": "a short slate-violet cavalry shell jacket ending at the waist, its front crossing diagonally and buttoned up to the left shoulder with small black buttons, red piping along every edge, one red braided lanyard looped from the left shoulder to the chest, a single black leather cross-belt, long black leather gauntlet cuffs, pressed black trousers with a red side cord, tall black boots",
   "palette": [
    [
     "slate violet",

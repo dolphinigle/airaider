@@ -82,39 +82,39 @@
   "group": "crossbow",
   "job": "Crossbow (Ranged fighting style)",
   "id": "crossbow-3",
-  "name": "Indian sworn bodyguard crossbowwoman",
-  "archetypeFamily": "blind loyalist",
-  "twist": "A loyal Indian bodyguard who aims wherever her commander points without question.",
-  "personality": "devoted, steady, quiet, unquestioning",
-  "expression": "attentive steady gaze, a faint devoted smile",
-  "face": "an Indian face, warm tanned skin, large dark almond eyes lined with kohl, a fine straight nose and full curved lips; black hair pulled into a tight high bun; thick dark brows",
+  "name": "Indian festival markswoman",
+  "archetypeFamily": "idol / diva",
+  "twist": "A famous Indian festival markswoman who splits targets with her gilded crossbow before roaring crowds.",
+  "personality": "radiant, proud, showy, confident, warm to her fans",
+  "expression": "a dazzling knowing smile, chin lifted",
+  "face": "an Indian face, rich brown skin, a high-bridged nose, thick straight dark brows, large light brown eyes under long lashes, full lips, a softly squared jaw with a dimpled chin; long glossy black waves falling loose past the shoulders, a gold maang tikka chain along the centre parting",
   "body": "voluptuous",
-  "bodyText": "a very full bust, wide hips, soft strong thighs, warm tanned hands and throat",
+  "bodyText": "a very full bust, wide hips, soft strong thighs; rich brown bare shoulders, arms and midriff",
   "mark": "",
-  "heightCm": 170,
-  "clothingFamily": "uniform, body-hugging",
-  "clothingSubtype": "fitted guard's sherwani",
-  "clothes": "olive-green guard's sherwani coat cut close to the bust and waist, pale gold frogging down the front, high collar, deep rose sash, fitted olive churidar trousers, tall brown boots",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sheer open-front overgown over a fitted bodice",
+  "clothes": "a sheer pale-saffron silk overgown dotted with small gold spots, worn open down the front and floor-length with wide sleeves, over a fitted sunset-rose silk bodice laced up the front and hung with rows of tiny brass bells along the neckline and hem, bare midriff, ink-teal silk harem trousers gathered at the ankle, a wide ink-teal sash at the hips, gold armlets and belled anklets",
   "palette": [
    [
-    "olive green",
-    "#6b7a2a"
+    "sunset rose",
+    "#e3667a"
    ],
    [
-    "pale gold",
-    "#e6cf7a"
+    "ink teal",
+    "#1f4f5f"
    ],
    [
-    "deep rose",
-    "#9a3a5a"
+    "pale saffron",
+    "#f6d98a"
    ]
   ],
-  "kit": "double-bolt crossbow with two stacked strings and a bolt case at the hip",
-  "variant": "double-bolt crossbow",
-  "work": "intimidation: thrall master, keeping order in the thrall quarters",
+  "kit": "a gilded light crossbow with a long saffron-tasselled stock and a teal silk quiver of short bolts",
+  "variant": "gilded light crossbow",
+  "work": "Animal Handling: feeds and grooms the zoo's peacocks and caged cheetah",
   "heritage": "indian",
-  "skin": "tanned",
-  "dress": "southern"
+  "skin": "brown",
+  "dress": "catfolk"
  },
  {
   "kind": "merc",

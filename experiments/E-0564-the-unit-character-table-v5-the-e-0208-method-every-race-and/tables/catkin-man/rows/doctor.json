@@ -53,8 +53,8 @@
   "heightCm": 184,
   "bulge": "large",
   "clothingFamily": "revealing",
-  "clothingSubtype": "open chest, short bathhouse jacket",
-  "clothes": "a short herb-yellow cotton bathhouse jacket with wide elbow sleeves, hanging open to show the bare cream chest and round belly, snug deep teal trousers cropped at the calf, a plain deep teal belt with nothing hanging from it, a soap-pink towel around the neck, simple wooden sandals",
+  "clothingSubtype": "cropped bolero over a bare belly",
+  "clothes": "a cropped sleeveless herb-yellow quilted bolero edged in soap-pink piping, closed by one wooden toggle at the breastbone and curving away below it so his lower chest and round belly are bare, his heavy arms bare; snug deep teal cotton knee breeches, a plain deep teal belt with nothing hanging from it, soap-pink cloth wraps on both forearms, wooden bath clogs",
   "palette": [
    [
     "herb yellow",
@@ -72,7 +72,7 @@
   "kit": "a wooden pail of steaming herb bath water and a stack of folded towels",
   "variant": "herb bath pail",
   "work": "Doctor: prepares healing herb baths for sore and recovering soldiers in the bathhouse",
-  "lowerGarment": "snug deep teal trousers cropped at the calf"
+  "lowerGarment": "snug deep teal cotton knee breeches, a plain deep teal belt with nothing hanging from it"
  },
  {
   "kind": "merc",
@@ -116,38 +116,38 @@
   "group": "doctor",
   "job": "Doctor (work skill)",
   "id": "doctor-4",
-  "name": "Catkin hot-stone masseur",
-  "archetypeFamily": "lecher",
-  "twist": "A shameless catkin masseur who flirts with every patient and truly cures their aching backs.",
-  "personality": "shameless, flirtatious, confident, skilled",
-  "expression": "a hungry, half-lidded grin with a light flush",
-  "face": "a leopard's face with tawny gold fur and dark rosettes along the cheeks and brow, a cream muzzle, a dark nose, a strong chin, one fang showing in his grin, half-lidded amber eyes; loose wavy brown hair falling to the jaw, swept to one side between the ears",
-  "body": "hunk",
-  "bodyText": "a hunk furry build, full chest, defined abs, strong hands and powerful thighs; glossy oiled tawny gold fur with dark rosettes, a cream furry chest and belly, a long spotted tail",
+  "name": "Catkin field medic",
+  "archetypeFamily": "genki",
+  "twist": "A tireless, cheerful catkin field medic who dashes between cots and lifts every patient's spirits.",
+  "personality": "cheerful, tireless, loud, kind, encouraging",
+  "expression": "a wide, toothy grin with bright eyes",
+  "face": "a ginger tabby cat's face with bold dark-orange stripes sweeping back from the brow and over the cheeks, a broad square cream muzzle and a strong cream chin, a short wide pink-brown nose; a short spiky tuft of deep rust-red hair standing straight up from his crown fur, clear of tall upright ears; big grass-green eyes, thick expressive brows, a small fang showing in his grin",
+  "body": "bara",
+  "bodyText": "bara furry build, broad heavy pecs, sculpted abs and a narrow waist, thick arms and powerful thighs; bright orange fur with dark-orange tabby bands on the arms and flanks, cream furry chest and belly, a long ringed orange tail",
   "mark": "",
-  "heightCm": 187,
+  "heightCm": 186,
   "bulge": "large",
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "bare-chested with fitted shorts",
-  "clothes": "a bare oiled chest with a short necklace of large jade-green beads, low fitted coral cotton shorts ending at mid-thigh, a narrow sandalwood-brown belt with nothing hanging from it, sandalwood-brown cloth wraps around both wrists, bare feet",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted short-sleeved medic's tunic",
+  "clothes": "a clean mint-green cotton medic's tunic cut tight over his broad chest and shoulders, closed down one side with a row of poppy-red buttons, poppy-red piping at the stand collar and the short sleeves that grip his thick upper arms, tucked in at the waist; fitted sand linen breeches to the calf, a plain poppy-red belt with nothing hanging from it, sand linen calf wraps and light brown soft boots",
   "palette": [
    [
-    "coral",
-    "#ff7f66"
+    "clean mint",
+    "#bfead6"
    ],
    [
-    "jade green",
-    "#3d9e7a"
+    "poppy red",
+    "#e2453c"
    ],
    [
-    "sandalwood",
-    "#8f6142"
+    "sand linen",
+    "#e9dcc0"
    ]
   ],
-  "kit": "a round clay jar of warm massage oil and a wooden tray of smooth hot stones",
-  "variant": "oil and hot stones",
-  "work": "Doctor: eases strained backs and stiff joints with massage in the bathhouse",
-  "lowerGarment": "low fitted coral cotton shorts ending at mid-thigh"
+  "kit": "a canvas field satchel of wooden splints and rolled linen bandages, with a small stoppered bottle of wound salve",
+  "variant": "splints and bandage satchel",
+  "work": "Doctor: sets broken bones and binds wounds in the infirmary",
+  "lowerGarment": "fitted sand linen breeches to the calf"
  },
  {
   "kind": "merc",

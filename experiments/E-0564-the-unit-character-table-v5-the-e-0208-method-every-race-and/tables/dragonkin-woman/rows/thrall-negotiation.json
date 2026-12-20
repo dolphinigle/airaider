@@ -48,43 +48,43 @@
   "group": "thrall-negotiation",
   "job": "Negotiation (top skill of a thrall)",
   "id": "thrall-negotiation-2",
-  "name": "Dragonkin antiques-faker thrall",
-  "archetypeFamily": "trickster",
-  "twist": "A quick-witted dragonkin antiques faker who praises every cracked pot and quietly learns the guards' habits.",
-  "personality": "quick-witted, sly, observant, charming",
-  "expression": "a crooked half-smile and a sidelong, measuring look",
-  "face": "a lean adult face with tawny skin, a pointed chin, high cheekbones and a narrow, slightly upturned nose; sly lime-green eyes with slit pupils and one raised brow; short, choppy violet hair, longer at one side where it falls to the jaw; sharply hooked matt grey horns; a small pointed fang at the corner of her smile",
+  "name": "Dragonkin tea-broker thrall",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "An easy-going dragonkin tea broker who haggles slowly over every cup and never lets a deal rush her.",
+  "personality": "unhurried, easy-going, patient, quietly shrewd",
+  "expression": "a lazy, knowing half-smile under half-lidded eyes",
+  "face": "an adult dragonkin woman's long, narrow, elegant face with light tan skin, a fine straight nose, a pointed chin and a wide relaxed mouth; half-lidded green eyes with slit pupils under level silver brows; long silver-grey hair drawn loosely into a lazy low tail at the nape, a few strands slipping free at the cheeks; slim, knobbly pale-jade horns curving back like thin bare twigs; a few small jade scales at the temples",
   "body": "slender",
-  "bodyText": "tawny skin, tall and willowy with long legs, a narrow waist and light muscle, a few violet scales along the collarbones and forearms, a long violet scaled tail",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle; light tan skin, smooth pale jade scales along the forearms, a slim pale jade scaled tail",
   "mark": "",
-  "heightCm": 172,
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a moth-brown sackcloth long waistcoat, sleeveless and frayed at the armholes, hanging open to the knee over a snug dusty violet cloth band that leaves the midriff bare; tapered trousers pieced from brown, violet and faded lime patches, tied at the ankle with twine; flat cloth shoes",
+  "heightCm": 175,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "side-slit tunic dress",
+  "clothes": "a faded tea-brown silk tunic-dress with a high round collar and short cap sleeves, cut close to the body and slit at both sides to mid-thigh, its silk rubbed thin and its hem frayed, worn over loose, patched pale jade linen trousers gathered at the ankle; a dull saffron cloth sash knotted low at the hip; worn flat cloth slippers",
   "palette": [
    [
-    "moth brown",
-    "#8b7560"
+    "faded tea brown",
+    "#9a7b5a"
    ],
    [
-    "dusty violet",
-    "#857791"
+    "pale jade",
+    "#a7bfa2"
    ],
    [
-    "faded lime",
-    "#a4a66c"
+    "dull saffron",
+    "#bd9b5b"
    ]
   ],
-  "kit": "a cracked, painted clay vase with a faded flower pattern",
-  "variant": "cracked painted vase",
-  "work": "Negotiation: sells old pottery and curios to collectors at the trading post",
-  "disposition": "Schemer",
-  "before": "A faker who sold new pots as antiques",
-  "clothesKind": "rags",
-  "ragsCut": "open",
-  "restraintWeight": "middle",
-  "restraint": "A rough dark iron manacle on her left wrist and another on her right, joined by a short iron chain, and a thin hammered iron collar, its front smooth and plain all the way round.",
-  "jobPiece": "a cracked painted vase",
+  "kit": "a round unglazed clay teapot and a small clay tasting cup",
+  "variant": "clay teapot",
+  "work": "Negotiation: brokers tea and spice deals with visiting traders",
+  "disposition": "Unruffled",
+  "before": "A tea broker who haggled at a river market",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a clay teapot and tasting cup",
   "keepsake": ""
  },
  {

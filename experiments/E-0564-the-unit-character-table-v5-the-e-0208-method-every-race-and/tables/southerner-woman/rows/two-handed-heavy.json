@@ -4,78 +4,78 @@
   "group": "two-handed-heavy",
   "job": "Two-handed heavy (Melee fighting style)",
   "id": "two-handed-heavy-1",
-  "name": "Desert great-scimitar dancer-warrior",
-  "archetypeFamily": "genki",
-  "twist": "A cheerful Desert warrior who swings a greatsword as big as herself with a smile.",
-  "personality": "bright, loud, tireless, fearless, friendly",
-  "expression": "a wide open grin, eyes sparkling",
-  "face": "a Desert face, warm brown skin, high bold cheekbones, a straight strong nose, full smiling lips, large amber eyes lined in kohl, long glossy black hair in a high bouncing ponytail bound with gold rings, gold hoop earrings",
-  "body": "voluptuous",
-  "bodyText": "a very full bust, wide hips, soft strong thighs, warm brown arms, shoulders and midriff",
+  "name": "Desert warhammer caravan guard",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm, towering Desert caravan guard who swings a two-handed warhammer and looks after the whole camp.",
+  "personality": "warm, protective, teasing, dependable, easy-going",
+  "expression": "a soft knowing smile, one brow raised",
+  "face": "a Desert face, rich brown skin, deep-set dark brown eyes under thick straight black brows, a strong straight nose, a wide generous mouth, a firm square jaw with a small cleft chin, long thick black hair gathered in a low tail wrapped with lapis cord",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, strong thighs; rich brown bare shoulders, arms and midriff with a hard flat stomach",
   "mark": "",
-  "heightCm": 170,
+  "heightCm": 178,
   "clothingFamily": "skimpy",
-  "clothingSubtype": "scale bandeau and tab kilt",
-  "clothes": "a structured gold dragon-scale bandeau, bare midriff and shoulders, a short crimson kilt of hanging leather tabs each tipped with a gold scale over fitted sand shorts, a gold horn-shaped armlet, laced sand sandal-boots",
+  "clothingSubtype": "strap harness over breast wrap",
+  "clothes": "lapis-blue cloth breast wrap bound snug across the bust, crossed deep-plum leather straps buckled over it and around the ribs, bare midriff and arms, wide peach cotton trousers slung low on the hips and gathered at the ankle, a plum leather belt with nothing hanging from it, plum leather sandals",
   "palette": [
    [
-    "gold",
-    "#d6a83a"
+    "lapis blue",
+    "#26619c"
    ],
    [
-    "crimson",
-    "#a81e2a"
+    "peach",
+    "#f4b08a"
    ],
    [
-    "sand",
-    "#e1c891"
+    "deep plum",
+    "#4a2040"
    ]
   ],
-  "kit": "a huge two-handed curved greatsword, a broad scimitar blade as long as she is tall with a gold-wrapped grip",
-  "variant": "great curved scimitar",
-  "work": "athletics: hauling water jars and stacking logs in the Work Yard",
+  "kit": "a long two-handed iron warhammer with a square striking face and a back spike on a leather-wrapped haft",
+  "variant": "warhammer",
+  "work": "Cooking: cooks the mess hall's big pots of lentil stew and flatbreads",
   "heritage": "desert",
   "skin": "brown",
-  "dress": "dragonkin"
+  "dress": "southern"
  },
  {
   "kind": "merc",
   "group": "two-handed-heavy",
   "job": "Two-handed heavy (Melee fighting style)",
   "id": "two-handed-heavy-2",
-  "name": "Island whaler-axe sellsword",
-  "archetypeFamily": "ruthless pragmatist",
-  "twist": "A cold Island sellsword whose great axe finishes whatever she was paid for.",
-  "personality": "cold, practical, blunt, unhurried, mercenary",
-  "expression": "a level, unimpressed stare",
-  "face": "an Island islander face, sun-tanned golden-brown skin, a broad soft nose, a firm square jaw, full unsmiling lips, narrowed grey eyes under straight dark brows, dark curls cropped close to the head",
+  "name": "Island flail sellsword",
+  "archetypeFamily": "lusty",
+  "twist": "A flushed, bawdy Island sellsword who swings a spiked flail and loves a loud brawl and a handsome foe.",
+  "personality": "bawdy, boisterous, bold, merry, reckless",
+  "expression": "flushed cheeks, a wide wicked grin, heavy-lidded eyes",
+  "face": "a Pacific islander face, warm tanned skin flushed pink across the cheeks, wide dark brown eyes under bold straight brows, a strong straight nose, a full cupid's-bow mouth, a deep dimple in one cheek, long wild black waves worn loose past her shoulders",
   "body": "curvy",
-  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; sun-tanned arms and back crossed by a long healed slash scar",
-  "mark": "body scar: a long healed slash diagonally across her bare back",
-  "heightCm": 176,
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; warm tanned bare shoulders and arms, tanned skin showing at the laced sides",
+  "mark": "",
+  "heightCm": 170,
   "clothingFamily": "skintight",
-  "clothingSubtype": "backless iron-ringed hide corslet with studded leggings",
-  "clothes": "a tight shark-grey hide war corslet laced up the front through heavy iron rings, backless to the waist and cross-strapped in sea-green leather, close shark-grey hide leggings studded with iron along the outer seams, a belt strung with bone trophy tusks, iron knee guards over bone-white shin wraps",
+  "clothingSubtype": "wrapped cloth bodice-suit",
+  "clothes": "black tapa cloth printed with bone-cream geometric bands, wrapped tight from bust to ankle as one fitted bodice-suit, laced open down both sides with cream cord to show tanned skin from ribs to hip, bare shoulders and arms, a wide belt of reef-jade shell discs at the waist, bare feet with cream ankle wraps",
   "palette": [
    [
-    "shark grey",
-    "#6a7177"
+    "tapa black",
+    "#201c1a"
    ],
    [
-    "sea green",
-    "#2f8a74"
+    "reef jade",
+    "#2f9e7a"
    ],
    [
-    "bone",
-    "#ece3cd"
+    "bone cream",
+    "#efe4cc"
    ]
   ],
-  "kit": "a long-hafted whaler's flensing great axe with a wide curved iron blade and a rope-wrapped grip",
-  "variant": "whaler's flensing axe",
-  "work": "athletics: chopping and splitting logs in the Work Yard",
+  "kit": "a two-handed spiked iron flail, a heavy spiked iron ball on a short chain from a long jade-cord-wrapped haft",
+  "variant": "spiked flail",
+  "work": "Athletics: splits logs and hauls water barrels in the Work Yard",
   "heritage": "beach",
   "skin": "tanned",
-  "dress": "orcish"
+  "dress": "southern"
  },
  {
   "kind": "merc",

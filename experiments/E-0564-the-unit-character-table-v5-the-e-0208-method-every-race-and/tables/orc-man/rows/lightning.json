@@ -116,36 +116,37 @@
   "group": "lightning",
   "job": "Lightning (Magic fighting style)",
   "id": "lightning-4",
-  "name": "Orc heroic thunderbolt thrower",
-  "archetypeFamily": "hero otaku",
-  "twist": "An excited orc who shouts old heroes' battle cries before every bright bolt he throws.",
-  "personality": "excited, sincere, brave, talkative, loyal",
-  "expression": "a beaming open-mouthed smile, eyes shining",
-  "face": "a broad, friendly adult orc face with light moss-green skin, big shining brown eyes, thick expressive brows, a wide rounded nose, full ruddy-green cheeks, a short dark brown beard, stubby blunt tusks, and round fluffy dark brown hair down to his ears",
+  "name": "Orc storm mage",
+  "archetypeFamily": "lecher",
+  "twist": "A smooth, grinning orc storm mage who admires every handsome soldier while his lightning dances.",
+  "personality": "smooth, flirtatious, easy-going, confident, openly appreciative",
+  "expression": "a slow, heavy-lidded grin with one brow raised",
+  "face": "a broad, charming adult orc face with warm olive-green skin, heavy-lidded golden eyes under thick arched black brows, a wide nose, full lips under a thin neat black moustache, a clean-shaven rounded jaw, two small smooth ivory tusks, pointed ears, and wavy dark brown-black hair falling loose to the collar",
   "body": "musclegut",
-  "bodyText": "stocky musclegut build with big muscles and a big round belly, thick arms and wide shoulders, light moss-green skin",
+  "bodyText": "big muscles with a big round belly, thick arms and a heavy chest, smooth warm olive-green skin",
   "mark": "",
-  "heightCm": 177,
-  "bulge": "none",
-  "clothingFamily": "armored",
-  "clothingSubtype": "home-painted breastplate with bare arms",
-  "clothes": "a rounded steel breastplate hand-painted bright red with visible brush strokes and a bold yellow lightning-bolt crest, curving over his belly, small red shoulder plates over bare upper arms, a long hero-blue wool scarf trailing behind, quilted blue padded hose, yellow-strapped leather bracers and sturdy red-painted greaves over brown boots",
+  "heightCm": 188,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a short plum-wine wool coat cut off at the waist, worn wide open over his bare chest and round belly, with broad cream-piped lapels and full sleeves turned back at the cuff, fitted cream wool breeches, a plain plum leather belt with nothing hanging from it, polished plum knee boots",
   "palette": [
    [
-    "crest red",
-    "#e23b3b"
+    "plum wine",
+    "#6a2346"
    ],
    [
-    "hero blue",
-    "#2d55d6"
+    "spark cyan",
+    "#45d4e6"
    ],
    [
-    "bolt yellow",
-    "#ffe95c"
+    "cream",
+    "#f3ead8"
    ]
   ],
-  "kit": "a bright yellow thunderbolt shaped like a javelin, crackling in his hand",
-  "variant": "thrown thunderbolts",
-  "work": "artistry: sings old heroic ballads for the company in the evenings"
+  "kit": "a set of chunky copper rings on every finger, thin cyan lightning arcs leaping between them",
+  "variant": "fingertip rings",
+  "work": "Negotiation: brokers supply contracts for the company with merchants",
+  "lowerGarment": "fitted cream wool breeches"
  }
 ]

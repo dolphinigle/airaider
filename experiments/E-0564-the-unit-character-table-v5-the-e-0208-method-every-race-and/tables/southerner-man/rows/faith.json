@@ -124,40 +124,39 @@
   "group": "faith",
   "job": "Faith (Spirit fighting style)",
   "id": "faith-4",
-  "name": "Indian shrine devotee",
-  "archetypeFamily": "berserker",
-  "twist": "A humble Indian devotee who sweeps the shrine daily and becomes unstoppable when it is attacked.",
-  "personality": "humble, quiet, devoted, ferocious when roused",
-  "expression": "a burning stare, jaw clenched",
-  "face": "an Indian face, deep brown skin, a strong aquiline nose, a sharp jaw, thick brows over burning brown eyes, long unbound black hair falling past the shoulders, a full black beard",
-  "body": "bara",
-  "bodyText": "sculpted bara build, broad brown chest, deeply cut abs, heavy arms and thighs",
+  "name": "Indian bandit turned pilgrim",
+  "archetypeFamily": "penitent",
+  "twist": "A remorseful Indian former bandit who now keeps a roadside shrine and prays quietly for those he wronged.",
+  "personality": "remorseful, quiet, humble, patient, steady",
+  "expression": "downcast eyes and a faint, rueful smile",
+  "face": "an Indian face, deep warm brown skin, thick wavy black hair falling loose to the shoulders, a short dense black beard, downcast dark brown eyes under heavy straight brows, a broad strong nose, a square jaw, full lips",
+  "body": "hunk",
+  "bodyText": "tall hunk build, broad brown shoulders and strong forearms, a firm chest and flat stomach",
   "mark": "",
   "heightCm": 181,
-  "bulge": "large",
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "loincloth, bare chest",
-  "clothes": "tight wrapped orange loincloth with a plain straw-coloured cord belt with nothing hanging from it, bare chest and legs, ash-blue vow cords wound around the upper arms and wrists, bare feet",
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "hooded pilgrim's robe",
+  "clothes": "long loose dusty-indigo wool pilgrim's robe to the ankles with wide sleeves pushed back to the forearms, its deep hood lowered onto his shoulders, a long marigold cloth stole hanging down both sides of the chest, a knotted walnut-brown rope belt, plain worn leather sandals",
   "palette": [
    [
-    "devotee orange",
-    "#ff7f11"
+    "dusty indigo",
+    "#4a5578"
    ],
    [
-    "ash blue",
-    "#8fa3b3"
+    "marigold",
+    "#e8a838"
    ],
    [
-    "broom straw",
-    "#d8c283"
+    "walnut brown",
+    "#5a3a24"
    ]
   ],
-  "kit": "his own bare fists glowing with orange light and a roaring prayer",
-  "variant": "blessed bare fists",
-  "work": "Athletics: chopping wood and hauling water in the Work Yard",
+  "kit": "a shoulder-high wooden pilgrim's staff hung with small brass bells, its head ringed by a soft warm ward of light",
+  "variant": "belled staff",
+  "work": "Nature: tending the vegetable garden and planting seedlings",
   "heritage": "indian",
   "skin": "brown",
-  "dress": "southern",
-  "lowerGarment": "tight wrapped orange loincloth"
+  "dress": "southern"
  }
 ]

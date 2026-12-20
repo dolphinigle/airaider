@@ -44,40 +44,40 @@
   "group": "nature",
   "job": "Nature (work skill)",
   "id": "nature-2",
-  "name": "Desert date grower",
-  "archetypeFamily": "bishop cynic",
-  "twist": "A sharp-tongued Desert date grower who scoffs at merchants and leaves full baskets for poor travellers.",
-  "personality": "sharp-tongued, sceptical, generous, stubborn",
-  "expression": "a sardonic half-smile under a raised brow",
-  "face": "a Desert face, tanned skin, dark brown shoulder-length waves tied low, a full dark beard, hazel eyes under heavy brows, a high-bridged nose, deep lines at the mouth",
+  "name": "Desert oasis god",
+  "archetypeFamily": "divine entity",
+  "twist": "An ancient Desert oasis god walking as a man, who makes palms and gardens bloom with quiet joy.",
+  "personality": "serene, gentle, ancient, quietly joyful",
+  "expression": "a calm, knowing smile",
+  "face": "a Desert face, deep warm brown skin, long green-black hair to the waist in a loose braid bound with gold thread, softly glowing gold eyes, a high-bridged nose, strong straight brows, a short neat black beard",
   "body": "bara",
-  "bodyText": "heavy sculpted bara build, broad tanned shoulders, thick forearms bared by the tied sleeves",
+  "bodyText": "broad bara build, sculpted abs, a deep brown chest and heavy arms",
   "mark": "",
-  "heightCm": 186,
+  "heightCm": 189,
   "bulge": "none",
   "clothingFamily": "non-revealing, plain",
-  "clothingSubtype": "felted kaftan",
-  "clothes": "loose date-brown felted kaftan to the shin with a wide dusty-teal embroidered border, sleeves rope-tied at the forearm, pale wheat sash, soft felt boots",
+  "clothingSubtype": "layered robe",
+  "clothes": "a long layered palm-green robe to the ankles with wide sleeves, a sun-gold outer layer edged in woven palm-leaf patterns, a lotus-white under-robe showing at the collar, a broad sun-gold sash at the waist, bare feet",
   "palette": [
    [
-    "date brown",
-    "#5b3320"
+    "oasis palm",
+    "#2e7d4f"
    ],
    [
-    "dusty teal",
-    "#4f8583"
+    "sun gold",
+    "#e1b23a"
    ],
    [
-    "pale wheat",
-    "#e6d3a1"
+    "lotus white",
+    "#f5f1e2"
    ]
   ],
-  "kit": "hooked pruning saw and a woven basket of dates",
-  "variant": "hooked pruning saw",
-  "work": "Nature: pruning palms and harvesting dates on the farm",
+  "kit": "a living palm-frond staff sprouting small green shoots",
+  "variant": "living palm staff",
+  "work": "Nature: tending the date palms and herb beds of the garden",
   "heritage": "desert",
-  "skin": "tanned",
-  "dress": "northern"
+  "skin": "brown",
+  "dress": "southern"
  },
  {
   "kind": "merc",
@@ -124,37 +124,37 @@
   "group": "nature",
   "job": "Nature (work skill)",
   "id": "nature-4",
-  "name": "Mediterranean lemon-grove veteran",
-  "archetypeFamily": "haunted veteran",
-  "twist": "A quiet old Mediterranean soldier who tends his lemon terraces and finds peace among the trees.",
-  "personality": "quiet, patient, gentle, watchful",
-  "expression": "a calm, faraway look",
-  "face": "a Mediterranean face, olive skin with sun creases, short iron-grey hair swept back, a trimmed grey beard, deep-set grey-green eyes, a strong Roman nose, quiet lines at the brow",
-  "body": "mature",
-  "bodyText": "mature, solid build, firm olive chest and weathered olive arms",
+  "name": "Mediterranean vineyard hand",
+  "archetypeFamily": "earnest rookie",
+  "twist": "An eager Mediterranean vineyard hand who learns every task gladly and works the vines from dawn.",
+  "personality": "eager, earnest, cheerful, hardworking",
+  "expression": "a bright, eager grin",
+  "face": "a Mediterranean face, light olive skin, tousled dark brown curls, bright hazel eyes, a straight Roman nose, thick dark brows, a clean-shaven dimpled chin",
+  "body": "hunk",
+  "bodyText": "hunky athletic build, broad light olive shoulders, toned arms and firm olive flanks",
   "mark": "",
-  "heightCm": 179,
+  "heightCm": 181,
   "bulge": "none",
   "clothingFamily": "revealing",
-  "clothingSubtype": "open chest",
-  "clothes": "sea-washed white linen shirt unlaced to the belt over a bare chest, slate-blue linen trousers rolled to the calf, plain leather belt, rope sandals",
+  "clothingSubtype": "sleeveless with side slits",
+  "clothes": "a sleeveless grape-blue linen tunic to mid-thigh with deep side slits showing his olive flanks, fitted terracotta breeches to the calf, a sunflower-yellow plaited cord belt, plain leather sandals",
   "palette": [
    [
-    "lemon",
-    "#f4dc4a"
+    "grape blue",
+    "#4a5fa8"
    ],
    [
-    "sea-washed white",
-    "#eef1ea"
+    "sunflower",
+    "#f2c230"
    ],
    [
-    "slate blue",
-    "#4a637c"
+    "terracotta",
+    "#c75a37"
    ]
   ],
-  "kit": "long-handled terrace hoe and a basket of lemons",
-  "variant": "terrace hoe",
-  "work": "Nature: tending and harvesting the lemon terraces",
+  "kit": "a curved iron pruning knife and a wicker grape basket",
+  "variant": "pruning knife",
+  "work": "Nature: pruning vines and picking grapes in the vineyard",
   "heritage": "mediterranean",
   "skin": "olive",
   "dress": "southern"

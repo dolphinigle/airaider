@@ -41,37 +41,37 @@
   "group": "leadership",
   "job": "Leadership (work skill)",
   "id": "leadership-2",
-  "name": "Dragonkin frontline marshal",
+  "name": "Dragonkin standard-bearing recruiter",
   "archetypeFamily": "born leader",
-  "twist": "A steady dragonkin marshal who drills beside his recruits and carries the last man's pack himself.",
-  "personality": "steady, confident, fair, protective",
-  "expression": "a level, commanding gaze with a faint encouraging smile",
-  "face": "strong, noble dragon face with glossy deep red scales and a gold muzzle underside and throat, a powerful square jaw, a straight strong snout, tall horns rising like a crown, no head hair: smooth red scales over his crown between the horns, commanding gold eyes under firm brow ridges",
+  "twist": "A bold dragonkin recruiter who marches into every town square, and young men fall in behind him.",
+  "personality": "bold, warm, commanding, generous, sure of himself",
+  "expression": "a broad, confident grin with his chin up",
+  "face": "a strong, handsome dragon face with deep green scales and a cream muzzle and throat, a wide square snout, heavy brow ridges, a thick crown of dark horns swept straight back in layered points, a full dark-brown mane growing from his crown and gathered behind the horns into one heavy braid, bright gold eyes, a white-fanged smile",
   "body": "bara",
-  "bodyText": "huge, broad-shouldered bara build with a massive chest, sculpted abs and thick powerful arms, glossy deep red scales, gold scaled chest and belly, a heavy muscular tail",
+  "bodyText": "massive bara build, huge shoulders and thick arms, sculpted abs, deep green scales all over, broad cream-scaled chest and belly, long heavy tail",
   "mark": "",
-  "heightCm": 196,
+  "heightCm": 194,
   "bulge": "none",
   "clothingFamily": "armored",
-  "clothingSubtype": "sleeveless scale breastplate with half-cloak",
-  "clothes": "sleeveless bronze-scaled breastplate shaped to his broad chest, crimson half-cloak clasped over one shoulder, both muscular arms bare, wide charcoal leather war belt, charcoal padded trousers, bronze greaves strapped over sturdy charcoal boots",
+  "clothingSubtype": "half-plate, one-shoulder cape",
+  "clothes": "a polished steel half-plate breastplate with bright brass trim and brass-edged pauldrons, worn over a muster-white quilted arming doublet with short puffed sleeves that leave his thick green forearms bare, a short royal-purple half-cape pinned at the left shoulder only, steel tassets over fitted banner-green breeches, brass-buckled steel greaves over tall dark boots",
   "palette": [
    [
-    "crimson",
-    "#b01e2f"
+    "banner green",
+    "#2e8b57"
    ],
    [
-    "scale bronze",
-    "#a77b3b"
+    "muster white",
+    "#f5f5f0"
    ],
    [
-    "charcoal",
-    "#3a3a3f"
+    "royal purple",
+    "#4a2060"
    ]
   ],
-  "kit": "a blunt-edged steel drill sword and a short bronze-capped marshal's baton",
-  "variant": "drill sword and baton",
-  "work": "leadership: drill trainer who teaches recruits to march and fight in formation"
+  "kit": "a shoulder-high company standard on an oak pole with a plain banner-green pennant and a brass finial, and a rolled muster roll tied with purple cord",
+  "variant": "company standard and muster roll",
+  "work": "Leadership: recruiter, signing up new fighters for the company and enrolling them on the muster roll"
  },
  {
   "kind": "merc",

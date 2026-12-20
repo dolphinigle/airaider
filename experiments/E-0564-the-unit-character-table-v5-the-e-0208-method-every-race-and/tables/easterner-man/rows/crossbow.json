@@ -4,40 +4,41 @@
   "group": "crossbow",
   "job": "Crossbow (Ranged fighting style)",
   "id": "crossbow-1",
-  "name": "Chinese repeating-crossbow engineer",
-  "archetypeFamily": "genius scientist",
-  "twist": "A clever Chinese engineer who built a repeating crossbow and takes notes after every shot.",
-  "personality": "clever, curious, precise, enthusiastic",
-  "expression": "bright, absorbed half-smile",
-  "face": "a handsome Chinese face with fair skin, a straight slim nose, high smooth cheekbones and a clean-shaven, well-cut jaw; quick brown single-lidded eyes behind round brass-rimmed lenses, straight black brows; black hair in a loose bun pinned with a wooden pencil, a few strands free at the temples",
+  "name": "Japanese bounty hunter",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold Japanese bounty hunter who carries a heavy arbalest and takes any contract for coin.",
+  "personality": "cold, patient, mercenary, precise",
+  "expression": "a cool, level stare with a faintly unimpressed mouth",
+  "face": "a Japanese face with fair skin, a sharp lean jaw, high flat cheekbones, a narrow straight nose and thin straight dark brows; flat narrow dark brown single-lidded eyes; glossy straight black hair with a short blunt fringe across the brow, tied in a low tail at the nape",
   "body": "hunk",
-  "bodyText": "fit, well-muscled build with square shoulders, firm chest and strong forearms, fair skin",
+  "bodyText": "broad fair-skinned chest and shoulders, defined abs, a narrow waist and long, strong thighs",
   "mark": "",
-  "heightCm": 178,
-  "bulge": "none",
-  "clothingFamily": "uniform, plain",
-  "clothingSubtype": "engineer's workshop robe",
-  "clothes": "a roomy workshop-blue crossover robe to the knee with a chalk-yellow collar band, sleeves rolled above the elbow to show his forearms, a wide walnut leather belt with stitched tool pockets, loose walnut-brown trousers tied at the ankle and plain cloth boots",
+  "heightCm": 182,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open hooded mantle over a bare chest",
+  "clothes": "a rib-length rust-brown hooded hunting mantle with a jade-green lining, hood down, tied at the throat with a jade-green cord and hanging open over his bare chest and abs, a row of pale straw toggles down each edge, pale straw cloth wraps from wrist to elbow, a narrow dark leather strap crossing his chest to a bolt quiver behind him, fitted rust-brown wool breeches, a plain jade-green belt with nothing hanging from it, soft dark brown knee-high hunting boots",
   "palette": [
    [
-    "workshop blue",
-    "#4b7db8"
+    "rust brown",
+    "#8a4a2c"
    ],
    [
-    "walnut",
-    "#6d462b"
+    "jade green",
+    "#2f8a5a"
    ],
    [
-    "chalk yellow",
-    "#f3e7a0"
+    "pale straw",
+    "#e6d59a"
    ]
   ],
-  "kit": "a lever-action repeating crossbow of polished walnut with a tall wooden bolt box on top, and a small blank-covered notebook on his belt",
-  "variant": "lever-action repeating crossbow",
-  "work": "Crafting: shapes planks, pulleys and wooden fittings in the workshop",
-  "heritage": "chinese",
+  "kit": "a heavy long-stocked arbalest with a steel bow and an iron goat's-foot cocking lever, and a quiver of green-fletched bolts",
+  "variant": "arbalest",
+  "work": "Survival: hunts deer and boar for the camp kitchen",
+  "heritage": "japanese",
   "skin": "fair",
-  "dress": "eastern"
+  "dress": "eastern",
+  "lowerGarment": "fitted rust-brown wool breeches"
  },
  {
   "kind": "merc",

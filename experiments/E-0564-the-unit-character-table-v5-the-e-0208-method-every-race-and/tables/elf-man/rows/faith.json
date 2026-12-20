@@ -42,37 +42,37 @@
   "group": "faith",
   "job": "Faith (Spirit fighting style)",
   "id": "faith-2",
-  "name": "Elf chapel-builder battle monk",
-  "archetypeFamily": "berserker",
-  "twist": "A humble elf chapel builder whose prayers turn to thunderous fury when the faithful are threatened.",
-  "personality": "humble, hard-working, devout, explosive when roused",
-  "expression": "brows drawn low, jaw set, blue eyes blazing with held-back fury",
-  "face": "fair skin, long pointed ears, furious bright blue eyes under heavy brown brows, a wide square jaw with thick brown stubble, a broad strong nose, long loose brown hair hanging in rough waves past the shoulders",
-  "body": "bara",
-  "bodyText": "massive, thick-muscled build with huge shoulders, heavy arms, a deep chest and sculpted abs, fair skin",
+  "name": "Elf shrine hermit",
+  "archetypeFamily": "daddy",
+  "twist": "A warm, fatherly elf hermit who keeps a small relic shrine and blesses every passing traveller.",
+  "personality": "warm, fatherly, patient, devout, welcoming",
+  "expression": "a broad, gentle smile with crinkled, kindly eyes",
+  "face": "long pointed elf ears, weathered fair skin with freckles and ruddy cheeks, a round broad adult face with full cheeks, a broad flat nose and deep laugh lines at the eyes, heavy soft brows, soft hazel eyes, short-cropped dark chocolate-brown hair and a short, thick, close-trimmed dark brown beard",
+  "body": "bear",
+  "bodyText": "big and heavy with broad rounded shoulders, thick strong arms, a deep chest and a soft round belly over solid muscle, weathered fair skin",
   "mark": "",
-  "heightCm": 192,
+  "heightCm": 186,
   "bulge": "none",
-  "clothingFamily": "armored",
-  "clothingSubtype": "breastplate with bare arms and chains",
-  "clothes": "a plain dark iron breastplate moulded to the chest and wrapped crosswise in heavy chain, bare muscular arms with thick iron wrist cuffs, a torn sky-blue tabard cloth hanging behind from the belt, a candle-orange cloth sash wound flat at the waist, sturdy iron-grey trousers, blunt heavy iron greaves over work boots",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "hooded hermit's robe and mantle",
+  "clothes": "a loose ankle-length undyed grey wool hermit's robe with wide sleeves rolled once at the wrists, a short hooded moss-green wool mantle over the shoulders and upper chest with the deep hood folded back, a thick braided amber cord girdle tied loosely under the belly, plain brown leather sandals",
   "palette": [
    [
-    "chapel iron",
-    "#54565a"
+    "undyed grey",
+    "#a9a59c"
    ],
    [
-    "tabard blue",
-    "#7fb2dc"
+    "moss green",
+    "#4a6a3a"
    ],
    [
-    "candle orange",
-    "#f0912e"
+    "amber",
+    "#d8962c"
    ]
   ],
-  "kit": "a heavy iron-bound relic box on a thick chain, glowing candle-orange at the seams with the power of his battle hymns",
-  "variant": "chained relic box",
-  "work": "Mining: quarries and splits building stone for the company's walls"
+  "kit": "a small carved wooden relic shrine with two folding doors, holding a plain smooth stone relic that gives off a soft golden blessing glow",
+  "variant": "portable relic shrine",
+  "work": "Crafting: carves wooden bowls, spoons and cups in the workshop"
  },
  {
   "kind": "merc",

@@ -92,43 +92,43 @@
   "group": "thrall-crafting",
   "job": "Crafting (top skill of a thrall)",
   "id": "thrall-crafting-3",
-  "name": "Elf boat-builder thrall",
-  "archetypeFamily": "tomboy",
-  "twist": "A sporty elf boat builder who planes her boards well and laughs at every threat.",
-  "personality": "defiant, sporty, blunt, fearless, proud of her work",
-  "expression": "a hard, mocking grin under an angry blue glare",
-  "face": "a bold adult elf face with long pointed ears, sun-bronzed skin, a strong jaw, a straight nose, thick sea-green brows, bright blue eyes, short choppy sea-green hair sticking out in uneven tufts",
-  "body": "athletic",
-  "bodyText": "toned, sporty muscle, firm broad shoulders, defined arms, a flat hard midriff, strong thighs, sun-bronzed skin all over",
+  "name": "Elf bowl-turner thrall",
+  "archetypeFamily": "tsundere",
+  "twist": "A prickly elf bowl turner who scorns her captors and still carves the finest bowls in camp.",
+  "personality": "prickly, proud, scornful, skilled, secretly caring",
+  "expression": "an angry glare under lowered brows, a tight scowl, cheeks pink with temper",
+  "face": "a sharp, pretty adult elf face with long pointed ears held stiffly back, fair skin, a defined jaw, a short straight nose, a full lower lip pressed into a scowl, sharp hazel eyes under heavy straight dark brows, glossy chestnut hair cut in a blunt chin-length bob with a straight heavy fringe",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, firm forearms from the lathe, smooth fair skin",
   "mark": "",
-  "heightCm": 173,
+  "heightCm": 170,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a thick sailcloth-cream chest wrap wound in overlapping layers and knotted firmly at the back, her midriff and shoulders bare, ragged tar-brown trousers torn off at mid-thigh with a faded-navy patch on one leg, held up by a rope belt, legs bare, faded-navy cloth strips wrapped round her feet",
+  "clothes": "a short undyed-linen wrap top twisted and knotted beneath the bust, shoulders and midriff bare, frayed walnut-brown linen shorts ending high on the thigh and tied at the waist with a dull-rose cord, a faded dull-rose cloth strip wound round one forearm, bare legs and bare feet",
   "palette": [
    [
-    "sailcloth",
-    "#cdc3a9"
+    "undyed linen",
+    "#d4c5a6"
    ],
    [
-    "tar brown",
-    "#51443a"
+    "walnut brown",
+    "#6a4b36"
    ],
    [
-    "faded navy",
-    "#42526d"
+    "dull rose",
+    "#a9706e"
    ]
   ],
-  "kit": "a short wooden carpenter's hand plane with an iron blade and a curl of wood shaving caught in it",
-  "variant": "carpenter's hand plane",
-  "work": "Crafting: planes and joins planks for boats, carts and floors",
+  "kit": "a smooth turned maple bowl and a curved hook knife",
+  "variant": "turned maple bowl and hook knife",
+  "work": "Crafting: turns and carves wooden bowls, cups and spoons",
   "disposition": "Defiant",
-  "before": "A boat builder at a busy river yard",
+  "before": "A bowl turner who ran her own village lathe shop",
   "clothesKind": "rags",
   "ragsCut": "bare",
   "restraintWeight": "heavy",
-  "restraint": "A hinged wooden wrist stock of rough dark oak holds both wrists side by side in front of her flexed forearms, a riveted band of rough dark iron circles her neck, its front smooth and plain all the way round, and an iron fetter on each bare ankle is joined to the other by a short chain.",
-  "jobPiece": "a carpenter's hand plane",
+  "restraint": "A rough dark iron wrist bar locks a cuff round each wrist and holds her hands apart, a broad flat iron collar sits snug at her throat, its front smooth and plain all the way round, and rough iron fetters close round both bare ankles on a short chain.",
+  "jobPiece": "a half-carved maple bowl",
   "keepsake": ""
  },
  {

@@ -115,36 +115,36 @@
   "group": "two-handed-graceful",
   "job": "Two-handed graceful (Melee fighting style)",
   "id": "two-handed-graceful-4",
-  "name": "Elf sabre-dancing showman",
-  "archetypeFamily": "showman",
-  "twist": "A charming elf sword dancer who spins his long blade for crowds and winks at danger.",
-  "personality": "charming, bold, playful, confident",
-  "expression": "a dazzling grin and a wink",
-  "face": "warm brown skin; long pointed ears with brass hoops; long black hair in many thin braids ringed with gold, swept back over the shoulders; bright gold eyes lined with dark kohl; thick arched brows, a broad straight nose, full lips and a dimpled, clean-shaven chin; a lively, handsome adult face",
-  "body": "hunk",
-  "bodyText": "an athletic dancer's muscle, gleaming brown skin, a full bare chest, crisp abs, round shoulders and strong thighs",
+  "name": "Elf flamberge lord",
+  "archetypeFamily": "sadistic villain",
+  "twist": "A cruel, elegant elf lord who duels with a flame-bladed sword and savours his opponents' fear.",
+  "personality": "cruel, elegant, patient, arrogant",
+  "expression": "a thin, cold smile with half-lidded, amused eyes",
+  "face": "long pointed elf ears, pale porcelain skin, a narrow, sharply sculpted adult face with high cutting cheekbones, a thin aquiline nose and thin curved lips, finely arched black brows over narrow violet eyes, sleek blue-black hair cut in a straight blunt line at the chin with a sharp side part",
+  "body": "slender",
+  "bodyText": "tall and slim with long limbs, narrow hips and a light, wiry frame, pale porcelain skin",
   "mark": "",
-  "heightCm": 187,
+  "heightCm": 188,
   "bulge": "none",
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "bare-chested with dancer's trousers",
-  "clothes": "bare chest and stomach; a jewelled brass waist chain set with lagoon-blue stones; low-slung electric-violet silk dancer's trousers, slit down the outer sides to show the thighs and gathered at the ankles; broad brass upper-arm bands, lagoon silk wrist wraps and flat brass-trimmed sandals",
+  "clothingFamily": "armored",
+  "clothingSubtype": "slim black full plate with a high collar",
+  "clothes": "slim close-fitted black lacquered plate armour shaped to a narrow waist, every plate edged in deep crimson enamel with fine ember-gold filigree along the seams, a tall flared gorget collar rising to the jaw, pointed layered pauldrons, long articulated black gauntlets, short crimson-lined tassets over fitted black breeches, tall black plated greaves",
   "palette": [
    [
-    "electric violet",
-    "#7b3fc4"
+    "black lacquer",
+    "#1a181d"
    ],
    [
-    "brass",
-    "#d6a84a"
+    "deep crimson",
+    "#7d1428"
    ],
    [
-    "lagoon",
-    "#2aa6a0"
+    "ember gold",
+    "#d9962a"
    ]
   ],
-  "kit": "a long two-handed sabre with a broad curved blade, a brass hilt and lagoon and violet silk ribbons tied at the pommel",
-  "variant": "ribbon-tied two-handed sabre",
-  "work": "Artistry: performs fast dances and juggling tricks for the tavern crowd"
+  "kit": "a long wavy-bladed flamberge with an ember-gold crossguard and a crimson-wrapped grip",
+  "variant": "flamberge",
+  "work": "Intimidation: thrall master, keeps the camp's thralls in line"
  }
 ]

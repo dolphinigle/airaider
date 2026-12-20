@@ -4,76 +4,76 @@
   "group": "unarmed",
   "job": "Unarmed (Melee fighting style)",
   "id": "unarmed-1",
-  "name": "Orc hot-tempered boxer",
-  "archetypeFamily": "tsundere",
-  "twist": "A hot-tempered orc boxer who helps beaten opponents up and insists he only tripped.",
-  "personality": "hot-tempered, proud, easily flustered, secretly kind",
-  "expression": "an embarrassed scowl, cheeks flushed, eyes glancing aside",
-  "face": "a handsome adult orc face with light moss-green skin and a dark flush over the cheeks and pointed ears; short spiky dark red hair, sharp angled dark red brows, amber eyes, a straight strong nose, a clean-shaven square jaw and two small neat white tusks",
-  "body": "hunk",
-  "bodyText": "athletic, muscular hunk build with broad shoulders, firm pecs, a defined stomach and a trim waist, light moss-green skin",
+  "name": "Orc ice-cold wrestler",
+  "archetypeFamily": "kuudere",
+  "twist": "A cold, quiet orc wrestler who throws men with icy precision and barely glances at the crowd.",
+  "personality": "cool, quiet, precise, unbothered",
+  "expression": "a level, half-lidded stare with a faint closed-mouth calm",
+  "face": "a broad, square-jawed handsome adult orc face with cool slate-green skin, short silver-grey hair slicked straight back from a high forehead, a clean-shaven heavy chin, straight flat brows, narrow pale blue eyes, a wide strong nose and small neat ivory tusks",
+  "body": "bara",
+  "bodyText": "massive sculpted chest and shoulders, thick arms, hard ridged abs, smooth slate-green skin",
   "mark": "",
-  "heightCm": 182,
+  "heightCm": 194,
   "bulge": "large",
   "clothingFamily": "revealing",
-  "clothingSubtype": "belly window, cropped boxer's jacket",
-  "clothes": "a cropped quilted coral training jacket ending just under the chest, with a padded stand collar, blush-red piping and sleeves pushed to the elbows, the whole stomach bare; fitted white wool breeches laced at the knee, under a plain narrow red belt with nothing hanging from it; blush-red cloth hand wraps up to mid-forearm; soft white ankle boots with red laces",
+  "clothingSubtype": "open chest",
+  "clothes": "a pale ice-blue quilted wrestling vest left open down the front over his bare chest and abs, sleeveless to show his arms, fitted ink-navy wool breeches, a plain silver-buckled navy belt with nothing hanging from it, pale ice cloth wraps around the wrists, bare feet",
   "palette": [
    [
-    "coral",
-    "#ff7f5c"
+    "pale ice",
+    "#b9e0ee"
    ],
    [
-    "boxer white",
-    "#f6f4f2"
+    "ink navy",
+    "#1a2340"
    ],
    [
-    "blush red",
-    "#b8233f"
+    "silver",
+    "#c6ccd2"
    ]
   ],
-  "kit": "no weapon, only his fists bound in thick blush-red cloth wraps",
-  "variant": "bandaged boxing fists",
-  "work": "Cooking: kneads the heavy bread dough in the camp kitchen",
-  "lowerGarment": "fitted white wool breeches"
+  "kit": "no weapon, only his bare hands for wrestling throws and holds, his wrists bound in pale ice cloth wraps",
+  "variant": "grappling throws",
+  "work": "Smithing: works the forge bellows and hammers out horseshoes in the forge",
+  "lowerGarment": "fitted ink-navy wool breeches"
  },
  {
   "kind": "merc",
   "group": "unarmed",
   "job": "Unarmed (Melee fighting style)",
   "id": "unarmed-2",
-  "name": "Orc belt-wrestling novice",
-  "archetypeFamily": "earnest rookie",
-  "twist": "An earnest orc wrestling novice who loses often, learns quickly and always bows politely.",
-  "personality": "earnest, polite, eager, persistent",
-  "expression": "a bright, determined smile, eyes wide open and attentive",
-  "face": "a friendly young adult orc face with warm jade-green skin; black hair pulled up into a small neat topknot, thick straight black brows, eager brown eyes, a broad soft nose, full clean-shaven cheeks, a strong wide jaw and short blunt tusks",
-  "body": "musclegut",
-  "bodyText": "big muscles with a big round belly, heavy sloping shoulders, thick arms and massive thighs, smooth jade-green skin",
+  "name": "Orc hero-style brawler",
+  "archetypeFamily": "hero otaku",
+  "twist": "An eager orc brawler who copies the fighting stances of legendary heroes punch for punch.",
+  "personality": "eager, earnest, excitable, brave",
+  "expression": "a wide, bright-eyed grin",
+  "face": "a lively, good-looking adult orc face with bright lime-green skin, spiky black hair standing up over a plain hero-blue cloth headband, a clean-shaven firm chin, thick arched brows, big shining brown eyes, a short straight nose and small white tusks",
+  "body": "hunk",
+  "bodyText": "broad shoulders, a firm defined chest and abs, strong arms and thighs, smooth bright lime-green skin",
   "mark": "",
-  "heightCm": 177,
+  "heightCm": 185,
   "bulge": "large",
   "clothingFamily": "skimpy",
-  "clothingSubtype": "wrestling loincloth",
-  "clothes": "bare-chested and bare-bellied; a snug leaf-green cotton wrestling loincloth wound thick around the hips as a grip belt and knotted at the back, with nothing hanging from it; wide brick-pink cloth wristbands; white linen tape around the ankles and insteps, toes bare",
+  "clothingSubtype": "bare-chested with trunks and a short cape",
+  "clothes": "a short hero-blue cape fastened at the shoulders and falling down his back, a bare chest and belly, fitted hero-blue wrestling trunks trimmed in flame orange, a flat orange waistband with nothing hanging from it, sky-silver cloth wraps around the forearms and shins, bare feet",
   "palette": [
    [
-    "novice leaf",
-    "#4c9a3a"
+    "hero blue",
+    "#2f5fd6"
    ],
    [
-    "tape white",
-    "#ece9e2"
+    "flame orange",
+    "#f2862a"
    ],
    [
-    "brick pink",
-    "#e0705a"
+    "sky silver",
+    "#c8d0da"
    ]
   ],
-  "kit": "no weapon, only his bare hands and the thick grip belt of his wrestling loincloth",
-  "variant": "belt-grip wrestling",
-  "work": "Cooking: stirs the great porridge pots and serves in the mess hall",
-  "lowerGarment": "a snug leaf-green cotton wrestling loincloth"
+  "kit": "no weapon, only his fists and feet for spinning kicks and hammer fists, his forearms and shins bound in sky-silver cloth wraps",
+  "variant": "spinning kicks",
+  "work": "Athletics: chops and stacks firewood in the Work Yard",
+  "lowerGarment": "fitted hero-blue wrestling trunks trimmed in flame orange"
  },
  {
   "kind": "merc",
@@ -93,25 +93,25 @@
   "bulge": "large",
   "clothingFamily": "skimpy",
   "clothingSubtype": "bare-chested with fight trunks",
-  "clothes": "bare scarred chest and bare legs; braided dull-red cord armbands tight around both upper arms; short fitted ochre cotton fight trunks with broad black side panels and a flat black waistband with nothing hanging from it; black cloth wraps over the elbows and knees; bare feet",
+  "clothes": "bare scarred chest and bare legs; braided royal-blue cord armbands tight around both upper arms; short fitted wine-red cotton fight trunks with broad bone-white side panels and a flat bone-white waistband with nothing hanging from it; wine-red cloth wraps over the elbows and knees; bare feet",
   "palette": [
    [
-    "fight ochre",
-    "#c98a2b"
+    "pit wine",
+    "#6b1f3a"
    ],
    [
-    "pit black",
-    "#1e1d1f"
+    "bone white",
+    "#e6dcc4"
    ],
    [
-    "dull red",
-    "#8b2f2a"
+    "cord royal blue",
+    "#3a4fc8"
    ]
   ],
-  "kit": "no weapon, only his elbows and knees bound in hard black cloth wraps",
+  "kit": "no weapon, only his elbows and knees bound in hard wine-red cloth wraps",
   "variant": "elbow and knee strikes",
   "work": "Mining: breaks and hauls heavy stone blocks in the quarry",
-  "lowerGarment": "short fitted ochre cotton fight trunks with broad black side panels"
+  "lowerGarment": "short fitted wine-red cotton fight trunks with broad bone-white side panels"
  },
  {
   "kind": "merc",
@@ -131,19 +131,19 @@
   "bulge": "none",
   "clothingFamily": "non-revealing, body-hugging",
   "clothingSubtype": "thick sweater straining over the arms and belly",
-  "clothes": "a thick blue-grey cable-knit wool porter's sweater stretched over the chest, belly and upper arms, sleeves rolled above the forearms, with a ticket-cream linen shirt collar and cream turned-back cuffs showing; sturdy crate-brown wool trousers fitted at the thighs; a wide brown leather back-support belt; heavy brown work boots",
+  "clothes": "a thick rust-red cable-knit wool porter's sweater stretched over the chest, belly and upper arms, sleeves rolled above the forearms, with an oatmeal linen shirt collar and oatmeal turned-back cuffs showing; sturdy charcoal wool trousers fitted at the thighs; a wide brown leather back-support belt; heavy brown work boots",
   "palette": [
    [
-    "porter blue",
-    "#64809b"
+    "rust red",
+    "#a8452a"
    ],
    [
-    "crate brown",
-    "#7c5536"
+    "charcoal",
+    "#3a3a3e"
    ],
    [
-    "ticket cream",
-    "#f3e9cf"
+    "oatmeal",
+    "#e8dcc0"
    ]
   ],
   "kit": "no weapon, only his huge bare open hands",

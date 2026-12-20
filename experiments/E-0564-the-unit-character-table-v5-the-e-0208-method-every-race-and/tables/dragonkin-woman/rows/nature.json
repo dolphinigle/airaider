@@ -4,36 +4,36 @@
   "group": "nature",
   "job": "Nature (work skill)",
   "id": "nature-1",
-  "name": "Dragonkin night-cactus gardener",
-  "archetypeFamily": "mysterious",
-  "twist": "A quiet, secretive dragonkin who tends a walled garden of night-blooming cactus and shares little about it.",
-  "personality": "quiet, secretive, observant, self-possessed",
-  "expression": "a cool, knowing half-smile, eyes slightly lowered",
-  "face": "deep brown skin with a few ash-grey scales at the temples; a long oval adult face, high cheekbones, a straight narrow nose and full dark lips; pale violet eyes with slit pupils under heavy lids; silver-white hair, centre parted, falling straight to the waist; slim ivory horns swept back close to the head",
-  "body": "slender",
-  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle; smooth deep brown skin, small ash-grey scales along the shoulders; a long, thick ash-grey scaled tail",
+  "name": "Dragonkin harvest captain",
+  "archetypeFamily": "born leader",
+  "twist": "A bold, big-voiced dragonkin harvest captain who leads the reapers down the fields and works hardest of all.",
+  "personality": "bold, loud, warm, hardworking, sure of herself",
+  "expression": "a wide, confident laugh with bright eyes",
+  "face": "sun-browned skin, glowing at the cheeks, with a few bronze scales along the jawline; a full-cheeked adult face, a strong rounded chin, a short broad nose and a wide generous mouth; bright warm brown eyes with slit pupils under thick copper brows; thick copper-red curls piled in a loose high knot with springy curls loose at the nape; broad bronze-gold horns sweeping back in a wide curve",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, strong rounded arms; sun-browned skin, bronze scales along the collarbones and shoulders; a thick bronze scaled tail",
   "mark": "",
-  "heightCm": 176,
-  "clothingFamily": "skintight",
-  "clothingSubtype": "long-sleeved work sheath",
-  "clothes": "a dusty sage gardening sheath of close-woven cotton, long-sleeved and high-collared, fitted from throat to calf with a short back vent, a row of cactus-flower white knot buttons down one side, a narrow deep aubergine hide belt, aubergine thorn-proof shin wraps and soft ankle boots",
+  "heightCm": 178,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "low-laced sleeveless bodice with kilted skirt",
+  "clothes": "a sleeveless brick-red linen field bodice laced low and firm down the front, showing deep cleavage over a short ripe-wheat chemise edge, bare arms and shoulders, a wide hedge-green wool skirt kilted up to the knee and tucked into a brick-red sash, a ripe-wheat underskirt showing below, bare calves and sturdy brown leather work boots",
   "palette": [
    [
-    "dusty sage",
-    "#8fa287"
+    "brick red",
+    "#8a2f22"
    ],
    [
-    "cactus-flower white",
-    "#f4efe2"
+    "ripe wheat",
+    "#e8c46a"
    ],
    [
-    "deep aubergine",
-    "#43243f"
+    "hedge green",
+    "#2f4a2c"
    ]
   ],
-  "kit": "long wooden cactus tongs and a small clay watering jug",
-  "variant": "cactus tongs",
-  "work": "Nature: grows night-blooming cactus in the garden, watering, grafting and gathering the flowers and fruit"
+  "kit": "a harvest scythe with a short ash handle and a coil of sheaf-binding cord at her sash",
+  "variant": "harvest scythe",
+  "work": "Nature: leads the reaping crew, cuts and binds the grain and brings the harvest in"
  },
  {
   "kind": "merc",
@@ -112,36 +112,36 @@
   "group": "nature",
   "job": "Nature (work skill)",
   "id": "nature-4",
-  "name": "Dragonkin potato farmer",
-  "archetypeFamily": "gruff grump",
-  "twist": "A grumbling dragonkin potato farmer who scolds the weather and never lets a field go to waste.",
-  "personality": "gruff, stubborn, thrifty, dependable",
-  "expression": "a heavy-browed scowl with one corner of the mouth pulled down",
-  "face": "ruddy tan skin with a patch of rough brown scales at each temple; a broad, handsome middle-aged face with a square jaw, a strong wide nose, thick dark brows and fine lines at the eyes; dark hazel eyes; iron-grey hair in a rough short crop pushed off the forehead; thick, blunt brown horns standing out to the sides",
-  "body": "thick",
-  "bodyText": "heavy-set and soft with a round belly, broad hips and thighs, wide shoulders and strong forearms; ruddy tan skin, rough brown scales down the forearms; a heavy, blunt-ended brown scaled tail",
+  "name": "Dragonkin vineyard keeper",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A fretful, capable dragonkin vine grower who worries over every grape and brings in the finest harvest.",
+  "personality": "anxious, careful, gentle, skilled, devoted",
+  "expression": "a worried little frown with a bitten lower lip",
+  "face": "light olive skin with a faint warm flush on the cheeks; a rounded adult face, a neat small chin, a straight slim nose and soft full lips; big worried green eyes with slit pupils under softly arched brows; glossy chestnut hair parted in the middle and tied in two thick, neat low braids with grape-purple ribbons; small curled moss-green horns set close above the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; light olive skin, a few green scales on the shoulders; a moss-green scaled tail",
   "mark": "",
-  "heightCm": 178,
-  "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "ribbed jersey and fitted work trousers",
-  "clothes": "a mustard ribbed wool jersey with a high neck, stretched snug over her round belly, sleeves pushed to the elbow, thick earth-brown field trousers close over the thighs and held by brick-red braces, a brick neckerchief and heavy mud-brown boots",
+  "heightCm": 166,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted vintner's waistcoat with blouse and pencil skirt",
+  "clothes": "a fitted vine-green vintner's waistcoat buttoned snug over the waist with cork-tan buttons, a grape-purple blouse with full sleeves gathered at the wrist and a small round collar, a close cork-tan knee-length skirt, purple-grey stockings and low brown laced shoes",
   "palette": [
    [
-    "mustard",
-    "#c9982f"
+    "vine green",
+    "#5a7f3a"
    ],
    [
-    "earth brown",
-    "#5c4030"
+    "grape purple",
+    "#5e2a5a"
    ],
    [
-    "brick",
-    "#a4493a"
+    "cork tan",
+    "#c9a273"
    ]
   ],
-  "kit": "a broad flat-tined potato fork and two rough sacks of potatoes",
-  "variant": "potato fork",
-  "work": "Nature: digs, sorts and stores the farm's potatoes, and turns the empty beds for the next crop"
+  "kit": "a pair of iron pruning shears and a deep wicker grape basket",
+  "variant": "pruning shears",
+  "work": "Nature: prunes and tends the farm's vines and picks the grapes"
  },
  {
   "kind": "merc",

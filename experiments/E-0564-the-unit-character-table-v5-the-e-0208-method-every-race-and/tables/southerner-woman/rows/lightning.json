@@ -4,75 +4,75 @@
   "group": "lightning",
   "job": "Lightning (Magic fighting style)",
   "id": "lightning-1",
-  "name": "Desert storm-chasing rider",
-  "archetypeFamily": "free spirit",
-  "twist": "A wild Desert rider who follows thunderstorms across the dunes and belongs to no banner.",
-  "personality": "free, restless, bold, warm, untamed",
-  "expression": "a wide, windblown grin with bright eyes",
-  "face": "a Desert face with warm brown skin, high strong cheekbones, a straight proud nose, full lips, dark arched brows, long loose black hair whipping free, amber eyes",
-  "body": "curvy",
-  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; warm brown bare arms and midriff",
+  "name": "Desert storm mage",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool Desert storm mage who calls lightning down on the field with one flick and few words.",
+  "personality": "cool, composed, precise, quietly proud",
+  "expression": "a calm level gaze, lips barely parted",
+  "face": "a Desert face, fair ivory skin, a long high-bridged nose, sharp high cheekbones, long dark lashes over grey-green eyes, straight dark brows, a small firm mouth; long sleek black hair drawn into a high tail falling from under a low round white fur hat",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs; fair ivory skin at the throat and hands",
   "mark": "",
   "heightCm": 174,
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "one-shoulder patterned silk top with a wide wound sash and shorts",
-  "clothes": "a one-shoulder electric-cyan silk top patterned with dark umber zigzags, cropped at the ribs, a dark umber silk sash wound many times into a wide cinch at the waist with brass bells on its dangling ends, short dune-rose silk shorts, a long trailing dune-rose scarf, gold arm cuffs, bare midriff",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted cavalry greatcoat",
+  "clothes": "storm-grey officer greatcoat cut close to the bust and waist, double-breasted with silver buttons, cinched by a wide black belt, thick white fur collar and cuffs, violet piping down the front and along the hem, the long skirt split at the front over fitted storm-grey breeches and tall black riding boots, a low round white fur hat",
   "palette": [
    [
-    "electric cyan",
-    "#28c4e0"
+    "storm grey",
+    "#5b6370"
    ],
    [
-    "dark umber",
-    "#3e2418"
+    "white fur",
+    "#f4f4f2"
    ],
    [
-    "dune rose",
-    "#e0a890"
+    "electric violet",
+    "#7b4fc8"
    ]
   ],
-  "kit": "sandstorm lightning crackling from her open palms, brass rider's bells on both wrists",
-  "variant": "sandstorm lightning",
-  "work": "animal handling: feeding, grooming and breaking in the company's horses and camels",
+  "kit": "a short black storm baton tipped with copper, thin violet lightning crackling around its tip",
+  "variant": "storm baton",
+  "work": "Negotiation: strikes deals with traders at the market and never raises her price twice",
   "heritage": "desert",
-  "skin": "brown",
-  "dress": "catfolk"
+  "skin": "fair",
+  "dress": "northern"
  },
  {
   "kind": "merc",
   "group": "lightning",
   "job": "Lightning (Magic fighting style)",
   "id": "lightning-2",
-  "name": "Island thunder singer",
-  "archetypeFamily": "idol / diva",
-  "twist": "A sparkling Island singer who sings with the thunder and lights up the whole field.",
-  "personality": "radiant, theatrical, warm, confident, generous",
-  "expression": "a dazzling open smile, one brow raised",
-  "face": "a Polynesian islander face with sun-tanned skin, a broad soft nose, full smiling lips, round cheeks, long thick brown curls, hazel eyes",
-  "body": "voluptuous",
-  "bodyText": "a very full bust, wide hips, soft strong thighs, sun-tanned bare shoulders and back",
+  "name": "Island storm caller",
+  "archetypeFamily": "trickster",
+  "twist": "A teasing Island storm caller who flicks sparks at her friends and lightning at her foes with a laugh.",
+  "personality": "playful, mischievous, quick-witted, warm",
+  "expression": "a sly lopsided grin, one brow raised",
+  "face": "a Polynesian islander face, warm tanned skin, broad high cheekbones, a broad soft nose, full laughing lips, bright hazel eyes under thick straight brows, a dimple in one cheek; wavy honey-brown hair loose to the waist, strung here and there with small white shell beads",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; warm tanned bare shoulders, midriff and legs",
   "mark": "",
-  "heightCm": 166,
-  "clothingFamily": "revealing",
-  "clothingSubtype": "open-back halter gown",
-  "clothes": "electric-violet satin halter gown open to the waist at the back, long skirt with a teal ruffled hem slit to mid-thigh, lemon shell-bead belt",
+  "heightCm": 163,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "wrap crop top with short sarong",
+  "clothes": "lilac cloth wrap top crossed over the bust and tied at the back with tangerine cord, bare shoulders and midriff, a short storm-grey sarong knotted low at one hip over fitted storm-grey shorts, a tangerine-fringed hem, bare feet with shell anklets",
   "palette": [
    [
-    "electric violet",
-    "#7a3ae0"
+    "storm cloud",
+    "#5f6878"
    ],
    [
-    "lemon",
-    "#f5e050"
+    "lilac flash",
+    "#c3aef0"
    ],
    [
-    "teal",
-    "#1f7a7a"
+    "tangerine",
+    "#f29234"
    ]
   ],
-  "kit": "a pair of carved shell rattles that spark with lightning on every note",
-  "variant": "rattle-and-song lightning",
-  "work": "artistry: singing for the camp and the tavern crowd",
+  "kit": "stacked shell-bead bracelets on both wrists, small lilac sparks jumping between the shells",
+  "variant": "shell-bead bracelets",
+  "work": "Crafting: twists coconut-fibre rope in the workshop",
   "heritage": "beach",
   "skin": "tanned",
   "dress": "southern"

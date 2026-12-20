@@ -82,39 +82,39 @@
   "group": "doctor",
   "job": "Doctor (work skill)",
   "id": "doctor-3",
-  "name": "Tribal bonesetter",
-  "archetypeFamily": "onee-san",
-  "twist": "A warm, steady Tribal bonesetter who resets limbs and teases her patients gently through the pain.",
-  "personality": "warm, steady, teasing, capable, protective",
-  "expression": "a knowing half-smile, calm eyes",
-  "face": "a Tribal face, deep brown skin, long locs tied back with bone beads, dark almond eyes, high wide cheekbones, a broad nose, full lips",
-  "body": "athletic",
-  "bodyText": "toned, sporty muscle, firm brown shoulders, strong arms and thighs",
+  "name": "Tribal wound healer",
+  "archetypeFamily": "sweetheart",
+  "twist": "A gentle Tribal wound healer who stitches deep cuts with thorn needles and soothes every patient kindly.",
+  "personality": "gentle, patient, devoted, soft-spoken, steady",
+  "expression": "a soft warm smile, kind lowered eyes",
+  "face": "a Tribal face, deep brown skin, long thick braids wound up into a high crown ringed with copper cuffs, dark brown eyes under soft straight brows, a broad soft nose, full lips, high rounded cheekbones, small copper hoop earrings",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs; deep brown bare shoulders, arms and calves",
   "mark": "",
-  "heightCm": 176,
+  "heightCm": 171,
   "clothingFamily": "skintight",
-  "clothingSubtype": "wrapped hide dress",
-  "clothes": "a close buckskin hide dress wrapped from bust to knee, crossed with forest-green cloth bindings, a bone-bead belt at the waist, bare arms, bound calves",
+  "clothingSubtype": "laced hide wrap dress",
+  "clothes": "copper-brown soft hide wrap dress fitted close from bust to just below the knee, laced up the back with deep wine cord, shoulders and arms bare, a collar of bone beads and pale sage glass beads at the throat, wine cord anklets, bare feet",
   "palette": [
    [
-    "buckskin",
-    "#c4a079"
+    "copper",
+    "#9a5530"
    ],
    [
-    "forest",
-    "#2f5a3a"
+    "pale sage",
+    "#b8d4b4"
    ],
    [
-    "bone",
-    "#ede4cf"
+    "deep wine",
+    "#5a1e33"
    ]
   ],
-  "kit": "a bundle of bark splints, rawhide strapping and a herb pouch",
-  "variant": "bark splints",
-  "work": "Doctor: sets bones and splints limbs in the infirmary",
+  "kit": "a bone case of long thorn needles with sinew thread and a stoppered gourd of green herb wash",
+  "variant": "thorn needles and herb gourd",
+  "work": "Doctor: stitches and washes wounds in the infirmary",
   "heritage": "tribal",
   "skin": "brown",
-  "dress": "southern"
+  "dress": "wolfkin"
  },
  {
   "kind": "merc",
@@ -160,38 +160,38 @@
   "group": "doctor",
   "job": "Doctor (work skill)",
   "id": "doctor-5",
-  "name": "Mediterranean battlefield surgeon",
-  "archetypeFamily": "ruthless pragmatist",
-  "twist": "A cold Mediterranean field surgeon who saves whom she can and spends no words on comfort.",
-  "personality": "cold, decisive, precise, unsentimental",
-  "expression": "a level stare, lips pressed flat",
-  "face": "a Mediterranean face, light olive skin, straight black hair to the jaw with a blunt fringe, narrow grey eyes, a straight high-bridged nose, sharp cheekbones",
-  "body": "slender",
-  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, light olive neck and hands",
+  "name": "Mediterranean barber-surgeon",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A reluctant Mediterranean barber-surgeon who never wanted the infirmary yet steadies every hand when it counts.",
+  "personality": "reluctant, dry, capable, calm under pressure, quietly kind",
+  "expression": "a weary half-frown, steady grey eyes",
+  "face": "a Mediterranean face, light olive skin, short dark-brown curls cropped close at the nape and tousled on top, clear grey eyes under straight dark brows, a high-bridged nose, a firm square jaw, a small beauty mark under one eye",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, strong thighs; light olive forearms bare under tied-back sleeves",
   "mark": "",
-  "heightCm": 174,
-  "clothingFamily": "skintight",
-  "clothingSubtype": "fitted Norse apron-dress",
-  "clothes": "a wine-red wool Norse apron-dress cut close from bust to calf, pinned at both shoulders with pewter oval brooches, over a fitted pale-blue linen underdress with long tight sleeves, a pewter-grey leather belt, long pewter-grey gloves, soft leather boots",
+  "heightCm": 173,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "loose robe with short hooded cape",
+  "clothes": "loose ankle-length dove-grey linen robe with wide sleeves tied back above the elbows by lemon-yellow cords, a short hooded plum wool cape over the shoulders closed with a plain brass clasp, a plain lemon-yellow sash at the waist, soft grey leather boots",
   "palette": [
    [
-    "wine",
-    "#722f37"
+    "dove grey",
+    "#bcb8b1"
    ],
    [
-    "pewter",
-    "#8a8d91"
+    "plum wine",
+    "#5e2a46"
    ],
    [
-    "pale blue",
-    "#bcd4e6"
+    "lemon peel",
+    "#e9d55a"
    ]
   ],
-  "kit": "a leather roll of brass cautery irons and a tourniquet",
-  "variant": "cautery irons",
-  "work": "Doctor: operates on the badly wounded in the infirmary",
+  "kit": "a rolled leather surgeon's kit of steel lancets and a small iron bone saw",
+  "variant": "surgeon's roll and bone saw",
+  "work": "Doctor: sets bones and treats the wounded in the infirmary",
   "heritage": "mediterranean",
   "skin": "olive",
-  "dress": "northern"
+  "dress": "southern"
  }
 ]

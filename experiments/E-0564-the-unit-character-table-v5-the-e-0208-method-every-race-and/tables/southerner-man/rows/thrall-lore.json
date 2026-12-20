@@ -52,48 +52,49 @@
   "group": "thrall-lore",
   "job": "Lore (top skill of a thrall)",
   "id": "thrall-lore-2",
-  "name": "Indian court astronomer thrall",
-  "archetypeFamily": "genius scientist",
-  "twist": "A brilliant Indian astronomer who charts the stars all night and forgets everything else.",
-  "personality": "brilliant, absorbed, restless, intense",
-  "expression": "a distant, fascinated stare",
-  "face": "an Indian face, fair skin, messy black hair falling over the brow, bright dark eyes behind wire-rimmed round spectacles, a fine straight nose, a narrow jaw, faint shadows under the eyes",
+  "name": "Indian court-archivist thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sour Indian court archivist who scoffs at the old chronicles yet copies every page flawlessly.",
+  "personality": "sour, sardonic, weary, meticulous",
+  "expression": "a dry, tired half-smile under half-lidded eyes",
+  "face": "an Indian face, fair wheat-toned skin, shoulder-length straight black hair tucked behind his ears, a thin black moustache, sharp narrow black eyes under straight brows, a high-bridged nose, hollow cheeks, a narrow pointed chin",
   "body": "lean",
-  "bodyText": "a lean, long-limbed build, fair skin over a flat stomach and slim arms",
+  "bodyText": "a lean, wiry build, long fair wheat-toned arms, narrow shoulders with light defined muscle, a flat hard stomach",
   "mark": "",
-  "heightCm": 178,
+  "heightCm": 176,
   "bulge": "none",
-  "clothingFamily": "non-revealing, plain",
-  "clothingSubtype": "robe",
-  "clothes": "a loose faded-indigo scholar's wrap-coat tied at the side to the shins, ink-stained wide sleeves, frayed hem, loose black trousers",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an ink-stained grey cotton wrap tunic crossed over the chest and bound close at the waist with an undyed cotton cord, sleeves pushed to the elbow and blotched with ink, narrow undyed cotton trousers to the ankle, bare feet",
   "palette": [
    [
-    "faded indigo",
-    "#3e4876"
+    "ink-stained grey",
+    "#6c6a6a"
    ],
    [
-    "ink black",
-    "#26262b"
+    "undyed cotton",
+    "#cfc5ad"
    ],
    [
-    "star silver",
-    "#bdbdb8"
+    "red thread",
+    "#a43c35"
    ]
   ],
-  "kit": "a brass astrolabe",
-  "variant": "brass astrolabe",
-  "work": "Lore: scribe, copying star tables and calendars",
+  "kit": "a bundle of palm-leaf manuscripts tied with cord, marked only with fine ink strokes, and a reed pen",
+  "variant": "palm-leaf manuscripts and reed pen",
+  "work": "Lore: copying and filing the company's records as camp scribe",
   "heritage": "indian",
   "skin": "fair",
   "dress": "southern",
-  "disposition": "Obsessive",
-  "before": "A temple astronomer who charted the monsoon stars",
-  "clothesKind": "worn-out",
-  "ragsCut": "",
+  "disposition": "Resigned",
+  "before": "A court archivist who copied royal chronicles",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
   "restraintWeight": "light",
-  "restraint": "Rough dark iron ankle irons, one on his left ankle and one on his right, with no chain between them.",
-  "jobPiece": "brass astrolabe",
-  "keepsake": ""
+  "restraint": "A rough dark iron ankle iron closes round his left ankle and another round his right ankle, with no chain between them.",
+  "jobPiece": "bundle of palm-leaf manuscripts and reed pen",
+  "keepsake": "a faded red thread bracelet on his left wrist",
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",
@@ -149,48 +150,49 @@
   "group": "thrall-lore",
   "job": "Lore (top skill of a thrall)",
   "id": "thrall-lore-4",
-  "name": "Island navigator's apprentice thrall",
-  "archetypeFamily": "earnest rookie",
-  "twist": "An earnest Island navigator's apprentice who copies star charts and proudly finishes each one.",
-  "personality": "earnest, eager, diligent, proud",
-  "expression": "a bright, hopeful grin",
-  "face": "a Polynesian islander face, warm brown skin, shoulder-length wavy black hair tied back under a sea-blue cloth headband, eager brown eyes, a broad soft nose, full lips",
-  "body": "hunk",
-  "bodyText": "a broad young hunk build, warm brown skin on strong bare shoulders and arms",
+  "name": "Island chief's-herald thrall",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A faithful Island chief's herald who keeps his lord's lineage chants and recites them word for word.",
+  "personality": "faithful, earnest, dignified, warm",
+  "expression": "an earnest, steady gaze with a soft, proud smile",
+  "face": "an Island Polynesian face, warm brown skin, thick wavy black hair to the shoulders held back by a woven pandanus band, clean-shaven, earnest warm brown eyes, a strong straight nose, high wide cheekbones, full lips",
+  "body": "bara",
+  "bodyText": "a huge, heavily sculpted build, a broad brown chest, hard ridged abs, thick rounded shoulders and powerful arms and thighs",
   "mark": "",
-  "heightCm": 180,
+  "heightCm": 186,
   "bulge": "none",
-  "clothingFamily": "",
-  "clothingSubtype": "covered",
-  "clothes": "a long sleeveless sailcloth smock to the shins, split at the sides over loose rolled trousers, rope belt, bare arms",
+  "clothingFamily": "costume",
+  "clothingSubtype": "herald's feather cape",
+  "clothes": "a faded red-feather herald's cape falling to the hips, frayed and patchy, tied at the throat and open over his bare chest; a short tapa-brown bark-cloth wrap knotted at one hip, its stamped patterns worn pale; bare legs and feet",
   "palette": [
    [
-    "sailcloth",
-    "#c8bc9f"
+    "faded feather red",
+    "#a14a3e"
    ],
    [
-    "rope",
-    "#a68f66"
+    "tapa brown",
+    "#8a6a4a"
    ],
    [
-    "sea blue",
-    "#4f7591"
+    "bone",
+    "#ddd3bd"
    ]
   ],
-  "kit": "a rolled star chart",
-  "variant": "rolled star chart",
-  "work": "Lore: scribe, copying sea and star charts",
+  "kit": "a short carved wooden herald's staff covered in carved figures and topped with a bone finial",
+  "variant": "carved herald's staff",
+  "work": "Lore: curator of the company's trophies and keeper of its records",
   "heritage": "beach",
   "skin": "brown",
   "dress": "southern",
-  "disposition": "Earnest worker",
-  "before": "A navigator's apprentice on a voyaging canoe",
-  "clothesKind": "rags",
-  "ragsCut": "covered",
+  "disposition": "Devoted",
+  "before": "A chief's herald who chanted the royal lineage",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "rolled star chart",
-  "keepsake": ""
+  "jobPiece": "short carved herald's staff",
+  "keepsake": "a carved whale-tooth pendant on a cord",
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",

@@ -4,45 +4,45 @@
   "group": "thrall-lore",
   "job": "Lore (top skill of a thrall)",
   "id": "thrall-lore-1",
-  "name": "Catkin legend-keeper thrall",
-  "archetypeFamily": "ancient sage",
-  "twist": "A serene catkin keeper of legends who remembers every old tale and shares them freely.",
-  "personality": "serene, wise, generous, patient",
-  "expression": "a soft, knowing smile with calm half-lowered eyes",
-  "face": "an elegant, ageless adult blue-pointed house cat face, pale ivory fur with a smoky blue-grey mask over the slim muzzle and blue-grey ears, very long silver hair growing out of his crown fur and loosely tied low behind his back, loose strands beside the cheeks, gentle blue eyes, long white whiskers",
+  "name": "Catkin archive-scribe thrall",
+  "archetypeFamily": "brainwashed",
+  "twist": "A calm catkin archive scribe, conditioned long ago, who copies every page with a fixed smile.",
+  "personality": "calm, obedient, precise, distant, polite",
+  "expression": "a fixed, serene smile with glassy, unblinking eyes",
+  "face": "a slim, handsome adult pointed cat face, short cream fur with dark brown points on the ears, mask and muzzle, a narrow straight nose, high fine cheekbones, a neat pointed chin, tall upright dark brown ears, wide pale blue eyes with a faraway look, fine brows; short sleek cream fur over his crown, no head hair",
   "body": "lean",
-  "bodyText": "tall lean furry build, light wiry muscle, long neck and graceful hands, pale ivory fur with a cream chest, blue-grey forearms, feet and tail",
+  "bodyText": "lean furry build, long light muscle, a flat cream furry chest and belly, slim dark brown hands and feet, a long slender dark brown tail",
   "mark": "",
   "heightCm": 178,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a long wide-sleeved birch-brown robe of overlapping patched panels, some of them cream, crossed loosely at the collarbones and falling to the ankles, with a long knotted cream fringe along the hem and sleeves",
+  "clothes": "a plain long ash-white linen shift falling to the shins, loose and closed at the neck, its long sleeves stained ink grey from wrist to elbow, gathered at the waist by a thin grey cord; faded sky-blue cloth wraps round the ankles; bare dark brown feet",
   "palette": [
    [
-    "birch brown",
-    "#9b8163"
+    "ash white",
+    "#d0cbbd"
    ],
    [
-    "cream",
-    "#d6caa9"
+    "ink grey",
+    "#545660"
    ],
    [
-    "faded turquoise",
-    "#6b9691"
+    "faded sky",
+    "#8aa0b0"
    ]
   ],
-  "kit": "a bundle of smooth wooden tale sticks carved with small animals and waves, tied with cord",
-  "variant": "tale sticks",
-  "work": "Lore: curator who keeps the old legends and tells them in the museum",
-  "disposition": "Serene",
-  "before": "A legend keeper for a wandering hill people",
+  "kit": "a white goose quill and a neat stack of blank pages",
+  "variant": "quill and blank pages",
+  "work": "Lore: scribe, copies old books and records page by page in the archive",
+  "disposition": "Brainwashed",
+  "before": "A copyist in a noble house's archive",
   "clothesKind": "rags",
   "ragsCut": "covered",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "a bundle of carved wooden tale sticks",
-  "keepsake": "a string of faded turquoise beads round his neck"
+  "jobPiece": "a stack of blank pages and a quill",
+  "keepsake": ""
  },
  {
   "kind": "thrall",
@@ -94,46 +94,46 @@
   "group": "thrall-lore",
   "job": "Lore (top skill of a thrall)",
   "id": "thrall-lore-3",
-  "name": "Catkin barkeep thrall",
-  "archetypeFamily": "lazy slacker",
-  "twist": "An unhurried catkin barkeep who leans on his counter and lets every problem pass by.",
-  "personality": "easy-going, lazy, good-humoured, unshakeable",
-  "expression": "a sleepy, contented half-smile with heavy eyelids",
-  "face": "a wide, good-looking adult ginger cat face, bright orange fur with broad darker orange stripes, full cheek ruffs, a cream muzzle and chin, short sleek fur over his crown and no head hair, sleepy gold eyes under heavy lids, a blunt pink nose",
-  "body": "musclegut",
-  "bodyText": "musclegut furry build, big muscles with a big round belly, thick forearms and a broad back, bright orange fur with wide darker stripes, cream chest and belly, a plump striped tail",
+  "name": "Catkin rebel-poet thrall",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A fiery catkin rebel poet who writes forbidden verses and glares down every censor.",
+  "personality": "fiery, proud, defiant, passionate, loyal",
+  "expression": "a fierce glare with bared fangs",
+  "face": "a bold, handsome adult lion face, tawny fur, a cream muzzle and chin, a broad dark nose, a heavy brow, a strong square jaw, strong white fangs, burning gold eyes under thick dark brows; a thick dark-brown mane growing out of his crown fur and falling past his shoulders, rounded ears standing clear of it",
+  "body": "bara",
+  "bodyText": "huge bara furry build, broad shoulders, thick arms, a broad cream furry chest and sculpted abs, tawny fur down the arms and flanks, a long tail with a dark-brown tuft",
   "mark": "",
-  "heightCm": 184,
+  "heightCm": 192,
   "bulge": "large",
-  "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "a shirt straining over the arms and belly",
-  "clothes": "a worn faded-teal barkeep's shirt with thin cherry-red stripes, stretched tight over his arms and round belly, its top two buttons missing, rolled to the elbows and tucked in at the waist, with snug tan wool trousers patched at one knee, a plain cloth belt with nothing hanging from it, and scuffed brown shoes",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a torn ink-black poet's shirt with full sleeves, ripped open to the waist over his bare cream furry chest and abs, its frayed tails tucked in at the sides; fitted faded-ochre breeches, patched at one knee, on a worn black belt with nothing hanging from it; scuffed black boots",
   "palette": [
    [
-    "faded teal",
-    "#55817f"
+    "ink black",
+    "#3a383d"
    ],
    [
-    "tan",
-    "#ae9169"
+    "faded ochre",
+    "#a8864e"
    ],
    [
-    "cherry red",
-    "#9a4a48"
+    "rebel red",
+    "#9a4440"
    ]
   ],
-  "kit": "a big round-bellied clay beer jug",
-  "variant": "clay beer jug",
-  "work": "Lore: barkeep who pours the beer and hears the news in the tavern",
-  "disposition": "Unruffled",
-  "before": "A barkeep at a quiet harbour tavern",
+  "kit": "a long black goose-quill pen",
+  "variant": "goose-quill pen",
+  "work": "Lore: scribe, writes out the camp's letters and records",
+  "disposition": "Defiant",
+  "before": "A city poet jailed for forbidden verses",
   "clothesKind": "worn-out",
   "ragsCut": "",
-  "restraintWeight": "light",
-  "restraint": "He wears a thin rough iron cuff on each wrist, with no chain between them.",
-  "jobPiece": "a clay beer jug",
-  "keepsake": "",
-  "lowerGarment": "snug tan wool trousers patched at one knee"
+  "restraintWeight": "heavy",
+  "restraint": "An iron-banded wooden neck-and-wrist stock locks round his neck and both wrists before his straining chest, and a rough dark iron fetter on each ankle is joined to the other by a short chain.",
+  "jobPiece": "a long black goose-quill pen",
+  "keepsake": "a faded red ribbon tied round one forearm",
+  "lowerGarment": "fitted faded-ochre breeches"
  },
  {
   "kind": "thrall",

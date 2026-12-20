@@ -121,39 +121,39 @@
   "group": "smithing",
   "job": "Smithing (work skill)",
   "id": "smithing-4",
-  "name": "European plough and cradle smith",
-  "archetypeFamily": "gentle giant",
-  "twist": "A big, gentle European who forges ploughs and cradles and hums softly beside the fire.",
-  "personality": "gentle, strong, patient, motherly",
-  "expression": "a soft, contented smile with kind eyes",
-  "face": "a European face with rosy fair skin, full round cheeks, a broad soft nose and a wide, gentle mouth, a grown woman's faint smile lines at the eyes; kind brown eyes under soft brows; honey-brown hair in two thick plaits hanging over her shoulders, tied with green wool",
-  "body": "thick",
-  "bodyText": "very tall, heavy-set and soft, with a full bust, a round belly, broad hips and thighs, wide shoulders and big strong arms; rosy fair skin on her forearms and throat",
+  "name": "European mail armourer",
+  "archetypeFamily": "tomboy",
+  "twist": "An easy-going European armourer who rivets mail shirts beside the soldiers and jokes like one of them.",
+  "personality": "easy-going, friendly, blunt, hardworking, good-humoured",
+  "expression": "a crooked lopsided grin, one brow raised",
+  "face": "a European face, an adult woman's heart-shaped face with fair skin warmed pink at the cheeks, a snub nose, a firm rounded chin and a crooked grin that lifts one corner of her mouth; bright blue eyes under thick, straight dark-gold brows; dark gold hair in a short tousled crop to the jaw, with a choppy heavy fringe falling to the brows; small iron stud earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, firm forearms and shoulders from the work, fair skin",
   "mark": "",
-  "heightCm": 180,
-  "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "stretched work shirt with a full skirt",
-  "clothes": "a red flannel work shirt stretched snugly over her arms and round belly, sleeves rolled to the elbow and the collar open at the throat; a very wide oat-coloured leather apron belt buckled at the waist; a heavy meadow-green wool skirt to mid-calf, thick oat-coloured stockings and stout leather clogs",
+  "heightCm": 168,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "armourer's riveted jerkin over rolled shirtsleeves",
+  "clothes": "a close-fitting forge-slate leather armourer's jerkin, sleeveless and cut to the hip, laced tight down both sides and studded over the shoulders and front with heavy brass rivets in orcish rows, worn over an ox-red linen shirt open at the collar with the sleeves rolled above the elbows; snug forge-slate leather breeches, a broad ox-red leather belt with blackened iron rings and a rivet-brass buckle, thick slate leather wrist cuffs, and heavy iron-capped riveted boots to the shin",
   "palette": [
    [
-    "flannel red",
-    "#c4453c"
+    "forge slate",
+    "#4a5661"
    ],
    [
-    "oat",
-    "#e9d5a4"
+    "rivet brass",
+    "#c49a3c"
    ],
    [
-    "meadow green",
-    "#3f7a45"
+    "ox red",
+    "#8e2f2f"
    ]
   ],
-  "kit": "a great two-handed sledgehammer with a long ash handle and a curved iron ploughshare",
-  "variant": "two-handed sledge",
-  "work": "Smithing: forges ploughshares, iron cradles and farm tools at the forge",
+  "kit": "a pair of iron mail riveting pliers, a small riveting hammer and a half-finished mail shirt of linked iron rings",
+  "variant": "riveting pliers",
+  "work": "Smithing: rivets and mends mail shirts in the armoury",
   "heritage": "european",
   "skin": "fair",
-  "dress": "western"
+  "dress": "orcish"
  },
  {
   "kind": "merc",

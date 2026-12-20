@@ -48,43 +48,43 @@
   "group": "thrall-intimidation",
   "job": "Intimidation (top skill of a thrall)",
   "id": "thrall-intimidation-2",
-  "name": "Dragonkin city-gate guard thrall",
-  "archetypeFamily": "scary softie",
-  "twist": "A frightening dragonkin city-gate guard who growls at newcomers and gives them her own blanket.",
-  "personality": "gruff, enduring, protective, secretly kind",
-  "expression": "a heavy scowl with a hint of worry in the eyes",
-  "face": "a strong, handsome adult face with tan skin, a square jaw, a broad nose and thick dark brows; glaring amber eyes; a bold scar of three claw marks running from brow to cheek; a rough-cropped dark grey shag falling to the neck; thick chipped ram horns curling beside the ears; a small fang showing at the lip",
-  "body": "curvy",
-  "bodyText": "a sturdy hourglass figure with a full bust, a clear waist, round hips and firm arms; tan skin, ash-grey scales on the forearms, a heavy ash-grey scaled tail",
-  "mark": "face scar: three claw marks from brow to cheek",
-  "heightCm": 172,
+  "name": "Dragonkin mutineer-captain thrall",
+  "archetypeFamily": "born leader",
+  "twist": "A commanding dragonkin, once a mutineer captain, who trains new pit fighters and keeps every one standing.",
+  "personality": "commanding, proud, fierce, protective",
+  "expression": "a hard, furious glare with her jaw set",
+  "face": "an adult dragonkin woman's strong, broad-cheeked face with deep brown skin, a square jaw, a broad straight nose and a wide firm mouth, one upper fang broken short; fierce green eyes with slit pupils under heavy straight brows; thick black hair with sun-bleached copper ends in a rough shoulder-length shag pushed back from the brow; forked back-swept horns in dark copper; a few copper scales at the temples",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm broad shoulders, strong arms and strong thighs; deep brown skin, copper scales along the forearms, a heavy copper-scaled tail",
+  "mark": "fang: one upper fang broken short",
+  "heightCm": 178,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a sleeveless bark-brown sackcloth tunic with rough hide patches, its neck torn wide to show cleavage above dirty-sand cloth chest bindings, a broad studded hide belt, a faded forest-green trouser-skirt split to mid-thigh on both sides, and worn flat ankle boots",
+  "clothes": "a sleeveless salt-stained sailcloth shirt torn open to the sternum over a tight-wrapped sailcloth chest band, bare arms and a deep neckline, a knotted rope belt, faded tar-black canvas sailor's trousers rolled to the calf, a washed sea-red rag tied round one wrist, bare feet",
   "palette": [
    [
-    "bark brown",
-    "#6e5643"
+    "salt sailcloth",
+    "#cbbf9f"
    ],
    [
-    "faded forest",
-    "#65735c"
+    "faded tar",
+    "#4e4a45"
    ],
    [
-    "dirty sand",
-    "#b8a583"
+    "washed sea red",
+    "#9a5a4f"
    ]
   ],
-  "kit": "a heavy knotted wooden cudgel with a cord-wrapped grip",
-  "variant": "wooden cudgel",
-  "work": "Intimidation: trains new captives in the Training Pit and keeps fights from starting",
-  "disposition": "Enduring",
-  "before": "A night guard at a city gate",
+  "kit": "a rope-bound wooden practice sword",
+  "variant": "rope-bound practice sword",
+  "work": "Intimidation: trains new fighters in the Training Pit",
+  "disposition": "Defiant",
+  "before": "A ship's mate who led a mutiny and took command",
   "clothesKind": "rags",
   "ragsCut": "open",
-  "restraintWeight": "middle",
-  "restraint": "A heavy dark iron cuff on each wrist, joined by a short chain, and a broad flat iron collar, its front smooth and plain all the way round.",
-  "jobPiece": "a heavy wooden cudgel",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron cross-chain runs over her right shoulder and under her left arm, pulled taut across her chest; a broad flat iron collar sits at her throat, its front smooth and plain all the way round; rough iron fetters close round each ankle, joined by a short chain.",
+  "jobPiece": "a rope-bound wooden practice sword",
   "keepsake": ""
  },
  {
@@ -136,44 +136,44 @@
   "group": "thrall-intimidation",
   "job": "Intimidation (top skill of a thrall)",
   "id": "thrall-intimidation-4",
-  "name": "Dragonkin prison-confessor thrall",
-  "archetypeFamily": "mysterious",
-  "twist": "An unreadable dragonkin who once heard prisoners' confessions and lets her patient silence do the work.",
-  "personality": "patient, unreadable, calm, observant",
-  "expression": "a still, quiet gaze with the faintest closed-lip smile",
-  "face": "a fine-boned, ageless adult face with smooth ash-grey skin, a long narrow nose, hollow cheeks and pale mauve lips; faintly luminous white-blue eyes with long pale lashes; very pale lilac hair, loose and floor-length; narrow crescent-moon horns in smoky silver; tiny grey scales along the cheekbones",
-  "body": "slender",
-  "bodyText": "a tall, willowy build with long legs, a narrow waist and light muscle; smooth ash-grey skin, smoke-grey scales on the collarbones and the backs of the hands, a slim smoky grey scaled tail",
+  "name": "Dragonkin camp-sergeant thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grim dragonkin war-camp veteran who keeps the thrall pens in order and never speaks of battle.",
+  "personality": "grim, steady, quiet, dutiful",
+  "expression": "a tired, level stare with a closed mouth",
+  "face": "an adult dragonkin woman's square-jawed face with pale freckled skin, a small cleft in the chin, a straight short nose and a full, unsmiling mouth; tired steel-blue eyes with slit pupils under low dark brows; dark brown hair cut short to the nape in a soldier's crop, a longer fringe swept to one side; short broad slate horns; ash-grey scales along the cheekbones",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and solid shoulders; pale freckled skin, ash-grey scales on the upper arms, a dark grey-scaled tail",
   "mark": "",
-  "heightCm": 177,
+  "heightCm": 170,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a loose dusk-violet sackcloth gown with a deep fog-grey cowl, its hood resting back on the shoulders, wide sleeves falling to the fingertips, dull silver-grey mending stitches down the front, and a frayed hem trailing behind bare feet",
+  "clothes": "a patched army-grey wool undercoat cut down to the knee, buttoned high and belted snug at the waist with a faded moss cloth belt, its buttons mostly missing and its sleeves rolled to the forearm, bare calves and grey cloth foot wraps; fully covered from throat to knee",
   "palette": [
    [
-    "dusk violet",
-    "#625870"
+    "army grey",
+    "#7e7f7a"
    ],
    [
-    "fog grey",
-    "#a19ea2"
+    "faded moss",
+    "#6b7559"
    ],
    [
-    "dull silver",
-    "#8a8c90"
+    "old brass",
+    "#a48a52"
    ]
   ],
-  "kit": "a shuttered iron lantern with a thin line of pale light",
-  "variant": "shuttered lantern",
-  "work": "Intimidation: questions stubborn captives for the thrall master",
-  "disposition": "Unruffled",
-  "before": "A listener who heard condemned prisoners' confessions",
+  "kit": "a wooden tally board marked with strokes",
+  "variant": "wooden tally board",
+  "work": "Intimidation: thrall master, keeps the thrall pens in order",
+  "disposition": "Enduring",
+  "before": "A quartermaster sergeant in a frontier war camp",
   "clothesKind": "rags",
-  "ragsCut": "covered",
+  "ragsCut": "fitted",
   "restraintWeight": "light",
-  "restraint": "A thin hammered iron collar round her neck, its front smooth and plain all the way round.",
-  "jobPiece": "a shuttered iron lantern",
-  "keepsake": ""
+  "restraint": "A single hinged iron collar sits round her throat, its front smooth and plain all the way round.",
+  "jobPiece": "a wooden tally board marked with strokes",
+  "keepsake": "a dented brass regimental button on a cord"
  },
  {
   "kind": "thrall",

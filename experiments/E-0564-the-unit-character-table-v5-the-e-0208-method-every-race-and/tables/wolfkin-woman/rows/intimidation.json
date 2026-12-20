@@ -4,144 +4,144 @@
   "group": "intimidation",
   "job": "Intimidation (work skill)",
   "id": "intimidation-1",
-  "name": "Wolfkin velvet thrall mistress",
-  "archetypeFamily": "onee-san",
-  "twist": "A velvet-voiced wolfkin thrall mistress who smiles kindly, pours tea and expects to be obeyed.",
-  "personality": "warm, teasing, patient, commanding",
-  "expression": "a kind, knowing smile under half-lowered lashes",
-  "face": "creamy fair skin, a soft oval adult face with full rose lips and a rounded chin, warm amber wolf eyes with long lashes, long wavy dark-chocolate hair swept over one shoulder, tall chocolate-brown wolf ears with cream inner fur",
+  "name": "Wolfkin arena champion trainer",
+  "archetypeFamily": "rival",
+  "twist": "A fiercely competitive wolfkin former arena champion who trains gladiators hard to beat one rival school.",
+  "personality": "competitive, proud, demanding, loyal to her fighters",
+  "expression": "a hard, challenging stare with one corner of the mouth raised",
+  "face": "a strong, handsome adult face with light olive skin, high cheekbones, a firm square chin, a straight Roman-bridged nose and dark straight brows; her left eye scarred half-closed under a pale healed line, the right a clear steel-grey; dark auburn hair in one thick braid laid over the shoulder, short loose strands at the temples; reddish-brown wolf ears",
   "body": "voluptuous",
-  "bodyText": "creamy smooth skin, a very full bust, a soft waist, wide hips and soft strong thighs, a thick chocolate-brown wolf tail",
-  "mark": "",
-  "heightCm": 172,
-  "clothingFamily": "revealing",
-  "clothingSubtype": "plunging coat-dress clasped at the waist",
-  "clothes": "a long-sleeved dusk-rose velvet coat-dress with a high collar, fastened only at the waist by one large honey-gold clasp, plunging open above it over a lined smoke-blue silk inner neckline that shows cleavage, and parting below it over a narrow ankle-length smoke-blue silk skirt, honey-gold embroidery along every edge, deep turned-back cuffs, rose velvet heeled shoes",
+  "bodyText": "a very full bust, wide hips and soft strong thighs over solid shoulders and powerful arms; light olive skin; a thick reddish-brown wolf tail",
+  "mark": "eye: left eye scarred half-closed under a pale healed line",
+  "heightCm": 174,
+  "clothingFamily": "armored",
+  "clothingSubtype": "gladiator manica and strap harness",
+  "clothes": "a polished steel shoulder pauldron and segmented arm guard on the right arm, deep-wine leather straps crossing the chest over a fitted laurel-green leather breastband, a wide steel-studded belt, a short war skirt of deep-wine leather strips over fitted laurel shorts, steel greaves and laced sandals; the left arm, midriff and thighs bare",
   "palette": [
    [
-    "dusk rose",
-    "#af4b64"
+    "polished steel",
+    "#b8bec6"
    ],
    [
-    "honey gold",
-    "#e1a046"
+    "laurel",
+    "#5d8f3a"
    ],
    [
-    "smoke blue",
-    "#788ca5"
+    "deep wine",
+    "#5a1630"
    ]
   ],
-  "kit": "a slim dark-wood cane with a round silver top, and a painted porcelain tea cup",
-  "variant": "silver-topped cane",
-  "work": "Intimidation: thrall master, teaching new thralls manners and obedience"
+  "kit": "a worn iron arena trident with a leather-wrapped shaft and a weighted fighter's net at her belt",
+  "variant": "arena trident",
+  "work": "Intimidation: trains the gladiators in the Training Pit"
  },
  {
   "kind": "merc",
   "group": "intimidation",
   "job": "Intimidation (work skill)",
   "id": "intimidation-2",
-  "name": "Wolfkin silent night warden",
-  "archetypeFamily": "kuudere",
-  "twist": "An expressionless wolfkin night warden whose quiet footsteps are enough to silence the whole cell block.",
-  "personality": "cold, quiet, exact, watchful",
-  "expression": "blank and level, lips closed, an unblinking stare",
-  "face": "very pale cool skin, a long fine-boned adult face with high cheekbones, a straight narrow nose and thin pale lips, cold grey eyes under straight ash brows, long straight ash-white hair parted in the centre and falling to the waist, slim upright ash-grey wolf ears",
+  "name": "Wolfkin iron-gate warden",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A grandiose wolfkin thrall master who names herself warden of the iron gates and rules with flair.",
+  "personality": "grandiose, theatrical, commanding, sure of herself",
+  "expression": "a grand, knowing smirk under half-lowered lids",
+  "face": "a sharp, elegant adult face with fair skin, a narrow pointed chin, a long straight nose, hollowed cheeks and dark winged brows; red-amber eyes lined in black; long glossy black hair in a sleek high ponytail with one crimson streak at the front; tall jet wolf ears",
   "body": "slender",
-  "bodyText": "pale skin, tall and willowy with long legs, a narrow waist and light muscle, a long sleek ash-grey wolf tail",
+  "bodyText": "tall and willowy with long legs, a narrow waist, straight shoulders and light muscle; fair skin; a long sleek jet wolf tail",
   "mark": "",
-  "heightCm": 177,
-  "clothingFamily": "skintight",
-  "clothingSubtype": "narrow floor-length cassock",
-  "clothes": "slate-blue wool warden's cassock cut narrow from throat to floor, a high stiff collar, one close row of small steel buttons down the front, long tight sleeves with black cuffs, a slim black belt with a steel buckle, black gloves and soft black boots",
+  "heightCm": 178,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "plunging coat-dress with open back",
+  "clothes": "a black-plum floor-length wool coat-dress with a tall verdigris-lined stand collar and verdigris buttons, plunging at the front to a boned crimson corset panel and cut low to bare the back, its flared skirt split at the front to mid-thigh over fitted black-plum breeches, long black gloves and tall black heeled boots",
   "palette": [
    [
-    "slate blue",
-    "#55637a"
+    "black plum",
+    "#2e1a2e"
    ],
    [
-    "steel",
-    "#a5adb3"
+    "verdigris",
+    "#5f9e8f"
    ],
    [
-    "black",
-    "#1f2024"
+    "crimson",
+    "#a01e32"
    ]
   ],
-  "kit": "a shoulder-high iron staff whose head is a ring hung with cell keys, and a small shuttered steel lantern",
-  "variant": "ring-headed key staff",
-  "work": "Intimidation: thrall master's night warden, keeping order among the thralls after dark"
+  "kit": "a long black warden's cane with a heavy verdigris-tinted iron head and a ring of large iron keys on her belt",
+  "variant": "iron-headed cane",
+  "work": "Intimidation: the thrall master, keeping order among the thralls"
  },
  {
   "kind": "merc",
   "group": "intimidation",
   "job": "Intimidation (work skill)",
   "id": "intimidation-3",
-  "name": "Wolfkin crimson thrall tamer",
-  "archetypeFamily": "lusty",
-  "twist": "A flushed, lusty wolfkin sadist who trains proud captives to kneel and delights in every gasp.",
-  "personality": "lusty, cruel, playful, confident, shameless",
-  "expression": "deeply flushed cheeks, a hungry half-open smile, heavy-lidded eyes",
-  "face": "light skin with a constant hot flush over the cheeks and nose, a heart-shaped adult face with sharp arched brows, glossy dark red lips and a small fang, heated pink-red eyes, blood-red hair pulled into a long high tail with loose strands at the temples, pointed black wolf ears",
-  "body": "voluptuous",
-  "bodyText": "light skin flushed pink at the shoulders, a very full bust, a cinched waist, wide hips and strong soft thighs, a glossy black wolf tail",
+  "name": "Wolfkin pit falls trainer",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, gentle wolfkin pit trainer who teaches new fighters to fall safely and never raises her voice.",
+  "personality": "gentle, patient, steady, protective",
+  "expression": "a calm, kind half-smile with soft eyes",
+  "face": "a broad, open adult face with deep warm brown skin, a wide square jaw, high full cheekbones, a broad nose and full lips; warm amber-brown eyes under thick level brows; thick black curls gathered in a round low puff at the nape; black wolf ears with a grey saddle",
+  "body": "thick",
+  "bodyText": "heavy-set and soft, broad strong shoulders, a round belly, broad hips and thick thighs; deep warm brown skin; a full black wolf tail with a grey saddle",
   "mark": "",
-  "heightCm": 168,
+  "heightCm": 180,
   "clothingFamily": "skintight",
-  "clothingSubtype": "strapped leather corset-dress",
-  "clothes": "dark blood-red leather corset-dress moulded close, black straps crossing the bodice and fastened with rose-gold rings, bare shoulders and arms, a short straight hem over black shorts, black thigh-high boots laced up the front in red, a black leather choker with a rose-gold clasp",
+  "clothingSubtype": "laced hide wrestling suit",
+  "clothes": "a sleeveless sky-blue hide wrestling suit with a high round neck, laced up both sides with mustard cord and cut at mid-thigh, thick forest-charcoal padded shoulder guards, mustard cloth wraps from ankle to knee and soft charcoal wrestling boots; arms and thighs bare",
   "palette": [
    [
-    "blood red",
-    "#8c1522"
+    "sky blue",
+    "#79a9d6"
    ],
    [
-    "black",
-    "#1a1518"
+    "mustard",
+    "#c9a02a"
    ],
    [
-    "rose gold",
-    "#d79a86"
+    "forest charcoal",
+    "#2e3a33"
    ]
   ],
-  "kit": "a long braided black leather riding crop with a rose-gold cap, and a coiled red leather leash",
-  "variant": "braided riding crop",
-  "work": "Intimidation: thrall master, breaking in the proudest new thralls"
+  "kit": "a long ash training staff padded at both ends with charcoal cloth",
+  "variant": "padded training staff",
+  "work": "Intimidation: the Training Pit's trainer, teaching new fighters to fall and grapple safely"
  },
  {
   "kind": "merc",
   "group": "intimidation",
   "job": "Intimidation (work skill)",
   "id": "intimidation-4",
-  "name": "Wolfkin iron-shouldered pit trainer",
-  "archetypeFamily": "scary softie",
-  "twist": "A fearsome wolfkin pit trainer who bellows at beginners and secretly bandages every scraped elbow herself.",
-  "personality": "loud, fierce, caring, protective",
-  "expression": "a fierce glare and a bared-fang scowl",
-  "face": "dark brown skin, a strong square-jawed adult face with a broad nose and full lips, heavy black brows drawn low over glaring yellow eyes, two large white lower and upper fangs showing, thick black dreadlocks tied up in a high bundle, broad shaggy black wolf ears",
+  "name": "Wolfkin drill-yard coach",
+  "archetypeFamily": "genki",
+  "twist": "A loud, tireless wolfkin fitness coach who runs the Training Pit drills with cheerful shouted encouragement.",
+  "personality": "loud, tireless, upbeat, encouraging",
+  "expression": "a wide open grin, mid-shout",
+  "face": "a bold adult face with golden-tan skin, a strong angled jaw, defined cheekbones, a short straight nose and a big wide mouth; hazel-gold eyes under thick dark brows; chestnut hair in two tight braids from the brow to the shoulder blades; chestnut wolf ears with dark tips",
   "body": "athletic",
-  "bodyText": "dark brown skin, firm broad shoulders, defined arms, a toned stomach and powerful thighs, a big bushy black wolf tail",
+  "bodyText": "toned, sporty muscle with firm shoulders, defined arms, a flat hard stomach and strong thighs; golden-tan skin; a bushy chestnut wolf tail with a dark tip",
   "mark": "",
-  "heightCm": 179,
-  "clothingFamily": "armored",
-  "clothingSubtype": "one-shouldered iron and mail",
-  "clothes": "one huge spiked iron shoulder guard strapped across the chest, a sleeveless iron mail half-vest over a dark moss quilted bodice, bare muscular arms, powder-pink cloth wraps round both wrists, a wide iron-studded belt, thick dark moss padded trousers with powder-pink stitching, heavy iron-capped boots",
+  "heightCm": 170,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cross-strapped bandeau and pleated kilt",
+  "clothes": "a sunflower-yellow bandeau with straps crossing over the shoulders and back, a short berry-purple pleated kilt edged in sea-glass over fitted berry shorts, sea-glass cloth wrist wraps and berry leather sandals laced to the calf; shoulders, midriff and legs bare",
   "palette": [
    [
-    "iron",
-    "#62666b"
+    "sunflower",
+    "#f6c23b"
    ],
    [
-    "dark moss",
-    "#454d2d"
+    "berry purple",
+    "#8a2b6e"
    ],
    [
-    "powder pink",
-    "#e9b9bd"
+    "sea-glass",
+    "#8fd0c0"
    ]
   ],
-  "kit": "a thick wooden training club with its head blunted in wrapped hide, and a small belt pouch of rolled bandages",
-  "variant": "hide-wrapped training club",
-  "work": "Intimidation: Training Pit trainer, toughening up new fighters"
+  "kit": "a pair of stitched leather training balls weighted with sand and a brass whistle on a cord",
+  "variant": "weighted leather training balls",
+  "work": "Intimidation: the Training Pit's trainer, running the fighters' drills"
  },
  {
   "kind": "merc",

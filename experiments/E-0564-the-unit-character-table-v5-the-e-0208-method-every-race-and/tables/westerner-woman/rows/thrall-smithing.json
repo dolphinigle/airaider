@@ -192,46 +192,46 @@
   "group": "thrall-smithing",
   "job": "Smithing (top skill of a thrall)",
   "id": "thrall-smithing-5",
-  "name": "Roman spearhead-smith thrall",
-  "archetypeFamily": "tough survivor",
-  "twist": "A hardy Roman spearhead smith who enjoys the fiercest heat and always takes the hardest shift.",
-  "personality": "hardy, tireless, determined, cheerful under strain, plain-spoken",
-  "expression": "a tight, satisfied grin, eyes steady and eager for more work",
-  "face": "a Roman face, adult and strong, fair skin bright with sweat, a bold high-bridged nose, a strong square chin, thick level brows, determined grey eyes, blunt-cut black hair tied in a stubby tail with short damp strands over the forehead",
-  "body": "athletic",
-  "bodyText": "fair skin with a sheen of sweat, toned hard muscle, broad firm shoulders, strong arms, a defined bare midriff, powerful thighs",
+  "name": "European locksmith thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A cold, exacting European locksmith who works without wasted motion and judges each key by whether it turns.",
+  "personality": "cold, exacting, precise, unsentimental",
+  "expression": "a flat, appraising stare, her mouth set in a thin straight line",
+  "face": "a European face, adult and finely cut, with pale fair skin, a narrow face with a high forehead, sharp high cheekbones, a small straight nose with a slightly lifted tip and a small firm mouth with a crisp upper lip; thin dark brows in a cool arch; straight glossy black hair pulled smooth from the brow into a tight low knot at the nape; cool blue-grey eyes",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light lean muscle in the forearms; pale fair skin on her neck, hands and the leg the skirt slit shows",
   "mark": "",
-  "heightCm": 177,
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "halter top with work breeches",
-  "clothes": "a cracked dark-teal hide halter guard tied at the neck and back, midriff and shoulders bare, low-slung soot-dark work breeches to the knee with a wide ember-brown buckled belt, one long scorched ember-brown hide glove on the left arm, heavy worn boots",
+  "heightCm": 173,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a soot-grey linen bodice wrapped crosswise from the throat to the hips and drawn tight around the body, collarless and high at the neck, its long sleeves bound flat at each wrist with frayed strips of faded wine cloth; a narrow dim-brass hemp cord knotted at the waist with nothing hanging from it; a straight soot-grey ankle skirt, frayed at the hem and singed in small spots, slit up one side to mid-thigh; worn flat cloth shoes; the long neck, the narrow waist and one leg through the slit show",
   "palette": [
    [
-    "dark teal",
-    "#37595c"
+    "soot grey",
+    "#5c5a58"
    ],
    [
-    "ember brown",
-    "#9a5d3a"
+    "dim brass",
+    "#9c8657"
    ],
    [
-    "soot",
-    "#403d3b"
+    "faded wine",
+    "#6f4048"
    ]
   ],
-  "kit": "a heavy long-handled sledgehammer with a square iron head",
-  "variant": "sledgehammer",
-  "work": "Smithing: hammers out spearheads and heavy bar iron at the forge and armoury",
-  "heritage": "roman",
-  "skin": "fair",
+  "kit": "a pair of slim iron tongs holding a half-filed iron key, and a small flat key file",
+  "variant": "half-filed key in tongs",
+  "work": "Smithing: forges and files locks and keys for the armoury's chests and doors",
+  "heritage": "european",
+  "skin": "pale fair",
   "dress": "western",
-  "disposition": "Masochistic",
-  "before": "A spearhead smith for a border garrison",
-  "clothesKind": "worn-out",
-  "ragsCut": "",
+  "disposition": "Cold",
+  "before": "Locksmith to a merchant guild's strongrooms",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
   "restraintWeight": "light",
-  "restraint": "She wears a broad, rough dark iron cuff on each wrist, the left one closed over her glove, with no chain between them.",
-  "jobPiece": "sledgehammer",
+  "restraint": "A rough dark iron cuff closes round each of her wrists over the bound sleeves, the two cuffs separate, with no chain between them.",
+  "jobPiece": "iron tongs with a half-filed key",
   "keepsake": ""
  }
 ]

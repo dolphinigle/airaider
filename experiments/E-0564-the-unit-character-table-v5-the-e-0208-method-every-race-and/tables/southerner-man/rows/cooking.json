@@ -45,40 +45,41 @@
   "group": "cooking",
   "job": "Cooking (work skill)",
   "id": "cooking-2",
-  "name": "Indian lentil cook",
-  "archetypeFamily": "gentle giant",
-  "twist": "A huge, gentle Indian cook who stirs lentils all morning and fills every plate without hurry.",
-  "personality": "calm, patient, kind, unhurried, generous",
-  "expression": "a soft, contented half-smile",
-  "face": "an Indian face, brown skin, round full cheeks, a broad nose, heavy-lidded soft black eyes, short wavy black hair under a folded head towel, a neat round black beard",
+  "name": "Indian tandoor cook",
+  "archetypeFamily": "daddy",
+  "twist": "A warm, fatherly Indian tandoor cook who bakes stacks of flatbread and feeds every hungry soldier first.",
+  "personality": "warm, fatherly, generous, patient, protective",
+  "expression": "a broad, kindly smile under his moustache",
+  "face": "an Indian face, brown skin, thick black hair cut short and greying at the temples, a full curled black moustache over a clean-shaven chin, warm dark brown eyes under thick brows, a broad rounded nose, full round cheeks",
   "body": "musclegut",
-  "bodyText": "huge musclegut build, big strong arms and a big round belly, smooth brown skin on broad forearms",
+  "bodyText": "big musclegut build, heavy brown arms and broad brown chest over a big round belly",
   "mark": "",
-  "heightCm": 190,
-  "bulge": "none",
-  "clothingFamily": "uniform, plain",
-  "clothingSubtype": "cook's tunic",
-  "clothes": "roomy knee-length saffron kitchen tunic with a curry-leaf green hem border, sleeves pushed to the elbow, chalk-white waistcloth wrapped to the ankle, folded chalk-white head towel",
+  "heightCm": 182,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-front cropped vest",
+  "clothes": "an open short sleeveless brick-red cotton vest with wheat-gold embroidered edges, cropped above the waist and baring his brown chest, round belly and arms, fitted wheat-cotton churidar trousers gathered in folds at the ankles, a plain cardamom-green cloth belt with nothing hanging from it, a plain brass armlet on each upper arm, leather sandals",
   "palette": [
    [
-    "saffron",
-    "#f2a516"
+    "tandoor brick",
+    "#a8402c"
    ],
    [
-    "chalk white",
-    "#f7f4ec"
+    "flatbread wheat",
+    "#e6c88d"
    ],
    [
-    "curry leaf",
-    "#3f6b3a"
+    "cardamom green",
+    "#6f9c55"
    ]
   ],
-  "kit": "a giant wooden ladle and a wide brass cauldron of lentils",
-  "variant": "brass cauldron",
-  "work": "Cooking: cooks the daily lentil pots in the kitchen and serves the mess hall",
+  "kit": "a long-handled wooden tandoor bread paddle and a bundle of long iron skewers",
+  "variant": "bread paddle",
+  "work": "Cooking: baking flatbread in the clay tandoor for the mess hall",
   "heritage": "indian",
   "skin": "brown",
-  "dress": "southern"
+  "dress": "southern",
+  "lowerGarment": "fitted wheat-cotton churidar trousers gathered in folds at the ankles"
  },
  {
   "kind": "merc",

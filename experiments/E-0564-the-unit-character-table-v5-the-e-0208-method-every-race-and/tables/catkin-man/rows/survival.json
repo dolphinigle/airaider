@@ -115,38 +115,37 @@
   "group": "survival",
   "job": "Survival (work skill)",
   "id": "survival-4",
-  "name": "Catkin crab trapper",
-  "archetypeFamily": "lazy slacker",
-  "twist": "A lazy catkin crab trapper who lets his pots do the work while he dozes.",
-  "personality": "lazy, easygoing, good-humoured, unhurried",
-  "expression": "a sleepy, lopsided smile with heavy eyelids",
-  "face": "a grey tabby face with charcoal stripes, a cream muzzle and wide soft cheeks; messy sun-bleached blond hair sticking out of his crown fur and falling over his brow; drowsy yellow eyes, a blunt pink-grey nose and relaxed, slightly sideways ears",
-  "body": "musclegut",
-  "bodyText": "musclegut furry build, big muscles with a big round belly, thick shoulders and heavy arms; grey tabby fur with charcoal bands on the arms and flanks, a cream furry chest and belly and a plump ringed tail",
-  "mark": "",
+  "name": "Catkin veteran hide tanner",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grim, silent catkin hide tanner who left the wars behind and works his skins in heavy quiet.",
+  "personality": "grim, silent, patient, steady, private",
+  "expression": "a heavy, guarded stare with a set jaw",
+  "face": "a tuxedo cat's face with glossy black fur, a clean white muzzle and chin and a narrow white blaze up the bridge of a long straight nose; short sleek fur over his crown, no head hair; tall upright black ears, sharp cheekbones, yellow-green eyes, the left eye scarred half-shut under a pale healed line through the brow",
+  "body": "hunk",
+  "bodyText": "hunk furry build, broad shoulders, a firm chest and a narrow waist, long strong arms; glossy black fur with a white furry chest and white paws, a long black tail",
+  "mark": "eye: left eye scarred half-shut under a pale healed line through the brow",
   "heightCm": 184,
-  "bulge": "large",
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "bare-chested with swim breeches",
-  "clothes": "bare chest and bare round belly, a necklace of beach-sand and white shells on a lagoon-blue cord, short fitted crab-red wool swim breeches ending high on the thigh with a flat lagoon-blue waistband, a wide sand-coloured reed hat with gaps for his ears, plain rope sandals",
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide jerkin and fitted hide breeches",
+  "clothes": "a sleeveless dark-oak hide jerkin laced tight up the front with tan-hide thongs from the waist to a short standing collar, fitted close to his chest and narrow waist, the white fur of his upper chest showing where the top lacing stands open, his black-furred arms bare; sage-green linen wraps from wrist to elbow; close-fitting tan-hide leather breeches laced along the outer seams, soft dark-oak knee boots",
   "palette": [
    [
-    "crab red",
-    "#e2452f"
+    "dark oak",
+    "#5e3b24"
    ],
    [
-    "beach sand",
-    "#ecd9ab"
+    "tan hide",
+    "#d2a46a"
    ],
    [
-    "lagoon blue",
-    "#2e93b8"
+    "sage green",
+    "#8aa37a"
    ]
   ],
-  "kit": "a pair of round wicker crab pots and a coil of drift line with painted cork floats",
-  "variant": "crab pots",
-  "work": "survival: sets pots and drift lines for crab and shellfish",
-  "lowerGarment": "short fitted crab-red wool swim breeches"
+  "kit": "a curved two-handled fleshing knife and a deer hide stretched on a wooden frame",
+  "variant": "two-handled fleshing knife",
+  "work": "Survival: scrapes, tans and stretches hides at the tannery"
  },
  {
   "kind": "merc",

@@ -48,43 +48,43 @@
   "group": "thrall-animal-handling",
   "job": "Animal Handling (top skill of a thrall)",
   "id": "thrall-animal-handling-2",
-  "name": "Catkin snake-keeper thrall",
-  "archetypeFamily": "kuudere",
-  "twist": "An unshakable catkin snake keeper who feeds the deadliest serpents and shows no trace of fear.",
-  "personality": "cold, fearless, precise, patient, quiet",
-  "expression": "a level, unreadable look with half-lowered lids",
-  "face": "an adult catkin woman's face with dusky brown skin, a long straight nose, sharp cheekbones and full, unsmiling lips; pale mint hair combed back smooth into a long sleek tail; very broad, pale sandy sand-cat ears set low and wide; cold yellow-green eyes with thin slit pupils",
-  "body": "slender",
-  "bodyText": "tall and lean, dusky brown skin, long light muscle in the shoulders, a narrow waist and long legs; a pale sandy tail with dark rings near the tip",
+  "name": "Catkin kennel-mistress thrall",
+  "archetypeFamily": "mysterious",
+  "twist": "A hushed, unreadable catkin hound keeper who quiets the kennel with a look and explains nothing.",
+  "personality": "cold, watchful, self-contained, calm",
+  "expression": "a flat, level stare with closed lips",
+  "face": "a cool, angular adult face with pale ivory skin, a sharp jaw, hollowed cheeks, a straight narrow nose and thin pale lips; pale green eyes with slit pupils under level dark brows; jet-black hair cut in a sharp chin-length bob with a blunt fringe; tall black cat ears with small lynx tufts at the tips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, smooth pale ivory skin on bare arms and shoulders; a long sleek black tail",
   "mark": "",
-  "heightCm": 176,
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a ragged khaki wrap sheath to the knee, printed with a faded sand-coloured scale pattern and wound close to the body, bare at the shoulders, with thick deep-green cloth arm guards bound from wrist to elbow and matching deep-green bound leggings, all frayed at the edges",
+  "heightCm": 172,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide jerkin and breeches",
+  "clothes": "a scuffed sleeveless slate hide huntsman's jerkin laced tight down the front, its deep hood pushed back off the head, over tight faded-moss hide breeches laced up the outer seams, and worn knee boots with tarnished copper buckles; bare arms show",
   "palette": [
    [
-    "khaki",
-    "#8f8a5c"
+    "worn slate",
+    "#5e6670"
    ],
    [
-    "sand",
-    "#cdbb8d"
+    "faded moss",
+    "#6b7352"
    ],
    [
-    "deep green",
-    "#3f5542"
+    "tarnished copper",
+    "#9c6a45"
    ]
   ],
-  "kit": "a long wooden snake stick with a small forked end, no taller than her shoulder",
-  "variant": "forked snake stick",
-  "work": "Animal Handling: feeds the venomous snakes at the zoo and cleans their enclosures",
+  "kit": "a coiled rawhide hound leash",
+  "variant": "rawhide hound leash",
+  "work": "Animal Handling: feeds, grooms and keeps the hounds in the kennel",
   "disposition": "Cold",
-  "before": "A desert snake catcher who supplied venom to healers",
-  "clothesKind": "rags",
-  "ragsCut": "fitted",
-  "restraintWeight": "light",
-  "restraint": "A thin dark iron collar round her bare neck, its front smooth and plain all the way round.",
-  "jobPiece": "a forked wooden snake stick",
+  "before": "A lord's kennel mistress who trained his hunting hounds",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron cuffs on both wrists, joined by a short chain, and a hinged iron collar with a small front ring.",
+  "jobPiece": "a coiled rawhide hound leash",
   "keepsake": ""
  },
  {
@@ -136,44 +136,44 @@
   "group": "thrall-animal-handling",
   "job": "Animal Handling (top skill of a thrall)",
   "id": "thrall-animal-handling-4",
-  "name": "Catkin pony-groom thrall",
-  "archetypeFamily": "brat",
-  "twist": "A cheeky, pampered catkin pony groom who charms the stable hands into doing the mucking out.",
-  "personality": "cheeky, spoiled, charming, confident, sharp-tongued",
-  "expression": "a smug, teasing smirk with one raised eyebrow",
-  "face": "a grown catkin woman's face with fair skin, a defined chin, arched brows, a beauty spot under one eye and glossy lips; pale pink-blonde hair in one thick fishtail braid over the shoulder, with soft strands loose at the temples; pointed pure white cat ears; mischievous bright blue eyes with slit pupils",
-  "body": "curvy",
-  "bodyText": "a grown woman's hourglass figure with fair skin, smooth bare shoulders, a full bust, a neat waist, round hips and toned rider's thighs; a long, plumed pure white tail",
+  "name": "Catkin ox-driver thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A big, gentle catkin ox driver who leads the plough teams patiently and does as she is told.",
+  "personality": "gentle, patient, obedient, steady",
+  "expression": "a soft, shy smile with lowered eyes",
+  "face": "a broad, kind adult face with warm ruddy-tan skin, full rosy cheeks, a wide soft jaw, a short rounded nose and a dimpled chin; soft amber eyes with slit pupils under low, gentle brows; thick honey-brown hair in one long loose braid over her shoulder, a faded red ribbon braided through it; round cream cat ears with ginger tips",
+  "body": "thick",
+  "bodyText": "heavy-set and soft, a round belly, broad hips, thick strong arms and thighs, warm ruddy-tan skin bare at the shoulders, midriff and legs; a long ginger tail",
   "mark": "",
-  "heightCm": 161,
-  "clothingFamily": "revealing",
-  "clothingSubtype": "dress with bare shoulders and a cutaway skirt",
-  "clothes": "a faded periwinkle riding dress with a structured laced bodice, open shoulders and long fitted sleeves from the upper arm, its skirt cut away in front over short saddle-tan breeches and falling to the calf behind, trimmed with frayed ribbon-white edging, with scuffed saddle-tan hide riding boots to the knee; bare shoulders and a band of thigh show",
+  "heightCm": 178,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a wide undyed sacking chest wrap wound in flat layers and a short wrap skirt of the same sacking, belted with twisted hay rope and edged with a faded red strip, bare feet; shoulders, arms, midriff and legs bare",
   "palette": [
    [
-    "periwinkle",
-    "#8592c0"
+    "undyed sacking",
+    "#c2b08c"
    ],
    [
-    "saddle tan",
-    "#b07d4e"
+    "hay rope",
+    "#bfa55f"
    ],
    [
-    "ribbon white",
-    "#e8e2d6"
+    "faded red",
+    "#a54b45"
    ]
   ],
-  "kit": "a wooden pony brush with stiff pale bristles",
-  "variant": "pony brush",
-  "work": "Animal Handling: brushes, braids and feeds the ponies in the stables",
-  "disposition": "Charmer",
-  "before": "A show rider pampered by a wealthy stable",
-  "clothesKind": "worn-out",
-  "ragsCut": "",
-  "restraintWeight": "middle",
-  "restraint": "A dark iron cuff on each wrist, the two joined by a long, loose iron chain, and a broad rough-hide collar tied at the back with cord, its front smooth and plain all the way round.",
-  "jobPiece": "a wooden pony brush",
-  "keepsake": ""
+  "kit": "a wooden ox goad with a rope halter",
+  "variant": "wooden ox goad",
+  "work": "Animal Handling: feeds, grooms and yokes the oxen in the barn",
+  "disposition": "Docile",
+  "before": "A farmhand who drove a village's plough oxen",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "light",
+  "restraint": "A broad rough-hide collar tied with cord at the back, its front smooth and plain all the way round.",
+  "jobPiece": "a wooden ox goad with a rope halter",
+  "keepsake": "a faded red ribbon braided into her hair"
  },
  {
   "kind": "thrall",

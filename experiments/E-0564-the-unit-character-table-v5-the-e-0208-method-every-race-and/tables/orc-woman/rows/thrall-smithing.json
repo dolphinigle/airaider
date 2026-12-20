@@ -136,43 +136,43 @@
   "group": "thrall-smithing",
   "job": "Smithing (top skill of a thrall)",
   "id": "thrall-smithing-4",
-  "name": "Orc locksmith thrall",
-  "archetypeFamily": "tsundere",
-  "twist": "A touchy orc locksmith who snaps at praise and mends broken tools when nobody is looking.",
-  "personality": "touchy, proud, skilled, secretly kind",
-  "expression": "a cross frown and a sideways look, cheeks faintly flushed",
-  "face": "a lovely, sulky adult orc face, cool moss skin with a faint flush, a heart-shaped face with a firm chin, a small upturned nose, pursed full lips with one tusk peeking out on each side, pointed ears, sharp magenta eyes under knitted brows, rose-violet hair in two short low twin tails with a side-swept fringe",
-  "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a soft clear waist and round hips, nimble strong hands, cool moss skin",
+  "name": "Orc bellows-worker thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm, teasing orc bellows worker who loves the hottest forge work and cheers the young smiths.",
+  "personality": "warm, teasing, hardy, tireless, encouraging",
+  "expression": "a warm, teasing smile with bright, crinkled eyes",
+  "face": "a bold, handsome adult orc face with deep forest-green skin, broad high cheekbones, a strong nose with a slight bump at the bridge, a cleft chin, full dark-green lips over two medium ivory tusks, warm amber eyes under heavy black brows, long pointed ears, and long thick black curls piled in a loose bun with damp strands falling free at the neck and temples",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, broad shoulders and thick, strong arms from the bellows, deep forest-green skin with a sheen of sweat",
   "mark": "",
-  "heightCm": 168,
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a grey-violet work shirt with rolled, frayed sleeves, worn unbuttoned over snug pale-ash cloth chest bindings, and loose rusty-brown overalls with hide-patched knees, the bib folded down and the straps knotted low round the waist, midriff bare, with flat worn shoes",
+  "heightCm": 178,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "a sleeveless wrap dress with a cleavage window and a side slit",
+  "clothes": "a scorched wine-red linen work dress wrapped and crossed low at the neck, its sleeves torn away at the shoulder seams, knotted at the waist by a wide soot-brown hide belt, the knee-length skirt singed at the hem, darned in ember-gold thread and slit to mid-thigh on one side, with soot-brown hide gauntlet gloves to the forearm and heavy scuffed soot-brown boots; shoulders, arms, cleavage and one thigh show",
   "palette": [
    [
-    "grey violet",
-    "#756c85"
+    "scorched wine",
+    "#7a3b3a"
    ],
    [
-    "rusty brown",
-    "#86563a"
+    "soot leather",
+    "#4a3f38"
    ],
    [
-    "pale ash",
-    "#bab3a6"
+    "ember gold",
+    "#c08a3a"
    ]
   ],
-  "kit": "a palm-sized half-built iron lock with its springs and bolt showing",
-  "variant": "iron lock",
-  "work": "Smithing: builds locks and mends broken tools at the forge",
-  "disposition": "Resentful",
-  "before": "A locksmith who built strongboxes for rich merchants",
-  "clothesKind": "rags",
-  "ragsCut": "open",
-  "restraintWeight": "middle",
-  "restraint": "A rough dark iron cuff on each ankle, the two joined by a short walking chain, and a knotted rawhide cord collar close round her neck.",
-  "jobPiece": "a half-built iron lock",
+  "kit": "a pair of large wooden forge bellows with a creased hide body and an iron nozzle",
+  "variant": "forge bellows",
+  "work": "Smithing: working the bellows to keep the forge fire hot",
+  "disposition": "Masochistic",
+  "before": "A bellows worker at a busy town foundry",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rawhide strap is buckled round her right upper arm, snug against the muscle, and nothing else binds her.",
+  "jobPiece": "a pair of large wooden forge bellows",
   "keepsake": ""
  },
  {

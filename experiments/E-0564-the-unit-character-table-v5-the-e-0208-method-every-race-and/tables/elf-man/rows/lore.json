@@ -4,37 +4,37 @@
   "group": "lore",
   "job": "Lore (work skill)",
   "id": "lore-1",
-  "name": "Elf star-chart astronomer",
-  "archetypeFamily": "genius scientist",
-  "twist": "A brilliant, forgetful elf astronomer who maps the stars nightly and explains them much too fast.",
-  "personality": "brilliant, forgetful, excitable, friendly",
-  "expression": "wide-eyed, delighted half-open smile",
-  "face": "a fine-boned adult elf face with fair skin, high cheekbones and a long straight nose, long pointed ears, wide gold eyes under thin arched brows, faint tired shadows below them, long tangled lavender hair pinned up loosely with several quills, stray locks falling around the jaw",
+  "name": "Elf relic curator",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A gentle, smiling elf relic curator who knows everyone's secrets and trades them very politely.",
+  "personality": "gracious, observant, patient, calculating, polite",
+  "expression": "a small, soft closed-mouth smile with half-closed, knowing blue eyes",
+  "face": "long pointed elf ears, light golden skin, a gentle oval adult face with a slim slightly upturned nose, a soft full mouth and smooth cheeks, thin round gold-rimmed spectacles, half-closed smiling blue eyes under fine level brows, long straight honey-blond hair drawn over one shoulder and tied low with a thin copper ribbon, a few fine strands loose at the temples",
   "body": "slender",
-  "bodyText": "tall, slender build with long limbs, a narrow waist, light muscle and smooth fair skin",
+  "bodyText": "tall and slim with narrow shoulders, a long waist and long legs, light golden skin",
   "mark": "",
-  "heightCm": 184,
+  "heightCm": 186,
   "bulge": "none",
-  "clothingFamily": "non-revealing, plain",
-  "clothingSubtype": "scholar's robe with shawl",
-  "clothes": "long loose star-blue robe embroidered with pale gold constellations and orbit lines, wide ink-marked cuffs, pale gold cord belt, a loose smoke-lilac wool shawl slipping off one shoulder, soft star-blue shoes; only the throat and hands show",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "close-buttoned curator's coat with short tails",
+  "clothes": "a midnight-plum wool curator's coat cut close to the slim chest and narrow waist, buttoned from throat to hip with one row of small burnished-copper buttons, a low standing collar piped in rose pearl, long fitted sleeves, the back falling in two short split tails to mid-thigh, a soft rose-pearl cravat at the throat, white cotton gloves, a burnished-copper watch chain looped from a buttonhole to the breast pocket, slim rose-pearl breeches and tall polished midnight-plum riding boots",
   "palette": [
    [
-    "star blue",
-    "#26387a"
+    "midnight plum",
+    "#3a1f48"
    ],
    [
-    "pale gold",
-    "#eed88c"
+    "rose pearl",
+    "#ecd3d0"
    ],
    [
-    "smoke lilac",
-    "#a99bbd"
+    "burnished copper",
+    "#b06a3c"
    ]
   ],
-  "kit": "a brass astrolabe and a bundle of rolled star charts drawn with dots and lines",
-  "variant": "brass astrolabe",
-  "work": "Lore: scribe who draws and copies the star charts in the library"
+  "kit": "a heavy iron ring of long brass vault keys with plain blank tags",
+  "variant": "vault key ring",
+  "work": "Lore: catalogues and keeps the relics in the curator's vault"
  },
  {
   "kind": "merc",

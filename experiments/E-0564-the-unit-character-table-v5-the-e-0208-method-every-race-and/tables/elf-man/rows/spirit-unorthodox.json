@@ -115,36 +115,36 @@
   "group": "spirit-unorthodox",
   "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
   "id": "spirit-unorthodox-4",
-  "name": "Elf moon-tide god",
-  "archetypeFamily": "divine entity",
-  "twist": "A revived elf moon god who commands tides of ghostly light and is curious about mortals.",
-  "personality": "serene, curious, proud, gentle",
-  "expression": "a faint, fascinated smile, head high",
-  "face": "a strikingly beautiful adult elf face with dusky blue-grey skin, very long pointed ears, high sharp cheekbones, a long straight nose and full lips; luminous white hair, ankle-long and floating as if underwater, slim white brows, glowing silver eyes without pupils",
+  "name": "Elf spirit puppeteer",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sneering elf puppeteer whose small spirit marionettes fight for him while he mocks the crowd.",
+  "personality": "scornful, sharp-tongued, proud, clever",
+  "expression": "a lopsided sneer with one brow raised and amused, half-lidded eyes",
+  "face": "long pointed elf ears with small gold cuffs, smooth brown skin, a striking adult face with high sharp cheekbones, a long straight nose, a narrow clean-shaven jaw and thin arched brows, glittering gold eyes, long sleek dark violet hair drawn back tight from the brow into a smooth high tail falling past the shoulder blades",
   "body": "hunk",
-  "bodyText": "tall, sculpted hunk build, full chest, defined abs, long strong legs, dusky blue-grey skin with a soft silver glow across the chest",
+  "bodyText": "tall and well built with broad shoulders, firm muscular bare arms, a strong chest and a trim waist, smooth brown skin",
   "mark": "",
-  "heightCm": 191,
+  "heightCm": 186,
   "bulge": "none",
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "draped loincloth with jewellery",
-  "clothes": "broad crescent-shaped moon-silver collar over a bare chest and bare arms, short draped tide-indigo loincloth on a slim silver hip chain, thighs and legs bare, silver anklets set with orchid-violet jewels, bare feet",
+  "clothingFamily": "armored",
+  "clothingSubtype": "sleeveless enamelled half-plate with a short cape",
+  "clothes": "sleeveless blackened steel half-plate with a fitted breastplate and tassets, its edges inlaid with bitter-teal enamel in curling thread patterns, a short rust-rose cape hanging from the back of the collar to the shoulder blades, both arms bare from the shoulder with blackened steel vambraces at the forearms, fitted smoke-black breeches and tall black riding boots with teal-enamelled knee cops",
   "palette": [
    [
-    "moon silver",
-    "#e1e6f2"
+    "bitter teal",
+    "#1f6b6e"
    ],
    [
-    "tide indigo",
-    "#343a8e"
+    "rust rose",
+    "#b85a5e"
    ],
    [
-    "night orchid",
-    "#a45cc0"
+    "smoke black",
+    "#232226"
    ]
   ],
-  "kit": "flowing tides of ghostly silver moonlight edged in orchid violet, no weapon",
-  "variant": "ghostly moonlight tides",
-  "work": "Artistry: performs slow moonlit dances for the evening crowd on the company stage"
+  "kit": "three small hand-sized spirit marionettes of knights and jesters with faint teal glow, hanging on glowing teal strings from a carved black wooden cross-shaped control bar",
+  "variant": "spirit marionettes",
+  "work": "Artistry: performs satirical puppet shows for the camp"
  }
 ]

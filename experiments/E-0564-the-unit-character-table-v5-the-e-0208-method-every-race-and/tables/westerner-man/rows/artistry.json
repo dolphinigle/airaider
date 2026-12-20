@@ -4,40 +4,40 @@
   "group": "artistry",
   "job": "Artistry (work skill)",
   "id": "artistry-1",
-  "name": "Roman golden-voiced tenor",
-  "archetypeFamily": "narcissist",
-  "twist": "A gorgeous Roman tenor who adores his own voice and graciously allows everyone to listen.",
-  "personality": "vain, charming, generous, theatrical",
-  "expression": "a pleased, half-lidded smile, chin slightly raised",
-  "face": "a Roman face with flawless fair skin, a straight high-bridged nose, full lips and a smooth strong jaw, clean-shaven; bright blue eyes under arched brows; dark gold hair in thick glossy ringlets to the collar",
-  "body": "hunk",
-  "bodyText": "broad smooth-cut chest, defined abs and a trim waist, fair skin with a warm glow",
+  "name": "Roman kithara maestro",
+  "archetypeFamily": "aloof prince",
+  "twist": "A distant Roman kithara maestro who plays for no one in particular and silences every hall.",
+  "personality": "aloof, proud, refined, quiet, gifted",
+  "expression": "cool, half-lidded, faraway gaze",
+  "face": "a Roman face with clear fair skin, a strong straight nose running from the brow, a heavy square jaw under a close-trimmed black beard, and full, unsmiling lips; cool grey eyes, heavy-lidded under thick level black brows; long glossy black hair in heavy waves to the shoulder blades, gathered low at the nape in a pale gold cord, a slim gold circlet across the brow",
+  "body": "bara",
+  "bodyText": "a massive sculpted build, fair skin over a broad bare chest, heavy pecs, deep-cut abs and thick powerful arms",
   "mark": "",
-  "heightCm": 183,
+  "heightCm": 186,
   "bulge": "none",
   "clothingFamily": "revealing",
-  "clothingSubtype": "open chest",
-  "clothes": "a sleeveless sheer teal silk vest with gold-stitched edges, open to the navel over his bare chest and abs, a wide amber silk sash set with small jewels, fitted pale rose silk trousers gathered at the ankle, gold upper-arm rings and soft teal slippers",
+  "clothingSubtype": "toga drape, open chest",
+  "clothes": "a wide pearl-white wool himation draped from the left shoulder and wrapped round the hips to the shins, leaving the right half of his chest and the right arm bare, edged with a pale gold meander border and pinned at the shoulder with a round gold brooch, worn over a knee-length midnight-teal under-tunic that shows at the hem, a pale gold armband on the bare upper arm, sandals with pale gold straps laced to mid-calf",
   "palette": [
    [
-    "tenor teal",
-    "#0f7f8a"
+    "midnight teal",
+    "#164a57"
    ],
    [
-    "champagne rose",
-    "#f3c6cf"
+    "pale gold",
+    "#e4c46a"
    ],
    [
-    "gilded amber",
-    "#e2992b"
+    "pearl",
+    "#f3efe6"
    ]
   ],
-  "kit": "a small gilded song lyre with curved swan-neck arms and pale strings",
-  "variant": "gilded song lyre",
-  "work": "Artistry: sings solo arias and love songs to his lyre on the tavern stage",
+  "kit": "a large gilded wooden kithara with seven strings, a carved sound box and tall curved arms, and a bone plectrum on a midnight-teal cord",
+  "variant": "kithara",
+  "work": "Artistry: plays kithara recitals for the company and its guests",
   "heritage": "roman",
   "skin": "fair",
-  "dress": "catfolk"
+  "dress": "western"
  },
  {
   "kind": "merc",

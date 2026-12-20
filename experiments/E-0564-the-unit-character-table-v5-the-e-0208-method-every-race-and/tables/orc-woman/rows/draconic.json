@@ -40,36 +40,36 @@
   "group": "draconic",
   "job": "Draconic (Spirit fighting style)",
   "id": "draconic-2",
-  "name": "Orc dragon-emperor heiress",
-  "archetypeFamily": "chuunibyou",
-  "twist": "A theatrical orc who declares herself the last dragon emperor's rightful and terrible heir.",
-  "personality": "theatrical, proud, fearless, sincere",
-  "expression": "a grand, fanged smirk with her chin lifted",
-  "face": "a striking adult orc face with rich emerald skin, a sharp chin, high cheekbones, a proud straight nose and bold arched brows; slender, sharp upturned tusks and dark purple lips; gold eyes with slit pupils, lined in black; purple-black hair with a pointed fringe, in two long, sweeping tails tied high with gold clasps",
+  "name": "Orc cloud-dragon dreamer",
+  "archetypeFamily": "airhead",
+  "twist": "A sunny, dreamy orc who floats through battle beside a sleepy cloud dragon spirit.",
+  "personality": "sunny, dreamy, gentle, trusting, easily distracted",
+  "expression": "soft half-lidded gaze, a faint smile",
+  "face": "a gentle oval adult orc face with light mint-green skin, a small pointed chin, a slim upturned nose and soft full lips; a light dusting of darker green freckles over the cheeks; small neat ivory tusks; long pointed ears with tiny cream pearl studs; wide dreamy cornflower-blue eyes under fine lavender brows; long fluffy lavender waves to the waist, loose and parted to one side, with one thin braid woven in at the temple",
   "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; glossy emerald skin, toned stomach and firm thighs",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, soft rounded arms and shoulders, light mint-green skin",
   "mark": "",
-  "heightCm": 169,
+  "heightCm": 172,
   "clothingFamily": "revealing",
-  "clothingSubtype": "open-front armoured bodice with split skirt and half cape",
-  "clothes": "a structured emperor-gold scaled bodice, open in a narrow laced window from collar to navel; a dread-purple half cape cut like a folded dragon wing, with gold ribs, hanging from one shoulder to the waist; a long dread-purple skirt split to mid-thigh on both sides over jade-green shorts; one gold clawed gauntlet, jade scale-patterned knee boots",
+  "clothingSubtype": "wrap dress with a cleavage window",
+  "clothes": "a lavender cotton-silk wrap dress fitted through the bodice and waist, crossed at the neck over a small oval cleavage window edged in butter-cream lace, cinched with a wide butter-cream sash tied in a soft bow at the side; long sheer dream-mint sleeves split open from shoulder to wrist and gathered at the cuffs; the skirt falls to mid-calf and wraps open at one side to mid-thigh; soft butter-cream slippers; bare shoulders through the split sleeves",
   "palette": [
    [
-    "emperor gold",
-    "#d9a400"
+    "dream mint",
+    "#9fe3c6"
    ],
    [
-    "dread purple",
-    "#3c0f5c"
+    "lavender",
+    "#8a6fbf"
    ],
    [
-    "scale jade",
-    "#2fa07a"
+    "butter cream",
+    "#fbefc6"
    ]
   ],
-  "kit": "a long, slim golden dragon spirit the size of a big dog, and a short gilded sceptre with a dragon's-claw head",
-  "variant": "golden imperial dragon",
-  "work": "Smithing: forges and gilds ornate helmets and armour fittings at the armoury"
+  "kit": "a fox-sized cloud dragon spirit of soft white mist with drooping sleepy eyelids and a long wispy tail",
+  "variant": "cloud dragon spirit",
+  "work": "Nature: weeds and waters the mint and chamomile beds in the garden"
  },
  {
   "kind": "merc",

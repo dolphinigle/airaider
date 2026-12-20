@@ -94,45 +94,46 @@
   "group": "thrall-crafting",
   "job": "Crafting (top skill of a thrall)",
   "id": "thrall-crafting-3",
-  "name": "Elf basket-weaver thrall",
-  "archetypeFamily": "lazy slacker",
-  "twist": "A drowsy elf basket weaver who works at his own pace and lets no shouting bother him.",
-  "personality": "drowsy, easy-going, unhurried, good-natured",
-  "expression": "heavy-lidded eyes and a lazy half smile",
-  "face": "a relaxed, handsome adult elf face with golden-tan skin, long pointed ears, a long straight nose, full lips and a smooth, strong jaw; long messy sandy hair in a loose half bun with strands falling round his cheeks; sleepy green eyes under soft, low brows",
+  "name": "Elf sawmill-hand thrall",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A keen young elf sawyer and hardy toiler who is glad of every long day sawing planks.",
+  "personality": "eager, hardy, cheerful, hard-working, open",
+  "expression": "a wide, glad open smile, bright eyes, cheeks flushed with effort",
+  "face": "an open, handsome young adult elf face with light tan skin and freckles over the nose, cheeks and shoulders, long pointed ears, a broad short nose, a strong square chin and a dimple in each cheek, bright eager blue eyes under thick straight brows, chin-length strawberry-blond hair pulled back in a stubby tail at the nape with loose strands framing the face",
   "body": "hunk",
-  "bodyText": "tall with broad shoulders, full firm pecs, defined abs and strong loose arms, smooth golden-tan skin",
+  "bodyText": "strong, athletic hunk build, light tan freckled skin, a broad defined chest, flat ridged abs, thick shoulders and hard sawyer's forearms",
   "mark": "",
-  "heightCm": 187,
+  "heightCm": 182,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a rumpled willow grey-green linen shirt, unfastened and sliding off both shoulders to show his bare chest and abs, its tail half tucked into a twisted reed-yellow cloth belt, baggy clay-brown trousers cropped at mid-calf with ragged hems, bare feet",
+  "clothes": "short sawdust-tan linen trousers torn off ragged at mid-thigh and dusted with sawdust, held by a knotted faded leaf-green cloth belt, chest, arms and lower legs bare, bare feet",
   "palette": [
    [
-    "willow grey-green",
-    "#929a83"
+    "sawdust tan",
+    "#c4a679"
    ],
    [
-    "reed yellow",
-    "#c4ad72"
+    "faded leaf green",
+    "#6d8456"
    ],
    [
-    "clay",
-    "#9a7157"
+    "dark yew wood",
+    "#5a3e2c"
    ]
   ],
-  "kit": "a round, half-woven willow basket with loose reed ends standing up from its rim",
-  "variant": "half-woven basket",
-  "work": "Crafting: weaves baskets and hampers from willow and reed in the workshop",
-  "disposition": "Unruffled",
-  "before": "A riverside basket weaver who sold at markets",
+  "kit": "a long two-handled rip saw with a coarse toothed steel blade and worn wooden grips",
+  "variant": "rip saw",
+  "work": "Crafting: rips logs into planks at the workshop sawpit",
+  "disposition": "Masochistic",
+  "before": "A sawmill hand at a river timber mill",
   "clothesKind": "rags",
-  "ragsCut": "open",
-  "restraintWeight": "none",
-  "restraint": "none",
-  "jobPiece": "a half-woven willow basket",
-  "keepsake": ""
+  "ragsCut": "bare",
+  "restraintWeight": "middle",
+  "restraint": "Rough rope ties round each ankle with a short slack length between them, and a riveted rough iron band collar sits close round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a long rip saw",
+  "keepsake": "a carved dark yew leaf pendant on a cord",
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",
@@ -184,44 +185,45 @@
   "group": "thrall-crafting",
   "job": "Crafting (top skill of a thrall)",
   "id": "thrall-crafting-5",
-  "name": "Elf royal coach-builder thrall",
-  "archetypeFamily": "loyal retainer",
-  "twist": "A faithful elf coach builder who served one royal house and now serves his master equally well.",
-  "personality": "faithful, courteous, dependable, proud of his work",
-  "expression": "a steady, warm gaze with a slight, respectful smile",
-  "face": "a noble, composed adult elf face with light brown skin, long pointed ears, a straight classical nose, a firm clean-shaven jaw and a small cleft in the chin; neat short dark-brown hair with a clean side part; steady grey eyes under well-shaped dark brows",
+  "name": "Elf box-maker thrall",
+  "archetypeFamily": "masked mystery",
+  "twist": "A silent, masked elf box maker who works calmly and tells no one who he was.",
+  "personality": "silent, calm, patient, private, steady",
+  "expression": "serene and unreadable, calm eyes through the mask, mouth softly closed",
+  "face": "a fine adult elf face with fair skin, long pointed ears coming through slits in the hood, a plain pale birchwood half-mask covering the brow, nose and cheekbones, calm grey eyes through its eyeholes, a firm clean-shaven jaw and a full, quiet mouth left bare, long straight dark-green hair falling from under the hood over the chest",
   "body": "hunk",
-  "bodyText": "athletic and well proportioned, square shoulders, a firm full chest, strong arms and a trim waist, light brown skin",
+  "bodyText": "tall, strong hunk build, fair skin, broad shoulders, a solid chest and firm arms under the smock",
   "mark": "",
-  "heightCm": 183,
+  "heightCm": 188,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a plum-grey coarse linen doublet fitted snugly to his chest and waist, tied down the front with undyed linen tape and neatly darned at the elbows, a small plain linen collar, straight close plum-grey trousers with linen patches at the knees, simple cloth shoes",
+  "clothes": "a long hooded hazel-brown homespun smock to the knees, frayed at the hem and drawn in at the waist with a plain cord so the broad shoulders and chest show through the cloth, sleeves pushed up to the forearms, loose dull sage trousers patched at the knees, worn cloth shoes, a plain pale birchwood half-mask",
   "palette": [
    [
-    "plum grey",
-    "#75626f"
+    "hazel brown",
+    "#7d6448"
    ],
    [
-    "linen",
-    "#cabd9f"
+    "pale birchwood",
+    "#d6c8a8"
    ],
    [
-    "dull gold",
-    "#a98c4e"
+    "dull sage",
+    "#7f8a6e"
    ]
   ],
-  "kit": "a carved wooden wheel spoke with a smooth turned middle",
-  "variant": "carved wheel spoke",
-  "work": "Crafting: carves spokes, wheels and cart frames in the workshop",
-  "disposition": "Devoted",
-  "before": "A coach builder to one royal house",
+  "kit": "a small dovetailed box of pale birchwood and a fine-toothed dovetail saw",
+  "variant": "dovetailed box",
+  "work": "Crafting: joins dovetailed boxes and small chests in the workshop",
+  "disposition": "Serene",
+  "before": "A joiner who worked under a false name",
   "clothesKind": "rags",
-  "ragsCut": "fitted",
-  "restraintWeight": "middle",
-  "restraint": "Rough rope is wound round each wrist with a short slack length between them, and a thin hammered iron collar sits at his neck with a short dark iron chain hanging from its front.",
-  "jobPiece": "a carved wooden wheel spoke",
-  "keepsake": "a scrap of dull-gold royal braid stitched inside his doublet's collar edge, its end showing"
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a small dovetailed wooden box",
+  "keepsake": "",
+  "lowerGarment": ""
  }
 ]

@@ -4,87 +4,87 @@
   "group": "thrall-melee",
   "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
   "id": "thrall-melee-1",
-  "name": "Wolfkin legion-shieldbearer thrall",
-  "archetypeFamily": "stoic warrior",
-  "twist": "A steadfast wolfkin legion shieldbearer who faces each opponent calmly and never leaves her line.",
-  "personality": "steadfast, calm, disciplined, protective",
-  "expression": "level, steady gaze, closed mouth, chin slightly raised",
-  "face": "a strong, handsome adult face with dark brown skin, high cheekbones, a broad straight nose and full lips; black hair in a short tight braided crown; upright black wolf ears with grey inner fur; pale amber eyes under straight black brows",
-  "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a firm waist, round hips and sturdy thighs; smooth dark brown skin, strong shoulders and forearms; a thick, straight black wolf tail",
+  "name": "Wolfkin arena gladiator thrall",
+  "archetypeFamily": "ambitious",
+  "twist": "A hungry, driven wolfkin gladiator who means to win her freedom and a name with her trident.",
+  "personality": "driven, calculating, proud, patient",
+  "expression": "a cool, calculating half-smile with narrowed eyes",
+  "face": "a grown woman's sharp, striking face with deep brown skin, high cheekbones, a narrow straight nose, a firm chin and full lips; keen amber eyes under straight black brows; black hair braided tight into a high crown; black wolf ears pricked forward",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and lean, light muscle along the arms and thighs, deep brown skin; a black wolf tail",
   "mark": "",
-  "heightCm": 173,
-  "clothingFamily": "armored",
-  "clothingSubtype": "lobster-plated half-plate over an arming skirt",
-  "clothes": "a battered blue-steel cuirass of overlapping lobster plates, dented and closely fitted to the waist, buckled with old brown hide straps, one matching steel plate on the left thigh, a faded cream quilted arming skirt frayed at mid-thigh, worn brown hide boots to the knee; upper arms and one thigh bare",
+  "heightCm": 176,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "two-piece with a shoulder guard",
+  "clothes": "a worn two-piece of faded sea-teal hide: a firm bandeau top set with dull bronze studs, and a short skirt of studded hide strips over fitted teal shorts, both scuffed and patched; a dented bronze guard on her right shoulder; midriff, arms and thighs bare above hide sandals laced to the knee",
   "palette": [
    [
-    "battered blue steel",
-    "#63748a"
+    "worn bronze",
+    "#a07a4a"
    ],
    [
-    "faded cream",
-    "#d5c9ac"
+    "faded sea teal",
+    "#4f7f80"
    ],
    [
-    "old brown hide",
-    "#735640"
+    "faded laurel",
+    "#7d8a5a"
    ]
   ],
-  "kit": "a broad, dented blue-steel tower shield with a plain face and a short straight sword",
-  "variant": "shield and shortsword",
-  "work": "Melee: gladiator, drills shield and sword bouts for the arena",
-  "disposition": "Enduring",
-  "before": "A legion shieldbearer captured holding the rear line",
+  "kit": "a long iron three-pronged trident with a bronze-banded shaft",
+  "variant": "trident",
+  "work": "Melee: fights exhibition bouts in the arena",
+  "disposition": "Schemer",
+  "before": "A harbour net-mender sold to a gladiator school",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "light",
-  "restraint": "A rough dark iron cuff is locked round each wrist, the two cuffs separate with no chain between them.",
-  "jobPiece": "a broad tower shield and short sword",
-  "keepsake": ""
+  "restraint": "a thin hammered iron ring collar close round her throat, its front smooth and plain all the way round",
+  "jobPiece": "three-pronged trident",
+  "keepsake": "a faded laurel-green victory ribbon tied round her upper arm"
  },
  {
   "kind": "thrall",
   "group": "thrall-melee",
   "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
   "id": "thrall-melee-2",
-  "name": "Wolfkin sabre-dancer thrall",
-  "archetypeFamily": "idol / diva",
-  "twist": "A dazzling wolfkin sabre dancer who turns every arena bout into a glittering performance.",
-  "personality": "dazzling, proud, theatrical, tireless",
-  "expression": "a brilliant stage smile, one brow raised, eyes wide and shining",
-  "face": "a glamorous adult face with light olive skin, a slim arched nose, sharp cheekbones and a wide, expressive mouth; ruby-red hair in a high tail of heavy curls that spills down to her back; tall ruby wolf ears; silver-grey eyes with long dark lashes",
+  "name": "Wolfkin pit-fighter thrall",
+  "archetypeFamily": "berserker",
+  "twist": "A quiet, gentle wolfkin pit fighter who turns into a howling storm once the arena gates open.",
+  "personality": "quiet, gentle, soft-spoken, ferocious in a fight",
+  "expression": "a calm, hooded stare with a hint of bared fang",
+  "face": "a grown woman's soft, heart-shaped face with light bronze skin, a small straight nose, a gentle full mouth and three healed claw marks across her left cheek; pale gold eyes under heavy lids; long storm-grey hair shaved short on the right side and falling thick over her left shoulder; grey wolf ears with darker tips",
   "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a supple toned waist, round hips and long dancer's legs; smooth light olive skin; a magnificent, full ruby wolf tail",
-  "mark": "",
-  "heightCm": 168,
-  "clothingFamily": "revealing",
-  "clothingSubtype": "sleeveless robe with an open laced midriff",
-  "clothes": "a sleeveless faded scarlet arena robe with dulled silver embroidery, its structured, lined bodice closed at the chest, the midriff laced open with black cord over bare skin, a wide black sash at the waist, a swirling skirt of separate scarlet and silver panels frayed at the hem and parting to mid-thigh over short black breeches, scuffed black ankle boots; arms, shoulders and midriff bare",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and strong arms, light bronze skin; a thick grey wolf tail",
+  "mark": "face scar: three healed claw marks across her left cheek",
+  "heightCm": 170,
+  "clothingFamily": "armored",
+  "clothingSubtype": "sleeveless scale vest with fur mantle",
+  "clothes": "a battered sleeveless vest of rusted iron scales to the hips, dented and missing scales, laced at the sides over a grey wool undershirt; a torn grey wolf-fur mantle over one shoulder; faded war-red wool breeches fitted to the knee, grey hide wraps to the calf; arms bare",
   "palette": [
    [
-    "faded scarlet",
-    "#b8483f"
+    "rusted iron",
+    "#7a6a5e"
    ],
    [
-    "dulled silver",
-    "#b3b5b5"
+    "worn fur grey",
+    "#9d968c"
    ],
    [
-    "black",
-    "#35323a"
+    "faded war red",
+    "#9a4038"
    ]
   ],
-  "kit": "a long curved sabre with a dulled silver guard and a black-wrapped grip",
-  "variant": "long curved sabre",
-  "work": "Melee: gladiator, drills showy sabre routines for the arena",
-  "disposition": "Dramatic",
-  "before": "A sabre dancer who headlined a travelling theatre",
+  "kit": "a long-hafted bearded axe with a notched iron head",
+  "variant": "bearded axe",
+  "work": "Melee: fights crowd bouts in the arena",
+  "disposition": "Violent",
+  "before": "A highland shepherd who guarded flocks from raiders",
   "clothesKind": "worn-out",
   "ragsCut": "",
-  "restraintWeight": "very light",
-  "restraint": "A slim collar of rough brown hide sits round her neck, its front smooth and plain all the way round.",
-  "jobPiece": "a long curved sabre",
+  "restraintWeight": "middle",
+  "restraint": "rough dark iron manacles on both wrists joined by a short chain, and a hinged iron collar with a broken length of chain hanging from its front",
+  "jobPiece": "long-hafted bearded axe",
   "keepsake": ""
  },
  {

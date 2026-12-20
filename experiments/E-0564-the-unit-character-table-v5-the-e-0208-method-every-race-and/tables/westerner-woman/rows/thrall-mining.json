@@ -98,47 +98,47 @@
   "group": "thrall-mining",
   "job": "Mining (top skill of a thrall)",
   "id": "thrall-mining-3",
-  "name": "European mine-pump worker thrall",
-  "archetypeFamily": "haunted veteran",
-  "twist": "A silent European pump worker who lost her crew to flooding and no longer speaks of home.",
-  "personality": "silent, weary, obedient, grieving",
-  "expression": "a distant, empty gaze with her lips slightly parted",
-  "face": "a European face, a delicate, lovely grown woman with wan fair skin, limp mouse-brown hair to the shoulders falling over half her face, faded blue eyes with soft shadows beneath them, high cheekbones, a narrow nose and pale lips",
-  "body": "slender",
-  "bodyText": "slim and long-limbed, a narrow waist, light working muscle in her forearms, wan fair skin at the throat, hands and calves",
+  "name": "European coal-hewer thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "A glaring European coal hewer who scares the overseers and is always gentle with the pit ponies.",
+  "personality": "fierce, intimidating, gruff, secretly gentle",
+  "expression": "a hard, narrow-eyed glare with her jaw set",
+  "face": "a European face, a grown, handsome woman with fair skin smudged with coal dust, a long lean face with hollow cheeks and a narrow chin, a strong hooked nose, heavy dark brows drawn low and a wide, set mouth; black hair in a rough jaw-length shag swept back off her brow, no fringe; dark green eyes",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, strong forearms and strong thighs; fair skin streaked with coal dust on her bare forearms and shins",
   "mark": "",
-  "heightCm": 166,
+  "heightCm": 177,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a loose wet-slate blanket smock hanging straight to the shins, a heavy folded collar in pale ash wool, long sleeves with torn cuffs, dirt-brown patches at the elbows and hem, bare calves, worn dirt-brown cloth shoes",
+  "clothes": "a long soot-black sackcloth smock to the shin with full sleeves pushed up to the elbow, belted at the waist with a dull rust rope, slit at one side to the knee, ash-grey cloth wrappings round the shins and rough wooden clogs; dusty forearms and shins show",
   "palette": [
    [
-    "wet slate",
-    "#515d64"
+    "coal soot",
+    "#3a3735"
    ],
    [
-    "dirt brown",
-    "#685545"
+    "dull rust",
+    "#8c5a44"
    ],
    [
-    "pale ash",
-    "#b4b0a6"
+    "ash grey",
+    "#a39d93"
    ]
   ],
-  "kit": "an iron-hooped wooden bucket full of dark ore",
-  "variant": "wooden ore bucket",
-  "work": "Mining: hauls buckets of ore and drains water from the mine",
+  "kit": "a wide iron coal shovel with a worn ash-wood haft",
+  "variant": "wide iron coal shovel",
+  "work": "Mining: hews and shovels coal in the pit",
   "heritage": "european",
   "skin": "fair",
   "dress": "western",
-  "disposition": "Broken will",
-  "before": "A pump worker who kept a deep mine dry",
+  "disposition": "Menacing",
+  "before": "Coal hewer in a deep pit, feared by overseers",
   "clothesKind": "rags",
   "ragsCut": "covered",
   "restraintWeight": "middle",
-  "restraint": "Her ankles are tied together with a short length of rough rope that leaves room to walk, and a broad rawhide collar sits round her neck with a short iron chain hanging loose from its front.",
-  "jobPiece": "a wooden bucket of ore",
-  "keepsake": "a dented brass pump-crew whistle on a cord at her neck"
+  "restraint": "Rough dark iron manacles close round each wrist, joined by a short chain between her strong forearms, and a broad flat collar of rough hide sits snug round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a coal shovel",
+  "keepsake": ""
  },
  {
   "kind": "thrall",
@@ -192,46 +192,46 @@
   "group": "thrall-mining",
   "job": "Mining (top skill of a thrall)",
   "id": "thrall-mining-5",
-  "name": "European lead-mine foreman thrall",
-  "archetypeFamily": "ruthless pragmatist",
-  "twist": "A cold European lead-mine foreman who weighs each risk and wastes no time on sympathy.",
-  "personality": "cold, exact, practical, unsentimental",
-  "expression": "a level, measuring stare with a closed mouth",
-  "face": "a European face, a striking mature woman with pale skin, dark auburn hair pulled into a severe short ponytail, hard grey eyes, thin straight brows, a long narrow nose, hollow cheeks and a firm jaw",
+  "name": "Roman salt-mine sergeant thrall",
+  "archetypeFamily": "blind loyalist",
+  "twist": "A dutiful Roman salt-mine sergeant who obeys her overseer's every word and keeps the line moving.",
+  "personality": "dutiful, obedient, orderly, earnest",
+  "expression": "a steady, eager-to-please look, chin up, awaiting orders",
+  "face": "a Roman face, a grown woman with fair skin, a soft rounded adult face with full cheeks, a short straight nose, a small dimpled chin and neat level brows; honey-brown hair in a neat crown braid pinned round her head; earnest wide blue eyes",
   "body": "curvy",
-  "bodyText": "a strong hourglass figure with a full bust, a firm waist and round hips, pale toned upper arms, an upright back",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips; fair skin on her bare arms and ankles",
   "mark": "",
-  "heightCm": 173,
-  "clothingFamily": "armored",
-  "clothingSubtype": "half-plate corselet over work clothes",
-  "clothes": "a dented lead-grey iron collar-plate covering the shoulders, a ribbed iron corselet buckled over a faded oxblood sleeveless undershirt, a knee-length skirt of padded worn-brown hide panels over dark oxblood hose, one long metal-studded hide glove on the right arm, the left arm bare, scuffed hide boots",
+  "heightCm": 166,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long salt-white wool tunic dress to the ankle with short sleeves and a modest boat neck, crusted with dry salt at the hem, a dull indigo cloth girdle crossed over the bodice and wound twice round the waist, and plain rope-tan sandals; bare arms below the short sleeves",
   "palette": [
    [
-    "lead grey",
-    "#62676c"
+    "salt white",
+    "#ddd9cc"
    ],
    [
-    "oxblood",
-    "#6b3839"
+    "dull indigo",
+    "#4e5670"
    ],
    [
-    "worn hide",
-    "#80644a"
+    "rope tan",
+    "#a88c62"
    ]
   ],
-  "kit": "a long steel rock chisel and a square iron-bound mallet",
-  "variant": "chisel and mallet",
-  "work": "Mining: splits stone and lead ore along the seam in the mine",
-  "heritage": "european",
+  "kit": "a long-toothed wooden salt rake",
+  "variant": "long-toothed wooden salt rake",
+  "work": "Mining: rakes and stacks rock salt and keeps the gang's line moving",
+  "heritage": "roman",
   "skin": "fair",
   "dress": "western",
-  "disposition": "Cold",
-  "before": "A foreman who ran a large lead mine",
-  "clothesKind": "worn-out",
-  "ragsCut": "",
+  "disposition": "Blind loyalty",
+  "before": "Sergeant of a salt-mine work gang",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
   "restraintWeight": "very light",
-  "restraint": "A single flat ring of dark iron sits round her left ankle over the boot, with no chain.",
-  "jobPiece": "a rock chisel and mallet",
+  "restraint": "A thin rawhide cord collar is tied snug round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a salt rake",
   "keepsake": ""
  }
 ]

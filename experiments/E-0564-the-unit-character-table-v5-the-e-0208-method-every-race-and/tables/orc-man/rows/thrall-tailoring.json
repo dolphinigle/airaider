@@ -139,45 +139,46 @@
   "group": "thrall-tailoring",
   "job": "Tailoring (top skill of a thrall)",
   "id": "thrall-tailoring-4",
-  "name": "Orc dress-designer thrall",
-  "archetypeFamily": "aesthete",
-  "twist": "A refined, slender orc dress designer who mourns plain cloth and drapes it beautifully anyway.",
-  "personality": "refined, dramatic, proud, sensitive",
-  "expression": "a wistful, lofty look with lowered lashes and a faint pout",
-  "face": "pale celadon skin, delicate polished tusks, straight plum-black hair falling to the waist, pierced ears with small old-gold hoops, long-lashed lilac eyes, high cheekbones, a fine narrow nose, a slim adult jaw",
-  "body": "slender",
-  "bodyText": "tall, slender build with long limbs, light muscle, a slim waist and elegant shoulders, pale celadon skin",
+  "name": "Orc chieftain's valet thrall",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A devoted orc valet who once dressed his chieftain and keeps his master's wardrobe with total obedience.",
+  "personality": "devoted, attentive, orderly, unquestioning, proud of his service",
+  "expression": "a still, earnest look, eyes fixed and ready for the next order",
+  "face": "a broad, handsome adult orc face with smooth dark olive skin, a strong straight nose, heavy level brows and a wide firm jaw; neat small polished ivory tusks; glossy black hair oiled and combed back into a short tail at the nape, a close-trimmed black beard along the jaw; attentive warm brown eyes",
+  "body": "bara",
+  "bodyText": "a huge sculpted frame with a broad chest, sculpted abs and thick arms, smooth dark olive skin",
   "mark": "",
-  "heightCm": 185,
+  "heightCm": 194,
   "bulge": "none",
-  "clothingFamily": "revealing",
-  "clothingSubtype": "open chest, off-shoulder robe",
-  "clothes": "a threadbare faded peacock-blue satin robe slipping from one shoulder, open over half the chest and down one bare side, its old-gold embroidered hem frayed and coming loose, a thin old-gold cloth sash at the waist, slim dove-grey trousers worn shiny at the knees, flat dove-grey slippers",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long sleeveless dun valet's tabard of coarse wool falling to the knee, frayed at the hem and darned at one side, belted with a plain dun cloth sash, over a worn long-sleeved grey-blue linen shirt pulled snug across the shoulders, plain grey-blue trousers patched at the knee, scuffed bone-pale cloth shoes; only the face, throat and hands show",
   "palette": [
    [
-    "faded peacock",
-    "#3f7386"
+    "dun",
+    "#9b8a6e"
    ],
    [
-    "dove grey",
-    "#a9a7a8"
+    "grey blue",
+    "#6c7a87"
    ],
    [
-    "old gold",
-    "#b3934f"
+    "bone",
+    "#d2c5a6"
    ]
   ],
-  "kit": "a bolt of plain dove-grey cloth",
-  "variant": "bolt of cloth",
-  "work": "Tailoring: designs and drapes gowns and robes at the tailor's shop",
-  "disposition": "Dramatic",
-  "before": "A dress designer for noble ladies at court",
-  "clothesKind": "worn-out",
-  "ragsCut": "",
-  "restraintWeight": "very light",
-  "restraint": "A thin plain cord is tied round his left wrist.",
-  "jobPiece": "bolt of plain cloth",
-  "keepsake": "a tarnished gold thimble on one finger"
+  "kit": "a folded deep-green noble's coat and a wooden clothes brush with stiff bristles",
+  "variant": "clothes brush",
+  "work": "Tailoring: brushes, mends and presses the master's coats and keeps the wardrobe in order",
+  "disposition": "Blind loyalty",
+  "before": "A chieftain's valet who dressed him every morning",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A thick twisted hemp-rope collar sits snug round his broad neck, knotted at the nape, with no chain.",
+  "jobPiece": "a folded noble's coat and a clothes brush",
+  "keepsake": "a carved bone button on a thong round his neck",
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",

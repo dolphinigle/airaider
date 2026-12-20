@@ -95,46 +95,46 @@
   "group": "thrall-alchemy",
   "job": "Alchemy (top skill of a thrall)",
   "id": "thrall-alchemy-3",
-  "name": "Orc potion-seller thrall",
-  "archetypeFamily": "showman",
-  "twist": "A flamboyant orc potion seller who praises every bottle loudly and adores an amazed crowd.",
-  "personality": "flamboyant, loud, charming, proud",
-  "expression": "a wide, dazzling grin with raised brows",
-  "face": "a full, charismatic adult orc face with bright parrot-green skin, big tusks with gilded rings, a broad nose, strong cheekbones, expressive dark brows and sparkling blue eyes; a smooth shaved head and a long, neatly combed indigo beard",
-  "body": "musclegut",
-  "bodyText": "big muscles with a big round belly, a heavy chest and thick arms, smooth bright parrot-green skin",
+  "name": "Orc rosewater-distiller thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool, quiet orc rosewater distiller who measures every drop exactly and rarely shows a feeling.",
+  "personality": "cool, quiet, exact, reserved, patient",
+  "expression": "a level, unreadable gaze, lips closed and still",
+  "face": "a narrow, fine-boned, handsome adult orc face with pale sage-green skin, high sharp cheekbones, a long thin straight nose, a small firm mouth and a clean-shaven pointed chin; small neat ivory tusks; ash-silver hair in a straight blunt cut to the jaw, a heavy blunt fringe level above the brows, pointed ears showing through; cool pale grey eyes under straight fine brows",
+  "body": "slender",
+  "bodyText": "tall and slim with long limbs, narrow shoulders and a flat lean torso, pale sage-green skin",
   "mark": "",
-  "heightCm": 187,
-  "bulge": "large",
-  "clothingFamily": "revealing",
-  "clothingSubtype": "open chest, stage showman",
-  "clothes": "a faded-magenta satin blouse with huge puffed sleeves and frayed cuffs, slashed open to the navel over the bare chest and round belly, its hem tucked in, a worn-gold sash wound flat at the waist and knotted behind, snug violet-grey wool trousers patched at the knees, scuffed low shoes",
-  "lowerGarment": "snug violet-grey wool trousers",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "distiller's guild coat",
+  "clothes": "a faded lilac-grey distiller's guild coat, long to mid-thigh and buttoned high to a stiff stand collar, scuffed at the hem, cuffs darned with slate-black thread, narrow slate-black wool trousers worn shiny at the knees, plain scuffed black ankle boots; only his face and hands show",
   "palette": [
    [
-    "faded magenta",
-    "#a14e78"
+    "lilac grey",
+    "#9a92a3"
    ],
    [
-    "worn gold",
-    "#bd994f"
+    "slate black",
+    "#3b3a40"
    ],
    [
-    "violet grey",
-    "#716a7c"
+    "faded rose",
+    "#b9727f"
    ]
   ],
-  "kit": "a stoppered glass bottle of bubbling pink potion with no label",
-  "variant": "pink potion bottle",
-  "work": "Alchemy: mixes and bottles potions in the alchemy workshop",
-  "disposition": "Dramatic",
-  "before": "A travelling potion seller with a painted wagon",
+  "kit": "a small clear glass flask of pale rosewater with a glass stopper",
+  "variant": "rosewater flask",
+  "work": "Alchemy: distils rosewater and scented oils at the still",
+  "disposition": "Cold",
+  "before": "A guild distiller in a fine perfume house",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "very light",
-  "restraint": "A thin cord is tied round his left wrist with a small blank wooden tag on it.",
-  "jobPiece": "a bottle of bubbling pink potion",
-  "keepsake": ""
+  "restraint": "A thin rawhide cord collar sits snug round his neck above the coat's high collar, its front smooth and plain all the way round.",
+  "jobPiece": "a small glass flask of rosewater",
+  "keepsake": "a faded rose-pink ribbon tied in a small bow at his coat's stand collar",
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",

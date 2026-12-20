@@ -190,74 +190,73 @@
   "group": "intimidation",
   "job": "Intimidation (work skill)",
   "id": "intimidation-6",
-  "name": "Orc conditioned guard",
-  "archetypeFamily": "brainwashed",
-  "twist": "A calm orc guard, conditioned long ago, who smiles blankly and follows every order exactly.",
-  "personality": "calm, obedient, polite, empty",
-  "expression": "a faint, blank smile with unfocused eyes",
-  "face": "pale grey-green skin, white hair in a uniform close crop, vacant light violet eyes with white lashes, smooth even features, a strong straight nose, a heavy clean-shaven jaw, short even tusks",
-  "body": "bara",
-  "bodyText": "huge, symmetrical bara build, broad chest, sculpted abs, thick arms and neck, smooth pale grey-green skin",
+  "name": "Orc pit drill-trainer",
+  "archetypeFamily": "tsundere",
+  "twist": "A hot-tempered orc pit trainer who shouts at every recruit and blushes whenever one thanks him.",
+  "personality": "hot-tempered, loud, proud, secretly caring",
+  "expression": "a sharp scowl with a faint blush",
+  "face": "a striking, sharp adult orc face with sea-green skin, a narrow straight nose, a firm pointed chin, high angular cheekbones, small sharp tusks, sharp orange eyes under slanted brows, clean-shaven, crimson-red hair cut short and spiked up stiffly from a shaved undercut",
+  "body": "hunk",
+  "bodyText": "tall and toned, broad shoulders, defined chest and arms, smooth sea-green skin",
   "mark": "",
-  "heightCm": 199,
+  "heightCm": 184,
   "bulge": "none",
   "clothingFamily": "military",
-  "clothingSubtype": "fitted infantry tunic",
-  "clothes": "plain pale-blue guard tunic buttoned straight to the throat and fitted over the chest, pure white collar band and cuffs, broad dull-steel belt, fitted white trousers, dull-steel shin guards over white boots, white gloves",
+  "clothingSubtype": "fitted infantry drill jacket",
+  "clothes": "a cornflower-blue wool drill jacket buttoned to its standing collar and cut close over the chest and narrow waist, wide mustard-tan cuffs and a mustard-tan collar band, brass buttons in two rows, close black wool breeches, a black leather belt with a brass buckle, tall polished black boots, short black leather gloves",
   "palette": [
    [
-    "pale blue",
-    "#b5d3ea"
+    "cornflower blue",
+    "#5a84d0"
    ],
    [
-    "pure white",
-    "#fbfbfd"
+    "mustard tan",
+    "#c9a45a"
    ],
    [
-    "dull steel",
-    "#6d7a88"
+    "drill black",
+    "#1a1a1d"
    ]
   ],
-  "kit": "a smooth, plain white guard's staff, shoulder-high, with dull-steel caps",
-  "variant": "smooth white staff",
-  "work": "Intimidation: stands guard for the thrall master and escorts captives exactly as ordered"
+  "kit": "a short wooden practice staff wrapped in black leather at both ends",
+  "variant": "practice staff",
+  "work": "Intimidation: trains recruits in the Training Pit"
  },
  {
   "kind": "merc",
   "group": "intimidation",
   "job": "Intimidation (work skill)",
   "id": "intimidation-7",
-  "name": "Orc broken-chain pit trainer",
-  "archetypeFamily": "berserker",
-  "twist": "A soft-spoken orc pit trainer who teaches patience well but loses his own in battle.",
-  "personality": "soft-spoken, patient, intense, explosive",
-  "expression": "a quiet, level look with a smoulder in the eyes",
-  "face": "brick-brown skin, black hair in wild shoulder-length spikes, burning orange eyes with dark rims, a strong hooked nose, angular cheekbones, a clean-shaven heavy chin, large jutting tusks",
+  "name": "Orc veteran pit master",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grim orc veteran who trains pit fighters hard and hopes none of them ever see real war.",
+  "personality": "grim, stern, watchful, protective",
+  "expression": "a heavy, unsmiling stare",
+  "face": "a rugged, handsome adult orc face with deep forest-green skin, a heavy jutting brow, a broad flat-bridged nose, a square jaw under a short grey-shot black beard, thick medium tusks, deep-set grey eyes, the right eye scarred half-closed, grey-shot black hair pulled into a tight high topknot",
   "body": "bara",
-  "bodyText": "powerful bara build, wide back, deep bare chest, sculpted abs, corded forearms, thick thighs, brick-brown skin",
-  "mark": "",
-  "heightCm": 189,
-  "bulge": "large",
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "wrapped loincloth with a single arm guard",
-  "clothes": "one broad guard of layered hide-brown leather covering the left shoulder and the whole arm to the wrist, held by a strap under the other arm, the rest of his chest, abs and back bare, a snug crimson cotton loincloth wound close round the hips and knotted behind with nothing hanging from it, a broken grey chain bracelet on the bare right wrist, bare thighs, crimson shin wraps, bare feet",
+  "bodyText": "massive sculpted muscle, broad chest and hard abs, thick arms and shoulders, deep forest-green skin",
+  "mark": "eye: right eye scarred half-closed",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "half-plate over a sleeveless padded jack",
+  "clothes": "a battered, dented iron-grey steel breastplate and a single left pauldron over a sleeveless bruise-violet quilted padded jack, both thick arms bare, lantern-yellow arming cords tied at the shoulder, a wide iron-grey tasset belt, loose grey wool trousers tucked into heavy iron-toed boots, worn steel vambraces",
   "palette": [
    [
-    "crimson",
-    "#a80f22"
+    "iron grey",
+    "#5d6168"
    ],
    [
-    "chain grey",
-    "#8f969b"
+    "bruise violet",
+    "#5e3a6e"
    ],
    [
-    "hide brown",
-    "#4e3325"
+    "lantern yellow",
+    "#e6c34a"
    ]
   ],
-  "kit": "a pair of weighted iron training chains with hide-wrapped grips",
-  "variant": "weighted training chains",
-  "work": "Intimidation: trainer at the Training Pit, who teaches new fighters patience and control",
-  "lowerGarment": "a snug crimson cotton loincloth wound close round the hips"
+  "kit": "a blunt iron practice longsword with a worn leather-wrapped grip",
+  "variant": "practice longsword",
+  "work": "Intimidation: trains pit fighters in the Training Pit"
  }
 ]

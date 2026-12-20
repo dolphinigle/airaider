@@ -95,45 +95,46 @@
   "group": "thrall-melee",
   "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
   "id": "thrall-melee-3",
-  "name": "Catkin farmhand thrall",
-  "archetypeFamily": "earnest rookie",
-  "twist": "A determined young adult catkin farmhand who volunteers for every bout with sword and shield.",
-  "personality": "willing, determined, honest, hard-working",
-  "expression": "a bright, determined smile with raised brows",
-  "face": "a handsome young adult house cat face with a firm jaw, pale ginger fur with soft cream stripes, a white muzzle and chin, a straight pink nose, tall upright ears, eager blue eyes; tousled short strawberry-red hair growing out of his crown fur, falling between the ears",
+  "name": "Catkin arena spearman thrall",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned catkin arena veteran who teaches new fighters the hard way with his spear.",
+  "personality": "patient, tough, dry, steady, quietly proud",
+  "expression": "a calm, set jaw and a level one-eyed stare",
+  "face": "a lean, weathered adult lynx face, sandy-grey fur with dark spots on the brow and cheeks, a white muzzle and chin, broad white cheek ruffs flaring past the jaw, tall ears with long black tufts, a short dusky-pink nose, his left eye scarred shut under a pale healed seam, a sharp amber right eye; a short grizzled crop of salt-and-pepper hair growing out of his crown fur",
   "body": "hunk",
-  "bodyText": "fit, farm-strong hunk furry build, firm chest, strong forearms and solid calves, pale ginger striped fur with a white furry chest, a slim striped tail",
-  "mark": "",
-  "heightCm": 177,
+  "bodyText": "tall, broad-shouldered hunk furry build, hard defined arms and back, a deep chest in white fur, sandy-grey spotted fur down the arms and flanks, a short black-tipped bobtail",
+  "mark": "eye: left eye scarred shut under a pale healed seam",
+  "heightCm": 186,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a double-layered sleeveless barley-coloured sackcloth tunic, rope-laced at both shoulders and belted snug at the waist with the hem at the hips, tight green-grey knee breeches with one darned knee, bare calves, plain straw-soled sandals, strong arms bare",
+  "clothes": "long strips of dust-tan cloth wound snug and crosswise round his torso from ribs to waist, with both shoulders and his furry upper chest bare, a faded rust rag knotted round his left forearm, rag-brown rough trousers tied at the waist and under each knee with rope, bare feet",
   "palette": [
    [
-    "barley",
-    "#c4a973"
+    "dust tan",
+    "#a89474"
    ],
    [
-    "green grey",
-    "#71796b"
+    "rag brown",
+    "#6b5644"
    ],
    [
-    "faded sky",
-    "#82a0b0"
+    "faded rust",
+    "#9a5a3e"
    ]
   ],
-  "kit": "a plain iron short sword and a round planked wooden shield with an iron rim",
-  "variant": "short sword and shield",
-  "work": "Melee: gladiator drills with sword and shield in the arena",
-  "disposition": "Willing",
-  "before": "A farmhand who brought in the barley harvest",
+  "kit": "a battered ash-shafted spear with a notched leaf-shaped iron head and a cord-wrapped grip",
+  "variant": "battered leaf-bladed spear",
+  "work": "Melee: fights in arena bouts for show and drills the new gladiators",
+  "disposition": "Enduring",
+  "before": "A spear fighter in a travelling arena troupe",
   "clothesKind": "rags",
   "ragsCut": "fitted",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "a short sword and a round wooden shield",
-  "keepsake": "a faded sky-blue ribbon tied round his upper arm"
+  "jobPiece": "a battered spear",
+  "keepsake": "",
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",

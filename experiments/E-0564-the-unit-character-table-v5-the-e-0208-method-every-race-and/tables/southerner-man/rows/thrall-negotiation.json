@@ -4,48 +4,49 @@
   "group": "thrall-negotiation",
   "job": "Negotiation (top skill of a thrall)",
   "id": "thrall-negotiation-1",
-  "name": "Indian spice-broker thrall",
-  "archetypeFamily": "smiling schemer",
-  "twist": "A soft-spoken Indian spice broker who agrees with everyone and always comes out ahead.",
-  "personality": "soft-spoken, agreeable, patient, calculating",
-  "expression": "a gentle, knowing smile under the moustache",
-  "face": "an Indian face, fair warm skin, oiled black hair combed back neatly, a thick glossy black moustache, soft full cheeks, heavy-lidded smiling dark eyes, a rounded nose",
+  "name": "Indian cloth-merchant apprentice thrall",
+  "archetypeFamily": "earnest rookie",
+  "twist": "An eager Indian cloth merchant's apprentice who learns every price and haggles with honest enthusiasm.",
+  "personality": "eager, honest, hardworking, cheerful, quick to learn",
+  "expression": "a bright, open, eager smile, brows raised and attentive",
+  "face": "an Indian face, rich brown skin, short springy black curls, bright eager brown eyes under thick dark brows, a broad straight nose, clean-shaven round cheeks, a wide warm mouth",
   "body": "musclegut",
-  "bodyText": "broad, heavy musclegut build, thick fair-skinned arms and a round firm belly under the coat",
+  "bodyText": "big strong arms and broad shoulders, a thick brown chest over a big round belly, sturdy heavy legs",
   "mark": "",
   "heightCm": 176,
   "bulge": "none",
-  "clothingFamily": "non-revealing, plain",
-  "clothingSubtype": "long merchant's coat",
-  "clothes": "long faded-turmeric high-collared merchant's coat to the knees, buttoned down the front with several frayed buttons missing, cinnamon piping worn thin, loose worn-white cotton trousers, cracked cinnamon slippers",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long loose faded-mustard cotton kurta to the knee, patched in dusty brown at the elbows and hem, side seams split, sleeves pushed to the forearms, loose dull teal cotton trousers frayed at the ankles, bare feet",
   "palette": [
    [
-    "faded turmeric",
-    "#c49a43"
+    "faded mustard",
+    "#b99a4c"
    ],
    [
-    "worn white",
-    "#e4dfd2"
+    "dusty brown",
+    "#6a5847"
    ],
    [
-    "cinnamon",
-    "#8a4f34"
+    "dull teal",
+    "#4f7672"
    ]
   ],
-  "kit": "a small brass hand scale with two shallow pans",
-  "variant": "brass hand scale",
-  "work": "Negotiation: trader, buying and selling spices for the company store",
+  "kit": "a worn hide-bound ledger with a plain cover and a reed pen",
+  "variant": "hide ledger and reed pen",
+  "work": "Negotiation: bargaining over bolts of cloth with traders at the trading post",
   "heritage": "indian",
-  "skin": "fair",
+  "skin": "brown",
   "dress": "southern",
-  "disposition": "Schemer",
-  "before": "A spice broker who outbid every rival at market",
-  "clothesKind": "worn-out",
-  "ragsCut": "",
+  "disposition": "Earnest worker",
+  "before": "A cloth merchant's apprentice in a busy bazaar",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
   "restraintWeight": "light",
-  "restraint": "A hinged iron collar sits snug round his thick neck, its front smooth and plain all the way round.",
-  "jobPiece": "small brass hand scale",
-  "keepsake": "a brass weighing coin on a thin cord round his neck"
+  "restraint": "A riveted rough dark iron collar sits snug round his thick neck, its front smooth and plain all the way round.",
+  "jobPiece": "hide-bound ledger and reed pen",
+  "keepsake": "",
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",

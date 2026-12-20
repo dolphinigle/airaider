@@ -4,36 +4,36 @@
   "group": "lightning",
   "job": "Lightning (Magic fighting style)",
   "id": "lightning-1",
-  "name": "Elf storm caller",
-  "archetypeFamily": "chuunibyou",
-  "twist": "A grandiose elf storm caller who claims the heavens themselves are her loyal army.",
-  "personality": "grandiose, theatrical, fearless, generous",
-  "expression": "a wide, triumphant smile with blazing eyes",
-  "face": "fair skin, long pointed ears, a striking adult face with high cheekbones, strong arched black brows and a wide expressive mouth, crackling bright yellow eyes, wild black hair to the waist in thick windblown waves streaked with lightning yellow",
+  "name": "Elf storm duchess",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A proud elf duchess who strikes with lightning from her sceptre and expects every enemy to bow.",
+  "personality": "proud, commanding, elegant, sharp-witted, generous to the loyal",
+  "expression": "a haughty curl of the lips, chin raised, looking down along her nose",
+  "face": "an ageless adult elf face with dusky brown skin, long pointed ears hung with gold lightning-bolt drop earrings, high sculpted cheekbones, a straight proud nose, full lips painted deep plum, a small gold beauty mark under the right eye; long gleaming gold hair in heavy loose waves swept over one shoulder; violet-grey eyes under strong arched brows and heavy lashes",
   "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, smooth fair skin, a softly toned bare midriff",
+  "bodyText": "a tall curvy hourglass figure with a full bust, a clear narrow waist and round hips, smooth dusky brown skin on her bare back, sides and one long leg",
   "mark": "",
-  "heightCm": 172,
+  "heightCm": 175,
   "clothingFamily": "revealing",
-  "clothingSubtype": "midriff gown with a dramatic cloak",
-  "clothes": "a floor-length thundercloud-slate cloak with a tall flared collar, white silk lining and jagged gold-yellow embroidery along the edges, over a two-part gown of heavy slate stormcloth: a structured sleeveless bodice with a white-edged neckline that ends at the ribs, a bare midriff, and a full skirt slit to mid-thigh on one side over a white underskirt, a wide gold-yellow belt, white gloves to the elbow, slate heeled boots",
+  "clothingSubtype": "boned gown with an open back and laced side cutouts",
+  "clothes": "a boned amethyst-night satin gown with a stiff high collar edged in gold, a structured closed front bodice piped with gold zigzag braid, the back cut open to the waist, diamond-shaped cutouts at both sides of the ribs laced across with gold cord, short puffed pale orchid cap sleeves, a full floor-length skirt slit up the front to mid-thigh over a pale orchid silk underskirt, long gold satin gloves to the elbow and gold heeled pumps",
   "palette": [
    [
-    "thundercloud",
-    "#474b6b"
+    "amethyst night",
+    "#3b1f5e"
    ],
    [
     "lightning gold",
-    "#ffe83b"
+    "#f7d23e"
    ],
    [
-    "white",
-    "#f2f4ff"
+    "pale orchid",
+    "#e6c4ec"
    ]
   ],
-  "kit": "a forked spear made of bright yellow lightning, no taller than her shoulder",
-  "variant": "forked lightning spear",
-  "work": "Leadership: recruiter, winning new hands for the company with rousing speeches"
+  "kit": "a waist-high gilded storm sceptre crowned with a small gold coronet that cradles a crackling orb of golden lightning",
+  "variant": "storm sceptre",
+  "work": "Negotiation: brokers the camp's grain deals with merchants"
  },
  {
   "kind": "merc",

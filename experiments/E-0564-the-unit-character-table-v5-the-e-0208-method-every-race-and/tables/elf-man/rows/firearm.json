@@ -4,37 +4,37 @@
   "group": "firearm",
   "job": "Firearm (Ranged fighting style)",
   "id": "firearm-1",
-  "name": "Elf twin-pistol showman",
-  "archetypeFamily": "showman",
-  "twist": "A dashing elf gunslinger who spins two pistols for applause and salutes the crowd afterwards.",
-  "personality": "dashing, confident, playful, generous",
-  "expression": "a bright, winning grin with one brow raised",
-  "face": "a handsome adult elf face with warm golden skin, long pointed ears with small gold hoops, golden-red hair swept back into a long high tail with loose strands at the temples, bright amber eyes, high cheekbones, a straight nose, a clean-shaven strong jaw",
-  "body": "hunk",
-  "bodyText": "a fit, muscular build with a broad golden chest, defined abs, a narrow waist and long legs",
-  "mark": "",
-  "heightCm": 184,
+  "name": "Elf clan raider",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A roaring elf clan raider who fires a bronze hand cannon and charges in after the smoke.",
+  "personality": "loud, fearless, reckless, hearty",
+  "expression": "a wild open-mouthed grin with bared teeth and blazing eyes",
+  "face": "long pointed elf ears with small bone rings, ruddy tanned skin, a rugged adult face with high broad cheekbones, a short straight nose and a heavy square jaw, bold red tribal bands tattooed across both cheekbones, fierce green eyes under thick copper brows, wild copper-red hair in thick braids strung with bone beads, a short braided copper beard at the chin",
+  "body": "bara",
+  "bodyText": "massive and powerful with broad shoulders, a thick sculpted chest, sharply cut abs and heavy arms, ruddy tanned skin, red tribal bands tattooed across the chest",
+  "mark": "tattoo: red tribal bands across his chest and cheekbones",
+  "heightCm": 190,
   "bulge": "none",
-  "clothingFamily": "revealing",
-  "clothingSubtype": "open chest, cropped stage jacket",
-  "clothes": "a cropped parade-white jacket with kingfisher-blue lapels, cuffs and gold buttons, worn open on a bare chest and abs, a wide flamingo-pink sash tied in a big bow at the back, tight white trousers with a kingfisher side stripe, two holsters on a slim belt, polished white knee boots",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "powder bandolier over a bare chest with a fur kilt",
+  "clothes": "a broad wolfsbane-purple leather powder bandolier slung across the bare chest, hung with small bone-capped powder flasks, a short ochre-dyed fur kilt to mid-thigh on a wide belt with a bone buckle, wolfsbane-purple cloth bands wound around both upper arms, fur-trimmed rust-red hide boots to the calf; chest, abs and arms bare",
   "palette": [
    [
-    "parade white",
-    "#fbf7ee"
+    "wolfsbane purple",
+    "#5b3a6e"
    ],
    [
-    "kingfisher",
-    "#0fa3b8"
+    "ochre",
+    "#c78a2a"
    ],
    [
-    "flamingo",
-    "#ff7f9a"
+    "rust red",
+    "#a33a22"
    ]
   ],
-  "kit": "a pair of ornate flintlock pistols with pearl grips and gilded barrels",
-  "variant": "twin ornate pistols",
-  "work": "Artistry: performs juggling and pistol-spinning tricks on the tavern stage"
+  "kit": "a bronze hand cannon, a short heavy bronze barrel on a carved wooden haft, with a coiled slow match cord",
+  "variant": "hand cannon",
+  "work": "Survival: hunts game and dresses the hides for the camp"
  },
  {
   "kind": "merc",
@@ -78,37 +78,37 @@
   "group": "firearm",
   "job": "Firearm (Ranged fighting style)",
   "id": "firearm-3",
-  "name": "Elf hand-cannon siege gunner",
-  "archetypeFamily": "ruthless pragmatist",
-  "twist": "A ruthless elf siege gunner who counts powder, walls and odds before he counts men.",
-  "personality": "ruthless, calculating, blunt, composed",
-  "expression": "a cool, measuring stare with a faint hard smirk",
-  "face": "a hard, handsome adult elf face with tanned skin, long pointed ears, short black hair with close-cropped sides, dark stubble, narrow calculating brown eyes, low straight brows, sharp cheekbones, a heavy square jaw",
+  "name": "Elf sea gunner",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grim elf sea gunner who fires a blunderbuss steadily and still hears old cannon at night.",
+  "personality": "grim, steady, quiet, watchful",
+  "expression": "a steady, far-off look with a tight, unsmiling mouth",
+  "face": "long pointed elf ears, tanned weather-worn skin, a lean handsome adult face with hollow cheeks, a sharp narrow nose and a firm jaw under light salt-white stubble, tired dark grey eyes with faint lines at the corners under low straight brows, tousled short salt-white hair",
   "body": "hunk",
-  "bodyText": "a powerful, muscular build with heavy shoulders, thick tanned arms, a hard flat stomach and strong thighs",
-  "mark": "",
-  "heightCm": 192,
+  "bodyText": "tall and broad-shouldered with a firm chest, defined abs and strong arms, tanned skin, a long healed burn scar across the chest",
+  "mark": "body scar: a long burn scar across his chest",
+  "heightCm": 186,
   "bulge": "none",
-  "clothingFamily": "armored",
-  "clothingSubtype": "blackened breastplate over a padded gunner's coat",
-  "clothes": "a blackened iron breastplate shaped to the chest, thick quilted dun sleeves strapped tight at the upper arms, a warning-orange neckcloth tucked into a low black gorget, a knee-length split skirt of heavy black leather with orange stitched edges over dun trousers, long black gunner's gloves, iron-toed boots",
+  "clothingFamily": "military",
+  "clothingSubtype": "naval gunner's jacket open over a bare chest",
+  "clothes": "a short weathered wine-dark naval gunner's jacket with pale gold collar and cuffs and tarnished brass buttons, worn open over the bare chest and abs, sleeves rolled to the forearms, fitted sail-white canvas breeches on a black leather belt, sail-white stockings and buckled black shoes",
   "palette": [
    [
-    "powder black",
-    "#29292b"
+    "wine dark",
+    "#5a1e2e"
    ],
    [
-    "dun",
-    "#b79e72"
+    "pale gold",
+    "#e8c870"
    ],
    [
-    "warning orange",
-    "#d9662b"
+    "sail white",
+    "#e9e4d8"
    ]
   ],
-  "kit": "a heavy iron hand cannon with a thick banded barrel and a short wooden stock, a leather pouch of iron shot",
-  "variant": "heavy hand cannon",
-  "work": "Smithing: casts iron shot and forges gun barrels at the forge"
+  "kit": "a brass-mouthed blunderbuss with a flared bell muzzle and a dark wooden stock, a horn powder flask",
+  "variant": "blunderbuss",
+  "work": "Crafting: splices and coils rope for the camp's stores"
  },
  {
   "kind": "merc",

@@ -4,43 +4,43 @@
   "group": "thrall-smithing",
   "job": "Smithing (top skill of a thrall)",
   "id": "thrall-smithing-1",
-  "name": "Catkin bell-smith thrall",
-  "archetypeFamily": "scary softie",
-  "twist": "A scowling catkin bell smith who frightens the apprentices and quietly makes tiny bells for kittens.",
-  "personality": "gruff, intimidating, patient, secretly tender",
-  "expression": "a heavy scowl with a hard, level glare",
-  "face": "a handsome adult face with tanned skin, a square jaw, a strong straight nose and full lips; thick, low dark brows over glaring gold eyes with slit pupils; dark maroon hair in a rough wolfish cut, choppy layers to the collarbone; orange-and-black tiger-striped cat ears",
+  "name": "Catkin court silversmith thrall",
+  "archetypeFamily": "brat",
+  "twist": "A smug catkin silversmith who knows her filigree is the finest and loves to be admired.",
+  "personality": "smug, vain, charming, playful, deeply skilled",
+  "expression": "a pleased, smug half-smile under half-lidded eyes",
+  "face": "a refined adult face with cool porcelain skin, a narrow oval shape, high cheekbones, a delicate straight nose, a softly dimpled chin and thin smirking lips; vivid violet eyes with slit pupils under fine dark brows; sleek silver-white hair pinned up in a smooth high chignon with a long straight fringe sweeping over one brow; Siamese pointed cat ears, cream shading to dark brown at the tips",
   "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm smith's shoulders, tanned skin on the bare upper arms, a heavy ringed tiger tail",
+  "bodyText": "an hourglass figure, a full bust, a narrow waist and round hips, cool porcelain skin on her bare collarbones, upper chest and forearms; a slim Siamese tail, cream shading to dark brown at the tip",
   "mark": "",
-  "heightCm": 170,
+  "heightCm": 163,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a snug soot-dark sackcloth bodice vest with rough hide patches, laced up the front, its wide straps crossed at the back, bare shoulders and upper arms, forearms bound in dull maroon cloth strips, thick soot-grey trousers with bell-bronze patches at the knees, heavy scuffed work boots",
+  "clothes": "a scorched cream linen shirt unlaced low to a cleavage-baring neckline, sleeves rolled above the elbows, tucked into close-fitting patched soot-black breeches, a frayed dull lilac rag knotted round her waist as a sash, bare feet",
   "palette": [
    [
-    "soot",
-    "#403a37"
+    "scorched cream",
+    "#d8ccb2"
    ],
    [
-    "bell bronze",
-    "#a97f45"
+    "soot black",
+    "#39363a"
    ],
    [
-    "dull maroon",
-    "#74413f"
+    "dull lilac",
+    "#9a85a8"
    ]
   ],
-  "kit": "a bronze hand bell with a plain turned wooden handle",
-  "variant": "bronze hand bell",
-  "work": "Smithing: casts, files and tunes bronze bells at the forge",
-  "disposition": "Menacing",
-  "before": "A village bell smith who refused to cast cannons",
+  "kit": "a small jeweller's hammer with a slim polished head and a short wooden handle",
+  "variant": "jeweller's chasing hammer",
+  "work": "Smithing: works fine silver filigree and fittings at the forge",
+  "disposition": "Charmer",
+  "before": "A court silversmith famed for her silver filigree",
   "clothesKind": "rags",
-  "ragsCut": "fitted",
+  "ragsCut": "open",
   "restraintWeight": "middle",
-  "restraint": "A rough iron manacle on each wrist, the two joined by a long dark chain, and a riveted iron collar round her neck, its front smooth and plain all the way round.",
-  "jobPiece": "bronze hand bell",
+  "restraint": "A rough iron cuff on each wrist, the two joined by a short chain, and a slim riveted iron collar round her throat, its front smooth and plain all the way round.",
+  "jobPiece": "a small jeweller's hammer",
   "keepsake": ""
  },
  {

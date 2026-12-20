@@ -4,41 +4,41 @@
   "group": "dark",
   "job": "Dark (Magic fighting style)",
   "id": "dark-1",
-  "name": "Slavic black-guard swordsman",
-  "archetypeFamily": "blind loyalist",
-  "twist": "A Slavic black guard who obeys his lord's every word and never asks why.",
-  "personality": "obedient, silent, unquestioning, fearless",
-  "expression": "blank, steady stare, mouth closed",
-  "face": "a Slavic face, very pale skin, broad high cheekbones, a straight blunt nose, a heavy square jaw, clean-shaven, full unsmiling lips, flat grey eyes under straight black brows, black hair cropped close",
+  "name": "Slavic shadow-fist berserker",
+  "archetypeFamily": "berserker",
+  "twist": "A quiet Slavic who wraps his fists in living shadow and falls into a roaring frenzy in battle.",
+  "personality": "quiet, watchful, steady, fierce in battle",
+  "expression": "a calm, brooding stare with a banked fire behind it",
+  "face": "a Slavic face with ruddy fair skin, wide flat cheekbones, a broad straight nose and a heavy square jaw, low thick brows over deep-set green eyes, dark copper hair in a rough shoulder-length mane, a thick short dark copper beard",
   "body": "bara",
-  "bodyText": "massive sculpted build, very broad shoulders, thick pecs and hard abs, very pale skin",
-  "mark": "",
-  "heightCm": 189,
+  "bodyText": "huge sculpted chest, thick bare arms and hard abs, ruddy fair skin under thick dark copper chest and arm hair, a pale healed claw scar raked down the left shoulder and upper arm",
+  "mark": "body scar: a pale claw scar raked down the bare left shoulder and upper arm",
+  "heightCm": 188,
   "bulge": "none",
   "clothingFamily": "armored",
-  "clothingSubtype": "black lamellar with half-helm",
-  "clothes": "void-black lamellar cuirass laced with royal violet cord, short-spiked black shoulder plates, a closed black half-helm with cheek guards that leaves his eyes and mouth clear, black plated gauntlets, thick black trousers, pewter-plated boots, a heavy royal violet cloak to the calves; only his face shows",
+  "clothingSubtype": "sleeveless scale with barbarian fur",
+  "clothes": "a sleeveless bog-iron scale vest to the hips, laced at the sides and fitted over the chest, under a shaggy dark bearskin mantle around the shoulders clasped with a wolfsbane-gold disc, thick bare arms, nightshade-purple cloth wraps on the forearms, fitted dark nightshade wool trousers, a wide iron-studded belt, tall dark leather boots trimmed with bearskin",
   "palette": [
    [
-    "void black",
-    "#131217"
+    "bog iron",
+    "#4a4640"
    ],
    [
-    "royal violet",
-    "#5a2a8f"
+    "nightshade",
+    "#4b2a6e"
    ],
    [
-    "dull pewter",
-    "#868a92"
+    "wolfsbane gold",
+    "#c9a227"
    ]
   ],
-  "kit": "a broad straight sword with a pewter hilt, its blade sheathed in solid darkness edged with violet light",
-  "variant": "darkness-sheathed sword",
-  "work": "Intimidation: keeps new thralls in line for the thrall master",
+  "kit": "claws of living shadow wreathed over both fists, violet-black with faint gold sparks",
+  "variant": "shadow claws over the fists",
+  "work": "Athletics: chops and stacks firewood in the Work Yard",
   "heritage": "slavic",
   "skin": "fair",
   "dress": "northern",
-  "bodyHair": "none"
+  "bodyHair": "standard"
  },
  {
   "kind": "merc",

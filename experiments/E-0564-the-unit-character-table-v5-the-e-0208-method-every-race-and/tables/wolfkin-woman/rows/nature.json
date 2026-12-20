@@ -4,36 +4,36 @@
   "group": "nature",
   "job": "Nature (work skill)",
   "id": "nature-1",
-  "name": "Wolfkin cider-orchard keeper",
-  "archetypeFamily": "onee-san",
-  "twist": "A warm, teasing wolfkin who tends the cider orchard and looks after everyone who helps her pick.",
-  "personality": "warm, teasing, capable, generous",
-  "expression": "a fond, knowing smile with one brow lifted",
-  "face": "a mature, handsome adult face with light tan skin, full cheeks and a generous mouth; honey-brown hair in a thick, loose side braid with strands falling at the temples; large brown wolf ears with paler inner fur; warm amber eyes with laugh lines",
+  "name": "Wolfkin pumpkin grower",
+  "archetypeFamily": "rival",
+  "twist": "A fiercely competitive wolfkin pumpkin grower who means to beat one stubborn neighbour at the harvest fair.",
+  "personality": "competitive, proud, loud, hardworking, warm",
+  "expression": "a bold, challenging grin with one brow raised",
+  "face": "a round, sunny adult face with tanned skin and a heavy dusting of freckles over the nose and cheeks, a short straight nose, a strong chin and thick strawberry-blonde brows; long wavy strawberry-blonde hair pulled into a high, bouncing tail; bright ginger wolf ears standing straight up; wide-set hazel eyes",
   "body": "voluptuous",
-  "bodyText": "a very full bust, wide hips, soft strong thighs and rounded arms firm from picking; light tan skin; a bushy brown wolf tail with a cream tip",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, strong farm-worked arms; sun-tanned freckled skin over the shoulders and arms; a bushy ginger wolf tail",
   "mark": "",
-  "heightCm": 173,
+  "heightCm": 172,
   "clothingFamily": "revealing",
-  "clothingSubtype": "bare-back halter dress",
-  "clothes": "russet linen harvest dress with a high halter collar and a bare back, a broad brown leather waist belt, the buttoned skirt open to the knee over a cream underskirt, an apple-green kerchief tied at the belt, tall laced brown boots",
+  "clothingSubtype": "farm bodice with a cleavage window",
+  "clothes": "a harvest-orange laced farm bodice with a diamond-shaped cleavage window held by vine-green criss-cross lacing, short puffed straw-cream linen sleeves, a full flounced vine-green skirt to the knee over a straw-cream ruffled petticoat edge, a straw-cream waist sash tied at the side and sturdy brown laced ankle boots",
   "palette": [
    [
-    "russet",
-    "#a4502c"
+    "harvest orange",
+    "#d9692b"
    ],
    [
-    "cream",
-    "#f3e6c8"
+    "vine green",
+    "#4d7a2e"
    ],
    [
-    "apple green",
-    "#8fae4a"
+    "straw cream",
+    "#f3e6b8"
    ]
   ],
-  "kit": "a shoulder-high apple-picking pole with a cloth catch-bag and a wicker basket of red and green apples",
-  "variant": "apple-picking pole",
-  "work": "Nature: tends the farm's cider orchard, pruning the trees and picking the apples"
+  "kit": "a broad, curved harvest knife with a wooden grip and a large ribbed orange pumpkin with a curling green stem",
+  "variant": "broad harvest knife",
+  "work": "Nature: grows pumpkins and squash in the garden plots and brings in the harvest"
  },
  {
   "kind": "merc",
@@ -112,36 +112,36 @@
   "group": "nature",
   "job": "Nature (work skill)",
   "id": "nature-4",
-  "name": "Wolfkin black-tulip grower",
-  "archetypeFamily": "chuunibyou",
-  "twist": "A grand, theatrical wolfkin who grows black tulips and calls her flower beds an empire of night.",
-  "personality": "theatrical, proud, passionate, sincere",
-  "expression": "a lofty, dramatic smile with gleaming eyes",
-  "face": "a striking oval adult face with pale skin, high cheekbones, a pointed chin and dark plum lips; perfectly straight black hair to the waist, parted in the centre and fading to violet at the ends; sleek black wolf ears; long-lashed violet eyes",
+  "name": "Wolfkin garden beekeeper",
+  "archetypeFamily": "kuudere",
+  "twist": "A calm, wordless wolfkin beekeeper who tends the garden hives and never wastes a movement.",
+  "personality": "calm, quiet, unhurried, attentive, gentle",
+  "expression": "a still, half-lidded gaze with a small closed mouth",
+  "face": "a soft oval adult face with smooth light brown skin, full cheeks, a small rounded nose and full, calm lips; pale gold eyes under straight black brows; a sleek, glossy black bob cut level with the jaw and blunt bangs just above the eyes; black wolf ears set low and relaxed",
   "body": "curvy",
-  "bodyText": "a graceful hourglass figure with a full bust, a narrow waist, round hips and long smooth legs; pale skin; a glossy black wolf tail",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; light brown skin; a sleek black wolf tail",
   "mark": "",
-  "heightCm": 169,
-  "clothingFamily": "revealing",
-  "clothingSubtype": "cropped puff-sleeved blouse with petal trousers",
-  "clothes": "a cropped black silk blouse with huge tulip-shaped puffed sleeves to the elbow, a deep V neckline and a stiff tulip-purple collar standing behind the neck, a bare midriff, high-waisted wide black trousers layered from hip to ankle in long overlapping petals lined in tulip purple, a lemon silk cord tied at the waist with two tassels, black heeled garden boots",
+  "heightCm": 166,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "beekeeper's smock",
+  "clothes": "a long, loose smoke-white linen beekeeper's smock buttoned from the throat to the shins and drawn in at the waist by a honey-coloured cord, a wide-brimmed smoke-white straw hat with a fine net veil pinned up on the brim, a garden-rose kerchief knotted at the neck, honey-coloured leather gauntlets with wide cuffs to the elbow and soft smoke-white cloth boots",
   "palette": [
    [
-    "black",
-    "#1c1820"
+    "smoke white",
+    "#ecebe4"
    ],
    [
-    "tulip purple",
-    "#5b2a6e"
+    "honey",
+    "#d89a2a"
    ],
    [
-    "lemon",
-    "#efe06a"
+    "garden rose",
+    "#b5475a"
    ]
   ],
-  "kit": "an ornate long-spouted silver watering can and a black leather satchel of tulip bulbs",
-  "variant": "silver watering can",
-  "work": "Nature: plants, waters and breeds the black tulips in the flower garden"
+  "kit": "a tin bee smoker with leather bellows, a flat steel hive tool and a wooden frame of golden honeycomb",
+  "variant": "bee smoker and hive tool",
+  "work": "Nature: keeps the garden beehives and gathers the honeycomb and wax"
  },
  {
   "kind": "merc",

@@ -103,8 +103,8 @@
   "mark": "",
   "heightCm": 174,
   "clothingFamily": "skimpy",
-  "clothingSubtype": "one-strap tube top with draped breeches",
-  "clothes": "a thick faded-peach cloth tube top with worn-cream banding, held by one broad quilted carrying strap over the left shoulder, the other shoulder, arms and midriff bare; a long dusty-teal cloth wound low round the hips and tucked between the legs into loose draped breeches that end at the knee, bare calves and scuffed flat cream shoes",
+  "clothingSubtype": "bandeau with dungaree shorts",
+  "clothes": "a thick faded-peach cloth bandeau, bare shoulders and arms, under worn dusty-teal canvas dungaree shorts with a small square bib sitting low at the waist, one wide strap buttoned over the shoulder and the other hanging loose at the hip, the legs cut off frayed at the upper thigh and patched with worn-cream canvas; worn-cream padded knee wraps, bare calves and scuffed flat cream shoes; a strip of midriff bare above the bib",
   "palette": [
    [
     "faded peach",
@@ -136,44 +136,44 @@
   "group": "thrall-athletics",
   "job": "Athletics (top skill of a thrall)",
   "id": "thrall-athletics-4",
-  "name": "Dragonkin trench-digger thrall",
-  "archetypeFamily": "haunted veteran",
-  "twist": "A broken dragonkin army trench digger who carries water all day and hardly raises her eyes.",
-  "personality": "silent, weary, obedient, gentle",
-  "expression": "lowered eyes and a tired, distant look",
-  "face": "a beautiful, weary adult woman's face with pallid skin, hollow cheeks, a long fine nose and faint shadows under the eyes; lank charcoal hair to the collarbone, streaked with white and falling past one cheek; one full swept-back slate horn and one horn broken to a short stub; pale grey eyes with slit pupils; dull slate scales at the temples",
-  "body": "slender",
-  "bodyText": "tall-looking and willowy with long legs, a narrow waist and lean, wiry arms; pallid skin, slate scales over the collarbones and shoulders, a long slate scaled tail",
+  "name": "Dragonkin bridge-builder thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A reluctant dragonkin bridge builder who hauls stone quietly and steps in whenever someone falls.",
+  "personality": "reluctant, quiet, kind, steady, worried",
+  "expression": "a tired, worried look with brows drawn together and lips pressed softly shut",
+  "face": "an adult dragonkin woman's oval face with fair ruddy skin, flushed across the cheeks, a firm square jaw, a straight nose and a soft full lower lip; wide-set worried blue-grey eyes with slit pupils under straight brows drawn together; light brown wavy hair tied back in a short loose tail, wisps falling at the temples and nape; plain curved slate-blue horns sweeping back from the hairline; a few small grey-blue scales high on the cheekbones",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, strong arms and shoulders from hauling; fair ruddy skin, grey-blue scales over both shoulders, a slate-blue scaled tail",
   "mark": "",
-  "heightCm": 168,
+  "heightCm": 172,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a long, loose coat-dress cut from a mud-grey army blanket, closed down the front with trench-brown ties, with a sagging wide collar, overlong sleeves falling to the knuckles and a ragged hem at mid-calf; a washed-olive cloth strip tied at the waist; loose trench-brown foot cloths; covered from neck to calf",
+  "clothes": "a hemp-grey rough cloth work tunic wrapped across the body and belted tight at the waist with a faded ochre cord, its sleeves torn off at the shoulders, arms and scaled shoulders bare, its frayed hem at mid-thigh, quarry-dust cloth strips bound round the shins, bare knees, worn rawhide sandals",
   "palette": [
    [
-    "mud grey",
-    "#77716a"
+    "hemp grey",
+    "#8d897d"
    ],
    [
-    "trench brown",
-    "#5c4d40"
+    "quarry dust",
+    "#c7bba3"
    ],
    [
-    "washed olive",
-    "#85856a"
+    "faded ochre",
+    "#a98b55"
    ]
   ],
-  "kit": "a wooden water bucket with iron hoops and a rope handle",
-  "variant": "wooden water bucket",
-  "work": "Athletics: hauls water from the well for the Work Yard",
-  "disposition": "Broken will",
-  "before": "An army trench digger who outlived her company",
+  "kit": "a rough-cut grey stone block",
+  "variant": "rough-cut stone block",
+  "work": "Athletics: hauls and stacks cut stone blocks in the Work Yard",
+  "disposition": "Resigned",
+  "before": "A bridge builder who laid the stones of river crossings",
   "clothesKind": "rags",
-  "ragsCut": "covered",
-  "restraintWeight": "light",
-  "restraint": "A rough dark iron cuff sits on each ankle over the foot cloths, with no chain between them.",
-  "jobPiece": "a wooden water bucket",
-  "keepsake": "a tarnished regimental button on a cord round her neck"
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A thin band of rough hide is tied with cord round her left upper arm, nothing else on her.",
+  "jobPiece": "a rough-cut stone block",
+  "keepsake": ""
  },
  {
   "kind": "thrall",

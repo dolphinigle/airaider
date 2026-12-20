@@ -92,43 +92,43 @@
   "group": "thrall-lore",
   "job": "Lore (top skill of a thrall)",
   "id": "thrall-lore-3",
-  "name": "Catkin temple-archivist thrall",
-  "archetypeFamily": "mysterious",
-  "twist": "A secretive catkin temple archivist who guards old knowledge closely and answers every question with a calm smile.",
-  "personality": "secretive, patient, clever, composed",
-  "expression": "a faint closed-lipped smile under heavy lids",
-  "face": "a striking adult face with dusky golden skin, a long elegant nose, a defined jaw and dark-lined lids; heavy-lidded jade eyes with slit pupils; dark purple hair drawn smoothly back into one long, low rope braid; large bronze Mau cat ears with dark brown spots",
-  "body": "curvy",
-  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, dusky golden skin, a long bronze cat tail with dark spots and a dark tip",
+  "name": "Catkin archive bookbinder thrall",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A diligent catkin bookbinder who mends torn archive volumes all day and takes pride in every spine.",
+  "personality": "diligent, patient, proud of her craft, warm, steady",
+  "expression": "a small satisfied smile with focused, softened eyes",
+  "face": "a warm, full adult face with warm medium-brown skin, broad soft cheekbones, a straight nose with a rounded tip, full lips and a gently rounded chin; warm amber eyes with slit pupils under thick, softly arched dark brows; dark chocolate hair gathered in a big loose low bun at the nape, soft waves escaping round her temples and cheeks; brown tabby cat ears striped in dark and light brown",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, smooth warm medium-brown skin on her forearms and neck; a long striped brown tabby tail",
   "mark": "",
-  "heightCm": 167,
-  "clothingFamily": "skintight",
-  "clothingSubtype": "full-length body wraps with a short cape",
-  "clothes": "faded deep-turquoise temple wraps of thick opaque cloth bound closely round torso, arms and legs down to the ankle, the edges frayed and mended, a short pleated dusk-purple cape covering the shoulders, a broad waistband with tarnished copper thread, flat turquoise cloth slippers",
+  "heightCm": 166,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted knit dress with an apron",
+  "clothes": "a snug faded-walnut wool knit dress darned at the elbows and hem, close-fitting from the high round neck to the calf, its long sleeves pushed up above the elbows, a stiff glue-stained buff canvas bib apron tied tight at the waist, an ink-green cloth band round one wrist and scuffed walnut cloth slippers; brown forearms show",
   "palette": [
    [
-    "deep turquoise",
-    "#2d6b73"
+    "faded walnut",
+    "#6e5340"
    ],
    [
-    "dusk purple",
-    "#574a6c"
+    "glue-stained buff",
+    "#cbb58d"
    ],
    [
-    "tarnished copper",
-    "#a8704c"
+    "ink green",
+    "#4a6656"
    ]
   ],
-  "kit": "a tightly rolled old parchment scroll closed with a plain purple wax seal",
-  "variant": "sealed scroll",
-  "work": "Lore: curator, sorting and preserving the household's old scrolls and relics",
-  "disposition": "Schemer",
-  "before": "The keeper of a desert temple's closed archive",
+  "kit": "a half-bound book with a blank board cover and loose stitched spine, and a smooth bone folder",
+  "variant": "bone folder and half-bound book",
+  "work": "Lore: mends and rebinds torn old volumes for the curator's archive",
+  "disposition": "Earnest worker",
+  "before": "A bookbinder in a busy city archive bindery",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "light",
-  "restraint": "She wears a single thin hammered iron collar, its front smooth and plain all the way round, with no chain.",
-  "jobPiece": "sealed scroll",
+  "restraint": "A plain rough dark iron cuff locked round each ankle, the left cuff and the right cuff not joined by any chain.",
+  "jobPiece": "a half-bound book and a bone folder",
   "keepsake": ""
  },
  {

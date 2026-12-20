@@ -4,75 +4,75 @@
   "group": "intimidation",
   "job": "Intimidation (work skill)",
   "id": "intimidation-1",
-  "name": "Dragonkin gate warden",
-  "archetypeFamily": "cool guy",
-  "twist": "A cool dragonkin warden who leans by the gate and ends quarrels with one raised brow.",
-  "personality": "cool, confident, observant, sparing with words",
-  "expression": "half-lidded look, one brow ridge raised, faint smirk",
-  "face": "glossy steel-blue scales with a pale grey jaw and throat, a long clean-cut snout, sleek dark horns swept straight back, long navy hair growing from the crown between the horns and tied in a high tail, half-lidded ice-blue eyes",
-  "body": "hunk",
-  "bodyText": "tall hunk build, broad shoulders, narrow waist, defined bare arms, glossy steel-blue scales, pale grey scaled chest and belly, long sleek tail",
+  "name": "Dragonkin show-off pit trainer",
+  "archetypeFamily": "narcissist",
+  "twist": "A vain, handsome dragonkin pit trainer who shows off every move and expects his fighters to copy it.",
+  "personality": "vain, showy, confident, demanding, secretly generous",
+  "expression": "a smug, admiring half-smile with one brow ridge raised",
+  "face": "glossy plum-black scales with a warm gold jaw and throat, a handsome tapered snout with fine cheek ridges, a swept crown of five slim back-curving horns, long-lashed gold eyes, a neat row of small spines under the chin; slicked-back silver hair growing from his crown and combed smoothly back between the horns",
+  "body": "musclegut",
+  "bodyText": "big musclegut build, heavy arms and broad chest, a big round gold-scaled belly, glossy plum-black scales all over, thick strong tail",
   "mark": "",
-  "heightCm": 189,
-  "bulge": "none",
-  "clothingFamily": "skintight",
-  "clothingSubtype": "sleeveless laced hide coat",
-  "clothes": "a sleeveless steel-blue hide coat laced tight from collar to waist with pale lilac cord, its narrow tails split to the knee, over close jet trousers and high jet boots, his scaled arms bare to the shoulder",
+  "heightCm": 185,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "wrestling trunks, chest strap",
+  "clothes": "a single narrow plum leather strap crossing his bare scaled chest from shoulder to hip, fastened with a large polished white-gold buckle, white-gold armbands on both biceps, snug turquoise wool wrestling trunks with a plum waistband and a plain belt with nothing hanging from it, bare thighs, turquoise calf wraps and bare clawed feet",
   "palette": [
    [
-    "steel blue",
-    "#42647f"
+    "vain turquoise",
+    "#1fa6a0"
    ],
    [
-    "jet",
-    "#1b1c22"
+    "rich plum",
+    "#5a1f5c"
    ],
    [
-    "pale lilac",
-    "#cdbfe0"
+    "white gold",
+    "#f0e2b0"
    ]
   ],
-  "kit": "a long dark wooden baton shod with iron at both ends",
-  "variant": "iron-shod baton",
-  "work": "intimidation: gate warden who keeps order among the thralls for the thrall master"
+  "kit": "a slim rattan training cane tipped with a white-gold cap",
+  "variant": "rattan training cane",
+  "work": "Intimidation: trains fighters in the Training Pit, showing each throw and hold for them to copy",
+  "lowerGarment": "snug turquoise wool wrestling trunks with a plum waistband"
  },
  {
   "kind": "merc",
   "group": "intimidation",
   "job": "Intimidation (work skill)",
   "id": "intimidation-2",
-  "name": "Dragonkin cell-block jailer",
-  "archetypeFamily": "jaded cynic",
-  "twist": "A bored, heavy dragonkin jailer who has seen every escape plan and yawns at the next.",
-  "personality": "bored, dry, shrewd, hard to fool",
-  "expression": "heavy-lidded, unimpressed stare",
-  "face": "dull mud-green scales with a tan muzzle and throat, a wide blunt snout, thick brow ridges, curled brown horns with the tip of one chipped, no head hair: smooth scales over his crown, heavy-lidded yellow eyes",
-  "body": "musclegut",
-  "bodyText": "big muscles with a big round belly, thick arms and heavy thighs, dull mud-green scales, broad tan scaled chest and belly, thick blunt tail",
-  "mark": "",
-  "heightCm": 184,
-  "bulge": "large",
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "wrestling trunks with a shoulder strap",
-  "clothes": "one broad stone-grey leather strap from shoulder to ribs hung with tarnished brass keys at the side, bare scaled chest and round belly, tight faded maroon wool trunks with a plain brass-buckled belt with nothing hanging from it, flat stone-grey leather sandals",
+  "name": "Dragonkin thrall master",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A cold, practical dragonkin thrall master who keeps the captives fed, sorted and working without fuss.",
+  "personality": "cold, orderly, practical, unhurried, fair in his own way",
+  "expression": "a flat, measuring look that misses nothing",
+  "face": "matt dark charcoal scales with a dull verdigris-green jaw and throat, a long squared snout, heavy smooth brow ridges, straight horns swept flat back along the skull, a cold green left eye, the right eye clouded pale; no head hair: smooth scales over his crown between the horns",
+  "body": "hunk",
+  "bodyText": "tall hunk build, broad shoulders, firm chest and a trim waist, matt charcoal scales all over, verdigris-green scaled chest and belly, long tapering tail",
+  "mark": "eye: right eye clouded pale",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "thrall master's coat, side-buttoned",
+  "clothes": "a hip-length storm-black wool coat buttoned up one side from hip to a high stiff collar with tallow horn buttons, oxidised-green piping along the edges, cut close over his chest and waist, sleeves rolled to the elbow over bare scaled forearms, slim oxidised-green breeches and black buckled shoes",
   "palette": [
    [
-    "faded maroon",
-    "#8a4a4f"
+    "storm black",
+    "#1c2230"
    ],
    [
-    "tarnished brass",
-    "#a08a4a"
+    "oxidised green",
+    "#4f8a6f"
    ],
    [
-    "stone",
-    "#9b988f"
+    "tallow",
+    "#e4d6b0"
    ]
   ],
-  "kit": "a great iron ring of heavy cell keys",
-  "variant": "cell key ring",
-  "work": "intimidation: jailer who guards the thralls' cells for the thrall master",
-  "lowerGarment": "tight faded maroon wool trunks"
+  "kit": "a heavy iron key ring and a wax ledger tablet scored with tally strokes",
+  "variant": "key ring and tally tablet",
+  "work": "Intimidation: thrall master, keeping the captives fed, counted and set to their work"
  },
  {
   "kind": "merc",
@@ -154,37 +154,37 @@
   "group": "intimidation",
   "job": "Intimidation (work skill)",
   "id": "intimidation-5",
-  "name": "Dragonkin governor of prisoners",
-  "archetypeFamily": "gentleman",
-  "twist": "A courteous dragonkin governor of prisoners who says please and is obeyed at once.",
-  "personality": "courteous, composed, firm, fair",
-  "expression": "level gaze, small polite smile",
-  "face": "deep sapphire scales with a cream jaw and throat, a refined straight snout, high cheek ridges, polished black horns curving up and back, no head hair: smooth scales over his crown, composed grey eyes",
-  "body": "hunk",
-  "bodyText": "upright hunk build, square shoulders, firm chest, trim waist, deep sapphire scales, cream scaled chest and belly, smooth tapering tail",
+  "name": "Dragonkin Training Pit drillmaster",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A loud, fiery dragonkin trainer who runs the Training Pit and shouts every fighter through one more round.",
+  "personality": "loud, fiery, tireless, encouraging, stubborn",
+  "expression": "a wide open-mouthed grin, fangs bared, eyes blazing",
+  "face": "matt burnt-sienna scales with a sandy yellow jaw and throat, a short broad snout, a heavy square jaw, short thick horns jutting up and back, bristling cheek spines, fierce orange eyes; a spiked black head tuft of hair growing from his crown between the horns",
+  "body": "bara",
+  "bodyText": "towering bara build, huge shoulders and arms, sculpted abs, matt burnt-sienna scales all over, broad sandy-yellow scaled chest and belly, thick powerful tail",
   "mark": "",
-  "heightCm": 187,
+  "heightCm": 194,
   "bulge": "none",
-  "clothingFamily": "military",
-  "clothingSubtype": "fitted governor's frock coat",
-  "clothes": "a long navy frock coat buttoned close to the high collar, garnet cuffs and lining, silver buttons, navy epaulettes, a broad rich-cream sash around the waist, spotless cream gloves, straight navy trousers and polished black boots",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped hide",
+  "clothes": "tar-black hide bound tight round his chest and waist in overlapping bands stitched with ember-rose thread, bare arms and shoulders, fitted pit-iron grey hide leggings, padded ember-rose knee wraps, iron-grey cloth hand wraps and tar-black boots",
   "palette": [
    [
-    "navy",
-    "#1e2b52"
+    "pit iron",
+    "#5c6066"
    ],
    [
-    "rich cream",
-    "#f4e7c3"
+    "ember rose",
+    "#c24d5c"
    ],
    [
-    "garnet",
-    "#86203a"
+    "tar black",
+    "#18161a"
    ]
   ],
-  "kit": "a black walking cane with a plain round silver head",
-  "variant": "silver-headed cane",
-  "work": "intimidation: governor who oversees the captives' discipline as thrall master"
+  "kit": "a blunted ash training spear with a padded leather head",
+  "variant": "blunted training spear",
+  "work": "Intimidation: runs the Training Pit, driving fighters through round after round of sparring"
  },
  {
   "kind": "merc",

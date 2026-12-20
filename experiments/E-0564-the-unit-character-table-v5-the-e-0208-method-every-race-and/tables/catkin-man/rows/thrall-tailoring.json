@@ -50,45 +50,46 @@
   "group": "thrall-tailoring",
   "job": "Tailoring (top skill of a thrall)",
   "id": "thrall-tailoring-2",
-  "name": "Snow leopard catkin quilt-maker thrall",
-  "archetypeFamily": "innocent sweetheart",
-  "twist": "A shy, tender catkin quilt maker who saves every scrap and sews warmth for others.",
-  "personality": "shy, tender, thrifty, generous",
-  "expression": "a small bashful smile, a faint blush, eyes glancing aside",
-  "face": "a handsome adult snow leopard face with warm white fur and soft grey rosettes, a pure white muzzle, a pink-grey nose, strong cheekbones, gentle lilac eyes with long pale lashes, small rounded ears; soft wavy silver hair growing out of his crown fur, falling behind the ears to the nape",
+  "name": "Catkin laundry-hand thrall",
+  "archetypeFamily": "golden himbo",
+  "twist": "A sunny, simple catkin laundry hand who scrubs linen all day and smiles at everyone.",
+  "personality": "sunny, simple, obedient, warm, eager to please",
+  "expression": "a wide, open grin with bright, trusting eyes",
+  "face": "a handsome adult fawn ticked house cat face, warm golden fur with fine darker ticking, a pale cream muzzle and chin, a long straight nose with a rosy-brown tip, tall wide-set ears with dark tips, a firm square jaw; bright sky-blue eyes under soft golden brows; a spiked golden-blond head tuft swept up out of his crown fur, falling behind the ears",
   "body": "hunk",
-  "bodyText": "muscular hunk furry build, firm round chest, strong bare arms, a trim waist, warm white fur with grey rosettes, a paler furry chest, a very long thick tail",
+  "bodyText": "tall, well-muscled hunk furry build, broad shoulders and strong forearms, a pale cream furry chest, warm golden ticked fur over the arms, back and flanks, a long slim golden tail with a dark tip",
   "mark": "",
-  "heightCm": 178,
+  "heightCm": 186,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a sleeveless quilted vest pieced from dusty rose, pale grey and dull sage patches, hooked closed down one side and snug over the chest, snug pale-grey trousers with a frayed hem, arms bare",
+  "clothes": "a loose knee-length washed-white linen smock with a wide neck slipping to show his collarbones and the top of his cream furry chest, sleeves rolled above the elbows to bare his golden forearms, frayed at the hem; a damp blue-grey sackcloth apron tied over it at the waist and behind the neck, darkened with water at the front; a faded soap-yellow cloth tied as a plain band round one upper arm; bare feet",
   "palette": [
    [
-    "dusty rose",
-    "#b08583"
+    "washed white",
+    "#d6d1c4"
    ],
    [
-    "pale grey",
-    "#a6a39c"
+    "damp blue-grey",
+    "#7f8c95"
    ],
    [
-    "dull sage",
-    "#87917a"
+    "faded soap yellow",
+    "#c9b46e"
    ]
   ],
-  "kit": "a thick folded patchwork quilt in rose, grey and sage with a threaded needle tucked in its edge",
-  "variant": "patchwork quilt",
-  "work": "Tailoring: sews quilts and warm bedding from scraps at the tailor's workshop",
-  "disposition": "Shy",
-  "before": "A village quilt maker who sewed bedding for poor families",
+  "kit": "a wooden washboard with a ribbed scrubbing face and a cake of pale yellow soap",
+  "variant": "ribbed wooden washboard",
+  "work": "Tailoring: does the camp laundry, scrubbing, rinsing and wringing out the linen",
+  "disposition": "Docile",
+  "before": "A washerman's helper at a busy riverside inn",
   "clothesKind": "rags",
-  "ragsCut": "fitted",
+  "ragsCut": "covered",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "a folded patchwork quilt",
-  "keepsake": "a small sage-green cloth heart stitched to his vest"
+  "jobPiece": "a wooden washboard",
+  "keepsake": "",
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",

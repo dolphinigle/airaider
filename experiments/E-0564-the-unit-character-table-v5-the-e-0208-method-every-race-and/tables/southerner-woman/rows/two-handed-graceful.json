@@ -43,75 +43,75 @@
   "group": "two-handed-graceful",
   "job": "Two-handed graceful (Melee fighting style)",
   "id": "two-handed-graceful-2",
-  "name": "Island glaive sword dancer",
-  "archetypeFamily": "idol / diva",
-  "twist": "A radiant Island sword dancer who twirls a long glaive and thanks her rivals.",
-  "personality": "radiant, warm, gracious, showy, generous",
-  "expression": "a dazzling open smile",
-  "face": "a Polynesian islander face, warm brown skin, long thick dark curls threaded with orchid and yellow feathers, sparkling dark eyes, a broad soft nose, full lips, round high cheeks",
+  "name": "Island glaive swordswoman",
+  "archetypeFamily": "yandere",
+  "twist": "A devoted Island swordswoman who sweeps a long glaive for the one she loves and watches every rival.",
+  "personality": "devoted, gentle, intense, jealous, watchful",
+  "expression": "a sweet soft smile with a fixed, too-intent gaze",
+  "face": "a Polynesian islander face, fair skin with a warm undertone, wide high cheekbones, a soft rounded nose, full rosy lips, large dark doe eyes under straight brows, long straight glossy black hair falling to the waist with heavy blunt bangs, a small pearl stud in each ear",
   "body": "curvy",
-  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, warm brown bare arms, midriff and legs",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; fair warm-toned bare midriff and lower legs",
   "mark": "",
   "heightCm": 166,
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "crop top with a short skirt",
-  "clothes": "orchid-purple halter top edged with small lemon feathers, a sea-green split sarong floating open over short orchid shorts, lemon feather anklets, bare midriff",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cropped jeogori over bare midriff with slit skirt",
+  "clothes": "a cropped orchid-lilac silk jeogori with long sleeves, tied at the bust with a long seafoam ribbon bow over a fitted seafoam silk band, bare midriff, a long pleated deep-wine chima skirt from the hips, slit to mid-thigh over fitted wine shorts, seafoam cuffs, soft wine slippers",
   "palette": [
    [
-    "orchid",
-    "#b565c2"
+    "orchid lilac",
+    "#c49bd6"
    ],
    [
-    "lemon",
-    "#f4e26a"
+    "deep wine",
+    "#5c1a33"
    ],
    [
-    "sea green",
-    "#2e8b6e"
+    "seafoam",
+    "#9bd8c2"
    ]
   ],
-  "kit": "long glaive with a sea-green shaft, a crescent blade and orchid feather tassels below the blade",
-  "variant": "feather-tasselled glaive",
-  "work": "artistry: sword dancer performing for the camp and the tavern",
+  "kit": "a long glaive with a curved single-edged blade, a lacquered wine shaft and long seafoam ribbon tassels below the blade",
+  "variant": "ribbon-tasselled glaive",
+  "work": "Tailoring: sews and mends clothes and silks at the loom house",
   "heritage": "beach",
-  "skin": "brown",
-  "dress": "southern"
+  "skin": "fair",
+  "dress": "eastern"
  },
  {
   "kind": "merc",
   "group": "two-handed-graceful",
   "job": "Two-handed graceful (Melee fighting style)",
   "id": "two-handed-graceful-3",
-  "name": "Tribal spear-sword wanderer",
-  "archetypeFamily": "free spirit",
-  "twist": "A carefree Tribal wanderer who carries a long spear-sword and follows no master.",
-  "personality": "carefree, easy-going, independent, curious, bold",
-  "expression": "a wide, easy grin",
-  "face": "a Tribal face, deep brown skin, long braids strung with copper and green beads, warm amber eyes, a broad nose, a strong jaw, a wide grin",
+  "name": "Tribal takoba swordswoman",
+  "archetypeFamily": "femme fatale",
+  "twist": "A sultry Tribal swordswoman who sweeps a long two-handed blade in slow, beautiful arcs and smiles at her foes.",
+  "personality": "sultry, patient, confident, dangerous",
+  "expression": "a slow curving half-smile, heavy-lidded eyes",
+  "face": "a Tribal face, deep brown skin, a strong defined jaw, a long straight nose, a wide mouth with full dark lips, wide-set pale amber eyes under heavy lids, chin-length black twists framing the face",
   "body": "curvy",
-  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; firm deep-brown shoulders and arms",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; deep brown bare shoulders and arms",
   "mark": "",
-  "heightCm": 172,
+  "heightCm": 174,
   "clothingFamily": "skintight",
-  "clothingSubtype": "laced hide halter vest with a one-shoulder fur mantle and cross-bound leggings",
-  "clothes": "a pumpkin-dyed hide halter vest laced tight down the front with sinew and sewn with rows of small bone beads, a short charcoal wolf-fur mantle over one shoulder only, tight charcoal hide leggings cross-bound from ankle to thigh with lichen-green beaded thongs, a lichen-green leather baldric, a belt of wolf fangs",
+  "clothingSubtype": "strapped body-wrap with pelt mantle",
+  "clothes": "an ash-white cloth body-wrap wound snug from bust to hip and bound crosswise with black leather straps, bare shoulders and arms, a short grey wolf-pelt mantle over one shoulder, tight black leggings, black cloth-wrapped ankle boots",
   "palette": [
    [
-    "pumpkin",
-    "#e07b2a"
+    "ash white",
+    "#e3ded4"
    ],
    [
-    "charcoal",
-    "#33363b"
+    "charcoal black",
+    "#1c1c20"
    ],
    [
-    "lichen green",
-    "#9bb36b"
+    "glacier teal",
+    "#6fb4b9"
    ]
   ],
-  "kit": "long spear-sword: a broad straight blade on a short leather-wrapped haft",
-  "variant": "broad spear-sword",
-  "work": "survival: hunter, smoking game and tanning hides",
+  "kit": "a long straight two-handed takoba blade with a cross hilt and a glacier-teal wrapped grip",
+  "variant": "two-handed takoba",
+  "work": "Survival: hunts game and scrapes and cures hides for the camp",
   "heritage": "tribal",
   "skin": "brown",
   "dress": "wolfkin"

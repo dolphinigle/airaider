@@ -4,40 +4,40 @@
   "group": "two-handed-graceful",
   "job": "Two-handed graceful (Melee fighting style)",
   "id": "two-handed-graceful-1",
-  "name": "Indian flamberge duellist",
-  "archetypeFamily": "narcissist",
-  "twist": "A gorgeous, vain Indian swordsman who fights beautifully with a long flamberge and loves being watched.",
-  "personality": "vain, graceful, languid, charming, self-assured",
-  "expression": "a slow, pleased half-smile under lowered lashes",
-  "face": "An Indian face with fair warm skin, long almond eyes lined in kohl, languid gold irises, a straight fine nose, full lips and smooth high cheekbones; glossy dark wine-red hair in a high ponytail falling past the shoulders; gold hoops in both ears",
-  "body": "slender",
-  "bodyText": "slender and long-limbed, fair warm skin on a smooth bare shoulder and arm, a narrow waist, light defined muscle",
-  "mark": "",
-  "heightCm": 183,
+  "name": "Indian talwar veteran",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grave Indian veteran who fights with a long two-handed talwar and never speaks of his lost regiment.",
+  "personality": "grave, quiet, disciplined, protective",
+  "expression": "a still, tired gaze with a firm mouth",
+  "face": "an Indian face, warm brown skin, a long straight nose, thick dark level brows, a deep-set tired dark brown right eye, the left eye scarred shut by a pale vertical scar, high lean cheekbones, a strong clean jaw with short dark stubble, long straight black hair with one white streak tied in a low tail",
+  "body": "hunk",
+  "bodyText": "tall hunk build, broad brown shoulders, a firm muscled brown chest and defined abdomen, strong forearms",
+  "mark": "eye: a pale vertical scar closing his left eye",
+  "heightCm": 184,
   "bulge": "none",
   "clothingFamily": "revealing",
-  "clothingSubtype": "one-shouldered drape",
-  "clothes": "a blush-rose silk tunic draped over the left shoulder only, the right shoulder, arm and side of the chest bare, cinched by a wide gold belt, slit at the side to mid-thigh over fitted pearl-grey silk trousers, a royal-teal border along the hem, soft gold-trimmed slippers",
+  "clothingSubtype": "open chest robe",
+  "clothes": "a long wuxia-cut ash-grey robe with wide sleeves hanging open over his bare brown chest and abdomen, pale jade trim along the lapels and cuffs, a broad midnight-indigo sash wound twice round the waist, loose ash-grey trousers gathered into black cloth boots",
   "palette": [
    [
-    "blush rose",
-    "#f7bcc8"
+    "ashen grey",
+    "#6f6b72"
    ],
    [
-    "pearl grey",
-    "#dcdce4"
+    "midnight indigo",
+    "#232a4a"
    ],
    [
-    "royal teal",
-    "#05595b"
+    "pale jade",
+    "#9fd4b8"
    ]
   ],
-  "kit": "a long slender two-handed flamberge with a gilded wavy blade and a teal-wrapped hilt",
-  "variant": "gilded wavy flamberge",
-  "work": "Roguery: Salon courtier who charms and flatters the guests",
+  "kit": "a long two-handed talwar with a curved single-edged steel blade, a disc pommel and a pale jade cord wound round the long grip",
+  "variant": "two-handed talwar",
+  "work": "Leadership: drill trainer, teaching new recruits their places in the line",
   "heritage": "indian",
-  "skin": "fair",
-  "dress": "southern"
+  "skin": "brown",
+  "dress": "eastern"
  },
  {
   "kind": "merc",

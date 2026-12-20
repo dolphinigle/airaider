@@ -180,43 +180,43 @@
   "group": "thrall-mining",
   "job": "Mining (top skill of a thrall)",
   "id": "thrall-mining-5",
-  "name": "Orc slate-splitter thrall",
-  "archetypeFamily": "genki",
-  "twist": "A hearty orc slate splitter who loves hard days and returns from the pit beaming.",
-  "personality": "hearty, tireless, cheerful, hardy toiler",
-  "expression": "a wide, beaming grin with bright eyes",
-  "face": "a lively adult orc face with leaf-green skin, a firm rounded jaw, dimpled cheeks, a short straight nose dusted with darker green freckles, sunny brown eyes, and two sturdy little tusks in a broad grin; pointed ears; short wild carrot-orange curls",
-  "body": "athletic",
-  "bodyText": "toned, sporty muscle, firm shoulders, a flat defined stomach, strong thighs, leaf-green skin",
+  "name": "Orc salt-cutter thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A calm, precise orc salt miner who cuts flawless salt blocks exactly as she is told.",
+  "personality": "calm, precise, obedient, reserved",
+  "expression": "a still, unreadable face with a level, cool gaze",
+  "face": "a composed adult orc face with pale clay-brown skin, broad high cheekbones, a short straight nose, a soft rounded chin and full pale lips, small neat ivory tusks, long pointed ears, clear ice-blue eyes under fine pale brows, and straight pale blonde hair to the waist, gathered low at the nape and bound down its length with grey cord at even intervals",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, sturdy forearms, pale clay-brown skin",
   "mark": "",
-  "heightCm": 173,
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "crop top with short breeches",
-  "clothes": "a cropped, short-sleeved pit shirt in faded miner blue with a frayed hem and patched elbows, short chalk-grey breeches with a wide belt and carrot-orange side stitching, scuffed hide shin guards over sturdy ankle boots; her midriff and thighs are bare",
+  "heightCm": 178,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long salt-crusted white linen smock falling to the ankles, a deep hood lying back on the shoulders, loose sleeves rolled once to the forearm, a faded rock-salt-pink patch darned over one hip, cinched at the waist by a frayed grey rope belt, grey linen foot wraps; only the face, forearms and hands show",
   "palette": [
    [
-    "faded miner blue",
-    "#5c7591"
+    "salt white",
+    "#ddd8cc"
    ],
    [
-    "chalk grey",
-    "#bab6ac"
+    "rope grey",
+    "#8d8a84"
    ],
    [
-    "carrot",
-    "#c07a42"
+    "rock-salt pink",
+    "#c9a3a0"
    ]
   ],
-  "kit": "a broad flat slate chisel and a round wooden mallet",
-  "variant": "slate chisel, mallet",
-  "work": "Mining: splits slate into slabs and roof tiles",
-  "disposition": "Masochistic",
-  "before": "A slate splitter who supplied the village roofers",
-  "clothesKind": "worn-out",
-  "ragsCut": "",
-  "restraintWeight": "very light",
-  "restraint": "A frayed cord tied round one wrist.",
-  "jobPiece": "a slate chisel and mallet",
+  "kit": "a broad iron salt-cutting chisel and a small wooden mallet",
+  "variant": "salt-cutting chisel",
+  "work": "Mining: cutting salt blocks in the mine",
+  "disposition": "Perfectly trained",
+  "before": "A salt-block cutter at a royal salt mine",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a broad iron salt-cutting chisel",
   "keepsake": ""
  }
 ]

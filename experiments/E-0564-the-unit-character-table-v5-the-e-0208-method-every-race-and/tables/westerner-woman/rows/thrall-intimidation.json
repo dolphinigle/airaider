@@ -51,47 +51,47 @@
   "group": "thrall-intimidation",
   "job": "Intimidation (top skill of a thrall)",
   "id": "thrall-intimidation-2",
-  "name": "European gallows-guard thrall",
-  "archetypeFamily": "scary softie",
-  "twist": "A scowling European gallows guard who frightens newcomers and quietly saves them the warmest blankets.",
-  "personality": "gruff, resentful, watchful, secretly kind",
-  "expression": "a heavy, sullen scowl with a glare from under her brows",
-  "face": "a European face with fair skin, a strong square jaw, a broad straight nose and heavy black brows drawn into a scowl; fierce grey eyes; unruly thick black hair to the middle of her back, with rough strands falling beside her cheeks",
+  "name": "European thief-taker thrall",
+  "archetypeFamily": "tsundere",
+  "twist": "A prickly European thief-taker who resents her chains and still keeps the new captives firmly in line.",
+  "personality": "prickly, proud, resentful, dutiful, secretly fair",
+  "expression": "a sullen sideways glare, cheeks flushed with irritation and lips pressed tight",
+  "face": "a European face, grown and sharp, with fair skin, a strong straight nose, a squared jaw, a dimpled chin and dark auburn brows drawn low; narrow, bright green eyes; deep auburn hair shaved close on the left side, the rest falling in one long heavy wave over the right shoulder",
   "body": "curvy",
-  "bodyText": "tall, sturdy hourglass figure, a full bust, a clear waist, round hips, firm shoulders, fair skin on her neck and hands",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips; fair skin on her bare arms, collarbones and the line of her belly",
   "mark": "",
-  "heightCm": 177,
+  "heightCm": 170,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a heavy mud-grey sackcloth surcoat to the knee with its frayed hood lying back on her shoulders, a faded brick-red cloth belt knotted at the waist, long rough sleeves patched with sack tan, thick sack-tan trousers and worn cloth-wrapped boots",
+  "clothes": "a torn rust-brown sleeveless jerkin of rough wool cut to the hip, hanging open and frayed at the armholes over a tight faded charcoal cloth band wrapped snug across the chest, rough dull-mustard breeches fitted close to the leg and patched at one knee, bare feet; arms, collarbones and a strip of belly show",
   "palette": [
    [
-    "mud grey",
-    "#6b655c"
+    "rust brown",
+    "#87583f"
    ],
    [
-    "faded brick",
-    "#8b5447"
+    "faded charcoal",
+    "#4a4848"
    ],
    [
-    "sack tan",
-    "#ad9470"
+    "dull mustard",
+    "#a98d4e"
    ]
   ],
-  "kit": "a big iron ring of old cell keys",
-  "variant": "ring of cell keys",
-  "work": "Intimidation: keeps new captives in order for the thrall master",
+  "kit": "a short wooden cudgel with a worn cord-wrapped grip",
+  "variant": "short wooden cudgel",
+  "work": "Intimidation: helps the thrall master keep newly bought captives in line",
   "heritage": "european",
   "skin": "fair",
   "dress": "western",
   "disposition": "Resentful",
-  "before": "A guard who kept watch at the town gallows",
+  "before": "A thief-taker who hunted runaways and pickpockets for coin",
   "clothesKind": "rags",
-  "ragsCut": "covered",
-  "restraintWeight": "middle",
-  "restraint": "Rough iron fetters on both ankles are joined by a short chain, a separate rawhide cuff sits on each wrist, and a hinged iron collar closes round her neck.",
-  "jobPiece": "an iron ring of cell keys",
-  "keepsake": "a small knitted lamb in faded cream wool, tucked into her belt"
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron cuff on her left wrist and another on her right wrist, each joined by a short chain to a ring at the side of a hinged dark iron collar, its front smooth and plain all the way round, holding both wrists up close by her collarbones, with a rough iron fetter on her left ankle and another on her right ankle joined by a short chain.",
+  "jobPiece": "a short wooden cudgel",
+  "keepsake": ""
  },
  {
   "kind": "thrall",

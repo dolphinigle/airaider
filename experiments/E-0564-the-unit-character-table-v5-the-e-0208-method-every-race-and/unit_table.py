@@ -528,6 +528,15 @@ def lean(folder, want):
              'In the right column: four portraits of the same character, stacked top to bottom, each FILLING the entire square it occupies. Close-ups of the head and shoulders. Only the background behind the four portraits is transparent (real alpha). The entire painted scene on the left stays fully opaque to every edge. A thin horizontal cyan line separates each square from the next. Top to bottom: '
              + '; '.join(f.strip().rstrip('.') for f in x['faces']) + '.\n'); p = fem(p) + style + '\n'
         open(f'{O}/prompts/{x["id"]}.txt', 'w').write(p); bad = re.findall(r'\b(petite|child\w*|teen\w*|slave|latex|denim)\b', p, re.I); print(x['id'], len(p.split()), 'words', bad or '', '\n  ', x['pose'], '\n  ', x['place'], '|', x['faces'])
+def xrecolour():
+    """tables/TABLE/xnear.json {id: [[who, palette]..]}: looks whose scheme is under 30 from the same job in another race (written by gender_fix.py --colours) get a new one, also 35 from every scheme of their own table (one Opus medium call)"""
+    N = json.load(open(D + '/xnear.json')); R = rows('merc'); by = {x['id']: x for x in R}
+    msg = ('EVERY SCHEME OF THIS TABLE:\n' + '\n'.join(f'{x["id"]}: ' + ', '.join(f'{a} {b}' for a, b in x['palette']) for x in R)
+           + '\n\nThese looks have a colour scheme too close to the look of the same job in another race (mean RGB distance after the best matching; it must be at least 30 from those and at least 35 from every scheme of this table). Give each a clearly different scheme that still suits the person, the colouring of the face and the outfit. Change only colour words in "clothes" and "kit" and the palette.\n'
+           + '\n'.join(json.dumps({k: by[i][k] for k in ('id', 'name', 'face', 'clothes', 'lowerGarment', 'kit', 'palette') if k in by[i]} | {'tooNear': o}, ensure_ascii=False) for i, o in N.items())
+           + '\n\nReply with one JSON object per look, each on ONE line: {"id", "clothes", "kit", "palette", and "lowerGarment" where it was given}.')
+    for x in tries(lambda: P.lastjson(ask(system('merc'), msg, effort='medium')[0], len(N)), f'xrecolour {len(N)}'): by[x['id']].update({k: v for k, v in x.items() if k in ('clothes', 'kit', 'palette', 'lowerGarment')})
+    save(R); print('left in the table:', tooNear(R)); print('left across:', [(i, o[0], round(dist(by[i]['palette'], o[1]))) for i, oo in N.items() for o in oo if dist(by[i]['palette'], o[1]) < 30])
 def rebalance(kind='merc'):
     """a finished table that drifted from the guide (southerner-woman, 2026-12-20): one Opus medium call reads the whole table against the guide and picks the fewest looks to change in body, clothing family or dress culture; then one Opus medium call a batch writes those looks again, the same person"""
     R = rows(); M = [x for x in R if x['kind'] == kind]; n = len(M); q = Q[T]; by = {x['id']: x for x in R}
@@ -567,4 +576,4 @@ if __name__ == '__main__':
     elif c == 'lean': lean(a[0], a[1:])
     elif c == 'rebalance': rebalance(*a)
     elif c == 'plain': new = {x['id']: x for x in plain(set(a))}; save([new.get(x['id'], x) for x in rows()])
-    else: {'draft': draft, 'review': review, 'outfits': outfits, 'finish': finish, 'tidy': tidy, 'hair': hairs, 'tune': tune, 'audit': audit, 'recolour': recolour, 'mend': mend, 'marks': marks, 'check': check, 'rebalance': rebalance}[c]()
+    else: {'draft': draft, 'review': review, 'outfits': outfits, 'finish': finish, 'tidy': tidy, 'hair': hairs, 'tune': tune, 'audit': audit, 'recolour': recolour, 'mend': mend, 'marks': marks, 'check': check, 'rebalance': rebalance, 'xrecolour': xrecolour}[c]()

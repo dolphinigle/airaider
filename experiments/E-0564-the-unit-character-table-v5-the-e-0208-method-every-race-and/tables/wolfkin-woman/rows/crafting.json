@@ -4,36 +4,36 @@
   "group": "crafting",
   "job": "Crafting (work skill)",
   "id": "crafting-1",
-  "name": "Wolfkin drum maker",
-  "archetypeFamily": "genki",
-  "twist": "A bubbly wolfkin drum maker who tests every new drum loudly and gets the whole camp dancing.",
-  "personality": "bubbly, loud, generous, tireless",
-  "expression": "a wide open grin, bright eyes",
-  "face": "deep brown skin, a round-cheeked adult face with a broad soft nose, full lips and deep dimples; large honey-coloured eyes; springy black curls to the shoulders, tied up off the brow with a teal ribbon; upright black wolf ears",
-  "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, strong drummer's arms, deep brown skin, a bushy black wolf tail",
+  "name": "Wolfkin master cooper",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm, teasing wolfkin cooper who bends barrel staves with ease and looks after the whole workshop.",
+  "personality": "warm, teasing, capable, protective, easy-going",
+  "expression": "a wide knowing grin with one brow raised",
+  "face": "a strong, handsome adult face with golden-tan skin, a square jaw, thick straight brows, a broad straight nose and a wide generous mouth; a dusting of freckles over the nose; warm brown eyes; thick chestnut hair in a loose low bun under a knotted flax headscarf, stray curls at the temples and neck; tall chestnut wolf ears standing clear of the scarf",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, with firm rounded arms and strong forearms from the work; golden-tan skin; a thick, bushy chestnut wolf tail",
   "mark": "",
-  "heightCm": 162,
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "crop top with short shorts, fringed",
-  "clothes": "a sunflower-yellow suede halter top with a long swinging fringe, bare midriff and shoulders, snug short trousers in teal and terracotta patchwork, a broad terracotta leather tool belt sewn with teal beads, soft ankle boots",
+  "heightCm": 175,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "cooper's smock-dress with leather apron",
+  "clothes": "a loose teal-blue linen smock-dress to mid-calf with a modest square neckline and full sleeves rolled above the elbow, a heavy hoop-iron grey leather apron from chest to knee tied with broad straps, a knotted flax headscarf, flax wool stockings and sturdy grey leather work boots; face, forearms and hands show",
   "palette": [
    [
-    "sunflower",
-    "#f3bb2e"
+    "teal blue",
+    "#2f6f80"
    ],
    [
-    "teal",
-    "#1f8580"
+    "flax",
+    "#e3d3a4"
    ],
    [
-    "terracotta",
-    "#c8613f"
+    "hoop iron",
+    "#4c4f55"
    ]
   ],
-  "kit": "a round-headed wooden mallet, bentwood drum hoops and a small hide-covered hand drum",
-  "variant": "drum maker's mallet",
-  "work": "Crafting: bends the hoops and builds wooden drums in the workshop"
+  "kit": "a short-handled curved cooper's adze and an iron hoop driver with a wooden mallet",
+  "variant": "cooper's adze and hoop driver",
+  "work": "Crafting: shapes staves and fits iron hoops to make barrels and tubs in the workshop"
  },
  {
   "kind": "merc",
@@ -76,36 +76,36 @@
   "group": "crafting",
   "job": "Crafting (work skill)",
   "id": "crafting-3",
-  "name": "Wolfkin hammock and net maker",
-  "archetypeFamily": "lazy / laid-back",
-  "twist": "A contented wolfkin who knots hammocks and fishing nets at her own pace and tests each one thoroughly.",
-  "personality": "relaxed, contented, good-natured, unhurried",
-  "expression": "a drowsy, satisfied smile",
-  "face": "sun-tanned skin, a soft heart-shaped adult face with a short rounded nose, full lips and sun-flushed cheeks; half-lidded turquoise eyes; long messy wheat-brown hair falling past the shoulder blades, loose strands over the brow; sandy wolf ears, one tipped lazily sideways",
-  "body": "voluptuous",
-  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, sun-tanned skin, a thick sandy wolf tail",
+  "name": "Wolfkin bowl turner",
+  "archetypeFamily": "brat",
+  "twist": "A smug, spoiled wolfkin bowl turner who works a pole lathe and insists her bowls are the finest.",
+  "personality": "smug, spoiled, sharp-tongued, skilled, proud",
+  "expression": "a smug half-smile with her chin tilted up",
+  "face": "a round-cheeked adult face with fair pink skin, a short upturned nose, full pouting lips and a dimple in one cheek; narrow teal eyes under thin raised brows; honey-blonde hair in one high side ponytail of big bouncing curls, with a short swept fringe; small tawny wolf ears with dark tips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; fair pink skin; a fluffy tawny wolf tail with a dark tip",
   "mark": "",
-  "heightCm": 168,
+  "heightCm": 163,
   "clothingFamily": "revealing",
-  "clothingSubtype": "off-shoulder wrap top with a slit skirt",
-  "clothes": "a loose sea-green linen wrap shirt sliding off one shoulder, held by a wide knotted coral sash, a long sand-coloured cotton skirt split to mid-thigh on one side, a coral cord anklet, flat rope sandals",
+  "clothingSubtype": "laced bodice with a short ruffled skirt",
+  "clothes": "a firm lilac-pink bodice laced up the front with maple-brown cord and cut low to show cleavage, short puffed mint-cream sleeves, a short ruffled lilac-pink skirt over mint-cream bloomers, a maple-brown leather belt hung with a small tool roll, and laced maple-brown ankle boots; shoulders, upper chest and legs show",
   "palette": [
    [
-    "sea green",
-    "#6fb5a2"
+    "lilac pink",
+    "#d98ec9"
    ],
    [
-    "sand",
-    "#e2cfa5"
+    "maple brown",
+    "#a0602d"
    ],
    [
-    "coral",
-    "#ec8a70"
+    "mint cream",
+    "#dff2e3"
    ]
   ],
-  "kit": "a flat wooden netting needle wound with twine and a thick hank of pale rope",
-  "variant": "netting needle",
-  "work": "Crafting: knots rope hammocks and fishing nets in the workshop"
+  "kit": "a set of long-handled hook and gouge turning chisels and a polished maple-wood bowl",
+  "variant": "turning chisels",
+  "work": "Crafting: turns wooden bowls, cups and platters on a pole lathe in the workshop"
  },
  {
   "kind": "merc",

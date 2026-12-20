@@ -84,40 +84,40 @@
   "group": "frost",
   "job": "Frost (Magic fighting style)",
   "id": "frost-3",
-  "name": "European ice-dagger mercenary",
-  "archetypeFamily": "heartless sellsword",
-  "twist": "A cold European mercenary who freezes breath in the air and charges double in summer.",
-  "personality": "cold, greedy, unhurried, professional",
-  "expression": "flat, half-lidded stare, faint bored smirk",
-  "face": "a European face, pale cool-toned skin, a strong heavy jaw with light stubble, a slightly crooked nose, hooded grey eyes, straight thick brows, short ash-brown hair swept back from the forehead",
-  "body": "bara",
-  "bodyText": "massive bara build, huge round shoulders, thick arms and chest, sculpted abs, narrow hips, powerful thighs, pale skin",
+  "name": "European ice fisher",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A reluctant European ice fisher who never wanted frost magic but uses it to protect others.",
+  "personality": "gentle, reluctant, steady, protective, quiet",
+  "expression": "shy, rueful half-smile",
+  "face": "a European face with fair ruddy skin flushed pink across the cheeks and nose, a broad slightly crooked nose, round soft cheeks, a wide kind mouth; shaggy dark-gold hair falling loose over the ears and brow, a short dark-gold beard; soft grey eyes under heavy fair brows",
+  "body": "bear",
+  "bodyText": "big, heavy and broad, a soft round belly over solid muscle, fair ruddy skin, thick strong arms, wide shoulders and sturdy thighs",
   "mark": "",
-  "heightCm": 187,
+  "heightCm": 183,
   "bulge": "none",
-  "clothingFamily": "skintight",
-  "clothingSubtype": "laced hide suit",
-  "clothes": "sleeveless midnight-blue suit of soft matt hide, tight over the chest, abs and thighs, laced up the front and down both sides with dull copper cord, a thick pale breath-blue fur lining turned out at the high collar, bare shoulders and upper arms, long midnight-blue hide gloves past the elbow with copper buckles, a copper-studded belt, knee-high laced boots",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "hooded greatcoat",
+  "clothes": "long loose seal-grey wool greatcoat to the shins, buttoned from collar to belly with plain horn toggles, its deep hood lined with shaggy cream fur lying back on the shoulders, cream fur trim along the cuffs and hem, a wide cloudberry-orange knitted scarf wound twice round the neck, thick knitted cloudberry mittens, dark grey wool trousers tucked into tall fur-topped sealskin boots; only the face shows",
   "palette": [
    [
-    "frost midnight",
-    "#14284b"
+    "seal grey",
+    "#6a6f76"
    ],
    [
-    "breath blue",
-    "#b6e0ee"
+    "frost cyan",
+    "#8fd9e6"
    ],
    [
-    "dull copper",
-    "#a5643d"
+    "cloudberry",
+    "#f09a3a"
    ]
   ],
-  "kit": "a pair of long clear ice daggers and a low curl of freezing mist",
-  "variant": "mist, ice daggers",
-  "work": "Intimidation: the Training Pit's trainer, who keeps unruly thralls in line with a look",
+  "kit": "frost magic that forms a pair of barbed harpoons of clear frost-cyan ice, and a short wooden fishing gaff",
+  "variant": "ice-shard harpoons",
+  "work": "Survival: catches and smokes fish for the camp's stores",
   "heritage": "european",
   "skin": "fair",
-  "dress": "western"
+  "dress": "northern"
  },
  {
   "kind": "merc",

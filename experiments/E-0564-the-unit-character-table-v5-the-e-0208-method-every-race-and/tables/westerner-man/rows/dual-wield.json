@@ -125,37 +125,37 @@
   "group": "dual-wield",
   "job": "Dual wield (Melee fighting style)",
   "id": "dual-wield-4",
-  "name": "European twin-rapier duellist",
-  "archetypeFamily": "rival",
-  "twist": "A fiercely proud European duellist who trains with twin rapiers to defeat his old fencing partner.",
-  "personality": "proud, competitive, disciplined, fiery",
-  "expression": "confident, challenging half-smile",
-  "face": "a European face, fair skin, shoulder-length auburn hair in loose swept-back waves, a small neat auburn goatee, vivid blue eyes, arched auburn brows, a straight refined nose, a lifted firm chin",
-  "body": "hunk",
-  "bodyText": "athletic hunk build with broad shoulders, a firm chest, a trim waist and strong fencer's thighs, fair skin",
-  "mark": "",
-  "heightCm": 181,
+  "name": "European landsknecht sellsword",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold European landsknecht who fights with sword and dagger and counts his pay before anything.",
+  "personality": "cold, mercenary, disciplined, blunt",
+  "expression": "flat, unimpressed stare with a hard set mouth",
+  "face": "a European face with fair ruddy skin, a broad square jaw, a short straight nose and heavy straight brows; dark-gold hair cropped short and a neatly trimmed dark-gold beard; hard pale blue eyes; a long pale healed slash scar running from his left brow down across the cheek to the jaw",
+  "body": "bara",
+  "bodyText": "massive sculpted muscle with a broad chest, a flat hard waist and sculpted abs, thick arms and heavy thighs, fair ruddy skin flushed over the neck and forearms",
+  "mark": "face scar: a long healed slash from the left brow down across the cheek to the jaw",
+  "heightCm": 186,
   "bulge": "none",
-  "clothingFamily": "military",
-  "clothingSubtype": "cropped cavalier jacket",
-  "clothes": "cropped emerald military jacket fitted to the shoulders and buttoned to a short stand collar, slashed sleeves showing white linen, white frogging across the chest, a broad bright-violet silk sash around the waist, close white breeches, long white leather gauntlets with emerald cuffs, tall dark green riding boots; fully covered, the build showing through the fit",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "landsknecht slashed doublet, tight over muscle",
+  "clothes": "a deep teal landsknecht doublet cut tight over his huge chest and arms, its sleeves and chest slashed open in rows to show puffs of cream linen beneath, saffron-yellow banding at the cuffs and high collar, close-fitting hose striped in teal and saffron down each leg, a wide cream leather belt with a brass buckle, broad flat-toed brown cow-mouth shoes, and a flat slashed teal beret with one short cream plume",
   "palette": [
    [
-    "cavalier emerald",
-    "#12a06a"
+    "slash teal",
+    "#1f7a7a"
    ],
    [
-    "bright violet",
-    "#7048c8"
+    "saffron",
+    "#e8b52a"
    ],
    [
-    "white",
-    "#f9f6ef"
+    "puff cream",
+    "#f2e8d2"
    ]
   ],
-  "kit": "a matched pair of long slender rapiers with swept steel hilts and violet-wrapped grips",
-  "variant": "twin rapiers",
-  "work": "athletics: splits and stacks firewood in the Work Yard",
+  "kit": "a short broad katzbalger sword with an S-shaped guard and a parrying dagger with a ring guard",
+  "variant": "katzbalger sword and parrying dagger",
+  "work": "Smithing: grinds, edges and repairs the company's blades in the armoury",
   "heritage": "european",
   "skin": "fair",
   "dress": "western"

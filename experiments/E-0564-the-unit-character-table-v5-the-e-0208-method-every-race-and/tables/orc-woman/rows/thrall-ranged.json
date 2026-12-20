@@ -136,44 +136,44 @@
   "group": "thrall-ranged",
   "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
   "id": "thrall-ranged-4",
-  "name": "Orc pistol-duellist thrall",
-  "archetypeFamily": "brat",
-  "twist": "A conceited orc pistol duellist who winks at the crowd and expects roses after every shot.",
-  "personality": "conceited, flirtatious, spoiled, quick-witted",
-  "expression": "a smug half-smile, one brow raised",
-  "face": "an adult orc face with rosy sage skin, a heart-shaped outline with a firm chin, a slim upturned nose, glossy full lips, small polished tusks, long pointed ears with gold hoops, smug emerald eyes with long lashes; apricot hair in a sleek high side tail",
-  "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a trim waist, round hips and long shapely legs, rosy sage skin",
+  "name": "Orc mountain-shepherd sling thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A reluctant orc sling gladiator, once a mountain shepherd, who fights only because she must.",
+  "personality": "gentle, reluctant, steady, homesick, quietly brave",
+  "expression": "a soft faraway look with a small wistful frown",
+  "face": "a gentle adult orc face with pale celadon-green skin, wind-flushed cheeks with a light dusting of freckles, a straight slim nose, a soft wide mouth, small neat ivory tusks, long pointed ears, soft hazel eyes under gently arched chestnut brows, and long wind-tangled chestnut hair falling past her shoulders with two loose thin braids at the sides",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders and strong hill-walker's thighs and calves, a lean belly, pale celadon-green skin",
   "mark": "",
-  "heightCm": 170,
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "band top under an open cropped jacket, with short breeches",
-  "clothes": "a faded emerald duelling jacket cropped at the ribs and worn open over a sturdy old-lace-edged breast band, the midriff bare, short fitted russet breeches ending high on the thigh, scuffed russet knee boots",
+  "heightCm": 176,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "side cutouts: a sleeveless side-laced tunic",
+  "clothes": "a faded heather-blue wool shepherd's tunic, sleeveless, laced loosely down both sides with fleece-cream cord so strips of skin show from ribs to hip, the hem cut short to mid-thigh and frayed, worn over close-fitting fleece-cream wool shorts, fleece-cream wool leg wraps to the knee and scuffed soft hide shepherd's shoes; arms, sides and thighs bare",
   "palette": [
    [
-    "faded emerald",
-    "#43755a"
+    "faded heather blue",
+    "#6f7b96"
    ],
    [
-    "old lace",
-    "#dccfb5"
+    "fleece cream",
+    "#d8ceb6"
    ],
    [
-    "russet",
-    "#94553b"
+    "tassel red",
+    "#9c4a42"
    ]
   ],
-  "kit": "a long-barrelled flintlock duelling pistol with a curved walnut grip and worn brass fittings",
-  "variant": "duelling pistol",
-  "work": "Ranged: gladiator drills, pistol shooting for the arena",
-  "disposition": "Charmer",
-  "before": "A pistol duellist who fought for rich patrons",
+  "kit": "a long braided wool-and-hide war sling, with a small cloth pouch of smooth river stones",
+  "variant": "war sling",
+  "work": "Ranged: sling bouts for show in the arena",
+  "disposition": "Longing",
+  "before": "A mountain shepherd who drove flocks to high pasture",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "very light",
-  "restraint": "She wears only a slender rawhide collar, its front smooth and plain all the way round.",
-  "jobPiece": "a flintlock duelling pistol",
-  "keepsake": "a white lace cuff worn on one wrist"
+  "restraint": "A thin rawhide collar sits close round her neck, knotted at the side with two short loose ends.",
+  "jobPiece": "a long braided war sling",
+  "keepsake": "a small red woollen tassel from her old flock, tied into one side braid"
  },
  {
   "kind": "thrall",

@@ -180,43 +180,43 @@
   "group": "thrall-leadership",
   "job": "Leadership (top skill of a thrall)",
   "id": "thrall-leadership-5",
-  "name": "Wolfkin council-clerk thrall",
-  "archetypeFamily": "ambitious",
-  "twist": "A hungry wolfkin council clerk who volunteers for every duty and quietly counts each promotion.",
-  "personality": "ambitious, polite, observant, calculating, hard-working",
-  "expression": "a polite, closed-lipped smile with sharp, measuring eyes",
-  "face": "an elegant, angular adult face with fair skin, a narrow chin, a slim, slightly pointed nose and arched copper brows; keen amber eyes; copper-brown hair in a neat French twist with one thin strand loose at the cheek; trim, pointed copper wolf ears turned forward",
+  "name": "Wolfkin village steward thrall",
+  "archetypeFamily": "sweetheart",
+  "twist": "A kind wolfkin who entered service willingly to feed her village and now plans every work roster.",
+  "personality": "kind, selfless, steady, warm-hearted",
+  "expression": "a soft, contented smile with gentle eyes",
+  "face": "a grown woman's slim oval face with light olive skin, a softly pointed chin, a small straight nose, gently arched brows and a warm, closed-lip smile; gentle brown eyes with long dark lashes; a soft chin-length chestnut bob with a deep side part, one smooth wave falling across the brow; chestnut wolf ears with cream inner fur",
   "body": "slender",
-  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle and straight shoulders; smooth fair skin; a trim, well-brushed copper wolf tail",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle, light olive skin smooth over the shoulders and bare upper back; a fluffy chestnut wolf tail with a cream tip",
   "mark": "",
-  "heightCm": 173,
-  "clothingFamily": "uniform, body-hugging",
-  "clothingSubtype": "fitted clerk's tailcoat",
-  "clothes": "a faded plum-grey wool clerk's cutaway coat, tight through the waist with short worn tails behind, dull brass buttons with one missing, elbows neatly patched; a chalk-white linen shirt with a high neckband under it; fitted long plum-grey trousers with thin chalk stripes, shiny with wear at the knees; scuffed black buckled shoes",
+  "heightCm": 172,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "dress with a bare back",
+  "clothes": "a faded rose wool dress with a snug laced bodice cut to a sweetheart neckline, thin shoulder straps and the back open to the waist, its lacing frayed and re-tied with mismatched cord; a long worn sage skirt to mid-calf, patched at the hem in rose scraps; collarbones, arms and upper back bare; scuffed brown hide ankle shoes",
   "palette": [
    [
-    "plum grey",
-    "#6f6073"
+    "faded rose",
+    "#c48a8a"
    ],
    [
-    "chalk stripe",
-    "#d2ccc6"
+    "worn sage",
+    "#8e9a7e"
    ],
    [
-    "brass",
-    "#ad8a45"
+    "honey",
+    "#c9a35a"
    ]
   ],
-  "kit": "a bundle of iron and brass storeroom keys on a large ring",
-  "variant": "bundle of keys",
-  "work": "Leadership: under-steward who holds the storeroom keys and hands out the duties",
-  "disposition": "Schemer",
-  "before": "A council clerk who rose fast at city hall",
+  "kit": "a wooden-framed wax tablet scored with rows of roster tally strokes, and a bone stylus",
+  "variant": "wax roster tablet",
+  "work": "Leadership: steward who plans the camp's work rosters",
+  "disposition": "Willing",
+  "before": "A village granary keeper who shared out each harvest",
   "clothesKind": "worn-out",
   "ragsCut": "",
-  "restraintWeight": "middle",
-  "restraint": "Rough iron manacles close round both wrists with a short chain between them, and a thin hammered iron collar circles her neck above the neckband, its front smooth and plain all the way round.",
-  "jobPiece": "a bundle of storeroom keys on a ring",
-  "keepsake": "a brass seal ring with a blank face, worn on a string round her neck"
+  "restraintWeight": "very light",
+  "restraint": "A thin rawhide cord collar sits close round her throat, a small blank wooden tag hanging from its front.",
+  "jobPiece": "wax roster tablet",
+  "keepsake": "a honey-coloured woven wheat-straw charm on a cord round her neck"
  }
 ]

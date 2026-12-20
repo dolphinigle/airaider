@@ -4,39 +4,39 @@
   "group": "leadership",
   "job": "Leadership (work skill)",
   "id": "leadership-1",
-  "name": "Desert caravan captain",
-  "archetypeFamily": "born leader",
-  "twist": "A confident Desert caravan captain whom every rider follows gladly across the dunes.",
-  "personality": "confident, decisive, warm, fearless",
-  "expression": "a calm, assured half-smile",
-  "face": "a Desert face: warm brown skin, long black hair in a single thick braid down her back, dark eyes under straight strong brows, a high-bridged nose, high cheekbones, full lips",
-  "body": "athletic",
-  "bodyText": "toned, sporty muscle, firm shoulders, strong thighs; warm brown hands and throat",
+  "name": "Desert camp quartermaster",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A shut-in Desert quartermaster who keeps every supply list perfect from the comfort of her tent.",
+  "personality": "quiet, meticulous, private, sleepy, sharp-minded",
+  "expression": "half-lidded grey eyes, a faint drowsy smile",
+  "face": "a Desert face, fair skin with a faint warm tone, a narrow oval face, heavy-lidded sleepy grey eyes, thick straight dark brows, a long straight nose, a small wide mouth, messy dark-brown hair in a loose bun stuck through with a quill and soft strands falling at the cheeks",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle; fair warm-toned neck, wrists and hands",
   "mark": "",
-  "heightCm": 174,
-  "clothingFamily": "military",
-  "clothingSubtype": "cavalry: Cossack cherkeska",
-  "clothes": "a long faded khaki Cossack cherkeska fitted to the waist with rows of brass-capped cartridge loops across the chest, skirts to the calf split for riding, a rust-red tunic showing at the throat, a narrow slate belt, slate riding breeches, tall soft brown boots, a short slate fur hat",
+  "heightCm": 172,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted steward's coat-dress",
+  "clothes": "close-cut pewter-grey elven steward's coat-dress buttoned from a high collar to the waist with plum leaf-shaped buttons, fitted tight over the bust and waist, knee-length skirt split at both sides over slim plum breeches, plum leaf embroidery along the collar edge, wide mint cuffs turned back at the wrists, soft grey ankle boots",
   "palette": [
    [
-    "faded khaki",
-    "#a89f7a"
+    "pewter grey",
+    "#8a8c8e"
    ],
    [
-    "slate",
-    "#4e5d6c"
+    "plum",
+    "#5e2a5a"
    ],
    [
-    "rust red",
-    "#9e3d22"
+    "mint",
+    "#a9dcc0"
    ]
   ],
-  "kit": "a short brass-capped officer's baton and a curved brass signal horn on a cord",
-  "variant": "baton and horn",
-  "work": "Leadership: recruiter, signs on new riders and guards for the company",
+  "kit": "a wooden ledger board with clipped blank sheets, a long quill, and a stack of wax tablets tied on a cord",
+  "variant": "ledger board and wax tablets",
+  "work": "Leadership: steward, keeps the company's stores and supply lists in order",
   "heritage": "desert",
-  "skin": "brown",
-  "dress": "northern"
+  "skin": "fair",
+  "dress": "elven"
  },
  {
   "kind": "merc",
@@ -160,38 +160,38 @@
   "group": "leadership",
   "job": "Leadership (work skill)",
   "id": "leadership-5",
-  "name": "Mediterranean naval adjutant",
-  "archetypeFamily": "ambitious",
-  "twist": "A cold Mediterranean adjutant who climbs the ranks one perfect report at a time.",
-  "personality": "ambitious, precise, cool, tireless",
-  "expression": "a cool, appraising gaze",
-  "face": "a Mediterranean face: light olive skin, black hair in a sleek low bun, narrow grey eyes, thick dark brows, a high-bridged Roman nose, sharp cheekbones",
+  "name": "Mediterranean recruiting officer",
+  "archetypeFamily": "schemer",
+  "twist": "A smooth Mediterranean recruiting officer who signs up the finest fighters with sweet words and quiet bargains.",
+  "personality": "smooth, charming, calculating, patient, persuasive",
+  "expression": "a sly closed-lip smile, one brow raised",
+  "face": "a Mediterranean face, warm olive skin, high sharp cheekbones, a narrow aquiline nose, strongly arched dark brows, dark green eyes, a wide smiling mouth, small gold hoop earrings, black hair in a sleek side-swept low knot",
   "body": "slender",
-  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle; light olive neck and hands",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle; warm olive throat and hands",
   "mark": "",
-  "heightCm": 177,
+  "heightCm": 174,
   "clothingFamily": "military",
-  "clothingSubtype": "cavalry: hussar dolman and pelisse",
-  "clothes": "a fitted midnight-teal hussar dolman jacket with rows of rose-gold braid across the chest and rose-gold buttons, a midnight-teal pelisse trimmed with pearl-grey fur slung from one shoulder, a pearl-grey barrel sash at the waist, fitted midnight-teal riding breeches, tall black boots",
+  "clothingSubtype": "fitted officer coat with tails",
+  "clothes": "fitted ink-black officer coat buttoned to the waist with mustard buttons and long tails behind, mustard fringed epaulettes, collar open at the throat over an ice-blue silk cravat, a broad ice-blue sash from shoulder to hip, tight black breeches, tall black riding boots, a black tricorne edged in mustard braid",
   "palette": [
    [
-    "midnight teal",
-    "#1f4e5f"
+    "ink black",
+    "#1e1e24"
    ],
    [
-    "pearl grey",
-    "#c9cdd2"
+    "ice blue",
+    "#a9cde3"
    ],
    [
-    "rose gold",
-    "#c98f6b"
+    "mustard",
+    "#d1a128"
    ]
   ],
-  "kit": "sealed orders in a leather dispatch tube and a rose-gold pocket watch",
-  "variant": "dispatch tube",
-  "work": "Leadership: steward, keeps the officers' duty rosters and dispatches",
+  "kit": "a heavy leather purse of silver coins and a capped leather scroll case of blank enlistment papers",
+  "variant": "silver purse and scroll case",
+  "work": "Leadership: recruiter, signs on new fighters for the company",
   "heritage": "mediterranean",
   "skin": "olive",
-  "dress": "northern"
+  "dress": "western"
  }
 ]

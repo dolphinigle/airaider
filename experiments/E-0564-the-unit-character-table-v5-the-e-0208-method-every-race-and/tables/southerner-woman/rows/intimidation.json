@@ -160,39 +160,39 @@
   "group": "intimidation",
   "job": "Intimidation (work skill)",
   "id": "intimidation-5",
-  "name": "Mediterranean cell warden",
-  "archetypeFamily": "tsundere",
-  "twist": "A prickly Mediterranean warden who snaps at her captives and quietly makes sure each one is fed.",
-  "personality": "sharp, proud, dutiful, secretly caring",
-  "expression": "a pout and a sideways glare, faint blush",
-  "face": "a Mediterranean face, light olive skin, black hair in a tight braided crown, cool grey eyes, a straight Roman nose, dark sharp brows",
+  "name": "Mediterranean thrall master",
+  "archetypeFamily": "brat",
+  "twist": "A smug Mediterranean thrall master who expects every captive to bow and enjoys always being right.",
+  "personality": "smug, sharp-tongued, proud, exacting",
+  "expression": "a small knowing smirk, one brow raised",
+  "face": "a Mediterranean face, light olive skin, straight glossy black hair cut in a sharp blunt bob at the jaw with a heavy straight fringe, pale grey eyes under thin high-arched brows, a narrow straight nose, a pointed chin, thin dark lips",
   "body": "slender",
-  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, light olive skin",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle; light olive bare midriff and waist",
   "mark": "",
-  "heightCm": 160,
-  "clothingFamily": "military",
-  "clothingSubtype": "infantry: Slavic warden's coat",
-  "clothes": "a knee-length charcoal-blue Slavic warden's coat buttoned tight to the waist with rows of mustard braided loops across the chest and flaring skirts, a blush silk sash wound at the waist, tight charcoal breeches, tall black boots, a low round charcoal fur cap",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "midriff top over full-length bottoms",
+  "clothes": "a cropped slate-blue hanfu jacket with a high stiff collar and wide sleeves edged in oyster silk, crossed and closed under the bust, bare midriff, a long deep plum skirt split at both sides to mid-thigh over fitted slate-blue breeches, black cloth shoes",
   "palette": [
    [
-    "charcoal blue",
-    "#34495e"
+    "slate blue",
+    "#4d6478"
    ],
    [
-    "mustard",
-    "#d4a017"
+    "oyster",
+    "#e9e4da"
    ],
    [
-    "blush",
-    "#e8a0a8"
+    "deep plum",
+    "#3d2236"
    ]
   ],
-  "kit": "a ring of cell keys and a short leather riding crop",
-  "variant": "keys and crop",
-  "work": "Intimidation: the thrall master, keeping the cells",
+  "kit": "a heavy iron key ring and a coiled braided leather lead",
+  "variant": "key ring and leather lead",
+  "work": "Intimidation: thrall master, keeps the captives' quarters in order",
   "heritage": "mediterranean",
   "skin": "olive",
-  "dress": "northern"
+  "dress": "eastern"
  },
  {
   "kind": "merc",
@@ -211,19 +211,19 @@
   "heightCm": 170,
   "clothingFamily": "skimpy",
   "clothingSubtype": "an open vest over a breast wrap",
-  "clothes": "a cropped iron-studded black leather vest open over a purple breast wrap, a bare midriff, low purple harem trousers, a broad brass-and-iron plated belt",
+  "clothes": "a cropped iron-studded black leather vest open over a teal breast wrap, a bare midriff, low crimson harem trousers, a broad iron-plated belt",
   "palette": [
    [
-    "purple",
-    "#5c2a7a"
+    "crimson",
+    "#b3202e"
    ],
    [
-    "brass",
-    "#b5893a"
+    "teal",
+    "#1c7c72"
    ],
    [
     "black",
-    "#1a1a1a"
+    "#161616"
    ]
   ],
   "kit": "heavy cloth fist wraps banded with iron",
@@ -277,36 +277,36 @@
   "group": "intimidation",
   "job": "Intimidation (work skill)",
   "id": "intimidation-8",
-  "name": "Tribal wrestling coach",
-  "archetypeFamily": "tomboy",
-  "twist": "An easy-going Tribal wrestling coach who teaches throws with a laugh and shares her food with every fighter.",
-  "personality": "easy-going, friendly, sporty, generous",
-  "expression": "a big easy laugh",
-  "face": "a Tribal face, deep brown skin, a puffy high bun of tight curls, warm amber eyes, a broad soft nose, wide smiling mouth, round cheeks",
+  "name": "Tribal pit trainer",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A theatrical Tribal pit trainer who tells every fighter they are destined for greatness and drills them hard.",
+  "personality": "dramatic, passionate, demanding, proud",
+  "expression": "a grand fierce smile, chin raised",
+  "face": "a Tribal face, rich brown skin, long box braids gathered into a thick high tail wound with lilac cord, dark brown eyes under heavy lids, high rounded cheekbones, a wide generous mouth, a strong square chin",
   "body": "voluptuous",
-  "bodyText": "a very full bust, wide hips, soft strong thighs, strong brown arms, a bare brown midriff",
+  "bodyText": "a very full bust, wide hips, soft strong thighs; rich brown arms and skin showing at the laced sides",
   "mark": "",
-  "heightCm": 174,
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "a cropped padded wrestling vest with wrapped breechcloth trunks",
-  "clothes": "a cropped sleeveless grass-green padded hide wrestling vest with a high round neck, closed down the front with three tangerine bone toggles and cut off above the ribs, a wide tangerine wrestling sash wound thick at the waist, short lake-blue cloth trunks wrapped and tucked like a breechcloth, bare midriff, arms and thighs, tangerine cord anklets, bare feet",
+  "heightCm": 173,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth sheath",
+  "clothes": "a mahogany cloth sheath printed with lilac and pale lime zigzag bands, wound snug from a high collar to the ankle, laced up both sides over bare brown skin, sleeveless, heavy iron rings on both upper arms, wrapped leather sandals",
   "palette": [
    [
-    "grass green",
-    "#5aa04a"
+    "mahogany",
+    "#6a2c1c"
    ],
    [
-    "tangerine",
-    "#f08a24"
+    "lilac",
+    "#b7a0d8"
    ],
    [
-    "lake blue",
-    "#3b6ea5"
+    "pale lime",
+    "#d6e39a"
    ]
   ],
-  "kit": "a beaded champion's wrestling belt and a water gourd",
-  "variant": "wrestling belt",
-  "work": "Intimidation: the Training Pit's trainer, coaching grapplers",
+  "kit": "a long rattan training cane bound with lilac cord at the grip",
+  "variant": "rattan training cane",
+  "work": "Intimidation: trainer at the Training Pit, drills the pit fighters",
   "heritage": "tribal",
   "skin": "brown",
   "dress": "southern"

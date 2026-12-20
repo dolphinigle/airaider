@@ -148,35 +148,35 @@
   "group": "nature",
   "job": "Nature (work skill)",
   "id": "nature-5",
-  "name": "Elf rose-garden lady",
-  "archetypeFamily": "ojou-sama",
-  "twist": "A proud elf lady who raises prize roses and expects everyone to admire them properly.",
-  "personality": "proud, refined, demanding, dedicated",
-  "expression": "a haughty half-smile with the chin lifted",
-  "face": "an elegant adult elf face with fair porcelain skin, sharp high cheekbones, finely arched brows and rose-tinted lips, long pointed ears with small gold rose studs, pale rose-blonde hair in glossy ringlets falling to the waist and swept back from the brow by a deep-wine ribbon, cool emerald eyes",
+  "name": "Elf irrigation digger",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A weary elf ex-soldier who digs the irrigation ditches and still wakes at every night sound.",
+  "personality": "weary, watchful, quiet, dependable",
+  "expression": "a still, guarded look with tired eyes that flick up at every sound",
+  "face": "a long, calm adult elf face with deep brown skin, strong straight black brows, a long straight nose, a firm wide mouth and a small cleft in the chin, long pointed ears held slightly back, straight glossy black hair falling to the waist in a single low tie at the nape, pale gold eyes with faint shadows beneath them",
   "body": "slender",
-  "bodyText": "a slim, long-legged build with a narrow waist, a long neck and light muscle, fair skin on bare shoulders and upper arms",
+  "bodyText": "a tall, willowy build with long legs, a narrow waist and light wiry muscle, smooth deep brown skin on lean bare arms and shoulders",
   "mark": "",
-  "heightCm": 175,
+  "heightCm": 181,
   "clothingFamily": "skintight",
-  "clothingSubtype": "corset with fitted breeches",
-  "clothes": "a strapless rose-pink brocade corset with a woven deep-wine rose pattern, laced tight at the back, bare shoulders, long deep-wine thorn-proof leather gloves to above the elbow, close-fitted ivory riding breeches with a row of small covered buttons down each side, polished knee-high deep-wine riding boots",
+  "clothingSubtype": "wrapped linen tunic with fitted breeches",
+  "clothes": "a sleeveless barley-gold linen tunic to the upper thigh, bound close to the body by crisscrossing field-olive cloth strips from the ribs to the hips, a high wrapped neck and bare arms, fitted field-olive breeches tucked into dusk-rose cloth leg wraps wound from ankle to knee, low brown leather work shoes, a dusk-rose strip tied around one wrist",
   "palette": [
    [
-    "rose pink",
-    "#e58ba5"
+    "barley gold",
+    "#d1b04a"
    ],
    [
-    "deep wine",
-    "#5e1730"
+    "field olive",
+    "#556b2f"
    ],
    [
-    "ivory",
-    "#f7f0e3"
+    "dusk rose",
+    "#c47a83"
    ]
   ],
-  "kit": "a pair of silver pruning shears with engraved rose-stem handles",
-  "variant": "pruning shears",
-  "work": "Nature: prunes and breeds the prize roses in the garden"
+  "kit": "a long iron spade with a narrow squared blade and a worn ash-wood handle",
+  "variant": "long iron spade",
+  "work": "Nature: digs the irrigation ditches and tends the fields"
  }
 ]

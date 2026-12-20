@@ -149,48 +149,49 @@
   "group": "thrall-melee",
   "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
   "id": "thrall-melee-4",
-  "name": "Island rower gladiator thrall",
-  "archetypeFamily": "gentle giant",
-  "twist": "A huge, mild Island rower who swings a whalebone club and helps fallen opponents up.",
-  "personality": "gentle, mild, patient, kind",
-  "expression": "a soft, mild smile with lowered eyes",
-  "face": "a Polynesian islander face, deep brown skin, long black hair knotted in a bun at the crown, a broad soft nose, full lips, wide strong cheekbones, mild brown eyes",
+  "name": "Island chief's son thrall",
+  "archetypeFamily": "aloof prince",
+  "twist": "A proud Island chief's son who fights in the arena with a shark-tooth club and looks down on everyone.",
+  "personality": "proud, aloof, composed, disdainful",
+  "expression": "a cool, haughty look down his nose, lips pressed in quiet scorn",
+  "face": "a Polynesian islander face, warm brown skin, long glossy black hair drawn up into a high topknot bound with cord, clean-shaven, haughty heavy-lidded dark eyes, a strong straight nose, high wide cheekbones, full firm lips",
   "body": "bara",
-  "bodyText": "a huge broad brown chest, sculpted abs, massive brown shoulders and arms, thick rower's back",
+  "bodyText": "a huge, heavily sculpted build, a broad warm brown chest, hard ridged abs, massive shoulders and thick arms and thighs",
   "mark": "",
-  "heightCm": 190,
+  "heightCm": 187,
   "bulge": "none",
   "clothingFamily": "skimpy",
-  "clothingSubtype": "bare-chested with a skirt",
-  "clothes": "a faded blue arena wrap skirt to the knee tied at one hip, a cracked shell-plate piece on one shoulder held by a frayed cord, bare chest, bare feet",
+  "clothingSubtype": "bare-chested with a short wrap",
+  "clothes": "a cracked old whalebone gorget around his neck resting on a bare chest, a short frayed faded black-indigo cloth wrap knotted at the hip to mid-thigh, bare arms, bare legs and feet",
   "palette": [
    [
-    "faded blue",
-    "#5c7898"
+    "old whalebone",
+    "#ddd5c2"
    ],
    [
-    "shell",
-    "#e0d9c9"
+    "faded black-indigo",
+    "#2e3445"
    ],
    [
-    "dull coral",
-    "#bd7963"
+    "red feather",
+    "#a8413a"
    ]
   ],
-  "kit": "a long whalebone war club",
-  "variant": "whalebone club",
-  "work": "Melee: fights for show in the arena",
+  "kit": "a heavy wooden war club edged with rows of shark teeth",
+  "variant": "shark-tooth war club",
+  "work": "Melee: fighting for show in the arena as a gladiator",
   "heritage": "beach",
   "skin": "brown",
   "dress": "southern",
-  "disposition": "Docile",
-  "before": "A war-canoe rower taken in a raid",
+  "disposition": "Captured noble",
+  "before": "A chief's son taken in a raid on his island",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "whalebone club",
-  "keepsake": ""
+  "jobPiece": "shark-tooth war club",
+  "keepsake": "a red feather band at one wrist",
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",

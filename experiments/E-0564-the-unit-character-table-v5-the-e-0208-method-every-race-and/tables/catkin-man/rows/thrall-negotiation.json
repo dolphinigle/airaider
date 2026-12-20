@@ -49,45 +49,46 @@
   "group": "thrall-negotiation",
   "job": "Negotiation (top skill of a thrall)",
   "id": "thrall-negotiation-2",
-  "name": "Catkin pawnbroker thrall",
-  "archetypeFamily": "bishop cynic",
-  "twist": "A sour catkin pawnbroker who insults every offer and quietly overpays the desperate.",
-  "personality": "sour, sharp-tongued, shrewd, secretly kind",
-  "expression": "a dry, unimpressed frown with narrowed eyes",
-  "face": "a broad, rugged adult tabby face, silver fur with bold dark stripes, a white chin and muzzle, full cheek ruffs, a heavy brow, narrowed orange eyes, short sleek fur over his crown, no head hair",
-  "body": "musclegut",
-  "bodyText": "big muscles with a big round belly, heavy furry build, silver fur with dark stripes over thick arms and shoulders, white furry chest and belly, ringed tail",
-  "mark": "",
-  "heightCm": 185,
-  "bulge": "none",
+  "name": "Catkin caravan-master thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent, steady catkin caravan master who bargains in few words and never gives way.",
+  "personality": "silent, steady, stubborn, patient, fair",
+  "expression": "a level, unmoving stare with a firmly closed mouth",
+  "face": "a broad, handsome adult tiger face, deep orange fur with bold black stripes over the brow and cheeks, a white muzzle and chin, big bold white cheek ruffs, a wide straight nose bridge, a heavy square jaw, steady gold eyes under a low heavy brow, rounded black-backed ears; short sleek striped fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "massive bara furry build, broad sculpted chest and hard abs in white fur, deep orange fur with bold black stripes over the shoulders, arms and flanks, a long healed slash running pale across his chest, a thick striped tail",
+  "mark": "body scar: a long healed slash across his chest",
+  "heightCm": 191,
+  "bulge": "large",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a thick knee-length horse-blanket tunic in worn brown with broad tan stripes, sagging patched pockets and frayed short sleeves that bare his heavy forearms, loose dull bottle-green trousers with ragged hems",
+  "clothes": "a short sleeveless vest of dusty saffron-brown canvas, frayed at the armholes, hanging open over his bare furry chest and abs and ending at the waist; snug faded-indigo trousers patched with road-brown cloth at the knees, on a plain road-brown rope belt with nothing hanging from it; bare feet with road-brown cloth wrapped at the ankles",
   "palette": [
    [
-    "horse-blanket brown",
-    "#7b5f48"
+    "dusty saffron",
+    "#b08a4a"
    ],
    [
-    "stripe tan",
-    "#bfa67d"
+    "road brown",
+    "#6a543f"
    ],
    [
-    "dull bottle green",
-    "#4b6353"
+    "faded indigo",
+    "#4d5a78"
    ]
   ],
-  "kit": "a set of small brass hand scales",
-  "variant": "hand scales",
-  "work": "Negotiation: broker, weighing and pricing traded goods at the trading post",
-  "disposition": "Resigned",
-  "before": "A harbour-town pawnbroker ruined by his unpaid loans",
+  "kit": "a dark iron steelyard balance with a hanging hook and a sliding counterweight",
+  "variant": "iron steelyard balance",
+  "work": "Negotiation: trader, weighing and bargaining over the camp's goods with passing merchants",
+  "disposition": "Enduring",
+  "before": "A caravan master on the long desert trade road",
   "clothesKind": "rags",
-  "ragsCut": "covered",
-  "restraintWeight": "very light",
-  "restraint": "A rough rope belt knotted round his waist with one small plain lead tag on it.",
-  "jobPiece": "a set of hand scales",
-  "keepsake": "a cracked brass eyeglass"
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A heavy rough iron chain is wound twice round his bare chest, pinning his upper arms to his sides, a rough iron cuff closes on each wrist, and a broad flat iron collar sits at his throat, its front smooth and plain all the way round.",
+  "jobPiece": "a dark iron steelyard balance",
+  "keepsake": "",
+  "lowerGarment": "snug faded-indigo trousers"
  },
  {
   "kind": "thrall",

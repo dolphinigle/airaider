@@ -4,37 +4,37 @@
   "group": "spirit-nature",
   "job": "Nature (Spirit fighting style)",
   "id": "spirit-nature-1",
-  "name": "Elf wild forest god",
-  "archetypeFamily": "divine entity",
-  "twist": "A wild old forest god in elf shape who wakes flowers and wolves with his laughter.",
-  "personality": "wild, joyful, proud, untamed, generous",
-  "expression": "a wide, fearless laugh with bright eyes",
-  "face": "an ageless, strikingly handsome elf face with sun-bronzed skin, long pointed ears, a strong straight nose, high sharp cheekbones and a broad laughing mouth; thick dark green brows over glowing amber eyes; very long, wild leaf-green hair falling past the hips, strewn with pink blossoms",
-  "body": "hunk",
-  "bodyText": "tall and powerful, broad shoulders, a full bare chest, defined abs and long strong legs, sun-bronzed skin all over",
+  "name": "Elf river druid",
+  "archetypeFamily": "ancient sage",
+  "twist": "An ageless elf druid who walks with a silver salmon spirit and teaches the rivers' old ways.",
+  "personality": "serene, wise, patient, quietly amused",
+  "expression": "a faint knowing smile with calm, half-lowered eyes",
+  "face": "long pointed elf ears, pale ash-grey skin with a cool silvery sheen, an ageless, fine-boned adult face with high sharp cheekbones, a long narrow nose and a calm thin mouth, misty pale blue eyes under fine white brows, very long white hair with a faint blue-grey tint worn in one loose, thick braid wrapped with a thin reed-gold cord and falling forward over the chest to the waist, a few long loose strands framing the face",
+  "body": "slender",
+  "bodyText": "tall and slim with long limbs, narrow shoulders and a light, graceful frame, pale ash-grey skin",
   "mark": "",
-  "heightCm": 192,
+  "heightCm": 187,
   "bulge": "none",
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "loincloth",
-  "clothes": "a thick loincloth of layered green ivy leaves over red-brown bark strips on a twisted root belt, a low antler-like crown of heartwood branches with pink blossoms, living brown roots wound around both forearms and calves, bare chest, bare thighs and bare feet",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "high-collared layered river robe with a long stole",
+  "clothes": "a long river-slate linen under-robe with a high standing collar and narrow sleeves to the wrists, under a looser sleeveless slate-blue over-robe split at the front and sides from the hip and falling to the ankles in long straight panels, a long salmon-pink wool stole laid around the neck and hanging down both sides to the knees with plain reed-gold fringed ends, a flat belt of woven reed-gold rushes knotted at the waist, soft grey cloth wraps on the feet; only the face and hands show",
   "palette": [
    [
-    "ivy",
-    "#2f6b33"
+    "river slate",
+    "#5f7485"
    ],
    [
-    "blossom",
-    "#f6b4c8"
+    "salmon pink",
+    "#ef8f7a"
    ],
    [
-    "heartwood",
-    "#8c4a2e"
+    "reed gold",
+    "#c9b35e"
    ]
   ],
-  "kit": "living heartwood roots and a swirling storm of pink blossoms, no weapon",
-  "variant": "roots and blossoms",
-  "work": "Nature: tends the orchard and brings the farm's fruit trees into blossom"
+  "kit": "a softly glowing silver salmon spirit with shimmering scales and a small carved driftwood water bowl",
+  "variant": "salmon spirit",
+  "work": "Survival: catches and smokes river fish for the camp kitchen"
  },
  {
   "kind": "merc",

@@ -4,44 +4,44 @@
   "group": "thrall-tailoring",
   "job": "Tailoring (top skill of a thrall)",
   "id": "thrall-tailoring-1",
-  "name": "Elf countess-embroiderer thrall",
-  "archetypeFamily": "ojou-sama",
-  "twist": "A haughty elf countess who embroiders like a master and still expects to be addressed correctly.",
-  "personality": "haughty, refined, exacting, proud",
-  "expression": "chin lifted, a cool look down her nose",
-  "face": "an ageless adult elf face with porcelain skin, long pointed ears, high cheekbones, a slim straight nose and thin arched brows; cool lilac eyes under pale lashes; platinum hair in long, slightly loosened drill curls falling past her shoulders",
+  "name": "Elf dye-maker thrall",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A reclusive elf dye maker who loves her colour vats and would happily never leave the workshop.",
+  "personality": "shy, absorbed, meticulous, quietly passionate, soft-spoken",
+  "expression": "a shy sideways glance over her spectacles, a faint blush, lips pressed together",
+  "face": "a delicate ageless adult elf face with long pointed ears, fair skin with a faint blush across the cheeks, a small straight nose, fine dark brows and soft pale lips; deep blue eyes behind small oval wire-rimmed spectacles; glossy black hair twisted into two messy buns high on the back of her head, with loose strands falling over her temples and nape",
   "body": "slender",
-  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, a long elegant neck, smooth porcelain skin on her bare back and shoulders",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle in the forearms, smooth fair skin, her fingertips stained deep indigo",
   "mark": "",
-  "heightCm": 176,
-  "clothingFamily": "revealing",
-  "clothingSubtype": "gown with a bare back and lace slit",
-  "clothes": "a once-grand floor-length gown of faded lavender silk, its structured pearl-boned bodice high and closed in front and cut away behind to leave the whole back bare, slim sleeves torn open at the elbow, tarnished antique-gold embroidery along the neckline, a mid-thigh slit edged in frayed pearl lace, the hem ripped and dusty over worn pearl silk slippers",
+  "heightCm": 174,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced corset over a clinging shirt with fitted breeches",
+  "clothes": "a worn faded-indigo canvas dyer's corset laced tight up the front with brass-eyeleted cord, rubbed pale and splashed at the edges, over a clinging long-sleeved madder-red linen shirt with a high neck and indigo-stained cuffs, tight faded-indigo breeches buttoned below the knee, mottled with madder stains and darned at the knees, dark wool stockings and scuffed brass-buckled shoes",
   "palette": [
    [
-    "faded lavender",
-    "#a596b8"
+    "faded indigo",
+    "#4b5d88"
    ],
    [
-    "pearl",
-    "#e7e0da"
+    "stained madder",
+    "#a9584f"
    ],
    [
-    "antique gold",
-    "#b4944f"
+    "brass",
+    "#b19352"
    ]
   ],
-  "kit": "a round wooden embroidery hoop holding a half-finished flower in gold thread, the needle tucked in the cloth",
-  "variant": "embroidery hoop",
-  "work": "Tailoring: embroiders gowns, cuffs and fine linen at the tailor's shop",
-  "disposition": "Captured noble",
-  "before": "A countess who ruled a wooded valley estate",
+  "kit": "a dripping skein of fresh indigo-dyed yarn",
+  "variant": "indigo yarn skein",
+  "work": "Tailoring: tends the indigo and madder vats and dyes yarn and cloth",
+  "disposition": "Shy",
+  "before": "A dye maker in a weavers' quarter workshop",
   "clothesKind": "worn-out",
   "ragsCut": "",
-  "restraintWeight": "middle",
-  "restraint": "Rough dark iron manacles on both wrists, joined by a short iron chain, and a thin hammered iron collar, its front smooth and plain all the way round.",
-  "jobPiece": "embroidery hoop with a half-finished gold flower",
-  "keepsake": "an antique gold signet ring with a plain leaf crest"
+  "restraintWeight": "very light",
+  "restraint": "A thin hemp cord is knotted round her right wrist.",
+  "jobPiece": "a dripping skein of indigo yarn",
+  "keepsake": "a small brass thimble on a cord round her neck"
  },
  {
   "kind": "thrall",

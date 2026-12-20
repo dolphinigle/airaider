@@ -148,35 +148,35 @@
   "group": "mining",
   "job": "Mining (work skill)",
   "id": "mining-5",
-  "name": "Wolfkin obsidian-pit convict",
-  "archetypeFamily": "delinquent",
-  "twist": "A rowdy wolfkin convict who breaks obsidian in the pit and protects the weaker prisoners beside her.",
-  "personality": "rowdy, defiant, tough, loyal, protective",
-  "expression": "a scornful smirk, chin up",
-  "face": "light brown skin, a bold square-jawed adult face with a short strong nose, thick dark brows and a crooked smirk; choppy jaw-length black hair with white tips, falling unevenly over the forehead; black wolf ears angled back; scornful amber eyes",
+  "name": "Wolfkin quarry breaker",
+  "archetypeFamily": "scary softie",
+  "twist": "A glaring, rough-spoken wolfkin quarry breaker who growls at newcomers and quietly carries their heaviest loads.",
+  "personality": "gruff, blunt, hardworking, protective, secretly kind",
+  "expression": "a narrow-eyed glare with a hard, unsmiling mouth",
+  "face": "a sharp-featured adult face with fair windburned skin reddened across the cheeks and nose, a strong straight nose, a firm square chin and low, heavy ash-brown brows; messy dark ash-brown hair hacked off at the jaw, falling in rough uneven pieces around the face; upright ash-grey wolf ears; narrow yellow eyes",
   "body": "curvy",
-  "bodyText": "a sturdy hourglass figure, a full bust, a firm waist, round hips and strong working shoulders; light brown skin; a black wave-pattern tattoo over the left shoulder and upper arm; a rough-furred black wolf tail",
-  "mark": "tattoo: a black wave pattern over the left shoulder and upper arm",
-  "heightCm": 162,
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "ragged cropped vest with trousers",
-  "clothes": "torn prison-grey sleeveless vest of thick coarse cloth, cropped high with a frayed hem over an obsidian-black chest band, bare arms and midriff, loose obsidian-black work trousers slung low on an acid-yellow rope belt, acid-yellow rag wraps around the palms, scuffed grey boots",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and strong working arms; fair windburned skin; a long pale claw scar running down her bare right arm from shoulder to wrist; a thick ash-grey wolf tail",
+  "mark": "body scar: a long pale claw scar down her bare right arm",
+  "heightCm": 171,
+  "clothingFamily": "armored",
+  "clothingSubtype": "studded leather work armour, one-shouldered",
+  "clothes": "sleeveless terracotta leather jerkin, closely fitted and laced shut to the collarbone, studded with steel-slate rivets over the chest and ribs, a single steel-slate iron shoulder guard strapped over the left shoulder, the right arm bare, a wide riveted leather belt, a heavy terracotta work skirt split at both sides to mid-thigh over fitted moss-green breeches, steel-capped slate-grey boots laced to the shin and a leather wrist guard on the left forearm",
   "palette": [
    [
-    "prison grey",
-    "#77797c"
+    "terracotta",
+    "#b0563a"
    ],
    [
-    "obsidian",
-    "#1b1c22"
+    "steel slate",
+    "#56606e"
    ],
    [
-    "acid yellow",
-    "#d9d23c"
+    "moss",
+    "#7a8a3c"
    ]
   ],
-  "kit": "a heavy long-hafted iron sledge and a set of thick iron splitting wedges",
-  "variant": "sledge and wedges",
-  "work": "mining: splits obsidian blocks out of the pit with sledge and wedges"
+  "kit": "a long-handled quarry sledgehammer with a blunt iron head and a leather loop of iron splitting wedges",
+  "variant": "quarry sledge and wedges",
+  "work": "Mining: splits stone blocks in the quarry with sledge and iron wedges and hauls them to the carts"
  }
 ]

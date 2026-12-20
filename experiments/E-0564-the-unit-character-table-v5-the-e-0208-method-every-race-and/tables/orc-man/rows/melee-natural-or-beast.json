@@ -121,38 +121,37 @@
   "group": "melee-natural-or-beast",
   "job": "Beast form (Melee fighting style)",
   "id": "melee-natural-or-beast-4",
-  "name": "Orc bison-hunter barbarian",
-  "archetypeFamily": "wild barbarian",
-  "twist": "A loud, generous orc bison hunter who becomes a shaggy bison beast and charges with a roar.",
-  "personality": "loud, generous, bold, hearty",
-  "expression": "a huge, open-mouthed laugh",
-  "face": "a broad, handsome adult orc face with brick-brown skin, a thick black mane running down his back with sage-green feathers tied along it, fierce orange eyes, a wide flat nose, heavy cheekbones, a clean-shaven massive jaw, large upcurved tusks and a band of sunset-orange paint across the cheeks",
-  "body": "bara",
-  "bodyText": "towering bara build with an enormous chest, sculpted abs, very broad shoulders and thick thighs, brick-brown skin with broad bands of sunset-orange paint over the chest and upper arms",
+  "name": "Orc grizzly-beast hero fan",
+  "archetypeFamily": "hero otaku",
+  "twist": "An excited orc who becomes a great grizzly bear beast just like the heroes in his legends.",
+  "personality": "excited, earnest, brave, warm-hearted",
+  "expression": "a wide, eager grin with shining eyes",
+  "face": "a round, friendly adult orc face with warm moss green skin, full round cheeks, a broad straight nose, short brown hair swept up in a bold heroic quiff, brown stubble on a strong jaw, bright brown eyes under thick eager brows, small rounded tusks and pointed ears",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick arms and broad heavy shoulders, smooth warm moss green skin",
   "mark": "",
-  "heightCm": 198,
-  "bulge": "large",
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "bare-chested barbarian with a breechclout",
-  "clothes": "a wide dark hide strap over one shoulder set with a curved bison horn, a bare chest painted in sunset orange, a laced shaggy bison-dark hide breechclout fitted snugly at the hips with bare thighs, a braided prairie-sage cord belt with nothing hanging from it, prairie-sage woven armbands, shaggy dark hide boots laced to the knee",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "homemade breastplate with a cape",
+  "clothes": "a homemade heroic-blue enamelled steel breastplate with polished brass edging and a plain round brass boss on the chest, fitted snug over his chest and round belly, bare thick arms, a short cape-red wool cape clasped at both shoulders with brass discs, brass-trimmed blue elbow guards, fitted dark blue wool trousers, a brass-buckled brown belt, brown knee boots with brass toe caps",
   "palette": [
    [
-    "bison dark",
-    "#3a2418"
+    "heroic blue",
+    "#2b5fb0"
    ],
    [
-    "sunset paint",
-    "#f2704a"
+    "polished brass",
+    "#d8b04a"
    ],
    [
-    "prairie sage",
-    "#a8c08a"
+    "cape red",
+    "#c8323a"
    ]
   ],
-  "kit": "a broad bone-handled hunting knife",
-  "variant": "shaggy bison beast",
-  "work": "Animal Handling: feeds and brushes the cattle and oxen in the livestock barn",
-  "transform": "a gigantic bison beast-man with a huge humped back, shaggy dark brown fur over the head and shoulders, short sleek fur on a muscular belly, thick curved horns, heavy hooves and blazing orange eyes, the horned strap and hide breechclout stretched to fit",
-  "lowerGarment": "a laced shaggy bison-dark hide breechclout fitted snugly at the hips"
+  "kit": "bare fists in brass-studded brown leather gloves",
+  "variant": "grizzly bear beast",
+  "transform": "a towering grizzly bear beast with a massive round-bellied build, thick shaggy brown fur, a moss-green tint to the muzzle, heavy black claws and bright brown eyes, the blue breastplate and red cape stretched across his great chest",
+  "work": "Crafting: carves wooden bowls and spoons in the workshop"
  }
 ]

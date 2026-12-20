@@ -44,40 +44,40 @@
   "group": "weapon-and-shield",
   "job": "Weapon and shield (Melee fighting style)",
   "id": "weapon-and-shield-2",
-  "name": "Indian gilded palace guard",
-  "archetypeFamily": "blind loyalist",
-  "twist": "An obedient Indian palace guard who stands silent at the throne doors and raises his mace only at his king's word.",
-  "personality": "obedient, silent, steadfast, unquestioning",
-  "expression": "blank, still, waiting for orders",
-  "face": "an Indian face, warm brown skin, a strong aquiline nose, heavy dark brows, deep-set dark brown eyes, a full black beard tied neatly beneath the chin, hair hidden under a helm",
+  "name": "Indian mail-clad shield bearer",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool, expressionless Indian shield bearer who holds the line with a broad sword and rarely speaks.",
+  "personality": "cool, quiet, steady, unflappable, dependable",
+  "expression": "a calm, unreadable level stare",
+  "face": "an Indian face, deep warm brown skin, short neat black hair, a full close-trimmed black beard, calm unreadable dark brown eyes under thick level brows, a strong straight nose, a broad square jaw",
   "body": "bara",
-  "bodyText": "massive bara build, thick sculpted chest and arms, warm brown skin at the neck and hands",
+  "bodyText": "big bara build, heavy brown arms, a broad deep chest and sculpted abs, thick strong thighs",
   "mark": "",
-  "heightCm": 186,
+  "heightCm": 185,
   "bulge": "none",
   "clothingFamily": "armored",
-  "clothingSubtype": "mirror plate coat",
-  "clothes": "a knee-length coat of gilded mirror plates over pale-sky padding, mail sleeves, a closed high gilt collar, a palace-brick sash at the waist, and a low steel turban-helm with a short gilt plume",
+  "clothingSubtype": "short-sleeved riveted mail hauberk",
+  "clothes": "a long riveted blackened-steel mail shirt falling to mid-thigh with short sleeves that bare his heavy brown forearms and upper arms, a thick grey wolf-fur collar around the shoulders, a wide saffron wool sash knotted at the waist, deep-teal wool trousers tucked into deep-teal cloth leg wraps and low leather boots",
   "palette": [
    [
-    "palace gilt",
-    "#d4a937"
+    "blackened steel",
+    "#34373d"
    ],
    [
-    "pale sky",
-    "#86b7d9"
+    "deep teal",
+    "#0e5a78"
    ],
    [
-    "palace brick",
-    "#9c3b2a"
+    "saffron",
+    "#f0a018"
    ]
   ],
-  "kit": "a flanged steel mace and a round domed steel dhal shield with four gilt bosses",
-  "variant": "flanged mace, dhal",
-  "work": "Leadership: drill trainer, teaching recruits to stand guard posts and hold formation",
+  "kit": "a round steel-bossed shield rimmed in steel and a broad-bladed short seax sword",
+  "variant": "broad short seax",
+  "work": "Athletics: splitting firewood and stacking logs in the work yard",
   "heritage": "indian",
   "skin": "brown",
-  "dress": "southern"
+  "dress": "northern"
  },
  {
   "kind": "merc",

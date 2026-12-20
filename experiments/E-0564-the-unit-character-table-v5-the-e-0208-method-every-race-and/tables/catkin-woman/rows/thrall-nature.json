@@ -4,43 +4,43 @@
   "group": "thrall-nature",
   "job": "Nature (top skill of a thrall)",
   "id": "thrall-nature-1",
-  "name": "Catkin cabbage-grower thrall",
-  "archetypeFamily": "gentle giant",
-  "twist": "A big, gentle catkin cabbage grower who obeys without complaint and treats every plant kindly.",
-  "personality": "gentle, obedient, patient, kind",
-  "expression": "a soft, placid smile with lowered eyes",
-  "face": "a broad, handsome adult face with warm tan skin, full cheeks, a soft rounded nose and a wide calm mouth; soft hazel eyes with slit pupils under thick straight brows; honey-brown hair in one thick loose side braid; round brown tabby cat ears",
-  "body": "thick",
-  "bodyText": "tall, heavy-set and soft, a round belly, broad hips and thighs, strong rounded arms, warm tan skin; a full brown tabby tail with dark stripes",
+  "name": "Catkin orchard-keeper thrall",
+  "archetypeFamily": "trickster",
+  "twist": "A sly catkin orchard keeper who smiles at every overseer and quietly bargains for her own small favours.",
+  "personality": "sly, charming, patient, quick-witted",
+  "expression": "a knowing sidelong smile with one brow raised",
+  "face": "a sly, fine-boned adult face with honey-tan skin freckled across the nose and cheeks, a narrow pointed chin, a small straight nose and a wide, curving mouth; bright hazel-green eyes with slit pupils under thin arched brows; copper-red hair in two loose low braids over the shoulders with a few strands at the temples; calico cat ears, one orange and one black",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle, honey-tan freckled skin on bare arms and calves; a long calico tail patched orange, black and white",
   "mark": "",
-  "heightCm": 178,
+  "heightCm": 171,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a broad oatmeal sack dress falling loose to mid-calf from a gathered yoke, with wide elbow-length sleeves, two deep moss-brown patch pockets and dull cream mending along the hem; forearms and calves bare",
+  "clothes": "a snug faded apple-green linen tunic to mid-thigh, laced up both sides with sack-brown cord that shows thin strips of skin, with short capped sleeves and washed apple-red patches at the hem and one shoulder, a cord belt holding a sack-brown picking sack at the hip, bare legs and sack-brown cloth wrapped round her feet",
   "palette": [
    [
-    "oatmeal",
-    "#cbbd9c"
+    "faded apple green",
+    "#8a9e5c"
    ],
    [
-    "moss brown",
-    "#6b6141"
+    "sack brown",
+    "#8c704f"
    ],
    [
-    "dull cream",
-    "#e3dac2"
+    "washed apple red",
+    "#b0554a"
    ]
   ],
-  "kit": "a large green cabbage with loose outer leaves",
-  "variant": "large cabbage",
-  "work": "Nature: grows and harvests the cabbages on the farm",
-  "disposition": "Docile",
-  "before": "A cabbage grower on a quiet village farm",
+  "kit": "a wicker basket of red apples",
+  "variant": "wicker apple basket",
+  "work": "Nature: picks the apples and tends the trees in the orchard",
+  "disposition": "Schemer",
+  "before": "An orchard keeper on a rich lord's estate",
   "clothesKind": "rags",
-  "ragsCut": "covered",
+  "ragsCut": "fitted",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "a large green cabbage",
+  "jobPiece": "a wicker basket of apples",
   "keepsake": ""
  },
  {

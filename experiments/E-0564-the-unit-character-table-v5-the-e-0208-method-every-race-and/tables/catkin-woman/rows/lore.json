@@ -76,72 +76,72 @@
   "group": "lore",
   "job": "Lore (work skill)",
   "id": "lore-3",
-  "name": "Catkin head librarian",
-  "archetypeFamily": "strict disciplinarian",
-  "twist": "A stern catkin head librarian who demands silence, clean hands and books returned on time.",
-  "personality": "stern, orderly, proud, exacting, fair",
-  "expression": "a cool, level stare with one brow raised",
-  "face": "a mature, handsome adult face with rich brown skin; black hair drawn back into a tight, glossy twist; upright chocolate-brown cat ears; heavy-lidded bronze eyes with slit pupils behind narrow gold-rimmed spectacles; high cheekbones, a strong straight nose and full, firmly set lips in dark mahogany",
-  "body": "voluptuous",
-  "bodyText": "a very full bust, a firm waist, wide hips and soft strong thighs, an upright build, smooth brown skin, a sleek chocolate-brown cat tail",
+  "name": "Catkin head scribe",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned catkin head scribe who trains young copyists strictly and is quietly proud of their neat hands.",
+  "personality": "seasoned, strict, precise, quietly proud",
+  "expression": "a calm, measuring look with a faint, approving curve at one corner of the mouth",
+  "face": "a handsome mature adult face with olive-fair skin, a long elegant oval shape, defined cheekbones, a straight narrow nose and a firm, composed mouth; steady grey eyes with slit pupils under level dark brows, fine lines at the outer corners; long dark brown hair streaked with grey at the temples, combed smooth into a neat low knot at the nape; dark brown cat ears with paler inner fur",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, smooth olive-fair skin, slim ink-marked fingers, a long dark brown tail",
   "mark": "",
-  "heightCm": 175,
+  "heightCm": 172,
   "clothingFamily": "uniform, body-hugging",
-  "clothingSubtype": "librarian's fitted waistcoat and slim skirt",
-  "clothes": "a vellum-cream blouse with a high buttoned collar and close sleeves, under a snug library-green waistcoat with a double row of small brass buttons; a long, slim dark-mahogany skirt fitted to the knee and falling to the ankle, with a short back vent, and polished mahogany heeled ankle boots; fully covered, with every line tailored close",
+  "clothingSubtype": "fitted scrivener's coat",
+  "clothes": "a long quill blue-grey wool scrivener's coat cut close through the bust and waist and flaring to the calf, buttoned high with a row of small dark buttons, deep vellum-coloured turned-back cuffs and a stiff vellum standing collar, an oak-gall purple cloth belt, slim blue-grey breeches beneath and polished dark purple leather ankle boots",
   "palette": [
    [
-    "library green",
-    "#3b5d44"
-   ],
-   [
-    "dark mahogany",
-    "#562018"
+    "quill blue-grey",
+    "#5d6c80"
    ],
    [
     "vellum",
-    "#efe3c2"
+    "#efe2c2"
+   ],
+   [
+    "oak-gall purple",
+    "#3a2346"
    ]
   ],
-  "kit": "a slim brass-tipped wooden pointing rod and a small wheeled book cart stacked with leather-bound volumes",
-  "variant": "pointing rod and book cart",
-  "work": "Lore: head librarian, cataloguing the library's books and tracking every loan"
+  "kit": "a long tooled leather quill case and a blank wooden-framed copying slate",
+  "variant": "quill case and slate",
+  "work": "Lore: head scribe who copies the company's records and trains the copyists"
  },
  {
   "kind": "merc",
   "group": "lore",
   "job": "Lore (work skill)",
   "id": "lore-4",
-  "name": "Catkin night barkeep",
-  "archetypeFamily": "lazy / laid-back",
-  "twist": "A slow-moving catkin night barkeep who knows all the old songs and pours without hurry.",
-  "personality": "easy-going, patient, warm, unhurried",
-  "expression": "a sleepy, half-lidded smile",
-  "face": "an adult woman's broad, relaxed face with golden-brown skin; thick dark brown waves, sea-tangled and falling past the shoulders, with a hibiscus-red flower tucked beside one ear; sandy cat ears with dark spots; sleepy brown eyes with slit pupils and long lashes; a soft broad nose, rounded cheeks and wide full lips",
-  "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a soft waist and round hips, a smooth bare midriff, glowing golden-brown skin, a long sandy cat tail with dark spots",
+  "name": "Catkin tavern barkeep",
+  "archetypeFamily": "sweetheart",
+  "twist": "A warm, kind catkin barkeep who remembers every guest's drink and listens to all their troubles.",
+  "personality": "warm, kind, attentive, patient",
+  "expression": "a soft, dimpled smile with listening, attentive eyes",
+  "face": "a round, open adult face with peach skin, a dusting of freckles across the nose and cheeks, deep dimples, a short button nose and a wide, generous mouth; warm brown eyes set wide apart under softly arched brows; soft strawberry-blonde waves falling to the shoulders, a few strands tucked behind one ear; ginger cat ears with pale cream insides",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, smooth freckled peach skin on her arms and shoulders, a long fluffy ginger tail",
   "mark": "",
-  "heightCm": 167,
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "knotted crop blouse with a low sarong",
-  "clothes": "a loose, opaque driftwood-tan cotton blouse with a wide neckline and short sleeves, cropped and knotted high above a bare midriff; a lagoon-blue sarong with large hibiscus-red flowers, tied low at one side and open to mid-thigh over short lagoon-blue shorts; a thin shell anklet and bare feet",
+  "heightCm": 166,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "tavern dress with long apron",
+  "clothes": "a loose plum-wine wool tavern dress with a wide square neckline and a full ankle-length skirt, over a cream-foam linen blouse with puffed sleeves gathered at the elbow, a long pewter-blue apron tied high at the waist and reaching the hem, and soft brown leather shoes",
   "palette": [
    [
-    "lagoon",
-    "#2aa6a6"
+    "plum wine",
+    "#6e2a52"
    ],
    [
-    "hibiscus",
-    "#f0506a"
+    "cream foam",
+    "#f8eedb"
    ],
    [
-    "driftwood",
-    "#a88f74"
+    "pewter blue",
+    "#6f8aa6"
    ]
   ],
-  "kit": "a round-bellied clay wine jug and a short stack of small clay cups",
-  "variant": "wine jug and cups",
-  "work": "Lore: night barkeep at the tavern, pouring wine and passing on the old songs and their stories"
+  "kit": "a brass cask tap with a small wooden mallet and a tray of stoneware mugs",
+  "variant": "cask tap",
+  "work": "Lore: barkeep who keeps the tavern, taps the casks and serves the guests"
  },
  {
   "kind": "merc",

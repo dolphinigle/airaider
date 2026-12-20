@@ -169,39 +169,39 @@
   "group": "roguery",
   "job": "Roguery (work skill)",
   "id": "roguery-5",
-  "name": "Slavic round-bellied Salon host",
-  "archetypeFamily": "smiling schemer",
-  "twist": "A charming, round-bellied Slavic host who remembers every secret and never stops smiling.",
-  "personality": "charming, observant, patient, calculating",
-  "expression": "a warm, knowing smile with narrowed eyes",
-  "face": "a Slavic face with rosy fair skin, wide cheekbones, a broad rounded nose and a strong, slightly full jaw; light brown hair pomaded into a neat side parting, a waxed moustache with upturned tips, a clean-shaven chin and smiling grey eyes with fine creases at the corners",
-  "body": "musclegut",
-  "bodyText": "a stout musclegut build with big arms, a thick chest and a big, firm round belly; rosy fair skin with a light dusting of brown hair on the chest and belly",
+  "name": "Nordic dancing courtier",
+  "archetypeFamily": "gentleman",
+  "twist": "A gallant Nordic courtier who leads every Salon guest onto the dance floor with warm, sincere charm.",
+  "personality": "gallant, warm, attentive, sincere, graceful",
+  "expression": "a warm open smile with bright, crinkled eyes",
+  "face": "a Nordic face with fair skin and rosy cheeks, high broad cheekbones, a strong straight nose and a square jaw, smile lines at the eyes, platinum-blond hair swept back from the brow in soft waves to the nape, a neatly trimmed short platinum beard, light brows over clear ice-blue eyes",
+  "body": "bara",
+  "bodyText": "huge sculpted chest, thick arms and hard abs, fair rosy skin with a light dusting of platinum hair across the chest",
   "mark": "",
-  "heightCm": 178,
+  "heightCm": 188,
   "bulge": "none",
-  "clothingFamily": "uniform, body-hugging",
-  "clothingSubtype": "host's tailcoat",
-  "clothes": "a tightly tailored maroon tailcoat with satin lapels worn open in front, a champagne-gold buttoned waistcoat straining over the round belly, a white high-collared shirt with a bottle-green silk cravat, fitted bottle-green trousers, polished black buckled shoes",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted court doublet",
+  "clothes": "a close-cut sapphire-dusk velvet doublet with a short standing collar buttoned to the throat with a row of small champagne silk buttons, stretched tight over his broad chest and thick arms, champagne puffed sleeve caps lined in garnet rose, a short garnet-rose half-cape over the left shoulder held by a silver brooch, fitted champagne knee breeches, pale stockings with garnet garter ribbons, soft sapphire dancing shoes with garnet rosettes",
   "palette": [
    [
-    "maroon",
-    "#6f1524"
+    "sapphire dusk",
+    "#2b3a6b"
    ],
    [
     "champagne",
-    "#ead7a8"
+    "#ecd9a8"
    ],
    [
-    "bottle green",
-    "#18493a"
+    "garnet rose",
+    "#a8324e"
    ]
   ],
-  "kit": "a thick guest book bound in plain green leather and a cut-crystal decanter",
-  "variant": "guest book and decanter",
-  "work": "Roguery: the host of the Salon, who welcomes guests, seats them in good company and draws out their confidences",
-  "heritage": "slavic",
-  "skin": "rosy fair",
+  "kit": "a slim ebony dancing cane with a polished silver tip and a silver knob",
+  "variant": "silver-tipped dancing cane",
+  "work": "Roguery: Salon courtier who leads the guests in courtly dances",
+  "heritage": "nordic",
+  "skin": "fair",
   "dress": "western",
   "bodyHair": "light"
  }

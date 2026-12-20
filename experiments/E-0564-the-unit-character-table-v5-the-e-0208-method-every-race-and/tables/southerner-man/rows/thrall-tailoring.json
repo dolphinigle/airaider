@@ -148,47 +148,47 @@
   "group": "thrall-tailoring",
   "job": "Tailoring (top skill of a thrall)",
   "id": "thrall-tailoring-4",
-  "name": "Tribal bark-cloth beater thrall",
-  "archetypeFamily": "reluctant hero",
-  "twist": "A timid Tribal bark-cloth beater who flinches at shouting and still finishes every sheet.",
-  "personality": "timid, gentle, diligent, soft-spoken, enduring",
-  "expression": "wide anxious eyes, tense raised brows",
-  "face": "a Tribal face, deep brown skin, a short soft rounded afro, gentle curved brows, nervous dark eyes, a broad nose, full lips pressed tight",
+  "name": "Tribal laundryman thrall",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A strict Tribal laundryman who scrubs every robe spotless and rewashes anything with a stain.",
+  "personality": "exacting, stern, hardworking, proud",
+  "expression": "a stern, narrowed look of inspection, mouth set firm",
+  "face": "a Tribal face, tanned brown skin, close-cropped black hair with a sharp squared hairline, clean-shaven, stern narrow dark eyes under straight heavy brows, a broad flat nose, a strong jutting chin",
   "body": "bara",
-  "bodyText": "massive bara build, sculpted chest and thick arms, deep brown forearms bare below the wide sleeves",
+  "bodyText": "a huge, heavily sculpted build, a broad tanned brown chest and hard ridged abs showing through the open vest, thick corded forearms",
   "mark": "",
-  "heightCm": 183,
+  "heightCm": 185,
   "bulge": "none",
   "clothingFamily": "",
-  "clothingSubtype": "rags: patchwork scrap coat",
-  "clothes": "a long patchwork coat stitched from mismatched scraps of bark cloth and faded rust cloth, falling to the knees and closed with bark-fibre ties, over loose dull-cream trousers rolled at the shin, bare feet",
+  "clothingSubtype": "",
+  "clothes": "a wet-darkened sleeveless brown hide vest hanging open over the bare chest and belly, a knee-length washed-grey cloth wrap tied at the hip with a faded blue cord, bare arms, bare feet",
   "palette": [
    [
-    "bark cloth",
-    "#9c7a58"
+    "wet hide",
+    "#5e4a3a"
    ],
    [
-    "dull cream",
-    "#d3c6a7"
+    "washed grey",
+    "#9a978f"
    ],
    [
-    "faded rust",
-    "#8f5236"
+    "faded blue",
+    "#5a6f8a"
    ]
   ],
-  "kit": "a grooved wooden bark-cloth beater",
-  "variant": "grooved beater",
-  "work": "Tailoring: beating bark into cloth sheets",
+  "kit": "a flat wooden washing paddle, pale and worn smooth",
+  "variant": "wooden washing paddle",
+  "work": "Tailoring: scrubbing, beating and wringing laundry at the wash tubs",
   "heritage": "tribal",
-  "skin": "brown",
+  "skin": "tanned",
   "dress": "southern",
-  "disposition": "Fearful",
-  "before": "A village bark-cloth maker who avoided every quarrel",
+  "disposition": "Earnest worker",
+  "before": "A robe washer for a tribal chief's household",
   "clothesKind": "rags",
-  "ragsCut": "covered",
-  "restraintWeight": "light",
-  "restraint": "A pair of rough dark iron cuffs, one on each wrist, with no chain between them.",
-  "jobPiece": "wooden bark-cloth beater",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A thin rawhide cord collar is tied snug round his thick neck, its front smooth and plain all the way round, with no chain.",
+  "jobPiece": "flat wooden washing paddle",
   "keepsake": ""
  },
  {
@@ -196,47 +196,47 @@
   "group": "thrall-tailoring",
   "job": "Tailoring (top skill of a thrall)",
   "id": "thrall-tailoring-5",
-  "name": "Indian brocade-embroiderer thrall",
-  "archetypeFamily": "sly rogue",
-  "twist": "A charming Indian embroiderer who smiles at the guards and always plans his next move.",
-  "personality": "charming, sly, patient, observant, playful",
-  "expression": "sly half-smile, one brow raised",
-  "face": "an Indian face, tanned golden-brown skin, long black hair in a loose low tail, sly dark eyes under arched brows, a fine straight nose, a sharp smiling mouth, a clean jaw",
+  "name": "Indian loom-weaver thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Indian loom weaver who works the great loom from dawn and never complains.",
+  "personality": "silent, patient, steady, tireless",
+  "expression": "calm and unreadable, eyes steady and lowered",
+  "face": "an Indian face, warm brown skin, long black hair in a low braid down his back, a short neat black beard, calm dark eyes under level brows, a high-bridged nose, firm cheekbones",
   "body": "hunk",
-  "bodyText": "athletic and well-built, tanned golden-brown chest and flat stomach showing through the open jacket",
+  "bodyText": "a tall, well-muscled build, a firm brown chest showing through the open slit, strong shoulders and lean brown forearms",
   "mark": "",
-  "heightCm": 180,
+  "heightCm": 182,
   "bulge": "none",
   "clothingFamily": "revealing",
   "clothingSubtype": "open chest",
-  "clothes": "a threadbare faded-mustard brocade jacket worn open over a bare chest, frayed tarnished-silver trim, slim torn plum trousers ripped at one knee, bare feet",
+  "clothes": "a faded indigo cotton kurta to the knee, slit open to the sternum over the bare chest and frayed at the hem, a dull rose cloth sash tied at the waist, loose worn bone-white cotton trousers, bare feet",
   "palette": [
    [
-    "faded mustard",
-    "#b59a45"
+    "faded indigo",
+    "#3d4b73"
    ],
    [
-    "torn plum",
-    "#5b3a52"
+    "dull rose",
+    "#a87072"
    ],
    [
-    "tarnished silver",
-    "#a7a7a2"
+    "bone",
+    "#ddd2b8"
    ]
   ],
-  "kit": "a wooden embroidery hoop holding half-finished silk work, a threaded needle",
-  "variant": "silk embroidery hoop",
-  "work": "Tailoring: embroidering silk panels with the needle",
+  "kit": "a long wooden fly shuttle with iron-capped tips, wound with indigo thread",
+  "variant": "iron-tipped fly shuttle",
+  "work": "Tailoring: weaving long bolts of cloth at the great loom",
   "heritage": "indian",
-  "skin": "tanned",
+  "skin": "brown",
   "dress": "southern",
-  "disposition": "Schemer",
-  "before": "A palace embroiderer who traded in secrets",
+  "disposition": "Enduring",
+  "before": "A master weaver in a palace silk house",
   "clothesKind": "worn-out",
   "ragsCut": "",
-  "restraintWeight": "heavy",
-  "restraint": "A hinged dark iron collar locks round his neck, a dark iron cuff on each wrist is chained up close to the collar's front, and rough iron fetters on both ankles are joined by a short chain.",
-  "jobPiece": "embroidery hoop and needle",
-  "keepsake": ""
+  "restraintWeight": "middle",
+  "restraint": "His wrists are bound together with rough cord, the coils biting into his strong forearms, and a rawhide cord collar is knotted at the nape of his neck.",
+  "jobPiece": "iron-tipped wooden fly shuttle",
+  "keepsake": "a carved bone spindle whorl on a cord"
  }
 ]

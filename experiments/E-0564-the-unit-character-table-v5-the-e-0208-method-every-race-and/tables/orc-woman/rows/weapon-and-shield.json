@@ -76,36 +76,36 @@
   "group": "weapon-and-shield",
   "job": "Weapon and shield (Melee fighting style)",
   "id": "weapon-and-shield-3",
-  "name": "Orc gilded-shield noblewoman",
-  "archetypeFamily": "ojou-sama",
-  "twist": "A grand orc noble who fights behind a gilded shield and expects enemies to kneel.",
-  "personality": "proud, gracious, demanding, fearless",
-  "expression": "chin high, a small superior smile",
-  "face": "pale jade skin, a long, elegant adult face with arched brows, a fine high-bridged nose and rose-tinted lips, slim tusks each ringed in gold, long pointed ears with small peacock-green drop earrings, bright blue eyes with long lashes, long golden hair in thick braids coiled at both sides of the head with loose lengths falling down the back",
-  "body": "slender",
-  "bodyText": "tall and willowy, long legs, a narrow waist, light fencer's muscle, smooth pale jade skin",
+  "name": "Orc parade guard",
+  "archetypeFamily": "idol / diva",
+  "twist": "A beloved orc parade guard who fights behind a polished shield and waves to the cheering city.",
+  "personality": "warm, proud, sunny, brave, loves an audience",
+  "expression": "bright open smile showing small tusks, eyes sparkling",
+  "face": "a lively adult orc face with deep moss-green skin, a long oval shape, a softly squared chin, deep dimples, a short straight nose and a wide generous mouth; warm brown eyes under thick copper brows; small neat lower tusks; long pointed ears with small polished silver studs; long glossy copper-red hair drawn up into a high ponytail that swings past the shoulder blades, a short swept fringe at one temple",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, strong rounded shoulders and firm arms, deep moss-green skin",
   "mark": "",
-  "heightCm": 186,
-  "clothingFamily": "revealing",
-  "clothingSubtype": "slit battle gown with armour pieces",
-  "clothes": "a floor-length white silk battle gown with a structured sleeveless bodice and a side slit to mid-thigh showing one long leg, peacock-green lining and waist sash, an engraved rose-gold collar and a single rose-gold pauldron, long white gloves, rose-gold greaves over white heeled boots",
+  "heightCm": 177,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted parade guard coat, infantry",
+  "clothes": "a fitted parade-blue guard coat buttoned close from collar to waist with two rows of polished silver buttons, a high silver-braided collar and rose madder cuffs and lapel facings, cut short at the waist; a broad polished silver sash from one shoulder to the opposite hip, close-fitted white wool breeches, tall glossy black riding boots to the knee, white gauntlet gloves, a low blue shako with a short rose madder plume",
   "palette": [
    [
-    "regal white",
-    "#f9f6ee"
+    "parade blue",
+    "#1f4fbf"
    ],
    [
-    "rose gold",
-    "#d98b6a"
+    "polished silver",
+    "#d0d6dc"
    ],
    [
-    "peacock green",
-    "#0a8f6a"
+    "rose madder",
+    "#c4416a"
    ]
   ],
-  "kit": "a gilded oval shield embossed with peacock feathers and a slender estoc with a rose-gold swept hilt",
-  "variant": "oval shield, estoc",
-  "work": "Leadership: steward, directing the household staff and receiving guests of rank"
+  "kit": "a mirror-polished steel heater shield with a plain rose madder rim and a painted silver rose, a straight arming sword with a silver-wire grip",
+  "variant": "heater shield and arming sword",
+  "work": "Artistry: sings rousing marching songs for the crowd in the camp hall"
  },
  {
   "kind": "merc",

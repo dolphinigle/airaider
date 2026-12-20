@@ -4,72 +4,72 @@
   "group": "draconic",
   "job": "Draconic (Spirit fighting style)",
   "id": "draconic-1",
-  "name": "Catkin bronze-dragon oath knight",
+  "name": "Catkin dragon-fist monk",
   "archetypeFamily": "stoic warrior",
-  "twist": "A solemn catkin knight who shares her oath with a bronze dragon and keeps it.",
-  "personality": "solemn, loyal, steady, honourable",
-  "expression": "grave, level gaze, lips closed",
-  "face": "dark tan skin, a strong adult face with a straight broad-bridged nose, high cheekbones and a firm jaw; thick straight brows; burnished bronze eyes with slit pupils; long black hair pulled up into a warrior's tail bound with a bronze ring, a few loose strands at the temples; upright brown cat ears",
-  "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm shoulders and strong thighs, dark tan skin, a sleek brown cat tail",
+  "twist": "A quiet, steady catkin monk who channels a red dragon spirit through her bare fists and kicks.",
+  "personality": "quiet, steady, disciplined, watchful",
+  "expression": "a calm, level gaze with lips set in a firm, straight line",
+  "face": "a narrow, fine-boned adult face with deep tan skin, a pointed chin, a slim straight nose with a small bump at the bridge and a light dusting of freckles over the cheeks; upswept amber eyes with slit pupils under thin, arched copper brows; copper-red hair wound into a high bun with long loose strands falling past the temples; tall ginger cat ears with darker banded tips",
+  "body": "athletic",
+  "bodyText": "toned sporty muscle, firm shoulders, defined abs and strong long thighs, smooth deep tan skin, a long ginger tail ringed with darker bands",
   "mark": "",
-  "heightCm": 174,
-  "clothingFamily": "armored",
-  "clothingSubtype": "scale plate with battle skirt",
-  "clothes": "a fitted bronze scale cuirass with short curved horns on both pauldrons, bronze vambraces and greaves edged in green patina, bare upper arms, and a heavy dark red battle skirt split at mid-thigh over dark red hose",
+  "heightCm": 172,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crossed chest wrap with monk trunks",
+  "clothes": "a firm vermilion cotton chest wrap crossed over the bust and bound tight round the ribs, short cream cotton monk trunks cut high on the thigh, a long jade-grey silk sash knotted at one hip with its ends hanging to the knee, vermilion cloth wraps from wrist to elbow and from ankle to shin, bare feet; shoulders, arms, midriff and legs bare",
   "palette": [
    [
-    "dragon bronze",
-    "#9a6a2c"
+    "dragon vermilion",
+    "#e0402a"
    ],
    [
-    "oath red",
-    "#8a2a22"
+    "jade grey",
+    "#7f9a8c"
    ],
    [
-    "patina",
-    "#5fa08c"
+    "cream",
+    "#f4ecd8"
    ]
   ],
-  "kit": "a short bronze-headed cavalry lance with a dark red grip, and a wolf-sized bronze dragon spirit with swept-back horns",
-  "variant": "lance, bronze dragon",
-  "work": "Smithing: fits and rivets scale armour in the armoury"
+  "kit": "bare fists and feet wrapped in vermilion cloth, and a slender red dragon spirit of living flame coiling round her arms",
+  "variant": "fire dragon spirit in fists and kicks",
+  "work": "Athletics: splits and stacks firewood for the camp in the work yard"
  },
  {
   "kind": "merc",
   "group": "draconic",
   "job": "Draconic (Spirit fighting style)",
   "id": "draconic-2",
-  "name": "Catkin dragon-egg scholar",
-  "archetypeFamily": "otaku / NEET",
-  "twist": "A fascinated catkin scholar who studies dragon eggs and befriended the spirit inside one.",
-  "personality": "curious, absorbed, shy with strangers, gentle",
-  "expression": "wide-eyed fascination, lips slightly parted",
-  "face": "pale skin, a narrow adult face with a long fine nose, a pointed chin and faint shadows under the eyes; large teal eyes behind thin round brass spectacles; messy pale-magenta hair falling long past the shoulders, with uneven bangs; soft grey cat ears with cream insides",
-  "body": "slender",
-  "bodyText": "tall and willowy with long legs, a narrow waist and slim arms, pale skin, a fluffy grey cat tail with a cream tip",
+  "name": "Catkin storm-dragon spearmaiden",
+  "archetypeFamily": "genki",
+  "twist": "A bubbly catkin who flies into battle beside her small storm dragon spirit and cheers it on.",
+  "personality": "bubbly, loud, brave, affectionate",
+  "expression": "a big open-mouthed cheer with bright, sparkling eyes",
+  "face": "a round, soft adult face with golden-tan skin, full cheeks with a single deep dimple on the left, a short rounded nose and full, wide lips; large sunny yellow eyes with slit pupils under thick straight brows; bright sky-blue hair in two long thick braids reaching the waist, tied off with lemon cords, and a short blunt fringe; white cat ears with sky-blue tips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, smooth golden-tan skin, a white tail with a sky-blue tip",
   "mark": "",
-  "heightCm": 168,
-  "clothingFamily": "uniform, plain",
-  "clothingSubtype": "archivist's robe-dress",
-  "clothes": "a loose ankle-length archive robe-dress in teal wool with long wide-cuffed sleeves and a row of small cloth buttons, a knitted eggshell shawl around the shoulders, a padded scale-magenta cloth sling worn crosswise to hold an egg, and soft teal ankle boots",
+  "heightCm": 163,
+  "clothingFamily": "armored",
+  "clothingSubtype": "fitted leather cuirass with scale tasset skirt",
+  "clothes": "a sky-blue boiled-leather cuirass moulded close to the bust and waist with lemon-yellow stitching, worn over a cloud-white quilted shirt with short puffed sleeves, a short skirt of overlapping sky-blue leather tassets cut like dragon scales over cloud-white shorts, sky-blue leather bracers edged in lemon, bare thighs and knee-high cloud-white leather boots",
   "palette": [
    [
-    "archive teal",
-    "#3e7f7c"
+    "storm sky",
+    "#6aa6d8"
    ],
    [
-    "eggshell",
-    "#f3e3c8"
+    "cloud white",
+    "#eef1f6"
    ],
    [
-    "scale magenta",
-    "#b03a7c"
+    "lemon spark",
+    "#f2e14c"
    ]
   ],
-  "kit": "a large glowing magenta-scaled dragon egg in a padded sling, and a cat-sized translucent hatchling dragon spirit",
-  "variant": "egg, hatchling spirit",
-  "work": "Lore: catalogues eggs, scales and old relics as a museum curator"
+  "kit": "a short spear with a leaf-shaped steel head and a lemon-yellow tassel, and a cat-sized storm dragon spirit with a long body of blue cloud crackling with lemon-yellow sparks",
+  "variant": "storm dragon spirit with short spear",
+  "work": "Animal Handling: feeds and grooms the strange beasts kept at the zoo"
  },
  {
   "kind": "merc",

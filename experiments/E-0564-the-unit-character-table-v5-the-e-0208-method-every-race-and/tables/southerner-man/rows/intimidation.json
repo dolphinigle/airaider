@@ -84,78 +84,78 @@
   "group": "intimidation",
   "job": "Intimidation (work skill)",
   "id": "intimidation-3",
-  "name": "Tribal yawning jailer",
-  "archetypeFamily": "jaded cynic",
-  "twist": "A bored Tribal jailer who has heard every threat before and answers with a long yawn.",
-  "personality": "unimpressed, lazy, dry, unshakeable",
-  "expression": "heavy-lidded and bored, mid-yawn",
-  "face": "a Tribal face with deep brown skin, a broad soft nose, full lips and a wide strong jaw; receding short black curls, a thick black beard; half-closed brown eyes under low brows",
-  "body": "musclegut",
-  "bodyText": "big musclegut build, a round hard deep brown belly under a broad brown chest, thick heavy arms",
-  "mark": "",
-  "heightCm": 177,
+  "name": "Tribal captive-keeper",
+  "archetypeFamily": "blind loyalist",
+  "twist": "An unquestioning Tribal jailer who guards every captive exactly as his chief commands and never asks why.",
+  "personality": "loyal, unquestioning, calm, steadfast, dutiful",
+  "expression": "a calm, level stare with a closed mouth",
+  "face": "a Tribal face, rich brown skin, a smooth shaved head, a short neat black beard, calm deep-set dark eyes, a broad strong nose, full lips, a heavy straight brow, rows of raised tribal markings across both cheekbones",
+  "body": "bara",
+  "bodyText": "big bara build, broad sculpted brown chest and shoulders, deep-cut abs, rows of raised tribal markings running over both shoulders",
+  "mark": "tattoo: rows of raised tribal markings across his cheeks and shoulders",
+  "heightCm": 187,
   "bulge": "large",
   "clothingFamily": "skimpy",
-  "clothingSubtype": "bare-chested with breeches, rope collar",
-  "clothes": "thick braided rope collar over a bare chest and round belly, snug knee-short jailer-blue breeches, a plain moss-green cord belt with nothing hanging from it, brick-pink braided anklets",
+  "clothingSubtype": "bare-chested with fitted breeches",
+  "clothes": "bare chest, a heavy ochre-gold brass neck ring, fitted blood-plum dyed hide breeches to the calf, a plain dark hide belt with nothing hanging from it, sky-blue bead cuffs at both wrists and ankles, bare feet",
   "palette": [
    [
-    "dry moss",
-    "#a8a23a"
+    "ochre gold",
+    "#c9a227"
    ],
    [
-    "jailer blue",
-    "#4b6ea8"
+    "blood plum",
+    "#5e1f3a"
    ],
    [
-    "brick pink",
-    "#c98a7c"
+    "bead sky",
+    "#5fb0d8"
    ]
   ],
-  "kit": "carved hardwood three-legged stool and a heavy iron padlock chain",
-  "variant": "stool and padlock chain",
-  "work": "Intimidation: thrall master, keeping the cells and their locks",
+  "kit": "carved hardwood knobkerrie club and a heavy iron key ring",
+  "variant": "knobkerrie club",
+  "work": "Intimidation: thrall master keeping and guarding the captives in the thrall pens",
   "heritage": "tribal",
   "skin": "brown",
   "dress": "southern",
-  "lowerGarment": "snug knee-short jailer-blue breeches"
+  "lowerGarment": "fitted blood-plum dyed hide breeches to the calf"
  },
  {
   "kind": "merc",
   "group": "intimidation",
   "job": "Intimidation (work skill)",
   "id": "intimidation-4",
-  "name": "Indian wrestling-pit master",
-  "archetypeFamily": "old hand",
-  "twist": "A seasoned Indian wrestling-pit master who shouts at novices all day and quietly praises their courage.",
-  "personality": "loud, stern, experienced, secretly proud",
-  "expression": "a stern bark with a hidden half-smile",
-  "face": "an Indian face with warm brown skin, a strong aquiline nose, deep-set eyes and weathered lines at the brow; steel-grey hair in a short crop, a thick curled grey moustache; stern black eyes",
+  "name": "Indian-style thrall master",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold, grey-bearded Indian thrall master who keeps captives for whoever pays and never learns their names.",
+  "personality": "cold, mercenary, calm, exacting",
+  "expression": "a cool, unreadable stare under hooded eyes",
+  "face": "an Indian face, warm brown skin, a long straight high-bridged nose, deep-set dark hooded eyes, strong carved cheekbones, a firm square jaw, short-cropped black hair streaked with silver at the temples, a close-trimmed grey beard",
   "body": "mature",
-  "bodyText": "mature wrestler's build, thick brown neck and forearms, a broad solid chest under the fitted shirt",
+  "bodyText": "mature broad build, a deep brown chest and heavy shoulders, solid arms, a firm trim waist",
   "mark": "",
-  "heightCm": 174,
+  "heightCm": 184,
   "bulge": "none",
   "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "fitted training shirt",
-  "clothes": "close white cotton training shirt fitted over a broad chest, a broad pit-orange cloth belt wound twice at the waist, fitted earth-red trousers tucked into wrapped shins",
+  "clothingSubtype": "tight achkan coat",
+  "clothes": "a tight knee-length deep prussian-blue achkan coat buttoned to the throat with old-brass buttons, stretched close over his broad chest and shoulders, a high stand collar edged in old brass, fitted slate-grey churidar trousers gathered at the ankle, black leather pointed shoes",
   "palette": [
    [
-    "pit orange",
-    "#e67e22"
+    "deep prussian",
+    "#1f3a5a"
    ],
    [
-    "cotton white",
-    "#f5f1e6"
+    "old brass",
+    "#c49a3a"
    ],
    [
-    "earth red",
-    "#7d3424"
+    "slate smoke",
+    "#5f6168"
    ]
   ],
-  "kit": "a pair of heavy wooden swinging clubs",
-  "variant": "wooden swinging clubs",
-  "work": "Intimidation: Training Pit trainer, drilling novice wrestlers",
+  "kit": "a weighted iron chain with a brass end-weight and a slim leather-bound ledger",
+  "variant": "weighted chain",
+  "work": "Intimidation: thrall master, keeping, ordering and selling the captives in the thrall pens",
   "heritage": "indian",
   "skin": "brown",
   "dress": "southern"

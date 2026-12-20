@@ -78,37 +78,37 @@
   "group": "holy",
   "job": "Holy (Spirit fighting style)",
   "id": "holy-3",
-  "name": "Dragonkin temple-porter lightstorm",
-  "archetypeFamily": "berserker",
-  "twist": "A humble dragonkin temple porter who turns into a blazing storm of light against demons.",
-  "personality": "humble, hard-working, fierce, devoted",
-  "expression": "a fierce, bright-eyed glare with bared fangs",
-  "face": "a rugged dragon face with glossy amber-gold scales, a white lower jaw and throat, a long strong snout with bared fangs, sharp cheek spines, two thick swept-back horns split by fine cracks that leak white light, a loose wild white mane growing from his crown and between the horns down to his shoulders, blazing white eyes",
+  "name": "Dragonkin penitent paladin",
+  "archetypeFamily": "penitent",
+  "twist": "A remorseful dragonkin paladin who shields the weak with warm radiant light and never forgives himself.",
+  "personality": "remorseful, gentle, steadfast, protective, humble",
+  "expression": "a grave, soft gaze with lowered brows and a sorrowful half-frown",
+  "face": "matt dusky charcoal scales with a pale gold lower jaw and throat, a broad squared snout, a heavy smooth brow, two thick horns ground down to short blunt stubs above the temples, a fine row of gold-edged scales along the cheekbones, warm downcast gold eyes; no head hair: smooth charcoal scales over his crown between the stubs",
   "body": "bara",
-  "bodyText": "towering bara build, a porter's enormous shoulders and back, bulging arms, deep sculpted abs, broad white-scaled chest, glossy amber-gold scales, powerful thighs, a long thick tail",
+  "bodyText": "broad, heavy bara build, huge shoulders and thick arms, sculpted abs, matt dusky charcoal scales all over, a broad pale-gold scaled chest and belly, a long thick tail",
   "mark": "",
-  "heightCm": 198,
+  "heightCm": 192,
   "bulge": "none",
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "bare-chested with a waistcloth",
-  "clothes": "bare scaled chest, back and arms, wide plain gold bands on the upper arms, wrists and ankles, a plain white cotton porter's waistcloth wrapped low on the hips and falling to the knees, a thick berry-purple cord knotted round the waist, bare clawed feet",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "laced fitted tunic",
+  "clothes": "a sleeveless undyed oat linen tunic laced tight up both sides, straining over his chest and arms and falling to mid-thigh, a plain sorrow-green rope belt knotted at the hip, close-fitting sorrow-green wool breeches tucked into soft oat leather boots, candle-gold cloth wraps bound round both forearms",
   "palette": [
    [
-    "band gold",
-    "#e8c04f"
+    "undyed oat",
+    "#d8ccb0"
    ],
    [
-    "porter white",
-    "#f2efe6"
+    "sorrow green",
+    "#3f5f52"
    ],
    [
-    "cord berry",
-    "#7a1f5f"
+    "candle gold",
+    "#e8b84a"
    ]
   ],
-  "kit": "bursts of blinding white-gold light flaring from his bare fists and gold arm bands",
-  "variant": "blinding light bursts",
-  "work": "athletics: hauls water and stacks heavy logs in the Work Yard"
+  "kit": "a broad round shield of warm candle-gold light raised from his bare left palm",
+  "variant": "radiant light shield",
+  "work": "Doctor: cleans and binds the wounded's cuts in the infirmary and sits with them through the night"
  },
  {
   "kind": "merc",

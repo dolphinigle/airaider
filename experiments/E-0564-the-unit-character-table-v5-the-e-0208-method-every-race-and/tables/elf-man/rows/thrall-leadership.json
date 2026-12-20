@@ -94,45 +94,46 @@
   "group": "thrall-leadership",
   "job": "Leadership (top skill of a thrall)",
   "id": "thrall-leadership-3",
-  "name": "Elf prince-regent thrall",
-  "archetypeFamily": "aloof prince",
-  "twist": "A cold elf prince regent who assigns the day's work as though granting royal favours.",
-  "personality": "cold, proud, composed, exacting",
-  "expression": "a cool, downward look with a faintly raised brow",
-  "face": "a striking, aristocratic adult elf face with fair skin, long pointed ears, long platinum hair falling straight down his back with the upper half woven into a crown braid, cool violet eyes, arched brows, a high-bridged nose, sharp cheekbones and a thin, proud mouth",
-  "body": "hunk",
-  "bodyText": "tall, statuesque muscular build, fair skin, wide straight shoulders, defined chest and long strong legs",
+  "name": "Elf quarry-foreman thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, mild elf quarry foreman who leads the work gangs by example and never raises his voice.",
+  "personality": "mild, patient, steady, obliging, hardworking",
+  "expression": "calm and soft, a small easy smile, gentle eyes lowered a little",
+  "face": "a broad, warm, handsome adult elf face with warm golden skin, long pointed ears, wide high cheekbones, a broad flat-bridged nose and a rounded jaw under a short sandy beard, soft brown eyes under thick level sandy brows, long sandy-blond hair drawn back from the brow and tied in a thick low braid bound with cord",
+  "body": "musclegut",
+  "bodyText": "massive musclegut build, warm golden skin, a huge heavy chest, thick round shoulders and arms, a big firm round belly",
   "mark": "",
-  "heightCm": 189,
-  "bulge": "none",
-  "clothingFamily": "military",
-  "clothingSubtype": "royal marshal's coat, fitted",
-  "clothes": "a torn faded-burgundy royal marshal's coat fitted at the waist, its tails ragged and one sleeve split at the shoulder seam, tarnished gold epaulettes and braid, the stiff collar ripped open to show his throat, dirt-marked pearl grey breeches close on the thighs and scuffed tall black boots",
+  "heightCm": 193,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "harness: foreman's baldric over a bare torso",
+  "clothes": "a broad cracked umber hide foreman's baldric strapped diagonally across his bare chest and belly, umber hide wraps round both forearms, low-slung fitted quarry blue-grey wool trousers patched at the knees, a plain pale rope belt with nothing hanging from it, scuffed umber hide work boots",
   "palette": [
    [
-    "faded burgundy",
-    "#7e3f4c"
+    "cracked hide umber",
+    "#7a5a3e"
    ],
    [
-    "pearl grey",
-    "#c9c6bd"
+    "quarry blue-grey",
+    "#7f8794"
    ],
    [
-    "tarnished gold",
-    "#a88b4b"
+    "rope",
+    "#b7a273"
    ]
   ],
-  "kit": "a slim ivory pointing rod with a tarnished gold cap",
-  "variant": "ivory pointing rod",
-  "work": "Leadership: steward who assigns each work crew its task for the day",
-  "disposition": "Captured noble",
-  "before": "A prince regent who ruled for his absent king",
+  "kit": "a long coil of knotted measuring rope",
+  "variant": "measuring rope",
+  "work": "Leadership: steward who sets the work gangs their daily tasks and leads them",
+  "disposition": "Docile",
+  "before": "A quarry foreman who led the stone-cutting gangs",
   "clothesKind": "worn-out",
   "ragsCut": "",
-  "restraintWeight": "middle",
-  "restraint": "A broad flat dark iron collar, worn smooth, circles his bare throat with a short chain hanging from its front, and an iron manacle sits on each wrist, the two joined by a short chain.",
-  "jobPiece": "a slim ivory pointing rod",
-  "keepsake": "a tarnished gold signet ring with a worn leaf shape"
+  "restraintWeight": "light",
+  "restraint": "A broad collar of rough rawhide sits round his thick neck, laced shut with cord at the back, its front smooth and plain all the way round.",
+  "jobPiece": "a knotted measuring rope",
+  "keepsake": "",
+  "lowerGarment": "low-slung fitted quarry blue-grey wool trousers patched at the knees"
  },
  {
   "kind": "thrall",

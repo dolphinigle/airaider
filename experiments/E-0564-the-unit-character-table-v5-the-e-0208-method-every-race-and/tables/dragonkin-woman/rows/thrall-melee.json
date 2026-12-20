@@ -48,87 +48,87 @@
   "group": "thrall-melee",
   "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
   "id": "thrall-melee-2",
-  "name": "Dragonkin caravan-guard thrall",
-  "archetypeFamily": "stoic warrior",
-  "twist": "A dignified dragonkin caravan guard who meets every opponent with a plain longsword and steady eyes.",
-  "personality": "dignified, steady, patient, fair",
-  "expression": "calm and level, lips closed, eyes steady",
-  "face": "a composed, handsome adult face with medium brown skin, an oval jaw, a long straight nose and full, quiet lips; level grey eyes under straight dark brows; dark brown hair half tied in a warrior's tail, the rest falling smooth to her shoulders; even, backswept brown horns; a few slate-blue scales along the temples",
-  "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm sword arms; medium brown skin with slate-blue scales on the outer forearms; a smooth slate-blue tail",
+  "name": "Dragonkin baron's-daughter thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A proud dragonkin baron's daughter who fights the arena with her family warhammer and bows to no one.",
+  "personality": "proud, haughty, honourable, stubborn",
+  "expression": "a cool, haughty look down her nose, chin held high",
+  "face": "an adult dragonkin woman's strong, noble face with warm honey-tan skin, a firm square jaw, a high-bridged aquiline nose, a small cleft in the chin and a set, unsmiling mouth; cool sapphire eyes with slit pupils under straight dark brows; thick chestnut hair in heavy shoulder-length waves with a deep side part; sweeping steel-grey horns curving back and outward like a helm's crest; a few pale gold scales at the temples",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs and solid arms; warm honey-tan skin, pale gold scales along the outer forearms, a thick steel-grey scaled tail",
   "mark": "",
-  "heightCm": 174,
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a patched, sleeveless dusty blue padded wrap coat ending at the hip, its crossed front tied snug by a knotted sun-worn tan cloth belt, over close tan trousers bound with cloth strips from knee to ankle, flat worn cloth shoes, arms bare",
+  "heightCm": 176,
+  "clothingFamily": "armored",
+  "clothingSubtype": "mail hauberk under heraldic surcoat",
+  "clothes": "a scuffed knee-length dull steel mail hauberk with short sleeves under a torn faded-azure heraldic surcoat split at both sides, a faded tarnished-gold dragon device on the chest and a frayed gold-embroidered border, a dented steel gorget, a wide scuffed hide belt with nothing hanging from it, dull steel greaves over worn hide boots; forearms bare",
   "palette": [
    [
-    "dusty blue",
-    "#66798c"
-   ],
-   [
-    "sun-worn tan",
-    "#b79c76"
-   ],
-   [
     "dull steel",
-    "#8a8d90"
+    "#8c8f93"
+   ],
+   [
+    "faded heraldic azure",
+    "#5b6f95"
+   ],
+   [
+    "tarnished gold",
+    "#a68d4f"
    ]
   ],
-  "kit": "a plain, notched steel longsword with a straight crossguard and a tan cord-wrapped grip",
-  "variant": "plain longsword",
-  "work": "Melee: gladiator, fights and drills with the longsword",
-  "disposition": "Enduring",
-  "before": "A caravan guard on the long desert roads",
-  "clothesKind": "rags",
-  "ragsCut": "fitted",
+  "kit": "a long-hafted steel warhammer with a gold-inlaid head, a flat hammer face and a back spike",
+  "variant": "long-hafted warhammer",
+  "work": "Melee: gladiator drills, fighting for show in the arena",
+  "disposition": "Captured noble",
+  "before": "A baron's daughter who led her father's levy",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
   "restraintWeight": "light",
-  "restraint": "A heavy, rough dark iron cuff sits on each bare wrist, with no chain between them.",
-  "jobPiece": "a notched longsword",
-  "keepsake": "a faded blue caravan scarf, loosely tied round her neck"
+  "restraint": "A rough dark iron cuff sits round each wrist, one on each, with no chain between them.",
+  "jobPiece": "her family warhammer",
+  "keepsake": "the family's gold signet ring on a cord round her neck"
  },
  {
   "kind": "thrall",
   "group": "thrall-melee",
   "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
   "id": "thrall-melee-3",
-  "name": "Dragonkin trident-star thrall",
-  "archetypeFamily": "idol / diva",
-  "twist": "A glamorous dragonkin trident fighter who wins the crowd with a wave before her first strike.",
-  "personality": "glamorous, confident, warm, crowd-loving",
-  "expression": "a dazzling, inviting smile",
-  "face": "a radiant adult face with golden bronze skin, soft high cheekbones, a small rounded nose and full coral lips; dazzling turquoise eyes with long lashes; flowing seafoam-green hair to her hips in broad, glossy waves; flaring coral-gold horns opening outward like a shell; a sprinkle of shining aquamarine scales at the temples",
-  "body": "voluptuous",
-  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs; glowing golden bronze skin with small aquamarine scales over the shoulders; a long glossy aquamarine tail",
-  "mark": "",
-  "heightCm": 177,
-  "clothingFamily": "revealing",
-  "clothingSubtype": "gown with side cutouts and a slit skirt",
-  "clothes": "a faded aquamarine sleeveless arena gown with a structured bodice, its low neckline edged in chipped pearl-white shells, both sides open from ribs to waist, a worn tarnished-gold belt, a long flowing skirt split to the knee with a frayed hem, flat gold-strapped sandals",
+  "name": "Dragonkin dock-brawler thrall",
+  "archetypeFamily": "delinquent",
+  "twist": "A savage dragonkin dock brawler who fights the arena with a spiked flail and laughs at pain.",
+  "personality": "savage, reckless, loud, fearless",
+  "expression": "a wide, savage snarling grin baring small fangs, eyes narrowed",
+  "face": "an adult dragonkin woman's fierce face with light olive skin, sharp high cheekbones, a short broad nose, a wide mouth with small sharp fangs and three healed claw scars across the left cheek; molten amber eyes with slit pupils under heavy black brows; thick jet-black hair hacked jaggedly to the jaw with a ragged heavy fringe; jagged black horns curving forward; glossy black scales along the jaw",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and strong arms; light olive skin, glossy black scales along the jaw and down the outer arms, a thick black-scaled tail",
+  "mark": "face scar: three claw scars across the left cheek",
+  "heightCm": 172,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loosely laced scuffed soot-black hide vest with a deep neckline, its lacing frayed dull acid-yellow cord, arms bare; a ragged split kilt of rust-red sailcloth strips over short soot-black hide shorts, legs bare, rough cloth foot wraps",
   "palette": [
    [
-    "faded aquamarine",
-    "#6ba3a3"
+    "soot-black hide",
+    "#3f3a38"
    ],
    [
-    "pearl",
-    "#dcd5c8"
+    "dull acid yellow",
+    "#a9a052"
    ],
    [
-    "tarnished gold",
-    "#aa8d4f"
+    "rust red",
+    "#8f4a3c"
    ]
   ],
-  "kit": "a slender three-pronged trident with worn gilding and a pearl-white cord grip",
-  "variant": "gilded trident",
-  "work": "Melee: gladiator, fights show bouts and drills with the trident",
-  "disposition": "Charmer",
-  "before": "A star trident fighter in a harbour city",
-  "clothesKind": "worn-out",
-  "ragsCut": "",
-  "restraintWeight": "none",
-  "restraint": "none",
-  "jobPiece": "a gilded trident",
+  "kit": "a spiked iron flail: a short wooden haft, a chain and a spiked iron head",
+  "variant": "spiked one-handed flail",
+  "work": "Melee: gladiator drills, fighting for show in the arena",
+  "disposition": "Violent",
+  "before": "A dock brawler who ran a harbour fighting ring",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles, one on each wrist, are joined by a short chain, and a thick rawhide collar tied at the back with cord sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a spiked iron flail",
   "keepsake": ""
  },
  {

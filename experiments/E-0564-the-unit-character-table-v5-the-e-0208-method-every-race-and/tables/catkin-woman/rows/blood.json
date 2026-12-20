@@ -40,36 +40,36 @@
   "group": "blood",
   "job": "Blood (Magic fighting style)",
   "id": "blood-2",
-  "name": "Catkin crimson-gauntlet survivor",
-  "archetypeFamily": "tough survivor",
-  "twist": "A tough catkin fighter who hardens crimson magic into gauntlets and refuses to fall.",
-  "personality": "tough, stubborn, practical, loyal",
-  "expression": "a level, determined stare with a slight crooked smirk",
-  "face": "tan skin, a strong square-jawed adult face with a straight nose, thick dark brows and a small fang showing at the lip; narrow red-brown eyes with slit pupils; dark brown hair in a short rugged ponytail with rough strands loose at the temples; brown cat ears with dark stripes",
-  "body": "athletic",
-  "bodyText": "toned, sporty muscle, firm shoulders, defined bare tan arms, a flat strong stomach and powerful thighs, a brown tail with dark stripes",
+  "name": "Catkin blood blade warden",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A calm, steady catkin who shapes her blood magic into a long crimson blade and rarely speaks.",
+  "personality": "calm, steady, quiet, resolute",
+  "expression": "a still, level gaze with closed, composed lips",
+  "face": "a long, narrow adult face with warm light skin, a sharp chin, a thin straight nose, fine high cheekbones and firm pale lips; deep gold almond eyes with slit pupils under straight black brows; ink-black hair, perfectly straight, falling to the waist and tied once low at the back; tall black cat ears",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light lean muscle, warm light skin on bare arms and shoulders, a long sleek black cat tail",
   "mark": "",
-  "heightCm": 173,
-  "clothingFamily": "skintight",
-  "clothingSubtype": "one-sleeved wrapped jerkin with laced knee breeches",
-  "clothes": "a tight hide-grey wrapped jerkin that crosses slantwise from one shoulder to the opposite side of the waist and buckles there with three dark straps, with one long close sleeve to the wrist and the other arm bare from the shoulder; skintight dark moss knee breeches laced down the outer seams in vivid crimson cord; a narrow crimson belt, bare shins and short grey hide boots",
+  "heightCm": 176,
+  "clothingFamily": "armored",
+  "clothingSubtype": "sleeveless lamellar vest",
+  "clothes": "a sleeveless verdigris-green lamellar vest of small laced plates with a high stand collar, closed down the front and ending at the waist, over a long ash-lilac wool skirt split up both sides to mid-thigh, close black breeches beneath, a narrow crimson cord belt, black leather bracers and flat black boots; her arms and shoulders bare",
   "palette": [
    [
-    "hide grey",
-    "#83796d"
+    "verdigris lamellar",
+    "#3f8c7a"
    ],
    [
-    "vivid crimson",
-    "#dc143c"
+    "ash lilac",
+    "#b7a9c9"
    ],
    [
-    "dark moss",
-    "#38402a"
+    "crimson glow",
+    "#d0213a"
    ]
   ],
-  "kit": "a pair of heavy faceted gauntlets of glowing crimson crystal, formed by her blood magic",
-  "variant": "crimson crystal gauntlets",
-  "work": "Survival: hunts game and cures the hides at the hunting lodge"
+  "kit": "a long, straight blade of glowing crimson light rising from her open palm",
+  "variant": "crimson light blade",
+  "work": "Crafting: turns and carves wooden bowls and spoons in the workshop"
  },
  {
   "kind": "merc",
@@ -88,19 +88,19 @@
   "heightCm": 178,
   "clothingFamily": "uniform, body-hugging",
   "clothingSubtype": "executioner's long coat",
-  "clothes": "an ankle-length deep maroon wool executioner's coat, tailored close from shoulder to knee and fastened by one long row of small dull silver buttons, with a stiff collar-white high collar and white turned-back cuffs; a narrow tired-blue sash, tired-blue gloves and slim black boots; covered from throat to ankle",
+  "clothes": "an ankle-length executioner-black wool coat, tailored close from shoulder to knee and fastened by one long row of small dull silver buttons, with a stiff ash-silver high collar and ash-silver turned-back cuffs; a narrow carmine sash, carmine gloves and slim black boots; covered from throat to ankle",
   "palette": [
    [
-    "collar white",
-    "#eeeeea"
+    "executioner black",
+    "#18161c"
    ],
    [
-    "deep maroon",
-    "#5c1a2b"
+    "ash silver",
+    "#b8bcc4"
    ],
    [
-    "tired blue",
-    "#7487a1"
+    "carmine",
+    "#9e1b32"
    ]
   ],
   "kit": "broad translucent walls of glowing red light, shaped by blood magic through a plain silver signet ring",

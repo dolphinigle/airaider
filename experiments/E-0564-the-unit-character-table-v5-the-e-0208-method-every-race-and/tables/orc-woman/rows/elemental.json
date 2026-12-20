@@ -4,36 +4,36 @@
   "group": "elemental",
   "job": "Elemental (Magic fighting style)",
   "id": "elemental-1",
-  "name": "Orc weather-broker adviser",
-  "archetypeFamily": "schemer",
-  "twist": "A patient orc adviser who sells rain, warmth and fair winds to the highest bidder.",
-  "personality": "patient, shrewd, courteous, calculating",
-  "expression": "a small knowing smile, eyes slightly narrowed",
-  "face": "smooth jade green skin, an oval adult face with high cheekbones and a narrow straight nose, small neat polished tusks, long pointed ears with pearl drops, thin arched brows, teal-green almond eyes, sleek black hair drawn into a smooth coil at the back of the head with a carved jade pin",
-  "body": "curvy",
-  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth jade green skin",
+  "name": "Orc elemental sovereign",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A grandiose orc who calls fire, frost, storm and stone at once and proclaims herself their sovereign.",
+  "personality": "grandiose, theatrical, fearless, proud, secretly diligent",
+  "expression": "a wide, triumphant grin, chin raised, eyes blazing",
+  "face": "a bold, full-cheeked adult orc face with jade green skin, a strong straight nose, a wide expressive mouth with dark violet lips and a rounded firm chin; short sturdy white tusks; large amber eyes with sweeping winged black liner under thick arched black brows; short pointed ears with gold ear cuffs; long wild ink-black hair in loose tousled waves with one bright gold streak at the front, swept over one shoulder to the waist",
+  "body": "voluptuous",
+  "bodyText": "a tall, voluptuous figure with a very full bust, wide hips and soft strong thighs, rounded shoulders and strong arms, smooth jade green skin",
   "mark": "",
-  "heightCm": 174,
-  "clothingFamily": "skintight",
-  "clothingSubtype": "brocade sheath robe-dress",
-  "clothes": "a court teal brocade robe-dress cut close from its high collar to the calf, crossed over the front and closed by four large enamel clasps in blue, orange, grey and brown, tile orange silk lining showing at a side slit to mid-thigh, long narrow sleeves with pearl grey cuffs, pearl grey stockings and flat teal court shoes",
+  "heightCm": 181,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-front robe-coat over a laced bodice",
+  "clothes": "a long obsidian-black sorceress robe-coat cut in four panels from the waist, each panel edged in wildfire-gold embroidery of flames, snowflakes, lightning forks and stone blocks, worn open from collar to hem with a stiff standing collar and wide turned-back storm-violet cuffs; underneath, a storm-violet laced bodice with a low square neckline showing her cleavage, a wide wildfire-gold sash at the waist, slim obsidian breeches tucked into heeled black knee boots",
   "palette": [
    [
-    "court teal",
-    "#0b6e6e"
+    "obsidian",
+    "#1d1b24"
    ],
    [
-    "tile orange",
-    "#e57a44"
+    "storm violet",
+    "#7b4fc4"
    ],
    [
-    "pearl grey",
-    "#dcdcdc"
+    "wildfire gold",
+    "#f2b32b"
    ]
   ],
-  "kit": "four fist-sized floating orbs of rainwater, ember fire, pale wind and brown stone, and a small lacquered case for them at her belt",
-  "variant": "four elemental orbs",
-  "work": "Negotiation: brokers trade contracts at the trading post, settling prices between merchants and the company"
+  "kit": "four fist-sized elemental orbs circling her: a ball of flame, a ball of frost, a crackling ball of lightning and a ball of rough stone",
+  "variant": "four orbiting elemental orbs",
+  "work": "Lore: copies maps and keeps the company's records as its scribe"
  },
  {
   "kind": "merc",

@@ -44,38 +44,38 @@
   "group": "smithing",
   "job": "Smithing (work skill)",
   "id": "smithing-2",
-  "name": "European apprentice nailsmith",
-  "archetypeFamily": "earnest rookie",
-  "twist": "An eager European apprentice who makes horseshoe nails all day and proudly counts each good one.",
-  "personality": "eager, diligent, proud, good-natured",
-  "expression": "bright, hopeful smile, eyebrows raised",
-  "face": "a handsome young adult European face with fair, freckled skin, a straight nose, a firm clean-shaven jaw and a dimpled chin; honey-brown hair with a floppy fringe, wide-set bright blue eyes",
-  "body": "hunk",
-  "bodyText": "fit hunk build, firm chest, defined arms and a trim waist, fair skin with freckled shoulders",
-  "mark": "",
-  "heightCm": 176,
+  "name": "Roman legion armourer",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grim Roman ex-legionary armourer who rivets every mail shirt as if a friend will wear it.",
+  "personality": "grim, careful, quiet, devoted",
+  "expression": "steady, solemn gaze",
+  "face": "a Roman face with fair, weathered skin, a broad once-broken nose, a heavy square jaw and deep lines across the brow; greying black hair cut close to the scalp, a full black beard shot with silver and trimmed close at the jaw; one steady grey right eye, the left eye scarred half-closed by a healed slash through the brow",
+  "body": "bear",
+  "bodyText": "big and heavy-set, broad thick shoulders, a solid round belly, burly bare arms with fair weathered skin, heavy sturdy thighs",
+  "mark": "eye: left eye scarred half-closed by a healed slash through the brow",
+  "heightCm": 181,
   "bulge": "none",
-  "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "shirt straining over the arms",
-  "clothes": "a snug cornflower-blue linen work shirt buttoned to the collar and tight over the chest and arms, sleeves rolled to the elbow, a short apricot leather apron tied at the waist, fitted soot-brown wool trousers rolled above sturdy ankle boots",
+  "clothingFamily": "armored",
+  "clothingSubtype": "sleeveless mail",
+  "clothes": "a sleeveless hip-length shirt of dull riveted iron mail over a faded ash-blue sleeveless wool tunic showing at the hem, bare thick arms, a long leather-tan forge apron hanging over the mail to the shins with ember-gold stitched edges and brass buckles at the neck strap, tan leather wristguards, dark ash-blue wool trousers and heavy laced leather boots",
   "palette": [
    [
-    "cornflower blue",
-    "#6f9af0"
+    "ash blue",
+    "#5d7186"
    ],
    [
-    "apricot leather",
-    "#f7b877"
+    "leather tan",
+    "#a7744a"
    ],
    [
-    "soot brown",
-    "#4a2f28"
+    "ember gold",
+    "#e8b045"
    ]
   ],
-  "kit": "a light nail hammer, slim tongs and a pouch of horseshoe nails",
-  "variant": "nail hammer",
-  "work": "smithing: forges horseshoe nails and rivets at the small anvil",
-  "heritage": "european",
+  "kit": "a small steel riveting hammer and a coil of bright iron mail rings on a leather thong",
+  "variant": "riveting hammer",
+  "work": "Smithing: rivets and mends mail shirts in the armoury",
+  "heritage": "roman",
   "skin": "fair",
   "dress": "western"
  },
@@ -96,8 +96,8 @@
   "heightCm": 182,
   "bulge": "large",
   "clothingFamily": "revealing",
-  "clothingSubtype": "open chest, studded vest",
-  "clothes": "a sleeveless iron-black hide vest with rows of iron studs and molten-orange stitching, hanging open over the bare chest and round belly, iron-ringed leather wristguards, tight rough-brown wool breeches, a plain iron-buckled belt with nothing hanging from it, heavy black boots",
+  "clothingSubtype": "open chest, back-joined heat sleeves",
+  "clothes": "a pair of thick iron-black leather founder's heat sleeves from shoulder to wrist, joined across the upper back by one broad strap set with iron studs and stitched in molten orange, the chest and round belly bare, a molten-orange cloth knotted at the throat, tight rough-brown wool breeches, a wide plain iron-buckled belt with nothing hanging from it, heavy black boots with iron toe caps",
   "lowerGarment": "tight rough-brown wool breeches",
   "palette": [
    [
@@ -166,40 +166,39 @@
   "group": "smithing",
   "job": "Smithing (work skill)",
   "id": "smithing-5",
-  "name": "Roman forge bellows man",
-  "archetypeFamily": "golden himbo",
-  "twist": "A cheerful Roman bellows man who pumps the great forge all day and praises everyone's work.",
-  "personality": "cheerful, simple, tireless, kind",
-  "expression": "wide, beaming grin",
-  "face": "a Roman face with fair, glowing skin, a bold aquiline nose, a wide mouth, a cleft chin and thick eyebrows; black hair pulled into a short tail at the nape, thick black stubble, dark hazel eyes",
+  "name": "European apprentice helmsmith",
+  "archetypeFamily": "earnest rookie",
+  "twist": "An earnest young European apprentice helmsmith who raises his first helmets carefully and asks for honest advice.",
+  "personality": "earnest, humble, careful, eager to learn",
+  "expression": "open, hopeful look with raised brows",
+  "face": "a European face of a grown young man with fair skin lightly flushed across the cheeks, a short straight nose, a wide friendly mouth, heavy dark brows and a square jaw with a faint shadow of stubble; chestnut hair in short tousled curls; warm hazel eyes",
   "body": "bara",
-  "bodyText": "towering bara build, enormous shoulders and arms, huge round pecs, deeply sculpted abs and thick thighs, fair skin with a warm sheen of sweat",
+  "bodyText": "sculpted heavy muscle with broad shoulders, a deep chest, hard flat abs and thick forearms, fair skin flushed warm at the neck and arms",
   "mark": "",
-  "heightCm": 188,
-  "bulge": "large",
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "bare-chested with a loincloth",
-  "clothes": "bare chest, arms and thighs, a wide sunset-orange leather kidney belt high on the waist with nothing hanging from it, a low snug white linen loin-wrap wound close around the hips, bright-blue cloth wraps on both forearms, strapped leather sandals",
-  "lowerGarment": "a low snug white linen loin-wrap wound close around the hips",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted work shirt with apron",
+  "clothes": "a snug cornflower-blue linen work shirt fastened at the side of the neck, with rowan-red embroidered bands at the collar and hem, the sleeves rolled above the elbows and the cloth pulled tight across his chest and arms, a soot-black leather bib apron to the knee, close soot wool trousers tucked into sturdy black leather boots",
   "palette": [
    [
-    "white linen",
-    "#f7f4ea"
+    "cornflower",
+    "#6f8fd8"
    ],
    [
-    "sunset orange",
-    "#f29a4a"
+    "rowan red",
+    "#b8322a"
    ],
    [
-    "bright blue",
-    "#3c8fd6"
+    "soot",
+    "#2e2a2c"
    ]
   ],
-  "kit": "huge two-handled leather forge bellows with a bronze nozzle",
-  "variant": "forge bellows",
-  "work": "smithing: pumps the great bellows and keeps the forge at heat",
-  "heritage": "roman",
+  "kit": "a round-faced helmsmith's raising hammer and a mushroom-headed iron anvil stake, with a half-raised steel helmet bowl",
+  "variant": "raising hammer and anvil stake",
+  "work": "Smithing: raises and planishes helmets in the armoury",
+  "heritage": "european",
   "skin": "fair",
-  "dress": "western"
+  "dress": "northern"
  }
 ]

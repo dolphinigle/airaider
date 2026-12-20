@@ -43,38 +43,38 @@
   "group": "blood",
   "job": "Blood (Magic fighting style)",
   "id": "blood-2",
-  "name": "Indian red-thread tailor mage",
-  "archetypeFamily": "yandere",
-  "twist": "A lovesick Indian mage who believes a red thread joins her to her beloved.",
-  "personality": "sweet, devoted, possessive, attentive",
-  "expression": "a tender smile with eyes that never look away",
-  "face": "An Indian face with fair warm skin, large dark almond eyes lined with kohl, a fine straight nose, full lips and soft rounded cheeks; long black hair falling loose and glossy to the hips",
+  "name": "Indian blood-light officer",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool Indian blood mage who draws crimson needles of light from her open palm and wastes no words.",
+  "personality": "cool, precise, reserved, quietly loyal",
+  "expression": "a level, unreadable gaze, lips closed",
+  "face": "an Indian face, deep warm brown skin, a strong aquiline nose, heavy-lidded dark amber eyes under thick straight brows, a full lower lip, a small mole under the left eye, long straight black hair in a low braid laid over one shoulder",
   "body": "curvy",
-  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; fair warm skin on her bare waist and arms",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; warm brown hands and throat",
   "mark": "",
-  "heightCm": 162,
-  "clothingFamily": "revealing",
-  "clothingSubtype": "midriff top over full-length bottoms",
-  "clothes": "scarlet silk sari draped low on the hips with a navy border, a short peach silk choli with puffed sleeves, the waist and navel bare, gold bangles",
+  "heightCm": 168,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted officer coat, infantry",
+  "clothes": "slate-navy achkan officer coat fitted close to the waist and flaring to the knee, high standing collar, rows of champagne frogging across the chest, a garnet silk sash wound tight at the waist, slim slate-navy trousers, black knee boots with champagne stitching",
   "palette": [
    [
-    "scarlet",
-    "#c8102e"
+    "slate navy",
+    "#253046"
    ],
    [
-    "peach",
-    "#f6c0a0"
+    "garnet",
+    "#8e1b2f"
    ],
    [
-    "navy",
-    "#1f2a4a"
+    "champagne",
+    "#e7d3a1"
    ]
   ],
-  "kit": "a silver spool of glowing red thread, one loose end trailing from her little finger",
-  "variant": "red thread spool",
-  "work": "tailoring: stitching and mending at the loom-room needle bench",
+  "kit": "a fan of thin crimson light needles hovering over one open palm",
+  "variant": "light needles",
+  "work": "Lore: keeps the company's records and archive as its scribe",
   "heritage": "indian",
-  "skin": "fair",
+  "skin": "brown",
   "dress": "southern"
  },
  {
@@ -82,36 +82,36 @@
   "group": "blood",
   "job": "Blood (Magic fighting style)",
   "id": "blood-3",
-  "name": "Mediterranean crimson countess",
-  "archetypeFamily": "ojou-sama",
-  "twist": "A proud Mediterranean countess whose crimson light makes rivals' hearts bow before she does.",
-  "personality": "proud, gracious, haughty, sharp",
-  "expression": "a cool, amused smile with a lifted chin",
-  "face": "A Mediterranean face with smooth olive skin, a high-bridged Roman nose, arched dark brows and full lips; green eyes under heavy lashes; glossy dark brown waves pinned up high with a few curls loose at the neck",
+  "name": "Mediterranean opera singer",
+  "archetypeFamily": "idol / diva",
+  "twist": "A glamorous Mediterranean opera singer who weaves crimson light into her songs and dazzles friend and foe alike.",
+  "personality": "glamorous, proud, passionate, generous",
+  "expression": "a radiant stage smile, chin lifted",
+  "face": "a Mediterranean face, warm olive skin, a strong straight Roman nose, full painted lips, heavy dark lashes over hazel-green eyes, high defined cheekbones, glossy black waves falling to the waist swept over one shoulder",
   "body": "voluptuous",
-  "bodyText": "a very full bust, wide hips, soft strong thighs; olive shoulders and arms",
+  "bodyText": "a very full bust, wide hips, soft strong thighs; olive shoulders, waist and long legs",
   "mark": "",
-  "heightCm": 174,
+  "heightCm": 171,
   "clothingFamily": "revealing",
-  "clothingSubtype": "off-shoulder gown with a slit",
-  "clothes": "champagne silk ball gown worn off both shoulders, a structured garnet velvet bodice laced at the back, full skirt slit to mid-thigh, slate-teal silk gloves to the elbow",
+  "clothingSubtype": "gown with side cutouts and thigh slit",
+  "clothes": "black-cherry velvet gown with a boned bodice and sweetheart neckline edged in rose-quartz satin, cutouts baring both sides of the waist, a long skirt slit to mid-thigh, sheer smoke-grey sleeves to the wrist, antique-silver drop earrings and a silver collar necklace, silver heeled slippers",
   "palette": [
    [
-    "garnet",
-    "#7a1a3a"
+    "black cherry",
+    "#3f0d1c"
    ],
    [
-    "champagne",
-    "#ecd8a8"
+    "rose quartz",
+    "#e8b4b8"
    ],
    [
-    "slate teal",
-    "#3a6a6a"
+    "antique silver",
+    "#a7a9ac"
    ]
   ],
-  "kit": "a black lace fan that sheds glowing crimson light petals",
-  "variant": "light-petal fan",
-  "work": "roguery: courtier hosting card evenings in the Salon",
+  "kit": "ribbons of crimson light rising from both open palms",
+  "variant": "light ribbons",
+  "work": "Artistry: sings arias for the company in the tavern hall",
   "heritage": "mediterranean",
   "skin": "olive",
   "dress": "western"

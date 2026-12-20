@@ -94,90 +94,92 @@
   "group": "thrall-negotiation",
   "job": "Negotiation (top skill of a thrall)",
   "id": "thrall-negotiation-3",
-  "name": "Elf horse-auctioneer thrall",
-  "archetypeFamily": "showman",
-  "twist": "A magnificent elf horse auctioneer who turns every small sale into a grand event.",
-  "personality": "grand, theatrical, confident, generous",
-  "expression": "a dazzling wide smile with both brows raised",
-  "face": "a striking adult elf face with long pointed ears, fair skin, a square jaw, a cleft chin and a proud straight nose; a big swept-back golden pompadour, a thin waxed golden moustache, sparkling blue eyes",
-  "body": "hunk",
-  "bodyText": "tall, showy hunk build with a full chest, round shoulders, defined abs and strong horseman's thighs, fair skin",
+  "name": "Elf silk-house lord thrall",
+  "archetypeFamily": "aloof prince",
+  "twist": "A haughty elf noble who sells his master's silks with cool contempt and never lowers his price.",
+  "personality": "proud, cold, refined, unbending",
+  "expression": "chin raised in cool disdain, eyes half lidded, lips pressed thin",
+  "face": "a fine-boned, ageless adult elf face with very fair, almost porcelain skin, long pointed ears, high fine cheekbones, a long straight nose with a slight hook and a narrow clean-shaven chin; cold silver-grey eyes under thin arched dark brows; platinum hair worn in a single long plait over one shoulder, tied at the end with a frayed claret ribbon, a few fine strands loose at the temples",
+  "body": "slender",
+  "bodyText": "tall, slender build, porcelain-fair skin, long limbs, a narrow waist, light lean muscle on the arms and chest",
   "mark": "",
-  "heightCm": 190,
+  "heightCm": 189,
   "bulge": "none",
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "bare-chested with riding breeches and braces",
-  "clothes": "no shirt, only a pair of faded yellowed-white braces over the bare chest and a big limp yellowed-white bow tied at the neck, with snug high-waisted faded scarlet riding breeches patched in saddle brown at the knees, and scuffed saddle-brown riding boots",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced silk doublet",
+  "clothes": "a faded celadon silk doublet laced skin-close down the front with dull silver cord, long tight sleeves frayed at the cuffs, its tall lace collar torn and drooping at one side, faded claret silk hose snagged at the knees and fitted close to the legs, scuffed soft grey ankle boots",
   "palette": [
    [
-    "faded scarlet",
-    "#b84e48"
+    "faded celadon",
+    "#9cb0a0"
    ],
    [
-    "yellowed white",
-    "#ddd3b9"
+    "faded claret",
+    "#6a3b47"
    ],
    [
-    "saddle brown",
-    "#7b553a"
+    "dull silver",
+    "#a3a5a6"
    ]
   ],
-  "kit": "a turned wooden auction gavel",
-  "variant": "auction gavel",
-  "work": "Negotiation: trader, calls the auctions of livestock and goods at the trading post",
-  "disposition": "Dramatic",
-  "before": "An auctioneer at the great elf horse fairs",
+  "kit": "a folded bolt of pale shimmering silk",
+  "variant": "silk bolt",
+  "work": "Negotiation: sells his master's silks to the visiting traders at the best price",
+  "disposition": "Captured noble",
+  "before": "A lord's younger son who ran his family's silk house",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "middle",
-  "restraint": "Rough rope binds each wrist, with a short slack length of rope between them, and a broad flat rough-hide collar sits under the neck bow, its front smooth and plain all the way round.",
-  "jobPiece": "a wooden auction gavel",
-  "keepsake": ""
+  "restraint": "A slim hammered rough iron collar sits round his neck with a short dark chain hanging from its front, and coarse rope binds his two wrists with a short slack length between them.",
+  "jobPiece": "a folded bolt of silk",
+  "keepsake": "a dull silver signet ring on his right hand",
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",
   "group": "thrall-negotiation",
   "job": "Negotiation (top skill of a thrall)",
   "id": "thrall-negotiation-4",
-  "name": "Elf market-broker thrall",
-  "archetypeFamily": "ambitious",
-  "twist": "A quick-talking, charming elf market broker who wins every bargain and saves to buy his freedom.",
-  "personality": "ambitious, charming, quick-witted, persistent",
-  "expression": "a bright, knowing smile with alert eyes",
-  "face": "a fine-boned, good-looking young adult elf face with long pointed ears, warm brown skin, high cheekbones, a slim nose, full lips and a clean-shaven jaw; tight short bronze curls, neat dark brows, lively dark eyes",
-  "body": "slender",
-  "bodyText": "slim, graceful build with a narrow waist, long legs and light firm muscle, warm brown skin on neck and arms",
+  "name": "Elf caravan factor thrall",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A steady, faithful elf caravan factor who bargains hard for his master and keeps every account honest.",
+  "personality": "steady, faithful, shrewd, honest",
+  "expression": "calm and warm, a steady gaze and a small loyal smile",
+  "face": "a strong, handsome adult elf face with light olive-gold skin, long pointed ears, a squared jaw under a short neatly trimmed dark-brown beard, a straight broad nose and level dark brows; calm steel-grey eyes; short dark-brown hair in a neat crop with a clean side parting",
+  "body": "hunk",
+  "bodyText": "strong, broad-shouldered hunk build, light olive-gold skin, firm full arms, a solid chest and a flat hard stomach",
   "mark": "",
-  "heightCm": 175,
+  "heightCm": 184,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a clean grey-blue linen tunic to the hip, folded and pinned close at the waist and sides to look tailored, short patched sleeves showing the brown forearms, a neat parchment-coloured cloth neckband, straight narrow ink-brown trousers and plain cloth shoes",
+  "clothes": "a snug sleeveless faded russet canvas wrap jerkin crossed over the chest and closed at the side with wooden toggles, the arms and shoulders bare, loose flax trousers tied at the ankle, a wound road-grey cloth belt, worn rope-soled sandals",
   "palette": [
    [
-    "grey blue",
-    "#73849a"
+    "faded russet",
+    "#94593c"
    ],
    [
-    "parchment",
-    "#d0c19c"
+    "flax",
+    "#c9bb98"
    ],
    [
-    "ink brown",
-    "#4d3f39"
+    "road grey",
+    "#77746e"
    ]
   ],
-  "kit": "a small wooden abacus with dark round beads",
-  "variant": "wooden abacus",
-  "work": "Negotiation: broker, strikes supply contracts at the trading post",
-  "disposition": "Schemer",
-  "before": "A market broker ruined by one bad loan",
+  "kit": "a wooden-framed wax tablet and a bone stylus",
+  "variant": "wax tablet",
+  "work": "Negotiation: bargains with the traders for the camp's supplies and keeps the accounts",
+  "disposition": "Devoted",
+  "before": "A caravan factor who kept a merchant house's accounts",
   "clothesKind": "rags",
   "ragsCut": "fitted",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "a small wooden abacus",
-  "keepsake": ""
+  "jobPiece": "a wax tablet and stylus",
+  "keepsake": "",
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",

@@ -116,36 +116,36 @@
   "group": "elemental",
   "job": "Elemental (Magic fighting style)",
   "id": "elemental-4",
-  "name": "Orc road-building earth-and-water mage",
-  "archetypeFamily": "gentle giant",
-  "twist": "A gentle orc road-builder who asks earth and water to move and always thanks them.",
-  "personality": "gentle, patient, humble, grateful, steady",
-  "expression": "a soft, warm smile with calm, kind eyes",
-  "face": "a broad, kind adult orc face with dark moss-green skin, a wide flat nose, full cheeks and laugh lines at the eyes; thick, blunt ivory tusks; calm blue eyes under heavy soft brows; long brown hair tied in a loose knot with strands falling at the temples; a soft, full brown beard",
+  "name": "Orc guardian orb mage",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A sweet, wide-eyed orc whose three small orbs of fire, water and stone guard everyone he loves.",
+  "personality": "sweet, trusting, protective, earnest",
+  "expression": "wide hazel eyes and a soft, hopeful smile",
+  "face": "a round-jawed, handsome adult orc face with bright grass-green skin, a short broad nose, a small cleft in the chin and full lips; small neat cream tusks; round hazel eyes under thick dark-brown brows; tousled short dark-brown curls falling loose over the brow; clean-shaven; short pointed ears",
   "body": "musclegut",
-  "bodyText": "big muscles with a big round belly, heavy sloping shoulders, thick forearms and large strong hands; dark moss-green skin",
+  "bodyText": "big muscles with a big round belly, thick upper arms and a broad chest, smooth bright grass-green skin",
   "mark": "",
-  "heightCm": 195,
+  "heightCm": 184,
   "bulge": "none",
   "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "fitted work tunic over the belly",
-  "clothes": "a snug earth-brown felt tunic stretched over the chest and round belly, with grass-green stitched trim at the collar and cuffs and sleeves pushed up to the elbows, a wide river-blue woven belt, stout dark brown wool trousers fitted over thick thighs, grass-green leg wraps, heavy leather work boots",
+  "clothingSubtype": "tunic snug over the belly",
+  "clothes": "a sage-green wool wrap tunic crossed snugly over the chest and round belly, with short sleeves tight on the upper arms and a hem to the hips, a wide apricot cloth sash wound twice around the waist and knotted at the side, fitted slate-plum wool trousers, slate-plum leather ankle boots with apricot laces",
   "palette": [
    [
-    "felt earth",
-    "#86603f"
+    "apprentice sage",
+    "#8fb27a"
    ],
    [
-    "river belt",
-    "#3a86b7"
+    "apricot",
+    "#f3a65a"
    ],
    [
-    "grass",
-    "#8db54b"
+    "slate plum",
+    "#4d3f5a"
    ]
   ],
-  "kit": "a floating mound of brown earth topped with green grass, with a clear ribbon of river water winding around it",
-  "variant": "earth and water",
-  "work": "athletics: hauls water and stacks heavy logs in the Work Yard"
+  "kit": "three small glowing orbs, one of flickering fire, one of clear swirling water and one of grey stone, circling close around him",
+  "variant": "fire, water and stone orbs",
+  "work": "Alchemy: brews soothing salves and herb soaps in the alchemy workshop"
  }
 ]

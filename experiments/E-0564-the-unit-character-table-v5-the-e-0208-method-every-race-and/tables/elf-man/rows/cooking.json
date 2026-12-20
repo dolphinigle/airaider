@@ -78,37 +78,37 @@
   "group": "cooking",
   "job": "Cooking (work skill)",
   "id": "cooking-3",
-  "name": "Elf breakfast cook",
-  "archetypeFamily": "nice guy",
-  "twist": "A friendly elf who runs the breakfast kitchen and greets every soldier with a hot plate.",
-  "personality": "friendly, dependable, cheerful, attentive",
-  "expression": "a bright, welcoming smile",
-  "face": "fair skin with a healthy flush on the cheeks, long pointed ears, light brown hair in a short neat side part, friendly round hazel eyes, soft straight brows, a dimple in each cheek and a smooth square chin",
-  "body": "hunk",
-  "bodyText": "fit, well-muscled build, full fair chest, thick upper arms, narrow waist, strong thighs",
+  "name": "Elf soup cook",
+  "archetypeFamily": "lazy slacker",
+  "twist": "A sleepy, easygoing elf soup cook who keeps one big pot simmering and never hurries.",
+  "personality": "easygoing, unhurried, good-natured, content",
+  "expression": "a slow, lazy half-smile under heavy, drowsy eyelids",
+  "face": "long pointed elf ears, rosy fair skin with a warm flush across the cheeks, a broad handsome adult face with a strong rounded jaw under short ginger stubble, a straight wide nose, full lips, soft low brows, drowsy green eyes with heavy lids, short tight ginger curls tousled over the brow",
+  "body": "musclegut",
+  "bodyText": "big and solid with broad shoulders, thick strong arms, a deep chest and big muscles with a big round belly, rosy fair skin",
   "mark": "",
-  "heightCm": 178,
+  "heightCm": 186,
   "bulge": "none",
-  "clothingFamily": "uniform, body-hugging",
-  "clothingSubtype": "cook's tunic",
-  "clothes": "fitted periwinkle cook's tunic with a small stand collar and a row of cloth buttons down one side, short sleeves snug around the upper arms, a neat egg-yolk-yellow waist apron, pressed toast-brown trousers cut close to the leg, clean brown shoes",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug knitted jumper over the belly",
+  "clothes": "a snug sage-green cable-knit wool jumper hugging the broad chest and thick arms and stretched round over the belly, its sleeves pushed up to the elbows, a paprika-red cotton neckerchief knotted loosely at the throat, fitted charcoal-brown wool breeches buckled below the knee, thick oatmeal wool stockings and soft brown leather shoes",
   "palette": [
    [
-    "periwinkle",
-    "#9aa4f0"
+    "paprika",
+    "#c4552c"
    ],
    [
-    "egg yolk",
-    "#ffc53d"
+    "sage leaf",
+    "#8faa7a"
    ],
    [
-    "toast brown",
-    "#8a5530"
+    "charcoal brown",
+    "#3a2e2a"
    ]
   ],
-  "kit": "a heavy iron skillet and a wicker basket of eggs",
-  "variant": "iron skillet",
-  "work": "Cooking: cooks and serves breakfast in the mess hall"
+  "kit": "a long wooden soup ladle and a big lidded iron stockpot",
+  "variant": "soup ladle and stockpot",
+  "work": "Cooking: keeps the mess hall's big soup pot simmering and ladles out the bowls"
  },
  {
   "kind": "merc",

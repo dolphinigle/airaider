@@ -82,39 +82,39 @@
   "group": "alchemy",
   "job": "Alchemy (work skill)",
   "id": "alchemy-3",
-  "name": "Japanese midnight elixir alchemist",
-  "archetypeFamily": "chuunibyou",
-  "twist": "A theatrical Japanese alchemist who swears her next brew will finally unlock eternal night.",
-  "personality": "theatrical, proud, imaginative, tireless",
-  "expression": "a grand, knowing smirk with one brow raised",
-  "face": "a Japanese face with pale fair skin, a long elegant shape, a narrow nose and a pointed chin; intense golden eyes with upswept lashes and violet eye paint; long dark blue hair falling past her waist, with uneven bangs slanting across her brow; dark plum lips and silver star earrings",
+  "name": "Japanese camellia balm maker",
+  "archetypeFamily": "holy saint",
+  "twist": "A serene, kind Japanese balm maker who blends soothing oils for every aching soul and asks nothing back.",
+  "personality": "serene, kind, generous, patient, quietly steadfast",
+  "expression": "a calm, tender smile with softly hooded eyes",
+  "face": "a Japanese face, adult and gentle, fair skin with a warm peach undertone, a soft rounded face with full cheeks, gently hooded soft dark brown eyes under low feathered brows, a small rounded nose and full pale-rose lips; dark espresso-brown hair swept into a loose low bun at the nape, soft wisps framing her face, held by a single pale gold hairpin",
   "body": "slender",
-  "bodyText": "lithe and long-limbed, a slim waist, graceful collarbones and shoulders, pale fair skin",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, fair smooth skin on her bare arms and collarbones, slim careful hands",
   "mark": "",
-  "heightCm": 165,
+  "heightCm": 166,
   "clothingFamily": "revealing",
-  "clothingSubtype": "bare-shouldered robe with open sides",
-  "clothes": "a floor-length midnight-blue robe bare at both shoulders, its structured bodice edged in star-silver leaf embroidery, the sides open from ribs to hip and joined by silver star clasps, with a skirt slit to mid-thigh, bright-violet lining, separate trailing midnight-blue sleeves tied at the upper arm and silver sandals",
+  "clothingSubtype": "sleeveless crossed kosode with a deep neckline over hakama",
+  "clothes": "a sleeveless camellia-white linen kosode crossed low in front to a deep cleavage window, its edges trimmed with a narrow pale gold band, wrapped snug by a wide soft teal obi, over loose pale gold hakama trousers pleated to the ankle and plain white split-toe socks in straw sandals; arms, shoulders and neckline bare",
   "palette": [
    [
-    "midnight blue",
-    "#14205a"
+    "camellia white",
+    "#f8f4ee"
    ],
    [
-    "star silver",
-    "#d9dfee"
+    "pale gold",
+    "#e8cf7e"
    ],
    [
-    "bright violet",
-    "#8c3fd6"
+    "soft teal",
+    "#6fb1a8"
    ]
   ],
-  "kit": "a long-necked curved glass flask of glowing violet elixir and a silver stirring rod tipped with a star",
-  "variant": "curved glowing flask",
-  "work": "Alchemy: brews glowing elixirs and strengthening potions for the company",
+  "kit": "a small copper camellia-oil still with a coiled pipe, a slim glass dropper and a few lidded white ceramic balm pots",
+  "variant": "camellia-oil still",
+  "work": "Alchemy: presses and distils camellia oil and blends it into soothing balms and massage oils in the alchemy workshop",
   "heritage": "japanese",
-  "skin": "pale fair",
-  "dress": "elven"
+  "skin": "fair",
+  "dress": "eastern"
  },
  {
   "kind": "merc",

@@ -76,36 +76,36 @@
   "group": "roguery",
   "job": "Roguery (work skill)",
   "id": "roguery-3",
-  "name": "Elf Salon favourite",
-  "archetypeFamily": "brat",
-  "twist": "A smug elf favourite who teases her rich admirers and always gets the gift she wants.",
-  "personality": "smug, spoiled, sharp-tongued, playful, confident",
-  "expression": "a taunting, one-sided smirk with a raised brow",
-  "face": "a sharp, heart-shaped adult elf face with fair skin, high cheekbones, a pointed chin, thin arched brows and orchid-tinted lips; long pointed ears with small gold hoops; narrow, taunting pink eyes with black winged liner; lilac-pink hair in a short fluffy cut, feathered around the ears",
+  "name": "Elf parlour-game courtier",
+  "archetypeFamily": "trickster",
+  "twist": "A playful elf courtier who wins every parlour game and teases nobles with clever riddles.",
+  "personality": "playful, clever, teasing, quick, charming",
+  "expression": "a crooked half-smile with one dimple and bright, amused eyes",
+  "face": "a smooth oval adult elf face with fair porcelain skin, high fine cheekbones, a small straight nose and a crooked rouge-pink smile with one dimple, long pointed ears with small teal enamel drop earrings, lilac-silver hair in a sleek blunt bob at the jaw with straight-cut bangs at the brows, large almond-shaped violet eyes under long silvery lashes",
   "body": "slender",
-  "bodyText": "tall and willowy, with long legs, a narrow waist and light muscle, smooth fair skin over bare shoulders and upper thighs",
+  "bodyText": "a tall willowy build with long legs, a narrow waist and light muscle, smooth fair skin on a long neck and one bare arm",
   "mark": "",
-  "heightCm": 171,
+  "heightCm": 176,
   "clothingFamily": "skintight",
-  "clothingSubtype": "corset with stockings",
-  "clothes": "a strapless orchid-violet satin corset laced tight up the front with pale gold cord, fitted high-cut black velvet shorts with gold side buttons, sheer black stockings patterned with pale gold diamonds and held by orchid garters, black elbow-length fingerless gloves, a broad black choker set with pale gold jewels, black heeled ankle boots",
+  "clothingSubtype": "high-collared silk sheath dress",
+  "clothes": "an ankle-length vivid-teal silk sheath dress fitted close from collar to knee, woven all over in a small diamond lattice of teal and ivory, a high stand collar fastened with three rouge-pink knot buttons, sleeveless with one bare arm, a single long ivory satin glove to above the elbow on the other arm, a narrow rouge-pink silk sash at the waist with nothing hanging from it, one side slit to mid-thigh, ivory heeled slippers with rouge-pink toe bows",
   "palette": [
    [
-    "orchid",
-    "#b95ad6"
+    "vivid teal",
+    "#109a96"
    ],
    [
-    "black",
-    "#1d1820"
+    "rouge pink",
+    "#e0466c"
    ],
    [
-    "pale gold",
-    "#f1d98f"
+    "ivory",
+    "#f6efdf"
    ]
   ],
-  "kit": "a deck of gilt-edged playing cards with painted flower pictures",
-  "variant": "gilt playing cards",
-  "work": "Roguery: the Salon's card hostess, who plays and flirts with its wealthy patrons"
+  "kit": "a lacquered rouge-pink dice cup with three ivory dice, and an ivory folding fan painted with ink pictures of knots and small puzzle mazes",
+  "variant": "dice cup and riddle fan",
+  "work": "Roguery: Salon courtier hosting parlour games and riddle contests for the guests"
  },
  {
   "kind": "merc",

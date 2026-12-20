@@ -78,38 +78,38 @@
   "group": "mining",
   "job": "Mining (work skill)",
   "id": "mining-3",
-  "name": "Catkin lion mine foreman",
-  "archetypeFamily": "daddy",
-  "twist": "A big-hearted catkin foreman who checks every tunnel prop and looks after his whole crew.",
-  "personality": "warm, protective, steady, generous",
-  "expression": "warm, reassuring smile",
-  "face": "a handsome adult lion's face with deep-gold fur, a cream muzzle and chin, a broad straight nose, a strong square jaw, warm amber eyes under thick brows, a thick brown mane growing from his crown and cheeks, tied back at the nape with a copper ring, rounded ears clear of it",
-  "body": "bara",
-  "bodyText": "towering, massively muscled furry build, huge shoulders and arms, a deep chest and sculpted abs, deep-gold fur with a cream furry chest and flanks, golden tail with a brown tuft",
+  "name": "Catkin gem miner",
+  "archetypeFamily": "craftsman",
+  "twist": "A stubborn, proud catkin gem miner who prises every crystal out whole and trusts only his own chisel.",
+  "personality": "stubborn, proud, meticulous, patient",
+  "expression": "a firm, proud half-smile under lowered brows",
+  "face": "a calico cat's face with white fur, a bright orange patch over his right eye and brow and a black patch over his left ear and cheek; short sleek fur over his crown, no head hair, clear of rounded upright ears; steady copper eyes under heavy brows, a broad pink nose, a short strong muzzle and full white cheek ruffs",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, big muscles with a big round belly, thick arms and heavy shoulders; white fur splashed with orange and black patches over the shoulders and back, white furry chest and belly, a thick tail banded orange and black",
   "mark": "",
-  "heightCm": 193,
+  "heightCm": 184,
   "bulge": "large",
   "clothingFamily": "revealing",
-  "clothingSubtype": "cutouts, open sides",
-  "clothes": "sleeveless forest-green linen work shirt cut away down both sides from armpit to waist, showing his bare flanks and the edges of his chest, tucked into fitted tan wool trousers, a plain brown belt with a copper buckle and nothing hanging from it, copper-studded leather wristbands, brown work boots",
+  "clothingSubtype": "open chest: sleeveless hide work vest",
+  "clothes": "a sleeveless deep-earth brown hide work vest with garnet-rose stitching and quartz-grey horn buttons, worn unfastened and hanging open over his bare furry chest and round belly; a garnet-rose cloth tied loosely at the neck; fitted quartz-grey wool work trousers on a plain deep-earth leather belt with nothing hanging from it, garnet-rose cloth wraps at the ankles, sturdy dark brown leather work boots",
   "palette": [
    [
-    "forest green",
-    "#2e5e3a"
+    "garnet rose",
+    "#a3324c"
    ],
    [
-    "tan",
-    "#cfa66e"
+    "quartz grey",
+    "#b5b9bf"
    ],
    [
-    "copper",
-    "#b86a3c"
+    "deep earth",
+    "#4a3528"
    ]
   ],
-  "kit": "a long-handled sledgehammer and a pair of short timber tunnel props",
-  "variant": "sledgehammer and props",
-  "work": "mining: foreman who sets and checks the timber props in the stone mine",
-  "lowerGarment": "fitted tan wool trousers"
+  "kit": "a fine steel gem chisel, a small brass-headed hammer and a rough garnet crystal prised out whole",
+  "variant": "gem chisel and small hammer",
+  "work": "Mining: cuts garnets and other gems out of the rock in the mine",
+  "lowerGarment": "fitted quartz-grey wool work trousers"
  },
  {
   "kind": "merc",

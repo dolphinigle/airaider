@@ -57,22 +57,22 @@
   "bulge": "none",
   "clothingFamily": "non-revealing, plain",
   "clothingSubtype": "layered pilgrim's robe",
-  "clothes": "a straight, ankle-length sea-grey pilgrim's robe neatly crossed at the chest, a long dark violet stole with candle-gold edging hanging from both shoulders, a flat dark violet sash, sea-grey cloth wraps on the forearms and shins, and simple split-toed boots; covered from collar to ankle",
+  "clothes": "a straight, ankle-length ash-white pilgrim's robe neatly crossed at the chest, a long madder-red stole with indigo-black edging hanging from both shoulders, a flat indigo-black sash, ash-white cloth wraps on the forearms and shins, and simple split-toed boots; covered from collar to ankle",
   "palette": [
    [
-    "pilgrim sea-grey",
-    "#5e9a94"
+    "ash white",
+    "#e6e2da"
    ],
    [
-    "candle gold",
-    "#f7c65a"
+    "madder red",
+    "#8a2e2a"
    ],
    [
-    "mourning violet",
-    "#473463"
+    "indigo black",
+    "#1c2233"
    ]
   ],
-  "kit": "a plain shoulder-high wooden staff with a small candle lantern at its top, and a cloth satchel of beeswax candles whose flames burn bright gold",
+  "kit": "a plain shoulder-high wooden staff with a small candle lantern at its top, and a cloth satchel of beeswax candles whose flames burn bright",
   "variant": "candle-flame prayers",
   "work": "Doctor: tends the wounded in the infirmary, changing dressings and sitting with the gravely ill",
   "heritage": "japanese",
@@ -84,40 +84,41 @@
   "group": "faith",
   "job": "Faith (Spirit fighting style)",
   "id": "faith-3",
-  "name": "Korean golden shrine guardian",
-  "archetypeFamily": "loyal retainer",
-  "twist": "A devoted Korean temple guardian who swore his shield to one small shrine and never left.",
-  "personality": "devoted, steadfast, humble, protective",
-  "expression": "a firm, calm gaze with a faint reassuring smile",
-  "face": "a Korean face with light tan skin, a broad square shape, a wide jaw, a straight broad-bridged nose, firm brown single-lidded eyes under heavy level brows, a strong, neatly shaped black beard, black hair bound in a tight braided knot at the back of the crown",
-  "body": "bara",
-  "bodyText": "a massive bara build with huge shoulders, a heavy chest, sculpted abs and thick arms, light tan skin",
+  "name": "Korean wandering pilgrim",
+  "archetypeFamily": "nice guy",
+  "twist": "A warm Korean pilgrim who sings blessings over tired soldiers and gladly carries their packs.",
+  "personality": "warm, kind, generous, steady",
+  "expression": "a warm, easy smile with soft creased eyes",
+  "face": "a Korean face with light tan skin, a broad round face with full cheeks, a wide flat nose and kind dark single-lidded eyes under thick level brows; a full, neatly trimmed black beard along a heavy jaw; short black hair cut close at the sides and a little longer on top",
+  "body": "bear",
+  "bodyText": "big, broad light tan chest and heavy shoulders, thick strong arms, a round solid belly and heavy, powerful thighs",
   "mark": "",
-  "heightCm": 185,
-  "bulge": "none",
-  "clothingFamily": "armored",
-  "clothingSubtype": "sleeveless scale cuirass",
-  "clothes": "a sleeveless bright sun-gold cuirass of large overlapping dragon-like scales moulded to his chest, a thick bronze neck ring, a sleeveless jade-green under-tunic falling to mid-thigh in pleats, a wide bright lotus-pink waist cord, gold-scaled forearm guards, jade trousers and bronze-capped boots; his big upper arms are bare",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open sleeveless pilgrim's tunic",
+  "clothes": "a sleeveless sand-linen pilgrim's tunic cut short to the waist and left open down the front, its edges stitched with sunflower-yellow zigzag embroidery, baring his chest and round belly; fitted olive-leaf cotton trousers to the ankle; a plain wide olive leather belt with nothing hanging from it; a loose sand-linen hood lying round his neck; sunflower cloth wraps at the wrists; open leather sandals",
   "palette": [
    [
-    "bright sun gold",
-    "#f2c230"
+    "sand linen",
+    "#e3cfa4"
    ],
    [
-    "vow jade",
-    "#1f8f5f"
+    "sunflower",
+    "#f2b82c"
    ],
    [
-    "bright lotus pink",
-    "#f08fb5"
+    "olive leaf",
+    "#5f6e32"
    ]
   ],
-  "kit": "a great round bronze-rimmed shield with a raised lotus boss, tied with a bright lotus-pink oath cord and ringed by a pale golden ward of prayer",
-  "variant": "oath-bound shield",
-  "work": "Crafting: planes planks and joins sturdy wooden doors, benches and chests in the workshop",
+  "kit": "a short, sturdy wooden pilgrim's staff hung with small brass bells, its tip glowing with soft sunflower-gold light as his warding hymns rise around it",
+  "variant": "pilgrim's staff and warding hymns",
+  "work": "Cooking: bakes flatbread and stews lentils for the mess hall",
   "heritage": "korean",
   "skin": "light tan",
-  "dress": "dragonkin"
+  "dress": "southern",
+  "lowerGarment": "fitted olive-leaf cotton trousers"
  },
  {
   "kind": "merc",

@@ -4,37 +4,37 @@
   "group": "lightning",
   "job": "Lightning (Magic fighting style)",
   "id": "lightning-1",
-  "name": "European storm-kite philosopher",
-  "archetypeFamily": "genius scientist",
-  "twist": "An excited European natural philosopher who flies storm kites and cheerfully takes notes on the shocks.",
-  "personality": "brilliant, excitable, cheerful, fearless, talkative",
-  "expression": "wide-eyed, delighted grin",
-  "face": "a European face with fair, rosy skin, round cheeks, a broad straight nose and a strong jaw; chestnut hair standing on end, thick chestnut side whiskers with a clean-shaven chin; bright blue eyes behind round copper spectacles",
-  "body": "musclegut",
-  "bodyText": "big muscles with a big round belly, thick arms and heavy shoulders, fair skin with a rosy flush",
+  "name": "European storm duellist",
+  "archetypeFamily": "narcissist",
+  "twist": "A vain, dashing European storm duellist who calls golden lightning and admires himself after every strike.",
+  "personality": "vain, dashing, confident, showy, quick",
+  "expression": "self-satisfied smirk with one raised brow",
+  "face": "a European face with clear fair skin, high sculpted cheekbones, a narrow straight nose, a sharp clean jaw and elegantly arched brows; glossy dark-gold hair swept back from the brow in long waves to the shoulders, a neatly groomed thin moustache; bright blue eyes under long lashes",
+  "body": "hunk",
+  "bodyText": "tall, broad-shouldered and trim, fair skin, a firm chest and flat stomach, strong arms and long legs",
   "mark": "",
-  "heightCm": 180,
+  "heightCm": 184,
   "bulge": "none",
-  "clothingFamily": "uniform, plain",
-  "clothingSubtype": "scholar's coat",
-  "clothes": "a roomy knee-length violet scholar's coat with big turned-back spark-white cuffs and copper buttons, a loose white shirt with a soft neckcloth, a violet waistcoat rounded over the belly, loose dark violet breeches, white stockings and copper-buckled shoes",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted, cavalry hussar",
+  "clothes": "a short plum hussar dolman buttoned snug to the waist with rows of gold frogging across the chest and gold braid on the high collar and cuffs, a pearl-white pelisse trimmed with white fur slung from one shoulder on a gold cord, a gold-and-plum barrel sash at the waist, tight pearl-white riding breeches with gold side braid and polished plum leather hussar boots with gold-trimmed tops",
   "palette": [
    [
-    "scholar violet",
-    "#6a5aa8"
+    "hussar plum",
+    "#6a1f5a"
    ],
    [
-    "copper wire",
-    "#d17f45"
+    "braid gold",
+    "#e3b93e"
    ],
    [
-    "spark white",
-    "#f5f8e8"
+    "pearl white",
+    "#f5f2ea"
    ]
   ],
-  "kit": "a white-and-violet storm kite on a copper-wound line, with a large charged copper key crackling at its end",
-  "variant": "storm kite",
-  "work": "smithing: draws copper wire and casts copper fittings at the forge",
+  "kit": "a curved cavalry sabre with a gilded hilt, golden lightning crackling along its blade",
+  "variant": "lightning-charged sabre",
+  "work": "Artistry: performs flashing sabre dances lit by golden sparks for the camp's evening shows",
   "heritage": "european",
   "skin": "fair",
   "dress": "western"

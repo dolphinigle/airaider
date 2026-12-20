@@ -121,38 +121,38 @@
   "group": "firearm",
   "job": "Firearm (Ranged fighting style)",
   "id": "firearm-4",
-  "name": "Tribal rifle inventor",
-  "archetypeFamily": "otaku / NEET",
-  "twist": "A bookish Tribal gunsmith who builds her own breech-loading rifle and would rather stay at her workbench.",
-  "personality": "curious, absorbed, talkative about her work, shy with strangers, clever",
-  "expression": "a distracted, delighted little smile",
-  "face": "a Tribal face with deep brown skin, a broad nose, a full rounded jaw and soft high cheekbones; short dark twists under a leather headband with a brass loupe; bright amber eyes",
-  "body": "curvy",
-  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; deep brown forearms and neck",
+  "name": "Tribal blunderbuss river bandit",
+  "archetypeFamily": "delinquent",
+  "twist": "A cocky Tribal river bandit who blasts away with a brass blunderbuss and grins through the smoke.",
+  "personality": "cocky, reckless, loud, loyal to her crew",
+  "expression": "a lopsided cocky grin, one brow raised",
+  "face": "a Tribal face, warm tanned skin, a long narrow face with a sharp chin, a straight slim nose, wide full lips, thick straight dark brows over heavy-lidded dark brown eyes; black hair shaved close on the left side, long thin twists falling over the right shoulder",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, strong thighs; warm tanned bare midriff, arms and shoulders",
   "mark": "",
-  "heightCm": 163,
-  "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "side-laced fitted tunic",
-  "clothes": "a snug teal wool tunic laced up both sides, fitted brown leather trousers, a broad riveted brown tool belt with iron rings and brass-tipped tool loops, iron-ringed leather bracers",
+  "heightCm": 173,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bandoliers over a cropped bandeau with low breeches",
+  "clothes": "a cropped iron-grey hide bandeau riveted with small iron studs, two scorched-orange leather powder bandoliers crossed over it, bare midriff and arms, low-slung river-green canvas breeches cut off at the knee on a wide scorched-orange belt, iron-grey hide wraps from ankle to shin",
   "palette": [
    [
-    "brown",
-    "#6a4527"
+    "river green",
+    "#3e7b6a"
    ],
    [
-    "teal",
-    "#1f7e7e"
+    "scorched orange",
+    "#d4602a"
    ],
    [
-    "brass",
-    "#bd913b"
+    "iron grey",
+    "#5c5f63"
    ]
   ],
-  "kit": "a home-built breech-loading flintlock rifle with a hinged brass breech and a carved wooden stock",
-  "variant": "breech-loading rifle",
-  "work": "smithing: gunsmith at the armoury",
+  "kit": "a short brass blunderbuss with a flared bell muzzle and a dark wooden stock",
+  "variant": "brass blunderbuss",
+  "work": "Athletics: hauls water barrels and stacks firewood in the Work Yard",
   "heritage": "tribal",
-  "skin": "brown",
+  "skin": "tanned",
   "dress": "orcish"
  }
 ]

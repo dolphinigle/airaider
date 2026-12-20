@@ -84,80 +84,80 @@
   "group": "tailoring",
   "job": "Tailoring (work skill)",
   "id": "tailoring-3",
-  "name": "Korean river-cloth dyer",
-  "archetypeFamily": "stoic warrior",
-  "twist": "A silent Korean dyer who treads cloth in the cold river and never complains.",
-  "personality": "silent, steady, hardy, dependable",
-  "expression": "calm, unreadable, steady eyes",
-  "face": "a Korean face with light tan skin, a strong square jaw, broad flat cheekbones, a straight sturdy nose, heavy straight brows and single-lidded dark brown eyes; black hair pulled up into a short tight topknot with a few damp strands loose at the temples",
+  "name": "Korean loom inventor",
+  "archetypeFamily": "genius scientist",
+  "twist": "A cocky Korean inventor who builds faster looms and brags about every new weave.",
+  "personality": "cocky, brilliant, boastful, restless",
+  "expression": "a cocky lopsided grin",
+  "face": "a Korean face with fair skin, a broad square jaw, high flat cheekbones, a straight short nose, bold straight brows and confident single-lidded dark eyes; glossy black hair swept back from the forehead with one loose strand falling over the brow",
   "body": "bara",
-  "bodyText": "massive bara build, huge pecs, sculpted abs, thick shoulders and forearms, powerful calves, light tan skin, fingertips stained madder red",
+  "bodyText": "a massive fair-skinned chest and shoulders, thick muscular forearms, sculpted abs under the shirt, a narrow waist and powerful thighs",
   "mark": "",
-  "heightCm": 184,
+  "heightCm": 182,
   "bulge": "none",
-  "clothingFamily": "revealing",
-  "clothingSubtype": "open chest, jacket dropped to the waist",
-  "clothes": "a short undyed hemp jacket dropped off both arms and hanging at the waist, its sleeves knotted in front, leaving the chest, back and arms bare; loose madder-red trousers with uneven dye tones, rolled above the knee, a river-grey cloth belt, bare calves and feet",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted waistcoat over a straining linen shirt",
+  "clothes": "a claret wool waistcoat buttoned tight with brass buttons and straining across his broad chest, over a loom-ivory linen shirt stretched over his arms, sleeves rolled above the elbows to bare thick forearms, collar open at the throat, a small brass pin at the collar, fitted dark claret breeches, brown leather boots to the calf",
   "palette": [
    [
-    "madder red",
-    "#b23a3a"
+    "claret",
+    "#8a1f3c"
    ],
    [
-    "river grey",
-    "#9aa9ae"
+    "loom ivory",
+    "#f1e9d6"
    ],
    [
-    "hemp",
-    "#dfd0ab"
+    "brass gear",
+    "#b8862b"
    ]
   ],
-  "kit": "a long flat wooden dye paddle stained red at the blade, and a heavy twist of wet madder-red cloth",
-  "variant": "dye paddle",
-  "work": "Tailoring: dyes cloth in the vats and treads it clean in running water",
+  "kit": "a long brass-geared flying shuttle wound with ivory thread, and a small wooden loom model fitted with brass cogs",
+  "variant": "geared flying shuttle",
+  "work": "Tailoring: builds and runs faster looms in the weaving shed",
   "heritage": "korean",
-  "skin": "light tan",
-  "dress": "eastern"
+  "skin": "fair",
+  "dress": "western"
  },
  {
   "kind": "merc",
   "group": "tailoring",
   "job": "Tailoring (work skill)",
   "id": "tailoring-4",
-  "name": "Japanese saddle stitcher",
-  "archetypeFamily": "scary softie",
-  "twist": "A glowering Japanese saddle stitcher who looks like a bandit and lines every strap with felt.",
-  "personality": "gruff, careful, kind, shy of thanks",
-  "expression": "deep scowl, lowered brows",
-  "face": "a Japanese face with light tan skin, a wide heavy jaw, a broad blunt nose, thick angled black brows and narrow scowling dark red-brown eyes; a short burgundy mohawk with closely cropped black sides",
-  "body": "bara",
-  "bodyText": "broad bara build, barrel chest, thick neck, sculpted abs, very heavy forearms, strong thighs, light tan skin, callused hands",
+  "name": "Japanese crane embroiderer",
+  "archetypeFamily": "lazy slacker",
+  "twist": "A drowsy, handsome Japanese embroiderer who works slowly and sews the finest cranes in camp.",
+  "personality": "drowsy, easy-going, patient, gifted",
+  "expression": "a sleepy half-smile under heavy lids",
+  "face": "a Japanese face with fair skin, a long lean face, a high straight nose, a defined jaw under neat salt-and-pepper stubble and heavy-lidded dark eyes with fine laugh lines at the corners; salt-and-pepper hair loosely tied back at the nape, a few strands falling by the cheek",
+  "body": "mature",
+  "bodyText": "a tall, firm mature build, a fair chest showing at the loose collar, broad relaxed shoulders and long strong arms",
   "mark": "",
-  "heightCm": 179,
+  "heightCm": 178,
   "bulge": "none",
-  "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "moulded hide jerkin",
-  "clothes": "a heavy saddle-brown hide jerkin moulded close over the chest and stomach, with thick mustard saddle stitching along every seam and three black iron buckles down one side, a tight black undershirt stretched over the upper arms, forearms bound in brown leather straps, thick close-fitting black trousers and iron-toed boots",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "embroiderer's work robe with hakama",
+  "clothes": "a loose knee-length deep indigo embroiderer's work robe with wide sleeves, sloppily open at the collar to the upper chest, tied with a narrow safflower-red cord sash, a small thread-silver crane stitched near one hem, wide dark indigo hakama trousers beneath, indigo split-toe socks and straw sandals",
   "palette": [
    [
-    "saddle brown",
-    "#8b5a32"
+    "deep indigo",
+    "#1e2a4a"
    ],
    [
-    "iron black",
-    "#2c2b2e"
+    "thread silver",
+    "#c9cdd6"
    ],
    [
-    "mustard",
-    "#d2a52c"
+    "safflower red",
+    "#c8324a"
    ]
   ],
-  "kit": "a stout wooden-handled awl, a spool of mustard waxed thread and a half-stitched leather saddle strap lined with felt",
-  "variant": "saddler's awl",
-  "work": "Tailoring: stitches saddles, harness straps and leather padding",
+  "kit": "a round wooden embroidery hoop holding a half-stitched silver crane, with a bundle of silver and safflower-red silk threads and long fine needles",
+  "variant": "embroidery hoop",
+  "work": "Tailoring: embroiders cloaks and banners in the sewing room",
   "heritage": "japanese",
-  "skin": "light tan",
-  "dress": "orcish"
+  "skin": "fair",
+  "dress": "eastern"
  },
  {
   "kind": "merc",

@@ -51,8 +51,8 @@
   "mark": "",
   "heightCm": 168,
   "clothingFamily": "revealing",
-  "clothingSubtype": "off-shoulder robe-gown",
-  "clothes": "a cherry-blossom pink silk robe-gown worn off both shoulders over a structured ink-dark bodice, shoulders and collarbones bare; a high willow-green sash, a floating ankle-length skirt with one slit to mid-thigh, separate sleeves ending in long trailing blossom ribbons, and flat ink silk slippers",
+  "clothingSubtype": "sheer open overdress over a short collared sheath",
+  "clothes": "a sleeveless floor-length overdress of sheer blossom-pink silk gauze, open down the front from the waist and floating behind her, over a fitted ink-dark silk sheath with a high round collar and a willow-leaf-shaped cleavage window, the sheath ending at mid-thigh; bare arms with long willow-green silk ribbons tied round both upper arms and trailing to the knee, a narrow willow-green cord belt, bare legs, flat ink silk slippers laced up the calf with willow-green ribbon",
   "palette": [
    [
     "blossom",
@@ -76,36 +76,36 @@
   "group": "two-handed-graceful",
   "job": "Two-handed graceful (Melee fighting style)",
   "id": "two-handed-graceful-3",
-  "name": "Wolfkin scimitar duellist",
-  "archetypeFamily": "brat",
-  "twist": "A smug wolfkin who twirls a slender two-handed scimitar and announces how easily she is winning.",
-  "personality": "smug, sharp-tongued, vain, competitive, playful",
-  "expression": "smug smirk, one brow raised, small fang showing",
-  "face": "a grown woman's angular face with warm caramel skin, sharp cheekbones, a pointed chin, a slightly upturned nose and glossy lips; narrow gold-violet eyes with sweeping dark lashes; glossy violet-black hair in long, sleek, high twin tails with side-swept bangs, tied with emerald ribbons; pointed black wolf ears, one small fang",
-  "body": "curvy",
-  "bodyText": "a mature hourglass figure, a full bust, a trim waist, round hips, strong toned thighs, warm caramel skin; a glossy, full black wolf tail",
+  "name": "Wolfkin nodachi sword dancer",
+  "archetypeFamily": "idol / diva",
+  "twist": "A famous wolfkin sword dancer who wields a long nodachi on stage and in battle with dazzling grace.",
+  "personality": "radiant, proud, graceful, hardworking, loves a crowd",
+  "expression": "a bright, confident stage smile with her chin lifted and eyes sparkling",
+  "face": "a grown woman's fine oval face with light fair skin, a sharp narrow chin, a small straight nose and a small full mouth painted vermilion; long almond-shaped dark red-brown eyes with a winged sweep of vermilion paint at the outer corners; long glossy black hair drawn up in a high swinging ponytail tied with a long pale gold ribbon, short side locks framing her cheeks; tall black wolf ears with white tips",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist, light dancer's muscle and fine collarbones; light fair skin; a long glossy black wolf tail with a white tip",
   "mark": "",
-  "heightCm": 164,
+  "heightCm": 174,
   "clothingFamily": "revealing",
-  "clothingSubtype": "side-cutout duelling dress",
-  "clothes": "a fitted candy-rose duelling frock with a firm boned bodice, a square neckline and diamond cutouts baring both sides of the waist; a flared mid-thigh skirt over fitted candy-rose shorts, bright emerald ribbon lacing down the sides, short puffed sleeves, opaque buttercup-yellow stockings above the knee and emerald heeled ankle boots",
+  "clothingSubtype": "off-shoulder short kimono dance robe with slits",
+  "clothes": "a thigh-length vermilion silk dance kimono worn off both shoulders, crossed closed and firm over the chest, with long swinging sleeves lined in deep indigo and gold wave embroidery along the hem, its skirt split high at both sides to mid-thigh over fitted deep indigo dance shorts, a very wide stiff pale gold obi tied in a large bow at the back, bare shoulders, collarbones and long legs, deep indigo split-toed socks and lacquered vermilion dance sandals",
   "palette": [
    [
-    "candy rose",
-    "#ff6e96"
+    "vermilion",
+    "#e0402c"
    ],
    [
-    "bright emerald",
-    "#00a078"
+    "pale gold",
+    "#f0d68a"
    ],
    [
-    "buttercup",
-    "#fad750"
+    "deep indigo",
+    "#232a5c"
    ]
   ],
-  "kit": "a slender two-handed scimitar with a long, deeply curved bright blade, a gilded guard and an extended grip wrapped in emerald cord",
-  "variant": "two-handed scimitar",
-  "work": "roguery: Salon courtier who entertains guests with teasing wit and flirtatious parlour games"
+  "kit": "a long nodachi with a gently curved blade, a round pale gold guard, an indigo-wrapped grip and long pale gold silk tassels at the pommel, with a vermilion-lacquered scabbard",
+  "variant": "tasselled nodachi",
+  "work": "Artistry: performs sword dances to drums and flutes for the company's evening shows"
  },
  {
   "kind": "merc",

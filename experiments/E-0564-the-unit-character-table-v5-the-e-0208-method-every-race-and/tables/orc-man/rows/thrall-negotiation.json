@@ -49,45 +49,46 @@
   "group": "thrall-negotiation",
   "job": "Negotiation (top skill of a thrall)",
   "id": "thrall-negotiation-2",
-  "name": "Orc caravan-master thrall",
-  "archetypeFamily": "stoic warrior",
-  "twist": "A quiet orc caravan master who names one honest price and waits without another word.",
-  "personality": "silent, steady, honest, unyielding",
-  "expression": "a calm level gaze, mouth firmly closed",
-  "face": "sun-browned clay-green orc skin, a broad weathered adult face with a strong flat nose and heavy brow, heavy weathered tusks, black hair wrapped in a low bun, a long full black beard, deep-set deep-brown eyes with fine sun lines",
-  "body": "bara",
-  "bodyText": "massive, broad-shouldered build, huge chest and arms, sculpted abs, thick neck, sun-browned clay-green skin",
+  "name": "Orc spice-trader thrall",
+  "archetypeFamily": "foodie",
+  "twist": "A cheerful, round orc spice trader who loves good food and bargains happily for his master's kitchen.",
+  "personality": "cheerful, easygoing, obliging, food-loving",
+  "expression": "a soft, merry smile, cheeks round and eyes crinkled",
+  "face": "a round, warm, good-natured adult orc face with soft warm olive-green skin, full cheeks, a broad button nose, thick black brows and crinkled laugh lines; small neat tusks; short tight black curls and a round, neatly trimmed black beard; merry dark brown eyes",
+  "body": "chubby",
+  "bodyText": "a big soft belly, full cheeks and broad soft chest, little visible muscle, soft warm olive-green skin",
   "mark": "",
-  "heightCm": 196,
+  "heightCm": 182,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a layered sand-brown robe made of old desert blankets, reaching the shins and frayed at every edge, a sun-bleached white under-layer showing at the neck and cuffs, a thick dull-maroon cloth belt, loose sand-brown trousers gathered into bleached cloth ankle wraps, worn rope sandals",
+  "clothes": "a short, wide-sleeved saffron-stained sackcloth jacket ending above the waist and hanging open over his bare chest and round bare belly, a faded cinnamon-red cloth sash knotted low at the hip, loose pepper-brown linen knee breeches, bare feet",
   "palette": [
    [
-    "sand brown",
-    "#a58a66"
+    "saffron stain",
+    "#c2963f"
    ],
    [
-    "sun-bleached white",
-    "#d8ceb8"
+    "pepper brown",
+    "#5c4636"
    ],
    [
-    "dull maroon",
-    "#754642"
+    "cinnamon red",
+    "#9a5440"
    ]
   ],
-  "kit": "a long knotted tally cord of undyed and maroon strings for counting goods",
-  "variant": "knotted tally cord",
-  "work": "Negotiation: trader, counting the loads and agreeing bulk prices for his master",
-  "disposition": "Enduring",
-  "before": "A caravan master on the long desert roads",
+  "kit": "a tied cloth bundle of rolled cinnamon bark",
+  "variant": "spice bundle",
+  "work": "Negotiation: haggles with merchants for spices and kitchen stores at the trading post",
+  "disposition": "Docile",
+  "before": "A spice trader who ran a busy market stall",
   "clothesKind": "rags",
-  "ragsCut": "covered",
+  "ragsCut": "open",
   "restraintWeight": "middle",
-  "restraint": "His wrists are tied together in front with thick rough rope that leaves a short slack length between them, and a wide rough-hide collar tied with cord sits round his neck.",
-  "jobPiece": "a knotted tally cord",
-  "keepsake": ""
+  "restraint": "Rough rope ties both his ankles together with a short slack length between them, and a thin rawhide collar sits snug round his thick neck, its front smooth and plain all the way round.",
+  "jobPiece": "a cloth bundle of cinnamon bark",
+  "keepsake": "a faded cinnamon-red sash knotted at the hip",
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",

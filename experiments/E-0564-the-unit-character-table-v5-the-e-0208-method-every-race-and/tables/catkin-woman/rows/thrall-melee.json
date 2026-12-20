@@ -4,44 +4,44 @@
   "group": "thrall-melee",
   "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
   "id": "thrall-melee-1",
-  "name": "Catkin reaver thrall",
-  "archetypeFamily": "berserker",
-  "twist": "A wild catkin reaver whose arena rage empties the sand and frightens even her trainers.",
-  "personality": "savage, fearless, hot-tempered, untamed",
-  "expression": "a burning glare, fangs bared in a snarl",
-  "face": "a fierce adult face with bronze skin, high hard cheekbones, a strong jaw and thick white brows; burning ice-blue eyes with slit pupils; long sharp fangs; a white mohawk falling long down her back, the sides cropped close; white tiger ears with black stripes",
-  "body": "athletic",
-  "bodyText": "toned, hard muscle under bronze skin, defined abs, firm shoulders, strong thighs, a long white tail with black stripes",
+  "name": "Catkin marquise duellist thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A proud catkin marquise who fences in the arena as gracefully as she once fenced at court.",
+  "personality": "proud, poised, gracious, unbending",
+  "expression": "a cool, composed half-smile with a lifted chin",
+  "face": "a noble adult face with fair rosy skin, sharp high cheekbones, a slim high-bridged nose, a small cleft chin and finely drawn pale brows; cool sapphire-blue eyes with slit pupils under long silver lashes; platinum-blonde ringlets pinned up into a crown braid, a few short curls loose at the nape; white cat ears tipped in soft grey",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips and shapely legs, fair rosy skin on bare shoulders and collarbones; a long fluffy white tail",
   "mark": "",
-  "heightCm": 173,
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a shredded wolf-grey fur strap bound firmly across the chest with a raw-bone toggle, a ripped dried-red hide battle kilt to mid-thigh over snug grey shorts, bone-coloured cloth bound round the fists, midriff, shoulders and legs bare, bare feet",
+  "heightCm": 166,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-the-shoulder duelling gown with a cleavage window and thigh slit",
+  "clothes": "a faded ivory silk duelling gown worn off the shoulders, its firmly boned bodice with a diamond-shaped cleavage window edged in tarnished gold braid, short puffed sleeves, the skirt slit at the front to mid-thigh over fitted worn silver-grey hose, the hem frayed and grass-stained, scuffed ivory heeled boots",
   "palette": [
    [
-    "wolf grey",
-    "#7e7c78"
+    "faded ivory",
+    "#ded6c4"
    ],
    [
-    "dried red",
-    "#7c3430"
+    "tarnished gold",
+    "#ad8f4e"
    ],
    [
-    "raw bone",
-    "#cdbfa0"
+    "worn silver",
+    "#a8a9ad"
    ]
   ],
-  "kit": "a pair of short, broad-bladed iron hatchets with worn wooden hafts",
-  "variant": "twin hatchets",
-  "work": "Melee: gladiator drills, fighting for show in the arena",
-  "disposition": "Violent",
-  "before": "A reaver who raided river forts",
-  "clothesKind": "rags",
-  "ragsCut": "bare",
-  "restraintWeight": "heavy",
-  "restraint": "A rough dark iron harness frames her shoulders and upper chest, an iron manacle sits on each wrist with a chain between them, an open-barred iron muzzle covers her mouth but shows her fangs, and a spiked iron collar circles her neck.",
-  "jobPiece": "a pair of hatchets",
-  "keepsake": ""
+  "kit": "a basket-hilted smallsword with a slim tapering blade and a tarnished gold hilt",
+  "variant": "basket-hilted smallsword",
+  "work": "Melee: fences in show duels as a gladiator in the arena",
+  "disposition": "Captured noble",
+  "before": "A marquise who fought duels of honour at court",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered iron collar, rough and dark, its front smooth and plain all the way round.",
+  "jobPiece": "a basket-hilted smallsword",
+  "keepsake": "a tarnished silver signet ring on her left hand"
  },
  {
   "kind": "thrall",
@@ -92,43 +92,43 @@
   "group": "thrall-melee",
   "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
   "id": "thrall-melee-3",
-  "name": "Catkin prize-boxer thrall",
-  "archetypeFamily": "genki",
-  "twist": "A cheerful catkin prize boxer who bounces into the arena and greets every opponent like a friend.",
-  "personality": "cheerful, energetic, friendly, brave",
-  "expression": "a wide, bright grin with one small fang showing",
-  "face": "a lively adult face with dark brown skin, round high cheekbones, a broad soft nose, full lips and deep dimples; bright golden eyes with slit pupils; thick black curls gathered in two bouncy puffs, short curls loose at the brow; orange tabby ears",
+  "name": "Catkin street-brawler thrall",
+  "archetypeFamily": "delinquent",
+  "twist": "A rowdy catkin street brawler who fights in the arena with iron knuckles and loves a brutal brawl.",
+  "personality": "rowdy, reckless, hot-tempered, loyal to her own",
+  "expression": "a wild, grinning snarl that bares her gold fang",
+  "face": "a fierce adult face with light tan skin, a strong jaw, a short broad nose, full lips and heavy slanted dark brows; narrow yellow eyes with slit pupils; spiky dark-violet hair pulled back in tight braids along the scalp into a short bristling tail, rough wisps over the brow; ginger tabby cat ears with dark stripes; one gold upper fang",
   "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, sporty firm arms and shoulders, smooth dark brown skin, an orange tabby tail with darker rings",
-  "mark": "",
-  "heightCm": 163,
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips and strong thighs, light tan skin on a bare midriff and firm arms; a striped ginger tabby tail",
+  "mark": "fang: one gold upper fang",
+  "heightCm": 170,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a faded coral shirt with the sleeves torn off, hanging open and knotted at the waist over tight opaque white chest bindings, loose dull navy fight trousers frayed off at the knee, a white cloth waistband, arms and midriff showing, white-wrapped ankles and bare feet",
+  "clothes": "a torn washed-red cloth chest band knotted tight at the back, ragged cut-off scuffed hide shorts held up by a rope belt, ash-grey cloth strips wrapped round her knuckles and shins, bare midriff, shoulders and legs, bare feet",
   "palette": [
    [
-    "faded coral",
-    "#cf7d66"
+    "washed red",
+    "#a84b42"
    ],
    [
-    "wrap white",
-    "#ddd5c3"
+    "scuffed hide",
+    "#7a5b40"
    ],
    [
-    "dull navy",
-    "#47506a"
+    "ash grey",
+    "#8a8781"
    ]
   ],
-  "kit": "thick white cloth fist wraps studded with blunt iron across the knuckles",
-  "variant": "studded fist wraps",
-  "work": "Melee: gladiator drills, fighting for show in the arena",
-  "disposition": "Cheerful survivor",
-  "before": "A prize boxer at country fairs",
+  "kit": "spiked iron knuckles on both fists",
+  "variant": "spiked iron knuckles",
+  "work": "Melee: fights bare-knuckle bouts for show as a gladiator in the arena",
+  "disposition": "Violent",
+  "before": "A bare-knuckle brawler who ruled the dockside alleys",
   "clothesKind": "rags",
-  "ragsCut": "open",
-  "restraintWeight": "light",
-  "restraint": "A simple flat brown hide collar circles her neck, its front smooth and plain all the way round.",
-  "jobPiece": "iron-studded fist wraps",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "Both wrists locked into a short rough iron wrist bar in front of her, a broad flat iron collar round her neck, its front smooth and plain all the way round, and rough iron fetters on both ankles joined by a short chain.",
+  "jobPiece": "spiked iron knuckles",
   "keepsake": ""
  },
  {

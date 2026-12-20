@@ -4,37 +4,37 @@
   "group": "fire",
   "job": "Fire (Magic fighting style)",
   "id": "fire-1",
-  "name": "Orc flame preacher",
-  "archetypeFamily": "zealot",
-  "twist": "A blazing-eyed orc preacher who walks through his own flames and calls others to follow.",
-  "personality": "fervent, fearless, commanding, sincere",
-  "expression": "wide burning stare, rapturous half-smile",
-  "face": "an orc face with warm brick-brown skin, a smoothly shaved head, long pointed ears, a long full flame-red beard combed straight to the chest, thick red brows, burning gold eyes, high hard cheekbones, a strong straight nose and two large upright ivory tusks",
-  "body": "bara",
-  "bodyText": "towering bara build, massive chest and shoulders, sculpted abs, thick arms, brick-brown skin smudged with dark soot over the chest",
+  "name": "Orc fire-roast gourmand",
+  "archetypeFamily": "foodie",
+  "twist": "A jolly, round orc gourmand who roasts whole boars with his fire magic and shares every bite.",
+  "personality": "jolly, warm, sharing, easygoing",
+  "expression": "a warm, rosy-cheeked smile with crinkled eyes",
+  "face": "a round, friendly adult orc face with warm olive-green skin, a smooth bald crown, a short neat grey-brown beard, kind brown eyes with laugh lines, full rosy cheeks, a broad snub nose and small rounded tusks",
+  "body": "chubby",
+  "bodyText": "a big soft belly, full cheeks, soft broad chest and round arms, little visible muscle, smooth warm olive-green skin",
   "mark": "",
-  "heightCm": 197,
+  "heightCm": 181,
   "bulge": "none",
   "clothingFamily": "skimpy",
-  "clothingSubtype": "bare-chested with a long waistcloth",
-  "clothes": "bare soot-marked chest, a heavy ash-grey wooden neck ring, a long ember-magenta waistcloth wrapped low on the hips and falling to the shins with a flame-gold woven border, a broad flame-gold cloth belt, ash-grey linen wraps on the forearms, bare feet",
+  "clothingSubtype": "short knitted shawl with a hip wrap, bare-chested",
+  "clothes": "a short herb-green chunky knitted shawl around his shoulders, open over his bare chest and big soft belly, a knee-length paprika-red linen hip wrap tied at the side with an oven-black cord, oven-black leather wristbands, oven-black leather sandals",
   "palette": [
    [
-    "ember magenta",
-    "#c21e56"
+    "paprika flame",
+    "#d8452a"
    ],
    [
-    "ash grey",
-    "#8d8a94"
+    "herb green",
+    "#5f9a3a"
    ],
    [
-    "flame gold",
-    "#ffb52e"
+    "oven black",
+    "#2a2422"
    ]
   ],
-  "kit": "tall pillars of deep red flame called up with bare hands",
-  "variant": "red flame pillars",
-  "work": "leadership: recruiter who wins new volunteers for the company with rousing speeches at the recruiting hall"
+  "kit": "warm roasting flames rising from both open palms, a long iron spit fork",
+  "variant": "twin palm roasting flames",
+  "work": "Cooking: roasts the meat for the mess hall"
  },
  {
   "kind": "merc",

@@ -4,36 +4,36 @@
   "group": "leadership",
   "job": "Leadership (work skill)",
   "id": "leadership-1",
-  "name": "Dragonkin drill trainer",
-  "archetypeFamily": "genki",
-  "twist": "A loud, cheerful dragonkin drill trainer who runs every lap beside her recruits and still has breath to sing.",
-  "personality": "loud, cheerful, tireless, encouraging",
-  "expression": "a wide, bright grin, eyes shining",
-  "face": "an adult woman's face with warm brown skin, a strong jaw, a broad soft nose and full lips; bright amber eyes with slit pupils under thick brows; springy black curls gathered in a high round puff; short thick dark-brown horns curving up from the hairline; a few small orange scales at the temples",
-  "body": "athletic",
-  "bodyText": "toned, sporty muscle, firm shoulders, a flat strong stomach and powerful runner's thighs; warm brown skin with a scatter of orange scales on the shoulders; a thick orange-scaled tail",
+  "name": "Dragonkin company steward",
+  "archetypeFamily": "sweetheart",
+  "twist": "A kind, devoted dragonkin company steward who learns every recruit's name and sees each one paid fairly.",
+  "personality": "kind, devoted, attentive, fair, patient",
+  "expression": "a warm, attentive smile with soft eyes",
+  "face": "warm medium-brown skin with a soft glow; a full oval adult face with high rounded cheekbones, a straight nose with a soft tip, full lips and a small dimple in one cheek; warm hazel eyes with slit pupils and heavy dark lashes under softly arched brows; dark chocolate hair in loose shoulder-length waves parted at the side; thick walnut-brown horns ridged along their length, sweeping back over the crown and curling once behind the head; a few amber scales at the shoulders",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs; warm medium-brown skin with a few amber scales across the shoulders; a thick walnut-brown scaled tail",
   "mark": "",
-  "heightCm": 174,
-  "clothingFamily": "military",
-  "clothingSubtype": "fitted infantry drill jacket",
-  "clothes": "a short, fitted drill-orange wool jacket ending at the waist, with dark green cuffs, a low standing collar and two rows of brass buttons, white leather crossbelts over it, close white knee breeches, dark green wool stockings and sturdy brown ankle boots",
+  "heightCm": 171,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "steward's coat-dress",
+  "clothes": "a long cornflower-blue wool coat-dress buttoned from the collar to the hip with walnut horn buttons, a soft wide rose-cream shawl collar and turned-back rose-cream cuffs, deep flapped pockets at the hips, a broad walnut leather belt, the loose skirt falling to the ankle with a walking vent at the back, and walnut leather ankle boots",
   "palette": [
    [
-    "drill orange",
-    "#ea7a24"
+    "cornflower",
+    "#6f8fd8"
    ],
    [
-    "white",
-    "#f6f4ec"
+    "rose cream",
+    "#f4d6d2"
    ],
    [
-    "dark green",
-    "#27503b"
+    "walnut",
+    "#5a3a28"
    ]
   ],
-  "kit": "a stout wooden training baton with a green leather grip, and a brass whistle on a neck cord",
-  "variant": "baton and whistle",
-  "work": "Leadership: drill trainer, teaching recruits to march, run and hold a line"
+  "kit": "a thick walnut-bound company ledger with a plain cover, and a large iron ring of storeroom keys",
+  "variant": "ledger and key ring",
+  "work": "Leadership: company steward who keeps the muster rolls, hands out the pay and sees every recruit housed and fed"
  },
  {
   "kind": "merc",
@@ -160,22 +160,22 @@
   "heightCm": 168,
   "clothingFamily": "skintight",
   "clothingSubtype": "waistcoat-leotard with stockings and tailcoat",
-  "clothes": "a high-cut gaming-green waistcoat-leotard in checked brocade, boned and buttoned down the front, over a card-cream collared shirtfront with a scarlet cravat, opaque dark green stockings, a short fitted green tailcoat with scarlet lining and turned-back cream cuffs, and black heeled ankle boots",
+  "clothes": "a high-cut card-jade waistcoat-leotard in checked brocade, boned and buttoned down the front, over a pale-gold brocade collared shirtfront with a felt-black cravat, opaque black stockings, a short fitted card-jade tailcoat with felt-black lining and turned-back pale-gold cuffs, and black heeled ankle boots",
   "palette": [
    [
-    "gaming green",
-    "#1f7a4a"
+    "card jade",
+    "#20a080"
    ],
    [
-    "card cream",
-    "#f5edd2"
+    "felt black",
+    "#18161c"
    ],
    [
-    "scarlet",
-    "#cf2e33"
+    "pale gold",
+    "#f0d890"
    ]
   ],
-  "kit": "a scarlet leather dice cup with a pair of bone dice, and a blank parchment enlistment roll with a red wax seal",
+  "kit": "a black leather dice cup with a pair of bone dice, and a blank parchment enlistment roll with a gold wax seal",
   "variant": "dice cup and roll",
   "work": "Leadership: recruiter, signing up new soldiers over friendly dice games"
  }

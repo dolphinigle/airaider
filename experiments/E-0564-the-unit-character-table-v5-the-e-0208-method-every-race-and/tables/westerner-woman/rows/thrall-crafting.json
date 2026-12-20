@@ -98,46 +98,46 @@
   "group": "thrall-crafting",
   "job": "Crafting (top skill of a thrall)",
   "id": "thrall-crafting-3",
-  "name": "European cage-builder thrall",
-  "archetypeFamily": "penitent",
-  "twist": "A remorseful European cage builder who once supplied slavers and now makes plain bowls for everyone.",
-  "personality": "remorseful, humble, quiet, kind",
-  "expression": "a soft, sad gaze, eyes lowered, a faint tired smile",
-  "face": "a European face with pale skin, a long oval shape, a straight nose, full lips and faint shadows under tired, soft eyes; long auburn hair in a loose low tail, strands falling along both cheeks; grey-blue eyes; a beautiful, grave adult woman",
-  "body": "voluptuous",
-  "bodyText": "tall, with a very full bust, wide hips and soft strong thighs, pale skin, sturdy shoulders and a woodworker's firm forearms",
+  "name": "European rope-walk spinner thrall",
+  "archetypeFamily": "tough survivor",
+  "twist": "A hardy European rope-walk spinner who loves the longest, hardest twisting shifts and gladly asks for more.",
+  "personality": "hardy, tireless, cheerful under strain, stubborn, plain-spoken",
+  "expression": "a satisfied, breathless grin, eyes bright with effort",
+  "face": "a European face, grown and handsome, with ruddy fair skin and a scatter of freckles across the nose and cheekbones, broad high cheekbones, a strong straight nose, a wide full mouth and a small cleft in the chin; thick chestnut hair pulled up in a high tail tied with hemp twine, a few loose strands at the temples; warm hazel eyes under dark, well-drawn brows",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, with firm strong arms from the rope work; ruddy fair freckled skin on her bare shoulders, arms and upper chest",
   "mark": "",
-  "heightCm": 175,
+  "heightCm": 170,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "an ankle-long bark-grey sackcloth shift with a high gathered neck, drawn in at the waist by a twisted bone-coloured cloth cord; full sleeves tied back above the elbows with bone strips, forearms bare; dull-rust patches down the skirt, a frayed hem above bare feet",
+  "clothes": "a sleeveless undyed hemp smock reaching mid-thigh, its front unlaced low over a coarse tar-black linen chest band, cinched at the waist with a faded teal cloth strip knotted at the side, the hem frayed and stiff with tar, over close-fitting tar-black linen leggings cut off below the knee and plain hemp-soled wrap shoes; shoulders, arms and cleavage show",
   "palette": [
    [
-    "bark grey",
-    "#746b60"
+    "hemp",
+    "#b5a27c"
    ],
    [
-    "bone",
-    "#cfc4ae"
+    "tar black",
+    "#3d3a36"
    ],
    [
-    "dull rust",
-    "#87553f"
+    "faded teal",
+    "#5e7f7a"
    ]
   ],
-  "kit": "a plain turned wooden bowl and a curved bowl gouge with a wooden handle",
-  "variant": "curved bowl gouge",
-  "work": "Crafting: turns plain wooden bowls and plates for the mess hall",
+  "kit": "a coil of new hemp rope",
+  "variant": "coiled hemp rope",
+  "work": "Crafting: spins and twists hemp into rope on the rope walk",
   "heritage": "european",
-  "skin": "fair",
+  "skin": "ruddy fair, freckled",
   "dress": "western",
-  "disposition": "Resigned",
-  "before": "A cage builder who supplied slave traders",
+  "disposition": "Masochistic",
+  "before": "A spinner on a harbour town's rope walk",
   "clothesKind": "rags",
-  "ragsCut": "covered",
+  "ragsCut": "open",
   "restraintWeight": "light",
-  "restraint": "A rough dark iron cuff sits round each bare ankle, the two cuffs not joined.",
-  "jobPiece": "a turned wooden bowl",
+  "restraint": "A riveted band collar of rough dark iron sits snug round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a coil of hemp rope",
   "keepsake": ""
  },
  {

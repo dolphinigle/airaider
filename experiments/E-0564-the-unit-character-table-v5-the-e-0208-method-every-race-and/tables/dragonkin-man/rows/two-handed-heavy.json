@@ -4,37 +4,37 @@
   "group": "two-handed-heavy",
   "job": "Two-handed heavy (Melee fighting style)",
   "id": "two-handed-heavy-1",
-  "name": "Dragonkin cleaving-sword cynic",
-  "archetypeFamily": "bishop cynic",
-  "twist": "A bitter dragonkin who mocks every banner and brings his huge cleaving sword to lost causes.",
-  "personality": "bitter, sharp-tongued, stubborn, secretly principled",
-  "expression": "a crooked, scornful half-smile",
-  "face": "a lean, hard-jawed adult dragon face with matt dark red scales, a grey throat and lower jaw, a long angular snout, heavy brow ridges, scored backswept dark horns, a black leather patch over the right eye and one sharp yellow left eye; no head hair, smooth scales over his crown between the horns",
+  "name": "Dragonkin cleaver-sword berserker",
+  "archetypeFamily": "berserker",
+  "twist": "A quiet dragonkin who swings a huge cleaver-blade and becomes a red storm once battle starts.",
+  "personality": "quiet, patient, steady, frightening in battle",
+  "expression": "a calm, half-lidded quiet look",
+  "face": "a handsome adult dragon face with matt dark slate scales and a smoky grey jaw and throat, a long wedge-shaped snout with flat cheek plates, heavy dark horns sweeping forward and down along the sides of his jaw, a row of short smoke-grey spines down the back of his neck, pale yellow eyes with slit pupils, three healed claw marks raked across the snout; no head hair: smooth slate scales over his crown",
   "body": "bara",
-  "bodyText": "broad, heavily muscled scaled build, thick shoulders and arms, big chest and sculpted abs, matt dark red scales with a grey chest and belly, a thick red tail",
-  "mark": "eye: right eye under a black leather patch",
-  "heightCm": 190,
+  "bodyText": "towering bara build, massive shoulders and arms, sculpted abs, matt dark slate scales all over, broad smoky grey scaled chest and belly, long heavy tail",
+  "mark": "face scar: three healed claw marks raked across the snout",
+  "heightCm": 194,
   "bulge": "none",
-  "clothingFamily": "armored",
-  "clothingSubtype": "mismatched half-plate",
-  "clothes": "rust-edged dull steel half-plate pieced together from different suits: a dented breastplate shaped to his chest, one large ridged pauldron and one small round one, unmatched forearm guards over bare red-scaled upper arms, dark padded trousers with steel shin guards, a torn worn-teal sash tied at the back of the waist, and overlapping steel plates strapped down the tail",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long hooded wool coat",
+  "clothes": "a long loose lichen-grey heavy wool coat to the shins, closed with deep rust toggles and a wide rust cloth sash, its broad hood down at the back of his neck, frost-white wool lining at the cuffs and collar, loose deep rust wool trousers tucked into tall grey hide boots",
   "palette": [
    [
-    "rust edge",
-    "#9a4d2e"
+    "lichen grey",
+    "#8a8f84"
    ],
    [
-    "dull steel",
-    "#868d92"
+    "deep rust",
+    "#8c3b1e"
    ],
    [
-    "worn teal",
-    "#2d6a6a"
+    "frost white",
+    "#edeff0"
    ]
   ],
-  "kit": "a huge, broad slab-bladed cleaving sword with a square tip, a chipped edge and a long leather-wrapped grip",
-  "variant": "slab cleaving sword",
-  "work": "smithing: mends dented plate and broken buckles in the armoury"
+  "kit": "a huge greatsword with a broad square-tipped cleaver blade and a long grip wrapped in rust-red leather",
+  "variant": "cleaver greatsword",
+  "work": "Mining: breaks ore from the rock face in the mine"
  },
  {
   "kind": "merc",

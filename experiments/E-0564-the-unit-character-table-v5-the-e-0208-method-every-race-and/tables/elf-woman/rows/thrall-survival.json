@@ -92,43 +92,43 @@
   "group": "thrall-survival",
   "job": "Survival (top skill of a thrall)",
   "id": "thrall-survival-3",
-  "name": "Elf mushroom-picker thrall",
-  "archetypeFamily": "lazy / laid-back",
-  "twist": "A languid elf mushroom picker who strolls through the woods and is always back by supper.",
-  "personality": "easy-going, unhurried, good-humoured, calm",
-  "expression": "a drowsy, contented half-smile",
-  "face": "an adult elf face with long, slightly drooping pointed ears, fair skin, soft high cheekbones, a small rounded nose and full lips; heavy dark-red hair gathered in a drooping loose tail over one shoulder, long strands slipping free round her face; half-closed green eyes with long lashes",
-  "body": "voluptuous",
-  "bodyText": "tall and soft, a very full bust, a defined waist, wide hips, soft strong thighs, smooth fair skin across her shoulders and back",
+  "name": "Elf eel-fisher thrall",
+  "archetypeFamily": "dandere",
+  "twist": "A quiet elf eel fisher who works the river alone and opens up only to patient friends.",
+  "personality": "quiet, shy, patient, gentle, slow to trust",
+  "expression": "a shy sideways glance from under her hair, lips pressed softly together",
+  "face": "a soft, ageless adult elf face with long pointed ears that droop slightly at the tips, smooth violet-grey skin, a rounded jaw, a short gently upturned nose and full pale lips; thick sea-blue hair in a tousled wavy bob, longer on one side and falling over her left eye; a pale green eye under a fine straight brow",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light lean muscle in the arms and shoulders, smooth violet-grey skin",
   "mark": "",
-  "heightCm": 178,
-  "clothingFamily": "revealing",
-  "clothingSubtype": "halter dress with a bare back",
-  "clothes": "a faded moss-green linen halter dress tied behind the neck, with a lined, structured bodice, an open back down to the waist and a long loose skirt knotted up at one side to mid-thigh, mended with toadstool-red patches and edged with a worn cream hem, with a twisted cream cloth belt and scuffed flat cloth shoes; shoulders, arms, back and one leg bare",
+  "heightCm": 176,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth body wrap",
+  "clothes": "broad bands of worn sea-green oiled cloth, thick and stiff, cracked pale at the folds and patched with oilcloth-tan scraps, wound tight from the bust to the knees like a sheath, tied off at one hip with a driftwood-grey cord; driftwood-grey cloth wraps on both forearms and bare calves above simple woven reed sandals; shoulders, collarbones and arms bare",
   "palette": [
    [
-    "faded moss",
-    "#7a8a5b"
+    "faded sea green",
+    "#5f8a80"
    ],
    [
-    "toadstool red",
-    "#a85145"
+    "oilcloth tan",
+    "#a6916a"
    ],
    [
-    "cream",
-    "#e4d8bc"
+    "driftwood grey",
+    "#8a8984"
    ]
   ],
-  "kit": "a shallow willow basket of brown and red-capped mushrooms",
-  "variant": "mushroom basket",
-  "work": "Survival: gathers edible mushrooms in the woods for the kitchen",
-  "disposition": "Unruffled",
-  "before": "A mushroom seller at a quiet forest market",
+  "kit": "a long eel trap of woven willow with a narrow funnel mouth",
+  "variant": "woven willow eel trap",
+  "work": "Survival: sets river traps and catches eels and fish for the kitchen",
+  "disposition": "Shy",
+  "before": "A lone eel fisher on a quiet elven river",
   "clothesKind": "worn-out",
   "ragsCut": "",
-  "restraintWeight": "none",
-  "restraint": "none",
-  "jobPiece": "a willow basket of mushrooms",
+  "restraintWeight": "light",
+  "restraint": "A thin riveted collar of rough dark iron sits close round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a woven willow eel trap",
   "keepsake": ""
  },
  {
@@ -180,43 +180,43 @@
   "group": "thrall-survival",
   "job": "Survival (top skill of a thrall)",
   "id": "thrall-survival-5",
-  "name": "Elf mountain-guide thrall",
-  "archetypeFamily": "reluctant hero",
-  "twist": "A reluctant elf mountain guide who wanted a quiet life and still leads everyone home.",
-  "personality": "weary, dependable, modest, quietly brave",
-  "expression": "a tired, level look with a faint, resigned smile",
-  "face": "a mature adult elf face with long pointed ears, fair skin a little wind-reddened on the cheeks, sharp high cheekbones, a long narrow nose and thin straight brows; smoke-black hair in a short low tail, with uneven strands loose over the forehead; tired brown eyes with faint shadows beneath them",
-  "body": "slender",
-  "bodyText": "very tall and willowy, long legs, a narrow waist, a climber's light, wiry muscle in the arms and shoulders, fair skin",
+  "name": "Elf boar-hunter thrall",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A fiery elf boar hunter who curses her captors loudly and tracks game better than anyone.",
+  "personality": "fiery, loud, stubborn, fearless, proud",
+  "expression": "a furious glare with bared teeth and flared nostrils",
+  "face": "a strong, handsome adult elf face with long pointed ears, warm tanned skin, a broad face with angular cheekbones, a bold high-bridged nose, a small cleft in the chin and a wide mouth; thick straight flame-red hair pulled into a high tail with the left side shaved short; fierce amber eyes under heavy, low red brows",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, strong arms and thighs, warm tanned skin",
   "mark": "",
-  "heightCm": 182,
+  "heightCm": 171,
   "clothingFamily": "skintight",
-  "clothingSubtype": "laced climbing hides",
-  "clothes": "a weathered blue-grey hide climbing jerkin laced close up the front to the base of the neck, with tight long sleeves scuffed pale at the elbows, over matching skin-close hide breeches with worn snow-grey knee patches, snow-grey cloth wraps round the shins and battered soft climbing boots, with a short faded tangerine scarf tied loosely over one shoulder; covered from neck to toe, every line of her long build showing",
+  "clothingSubtype": "tight laced hides",
+  "clothes": "a scuffed sleeveless rust-coloured hide jerkin, faded and scratched by brambles, laced tight with dark moss cord from the waist to the throat and fitted to every line, tight dark moss hide breeches ending at mid-thigh, worn through at one knee-high edge and patched, a narrow cracked rust hide belt, scuffed dark moss hide boots to the knee; arms and the tops of her thighs bare",
   "palette": [
    [
-    "weathered blue grey",
-    "#64748a"
+    "faded rust",
+    "#a35a3c"
    ],
    [
-    "snow grey",
-    "#d0d0ca"
+    "dark moss",
+    "#4f5a3e"
    ],
    [
-    "faded tangerine",
-    "#c2764a"
+    "tusk ivory",
+    "#e2d6b8"
    ]
   ],
-  "kit": "a thick coil of hemp climbing rope",
-  "variant": "climbing rope",
-  "work": "Survival: leads gathering and hunting parties over the mountain paths and finds herbs on the high ground",
-  "disposition": "Resigned",
-  "before": "A mountain guide who led travellers over the passes",
+  "kit": "a short hunting spear with an ash shaft and a broad leaf-shaped iron head with a crossbar",
+  "variant": "short crossbar boar spear",
+  "work": "Survival: tracks and hunts boar and deer, and dresses the carcasses for meat and hides",
+  "disposition": "Defiant",
+  "before": "A boar hunter for an elven forest lodge",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "middle",
-  "restraint": "She wears a rough dark iron cuff on each wrist, the two joined by a short chain, and a riveted flat iron collar round her neck, its front smooth and plain all the way round.",
-  "jobPiece": "a coil of climbing rope",
-  "keepsake": "a faded tangerine climbing scarf"
+  "restraint": "A rough dark iron manacle bites into each wrist, the two joined by a short heavy chain, and a hinged iron collar with a front ring sits at her throat, a short broken chain hanging from the ring.",
+  "jobPiece": "a short boar spear",
+  "keepsake": "a curved boar-tusk pendant on a dark cord round her neck"
  }
 ]

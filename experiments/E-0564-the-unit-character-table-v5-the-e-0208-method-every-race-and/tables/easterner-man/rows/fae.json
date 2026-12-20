@@ -125,39 +125,39 @@
   "group": "fae",
   "job": "Fae (Spirit fighting style)",
   "id": "fae-4",
-  "name": "Japanese river-folk innkeeper",
-  "archetypeFamily": "reluctant hero",
-  "twist": "A shy Japanese innkeeper's son who owes the river folk one service and keeps doing more.",
-  "personality": "shy, kind, dutiful, braver than he thinks",
-  "expression": "a bashful smile with a light blush",
-  "face": "a Japanese face with fair skin, a grown man's firm jaw softened by a gentle mouth, a short straight nose, soft level brows and bashful, slightly downturned brown eyes; soft dark brown hair with a faint blue sheen, medium-short and falling loosely over his forehead and ears; clean-shaven",
+  "name": "Japanese fae-bargain envoy",
+  "archetypeFamily": "gentleman",
+  "twist": "A courteous Japanese who bargains politely with the fair folk and always keeps his word.",
+  "personality": "courteous, honest, patient, gracious",
+  "expression": "a calm, polite half-smile",
+  "face": "a Japanese face with fair skin, a long refined shape, smooth high cheekbones, a straight fine nose, a narrow clean-shaven jaw and gentle dark brown single-lidded eyes under softly arched brows, the left eye clouded a pale silver; dark brown hair swept back from the forehead to the nape, one loose strand falling over the brow",
   "body": "hunk",
-  "bodyText": "a handsome, well-muscled build with a firm chest, strong forearms and a trim waist, fair skin",
-  "mark": "",
-  "heightCm": 173,
+  "bodyText": "broad fair-skinned chest and shoulders, firm flat abs, a narrow waist and long, strong legs",
+  "mark": "eye: left eye clouded a pale silver",
+  "heightCm": 182,
   "bulge": "none",
-  "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "fitted short kimono with close trousers",
-  "clothes": "a snug hip-length kimono in blue and pale blue checks, closed neatly and pulled tight over his chest, the sleeves tied back above the elbows with a lantern-orange cord; a flat river-reed green sash; close-fitting dark blue trousers, reed-green cloth shin wraps and straw sandals",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long elven coat with a high closed collar",
+  "clothes": "a flowing deep-forest-green elven coat to the calves with a high closed collar and a small moss-gold leaf clasp at the throat, fitted through the chest and waist and falling below the belt in long split panels, winding moss-gold vine embroidery along the collar, cuffs and hem, a slim foxglove-pink silk sash at the waist, fitted deep-forest-green trousers, soft knee-high dark brown leather boots",
   "palette": [
    [
-    "checked blue",
-    "#5d7fb8"
+    "deep forest",
+    "#1f3d2e"
    ],
    [
-    "river reed",
-    "#a9a74f"
+    "foxglove pink",
+    "#d06fa8"
    ],
    [
-    "inn lantern",
-    "#f0a35a"
+    "moss gold",
+    "#b09a3e"
    ]
   ],
-  "kit": "a small round paper inn lantern with a plain shade, its warm light drawing shimmering ribbons of river water and little glowing fish of glamour",
-  "variant": "river-folk glamour",
-  "work": "Cooking: cooks river fish and rice in the kitchen and serves supper in the mess hall",
+  "kit": "a small bundle of rolled vellum bargains tied with moss-gold thread and closed with plain blank green wax seals, with a drift of glowing foxglove-pink glamour petals",
+  "variant": "sealed fae bargains",
+  "work": "Negotiation: brokers trades and fair prices for the camp",
   "heritage": "japanese",
   "skin": "fair",
-  "dress": "eastern"
+  "dress": "elven"
  }
 ]

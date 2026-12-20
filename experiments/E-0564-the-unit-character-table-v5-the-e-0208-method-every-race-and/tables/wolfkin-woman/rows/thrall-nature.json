@@ -136,44 +136,44 @@
   "group": "thrall-nature",
   "job": "Nature (top skill of a thrall)",
   "id": "thrall-nature-4",
-  "name": "Wolfkin water-garden lady thrall",
-  "archetypeFamily": "ojou-sama",
-  "twist": "A proud wolfkin lady of a famous water garden who tends the lily ponds with quiet dignity.",
-  "personality": "proud, dignified, graceful, patient",
-  "expression": "a cool, composed look with lifted chin and half-lowered lashes",
-  "face": "an elegant adult face with porcelain skin, fine arched brows, a long refined nose and a small beauty spot under shapely lips; pale gold eyes with long white lashes; silver-white hair in a high coiled chignon with two long loose side locks; slender white wolf ears",
+  "name": "Wolfkin orchard-keeper thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm, teasing wolfkin orchard keeper who picks apples all day and fusses over hungry workers.",
+  "personality": "warm, teasing, unhurried, motherly, unflappable",
+  "expression": "a slow, knowing smile under relaxed, heavy-lidded eyes",
+  "face": "a grown woman's wide, sunny face with sun-warmed light brown skin, broad cheekbones, a strong straight nose, full lips and a dimple in each cheek; warm hazel eyes under thick, gently arched dark-honey brows; long loose honey-brown waves swept over one shoulder and tied with a russet ribbon; tall tawny wolf ears with cream inner fur",
   "body": "voluptuous",
-  "bodyText": "a very full bust, a soft defined waist, wide hips and soft strong thighs, smooth porcelain skin; a plush white wolf tail",
+  "bodyText": "a soft, strong figure with a very full bust, wide hips and solid rounded thighs, sun-warmed light brown skin over the shoulders, arms and legs; a full tawny wolf tail with a cream underside",
   "mark": "",
   "heightCm": 172,
   "clothingFamily": "revealing",
-  "clothingSubtype": "silk gown with a bare neckline and a high-pinned hem",
-  "clothes": "a once-fine garden gown of faded jade silk with a wide neckline baring the shoulders and collarbones, a fitted waist with worn old-gold embroidery and long, snagged sleeves; the torn skirt is wet and pond-grey at the hem and pinned up in front to mid-thigh, showing bare legs above worn grey silk slippers",
+  "clothingSubtype": "wrap dress with cleavage window and side slit",
+  "clothes": "a faded apple-green linen wrap dress crossed firmly over the bust into a deep V and knotted at the waist with a russet cloth tie, short cap sleeves, the skirt falling to the calf with a side slit to mid-thigh, its hem frayed and patched with cream linen; worn russet hide ankle shoes",
   "palette": [
    [
-    "faded jade",
-    "#7fa58d"
+    "faded apple green",
+    "#8aa060"
    ],
    [
-    "pond grey",
-    "#6c7c78"
+    "russet",
+    "#9a5d3f"
    ],
    [
-    "old gold",
-    "#b8963f"
+    "cream blossom",
+    "#e1d5c0"
    ]
   ],
-  "kit": "a long wooden pond rake with a wide toothed head",
-  "variant": "pond rake",
-  "work": "Nature: tends the garden's lily ponds",
-  "disposition": "Captured noble",
-  "before": "The lady of a famous water garden",
+  "kit": "a long-handled fruit picker with a wire-tined basket head and a cloth bag hung under it",
+  "variant": "fruit picker",
+  "work": "Nature: picks and sorts the camp orchard's apples",
+  "disposition": "Unruffled",
+  "before": "A farm wife who kept a hillside apple orchard",
   "clothesKind": "worn-out",
   "ragsCut": "",
-  "restraintWeight": "middle",
-  "restraint": "Rope is bound round each wrist with a short cord joining the two, and a broad flat collar of dark iron, smooth and plain all the way round, circles her neck.",
-  "jobPiece": "long pond rake",
-  "keepsake": "an old-gold hair comb shaped like a lily, set in her chignon"
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "long-handled fruit picker",
+  "keepsake": "a russet ribbon tied in her hair"
  },
  {
   "kind": "thrall",

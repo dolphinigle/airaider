@@ -76,36 +76,36 @@
   "group": "weapon-and-shield",
   "job": "Weapon and shield (Melee fighting style)",
   "id": "weapon-and-shield-3",
-  "name": "Catkin town watchwoman",
-  "archetypeFamily": "earnest hard worker",
-  "twist": "A diligent catkin of the town watch who polishes her shield and never misses a patrol.",
-  "personality": "diligent, honest, dependable, modest, kind",
-  "expression": "an attentive, friendly look with a small, sincere smile",
-  "face": "peach skin with rosy cheeks and light freckles, a soft round-cheeked adult face with a short straight nose and a gentle jaw; clear green eyes with slit pupils under straight, earnest brows; light brown hair in a neat short bob, parted at the side and tucked behind one cheek; upright brown cat ears with white tips",
+  "name": "Catkin house guard",
+  "archetypeFamily": "blind loyalist",
+  "twist": "A devoted catkin house guard who follows her lord's every order with sword and round shield.",
+  "personality": "devoted, earnest, unquestioning, steady, proud",
+  "expression": "an earnest, unwavering gaze with a small, proud set to her lips",
+  "face": "a round-cheeked adult face with warm tawny skin, a soft square jaw, a short straight nose and full lips; wide dark gold eyes with slit pupils under straight dark brows; glossy dark brown hair cut sharp and straight at the jaw with a neat side part; tortoiseshell cat ears mottled black, ginger and cream, with cream inner fur",
   "body": "curvy",
-  "bodyText": "a soft hourglass figure with a full bust, a clear waist, round hips and sturdy calves, peach skin with freckled shoulders, a brown cat tail with white patches",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, smooth warm tawny skin, a long tortoiseshell tail mottled black and ginger",
   "mark": "",
-  "heightCm": 163,
-  "clothingFamily": "uniform, plain",
-  "clothingSubtype": "town watch uniform, padded tabard dress",
-  "clothes": "knee-length quilted tabard dress in watch green with harvest-orange edging and a plain orange lantern emblem on the chest, over a loose linen shirt with full sleeves gathered at the wrists, a short green hood worn down around the shoulders, a broad brown belt with a pouch and a small brass whistle, thick linen-coloured stockings and sturdy brown ankle boots",
+  "heightCm": 166,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "halved livery doublet",
+  "clothes": "a fitted padded wool livery doublet halved down the middle, mustard on the left and deep forest green on the right, buttoned to a short standing collar with steel buttons and cut close over bust and waist, its short skirts flaring over the hips; matching halved sleeves with slashed puffs at the shoulders; fitted wool hose, forest green on one leg and mustard on the other, under short padded forest-green trunk hose; a narrow steel-buckled sword belt; knee-high dark brown leather boots; a small steel gorget at the throat",
   "palette": [
    [
-    "watch green",
-    "#4a7d4f"
+    "livery mustard",
+    "#d6a02a"
    ],
    [
-    "harvest orange",
-    "#dd8033"
+    "forest night",
+    "#1f3b2e"
    ],
    [
-    "plain linen",
-    "#e5dcc7"
+    "steel",
+    "#a2abb3"
    ]
   ],
-  "kit": "a round plank shield painted in green and orange quarters with a polished iron boss, and a plain one-handed hatchet",
-  "variant": "round shield, hatchet",
-  "work": "Smithing: hammers out dents and fits new rivets on the company's shields in the armoury"
+  "kit": "a straight steel arming sword with a plain disc pommel, and a round wooden shield rimmed in steel, painted in quarters of mustard and forest green around a steel boss",
+  "variant": "arming sword and round shield",
+  "work": "Smithing: scours, oils and refits the household's mail and helmets in the armoury"
  },
  {
   "kind": "merc",

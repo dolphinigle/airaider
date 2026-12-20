@@ -40,36 +40,36 @@
   "group": "intimidation",
   "job": "Intimidation (work skill)",
   "id": "intimidation-2",
-  "name": "Orc iron-clad gate warden",
+  "name": "Orc pit trainer",
   "archetypeFamily": "stoic warrior",
-  "twist": "A towering, silent orc gate warden who ends most trouble simply by standing up.",
-  "personality": "silent, steady, watchful, immovable",
-  "expression": "a level, unblinking stare with a closed mouth",
-  "face": "deep forest-green skin, a strong square-jawed adult face with a broad nose and heavy straight brows, large thick ivory tusks, steady grey eyes, black hair pulled up into a warrior's topknot with a long tail falling behind",
+  "twist": "A calm, unbending orc pit trainer who drills fighters hard and never strikes one who is down.",
+  "personality": "calm, unbending, demanding, fair, honourable",
+  "expression": "calm, level stare, mouth set firm",
+  "face": "a strong, handsome adult orc face with moss-green skin, an angular jaw, a proud aquiline nose and a wide firm mouth; wide-set steady amber eyes under straight thick black brows; medium tusks flaring slightly outward; long pointed ears with plain hammered copper cuffs; thick black hair pulled up into a long high tail, braided tight along the crown and hanging loose to mid-back",
   "body": "athletic",
-  "bodyText": "towering and powerful, broad firm shoulders, thick toned arms, a hard flat waist, strong thighs, deep forest-green skin",
+  "bodyText": "a toned, sporty build with firm broad shoulders, defined arms and strong thighs, moss-green skin",
   "mark": "",
-  "heightCm": 190,
+  "heightCm": 183,
   "clothingFamily": "armored",
-  "clothingSubtype": "rough half-plate with bare arms",
-  "clothes": "a rough hammered raw-iron breastplate and backplate with two heavy square pauldrons, arms bare down to thick iron bracers, a wide dull-red cloth belt, a knee-length bear-brown hide battle skirt with iron plates at the hips, hide leggings and iron-shod boots",
+  "clothingSubtype": "sleeveless hardened-leather cuirass with ring-mail kilt",
+  "clothes": "a sleeveless deep teal hardened-leather cuirass moulded close from a low rounded collar to the waist, set with rows of hammered copper studs; a mid-thigh ring-mail kilt on a broad teal leather belt with a copper buckle, over fitted chalk linen breeches; chalk linen wraps from wrist to elbow, tall teal leather boots with copper buckles; shoulders and upper arms bare",
   "palette": [
    [
-    "raw iron",
-    "#74777a"
+    "deep teal",
+    "#1f5f63"
    ],
    [
-    "bear brown",
-    "#523a2a"
+    "hammered copper",
+    "#b5713e"
    ],
    [
-    "dull red",
-    "#94382f"
+    "chalk",
+    "#ece6d6"
    ]
   ],
-  "kit": "a thick oak warden's club bound with iron bands, its grip wrapped in dull-red cord",
-  "variant": "iron-bound club",
-  "work": "Intimidation: gate warden of the thrall quarters, stops fights and escapes by presence alone"
+  "kit": "a long ash quarterstaff bound with iron bands at both ends and the middle",
+  "variant": "iron-banded quarterstaff",
+  "work": "Intimidation: trains fighters in the Training Pit"
  },
  {
   "kind": "merc",
@@ -184,36 +184,36 @@
   "group": "intimidation",
   "job": "Intimidation (work skill)",
   "id": "intimidation-6",
-  "name": "Orc Training Pit queen",
-  "archetypeFamily": "ojou-sama",
-  "twist": "A queenly orc who rules the Training Pit and treats champions as her personal court.",
-  "personality": "haughty, commanding, grand, generous to winners",
-  "expression": "a proud smile with a lifted chin",
-  "face": "rich emerald skin, a regal adult face with high round cheekbones, a strong aquiline nose and a beauty spot below one eye, curved tusks with pale gold tips, sharply arched platinum brows, scarlet eyes, platinum ringlets tumbling to the hips under a slim gold circlet",
+  "name": "Orc work-gang thrall master",
+  "archetypeFamily": "born leader",
+  "twist": "A firm, fair orc thrall master who leads the work gangs from the front and keeps her word.",
+  "personality": "firm, fair, steady, protective, plain-spoken",
+  "expression": "a steady, level gaze, a small firm smile",
+  "face": "a strong, handsome adult orc face with deep slate-grey-green skin, a broad strong jaw, a straight strong nose and full calm lips; steady hazel eyes under heavy dark brows, faint lines at their corners; medium tusks capped in plain bronze; long pointed ears bare of rings; thick chestnut hair wound in a heavy braid around the crown of her head",
   "body": "voluptuous",
-  "bodyText": "statuesque, a very full bust, a cinched waist, wide hips, thick powerful thighs, gleaming rich emerald skin",
+  "bodyText": "a tall, full figure with a very full bust, wide hips, soft strong thighs and sturdy working arms, deep slate-grey-green skin",
   "mark": "",
   "heightCm": 186,
-  "clothingFamily": "skintight",
-  "clothingSubtype": "high-cut leotard with half-cape",
-  "clothes": "a high-cut arena-scarlet leotard of stiff brocade with a boned, gold-embroidered front and a standing gold collar, bare arms with pale gold cuffs, onyx leather thigh boots with gold knee guards that leave the upper thighs bare, an onyx half-cape lined in scarlet trailing from one shoulder",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "overseer's wrap tunic-dress with a long hooded mantle",
+  "clothes": "a heather plum wool tunic-dress wrapped across the front and tied at the waist with a broad ochre sash, falling loose to mid-calf with a side split over loose deep pine linen trousers tucked into tall dark boots; long sleeves rolled to the elbow; over it a long open deep pine wool mantle to the knees with its deep hood thrown back and an ochre lining",
   "palette": [
    [
-    "arena scarlet",
-    "#d01f3f"
+    "heather plum",
+    "#6a3e6e"
    ],
    [
-    "pale gold",
-    "#f1d98c"
+    "ochre",
+    "#c9962e"
    ],
    [
-    "onyx",
-    "#1f1a24"
+    "deep pine",
+    "#1f3a30"
    ]
   ],
-  "kit": "a slim onyx riding crop with a pale gold tip and a scarlet tassel",
-  "variant": "gold-tipped crop",
-  "work": "Intimidation: mistress of the Training Pit, picks the bouts and drives its champions harder"
+  "kit": "a heavy iron chain of keys on a ring at the hip and a wooden tally board cut with plain notches",
+  "variant": "key chain and tally board",
+  "work": "Intimidation: the thrall master, sets the work gangs their tasks and oversees them"
  },
  {
   "kind": "merc",

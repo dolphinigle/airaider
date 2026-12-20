@@ -4,43 +4,43 @@
   "group": "thrall-artistry",
   "job": "Artistry (top skill of a thrall)",
   "id": "thrall-artistry-1",
-  "name": "Orc ballad-singer thrall",
-  "archetypeFamily": "idol / diva",
-  "twist": "A celebrated orc ballad singer who treats every yard as her theatre and expects silence.",
-  "personality": "grand, passionate, vain, generous to a good audience",
-  "expression": "chin high, a sweeping, starry smile",
-  "face": "a glamorous adult orc face with rich olive skin, high rounded cheekbones, a strong straight nose and full lips over two small neat tusks; long pointed ears; bold arched brows and heavy-lashed gold eyes; deep burgundy hair pinned in glossy, sculpted rolls with one roll swept over the brow",
+  "name": "Orc camp juggler thrall",
+  "archetypeFamily": "genki",
+  "twist": "A bright, tireless orc juggler who keeps the whole camp laughing with her spinning wooden clubs.",
+  "personality": "cheerful, tireless, playful, warm-hearted",
+  "expression": "a big laughing grin with crinkled bright eyes",
+  "face": "a lively adult orc face with moss-green skin and darker green freckles across full cheeks, a squarish jaw, a short broad nose, a wide laughing mouth with short blunt tusks, bright green eyes under thick copper brows, pointed ears with small wooden ring earrings, and bouncy short copper curls with the fringe pinned back off the forehead by a wooden pin",
   "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, smooth rich olive skin, firm shoulders",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, quick strong arms and firm legs, moss-green skin",
   "mark": "",
-  "heightCm": 174,
-  "clothingFamily": "skintight",
-  "clothingSubtype": "one-shouldered stage sheath dress",
-  "clothes": "a faded garnet satin stage sheath, close-fitted from bust to knee, one shoulder bare and the other under a pleated satin strap, tarnished antique-gold piping along the neckline, a smoky mauve ruffle flaring at the calf, the satin rubbed dull at the hips and neatly darned at one side seam, worn mauve heeled slippers",
+  "heightCm": 170,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "a crop top with short shorts",
+  "clothes": "a faded harlequin crop vest of red and mustard diamonds, sleeveless and buttoned down the front, ending above the midriff and mended with odd patches at every seam, short worn-teal shorts with a frayed frill at each hem, a faded mustard sash knotted at one hip and soft scuffed teal cloth slippers; shoulders, arms, midriff and legs bare",
   "palette": [
    [
-    "faded garnet",
-    "#8a3848"
+    "faded harlequin red",
+    "#b2574f"
    ],
    [
-    "antique gold",
-    "#b29453"
+    "faded mustard",
+    "#c4a24f"
    ],
    [
-    "smoky mauve",
-    "#85707f"
+    "worn teal",
+    "#4f8580"
    ]
   ],
-  "kit": "a thick songbook with blank garnet covers",
-  "variant": "ballad songbook",
-  "work": "Artistry: sings ballads for the household and its guests",
-  "disposition": "Dramatic",
-  "before": "A celebrated ballad singer in a grand city theatre",
+  "kit": "three painted wooden juggling clubs in red, mustard and teal",
+  "variant": "juggling clubs",
+  "work": "Artistry: juggling to entertain the camp",
+  "disposition": "Cheerful survivor",
+  "before": "A juggler with a travelling troupe of players",
   "clothesKind": "worn-out",
   "ragsCut": "",
-  "restraintWeight": "middle",
-  "restraint": "A slim iron manacle on each wrist, the two joined by a long slack chain, and a broad hide collar round her neck, its front smooth and plain all the way round.",
-  "jobPiece": "a songbook with blank covers",
+  "restraintWeight": "very light",
+  "restraint": "A single band of rough rawhide is tied round her left ankle, knotted at the side.",
+  "jobPiece": "three painted wooden juggling clubs",
   "keepsake": ""
  },
  {
@@ -48,44 +48,44 @@
   "group": "thrall-artistry",
   "job": "Artistry (top skill of a thrall)",
   "id": "thrall-artistry-2",
-  "name": "Orc valley-harpist thrall",
-  "archetypeFamily": "sweetheart",
-  "twist": "A tender orc harpist whose old lullabies always carry her thoughts back to her valley.",
-  "personality": "tender, wistful, patient, kind",
-  "expression": "a faint, faraway smile, eyes soft with longing",
-  "face": "a gentle adult orc face, softly oval, with pale jade skin, a short broad nose, a wide soft mouth and two tiny rounded tusks; long pointed ears that tip slightly down; fine straight brows over large misty blue eyes; wheat-gold hair in long loose waves falling past the shoulders from a soft centre parting",
+  "name": "Orc tavern fiddler thrall",
+  "archetypeFamily": "tsundere",
+  "twist": "A prickly orc fiddler who claims she hates playing for her captors, yet plays beautifully every night.",
+  "personality": "prickly, proud, bitter, secretly tender",
+  "expression": "a sour sidelong scowl with a faint blush",
+  "face": "a sharp adult orc face with olive-green skin, high cheekbones, a slim straight nose, a pointed sharp chin and firm lips over small sharp lower tusks, narrow amber eyes under straight dark brows, long pointed ears, and long dark plum hair shaved short on the left side and swept over the right shoulder",
   "body": "voluptuous",
-  "bodyText": "a very full bust, wide hips and soft strong thighs, smooth pale jade skin, rounded shoulders and gentle arms",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, a fiddler's lean forearms, olive-green skin",
   "mark": "",
-  "heightCm": 180,
-  "clothingFamily": "revealing",
-  "clothingSubtype": "low-necked gown with slit sleeves",
-  "clothes": "a faded sky-blue wool gown with a wide scooped neckline baring the collarbones and cleavage, a cream laced bodice panel, long sleeves slit open from the elbow to show the forearms, a heather-purple woven girdle, and a soft full skirt trailing at the back with a frayed, grass-stained hem",
+  "heightCm": 176,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a frayed slate-blue sleeveless linen shirt with its laces hanging loose, open low at the neck to show cleavage, tucked into a knee-length dull rust wool skirt mended with darker patches and tied with a frayed rope belt, bare feet; arms, collarbones and calves bare",
   "palette": [
    [
-    "faded sky",
-    "#8fa9bd"
+    "slate blue",
+    "#59677a"
    ],
    [
-    "cream",
-    "#e2d8c2"
+    "dull rust",
+    "#8b5a40"
    ],
    [
-    "heather",
-    "#8d7a98"
+    "bottle green",
+    "#3f6a55"
    ]
   ],
-  "kit": "a small carved wooden lap harp with a worn curved frame",
-  "variant": "small lap harp",
-  "work": "Artistry: plays the harp and sings lullabies in the evenings",
-  "disposition": "Longing",
-  "before": "A village harpist who played at every valley wedding",
-  "clothesKind": "worn-out",
-  "ragsCut": "",
-  "restraintWeight": "very light",
-  "restraint": "A single ribbon-thin cord collar tied loosely round her neck.",
-  "jobPiece": "a small lap harp",
-  "keepsake": "a small locket of pressed purple heather"
+  "kit": "a battered wooden fiddle with a cracked varnish and a horsehair bow",
+  "variant": "fiddle",
+  "work": "Artistry: playing the fiddle for the camp's evening dances",
+  "disposition": "Resentful",
+  "before": "A fiddler who played in a harbour tavern",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "A hinged collar of rough dark iron closes round her throat, its front smooth and plain all the way round.",
+  "jobPiece": "a battered fiddle and bow",
+  "keepsake": "a frayed bottle-green ribbon tied to her fiddle's scroll"
  },
  {
   "kind": "thrall",

@@ -145,47 +145,47 @@
   "group": "thrall-tailoring",
   "job": "Tailoring (top skill of a thrall)",
   "id": "thrall-tailoring-4",
-  "name": "European handkerchief-maker thrall",
-  "archetypeFamily": "yandere",
-  "twist": "An adoring European handkerchief maker who sews only for her mistress and resents every visitor.",
-  "personality": "adoring, possessive, jealous, meticulous",
-  "expression": "a soft, fixed smile, blushing cheeks, an intense unblinking stare",
-  "face": "a European face, adult and finely drawn, with milk-pale skin, a faint blush, a narrow jaw, a slim high-bridged nose and soft wine-tinted lips; intense green eyes under long lashes; very long straight rose-brown hair to the hips, a half-tail tied with a wine ribbon",
+  "name": "European lacemaker thrall",
+  "archetypeFamily": "dandere",
+  "twist": "A quiet European lacemaker who barely speaks and blushes whenever someone admires her fine patterns.",
+  "personality": "quiet, shy, patient, gentle, quietly proud of her work",
+  "expression": "a shy sidelong glance with a soft pink blush and a small closed smile",
+  "face": "a European face, a grown woman's, with fair rosy skin, a soft squarish jaw, a gently rounded nose tip, a wide soft mouth and straight light-brown brows; cornflower-blue eyes under lowered lashes; soft honey-brown hair in long loose waves to the middle of her back, a deep side-swept fringe falling across one brow",
   "body": "slender",
-  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, milk-pale skin at the hands and throat",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle; fair rosy skin on her slim neck, wrists and hands",
   "mark": "",
-  "heightCm": 170,
-  "clothingFamily": "skintight",
-  "clothingSubtype": "laced corset-jacket with a back bustle and hose",
-  "clothes": "a faded blush satin corset-jacket boned tight to the waist and laced up the front in wine ribbon, with a narrow square neckline, long close sleeves ending in worn ivory lace cuffs and a short gathered bustle of torn blush satin standing out behind, matching close-fitting blush trunks, thick opaque ivory hose darned at one knee and scuffed wine-coloured heeled shoes",
+  "heightCm": 169,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long narrow faded-lavender wool dress with a high round neck, close long sleeves darned at the elbows in thread blue and a straight skirt to the ankles, under a plain undyed-linen bib pinafore with crossed straps at the back, tied at the waist and falling to the shins, its hem frayed and patched, with soft cloth foot wraps; only face, neck and hands show",
   "palette": [
    [
-    "faded blush",
-    "#cf9d9c"
+    "faded lavender",
+    "#a499b3"
    ],
    [
-    "wine lace",
-    "#75394a"
+    "undyed linen",
+    "#d6cbb3"
    ],
    [
-    "ivory",
-    "#e6dbc7"
+    "thread blue",
+    "#6d7f95"
    ]
   ],
-  "kit": "a round wooden embroidery hoop with ivory linen and a half-sewn red rose",
-  "variant": "embroidery hoop",
-  "work": "Tailoring: hems and embroiders handkerchiefs and fine linen in the sewing room",
+  "kit": "a round stuffed lace pillow pinned with a half-made strip of white bobbin lace and hung with turned wooden bobbins",
+  "variant": "bobbin-lace pillow",
+  "work": "Tailoring: makes bobbin-lace collars, cuffs and trim in the sewing room",
   "heritage": "european",
-  "skin": "fair",
+  "skin": "fair rosy",
   "dress": "western",
-  "disposition": "Obsessive",
-  "before": "A handkerchief maker who served one noble lady",
-  "clothesKind": "worn-out",
-  "ragsCut": "",
-  "restraintWeight": "heavy",
-  "restraint": "A flat iron collar, its front smooth and plain all the way round, an iron cuff on each wrist held up close to the collar by a short chain from each of its sides, and a rough rope wound twice round her waist.",
-  "jobPiece": "a round embroidery hoop with a half-sewn rose",
-  "keepsake": "an ivory handkerchief embroidered with a wine-red rose, tucked in one sleeve"
+  "disposition": "Shy",
+  "before": "Bobbin-lace maker for a town lace guild",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A single rough hemp cord is tied in a plain knot round her right wrist, its short ends hanging loose.",
+  "jobPiece": "a lace pillow with wooden bobbins",
+  "keepsake": ""
  },
  {
   "kind": "thrall",

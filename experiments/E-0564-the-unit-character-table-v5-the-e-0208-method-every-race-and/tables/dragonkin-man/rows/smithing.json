@@ -4,38 +4,38 @@
   "group": "smithing",
   "job": "Smithing (work skill)",
   "id": "smithing-1",
-  "name": "Dragonkin fire-breath weaponsmith",
-  "archetypeFamily": "hot-blooded hero",
-  "twist": "A hot-headed dragonkin who heats iron with his own breath and arms every neighbour who needs defending.",
-  "personality": "hot-headed, brave, generous, protective",
-  "expression": "a fierce, fired-up grin with bared fangs",
-  "face": "an adult dragonkin face with glossy flame-red scales, a strong medium-length snout with a yellow lower jaw, sharp upswept dark red horns, thick angled brow ridges, blazing gold eyes, and spiked bright orange hair growing from his crown between the horns",
-  "body": "hunk",
-  "bodyText": "athletic scaled build with broad shoulders, a firm scaled chest, defined abs and a narrow waist; glossy flame-red scales, a smooth yellow chest and belly, a strong red tail with a row of short spines",
+  "name": "Dragonkin chainsmith",
+  "archetypeFamily": "golden himbo",
+  "twist": "A sunny, simple dragonkin chainsmith who hammers links all day and beams with pride at every coil.",
+  "personality": "sunny, simple, hard-working, proud, friendly",
+  "expression": "a wide, beaming grin with bright eager eyes",
+  "face": "a big-hearted adult dragonkin face with matt golden-tan scales, a cream jaw and throat, a scatter of darker bronze scales across a short, wide snout, round soft cheek ridges, a strong rounded jaw, short rounded tan horns curving back close to the head, bright happy amber eyes; no head hair: smooth golden-tan scales over his crown between the horns",
+  "body": "bara",
+  "bodyText": "broad bara build, heavy rounded shoulders, thick forearms, sculpted abs, matt golden-tan scales all over, wide cream-scaled chest and belly, thick tapering tail",
   "mark": "",
-  "heightCm": 184,
+  "heightCm": 189,
   "bulge": "large",
   "clothingFamily": "skimpy",
-  "clothingSubtype": "bare-chested with breeches and a single shoulder guard",
-  "clothes": "one rounded bright copper shoulder guard on the left shoulder held by a narrow smoke-grey strap, bare scaled chest and abs, tight fire-red wool breeches, a plain smoke-grey belt with nothing hanging from it, smoke-grey hide forearm wraps, sturdy smoke-grey boots with copper toe caps",
+  "clothingSubtype": "bare-chested with breechclout and forge sleeves",
+  "clothes": "a bare cream-scaled chest and belly, a stiff leather-tan forge sleeve on each arm from wrist to shoulder, joined by one thin tan strap across his back, a snug quench-blue hide breechclout on a plain anvil-grey leather belt with nothing hanging from it, bare thighs, heavy anvil-grey leather work boots to mid-calf",
   "palette": [
    [
-    "fire red",
-    "#d92b1e"
+    "anvil grey",
+    "#5a5d63"
    ],
    [
-    "bright copper",
-    "#cf7a45"
+    "quench blue",
+    "#3a7ca5"
    ],
    [
-    "smoke",
-    "#6d6f76"
+    "leather tan",
+    "#b5835a"
    ]
   ],
-  "kit": "a square-headed forge hammer with a copper-banded handle, and his own bright fire breath",
-  "variant": "forge hammer, fire breath",
-  "work": "Smithing: forges spears and swords for the armoury, heating the iron with his breath",
-  "lowerGarment": "tight fire-red wool breeches"
+  "kit": "a short riveting hammer with a rounded steel head and a coil of freshly linked iron chain",
+  "variant": "riveting hammer",
+  "work": "Smithing: forges and rivets iron chain links for the armoury",
+  "lowerGarment": "a snug quench-blue hide breechclout"
  },
  {
   "kind": "merc",

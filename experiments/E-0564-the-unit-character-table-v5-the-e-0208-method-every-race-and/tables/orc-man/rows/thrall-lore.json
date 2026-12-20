@@ -4,45 +4,46 @@
   "group": "thrall-lore",
   "job": "Lore (top skill of a thrall)",
   "id": "thrall-lore-1",
-  "name": "Orc archive-sentinel thrall",
-  "archetypeFamily": "stoic warrior",
-  "twist": "A silent orc archive sentinel who fetches any scroll instantly and repeats nothing he reads.",
-  "personality": "silent, disciplined, discreet, dependable",
-  "expression": "composed and attentive, lips closed, a level gaze",
-  "face": "an orc face with deep jade skin, a strong square jaw, a straight broad nose and high flat cheekbones; short even tusks; black hair pulled back into one long tight plait; composed dark-gold eyes under straight black brows; clean-shaven",
+  "name": "Orc tavern-keeper thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "A fearsome-looking orc tavern barkeep who growls at the guests and is soft-hearted underneath.",
+  "personality": "gruff, obedient, soft-hearted, protective",
+  "expression": "a low gruff scowl with soft, obedient eyes",
+  "face": "a heavy, rugged adult orc face with deep olive-green skin, a thick jutting brow, a broad squashed nose and a wide square jaw; big jutting tusks, the left one ringed in dull iron; thick black hair in a short rough crest with thick black sideburns and dark stubble; small glowering black eyes; a pale healed burn scar spreading across his right cheek to the jaw",
   "body": "bara",
-  "bodyText": "massive bara build, huge shoulders, a deep heavy chest, sculpted abs and thick forearms, deep jade skin",
-  "mark": "",
+  "bodyText": "huge sculpted muscle, a broad deep chest, flat hard abs and very thick arms, deep olive-green skin",
+  "mark": "face scar: a pale healed burn across his right cheek to the jaw",
   "heightCm": 194,
-  "bulge": "none",
+  "bulge": "large",
   "clothingFamily": "",
-  "clothingSubtype": "straight long robe",
-  "clothes": "a straight oatmeal sackcloth robe falling to the shins, its plain round neck edged in dull wine, wide folded cuffs showing a dull-wine lining, a flat grey cloth belt that draws it in under the broad chest, neat grey patches at the hem, simple rope sandals",
+  "clothingSubtype": "",
+  "clothes": "a tight ale-brown sleeveless sacking jerkin laced shut up the front with tavern-grey cord, cropped at the waist and straining over his chest, thick arms bare; snug tavern-grey wool breeches to the calf on a plain rope belt with nothing hanging from it; feet bare",
   "palette": [
    [
-    "oatmeal",
-    "#c8ba9c"
+    "ale brown",
+    "#7b5a3c"
    ],
    [
-    "flat grey",
-    "#7c7d7f"
+    "tavern grey",
+    "#6e6c69"
    ],
    [
-    "dull wine",
-    "#6b4148"
+    "faded pink",
+    "#c08f92"
    ]
   ],
-  "kit": "an armful of rolled parchment scrolls tied with plain cord",
-  "variant": "rolled scrolls",
-  "work": "Lore: curator, fetching and shelving the scrolls of the archive",
-  "disposition": "Perfectly trained",
-  "before": "A sentinel who guarded a sealed temple archive",
+  "kit": "a heavy wooden ale tankard with iron bands and a folded bar cloth",
+  "variant": "ale tankard and bar cloth",
+  "work": "Lore: keeps the bar, pours ale and tells the old tavern tales",
+  "disposition": "Docile",
+  "before": "A roadside tavern keeper who threw out brawlers",
   "clothesKind": "rags",
-  "ragsCut": "covered",
+  "ragsCut": "fitted",
   "restraintWeight": "middle",
-  "restraint": "A rough-hide cuff on each wrist, the two joined by a light iron chain, and a plain flat iron collar, its front smooth and plain all the way round.",
-  "jobPiece": "an armful of rolled scrolls",
-  "keepsake": ""
+  "restraint": "A rough dark iron cuff locked round each thick ankle, joined by a short chain, and a riveted iron collar round his broad neck, its front smooth and plain all the way round.",
+  "jobPiece": "a wooden ale tankard",
+  "keepsake": "a faded pink ribbon tied round one thick wrist",
+  "lowerGarment": "snug tavern-grey wool breeches to the calf"
  },
  {
   "kind": "thrall",
@@ -184,44 +185,45 @@
   "group": "thrall-lore",
   "job": "Lore (top skill of a thrall)",
   "id": "thrall-lore-5",
-  "name": "Orc rebel-chronicler thrall",
-  "archetypeFamily": "bishop cynic",
-  "twist": "A scathing orc chronicler who trusts no crown and faithfully writes down what farmers suffered.",
-  "personality": "scathing, sceptical, honest, stubborn",
-  "expression": "a dry, crooked smirk under tired, mocking eyes",
-  "face": "a ruggedly handsome orc face with dark olive skin smudged with ink along one cheek, a strong hooked nose, hollow cheeks and heavy brows; long thin tusks; messy shoulder-long charcoal hair and a short charcoal goatee; mocking green eyes with faint shadows beneath",
-  "body": "hunk",
-  "bodyText": "muscular hunk build, broad shoulders, a narrow waist and a strong bare right arm, dark olive skin with ink-stained fingers",
+  "name": "Orc star-reader thrall",
+  "archetypeFamily": "ancient sage",
+  "twist": "A gentle, ancient orc star-reader who keeps the household's sky charts and speaks softly of patience.",
+  "personality": "calm, patient, gentle, wise",
+  "expression": "a faint peaceful smile, eyes half-lowered and calm",
+  "face": "a broad, round, kindly older orc face with aged sage-green skin, full soft cheeks, a wide rounded nose and fine lines at the eyes; worn short tusks; thick white hair gathered in a loose low knot at the nape, clean-shaven; calm pale blue eyes under soft white brows",
+  "body": "bear",
+  "bodyText": "big and heavy, a thick soft-strong belly, broad shoulders and heavy arms, aged sage-green skin",
   "mark": "",
-  "heightCm": 186,
+  "heightCm": 188,
   "bulge": "none",
   "clothingFamily": "",
-  "clothingSubtype": "belted one-sleeved tunic",
-  "clothes": "an olive-drab rough linen tunic to the hip, splashed with ink and belted tight at the waist with black cord, its right sleeve torn away at the shoulder and its left sleeve long and close, dry-parchment patches on the side and elbow, close ink-black trousers frayed at the ankles, bare feet",
+  "clothingSubtype": "",
+  "clothes": "a long loose wool robe gone dull midnight blue, falling to the ankles with wide sleeves, patched in grey wool at the elbows and hem, tied at the waist with a plain rope belt; worn rope sandals",
   "palette": [
    [
-    "olive drab",
-    "#6d6a48"
+    "dull midnight",
+    "#3f4a63"
    ],
    [
-    "ink black",
-    "#2e2f36"
+    "patch grey",
+    "#8c8a84"
    ],
    [
-    "dry parchment",
-    "#cdbb92"
+    "star brass",
+    "#a88d52"
    ]
   ],
-  "kit": "a black crow-feather quill and a squat glass ink bottle",
-  "variant": "quill and ink bottle",
-  "work": "Lore: scribe, copying the household's chronicles and records",
-  "disposition": "Resigned",
-  "before": "A chronicler who recorded the crown's cruelty to farmers",
+  "kit": "a rolled parchment sky chart painted with small stars",
+  "variant": "sky chart",
+  "work": "Lore: copies and keeps the household's sky charts in the library",
+  "disposition": "Serene",
+  "before": "A mountain watchtower star-reader who guided night caravans",
   "clothesKind": "rags",
-  "ragsCut": "fitted",
-  "restraintWeight": "heavy",
-  "restraint": "A riveted dark iron collar, its front smooth and plain all the way round, a heavy iron cuff on each wrist, and an iron shackle on his left ankle with a thick chain fixed to his writing desk.",
-  "jobPiece": "a quill and ink bottle",
-  "keepsake": ""
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a rolled sky chart",
+  "keepsake": "a small brass star disc on a cord at his neck",
+  "lowerGarment": ""
  }
 ]

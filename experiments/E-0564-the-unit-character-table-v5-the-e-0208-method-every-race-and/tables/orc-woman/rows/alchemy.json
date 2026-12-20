@@ -112,36 +112,36 @@
   "group": "alchemy",
   "job": "Alchemy (work skill)",
   "id": "alchemy-4",
-  "name": "Orc pastel candle maker",
-  "archetypeFamily": "airhead",
-  "twist": "A dreamy orc candle maker who pours pretty colours together and smiles at whatever comes out.",
-  "personality": "dreamy, cheerful, kind, carefree",
-  "expression": "a soft open smile, faraway eyes",
-  "face": "light sage green skin, a round-cheeked adult face with a small upturned nose and a rosy tint over the cheeks, a fluffy pastel pink bob curling out at the jaw under a puffed cap, large light green eyes with drooping outer corners, two short blunt tusks, a wide soft mouth",
-  "body": "curvy",
-  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, soft light sage green arms",
+  "name": "Orc perfumer lady",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A proud, elegant orc lady who blends rare perfumes and sells them only to the finest houses.",
+  "personality": "proud, refined, discerning, gracious, aloof",
+  "expression": "cool, faintly amused half-smile, chin lifted",
+  "face": "a sleek, aristocratic adult orc face with deep sage-green skin, a narrow angular shape, sharp high cheekbones, a long fine nose and a pointed chin; cool teal almond eyes with heavy dark lashes under thin straight black brows; full plum-painted lips over small neat white tusks; long pointed ears with tiny teal crystal studs; jet-black hair drawn smoothly back into a sleek high chignon, not a strand loose",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, a long graceful neck and slim arms, deep sage-green skin",
   "mark": "",
-  "heightCm": 168,
-  "clothingFamily": "uniform, plain",
-  "clothingSubtype": "candle maker's smock",
-  "clothes": "a wide knee-length pastel blue smock with full sleeves gathered at the elbow, a waxed pale yellow apron splashed with drips of coloured wax and tied in a big bow behind, a puffed strawberry pink cloth cap, thick cream stockings and round-toed pink leather clogs",
+  "heightCm": 182,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "boned silk sheath gown, halter lace collar",
+  "clothes": "a musk plum silk sheath gown, boned through the bodice and fitted close from chest to ankle, slit at one side to mid-thigh; a high stand collar of jasmine cream lace fastened at the throat as a halter, leaving the shoulders, upper back and arms bare; a thin crystal teal silk cord knotted at the waist, elbow-length jasmine cream lace gloves, slim musk plum heeled shoes",
   "palette": [
    [
-    "wax yellow",
-    "#fbeeb0"
+    "musk plum",
+    "#4b1f3f"
    ],
    [
-    "pastel blue",
-    "#a8c8f5"
+    "jasmine cream",
+    "#f4ecd0"
    ],
    [
-    "strawberry pink",
-    "#f792a5"
+    "crystal teal",
+    "#3aa6a8"
    ]
   ],
-  "kit": "a wooden dipping frame hung with half-finished pastel candles, and two small pots of melted coloured wax",
-  "variant": "candle dipping frame",
-  "work": "Alchemy: melts, tints and scents wax and dips candles in the alchemy workshop"
+  "kit": "a small plum velvet-lined case of cut-crystal perfume flacons with teal glass stoppers, and a slender glass dipping rod",
+  "variant": "cut-crystal perfume flacons",
+  "work": "Alchemy: distils flower oils and blends perfumes in the alchemy workshop"
  },
  {
   "kind": "merc",

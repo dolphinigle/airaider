@@ -153,36 +153,36 @@
   "group": "survival",
   "job": "Survival (work skill)",
   "id": "survival-5",
-  "name": "Elf cave-bear hunter",
-  "archetypeFamily": "wild barbarian",
-  "twist": "A fearless elf who hunts cave bears with a heavy spear and laughs on the trail.",
-  "personality": "fearless, loud, hearty, wild",
-  "expression": "a broad, fierce grin showing his teeth",
-  "face": "a sun-bronzed adult elf face with long pointed ears, sharp high cheekbones, a strong straight nose and a hard, clean-shaven jaw; a long, tangled platinum mane with brown and white feathers tied in; bright ice-blue eyes under thick pale brows",
+  "name": "Elf fur trapper",
+  "archetypeFamily": "scary softie",
+  "twist": "A scarred, glaring elf trapper who growls at hunters and quietly nurses orphaned fox cubs.",
+  "personality": "gruff, wary, protective, gentle with the weak",
+  "expression": "a hard, narrow-eyed glare with a tight frown",
+  "face": "long pointed elf ears, weathered fair skin, a lean angular adult face with sharp cheekbones, a long straight nose and a firm clean-shaven jaw, three healed parallel claw scars across the left cheek, thick dark brows drawn low over storm-grey eyes, dark brown hair shaved short at the sides and left long and tousled on top, falling forward over the brow",
   "body": "hunk",
-  "bodyText": "towering, athletic hunk build with wide shoulders, carved abs and powerful thighs, sun-bronzed skin, three long pale claw scars across the ribs and side",
-  "mark": "body scar: three claw marks across the ribs and side",
-  "heightCm": 192,
+  "bodyText": "tall and broad-shouldered with a defined chest, strong bare arms and a trim waist, weathered fair skin",
+  "mark": "face scar: three healed claw marks across his left cheek",
+  "heightCm": 188,
   "bulge": "none",
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "fur hip wrap, bare-chested",
-  "clothes": "a short, shaggy dark brown bear-pelt hip wrap over close dark hide shorts, a wide belt of bone-white plates, bare chest and arms, war-blue cloth bands around the upper arms, and tall dark hide boots bound with war-blue cord",
+  "clothingFamily": "armored",
+  "clothingSubtype": "sleeveless studded leather armour with fur trim",
+  "clothes": "a sleeveless storm-slate leather cuirass set with rows of small iron studs and buckled tight down one side, a thick lynx-gold fur trim around the collar and over both shoulders, lichen-green stitching along the edges, bare arms with laced rawhide bracers from wrist to elbow, a studded storm-slate leather fauld over fitted dark slate leather trousers, lichen-green cord garters under the knee, soft fur-topped dark slate boots",
   "palette": [
    [
-    "bear brown",
-    "#3f2d24"
+    "storm slate",
+    "#3a3a5c"
    ],
    [
-    "war blue",
-    "#2c5fa0"
+    "lynx gold",
+    "#c99a4a"
    ],
    [
-    "bone white",
-    "#ece2cc"
+    "lichen green",
+    "#8aa060"
    ]
   ],
-  "kit": "a heavy bear spear with a broad steel blade and a crossbar below it",
-  "variant": "bear spear",
-  "work": "Survival: hunts bears and big game for meat and pelts"
+  "kit": "a bearded hand axe and a coil of braided snare cords",
+  "variant": "hand axe and snares",
+  "work": "Survival: sets snares for hares and dresses their hides for the camp"
  }
 ]

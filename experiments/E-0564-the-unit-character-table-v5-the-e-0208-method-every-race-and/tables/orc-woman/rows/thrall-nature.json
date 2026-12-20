@@ -16,7 +16,7 @@
   "heightCm": 180,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a flax-grey sleeveless sackcloth sheath with a straight high neckline, spiral-bound from ribs to knees with slate-blue cord, a frayed bone-coloured hem at mid-calf, bare arms, flat woven straw sandals",
+  "clothes": "a close flax-grey hemp tunic cut short at the upper hip, its slanted wrap front tied snug at one side with slate-blue tapes, ragged short sleeves and a frayed neck; narrow bone-coloured linen leggings mended at the knees and bound below them with slate-blue strips, bare calves, flat woven straw sandals",
   "palette": [
    [
     "flax grey",
@@ -136,44 +136,44 @@
   "group": "thrall-nature",
   "job": "Nature (top skill of a thrall)",
   "id": "thrall-nature-4",
-  "name": "Orc olive-orchard keeper thrall",
-  "archetypeFamily": "onee-san",
-  "twist": "A warm, teasing orc olive orchard keeper who settles the whole field crew with one smile.",
-  "personality": "warm, teasing, capable, unhurried",
-  "expression": "a knowing, relaxed smile, one brow raised",
-  "face": "a mature adult orc woman's face with deep olive skin, strong rounded cheekbones, an elegant arched nose and full lips; bright green eyes with soft laugh lines; two smooth medium tusks; plum-black hair in a thick braid over one shoulder, a few loose strands at the brow",
+  "name": "Orc village harvest-queen thrall",
+  "archetypeFamily": "idol / diva",
+  "twist": "A beaming orc, once a village harvest queen, who still leads the field songs with pride.",
+  "personality": "cheerful, proud, warm, sociable, resilient",
+  "expression": "a broad, proud smile with deep dimples and shining eyes",
+  "face": "a sunny adult orc face with fresh spring-green skin, a soft round face with full apple cheeks and deep dimples, a short rounded nose and a wide smiling mouth, two small neat white lower tusks, warm brown eyes under soft honey brows, long pointed ears, and long honey-blonde hair woven into one thick crown braid round the head, a few loose wisps at the nape",
   "body": "voluptuous",
-  "bodyText": "tall and full-figured, a very full bust, wide hips, soft strong thighs, firm shoulders, deep olive skin",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, rounded field-worker's arms and bare shoulders, fresh spring-green skin",
   "mark": "",
-  "heightCm": 186,
+  "heightCm": 174,
   "clothingFamily": "revealing",
-  "clothingSubtype": "off-the-shoulder dress with a hitched skirt",
-  "clothes": "a faded olive-green linen harvest dress with a wide square neckline that shows cleavage, worn off both bare shoulders, short cream sleeves gone soft with washing, a scuffed worn-plum cloth girdle at the waist, the patched full skirt hitched up over one knee, old rope-soled sandals",
+  "clothingSubtype": "an off-the-shoulder dress with a laced bodice",
+  "clothes": "a faded poppy-red harvest-fair dress worn off both shoulders, a firm wheat-gold laced bodice holding the bust, short puffed sleeves slipping down the upper arms, a full knee-length poppy skirt with two frayed, wheat-edged flounces, patched at one hip, bare calves and scuffed brown ankle boots; shoulders, collarbones and arms bare",
   "palette": [
    [
-    "faded olive",
-    "#7f7d4a"
+    "faded poppy",
+    "#b55e4a"
    ],
    [
-    "cream",
-    "#dccfae"
+    "wheat gold",
+    "#c9a75a"
    ],
    [
-    "worn plum",
-    "#6f4658"
+    "cornflower",
+    "#6a80ad"
    ]
   ],
-  "kit": "a shoulder-high wooden olive rake with a wide comb of smooth teeth",
-  "variant": "olive rake",
-  "work": "Nature: prunes the orchard trees and brings in the fruit on the farm",
-  "disposition": "Unruffled",
-  "before": "The keeper of a big family olive orchard",
+  "kit": "a wicker basket of ripe yellow pears",
+  "variant": "pear basket",
+  "work": "Nature: picking fruit in the farm's orchard",
+  "disposition": "Cheerful survivor",
+  "before": "A farming village's harvest queen and festival singer",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "light",
-  "restraint": "A broad flat iron collar closed with rivets, its front smooth and plain all the way round.",
-  "jobPiece": "a long olive rake",
-  "keepsake": ""
+  "restraint": "A single rough dark iron fetter is locked round her left ankle, with no chain on it.",
+  "jobPiece": "a wicker basket of ripe pears",
+  "keepsake": "a faded cornflower-blue ribbon from her harvest crown, tied at the end of her braid"
  },
  {
   "kind": "thrall",

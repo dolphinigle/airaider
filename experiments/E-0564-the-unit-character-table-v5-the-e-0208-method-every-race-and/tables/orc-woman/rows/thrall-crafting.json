@@ -92,44 +92,44 @@
   "group": "thrall-crafting",
   "job": "Crafting (top skill of a thrall)",
   "id": "thrall-crafting-3",
-  "name": "Orc loom builder thrall",
-  "archetypeFamily": "otaku / NEET",
-  "twist": "A shut-in orc loom builder who adores clever wooden parts and hides from noisy visitors.",
-  "personality": "shy, clever, absorbed, gentle",
-  "expression": "bashful sidelong look, faint blush, small uncertain smile",
-  "face": "an adult orc woman's soft oval face with pale olive-green skin, a rounded nose, full cheeks with a faint blush, two very small blunt tusks, pointed ears, large brown eyes magnified behind round wire spectacles, long untidy teal waves with a heavy fringe down to the brows",
+  "name": "Orc foot-soldier thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A quiet orc veteran who carves wooden bowls and spoons and keeps her old battles to herself.",
+  "personality": "quiet, steady, private, patient, kind",
+  "expression": "a quiet, faraway look with a faint tired smile",
+  "face": "a soft, handsome adult orc face with dark pine-green skin, a broad heart shape with a small dimpled chin, a broad straight nose, full lips pressed gently closed, two medium ivory tusks, long pointed ears, low straight dark brows, tired hazel eyes with faint shadows beneath, and shoulder-length ash-brown hair in loose waves tucked behind her ears",
   "body": "voluptuous",
-  "bodyText": "a very full bust, wide hips and soft strong thighs, rounded shoulders, clever long-fingered hands, pale olive-green skin",
-  "mark": "",
-  "heightCm": 171,
-  "clothingFamily": "",
-  "clothingSubtype": "oversized patchwork robe",
-  "clothes": "an oversized dusty-teal house robe pieced with patch-brown and faded-cream squares, closed high across the front and tied with a soft brown cloth belt, deep sagging pockets at both sides, long sleeves rolled into thick cream cuffs, a frayed shin-length hem over worn felt slippers",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, rounded strong forearms, dark pine-green skin, a long pale healed sword scar down her right forearm",
+  "mark": "body scar: a long pale healed sword scar down her right forearm",
+  "heightCm": 176,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "a tunic dress with a laced cleavage window and a side slit",
+  "clothes": "a faded army-blue wool tunic dress to the knee, cut close and laced low at the neck with worn khaki cord over the edge of a tin-grey linen undershift, slit up one side to mid-thigh, sleeves cut off at the elbow and frayed, a khaki patch at one hip, a plain hide belt with a dull tin buckle, worn khaki wool stockings and scuffed army boots; the neckline, forearms and one thigh show",
   "palette": [
    [
-    "dusty teal",
-    "#5f7f80"
+    "faded army blue",
+    "#55657a"
    ],
    [
-    "patch brown",
-    "#8a6a50"
+    "worn khaki",
+    "#a39874"
    ],
    [
-    "faded cream",
-    "#d6c9aa"
+    "tin",
+    "#9b9a93"
    ]
   ],
-  "kit": "a smooth, boat-shaped wooden loom shuttle wound with cream thread",
-  "variant": "loom shuttle",
-  "work": "Crafting: carves shuttles, pegs and frames and builds looms in the workshop",
-  "disposition": "Shy",
-  "before": "A reclusive loom builder for a weaving town",
-  "clothesKind": "rags",
-  "ragsCut": "covered",
+  "kit": "a half-carved wooden bowl and a curved steel gouge",
+  "variant": "bowl and gouge",
+  "work": "Crafting: carving wooden bowls and spoons in the workshop",
+  "disposition": "Enduring",
+  "before": "A foot soldier who carved spoons around the campfire",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
   "restraintWeight": "very light",
-  "restraint": "A thin rawhide cord collar sits loosely round her neck, knotted at the back, its front smooth and plain.",
-  "jobPiece": "a wooden loom shuttle",
-  "keepsake": "her old round wire spectacles"
+  "restraint": "A short rough hemp cord is knotted snugly round her right wrist.",
+  "jobPiece": "a half-carved wooden bowl",
+  "keepsake": "a small dented plain tin regimental badge"
  },
  {
   "kind": "thrall",

@@ -49,91 +49,92 @@
   "group": "thrall-cooking",
   "job": "Cooking (top skill of a thrall)",
   "id": "thrall-cooking-2",
-  "name": "Orc pastry-cook thrall",
-  "archetypeFamily": "foodie",
-  "twist": "A round, happy orc pastry cook who loves the warm kitchen and tastes everything twice.",
-  "personality": "cheerful, contented, friendly, food-loving",
-  "expression": "a wide, contented smile with rosy cheeks",
-  "face": "light pistachio-green skin, a round handsome adult face with full cheeks and a short broad nose, tiny tusks, fluffy ginger hair spilling from under a soft cap, short ginger sideburns, pointed ears, cheerful green eyes",
-  "body": "chubby",
-  "bodyText": "short and round with a big soft belly, full cheeks, soft heavy arms, little visible muscle, light pistachio-green skin",
+  "name": "Orc bread-baker thrall",
+  "archetypeFamily": "hero worshipper",
+  "twist": "An eager orc bread baker who copies his famous old master's every move and proudly bakes his recipes.",
+  "personality": "eager, proud, devoted, earnest",
+  "expression": "a bright, eager smile, eyes shining",
+  "face": "a fresh, handsome adult orc face with bright jade-green skin, a straight short nose, round cheeks with a light dusting of flour and a clean-shaven firm chin; small neat ivory tusks; dark brown curly hair cropped short with a loose fringe falling over the brow; wide eager hazel eyes under soft straight brows",
+  "body": "hunk",
+  "bodyText": "broad shoulders, firm chest and defined abs, strong forearms, bright jade-green skin dusted with flour",
   "mark": "",
-  "heightCm": 174,
+  "heightCm": 184,
   "bulge": "none",
-  "clothingFamily": "uniform, plain",
-  "clothingSubtype": "baker's coat",
-  "clothes": "a roomy faded-apricot double-breasted baker's coat, patched at the elbows, with jam-red stains on the rolled sleeves, loose worn cream trousers, a soft flat cream cap, scuffed cloth shoes",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a flour-dusted undyed sackcloth vest with no sleeves, hanging open over his bare chest and abs, a short crust-brown linen baker's apron tied low at the hips to mid-thigh, loose patched oatmeal trousers rolled to the calf, worn crust-brown cloth shoes, arms bare",
   "palette": [
    [
-    "faded apricot",
-    "#d0a077"
+    "flour white",
+    "#ddd6c6"
    ],
    [
-    "cream",
-    "#ded2b6"
+    "crust brown",
+    "#8a5a3a"
    ],
    [
-    "jam red",
-    "#8e4448"
+    "faded red",
+    "#a5534a"
    ]
   ],
-  "kit": "a wide earthenware mixing bowl with a wooden spoon in it",
-  "variant": "mixing bowl",
-  "work": "Cooking: bakes pies, tarts and sweet buns in the kitchen",
-  "disposition": "Content in slavery",
-  "before": "A pastry cook in a busy market-town bakery",
-  "clothesKind": "worn-out",
-  "ragsCut": "",
+  "kit": "a long wooden bread peel with a broad flat blade",
+  "variant": "bread peel",
+  "work": "Cooking: kneads and bakes the mess hall's daily bread",
+  "disposition": "Devoted",
+  "before": "An apprentice to a famous town bread master",
+  "clothesKind": "rags",
+  "ragsCut": "open",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "a wide earthenware mixing bowl held in one arm",
-  "keepsake": "an old copper cookie cutter on a string round his neck"
+  "jobPiece": "a long wooden bread peel",
+  "keepsake": "a faded red neckerchief knotted at his throat, like his old master's",
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",
   "group": "thrall-cooking",
   "job": "Cooking (top skill of a thrall)",
   "id": "thrall-cooking-3",
-  "name": "Orc spit-roaster thrall",
-  "archetypeFamily": "scary softie",
-  "twist": "A frightful-looking orc spit-roast cook who snarls at everyone and secretly feeds the hungriest first.",
-  "personality": "gruff, menacing, protective, secretly kind",
-  "expression": "a fierce, low-browed glare with bared tusks",
-  "face": "dark bottle-green skin, a heavy rugged adult face with a strong brow and a broad crooked nose, jagged large tusks, a bald crown, a long black moustache in two thick braids, pointed ears, fierce orange eyes",
-  "body": "bear",
-  "bodyText": "big and burly, a heavy bare chest, a thick solid belly, massive shoulders and forearms, powerful thighs, dark bottle-green skin",
+  "name": "Orc chowder-cook thrall",
+  "archetypeFamily": "daddy",
+  "twist": "A warm, fatherly orc fishing-village chowder cook who keeps the kitchen calm and everyone fed.",
+  "personality": "warm, patient, steady, fatherly",
+  "expression": "a calm, tired warm smile, eyes crinkled",
+  "face": "a broad, ruggedly handsome middle-aged orc face with weathered olive-green skin, a wide flat nose, deep laugh lines and wind-creased cheeks; broad short tusks; thick salt-and-pepper black hair tied in a short low tail and a full salt-and-pepper beard; warm brown eyes under heavy greying brows",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy chest and thick arms, weathered olive-green skin",
   "mark": "",
   "heightCm": 189,
-  "bulge": "large",
+  "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a fitted grease-brown hide loincloth, a thick soot-dark cord belt with nothing hanging from it, faded-madder rags wrapped round both forearms, bare chest, belly and legs, bare feet",
+  "clothes": "a long patched sail-grey linen smock falling to the knee, straining over his chest and round belly, sleeves rolled above thick forearms, a stained oat-coloured apron tied over it, bare calves and rough rope-soled sandals",
   "palette": [
    [
-    "grease brown",
-    "#4e3a2c"
+    "sail grey",
+    "#8d918f"
    ],
    [
-    "soot",
-    "#35312e"
+    "oat",
+    "#c4b38e"
    ],
    [
-    "faded madder",
-    "#8d4a40"
+    "harbour blue",
+    "#5c7590"
    ]
   ],
-  "kit": "a long two-pronged iron roasting fork",
-  "variant": "iron roasting fork",
-  "work": "Cooking: turns and bastes the spit roasts in the kitchen",
-  "disposition": "Menacing",
-  "before": "A spit-roast cook at a rough roadside inn",
+  "kit": "a wooden board stacked with cleaned fish",
+  "variant": "fish board",
+  "work": "Cooking: cooks fish chowder and stew for the mess hall",
+  "disposition": "Enduring",
+  "before": "A fishing-village cook who fed the boat crews",
   "clothesKind": "rags",
-  "ragsCut": "bare",
+  "ragsCut": "covered",
   "restraintWeight": "heavy",
-  "restraint": "Thick rope is wrapped in several coils round his bare chest and upper arms, the muscle swelling between the coils, his forearms left free, with a rough dark iron cuff on his left wrist and another on his right wrist, not joined.",
-  "jobPiece": "a long two-pronged iron roasting fork",
-  "keepsake": "",
-  "lowerGarment": "a fitted grease-brown hide loincloth"
+  "restraint": "A rough dark iron chain loops round each of his broad shoulders and through each armpit to an iron ring between his shoulder blades, a hinged iron collar closes round his thick neck, its front smooth and plain all the way round, a rough dark iron cuff bites into his left wrist and another into his right wrist.",
+  "jobPiece": "a wooden board stacked with cleaned fish",
+  "keepsake": "a faded blue knitted fisherman's cap",
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",

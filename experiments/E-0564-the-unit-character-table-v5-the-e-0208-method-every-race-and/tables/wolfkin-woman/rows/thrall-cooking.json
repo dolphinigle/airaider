@@ -4,44 +4,44 @@
   "group": "thrall-cooking",
   "job": "Cooking (top skill of a thrall)",
   "id": "thrall-cooking-1",
-  "name": "Wolfkin soup-house keeper thrall",
-  "archetypeFamily": "onee-san",
-  "twist": "A calm, teasing wolfkin soup-house keeper who fills every bowl and settles every quarrel.",
-  "personality": "calm, teasing, motherly, unshakable",
-  "expression": "a slow, knowing smile with relaxed, half-lowered eyes",
-  "face": "smooth olive skin, a soft oval adult face with full lips and a gently rounded chin; long dark-brown waves falling over one shoulder; tall dark-brown wolf ears with lighter brown inner fur; warm amber eyes under thick, calm brows",
-  "body": "voluptuous",
-  "bodyText": "olive skin, a very full bust, a soft waist, wide hips and soft strong thighs, rounded arms firm from lifting soup pots, a heavy dark-brown wolf tail",
-  "mark": "",
-  "heightCm": 172,
+  "name": "Wolfkin army mess-cook thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grim, steady wolfkin, once an army mess cook, who keeps the stewpot full and asks for nothing.",
+  "personality": "grim, steady, patient, quietly caring",
+  "expression": "a tired, level look with her mouth set firm",
+  "face": "a broad, handsome adult face with fair skin flushed ruddy across the cheeks and nose, a short straight nose, a firm full mouth and faint lines at the corners of the eyes; tired grey-green eyes under straight auburn brows; dark auburn hair in a low practical bun at the nape with loose strands falling by the temples; russet wolf ears with darker tips, half of the left ear gone",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and strong forearms, fair ruddy skin; a russet wolf tail with a darker tip",
+  "mark": "half ear: half of her left wolf ear gone",
+  "heightCm": 169,
   "clothingFamily": "uniform, plain",
-  "clothingSubtype": "cook's kitchen dress",
-  "clothes": "a worn-out, faded leek-green kitchen dress, calf-length and softly gathered, with a rounded linen-white yoke, elbow-length sleeves with turned-up white cuffs, a long linen-white apron with straps crossed at the back, broth-stained and patched in faded carrot cloth at the hem, flat scuffed brown shoes",
+  "clothingSubtype": "army cook's coat",
+  "clothes": "a faded field-blue army cook's coat to the knee, double-breasted with dull old-brass buttons, worn loose and open at the collar with the sleeves rolled to the elbow, over a collarless kitchen-linen shirt; a long stained linen apron tied at the waist, its hem frayed; loose field-blue trousers patched at one knee, tucked into scuffed hide boots",
   "palette": [
    [
-    "faded leek green",
-    "#8b9c74"
+    "faded field blue",
+    "#5d6f86"
    ],
    [
-    "linen white",
-    "#ddd5c0"
+    "kitchen linen",
+    "#d6cdb8"
    ],
    [
-    "carrot",
-    "#c47a3e"
+    "old brass",
+    "#a88a4f"
    ]
   ],
-  "kit": "a long-handled wooden soup ladle with a deep bowl",
-  "variant": "long soup ladle",
-  "work": "Cooking: simmers the soups and stews and serves them in the mess hall",
-  "disposition": "Unruffled",
-  "before": "The keeper of a busy crossroads soup house",
+  "kit": "a big iron stew ladle with a long hooked handle",
+  "variant": "stew ladle",
+  "work": "Cooking: keeps the mess hall's stewpots going",
+  "disposition": "Enduring",
+  "before": "An army mess cook who fed a regiment through a long war",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "very light",
-  "restraint": "A plain rope belt is knotted round her waist over the apron, with one small blank wooden tag hanging at her side.",
-  "jobPiece": "a long soup ladle",
-  "keepsake": ""
+  "restraint": "a thin rawhide cord collar tied snug at her throat, plain and without a ring",
+  "jobPiece": "iron stew ladle",
+  "keepsake": "a dented brass regimental button on a cord round her neck"
  },
  {
   "kind": "thrall",

@@ -116,36 +116,36 @@
   "group": "bow",
   "job": "Bow (Ranged fighting style)",
   "id": "bow-4",
-  "name": "Dragonkin greatbow archer",
-  "archetypeFamily": "gentle giant",
-  "twist": "A towering, shy dragonkin who shoots an iron-tipped greatbow braced against his foot.",
-  "personality": "shy, gentle, patient, kind",
-  "expression": "a small, bashful smile, eyes slightly lowered",
-  "face": "a broad, gentle adult dragon's face with a wide, rounded snout and heavy jaw, matt terracotta scales and a cream muzzle underside and throat; big rounded horns sweeping back from his brow; soft, heavy brow ridges and a faint blush over the cheek scales; no head hair: smooth scales over his crown between the horns; bashful green eyes",
-  "body": "bara",
-  "bodyText": "towering bara build with enormous shoulders, a huge chest, sculpted abs and very thick arms; matt terracotta scales, cream chest and belly, a long, heavy tail",
+  "name": "Dragonkin easygoing horn archer",
+  "archetypeFamily": "lazy slacker",
+  "twist": "A lazy, easygoing dragonkin archer who shoots a light horn bow and rarely bothers to stand up.",
+  "personality": "lazy, easygoing, good-natured, quietly sharp-eyed",
+  "expression": "a drowsy, lopsided half-smile under heavy lids",
+  "face": "a handsome adult dragon's face with a long, gently tapered snout, glossy sandy-gold scales and a cream lower jaw and throat, short rounded horns set low behind the brow, small smooth cheek frills, a relaxed jaw with one small fang showing at the corner; untidy honey-brown hair growing from his crown and gathered in a loose low tail behind the horns, a few strands falling across his brow; heavy-lidded warm amber eyes with slit pupils",
+  "body": "hunk",
+  "bodyText": "tall, easy hunk build, broad shoulders, long strong arms, a firm flat stomach, glossy sandy-gold scales all over, smooth cream-scaled chest and belly, a long relaxed tail",
   "mark": "",
-  "heightCm": 200,
+  "heightCm": 186,
   "bulge": "none",
-  "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "fitted quilted doublet, one sleeve",
-  "clothes": "a wine-brown quilted archer's doublet buttoned to the neck and tight over his chest and waist, one full puffed sleeve in wine brown slashed with leaf green, the other arm bare from the shoulder to a wide leaf-green leather bracer; close sand-tan hose and soft, folded leaf-green boots",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "hooded hunting coat",
+  "clothes": "a long dusty-rose wool hunting coat reaching to the calves, its deep hood pushed back off the head, wide loose sleeves rolled to the forearm, the front loosely wrapped and tied with a broad honey-mustard cloth sash at the waist; loose deep-teal wool breeches gathered at the ankle; a honey-mustard hide arm guard on the left forearm; soft teal hide boots",
   "palette": [
    [
-    "wine brown",
-    "#6f3034"
+    "dusty rose",
+    "#c07f8a"
    ],
    [
-    "sand tan",
-    "#bb8a58"
+    "honey mustard",
+    "#cf9e2c"
    ],
    [
-    "leaf shade",
-    "#49693b"
+    "deep teal",
+    "#1e4d52"
    ]
   ],
-  "kit": "an enormous dark wood greatbow with iron-capped tips and an iron foot brace at the grip, and a large hip quiver of thick, spear-like arrows",
-  "variant": "foot-braced greatbow",
-  "work": "nature: prunes the farm's apple trees and picks the fruit"
+  "kit": "a light, short recurved horn bow with a honey-mustard wrapped grip, and a teal hide hip quiver of rose-fletched arrows",
+  "variant": "light horn bow",
+  "work": "Lore: keeps the company's map room, cataloguing and copying the route maps"
  }
 ]

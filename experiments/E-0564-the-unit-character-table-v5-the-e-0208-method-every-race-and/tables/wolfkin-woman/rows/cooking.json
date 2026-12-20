@@ -148,35 +148,35 @@
   "group": "cooking",
   "job": "Cooking (work skill)",
   "id": "cooking-5",
-  "name": "Wolfkin stew-cauldron keeper",
-  "archetypeFamily": "gentle giant",
-  "twist": "A huge, kindly wolfkin who minds the great stew cauldron and makes sure nobody leaves cold.",
-  "personality": "kind, patient, steady, protective",
-  "expression": "a warm, unhurried smile, soft crinkled eyes",
-  "face": "light brown skin with rosy cheeks, a broad, lovely adult face with a round chin, full cheeks, a wide soft nose and generous lips; warm brown eyes; wavy caramel hair in a big loose bun with strands falling at her temples; large, rounded caramel wolf ears",
-  "body": "thick",
-  "bodyText": "very tall, heavy-set and soft, broad shoulders, big strong arms, a full bust, a round belly, broad hips and thighs; light brown skin; a huge, bushy caramel wolf tail",
+  "name": "Wolfkin smokehouse pit-master",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A slow, easy-going wolfkin pit-master who smokes meat all day and never hurries a fire.",
+  "personality": "easy-going, patient, warm, unhurried",
+  "expression": "a lazy, contented half-smile under heavy lids",
+  "face": "a broad, full adult face with deep brown skin, wide high cheekbones, a soft rounded nose, full lips with a small beauty mark beside the mouth and gently sloping brows; heavy-lidded warm gold eyes with thick dark lashes; thick springy honey-blonde curls piled high in a loose, lopsided bun with a few curls loose at the temples; tall sandy-tan wolf ears, relaxed and slightly turned out",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and soft strong arms; deep brown skin; a thick, bushy sandy-tan wolf tail",
   "mark": "",
-  "heightCm": 180,
-  "clothingFamily": "uniform, plain",
-  "clothingSubtype": "mess cook's smock",
-  "clothes": "a roomy crockery-blue linen mess cook's smock to the knee with very wide sleeves turned back to the elbow, a broad mustard apron with deep pockets, a chunky tomato-red knitted wrap crossed over the shoulders and tucked into the apron, loose dark blue trousers and big rounded leather clogs",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sleeveless wrap dress with deep V and thigh slit",
+  "clothes": "a sleeveless ember-peach linen wrap-front kitchen dress crossed in a deep V to the waist and fastened with a wide smoke-blue cloth sash, bare shoulders and arms, the calf-length skirt slit to mid-thigh on one side, a heavy hickory-brown leather half-apron tied low over the skirt, smoke-blue headband under the bun, low brown leather boots",
   "palette": [
    [
-    "crockery blue",
-    "#507396"
+    "hickory",
+    "#6b4329"
    ],
    [
-    "mustard",
-    "#cda03c"
+    "ember peach",
+    "#f2a07b"
    ],
    [
-    "tomato",
-    "#cd4b37"
+    "smoke blue",
+    "#7a8ea3"
    ]
   ],
-  "kit": "a great black iron stew cauldron with ring handles and a giant long-handled ladle",
-  "variant": "cauldron, giant ladle",
-  "work": "Cooking: keeps the great stew cauldron and fills the bowls in the mess hall"
+  "kit": "a long two-tined iron basting fork and a lidded black iron smoke pot with thin curls of hickory smoke rising from its vents",
+  "variant": "basting fork and smoke pot",
+  "work": "Cooking: smokes and slow-roasts the meat for the mess hall"
  }
 ]

@@ -4,72 +4,72 @@
   "group": "two-handed-heavy",
   "job": "Two-handed heavy (Melee fighting style)",
   "id": "two-handed-heavy-1",
-  "name": "Wolfkin greatsword vanguard",
-  "archetypeFamily": "genki",
-  "twist": "A cheerful wolfkin who fights with a greatsword as big as herself and a fearless smile.",
-  "personality": "cheerful, tireless, brave, friendly",
-  "expression": "a wide, fearless smile with bright eyes",
-  "face": "golden tan skin, an adult heart-shaped face with full cheeks and a short straight nose, shining gold eyes under thick lively brows, a small fang in her smile, fluffy orange-brown hair in a short high tail with loose bangs, upright orange-brown wolf ears with pale inner fur",
-  "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, strong thighs, smooth golden tan skin, a bushy orange-brown wolf tail",
+  "name": "Wolfkin winter axe sergeant",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool, unflinching wolfkin axe sergeant of a winter regiment who swings a broad bearded great axe.",
+  "personality": "cool, steady, disciplined, quietly protective",
+  "expression": "a level, unblinking gaze with a closed, calm mouth",
+  "face": "a strong adult face with fair, faintly wind-pinked skin, a firm squared jaw, a straight nose and straight pale brows; long straight platinum-blonde hair tied in a low tail with black cord, a side-swept fringe across the brow; upright pale silver-grey wolf ears; clear ice-blue eyes",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle with firm shoulders, strong arms and strong thighs; fair skin; a thick pale silver-grey wolf tail",
   "mark": "",
-  "heightCm": 166,
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "cropped chest guard with a short skirt over shorts",
-  "clothes": "a cropped spring-green padded leather chest guard edged with fox-orange fur, bare shoulders and midriff, a short deep-blue pleated skirt over fitted deep-blue shorts, a fox-orange cloth sash knotted at one hip, spring-green leather bracers, sturdy deep-blue knee boots with orange fur cuffs, bare thighs",
+  "heightCm": 178,
+  "clothingFamily": "military",
+  "clothingSubtype": "winter regiment greatcoat, fitted",
+  "clothes": "a calf-length ash-grey wool regimental greatcoat cut close at the waist, double-breasted with ice-teal facings and dark buttons, a thick white fur collar and fur cuffs, the skirts split at the back; two black leather belts crossed over the chest; a short grey fur cap with a plain ice-teal badge; fitted black breeches, black gauntlets and tall black boots",
   "palette": [
    [
-    "spring green",
-    "#5fc85a"
+    "ash grey",
+    "#9a9da3"
    ],
    [
-    "fox orange",
-    "#f08737"
+    "black",
+    "#1e1e22"
    ],
    [
-    "deep blue",
-    "#2d4196"
+    "ice teal",
+    "#7fc8c9"
    ]
   ],
-  "kit": "a huge slab greatsword as tall as she is, with a broad plain steel blade and a long grip wrapped in orange cord",
-  "variant": "slab greatsword",
-  "work": "animal handling: feeds and grooms the company's pack mules"
+  "kit": "a broad bearded great axe with a black-iron head and a long ash haft bound in black leather",
+  "variant": "bearded great axe",
+  "work": "Athletics: splits and stacks firewood in the Work Yard"
  },
  {
   "kind": "merc",
   "group": "two-handed-heavy",
   "job": "Two-handed heavy (Melee fighting style)",
   "id": "two-handed-heavy-2",
-  "name": "Wolfkin great-axe duchess",
-  "archetypeFamily": "ojou-sama",
-  "twist": "A proud wolfkin duchess who swings a gilded great axe and expects the enemy to make room.",
-  "personality": "proud, commanding, refined, fearless",
-  "expression": "a haughty, satisfied smile with her chin raised",
-  "face": "flawless porcelain skin, an elegant adult oval face with high cheekbones and a slim straight nose, imperious crimson eyes with long lashes, fine arched brows, full rose lips, long blonde drill curls falling past her chest, tall golden wolf ears with small gold earrings",
-  "body": "voluptuous",
-  "bodyText": "a statuesque figure with a very full bust, a defined waist, wide hips and soft strong thighs, smooth porcelain shoulders, a long, well-brushed golden wolf tail",
+  "name": "Wolfkin great-flail fighter",
+  "archetypeFamily": "dandere",
+  "twist": "A shy, quiet wolfkin who swings a great flail with ease and blushes whenever someone thanks her.",
+  "personality": "shy, quiet, gentle, strong, loyal",
+  "expression": "lowered eyes peeking through her bangs and a faint blush",
+  "face": "a soft round adult face with dusky brown skin, full cheeks, a broad soft nose and full lips; long dark plum hair falling past the shoulders with heavy bangs low over the eyes; dark brown wolf ears tilted shyly back; warm amber eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and strong arms; dusky brown skin; a full dark brown wolf tail",
   "mark": "",
-  "heightCm": 173,
-  "clothingFamily": "armored",
-  "clothingSubtype": "ornate sculpted plate with bare shoulders",
-  "clothes": "a sculpted plum-enamelled breastplate with engraved gold edging and a high gold collar, bare shoulders and upper arms, plum plate gauntlets to the elbow, gold-edged hip plates over a short plum armoured skirt, plum plate leg armour to mid-thigh, a long turquoise silk train flowing from the back of her waist",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "mail two-piece under a half-cape",
+  "clothes": "a wild-rose wool hooded half-cape reaching the elbows; a fine riveted mail bra top on smoked-leather straps, bare midriff; a short mail skirt over snug smoked-leather shorts; dusty-sage cloth wraps on the forearms; smoked-leather knee boots",
   "palette": [
    [
-    "enamel plum",
-    "#732d5f"
+    "wild rose",
+    "#d65a7a"
    ],
    [
-    "gold",
-    "#e1b446"
+    "smoked leather",
+    "#4f3a33"
    ],
    [
-    "turquoise",
-    "#3cbebe"
+    "dusty sage",
+    "#9fb29a"
    ]
   ],
-  "kit": "a gilded double-bitted great axe with engraved crescent blades and a long plum-lacquered haft",
-  "variant": "double-bitted great axe",
-  "work": "negotiation: brokers the company's contracts with noble houses"
+  "kit": "a twin-headed great flail: two studded iron balls on short chains from a long iron-banded oak haft",
+  "variant": "twin-headed great flail",
+  "work": "Crafting: twists and splices rope in the workshop"
  },
  {
   "kind": "merc",

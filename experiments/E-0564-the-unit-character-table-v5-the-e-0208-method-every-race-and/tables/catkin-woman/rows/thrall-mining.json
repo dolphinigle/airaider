@@ -4,43 +4,43 @@
   "group": "thrall-mining",
   "job": "Mining (top skill of a thrall)",
   "id": "thrall-mining-1",
-  "name": "Catkin salt-pit convict thrall",
-  "archetypeFamily": "delinquent",
-  "twist": "A savage catkin convict who breaks salt rock in the deep pits and bows to no guard.",
-  "personality": "savage, proud, fearless, quick to anger",
-  "expression": "a fierce glare with a baring, broken-fanged snarl",
-  "face": "a striking adult face with deep tan skin, black hair in a ragged shoulder-length shag with choppy bangs, rounded black panther ears, burning orange slit-pupilled eyes under heavy dark brows, sharp cheekbones, a full mouth and one broken upper fang",
+  "name": "Catkin coal-hewer thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "A glowering catkin coal hewer who frightens the guards and quietly carries the weakest workers' loads.",
+  "personality": "intimidating, gruff, silent, protective, quietly kind",
+  "expression": "a deep, threatening frown with a hard, unblinking stare",
+  "face": "a strong, handsome adult face with dark olive-brown skin smudged with coal dust, broad high cheekbones, a straight strong nose and a full, set mouth; stormy grey slit-pupilled eyes under heavy dark brows drawn into a deep frown; heavy straight black hair cut bluntly at the jaw with a thick fringe over the brow; grey-and-black striped cat ears laid slightly back",
   "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm working arms and a taut midriff, deep tan skin, a thick black panther tail",
-  "mark": "fang or ear: one broken upper fang",
-  "heightCm": 171,
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips and strong working arms, dark olive-brown skin smudged with coal dust on the forearms and calves; a long grey-and-black striped tail",
+  "mark": "",
+  "heightCm": 176,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a ragged poncho-top cut from a salt-grey sack, with a rough slit neckline and frayed points falling just below the ribs, tied close at both sides with raw hide thongs; bare arms, flanks and midriff; a knee-length wrap of stiff raw hide, salt-crusted along its jagged hem and knotted at one side with a dull crimson rag, open there to the upper thigh over short grey breeches; bare feet",
+  "clothes": "a long soot-grey sackcloth smock falling to the shins, its hood hanging down her back, the sleeves patched in coal-dust brown cloth and pushed to the elbows, cinched at the waist with a faded mustard rope belt, and worn cloth-wrapped boots; only her forearms and face bare",
   "palette": [
    [
-    "salt grey",
-    "#a9a6a0"
+    "soot grey",
+    "#57565a"
    ],
    [
-    "raw hide",
-    "#8a6747"
+    "coal-dust brown",
+    "#4f4239"
    ],
    [
-    "dull crimson",
-    "#7f3535"
+    "faded mustard",
+    "#b49548"
    ]
   ],
-  "kit": "a short-handled iron pickaxe with a chipped head and a cord-wrapped grip",
-  "variant": "short-handled pickaxe",
-  "work": "Mining: breaks rock salt out of the deep pit walls",
-  "disposition": "Violent",
-  "before": "A street gang fighter sentenced to hard labour",
+  "kit": "a heavy iron coal pick with a worn ash-wood haft",
+  "variant": "coal pick",
+  "work": "Mining: hews coal from the coal face",
+  "disposition": "Menacing",
+  "before": "A coal hewer who led the deep night shift",
   "clothesKind": "rags",
-  "ragsCut": "bare",
+  "ragsCut": "covered",
   "restraintWeight": "heavy",
-  "restraint": "A rough dark iron chain loops over the sackcloth round each shoulder and through each armpit to a ring between her shoulder blades, pulled taut to frame her shoulders, with a thick weighted iron collar, its front smooth and plain all the way round, and iron fetters joined by a short chain on both ankles.",
-  "jobPiece": "short-handled pickaxe",
+  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit to a ring between her shoulder blades, a rough iron manacle locks round her left wrist and another round her right wrist, the two joined by a short chain, and a riveted iron collar sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a coal pick",
   "keepsake": ""
  },
  {

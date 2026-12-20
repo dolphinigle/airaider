@@ -4,48 +4,49 @@
   "group": "thrall-tailoring",
   "job": "Tailoring (top skill of a thrall)",
   "id": "thrall-tailoring-1",
-  "name": "Korean standard-bearer thrall",
-  "archetypeFamily": "haunted veteran",
-  "twist": "A steady Korean army standard-bearer who stitched his regiment's torn flags and now mends blankets in silence.",
-  "personality": "steady, quiet, weary, dutiful",
-  "expression": "tired, level gaze, mouth closed and calm",
-  "face": "a Korean face, light tan skin, high flat cheekbones, a straight nose, a strong clean-shaven jaw, single-lidded tired dark eyes with faint shadows beneath, straight dark brows, long black hair tied at one side and falling over the shoulder",
-  "body": "bara",
-  "bodyText": "very broad light tan shoulders, huge chest, thick arms, sculpted abs, strong thighs",
+  "name": "Korean felt-maker thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, soft-spoken Korean felt maker who presses thick winter felt and shapes warm boots for everyone.",
+  "personality": "gentle, soft-spoken, obedient, patient, kind",
+  "expression": "a mild, shy little smile with his small eyes lowered",
+  "face": "a Korean face with fair rosy skin, a broad flat brow, round full cheeks flushed pink, a soft wide nose and full lips; small gentle black single-lidded eyes under thick soft brows; shaggy dark brown hair falling loose to the jaw and a short full dark brown beard",
+  "body": "bear",
+  "bodyText": "a big, heavy, broad build with thick arms, a wide soft-firm chest and a big round belly, fair rosy skin on the bare chest, belly and arms",
   "mark": "",
-  "heightCm": 183,
+  "heightCm": 185,
   "bulge": "none",
-  "clothingFamily": "military",
-  "clothingSubtype": "fitted infantry guard jacket, cropped",
-  "clothes": "a cropped faded-navy guard jacket with frayed washed-red piping and one missing button, fitted tight across the chest and shoulders, over a grey crossover wrap shirt, with straight patched grey trousers and worn black cloth boots",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless thick felt-grey vest with frayed armholes and a ragged hem, hanging open over his bare chest and round belly, loose undyed wool trousers gathered at the ankles with a thin cord, and thick grey felt wraps bound round his feet",
+  "lowerGarment": "",
   "palette": [
    [
-    "faded navy",
-    "#3f4d66"
+    "felt grey",
+    "#8d8880"
    ],
    [
-    "washed red",
-    "#95504a"
+    "undyed wool",
+    "#cfc6b2"
    ],
    [
-    "grey",
-    "#85857f"
+    "faded blue",
+    "#6a7f99"
    ]
   ],
-  "kit": "a folded grey wool blanket with a threaded steel sewing needle",
-  "variant": "blanket and needle",
-  "work": "Tailoring: mends blankets and heavy bedding for the tailor's workshop",
+  "kit": "a wooden boot last wrapped in fresh grey felt",
+  "variant": "felt boot last",
+  "work": "Tailoring: rolls and presses wool into thick felt and shapes winter boots over wooden lasts",
   "heritage": "korean",
-  "skin": "light tan",
+  "skin": "fair rosy",
   "dress": "eastern",
-  "disposition": "Enduring",
-  "before": "An army standard-bearer who stitched his regiment's flags",
-  "clothesKind": "worn-out",
-  "ragsCut": "",
+  "disposition": "Docile",
+  "before": "A village felt maker who made winter boots",
+  "clothesKind": "rags",
+  "ragsCut": "open",
   "restraintWeight": "middle",
-  "restraint": "A rough dark iron cuff on each wrist, the two cuffs joined by a long slack chain, and a rope tied round each ankle with a short slack length between them.",
-  "jobPiece": "a folded blanket with a threaded needle",
-  "keepsake": "a brass coat button on a cord round his neck"
+  "restraint": "A broad rawhide collar sits snug round his thick neck, its front smooth and plain all the way round, and rough hemp rope is tied round each wrist with a slack length hanging between them.",
+  "jobPiece": "a wooden boot last wrapped in fresh felt",
+  "keepsake": "a faded blue knitted wristband"
  },
  {
   "kind": "thrall",

@@ -4,45 +4,46 @@
   "group": "thrall-doctor",
   "job": "Doctor (top skill of a thrall)",
   "id": "thrall-doctor-1",
-  "name": "Orc herb-healer thrall",
-  "archetypeFamily": "ancient sage",
-  "twist": "A serene old orc herb healer who sits beside the dying and welcomes his own fate.",
-  "personality": "serene, wise, gentle, accepting",
-  "expression": "a faint peaceful smile, soft half-lowered eyes",
-  "face": "a handsome old orc face with translucent pale-sage skin, high cheekbones, a long straight nose and fine lines round the eyes; worn smooth medium tusks; long snow-white hair falling loose past the shoulders, thick white brows and a flowing white beard to the chest; peaceful lavender eyes; long pointed ears",
-  "body": "mature",
-  "bodyText": "tall, upright older build with broad shoulders, a firm chest and lean strong forearms, pale-sage skin",
-  "mark": "",
-  "heightCm": 184,
+  "name": "Orc army bonesetter thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A steady, silent orc army bonesetter who works long nights in the infirmary without one complaint.",
+  "personality": "steady, silent, patient, tireless",
+  "expression": "a tired, level gaze, mouth set firm",
+  "face": "a weathered, strong adult orc face with tan grey-green skin, a broad straight nose, high flat cheekbones and a wide jaw; heavy thick tusks; dark brown hair shaved close to the scalp and a short square dark brown beard; tired steady hazel eyes under low heavy brows; a long pale healed slash running from his left brow down across the cheek to the jaw",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick forearms and a heavy chest, tan grey-green skin",
+  "mark": "face scar: a long pale slash from his left brow down to the jaw",
+  "heightCm": 186,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a long layered birch-white linen robe to the ankles, frayed at the hem and patched in dried lavender cloth, its wide sleeves tied back with cord to bare the forearms, a soft shawl-grey wool shawl round the shoulders, plain cloth shoes",
+  "clothes": "a long loose stained-linen surgeon's smock falling to the knee, sleeves rolled above the elbow to bare the thick forearms, cinched at the belly by a knotted army-green cord belt, loose army-green linen trousers beneath, worn rope sandals",
   "palette": [
    [
-    "birch white",
-    "#d5cdb9"
+    "stained linen",
+    "#c9bfa9"
    ],
    [
-    "shawl grey",
-    "#9b9a98"
+    "army green",
+    "#5d6a52"
    ],
    [
-    "dried lavender",
-    "#8d819e"
+    "button brass",
+    "#a3874d"
    ]
   ],
-  "kit": "a wooden bowl of green herb salve",
-  "variant": "herb salve bowl",
-  "work": "Doctor: tends the dying and dresses sores with herb salve in the infirmary",
-  "disposition": "Serene",
-  "before": "A village herb healer who sat with the dying",
+  "kit": "a stoneware jar of healing paste",
+  "variant": "healing paste jar",
+  "work": "Doctor: sets broken bones and dresses wounds in the infirmary",
+  "disposition": "Enduring",
+  "before": "An army bonesetter who served in the field camps",
   "clothesKind": "rags",
   "ragsCut": "covered",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "a wooden bowl of herb salve",
-  "keepsake": ""
+  "jobPiece": "a stoneware jar of healing paste",
+  "keepsake": "a dented brass army button on a cord round his neck",
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",

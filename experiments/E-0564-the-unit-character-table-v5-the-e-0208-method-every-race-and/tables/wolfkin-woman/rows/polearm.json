@@ -4,36 +4,36 @@
   "group": "polearm",
   "job": "Polearm (Melee fighting style)",
   "id": "polearm-1",
-  "name": "Wolfkin parade halberdier",
-  "archetypeFamily": "genki",
-  "twist": "A booming, happy wolfkin who leads the parade with her halberd and the charge right afterwards.",
-  "personality": "loud, cheerful, tireless, brave",
-  "expression": "a wide open-mouthed grin, bright eyes",
-  "face": "light skin with warm pink cheeks; a bouncing strawberry-red bob curling in at the jaw, short swept fringe; upright red-brown wolf ears with cream inner fur; large lively green eyes, thick expressive brows, a rounded adult face with a strong chin and a broad smile",
-  "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm marching thighs, light skin, a bushy red-brown wolf tail",
+  "name": "Wolfkin palace halberdier",
+  "archetypeFamily": "brainwashed",
+  "twist": "A calm, blank-faced wolfkin palace halberdier who keeps her post exactly as trained and smiles at orders.",
+  "personality": "calm, obedient, precise, gentle, distant",
+  "expression": "a soft, fixed smile with still, unfocused eyes",
+  "face": "a delicate oval adult face with fair porcelain skin, a smooth high forehead, a small straight nose, a softly pointed chin and pale even brows; pale blonde hair braided into a neat crown around the head, not a strand loose; upright cream wolf ears; still light-blue eyes with long pale lashes",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist, straight shoulders and light muscle; fair porcelain skin; a smooth, carefully brushed cream wolf tail",
   "mark": "",
-  "heightCm": 168,
+  "heightCm": 176,
   "clothingFamily": "military",
-  "clothingSubtype": "cropped parade uniform, infantry",
-  "clothes": "fitted parade-green wool tunic ending at the waist, rows of magenta cord frogging, magenta cuffs and a standing collar, short canary-yellow shorts with a green side stripe, bare thighs above tall black leather marching boots with canary turn-down tops",
+  "clothingSubtype": "fitted palace guard tunic",
+  "clothes": "a close-fitted pale-gold palace guard tunic with a tall stiff collar, burgundy piping and a row of small silver buttons to the waist, a broad burgundy silk sash knotted at the hip, slim ivory-white breeches, polished burgundy knee boots, white gloves and a small pale-gold cap with a short white plume",
   "palette": [
    [
-    "parade green",
-    "#1e965a"
+    "pale gold",
+    "#e8d49a"
    ],
    [
-    "canary",
-    "#ffd73c"
+    "ivory white",
+    "#f6f4ee"
    ],
    [
-    "magenta",
-    "#e13c8c"
+    "burgundy",
+    "#6e1e34"
    ]
   ],
-  "kit": "a polished halberd with a broad axe blade, a back hook and a thick magenta-and-gold tassel below the head",
-  "variant": "tasselled halberd",
-  "work": "artistry: beats the marching drum and leads songs and dances for the camp's evening shows"
+  "kit": "a polished ceremonial halberd on a shoulder-high haft, its bright steel axe blade etched with plain scrollwork and hung with a burgundy tassel",
+  "variant": "ceremonial halberd",
+  "work": "Tailoring: presses, mends and keeps the company's uniforms in perfect order"
  },
  {
   "kind": "merc",
@@ -76,36 +76,36 @@
   "group": "polearm",
   "job": "Polearm (Melee fighting style)",
   "id": "polearm-3",
-  "name": "Wolfkin caravan captain",
-  "archetypeFamily": "onee-san",
-  "twist": "A flirtatious wolfkin caravan captain who sweeps her long war scythe-spear and calls everyone darling.",
-  "personality": "flirtatious, warm, confident, protective",
-  "expression": "a slow teasing smile, half-lowered eyes",
-  "face": "bronze skin; thick black hair in a long loose braid, wavy strands free at the temples; tall black wolf ears, small turquoise drop earrings; warm honey eyes under arched brows, high cheekbones, full lips, a mature and graceful adult face",
-  "body": "voluptuous",
-  "bodyText": "a very full bust, wide hips and soft strong thighs, firm shoulders, smooth bronze skin, a thick glossy black wolf tail",
+  "name": "Wolfkin boar hunter",
+  "archetypeFamily": "free spirit",
+  "twist": "A carefree wolfkin boar hunter who roams the deep forests with a winged spear and loves open sky.",
+  "personality": "carefree, bold, easy-going, restless",
+  "expression": "a wide, easy grin with bright, steady eyes",
+  "face": "a broad, open adult face with medium tan skin, rounded cheekbones, a short straight nose, a generous mouth and thick dark brows; dark brown hair in one long low braid down her back, a few loose strands at the temples; grey-brown agouti wolf ears; steady brown eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and strong legs; medium tan skin; a thick grey-brown agouti wolf tail",
   "mark": "",
-  "heightCm": 176,
-  "clothingFamily": "revealing",
-  "clothingSubtype": "open riding coat over a laced bodice",
-  "clothes": "burnt-orange suede riding coat with wide lapels and turned-back cuffs, worn open over a low-necked espresso leather bodice laced in turquoise cord, bare collarbones and cleavage, a turquoise sash at the waist, long espresso leather skirt split at one side to mid-thigh, heeled brown riding boots",
+  "heightCm": 170,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide hunting suit",
+  "clothes": "a one-piece boar-umber hide hunting suit fitted close from high neck to ankle, laced with rowan-red cord down the front and the outer legs, a short birch-white fur shoulder mantle, a rowan-red leather belt with a skinning knife, and soft umber boots to the knee",
   "palette": [
    [
-    "burnt orange",
-    "#cc5f1f"
+    "boar umber",
+    "#5b3f2c"
    ],
    [
-    "espresso",
-    "#3c2a22"
+    "rowan red",
+    "#b33a2e"
    ],
    [
-    "turquoise",
-    "#3bb0ae"
+    "birch white",
+    "#e6e2d6"
    ]
   ],
-  "kit": "a fauchard with a long curved single-edged blade, a sharp hook on its back and a dark shaft bound in turquoise cord",
-  "variant": "hooked fauchard",
-  "work": "negotiation: bargains with merchants over caravan goods and prices at the trading post"
+  "kit": "a winged boar spear on a shoulder-high ash haft, its broad leaf blade backed by two short steel lugs and bound in rowan-red cord",
+  "variant": "winged boar spear",
+  "work": "Survival: hunts boar and deer, and dresses the hides for the camp"
  },
  {
   "kind": "merc",

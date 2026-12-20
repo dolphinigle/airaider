@@ -82,39 +82,39 @@
   "group": "blood",
   "job": "Blood (Magic fighting style)",
   "id": "blood-3",
-  "name": "Korean blood-magic officer",
-  "archetypeFamily": "sadist",
-  "twist": "A cruel Korean blood officer who makes prisoners kneel with one lifted finger and a smile.",
-  "personality": "cruel, commanding, confident, controlled",
-  "expression": "a slow, cold smile with lowered eyelids",
-  "face": "a Korean face, adult and striking, with fair skin, a defined jaw, a straight high-bridged nose, single-lidded cold dark red eyes, thin arched brows and deep red lips; wine-red hair in a smooth chin-length bob parted at one side",
+  "name": "Korean blood duellist",
+  "archetypeFamily": "rival",
+  "twist": "A competitive Korean blood duellist who sharpens her crimson magic to outshine one old rival.",
+  "personality": "competitive, proud, disciplined, sharp-tongued",
+  "expression": "a cool, confident half-smile with one sharp brow raised",
+  "face": "a Korean face, adult and striking, porcelain-fair skin, a soft heart-shaped face with high rounded cheekbones, single-lidded dark brown eyes with a cool upward tilt under sharp, dark straight brows, a small refined nose and full lips painted scarlet; glossy black hair swept back from the forehead with no fringe into a sleek, very high ponytail falling past the shoulder blades, bound with a cold silver ring",
   "body": "voluptuous",
-  "bodyText": "tall, with a very full bust, wide hips, soft strong thighs and smooth fair skin",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, porcelain-fair smooth skin, bare collarbone and shoulders pale as cream",
   "mark": "",
-  "heightCm": 172,
-  "clothingFamily": "military",
-  "clothingSubtype": "open-collared officer's coat with thigh boots",
-  "clothes": "a sharp-shouldered black officer's coat with vivid crimson lining, silver epaulettes and an open collar showing cleavage above a structured crimson waistcoat, a wide silver-buckled belt, fitted black breeches, black gloves and polished black thigh-high boots",
+  "heightCm": 169,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open duelling jacket over a low laced bodice, slit skirt",
+  "clothes": "a cropped garnet wool duelling jacket with a high stand collar, fitted long sleeves and pale-gold buttons, worn open and ending above the waist; a firmly boned jet-black bodice beneath, laced up the front with pale-gold cord and cut square and low to bare the collarbone; a fitted knee-length jet-black skirt slit to mid-thigh on one side, sheer dark stockings and tall black heeled riding boots with pale-gold buckles",
   "palette": [
    [
-    "officer black",
-    "#17181d"
+    "garnet",
+    "#a3173d"
    ],
    [
-    "vivid crimson",
-    "#d90a3c"
+    "jet black",
+    "#141218"
    ],
    [
-    "cold silver",
-    "#a9b2c1"
+    "pale gold",
+    "#e6cf8a"
    ]
   ],
-  "kit": "a fan of slender crimson needles of light trailing fine strands of blood magic, no weapon in hand",
-  "variant": "blood puppetry needles",
-  "work": "intimidation: thrall master who keeps new captives obedient and in line",
+  "kit": "a slender duelling blade of glowing crimson blood light rising off an open palm, and a pale-gold duelling gauntlet on the other hand",
+  "variant": "blood-light duelling blade",
+  "work": "Leadership: drill trainer who sets the new recruits their duelling and marching drill on the parade ground",
   "heritage": "korean",
   "skin": "fair",
-  "dress": "eastern"
+  "dress": "western"
  },
  {
   "kind": "merc",

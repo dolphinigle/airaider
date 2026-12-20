@@ -79,37 +79,37 @@
   "group": "cooking",
   "job": "Cooking (work skill)",
   "id": "cooking-3",
-  "name": "Orc pancake cook",
-  "archetypeFamily": "genki",
-  "twist": "A bubbly orc who flips tall stacks of pancakes and sings the whole camp awake.",
-  "personality": "bubbly, warm, tireless, friendly",
-  "expression": "a beaming, open-mouthed smile",
-  "face": "round light jade-green adult orc face with full cheeks, a broad button nose and a soft double chin; short, blunt tusks; big bright green eyes with laugh lines; spiky short orange hair and short orange sideburns",
-  "body": "chubby",
-  "bodyText": "a big soft belly, a soft chest and thick round arms with little visible muscle, light jade-green skin",
+  "name": "Orc mess-hall stew cook",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A modest orc who never wanted to cook but feeds the whole company because someone must.",
+  "personality": "modest, dutiful, patient, quietly kind",
+  "expression": "a tired, gentle half-smile",
+  "face": "a handsome adult orc face with fresh spring-green skin, a long straight nose, a firm clean-shaven jaw with a faint cleft, high soft cheekbones, small neat ivory tusks, tired gentle grey eyes with faint creases under them, straight dark brows, short dark brown hair tucked under a knotted walnut-brown headscarf",
+  "body": "hunk",
+  "bodyText": "tall, broad-shouldered and well-muscled, firm chest and defined arms, smooth fresh green skin showing along his bare sides",
   "mark": "",
-  "heightCm": 176,
+  "heightCm": 188,
   "bulge": "none",
   "clothingFamily": "revealing",
-  "clothingSubtype": "bare back and sides, scooped bib top",
-  "clothes": "a sky-blue cotton bib top cut in a low round scoop over his soft chest and held by two wide straps crossed behind, his back, sides and arms bare, loose butter-yellow trousers gathered at the ankle with a wide berry-red cloth waistband over the bib's lower edge, a rolled berry-red headband, soft brown shoes",
+  "clothingSubtype": "sleeveless, sides cut open",
+  "clothes": "a sleeveless butter-yellow linen cook's tunic falling to mid-thigh, cut open at both sides from the armpit to the hip and tied with thin walnut laces so his bare sides and ribs show, a wide walnut-brown cloth belt, loose cornflower-blue cotton trousers tucked into walnut-brown ankle boots, a walnut-brown headscarf knotted at the back",
   "palette": [
    [
-    "sky blue",
-    "#6ec0ee"
+    "butter",
+    "#f2d675"
    ],
    [
-    "butter yellow",
-    "#f8dc6a"
+    "cornflower",
+    "#6f9ad6"
    ],
    [
-    "berry",
-    "#b02a5b"
+    "walnut",
+    "#6b4630"
    ]
   ],
-  "kit": "a wide, long-handled iron pancake pan and a flat wooden turner",
-  "variant": "pancake pan",
-  "work": "Cooking: makes the camp's breakfast in the mess hall"
+  "kit": "a big black iron stew cauldron with a bail handle and a long wooden ladle",
+  "variant": "stew cauldron",
+  "work": "Cooking: cooks the big pots of stew for the mess hall"
  },
  {
   "kind": "merc",

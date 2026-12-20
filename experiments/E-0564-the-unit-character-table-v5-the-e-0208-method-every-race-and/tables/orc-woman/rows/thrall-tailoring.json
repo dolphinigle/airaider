@@ -4,44 +4,44 @@
   "group": "thrall-tailoring",
   "job": "Tailoring (top skill of a thrall)",
   "id": "thrall-tailoring-1",
-  "name": "Orc parade-queen thrall",
-  "archetypeFamily": "idol / diva",
-  "twist": "A glamorous orc parade queen who sews spangled costumes and still carries herself like a star.",
-  "personality": "dramatic, proud, vain, generous with praise",
-  "expression": "a dazzling, self-assured smile with one brow raised",
-  "face": "a glamorous adult orc face with rich emerald skin, high rounded cheekbones, full lips, small polished tusks and long pointed ears; bright violet eyes under long dark lashes; rose-red hair in sweeping side-parted waves past her shoulders",
+  "name": "Orc head-seamstress thrall",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A strict orc seamstress who inspects every hem twice and demands neat stitches from everyone.",
+  "personality": "strict, meticulous, diligent, fair, demanding",
+  "expression": "lips pressed thin, one brow raised in judgement",
+  "face": "a handsome, sharp adult orc face with deep olive skin, a defined heart-shaped jaw, a fine straight nose, high cheekbones, thin dark arched brows, sharp pale grey eyes, a small firm mouth and two short straight tusks, pointed ears, and sleek dark brown hair in a tight high bun pierced by one long silver pin, with short blunt bangs cut straight across the brow",
   "body": "voluptuous",
-  "bodyText": "a very full bust, a defined waist, wide hips and soft strong thighs, smooth emerald skin over the shoulders and bare back",
+  "bodyText": "a very full bust, wide hips and soft strong thighs under deep olive skin, with steady needlework hands",
   "mark": "",
-  "heightCm": 182,
-  "clothingFamily": "revealing",
-  "clothingSubtype": "gown with a bare back",
-  "clothes": "a faded cobalt silk parade gown with a sweetheart neckline edged in thinning old-silver feathers, a bare back, a worn rose sash at the waist and a long ripped train, loose silver spangles missing in patches, scuffed cobalt heeled shoes",
+  "heightCm": 174,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "a fitted seamstress's dress",
+  "clothes": "a faded black-cherry wool seamstress's dress fitted close from a high stand collar to the waist, closed down the front by a long row of small dull silver buttons, a worn linen pin band stitched across the left side of the bodice and stuck with silver pins, long tight sleeves ending in pale linen cuffs darned at the edges, a calf-length skirt flaring below the hips with a patched hem, and scuffed black buttoned ankle boots; only her face and hands show",
   "palette": [
    [
-    "faded cobalt",
-    "#4d64a0"
+    "faded cherry",
+    "#7b3e4b"
    ],
    [
-    "old silver",
-    "#a9a8a8"
+    "pin silver",
+    "#a9a9a6"
    ],
    [
-    "worn rose",
-    "#b37482"
+    "worn linen",
+    "#d6ccb6"
    ]
   ],
-  "kit": "a half-sewn costume sleeve covered in silver spangles, with a threaded needle tucked in its cuff",
-  "variant": "spangled sleeve",
-  "work": "Tailoring: sews spangled stage costumes at the tailor's shop",
-  "disposition": "Dramatic",
-  "before": "A parade queen who led the city's festival processions",
+  "kit": "a long cloth measuring tape",
+  "variant": "measuring tape",
+  "work": "Tailoring: hemming and mending clothes at the sewing tables",
+  "disposition": "Earnest worker",
+  "before": "The head seamstress of a noble dressmaker's shop",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "light",
-  "restraint": "A thin hammered iron collar sits close round her neck, its front smooth and plain all the way round.",
-  "jobPiece": "a spangled half-sewn sleeve",
-  "keepsake": "a silver star brooch pinned at the neckline"
+  "restraint": "A narrow riveted band of rough dark iron sits close round her throat over the high collar, its front smooth and plain all the way round.",
+  "jobPiece": "a long cloth measuring tape",
+  "keepsake": ""
  },
  {
   "kind": "thrall",

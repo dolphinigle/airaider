@@ -112,35 +112,35 @@
   "group": "animal-companion",
   "job": "Animal companion (Spirit fighting style)",
   "id": "animal-companion-4",
-  "name": "Dragonkin wyvern courier",
-  "archetypeFamily": "genki",
-  "twist": "A speedy, laughing dragonkin courier whose little wyvern carries the letters while she clears the road.",
-  "personality": "energetic, cheerful, brave, loud",
-  "expression": "a wide, open-mouthed laughing grin",
-  "face": "a lively adult face with tan skin, a pointed chin, a slightly upturned nose, sky-blue scales along the temples and one small fang; windblown red-brown hair in a short tail with a loose swept fringe; bright, excited green eyes; slim, streamlined pale blue horns lying close along the head",
-  "body": "curvy",
-  "bodyText": "a toned hourglass figure, a full bust, a clear waist, round hips and strong runner's legs; tan skin with sky-blue scales at the shoulders; a sleek sky-blue tail",
+  "name": "Dragonkin hound scout",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A steady, weary dragonkin scout who fights beside her old grey war hound and never leaves it behind.",
+  "personality": "steady, quiet, watchful, loyal, weary",
+  "expression": "a calm, guarded look with a faint tired half-smile",
+  "face": "warm tan skin with a few steel-grey scales at the temples; a long oval adult face with a strong straight nose, a wide calm mouth, straight dark brows and fine sun lines at the corners of the eyes; tired grey eyes with slit pupils; ash-brown hair in a long loose low braid over one shoulder, a few strands loose at the brow; dark slate horns curving back and down behind the ears",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders and strong riding thighs; warm tan skin, a few steel-grey scales along the forearms; a thick slate-grey scaled tail",
   "mark": "",
-  "heightCm": 168,
+  "heightCm": 176,
   "clothingFamily": "military",
-  "clothingSubtype": "fitted courier's coat",
-  "clothes": "a short, fitted courier-sky coat with white lapels, cuffs and turned-back tails, brass-buttoned to the collarbone over a white shirt; a long scarf-red wool scarf; close white riding breeches, tall brown leather riding boots and a narrow belt with a plain letter pouch; one heavy brown leather handling glove to the elbow; covered, with a trim waist and fitted legs",
+  "clothingSubtype": "light cavalry scout's dolman, fitted",
+  "clothes": "a faded weathered-slate hussar scout's dolman, fitted close to the waist and hip, with rows of hound-fawn cording across the chest, a faded scarlet standing collar and cuffs, a narrow faded scarlet sash at the waist, close hound-fawn riding breeches and tall worn black boots; covered from throat to wrist, her toned figure showing in the cut",
   "palette": [
    [
-    "courier sky",
-    "#62b3ee"
+    "weathered slate",
+    "#56626e"
    ],
    [
-    "white",
-    "#fafaf7"
+    "hound fawn",
+    "#d2ae7c"
    ],
    [
-    "scarf red",
-    "#e23b3b"
+    "faded scarlet",
+    "#b8483a"
    ]
   ],
-  "kit": "a hawk-sized sky-blue wyvern with a tiny letter satchel, a thick leather handling glove and a short riding baton",
-  "variant": "small courier wyvern",
-  "work": "Survival: hunts small game and gathers wild herbs for the camp"
+  "kit": "a big grey battle mastiff with a scarred muzzle, in a studded faded-scarlet leather collar and a light mail neck guard; a small brass hound horn on a cord at her belt",
+  "variant": "grey battle mastiff",
+  "work": "Animal Handling: feeds, grooms and trains the company's hounds in the kennels"
  }
 ]

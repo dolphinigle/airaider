@@ -41,37 +41,37 @@
   "group": "polearm",
   "job": "Polearm (Melee fighting style)",
   "id": "polearm-2",
-  "name": "Catkin spear instructor",
-  "archetypeFamily": "strict perfectionist",
-  "twist": "A demanding catkin spear instructor who repeats each thrust until it is flawless.",
-  "personality": "demanding, precise, disciplined, fair",
-  "expression": "a level, critical look with one brow raised",
-  "face": "a lean, handsome adult cheetah face with pale gold fur, small crisp black spots, sharp black tear lines from the eyes to the mouth, a white muzzle, a straight narrow nose, small rounded ears and exact amber eyes; short neat black hair growing out of his crown fur, combed back from the brow with the ears clear",
+  "name": "Catkin arena guandao star",
+  "archetypeFamily": "showman",
+  "twist": "A dashing catkin arena star who spins his long guandao and bows grandly to roaring crowds.",
+  "personality": "dashing, proud, playful, generous with the crowd",
+  "expression": "a bright, confident grin with one brow raised",
+  "face": "a white tiger's face with snowy white fur, crisp thin black stripes over the brow and cheeks, a clean white muzzle, a long straight nose with a soft grey-pink tip, sharp high cheekbones and short neat cheek ruffs; long glossy black hair growing out of his crown fur, gathered into a high topknot bound with a cinnabar cord, the rounded black-backed ears clear of it; ice-blue eyes under bold dark brows",
   "body": "hunk",
-  "bodyText": "a tall, athletic hunk furry build, long legs, square shoulders, firm chest and a tight waist, short pale gold fur with small black spots, a white furry chest and belly, a long tail ringed black at the tip",
+  "bodyText": "hunk furry build, broad shoulders, a firm chest, defined abs and a narrow waist, strong long legs; white fur with black stripes banding the arms and flanks, white furry chest, a long striped tail with a black tip",
   "mark": "",
-  "heightCm": 183,
+  "heightCm": 186,
   "bulge": "none",
-  "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "fitted training jacket and trousers",
-  "clothes": "close-fitting white cotton training jacket with a high collar, a slanted row of black cloth-knot buttons and black piping, drawn smooth over the chest and shoulders, a flat bamboo-green sash wound tight at the waist, fitted deep-black trousers, white ankle wraps and flat black cloth shoes; fully covered, every line of the build showing",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutouts: sleeveless high-collared tunic with open sides",
+  "clothes": "a sleeveless imperial-yellow silk tunic with a tall stiff mandarin collar edged in jade green and frog fastenings down one side, cut open along both sides from the armpit to the hip so his striped white flanks and ribs show, its hem falling in two narrow panels to mid-thigh; close-fitting jade-green trousers tucked into cinnabar cloth leg wraps below the knee, cinnabar silk wraps from wrist to elbow on both arms, and black soft-soled cloth shoes",
   "palette": [
    [
-    "training white",
-    "#f4f4f1"
+    "imperial yellow",
+    "#f2c230"
    ],
    [
-    "deep black",
-    "#1b1c20"
+    "jade green",
+    "#1f9a6e"
    ],
    [
-    "bamboo green",
-    "#8fb357"
+    "cinnabar red",
+    "#c8302a"
    ]
   ],
-  "kit": "a perfectly straight white-ash spear with a slim leaf-shaped steel head and a bamboo-green cord grip",
-  "variant": "white-ash spear",
-  "work": "leadership: drill trainer who teaches recruits footwork and formation at the training yard"
+  "kit": "a long guandao with a broad curved crescent blade, a cinnabar silk tassel at the blade's base and a lacquered jade-green shaft with a bronze butt cap",
+  "variant": "guandao",
+  "work": "Artistry: performs spinning guandao displays for the crowds on the tavern stage"
  },
  {
   "kind": "merc",

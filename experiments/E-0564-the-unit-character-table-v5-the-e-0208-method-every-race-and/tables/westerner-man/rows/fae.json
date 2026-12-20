@@ -84,40 +84,40 @@
   "group": "fae",
   "job": "Fae (Spirit fighting style)",
   "id": "fae-3",
-  "name": "European fairy-blade knight",
-  "archetypeFamily": "hero otaku",
-  "twist": "A bashful, burly European who collects fairy lore, honours every fae custom and wields their enchanted blade.",
-  "personality": "bashful, earnest, devoted, courteous, brave",
-  "expression": "a shy, blushing smile with bright, eager eyes",
-  "face": "a European face, fair skin with an easy blush over the cheeks and nose, a strong straight nose, a wide square jaw, bright round blue eyes under heavy dark brows, short dark brown curls, a neatly trimmed full dark brown beard",
-  "body": "bara",
-  "bodyText": "a massive bara build, huge chest and shoulders, sculpted abs, thick arms and powerful thighs, fair skin that flushes pink",
+  "name": "European fae-sworn knight",
+  "archetypeFamily": "blind loyalist",
+  "twist": "A devoted European fae knight whose sworn queen's word is his only law, calm and unquestioning.",
+  "personality": "devoted, calm, unquestioning, courteous, steadfast",
+  "expression": "serene, steady gaze with a faint calm smile",
+  "face": "a European face with pale porcelain skin, a straight narrow nose, high fine cheekbones, a sharp clean-shaven jaw and a firm mouth; straight honey-brown hair worn long and loose to mid-back, parted in the centre; clear green eyes under level dark-honey brows",
+  "body": "hunk",
+  "bodyText": "tall and handsomely muscled, broad shoulders, a defined pale chest and flat abs, long strong legs, smooth pale skin",
   "mark": "",
-  "heightCm": 187,
+  "heightCm": 186,
   "bulge": "none",
-  "clothingFamily": "armored",
-  "clothingSubtype": "enamelled breastplate over open sleeves",
-  "clothes": "an iridescent lilac breastplate of layered steel petals moulded to the broad chest, matching petal tassets at the hips, wide moon-white sleeves slit open from shoulder to wrist to show the thick arms, fitted stem-green breeches, polished pale steel greaves over brown boots",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, sheer court coat",
+  "clothes": "a sheer twilight-blue court coat with a high collar and long tails, its edges embroidered in briar-red thorn vines, worn open down the front over his bare chest and abs, fine thorn-silver chains looped across the chest from shoulder to shoulder, a briar-red silk sash at the waist, fitted opaque twilight-blue breeches, tall thorn-silver knee boots",
   "palette": [
    [
-    "iridescent lilac",
-    "#b58be0"
+    "twilight blue",
+    "#3b4a8c"
    ],
    [
-    "moon white",
-    "#f3f4fb"
+    "thorn silver",
+    "#c3c8d0"
    ],
    [
-    "rose stem",
-    "#3f7d4e"
+    "briar red",
+    "#8c2433"
    ]
   ],
-  "kit": "a broad leaf-shaped fairy sword with a pale lilac glow and a rose-stem hilt",
-  "variant": "fairy blade",
-  "work": "artistry: sings old fairy ballads to a small harp on the tavern stage",
+  "kit": "a slim thorn-silver longsword with a briar-wrapped hilt, shimmering with fae glamour, and a single briar-red rose pinned at his collar",
+  "variant": "glamoured thorn sword",
+  "work": "Roguery: charms and attends the guests as a courtier in the Salon",
   "heritage": "european",
   "skin": "fair",
-  "dress": "western"
+  "dress": "elven"
  },
  {
   "kind": "merc",

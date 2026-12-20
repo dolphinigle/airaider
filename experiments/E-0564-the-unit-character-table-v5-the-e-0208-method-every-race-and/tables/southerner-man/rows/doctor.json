@@ -44,40 +44,40 @@
   "group": "doctor",
   "job": "Doctor (work skill)",
   "id": "doctor-2",
-  "name": "Mediterranean bathhouse masseur",
-  "archetypeFamily": "lecher",
-  "twist": "A shameless Mediterranean bathhouse masseur who cures every sore back and admires it openly.",
-  "personality": "shameless, flirtatious, skilled, warm, cheeky",
-  "expression": "a slow, hungry grin with a raised brow",
-  "face": "a Mediterranean face, light olive skin, damp black curls to the jaw, dark stubble, hungry hazel eyes under heavy brows, a strong straight nose, a gold ring in one ear, a wide sly mouth",
-  "body": "hunk",
-  "bodyText": "hunk build, broad shoulders, defined pecs and abs, oiled light olive chest and arms",
+  "name": "Mediterranean court physician",
+  "archetypeFamily": "narcissist",
+  "twist": "A vain, handsome Mediterranean physician who heals with perfect skill and expects every patient to admire him.",
+  "personality": "vain, brilliant, meticulous, charming, proud",
+  "expression": "a pleased, self-admiring half-smile",
+  "face": "a Mediterranean face, smooth light olive skin, glossy black hair in long soft waves to the shoulders, bright green almond-shaped eyes under arched black brows, a straight fine nose, high sculpted cheekbones, a clean-shaven pointed chin",
+  "body": "slender",
+  "bodyText": "tall slender build, long light olive neck and graceful olive hands",
   "mark": "",
   "heightCm": 183,
   "bulge": "none",
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "low-knotted bath cloth",
-  "clothes": "a short steam-white bath cloth knotted low at one hip, bare oiled chest and back, a gold armlet on one bicep, a thin terme-blue cord at the wrist, bare feet",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "flowing elven robe",
+  "clothes": "a flowing ankle-length pearl-white silk robe in the elven cut, long wide sleeves lined in rose-quartz pink, a high collar edged with a silver leaf-pattern band, a narrow verdigris silk sash tied loosely at the waist, soft pearl slippers",
   "palette": [
    [
-    "oil gold",
-    "#d9a441"
+    "pearl",
+    "#f2eee8"
    ],
    [
-    "steam white",
-    "#f4f6f5"
+    "rose quartz",
+    "#e3a3b5"
    ],
    [
-    "terme blue",
-    "#4c8ea8"
+    "verdigris",
+    "#3f8f84"
    ]
   ],
-  "kit": "a curved bronze bath strigil, a gold-stoppered warm oil flask and folded steam-white towels",
-  "variant": "strigil and oil",
-  "work": "Doctor: bathhouse masseur, oiling, scraping and kneading sore soldiers",
+  "kit": "a slim verdigris leather case of silver lancets and a set of small rose-glass salve jars with silver lids",
+  "variant": "silver lancets",
+  "work": "Doctor: treating the wounded and dressing their cuts in the infirmary",
   "heritage": "mediterranean",
   "skin": "olive",
-  "dress": "southern"
+  "dress": "elven"
  },
  {
   "kind": "merc",

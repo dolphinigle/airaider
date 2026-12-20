@@ -4,36 +4,36 @@
   "group": "frost",
   "job": "Frost (Magic fighting style)",
   "id": "frost-1",
-  "name": "Wolfkin ice-mist mage",
-  "archetypeFamily": "kuudere",
-  "twist": "A distant wolfkin ice mage whose white breath settles over the field like silence.",
-  "personality": "distant, calm, observant, quietly loyal",
-  "expression": "cool, level gaze, lips slightly parted on a white breath",
-  "face": "a mature, oval adult face with very fair, cool-toned skin, high cheekbones, a straight slender nose and full pale-rose lips; long-lashed glacial blue eyes under fine white brows; long, perfectly straight snow-white hair parted in the middle and falling to her waist; tall snow-white wolf ears",
+  "name": "Wolfkin blizzard herald",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A theatrical wolfkin who calls herself herald of the endless winter and fights with spiralling blizzards.",
+  "personality": "theatrical, proud, earnest, dramatic, warm underneath",
+  "expression": "a grand, knowing half-smile under one raised brow",
+  "face": "a soft oval adult face with cool rosy fair skin, high rounded cheekbones, a small straight nose and full lips; pale grey eyes with silver-white lashes; long ice-blue hair in heavy waves to the hips, deep bangs swept over her left eye; large silver-grey wolf ears with white tips",
   "body": "voluptuous",
-  "bodyText": "tall, with a very full bust, a soft waist, wide hips and soft strong thighs; very fair, smooth skin; a long, sleek snow-white wolf tail",
+  "bodyText": "a very full bust, wide hips and soft strong thighs; cool rosy fair skin on her bare shoulders and arms; a big plush silver-grey wolf tail with a white tip",
   "mark": "",
-  "heightCm": 176,
+  "heightCm": 172,
   "clothingFamily": "revealing",
-  "clothingSubtype": "open-front robe over a laced bodice",
-  "clothes": "a floor-length pale silver silk robe with a thick white fur collar and long wide sleeves, worn fully open over a deep navy laced bodice with a low neckline; high-waisted, wide-legged lilac-white trousers, a narrow navy sash and flat silver shoes; her throat and collarbones bare",
+  "clothingSubtype": "off-shoulder open coat-dress over a corset",
+  "clothes": "glacier-navy wool coat-dress worn off both shoulders with a broad collar and cuffs of silver fur, open from the bust down over a firmly boned frost-lilac corset, the long navy skirt slit to mid-thigh on both sides, frost-lilac embroidery of spirals along the hem, silver fur-topped navy over-knee boots",
   "palette": [
    [
-    "silver ice",
-    "#d3e0ea"
+    "glacier navy",
+    "#1d2f52"
    ],
    [
-    "deep navy",
-    "#1b2a4d"
+    "frost lilac",
+    "#c6c1ea"
    ],
    [
-    "pale lilac",
-    "#c9bfe3"
+    "silver fur",
+    "#d9dde2"
    ]
   ],
-  "kit": "slow white ice mist that drifts from her breath, and a shallow silver bowl brimming with the same cold mist",
-  "variant": "drifting ice mist",
-  "work": "lore: curator who catalogues the museum's oldest pieces and keeps them in good order"
+  "kit": "a spiralling blizzard of snow and glittering ice shards conjured around her hands, and a silver snowflake brooch at the corset's top",
+  "variant": "spiral blizzard",
+  "work": "Lore: copies and keeps the company's records as the archive scribe"
  },
  {
   "kind": "merc",

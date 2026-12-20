@@ -45,40 +45,40 @@
   "group": "tailoring",
   "job": "Tailoring (work skill)",
   "id": "tailoring-2",
-  "name": "Slavic uniform tailor",
-  "archetypeFamily": "strict perfectionist",
-  "twist": "A severe Slavic uniform tailor who rips out any seam that is not perfectly straight.",
-  "personality": "severe, exacting, proud, disciplined",
-  "expression": "a cool, critical stare with one brow slightly raised",
-  "face": "a Slavic face with pale, smooth skin, high sharp cheekbones, a long narrow nose, thin lips and a fine pointed jaw, cold blue eyes under straight pale brows, platinum hair combed flat from a razor-straight side parting, clean-shaven",
-  "body": "lean",
-  "bodyText": "tall lean build, narrow waist, straight shoulders, long wiry arms with fine hands, tight flat abs, pale cool-toned skin",
+  "name": "Nordic loom weaver",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool, quiet Nordic weaver who works the great loom in silence and lets his cloth speak.",
+  "personality": "quiet, cool, focused, reserved, quietly kind",
+  "expression": "a calm, unreadable half-lidded gaze",
+  "face": "a Nordic face with pale porcelain skin, broad high cheekbones, a wide firm mouth and a cleft chin, a slightly hooked nose, heavy-lidded pale blue eyes under straight ice-blond brows, straight ice-blond hair to the shoulders parted on one side and tucked behind one ear, clean-shaven",
+  "body": "hunk",
+  "bodyText": "broad shoulders, a firm chest and toned arms tapering to a narrow waist, pale porcelain skin",
   "mark": "",
-  "heightCm": 184,
+  "heightCm": 186,
   "bulge": "none",
-  "clothingFamily": "uniform, body-hugging",
-  "clothingSubtype": "fitted kaftan-cut tailor's coat",
-  "clothes": "a narrow ink-violet kaftan-cut coat to the knee, closed to a high stiff collar by a straight row of silver clasps and cut close to his chest and waist, every seam picked out in acid-green thread, a silver-edged pin cuff on the left wrist, slim ink-violet trousers, polished black ankle boots",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted wrap tunic",
+  "clothes": "a hip-length glacier-grey wool tunic woven in narrow bands, wrapped across the chest and fastened high at the throat with a silver leaf clasp, cut close so it pulls tight over his chest and upper arms, long fitted sleeves, saffron tablet-woven trim in a leaf pattern at the collar, cuffs and hem, a slim pine-ink sash at the waist, fitted pine-ink wool trousers, soft grey leather boots laced to the knee",
   "palette": [
    [
-    "ink violet",
-    "#2e2266"
+    "glacier grey",
+    "#a7b4bc"
    ],
    [
-    "silver",
-    "#c3c8ce"
+    "pine ink",
+    "#1c3a34"
    ],
    [
-    "acid green thread",
-    "#9be03a"
+    "saffron thread",
+    "#e0a32a"
    ]
   ],
-  "kit": "long silver tailor's shears and a plain unmarked linen measuring tape",
-  "variant": "long shears",
-  "work": "Tailoring: cuts and sews the company's uniforms",
-  "heritage": "slavic",
-  "skin": "pale",
-  "dress": "northern",
+  "kit": "an upright warp-weighted loom hung with clay loom weights, and a long wooden weaving sword",
+  "variant": "upright warp-weighted loom",
+  "work": "Tailoring: weaves wool cloth on the great loom",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "elven",
   "bodyHair": "none"
  },
  {

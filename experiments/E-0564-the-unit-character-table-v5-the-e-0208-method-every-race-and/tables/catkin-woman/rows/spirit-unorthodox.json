@@ -4,36 +4,36 @@
   "group": "spirit-unorthodox",
   "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
   "id": "spirit-unorthodox-1",
-  "name": "Catkin spirit-mirror attendant",
-  "archetypeFamily": "brainwashed",
-  "twist": "A placid, smiling catkin attendant who lets the spirit in her hand mirror give every order.",
-  "personality": "placid, obedient, polite, untroubled",
-  "expression": "a soft, fixed smile with a blank, faraway gaze",
-  "face": "fair, smooth adult face with a soft oval shape, a small straight nose and full pale-pink lips; very neat pale brown bob curving in at the jaw, parted exactly in the middle; upright pale grey cat ears; wide-set, blank light-blue eyes with thin slit pupils under straight, calm brows",
-  "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; fair, even skin; a slim, smooth pale grey cat tail",
+  "name": "Catkin paper puppeteer",
+  "archetypeFamily": "dandere",
+  "twist": "A shy, gentle catkin who fights through small paper spirit puppets that dance on her strings.",
+  "personality": "shy, gentle, patient, quietly brave",
+  "expression": "a faint blush and a small, hesitant smile, her eyes glancing aside",
+  "face": "a slim adult face with light golden skin, a narrow jaw, a softly upturned nose, a small shy mouth, fine dark brows drawn slightly together and a faint blush across the cheeks; downcast violet eyes with slit pupils under long dark-blue bangs; soft dark-blue hair in a thick low side braid over the right shoulder, tied with a persimmon cord; smoke-grey cat ears with pale inner fur",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle, smooth light golden skin, a long smoke-grey tail",
   "mark": "",
-  "heightCm": 163,
-  "clothingFamily": "uniform, plain",
-  "clothingSubtype": "attendant's dress",
-  "clothes": "pale grey calf-length attendant's dress with a pleated front, long straight sleeves and a full bell skirt, a broad white collar tied with a soft lilac ribbon, a wide lilac waistband with a mirror-blue cord, spotless white gloves, white stockings and grey buckled shoes",
+  "heightCm": 170,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "cord-bound wrapped tunic",
+  "clothes": "a rice-paper-white cotton tunic wrapped close to her body and crossed high at the neck, bound snug from bust to hip by crisscrossing indigo cords, long fitted sleeves to the wrist, the hem at mid-thigh, tight indigo wool leggings and soft knee-high rice-white felt boots tied with cherry-blossom pink laces",
   "palette": [
    [
-    "obedient grey",
-    "#c5c9cc"
+    "rice-paper white",
+    "#f4f1ea"
    ],
    [
-    "mirror blue",
-    "#93b7d9"
+    "indigo ink",
+    "#2b2f6e"
    ],
    [
-    "soft lilac",
-    "#ddc8e8"
+    "cherry blossom",
+    "#f2a6b8"
    ]
   ],
-  "kit": "a round silver hand mirror on a blue cord, its guardian spirit a small cat-shaped blue glow inside the glass",
-  "variant": "spirit hand mirror",
-  "work": "Cooking: lays the tables and serves the meals in the mess hall"
+  "kit": "three palm-sized folded paper spirit puppets, plain and unmarked, glowing softly and hanging on cherry-blossom pink strings from a small wooden control bar",
+  "variant": "paper string puppets",
+  "work": "Crafting: twists hemp cord and rope in the workshop"
  },
  {
   "kind": "merc",

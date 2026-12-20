@@ -121,36 +121,36 @@
   "group": "frost",
   "job": "Frost (Magic fighting style)",
   "id": "frost-4",
-  "name": "Mediterranean silent ice mage",
-  "archetypeFamily": "kuudere",
-  "twist": "A cool, distant Mediterranean ice mage who speaks little and turns the field to frost with a single gesture.",
-  "personality": "cool, reserved, precise, quietly loyal",
-  "expression": "calm half-lidded gaze, faint unreadable smile",
-  "face": "a Mediterranean face, light olive skin, dark brown hair in a smooth crown braid, cool grey eyes, a straight high-bridged nose, defined dark brows, a long elegant neck",
+  "name": "Mediterranean ice sorceress",
+  "archetypeFamily": "sadist",
+  "twist": "A cruel Mediterranean ice mage who freezes her foes slowly and smiles at every shiver.",
+  "personality": "cruel, poised, patient, amused, cold",
+  "expression": "a slow, thin smile, heavy-lidded eyes",
+  "face": "a Mediterranean face, light olive skin, a long straight nose, high sharp cheekbones, a narrow chin, dark arched brows, full lips painted deep wine, pale grey eyes under heavy lids, dyed silver-white straight hair pulled into a long sleek high tail",
   "body": "curvy",
-  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, light olive hands and throat",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; light olive throat, face and wrists above the gloves",
   "mark": "",
-  "heightCm": 174,
+  "heightCm": 172,
   "clothingFamily": "skintight",
-  "clothingSubtype": "laced Slavic coat-dress over fitted breeches",
-  "clothes": "a long ice-lilac Slavic coat-dress laced tight from waist to high collar, emerald velvet trim and cuffs, charcoal-brown fur collar, skirt split to mid-thigh over close charcoal breeches and tall dark boots",
+  "clothingSubtype": "tight coat-dress",
+  "clothes": "a tight frost-white wool coat-dress buttoned from throat to knee with steel-blue enamel buttons, cut close through the waist and hips, a high white fur collar and white fur cuffs, a steel-blue lining showing at a short back vent, long ink-black leather gloves to the elbow, ink-black knee boots with low heels",
   "palette": [
    [
-    "ice lilac",
-    "#c8b8e8"
+    "frost white",
+    "#eef4f7"
    ],
    [
-    "emerald",
-    "#1a7a5a"
+    "ink black",
+    "#15171c"
    ],
    [
-    "charcoal brown",
-    "#3a2e2a"
+    "steel blue",
+    "#4f7fa8"
    ]
   ],
-  "kit": "a slim silver rod tipped with a clear faceted ice crystal, hoarfrost spreading at her touch",
-  "variant": "ice-tipped rod",
-  "work": "Negotiation: broker who settles the company's contracts with few words",
+  "kit": "glittering chains of pale-blue ice that grow link by link from her gloved palms",
+  "variant": "ice chains",
+  "work": "Intimidation: thrall master, keeps the captives in line",
   "heritage": "mediterranean",
   "skin": "olive",
   "dress": "northern"

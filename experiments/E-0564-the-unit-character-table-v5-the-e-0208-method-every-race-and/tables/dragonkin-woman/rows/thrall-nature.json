@@ -4,44 +4,44 @@
   "group": "thrall-nature",
   "job": "Nature (top skill of a thrall)",
   "id": "thrall-nature-1",
-  "name": "Dragonkin chilli-grower thrall",
-  "archetypeFamily": "genki",
-  "twist": "A bright, tireless dragonkin chilli grower who sings down the rows and cheers up the whole crew.",
-  "personality": "bright, tireless, friendly, hopeful",
-  "expression": "a wide, open grin with sparkling eyes",
-  "face": "an adult dragonkin woman's face with warm tan skin, rounded high cheekbones, a wide smiling mouth and a short straight nose; bright gold eyes with slit pupils; orange-red curls gathered in two loose bunches behind the ears, stray curls over the brow; short upright amber horns; a few small orange scales at the temples",
-  "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and firm working arms; warm tan skin, small orange scales over the shoulders, a thick orange scaled tail",
+  "name": "Dragonkin opera-singer thrall",
+  "archetypeFamily": "idol / diva",
+  "twist": "A glamorous dragonkin opera singer who now tends the rose garden and sings arias down every row.",
+  "personality": "glamorous, theatrical, proud, warm-hearted",
+  "expression": "a grand, sweeping smile with her chin lifted high, as if to a full house",
+  "face": "an adult dragonkin woman's broad, glamorous face with deep brown skin, full round cheekbones, a wide strong nose and a big, generous mouth with full lips; large dark brown eyes with slit pupils under thick, dramatically arched brows; voluminous chestnut curls piled high on her head, a few heavy ringlets falling at the temples and nape; long dark-gold horns twisting upward in tight spirals like a markhor's; a few small gold scales at the temples",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft defined waist, wide hips and soft strong thighs; deep brown skin, a scatter of gold scales along the collarbones, a thick gold-scaled tail",
   "mark": "",
-  "heightCm": 169,
-  "clothingFamily": "",
-  "clothingSubtype": "sleeveless wrap shirt and knotted field skirt",
-  "clothes": "a faded rust sacking wrap shirt crossed low at the neck with its sleeves torn off, tucked into an oat linen field skirt knotted up at one hip to show one leg from mid-thigh, a dried-chilli red cloth sash, flat rope sandals",
+  "heightCm": 172,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "plunging-neckline opera gown",
+  "clothes": "a faded rose-gold brocade opera gown with a boned, close bodice cut in a deep plunging neckline showing cleavage, short puffed sleeves gone limp and frayed, its full skirt hitched up to the knee and tucked into a worn wine sash, a dulled leaf-green petticoat showing beneath with a torn hem, bare calves and scuffed wine cloth slippers",
   "palette": [
    [
-    "faded rust",
-    "#a5583c"
+    "faded rose gold",
+    "#c49a85"
    ],
    [
-    "oat linen",
-    "#cbb994"
+    "dulled leaf green",
+    "#6f7d5e"
    ],
    [
-    "dried chilli",
-    "#8e3b2e"
+    "wine",
+    "#7b3f4a"
    ]
   ],
-  "kit": "a round wicker basket heaped with red chillies",
-  "variant": "chilli basket",
-  "work": "Nature: grows and picks chillies on the farm",
-  "disposition": "Cheerful survivor",
-  "before": "A hillside chilli grower who sang at harvest fairs",
-  "clothesKind": "rags",
-  "ragsCut": "open",
-  "restraintWeight": "very light",
-  "restraint": "A thin hemp cord is tied round her left wrist.",
-  "jobPiece": "a basket of red chillies",
-  "keepsake": "a short string of painted clay beads round her neck"
+  "kit": "a pair of iron pruning shears and a freshly cut red rose",
+  "variant": "iron pruning shears",
+  "work": "Nature: prunes and tends the roses in the garden",
+  "disposition": "Dramatic",
+  "before": "A celebrated opera singer of the city stage",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough rope is wound round each of her wrists, the two joined by a slack length, and a riveted iron band collar sits at her throat with a short chain hanging from its front.",
+  "jobPiece": "iron pruning shears",
+  "keepsake": "a dried red rose pinned at her neckline"
  },
  {
   "kind": "thrall",

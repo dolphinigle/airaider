@@ -4,36 +4,36 @@
   "group": "firearm",
   "job": "Firearm (Ranged fighting style)",
   "id": "firearm-1",
-  "name": "Elf hand-cannon outlaw captain",
-  "archetypeFamily": "delinquent",
-  "twist": "A loud elf outlaw captain who fires a hand cannon and shares every spoil fairly.",
-  "personality": "loud, reckless, generous, fair, stubborn",
-  "expression": "a wide, daring grin with one brow raised",
-  "face": "a bold adult elf face with bronzed skin, high cheekbones, a strong jaw and a full, wide mouth; long pointed ears with small iron hoops; tousled dark-blonde hair falling to the shoulders from a rough side parting; reckless blue eyes under thick straight brows",
-  "body": "voluptuous",
-  "bodyText": "a tall voluptuous figure with a very full bust, wide hips, soft strong thighs and firm shoulders, bronzed skin all over",
+  "name": "Elf pirate gunner",
+  "archetypeFamily": "rival",
+  "twist": "A fiercely competitive elf pirate gunner who fires a flintlock carbine and must beat one rival.",
+  "personality": "competitive, proud, bold, restless",
+  "expression": "a sharp, challenging grin with one brow cocked",
+  "face": "a striking adult elf face with deep brown skin, a long elegant jaw, a broad straight nose and full dark lips, long pointed ears with small gold hoop earrings, long silver-white hair pulled into a high ponytail that falls past her shoulder blades with a few loose strands at the brow, bright green eyes under thick straight dark brows",
+  "body": "slender",
+  "bodyText": "a tall willowy build with long legs, a narrow waist and light muscle, smooth deep brown skin on her throat and collarbones",
   "mark": "",
-  "heightCm": 177,
-  "clothingFamily": "revealing",
-  "clothingSubtype": "open-front coat over a midriff top",
-  "clothes": "a long tobacco-brown leather coat with a broad turned-down collar and sleeves rolled to the elbow, worn open over a short flag-red sleeveless top laced down the front with a low neckline and bare midriff, fitted gunpowder-grey breeches, a wide brown belt with an iron buckle, a flag-red neckerchief, heavy brown boots with folded tops",
+  "heightCm": 182,
+  "clothingFamily": "costume",
+  "clothingSubtype": "pirate captain",
+  "clothes": "a long open deep-wine wool captain's coat reaching the calves, with wide bleached-sand cuffs and brass buttons, a low deep-wine tricorne hat, a fitted bleached-sand linen vest laced up the front and open at the throat, a wide gunpowder-teal silk sash knotted at the hip, tight bleached-sand breeches tucked into tall deep-wine leather boots with folded tops",
   "palette": [
    [
-    "tobacco",
-    "#7c5228"
+    "deep wine",
+    "#6b1f3a"
    ],
    [
-    "gunpowder",
-    "#3b3d42"
+    "bleached sand",
+    "#e8d9b5"
    ],
    [
-    "flag red",
-    "#d62b23"
+    "gunpowder teal",
+    "#2a7a78"
    ]
   ],
-  "kit": "a short, thick-barrelled iron hand cannon with a worn wooden stock, a powder horn and a leather pouch of iron shot",
-  "variant": "iron hand cannon",
-  "work": "Smithing: casts shot and forges gun barrels for the company's armoury"
+  "kit": "a short brass-bound flintlock carbine with a dark wooden stock and a teal leather sling, and a brass powder flask",
+  "variant": "flintlock carbine",
+  "work": "Crafting: splices rope and makes rigging lines"
  },
  {
   "kind": "merc",
@@ -112,35 +112,35 @@
   "group": "firearm",
   "job": "Firearm (Ranged fighting style)",
   "id": "firearm-4",
-  "name": "Elf long-rifle sharpshooter",
-  "archetypeFamily": "stoic warrior",
-  "twist": "A silent elf sharpshooter who waits for hours behind her long gun without complaint.",
-  "personality": "silent, patient, disciplined, dependable",
-  "expression": "calm and closed-lipped, with a steady, focused gaze",
-  "face": "a long, sculpted adult elf face with dusky violet-grey skin, sharp high cheekbones, a high-bridged nose and a firm, quiet mouth; very long pointed ears swept straight back; smoke-grey hair drawn smoothly off the forehead into one long thin braid; narrow, focused yellow eyes under slim dark brows",
-  "body": "slender",
-  "bodyText": "a very tall, willowy figure with long legs, a narrow waist, toned arms and light muscle, dusky violet-grey skin",
-  "mark": "",
-  "heightCm": 182,
-  "clothingFamily": "skintight",
-  "clothingSubtype": "tight diagonal-fastened coat-dress",
-  "clothes": "a long-sleeved sniper's coat-dress of matte tarnished-brown suede, drawn skin-tight and fastened on a long diagonal from the left shoulder to the right hip with flat horn toggles, its narrow skirt ending at the knee with a slit to mid-thigh for kneeling; a quilted muted-violet shooting pad over the right shoulder and matching padded elbows, a deep frost-green wool cowl folded round the neck, close frost-green wool stockings and flat brown ankle boots",
+  "name": "Elf master gunner",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned elf master gunner who teaches young shooters the hard way and is quietly proud.",
+  "personality": "seasoned, blunt, patient, quietly proud",
+  "expression": "a dry, steady half-smile with narrowed eyes",
+  "face": "an ageless, weathered adult elf face with fair sun-weathered skin, high hard cheekbones, a strong square chin and fine lines at the corners of the eyes, long pointed ears, ash-blonde hair in a thick crown braid wound around her head, steel-grey eyes under level ash brows",
+  "body": "athletic",
+  "bodyText": "a toned, sporty build with firm shoulders and strong thighs, fair sun-weathered skin on bare muscled arms, a long pale burn scar down her bare left upper arm",
+  "mark": "body scar: a long pale burn scar down her bare left upper arm",
+  "heightCm": 174,
+  "clothingFamily": "armored",
+  "clothingSubtype": "breastplate over a sleeveless leather coat",
+  "clothes": "a polished steel breastplate with dark iron rivets and an iron-edged neck, strapped over a sleeveless russet buff leather coat that reaches mid-thigh with split skirts, bare arms, a wide walnut-black leather belt with an iron buckle, fitted smoke-blue wool breeches, tall walnut-black leather riding boots",
   "palette": [
    [
-    "tarnished brown",
-    "#4f4034"
+    "russet leather",
+    "#9a4a24"
    ],
    [
-    "frost green",
-    "#a9c4b4"
+    "smoke blue",
+    "#6f8aa8"
    ],
    [
-    "muted violet",
-    "#6b5f86"
+    "walnut black",
+    "#2a211c"
    ]
   ],
-  "kit": "a very long-barrelled flintlock rifle with a slender dark walnut stock and plain iron sights, a small powder horn and a flat leather pouch of lead balls",
-  "variant": "long flintlock rifle",
-  "work": "Survival: hunts game and brings back meat and hides for the camp"
+  "kit": "a long wheel-lock musket with an iron-inlaid walnut stock and an iron-capped powder horn on a cord",
+  "variant": "wheel-lock musket",
+  "work": "Smithing: mends musket locks in the armoury"
  }
 ]

@@ -148,49 +148,49 @@
   "group": "thrall-smithing",
   "job": "Smithing (top skill of a thrall)",
   "id": "thrall-smithing-4",
-  "name": "Roman gate-smith thrall",
-  "archetypeFamily": "gentle giant",
-  "twist": "A quiet Roman gate smith with enormous arms who treats hot iron and people gently.",
-  "personality": "quiet, gentle, patient, obedient",
-  "expression": "a soft, shy smile with lowered brows",
-  "face": "a Roman face, fair skin flushed by the heat, soft black waves reaching his ears, a thick short black beard, mild brown-hazel eyes, heavy gentle brows, a strong high-bridged nose, a wide jaw",
+  "name": "Roman nail-maker thrall",
+  "archetypeFamily": "nice guy",
+  "twist": "A warm-hearted Roman nail maker who helps every smith at the forge and serves his household gladly.",
+  "personality": "warm, helpful, devoted, easygoing, kind",
+  "expression": "a broad, easy smile with warm, attentive eyes",
+  "face": "a Roman face, fair skin with a warm forge flush across the cheeks, dark brown hair in short tight curls close to the head, clean-shaven, bright hazel eyes, a straight high-bridged nose, a broad easy smile with deep dimples, soft arched brows",
   "body": "bara",
-  "bodyText": "a towering, massive build with enormous arms, a huge chest and sculpted abs, fair heat-flushed skin with a light sheen of sweat",
+  "bodyText": "a broad sculpted chest, sculpted abs and heavy rounded shoulders, fair skin flushed warm from the forge",
   "mark": "",
-  "heightCm": 190,
+  "heightCm": 183,
   "bulge": "large",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "bare chest and arms, fitted scorched-tan hide breeches torn open at one thigh and ending at the knee, a pale rope belt with nothing hanging from it, faded ember-red cloth wraps round both shins, bare feet",
+  "clothes": "bare chest and arms, short charcoal sackcloth trousers fitted snug to the thighs with scorched, frayed hems above the knee, a plain rope belt with nothing hanging from it, a hide-tan spark-guard strip bound round his left forearm, bare feet",
   "palette": [
    [
-    "scorched tan",
-    "#8f6b48"
-   ],
-   [
-    "rope",
-    "#b39c70"
+    "charcoal sack",
+    "#4b4642"
    ],
    [
     "ember red",
-    "#8f4534"
+    "#a4473a"
+   ],
+   [
+    "hide tan",
+    "#a6835a"
    ]
   ],
-  "kit": "a long-handled forge hammer with a heavy blunt iron head",
-  "variant": "long-handled forge hammer",
-  "work": "Smithing: hammers out gate bars, hinges and heavy ironwork at the forge",
+  "kit": "an iron nail header and a tied bundle of square iron nails",
+  "variant": "nail header",
+  "work": "Smithing: draws and heads iron nails at the armoury forge",
   "heritage": "roman",
   "skin": "fair",
   "dress": "western",
-  "disposition": "Docile",
-  "before": "A smith who made gates for country villas",
+  "disposition": "Devoted",
+  "before": "A nail maker in a busy Roman street forge",
   "clothesKind": "rags",
   "ragsCut": "bare",
-  "restraintWeight": "light",
-  "restraint": "A thick, broad band of rough dark iron is closed round his neck as a collar, its front smooth and plain all the way round, with no chain.",
-  "jobPiece": "a long-handled forge hammer",
-  "keepsake": "",
-  "lowerGarment": "fitted scorched-tan hide breeches torn open at one thigh and ending at the knee"
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a nail header and a bundle of square nails",
+  "keepsake": "a small ember-red glass bead on a thin neck cord",
+  "lowerGarment": "short charcoal sackcloth trousers fitted snug to the thighs with scorched, frayed hems above the knee"
  },
  {
   "kind": "thrall",

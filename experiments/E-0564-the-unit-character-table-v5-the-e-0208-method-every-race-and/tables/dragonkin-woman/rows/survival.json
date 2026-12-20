@@ -112,36 +112,36 @@
   "group": "survival",
   "job": "Survival (work skill)",
   "id": "survival-4",
-  "name": "Dragonkin river-fish smoker",
-  "archetypeFamily": "onee-san",
-  "twist": "A comfortable, capable dragonkin who smokes river fish over alder wood and feeds the whole patrol.",
-  "personality": "warm, capable, teasing, unhurried",
-  "expression": "a relaxed, welcoming smile, eyes half narrowed",
-  "face": "warm brown skin, a soft-cheeked adult face with a broad gentle nose, full lips and a dimple on one side; welcoming green eyes with slit pupils; dark brown hair in a thick loose braid with strands falling free at the cheeks; smooth river-grey horns curving back and up; a few plum scales at the temples",
+  "name": "Dragonkin honey hunter",
+  "archetypeFamily": "genki",
+  "twist": "A bright, tireless dragonkin honey hunter who climbs wild cliffs for combs and shares them with everyone.",
+  "personality": "bright, tireless, generous, fearless",
+  "expression": "a big open grin with wide shining eyes",
+  "face": "deep brown skin with a warm sheen on the cheekbones, a few gold-flecked amber scales at the jaw; a long oval adult face with high sculpted cheekbones, a broad soft nose, full lips and a strong chin; wide-set bright amber eyes with slit pupils under straight dark brows; thick black hair in many small braids gathered high on the crown, their ends falling to the nape and wrapped with thin sunflower thread; short ridged honey-amber horns rising close behind the hairline; small brass bead earrings",
   "body": "curvy",
-  "bodyText": "warm brown skin, an hourglass figure, a full bust, a clear waist and round hips; a light scatter of plum scales over the bare shoulders; a thick smoked-plum tail",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and strong climber's arms and thighs; deep brown skin with gold-flecked amber scales running down both forearms; a thick honey-amber scaled tail",
   "mark": "",
-  "heightCm": 172,
-  "clothingFamily": "revealing",
-  "clothingSubtype": "off-shoulder blouse with a hitched skirt",
-  "clothes": "a loose river-mint linen blouse worn off both shoulders with the sleeves pushed to the elbow, a wide brown leather waist cincher laced at the front, a full smoked-plum wool skirt hitched up on one side to the knee over an alder-orange underskirt, sturdy brown leather boots; neck, shoulders and forearms bare",
+  "heightCm": 171,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crossed halter with laced knee breeches",
+  "clothes": "a sturdy lined sunflower-yellow cloth halter crossed over the bust and tied behind the neck and back, bare shoulders and midriff; deep forest-green canvas breeches fitted to the knee and laced up the outer leg with bee-brown cord, a coil of bee-brown climbing cord slung across the hips on a wide forest-green belt; bare calves and soft bee-brown hide wrap shoes",
   "palette": [
    [
-    "smoked plum",
-    "#6b4a5e"
+    "sunflower",
+    "#f6c431"
    ],
    [
-    "alder orange",
-    "#e08b4a"
+    "deep forest",
+    "#23452e"
    ],
    [
-    "river mint",
-    "#9ccfbf"
+    "bee brown",
+    "#6b4423"
    ]
   ],
-  "kit": "a long thin filleting knife and a small wooden smoking rack hung with split river fish",
-  "variant": "fish-smoking rack",
-  "work": "Survival: catches, fillets and smokes river fish for the patrol's rations"
+  "kit": "a brass beeswax smoker pot with a small bellows and a long, slim wooden-handled honey knife",
+  "variant": "smoker pot and honey knife",
+  "work": "Survival: gathers wild honeycomb and herbs, and smokes and cuts the combs for the camp's stores"
  },
  {
   "kind": "merc",
@@ -160,15 +160,15 @@
   "heightCm": 176,
   "clothingFamily": "skintight",
   "clothingSubtype": "desert scout body wraps",
-  "clothes": "opaque salt-cream cotton wraps wound close from the neck to the wrists and calves, a laced dark olive hide waist guard and matching hide bracers, a faded blue headcloth tied at the nape with short loose ends, a narrow faded blue hip cord holding a waterskin, worn olive hide sandals; only the face, hands and lower calves bare",
+  "clothes": "opaque desert-rust cotton wraps wound close from the neck to the wrists and calves, a laced dark olive hide waist guard and matching hide bracers, a faded blue headcloth tied at the nape with short loose ends, a narrow faded blue hip cord holding a waterskin, worn olive hide sandals; only the face, hands and lower calves bare",
   "palette": [
-   [
-    "salt cream",
-    "#f0e4cc"
-   ],
    [
     "faded blue",
     "#6f8fb0"
+   ],
+   [
+    "desert rust",
+    "#b8562e"
    ],
    [
     "dark olive hide",

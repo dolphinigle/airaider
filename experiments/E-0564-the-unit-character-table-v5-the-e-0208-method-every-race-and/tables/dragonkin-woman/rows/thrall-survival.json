@@ -48,43 +48,43 @@
   "group": "thrall-survival",
   "job": "Survival (top skill of a thrall)",
   "id": "thrall-survival-2",
-  "name": "Dragonkin seaweed-gatherer thrall",
-  "archetypeFamily": "earnest hard worker",
-  "twist": "A diligent dragonkin seaweed gatherer who wades out before sunrise and fills every last basket.",
-  "personality": "diligent, honest, cheerful, dependable",
-  "expression": "a bright, determined look with a small proud smile",
-  "face": "an open adult face with olive tan skin, rounded cheekbones, a short straight nose and full brows; clear sea-blue eyes; dark green hair with a wet shine in a low thick tail, damp strands at the cheeks; branching pink-tan horns shaped like coral, a few small green scales at the temples",
-  "body": "curvy",
-  "bodyText": "an hourglass figure with olive tan skin, a full bust, a clear waist, round hips and firm working arms; a scatter of green scales on the forearms; a thick kelp-green scaled tail",
+  "name": "Dragonkin mushroom-forager thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm, teasing dragonkin mushroom forager who guides newcomers through the woods and fills their baskets too.",
+  "personality": "warm, teasing, easy-going, unflappable, generous",
+  "expression": "a relaxed, knowing half-smile with teasing eyes",
+  "face": "an adult dragonkin woman's long, softly angular face with warm olive skin, a light scatter of freckles across a strong straight nose, wide-set teasing gold eyes with slit pupils under thick level brows, and a wide, lopsided smiling mouth; thick dark-green wavy hair falling to the waist, a few thin strands braided through it; broad back-curving horns of mottled brown and moss; a few mossy green scales at the temples",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs; warm olive skin, mossy green scales across the shoulders, a thick mottled green-brown scaled tail",
   "mark": "",
-  "heightCm": 171,
+  "heightCm": 174,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a snug kelp-brown sackcloth jacket tied shut at the waist with cord, short frayed sleeves, a straight knee-length wading skirt in washed sea green with a salt-white tide line at the hem, close patched brown leggings, bare feet",
+  "clothes": "a sleeveless bark-brown sackcloth bodice laced low down the front with rough cord, a deep neckline showing cleavage and bare arms and shoulders, over a frayed dull-moss wool skirt to the calf with a ragged hem, a mushroom-cream cloth strip knotted round the hips as a gathering pouch, bare feet",
   "palette": [
    [
-    "kelp brown",
-    "#6d6544"
+    "bark brown",
+    "#7a5d45"
    ],
    [
-    "sea-washed green",
-    "#7f9a8b"
+    "dull moss",
+    "#6f7a55"
    ],
    [
-    "salt white",
-    "#d5d0c2"
+    "mushroom cream",
+    "#cdbfa3"
    ]
   ],
-  "kit": "a round woven basket heaped with wet green and brown seaweed",
-  "variant": "seaweed basket",
-  "work": "Survival: gathers seaweed and shore herbs for the kitchen and the healers",
-  "disposition": "Earnest worker",
-  "before": "A shore gatherer who fed a whole fishing village",
+  "kit": "a flat woven willow basket piled with wild mushrooms",
+  "variant": "flat mushroom basket",
+  "work": "Survival: gathers wild mushrooms and herbs in the woods",
+  "disposition": "Unruffled",
+  "before": "A mushroom forager who guided travellers through the woods",
   "clothesKind": "rags",
-  "ragsCut": "fitted",
-  "restraintWeight": "none",
-  "restraint": "none",
-  "jobPiece": "a basket of seaweed",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "A broad collar of rough hide tied at the back with cord sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a flat willow basket of wild mushrooms",
   "keepsake": ""
  },
  {

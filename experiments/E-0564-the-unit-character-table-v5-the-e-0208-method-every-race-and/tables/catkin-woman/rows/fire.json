@@ -4,108 +4,108 @@
   "group": "fire",
   "job": "Fire (Magic fighting style)",
   "id": "fire-1",
-  "name": "Catkin hearth-flame keeper",
+  "name": "Catkin fire-fan dancer",
   "archetypeFamily": "onee-san",
-  "twist": "A tender catkin hearth keeper whose warm flames heat the camp and guard it at night.",
-  "personality": "warm, patient, teasing, protective",
-  "expression": "a soft, knowing smile with gentle eyes",
-  "face": "light brown human skin, a mature oval face with full cheeks, a softly rounded nose and full lips; glowing amber eyes with slit pupils under long lashes; dark red-brown hair in a loose low bun with wavy strands falling at the temples; smoky brown cat ears",
+  "twist": "A warm, teasing catkin fire dancer who spins blazing fans and looks after the younger fighters.",
+  "personality": "warm, teasing, graceful, protective",
+  "expression": "a slow, knowing smile with warm, half-lidded eyes",
+  "face": "a rounded adult face with medium brown skin, high soft cheekbones, a wide gently curved nose and full dark-rose lips; warm amber eyes with slit pupils, long lashes and a sweep of copper on the lids; long dark chocolate curls gathered in a loose side braid tied with ember-red ribbons, loose curls at the temples; dark brown cat ears with paler inner fur",
   "body": "voluptuous",
-  "bodyText": "a tall, soft, grown woman's figure with a very full bust, wide hips and soft strong thighs; smooth light brown skin; a long smoky brown cat tail",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, smooth medium brown skin, a bare brown midriff and shoulders, a long dark brown tail",
   "mark": "",
-  "heightCm": 173,
-  "clothingFamily": "uniform, plain",
-  "clothingSubtype": "housekeeper's belted tunic-coat and shawl",
-  "clothes": "a thick, roomy housekeeper's tunic-coat of hearth russet felt, buttoned down the front with big wooden buttons and belted at the waist, reaching the knee, with two deep patch pockets and wide turned-back cuffs lined in ember yellow; a pleated soft-ash wool underskirt showing from knee to calf; a soft ash knitted shawl edged in ember yellow and pinned with a plain iron brooch, thick russet stockings and brown felt ankle boots",
+  "heightCm": 170,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crossed chest wrap with panel skirt",
+  "clothes": "an ember-red silk chest wrap crossed firmly over the bust and tied behind the neck, shoulders, arms and midriff bare, a low-slung belt of smoky-indigo cloth hung with long ember-red and apricot silk panels cut into flame points that fall to the ankle and part over fitted smoky-indigo dance shorts, apricot silk cuffs at the wrists and bare feet with thin gold ankle chains",
   "palette": [
    [
-    "hearth russet",
-    "#b1532b"
+    "ember red",
+    "#c8341c"
    ],
    [
-    "ember yellow",
-    "#ffcb52"
+    "smoky indigo",
+    "#34305e"
    ],
    [
-    "soft ash",
-    "#cfc8c0"
+    "apricot",
+    "#f7b37a"
    ]
   ],
-  "kit": "a round-bellied iron hearth lantern with a ring handle, rolling golden hearth flames pouring from its open door",
-  "variant": "lantern hearth flames",
-  "work": "Cooking: tends the great kitchen hearth and slow-cooks the stews for the mess hall"
+  "kit": "a pair of folding iron-ribbed war fans with flames burning along their outer edges",
+  "variant": "fire fans",
+  "work": "Artistry: performs fire-fan dances for the camp and its guests"
  },
  {
   "kind": "merc",
   "group": "fire",
   "job": "Fire (Magic fighting style)",
   "id": "fire-2",
-  "name": "Catkin white-flame war mage",
-  "archetypeFamily": "ruthless pragmatist",
-  "twist": "A cold catkin war mage who burns the supply lines first and considers honour a luxury.",
-  "personality": "cold, calculating, disciplined, blunt",
-  "expression": "a level, unimpressed stare with a closed mouth",
-  "face": "brown human skin, a lean adult face with sharp high cheekbones, a straight narrow nose and a firm jaw; narrow bright orange eyes with slit pupils and straight dark brows; short ash-white hair slicked back from the forehead; pointed charcoal cat ears",
-  "body": "slender",
-  "bodyText": "tall and willowy with long legs, a narrow waist and light, wiry muscle; smooth brown skin; a thin sleek charcoal cat tail",
+  "name": "Catkin fire officer",
+  "archetypeFamily": "lusty",
+  "twist": "A flushed, bold catkin fire officer who openly enjoys watching her enemies scramble from the flames.",
+  "personality": "bold, flirtatious, cruel-streaked, commanding, confident",
+  "expression": "a deep flush across her cheeks and a wide, hungry smile",
+  "face": "a sharp heart-shaped adult face with fair rosy skin, always deeply flushed across the cheeks and nose, a fine straight nose, a pointed chin and full painted lips; heavy-lidded molten orange eyes with slit pupils under sharply arched brows; deep red hair in a high, voluminous ponytail with a sweeping fringe; red-brown cat ears with darker tips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, fair rosy skin, a long red-brown tail",
   "mark": "",
-  "heightCm": 176,
-  "clothingFamily": "skintight",
-  "clothingSubtype": "quilted cassock over tight breeches",
-  "clothes": "a close-cut cassock of cinder-grey wool quilted in narrow vertical channels, with a low round collar, tight sleeves and one unbroken row of small smoke-white buttons from throat to waist; below the waist it splits at the front and falls to the calf, showing a molten-orange lining and tight cinder breeches; a flat smoke-white sash, thin black gloves and slim black knee boots",
+  "heightCm": 167,
+  "clothingFamily": "military",
+  "clothingSubtype": "open officer's coat over bodice",
+  "clothes": "a cinder-plum officer's coat with brimstone-orange piping, gold epaulettes and a high collar, worn open and cut away at the waist into long tails, over a steel-blue bodice laced tight up the front with a low square neckline, fitted steel-blue riding breeches, a brimstone-orange sash at the waist, black gauntlets and tall black cavalry boots; cleavage and the curve of her hips show",
   "palette": [
    [
-    "cinder",
-    "#4e4a4a"
+    "cinder plum",
+    "#5a2a3c"
    ],
    [
-    "molten orange",
-    "#ff5a12"
+    "brimstone orange",
+    "#f07a1a"
    ],
    [
-    "smoke white",
-    "#dedbd6"
+    "steel blue",
+    "#4f7fb0"
    ]
   ],
-  "kit": "a thin, blade-straight white-hot cutting flame with an orange edge, cast from her gloved fingertips; no staff or weapon",
-  "variant": "white-hot cutting flame",
-  "work": "Smithing: cuts and tempers steel plate with her flame at the armoury"
+  "kit": "a short black officer's baton with a brass tip that throws lashing whips of flame",
+  "variant": "flame-whip baton",
+  "work": "Intimidation: thrall master who keeps the thrall pens in line"
  },
  {
   "kind": "merc",
   "group": "fire",
   "job": "Fire (Magic fighting style)",
   "id": "fire-3",
-  "name": "Catkin wildfire furnace stoker",
-  "archetypeFamily": "berserker",
-  "twist": "A loud, laughing catkin furnace stoker who hurls wildfire and throws herself into every fight.",
-  "personality": "loud, reckless, fearless, good-humoured",
-  "expression": "a huge fanged grin with wide, blazing eyes",
-  "face": "dark tan human skin with a smudge of soot on one cheek, a broad adult face with a strong chin, a short flat-bridged nose and a wide mouth with two small fangs; ember red-orange eyes with slit pupils under thick black brows; a wild, long black mane of hair, its ends glowing orange like coals; dark red cat ears",
-  "body": "curvy",
-  "bodyText": "a sturdy hourglass figure with a full bust, a clear waist, round hips, and firm shoulders and arms from shovelling; dark tan skin dusted with soot; a bristling dark red cat tail",
+  "name": "Catkin bangle fire mage",
+  "archetypeFamily": "gyaru",
+  "twist": "A chatty, glamorous catkin fire mage who sets her golden bangles ablaze and loves every admiring look.",
+  "personality": "chatty, glamorous, vain, friendly, playful",
+  "expression": "a bright, glossy grin with eyes sparkling for attention",
+  "face": "a slim oval adult face with honey-brown skin, high sharp cheekbones, a narrow straight nose and glossy full coral lips; pink-gold eyes with slit pupils, thick dark lashes and gold shimmer on the lids; long platinum-blonde waves falling past the waist with one bright pink streak at the front; cream cat ears lined with small gold studs",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, smooth honey-brown skin, bare shoulders and arms, a long cream tail",
   "mark": "",
-  "heightCm": 167,
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "cropped jacket with short breeches",
-  "clothes": "a burnt umber hide jacket cropped at the ribs with scorched ragged edges and rolled sleeves, buckled over a laced ash violet chest band, a bare midriff, short ash violet breeches slashed at the outer thigh to show wildfire orange lining, a heavy studded belt, thick stoker's gauntlets and iron-capped umber boots",
+  "heightCm": 176,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "satin sheath dress",
+  "clothes": "an ember-coral satin sheath dress, lined and cut close from a straight neckline to the ankle, held on fine gold-chain shoulder straps, slit to mid-thigh on one side, a cocoa-black velvet sash at the waist, stacks of gold bangles on both arms, gold rings on every finger and cocoa-black heeled sandals",
   "palette": [
    [
-    "burnt umber",
-    "#6a3519"
+    "ember coral",
+    "#ff6f59"
    ],
    [
-    "wildfire",
-    "#ff8a00"
+    "rich gold",
+    "#e9b23a"
    ],
    [
-    "ash violet",
-    "#8d7f93"
+    "cocoa black",
+    "#2a1c18"
    ]
   ],
-  "kit": "bursts of roaring, ragged orange wildfire thrown from her stoker's gauntlets, trailing sparks and cinders",
-  "variant": "uncontrolled wildfire",
-  "work": "Mining: breaks and hauls coal from the seam to feed the furnaces"
+  "kit": "stacked gold bangles and rings that burst into rings of flame",
+  "variant": "flaming bangles",
+  "work": "Roguery: charms and entertains guests as a courtier in the Salon"
  },
  {
   "kind": "merc",

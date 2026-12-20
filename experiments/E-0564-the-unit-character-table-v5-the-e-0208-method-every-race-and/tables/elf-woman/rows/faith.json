@@ -4,36 +4,36 @@
   "group": "faith",
   "job": "Faith (Spirit fighting style)",
   "id": "faith-1",
-  "name": "Elf lantern ascetic",
-  "archetypeFamily": "holy saint",
-  "twist": "A humble elf ascetic who owns only a lantern and gives her blessing to everyone.",
-  "personality": "humble, peaceful, generous, patient",
-  "expression": "a soft, peaceful smile with relaxed eyes",
-  "face": "an ageless adult elf face with warm golden skin, long pointed ears, high cheekbones, a slim straight nose and a full, gentle mouth; white hair cropped very short and close to the head; peaceful brown eyes under fine white brows",
-  "body": "slender",
-  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle, smooth golden skin on her bare shoulder, arm and side",
+  "name": "Elf pilgrim preacher",
+  "archetypeFamily": "joker",
+  "twist": "A jolly elf preacher who fights with prayers and a glowing relic and keeps everyone laughing.",
+  "personality": "jolly, warm-hearted, quick-witted, devout, generous",
+  "expression": "a wide open-mouthed grin with crinkled, laughing eyes",
+  "face": "an ageless adult elf face with golden tan skin, full rounded cheeks, a short straight nose, a generous wide mouth with deep smile lines, and arched expressive brows; long pointed ears with small cornflower-blue glass bead studs; honey-blonde shoulder-length curls gathered back at the nape with a lemon-yellow ribbon, a few loose curls framing the face; warm, bright brown eyes",
+  "body": "curvy",
+  "bodyText": "a curvy build with an hourglass figure, a full bust, a clear waist and round hips, smooth golden tan skin on bare shoulders, arms and one leg",
   "mark": "",
-  "heightCm": 177,
+  "heightCm": 170,
   "clothingFamily": "revealing",
-  "clothingSubtype": "one-shouldered drape with a bare side",
-  "clothes": "a long drape of undyed cream linen pinned over her left shoulder with a plain wooden pin, leaving the right shoulder, right arm and right side of the waist bare, over a snug quiet-brown linen breast wrap and matching short wrapped breeches; a thin braided brown cord belt gathers the drape at the waist, and its skirt falls to the ankles with one slit to mid-thigh; simple brown leather sandals laced around the ankles, no jewellery",
+  "clothingSubtype": "off-shoulder tunic-dress with a side slit",
+  "clothes": "an off-shoulder russet wool pilgrim's tunic-dress with short loose sleeves gathered at the upper arm, a lemon-yellow linen bodice laced closely up the front with cornflower-blue cord, a thick knotted rope belt tied low on the hips, a calf-length skirt with one side slit to mid-thigh showing a bare leg, a short cornflower-blue hooded shoulder cape, and russet leather walking boots laced to the calf",
   "palette": [
    [
-    "undyed linen",
-    "#e6dcc3"
+    "pilgrim russet",
+    "#a4542c"
    ],
    [
-    "lantern glow",
-    "#ffcb6b"
+    "lemon chiffon",
+    "#f7eb8c"
    ],
    [
-    "quiet brown",
-    "#8a6a4d"
+    "cornflower",
+    "#5b7fd6"
    ]
   ],
-  "kit": "a small round pilgrim's lantern of pale horn panes in a worn wooden frame with a rope handle, its warm golden flame giving off drifting motes of blessing light",
-  "variant": "blessing lantern",
-  "work": "Doctor: washes and tends the sick in the infirmary"
+  "kit": "a lantern-sized glass reliquary in a brass frame on a short chain, holding a small glowing white feather that sheds warm lemon-gold light",
+  "variant": "glowing glass reliquary",
+  "work": "Artistry: tells comic stories to the crowd in the mess hall"
  },
  {
   "kind": "merc",
@@ -123,8 +123,8 @@
   "mark": "",
   "heightCm": 182,
   "clothingFamily": "skintight",
-  "clothingSubtype": "form-fitted cassock",
-  "clothes": "a severe inquisitor-purple wool cassock cut skintight from throat to knee and narrow to the ankle, closed down the front by one long row of small sulphur-yellow buttons, with a stiff standing collar, long tight sleeves ending in points over the hands and a back vent to the knee; a broad black leather corset belt with a plain iron buckle, fitted ash-rose leather gloves and pointed black heeled boots",
+  "clothingSubtype": "panelled sleeveless sheath gown with pointed shoulder mantle",
+  "clothes": "a skintight inquisitor-purple suede gown pieced from narrow vertical panels, sleeveless and high at the throat, fitted close from collar to ankle with a slit at the back to the knee; a stiff ash-rose leather shoulder mantle with two long pointed ends hanging to the waist in front, its edges stitched in sulphur yellow; a narrow sulphur-yellow cord wound several times round the waist; elbow-length ash-rose leather gloves over bare upper arms and pointed black heeled boots",
   "palette": [
    [
     "inquisitor purple",

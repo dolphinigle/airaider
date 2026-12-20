@@ -4,42 +4,41 @@
   "group": "dual-wield",
   "job": "Dual wield (Melee fighting style)",
   "id": "dual-wield-1",
-  "name": "Slavic twin-hatchet miller",
-  "archetypeFamily": "berserker",
-  "twist": "A quiet Slavic miller who loses himself in red rage once his twin hatchets are drawn.",
-  "personality": "quiet, hard-working, shy, explosive in anger",
-  "expression": "a heavy, brooding stare from under lowered brows",
-  "face": "a Slavic face with ruddy fair skin, broad high cheekbones, a wide blunt nose and a heavy brow; short wild dark-ash hair, a thick full dark-ash beard, pale grey eyes",
-  "body": "musclegut",
-  "bodyText": "big muscles with a big round belly, thick arms and heavy shoulders; ruddy fair skin under thick dark-ash chest and belly hair, old pale claw scars raked across the belly",
-  "mark": "body scar: old claw scars raked over the belly",
-  "heightCm": 185,
-  "bulge": "large",
-  "clothingFamily": "revealing",
-  "clothingSubtype": "open chest, ragged shirt",
-  "clothes": "a ripped flour-white linen shirt hanging open over his bare chest and belly, sleeves torn off at the elbow, cornflower-blue cloth braces, snug dark wine wool trousers, a plain leather belt with nothing hanging from it, flour-dusted brown ankle boots",
+  "name": "Slavic sabre drillmaster",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned Slavic sabre master who drills young fighters hard with his twin sabres and is quietly proud of them.",
+  "personality": "seasoned, demanding, steady, quietly proud",
+  "expression": "a stern half-smile under his moustache",
+  "face": "a Slavic face with weathered fair skin, broad high cheekbones, a heavy brow and a broad, once-broken nose; a long healed slash scar running from his left brow across the cheek to the jaw; ash-brown hair shaved at the sides with a long tail braided from the crown down his back, a long drooping ash-brown moustache, no beard; hooded pale grey eyes",
+  "body": "bara",
+  "bodyText": "huge sculpted chest, thick arms and hard abs, weathered fair skin with a light dusting of ash-brown hair across the chest",
+  "mark": "face scar: a long slash from the left brow across the cheek to the jaw",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "one-sleeved lamellar riding coat",
+  "clothes": "a knee-length riding coat of lacquer-black lamellar plates laced with steppe-saffron cords, split at the front and sides for the saddle and lined in peony pink, one full saffron-laced sleeve on the left arm and the right arm and shoulder bare, a wide lacquer-black sash at the waist, fitted saffron wool riding trousers, tall black leather riding boots",
   "palette": [
    [
-    "flour white",
-    "#efe9dd"
+    "steppe saffron",
+    "#e8a91e"
    ],
    [
-    "dark wine",
-    "#5a0f3a"
+    "lacquer black",
+    "#2a2626"
    ],
    [
-    "cornflower",
-    "#6a8fe0"
+    "peony",
+    "#d65a74"
    ]
   ],
-  "kit": "two matching broad-bladed hatchets with worn ash-wood handles",
-  "variant": "twin broad hatchets",
-  "work": "Mining: quarries stone at the mine and cuts it into millstones and building blocks",
+  "kit": "two curved steel sabres with black-wrapped grips and peony-pink tassels, in black lacquered scabbards",
+  "variant": "twin sabres",
+  "work": "Leadership: drill trainer who trains new recruits",
   "heritage": "slavic",
-  "skin": "ruddy fair",
+  "skin": "fair",
   "dress": "northern",
-  "bodyHair": "standard",
-  "lowerGarment": "snug dark wine wool trousers"
+  "bodyHair": "light"
  },
  {
   "kind": "merc",

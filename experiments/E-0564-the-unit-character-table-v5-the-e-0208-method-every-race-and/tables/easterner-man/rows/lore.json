@@ -4,40 +4,40 @@
   "group": "lore",
   "job": "Lore (work skill)",
   "id": "lore-1",
-  "name": "Chinese ancient-script scholar",
-  "archetypeFamily": "genius scientist",
-  "twist": "A brilliant, sleepless Chinese scholar who reads dead languages and talks faster than anyone can write.",
-  "personality": "brilliant, restless, talkative, curious, absent-minded",
-  "expression": "wide-eyed and excited, lips parted mid-sentence",
-  "face": "a Chinese face, a handsome grown man in his late twenties with fair skin, a long oval jaw, a slim straight nose and high cheekbones; wide brown single-lidded eyes behind thin round brass eyeglasses, faint tired shadows under them; black hair in a collapsing bun with long stray locks around the face",
-  "body": "slender",
-  "bodyText": "tall, slender build with long limbs, fair skin, a smooth-lined narrow chest, clear collarbones and light lean muscle",
-  "mark": "",
-  "heightCm": 179,
+  "name": "Korean trophy-hall curator",
+  "archetypeFamily": "scary softie",
+  "twist": "A scarred, glaring Korean curator who guards the trophy hall and dusts every carving gently.",
+  "personality": "gruff, watchful, careful, tender",
+  "expression": "a heavy, glowering stare",
+  "face": "a Korean face with light tan skin, a strong square jaw, sharp high cheekbones, a long straight nose and thick heavy brows drawn low over glowering dark single-lidded eyes; three healed claw marks raked across the left cheek; short rough black crop, a little longer on top and falling over the brow, clean-shaven",
+  "body": "bara",
+  "bodyText": "massive light tan shoulders and chest, thick arms, sculpted abs under the close silk, a narrow waist and heavy, powerful thighs",
+  "mark": "face scar: three healed claw marks across the left cheek",
+  "heightCm": 183,
   "bulge": "none",
-  "clothingFamily": "revealing",
-  "clothingSubtype": "open chest, scholar's robe off one shoulder",
-  "clothes": "a wide-sleeved ink-blue scholar's robe slipping off one shoulder and open to the waist, baring the collarbones and half the chest, paper-cream lining and turned-back cuffs, a narrow cinnabar-red sash, loose paper-cream inner trousers and black cloth shoes",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "patterned silk doublet with a sash",
+  "clothes": "a close-fitted lacquer-black silk doublet patterned with small old-brass cloud roundels, a high collar and long tight sleeves, fastened down the front with brass toggles and stretched taut over his chest and arms; a wide cerulean silk sash wound round the waist, its ends hanging at the hip with two small brass bells; tight lacquer-black silk-wool trousers and soft black hide boots to the calf",
   "palette": [
    [
-    "ink blue",
-    "#24365e"
+    "lacquer black",
+    "#1d1c21"
    ],
    [
-    "paper",
-    "#f1e8d2"
+    "old brass",
+    "#b8892e"
    ],
    [
-    "cinnabar",
-    "#d04a2c"
+    "cerulean",
+    "#3a8fc8"
    ]
   ],
-  "kit": "a bundle of bamboo-handled writing brushes and a stack of rolled scrolls tied with red cord",
-  "variant": "brushes and scrolls",
-  "work": "Lore: scribe, translating old texts and copying them out for the library",
-  "heritage": "chinese",
-  "skin": "fair",
-  "dress": "eastern"
+  "kit": "a long feather duster of soft grey feathers on a lacquered handle and a heavy iron ring of trophy-hall keys",
+  "variant": "feather duster",
+  "work": "Lore: curates and cares for the trophy hall",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "catfolk"
  },
  {
   "kind": "merc",

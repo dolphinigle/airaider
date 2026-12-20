@@ -4,36 +4,36 @@
   "group": "tailoring",
   "job": "Tailoring (work skill)",
   "id": "tailoring-1",
-  "name": "European silk-stocking maker",
-  "archetypeFamily": "femme fatale",
-  "twist": "A velvet-voiced European who makes silk stockings and fits each pair with a slow smile.",
-  "personality": "seductive, patient, confident, perceptive",
-  "expression": "a slow, knowing smile under half-lowered lids",
-  "face": "a European face with pale, smooth skin, high cheekbones, a straight slim nose and full dark-red lips; almond-shaped green eyes with long lashes; long burgundy hair swept over one shoulder in a single deep, glossy wave; small jade drop earrings",
-  "body": "voluptuous",
-  "bodyText": "a very full bust, a clear waist, wide hips and soft strong thighs, pale smooth skin",
+  "name": "European laundry presser",
+  "archetypeFamily": "brainwashed",
+  "twist": "A calm, obedient European laundress who smiles fixedly and presses every sheet exactly as told.",
+  "personality": "calm, obedient, tidy, diligent, unquestioning",
+  "expression": "a fixed serene smile, calm unblinking eyes",
+  "face": "a European face, an adult woman's soft heart shape with pale porcelain skin, soft round cheeks, a small rounded nose and a small rosebud mouth; calm grey-blue eyes under softly arched light brows; pale golden-brown hair with a straight blunt fringe across the brow, the rest drawn into a neat smooth low bun at the nape",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, pale porcelain skin on the forearms and throat",
   "mark": "",
-  "heightCm": 173,
-  "clothingFamily": "skintight",
-  "clothingSubtype": "qipao sheath dress",
-  "clothes": "a close-fitting black-cherry silk qipao with a high collar, cap sleeves and jade piping along the slanted front closure, its narrow hem reaching the ankle with one side slit to mid-thigh, over sheer pearl silk stockings and black-cherry heeled shoes",
+  "heightCm": 164,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "laundress's work kimono with tied-back sleeves and long apron",
+  "clothes": "a long soap-mint cotton work kimono wrapped closed at a modest V neck and falling straight to the ankles, its wide sleeves tied back above the elbows by a crossed plum-grey cord, a broad plum-grey cloth sash wound flat at the waist, a long flax linen apron tied over it from chest to ankle, white cotton split-toe socks and low wooden sandals; only face, forearms and hands show",
   "palette": [
    [
-    "black cherry",
-    "#3d0f1f"
+    "soap mint",
+    "#9fd8c0"
    ],
    [
-    "jade",
-    "#3f9d7c"
+    "plum grey",
+    "#6e5a6e"
    ],
    [
-    "pearl",
-    "#ece5dc"
+    "flax",
+    "#e3d29e"
    ]
   ],
-  "kit": "a small wooden stocking frame strung with pearl silk and a plain jade measuring ribbon",
-  "variant": "silk stocking frame",
-  "work": "Tailoring: knits and fits fine silk stockings at the tailor's workshop",
+  "kit": "a heavy cast-iron flat iron with a wooden grip and a neat stack of folded white linen sheets",
+  "variant": "flat iron",
+  "work": "Tailoring: washes, presses and folds the company's linen in the laundry",
   "heritage": "european",
   "skin": "fair",
   "dress": "eastern"

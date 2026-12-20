@@ -76,36 +76,36 @@
   "group": "tailoring",
   "job": "Tailoring (work skill)",
   "id": "tailoring-3",
-  "name": "Elf master cutter",
-  "archetypeFamily": "strict disciplinarian",
-  "twist": "A strict elf cutter who measures everything twice and sends crooked seams straight back.",
-  "personality": "strict, exact, proud, fair",
-  "expression": "a cool, level look with lips pressed thin and one brow lifted",
-  "face": "a mature adult elf face with long pointed ears and small pearl ear studs, fair skin, strong angular cheekbones, dark arched brows, muted rose lips, dark brown hair in a severe twisted bun without a loose strand, sharp steel-blue eyes",
-  "body": "curvy",
-  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, upright shoulders, fair skin",
+  "name": "Elf cloak-maker",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A dramatic elf dressmaker who sews dark cloaks and swears each one carries a mighty curse.",
+  "personality": "theatrical, proud, diligent, secretly kind",
+  "expression": "a grand, self-satisfied smile with narrowed eyes, as if sharing a dark secret",
+  "face": "a poised adult elf face with fair, faintly rosy skin, long pointed ears with small black lace bows at the base, a softly pointed chin, a small upturned nose, thick straight dark brows and soft dusty rose lips; jet-black hair in a glossy hime cut with blunt brow-length bangs, long straight sidelocks cut sharp at the jaw and the back falling straight past the shoulder blades; bright crimson eyes with long lashes",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, smooth fair skin on her slim neck and hands",
   "mark": "",
   "heightCm": 176,
-  "clothingFamily": "uniform, body-hugging",
-  "clothingSubtype": "tailor's waistcoat and narrow skirt",
-  "clothes": "petrol blue wool waistcoat buttoned tight with two rows of dark buttons, a close-fitting powder pink blouse with a crisp standing collar and sleeves held by garters, a narrow dark moss skirt cut straight to below the knee with a short back slit, dark stockings and heeled laced shoes",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced velvet bodice with a narrow fitted skirt",
+  "clothes": "a midnight-green velvet bodice laced tight up the front with dusty rose cord, long close sleeves ending in deep black lace cuffs, a tall standing ruffled collar of black lace framing the throat, a narrow ankle-length midnight-green skirt fitted close down the hips and legs with one side slit to mid-thigh, plain dusty rose ribbon tapes looped loosely round her neck and one wrist, black heeled lace-up ankle boots",
   "palette": [
    [
-    "petrol blue",
-    "#1d5a78"
+    "midnight green",
+    "#13362e"
    ],
    [
-    "powder pink",
-    "#e3b9b4"
+    "dusty rose",
+    "#c78a92"
    ],
    [
-    "dark moss",
-    "#5a5f2e"
+    "black lace",
+    "#18151a"
    ]
   ],
-  "kit": "long steel cutting shears and a flat piece of white tailor's chalk",
-  "variant": "long cutting shears",
-  "work": "Tailoring: marks and cuts cloth and inspects every finished seam in the tailor's shop"
+  "kit": "a pair of oversized black-iron tailor's shears with dusty rose handles, and a round dusty rose pin cushion strapped to her wrist",
+  "variant": "tailor's shears",
+  "work": "Tailoring: cuts and sews dark cloaks in the loom room"
  },
  {
   "kind": "merc",

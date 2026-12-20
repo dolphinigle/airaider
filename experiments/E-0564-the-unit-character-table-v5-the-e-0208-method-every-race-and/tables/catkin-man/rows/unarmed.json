@@ -41,38 +41,38 @@
   "group": "unarmed",
   "job": "Unarmed (Melee fighting style)",
   "id": "unarmed-2",
-  "name": "Catkin dock boxer",
-  "archetypeFamily": "bad boy",
-  "twist": "A brawling catkin dock boxer who breaks every rule and buys his opponents supper.",
-  "personality": "cocky, rowdy, reckless, generous",
-  "expression": "insolent crooked grin, one fang showing",
-  "face": "a rugged adult puma's face with rough tan fur, a pale cream muzzle edged in dark brown, a broad flat nose, a heavy square jaw, rounded ears and insolent gold eyes; slicked-back black hair growing from his crown fur, a few strands loose at the brow",
+  "name": "Catkin novice wrestler",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A determined catkin novice wrestler who trains with his bare fists and never stays down for long.",
+  "personality": "determined, earnest, stubborn, good-natured",
+  "expression": "a set jaw with a hopeful, fighting grin",
+  "face": "a broad, handsome young adult brown tabby cat's face with warm brown fur, bold dark stripes across the brow and down the cheeks, a cream chin and lower muzzle, a short wide muzzle, a dark brown nose, a square adult jaw and thick determined brows; short sleek brown fur over his crown with a dark striped blaze, no head hair, rounded upright ears; bright green eyes",
   "body": "bara",
-  "bodyText": "bara furry build, huge shoulders and arms, a massive chest and sculpted abs, rough tan fur with a pale cream furry chest, a long healed slash across the bare chest, a thick dark-tipped tail",
-  "mark": "body scar: a long healed slash across the bare chest",
-  "heightCm": 188,
+  "bodyText": "bara furry build, broad heavy shoulders, a deep chest, sculpted abs and thick arms and thighs; warm brown tabby fur with dark bars over the shoulders and arms, a cream furry chest, a thick striped tail",
+  "mark": "",
+  "heightCm": 186,
   "bulge": "large",
   "clothingFamily": "revealing",
-  "clothingSubtype": "ripped open shirt",
-  "clothes": "a ripped dock-teal linen shirt with the sleeves torn off, hanging open over the scarred chest and abs and ending at the waist, tight brown wool breeches, a plain leather belt with nothing hanging from it, scuffed brown ankle boots",
+  "clothingSubtype": "open chest: short sparring jacket",
+  "clothes": "a short brick-red cotton sparring jacket with wide three-quarter sleeves, hanging open over his bare furry chest and abs and ending above the waist, its edges trimmed in a narrow charcoal-teal band; fitted wheat-coloured cotton trousers snug on his thick thighs and bound tight at the ankles with charcoal-teal cloth strips, a plain charcoal-teal belt with nothing hanging from it, bare feet",
   "palette": [
    [
-    "dock teal",
-    "#2a7f86"
+    "brick red",
+    "#a6382c"
    ],
    [
-    "leather brown",
-    "#61402a"
+    "wheat",
+    "#e2c784"
    ],
    [
-    "tape white",
-    "#f0ece4"
+    "charcoal teal",
+    "#2a4448"
    ]
   ],
-  "kit": "no weapon, big fists bound in off-white linen tape up to the mid-forearm",
-  "variant": "taped-fist boxing",
-  "work": "Animal Handling: feeds, brushes and waters the cart oxen in the stables",
-  "lowerGarment": "tight brown wool breeches"
+  "kit": "no weapon, his bare fists wrapped in wheat-coloured cloth tape over the knuckles and wrists",
+  "variant": "taped bare fists",
+  "work": "Athletics: hauls water and stacks logs in the Work Yard",
+  "lowerGarment": "fitted wheat-coloured cotton trousers"
  },
  {
   "kind": "merc",

@@ -4,37 +4,37 @@
   "group": "holy",
   "job": "Holy (Spirit fighting style)",
   "id": "holy-1",
-  "name": "Indian gentle giant temple healer",
-  "archetypeFamily": "gentle giant",
-  "twist": "A vast, peaceful Indian healer whose golden light settles over the wounded like a blanket.",
-  "personality": "calm, patient, compassionate, soft-spoken, protective",
-  "expression": "a warm, unhurried half-smile with kind, heavy-lidded eyes",
-  "face": "an Indian face, deep warm brown skin, a broad strong nose, full lips, thick dark brows, compassionate brown eyes, a smoothly shaved head and a soft full black beard",
+  "name": "Indian dawn-god healer",
+  "archetypeFamily": "divine entity",
+  "twist": "A radiant Indian dawn god in mortal form who heals the company with calm, golden light.",
+  "personality": "radiant, calm, gracious, gently proud",
+  "expression": "a serene, knowing half-smile",
+  "face": "an Indian face, deep warm brown skin, long black hair drawn up in a high topknot bound with stacked gold rings, glowing warm amber eyes under level dark brows, a straight strong nose, full calm lips, a clean-shaven square jaw",
   "body": "bara",
-  "bodyText": "huge sculpted bara build, broad deep-brown chest and shoulders, thick arms, defined abs",
+  "bodyText": "massive bara build, broad deep-brown shoulders, heavy pecs and sculpted abs, thick strong arms",
   "mark": "",
-  "heightCm": 190,
+  "heightCm": 188,
   "bulge": "none",
   "clothingFamily": "revealing",
-  "clothingSubtype": "one-shoulder drape",
-  "clothes": "a glowing marigold silk drape thrown over one shoulder and across the back, bare chest, a long white cotton waistcloth wrapped and pleated to the ankle, a dusk-mauve cloth belt, bare feet",
+  "clothingSubtype": "long open vest over bare chest",
+  "clothes": "a long sleeveless dawn-apricot silk vest edged in sky-gold, open to the navel over his bare chest and abs and falling to the knees behind, loose deep-lapis silk trousers gathered at the ankles, a twisted sky-gold waist cord, wide gold cuffs on both wrists, bare feet",
   "palette": [
    [
-    "marigold glow",
-    "#ffb52e"
+    "dawn apricot",
+    "#f7b38a"
    ],
    [
-    "healer white",
-    "#fdfaf0"
+    "sky gold",
+    "#f4cf4e"
    ],
    [
-    "dusk mauve",
-    "#8d6b8f"
+    "deep lapis",
+    "#26407e"
    ]
   ],
-  "kit": "a wide, soft blanket of warm golden light spreading from his open hands",
-  "variant": "healing light blanket",
-  "work": "Doctor: tends the sick in the infirmary",
+  "kit": "warm golden dawn light pouring from his open palms, and a small brass healing lamp",
+  "variant": "dawn halo light",
+  "work": "Doctor: tending the wounded in the infirmary",
   "heritage": "indian",
   "skin": "brown",
   "dress": "southern"
@@ -57,19 +57,19 @@
   "bulge": "none",
   "clothingFamily": "armored",
   "clothingSubtype": "ritual scale cuirass",
-  "clothes": "a fitted ritual gold scale cuirass with sun-ridged shoulder plates over a long oasis-turquoise under-robe split at the sides, a night-wine sash, gold-scaled bracers, bare upper arms",
+  "clothes": "a fitted sun-polished gold scale cuirass with sun-ridged shoulder plates over a long sunrise-coral under-robe split at the sides, a deep-indigo sash, gold-scaled bracers, bare upper arms",
   "palette": [
    [
-    "ritual gold",
-    "#dba32c"
+    "sun-polished gold",
+    "#e8c04a"
    ],
    [
-    "oasis turquoise",
-    "#49b3ad"
+    "sunrise coral",
+    "#e86a4a"
    ],
    [
-    "night wine",
-    "#4a1f3f"
+    "deep indigo",
+    "#1f2558"
    ]
   ],
   "kit": "his lady's lantern-mace: a sunburst-flanged gold head caging a glowing sun-crystal",

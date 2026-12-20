@@ -180,43 +180,43 @@
   "group": "thrall-athletics",
   "job": "Athletics (top skill of a thrall)",
   "id": "thrall-athletics-5",
-  "name": "Catkin governor's-daughter thrall",
-  "archetypeFamily": "ojou-sama",
-  "twist": "A proud catkin governor's daughter who saws her share of logs and refuses anyone's pity.",
-  "personality": "proud, dignified, stubborn, composed",
-  "expression": "a cool, haughty look with a lifted chin",
-  "face": "an elegant adult face with porcelain skin, high cheekbones, a slim straight nose and fine pale brows; straight platinum hair to the hips with one half-tail tied at the side without a ribbon; snow-white cat ears; ice-violet eyes",
-  "body": "slender",
-  "bodyText": "tall and willowy with long legs, a narrow waist, straight shoulders and light muscle; smooth porcelain skin; a long silky white tail",
-  "mark": "",
-  "heightCm": 168,
-  "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "fitted riding habit",
-  "clothes": "a close-cut faded plum riding habit jacket with tarnished silver buttons, scuffed at the elbows, a limp dusty-cream jabot collar, a narrow plum riding skirt split at the front over close cream breeches, and cracked dark riding boots; covered from neck to toe",
+  "name": "Catkin water-bearer thrall",
+  "archetypeFamily": "berserker",
+  "twist": "A quiet catkin water carrier who hauls heavy buckets calmly until any fight wakes her red rage.",
+  "personality": "quiet, steady, patient, explosive when provoked",
+  "expression": "a low, smouldering glare with a tight jaw",
+  "face": "a strong adult face with deep brown skin, a broad brow, high rounded cheekbones, a wide nose and full lips; three healed claw lines across her left cheek; fierce gold eyes with slit pupils under heavy straight brows; thick dark-auburn curls tied in a high bushy tail; tawny lion-coloured cat ears with pale inner fur",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders and strong thighs, smooth deep brown skin on bare arms and shoulders; a long tawny tail with a dark tuft at its tip",
+  "mark": "face scar: three healed claw lines across her left cheek",
+  "heightCm": 174,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "water-bearer's guild dress, sleeves torn off",
+  "clothes": "a battered washed-blue heavy wool water-bearer's guild dress with a fitted bodice patched in damp-grey cloth, its sleeves torn off at the shoulder leaving the arms bare, a faded rust guild band round the waist, and the long skirt knotted up at one hip to the knee over frayed damp-grey breeches, feet bare",
   "palette": [
    [
-    "faded plum",
-    "#6d4561"
+    "washed well blue",
+    "#5c7893"
    ],
    [
-    "tarnished silver",
-    "#a2a3a6"
+    "damp grey",
+    "#7c7b75"
    ],
    [
-    "dusty cream",
-    "#ddd2bc"
+    "guild rust",
+    "#9e5e3c"
    ]
   ],
-  "kit": "a wooden-framed bow saw with a long toothed blade",
-  "variant": "bow saw",
-  "work": "Athletics: saws logs into firewood in the Work Yard",
-  "disposition": "Captured noble",
-  "before": "A governor's daughter who rode with the hunt",
+  "kit": "a heavy wooden water bucket with dark iron hoops and a rope handle",
+  "variant": "wooden water bucket",
+  "work": "Athletics: hauls water from the well for the Work Yard",
+  "disposition": "Violent",
+  "before": "A water-bearer for a city guild of well-keepers",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "heavy",
-  "restraint": "A rigid bar of rough dark iron holds her two wrist cuffs a forearm's length apart, iron fetters joined by a short chain close round both ankles over her boots, and a hinged iron collar sits round her neck, its front smooth and plain all the way round.",
-  "jobPiece": "bow saw",
-  "keepsake": "a tarnished silver riding brooch pinned at her jabot"
+  "restraint": "A rough dark iron-and-rawhide harness strapped over both shoulders and buckled round her ribs, framing her firm shoulders; a rough iron cuff on her left wrist and a rough iron cuff on her right wrist, each chained short to the harness at her sides; and a riveted iron collar round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a heavy wooden water bucket",
+  "keepsake": ""
  }
 ]

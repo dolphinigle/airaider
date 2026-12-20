@@ -4,36 +4,36 @@
   "group": "faith",
   "job": "Faith (Spirit fighting style)",
   "id": "faith-1",
-  "name": "Wolfkin battle-hymn leader",
-  "archetypeFamily": "idol / diva",
-  "twist": "A commanding wolfkin hymn leader whose deep voice carries a whole army through its darkest hour.",
-  "personality": "commanding, passionate, generous, proud",
-  "expression": "a proud, radiant smile with a steady gaze",
-  "face": "dark brown skin, a mature oval face with high rounded cheekbones, a broad soft nose and full plum-tinted lips; radiant amber eyes under strong arched brows; voluminous black curls to the shoulders held back by a smooth gold band; tall black wolf ears",
+  "name": "Wolfkin pilgrim guide",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm, teasing wolfkin pilgrim guide who leads travellers by relic lantern and blesses each at parting.",
+  "personality": "warm, teasing, devout, steady, caring",
+  "expression": "a knowing half-smile with one brow raised",
+  "face": "a mature adult face with olive skin, a long straight nose, a defined jaw and a wide, curving mouth; warm hazel eyes set wide under dark arched brows; dark brown hair in loose waves past the shoulders with one thin braid down the left side; tall dark-brown wolf ears with paler inner fur",
   "body": "voluptuous",
-  "bodyText": "tall voluptuous build, a very full bust, a defined waist, wide hips and soft strong thighs, smooth dark brown skin, a thick black wolf tail",
+  "bodyText": "a very full bust, wide hips and soft strong thighs; olive skin on the arms and shoulders; a thick dark-brown wolf tail",
   "mark": "",
-  "heightCm": 176,
-  "clothingFamily": "skintight",
-  "clothingSubtype": "mermaid gown",
-  "clothes": "a plum-red velvet choir gown cut close from shoulder to knee and flaring into a mermaid hem, a deep square neckline over a firm structured bodice, a peach-gold satin stole with plain embroidered edges, long fluted pale blue sleeves, plum heeled shoes",
+  "heightCm": 173,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "pilgrim robe with a cleavage window and side slits",
+  "clothes": "a plum-wine wool hooded pilgrim robe with the hood down on the shoulders, fitted to the waist by a beeswax-yellow corded belt, a diamond window at the neckline laced across with grey cord showing cleavage, wide sleeves turned back at the wrist, long side slits to mid-thigh over fitted pilgrim-grey wool leggings, a short grey travelling capelet, and worn grey leather sandals laced up the calf",
   "palette": [
    [
-    "choir plum-red",
-    "#961955"
+    "plum wine",
+    "#6e2f4f"
    ],
    [
-    "peach gold",
-    "#fac382"
+    "beeswax",
+    "#e7b85a"
    ],
    [
-    "morning blue",
-    "#a0c8eb"
+    "pilgrim grey",
+    "#9b9792"
    ]
   ],
-  "kit": "a short gilded choir baton with a glowing amber tip, its warm golden light swelling with her battle hymns",
-  "variant": "battle hymns",
-  "work": "Artistry: sings and leads the evening chorus on the tavern stage"
+  "kit": "a shoulder-high wooden pilgrim staff with a brass relic lantern hung from its head, a small carved relic and a soft beeswax flame inside",
+  "variant": "relic lantern staff",
+  "work": "Doctor: runs the bathhouse's warm soaks and rubs out tired travellers' sore muscles"
  },
  {
   "kind": "merc",
@@ -76,36 +76,36 @@
   "group": "faith",
   "job": "Faith (Spirit fighting style)",
   "id": "faith-3",
-  "name": "Wolfkin temple servant",
-  "archetypeFamily": "brainwashed",
-  "twist": "A placid wolfkin temple servant who smiles, obeys and repeats the same soft blessing to all.",
-  "personality": "placid, obedient, gentle, tireless",
-  "expression": "a soft, fixed smile with calm, empty eyes",
-  "face": "fair, even skin, a smooth, slender adult face with a long delicate nose, fine level brows and pale rose lips; blank lilac eyes with heavy lashes and little shine; perfectly straight pale-grey hair to the mid-back, parted in the centre and tucked behind the shoulders; neat pale grey wolf ears",
-  "body": "slender",
-  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, fair unblemished skin, a sleek, well-brushed pale grey wolf tail",
+  "name": "Wolfkin pilgrim drummer",
+  "archetypeFamily": "genki",
+  "twist": "A bright, loud wolfkin pilgrim drummer who marches with the holy company and cheers every tired step.",
+  "personality": "bright, loud, tireless, faithful, encouraging",
+  "expression": "a wide open grin, eyes bright",
+  "face": "an adult face with light peach skin, freckles across the nose and cheeks, a strong square jaw, a straight short nose and a wide mouth; bright green eyes under thick copper brows; long copper-red hair in two waist-length braids wound with sunrise-yellow ribbon, a short straight fringe; russet wolf ears with cream tips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips; light freckled peach skin on the arms and knees; a bushy russet wolf tail with a cream tip",
   "mark": "",
-  "heightCm": 171,
-  "clothingFamily": "uniform, body-hugging",
-  "clothingSubtype": "fitted temple tunic dress",
-  "clothes": "a spotless shell-pink temple tunic dress fitted smoothly from shoulder to hip, long narrow sleeves, a high stiff cool-grey collar, a muted green sash wound flat at the waist, a straight knee-length skirt, cool-grey gloves and stockings, soft pink slippers",
+  "heightCm": 166,
+  "clothingFamily": "military",
+  "clothingSubtype": "infantry drummer's jacket, fitted",
+  "clothes": "a short pilgrim-green wool drummer's jacket cropped at the waist and buttoned to a high collar, sunrise-yellow braided frogging across the front, yellow shoulder cords and short fringed epaulettes, a plaster-pink pleated wool skirt to the knee, a white leather cross-belt for the drum, and pilgrim-green buttoned gaiters over brown leather shoes; knees bare",
   "palette": [
    [
-    "shell pink",
-    "#f5d7d7"
+    "pilgrim green",
+    "#2f7f5f"
    ],
    [
-    "cool grey",
-    "#a5afb4"
+    "sunrise yellow",
+    "#f6c63a"
    ],
    [
-    "muted green",
-    "#6e9669"
+    "plaster pink",
+    "#f0b8a8"
    ]
   ],
-  "kit": "a small silver offering bowl filled with pale, softly glowing water for her repeated blessings",
-  "variant": "offering-bowl blessings",
-  "work": "Cooking: ladles out soup and bread in the mess hall"
+  "kit": "a shallow wooden side drum with yellow rope tensioning, hung with small brass relic charms and ribbons, and two wooden drumsticks",
+  "variant": "relic-hung side drum",
+  "work": "Artistry: drums the marching songs and dance rhythms for the camp's evening gatherings"
  },
  {
   "kind": "merc",

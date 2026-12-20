@@ -43,39 +43,39 @@
   "group": "roguery",
   "job": "Roguery (work skill)",
   "id": "roguery-2",
-  "name": "Island Salon hostess",
-  "archetypeFamily": "sweetheart",
-  "twist": "A sweet Island hostess who dances with shy guests and makes them feel brave.",
-  "personality": "kind, encouraging, gentle, cheerful",
-  "expression": "a soft dimpled smile, bright welcoming eyes",
-  "face": "a Polynesian islander face, warm brown skin, long springy dark curls woven with pink frangipani and hibiscus, warm brown eyes, a broad soft nose, round full cheeks, deep dimples",
+  "name": "Island salon hostess",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm, teasing Island hostess who runs the Salon's bar and keeps every guest laughing.",
+  "personality": "warm, teasing, easy-going, capable, motherly",
+  "expression": "a knowing half-smile, eyes crinkled with amusement",
+  "face": "a Pacific islander face, warm brown skin, deep dimples in full rounded cheeks, wide-set warm brown eyes under long lashes and strong dark brows, a soft rounded nose, a wide laughing mouth, thick black curls piled in a loose side bun with a flamingo-pink hibiscus tucked in",
   "body": "curvy",
-  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth brown shoulders and belly",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; warm brown bare midriff, shoulders and legs",
   "mark": "",
-  "heightCm": 163,
+  "heightCm": 166,
   "clothingFamily": "skimpy",
-  "clothingSubtype": "striped tube top with a big bell-tailed bow sash",
-  "clothes": "a cropped lilac-pink silk tube top patterned with palm-green tiger stripes, bare shoulders and midriff, tiny ruffled lilac silk shorts, a palm-green silk sash tied in a huge bow at the small of the back with honey-gold bells on its long tails, honey-gold flower garlands at the wrists, a woven flower crown",
+  "clothingSubtype": "band top under open jacket with short skirt",
+  "clothes": "open mother-of-pearl silk bolero with short puffed sleeves over a black band top, bare midriff, short tiered flamingo-pink skirt over fitted black shorts, strands of black pearls at the throat and wrists, woven flat sandals",
   "palette": [
    [
-    "lilac pink",
-    "#e2a3c7"
+    "black pearl",
+    "#22252b"
    ],
    [
-    "palm green",
-    "#3f7a3b"
+    "mother of pearl",
+    "#e8e1ea"
    ],
    [
-    "honey",
-    "#e8b54a"
+    "flamingo",
+    "#f07c8e"
    ]
   ],
-  "kit": "a hibiscus flower crown and a small skin-headed hand drum tied with honey-gold cord",
-  "variant": "island hand drum",
-  "work": "Roguery: Salon courtier, dancing with and putting guests at ease",
-  "heritage": "beach",
+  "kit": "a pair of carved coconut cups and a round clay rum jug on a woven cord",
+  "variant": "coconut cups and rum jug",
+  "work": "Roguery: runs the Salon's bar and keeps the guests charmed and laughing",
+  "heritage": "island",
   "skin": "brown",
-  "dress": "catfolk"
+  "dress": "southern"
  },
  {
   "kind": "merc",
@@ -160,38 +160,38 @@
   "group": "roguery",
   "job": "Roguery (work skill)",
   "id": "roguery-5",
-  "name": "Mediterranean Salon companion",
-  "archetypeFamily": "ojou-sama",
-  "twist": "A regal Mediterranean companion who plays chess with princes and grants her company like a favour.",
-  "personality": "regal, proud, clever, poised",
-  "expression": "a cool half-smile, lowered lashes, composed",
-  "face": "a Mediterranean face, light olive skin, dark hair in a smooth low chignon with a gold pin, clear grey eyes, a straight classical nose, strong dark brows, a long elegant neck",
+  "name": "Mediterranean lady-in-waiting",
+  "archetypeFamily": "tsundere",
+  "twist": "A prickly Mediterranean lady-in-waiting who scolds every suitor and dances with each one anyway.",
+  "personality": "proud, sharp-tongued, prickly, secretly kind",
+  "expression": "a sharp frown with a faint blush, chin raised",
+  "face": "a Mediterranean face, light olive skin, dark auburn ringlets pinned up at the sides with powder-blue ribbons and falling at the back, flashing green eyes under sharp arched brows, a straight high-bridged nose, a small pointed chin, lips pressed into a pout",
   "body": "curvy",
-  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth light olive arms",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; light olive shoulders, arms and collarbones",
   "mark": "",
-  "heightCm": 172,
+  "heightCm": 168,
   "clothingFamily": "skintight",
-  "clothingSubtype": "full-length qipao",
-  "clothes": "an ankle-length jade satin qipao fitted close from a high mandarin collar to the ankle, long close sleeves, black piping and black frog buttons across the chest, a slit to mid-thigh, a silver collar necklace",
+  "clothingSubtype": "satin corset gown",
+  "clothes": "butter-yellow satin corset gown fitted close from a square neckline to the knee, laced up the back in black cord, bare shoulders, black lace cuffs at the elbows, a powder-blue ribbon choker, sheer black stockings, black buckled heeled shoes",
   "palette": [
    [
-    "jade",
-    "#2e9d74"
+    "butter yellow",
+    "#f3dc7a"
    ],
    [
-    "black",
-    "#151515"
+    "black lace",
+    "#1c1a1f"
    ],
    [
-    "silver",
-    "#c4c8ce"
+    "powder blue",
+    "#b7d2e8"
    ]
   ],
-  "kit": "an onyx-and-ivory travelling chess box and a gold signet ring",
-  "variant": "travelling chess box",
-  "work": "Roguery: Salon courtier, keeping noble company at court games",
+  "kit": "a folding black lace hand fan on ivory sticks",
+  "variant": "lace hand fan",
+  "work": "Roguery: the Salon's courtier, partnering guests in court dances and keeping polite company",
   "heritage": "mediterranean",
   "skin": "olive",
-  "dress": "eastern"
+  "dress": "western"
  }
 ]

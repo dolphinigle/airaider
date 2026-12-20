@@ -4,40 +4,40 @@
   "group": "alchemy",
   "job": "Alchemy (work skill)",
   "id": "alchemy-1",
-  "name": "Slavic wild-haired metal alchemist",
-  "archetypeFamily": "genius scientist",
-  "twist": "A wild-haired Slavic alchemist who melts metals into potions and laughs at caution.",
-  "personality": "brilliant, reckless, curious, proud",
-  "expression": "a wide, daring grin with bright, eager eyes",
-  "face": "a Slavic face with pale skin, high wide cheekbones and a strong straight nose; thick white-ash hair standing up in wild swept spikes, dark ash brows, short stubble along a square jaw; vivid green eyes, one pale and one deep emerald",
-  "body": "bara",
-  "bodyText": "huge sculpted build, pale broad chest, sharply cut abs, thick pale arms and a strong neck",
+  "name": "Nordic apothecary",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A precise Nordic apothecary who weighs every drop of his salves and oils and allows no careless work.",
+  "personality": "precise, demanding, honest, quietly proud",
+  "expression": "a cool, appraising look with one brow slightly raised",
+  "face": "a Nordic face with fair rosy skin, a broad clear forehead, a short straight nose, a firm square clean-shaven jaw and a small cleft chin; ash-blond hair cut short and combed neatly back; level pale brows over cool pale grey eyes",
+  "body": "lean",
+  "bodyText": "lean, long-limbed and wiry, a flat hard stomach and narrow hips, fair rosy skin",
   "mark": "",
-  "heightCm": 186,
+  "heightCm": 183,
   "bulge": "none",
-  "clothingFamily": "revealing",
-  "clothingSubtype": "open chest, long coat",
-  "clothes": "a knee-length molten-bronze coat with a stand-up collar and scale-patterned hems, held by one bronze chain clasp at the collarbones and hanging wide open over his bare chest and abs, heavy red hide gloves to the elbow, a broad dark belt with a poison-green sash, fitted dark brown trousers and bronze-capped boots",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted apothecary's coat",
+  "clothes": "a hip-length apothecary-plum wool coat with a high stiff collar, buttoned on a slant from the throat to the hip with polished copper buttons and cut close to the chest and narrow waist, slim sleeves with ice-blue linen cuffs turned back at the wrist, slim copper-brown leather breeches, tall black riding boots and thin copper-brown leather gloves",
   "palette": [
    [
-    "molten bronze",
-    "#c47b27"
+    "apothecary plum",
+    "#5a1f4a"
    ],
    [
-    "glove red",
-    "#a91e22"
+    "ice glass",
+    "#bcd6e8"
    ],
    [
-    "poison green",
-    "#49c06a"
+    "still copper",
+    "#b8693a"
    ]
   ],
-  "kit": "a small iron crucible of bubbling green-glowing metal and a pair of long iron tongs",
-  "variant": "crucible and tongs",
-  "work": "Alchemy: melts metals and minerals into strong potions in the alchemy workshop",
-  "heritage": "slavic",
-  "skin": "pale",
-  "dress": "dragonkin",
+  "kit": "a small brass balance scale with nested weights and a set of slender glass droppers",
+  "variant": "brass balance scale",
+  "work": "Alchemy: distils salves and fragrant oils at the still",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "western",
   "bodyHair": "none"
  },
  {

@@ -4,36 +4,36 @@
   "group": "draconic",
   "job": "Draconic (Spirit fighting style)",
   "id": "draconic-1",
-  "name": "Dragonkin storm-dragon runner",
-  "archetypeFamily": "genki",
-  "twist": "An exuberant dragonkin who races beside her small storm dragon spirit and shouts its name in battle.",
-  "personality": "exuberant, loud, loyal, fearless, tireless",
-  "expression": "a wide open grin, bright eager eyes",
-  "face": "an adult face with light tan skin, a strong short nose, full cheeks and a wide mouth with one small fang; thick spiky blue hair to the nape with bright yellow ends; electric yellow eyes with slit pupils, bold dark brows; short blue-grey horns bent in zigzags like lightning; a few small blue scales at the temples",
-  "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, clear waist, round hips and firm runner's thighs; light tan skin, small blue scales on the shoulders; a thick blue scaled tail with a yellow tip",
+  "name": "Dragonkin serpent-pact broker",
+  "archetypeFamily": "schemer",
+  "twist": "A soft-smiling dragonkin who strikes quiet bargains with an old serpent dragon spirit and keeps the better half.",
+  "personality": "patient, polite, calculating, quietly greedy",
+  "expression": "a soft closed-lip smile with half-lowered eyes",
+  "face": "cool ivory skin with a fine line of pale jade scales along the jaw; a narrow, angular adult face with high sharp cheekbones, a long straight nose, a small pointed chin and thin violet-tinted lips; narrow gold eyes with slit pupils under straight dark brows; glossy blue-black hair drawn back flat from the brow and gathered in a sleek low tail over one shoulder; long ridged black horns sweeping straight back past the crown",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle; cool ivory skin with a few jade scales at the wrists; a long slim jade scaled tail",
   "mark": "",
-  "heightCm": 168,
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "cropped festival happi with bare midriff",
-  "clothes": "a short storm-blue festival happi with cloud-grey swirl trim and wide elbow sleeves, cropped at the ribs and tied firmly shut over a cloud-grey chest wrap, bare midriff, a bolt-yellow sash knotted at the side, tight storm-blue knee breeches, cloud-grey shin wraps and split-toed cloth boots",
+  "heightCm": 178,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted gown with tailored jacket bodice",
+  "clothes": "a black-jade wool gown fitted close from throat to hip, its bodice cut like a tailored jacket with a high standing serpent-violet collar and a single row of small gold buttons down the front, a narrow serpent-violet leather belt with a gold buckle at the waist, long close sleeves ending in antique-ivory silk cuffs, and a straight column skirt to the ankle with a short back kick pleat; pointed black heeled boots",
   "palette": [
    [
-    "storm blue",
-    "#3d7be0"
+    "black jade",
+    "#0f2a24"
    ],
    [
-    "bolt yellow",
-    "#ffe14a"
+    "antique ivory",
+    "#efe4c8"
    ],
    [
-    "cloud grey",
-    "#b4bcc8"
+    "serpent violet",
+    "#6a3e9a"
    ]
   ],
-  "kit": "a small storm dragon spirit, dog-sized, with a blue-grey cloud body, a yellow mane and little sparks along its back",
-  "variant": "small storm dragon",
-  "work": "Athletics: hauls water and stacks split logs in the Work Yard"
+  "kit": "a coiling black-jade serpent dragon spirit with an antique-ivory belly, long and thin as a tiger is long, with a smooth hornless head and gold eyes, and a folded contract sealed with plain violet wax",
+  "variant": "serpent dragon spirit",
+  "work": "Negotiation: brokers contracts and supply deals for the company's traders"
  },
  {
   "kind": "merc",

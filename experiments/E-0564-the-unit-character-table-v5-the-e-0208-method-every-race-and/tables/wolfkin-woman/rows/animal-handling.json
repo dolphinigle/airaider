@@ -4,36 +4,36 @@
   "group": "animal-handling",
   "job": "Animal Handling (work skill)",
   "id": "animal-handling-1",
-  "name": "Wolfkin sled-dog runner",
+  "name": "Wolfkin dairymaid",
   "archetypeFamily": "genki",
-  "twist": "A bright, noisy wolfkin who raises the sled dogs and runs beside the team instead of riding.",
-  "personality": "cheerful, loud, tireless, affectionate",
-  "expression": "a wide open grin, bright eager eyes",
-  "face": "an adult heart-shaped face with light skin and wind-pinked cheeks, a short straight nose, a wide mouth with a small fang, icy blue eyes under pale brows, white-blonde hair in two thick braids with loose wisps at the brow, upright grey wolf ears with white inner fur",
+  "twist": "A bright, tireless wolfkin dairymaid who milks the whole herd before breakfast and greets everyone loudly.",
+  "personality": "bright, loud, tireless, friendly",
+  "expression": "a big open-mouthed grin with raised brows and shining eyes",
+  "face": "a broad, sunny adult face with light peach skin, a heavy dusting of freckles across the nose and cheeks, a short button nose, a strong rounded chin and a wide mouth; bright blue eyes under straight light-brown brows; short fluffy brown curls bunched under a buttercup-yellow knotted bandana; piebald wolf ears, one brown and one white with a brown tip",
   "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and firm runner's legs; light skin, pink at the shoulders; a bushy grey wolf tail with a white underside",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and strong farm-worked arms; light peach freckled skin on her shoulders and midriff; a fluffy brown wolf tail with a white underside and white tip",
   "mark": "",
-  "heightCm": 164,
+  "heightCm": 166,
   "clothingFamily": "skimpy",
-  "clothingSubtype": "halter bib top with low-slung trousers",
-  "clothes": "a cherry-red wool halter bib edged in snow-white fur, tied at the neck and waist with the back and sides bare, loose husky-grey hide sledding trousers slung low on a red cord belt, white fur-cuffed tall boots and fingerless grey mitts",
+  "clothingSubtype": "laced bib-front crop bodice with short skirt",
+  "clothes": "buttercup-yellow cotton bib-front bodice laced up the middle with barn-brown cord, square-cut over the bust and ending under the ribs, broad shoulder straps over bare shoulders and arms, a short fresh-sky-blue gathered skirt to the upper thigh over white cotton bloomers with a frilled edge, a small sky-blue kerchief knotted at the neck, barn-brown wooden-soled ankle boots; midriff and thighs bare",
   "palette": [
    [
-    "cherry red",
-    "#dc3433"
+    "buttercup",
+    "#f5cf3e"
    ],
    [
-    "snow",
-    "#f7f7f4"
+    "fresh sky",
+    "#7fbbe6"
    ],
    [
-    "husky grey",
-    "#8b97a3"
+    "barn brown",
+    "#7a4a2e"
    ]
   ],
-  "kit": "a bundle of red leather sled-dog harnesses and a canvas feed sack",
-  "variant": "sled-dog harnesses",
-  "work": "Animal Handling: feeds, brushes and harness-trains the sled dogs at the kennels"
+  "kit": "a banded wooden milking pail with a rope handle and a low three-legged milking stool",
+  "variant": "milking pail and stool",
+  "work": "Animal Handling: milks the dairy cows and goats each morning and carries the milk to the cold store"
  },
  {
   "kind": "merc",
@@ -76,36 +76,36 @@
   "group": "animal-handling",
   "job": "Animal Handling (work skill)",
   "id": "animal-handling-3",
-  "name": "Wolfkin retired-warhorse keeper",
-  "archetypeFamily": "haunted veteran",
-  "twist": "A subdued wolfkin cavalry veteran who cares for retired warhorses and finds peace in their company.",
-  "personality": "subdued, patient, gentle, weary",
-  "expression": "a faint sad smile, a distant gaze",
-  "face": "a handsome mature oval face with brown skin, high cheekbones, a long straight nose, fine lines at the corners of distant amber eyes, dark brown hair with grey strands in a loose low braid, soft locks falling by the cheeks, dark brown wolf ears tilted slightly back",
-  "body": "slender",
-  "bodyText": "tall and willowy with long legs, a narrow waist and a rider's light muscle; smooth brown skin; a long dark brown wolf tail",
+  "name": "Wolfkin shepherdess",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A drowsy, easy-going wolfkin shepherdess who tends the flock at her own unhurried pace.",
+  "personality": "drowsy, easy-going, gentle, unhurried",
+  "expression": "a slow, sleepy half-smile under drooping lids",
+  "face": "a soft, wide adult face with light olive skin, a rounded jaw, a gentle sloped nose and full pink lips; wide-set sleepy amber eyes under faint sandy brows, long lashes; long sandy-blonde waves left loose and swept forward over one shoulder, a few strands across her cheek; large cream wolf ears tipped softly forward",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, a soft round belly line; light olive skin across her bare back and shoulders; a thick, fluffy cream wolf tail hanging low and relaxed",
   "mark": "",
-  "heightCm": 171,
-  "clothingFamily": "military",
-  "clothingSubtype": "worn cavalry jacket with riding skirt",
-  "clothes": "a worn faded-plum cavalry jacket, waist-length and left unbuttoned at the collar, its cuffs stripped of braid, over a soft straw-coloured shirt, a long full dark-bay wool riding skirt split behind, a plain leather belt and scuffed brown riding boots",
+  "heightCm": 173,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "slipping wrap-dress with a bare back",
+  "clothes": "a soft sage-green knitted wool wrap-dress crossed over the front and tied at the hip with a long berry-red cord, slipping off one shoulder, the back open down to the waist, the skirt falling to mid-calf with a wrap opening to mid-thigh, a buttercream sheep's-fleece shawl worn loose low around the elbows, berry-red felted wool ankle boots",
   "palette": [
    [
-    "faded plum",
-    "#74506b"
+    "sage green",
+    "#8fa68a"
    ],
    [
-    "straw",
-    "#cdb67c"
+    "buttercream",
+    "#f6e3a8"
    ],
    [
-    "dark bay",
-    "#4a2d22"
+    "berry red",
+    "#9c2f4a"
    ]
   ],
-  "kit": "an iron curry comb with a worn leather strap and a coiled lead rope",
-  "variant": "curry comb and lead rope",
-  "work": "Animal Handling: grooms, feeds and waters the retired warhorses at the stables"
+  "kit": "a long oak shepherd's crook with a smooth curled head and a small brass sheep bell tied below it",
+  "variant": "long shepherd's crook",
+  "work": "Animal Handling: herds, feeds and shears the camp's sheep and brings them back to the fold at dusk"
  },
  {
   "kind": "merc",

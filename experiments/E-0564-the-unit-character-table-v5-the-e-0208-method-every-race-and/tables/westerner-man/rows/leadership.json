@@ -44,37 +44,37 @@
   "group": "leadership",
   "job": "Leadership (work skill)",
   "id": "leadership-2",
-  "name": "Roman iron quartermaster",
-  "archetypeFamily": "ruthless pragmatist",
-  "twist": "A hard Roman quartermaster who cuts every ration fairly and always gets the army there.",
-  "personality": "hard, fair, practical, unsentimental",
-  "expression": "a level, measuring stare with a firm mouth",
-  "face": "a Roman face, fair lined skin, a high-bridged hawk nose, hollow cheeks, a clean-shaven square chin, deep-set grey eyes under straight brows, grey hair in a severe short crop",
-  "body": "mature",
-  "bodyText": "a lean, firm older build with wiry forearms, hard calves and a flat stomach, fair weathered skin",
+  "name": "Roman recruiting sergeant",
+  "archetypeFamily": "genki",
+  "twist": "A bright, tireless Roman recruiter who beats his drum through every market and welcomes everyone.",
+  "personality": "bright, loud, tireless, welcoming, warm",
+  "expression": "big open grin with lively eyes",
+  "face": "a Roman face with fair, pink-flushed skin, a bold aquiline nose, round full cheeks with deep dimples, thick black brows and a firm clean-shaven jaw; black curly hair cropped close to the head; lively hazel eyes",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, fair skin, thick strong arms, a broad heavy chest and sturdy thighs",
   "mark": "",
-  "heightCm": 178,
+  "heightCm": 176,
   "bulge": "none",
-  "clothingFamily": "armored",
-  "clothingSubtype": "long scale coat",
-  "clothes": "a knee-length coat of small polished steel scales with a stiff standing collar lined in ox blood, split at the back for riding and drawn in by a broad ox-blood leather belt with a ring of storeroom keys, long ox-blood wool sleeves under plain steel forearm guards, straight dust-grey wool trousers tucked into tall ox-blood boots",
+  "clothingFamily": "military",
+  "clothingSubtype": "infantry, fitted recruiting coat",
+  "clothes": "short-tailed poppy-red recruiting sergeant's coat with cream lapels and cuffs, buttoned snugly over his round belly, bunches of violet ribbon cockades pinned at the chest and shoulders, a low cream cocked cap with a violet ribbon rosette, cream breeches with a thin violet stripe down the outer seam, cream stockings and black buckled shoes",
   "palette": [
    [
-    "steel",
-    "#8b949c"
+    "poppy",
+    "#e5492e"
    ],
    [
-    "ox blood",
-    "#6b2420"
+    "ribbon violet",
+    "#6a3fa0"
    ],
    [
-    "dust grey",
-    "#b9b2a6"
+    "cream",
+    "#f4ead3"
    ]
   ],
-  "kit": "a heavy supply ledger with a plain leather cover and a shoulder-high iron-tipped wooden staff",
-  "variant": "supply ledger",
-  "work": "Leadership: steward, running the stores and sharing out the rations",
+  "kit": "a round poppy-red recruiting drum with cream cords and two wooden drumsticks, and a bundle of loose violet ribbons for new volunteers",
+  "variant": "recruiting drum",
+  "work": "Leadership: recruits volunteers for the company and signs them on",
   "heritage": "roman",
   "skin": "fair",
   "dress": "western"
@@ -124,38 +124,38 @@
   "group": "leadership",
   "job": "Leadership (work skill)",
   "id": "leadership-4",
-  "name": "Roman veteran centurion",
-  "archetypeFamily": "haunted veteran",
-  "twist": "A grave Roman centurion who trains recruits thoroughly because he remembers every empty bunk.",
-  "personality": "grave, thorough, dutiful, caring",
-  "expression": "a sombre, steady gaze with a slightly furrowed brow",
-  "face": "a Roman face, fair skin, a strong aquiline nose, a heavy square jaw with dark stubble, thick low brows, sad grey eyes, cropped black hair flecked with grey",
-  "body": "bara",
-  "bodyText": "a massive, broad-shouldered build with a huge chest, thick arms and sculpted abs, fair skin",
+  "name": "European drill trainer",
+  "archetypeFamily": "nice guy",
+  "twist": "A friendly, sporty European drill trainer who cheers every recruit on and runs beside them.",
+  "personality": "friendly, sporty, encouraging, patient, energetic",
+  "expression": "warm, cheering smile",
+  "face": "a European face with fair freckled skin, a square jaw with light chestnut stubble, high cheekbones and a slightly bumped nose bridge; short tousled chestnut hair; warm blue eyes under straight brows",
+  "body": "hunk",
+  "bodyText": "a tall athletic build with broad shoulders, a trim waist and strong legs, fair freckled skin over thick forearms",
   "mark": "",
-  "heightCm": 189,
+  "heightCm": 183,
   "bulge": "none",
-  "clothingFamily": "military",
-  "clothingSubtype": "officer's tunic-coat",
-  "clothes": "a knee-length faded crimson officer's tunic-coat with a standing collar, belted tight at the waist and taut over his chest and arms, tarnished metal epaulettes, a wide night-grey leather cross-belt, night-grey trousers and tarnished bronze greaves over heavy boots",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted jerkin, shirt straining over the arms",
+  "clothes": "sleeveless forest-green leather jerkin fitted close to his chest and waist, fastened with brass buttons and piped in sunflower yellow, a white linen shirt beneath with its sleeves pulled tight over the upper arms and rolled to the elbow, collar open at the throat, a sunflower cloth band around one wrist, fitted dark brown buckskin breeches, white stockings and low brown running shoes",
   "palette": [
    [
-    "faded crimson",
-    "#9a4148"
+    "forest green",
+    "#2f6a3a"
    ],
    [
-    "tarnish",
-    "#7d7445"
+    "sunflower",
+    "#f2c23a"
    ],
    [
-    "night grey",
-    "#34373f"
+    "shirt white",
+    "#f7f5ee"
    ]
   ],
-  "kit": "a short, knotted centurion's vine staff, worn smooth at the grip",
-  "variant": "vine staff",
-  "work": "Leadership: drill trainer, teaching recruits to march, hold the line and stay alive",
-  "heritage": "roman",
+  "kit": "a shoulder-height ash practice staff with a sunflower-wrapped grip, and a curved brass drill horn on a green cord",
+  "variant": "practice staff",
+  "work": "Leadership: drills and trains new recruits as the company's drill trainer",
+  "heritage": "european",
   "skin": "fair",
   "dress": "western"
  },

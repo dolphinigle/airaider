@@ -41,37 +41,37 @@
   "group": "negotiation",
   "job": "Negotiation (work skill)",
   "id": "negotiation-2",
-  "name": "Orc pawnbroker",
-  "archetypeFamily": "bishop cynic",
-  "twist": "A scornful orc pawnbroker who mocks every customer and quietly returns their wedding rings.",
-  "personality": "scornful, sharp-tongued, shrewd, secretly kind",
-  "expression": "a curled lip and a heavy-lidded, unimpressed stare",
-  "face": "grey-green skin, a broad heavy face with a strong hooked nose and full lips, dark grey short hair combed over to one side, a thick dark grey beard along the jowls with a bare chin, pale yellow eyes under thick slanted brows, stout tusks capped with gold rings",
-  "body": "musclegut",
-  "bodyText": "massive shoulders and thick arms, a heavy chest over a big round firm belly, grey-green skin",
+  "name": "Orc honey trader",
+  "archetypeFamily": "genki",
+  "twist": "A bright, loud orc trader who praises his hometown's goods so happily that buyers cannot resist.",
+  "personality": "bright, loud, tireless, warm, proud of home",
+  "expression": "a big open-mouthed grin with sparkling eyes",
+  "face": "a broad, friendly adult orc face with soft grey-green skin, round full cheeks, a short wide nose, a strong rounded jaw under a short round chestnut beard, short tight chestnut curls, sparkling brown eyes under thick arched brows, and small neat white tusks",
+  "body": "bear",
+  "bodyText": "big and heavy, a broad thick chest and wide shoulders, a soft round belly over solid muscle, thick arms, smooth soft grey-green skin",
   "mark": "",
-  "heightCm": 183,
+  "heightCm": 188,
   "bulge": "none",
   "clothingFamily": "revealing",
-  "clothingSubtype": "cutouts, square-necked velvet tunic with slashed sleeves",
-  "clothes": "a pewter-blue velvet tunic with a deep, wide square neckline edged in gold braid that bares most of his heavy chest, long sleeves slashed from shoulder to wrist to show his bare arms and caught with gold clasps, its hem tucked under a wide dusty-pink sash wound flat round his belly, loose trousers striped in pewter blue and dusty pink, a short gold neck chain, soft dark shoes",
+  "clothingSubtype": "open chest",
+  "clothes": "a loose lemon-yellow linen shirt unlaced down to the belly and open over his broad chest, sleeves rolled above the elbows, a wide berry-pink cloth sash knotted at the waist, wide flowing leaf-teal trousers gathered at the ankle, tan leather sandals",
   "palette": [
    [
-    "pewter velvet",
-    "#4a5a78"
+    "lemon",
+    "#f6dc4a"
    ],
    [
-    "ring gold",
-    "#d8a93c"
+    "berry pink",
+    "#d94d78"
    ],
    [
-    "dusty pink",
-    "#d99aa8"
+    "leaf teal",
+    "#2f9a8a"
    ]
   ],
-  "kit": "a small pair of brass hand scales and a velvet-lined tray of gold rings",
-  "variant": "ring tray and scales",
-  "work": "Negotiation: pawnbroker, valuing jewellery and lending coin at the trading post"
+  "kit": "two wicker baskets full of golden honey jars with plain wax-sealed lids, and a wooden honey dipper",
+  "variant": "honey jars",
+  "work": "Negotiation: trades his hometown's honey with merchants at the market"
  },
  {
   "kind": "merc",

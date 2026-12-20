@@ -4,39 +4,39 @@
   "group": "unarmed",
   "job": "Unarmed (Melee fighting style)",
   "id": "unarmed-1",
-  "name": "Desert bare-knuckle boxer",
-  "archetypeFamily": "genki",
-  "twist": "A bubbly Desert boxer who bounces on her toes and greets each opponent like a friend.",
-  "personality": "bubbly, friendly, tireless, brave, sporting",
-  "expression": "a wide, bright grin, eyes sparkling",
-  "face": "a Desert face, warm tanned skin, black curls bound up in two high round buns with loose ringlets at the temples, bright amber eyes, straight dark brows, a wide generous mouth, a rounded chin",
-  "body": "curvy",
-  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; a smooth tanned midriff",
+  "name": "Desert sun brawler",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A theatrical Desert brawler who calls her fists the twin suns of ruin and fights with grand flair.",
+  "personality": "theatrical, proud, fearless, bold, warm underneath",
+  "expression": "a dramatic, knowing smirk, one brow raised",
+  "face": "a Desert face, sun-tanned skin, bold winged black brows, large golden-brown eyes lined in kohl, a straight narrow nose, high sharp cheekbones, a wide confident mouth, long black hair in a high tail tied with a long trailing turquoise ribbon",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, strong thighs; sun-tanned bare midriff, arms and legs",
   "mark": "",
-  "heightCm": 166,
+  "heightCm": 171,
   "clothingFamily": "skimpy",
-  "clothingSubtype": "high-collared cropped silk top with belled shorts",
-  "clothes": "a sleeveless orange silk top with a high collar fastened by turquoise frog knots, cropped above the navel and patterned with white tiger stripes, short turquoise silk shorts with tiny bells at the hems, a white silk sash knotted at the hip with a long trailing tail, bare midriff and legs, soft leather ankle wraps",
+  "clothingSubtype": "halter crop top with short trunks",
+  "clothes": "turquoise linen halter crop top with gold sunburst trim around the neckline, bare toned midriff, short chalk-white wrapped cloth trunks bound at the waist with a narrow gold sash, turquoise cloth wraps from ankle to mid-shin, bare feet",
   "palette": [
    [
-    "orange",
-    "#f07a1e"
-   ],
-   [
-    "white",
-    "#fafafa"
-   ],
-   [
     "turquoise",
-    "#1fa8a8"
+    "#2aa6b5"
+   ],
+   [
+    "sun gold",
+    "#f0b528"
+   ],
+   [
+    "chalk white",
+    "#f6f3ea"
    ]
   ],
-  "kit": "white cotton hand wraps tied off with turquoise cords",
-  "variant": "wrapped fists",
-  "work": "athletics: hauling water and stacking logs in the Work Yard",
+  "kit": "gold-studded leather fist wraps",
+  "variant": "studded fist wraps",
+  "work": "Artistry: performs a sun dance with brass finger cymbals for the camp",
   "heritage": "desert",
   "skin": "tanned",
-  "dress": "catfolk"
+  "dress": "southern"
  },
  {
   "kind": "merc",
@@ -82,36 +82,36 @@
   "group": "unarmed",
   "job": "Unarmed (Melee fighting style)",
   "id": "unarmed-3",
-  "name": "Tribal hip-throw grappler",
-  "archetypeFamily": "stoic warrior",
-  "twist": "A stoic Tribal grappler who throws foes twice her size and quietly helps them up.",
-  "personality": "calm, quiet, grounded, fair, kind",
-  "expression": "steady, serious, a faint calm look",
-  "face": "a Tribal face, deep brown skin, short neat twists close to the head, dark brown eyes, a broad flat nose, full lips, strong wide cheekbones, a firm jaw",
-  "body": "thick",
-  "bodyText": "heavy-set and soft, a round belly, broad hips and thighs, broad powerful brown shoulders and thick arms",
+  "name": "Tribal pit boxer",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A hard-headed Tribal pit boxer who ends each bout with one clean blow and wastes no effort.",
+  "personality": "hard-headed, cool, focused, blunt, efficient",
+  "expression": "a level, unimpressed stare, mouth set",
+  "face": "a Tribal face, deep brown skin, a broad flat-bridged nose, full firm lips, a square strong jaw, low straight brows, steady dark brown eyes, black hair in neat cornrows pulled back into a tight bun",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; deep brown bare shoulders, midriff and thighs",
   "mark": "",
-  "heightCm": 176,
+  "heightCm": 168,
   "clothingFamily": "skimpy",
-  "clothingSubtype": "studded strap harness with wrestling trunks",
-  "clothes": "a harness of broad slate-violet leather straps studded with iron, crossed over a padded slate-violet halter, a wide clay-red wrestling belt plated with hammered iron, short slate-violet leather trunks, a pale lime-dyed bone trophy band on each upper arm, bare belly and legs, iron-ringed ankle wraps",
+  "clothingSubtype": "hide two-piece",
+  "clothes": "khaki-olive hide two-piece of a bound breast band and short hide trunks, both edged with sewn iron rings, a sky-blue trophy sash knotted across one hip, iron-black cloth wraps from wrist to elbow, hide ankle wraps, bare feet",
   "palette": [
    [
-    "slate violet",
-    "#5e5a8a"
+    "khaki olive",
+    "#7a7550"
    ],
    [
-    "clay",
-    "#b8653a"
+    "sky blue",
+    "#79b6e0"
    ],
    [
-    "pale lime",
-    "#d6e6a0"
+    "iron black",
+    "#2b2a2a"
    ]
   ],
-  "kit": "bare hands, nothing carried",
-  "variant": "heavy hip throws",
-  "work": "intimidation: Training Pit trainer who teaches fighters to throw and to fall",
+  "kit": "iron-knuckled hide hand wraps",
+  "variant": "iron-knuckled wraps",
+  "work": "Mining: breaks stone in the quarry with a sledge",
   "heritage": "tribal",
   "skin": "brown",
   "dress": "orcish"

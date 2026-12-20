@@ -4,74 +4,75 @@
   "group": "mining",
   "job": "Mining (work skill)",
   "id": "mining-1",
-  "name": "Orc black-iron miner",
-  "archetypeFamily": "stoic warrior",
-  "twist": "A silent orc who breaks black iron from the deepest seam and leads everyone out last.",
-  "personality": "silent, steadfast, dutiful, protective",
-  "expression": "level, unshaken stare with a closed mouth",
-  "face": "dark pine-green skin, smoothly shaved head, long straight black beard growing from the chin and bound near its end with an iron ring, bare upper lip, deep-set amber eyes under a heavy brow, broad flat nose, thick tusks with plain iron caps",
+  "name": "Orc mountain-clan ore breaker",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A loud orc of the mountain clans who breaks ore with a huge pick and sings over the noise.",
+  "personality": "loud, cheerful, fearless, rowdy",
+  "expression": "a wide, open-mouthed laughing grin",
+  "face": "a broad, handsome adult orc face with dark moss-green skin, high wide cheekbones, a wide flat nose, a strong clean-shaven jaw with thick black sideburns, big upcurved ivory tusks, pointed ears, wide bright yellow eyes under thick black brows, and long black hair in four thick braids pulled back from the brow and bound with iron rings",
   "body": "musclegut",
-  "bodyText": "huge muscles with a big, firm round belly, massive neck and forearms, dark pine-green skin",
+  "bodyText": "big muscles with a big round belly, massive arms and heavy shoulders, smooth dark moss-green skin",
   "mark": "",
-  "heightCm": 194,
-  "bulge": "none",
-  "clothingFamily": "armored",
-  "clothingSubtype": "miner's belly plate and mail",
-  "clothes": "rounded blued-iron belly plate strapped tight around his great middle, thickly padded verdigris-green sleeves, a heavy knee-length apron of blued mail under a broad belt, ore-orange quilted trousers and iron-toed boots; his bare neck and big hands show",
+  "heightCm": 192,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth",
+  "clothes": "bare chest and bare round belly, a torch-yellow wool band tied around the brow, wide iron-ore red hide wrist cuffs, a snug iron-ore red hide breechclout on a plain cave-slate leather belt with nothing hanging from it, bare thighs, cave-slate leather knee guards over heavy iron-ore red hide boots",
   "palette": [
    [
-    "blued iron",
-    "#4a5f8a"
+    "torch yellow",
+    "#f5b83a"
    ],
    [
-    "verdigris",
-    "#5fa58c"
+    "iron ore",
+    "#8c3a2c"
    ],
    [
-    "ore orange",
-    "#c4622d"
+    "cave slate",
+    "#3f4b57"
    ]
   ],
-  "kit": "a heavy double-headed iron pick with a thick ash-wood haft",
+  "kit": "a heavy double-headed iron mining pick with a long ash haft, and a small brass miner's lamp",
   "variant": "double-headed pick",
-  "work": "Mining: breaks black iron ore from the deepest seam of the mine"
+  "work": "Mining: breaks iron ore from the mine's rock face",
+  "lowerGarment": "a snug iron-ore red hide breechclout"
  },
  {
   "kind": "merc",
   "group": "mining",
   "job": "Mining (work skill)",
   "id": "mining-2",
-  "name": "Orc siege-tunnel veteran",
-  "archetypeFamily": "haunted veteran",
-  "twist": "A grim orc who once dug siege tunnels and now digs only for stone and quiet.",
-  "personality": "grim, watchful, solitary, dependable",
-  "expression": "tired, guarded look with a set jaw",
-  "face": "olive-green skin, long dark brown fringe falling toward a black leather patch over the left eye, one deep brown right eye with a shadow beneath it, hollow cheeks, strong square jaw under heavy stubble, straight nose, medium tusks worn blunt",
+  "name": "Orc granite quarryman",
+  "archetypeFamily": "berserker",
+  "twist": "A quiet orc quarryman who splits granite with steady strokes and hides a temper like a rockslide.",
+  "personality": "quiet, steady, patient, fierce when provoked",
+  "expression": "a calm, level stare",
+  "face": "a long, rugged adult orc face with clay-brown green skin, deep-set calm dark brown eyes, a long straight nose, a hard square jaw with a close-trimmed dark beard, medium straight tusks, pointed ears, and dark brown hair pulled back into a short low tail",
   "body": "bara",
-  "bodyText": "very broad shoulders, heavy slabs of chest muscle, sculpted abs and thick digger's arms, olive-green skin",
-  "mark": "eye: black patch over the left eye",
-  "heightCm": 187,
+  "bodyText": "a broad sculpted chest and hard abs, thick arms and shoulders, clay-brown green skin, a long pale scar running across his chest and abs",
+  "mark": "body scar: a long pale scar running across his chest and abs",
+  "heightCm": 189,
   "bulge": "none",
   "clothingFamily": "revealing",
-  "clothingSubtype": "mesh panels, open-knit undershirt",
-  "clothes": "a sleeveless dull green undershirt of coarse open-knit string, its wide holes showing his chest and abs, frayed at the hem and tucked in, bare shoulders and arms, pale clay-coloured linen forearm wraps, straight coal-dark wool trousers on a plain coal-dark belt, scuffed coal-dark boots",
+  "clothingSubtype": "open chest",
+  "clothes": "a sleeveless granite-grey canvas vest hanging open over his bare chest and abs, chalk-blue cloth wraps from wrist to elbow, fitted quarry-rust wool trousers, a wide granite-grey leather belt, dust-grey leather work boots",
   "palette": [
    [
-    "dull green",
-    "#56664a"
+    "granite grey",
+    "#8b8680"
    ],
    [
-    "coal",
-    "#26262a"
+    "quarry rust",
+    "#a94e2a"
    ],
    [
-    "pale clay",
-    "#c9a58a"
+    "chalk blue",
+    "#b8cfdc"
    ]
   ],
-  "kit": "a short sapper's spade with a sharpened iron blade and a small shuttered lantern",
-  "variant": "sapper's spade",
-  "work": "Mining: digs and clears building stone in the quarry"
+  "kit": "a short-handled iron quarry hammer and a set of iron splitting wedges",
+  "variant": "quarry hammer and wedges",
+  "work": "Mining: splits granite blocks at the stone quarry"
  },
  {
   "kind": "merc",

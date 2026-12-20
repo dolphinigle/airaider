@@ -55,19 +55,19 @@
   "bulge": "none",
   "clothingFamily": "non-revealing, body-hugging",
   "clothingSubtype": "knitted shirt and waistcoat straining over the chest and belly",
-  "clothes": "snug cream cable-knit wool shirt stretched over his big chest and arms, sleeves pushed to the elbows, a heather-purple wool waistcoat with horn buttons pulled tight over the belly, thick bark-brown wool trousers, a wide leather belt and sturdy brown boots",
+  "clothes": "snug oat-coloured cable-knit wool shirt stretched over his big chest and arms, sleeves pushed to the elbows, a heather-purple wool waistcoat with horn buttons pulled tight over the belly, thick loden-green wool trousers, a wide leather belt and sturdy brown boots",
   "palette": [
    [
-    "heather",
-    "#9a7fa8"
+    "heather purple",
+    "#8a6a9e"
    ],
    [
-    "cream",
-    "#f4ead6"
+    "oat wool",
+    "#e4d6b4"
    ],
    [
-    "bark",
-    "#6a4b35"
+    "loden green",
+    "#4a5a2e"
    ]
   ],
   "kit": "brass hanging scales and a ring of dyed wool samples",
@@ -153,36 +153,36 @@
   "group": "negotiation",
   "job": "Negotiation (work skill)",
   "id": "negotiation-5",
-  "name": "Catkin cheetah army contractor",
-  "archetypeFamily": "ruthless pragmatist",
-  "twist": "A blunt catkin army contractor who buys grain cheaply, sells honestly and wastes no words.",
-  "personality": "blunt, practical, disciplined, honest",
-  "expression": "a level, unsmiling stare",
-  "face": "a sharp, angular adult cheetah's face with dusty gold fur, small dark spots, bold black tear lines from the eyes to the jaw and a pale cream muzzle; short sleek fur over his crown, no head hair; small round ears, hard copper eyes, a firm straight mouth",
-  "body": "hunk",
-  "bodyText": "hunk furry build, dusty gold fur with small black spots, pale cream furry chest, square shoulders, firm pecs and abs, strong runner's thighs, a long tail with dark rings at the tip",
+  "name": "Catkin spice trader",
+  "archetypeFamily": "foodie",
+  "twist": "A jolly, generous catkin spice trader who loves rich food and seals every deal over a feast.",
+  "personality": "jolly, generous, hearty, shrewd, hospitable",
+  "expression": "a wide, hungry grin with bright, friendly eyes",
+  "face": "a broad, handsome adult leopard's face with dark gold fur, crisp black rosettes over the brow and cheeks, a pale cream muzzle and chin, and full cheek ruffs; long dark brown hair growing out of his crown fur, swept back between rounded ears and tied in a low tail; warm hazel eyes under thick brows, a wide dusky-pink nose, long white whiskers",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, big muscles with a big round belly, heavy rounded shoulders and thick arms; dark gold fur with black rosettes over the shoulders and arms, cream furry chest and belly, a long spotted tail with a black tip",
   "mark": "",
-  "heightCm": 181,
+  "heightCm": 184,
   "bulge": "none",
-  "clothingFamily": "military",
-  "clothingSubtype": "fitted infantry supply officer's coat",
-  "clothes": "khaki-tan supply officer's coat buttoned to a stiff deep-green collar, fitted at the chest and waist, two rows of steel buttons, a dark green leather cross-belt, deep-green breeches, tall dark boots, plain leather gloves and a tan peaked cap with a steel badge, his ears free on either side",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a jewelled collar and wide trousers",
+  "clothes": "a broad flat collar of hammered gold set with cardamom-green stones resting on his bare chest and shoulders, bare chest and round belly, a wide turmeric-orange silk sash wound high around his waist with its fringed end tucked in, loose deep indigo silk trousers gathered at the ankles, gold cuffs on both wrists, indigo leather slippers with turned-up toes",
   "palette": [
    [
-    "khaki tan",
-    "#b59b6a"
+    "turmeric",
+    "#e08a1e"
    ],
    [
-    "deep green",
-    "#234238"
+    "cardamom green",
+    "#6fa86a"
    ],
    [
-    "steel",
-    "#8a949e"
+    "deep indigo",
+    "#26235e"
    ]
   ],
-  "kit": "a thick leather-bound ledger marked only with tally strokes and a round steel-banded grain measure",
-  "variant": "ledger and grain measure",
-  "work": "Negotiation: army contractor at the trading house, buying grain in bulk and closing supply contracts for the company"
+  "kit": "a polished brass balance scale with two shallow pans heaped with orange and green spice, and a row of small corked spice jars",
+  "variant": "brass balance scale",
+  "work": "Negotiation: buys and sells spices at the trading post"
  }
 ]

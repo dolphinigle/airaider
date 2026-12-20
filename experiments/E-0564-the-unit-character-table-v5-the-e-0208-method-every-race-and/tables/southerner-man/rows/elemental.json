@@ -125,39 +125,39 @@
   "group": "elemental",
   "job": "Elemental (Magic fighting style)",
   "id": "elemental-4",
-  "name": "Indian five-element court mage",
-  "archetypeFamily": "strict perfectionist",
-  "twist": "An exacting Indian court mage who holds five elements in strict orbit and expects the same order.",
-  "personality": "exacting, disciplined, proud, precise",
-  "expression": "a severe level stare, mouth set firm",
-  "face": "an Indian face, light tan skin, a long straight nose, sharp high cheekbones, thick straight brows, severe brown eyes, long black hair tied tight at the nape, a neatly pointed black beard",
-  "body": "lean",
-  "bodyText": "tall and lean, long wiry limbs, light tan hands and throat",
+  "name": "Indian street elementalist",
+  "archetypeFamily": "bad boy",
+  "twist": "A cocky Indian street mage who throws fire, water and wind at once and grins at every rule.",
+  "personality": "cocky, reckless, charming, defiant",
+  "expression": "a bold, crooked grin",
+  "face": "an Indian face, warm brown skin, thick black hair shaved close at the sides with the long top tied back in a short knot, short black stubble, bold deep-set dark brown eyes under thick straight brows, a strong straight nose, a wide grinning mouth, a cleft chin",
+  "body": "bara",
+  "bodyText": "broad bara build, sculpted brown chest and hard abs, thick bare brown arms",
   "mark": "",
-  "heightCm": 178,
+  "heightCm": 183,
   "bulge": "none",
-  "clothingFamily": "non-revealing, plain",
-  "clothingSubtype": "robe",
-  "clothes": "a tall-collared floor-length teal robe embroidered with bronze scale patterns to the hem, long close sleeves, a wide bronze plate belt, pleated skirts opening on lotus-pink lining",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "sleeveless river-deep blue wool jerkin with a thick grey wolf-fur collar, unlaced to the navel over a bare brown chest and abs, bare arms, gale-white bone-bead cuffs on both wrists, a flame-orange cloth sash knotted at the hip, fitted dark blue wool trousers, soft brown hide boots",
   "palette": [
    [
-    "ordered teal",
-    "#1f5f68"
+    "wild flame",
+    "#ef5a24"
    ],
    [
-    "ritual bronze",
-    "#a77d35"
+    "gale white",
+    "#eef4f2"
    ],
    [
-    "lotus pink",
-    "#e7a0c4"
+    "river deep",
+    "#1d4f8f"
    ]
   ],
-  "kit": "a slim bronze rod topped with five rings, holding fire, water, earth, wind and metal in exact orbit",
-  "variant": "five-ring orbit rod",
-  "work": "Leadership: drill trainer for the company's mage recruits",
+  "kit": "bare fists bound with white bone-bead charm cords that call flame, water and wind together",
+  "variant": "triple-element fist spells",
+  "work": "Athletics: hauling water and chopping wood in the work yard",
   "heritage": "indian",
-  "skin": "tanned",
-  "dress": "dragonkin"
+  "skin": "brown",
+  "dress": "wolfkin"
  }
 ]

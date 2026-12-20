@@ -205,40 +205,41 @@
   "group": "intimidation",
   "job": "Intimidation (work skill)",
   "id": "intimidation-6",
-  "name": "Roman iron-clad debt enforcer",
-  "archetypeFamily": "heartless sellsword",
-  "twist": "A cold Roman debt enforcer who does exactly what he is paid for and leaves.",
-  "personality": "cold, efficient, blunt, detached",
-  "expression": "a flat, bored stare, mouth set hard",
-  "face": "a hard, handsome Roman face with pale skin, a strong high-bridged nose, hollow cheeks and a sharp jaw with dark stubble; dark brown hair buzzed short; cold grey eyes under low straight brows; one long, pale healed slash scar from the left brow down the cheek to the jaw",
-  "body": "hunk",
-  "bodyText": "a tall, hard-muscled build with wide shoulders, one thick pale arm bare from shoulder to wrist, and a tight waist",
-  "mark": "face scar: one long healed slash from brow to jaw",
-  "heightCm": 184,
-  "bulge": "none",
+  "name": "European pit trainer",
+  "archetypeFamily": "rival",
+  "twist": "A fiercely competitive European pit trainer who drills his fighters hard to beat his old rival's school.",
+  "personality": "competitive, proud, demanding, fiery, loyal",
+  "expression": "fierce, challenging grin",
+  "face": "a European face with fair skin, a strong broken-bridged nose, a heavy square jaw and sharp, angled cheekbones; shaggy auburn hair pulled back and tied at the nape, loose strands at the temples, a short auburn stubble; sharp hazel eyes under low, intense brows",
+  "body": "bara",
+  "bodyText": "massive sculpted muscle with deep-cut abs, fair skin over broad shoulders and thick bare arms, a long pale scar running down the right upper arm",
+  "mark": "body scar: a long pale scar down the right upper arm",
+  "heightCm": 186,
+  "bulge": "large",
   "clothingFamily": "armored",
-  "clothingSubtype": "spiked half-cuirass, one-shouldered",
-  "clothes": "a rough gun-iron half-cuirass with short blunt spikes along the chest ridge, one studded iron pauldron over a bile-green quilted sleeve, the other arm bare, a dried-red hide belt with iron rings, heavy dark grey trousers tucked into iron-capped boots",
+  "clothingSubtype": "brigandine vest, one pauldron",
+  "clothes": "a sleeveless oxblood leather brigandine vest studded with iron rivets, cut short at the waist and buckled tight over the chest, a single heavy steel pauldron strapped over the left shoulder, bare arms with oxblood leather wrist bracers, fitted sand-coloured wool trousers, a wide iron-buckled oxblood belt with nothing hanging from it, steel-capped knee boots",
   "palette": [
    [
-    "gun iron",
-    "#454a4f"
+    "oxblood",
+    "#6e1f23"
    ],
    [
-    "bile green",
-    "#7c8a2e"
+    "steel",
+    "#9aa3ab"
    ],
    [
-    "dried red",
-    "#7a2c25"
+    "sand",
+    "#d8c39a"
    ]
   ],
-  "kit": "an iron knuckle-bar and a pair of heavy chained manacles",
-  "variant": "knuckle-bar and manacles",
-  "work": "Intimidation: hired hand of the thrall master, bringing defaulters in and making them comply",
-  "heritage": "roman",
-  "skin": "pale",
-  "dress": "orcish"
+  "kit": "a blunted iron sparring longsword with a leather-wrapped grip and a round iron-rimmed practice shield",
+  "variant": "blunted sparring longsword",
+  "work": "Intimidation: trains the fighters in the Training Pit",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "orcish",
+  "lowerGarment": "fitted sand-coloured wool trousers"
  },
  {
   "kind": "merc",

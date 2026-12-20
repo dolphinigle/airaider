@@ -136,44 +136,44 @@
   "group": "thrall-roguery",
   "job": "Roguery (top skill of a thrall)",
   "id": "thrall-roguery-4",
-  "name": "Orc cupbearer thrall",
-  "archetypeFamily": "yandere",
-  "twist": "An adoring, watchful orc cupbearer who pours for one beloved guest and glares at others.",
-  "personality": "adoring, watchful, jealous, graceful",
-  "expression": "a sweet, blushing smile with a fixed, intense stare",
-  "face": "an adult orc woman's smooth oval face with a fine pointed chin, delicate jade skin with a faint blush, dark cherry hair with a straight full fringe and long silky lengths, intense pink eyes, thin arched brows, small soft lips, slim neat tusks, long pointed ears",
+  "name": "Orc card-dealer thrall",
+  "archetypeFamily": "brat",
+  "twist": "A spoiled, sharp-tongued orc card-table hostess who teases Salon guests until they lose happily.",
+  "personality": "smug, teasing, spoiled, quick-witted, charming",
+  "expression": "a sly, smug half-smile with one brow raised",
+  "face": "a sharp, pretty adult orc face with dusky slate-green skin, a pointed chin, high cheekbones, a small straight nose, glossy dark-rose lips with a beauty mark at one corner of the mouth, small neat white tusks, long pointed ears, narrow sly amber eyes under thin arched dark brows, and short tousled silver-grey curls cropped at the nape with a long glossy sweep falling over one eye",
   "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a narrow waist and round hips, smooth delicate jade skin, slim toned arms",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, soft smooth shoulders and shapely legs, dusky slate-green skin",
   "mark": "",
   "heightCm": 168,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a worn dusky-pink cotton slip dress with thin mended straps, darted close to the waist, blush-cream ribbon wound round the ribs, and an uneven knee-length flounce edged with dark cherry scraps, with simple cloth slippers; arms, collarbones and lower legs show",
+  "clothes": "a faded raspberry silk corset dress cut down from an old gown, strapless and boned, laced up the back with smoke-lavender cord and re-sewn snug to the hips, ending above the knee in a ragged hem, a strip of smoke-lavender silk knotted at one hip, bare feet wrapped in lavender rag strips; shoulders, arms and lower legs bare",
   "palette": [
    [
-    "dusky pink",
-    "#b37d86"
+    "faded raspberry",
+    "#a8506a"
    ],
    [
-    "dark cherry",
-    "#6d2f3d"
+    "smoke lavender",
+    "#8e86a0"
    ],
    [
-    "blush cream",
-    "#e0cdbc"
+    "gilt",
+    "#b39246"
    ]
   ],
-  "kit": "a slender pewter wine ewer with a curved handle",
-  "variant": "wine ewer",
-  "work": "Roguery: Salon courtier, pouring wine and giving a favoured guest her full attention",
-  "disposition": "Obsessive",
-  "before": "A personal cupbearer to a young orc lord",
+  "kit": "a fan of plain-backed playing cards",
+  "variant": "playing cards",
+  "work": "Roguery: hosting the card table in the Salon and charming the guests",
+  "disposition": "Charmer",
+  "before": "A pampered dealer at a riverboat gaming house",
   "clothesKind": "rags",
   "ragsCut": "fitted",
-  "restraintWeight": "light",
-  "restraint": "A thin flat collar of dark iron sits close round her neck, its front smooth and plain all the way round.",
-  "jobPiece": "a slender pewter wine ewer",
-  "keepsake": "a dark cherry silk ribbon tied in her hair"
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle closes on each wrist, the two joined by a fine iron chain hanging slack between them, and a thin rawhide cord collar sits at her throat, its front smooth and plain all the way round.",
+  "jobPiece": "a fan of plain-backed playing cards",
+  "keepsake": "a small gilded hair comb"
  },
  {
   "kind": "thrall",

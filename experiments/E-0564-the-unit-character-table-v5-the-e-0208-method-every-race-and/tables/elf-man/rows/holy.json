@@ -115,36 +115,36 @@
   "group": "holy",
   "job": "Holy (Spirit fighting style)",
   "id": "holy-4",
-  "name": "Elf hired exorcist",
-  "archetypeFamily": "heartless sellsword",
-  "twist": "A cold elf who sells blessings and banishings by the hour and works without any faith.",
-  "personality": "cold, businesslike, precise, unsentimental",
-  "expression": "a bored, level stare with one brow slightly raised",
-  "face": "dusky grey-skinned elf face with long pointed ears, a lean clean-shaven jaw, sharp cheekbones, a narrow straight nose, thin pale brows, indifferent white-gold eyes, short pale blond hair combed into a sharp side part",
+  "name": "Elf dawn god",
+  "archetypeFamily": "divine entity",
+  "twist": "A radiant elf dawn god walking among mortals who heals the faithful and judges others calmly.",
+  "personality": "serene, proud, merciful, just, distant",
+  "expression": "a calm, faintly lofty half-smile with steady, glowing eyes",
+  "face": "long pointed elf ears, warm golden-brown skin, a strong oval adult face with high sculpted cheekbones, a straight fine nose, full calm lips, a smooth clean-shaven jaw, level dark-gold brows, bright amber eyes with a soft inner glow, long straight white-gold hair falling loose past the shoulders, parted in the middle",
   "body": "hunk",
-  "bodyText": "trim hunk build, firm dusky grey chest, square shoulders, hard narrow waist, muscular thighs",
+  "bodyText": "tall and handsome with broad shoulders, a firm sculpted chest, defined abs and strong smooth arms, warm golden-brown skin",
   "mark": "",
-  "heightCm": 185,
+  "heightCm": 189,
   "bulge": "none",
-  "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "fitted hip-length coat and tight trousers",
-  "clothes": "white hip-length exorcist's coat with cold mulberry shoulders, cuffs and standing collar, buttoned close over his chest and narrow waist, a mulberry leather belt hung with gold coins at one side, tight dark mulberry trousers, white gloves, polished knee boots",
+  "clothingFamily": "armored",
+  "clothingSubtype": "breastplate over bare skin with a war skirt",
+  "clothes": "a polished white-gold breastplate shaped to his chest and ending above the navel, worn on bare skin with his arms, shoulders and lower abs showing, broad sunburst-rayed white-gold pauldrons fixed by thin straps, a knee-length dawn-rose war skirt of layered pleated cloth strips hemmed in morning azure, a morning-azure cloth sash knotted at the hip, white-gold vambraces, dawn-rose-strapped sandals laced up the calves",
   "palette": [
    [
-    "cold mulberry",
-    "#6e1450"
+    "white gold",
+    "#f3e3b0"
    ],
    [
-    "lit white",
-    "#fbfbf8"
+    "dawn rose",
+    "#b0305a"
    ],
    [
-    "coin gold",
-    "#d8ab2f"
+    "morning azure",
+    "#6cc4f0"
    ]
   ],
-  "kit": "a stack of round gold wax seals stamped with a plain sun, each flashing with blinding white light",
-  "variant": "flashing sun-seals",
-  "work": "Negotiation: sets fees and closes contracts with clients as the company's broker"
+  "kit": "a small hovering sun disc of warm white-gold light",
+  "variant": "halo-sun disc",
+  "work": "Doctor: tends and heals the sick and wounded in the infirmary"
  }
 ]

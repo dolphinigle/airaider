@@ -4,43 +4,43 @@
   "group": "thrall-artistry",
   "job": "Artistry (top skill of a thrall)",
   "id": "thrall-artistry-1",
-  "name": "Elf festival drummer thrall",
+  "name": "Elf fairground juggler thrall",
   "archetypeFamily": "genki",
-  "twist": "A bubbly elf tambour drummer who sets the whole yard dancing with her quick rhythms.",
-  "personality": "bubbly, tireless, friendly, optimistic",
-  "expression": "a wide open grin, bright eyes, brows lifted",
-  "face": "a lively adult elf face with long pointed ears, warm golden skin, high cheekbones, a slim straight nose and a wide smiling mouth; large leaf-green eyes; lime-blonde hair in a thick, bouncing side tail with loose wisps at the temples",
-  "body": "slender",
-  "bodyText": "tall and willowy, golden skin, long toned legs, a narrow waist, light muscle in the arms and calves",
+  "twist": "A bright, tireless elf juggler who performs any trick her master asks with a delighted grin.",
+  "personality": "bright, tireless, eager, loyal, cheerful",
+  "expression": "a wide, delighted grin with sparkling eyes",
+  "face": "a lively, round-cheeked adult elf face with long pointed ears angled up through her curls, sun-bronzed skin, a soft rounded chin, a short straight nose and a broad dimpled smile; bright green eyes under arched copper brows; thick copper-red curls gathered in two high bunches on top of her head, a few loose ringlets at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, sun-bronzed shoulders and arms",
   "mark": "",
   "heightCm": 168,
   "clothingFamily": "revealing",
-  "clothingSubtype": "dress with side cutouts",
-  "clothes": "a faded coral cotton festival dress with a firm laced bodice, cut out at both sides of the waist to show bare golden skin, fluttering worn-white elbow sleeves, an uneven ruffled hem above the knee edged in frayed sunflower ribbon, one sunflower patch on the skirt, snug worn-white shorts beneath, scuffed flat coral dancing shoes",
+  "clothingSubtype": "off-shoulder dress with a split skirt over shorts",
+  "clothes": "a faded saffron tumbler's dress worn off both shoulders, its fitted bodice laced up the front with frayed teal cord and patched at one side, short puffed sleeves slipping down the upper arms, a knee-length skirt split high at both sides to mid-thigh over snug faded teal shorts, a worn cream sash knotted at the waist, scuffed cream cloth slippers with darned toes; shoulders and thighs bare",
   "palette": [
    [
-    "faded coral",
-    "#d77a66"
+    "faded saffron",
+    "#d0a14e"
    ],
    [
-    "sunflower",
-    "#d9b04c"
+    "faded teal",
+    "#4f8682"
    ],
    [
-    "worn white",
-    "#e8e1d2"
+    "worn cream",
+    "#e7dcc3"
    ]
   ],
-  "kit": "a small round hand drum with a pale skin head and a plain wooden rim",
-  "variant": "hand drum",
-  "work": "Artistry: drums for the dancers and keeps the evening shows lively",
-  "disposition": "Cheerful survivor",
-  "before": "A drummer who led village festival dances",
+  "kit": "three wooden juggling clubs, painted saffron and teal, the paint chipped at the ends",
+  "variant": "wooden juggling clubs",
+  "work": "Artistry: juggles and tumbles to entertain guests in the hall",
+  "disposition": "Blind loyalty",
+  "before": "A juggler and tumbler with a travelling fair",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "a small round hand drum",
+  "jobPiece": "three wooden juggling clubs",
   "keepsake": ""
  },
  {
@@ -136,44 +136,44 @@
   "group": "thrall-artistry",
   "job": "Artistry (top skill of a thrall)",
   "id": "thrall-artistry-4",
-  "name": "Elf flute-player thrall",
-  "archetypeFamily": "dandere",
-  "twist": "A bashful elf flute player whose quiet music says everything that she cannot say aloud.",
-  "personality": "shy, gentle, sincere, attentive",
-  "expression": "a small closed smile, a faint blush, eyes glancing aside",
-  "face": "a soft oval adult elf face with long pointed ears dipping slightly outward, fair skin with a faint pink blush, a small straight nose, full lips and gentle high cheekbones; deep blue eyes under long lashes; powder-blue hair parted in the middle, falling to the waist in long soft curtains that frame her cheeks",
-  "body": "curvy",
-  "bodyText": "a soft hourglass figure, fair skin, a full bust, a clear waist, round hips, slim forearms and long careful hands",
-  "mark": "",
-  "heightCm": 165,
+  "name": "Elf regimental bugler thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A weary elf regimental bugler who plays the old marches and misses the comrades she served with.",
+  "personality": "weary, wistful, quiet, steadfast, gentle",
+  "expression": "a distant, wistful gaze with softly parted lips",
+  "face": "a fine-boned, ageless adult elf face with long pointed ears held slightly back, pale fair skin, high narrow cheekbones, a straight slender nose and a firm, thin-lipped mouth; cool grey eyes with faint shadows beneath; a long healed sabre slash running from her left cheek down to the jaw; ash-blonde hair drawn back smooth from the brow into a long, tight low braid falling to her waist",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, pale fair skin on her hands and throat",
+  "mark": "face scar: a long healed sabre slash across the left cheek to the jaw",
+  "heightCm": 178,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a large faded-blue blanket wrapped round her as a gown, drawn across the chest and pinned at the left shoulder with a plain wooden peg, its heavy folds falling to the shins and ending in an uneven pewter-grey fringe; beneath it a high-necked oatmeal linen underdress with long narrow sleeves frayed at the wrists; bare ankles and bare feet",
+  "clothes": "a high-buttoned dun sackcloth smock falling straight to the ankles, its wooden buttons running from the throat to the waist, long narrow sleeves frayed at the cuffs, a torn strip of faded green braid sewn round the standing collar, a plain dun cord tied at the waist, bare ankles above worn sackcloth foot wraps; only her face, hands and ankles show",
   "palette": [
    [
-    "faded blue",
-    "#7c8fa6"
+    "dun sackcloth",
+    "#9c8a6c"
    ],
    [
-    "oatmeal",
-    "#d0c2a3"
+    "faded green",
+    "#5d6e55"
    ],
    [
-    "pewter",
-    "#85878b"
+    "faded red",
+    "#9a4a42"
    ]
   ],
-  "kit": "a slender wooden flute of pale pearwood, worn smooth at the finger holes",
-  "variant": "wooden flute",
-  "work": "Artistry: plays quiet flute music at supper and for evening guests",
-  "disposition": "Shy",
-  "before": "A flute player in a small woodland temple",
+  "kit": "a dented brass bugle with a worn faded green cord",
+  "variant": "dented brass bugle",
+  "work": "Artistry: plays old marches and camp calls on the bugle at gatherings",
+  "disposition": "Longing",
+  "before": "A bugler in an elven border regiment",
   "clothesKind": "rags",
   "ragsCut": "covered",
-  "restraintWeight": "very light",
-  "restraint": "A single thin rawhide cord is knotted round one bare ankle.",
-  "jobPiece": "a slender wooden flute",
-  "keepsake": ""
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle closes on each wrist, the two joined by a short heavy chain, and a riveted rough iron band sits close round her throat.",
+  "jobPiece": "a dented brass bugle",
+  "keepsake": "a faded red regimental cockade on a cord round her neck"
  },
  {
   "kind": "thrall",

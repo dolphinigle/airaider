@@ -4,37 +4,37 @@
   "group": "fae",
   "job": "Fae (Spirit fighting style)",
   "id": "fae-1",
-  "name": "Orc fairy guardian",
-  "archetypeFamily": "scary softie",
-  "twist": "A monstrous-looking orc who guards sleeping fairies in his hair and hushes noisy soldiers.",
-  "personality": "protective, gruff, tender, patient",
-  "expression": "a fierce scowl with soft, watchful eyes",
-  "face": "deep moss-green skin, a rugged adult face with a heavy brow, a broad flat nose and a wide square jaw, large thick tusks, pointed ears, fierce yellow eyes under bushy brows, a huge tangled dark green mane past the shoulders with small white and pink wildflowers caught in it",
+  "name": "Orc briar changeling",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sneering orc changeling who distrusts the fairy court and bargains with it only for himself.",
+  "personality": "sneering, guarded, sharp-witted, self-serving",
+  "expression": "a thin, crooked sneer with one corner of the mouth raised",
+  "face": "a sharp, striking adult orc face with cool grey-green skin, high knife-edged cheekbones, a straight narrow nose and a clean-shaven angular jaw, slim pale tusks, long pointed ears, pale violet eyes under fine slanted silver brows, silver-white hair cut in a jagged short crop with uneven spikes falling over the forehead",
   "body": "bara",
-  "bodyText": "massive sculpted build, deep moss-green skin, huge chest and shoulders, sculpted abs, thick arms",
+  "bodyText": "massive sculpted chest and shoulders, deeply cut abs, thick arms, smooth cool grey-green skin",
   "mark": "",
-  "heightCm": 197,
+  "heightCm": 191,
   "bulge": "none",
   "clothingFamily": "revealing",
   "clothingSubtype": "open chest",
-  "clothes": "sleeveless thorn-moss green vest of shaggy woven wool, seams stitched with dark thorns, hanging wide open on a bare chest and abs, loose berry-plum wool trousers tied with a plain cord, plum cloth wrist wraps, soft moss-green hide boots with pale fairy-yellow laces",
+  "clothes": "a long briar-crimson sleeveless robe split open from the collar to the belt over his bare chest and abs, its edges stitched with a thin thistle-gold thorn pattern and its hem falling to the ankles behind him, a wide nightshade-purple cloth sash knotted at the waist, fitted thistle-gold wool trousers, nightshade-purple leather boots to the knee, a nightshade-purple cord armband on one bare upper arm",
   "palette": [
    [
-    "thorn moss",
-    "#4d6b33"
+    "briar crimson",
+    "#8e1f3c"
    ],
    [
-    "berry plum",
-    "#55244f"
+    "thistle gold",
+    "#c9a83a"
    ],
    [
-    "fairy glow",
-    "#f7f0a0"
+    "nightshade",
+    "#3f2d5c"
    ]
   ],
-  "kit": "a swarm of thumb-sized glowing fairies with pale yellow wings",
-  "variant": "fairy swarm",
-  "work": "nature: tends the farm's flower beds and berry hedges"
+  "kit": "glamour-lit briar vines with dark thorns and small crimson buds curling from his open hands",
+  "variant": "briar glamour vines",
+  "work": "Nature: grows blackberry canes and briar hedges in the garden"
  },
  {
   "kind": "merc",

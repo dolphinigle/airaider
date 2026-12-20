@@ -192,46 +192,46 @@
   "group": "thrall-roguery",
   "job": "Roguery (top skill of a thrall)",
   "id": "thrall-roguery-5",
-  "name": "Korean dance-hall hostess thrall",
-  "archetypeFamily": "airhead",
-  "twist": "A merry, unthinking Korean dance-hall hostess who says yes to every dance and every guest.",
-  "personality": "merry, trusting, affectionate, carefree",
-  "expression": "a wide, sunny smile with bright, open eyes",
-  "face": "a Korean face, adult and warm, with light tan skin, broad soft cheekbones, a gently rounded nose and a wide, full-lipped mouth; wide blue eyes with a soft downward tilt and light straight brows; sandy-gold hair, straight and loose to the waist, with a wispy fringe",
+  "name": "Chinese jeweller's-daughter thrall",
+  "archetypeFamily": "gyaru",
+  "twist": "A chatty, glamorous Chinese jeweller's daughter who loves pretty things and gossips warmly with every guest.",
+  "personality": "chatty, glamorous, sunny, warm, resilient",
+  "expression": "a bright, open-mouthed grin with sparkling eyes, mid-chatter",
+  "face": "a Chinese adult woman's face with light golden skin, a soft heart shape, full round cheeks, a small rounded nose and glossy coral-pink lips; bright almond-shaped dark brown eyes with long lashes under softly arched brows; honey-light brown hair in long loose waves with a deep side part, one side tucked behind her ear, small brass bead earrings",
   "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and a dancer's firm calves; light tan skin on bare arms and shoulders",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, smooth light golden shoulders, arms and calves",
   "mark": "",
-  "heightCm": 162,
-  "clothingFamily": "skintight",
-  "clothingSubtype": "high-necked sheath dress",
-  "clothes": "a faded coral silk dance sheath, high-necked and sleeveless, wrapped in close spiral bands from throat to knee, with blush-pink patches along the worn knee hem, a thin dull turquoise cord trimming the edge of the wrap, and scuffed turquoise dancing shoes",
+  "heightCm": 163,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "torn faded hot-pink silk curtain panels wound snug from a firmly knotted, double-wrapped chest band down to the knee, a frayed smoky taupe silk panel wound over the hips and tied at one side, the loose ends knotted with dull brass beads, a ragged slit to mid-thigh on one side; shoulders, arms and lower legs bare, feet bare",
   "palette": [
    [
-    "faded coral",
-    "#d7836f"
+    "faded hot pink",
+    "#b85a85"
    ],
    [
-    "blush",
-    "#ebc3ae"
+    "smoky taupe",
+    "#8a7b6e"
    ],
    [
-    "dull turquoise",
-    "#5f9a99"
+    "brass bead",
+    "#b08d45"
    ]
   ],
-  "kit": "a small glazed bowl of candied fruit",
-  "variant": "candied fruit bowl",
-  "work": "Roguery: Salon courtier who dances with guests and keeps the party cheerful",
-  "heritage": "korean",
-  "skin": "light tan",
+  "kit": "a small red-and-black lacquered jewel box with a brass clasp, held in one hand",
+  "variant": "jewel box",
+  "work": "Roguery: chats and charms guests at the Salon, showing them pretty trinkets",
+  "heritage": "chinese",
+  "skin": "light golden",
   "dress": "eastern",
-  "disposition": "Willing",
-  "before": "A hostess in a busy harbour dance hall",
-  "clothesKind": "worn-out",
-  "ragsCut": "",
-  "restraintWeight": "very light",
-  "restraint": "A thin rawhide collar is tied round her neck, its front smooth and plain all the way round.",
-  "jobPiece": "a bowl of candied fruit",
-  "keepsake": ""
+  "disposition": "Cheerful survivor",
+  "before": "A jeweller's daughter who served at her father's counter",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron cuffs close round both her bare ankles, the left cuff and the right cuff joined by a short iron chain.",
+  "jobPiece": "a small lacquered jewel box",
+  "keepsake": "a string of small brass beads round her right wrist, dull gold"
  }
 ]

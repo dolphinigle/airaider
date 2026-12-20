@@ -112,36 +112,36 @@
   "group": "leadership",
   "job": "Leadership (work skill)",
   "id": "leadership-4",
-  "name": "Elf veteran drill trainer",
-  "archetypeFamily": "old hand",
-  "twist": "A seasoned elf drill trainer who teaches recruits the hard way and hides her pride.",
-  "personality": "seasoned, blunt, patient, secretly proud",
-  "expression": "a hard, measuring stare with the corner of her mouth held down",
-  "face": "a strong-jawed, handsome mature adult elf face with long pointed ears, sun-bronzed skin, faint lines at the eyes, hollow cheeks and a broad straight nose; keen brown eyes under heavy dark-grey brows; steel-grey hair pulled back into a short, blunt warrior's tail",
-  "body": "athletic",
-  "bodyText": "toned, hard muscle, firm broad shoulders, corded upper arms, a flat stomach and strong thighs, sun-bronzed skin",
+  "name": "Elf work-crew boss",
+  "archetypeFamily": "delinquent",
+  "twist": "A tough elf former street boss who runs the camp's work crews loudly and always fairly.",
+  "personality": "loud, tough, fair, loyal, blunt",
+  "expression": "a wide, cocky grin with her chin tipped up",
+  "face": "a bold, angular adult elf face with golden tan skin, long pointed ears with a single lime-green stone stud in each lobe, high sharp cheekbones, a slightly crooked straight nose and a wide confident mouth; bright amber eyes under thick, straight copper brows; a thick shaggy copper-red mane, layered and swept back off her face, falling past the shoulders",
+  "body": "slender",
+  "bodyText": "a tall, willowy build with long legs, a narrow waist and light wiry muscle, golden tan skin on her bare hands and throat",
   "mark": "",
-  "heightCm": 176,
-  "clothingFamily": "armored",
-  "clothingSubtype": "sleeveless brigandine",
-  "clothes": "a worn sleeveless brigandine in weathered red canvas with rows of dull steel rivets, faded at the edges and buckled tight at the sides, bare upper arms above plain steel forearm plates on leather straps; a dark-olive quilted training skirt split at both sides to mid-thigh over fitted dark-olive breeches, steel knee guards and scuffed brown marching boots",
+  "heightCm": 177,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "tight coat-dress",
+  "clothes": "a deep teal-black supple hide coat-dress cut close from a high standing collar to the knee, buttoned diagonally from throat to hip with dull brass buttons and piped in hot lime along every seam, long tight sleeves turned back at the cuff in lime, the skirt split at the front over snug bruised-plum breeches, a wide bruised-plum leather belt with a plain square brass buckle, and tall teal-black boots laced up the front to the knee",
   "palette": [
    [
-    "weathered red",
-    "#9a4034"
+    "deep teal-black",
+    "#1c2f33"
    ],
    [
-    "steel",
-    "#9aa4ad"
+    "hot lime",
+    "#c6e53a"
    ],
    [
-    "dark olive",
-    "#474a2c"
+    "bruised plum",
+    "#6d2f5c"
    ]
   ],
-  "kit": "a heavy, dented wooden drill sword with a cord-wrapped grip, and a small steel whistle on a neck cord",
-  "variant": "wooden drill sword",
-  "work": "Leadership: drill trainer, teaching raw recruits their footwork and first strikes"
+  "kit": "a brass crew whistle on a lime cord and a wooden roster board marked in rows of tally strokes",
+  "variant": "whistle and roster board",
+  "work": "Leadership: steward of the camp's work crews"
  },
  {
   "kind": "merc",

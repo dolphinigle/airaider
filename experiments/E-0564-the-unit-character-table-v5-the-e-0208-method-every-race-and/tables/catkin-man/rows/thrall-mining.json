@@ -4,45 +4,46 @@
   "group": "thrall-mining",
   "job": "Mining (top skill of a thrall)",
   "id": "thrall-mining-1",
-  "name": "Catkin strike-leader miner thrall",
-  "archetypeFamily": "born leader",
-  "twist": "A brave catkin miner who led a strike and still stands up for every worker.",
-  "personality": "brave, stubborn, fair, protective, outspoken",
-  "expression": "a steady, angry glare with his jaw set",
-  "face": "a lion's head with brown-gold fur and a pale cream muzzle, a thick auburn mane swept back and tied behind the neck, round ears clear of the mane, a broad straight nose, heavy brows, bright orange eyes",
+  "name": "Catkin cave-hermit thrall",
+  "archetypeFamily": "zealot",
+  "twist": "A devout catkin cave hermit who digs quietly and calls the deep rock holy.",
+  "personality": "calm, devout, patient, quiet, content",
+  "expression": "a calm, faint smile with half-closed green eyes",
+  "face": "a long, strong-boned adult puma face, tawny-grey fur, a pale cream muzzle and chin with soft charcoal edges beside a broad grey-pink nose, high flat cheeks, heavy level brows, small rounded ears with dark backs, calm deep-green eyes; long smoke-grey hair growing out of his crown fur and drawn up into a tight topknot behind the ears, leaving them clear",
   "body": "bara",
-  "bodyText": "bara furry build, brown-gold fur, a broad pale cream furry chest, sculpted abs, massive shoulders and thick forearms, a tufted auburn tail",
+  "bodyText": "tall bara furry build, broad heavy shoulders and thick arms in tawny-grey fur, a deep sculpted chest and hard ridged abs in pale cream fur, a long tawny-grey tail with a dark tip",
   "mark": "",
-  "heightCm": 188,
+  "heightCm": 189,
   "bulge": "none",
-  "clothingFamily": "revealing",
-  "clothingSubtype": "open chest",
-  "clothes": "a faded iron-red miner's work coat with a worn dust-tan lining, hanging open and slipped off one shoulder to bare his chest and abs, straight coal-black trousers patched with dust tan at the thighs, scuffed black work boots",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long coarse slate-brown hooded robe falling to the ankles, hood down behind his topknot, the sleeves torn ragged at the elbow to bare his thick furry forearms, belted with a knotted cave-grey cord, frayed lamp-ochre cloth wraps round both forearms; bare feet",
   "palette": [
    [
-    "faded iron red",
-    "#8b4a3b"
+    "slate brown",
+    "#6a5e53"
    ],
    [
-    "coal black",
-    "#35322f"
+    "cave grey",
+    "#7e7d79"
    ],
    [
-    "dust tan",
-    "#ad977a"
+    "lamp ochre",
+    "#b48a46"
    ]
   ],
-  "kit": "a heavy iron pickaxe with a worn ash-wood handle",
-  "variant": "heavy pickaxe",
-  "work": "Mining: cuts coal from the seam in the mine",
-  "disposition": "Defiant",
-  "before": "A coal miner who led a strike",
-  "clothesKind": "worn-out",
-  "ragsCut": "",
-  "restraintWeight": "heavy",
-  "restraint": "A broad riveted iron collar sits round his neck, an iron cuff on each wrist is held up close to the collar by a short rough chain, and an iron fetter on each ankle is joined to the other by a chain.",
-  "jobPiece": "a heavy iron pickaxe",
-  "keepsake": ""
+  "kit": "a heavy double-pointed miner's pick with a worn dark oak handle",
+  "variant": "double-pointed miner's pick",
+  "work": "Mining: cuts stone and ore from the camp mine's deepest seam",
+  "disposition": "Serene",
+  "before": "A hermit who dug alone in deep mountain caves",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A single rough rope cord is tied round his right ankle.",
+  "jobPiece": "a double-pointed miner's pick",
+  "keepsake": "",
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",

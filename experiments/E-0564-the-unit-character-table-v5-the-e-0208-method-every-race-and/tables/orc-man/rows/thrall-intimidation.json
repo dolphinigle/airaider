@@ -95,45 +95,46 @@
   "group": "thrall-intimidation",
   "job": "Intimidation (top skill of a thrall)",
   "id": "thrall-intimidation-3",
-  "name": "Orc drawbridge-porter thrall",
-  "archetypeFamily": "gentle giant",
-  "twist": "A gigantic, mild orc drawbridge porter whose size alone quiets captives he would never hurt.",
-  "personality": "gentle, obedient, patient, quiet",
-  "expression": "a mild, soft-eyed look with a small smile",
-  "face": "a broad, kind adult orc face with soft grey-olive skin, huge ivory tusks curling outward, a wide rounded nose, round shaven cheeks and a heavy chin; short thick black curls, large pointed ears, soft black brows, mild green eyes",
+  "name": "Orc pit-fighter thrall",
+  "archetypeFamily": "berserker",
+  "twist": "A brooding orc pit fighter who trains new fighters hard and barely holds back his red temper.",
+  "personality": "brooding, fierce, hot-tempered, hard, intense",
+  "expression": "a low, menacing glare, jaw clenched, tusks bared",
+  "face": "a heavy, brooding adult orc face with dark pine-green skin, a thick jutting brow, a broad flat nose and a wide jaw under a thick short black beard; long heavy ivory tusks; a shaved head with a long black topknot bound in a rawhide tie; pointed ears; deep-set red-brown eyes",
   "body": "musclegut",
-  "bodyText": "gigantic musclegut build, big muscles with a big round belly, huge sloping shoulders, arms like tree trunks, soft grey-olive skin",
-  "mark": "",
-  "heightCm": 200,
-  "bulge": "none",
+  "bodyText": "big muscles with a big round belly, a heavy chest and thick arms, dark pine-green skin, a long pale scar across the left shoulder and back",
+  "mark": "body scar: a long pale gash across his left shoulder and back",
+  "heightCm": 188,
+  "bulge": "large",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "an enormous faded-brown blanket smock with a round neck and wide elbow-length sleeves, hanging loose over his belly to the thighs, big dull plum patches at the shoulder and side sewn on with thick linen thread, wide undyed linen trousers with frayed hems, bare feet",
+  "clothes": "a snug rust-brown hide breechclout torn at one hip, held by a plain grey rope belt with nothing hanging from it; chest, belly, legs and feet bare",
   "palette": [
    [
-    "blanket brown",
-    "#7d6552"
+    "rust hide",
+    "#7a4a34"
    ],
    [
-    "dull plum",
-    "#6f5063"
+    "rope grey",
+    "#8f8879"
    ],
    [
-    "linen",
-    "#c8bda3"
+    "dried mud",
+    "#5a4a3c"
    ]
   ],
-  "kit": "a heavy wooden door bar of plain dark oak",
-  "variant": "wooden door bar",
-  "work": "Intimidation: minds the Training Pit's gate and keeps captives calm by his size alone",
-  "disposition": "Docile",
-  "before": "A porter who raised a castle's drawbridge by hand",
+  "kit": "a padded wooden training club wrapped in worn cloth",
+  "variant": "padded training club",
+  "work": "Intimidation: trains new fighters in the Training Pit",
+  "disposition": "Menacing",
+  "before": "An arena pit fighter feared for his rages",
   "clothesKind": "rags",
-  "ragsCut": "covered",
-  "restraintWeight": "none",
-  "restraint": "none",
-  "jobPiece": "a heavy wooden door bar",
-  "keepsake": ""
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "Rough hemp rope wound in tight coils round his bare chest, his muscle swelling between the coils, a riveted dark iron collar, its front smooth and plain all the way round, and a rough dark iron fetter on each ankle joined by a short chain.",
+  "jobPiece": "a padded wooden training club",
+  "keepsake": "",
+  "lowerGarment": "a snug rust-brown hide breechclout torn at one hip"
  },
  {
   "kind": "thrall",
@@ -186,44 +187,45 @@
   "group": "thrall-intimidation",
   "job": "Intimidation (top skill of a thrall)",
   "id": "thrall-intimidation-5",
-  "name": "Orc cell-keeper thrall",
-  "archetypeFamily": "kuudere",
-  "twist": "A cool, expressionless orc cell keeper who silences quarrels with one look and wastes no words.",
-  "personality": "cool, composed, silent, watchful",
-  "expression": "a calm, blank face with a level gaze",
-  "face": "a fine-cut, elegant adult orc face with pale slate skin, slim straight white tusks, a long narrow nose, smooth hollow cheeks and a clean-shaven pointed chin; smooth silver-blue hair cut straight at the jaw and parted in the middle, long pointed ears, straight silver brows, ice-grey eyes",
+  "name": "Orc household-guard thrall",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A gruff, faithful orc household guard who keeps the captives orderly and stands by his master's house.",
+  "personality": "gruff, faithful, steady, protective",
+  "expression": "a calm, firm look, mouth set, eyes watchful",
+  "face": "a solid, honest adult orc face with grey-green skin, a long straight nose, a square jaw and weathered lines at the eyes; medium straight tusks; chestnut-brown hair in a short neat crop with a close-trimmed chestnut beard; pointed ears; steady dark green eyes",
   "body": "hunk",
-  "bodyText": "tall, streamlined hunk build, broad square shoulders, a firm chest, a narrow waist, long legs, pale slate skin",
+  "bodyText": "broad shoulders, a strong chest and solid arms, grey-green skin",
   "mark": "",
-  "heightCm": 190,
+  "heightCm": 185,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a close frost-blue tunic of coarse linen with long sleeves and a high neck wrapped in the same cloth, belted snug to show his chest and waist, its hem frayed at the hip, narrow charcoal trousers patched at one knee and ending above the ankles, pale ash cloth strips wound round both forearms, flat cloth shoes",
+  "clothes": "a long sleeveless faded-mustard guard's surcoat cut from rough blanket cloth, frayed at the hem and falling to the shins, belted with a bark-brown cloth sash, over a long-sleeved bark-brown wool shirt, loose bark-brown trousers and worn wrapped hide shoes",
   "palette": [
    [
-    "frost blue",
-    "#8799a8"
+    "faded mustard",
+    "#a8924f"
    ],
    [
-    "charcoal",
-    "#3f4246"
+    "bark brown",
+    "#5e4b3a"
    ],
    [
-    "pale ash",
-    "#bdbab2"
+    "house blue",
+    "#556f8c"
    ]
   ],
-  "kit": "an unlit iron lantern with a ring handle",
-  "variant": "iron lantern",
-  "work": "Intimidation: keeps the captives' cells quiet for the thrall master",
-  "disposition": "Cold",
-  "before": "A night keeper of cells in a mountain prison",
+  "kit": "a short oak quarterstaff",
+  "variant": "quarterstaff",
+  "work": "Intimidation: thrall master who keeps the captives in line and hands out their chores",
+  "disposition": "Devoted",
+  "before": "A chieftain's household guard who kept the hall gate",
   "clothesKind": "rags",
-  "ragsCut": "fitted",
-  "restraintWeight": "middle",
-  "restraint": "A thin hammered iron ring sits as a collar over the wrapped neck of his tunic, and a short iron chain joins the iron cuffs on his two ankles.",
-  "jobPiece": "an unlit iron lantern",
-  "keepsake": ""
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A narrow braided rawhide band tied round his right wrist.",
+  "jobPiece": "a short oak quarterstaff",
+  "keepsake": "a dull blue house cord knotted round his sleeve",
+  "lowerGarment": ""
  }
 ]

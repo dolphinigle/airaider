@@ -84,41 +84,41 @@
   "group": "dual-wield",
   "job": "Dual wield (Melee fighting style)",
   "id": "dual-wield-3",
-  "name": "Chinese hook-sword rival",
-  "archetypeFamily": "rival",
-  "twist": "A fiercely competitive Chinese who trains with twin hooked blades to beat his old school brother.",
-  "personality": "competitive, proud, hard-working, hot-tempered, fair",
-  "expression": "a challenging stare with a raised chin and a confident half-grin",
-  "face": "a Chinese face with light tan skin, a strong, slightly broad nose, sharp cheekbones and a square clean-shaven chin; bright amber upswept eyes under thick angled brows; short black hair brushed up off the forehead, with one long thin braid hanging behind",
-  "body": "hunk",
-  "bodyText": "compact, polished muscle with a hard square chest, carved abs, round shoulders and powerful thighs; light tan skin over the bare torso and arms",
-  "mark": "",
-  "heightCm": 174,
+  "name": "Chinese frontier war chief",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A fearless Chinese frontier chief who fights with two iron maces and leads every charge laughing.",
+  "personality": "fearless, boisterous, fierce, generous",
+  "expression": "a wide, fierce laugh with bared teeth",
+  "face": "a Chinese face with light tan skin, a long healed slash running from his left brow down across the cheek to the jaw, a high-bridged strong nose, a square jaw with dark stubble, and bright dark eyes under heavy straight black brows; black hair shaved close at both sides, the long top gathered into one thick braid down the back, bound with mustard-bone rings",
+  "body": "bara",
+  "bodyText": "massive light tan shoulders and arms, a broad deep chest, sculpted abs and thick muscular thighs",
+  "mark": "face scar: a long healed slash from brow to jaw across the left cheek",
+  "heightCm": 184,
   "bulge": "large",
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "bare-chested with fitted trousers",
-  "clothes": "a fully bare chest and arms, jade green cord bound thickly round both wrists, a broad vermilion cloth belt wrapped flat with nothing hanging from it, tight deep blue wool trousers, black cloth shoes",
+  "clothingFamily": "armored",
+  "clothingSubtype": "sleeveless spiked cuirass",
+  "clothes": "a sleeveless blackened iron cuirass fitted close over the chest, its plates lacquered vermilion and edged with short iron spikes along the shoulders, small jade-green trophy rings riveted in rows along both sides, bare arms with jade-green cloth wraps from wrist to forearm, a wide plain iron-studded leather belt with nothing hanging from it, fitted charcoal-black wool trousers, and tall black hide boots banded in vermilion",
   "palette": [
    [
-    "vermilion",
-    "#e8451f"
+    "black iron",
+    "#2a2a2e"
    ],
    [
-    "deep blue",
-    "#1e3c8c"
+    "frontier vermilion",
+    "#d0501e"
    ],
    [
-    "jade",
-    "#58c08a"
+    "trophy jade",
+    "#5aa88a"
    ]
   ],
-  "kit": "a pair of steel tiger-hook swords with hooked tips, crescent hand guards and vermilion-wrapped grips",
-  "variant": "twin tiger-hook swords",
-  "work": "Athletics: chops and splits logs at the Work Yard",
+  "kit": "a matched pair of four-flanged iron maces with short hafts and vermilion leather grip wraps",
+  "variant": "paired flanged maces",
+  "work": "Smithing: hammers out iron fittings and mace heads at the forge",
   "heritage": "chinese",
   "skin": "light tan",
-  "dress": "eastern",
-  "lowerGarment": "tight deep blue wool trousers"
+  "dress": "orcish",
+  "lowerGarment": "fitted charcoal-black wool trousers"
  },
  {
   "kind": "merc",

@@ -192,46 +192,46 @@
   "group": "thrall-animal-handling",
   "job": "Animal Handling (top skill of a thrall)",
   "id": "thrall-animal-handling-5",
-  "name": "Chinese menagerie-keeper thrall",
-  "archetypeFamily": "reluctant hero",
-  "twist": "A timid Chinese menagerie keeper who fears the great tiger and feeds her faithfully every day.",
-  "personality": "timid, dutiful, kind, braver than she thinks",
-  "expression": "a nervous, uncertain look, brows raised, lower lip caught in her teeth",
-  "face": "a Chinese face, an adult woman with fair skin, a heart-shaped face, soft cheekbones, a small low-bridged nose and a beauty spot under one eye; wide, anxious light brown eyes beneath slanting brows; mousy brown hair in a fraying side braid with loose strands at the temples",
+  "name": "Japanese horse-dealer thrall",
+  "archetypeFamily": "trickster",
+  "twist": "A sly, easy-going Japanese horse dealer who knows every market trick and calms the wildest colt.",
+  "personality": "sly, easy-going, unflappable, quietly charming",
+  "expression": "a lazy, knowing half-smile with half-lidded eyes",
+  "face": "a Japanese adult woman's face with light tan skin, a soft rounded jaw, smooth full cheeks, a small straight nose and a full, wry mouth turned up at one corner; narrow amber-brown eyes with a lazy, sidelong look under low, softly curved brows, and a small beauty mark under the left eye; wavy chestnut-brown hair in a long high ponytail falling to the middle of her back, a side fringe sweeping over one brow",
   "body": "curvy",
-  "bodyText": "fair skin, a soft hourglass figure with a full bust, a clear waist and round hips, sturdy legs",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, light tan shoulders, arms, midriff and thighs",
   "mark": "",
-  "heightCm": 158,
-  "clothingFamily": "",
-  "clothingSubtype": "covered padded rags",
-  "clothes": "a thick quilted dun sackcloth coat to the knee with a high collar left loose at the throat, long sleeves patched in faded orange and a faded-orange cloth belt drawn in at the waist, over dark-moss trousers bound with cloth strips from knee to ankle, and worn cloth shoes",
+  "heightCm": 164,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "band top under an open cropped vest",
+  "clothes": "a scuffed, faded chestnut hide riding vest with a crossed-collar edge, cropped above the ribs and worn open over a snug saddle-cream cloth band wrapped firmly across the bust, frayed chestnut hide short breeches ending high on the thigh, belted with a worn cream cloth sash, and scuffed chestnut ankle boots; shoulders, arms, midriff and legs bare",
   "palette": [
    [
-    "dun",
-    "#a08d6c"
+    "faded chestnut",
+    "#8d5a3c"
    ],
    [
-    "dark moss",
-    "#555b42"
+    "saddle cream",
+    "#ddcfa8"
    ],
    [
-    "faded orange",
-    "#b9763f"
+    "dusty plum",
+    "#7a5a6e"
    ]
   ],
-  "kit": "a long wooden feeding fork with two blunt iron prongs, shoulder high",
-  "variant": "long feeding fork",
-  "work": "Animal Handling: feeds and keeps the tiger and other strange beasts at the zoo",
-  "heritage": "chinese",
-  "skin": "fair",
+  "kit": "a round wooden curry comb with a hand strap",
+  "variant": "curry comb",
+  "work": "Animal Handling: grooms the horses and settles the wild ones in the stable",
+  "heritage": "japanese",
+  "skin": "light tan",
   "dress": "eastern",
-  "disposition": "Fearful",
-  "before": "A keeper of rare beasts in a governor's menagerie",
-  "clothesKind": "rags",
-  "ragsCut": "covered",
-  "restraintWeight": "middle",
-  "restraint": "A rough iron fetter is locked round each ankle over the trouser bindings with a chain between them, and a plain iron collar sits round her neck, its front smooth and plain all the way round.",
-  "jobPiece": "a long feeding fork",
-  "keepsake": ""
+  "disposition": "Unruffled",
+  "before": "A horse dealer at a busy country market",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "She wears a thin braided horsehair cord tied round her left wrist.",
+  "jobPiece": "a round wooden curry comb",
+  "keepsake": "a dusty plum silk tassel tied at the base of her ponytail"
  }
 ]

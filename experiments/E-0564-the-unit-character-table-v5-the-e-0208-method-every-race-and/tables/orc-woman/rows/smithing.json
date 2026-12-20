@@ -112,36 +112,36 @@
   "group": "smithing",
   "job": "Smithing (work skill)",
   "id": "smithing-4",
-  "name": "Orc flintlock gunsmith",
+  "name": "Orc bell founder",
   "archetypeFamily": "otaku / NEET",
-  "twist": "A reclusive orc gunsmith who lives among flintlocks and explains each spring with shining eyes.",
-  "personality": "reclusive, curious, brilliant, eager about her craft",
-  "expression": "a shy, excited half-smile, eyes shining",
-  "face": "pale olive skin, a slim oval adult face with a long fine nose, hollow cheeks and faint shadows under the eyes; tiny uneven tusks just showing over the lower lip; long pointed ears; large amber eyes; tangled brown hair to the shoulder blades, pushed up by round brass-rimmed goggles worn on the forehead",
+  "twist": "A shy, shut-in orc bell founder who casts bronze bells and knows every tone by heart.",
+  "personality": "shy, absorbed, gentle, precise, quietly passionate",
+  "expression": "shy downward glance under her bangs, a small private smile",
+  "face": "a delicate, pretty adult orc face with pale grey-green skin, a narrow pointed chin, a soft straight nose and a small full mouth; two slim pale tusks just showing at the lower lip; long pointed ears that sit back against the head, each with one small bronze bell earring; soft violet eyes half hidden behind long, uneven bangs; messy dark plum hair gathered in a loose low tail at the nape with many strands slipping free",
   "body": "slender",
-  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, long clever fingers, pale olive skin",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light lean muscle in the forearms, pale grey-green skin",
   "mark": "",
-  "heightCm": 176,
+  "heightCm": 178,
   "clothingFamily": "uniform, plain",
-  "clothingSubtype": "smith's work overalls",
-  "clothes": "baggy oil-black canvas smith's overalls with wide shoulder straps, brass-yellow buckles and many stuffed pockets, over a long loose faded-aqua linen shirt with sleeves rolled to the elbow and an open collar, trouser legs bunched over scuffed black ankle boots",
+  "clothingSubtype": "foundry smock-dress with leather apron",
+  "clothes": "a loose soft sky linen foundry smock-dress to mid-calf with a round gathered neck and long full sleeves rolled to the elbow, under a heavy bell bronze leather apron that covers her from collarbone to knee and ties at the back, a furnace red cotton kerchief knotted over her hair at the back of the head, bell bronze leather cuffs on the forearms, soft sky wool stockings and sturdy bronze-brown laced boots",
   "palette": [
    [
-    "oil black",
-    "#26282a"
+    "bell bronze",
+    "#a97b3a"
    ],
    [
-    "brass yellow",
-    "#cfa640"
+    "soft sky",
+    "#b9d6ea"
    ],
    [
-    "faded aqua",
-    "#8bbdb9"
+    "furnace red",
+    "#c2351f"
    ]
   ],
-  "kit": "a roll of fine steel files, a half-built flintlock pistol and loose brass lock parts",
-  "variant": "files and flintlock parts",
-  "work": "Smithing: builds and repairs flintlock firearms for the armoury"
+  "kit": "a small felt-headed bronze tuning hammer and a two-part clay bell mould bound with iron bands, a little polished bronze handbell at the apron string",
+  "variant": "tuning hammer and bell mould",
+  "work": "Smithing: casts and tunes bronze bells at the forge"
  },
  {
   "kind": "merc",

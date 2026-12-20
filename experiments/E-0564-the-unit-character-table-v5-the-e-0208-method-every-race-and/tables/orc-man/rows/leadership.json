@@ -4,37 +4,38 @@
   "group": "leadership",
   "job": "Leadership (work skill)",
   "id": "leadership-1",
-  "name": "Orc chieftain drillmaster",
-  "archetypeFamily": "wild barbarian",
-  "twist": "A thunderous orc chieftain who drills recruits like his own clan and loves them loudly.",
-  "personality": "loud, fierce, big-hearted, proud, protective",
-  "expression": "a wide, roaring grin under fierce brows",
-  "face": "a broad, rugged adult orc face with deep green skin, a heavy square jaw, a wide flat nose and thick black brows; large upward-curving tusks capped with dark iron; fierce orange eyes; black hair in a high warrior's topknot, and a full black beard in two thick braids held by iron rings",
+  "name": "Orc drill sergeant",
+  "archetypeFamily": "scary softie",
+  "twist": "A scarred, growling orc drill trainer who bellows at recruits and fusses over every blister they get.",
+  "personality": "loud, gruff, demanding, caring, protective",
+  "expression": "a fierce glare through a heavy black beard",
+  "face": "a hard, broad, handsome adult orc face with deep olive skin, a smooth shaved head, a heavy black beard trimmed square at the jaw, thick black brows low over glaring green eyes, a short broken-bridged nose, two big upturned ivory tusks, and three healed pale claw scars running down the right cheek into the beard",
   "body": "bara",
-  "bodyText": "a towering bara build with massive shoulders, thick bare arms, a deep chest and sculpted abs, deep green skin all over",
-  "mark": "",
-  "heightCm": 198,
-  "bulge": "none",
-  "clothingFamily": "armored",
-  "clothingSubtype": "barbarian fur and chain",
-  "clothes": "spiked dark iron shoulder plates joined by a broad riveted iron band across the chest, arms and abs bare, a knee-length dark iron chain skirt lined with thick tawny fur, a wide war-teal hide belt hung with carved bone trophies, dark iron bracers and tawny fur-topped boots",
+  "bodyText": "massive sculpted muscle, a deep broad chest, hard defined abs and thick arms, smooth deep olive skin",
+  "mark": "face scar: three pale claw scars down the right cheek",
+  "heightCm": 193,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with breeches and a short cape",
+  "clothes": "a short charcoal wool drill cape reaching the shoulder blades, fastened at the collarbone with a plain brass chain and edged with sky-blue piping, a bare chest and abs, tight drill-ochre wool breeches tucked into tall charcoal boots, a plain charcoal leather belt with nothing hanging from it, sky-blue cloth wraps round both wrists",
   "palette": [
    [
-    "dark iron",
-    "#43474c"
+    "drill ochre",
+    "#c08a3a"
    ],
    [
-    "tawny fur",
-    "#c8843c"
+    "charcoal",
+    "#2e2f33"
    ],
    [
-    "war teal",
-    "#1fa08a"
+    "sky blue",
+    "#8fc0e6"
    ]
   ],
-  "kit": "a curved war horn bound in iron and a short, heavy iron command mace with a flanged head",
-  "variant": "war horn and mace",
-  "work": "Leadership: drill trainer, teaching new recruits to fight and hold together as one company"
+  "kit": "a curled brass drill horn on a sky-blue cord and a short rattan drill cane with a brass tip",
+  "variant": "drill horn and cane",
+  "work": "Leadership: drill trainer who marches and drills the new recruits",
+  "lowerGarment": "tight drill-ochre wool breeches"
  },
  {
   "kind": "merc",

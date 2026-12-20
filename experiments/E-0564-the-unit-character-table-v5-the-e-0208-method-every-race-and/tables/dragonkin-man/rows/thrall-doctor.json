@@ -4,90 +4,92 @@
   "group": "thrall-doctor",
   "job": "Doctor (top skill of a thrall)",
   "id": "thrall-doctor-1",
-  "name": "Dragonkin ward-master thrall",
-  "archetypeFamily": "strict perfectionist",
-  "twist": "An exacting dragonkin ward master who keeps every bed, bottle and bandage in perfect order.",
-  "personality": "exacting, orderly, diligent, proud, reliable",
-  "expression": "a cool, appraising look, brows slightly drawn, mouth firm",
-  "face": "an adult dragon face with cool mint scales and a white lower jaw and throat; a long, narrow, straight-bridged snout, high clean cheekbones, fine sharp brow ridges; sharp steel-blue eyes; slim, precise straight horns angled back; no head hair: smooth scales over his crown between the horns",
+  "name": "Dragonkin stretcher-bearer thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A sullen dragonkin army stretcher-bearer who never wanted to nurse anyone and still saves every patient he can.",
+  "personality": "sullen, bitter, stubborn, quietly caring",
+  "expression": "a resentful scowl, tired eyes narrowed in a sour glare",
+  "face": "a lean adult dragon's face with dusky teal-grey matt scales and a pale sage lower jaw and throat, a long narrow snout with a hard straight bridge, sunken cheeks, a low heavy brow, a row of short blunt spines along each jaw, tired hazel eyes with slit pupils, short dark grey horns swept straight back; a long pale burn scar across his left cheek and snout; no head hair: smooth teal-grey scales over his crown between the horns",
   "body": "hunk",
-  "bodyText": "tall athletic build with broad shoulders, firm pecs and a trim waist, smooth mint scales, white scaled chest and belly, long mint tail",
-  "mark": "",
-  "heightCm": 188,
+  "bodyText": "tall hunk build, broad shoulders, firm chest, defined arms, a trim hard waist; dusky teal-grey matt scales all over, pale sage scaled chest and belly, a long tapering teal-grey tail with a sage underside",
+  "mark": "face scar: a long pale burn across his left cheek and snout",
+  "heightCm": 184,
   "bulge": "none",
-  "clothingFamily": "non-revealing, plain",
-  "clothingSubtype": "long physician's gown",
-  "clothes": "a long faded-teal physician's gown to the shins with sharply ironed pleats, a high closed neck and neatly mended clean-linen cuffs, worn thin at the elbows, over plain grey straight trousers and scuffed grey cloth shoes; only his head, hands and tail show",
+  "clothingFamily": "armored",
+  "clothingSubtype": "boiled-hide cuirass over a torn shirt",
+  "clothes": "a cracked, scuffed boiled-hide cuirass in dark brown buckled at the sides over a torn off-white linen sleeveless shirt, its ragged hem hanging below the cuirass, a faded dull-tin cloth sash worn across the chest from the right shoulder, plain and unmarked, fitted worn brown wool breeches patched at one knee, battered brown hide boots, bare scaled arms",
   "palette": [
    [
-    "faded teal",
-    "#5d8786"
+    "boiled hide",
+    "#7b5b3f"
    ],
    [
-    "plain grey",
-    "#9a9890"
+    "torn linen",
+    "#c6ba9c"
    ],
    [
-    "clean linen",
-    "#dcd5c2"
+    "dull tin",
+    "#8f918e"
    ]
   ],
-  "kit": "a wooden tray of neatly rolled white bandages",
-  "variant": "bandage tray",
-  "work": "Doctor: runs the infirmary ward, changing dressings and keeping beds and supplies in order",
-  "disposition": "Earnest worker",
-  "before": "The ward master of a city hospital",
+  "kit": "a rolled canvas stretcher bound on two short ash poles",
+  "variant": "rolled stretcher",
+  "work": "Doctor: carries the wounded in and tends their beds in the infirmary",
+  "disposition": "Resentful",
+  "before": "An army stretcher-bearer taken when his regiment fell",
   "clothesKind": "worn-out",
   "ragsCut": "",
-  "restraintWeight": "very light",
-  "restraint": "A neat, narrow rough-hide band sits round his left wrist, with no chain.",
-  "jobPiece": "a wooden tray of rolled bandages",
-  "keepsake": ""
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles round both thick scaled wrists, joined by a short sagging chain, with a knotted rawhide cord collar snug round his neck.",
+  "jobPiece": "a rolled canvas stretcher",
+  "keepsake": "a dented tin field-medic's whistle on a cord",
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",
   "group": "thrall-doctor",
   "job": "Doctor (top skill of a thrall)",
   "id": "thrall-doctor-2",
-  "name": "Dragonkin pilgrim-healer thrall",
-  "archetypeFamily": "zealot",
-  "twist": "A peaceful dragonkin pilgrim healer who believes that washing the sick is the highest prayer.",
-  "personality": "peaceful, devout, humble, tender, unshakeable",
-  "expression": "a soft, serene smile with half-lowered eyes",
-  "face": "an adult dragon face with pale gold scales and an ivory muzzle and throat; a broad, gentle snout, a strong square jaw, smooth low brows; tranquil light-brown eyes; large ivory horns curving up and inward like a halo behind his head; no head hair: smooth pale gold scales over his crown",
-  "body": "bara",
-  "bodyText": "huge heavy-muscled build with massive shoulders, thick arms, full pecs and sculpted abs, pale gold scales, ivory scaled chest and belly, thick gold tail",
+  "name": "Dragonkin bath-attendant thrall",
+  "archetypeFamily": "nice guy",
+  "twist": "A kind, easygoing dragonkin bathhouse attendant who scrubs every back gently and listens to every worry.",
+  "personality": "kind, easygoing, patient, loyal",
+  "expression": "a warm, soft smile, attentive brown eyes",
+  "face": "a big friendly adult dragon's face with warm honey-amber scales and a cream muzzle and throat, a short deep rounded snout, broad soft jaw, darker amber bands across the cheeks, a smooth gentle brow, soft brown eyes, short pale ivory horns curling back in a tight ram-like curl; no head hair: smooth amber scales over his crown between the horns",
+  "body": "bear",
+  "bodyText": "big bear build, broad heavy shoulders, thick strong arms, a full round belly over solid muscle, heavy thighs; warm honey-amber scales all over, cream scaled chest and belly, a thick amber tail with a cream underside",
   "mark": "",
-  "heightCm": 194,
-  "bulge": "none",
+  "heightCm": 187,
+  "bulge": "large",
   "clothingFamily": "",
-  "clothingSubtype": "pilgrim's shift",
-  "clothes": "a loose road-worn cream sackcloth shift falling straight to the ankles, its hem frayed and sleeves pushed up over thick forearms, a faded-saffron cord at the waist and a patched brown cloth folded round the shoulders; bare scaled feet",
+  "clothingSubtype": "",
+  "clothes": "snug steam-grey hemp shorts ending at mid-thigh, patched at one hip, on a knotted tan rope belt with nothing hanging from it, a soap-white cloth wrapped round his right wrist, his scaled chest, belly, arms and legs bare, bare clawed feet",
   "palette": [
    [
-    "road cream",
-    "#cfc2a0"
+    "steam grey",
+    "#8e8c86"
    ],
    [
-    "shoulder brown",
-    "#7c5c45"
+    "rope tan",
+    "#b49f78"
    ],
    [
-    "faded saffron",
-    "#c69847"
+    "soap white",
+    "#d6d0c2"
    ]
   ],
-  "kit": "a shallow copper wash basin with a folded white cloth over its rim",
-  "variant": "wash basin",
-  "work": "Doctor: washes and tends the sick in the infirmary and the bathhouse",
-  "disposition": "Serene",
-  "before": "A wandering healer on the pilgrim roads",
+  "kit": "a wooden bath bucket and a coarse scrubbing brush",
+  "variant": "bucket and scrubbing brush",
+  "work": "Doctor: bathes and scrubs the patients in the bathhouse",
+  "disposition": "Devoted",
+  "before": "An attendant at a lord's spa town bathhouse",
   "clothesKind": "rags",
-  "ragsCut": "covered",
-  "restraintWeight": "none",
-  "restraint": "none",
-  "jobPiece": "a copper wash basin and cloth",
-  "keepsake": "an old plain wooden pilgrim's cup tied to his waist cord"
+  "ragsCut": "bare",
+  "restraintWeight": "very light",
+  "restraint": "A narrow rawhide band tied snugly round his thick left upper arm, pressing lightly into the muscle.",
+  "jobPiece": "a wooden bath bucket and scrubbing brush",
+  "keepsake": "",
+  "lowerGarment": "snug steam-grey hemp shorts"
  },
  {
   "kind": "thrall",

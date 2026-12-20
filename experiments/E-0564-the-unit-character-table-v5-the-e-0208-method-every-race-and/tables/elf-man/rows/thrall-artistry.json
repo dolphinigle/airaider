@@ -49,91 +49,92 @@
   "group": "thrall-artistry",
   "job": "Artistry (top skill of a thrall)",
   "id": "thrall-artistry-2",
-  "name": "Elf ballad-singer thrall",
-  "archetypeFamily": "bishop cynic",
-  "twist": "A bitter elf ballad singer who mocks kings in his verses and defends every beaten servant.",
-  "personality": "bitter, sharp-tongued, principled, protective",
-  "expression": "a scornful stare with one corner of the mouth curled",
-  "face": "a pale adult elf face with long pointed ears pierced with small gold rings, a sharp jaw, hollow cheeks and an arched nose; scornful red-brown eyes under straight black brows; chin-length black hair with one white streak at the front",
-  "body": "hunk",
-  "bodyText": "a muscular, tapered build with a firm chest, strong arms, a narrow waist and pale skin",
+  "name": "Elf inn harpist thrall",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A gentle, trusting elf harpist who is happy in his master's music room and sings softly every evening.",
+  "personality": "gentle, trusting, warm, content",
+  "expression": "a soft, peaceful smile, eyes bright and calm",
+  "face": "a soft, handsome young adult elf face with light golden skin, long pointed ears tilted gently outward, a round-tipped nose, full soft lips and a smooth narrow jaw, big gentle green eyes under fine arched brows, soft wavy honey-blond hair to the shoulders with a loose braid at one temple tied with a faded rose ribbon",
+  "body": "lean",
+  "bodyText": "lean, supple build, light golden skin, long slim arms and fine wrists, a flat narrow waist",
   "mark": "",
-  "heightCm": 184,
+  "heightCm": 178,
   "bulge": "none",
-  "clothingFamily": "skintight",
-  "clothingSubtype": "laced stage vest with fitted hose",
-  "clothes": "a sleeveless stage vest of rubbed black satin laced tight from waist to throat, with a high torn collar and tarnished-gold edging, over close wine-dark hose worn thin at the knees and scuffed black ankle boots",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long-sleeved pale heather linen shirt-tunic to mid-thigh, its loose collar slipping open at the collarbones, wrapped snug round the chest and waist by a long wound washed-blue cloth, close pale heather linen trousers frayed at the ankles, bare feet",
   "palette": [
    [
-    "rubbed black",
-    "#3a363c"
+    "pale heather",
+    "#a8a0ae"
    ],
    [
-    "wine dark",
-    "#66394a"
+    "washed blue",
+    "#6f849c"
    ],
    [
-    "tarnished gold",
-    "#a08549"
+    "faded rose ribbon",
+    "#c4919a"
    ]
   ],
-  "kit": "a roll of song sheets covered in small ink pictures",
-  "variant": "satirical ballads",
-  "work": "Artistry: sings ballads and satires for the evening crowd",
-  "disposition": "Resentful",
-  "before": "A tavern balladeer arrested for mocking the king",
-  "clothesKind": "worn-out",
-  "ragsCut": "",
-  "restraintWeight": "heavy",
-  "restraint": "A rough dark iron collar sits round his neck, short chains hold the iron cuff on each wrist up close to it, pulling taut against his flexed arms, and a cloth gag hangs loose below his chin.",
-  "jobPiece": "a roll of song sheets with ink pictures",
-  "keepsake": ""
+  "kit": "a small wooden lap harp with a curved neck and pale gut strings",
+  "variant": "lap harp",
+  "work": "Artistry: plays the harp and sings for the company in the evenings",
+  "disposition": "Content in slavery",
+  "before": "A young harp player at a riverside inn",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A narrow strip of soft rawhide is knotted round his right wrist.",
+  "jobPiece": "a small wooden lap harp",
+  "keepsake": "a faded rose ribbon tied in his braid",
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",
   "group": "thrall-artistry",
   "job": "Artistry (top skill of a thrall)",
   "id": "thrall-artistry-3",
-  "name": "Elf bass-singer thrall",
-  "archetypeFamily": "gentle giant",
-  "twist": "An enormous, placid elf bass singer whose deep voice calms the whole house at night.",
-  "personality": "placid, gentle, patient, obedient",
-  "expression": "a soft, sleepy smile",
-  "face": "a broad, deep-brown adult elf face with long pointed ears, a wide nose, full lips and heavy, calm brows; gentle dark eyes; short black curls and a neat rounded black beard",
-  "body": "musclegut",
-  "bodyText": "big muscles with a big round belly, a massive chest, thick arms and thighs, and deep-brown skin",
+  "name": "Elf court fiddler thrall",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A worn-out elf fiddler who once played for kings and now plays whatever he is told.",
+  "personality": "weary, bitter, quiet, obedient",
+  "expression": "hollow and empty, eyes downcast, mouth slack",
+  "face": "a gaunt, handsome mature elf face with pale fair skin, long pointed ears drooping low, fine lines at the eyes, sharp sunken cheekbones, a thin aquiline nose and a thin mouth turned down at the corners, deep-set dull blue-grey eyes, long ash-silver hair hanging loose and straight past the shoulders, a short silver stubble along a long jaw",
+  "body": "mature",
+  "bodyText": "tall, spare mature build, pale fair skin, long sinewy arms, a lean chest and narrow hips",
   "mark": "",
-  "heightCm": 195,
-  "bulge": "large",
+  "heightCm": 188,
+  "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a wide dusky-blue loincloth tied at the hips, frayed at the edges, with dark-brown ties and sackcloth wraps round the forearms, leaving his chest, round belly, legs and feet bare",
+  "clothes": "a long threadbare grey wool tunic to the shins with long loose sleeves fraying at the cuffs, patched in brown cloth at the elbows and hem, cinched by a narrow faded wine-red cloth belt, bare ankles and worn grey cloth shoes",
   "palette": [
    [
-    "dusky blue",
-    "#596a86"
+    "threadbare grey",
+    "#8e8a86"
    ],
    [
-    "sackcloth",
-    "#b7a580"
+    "faded wine",
+    "#7c4a52"
    ],
    [
-    "dark brown",
-    "#584536"
+    "patch brown",
+    "#745a44"
    ]
   ],
-  "kit": "a round wooden hand drum with a plain hide skin",
-  "variant": "bass singing, drum",
-  "work": "Artistry: sings slow evening songs to a soft drumbeat",
-  "disposition": "Docile",
-  "before": "A bass singer in a river-town choir",
+  "kit": "a scuffed old fiddle of dark wood with a worn horsehair bow",
+  "variant": "fiddle",
+  "work": "Artistry: plays the fiddle for the company's meals and dances",
+  "disposition": "Broken will",
+  "before": "A court fiddler who played for kings",
   "clothesKind": "rags",
-  "ragsCut": "bare",
-  "restraintWeight": "very light",
-  "restraint": "A single thin cord is tied round his right wrist, just above the cloth wrap.",
-  "jobPiece": "a round wooden hand drum",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron cuffs close round both his ankles, joined by a short iron chain, and a thin collar of rough hide tied with cord sits round his neck.",
+  "jobPiece": "a scuffed old fiddle and bow",
   "keepsake": "",
-  "lowerGarment": "a wide dusky-blue loincloth tied at the hips"
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",

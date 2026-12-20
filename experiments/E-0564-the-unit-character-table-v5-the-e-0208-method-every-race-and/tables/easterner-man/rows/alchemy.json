@@ -4,39 +4,39 @@
   "group": "alchemy",
   "job": "Alchemy (work skill)",
   "id": "alchemy-1",
-  "name": "Korean mugwort-salve boiler",
-  "archetypeFamily": "gentle giant",
-  "twist": "A large, gentle Korean who boils mugwort salve and tests every batch on his own hands.",
-  "personality": "gentle, patient, careful, modest",
-  "expression": "a small, mild smile with soft eyes",
-  "face": "a Korean face with light tan skin, a broad flat-bridged nose, full cheeks and single-lidded mild brown eyes under thick straight brows; short black hair pushed back from the forehead and a big, soft, rounded black beard",
-  "body": "bear",
-  "bodyText": "a huge, heavy bear build, thick round shoulders, big soft-edged arms and a broad solid belly, light tan skin",
+  "name": "Japanese incense maker",
+  "archetypeFamily": "daddy",
+  "twist": "A warm, burly Japanese incense maker who blends soothing oils and fusses over every tired recruit.",
+  "personality": "warm, attentive, patient, fatherly",
+  "expression": "a soft, reassuring smile",
+  "face": "a Japanese face with fair skin, a broad straight nose, a firm rounded jaw and faint laugh lines; kind deep-set dark brown eyes under thick level brows; black hair tied back in a short low tail with a few strands loose at the temples, neat dark stubble along the jaw",
+  "body": "hunk",
+  "bodyText": "broad fair-skinned shoulders and a deep chest, firm muscle filling out the arms, a solid waist and strong thighs",
   "mark": "",
-  "heightCm": 184,
+  "heightCm": 181,
   "bulge": "none",
   "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "knit shirt straining over the arms and belly",
-  "clothes": "a tight mugwort-green knitted undershirt stretched over his chest, upper arms and belly, sleeves pushed up to bare thick forearms, a broad wax-yellow waxed-cloth apron tied at the back with umber cords, umber wool trousers rolled to the calf, plain straw shoes",
+  "clothingSubtype": "snug side-tied work jacket",
+  "clothes": "a short, collarless indigo cotton work jacket cut close to the body, wrapped across the chest and fastened with three pale-ash cords knotted at the right side seam, fitted tight over the shoulders and upper arms with sleeves ending neat at the wrist, a narrow sandalwood-brown cloth belt, fitted sandalwood-brown trousers tapering into pale-ash ankle wraps, plain indigo cloth shoes; covered, the broad chest and arms clearly shaped under the cloth",
   "palette": [
    [
-    "mugwort",
-    "#6c8a5e"
+    "indigo dye",
+    "#2b3f7a"
    ],
    [
-    "wax yellow",
-    "#ebd68a"
+    "sandalwood",
+    "#c8925a"
    ],
    [
-    "umber",
-    "#5b3b2b"
+    "pale ash",
+    "#dcd8cc"
    ]
   ],
-  "kit": "a round copper salve kettle and a long wooden stirring paddle, a bundle of dried mugwort tied at his belt",
-  "variant": "kettle and paddle",
-  "work": "Alchemy: boils mugwort salve for sore hands and aching joints in the alchemy workshop",
-  "heritage": "korean",
-  "skin": "light tan",
+  "kit": "a heavy grey stone incense mortar with a thick pestle, and a small wooden tray of round clay oil burners",
+  "variant": "stone incense mortar",
+  "work": "Alchemy: grinds incense and blends soothing oils",
+  "heritage": "japanese",
+  "skin": "fair",
   "dress": "eastern"
  },
  {
@@ -44,40 +44,41 @@
   "group": "alchemy",
   "job": "Alchemy (work skill)",
   "id": "alchemy-2",
-  "name": "Chinese poison seller",
-  "archetypeFamily": "heartless sellsword",
-  "twist": "A cold Chinese poison seller who asks for payment first and never asks who it is for.",
-  "personality": "cold, businesslike, exact, unfeeling",
-  "expression": "a flat, level stare, lips closed",
-  "face": "a Chinese face with fair, cool-toned skin, a long narrow shape, high sharp cheekbones, a straight slim nose, thin lips and flat yellow-green eyes, narrow and upswept; very straight long black hair, parted in the centre and falling past his shoulders",
-  "body": "lean",
-  "bodyText": "a tall, lean build with tight, wiry muscle, a narrow waist and long limbs, fair skin",
-  "mark": "",
-  "heightCm": 179,
-  "bulge": "none",
-  "clothingFamily": "skintight",
-  "clothingSubtype": "side-buttoned fitted silk tunic",
-  "clothes": "a skin-close venom black-green silk tunic with a high collar, buttoned down one side with small pewter knots and edged in thin acid-lime piping, long pewter-grey kid gloves to above the elbow, narrow black-green trousers fitted to the leg, soft black-green ankle boots",
+  "name": "Chinese old soldier oil presser",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grave Chinese old soldier who presses lamp oil and soap and keeps his memories to himself.",
+  "personality": "grave, quiet, steady, private",
+  "expression": "a tired, distant gaze",
+  "face": "a Chinese face with light tan skin, a square strong jaw, high firm cheekbones and a straight broad nose; tired deep-set dark eyes with faint shadows beneath them under heavy straight brows; black hair cropped short, grey at the temples, clean-shaven",
+  "body": "bara",
+  "bodyText": "massive light tan chest and shoulders, thick arms, sculpted abs and heavy muscular thighs, a long healed sword scar running diagonally across the chest",
+  "mark": "body scar: a long healed sword scar across the chest",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "army leather shoulder harness on a bare chest",
+  "clothes": "a worn ash-navy leather army harness of two broad straps crossing over his bare chest and joining at a round brass ring at the sternum, with a short leather guard over the left shoulder, fitted ash-navy wool trousers on a plain amber leather belt with nothing hanging from it, lamp-oil amber cloth wraps on the forearms, soap-white cloth bands below the knees, dark cloth boots; bare arms, chest and abs",
   "palette": [
    [
-    "venom black-green",
-    "#16302a"
+    "lamp-oil amber",
+    "#c98f2a"
    ],
    [
-    "acid lime",
-    "#b6d531"
+    "ash navy",
+    "#2b3550"
    ],
    [
-    "pewter",
-    "#8d9196"
+    "soap white",
+    "#ece8dc"
    ]
   ],
-  "kit": "a slim pewter case of wax-sealed glass vials filled with lime-green poison, and a pair of long silver tongs",
-  "variant": "sealed vials, tongs",
-  "work": "Alchemy: brews and seals poisons and strong potions to order in the alchemy workshop",
+  "kit": "a small wooden screw oil press with an iron crank, and a stack of carved wooden soap moulds",
+  "variant": "screw oil press",
+  "work": "Alchemy: presses lamp oil and pours soap",
   "heritage": "chinese",
-  "skin": "fair",
-  "dress": "eastern"
+  "skin": "light tan",
+  "dress": "eastern",
+  "lowerGarment": "fitted ash-navy wool trousers"
  },
  {
   "kind": "merc",

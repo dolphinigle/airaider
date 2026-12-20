@@ -92,44 +92,44 @@
   "group": "thrall-magic",
   "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
   "id": "thrall-magic-3",
-  "name": "Elf storm mage thrall",
-  "archetypeFamily": "tsundere",
-  "twist": "A hot-tempered elf storm mage who insults her trainers and blushes whenever they praise her.",
-  "personality": "hot-tempered, proud, stubborn, easily flustered, secretly caring",
-  "expression": "an angry glare with gritted teeth and a faint blush",
-  "face": "a sharp, lively adult elf face with fair skin, freckles across the nose and cheeks, long pointed ears angled up, a pointed chin and strong arched brows; electric violet eyes; lemon-blonde hair in twin long tails tied high with copper wire, with jagged bangs and stray hairs lifting with static",
+  "name": "Elf countess gladiator thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A proud elf noblewoman forced into the arena who duels with wind magic and flawless court manners.",
+  "personality": "proud, composed, courteous, unbending, graceful",
+  "expression": "a cool, haughty gaze with her chin raised and a small polite smile",
+  "face": "a poised, ageless adult elf face with golden skin, long pointed ears swept slightly back, a heart-shaped face with a small firm chin, a slim aquiline nose, softly rounded cheekbones and full pale-coral lips; large violet eyes under fine straight platinum brows and long lashes; platinum hair falling in long loose waves to the waist, parted at one side and tucked behind one ear",
   "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and firm legs; fair skin with freckles over the shoulders and forearms",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth golden skin over soft shoulders and bare arms",
   "mark": "",
-  "heightCm": 163,
+  "heightCm": 174,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a dull purple bodice of thick rough cloth, snug to the body, with a wide neckline across freckled shoulders, tiny tight cap sleeves and a pointed hem at the hips, fastened down one side with twists of copper wire; a narrow singed-brown skirt of three ragged tiers, each with a scorched edge, the last ending at the knee; bare calves wound with copper-coloured cord over dull purple foot wraps",
+  "clothes": "a knee-length oatmeal sackcloth shift with a straight neckline, bound snug to her waist and bust by dull sky-blue cloth strips crossed over the front and tied at the back, a torn scrap of tarnished-silver lace still stitched along the neckline, the hem frayed and split at one side to mid-thigh, arms, shoulders and calves bare, bare feet",
   "palette": [
    [
-    "dull purple",
-    "#69557a"
+    "oatmeal sackcloth",
+    "#b6a585"
    ],
    [
-    "singed brown",
-    "#5c4a3e"
+    "dull sky blue",
+    "#7f97ab"
    ],
    [
-    "copper",
-    "#b1723f"
+    "tarnished silver",
+    "#a2a1a0"
    ]
   ],
-  "kit": "a forearm-long copper lightning rod with a coiled grip and a forked tip, small violet sparks jumping between the prongs",
-  "variant": "copper lightning rod",
-  "work": "Magic: gladiator, throws lightning in arena bouts and drills her aim on iron targets, arguing with every trainer",
-  "disposition": "Defiant",
-  "before": "A storm mage who defended a mountain fortress",
+  "kit": "a short, slim willow casting rod with a dull sky-blue ribbon wound round its grip, a faint pale swirl of wind curling round its tip",
+  "variant": "willow casting rod",
+  "work": "Magic: fights show duels in the arena as a gladiator, casting wind magic for the crowd",
+  "disposition": "Captured noble",
+  "before": "A countess who hosted the elven summer court",
   "clothesKind": "rags",
   "ragsCut": "fitted",
   "restraintWeight": "heavy",
-  "restraint": "She wears a rough dark iron cuff on each wrist, the two cuffs fixed to the ends of a short rigid iron bar that holds her hands apart, and a riveted iron collar, its front smooth and plain all the way round.",
-  "jobPiece": "copper lightning rod",
-  "keepsake": ""
+  "restraint": "A heavy stock of rough dark wooden planks locks round her throat and both wrists, framing her bare shoulders, and a rough dark iron fetter closes round each bare ankle, the two joined by a short chain.",
+  "jobPiece": "a short willow casting rod",
+  "keepsake": "a tarnished silver signet ring on a cord round her neck"
  },
  {
   "kind": "thrall",

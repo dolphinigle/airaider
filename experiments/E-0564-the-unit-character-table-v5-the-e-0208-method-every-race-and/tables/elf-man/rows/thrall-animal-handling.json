@@ -4,90 +4,92 @@
   "group": "thrall-animal-handling",
   "job": "Animal Handling (top skill of a thrall)",
   "id": "thrall-animal-handling-1",
-  "name": "Elf rabbit-breeder thrall",
-  "archetypeFamily": "tsundere",
-  "twist": "A prickly elf rabbit breeder who snaps at every helper and is tender with his animals.",
-  "personality": "prickly, proud, stubborn, secretly tender",
-  "expression": "an angry sideways glare, jaw set, a faint flush on his cheeks",
-  "face": "an adult elf face with tanned skin, long pointed ears, one pierced with a small plain ring, a thick dark-scarlet braid falling past the shoulder with loose strands at the temples, bright green eyes under sharp slanted brows, a narrow straight nose, high cheekbones and a clean-shaven pointed chin",
+  "name": "Elf goatherd thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A timid elf goatherd who is frightened of the zoo's great beasts yet feeds them every day.",
+  "personality": "timid, gentle, dutiful, quietly brave",
+  "expression": "wide-eyed and nervous, brows drawn up, lips pressed together",
+  "face": "a gentle, fine-featured adult elf face with fair freckled skin, long pointed ears, a narrow straight nose, a soft mouth and a slim clean-shaven jaw, wide grey-green eyes under worried arched brows, light ash-brown hair in a soft shaggy cut falling past the ears",
   "body": "lean",
-  "bodyText": "lean and wiry, tanned skin, a narrow waist, flat defined abs, long toned arms and legs",
+  "bodyText": "lean, wiry build, fair freckled skin over a flat chest, a narrow waist, slim hard arms and long legs",
   "mark": "",
   "heightCm": 178,
   "bulge": "none",
-  "clothingFamily": "skintight",
-  "clothingSubtype": "one-piece work undersuit",
-  "clothes": "a close-fitting ribbed wool undersuit in faded apricot from neck to ankle, buttoned down the chest with the top buttons open, both sleeves torn off above the elbow, hay-coloured darns at the knees, a wide scuffed deep-brown hide kidney belt laced tight at the waist, worn deep-brown ankle boots",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short undyed goat-hair kilt wrap knotted at the left hip and falling to mid-thigh, tied at the waist with a narrow dull hide-brown cord; chest, arms and legs bare, bare feet",
   "palette": [
    [
-    "faded apricot",
-    "#c58d62"
+    "goat hair",
+    "#b5a78a"
    ],
    [
-    "hay",
-    "#c9b377"
+    "dull hide brown",
+    "#6e5843"
    ],
    [
-    "deep brown",
-    "#5b4334"
+    "bell copper",
+    "#b07a48"
    ]
   ],
-  "kit": "an armful of fresh green clover",
-  "variant": "clover bundle",
-  "work": "Animal Handling: feeds, grooms and breeds the rabbits in the animal pens",
-  "disposition": "Defiant",
-  "before": "A rabbit breeder who refused to hand over his stock",
-  "clothesKind": "worn-out",
-  "ragsCut": "",
+  "kit": "a heavy wooden bucket of raw meat with an iron handle",
+  "variant": "meat bucket",
+  "work": "Animal Handling: feeds the great beasts and cleans their pens at the zoo",
+  "disposition": "Fearful",
+  "before": "A mountain goatherd who kept a small village herd",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
   "restraintWeight": "middle",
-  "restraint": "His wrists are tied in front with rough rope that leaves a forearm's length of slack between them, and a rough dark iron collar sits round his neck with a short broken chain hanging from its front.",
-  "jobPiece": "an armful of fresh clover",
-  "keepsake": ""
+  "restraint": "Rough rope binds both his wrists together with a short slack length between them.",
+  "jobPiece": "a wooden bucket of raw meat",
+  "keepsake": "a small copper goat bell on a thong round his neck",
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",
   "group": "thrall-animal-handling",
   "job": "Animal Handling (top skill of a thrall)",
   "id": "thrall-animal-handling-2",
-  "name": "Elf boar-rider thrall",
-  "archetypeFamily": "wild barbarian",
-  "twist": "A fierce elf boar rider who feeds the beasts by hand and bares his teeth at stablemen.",
-  "personality": "fierce, proud, fearless, territorial",
-  "expression": "a low threatening stare with bared teeth",
-  "face": "a rugged adult elf face with brown skin, long pointed ears, shaggy black hair to the shoulders with ends dyed red with clay, a thick rough black beard, golden eyes under heavy brows, a broad strong nose and a wide square jaw",
-  "body": "bara",
-  "bodyText": "massive and heavily muscled, brown skin, a huge broad chest, sculpted abs, thick arms and powerful thighs",
+  "name": "Elf menagerie-tamer thrall",
+  "archetypeFamily": "showman",
+  "twist": "A cheerful elf menagerie trainer who once toured the fairs and still coaxes the zoo beasts into tricks.",
+  "personality": "cheerful, warm, showy, resilient, encouraging",
+  "expression": "a broad bright smile, eyes crinkled with good humour",
+  "face": "a handsome, open adult elf face with golden tanned skin, long pointed ears, a strong straight nose, high cheekbones and a firm clean-shaven jaw, warm hazel eyes under lively brows, deep smile lines, long chestnut hair tied in a loose low tail with a few strands free at the temples",
+  "body": "hunk",
+  "bodyText": "strong, athletic hunk build, golden tanned skin, broad shoulders, a firm chest and flat hard abs",
   "mark": "",
-  "heightCm": 191,
+  "heightCm": 186,
   "bulge": "none",
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "breechclout with a hide mantle",
-  "clothes": "a short bristly boar-hide mantle in dark grey-brown over the shoulders, worn thin in patches, chest and abs bare, a cracked tan hide breechclout on a twisted dull-crimson cloth belt, thighs bare, shaggy boots pieced from fur scraps and bound with dull-crimson cord",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide tamer's suit",
+  "clothes": "a faded scarlet tamer's suit of laced hide, skin-close from a high collar to the ankles and laced up the front with scuffed black cord, its gold braid frogging half torn away across the chest, long sleeves pushed up to bare forearms, worn patches at the knees, scuffed black ankle boots",
   "palette": [
    [
-    "boar bristle",
-    "#5e4e44"
+    "faded scarlet",
+    "#a8483f"
    ],
    [
-    "cracked hide",
-    "#95683f"
+    "worn braid gold",
+    "#b0924e"
    ],
    [
-    "dull crimson",
-    "#873f3b"
+    "scuffed black",
+    "#3a3638"
    ]
   ],
-  "kit": "a heavy wooden slop bucket with a rope handle",
-  "variant": "slop bucket",
-  "work": "Animal Handling: feeds and tends the boars and pigs in the animal pens",
-  "disposition": "Menacing",
-  "before": "A boar rider who led raids for his clan",
+  "kit": "a large hoop of plaited willow for the beasts to leap through",
+  "variant": "willow hoop",
+  "work": "Animal Handling: trains and feeds the zoo's big cats and bears",
+  "disposition": "Cheerful survivor",
+  "before": "A travelling menagerie tamer who toured the fairs",
   "clothesKind": "worn-out",
   "ragsCut": "",
-  "restraintWeight": "heavy",
-  "restraint": "One rough iron chain runs over his left shoulder, taut across his bare chest and back under his right arm, iron manacles joined by a short chain hold both wrists, and a wooden bit gag hangs loose on its rawhide strap below his throat, his mouth free.",
-  "jobPiece": "a wooden slop bucket",
-  "keepsake": ""
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron cuffs close round both ankles, joined by a short iron chain, and a riveted iron band collar sits round his neck with a short broken chain hanging from its front.",
+  "jobPiece": "a hoop of plaited willow",
+  "keepsake": "",
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",

@@ -92,44 +92,44 @@
   "group": "thrall-athletics",
   "job": "Athletics (top skill of a thrall)",
   "id": "thrall-athletics-3",
-  "name": "Orc timber-heiress thrall",
-  "archetypeFamily": "brat",
-  "twist": "A spoiled, sharp-tongued orc timber heiress who charms the yard crew into lifting for her.",
-  "personality": "spoiled, charming, sharp-tongued, confident",
-  "expression": "a smug, sweet smile with one raised eyebrow",
-  "face": "a glamorous adult orc face with light mint-green skin, a heart-shaped outline, a small upturned nose, full rosy lips over tiny polished tusks, long-lashed pink-brown eyes, finely arched brows, pointed ears, and honey-blonde hair in big glossy curls swept to one side",
-  "body": "voluptuous",
-  "bodyText": "a lush figure with a very full bust, a soft waist, wide hips and soft strong thighs, smooth light mint-green skin",
-  "mark": "",
-  "heightCm": 168,
+  "name": "Orc woodcutter thrall",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned orc woodcutter who splits logs steadily and teaches younger thralls to swing safely.",
+  "personality": "patient, steady, dry-humoured, protective",
+  "expression": "a calm, level look with a faint knowing smile",
+  "face": "a handsome, mature adult orc face with weathered grey-green skin, a strong square jaw, high flat cheekbones, fine lines at the corners of the eyes, a broad straight nose, medium ivory tusks with chipped tips, pointed ears, steady grey eyes under thick straight iron-grey brows, three pale healed claw marks raking down across her left cheek, and thick iron-grey hair pulled back hard into one tight braid that hangs down her back",
+  "body": "athletic",
+  "bodyText": "a toned, sporty build with broad firm shoulders, strong corded forearms, a hard flat stomach and powerful thighs, weathered grey-green skin",
+  "mark": "face scar: three pale claw marks across her left cheek",
+  "heightCm": 181,
   "clothingFamily": "revealing",
-  "clothingSubtype": "a dress with a cleavage window and a front slit",
-  "clothes": "a faded fuchsia travelling dress with a keyhole neckline showing cleavage, short puffed sleeves with one seam split, a boned waist edged in rubbed dusty-gold braid, a ragged skirt split in front to mid-thigh over a frayed dove-grey petticoat, and scuffed dove-grey heeled ankle boots",
+  "clothingSubtype": "a sleeveless jerkin open at the sides",
+  "clothes": "a faded juniper-green forester's wool jerkin, sleeveless and hip-length, its sides left open and loosely cross-laced with buckskin thongs over a wound buckskin linen chest band, patched at one shoulder, long oak-brown breeches tucked into scuffed buckskin boots, a plain broad belt with nothing hanging from it; arms, shoulders and both sides of her waist bare",
   "palette": [
    [
-    "faded fuchsia",
-    "#a3567c"
+    "faded juniper",
+    "#58705e"
    ],
    [
-    "dusty gold",
-    "#b5965a"
+    "worn buckskin",
+    "#a98b63"
    ],
    [
-    "dove",
-    "#b8aeb0"
+    "oak brown",
+    "#7a5636"
    ]
   ],
-  "kit": "a small bundle of kindling tied with twine",
-  "variant": "kindling bundle",
-  "work": "Athletics: gathering and bundling kindling in the Work Yard",
-  "disposition": "Charmer",
-  "before": "The heiress of a rich timber family",
+  "kit": "a long-handled splitting axe with a heavy wedge head",
+  "variant": "splitting axe",
+  "work": "Athletics: splitting and stacking firewood in the Work Yard",
+  "disposition": "Enduring",
+  "before": "A woodcutter who ran a forest logging camp",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "a small bundle of kindling",
-  "keepsake": "a small gilt hairpin"
+  "jobPiece": "a long-handled splitting axe",
+  "keepsake": "a carved oak acorn on a cord"
  },
  {
   "kind": "thrall",

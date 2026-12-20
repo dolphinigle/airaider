@@ -78,38 +78,38 @@
   "group": "throwing",
   "job": "Throwing (Ranged fighting style)",
   "id": "throwing-3",
-  "name": "Catkin hatchet-throwing weaponsmith",
-  "archetypeFamily": "craftsman",
-  "twist": "A proud catkin weaponsmith who throws only the hatchets he has balanced with his own hands.",
-  "personality": "proud, focused, honest, hard-working",
-  "expression": "a steady, confident look with a small proud smile",
-  "face": "a strong adult leopard face with honey-gold fur and dark brown rosettes, a cream muzzle and chin, small round ears with black backs, a wide blunt muzzle, full cheek ruffs, focused clear green eyes under straight brows; a short dark brown crop of head hair, growing neatly out of his crown fur",
-  "body": "bara",
-  "bodyText": "huge, powerful furry build with a massive chest, sculpted abs, a smith's thick forearms and heavy thighs, honey-gold fur with dark rosettes, cream furry chest and stomach, long spotted tail",
+  "name": "Catkin knife-throwing outlaw",
+  "archetypeFamily": "bad boy",
+  "twist": "A cocky catkin knife-throwing outlaw who flicks his daggers with a lazy smirk and loves trouble.",
+  "personality": "cocky, reckless, charming, restless",
+  "expression": "a lazy, lopsided smirk with half-lidded eyes",
+  "face": "a lean, long-muzzled black cat's face with sleek jet-black fur, a matt black nose and long white whiskers; shaggy shoulder-length violet-black hair growing out of his crown fur, pushed back off his brow by a knotted bone-white cloth headband and falling loose behind tall pointed ears; heavy-lidded gold-yellow eyes, sharp cheekbones and a narrow pointed chin",
+  "body": "hunk",
+  "bodyText": "hunk furry build, broad shoulders, defined pecs and abs, lean hips and long strong legs; sleek jet-black fur all over with a glossy sheen, a black furry chest, a long slim black tail",
   "mark": "",
-  "heightCm": 191,
+  "heightCm": 183,
   "bulge": "large",
   "clothingFamily": "skimpy",
-  "clothingSubtype": "fundoshi with a shoulder harness",
-  "clothes": "bare-chested with a wide beech-brown leather shoulder belt fitted with hatchet loops, a snug blue canvas fundoshi with a twisted waistband and nothing hanging from it, soft green cloth wrist wraps, sturdy beech-brown split-toed work boots laced to mid-calf, bare thighs",
+  "clothingSubtype": "knife harness over a bare torso",
+  "clothes": "a harness of copper-brown leather straps crossing in an X over his bare furry chest and back, lined with small knife sheaths and joined by a round pale-gold buckle at the breastbone, chest, abs and arms all bare; fitted oxblood-plum wool trousers sitting low on the hips, a narrow copper-brown belt with nothing hanging from it, pale-gold cloth wraps from ankle to mid-shin and soft oxblood-plum leather ankle boots",
   "palette": [
    [
-    "canvas blue",
-    "#3d63a8"
+    "copper",
+    "#b8642e"
    ],
    [
-    "beech",
-    "#cfa06a"
+    "oxblood plum",
+    "#4a1520"
    ],
    [
-    "soft green",
-    "#9fcf9a"
+    "pale gold",
+    "#f0d890"
    ]
   ],
-  "kit": "a matched set of small steel throwing hatchets with pale beech handles",
-  "variant": "throwing hatchets",
-  "work": "smithing: forges and balances axe heads and tools at the forge",
-  "lowerGarment": "a snug blue canvas fundoshi"
+  "kit": "a set of leaf-bladed steel throwing knives with pale-gold wrapped grips",
+  "variant": "leaf-bladed throwing knives",
+  "work": "Survival: hunts deer and wild boar for the camp kitchen",
+  "lowerGarment": "fitted oxblood-plum wool trousers"
  },
  {
   "kind": "merc",

@@ -86,40 +86,40 @@
   "group": "doctor",
   "job": "Doctor (work skill)",
   "id": "doctor-3",
-  "name": "Nordic needle healer",
-  "archetypeFamily": "bishop cynic",
-  "twist": "A sarcastic Nordic needle healer who complains about every patient and cures them all.",
-  "personality": "sarcastic, grumbling, skilled, secretly caring",
-  "expression": "dry smirk with one eyebrow raised",
-  "face": "a sharp, handsome Nordic face with fair skin, a long straight nose, hard cheekbones and a strong chin; ash-blond hair in a loose bun with strands falling at the temples, a neat ash-blond goatee; narrow, mocking green eyes under straight brows",
-  "body": "bara",
-  "bodyText": "powerful bara build, huge chest, sculpted abs and heavy shoulders, fair skin with a light dusting of ash-blond hair on the chest and a thin trail down the stomach",
+  "name": "Nordic field medic",
+  "archetypeFamily": "nice guy",
+  "twist": "A kind Nordic field medic who stitches wounds with a steady hand and a reassuring word.",
+  "personality": "kind, steady, reassuring, patient, quietly brave",
+  "expression": "a warm, steady smile with calm eyes",
+  "face": "a Nordic face with fair skin and a scatter of freckles over the nose and cheekbones, a long face with a broad straight nose, a firm square jaw under a short neatly trimmed strawberry-blond beard, deep-set clear blue eyes under straight sandy brows, and strawberry-blond hair in a short tousled cut, longer on top and pushed back off the forehead",
+  "body": "hunk",
+  "bodyText": "broad shoulders, firm chest and strong forearms, fair freckled skin with a light dusting of strawberry-blond hair on the chest and forearms",
   "mark": "",
-  "heightCm": 187,
+  "heightCm": 184,
   "bulge": "none",
-  "clothingFamily": "revealing",
-  "clothingSubtype": "open-chested eastern robe",
-  "clothes": "a deep aubergine cotton eastern healer's robe, open from the collar to the waist over his bare chest and abs, wide sleeves tied back with sharp-lemon cords that bare his forearms, a broad sharp-lemon sash, loose dove-blue trousers gathered at the ankle, flat black cloth shoes",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "healer's tunic",
+  "clothes": "a fitted salve-teal linen infirmary tunic with short sleeves, buttoned down the right side of the chest with plum-thread loops and stitched with plum piping at the collar and cuffs, tight across the chest and around the upper arms, a short warm-sand linen apron tied at the hips, fitted warm-sand wool trousers, and soft brown leather ankle boots",
   "palette": [
    [
-    "deep aubergine",
-    "#5a1f5c"
+    "salve teal",
+    "#2f8f8a"
    ],
    [
-    "sharp lemon",
-    "#f0e86a"
+    "warm sand",
+    "#dcc39a"
    ],
    [
-    "dove blue",
-    "#8fb0c8"
+    "plum thread",
+    "#7a2e5c"
    ]
   ],
-  "kit": "a set of long, slender silver healing needles in a dove-blue cloth roll",
-  "variant": "healing needles",
-  "work": "Doctor: eases pain and stiff joints with needle treatment in the infirmary",
+  "kit": "a curved steel suture needle threaded with plum silk and a roll of clean linen bandages",
+  "variant": "suture needle and bandages",
+  "work": "Doctor: stitches and dresses wounds in the infirmary",
   "heritage": "nordic",
   "skin": "fair",
-  "dress": "eastern",
+  "dress": "northern",
   "bodyHair": "light"
  },
  {

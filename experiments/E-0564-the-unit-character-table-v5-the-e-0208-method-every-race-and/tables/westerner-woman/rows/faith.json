@@ -4,37 +4,37 @@
   "group": "faith",
   "job": "Faith (Spirit fighting style)",
   "id": "faith-1",
-  "name": "Roman temple attendant",
-  "archetypeFamily": "brainwashed",
-  "twist": "A placid Roman temple attendant who smiles at every command and recites the same calm verse.",
-  "personality": "placid, obedient, gentle, distant",
-  "expression": "a small, even smile with blank, unfocused eyes",
-  "face": "a Roman face with flawless pale skin, a smooth oval shape, a straight high-bridged nose, level dark brows and a small full mouth; blank light blue eyes with heavy upper lids; dark brown hair parted in the exact centre and set in two identical smooth side rolls",
-  "body": "slender",
-  "bodyText": "tall and willowy, long neck and long legs, a narrow waist, light muscle, flawless pale skin on slim arms and shoulders",
+  "name": "European relic-bearing almoner",
+  "archetypeFamily": "gentle giant",
+  "twist": "A big, soft-voiced European almoner who carries a heavy relic chest and shelters anyone frightened.",
+  "personality": "gentle, patient, protective, soft-spoken, steady",
+  "expression": "a soft, reassuring dimpled smile, kind eyes",
+  "face": "a European face, a grown woman's broad soft heart shape with fair rosy skin, wide full cheeks with deep dimples, a short straight nose and a generous mouth; warm hazel eyes under thick honey-brown brows; honey-brown hair in a thick braid wound into a crown, with a short curled fringe across the forehead",
+  "body": "thick",
+  "bodyText": "heavy-set and soft, a round belly, broad hips and thighs, broad strong shoulders, fair rosy skin",
   "mark": "",
-  "heightCm": 169,
+  "heightCm": 177,
   "clothingFamily": "uniform, plain",
-  "clothingSubtype": "temple attendant's gown",
-  "clothes": "a spotless white ankle-length temple gown in perfectly even pressed pleats with a high round neck and elbow sleeves, a plain olive mantle pinned squarely at both shoulders and falling behind, a flat pale blue sash, plain white wrist gloves and white sandals; only the forearms and neck show",
+  "clothingSubtype": "hooded almoner's gown with cape collar",
+  "clothes": "a long loose oatmeal wool almoner's gown falling to the ankles with wide straight sleeves, a broad deep-forest-green wool cape collar spread over the shoulders to mid-chest, a deep forest hood lying back behind the neck, a thick candle-amber cord tied twice at the waist, and plain brown leather boots; only face and hands show",
   "palette": [
    [
-    "temple white",
-    "#f8f8f8"
+    "oatmeal",
+    "#dccba3"
    ],
    [
-    "vow olive",
-    "#8e8a3c"
+    "deep forest",
+    "#2c4a36"
    ],
    [
-    "pale blue",
-    "#a9c8ea"
+    "candle amber",
+    "#e09a3a"
    ]
   ],
-  "kit": "a plain, undecorated bronze incense bowl with a thin curl of pale blue smoke",
-  "variant": "incense bowl",
-  "work": "Tailoring: washes, presses and pleats the linen in the laundry",
-  "heritage": "roman",
+  "kit": "a heavy iron-bound oak relic chest with a plain brass lock, warm candle-amber light glowing through the seams of its lid",
+  "variant": "relic chest",
+  "work": "Cooking: bakes bread and ladles stew in the mess hall",
+  "heritage": "european",
   "skin": "fair",
   "dress": "western"
  },
@@ -132,8 +132,8 @@
   "mark": "",
   "heightCm": 178,
   "clothingFamily": "skintight",
-  "clothingSubtype": "fitted cassock-coat",
-  "clothes": "an oxide-red wool cassock-coat cut close from shoulder to hip, with a moulded waist, a single row of small buttons, pale verdigris piping along every seam, a stiff high collar and long tight sleeves, its narrow skirt falling to the floor; a slim ash-violet leather belt, ash-violet gloves and pointed boots; only the face shows",
+  "clothingSubtype": "quilted pourpoint with ruff and skintight breeches",
+  "clothes": "a close quilted oxide-red wool pourpoint fitted tight from a high neck to the hip, where it ends in a straight hard edge, closed down the centre by a long row of hidden hooks so the front reads as one smooth panel, its long tight sleeves quilted in narrow vertical channels and finished with stiff pale verdigris turned-back cuffs; a small round pale verdigris millstone ruff closed snug under the jaw; skintight ash-violet knitted breeches; a narrow ash-violet belt worn low on the hips; ash-violet gloves and pointed ash-violet boots to just below the knee; covered from ruff to boot, the long lean line showing",
   "palette": [
    [
     "oxide red",

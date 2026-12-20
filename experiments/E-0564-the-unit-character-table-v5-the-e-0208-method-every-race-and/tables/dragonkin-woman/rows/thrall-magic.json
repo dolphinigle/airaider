@@ -4,44 +4,44 @@
   "group": "thrall-magic",
   "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
   "id": "thrall-magic-1",
-  "name": "Dragonkin comet fire-mage thrall",
-  "archetypeFamily": "chuunibyou",
-  "twist": "A grandiose dragonkin fire mage who calls herself a fallen comet and fights as brightly as one.",
-  "personality": "grandiose, passionate, proud, warm-hearted",
-  "expression": "a grand, blazing smile with her chin held high",
-  "face": "adult face with light bronze skin, strong arched brows, a straight nose and full lips; blazing orange eyes with slit pupils; long ember-red hair fading to white ends, streaming down her back; long horns swept back like comet tails, dark red at the root and pale gold at the tips; a few small orange scales at the temples",
+  "name": "Dragonkin mirror-mage thrall",
+  "archetypeFamily": "femme fatale",
+  "twist": "A sultry dragonkin mirror mage who blinds arena rivals with reflected light and smiles through every bout.",
+  "personality": "sultry, playful, confident, charming, quietly cunning",
+  "expression": "a slow, warm smile with heavy-lidded eyes and one dimple showing",
+  "face": "an adult dragonkin woman's broad oval face with warm tan skin, full rounded cheeks, a soft rounded chin, a short straight nose and a wide full mouth with a dimple at one corner; heavy-lidded amber eyes with slit pupils and thick dark lashes; long glossy black-cherry hair in heavy side-swept waves falling past the collarbone; curled ram-like horns in dark bronze; a scatter of dark teal scales along the jaw's edge",
   "body": "voluptuous",
-  "bodyText": "light bronze skin, a very full bust, a soft bare waist, wide hips and strong soft thighs; orange scales over the shoulders; a thick orange scaled tail with a pale gold underside",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs; warm tan skin with dark teal scales along both shoulders, a thick bronze-scaled tail",
   "mark": "",
-  "heightCm": 176,
+  "heightCm": 174,
   "clothingFamily": "revealing",
-  "clothingSubtype": "robe-gown with a cut-out midriff",
-  "clothes": "a worn singed-orange robe-gown with a flame-shaped ember-red neckline, the midriff cut away and bare, huge torn sleeves with scorched black edges, a wide black sash and a long full skirt, patched and burnt at the hem, over scuffed black cloth boots",
+  "clothingSubtype": "one-shoulder gown with side cutouts",
+  "clothes": "a faded smoke-rose satin gown draped over one shoulder from a bronze-ringed clasp, the other shoulder bare, a structured bodice with an open cutout at each side of the waist, the skirt to the ankle with a dark-teal-lined slit to mid-thigh, the satin creased and water-spotted, the hem frayed, scuffed tarnished-brass sandals",
   "palette": [
    [
-    "singed orange",
-    "#c27740"
+    "faded smoke rose",
+    "#b48a8e"
    ],
    [
-    "ember red",
-    "#984237"
+    "dark teal",
+    "#3f5f62"
    ],
    [
-    "scorched black",
-    "#403735"
+    "tarnished brass",
+    "#a28750"
    ]
   ],
-  "kit": "a ball of blue-white flame with a short trailing tail, floating above her palm",
-  "variant": "comet fire",
-  "work": "Magic: gladiator drills, fire casting for the arena shows",
-  "disposition": "Dramatic",
-  "before": "A travelling fire mage who headlined midsummer festivals",
+  "kit": "a round bronze hand mirror flashing with bright reflected light",
+  "variant": "bronze hand mirror",
+  "work": "Magic: gladiator drills, fighting for show in the arena",
+  "disposition": "Charmer",
+  "before": "A court illusionist who staged light shows for nobles",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "middle",
-  "restraint": "A rough iron manacle on each wrist, each trailing a few links of the broken chain that once joined them, and a broad flat iron collar, its front smooth and plain all the way round.",
-  "jobPiece": "a ball of blue-white flame above one palm",
-  "keepsake": "a cracked star medallion in dull ember red on a cord"
+  "restraint": "A rough dark iron manacle sits on her left wrist and another on her right, joined by a long slack chain, and a thin riveted iron collar rings her throat with a short chain hanging from its side.",
+  "jobPiece": "a round bronze hand mirror",
+  "keepsake": ""
  },
  {
   "kind": "thrall",

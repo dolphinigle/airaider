@@ -40,36 +40,36 @@
   "group": "two-handed-graceful",
   "job": "Two-handed graceful (Melee fighting style)",
   "id": "two-handed-graceful-2",
-  "name": "Dragonkin war-sword captain",
-  "archetypeFamily": "born leader",
-  "twist": "A commanding dragonkin captain who raises her long war-sword once and the whole line advances.",
-  "personality": "commanding, steady, brave, fair",
-  "expression": "a level, confident gaze with a faint proud smile",
-  "face": "a mature, regal oval face with golden skin, a fine line of jade scales along the temples, steady amber slit-pupilled eyes under strong dark brows, high cheekbones, a straight high-bridged nose and full firm lips; thick black hair bound in a high warrior's tail with a bronze clasp; tall, majestic dark horns sweeping up and back",
+  "name": "Dragonkin parade-blade noblewoman",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A proud, elegant dragonkin noblewoman who fights with a long ceremonial zweihander and expects a bow first.",
+  "personality": "proud, elegant, demanding, gracious to the worthy",
+  "expression": "a cool, lofty half-smile with lowered lids",
+  "face": "fair rosy skin with a few glossy emerald scales at the temples; a long, poised adult face with a strong straight nose, a defined jaw and full rose-gold-tinted lips; cool green eyes with slit pupils under level dark-gold brows; pale-gold hair wound in a sleek crown braid around the head, with a short smooth tail at the nape; elegant ivory horns rising straight up and curving back at the tips",
   "body": "voluptuous",
-  "bodyText": "a tall, full figure with a very full bust, wide hips, soft strong thighs and firm shoulders; golden skin, jade scales scattered over the shoulders, a heavy jade-green scaled tail with bronze-tinted ridges",
+  "bodyText": "a tall, voluptuous figure with a very full bust, wide hips and soft strong thighs; fair rosy skin, a scatter of emerald scales over the shoulders; a thick emerald scaled tail with a paler underside",
   "mark": "",
-  "heightCm": 183,
+  "heightCm": 178,
   "clothingFamily": "armored",
-  "clothingSubtype": "scale cuirass",
-  "clothes": "a fitted cuirass of overlapping bronze and jade scales with a bronze collar and open shoulders, bronze forearm guards, a broad bronze-plated belt, a long imperial-red battle skirt split at both sides to mid-thigh over dark red leggings, bronze-shod boots; shoulders and upper arms bare",
+  "clothingSubtype": "enamelled parade half-plate over split velvet skirt",
+  "clothes": "emerald-enamelled parade half-plate: a moulded cuirass with fluted bright-gold edging, a high bright-gold gorget, rounded emerald pauldrons and bright-gold tassets at the hips, over a long ink-black velvet skirt split at the front to mid-thigh, fitted black breeches beneath, emerald-enamelled vambraces and tall polished black boots",
   "palette": [
    [
-    "jade",
-    "#2c8c6a"
+    "emerald",
+    "#17704f"
    ],
    [
-    "bronze",
-    "#a87a3d"
+    "bright gold",
+    "#e0b23a"
    ],
    [
-    "imperial red",
-    "#b02a2a"
+    "ink black",
+    "#1c1a22"
    ]
   ],
-  "kit": "a long, straight two-handed war-sword with a broad polished blade, a bronze guard, a red-corded grip and a large ring pommel",
-  "variant": "ring-pommel war-sword",
-  "work": "Leadership: drills the company's recruits to march, turn and hold a line together"
+  "kit": "a long ceremonial zweihander with a long leather-wrapped ricasso, small parrying hooks, a wide bright-gold cross-guard and an emerald-wrapped grip",
+  "variant": "ceremonial zweihander",
+  "work": "Roguery: Salon courtier, receives guests with court manners and keeps the evening's conversation polished"
  },
  {
   "kind": "merc",

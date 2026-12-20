@@ -4,44 +4,44 @@
   "group": "thrall-athletics",
   "job": "Athletics (top skill of a thrall)",
   "id": "thrall-athletics-1",
-  "name": "Wolfkin brick-carrier thrall",
-  "archetypeFamily": "gentle giant",
-  "twist": "A big, soft-spoken wolfkin brick carrier who follows every order and steadies weaker workers.",
-  "personality": "gentle, obedient, patient, caring",
-  "expression": "a soft, shy smile with lowered, kindly eyes",
-  "face": "a grown woman's broad, gentle face with ruddy fair skin, full rosy cheeks, a short rounded nose and a soft wide mouth; soft brown eyes under thick straight brows; chestnut hair in a fluffy chin-length bob; large chestnut wolf ears with paler inner fur",
-  "body": "thick",
-  "bodyText": "tall, heavy-set and soft, with a round belly, broad hips and thighs, thick strong arms and ruddy fair skin; a very bushy chestnut wolf tail",
+  "name": "Wolfkin mountain-hermit thrall",
+  "archetypeFamily": "holy saint",
+  "twist": "A serene wolfkin, once a mountain hermit, who hauls water up the camp hill with quiet grace.",
+  "personality": "serene, patient, kind, unhurried",
+  "expression": "a soft, peaceful half-smile with calm, lowered eyes",
+  "face": "a grown woman's calm, broad oval face with warm tan skin, wide-set eyes, a straight nose with a soft rounded tip, a small serene mouth and faint smile lines at the eyes; clear silver-blue eyes under fine silver brows; long silver-white hair parted in the centre and gathered in a loose low knot at the nape, a few fine strands falling free at the temples; soft pale grey wolf ears dusted silver at the tips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and strong calves, warm tan skin over the forearms and throat; a full pale grey wolf tail with a silver tip",
   "mark": "",
-  "heightCm": 179,
+  "heightCm": 170,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a wide, brick-dusted reddish-brown blanket-cloth tunic to mid-thigh with a boat neck baring the collarbones and loose elbow sleeves, one big slate-blue patch at the side, over loose oat sackcloth trousers ending at the calf, with oat foot wraps",
+  "clothes": "a long undyed hemp wrap robe crossed high at the chest and tied at the waist with a thick knotted hemp rope, its wide sleeves rolled to the elbow, a deep hood of the same cloth fallen back round her shoulders, the frayed shin-length hem mended in stone-blue thread, bare feet; only her forearms, throat and calves show",
   "palette": [
    [
-    "brick dust",
-    "#a8705a"
+    "undyed hemp",
+    "#cdbfa3"
    ],
    [
-    "oat",
-    "#c8b48f"
+    "stone blue",
+    "#7f8f9c"
    ],
    [
-    "slate blue",
-    "#66788a"
+    "moss",
+    "#6f7a55"
    ]
   ],
-  "kit": "a wooden brick hod loaded with red clay bricks",
-  "variant": "brick hod",
-  "work": "Athletics: carries and stacks bricks and heavy loads in the Work Yard",
-  "disposition": "Docile",
-  "before": "A brick carrier for a town wall builder",
+  "kit": "a large round-bellied clay water jar",
+  "variant": "clay water jar",
+  "work": "Athletics: hauls water for the Work Yard",
+  "disposition": "Serene",
+  "before": "A mountain hermit who lived alone by a high spring",
   "clothesKind": "rags",
   "ragsCut": "covered",
   "restraintWeight": "very light",
-  "restraint": "A thin rawhide cord collar sits loosely round her neck, its front smooth and plain all the way round.",
-  "jobPiece": "a wooden hod of bricks",
-  "keepsake": ""
+  "restraint": "A single braided hemp cord is tied round her left ankle.",
+  "jobPiece": "clay water jar",
+  "keepsake": "a smooth grey river stone on a moss-green cord round her neck"
  },
  {
   "kind": "thrall",

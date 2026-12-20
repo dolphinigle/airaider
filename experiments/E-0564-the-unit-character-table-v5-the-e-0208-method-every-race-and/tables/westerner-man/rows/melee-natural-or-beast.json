@@ -46,84 +46,82 @@
   "group": "melee-natural-or-beast",
   "job": "Beast form (Melee fighting style)",
   "id": "melee-natural-or-beast-2",
-  "name": "European badger-form miller",
-  "archetypeFamily": "reluctant hero",
-  "twist": "A peaceful European miller who dislikes his badger form but changes whenever the village needs him.",
-  "personality": "peaceful, modest, kind, dependable",
-  "expression": "a small, uneasy smile with kind, worried eyes",
-  "face": "a European face with fair, rosy skin, full cheeks, a broad rounded nose and soft laugh lines; warm hazel eyes under thick brows; short dark brown hair brushed forward and a full, trimmed dark brown beard with one pale streak down the chin",
-  "body": "bear",
-  "bodyText": "big, broad and heavy build with thick rounded shoulders, a wide chest, a solid soft belly and strong forearms; fair, rosy skin",
-  "mark": "",
-  "heightCm": 180,
+  "name": "European crocodile-beast hireling",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A smirking European hireling who becomes a great armoured crocodile beast for the agreed price.",
+  "personality": "cold, greedy, sly, unflappable",
+  "expression": "lazy crooked smirk showing a gold tooth",
+  "face": "a European face with fair, weathered skin, a hooked high-bridged nose, a wide mouth set in a crooked smirk, a heavy square jaw under dark stubble and one gold canine tooth; black hair slicked straight back from a sharp widow's peak; sly, narrowed grey eyes under thick black brows",
+  "body": "bara",
+  "bodyText": "massive sculpted muscle, a deep chest and hard ridged abs, fair weathered skin browned on the thick bare arms and shoulders, heavy powerful thighs",
+  "mark": "fang: one gold canine tooth",
+  "heightCm": 186,
   "bulge": "none",
-  "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "shirt straining over the arms and belly",
-  "clothes": "a cornmeal-yellow linen work shirt stretched tight over the chest, arms and belly, sleeves rolled to the elbow, wide millpond-teal braces with horn buttons, thick lavender-grey wool trousers fitted at the thighs, sturdy dark leather ankle boots",
+  "clothingFamily": "armored",
+  "clothingSubtype": "leather armour, sleeveless",
+  "clothes": "a battered, sun-faded gator-olive leather cuirass moulded to the chest and buckled at the sides, leaving the thick arms bare, a wide brass-gold cloth sash wound round the waist with its fringed ends hanging at the hip, overlapping slate-navy-lacquered scale-plated tassets over loose slate-navy linen trousers bound at the calves with brass-gold wraps, open hide sandals",
   "palette": [
    [
-    "cornmeal yellow",
-    "#eec96a"
+    "gator olive",
+    "#6b7a2e"
    ],
    [
-    "millpond teal",
-    "#14808c"
+    "brass gold",
+    "#c9a04a"
    ],
    [
-    "lavender grey",
-    "#8f8aa8"
+    "slate navy",
+    "#2e3f5e"
    ]
   ],
-  "kit": "bare hands; a stout badger beast form with long digging claws",
-  "variant": "badger form",
-  "work": "nature: sows, reaps and threshes the grain at the farm",
+  "kit": "a heavy broad-bladed cleaver-sword with a bone-wrapped grip",
+  "variant": "cleaver-sword",
+  "work": "Survival: hunts river game and cures the hides for the camp",
+  "transform": "a great armoured crocodile beast, massive and upright, thick dark olive-black scale plates with a pale bone belly, a long toothy snout, a heavy ridged tail, broad clawed hands and slit grey-gold eyes",
   "heritage": "european",
   "skin": "fair",
-  "dress": "western",
-  "transform": "a broad, barrel-chested badger-man with dense silver-grey fur, dark arms and chest, a handsome black-and-white striped face, long pale digging claws and gentle hazel eyes turned fierce, his blue shirt and plum braces stretched to fit",
-  "lowerGarment": ""
+  "dress": "southern"
  },
  {
   "kind": "merc",
   "group": "melee-natural-or-beast",
   "job": "Beast form (Melee fighting style)",
   "id": "melee-natural-or-beast-3",
-  "name": "Roman griffin patrician",
-  "archetypeFamily": "aloof prince",
-  "twist": "A haughty Roman patrician who becomes a golden griffin beast and considers all battle beneath him.",
-  "personality": "haughty, elegant, cool, proud",
-  "expression": "a cool, half-lidded look with one brow slightly raised",
-  "face": "a Roman face with fair, smooth skin, a high-bridged aquiline nose, high cheekbones, a full, unsmiling mouth and a clean-shaven chiselled jaw; pale grey eyes; short dark gold classical curls falling neatly over the brow",
+  "name": "European elixir physician",
+  "archetypeFamily": "genius scientist",
+  "twist": "A reckless European physician who tested his own elixir and gladly becomes a sabre-tooth cat beast.",
+  "personality": "brilliant, reckless, eager, curious",
+  "expression": "bright, eager grin",
+  "face": "a European face with fair skin and a light dusting of freckles across the nose, a fine straight nose, a sharp clean-shaven jaw and a wide eager grin; messy auburn hair falling loose to the jaw, with round brass-rimmed spectacles pushed up into it; bright green eyes under quick, arched auburn brows",
   "body": "hunk",
-  "bodyText": "tall, statuesque muscular build with a broad firm chest, defined abs, a trim waist and long strong legs; fair, even skin",
+  "bodyText": "broad-shouldered and well built, a defined chest and abs, fair lightly freckled skin, strong bare forearms",
   "mark": "",
-  "heightCm": 185,
+  "heightCm": 182,
   "bulge": "none",
-  "clothingFamily": "revealing",
-  "clothingSubtype": "toga drape",
-  "clothes": "a fine toga-cream wool toga with a wide imperial-purple border, draped over the left shoulder and falling to mid-calf, the right side of the chest, shoulder and arm bare, held by a round griffin-gold shoulder clasp and a slim purple waist sash, a gold upper-arm band, purple-laced leather sandals",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "physician's coat",
+  "clothes": "a long, loose slate-grey physician's coat falling to the calves, stained at the hem and cuffs, its sleeves rolled above the elbows and rows of leather vial loops stitched across both breasts holding stoppered amber vials, worn open over a buttoned ink-teal waistcoat and a cream linen shirt, straight dark grey trousers and scuffed brown lace-up boots",
   "palette": [
    [
-    "imperial purple",
-    "#5f2483"
+    "ink teal",
+    "#1f5b66"
    ],
    [
-    "toga cream",
-    "#f7f1e1"
+    "vial amber",
+    "#e0a32e"
    ],
    [
-    "griffin gold",
-    "#cf9f3e"
+    "coat grey",
+    "#7c7f86"
    ]
   ],
-  "kit": "bare hands with a gold signet ring; a golden griffin beast form with talons and wings",
-  "variant": "griffin form",
-  "work": "lore: curates the family records and old treaties in the archive",
-  "heritage": "roman",
+  "kit": "a leather case of glowing amber elixir vials and a short bone-handled scalpel",
+  "variant": "elixir vials",
+  "work": "Alchemy: brews salves and healing potions in the alchemy workshop",
+  "transform": "a lithe, broad-chested sabre-tooth cat beast with tawny-amber fur and faint dark stripes, two long curved sabre fangs, heavy clawed forepaws, a short tail and glowing green eyes",
+  "heritage": "european",
   "skin": "fair",
-  "dress": "western",
-  "transform": "a regal, muscular griffin-man with a golden eagle's head, a cream-feathered chest, tawny lion legs and tail, curved dark talons, broad golden wings folded close to the back and piercing grey eyes, his purple-edged toga stretched to fit",
-  "lowerGarment": ""
+  "dress": "western"
  },
  {
   "kind": "merc",

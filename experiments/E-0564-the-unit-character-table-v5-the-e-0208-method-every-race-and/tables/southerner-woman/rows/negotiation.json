@@ -43,36 +43,36 @@
   "group": "negotiation",
   "job": "Negotiation (work skill)",
   "id": "negotiation-2",
-  "name": "Island pearl dealer",
-  "archetypeFamily": "genki",
-  "twist": "A chatty Island pearl dealer who befriends every buyer before naming her price.",
-  "personality": "bubbly, friendly, talkative, quick",
-  "expression": "a wide open grin, eyes bright",
-  "face": "a Polynesian islander face with tanned golden-brown skin, round full cheeks, a broad soft nose and a wide dimpled smile; warm brown eyes and bouncy shoulder-length wavy dark-brown hair with a peach flower tucked over one ear",
+  "name": "Island fruit seller",
+  "archetypeFamily": "airhead",
+  "twist": "A sunny, dreamy Island fruit seller who smiles at every buyer and somehow always gets her price.",
+  "personality": "sunny, dreamy, sweet, easy-going, quietly lucky",
+  "expression": "a soft dreamy smile, eyes half-lidded and warm",
+  "face": "an Island face, warm tanned skin, wide dark brown eyes with long lashes, a small rounded nose, dimpled cheeks, full glossy lips, long loose black waves to the waist with a yellow frangipani tucked behind one ear",
   "body": "curvy",
-  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, with tanned golden-brown shoulders and midriff",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; warm tanned bare shoulders, midriff and legs",
   "mark": "",
-  "heightCm": 161,
+  "heightCm": 162,
   "clothingFamily": "skimpy",
-  "clothingSubtype": "strapless pearl corset top with a double-slit skirt",
-  "clothes": "a pearl-lavender strapless corset top laced at the back and edged with strung seed pearls, bare shoulders and midriff, a long kelp-green skirt slit at both sides to the hip over short matching shorts, a sunset-peach shell anklet",
+  "clothingSubtype": "two-piece with sheer sarong",
+  "clothes": "a dragonfruit-pink cotton two-piece, the halter top knotted at the front under the bust and the low bottoms tied at the hips, bare midriff, a sheer coconut-white sarong knotted low on one hip and open at the side to mid-thigh with a kiwi-green hem, a green shell anklet, bare feet",
   "palette": [
    [
-    "pearl lavender",
-    "#cbb9e0"
+    "dragonfruit pink",
+    "#d6336c"
    ],
    [
-    "kelp",
-    "#4f6b3a"
+    "kiwi green",
+    "#8cbf3f"
    ],
    [
-    "sunset peach",
-    "#f6b38e"
+    "coconut white",
+    "#faf5ea"
    ]
   ],
-  "kit": "a woven palm tray of loose pearls and a small brass hand scale",
-  "variant": "pearl tray, scales",
-  "work": "Negotiation: trader dealing pearls at the market stall",
+  "kit": "a wide woven basket of mangoes and small pineapples and a set of brass hand scales",
+  "variant": "fruit basket and hand scales",
+  "work": "Negotiation: sells fruit and bargains for goods at the trading post",
   "heritage": "beach",
   "skin": "tanned",
   "dress": "southern"
@@ -82,39 +82,39 @@
   "group": "negotiation",
   "job": "Negotiation (work skill)",
   "id": "negotiation-3",
-  "name": "Tribal salt trader",
-  "archetypeFamily": "schemer",
-  "twist": "A smiling Tribal salt trader who reads the other side's need before naming her price.",
-  "personality": "perceptive, smooth, calculating, warm on the surface",
-  "expression": "a slow, knowing half-smile under watchful eyes",
-  "face": "a Tribal face with tanned bronze-brown skin, high wide cheekbones, almond-shaped dark eyes and a firm square jaw; long thin braids bound at intervals with dark leather cords",
-  "body": "athletic",
-  "bodyText": "toned, sporty muscle, firm shoulders and strong thighs, with a bronze-brown sculpted stomach",
+  "name": "Tribal cloth broker",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A steady Tribal cloth broker who names one fair price and never moves an inch from it.",
+  "personality": "steady, fair, unshakable, reserved, patient",
+  "expression": "a calm level gaze, mouth set in a faint firm line",
+  "face": "a Tribal face, rich brown skin, wide-set dark brown eyes under a strong straight brow line, a broad rounded nose, wide full lips, a small dark mole under one eye, a long elegant neck, hair bound in a tall patterned headwrap with short black coils at the nape",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; smooth rich brown neck and hands",
   "mark": "",
-  "heightCm": 176,
-  "clothingFamily": "revealing",
-  "clothingSubtype": "open vest over a band",
-  "clothes": "a sleeveless brown hide vest trimmed with thick fur, worn open over a wrapped ivory chest band that bares her toned midriff, and a long slate-blue hide skirt slit at one side to the knee; leather cuffs on both wrists",
+  "heightCm": 171,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted wrap blouse and ankle wrap skirt",
+  "clothes": "a snug long-sleeved buttercream cotton wrap blouse crossed over the bust and tied at one side of the waist, a fitted deep-teal ankle-length wrap skirt hugging the hips with a burnt-orange geometric border, a tall teal-and-orange patterned headwrap, a short collar of orange clay beads, flat leather sandals",
   "palette": [
    [
-    "brown fur",
-    "#7a5634"
+    "deep teal",
+    "#1d5d6b"
    ],
    [
-    "ivory",
-    "#efe7d3"
+    "burnt orange",
+    "#d9693a"
    ],
    [
-    "slate blue",
-    "#4a5a7a"
+    "buttercream",
+    "#f3e4b5"
    ]
   ],
-  "kit": "a net sling of pressed white salt blocks and a bundle of notched tally sticks",
-  "variant": "salt and tally sticks",
-  "work": "Negotiation: broker trading salt with passing caravans",
+  "kit": "a brass-tipped wooden measuring rod and a folded bolt of teal-and-orange patterned cloth",
+  "variant": "measuring rod and cloth bolt",
+  "work": "Negotiation: brokers bolts of cloth for the trading post",
   "heritage": "tribal",
-  "skin": "tanned",
-  "dress": "wolfkin"
+  "skin": "brown",
+  "dress": "southern"
  },
  {
   "kind": "merc",

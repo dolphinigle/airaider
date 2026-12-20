@@ -4,36 +4,36 @@
   "group": "holy",
   "job": "Holy (Spirit fighting style)",
   "id": "holy-1",
-  "name": "Catkin nursing sister",
-  "archetypeFamily": "sweetheart",
-  "twist": "A gentle catkin nursing sister whose warm light closes wounds while she hums softly.",
-  "personality": "gentle, patient, devoted, quietly brave",
-  "expression": "a soft closed-lip smile, kind attentive eyes",
-  "face": "an adult catkin woman's face with warm brown skin, a soft oval shape, rounded cheeks, a broad soft nose and full lips; large warm brown eyes with slightly slit pupils under thick, gently arched brows; soft black curls to the jaw, framing her face under a short veil; brown tabby cat ears standing clear of the veil",
+  "name": "Catkin wandering pilgrim",
+  "archetypeFamily": "free spirit",
+  "twist": "A carefree catkin pilgrim who wanders from shrine to shrine and heals with warm holy light.",
+  "personality": "carefree, cheerful, curious, kind",
+  "expression": "an easy, bright grin with sparkling eyes and dimpled cheeks",
+  "face": "a round, sunny adult face with light tan skin, a light dusting of freckles over the cheeks, a small snub nose, dimples and a wide, full-lipped smile; bright blue eyes with slit pupils under soft honey-coloured brows; a short, bouncy honey-blonde bob with a choppy fringe and ends that flip outward; rounded golden cat ears with rose-pink inner fur",
   "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; smooth warm brown skin, soft arms and capable hands; a long brown tabby tail with dark rings",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, smooth light tan skin, a long golden cat tail with a fluffy tip",
   "mark": "",
-  "heightCm": 164,
+  "heightCm": 163,
   "clothingFamily": "uniform, plain",
-  "clothingSubtype": "healer's dress",
-  "clothes": "a long, loose candle-cream nursing habit with a round collar and sleeves turned back to the elbow, a gentle-blue bib apron tied in a wide bow at the back, a short cream nurse's veil edged in honey gold, a small plain honey-gold sun brooch at the collar, cream stockings and soft brown ankle shoes; only her face, forearms and hands show",
+  "clothingSubtype": "pilgrim's habit",
+  "clothes": "a loose ankle-length road-sage wool pilgrim's habit with wide sleeves turned back at the wrist and a deep hood lying open on the shoulders, tied at the waist by a broad sunbeam-yellow sash knotted at one hip with long fringed ends, warm rose cord stitched along the hood edge and hem, a small rose-coloured cloth scrip on a cross strap and sturdy brown leather sandals",
   "palette": [
    [
-    "candle cream",
-    "#fff2d1"
+    "road sage",
+    "#8c9a6e"
    ],
    [
-    "gentle blue",
-    "#7eaede"
+    "sunbeam",
+    "#ffd54a"
    ],
    [
-    "honey gold",
-    "#dba63f"
+    "warm rose",
+    "#e86f7a"
    ]
   ],
-  "kit": "warm golden healing light gathered around her bare hands, a small linen roll at her apron pocket",
-  "variant": "healing hand light",
-  "work": "Doctor: tends the sick and dresses wounds in the infirmary"
+  "kit": "a shoulder-high knobbed pilgrim's staff of pale ash wood with a small bronze bell hung from its crook, the bell glowing with warm golden holy light",
+  "variant": "pilgrim's bell staff",
+  "work": "Survival: gathers wild herbs and roots for the camp's stores"
  },
  {
   "kind": "merc",
@@ -76,36 +76,36 @@
   "group": "holy",
   "job": "Holy (Spirit fighting style)",
   "id": "holy-3",
-  "name": "Catkin hammer paladin",
-  "archetypeFamily": "tsundere",
-  "twist": "A blunt, easily flustered catkin paladin who wields a shining hammer and scolds her injured comrades.",
-  "personality": "blunt, proud, easily flustered, protective, loyal",
-  "expression": "a cross frown and a side glance, cheeks faintly pink",
-  "face": "an adult catkin woman's face with fair, rosy skin, a neat heart shape, a pointed chin, a small straight nose and a firm mouth with one small fang showing; bright blue, upturned eyes under sharp salmon-pink brows; short wavy salmon-pink hair to the jaw, with one side in a tight braid behind the ear; cream tabby cat ears with pale ginger stripes",
+  "name": "Catkin templar instructor",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A stern catkin templar instructor who drills her squires hard and smites the undead with a radiant spear.",
+  "personality": "stern, exacting, dutiful, fair",
+  "expression": "a level, unsmiling stare with firmly pressed lips",
+  "face": "a long oval adult face with pale fair skin, a strong straight brow, a long straight nose, a firm square chin and thin, pale lips; cool pale violet eyes with slit pupils under fine silver brows; silver-white hair braided tightly into a smooth crown braid around the head; large pure white cat ears with long soft tufts of fur inside",
   "body": "slender",
-  "bodyText": "tall and willowy, with long legs, a narrow waist and light, wiry muscle in the arms and shoulders; smooth fair skin, rosy at the elbows and knees; a slim cream tabby tail with a ginger-ringed tip",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle, pale fair skin, a long, plush pure white cat tail",
   "mark": "",
-  "heightCm": 168,
+  "heightCm": 177,
   "clothingFamily": "armored",
-  "clothingSubtype": "paladin half-plate over a pleated skirt",
-  "clothes": "a polished paladin-white breastplate edged in watermelon pink-red, large rounded white pauldrons and gauntlets with the same trim, a close white padded shirt beneath, a fresh-green pleated battle skirt to mid-thigh over dark green shorts, a pink-red belt, white plate greaves and knee guards over tall green stockings; a band of bare thigh shows",
+  "clothingSubtype": "white half-plate over gambeson",
+  "clothes": "moon-steel white half-plate with a fitted breastplate, rounded pauldrons, layered tassets and knee-high greaves, all edged in rose gold, worn over a high-necked templar-crimson quilted gambeson that shows at the throat, along the full sleeves and in a short skirt to mid-thigh, tight crimson hose, moon-steel white gauntlets and rose-gold-buckled white sabatons",
   "palette": [
    [
-    "paladin white",
-    "#eff2fb"
+    "moon steel",
+    "#e4e8ee"
    ],
    [
-    "watermelon trim",
-    "#f0506e"
+    "templar crimson",
+    "#a8182c"
    ],
    [
-    "fresh green",
-    "#2fa070"
+    "rose gold",
+    "#e0a888"
    ]
   ],
-  "kit": "a long-hafted steel war hammer with a broad square head that glows with white-gold holy light",
-  "variant": "glowing war hammer",
-  "work": "Smithing: beats dents out of breastplates and shields in the armoury"
+  "kit": "a winged spear with a broad leaf-shaped blade and two rose-gold side lugs, the blade blazing with white radiant light, on a crimson-wrapped ash shaft",
+  "variant": "winged spear",
+  "work": "Leadership: recruiter, sizes up and enlists new recruits at the camp gate"
  },
  {
   "kind": "merc",

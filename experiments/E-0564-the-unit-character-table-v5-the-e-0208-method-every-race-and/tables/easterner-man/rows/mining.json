@@ -85,40 +85,40 @@
   "group": "mining",
   "job": "Mining (work skill)",
   "id": "mining-3",
-  "name": "Japanese coal hauler",
-  "archetypeFamily": "nice guy",
-  "twist": "A warm-hearted Japanese coal hauler who shares his lunch and takes the heaviest cart himself.",
-  "personality": "warm, generous, dependable, good-humoured",
-  "expression": "a broad, kind smile with crinkled eyes",
-  "face": "a Japanese face with light tan skin, a broad friendly shape, full cheeks and a wide soft nose; kind brown eyes under thick rounded brows; short fluffy black hair and a full, neatly kept black beard; a faint smudge of coal dust on one cheek",
-  "body": "bear",
-  "bodyText": "big, heavy-set strong build with a thick chest, a solid round belly and massive arms, light tan skin lightly dusted with coal",
+  "name": "Japanese mining engineer",
+  "archetypeFamily": "genius scientist",
+  "twist": "A blunt, clever Japanese mining engineer who maps every seam and invents his own blasting charges.",
+  "personality": "blunt, clever, focused, confident, impatient",
+  "expression": "a keen, narrow-eyed look with a sure half-smile",
+  "face": "a Japanese face with light tan skin, a broad angular jaw shaded with dark stubble, a short straight nose, high flat cheekbones and thick level brows over keen, narrow single-lidded dark brown eyes; black hair cropped short and close at the sides, a little longer and pushed back on top",
+  "body": "bara",
+  "bodyText": "massive light tan chest and shoulders, deep sculpted abs, thick arms and heavy, powerful thighs",
   "mark": "",
-  "heightCm": 183,
+  "heightCm": 182,
   "bulge": "none",
   "clothingFamily": "revealing",
-  "clothingSubtype": "bib-front work trousers over a bare torso",
-  "clothes": "heavy coal-black canvas work trousers cut high over his round belly with a square bib front, held up by broad warm-orange shoulder straps with iron buckles, his arms, sides, shoulders and upper chest bare, big warm-orange knee patches, a white cotton towel round the neck, trouser legs rolled over split-toed work boots",
+  "clothingSubtype": "open chest: short engineer's coat",
+  "clothes": "a short hip-length loden-olive waxed canvas engineer's coat with a high turned-up collar, square flap pockets and brass buttons, worn fully open over his bare chest and abs with the sleeves rolled to the elbow, a wide oxblood leather belt with small square fuse pouches, fitted dark loden-olive wool trousers tucked into tall oxblood lace-up work boots, chalk-white cord wrapped around one wrist",
   "palette": [
    [
-    "coal",
-    "#2f2e33"
+    "loden olive",
+    "#55602e"
    ],
    [
-    "warm orange",
-    "#e8893a"
+    "oxblood leather",
+    "#5e1c22"
    ],
    [
-    "towel white",
-    "#f2efe6"
+    "chalk white",
+    "#ebe7dc"
    ]
   ],
-  "kit": "a broad iron coal shovel and a small, sturdy wooden coal cart",
-  "variant": "coal shovel, cart",
-  "work": "Mining: shovels coal and hauls the loaded carts up from the seam",
+  "kit": "a heavy brass surveyor's compass on a chain, a rolled seam map drawn in plain ink lines, and a canvas satchel of small sealed clay-jar blasting charges with chalk-white fuse cords",
+  "variant": "surveyor's compass and clay-jar blasting charges",
+  "work": "Mining: surveys the seams and sets the blasting charges in the mine",
   "heritage": "japanese",
   "skin": "light tan",
-  "dress": "eastern"
+  "dress": "western"
  },
  {
   "kind": "merc",

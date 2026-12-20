@@ -44,39 +44,38 @@
   "group": "survival",
   "job": "Survival (work skill)",
   "id": "survival-2",
-  "name": "Korean bear hunter",
-  "archetypeFamily": "wild barbarian",
-  "twist": "A thundering Korean bear hunter who sleeps in the snow and cooks for anybody who visits.",
-  "personality": "loud, fearless, generous, hot-tempered",
-  "expression": "wide, fierce grin with bared teeth",
-  "face": "a Korean face with light tan skin, broad high cheekbones, a strong wide nose and a heavy jaw; fierce amber single-lidded eyes under thick black brows; long wild black hair past the shoulders and a bushy black beard; three healed bear claw marks cut across the right cheek",
-  "body": "bara",
-  "bodyText": "massive sculpted build with huge pecs, carved abs, thick arms and a wide back, light tan skin",
-  "mark": "face scar: three bear claw marks across the cheek",
-  "heightCm": 185,
-  "bulge": "large",
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "bare-chested with a shoulder pelt and breeches",
-  "clothes": "a thick bear-brown fur pelt over both shoulders fastened with a berry-red cord, chest and abs bare, glacier-aqua wool wraps from wrist to elbow, a carved bone belt with nothing hanging from it, tight bear-brown hide breeches, fur-topped boots cross-laced in berry red",
-  "lowerGarment": "tight bear-brown hide breeches",
+  "name": "Chinese hide tanner",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A big, mild Chinese hunter who never liked killing but tans every hide soft for the camp.",
+  "personality": "mild, gentle, patient, careful, quietly sad",
+  "expression": "a soft, slightly wistful half-smile",
+  "face": "a Chinese face with light tan skin, a wide flat-bridged broad nose, full rounded cheeks over a heavy square jaw and thick level brows; soft dark brown eyes with heavy lower lids; thick black hair gathered in a low loose tail at the nape and a short full black beard trimmed close along the jaw",
+  "body": "bear",
+  "bodyText": "big broad light tan frame, heavy rounded shoulders, a thick soft chest and a big round belly over solid, powerful arms and legs",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long fringed hide coat",
+  "clothes": "a loose elk-tan hide coat falling to the calves, closed across the chest with toggles of sky-blue glass beads, long hide fringe hanging along the sleeves and hem, a wide shaggy charcoal fur collar over the shoulders, a plain charcoal wool undershirt showing at the neck, a broad charcoal cloth sash at the waist, loose elk-tan trousers tucked into soft charcoal fur-topped boots",
   "palette": [
    [
-    "bear brown",
-    "#6b4226"
+    "elk tan",
+    "#a8743f"
    ],
    [
-    "glacier aqua",
-    "#7fd4e0"
+    "sky bead",
+    "#6fb0d8"
    ],
    [
-    "berry",
-    "#c22463"
+    "charcoal fur",
+    "#3a3634"
    ]
   ],
-  "kit": "a heavy boar spear with a broad crossbarred iron head, and a pair of iron-jawed fur traps on a short chain",
-  "variant": "heavy boar spear",
-  "work": "Survival: hunts bear and big game for the company's meat and winter furs",
-  "heritage": "korean",
+  "kit": "a two-handled curved hide scraper with bone grips and a small wooden tanning frame laced with a stretched pale deer hide",
+  "variant": "hide scraper",
+  "work": "Survival: scrapes, stretches and tans hides for the camp",
+  "heritage": "chinese",
   "skin": "light tan",
   "dress": "wolfkin"
  },
@@ -125,40 +124,41 @@
   "group": "survival",
   "job": "Survival (work skill)",
   "id": "survival-4",
-  "name": "Japanese snow-country hunter",
-  "archetypeFamily": "haunted veteran",
-  "twist": "A lone old Japanese hunter who left the wars behind and still sleeps lightly.",
-  "personality": "solitary, watchful, quiet, gentle underneath",
-  "expression": "tired, far-off gaze, lips closed",
-  "face": "a Japanese face with weathered light tan skin, a high-bridged nose, hollow cheeks and handsome lines at the eyes and mouth; deep-set far-off grey eyes under heavy dark grey brows; long grey hair tied low at the nape, short grey stubble along a firm jaw",
-  "body": "mature",
-  "bodyText": "tall, seasoned older man's build, still broad in the shoulder and firm in the chest, with sinewy archer's arms, weathered light tan skin",
-  "mark": "",
-  "heightCm": 180,
-  "bulge": "none",
-  "clothingFamily": "non-revealing, plain",
-  "clothingSubtype": "straw cape over layered kimono",
-  "clothes": "a long shaggy straw snow cape falling to the knees, over a layered winter-navy kimono with an ash-rose under-collar, a plain ash-rose sash, loose navy trousers gathered at the calf, straw-bound fur boots, fingerless navy hand covers",
+  "name": "Japanese river spearfisher",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A fiery Japanese spearfisher who dives into cold rapids and shouts with joy at every catch.",
+  "personality": "fiery, loud, fearless, joyful, tireless",
+  "expression": "a fierce, open-mouthed shout of a grin",
+  "face": "a Japanese face with deep sun-tanned skin, a strong angular jaw, a short hooked nose, sharp cheekbones and bold slanted black brows; bright, wide dark brown eyes; thick black hair cropped close at the sides with a tall spiky crest along the top, a river-navy cloth band knotted around the forehead with two long tails at the back",
+  "body": "bara",
+  "bodyText": "massive sun-tanned chest and shoulders, deep sculpted abs, thick muscular arms and heavy powerful thighs, long healed claw marks raked across the left ribs",
+  "mark": "body scar: long healed claw marks across the left ribs",
+  "heightCm": 178,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "knotted cord harness with short trunks",
+  "clothes": "a harness of thick sunrise-orange knotted cord crossing in a diamond over his bare chest and back, fitted river-navy wool trunks ending high on the thigh, a plain flat kelp-green cord belt with nothing hanging from it, a river-navy forehead band with long tails, sunrise-orange cord wrapped at the wrists and ankles, bare arms, legs and feet",
   "palette": [
    [
-    "straw",
-    "#cdb277"
+    "sunrise orange",
+    "#f28c1e"
    ],
    [
-    "winter navy",
-    "#2b3650"
+    "river navy",
+    "#233a70"
    ],
    [
-    "ash rose",
-    "#a9817c"
+    "kelp green",
+    "#5f8a3a"
    ]
   ],
-  "kit": "a plain dark wooden hunting bow, a small hide quiver of grey-feathered arrows and a bundle of cord snares for snow hares",
-  "variant": "hunting bow",
-  "work": "Survival: hunts snow hare and winter game for the camp's stores",
+  "kit": "a long ash-wood fishing spear with three barbed iron prongs and a kelp-green cord lashing, and a short string of silver river trout",
+  "variant": "barbed trident fishing spear",
+  "work": "Survival: spears and gathers river fish for the camp kitchen",
   "heritage": "japanese",
-  "skin": "light tan",
-  "dress": "eastern"
+  "skin": "sun-tanned",
+  "dress": "eastern",
+  "lowerGarment": "fitted river-navy wool trunks"
  },
  {
   "kind": "merc",

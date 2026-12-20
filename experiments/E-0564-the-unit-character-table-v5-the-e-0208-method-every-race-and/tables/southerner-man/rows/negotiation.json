@@ -44,39 +44,39 @@
   "group": "negotiation",
   "job": "Negotiation (work skill)",
   "id": "negotiation-2",
-  "name": "Indian grain merchant",
-  "archetypeFamily": "daddy",
-  "twist": "A generous Indian grain merchant who treats every young trader to lunch and honest advice.",
-  "personality": "generous, warm, honest, fatherly",
-  "expression": "a twinkling, encouraging smile",
-  "face": "an Indian face with warm brown skin, a broad straight nose, full cheeks and deep laugh lines; black hair streaked with grey combed back; a grand curled moustache; twinkling brown eyes",
+  "name": "Indian sweets merchant",
+  "archetypeFamily": "foodie",
+  "twist": "A jolly Indian sweets merchant who closes every bargain over a shared feast and tastes all he sells.",
+  "personality": "jolly, generous, hospitable, shrewd",
+  "expression": "a wide, merry grin with crinkled eyes",
+  "face": "an Indian face, warm tanned skin, neatly oiled black hair combed back from the brow, a round curled black moustache, merry dark brown eyes under thick arched brows, full rounded cheeks, a broad straight nose, a soft double chin under a strong jaw",
   "body": "musclegut",
-  "bodyText": "big brown arms and shoulders, a thick chest and a big round belly",
+  "bodyText": "big musclegut build, broad tanned shoulders and heavy arms over a big round belly",
   "mark": "",
-  "heightCm": 178,
+  "heightCm": 174,
   "bulge": "none",
-  "clothingFamily": "non-revealing, plain",
-  "clothingSubtype": "long coat",
-  "clothes": "a long basmati-cream tunic-coat buttoned to the throat with paprika piping, a wide leaf-green shawl over both shoulders, loose gathered cream trousers, paprika leather slippers",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight kurta straining over the belly",
+  "clothes": "a tight jalebi-orange brocade kurta to mid-thigh, buttoned up the chest with small silver-leaf buttons and pulled snug over the heavy arms and round belly, a rose-syrup silk border at the collar and cuffs, slim rose-syrup trousers gathered at the ankle, silver-leaf embroidered pointed slippers",
   "palette": [
    [
-    "basmati cream",
-    "#f4ead0"
+    "jalebi orange",
+    "#ef8f2a"
    ],
    [
-    "paprika",
-    "#b8431f"
+    "silver leaf",
+    "#c9ccd1"
    ],
    [
-    "leaf green",
-    "#4d8a3c"
+    "rose syrup",
+    "#c2305f"
    ]
   ],
-  "kit": "a brass grain scoop, a stack of nested brass measuring bowls and a cloth-bound ledger",
-  "variant": "grain measures",
-  "work": "Negotiation: grain broker at the trading post",
+  "kit": "a round brass tray heaped with sweets and a cloth-bound ledger with a plain cover",
+  "variant": "sweets tray",
+  "work": "Negotiation: trading goods and closing deals at the market stall",
   "heritage": "indian",
-  "skin": "brown",
+  "skin": "tanned",
   "dress": "southern"
  },
  {
@@ -84,40 +84,40 @@
   "group": "negotiation",
   "job": "Negotiation (work skill)",
   "id": "negotiation-3",
-  "name": "Mediterranean coral prince",
-  "archetypeFamily": "aloof prince",
-  "twist": "A distant Mediterranean island prince who trades in coral and ends bad offers with silence.",
-  "personality": "aloof, proud, composed, discerning",
-  "expression": "cool, half-lidded and unimpressed",
-  "face": "a Mediterranean face with light olive skin, a straight Greek nose, high fine cheekbones and a narrow jaw; long straight dark violet-black hair to the shoulder blades; clean-shaven; cold grey-blue eyes under level brows",
-  "body": "lean",
-  "bodyText": "a long, lean light olive build, slim corded arms and a narrow waist",
+  "name": "Mediterranean wine broker",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A precise Mediterranean wine broker who checks every seal and clause and accepts no sloppy bargain.",
+  "personality": "precise, exacting, dignified, honest",
+  "expression": "a cool, appraising look with one brow raised",
+  "face": "a Mediterranean face, weathered olive skin, silver hair swept straight back from a high forehead, a neat clipped grey beard, cool grey eyes, a long aquiline nose, deep lines at the eyes, a thin firm mouth",
+  "body": "mature",
+  "bodyText": "tall mature build, straight-backed and lean, olive hands with long fingers",
   "mark": "",
-  "heightCm": 186,
+  "heightCm": 178,
   "bulge": "none",
   "clothingFamily": "non-revealing, plain",
-  "clothingSubtype": "robe",
-  "clothes": "a floor-length patina-green robe with a tall stiff collar and a wide old-bronze hem, a long red-coral stole stitched with a fine scale pattern hanging to the knees, bronze cuffs at the wrists",
+  "clothingSubtype": "long buttoned broker's coat",
+  "clothes": "a long bottle-green wool broker's coat to the shins, buttoned from collar to waist with flat brass buttons, a high turned-down collar, a plum silk waistcoat showing at the throat, a neatly tied snow-white cravat, dark trousers, polished black buckled shoes",
   "palette": [
    [
-    "red coral",
-    "#e2574c"
+    "bottle green",
+    "#1e4a38"
    ],
    [
-    "patina green",
-    "#5c8f83"
+    "snow white",
+    "#f8f6f0"
    ],
    [
-    "old bronze",
-    "#8c6a35"
+    "plum",
+    "#7a2c5c"
    ]
   ],
-  "kit": "a small bronze-bound coral casket and a carved branch of red coral",
-  "variant": "coral casket",
-  "work": "Negotiation: broker of rare goods at the trading post",
+  "kit": "rolled contracts with plain red wax seals and a shallow silver wine-tasting cup on a chain",
+  "variant": "tasting cup",
+  "work": "Negotiation: brokering wine contracts for the company's trade house",
   "heritage": "mediterranean",
   "skin": "olive",
-  "dress": "dragonkin"
+  "dress": "western"
  },
  {
   "kind": "merc",
@@ -164,40 +164,40 @@
   "group": "negotiation",
   "job": "Negotiation (work skill)",
   "id": "negotiation-5",
-  "name": "Island pearl seller",
-  "archetypeFamily": "showman",
-  "twist": "A booming Island pearl seller who turns every auction into a party and knows all the bidders.",
-  "personality": "booming, festive, sociable, sharp-eyed",
-  "expression": "a huge gleaming grin",
-  "face": "a Polynesian islander face with sun-tanned skin, a broad nose, wide high cheekbones and a big square jaw; long loose copper-brown waves past the shoulders; clean-shaven; gleaming hazel eyes; pearl studs in both ears",
-  "body": "bara",
-  "bodyText": "a huge tanned chest, sculpted abs, broad tanned shoulders and thick arms",
+  "name": "Island pearl trader",
+  "archetypeFamily": "lecher",
+  "twist": "A flirtatious Island pearl trader who sweet-talks every buyer and openly admires anyone handsome.",
+  "personality": "flirtatious, charming, smooth-talking, openly admiring",
+  "expression": "a lazy, appreciative grin, eyes looking you up and down",
+  "face": "a Polynesian islander face, warm sun-tanned skin, long loose glossy black waves past the shoulders, warm brown eyes under heavy lids, high wide cheekbones, full lips, a broad nose, a short dark goatee",
+  "body": "musclegut",
+  "bodyText": "big musclegut build, heavy tanned chest and thick arms over a big round belly",
   "mark": "",
-  "heightCm": 187,
+  "heightCm": 182,
   "bulge": "large",
-  "clothingFamily": "revealing",
-  "clothingSubtype": "open chest",
-  "clothes": "a short sunset-coral silk jacket patterned with royal-purple waves, worn open over a bare chest, a strand-of-pearls belt with nothing hanging from it, tight pearl-white knee breeches, bare feet",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a silk sash and fitted breeches",
+  "clothes": "bare chest and round belly, a lagoon-green silk sash slung from one shoulder across the chest and knotted behind the hip, snug deep-orchid cotton breeches to the calf, a pearl-white cord belt with nothing hanging from it, small brass bells on cords at the wrists and ankles, bare feet",
   "palette": [
    [
-    "sunset coral",
-    "#ff8360"
+    "pearl sheen",
+    "#e6e9ec"
    ],
    [
-    "pearl",
-    "#f3eef4"
+    "lagoon green",
+    "#1fa889"
    ],
    [
-    "royal purple",
-    "#6a2c91"
+    "deep orchid",
+    "#6d2e6b"
    ]
   ],
-  "kit": "a shallow wooden tray of pearls on purple cloth and a spiral conch-shell horn",
-  "variant": "pearls and conch",
-  "work": "Negotiation: auctioneer at the trading post",
+  "kit": "long strands of white pearls and a small brass hanging scale",
+  "variant": "pearl strands",
+  "work": "Negotiation: grading and selling pearls to traders at the market",
   "heritage": "beach",
   "skin": "tanned",
   "dress": "catfolk",
-  "lowerGarment": "tight pearl-white knee breeches"
+  "lowerGarment": "snug deep-orchid cotton breeches to the calf"
  }
 ]

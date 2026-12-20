@@ -79,38 +79,37 @@
   "group": "nature",
   "job": "Nature (work skill)",
   "id": "nature-3",
-  "name": "Dragonkin sweet-potato farmer",
-  "archetypeFamily": "daddy",
-  "twist": "A warm, fatherly dragonkin who grows sweet potatoes and sends every helper home with a full basket.",
-  "personality": "warm, generous, steady, good-humoured",
-  "expression": "a broad, welcoming grin with crinkled eyes",
-  "face": "matt orange scales with a cream muzzle and jaw, a wide blunt snout, short blunt ivory horns, full cheeks, thick brow ridges, a row of small rounded spines along the jaw like a beard, kind hazel eyes; no head hair: smooth scales over his crown",
-  "body": "musclegut",
-  "bodyText": "big muscles with a big round belly, massive arms and chest, matt orange scales, cream-scaled chest and belly, stout tail",
+  "name": "Dragonkin orchard keeper",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A weary dragonkin orchard keeper who expects frost every spring and grows the best apples anyway.",
+  "personality": "dry, weary, patient, quietly diligent",
+  "expression": "a heavy-lidded, unimpressed look with a faint crooked half-smile",
+  "face": "dusty sage-green scales flecked with fine darker speckles across the snout, a pale cream jaw and throat, a slender tapered snout, long smooth horns curving up and back like a gazelle's, a sharp brow ridge, heavy-lidded hazel eyes, a lean handsome jaw; no head hair: smooth scales over his crown between the horns",
+  "body": "hunk",
+  "bodyText": "tall hunk build, broad shoulders, firm pecs and defined abs, dusty sage scales all over, a pale cream scaled chest and belly, long tapering tail",
   "mark": "",
-  "heightCm": 192,
-  "bulge": "large",
+  "heightCm": 186,
+  "bulge": "none",
   "clothingFamily": "revealing",
-  "clothingSubtype": "sleeveless, open chest",
-  "clothes": "a sleeveless lagoon-blue field vest with sweet-potato-pink stitched edges hanging open over a bare scaled chest and round belly, snug pale-corn wool trousers on a plain leather belt with nothing hanging from it, a sweet-potato-pink neckerchief, sturdy ankle boots",
+  "clothingSubtype": "open chest, work shirt with braces",
+  "clothes": "a faded cornflower-blue linen work shirt worn fully unbuttoned and open over the bare scaled chest and abs, sleeves rolled above the elbows, wheat-coloured canvas braces over both shoulders, straight wheat twill trousers, an apple-red cotton neckerchief knotted loosely at the throat, worn brown work boots",
   "palette": [
    [
-    "lagoon blue",
-    "#2f7f9f"
+    "faded cornflower",
+    "#6a86a8"
    ],
    [
-    "sweet-potato pink",
-    "#d9746a"
+    "wheat",
+    "#e2cc8c"
    ],
    [
-    "pale corn",
-    "#f0e08a"
+    "apple red",
+    "#b83a3a"
    ]
   ],
-  "kit": "a broad-tined digging fork and a woven basket of sweet potatoes",
-  "variant": "digging fork",
-  "work": "Nature: plants, digs and stores the farm's sweet potatoes",
-  "lowerGarment": "snug pale-corn wool trousers"
+  "kit": "a long-handled wooden fruit picker with a wire basket head, and a small folding grafting knife",
+  "variant": "fruit picker and grafting knife",
+  "work": "Nature: tends, grafts and harvests the farm's apple orchard"
  },
  {
   "kind": "merc",

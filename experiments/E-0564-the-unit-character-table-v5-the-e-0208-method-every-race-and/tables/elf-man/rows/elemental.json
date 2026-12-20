@@ -4,37 +4,37 @@
   "group": "elemental",
   "job": "Elemental (Magic fighting style)",
   "id": "elemental-1",
-  "name": "Elf wind-and-river archmage",
-  "archetypeFamily": "ancient sage",
-  "twist": "A playful, lonely elf archmage who talks with wind and river and welcomes any visitor.",
-  "personality": "playful, wise, welcoming, lonely",
-  "expression": "a warm, delighted smile with a wistful look in the eyes",
-  "face": "a handsome mature elf face with golden skin, long pointed ears, high cheekbones, a long straight nose and fine laugh lines; blue-green eyes under soft white brows; long white hair drifting loose past the waist, and a full white beard gathered into one long braid",
-  "body": "mature",
-  "bodyText": "tall, well-kept mature build with broad shoulders, a firm golden chest, a trim waist and long legs",
+  "name": "Elf seasons god",
+  "archetypeFamily": "divine entity",
+  "twist": "A proud elf seasons god in mortal form who calls sun, frost, rain and wind together.",
+  "personality": "proud, serene, commanding, generous",
+  "expression": "a calm, lofty half-smile with a lifted chin and glowing eyes",
+  "face": "long pointed elf ears, sun-bronzed golden skin, a noble oval adult face with high sculpted cheekbones, a long straight nose, full lips and fine arched brows, glowing pale gold eyes, long wavy dark-gold hair falling to the waist under a thin gold circlet, clean-shaven",
+  "body": "hunk",
+  "bodyText": "tall and handsomely muscular with broad shoulders, defined pecs and abs, a narrow waist and long strong legs, sun-bronzed golden skin",
   "mark": "",
   "heightCm": 188,
   "bulge": "none",
-  "clothingFamily": "revealing",
-  "clothingSubtype": "open chest",
-  "clothes": "a loose ankle-length robe dyed from sky blue at the shoulders to river green at the hem, hanging open to the waist over a bare chest, wide sleeves lined in coral, three layered belts of coral cord and green woven cloth at the waist, loose river-green trousers beneath, bare feet",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "pleated kilt and jewelled collar on a bare torso",
+  "clothes": "a short pleated spring-forest linen kilt ending at mid-thigh, its hem edged in a thin sun-yellow band, a sky-lilac silk sash wound at the hips with long ends falling at one side, a broad sun-yellow jewelled collar resting across the shoulders and upper chest, bare torso and arms, thin gold armbands on both upper arms, gold-laced forest-green leather sandals to the calf",
   "palette": [
    [
-    "sky wash",
-    "#9ad0ea"
+    "spring forest",
+    "#1f5a32"
    ],
    [
-    "river green",
-    "#2f8c78"
+    "sun yellow",
+    "#f5d040"
    ],
    [
-    "sunset coral",
-    "#f58d6c"
+    "sky lilac",
+    "#b89ae8"
    ]
   ],
-  "kit": "a ribbon of wind, a ribbon of river water and a small coral flame in slow orbits",
-  "variant": "orbiting wind, water, flame",
-  "work": "Lore: curates the old books and records in the library"
+  "kit": "four small glowing orbs around him, one each of sunlight, frost, rain and wind",
+  "variant": "four season orbs",
+  "work": "Nature: prunes and tends the fruit trees in the garden orchard"
  },
  {
   "kind": "merc",

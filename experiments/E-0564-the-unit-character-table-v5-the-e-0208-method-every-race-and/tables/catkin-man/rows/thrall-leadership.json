@@ -95,90 +95,92 @@
   "group": "thrall-leadership",
   "job": "Leadership (top skill of a thrall)",
   "id": "thrall-leadership-3",
-  "name": "Catkin rebel-lieutenant thrall",
-  "archetypeFamily": "hot-blooded hero",
-  "twist": "A passionate catkin rebel lieutenant who rallies the prisoners and refuses to be broken.",
-  "personality": "passionate, brave, stubborn, inspiring",
-  "expression": "a blazing glare with bared fangs",
-  "face": "a striking young adult tiger's face with bright orange fur and bold black stripes, a white muzzle and white cheek ruffs, a nicked left ear, a sharp jaw, long fangs, blazing blue eyes under slanted black brow stripes, short sleek fur over his crown, no head hair",
-  "body": "hunk",
-  "bodyText": "muscular hunk furry build, bright orange fur with black stripes, a white-furred chest and firm white abs, a trim waist, powerful thighs, a long striped tail",
+  "name": "Catkin guild-master thrall",
+  "archetypeFamily": "ambitious",
+  "twist": "An ambitious catkin former guild master who organises the camp crews and plans his rise.",
+  "personality": "ambitious, clever, patient, calculating, polite",
+  "expression": "a thin, knowing half-smile with narrowed eyes",
+  "face": "a narrow, refined adult grey house cat face, sleek silver-grey fur, a paler grey muzzle and chin, a slim straight nose bridge, high fine cheekbones, a small dark grey nose, sharp watchful green eyes under neat brows, tall upright ears; neat black hair growing out of his crown fur, swept back smoothly between and behind the ears",
+  "body": "slender",
+  "bodyText": "tall slender furry build, long limbs, a narrow chest and waist, sleek silver-grey fur with a paler chest, a long sleek grey tail",
   "mark": "",
   "heightCm": 182,
   "bulge": "none",
-  "clothingFamily": "military",
-  "clothingSubtype": "infantry, torn open at the collar",
-  "clothes": "a ripped faded-vermilion infantry jacket with the collar torn open over a white-furred upper chest, one epaulette hanging by its threads, one sleeve torn off at the shoulder, dirty white cloth cross-belts over the chest, fitted tan breeches split at one knee, worn black boots",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted doublet and hose",
+  "clothes": "a fitted faded wine-red guild doublet laced up the front to the throat, cut close to his narrow chest and waist, threadbare at the elbows with frayed cuffs; threadbare charcoal hose fitted to his long legs, darned at one knee; scuffed charcoal ankle boots",
   "palette": [
    [
-    "faded vermilion",
-    "#a94f3a"
+    "faded wine",
+    "#7a4250"
    ],
    [
-    "dirty white",
-    "#cfc7b4"
+    "threadbare charcoal",
+    "#4a4648"
    ],
    [
-    "tan",
-    "#a2845f"
+    "old gold",
+    "#a88a4c"
    ]
   ],
-  "kit": "a rolled paper work roster marked with small ink pictures of tools",
-  "variant": "rolled work roster",
-  "work": "Leadership: drill trainer who leads the labour crews through their shifts",
-  "disposition": "Defiant",
-  "before": "A lieutenant who led a soldiers' rebellion",
+  "kit": "a wooden wax tablet marked with rows of tally strokes and a bone stylus",
+  "variant": "wax tally tablet",
+  "work": "Leadership: steward, setting the camp's work rosters and assigning each crew its tasks",
+  "disposition": "Schemer",
+  "before": "A guild master of a river-port weavers' guild",
   "clothesKind": "worn-out",
   "ragsCut": "",
-  "restraintWeight": "heavy",
-  "restraint": "A rough iron chain loops round each shoulder and through each armpit to a ring between his shoulder blades, pulled taut against his broad chest, with an iron cuff on each wrist and iron fetters on both ankles joined by a short chain.",
-  "jobPiece": "a rolled work roster with picture marks",
-  "keepsake": ""
+  "restraintWeight": "light",
+  "restraint": "A thin hammered iron collar sits close round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a wax tablet of tally strokes",
+  "keepsake": "a blank old-gold signet ring on a cord round his neck",
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",
   "group": "thrall-leadership",
   "job": "Leadership (top skill of a thrall)",
   "id": "thrall-leadership-4",
-  "name": "Catkin household-steward thrall",
-  "archetypeFamily": "brainwashed",
-  "twist": "A calm catkin steward, trained long ago to obey, who guides workers with soft smiles.",
-  "personality": "calm, obedient, gentle, distant",
-  "expression": "a soft, empty smile and an unfocused gaze",
-  "face": "a beautiful, smooth adult house cat's face with pure white fur, a refined narrow muzzle, a pale pink nose, pink inner ears, high cheekbones, blank pink-red eyes with half-lowered lids, and neat short white hair parted exactly in the middle",
+  "name": "Catkin general thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool, distant catkin former general who drills the work crews with few, exact words.",
+  "personality": "cool, distant, exact, proud, disciplined",
+  "expression": "a flat, cold stare with a firmly set mouth",
+  "face": "a strong, handsome adult snow leopard face, smoky white fur with grey rosettes, a pale white muzzle and chin, a broad straight nose with a dark grey tip, a firm square jaw, thick cheek ruffs, level ice-blue eyes under heavy pale brows, small rounded ears; three pale claw scars running across his left cheek; short smoky-white fur over his crown, no head hair",
   "body": "hunk",
-  "bodyText": "well-proportioned hunk furry build, short pure white fur all over with a softer white chest, square shoulders, firm arms, a long smooth white tail",
-  "mark": "",
-  "heightCm": 178,
+  "bodyText": "tall hunk furry build, broad shoulders, a firm chest and narrow waist under smoky-white fur with grey rosettes, a pale chest, a very long thick ringed tail",
+  "mark": "face scar: three pale claw scars across his left cheek",
+  "heightCm": 188,
   "bulge": "none",
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a smooth chalk-white ankle-length robe with long straight sleeves and a plain square neckline, closed down the front with three dull-lavender cord knots, pale grey patches sewn flat at the elbows and hem, thin pale grey cloth slippers",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted officer greatcoat",
+  "clothes": "a faded slate-grey general's greatcoat to the knee, double-breasted with dull silver buttons and buttoned to the throat under a frayed high collar, cut close across his broad chest and waist, loose threads on both shoulders where the epaulettes were torn off; worn faded frost-blue trousers and scuffed black knee boots",
   "palette": [
    [
-    "chalk white",
-    "#d9d5c8"
+    "faded slate grey",
+    "#6a7078"
    ],
    [
-    "pale grey",
-    "#a9aaa8"
+    "dull silver",
+    "#9c9ea2"
    ],
    [
-    "dull lavender",
-    "#8f86a0"
+    "faded frost blue",
+    "#7d93a6"
    ]
   ],
-  "kit": "a small plain wooden hand bell",
-  "variant": "wooden hand bell",
-  "work": "Leadership: household steward who calls the workers and guides them to their duties",
-  "disposition": "Brainwashed",
-  "before": "A steward raised to obedience in a noble house",
-  "clothesKind": "rags",
-  "ragsCut": "covered",
-  "restraintWeight": "light",
-  "restraint": "A thin seamless band of dark iron sits close round his neck as a collar, its front smooth and plain all the way round.",
-  "jobPiece": "a wooden hand bell",
-  "keepsake": ""
+  "kit": "a plain wooden drill baton",
+  "variant": "wooden drill baton",
+  "work": "Leadership: drill trainer, drilling the camp's work crews into neat lines and orderly shifts",
+  "disposition": "Cold",
+  "before": "A general who lost his last campaign",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "His wrists are locked in rough dark iron cuffs chained up close to a hinged dark iron collar, and a rough iron fetter on each ankle is joined to the other by a short chain.",
+  "jobPiece": "a plain wooden drill baton",
+  "keepsake": "",
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",

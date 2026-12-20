@@ -51,47 +51,47 @@
   "group": "thrall-doctor",
   "job": "Doctor (top skill of a thrall)",
   "id": "thrall-doctor-2",
-  "name": "Chinese bathhouse-masseuse thrall",
+  "name": "Korean field-orderly thrall",
   "archetypeFamily": "onee-san",
-  "twist": "A relaxed Chinese bathhouse masseuse who loosens tight shoulders and hears everyone's worries with kindness.",
-  "personality": "relaxed, kind, teasing, good listener",
-  "expression": "an easy, knowing smile with soft half-lowered eyes",
-  "face": "a Chinese face with light tan skin, a soft heart shape, rounded cheekbones, full lips and a gently rounded nose; warm brown almond eyes; damp dark plum hair pinned up loosely, wet strands curling at the nape and temples",
+  "twist": "A warm, teasing Korean field-hospital orderly who sets splints briskly and keeps the wounded laughing.",
+  "personality": "warm, teasing, brisk, unflappable",
+  "expression": "an easy, amused half-smile with one brow lifted",
+  "face": "a Korean adult woman's face with fair warm-toned skin, a soft rounded jaw, gentle dimples at the corners of the mouth, a small straight nose, full lips and a faint dusting of freckles across the nose; gentle double-lidded dark brown eyes under straight dark brows; long blue-black hair twisted loosely at the nape and pinned through with a slim wooden splint stick, long soft strands falling free on both sides of her face",
   "body": "voluptuous",
-  "bodyText": "mature adult figure with a very full bust, wide hips, soft strong thighs and firm masseuse's forearms, light tan skin with a warm sheen",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, smooth fair warm forearms and throat",
   "mark": "",
-  "heightCm": 166,
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a steam-softened off-white wrap robe in thin, frayed cotton, deep-necked over a faded aqua breast band, the sleeves torn off at the shoulder, the ragged hem ending at mid-thigh over short aqua under-shorts, tied with a twisted cinnamon-brown cloth belt, arms and legs bare",
+  "heightCm": 168,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "orderly's coat",
+  "clothes": "a knee-length quilted faded mulberry orderly's coat with a crossed collar closing to one side and tied snug at the waist, its sleeves tied back above the elbow with oat-white cloth strips, a mended oat-white apron over the front with dull ochre stitching along its patches, narrow oat-white cloth trousers beneath and worn straw sandals; the quilting scuffed and the hem frayed, her forearms and throat bare",
   "palette": [
    [
-    "steam white",
-    "#d9d5c9"
+    "faded mulberry",
+    "#8a4f6a"
    ],
    [
-    "faded aqua",
-    "#86a9a8"
+    "oat white",
+    "#e3dac4"
    ],
    [
-    "cinnamon",
-    "#9a6a4b"
+    "dull ochre",
+    "#b08a45"
    ]
   ],
-  "kit": "a stoppered glass bottle of golden massage oil",
-  "variant": "massage oil",
-  "work": "Doctor: eases sore backs and stiff joints with oil at the bathhouse",
-  "heritage": "chinese",
-  "skin": "light tan",
+  "kit": "a bundle of smooth wooden splints and rolled linen strips",
+  "variant": "splints and linen",
+  "work": "Doctor: sets broken bones and dresses wounds in the infirmary",
+  "heritage": "korean",
+  "skin": "fair",
   "dress": "eastern",
   "disposition": "Unruffled",
-  "before": "A masseuse at a busy city bathhouse",
-  "clothesKind": "rags",
-  "ragsCut": "open",
+  "before": "An orderly in a field hospital behind the lines",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "a stoppered glass bottle of massage oil",
-  "keepsake": ""
+  "jobPiece": "a bundle of wooden splints",
+  "keepsake": "a dull ochre linen armband from her old field hospital"
  },
  {
   "kind": "thrall",
