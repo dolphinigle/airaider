@@ -28,7 +28,12 @@ Method as E-0602/E-0603: `prepare.mjs` writes `prompts/`, `draw.sh <id>` draws o
 
 ## Result
 
-The numbers and the key observations. Paste the best samples here, or keep them in `samples/`. Bulk output stays in `raw/` (gitignored).
+**Round 1** (`samples/round-1/`, page tabs "Ladders and trophies" and "Panorama", version 1797770612-bf76). Two Opus readers per draft, two drafts: the first had ladders leading into roofs (the columns they stood in had no storey above), the middle roof unplaced, the road arriving from behind a wall, comma chains that multiply figures; all fixed before drawing. Six pictures, all 1672 × 941 opaque, distinct.
+- A: both ladders join real storeys (mess hall to library, prison to war room); the knee-high trophies read; the beast skull came out on the wall, not on a post.
+- B: both stair flights join real storeys and cover about a third of their bay; the tall trophies stand at the edges and hide no worker.
+- C: the outside ladder runs past the boardwalks and its top stops in the air: the weak point of ladders outside the facade, since the boardwalks sit behind it. Big yard trophies read and hide nothing.
+- P1, P2, P3: five uneven columns, basements in an earth cross-section, the land in three distances to both edges, the road through the Gate's arch. Above-ground ladders were dropped in P1 and P2 (drawn only below ground); P3 drew them everywhere, and the one-storey shed's ladder runs into its ceiling. P2 kept snow outside the rooms. The model added thrall-discipline scenes in basements (P1: a merc with a whip over three kneeling captives).
+- Age: Haiku flagged soft faces (A and B's bucket thrall, B's war-room woman; P1's three kneeling captives; P2's three women); every one re-checked at 5× reads clearly adult. No text or interface in any.
 
 ## Verdict
 

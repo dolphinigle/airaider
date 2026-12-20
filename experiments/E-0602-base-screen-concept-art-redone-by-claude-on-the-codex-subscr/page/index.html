@@ -180,6 +180,26 @@ const ROUNDS = [
     brief: ['Three companies: merc, thrall, and mercs with some thralls (pt 1846)', 'One facade and one picture per building for all three; only the buildings built and the people differ (pt 1846)', 'Each building described with the same words in all three prompts; facade, view and light identical'],
     ask: ['Do the three read as different companies from the people and buildings alone?', 'Does the shared facade suit the thrall company?'],
   },
+  {
+    id: 'decor-1', name: 'Ladders and trophies',
+    pics: [
+      { f: 'A', t: 'A: rooms kept clear', q: 'Asked for: narrow upright ladders inside a bay, through a hatch in the boardwalk above; small knee-high trophies on the boardwalks (a beast skull, a gilded griffin, a chest of gold).' },
+      { f: 'B', t: 'B: lived-in boardwalks', q: 'Asked for: steep stair flights across one end of a bay (the v5 shape); trophies as tall as a person at the bays\' edges (a war banner, a mounted boar\'s head, a weapon rack).' },
+      { f: 'C', t: 'C: outside the bays', q: 'Asked for: ladders fixed on the facade piers outside, with landings; big trophies in the yard (a dragon skull, a ballista) and a gilded griffin on a roof. The weak point shows: the ladder runs outside the facade and never clearly meets a boardwalk.' },
+    ],
+    brief: ['Decorations are trophies, Prestige rewards for now (pt 830), drawn in the sprite finish so they read as placed pieces (pt 1804)', 'The player slides ladders along a floor (pt 1226); every ladder joins two storeys that exist', 'Mixed company, same buildings and people as round 8 C; the Gate shows the road winding away through its open arch (pt 1818)', 'A, B and C are my three ways to pick or mix'],
+    ask: ['Ladders: upright through a hatch (A), stair flights (B), or on the outside piers (C)?', 'Trophies: small on the boardwalks (A), tall at the bays\' edges (B), or big in the yard and on roofs (C), or a mix?'],
+  },
+  {
+    id: 'pano-1', name: 'Panorama',
+    pics: [
+      { f: 'P1', t: 'Hills, summer', q: 'Asked for: the whole fort (five uneven columns, basements cut into the earth) with its land behind in three distances: fields, wooded hills, far mountains. Drawn: ladders only below ground; in the top basement the model added a merc with a whip over three kneeling captives (all checked adult).' },
+      { f: 'P2', t: 'Hills, winter', q: 'Asked for: the same land under snow, snow on the roofs and ledges, the open rooms glowing warm. Drawn: snow stays outside the rooms; again ladders only below ground.' },
+      { f: 'P3', t: 'Desert, summer', q: 'Asked for: a desert base: scrub and palms, red-rock mesas, far dunes; the same fort, sun-bleached. Drawn: ladders inside the rooms on every storey; the one-storey shed\'s ladder runs up into its ceiling.' },
+    ],
+    brief: ['One painted land per biome (13) in four seasons; the sky and the weather are drawn in code (D-1200, D-1206)', 'The land sits behind the fort; below the ground line the earth is a cross-section with the basements dug in', 'The road comes from the land behind through the Gate\'s open arch, never along the side (pt 1818)'],
+    ask: ['Does the land behind read well around an uneven fort?', 'Is the earth cross-section below the right way to show basements?', 'Do the seasons and the biome change enough?'],
+  },
 ];
 const $ = id => document.getElementById(id);
 const tabs = $('tabs'), host = $('rounds');
