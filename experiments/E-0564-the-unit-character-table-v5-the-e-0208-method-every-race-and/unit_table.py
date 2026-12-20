@@ -528,11 +528,43 @@ def lean(folder, want):
              'In the right column: four portraits of the same character, stacked top to bottom, each FILLING the entire square it occupies. Close-ups of the head and shoulders. Only the background behind the four portraits is transparent (real alpha). The entire painted scene on the left stays fully opaque to every edge. A thin horizontal cyan line separates each square from the next. Top to bottom: '
              + '; '.join(f.strip().rstrip('.') for f in x['faces']) + '.\n'); p = fem(p) + style + '\n'
         open(f'{O}/prompts/{x["id"]}.txt', 'w').write(p); bad = re.findall(r'\b(petite|child\w*|teen\w*|slave|latex|denim)\b', p, re.I); print(x['id'], len(p.split()), 'words', bad or '', '\n  ', x['pose'], '\n  ', x['place'], '|', x['faces'])
+def rebalance(kind='merc'):
+    """a finished table that drifted from the guide (southerner-woman, 2026-12-20): one Opus medium call reads the whole table against the guide and picks the fewest looks to change in body, clothing family or dress culture; then one Opus medium call a batch writes those looks again, the same person"""
+    R = rows(); M = [x for x in R if x['kind'] == kind]; n = len(M); q = Q[T]; by = {x['id']: x for x in R}
+    want = {'body': counts(q['body'], n), 'clothingFamily': counts({k: v for k, v in q['clothing'].items() if v}, sum(1 for x in M if x['clothingFamily']))}
+    if HUM and kind == 'merc': own = round(.55 * n); want['dress'] = {B.OWN[RACE]: own} | {c: round((n - own) / 8) for c in B.CULTURES if c != B.OWN[RACE]}
+    now = {f: dict(Counter(x.get(f) or 'rags' for x in M)) for f in want}
+    gap = '\n'.join(f'{f}: ' + ', '.join(f'{k} {now[f].get(k, 0)} (guide {v})' for k, v in w.items()) for f, w in want.items())
+    msg = ('THE TABLE:\n' + '\n'.join(f'{x["id"]} | {x["archetypeFamily"]} | {x["twist"]} | {x["body"]} | {x["clothingFamily"] or "rags"} | ' + (f'{x.get("dress")} dress | ' if 'dress' in want else '') + x['clothes'][:150] for x in M)
+           + f'\n\nTHE COUNTS NOW, AND THE GUIDE:\n{gap}\n\nThis table drifted from the guide. Pick the fewest looks to change so that every count comes within about 2 of its guide. Change a look only where the new body, clothing family' + (' or dress culture (a traveller, an exile or a fashion; the face stays of her own people)' if 'dress' in want else '') + ' suits the person; keep each job varied. '
+           'Reply with one JSON object per look to change, each on ONE line: {"id", and only the fields that change of "body", "clothingFamily"' + (', "dress"' if 'dress' in want else '') + '}. Then one last line: END')
+    def plan():
+        txt, tok = ask(system(kind), msg, effort='medium'); assert 'END' in txt[-200:], 'no END'; r = [x for x in P_lines(txt) if x.get('id') in by and by[x['id']]['kind'] == kind]; assert r; return r
+    C = tries(plan, f'rebalance plan {kind}'); json.dump(C, open(f'{D}/rebalance-{kind}.json', 'w'), indent=1, ensure_ascii=False); print(len(C), 'looks to change', flush=True)
+    after = {f: Counter(x.get(f) or 'rags' for x in M) for f in want}
+    for c in C:
+        for f in want:
+            if f in c: after[f][by[c['id']].get(f) or 'rags'] -= 1; after[f][c[f]] += 1
+    print('after the plan:', {f: dict(v) for f, v in after.items()}, flush=True)
+    F = ('body', 'bodyText', 'clothingFamily', 'clothingSubtype', 'clothes', 'lowerGarment', 'palette', 'dress', 'restraint', 'keepsake')
+    def batch(b):
+        m = ('EVERY OUTFIT OF THE TABLE:\n' + '\n'.join(f'{x["id"]} | {x["body"]} | {x["clothingFamily"] or "rags"} | {x["clothes"]}' for x in R if x['kind'] == kind)
+             + '\n\nTHESE LOOKS CHANGE ONLY WHERE SAID: the same person, name, archetype, face, kit and colour scheme. A new body means a new "bodyText" for it; a new clothing family or dress culture means new "clothes" and "clothingSubtype" in it, a main garment and silhouette nobody else in the table has; keep the scheme\'s colours (rename them if you like).\n'
+             + '\n'.join(json.dumps(by[c['id']], ensure_ascii=False) + '\n  change to: ' + json.dumps({k: v for k, v in c.items() if k != 'id'}, ensure_ascii=False) for c in b)
+             + '\n\nReply with one JSON object per look, each on ONE line: {"id", "body", "bodyText", "clothingFamily", "clothingSubtype", "clothes", "palette"' + (', "dress"' if 'dress' in want else '') + (', "lowerGarment" (its words exactly as in "clothes")' if GEN == 'man' else '') + '}.')
+        def go(): r = P.lastjson(ask(system(kind), m, effort='medium')[0], len(b)); assert {x['id'] for x in r} == {c['id'] for c in b}; return r
+        return tries(go, f'rebalance {len(b)}')
+    B_ = [C[i:i + 15] for i in range(0, len(C), 15)]
+    with cf.ThreadPoolExecutor(5) as ex: out = [x for r in ex.map(batch, B_) for x in r]
+    for x in out:
+        c = next(c for c in C if c['id'] == x['id']); x.update({k: v for k, v in c.items() if k != 'id'}); by[x['id']].update({k: x[k] for k in F if k in x and (k in by[x['id']] or k in c)}); print(x['id'], '|', x.get('body'), '|', x.get('dress'), '|', x['clothes'][:120])
+    save(R)
 if __name__ == '__main__':
     a = sys.argv[3:]; c = sys.argv[1]; sys.excepthook = lambda t, e, b: print('dry run, prompt in', os.environ['DRY']) if t is Dry else sys.__excepthook__(t, e, b)
     if c == 'write': lanes = int(a[-1]) if a and a[-1].isdigit() else 3; write([x for x in a if not x.isdigit() and x != 'all'], lanes)
     elif c == 'pics': pics(a)
     elif c == 'redo': redo(a)
     elif c == 'lean': lean(a[0], a[1:])
+    elif c == 'rebalance': rebalance(*a)
     elif c == 'plain': new = {x['id']: x for x in plain(set(a))}; save([new.get(x['id'], x) for x in rows()])
-    else: {'draft': draft, 'review': review, 'outfits': outfits, 'finish': finish, 'tidy': tidy, 'hair': hairs, 'tune': tune, 'audit': audit, 'recolour': recolour, 'mend': mend, 'marks': marks, 'check': check}[c]()
+    else: {'draft': draft, 'review': review, 'outfits': outfits, 'finish': finish, 'tidy': tidy, 'hair': hairs, 'tune': tune, 'audit': audit, 'recolour': recolour, 'mend': mend, 'marks': marks, 'check': check, 'rebalance': rebalance}[c]()
