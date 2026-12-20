@@ -176,10 +176,6 @@
       "label": "音楽：ユーフルカ / YouFulca",
       "url": "https://youfulca.com/"
     },
-    "nightm4re": {
-      "label": "nightm4re",
-      "url": "https://opengameart.org/users/nightm4re"
-    },
     "Tausdei": {
       "label": "Tausdei Music",
       "url": "https://opengameart.org/users/tausdei"
@@ -9942,18 +9938,6 @@
       "loop_start_seconds": 5.875,
       "terrain": "wilderness",
       "credit_note": "Edited to 1.5–25 s."
-    },
-    {
-      "id": "victory-mountains-frozen-north-nightm4re-viking-march",
-      "title": "Viking March",
-      "artist": "nightm4re",
-      "license": "CC0 1.0",
-      "source": "https://opengameart.org/content/viking-march",
-      "download": "https://opengameart.org/sites/default/files/viking-march.ogg",
-      "source_sha256": "275f8928ac84ee4edf6fad9b92ed7123f9070d6966818109d20dc51a581ff35a",
-      "clip_seconds": 41.1313,
-      "loop_start_seconds": 10.2828,
-      "terrain": "mountains-frozen-north"
     },
     {
       "id": "victory-mountains-frozen-north-tausdei-varyag-war-drum",
