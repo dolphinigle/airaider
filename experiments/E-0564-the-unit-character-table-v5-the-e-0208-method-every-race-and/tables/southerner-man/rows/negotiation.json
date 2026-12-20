@@ -1,0 +1,203 @@
+[
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-1",
+  "name": "Desert carpet trader",
+  "archetypeFamily": "sly rogue",
+  "twist": "A quick-witted Desert carpet trader who smiles, pours tea and always sells you the bigger one.",
+  "personality": "quick-witted, charming, persuasive, playful",
+  "expression": "a laughing, knowing smile",
+  "face": "a Desert face with tanned skin, a high-bridged nose, sharp cheekbones and dark arched brows; black chin-length curled hair; a thin neat beard along the jaw; laughing amber eyes; small gold hoops in both ears",
+  "body": "hunk",
+  "bodyText": "a broad, firm tanned chest and flat stomach, strong tanned arms",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-necked sherwani",
+  "clothes": "a fitted carpet-crimson brocade sherwani coat to the knee, buttoned only from the waist down and open above over his bare chest, narrow saffron-cream gathered trousers, ink-teal pointed slippers",
+  "palette": [
+   [
+    "carpet crimson",
+    "#a81e36"
+   ],
+   [
+    "saffron cream",
+    "#f6dd9f"
+   ],
+   [
+    "ink teal",
+    "#0e4a54"
+   ]
+  ],
+  "kit": "a tightly rolled patterned carpet and a small brass tray of tea glasses",
+  "variant": "carpets and tea",
+  "work": "Negotiation: trader at the trading post",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-2",
+  "name": "Indian grain merchant",
+  "archetypeFamily": "daddy",
+  "twist": "A generous Indian grain merchant who treats every young trader to lunch and honest advice.",
+  "personality": "generous, warm, honest, fatherly",
+  "expression": "a twinkling, encouraging smile",
+  "face": "an Indian face with warm brown skin, a broad straight nose, full cheeks and deep laugh lines; black hair streaked with grey combed back; a grand curled moustache; twinkling brown eyes",
+  "body": "musclegut",
+  "bodyText": "big brown arms and shoulders, a thick chest and a big round belly",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long coat",
+  "clothes": "a long basmati-cream tunic-coat buttoned to the throat with paprika piping, a wide leaf-green shawl over both shoulders, loose gathered cream trousers, paprika leather slippers",
+  "palette": [
+   [
+    "basmati cream",
+    "#f4ead0"
+   ],
+   [
+    "paprika",
+    "#b8431f"
+   ],
+   [
+    "leaf green",
+    "#4d8a3c"
+   ]
+  ],
+  "kit": "a brass grain scoop, a stack of nested brass measuring bowls and a cloth-bound ledger",
+  "variant": "grain measures",
+  "work": "Negotiation: grain broker at the trading post",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-3",
+  "name": "Mediterranean coral prince",
+  "archetypeFamily": "aloof prince",
+  "twist": "A distant Mediterranean island prince who trades in coral and ends bad offers with silence.",
+  "personality": "aloof, proud, composed, discerning",
+  "expression": "cool, half-lidded and unimpressed",
+  "face": "a Mediterranean face with light olive skin, a straight Greek nose, high fine cheekbones and a narrow jaw; long straight dark violet-black hair to the shoulder blades; clean-shaven; cold grey-blue eyes under level brows",
+  "body": "lean",
+  "bodyText": "a long, lean light olive build, slim corded arms and a narrow waist",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "robe",
+  "clothes": "a floor-length patina-green robe with a tall stiff collar and a wide old-bronze hem, a long red-coral stole stitched with a fine scale pattern hanging to the knees, bronze cuffs at the wrists",
+  "palette": [
+   [
+    "red coral",
+    "#e2574c"
+   ],
+   [
+    "patina green",
+    "#5c8f83"
+   ],
+   [
+    "old bronze",
+    "#8c6a35"
+   ]
+  ],
+  "kit": "a small bronze-bound coral casket and a carved branch of red coral",
+  "variant": "coral casket",
+  "work": "Negotiation: broker of rare goods at the trading post",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-4",
+  "name": "Tribal salt trader",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Tribal salt trader who lays down his price in shells and waits without moving.",
+  "personality": "silent, patient, steady, immovable",
+  "expression": "unblinking and calm",
+  "face": "a Tribal face with deep brown skin, a broad soft nose, a heavy brow and a strong square jaw; black hair in a close crop with razor-cut lines over the temples; clean-shaven; unblinking dark brown eyes",
+  "body": "bara",
+  "bodyText": "a massive deep brown chest, sculpted abs and thick, heavy arms",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a skirt",
+  "clothes": "a broad band of strung shell-pink cowries crossing the bare chest, bare belly, a knee-length tide-turquoise and burnt-clay striped waistcloth wrapped at the hips, cowrie anklets",
+  "palette": [
+   [
+    "tide turquoise",
+    "#2fa7a0"
+   ],
+   [
+    "burnt clay",
+    "#8e3b1f"
+   ],
+   [
+    "shell pink",
+    "#f3c6b5"
+   ]
+  ],
+  "kit": "long strings of cowrie shells and two bound bars of grey rock salt",
+  "variant": "shells and salt",
+  "work": "Negotiation: salt trader at the trading post",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-5",
+  "name": "Island pearl seller",
+  "archetypeFamily": "showman",
+  "twist": "A booming Beach pearl seller who turns every auction into a party and knows all the bidders.",
+  "personality": "booming, festive, sociable, sharp-eyed",
+  "expression": "a huge gleaming grin",
+  "face": "a Polynesian islander face with sun-tanned skin, a broad nose, wide high cheekbones and a big square jaw; long loose copper-brown waves past the shoulders; clean-shaven; gleaming hazel eyes; pearl studs in both ears",
+  "body": "bara",
+  "bodyText": "a huge tanned chest, sculpted abs, broad tanned shoulders and thick arms",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a short sunset-coral silk jacket patterned with royal-purple waves, worn open over a bare chest, a strand-of-pearls belt with nothing hanging from it, tight pearl-white knee breeches, bare feet",
+  "palette": [
+   [
+    "sunset coral",
+    "#ff8360"
+   ],
+   [
+    "pearl",
+    "#f3eef4"
+   ],
+   [
+    "royal purple",
+    "#6a2c91"
+   ]
+  ],
+  "kit": "a shallow wooden tray of pearls on purple cloth and a spiral conch-shell horn",
+  "variant": "pearls and conch",
+  "work": "Negotiation: auctioneer at the trading post",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "catfolk",
+  "lowerGarment": "tight pearl-white knee breeches"
+ }
+]

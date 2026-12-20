@@ -1,0 +1,243 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-1",
+  "name": "Desert caravan fire-keeper thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "A frightening Desert flame mage who growls at everyone and shares his bread with the weak.",
+  "personality": "gruff, intimidating, secretly kind, protective",
+  "expression": "a deep scowling glare",
+  "face": "a Desert face, warm brown skin, a shaved head, a heavy brow, a broad hooked nose, deep-set glaring dark eyes, a long black beard in two braids",
+  "body": "musclegut",
+  "bodyText": "big muscular arms and broad chest over a heavy round belly, warm brown skin dusted with ash",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "scorched short dark-brown hide breeches, fitted, a plain cord belt with nothing hanging from it, bare ash-dusted chest and belly",
+  "palette": [
+   [
+    "scorched hide",
+    "#5e4433"
+   ],
+   [
+    "ash",
+    "#8c8984"
+   ],
+   [
+    "ember",
+    "#c4612f"
+   ]
+  ],
+  "kit": "a small brass fire bowl holding a low ember-orange flame",
+  "variant": "flame bowl",
+  "work": "Magic: gladiator, fighting for show in the arena",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Menacing",
+  "before": "A fire-keeper who guarded a caravan's night camps",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "Rough dark iron cuffs on his left wrist and his right wrist are chained up close to a riveted iron collar, its front smooth and plain all the way round, the short chains drawn taut across his heavy chest.",
+  "jobPiece": "small brass fire bowl",
+  "keepsake": "",
+  "lowerGarment": "scorched short dark-brown hide breeches"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-2",
+  "name": "Island lagoon-diver thrall",
+  "archetypeFamily": "genki",
+  "twist": "A bubbly Beach water mage who splashes the arena and laughs whenever he wins.",
+  "personality": "bubbly, loud, tireless, warm",
+  "expression": "a wide sparkling grin",
+  "face": "an Island face, rich brown skin, spiky short black curls, a broad soft nose, wide cheekbones, a big open smile, sparkling brown eyes",
+  "body": "bara",
+  "bodyText": "sculpted bara build, deep chest, broad shoulders, hard defined abs, rich brown skin",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "wrestling trunks",
+  "clothes": "sun-faded lemon wave-print wrestling trunks, scuffed and patched at one hip, frayed rope anklets, bare chest",
+  "palette": [
+   [
+    "faded lemon",
+    "#d3c15e"
+   ],
+   [
+    "wave blue",
+    "#5c88a8"
+   ],
+   [
+    "rope",
+    "#a68f66"
+   ]
+  ],
+  "kit": "a round gourd of seawater, a ribbon of bright blue water curling up from its mouth",
+  "variant": "seawater gourd",
+  "work": "Magic: gladiator, fighting for show in the arena",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Cheerful survivor",
+  "before": "A lagoon diver who called the tides for fun",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A pair of rough dark iron ankle irons, one round his left ankle and one round his right, no chain.",
+  "jobPiece": "gourd of seawater",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-3",
+  "name": "Tribal rain-caller thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A scornful Tribal lightning mage who mocks the arena lords and shields weaker fighters.",
+  "personality": "sarcastic, weary, sharp-witted, protective",
+  "expression": "a dry, tired smirk",
+  "face": "a Tribal face, deep brown skin, short dark locs to the ears, high wide cheekbones, a strong straight nose, sharp narrowed dark eyes, a dry half-smile",
+  "body": "bara",
+  "bodyText": "sculpted bara build, thick shoulders and forearms, deep brown skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "long storm-grey bark-cloth robe to the ankles, frayed sleeves to the elbow, a plain cord belt, open a hand's width at the throat",
+  "palette": [
+   [
+    "storm grey",
+    "#6f737a"
+   ],
+   [
+    "bark",
+    "#846a50"
+   ],
+   [
+    "dull violet",
+    "#6b5a7d"
+   ]
+  ],
+  "kit": "a carved wooden rain stick crackling with small blue-white sparks",
+  "variant": "lightning rain stick",
+  "work": "Magic: gladiator, fighting for show in the arena",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Resigned",
+  "before": "A rain caller who scolded his own chiefs",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "His wrists are locked in rough dark iron manacles, the left cuff and the right cuff joined by a short chain.",
+  "jobPiece": "carved rain stick",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-4",
+  "name": "Indian court illusionist thrall",
+  "archetypeFamily": "showman",
+  "twist": "A theatrical Indian illusionist of coloured fire who bows deeply after every spell.",
+  "personality": "theatrical, vain, warm, expressive",
+  "expression": "a grand delighted smile",
+  "face": "an Indian face, fair skin, long glossy black hair worn loose, a waxed curled moustache, an aquiline nose, arched brows, bright kohl-lined dark eyes",
+  "body": "hunk",
+  "bodyText": "tall hunk build, broad shoulders, a firm chest, fair skin",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "costume",
+  "clothingSubtype": "stage magician",
+  "clothes": "faded crimson knee-length stage magician's coat with a high sherwani collar and peeling gold star appliqués, unbuttoned over a fitted cream under-shirt, slim midnight-blue trousers",
+  "palette": [
+   [
+    "faded crimson",
+    "#9e3c42"
+   ],
+   [
+    "peeling gold",
+    "#b8963e"
+   ],
+   [
+    "midnight",
+    "#2e3350"
+   ]
+  ],
+  "kit": "a brass stage lamp giving off small flames of rose, green and violet fire",
+  "variant": "coloured-fire lamp",
+  "work": "Magic: gladiator, fighting for show in the arena",
+  "heritage": "indian",
+  "skin": "fair",
+  "dress": "southern",
+  "disposition": "Dramatic",
+  "before": "A travelling illusionist who played a prince's court",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin red cord tied round his right wrist.",
+  "jobPiece": "brass stage lamp",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-5",
+  "name": "Mediterranean harbour ice-maker thrall",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A disciplined Mediterranean ice mage who drills each spell until it is flawless.",
+  "personality": "disciplined, precise, diligent, stern",
+  "expression": "a focused, serious look",
+  "face": "a Mediterranean face, light olive skin, neat short dark hair combed precisely, clean-shaven, a straight high-bridged nose, a firm square jaw, precise grey eyes",
+  "body": "hunk",
+  "bodyText": "trim hunk build, broad shoulders, strong arms, light olive skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "frost-grey linen tunic folded flat and wrapped snug, corded at the waist, sleeves bound at the forearms, narrow dark slate trousers",
+  "palette": [
+   [
+    "frost grey",
+    "#a7adb0"
+   ],
+   [
+    "dark slate",
+    "#3c4047"
+   ],
+   [
+    "ice blue",
+    "#8fb3c7"
+   ]
+  ],
+  "kit": "a clear crystal focus with a faint ice-blue frost glowing inside it",
+  "variant": "crystal focus",
+  "work": "Magic: gladiator, fighting for show in the arena",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Earnest worker",
+  "before": "A harbour ice-maker who froze fish for markets",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "clear crystal focus",
+  "keepsake": ""
+ }
+]

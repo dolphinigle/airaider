@@ -1,0 +1,284 @@
+[
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-1",
+  "name": "Desert one-eyed cell guard",
+  "archetypeFamily": "scary softie",
+  "twist": "A feared one-eyed Desert guard whose gentleness shows in how carefully he handles wounded captives.",
+  "personality": "gruff, gentle, watchful, protective",
+  "expression": "a hard one-eyed glare with a softness at the mouth",
+  "face": "a Desert face with deep brown skin, a strong hooked nose, heavy straight brows and high hard cheekbones; black hair shaved at the sides with a short top, a full thick black beard; one dark brown eye, the left eye scarred shut by a pale healed slash",
+  "body": "bara",
+  "bodyText": "massive sculpted bara build, deep brown arms thick with muscle, broad brown shoulders and chest",
+  "mark": "eye: left eye scarred shut",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "sleeveless lamellar",
+  "clothes": "dark gunmetal-brown lamellar vest laced at the sides, bare muscled arms, a short iron chain collar, thick sand-coloured trousers gathered at the ankle, a wide blood-orange waist sash",
+  "palette": [
+   [
+    "gunmetal brown",
+    "#4b4540"
+   ],
+   [
+    "blood orange",
+    "#d9481c"
+   ],
+   [
+    "sand",
+    "#dcc08d"
+   ]
+  ],
+  "kit": "long iron-bound wooden quarterstaff and a ring of brass cell keys",
+  "variant": "quarterstaff and keys",
+  "work": "Intimidation: thrall master, guarding and tending the captives in the holding cells",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-2",
+  "name": "Mediterranean gold-toothed pit trainer",
+  "archetypeFamily": "bad boy",
+  "twist": "A swaggering Mediterranean pit trainer who breaks in bullies and grins with his gold tooth.",
+  "personality": "cocky, brash, fearless, fair to the weak",
+  "expression": "a wide crooked grin flashing a gold tooth",
+  "face": "a Mediterranean face with light olive skin, a straight Roman nose, a sharp square jaw and dark heavy-lashed eyes; black curls greased back from the brow, dark stubble; cocky dark brown eyes; small gold rings in both ears; a gold upper canine tooth",
+  "body": "hunk",
+  "bodyText": "toned hunk build, light olive chest and abs bared by the open shirt, strong olive arms",
+  "mark": "fang or ear: gold canine tooth",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, sleeveless",
+  "clothes": "sleeveless crow-black shirt open to the navel over a bare chest, a knotted carnival-red sash at the waist, tight black trousers, brass-buckled black boots",
+  "palette": [
+   [
+    "crow black",
+    "#202024"
+   ],
+   [
+    "carnival red",
+    "#d4213d"
+   ],
+   [
+    "brass yellow",
+    "#d8ab35"
+   ]
+  ],
+  "kit": "rattan training cane and leather knuckle wraps",
+  "variant": "cane and knuckle wraps",
+  "work": "Intimidation: Training Pit trainer, breaking in new fighters",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-3",
+  "name": "Tribal yawning jailer",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A bored Tribal jailer who has heard every threat before and answers with a long yawn.",
+  "personality": "unimpressed, lazy, dry, unshakeable",
+  "expression": "heavy-lidded and bored, mid-yawn",
+  "face": "a Tribal face with deep brown skin, a broad soft nose, full lips and a wide strong jaw; receding short black curls, a thick black beard; half-closed brown eyes under low brows",
+  "body": "musclegut",
+  "bodyText": "big musclegut build, a round hard deep brown belly under a broad brown chest, thick heavy arms",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with breeches, rope collar",
+  "clothes": "thick braided rope collar over a bare chest and round belly, snug knee-short jailer-blue breeches, a plain moss-green cord belt with nothing hanging from it, brick-pink braided anklets",
+  "palette": [
+   [
+    "dry moss",
+    "#a8a23a"
+   ],
+   [
+    "jailer blue",
+    "#4b6ea8"
+   ],
+   [
+    "brick pink",
+    "#c98a7c"
+   ]
+  ],
+  "kit": "carved hardwood three-legged stool and a heavy iron padlock chain",
+  "variant": "stool and padlock chain",
+  "work": "Intimidation: thrall master, keeping the cells and their locks",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "lowerGarment": "snug knee-short jailer-blue breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-4",
+  "name": "Indian wrestling-pit master",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned Indian wrestling-pit master who shouts at novices all day and quietly praises their courage.",
+  "personality": "loud, stern, experienced, secretly proud",
+  "expression": "a stern bark with a hidden half-smile",
+  "face": "an Indian face with warm brown skin, a strong aquiline nose, deep-set eyes and weathered lines at the brow; steel-grey hair in a short crop, a thick curled grey moustache; stern black eyes",
+  "body": "mature",
+  "bodyText": "mature wrestler's build, thick brown neck and forearms, a broad solid chest under the fitted shirt",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted training shirt",
+  "clothes": "close white cotton training shirt fitted over a broad chest, a broad pit-orange cloth belt wound twice at the waist, fitted earth-red trousers tucked into wrapped shins",
+  "palette": [
+   [
+    "pit orange",
+    "#e67e22"
+   ],
+   [
+    "cotton white",
+    "#f5f1e6"
+   ],
+   [
+    "earth red",
+    "#7d3424"
+   ]
+  ],
+  "kit": "a pair of heavy wooden swinging clubs",
+  "variant": "wooden swinging clubs",
+  "work": "Intimidation: Training Pit trainer, drilling novice wrestlers",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-5",
+  "name": "Island harbour warden",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A rigid Beach harbour warden who keeps every cell spotless and repeats an order only once.",
+  "personality": "rigid, precise, cold, dutiful",
+  "expression": "a severe level stare, mouth set flat",
+  "face": "a Polynesian islander face with sun-tanned skin, high wide cheekbones, a broad straight nose and a firm clean-shaven jaw; sleek black hair pulled into a low ponytail; severe pale brown eyes under straight brows",
+  "body": "hunk",
+  "bodyText": "tall toned hunk build, tanned neck and hands, broad shoulders filling the coat",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted officer coat, eastern cut",
+  "clothes": "belted wisteria-grey officer's coat with an eastern crossover front and high stand collar, crab-red cuffs, deep-teal trousers, polished black high boots",
+  "palette": [
+   [
+    "wisteria grey",
+    "#8d8bb0"
+   ],
+   [
+    "crab red",
+    "#b8392e"
+   ],
+   [
+    "deep teal",
+    "#0f4a4f"
+   ]
+  ],
+  "kit": "short black lacquered rod and polished iron manacles",
+  "variant": "rod and manacles",
+  "work": "Intimidation: thrall master, running the harbour cells",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-6",
+  "name": "Mediterranean fisherman guard",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A kindly Mediterranean fisherman, pressed into guard duty, who looks huge and hates frightening people.",
+  "personality": "kind, shy, anxious, steady",
+  "expression": "worried brows over an apologetic smile",
+  "face": "a Mediterranean face with sea-weathered olive skin, a broad nose, round full cheeks and crow's feet; tousled dark brown curls, a big bushy beard; worried warm brown eyes",
+  "body": "bear",
+  "bodyText": "huge bear build, a broad olive chest and soft strong belly, heavy olive arms",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with sea boots",
+  "clothes": "bare broad chest, tight faded-blue canvas sea trousers tucked into tall rope-beige oiled sea boots, a wide plain leather belt with nothing hanging from it, a mussel-purple knitted sailor's cap",
+  "palette": [
+   [
+    "faded denim",
+    "#5f7fa6"
+   ],
+   [
+    "rope beige",
+    "#d8c49d"
+   ],
+   [
+    "mussel purple",
+    "#40325a"
+   ]
+  ],
+  "kit": "weighted fisherman's throw net and a wooden oar",
+  "variant": "throw net and oar",
+  "work": "Intimidation: thrall master, watching the night cells",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "lowerGarment": "tight faded-blue canvas sea trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-7",
+  "name": "Desert keeper of cells",
+  "archetypeFamily": "ancient sage",
+  "twist": "A serene Desert keeper of cells whose quiet riddles calm even the angriest new captive.",
+  "personality": "serene, wise, patient, mysterious",
+  "expression": "a calm knowing half-smile",
+  "face": "a Desert face with fair sun-kissed skin, a long elegant nose, almond eyes and fine high cheekbones in an ageless smooth face; long straight white hair tied low at the nape; luminous ageless gold eyes",
+  "body": "hunk",
+  "bodyText": "tall toned hunk build under the robe, fair smooth neck and forearms",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "layered robe",
+  "clothes": "long moon-silver layered robe falling to the ankles, a wide moss-green sash embroidered with silver leaves, a dusk-blue inner layer showing at the collar and long sleeves",
+  "palette": [
+   [
+    "moon silver",
+    "#c9cfd8"
+   ],
+   [
+    "moss",
+    "#66753f"
+   ],
+   [
+    "dusk blue",
+    "#3b4a70"
+   ]
+  ],
+  "kit": "brass oil lamp on a chain and a string of carved bone counting tiles",
+  "variant": "lamp and counting tiles",
+  "work": "Intimidation: thrall master, settling new captives in the cells",
+  "heritage": "desert",
+  "skin": "fair",
+  "dress": "elven"
+ }
+]

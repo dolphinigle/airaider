@@ -1,0 +1,163 @@
+[
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-1",
+  "name": "Indian-style flamberge duellist",
+  "archetypeFamily": "narcissist",
+  "twist": "A gorgeous, vain Indian swordsman who fights beautifully with a long flamberge and loves being watched.",
+  "personality": "vain, graceful, languid, charming, self-assured",
+  "expression": "a slow, pleased half-smile under lowered lashes",
+  "face": "An Indian face with fair warm skin, long almond eyes lined in kohl, languid gold irises, a straight fine nose, full lips and smooth high cheekbones; glossy dark wine-red hair in a high ponytail falling past the shoulders; gold hoops in both ears",
+  "body": "slender",
+  "bodyText": "slender and long-limbed, fair warm skin on a smooth bare shoulder and arm, a narrow waist, light defined muscle",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shouldered drape",
+  "clothes": "a blush-rose silk tunic draped over the left shoulder only, the right shoulder, arm and side of the chest bare, cinched by a wide gold belt, slit at the side to mid-thigh over fitted pearl-grey silk trousers, a royal-teal border along the hem, soft gold-trimmed slippers",
+  "palette": [
+   [
+    "blush rose",
+    "#f7bcc8"
+   ],
+   [
+    "pearl grey",
+    "#dcdce4"
+   ],
+   [
+    "royal teal",
+    "#05595b"
+   ]
+  ],
+  "kit": "a long slender two-handed flamberge with a gilded wavy blade and a teal-wrapped hilt",
+  "variant": "gilded wavy flamberge",
+  "work": "Roguery: Salon courtier who charms and flatters the guests",
+  "heritage": "indian",
+  "skin": "fair",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-2",
+  "name": "Mediterranean longsword drill master",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A demanding Mediterranean sword master who counts each step aloud and despises a wasted cut.",
+  "personality": "exacting, severe, disciplined, proud",
+  "expression": "a cool, narrowed critical stare",
+  "face": "A Mediterranean face with light olive skin, a high-bridged nose, hollow cheeks, deep-set critical hazel eyes under straight dark brows, a thin black pencil moustache and a clean sharp jaw; black hair cut short in a severe side part",
+  "body": "lean",
+  "bodyText": "lean and wiry, bare light olive arms with long corded forearms, a flat hard stomach under the jerkin",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide",
+  "clothes": "a sleeveless ink-black hide jerkin laced close up the front to a high collar, cut tight to the ribs, bone-white cord wound several times round the waist, fitted oxblood wool breeches tucked into tall black boots, the arms bare",
+  "palette": [
+   [
+    "ink",
+    "#14151c"
+   ],
+   [
+    "bone white",
+    "#f2ecdd"
+   ],
+   [
+    "oxblood",
+    "#7a1b1f"
+   ]
+  ],
+  "kit": "a straight long two-handed sword with a plain steel cross-guard and an oxblood leather grip",
+  "variant": "straight longsword",
+  "work": "Artistry: performs exact sword-form exhibitions at the camp's feasts",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-3",
+  "name": "Desert glaive sellsword",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A languid, amused Desert blade for hire who wields a long glaive softly and smiles at prices.",
+  "personality": "cold, amused, unhurried, mercenary",
+  "expression": "a lazy, knowing smile that does not reach the eyes",
+  "face": "A Desert face with tanned skin, a strong aquiline nose, heavy-lidded amused grey eyes, sharp cheekbones and a square jaw with short dark stubble; long ash-brown hair tied low at the nape, loose strands at the temples",
+  "body": "hunk",
+  "bodyText": "tall and hunky, broad tanned chest and shoulders, defined abs, strong arms",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "charcoal ash-grey cloth wraps bound close around the forearms, waist and legs, a dull crimson sash knotted at the hip, one dune-brown leather strap across the otherwise bare chest and shoulders, soft wrapped boots",
+  "palette": [
+   [
+    "dune shadow",
+    "#a08a6f"
+   ],
+   [
+    "ash grey",
+    "#58595c"
+   ],
+   [
+    "dull crimson",
+    "#8a2f35"
+   ]
+  ],
+  "kit": "a long narrow glaive with a slim curved head and a dull crimson cord bound below the blade",
+  "variant": "narrow-headed glaive",
+  "work": "Negotiation: broker who sets the company's hiring contracts",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-4",
+  "name": "Island tide-blade duellist",
+  "archetypeFamily": "bad boy",
+  "twist": "A cocky Beach duellist who spins a long curved island blade and winks at furious opponents.",
+  "personality": "cocky, reckless, teasing, rebellious",
+  "expression": "a crooked grin and a wink",
+  "face": "A Polynesian islander face with tanned skin, a broad soft nose, high wide cheekbones, teasing brown eyes and a crooked grin; a messy bleached-blond undercut with dark roots showing; several small iron rings in both ears",
+  "body": "hunk",
+  "bodyText": "hunky, broad tanned chest and shoulders, tight abs, thick strong thighs",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with trousers",
+  "clothes": "one iron-studded black leather strap over the left shoulder and across the bare chest, a plain iron-buckled belt with nothing hanging from it, ripped tight purple wool breeches torn at the knees, bare feet",
+  "palette": [
+   [
+    "bruise purple",
+    "#5b2a86"
+   ],
+   [
+    "acid lime",
+    "#b7e02d"
+   ],
+   [
+    "iron",
+    "#70757c"
+   ]
+  ],
+  "kit": "a long curved two-handed tide blade with a wave-curved edge and an acid-lime cord wound round the hilt",
+  "variant": "curved tide blade",
+  "work": "Crafting: twists coir rope in the work shed",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "orcish",
+  "lowerGarment": "ripped tight purple wool breeches torn at the knees"
+ }
+]

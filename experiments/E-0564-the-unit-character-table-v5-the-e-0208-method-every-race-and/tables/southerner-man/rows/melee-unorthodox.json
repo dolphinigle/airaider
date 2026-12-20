@@ -1,0 +1,163 @@
+[
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-1",
+  "name": "Desert well-chain penitent",
+  "archetypeFamily": "penitent",
+  "twist": "A remorseful Desert ex-raider who fights with a heavy iron well-chain and guards the roads he robbed.",
+  "personality": "remorseful, steady, protective, soft-spoken, stubborn",
+  "expression": "quiet, regretful gaze under a lowered brow",
+  "face": "a Desert face, warm brown skin, deep-set regretful brown eyes under heavy dark brows, a strong hooked nose, a wide square jaw, dark brown hair in a rough uneven crop, an untrimmed full dark beard",
+  "body": "bara",
+  "bodyText": "massive sculpted bara build, broad warm brown chest and shoulders, deep-cut abs, thick roped forearms",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "coarse undyed sackcloth robe fallen open and hanging from the waist, bare chest and shoulders, plain rope belt, loose faded-blue linen trousers, worn leather sandals",
+  "palette": [
+   [
+    "sackcloth",
+    "#a3927a"
+   ],
+   [
+    "chain iron",
+    "#4a5157"
+   ],
+   [
+    "faded blue",
+    "#7fa0bd"
+   ]
+  ],
+  "kit": "a long heavy iron well-chain ending in a battered iron bucket weight",
+  "variant": "well-chain flail",
+  "work": "Mining: hauling and breaking stone in the quarry",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-2",
+  "name": "Island outrigger-float brawler",
+  "archetypeFamily": "nice guy",
+  "twist": "A friendly Beach islander who fights with a heavy carved outrigger float and cheers his rivals on.",
+  "personality": "friendly, generous, sporting, easy-going, warm",
+  "expression": "broad open grin, kind crinkled eyes",
+  "face": "a Polynesian islander face, deep brown skin, warm friendly brown eyes, a broad soft nose, full round cheeks, a wide smiling mouth, black hair in short tight curls, a soft short black beard",
+  "body": "musclegut",
+  "bodyText": "big musclegut build, heavy rounded deep brown shoulders and arms, broad chest over a big firm round belly, thick strong legs",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped jersey with bare belly",
+  "clothes": "a cropped tangerine knit sailor's jersey with the sleeves cut off, ending above his round belly, bare belly, snug koa-brown canvas breeches rolled to the knee, a plain belt with nothing hanging from it, a teal-and-white shell bracelet, bare feet",
+  "palette": [
+   [
+    "tangerine",
+    "#ff9a3c"
+   ],
+   [
+    "wave teal",
+    "#27b3a7"
+   ],
+   [
+    "koa wood",
+    "#9a5a30"
+   ]
+  ],
+  "kit": "a heavy carved koa-wood outrigger float with teal wave carvings and a rope grip",
+  "variant": "outrigger float club",
+  "work": "Cooking: pit-roasting fish and taro for the mess hall",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern",
+  "lowerGarment": "snug koa-brown canvas breeches rolled to the knee"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-3",
+  "name": "Mediterranean rudder-swinging ferryman",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A weary Mediterranean gondolier type of ferryman who fights with a ship's rudder and sighs before each swing.",
+  "personality": "weary, dry, sardonic, dependable, unhurried",
+  "expression": "half-lidded, unimpressed look with a faint sigh",
+  "face": "a Mediterranean face, light olive skin, tired hazel eyes under heavy lids, a long straight Roman nose, hollowed cheeks, a droopy brown moustache, flat wavy brown hair falling to the jaw",
+  "body": "musclegut",
+  "bodyText": "solid musclegut build, thick light olive arms and shoulders, a broad chest over a round firm belly",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight jerkin over the belly",
+  "clothes": "close canal-navy wool jerkin with small leaf-shaped silver buttons, stretched snug across the chest and belly, mist-green and cream striped sleeves, snug navy trousers, low straw-coloured leather boots",
+  "palette": [
+   [
+    "canal navy",
+    "#25345a"
+   ],
+   [
+    "mist green",
+    "#a9c3b0"
+   ],
+   [
+    "old straw",
+    "#d2bd80"
+   ]
+  ],
+  "kit": "a broken wooden ship's rudder blade with a rusted iron tiller fitting",
+  "variant": "broken ship's rudder",
+  "work": "Negotiation: haggling river fares and cargo prices as the camp's trader",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-4",
+  "name": "Indian whip-sword barbarian",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A laughing Indian warrior who whirls a flexible whip-sword around himself and dares anyone closer.",
+  "personality": "fierce, boisterous, daring, proud, untamed",
+  "expression": "wide reckless laugh, eyes blazing",
+  "face": "an Indian face, rich brown skin, blazing dark brown eyes under thick brows, a strong high-bridged nose, high sharp cheekbones, a long loose black mane, a wild full black beard, gold hoops in pierced ears",
+  "body": "bara",
+  "bodyText": "powerful sculpted bara build, broad rich brown chest and shoulders, hard cut abs, thick muscular thighs",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "festival loincloth",
+  "clothes": "crimson festival loincloth wound tight at the hips, thick twisted smoke-brown rope belt, bare chest and legs, steel-grey wrist bands, bare feet",
+  "palette": [
+   [
+    "festival crimson",
+    "#cc1f36"
+   ],
+   [
+    "whip steel",
+    "#bfc7cc"
+   ],
+   [
+    "smoke brown",
+    "#54403a"
+   ]
+  ],
+  "kit": "a long coiling flexible steel whip-sword with a brass-guarded hilt",
+  "variant": "flexible whip-sword",
+  "work": "Intimidation: Training Pit trainer drilling new fighters",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "eastern"
+ }
+]

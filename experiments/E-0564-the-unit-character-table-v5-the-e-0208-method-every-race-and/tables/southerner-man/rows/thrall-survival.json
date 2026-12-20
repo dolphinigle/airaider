@@ -1,0 +1,244 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-1",
+  "name": "Tribal honey-hunter thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A patient Tribal honey hunter who climbs the tallest trees and accepts his lot without complaint.",
+  "personality": "patient, quiet, steady, accepting",
+  "expression": "calm, lowered gaze, mouth set",
+  "face": "a Tribal face, warm brown skin, short black twists, calm dark eyes under heavy straight brows, a broad soft nose, full lips, a strong square jaw",
+  "body": "bara",
+  "bodyText": "broad sculpted bara build, warm brown arms and thick forearms, sculpted abs under the tunic",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "covered",
+  "clothes": "long sleeveless bark-cloth tunic to the knees in bark brown, frayed hem, a coiled tan climbing rope belted at the waist, bare feet",
+  "palette": [
+   [
+    "bark cloth",
+    "#8f7152"
+   ],
+   [
+    "rope",
+    "#a8915f"
+   ],
+   [
+    "honey",
+    "#c5963c"
+   ]
+  ],
+  "kit": "a bark honey bucket with a lid, a lump of honeycomb inside",
+  "variant": "bark honey bucket",
+  "work": "Survival: gathering wild honey and beeswax from tall trees",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Resigned",
+  "before": "A forest honey hunter who climbed for his village",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A pair of rough dark iron ankle irons, one round each bare ankle, with no chain between them.",
+  "jobPiece": "bark honey bucket",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-2",
+  "name": "Indian river-fisherman thrall",
+  "archetypeFamily": "golden himbo",
+  "twist": "A sunny, simple Indian river fisherman who wades in happily and serves without a word.",
+  "personality": "sunny, simple, trusting, obedient",
+  "expression": "wide easy grin, bright eyes",
+  "face": "an Indian face, warm brown skin, tousled black hair, sunny dark eyes with long lashes, a straight nose, full smiling lips, dimpled cheeks",
+  "body": "bara",
+  "bodyText": "big sculpted bara build, broad brown chest and shoulders, deep-cut abs, thick strong thighs",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth",
+  "clothes": "bare chest and legs, a faded saffron fisherman's loincloth wrapped snug at the hips, a frayed grey net belt with nothing hanging from it, bare feet",
+  "palette": [
+   [
+    "faded saffron",
+    "#c99a4a"
+   ],
+   [
+    "net grey",
+    "#8a8a82"
+   ],
+   [
+    "river blue",
+    "#4f7393"
+   ]
+  ],
+  "kit": "a woven bamboo fish trap, cone-shaped",
+  "variant": "bamboo fish trap",
+  "work": "Survival: fishing the river with traps",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Docile",
+  "before": "A river fisherman who sold his catch at the ghats",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles on both wrists, joined by a short chain.",
+  "jobPiece": "bamboo fish trap",
+  "keepsake": "",
+  "lowerGarment": "a faded saffron fisherman's loincloth wrapped snug at the hips"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-3",
+  "name": "Mediterranean goat-hunter thrall",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A fierce Mediterranean goat hunter who stalks the crags and snarls at every order.",
+  "personality": "fierce, wild, proud, hostile",
+  "expression": "snarl, bared teeth, glaring eyes",
+  "face": "a Mediterranean face, light olive skin, wild black curls, a full thick black beard, fierce dark eyes under heavy brows, a high-bridged nose, wide cheekbones",
+  "body": "bear",
+  "bodyText": "heavy bear build, broad light olive chest and round belly, massive arms and thighs",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "open",
+  "clothes": "shaggy tan goatskin vest hanging open over the chest and belly, rough tight brown wool trousers, a plain cord belt with nothing hanging from it, wrapped feet",
+  "palette": [
+   [
+    "goatskin",
+    "#a59273"
+   ],
+   [
+    "rough brown",
+    "#5b4838"
+   ],
+   [
+    "ash",
+    "#8b8780"
+   ]
+  ],
+  "kit": "a hide game bag stuffed full, a horn-handled skinning knife on the belt",
+  "variant": "hide game bag",
+  "work": "Survival: hunting mountain goats and dressing their hides",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Menacing",
+  "before": "A crag hunter who lived alone in the mountains",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A heavy dark iron chest harness of straps over both shoulders and round the ribs framing his chest, a broad flat iron collar round his neck, and dark iron fetters on both ankles joined by a chain.",
+  "jobPiece": "hide game bag",
+  "keepsake": "",
+  "lowerGarment": "rough tight brown wool trousers"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-4",
+  "name": "Island reef-fisherman thrall",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned Beach reef fisherman who teaches beginners his nets and likes his settled days.",
+  "personality": "seasoned, patient, easy-going, kindly",
+  "expression": "crinkled warm half-smile",
+  "face": "a Polynesian islander face, sun-tanned skin, short grey curls, white stubble, crinkled brown eyes, a broad soft nose, deep laugh lines",
+  "body": "mature",
+  "bodyText": "mature sturdy build, tanned weathered chest and strong forearms",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "faded orange fishing shirt unbuttoned and hanging open, sleeves rolled to the elbow, salt-grey trousers rolled to the calf, bare feet",
+  "palette": [
+   [
+    "faded orange",
+    "#c97f48"
+   ],
+   [
+    "salt grey",
+    "#a7a49d"
+   ],
+   [
+    "palm green",
+    "#6f8a50"
+   ]
+  ],
+  "kit": "a round casting net with a ring of small lead weights",
+  "variant": "weighted cast net",
+  "work": "Survival: reef fishing with a cast net",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Enduring",
+  "before": "A reef fisherman who taught his whole bay",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rawhide collar tied with cord, its front smooth and plain all the way round.",
+  "jobPiece": "casting net",
+  "keepsake": "woven palm bracelet in palm green"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-5",
+  "name": "Desert dune-tracker thrall",
+  "archetypeFamily": "cool guy",
+  "twist": "A relaxed Desert dune tracker who reads every track and never hurries.",
+  "personality": "relaxed, unhurried, observant, self-assured",
+  "expression": "half-lidded, faint knowing smile",
+  "face": "a Desert face, deep brown skin, a single long black braid wrapped in indigo cord, a trimmed black beard, half-lidded dark eyes, a hooked nose, a narrow long face with high cheekbones",
+  "body": "hunk",
+  "bodyText": "tall lean-muscled hunk build, brown throat and forearms, firm chest under the robe",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "travelling robe",
+  "clothes": "long faded indigo travelling robe to the ankles, torn hem, open at the collar, loose dune-coloured trousers, worn sandals",
+  "palette": [
+   [
+    "faded indigo",
+    "#414d77"
+   ],
+   [
+    "dune",
+    "#c9b28b"
+   ],
+   [
+    "dark brown",
+    "#4c3c30"
+   ]
+  ],
+  "kit": "a dark goat-hide water skin on a cord",
+  "variant": "hide water skin",
+  "work": "Survival: tracking game and finding water",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Unruffled",
+  "before": "A caravan tracker who never lost the trail",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "water skin",
+  "keepsake": ""
+ }
+]

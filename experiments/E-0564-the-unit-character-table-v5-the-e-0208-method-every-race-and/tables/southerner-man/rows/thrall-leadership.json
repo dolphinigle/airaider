@@ -1,0 +1,243 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-1",
+  "name": "Desert oasis-prince thrall",
+  "archetypeFamily": "aloof prince",
+  "twist": "A proud Desert oasis prince who assigns the day's work as if granting royal favours.",
+  "personality": "proud, aloof, composed, quietly fair",
+  "expression": "cool, distant half-lidded look of polite contempt",
+  "face": "a Desert face, fair skin, a high-bridged aquiline nose, heavy-lidded cool grey eyes under straight dark brows, long wavy black hair falling past the shoulders, a neatly trimmed black beard along a strong jaw",
+  "body": "hunk",
+  "bodyText": "tall, broad-shouldered and firmly muscled, fair skin on his chest and forearms",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "cavalry lancer's coat, worn",
+  "clothes": "a torn old-white desert lancer's long coat to the knee with an open standing collar, tarnished gold shoulder scales and cuff braid, a frayed dusty-sand sash at the waist, dusty sand riding breeches and scuffed boots",
+  "palette": [
+   [
+    "old white",
+    "#e5e0d4"
+   ],
+   [
+    "tarnished gold",
+    "#a8883e"
+   ],
+   [
+    "dusty sand",
+    "#c2aa83"
+   ]
+  ],
+  "kit": "a rolled work roster tied with cord",
+  "variant": "rolled work roster",
+  "work": "Leadership: steward who sets the day's work rosters",
+  "heritage": "desert",
+  "skin": "fair",
+  "dress": "southern",
+  "disposition": "Captured noble",
+  "before": "An oasis prince who commanded a lancer guard",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "His wrists are roped together with rough cord, and a plain rope collar is knotted round his neck.",
+  "jobPiece": "rolled work roster",
+  "keepsake": "a garnet ring on a cord round his neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-2",
+  "name": "Island fishing-captain thrall",
+  "archetypeFamily": "daddy",
+  "twist": "A fatherly Beach fishing-crew captain who shares out the work fairly and guards his men.",
+  "personality": "warm, fatherly, fair, protective, steady",
+  "expression": "tired, warm half-smile, steady eyes",
+  "face": "a Polynesian islander face, tanned skin, a broad soft nose, full lips, deep laugh lines round warm brown eyes, short salt-and-pepper curls, a thick salt-and-pepper beard",
+  "body": "bear",
+  "bodyText": "big, heavy-set build, a broad thick chest and solid round belly, strong heavy arms, tanned skin",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "open shirt",
+  "clothes": "a salt-faded navy shirt with no buttons left, hanging open over his chest and belly, tight salt-grey sailcloth trousers rolled to the calf, a plain rope belt with nothing hanging from it, bare feet",
+  "palette": [
+   [
+    "faded navy",
+    "#3d4b63"
+   ],
+   [
+    "salt grey",
+    "#a8a59d"
+   ],
+   [
+    "rope tan",
+    "#b29b70"
+   ]
+  ],
+  "kit": "a heavy coil of boat rope",
+  "variant": "coiled boat rope",
+  "work": "Leadership: recruiter who takes in and settles new hands",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Enduring",
+  "before": "Captain of an island fishing crew",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "A pair of rough dark iron ankle irons, one closed round each bare ankle.",
+  "jobPiece": "coiled boat rope",
+  "keepsake": "",
+  "lowerGarment": "tight salt-grey sailcloth trousers rolled to the calf, a plain rope belt with nothing hanging from it"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-3",
+  "name": "Tribal hunt-leader thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool Tribal hunt leader who gives short orders and never shows what he feels.",
+  "personality": "cool, terse, watchful, capable",
+  "expression": "flat, calm stare, mouth set",
+  "face": "a Tribal face, deep brown skin, a close-shaved head, high sharp cheekbones, a broad straight nose, narrow calm dark eyes under level brows, clean-shaven",
+  "body": "lean",
+  "bodyText": "long, lean and wiry, hard narrow muscle, deep brown arms and shoulders",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "wrapped tunic",
+  "clothes": "a pale clay-grey wrap tunic crossed over the chest and bound snug with charcoal cord to mid-thigh, sleeveless, narrow dull-cream leggings, bare feet",
+  "palette": [
+   [
+    "clay grey",
+    "#9c948a"
+   ],
+   [
+    "dull cream",
+    "#d2c8b2"
+   ],
+   [
+    "charcoal",
+    "#3b3936"
+   ]
+  ],
+  "kit": "a short carved wooden staff of office",
+  "variant": "carved staff",
+  "work": "Leadership: drill trainer who drills the work gangs",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Cold",
+  "before": "Led his clan's hunting parties",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "short carved staff of office",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-4",
+  "name": "Indian-style palace-chamberlain thrall",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A precise Indian palace chamberlain who keeps every servant and hour exactly in order.",
+  "personality": "precise, exacting, orderly, composed, dutiful",
+  "expression": "composed, attentive, faintly stern",
+  "face": "an Indian-style face, tanned skin, a long straight nose, a firm mouth, exacting dark eyes under thick brows, neatly combed greying black hair, a trimmed greying moustache",
+  "body": "musclegut",
+  "bodyText": "big-muscled shoulders and arms with a firm round belly, upright, tanned skin on his hands and neck",
+  "mark": "",
+  "heightCm": 172,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "chamberlain's achkan",
+  "clothes": "a long faded-ivory high-collared chamberlain's achkan to the knee, a straight row of cloth buttons, faded peacock-teal piping at the collar and cuffs, brushed clean but worn thin at the elbows, loose worn-white drawstring trousers, plain slippers",
+  "palette": [
+   [
+    "faded ivory",
+    "#e0d6be"
+   ],
+   [
+    "worn white",
+    "#ebe7dd"
+   ],
+   [
+    "faded peacock",
+    "#3e6f78"
+   ]
+  ],
+  "kit": "a small brass hand bell",
+  "variant": "brass hand bell",
+  "work": "Leadership: household steward who keeps the servants' hours",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Perfectly trained",
+  "before": "Chamberlain who ran a raja's palace staff",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A plain cord tied round his left wrist.",
+  "jobPiece": "brass hand bell",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-5",
+  "name": "Mediterranean galley-rebel thrall",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A passionate Mediterranean galley-rebel lieutenant who rallies the rowers and refuses to kneel.",
+  "personality": "fiery, defiant, loyal, loud, brave",
+  "expression": "angry blazing glare, teeth bared",
+  "face": "a Mediterranean face, light olive skin, a strong straight nose, thick dark brows, blazing dark eyes, tousled black hair falling over the forehead, dark stubble along a square jaw",
+  "body": "bara",
+  "bodyText": "massive sculpted chest and shoulders, sharp abs, thick arms, light olive skin, a long healed scar slanting across his bare chest",
+  "mark": "body scar: a long healed scar slanting across his bare chest",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, naval jacket",
+  "clothes": "a faded scarlet naval short jacket with the sleeves torn off, hanging open over his bare chest, a frayed navy sash knotted at one side of the waist, tight patched worn-white sailcloth breeches cut at the calf, bare feet",
+  "palette": [
+   [
+    "faded scarlet",
+    "#a53e37"
+   ],
+   [
+    "worn white",
+    "#e2ddd1"
+   ],
+   [
+    "navy",
+    "#333c55"
+   ]
+  ],
+  "kit": "a broken oar shaft",
+  "variant": "broken oar shaft",
+  "work": "Leadership: drill trainer who rallies and drills new recruits",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Defiant",
+  "before": "Marine lieutenant who led a galley mutiny",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A broad flat dark iron collar on his neck, a short chain running from it to rough iron manacles on each wrist, and iron fetters on each ankle joined by a heavy chain.",
+  "jobPiece": "broken oar shaft",
+  "keepsake": ""
+ }
+]

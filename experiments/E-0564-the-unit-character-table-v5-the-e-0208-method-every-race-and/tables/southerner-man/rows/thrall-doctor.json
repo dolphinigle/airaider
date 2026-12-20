@@ -1,0 +1,242 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-1",
+  "name": "Island bathhouse attendant thrall",
+  "archetypeFamily": "nice guy",
+  "twist": "A kind Beach bath attendant who washes the sick gently and is glad to serve.",
+  "personality": "kind, gentle, patient, warm",
+  "expression": "a soft, glad smile, warm eyes",
+  "face": "a Polynesian islander face, warm brown skin, round full cheeks, a broad soft nose, full lips, short wavy black hair, gentle brown eyes",
+  "body": "musclegut",
+  "bodyText": "big strong arms and shoulders over a broad round belly, smooth warm brown skin",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "covered",
+  "clothes": "long grey-white cotton bathhouse tunic to the shins with short wide sleeves, a damp blue cloth sash knotted at one side, bare feet",
+  "palette": [
+   [
+    "grey white",
+    "#d4d1ca"
+   ],
+   [
+    "damp blue",
+    "#7d93a3"
+   ],
+   [
+    "rope",
+    "#a68f68"
+   ]
+  ],
+  "kit": "a wooden bath bucket bound with rope, a folded washcloth over its rim",
+  "variant": "rope-bound bath bucket",
+  "work": "Doctor: bath attendant at the bathhouse, washing the sick",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Devoted",
+  "before": "A bathhouse attendant at an island chief's hot springs",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "wooden bath bucket",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-2",
+  "name": "Tribal bonesetter thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "A fearsome Tribal bonesetter who growls at patients and handles them very gently.",
+  "personality": "gruff, intimidating, careful, secretly tender",
+  "expression": "a heavy-browed glare, a low scowl",
+  "face": "an African-tribal face, deep brown skin, a clean-shaved head, heavy brows over glaring dark eyes, a broad flat nose, a square strong jaw",
+  "body": "bara",
+  "bodyText": "huge sculpted shoulders, thick arms and hard abs, deep brown skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the arms",
+  "clothes": "short-sleeved faded-ochre cotton shirt strained tight across broad shoulders and biceps, a green bead cord at the open collar, tight dull-brown trousers, worn and patched",
+  "palette": [
+   [
+    "faded ochre",
+    "#b28a4f"
+   ],
+   [
+    "dull brown",
+    "#5a4535"
+   ],
+   [
+    "bead green",
+    "#5f8a5a"
+   ]
+  ],
+  "kit": "a bundle of smooth wooden splints tied with cloth strips",
+  "variant": "wooden splint bundle",
+  "work": "Doctor: bonesetter at the infirmary, setting broken limbs",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Menacing",
+  "before": "A clan bonesetter who mended hunters and herders",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles on both wrists, joined by a short chain, and a hinged iron collar at his throat with a length of chain hanging from its front onto his straining chest.",
+  "jobPiece": "bundle of wooden splints",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-3",
+  "name": "Indian-style herb-grinder thrall",
+  "archetypeFamily": "penitent",
+  "twist": "A remorseful Indian poisoner who now grinds healing herbs for the sick without rest.",
+  "personality": "remorseful, quiet, diligent, self-denying",
+  "expression": "downcast sorrowful eyes, lips pressed tight",
+  "face": "an Indian face, tanned skin, a high-bridged nose, almond-shaped sorrowful dark eyes, lean hollow cheeks, light stubble, long straight black hair worn loose to the shoulders",
+  "body": "hunk",
+  "bodyText": "broad shoulders and a firm, defined chest, tanned skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "fitted",
+  "clothes": "pale turmeric cotton wrap tunic crossed and tied snug at the waist, short sleeves, narrow ash-grey trousers to the ankle",
+  "palette": [
+   [
+    "pale turmeric",
+    "#cdb067"
+   ],
+   [
+    "ash",
+    "#8b8781"
+   ],
+   [
+    "thread red",
+    "#a33a35"
+   ]
+  ],
+  "kit": "a heavy stone mortar and pestle full of crushed green herbs",
+  "variant": "stone mortar and pestle",
+  "work": "Doctor: herb grinder at the infirmary, making remedies for the sick",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Resigned",
+  "before": "A court poisoner who served a jealous prince",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A rough dark iron cuff on his left wrist and a rough dark iron cuff on his right wrist, no chain between them.",
+  "jobPiece": "stone mortar and pestle",
+  "keepsake": "a faded red thread bracelet"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-4",
+  "name": "Mediterranean ward orderly thrall",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A devoted Mediterranean surgeon's orderly who serves his ward with flawless care.",
+  "personality": "devoted, composed, precise, attentive",
+  "expression": "a composed, attentive look, a faint polite smile",
+  "face": "a Mediterranean face, olive skin, a strong straight Roman nose, a dimpled clean-shaven chin, thick dark brows, short neat black hair, steady brown eyes",
+  "body": "musclegut",
+  "bodyText": "heavy strong shoulders and arms over a broad firm belly, olive skin",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long coat",
+  "clothes": "knee-length faded sea-blue double-breasted orderly's coat with dull brass buttons and rolled cuffs, a mend-grey cloth belt, loose grey trousers, worn but brushed clean",
+  "palette": [
+   [
+    "faded sea blue",
+    "#6082a0"
+   ],
+   [
+    "mend grey",
+    "#8f8c86"
+   ],
+   [
+    "linen",
+    "#dcd4c0"
+   ]
+  ],
+  "kit": "a wooden tray of rolled linen bandages and a small clay jar",
+  "variant": "bandage tray",
+  "work": "Doctor: orderly at the infirmary, dressing wounds and tending the beds",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "western",
+  "disposition": "Perfectly trained",
+  "before": "An orderly in a harbour-city surgeon's ward",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A plain undyed cord tied round his right wrist.",
+  "jobPiece": "tray of bandages",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-5",
+  "name": "Desert army surgeon thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "An unsentimental Desert army surgeon who sorts the wounded quickly and never softens his words.",
+  "personality": "blunt, cold, decisive, efficient",
+  "expression": "a flat, hard stare, mouth set",
+  "face": "a Desert Arab-style face, brown skin, a hooked nose, deep-set sharp dark eyes, a lined brow, greying close-cropped hair, a full greying beard",
+  "body": "bear",
+  "bodyText": "big heavy chest and thick arms over a solid round belly, brown skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "sleeveless stained-brown surgeon's coat to the knee hanging open over his bare chest and belly, frayed armholes, tight dark-slate trousers, worn sand cloth belt",
+  "palette": [
+   [
+    "stained brown",
+    "#6b4d38"
+   ],
+   [
+    "dark slate",
+    "#3b3e44"
+   ],
+   [
+    "faded sand",
+    "#c4ad86"
+   ]
+  ],
+  "kit": "a rolled-up hide case of surgeon's tools, a bone saw handle and probes showing at one end",
+  "variant": "surgeon's tool roll",
+  "work": "Doctor: surgeon at the infirmary, treating the worst wounds",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Cold",
+  "before": "A surgeon with a desert army's camel corps",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit, crossing at an iron ring between his shoulder blades and framing his bare chest under the open coat, and a hinged iron collar sits at his throat, its front smooth and plain all the way round.",
+  "jobPiece": "roll of surgeon's tools",
+  "keepsake": ""
+ }
+]

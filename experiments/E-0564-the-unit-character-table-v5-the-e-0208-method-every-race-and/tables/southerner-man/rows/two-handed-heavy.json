@@ -1,0 +1,163 @@
+[
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-1",
+  "name": "Tribal shark-tooth war-blade champion",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A roaring Tribal champion who swings a shark-toothed great club and laughs at heavy armour.",
+  "personality": "wild, boisterous, fearless, generous, proud",
+  "expression": "a wide roaring laugh, eyes blazing",
+  "face": "a Tribal islander face, warm brown skin, broad strong nose, high wide cheekbones, full lips, wild dark brown eyes under heavy brows, black hair bound in a tall topknot, shell rings in both ears, bold black tribal bands running up his neck",
+  "body": "bara",
+  "bodyText": "massive sculpted bara build, broad brown chest and sculpted abs covered in bold black tribal tattoo bands over chest and arms",
+  "mark": "tattoo: bold black tribal bands over chest and arms",
+  "heightCm": 189,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth",
+  "clothes": "bare tattooed chest, a feathered orange waist cord with nothing hanging from it, a short snug lagoon-blue breechclout, carved white shell shin guards over bare feet",
+  "palette": [
+   [
+    "feather orange",
+    "#f08a3c"
+   ],
+   [
+    "deep lagoon",
+    "#0d6b78"
+   ],
+   [
+    "palm wood",
+    "#8c5f34"
+   ]
+  ],
+  "kit": "a huge two-handed palm-wood war blade edged along both sides with rows of shark teeth",
+  "variant": "shark-tooth war blade",
+  "work": "Survival: spear-fishing the reef and smoking the catch for the camp",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "lowerGarment": "a short snug lagoon-blue breechclout"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-2",
+  "name": "Mediterranean great-mace camp guardian",
+  "archetypeFamily": "scary softie",
+  "twist": "A bull-like Mediterranean maceman who guards the camp's cooks and porters as fiercely as family.",
+  "personality": "gruff, protective, tender-hearted, stubborn, loyal",
+  "expression": "a deep glower that softens at the corners",
+  "face": "a Mediterranean face, light olive skin, a strong hooked nose, deep-set glowering brown eyes under thick black brows, a dense black beard trimmed square, close-cropped black hair, a thick neck",
+  "body": "musclegut",
+  "bodyText": "huge musclegut build, thick olive arms and shoulders, big round hard belly under the plate",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "belly plate and pauldrons",
+  "clothes": "a rounded black steel belly plate strapped over a sleeveless dust-tan padded jerkin, black shoulder guards shaped with short curved bull horns, a wide arena-red waistcloth, dust-tan breeches and black boots",
+  "palette": [
+   [
+    "bull black",
+    "#1d1b1f"
+   ],
+   [
+    "arena red",
+    "#bf2a2a"
+   ],
+   [
+    "dust",
+    "#cdb892"
+   ]
+  ],
+  "kit": "an iron-studded great mace with a long ash haft",
+  "variant": "studded great mace",
+  "work": "Animal Handling: feeding and grooming the baggage mules and milking the camp goats",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-3",
+  "name": "Indian giant-khanda hot-blood",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A hot-headed Indian who charges with a giant punch-bladed cleaver whenever a village calls.",
+  "personality": "fiery, brave, impulsive, loyal, loud",
+  "expression": "a fierce open grin, brows drawn in",
+  "face": "an Indian face, warm brown skin, a straight strong nose, a sharp jaw, large blazing brown eyes, thick dark brows, black hair in a windswept short mane tied back by a maroon headband",
+  "body": "hunk",
+  "bodyText": "tall athletic hunk build, broad smooth brown chest, defined abs and strong arms",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with trousers",
+  "clothes": "bare chest, wide silver leaf-patterned arm cuffs and a silver neck torque, tight tiger-orange knee breeches under a short deep maroon waist wrap knotted at the hip, laced sandals",
+  "palette": [
+   [
+    "tiger orange",
+    "#f47b17"
+   ],
+   [
+    "leaf silver",
+    "#b8c6bd"
+   ],
+   [
+    "deep maroon",
+    "#5a1022"
+   ]
+  ],
+  "kit": "a giant two-handed khanda greatsword with a straight blade flaring broad at the tip and a basket hilt",
+  "variant": "giant khanda greatsword",
+  "work": "Athletics: chopping and stacking firewood in the Work Yard",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-4",
+  "name": "Desert twin-crescent axe palace guard",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A faithful Desert palace guard whose enormous crescent axe has never left his prince's doorway.",
+  "personality": "faithful, steady, dignified, watchful, quiet",
+  "expression": "calm and unwavering, chin raised",
+  "face": "a Desert face, deep warm brown skin, a high-bridged nose, deep-set unwavering brown eyes, a cleanly shaved head, a thick black curled moustache, a gold ring in one ear",
+  "body": "bara",
+  "bodyText": "tall sculpted bara build, broad brown shoulder and half-bare chest, heavy arms",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest kimono",
+  "clothes": "a palace-ochre kimono lowered from one shoulder, baring half the chest, a wide white-jade sash, wide night-indigo hakama and dark sandals",
+  "palette": [
+   [
+    "palace ochre",
+    "#c8882c"
+   ],
+   [
+    "night indigo",
+    "#202a5c"
+   ],
+   [
+    "white jade",
+    "#dfeee0"
+   ]
+  ],
+  "kit": "a long-hafted great axe with twin crescent blades back to back",
+  "variant": "twin-crescent great axe",
+  "work": "Leadership: drill trainer of the gate guards",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "eastern"
+ }
+]

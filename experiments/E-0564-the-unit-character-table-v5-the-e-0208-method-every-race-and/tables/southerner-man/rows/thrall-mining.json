@@ -1,0 +1,244 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-1",
+  "name": "Tribal salt-pan miner thrall",
+  "archetypeFamily": "born leader",
+  "twist": "A bold Tribal salt-pan miner who led the strike and still speaks for every worker.",
+  "personality": "bold, fierce, protective, outspoken",
+  "expression": "a hard, burning glare with a set jaw",
+  "face": "a Tribal face, deep brown skin, a strong square jaw, a broad nose and full lips, high wide cheekbones; tall cropped black hair with shaved lines cut into the sides; burning brown eyes under heavy brows",
+  "body": "bara",
+  "bodyText": "huge sculpted bara build, broad deep-brown chest and shoulders, hard ridged abs, thick arms and thighs dusted with salt",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "rags: breechclout",
+  "clothes": "a salt-crusted short hide breechclout tied with a plain cord belt with nothing hanging from it, bare chest, bare legs and feet",
+  "palette": [
+   [
+    "salt white",
+    "#e3ddd0"
+   ],
+   [
+    "hide brown",
+    "#6b4c35"
+   ],
+   [
+    "faded red",
+    "#93403a"
+   ]
+  ],
+  "kit": "a heavy iron pick with a worn wooden haft and a faded red rag knotted round the grip",
+  "variant": "heavy iron pick",
+  "work": "Mining: cutting salt blocks from the salt pans",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Defiant",
+  "before": "A salt-pan miner who led a strike",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A heavy dark iron chain harness crosses his bare chest in an X, framing his straining pecs and meeting at a rough ring on his back, with a riveted iron collar at his throat trailing a broken chain, and a rough iron fetter on each ankle joined by a short chain.",
+  "jobPiece": "heavy iron pick",
+  "keepsake": "",
+  "lowerGarment": "a salt-crusted short hide breechclout tied with a plain cord belt with nothing hanging from it"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-2",
+  "name": "Indian coal-porter thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, quiet Indian coal porter who carries the heaviest baskets and never complains.",
+  "personality": "gentle, quiet, patient, obedient",
+  "expression": "a soft, mild look with a small shy smile",
+  "face": "an Indian face, warm brown skin, a broad gentle face, a strong straight nose, full cheeks above a thick full black beard; short thick black hair; soft dark eyes under thick brows",
+  "body": "bear",
+  "bodyText": "big heavy bear build, massive brown shoulders and arms, a broad chest and a thick soft-muscled belly, coal dust on the brown skin",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight knit vest",
+  "clothes": "a worn-out faded-maroon wool knit vest buttoned tight over his chest and belly, sleeveless, a button missing at the middle, bare thick arms, tight dusty coal-grey trousers on a plain hide belt with nothing hanging from it, bare feet",
+  "palette": [
+   [
+    "faded maroon",
+    "#6d3438"
+   ],
+   [
+    "coal grey",
+    "#3c3b3c"
+   ],
+   [
+    "dust tan",
+    "#b09b7a"
+   ]
+  ],
+  "kit": "a big wicker coal basket heaped with black coal",
+  "variant": "wicker coal basket",
+  "work": "Mining: hauling coal out of the pit",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Docile",
+  "before": "A coal porter at a river landing",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thick riveted iron collar sits round his broad neck, its front smooth and plain all the way round.",
+  "jobPiece": "wicker coal basket",
+  "keepsake": "",
+  "lowerGarment": "tight dusty coal-grey trousers on a plain hide belt with nothing hanging from it"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-3",
+  "name": "Mediterranean tomb-robber thrall",
+  "archetypeFamily": "penitent",
+  "twist": "A remorseful Mediterranean tomb robber who takes the hardest marble seam as atonement.",
+  "personality": "remorseful, quiet, hardworking, humble",
+  "expression": "a downcast, sorrowful look with lowered eyes",
+  "face": "a Mediterranean face, light olive skin, a high-bridged nose, a strong jaw under dark stubble, deep-set eyes; tousled black hair falling over the brow; sorrowful dark eyes",
+  "body": "hunk",
+  "bodyText": "athletic hunk build, firm light-olive chest and shoulder, defined arms, marble dust on the olive skin",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "rags: off-shoulder work shirt",
+  "clothes": "a torn sleeveless sack-grey work shirt hanging off one shoulder and showing half his chest, loose dusty trousers rolled to the knee, rope belt, bare feet",
+  "palette": [
+   [
+    "sack grey",
+    "#8e8a82"
+   ],
+   [
+    "marble dust",
+    "#dcd8cf"
+   ],
+   [
+    "faded blue",
+    "#5e6f8a"
+   ]
+  ],
+  "kit": "an iron stone wedge and a short-handled stone hammer",
+  "variant": "wedge and hammer",
+  "work": "Mining: splitting marble in the quarry",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Resigned",
+  "before": "A tomb robber who looted old graves",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A thin rawhide collar is tied round his neck.",
+  "jobPiece": "stone wedge and hammer",
+  "keepsake": "a faded blue thread bracelet on one wrist"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-4",
+  "name": "Desert turquoise-miner thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Desert turquoise miner who works the deepest shaft and never complains.",
+  "personality": "silent, steady, enduring, calm",
+  "expression": "a calm, unreadable look with a firm mouth",
+  "face": "a Desert face, sun-tanned skin, a long narrow face, a hooked nose, a short black beard, an old healed burn over his left cheek; a long black braid down his back; calm dark eyes under level brows",
+  "body": "bara",
+  "bodyText": "powerful bara build, broad sun-tanned chest, sculpted abs and heavy shoulders, rock dust on the tanned skin",
+  "mark": "face scar: an old burn over one cheek",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with breeches",
+  "clothes": "a wide cracked hide miner's belt over worn-out faded red breeches cut off at the knee, a dusty bare chest and belly, wrapped shins",
+  "palette": [
+   [
+    "faded red",
+    "#9a4a3c"
+   ],
+   [
+    "cracked hide",
+    "#6d5038"
+   ],
+   [
+    "turquoise",
+    "#3fa39a"
+   ]
+  ],
+  "kit": "a small brass miner's oil lamp with a hooked handle",
+  "variant": "miner's oil lamp",
+  "work": "Mining: cutting turquoise in the deep shafts",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Enduring",
+  "before": "A turquoise miner in the desert hills",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles close round both wrists, joined by a short chain, with a longer chain hanging from them.",
+  "jobPiece": "miner's oil lamp",
+  "keepsake": "a turquoise chip on a cord round his neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-5",
+  "name": "Island sulphur-carrier thrall",
+  "archetypeFamily": "genki",
+  "twist": "A cheerful Beach sulphur carrier who sings in the crater and lifts everyone's spirits.",
+  "personality": "cheerful, lively, warm, tireless",
+  "expression": "a wide bright grin",
+  "face": "a Polynesian islander face, warm brown skin, a broad soft nose, round cheeks, a big wide smile; short black curls under a sulphur-yellow cloth band; bright dark brown eyes",
+  "body": "lean",
+  "bodyText": "lean wiry build, tight brown chest and stomach, long sinewy arms and legs, yellow dust on the brown skin",
+  "mark": "",
+  "heightCm": 172,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "rags: open-sided leather apron",
+  "clothes": "a scorched sulphur-stained leather crater apron tied at the neck and waist, hanging open at both sides over his bare back, arms and flanks, short ash-grey trousers rolled high on the thigh, bare feet",
+  "palette": [
+   [
+    "sulphur yellow",
+    "#c9b547"
+   ],
+   [
+    "ash",
+    "#8c8a84"
+   ],
+   [
+    "dull coral",
+    "#b9705a"
+   ]
+  ],
+  "kit": "a pair of woven sulphur baskets heaped with yellow lumps",
+  "variant": "twin sulphur baskets",
+  "work": "Mining: carrying sulphur out of the crater",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Cheerful survivor",
+  "before": "A sulphur carrier on a volcano island",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "pair of sulphur baskets",
+  "keepsake": ""
+ }
+]

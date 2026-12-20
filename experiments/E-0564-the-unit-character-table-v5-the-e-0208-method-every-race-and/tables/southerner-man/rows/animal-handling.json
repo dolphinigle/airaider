@@ -1,0 +1,203 @@
+[
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-1",
+  "name": "Indian royal elephant driver",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A devoted Indian elephant driver who bathes the royal elephants and sleeps beside their stalls.",
+  "personality": "devoted, steady, proud, gentle with animals",
+  "expression": "calm, loyal half-smile",
+  "face": "an Indian face, warm brown skin, a strong straight nose, thick dark brows, a full black beard trimmed square, short black hair under a wound red turban, loyal dark brown eyes",
+  "body": "bara",
+  "bodyText": "broad heavy shoulders and sculpted brown chest and arms, thick neck, flat hard abs",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted crossover mahout court jacket",
+  "clothes": "short fitted royal-red crossover court jacket tied at the side, gold braid along the edges and cuffs, straining over his chest and arms, narrow white trousers, red turban, bare feet with brass ankle rings",
+  "palette": [
+   [
+    "royal red",
+    "#b81d2c"
+   ],
+   [
+    "elephant grey",
+    "#8e9299"
+   ],
+   [
+    "gold braid",
+    "#e2bd55"
+   ]
+  ],
+  "kit": "a long-handled scrubbing brush and a string of brass elephant bells",
+  "variant": "scrub brush, bells",
+  "work": "Animal Handling: bathing, feeding and grooming the elephants at the stables",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-2",
+  "name": "Tribal crocodile keeper",
+  "archetypeFamily": "showman",
+  "twist": "A fearless Tribal crocodile keeper who feeds his beasts by hand while the crowd holds its breath.",
+  "personality": "daring, flamboyant, sure of himself, playful",
+  "expression": "wide daring grin, one brow raised",
+  "face": "a Tribal face, tanned skin, high wide cheekbones, a broad nose, a strong jaw, long dark brown hair loose down his back with two thin side braids, bright daring green eyes",
+  "body": "hunk",
+  "bodyText": "tall, defined tanned chest and abs, long muscular arms and legs",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth with shoulder strap",
+  "clothes": "a scaled crocodile-hide strap across one shoulder of his bare chest, a short swamp-olive loincloth edged with a row of crocodile teeth, yellow-dyed cord bands on his upper arms and ankles",
+  "palette": [
+   [
+    "swamp olive",
+    "#6b7a2c"
+   ],
+   [
+    "alarm yellow",
+    "#f7c815"
+   ],
+   [
+    "blackwater",
+    "#1c2a26"
+   ]
+  ],
+  "kit": "a long forked crocodile staff and a woven basket of raw fish",
+  "variant": "forked staff, fish basket",
+  "work": "Animal Handling: keeping and feeding the crocodiles at the zoo",
+  "heritage": "tribal",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-3",
+  "name": "Mediterranean donkey keeper",
+  "archetypeFamily": "golden himbo",
+  "twist": "A cheerful, strong, simple Mediterranean donkey keeper who loves every animal in the stable.",
+  "personality": "cheerful, simple, warm-hearted, strong, easily delighted",
+  "expression": "big open sunny smile",
+  "face": "a Mediterranean face, light olive skin, a round friendly jaw, a short straight nose, dimples, sun-lightened brown hair in short messy curls, happy brown eyes",
+  "body": "bara",
+  "bodyText": "huge sculpted olive chest and shoulders, thick arms, flat ridged abs, sun-warmed skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with breeches",
+  "clothes": "bare chest, snug rolled sand-white knee breeches on a plain rope belt with nothing hanging from it, a wide straw hat hanging behind his back on a sea-blue cord, bare feet",
+  "palette": [
+   [
+    "straw",
+    "#e9cf7e"
+   ],
+   [
+    "sea blue",
+    "#3f9ad1"
+   ],
+   [
+    "donkey brown",
+    "#7b6758"
+   ]
+  ],
+  "kit": "a wooden hay fork and a woven donkey bridle",
+  "variant": "hay fork, bridle",
+  "work": "Animal Handling: feeding, grooming and mucking out the donkeys in the stable",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "lowerGarment": "snug rolled sand-white knee breeches on a plain rope belt with nothing hanging from it"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-4",
+  "name": "Desert camel breeder",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A deadpan Desert camel breeder who finds camels rude, people worse, and cares for both.",
+  "personality": "deadpan, weary, dry, quietly caring",
+  "expression": "flat unimpressed stare",
+  "face": "a Desert face, warm brown skin, a high-bridged nose, deep-set eyes under heavy brows, a lean jaw with dark stubble, black curly hair under a loose hood, flat brown eyes",
+  "body": "hunk",
+  "bodyText": "lean-muscled brown chest and arms, firm shoulders, toned stomach",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "elven hooded travelling cloak",
+  "clothes": "long flowing dusty-violet elven travelling cloak with a loose hood, a silver leaf clasp at the throat, a loose camel-coloured robe beneath with a pale lime sash, soft boots",
+  "palette": [
+   [
+    "dusty violet",
+    "#75648f"
+   ],
+   [
+    "camel",
+    "#c79055"
+   ],
+   [
+    "pale lime",
+    "#dbe39a"
+   ]
+  ],
+  "kit": "a braided camel halter and a heavy feed bag",
+  "variant": "halter, feed bag",
+  "work": "Animal Handling: breeding, feeding and grooming the camels",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-5",
+  "name": "Island parrot keeper",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A shy, soft-spoken Beach parrot keeper who hand-rears the chicks with patient, gentle care.",
+  "personality": "shy, gentle, patient, soft-spoken, kind",
+  "expression": "bashful smile, faint blush",
+  "face": "a Polynesian islander face, brown skin, a broad soft nose, full lips, round soft cheeks, black hair in soft bowl-length waves, large shy brown eyes",
+  "body": "hunk",
+  "bodyText": "smooth defined brown chest and abs, rounded shoulders, firm arms",
+  "mark": "",
+  "heightCm": 173,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-chest short jacket",
+  "clothes": "a short eastern-cut happi jacket in parrot-green cotton printed with pink leaves, worn open over his bare chest, a lagoon-navy sash, loose tied lagoon-navy trousers to the ankle, bare feet",
+  "palette": [
+   [
+    "parrot green",
+    "#3fc24a"
+   ],
+   [
+    "sky pink",
+    "#f9b9c4"
+   ],
+   [
+    "lagoon navy",
+    "#234a7a"
+   ]
+  ],
+  "kit": "a wooden hand perch with a small green parrot chick, and a seed bowl",
+  "variant": "perch, parrot chick",
+  "work": "Animal Handling: hand-rearing and feeding the parrots at the zoo",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "eastern"
+ }
+]

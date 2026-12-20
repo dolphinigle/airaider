@@ -1,0 +1,203 @@
+[
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-1",
+  "name": "Tribal sugarcane cutter",
+  "archetypeFamily": "genki",
+  "twist": "A cheerful, tireless Tribal sugarcane cutter who sings through the rows and cheers every helper on.",
+  "personality": "cheerful, tireless, warm, encouraging",
+  "expression": "a wide, open grin",
+  "face": "a Tribal face, warm brown skin, tight short black curls with a shaved nape, bright dark brown eyes, a broad soft nose, full lips, high round cheekbones",
+  "body": "hunk",
+  "bodyText": "tall, well-muscled hunk build, broad warm brown chest, long strong arms and legs",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "woven hip wrap, bare-chested",
+  "clothes": "short woven cane-violet hip wrap tied at the waist over fitted brown under-shorts, bare chest and arms, young-lime plaited calf bands, bare feet",
+  "palette": [
+   [
+    "cane violet",
+    "#7a3f86"
+   ],
+   [
+    "young lime",
+    "#c4dc5a"
+   ],
+   [
+    "burnt sugar",
+    "#9c5a1f"
+   ]
+  ],
+  "kit": "long broad-bladed cane knife and a bundle of cut sugarcane",
+  "variant": "cane knife",
+  "work": "Nature: cutting and bundling sugarcane on the farm",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-2",
+  "name": "Desert date grower",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sharp-tongued Desert date grower who scoffs at merchants and leaves full baskets for poor travellers.",
+  "personality": "sharp-tongued, sceptical, generous, stubborn",
+  "expression": "a sardonic half-smile under a raised brow",
+  "face": "a Desert face, tanned skin, dark brown shoulder-length waves tied low, a full dark beard, hazel eyes under heavy brows, a high-bridged nose, deep lines at the mouth",
+  "body": "bara",
+  "bodyText": "heavy sculpted bara build, broad tanned shoulders, thick forearms bared by the tied sleeves",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "felted kaftan",
+  "clothes": "loose date-brown felted kaftan to the shin with a wide dusty-teal embroidered border, sleeves rope-tied at the forearm, pale wheat sash, soft felt boots",
+  "palette": [
+   [
+    "date brown",
+    "#5b3320"
+   ],
+   [
+    "dusty teal",
+    "#4f8583"
+   ],
+   [
+    "pale wheat",
+    "#e6d3a1"
+   ]
+  ],
+  "kit": "hooked pruning saw and a woven basket of dates",
+  "variant": "hooked pruning saw",
+  "work": "Nature: pruning palms and harvesting dates on the farm",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-3",
+  "name": "Indian mango grower",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "An exacting Indian mango grower who inspects every fruit and lets nothing bruised leave his orchard.",
+  "personality": "exacting, meticulous, proud, demanding",
+  "expression": "a cool, appraising stare",
+  "face": "an Indian face, fair light-wheat skin, black hair in a neat side part, a thin trimmed moustache, dark amber eyes, a straight narrow nose, sharp cheekbones, a faintly pursed mouth",
+  "body": "lean",
+  "bodyText": "lean, wiry build, light-wheat forearms and a narrow waist under fitted cloth",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted waistcoat and shirt",
+  "clothes": "fitted mango-orange buttoned waistcoat over a crisp cream shirt buttoned at the wrist, narrow leaf-black trousers tucked into polished boots",
+  "palette": [
+   [
+    "mango orange",
+    "#f29a2e"
+   ],
+   [
+    "leaf black",
+    "#1f3327"
+   ],
+   [
+    "cream",
+    "#f6ecd2"
+   ]
+  ],
+  "kit": "long-handled fruit picker with a small cloth net",
+  "variant": "fruit picker",
+  "work": "Nature: picking and sorting mangoes in the orchard",
+  "heritage": "indian",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-4",
+  "name": "Mediterranean lemon-grove veteran",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A quiet old Mediterranean soldier who tends his lemon terraces and finds peace among the trees.",
+  "personality": "quiet, patient, gentle, watchful",
+  "expression": "a calm, faraway look",
+  "face": "a Mediterranean face, olive skin with sun creases, short iron-grey hair swept back, a trimmed grey beard, deep-set grey-green eyes, a strong Roman nose, quiet lines at the brow",
+  "body": "mature",
+  "bodyText": "mature, solid build, firm olive chest and weathered olive arms",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "sea-washed white linen shirt unlaced to the belt over a bare chest, slate-blue linen trousers rolled to the calf, plain leather belt, rope sandals",
+  "palette": [
+   [
+    "lemon",
+    "#f4dc4a"
+   ],
+   [
+    "sea-washed white",
+    "#eef1ea"
+   ],
+   [
+    "slate blue",
+    "#4a637c"
+   ]
+  ],
+  "kit": "long-handled terrace hoe and a basket of lemons",
+  "variant": "terrace hoe",
+  "work": "Nature: tending and harvesting the lemon terraces",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-5",
+  "name": "Island coconut grower",
+  "archetypeFamily": "lazy slacker",
+  "twist": "A lazy, good-humoured Beach islander who grows coconuts and lets the wind bring most of them down.",
+  "personality": "lazy, good-humoured, easygoing, friendly",
+  "expression": "a sleepy, lopsided smile",
+  "face": "a Polynesian islander face, warm brown skin, long messy loose black curls, sleepy half-lidded brown eyes, a broad soft nose, full cheeks, a short soft jaw",
+  "body": "musclegut",
+  "bodyText": "big musclegut build, heavy brown arms and chest over a big round belly",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with knee breeches",
+  "clothes": "bare chest and round belly, snug hibiscus-pink cotton knee breeches gathered at the knee with foam-mint ties, a coconut-husk fibre belt with nothing hanging from it, a foam-mint flower crown in his curls, bare feet",
+  "palette": [
+   [
+    "hibiscus pink",
+    "#e8487c"
+   ],
+   [
+    "coconut husk",
+    "#7a5230"
+   ],
+   [
+    "foam mint",
+    "#b9e6d3"
+   ]
+  ],
+  "kit": "woven climbing strap and an iron husking spike",
+  "variant": "husking spike",
+  "work": "Nature: gathering and husking coconuts in the palm grove",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern",
+  "lowerGarment": "snug hibiscus-pink cotton knee breeches"
+ }
+]

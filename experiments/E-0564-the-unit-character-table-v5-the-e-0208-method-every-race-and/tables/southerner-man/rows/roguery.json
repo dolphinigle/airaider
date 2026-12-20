@@ -1,0 +1,203 @@
+[
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-1",
+  "name": "Island garland-weaving courtier",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A sweet Beach courtier who weaves flower garlands for every guest and truly enjoys their company.",
+  "personality": "sweet, warm, attentive, sincere, easily delighted",
+  "expression": "soft open smile, gentle eyes",
+  "face": "a Polynesian islander face, warm tanned skin, a broad soft nose, full lips, round high cheekbones, gentle hazel eyes under thick straight brows, long light-brown wavy hair falling past the shoulders with a pink orchid tucked behind one ear",
+  "body": "hunk",
+  "bodyText": "handsome broad-shouldered hunk build, smooth tanned chest and arms, firm defined abs",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a hip wrap",
+  "clothes": "layered orchid-pink and leaf-green flower garlands draped over a bare chest, a low turquoise silk hip wrap knotted at one side and falling to the knee, woven leaf anklets, bare feet",
+  "palette": [
+   [
+    "turquoise",
+    "#35c9c3"
+   ],
+   [
+    "orchid pink",
+    "#f4a3cf"
+   ],
+   [
+    "leaf",
+    "#5f9e45"
+   ]
+  ],
+  "kit": "a basket of fresh flower garlands and a small four-string island lute",
+  "variant": "garlands and island lute",
+  "work": "Roguery: Salon courtier, greeting guests with garlands and keeping them warm company",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-2",
+  "name": "Desert verse-reciting courtier",
+  "archetypeFamily": "kuudere",
+  "twist": "An expressionless Desert courtier whose few quiet verses make the whole Salon lean closer.",
+  "personality": "quiet, composed, reserved, observant, secretly tender",
+  "expression": "calm unreadable gaze, lips barely parted",
+  "face": "an Arabian desert face, fair ivory skin, a high-bridged straight nose, long almond-shaped cool violet-grey eyes under dark level brows, a fine narrow jaw, long straight blue-black hair falling to the waist, small silver hoops in both ears",
+  "body": "slender",
+  "bodyText": "tall slender build, long limbs, narrow waist, fair ivory skin on the neck and hands",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long velvet kaftan with fur stole",
+  "clothes": "a floor-length midnight-blue velvet kaftan fastened down the front with a row of silver lilac clasps, long straight sleeves, a soft white fox-fur stole laid over both shoulders, slim silver-lilac sash at the waist",
+  "palette": [
+   [
+    "midnight",
+    "#141a3a"
+   ],
+   [
+    "snow",
+    "#f6f8fb"
+   ],
+   [
+    "silver lilac",
+    "#b9b2d6"
+   ]
+  ],
+  "kit": "a small silver-cornered verse book and a curling incense burner on a short chain",
+  "variant": "verse book and incense",
+  "work": "Roguery: Salon courtier, reciting quiet verses for the evening's guests",
+  "heritage": "desert",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-3",
+  "name": "Indian-style masked masquerade dancer",
+  "archetypeFamily": "masked mystery",
+  "twist": "A mysterious Indian masquerade dancer who charms every guest and never lifts his jewelled mask.",
+  "personality": "mysterious, graceful, charming, playful, guarded",
+  "expression": "faint knowing smile under the mask",
+  "face": "an Indian-style face, warm brown skin, a strong straight nose, full defined lips, a sharp clean jawline, gleaming amber eyes behind a jewelled peacock half-mask with green and gold feather sprays at the temples, sleek black hair tied at the nape",
+  "body": "hunk",
+  "bodyText": "athletic hunk build, warm brown shoulders and arms, smooth sculpted chest showing at the vest's opening",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "costume",
+  "clothingSubtype": "masquerade dancer",
+  "clothes": "a jewelled peacock-green half-mask, a short amethyst silk masquerade cape clasped at one shoulder, a fitted peacock-green beaded dance vest open at the chest, loose gilded-cream silk trousers gathered at the ankles, beaded slippers",
+  "palette": [
+   [
+    "peacock green",
+    "#0b7d6b"
+   ],
+   [
+    "amethyst",
+    "#8a4fc0"
+   ],
+   [
+    "gilded cream",
+    "#f0d9a0"
+   ]
+  ],
+  "kit": "long amethyst and gold silk dance ribbons on short ivory handles",
+  "variant": "silk dance ribbons",
+  "work": "Roguery: Salon courtier, dancing with guests at the masquerade evenings",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-4",
+  "name": "Tribal toast-raising Salon companion",
+  "archetypeFamily": "genki",
+  "twist": "A loud, joyful Tribal companion who wins over guests with boasting tales and big toasts.",
+  "personality": "loud, joyful, tireless, generous, boastful",
+  "expression": "wide beaming laugh, bright eyes",
+  "face": "a tribal face, deep brown skin, a broad flat nose, wide full lips, strong rounded cheekbones, laughing dark brown eyes, short black twists capped with small gold cuffs, gold rings in both ears",
+  "body": "bara",
+  "bodyText": "big bara build, massive deep brown chest and shoulders, sculpted abs, thick strong arms and thighs",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bead strings over a bare chest",
+  "clothes": "many bright sunbeam-yellow and papaya bead strings hung across a bare chest, snug short yellow dance breeches, a plain dark cocoa belt with nothing hanging from it, beaded ankle cuffs",
+  "palette": [
+   [
+    "sunbeam",
+    "#ffd90f"
+   ],
+   [
+    "papaya",
+    "#ff8a3d"
+   ],
+   [
+    "dark cocoa",
+    "#4d2b1f"
+   ]
+  ],
+  "kit": "a big carved drinking gourd and spare bead strings to give away",
+  "variant": "drinking gourd",
+  "work": "Roguery: Salon courtier, entertaining guests with tales and toasts",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "lowerGarment": "snug short yellow dance breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-5",
+  "name": "Mediterranean hand-kissing heartbreaker",
+  "archetypeFamily": "bad boy",
+  "twist": "A teasing Mediterranean heartbreaker who kisses hands, steals glances and promises nothing to anyone.",
+  "personality": "teasing, confident, flirtatious, restless, untamed",
+  "expression": "smouldering half-smile, one brow raised",
+  "face": "a Mediterranean face, light olive skin, a strong slightly hooked nose, heavy-lidded smouldering brown eyes, dark thick brows, a sharp stubbled jaw, tumbling black shoulder-length curls, a small gold ring in one ear",
+  "body": "hunk",
+  "bodyText": "lean-muscled hunk build, light olive chest and abs bared by the open shirt",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a loose candle-cream lace shirt open to the waist with full sleeves, fitted midnight-wine velvet breeches, rose-red silk sash knotted at the hip, tall dark boots",
+  "palette": [
+   [
+    "candle cream",
+    "#f8e8c6"
+   ],
+   [
+    "midnight wine",
+    "#3c1029"
+   ],
+   [
+    "rose red",
+    "#cf2348"
+   ]
+  ],
+  "kit": "a long-stemmed red rose and a gold wine goblet",
+  "variant": "rose and goblet",
+  "work": "Roguery: Salon courtier, charming and flirting with the evening's guests",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "western"
+ }
+]

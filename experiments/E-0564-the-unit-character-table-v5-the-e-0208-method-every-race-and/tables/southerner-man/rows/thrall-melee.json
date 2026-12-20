@@ -1,0 +1,243 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-1",
+  "name": "Indian mace wrestler thrall",
+  "archetypeFamily": "berserker",
+  "twist": "A quiet Indian mace wrestler who fights calmly until a red fury takes him.",
+  "personality": "quiet, patient, controlled, explosive when roused",
+  "expression": "a still, heavy-browed glare held tightly in check",
+  "face": "an Indian face, warm brown skin, a clean-shaved head, a thick black moustache, heavy dark brows, a broad strong nose, quiet deep-set dark eyes",
+  "body": "musclegut",
+  "bodyText": "massive brown shoulders and arms over a big hard round belly, a thick brown chest, heavy wrestler's thighs",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short red-brown wrestling loincloth knotted firm at the hips, a thick twisted rope round the waist with nothing hanging from it, bare chest and belly, bare legs and feet",
+  "palette": [
+   [
+    "red brown",
+    "#7d3f31"
+   ],
+   [
+    "rope",
+    "#a68f66"
+   ],
+   [
+    "clay",
+    "#b48a68"
+   ]
+  ],
+  "kit": "a heavy wooden club-mace with a round bulbous head",
+  "variant": "wooden wrestler's mace",
+  "work": "Melee: fights for show in the arena",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Violent",
+  "before": "A village wrestling-pit champion who killed a cheat",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A hinged rough dark iron neck-and-wrist stock closes round his thick neck and holds both wrists in its board-like iron bar, and rough dark iron fetters close round each ankle, joined by a short heavy chain.",
+  "jobPiece": "heavy wooden mace",
+  "keepsake": "",
+  "lowerGarment": "a short red-brown wrestling loincloth knotted firm at the hips"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-2",
+  "name": "Mediterranean trident fighter thrall",
+  "archetypeFamily": "bad boy",
+  "twist": "A cocky Mediterranean trident fighter who grins at the stands and spits at the master's box.",
+  "personality": "cocky, insolent, reckless, quick-tempered",
+  "expression": "a mocking sneer, one corner of the mouth raised",
+  "face": "a Mediterranean face, light olive skin, short tousled black curls, a pierced ear with a small iron ring, a strong straight nose, a square stubbled jaw, mocking green eyes under low brows",
+  "body": "bara",
+  "bodyText": "a broad sculpted olive chest, deep-cut abs, thick olive arms and heavy thighs",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "one-shouldered armour",
+  "clothes": "a dented bronze shoulder guard and arm plate on his right side strapped across a bare chest with a cracked hide strap, a faded red pleated arena kilt to mid-thigh on a scuffed hide belt, bare left arm, hide sandals",
+  "palette": [
+   [
+    "dented bronze",
+    "#94733f"
+   ],
+   [
+    "faded red",
+    "#9b3e38"
+   ],
+   [
+    "worn white",
+    "#ddd7ca"
+   ]
+  ],
+  "kit": "a long iron trident and a weighted fishing net",
+  "variant": "trident and net",
+  "work": "Melee: fights for show in the arena",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Defiant",
+  "before": "A harbour tough sold for brawling with guards",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A broad flat rough dark iron collar sits close round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "trident and net",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-3",
+  "name": "Desert scimitar duellist thrall",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A weary Desert scimitar duellist who fights without hope and expects nothing from winning.",
+  "personality": "weary, dry, detached, skilled",
+  "expression": "a tired, flat half-lidded stare",
+  "face": "a Desert face, sun-tanned skin, long straight black hair worn loose past the shoulders, dark stubble, a high-bridged hooked nose, lean hollow cheeks, tired dark eyes",
+  "body": "hunk",
+  "bodyText": "a lean, well-muscled tanned chest and long tanned arms, a flat stomach",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "rags: sleeveless quilted gambeson",
+  "clothes": "a frayed sand-coloured quilted gambeson to the knees with the sleeves torn off at the shoulder, laced closed up the front with faded black cord, bare arms, worn sandals",
+  "palette": [
+   [
+    "dusty sand",
+    "#b9a684"
+   ],
+   [
+    "ash",
+    "#85817b"
+   ],
+   [
+    "faded black",
+    "#2f2d2c"
+   ]
+  ],
+  "kit": "a chipped curved scimitar",
+  "variant": "chipped scimitar",
+  "work": "Melee: fights for show in the arena",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Resigned",
+  "before": "A hired duellist who lost one duel too many",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles close round each wrist, joined by a short chain, with a length of chain hanging loose from the left manacle.",
+  "jobPiece": "chipped scimitar",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-4",
+  "name": "Island rower gladiator thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, mild Beach rower who swings a whalebone club and helps fallen opponents up.",
+  "personality": "gentle, mild, patient, kind",
+  "expression": "a soft, mild smile with lowered eyes",
+  "face": "a Polynesian islander face, deep brown skin, long black hair knotted in a bun at the crown, a broad soft nose, full lips, wide strong cheekbones, mild brown eyes",
+  "body": "bara",
+  "bodyText": "a huge broad brown chest, sculpted abs, massive brown shoulders and arms, thick rower's back",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a skirt",
+  "clothes": "a faded blue arena wrap skirt to the knee tied at one hip, a cracked shell-plate piece on one shoulder held by a frayed cord, bare chest, bare feet",
+  "palette": [
+   [
+    "faded blue",
+    "#5c7898"
+   ],
+   [
+    "shell",
+    "#e0d9c9"
+   ],
+   [
+    "dull coral",
+    "#bd7963"
+   ]
+  ],
+  "kit": "a long whalebone war club",
+  "variant": "whalebone club",
+  "work": "Melee: fights for show in the arena",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Docile",
+  "before": "A war-canoe rower taken in a raid",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "whalebone club",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-5",
+  "name": "Tribal herdsman spear-fighter thrall",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A determined young Tribal herdsman who volunteers for every bout with spear and hide shield.",
+  "personality": "eager, earnest, brave, hardworking",
+  "expression": "a bright, determined look, jaw set",
+  "face": "a Tribal face, rich brown skin, short black twists, a young adult face with high cheekbones, a broad nose, full lips, eager dark eyes",
+  "body": "hunk",
+  "bodyText": "a fit muscular brown build, firm brown arms and shoulders, strong runner's legs",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a goat-hide wrap tunic laced close down one side to mid-thigh, arms bare, short ash-grey cloth leggings to the knee, bare feet, a blue bead necklace",
+  "palette": [
+   [
+    "goat hide",
+    "#9a7d5c"
+   ],
+   [
+    "ash",
+    "#8b8781"
+   ],
+   [
+    "bead blue",
+    "#4f6f9a"
+   ]
+  ],
+  "kit": "a short iron-tipped spear and a round hide shield",
+  "variant": "spear and hide shield",
+  "work": "Melee: fights for show in the arena",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Earnest worker",
+  "before": "A cattle herdsman taken defending his herd",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A plain twisted grass cord is tied round his left wrist.",
+  "jobPiece": "short spear and hide shield",
+  "keepsake": "blue bead necklace"
+ }
+]

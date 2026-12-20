@@ -1,0 +1,244 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-1",
+  "name": "Mediterranean bronze-smith thrall",
+  "archetypeFamily": "daddy",
+  "twist": "A warm Mediterranean bronze smith who looks after young forge hands and misses home.",
+  "personality": "warm, patient, protective, homesick",
+  "expression": "a tired, kind half-smile",
+  "face": "a Mediterranean face, light olive skin, curly greying dark hair, a thick greying beard, kind brown eyes under heavy brows, a broad straight nose, laugh lines at the eyes",
+  "body": "bear",
+  "bodyText": "big soft-strong bear build, a broad olive chest and round belly, thick heavy arms",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "open",
+  "clothes": "a scorched scorch-grey sleeveless linen shirt torn open down the front over his olive chest and belly, short tight faded-red wool breeches to mid-thigh, a plain dull hide waistband with nothing hanging from it",
+  "palette": [
+   [
+    "scorch grey",
+    "#5d5955"
+   ],
+   [
+    "dull hide",
+    "#7a5b40"
+   ],
+   [
+    "faded red",
+    "#933f35"
+   ]
+  ],
+  "kit": "long iron forge tongs",
+  "variant": "long forge tongs",
+  "work": "Smithing: casting and finishing bronze fittings at the forge",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Enduring",
+  "before": "A harbour bronze smith with a family at home",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles on his left wrist and his right wrist, joined by a short chain, biting into his thick forearms.",
+  "jobPiece": "long forge tongs",
+  "keepsake": "",
+  "lowerGarment": "short tight faded-red wool breeches to mid-thigh"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-2",
+  "name": "Desert pattern-steel smith thrall",
+  "archetypeFamily": "craftsman",
+  "twist": "A hardy Desert pattern-steel smith who welcomes the hottest shifts and loves tired arms.",
+  "personality": "hardy, proud, focused, tireless",
+  "expression": "a satisfied, sweaty grin",
+  "face": "a Desert face, deep brown skin, a clean-shaved head, a short black beard, warm amber-brown eyes, a strong hooked nose, a square jaw",
+  "body": "bara",
+  "bodyText": "heavily muscled bara build, sculpted abs, a broad sweat-sheened brown chest and huge shoulders",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with trousers, one shoulder guard",
+  "clothes": "a cracked dark hide shoulder guard strapped over his left shoulder, a bare brown chest, tight scorched black wool breeches to the calf, a plain hide belt with nothing hanging from it",
+  "palette": [
+   [
+    "cracked hide",
+    "#6e4f36"
+   ],
+   [
+    "scorched black",
+    "#2c2a29"
+   ],
+   [
+    "ember orange",
+    "#c16a35"
+   ]
+  ],
+  "kit": "a heavy cross-peen forging hammer",
+  "variant": "cross-peen hammer",
+  "work": "Smithing: folding pattern-steel blades at the forge",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Masochistic",
+  "before": "A caravan-city blade smith famed for patterned steel",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A riveted dark iron collar with a long rough chain running from its back down to the forge, a rough iron cuff on his left wrist and another on his right wrist, the cuffs biting into his flexed arms.",
+  "jobPiece": "cross-peen forging hammer",
+  "keepsake": "",
+  "lowerGarment": "tight scorched black wool breeches to the calf"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-3",
+  "name": "Island fishhook-maker thrall",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A gentle Beach fishhook maker who files each hook kindly and adores his new household.",
+  "personality": "gentle, sweet, shy, devoted",
+  "expression": "a soft, shy smile with a faint blush",
+  "face": "a Polynesian islander face, warm tanned skin, soft dark brown curls, shy brown eyes, a broad soft nose, full lips, a small hoop in one ear",
+  "body": "hunk",
+  "bodyText": "handsome hunk build, firm tanned arms and chest, a flat stomach",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "fitted",
+  "clothes": "a short coral-grey cotton tunic wrapped and tied close to his torso, sleeves rolled to the elbow, soot-marked dull-aqua cotton knee trousers",
+  "palette": [
+   [
+    "coral grey",
+    "#b39a92"
+   ],
+   [
+    "soot",
+    "#4a4845"
+   ],
+   [
+    "dull aqua",
+    "#6e9a96"
+   ]
+  ],
+  "kit": "a small iron file and a handful of bright fishhooks",
+  "variant": "file and hooks",
+  "work": "Smithing: filing fishhooks and small fittings at the forge",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Devoted",
+  "before": "A village hook maker for the fishing boats",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A rough rope belt round his waist with a small blank wooden tag hanging at the hip.",
+  "jobPiece": "small iron file",
+  "keepsake": "a small polished cream-and-pink shell on a cord"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-4",
+  "name": "Tribal iron-smelter thrall",
+  "archetypeFamily": "zealot",
+  "twist": "A serene Tribal iron smelter who works the clay furnace as a quiet, sacred duty.",
+  "personality": "serene, devout, steady, quiet",
+  "expression": "calm, half-closed eyes, a faint peaceful smile",
+  "face": "a Tribal face, deep brown skin, long black locs bound back at the nape, serene dark eyes, high wide cheekbones, a broad nose, full lips",
+  "body": "bara",
+  "bodyText": "powerful bara build, sculpted abs, a broad deep-brown chest and heavy shoulders",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shoulder drape",
+  "clothes": "a long faded-ochre smelter's wrap pinned at his right shoulder and falling to the ankles, leaving his chest and left side bare, a clay-red cloth sash knotted at the waist",
+  "palette": [
+   [
+    "faded ochre",
+    "#b08447"
+   ],
+   [
+    "clay red",
+    "#8d4b37"
+   ],
+   [
+    "ash",
+    "#8a8781"
+   ]
+  ],
+  "kit": "a long clay bellows pipe",
+  "variant": "bellows pipe",
+  "work": "Smithing: smelting iron bloom in the clay furnace",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Serene",
+  "before": "A village iron smelter who kept the furnace rites",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A broad flat dark iron collar round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "clay bellows pipe",
+  "keepsake": "a rough lump of dark iron on a cord"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-5",
+  "name": "Indian-style sword-polisher thrall",
+  "archetypeFamily": "bad boy",
+  "twist": "A bitter Indian sword polisher who sneers at his guards and works with dangerous skill.",
+  "personality": "bitter, cocky, sharp, resentful",
+  "expression": "a mocking sneer",
+  "face": "an Indian face, tanned skin, shoulder-length black hair falling loose, dark stubble, mocking dark eyes under sharp brows, a high-bridged nose, a lean jaw",
+  "body": "hunk",
+  "bodyText": "lean-muscled hunk build, hard tanned arms and shoulders",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "covered",
+  "clothes": "a long soot-black cotton work tunic to the knees with the sleeves torn off at the shoulder, a faded-rust cloth belt, loose dull-steel-grey trousers",
+  "palette": [
+   [
+    "soot black",
+    "#2f2e2d"
+   ],
+   [
+    "dull steel",
+    "#7f8287"
+   ],
+   [
+    "faded rust",
+    "#8d4c33"
+   ]
+  ],
+  "kit": "a half-polished curved talwar blade with no hilt and a polishing cloth",
+  "variant": "curved blade",
+  "work": "Smithing: grinding and polishing blades in the armoury",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Resentful",
+  "before": "A city sword polisher caught selling stolen blades",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "half-polished curved talwar blade",
+  "keepsake": ""
+ }
+]

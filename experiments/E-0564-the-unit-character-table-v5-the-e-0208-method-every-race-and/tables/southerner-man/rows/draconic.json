@@ -1,0 +1,163 @@
+[
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-1",
+  "name": "Indian river-dragon devotee",
+  "archetypeFamily": "zealot",
+  "twist": "A fervent Indian who shares his breath with a river dragon and fasts in its honour.",
+  "personality": "fervent, devoted, intense, disciplined, warm-hearted",
+  "expression": "burning golden gaze, a rapt half-smile",
+  "face": "an Indian face, warm brown skin, a high-bridged nose, deep-set eyes of fervent gold under thick straight brows, a strong jaw under a full black beard, long matted black hair tied up high in a heavy knot",
+  "body": "hunk",
+  "bodyText": "a tall, sculpted hunk build, broad warm brown chest and shoulders, defined abs, long strong legs",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth",
+  "clothes": "a wide wolf-pelt collar edged in grey fur and strung with bone and river-pearl beads over a bare chest, thin red cords tied round both upper arms, a snug jade-green loincloth wound tight at the hips, a plain cord belt with nothing hanging from it, bare legs and feet",
+  "palette": [
+   [
+    "river jade",
+    "#1fa187"
+   ],
+   [
+    "fang cream",
+    "#f4ead1"
+   ],
+   [
+    "devotion red",
+    "#a5152a"
+   ]
+  ],
+  "kit": "a long jade-green river dragon spirit of flowing water with pale cream whiskers and fins",
+  "variant": "river water dragon",
+  "work": "Alchemy: brews cooling river-herb salves and oils in the alchemy hall",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "wolfkin",
+  "lowerGarment": "a snug jade-green loincloth wound tight at the hips"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-2",
+  "name": "Tribal feathered-dragon war chief",
+  "archetypeFamily": "born leader",
+  "twist": "A bold Tribal war chief whose feathered dragon spirit gathers every clan under its wings.",
+  "personality": "bold, commanding, generous, proud, steady",
+  "expression": "a confident level stare, chin raised",
+  "face": "a Tribal face, tanned bronze skin, high wide cheekbones, a broad straight nose, a heavy brow over commanding dark brown eyes, a firm wide mouth, clean-shaven square jaw, long straight black hair falling to the shoulder blades under a low band of green and red feathers, small iron rings in both ears",
+  "body": "bara",
+  "bodyText": "a towering bara build, massive tanned bronze shoulders and arms, a deep chest, sculpted abs, thick powerful thighs",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "orcish war-gear with feathers",
+  "clothes": "heavy dark iron-banded shoulder plates riveted to a thick leather harness, a chest guard of overlapping quetzal-green feathers on hide over the upper chest, a wide plated red war belt over a knee-length red hide kilt, iron greaves, bare muscular arms",
+  "palette": [
+   [
+    "quetzal green",
+    "#00a36c"
+   ],
+   [
+    "chief red",
+    "#d4382c"
+   ],
+   [
+    "dark iron",
+    "#3f434a"
+   ]
+  ],
+  "kit": "a winged feathered serpent-dragon spirit in emerald and scarlet plumage, and a short iron-headed war club",
+  "variant": "feathered serpent spirit",
+  "work": "Leadership: recruits and drills new fighters as the company's drill trainer",
+  "heritage": "tribal",
+  "skin": "tanned",
+  "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-3",
+  "name": "Desert veiled dragon-eye rider",
+  "archetypeFamily": "masked mystery",
+  "twist": "A veiled Desert rider who wears a dragon's glass eye and speaks only its warnings.",
+  "personality": "silent, watchful, cryptic, patient, calm",
+  "expression": "unreadable eyes above the veil",
+  "face": "a Desert face, tanned golden skin, a long fine nose bridge above the veil, almond eyes of luminous green ringed with dark kohl, sharp brows, a dark indigo lower-face veil, hair wholly covered by wound indigo wraps, a polished green glass dragon eye set in a bronze clasp at the brow",
+  "body": "lean",
+  "bodyText": "a lean, wiry build, long tanned golden arms and neck, a narrow waist, sinewy legs",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced scale-embossed hide with wrapped limbs",
+  "clothes": "a close sleeveless sand-coloured hide top embossed with small scales and laced tight up both sides, fitted sand hide breeches, forearms and shins wound in narrow indigo cloth wraps, a long indigo head wrap and lower-face veil, soft wrapped boots",
+  "palette": [
+   [
+    "dune scale",
+    "#bf9a5a"
+   ],
+   [
+    "veil indigo",
+    "#2b2763"
+   ],
+   [
+    "dragon eye green",
+    "#63e05a"
+   ]
+  ],
+  "kit": "a sand dragon spirit of swirling golden grit with glowing green eyes, and waves of shimmering glass heat",
+  "variant": "sand dragon spirit",
+  "work": "Mining: cuts desert glass and gems from the quarry seams",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-4",
+  "name": "Mediterranean dragon-play enthusiast",
+  "archetypeFamily": "hero otaku",
+  "twist": "An enthusiastic Mediterranean fan of dragon-slayer plays who befriended a real sea dragon instead.",
+  "personality": "enthusiastic, earnest, kind, talkative, imaginative",
+  "expression": "a wide delighted grin, sparkling eyes",
+  "face": "a Mediterranean face, light olive skin, a strong curved nose, round rosy cheeks, bright hazel eyes with laugh lines, a short thick brown beard, round brown curls under a small gilt-painted toy crown",
+  "body": "bear",
+  "bodyText": "a big bear build, broad soft light olive chest and shoulders, a round full belly, thick strong arms and legs",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "costume",
+  "clothingSubtype": "stage hero",
+  "clothes": "a home-sewn knee-length pink stage hero's tunic with stitched dragon emblem and puffed sleeves, belted over the belly, a short teal cape painted with scales, fitted cream leggings, soft pink boots, a small toy crown painted yellow",
+  "palette": [
+   [
+    "stage pink",
+    "#f25c9a"
+   ],
+   [
+    "sea dragon teal",
+    "#17998f"
+   ],
+   [
+    "toy-crown yellow",
+    "#f6d54a"
+   ]
+  ],
+  "kit": "a young teal sea dragon spirit wreathed in sea spray, and a wooden stage sword",
+  "variant": "young sea dragon",
+  "work": "Tailoring: sews and mends costumes and clothes at the loom and needle",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "western"
+ }
+]

@@ -1,0 +1,163 @@
+[
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-1",
+  "name": "Desert twin-scimitar wanderer",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A quiet Desert wanderer whose twin scimitars speak once, quickly, and then return to silence.",
+  "personality": "calm, watchful, patient, self-possessed",
+  "expression": "still, level gaze, mouth closed",
+  "face": "a Desert face, warm brown skin, a strong high-bridged nose, deep-set still dark brown eyes under straight heavy brows, a short neat black beard along a square jaw, black hair hidden under a loose moon-pale headcloth",
+  "body": "bara",
+  "bodyText": "heavily muscled bara build, broad warm brown chest and sculpted abs, thick arms",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "long ink-black desert robe worn open from collar to waist over the bare chest, a wide wrapped night-sand waistband in several turns, loose dark trousers gathered at the ankle, soft boots, loose pale headcloth",
+  "palette": [
+   [
+    "night sand",
+    "#8f7a5c"
+   ],
+   [
+    "ink black",
+    "#111216"
+   ],
+   [
+    "pale moon",
+    "#e7e6d7"
+   ]
+  ],
+  "kit": "two matched curved scimitars in plain dark scabbards",
+  "variant": "twin scimitars",
+  "work": "Survival: tracking and hunting game in the hills, curing the hides",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-2",
+  "name": "Tribal jaguar-hide raider",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A grinning, reckless Tribal jungle raider who swings two obsidian-edged clubs and taunts his foes.",
+  "personality": "reckless, boisterous, bold, playful",
+  "expression": "wide wild grin, eyes alight",
+  "face": "a Tribal face, tanned golden-brown skin, broad high cheekbones, a wide strong mouth, wild bright brown eyes, long straight black hair strung with jade beads, gold rings in both ears",
+  "body": "bara",
+  "bodyText": "broad bara build, tanned golden-brown chest and deep sculpted abs, heavy shoulders and thighs",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth with hooded mantle",
+  "clothes": "jaguar-hide mantle with the cat's head worn as a hood, open over the bare chest and shoulders, a jade-plated belt with nothing hanging from it, snug black hide loincloth, jade beads at the wrists",
+  "lowerGarment": "snug black hide loincloth",
+  "palette": [
+   [
+    "jaguar gold",
+    "#d69a2d"
+   ],
+   [
+    "jade",
+    "#17a67a"
+   ],
+   [
+    "obsidian",
+    "#1a1820"
+   ]
+  ],
+  "kit": "two wooden war clubs edged with rows of black obsidian blades",
+  "variant": "obsidian-edged clubs",
+  "work": "Mining: quarrying black obsidian from the cliff face",
+  "heritage": "tribal",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-3",
+  "name": "Indian masked katar fighter",
+  "archetypeFamily": "masked mystery",
+  "twist": "A masked Indian rooftop fighter who strikes with paired punch daggers and vanishes without a word.",
+  "personality": "silent, elusive, precise, wary",
+  "expression": "sharp, narrowed eyes above the mask",
+  "face": "an Indian face, brown skin, long almond-shaped sharp light brown eyes lined dark, fine straight black brows, a narrow straight nose under a smooth deep-blue lower-face mask edged in gold, short black hair under a cloth hood",
+  "body": "lean",
+  "bodyText": "lean, wiry build, long bare brown arms with corded muscle, narrow waist",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "sleeveless wrapped coat-suit, ninja-style",
+  "clothes": "close sleeveless deep-blue wrapped cloth coat-suit crossing at the chest, fine mesh panel at the throat, bare arms, smoke-lilac sash bound tight at the waist, fitted wrapped leggings, soft cloth hood, gold-edged lower-face mask",
+  "palette": [
+   [
+    "deep night",
+    "#17204a"
+   ],
+   [
+    "smoke lilac",
+    "#8f88a8"
+   ],
+   [
+    "flash gold",
+    "#f1c232"
+   ]
+  ],
+  "kit": "a pair of katar punch daggers with gold-chased H-shaped grips",
+  "variant": "paired katars",
+  "work": "Roguery: the Salon's silent courtier, serving and charming guests with quiet grace",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-4",
+  "name": "Mediterranean twin-cleaver brawler",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A scornful Mediterranean brawler with two heavy cleavers who mocks heroes and covers their retreat.",
+  "personality": "scornful, sardonic, stubborn, protective underneath",
+  "expression": "crooked sneer, one brow raised",
+  "face": "a Mediterranean face, light olive skin, a long slash scar from the left brow down to the jaw, a strong hooked nose, heavy-lidded sneering brown eyes, rough black stubble, shaggy black hair falling to the collar",
+  "body": "musclegut",
+  "bodyText": "musclegut build, thick light olive forearms and heavy shoulders, a big round firm belly",
+  "mark": "face scar: long slash from brow to jaw",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight waistcoat over straining shirt",
+  "clothes": "fitted plum leather waistcoat with embossed leaf panels and a high elven collar, buttoned tight over a straining oat-grey linen shirt with sleeves rolled to the elbow, copper-brown buttons, snug oat-grey hose, short boots",
+  "palette": [
+   [
+    "plum leather",
+    "#5a2a4a"
+   ],
+   [
+    "oat grey",
+    "#b8b2a0"
+   ],
+   [
+    "copper",
+    "#b87333"
+   ]
+  ],
+  "kit": "two heavy square butcher's cleavers",
+  "variant": "twin cleavers",
+  "work": "Cooking: the camp butcher, jointing meat for the kitchen",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "elven"
+ }
+]

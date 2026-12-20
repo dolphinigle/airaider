@@ -1,0 +1,204 @@
+[
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-1",
+  "name": "Island pit-roast showman cook",
+  "archetypeFamily": "showman",
+  "twist": "A dazzling Beach pit-roast cook who tosses flaming pans and bows to the whole supper crowd.",
+  "personality": "flamboyant, generous, loud, warm, proud",
+  "expression": "a wide, dazzling showman's grin",
+  "face": "an Island face, warm brown skin, a broad soft nose, high round cheekbones, bright golden-brown eyes, black hair in a high topknot with a shaved undercut, pierced ears with small shell studs",
+  "body": "bara",
+  "bodyText": "broad, heavily muscled bara build, sculpted abs, warm brown skin over a deep chest and thick arms",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with trunks",
+  "clothes": "bare chest, snug flame-orange hibiscus-printed short trunks, plumeria-cream shell-trimmed belt with nothing hanging from it, lagoon-blue and cream plumeria wrist garlands",
+  "palette": [
+   [
+    "flame orange",
+    "#ff6f2c"
+   ],
+   [
+    "lagoon",
+    "#16a6b0"
+   ],
+   [
+    "plumeria cream",
+    "#fff0cf"
+   ]
+  ],
+  "kit": "a pair of long iron roasting forks and a pit spit with a glazed roast",
+  "variant": "roasting forks",
+  "work": "Cooking: pit-roasts meat for the mess hall's supper",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern",
+  "lowerGarment": "snug flame-orange hibiscus-printed short trunks"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-2",
+  "name": "Indian-style lentil cook",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, gentle Indian cook who stirs lentils all morning and fills every plate without hurry.",
+  "personality": "calm, patient, kind, unhurried, generous",
+  "expression": "a soft, contented half-smile",
+  "face": "an Indian-style face, brown skin, round full cheeks, a broad nose, heavy-lidded soft black eyes, short wavy black hair under a folded head towel, a neat round black beard",
+  "body": "musclegut",
+  "bodyText": "huge musclegut build, big strong arms and a big round belly, smooth brown skin on broad forearms",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "cook's tunic",
+  "clothes": "roomy knee-length saffron kitchen tunic with a curry-leaf green hem border, sleeves pushed to the elbow, chalk-white waistcloth wrapped to the ankle, folded chalk-white head towel",
+  "palette": [
+   [
+    "saffron",
+    "#f2a516"
+   ],
+   [
+    "chalk white",
+    "#f7f4ec"
+   ],
+   [
+    "curry leaf",
+    "#3f6b3a"
+   ]
+  ],
+  "kit": "a giant wooden ladle and a wide brass cauldron of lentils",
+  "variant": "brass cauldron",
+  "work": "Cooking: cooks the daily lentil pots in the kitchen and serves the mess hall",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-3",
+  "name": "Desert coffee-and-sweets cook",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A softly smiling Desert coffee and sweets cook who hears every secret told at his table.",
+  "personality": "charming, attentive, patient, calculating, smooth",
+  "expression": "a soft, knowing smile, eyes half-lidded",
+  "face": "a Desert face, fair skin, a high-bridged nose, almond-shaped honey eyes lined with kohl, fine arched brows, smooth shoulder-length dark auburn hair, a neat goatee, one pierced ear with a bone ring",
+  "body": "hunk",
+  "bodyText": "fit hunk build, defined chest and flat stomach, fair lightly sun-warmed skin on the bare chest and arms",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "rosewater-dyed hide vest strung with bone beads, wolf-fur trim at the collar, worn open over a bare chest, loose coffee-brown trousers, antique-brass rings on a narrow belt",
+  "palette": [
+   [
+    "coffee",
+    "#4a2c20"
+   ],
+   [
+    "rosewater",
+    "#f0b7bd"
+   ],
+   [
+    "antique brass",
+    "#b08a3e"
+   ]
+  ],
+  "kit": "a long-handled brass coffee pot and a tray of honey pastries",
+  "variant": "brewing pot",
+  "work": "Cooking: brews coffee and bakes honey sweets for the mess hall",
+  "heritage": "desert",
+  "skin": "fair",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-4",
+  "name": "Mediterranean galley cook",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A devoted Mediterranean cook who runs his captain's table and never serves a plate he doubts.",
+  "personality": "devoted, exacting, proud, discreet, steady",
+  "expression": "a composed, faintly proud look",
+  "face": "a Mediterranean face, light olive skin, a straight Roman nose, strong dark brows over dark hazel eyes, a square clean-shaven jaw, black curls slicked back",
+  "body": "hunk",
+  "bodyText": "trim hunk build, firm chest and shoulders filling the fitted jacket, light olive forearms",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted galley jacket",
+  "clothes": "fitted gull-white short galley jacket buttoned tight across the chest, sleeves rolled to the forearm, aqua sash knotted at the waist, pressed aubergine trousers",
+  "palette": [
+   [
+    "gull white",
+    "#f5f7f7"
+   ],
+   [
+    "aqua",
+    "#4fb7bf"
+   ],
+   [
+    "aubergine",
+    "#4a2545"
+   ]
+  ],
+  "kit": "a long filleting knife and a glazed clay fish platter",
+  "variant": "filleting knife",
+  "work": "Cooking: prepares the captain's table and fish dishes in the kitchen",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-5",
+  "name": "Tribal coal-grill cook",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A fiery Tribal cook who grills over volcano-hot coals and shouts down anyone who bullies his helpers.",
+  "personality": "fiery, protective, brave, loud, honest",
+  "expression": "a fierce, fired-up grin",
+  "face": "a Tribal face, deep brown skin, a broad nose, a strong square jaw, thick brows over fierce brown eyes, a short spiky mohawk dyed dark red",
+  "body": "bara",
+  "bodyText": "massive bara build, sculpted abs and bulging arms, deep brown skin with a sheen of heat",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with studded quilted breeches",
+  "clothes": "bare chest, tight ember-red quilted wool breeches to mid-calf with iron studs down the side seams, a plain iron-buckled soot-black belt with nothing hanging from it, a soot-black pitmaster's kerchief knotted high at the throat, pepper-green cords on both wrists",
+  "palette": [
+   [
+    "ember red",
+    "#d6301c"
+   ],
+   [
+    "soot",
+    "#26211f"
+   ],
+   [
+    "pepper green",
+    "#88a82f"
+   ]
+  ],
+  "kit": "long iron grill tongs and a woven basket of chilli peppers",
+  "variant": "grill tongs",
+  "work": "Cooking: grills meat over coals for the mess hall",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "orcish",
+  "lowerGarment": "tight ember-red quilted wool breeches to mid-calf"
+ }
+]

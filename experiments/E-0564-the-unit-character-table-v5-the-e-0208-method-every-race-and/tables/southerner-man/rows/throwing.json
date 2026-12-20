@@ -1,0 +1,163 @@
+[
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-1",
+  "name": "Mediterranean bronze-caster disc thrower",
+  "archetypeFamily": "craftsman",
+  "twist": "A proud Mediterranean bronze-caster who throws only the heavy discs he has poured and balanced himself.",
+  "personality": "proud, patient, exacting, warm",
+  "expression": "focused, a small satisfied smile",
+  "face": "a Mediterranean face, warm olive skin, tight short dark brown curls and a full dark beard, focused brown eyes under heavy straight brows, a strong straight nose, a broad square jaw",
+  "body": "bara",
+  "bodyText": "massive sculpted chest and arms, hard defined abs, warm olive skin over broad shoulders and back",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "harness",
+  "clothes": "a thick brown casting-leather strap from one shoulder across the bare chest, a short white linen waistcloth wrapped and knotted at the hip, a wide red-dyed leather belt, leather forearm guards, sturdy sandals",
+  "palette": [
+   [
+    "cast bronze",
+    "#9c6a2f"
+   ],
+   [
+    "plaster white",
+    "#f5f2ea"
+   ],
+   [
+    "oven red",
+    "#c9452b"
+   ]
+  ],
+  "kit": "a stack of heavy edged bronze throwing discs in a leather case",
+  "variant": "edged bronze discs",
+  "work": "Smithing: casts bronze fittings and blades at the forge",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-2",
+  "name": "Tribal barbed-spear fisherman",
+  "archetypeFamily": "berserker",
+  "twist": "A soft-voiced Tribal fisherman whose barbed spears fly in a red frenzy once blood is drawn.",
+  "personality": "soft-spoken, calm, gentle, ferocious when roused",
+  "expression": "quiet, heavy-lidded calm with a red glint",
+  "face": "a Tribal face, deep brown skin, thick short black locs reddened with clay, bloodshot brown eyes, a broad soft nose, full lips, high wide cheekbones streaked with red clay paint",
+  "body": "bara",
+  "bodyText": "huge sculpted chest and shoulders, hard abs, deep brown skin painted in bold red clay streaks over chest and arms",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth",
+  "clothes": "bare torso in red clay body paint, a snug plum-dyed twisted bark loincloth, a woven river-blue cord belt with nothing hanging from it, blue cord ankle wraps",
+  "palette": [
+   [
+    "red clay",
+    "#c65f3c"
+   ],
+   [
+    "river blue",
+    "#3f7fa0"
+   ],
+   [
+    "bark plum",
+    "#5c3a5e"
+   ]
+  ],
+  "kit": "a bundle of long barbed fishing spears bound with blue cord",
+  "variant": "barbed fish spears",
+  "work": "Survival: spears and smokes fish for the camp",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "lowerGarment": "a snug plum-dyed twisted bark loincloth"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-3",
+  "name": "Desert ambassador's clerk quill thrower",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A polite Desert ambassador's clerk who throws hidden quills of steel and never stops smiling.",
+  "personality": "polite, clever, patient, quietly ruthless",
+  "expression": "a soft, endless smile",
+  "face": "a Desert face, fair skin, smooth short dark brown hair and a small neat beard, smiling hazel eyes with long lashes, a high-bridged narrow nose, fine arched brows",
+  "body": "lean",
+  "bodyText": "lean, wiry build with long limbs and narrow waist, fair skin",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "cassock-coat",
+  "clothes": "a high-collared clerk-grey cassock-coat buttoned to the throat, a crisp white ruff, a long grey cape lined in poison green, narrow dark trousers, polished boots",
+  "palette": [
+   [
+    "clerk grey",
+    "#8b8f9b"
+   ],
+   [
+    "quill white",
+    "#f8f8f4"
+   ],
+   [
+    "poison green",
+    "#4fae3d"
+   ]
+  ],
+  "kit": "a slim case of steel writing quills used as darts",
+  "variant": "steel quill darts",
+  "work": "Negotiation: brokers trade deals for the company",
+  "heritage": "desert",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-4",
+  "name": "Island shell-knife diver for hire",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold Beach diver for hire who throws shell-edged knives and counts coins, never friends.",
+  "personality": "cold, calculating, self-reliant, unhurried",
+  "expression": "flat, cool stare",
+  "face": "a Polynesian islander face, brown skin, sleek short black hair combed back, cold pale brown eyes, a broad nose, full lips, a strong clean-shaven jaw",
+  "body": "hunk",
+  "bodyText": "muscular swimmer's build with broad shoulders and a tapered waist, smooth brown arms",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide",
+  "clothes": "a close seal-grey hide vest laced tight up the front with bare arms, a short soft seal-fur trim at the collar, tight dark plum hide trousers, a knife belt with abalone buckle",
+  "palette": [
+   [
+    "seal grey",
+    "#66707a"
+   ],
+   [
+    "abalone",
+    "#7fd0c0"
+   ],
+   [
+    "deep plum",
+    "#41203f"
+   ]
+  ],
+  "kit": "a belt of shell-edged throwing knives",
+  "variant": "shell-edged knives",
+  "work": "Roguery: charms guests at the Salon",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "northern"
+ }
+]

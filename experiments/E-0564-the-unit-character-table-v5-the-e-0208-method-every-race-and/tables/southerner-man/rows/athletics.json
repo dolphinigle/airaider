@@ -1,0 +1,205 @@
+[
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-1",
+  "name": "Mediterranean stonewall builder",
+  "archetypeFamily": "daddy",
+  "twist": "A warm, fatherly Mediterranean stonewall builder who lifts the heaviest blocks and calls everyone to rest.",
+  "personality": "warm, fatherly, steady, protective, good-humoured",
+  "expression": "a warm, crinkle-eyed smile",
+  "face": "a Mediterranean face with light olive skin, a strong straight nose, deep-set warm brown eyes with laugh lines, heavy dark brows, short dark brown curls greying at the temples and a thick full beard",
+  "body": "bear",
+  "bodyText": "big, broad bear build, heavy shoulders and thick arms, a broad olive chest over a solid round belly",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shouldered jerkin",
+  "clothes": "a rust-red quilted stonemason's jerkin with a single strap over the left shoulder, baring the right side of his chest, belly and arm, snug limestone-grey canvas knee breeches, deep olive leather knee pads, a plain leather belt with nothing hanging from it, sturdy boots",
+  "palette": [
+   [
+    "rust",
+    "#b4532a"
+   ],
+   [
+    "limestone",
+    "#d8d0bd"
+   ],
+   [
+    "deep olive",
+    "#4c5530"
+   ]
+  ],
+  "kit": "a wooden stone hod and a square-headed mason's hammer",
+  "variant": "hod and mason's hammer",
+  "work": "Athletics: Work Yard labour, building dry-stone walls and hauling stone blocks",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "lowerGarment": "snug limestone-grey canvas knee breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-2",
+  "name": "Island boat hauler",
+  "archetypeFamily": "cool guy",
+  "twist": "A relaxed Beach islander who hauls the boats ashore alone and never looks tired or hurried.",
+  "personality": "relaxed, unhurried, confident, quietly strong",
+  "expression": "a lazy half-smile, heavy-lidded calm",
+  "face": "a Polynesian islander face with tanned golden-brown skin, high wide cheekbones, a broad straight nose, pale green eyes under straight dark brows, sun-bleached blond hair over brown roots in a loose half-tied bun",
+  "body": "hunk",
+  "bodyText": "tall hunk build, long muscled limbs, a defined tanned chest and abs, broad sun-browned shoulders",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with breeches",
+  "clothes": "bare chest, short fitted navy breeches cut above the knee, a plain rope belt with nothing hanging from it, bleached rope cords wound at the wrists, a thin coral orange cord at the neck",
+  "palette": [
+   [
+    "navy",
+    "#1d2f55"
+   ],
+   [
+    "bleached rope",
+    "#e2d2ae"
+   ],
+   [
+    "coral orange",
+    "#f2744b"
+   ]
+  ],
+  "kit": "a thick coiled hauling rope and two wooden boat rollers",
+  "variant": "hauling rope and rollers",
+  "work": "Athletics: Work Yard labour, hauling boats and heavy loads up from the shore",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern",
+  "lowerGarment": "short fitted navy breeches cut above the knee"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-3",
+  "name": "Tribal log splitter",
+  "archetypeFamily": "berserker",
+  "twist": "A quiet Tribal log splitter whose wedge-hammer turns savage whenever anyone threatens the work yard.",
+  "personality": "quiet, watchful, intense, loyal, fierce when roused",
+  "expression": "a still, smouldering stare",
+  "face": "a Tribal face with deep brown skin, a broad nose, full lips, a strong square jaw, intense dark brown eyes under a heavy brow, thick short black locs tied up high",
+  "body": "bara",
+  "bodyText": "massive bara build, sculpted brown pecs and abs, huge shoulders and arms, broad claw-mark scars running down the brown back",
+  "mark": "body scar: broad claw marks down the back",
+  "heightCm": 188,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth",
+  "clothes": "bare torso, red-dyed hide breechclout, a woven charcoal belt with nothing hanging from it, bone-white cords tied at the ankles",
+  "palette": [
+   [
+    "ochre red",
+    "#a83a22"
+   ],
+   [
+    "charcoal",
+    "#2b2a2c"
+   ],
+   [
+    "bone",
+    "#e9dfc6"
+   ]
+  ],
+  "kit": "a set of iron splitting wedges and a short-handled sledgehammer",
+  "variant": "wedges and sledgehammer",
+  "work": "Athletics: Work Yard labour, splitting logs and stacking firewood",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "lowerGarment": "red-dyed hide breechclout"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-4",
+  "name": "Desert well digger",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A dry, gloomy Desert well digger who works his shovel hard while expecting every well to fail.",
+  "personality": "dry, gloomy, sardonic, hardworking, secretly caring",
+  "expression": "a flat, unimpressed look with one raised brow",
+  "face": "a Desert face with tanned skin, a high-bridged hooked nose, sharp cheekbones, narrow sharp amber eyes under dark straight brows, jaw-length straight black hair and dark stubble",
+  "body": "hunk",
+  "bodyText": "lean-waisted hunk build, broad shoulders and a firm chest, tanned muscled forearms",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted elven coat-tunic",
+  "clothes": "fitted high-necked fern-green elven coat-tunic to mid-thigh with silver clasps down the chest and sand-gold trim, close pewter-grey trousers, tall soft boots",
+  "palette": [
+   [
+    "fern",
+    "#5f8f4e"
+   ],
+   [
+    "pewter",
+    "#8a9096"
+   ],
+   [
+    "sand gold",
+    "#d9b15f"
+   ]
+  ],
+  "kit": "a long iron well shovel and a small wooden bucket winch",
+  "variant": "shovel and winch",
+  "work": "Athletics: Work Yard labour, digging and clearing wells and hauling up water",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-5",
+  "name": "Indian sack porter",
+  "archetypeFamily": "nice guy",
+  "twist": "A friendly Indian porter who carries the heaviest sacks and always asks others about their day.",
+  "personality": "friendly, kind, chatty, dependable",
+  "expression": "a warm, open grin",
+  "face": "an Indian face with brown skin, large kind dark brown eyes, a soft rounded nose, full cheeks, a short black crop and a full black moustache",
+  "body": "musclegut",
+  "bodyText": "musclegut build, thick strong arms and shoulders, a brown chest over a big round belly",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-front jacket",
+  "clothes": "short indigo happi-style work jacket with turmeric edging hanging open over a bare chest and round belly, a turmeric waist sash, dove-white trousers tied at the ankles",
+  "palette": [
+   [
+    "indigo",
+    "#37428c"
+   ],
+   [
+    "turmeric",
+    "#e2a21f"
+   ],
+   [
+    "dove white",
+    "#efeee8"
+   ]
+  ],
+  "kit": "a wooden sack-carrying frame and a padded shoulder pad",
+  "variant": "sack frame",
+  "work": "Athletics: Work Yard labour, carrying grain sacks and stores to the storehouse",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "eastern"
+ }
+]

@@ -1,0 +1,203 @@
+[
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-1",
+  "name": "Island log-drum dancer",
+  "archetypeFamily": "genki",
+  "twist": "A bouncing Beach drummer who plays the hollow log drums and pulls everyone into the dance.",
+  "personality": "cheerful, tireless, loud, friendly",
+  "expression": "big open grin, bright eyes",
+  "face": "A Polynesian islander face, warm brown skin, bouncy black curls held back by a frangipani flower band, sparkling dark brown eyes, a broad soft nose, high round cheekbones, a wide white grin",
+  "body": "hunk",
+  "bodyText": "broad toned hunk build, smooth warm brown chest and shoulders, strong arms and legs",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a leaf skirt",
+  "clothes": "knee-length lime-green ti-leaf skirt over a plum-red waist wrap, bare chest, frangipani-yellow flower armbands and anklets, bare feet",
+  "palette": [
+   [
+    "leaf lime",
+    "#a4d037"
+   ],
+   [
+    "frangipani yellow",
+    "#ffe27a"
+   ],
+   [
+    "plum red",
+    "#8c1c3f"
+   ]
+  ],
+  "kit": "a pair of carved hollow slit log drums on a low wooden stand and two wooden mallets",
+  "variant": "slit log drums",
+  "work": "Artistry: drummer for the camp's feasts and dances",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-2",
+  "name": "Desert oud player",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A world-weary Desert oud player who believes in nothing but a well-tuned string.",
+  "personality": "weary, dry, sardonic, quietly skilled",
+  "expression": "bored half-lidded smirk",
+  "face": "A Desert face, sun-tanned skin, long black hair half tied back, dark stubble, heavy-lidded grey eyes, a high-bridged nose, lean hollow cheeks, a silver ring in one ear",
+  "body": "hunk",
+  "bodyText": "lean-muscled hunk build, tanned chest and flat stomach bare under the coat",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "worn knee-length wolf-grey wool coat with a shaggy fur edge, hanging open over a bare chest, pale bone-bead belt, fitted dark pomegranate-red trousers, soft grey boots",
+  "palette": [
+   [
+    "wolf grey",
+    "#77736f"
+   ],
+   [
+    "pomegranate",
+    "#8e2233"
+   ],
+   [
+    "pale bone",
+    "#ebe2cf"
+   ]
+  ],
+  "kit": "a pear-shaped oud with a dark wood bowl and a bone plectrum",
+  "variant": "pear-shaped oud",
+  "work": "Artistry: oud player for the mess hall and the tavern",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-3",
+  "name": "Mediterranean pyramid acrobat",
+  "archetypeFamily": "golden himbo",
+  "twist": "A beaming Mediterranean acrobat who holds up the whole human pyramid and thanks the crowd happily.",
+  "personality": "sunny, simple, strong, generous",
+  "expression": "huge sunny smile",
+  "face": "A Mediterranean face, light olive skin, golden-brown short curly crop, bright blue-green eyes, a straight strong nose, a square jaw, a dimpled beaming smile",
+  "body": "bara",
+  "bodyText": "massive sculpted bara build, broad olive chest, ridged abs, thick arms and thighs",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "acrobat's trunks",
+  "clothes": "bare chest, tight white-and-red striped trunks, tomato-red leather wrist straps, azure cloth ankle wraps, bare feet",
+  "lowerGarment": "tight white-and-red striped trunks",
+  "palette": [
+   [
+    "tomato",
+    "#e0402f"
+   ],
+   [
+    "milk white",
+    "#fffaf0"
+   ],
+   [
+    "azure",
+    "#2f8fe0"
+   ]
+  ],
+  "kit": "a short azure-painted balancing pole and coiled leather climbing straps",
+  "variant": "strongman acrobatics",
+  "work": "Artistry: acrobat and strongman in the camp's shows",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-4",
+  "name": "Indian temple-hall dancer",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A severe Indian temple-hall dancer who holds every pose exactly and corrects even his musicians.",
+  "personality": "exacting, proud, disciplined, graceful",
+  "expression": "cool exacting stare",
+  "face": "An Indian face, deep brown skin, smooth long black hair in a tight knot, piercing black eyes lined with kohl, sharp high cheekbones, a fine straight nose, gold studs in both ears",
+  "body": "slender",
+  "bodyText": "tall slender dancer's build, long legs, lean brown arms, a narrow waist",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted dance silks",
+  "clothes": "high-waisted pleated lotus-magenta silk dance trousers fanning at the knees, fitted short-sleeved emerald silk top close to the chest, temple-gold belt, strings of gold ankle bells",
+  "palette": [
+   [
+    "lotus magenta",
+    "#d13a86"
+   ],
+   [
+    "emerald",
+    "#0f7a55"
+   ],
+   [
+    "temple gold",
+    "#e0b23c"
+   ]
+  ],
+  "kit": "strings of gold ankle bells and a pair of small brass hand cymbals",
+  "variant": "classical dance",
+  "work": "Artistry: classical dancer for the company's guests",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-5",
+  "name": "Tribal humming singer",
+  "archetypeFamily": "gentle giant",
+  "twist": "A massive, shy Tribal singer whose low humming songs put the whole restless camp to sleep.",
+  "personality": "shy, gentle, patient, warm",
+  "expression": "shy soft half-smile",
+  "face": "A Tribal face, deep brown skin, a shaved head, a short full black beard, soft brown eyes, a broad nose, a heavy kind brow",
+  "body": "bara",
+  "bodyText": "huge sculpted bara build, broad brown chest, deep pecs, thick strong arms",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shoulder mantle",
+  "clothes": "iron-brown hide mantle over one shoulder fastened with iron rings, bare chest, wide hide belt, long loose sage-green trousers, sunset-peach cloth ankle wraps",
+  "palette": [
+   [
+    "iron brown",
+    "#5a4a42"
+   ],
+   [
+    "sage",
+    "#9db08a"
+   ],
+   [
+    "sunset peach",
+    "#f7a984"
+   ]
+  ],
+  "kit": "a long carved wooden drone pipe",
+  "variant": "drone-pipe song",
+  "work": "Artistry: singer of evening songs for the camp",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "orcish"
+ }
+]

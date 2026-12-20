@@ -1,0 +1,162 @@
+[
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-1",
+  "name": "Tribal ancestor-mask dancer",
+  "archetypeFamily": "zealot",
+  "twist": "A fervent Tribal mask dancer who lets every ancestor speak in turn and thanks them aloud.",
+  "personality": "fervent, joyful, devout, warm, loud",
+  "expression": "an ecstatic open-mouthed smile, eyes shining",
+  "face": "a Tribal face with warm brown skin, a broad soft nose, high wide cheekbones and full lips; short black hair; a full black beard brushed with lines of white clay paint; bright, ecstatic dark brown eyes",
+  "body": "bear",
+  "bodyText": "a big broad bear build, a heavy chest and thick shoulders, a soft round belly over solid muscle, warm brown skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "costume",
+  "clothingSubtype": "ancestor dancer",
+  "clothes": "a long golden raffia ancestor-dance cape hanging from the shoulders, a carved wooden festival mask pushed up on his head, a bare broad chest, a knee-length berry-and-green patterned wrap kilt, raffia anklets",
+  "palette": [
+   [
+    "raffia",
+    "#d9b560"
+   ],
+   [
+    "ancestor berry",
+    "#8f2d5c"
+   ],
+   [
+    "festival green",
+    "#2f8a4a"
+   ]
+  ],
+  "kit": "a cord of small carved wooden ancestor masks and the glowing ancestor spirits that rise from them",
+  "variant": "ancestor mask spirits",
+  "work": "Artistry: performs ancestor mask dances with drumming for the camp",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-2",
+  "name": "Island drowned-crew bell warden",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Beach guardian who commands a drowned crew's ghosts and has promised them all rest.",
+  "personality": "silent, steadfast, solemn, loyal",
+  "expression": "a calm, solemn gaze with closed lips",
+  "face": "a Polynesian islander face with brown skin, a broad nose, strong square jaw and heavy brows; long black braids with a wet sheen; a short full black beard; solemn, steady dark brown eyes",
+  "body": "bara",
+  "bodyText": "a massive bara build, a broad chest, sculpted abs, thick arms, sea-darkened brown skin on the forearms and neck",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "mail",
+  "clothes": "a hip-length dark green mail shirt crusted with small barnacles, pale whale-bone pauldrons, a kelp-dark half-cloak over one shoulder, bare brown forearms, fitted dark trousers, wrapped boots",
+  "palette": [
+   [
+    "drowned green",
+    "#37594f"
+   ],
+   [
+    "whale bone",
+    "#e3dcc8"
+   ],
+   [
+    "ghost blue",
+    "#86c5ee"
+   ]
+  ],
+  "kit": "an old brass ship's bell on a short rope, the pale blue ghosts of a drowned crew",
+  "variant": "drowned crew ghosts",
+  "work": "Survival: casts and hauls fishing nets for the camp's table",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-3",
+  "name": "Desert lamp-spirit wanderer",
+  "archetypeFamily": "free spirit",
+  "twist": "A carefree Desert wanderer who frees spirits from old lamps and roams wherever their wind blows.",
+  "personality": "carefree, easy-going, curious, generous, restless",
+  "expression": "a loose, bright grin, eyes half-narrowed with amusement",
+  "face": "a Desert face with sun-tanned skin, a high-bridged nose, sharp cheekbones and dark arched brows; deep blue hair in a long high ponytail; a small neat beard; carefree turquoise eyes; pierced ears with brass hoops",
+  "body": "hunk",
+  "bodyText": "a tall hunk build, broad shoulders, a firm chest and defined abs, tanned golden-brown skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a short thin smoke-violet vest worn open over a bare chest, wide brass cuffs on both wrists, a brass-buckled sash, full wind-blue trousers gathered at the ankle, soft sandals",
+  "palette": [
+   [
+    "smoke violet",
+    "#9a6bd6"
+   ],
+   [
+    "lamp brass",
+    "#d6a63f"
+   ],
+   [
+    "wind blue",
+    "#18c0de"
+   ]
+  ],
+  "kit": "an open old brass oil lamp, freed spirits of smoke and wind curling around him",
+  "variant": "freed lamp spirits",
+  "work": "Roguery: charms the Salon's guests as a courtier with travellers' tales",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-4",
+  "name": "Mediterranean catacomb skull guide",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A tired old Mediterranean catacomb guide whose chattering skull spirits know every road he has forgotten.",
+  "personality": "weary, dry, sardonic, patient, quietly kind",
+  "expression": "a tired half-smile under heavy eyelids",
+  "face": "a Mediterranean face with light olive skin, a long Roman nose, deep-set eyes, a lined brow and hollow cheeks; thin grey shoulder-length hair; a short grey beard; weary grey-brown eyes",
+  "body": "mature",
+  "bodyText": "a lean mature build, still-broad firm shoulders, a long frame, light olive skin",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "Gothic greatcoat",
+  "clothes": "a long worn black Gothic greatcoat with a shoulder capelet and the deep hood down, a loose dust-beige linen shirt, a loosely knotted amber neckcloth, wide dark trousers, scuffed boots",
+  "palette": [
+   [
+    "catacomb dust",
+    "#aaa08c"
+   ],
+   [
+    "coat black",
+    "#26232b"
+   ],
+   [
+    "candle amber",
+    "#e8983a"
+   ]
+  ],
+  "kit": "a tall iron candle staff, small floating skull spirits with candle-flame eyes",
+  "variant": "skull spirits",
+  "work": "Lore: curator of the camp's old maps and relics",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "western"
+ }
+]

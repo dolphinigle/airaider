@@ -1,0 +1,163 @@
+[
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-1",
+  "name": "Mediterranean hill-shrine keeper",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A solemn Mediterranean hill-shrine keeper who stands watch in prayer through every storm.",
+  "personality": "solemn, steadfast, patient, quietly protective",
+  "expression": "calm, lowered gaze, a firm closed mouth",
+  "face": "a Mediterranean face, light olive skin, a strong straight nose, heavy dark brows over deep-set devout brown eyes, high cheekbones, short black hair and a full dark beard trimmed close at the cheeks",
+  "body": "bara",
+  "bodyText": "massive sculpted bara build, broad olive chest and thick arms, hard flat abs under the robe's weight",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "layered eastern robe",
+  "clothes": "long layered slate-teal robe in an eastern cut with a crossed collar and wide sleeves, a darker teal under-layer at the neck, a wide pale rose sash wound high at the waist with olive-gold edging, plain leather sandals",
+  "palette": [
+   [
+    "slate teal",
+    "#37596b"
+   ],
+   [
+    "wild olive gold",
+    "#b9b34a"
+   ],
+   [
+    "pale rose",
+    "#e9c3bf"
+   ]
+  ],
+  "kit": "a heavy iron-shod hardwood prayer staff, shoulder high, with a pale white ward of light around its head",
+  "variant": "warding prayer staff",
+  "work": "Crafting: carving bowls, spoons and woodenware in the workshop",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-2",
+  "name": "Tribal shrine guard",
+  "archetypeFamily": "scary softie",
+  "twist": "A fearsome Tribal shrine guard whose bellowed prayers shake walls and whose hugs comfort the grieving.",
+  "personality": "loud, fierce-looking, tender-hearted, devoted, protective",
+  "expression": "a fierce scowl with soft eyes",
+  "face": "a Tribal face, warm brown skin, a broad flat nose, a heavy square jaw, thick brows over fierce dark brown eyes, full lips, black locs falling to the shoulders, a rough short beard",
+  "body": "bara",
+  "bodyText": "towering sculpted bara build, huge brown shoulders and forearms, a deep chest and hard abs under the tunic",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "shrine warden's uniform",
+  "clothes": "roomy knee-length terracotta shrine-warden's tunic with short wide sleeves baring the forearms, a dark green sash knotted at the side, a broad butter-yellow cloth collar over the shoulders, loose dark trousers, bare feet",
+  "palette": [
+   [
+    "warden terracotta",
+    "#d07a66"
+   ],
+   [
+    "vow green",
+    "#2f5a2c"
+   ],
+   [
+    "butter",
+    "#f5e08e"
+   ]
+  ],
+  "kit": "a shoulder-high carved wooden shrine post bound in green cord, swung as a heavy staff, with the force of his booming chant",
+  "variant": "chant and post",
+  "work": "Tailoring: mending cloth and washing linen in the laundry",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-3",
+  "name": "Desert lamp-bearer",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A gentle Desert lamp-bearer who prays for strangers by name and believes the best of everyone.",
+  "personality": "gentle, trusting, warm, hopeful, shy",
+  "expression": "a soft open smile, a faint blush",
+  "face": "a Desert face, tanned golden skin, a long gently hooked nose, round full cheeks, large trusting honey-coloured eyes under soft arched brows, soft brown curls and a short fluffy beard",
+  "body": "bear",
+  "bodyText": "big soft bear build, broad tanned chest and shoulders, a round full belly, strong thick arms",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open robe over bare chest",
+  "clothes": "flowing pale oasis-green elven robe hanging open from neck to belly, held loosely by one silver leaf clasp at the chest, long trailing sleeves, loose cream linen trousers, soft date-brown slippers",
+  "palette": [
+   [
+    "oasis green",
+    "#b6dcbc"
+   ],
+   [
+    "lamp silver",
+    "#d0d6d9"
+   ],
+   [
+    "date honey",
+    "#b9722d"
+   ]
+  ],
+  "kit": "a small leaf-pierced silver hand lamp on a short chain, glowing a warm honey light",
+  "variant": "silver prayer lamp",
+  "work": "Cooking: baking flatbread for the mess hall",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-4",
+  "name": "Indian shrine devotee",
+  "archetypeFamily": "berserker",
+  "twist": "A humble Indian devotee who sweeps the shrine daily and becomes unstoppable when it is attacked.",
+  "personality": "humble, quiet, devoted, ferocious when roused",
+  "expression": "a burning stare, jaw clenched",
+  "face": "an Indian face, deep brown skin, a strong aquiline nose, a sharp jaw, thick brows over burning brown eyes, long unbound black hair falling past the shoulders, a full black beard",
+  "body": "bara",
+  "bodyText": "sculpted bara build, broad brown chest, deeply cut abs, heavy arms and thighs",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth, bare chest",
+  "clothes": "tight wrapped orange loincloth with a plain straw-coloured cord belt with nothing hanging from it, bare chest and legs, ash-blue vow cords wound around the upper arms and wrists, bare feet",
+  "palette": [
+   [
+    "devotee orange",
+    "#ff7f11"
+   ],
+   [
+    "ash blue",
+    "#8fa3b3"
+   ],
+   [
+    "broom straw",
+    "#d8c283"
+   ]
+  ],
+  "kit": "his own bare fists glowing with orange light and a roaring prayer",
+  "variant": "blessed bare fists",
+  "work": "Athletics: chopping wood and hauling water in the Work Yard",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern",
+  "lowerGarment": "tight wrapped orange loincloth"
+ }
+]

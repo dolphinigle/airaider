@@ -1,0 +1,163 @@
+[
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-1",
+  "name": "Indian pata swordsman",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Indian swordsman who keeps one gauntlet-hilted blade and has never needed a second stroke.",
+  "personality": "silent, composed, disciplined, steady",
+  "expression": "calm, level gaze, mouth closed",
+  "face": "an Indian face, warm brown skin, deep-set composed black eyes under straight dark brows, a strong straight nose, a firm square jaw, black hair in a long high knot, a full neat moustache",
+  "body": "bara",
+  "bodyText": "broad heavily muscled bara build with sculpted abs, warm brown arms and shoulders",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "breastplate over mail",
+  "clothes": "polished steel breastplate over a knee-length mail shirt, dark emerald sash wound at the waist, saffron-edged quilted sleeves rolled to the elbow, strong steel bracers, fitted dark trousers and soft boots",
+  "palette": [
+   [
+    "quiet steel",
+    "#a5acb3"
+   ],
+   [
+    "dark emerald",
+    "#0f6f5f"
+   ],
+   [
+    "deep saffron",
+    "#d98e1f"
+   ]
+  ],
+  "kit": "a gauntlet-hilted straight sword, a pata with a steel sleeve guard over the forearm",
+  "variant": "pata gauntlet sword",
+  "work": "Smithing: armourer in the armoury, riveting and mending mail shirts",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-2",
+  "name": "Mediterranean cutlass alley duellist",
+  "archetypeFamily": "bad boy",
+  "twist": "A reckless Mediterranean knife-alley duellist who fights with one long cutlass and loves being chased.",
+  "personality": "reckless, cocky, restless, thrill-seeking, charming",
+  "expression": "wide laughing grin, eyes bright with mischief",
+  "face": "a Mediterranean face, light olive skin, laughing green eyes, a strong Roman nose, sharp cheekbones, a stubbled jaw, wild black curls tied back with a rose rag, small iron rings in both ears",
+  "body": "hunk",
+  "bodyText": "tall toned hunk build, defined chest and arms, light olive skin on bare shoulders and arms",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide vest",
+  "clothes": "sleeveless black hide vest laced tight up the front with short iron spikes along the shoulders, bare arms, dark bottle-green trousers fitted close and bound with black straps from knee to ankle, a rose silk sash at the hip, scuffed black boots",
+  "palette": [
+   [
+    "alley black",
+    "#222126"
+   ],
+   [
+    "bottle glass",
+    "#2d6b4b"
+   ],
+   [
+    "alley rose",
+    "#f0457b"
+   ]
+  ],
+  "kit": "a long heavy cutlass with a black iron knuckle guard",
+  "variant": "heavy cutlass",
+  "work": "Intimidation: thrall master, keeping the company's thralls in line",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-3",
+  "name": "Desert great-scimitar captain",
+  "archetypeFamily": "born leader",
+  "twist": "A commanding Desert captain who raises his great scimitar and turns scattered riders into an army.",
+  "personality": "commanding, confident, protective, decisive",
+  "expression": "proud, steady, a faint assured smile",
+  "face": "a Desert face, sun-tanned skin, commanding amber eyes under heavy dark brows, a high-bridged hooked nose, a strong cheekbone line, a thick black beard trimmed square, a swept-back black mane to the shoulders",
+  "body": "bara",
+  "bodyText": "massive bara build, sculpted chest and abs, tanned skin on broad hands and throat",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "cavalry officer coat",
+  "clothes": "long sand-coloured cavalry officer's coat buttoned to the chest and cut close over the shoulders, bronze-scale epaulettes, banner-green collar and cuffs, broad stone-grey leather belt, fitted grey riding trousers, tall boots",
+  "palette": [
+   [
+    "commander sand",
+    "#cfae78"
+   ],
+   [
+    "stone grey",
+    "#5f5c5a"
+   ],
+   [
+    "banner green",
+    "#1f7a4d"
+   ]
+  ],
+  "kit": "a broad one-handed great scimitar with a bronze hilt",
+  "variant": "broad great scimitar",
+  "work": "Leadership: drill trainer, drilling the company's riders in formation",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-4",
+  "name": "Island boarding-sabre corsair",
+  "archetypeFamily": "sly rogue",
+  "twist": "A grinning Beach corsair who fights with a boarding sabre and talks his way out afterwards.",
+  "personality": "sly, witty, easy-going, persuasive, daring",
+  "expression": "crooked grin, one eye glinting",
+  "face": "a Polynesian islander face, sun-tanned skin, one mischievous brown eye and a black patch over the right eye, a broad soft nose, wide high cheekbones, a short dark goatee, long sea-tangled dark brown hair, gold hoops in both ears",
+  "body": "hunk",
+  "bodyText": "athletic hunk build, sun-tanned chest and flat stomach showing through an open shirt",
+  "mark": "eye: black patch over the right eye",
+  "heightCm": 180,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "loose white linen shirt open to the belt and tucked in, sleeves rolled, bare tanned chest, tight teal-and-white striped breeches, a rum-brown leather belt with nothing hanging from it, bare feet",
+  "palette": [
+   [
+    "sail white",
+    "#f9f8f1"
+   ],
+   [
+    "pirate teal",
+    "#067a80"
+   ],
+   [
+    "rum brown",
+    "#7a3e1d"
+   ]
+  ],
+  "kit": "a short boarding sabre with a brass shell guard",
+  "variant": "boarding sabre",
+  "work": "Negotiation: broker at the trading post, haggling over salvaged cargo",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern",
+  "lowerGarment": "tight teal-and-white striped breeches"
+ }
+]

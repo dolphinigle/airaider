@@ -1,0 +1,163 @@
+[
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-1",
+  "name": "Mediterranean mirror-shield arena champion",
+  "archetypeFamily": "showman",
+  "twist": "A dazzling Mediterranean arena champion who bows behind his mirror shield before and after every fight.",
+  "personality": "flamboyant, confident, generous, crowd-loving",
+  "expression": "bright, winning showman's grin",
+  "face": "a Mediterranean face, light olive skin, dark blond hair in styled short curls, dazzling blue eyes, a straight Grecian nose, a cleft chin, strong clean-shaven jaw",
+  "body": "hunk",
+  "bodyText": "tall sculpted hunk build, broad shoulders and defined abs, bare light olive chest and arms with an oiled sheen",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a skirt",
+  "clothes": "a single polished silver shoulder guard topped with a short red plume, strapped across a bare oiled chest; a knee-short champion-blue pleated arena kilt on a silver-studded belt; laced leather sandals and silver greaves",
+  "palette": [
+   [
+    "mirror silver",
+    "#d3dbe2"
+   ],
+   [
+    "champion blue",
+    "#1e5bd8"
+   ],
+   [
+    "plume red",
+    "#e6303a"
+   ]
+  ],
+  "kit": "a curved forward-weighted kopis sword and a round mirror-polished silver shield",
+  "variant": "kopis and mirror shield",
+  "work": "Artistry: performs staged duels and flashy shield tricks for the camp's audiences",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-2",
+  "name": "Indian gilded palace guard",
+  "archetypeFamily": "blind loyalist",
+  "twist": "An obedient Indian palace guard who stands silent at the throne doors and raises his mace only at his king's word.",
+  "personality": "obedient, silent, steadfast, unquestioning",
+  "expression": "blank, still, waiting for orders",
+  "face": "an Indian face, warm brown skin, a strong aquiline nose, heavy dark brows, deep-set dark brown eyes, a full black beard tied neatly beneath the chin, hair hidden under a helm",
+  "body": "bara",
+  "bodyText": "massive bara build, thick sculpted chest and arms, warm brown skin at the neck and hands",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "mirror plate coat",
+  "clothes": "a knee-length coat of gilded mirror plates over pale-sky padding, mail sleeves, a closed high gilt collar, a palace-brick sash at the waist, and a low steel turban-helm with a short gilt plume",
+  "palette": [
+   [
+    "palace gilt",
+    "#d4a937"
+   ],
+   [
+    "pale sky",
+    "#86b7d9"
+   ],
+   [
+    "palace brick",
+    "#9c3b2a"
+   ]
+  ],
+  "kit": "a flanged steel mace and a round domed steel dhal shield with four gilt bosses",
+  "variant": "flanged mace, dhal",
+  "work": "Leadership: drill trainer, teaching recruits to stand guard posts and hold formation",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-3",
+  "name": "Tribal hide-shield father",
+  "archetypeFamily": "daddy",
+  "twist": "A fatherly Tribal shield bearer who keeps young warriors behind his tall hide shield and laughs warmly.",
+  "personality": "warm, protective, jovial, patient, proud",
+  "expression": "broad warm laugh, crinkled eyes",
+  "face": "a Tribal face, deep brown skin, a broad nose, high round cheekbones, laugh lines, warm dark brown eyes, short black hair under a woven headring, a full greying beard",
+  "body": "bear",
+  "bodyText": "heavy bear build, broad shoulders, thick arms, a big strong belly, deep brown skin over chest and back",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "tufted collar with bare chest and breeches",
+  "clothes": "a thick ruff collar of mauve cow-tail tufts around the neck, bare broad chest and belly, snug knee-length ox-hide breeches with plains-sky beaded lacing down the side seams, a plain hide belt with nothing hanging from it, mauve tufted calf bands, bare feet",
+  "lowerGarment": "snug knee-length ox-hide breeches",
+  "palette": [
+   [
+    "ox hide brown",
+    "#8c4a2a"
+   ],
+   [
+    "plains sky",
+    "#5aa7d6"
+   ],
+   [
+    "tuft mauve",
+    "#c9a2bb"
+   ]
+  ],
+  "kit": "a short broad-bladed stabbing spear and a tall oval ox-hide shield with a sky-blue painted stripe",
+  "variant": "stabbing spear, tall hide shield",
+  "work": "Cooking: runs the mess hall's great stew pots and feeds the whole company",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-4",
+  "name": "Island turtle-shell shield bearer",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A kind Beach islander who hates hurting people and hopes his turtle-shell shield is enough.",
+  "personality": "kind, gentle, trusting, anxious, brave when needed",
+  "expression": "soft worried smile",
+  "face": "a Polynesian islander face, tanned golden-brown skin, a broad soft nose, full cheeks, round gentle brown eyes, soft shoulder-length brown curls, clean-shaven",
+  "body": "bara",
+  "bodyText": "towering bara build, sculpted chest and thick arms, tanned golden-brown skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, traveller's northern tunic",
+  "clothes": "a short turtle-green wool tunic lined with sheepskin, laced loosely open down to the sternum over his bare chest, sheepskin cuffs, dawn-lilac wool-banded trousers and soft leather boots",
+  "palette": [
+   [
+    "turtle green",
+    "#3e7d5a"
+   ],
+   [
+    "sheepskin",
+    "#f3e8d2"
+   ],
+   [
+    "dawn lilac",
+    "#bda4d8"
+   ]
+  ],
+  "kit": "a carved ironwood war club with smooth blunt edges and a domed sea-turtle-shell shield",
+  "variant": "ironwood club, turtle shell",
+  "work": "Nature: tends the farm's taro beds and vegetable garden",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "northern"
+ }
+]

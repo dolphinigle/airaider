@@ -1,0 +1,163 @@
+[
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-1",
+  "name": "Desert caravan arbalest guard",
+  "archetypeFamily": "gentle giant",
+  "twist": "A patient Desert caravan guard who carries the huge wagon crossbow and lets tired travellers ride.",
+  "personality": "patient, warm, steady, protective",
+  "expression": "a slow, kind half-smile",
+  "face": "a Desert face, warm brown skin, a broad strong nose, heavy-lidded patient brown eyes under thick straight brows, short black curls and a big full black beard",
+  "body": "musclegut",
+  "bodyText": "huge musclegut build, broad brown shoulders and thick arms over a big round belly",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight tunic",
+  "clothes": "a caravan-green wool tunic stretched tight over his chest and belly, rows of bronze studs at the collar and hem, a wide bronze scale belt, thick twilight-blue trousers tucked into copper-rose leather boots",
+  "palette": [
+   [
+    "caravan green",
+    "#4f7a4a"
+   ],
+   [
+    "copper rose",
+    "#c77b6a"
+   ],
+   [
+    "twilight",
+    "#3b3f78"
+   ]
+  ],
+  "kit": "a huge wagon arbalest with a thick oak cradle stock and a broad steel bow, a bronze-capped bolt case",
+  "variant": "cradle-stocked wagon arbalest",
+  "work": "Tailoring: stitching and patching the company's tent canvas and saddle blankets with a heavy needle",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-2",
+  "name": "Indian master bowyer crossbowman",
+  "archetypeFamily": "craftsman",
+  "twist": "A proud Indian bowyer who inlays his own crossbows and refuses to shoot another man's work.",
+  "personality": "proud, meticulous, dignified, stubborn",
+  "expression": "a proud, appraising look down his nose",
+  "face": "an Indian face, deep brown skin, a high-bridged nose, fine crow's feet around proud dark brown eyes, neat salt-and-pepper waves combed back and a trimmed salt-and-pepper beard",
+  "body": "mature",
+  "bodyText": "firm mature build, a lean brown chest and strong craftsman's forearms",
+  "mark": "",
+  "heightCm": 172,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a marigold cotton vest worn open over his bare chest, a rosewood-red tool sash wrapped at the waist with fine chisels tucked in it, loose jade-green trousers wrapped and tied at the calf, leather sandals",
+  "palette": [
+   [
+    "marigold cotton",
+    "#e89a3a"
+   ],
+   [
+    "rosewood",
+    "#6b2b2e"
+   ],
+   [
+    "inlay jade",
+    "#8fc7a2"
+   ]
+  ],
+  "kit": "a slim rosewood crossbow inlaid with pale jade and brass vines along the stock, a small carved bolt quiver",
+  "variant": "inlaid rosewood crossbow",
+  "work": "Crafting: carving and turning wooden bowls and tool handles in the workshop",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-3",
+  "name": "Mediterranean veteran deck marine",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grave Mediterranean marine who held one burning deck alone and now trusts few harbours.",
+  "personality": "grave, watchful, quiet, loyal",
+  "expression": "a tired, distant frown",
+  "face": "a Mediterranean face, weathered olive skin, a strong hooked nose, deep-set eyes, a sad brown right eye and a clouded white left eye, short grey-brown hair and heavy grey-brown stubble",
+  "body": "musclegut",
+  "bodyText": "solid musclegut build, thick olive neck and arms, a heavy round belly under the coat",
+  "mark": "eye: clouded white left eye",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "naval",
+  "clothes": "a faded deck-green marine coat with signal-orange facings and cuffs, buttoned tight over his belly, a loosened deep-navy neckcloth, navy breeches and worn black buckled shoes",
+  "palette": [
+   [
+    "faded deck green",
+    "#5e8a78"
+   ],
+   [
+    "signal orange",
+    "#d9602b"
+   ],
+   [
+    "deep navy",
+    "#1d2b50"
+   ]
+  ],
+  "kit": "a short, stout marine's deck crossbow with a brass-capped stock, a waxed bolt pouch",
+  "variant": "short deck crossbow",
+  "work": "Survival: gutting, salting and drying the company's catch of fish",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-4",
+  "name": "Beach islander hip-shot crossbowman",
+  "archetypeFamily": "cool guy",
+  "twist": "A relaxed Beach marksman who shoots a light crossbow from his hip and never raises his pulse.",
+  "personality": "relaxed, cool, confident, easygoing",
+  "expression": "a lazy, half-lidded smile",
+  "face": "a Polynesian islander face, sun-tanned skin, high wide cheekbones, a broad soft nose, lazy green eyes, sun-streaked dark brown hair pushed back, a small gold hoop in one ear",
+  "body": "hunk",
+  "bodyText": "tall hunk build, broad tanned chest and defined abs",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a short leopard-patterned honey silk shirt worn fully open over his bare chest and ending at the waist, tight black wool trousers, a plain black belt with nothing hanging from it, cool-mint cord bracelets",
+  "palette": [
+   [
+    "leopard honey",
+    "#dda750"
+   ],
+   [
+    "lounge black",
+    "#1c1a1d"
+   ],
+   [
+    "cool mint",
+    "#9fe0cc"
+   ]
+  ],
+  "kit": "a light one-handed crossbow with a blackwood stock and a short steel bow, a slim bolt case strapped to the thigh",
+  "variant": "light one-hand crossbow",
+  "work": "Artistry: singing slow island songs with a small lute in the mess hall",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "catfolk",
+  "lowerGarment": "tight black wool trousers"
+ }
+]

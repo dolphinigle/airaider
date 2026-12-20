@@ -1,0 +1,162 @@
+[
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-1",
+  "name": "Desert tomb-guardian shadow mage",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Desert tomb guardian who raises walls of standing shadow to keep robbers from the resting dead.",
+  "personality": "silent, steadfast, patient, watchful",
+  "expression": "calm, level stare, mouth set",
+  "face": "a Desert face, warm brown skin, a strong high-bridged nose, deep-set eyes under heavy straight brows, a square jaw under a full black beard; black hair shaved at the sides and gathered into one long back braid; one steady gold eye, the right eye scarred and half-closed",
+  "body": "bara",
+  "bodyText": "massive sculpted bara build, broad warm brown chest and shoulders, thick arms, hard sculpted abs",
+  "mark": "eye: right eye scarred and half-closed",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "hooded cloak over long tunic",
+  "clothes": "heavy near-black hooded burial-watcher's cloak lined in dried-lotus mauve, worn open over a long grave-gold linen tunic to the shins, a wide black cloth belt, soft black boots",
+  "palette": [
+   [
+    "tomb black",
+    "#121014"
+   ],
+   [
+    "grave gold",
+    "#b5892b"
+   ],
+   [
+    "dried lotus",
+    "#7a5a78"
+   ]
+  ],
+  "kit": "a rising wall of standing shadow, a heavy bronze tomb key on a cord",
+  "variant": "shadow wall",
+  "work": "Lore: curator, keeping the company's relic hall and its old tablets",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-2",
+  "name": "Tribal bone-masked shadow hunter",
+  "archetypeFamily": "masked mystery",
+  "twist": "A bone-masked Tribal night hunter who sends hounds of shadow ahead and follows them without a sound.",
+  "personality": "quiet, mysterious, keen, unhurried",
+  "expression": "eyes shining behind the mask, unreadable",
+  "face": "a Tribal face, deep brown skin, half hidden by a pale carved bone half-mask over brow and nose; a strong chin, full lips and broad cheekbones below it; long straight black hair falling behind the mask; shining dark brown eyes",
+  "body": "hunk",
+  "bodyText": "lean-muscled hunk build, deep brown chest and arms marked with small white clay dots, defined abs",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "fur pelt over bare torso, loincloth",
+  "clothes": "night-indigo dyed fur pelt over one shoulder, bare chest, dark brown hide loincloth on a braided ash-mauve cord, bone-bead anklets, bare feet",
+  "palette": [
+   [
+    "night indigo",
+    "#2a2f6b"
+   ],
+   [
+    "spirit green",
+    "#5fe08a"
+   ],
+   [
+    "ash mauve",
+    "#9a7f94"
+   ]
+  ],
+  "kit": "two hunting hounds of living shadow with green-glowing eyes, a bone-handled skinning knife",
+  "variant": "shadow hounds",
+  "work": "Survival: hunting game and dressing hides for the camp",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-3",
+  "name": "Mediterranean siege-captain shadow knight",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grim Mediterranean siege captain who held a fallen fortress to the end and now hurls spears of shadow torn from its walls.",
+  "personality": "grave, weary, dutiful, protective",
+  "expression": "tired, sunken eyes, hard set mouth",
+  "face": "a Mediterranean face, light olive skin, a strong aquiline nose, heavy-lidded deep-set eyes with dark shadows beneath, a cleft chin under a short black beard; short black hair grey at the temples; sunken brown eyes",
+  "body": "bara",
+  "bodyText": "heavy sculpted bara build, broad light olive shoulders and thick arms, sculpted abs",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "sleeveless jagged half-plate",
+  "clothes": "jagged blackened-iron half-plate with spiked pauldrons, one shoulder hung with a short iron chain, bare olive arms, candle-wax quilted padding at the collar, a torn maroon waistcloth over dark fitted breeches, iron-shod boots",
+  "palette": [
+   [
+    "garrison iron",
+    "#3c3d42"
+   ],
+   [
+    "torn maroon",
+    "#6a1b2d"
+   ],
+   [
+    "candle wax",
+    "#efe2b8"
+   ]
+  ],
+  "kit": "spears of black shadow, a notched black-iron sword sheathed at the hip",
+  "variant": "shadow spears",
+  "work": "Leadership: drill trainer for the night watch",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-4",
+  "name": "Indian night-magistrate shadow mage",
+  "archetypeFamily": "gentleman",
+  "twist": "A perfectly courteous Indian night magistrate who apologises sincerely before the darkness closes in.",
+  "personality": "polite, composed, fair, quietly ruthless",
+  "expression": "gentle apologetic smile, calm eyes",
+  "face": "an Indian face, warm brown skin, a long straight nose, almond eyes with fine laugh lines, sharp cheekbones; silver-black hair combed neatly back, an immaculate trimmed moustache; polite dark brown eyes",
+  "body": "mature",
+  "bodyText": "trim mature build, upright and broad-shouldered, warm brown hands and throat",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted court officer's coat",
+  "clothes": "buttoned black-violet court officer's coat to the knee with a high collar and dark rose facings, a silver silk sash across the chest, white gloves, slim dark trousers, polished black boots",
+  "palette": [
+   [
+    "magistrate violet",
+    "#2e1a47"
+   ],
+   [
+    "courtesy silver",
+    "#c9c8d4"
+   ],
+   [
+    "dark rose",
+    "#a3405f"
+   ]
+  ],
+  "kit": "curtains of darkness drawn from his gloved hands, a slim black cane with a silver cap",
+  "variant": "darkness curtains",
+  "work": "Negotiation: broker settling the company's contract disputes",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern"
+ }
+]

@@ -1,0 +1,162 @@
+[
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-1",
+  "name": "Desert prince recurve archer",
+  "archetypeFamily": "aloof prince",
+  "twist": "A distant Desert prince who shoots from silence and considers one arrow quite enough conversation.",
+  "personality": "aloof, composed, proud, precise",
+  "expression": "cool, half-lidded, faintly bored gaze",
+  "face": "a Desert Arab face, fair sun-kissed skin, long black hair falling from under a pale headcloth bound with a garnet cord, remote blue-green eyes, a high-bridged aquiline nose, long dark lashes, fine sharp cheekbones, a small gold ring in one ear",
+  "body": "lean",
+  "bodyText": "lean and long-limbed, a narrow waist and sleek light muscle, fair sun-kissed skin on the arms and throat",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "desert court robe",
+  "clothes": "long flowing pale apricot desert robe with wide sleeves, an azure silk mantle draped over one shoulder and pinned at the chest, a garnet sash at the waist, pale headcloth tied with a garnet cord, soft tan boots",
+  "palette": [
+   [
+    "pale apricot",
+    "#ffd9b8"
+   ],
+   [
+    "azure",
+    "#3c93e0"
+   ],
+   [
+    "garnet",
+    "#7d1538"
+   ]
+  ],
+  "kit": "slim gold-tipped recurve bow and a slender azure-leather quiver of white-fletched arrows",
+  "variant": "slim recurve bow",
+  "work": "Lore: curator who keeps the old maps and manuscripts in order",
+  "heritage": "desert",
+  "skin": "fair",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-2",
+  "name": "Mediterranean warbow champion-copier",
+  "archetypeFamily": "hero worshipper",
+  "twist": "A starry-eyed Mediterranean archer who copies an old orc champion's armour, stance and gruff voice.",
+  "personality": "admiring, earnest, bold, loyal, a little theatrical",
+  "expression": "a forced gruff scowl over shining admiring eyes",
+  "face": "a Mediterranean face, warm olive skin, short brown hair combed up into a stiff crest, admiring hazel eyes, thick dark brows, a strong straight nose, a square clean-shaven jaw",
+  "body": "bara",
+  "bodyText": "massive bara build, a broad deep chest and sculpted abs, thick arms, warm olive skin on the shoulders and arms",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "orcish spiked half-armour",
+  "clothes": "one heavy spiked iron shoulder guard on the left, a studded tan hide chest plate strapped over the torso, a broad scarlet trophy belt hung with carved bone tokens, snug tan hide trousers, scarlet cloth wraps on the forearms, iron-capped boots",
+  "palette": [
+   [
+    "borrowed iron",
+    "#62686c"
+   ],
+   [
+    "hero scarlet",
+    "#d9332e"
+   ],
+   [
+    "hide tan",
+    "#c09a63"
+   ]
+  ],
+  "kit": "thick horn-backed warbow and a hide quiver of heavy iron-tipped war arrows",
+  "variant": "horn-backed warbow",
+  "work": "Crafting: planing planks and carving wooden bowls in the workshop",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-3",
+  "name": "Tribal running hunter",
+  "archetypeFamily": "genki",
+  "twist": "A lively Tribal hunter who shoots on the run and whoops for everyone's good shots.",
+  "personality": "cheerful, energetic, generous, loud",
+  "expression": "a wide open-mouthed grin, bright eyes",
+  "face": "a Tribal face, warm tanned skin, dark brown hair in two long braids at the sides tied with bone beads, bright hazel eyes, a broad soft nose, full lips, a wide bright smile",
+  "body": "hunk",
+  "bodyText": "athletic hunk build, broad shoulders, a firm chest and defined abs, long strong runner's legs, warm tanned skin over the bare chest",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "fur collar with a short hide wrap",
+  "clothes": "thick tan fur collar hung with flamingo-pink feathers on a bare chest, a short fringed tan hide wrap tied at the hip, dark green leather cords around the upper arms and ankles, bare feet",
+  "palette": [
+   [
+    "flamingo",
+    "#fb7f9c"
+   ],
+   [
+    "fringe tan",
+    "#d3a978"
+   ],
+   [
+    "leaf shadow",
+    "#35603f"
+   ]
+  ],
+  "kit": "short sinew-backed hunting bow and a fringed hide quiver of pink-fletched arrows",
+  "variant": "sinew-backed shortbow",
+  "work": "Athletics: hauling water and stacking logs in the Work Yard",
+  "heritage": "tribal",
+  "skin": "tanned",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-4",
+  "name": "Indian royal huntsman archer",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A dutiful Indian royal huntsman who carries his king's quiver and always stands in front of him.",
+  "personality": "dutiful, steady, protective, modest",
+  "expression": "calm, watchful and faithful",
+  "face": "an Indian face, warm brown skin, long black hair tied back at the nape, faithful dark brown eyes, a straight nose, a clean-shaven strong jaw, thick neat brows",
+  "body": "hunk",
+  "bodyText": "broad hunk build, strong shoulders and thick bare arms, a firm chest under the fitted coat, warm brown skin",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "royal hunt livery",
+  "clothes": "sleeveless quilted royal-plum royal-hunt coat fitted close over the chest and waist, marigold trim and marigold sash, pale sand fitted trousers tucked into tall brown boots, a low royal-plum cap with one short pale sand feather",
+  "palette": [
+   [
+    "royal plum",
+    "#5c2e6e"
+   ],
+   [
+    "marigold",
+    "#e8a33a"
+   ],
+   [
+    "pale sand",
+    "#e3d6b8"
+   ]
+  ],
+  "kit": "tall lacquered bamboo bow and an ornate marigold quiver of royal arrows",
+  "variant": "lacquered bamboo bow",
+  "work": "Animal Handling: feeding and grooming the hunting hounds in the kennels",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern"
+ }
+]

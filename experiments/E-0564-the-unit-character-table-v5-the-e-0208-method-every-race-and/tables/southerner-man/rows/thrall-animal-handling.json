@@ -1,0 +1,244 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-1",
+  "name": "Indian-style tiger-hunter thrall",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A fierce Indian tiger hunter who tends the zoo's big cats and bares his teeth at keepers.",
+  "personality": "fierce, proud, untamed, fearless",
+  "expression": "a bared-teeth snarl, burning glare",
+  "face": "An Indian face, deep brown skin, long wild black hair falling past his shoulders, a thick untrimmed black beard, burning dark eyes under heavy brows, a strong hooked nose, high hard cheekbones",
+  "body": "bara",
+  "bodyText": "massive sculpted bara build, deep brown chest and arms, sharply cut abs",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "loincloth",
+  "clothes": "torn striped-ochre loincloth tied snug at the hips, plain cord belt with nothing hanging from it, chest, arms and legs bare, barefoot",
+  "palette": [
+   [
+    "striped ochre",
+    "#b5853f"
+   ],
+   [
+    "dirt brown",
+    "#574535"
+   ],
+   [
+    "bone",
+    "#d8cdb5"
+   ]
+  ],
+  "kit": "a dented wooden bucket of raw meat",
+  "variant": "meat bucket",
+  "work": "Animal Handling: feeding and keeping the zoo's tigers and big cats",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Menacing",
+  "before": "A tiger hunter who tracked man-eaters for a prince",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A thick riveted iron collar of rough dark iron locks round his neck, and from it a heavy cross-chain runs over his right shoulder and under his left arm, pulled taut across his straining bare chest.",
+  "jobPiece": "a dented wooden bucket of raw meat",
+  "keepsake": "",
+  "lowerGarment": "torn striped-ochre loincloth tied snug at the hips"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-2",
+  "name": "Tribal cattle-herder thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, mild Tribal cattle herder who calms the restless herd with low songs.",
+  "personality": "gentle, patient, soft-spoken, obedient",
+  "expression": "a soft calm look, eyes lowered, faint shy smile",
+  "face": "A Tribal face, warm dark brown skin, short tight black curls, a round full black beard, soft dark eyes, a broad soft nose, full lips, wide gentle brows",
+  "body": "bear",
+  "bodyText": "huge bear build, broad dark brown chest and heavy arms, a big firm belly",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with trousers",
+  "clothes": "short faded spotted-hide shoulder cape tied at the throat and ending above the chest, chest and belly bare, tight worn brown breeches patched at the knee, a plain hide belt with nothing hanging from it, bare feet",
+  "palette": [
+   [
+    "spotted hide",
+    "#8a6c4e"
+   ],
+   [
+    "cream",
+    "#ddd2b9"
+   ],
+   [
+    "faded blue bead",
+    "#5b7a9b"
+   ]
+  ],
+  "kit": "a round milking gourd with a faded blue bead strap",
+  "variant": "milking gourd",
+  "work": "Animal Handling: milking and feeding the cattle herd",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Docile",
+  "before": "A cattle herder who sang his herd home each dusk",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A rawhide cord collar sits snug round his thick neck, with no chain.",
+  "jobPiece": "a round milking gourd",
+  "keepsake": "",
+  "lowerGarment": "tight worn brown breeches patched at the knee"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-3",
+  "name": "Desert falconer thrall",
+  "archetypeFamily": "daddy",
+  "twist": "A fatherly Desert falconer who feeds the hawks by hand and teaches every new stablehand.",
+  "personality": "warm, patient, steady, protective",
+  "expression": "a warm steady look, patient half smile",
+  "face": "A Desert face, tanned golden-brown skin, short black hair, a neat close-trimmed black beard, warm brown eyes with laugh lines, a high-bridged nose, a strong square jaw",
+  "body": "hunk",
+  "bodyText": "tall, broad-shouldered hunk build, tanned muscular arm and chest",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "hooded robe",
+  "clothes": "long dun travelling robe to the shins, hood down on the shoulders, the right sleeve tied back to bare a muscular tanned arm and part of the chest, wide ash-grey sash at the waist, worn sandals",
+  "palette": [
+   [
+    "dun",
+    "#a8946f"
+   ],
+   [
+    "ash",
+    "#85817a"
+   ],
+   [
+    "faded umber",
+    "#6c5038"
+   ]
+  ],
+  "kit": "a thick hide falconer's glove on his left hand",
+  "variant": "falconer's glove",
+  "work": "Animal Handling: feeding and training the zoo's hawks",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Enduring",
+  "before": "A caravan falconer who trained hawks for travelling traders",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "His thick wrists are bound together with rough hemp rope, a short slack lead hanging from the knot.",
+  "jobPiece": "a thick hide falconer's glove",
+  "keepsake": "a barred falcon feather on a cord round his neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-4",
+  "name": "Island turtle-keeper thrall",
+  "archetypeFamily": "tsundere",
+  "twist": "A prickly Beach turtle keeper who snaps at every helper and is tender with the hatchlings.",
+  "personality": "prickly, stubborn, secretly tender, proud",
+  "expression": "an angry scowl, jaw set, cheeks faintly flushed",
+  "face": "A Polynesian islander face, fair sun-pinked skin, short spiky sun-bleached brown hair, scowling green eyes, a broad straight nose, a light dusting of freckles over the cheeks",
+  "body": "lean",
+  "bodyText": "lean, wiry build, fair sun-pinked chest and flat stomach, long ropy arms",
+  "mark": "",
+  "heightCm": 172,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "side-cut tunic",
+  "clothes": "a worn faded sea-green sleeveless stable-hand's tunic with deep side slits to the waist baring his flanks, belted with a dull coral cloth, short sand-coloured knee breeches, barefoot",
+  "palette": [
+   [
+    "faded sea green",
+    "#6c9a8a"
+   ],
+   [
+    "sand",
+    "#cdb990"
+   ],
+   [
+    "dull coral",
+    "#c07862"
+   ]
+  ],
+  "kit": "a woven basket of fresh seagrass",
+  "variant": "seagrass basket",
+  "work": "Animal Handling: keeping the zoo's sea turtles and hatchlings",
+  "heritage": "beach",
+  "skin": "fair",
+  "dress": "southern",
+  "disposition": "Defiant",
+  "before": "A beach keeper who guarded the turtle nesting grounds",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a woven basket of fresh seagrass",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-5",
+  "name": "Mediterranean horse-groom thrall",
+  "archetypeFamily": "hero worshipper",
+  "twist": "An admiring Mediterranean horse groom who copies his old riding master in every gesture.",
+  "personality": "admiring, earnest, devoted, intense",
+  "expression": "a rapt adoring stare, eager faint smile",
+  "face": "A Mediterranean face, light olive skin, dark brown curls tied back at the nape, adoring brown eyes, a straight Roman nose, thick dark brows, a clean-shaven firm jaw",
+  "body": "hunk",
+  "bodyText": "broad-chested hunk build, light olive neck and hands, strong thighs",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight riding jacket",
+  "clothes": "faded russet riding jacket buttoned to the throat and pulled tight across broad shoulders and chest, patched buff riding breeches fitted down the thighs, scuffed dark green hide riding boots to the knee",
+  "palette": [
+   [
+    "faded russet",
+    "#8e4b35"
+   ],
+   [
+    "buff",
+    "#c9b28a"
+   ],
+   [
+    "dark green",
+    "#3e5440"
+   ]
+  ],
+  "kit": "a wooden curry brush",
+  "variant": "curry brush",
+  "work": "Animal Handling: grooming and feeding the horses in the stables",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "western",
+  "disposition": "Obsessive",
+  "before": "A groom in a famous riding master's stables",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rawhide collar circles his neck, with no chain.",
+  "jobPiece": "a wooden curry brush",
+  "keepsake": ""
+ }
+]

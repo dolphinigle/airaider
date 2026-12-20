@@ -1,0 +1,164 @@
+[
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-1",
+  "name": "Indian mongoose-keeper",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A complaining Indian mongoose keeper who insults the little beast and carries it inside his shirt.",
+  "personality": "grumbling, sharp-tongued, brave, secretly fond",
+  "expression": "a sour scowl with a twitching smile under it",
+  "face": "an Indian face, warm brown skin, messy short black hair, a thick black moustache over rough stubble, irritable brown eyes under heavy straight brows, a strong hooked nose, a square jaw",
+  "body": "musclegut",
+  "bodyText": "musclegut build: big heavy arms, a broad brown chest and a round hard belly, thick strong thighs",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight shirt and short quilted vest",
+  "clothes": "tight chilli-red cotton shirt tucked in and straining over his chest and round belly, sleeves pushed to the elbow, short quilted dusty-lilac vest left unbuttoned, snug mongoose-brown fitted trousers on a plain belt with nothing hanging from it, soft brown boots",
+  "palette": [
+   [
+    "mongoose brown",
+    "#96724f"
+   ],
+   [
+    "chilli",
+    "#c23a1e"
+   ],
+   [
+    "dusty lilac",
+    "#b7a5c9"
+   ]
+  ],
+  "kit": "a fierce grey-brown mongoose peeking from his shirt front and a short knobbed wooden club",
+  "variant": "mongoose in shirt",
+  "work": "Alchemy: brewing snakebite salves and healing potions in the alchemy shop",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern",
+  "lowerGarment": "snug mongoose-brown fitted trousers on a plain belt with nothing hanging from it"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-2",
+  "name": "Tribal cheetah-runner hunter",
+  "archetypeFamily": "earnest rookie",
+  "twist": "An eager Tribal hunter who raised a spotted cheetah and runs himself breathless keeping pace.",
+  "personality": "eager, earnest, loyal, energetic",
+  "expression": "a bright, breathless, determined grin",
+  "face": "a Tribal face, deep brown skin, short tapered black curls, keen dark brown eyes, high wide cheekbones, a broad soft nose, a wide eager mouth, a small bronze ring in one ear",
+  "body": "hunk",
+  "bodyText": "hunk build: tall and sculpted, a smooth deep brown chest and clear abs, long strong runner's legs",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with short breeches",
+  "clothes": "bare chest, a bronze scale armband on one upper arm, short fitted cheetah-gold hide breeches on a narrow sprint-red cord belt with nothing hanging from it, red-wrapped ankles, bare feet",
+  "palette": [
+   [
+    "cheetah gold",
+    "#e2b04a"
+   ],
+   [
+    "sprint red",
+    "#dd3a35"
+   ],
+   [
+    "old bronze",
+    "#6f5a2e"
+   ]
+  ],
+  "kit": "a young spotted cheetah and a light bronze-tipped hunting spear",
+  "variant": "cheetah and spear",
+  "work": "Animal Handling: feeding and grooming the strange beasts at the zoo",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "dragonkin",
+  "lowerGarment": "short fitted cheetah-gold hide breeches on a narrow sprint-red cord belt with nothing hanging from it"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-3",
+  "name": "Desert sighthound nomad",
+  "archetypeFamily": "gentle giant",
+  "twist": "A quiet, towering Desert nomad whose old sighthound sleeps on his feet and guards his back.",
+  "personality": "quiet, patient, gentle, protective",
+  "expression": "a calm, soft half-smile",
+  "face": "a Desert face, warm brown skin, thick dark brown waves to the collar, a big soft dark beard, quiet brown eyes with long lashes, a high-bridged nose, deep-set eyes, strong cheekbones",
+  "body": "bara",
+  "bodyText": "bara build: massive sculpted shoulders and chest, a flat hard waist, thick brown forearms",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "roomy desert robe",
+  "clothes": "roomy ankle-length sun-faded red robe with wide sleeves, a long cream sand shawl wrapped over both shoulders, a well-blue cloth sash, soft brown boots",
+  "palette": [
+   [
+    "sun-faded red",
+    "#c8695a"
+   ],
+   [
+    "hound cream",
+    "#f1dfbd"
+   ],
+   [
+    "well blue",
+    "#35618c"
+   ]
+  ],
+  "kit": "an old cream-and-grey feathered saluki sighthound and a plain wooden walking staff",
+  "variant": "saluki and staff",
+  "work": "Crafting: plaiting camel-hair rope and carving wooden bowls in the workshop",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-4",
+  "name": "Mediterranean magpie valet",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A charming Mediterranean spymaster's valet whose trained magpies bring him everybody's letters and jewels.",
+  "personality": "charming, attentive, cunning, smooth",
+  "expression": "a pleasant, knowing smile",
+  "face": "a Mediterranean face, light olive skin, smooth side-swept black hair, pleasant dark green eyes, a straight Roman nose, a clean-shaven sharp jaw, a dimple when he smiles, small gold rings in both ears",
+  "body": "hunk",
+  "bodyText": "hunk build: broad shoulders, a firm chest, a trim waist, light olive hands and neck",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted valet's jacket",
+  "clothes": "fitted black valet's jacket cut close over the chest and waist with white silk lapels and cuffs, a white cravat, a bell-tipped stolen-emerald silk sash at the waist, slim black trousers, polished black shoes",
+  "palette": [
+   [
+    "magpie black",
+    "#1a1c27"
+   ],
+   [
+    "magpie white",
+    "#f6f7f8"
+   ],
+   [
+    "stolen emerald",
+    "#138a5e"
+   ]
+  ],
+  "kit": "two trained black-and-white magpies and a slim stiletto dagger",
+  "variant": "pair of magpies",
+  "work": "Roguery: the Salon's courtier, charming guests with conversation and small favours",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "catfolk"
+ }
+]

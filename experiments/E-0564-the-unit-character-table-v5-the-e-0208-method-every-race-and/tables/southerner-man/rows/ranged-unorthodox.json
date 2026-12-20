@@ -1,0 +1,162 @@
+[
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-1",
+  "name": "Tribal war-boomerang hunter",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Tribal hunter whose heavy boomerang always returns to a hand that never hurries.",
+  "personality": "silent, patient, steady, watchful",
+  "expression": "calm, far-seeing gaze",
+  "face": "a Tribal face, warm brown skin, a broad nose, high wide cheekbones, deep-set far-seeing brown eyes under a strong brow, loose wavy dark brown hair to the jaw, a full dark brown beard",
+  "body": "bara",
+  "bodyText": "bara build, sculpted abs and a massive brown chest and shoulders, thin ochre paint stripes along the arms",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth with fur wrap",
+  "clothes": "short grey fur hip wrap over a hide loincloth, plum-dyed bone-bead belt, bare chest, ochre paint stripes on the arms, wolf-fur shin wraps",
+  "palette": [
+   [
+    "red desert",
+    "#b8502e"
+   ],
+   [
+    "fur ash",
+    "#8c857c"
+   ],
+   [
+    "night plum",
+    "#35213d"
+   ]
+  ],
+  "kit": "a heavy carved wooden war boomerang with a hooked tip, a spare in the belt",
+  "variant": "hooked war boomerang",
+  "work": "Survival: hunting game and curing hides",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-2",
+  "name": "Island coconut-sling joker",
+  "archetypeFamily": "joker",
+  "twist": "A round, joking Beach islander who slings coconuts with a long cloth and laughs often.",
+  "personality": "jolly, teasing, warm, easygoing",
+  "expression": "wide cheeky grin",
+  "face": "a Polynesian islander face, deep brown skin, full smooth round cheeks, a broad soft nose, twinkling brown eyes with laugh lines, short puffy black curls under the hat",
+  "body": "chubby",
+  "bodyText": "chubby build, a big soft brown belly, round soft arms, little visible muscle",
+  "mark": "",
+  "heightCm": 172,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a wrap skirt",
+  "clothes": "knee-length magenta-and-aqua printed bark-cloth wrap tied at the hip, bare chest and soft belly, wide woven palm-leaf hat, shell anklets",
+  "palette": [
+   [
+    "palm hat",
+    "#cfc06a"
+   ],
+   [
+    "loud magenta",
+    "#f02f92"
+   ],
+   [
+    "sunny aqua",
+    "#4fd8e8"
+   ]
+  ],
+  "kit": "a long woven cloth sling and a net bag of green coconuts",
+  "variant": "cloth sling, coconuts",
+  "work": "Artistry: juggling coconuts and singing comic songs for the camp",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-3",
+  "name": "Desert scorpion-pot saboteur",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A hard Desert saboteur who throws pots of scorpions because fear is cheaper than arrows.",
+  "personality": "cold, practical, calculating, unflappable",
+  "expression": "flat, measuring stare",
+  "face": "a Desert face, sun-tanned skin, a sharp high-bridged nose, narrow calculating brown eyes, hollow cheeks, short black hair under a hood, dark stubble on a hard jaw",
+  "body": "lean",
+  "bodyText": "lean, wiry build, long tanned arms with cord-like muscle",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide suit",
+  "clothes": "rough black hide suit laced close to the body, heavy iron buckles across the chest, short amber-lined hood, thick sealed gloves to the elbow, tall wrapped boots",
+  "palette": [
+   [
+    "scorpion black",
+    "#1b1a12"
+   ],
+   [
+    "warning amber",
+    "#f5a800"
+   ],
+   [
+    "clay pot",
+    "#a8613f"
+   ]
+  ],
+  "kit": "a belt of sealed clay pots holding live scorpions, one clay pot in hand",
+  "variant": "scorpion clay pots",
+  "work": "Alchemy: boiling pest-killing oils and venom salves",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-4",
+  "name": "Indian-style kite-thread fighter",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A gentle Indian kite-string fighter who tangles enemies in glittering thread and hopes nobody trips badly.",
+  "personality": "gentle, hopeful, kind, a little shy",
+  "expression": "soft, hopeful smile with a faint blush",
+  "face": "an Indian face, tanned golden-brown skin, large hopeful brown eyes with long lashes, thick soft brows, a straight nose, soft wavy black hair to the ears, clean-shaven",
+  "body": "bara",
+  "bodyText": "bara build, a broad tanned chest and sculpted abs, thick strong arms",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "loose sky-blue cotton shirt unbuttoned to the belt over a bare chest, sleeves rolled, soft white gathered trousers, red thread bracelets",
+  "palette": [
+   [
+    "kite sky",
+    "#8fd0f5"
+   ],
+   [
+    "paper yellow",
+    "#ffe95c"
+   ],
+   [
+    "thread red",
+    "#e2574f"
+   ]
+  ],
+  "kit": "a great wooden reel wound with glittering glass-coated red thread, a small yellow paper kite",
+  "variant": "glass-thread reel",
+  "work": "Tailoring: winding and dyeing thread for the loom",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "southern"
+ }
+]

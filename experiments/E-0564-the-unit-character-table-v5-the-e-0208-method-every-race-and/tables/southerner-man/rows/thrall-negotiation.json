@@ -1,0 +1,243 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-1",
+  "name": "Indian spice-broker thrall",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A soft-spoken Indian spice broker who agrees with everyone and always comes out ahead.",
+  "personality": "soft-spoken, agreeable, patient, calculating",
+  "expression": "a gentle, knowing smile under the moustache",
+  "face": "an Indian face, fair warm skin, oiled black hair combed back neatly, a thick glossy black moustache, soft full cheeks, heavy-lidded smiling dark eyes, a rounded nose",
+  "body": "musclegut",
+  "bodyText": "broad, heavy musclegut build, thick fair-skinned arms and a round firm belly under the coat",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long merchant's coat",
+  "clothes": "long faded-turmeric high-collared merchant's coat to the knees, buttoned down the front with several frayed buttons missing, cinnamon piping worn thin, loose worn-white cotton trousers, cracked cinnamon slippers",
+  "palette": [
+   [
+    "faded turmeric",
+    "#c49a43"
+   ],
+   [
+    "worn white",
+    "#e4dfd2"
+   ],
+   [
+    "cinnamon",
+    "#8a4f34"
+   ]
+  ],
+  "kit": "a small brass hand scale with two shallow pans",
+  "variant": "brass hand scale",
+  "work": "Negotiation: trader, buying and selling spices for the company store",
+  "heritage": "indian",
+  "skin": "fair",
+  "dress": "southern",
+  "disposition": "Schemer",
+  "before": "A spice broker who outbid every rival at market",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A hinged iron collar sits snug round his thick neck, its front smooth and plain all the way round.",
+  "jobPiece": "small brass hand scale",
+  "keepsake": "a brass weighing coin on a thin cord round his neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-2",
+  "name": "Mediterranean wine-factor thrall",
+  "archetypeFamily": "ambitious",
+  "twist": "An ambitious Mediterranean wine factor who took the collar willingly and means to rise.",
+  "personality": "ambitious, sharp, disciplined, self-assured",
+  "expression": "a cool, measuring half-smile",
+  "face": "a Mediterranean face, light olive skin, sleek short black hair swept neatly to one side, clean-shaven, a straight narrow nose, sharp cheekbones, keen hazel eyes under level dark brows",
+  "body": "lean",
+  "bodyText": "lean, long-limbed build, wiry light olive arms and shoulders, a flat hard stomach",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "rags: wine-sack doublet",
+  "clothes": "a narrow wine-dark sackcloth doublet stitched snug from old wine sacks, open at the throat, long fitted sleeves ragged at the wrists, narrow sack-tan knee breeches, ash-grey hose torn at one shin, bare feet",
+  "palette": [
+   [
+    "wine dark",
+    "#5c2f3a"
+   ],
+   [
+    "sack tan",
+    "#b3a084"
+   ],
+   [
+    "ash",
+    "#86837d"
+   ]
+  ],
+  "kit": "a wooden wax tablet and a bone stylus",
+  "variant": "wax tablet",
+  "work": "Negotiation: broker, setting prices and terms with visiting merchants",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Willing",
+  "before": "A wine factor who sold whole vintages abroad",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A thin rawhide collar circles his neck.",
+  "jobPiece": "wooden wax tablet and bone stylus",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-3",
+  "name": "Desert market-broker thrall",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold Desert market broker who priced lives for coin and shrugs at his own price.",
+  "personality": "cold, unmoved, mercenary, blunt",
+  "expression": "a flat, indifferent stare",
+  "face": "a Desert face, deep brown skin, long black hair tied back in a low tail, a short trimmed black beard, a high-bridged hooked nose, hollow cheeks, cold dark left eye and a clouded pale right eye",
+  "body": "hunk",
+  "bodyText": "tall, broad-shouldered hunk build, muscular brown arms, a hard flat stomach",
+  "mark": "eye: clouded right eye",
+  "heightCm": 186,
+  "bulge": "large",
+  "clothingFamily": "armored",
+  "clothingSubtype": "sleeveless lamellar",
+  "clothes": "short sleeveless dull-bronze lamellar cuirass ending at the ribs, many plates dented and laced with faded black cord, bare arms, fitted dark charcoal trousers, plain black cloth belt with nothing hanging from it, worn sand-coloured boots",
+  "palette": [
+   [
+    "dull bronze",
+    "#8f6f3e"
+   ],
+   [
+    "faded black",
+    "#2e2c2b"
+   ],
+   [
+    "sand",
+    "#c5ae86"
+   ]
+  ],
+  "kit": "a thick hide-bound market ledger",
+  "variant": "hide-bound ledger",
+  "work": "Negotiation: broker, appraising goods and driving hard bargains",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Resigned",
+  "before": "A market broker who set the price of captives",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain winds several times round his chest and upper arms, pinning his arms to his sides, and a heavy iron collar rings his neck.",
+  "jobPiece": "hide-bound market ledger",
+  "keepsake": "",
+  "lowerGarment": "fitted dark charcoal trousers"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-4",
+  "name": "Island pearl-buyer thrall",
+  "archetypeFamily": "nice guy",
+  "twist": "A friendly Beach pearl buyer who deals fairly and is content in his master's house.",
+  "personality": "friendly, honest, warm, easygoing",
+  "expression": "an open, kind smile",
+  "face": "a Polynesian islander face, warm brown skin, short wavy black hair, a broad soft nose, full lips, high rounded cheekbones, kind brown eyes",
+  "body": "bara",
+  "bodyText": "big bara build, broad brown shoulders and thick arms, sculpted chest and abs",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "long sun-faded blue wrap robe to the shins, crossed loosely at the chest and belted with a thick rope tie, sleeves rolled to the elbows, bare feet",
+  "palette": [
+   [
+    "faded blue",
+    "#6a84a0"
+   ],
+   [
+    "rope",
+    "#b29a6c"
+   ],
+   [
+    "pearl",
+    "#e9e4d9"
+   ]
+  ],
+  "kit": "a woven basket of pearl oysters",
+  "variant": "oyster basket",
+  "work": "Negotiation: trader, grading and selling pearls for the company",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Content in slavery",
+  "before": "A pearl buyer trusted by every diving village",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "woven basket of pearl oysters",
+  "keepsake": "a small white pearl on a thread round his wrist"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-5",
+  "name": "Tribal cattle-trader thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sullen Tribal cattle trader who trusts no buyer and haggles bitterly over every head.",
+  "personality": "sullen, distrustful, bitter, shrewd",
+  "expression": "a narrow-eyed scowl",
+  "face": "a Tribal face, dark brown skin, a clean-shaved head, heavy brows, a broad nose, a hard set jaw, narrowed dark eyes",
+  "body": "hunk",
+  "bodyText": "solid hunk build, broad brown shoulders and strong forearms, a firm chest",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight shirt",
+  "clothes": "tight collarless faded-umber wool shirt straining across the chest and arms, sleeves pushed to the elbows, a cracked red-bead sash knotted at the waist, snug bone-coloured trousers",
+  "palette": [
+   [
+    "faded umber",
+    "#7a5a3d"
+   ],
+   [
+    "bead red",
+    "#9b3b33"
+   ],
+   [
+    "bone",
+    "#d9cfb8"
+   ]
+  ],
+  "kit": "a carved wooden tally stick notched with strokes",
+  "variant": "carved tally stick",
+  "work": "Negotiation: trader, buying and selling livestock at market",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Resentful",
+  "before": "A cattle trader who cheated nobody and trusted nobody",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles close round both his wrists, joined by a short chain.",
+  "jobPiece": "carved wooden tally stick",
+  "keepsake": ""
+ }
+]
