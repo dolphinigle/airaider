@@ -455,6 +455,7 @@ Rules:
 - **Native portrait delivery can fail despite correct layout.** Three of twelve subscription sheets had at most 1.27% near-clear pixels per exported face, including failures under both Clean Cel prompts. Measure the area of transparency alongside minimum alpha. In E-0591, a final instruction against a painted checkerboard still gave no clear source pixels. Specifying a transparent canvas with one painted panel succeeded on two subscription samples. Live reliability remains open. (E-0585, E-0591)
 - **Unstated geometry lets the image model choose: no room shape gave narrow rooms, unplaced facade features land on random bays, unstated storey counts drift (basements came out shallower)** (E-0603)
 - **In whole-base views of 40+ tiny chibi figures the image model draws some figures young, bare-chested or animal-headed unless each is ruled out by a named positive line (body build by people, faces human, shifts for captives); flags clustered in catgirls, slim elves, captive women and dragonkin women; a fixed figure line on adults alone did not hold** (E-0605)
+- **Iterating an accepted look one constraint at a time (wider rooms, wall colours, a composite, smaller figures) lowered the image quality each round; the first finished set, drawn with fewer constraints, looked best and was taken back** (E-0605)
 
 ## Open
 

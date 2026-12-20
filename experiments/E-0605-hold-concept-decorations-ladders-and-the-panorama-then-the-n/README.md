@@ -2,11 +2,11 @@
 id: E-0605
 title: Hold concept: decorations, ladders and the panorama, then the nine finals
 date: 2026-12-20
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: sim                 # sim | playtest | lab | judge | research
 question: How are the Hold's player-placed decorations, its ladders between storeys and its panorama drawn, so the nine final concept pictures (full base, 2 × 3 zoom, one room, for three companies) can be made?
-verdict:                  # one line, filled in when done: the answer
-decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+verdict: Accepted (pt 1864): the first finished set (samples/final/, page Final tabs, merc, thrall and mixed at T1-T4) is the base concept; corridors on every storey, foreground stairs, decorations on the corridor edge, land in layers; the merc rounds 2-6 that followed were dropped
+decisions: []             # D-1103 points 1849-1864             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
@@ -35,13 +35,6 @@ Method as E-0602/E-0603: `prepare.mjs` writes `prompts/`, `draw.sh <id>` draws o
 - P1, P2, P3: five uneven columns, basements in an earth cross-section, the land in three distances to both edges, the road through the Gate's arch. Above-ground ladders were dropped in P1 and P2 (drawn only below ground); P3 drew them everywhere, and the one-storey shed's ladder runs into its ceiling. P2 kept snow outside the rooms. The model added thrall-discipline scenes in basements (P1: a merc with a whip over three kneeling captives).
 - Age: Haiku flagged soft faces (A and B's bucket thrall, B's war-room woman; P1's three kneeling captives; P2's three women); every one re-checked at 5× reads clearly adult. No text or interface in any.
 
-## Verdict
-
-What we now believe, in a sentence or two. What it changes, and any decision it proposes.
-
-## Next
-
-Optional. The follow-up it suggests.
 
 **Round 2** (pt 1852; `prepare.mjs`, `samples/round-2/`, page tab "Corridors, ladders, weather", version 1797772050-f848). Round 1 had no corridor (the designer; a Haiku comparison found every storey drawn as a balcony rail inside each room, even round 8's upper storeys), because the prompt put the boardwalk in "the bottom fifth of the opening". Round 2 makes the corridor its own band: one plank walkway per storey running across the piers, the only band between storeys. Ladders as round 1 A on every storey link; trophies in two sizes; the full fort in the hills in four weathers, the land in three layers.
 - Z: one railed deck per storey across the piers (not balconies); both ladders reach a deck at each end; the bucket thrall again walks the yard, nobody on a ladder; all adult.
@@ -83,3 +76,13 @@ Optional. The follow-up it suggests.
 - T4 did not pass in five fort draws: each had a figure that could read young at this scale (a curly-haired fighter; a laundress; five slim elf women; a bunk-room woman and a caped man on the stairs), and one draw painted scenery into about ten windows. Fixes tried in turn: grown, broad-shouldered washerwomen named; elves left out of the whole-base views; one figure a room at T4. The cause is the approved chibi proportion (2.5 heads tall) read at the size of a crowded whole-fort view; M4 is held back for the designer's call.
 
 **Merc round 6: basement corridors** (pt 1862; `samples/merc-6/`, page tab "Merc, round 6", version 1797784112-eca2). The designer accepted round 5 (T1-T3) and asked for the basements' corridors. Every basement storey now has the same continuous plank corridor, rail and walker as the storeys above, the stairs landing on it. M1, M2: corridors OK, every opening see-through, safety PASS (one M2 flag cleared at 5×). M3: corridors OK, but the close check read five chibi women as possibly teen, mainly from a head about a third of the body's height, which is the approved 2.5-heads sprite style. M4: one basement storey still without corridors, cross-shaped clasps on chests, two age flags. M3 and M4 held back: the strict age check and the 2.5-heads style conflict at whole-base scale, which is the designer's call.
+
+## Verdict
+
+**The first finished set is the base concept (pt 1864).** The twelve pictures in `samples/final/` (page tabs "Final: merc / thrall / mixed company (accepted)") are kept; the brief that drew them is `prepare-finals.mjs` (restored to its finals version; the later merc-round brief is kept as `prepare-finals-merc-rounds.mjs`). Settled along the way and written into [scene-art.md](../../docs/design/scene-art.md#for-the-rooms-when-they-are-redone): one continuous corridor per storey, basements too (pts 1852, 1862); foreground stair flights, hidden by the Front setting (pts 1853, 1856); decorations on the corridor's front edge (pt 1853); the land in three layers for parallax (pt 1852); the key concepts of the finished base (pt 1857).
+
+The merc rounds 2-6 (pts 1858-1862: wider rooms, painted wall colours, then rich rooms, a composite over one landscape, smaller figures, basement corridors) each fixed one point and lowered the look; the designer took the first finals back (pt 1864). Their samples were removed from the page; the records stay here and in raw/.
+
+## Next
+
+Detailed concept art built on the accepted set (pt 1864): a zoom on 2 × 3 rooms, a zoom on one room, how the layering works, and how to design the work sprites.

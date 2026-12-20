@@ -224,7 +224,7 @@ const ROUNDS = [
     ask: ['Foreground stairs (A) or a stair room (B)?', 'Do the decorations read as placed pieces on the corridors?'],
   },
   {
-    id: 'final-merc', name: 'Final: merc company',
+    id: 'final-merc', name: 'Final: merc company (accepted)',
     pics: [
       { f: 'M1', t: 'T1: spring', q: 'T1: logs, shingle roofs; 5 rooms up, 1 below; spring.' },
       { f: 'M2', t: 'T2: summer', q: 'T2: timber framing and plaster, terracotta roofs; 9 up, 2 below; summer.' },
@@ -232,10 +232,10 @@ const ROUNDS = [
       { f: 'M4', t: 'T4: winter', q: 'T4: carved stone, dark wood and gold, gilded slate roofs; 18 up, 8 below; winter.' },
     ],
     brief: ['Mercenaries only, red banners with a gold wolf.', 'The facade, roofs and Gate follow the tier; the fort grows with it (mine); one season a tier (my lean, pt 1857)', 'One art set for all three companies: only the buildings and people differ (pt 1846)', 'Foreground stairs on every storey link (pt 1856); v5 decorations on the corridors, more each tier'],
-    ask: ['Is this the finished look of the base?', 'Does the company read from the buildings and people alone?', 'Do T1 to T4 read as one company growing?'],
+    ask: ['Accepted as the base concept (pt 1864); next: a 2 × 3 room zoom, one room, the layering and the work sprites built on these'],
   },
   {
-    id: 'final-thrall', name: 'Final: thrall company',
+    id: 'final-thrall', name: 'Final: thrall company (accepted)',
     pics: [
       { f: 'T1', t: 'T1: spring', q: 'T1: logs, shingle roofs; 5 rooms up, 1 below; spring.' },
       { f: 'T2', t: 'T2: summer', q: 'T2: timber framing and plaster, terracotta roofs; 9 up, 2 below; summer.' },
@@ -243,10 +243,10 @@ const ROUNDS = [
       { f: 'T4', t: 'T4: winter', q: 'T4: carved stone, dark wood and gold, gilded slate roofs; 18 up, 8 below; winter.' },
     ],
     brief: ['Thralls do the work, a few merc overseers in the War Room, Watchtower and Pillory Hall; prisons below; black banners with a white bull, iron grilles on some windows.', 'The facade, roofs and Gate follow the tier; the fort grows with it (mine); one season a tier (my lean, pt 1857)', 'One art set for all three companies: only the buildings and people differ (pt 1846)', 'Foreground stairs on every storey link (pt 1856); v5 decorations on the corridors, more each tier'],
-    ask: ['Is this the finished look of the base?', 'Does the company read from the buildings and people alone?', 'Do T1 to T4 read as one company growing?'],
+    ask: ['Accepted as the base concept (pt 1864); next: a 2 × 3 room zoom, one room, the layering and the work sprites built on these'],
   },
   {
-    id: 'final-mixed', name: 'Final: mixed company',
+    id: 'final-mixed', name: 'Final: mixed company (accepted)',
     pics: [
       { f: 'X1', t: 'T1: spring', q: 'T1: logs, shingle roofs; 5 rooms up, 1 below; spring.' },
       { f: 'X2', t: 'T2: summer', q: 'T2: timber framing and plaster, terracotta roofs; 9 up, 2 below; summer.' },
@@ -254,60 +254,7 @@ const ROUNDS = [
       { f: 'X4', t: 'T4: winter', q: 'T4: carved stone, dark wood and gold, gilded slate roofs; 18 up, 8 below; winter.' },
     ],
     brief: ['Mostly mercs; thralls in the Kitchen, Laundry, Smithy and Mine; prisons below; blue banners with a silver stag.', 'The facade, roofs and Gate follow the tier; the fort grows with it (mine); one season a tier (my lean, pt 1857)', 'One art set for all three companies: only the buildings and people differ (pt 1846)', 'Foreground stairs on every storey link (pt 1856); v5 decorations on the corridors, more each tier'],
-    ask: ['Is this the finished look of the base?', 'Does the company read from the buildings and people alone?', 'Do T1 to T4 read as one company growing?'],
-  },
-  {
-    id: 'merc-2', name: 'Merc, round 2',
-    pics: [
-      { f: 'M1', t: 'T1: spring', q: 'T1: logs and shingle; four ground rooms with the Farm and Pasture, War Room and Dormitory above, a Warehouse below.' },
-      { f: 'M2', t: 'T2: summer', q: 'T2: timber and plaster; the Library now deep purple with red, green and blue books under a cool lamp.' },
-      { f: 'M3', t: 'T3: autumn', q: 'T3: dressed stone; rooms came out at the full 16:9 width.' },
-      { f: 'M4', t: 'T4: winter', q: 'T4: carved stone and gold; the Farm and Pasture under snow.' },
-    ],
-    brief: ['Your feedback (pt 1858): wider rooms, every room as striking as the Mine and the bedroom, Farm and Pasture on the ground floor only, windows, the Gate matching the land', 'Each room its own vivid colour and light, no two neighbours alike, no repeated rooms; the Library deep purple with coloured books', 'The fort sized per tier so bays stay 16:9; the Gate shows the same land and season, its road running on into the fields', 'Taken out after the checks: the Infirmary (kept drawing a red cross), the Shrine and Reliquary (altars with cross shapes)'],
-    ask: ['Are the rooms wide enough now?', 'Does every room read as striking, with none blurring to brown?', 'Does the Gate now match the land around it?'],
-  },
-  {
-    id: 'merc-3', name: 'Merc, round 3',
-    pics: [
-      { f: 'M1C', t: 'T1 composite: one landscape', q: 'Pilot of the game\'s own layering: the fort drawn on a transparent background with every window and opening see-through, laid over one separately painted landscape. The Farm, Pasture and Gate now show one field at one horizon.' },
-      { f: 'M1', t: 'T1: single picture', q: 'The fort spans nearly the whole width; the Farm a plot of bright shoots, the Pasture a stick pen with a red gate. The openings still show different horizons.' },
-      { f: 'M2', t: 'T2: single picture', q: 'Rooms about 2:1; furniture tidier than T1, the Pasture a timber pen with a hay rack.' },
-      { f: 'M3', t: 'T3: single picture', q: 'Stone, carpets and carved furniture; the Farm raised beds with a scarecrow, the Pasture a stone stable with a horse. Horizon roughly continuous.' },
-      { f: 'L1', t: 'The landscape alone (for the composite)', q: 'One spring landscape in three layers, the road starting at the bottom centre, horizon at the middle.' },
-    ],
-    brief: ['Your feedback (pt 1859): the fort covers nearly the whole width, rooms fit three mercs, the panorama seen through the windows, the Farm, Pasture and Gate upgrade by tier', 'Each tier changes the furniture (bare planks to gilded), the Farm (dirt plot to greenhouse), the Pasture (stick pen to carved stable) and the Gate (one torch to a gilded portcullis)', 'A single picture call paints each opening as its own little landscape, so the composite pilot paints the land once and lays the fort over it', 'T4 is held back: its redraw had a candelabra with a cross-shaped top'],
-    ask: ['Is the composite the way to go for all four tiers?', 'Are the rooms wide enough now?', 'Do the Farm, Pasture and Gate read as upgrading from T1 to T3?'],
-  },
-  {
-    id: 'merc-4', name: 'Merc, round 4',
-    pics: [
-      { f: 'M1', t: 'T1: spring', q: 'Composite: the fort drawn with every window and opening see-through, laid over one spring landscape.' },
-      { f: 'M2', t: 'T2: summer', q: 'Composite over one summer landscape; every opening confirmed see-through before compositing.' },
-      { f: 'M3', t: 'T3: autumn', q: 'Composite over one autumn landscape; two dining-hall windows and one dormer were still painted by the fort.' },
-      { f: 'M4', t: 'T4: winter', q: 'Composite over one winter landscape; the greenhouse panes were painted by the fort.' },
-    ],
-    brief: ['Your feedback (pt 1860): smaller figures, full length with boots; the T1 composite\'s landscape is right, so every tier is made the same way', 'Each fort is drawn on a transparent background with nothing painted through its windows or open backs; code lays it over that tier\'s landscape with the horizon in the Gate opening', 'A magenta test checks that the openings are really see-through before compositing', 'Figures were asked at a third of the room\'s height; they came out at about two thirds'],
-    ask: ['Does the landscape now read as one through every opening?', 'Are the figures still too big for the rooms?'],
-  },
-  {
-    id: 'merc-5', name: 'Merc, round 5',
-    pics: [
-      { f: 'M1', t: 'T1: spring', q: 'Composite as round 4; rooms rich again, colour in their things: blue bedding, red banners, coloured books.' },
-      { f: 'M2', t: 'T2: summer', q: 'Composite as round 4; the tavern a wall of teal bottles and red lanterns, the library bright bindings.' },
-      { f: 'M3', t: 'T3: autumn', q: 'Composite as round 4; stone, timber, shelves and banners behind every room.' },
-    ],
-    brief: ['Your feedback (pt 1861): round 4 is right but looks cheap from the forced wall colours; colour the things, like the Dormitory\'s beds or the Library\'s books', 'Walls keep their natural stone, timber and plaster, crowded with shelves, racks, tapestries and props', 'Each room\'s colour comes from its bedding, books, cloth, glass, banners and light; no two neighbours alike', 'Layout, composite and landscape as round 4', 'T4 held back: five draws each had a figure that could read young at this scale'],
-    ask: ['Do the rooms look rich now, like the first finals?', 'Is this the merc company to carry to the thrall and mixed companies?'],
-  },
-  {
-    id: 'merc-6', name: 'Merc, round 6',
-    pics: [
-      { f: 'M1', t: 'T1: spring', q: 'As round 5, the basement now with its own plank corridor and rail, a walker on it.' },
-      { f: 'M2', t: 'T2: summer', q: 'As round 5, the storeroom and mine below ground on one continuous corridor.' },
-    ],
-    brief: ['Your note (pt 1862): round 5 accepted; the basements were missing their corridors', 'Every basement storey now has the same continuous plank corridor and rail as the storeys above, with the stairs landing on it', 'T3 and T4 held back: the strict age check flags chibi women at this scale, mainly for their head being a third of their height (the 2.5-heads style)'],
-    ask: ['Do the basement corridors read right?', 'For T3, T4 and the other companies: keep the 2.5-heads style, or allow 3 heads in the zoomed-out views?'],
+    ask: ['Accepted as the base concept (pt 1864); next: a 2 × 3 room zoom, one room, the layering and the work sprites built on these'],
   },
 ];
 const $ = id => document.getElementById(id);

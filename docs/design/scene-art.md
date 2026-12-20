@@ -19,29 +19,35 @@ Blood, lights, materials, no attached style picture, and the words to avoid: [ar
 
 ## For the rooms, when they are redone
 
-**The accepted Hold concept** is the [Base screen concept art](https://claude.ai/artifact/7wM1UY2H9woDuXdiMBt5d7) page: the whole screen in [E-0602](../../experiments/E-0602-base-screen-concept-art-redone-by-claude-on-the-codex-subscr/README.md) (pt 1832) and the rooms in [E-0603](../../experiments/E-0603-one-room-in-four-layers-the-smithy-as-concept-art/README.md) (pts 1833-1846, accepted pt 1848). Its round 6 C and round 8 are the reference views. Earlier Codex rounds (E-0592 to E-0601) are history, not a source (pt 1831).
+**The accepted Hold concept** is the finished base set on the [Base screen concept art](https://claude.ai/artifact/7wM1UY2H9woDuXdiMBt5d7) page, tabs "Final: merc / thrall / mixed company": the whole base zoomed out for a merc, a thrall and a mixed company at T1 to T4, twelve pictures from one brief ([E-0605](../../experiments/E-0605-hold-concept-decorations-ladders-and-the-panorama-then-the-n/README.md) finals, `samples/final/`; accepted pt 1864). It builds on the Base screen ([E-0602](../../experiments/E-0602-base-screen-concept-art-redone-by-claude-on-the-codex-subscr/README.md), pt 1832) and the room layers ([E-0603](../../experiments/E-0603-one-room-in-four-layers-the-smithy-as-concept-art/README.md), pt 1848). The later merc rounds (wider rooms, painted wall colours, a composite over one landscape, smaller figures; pts 1858-1862) were dropped (pt 1864). Codex rounds (E-0592 to E-0601) are history, not a source (pt 1831).
+
+**Reading the base** (pts 1856, 1857):
+- Each room's job shows from a distance by one strong shape and colour; building families look different; a building stays recognisable across its tiers (pt 1243, FT-055).
+- *Claude's, accepted with the set:* the fort grows with the tier (T1 a few rooms, T4 nearly every column built up and down), and the four tiers show the four seasons.
 
 **The fort.**
-- **Columns and storeys:** five columns of 16:9 room bays (D-1197), zoomable from the whole fort to three rooms across (pt 1822). A hold is uneven while the player has not built every storey across all five columns (pt 1845).
-- **Roofs:** each column ends in its own roof at its own height. Between storeys run only a plain band and a beam, never a roof or tile ledge (pt 1838).
-- **The facade** is the separator between rooms: each room is seen through its own framed opening in the fort's facade (pt 1836). Its material follows the Gate's tier along the rooms' four-tier ladder: logs; timber framing with whitewashed plaster; dressed stone with round arches; carved stone, dark wood and gold (pt 1838).
-- **Varied bays:** every bay varies (a window, ivy, a lantern bracket, a shield, a crest, a shutter, a flower box), with banners on only a few (pt 1842).
-- **Basements** have their own facade: dark timber framing, rough stone and mine props (pt 1842).
-- **One art set for every company:** a merc company, a thrall company and a mixed one share the facade and the picture of each building; only the buildings built and their people differ (pt 1846).
+- **Columns and storeys:** five columns of 16:9 room bays (D-1197), uneven while the player has not built every storey (pt 1845); zoomable from the whole fort to three rooms across (pt 1822).
+- **Roofs:** each column ends in its own roof at its own height. Between storeys runs only the corridor's front face and one dark beam, never a roof or ledge (pt 1838).
+- **The facade** follows the Gate's tier: logs and shingle; timber framing, whitewashed plaster and terracotta; dressed stone, round arches and slate; carved stone, dark wood, gold and gilded slate (pt 1838). Its variations (ivy, windows, shutters, lanterns) sit on the piers and eaves; the company's banner on only two bays (pt 1842).
+- **Basements** are dug into a cut-away of earth, with their own framing (pt 1842).
+- **One art set for every company:** the facade and each building's picture are shared; only the buildings built and the people differ (pt 1846). In the concept the banner tells them apart: the merc company red with a gold wolf, the thrall company black with a white bull and iron grilles on some windows, the mixed company blue with a silver stag.
 
-**The Gate** is the middle building of the ground floor (pt 1826, built in v5; room art [E-0600](../../experiments/E-0600-the-gate-s-room-an-open-arch-onto-the-road-in-four-tiers-and/README.md)). Mercs arrive walking from far down the road through its arch, never from the side of the fort. It is also the quest homecoming backdrop at its current tier, with the squad on a clear strip in front (pt 1818, D-1225, D-1226).
+**The Gate** is the middle building of the ground floor (pt 1826, built in v5; room art [E-0600](../../experiments/E-0600-the-gate-s-room-an-open-arch-onto-the-road-in-four-tiers-and/README.md)). Mercs arrive walking from far down the road through its open arch, never from the side of the fort. It is also the quest homecoming backdrop at its current tier, with the squad on a clear strip in front (pt 1818, D-1225, D-1226).
 
-**Layers of a room, back to front** (pts 1822, 1836; D-1195):
-1. **Room image:** the empty room and its fixed furniture, one picture per building and tier. Seen very slightly from above, so a thin strip of floor shows.
-2. **Workers:** at the back of the floor strip. A merc is about half the room's height, and rooms are drawn for three workers (pt 1835; five at most, pt 1834). Each worker loops their own generic work pose with their station inside the sprite (a smith's anvil), never an action made for the workplace (pt 1835).
-3. **Room foreground:** the room's own fixed pieces, standing at the front of the floor strip behind the corridor, or hanging from the ceiling above the workers' heads (pts 1835, 1836).
-4. **Corridor:** a raised plank boardwalk along the bottom fifth of the opening. Its back lip hides the room foreground's bases; walkers walk on it.
-5. **Corridor foreground:** a low rail on the boardwalk's front edge, covering only the corridor and walkers' feet, never the room (pts 1833, 1835).
-6. **Facade:** *Claude's, not ruled:* the facade sits in front, so walkers pass behind its piers between rooms.
+**Each storey, back to front** (pts 1822, 1836, 1852, 1853, 1856; D-1195):
+1. **Room image:** the room and its fixed furniture, one picture per building and tier, seen very slightly from above.
+2. **Workers:** at the back of the floor; rooms are drawn for three (pt 1835; five at most, pt 1834). Each loops their own generic work pose with their station inside the sprite (pt 1835).
+3. **Room foreground:** the room's own pieces at the front of its floor or hanging from the ceiling (pts 1835, 1836).
+4. **Corridor:** one continuous plank walkway along the whole storey, across the face of every pier, basements included, with walkers on it (pts 1852, 1862).
+5. **Corridor foreground:** a low rail on the corridor's front edge, covering only the walkers' feet (pts 1833, 1835).
+6. **Decorations:** the player's placed pieces (data/decor.ts) standing on the corridor's front edge, in front of the walkers (pt 1853).
+7. **Stairs:** foreground stair flights, one storey tall, from one corridor to the next, in front of everything; hidden by the Front setting (pts 1226, 1853, 1856). Never ladders (no climbing animation); not a stair room (it would take space on a screen always in view).
 
-**Combat:** rooms are battle stages for raids (D-1224), and every foreground layer stays during a fight (pt 1836). *Claude's, not ruled:* the fighters stand on the boardwalk, in front of the room foreground and behind the rail.
+**The land behind** (pt 1852; D-1200): painted in three separate layers (far mountains, middle hills, near fields) for parallax, one picture per biome and season; the sky and the weather in code. A side cut-away has one horizon, so the land seen through the Gate and the open-backed rooms is the near fields of that same land.
 
-**Figures in a concept scene:** all are small Shaded Mini sprites with stated adult builds, and the age read is figure by figure ([art.md section 3](art.md#people-in-any-picture)).
+**Combat:** rooms are battle stages for raids (D-1224), and every foreground layer stays during a fight (pt 1836). *Claude's, not ruled:* the fighters stand on the corridor, in front of the room foreground and behind the rail.
+
+**Figures in a concept scene** ([art.md section 3](art.md#people-in-any-picture)): small Shaded Mini sprites, every one a grown adult, the age read figure by figure on tiles covering the whole frame. In a whole-base view (40 or more tiny figures) name builds per people, human faces for every woman, full tunics, captives in linen shifts; leave out the Infirmary, Shrine and Reliquary (they drew crosses) and keep wolfmen and dragonkin men only (E-0605 findings).
 
 **Quest rooms (pts 1827, 1829).** Use Clean Cel for the place and boss introduction, Shaded Mini F for actors on stage. For a complete concept frame, show the interface and draw what is moving, including particles and trails. Check that the effect starts at the right source and that the viewer can still see the action and its target. See [The Sky Isles](https://chatgpt.com/space/page_178235cf0b588191aea8365cabefa4b3) for the accepted concept and [quest presentation](presentation.md#effects-points-189-196) for the separate production effects.
 
