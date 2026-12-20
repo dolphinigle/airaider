@@ -5,7 +5,7 @@ date: 2026-12-18
 status: running           # planned | running | done | abandoned
 type: sim                 # sim | playtest | lab | judge | research
 question: Can the whole unit character table (5,481 looks; 3,591 mercs, 1,890 thralls) be made the way the original table was (E-0208, E-0354, E-0359), character first, before any pose, place or picture?
-verdict:                  # one line, filled in when done: the answer
+verdict: Yes, 18 tables, 5,481 looks, the AI writer choosing every field to the guide; code only counts; repeat reads across each gender caught about 10% the per-table steps missed
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -149,13 +149,18 @@ The first women's table: 304 looks (199 mercs, 105 thralls), `tables/elf-woman/`
 
 **The order (pt 1753):** the table first, made by the AI (code rolls nothing, no engine code); after the designer approves the whole table, derive the in-game art creation rules from it.
 
-**PAUSED 2026-12-19, the designer: "we're at 98% token usage. can you find a good place to stop". Nothing is running.** 15 of 18 finished; Eastern men written in full (66 jobs, mends in), only `recolour`, `tidy` and `check` left; Southern men have the merc draft, Southern women must be drafted again.
+**ALL 18 TABLES DONE 2026-12-20 (5,481 looks; pt 1841), waiting for the designer's read.** Page: claude.ai/artifact/U6ECuBnqm4SAkxNgG9GkSu (made under the new account; the old page QVAuPTrKLmh7cAHJxUcqpo belongs to the previous one). The designer: "just finish table for now": no splash or pose work until the splash and pose generators are tried (the art style is settled in another session).
 
-- **Also done, read and committed, NOT yet on the artifact (2026-12-19):** dragonkin men, dragonkin women, Western women.
-- **Done, read and on the artifact (tab 6), 10 of 16:** Northern, cat, elf, orc and Western men; Eastern, cat, orc, Northern and wolfkin women. With the wolfkin men and elf women: 12 of 18.
-- **Start again with** (every step skips what is done; `export LANES=5` first): `nohup ./chain.sh man easterner southerner > tables/chain-man.log 2>&1 &` and `nohup ./chain.sh woman southerner > tables/chain-woman.log 2>&1 &`.
-- **Then:** read and fix each table, build the page, commit; `gender_read.py man` and `woman` (about 20 Opus low reads each), fixes by `redo` and `mend`.
+- **The last six tables** (dragonkin, Eastern and Southern men; Western, dragonkin and Southern women) ran by `chain.sh`, were checked and read by the session; small slips fixed by hand (denim, a second cropped woman, labels, "slave", "girl" in women's back stories, "Beach" as a people's name in sentences: "Island").
+- **Southern women drifted from the guide in the draft** (curvy 71 of 84, athletic 38 of 27, other cultures' dress on 18 mercs, not about 90): `rebalance` (the writer picks who changes, 61 mercs and 6 thralls written again as the same people). Lesson: the draft's fix pass checks per-job rules only; look at the whole-table counts after `finish`.
+- **The repeat reads** (`gender_read.py`, Opus low): men 332 pairs, women 318, plus 6 jobs with one archetype in 4 races. `gender_fix.py` turned them into each table's `redo-notes.json` and `mend.json`, the wolfkin men (the approved benchmark) and drawn looks never the one to change; `fix_gender.sh` ran `redo` and `mend` three tables at a time: 235 men and 289 women made new people, 61 outfits mended.
+- **A second read** (men 194 pairs, women 208, mostly pairs the first read had not named: the low reader samples differently each run) fixed only the 119 pairs touching a new look (36 men, 53 women redone). Then stop (pt 1841).
+- **Colours:** `recolour` (35 inside a table) alternated with the new `xrecolour` (30 against the same job in other races; `gender_fix.py GEN --colours` writes `xnear.json`) until both were clean.
+- **Final check, all 18:** no archetype twice in a job, no thrall of a merc's archetype in its skill, no job's archetype in more than 3 races, no schemes under 35 in a table or under 30 across a job, bodies, clothing and dress within about 2 of the guide, no name or sentence twice, no lower garment off its words.
 
+**Next:** the designer reads the page. Then, after approval, the splash and pose generators are tried (another session settled the art style), and the in-game art rules are derived from the table (pt 1753).
+
+**How it was made, for a rerun:**
 1. The session reads every table's notes, lines and `check`, and fixes what is left (`redo`, `mend`, or by hand). The first human drafts (Northern men, Eastern women) were read and are good.
 2. Each finished table is committed by path. **No `git pull --autostash` while the events run (E-0553) writes here:** commit, `git fetch`, push.
 3. After the ninth table of a gender: the repeat read once over the gender, by job and by archetype in chunks, then its fixes.
