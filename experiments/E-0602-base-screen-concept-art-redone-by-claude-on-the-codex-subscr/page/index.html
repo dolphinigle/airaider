@@ -170,6 +170,16 @@ const ROUNDS = [
     brief: ['"Uneven" means storeys not yet built across all five columns (pt 1845)', 'Round 6 C is the reference: play zoom with varied bays (pt 1845)', 'A merc and a thrall company (pt 1845). Thrall buildings and Jobs from the game: Watchtower overseer and Pillory punisher are mercs; thralls work the Laundry and Smithy', 'My proposal: the thrall company\'s fort has its own facade, as each scenario gets its own art set (pt 1808)'],
     ask: ['Does the thrall company read as its own place at a glance?', 'Is its facade grim enough, or too grim?'],
   },
+  {
+    id: 'room-8', name: 'Three companies, one facade',
+    pics: [
+      { f: 'A', t: 'Merc company', q: 'Asked for: the war room, library, bunk room, storeroom, mess hall and infirmary, all worked by mercs.' },
+      { f: 'B', t: 'Thrall company', q: 'Asked for: the same facade and room pictures. Its own buildings: a watchtower with a merc overseer, the thrall mess, the prison, the laundry and smithy worked by thralls, and the pillory hall with a merc guard. A merc handler walks a chained thrall.' },
+      { f: 'C', t: 'Mercs with some thralls', q: 'Asked for: mostly merc rooms (war room, library), plus a prison. Thralls haul in the storeroom, serve in the mess hall beside the merc cook, and work the bellows beside the merc smith.' },
+    ],
+    brief: ['Three companies: merc, thrall, and mercs with some thralls (pt 1846)', 'One facade and one picture per building for all three; only the buildings built and the people differ (pt 1846)', 'Each building described with the same words in all three prompts; facade, view and light identical'],
+    ask: ['Do the three read as different companies from the people and buildings alone?', 'Does the shared facade suit the thrall company?'],
+  },
 ];
 const $ = id => document.getElementById(id);
 const tabs = $('tabs'), host = $('rounds');

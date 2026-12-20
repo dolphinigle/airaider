@@ -5,7 +5,7 @@ date: 2026-12-20
 status: running
 type: lab
 question: Does one room painted in four depth layers read clearly, with the worker behind the room foreground and the walker behind the corridor foreground?
-verdict: Round 6 C (play zoom, varied bays) is the reference (pt 1845). Round 7 paints it for a merc and a thrall company; the thrall company's own grim facade reads as a different place at a glance.
+verdict: One facade and one picture per building serve a merc company, a thrall company and a mixed one (pt 1846); the people and the buildings built tell them apart. Waiting for the designer's read.
 decisions: [D-1103]
 commit:
 ---
@@ -264,10 +264,41 @@ It also flagged likely content-filter wording (a "punisher" with a rod beside a 
 - **A:** the steps and roofs as briefed, the bays varied, but one red banner (asked two); all six rooms with their occupants; layers right; no lettering.
 - **B:** the slate roofs step with the middle out of frame, though the one-and-two-storey steps are only roughly met. Grey stone and tarred timber, the bays varied, three dark red banners (asked two). All six rooms with their occupants and foregrounds. Restraints from none to heavy. Nothing sexual; a small scratch on the orc is the only blood. No lettering. It reads as a grimmer company than A at a glance.
 
+### Round 8: three companies, one facade and one picture per building
+
+Pt 1846 (verbatim there): "pls add three, merc, thrall, and merc ocmpany swith some thralls. also they probably use the same facade and room building simages though?" Round 7 B's own facade is dropped.
+
+`prepare.mjs` writes A (mercs), B (thralls) and C (mercs with some thralls) from one template. Each building is one fixed string reused word for word. Checked by paragraph diff: the three differ only in the company line, the six cells' rooms and people, and the boardwalk walkers.
+
+A zero-context reader found five problems before the draw:
+- the facade features would land on random bays (now fixed per bay);
+- the pillory scene could read sexual (now an upright pillory with the guard beside her; "overseers" for "masters"; a wrist cord in place of a collar);
+- restrained women lacked adult cues;
+- C's smithy was crowded (the thrall now carries ingots);
+- some props and restraints had no position.
+
+**Age catches, recorded.** The first draw's Haiku read, figure by figure on 2-3× crops, flagged three figures as possibly young:
+- B: the elf in the pillory;
+- C: the bucket-carrying thrall woman;
+- A: the sleeper on the bunk, borderline.
+
+None was shown. All three were set aside in `raw/pics/round-8-flagged/`. The fix went to the shared figure line, every woman "mature womanly figures and defined adult faces", every man "broad adult builds", plus stronger cues on the flagged figures. All three were redrawn.
+
+The second read cleared A and C, but flagged B's catfolk man in the thrall mess (slight build). B was redrawn again with "a broad, muscular grown catfolk man ... stubble on his strong jaw" (the earlier B is in `raw/pics/round-8-flagged/second/`).
+
+The third read: **every figure in B reads as an adult.** It still calls the restrained pillory elf's low neckline and torn trousers suggestive; she came out so despite "high-necked tunic and trousers". The art rules allow cleavage and torn clothes (art.md section 3, D-0907), so it is kept and left to the designer. The lesson went into art.md section 3 (*Claude's*).
+
+8 calls, all fine, 94 to 191 s, 1672 × 941 opaque RGB. [A](samples/round-8/A.jpg) · [B](samples/round-8/B.jpg) · [C](samples/round-8/C.jpg). The Haiku reads:
+- **All three:** the same facade, with the per-bay features in place (B's shield missing); all six rooms in each, with mercs and thralls as briefed.
+- **A:** reads as a merc company.
+- **B:** reads as clearly different.
+- **C:** reads as A's sister company with thralls at work.
+- No lettering (A's banner sigil is a borderline V shape).
+
 ## Verdict
 
-The same varied-bay view carries both companies: the thrall company's own stone, tarred timber, iron and slate make it a different place at a glance, with its rooms and Jobs as the game has them.
+With one facade and one picture per building, three companies still read apart from their people and the buildings they built. In crowded chibi scenes, adult builds must be stated for everyone; the age read caught what the prompt alone did not.
 
 ## Next
 
-The designer's read of A and B, including the two young-adult faces in B.
+The designer's read of the three, including B's pillory figure.
