@@ -42,3 +42,9 @@ What we now believe, in a sentence or two. What it changes, and any decision it 
 ## Next
 
 Optional. The follow-up it suggests.
+
+**Round 2** (pt 1852; `prepare.mjs`, `samples/round-2/`, page tab "Corridors, ladders, weather", version 1797772050-f848). Round 1 had no corridor (the designer; a Haiku comparison found every storey drawn as a balcony rail inside each room, even round 8's upper storeys), because the prompt put the boardwalk in "the bottom fifth of the opening". Round 2 makes the corridor its own band: one plank walkway per storey running across the piers, the only band between storeys. Ladders as round 1 A on every storey link; trophies in two sizes; the full fort in the hills in four weathers, the land in three layers.
+- Z: one railed deck per storey across the piers (not balconies); both ladders reach a deck at each end; the bucket thrall again walks the yard, nobody on a ladder; all adult.
+- F1, F4: a deck on every storey, basements too; ladders link the storeys; weather kept off the rooms; all adult on 16 tiles at 4×. Each drew a cross symbol in the infirmary (F1 a white cross on a red banner, F4 a red cross armband): a protected emblem, kept out of later briefs.
+- F2, F3: drawn three times. The first two of each had figures read as young (a short grey-haired walker; slim patrol guards about 85–90% height; a short cloaked figure), plus bare earth inside the fort. The fix went into every full view: one or two broad-built adults a room, all of one height, no slim, slight or short figures, burly walkers; every basement room finished with a back wall; the infirmary marked by cots and herbs only. The third draws are clean on 16 tiles; F3's top tower deck came out as a bare ledge.
+- Flagged draws kept in raw/pics/round-2-flagged.

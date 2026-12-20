@@ -200,6 +200,18 @@ const ROUNDS = [
     brief: ['One painted land per biome (13) in four seasons; the sky and the weather are drawn in code (D-1200, D-1206)', 'The land sits behind the fort; below the ground line the earth is a cross-section with the basements dug in', 'The road comes from the land behind through the Gate\'s open arch, never along the side (pt 1818)'],
     ask: ['Does the land behind read well around an uneven fort?', 'Is the earth cross-section below the right way to show basements?', 'Do the seasons and the biome change enough?'],
   },
+  {
+    id: 'hold-2', name: 'Corridors, ladders, weather',
+    pics: [
+      { f: 'Z', t: 'Zoom: corridors, ladders, trophies', q: 'Asked for: one continuous plank corridor along each storey, across the piers, a walker on each; a ladder on every storey link, upright through a hatch; small trophies beside the piers (a beast skull, a stand of shields), big ones outside (a dragon skull in the yard, a griffin on a roof). Drawn: one railed deck per storey across the piers, both ladders reach a deck at each end; the bucket thrall still walks the yard, and nobody is on a ladder.' },
+      { f: 'F1', t: 'Whole fort: summer', q: 'Asked for: the land in three separate layers (far mountains, middle wooded hills, near fields), a corridor on every storey including the basements, a ladder on every storey link, the dragon skull, ballista and roof griffin outside. Drawn: a deck on every storey, basements too; ladders link the storeys. Slip: a white cross on the infirmary banner, kept out of later briefs.' },
+      { f: 'F2', t: 'Whole fort: autumn rain', q: 'Asked for: rain over the land, sky and roofs, never over the open rooms; wet decks and puddles beside the fort. Third draw: the first two had figures that could read as young (taken off), fixed by asking for broad-built adults of one height in every full view.' },
+      { f: 'F3', t: 'Whole fort: winter snowstorm', q: 'Asked for: blowing snow over the land, thinning in front of the fort; snow on the roofs and ground, the decks swept clear. Third draw, as F2. The top tower room\'s deck came out as a bare ledge.' },
+      { f: 'F4', t: 'Whole fort: spring fog', q: 'Asked for: morning mist between the land\'s layers and over the fields, the fort clear in front of it. Slip: a red cross on a nurse\'s armband, kept out of later briefs.' },
+    ],
+    brief: ['The corridor is its own band: one plank walkway per storey across the piers, the only band between storeys (round 1 read as balconies)', 'Every storey linked to the next by a ladder, upright through a hatch (pt 1852, from A)', 'Trophies in two sizes: small beside the piers on the corridors, big showpieces outside (pt 1852)', 'The land in three separate layers for parallax; weather tried (pt 1852, FT-106)'],
+    ask: ['Do the corridors now read as walkways on every storey?', 'Do the ladders show how mercs move between storeys?', 'Do the weathers read, and do they keep the rooms clear?'],
+  },
 ];
 const $ = id => document.getElementById(id);
 const tabs = $('tabs'), host = $('rounds');
