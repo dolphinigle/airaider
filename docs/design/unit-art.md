@@ -67,7 +67,7 @@ One look = one concept row, drawn as two images and cut into game files:
 | `clothingFamily`, `clothingSubtype`, `clothes` | the dealt family; the subtype from section 4's vocabulary; the outfit in one line, concrete (garments, fit, what shows) | E-0208 |
 | `palette` | three `[name, "#rrggbb"]`, the scheme | E-0208 |
 | `kit`, `variant` | the weapon or tool in one line, a companion or spirit with it; what is carried, not how. The variant in a few words | E-0208 `gear`, pt 1718 |
-| `work` | the work skill and its job in its building | E-0208, D-0586 |
+| `work` | the work skill and its job in its building. **To be redone after the camp and building concept art (pt 1847):** the work of the game's own building for that skill (a doctor makes medicines in the doctor building), with its props | E-0208, D-0586, pt 1847 |
 | `transform` | Beast form looks only: the beast form, one line | E-0208 |
 | `heritage`, `skin`, `dress`, `bodyHair` | human races: the people, the skin, the dress culture; Northern men's body hair | E-0354 |
 | thralls: `disposition`, `before`, `clothesKind`, `ragsCut`, `restraint`, `jobPiece`, `keepsake` | the old life; rags with a cut, or worn-out clothes with a merc's `clothingFamily` and `clothingSubtype` (`clothes` is the outfit either way); the restraints as worn; a keepsake only on some (section 5) | E-0359, pts 1745, 1746 |
@@ -441,7 +441,7 @@ The four face lines are written with the poses, after the character table, from 
   - solo: no second person, ghost or "the foe" (write "to the right"; E-0206);
   - serious and leisure are held, never alternated, and differ per unit, not everyone arms crossed (D-0566, D-0567);
   - work A and B: the same work and tool at the two ends of its motion, clearly moved (E-0213);
-  - one small object at most in leisure, rest and work cells; the game places furniture;
+  - one small object at most in leisure and rest cells; the game places furniture. Work cells get the building's props, "sitting on a table working" (pt 1847; worded after the concept art);
   - the same clothes in every frame; hurt adds damage: men's tops burst open bare-chested, women's rips stay off bust and hips; hurt is "sexy but SFW" (memory, D-0565);
   - Rest, work and walk pairs differ in silhouette (D-1266). Idle B shows a breath with the head angle and gaze of Idle A (pt 1805).
 - **Walk:** stock step and passing, or a written walk line (pt 1371).
