@@ -44,8 +44,16 @@ Fix: one edit (`prompts/Z1e.txt`, 121 s): bear and globe out; a marble hero bust
 
 The designer (pt 1869): fine except the Library, "it doesnt show where the librarian works, its just a full on bookshelf". The elf was there, at a thin lectern in front of wall-to-wall shelves. Fix: a second edit (`prompts/Z1f.txt`, 118 s), merged (8% of the frame): the shelves on the back wall only, lower, with a window above; a big writing desk with open books, quill, candle and scrolls in the room's right half, clear of the stair; the librarian behind it, writing. Haiku: reads at a glance as a workplace, every item there, no seams, no readable writing. Page version 1797790048-4f18. The class rule went into scene-art.md: every room shows its worker's work place in the open floor, not only its stock.
 
+### Detail 2: one room (R1)
+
+The Smithy from detail 1 (its picture `raw/ref-Z1n.png` attached for the look), alone: three workers at their own stations (pt 1835: a human thrall at the bellows, a dragonkin merc at the anvil, an orc thrall at the grindstone), low room pieces at the floor's front, chains and a lantern hanging, the stone walkway one step lower with a boot-high balustrade, a walker, a spear rack on the walkway. Page tab "Detail 2: one room (mixed, T3)", version 1797790421-f131; [R1](samples/R1.jpg).
+
+The readers found, all fixed before the draw: the walker (half the room tall) and the waist-high rack would cover a worker or station (now each in a named gap); "level with the floor and a little lower" contradicted itself; a treadle grindstone pulls the worker into sitting (now standing, a foot on the treadle); the "neighbouring rooms" slice invited the six-room framing back; crossguard swords hanging point down and a barred window read as crosses (now flat on pegs, an open window); a sign could carry the room's name.
+
+Draw: 85 s, 1672 × 941 opaque RGB. Haiku: one room, every station and worker as briefed, none hidden, the depth order reads, rich; all adults, chest covered, no letters or crosses. **Two layer slips:** the walker's boots over the balustrade, the rack on the room floor. One edit (`prompts/R1e.txt`, 75 s), merged (12% of the frame): her boots behind the balusters, the rack on the walkway flagstones; no seams, nothing else changed.
+
 ## Verdict
 
 ## Next
 
-One room (detail 2), each room with its worker's work place plain (pt 1869).
+Wait for the designer's read of detail 2, then the layering sheet.
