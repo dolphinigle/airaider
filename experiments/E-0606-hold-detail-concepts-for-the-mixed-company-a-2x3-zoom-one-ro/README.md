@@ -1,0 +1,49 @@
+---
+id: E-0606
+title: Hold detail concepts for the mixed company: a 2x3 zoom, one room, the layering, the work sprites
+date: 2026-12-20
+status: running
+type: lab
+question: Built on the accepted base set (E-0605 finals, pts 1864, 1865), do a 2 × 3 room zoom, one room, a layering sheet and a work-sprite sheet for the mixed company read as the same game, closer?
+verdict:
+decisions: [D-1103]
+commit:
+---
+
+## Question
+
+Pt 1864 named the next concepts after the whole base: "a zoomed in to just 2x3 rooms, a zomo in to a particular room, concepts like how layering works, then concepts such as how to design work sprites". Pt 1868: the mixed company only ("the combined merc/thrall"), one picture at a time, each shown to the designer before the next is drawn ("instead of u wasting work after 1 fails"). A concept fails if it does not read as the accepted set seen closer (materials, look, figures), or if its layers are out of order.
+
+## Setup
+
+- **The brief per picture** from the designer's points and scene-art.md (the seven layers per storey, the tier materials of pt 1865), not from Codex records (pt 1831). One hand-written prompt per picture in `prompts/`.
+- **The accepted picture attached as the reference** (E-0605's merged X3 for the T3 zoom, `raw/ref-X3.png`), so the look carries over; the prompt takes only its materials and finish, not its framing.
+- **Before the draw:** two zero-context Opus readers.
+- **The draw:** `bash draw.sh <id> [ref]`, one `codex exec` image call on the ChatGPT subscription, opaque.
+- **After:** code checks (size, mode, `sources.sha256`); a Haiku content read against the brief; a Haiku age read figure by figure on overlapping tiles (6 × 3 tiles of 400 px at 2.5×).
+- **A local miss is fixed by an edit, not a redraw:** the picture attached with a change-only prompt, then `merge.py` keeps the original's pixels except where the edit changed them (E-0605's method).
+
+## Result
+
+### Detail 1: the 2 × 3 zoom (Z1)
+
+The mixed company's T3 fort, zoomed to three bays by two storeys, the bays of E-0605's X3: upper Kitchen, Smithy, Dormitory; lower Library, Mess Hall, Infirmary. The stair in front of the left bay, a walker per walkway, two decorations on the walkways. Page tab "Detail 1: 2 × 3 rooms (mixed, T3)", version 1797789662-b10d; [Z1](samples/Z1.jpg).
+
+The readers found, all fixed before the draw:
+- "three bays across the whole width" contradicted the edge slices;
+- the stair "in the very front" with its foot on the walkway was ambiguous, and a full-storey flight would hide most of the Library (now narrow, across the left half of the bay, open beneath);
+- decorations "in front of the walkers" would hide them (now each in a bay with no walker);
+- "keep the look exactly" invited copying the reference's whole-fort framing (now materials only);
+- an unnamed cuffed thrall, the healer's white apron (a red-cross risk), book spines and a globe that could grow letters.
+
+Readers also called the 2.5-heads sprite style childlike; it is the approved style (art.md), so it stays.
+
+Draw: 156 s, 1672 × 941 opaque RGB. Haiku read: the bays, six rooms, eight workers, two walkers, the stair and its climber all as briefed; rooms rich and clear, clearly closer than the whole fort; no letters or crosses. Age read: 18 of 18 tiles clean, every figure adult. **Miss:** the two decorations were drawn inside the rooms, and the "stuffed bear" as a live bear in the Infirmary.
+
+Fix: one edit (`prompts/Z1e.txt`, 121 s): bear and globe out; a marble hero bust on the lower walkway and a gold-banded chest on the upper one. Merged into Z1 (7% of the frame from the edit). Haiku: both on the walkways, no seams; the Infirmary gained a bed and a herb bundle.
+
+## Verdict
+
+## Next
+
+Wait for the designer's read of Z1, then one room.
