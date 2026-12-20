@@ -198,10 +198,10 @@ function QuestsDealt({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send }
   const now = boardMix(s);
   return (
     <Panel title="Quests dealt" icon="📜" testid="quests-dealt">
-      <span className="bs-mixes">{MIXES.map((d, i) => {
-        const open = mixOpen(s, d), c = byId(cs, `bm${i + 1}`), cards = [...mixCards(s, d), ...(d === 'nightmare' ? ['nightmare' as const] : [])];
+      <span className="bs-mixes">{MIXES.map(({ id: d, name, nightmare }, i) => {
+        const open = mixOpen(s, d), c = byId(cs, `bm${i + 1}`), cards = [...mixCards(s, d), ...(nightmare ? ['nightmare' as const] : [])];
         const body = <>{cards.map((x, k) => <span key={k} className={`bs-mixc ${MIX_DOT[x]}`}>{MIX_NAME[x]!.charAt(0)}</span>)}</>;
-        const words = [MIX_NAME[d]!, open ? `${mixText(s, d)}${d === now ? ': dealt from next week' : ''}` : `opens with ${mixUpgrade(d)}`];
+        const words = [name, open ? `${mixText(s, d)}${d === now ? ': dealt from next week' : ''}` : `opens with ${mixUpgrade(d)}`];
         return <button key={d} type="button" data-testid={`mix-${d}`} className={`bs-mix${d === now ? ' on' : ''}${open ? '' : ' locked'}`} disabled={!c}
           onClick={() => c && send(c)} {...tip(words)}>{open ? body : <>🔒 {body}</>}</button>;
       })}</span>

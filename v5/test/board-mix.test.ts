@@ -19,12 +19,15 @@ describe('D-1103 point 1244: the War Room picks the quests dealt', () => {
     expect(choices(s).some(c => c.cmd.t === 'boardMix')).toBe(false);
     openMedium(s);
     expect(boardMix(s)).toBe('medium');
-    expect(choices(s).filter(c => c.cmd.t === 'boardMix').map(c => c.id)).toEqual(['bm1']); // easy only: medium is the one dealt
+    expect(choices(s).filter(c => c.cmd.t === 'boardMix').map(c => c.id)).toEqual(['bm1', 'bm2']); // easy and light medium: medium is the one dealt
     const e = pick(s, 'bm1');
     expect(e.quest.mix).toBe('easy');
     expect(weeklyDiffs(e)).toEqual(['easy', 'easy', 'easy', 'easy']); // War Room tier 2: four cards either way
     expect(lockedPlaces({ ...e, quest: { ...e.quest, board: makeBoard(e) } }).find(l => l.difficulty === 'medium')?.line).toMatch(/^Not dealt: the War Room deals 4 easy/);
-    const m = pick(e, 'bm2');
+    const l = pick(e, 'bm2'); // point 1839: the in-between mix
+    expect(l.quest.mix).toBe('light-medium');
+    expect(weeklyDiffs(l)).toEqual(['easy', 'easy', 'easy', 'medium']);
+    const m = pick(l, 'bm3');
     expect(m.quest.mix).toBeUndefined(); // the top mix is stored as none
     expect(weeklyDiffs(m)).toEqual(['easy', 'easy', 'medium', 'medium']);
   });
@@ -35,15 +38,19 @@ describe('D-1103 point 1244: the War Room picks the quests dealt', () => {
     expect(boardMix(e)).toBe('easy');
     const h = openHard(atWarRoom(openMedium(newGame({ seed: 5 }))));
     expect(boardMix(h)).toBe('hard');
-    expect(choices(h).filter(c => c.cmd.t === 'boardMix').map(c => c.id)).toEqual(['bm1', 'bm2']);
-    expect(weeklyDiffs(pick(h, 'bm2'))).toEqual(['easy', 'easy', 'medium', 'medium']);
+    expect(choices(h).filter(c => c.cmd.t === 'boardMix').map(c => c.id)).toEqual(['bm1', 'bm2', 'bm3', 'bm4']);
+    expect(weeklyDiffs(pick(h, 'bm3'))).toEqual(['easy', 'easy', 'medium', 'medium']);
+    expect(weeklyDiffs(pick(h, 'bm4'))).toEqual(['easy', 'easy', 'medium', 'hard']); // point 1839
     expect(mixText(h, 'hard')).toBe('1 easy, 2 medium, 1 hard');
   });
   it('the nightmare comes with the nightmare mix only', () => {
     const n = atWarRoom(openNightmare(newGame({ seed: 4 })));
     expect(makeBoard(n).map(q => q.difficulty)).toEqual(['easy', 'medium', 'hard', 'hard', 'nightmare']);
-    const h = pick(n, 'bm3');
+    const h = pick(n, 'bm5');
     expect(makeBoard(h).map(q => q.difficulty)).toEqual(['easy', 'medium', 'medium', 'hard']);
+    const l = pick(n, 'bm6'); // point 1839: the hard mix with the nightmare added
+    expect(makeBoard(l).map(q => q.difficulty)).toEqual(['easy', 'medium', 'medium', 'hard', 'nightmare']);
+    expect(mixText(n, 'light-nightmare')).toBe('1 easy, 2 medium, 1 hard + the nightmare');
     expect(mixText(n, 'nightmare')).toBe('1 easy, 1 medium, 2 hard + the nightmare');
   });
 });

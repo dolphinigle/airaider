@@ -255,11 +255,12 @@ export function App() {
   const quest = openingRun?.quest;
   const questPlace = quest ? (atHome(quest) ? 'stronghold' : questLocation(quest).dir) : null;
   const homeSeason = game && hash !== '#kit' && !showRun ? seasonAt(game, game.week).name.toLowerCase() : null;
-  const win = !showRun && hash !== '#kit' && game?.screen.name === 'reward' && game.quest.run?.result === 'win' ? game.quest.run.quest.id : null;
+  const won = !showRun && hash !== '#kit' && game?.screen.name === 'reward' && game.quest.run?.result === 'win' ? game.quest.run.quest : null;
+  const win = won?.id ?? null, winPlace = won ? (atHome(won) ? 'stronghold' : questLocation(won).dir) : null;
   useEffect(() => {
-    if (win && homeSeason) setVictoryMusic(win, homeSeason);
+    if (win && homeSeason) setVictoryMusic(win, homeSeason, winPlace);
     else setGameMusic(homeSeason, questPlace);
-  }, [homeSeason, questPlace, win]);
+  }, [homeSeason, questPlace, win, winPlace]);
   useEffect(() => () => setGameMusic(null, null), []);
 
   if (hash === '#kit') return <div className="app"><Gallery /><TipLayer /></div>;

@@ -36,4 +36,21 @@ describe('point 1163: home music resumes after a quest', () => {
       expect(m.library.hold.find(t => t.id === m.currentRecording()?.id)?.seasons).toContain(other);
     }
   });
+  // D-1103 point 1840: a win plays a cue of its quest's terrain; a terrain with none plays the cues for any place
+  it('victory music follows the quest terrain', async () => {
+    const m = await import('../src/web/audio/music');
+    const season = m.library.hold[0]!.seasons[0]!;
+    const terrainOf = (place: string) => m.library.quest.find(q => q.id === m.library.routes[place])!.terrain;
+    const [here, there] = ['wilderness', 'sanctum'];
+    expect(terrainOf(here)).not.toBe(terrainOf(there));
+    const general = new Set(m.library.victory.map(c => c.id));
+    const own = { ...m.library.victory[0]!, id: 'test-victory-own', terrain: terrainOf(here) };
+    m.library.victory.push(own);
+    try {
+      m.setVictoryMusic('qa', season, here);
+      expect(m.currentRecording()?.id).toBe(own.id);
+      m.setVictoryMusic('qb', season, there);
+      expect(general.has(m.currentRecording()!.id)).toBe(true);
+    } finally { m.library.victory.pop(); }
+  });
 });
