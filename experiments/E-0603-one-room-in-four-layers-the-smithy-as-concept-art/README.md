@@ -5,7 +5,7 @@ date: 2026-12-20
 status: running
 type: lab
 question: Does one room painted in four depth layers read clearly, with the worker behind the room foreground and the walker behind the corridor foreground?
-verdict: The concept is good (pt 1833). Round 3 draws generic work sprites with their own stations, low and hanging room foreground, a rail over the walkway only, the room as a battle stage, and four room separators on one 2×2. Waiting for the designer's pick.
+verdict: The plaster facade is the separator (pt 1836). Round 4 makes the layers readable: a floor strip and a raised boardwalk whose back lip hides the room foreground's base, an ankle-high rail, a labelled seven-layer sheet, and a raid with every layer kept.
 decisions: [D-1103]
 commit:
 ---
@@ -129,10 +129,53 @@ All were fixed. **A slip, recorded:** the first draw ran after `prepare.mjs` had
 - **B:** no walkway, rail or foreground; four fighters, faces bare; the arc, sparks, flash and dust are drawn; fighters about 0.4 of the frame.
 - **C to F:** the right four rooms in each. The separators are drawn as asked (C also has corner braces). The walkways and rails are inside the bays in all four. No face covered. Beyond the separator, characters' hair and outfits and a few props vary between pictures; scale and rooms match. No lettering.
 
+### Round 4: plaster facade, clear layers, foreground kept in combat
+
+Pt 1836 (verbatim there):
+- the plaster facade (round 3 E) is the separator;
+- the foreground stays in combat;
+- "in smithy you have bars of stuffs on the corridor foreground, is that part of the room foreground or not? i thought the room foreground layer sits BEHIND the corridor?"
+
+Round 3's A said "along the front edge of the floor", which reads as on the walkway: Claude's wording.
+
+`prepare.mjs` (rounds 1 to 3: `prepare-round-1.mjs` to `prepare-round-3.mjs`):
+
+| Id | Picture |
+|---|---|
+| A | The plaster-framed Smithy. Seen very slightly from above, so a floor strip shows: workers at its back, iron bars and a bucket at its front, chains hanging. A raised boardwalk whose back lip hides the bars' bases. An ankle-high rail with bare planks above it. A walker in front of the bars. The facade in front of everything. |
+| B | The seven layers pulled apart and labelled: Room, Workers, Room foreground, Corridor, Walker, Corridor foreground, Facade |
+| C | The 2×2 in the plaster facade, laid out the same way in every opening |
+| D | A raid with every layer kept: fighters on the boardwalk, in front of the room foreground, ankles behind the rail |
+
+*Claude's, to confirm:* the facade as the front layer, and fighters on the boardwalk.
+
+Two zero-context readers checked the prompts. The first found:
+- a rail capped at the walkway's top could not hide walkers standing on that line;
+- in a flat side view the room foreground would look as if it sat on the walkway (the very confusion the designer saw);
+- nothing put a walker in front of a room-foreground piece;
+- "a standing person" in D;
+- C's cropped-edge wording.
+
+The second found:
+- the rail cap still let the rail fill the whole walkway band;
+- a flush walkway cannot hide bases, so it became a raised boardwalk with a back lip;
+- workers' heads a third of the way down put their feet inside the walkway (now a quarter);
+- C's walkway scope;
+- the raiders' style.
+
+All were fixed before the draw. 4 of 4 calls fine, 96 to 110 s, 1672 × 941 opaque RGB.
+
+[A](samples/round-4/A.jpg) · [B](samples/round-4/B.jpg) · [C](samples/round-4/C.jpg) · [D](samples/round-4/D.jpg). One Haiku read:
+- **A:** the floor strip shows. The bars and bucket stand on it, bases at the boardwalk's back lip, reading as behind the walkway. A low rail with bare planks above it. The walker is in front of the bars, the rail across her ankles. Three workers at their own stations. The walker looks 0.6 to 0.7 of the opening's height, by eye.
+- **B:** all seven labels spelled right, in order back to front.
+- **C:** the right rooms in the facade, one boardwalk per storey. But the top storey has two walkers, the Mess Hall none, and no walker passes in front of a room-foreground piece.
+- **D:** no workers; four fighters on the boardwalk, faces visible, effects drawn; every foreground layer kept. No clear floor strip shows behind the bars (smoke and fighters).
+- No lettering in A, C or D.
+
 ## Verdict
 
-The four-layer concept is good (pt 1833). Round 3 draws it the way the game works (generic work sprites, stations in the sprite, the room alone as a battle stage), and C to F put four room separators side by side for the designer's pick.
+The plaster facade separates the rooms (pt 1836). With a floor strip and a raised boardwalk lip, the room foreground reads as standing behind the corridor and the rail as the corridor's own (A, B). C and D carry the same layers less cleanly (walker placement in C, no floor strip in D).
 
 ## Next
 
-The designer's pick of separator (C to F) and read of A and B.
+The designer's read, and the two proposals to confirm: the facade as the front layer, and fighters on the boardwalk.

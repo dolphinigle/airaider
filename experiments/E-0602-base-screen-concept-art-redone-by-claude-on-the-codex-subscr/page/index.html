@@ -129,6 +129,17 @@ const ROUNDS = [
     brief: ['Merc about half the room; drawn for three workers (pt 1835)', 'Work sprites are generic, each with its station inside the sprite (pt 1835)', 'Room foreground low or hanging from above; the rail covers only the walkway (pt 1835)', 'Rooms are battle stages too (D-1224)', 'A 2×2 of rooms to find the room separator (pt 1835)'],
     ask: ['Which separator looks best?', 'Does a generic work pose with its own station read as working in the room?', 'Does the room work alone as a battle stage?'],
   },
+  {
+    id: 'room-4', name: 'Rooms · plaster facade, clear layers',
+    pics: [
+      { f: 'A', t: 'The Smithy, layers clear', q: 'Asked for: the room foreground (iron bars, bucket) on the room floor behind the walkway, its base hidden by the walkway edge, plus chains hanging above. The corridor foreground is only the low rail on the walkway. The plaster facade is in front.' },
+      { f: 'B', t: 'The seven layers, labelled', q: 'Asked for: Room, Workers, Room foreground, Corridor, Walker, Corridor foreground, Facade, pulled apart so you can see which piece is which.' },
+      { f: 'C', t: 'Four rooms, plaster facade', q: 'Asked for: the chosen separator on the 2×2, every room\'s foreground behind its walkway or hanging.' },
+      { f: 'D', t: 'A raid, foreground kept', q: 'Asked for: all layers kept in combat. The fighters stand on the walkway, in front of the room foreground and behind the rail.' },
+    ],
+    brief: ['Plaster facade as the separator (pt 1836)', 'Room foreground behind the corridor, on the room floor or hanging; corridor foreground only on the walkway (pt 1836)', 'Foreground stays in combat (pt 1836)', 'Proposal to confirm: the facade is the front layer, so walkers pass behind its piers; fighters stand on the walkway'],
+    ask: ['Is it now clear which pieces are room foreground and which are corridor foreground?', 'Facade in front of the walkers: right?', 'Fighters on the walkway, or on the room floor behind the room foreground?'],
+  },
 ];
 const $ = id => document.getElementById(id);
 const tabs = $('tabs'), host = $('rounds');

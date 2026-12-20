@@ -1,8 +1,16 @@
-One room from a finished 2D side-view fantasy management game, as it looks in play. 16:9 landscape, 1920 × 1080. The room fills the frame, seen straight from the side like a dollhouse cut open, a stone pillar at each side edge.
+A layer breakdown sheet for one room of a 2D side-view fantasy game, the kind an art director pins up to show how the scene is built. 16:9 landscape, 1920 × 1080.
 
-Scene: The Smithy: soot-dark stone walls, thick oak ceiling beams, a brick forge with an orange fire against the back wall, tool racks and stacked iron bars, a small window with late-afternoon golden light. The room picture alone is the battle stage: no walkway, rail or foreground pieces, and its stone floor runs to the bottom edge.
+The room: The fort's white lime-plaster facade frames the room: a wide oak-framed opening in the plaster, a terracotta tile ledge along its top and a band of plaster wall at each side with a red banner. Inside the opening, the Smithy: soot-dark stone walls, thick oak ceiling beams, a brick forge with an orange fire against the back wall, tool racks, a small window with late-afternoon golden light.
 
-A raid on the fort, mid-fight on the Smithy floor. On the left, two mercenaries: a furry wolfman, fur all over, swinging a broad axe, and an elf woman lunging with a sword. On the right, two raiders in dark patched leather with clubs, hooded but faces bare, one reeling from a hit. Drawn effects: the axe leaves a short bright arc, sparks and a white impact flash where the sword strikes, dust kicked up from the floor. Every fighter is a small game sprite about half the room's height, standing on the floor in a side-on battle line, all faces visible and fierce.
+Show this room as seven flat side-on layers pulled apart in depth like the layers of a theatre set, the stack turned to a three-quarter angle and fanned from the back on the left to the front on the right, each foreshortened and overlapping the one behind it. Only the first layer has a backing; the others are cut-out shapes with nothing around them:
+- "Room": the empty room, back wall, forge, racks and stone floor.
+- "Workers": the three smiths, a burly dragonkin man, fully scaled, hammering at his own small anvil; an elf woman sharpening a blade at her own foot-pedalled grindstone; a stocky human man filing a buckle at his own little bench vise, each with their own station.
+- "Room foreground": the iron bar stacks and bucket, and the hanging chains and lantern.
+- "Corridor": the raised wooden plank boardwalk, a long strip.
+- "Walker": a human woman in a wool cloak carrying a coil of rope.
+- "Corridor foreground": the low rail with geranium pots, ankle-high to the walker.
+- "Facade": the white plaster frame with its oak-framed opening, tile ledge and banners.
+Thin dotted guide lines run between the layers' outer edges. Mercenaries are drawn at the scale they have in the room, about half its height.
 
 Style: Richly detailed Japanese mobile RPG anime art. Smooth digital colouring, sharp controlled linework, hard-edged cel shadows and glossy highlights.
 Characters: Expressive anime eyes, bold simple shapes in the hair and fur.
@@ -11,6 +19,6 @@ Lighting: Layered light and shadow, clear rim lighting. Light and colours match 
 
 Mercenaries: Super-deformed anime miniatures, 2.5 heads tall, expressive mature faces, broad compact torsos and oversized hands and feet. Bold dark outlines, rounded forms, rich cel shading with layered shadows, warm midtones and bright highlights. Vibrant colors.
 
-No text, letters or numbers anywhere.
+Lettering: only the seven quoted labels, each in small plain white capitals under its layer. No other text.
 
-Background: opaque, the painted room runs to every edge.
+Background: a plain dark slate-grey sheet behind the layers.
