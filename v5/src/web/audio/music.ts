@@ -4,6 +4,7 @@ import { output } from './player';
 
 interface Recording {
   id: string; title: string; artist: string; license: string; license_url?: string; source: string; entry_seconds?: number; credit_note?: string;
+  terrain?: string; // a victory cue's quest terrain (D-1103 point 1840); none: a cue for any place
 }
 interface Pair { id: string; terrain: string; exploration: Recording; battle: Recording }
 interface Catalog {
@@ -36,7 +37,7 @@ let resume: { season: string; track: Recording; time: number } | null = null;
 
 let victoryKey: string | null = null;
 let victoryCue: Recording | null = null;
-let lastVictory = -1;
+const lastVictory = new Map<string, number>();
 let playing: Recording | null = null;
 const listeners = new Set<() => void>();
 export const currentRecording = () => playing;
@@ -183,16 +184,30 @@ export function setGameMusic(homeSeason: string | null, questPlace: string | nul
   sync();
 }
 
+// D-1103 point 1840 (the designer: "best if the music depends on the locaiton, like how quest music depends on location"): a win plays a
+// cue of its quest's terrain (the terrain of the score its place routes to), rotating through that terrain's cues; a terrain with none
+// draws from the cues for any place.
+function victoryCues(questPlace: string | null): [string, Recording[]] {
+  const id = questPlace ? library.routes[questPlace] ?? library.routes[questPlace.split('/')[0]!] : undefined;
+  const terrain = (id && pairs.get(id)?.terrain) || '';
+  const own = terrain ? library.victory.filter(cue => cue.terrain === terrain) : [];
+  if (own.length) return [terrain, own];
+  const general = library.victory.filter(cue => !cue.terrain);
+  return ['', general.length ? general : library.victory];
+}
+
 // Playback and the reward screen share the quest ID, including across the treasure room.
-export function setVictoryMusic(questId: string, homeSeason: string) {
+export function setVictoryMusic(questId: string, homeSeason: string, questPlace: string | null = null) {
   if (victoryKey !== questId) {
     clearScene();
     place = null;
     victoryKey = questId;
-    const cues = library.victory;
+    const [key, cues] = victoryCues(questPlace);
     if (cues.length) {
-      lastVictory = lastVictory < 0 ? Math.floor(Math.random() * cues.length) : (lastVictory + 1) % cues.length;
-      victoryCue = cues[lastVictory]!;
+      const last = lastVictory.get(key);
+      const at = last === undefined ? Math.floor(Math.random() * cues.length) : (last + 1) % cues.length;
+      lastVictory.set(key, at);
+      victoryCue = cues[at]!;
     }
   }
   season = homeSeason;

@@ -40,31 +40,44 @@ export const mediumOpen = (s: GameState): boolean => warRoomRuns(s, MEDIUM_NODE)
  * fifth card, makeBoard). One easy card stays at every stage (the fallback for a company that fell behind).
  * D-1103 point 1244 (the designer: "make it so war room has an option for you to choose how many easy/med/hard quest you want to be dealt"):
  * each stage is a mix the player may pick on the War Room's card, any stage its upgrade opened (`s.quest.mix`, absent: the top one).
+ * D-1103 point 1839 (the designer: "add more \"quest list\" shapes. in particualr, after you unlock medium quest, add EEEM too. same for
+ * others, add \"intermeediary\" ones"): each upgrade opens an in-between mix too, one step below its full one: Medium EEEM, Hard EEMH
+ * (the medium mix with one medium made hard), Nightmare EMMH + the nightmare (the hard mix with the nightmare added).
  */
-export const MIXES: Difficulty[] = ['easy', 'medium', 'hard', 'nightmare'];
+export interface Mix { id: string; name: string; opens: Difficulty; top: Difficulty[]; nightmare: boolean }
+export const MIXES: Mix[] = [
+  { id: 'easy', name: 'Easy', opens: 'easy', top: [], nightmare: false },
+  { id: 'light-medium', name: 'Light medium', opens: 'medium', top: ['medium'], nightmare: false },
+  { id: 'medium', name: 'Medium', opens: 'medium', top: ['medium', 'medium'], nightmare: false },
+  { id: 'light-hard', name: 'Light hard', opens: 'hard', top: ['medium', 'hard'], nightmare: false },
+  { id: 'hard', name: 'Hard', opens: 'hard', top: ['medium', 'medium', 'hard'], nightmare: false },
+  { id: 'light-nightmare', name: 'Light nightmare', opens: 'nightmare', top: ['medium', 'medium', 'hard'], nightmare: true },
+  { id: 'nightmare', name: 'Nightmare', opens: 'nightmare', top: ['medium', 'hard', 'hard'], nightmare: true },
+];
+export const mixOf = (id: string): Mix => MIXES.find(m => m.id === id) ?? MIXES[0]!;
 const MIX_NODE: Record<Difficulty, string | null> = { easy: null, medium: MEDIUM_NODE, hard: HARD_NODE, nightmare: NIGHTMARE_NODE };
 /** Point 1244: a mix is open while its War Room upgrade is bought and running (the easy mix always). */
-export const mixOpen = (s: GameState, d: Difficulty): boolean => { const id = MIX_NODE[d]; return !id || warRoomRuns(s, id); };
+export const mixOpen = (s: GameState, id: string): boolean => { const node = MIX_NODE[mixOf(id).opens]; return !node || warRoomRuns(s, node); };
+/** Point 1244: the top mix the War Room's upgrades open. */
+export const topMix = (s: GameState): string => [...MIXES].reverse().find(m => mixOpen(s, m.id))!.id;
 /** Point 1244: the mix next week's board is dealt: the player's pick while it is open, else the top open one. */
-export function boardMix(s: GameState): Difficulty {
+export function boardMix(s: GameState): string {
   const want = s.quest.mix;
-  return want && mixOpen(s, want) ? want : [...MIXES].reverse().find(d => mixOpen(s, d))!;
+  return want && MIXES.some(m => m.id === want) && mixOpen(s, want) ? want : topMix(s);
 }
-/** Point 1244: a mix's weekly cards (the nightmare mix adds the standing nightmare, makeBoard). */
-export function mixCards(s: GameState, d: Difficulty): Difficulty[] {
-  const tier = s.base.buildings['War Room']?.tier ?? 0;
-  const top: Difficulty[] = d === 'nightmare' ? ['medium', 'hard', 'hard'] : d === 'hard' ? ['medium', 'medium', 'hard']
-    : d === 'medium' ? (tier >= 2 ? ['medium', 'medium'] : ['medium']) : [];
+/** Point 1244: a mix's weekly cards, easy first (a nightmare mix adds the standing nightmare, makeBoard). Before War Room tier 2: three cards. */
+export function mixCards(s: GameState, id: string): Difficulty[] {
+  const tier = s.base.buildings['War Room']?.tier ?? 0, top = mixOf(id).top;
   const n = Math.max(tier >= 2 ? 4 : 3, top.length + 1);
   return [...Array<Difficulty>(n - top.length).fill('easy'), ...top];
 }
-/** Point 1244: a mix's cards in words ("2 easy, 2 medium"; the nightmare mix "+ the nightmare"). */
-export function mixText(s: GameState, d: Difficulty): string {
-  const cs = mixCards(s, d), n = (x: Difficulty): number => cs.filter(c => c === x).length;
-  return (['easy', 'medium', 'hard'] as Difficulty[]).filter(x => n(x) > 0).map(x => `${n(x)} ${x}`).join(', ') + (d === 'nightmare' ? ' + the nightmare' : '');
+/** Point 1244: a mix's cards in words ("2 easy, 2 medium"; a nightmare mix "+ the nightmare"). */
+export function mixText(s: GameState, id: string): string {
+  const cs = mixCards(s, id), n = (x: Difficulty): number => cs.filter(c => c === x).length;
+  return (['easy', 'medium', 'hard'] as Difficulty[]).filter(x => n(x) > 0).map(x => `${n(x)} ${x}`).join(', ') + (mixOf(id).nightmare ? ' + the nightmare' : '');
 }
 /** Point 1244: the War Room's upgrade that opens a mix, in words. */
-export const mixUpgrade = (d: Difficulty): string => (d === 'easy' ? '' : `${d.charAt(0).toUpperCase()}${d.slice(1)} Quests (War Room tier ${treeOf('War Room').find(x => x.id === MIX_NODE[d])?.tier ?? 1})`);
+export const mixUpgrade = (id: string): string => { const d = mixOf(id).opens; return d === 'easy' ? '' : `${d.charAt(0).toUpperCase()}${d.slice(1)} Quests (War Room tier ${treeOf('War Room').find(x => x.id === MIX_NODE[d])?.tier ?? 1})`; };
 export const weeklyDiffs = (s: GameState): Difficulty[] => mixCards(s, boardMix(s));
 /** D-0804: a nightmare quest is dealt while the Nightmare quests upgrade is bought and running. */
 export const nightmareOpen = (s: GameState): boolean => warRoomRuns(s, NIGHTMARE_NODE);
@@ -559,7 +572,7 @@ export function makeBoard(s: GameState, last: Run | null = null): Quest[] {
   // D-1103 point 338: no two cards of a week at one LOCATION (a standing nightmare's and a threat's place count)
   const used = new Set<string>([...(standing?.place ? [questLocation(standing).dir] : []), ...threats.filter(q => q.place && !atHome(q)).map(q => questLocation(q).dir)]); // D-1103 point 887: a raid at home holds no LOCATION
   // D-1124 (D-1103 point 402): each card first rolls faction-or-not (no draw while no faction deals work)
-  const nm = boardMix(s) === 'nightmare'; // point 1244: a fresh nightmare comes with the nightmare mix only (a standing one stays)
+  const nm = mixOf(boardMix(s)).nightmare; // point 1244: a fresh nightmare comes with a nightmare mix only (a standing one stays)
   const diffs = weeklyDiffs(s), n = diffs.length + (!standing && nm ? 1 : 0);
   const opening = openingDeals(s, 'quest'); // D-1103 point 1333: a War starting this week deals one of this week's cards for sure
   const work = firstWorkDeal(s); // D-1103 point 1657
@@ -651,7 +664,7 @@ export interface LockedPlace { difficulty: 'medium' | 'hard' | 'nightmare'; titl
 export function lockedPlaces(s: GameState): LockedPlace[] {
   const out: LockedPlace[] = [], on = (d: Difficulty): boolean => s.quest.board.some(q => q.difficulty === d);
   // D-1103 point 1244: an upgrade bought whose cards the picked mix leaves out: the War Room's card picks the mix
-  const dealt = (d: Difficulty): boolean => d === 'nightmare' ? boardMix(s) === 'nightmare' : mixCards(s, boardMix(s)).includes(d);
+  const dealt = (d: Difficulty): boolean => d === 'nightmare' ? mixOf(boardMix(s)).nightmare : mixCards(s, boardMix(s)).includes(d);
   const left = (d: 'medium' | 'hard' | 'nightmare', title: string): LockedPlace =>
     ({ difficulty: d, title, line: `Not dealt: the War Room deals ${mixText(s, boardMix(s))} (pick the quests dealt on its card)`, next: false });
   const tierOf = (id: string): number => treeOf('War Room').find(x => x.id === id)?.tier ?? 1; // D-1006: the ladder's tiers, from the goods page
