@@ -91,7 +91,7 @@ describe('D-1103 point 1176: a quick fight and the odd terms', () => {
     const { P } = await import('../src/engine');
     expect(P.ai.quickFight).toBeGreaterThan(0);
     let quick = 0, odd = 0;
-    for (let seed = 1; seed <= 12; seed++) for (const qi of [0, 1, 2]) {
+    for (let seed = 1; seed <= 15; seed++) for (const qi of [0, 1, 2]) { // a quick fight is rare (about 1 seed in 7): the main-skill attribute tiebreak (2026-12-20) moved seed 1's away
       const s = depart(seed, qi), run = s.quest.run;
       if (!run?.foreseen) continue;
       for (const n of run.foreseen.nodes) if (n.quick) { quick++; expect(n.slow).toBeFalsy(); expect(factWords(s, n, run.quest.bossName)).toContain('a short fight'); }

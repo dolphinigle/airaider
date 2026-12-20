@@ -171,11 +171,11 @@ describe('D-1123 kin: a fixed 8% on a hire or a captive, one family tree', () =>
       // D-1185: the same five units roll kin; their dealt names and genders moved (seed 7's board draws no Resist star)
       // D-1179: two anchor on Sela Thorne, now of the founder's race (newMerc draws no room wants); D-1136: newGame no longer draws the starting buildings' slot Types from s.rng
       // D-1237: the same five; their names moved and all five anchor on Garlak Flintshank (newMerc deals no wanted Type)
-      'h23 Vebjorn Flintshank: grandfather of Garlak Flintshank / grandson of Vebjorn Flintshank',
-      'h35 Pavel Flintshank: brother of Garlak Flintshank / brother of Pavel Flintshank',
-      'h37 Matous Flintshank: brother of Garlak Flintshank / brother of Matous Flintshank',
-      'h44 Nilas Flintshank: uncle of Garlak Flintshank / nephew of Nilas Flintshank',
-      'h56 Ofeigur Flintshank: cousin of Garlak Flintshank / cousin of Ofeigur Flintshank', // D-1186: the same five, the engine's names (the test sets each newcomer's race and strand to the founder's after its name was dealt)
+      'h23 Vespasia Flintshank: grandmother of Garlak Flintshank / grandson of Vespasia Flintshank',
+      'h35 Pherenike Flintshank: sister of Garlak Flintshank / brother of Pherenike Flintshank',
+      'h37 Mucia Flintshank: sister of Garlak Flintshank / brother of Mucia Flintshank',
+      'h44 Pacuvia Flintshank: aunt of Garlak Flintshank / nephew of Pacuvia Flintshank',
+      'h56 Katharine Flintshank: cousin of Garlak Flintshank / cousin of Katharine Flintshank', // 2026-12-20: the main-skill attribute tiebreak moved the stream (genders); D-1186: the same five, the engine's names (the test sets each newcomer's race and strand to the founder's after its name was dealt)
     ]);
   });
 
@@ -207,8 +207,8 @@ describe('D-1123 kin: a fixed 8% on a hire or a captive, one family tree', () =>
     t.roster.pens.push(c);
     relationsStep(s, t, [{ t: 'hire', unit: 'h37', text: '' }, { t: 'keep', unit: 'h56', text: '' }]);
     expect(t.relations!.notices.map(n => `${n.kind} ${n.star} ${n.class}: ${n.text}`)).toEqual([
-      'kinFound 2 notice: Matous Flintshank turned out to be kin of Garlak Flintshank (brother).', // D-1237: the names moved (no wanted Type drawn); D-1186: the engine's names // D-1185: the dealt names moved (no Resist star drawn); D-1179, D-1136 before it
-      'kinChains 3 news: Ofeigur Flintshank was taken captive, kin of Matous Flintshank (cousin).', // the anchor drawn from the mercs of its race, the new sister among them
+      'kinFound 2 notice: Mucia Flintshank turned out to be kin of Garlak Flintshank (sister).', // 2026-12-20: the main-skill attribute tiebreak moved the stream; D-1237: the names moved (no wanted Type drawn); D-1186: the engine's names // D-1185: the dealt names moved (no Resist star drawn); D-1179, D-1136 before it
+      'kinChains 3 news: Ghornad Flintshank was taken captive, kin of Mucia Flintshank (cousin).', // the anchor drawn from the mercs of its race, the new sister among them
     ]);
     expect(t.chronicle!.slice(-2).map(e => memoryText(t, e))).toEqual(t.relations!.notices.map(n => n.text));
     relationsWeek(t, [], []);
