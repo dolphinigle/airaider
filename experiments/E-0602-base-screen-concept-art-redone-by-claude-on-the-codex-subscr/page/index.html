@@ -116,6 +116,19 @@ const ROUNDS = [
     brief: ['Corridor foreground smaller so it never hides the room (pt 1833)', 'Two workers in one room (the designer: "also demo with two workers")', 'Mercs pinned to v5\'s scale: about half the room, heads a third of the way down'],
     ask: ['Low rail or sparse pieces?', 'Do two workers each behind their own piece read well?'],
   },
+  {
+    id: 'room-3', name: 'Rooms · work sprites, separators',
+    pics: [
+      { f: 'A', t: 'Three smiths, own stations', q: 'Asked for: three workers, each in their own work pose with their station inside the sprite (anvil, grindstone, vise bench). Foreground: low ingots at the floor\'s front, chains hanging from above. The rail covers only the walkway.' },
+      { f: 'B', t: 'A raid in the Smithy', q: 'Asked for: the room picture alone as the battle stage, with no walkway or foreground: two mercs against two raiders, effects drawn in.' },
+      { f: 'C', t: 'Separator · oak frame', q: 'Four rooms in a 2×2. Asked for: oak posts between rooms and a heavy oak beam under each storey.' },
+      { f: 'D', t: 'Separator · stone piers and arches', q: 'The same four rooms. Asked for: stone piers, a round arch over each room, a stone slab between storeys.' },
+      { f: 'E', t: 'Separator · plaster facade', q: 'The same four rooms. Asked for: the white plaster wall between rooms, each room seen through an oak-framed opening, a tile ledge between storeys, banners.' },
+      { f: 'F', t: 'Separator · thin and open', q: 'The same four rooms. Asked for: slim iron-bound posts, the rooms almost touching, told apart by wall colour.' },
+    ],
+    brief: ['Merc about half the room; drawn for three workers (pt 1835)', 'Work sprites are generic, each with its station inside the sprite (pt 1835)', 'Room foreground low or hanging from above; the rail covers only the walkway (pt 1835)', 'Rooms are battle stages too (D-1224)', 'A 2×2 of rooms to find the room separator (pt 1835)'],
+    ask: ['Which separator looks best?', 'Does a generic work pose with its own station read as working in the room?', 'Does the room work alone as a battle stage?'],
+  },
 ];
 const $ = id => document.getElementById(id);
 const tabs = $('tabs'), host = $('rounds');

@@ -5,7 +5,7 @@ date: 2026-12-20
 status: running
 type: lab
 question: Does one room painted in four depth layers read clearly, with the worker behind the room foreground and the walker behind the corridor foreground?
-verdict: The concept is good (pt 1833). Round 2 keeps the corridor foreground under 0.79-0.86 of the height and the mercs at v5's half-room scale, with two workers; now the low edging no longer overlaps the walkers' feet. Waiting for the designer's read.
+verdict: The concept is good (pt 1833). Round 3 draws generic work sprites with their own stations, low and hanging room foreground, a rail over the walkway only, the room as a battle stage, and four room separators on one 2×2. Waiting for the designer's pick.
 decisions: [D-1103]
 commit:
 ---
@@ -94,10 +94,45 @@ All were fixed before the draw. 3 of 3 calls fine, 180 to 213 s, 1672 × 941 opa
 
 No lettering. The merc scale now matches v5 (0.52). The corridor foreground no longer hides the room, but at this size it barely overlaps the walkers, so the fourth layer's depth hardly shows.
 
+### Round 3: work sprites with their own stations, a battle stage, four separators
+
+Pt 1835 (verbatim there):
+- a merc is about half the room, and rooms are drawn for three workers;
+- work sprites are generic, each with its station inside the sprite ("the SPRITES can have anvils", "In the merc sprite");
+- the room foreground may hang from above;
+- the rail is fine if it covers only the corridor;
+- rooms are battle stages (D-1224);
+- four adjacent rooms in a 2×2 to find the room separator.
+
+Measured first: 1,188 v5 work sprites are 0.78 as wide as tall (median; 0.65 to 0.99 for the middle 80%), so a 480-wide room fits about three 109-wide figures side by side. v5's posts spread over 0.22 to 0.78 of the width (`life.ts` postX).
+
+`prepare.mjs` (rounds 1 and 2: `prepare-round-1.mjs`, `prepare-round-2.mjs`):
+
+| Id | Picture |
+|---|---|
+| A | The Smithy: three workers, each at their own station inside the sprite (anvil, grindstone, bench vise). Low ingots and a bucket at the floor's front, chains and a lantern hanging above. The rail's top is level with the floor edge. A walker at the far right. |
+| B | The same room as a raid stage: the room picture alone, no walkway, rail or foreground. Two mercs against two raiders, effects drawn. |
+| C to F | The same 2×2 (Library and Infirmary over Smithy and Mess Hall). Only the separator line differs (checked by diff): C oak frame, D stone piers and shallow arches, E plaster facade with oak-framed openings, F thin iron-bound posts. |
+
+A zero-context reader found six problems:
+- in E, the walkway would move outside the wall;
+- in D, a full round arch would shrink the room;
+- in F, "told apart by colour" would repaint the rooms;
+- in C, a beam under the bottom walkway and lanterns only in C;
+- walkers would cover workers;
+- in B, the raiders' hooded faces.
+
+All were fixed. **A slip, recorded:** the first draw ran after `prepare.mjs` had failed on an unescaped apostrophe, so it drew the unfixed prompts. Those six are set aside, unused, in `raw/pics/round-3-unfixed/`. The six shown were redrawn from the fixed prompts after a check that each fix was in the files. 6 of 6 calls fine, 71 to 196 s, 1672 × 941 opaque RGB.
+
+[A](samples/round-3/A.jpg) · [B](samples/round-3/B.jpg) · [C](samples/round-3/C.jpg) · [D](samples/round-3/D.jpg) · [E](samples/round-3/E.jpg) · [F](samples/round-3/F.jpg). One Haiku read:
+- **A:** three workers, each at their own station. The foreground is under knee height or hangs above the heads, and covers no face or station. The rail tops out at the floor edge (y about 780 of 941). The walker's cloak overlaps the vise bench's right end. Workers are 0.44 and the walker 0.49 of the frame, about half the room.
+- **B:** no walkway, rail or foreground; four fighters, faces bare; the arc, sparks, flash and dust are drawn; fighters about 0.4 of the frame.
+- **C to F:** the right four rooms in each. The separators are drawn as asked (C also has corner braces). The walkways and rails are inside the bays in all four. No face covered. Beyond the separator, characters' hair and outfits and a few props vary between pictures; scale and rooms match. No lettering.
+
 ## Verdict
 
-The four-layer concept is good (pt 1833). A smaller corridor foreground keeps the room clear, and two workers behind their own pieces read. Open: the corridor foreground's height between round 1 (too big) and round 2 (it no longer overlaps the walkers), and low edging against sparse pieces.
+The four-layer concept is good (pt 1833). Round 3 draws it the way the game works (generic work sprites, stations in the sprite, the room alone as a battle stage), and C to F put four room separators side by side for the designer's pick.
 
 ## Next
 
-The designer's pick of A or B. If the fourth layer should still overlap the walkers, set its top at their shins (about 0.90 of the frame, just over walkers' feet at 0.88), still clear of the room.
+The designer's pick of separator (C to F) and read of A and B.
