@@ -64,7 +64,15 @@ for g in ('man', 'woman'):  # tab 6: every other finished table, one data file e
         t = f'{rc}-{g}'
         if t in ('wolfkin-man', 'elf-woman') or not os.path.exists(f'{HERE}/tables/{t}/finish.done'): continue
         sys.argv = ['unit_table.py', '', t]; importlib.reload(TB); d = table({}); json.dump(d, open(f'{out}/data/{t}.json', 'w'), ensure_ascii=False, separators=(',', ':')); LIST.append([t, f'{TB.RW.capitalize() if t[0].islower() and rc in TB.B.KIN + ["elf", "orc"] else TB.RW} {"men" if g == "man" else "women"}', len(d['rows'])])
+DEMO = []; os.makedirs(out + '/demo', exist_ok=True); CHK = json.load(open(HERE + '/demo20-checks.json'))  # tab 7: twenty drawn from the finished tables (lean prompts, folder demo20)
+for t in sorted(glob.glob(HERE + '/tables/*/demo20/lean.json')):
+    t = t.split('/')[-3]; R = {x['id']: x for f2 in glob.glob(f'{HERE}/tables/{t}/rows/*.json') for x in json.load(open(f2))}
+    for x in json.load(open(f'{HERE}/tables/{t}/demo20/lean.json')):
+        i = x['id']; u = R[i]; f2 = f'{HERE}/raw/{t}-demo20/{i}.png'; pic = ''; pr = open(f'{HERE}/tables/{t}/demo20/prompts/{i}.txt').read(); rc, g = t.split('-')
+        if os.path.exists(f2): pic = f'demo/{t}-{i}.webp'; Image.open(f2).save(f'{out}/{pic}', quality=90)
+        DEMO.append(u | {'who': f'{rc.capitalize()} {g}', 'job': u['job'].split(' (')[0], 'pic': pic, 'prompt': pr, 'words': len(pr.split()), 'pose': x['pose'], 'place': x['place'], 'g': g, 'check': CHK.get(f'{t}/{i}', '')})
+DEMO.sort(key=lambda u: (u['g'], u['kind'], u['who']))
 js = lambda d: json.dumps(d, ensure_ascii=False).replace('</', '<\\/')
 h = open(HERE + '/page-template.html').read()
-open(out + '/index.html', 'w').write(h.replace('__CHANGED__', str(sum('isNew' in x for x in T4['rows']))).replace('__DATA__', js(json.load(open(HERE + '/distribution-proposal.json')))).replace('__PILOT__', js({'rows': rows, 'counts': cnt})).replace('__TABLE__', js(T4)).replace('__ELF__', js(T5)).replace('__LIST__', js(LIST)))
+open(out + '/index.html', 'w').write(h.replace('__CHANGED__', str(sum('isNew' in x for x in T4['rows']))).replace('__DATA__', js(json.load(open(HERE + '/distribution-proposal.json')))).replace('__PILOT__', js({'rows': rows, 'counts': cnt})).replace('__TABLE__', js(T4)).replace('__ELF__', js(T5)).replace('__LIST__', js(LIST)).replace('__DEMO__', js(DEMO)))
 print(len(rows), 'units', sum(bool(r['pic']) for r in rows), 'pictures')

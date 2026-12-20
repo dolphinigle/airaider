@@ -50,9 +50,10 @@ td a{color:var(--acc)}
 .wr dl{margin:0;padding:4px 14px 14px;display:grid;grid-template-columns:6.2em minmax(0,1fr);gap:5px 10px;font-size:15px}.wr dt{color:var(--mut)}.wr dd{margin:0}@media(max-width:700px){.wr summary{grid-template-columns:minmax(0,1fr)}}
 footer{margin:40px 0 30px;color:var(--mut);font-size:14px}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal}.stack td:empty{display:none}.r{grid-template-columns:minmax(0,8.5em) minmax(0,1fr) 3.6em}}
+.dgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,520px),1fr));gap:20px;margin-top:18px}.dgrid img{display:block;width:100%;height:auto;border-radius:6px;background:var(--chip)}.dgrid h3{margin:12px 0 6px}.dgrid .tw{margin:0 0 8px}.dgrid dl{display:grid;grid-template-columns:7em minmax(0,1fr);gap:4px 10px;margin:8px 0;font-size:15px}.dgrid dt{color:var(--mut)}.dgrid dd{margin:0}.dgrid pre{white-space:pre-wrap;font-size:13px;line-height:1.45;background:var(--chip);padding:10px;border-radius:6px}.dgrid summary{cursor:pointer;font-weight:800;margin-top:6px;min-height:32px}
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
 <div class="w">
-<nav><a href="#distribution">1. Mercs: the mix (round 2)</a><a href="#thralls">2. Thralls: dispositions and clothes (round 3)</a><a href="#pilot">3. Pilot: ten units</a><a href="#wolfkin-men">4. Wolfkin men: the full table</a><a href="#elf-women">5. Elf women: the full table</a><a href="#all-tables">6. All the other tables</a></nav>
+<nav><a href="#distribution">1. Mercs: the mix (round 2)</a><a href="#thralls">2. Thralls: dispositions and clothes (round 3)</a><a href="#pilot">3. Pilot: ten units</a><a href="#wolfkin-men">4. Wolfkin men: the full table</a><a href="#elf-women">5. Elf women: the full table</a><a href="#all-tables">6. All the other tables</a><a href="#demo20">7. Twenty drawn</a></nav>
 <section id="distribution">
 <h1>Archetypes follow the research's ideal, with your adjustments</h1>
 <p class="lede">This is the proposed mix for the new unit character table (E-0564), before anything is written. Each archetype family's share comes from the E-0048 popularity census ideal. The 16 archetypes the game gained after the original table get looks of their own. Bodies and clothing keep the original table's quotas.</p>
@@ -169,6 +170,13 @@ footer{margin:40px 0 30px;color:var(--mut);font-size:14px}
 <h2>The ten</h2>
 <div class="units" id="units"></div>
 </section>
+<section id="demo20" hidden>
+<h1>Twenty characters, drawn</h1>
+<p class="lede">Twenty people from the finished tables, picked for spread: 10 men and 10 women, every race, 14 mercs and 6 thralls, fighters and workers, many archetypes and bodies. Nobody here was drawn before.</p>
+<p class="lede">The character is the table row as it stands. The picture prompt is the short one from the wolfkin pilot: Opus low wrote the pose, a plain place and four faces from the row. It uses the settled Clean Cel B style, with the faces on transparency and turned 15 degrees. Drawn on the Codex subscription. These are first draws, with no re-rolls and no picking.</p>
+<div class="ask"><b>For you to judge:</b> do these people come across in the pictures as the table means them? The splash and pose generator is still to be tried properly, so read the pictures as a quick look at the table, not as final art.</div>
+<div class="dgrid" id="dgrid"></div>
+</section>
 <footer>E-0564 · D-1103 points 1741, 1743 to 1758 · computed by distribution.py from E-0048 ideal-archetypes.csv, ideal-mix.csv and the E-0354 table and quotas-v4.json. Merc counts assume 4,599 merc looks, half men and half women.</footer>
 </div>
 <script>
@@ -219,7 +227,11 @@ $0('tpick').innerHTML=LIST.map(t=>`<option value="${esc(t[0])}">${esc(t[1])} (${
 const load=async()=>{const t=$0('tpick').value;if(!t)return;$0('tnote').textContent='Loading…';try{const q=await fetch('data/'+t+'.json');if(!q.ok)throw new Error(q.status);const W=await q.json();if($0('tpick').value!==t)return;$0('xbox').innerHTML=$0('xtpl').innerHTML;mount(W,'x');$0('tnote').textContent=''}catch(e){$0('tnote').textContent='This table did not load. Pick it again, or reload the page.'}};
 $0('tpick').addEventListener('change',load);load();
 document.getElementById('ptab').addEventListener('click',e=>{const a=e.target.closest('[data-u]');if(a){e.preventDefault();document.getElementById('u-'+a.dataset.u).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}});
-const show=()=>{const q=location.hash.slice(1),h=['thralls','pilot','wolfkin-men','elf-women','all-tables'].includes(q)?q:'distribution';for(const id of ['distribution','thralls','pilot','wolfkin-men','elf-women','all-tables'])document.getElementById(id).hidden=id!==h;document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+h))};
+const DM=__DEMO__;
+const dsw=u=>u.palette.map(c=>`<i class="dot" title="${esc(c[0])}" style="background:${/^#[0-9a-f]{6}$/i.test(c[1])?c[1]:'none'}"></i>`).join('');
+const dl=(k,v)=>v&&v!=='none'?`<dt>${k}</dt><dd>${esc(v)}</dd>`:'';
+$0('dgrid').innerHTML=DM.map(u=>`<article class="cmp">${u.pic?`<img src="${esc(u.pic)}" alt="${esc(u.name)}: ${esc(u.pose)}" loading="lazy">`:'<div class="nopic">No picture: the draw was refused or failed.</div>'}<h3>${esc(u.name)}</h3><div class="chips"><span>${esc(u.who)}, ${u.kind==='thrall'?'thrall':'merc'}</span><span>${esc(u.job)}</span><span>${esc(u.archetypeFamily)}</span>${u.disposition?`<span>${esc(u.disposition)}</span>`:''}<span>${esc(u.body)}, ${u.heightCm} cm</span><span>${esc(cl(u))}</span><span>${dsw(u)}</span></div><p class="tw">${esc(u.twist)}</p>${u.check?`<p class="small"><b>Check:</b> ${esc(u.check)}</p>`:''}<p class="small"><b>Pose and place:</b> ${esc(u.pose)} ${esc(u.place)}</p><details><summary>The full row</summary><dl>${dl('Personality',u.personality)}${dl('Face',u.face)}${dl('Body',u.bodyText)}${dl('Clothes',u.clothes)}${dl('Kit',u.kit)}${dl('Restraint',u.restraint)}${dl('Before',u.before)}${dl('Work',u.work)}${dl('Mark',u.mark)}</dl></details><details><summary>The picture prompt (${u.words} words)</summary><pre>${esc(u.prompt)}</pre></details></article>`).join('');
+const show=()=>{const q=location.hash.slice(1),h=['thralls','pilot','wolfkin-men','elf-women','all-tables','demo20'].includes(q)?q:'distribution';for(const id of ['distribution','thralls','pilot','wolfkin-men','elf-women','all-tables','demo20'])document.getElementById(id).hidden=id!==h;document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+h))};
 addEventListener('hashchange',show);show();
 document.addEventListener('click',e=>{const r=e.target.closest('.r');if(r&&r.nextElementSibling?.classList.contains('d'))r.classList.toggle('open')});
 document.addEventListener('keydown',e=>{if(e.key==='Enter'){const r=e.target.closest?.('.r');if(r)r.click()}});

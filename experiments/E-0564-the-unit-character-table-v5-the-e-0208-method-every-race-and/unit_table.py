@@ -495,9 +495,11 @@ def pics(want):
     P.ask = lambda s, u, effort: ask(s, u, effort='low'); P.stage(); P.render()
 BODY = {'bara': 'a towering bara build: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs', 'hunk': 'an athletic hunk build: hard muscle, sculpted abs, strong shoulders, a narrow waist',
         'musclegut': 'a heavy musclegut build: big muscles with a big round belly, heavy shoulders, thick forearms', 'bear': 'a huge bear build: a broad barrel chest, thick arms, a heavy soft middle',
-        'chubby': 'a chubby build: a big soft belly, full cheeks, little visible muscle', 'lean': 'a lean build: wiry muscle, long limbs', 'slender': "a slender build: long legs, a narrow waist, a dancer's light muscle"}  # never trimmed (pt 1767)
+        'chubby': 'a chubby build: a big soft belly, full cheeks, little visible muscle', 'lean': 'a lean build: wiry muscle, long limbs', 'slender': "a slender build: long legs, a narrow waist, a dancer's light muscle", 'mature': 'a mature build: an older, solid, strong body'}  # mature: v5 unitart/write.ts  # never trimmed (pt 1767)
 BODY |= {'slender': 'a tall, willowy build: long legs, a narrow waist, light muscle', 'curvy': 'a curvy hourglass build: a full bust, a clear waist, round hips', 'voluptuous': 'a voluptuous build: a very full bust, wide hips, soft strong thighs', 'athletic': 'an athletic build: toned, sporty muscle, firm shoulders, strong thighs', 'thick': 'a heavy-set, soft build: a round belly, broad hips and thighs'} if len(sys.argv) > 2 and GEN == 'woman' else {}  # unit-art section 3, "Women"
-LOOKS = {'elf': 'long pointed ears'}  # what the race shows on anyone who is no furry
+LOOKS = {'elf': 'long pointed ears', 'orc': 'with tusks', 'catkin': 'human-skinned, with cat ears and a cat tail', 'wolfkin': 'human-skinned, with wolf ears and a wolf tail',
+         'dragonkin': 'human-skinned, with dragon horns, a few scales and a thick scaled tail'}  # what the race shows on anyone who is no furry (unit-art section 3 table); humans show their people's name
+STYLE = lambda: '\n'.join(json.load(open(ROOT + '/v5/src/unitart/illustration-style.json')).values())  # Clean Cel B, the shared illustration block (art.md, pts 1793, 1794, 1801)
 def lean(folder, want):
     """the picture prompts for chosen rows, lean (pts 1762, 1764, 1766-1768): one Opus low call writes the short lines from the full rows, code builds the prompt; draw with P=tables/T/FOLDER/prompts O=T-FOLDER ./pilot-draw.sh ID."""
     R = {x['id']: x for x in rows()}; pick = [R[i] for i in want]; O = f'{D}/{folder}'; os.makedirs(O + '/prompts', exist_ok=True)
@@ -508,8 +510,9 @@ def lean(folder, want):
             '- "pose": ONE sentence, 12 to 22 words. The set leans dynamic: most open with "Dynamic action shot:" and name one big movement and what flies with it, for fighters, workers and thralls alike ("Dynamic action shot: he spins low, the great axe sweeping around him in a wide circle, his cloak and hair flying, eyes cold." / a cook tossing a pan of flames / a smith mid-blow, sparks flying). A quiet person may have a calm moment, with no "Dynamic action shot:". The movement comes from who he is and what he does, uses the kit he has, and no two in the batch move alike. A restrained man can only do what his restraints allow.\n'
             '- "place": the hour, the weather if outdoors, and a PLAIN place in common words, 6 to 14 words ("At dusk, in rain, in a war camp in the woods."). Never its specific look. It fits the moment; no place twice.\n'
             '- "faces": four, each 2 to 5 words: neutral, happy, angry, shocked, in this person\'s own way ("a cold, bored look", "a thin, sure smirk").\nEveryone is a grown adult. No text or numbers in the picture.')
-    anthro = RACE in KINW and GEN == 'man'; kind = KINW[RACE] if anthro else LOOKS.get(RACE, 'human features')
-    if not anthro: sysm = sysm.replace('fur colours, eyes, hair', 'skin, hair, eyes').replace('read after "a furry anthro wolf:"', f'read after "{kind};"').replace(' A bare chest is said as "nothing over his bare chest but ...", or "... over his bare chest".' if GEN == 'woman' else '\0', ' Every garment that covers her is named.')
+    anthro = RACE in KINW and GEN == 'man'; kind = KINW[RACE] if anthro else LOOKS.get(RACE, '')
+    if anthro: sysm = sysm.replace('a furry anthro wolf', kind).replace('fur colours', 'scale colours' if RACE == 'dragonkin' else 'fur colours')
+    if not anthro: sysm = sysm.replace('fur colours, eyes, hair', 'skin, hair, eyes').replace('read after "a furry anthro wolf:"', f'read after "{kind};"' if kind else 'read after the race').replace(' A bare chest is said as "nothing over his bare chest but ...", or "... over his bare chest".' if GEN == 'woman' else '\0', ' Every garment that covers her is named.')
     if GEN == 'woman': sysm = re.sub(r'- "lower":.*?else ""\.\n', '- "lower": always "".\n', sysm, flags=re.S).replace(' If the bulge is large, the lower garment is a plain fitted one and nothing hangs over it.', '')
     msg = '\n'.join(json.dumps({k: x[k] for k in ('id', 'name', 'twist', 'personality', 'job', 'disposition', 'face', 'clothes', 'bulge', 'kit', 'restraint', 'keepsake', 'body', 'mark') if x.get(k)}, ensure_ascii=False) for x in pick) + '\n\nRead the poses and places against each other, then reply with one JSON object per character, each on ONE line: {"id", "out", "lower", "res", "kit", "look", "pose", "place", "faces"}.'
     def go():
@@ -517,16 +520,16 @@ def lean(folder, want):
         for x in r: assert len(x['faces']) == 4 and (by(x).get('bulge') != 'large' or x['out'].count(x['lower']) == 1 and x['lower']), x['id']
         return r
     by = lambda x: R[x['id']]; L = tries(go, 'lean'); json.dump(L, open(O + '/lean.json', 'w'), indent=1, ensure_ascii=False)
-    from write2 import G as style  # shared with pilot.py (pt 1785)
     dot = lambda s: s.strip().rstrip('.') + '.'
     for x in L:
         r = by(x); out = x['out'].strip().rstrip('.')
+        if r['kind'] == 'merc' and x['res']: out, x['res'] = out + ', ' + x['res'].strip().rstrip('.'), ''  # a merc wears no restraints: a collar in his clothes stays clothing
         if r.get('bulge') == 'large': out = out.replace(x['lower'], x['lower'] + P.BULGE); out = re.sub(re.escape(P.BULGE) + r'(?= )', lambda m: m.group(0) + ',', out)
         p = (f'A square 1024 × 1024 anime game splash{", kemono" if anthro else ""}. A thin vertical cyan (#00FFFF) line at 75% of the width splits it in two.\n'
-             f'Left: a full painted scene to every edge, with his whole figure from head to feet. An attractive {r["name"]}, {"an" if RACE[0] in "aeiou" else "a"} {RACE} man, {kind}{":" if anthro else ";"} {x["look"].strip().rstrip(".")}; {BODY[r["body"]]}. He is a grown adult with a mature adult face and adult proportions. He wears {out}.'
+             f'Left: a full painted scene to every edge, with his whole figure from head to feet. An attractive {r["name"]}, {"an" if RW[0] in "aeiouAEIOU" else "a"} {RW} man{", " + kind if kind else ""}{":" if anthro else ";"} {x["look"].strip().rstrip(".")}; {BODY[r["body"]]}.{P.SCALES if RACE == "dragonkin" and anthro else ""} He is a grown adult with a mature adult face and adult proportions. He wears {out}.'
              + (f' Restraints: {dot(x["res"])}' if x['res'] else '') + f' He has {dot(x["kit"])} {dot(x["pose"])} {dot(x["place"])}\n'
-             'In the right column: four portraits of the same character, stacked top to bottom, each FILLING the entire square it occupies. Close-ups of the head and shoulders. Only the background behind the four portraits is transparent (real alpha). The entire painted scene on the left stays fully opaque to every edge. A thin horizontal cyan line separates each square from the next. Top to bottom: '
-             + '; '.join(f.strip().rstrip('.') for f in x['faces']) + '.\n'); p = fem(p) + style + '\n'
+             'In the right column: four portraits of the same character, stacked top to bottom, each FILLING the entire square it occupies. Close-ups of the head and shoulders. In all four portraits, keep the head level and turned 15° toward the left edge of the image, both eyes visible. Only the background behind the four portraits is transparent (real alpha). The entire painted scene on the left stays fully opaque to every edge. A thin horizontal cyan line separates each square from the next. Top to bottom: '
+             + '; '.join(f'{n} {f.strip().rstrip(".")}' for n, f in zip(('1 neutral:', '2 happy:', '3 serious and angry:', '4 shocked:'), x['faces'])) + '.\n'); p = fem(p) + STYLE() + '\n'  # faces turned 15 degrees and numbered as in E-0589 01T (pt 1806)
         open(f'{O}/prompts/{x["id"]}.txt', 'w').write(p); bad = re.findall(r'\b(petite|child\w*|teen\w*|slave|latex|denim)\b', p, re.I); print(x['id'], len(p.split()), 'words', bad or '', '\n  ', x['pose'], '\n  ', x['place'], '|', x['faces'])
 def xrecolour():
     """tables/TABLE/xnear.json {id: [[who, palette]..]}: looks whose scheme is under 30 from the same job in another race (written by gender_fix.py --colours) get a new one, also 35 from every scheme of their own table (one Opus medium call)"""
