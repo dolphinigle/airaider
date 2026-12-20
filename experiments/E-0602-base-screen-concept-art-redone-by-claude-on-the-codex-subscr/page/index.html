@@ -279,6 +279,17 @@ const ROUNDS = [
     brief: ['Your feedback (pt 1859): the fort covers nearly the whole width, rooms fit three mercs, the panorama seen through the windows, the Farm, Pasture and Gate upgrade by tier', 'Each tier changes the furniture (bare planks to gilded), the Farm (dirt plot to greenhouse), the Pasture (stick pen to carved stable) and the Gate (one torch to a gilded portcullis)', 'A single picture call paints each opening as its own little landscape, so the composite pilot paints the land once and lays the fort over it', 'T4 is held back: its redraw had a candelabra with a cross-shaped top'],
     ask: ['Is the composite the way to go for all four tiers?', 'Are the rooms wide enough now?', 'Do the Farm, Pasture and Gate read as upgrading from T1 to T3?'],
   },
+  {
+    id: 'merc-4', name: 'Merc, round 4',
+    pics: [
+      { f: 'M1', t: 'T1: spring', q: 'Composite: the fort drawn with every window and opening see-through, laid over one spring landscape.' },
+      { f: 'M2', t: 'T2: summer', q: 'Composite over one summer landscape; every opening confirmed see-through before compositing.' },
+      { f: 'M3', t: 'T3: autumn', q: 'Composite over one autumn landscape; two dining-hall windows and one dormer were still painted by the fort.' },
+      { f: 'M4', t: 'T4: winter', q: 'Composite over one winter landscape; the greenhouse panes were painted by the fort.' },
+    ],
+    brief: ['Your feedback (pt 1860): smaller figures, full length with boots; the T1 composite\'s landscape is right, so every tier is made the same way', 'Each fort is drawn on a transparent background with nothing painted through its windows or open backs; code lays it over that tier\'s landscape with the horizon in the Gate opening', 'A magenta test checks that the openings are really see-through before compositing', 'Figures were asked at a third of the room\'s height; they came out at about two thirds'],
+    ask: ['Does the landscape now read as one through every opening?', 'Are the figures still too big for the rooms?'],
+  },
 ];
 const $ = id => document.getElementById(id);
 const tabs = $('tabs'), host = $('rounds');
