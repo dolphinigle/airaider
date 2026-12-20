@@ -44,6 +44,8 @@ Fix: one edit (`prompts/Z1e.txt`, 121 s): bear and globe out; a marble hero bust
 
 The designer (pt 1869): fine except the Library, "it doesnt show where the librarian works, its just a full on bookshelf". The elf was there, at a thin lectern in front of wall-to-wall shelves. Fix: a second edit (`prompts/Z1f.txt`, 118 s), merged (8% of the frame): the shelves on the back wall only, lower, with a window above; a big writing desk with open books, quill, candle and scrolls in the room's right half, clear of the stair; the librarian behind it, writing. Haiku: reads at a glance as a workplace, every item there, no seams, no readable writing. Page version 1797790048-4f18. The class rule went into scene-art.md: every room shows its worker's work place in the open floor, not only its stock.
 
+**Depth (pt 1870).** The designer: the Library desk "clips outside of the railing", redo the Library "so it has DEPTH like all the others"; the Smithy and Kitchen lack depth too. A Haiku read named the difference: the Mess Hall, Dormitory and Infirmary repeat furniture in rows that shrink toward a far wall, with beams and a side wall angling in, a wide floor and things at three depths; the Kitchen and Library were one wall of stock over a thin floor strip, people in a line. One edit (`prompts/Z1g.txt`, 130 s, merged: 24% of the frame) repainted the three rooms to that standard, everything inside its room behind the walkway. Haiku: all six rooms deep, the desk inside the Library, no seams, all adults. Three small slips fixed by a second edit (`prompts/Z1h.txt`, merged 5%): both walkers' boots behind the balustrades (they had stood over them since the first draw), the Smithy's tub back inside the room, the librarian's pendant (a possible cross) a round amber stone. Page version 1797791418-5b40. Rule in scene-art.md.
+
 ### Detail 2: one room (R1)
 
 The Smithy from detail 1 (its picture `raw/ref-Z1n.png` attached for the look), alone: three workers at their own stations (pt 1835: a human thrall at the bellows, a dragonkin merc at the anvil, an orc thrall at the grindstone), low room pieces at the floor's front, chains and a lantern hanging, the stone walkway one step lower with a boot-high balustrade, a walker, a spear rack on the walkway. Page tab "Detail 2: one room (mixed, T3)", version 1797790421-f131; [R1](samples/R1.jpg).
@@ -52,8 +54,10 @@ The readers found, all fixed before the draw: the walker (half the room tall) an
 
 Draw: 85 s, 1672 × 941 opaque RGB. Haiku: one room, every station and worker as briefed, none hidden, the depth order reads, rich; all adults, chest covered, no letters or crosses. **Two layer slips:** the walker's boots over the balustrade, the rack on the room floor. One edit (`prompts/R1e.txt`, 75 s), merged (12% of the frame): her boots behind the balusters, the rack on the walkway flagstones; no seams, nothing else changed.
 
+**Redrawn deep (pt 1870).** The first one-room picture read flat too (Haiku: the back wall just behind the workers, a floor strip about 10% of the height, the three workers in one line), so it was redrawn from text (`prompts/R2.txt`: R1's reviewed brief with the depth paragraph and the workers at three depths; no reader pass, only that text changed) with the deep Smithy of Z1 attached. R2 (85 s): deep (beams angling in, the back wall far off, the floor about a third of the height, workers at three depths), rich, all adults, no letters. The same two layer slips came back (her boots over the balustrade, the rack on the room floor); R1's edit again (`prompts/R2e.txt`, merged 8%) put her boots behind the balusters; the rack's feet still touch the balustrade's top. A further edit (`prompts/R2f.txt`) turned the balusters into a solid parapet and is not used. Shown: R2m. **Lesson:** a boot-high rail in front of a walker is the one layer the model keeps getting wrong in a single picture; in the game the walker, rail and decoration are separate sprites, so the concept only needs it to read.
+
 ## Verdict
 
 ## Next
 
-Wait for the designer's read of detail 2, then the layering sheet.
+Wait for the designer's read of details 1 and 2 (deep rooms), then the layering sheet.
