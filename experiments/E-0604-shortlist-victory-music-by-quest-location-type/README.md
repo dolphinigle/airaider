@@ -2,11 +2,11 @@
 id: E-0604
 title: Shortlist victory music by quest location type
 date: 2026-12-20
-status: running
+status: done
 type: research
 question: Which licensed victory fanfares fit each of the ten quest location types, so a win plays music for its location?
-verdict:
-decisions: []
+verdict: All 29 cleared candidates went into the game by terrain unheard (D-1103 point 1844); the designer tunes them in play.
+decisions: [D-1103]
 commit:
 ---
 
@@ -31,4 +31,4 @@ A research agent (Opus) found 30 candidates, three per terrain, each with its li
 
 ## Verdict
 
-(waiting for the designer's listen: which numbers to keep per terrain)
+The designer: "victory music just put, ill give feedbacks as i play" (D-1103 point 1844). All 29 candidates but SketchyLogic's (point 1843) are in `library.json` "victory" with their terrain, mastered by `prepare.py` (−16 LUFS on the part that plays, the shortlist's cuts and fade-outs) into the shared audio folder. Ruins has two cues, every other terrain three; the two *Result Celtic* cues stay for any place. Masters were staged in `~/airaider-data/experiments/E-0604/masters`.

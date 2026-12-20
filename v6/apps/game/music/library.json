@@ -175,6 +175,66 @@
     "YouFulca": {
       "label": "音楽：ユーフルカ / YouFulca",
       "url": "https://youfulca.com/"
+    },
+    "Sudocolon": {
+      "label": "Sudocolon",
+      "url": "https://opengameart.org/users/sudocolon"
+    },
+    "nightm4re": {
+      "label": "nightm4re",
+      "url": "https://opengameart.org/users/nightm4re"
+    },
+    "Tausdei": {
+      "label": "Tausdei Music",
+      "url": "https://opengameart.org/users/tausdei"
+    },
+    "Clement Panchout": {
+      "label": "Clement Panchout",
+      "url": "https://opengameart.org/users/clement-panchout-composer"
+    },
+    "Bobjt": {
+      "label": "Bobjt",
+      "url": "https://opengameart.org/users/bobjt"
+    },
+    "Thimras": {
+      "label": "Thimras",
+      "url": "https://opengameart.org/users/thimras"
+    },
+    "Eldritch Grim": {
+      "label": "Eldritch Grim",
+      "url": "https://opengameart.org/users/eldritch-grim"
+    },
+    "Owlish Media": {
+      "label": "Owlish Media",
+      "url": "https://opengameart.org/users/owlishmedia"
+    },
+    "PolygonDan": {
+      "label": "PolygonDan",
+      "url": "https://opengameart.org/users/polygondan"
+    },
+    "Machine": {
+      "label": "Machine",
+      "url": "https://opengameart.org/users/machine"
+    },
+    "Eddie Hoyt": {
+      "label": "Eddie Hoyt (minininja)",
+      "url": "https://opengameart.org/users/minininja"
+    },
+    "Spring Spring": {
+      "label": "Spring Spring",
+      "url": "https://opengameart.org/users/spring-spring"
+    },
+    "Jon K. Fite": {
+      "label": "Jon K. Fite",
+      "url": "https://opengameart.org/users/jkfite01"
+    },
+    "ARoachIFoundOnMyPillow": {
+      "label": "ARoachIFoundOnMyPillow",
+      "url": "https://opengameart.org/users/aroachifoundonmypillow"
+    },
+    "nene": {
+      "label": "nene",
+      "url": "https://opengameart.org/users/nene"
     }
   },
   "hold": [
@@ -9849,6 +9909,398 @@
       "loop_start_seconds": 4.5556,
       "clip_seconds": 29.3298,
       "credit_note": "Edited to the opening fanfare and one refrain."
+    },
+    {
+      "id": "victory-wilderness-matthew-pablo-lively-meadow-victory-fanfare",
+      "title": "Lively Meadow Victory Fanfare",
+      "artist": "Matthew Pablo",
+      "license": "CC BY 3.0",
+      "source": "https://opengameart.org/content/lively-meadow-victory-fanfare-and-song",
+      "download": "https://opengameart.org/sites/default/files/Lively%20Meadow%20Collection_0.zip",
+      "archive_member": "Lively Meadow Collection/Lively Meadow Victory Fanfare.wav",
+      "source_sha256": "050b2e336fc8f25826d0a6621c8ab3e30b99f7ba91a7a12485e600f8bcbdf6ca",
+      "clip_seconds": 7.4476,
+      "loop_start_seconds": 1.8619,
+      "terrain": "wilderness"
+    },
+    {
+      "id": "victory-wilderness-syncopika-a-triumphant-theme-short-ver",
+      "title": "a triumphant theme (short ver.)",
+      "artist": "syncopika",
+      "license": "CC BY 3.0",
+      "source": "https://opengameart.org/content/a-triumphant-theme",
+      "download": "https://opengameart.org/sites/default/files/071914triumphanttheme%28shortver.%29_0.mp3",
+      "source_sha256": "2642dec11a09b93a8df4fe5e0a80f1bf2c1ad69ab743ce61ee8aeb558c4375da",
+      "clip_seconds": 31.0,
+      "fade_out_seconds": 2.0,
+      "loop_start_seconds": 7.75,
+      "terrain": "wilderness",
+      "credit_note": "Edited to 0–31 s with a 2 s fade-out."
+    },
+    {
+      "id": "victory-wilderness-emma-ma-triumphant",
+      "title": "Triumphant",
+      "artist": "Emma_MA",
+      "license": "CC0 1.0",
+      "source": "https://opengameart.org/content/triumphant",
+      "download": "https://opengameart.org/sites/default/files/triumphant_0.mp3",
+      "source_sha256": "2da7ebd179e4564684b25d3c0704cb8fe5ee7ba7e7432517eae90ea89371778b",
+      "source_start_seconds": 1.5,
+      "clip_seconds": 23.5,
+      "loop_start_seconds": 5.875,
+      "terrain": "wilderness",
+      "credit_note": "Edited to 1.5–25 s."
+    },
+    {
+      "id": "victory-mountains-frozen-north-sudocolon-icy-level-up",
+      "title": "Icy Level Up",
+      "artist": "Sudocolon",
+      "license": "CC0 1.0",
+      "source": "https://opengameart.org/content/icy-level-up",
+      "download": "https://opengameart.org/sites/default/files/Icy%20Level%20Up.mp3",
+      "source_sha256": "c211506200077c51ff2b9181104f01c5803a978f8957b92b31ee4d62cb8b57e5",
+      "clip_seconds": 7.0928,
+      "loop_start_seconds": 1.7732,
+      "terrain": "mountains-frozen-north"
+    },
+    {
+      "id": "victory-mountains-frozen-north-nightm4re-viking-march",
+      "title": "Viking March",
+      "artist": "nightm4re",
+      "license": "CC0 1.0",
+      "source": "https://opengameart.org/content/viking-march",
+      "download": "https://opengameart.org/sites/default/files/viking-march.ogg",
+      "source_sha256": "275f8928ac84ee4edf6fad9b92ed7123f9070d6966818109d20dc51a581ff35a",
+      "clip_seconds": 41.1313,
+      "loop_start_seconds": 10.2828,
+      "terrain": "mountains-frozen-north"
+    },
+    {
+      "id": "victory-mountains-frozen-north-tausdei-varyag-war-drum",
+      "title": "Varyag War Drum",
+      "artist": "Tausdei",
+      "license": "CC BY 3.0",
+      "source": "https://opengameart.org/content/varyag-war-drum",
+      "download": "https://opengameart.org/sites/default/files/varyag_war_drum.ogg",
+      "source_sha256": "bf3e7ad02b3a1a0f889c2963f78f044e69102c2e8248367f73bd2bbdad89187c",
+      "source_start_seconds": 8.0,
+      "clip_seconds": 32.0,
+      "fade_out_seconds": 3.0,
+      "loop_start_seconds": 8.0,
+      "terrain": "mountains-frozen-north",
+      "credit_note": "Edited to 8–40 s with a 3 s fade-out."
+    },
+    {
+      "id": "victory-caves-undercity-clement-panchout-horror-unsettling-victory",
+      "title": "(Horror) Unsettling Victory",
+      "artist": "Clement Panchout",
+      "license": "CC BY 4.0",
+      "source": "https://opengameart.org/content/horror-unsettling-victory-loop",
+      "download": "https://opengameart.org/sites/default/files/clement_panchout_unsettling_victory_2019.wav",
+      "source_sha256": "d61735b9dc7f27e13908a7eca926637866ef02f5bf74e4cc9f752276cd0ed667",
+      "clip_seconds": 23.9948,
+      "loop_start_seconds": 5.9987,
+      "terrain": "caves-undercity"
+    },
+    {
+      "id": "victory-caves-undercity-bobjt-orcs-victorious-2024",
+      "title": "Orcs Victorious (2024)",
+      "artist": "Bobjt",
+      "license": "CC0 1.0",
+      "source": "https://opengameart.org/content/orcs-victorious",
+      "download": "https://opengameart.org/sites/default/files/orcs_victorious_2024.ogg",
+      "source_sha256": "81cb617d57e30596e8a2b3395920ee40a7193c8d15baf465d3b173431e3da183",
+      "source_start_seconds": 30.0,
+      "clip_seconds": 30.0,
+      "loop_start_seconds": 7.5,
+      "terrain": "caves-undercity",
+      "credit_note": "Edited to 30–60 s."
+    },
+    {
+      "id": "victory-caves-undercity-musmus-jingle-008",
+      "title": "Jingle 008",
+      "artist": "MusMus",
+      "license": "MusMus free BGM terms",
+      "source": "https://musmus.main.jp/jingle_03.html",
+      "download": "https://musmus.main.jp/music/MusMus-JGL-008.mp3",
+      "source_sha256": "6c6ef85e6482e7521b5842c5d9aa2bfd43c2f957040e797198e3380271046668",
+      "license_url": "https://musmus.main.jp/info.html",
+      "distribution": "game-only",
+      "clip_seconds": 13.3908,
+      "loop_start_seconds": 3.3477,
+      "terrain": "caves-undercity",
+      "credit_note": "BGM:MusMus — (C) MusMus https://musmus.main.jp/ — Original title: ジングル008."
+    },
+    {
+      "id": "victory-waterside-thimras-a-sailor-s-chant",
+      "title": "A sailor's chant",
+      "artist": "Thimras",
+      "license": "CC0 1.0",
+      "source": "https://opengameart.org/content/a-sailors-chant",
+      "download": "https://opengameart.org/sites/default/files/oga_jam_menu_music_loopable_0.ogg",
+      "source_sha256": "f830d37ad4c15a31282dd792c050c36e16b97251d9a3b0150e8be645d75a1cc7",
+      "source_start_seconds": 13.0,
+      "clip_seconds": 14.0,
+      "fade_out_seconds": 2.0,
+      "loop_start_seconds": 3.5,
+      "terrain": "waterside",
+      "credit_note": "Edited to 13–27 s with a 2 s fade-out."
+    },
+    {
+      "id": "victory-waterside-eldritch-grim-pirate-adventure",
+      "title": "Pirate Adventure",
+      "artist": "Eldritch Grim",
+      "license": "CC0 1.0",
+      "source": "https://opengameart.org/content/pirate-adventure",
+      "download": "https://opengameart.org/sites/default/files/pirate_adventure.wav",
+      "source_sha256": "54c3bff9b139054685cd3ecb62c2da8815496df5cc8df7c8888d97891dcb5640",
+      "clip_seconds": 21.0,
+      "fade_out_seconds": 2.0,
+      "loop_start_seconds": 5.25,
+      "terrain": "waterside",
+      "credit_note": "Edited to 0–21 s with a 2 s fade-out."
+    },
+    {
+      "id": "victory-waterside-owlish-media-smooth-guitar-fanfare",
+      "title": "Smooth Guitar Fanfare",
+      "artist": "Owlish Media",
+      "license": "CC BY 4.0",
+      "source": "https://opengameart.org/content/smooth-guitar-fanfare",
+      "download": "https://opengameart.org/sites/default/files/fanfare.wav",
+      "source_sha256": "ebe40c2ddc89c8175aaa3462230a763b6c4e5f6a4db77e674dae8d697ed9d4a8",
+      "clip_seconds": 7.1661,
+      "loop_start_seconds": 1.7915,
+      "terrain": "waterside"
+    },
+    {
+      "id": "victory-wastes-polygondan-desert-mystic",
+      "title": "Desert Mystic",
+      "artist": "PolygonDan",
+      "license": "CC0 1.0",
+      "source": "https://opengameart.org/content/desertmystic-dynastic-egyptian-theme-cc0",
+      "download": "https://opengameart.org/sites/default/files/Desert_Mystic%20By%20Polygondan.zip",
+      "archive_member": "Desert Mystic.mp3",
+      "source_sha256": "9ae24816254f9631bd8c53de373db9346a83b9298d44be19d764e2970542d0fd",
+      "source_start_seconds": 17.0,
+      "clip_seconds": 23.0,
+      "loop_start_seconds": 5.75,
+      "terrain": "wastes",
+      "credit_note": "Edited to 17–40 s."
+    },
+    {
+      "id": "victory-wastes-machine-ancient-egypt",
+      "title": "Ancient Egypt",
+      "artist": "Machine",
+      "license": "CC BY 3.0",
+      "source": "https://opengameart.org/content/ancient-egypt",
+      "download": "https://opengameart.org/sites/default/files/ancient_egypt.mp3",
+      "source_sha256": "5a7dec609ba93c0a99795652b227c2096b445ab9c457d1ec9aa8d772c0447c53",
+      "source_start_seconds": 12.5,
+      "clip_seconds": 37.5,
+      "fade_out_seconds": 2.0,
+      "loop_start_seconds": 9.375,
+      "terrain": "wastes",
+      "credit_note": "Edited to 12.5–50 s with a 2 s fade-out."
+    },
+    {
+      "id": "victory-wastes-musmus-jingle-017",
+      "title": "Jingle 017",
+      "artist": "MusMus",
+      "license": "MusMus free BGM terms",
+      "source": "https://musmus.main.jp/jingle_02.html",
+      "download": "https://musmus.main.jp/music/MusMus-JGL-017.mp3",
+      "source_sha256": "9cb41c4d45d77ba6bc1336aee01fd61ef7fceb004672854f262c5cdd651bb0fd",
+      "license_url": "https://musmus.main.jp/info.html",
+      "distribution": "game-only",
+      "clip_seconds": 14.4357,
+      "loop_start_seconds": 3.6089,
+      "terrain": "wastes",
+      "credit_note": "BGM:MusMus — (C) MusMus https://musmus.main.jp/ — Original title: ジングル017."
+    },
+    {
+      "id": "victory-ruins-jonathan-shaw-the-precipice-of-victory",
+      "title": "The Precipice of Victory",
+      "artist": "Jonathan Shaw",
+      "license": "CC BY 3.0",
+      "source": "https://opengameart.org/content/the-precipice-of-victory-rpg-orchestral-essentials-battle-results-music",
+      "download": "https://opengameart.org/sites/default/files/The%20Precipice%20of%20Victory%20MP3.zip",
+      "archive_member": "The Precipice of Victory MP3.mp3",
+      "source_sha256": "a6eb6c53b3324a4c7dc0a1450c50fee7b4692d30c3586d4b725e8a5c978a9e9f",
+      "clip_seconds": 30.0,
+      "fade_out_seconds": 3.0,
+      "loop_start_seconds": 7.5,
+      "terrain": "ruins",
+      "credit_note": "Edited to 0–30 s with a 3 s fade-out."
+    },
+    {
+      "id": "victory-ruins-jonathan-shaw-can-t-stop-winning",
+      "title": "Can't Stop Winning",
+      "artist": "Jonathan Shaw",
+      "license": "CC BY 3.0",
+      "source": "https://opengameart.org/content/cant-stop-winning-rpg-orchestral-essentials-battle-victory-music",
+      "download": "https://opengameart.org/sites/default/files/Can%27t%20Stop%20Winning%20MP3.zip",
+      "archive_member": "Can't Stop Winning MP3.mp3",
+      "source_sha256": "743f384f95fa9f5988ccfc2bf7e70107cd29f06fc3c3bd4f4966587a29c90ead",
+      "clip_seconds": 31.0,
+      "fade_out_seconds": 2.0,
+      "loop_start_seconds": 7.75,
+      "terrain": "ruins",
+      "credit_note": "Edited to 0–31 s with a 2 s fade-out."
+    },
+    {
+      "id": "victory-settlement-randommind-medieval-victory-theme",
+      "title": "Medieval: Victory Theme",
+      "artist": "RandomMind",
+      "license": "CC0 1.0",
+      "source": "https://opengameart.org/content/medieval-victory-theme",
+      "download": "https://opengameart.org/sites/default/files/victory_0.mp3",
+      "source_sha256": "2d9efe57361c016ee8c86853abb8a5f58ba30d59dbae222537165c000eb080c4",
+      "clip_seconds": 29.0,
+      "loop_start_seconds": 7.25,
+      "terrain": "settlement",
+      "credit_note": "Edited to 0–29 s."
+    },
+    {
+      "id": "victory-settlement-eddie-hoyt-winner",
+      "title": "Winner",
+      "artist": "Eddie Hoyt",
+      "license": "CC BY 3.0",
+      "source": "https://opengameart.org/content/winner",
+      "download": "https://opengameart.org/sites/default/files/winner_0.ogg",
+      "source_sha256": "e7274101fea752cc2ad8e3aa12ff093aeda68adcb9c59a23609676a4654c7c3c",
+      "clip_seconds": 12.0,
+      "fade_out_seconds": 1.5,
+      "loop_start_seconds": 3.0,
+      "terrain": "settlement",
+      "credit_note": "Edited to 0–12 s with a 1.5 s fade-out."
+    },
+    {
+      "id": "victory-settlement-musmus-wine-break",
+      "title": "Wine Break",
+      "artist": "MusMus",
+      "license": "MusMus free BGM terms",
+      "source": "https://musmus.main.jp/jingle.html",
+      "download": "https://musmus.main.jp/music/MusMus-JGL-027.mp3",
+      "source_sha256": "85b889ce0cd12079e680f4b37d30912b960f57b40093899aad5bc39040c16d73",
+      "license_url": "https://musmus.main.jp/info.html",
+      "distribution": "game-only",
+      "clip_seconds": 7.9051,
+      "loop_start_seconds": 1.9763,
+      "terrain": "settlement",
+      "credit_note": "BGM:MusMus — (C) MusMus https://musmus.main.jp/ — Original title: ワインブレイク."
+    },
+    {
+      "id": "victory-stronghold-spring-spring-fanfares-win-against-champion",
+      "title": "Fanfares: WIN AGAINST CHAMPION",
+      "artist": "Spring Spring",
+      "license": "CC BY 4.0",
+      "source": "https://opengameart.org/content/fanfares",
+      "download": "https://opengameart.org/sites/default/files/WIN_AGAINST_CHAMPION_0.ogg",
+      "source_sha256": "6af3e4d45e22c2b2e46d4fbb04ea3e691c1991f2199eef50283f5918c87b7766",
+      "clip_seconds": 10.0801,
+      "loop_start_seconds": 2.52,
+      "terrain": "stronghold"
+    },
+    {
+      "id": "victory-stronghold-jon-k-fite-fanfare-for-the-king",
+      "title": "Fanfare for the King",
+      "artist": "Jon K. Fite",
+      "license": "CC BY 3.0",
+      "source": "https://opengameart.org/content/fanfare-for-the-king",
+      "download": "https://opengameart.org/sites/default/files/Fanfare%20for%20the%20King.wav",
+      "source_sha256": "d18fd93eec71c63e390d636407d1ff1fc49865ff6908fac93873efe7201e331e",
+      "clip_seconds": 11.0891,
+      "loop_start_seconds": 2.7723,
+      "terrain": "stronghold"
+    },
+    {
+      "id": "victory-stronghold-cynicmusic-victory-fanfare-short",
+      "title": "Victory Fanfare Short",
+      "artist": "cynicmusic",
+      "license": "CC0 1.0",
+      "source": "https://opengameart.org/content/victory-fanfare-short",
+      "download": "https://opengameart.org/sites/default/files/Heavy_ConceptB.wav",
+      "source_sha256": "cf7aca1193530c804f41a22cfd9a2813c25d3c244fa96ad88c88c6206daa033d",
+      "clip_seconds": 11.8318,
+      "loop_start_seconds": 2.9579,
+      "terrain": "stronghold"
+    },
+    {
+      "id": "victory-sanctum-aroachifoundonmypillow-victory-fanfare-church-organ",
+      "title": "Victory Fanfare (church organ)",
+      "artist": "ARoachIFoundOnMyPillow",
+      "license": "CC0 1.0",
+      "source": "https://opengameart.org/content/victory-fanfare",
+      "download": "https://opengameart.org/sites/default/files/fanfare1_0.ogg",
+      "source_sha256": "c120cf8b3c60aacdcb9d48711aa250a701f6fe0ca97cd9a178daa9e3b9d5c4a1",
+      "clip_seconds": 6.8457,
+      "loop_start_seconds": 1.7114,
+      "terrain": "sanctum"
+    },
+    {
+      "id": "victory-sanctum-peritune-choir-chant2",
+      "title": "Choir Chant2",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "source": "https://peritune.com/blog/2016/04/14/j_choir_chant1-3/",
+      "download": "https://peritune.com/Jingle/J_Choir_Chant1-3.zip",
+      "archive_member": "PerituneMaterial_J_Choir_Chant2.ogg",
+      "source_sha256": "7f85a9bbbdafd1eb03971950737bb125a407cc72620a2c934c4189e7e48d8061",
+      "clip_seconds": 9.1005,
+      "loop_start_seconds": 2.2751,
+      "terrain": "sanctum"
+    },
+    {
+      "id": "victory-sanctum-nene-hero-s-reprise",
+      "title": "Hero's Reprise",
+      "artist": "nene",
+      "license": "CC0 1.0",
+      "source": "https://opengameart.org/content/heros-reprise",
+      "download": "https://opengameart.org/sites/default/files/hero_reprise.ogg",
+      "source_sha256": "d84fdd82d483ac6051973f051afee114d2ecc5dc4fd564bac2c12722eb172f92",
+      "clip_seconds": 29.8846,
+      "loop_start_seconds": 7.4711,
+      "terrain": "sanctum"
+    },
+    {
+      "id": "victory-otherworld-musmus-jingle-001",
+      "title": "Jingle 001",
+      "artist": "MusMus",
+      "license": "MusMus free BGM terms",
+      "source": "https://musmus.main.jp/jingle_03.html",
+      "download": "https://musmus.main.jp/music/MusMus-JGL-001.mp3",
+      "source_sha256": "1ca4aabe3ce9865603d18dfefde66d8eb5594ab84f66cd66bb153b2f22ac458e",
+      "license_url": "https://musmus.main.jp/info.html",
+      "distribution": "game-only",
+      "clip_seconds": 6.4161,
+      "loop_start_seconds": 1.604,
+      "terrain": "otherworld",
+      "credit_note": "BGM:MusMus — (C) MusMus https://musmus.main.jp/ — Original title: ジングル001."
+    },
+    {
+      "id": "victory-otherworld-tcarisland-victory",
+      "title": "Victory",
+      "artist": "tcarisland",
+      "license": "CC BY 4.0",
+      "source": "https://opengameart.org/content/victory-5",
+      "download": "https://opengameart.org/sites/default/files/victory_2.mp3",
+      "source_sha256": "68113d16ccd666ffbdad6cd92169fd932173b5fc473220eaa3922e7139da35ef",
+      "clip_seconds": 33.6357,
+      "loop_start_seconds": 8.4089,
+      "terrain": "otherworld"
+    },
+    {
+      "id": "victory-otherworld-peritune-healing2b",
+      "title": "Healing2b",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "source": "https://peritune.com/blog/2016/11/22/healing1-3/",
+      "download": "https://peritune.com/Jingle/PerituneMaterial_J_Healing.zip",
+      "archive_member": "PerituneMaterial_J_Healing2b.ogg",
+      "source_sha256": "b0afc1d5ce125d91309fc9f83df714809effd8c5345228896a7829e423f4e449",
+      "clip_seconds": 16.2179,
+      "loop_start_seconds": 4.0545,
+      "terrain": "otherworld"
     }
   ]
 }

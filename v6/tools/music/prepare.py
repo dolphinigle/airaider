@@ -129,6 +129,8 @@ def validate_catalog(catalog):
             raise ValueError("A new stem mix needs its own recipe")
         if "source_start_seconds" in t and not (math.isfinite(t["source_start_seconds"]) and t["source_start_seconds"] >= 0):
             raise ValueError(f"Invalid source trim for {t['id']}")
+        if "fade_out_seconds" in t and not ("clip_seconds" in t and 0 < t["fade_out_seconds"] < t["clip_seconds"]):
+            raise ValueError(f"A fade-out needs a longer clip_seconds: {t['id']}")
     if not catalog["victory"]:
         raise ValueError("Missing victory music")
     for cue in catalog["victory"]:
@@ -247,6 +249,11 @@ def master(track, cache, *, battle=False, output=None):
             ffmpeg(["-i", str(original), "-ss", str(track["source_start_seconds"]),
                     "-c:a", "pcm_f32le", str(trimmed)])
             original = trimmed
+        if "loop_start_seconds" in track and "clip_seconds" in track:
+            # A victory cue is levelled on the part that plays, not the whole source piece.
+            cut = temp / "victory-cut.wav"
+            ffmpeg(["-i", str(original), "-t", str(track["clip_seconds"]), "-c:a", "pcm_f32le", str(cut)])
+            original = cut
         target = target_loudness(track, battle)
         if battle:
             # Two-pass R128 retains linear gain when the peaks and range permit it.
@@ -264,6 +271,10 @@ def master(track, cache, *, battle=False, output=None):
             adjustment = f"volume={gain:.4f}dB"
             if loudness + gain < target - 2.7:
                 adjustment = f"volume={target - loudness:.4f}dB,alimiter=limit=0.794328:level=0:latency=1"
+        if "fade_out_seconds" in track:
+            # A cue cut from a longer piece ends on a fade instead of a hard stop (D-1103 point 1840).
+            fade = track["fade_out_seconds"]
+            adjustment = f"afade=t=out:st={track['clip_seconds'] - fade:.4f}:d={fade}," + adjustment
         trim = ["-t", str(track["clip_seconds"])] if "clip_seconds" in track else []
         recording_name = track.get("archive_member", urlsplit(track["download"]).path)
         if trim or Path(recording_name).suffix.lower() in {".ogg", ".oga"}:
