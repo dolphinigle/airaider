@@ -22,7 +22,7 @@ Blood, lights, materials, no attached style picture, and the words to avoid: [ar
 **The accepted Hold concept** is the finished base set on the [Base screen concept art](https://claude.ai/artifact/7wM1UY2H9woDuXdiMBt5d7) page, tabs "Final: merc / thrall / mixed company": the whole base zoomed out for a merc, a thrall and a mixed company at T1 to T4, twelve pictures from one brief ([E-0605](../../experiments/E-0605-hold-concept-decorations-ladders-and-the-panorama-then-the-n/README.md) finals, `samples/final/`; accepted pt 1864). It builds on the Base screen ([E-0602](../../experiments/E-0602-base-screen-concept-art-redone-by-claude-on-the-codex-subscr/README.md), pt 1832) and the room layers ([E-0603](../../experiments/E-0603-one-room-in-four-layers-the-smithy-as-concept-art/README.md), pt 1848). The later merc rounds (wider rooms, painted wall colours, a composite over one landscape, smaller figures; pts 1858-1862) were dropped (pt 1864). Codex rounds (E-0592 to E-0601) are history, not a source (pt 1831).
 
 **Reading the base** (pts 1856, 1857):
-- Each room's job shows from a distance by one strong shape and colour; building families look different; a building stays recognisable across its tiers (pt 1243, FT-055).
+- Each room's job shows from a distance by one strong shape and colour, and its worker's work place shows plainly in the open floor, not only its stock (a Library is a writing desk with open books before its shelves, pt 1869); building families look different; a building stays recognisable across its tiers (pt 1243, FT-055).
 - *Claude's, accepted with the set:* the fort grows with the tier (T1 a few rooms, T4 nearly every column built up and down), and the four tiers show the four seasons.
 
 **The fort.**

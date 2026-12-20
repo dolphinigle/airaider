@@ -42,8 +42,10 @@ Draw: 156 s, 1672 × 941 opaque RGB. Haiku read: the bays, six rooms, eight work
 
 Fix: one edit (`prompts/Z1e.txt`, 121 s): bear and globe out; a marble hero bust on the lower walkway and a gold-banded chest on the upper one. Merged into Z1 (7% of the frame from the edit). Haiku: both on the walkways, no seams; the Infirmary gained a bed and a herb bundle.
 
+The designer (pt 1869): fine except the Library, "it doesnt show where the librarian works, its just a full on bookshelf". The elf was there, at a thin lectern in front of wall-to-wall shelves. Fix: a second edit (`prompts/Z1f.txt`, 118 s), merged (8% of the frame): the shelves on the back wall only, lower, with a window above; a big writing desk with open books, quill, candle and scrolls in the room's right half, clear of the stair; the librarian behind it, writing. Haiku: reads at a glance as a workplace, every item there, no seams, no readable writing. Page version 1797790048-4f18. The class rule went into scene-art.md: every room shows its worker's work place in the open floor, not only its stock.
+
 ## Verdict
 
 ## Next
 
-Wait for the designer's read of Z1, then one room.
+One room (detail 2), each room with its worker's work place plain (pt 1869).
