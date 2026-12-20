@@ -1,0 +1,56 @@
+// E-0605 round 1 (pt 1849): writes prompts/<id>.txt. Run: node prepare.mjs
+// A, B, C: ladders and decorations, three ways, in one zoom of the mixed company (E-0603 round 8 C's people and buildings).
+//   A keep the rooms clear: a narrow vertical ladder inside the bay through a hatch; small trophies, at most waist high, on the boardwalks.
+//   B lived-in boardwalks: a diagonal stair flight inside the bay (v5's shape); tall trophies, up to a walker's height, on the boardwalks.
+//   C outside the bays: ladders fixed to the facade piers; big trophies in the yard and on the roofs, the boardwalks bare.
+// P1, P2, P3: the panorama, the whole fort in one view: hills in summer, hills in winter, desert in summer (13 biomes, 4 seasons, D-1200).
+import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+
+const ill = JSON.parse(readFileSync('../../v5/src/unitart/illustration-style.json', 'utf8'));
+const spr = JSON.parse(readFileSync('../../v5/src/unitart/sprite-prompt.json', 'utf8'));
+const style = [ill.rendering, ill.characters, ill.setting, ill.lighting].join('\n');
+const sprites = `Mercenaries and thralls: ${spr.style.proportions} ${spr.style.rendering}`;
+const game = 'from a finished 2D side-view fantasy management game, as it looks in play';
+const facade = 'Above ground the facade is honey-coloured timber framing with whitewashed lime plaster, and every bay is its own small variation (ivy, a small round window, a wooden shutter and flower box, an iron lantern bracket, a patch of bare timber), with a red banner on only one bay.';
+const adults = 'Every figure is a grown adult: the women have mature womanly figures and defined adult faces with strong cheekbones and jaws, the men broad adult builds. Thralls are good-looking adults with strong faces, in rags or worn-out work clothes, their restraints ranging from none to heavy, in rough dark iron, rope and rawhide; mercenaries wear their own gear. Every face shows how that person feels, some defiant, some weary, some calm.';
+const tail = (bg) => ['Late-afternoon golden hour, the low sun warming the roofs; lanterns lit inside.', style, sprites, ill.constraints, bg].join('\n\n');
+
+// The zoom: three columns, the ground floor at the bottom with the Gate in the middle, the yard below it.
+const zoom = (v) => [
+  `Part of the fort of a mercenary company that keeps some thralls, ${game}, zoomed in to play: three columns across, so three room bays fill the width, the middle one the Gate. 16:9 landscape, 1920 × 1080.`,
+  'The columns stand at uneven heights: the left column two storeys, the middle column three, the right column one. Each column ends in its own terracotta roof at its own height, with sky above the lower roofs. Between storeys runs only a plain band with one dark beam. ' + facade,
+  'Top row: sky with the left column\'s roof on the left; in the middle, the war room (a map table, a lantern hanging above), one worker, a mercenary, a human woman studying her own small chart stand; sky on the right. Middle row: on the left, the library (golden shelves, a low stack of books at the front of the floor, a brass lamp hanging above), one worker, a mercenary, an elf man writing at his own lectern; in the middle, the prison (straw, rings in the wall, a few iron bars at the cell\'s front corner), one captive, an orc man, bare-chested, sitting with his wrists in iron manacles chained to a floor ring, glaring; on the right, the right column\'s roof and sky. Bottom row, the ground floor: on the left, the mess hall (copper pots, a long table, strings of garlic hanging above), one worker, a mercenary, a human man ladling stew from his own big pot; in the middle, the Gate, a broad open stone arch filling its bay, a dirt road running out through it; on the right, the smithy (an orange forge, a stack of iron ingots at the front of the floor, chains hanging from hooks above), two workers: a mercenary, a dragonkin woman with horns and a tail hammering at her own anvil, and a thrall, a broad-shouldered grown orc man, bare-chested in a scorched hide apron, carrying an armful of iron ingots, wearing iron manacles.',
+  'Inside each room\'s opening, back to front: the room, seen very slightly from above so a thin strip of its floor shows; its people at the back of the floor strip; its room foreground at the front of the floor strip or hanging above their heads; a raised wooden plank boardwalk along the bottom fifth of the opening, running on through every bay of its storey; a low rail with small geranium pots on the boardwalk\'s front edge, its top at a walker\'s ankle height; then the facade in front of all. Below the ground floor, a strip of packed-earth yard with tufts of grass runs to the bottom edge, and the road crosses it from the Gate.',
+  v,
+  adults + ' Every figure is a small game sprite about half their room\'s height; each worker loops their own trade\'s work pose with their own work station drawn as part of the sprite.',
+  tail('Background: opaque, painted to every edge.'),
+].join('\n\n');
+
+const trophy = 'drawn in the same chunky outlined sprite finish as the figures, so each reads as a placed piece, not part of the building';
+const V = {
+  A: zoom(`Ladders and trophies: the storeys are linked by narrow wooden ladders standing upright on a boardwalk and rising through a square hatch in the boardwalk above: one at the left edge of the smithy's opening up to the storey above, one at the right edge of the library's opening up to the war room's storey. A mercenary, a wolfman, furry all over, climbs the smithy's ladder with a bundle of spears on his back. The boardwalks carry the company's trophies, each small, at most waist high on a walker, so none hides a worker, ${trophy}: a horned beast skull on a short post on the library's boardwalk, a small gilded lion statue on the war room's boardwalk, an iron-bound chest spilling gold coins on the mess hall's boardwalk. On the ground floor's boardwalk a thrall, a tall, sturdy human woman in her thirties with a womanly figure and a weathered adult face, in a worn travelling coat, wearing a rope cord round one wrist, carries a water bucket.`),
+  B: zoom(`Stairs and trophies: the storeys are linked by steep diagonal wooden stair flights inside the openings, each rising from one boardwalk to the boardwalk above across the front of a room: one across the left half of the smithy's opening, one across the right half of the library's opening. A mercenary, a wolfman, furry all over, climbs the smithy's stairs with a bundle of spears on his back. The boardwalks carry the company's trophies, each as tall as a walker, ${trophy}: a captured black war banner on a tall pole on the library's boardwalk, a suit of dark plate armour on a wooden stand on the war room's boardwalk, a stone statue of a warrior on the mess hall's boardwalk. On the ground floor's boardwalk a thrall, a tall, sturdy human woman in her thirties with a womanly figure and a weathered adult face, in a worn travelling coat, wearing a rope cord round one wrist, carries a water bucket.`),
+  C: zoom(`Ladders and trophies: the storeys are linked by wooden ladders fixed flat against the facade's piers between the bays, in front of the facade, each running from one boardwalk's level up to the next: one on the pier between the mess hall and the Gate, one on the pier between the library and the prison. A mercenary, a wolfman, furry all over, climbs the lower ladder with a bundle of spears on his back. The boardwalks are bare. The company's big trophies stand outside, ${trophy}: in the yard in front of the mess hall a huge dragon skull, in the yard in front of the smithy a captured ballista, and on the war room's roof a gilded weathervane shaped like a griffin. In the yard a thrall, a tall, sturdy human woman in her thirties with a womanly figure and a weathered adult face, in a worn travelling coat, wearing a rope cord round one wrist, carries a water bucket.`),
+};
+
+// The whole fort with its land: the panorama behind, the earth cut away below.
+const LAND = {
+  P1: { season: 'High summer, late-afternoon golden hour.', land: 'rolling green hills in three distances: near hay fields and hedgerows, wooded hills in the middle distance, pale blue mountains far off, each farther band paler and softer in the haze. The sky is a clear gradient from deep blue overhead to warm gold at the horizon.', roofs: '' },
+  P2: { season: 'Deep winter, a still grey afternoon with light snow falling.', land: 'rolling hills under snow in three distances: near snowy fields and bare hedgerows, dark bare woods in the middle distance, pale grey-blue mountains far off, each farther band paler and softer. The sky is an even pale grey-blue.', roofs: ' Snow lies thick on every roof and on the rails; the windows glow warm.' },
+  P3: { season: 'High summer in a desert, late-afternoon golden hour.', land: 'a dry desert in three distances: near sand and scrub with a few palms, red-rock mesas in the middle distance, pale dunes and far ridges at the horizon, each farther band paler and softer in the heat haze. The sky is a clear gradient from pale blue overhead to hot gold at the horizon.', roofs: '' },
+};
+const whole = (p) => [
+  `The whole fort of a mercenary company that keeps some thralls, ${game}, zoomed all the way out: the fort in the middle of the frame, about half the frame wide, with its land open on both sides. 16:9 landscape, 1920 × 1080.`,
+  'The fort is a row of five columns of wide 16:9 room bays, cut open and seen straight from the side like a dollhouse, each room lit and busy with one to three tiny figures. The ground line runs across the frame a little below the middle. The ground floor is complete across all five columns, with the Gate, a broad open stone arch, in the middle bay; a dirt road comes from far off in the land and runs into it. Above ground the columns stand at uneven heights, from left to right two, three, four, two and one storeys, each column ending in its own terracotta roof at its own height, with only a plain band and one dark beam between storeys. ' + facade.replace(' and every bay', ' Every bay').replace('Above ground the facade', 'The facade').replace('plaster, Every', 'plaster. Every'),
+  'Below the ground line the earth is cut away like a cross-section, brown soil with stones and roots, and the basement storeys are dug into it, the second and fourth columns one storey deep and the middle column two storeys deep, with their own facade of dark timber framing, rough stone and mine props. Each storey has a plank boardwalk along the bottom of its bays with a low rail, and wooden ladders link the storeys\' boardwalks.',
+  `Behind and around the fort lies its land: ${p.land} The land runs out to both edges of the frame behind the fort.${p.roofs}`,
+  adults.split(' Thralls')[0] + ' The figures are tiny game sprites, about half their room\'s height.',
+  [p.season, style, sprites, ill.constraints, 'Background: opaque, painted to every edge.'].join('\n\n'),
+].join('\n\n');
+
+mkdirSync('prompts', { recursive: true });
+const all = { ...V, ...Object.fromEntries(Object.entries(LAND).map(([k, p]) => [k, whole(p)])) };
+for (const [id, text] of Object.entries(all)) {
+  writeFileSync(`prompts/${id}.txt`, text + '\n');
+  console.log(id, text.split(/\s+/).length, 'words');
+}
