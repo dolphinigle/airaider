@@ -321,6 +321,8 @@ Rules:
 - **Keep all four unit portraits level and turned 15° toward image left.** The designer preferred this direction on the wolfkin, smith and dragonkin comparison. Put it in the portrait layout so the full-body splash keeps its own pose. (E-0589)
 - **The goods icon and tile prompts work unchanged on the Codex subscription, but its sheets come at 1254 px: scale to 1024 before the tile cutter, whose own checks pass a wrong cut** (E-0597)
 - **Give a picture's geometry as fractions of the frame and separate draws of its tiers agree within 0.05, close enough for one animation over all of them** (E-0600)
+- **Game-screen concept prompts drawn right on the first try when written as a finished screenshot (not 'concept art'), every interface word quoted, and every geometry fact stated (room shape, which bay gets which feature); a zero-context reader caught 5-7 real faults per round before drawing** (E-0602)
+- **In crowded super-deformed scenes, slim soft-faced figures read young; a shared line giving everyone adult builds plus a figure-by-figure Haiku age read on 2-3x crops caught and cleared them before anything was shown** (E-0603)
 
 ## Doesn't work
 
@@ -450,6 +452,7 @@ Rules:
 - **Native transparency in the combined C sheet reduced internal portrait detail in six of seven pairs.** The median fine-detail score was 38% lower, even though all 28 portrait backgrounds had clear pixels. The dragonkin was roughly tied. (E-0566)
 - **Counting four exported faces cannot confirm native transparency.** The Clean Cel 2.6 Low and Medium source PNGs contained no clear pixels despite successful splits. Three Medium exports still had no clear pixels. Check source and cut alpha separately. (E-0575)
 - **Native portrait delivery can fail despite correct layout.** Three of twelve subscription sheets had at most 1.27% near-clear pixels per exported face, including failures under both Clean Cel prompts. Measure the area of transparency alongside minimum alpha. In E-0591, a final instruction against a painted checkerboard still gave no clear source pixels. Specifying a transparent canvas with one painted panel succeeded on two subscription samples. Live reliability remains open. (E-0585, E-0591)
+- **Unstated geometry lets the image model choose: no room shape gave narrow rooms, unplaced facade features land on random bays, unstated storey counts drift (basements came out shallower)** (E-0603)
 
 ## Open
 

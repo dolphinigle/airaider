@@ -2,10 +2,10 @@
 id: E-0603
 title: One room in four layers: the Smithy as concept art
 date: 2026-12-20
-status: running
+status: done
 type: lab
 question: Does one room painted in four depth layers read clearly, with the worker behind the room foreground and the walker behind the corridor foreground?
-verdict: One facade and one picture per building serve a merc company, a thrall company and a mixed one (pt 1846); the people and the buildings built tell them apart. Waiting for the designer's read.
+verdict: Accepted (pt 1848). The four-layer room, the facade by Gate tier with varied bays, uneven columns and one art set for every company are the Hold's room concept, written into scene-art.md.
 decisions: [D-1103]
 commit:
 ---
@@ -297,8 +297,16 @@ The third read: **every figure in B reads as an adult.** It still calls the rest
 
 ## Verdict
 
-With one facade and one picture per building, three companies still read apart from their people and the buildings they built. In crowded chibi scenes, adult builds must be stated for everyone; the age read caught what the prompt alone did not.
+Accepted (pt 1848): "ok looks fine". Eight rounds settled the room concept, now in [scene-art.md](../../docs/design/scene-art.md#for-the-rooms-when-they-are-redone):
+- generic work sprites with their stations in the sprite, three workers a room, mercs half the room;
+- the room foreground behind the corridor or hanging, a rail only over the corridor;
+- a facade by the Gate's tier with varied bays, no roof between storeys, basements in their own facade;
+- uneven columns while storeys are unbuilt;
+- one art set for merc, thrall and mixed companies;
+- the foreground kept in combat.
+
+The method that made it reliable: two zero-context prompt readers before each draw, and one Haiku read that checks every figure's age on crops.
 
 ## Next
 
-The designer's read of the three, including B's pillory figure.
+Done. Unruled, Claude's: the facade in front of walkers, and fighters on the boardwalk in a raid.

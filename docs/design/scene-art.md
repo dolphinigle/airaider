@@ -19,28 +19,33 @@ Blood, lights, materials, no attached style picture, and the words to avoid: [ar
 
 ## For the rooms, when they are redone
 
-**Mercenary Hold (pts 1808, 1810–1813, 1825, 1827).** The full screen and room illustrations use Clean Cel. The [five-style study](../../experiments/E-0599-fort-scenery-styles-at-two-zoom-levels-with-shaded-mini-merc/README.md) shows the same three Shaded Mini F mercs against each gate. A is the chosen treatment.
+**The accepted Hold concept** is the [Base screen concept art](https://claude.ai/artifact/7wM1UY2H9woDuXdiMBt5d7) page: the whole screen in [E-0602](../../experiments/E-0602-base-screen-concept-art-redone-by-claude-on-the-codex-subscr/README.md) (pt 1832) and the rooms in [E-0603](../../experiments/E-0603-one-room-in-four-layers-the-smithy-as-concept-art/README.md) (pts 1833-1846, accepted pt 1848). Its round 6 C and round 8 are the reference views. Earlier Codex rounds (E-0592 to E-0601) are history, not a source (pt 1831).
+
+**The fort.**
+- **Columns and storeys:** five columns of 16:9 room bays (D-1197), zoomable from the whole fort to three rooms across (pt 1822). A hold is uneven while the player has not built every storey across all five columns (pt 1845).
+- **Roofs:** each column ends in its own roof at its own height. Between storeys run only a plain band and a beam, never a roof or tile ledge (pt 1838).
+- **The facade** is the separator between rooms: each room is seen through its own framed opening in the fort's facade (pt 1836). Its material follows the Gate's tier along the rooms' four-tier ladder: logs; timber framing with whitewashed plaster; dressed stone with round arches; carved stone, dark wood and gold (pt 1838).
+- **Varied bays:** every bay varies (a window, ivy, a lantern bracket, a shield, a crest, a shutter, a flower box), with banners on only a few (pt 1842).
+- **Basements** have their own facade: dark timber framing, rough stone and mine props (pt 1842).
+- **One art set for every company:** a merc company, a thrall company and a mixed one share the facade and the picture of each building; only the buildings built and their people differ (pt 1846).
+
+**The Gate** is the middle building of the ground floor (pt 1826, built in v5; room art [E-0600](../../experiments/E-0600-the-gate-s-room-an-open-arch-onto-the-road-in-four-tiers-and/README.md)). Mercs arrive walking from far down the road through its arch, never from the side of the fort. It is also the quest homecoming backdrop at its current tier, with the squad on a clear strip in front (pt 1818, D-1225, D-1226).
+
+**Layers of a room, back to front** (pts 1822, 1836; D-1195):
+1. **Room image:** the empty room and its fixed furniture, one picture per building and tier. Seen very slightly from above, so a thin strip of floor shows.
+2. **Workers:** at the back of the floor strip. A merc is about half the room's height, and rooms are drawn for three workers (pt 1835; five at most, pt 1834). Each worker loops their own generic work pose with their station inside the sprite (a smith's anvil), never an action made for the workplace (pt 1835).
+3. **Room foreground:** the room's own fixed pieces, standing at the front of the floor strip behind the corridor, or hanging from the ceiling above the workers' heads (pts 1835, 1836).
+4. **Corridor:** a raised plank boardwalk along the bottom fifth of the opening. Its back lip hides the room foreground's bases; walkers walk on it.
+5. **Corridor foreground:** a low rail on the boardwalk's front edge, covering only the corridor and walkers' feet, never the room (pts 1833, 1835).
+6. **Facade:** *Claude's, not ruled:* the facade sits in front, so walkers pass behind its piers between rooms.
+
+**Combat:** rooms are battle stages for raids (D-1224), and every foreground layer stays during a fight (pt 1836). *Claude's, not ruled:* the fighters stand on the boardwalk, in front of the room foreground and behind the rail.
+
+**Figures in a concept scene:** all are small Shaded Mini sprites with stated adult builds, and the age read is figure by figure ([art.md section 3](art.md#people-in-any-picture)).
 
 **Quest rooms (pts 1827, 1829).** Use Clean Cel for the place and boss introduction, Shaded Mini F for actors on stage. For a complete concept frame, show the interface and draw what is moving, including particles and trails. Check that the effect starts at the right source and that the viewer can still see the action and its target. See [The Sky Isles](https://chatgpt.com/space/page_178235cf0b588191aea8365cabefa4b3) for the accepted concept and [quest presentation](presentation.md#effects-points-189-196) for the separate production effects.
 
-**Mercenary company direction (pts 1815, 1818).** Use [3B’s golden hour](../../experiments/E-0595-three-pairs-of-v6-hold-concepts-around-the-centre-gate/samples/3B.jpg) for the Hold concepts. Keep B’s airy street and D’s distinctive room colors and silhouettes (E-0594). The central ground-floor arch frames the road beyond the fort. **Use that same gate as the quest completion backdrop.** Show the entrance at the company’s current tier, with the squad moving on a clear strip in front (D-1225, D-1226). **The gate is a building** (pt 1826, built in v5): the Gate, in the middle slot of the ground floor, its look by its own tier. Mercs arrive as if walking from far down the road through its arch, never from the side of the fort. In v5 its room is [E-0600](../../experiments/E-0600-the-gate-s-room-an-open-arch-onto-the-road-in-four-tiers-and/README.md).
-
-**One zoomable Hold (pts 1822, 1824).** The [overview and close view](../../experiments/E-0598-eleven-storeys-of-the-hold-and-a-three-room-zoom/samples/index.jpg) are the accepted concept baseline for the mercenary fort. Three rooms across is the close play reference. Pan and zoom freely to see the whole fort. Keep the same rooms, occupants and paths at every scale. The [eleven-storey example](../../experiments/E-0598-eleven-storeys-of-the-hold-and-a-three-room-zoom/README.md) tests crowding. Five upper floors and five basements are an example, not limits.
-
-**Four scenery layers, back to front (pt 1822, building on D-1195).** Mercs move independently in the two spaces between these layers.
-
-1. **Room image.** Draw the empty room and its fixed furnishings once per building, tier or supported arrangement. The game puts mercs using the room in front of it.
-2. **Room foreground.** A transparent cutout such as cabbages or a war table overlaps the worker. Keep faces and gestures legible. The War Room briefing illustrates the depth without adding a worker Job ([base](base.md)).
-3. **Corridor.** The continuous walkway passes in front of the rooms and their props. Travelling mercs walk on it in front of the room foreground.
-4. **Corridor foreground.** The near edge can overlap walkers. [The new concepts](https://chatgpt.com/space/page_c2936b5e4e7081919cb3a209146dc570) try low rails and flower boxes. Keep sightlines clear at stairs and entrances.
-
-Keep player decorations and stairs independent of the fixed paintings. Test a room empty, in use, after a change of occupant and with someone walking past. See [the moving-worker test](../../experiments/E-0593-a-modular-hold-screen-with-real-moving-workers/README.md) and [the War Room study](../../experiments/E-0596-working-behind-room-foregrounds-in-the-3b-hold/README.md).
-
-**Footprint options.** Keep walls straight and floors level. Try a wide Mess Hall (2×1, width first) or tall Smithy (1×2). A pair of stacked Dormitories could share one two-storey bunk hall illustration with a continuous stair and gallery. Check room recognition without labels. These are design options under review.
-
-Keep the 16:9 room usable for the hold, zoom view and raids (D-1197). The standing floor runs to the bottom edge (E-0425). Give each building its own structure and openings. The Farm belongs outdoors. Make production, Prestige and company rooms recognizable by function, and keep the same building recognizable as its materials change across tiers (FT-055, FT-067, pt 1243). [Square chibis and production tiles](art.md#8-icons-and-small-art) are separate from the room.
-
-**Proposed comparison** (FT-108). Show a workshop, the Farm and a quest room at play size with Shaded Mini figures in front. Try two tiers of the same workshop. Compare lighting painted for a particular hour with a room lit by the game at that hour. Check the figures, floor and tier cues together before deciding how much light to bake in. Keep the shared illustration wording intact.
+Keep the 16:9 room usable for the hold, the zoom view and raids (D-1197). The standing floor runs to the bottom edge (E-0425). Make each building recognizable by function without a label. Keep the same building recognizable as its materials change across tiers (FT-055, FT-067, pt 1243). Keep player decorations and stairs independent of the fixed paintings. [Square chibis and production tiles](art.md#8-icons-and-small-art) are separate from the room.
 
 ## Quest curios
 
