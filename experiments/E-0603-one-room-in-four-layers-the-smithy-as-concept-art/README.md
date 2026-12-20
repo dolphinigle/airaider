@@ -5,7 +5,7 @@ date: 2026-12-20
 status: running
 type: lab
 question: Does one room painted in four depth layers read clearly, with the worker behind the room foreground and the walker behind the corridor foreground?
-verdict: B and C show all four depths in order; A's walker stands in front of her rail. Mercs come out 0.6-0.7 of the room's height (v5 0.52). Waiting for the designer's read.
+verdict: The concept is good (pt 1833). Round 2 keeps the corridor foreground under 0.79-0.86 of the height and the mercs at v5's half-room scale, with two workers; now the low edging no longer overlaps the walkers' feet. Waiting for the designer's read.
 decisions: [D-1103]
 commit:
 ---
@@ -36,7 +36,7 @@ A zero-context Opus reader checks the rendered prompts before drawing. `bash dra
 
 ## Result
 
-[Base screen concept art](https://claude.ai/artifact/7wM1UY2H9woDuXdiMBt5d7), tab "One room · 4 layers" (the page's source is E-0602's `page/index.html`) · [A](samples/A.jpg) · [B](samples/B.jpg) · [C](samples/C.jpg)
+[Base screen concept art](https://claude.ai/artifact/7wM1UY2H9woDuXdiMBt5d7), tab "One room · 4 layers" (the page's source is E-0602's `page/index.html`) · Round 1: [A](samples/round-1/A.jpg) · [B](samples/round-1/B.jpg) · [C](samples/round-1/C.jpg)
 
 Two zero-context readers went through the prompts before drawing. The first found:
 - in A, the walker would cover the smith;
@@ -60,10 +60,44 @@ All were fixed in `prepare.mjs` before the draw.
 
 No lettering in A or C.
 
+### Round 2: a smaller corridor foreground, two workers
+
+The designer, verbatim (pt 1833): "the concept looks good. the corridor foreground is a bit too big i think, obscuring the room thing?", then "also demo with two workers". `prepare.mjs` (round 1's is `prepare-round-1.mjs`) gives v5's geometry as fractions of the frame:
+- the room floor ends 0.82 down;
+- a merc is about half the room, with workers' heads about a third of the way down;
+- the corridor foreground, flowers included, stays inside the bottom seventh, no higher than a walker's ankles.
+
+Two smiths: an elf at the quench trough and the dragonkin at the anvil, each behind their own piece at the floor's front edge.
+
+| Id | Picture |
+|---|---|
+| A | A low edging plank with tiny geranium pots; two smiths and a walker |
+| B | Sparse: a small flower box at the foot of each side pillar, the edge otherwise open; two smiths and a walker |
+| C | 2×2 with the low edging: empty, one smith, two smiths, two smiths plus a walker |
+
+A zero-context reader found five problems:
+- "rail" would draw a waist-high balustrade, and the pots' flowers had no height limit;
+- B's ankle-high barrel contradicted itself;
+- "beyond the anvil" could put the walker behind it;
+- no floor was left in front of the workers for their pieces;
+- C's elf was not hidden from the waist down.
+
+All were fixed before the draw. 3 of 3 calls fine, 180 to 213 s, 1672 × 941 opaque RGB.
+
+[A](samples/round-2/A.jpg) · [B](samples/round-2/B.jpg) · [C](samples/round-2/C.jpg). One Haiku read measured them: a red-pixel scan for the foreground top (±2 px), and silhouettes by eye (about ±0.02).
+
+| | Corridor foreground top | Covers the room or workers | Covers the walker's feet | Walker height | Workers |
+|---|---|---|---|---|---|
+| A | 0.86 | no | no, about 10 px clear | 0.53 | both hidden from about the hip, faces clear; heads 0.23 to 0.29 |
+| B | 0.79 (the pillar boxes, at the sides) | no | no | 0.54 | the same |
+| C | 0.82 (of each frame) | no (pot leaves touch the trough corner by about 5 px) | only in the last frame, a heel by 5 to 10 px | 0.54 | the same |
+
+No lettering. The merc scale now matches v5 (0.52). The corridor foreground no longer hides the room, but at this size it barely overlaps the walkers, so the fourth layer's depth hardly shows.
+
 ## Verdict
 
-Open: the designer judges. B and C carry the four-layer idea as asked. A misses the corridor foreground, and every picture draws the mercs larger than v5's half-room scale.
+The four-layer concept is good (pt 1833). A smaller corridor foreground keeps the room clear, and two workers behind their own pieces read. Open: the corridor foreground's height between round 1 (too big) and round 2 (it no longer overlaps the walkers), and low edging against sparse pieces.
 
 ## Next
 
-The designer's read. A re-roll of A if wanted (the rail over the walker's shins); the merc scale if half the room is to hold.
+The designer's pick of A or B. If the fourth layer should still overlap the walkers, set its top at their shins (about 0.90 of the frame, just over walkers' feet at 0.88), still clear of the room.

@@ -106,6 +106,16 @@ const ROUNDS = [
     brief: ['Four layers: room, room foreground, corridor, corridor foreground; workers behind the room foreground, walkers behind the corridor foreground (pt 1822)', 'One room, as the designer asked (pt 1832). The Smithy, because the War Room has no worker Job', 'v5 geometry: the room 16:9, the walkway over its bottom fifth, mercs about half the room tall', 'The room art is reused; mercs come and go (pt 1812)'],
     ask: ['Do the four depths read?', 'Is the walkway in front of the room clear enough as its own strip?', 'How much should the room foreground hide the worker?'],
   },
+  {
+    id: 'room-2', name: 'Room · smaller rail, two workers',
+    pics: [
+      { f: 'A', t: 'Low rail', q: 'Asked for: a slim rail at the walkers\' ankles, inside the bottom seventh. Two smiths, each behind their own foreground piece: the elf at the quench trough, the dragonkin at the anvil.' },
+      { f: 'B', t: 'Sparse pieces', q: 'Asked for: only a flower box at each pillar and one small barrel, the walkway edge otherwise open. Same two smiths.' },
+      { f: 'C', t: 'Empty, one, two, plus a walker', q: 'Asked for: the same room with the low rail; empty, one smith, two smiths, two smiths plus a walker.' },
+    ],
+    brief: ['Corridor foreground smaller so it never hides the room (pt 1833)', 'Two workers in one room (the designer: "also demo with two workers")', 'Mercs pinned to v5\'s scale: about half the room, heads a third of the way down'],
+    ask: ['Low rail or sparse pieces?', 'Do two workers each behind their own piece read well?'],
+  },
 ];
 const $ = id => document.getElementById(id);
 const tabs = $('tabs'), host = $('rounds');
