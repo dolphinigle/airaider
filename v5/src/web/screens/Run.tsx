@@ -17,7 +17,7 @@
 // No result card after each fight (point 186): the full stats show once, on the reward screen.
 
 import { seasonAt } from '../../engine/calendar';
-import { setQuestCombat, setVictoryMusic } from '../audio/music';
+import { setVictoryMusic } from '../audio/music';
 import { Fragment, memo, useEffect, useRef, useState, type CSSProperties, type MouseEvent as ClickEvent } from 'react';
 import type { Foe, GameState, Merc, Run as RunT } from '../../engine/types';
 import { BATTLE_ITEM, itemGlyph, typeLabel } from '../../engine/data';
@@ -329,7 +329,6 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting, aiOn }: Scre
     const uiStep = async (u: UiStep): Promise<void> => {
       switch (u.t) {
         case 'at':
-          setQuestCombat(run0?.quest.nodes[u.node]?.kind === 'fight');
           setNodeNow(u.node);
           break;
         case 'log': say(u.text, u.cls); break;

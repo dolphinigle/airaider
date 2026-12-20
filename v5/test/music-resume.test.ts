@@ -23,6 +23,9 @@ describe('point 1163: home music resumes after a quest', () => {
     made.at(-1)!.currentTime = 42; // it has played a while
     m.setGameMusic(null, place);
     expect(m.currentRecording()?.id).not.toBe(home.id);
+    // D-1103 point 1837: the whole quest plays its score's battle recording, walking rooms included.
+    const score = m.library.quest.find(q => q.id === m.library.routes[place])!;
+    expect(m.currentRecording()?.id).toBe(score.battle.id);
     m.setVictoryMusic('q1', season);
     m.setGameMusic(season, null);
     expect(m.currentRecording()?.id).toBe(home.id);
