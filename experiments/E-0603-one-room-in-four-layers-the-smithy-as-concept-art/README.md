@@ -5,7 +5,7 @@ date: 2026-12-20
 status: running
 type: lab
 question: Does one room painted in four depth layers read clearly, with the worker behind the room foreground and the walker behind the corridor foreground?
-verdict: The plaster facade separates rooms (pt 1836) and follows the Gate's tier (pt 1838). Round 5 shows four tiers stepping up, no roof between storeys, and basements in the same or their own facade, for the designer's pick.
+verdict: The facade follows the Gate's tier, bays vary, basements take their own facade (pts 1836-1842). Round 6 shows a five-column uneven fort for the designer's read.
 decisions: [D-1103]
 commit:
 ---
@@ -209,10 +209,38 @@ All were fixed before the draw. 4 of 4 calls fine, 100 to 278 s, 1672 × 941 opa
 - **D:** three bays, five storeys up but **only one basement row** (two asked). No ledges between storeys, one roof, the Gate mid ground floor. The ground line is at 0.77. The underground is mostly timber and stone, with rock only at the sides.
 - No lettering.
 
+### Round 6: five columns, uneven, varied bays, basements in their own facade
+
+Pt 1842 (verbatim there):
+- "putting flag on each facade make it too repetitive. i think you want to have random facade variations too";
+- "separating basement and upperground facade is best like in D";
+- "make it 5 columns, ALSO, make it uneven".
+
+*Claude's reading of "uneven":* columns of different heights and basement depths, with a roof on each column's top; B adds rooms of 2×1 and 1×2 (pt 1810).
+
+| Id | Picture |
+|---|---|
+| A | Five columns, 2, 4, 5, 3 and 2 storeys up and 1, 2, 2, 1 and 0 down. Each column with its own roof. Bays vary (window, ivy, lantern, shield, crest, flower box, bare timber, shutter), banners on two only. Basements in dark timber and stone with mine props. The Gate mid ground floor. |
+| B | The same, plus a Mess Hall two bays wide right of the Gate, a two-storey Dormitory in the left column and a Library two bays wide |
+| C | Play zoom on the stepped top: three columns by three storeys, the middle roof out of frame |
+
+A zero-context reader checked the geometry against the column heights (it holds). It found:
+- C's 3×3 had no room for the middle roof (now out of frame);
+- the storey band would split B's two-storey Dormitory;
+- B's "fourth storey" could be miscounted.
+
+All were fixed. A second apostrophe broke `prepare.mjs`, but the draw was chained on it this time, so nothing ran on stale prompts. 3 of 3 calls fine, 97 to 154 s, 1672 × 941 opaque RGB.
+
+[A](samples/round-6/A.jpg) · [B](samples/round-6/B.jpg) · [C](samples/round-6/C.jpg). One Haiku read, counting storeys by eye at 1672 px:
+- **A:** stepped skyline with a roof on each column, plain bands between storeys, bays varied, two banners (beside the Gate), basements in their own facade, the Gate in place. But the heights read 2, 5, 5, 4, 2 up and 1, 1, 1, 0, 0 down (asked 2, 4, 5, 3, 2 and 1, 2, 2, 1, 0).
+- **B:** 2, 4, 5, 3, 2 up as asked, but 1, 1, 1, 0, 0 down. The two-storey Dormitory and the two-bay Library are as asked. **The Mess Hall is one bay, left of the Gate**, not two bays to its right.
+- **C:** the steps as asked, with the middle roof out of frame. All six rooms as briefed. Three banners in view (asked two).
+- No lettering.
+
 ## Verdict
 
-The facade follows the Gate's tier; the four tiers step up clearly on the same room (C). With no roof between storeys, five floors read as one building (D). A and B put the basement choice side by side.
+An uneven five-column fort reads as one building that grew: stepped roofs, plain bands between storeys, varied bays and its own basement facade. The model keeps the outline but not exact storey counts (B's heights match; basements come out shallower than asked).
 
 ## Next
 
-The designer's pick of basement facade (A or B), and their read of the tiers and of five storeys without middle roofs.
+The designer's read: is this the uneven they meant, and is the facade variety right?
