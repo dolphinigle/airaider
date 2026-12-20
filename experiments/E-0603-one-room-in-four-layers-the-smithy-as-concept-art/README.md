@@ -5,7 +5,7 @@ date: 2026-12-20
 status: running
 type: lab
 question: Does one room painted in four depth layers read clearly, with the worker behind the room foreground and the walker behind the corridor foreground?
-verdict: The plaster facade is the separator (pt 1836). Round 4 makes the layers readable: a floor strip and a raised boardwalk whose back lip hides the room foreground's base, an ankle-high rail, a labelled seven-layer sheet, and a raid with every layer kept.
+verdict: The plaster facade separates rooms (pt 1836) and follows the Gate's tier (pt 1838). Round 5 shows four tiers stepping up, no roof between storeys, and basements in the same or their own facade, for the designer's pick.
 decisions: [D-1103]
 commit:
 ---
@@ -172,10 +172,47 @@ All were fixed before the draw. 4 of 4 calls fine, 96 to 110 s, 1672 × 941 opaq
 - **D:** no workers; four fighters on the boardwalk, faces visible, effects drawn; every foreground layer kept. No clear floor strip shows behind the bars (smoke and fighters).
 - No lettering in A, C or D.
 
+### Round 5: the facade by Gate tier, no roof between storeys, basements
+
+Pt 1838 (verbatim there): "the facade should follow gate upgrade tier", "the intermediary roof looks weird esp if ours is like 5 floors high?", "for the 2x2 have 2 above grouna dn2 undeground. probably different facade or same?"
+
+The tiers follow the rooms' four-tier material ladder (E-0428 `art.mjs` MERC.ladder.above):
+1. rough logs;
+2. timber framing with whitewashed plaster;
+3. blue-grey dressed stone with round arches;
+4. carved stone, dark wood and gold.
+
+The Gate's steps are the starting gate, Timber Gate, Stone Gatehouse and Grand Gate (`names.ts`). Between storeys runs a plain band with one beam; the only roof is on top.
+
+| Id | Picture |
+|---|---|
+| A | The Smithy and Mess Hall above ground over the Brewery and Mine below. Tier 2 facade carried on below the ground line. |
+| B | The same; underground facade of cut rock and earth with timber mine props (A and B differ only there, checked by diff) |
+| C | The same Smithy in the four facade tiers, one frame each |
+| D | Three bays, five storeys up and two down, the Gate mid ground floor |
+
+A zero-context reader found:
+- C's workers had no size or style (now "every worker and mercenary");
+- A and B had no room for the roof (now "out of frame above");
+- gate names would draw gate towers (now "facade tier n");
+- "each opening" in C (now "the opening");
+- D's bay shape and ground line;
+- A's weak underground cue;
+- "bare planks" read as a wall.
+
+All were fixed before the draw. 4 of 4 calls fine, 100 to 278 s, 1672 × 941 opaque RGB.
+
+[A](samples/round-5/A.jpg) · [B](samples/round-5/B.jpg) · [C](samples/round-5/C.jpg) · [D](samples/round-5/D.jpg). One Haiku read:
+- **A:** the ground line is clear (grass over dark soil, one beam); no roof or ledge between storeys, the one roof on top; plaster carried on underground; the right rooms.
+- **B:** timber props and lintels underground, but much of the wall between them is stone or brick rather than rough rock. The ground band has roots and stones. Beyond the basement facade, the Smithy and Mess Hall picked up stone and window detail.
+- **C:** logs, timber and plaster, stone arch, carved stone with gold: one opening each, the same room and workers, stepping up clearly from plain to grand.
+- **D:** three bays, five storeys up but **only one basement row** (two asked). No ledges between storeys, one roof, the Gate mid ground floor. The ground line is at 0.77. The underground is mostly timber and stone, with rock only at the sides.
+- No lettering.
+
 ## Verdict
 
-The plaster facade separates the rooms (pt 1836). With a floor strip and a raised boardwalk lip, the room foreground reads as standing behind the corridor and the rail as the corridor's own (A, B). C and D carry the same layers less cleanly (walker placement in C, no floor strip in D).
+The facade follows the Gate's tier; the four tiers step up clearly on the same room (C). With no roof between storeys, five floors read as one building (D). A and B put the basement choice side by side.
 
 ## Next
 
-The designer's read, and the two proposals to confirm: the facade as the front layer, and fighters on the boardwalk.
+The designer's pick of basement facade (A or B), and their read of the tiers and of five storeys without middle roofs.

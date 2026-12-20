@@ -140,6 +140,17 @@ const ROUNDS = [
     brief: ['Plaster facade as the separator (pt 1836)', 'Room foreground behind the corridor, on the room floor or hanging; corridor foreground only on the walkway (pt 1836)', 'Foreground stays in combat (pt 1836)', 'Proposal to confirm: the facade is the front layer, so walkers pass behind its piers; fighters stand on the walkway'],
     ask: ['Is it now clear which pieces are room foreground and which are corridor foreground?', 'Facade in front of the walkers: right?', 'Fighters on the walkway, or on the room floor behind the room foreground?'],
   },
+  {
+    id: 'room-5', name: 'Rooms · Gate tiers, basements',
+    pics: [
+      { f: 'A', t: 'Basements, same facade', q: 'Asked for: two rooms above ground (Smithy, Mess Hall) over two basements (Brewery, Mine). The timber-and-plaster facade carries on below the ground line. A plain band between storeys, no roof.' },
+      { f: 'B', t: 'Basements, own facade', q: 'The same four rooms. Asked for: below the ground line, the facade becomes cut rock and earth with timber mine props around each opening.' },
+      { f: 'C', t: 'Facade by Gate tier', q: 'Asked for: the same Smithy framed by the facade at the Gate\'s four tiers: logs (start), timber and plaster (Timber Gate), blue-grey stone arches (Stone Gatehouse), carved stone, dark wood and gold (Grand Gate).' },
+      { f: 'D', t: 'Five floors high', q: 'Asked for: three bays wide, five storeys up and two down, a plain band between storeys and one roof at the top, the Gate in the middle of the ground floor.' },
+    ],
+    brief: ['The facade follows the Gate\'s tier, along the rooms\' four-tier material ladder (pt 1838)', 'No roof between storeys; the roof only on top (pt 1838)', 'The 2×2 as two rooms above ground over two below, basement facade the same or different (pt 1838)'],
+    ask: ['Same facade underground (A) or its own (B)?', 'Do the four tiers step up clearly (C)?', 'Do the storey bands work five floors high (D)?'],
+  },
 ];
 const $ = id => document.getElementById(id);
 const tabs = $('tabs'), host = $('rounds');
