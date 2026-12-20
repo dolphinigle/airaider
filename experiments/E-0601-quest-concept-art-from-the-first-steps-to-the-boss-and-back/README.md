@@ -5,7 +5,7 @@ date: 2026-12-20
 status: done
 type: lab
 question: Can a watched quest make each merc’s contribution clear as effects grow from drifting ash to a frost critical?
-verdict: Seven paintings ready for designer review, including an ordinary hit and a frost critical.
+verdict: The designer accepted the seven paintings as the quest concept reference (pt 1829).
 decisions: [D-1103]
 commit: 62b181d09
 ---
@@ -38,4 +38,4 @@ Seven distinct opaque originals, 22,101,227 bytes in total. B and F returned at 
 
 ## Verdict
 
-Review C and E together for impact size, then B and G for whether the right merc gets credit. The designer has chosen Clean Cel for the overall illustration direction. The framing, screen controls, character scale and intensity of these effects are proposals. Character details, route icons and numbers can vary between drawings.
+The designer accepted the Sky Isles concept (pt 1829). Use C and E together for the difference between an ordinary hit and a frost critical, B and G for credit to individual mercs. Character details, route icons and numbers vary between drawings. The exact interface and effects timing remain open.

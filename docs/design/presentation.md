@@ -4,7 +4,7 @@
 
 ## V6 concept art
 
-[The Sky Isles](https://chatgpt.com/space/page_178235cf0b588191aea8365cabefa4b3) follows one squad through seven proposed frames from travel to homecoming ([E-0601](../../experiments/E-0601-quest-concept-art-from-the-first-steps-to-the-boss-and-back/README.md), pt 1827). The paintings preview particles and trails. Use [the core art direction](art.md#2-the-finishes) for the separate production assets.
+[The Sky Isles](https://chatgpt.com/space/page_178235cf0b588191aea8365cabefa4b3) follows one squad through seven accepted concept paintings from travel to homecoming ([E-0601](../../experiments/E-0601-quest-concept-art-from-the-first-steps-to-the-boss-and-back/README.md), pts 1827, 1829). The paintings preview particles and trails. Use [the core art direction](art.md#2-the-finishes) for the separate production assets.
 
 ## The mocks (approved)
 
