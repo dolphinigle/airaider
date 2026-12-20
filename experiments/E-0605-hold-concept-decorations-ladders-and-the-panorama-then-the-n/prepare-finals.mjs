@@ -3,6 +3,8 @@
 // One template: the whole base zoomed out, the scene only. What changes by tier: the facade, roofs and Gate (the Gate's tier ladder,
 // scene-art.md), how much of the fort is built (Claude's: the fort grows with the tier), the season (Claude's lean: spring, summer,
 // autumn, winter), the count of decorations and people. What changes by company: which buildings stand and who works them (pt 1846).
+// Pt 1865: the corridors, rails and stairs then follow the tier; T2-T4 were EDITED from these draws by prepare-tiered.mjs (draw-tiered.sh).
+// A fresh redraw from this brief should take the walkway materials from prepare-tiered.mjs WALK into its corridor and stair paragraphs.
 // Stairs: foreground flights, one per storey link (pt 1856). The corridor, decorations, figures and land as E-0605 rounds 2-3's fixed text.
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 

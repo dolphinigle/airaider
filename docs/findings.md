@@ -456,6 +456,7 @@ Rules:
 - **Unstated geometry lets the image model choose: no room shape gave narrow rooms, unplaced facade features land on random bays, unstated storey counts drift (basements came out shallower)** (E-0603)
 - **In whole-base views of 40+ tiny chibi figures the image model draws some figures young, bare-chested or animal-headed unless each is ruled out by a named positive line (body build by people, faces human, shifts for captives); flags clustered in catgirls, slim elves, captive women and dragonkin women; a fixed figure line on adults alone did not hold** (E-0605)
 - **Iterating an accepted look one constraint at a time (wider rooms, wall colours, a composite, smaller figures) lowered the image quality each round; the first finished set, drawn with fewer constraints, looked best and was taken back** (E-0605)
+- **To change one part of an accepted picture, edit it with the picture attached on the Codex subscription, then merge: keep the original's pixels except where the edit changed them. The edit alone came back about 20% softer in the sky and land and redrew a face or two; the merge restored the original's sharpness with no visible seam** (E-0605)
 
 ## Open
 
