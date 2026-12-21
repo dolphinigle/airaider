@@ -63,7 +63,7 @@ Every room has its own window place and floor (pt 1876), and walkway decorations
 ### What the Hold pictures settle
 
 The rules are written out in [scene-art.md](scene-art.md#for-the-rooms-when-they-are-redone); in one line each:
-- **Layers, back to front:** room image, workers, room foreground, walkway with walkers, decorations, stairs, rail (pts 1822-1856, 1879: the rail in front of decorations and stairs).
+- **Layers, back to front:** room image, workers, room foreground, stairs, walkway with walkers, decorations, rail (pts 1822-1856, 1879, 1880).
 - **Depth:** background, worker slot, foregrounds, no deeper (pt 1871).
 - **Tiers:** facade, walkways, rails and stairs all follow the tier (pts 1838, 1865).
 - **A room shows only who the game puts there** (pt 1875); resting and leisure are posed in the unit's own sprite (pt 1873).

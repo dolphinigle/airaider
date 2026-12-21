@@ -6,7 +6,7 @@ s = open(page).read()
 tab = """  {
     id: 'detail-4', name: 'Detail 4: layering (mixed, T3)',
     pics: [
-      { f: 'L1', t: 'The Smithy taken apart', q: 'The accepted one-room Smithy (Detail 2) pulled apart into its eight layers, back (left) to front (right): ROOM, the room picture with its fixed furniture; WORKERS, each with his station inside his own sprite (bellows, anvil, grindstone; pt 1835); ROOM FOREGROUND, the loose pieces low at the floor\\'s front and hung from the ceiling; FACADE, the tier\\'s stone arch and piers (shared by every building at that tier, pt 1846); WALKWAY, with the walker on it; RAIL, the boot-high balustrade over the walker\\'s feet; DECORATIONS, the player\\'s placed pieces (data/decor.ts); STAIRS, a foreground flight, hidden by the Front setting (pt 1856). Not on this sheet: the land behind (three parallax layers, the sky in code, pt 1852). Corrected after (pt 1879): the rail is the front layer, in front of the decorations and stairs; this sheet has it behind them.' },
+      { f: 'L1', t: 'The Smithy taken apart', q: 'The accepted one-room Smithy (Detail 2) pulled apart into its eight layers, back (left) to front (right): ROOM, the room picture with its fixed furniture; WORKERS, each with his station inside his own sprite (bellows, anvil, grindstone; pt 1835); ROOM FOREGROUND, the loose pieces low at the floor\\'s front and hung from the ceiling; FACADE, the tier\\'s stone arch and piers (shared by every building at that tier, pt 1846); WALKWAY, with the walker on it; RAIL, the boot-high balustrade over the walker\\'s feet; DECORATIONS, the player\\'s placed pieces (data/decor.ts); STAIRS, a foreground flight, hidden by the Front setting (pt 1856). Not on this sheet: the land behind (three parallax layers, the sky in code, pt 1852). Corrected after (pts 1879, 1880): the stairs go behind the walkway and walkers, between the room foreground and the walkway, and the rail is the front layer, in front of the decorations; this sheet has the old order.' },
       { f: 'stacked', t: 'Stacked: the Smithy as it plays', q: 'The same pieces stacked back together: Detail 2 as accepted (pts 1871, 1872). It has no stair in front; a stair flight would stand in front of everything here.' },
     ],
     brief: ['Mixed company, T3, one at a time (pt 1868)', 'Layers back to front from scene-art.md: room, workers, room foreground, walkway with walkers, rail, decorations, stairs', 'Claude\\'s, to confirm: the facade (arch and piers) as its own layer between the room foreground and the walkway'],
@@ -32,7 +32,7 @@ tab5 = f"""  {{
     pics: [
 {pics}
     ],
-    brief: ['A full-size concept of each layer of the Smithy, one at a time (pt 1878)', 'Back to front: room image, workers, room foreground, facade, walkway with walkers, decorations, stairs, rail (pt 1879: the rail in front of decorations and stairs)'],
+    brief: ['A full-size concept of each layer of the Smithy, one at a time (pt 1878)', 'Back to front: room image, workers, room foreground, stairs, walkway with walkers, decorations, rail (pts 1879, 1880); the facade between room foreground and walkway is Claude\\'s reading'],
     ask: ['Is the room image detailed enough now?', 'Next: the room foreground, then the facade'],
   }},
 """
