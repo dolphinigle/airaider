@@ -62,7 +62,7 @@ describe.skipIf(!RAW)('E-0429 v76 prompts, word for word', () => {
   }
 });
 
-it('uses Shaded Mini F and shows a visible breath without a head turn in both layouts (pts 1802, 1805)', () => {
+it('uses Shaded Mini G and shows a visible breath without a head turn in both layouts (pts 1802, 1805, 1923)', () => {
   const guide = readFileSync(resolve('../docs/design/art.md'), 'utf8');
   for (const inset of [false, true]) {
     const sheet = sheetPrompt(drawn('veylan'), inset);
@@ -70,7 +70,7 @@ it('uses Shaded Mini F and shows a visible breath without a head turn in both la
     expect(styles).toHaveLength(1);
     expect(styles[0]).toContain('Super-deformed anime miniatures, 2.5 heads tall');
     expect(styles[0]).toContain('broad compact torsos and oversized hands and feet');
-    expect(styles[0]).toContain('rich cel shading with layered shadows');
+    expect(styles[0]).toContain('sharp controlled linework, clean digital colouring, hard-edged cel shadows');
     expect(guide).toContain('> ' + styles[0]!.slice('Style: '.length));
     const idle = sheet.match(/2 idle B\. (.*?) 3 leisure/)![1]!;
     expect(guide).toContain('> ' + idle);
@@ -78,7 +78,7 @@ it('uses Shaded Mini F and shows a visible breath without a head turn in both la
     expect(sheet).not.toMatch(/heaved up|angle any held gear up|flat cut-paper|clean flat color fills|Each A and B pair|adult proportions/);
     expect(sheet).toContain('clearly different leg outlines');
     expect(sheet).toContain('Ink and paint: strong solid near-black outlines, thickest around the outer silhouette. Opaque shapes.');
-    expect(sheet).not.toMatch(/3\.5 heads tall|glossy highlight/);
+    expect(sheet).not.toMatch(/3\.5 heads tall/);
   }
 });
 

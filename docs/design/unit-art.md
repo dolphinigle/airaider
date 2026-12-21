@@ -430,7 +430,7 @@ The four face lines are written with the poses, after the character table, from 
 
 ## 8. The sprite sheet
 
-- **Finish** follows [Shaded Mini F and the shared Idle B instruction](art.md#prompt-lines) (pts 1797, 1802, E-0586). Keep the sheet opaque on flat magenta with a bold near-black outline around every figure. Keep magenta off the character and put the Background line last (D-1245).
+- **Finish** follows [Shaded Mini G and the shared Idle B instruction](art.md#prompt-lines) (pts 1797, 1802, 1923, E-0586, E-0608). Keep the sheet opaque on flat magenta with a bold near-black outline around every figure. Keep magenta off the character and put the Background line last (D-1245).
 - **No drawn effects:** attacks are the pose and the weapon alone; the game adds effects (`NO_FX`; D-1245).
 - **14 frames:** idle A, idle B (visible breath, pt 1805), leisure, rest A, rest B | serious, hurt, victory, work A, work B | walk A (mid-stride), walk B (passing), wind-up, attack (the wide cell) (D-0565).
 - **Pose rules:** [E-0206 pose-writer-rules.md](../../experiments/E-0206-sprite-art-style-test-animatable-sprites-walk-frames-work-on/pose-writer-rules.md), read in full before writing or judging a pose. The core:
