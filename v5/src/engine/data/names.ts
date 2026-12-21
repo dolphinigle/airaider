@@ -3,6 +3,7 @@
 // names. Every number on a node is made by the engine (week/research.ts) from the tree and params, never written here. Drafts by
 // Claude for the designer to review in play.
 
+import { P } from '../params';
 import { ARSENAL_FREE, BATTLE_ITEMS, type BattleItemDef } from './battleItems';
 
 /** The Arsenal's upgrade lines (its card's special labels): each unlock's items and goods, read off battleItems.ts. */
@@ -35,6 +36,8 @@ export interface BuildingNames {
 }
 
 const s = (name: string, flavour: string): StepName => ({ name, flavour });
+/** D-1103 point 1790: the three Control buildings' escape upgrade reads the same. */
+const ESCAPE_LINE = `captives and thralls try to escape less often: ${P.threats.escapeLocks.addWeeks} more weeks between attempts (adds up over the three Control buildings)`;
 
 export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   // ---------------------------------------------------------------- Morale
@@ -113,18 +116,20 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     icon: '🔗', gold: 'Sharper Irons', role: 'Torturers (Intimidation) work here. Their work is Control, which holds the thralls\' Defiance down.', build: 'A cold room under the keep.', noun: 'tools',
     steps: [s('Dungeon', 'Chains on the walls.'), s('Inquisitory', 'Questions, and the means to ask them.'), s('Black Keep', 'Nobody speaks of it above ground.')],
     items: { 'Rawhide Whips': 'Rawhide Whips', Chains: 'Chains', 'Shock Collars': 'Shock Collars' },
-    specials: { 'Iron Locks': 'captives and thralls try to escape less often: at most once in 54 weeks instead of 36' }, // D-1103 point 1240
+    specials: { 'Iron Locks': ESCAPE_LINE }, // D-1103 points 1240, 1790
   },
   // D-1103 points 1784, 1786: the other two Control buildings (the steps' names Claude's)
   'Pillory Hall': {
     icon: '🔗', gold: 'Heavier Clubs', role: 'Punishers (Melee) work here. Their work is Control, which holds the thralls\' Defiance down.', build: 'One pillory and a stout club.', noun: 'tools',
     steps: [s('Punishment Hall', 'Pillories down both walls.'), s('Hall of Shame', 'Everyone walks past, so everyone learns.'), s('House of Correction', 'They come out very polite.')],
     items: {},
+    specials: { 'Leg Irons': ESCAPE_LINE },
   },
   Watchtower: {
     icon: '🔗', gold: 'Sharper Eyes', role: 'Overseers (Ranged) work here. Their work is Control, which holds the thralls\' Defiance down.', build: 'A ladder, a platform and a bow.', noun: 'gear',
     steps: [s('Guard Tower', 'Thick walls, narrow windows.'), s('Signal Tower', 'One flash and every guard comes running.'), s('Eagle Tower', 'Nothing in the yard moves unseen.')],
     items: {},
+    specials: { 'Night Patrols': ESCAPE_LINE },
   },
   'Thrall Mess': {
     icon: '🥣', gold: 'Fuller Troughs', role: 'Thralls eat here. What they eat is their Food Terror.', build: 'A trough and a ladle.', noun: 'rations',

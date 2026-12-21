@@ -257,10 +257,11 @@ export const P = {
     debtChance: 1 / 15,
     escapeWeeks: 3,          // point 487: the escape attempt's card is due in 2-3 weeks (Claude's pick 3)
     escapeGap: 36,           // D-1103 point 1089 (the designer: "prisoner escape attempt should be rarer, at most once per 36 weeks"): no escape drawn within this many weeks of the last
-    // D-1103 point 1240 (the designer: "add a torture chamber T3 upgrade that lowers the probability of thralls/captives secaping (i.e.,
-    // increase the time between them)"): Iron Locks, a T3 special of the Torture Chamber; while it runs the escape gap is x gapMult (36 -> 54 weeks; Claude's 1.5)
-    escapeLock: { building: 'Torture Chamber', label: 'Iron Locks', tier: 3, gapMult: 1.5 },
-    // the escape's weight is P.events.weights.bad.escape (the director's pool, point 487)
+    escapeChance: 1 / 24,    // point 487 ("1 every 24 weeks, can be less"): with the gap over, the chance a week on the threats' own clock (threats.ts weekThreat; D-1103 point 1790)
+    // D-1103 points 1240, 1790 (the designer: "each building should have a similar upgrade, each extending the gap between escapes by 12 weeks. so at
+    // max upgrades ites +36 weeks"): one T3 special in each Control building; each running adds addWeeks to escapeGap (36 -> 72 with all three)
+    escapeLocks: { tier: 3, addWeeks: 12, at: { 'Torture Chamber': 'Iron Locks', 'Pillory Hall': 'Leg Irons', Watchtower: 'Night Patrols' } as Record<string, string> },
+    // with the old director (P.events.list off) the escape's weight is P.events.weights.bad.escape (its pool, point 487)
   },
   // D-1127 (point 492): merc moments. A pair moment is D-1123's interaction (relations); one a week is the paper's moment of the week.
   // Solo moments: "1 in 3 a week, a merc not again within 6 weeks, ±3 Morale" (the moodlets in P.moodlets.kinds)

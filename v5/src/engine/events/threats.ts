@@ -4,7 +4,7 @@
 // Threats (points 481-487): an extra card on the board, one per live threat (quest/board makeThreatQuest), answering it is the week's one
 // send, one try, a deadline (its card's `stands`), a consequence printed on the card that lands when it is left by the deadline or lost.
 // Three sources: the bandits' raid clock (D-1153: while the Prestige held reaches P.threats.raidFromHeld, or a faction's favour is below 0; every 15-21 weeks, point 1257), a faction in debt (1 in 18 a week), the escape
-// attempt (the director's bad pool, while captives or thralls are held). `threatStart` deals the cards at the week's start, after the
+// attempt (D-1103 point 1790: on this clock too, while captives or thralls are held; with the old director, its bad pool). `threatStart` deals the cards at the week's start, after the
 // board, on its own dice stream (the seed and the week), so no other system's rolls move; `eventsWeek` lands what is due as the week
 // resolves (before Morale is set, so the moodlets count this week): the threats' consequences, the mood events' moodlets, a solo moment
 // and the paper's moment of the week (its line written ahead by the AI, a template with the AI off).
@@ -19,6 +19,7 @@ import { FACTIONS, factionsInDebt, favour, originOf } from '../factions';
 import { runningRelations, shapeName } from '../factions/relations';
 import { makeThreatQuest, questDir, questLocation, questValue } from '../quest/board';
 import { breakOut, escapeUnit } from '../roster';
+import { ESCAPE_NODE, activeNodes } from '../base';
 import { dropMoodlet, giveMoodlet } from '../relations/moodlets';
 import { familyOf, genderOf, kinName, kinTie, raceOf } from '../relations/kin';
 import { isCouple, pairOf } from '../relations';
@@ -70,14 +71,26 @@ function threatText(s: GameState, q: Quest): { title: string; hook: string } {
 
 /** The raid clock runs: the held read is rungsReached's (base/ladder.ts: the company's capacity with everyone home). */
 const raidsOn = (s: GameState): boolean => Math.max(s.base.prestige.held, s.base.prestige.homeHeld ?? 0) >= P.threats.raidFromHeld || FACTIONS.some(f => favour(s, f.id) < 0);
+/** D-1103 points 1089, 1240, 1790: the weeks between escapes: P.threats.escapeGap, plus escapeLocks.addWeeks for each Control building whose own
+ *  upgrade runs (Iron Locks, Leg Irons, Night Patrols). */
+export function escapeGapNow(s: GameState): number {
+  const L = P.threats.escapeLocks, on = Object.keys(L.at).filter(n => { const b = s.base.buildings[n]; return !!b && !!activeNodes(s, b)[ESCAPE_NODE]; });
+  return P.threats.escapeGap + L.addWeeks * on.length;
+}
+/** The gap since the last escape is over. */
+export const escapeGapOver = (s: GameState, week = s.week): boolean => week - (s.events.escapeLast ?? -Infinity) >= escapeGapNow(s);
+/** An escape may come this week on the threats' clock: the random events have started (P.events.fromTier), someone is held, the gap is over. */
+const escapeOpen = (s: GameState): boolean => P.events.list && s.events.tiersDone >= P.events.fromTier && (s.roster.pens?.length ?? 0) + s.roster.thralls.length > 0 && escapeGapOver(s);
+
 /** D-1103 point 1637 (the designer: "raider at the gate is an EVENT so it should occupty the weekly event slot too"): the raid or the debt
  *  collectors that take this week's one event slot, or null. A raid due in a week a must-happen event has, or the week after a long event,
- *  waits for the next free week; the list's roll gives way to it (director.ts drawEvents asks first; the same dice, so the same answer). */
-export function weekThreat(s: GameState, rng = seedRng(hash(`${s.seed}:threats:${s.week}`))): { kind: 'raid' } | { kind: 'debt'; faction: string } | null {
+ *  waits for the next free week; point 1790: an escape takes the slot the same way, when no raid or debt does; the list's roll gives way to it (director.ts drawEvents asks first; the same dice, so the same answer). */
+export function weekThreat(s: GameState, rng = seedRng(hash(`${s.seed}:threats:${s.week}`))): { kind: 'raid' } | { kind: 'debt'; faction: string } | { kind: 'escape' } | null {
   const st = s.events;
   if (longBefore(s) || (st.log ?? []).some(e => e.week === s.week && e.start && e.poster === 'milestone')) return null;
   if (raidsOn(s) && s.week >= (st.raidNext ?? s.week)) return { kind: 'raid' };
   for (const f of factionsInDebt(s)) if (!s.quest.board.some(q => q.threat?.kind === 'debt' && q.threat.faction === f.id) && chance(rng, P.threats.debtChance)) return { kind: 'debt', faction: f.id };
+  if (escapeOpen(s) && chance(rng, P.threats.escapeChance)) return { kind: 'escape' };
   return null;
 }
 
@@ -96,10 +109,10 @@ export function threatStart(s: GameState, ev: GameEvent[]): void {
   delete st.raidedDue;
   if (raidsOn(s) && st.raidNext == null) st.raidNext = w;
   const own = weekThreat(s, s.rng);
-  if (own) specs.push({ kind: own.kind, due: due(T.raidWeeks), ...(own.kind === 'raid' ? { raiders: raidersFor(s) } : { faction: own.faction }) });
+  if (own && own.kind !== 'escape') specs.push({ kind: own.kind, due: due(T.raidWeeks), ...(own.kind === 'raid' ? { raiders: raidersFor(s) } : { faction: own.faction }) });
   if (own?.kind === 'raid') st.raidNext = w + int(s.rng, T.raidEvery[0]!, T.raidEvery[1]!);
-  const escaped = st.active.some(a => a.id === ESCAPE), held = [...(s.roster.pens ?? []), ...s.roster.thralls];
-  if (escaped && held.length) { const u = pick(s.rng, held); specs.push({ kind: 'escape', due: due(T.escapeWeeks), unit: u.id, name: u.name }); breakOut(s, u.id); } // point 1080
+  const escaped = own?.kind === 'escape' || st.active.some(a => a.id === ESCAPE), held = [...(s.roster.pens ?? []), ...s.roster.thralls];
+  if (escaped && held.length) { const u = pick(s.rng, held); specs.push({ kind: 'escape', due: due(T.escapeWeeks), unit: u.id, name: u.name }); breakOut(s, u.id); st.escapeLast = w; } // point 1080
   for (const t of specs) {
     const q = makeThreatQuest(s, t);
     Object.assign(q, threatText(s, q));
@@ -111,12 +124,16 @@ export function threatStart(s: GameState, ev: GameEvent[]): void {
   s.rng = main;
 }
 
-/** A threat's headline (the card is its announcement); the escape's headline is the director's, given its card here. */
+/** A threat's headline (the card is its announcement); the escape's is posted here too, or is the old director's, given its card. */
 function announce(s: GameState, q: Quest, ev: GameEvent[]): void {
   const t = q.threat!, stakes = threatStakes(s, q);
   if (t.kind === 'escape') {
-    const e = (s.events.log ?? []).find(x => x.id === ESCAPE && x.paper === s.week);
-    if (e) { e.deals = [q.id]; e.gave = `${t.name} broke out: the card "${q.title}" is on the board, ${stakes}.`; }
+    const d = EVENT_BY_ID[ESCAPE]!, who = [...(s.roster.pens ?? []), ...s.roster.thralls].find(x => x.id === t.unit);
+    const e = (s.events.log ?? []).find(x => x.id === ESCAPE && x.paper === s.week)
+      ?? postEvent(s, { id: ESCAPE, poster: 'threats', class: d.class, star: d.star, title: d.title, line: d.flavor ?? '', good: false, start: true,
+        pic: `MT-187-t${who && genderOf(who) === 'woman' ? 2 : 1}` }, ev); // the list's The Gate Left Open, a pen left open
+    e.deals = [q.id];
+    e.gave = `${t.name} broke out: the card "${q.title}" is on the board, ${stakes}.`;
     return;
   }
   const f = t.faction ? FACTION[t.faction] : undefined, P_ = t.kind === 'raid' ? POSTS.raid : POSTS.debt;

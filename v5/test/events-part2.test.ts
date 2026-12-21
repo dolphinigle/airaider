@@ -193,7 +193,7 @@ describe('D-1103 point 1089: at most one escape in 36 weeks', () => {
     const s = newGame({ seed: 4 }), d = EVENT_BY_ID[ESCAPE]!;
     s.roster.pens = [{ ...s.roster.mercs[2]!, id: 'c9', captive: true } as Merc];
     expect(P.threats.escapeGap).toBe(36);
-    s.week = 50; s.events.log = [{ id: ESCAPE, week: 20, paper: 20, poster: 'director', class: 'headline', star: 3, title: d.title, line: '', good: false, start: true }];
+s.week = 50; s.events.escapeLast = 20;
     expect(fit(s, d)).toBe(0);        // 30 weeks since
     s.week = 56; expect(fit(s, d)).toBe(1); // 36 weeks since
   });

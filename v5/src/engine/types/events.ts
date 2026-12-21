@@ -49,6 +49,7 @@ export interface EventsState {
   drawn?: number;          // D-1126: the last week the director has drawn
   conds?: Condition[];     // D-1126: the conditions other systems spawned (spawnCondition)
   log?: PostedEvent[];     // D-1126: the events posted (the paper's; trimmed to P.events.keepWeeks)
+  escapeLast?: number;     // D-1103 points 1089, 1790: the week the last escape was dealt (the log keeps only P.events.keepWeeks, too short for the gap)
   raidNext?: number;       // D-1127: the bandits' raid clock, the week of the next raid (set once raids first run: the Prestige held at P.threats.raidFromHeld or a faction below 0 favour, D-1153)
   raidedDue?: { kind: 'raid' | 'debt'; raiders?: string; faction?: string; take: number; lost: boolean; card: string; pic?: string }[]; // the designer 2026-12-17: a raid left or lost lands as next week's event
   listDue?: { id: string; week: number; b: { A?: string; B?: string; faction?: string; other?: string } }; // D-1103 point 1549: the list event dealt this week, its rows still to apply when the week opens
