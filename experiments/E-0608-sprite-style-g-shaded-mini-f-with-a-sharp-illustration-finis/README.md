@@ -1,0 +1,37 @@
+---
+id: E-0608
+title: Sprite style G: Shaded Mini F with a sharp illustration finish, toward the round 1 quest orc
+date: 2026-12-22
+status: running
+type: lab
+question: Does swapping only Shaded Mini F's finish line for the illustration finish bring the sprite sheets close to the round 1 quest orc (clean, sharp, a big enough head)?
+verdict:
+decisions: [D-1103]
+commit:
+---
+
+## Question
+
+Pt 1921: the designer likes the round 1 quest orc (E-0607 `raw/pics/Q1.png`, `Q2.png`) as a sprite look: "clean, sharp, but with big enough head". Is it possible at sprite resolution? The orc was drawn about 440 px tall; an approved F sheet's figure is about 330 px in the sheet (290-450 px after the cutter), and both show smaller in play, so resolution is no limit. The orc's figure line was F's own, but the scene's illustration finish sat over it; F's finish asks for "rounded forms, rich cel shading with layered shadows, warm midtones".
+
+## Setup
+
+Art.md's style comparison (one change, same subjects): three of E-0586's approved sheets (03F elf pixie-caller, 04F Nordic axe smith, 07F wedding-dress maker) redrawn with the same template and splashes (`raw/inputs/`, hashes equal to E-0586's sources) and the same prompt, only the finish line swapped:
+- F: "Bold dark outlines, rounded forms, rich cel shading with layered shadows, warm midtones and bright highlights. Vibrant colors."
+- G: "Japanese mobile RPG anime art: bold dark outlines, sharp controlled linework, clean digital colouring, hard-edged cel shadows and small hard-edged glossy highlights. Vibrant colors."
+One zero-context reader before drawing (it found "glossy highlights" against the prompt's "no painted light": made "small hard-edged"; "smooth" made "clean"). `draw-sheet.sh` (E-0606's draw.sh at 1280 × 1008), `cut.sh` (E-0586's, the game cutter), `page.py`.
+
+## Result
+
+Page: [Sprite style trial](https://claude.ai/artifact/1wmV2rqZ4LEhVNnpGCQBq7): the target orc, each unit's F and G sheets side by side, and play-size strips (idle, walk, wind-up, attack at 200 px).
+
+- **Draws:** 72-77 s each, 1413 × 1113 like F's; the game cutter passes 14 of 14 frames on all three (the outer cyan border flag as on some F sheets; 03G work frames 85-89% of the idle's size, 04G idle B 111%).
+- **Haiku sheet read:** same character, outfit and size across frames; adults (the smith and dressmaker clearly; the elf adult in most frames, a few seated, smiling ones could read younger, as the chibi head allows); thick clean even outlines, two-three flat cel tones, glossy highlights on hair, cloth and metal. Faults: small red specks by the elf's raised arm (row 2), a small pink glow and a gold coin in the air on the smith's top row, an odd seat mound; the dressmaker's attack arm stretched long, an awkward hand in row 2.
+
+## Verdict
+
+Shown to the designer; waiting.
+
+## Next
+
+The designer's read. If G is taken, art.md's sprite block and `v5/src/unitart/sprite-prompt.json` change, then the quest concepts (E-0607) are redrawn with it.
