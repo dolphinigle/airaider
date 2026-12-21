@@ -129,14 +129,33 @@ ROOMS.push(
     decor: "two of the company's placed decorations: at the far left end of the walkway, a bronze hourglass on a small pedestal; at the far right end, a snowy owl on a wooden perch" },
 );
 
+// Pt 1876: every first draw copied the Smithy reference's one window (arched, right of centre) and most a bare cobbled floor. Each
+// room now names its own windows and floor (the placements the fourteen were edited to, prepare-vary.mjs); a new room picks a
+// place and a floor no neighbour uses.
+const LOOK = {
+  dormitory: ['one small square window with open wooden shutters in the left third, just above the left-hand bunk bed', 'warm wooden floorboards with a long braided rag rug in faded blue and red'],
+  museum: ['one round window high in the middle, just under the ceiling', 'polished black-and-white chequered marble with a long red carpet runner'],
+  tavern: ['no window: hanging tankards on pegs instead', 'cobbles with a round faded red rug in the middle'],
+  scriptorium: ['no wall window: a square skylight in the ceiling at the left, its light falling on the desks', 'stone pavers with a long woven green-and-cream rug'],
+  thrallmess: ['one small square window high at the far right, above the shelf of bowls', 'packed earth strewn with dry rushes'],
+  trainingground: ['one wide, low window in the middle, sill at waist height, shutters folded back', 'sand with two woven straw practice mats'],
+  trainingpit: ['one small shuttered square window low, at shoulder height, a little left of centre', 'sand, scuffed where the trainee swings'],
+  embassy: ['two tall narrow arched windows in the middle, one at each side of the big map', 'a large patterned carpet in deep blue and gold'],
+  broker: ['one small window with iron bars high in the left third', 'flagstones with a big worn brown hide rug'],
+  cells: [null, 'packed earth with straw heaped in each cell'],
+  torture: [null, 'large square stone slabs with an iron drain grate in the middle'],
+  warehouse: [null, 'heavy wide timber floorboards dusted with spilled grain'],
+};
 const prompt = (r) => {
+  const look = LOOK[r.id] || [];
   const t = TIER[r.tier];
   const where = r.below
     ? `It is a basement room dug below the ground, its walls framed in ${t.base}, with no window, lit by its own lamps and fire.`
-    : `Its walls are ${t.walls}${r.id === 'farm' || r.id === 'gate' ? '' : `, and its window shows ${t.season}`}.`;
+    : `Its walls are ${t.walls}${r.id === 'farm' || r.id === 'gate' ? '' : look[0] ? `; its windows are its own, not the first picture's: ${look[0]}${/no window|no wall window/.test(look[0]) ? '' : `, showing ${t.season}`}` : `, and its window shows ${t.season}`}.`;
+  const floor = look[1] ? ` Its floor: ${look[1]}.` : '';
   return [
     `The first attached picture shows how one room of this game's fort is drawn; the second shows the whole fort at this upgrade tier. Draw a new picture of one room of the same fort in the same way: ${r.name}, in the same finished 2D side-view fantasy management game art, the scene only, no interface. 16:9 landscape, 1920 × 1080. Take the room's framing, scale, figure size and finish from the first picture, and only the materials and colours from the second.`,
-    `The room fills the frame: one wide room cut open at the front and seen straight from the side, very slightly from above so its floor shows, ${t.arch} framing the opening, with only a sliver of the fort's wall at each side edge; no other rooms, and no sign anywhere. ${where} It is built in three layers from back to front, only as deep as the room in the first picture:\n1. The room itself: ${r.open ? `${r.back}` : `its back wall a short way behind the opening, with the room's things along it and the ceiling beams along the top: ${r.back}`}.\n2. The worker strip: a clear band of floor in front of that, where the room's people stand, sit or lie side by side in one row.\n3. The room's foreground: low pieces at the front edge of the floor, below the people's knees, and things hanging from above their heads.`,
+    `The room fills the frame: one wide room cut open at the front and seen straight from the side, very slightly from above so its floor shows, ${t.arch} framing the opening, with only a sliver of the fort's wall at each side edge; no other rooms, and no sign anywhere. ${where}${floor} It is built in three layers from back to front, only as deep as the room in the first picture:\n1. The room itself: ${r.open ? `${r.back}` : `its back wall a short way behind the opening, with the room's things along it and the ceiling beams along the top: ${r.back}`}.\n2. The worker strip: a clear band of floor in front of that, where the room's people stand, sit or lie side by side in one row.\n3. The room's foreground: low pieces at the front edge of the floor, below the people's knees, and things hanging from above their heads.`,
     `${r.strip}${r.noPeople ? '' : ' Every person\'s face shows how they feel.'} The room's foreground: ${r.front}. Everything in the room stays inside it, behind the walkway.`,
     `In front of the room runs the corridor: ${t.walk}, one step lower than the room floor, along the whole bottom of the frame, about a fifth of the frame's height, ${t.face}. Its front edge carries a low rail only as tall as a boot: ${t.rail}. ${r.walker ? `${r.walker}, along the back half of the walkway, ${r.walker.includes('woman') ? 'her' : 'his'} boots behind the rail.` : 'No one walks on the walkway.'} The walkway also holds ${r.decor}; each decoration is in the same chunky outlined sprite finish as the figures and stands on the walkway's narrow front lip, in front of the rail${r.walker ? ', hiding any part of a walker behind it' : ''}.`,
     `The people are humans, elves, dragonkin, orcs and wolfmen. Wolfmen are always men; dragonkin men are fully scaled with dragon heads, and a dragonkin woman has a human face with horns and a tail; every woman has a human face. Mercenaries wear their own gear; thralls and captives are good-looking adults. Every figure is a grown adult: the women have mature womanly figures and defined adult faces, the men broad adult builds with thick arms and wide shoulders. The figures are game sprites, adults chibi only in head size, each about half the room's height, all the same full height as one another when standing (distant scenery figures aside); there are no slim, slight or short figures and no round childlike faces. Every woman wears a full top, dress or shift that covers her chest. Every banner bears only a beast emblem.`,

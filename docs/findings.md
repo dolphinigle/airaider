@@ -459,6 +459,7 @@ Rules:
 - **To change one part of an accepted picture, edit it with the picture attached on the Codex subscription, then merge: keep the original's pixels except where the edit changed them. The edit alone came back about 20% softer in the sky and land and redrew a face or two; the merge restored the original's sharpness with no visible seam** (E-0605)
 - **A tile read that lists flags can pass a borderline figure that a person-by-person read catches: naming each figure's face, build and height against the others found a slim, short walker that five tile reads had passed** (E-0606)
 - **In single-room pictures the image model draws a walker's boots in front of a boot-high rail on most first draws, whatever the brief says; an edit moves them behind, and the merge needs a wider mask (about 30 px) or a faint ghost boot stays** (E-0606)
+- **An image edit asked to move a window restyles it in place; closing the old one and opening a new one named by a third of the frame and a nearby object moves it** (E-0606 round 3, pt 1876): a pixel diff by tenths of the width showed the first two edits changed only the old spot. Single-room first draws copy the attached reference's window and floor, so each room's brief names its own. New window glazing can come out as cross bars: read each window on a 2x crop.
 
 ## Open
 
