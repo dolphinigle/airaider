@@ -104,4 +104,4 @@ Blind Haiku read (X and Y, not told which was lean): **L3 8/10, L4 6/10.** L3 ke
 
 ## Next
 
-Detail 3 accepted (pt 1877). Detail 5, one concept per layer (pt 1878): the room image shown; next the room foreground, then the facade and the rest, one at a time. Then the work sprites.
+Detail 3 accepted (pt 1877). The room image with particles (L3) accepted (pt 1886). Next: the layering sheet redrawn (pt 1886: the order of pts 1879-1880, the L3 room image), then the other layers full size one at a time (room foreground, facade), then the work sprites.

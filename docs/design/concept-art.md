@@ -12,6 +12,7 @@ This page lists and points. The rules that the pictures settle live in one home 
 | The Hold, 2 × 3 zoom: three bays by two storeys, mixed company, T3 | `hold/detail-1-zoom-2x3-mixed-T3.jpg` | pts 1869-1871 | [E-0606](../../experiments/E-0606-hold-detail-concepts-for-the-mixed-company-a-2x3-zoom-one-ro/README.md) detail 1 | Detail 1 |
 | One room: the Smithy, mixed company, T3 | `hold/detail-2-smithy-mixed-T3.jpg` | pts 1871, 1872 | E-0606 detail 2 | Detail 2 |
 | Fourteen single rooms, mixed company, T1 to T4 | `hold/rooms/<room>-T<n>.jpg` (14) | pts 1873, 1875, 1876, 1877 | E-0606 detail 3 | Detail 3 |
+| The room image alone: the Smithy's empty room with its particle effects, mixed company, T3 | `hold/detail-5-room-image-smithy-mixed-T3.jpg` | pt 1886 | E-0606 detail 5 (L3) | Detail 5 |
 | A quest from first steps to homecoming: The Sky Isles | `quest/sky-isles-A..G-*.jpg` (7) | pt 1829 | [E-0601](../../experiments/E-0601-quest-concept-art-from-the-first-steps-to-the-boss-and-back/README.md) | the [Sky Isles page](https://chatgpt.com/space/page_178235cf0b588191aea8365cabefa4b3) |
 
 The Hold pictures are also on the [Base screen concept art](https://claude.ai/artifact/7wM1UY2H9woDuXdiMBt5d7) page, one tab per set.
@@ -38,6 +39,10 @@ Three bays by two storeys of the mixed company's T3 fort: upper Kitchen, Smithy,
 ### One room: the Smithy (1)
 
 The Smithy alone in its layers: forge, racks and a window along the back wall; three workers at their own stations (a human thrall at the bellows, a dragonkin merc at the anvil, an orc thrall at the grindstone); low pieces at the floor's front and chains and a lantern hung above; the stone walkway one step lower with a boot-high balustrade, a walker, and a potted palm on the walkway overlapping her (the decoration layer, pt 1872).
+
+### The room image (1)
+
+The Smithy's back layer alone, the room image every other layer stacks on (pt 1878): forge, tool wall, a window over the workbench, a water trough and shelves along the back wall, the open floor in the bottom quarter, nothing of the later layers; its particle effects painted in (sparks, smoke from the hood, steam off the trough, motes in the window light; pt 1881). Drawn from a prompt naming every item and effect; the lean version lost the layer's limits (E-0606).
 
 ### Fourteen rooms (14)
 
@@ -83,7 +88,7 @@ One squad through seven paintings, from travel to homecoming: A chain bridge, B 
 ## 5. Next
 
 In order, for the mixed company, one picture at a time, each shown to the designer before the next (pt 1868):
-1. **The layers:** one room taken apart into its layers (the sheet, E-0606 detail 4), then a full-size concept picture of each layer, the room image first and richly detailed (pt 1878).
+1. **The layers:** the room image is accepted (pt 1886); next the layering sheet redrawn with the corrected order (pts 1879, 1880) and that room image, then a full-size concept of each further layer (room foreground, facade, ...; pt 1878).
 2. **The work sprites:** the workers' looping work poses with their station inside the sprite (pt 1835).
 
 Then pt 1847's camp-work redo, which waits for the work-sprite concept.
