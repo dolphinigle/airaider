@@ -1,7 +1,7 @@
 // Unknowns (D-0291, D-0304, D-0320, D-0466, D-0467; ui-language.md): a shelf of standing ticket cards (kind icon, star row, lean
 // chips, ✨ for a rare one, the '#n' corner; value and origin in the tip) with Open (its `rv`) and one '✨ Open all (n)' (`rvall`); then the recruit coach: a card per Stranger just met (splash, name,
 // star row, skill and who-they-are icons, battle ability icons, the five attributes as icon numbers, the leans with ✓/✗) with Hire
-// 🪙wage/wk and Let go, or Keep in pen and Let go for a captive; a blocked Hire shows '🛏 No room' with housingFull in its tip.
+// 🪙wage/wk and Dismiss, or Keep in pen and Let go for a captive (D-1103 point 1884); a blocked Hire shows '🛏 No room' with housingFull in its tip.
 // Nothing sells here (D-1103 point 1684).
 
 import type { Choice, GameState, Merc, Ticket } from '../../engine/types';
@@ -95,7 +95,7 @@ function MetCard({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProp
           {m.captive && <ChoiceBtn c={keep} send={send} kind="go big" why={pen}>Keep in pen</ChoiceBtn>}
           {m.captive && !keep && <span data-testid="no-pen"><Chip icon="⛓" text="No pen" tone="bad" tip={['No pen', pen]} /></span>}
           {m.captive && !keep && byId(cs, 'topen') && <span data-testid="to-pen"><ChoiceBtn c={byId(cs, 'topen')} send={send} kind="big">⛓ More pens ▸</ChoiceBtn></span>}
-          <ChoiceBtn c={pass} send={send} kind="big">Let go</ChoiceBtn>
+          <ChoiceBtn c={pass} send={send} kind="big">{m.captive ? 'Let go' : 'Dismiss'}</ChoiceBtn>
         </div>
       </div>
     </div>

@@ -1281,7 +1281,7 @@ export function rosterChoices(s: GameState): Choice[] {
       // D-0428: a captive Stranger is kept into a free pen (free stock); full pens: sell one or pass (pensFull says so)
       if (m.captive && freePens(s) > 0) out.push({ id: `keep${n}`, label: `Keep ${who} in the pens (${s.roster.pens.length + 1}/${penCapOf(s)}; worth ${captivePrice(m)}g once the Broker's Hall trains it)`, group: 'met', cmd: { t: 'keep', unit: m.id }, preview: { price: captivePrice(m), pens: s.roster.pens.length + 1 } });
       // D-1103 point 1684: a Stranger never sells (point 756's Sell went): it is kept, hired or let go
-      out.push({ id: `pass${n}`, label: `Let ${m.name} go`, group: 'met', cmd: { t: 'pass', unit: m.id } });
+      out.push({ id: `pass${n}`, label: m.captive ? `Let ${m.name} go` : `Dismiss ${m.name}`, group: 'met', cmd: { t: 'pass', unit: m.id } }); // D-1103 point 1884: a captive is let go, a recruit dismissed
     });
     // D-0595 (designer: "a button that leads directly to buying new room (its a link, not buy from there)"): a Stranger waits with
     // no room (no pen): a link to where one is bought. Plan only: the Reward screen has no base to open
