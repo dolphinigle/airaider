@@ -15,6 +15,13 @@ ORC = """
   <img class="play" src="img/orcG-play.jpg" alt="Orc pirate captain at play size" loading="lazy"></figure>
  <figure><figcaption><b>His splash</b> (input 2) and the target orc</figcaption><div class="two"><img src="img/orc-splash.jpg" alt="His splash"><img src="img/orc-target.jpg" alt="The target orc"></div></figure>
 </div></section>"""
+
+ORCT = """
+<section class="unit"><h2>An orc made like the target: sprite beside the target</h2>
+<p class="dim">Style G (now the sprite style). The sheet drawn with the round 1 quest orc himself as the character reference. Left in the strip: the target, cropped from the painting; right: three of the new sprite's frames (idle, serious, wind-up) at the same height.</p>
+<figure><figcaption><b>Target</b> · then the new sprite</figcaption><button class="z" data-src="img/orcT-vs-target.jpg"><img src="img/orcT-vs-target.jpg" alt="Target orc beside the new sprite frames"></button></figure>
+<figure style="margin-top:14px"><figcaption><b>The full sheet</b> · 14 frames</figcaption><button class="z" data-src="img/orcT.jpg"><img src="img/orcT.jpg" alt="The new orc's sprite sheet" loading="lazy"></button></figure>
+</section>"""
 units = ''.join(f"""
 <section class="unit"><h2>{name}</h2>
 <div class="pair">
@@ -55,7 +62,7 @@ figcaption{{margin:0 0 8px}} figcaption b{{color:var(--gold)}}
 ul{{padding-left:20px}} li{{margin:4px 0}}
 @media(max-width:700px){{.top,.pair{{grid-template-columns:minmax(0,1fr)}}}}
 </style></head><body><main>
-<h1>Sprite style trial: toward the round 1 orc</h1>
+<h1>Sprite style trial: toward the round 1 orc</h1>\n<p><b>Style G is now the sprite style</b> (D-1103 point 1923).</p>
 <p class="dim">Three of the accepted sprite sheets drawn again with one line of the prompt changed: the finish. Same template, same splashes, same poses. Left: the accepted Shaded Mini F. Right: the new style G. Each sheet's strip below it shows four frames at play size (200 px tall). Click a sheet to see it full size.</p>
 <div class="top">
  <figure><figcaption><b>The target</b> · the orc from the quest concepts, round 1</figcaption><img src="img/orc-target.jpg" alt="The round 1 quest orc"></figure>
@@ -65,6 +72,7 @@ ul{{padding-left:20px}} li{{margin:4px 0}}
   <div class="dim">Kept word for word: the proportions line (super-deformed, 2.5 heads tall, mature faces, broad torsos, big hands and feet), the ink line, the template, the splashes and every pose.</div>
  </div>
 </div>
+{ORCT}
 {ORC}
 {units}
 <section class="lines"><h2>What to judge</h2><ul>

@@ -34,9 +34,15 @@ Page: [Sprite style trial](https://claude.ai/artifact/1wmV2rqZ4LEhVNnpGCQBq7): t
 
 The designer: G is better; try an orc merc. The orc pirate captain (E-0564 orc men, `dual-wield-2`, the demo20 splash cut at its cyan line to `raw/inputs/splash-orc.png`), `prompts/orcG.txt`: 04G's prompt with his identity line and his own 14 poses (work: his Salon job, pouring and toasting wine at a knee-high table). One reader before drawing: the prompt's "no furniture" against the work table (now named as the only furniture), "sleeves streaming" against no motion lines, crossed-blade risks (both cutlasses held parallel or tucked through the belt in every frame). Drawn in 344 s; the game cutter passes 14 of 14 with no flags at all. Haiku: the splash's character in every frame (tusks and beard faint at sprite size), an adult in every frame, no X of the blades, no effects, text or fringe; style 6/10 against the target orc (the target's outline finer, its shading more painted); it scored the sheet 5/10 for the seated and wide attack frames' sizes, which are by design (the cutter's size check passed). Page section "An orc merc in style G".
 
+### G accepted; an orc made like the target (pt 1923)
+
+The designer: "ok G looks good. pls save and record, then try to make an orc similar to the target orc", "compare the SPRITE not splash". **Saved:** Shaded Mini G is the sprite style (commit d3cee854f, made in a code checkout: `v5/src/unitart/sprite-prompt.json`'s rendering, art.md's sprite block and the pages that named F, `test/unitart/parity.test.ts` updated: its guard against "glossy highlight", from the Chunky Mini era, narrowed to "3.5 heads tall"; tsc clean, 40 of 40 unitart tests).
+
+**The orc:** `prompts/orcT.txt`, the orc pirate's prompt with the target orc himself as input 2 (`raw/inputs/target-orc.png`, the crop from E-0607 Q1) and his own poses (a two-handed axe with a one-sided blade, held at a slant wherever it stands up, so no cross; work: splitting logs at a chopping stump). One reader before drawing. Drawn in 88 s; the cutter passes 14 of 14 (flags: the outer cyan border, celebrate 111% and work 117% of the idle's size). Haiku with exact paths only: the same character as the target (skin, hair, tusks, fur mantle, ring mail, red sash, the axe); an adult in every frame; no cross, text or fringe; style 6/10 against the target: the sprite's head bigger, its outline heavier, its cel shading hard where the target's is softer and more painted; the crouched rest frames read swollen. Page section "An orc made like the target", [samples/orcT-vs-target.jpg](samples/orcT-vs-target.jpg).
+
 ## Verdict
 
-Shown to the designer; waiting.
+G accepted as the sprite style (pt 1923). The orc made like the target is shown to the designer.
 
 ## Next
 
