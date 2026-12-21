@@ -30,6 +30,15 @@ Page: [Quest concept art](https://claude.ai/artifact/5Wi1xdTFkGcrPEXomZgMrp), ta
 - **Haiku reads:** Q1 7/10, Q2 6/10; no crosses, no text. The catfolk archer read young in both (round face, small frame): redrawn by an edit (Q1e, Q2e; the battle's arrow streak also tied to her bow), merged back by `merge.py` (8% and 11% of the frame). Then the priestess read borderline in both and the battle's 8-point charm could read as a cross: redrawn by Q1f, Q2f (late thirties, as tall as the archer, a sunflower-rayed disc), merged (9%, 6%).
 - **Final reads:** every figure an adult in both; no crosses, text or seams. Q1 7/10 (the orc's feet a little high); Q2 6/10 (the axe arc, the arrow streak and the gold glow compete).
 
+### Round 2: redone in one style (pt 1919)
+
+The designer saw a style whiplash between the orc and the two women (they had been redrawn by edits merged into the first draws) and asked for a full redo; fights attack one at a time; and what sprite animation a curio check should use. Redrawn from scratch, no edits: `prompts/Q3.txt` (curio, the priestess in the proposed check pose: front foot forward, palm on the barricade's first shield, the charm raised), `prompts/Q4.txt` and then `Q5.txt` (the orc's attack alone, everyone else waiting). The adult reads went into the prompt (the women in their thirties, mature faces, standing to the orc's chin; the readers showed "a head shorter" at 2.5 heads would make them 60% of his height), with one identical sprite style named for every figure.
+
+- **Q3** [curio-2](samples/curio-2.jpg): one style across the three; all adult; the pose reads as her acting on the barricade; no crosses or text; Haiku 7/10.
+- **Q4**: the skeletons in finer, anatomical linework (a second whiplash) and the skeleton archer aiming; redrawn whole as **Q5** [battle-2](samples/battle-2.jpg) with the skeletons as thick rounded cartoon bones by the same hand and every waiting fighter's weapon down: one painter's hand, the orc the only attacker, the women at rest, the skeleton archer's bow at chest height with no arrow showing; crops read no crosses or text; Haiku 7/10.
+
+Page tab "Round 2: redone in one style".
+
 ## Verdict
 
 Shown to the designer; waiting for the verdict.
