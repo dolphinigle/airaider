@@ -272,6 +272,22 @@ const ROUNDS = [
     brief: ['Mixed company, T3, one at a time (pt 1868)', 'A room is drawn for three workers, each at their own station (pt 1835); its work place plain (pt 1869); background, worker slot, foregrounds (pt 1871)', 'Back to front: room, workers, room foreground, walkway, walker, balustrade, decoration (scene-art.md)'],
     ask: ['Does one room read right now: the three layers, the stations, the walkway and balustrade height?', 'Next, once this is right: the layering sheet'],
   },
+  {
+    id: 'detail-3', name: 'Detail 3: more rooms (mixed, T1 to T4)',
+    pics: [
+      { f: 'dormitory', t: 'Dormitory (T2, morale)', q: 'T2 timber and plaster, summer. The maid (a dragonkin woman) shakes out a blanket; two mercs rest on their own bedrolls and packs, posed in their own sprites, the bunks left empty (pt 1873). Decorations at the two ends of the walkway: a parrot cage, a porcelain vase; no walker.' },
+      { f: 'cells', t: 'Thrall cells, Prison (T1, captives)', q: 'T1 basement, timber props and packed earth. Three captives in linen smocks, one a cell; the floor-to-ceiling bars are the room foreground. An orc guard walks the plank walkway with keys; a dragon skull at the right end.' },
+      { f: 'museum', t: 'Museum (T4, prestige)', q: 'T4 carved pale stone, dark wood and gold, winter. The archaeologist (Prestige: one Job) at his pedestal; velvet rope posts in front, a chandelier above. A wolfman walks behind a gold candelabra; a winged lion statue at the left end.' },
+      { f: 'tavern', t: 'Tavern (T3, morale)', q: 'T3 grey stone, autumn. The barkeep at her counter end; two mercs at rest, a tankard each, one on his own stool. No walker; a bronze gong at the left end, a stuffed boar at the right.' },
+      { f: 'farm', t: 'Farm (T1, gatherers)', q: 'T1 logs, spring; the back open to a meadow behind a wattle fence. Three farmers among the crop rows (two thralls, a merc). A crossbowman walks the plank walkway; a sundial at the left end.' },
+      { f: 'warehouse', t: 'Warehouse (T2, no workers)', q: 'T2 basement. No Job: the worker slot holds only stacked crates and sacks. An orc thrall carries a crate along the walkway behind a treasure chest.' },
+      { f: 'gate', t: 'The Gate (T3)', q: 'T3 grey stone, autumn; open at the back onto the road, newcomers far down it. A dragonkin newcomer stands in from the back gateway; a merc on the walkway waves to him. A captured enemy banner at the left end, a laurel wreath at the right.' },
+      { f: 'torture', t: 'Torture Chamber (T4, captives)', q: 'T4 basement, carved stone, dark beams and iron. Two merc torturers (mercs only): one at his brazier, one with keys and a ledger; a captive in iron cuffs chained to a post, unhurt. No walker; a stone gargoyle at the right end.' },
+      { f: 'scriptorium', t: 'Scriptorium (T2, workshop)', q: 'T2 timber and plaster, summer. Three scribes at their own slanted desks (two mercs, a thrall grinding ink); pages show only wavy lines. A merc reads a scroll on the walkway behind a small lemon tree; a clockwork owl at the right end.' },
+    ],
+    brief: ['The one-room format of Detail 2, more buildings, the tiers varied (pt 1873)', 'Background, worker slot, foregrounds (pt 1871); resting is posed in the merc\'s own sprite, never on the room\'s furniture (pt 1873)', 'Walkway decorations vary in kind and place: the ends, the middle, in front of a walker (pt 1873)'],
+    ask: ['Do these read as one set? Anything to change before the layering sheet?'],
+  },
 ];
 const $ = id => document.getElementById(id);
 const tabs = $('tabs'), host = $('rounds');

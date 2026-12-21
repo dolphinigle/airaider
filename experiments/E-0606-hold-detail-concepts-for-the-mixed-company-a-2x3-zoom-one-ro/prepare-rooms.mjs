@@ -1,0 +1,113 @@
+// E-0606 detail 2b: more single rooms for the mixed company (the designer, after pt 1872): thrall cells, Dormitory (resting mercs
+// posed in their own sprites, not on the room's bunks), a prestige building, a morale building, the Farm, a building without
+// workers, the Gate, the Torture Chamber and a production building; the walkway decorations and their positions varied, the tiers
+// varied. One template, the accepted one-room Smithy's (prompts/R3.txt + pt 1872), so the set stays one look.
+// Writes prompts/rooms/<id>.txt. Run: node prepare-rooms.mjs
+// Each picture gets two attached pictures: raw/refs/room.png (the accepted one-room Smithy: format, figure size, finish) and
+// raw/refs/X<tier>.png (the accepted mixed fort at that tier: materials). draw: bash draw.sh rooms/<id> raw/refs/room.png raw/refs/X<t>.png
+import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+
+const ill = JSON.parse(readFileSync('../../v5/src/unitart/illustration-style.json', 'utf8'));
+const spr = JSON.parse(readFileSync('../../v5/src/unitart/sprite-prompt.json', 'utf8'));
+const style = [ill.rendering, ill.characters, ill.setting, ill.lighting].join('\n');
+const sprites = `Every figure: ${spr.style.proportions} ${spr.style.rendering} Chibi in head size only: adult shoulders, chests and hips.`;
+
+// The tier's look: the facade's arch, the basement framing, the walkway (E-0605 pt 1865), the season seen through windows (pt 1857).
+const TIER = {
+  1: { arch: 'a rough log frame', walls: 'rough log walls with clay chinking', base: 'rough timber props and packed earth',
+       walk: 'a walkway of plain timber planks', face: 'its front face a plain plank board', rail: 'a plank rail on thin wooden posts',
+       season: 'spring, a fresh clear morning' },
+  2: { arch: 'a honey-coloured timber frame', walls: 'honey-coloured timber framing with whitewashed plaster', base: 'dark timber framing, rough stone and pit props',
+       walk: 'a walkway of honey-coloured squared timber planks', face: 'its front face whitewashed plaster over a timber beam', rail: 'squared honey-coloured timber posts under a terracotta-red top rail',
+       season: 'high summer, a warm golden afternoon' },
+  3: { arch: 'a round arch of dressed grey stone', walls: 'dressed grey stone', base: 'dressed stone and heavy timber',
+       walk: 'a walkway of grey stone flagstones on carved stone brackets', face: 'its front face a band of dressed grey stone', rail: 'short round grey stone balusters under a dark stone top edge',
+       season: 'autumn, a bright late afternoon' },
+  4: { arch: 'an arch of carved pale stone with gold trim', walls: 'carved pale stone and dark wood with gold trim', base: 'carved stone, dark beams and iron',
+       walk: 'a walkway of polished dark wood boards edged in carved pale stone', face: 'its front face carved pale stone with a thin gold line', rail: 'slim black wrought-iron posts under a polished dark wood top rail, gilded finials on the end posts',
+       season: 'winter, a clear cold afternoon with light snow falling' },
+};
+
+// The rooms. back: the room background (layer 1); strip: the worker strip (layer 2); front: the room foreground (layer 3);
+// walker / decor: the walkway's walker and placed decorations (v5 data/decor.ts), their positions varied (the designer).
+const ROOMS = [
+  { id: 'dormitory', name: 'the Dormitory', tier: 2, below: false,
+    back: 'two bunk beds with blue blankets, neatly made and empty, a tall wardrobe, pegs with cloaks and packs, a window showing the summer sky',
+    strip: 'In the worker strip, three figures side by side with space between them: at the left, the maid, a broad-shouldered grown dragonkin woman with a human face, horns and a tail, in a plain work dress and apron, standing and shaking out a blue blanket; in the middle, a resting orc mercenary man sitting on his own rolled bedroll on the floor with his back against his own travel pack, eyes closed, dozing; at the right, a resting wolfman mercenary reclining on his own bedroll laid on the floor, propped up on his own pack, arms behind his head, smiling, his bedroll about twice a standing figure\'s width. The resting men use only their own bedrolls and packs, never the bunks.',
+    front: 'a low wooden clothes chest at the far left of the floor\'s front edge; a small lantern hung high from a beam',
+    walker: null,
+    decor: 'two of the company\'s placed decorations: at the far left end of the walkway, a brass parrot cage on a stand with a red parrot; at the far right end, a tall blue-and-white porcelain vase' },
+  { id: 'cells', name: 'the thrall cells, a Prison', tier: 1, below: true,
+    back: 'three cells side by side fill the room from its back wall to the front of its floor, divided by plank walls, each with straw on the floor and a water bucket, lit by a torch',
+    strip: 'In the worker strip, three captives in one row, one in each cell, each in a plain long-sleeved, knee-length linen smock, plain iron cuffs on their wrists: at the left, a broad, bearded grown human man, gripping the bars, angry; in the middle, a tall, strong grown human woman in her thirties with a strong jaw, arms folded, defiant; at the right, a heavy grown orc man sitting on a low stool, head down, weary.',
+    front: 'the cells\' fronts: floor-to-ceiling rough wooden bars along the front edge of the floor, in front of the captives, with wide gaps so each captive\'s face shows plainly between two bars (the one foreground piece taller than the knees)',
+    walker: 'A broad orc mercenary guard walks along the walkway from right to left, a ring of keys in his hand',
+    decor: 'one of the company\'s placed decorations at the far right end of the walkway: a bleached dragon skull on a low wooden stand' },
+  { id: 'museum', name: 'the Museum, a prestige hall', tier: 4, below: false,
+    back: 'gilded display pedestals holding an ancient golden mask, a cracked stone idol of a beast and a jewelled dagger, a great beast\'s fossil skull on the back wall, glass cases, red velvet drapes, a tall window showing the snowy winter sky',
+    strip: 'In the worker strip, its one worker: the archaeologist, a broad-shouldered grown elf man in his forties with a short beard, in a fine dark coat, standing at his own small pedestal and brushing dust from a stone tablet carved with a beast, pleased.',
+    front: 'two knee-high brass posts with a red velvet rope between them at the front of the floor; a small crystal chandelier hung high at the top edge',
+    walker: 'A grey wolfman mercenary in blue armour walks along the walkway from left to right',
+    decor: 'two of the company\'s placed decorations: at the far left end of the walkway, a white marble winged lion statue on a low plinth; and a tall gold candelabra with lit candles standing just in front of the walking wolfman, overlapping his legs and one side, he plainly visible from the chest up' },
+  { id: 'tavern', name: 'the Tavern, a morale building', tier: 3, below: false,
+    back: 'big barrels stacked along the back wall, a long bar counter, shelves of bottles and tankards, a warm hearth with a red glow, a round window showing the autumn sky',
+    strip: 'In the worker strip, three figures side by side with space between them: at the left, the barkeep, a full-figured grown human woman in her thirties with a strong jaw, in a high-necked blouse under a laced bodice and an apron, standing at her own short counter end, pouring ale from a jug; in the middle, a resting dragonkin mercenary man standing and laughing, raising a foaming tankard; at the right, a resting human mercenary man with a beard, sitting on his own stool, a tankard in his hand, telling a story.',
+    front: 'a small three-legged stool and a dropped tankard at the front of the floor; strings of dried hops hanging from a beam',
+    walker: null,
+    decor: 'two of the company\'s placed decorations: at the far right end of the walkway, a stuffed boar standing on a wooden base; at the far left end, a bronze gong on a dark wooden frame' },
+  { id: 'farm', name: 'the Farm', tier: 1, below: false,
+    open: true,
+    back: 'no back wall: the side walls and roof end a short way behind the opening, and the back is a low wattle fence with a spring meadow and blossoming trees beyond it, no buildings; a shed corner with hanging tools at the left; rows of young green crops run across the floor through the worker strip',
+    strip: 'In the worker strip, three farmers side by side with space between them, each at their own task: at the left, a broad grown human thrall man in a patched tunic, hoeing between the crop rows at his feet; in the middle, a broad-shouldered grown orc thrall woman with a human face and green skin, in a worn work dress, watering the rows from a big watering can; at the right, a wolfman mercenary carrying a bundle of hay on his shoulder.',
+    front: 'a basket of turnips and a low wooden handcart at the front edge of the floor; a string of onions hanging from the beam',
+    walker: 'A human mercenary man with a crossbow on his back walks along the walkway from right to left',
+    decor: 'one of the company\'s placed decorations at the far left end of the walkway: a stone sundial on a short pillar' },
+  { id: 'warehouse', name: 'the Warehouse, a building with no workers', tier: 2, below: true,
+    back: 'tall wooden racks along the back wall loaded with crates, sacks of grain, rolled cloth and barrels, a rope hoist hanging from a beam, lit by lanterns',
+    noPeople: true,
+    strip: 'The Warehouse has no workers: the worker strip is a band of floor with crates and sacks stacked on it and no people.',
+    front: 'a stack of two crates and a sack at the front of the floor; the hoist\'s rope and hook hanging above',
+    walker: 'A broad grown orc thrall man in a worn tunic walks along the walkway from left to right, carrying a wooden crate on his shoulder',
+    decor: 'one of the company\'s placed decorations: a knee-high gold-banded treasure chest with its lid shut, standing just in front of the walking orc, overlapping his shins, he plainly visible from the knees up' },
+  { id: 'gate', name: 'the Gate', tier: 3, below: false,
+    open: true,
+    back: 'no back wall: the back of the bay is a second, open round gateway of dressed grey stone with its iron portcullis raised at its top, and through it a dirt road winds away over autumn fields toward rust and gold woods on the hills',
+    strip: 'The Gate has no workers. Far down the road, two tiny figures walk toward the gate with packs on their backs (scenery, smaller than the figure scale). The worker strip holds only a newly arrived mercenary at the right, a broad grown dragonkin man in from the back gateway, a pack on his back, looking around with a grin.',
+    front: 'two low iron lanterns at the front corners of the floor',
+    walker: 'A full-figured grown human mercenary woman in her thirties with a strong jaw walks along the walkway from left to right, turning to wave back at the newcomer',
+    decor: 'two of the company\'s placed decorations: at the far left end of the walkway, a captured enemy banner, ragged and dark red with a black boar emblem, on a pole in a stand; at the far right end, a gilded laurel wreath on a wooden stand' },
+  { id: 'torture', name: 'the Torture Chamber', tier: 4, below: true,
+    back: 'a dark stone back wall, a flat wooden stretching table with rollers, a table of iron tools laid out in rows, glowing braziers, lit by firelight',
+    strip: 'In the worker strip, three figures side by side with space between them: at the left, a captive, a broad grown orc man in a plain knee-length linen smock, his wrists in iron cuffs joined by a short chain, chained to a stout wooden post beside him, standing, defiant, unhurt; in the middle, a torturer, a broad human mercenary man with a shaved head and a heavy brown canvas apron, tending his own brazier with iron tongs, grim; at the right, a second torturer, a dragonkin mercenary man with a ring of keys at his belt and a closed ledger under his arm, watching, stern.',
+    front: 'a wooden bucket and a coil of heavy chain at the front of the floor; a small iron cage hung high at the top edge',
+    walker: null,
+    decor: 'one of the company\'s placed decorations at the far right end of the walkway: a grey stone gargoyle crouching on a low plinth' },
+  { id: 'scriptorium', name: 'the Scriptorium, a production workshop', tier: 2, below: false,
+    back: 'shelves of books and scroll racks along the back wall, a hanging rack of drying pages, a window showing the summer sky; every page, book and scroll shows only fine grey wavy lines and small beast drawings, no letters',
+    strip: 'In the worker strip, three scribes side by side with space between them, each standing at their own slanted writing desk: at the left, a full-figured grown human mercenary woman in her thirties with a strong jaw, copying a big book with a quill, focused; in the middle, a broad-shouldered grown elf man in his forties with a short beard, holding a page up to the light, pleased; at the right, a broad grown human thrall man in a worn tunic, grinding ink in a stone bowl, tired.',
+    front: 'a stack of blank parchment and a pot of quills at the front of the floor; a lantern hanging from a beam',
+    walker: 'A broad human mercenary man reading an open scroll walks along the walkway from right to left',
+    decor: 'two of the company\'s placed decorations: at the far right end of the walkway, a brass clockwork owl on a perch; and a small lemon tree in a wooden tub, no taller than his waist, standing just in front of the walking man, overlapping his legs, he plainly visible from the waist up' },
+];
+
+const prompt = (r) => {
+  const t = TIER[r.tier];
+  const where = r.below
+    ? `It is a basement room dug below the ground, its walls framed in ${t.base}, with no window, lit by its own lamps and fire.`
+    : `Its walls are ${t.walls}${r.id === 'farm' || r.id === 'gate' ? '' : `, and its window shows ${t.season}`}.`;
+  return [
+    `The first attached picture shows how one room of this game's fort is drawn; the second shows the whole fort at this upgrade tier. Draw a new picture of one room of the same fort in the same way: ${r.name}, in the same finished 2D side-view fantasy management game art, the scene only, no interface. 16:9 landscape, 1920 × 1080. Take the room's framing, scale, figure size and finish from the first picture, and only the materials and colours from the second.`,
+    `The room fills the frame: one wide room cut open at the front and seen straight from the side, very slightly from above so its floor shows, ${t.arch} framing the opening, with only a sliver of the fort's wall at each side edge; no other rooms, and no sign anywhere. ${where} It is built in three layers from back to front, only as deep as the first picture's Smithy:\n1. The room itself: ${r.open ? `${r.back}` : `its back wall a short way behind the opening, with the room's things along it and the ceiling beams along the top: ${r.back}`}.\n2. The worker strip: a clear band of floor in front of that, where the room's people stand, sit or lie side by side in one row.\n3. The room's foreground: low pieces at the front edge of the floor, below the people's knees, and things hanging from above their heads.`,
+    `${r.strip}${r.noPeople ? '' : ' Every person\'s face shows how they feel.'} The room's foreground: ${r.front}. Everything in the room stays inside it, behind the walkway.`,
+    `In front of the room runs the corridor: ${t.walk}, one step lower than the room floor, along the whole bottom of the frame, about a fifth of the frame's height, ${t.face}. Its front edge carries a low rail only as tall as a boot: ${t.rail}. ${r.walker ? `${r.walker}, along the back half of the walkway, ${r.walker.includes('woman') ? 'her' : 'his'} boots behind the rail.` : 'No one walks on the walkway.'} The walkway also holds ${r.decor}; each decoration is in the same chunky outlined sprite finish as the figures and stands at the very front of the walkway, the low rail passing behind its base, hiding any part of a walker behind it.`,
+    `The people are humans, elves, dragonkin, orcs and wolfmen. Wolfmen are always men; dragonkin men are fully scaled with dragon heads, and a dragonkin woman has a human face with horns and a tail; every woman has a human face. Mercenaries wear their own gear; thralls and captives are good-looking adults. Every figure is a grown adult: the women have mature womanly figures and defined adult faces, the men broad adult builds with thick arms and wide shoulders. The figures are game sprites, adults chibi only in head size, each about half the room's height, all the same full height as one another when standing (distant scenery figures aside); there are no slim, slight or short figures and no round childlike faces. Every woman wears a full top, dress or shift that covers her chest. Every banner bears only a beast emblem.`,
+    [style, sprites, ill.constraints, 'Background: opaque, painted to every edge.'].join('\n\n'),
+  ].join('\n\n');
+};
+
+mkdirSync('prompts/rooms', { recursive: true });
+for (const r of ROOMS) {
+  const text = prompt(r);
+  writeFileSync(`prompts/rooms/${r.id}.txt`, text + '\n');
+  console.log(r.id, `T${r.tier}`, text.split(/\s+/).length, 'words');
+}

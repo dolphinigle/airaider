@@ -458,6 +458,7 @@ Rules:
 - **Iterating an accepted look one constraint at a time (wider rooms, wall colours, a composite, smaller figures) lowered the image quality each round; the first finished set, drawn with fewer constraints, looked best and was taken back** (E-0605)
 - **To change one part of an accepted picture, edit it with the picture attached on the Codex subscription, then merge: keep the original's pixels except where the edit changed them. The edit alone came back about 20% softer in the sky and land and redrew a face or two; the merge restored the original's sharpness with no visible seam** (E-0605)
 - **A tile read that lists flags can pass a borderline figure that a person-by-person read catches: naming each figure's face, build and height against the others found a slim, short walker that five tile reads had passed** (E-0606)
+- **In single-room pictures the image model draws a walker's boots in front of a boot-high rail on most first draws, whatever the brief says; an edit moves them behind, and the merge needs a wider mask (about 30 px) or a faint ghost boot stays** (E-0606)
 
 ## Open
 

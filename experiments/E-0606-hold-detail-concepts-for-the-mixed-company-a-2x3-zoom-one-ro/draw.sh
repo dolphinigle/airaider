@@ -1,11 +1,14 @@
 #!/usr/bin/env bash
 # E-0606: one picture on the ChatGPT subscription through codex exec (E-0605 draw-tiered.sh's call).
-# Usage: draw.sh <id> [ref.png]   reads prompts/<id>.txt, writes raw/pics/<id>.png (skips if it exists); ref = the attached reference picture
+# Usage: draw.sh <id> [ref.png ...]   reads prompts/<id>.txt, writes raw/pics/<id>.png (skips if it exists); refs = the attached pictures, in order
 set -uo pipefail
-cd "$(dirname "$0")"; id=$1; ref=${2:-}; here=$(pwd); mkdir -p raw/pics raw/logs
+cd "$(dirname "$0")"; id=$1; shift; here=$(pwd); mkdir -p "raw/pics/$(dirname "$id")" "raw/logs/$(dirname "$id")"
 [[ -f raw/pics/$id.png ]] && exit 0
 unset OPENAI_API_KEY CODEX_API_KEY OPENAI_BASE_URL CODEX_THREAD_ID
-img=(); at="Use no reference image."; [[ -n $ref ]] && { img=(-i "$here/$ref"); at="Pass the attached picture as the only referenced image."; }
+img=(); at="Use no reference image."
+for ref in "$@"; do img+=(-i "$here/$ref"); done
+(( $# == 1 )) && at="Pass the attached picture as the only referenced image."
+(( $# > 1 )) && at="Pass all $# attached pictures as the referenced images, in the order attached."
 brief="Use the built-in Codex image tool once on the ChatGPT subscription. Read \"$here/prompts/$id.txt\" and pass its whole text verbatim as the prompt. Wide landscape 16:9, 1920x1080 or the nearest size the tool allows. Set transparent_background false. $at Locate the generated PNG from output_hint and copy its unmodified bytes to \"$here/raw/pics/$id.png\". Report the saved path or the exact provider error."
 t0=$(date +%s)
 timeout -k 30 900 codex exec --ignore-user-config --ignore-rules --skip-git-repo-check --ephemeral --enable code_mode --enable image_generation -m gpt-6.2-sol \
