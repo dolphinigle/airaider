@@ -63,7 +63,7 @@ Every room has its own window place and floor (pt 1876), and walkway decorations
 ### What the Hold pictures settle
 
 The rules are written out in [scene-art.md](scene-art.md#for-the-rooms-when-they-are-redone); in one line each:
-- **Layers, back to front:** room image, workers, room foreground, walkway with walkers, rail, decorations, stairs (pts 1822-1856).
+- **Layers, back to front:** room image, workers, room foreground, walkway with walkers, decorations, stairs, rail (pts 1822-1856, 1879: the rail in front of decorations and stairs).
 - **Depth:** background, worker slot, foregrounds, no deeper (pt 1871).
 - **Tiers:** facade, walkways, rails and stairs all follow the tier (pts 1838, 1865).
 - **A room shows only who the game puts there** (pt 1875); resting and leisure are posed in the unit's own sprite (pt 1873).
@@ -83,7 +83,7 @@ One squad through seven paintings, from travel to homecoming: A chain bridge, B 
 ## 5. Next
 
 In order, for the mixed company, one picture at a time, each shown to the designer before the next (pt 1868):
-1. **The layering sheet:** one room taken apart into its layers (room image, workers, room foreground, walkway and walker, rail, decorations, stairs), so each layer reads as its own piece.
+1. **The layers:** one room taken apart into its layers (the sheet, E-0606 detail 4), then a full-size concept picture of each layer, the room image first and richly detailed (pt 1878).
 2. **The work sprites:** the workers' looping work poses with their station inside the sprite (pt 1835).
 
 Then pt 1847's camp-work redo, which waits for the work-sprite concept.

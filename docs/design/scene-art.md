@@ -40,9 +40,9 @@ Blood, lights, materials, no attached style picture, and the words to avoid: [ar
 2. **Workers:** at the back of the floor; rooms are drawn for three (pt 1835; five at most, pt 1834). Each loops their own generic work pose with their station inside the sprite (pt 1835). A resting merc (Dormitory, Tavern) rests in a pose inside their own sprite, on their own bedroll, pack or stool, never on the room's furniture (pt 1873). A room shows only who the game puts there: no captive in the Torture Chamber (its Torturers' own work is the Control), a thrall trainee in the Training Pit, a captive with its Handlers in the Broker's Hall, thralls at leisure in the Thrall Mess (pt 1875).
 3. **Room foreground:** the room's own pieces at the front of its floor or hanging from the ceiling (pts 1835, 1836).
 4. **Corridor:** one continuous walkway in the tier's material along the whole storey, across the face of every pier, basements included, with walkers on it (pts 1852, 1862).
-5. **Corridor foreground:** a low rail on the corridor's front edge, covering only the walkers' feet (pts 1833, 1835).
-6. **Decorations:** the player's placed pieces (data/decor.ts) standing on the corridor's front edge, in front of the walkers (pt 1853).
-7. **Stairs:** foreground stair flights, one storey tall, from one corridor to the next, in front of everything; hidden by the Front setting (pts 1226, 1853, 1856). Never ladders (no climbing animation); not a stair room (it would take space on a screen always in view).
+5. **Decorations:** the player's placed pieces (data/decor.ts) standing on the walkway near its front edge, in front of the walkers (pt 1853), behind the rail (pt 1879).
+6. **Stairs:** foreground stair flights, one storey tall, from one corridor to the next, in front of the rooms, walkers and decorations, behind the rail (pt 1879); hidden by the Front setting (pts 1226, 1853, 1856). Never ladders (no climbing animation); not a stair room (it would take space on a screen always in view).
+7. **Rail (corridor foreground):** a low rail on the walkway's front edge, the storey's front layer, covering only the feet and bases of the walkers, decorations and stairs (pts 1833, 1835, 1879).
 
 **The land behind** (pt 1852; D-1200): painted in three separate layers (far mountains, middle hills, near fields) for parallax, one picture per biome and season; the sky and the weather in code. A side cut-away has one horizon, so the land seen through the Gate and the open-backed rooms is the near fields of that same land.
 
