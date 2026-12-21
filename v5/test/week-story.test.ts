@@ -1,10 +1,9 @@
 // D-1103 point 1461 (the designer: "end of week should pick a random base worker and give it a tiny story with tiny effect (eg a random
 // +1 or -1 morale) (eg x baked some delicious cookies this week)" / "(it should be ai written and written in the same prompt that have
-// dialogues)"): one merc who worked a base Job gets the week's story and ±1 Morale next week; the report's AI call writes the story.
+// dialogues)"): one merc who worked a base Job gets the week's story and ±1 Morale next week. Point 1889: the stock line, no AI.
 import { describe, expect, it } from 'vitest';
-import { newGame, P } from '../src/engine';
+import { newGame } from '../src/engine';
 import { resolveWeek } from '../src/engine/week';
-import { applyAiText, checkReply } from '../src/engine/text/ai';
 import { moodletRows } from '../src/engine/relations/moodlets';
 import { reportPrompt } from '../src/ai/prompts/report';
 import type { GameState } from '../src/engine/types';
@@ -36,18 +35,9 @@ describe('point 1461: the week\'s tiny story', () => {
     expect([...signs].sort()).toEqual([false, true]);
   });
 
-  it('rides on the report call: the prompt asks for it, a reply replaces the stock line', () => {
-    const s = week(3), st = s.report!.story!, req = s.ai.requests.find(r => r.kind === 'report')!;
-    expect(req.kind === 'report' && req.story?.unit).toBe(st.unit);
-    const p = reportPrompt(req as never);
-    expect(p.user).toContain('story: a tiny story');
-    expect(p.user).toContain(st.up ? 'went well' : 'went a little wrong');
-    expect(Object.keys((p.schema as { properties: object }).properties)).toContain('story');
-    expect(p.user.split('\n').filter(l => l.startsWith('story:') || l.includes('worked at the')).join(' ')).not.toMatch(/\d/); // no counts for the AI
-    const text = 'Ada burned the first loaf but saved the second, and the cook let her keep it.';
-    expect(checkReply(req, { story: text }).ok.story).toBe(text);
-    applyAiText(s, { t: 'aiText', id: req.id, out: { story: text } }, []);
-    expect(s.report!.story).toMatchObject({ unit: st.unit, text, ai: true });
-    expect(P.ai.storyChars).toBeGreaterThan(text.length);
+  it('point 1889 (the designer: "the tiny story i think just remove, just use stock info"): no AI writes it; the report call asks no story', () => {
+    const s = week(3), st = s.report!.story!, req = s.ai.requests.find(r => r.kind === 'report');
+    expect(st.text).toContain(st.building);
+    if (req) expect(reportPrompt(req as never).user).not.toContain('story');
   });
 });

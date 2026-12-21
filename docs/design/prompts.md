@@ -193,9 +193,9 @@ Every AI-written field the player sees, by call. **E-0478 wrote the pools propos
 |---|---|---|---|---|
 | bubbles | two fixed sample lines | REPORT_LINES, 33 note kinds × 5-6 | ❌ / 🟡 | pool per archetype × note group (~20 per group), the speaker's dealt |
 | paper comments | same two | `commentLine`, ~16 fixed | ❌ | pool per event effect (~20) |
-| story (the week's tiny story, D-1103 point 1461) | none (no example) | `week/story.ts` STOCK, 6 good + 6 bad, `{name}` `{building}` | 🟡 | pool per building × good/bad (~50 each), dealt one as the AI's example and the offline line |
-| event news (the list event's line, D-1103 point 1564) | the event's own news line, dealt (the AI tells it again) | `pools/event-news.json`, 3-4 an event (E-0527), dealt by `fire.ts` newsLine | ✅ (E-0527: all 2,157 events, four each) | |
-| epithet | none | `pools/epithets.json`, by the deed (21 skills and ten years' service), dealt at the award (D-1103 point 1284) | 🟡 (building, E-0478) | deal one from the deed's pool as the AI's example too |
+| story (the week's tiny story, D-1103 point 1461) | no AI since point 1889 | `week/story.ts` STOCK, 6 good + 6 bad, `{name}` `{building}`, the only text | 🟡 | a pool per building × good/bad (~50 each) if the stock lines grow stale |
+| event news (the list event's title and line, D-1103 point 1564; its own call `ai/prompts/event.ts` since point 1889, with its headline's comment) | the event's own news line, dealt (the AI tells it again) | `pools/event-news.json`, 3-4 an event (E-0527), dealt by `fire.ts` newsLine | ✅ (E-0527: all 2,157 events, four each) | |
+| epithet (its own call `ai/prompts/epithet.ts` since point 1889) | none | `pools/epithets.json`, by the deed (21 skills and ten years' service), dealt at the award (D-1103 point 1284) | 🟡 (building, E-0478) | deal one from the deed's pool as the AI's example too |
 
 ### moment, abilities, relic, theme
 

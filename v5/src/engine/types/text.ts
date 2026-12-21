@@ -91,12 +91,21 @@ export interface ThemeReq extends ReqBase {
 export interface ReportReq extends ReqBase {
   kind: 'report';
   company?: string;                              // the company's name (names/company companyForAi)
-  epithet?: EpithetNaming;
-  /** D-1103 point 1550: next week's list event, re-titled and re-flavored for its cast (events.md, point 1484): the post (id, week,
-   *  its offline title), the moment in words with the cast named, the cast, good or bad, the shown take as the fallback and its other takes as samples */
-  event?: { id: string; week: number; title: string; line: string; about: string; cast: string; names?: string[]; good: boolean };
-  story?: { unit: string; who: string; at: string; up: boolean }; // D-1103 point 1461: the week's tiny story: the merc (name, persona), where it worked, good or bad
   speakers: { unit: string; who: string; about: string; take: string; ties?: string; paper?: PaperRef }[]; // ties: D-1123's blurb for each other speaker with family or a status // who: name, race, gender, background; about: the week's event in words
+}
+/** D-1103 point 1889 (the designer: "split that prompt, so the event flavor is a standalone prompt"): next week's list event re-titled and
+ *  re-told for its cast (point 1550; events.md, point 1484), with its headline's comment (D-1187), said of that same telling. The post (id,
+ *  week, its offline title), the news in words with the cast named, the cast, good or bad; `comment`: the headline's speaker as the report's. */
+export interface EventReq extends ReqBase {
+  kind: 'event';
+  company?: string;
+  event: { id: string; week: number; title: string; line: string; about: string; cast: string; names?: string[]; good: boolean };
+  comment?: { unit: string; who: string; take: string; own: boolean; ties?: string }; // own: the speaker is in the event's cast
+}
+/** D-1103 point 1889 (the designer: "epithet should be its own, since its RARE and tiny"): this week's earned epithet, named by its own call. */
+export interface EpithetReq extends ReqBase {
+  kind: 'epithet';
+  naming: EpithetNaming;
 }
 /** D-1187 (D-1103 points 764, 765): a paper headline's comment rides on the week report's call: the headline its line lands on (the log's
  *  id, week and title), found in the log or in the prepared week's posts. */
@@ -146,7 +155,7 @@ export interface ChatReq extends ReqBase {
   goOn?: boolean;                                   // D-1103 point 1453: the avatar said nothing: the unit goes on (says or does what comes next)
 }
 
-export type AiRequest = RunReq | RecruitReq | AbilitiesReq | RelicReq | ThemeReq | ReportReq | MomentReq | ThrallReq | ChatReq;
+export type AiRequest = RunReq | RecruitReq | AbilitiesReq | RelicReq | ThemeReq | ReportReq | EventReq | EpithetReq | MomentReq | ThrallReq | ChatReq;
 
 export interface AiState { requests: AiRequest[] }
 

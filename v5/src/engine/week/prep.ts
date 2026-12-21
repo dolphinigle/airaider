@@ -80,6 +80,7 @@ export const revealPending = (s: GameState, ticket: string): number => {
   return ids.size ? s.ai.requests.filter(r => (r.kind === 'recruit' || r.kind === 'abilities') && ids.has(r.ref)).length : 0;
 };
 
-/** Read helper (the GUI's wait on leaving the report): the next paper's comments and this week's earned title (the cards are dealt, E-0470). */
+/** Read helper (the GUI's wait on leaving the report): the next paper's comments, its list event and this week's earned title (the cards are
+ *  dealt, E-0470); D-1103 point 1889: the event and the title each their own call. */
 export const prepPending = (s: GameState): number =>
-  s.ai.requests.filter(r => r.kind === 'report' && (r.epithet || r.speakers.some(x => x.paper))).length;
+  s.ai.requests.filter(r => r.kind === 'event' || r.kind === 'epithet' || (r.kind === 'report' && r.speakers.some(x => x.paper))).length;

@@ -3,56 +3,41 @@ You write text for a fantasy mercenary game. Plain, concrete words. The game sho
 
 === user
 Rosinberg Hoglund, a mercenary: Nordic or Slavic human man.
-Personality: Lustful, Stubborn.
-They fight as Magic: elemental spells.
+Personality: Cynical, Lazy.
+They fight as Magic: elemental spells. Untrained in fighting, they use their Doctor (wounds and sickness) skill.
 
-style: the flavour of their magic, from: Fire, Lightning, Blood.
-element: what their magic deals, from: Fire, Lightning.
-weapon: the focus or weapon they fight with, two to four words, as "rune-cut staff", fitting the style.
+element: what their magic deals, from: Frost, Dark.
 move: the move that fits them best:
-- Slow Area Attack: slow, heavy blasts at every foe
-- Weaken: hits the front foe and weakens its hits for a while
+- Cleave: hits the front foe and the next one for less
 - Heavy Attack: slow, heavy hits on the front foe
-mods: three different touches that shape the move, from: Poisonous (its hits poison), Berserking (stronger as it gets hurt), Executioner (stronger against hurt foes), Keen (more crits), Lumbering (strong at first, then fading), Potent (more damage).
-name: a fantasy-skill name for the move, two or three words saying what it does, as this merc would name it: a humble merc plainly, a proud one grandly, a cruel one menacingly. For example, Weaken might be "Cobra Smoke Ring".
+- Area Stun: hits every foe and knocks their attacks back
+mods: two different touches that shape the move, from: Poisonous (its hits poison), Quick (faster), Leeching (heals itself as it hits), Clever (sharper wits).
+name: a fantasy-skill name for the move, two or three words saying what it does, as this merc would name it: a humble merc plainly, a proud one grandly, a cruel one menacingly.
 
 === schema
 {
  "type": "object",
  "additionalProperties": false,
  "required": [
-  "style",
   "element",
-  "weapon",
   "move",
   "mods",
   "name"
  ],
  "properties": {
-  "style": {
-   "type": "string",
-   "enum": [
-    "Fire",
-    "Lightning",
-    "Blood"
-   ]
-  },
   "element": {
    "type": "string",
    "enum": [
-    "Fire",
-    "Lightning"
+    "Frost",
+    "Dark"
    ]
-  },
-  "weapon": {
-   "type": "string"
   },
   "move": {
    "type": "string",
    "enum": [
-    "Slow Area Attack",
-    "Weaken",
-    "Heavy Attack"
+    "Cleave",
+    "Heavy Attack",
+    "Area Stun"
    ]
   },
   "mods": {
@@ -61,15 +46,13 @@ name: a fantasy-skill name for the move, two or three words saying what it does,
     "type": "string",
     "enum": [
      "Poisonous",
-     "Berserking",
-     "Executioner",
-     "Keen",
-     "Lumbering",
-     "Potent"
+     "Quick",
+     "Leeching",
+     "Clever"
     ]
    },
-   "minItems": 3,
-   "maxItems": 3
+   "minItems": 2,
+   "maxItems": 2
   },
   "name": {
    "type": "string"

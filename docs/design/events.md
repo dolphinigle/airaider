@@ -260,7 +260,7 @@ The relationships system (D-1123) already makes the milestones: engaged, the wed
 **What replaces the moment of the week.** The designer: "moment can be removed then". The weekly pair moment (D-1123's interaction, one AI call a week) goes. Its job passes to the unit events:
 - a pair interaction becomes a pair unit event, cast from the same chemistry and location rules, at its star;
 - its relation step stays its effect (0 WP);
-- its AI line rides the report call as every event's flavor does, so the moment's own call is saved.
+- its AI line comes on the event's own call as every list event's does (D-1103 point 1889; it rode the report's call before).
 
 **Presentation.**
 - **Every event shows a full GPT picture** (its banner card), with painted people acting the moment out. Unit events and life events like a wedding do too.
@@ -507,7 +507,7 @@ The designer (D-1103 point 1621): "the fixed events like this to have several po
 
 ### What the AI is given (D-1103 point 1636)
 
-The week report's call writes the card from the event's `ai` line (the fact: it must say what happened and what came of it to someone who knows nothing else), then one dealt news line as a sample telling. A role only a free merc can play (walks to town alone, carries the company's purse, is paid, signs on, commands) is marked `free` ("A", "B" or "AB"), and a thrall is never cast in it. Both live in `v5/src/engine/data/events-list.json`; E-0516's `build_engine.py` does not know them, so a rebuild must carry over `free` and the 49 lines of E-0549's `free-and-unclear.json`.
+The event's own call (D-1103 point 1889; the week report's before) writes the card from the event's `ai` line, and its headline's comment with it, (the fact: it must say what happened and what came of it to someone who knows nothing else), then one dealt news line as a sample telling. A role only a free merc can play (walks to town alone, carries the company's purse, is paid, signs on, commands) is marked `free` ("A", "B" or "AB"), and a thrall is never cast in it. Both live in `v5/src/engine/data/events-list.json`; E-0516's `build_engine.py` does not know them, so a rebuild must carry over `free` and the 49 lines of E-0549's `free-and-unclear.json`.
 
 ### Adding one new event idea later (the first list's way; for the new list, deal it and run it through the pipeline above)
 

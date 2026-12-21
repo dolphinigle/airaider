@@ -404,7 +404,7 @@ function Say({ s, t, inline }: { s: GameState; t: ReportTalk; inline?: boolean }
   );
 }
 
-/** D-1103 point 1461: the week's tiny story of one base worker (report.story): its face, the story (the AI's, else the stock line), where it
+/** D-1103 point 1461: the week's tiny story of one base worker (report.story): its face, the story (the stock line, point 1889), where it
  *  worked and its ±1 Morale next week. */
 function WeekStory({ s, speed }: { s: GameState; speed: number }) {
   const st = s.report?.story, m = st ? unitById(s, st.unit) : undefined;

@@ -1447,7 +1447,6 @@ innRows: [
     moraleSwing: 1,          // D-0600: a Morale change this big in a week is something to talk about
     bigSpeakers: 5,          // D-0629, D-0782: on a big occasion (a death, a Prestige rung paid: a step or a new standing) up to this many mercs speak of it
     reportSpeakers: [2, 3],  // D-0320: the report's speech bubbles, two or three speakers (min, max); D-0607: the held mercs speak on top; D-1103 point 745: back
-    storyChars: 220,         // D-1103 point 1461: the week's tiny story, one or two short sentences
     eventTitleChars: 40,     // D-1103 point 1550: a list event's AI title, two to five words
     eventLineChars: 300,     // D-1103 point 1550: a list event's AI line, one or two sentences
     reportMax: 6,            // D-0629: the most bubbles a report holds (held mercs included), a big week's cap; D-1103 point 745: back from D-1180's 12

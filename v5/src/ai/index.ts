@@ -23,6 +23,8 @@ import { abilitiesPrompt } from './prompts/abilities';
 import { relicPrompt } from './prompts/relic';
 import { themePrompt } from './prompts/theme';
 import { reportPrompt } from './prompts/report';
+import { eventPrompt } from './prompts/event';
+import { epithetPrompt } from './prompts/epithet';
 import { momentPrompt } from './prompts/moment';
 import { chatPrompt } from './prompts/chat';
 import { thrallPrompt } from './prompts/thrall';
@@ -71,6 +73,8 @@ function built(reqs: AiRequest | readonly AiRequest[]): AiPrompt {
     case 'relic': return relicPrompt(req);
     case 'theme': return themePrompt(req);
     case 'report': return reportPrompt(req);
+    case 'event': return eventPrompt(req); // D-1103 point 1889
+    case 'epithet': return epithetPrompt(req);
     case 'moment': return momentPrompt(req);
     case 'thrall': return thrallPrompt(req);
     case 'chat': return chatPrompt(req); // D-1103 point 1446
