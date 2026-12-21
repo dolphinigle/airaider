@@ -28,6 +28,8 @@ Page: [Sprite style trial](https://claude.ai/artifact/1wmV2rqZ4LEhVNnpGCQBq7): t
 - **Draws:** 72-77 s each, 1413 × 1113 like F's; the game cutter passes 14 of 14 frames on all three (the outer cyan border flag as on some F sheets; 03G work frames 85-89% of the idle's size, 04G idle B 111%).
 - **Haiku sheet read:** same character, outfit and size across frames; adults (the smith and dressmaker clearly; the elf adult in most frames, a few seated, smiling ones could read younger, as the chibi head allows); thick clean even outlines, two-three flat cel tones, glossy highlights on hair, cloth and metal. Faults: small red specks by the elf's raised arm (row 2), a small pink glow and a gold coin in the air on the smith's top row, an odd seat mound; the dressmaker's attack arm stretched long, an awkward hand in row 2.
 
+- **Haiku blind pair read** (idle frames, unlabelled pairs, against the orc; key in `raw/cmp/key.txt`, which the reader saw listed but says it did not use): F was judged closer in all three, narrowly: elf F 6 vs G 5, smith F 6 vs G 4 (G's smith has a pink-purple smudge behind the belt), dressmaker F 6 vs G 5; head size the same in each pair. The reader describes the orc's shading as layered, with soft mid-tone gradients and hard cel edges on the metal, so G's flatter, cleaner finish moved partly away from it. Elf: adult-coded, but the tiny proportions and open grin push young in both F and G.
+
 ## Verdict
 
 Shown to the designer; waiting.
