@@ -15,8 +15,8 @@ tab = f"""  {{
     pics: [
 {pics}
     ],
-    brief: ['A second room built the Smithy\\'s way (pt 1908), redone (pts 1909-1912): a section with a corridor of cells, captives as people with generic faces, hall props, agents training thralls, a tools table', 'Concept arts differ (pts 1914, 1915): this room at T4 without stairs, the Smithy at T3 with its stair', 'Depth: only the recess shadow, softer (pt 1908)', 'Claude\\'s: T4 by scene-art.md\\'s T4 materials; a lion for the stag (cross risk); the table at 60% and to the right, the silhouettes dark slate, so the pairs show'],
-    ask: ['The Broker\\'s Hall at T4 with its facade and no stairs: right?', 'The T4 pieces (walkway, rail, stair, urn, lion): right for T4?'],
+    brief: ['A second room built the Smithy\\'s way (pt 1908), redone (pts 1909-1912): a section with a corridor of cells, captives as people with generic faces, hall props, agents training thralls, a tools table', 'Concept arts differ (pts 1914, 1915): this room at T4 without stairs, the Smithy at T3 with its stair', 'Depth: the parallax only (pt 1916): no recess shadow', 'Claude\\'s: T4 by scene-art.md\\'s T4 materials; a lion for the stag (cross risk); the table at 60% and to the right, the silhouettes dark slate, so the pairs show'],
+    ask: ['The Broker\\'s Hall at T4 with its facade and no stairs: right?', 'The T4 pieces (walkway, rail, urn, lion): right for T4?', 'The parallax: enough depth on its own?'],
   }},
 """
 s = re.sub(r"  \{\n    id: 'detail-11'.*?\n  \},\n", '', s, flags=re.S)
@@ -44,7 +44,7 @@ if (host) {
   <div class="dctl">${L.layers.map((l, i) => `<label><input type="checkbox" id="qk-${l.key}"${l.off ? '' : ' checked'}>${i + 1}. ${l.name}</label>`).join('')}
   <button id="qpan" aria-pressed="true">Panning</button><button id="qpx" aria-pressed="true">Parallax on</button><button id="qplay" aria-pressed="true">Playing</button></div>
   <div class="dview" id="qview"><div class="dworld" id="qworld" style="transition:none">${lay}</div></div>
-  <p class="note">The view slides left and right across the Broker\'s Hall, as when the player scrolls the fort. The facade and everything in front of it move with the view; the room image follows 92%% of the move, the workers 94%%, the room foreground 97%%, so the room seems to sit a little behind the facade. The room image is a little wider than the opening it shows through, so its edge never comes into view. Switch Parallax off to see the layers move as one. Depth: only the facade's soft recess shadow on the room (switch 4), 40%% at the stone's edge fading over about 120 px.</p>`;
+  <p class="note">The view slides left and right across the Broker\'s Hall, as when the player scrolls the fort. The facade and everything in front of it move with the view; the room image follows 92%% of the move, the workers 94%%, the room foreground 97%%, so the room seems to sit a little behind the facade. The room image is a little wider than the opening it shows through, so its edge never comes into view. Switch Parallax off to see the layers move as one. Depth: the parallax only (pt 1916).</p>`;
   const view = document.getElementById('qview'), world = document.getElementById('qworld');
   const layers = [...world.children]; layers.forEach(d => d.style.transition = 'none');
   const VW = L.W - 2 * L.pan;

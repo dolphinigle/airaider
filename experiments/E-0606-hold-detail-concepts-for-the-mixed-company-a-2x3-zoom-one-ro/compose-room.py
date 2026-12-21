@@ -132,7 +132,8 @@ sh = np.zeros_like(sm); sh[12:] = sm[:-12]; sh |= sm
 d = ndimage.distance_transform_edt(~sh)
 al = 0.40 * np.exp(-d / 120); al[sm] = 0; al[YW:] = 0
 shade = Image.fromarray(np.dstack([np.full((H, W, 3), (14, 10, 8), np.uint8), (al * 255).astype(np.uint8)])); shade = save(shade, 'shade')
-items = {**{k: v for k, v in items.items() if k in ('room', 'workers', 'fore')}, 'shade': [dict(src='shade.png', x=0, y=0, w=W, h=H)], **{k: v for k, v in items.items() if k not in ('room', 'workers', 'fore')}}
+if os.environ.get('SHADE'):  # pt 1916: no recess shadow by default (the parallax is the depth); SHADE=1 brings the layer back
+    items = {**{k: v for k, v in items.items() if k in ('room', 'workers', 'fore')}, 'shade': [dict(src='shade.png', x=0, y=0, w=W, h=H)], **{k: v for k, v in items.items() if k not in ('room', 'workers', 'fore')}}
 NAMES = dict(room='Room image', workers='Workers', fore='Room foreground', shade='Recess shadow (depth)', facade='Facade', stairs='Stairs', walkway='Walkway + walkers', decor='Decorations', rail='Rail')
 PX = dict(room=0.92, workers=0.94, fore=0.97)  # parallax shares (pt 1901)
 PXW = PX  # the rail stays at 1: it stands on the walkway, so a faster rail would slide along it  # parallax: the share of the view's move each layer follows (1 = with the facade)
