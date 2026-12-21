@@ -50,9 +50,21 @@ The designer asked whether the game's sprite style is closer to round 1's orc, a
 
 Samples: [curio-3](samples/curio-3.jpg), [melee-3](samples/melee-3.jpg), [ranged-3](samples/ranged-3.jpg), [magic-3](samples/magic-3.jpg). Page tab "Round 3".
 
+### Round 4: Shaded Mini G; the curio in the attack pose; closer fights; foes in three sizes (pt 1925)
+
+The designer on round 3 (pt 1925): no new sprite for a curio (use an existing pose, "probably the attackinG"); the melee sample is the fight to follow, the others' sprites came out too small because the sides were spaced too widely; foes of different sizes. And the quest concepts resume in Shaded Mini G (pts 1923, 1924).
+
+**Measured first** (Haiku, round 3): the melee figures stood about 0.33-0.36 of the frame's height, ranged and magic 0.28 with a 0.10-0.16 gap between the sides: the designer's read held. **Prompts** (`make-g.py`, from Q8-Q11): E-0608's G sheets attached in place of F's (`raw/ref-03G.png`, `raw/ref-04G.png`) and the figure line in G's words; every picture asks for the orc at a third of the frame's height; ranged and magic at the melee's positions with a narrow strip (45-51%) between the lines; the curio's priestess in her magic cast (Q11's pose word for word) a few steps from the barricade, the check shown only by a gold bloom on it; the skeletons a warrior, a brute and an archer. Two zero-context Opus readers: "miniatures" can shrink the cast (now "figures"), four-point flares, panelled doors, a double axe head, an arrow across the bow, the needle across the gauge, the hunched brute losing height; all folded in.
+
+- **Q12-Q15:** figures big (0.35-0.48 of the height); one style in each, 6-7/10 against the G sheets; but the catfolk's face read youthful in three (teen in the magic one), the ranged front skeleton lunged, the brute only 1.0-1.15 x the orc, four-point flares at the hits.
+- **Q12b-Q15b** (whole redraws: an older, longer catfolk face; flashes as soft balls; the skeleton held still): the catfolk adult in ranged but still 16-18 in melee and magic; tiny cross-topped finials far back in ranged; the brute 1.2-1.4 x, the archer the warrior's height.
+- **Q12c-Q15c** (whole redraws: the catfolk in her early forties, angular and weathered, small heavy-lidded eyes, a scar; obelisks ending in a point; the brute asked at twice the orc, the archer lanky, taller than the warrior and half as broad, since a small skeleton risks reading childlike): **every woman an adult in all four** (catfolk 22-30, priestess 22-35); one attacker in each fight, the arrow traceable; the brute 1.3-1.45 x the orc, the archer 1.1-1.15 x the warrior in melee and ranged (0.95 in magic); concept art 6-7/10. One tiny cross-topped finial on a far dome in Q12c, edited out (`prompts/Q12ce.txt`, `merge.py`, pasted only inside its box): **Q12d**, read clean.
+
+Finals: [curio-4](samples/curio-4.jpg) (Q12d), [melee-4](samples/melee-4.jpg) (Q13c), [ranged-4](samples/ranged-4.jpg) (Q14c), [magic-4](samples/magic-4.jpg) (Q15c). Page tab "Round 4". **Open:** the figures still about 3-3.5 heads (G asks 2.5); the brute short of the asked size (the model undershoots size ratios by about a third).
+
 ## Verdict
 
-Shown to the designer; waiting for the verdict.
+Round 4 shown to the designer; waiting for the verdict.
 
 ## Next
 
