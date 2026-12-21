@@ -15,8 +15,8 @@ tab = f"""  {{
     pics: [
 {pics}
     ],
-    brief: ['The room foreground redone (pt 1901): drawn with the room image given to it, low at the very front by the bottom edge, a quench trough for dipping hot metal in place of the bucket, scuttle and bars, the hung pieces smaller', 'A small parallax: when the view moves, the room foreground shifts a little against the room image', 'The facade stands; the room image a little smaller inside it, so the facade does not cover its edges', 'Claude\\'s: the foreground painted into the room first, then redrawn alone on magenta from that picture; parallax shares room image 0.92, workers 0.94, room foreground 0.97 of the view\\'s move'],
-    ask: ['Does the trough read as a proper foreground now?', 'Parallax: is the shift the right size? (Pan, and switch Parallax off to compare)', 'The room inside the facade: is this the right amount of room showing?'],
+    brief: ['The room foreground redone (pts 1901, 1902): drawn with the room image given to it, low at the front, whole inside the picture, its hung pieces on chains from the top edge, a quench trough for dipping hot metal in place of the bucket, scuttle and bars, the hung pieces smaller', 'A small parallax: when the view moves, the room foreground shifts a little against the room image', 'The facade stands; the room image a little smaller inside it, so the facade does not cover its edges', 'Claude\\'s: the foreground painted into the room first, then redrawn alone on magenta from that picture; parallax shares room image 0.92, workers 0.94, room foreground 0.97 of the view\\'s move'],
+    ask: ['F1e/F1f: the trough whole, the chains from the top edge: right now?', 'Parallax: is the shift the right size? (Pan, and switch Parallax off to compare)', 'The room inside the facade: is this the right amount of room showing?'],
   }},
 """
 s = re.sub(r"  \{\n    id: 'detail-9'.*?\n  \},\n", '', s, flags=re.S)

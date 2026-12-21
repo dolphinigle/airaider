@@ -52,10 +52,20 @@ for c, (x0, x1) in enumerate(cols):
     shadow('workers', RX + WX[c], FEET_R - 4, img.width * 0.85)
     items['workers'].append(dict(frames=names, x=RX + WX[c] - img.width / 2, y=FEET_R - img.height, w=img.width, h=img.height))
 for it in items['workers']: it['x'] = round(it['x']); it['y'] = round(it['y'])
-# room foreground (F1d): one picture in the room image's own frame, laid straight over it
+# room foreground (F1f, pt 1902): drawn in the room image's own frame; its hung pieces stay where drawn (chains off the top edge),
+# its low pieces are lifted, if need be, so their bases sit just above the band the walkway's top covers: they show whole
 S5 = 0.8
-fore = Image.open(f'{P}/F1d-keyed.png').convert('RGBA').resize((1672, 941), Image.LANCZOS); fore = save(fore, 'fore')
-put('fore', 'fore', fore, RX, RY)
+from scipy import ndimage
+fk = np.array(Image.open(f'{P}/F1f-keyed.png').convert('RGBA').resize((1672, 941), Image.LANCZOS))
+lab, n = ndimage.label(ndimage.binary_dilation(fk[..., 3] > 40, iterations=4))
+hung = fk.copy(); BASE = 941 - 80  # a low piece's base in room pixels: 80 px up, the walkway's top covers 70
+for i, sl in enumerate(ndimage.find_objects(lab), 1):
+    if sl[0].start < 941 // 2: continue  # hung pieces start near the top
+    piece = fk[sl].copy(); piece[..., 3] = np.where(lab[sl] == i, piece[..., 3], 0); hung[sl][lab[sl] == i] = 0
+    lift = max(0, sl[0].stop - BASE); img = save(Image.fromarray(piece), f'low{i}')
+    shadow('fore', RX + (sl[1].start + sl[1].stop) / 2, RY + sl[0].stop - lift - 6, (sl[1].stop - sl[1].start) * 0.95)  # whole now, so a contact shadow as the decorations have (pt 1880's reason for none no longer holds)
+    put('fore', f'low{i}', img, RX + sl[1].start, RY + sl[0].start - lift)
+fore = save(Image.fromarray(hung), 'fore'); items['fore'].insert(0, dict(src='fore.png', x=RX, y=RY, w=1672, h=941))
 put('facade', 'facade', fac, 0, 0)
 st = save(im('P3-00'), 'stairs', 0.8); put('stairs', 'stairs', st, W - st.width + 10, YW + 30 - st.height)
 # walkway and rail tile across the world
