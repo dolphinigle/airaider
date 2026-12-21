@@ -82,16 +82,19 @@ def same_box(names, out_names, s):
 ww, wh = same_box(['P5-00', 'P5-01'], ['walkerA', 'walkerB'], S5)
 items['walkway'].append(dict(shadow=1, x=round(ww * 0.15), y=round(FEET_W - 4 - ww * 0.06), w=round(ww * 0.7), h=round(ww * 0.12), walk=dict(from_=-ww, to=W, dur=16)))
 items['walkway'].append(dict(frames=['walkerA', 'walkerB'], x=0, y=FEET_W - wh, w=ww, h=wh, walk=dict(from_=-ww, to=W, dur=16)))
-DB = YW + 112 - rail.height + round(rail.height * 0.35)  # pt 1903: decorations stand at the rail, their bases just behind its top
-palm = save(im('P3-01'), 'palm', 0.54); shadow('decor', 60 + palm.width / 2, DB - 4, palm.width * 0.7); put('decor', 'palm', palm, 60, DB - palm.height)
+DB = YW + 112 - 6  # pts 1903, 1905: decorations stand touching the rail from behind, their bases on its base line (the rail hides their feet and pot bottoms)
+PALM_X = 230  # inside the demo's view (it crops the pan's 150 px at each side)
+palm = save(im('P3-01'), 'palm', 0.54); shadow('decor', PALM_X + palm.width / 2, DB - 4, palm.width * 0.7); put('decor', 'palm', palm, PALM_X, DB - palm.height)
 rack = save(im('P3-02'), 'rack', 0.6); shadow('decor', RX + 1100 + rack.width / 2, DB - 4, rack.width * 0.9); put('decor', 'rack', rack, RX + 1100, DB - rack.height)
-# depth (pt 1903, Claude's from the survey): the facade's soft inner shadow on everything behind it (room, workers, foreground), so
-# the room reads recessed behind the stone: the facade's stone mask shifted down-right, blurred, kept inside the opening only
+# depth (pts 1903, 1905, Claude's from the survey): the facade's soft inner shadow on everything behind it (room, workers,
+# foreground), so the room reads recessed behind the stone, inside the opening only
 from PIL import ImageFilter
 fa = np.array(fac)[..., 3] > 128; sm = np.zeros((H, W), bool); sm[:fa.shape[0], :fa.shape[1]] = fa
-sh = np.zeros_like(sm); sh[16:, 10:] = sm[:-16, :-10]
-b = np.array(Image.fromarray((sh * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(30))).astype(float) / 255
-al = np.clip(b * 0.85, 0, 0.6); al[sm] = 0; al[YW:] = 0
+# an inner shadow by distance from the stone (the survey's ranges: top of its range and past it: 55% at the edge, fading over ~150 px, a sixth of the
+# room's height; the stone shifted 12 px down first so the arch's shadow is the stronger, as light from above would cast)
+sh = np.zeros_like(sm); sh[12:] = sm[:-12]; sh |= sm
+d = ndimage.distance_transform_edt(~sh)
+al = 0.55 * np.exp(-d / 150); al[sm] = 0; al[YW:] = 0
 shade = Image.fromarray(np.dstack([np.full((H, W, 3), (14, 10, 8), np.uint8), (al * 255).astype(np.uint8)])); shade = save(shade, 'shade')
 items = {**{k: v for k, v in items.items() if k in ('room', 'workers', 'fore')}, 'shade': [dict(src='shade.png', x=0, y=0, w=W, h=H)], **{k: v for k, v in items.items() if k not in ('room', 'workers', 'fore')}}
 NAMES = dict(room='Room image', workers='Workers', fore='Room foreground', shade='Recess shadow (depth)', facade='Facade', stairs='Stairs', walkway='Walkway + walkers', decor='Decorations', rail='Rail')
