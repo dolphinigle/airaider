@@ -32,7 +32,20 @@ tab = f"""  {{
     ask: ['Do these read as one set? Anything to change before the layering sheet?'],
   }},
 """
-s = re.sub(r"  \{\n    id: 'detail-3'.*?\n  \},\n", '', s, flags=re.S)
+# Pt 1877: the same rooms colour-graded (grade.py) on their own tab beside the originals, for the designer to compare.
+gdir = os.path.join(here, 'samples', 'rooms-graded')
+if os.path.isdir(gdir):
+  gpics = '\n'.join(f"      {{ f: '{i}', t: '{esc(t)}', q: 'Graded: the warm cast taken out and saturation brought to the fort pictures\\' level (0.42), in code, nothing redrawn.' }}," for i, t, q in CAP if os.path.exists(os.path.join(gdir, i + '.jpg')))
+  tab += f"""  {{
+    id: 'detail-3g', name: 'Detail 3 graded: less brown, less saturated',
+    pics: [
+{gpics}
+    ],
+    brief: ['The designer: the rooms all read \\'brown\\' and too saturated; no colour coding per room, just more colourful (pt 1877)', 'The Detail 3 rooms as they are, colour-graded in code: a partial white balance takes out the warm cast, then saturation comes down to the fort pictures\\' level; flip between this tab and Detail 3 to compare'],
+    ask: ['Is this the colour you want? Stronger, weaker, or should the rooms be redrawn instead?'],
+  }},
+"""
+s = re.sub(r"  \{\n    id: 'detail-3g?'.*?\n  \},\n", '', s, flags=re.S)
 anchor = "];\nconst $ = id"
 assert anchor in s
 s = s.replace(anchor, tab + anchor, 1)

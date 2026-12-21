@@ -24,7 +24,7 @@ const TIER = {
        walk: 'a walkway of grey stone flagstones on carved stone brackets', face: 'its front face a band of dressed grey stone', rail: 'short round grey stone balusters under a dark stone top edge',
        season: 'autumn, a bright late afternoon' },
   4: { arch: 'an arch of carved pale stone with gold trim', walls: 'carved pale stone and dark wood with gold trim', base: 'carved stone, dark beams and iron',
-       walk: 'a walkway of polished dark wood boards edged in carved pale stone', face: 'its front face carved pale stone with a thin gold line', rail: 'slim black wrought-iron posts under a polished dark wood top rail, gilded finials on the end posts',
+       walk: 'a walkway of polished dark wood boards edged in carved pale stone', face: 'its front face carved pale stone with a thin gold line', rail: 'slim black wrought-iron posts under a polished dark wood top rail, gilded ball finials on the end posts',
        season: 'winter, a clear cold afternoon with light snow falling' },
 };
 
@@ -110,17 +110,17 @@ ROOMS.push(
     walker: null,
     decor: "two of the company's placed decorations: halfway along the walkway, a golden trophy cup on a short pedestal; at the far right end, two crossed battle axes on a wooden stand" },
   { id: "embassy", name: "the Embassy", tier: 4, below: false,
-    back: "hanging banners of foreign lands, each with a different beast emblem (a bear, an eagle, a serpent), a big map of the lands on the back wall showing only coastlines and mountains, a cabinet of sealed letters, a tall window showing the snowy winter sky",
-    strip: "In the worker strip, three envoys side by side with space between them, each beside their own waist-high writing stand: at the left, a full-figured grown human mercenary woman in her thirties with a strong jaw, in a fine coat, pressing a wax seal onto a folded letter, smiling; in the middle, a broad-shouldered grown elf mercenary man in his forties with a short beard, holding up a rolled letter tied with a ribbon, thoughtful; at the right, a broad grown orc mercenary man in a formal coat, pointing at a small globe on his stand, persuasive. Every letter, map and paper shows no writing.",
+    back: "hanging banners of foreign lands, each with a different beast emblem (a bear, an eagle, a serpent), a big map of the lands on the back wall showing only coastlines and mountains, no compass rose, a cabinet of letters closed with plain round wax seals, a tall window showing the snowy winter sky",
+    strip: "In the worker strip, three envoys side by side with space between them, each beside their own waist-high writing stand: at the left, a full-figured grown human mercenary woman in her thirties with a strong jaw, in a fine coat, pressing a wax seal onto a folded letter, smiling; in the middle, a broad-shouldered grown elf mercenary man in his forties with a short beard, holding up a rolled letter tied with a ribbon, thoughtful; at the right, a broad grown orc mercenary man in a formal coat, pointing at a small globe on his stand, persuasive. Every letter, map, paper and globe shows no writing.",
     front: "a small chest of gifts and a stack of sealed letters at the front of the floor; a small chandelier hung high at the top edge",
     walker: "A broad human mercenary man in a red cloak walks along the walkway from right to left",
-    decor: "two of the company's placed decorations: at the far left end of the walkway, a red velvet throne with gold legs; at the far right end, a model sailing ship on a stand" },
+    decor: "two of the company's placed decorations: at the far left end of the walkway, a small red velvet throne with gold legs, its seat at a standing figure's knee; at the far right end, a model sailing ship with full white sails set, on a stand" },
   { id: "thrallmess", name: "the Thrall Mess", tier: 2, below: false,
-    back: "a long plank table with benches along the back wall, a hearth with a big pot of stew, shelves of wooden bowls and cups, a window showing the summer sky",
-    strip: "The Thrall Mess has no workers: its thralls are at leisure on the front strip of floor, each apart from the others, in one row: at the left, a broad, bearded grown human thrall man in a patched tunic, sitting on his own stool, eating stew from a bowl, content; in the middle, a full-figured grown human thrall woman in her thirties with a strong jaw, in a worn work dress, standing with a wooden cup raised, laughing; at the right, a heavy grown orc thrall man sitting on the floor with his back against his own grain sack, eyes closed, dozing.",
+    back: "a long pale scrubbed-wood table pushed flat against the back wall with its benches tucked under it, a hearth with a big pot of stew at the left, shelves of bowls and cups at the right, a window showing the summer sky",
+    strip: "The Thrall Mess has no workers: its thralls are at leisure in the worker strip, each apart from the others, in one row: at the left, a broad, bearded grown human thrall man in a patched tunic, sitting on his own stool, eating stew from a bowl, content; in the middle, a full-figured grown human thrall woman in her thirties with a strong jaw, in a plain, whole work dress, standing with a wooden cup raised, laughing; at the right, a heavy grown orc thrall man sitting on the floor with his back against his own grain sack, eyes closed, dozing.",
     front: "a wooden bucket of water and a basket of bread at the front of the floor; strings of garlic hanging from a beam",
-    walker: "A broad grown orc thrall man in a worn tunic walks along the walkway from left to right, carrying a pot",
-    decor: "one of the company's placed decorations: a songbird cage with two yellow birds on a waist-high stand at the very front of the walkway, directly in front of the walking orc, overlapping his legs and hip, he plainly visible from the waist up" },
+    walker: "A broad grown orc thrall man in a plain tunic walks along the walkway from left to right, carrying a covered basket",
+    decor: "one of the company's placed decorations: a songbird cage with two yellow birds on a low stand, the cage top level with his waist, at the very front of the walkway, directly in front of the walking orc, overlapping his legs and hip, he plainly visible from the waist up" },
   { id: "broker", name: "the Broker's Hall", tier: 3, below: false,
     back: "a raised wooden platform with a rail, a broker's desk with a ledger and a scale, empty iron cages along the back wall, banners with a beast emblem, a round window showing the autumn sky",
     strip: "In the worker strip, four figures evenly spread across the full width: at the left, a handler, a broad grown human mercenary man in a leather coat, holding a closed ledger and giving an order with a raised finger, stern; next, a captive, a broad grown human man in his thirties with a beard, in a plain long-sleeved knee-length linen smock, his wrists in iron cuffs joined by a short chain, standing straight and still with his eyes down, sullen, unhurt; next, a second handler, a full-figured grown human mercenary woman in her thirties with a strong jaw, in a high-collared coat, arms folded, watching and appraising; at the right, a third handler, a wolfman mercenary counting coins into a pouch, smug.",
@@ -137,25 +137,36 @@ const LOOK = {
   museum: ['one round window high in the middle, just under the ceiling', 'polished black-and-white chequered marble with a long red carpet runner'],
   tavern: ['no window: hanging tankards on pegs instead', 'cobbles with a round faded red rug in the middle'],
   scriptorium: ['no wall window: a square skylight in the ceiling at the left, its light falling on the desks', 'stone pavers with a long woven green-and-cream rug'],
-  thrallmess: ['one small square window high at the far right, above the shelf of bowls', 'packed earth strewn with dry rushes'],
+  thrallmess: ['one small square window high at the far right, above the shelf of bowls, a single open pane with a wooden shutter', 'packed earth strewn with dry rushes'],
   trainingground: ['one wide, low window in the middle, sill at waist height, shutters folded back', 'sand with two woven straw practice mats'],
   trainingpit: ['one small shuttered square window low, at shoulder height, a little left of centre', 'sand, scuffed where the trainee swings'],
-  embassy: ['two tall narrow arched windows in the middle, one at each side of the big map', 'a large patterned carpet in deep blue and gold'],
+  embassy: ['two tall narrow arched windows in the middle, one at each side of the big map, each one tall clear pane', 'a large patterned carpet in deep blue and gold'],
   broker: ['one small window with iron bars high in the left third', 'flagstones with a big worn brown hide rug'],
   cells: [null, 'packed earth with straw heaped in each cell'],
   torture: [null, 'large square stone slabs with an iron drain grate in the middle'],
   warehouse: [null, 'heavy wide timber floorboards dusted with spilled grain'],
 };
+// Round 4 (the designer, after pt 1876: "i dont think you want to attach smithy as reference, because it causes color issue. al of
+// them are kindaj ust \"brown\"?"). Measured: the Smithy reference is 90% warm brown and red with no blue or green, and the rooms
+// came out the same (0-5% blue, no green), while the tier forts hold 13-22% blue. So a room is drawn with the tier fort alone
+// (materials), its framing and depth in words, and the forts' colour treatment (COLOURS). Run: node prepare-rooms.mjs colour [ids...] -> <id>-c.txt
+// The designer, on seeing the plan: "i dont want you to COLOR CODE the rooms. just make them more colorful ... or basically make
+// them not \"saturated\"." So no palette per room: one colour line for every room (measured: the rooms ran at saturation
+// 0.48-0.64 against the forts' 0.36-0.44, and one warm cast over everything).
+const COLOURS = 'Colour: every thing in its own natural colour, as in the attached fort picture: stone grey, plaster white, wood in several different tones, metal, cloth and banners in their own dyes, plants green, the sky blue. Clear, neutral light and soft, moderate saturation, like the attached picture, with no single colour cast over the room.';
+const COLOUR = process.argv[2] === 'colour';
 const prompt = (r) => {
   const look = LOOK[r.id] || [];
   const t = TIER[r.tier];
   const where = r.below
     ? `It is a basement room dug below the ground, its walls framed in ${t.base}, with no window, lit by its own lamps and fire.`
-    : `Its walls are ${t.walls}${r.id === 'farm' || r.id === 'gate' ? '' : look[0] ? `; its windows are its own, not the first picture's: ${look[0]}${/no window|no wall window/.test(look[0]) ? '' : `, showing ${t.season}`}` : `, and its window shows ${t.season}`}.`;
+    : `Its walls are ${t.walls}${r.id === 'farm' || r.id === 'gate' ? '' : look[0] ? `; ${COLOUR ? 'its windows: ' : 'its windows are its own, not the first picture\'s: '}${look[0]}${/no window|no wall window/.test(look[0]) ? '' : `, showing ${t.season}`}` : `, and its window shows ${t.season}`}.`;
   const floor = look[1] ? ` Its floor: ${look[1]}.` : '';
   return [
-    `The first attached picture shows how one room of this game's fort is drawn; the second shows the whole fort at this upgrade tier. Draw a new picture of one room of the same fort in the same way: ${r.name}, in the same finished 2D side-view fantasy management game art, the scene only, no interface. 16:9 landscape, 1920 × 1080. Take the room's framing, scale, figure size and finish from the first picture, and only the materials and colours from the second.`,
-    `The room fills the frame: one wide room cut open at the front and seen straight from the side, very slightly from above so its floor shows, ${t.arch} framing the opening, with only a sliver of the fort's wall at each side edge; no other rooms, and no sign anywhere. ${where}${floor} It is built in three layers from back to front, only as deep as the room in the first picture:\n1. The room itself: ${r.open ? `${r.back}` : `its back wall a short way behind the opening, with the room's things along it and the ceiling beams along the top: ${r.back}`}.\n2. The worker strip: a clear band of floor in front of that, where the room's people stand, sit or lie side by side in one row.\n3. The room's foreground: low pieces at the front edge of the floor, below the people's knees, and things hanging from above their heads.`,
+    COLOUR
+      ? `The attached picture shows this game's whole fort at this upgrade tier. Draw a new picture of one room of that fort, close up: ${r.name}, in the same finished 2D side-view fantasy management game art, the scene only, no interface. 16:9 landscape, 1920 × 1080. Take only the building materials from the attached picture. The room's colours are its own.`
+      : `The first attached picture shows how one room of this game's fort is drawn; the second shows the whole fort at this upgrade tier. Draw a new picture of one room of the same fort in the same way: ${r.name}, in the same finished 2D side-view fantasy management game art, the scene only, no interface. 16:9 landscape, 1920 × 1080. Take the room's framing, scale, figure size and finish from the first picture, and only the materials and colours from the second.`,
+    `The room fills the frame: one wide room cut open at the front and seen straight from the side, very slightly from above so its floor shows, ${t.arch} framing the opening, with only a sliver of the fort's wall at each side edge; no other rooms, and no sign anywhere. ${where}${floor} It is built in three layers from back to front, ${COLOUR ? 'a shallow room: the back wall stands just behind the people, and the floor between them and the walkway is a narrow band' : 'only as deep as the room in the first picture'}:\n1. The room itself: ${r.open ? `${r.back}` : `its back wall a short way behind the opening, with the room's things along it and the ceiling beams along the top: ${COLOUR && look[0] ? r.back.replace(/,? an? (?:tall |round )?window showing the [a-z ]+?(?=[;,.]|$)/, '') : r.back}`}.\n2. The worker strip: a clear band of floor in front of that, where the room's people stand, sit or lie side by side in one row.\n3. The room's foreground: low pieces at the front edge of the floor, below the people's knees, and things hanging from above their heads.`,
     `${r.strip}${r.noPeople ? '' : ' Every person\'s face shows how they feel.'} The room's foreground: ${r.front}. Everything in the room stays inside it, behind the walkway.`,
     `In front of the room runs the corridor: ${t.walk}, one step lower than the room floor, along the whole bottom of the frame, about a fifth of the frame's height, ${t.face}. Its front edge carries a low rail only as tall as a boot: ${t.rail}. ${r.walker ? `${r.walker}, along the back half of the walkway, ${r.walker.includes('woman') ? 'her' : 'his'} boots behind the rail.` : 'No one walks on the walkway.'} The walkway also holds ${r.decor}; each decoration is in the same chunky outlined sprite finish as the figures and stands on the walkway's narrow front lip, in front of the rail${r.walker ? ', hiding any part of a walker behind it' : ''}.`,
     `The people are humans, elves, dragonkin, orcs and wolfmen. Wolfmen are always men; dragonkin men are fully scaled with dragon heads, and a dragonkin woman has a human face with horns and a tail; every woman has a human face. Mercenaries wear their own gear; thralls and captives are good-looking adults. Every figure is a grown adult: the women have mature womanly figures and defined adult faces, the men broad adult builds with thick arms and wide shoulders. The figures are game sprites, adults chibi only in head size, each about half the room's height, all the same full height as one another when standing (distant scenery figures aside); there are no slim, slight or short figures and no round childlike faces. Every woman wears a full top, dress or shift that covers her chest. Every banner bears only a beast emblem.`,
@@ -163,10 +174,34 @@ const prompt = (r) => {
   ].join('\n\n');
 };
 
+// The colour round's fixes to the shared lines (two prompt readers, round 4): the reference only for the tier's build, a ranked
+// palette, no brown-pulling style words, the rail set back so decorations have a lip, figure size in frame terms, no roster of
+// absent peoples, adult faces named.
+const colourFix = (text, r) => {
+  const F = [
+    ['Take only the building materials from the attached picture. The room\'s colours are its own.',
+     'Take the building materials and the colour treatment from the attached picture. ' + COLOURS],
+    ['high summer, a warm golden afternoon', 'high summer, a bright clear day', 'optional'],
+    ['the ceiling beams along the top', 'the ceiling along the top', 'optional'],
+    ['Its front edge carries a low rail only as tall as a boot:', 'A low rail only as tall as a boot stands a hand\'s width back from its front edge, leaving a narrow front lip:'],
+    ['The people are humans, elves, dragonkin, orcs and wolfmen.', 'In this world the peoples are humans, elves, dragonkin, orcs and wolfmen; this picture shows only the people named above.'],
+    ['each about half the room\'s height', 'each standing figure about two-fifths of the frame\'s height'],
+    ...(r.id === 'gate' ? [] : [[' (distant scenery figures aside)', '']]),
+    ['Every banner bears', 'Every window is one clear pane or has only upright bars, never crossing bars. Any banner bears'],
+    ['lived-in surfaces, layered depth and small props', 'cared-for surfaces and small props'],
+    ['warm midtones', 'clean midtones'],
+    ['Super-deformed anime miniatures', 'Super-deformed anime figures'],
+    ['Expressive anime eyes,', 'Expressive anime eyes in defined adult faces,'],
+  ];
+  for (const [a, b, opt] of F) { if (!opt && !text.includes(a)) throw new Error(`${r.id}: missing "${a.slice(0, 50)}"`); text = text.split(a).join(b); }
+  return text;
+};
+
 mkdirSync('prompts/rooms', { recursive: true });
-const only = process.argv[2] === 'round2' ? new Set(['trainingpit', 'trainingground', 'embassy', 'thrallmess', 'broker']) : null;
+const only = process.argv[2] === 'round2' ? new Set(['trainingpit', 'trainingground', 'embassy', 'thrallmess', 'broker'])
+  : COLOUR && process.argv.length > 3 ? new Set(process.argv.slice(3)) : null;
 for (const r of ROOMS.filter(r => !only || only.has(r.id))) {
-  const text = prompt(r);
-  writeFileSync(`prompts/rooms/${r.id}.txt`, text + '\n');
+  const text = COLOUR ? colourFix(prompt(r), r) : prompt(r);
+  writeFileSync(`prompts/rooms/${r.id}${COLOUR ? '-c' : ''}.txt`, text + '\n');
   console.log(r.id, `T${r.tier}`, text.split(/\s+/).length, 'words');
 }
