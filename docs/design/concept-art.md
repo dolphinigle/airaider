@@ -1,0 +1,97 @@
+# Concept art: the core document
+
+Every **accepted** concept picture of the game, where its file is, what it shows and what it settles. The pictures themselves are in [`docs/img/concept-art/`](../img/concept-art/), one folder for the lot, so a session or a person can look at them without opening experiments or pages.
+
+This page lists and points. The rules that the pictures settle live in one home each: the general art rules in [art.md](art.md), the fort and its rooms in [scene-art.md](scene-art.md#for-the-rooms-when-they-are-redone), quest staging in [presentation.md](presentation.md). Sources are cited in brackets: D-1103 points ("pt") and experiments (E-). Updated 2026-12-21.
+
+## 1. What is accepted
+
+| Set | Files | Accepted | Made in | Page tab |
+|---|---|---|---|---|
+| The Hold, whole base: a merc, a thrall and a mixed company at T1 to T4 | `hold/final/{merc,thrall,mixed}-T1..T4.jpg` (12) | pt 1864; tiered walkways, rails and stairs pt 1865 | [E-0605](../../experiments/E-0605-hold-concept-decorations-ladders-and-the-panorama-then-the-n/README.md) finals | Final: merc / thrall / mixed company |
+| The Hold, 2 × 3 zoom: three bays by two storeys, mixed company, T3 | `hold/detail-1-zoom-2x3-mixed-T3.jpg` | pts 1869-1871 | [E-0606](../../experiments/E-0606-hold-detail-concepts-for-the-mixed-company-a-2x3-zoom-one-ro/README.md) detail 1 | Detail 1 |
+| One room: the Smithy, mixed company, T3 | `hold/detail-2-smithy-mixed-T3.jpg` | pts 1871, 1872 | E-0606 detail 2 | Detail 2 |
+| Fourteen single rooms, mixed company, T1 to T4 | `hold/rooms/<room>-T<n>.jpg` (14) | pts 1873, 1875, 1876, 1877 | E-0606 detail 3 | Detail 3 |
+| A quest from first steps to homecoming: The Sky Isles | `quest/sky-isles-A..G-*.jpg` (7) | pt 1829 | [E-0601](../../experiments/E-0601-quest-concept-art-from-the-first-steps-to-the-boss-and-back/README.md) | the [Sky Isles page](https://chatgpt.com/space/page_178235cf0b588191aea8365cabefa4b3) |
+
+The Hold pictures are also on the [Base screen concept art](https://claude.ai/artifact/7wM1UY2H9woDuXdiMBt5d7) page, one tab per set.
+
+Character art (merc, thrall and enemy looks) is not concept art in this sense: the character tables and their pictures are in [unit-art.md](unit-art.md) and [enemy-art.md](enemy-art.md).
+
+## 2. The Hold
+
+### The whole base (12)
+
+One brief draws the whole fort, zoomed out, for three companies: the merc company (red banner, gold wolf), the thrall company (black banner, white bull, iron grilles on some windows) and the mixed company (blue banner, silver stag). The art set is shared; only the buildings built and the people differ (pt 1846). Each tier is one season and one build:
+
+| Tier | Materials | Rooms | Season |
+|---|---|---|---|
+| T1 | logs, shingle roofs; plain timber walkways, thin-post rails, wooden stairs | 5 up, 1 below | spring |
+| T2 | timber framing and plaster, terracotta roofs; honey timber walkways, plastered fronts, terracotta-red rails, timber stairs | 9 up, 2 below | summer |
+| T3 | dressed stone, round arches, slate roofs; grey flagstone walkways on stone brackets, stone balustrades and stairs | 13 up, 4 below | autumn |
+| T4 | carved stone, dark wood and gold, gilded slate roofs; dark wood walkways edged in pale stone, black iron rails with gold, pale stone stairs | 18 up, 8 below | winter |
+
+### The 2 × 3 zoom (1)
+
+Three bays by two storeys of the mixed company's T3 fort: upper Kitchen, Smithy, Dormitory; lower Library, Mess Hall, Infirmary. A stair in front of the left bay, a walker on each walkway, two decorations. It fixes how deep a room is: the room background, the worker slot, then the foregrounds, like the Infirmary and Dormitory here (pts 1870, 1871); and that a room shows where its worker works, a Library being a desk with open books before its shelves (pt 1869).
+
+### One room: the Smithy (1)
+
+The Smithy alone in its layers: forge, racks and a window along the back wall; three workers at their own stations (a human thrall at the bellows, a dragonkin merc at the anvil, an orc thrall at the grindstone); low pieces at the floor's front and chains and a lantern hung above; the stone walkway one step lower with a boot-high balustrade, a walker, and a potted palm on the walkway overlapping her (the decoration layer, pt 1872).
+
+### Fourteen rooms (14)
+
+| File | Room | What it shows |
+|---|---|---|
+| `dormitory-T2` | Dormitory | The maid shakes out a blanket; two mercs rest on their own bedrolls and packs, the bunks empty (resting is posed in the sprite, pt 1873). |
+| `cells-T1` | Thrall cells (Prison) | Basement. Three captives in linen smocks, one a cell; the bars are the room foreground. An orc guard walks the walkway. |
+| `museum-T4` | Museum (prestige) | The archaeologist at his pedestal; velvet rope posts; a wolfman behind a gold candelabra on the walkway. |
+| `tavern-T3` | Tavern (morale) | The barkeep at her counter end; two mercs at rest with tankards; no window, tankards on pegs. |
+| `farm-T1` | Farm | Open back onto a spring meadow; two thralls and a merc among the crop rows. |
+| `warehouse-T2` | Warehouse (no workers) | Basement. Crates and sacks in the worker slot; an orc thrall carries a crate behind a treasure chest. |
+| `gate-T3` | The Gate | Open at the back onto the road, newcomers far down it; a dragonkin newcomer in from the back gateway. |
+| `torture-T4` | Torture Chamber | Basement. Three merc torturers at their own work (their work is the Control); no captive (pt 1875). |
+| `scriptorium-T2` | Scriptorium (workshop) | Three scribes at slanted desks; pages show only wavy lines; a ceiling skylight. |
+| `trainingpit-T1` | Training Pit | The merc trainer; his thrall trainee at a straw post; an empty suit of armour in front of the walker. |
+| `trainingground-T3` | Training Ground | Two merc trainers and a merc trainee; straw practice mats. |
+| `embassy-T4` | Embassy | Three envoys at their stands under banners of foreign lands; a blue-and-gold carpet. |
+| `thrallmess-T2` | Thrall Mess | No Job: three thralls at leisure in their own poses, off the room's benches (pt 1875). |
+| `broker-T3` | Broker's Hall | Three merc handlers training a captive's Obedience; the captive in a smock and cuffs, unhurt. |
+
+Every room has its own window place and floor (pt 1876), and walkway decorations vary in kind and place: the ends, the middle, in front of a walker (pt 1873).
+
+### What the Hold pictures settle
+
+The rules are written out in [scene-art.md](scene-art.md#for-the-rooms-when-they-are-redone); in one line each:
+- **Layers, back to front:** room image, workers, room foreground, walkway with walkers, rail, decorations, stairs (pts 1822-1856).
+- **Depth:** background, worker slot, foregrounds, no deeper (pt 1871).
+- **Tiers:** facade, walkways, rails and stairs all follow the tier (pts 1838, 1865).
+- **A room shows only who the game puts there** (pt 1875); resting and leisure are posed in the unit's own sprite (pt 1873).
+- **Each room its own windows and floor** (pt 1876).
+- **Figures:** Shaded Mini sprites, every one a grown adult, read person by person ([art.md section 3](art.md#people-in-any-picture)).
+
+## 3. The Sky Isles (7)
+
+One squad through seven paintings, from travel to homecoming: A chain bridge, B storm rod, C first fight, D boss entrance, E rimefall, F hoard, G homecoming. Use C and E together for the difference between an ordinary hit and a frost critical, B and G for credit to individual mercs. Character details, route icons and numbers vary between drawings; the exact interface and effects timing remain open. Rules: [presentation.md](presentation.md), [scene-art.md](scene-art.md) "Quest rooms".
+
+## 4. Not accepted
+
+- **The merc rounds 2-6** after the finals (wider rooms, painted wall colours, a composite over one landscape, smaller figures; pts 1858-1862) were dropped (pt 1864).
+- **The Codex rounds** E-0592 to E-0601's Hold work are history, not a source (pt 1831).
+- **The colour round** on the fourteen rooms (no Smithy reference, a colour grade toward the forts) was set aside: "ok nvm, ignore this iteration. Detail 3 is fine." (pt 1877). `grade.py` and `prepare-rooms.mjs colour` stay in E-0606 as an untaken option.
+
+## 5. Next
+
+In order, for the mixed company, one picture at a time, each shown to the designer before the next (pt 1868):
+1. **The layering sheet:** one room taken apart into its layers (room image, workers, room foreground, walkway and walker, rail, decorations, stairs), so each layer reads as its own piece.
+2. **The work sprites:** the workers' looping work poses with their station inside the sprite (pt 1835).
+
+Then pt 1847's camp-work redo, which waits for the work-sprite concept.
+
+## 6. How the pictures are made
+
+Briefs are written from the designer's verbatim points and the settled data (v5 ledger, decor list), never from Codex records (pt 1831). Pictures are drawn on the Codex subscription image tool (`draw.sh` in E-0606); a fix is an edit on the picture, merged back so untouched pixels stay (`merge.py`). Before a draw, two zero-context prompt readers; after it, code checks (size, mode, hashes) and Haiku reads only: content against the brief, and every figure's age read person by person. Method lessons are in [findings.md](../findings.md) (E-0605, E-0606).
+
+## 7. Updating this page
+
+When the designer accepts a concept picture: copy it into `docs/img/concept-art/` under a plain name, add its row here with the point that accepted it, and write any rule it settles into its home page (section 1's links), not here. A dropped set moves to section 4.
