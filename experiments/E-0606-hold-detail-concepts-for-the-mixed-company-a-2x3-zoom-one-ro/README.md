@@ -78,8 +78,16 @@ The Dormitory went first as the pilot (114 s): the resting men on their own bedr
 
 **Set aside (pt 1877).** Shown the graded tab, the designer: "ok nvm, ignore this iteration. Detail 3 is fine." The graded tab and `samples/rooms-graded/` are removed (the grade is reproducible: `grade.py` on `samples/rooms/`); `grade.py` and `prepare-rooms.mjs colour` stay as an untaken option. Detail 3 is accepted as round 3 left it.
 
+### Detail 4: the layering sheet (L1)
+
+The designer, after detail 3: "go ahead and create the layering concept art". The accepted one-room Smithy (R3m, detail 2) attached; `prompts/L1.txt` asks for that room pulled apart into eight flats like theatre flats, fanned from the back at the left to the front at the right, each labelled: ROOM, WORKERS (each with his station inside his own sprite, pt 1835), ROOM FOREGROUND, FACADE, WALKWAY (with the walker), RAIL, DECORATIONS, STAIRS (a new piece: the room has no stair). The order is scene-art.md's; *Claude's, to confirm:* the facade (the tier's arch and piers, shared by every building at a tier, pt 1846) as its own layer between the room foreground and the walkway. The land behind (pt 1852) is not on the sheet.
+
+Two zero-context readers found, all fixed before the draw: "each flat smaller than the one behind" runs against perspective and would shrink the woman (now all the same size); "overlapping" against "clear space between them" (now spread apart, cut-out flats as clear panes with a pale outline, so nothing on one hides another); labels under a flat fall under the next (now above its top-left corner); the numbered list and "1920 × 1080" could be drawn as text; the window, the swords' guards, the spear rack's crossbar and corner-to-corner guide lines could read as crosses (now no panes, small round guards, a slotted base, no guide lines); the bellows and chains could repeat on the room flat; a negative list of childlike words (now positive adult cues). Two suggestions were not taken: renaming the thrall and his cuffs (the accepted Smithy carries both with no refusal) and putting the decorations behind the rail (the accepted order puts them in front, pt 1853).
+
+Draw: 77 s, first try, 1672 × 941 opaque RGB. Haiku: eight flats in order, every label spelled right, no other text; every piece on its own flat, none repeated; the same room, people and style as the reference; every figure clearly adult, the woman's chest covered. The stair and walkway came out the same warm stone (the reference's light), so they match. **Miss:** no lantern on the room foreground flat. One edit (`prompts/L1e.txt`, 123 s), merged (GROW=31, 14% of the frame): a lantern on its own chain at the flat's top, covering nothing; nothing else changed. Haiku also named sword crossguards and the stands' X braces; the accepted Smithy has the same swords and the rule is about religious crosses, so they stay. Page tab "Detail 4: layering (mixed, T3)" with the stacked Smithy beside it, version 1797843393-b563; [L1](samples/L1.jpg).
+
 ## Verdict
 
 ## Next
 
-Detail 3 accepted (pt 1877). Next: the layering sheet for the mixed company, then the work sprites, one at a time, each shown before the next.
+Detail 3 accepted (pt 1877). The layering sheet (detail 4) is shown, waiting for the designer. Then the work sprites, one picture, shown before anything after it.
