@@ -39,6 +39,17 @@ The designer saw a style whiplash between the orc and the two women (they had be
 
 Page tab "Round 2: redone in one style".
 
+### Round 3: the game's sprite style; melee, ranged and magic (pt 1920)
+
+The designer asked whether the game's sprite style is closer to round 1's orc, and for a ranged and a magic attack beside the melee one. **The style check** (Haiku, blind: crops of both rounds' figures against the approved Shaded Mini F sheets, E-0586 03F and 04F): no figure was close. The round 1 orc 3-4 of 10 (7 in a second blind run), the round 2 orc 4, the women of both rounds 2-4: slim, about 5 heads, painterly, detailed anime faces, where the sheets are about 3 heads, one thick even outline, flat cel. So the quest prompt pulled every figure toward illustration, the women most; the edits of round 1 were not the only cause.
+
+**Fix:** the two sheets attached to every draw as the figures' style (`make-sprite-style.py`: Q3 -> Q8 curio, Q5 -> Q9 melee, Q6 -> Q10 ranged, Q7 -> Q11 magic; `make-attacks.py` writes Q6, Q7 from Q5), the style named in the figure line; readers' fixes: bullets in left-to-right order, the arrow's streak an arc over the orc, the spell a round burst around its target (a column with sparks out sideways reads as a cross), heights as ratios (at three heads "at his chin" would make the women small), the posts' tops under the lintel.
+
+- **Reads:** style match 6-7 of 10 in all four (was 2-4); one style within each picture; every figure an adult; one attacker in each fight, traceable for the arrow; no crosses, text, magenta or grid. Concept art 7/10 each. Second blind run (old and new crops mixed): new orc 8, round 1 orc 7, new women 5-6, round 2 women 3-4, round 1 women 3.
+- **Open:** the figures still come out about 4 heads (sheets 3), the women most; the spell has no line from caster to target (the shared gold ties them).
+
+Samples: [curio-3](samples/curio-3.jpg), [melee-3](samples/melee-3.jpg), [ranged-3](samples/ranged-3.jpg), [magic-3](samples/magic-3.jpg). Page tab "Round 3".
+
 ## Verdict
 
 Shown to the designer; waiting for the verdict.
