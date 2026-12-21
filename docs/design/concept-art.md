@@ -2,7 +2,7 @@
 
 Every **accepted** concept picture of the game, where its file is, what it shows and what it settles. The pictures themselves are in [`docs/img/concept-art/`](../img/concept-art/), one folder for the lot, so a session or a person can look at them without opening experiments or pages.
 
-This page lists and points. The rules that the pictures settle live in one home each: the general art rules in [art.md](art.md), the fort and its rooms in [scene-art.md](scene-art.md#for-the-rooms-when-they-are-redone), quest staging in [presentation.md](presentation.md). Sources are cited in brackets: D-1103 points ("pt") and experiments (E-). Updated 2026-12-21.
+This page lists and points. The rules that the pictures settle live in one home each: the general art rules in [art.md](art.md), the fort and its rooms in [scene-art.md](scene-art.md#for-the-rooms-when-they-are-redone), quest staging in [presentation.md](presentation.md). Sources are cited in brackets: D-1103 points ("pt") and experiments (E-). Updated 2026-12-22.
 
 ## 1. What is accepted
 
@@ -15,6 +15,7 @@ This page lists and points. The rules that the pictures settle live in one home 
 | The room image alone: the Smithy's empty room with its particle effects, mixed company, T3 | `hold/detail-5-room-image-smithy-mixed-T3.jpg` | pt 1886 | E-0606 detail 5 (L3) | Detail 5 |
 | The work sprites: eight workers' work poses as a sheet, and the eight in their rooms with the layers, mixed company, T3 | `hold/detail-6-work-sprites-sheet-mixed.jpg`, `hold/detail-6-work-sprites-in-rooms-mixed-T3.jpg` | pt 1897 (pts 1887-1894) | E-0606 detail 6 (W6s, W10) | Detail 6 |
 | The layering: the Smithy pulled apart into its eight layers, the same pieces stacked, and the live demo's cut-out pieces, mixed company, T3 | `hold/detail-7-layering-sheet-mixed-T3.jpg`, `hold/detail-7-layers-stacked-mixed-T3.jpg`, `hold/detail-7-layer-pieces/` (21 pieces and `layout.json`) | pt 1899 (pts 1878-1880, 1898) | E-0606 detail 7 (L5, P1-P5) | Detail 7 (with the demo) |
+| Two rooms built from their layers: the Smithy at T3 and the Broker's Hall at T4, each stacked from its own room image, work sprites and room foreground and its tier's facade, walkway, decorations and rail, mixed company | Smithy: `hold/detail-9-smithy-layers-stacked-mixed-T3.jpg`, `hold/detail-9-smithy-foreground-in-room-mixed-T3.jpg`, `hold/detail-8-smithy-layers-full-size/` (facade, stair, walkway with walkers, decorations, rail, the foreground cut out), `hold/detail-9-smithy-layer-pieces/` (pieces and `layout.json`); Broker's Hall: `hold/detail-11-broker-layers-stacked-mixed-T4.jpg`, `hold/detail-11-broker-room-image-mixed.jpg`, `hold/detail-11-broker-work-sprites-mixed.jpg`, `hold/detail-11-broker-foreground-in-room-mixed.jpg`, `hold/detail-11-broker-layer-pieces/` (the T4 sheets, pieces and `layout.json`) | pt 1917 (pts 1900-1916) | E-0606 details 8-11 | Detail 8, 9, 11 (live demos on 9 and 11) |
 | A quest from first steps to homecoming: The Sky Isles | `quest/sky-isles-A..G-*.jpg` (7) | pt 1829 | [E-0601](../../experiments/E-0601-quest-concept-art-from-the-first-steps-to-the-boss-and-back/README.md) | the [Sky Isles page](https://chatgpt.com/space/page_178235cf0b588191aea8365cabefa4b3) |
 
 The Hold pictures are also on the [Base screen concept art](https://claude.ai/artifact/7wM1UY2H9woDuXdiMBt5d7) page, one tab per set.
@@ -99,11 +100,29 @@ How one room bay is built, accepted as the sheet, the frozen stack and the live 
 
 Every room has its own window place and floor (pt 1876), and walkway decorations vary in kind and place: the ends, the middle, in front of a walker (pt 1873).
 
+### Two rooms layered (2 rooms, their pieces and demos)
+
+The concept of a room built from its layers, accepted as two rooms (pt 1917): the **Smithy at T3** and the **Broker's Hall at T4**, each stacked by code from separate pieces and played live on the page (Detail 9 the Smithy, Detail 11 the Broker's Hall; the older tabs carry the depth trials). They refine [The layering](#the-layering-2-and-a-demo); where they differ, these stand.
+
+**What each room shows:**
+- **Smithy (T3):** the room image L3 (forge, tool wall, window over a workbench, trough; sparks, smoke, motes); three workers at bellows, anvil and grindstone; the room foreground a long iron-banded oak quench trough for dipping hot metal, standing whole at the front, and a small lantern and a hoist hook on chains from the top edge (pts 1901-1905); the T3 facade (a shallow stone arch on slim piers, ivy, a wall lantern), the T3 stair, the grey flagstone walkway, a palm and a spear rack at the rail, the stone balustrade. The full-size layers (pt 1900) are filed with it.
+- **Broker's Hall (T4):** the room image a whole section of the building with depth (pt 1909): an archway onto a corridor of barred cells receding to a glow, captives in the nearest cells drawn as people with generic faces (plain adult faces belonging to no one in particular; muscular men and shapely women, clothed, unhurt; pt 1912), the broker's desk with chairs, a stag banner, a board of notices with sketched faces and coins and no writing, restraints hung apart on pegs; three agents training thralls' obedience, the thrall a dark slate silhouette inside each agent's sprite, command then response (pt 1910); the room foreground a short low table of training tools (hide whips, a stick, rope, cuffs) and a hung lantern (pt 1910); the T4 set (pt 1914): a carved pale stone facade with gilding, a dark wood walkway on pale stone corbels, a black iron rail with a dark wood top rail and gilded balls, a stone urn with an orange tree and a bronze lion; no stair (pt 1915).
+
+**What they settle** (on top of The layering):
+- **Concept rooms differ on purpose:** each may show its own tier and choices (pts 1913-1915).
+- **Room image:** need not be furniture along one wall; it may be a whole section with depth, such as a corridor receding behind an archway (pt 1909). Figures painted into it (captives in cells) are people with generic faces, not silhouettes (pt 1912). It sits a little inside the facade's opening: the arch's crown at its top edge, 16 px of each side under the piers (pt 1901).
+- **Workers:** where they stand is the AI's choice, not fixed slots, up to five in a room (pt 1900; shown, Detail 8: two at the forge end, five at two depths). In the Broker's Hall they are agents training thralls (pt 1910).
+- **Room foreground:** its pieces touch the picture's border but stay whole: low pieces with their feet on the bottom edge, hung pieces on chains running to the top edge; sized small (pts 1901-1903). It is painted into the room image first, so it fits, then redrawn alone on magenta from that picture (pt 1901). In the stack a low piece sits just behind the walkway's top (its base 36 px above the room's bottom edge); now that it stands whole it gets a contact shadow like the decorations (Claude's, pt 1902).
+- **Decorations** touch the rail from behind, their bases on its base line (pt 1905).
+- **Depth:** a small parallax alone (pt 1916): when the view moves the room image follows 92% of the move, the workers 94%, the room foreground 97%, the facade and everything in front 100% (pt 1901). No recess shadow, back-wall dimming, dark rail or wider parallax (pts 1905, 1908, 1916).
+
+**How the pieces were made** (E-0606 details 8-11): as in The layering, plus: a sheet with the agent and the silhouette as separate shapes is cut by columns found by its alpha; flat silhouette grey is recoloured dark slate by code so it reads on stone; a low piece drawn too large may be scaled and moved by code (the Broker's table at 60%); a T4 facade drawn with its pilasters inset was carried out to the picture's edges. `compose-room.py` builds any room from its pieces and a tier's set (`TIER`, `HIDE`).
+
 ### What the Hold pictures settle
 
 The rules are written out in [scene-art.md](scene-art.md#for-the-rooms-when-they-are-redone); in one line each:
-- **Layers, back to front:** room image, workers, room foreground, facade, stairs, walkway with walkers, decorations, rail (pts 1822-1856, 1879, 1880, 1899); placement and how pieces are made in [The layering](#the-layering-2-and-a-demo).
-- **Depth:** background, worker slot, foregrounds, no deeper (pt 1871).
+- **Layers, back to front:** room image, workers, room foreground, facade, stairs, walkway with walkers, decorations, rail (pts 1822-1856, 1879, 1880, 1899); placement and how pieces are made in [The layering](#the-layering-2-and-a-demo) and [Two rooms layered](#two-rooms-layered-2-rooms-their-pieces-and-demos) (pt 1917).
+- **Depth:** background, worker slot, foregrounds (pt 1871); a room image may show a whole section with depth (pt 1909); depth in play by a small parallax alone (pt 1916).
 - **Tiers:** facade, walkways, rails and stairs all follow the tier (pts 1838, 1865).
 - **A room shows only who the game puts there** (pt 1875); resting and leisure are posed in the unit's own sprite (pt 1873).
 - **Each room its own windows and floor** (pt 1876).
@@ -121,11 +140,12 @@ One squad through seven paintings, from travel to homecoming: A chain bridge, B 
 
 ## 5. Next
 
-In order, for the mixed company, one picture at a time, each shown to the designer before the next (pt 1868):
-1. **The layers:** the room image (pt 1886) and the layering with its demo (pt 1899) are accepted; next a full-size concept of each further layer (room foreground, facade, ...; pt 1878).
-2. **The work sprites** are accepted (pt 1897); three workers sharing one room (rooms are drawn for three, pt 1835) is not drawn yet.
+For the mixed company, one picture at a time, each shown to the designer before the next (pt 1868):
+1. **More rooms built from their layers,** the two accepted (pt 1917) as the pattern: their room images as sections with depth where it fits, their own room foregrounds, at varied tiers.
+2. **The T1 and T2 sets** of shared pieces (facade, stair, walkway, rail, decorations) as cut-out sheets; T3 and T4 exist.
+3. **Open, not raised by the designer:** the Broker's Hall agents' thralls are dark silhouettes; the worker placement pictures (pt 1900, Detail 8) were shown without a verdict.
 
-Then pt 1847's camp-work redo and the in-game work poses (Intimidation and Negotiation with their silhouettes, thrall restraints; pts 1890-1894), from the work-sprite concept.
+The in-game work (camp-work redo, work poses) is not concept art (pt 1900).
 
 ## 6. How the pictures are made
 
