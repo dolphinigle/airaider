@@ -15,8 +15,8 @@ tab = f"""  {{
     pics: [
 {pics}
     ],
-    brief: ['A second room built the Smithy\\'s way (pt 1908), redone (pts 1909-1912): a section with a corridor of cells, captives as people with generic faces, hall props, agents training thralls, a tools table', 'Concept arts differ (pts 1913, 1914): this room without the facade\\'s archway and at T4, the Smithy with its archway at T3', 'Depth: only the recess shadow, softer (pt 1908); off here with the facade that casts it', 'Claude\\'s: T4 by scene-art.md\\'s T4 materials; a lion for the stag (cross risk); the table at 60% and to the right, the silhouettes dark slate, so the pairs show'],
-    ask: ['The Broker\\'s Hall at T4 without the archway: right?', 'The T4 pieces (walkway, rail, stair, urn, lion): right for T4?'],
+    brief: ['A second room built the Smithy\\'s way (pt 1908), redone (pts 1909-1912): a section with a corridor of cells, captives as people with generic faces, hall props, agents training thralls, a tools table', 'Concept arts differ (pts 1914, 1915): this room at T4 without stairs, the Smithy at T3 with its stair', 'Depth: only the recess shadow, softer (pt 1908)', 'Claude\\'s: T4 by scene-art.md\\'s T4 materials; a lion for the stag (cross risk); the table at 60% and to the right, the silhouettes dark slate, so the pairs show'],
+    ask: ['The Broker\\'s Hall at T4 with its facade and no stairs: right?', 'The T4 pieces (walkway, rail, stair, urn, lion): right for T4?'],
   }},
 """
 s = re.sub(r"  \{\n    id: 'detail-11'.*?\n  \},\n", '', s, flags=re.S)
