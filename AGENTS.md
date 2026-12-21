@@ -45,7 +45,7 @@ Shared working rules for coding agents in this repo. `CLAUDE.md` points here so 
 
 ## Working habits (moved from the old status board, 2026-11-18)
 - **Answer the designer's message first, in a line, then build.**
-- **Folder 1 (`~/airaider/1`) is the play folder:** the designer's live game and AI proxy run there. During a playtest, fix in another folder, push, and the play folder takes it with `git pull --rebase` (Vite reloads).
+- **Folder 1 (`~/airaider/1`) is the play folder:** the designer's live game and AI proxy run there. During a playtest, fix in another folder, push, and the play folder takes it with `git pull --rebase` (Vite reloads). A separate checkout for the fix is made with `tools/code-checkout.sh <dir>` (a sparse worktree without experiments/ and docs/img, 180 MB in 2 seconds), never a full worktree of the repo (1.2 GB, mostly experiments/); `git worktree remove --force <dir>` when done.
 - **A builder merges main before its final suite.**
 - **A scratch Vite needs its own `cacheDir`** (a `mergeConfig` file in `v5/.tmp/`) when it shares a `node_modules` with another Vite (an agent's worktree).
 - **Ids come from `rec.mjs`, never by hand:** `decision`, `experiment`, `point` (a D-1103 point) and `ft` take the next number from the counter every folder shares (`~/airaider-data/ids.json`). A clash still found after a merge is renumbered. Never stash or commit another session's files.
@@ -85,6 +85,7 @@ Benches and golden checks are slow (E-0199: `bench --quick` is ~2 min, `--full` 
 - **"update" means `git pull --rebase`** (commit your own work first). Do it at the start of every session and whenever the designer says it.
 - **Commit each finished, checked change, then at once `git pull --rebase && git push`.** End every session pushed.
 - **A branch only for work that would break `main` for the others midway** (a large move, a half-built system); merge it when its checks pass.
+- **A scratch checkout made by hand (a live-playtest fix, a baseline to compare) is `tools/code-checkout.sh <dir> [ref]`**, never a full `git worktree add` (see Working habits).
 - **Conflicts:** the record indexes are rebuilt (`rec.mjs index`), never merged by hand; anything else is resolved by reading both sides. Never force-push.
 
 ## Secrets and AI spend
