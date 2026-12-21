@@ -4,6 +4,7 @@ here = os.path.dirname(os.path.abspath(__file__))
 page = os.path.join(here, '..', 'E-0602-base-screen-concept-art-redone-by-claude-on-the-codex-subscr', 'page', 'index.html')
 SHEETS = [
   ('W1', 'Six workers, Work A and Work B', "Six workers of the mixed company, each in the two frames of their looping work pose, the building's props inside their own sprite (pt 1835, D-1276). Top: a dragonkin merc smith at his anvil; a thrall cook at her pot; an elf merc scribe seated at her desk (pt 1847's 'sitting on a table working'). Bottom: a thrall apothecary at his mortar; a wolfkin merc farmer hoeing; an orc thrall labourer with a crate. Thralls by their iron cuffs and worn clothes. Haiku: no text or effects, the props stay put, every figure adult; the labourer's frame A holds the crate at her waist (asked: crouched to lift it), the scribe's frame A holds the quill up (asked: dipping it)."),
+  ('W3', 'The five in their rooms, with the layers', "The five workers of W1 placed in their own rooms (pt 1888; the labourer left out: a crate shows no workplace), six bays of the mixed company's T3 fort like Detail 1: Smithy, Kitchen, Scriptorium over Apothecary, Farm and a Warehouse with no worker. Back to front: room image, the worker with their props (frame A), room foreground (a coal scuttle, onions and herbs hanging, a wheat sheaf), the stair, the walkway with an orc and a swordswoman walking, decorations (a palm, an armour stand), and the rail, which stands on the walkway's front edge below the room floors (the designer: the rail covers only the corridor). Haiku: seven people as asked, all adult; the rail about ankle high, over the walkers' feet only, covering no room, worker or prop; the workers look built into the rooms, 7/10; the smith and the apothecary come out larger than the rest; the armour stand may stand in the Farm rather than on the walkway."),
 ]
 esc = lambda t: t.replace("\\", "\\\\").replace("'", "\\'")
 s = open(page).read()
@@ -14,7 +15,7 @@ tab = f"""  {{
 {pics}
     ],
     brief: ['The work sprites before the layering sheet (pt 1887)', 'Each worker loops their own work pose with their station inside the sprite (pt 1835); mid-job in the trade\\'s building, its props at full size (D-1276)', 'Claude\\'s: six buildings, three mercs and three thralls, one seated'],
-    ask: ['Is this how a work sprite should look: props this big, inside the sprite?', 'Next: these workers placed in their rooms, or more trades?'],
+    ask: ['How do the work sprites look in their rooms (W3)? Props this big, the worker in the middle of the floor, one a room?', 'Next: three workers in one room (rooms are drawn for three, pt 1835), or back to the layering sheet?'],
   }},
 """
 anchor = "];\nconst $ = id"
