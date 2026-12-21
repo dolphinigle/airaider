@@ -99,7 +99,7 @@ One squad through seven paintings, from travel to homecoming: A chain bridge, B 
 ## 5. Next
 
 In order, for the mixed company, one picture at a time, each shown to the designer before the next (pt 1868):
-1. **The layers:** the room image is accepted (pt 1886); next the layering sheet redrawn with the corrected order (pts 1879, 1880) and that room image, then a full-size concept of each further layer (room foreground, facade, ...; pt 1878).
+1. **The layers:** the room image is accepted (pt 1886); the layering sheet redrawn with the corrected order (pts 1879, 1880) and that room image, with a live demo stacking cut-out pieces (pt 1898, E-0606 detail 7), shown, not yet accepted; then a full-size concept of each further layer (room foreground, facade, ...; pt 1878).
 2. **The work sprites** are accepted (pt 1897); three workers sharing one room (rooms are drawn for three, pt 1835) is not drawn yet.
 
 Then pt 1847's camp-work redo and the in-game work poses (Intimidation and Negotiation with their silhouettes, thrall restraints; pts 1890-1894), from the work-sprite concept.

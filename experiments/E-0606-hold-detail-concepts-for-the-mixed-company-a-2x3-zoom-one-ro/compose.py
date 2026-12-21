@@ -1,0 +1,97 @@
+# E-0606 detail 7: place the cut-out pieces (raw/parts, from cut-parts.py) into the Smithy in the ruled layer order and write
+# raw/parts/layout.json (for page-demo.py), the demo's assets in raw/parts/demo/, and raw/pics/stacked7.png (one frozen moment).
+# All positions are in room-image pixels (L3, 1672 x 941); every number below is Claude's placement, by eye from the measured boxes.
+import json, os, numpy as np
+from PIL import Image
+here = os.path.dirname(os.path.abspath(__file__)); P = f'{here}/raw/parts'; out = f'{P}/demo'; os.makedirs(out, exist_ok=True)
+im = lambda n: Image.open(f'{P}/{n}.png').convert('RGBA')
+def save(img, name, s=1.0):
+    if s != 1.0: img = img.resize((round(img.width * s), round(img.height * s)), Image.LANCZOS)
+    img.save(f'{out}/{name}.png', optimize=True); return img
+# facade: its opening (x 77-1594 at the bottom, the arch's underside 74 px from the top at the middle) fitted to the room's width
+fac = Image.open(f'{P}/P1-keyed.png'); OPEN_L, OPEN_R = 77, 1594
+sf = 1672 / (OPEN_R - OPEN_L); fac = save(fac, 'facade', sf)
+RX = round(OPEN_L * sf); RY = fac.height - 941 - 24  # the arch's underside a little below the room's top edge; the room's top-left in the world; facade bottom = room bottom
+STAIR_EXTRA = 0
+W = fac.width + STAIR_EXTRA
+YW = RY + 941 - 70            # walkway top (it covers the room floor's front 70 px)
+def tile(img, period, n):
+    # a tileable stretch of n periods from the strip's middle: the length nudged so its two ends match best
+    a = np.array(img).astype(float); W0 = a.shape[1]; x0 = W0 // 2 - round(n * period / 2)
+    def err(L): return np.abs(a[:, x0:x0 + 8] - a[:, x0 + L:x0 + L + 8]).mean()
+    L = min(range(round(n * period) - 6, round(n * period) + 7), key=err)
+    return Image.fromarray(a[:, x0:x0 + L].astype(np.uint8))
+walk = save(tile(im('P2-01'), 143.0, 10), 'walkway', 1.0)
+rail = save(tile(im('P2-00'), 112.4, 12), 'rail', 0.6)
+H = YW + walk.height
+BG = (29, 26, 23)  # the dark stone behind everything: the wall below the walkway in the game
+FEET_W = YW + 55              # walkers' feet on the walkway's top surface
+FEET_R = RY + 941 - 105       # workers' feet on the room floor, just behind the walkway's top lip
+items = {k: [] for k in ['room', 'workers', 'fore', 'facade', 'stairs', 'walkway', 'decor', 'rail']}
+def shadow(layer, cx, y, w): items[layer].append(dict(shadow=1, x=round(cx - w / 2), y=round(y - w * 0.09), w=round(w), h=round(w * 0.18)))
+def put(layer, name, img, x, y, **kw): items[layer].append(dict(src=f'{name}.png', x=round(x), y=round(y), w=img.width, h=img.height, **kw))
+Image.open(f'{here}/raw/pics/L3.png').convert('RGB').save(f'{out}/room.jpg', quality=90)
+items['room'].append(dict(src='room.jpg', x=RX, y=RY, w=1672, h=941))
+# workers: each column's two frames cropped to one shared box, feet on one line (P4 keyed sheet, columns by x)
+k4 = np.array(Image.open(f'{P}/P4-keyed.png')); a4 = k4[..., 3] > 40
+cols = [(51, 498), (593, 1021), (1148, 1548)]; rows = [(0, 480), (480, 941)]
+WX = [380, 820, 1230]          # each worker's centre across the room
+for c, (x0, x1) in enumerate(cols):
+    fr = []
+    for r, (y0, y1) in enumerate(rows):
+        m = a4[y0:y1, x0 - 20:x1 + 20]; ys = np.where(m.any(1))[0]
+        crop = k4[y0 + ys.min():y0 + ys.max() + 1, x0 - 20:x1 + 20]; fr.append(crop)
+    h = max(f.shape[0] for f in fr)
+    names = []
+    for r, f in enumerate(fr):
+        pad = np.zeros((h, f.shape[1], 4), np.uint8); pad[h - f.shape[0]:] = f
+        img = save(Image.fromarray(pad), f'worker{c}{"ab"[r]}'); names.append(f'worker{c}{"ab"[r]}')
+    shadow('workers', RX + WX[c], FEET_R - 4, img.width * 0.85)
+    items['workers'].append(dict(frames=names, x=RX + WX[c] - img.width / 2, y=FEET_R - img.height, w=img.width, h=img.height))
+for it in items['workers']: it['x'] = round(it['x']); it['y'] = round(it['y'])
+# room foreground (P5 05-07 low, 02-04 hung), at the walker's scale
+S5 = 0.8
+low = [('P5-06', 'scuttle', 470), ('P5-05', 'bucket', 930), ('P5-07', 'bars', 1150)]
+for src, n, cx in low:
+    img = save(im(src), n, S5); put('fore', n, img, RX + cx - img.width / 2, YW + 18 - img.height)
+hung = [('P5-02', 'lantern', 650, 40), ('P5-03', 'hook', 1210, -60), ('P5-04', 'hooks2', 1520, -120)]
+for src, n, cx, top in hung:
+    img = save(im(src), n, S5); put('fore', n, img, RX + cx - img.width / 2, RY + top)
+put('facade', 'facade', fac, 0, 0)
+st = save(im('P3-00'), 'stairs', 0.8); put('stairs', 'stairs', st, W - st.width + 10, YW + 30 - st.height)
+# walkway and rail tile across the world
+for x in range(0, W, walk.width): put('walkway', 'walkway', walk, x, YW)
+for x in range(0, W, rail.width): put('rail', 'rail', rail, x, YW + 112 - rail.height)
+def same_box(names, out_names, s):
+    # frames padded to one box: bottom-aligned, centred, so the feet stay on one line
+    ims = [im(n) for n in names]; bw = max(i.width for i in ims); bh = max(i.height for i in ims)
+    for i, o in zip(ims, out_names):
+        c = Image.new('RGBA', (bw, bh), (0, 0, 0, 0)); c.alpha_composite(i, ((bw - i.width) // 2, bh - i.height)); last = save(c, o, s)
+    return last.width, last.height
+ww, wh = same_box(['P5-00', 'P5-01'], ['walkerA', 'walkerB'], S5)
+items['walkway'].append(dict(shadow=1, x=round(ww * 0.15), y=round(FEET_W - 4 - ww * 0.06), w=round(ww * 0.7), h=round(ww * 0.12), walk=dict(from_=-ww, to=W, dur=16)))
+items['walkway'].append(dict(frames=['walkerA', 'walkerB'], x=0, y=FEET_W - wh, w=ww, h=wh, walk=dict(from_=-ww, to=W, dur=16)))
+palm = save(im('P3-01'), 'palm', 0.54); shadow('decor', 60 + palm.width / 2, FEET_W, palm.width * 0.7); put('decor', 'palm', palm, 60, FEET_W + 4 - palm.height)
+rack = save(im('P3-02'), 'rack', 0.6); shadow('decor', RX + 1100 + rack.width / 2, FEET_W, rack.width * 0.9); put('decor', 'rack', rack, RX + 1100, FEET_W + 4 - rack.height)
+NAMES = dict(room='Room image', workers='Workers', fore='Room foreground', facade='Facade', stairs='Stairs', walkway='Walkway + walkers', decor='Decorations', rail='Rail')
+L = dict(W=W, H=H, tick=300, bg='#%02x%02x%02x' % BG, layers=[dict(key=k, name=NAMES[k], items=v) for k, v in items.items()])
+for l in L['layers']:
+    for it in l['items']:
+        if 'walk' in it: it['walk'] = {'from': it['walk'].pop('from_'), 'to': it['walk']['to'], 'dur': it['walk']['dur']}
+json.dump(L, open(f'{P}/layout.json', 'w'), indent=1)
+# the frozen moment: frame A, the walker between the anvil and the grindstone
+canvas = Image.new('RGBA', (W, H), BG + (255,))
+from PIL import ImageDraw, ImageFilter
+def shadow_img(w, h):
+    m = Image.new('L', (w * 2, h * 4), 0); ImageDraw.Draw(m).ellipse((w // 2, h * 3 // 2, w * 3 // 2, h * 5 // 2), fill=110)
+    m = m.filter(ImageFilter.GaussianBlur(h / 3)); s = Image.new('RGBA', m.size, (0, 0, 0, 0)); s.putalpha(m); return s
+for l in L['layers']:
+    for it in l['items']:
+        x = it['x'] + (RX + 1000 if 'walk' in it else 0)
+        if 'shadow' in it:
+            img = shadow_img(it['w'], it['h']); canvas.alpha_composite(img, (x - it['w'] // 2, it['y'] - it['h'] * 3 // 2)); continue
+        f = it['frames'][0] + '.png' if 'frames' in it else it['src']
+        img = Image.open(f'{out}/{f}').convert('RGBA')
+        canvas.alpha_composite(img, (x, it['y'])) if x >= 0 and x + img.width <= W and it['y'] >= 0 else canvas.paste(img, (x, it['y']), img)
+canvas.convert('RGB').save(f'{here}/raw/pics/stacked7.png')
+print('world', W, H, 'room at', RX, RY, 'facade scale', round(sf, 3))

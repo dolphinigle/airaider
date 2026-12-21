@@ -46,6 +46,31 @@ h2{font:700 24px/1.2 Philosopher,Georgia,serif;margin:0 0 6px}
 .lb.on{display:block}.lb img{display:block;margin:auto;max-width:none;width:max(100%,1672px);cursor:zoom-out}
 .lb .x{position:fixed;top:10px;right:14px;min-width:44px;min-height:44px;border-radius:50%;border:0;background:var(--gold);color:#16120a;font-size:22px;cursor:pointer}
 @media(prefers-reduced-motion:reduce){.track{scroll-behavior:auto}}
+/* demo */
+.demo{margin:0 0 24px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px}
+.demo .dctl{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;margin-bottom:10px}
+.demo .dctl label{display:flex;gap:6px;align-items:center;min-height:44px;cursor:pointer;font-weight:700}
+.demo .dctl input{width:20px;height:20px;accent-color:var(--gold)}
+.demo .dctl button{font:700 15px "Nunito Sans",sans-serif;min-height:44px;padding:0 16px;border-radius:8px;border:2px solid var(--gold);background:var(--panel);color:var(--ink);cursor:pointer}
+.demo .dctl button[aria-pressed=true]{background:var(--gold);color:#16120a}
+.demo .dview{position:relative;overflow:hidden;border-radius:8px;background:#0c1220;perspective:7000px}
+.demo .dl .sh{position:absolute;display:block;border-radius:50%;background:radial-gradient(closest-side,#000a,#0000)}
+.demo .dworld{position:absolute;left:0;top:0;transform-origin:0 0;transform-style:preserve-3d;transition:transform .9s ease}
+.demo .dl{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .9s ease,opacity .3s}
+.demo .dl.off{opacity:0}
+.demo .dl img{position:absolute;display:block;user-select:none;-webkit-user-drag:none}
+.demo .dl .anc{position:absolute;left:0;top:0;width:1px;height:1px}
+.demo .dtags{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s}.demo .dtags.on{opacity:1}
+.demo .dtags span{position:absolute;font:700 14px "Nunito Sans",sans-serif;color:#fff;background:#000c;padding:3px 8px;border-radius:6px;white-space:nowrap;border-left:3px solid var(--gold)}
+.demo .split .dl{outline:3px solid #fff6}
+.demo .fr1,.demo .b .fr0{visibility:hidden}.demo .b .fr1{visibility:visible}
+.demo .wk{animation:walk var(--dur) linear infinite}
+@keyframes walk{from{transform:translateX(var(--from))}to{transform:translateX(var(--to))}}
+.demo .paused .wk{animation-play-state:paused}
+.demo .note{color:var(--dim);margin:8px 0 0;font-size:15px}
+@media(max-width:600px){.demo .dtags{display:none}}
+@media(prefers-reduced-motion:reduce){.demo .wk{animation:none}.demo .dworld,.demo .dl{transition:none}}
+/* demo end */
 </style>
 </head>
 <body>
@@ -329,6 +354,15 @@ const ROUNDS = [
     brief: ['The work sprites before the layering sheet (pt 1887)', 'Each worker loops their own work pose with their station inside the sprite (pt 1835); mid-job in the trade\'s building, its props at full size (D-1276)', 'Claude\'s: six buildings, three mercs and three thralls, one seated'],
     ask: ['W10: the envoy with her wolf-eared silhouette, the thrallmaster with his, the restraints varied: right? Is the punished silhouette\'s reaction strong enough?', 'Next: three workers in one room (rooms are drawn for three, pt 1835), or back to the layering sheet?'],
   },
+  {
+    id: 'detail-7', name: 'Detail 7: layering + demo (mixed, T3)', demo: true,
+    pics: [
+      { f: 'L5', t: 'The Smithy taken apart, in the ruled order', q: 'The accepted Smithy pulled apart into its eight layers, back (left) to front (right), in the order ruled after the first sheet (pts 1879, 1880): ROOM (the accepted room image with its particles, L3, pt 1886), WORKERS (each with his station inside his sprite, pt 1835), ROOM FOREGROUND (loose pieces low at the floor\'s front and hung from the ceiling), FACADE (the tier\'s arch and piers; its place here is Claude\'s reading), STAIRS (behind the walkway and walkers), WALKWAY with its walker, DECORATIONS (in front of walkers), RAIL (the front layer, over the walkers\' feet and the decorations\' bases).' },
+      { f: 'stacked', t: 'The demo pieces stacked', q: 'The demo\'s cut-out pieces stacked by code in that order, frozen at one moment: the same picture the demo below plays.' },
+    ],
+    brief: ['The layering sheet redrawn in the ruled order (pts 1879, 1880, 1886), from the accepted room image with particles', 'The demo (pt 1898, Claude\'s): every piece drawn on flat magenta and cut out by the game\'s own sprite key, then stacked by code; workers loop their two work frames, the walker walks', 'Back to front: room image, workers, room foreground, facade, stairs, walkway with walkers, decorations, rail; the facade\'s place is Claude\'s reading'],
+    ask: ['Does the demo read as one room? Switch layers off and pull the stack apart to check the order', 'Is the facade right between the room foreground and the stairs?', 'Next: full-size concepts of the other layers (room foreground, facade, ...), or something else?'],
+  },
 ];
 const $ = id => document.getElementById(id);
 const tabs = $('tabs'), host = $('rounds');
@@ -336,6 +370,7 @@ tabs.innerHTML = ROUNDS.map((r, i) => `<button role="tab" id="t-${r.id}" aria-se
 host.innerHTML = ROUNDS.map(r => `<section class="round" id="${r.id}" role="tabpanel">
   <div class="stage"><div class="track">${r.pics.map(p => `<div class="slide"><img src="img/${r.id}/${p.f}.jpg" alt="${p.f}: ${p.t}" loading="lazy" data-full="img/${r.id}/${p.f}.jpg"></div>`).join('')}</div></div>
   <div class="nav"><button class="prev" aria-label="Previous">‹</button><div class="cap"></div><button class="next" aria-label="Next">›</button></div>
+  ${r.demo ? '<div class="demo" id="demo"></div>' : ''}
   <div class="thumbs">${r.pics.map((p, i) => `<button data-i="${i}" aria-label="${p.f}: ${p.t}"><img src="img/${r.id}/${p.f}.jpg" alt="" loading="lazy"></button>`).join('')}</div>
   <div class="notes">
     <div class="card"><h2>What to judge</h2><ul>${r.ask.map(a => `<li class="q">${a}</li>`).join('')}</ul></div>
@@ -373,6 +408,60 @@ addEventListener('keydown', e => {
   if (e.key === 'ArrowLeft') sec.goNext(sec.cur() - 1);
 });
 $('lb').addEventListener('click', () => $('lb').classList.remove('on'));
+}
+</script>
+<script id="demojs">
+{
+const L = {"W":1843,"H":1179,"tick":300,"bg":"#1d1a17","layers":[{"key":"room","name":"Room image","items":[{"src":"room.jpg","x":85,"y":72,"w":1672,"h":941}]},{"key":"workers","name":"Workers","items":[{"shadow":1,"x":258,"y":867,"w":414,"h":75},{"frames":["worker0a","worker0b"],"x":222,"y":475,"w":487,"h":433},{"shadow":1,"x":706,"y":868,"w":398,"h":72},{"frames":["worker1a","worker1b"],"x":671,"y":461,"w":468,"h":447},{"shadow":1,"x":1128,"y":870,"w":374,"h":67},{"frames":["worker2a","worker2b"],"x":1095,"y":449,"w":440,"h":459}]},{"key":"fore","name":"Room foreground","items":[{"src":"scuttle.png","x":406,"y":758,"w":298,"h":203},{"src":"bucket.png","x":905,"y":786,"w":220,"h":175},{"src":"bars.png","x":1072,"y":807,"w":325,"h":154},{"src":"lantern.png","x":668,"y":112,"w":134,"h":385},{"src":"hook.png","x":1252,"y":12,"w":86,"h":418},{"src":"hooks2.png","x":1524,"y":-48,"w":163,"h":467}]},{"key":"facade","name":"Facade","items":[{"src":"facade.png","x":0,"y":0,"w":1843,"h":1037}]},{"key":"stairs","name":"Stairs","items":[{"src":"stairs.png","x":1218,"y":390,"w":635,"h":583}]},{"key":"walkway","name":"Walkway + walkers","items":[{"src":"walkway.png","x":0,"y":943,"w":1436,"h":236},{"src":"walkway.png","x":1436,"y":943,"w":1436,"h":236},{"shadow":1,"x":49,"y":974,"w":228,"h":39,"walk":{"from":-326,"to":1843,"dur":16}},{"frames":["walkerA","walkerB"],"x":0,"y":532,"w":326,"h":466,"walk":{"from":-326,"to":1843,"dur":16}}]},{"key":"decor","name":"Decorations","items":[{"shadow":1,"x":105,"y":979,"w":209,"h":38},{"src":"palm.png","x":60,"y":664,"w":299,"h":338},{"shadow":1,"x":1194,"y":983,"w":166,"h":30},{"src":"rack.png","x":1185,"y":715,"w":185,"h":287}]},{"key":"rail","name":"Rail","items":[{"src":"rail.png","x":0,"y":959,"w":811,"h":96},{"src":"rail.png","x":811,"y":959,"w":811,"h":96},{"src":"rail.png","x":1622,"y":959,"w":811,"h":96}]}]};
+const host = document.getElementById('demo');
+if (host) {
+  const lay = L.layers.map((l, i) => `<div class="dl" data-k="${l.key}"><span class="anc"></span>${l.items.map(it => {
+    const box = `left:${it.x}px;top:${it.y}px;width:${it.w}px;height:${it.h}px`;
+    const walk = it.walk ? ` wk" style="--from:${it.walk.from}px;--to:${it.walk.to}px;--dur:${it.walk.dur}s;position:absolute;left:0;top:0;width:${L.W}px;height:${L.H}px` : '';
+    if (it.shadow) { const sh = `<i class="sh" style="${box}"></i>`; return it.walk ? `<div class="${walk}">${sh}</div>` : sh; }
+    const imgs = it.frames ? it.frames.map((f, j) => `<img class="fr${j}" src="img/detail-7/parts/${f}.png" alt="" style="${box}">`).join('') : `<img src="img/detail-7/parts/${it.src}" alt="" style="${box}">`;
+    return it.walk ? `<div class="${walk}">${imgs}</div>` : imgs;
+  }).join('')}</div>`).join('');
+  host.innerHTML = `<h2>Demo: the Smithy built from its layers</h2>
+  <div class="dctl">${L.layers.map((l, i) => `<label><input type="checkbox" id="dk-${l.key}" checked>${i + 1}. ${l.name}</label>`).join('')}
+  <button id="dsplit" aria-pressed="false">Pull apart</button><button id="dplay" aria-pressed="true">Playing</button></div>
+  <div class="dview" id="dview"><div class="dworld" id="dworld">${lay}</div><div class="dtags" id="dtags">${L.layers.map((l, i) => `<span>${i + 1}. ${l.name}</span>`).join('')}</div></div>
+  <p class="note">Every piece here was drawn alone on flat magenta and cut out by the game's own sprite key (v5 magenta_key.py), then placed by code, as the game would. The workers loop their two work frames, the walker walks the walkway. Switch layers off, or pull the stack apart to see the order.</p>`;
+  const view = document.getElementById('dview'), world = document.getElementById('dworld');
+  const layers = [...world.children];
+  let split = false, play = !matchMedia('(prefers-reduced-motion: reduce)').matches, tick = 0;
+  const fit = () => {
+    const k = view.clientWidth / L.W;
+    view.style.height = (L.H * k) + 'px';
+    world.style.width = L.W + 'px'; world.style.height = L.H + 'px'; world.style.background = split ? 'none' : L.bg;
+    view.style.height = (L.H * k * (split ? 1.1 : 1)) + 'px';
+    world.style.transform = split ? `translate(${view.clientWidth * .01}px, ${L.H * k * .22}px) scale(${k * .465}) rotateY(42deg) rotateX(-8deg)` : `scale(${k})`;
+    layers.forEach((d, i) => d.style.transform = split ? `translateZ(${i * 420}px)` : 'none');
+    clearTimeout(fit.t); tags.classList.remove('on'); if (split) fit.t = setTimeout(place, 950);
+  };
+  // the labels stay upright: each set over its layer's top-left corner as projected, stepped down so neighbours never overlap
+  const tags = document.getElementById('dtags');
+  const place = () => {
+    const v = view.getBoundingClientRect();
+    const boxes = layers.map(d => { const rs = [...d.querySelectorAll('img')].filter(e => !e.closest('.wk')).map(e => e.getBoundingClientRect());
+      return { l: Math.min(...rs.map(r => r.left)) - v.left, t: Math.min(...rs.map(r => r.top)) - v.top }; });
+    const put = [];
+    [...tags.children].forEach((t, i) => { const w = t.offsetWidth, h = t.offsetHeight; let x = Math.min(Math.max(4, boxes[i].l), v.width - w - 4), y = Math.max(4, boxes[i].t - h - 4);
+      // step up past any label already set where this one would land
+      for (let k = 0; k < 12 && put.some(q => x < q.x + q.w + 4 && q.x < x + w + 4 && y < q.y + q.h + 3 && q.y < y + h + 3); k++) y = Math.max(4, y - h - 3) === y ? y + h + 3 : Math.max(4, y - h - 3);
+      put.push({ x, y, w, h }); t.style.left = x + 'px'; t.style.top = y + 'px'; });
+    tags.classList.add('on');
+  };
+  const ro = new ResizeObserver(() => fit()); ro.observe(view);
+  L.layers.forEach((l, i) => document.getElementById('dk-' + l.key).addEventListener('change', e => layers[i].classList.toggle('off', !e.target.checked)));
+  document.getElementById('dsplit').addEventListener('click', e => { split = !split; e.target.setAttribute('aria-pressed', split); e.target.textContent = split ? 'Put together' : 'Pull apart'; world.classList.toggle('split', split); fit(); });
+  const pb = document.getElementById('dplay');
+  const setPlay = () => { pb.setAttribute('aria-pressed', play); pb.textContent = play ? 'Playing' : 'Paused'; world.classList.toggle('paused', !play); };
+  pb.addEventListener('click', () => { play = !play; setPlay(); }); setPlay();
+  setInterval(() => { if (!play) return; tick++;
+    for (const d of world.querySelectorAll('.wk')) d.classList.toggle('b', tick % 2 === 1);
+    if (tick % 2 === 0) for (const it of world.querySelectorAll('.dl[data-k=workers]')) it.classList.toggle('b'); }, L.tick);
+}
 }
 </script>
 </body>
