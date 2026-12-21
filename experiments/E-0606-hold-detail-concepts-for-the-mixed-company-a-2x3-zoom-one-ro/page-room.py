@@ -15,8 +15,8 @@ tab = f"""  {{
     pics: [
 {pics}
     ],
-    brief: ['A second room built the Smithy\\'s way (pt 1908); redone (pts 1909, 1910): the room image a whole section with depth, the workers agents training thralls\\' obedience with the thrall as a silhouette, the foreground a short table of training tools', 'Depth: only the recess shadow, softer (pt 1908); the parallax as in pt 1901', 'Shared with the Smithy: the T3 facade, stairs, walkway, decorations at the rail, rail', 'Claude\\'s: the corridor layout over a two-level hall (it read deeper); the hanging rope dropped (it read close to a noose)'],
-    ask: ['The Broker\\'s Hall now: the corridor of cells, the agents training, the tools table?', 'The recess shadow: right strength?'],
+    brief: ['A second room built the Smithy\\'s way (pt 1908), redone (pts 1909-1912): a section with a corridor of cells, captives as people with generic faces, hall props, agents training thralls, a tools table', 'Concept arts differ (pts 1913, 1914): this room without the facade\\'s archway and at T4, the Smithy with its archway at T3', 'Depth: only the recess shadow, softer (pt 1908); off here with the facade that casts it', 'Claude\\'s: T4 by scene-art.md\\'s T4 materials; a lion for the stag (cross risk); the table at 60% and to the right, the silhouettes dark slate, so the pairs show'],
+    ask: ['The Broker\\'s Hall at T4 without the archway: right?', 'The T4 pieces (walkway, rail, stair, urn, lion): right for T4?'],
   }},
 """
 s = re.sub(r"  \{\n    id: 'detail-11'.*?\n  \},\n", '', s, flags=re.S)
@@ -33,7 +33,7 @@ const L = %s;
 const host = document.getElementById('demo11');
 if (host) {
   const base = 'img/detail-11/parts/';
-  const lay = L.layers.map(l => `<div class="dl" data-k="${l.key}">${l.items.map(it => {
+  const lay = L.layers.map(l => `<div class="dl${l.off ? ' off' : ''}" data-k="${l.key}">${l.items.map(it => {
     const box = `left:${it.x}px;top:${it.y}px;width:${it.w}px;height:${it.h}px`;
     const walk = it.walk ? ` wk" style="--from:${it.walk.from}px;--to:${it.walk.to}px;--dur:${it.walk.dur}s;position:absolute;left:0;top:0;width:${L.W}px;height:${L.H}px` : '';
     if (it.shadow) { const sh = `<i class="sh" style="${box}"></i>`; return it.walk ? `<div class="${walk}">${sh}</div>` : sh; }
@@ -41,7 +41,7 @@ if (host) {
     return it.walk ? `<div class="${walk}">${imgs}</div>` : imgs;
   }).join('')}</div>`).join('');
   host.innerHTML = `<h2>Demo: the Broker\'s Hall built from its layers</h2>
-  <div class="dctl">${L.layers.map((l, i) => `<label><input type="checkbox" id="qk-${l.key}" checked>${i + 1}. ${l.name}</label>`).join('')}
+  <div class="dctl">${L.layers.map((l, i) => `<label><input type="checkbox" id="qk-${l.key}"${l.off ? '' : ' checked'}>${i + 1}. ${l.name}</label>`).join('')}
   <button id="qpan" aria-pressed="true">Panning</button><button id="qpx" aria-pressed="true">Parallax on</button><button id="qplay" aria-pressed="true">Playing</button></div>
   <div class="dview" id="qview"><div class="dworld" id="qworld" style="transition:none">${lay}</div></div>
   <p class="note">The view slides left and right across the Broker\'s Hall, as when the player scrolls the fort. The facade and everything in front of it move with the view; the room image follows 92%% of the move, the workers 94%%, the room foreground 97%%, so the room seems to sit a little behind the facade. The room image is a little wider than the opening it shows through, so its edge never comes into view. Switch Parallax off to see the layers move as one. Depth: only the facade's soft recess shadow on the room (switch 4), 40%% at the stone's edge fading over about 120 px.</p>`;

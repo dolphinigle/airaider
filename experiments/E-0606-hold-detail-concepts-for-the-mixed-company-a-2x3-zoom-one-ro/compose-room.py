@@ -13,8 +13,11 @@ def save(img, name, s=1.0):
     img.save(f'{out}/{name}.png', optimize=True); return img
 # facade (F2): its opening x 82-1583 at mid height, the arch's underside 84 px from the top at the crown (measured); the room image
 # fills the opening with MARGIN px to spare on each side, hidden under the piers, which the parallax uses
-MARGIN = 16; OPEN_L, OPEN_R, CROWN = 82, 1583, 84
-fac = Image.open(f'{P}/F2-keyed.png'); sf = (1672 - 2 * MARGIN) / (OPEN_R - OPEN_L); fac = save(fac, 'facade', sf)
+TIER = os.environ.get('TIER', 'T3')  # pt 1914: the shared pieces at the room's own tier (T4: the Q1-Q3 sheets)
+T = dict(T3=dict(fac='F2', open=(82, 1583, 84), walk='P2-01', walk_s=1.0, rail='P2-00', rail_s=0.6, stairs='P3-00', stairs_s=0.8, d1='P3-01', d1_s=0.54, d2='P3-02', d2_s=0.6),
+         T4=dict(fac='Q1', open=(131, 1540, 119), walk='Q2-01', walk_s=0.92, rail='Q2-00', rail_s=0.5, stairs='Q3-00', stairs_s=0.66, d1='Q3-01', d1_s=0.56, d2='Q3-02', d2_s=0.5))[TIER]
+MARGIN = 16; OPEN_L, OPEN_R, CROWN = T['open']  # the facade's opening, measured on its keyed sheet
+fac = Image.open(f'{P}/{T["fac"]}-keyed.png'); sf = (1672 - 2 * MARGIN) / (OPEN_R - OPEN_L); fac = save(fac, 'facade', sf)
 RX = round(OPEN_L * sf) - MARGIN; RY = round(CROWN * sf)  # the room's top-left in the world; its top edge at the arch's crown
 STAIR_EXTRA = 0
 W = fac.width + STAIR_EXTRA
@@ -25,8 +28,15 @@ def tile(img, period, n):
     def err(L): return np.abs(a[:, x0:x0 + 8] - a[:, x0 + L:x0 + L + 8]).mean()
     L = min(range(round(n * period) - 6, round(n * period) + 7), key=err)
     return Image.fromarray(a[:, x0:x0 + L].astype(np.uint8))
-walk = save(tile(im('P2-01'), 143.0, 10), 'walkway', 1.0)
-rail = save(tile(im('P2-00'), 112.4, 12), 'rail', 0.6)
+def period(img, lo=40, hi=400):  # the strip's repeat, by autocorrelation of its column means (as P2's 143 and 112.4 were found)
+    a = np.array(img).astype(float); v = (a[..., :3].mean(2) * (a[..., 3] > 0)).mean(0); v = v - v.mean()
+    return max(range(lo, hi), key=lambda L: (v[:-L] * v[L:]).mean())
+def strip(name):
+    img = im(name); per, n = {'P2-01': (143.0, 10), 'P2-00': (112.4, 12)}.get(name, (None, None))
+    if per is None: per = float(period(img)); n = max(2, int(img.width * 0.6 // per))
+    return tile(img, per, n)
+walk = save(strip(T['walk']), 'walkway', T['walk_s'])
+rail = save(strip(T['rail']), 'rail', T['rail_s'])
 H = YW + walk.height
 BG = (29, 26, 23)  # the dark stone behind everything: the wall below the walkway in the game
 FEET_W = YW + 55              # walkers' feet on the walkway's top surface
@@ -95,7 +105,7 @@ for i, sl in enumerate(ndimage.find_objects(lab), 1):
     put('fore', f'low{i}', img, RX + sl[1].start, RY + sl[0].start - lift)
 fore = save(Image.fromarray(hung), 'fore'); items['fore'].insert(0, dict(src='fore.png', x=RX, y=RY, w=1672, h=941))
 put('facade', 'facade', fac, 0, 0)
-st = save(im('P3-00'), 'stairs', 0.8); put('stairs', 'stairs', st, W - st.width + 10, YW + 30 - st.height)
+st = save(im(T['stairs']), 'stairs', T['stairs_s']); put('stairs', 'stairs', st, W - st.width + 10, YW + 30 - st.height)
 # walkway and rail tile across the world
 for x in range(0, W, walk.width): put('walkway', 'walkway', walk, x, YW)
 for x in range(0, W, rail.width): put('rail', 'rail', rail, x, YW + 112 - rail.height)
@@ -110,8 +120,8 @@ items['walkway'].append(dict(shadow=1, x=round(ww * 0.15), y=round(FEET_W - 4 - 
 items['walkway'].append(dict(frames=['walkerA', 'walkerB'], x=0, y=FEET_W - wh, w=ww, h=wh, walk=dict(from_=-ww, to=W, dur=16)))
 DB = YW + 112 - 6  # pts 1903, 1905: decorations stand touching the rail from behind, their bases on its base line (the rail hides their feet and pot bottoms)
 PALM_X = 230  # inside the demo's view (it crops the pan's 150 px at each side)
-palm = save(im('P3-01'), 'palm', 0.54); shadow('decor', PALM_X + palm.width / 2, DB - 4, palm.width * 0.7); put('decor', 'palm', palm, PALM_X, DB - palm.height)
-rack = save(im('P3-02'), 'rack', 0.6); shadow('decor', RX + int(os.environ.get('RACK_X', 1100)) + rack.width / 2, DB - 4, rack.width * 0.9); put('decor', 'rack', rack, RX + int(os.environ.get('RACK_X', 1100)), DB - rack.height)
+palm = save(im(T['d1']), 'palm', T['d1_s']); shadow('decor', PALM_X + palm.width / 2, DB - 4, palm.width * 0.7); put('decor', 'palm', palm, PALM_X, DB - palm.height)
+rack = save(im(T['d2']), 'rack', T['d2_s']); shadow('decor', RX + int(os.environ.get('RACK_X', 1100)) + rack.width / 2, DB - 4, rack.width * 0.9); put('decor', 'rack', rack, RX + int(os.environ.get('RACK_X', 1100)), DB - rack.height)
 # depth (pts 1903, 1905, Claude's from the survey): the facade's soft inner shadow on everything behind it (room, workers,
 # foreground), so the room reads recessed behind the stone, inside the opening only
 from PIL import ImageFilter
@@ -126,7 +136,7 @@ items = {**{k: v for k, v in items.items() if k in ('room', 'workers', 'fore')},
 NAMES = dict(room='Room image', workers='Workers', fore='Room foreground', shade='Recess shadow (depth)', facade='Facade', stairs='Stairs', walkway='Walkway + walkers', decor='Decorations', rail='Rail')
 PX = dict(room=0.92, workers=0.94, fore=0.97)  # parallax shares (pt 1901)
 PXW = PX  # the rail stays at 1: it stands on the walkway, so a faster rail would slide along it  # parallax: the share of the view's move each layer follows (1 = with the facade)
-L = dict(W=W, H=H, tick=300, pan=150, bg='#%02x%02x%02x' % BG, layers=[dict(key=k, name=NAMES[k], px=PX.get(k, 1), pxw=PXW.get(k, 1), items=v) for k, v in items.items()])
+L = dict(W=W, H=H, tick=300, pan=150, bg='#%02x%02x%02x' % BG, layers=[dict(key=k, name=NAMES[k], px=PX.get(k, 1), pxw=PXW.get(k, 1), off=k in os.environ.get('HIDE', '').split(','), items=v) for k, v in items.items()])  # HIDE: layers shown off (pt 1913)
 for l in L['layers']:
     for it in l['items']:
         if 'walk' in it: it['walk'] = {'from': it['walk'].pop('from_'), 'to': it['walk']['to'], 'dur': it['walk']['dur']}
@@ -138,6 +148,7 @@ def shadow_img(w, h):
     m = Image.new('L', (w * 2, h * 4), 0); ImageDraw.Draw(m).ellipse((w // 2, h * 3 // 2, w * 3 // 2, h * 5 // 2), fill=110)
     m = m.filter(ImageFilter.GaussianBlur(h / 3)); s = Image.new('RGBA', m.size, (0, 0, 0, 0)); s.putalpha(m); return s
 for l in L['layers']:
+    if l.get('off'): continue
     for it in l['items']:
         x = it['x'] + (RX + int(os.environ.get('WALKER_AT', 1000)) if 'walk' in it else 0)  # the walker's place in the frozen still
         if 'shadow' in it:
