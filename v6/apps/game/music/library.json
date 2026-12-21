@@ -184,10 +184,6 @@
       "label": "Clement Panchout",
       "url": "https://opengameart.org/users/clement-panchout-composer"
     },
-    "Thimras": {
-      "label": "Thimras",
-      "url": "https://opengameart.org/users/thimras"
-    },
     "Eldritch Grim": {
       "label": "Eldritch Grim",
       "url": "https://opengameart.org/users/eldritch-grim"
@@ -9972,21 +9968,6 @@
       "loop_start_seconds": 3.3477,
       "terrain": "caves-undercity",
       "credit_note": "BGM:MusMus — (C) MusMus https://musmus.main.jp/ — Original title: ジングル008."
-    },
-    {
-      "id": "victory-waterside-thimras-a-sailor-s-chant",
-      "title": "A sailor's chant",
-      "artist": "Thimras",
-      "license": "CC0 1.0",
-      "source": "https://opengameart.org/content/a-sailors-chant",
-      "download": "https://opengameart.org/sites/default/files/oga_jam_menu_music_loopable_0.ogg",
-      "source_sha256": "f830d37ad4c15a31282dd792c050c36e16b97251d9a3b0150e8be645d75a1cc7",
-      "source_start_seconds": 13.0,
-      "clip_seconds": 14.0,
-      "fade_out_seconds": 2.0,
-      "loop_start_seconds": 3.5,
-      "terrain": "waterside",
-      "credit_note": "Edited to 13–27 s with a 2 s fade-out."
     },
     {
       "id": "victory-waterside-eldritch-grim-pirate-adventure",
