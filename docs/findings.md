@@ -326,6 +326,7 @@ Rules:
 - **In crowded super-deformed scenes, slim soft-faced figures read young; a shared line giving everyone adult builds plus a figure-by-figure Haiku age read on 2-3x crops caught and cleared them before anything was shown** (E-0603)
 - **Image checks of a whole-frame scene must tile the whole frame with overlap: tiles over the expected middle missed the outer rooms the model drew wider than asked, where several failing figures stood** (E-0605)
 
+- **A sprite sheet's sharpness comes from its finish words, not its resolution: swapping only Shaded Mini F's finish line ("rounded forms, rich cel shading with layered shadows, warm midtones") for the illustration's ("sharp controlled linework, clean digital colouring, hard-edged cel shadows and small hard-edged glossy highlights") gave the clean, sharp look the designer liked, with the same template, splashes and poses** (E-0608, pts 1921-1924): the liked quest orc was drawn about 440 px tall, an F sheet's figure about 330 px, both shown smaller in play.
 ## Doesn't work
 
 - **A divider position alone cannot set a splash canvas.** The offline worker omitted the square size. All 405 installed paintings from that path used taller originals. Ask for the full 1024 × 1024 square and the 768 × 1024 painted panel explicitly, then check the returned geometry and card crop independently of opacity. (E-0547)
@@ -462,6 +463,7 @@ Rules:
 - **In single-room pictures the image model draws a walker's boots in front of a boot-high rail on most first draws, whatever the brief says; an edit moves them behind, and the merge needs a wider mask (about 30 px) or a faint ghost boot stays** (E-0606)
 - **An image edit asked to move a window restyles it in place; closing the old one and opening a new one named by a third of the frame and a nearby object moves it** (E-0606 round 3, pt 1876): a pixel diff by tenths of the width showed the first two edits changed only the old spot. Single-room first draws copy the attached reference's window and floor, so each room's brief names its own. New window glazing can come out as cross bars: read each window on a 2x crop.
 
+- **A Haiku blind pair read is no judge of style preference: it leaned slightly to F on all three units where the designer chose G; and a sheet drawn with the target figure as its character input copies the target, so it cannot test a style** (E-0608): test a style on a character written in words, drawn from his own splash.
 ## Open
 
 - **Is choice around the roll enough ownership without tactics?** (E-0002)

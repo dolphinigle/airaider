@@ -2,10 +2,10 @@
 id: E-0608
 title: Sprite style G: Shaded Mini F with a sharp illustration finish, toward the round 1 quest orc
 date: 2026-12-22
-status: running
+status: done
 type: lab
 question: Does swapping only Shaded Mini F's finish line for the illustration finish bring the sprite sheets close to the round 1 quest orc (clean, sharp, a big enough head)?
-verdict:
+verdict: Shaded Mini G (F's finish swapped for a sharp one) is the sprite style (D-1103 pts 1921-1924).
 decisions: [D-1103]
 commit:
 ---
@@ -42,7 +42,7 @@ The designer: "ok G looks good. pls save and record, then try to make an orc sim
 
 ## Verdict
 
-G accepted as the sprite style (pt 1923). The orc made like the target is shown to the designer.
+**Shaded Mini G is the sprite style** (pts 1923, 1924): the designer preferred G on the three trial units and the orc pirate, and was "pretty sure G is the way". The orc drawn with the target orc as its character input only copies its reference, so it is no test of the style (the designer: "if you give the orc as reference doesnt it defeat the purpose?"); the fair version (an orc written in words like the target, his own Clean Cel B splash, then his G sheet: `prompts/orcS-splash.txt`, `prompts/orcS.txt`, `draw-splash.sh`) was written and not drawn.
 
 ## Next
 
