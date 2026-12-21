@@ -15,8 +15,8 @@ tab = f"""  {{
     pics: [
 {pics}
     ],
-    brief: ['The room foreground redone (pts 1901, 1902): drawn with the room image given to it, low at the front, whole inside the picture, its hung pieces on chains from the top edge, a quench trough for dipping hot metal in place of the bucket, scuttle and bars, the hung pieces smaller', 'A small parallax: when the view moves, the room foreground shifts a little against the room image', 'The facade stands; the room image a little smaller inside it, so the facade does not cover its edges', 'Claude\\'s: the foreground painted into the room first, then redrawn alone on magenta from that picture; parallax shares room image 0.92, workers 0.94, room foreground 0.97 of the view\\'s move'],
-    ask: ['F1e/F1f: the trough whole, the chains from the top edge: right now?', 'Parallax: is the shift the right size? (Pan, and switch Parallax off to compare)', 'The room inside the facade: is this the right amount of room showing?'],
+    brief: ['The room foreground redone (pts 1901-1903): drawn with the room image given to it, low at the front, whole inside the picture, its hung pieces on chains from the top edge, a quench trough for dipping hot metal in place of the bucket, scuttle and bars, the hung pieces smaller', 'A small parallax: when the view moves, the room foreground shifts a little against the room image', 'Depth: what layered 2D games use (Hollow Knight, Tails of Iron, Graveyard Keeper, Iron Danger): a shadow where the frame meets the opening, back planes toned down, a dark foreground, parallax by plane', 'The facade stands; the room image a little smaller inside it, so the facade does not cover its edges', 'Claude\\'s: the foreground painted into the room first, then redrawn alone on magenta from that picture; parallax shares room image 0.92, workers 0.94, room foreground 0.97 of the view\\'s move'],
+    ask: ['F1g/F1h: everything touching the border but whole; the trough lower; the palm and rack at the rail: right now?', 'Depth (proposed, pt 1903): recess shadow, back wall dimmer, dark rail, wider parallax: switch each off and on in the demo. Which to keep?', 'Parallax: is the shift the right size? (Pan, and switch Parallax off to compare)', 'The room inside the facade: is this the right amount of room showing?'],
   }},
 """
 s = re.sub(r"  \{\n    id: 'detail-9'.*?\n  \},\n", '', s, flags=re.S)
@@ -43,16 +43,19 @@ if (host) {
   host.innerHTML = `<h2>Demo: the view moving, with a small parallax</h2>
   <div class="dctl">${L.layers.map((l, i) => `<label><input type="checkbox" id="pk-${l.key}" checked>${i + 1}. ${l.name}</label>`).join('')}
   <button id="ppan" aria-pressed="true">Panning</button><button id="ppx" aria-pressed="true">Parallax on</button><button id="pplay" aria-pressed="true">Playing</button></div>
+  <div class="dctl"><b>Depth:</b><button id="pdim" aria-pressed="true">Back wall dimmer</button><button id="prail" aria-pressed="true">Dark rail</button><button id="pwide" aria-pressed="true">Wider parallax</button><span>(and switch 4, the recess shadow)</span></div>
   <div class="dview" id="pview"><div class="dworld" id="pworld" style="transition:none">${lay}</div></div>
-  <p class="note">The view slides left and right across the Smithy, as when the player scrolls the fort. The facade and everything in front of it move with the view; the room image follows 92%% of the move, the workers 94%%, the room foreground 97%%, so the room seems to sit a little behind the facade. The room image is a little wider than the opening it shows through, so its edge never comes into view. Switch Parallax off to see the layers move as one.</p>`;
+  <p class="note">The view slides left and right across the Smithy, as when the player scrolls the fort. The facade and everything in front of it move with the view; the room image follows 92%% of the move, the workers 94%%, the room foreground 97%% (Wider parallax: 90%%, 95%%, 95%%), so the room seems to sit a little behind the facade. The room image is a little wider than the opening it shows through, so its edge never comes into view. Switch Parallax off to see the layers move as one. Depth, proposed from what layered 2D games do (each switchable): the facade's soft inner shadow on the room (switch 4), the back wall dimmer and less saturated than the workers, a darker front rail, the parallax spread a little wider.</p>`;
   const view = document.getElementById('pview'), world = document.getElementById('pworld');
   const layers = [...world.children]; layers.forEach(d => d.style.transition = 'none');
   const VW = L.W - 2 * L.pan;
+  let dim = true, drail = true, wide = true;
+  const look = () => { layers.forEach((d, i) => { const k = L.layers[i].key; d.style.filter = k === 'room' && dim ? 'brightness(.8) saturate(.85)' : k === 'rail' && drail ? 'brightness(.55)' : 'none'; }); };
   let pan = !matchMedia('(prefers-reduced-motion: reduce)').matches, px = true, play = pan, tick = 0, t0 = performance.now(), tPaused = 0, cam = 0;
   const fit = () => { const k = view.clientWidth / VW; view.style.height = (L.H * k) + 'px'; world.style.width = L.W + 'px'; world.style.height = L.H + 'px'; world.style.background = L.bg; world.style.transform = `scale(${k})`; };
   const frame = now => {
     if (pan) cam = L.pan * Math.sin((now - t0) / 8000 * 2 * Math.PI);
-    layers.forEach((d, i) => { const f = px ? L.layers[i].px : 1; d.style.transform = `translateX(${-L.pan - cam * f}px)`; });
+    layers.forEach((d, i) => { const f = px ? (wide ? L.layers[i].pxw : L.layers[i].px) : 1; d.style.transform = `translateX(${-L.pan - cam * f}px)`; });
     requestAnimationFrame(frame);
   };
   new ResizeObserver(fit).observe(view); fit(); requestAnimationFrame(frame);
@@ -62,6 +65,10 @@ if (host) {
   bp.addEventListener('click', () => { if (pan) tPaused = performance.now(); else t0 += performance.now() - tPaused; pan = !pan; sync(); });
   bx.addEventListener('click', () => { px = !px; sync(); });
   bl.addEventListener('click', () => { play = !play; sync(); }); sync();
+  const tg = (id, get, set, on, off) => { const b = document.getElementById(id); const u = () => { b.setAttribute('aria-pressed', get()); b.textContent = get() ? on : off; look(); }; b.addEventListener('click', () => { set(!get()); u(); }); u(); };
+  tg('pdim', () => dim, v => dim = v, 'Back wall dimmer: on', 'Back wall dimmer: off');
+  tg('prail', () => drail, v => drail = v, 'Dark rail: on', 'Dark rail: off');
+  tg('pwide', () => wide, v => wide = v, 'Wider parallax: on', 'Wider parallax: off');
   setInterval(() => { if (!play) return; tick++;
     for (const d of world.querySelectorAll('.wk')) d.classList.toggle('b', tick %% 2 === 1);
     if (tick %% 2 === 0) for (const it of world.querySelectorAll('.dl[data-k=workers]')) it.classList.toggle('b'); }, L.tick);

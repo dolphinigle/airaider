@@ -55,10 +55,12 @@ for it in items['workers']: it['x'] = round(it['x']); it['y'] = round(it['y'])
 # room foreground (F1f, pt 1902): drawn in the room image's own frame; its hung pieces stay where drawn (chains off the top edge),
 # its low pieces are lifted, if need be, so their bases sit just above the band the walkway's top covers: they show whole
 S5 = 0.8
+import sys
+FORE = sys.argv[1] if len(sys.argv) > 1 else 'F1h'
 from scipy import ndimage
-fk = np.array(Image.open(f'{P}/F1f-keyed.png').convert('RGBA').resize((1672, 941), Image.LANCZOS))
+fk = np.array(Image.open(f'{P}/{FORE}-keyed.png').convert('RGBA').resize((1672, 941), Image.LANCZOS))
 lab, n = ndimage.label(ndimage.binary_dilation(fk[..., 3] > 40, iterations=4))
-hung = fk.copy(); BASE = 941 - 80  # a low piece's base in room pixels: 80 px up, the walkway's top covers 70
+hung = fk.copy(); BASE = 941 - 36  # a low piece's base in room pixels (pt 1903: lower): its feet just behind the walkway's top, which covers the floor's front 70
 for i, sl in enumerate(ndimage.find_objects(lab), 1):
     if sl[0].start < 941 // 2: continue  # hung pieces start near the top
     piece = fk[sl].copy(); piece[..., 3] = np.where(lab[sl] == i, piece[..., 3], 0); hung[sl][lab[sl] == i] = 0
@@ -80,11 +82,22 @@ def same_box(names, out_names, s):
 ww, wh = same_box(['P5-00', 'P5-01'], ['walkerA', 'walkerB'], S5)
 items['walkway'].append(dict(shadow=1, x=round(ww * 0.15), y=round(FEET_W - 4 - ww * 0.06), w=round(ww * 0.7), h=round(ww * 0.12), walk=dict(from_=-ww, to=W, dur=16)))
 items['walkway'].append(dict(frames=['walkerA', 'walkerB'], x=0, y=FEET_W - wh, w=ww, h=wh, walk=dict(from_=-ww, to=W, dur=16)))
-palm = save(im('P3-01'), 'palm', 0.54); shadow('decor', 60 + palm.width / 2, FEET_W, palm.width * 0.7); put('decor', 'palm', palm, 60, FEET_W + 4 - palm.height)
-rack = save(im('P3-02'), 'rack', 0.6); shadow('decor', RX + 1100 + rack.width / 2, FEET_W, rack.width * 0.9); put('decor', 'rack', rack, RX + 1100, FEET_W + 4 - rack.height)
-NAMES = dict(room='Room image', workers='Workers', fore='Room foreground', facade='Facade', stairs='Stairs', walkway='Walkway + walkers', decor='Decorations', rail='Rail')
-PX = dict(room=0.92, workers=0.94, fore=0.97)  # parallax: the share of the view's move each layer follows (1 = with the facade)
-L = dict(W=W, H=H, tick=300, pan=150, bg='#%02x%02x%02x' % BG, layers=[dict(key=k, name=NAMES[k], px=PX.get(k, 1), items=v) for k, v in items.items()])
+DB = YW + 112 - rail.height + round(rail.height * 0.35)  # pt 1903: decorations stand at the rail, their bases just behind its top
+palm = save(im('P3-01'), 'palm', 0.54); shadow('decor', 60 + palm.width / 2, DB - 4, palm.width * 0.7); put('decor', 'palm', palm, 60, DB - palm.height)
+rack = save(im('P3-02'), 'rack', 0.6); shadow('decor', RX + 1100 + rack.width / 2, DB - 4, rack.width * 0.9); put('decor', 'rack', rack, RX + 1100, DB - rack.height)
+# depth (pt 1903, Claude's from the survey): the facade's soft inner shadow on everything behind it (room, workers, foreground), so
+# the room reads recessed behind the stone: the facade's stone mask shifted down-right, blurred, kept inside the opening only
+from PIL import ImageFilter
+fa = np.array(fac)[..., 3] > 128; sm = np.zeros((H, W), bool); sm[:fa.shape[0], :fa.shape[1]] = fa
+sh = np.zeros_like(sm); sh[16:, 10:] = sm[:-16, :-10]
+b = np.array(Image.fromarray((sh * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(30))).astype(float) / 255
+al = np.clip(b * 0.85, 0, 0.6); al[sm] = 0; al[YW:] = 0
+shade = Image.fromarray(np.dstack([np.full((H, W, 3), (14, 10, 8), np.uint8), (al * 255).astype(np.uint8)])); shade = save(shade, 'shade')
+items = {**{k: v for k, v in items.items() if k in ('room', 'workers', 'fore')}, 'shade': [dict(src='shade.png', x=0, y=0, w=W, h=H)], **{k: v for k, v in items.items() if k not in ('room', 'workers', 'fore')}}
+NAMES = dict(room='Room image', workers='Workers', fore='Room foreground', shade='Recess shadow (depth)', facade='Facade', stairs='Stairs', walkway='Walkway + walkers', decor='Decorations', rail='Rail')
+PX = dict(room=0.92, workers=0.94, fore=0.97)  # parallax shares; the demo's 'Wider parallax' switch uses PXW
+PXW = dict(room=0.9, workers=0.95, fore=0.95)  # the rail stays at 1: it stands on the walkway, so a faster rail would slide along it  # parallax: the share of the view's move each layer follows (1 = with the facade)
+L = dict(W=W, H=H, tick=300, pan=150, bg='#%02x%02x%02x' % BG, layers=[dict(key=k, name=NAMES[k], px=PX.get(k, 1), pxw=PXW.get(k, 1), items=v) for k, v in items.items()])
 for l in L['layers']:
     for it in l['items']:
         if 'walk' in it: it['walk'] = {'from': it['walk'].pop('from_'), 'to': it['walk']['to'], 'dur': it['walk']['dur']}
