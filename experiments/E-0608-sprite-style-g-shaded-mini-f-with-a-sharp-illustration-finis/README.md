@@ -30,6 +30,10 @@ Page: [Sprite style trial](https://claude.ai/artifact/1wmV2rqZ4LEhVNnpGCQBq7): t
 
 - **Haiku blind pair read** (idle frames, unlabelled pairs, against the orc; key in `raw/cmp/key.txt`, which the reader saw listed but says it did not use): F was judged closer in all three, narrowly: elf F 6 vs G 5, smith F 6 vs G 4 (G's smith has a pink-purple smudge behind the belt), dressmaker F 6 vs G 5; head size the same in each pair. The reader describes the orc's shading as layered, with soft mid-tone gradients and hard cel edges on the metal, so G's flatter, cleaner finish moved partly away from it. Elf: adult-coded, but the tiny proportions and open grin push young in both F and G.
 
+### An orc merc in G (pt 1922)
+
+The designer: G is better; try an orc merc. The orc pirate captain (E-0564 orc men, `dual-wield-2`, the demo20 splash cut at its cyan line to `raw/inputs/splash-orc.png`), `prompts/orcG.txt`: 04G's prompt with his identity line and his own 14 poses (work: his Salon job, pouring and toasting wine at a knee-high table). One reader before drawing: the prompt's "no furniture" against the work table (now named as the only furniture), "sleeves streaming" against no motion lines, crossed-blade risks (both cutlasses held parallel or tucked through the belt in every frame). Drawn in 344 s; the game cutter passes 14 of 14 with no flags at all. Haiku: the splash's character in every frame (tusks and beard faint at sprite size), an adult in every frame, no X of the blades, no effects, text or fringe; style 6/10 against the target orc (the target's outline finer, its shading more painted); it scored the sheet 5/10 for the seated and wide attack frames' sizes, which are by design (the cutter's size check passed). Page section "An orc merc in style G".
+
 ## Verdict
 
 Shown to the designer; waiting.

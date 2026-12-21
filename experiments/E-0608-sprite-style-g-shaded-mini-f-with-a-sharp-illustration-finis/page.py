@@ -6,6 +6,15 @@ here = os.path.dirname(os.path.abspath(__file__))
 UNITS = [('03', 'Elf pixie-caller'), ('04', 'Nordic axe smith'), ('07', 'Wedding-dress maker')]
 F_LINE = "Bold dark outlines, rounded forms, rich cel shading with layered shadows, warm midtones and bright highlights. Vibrant colors."
 G_LINE = "Japanese mobile RPG anime art: bold dark outlines, sharp controlled linework, clean digital colouring, hard-edged cel shadows and small hard-edged glossy highlights. Vibrant colors."
+
+ORC = """
+<section class="unit"><h2>An orc merc in style G: the orc pirate captain</h2>
+<p class="dim">A merc from the unit table (orc men, dual wield), drawn from his own splash with his own 14 poses, the finish line G. Work frames: his Salon job, pouring and toasting wine.</p>
+<div class="pair">
+ <figure><figcaption><b>New</b> · his sheet in style G</figcaption><button class="z" data-src="img/orcG.jpg"><img src="img/orcG.jpg" alt="Orc pirate captain, style G sheet" loading="lazy"></button>
+  <img class="play" src="img/orcG-play.jpg" alt="Orc pirate captain at play size" loading="lazy"></figure>
+ <figure><figcaption><b>His splash</b> (input 2) and the target orc</figcaption><div class="two"><img src="img/orc-splash.jpg" alt="His splash"><img src="img/orc-target.jpg" alt="The target orc"></div></figure>
+</div></section>"""
 units = ''.join(f"""
 <section class="unit"><h2>{name}</h2>
 <div class="pair">
@@ -38,6 +47,7 @@ figure{{margin:0;background:var(--panel);border:1px solid var(--line);border-rad
 figcaption{{margin:0 0 8px}} figcaption b{{color:var(--gold)}}
 .z{{padding:0;border:0;background:none;cursor:zoom-in;display:block;width:100%}}
 .z img{{width:100%;display:block;border-radius:6px}}
+.two{{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}}.two img{{width:100%;border-radius:6px;display:block}}
 .play{{display:block;max-width:100%;margin-top:10px;border-radius:6px}}
 .z:focus-visible{{outline:3px solid var(--gold);outline-offset:2px}}
 .lb{{position:fixed;inset:0;background:#000d;display:none;place-items:center;z-index:9;cursor:zoom-out}}
@@ -55,6 +65,7 @@ ul{{padding-left:20px}} li{{margin:4px 0}}
   <div class="dim">Kept word for word: the proportions line (super-deformed, 2.5 heads tall, mature faces, broad torsos, big hands and feet), the ink line, the template, the splashes and every pose.</div>
  </div>
 </div>
+{ORC}
 {units}
 <section class="lines"><h2>What to judge</h2><ul>
  <li>Is G closer to the orc's look: clean, sharp, with a big enough head?</li>
