@@ -13,6 +13,7 @@ This page lists and points. The rules that the pictures settle live in one home 
 | One room: the Smithy, mixed company, T3 | `hold/detail-2-smithy-mixed-T3.jpg` | pts 1871, 1872 | E-0606 detail 2 | Detail 2 |
 | Fourteen single rooms, mixed company, T1 to T4 | `hold/rooms/<room>-T<n>.jpg` (14) | pts 1873, 1875, 1876, 1877 | E-0606 detail 3 | Detail 3 |
 | The room image alone: the Smithy's empty room with its particle effects, mixed company, T3 | `hold/detail-5-room-image-smithy-mixed-T3.jpg` | pt 1886 | E-0606 detail 5 (L3) | Detail 5 |
+| The work sprites: eight workers' work poses as a sheet, and the eight in their rooms with the layers, mixed company, T3 | `hold/detail-6-work-sprites-sheet-mixed.jpg`, `hold/detail-6-work-sprites-in-rooms-mixed-T3.jpg` | pt 1897 (pts 1887-1894) | E-0606 detail 6 (W6s, W10) | Detail 6 |
 | A quest from first steps to homecoming: The Sky Isles | `quest/sky-isles-A..G-*.jpg` (7) | pt 1829 | [E-0601](../../experiments/E-0601-quest-concept-art-from-the-first-steps-to-the-boss-and-back/README.md) | the [Sky Isles page](https://chatgpt.com/space/page_178235cf0b588191aea8365cabefa4b3) |
 
 The Hold pictures are also on the [Base screen concept art](https://claude.ai/artifact/7wM1UY2H9woDuXdiMBt5d7) page, one tab per set.
@@ -43,6 +44,16 @@ The Smithy alone in its layers: forge, racks and a window along the back wall; t
 ### The room image (1)
 
 The Smithy's back layer alone, the room image every other layer stacks on (pt 1878): forge, tool wall, a window over the workbench, a water trough and shelves along the back wall, the open floor in the bottom quarter, nothing of the later layers; its particle effects painted in (sparks, smoke from the hood, steam off the trough, motes in the window light; pt 1881). Drawn from a prompt naming every item and effect; the lean version lost the layer's limits (E-0606).
+
+### The work sprites (2)
+
+Eight workers of the mixed company, each looping their own work pose with the building's props inside their own sprite (pt 1835, D-1276), first frame above the second on the sheet: the smith at his anvil, the cook at her pot, the scribe seated at her desk, the apothecary at his mortar, the farmer hoeing, the woodcutter at her chopping stump, the envoy at her treaty stand, the thrallmaster at his post. What they settle:
+- **A work prop shows its workplace:** no hauling of crates or sacks, which shows no job (pts 1888, 1890).
+- **Each skill works in its own building:** Negotiation in the Embassy (pt 1892).
+- **Silhouettes:** the other party is a flat grey silhouette inside the sprite, never a drawn unit. The Intimidation worker lashes a kneeling muscular man's silhouette tied to a post, which reacts in the struck frame (pts 1892, 1893); the Negotiation envoy talks with a wolf-eared woman's silhouette (pt 1894).
+- **Thrall restraints vary** (iron collar, rope, none); only a few, like the woodcutter, are chained by the ankle to their workplace (pts 1892, 1893).
+
+In the rooms picture the eight stand in their own rooms, one each, with the room foreground, stair, walkers, decorations and the rail in the ruled order; the rail covers only the walkway (the designer, pt 1888).
 
 ### Fourteen rooms (14)
 
@@ -88,10 +99,10 @@ One squad through seven paintings, from travel to homecoming: A chain bridge, B 
 ## 5. Next
 
 In order, for the mixed company, one picture at a time, each shown to the designer before the next (pt 1868):
-1. **The work sprites** (first, pt 1887): the workers' looping work poses with their station inside the sprite (pt 1835, D-1276); the first sheet (six workers, E-0606 W1) is shown.
-2. **The layers:** the room image is accepted (pt 1886); then the layering sheet redrawn with the corrected order (pts 1879, 1880) and that room image, then a full-size concept of each further layer (room foreground, facade, ...; pt 1878).
+1. **The layers:** the room image is accepted (pt 1886); next the layering sheet redrawn with the corrected order (pts 1879, 1880) and that room image, then a full-size concept of each further layer (room foreground, facade, ...; pt 1878).
+2. **The work sprites** are accepted (pt 1897); three workers sharing one room (rooms are drawn for three, pt 1835) is not drawn yet.
 
-Then pt 1847's camp-work redo, which waits for the work-sprite concept.
+Then pt 1847's camp-work redo and the in-game work poses (Intimidation and Negotiation with their silhouettes, thrall restraints; pts 1890-1894), from the work-sprite concept.
 
 ## 6. How the pictures are made
 
