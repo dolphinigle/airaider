@@ -100,8 +100,16 @@ One concept per layer of the Smithy, one at a time, on the page tab "Detail 5: e
 
 Blind Haiku read (X and Y, not told which was lean): **L3 8/10, L4 6/10.** L3 keeps L2's room, layered and coherent, smoke, steam and a window sunbeam with motes reading, the sparks faint; it added a knife rack on the right wall (fixed furniture of a smithy, kept). L4 is a plainer, different room (no bench, bin or trough), thin embers, no smoke, and broke three layer limits: a lantern on a chain from a beam (the room foreground's), a post framing the right edge, swords with crossguards (a cross risk). Code: edge density L2 34.2, L3 28.5, L4 24.8; saturation 0.50, 0.48, 0.50; hue variety 1.03, 1.26, 1.10 bits. **Reading:** for a layer picture the named version won here: the limits are what a layer needs, and the lean prompt dropped them. One draw each; a fair test of pt 1799's principle 4 would hold the limits fixed and vary only the description, several draws a side. Page version 1797846975-0ace; [L3](samples/L3.jpg), [L4](samples/L4.jpg).
 
+### Detail 6: the work sprites (pt 1887)
+
+The designer: "instead of layering, create the sprite concept arts first." `prompts/W1.txt`, no picture attached: one sheet of six mixed-company workers, each in Work A and Work B with the building's props inside their own sprite (pt 1835, D-1276), two rows of six cells on flat grey, a thick line between workers and a thin one between a worker's frames. Top: a dragonkin merc smith at an anvil on a stump; a Japanese thrall cook at a copper pot; an elf merc scribe on a stool at a slanted desk (pt 1847's "sitting on a table working"). Bottom: a Nordic thrall apothecary at a mortar on a small table; a wolfkin merc farmer hoeing a patch of earth; an orc thrall labourer with a crate. Thralls are told by iron cuffs and worn clothes, the word left out.
+
+The two readers' fixes before the draw: the crate is the one prop that moves; feet or the stool's legs on the cell's bottom edge; props close at the worker's right side (cells are narrow); thicker lines between workers so the pairs read; numbering out of the list, no title or captions, ruled lines on the page; adult cues per woman. Their call for taller figures (3 to 3.5 heads) was not taken: 2.5 heads is the approved sprite style (art.md).
+
+Draw: 423 s, 2172 x 724 (3:1, not 16:9), opaque RGB. Measured: thick lines at x 721 and 1443, thin at 362, 1086 and 1809, the rows split at y 355, as asked. Haiku: no text, numbers or effects; every prop stays put but the crate; A and B clearly differ (the scribe least); 6/10 as sprite art (modest A/B difference, feet crowding the bottom line). Age read: all twelve figures clearly adult; three women show cleavage at an open neckline. **Misses:** the labourer's frame A holds the crate at her waist (asked: crouched, gripping it on the ground); the scribe's frame A holds the quill up (asked: dipping it). Shown on the page's Detail 6 tab.
+
 ## Verdict
 
 ## Next
 
-Detail 3 accepted (pt 1877). The room image with particles (L3) accepted (pt 1886). Next: the layering sheet redrawn (pt 1886: the order of pts 1879-1880, the L3 room image), then the other layers full size one at a time (room foreground, facade), then the work sprites.
+Detail 3 accepted (pt 1877). The room image with particles (L3) accepted (pt 1886). The work sprites first (pt 1887): W1 shown, waiting for the designer. Then the layering sheet redrawn (pt 1886: the order of pts 1879-1880, the L3 room image), then the other layers full size one at a time (room foreground, facade).

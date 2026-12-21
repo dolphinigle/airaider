@@ -88,8 +88,8 @@ One squad through seven paintings, from travel to homecoming: A chain bridge, B 
 ## 5. Next
 
 In order, for the mixed company, one picture at a time, each shown to the designer before the next (pt 1868):
-1. **The layers:** the room image is accepted (pt 1886); next the layering sheet redrawn with the corrected order (pts 1879, 1880) and that room image, then a full-size concept of each further layer (room foreground, facade, ...; pt 1878).
-2. **The work sprites:** the workers' looping work poses with their station inside the sprite (pt 1835).
+1. **The work sprites** (first, pt 1887): the workers' looping work poses with their station inside the sprite (pt 1835, D-1276); the first sheet (six workers, E-0606 W1) is shown.
+2. **The layers:** the room image is accepted (pt 1886); then the layering sheet redrawn with the corrected order (pts 1879, 1880) and that room image, then a full-size concept of each further layer (room foreground, facade, ...; pt 1878).
 
 Then pt 1847's camp-work redo, which waits for the work-sprite concept.
 
