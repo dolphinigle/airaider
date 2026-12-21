@@ -60,6 +60,8 @@ Draw: 85 s, 1672 × 941 opaque RGB. Haiku: one room, every station and worker as
 
 **Layered (pt 1871).** R3 from R1's brief with the three-layer paragraph (background, worker strip, foregrounds; no reader pass, only that paragraph and the walker's adult cues changed), the layered Smithy of Z1u attached. 73 s, first draw right: the layers at the right depth, the workers in one row, her boots behind the balusters, the rack on the walkway, nothing over the walkway; per person every figure clearly adult. Shown as R1 on the page.
 
+**A decoration over the walker (pt 1872).** The designer: "need a walkway decoration too that partially overlaps with the walking girl." Edit `prompts/R3e.txt` (65 s, merged 5%): a potted palm in a terracotta pot on the walkway, left of the walking merc and in front of her, its pot and fronds over her legs and hip, she plain from the waist up. Haiku: as asked, no seams, nothing else changed, same adult. The pot came out in front of the balustrade, not behind it as the edit asked; that is the accepted layer order (scene-art.md: walkers, rail, then decorations), so it stays. Page version 1797824311-284b.
+
 ## Verdict
 
 ## Next
