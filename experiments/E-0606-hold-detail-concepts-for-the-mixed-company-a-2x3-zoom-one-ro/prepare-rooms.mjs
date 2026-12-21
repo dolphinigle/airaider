@@ -78,7 +78,7 @@ const ROOMS = [
     decor: 'two of the company\'s placed decorations: at the far left end of the walkway, a captured enemy banner, ragged and dark red with a black boar emblem, on a pole in a stand; at the far right end, a gilded laurel wreath on a wooden stand' },
   { id: 'torture', name: 'the Torture Chamber', tier: 4, below: true,
     back: 'a dark stone back wall, a flat wooden stretching table with rollers, a table of iron tools laid out in rows, glowing braziers, lit by firelight',
-    strip: 'In the worker strip, three figures side by side with space between them: at the left, a captive, a broad grown orc man in a plain knee-length linen smock, his wrists in iron cuffs joined by a short chain, chained to a stout wooden post beside him, standing, defiant, unhurt; in the middle, a torturer, a broad human mercenary man with a shaved head and a heavy brown canvas apron, tending his own brazier with iron tongs, grim; at the right, a second torturer, a dragonkin mercenary man with a ring of keys at his belt and a closed ledger under his arm, watching, stern.',
+    strip: 'In the worker strip, three figures side by side with space between them: at the left, a third torturer, a broad grown orc mercenary man in a heavy canvas apron, polishing iron tools at his own small workbench, bored; (no captive: the Torture Chamber\'s Torturers make Control by their own work, round 2) in the middle, a torturer, a broad human mercenary man with a shaved head and a heavy brown canvas apron, tending his own brazier with iron tongs, grim; at the right, a second torturer, a dragonkin mercenary man with a ring of keys at his belt and a closed ledger under his arm, watching, stern.',
     front: 'a wooden bucket and a coil of heavy chain at the front of the floor; a small iron cage hung high at the top edge',
     walker: null,
     decor: 'one of the company\'s placed decorations at the far right end of the walkway: a grey stone gargoyle crouching on a low plinth' },
@@ -90,6 +90,45 @@ const ROOMS = [
     decor: 'two of the company\'s placed decorations: at the far right end of the walkway, a brass clockwork owl on a perch; and a small lemon tree in a wooden tub, no taller than his waist, standing just in front of the walking man, overlapping his legs, he plainly visible from the waist up' },
 ];
 
+// Round 2 (the designer: "torture chamber doesnt have thralls. add: training pit and training grounds instead. also add embassy,
+// thrall mess (where they leisure animation is used), and broker hall"). In v5 the Torture Chamber's Torturers make Control by their
+// own work: no captive is in it (its picture is edited to three torturers, prompts/rooms/torture-e.txt). The thralls and captives
+// are in the Training Pit (a thrall trainee or a captive's conversion) and the Broker's Hall (Handlers train a captive's Obedience).
+// The Thrall Mess has no Job: its thralls are at leisure, posed in their own sprites (pt 1873's rule).
+ROOMS.push(
+  { id: "trainingpit", name: "the Training Pit", tier: 1, below: false,
+    back: "a sanded floor ringed at the back by a rope on wooden stakes, a rack of wooden practice swords and shields, a window showing the spring morning",
+    strip: "In the worker strip, two figures side by side with space between them: at the left, the trainer, a broad grown orc mercenary man with a scarred face, holding a wooden staff and barking an order; at the right, his trainee, a broad, bearded grown human thrall man in his thirties in a patched tunic, swinging a wooden practice sword at a straw-stuffed sparring post that stands beside him in the row, sweating, determined.",
+    front: "a bucket of water with a ladle and a dropped wooden shield at the front of the floor; a coil of rope hanging from a beam",
+    walker: "A grey wolfman mercenary walks along the walkway from left to right",
+    decor: "two of the company's placed decorations: at the far left end of the walkway, a giant's huge wooden club leaning on a stand; and an empty suit of plain black plate armour on a wooden stand, as tall as the walker's chest, no tabard and no emblem, at the very front of the walkway directly in front of the walking wolfman, overlapping his legs and one side, he plainly visible from the chest up" },
+  { id: "trainingground", name: "the Training Ground", tier: 3, below: false,
+    sanded: true,
+    back: "racks of spears and swords, an archery target, a round window showing the autumn sky; the floor is sanded",
+    strip: "In the worker strip, three figures side by side with space between them: at the left, a trainer, a broad scarred grown human mercenary man in his forties with a grey beard, arms folded, watching and calling out advice; in the middle, the trainee, a broad, bearded grown human mercenary man in his thirties, thrusting a spear at a straw dummy standing beside him in the row, focused; at the right, a second trainer, a dragonkin mercenary man showing a sword stance beside his own straw dummy in the row, stern.",
+    front: "a basket of practice arrows and a dropped wooden sword at the front of the floor; a lantern hanging from a beam",
+    walker: null,
+    decor: "two of the company's placed decorations: halfway along the walkway, a golden trophy cup on a short pedestal; at the far right end, two crossed battle axes on a wooden stand" },
+  { id: "embassy", name: "the Embassy", tier: 4, below: false,
+    back: "hanging banners of foreign lands, each with a different beast emblem (a bear, an eagle, a serpent), a big map of the lands on the back wall showing only coastlines and mountains, a cabinet of sealed letters, a tall window showing the snowy winter sky",
+    strip: "In the worker strip, three envoys side by side with space between them, each beside their own waist-high writing stand: at the left, a full-figured grown human mercenary woman in her thirties with a strong jaw, in a fine coat, pressing a wax seal onto a folded letter, smiling; in the middle, a broad-shouldered grown elf mercenary man in his forties with a short beard, holding up a rolled letter tied with a ribbon, thoughtful; at the right, a broad grown orc mercenary man in a formal coat, pointing at a small globe on his stand, persuasive. Every letter, map and paper shows no writing.",
+    front: "a small chest of gifts and a stack of sealed letters at the front of the floor; a small chandelier hung high at the top edge",
+    walker: "A broad human mercenary man in a red cloak walks along the walkway from right to left",
+    decor: "two of the company's placed decorations: at the far left end of the walkway, a red velvet throne with gold legs; at the far right end, a model sailing ship on a stand" },
+  { id: "thrallmess", name: "the Thrall Mess", tier: 2, below: false,
+    back: "a long plank table with benches along the back wall, a hearth with a big pot of stew, shelves of wooden bowls and cups, a window showing the summer sky",
+    strip: "The Thrall Mess has no workers: its thralls are at leisure on the front strip of floor, each apart from the others, in one row: at the left, a broad, bearded grown human thrall man in a patched tunic, sitting on his own stool, eating stew from a bowl, content; in the middle, a full-figured grown human thrall woman in her thirties with a strong jaw, in a worn work dress, standing with a wooden cup raised, laughing; at the right, a heavy grown orc thrall man sitting on the floor with his back against his own grain sack, eyes closed, dozing.",
+    front: "a wooden bucket of water and a basket of bread at the front of the floor; strings of garlic hanging from a beam",
+    walker: "A broad grown orc thrall man in a worn tunic walks along the walkway from left to right, carrying a pot",
+    decor: "one of the company's placed decorations: a songbird cage with two yellow birds on a waist-high stand at the very front of the walkway, directly in front of the walking orc, overlapping his legs and hip, he plainly visible from the waist up" },
+  { id: "broker", name: "the Broker's Hall", tier: 3, below: false,
+    back: "a raised wooden platform with a rail, a broker's desk with a ledger and a scale, empty iron cages along the back wall, banners with a beast emblem, a round window showing the autumn sky",
+    strip: "In the worker strip, four figures evenly spread across the full width: at the left, a handler, a broad grown human mercenary man in a leather coat, holding a closed ledger and giving an order with a raised finger, stern; next, a captive, a broad grown human man in his thirties with a beard, in a plain long-sleeved knee-length linen smock, his wrists in iron cuffs joined by a short chain, standing straight and still with his eyes down, sullen, unhurt; next, a second handler, a full-figured grown human mercenary woman in her thirties with a strong jaw, in a high-collared coat, arms folded, watching and appraising; at the right, a third handler, a wolfman mercenary counting coins into a pouch, smug.",
+    front: "a coil of rope and a small strongbox at the front of the floor; an iron lantern hanging from a beam",
+    walker: null,
+    decor: "two of the company's placed decorations: at the far left end of the walkway, a bronze hourglass on a small pedestal; at the far right end, a snowy owl on a wooden perch" },
+);
+
 const prompt = (r) => {
   const t = TIER[r.tier];
   const where = r.below
@@ -97,16 +136,17 @@ const prompt = (r) => {
     : `Its walls are ${t.walls}${r.id === 'farm' || r.id === 'gate' ? '' : `, and its window shows ${t.season}`}.`;
   return [
     `The first attached picture shows how one room of this game's fort is drawn; the second shows the whole fort at this upgrade tier. Draw a new picture of one room of the same fort in the same way: ${r.name}, in the same finished 2D side-view fantasy management game art, the scene only, no interface. 16:9 landscape, 1920 × 1080. Take the room's framing, scale, figure size and finish from the first picture, and only the materials and colours from the second.`,
-    `The room fills the frame: one wide room cut open at the front and seen straight from the side, very slightly from above so its floor shows, ${t.arch} framing the opening, with only a sliver of the fort's wall at each side edge; no other rooms, and no sign anywhere. ${where} It is built in three layers from back to front, only as deep as the first picture's Smithy:\n1. The room itself: ${r.open ? `${r.back}` : `its back wall a short way behind the opening, with the room's things along it and the ceiling beams along the top: ${r.back}`}.\n2. The worker strip: a clear band of floor in front of that, where the room's people stand, sit or lie side by side in one row.\n3. The room's foreground: low pieces at the front edge of the floor, below the people's knees, and things hanging from above their heads.`,
+    `The room fills the frame: one wide room cut open at the front and seen straight from the side, very slightly from above so its floor shows, ${t.arch} framing the opening, with only a sliver of the fort's wall at each side edge; no other rooms, and no sign anywhere. ${where} It is built in three layers from back to front, only as deep as the room in the first picture:\n1. The room itself: ${r.open ? `${r.back}` : `its back wall a short way behind the opening, with the room's things along it and the ceiling beams along the top: ${r.back}`}.\n2. The worker strip: a clear band of floor in front of that, where the room's people stand, sit or lie side by side in one row.\n3. The room's foreground: low pieces at the front edge of the floor, below the people's knees, and things hanging from above their heads.`,
     `${r.strip}${r.noPeople ? '' : ' Every person\'s face shows how they feel.'} The room's foreground: ${r.front}. Everything in the room stays inside it, behind the walkway.`,
-    `In front of the room runs the corridor: ${t.walk}, one step lower than the room floor, along the whole bottom of the frame, about a fifth of the frame's height, ${t.face}. Its front edge carries a low rail only as tall as a boot: ${t.rail}. ${r.walker ? `${r.walker}, along the back half of the walkway, ${r.walker.includes('woman') ? 'her' : 'his'} boots behind the rail.` : 'No one walks on the walkway.'} The walkway also holds ${r.decor}; each decoration is in the same chunky outlined sprite finish as the figures and stands at the very front of the walkway, the low rail passing behind its base, hiding any part of a walker behind it.`,
+    `In front of the room runs the corridor: ${t.walk}, one step lower than the room floor, along the whole bottom of the frame, about a fifth of the frame's height, ${t.face}. Its front edge carries a low rail only as tall as a boot: ${t.rail}. ${r.walker ? `${r.walker}, along the back half of the walkway, ${r.walker.includes('woman') ? 'her' : 'his'} boots behind the rail.` : 'No one walks on the walkway.'} The walkway also holds ${r.decor}; each decoration is in the same chunky outlined sprite finish as the figures and stands on the walkway's narrow front lip, in front of the rail${r.walker ? ', hiding any part of a walker behind it' : ''}.`,
     `The people are humans, elves, dragonkin, orcs and wolfmen. Wolfmen are always men; dragonkin men are fully scaled with dragon heads, and a dragonkin woman has a human face with horns and a tail; every woman has a human face. Mercenaries wear their own gear; thralls and captives are good-looking adults. Every figure is a grown adult: the women have mature womanly figures and defined adult faces, the men broad adult builds with thick arms and wide shoulders. The figures are game sprites, adults chibi only in head size, each about half the room's height, all the same full height as one another when standing (distant scenery figures aside); there are no slim, slight or short figures and no round childlike faces. Every woman wears a full top, dress or shift that covers her chest. Every banner bears only a beast emblem.`,
     [style, sprites, ill.constraints, 'Background: opaque, painted to every edge.'].join('\n\n'),
   ].join('\n\n');
 };
 
 mkdirSync('prompts/rooms', { recursive: true });
-for (const r of ROOMS) {
+const only = process.argv[2] === 'round2' ? new Set(['trainingpit', 'trainingground', 'embassy', 'thrallmess', 'broker']) : null;
+for (const r of ROOMS.filter(r => !only || only.has(r.id))) {
   const text = prompt(r);
   writeFileSync(`prompts/rooms/${r.id}.txt`, text + '\n');
   console.log(r.id, `T${r.tier}`, text.split(/\s+/).length, 'words');

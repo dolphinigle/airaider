@@ -37,7 +37,7 @@ Blood, lights, materials, no attached style picture, and the words to avoid: [ar
 
 **Each storey, back to front** (pts 1822, 1836, 1852, 1853, 1856; D-1195):
 1. **Room image:** the room and its fixed furniture, one picture per building and tier, seen very slightly from above.
-2. **Workers:** at the back of the floor; rooms are drawn for three (pt 1835; five at most, pt 1834). Each loops their own generic work pose with their station inside the sprite (pt 1835). A resting merc (Dormitory, Tavern) rests in a pose inside their own sprite, on their own bedroll, pack or stool, never on the room's furniture (pt 1873).
+2. **Workers:** at the back of the floor; rooms are drawn for three (pt 1835; five at most, pt 1834). Each loops their own generic work pose with their station inside the sprite (pt 1835). A resting merc (Dormitory, Tavern) rests in a pose inside their own sprite, on their own bedroll, pack or stool, never on the room's furniture (pt 1873). A room shows only who the game puts there: no captive in the Torture Chamber (its Torturers' own work is the Control), a thrall trainee in the Training Pit, a captive with its Handlers in the Broker's Hall, thralls at leisure in the Thrall Mess (pt 1875).
 3. **Room foreground:** the room's own pieces at the front of its floor or hanging from the ceiling (pts 1835, 1836).
 4. **Corridor:** one continuous walkway in the tier's material along the whole storey, across the face of every pier, basements included, with walkers on it (pts 1852, 1862).
 5. **Corridor foreground:** a low rail on the corridor's front edge, covering only the walkers' feet (pts 1833, 1835).
