@@ -15,8 +15,8 @@ tab = f"""  {{
     pics: [
 {pics}
     ],
-    brief: ['A second room built the Smithy\\'s way (pt 1908): its room image with particles, its work sprites, its room foreground painted into the room then cut out (whole, touching the border, pt 1903)', 'Depth: only the recess shadow, softer (pt 1908); the parallax as in pt 1901', 'Shared with the Smithy: the T3 facade, stairs, walkway, decorations at the rail, rail', 'Claude\\'s: the Broker\\'s Hall (T3, sharing the Smithy\\'s facade); two handlers and a captive in training; the chest, lantern and cuffs as its foreground'],
-    ask: ['Does the Broker\\'s Hall read as built from its layers, like the Smithy?', 'The recess shadow now: right strength?'],
+    brief: ['A second room built the Smithy\\'s way (pt 1908); redone (pts 1909, 1910): the room image a whole section with depth, the workers agents training thralls\\' obedience with the thrall as a silhouette, the foreground a short table of training tools', 'Depth: only the recess shadow, softer (pt 1908); the parallax as in pt 1901', 'Shared with the Smithy: the T3 facade, stairs, walkway, decorations at the rail, rail', 'Claude\\'s: the corridor layout over a two-level hall (it read deeper); the hanging rope dropped (it read close to a noose)'],
+    ask: ['The Broker\\'s Hall now: the corridor of cells, the agents training, the tools table?', 'The recess shadow: right strength?'],
   }},
 """
 s = re.sub(r"  \{\n    id: 'detail-11'.*?\n  \},\n", '', s, flags=re.S)

@@ -38,13 +38,27 @@ Image.open(f'{here}/raw/pics/{ROOM}.png').resize((1672, 941), Image.LANCZOS).con
 items['room'].append(dict(src='room.jpg', x=RX, y=RY, w=1672, h=941))
 # workers: each column's two frames cropped to one shared box, feet on one line (P4 keyed sheet, columns by x)
 k4 = np.array(Image.open(f'{P}/{SHEET}-keyed.png')); a4 = k4[..., 3] > 40
+if os.environ.get('SIL_DARK'):  # pts 1909-1910: the trained thralls are flat grey silhouettes; mid-grey vanished on the grey stone, so
+    # every pixel of the sheet's one flat silhouette grey (about 120,120,120: measured, the commonest colourless tone) and its soft edge
+    # is recoloured a dark slate, alpha kept; a piece touching its agent (the cane's tip) is caught too
+    rgb = k4[..., :3].astype(int); sat = rgb.max(2) - rgb.min(2); v = rgb.mean(2)
+    sil = (k4[..., 3] > 0) & (sat < 14) & (np.abs(v - 121) < 16)
+    from scipy import ndimage as _nd
+    lab4, n4 = _nd.label(sil); keep = np.zeros_like(sil)
+    for i, sl4 in enumerate(_nd.find_objects(lab4), 1):
+        if (lab4[sl4] == i).sum() > 2500: keep[sl4] |= lab4[sl4] == i  # big flat regions only: not a grey glint on an agent
+    keep = _nd.binary_dilation(keep, iterations=2) & (k4[..., 3] > 0) & (sat < 30)
+    k4[..., :3][keep] = (52, 56, 66)
 def runs(v, gap):  # spans of True in v, joined across gaps shorter than `gap`
     idx = np.where(v)[0]; out = []; s0 = idx[0]; p = idx[0]
     for i in idx[1:]:
         if i - p > gap: out.append((s0, p + 1)); s0 = i
         p = i
     out.append((s0, p + 1)); return out
-cols = [(x0 + 20, x1 - 20) for x0, x1 in runs(a4.any(0), 40)]
+spans = runs(a4.any(0), 8)  # occupied x spans, then join across the smallest gaps until one span per worker (an agent and the
+while len(spans) > len(WX):  # silhouette beside it in the same piece are one column)
+    g = min(range(len(spans) - 1), key=lambda i: spans[i + 1][0] - spans[i][1]); spans[g:g + 2] = [(spans[g][0], spans[g + 1][1])]
+cols = [(x0 + 20, x1 - 20) for x0, x1 in spans]
 occ = a4.sum(1); h3 = a4.shape[0] // 3; ysplit = h3 + int(np.argmin(occ[h3:2 * h3]))  # the emptiest row in the middle third
 rows = [(0, ysplit), (ysplit, a4.shape[0])]
 assert len(cols) == len(WX), cols
@@ -57,6 +71,7 @@ for c, (x0, x1) in enumerate(cols):
     names = []
     for r, f in enumerate(fr):
         pad = np.zeros((h, f.shape[1], 4), np.uint8); pad[h - f.shape[0]:] = f
+        if str(c) in os.environ.get('FLIP', '').split(','): pad = pad[:, ::-1].copy()  # a worker mirrored to face the other way (Claude's placement)
         img = save(Image.fromarray(pad), f'worker{c}{"ab"[r]}'); names.append(f'worker{c}{"ab"[r]}')
     shadow('workers', RX + WX[c], FEET_R - 4, img.width * 0.85)
     items['workers'].append(dict(frames=names, x=RX + WX[c] - img.width / 2, y=FEET_R - img.height, w=img.width, h=img.height))
@@ -71,6 +86,10 @@ hung = fk.copy(); BASE = 941 - 36  # a low piece's base in room pixels (pt 1903:
 for i, sl in enumerate(ndimage.find_objects(lab), 1):
     if sl[0].start < 941 // 2: continue  # hung pieces start near the top
     piece = fk[sl].copy(); piece[..., 3] = np.where(lab[sl] == i, piece[..., 3], 0); hung[sl][lab[sl] == i] = 0
+    LS = float(os.environ.get('LOW_SCALE', 1))  # a low piece drawn too large may be scaled down about its base's centre (LOW_X: moved to a centre of Claude's choosing)
+    if LS != 1:
+        pim = Image.fromarray(piece); cx = float(os.environ.get('LOW_X', (sl[1].start + sl[1].stop) / 2)); pim = pim.resize((round(pim.width * LS), round(pim.height * LS)), Image.LANCZOS)
+        piece = np.array(pim); sl = (slice(sl[0].stop - pim.height, sl[0].stop), slice(round(cx - pim.width / 2), round(cx - pim.width / 2) + pim.width))
     lift = max(0, sl[0].stop - BASE); img = save(Image.fromarray(piece), f'low{i}')
     shadow('fore', RX + (sl[1].start + sl[1].stop) / 2, RY + sl[0].stop - lift - 6, (sl[1].stop - sl[1].start) * 0.95)  # whole now, so a contact shadow as the decorations have (pt 1880's reason for none no longer holds)
     put('fore', f'low{i}', img, RX + sl[1].start, RY + sl[0].start - lift)
@@ -92,7 +111,7 @@ items['walkway'].append(dict(frames=['walkerA', 'walkerB'], x=0, y=FEET_W - wh, 
 DB = YW + 112 - 6  # pts 1903, 1905: decorations stand touching the rail from behind, their bases on its base line (the rail hides their feet and pot bottoms)
 PALM_X = 230  # inside the demo's view (it crops the pan's 150 px at each side)
 palm = save(im('P3-01'), 'palm', 0.54); shadow('decor', PALM_X + palm.width / 2, DB - 4, palm.width * 0.7); put('decor', 'palm', palm, PALM_X, DB - palm.height)
-rack = save(im('P3-02'), 'rack', 0.6); shadow('decor', RX + 1100 + rack.width / 2, DB - 4, rack.width * 0.9); put('decor', 'rack', rack, RX + 1100, DB - rack.height)
+rack = save(im('P3-02'), 'rack', 0.6); shadow('decor', RX + int(os.environ.get('RACK_X', 1100)) + rack.width / 2, DB - 4, rack.width * 0.9); put('decor', 'rack', rack, RX + int(os.environ.get('RACK_X', 1100)), DB - rack.height)
 # depth (pts 1903, 1905, Claude's from the survey): the facade's soft inner shadow on everything behind it (room, workers,
 # foreground), so the room reads recessed behind the stone, inside the opening only
 from PIL import ImageFilter
