@@ -14,6 +14,7 @@ This page lists and points. The rules that the pictures settle live in one home 
 | Fourteen single rooms, mixed company, T1 to T4 | `hold/rooms/<room>-T<n>.jpg` (14) | pts 1873, 1875, 1876, 1877 | E-0606 detail 3 | Detail 3 |
 | The room image alone: the Smithy's empty room with its particle effects, mixed company, T3 | `hold/detail-5-room-image-smithy-mixed-T3.jpg` | pt 1886 | E-0606 detail 5 (L3) | Detail 5 |
 | The work sprites: eight workers' work poses as a sheet, and the eight in their rooms with the layers, mixed company, T3 | `hold/detail-6-work-sprites-sheet-mixed.jpg`, `hold/detail-6-work-sprites-in-rooms-mixed-T3.jpg` | pt 1897 (pts 1887-1894) | E-0606 detail 6 (W6s, W10) | Detail 6 |
+| The layering: the Smithy pulled apart into its eight layers, the same pieces stacked, and the live demo's cut-out pieces, mixed company, T3 | `hold/detail-7-layering-sheet-mixed-T3.jpg`, `hold/detail-7-layers-stacked-mixed-T3.jpg`, `hold/detail-7-layer-pieces/` (21 pieces and `layout.json`) | pt 1899 (pts 1878-1880, 1898) | E-0606 detail 7 (L5, P1-P5) | Detail 7 (with the demo) |
 | A quest from first steps to homecoming: The Sky Isles | `quest/sky-isles-A..G-*.jpg` (7) | pt 1829 | [E-0601](../../experiments/E-0601-quest-concept-art-from-the-first-steps-to-the-boss-and-back/README.md) | the [Sky Isles page](https://chatgpt.com/space/page_178235cf0b588191aea8365cabefa4b3) |
 
 The Hold pictures are also on the [Base screen concept art](https://claude.ai/artifact/7wM1UY2H9woDuXdiMBt5d7) page, one tab per set.
@@ -55,6 +56,28 @@ Eight workers of the mixed company, each looping their own work pose with the bu
 
 In the rooms picture the eight stand in their own rooms, one each, with the room foreground, stair, walkers, decorations and the rail in the ruled order; the rail covers only the walkway (the designer, pt 1888).
 
+### The layering (2 and a demo)
+
+How one room bay is built, accepted as the sheet, the frozen stack and the live demo on the page's Detail 7 tab (pt 1899). The sheet pulls the Smithy apart into eight flats; the demo builds it from separate cut-out pieces, each layer switchable, the stack pulled apart in depth. These notes are what it settles. Sizes are in the room image's own height (H, the bay's 16:9 picture) as the demo placed them: Claude's placement, accepted with it.
+
+**The eight layers, back to front:**
+1. **Room image** (the accepted L3): the empty room, fixed furniture and painted particle effects, the open floor in its bottom quarter. One opaque picture filling the bay.
+2. **Workers:** each a sprite holding the worker and their station, looping two work frames (about 0.6 s each in the demo). Feet on the room floor about 0.11 H above the bay's bottom, just behind the walkway's lip; each about 0.47 H tall with the station, side by side across the floor.
+3. **Room foreground:** the room's loose pieces. Low ones (bucket, scuttle, bar pile) stand at the floor's front, under knee height, their bases hidden behind the walkway's top lip; hung ones (lantern, hoist chains) hang from the top, their chains running up behind the facade's arch. No contact shadow (pt 1880).
+4. **Facade:** the tier's arch and piers, one frame per bay, shared by every building at a tier (pt 1846). Its opening is fitted to the room image's width, the piers outside it, the arch's underside just below the room's top edge, so it hides the beams' ends and the hung pieces' chains. Its place here, after the room foreground and before the stairs, was Claude's reading, taken with the concept.
+5. **Stairs:** one flight, its bottom step on the walkway, climbing over the side of a room toward the storey above, open underneath on a slim arched stringer (the tier's stair, pt 1865); it covers part of the room behind it, which the Front setting hides (pt 1856).
+6. **Walkway with walkers:** the tier's walkway, one step below the room floor, its top covering the floor's front 0.07 H; about 0.25 H deep in all (top surface, front face, brackets). Walkers about 0.5 H tall walk its top surface (two frames, about 0.3 s each; a crossing in the demo takes 16 s), their feet a little behind its front edge.
+7. **Decorations:** the player's pieces stand on the walkway's top beside the walkers, in front of them, about 0.3 to 0.36 H tall.
+8. **Rail:** the boot-high balustrade on the walkway's front edge, about 0.1 H tall, the storey's front layer: it covers the walkers' boots and the decorations' bases and nothing of the rooms (pt 1888).
+
+**Shadows:** one soft contact shadow, an ellipse, under every worker, walker and decoration, drawn by the game; nothing cast is painted into a piece (pt 1880).
+
+**How the pieces are made** (the demo's method, E-0606 detail 7):
+- Each piece is drawn alone on flat magenta with a dark outline, no ground shadow, glow, sparks or rim light spilling outside the outline and no pink in its colours, then cut out by the game's own sprite key (`v5/server/unitart/magenta_key.py`). One sheet holds several pieces with magenta between them; code cuts them apart.
+- The walkway and the rail are drawn as strips running off both picture edges, cut off flat with no end posts; code cuts a stretch of whole bracket or baluster periods so it tiles along a storey without a seam.
+- A sprite's two frames are padded to one box with the feet on one line, so nothing jumps between frames.
+- The facade is drawn as a frame with its opening magenta, so the room shows through it.
+
 ### Fourteen rooms (14)
 
 | File | Room | What it shows |
@@ -79,7 +102,7 @@ Every room has its own window place and floor (pt 1876), and walkway decorations
 ### What the Hold pictures settle
 
 The rules are written out in [scene-art.md](scene-art.md#for-the-rooms-when-they-are-redone); in one line each:
-- **Layers, back to front:** room image, workers, room foreground, stairs, walkway with walkers, decorations, rail (pts 1822-1856, 1879, 1880).
+- **Layers, back to front:** room image, workers, room foreground, facade, stairs, walkway with walkers, decorations, rail (pts 1822-1856, 1879, 1880, 1899); placement and how pieces are made in [The layering](#the-layering-2-and-a-demo).
 - **Depth:** background, worker slot, foregrounds, no deeper (pt 1871).
 - **Tiers:** facade, walkways, rails and stairs all follow the tier (pts 1838, 1865).
 - **A room shows only who the game puts there** (pt 1875); resting and leisure are posed in the unit's own sprite (pt 1873).
@@ -99,7 +122,7 @@ One squad through seven paintings, from travel to homecoming: A chain bridge, B 
 ## 5. Next
 
 In order, for the mixed company, one picture at a time, each shown to the designer before the next (pt 1868):
-1. **The layers:** the room image is accepted (pt 1886); the layering sheet redrawn with the corrected order (pts 1879, 1880) and that room image, with a live demo stacking cut-out pieces (pt 1898, E-0606 detail 7), shown, not yet accepted; then a full-size concept of each further layer (room foreground, facade, ...; pt 1878).
+1. **The layers:** the room image (pt 1886) and the layering with its demo (pt 1899) are accepted; next a full-size concept of each further layer (room foreground, facade, ...; pt 1878).
 2. **The work sprites** are accepted (pt 1897); three workers sharing one room (rooms are drawn for three, pt 1835) is not drawn yet.
 
 Then pt 1847's camp-work redo and the in-game work poses (Intimidation and Negotiation with their silhouettes, thrall restraints; pts 1890-1894), from the work-sprite concept.
