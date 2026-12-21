@@ -113,6 +113,24 @@ describe('D-1103 point 1038: a worn item (Padded jack, Whetstone) pays off in an
   });
 });
 
+describe('the designer 2026-12-21: packed the salts or the jack and got hurt anyway', () => {
+  it('a hurt merc with the Smelling salts or the Padded jack talks of its kit not keeping it from harm, never of it paying off', () => {
+    let hurtKit = 0;
+    for (let seed = 1; seed <= 12; seed++) for (const item of ['jack', 'salts', 'whetstone'] as const) {
+      const s = depart(seed, 0, 3, 0), run = s.quest.run!, fight = run.foreseen?.nodes.find(n => n.kind === 'fight');
+      if (!fight) continue;
+      run.items = Object.fromEntries(run.squad.map(id => [id, item]));
+      fight.down = run.squad.map(unit => ({ unit, injury: '1' }));
+      for (const t of Object.values(endTalk(s, run))) {
+        if (item === 'whetstone') expect(t.topic).not.toBe('itemHurt'); // a weapon item was never packed against harm
+        else expect(t.topic).not.toBe('itemGood');
+        if (t.topic === 'itemHurt') { hurtKit++; expect(t.words).toMatch(/they packed not keeping them from getting hurt$/); }
+      }
+    }
+    expect(hurtKit).toBeGreaterThan(0);
+  });
+});
+
 describe('D-1075 the intro and the boss on the way home', () => {
   it('the first node opens with the squad\'s words on the quest (stock: two mercs; the plan-time call\'s once it lands); later nodes have none', () => {
     const s = depart(3, 0, 3), run = s.quest.run!, ev: GameEvent[] = [];

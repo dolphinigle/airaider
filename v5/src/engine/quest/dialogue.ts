@@ -166,7 +166,7 @@ export function stockAfter(s: GameState, run: Run, f: NodeFacts): SpeechLine[] {
  * thing the run really did, dealt per merc (hashed), no two mercs the same topic and at most one on the purse. The departure call
  * writes the line to that topic; the stock line is the topic's. Flavor only (D-0467).
  */
-export type EndTopic = 'bossEasy' | 'bossHard' | 'bossLost' | 'top' | 'tank' | 'hurt' | 'close' | 'full' | 'part' | 'none' | 'find' | 'itemGood' | 'itemIdle'
+export type EndTopic = 'bossEasy' | 'bossHard' | 'bossLost' | 'top' | 'tank' | 'hurt' | 'close' | 'full' | 'part' | 'none' | 'find' | 'itemGood' | 'itemIdle' | 'itemHurt'
   | 'checkPass' | 'checkFail' | 'win' | 'costly' | 'fail' | 'retreat' | 'home' | 'moment';
 export interface EndTalk { topic: EndTopic; about: string; words: string } // about: the merc the fact is about ('' none); words: the topic for the AI
 /** a topic's stock lines: `self` said by the merc it is about, `mate` by another ({n} their first name) */
@@ -190,6 +190,8 @@ const END_LINES: Record<EndTopic, { self?: readonly string[]; mate?: readonly st
   none: { self: ['Not a coin to show for it.', 'All that for nothing.', 'No pay this time.', 'Empty purse, sore feet.', "We'll earn it next time."] },
   find: { self: ['Wait till they see what we found.', 'Good find out there.', 'We are bringing something back.', 'Worth the trip for that alone.', 'Lucky find, that one.'] },
   itemGood: { self: ['Glad I packed that.', 'That kit saved our necks.', 'Best thing I brought.', 'Packing that was the right call.', 'It worked just as promised.'] },
+  // the designer 2026-12-21: a merc who packed the Smelling salts or the Padded jack and got hurt anyway
+  itemHurt: { self: ['So much for my kit.', 'I packed for this and still got hurt.', "My kit didn't keep me standing.", 'Got hurt anyway. Some help that was.', 'Next time I pack something sturdier.'] },
   itemIdle: { self: ['Carried that thing for nothing.', 'Never even needed my kit.', 'Wasted a pack slot there.', 'Next time I pack lighter.', 'Should have brought something else.'] },
   checkPass: { self: ['That trick on the way paid off.', 'Told you I could manage it.', 'Easy work on the road.', 'You can thank me later.', 'Not bad, if I say so.'],
     mate: ['Nice work back there, {n}.', '{n} got us through that.', 'Good thing {n} came along.', '{n} knew just what to do.', 'Clever, {n}. Very clever.'] },
@@ -224,14 +226,14 @@ export function endTalk(s: GameState, run: Run): Record<string, EndTalk> {
   const injury = (u: string): string => downs.filter(d => d.unit === u).map(d => injuryWords(d.injury)).find(Boolean) ?? 'a wound'; // no star: the model never sees a number
   const placeOf = (n: NodeFacts): string => { const q = run.quest.nodes[n.index], p = q?.kind === 'check' ? q.place : ''; return p ? p.charAt(0).toLowerCase() + p.slice(1) : `${n.skill ?? 'hard'} work`.toLowerCase(); }; // in-world words, never "check" (the designer: immersion)
   const checks = nodes.filter(n => n.kind === 'check' && n.actor), gold = f?.gold ?? (run.banked.gold > 0 ? 'part' : 'none'), finds = f?.finds ?? [];
-  const item = (u: string): { name: string; good: boolean } | null => {
+  const item = (u: string): { name: string; good: boolean; guard: boolean } | null => {
     const id = run.items?.[u], d = id ? BATTLE_ITEM[id] : undefined;
     if (!d) return null;
     const a = answers(s, run.quest, d, u);
     // D-1103 point 1038 (the designer: "merc keep saying padded jack does nothing"): an always-on item pays off by being worn through a
     // fight (the Whetstone's damage, the Padded jack's HP), the Climbing rope by any check the squad took (point 1583); it is never "spent"
     const worn = (d.effect === 'whetstone' || d.effect === 'jack') ? fights.length > 0 : d.effect === 'rope' ? checks.length > 0 : false;
-    return { name: d.name, good: worn || !!run.spent?.[u] || nodes.some(n => n.items?.some(x => x.unit === u)) || a.counters.length + a.helps.length > 0 };
+    return { name: d.name, guard: d.effect === 'salts' || d.effect === 'jack', good: worn || !!run.spent?.[u] || nodes.some(n => n.items?.some(x => x.unit === u)) || a.counters.length + a.helps.length > 0 };
   };
   const end: EndTopic = result === 'win' ? (hurt.length ? 'costly' : 'win') : result === 'retreat' ? 'retreat' : 'fail';
   const how: Record<string, string> = { win: 'how the quest went', costly: 'winning at a cost', fail: 'how the quest went wrong', retreat: 'pulling back alive' };
@@ -255,7 +257,10 @@ export function endTalk(s: GameState, run: Run): Record<string, EndTalk> {
   const out: Record<string, EndTalk> = {}, taken = new Set<string>();
   for (const id of alive) {
     const mine = item(id);
-    const opts = [...all, ...(mine ? [[mine.good ? 'itemGood' : 'itemIdle', id, `the ${mine.name} they packed ${mine.good ? 'paying off' : 'not being needed'}`] as [EndTopic, string, string]] : [])]
+    // the designer 2026-12-21: the salts or the jack packed against harm, and the merc got hurt anyway (an injury on the run)
+    const kit: EndTopic | null = !mine ? null : mine.guard && hurt.includes(id) ? 'itemHurt' : mine.good ? 'itemGood' : 'itemIdle';
+    const kitWords = kit === 'itemHurt' ? 'not keeping them from getting hurt' : kit === 'itemGood' ? 'paying off' : 'not being needed';
+    const opts = [...all, ...(mine && kit ? [[kit, id, `the ${mine.name} they packed ${kitWords}`] as [EndTopic, string, string]] : [])]
       // E-0468 audit class 4: a stat topic (the most damage, the most hits) or a fight's moment is a squadmate's to say, never its merc's own (14 of 17 went wrong)
       .filter(([t, about]) => !taken.has(`${t}:${about}`) && !(PURSE.has(t) && [...taken].some(k => PURSE.has(k.split(':')[0] as EndTopic))) && !((t === 'top' || t === 'tank' || t === 'moment') && about === id)
         && (about === id ? !!END_LINES[t].self : about ? !!END_LINES[t].mate : true));
