@@ -67,7 +67,7 @@ function parts(m: ArtInput): Parts {
   const weapon = m.battle.length ? m.weapon : undefined, style = m.styles[0] ?? '';
   // D-1103 point 939: an Animal companion's skin is the creature that fights beside them, never a weapon in the hands
   const companion = !!weapon && style === 'Animal companion';
-  const fight = m.thrall ? `${his} ${aiSkill(m.workSkills[0]!).toLowerCase()} tool (a thrall carries no other weapon)` // D-1103 point 1055
+  const fight = m.thrall && !weapon ? `${his} ${aiSkill(m.workSkills[0]!).toLowerCase()} tool (a thrall carries no other weapon)` // D-1103 point 1055; point 1518: a combat thrall its weapon
     : !weapon ? `no combat skill: ${he} fights with ${his} ${aiSkill(m.workSkills[0]!)} skill and its tool`
     : companion ? `${m.battle.join(', ')}; style Animal companion; game companion "${weapon}": the animal or spirit creature this names, fighting beside ${him}`
       : `${m.battle.join(', ')}; style ${style}; game weapon "${weapon}"`;
@@ -80,6 +80,8 @@ function parts(m: ArtInput): Parts {
     `Fights with: ${fight}.` + (companion ? ` The companion is drawn as a creature at ${his} side in every pose, never as a weapon in ${his} hands.`
       : weapon ? ' Where the lore names another weapon, the game weapon is the one drawn.' : ''),
     `Work skills: ${m.workSkills.map(aiSkill).join(', ')}.`,
+    // D-1103 point 1019 (the designer's hotfix, 2026-12-21): the main skill is the one the art shows
+    ...(m.main ? [`Main skill: ${aiSkill(m.main)}. The art centres on it: the look, the gear and the splash show it first.`] : []),
   ];
   const fl = furLine(m);
   const dealt = [
@@ -132,7 +134,7 @@ function poseRules(m: ArtInput, p: Parts, full: boolean): string[] {
     // D-1254, D-1256 and points 1400–1401: action and setting are separate.
     ...(full ? [
       // D-1103 point 1781 (a hotfix; E-0564 unit_table.py lean): the splash is one big painted picture, so its lines are its own, short and plain
-      `splash: one full-body moment that suits ${his} trade, fighting style or story. In 12 to 22 words: "Dynamic action shot: ${he} <one big movement with what ${he} carries>." Show the motion of cloth or weather if it helps. A quiet moment can omit "Dynamic action shot:".${m.thrall ? ` ${capitalize(his)} restraints must allow the movement.` : ''}`,
+      `splash: one full-body moment that suits ${his} ${m.main ? `main skill (${aiSkill(m.main).toLowerCase()}), ` : 'trade, '}fighting style or story. In 12 to 22 words: "Dynamic action shot: ${he} <one big movement with what ${he} carries>." Show the motion of cloth or weather if it helps. A quiet moment can omit "Dynamic action shot:".${m.thrall ? ` ${capitalize(his)} restraints must allow the movement.` : ''}`,
       'vignette: give the hour, weather outdoors and a PLAIN place in common words, 6 to 14 words. Choose a specific place where the action belongs.',
     ] : []),
     'attack and windup are one pair: choose the attack first (the body on the left, the strike or shot reaching right, shown by the pose and the weapon alone: the game draws every spell and effect), then a windup in the same stance with the weapon or casting hand drawn back upright or across the body.',

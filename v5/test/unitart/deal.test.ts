@@ -6,6 +6,7 @@ import { newMerc } from '../../src/engine/roster';
 import { dealSuggestions, workKey, type PoseArchetype } from '../../src/unitart/deal';
 import POSES from '../../src/unitart/data/poses.json';
 import { artInput, type ArtInput } from '../../src/unitart/input';
+import { renderWrite } from '../../src/unitart/write';
 
 const PA = POSES as unknown as Record<string, PoseArchetype[]> & { work: Record<string, PoseArchetype[]> };
 const base: ArtInput = {
@@ -88,6 +89,31 @@ describe('dealSuggestions', () => {
       expect(d.suggest.look).toHaveLength(4);
       expect(d.poses.work!.length).toBe(3);
     }
+  });
+});
+
+describe('the designer\'s hotfix 2026-12-21: the redraw reads the main skill (D-1103 point 1019)', () => {
+  it('a thrall tied Magic and Animal Handling with Magic as its main is drawn as Magic, not the alphabetically first', () => {
+    const s = newGame({ seed: 11 });
+    const th = { ...newMerc(s, { id: 'th9' }), thrall: true as const };
+    th.skills = { ...th.skills, Magic: { star: 3, level: 9, xp: 0 }, 'Animal Handling': { star: 3, level: 9, xp: 0 } } as typeof th.skills;
+    th.main = 'Magic';
+    expect(artInput(th).job).toBe('Magic');
+    expect(artInput(th).main).toBe('Magic');
+    th.main = 'Animal Handling';
+    expect(artInput(th).job).toBe('Animal Handling');
+  });
+  it('a merc\'s work pose is its main skill when that is a work one, else its trade; the writer names the main skill', () => {
+    const s = newGame({ seed: 11 });
+    const m = newMerc(s, { id: 'm90' });
+    m.skills = { ...m.skills, Smithing: { star: 3, level: 9, xp: 0 }, Mining: { star: 3, level: 9, xp: 0 } } as typeof m.skills;
+    m.main = 'Smithing'; m.job = 'Mining';
+    expect(artInput(m).job).toBe('Smithing');
+    m.skills = { ...m.skills, Magic: { star: 4, level: 9, xp: 0 } } as typeof m.skills;
+    m.main = 'Magic';
+    const input = artInput(m);
+    expect(input.job).toBe('Mining');
+    expect(renderWrite(input, dealSuggestions(input, 1)).user).toMatch(/^Main skill: Magic\. The art centres on it/m);
   });
 });
 

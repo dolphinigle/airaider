@@ -2,7 +2,7 @@
 // Light on purpose: the web may import this one file of src/unitart (the pools and prompts stay with the server and the CLI).
 
 import { COMMON_SKILLS, isBattleSkill, isWorkSkill, type WorkSkill } from '../engine/data/content';
-import { artKey, bestSkill, dealBody, dispositionOf } from '../engine/roster';
+import { artKey, bestSkill, dealBody, dispositionOf, mainSkill } from '../engine/roster';
 import { installedLook, type ArtUnit } from './shared';
 import type { LookEdits, Merc } from '../engine/types';
 
@@ -28,6 +28,7 @@ export interface ArtInput {
   heightCm: number;
   fur?: Fur;
   job: string;             // the work pose's trade
+  main?: string;           // D-1103 point 1019: the main skill, the one the art shows (the look, gear and splash build on it)
   disposition?: string;    // D-1103 point 1141: a thrall's stored disposition (its temperament; the restraints' weight and the poses' temperament read it)
   thrall?: true;           // D-1103 point 1055: a thrall: drawn in D-0861's thrall look (rags, a keepsake, a job piece, restraints), with its work tool
 }
@@ -48,10 +49,11 @@ export const canPose = (m: Merc): boolean => (!!m.artSet && !!m.look?.spec) || !
 /** The art tables' race word (catfolk is "catkin" there). */
 export const artRace = (race: string): string => (race === 'catfolk' ? 'catkin' : race);
 
-/** D-1103 point 1518: a thrall's trade for its art: its top skill by star then level, a combat skill counted like any other. */
-export function thrallTrade(m: Pick<Merc, 'skills'>): string {
-  const held = Object.entries(m.skills).filter(([k, v]) => !!v && (isWorkSkill(k) || isBattleSkill(k)));
-  return held.sort(([a, x], [b, y]) => y!.star - x!.star || y!.level - x!.level || a.localeCompare(b))[0]?.[0] ?? bestSkill(m);
+/** D-1103 point 1518: a thrall's trade for its art: its main skill (point 1019, the art's; a tie at the top star was settled when it was
+ *  made, point 1200), a combat skill counted like any other. Was its top skill by star, level, then name, so a tie always went to the
+ *  alphabetically first (Animal Handling over Magic) whatever its main skill (the designer's hotfix, 2026-12-21). */
+export function thrallTrade(m: Pick<Merc, 'skills' | 'main'>): string {
+  return mainSkill(m) ?? bestSkill(m);
 }
 
 export function artInput(m: Merc): ArtInput {
@@ -64,7 +66,10 @@ export function artInput(m: Merc): ArtInput {
   // ... pls undo that. now that ranged and melee has buildings, we want them used too", "in particular for image gneerations"): a thrall's
   // (or captive's) trade is its top skill, a combat one too (the Colosseum's Gladiator, the Tournament Grounds' Marksman, the Mage Tower's
   // Mage, the Shrine's Priest); a merc's stays its best work skill (its fight poses show its combat)
-  const job: string = m.thrall || m.captive ? thrallTrade(m) : m.job ?? bestSkill(m);
+  // the designer 2026-12-21 (a hotfix: "it usually ignore combat skills ... magic as main but it keeps drawing animal handling"): both read
+  // the main skill (point 1019), as the shared sets do (artKey); a merc whose main skill is a combat one keeps its best work skill for the work pose
+  const main = mainSkill(m) ?? undefined;
+  const job: string = m.thrall || m.captive ? thrallTrade(m) : main && isWorkSkill(main) ? main : m.job ?? bestSkill(m);
   const held = Object.entries(m.skills).filter(([k, v]) => isWorkSkill(k) && k !== job && !((COMMON_SKILLS as readonly string[]).includes(k) && v!.star <= 1))
     .sort(([, a], [, b]) => b!.star - a!.star || b!.level - a!.level).map(([k]) => k);
   const fight = m.battle[0]?.skill;
@@ -83,6 +88,6 @@ export function artInput(m: Merc): ArtInput {
     workSkills: [job, ...held],
     body: m.body ?? dealt?.body ?? '', heightCm: m.heightCm ?? dealt?.heightCm ?? 170,
     ...((dealt ? dealt.fur : m.fur) ? { fur: (dealt ? dealt.fur : m.fur)! } : {}),
-    job,
+    job, ...(main ? { main } : {}),
   };
 }
