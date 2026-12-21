@@ -23,6 +23,8 @@ print('detail-4 tab written')
 # Detail 5: one full-size concept per layer (pt 1878), one at a time; LAYERS grows as each is drawn.
 LAYERS = [
   ('L2', 'Room image', "The room image alone: the Smithy's own fixed build and furniture, the backdrop every other layer stacks on (pt 1878: richly detailed). Left to right: the forge with hood, chimney, pokers and coal; a board tool wall (tongs, hammers, files, punches, horseshoes, hinges, wire); a round-topped window over a narrow workbench with a vise, blade blanks above; a stone trough with shelves of crocks and tins. The open floor fills the bottom quarter to the edge: there the workers stand, and the walkway covers its front. No people, stations, loose pieces, arch or walkway: those are the later layers."),
+  ('L3', 'With particles: every item named', "The room image redrawn with its particle effects painted in (pt 1881), from a prompt that names every item and every effect (L2's brief plus: sparks off the coals, embers up the chimney, smoke curling out of the hood, a heat shimmer, dust motes in the window's light, steam off the trough). 685 words. Blind read by Haiku: 8/10, the same room as L2, the smoke, steam and sunbeam read; the sparks faint. A knife rack came on the right wall."),
+  ('L4', 'With particles: left to the model', "The same, from a lean prompt (pt 1881): the room's look and its effects left to the model ('a beautiful, richly detailed smithy that looks great'); only the layer's limits kept (no people, stations, arch, walkway, nothing on the open floor). 239 words. Blind read by Haiku: 6/10, a different and plainer room, thin embers and no smoke; it broke three layer limits: a lantern hanging from a beam, a post framing the right edge, swords with crossguards on the wall."),
 ]
 s = open(page).read()
 esc = lambda t: t.replace("\\", "\\\\").replace("'", "\\'")
@@ -33,7 +35,7 @@ tab5 = f"""  {{
 {pics}
     ],
     brief: ['A full-size concept of each layer of the Smithy, one at a time (pt 1878)', 'Back to front: room image, workers, room foreground, stairs, walkway with walkers, decorations, rail (pts 1879, 1880); the facade between room foreground and walkway is Claude\\'s reading'],
-    ask: ['Is the room image detailed enough now?', 'Next: the room foreground, then the facade'],
+    ask: ['Particles: which reads better, the named or the lean version?', 'Next: the room foreground, then the facade'],
   }},
 """
 s = re.sub(r"  \{\n    id: 'detail-5'.*?\n  \},\n", '', s, flags=re.S)
