@@ -322,7 +322,8 @@ The step-by-step way the event list, its picture concepts, its texts and its pic
 
 **The rules the writer follows:**
 - **One event is one cause and one effect.** Its four variations are four different incidents with that cause and effect. Another prop is not another incident: a taken bread, a taken blanket and taken boots are one incident. The writer names each variation's incident first.
-- **A 1★ event is a light slice of life** (points 1723, 1724, 1782): the small, pleasant or wry everyday things a player likes to see, with nothing at stake and nothing to solve. About two in three are a little everyday story, one in three a moment with no story (someone sitting outside a shop, two of them watching the sunset from the wall). No closing moral; never a fight, a theft, a rescue, an escape or a scare. The designer: "eh little story is kinda better", "just some should just be "no story" story".
+- **The idea first** (point 1933): the writer thinks of a moment worth seeing between these people, then reads off its star, side, triggers, effects and, last, its atmosphere. Nothing is dealt; the mix below is a guide.
+- **A 1★ event is a slice of life, and slice of life means low stakes, not warm** (points 1723, 1724, 1782, 1933): an everyday thing of the fort with nothing at stake and nothing to solve, in any mood. Two friends watch the sunset from the wall; a cruel merc watches a fearful thrall scrub the floor all evening without a word. Thralls' ordinary days are mostly hard, a kindness about one in five (points 1666, 1727). About two in three are a little everyday story, one in three a moment with no story. No closing moral; never a fight, a theft, a rescue, an escape or a scare from outside. The designer: "slice of life means LOW STAKES / it doesnt mean always warm etc"; "eh little story is kinda better"; "just some should just be "no story" story".
 - **The effect's size follows from the story.** What happened must plainly bring or cost that much, that week: a week of lost sleep halves a week's work; one roll in the snow does not.
 - **Triggers:** zero to three, each a row of "Every trigger", with the game's own names (backgrounds, personalities, races, mood traits, buildings, biomes, factions as `{faction}` and `{other}`). Each category keeps to its own kind of trigger.
 - **Effects:** one or two rows of the reward list, together worth the star as a share of the company's week: 1★ up to 4.5% (aim 3%), 2★ 4-8.5% (6%), 3★ 8.5-17% (12%), 4★ 17-35% (25%), 5★ 35-70% (50%). The rows are sized by "The row values used throughout". Row 34 is 1-2★ only, and row 40 is 2-3★ only.
@@ -332,7 +333,7 @@ The step-by-step way the event list, its picture concepts, its texts and its pic
 - **Tone is the writer's own,** varied across the batch. Only the slots are dealt: never a place, plot kind or tone (point 1742).
 
 **The run:**
-1. **Slots:** each category gets a list of slots, each a star and a side. The 13 categories are: no trigger, a job, the quest, a unit's own trait, a people, a need item or toggle, a pair, a merc and a thrall, the thralls, the company, the captives, factions, and the rare big ones. The plan puts the good side near 60% of the value.
+1. **Room:** each category has room for so many events of each star; the writer picks each event's star and side from its idea. The 13 categories are: no trigger, a job, the quest, a unit's own trait, a people, a need item or toggle, a pair, a merc and a thrall, the thralls, the company, the captives, factions, and the rare big ones. The plan puts the good side near 60% of the value.
 2. **Write:** Opus at medium effort, four slots a call. Each call sees the events already written in its category (triggers and general line) and must write other incidents.
 3. **Check (code):** every rule above that a script can see. Examples: trigger kinds and values, the effect rows and their worth against the star, word counts, {A} and {B} against the cast, the genders of variations 1 and 2, children, game terms, repeated titles.
 4. **Read:** a zero-context reader (Opus at low effort) plays someone who sees only one card. It fails a card when it is not plain from the card:
@@ -354,9 +355,9 @@ No picture is looked at in this phase. The bulk's pictures (phase 3) are never c
 - **Pilot 3:** 104 events, written in batches with the earlier events shown. One fix pass took the failed cards from 12.5% to 7%. The designer: "ok i think its fine". Then the bulk.
 
 
-#### The mix: how many of what (PROPOSED 2026-12-22, waiting for the designer)
+#### The mix: how many of what, a guide (point 1933)
 
-Claude's numbers, asked for by the designer: "whats your propose fraction of event atmosphere / types? ... how many events to make for each star, whats the distribution you aim". They replace the older targets in "How many events" once accepted.
+Claude's numbers, asked for by the designer: "whats your propose fraction of event atmosphere / types? ... how many events to make for each star, whats the distribution you aim". They replace the older targets in "How many events".
 
 **Atmosphere** is what a player feels reading the event; each event has one main one. The first draft had ten made-up moods; the designer: "its missing so many atmosphere, like cool, etc. can you get a good resource for this?" So the list is built from:
 - the [NoveList Guide to Story Elements](https://about.ebsco.com/sites/g/files/nabnos191/files/acquiadam-assets/NoveList-Guide-to-Story-Elements.pdf), the moods librarians tag stories with (capitalised in "Drawn from"; left out: nonfiction terms, and those our rules exclude, like Gross, Gruesome and Explicit);
@@ -367,15 +368,15 @@ The 24 atmospheres and the aims are Claude's. They live in E-0553 `mix.py`.
 
 | Family | Atmosphere | What it feels like | 1★ | 2★ | 3★ | 4★ | 5★ | Events | Drawn from | 2-5★ kept / aim |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Warm | Cosy | homely comfort: food, warmth, rest, company | 14% | 5% | 2% | 2% | 0% | 346 | Homespun, Feel-good | 34 / 66 |
-| Warm | Tender | kindness that touches you | 7% | 5% | 4% | 4% | 3% | 228 | Heartwarming, Moving | 43 / 88 |
-| Warm | Cute | sweet and adorable | 8% | 4% | 2% | 1% | 0% | 213 | Sweet | 5 / 53 |
+| Warm | Cosy | homely comfort: food, warmth, rest, company | 12% | 5% | 2% | 2% | 0% | 306 | Homespun, Feel-good | 34 / 66 |
+| Warm | Tender | kindness that touches you | 6% | 5% | 4% | 4% | 3% | 208 | Heartwarming, Moving | 43 / 88 |
+| Warm | Cute | sweet and adorable | 6% | 4% | 2% | 1% | 0% | 173 | Sweet | 5 / 53 |
 | Warm | Hopeful | things are looking up; relief | 4% | 4% | 4% | 4% | 4% | 160 | Hopeful, Upbeat; relief | 46 / 80 |
-| Fun | Funny | laugh out loud: mishaps, silliness | 13% | 11% | 6% | 3% | 2% | 413 | Funny, Silly; awkwardness | 141 / 153 |
+| Fun | Funny | laugh out loud: mishaps, silliness | 12% | 11% | 6% | 3% | 2% | 393 | Funny, Silly; awkwardness | 141 / 153 |
 | Fun | Wry | dry wit, irony, a smirk | 6% | 10% | 9% | 4% | 2% | 281 | Sardonic, Darkly humorous | 151 / 161 |
 | Fun | Rowdy | loud high spirits: songs, contests, feasts | 7% | 5% | 4% | 4% | 2% | 226 | Noisy; joy; ours (rowdy) | 38 / 86 |
 | Fun | Whimsical | odd, playful, charming | 5% | 4% | 3% | 2% | 1% | 163 | Whimsical, Offbeat | 29 / 63 |
-| Quiet | Calm | peaceful, unhurried | 8% | 3% | 1% | 1% | 1% | 200 | Quiet; calmness | 24 / 40 |
+| Quiet | Calm | peaceful, unhurried | 7% | 3% | 1% | 1% | 1% | 180 | Quiet; calmness | 24 / 40 |
 | Quiet | Nostalgic | memories, home, the past | 4% | 2% | 2% | 1% | 1% | 115 | Nostalgic, Reflective | 16 / 35 |
 | Quiet | Beautiful | a sight that stops you: sky, snow, light | 6% | 3% | 3% | 3% | 3% | 180 | Atmospheric; aesthetic appreciation | 2 / 60 |
 | Heat | Romantic | love and courting | 4% | 4% | 4% | 3% | 3% | 155 | Romantic | 10 / 75 |
@@ -386,11 +387,11 @@ The 24 atmospheres and the aims are Claude's. They live in E-0553 `mix.py`.
 | Glory | Epic | huge, larger than life, awe | 0% | 1% | 5% | 11% | 17% | 102 | Dramatic; awe | 19 / 102 |
 | Danger | Tense | suspense: will it go wrong? | 0% | 4% | 6% | 6% | 7% | 102 | Suspenseful; anxiety | 53 / 102 |
 | Danger | Fierce | fights, rage, raw action | 0% | 4% | 6% | 7% | 7% | 105 | ours (fierce); anger, excitement | 32 / 105 |
-| Danger | Menacing | a threat, dread, intimidation | 0% | 2% | 4% | 5% | 7% | 69 | Menacing; fear | 32 / 69 |
+| Danger | Menacing | a threat, dread, intimidation | 3% | 2% | 4% | 5% | 7% | 129 | Menacing; fear | 32 / 69 |
 | Strange | Mysterious | secrets, magic, the unexplained | 1% | 2% | 3% | 4% | 5% | 77 | Mystical; interest, entrancement | 34 / 57 |
 | Strange | Eerie | creepy, haunting | 0% | 1% | 2% | 3% | 3% | 35 | Creepy, Haunting | 6 / 35 |
 | Dark | Bittersweet | sad, wistful, loss with some beauty | 1% | 2% | 3% | 3% | 3% | 70 | Bittersweet, Melancholy, Sad | 25 / 50 |
-| Dark | Grim | harsh, cruel, bleak | 0% | 2% | 3% | 3% | 3% | 50 | Bleak, Disturbing | 43 / 50 |
+| Dark | Grim | harsh, cruel, bleak | 4% | 2% | 3% | 3% | 3% | 130 | Bleak, Disturbing | 43 / 50 |
 
 The last column counts the 1,018 finished 2-5★ events, tagged by Opus at low effort (`atmosphere.py`), against the 2,000 wanted. Almost none are beautiful, cute, hot, romantic or eerie, and wry is nearly full, so the 982 still to write lean that way.
 
@@ -414,12 +415,12 @@ The last column counts the 1,018 finished 2-5★ events, tagged by Opus at low e
 | Total | 2,000 | 1,000 | 500 | 300 | 200 | 4,000 |
 
 **The other aims:**
-- **Sides:** 60% good, 40% bad, at every star. A bad 1★ is a light mishap.
-- **1★:** all a light slice of life; about two in three a little everyday story, one in three a moment with no story (point 1782).
+- **Sides:** 60% good, 40% bad, at every star.
+- **1★:** all slice of life, in any mood; about two in three a little everyday story, one in three a moment with no story (point 1782).
 - **Who is in it:** about half one named person, a quarter two, a quarter nobody named.
 - **Triggers:** about one event in five has none, and at most one in ten has three.
 
-**How the mix is kept.** An atmosphere is never dealt to an event, since dealt tones bent the stories (point 1742). The writer sees the aims and the count so far for the star, and picks stories that lean to what is short. A low-effort reader tags each event after it is written, and code counts. An atmosphere may end up to 2 points off its aim.
+**The mix is a guide, never a quota** (point 1933; the designer: "Just make sure events are not forced. i.e., ideally we want to start with the EVENT IDEA first, then it naturally maps to an atmosphere, to how it is triggerered, reward, etc. so this table is just a GUIDE"). The writer sees what the table has plenty of and what is rare, which widens where it looks; it drops an idea it would have to bend. It names the star, side and atmosphere after the event is written, and code counts. An aim that is missed is reported, not forced.
 
 **The variety checks,** by category while writing and over the whole table at the end: atmosphere, side, cast, triggers and effects against these aims; repeated ideas within a category; four different incidents in each event; repeated titles, title words, story words and openings.
 

@@ -37,7 +37,7 @@ def brief():
     E = '## The events: values, rewards and triggers (from the game\'s design document)\n\n' + '\n\n'.join(
         [section(ev, h) for h in ('### Good and bad sides', '### Many small 1★ events', '### Growing and flat effects')] + ['### Notes\n' + '\n'.join(many)] +
         [section(ev, '### Every reward and penalty'), section(ev, '### Every trigger')])
-    R = ('## The writing rules (from the game\'s prompt document)\n\nNothing but the slots is dealt to you: the tone of each variation is yours, varied across the batch (rule 5 of "Writing events" below). '
+    R = ('## The writing rules (from the game\'s prompt document)\n\nNothing is dealt to you: the idea is yours, and its tone follows from it (rule 5 of "Writing events" below). '
          'Rule 9 (the picture) is for a later step: write no picture.\n\n' + '\n\n'.join(
         [section(pr, '### The core tenet'), section(pr, '### What good writing is'), section(pr, '### Writing events', drop=('9. **The picture', 'The event writers\' rules, moved'))]))
     builds = sorted({json.loads(l)['group'] for l in open(here + '/places.jsonl') if json.loads(l)['where'] == 'fort'} - {'The fort'})
@@ -77,11 +77,21 @@ def slots(cat):  # TABLE_SHARE=0.025: only each category's first slots (the plan
     import math; return S[:math.ceil(len(S) * float(os.environ.get('TABLE_SHARE', '1')))]
 def done_list(E, skip=None):  # the events written so far, one line each, so the next call writes other incidents
     return '\n'.join(f'- {e["id"]}: ' + '; '.join(f'{t.get("kind")} {t.get("value")}' for t in e.get('triggers') or []) + f' | {e.get("general")}' for e in E if e.get('id') != skip)
+FREE = os.environ.get('TABLE_FREE') == '1'  # point 1933: the idea first; star, side, triggers, effects and atmosphere follow from it; the mix (mix.py) is shown as a guide
+def guide(cat):
+    from mix import MIX, EVENTS
+    A = [json.loads(l) for c in CATS if os.path.exists(f'{OUT}/{c}.jsonl') for l in open(f'{OUT}/{c}.jsonl') if l.strip()]
+    tags = json.load(open(f'{OUT}/atmosphere.json')) if os.path.exists(f'{OUT}/atmosphere.json') else {}
+    want = C(s['star'] for s in slots(cat)); have = C(e['star'] for e in A if e['cat'] == cat); room = {s: want[s] - have[s] for s in want if want[s] > have[s]}
+    at = C(e.get('atmosphere') or tags.get(e['id']) for e in A); n = sum(at[k] for k in MIX) or 1; aim = {k: sum(EVENTS[i] * MIX[k][2][i] for i in range(5)) / 4e5 for k in MIX}
+    return ('The guide.\nRoom left in this category: ' + ', '.join(f'{s}★ {k}' for s, k in sorted(room.items())) + '.\nSides so far: ' + (f'{round(100 * sum(e["side"] == "good" for e in A) / len(A))}% good' if A else 'none written') + ' (the table wants about 60%).\nAtmospheres, with the share the table has so far and would like:\n'
+            + '\n'.join(f'- {k} ({v[1]}): {round(100 * at[k] / n)}%, likes {round(100 * aim[k])}%' for k, v in MIX.items()))
 def user(cat, part=None, prior=()):
     extra = ''
     if cat == 'need': extra = '\n\nThe need items and toggles (a trigger is one of them: kind "need item" or "toggle", value as written here):\n' + '\n'.join(json.loads(l)['trigger'] for l in open(here + '/deals-upkeep.jsonl'))
     if prior: extra += ('\n\nAlready written in this category (triggers | general line). Write other incidents with other people and, where you can, other triggers: '
                         'nothing below may be retold with new props.\n' + done_list(prior))
+    if FREE: return f'Category: {CATS[cat][0]}.{extra}\n\n{guide(cat)}\n\nWrite {len(part)} events, slots ' + ', '.join(str(s["slot"]) for s in part) + ': one JSON line each, and nothing else.'
     return f'Category: {CATS[cat][0]}.{extra}\n\nSlots:\n' + '\n'.join(f'{s["slot"]}. {s["star"]}★ {s["side"]}' for s in (part or slots(cat))) + '\n\nWrite one JSON line for each slot, in order, and nothing else.'
 WIDTH = int(os.environ.get('TABLE_WIDTH', '1'))  # calls side by side in one category; each sees every event written before its wave
 def write(cat):
@@ -97,7 +107,9 @@ def write(cat):
             ks += k; want = {x['slot']: x for x in p}
             for e in lines(text):
                 if e.get('slot') not in want: continue
-                x = want.pop(e['slot']); e['star'], e['side'] = x['star'], x['side']; e['id'] = f'{cat}-{e["slot"]}'; e['cat'] = cat; new.append(e)
+                x = want.pop(e['slot'])
+                if not FREE or e.get('star') not in (1, 2, 3, 4, 5) or e.get('side') not in ('good', 'bad'): e['star'], e['side'] = x['star'], x['side']
+                e['id'] = f'{cat}-{e["slot"]}'; e['cat'] = cat; new.append(e)
         E += new; open(P, 'a').write(''.join(json.dumps(e, ensure_ascii=False) + '\n' for e in new))
         print(cat, len(E), 'of', len(S), flush=True)
     return cat, len(E), ks
