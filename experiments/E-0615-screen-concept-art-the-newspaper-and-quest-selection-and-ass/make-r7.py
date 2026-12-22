@@ -37,6 +37,7 @@ QC7 = fix('QC7', QC6, [
 QC7 = QC7.replace("Every skull is a bare skull with no bones under it.", BADGES + " Every skull is a bare skull with no bones under it.")
 assert BADGES in QC7
 
+exec(open(os.path.join(here, 'fix-r7.py')).read())
 for k, v in dict(PFA2=PFA2, QC7=QC7).items():
     open(os.path.join(here, 'prompts', f'{k}.txt'), 'w').write(v + "\n")
     print(k, len(v.split()), 'words', v.count('"') // 2, 'quoted')
