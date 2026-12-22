@@ -120,6 +120,11 @@ for q in X21.RACES:
             for i in P21[t][K]:
                 B = X21.where(t, K); f = next((f for f in (f'{S20}/raw/{t}-{K}/keyed/{i}.png', f'{B}/raw/lifek/{i}.png', f'{B}/raw/picsb/{i}.png', f'{B}/raw/pics/{i}.png') if os.path.exists(f)), None); pr = next((p for p in (f'{B}/prompts-life/{i}.txt', f'{B}/prompts-2/{i}.txt', f'{B}/prompts-1/{i}.txt', f'{B}/prompts/{i}.txt') if os.path.exists(p)), None)
                 if not f: print('no picture', t, i)
-                data['races'].append(c21(i) | dict(race=q, gen=g, th=K == 'thrall', pic=webp(f, f'r-{t}-{i}') if f else '', prompt=open(pr).read() if pr else ''))
+                o = c21(i); m = re.search(r'1 neutral: (.*?); 2 happy: (.*?); 3 serious and angry: (.*?); 4 shocked: (.*?)\.\n', open(pr).read()) if pr else None; o['faces'] = list(m.groups()) if m else o['faces']  # as drawn: some angry faces were rewritten later
+                data['races'].append(o | dict(race=q, gen=g, th=K == 'thrall', pic=webp(f, f'r-{t}-{i}') if f else '', prompt=open(pr).read() if pr else ''))
+# the v5 in-game redraw on the new rules (E-0622): its five test pictures
+S22 = glob.glob(H + '/../E-0622-*')[0]; data['v5'] = []
+for i, n in (('02-westerner-woman', 'Westerner woman, merc'), ('05-elf-woman', 'Elf woman, merc'), ('08-dragonkin-man', 'Dragonkin man, merc'), ('09-wolfkin-man-thrall', 'Wolfkin man, thrall, first try'), ('r5-09-wolfkin-man-thrall', 'Wolfkin man, thrall, after the thrall-life fix')):
+    k = f'{S22}/raw/keyed/{i}.png'; data['v5'].append({'name': n, 'pic': webp(k, f'v5-{i}') if os.path.exists(k) else '', 'prompt': open(f'{S22}/prompts/{i}.txt').read()})
 open(out + '/index.html', 'w').write(open(H + '/armour-template.html').read().replace('__DATA__', json.dumps(data, ensure_ascii=False).replace('</', '<\\/')))
 for t in []: print(t['title'], t['lede'], json.dumps(t['figs'], ensure_ascii=False), json.dumps(t['wolf'][2:], ensure_ascii=False))

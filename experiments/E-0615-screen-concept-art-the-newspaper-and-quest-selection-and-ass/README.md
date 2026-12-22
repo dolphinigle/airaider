@@ -5,7 +5,7 @@ date: 2026-12-22
 status: done
 type: lab
 question: What do the week's paper and the quest board (selection and assignment) look like as the finished game's screens, painted as concept art?
-verdict: works: the paper (three weeks and the story popup), quest selection (full, early, complications) and assignment accepted (pt 2033); finals pts 2038-2049 in docs/img/concept-art/screens/
+verdict: works: the paper (three weeks and the story popup), quest selection (full, early, complications) and assignment accepted (pt 2033); final concept art pt 2056 (finals pts 2038-2053) in docs/img/concept-art/screens/
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -128,7 +128,7 @@ Finals, fourth pass (2026-12-23, pt 2051): the season as the emblem alone (A) or
 - **B:** `FPAb`, `FPBb`, `FPEb` put a painted mural of the season across the masthead band, faded toward cream behind the title (FPAm, FPBm, FPEm). Haiku: titles crisp, no seams, no crosses.
 - On the page: A as the three papers, B as three more pictures on the same tab; the designer picks.
 
-Finals, fifth pass (2026-12-23, pt 2053): the designer picked the mural ("the one with background is very good") and dropped the calendar's season names ("it serve n purpose"). `unlabel.py` erased the names in the pixels (FPAn2, FPBn2, FPEn2): the label strip refilled as paper, a blend between the clean rows above and below with one grey grain at the paper's robust spread, the season rules kept (a rule is a column still dark in the clean rows below the names; testing the strip itself kept tall letter stems). Three passes to clean: a mask of dark letters left pale letter-shaped ghosts; a whole-strip fill with colour noise speckled; the grey robust grain reads as plain paper (Haiku). These are the paper finals in `docs/img/concept-art/screens/`.
+Finals, fifth pass (2026-12-23, pt 2053): the designer picked the mural ("the one with background is very good") and dropped the calendar's season names ("it serve n purpose"). `unlabel.py` erased the names in the pixels (FPAn2, FPBn2, FPEn2): the label strip refilled as paper, a blend between the clean rows above and below with one grey grain at the paper's robust spread, the season rules kept (a rule is a column still dark in the clean rows below the names; testing the strip itself kept tall letter stems). Three passes to clean: a mask of dark letters left pale letter-shaped ghosts; a whole-strip fill with colour noise speckled; the grey robust grain reads as plain paper (Haiku). Erasing the names left an empty strip of paper under the masthead (40-45 px); the designer rightly called it wasted space. Fixed: an edit per paper (`FPAx`, `FPBx2`/`FPBx3`, `FPEx2`) carried the mural down through the strip, taken down to its own double rule, which now sits on the calendar's top rule (FPAp, FPBp, FPEp). Measured, every title then sat high in the taller band (6 px above, 37-54 below); an edit per paper (`FPAx4`, `FPBx4`, `FPEx4`) moved it to the middle, taken above the calendar (FPAq, FPBq, FPEq: 18-38 px above, 25 below). A pixel move of the title (`movetitle.py`) was tried first and dropped: its matte speckled the letters and streaked the cream. Haiku on all three: no strip, no seam, titles centred and crisp, no crosses. These are the paper finals in `docs/img/concept-art/screens/`.
 
 ## Verdict
 
@@ -136,4 +136,4 @@ Accepted after twelve rounds (pt 2033): the paper's three example weeks (PFA2 qu
 
 ## Next
 
-Done: the finals are in `docs/img/concept-art/screens/` and concept-art.md section 5 (pt 2038). The interface pass after all the concept art (pt 1961) takes them up.
+Done: the finals are THE final concept art for the paper and the quest screens (pt 2056), in `docs/img/concept-art/screens/` and concept-art.md section 5. The interface pass after all the concept art (pt 1961) takes them up.
