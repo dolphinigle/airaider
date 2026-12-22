@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Airaider sound bench</title>
+<meta name="claude:search" content="A sound board for a fantasy mercenary game. Pick a weapon and a target, then play the blow as it sounds today and as proposed, or a whole ten-blow fight. Below it, each sound has two to four candidates to play and pick, for combat, rewards and the interface. Deep red header with drawn waveforms.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Grenze:wght@600;700&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1d1114);--ink:light-dark(#24161a,#f6ecec);--soft:light-dark(#6a5358,#c9b3b7);--line:light-dark(#e3d6d8,#46303a);--card:light-dark(#f8f1f2,#2a191e);--red:#6d1a2a;--deep:#4f101d;--pick:light-dark(#6d1a2a,#f0b9c1);--pickink:light-dark(#fff,#2a0d14)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Grenze,Georgia,serif;font-weight:700;line-height:1.05;margin:0}h1{font-size:clamp(34px,5vw,50px)}h2{font-size:32px}
+p{margin:8px 0;max-width:68ch}
+.band{padding:clamp(24px,3.5vw,48px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+#fight{background:var(--red);color:#fff}
+button{font:inherit;font-weight:500;color:inherit;background:none;border:1.5px solid currentColor;border-radius:8px;min-height:44px;padding:6px 14px;cursor:pointer}
+button:focus-visible,input:focus-visible{outline:3px solid #ffd3da;outline-offset:2px}main button:focus-visible{outline-color:var(--pick)}
+.set{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 14px}.lab{font-weight:700;margin-top:10px}
+#fight .set button{border-color:#ffffff66}#fight .set button[aria-pressed=true]{background:#fff;color:var(--red);border-color:#fff}
+.lanes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:12px}
+.lane{background:var(--deep);border-radius:10px;padding:14px}
+.lane header{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:6px}.lane b{font-size:20px}
+.lane header button{background:#fff;color:var(--red);border-color:#fff;font-weight:700}
+svg{display:block;width:100%;height:auto}svg text{font:500 14px "Alegreya Sans",sans-serif;fill:#fff}
+#whole{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}#whole button{font-weight:700}#say{min-height:1.5em;font-weight:500}
+label.vol{display:flex;align-items:center;gap:8px;margin-left:auto}input[type=range]{accent-color:#fff;width:130px;height:44px}
+.row{display:grid;grid-template-columns:minmax(0,270px) minmax(0,1fr);gap:6px 24px;padding:16px 0;border-top:1px solid var(--line)}
+.row h3{margin:0;font-size:19px;line-height:1.25}.row p{margin:2px 0 0;color:var(--soft);font-size:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;align-content:start}
+.chips button{border-color:var(--line);background:var(--card);text-align:left;display:flex;gap:8px;align-items:center}
+.chips button b{font-size:18px}.chips button[aria-pressed=true]{background:var(--pick);color:var(--pickink);border-color:var(--pick)}
+.chips .no{border-style:dashed}.chips .hit{box-shadow:0 0 0 3px light-dark(#e79aa6,#a84a5b)}
+.end{background:var(--card)}#copy{background:var(--pick);color:var(--pickink);border-color:var(--pick);font-weight:700}
+textarea{width:100%;font:15px/1.4 ui-monospace,monospace;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:10px;margin-top:10px;min-height:120px}
+@media(max-width:640px){.lanes,.row{grid-template-columns:minmax(0,1fr)}label.vol{margin-left:0}}
+</style></head><body>
+<section class="band" id="fight"><div class="in">
+<h1>Hear a blow, today and proposed</h1>
+<p>Today every melee attack shares two swings, and the hit depends only on what is struck. I propose that each weapon also gets its own swing and its own landing. Your picks further down play here at once.</p>
+<div class="lab" id="lw">Attack with</div><div class="set" id="weapons" role="group" aria-labelledby="lw"></div>
+<div class="lab" id="lt">What it strikes</div><div class="set" id="targets" role="group" aria-labelledby="lt"></div>
+<div class="lab" id="ls">How hard</div><div class="set" id="sizes" role="group" aria-labelledby="ls"></div>
+<div class="lanes">
+<div class="lane"><header><b>Today</b><button id="pnow" type="button">Play today</button></header><svg id="snow" role="img" aria-label="Sounds of this blow today, over time"></svg></div>
+<div class="lane"><header><b>Proposed</b><button id="pnew" type="button">Play proposed</button></header><svg id="snew" role="img" aria-label="Sounds of this blow as proposed, over time"></svg></div>
+</div>
+<div id="whole"><button id="fnow" type="button">Whole fight, today</button><button id="fnew" type="button">Whole fight, proposed</button><button id="stop" type="button">Stop</button>
+<label class="vol" for="vol">Volume <input id="vol" type="range" min="0" max="100" value="60"></label></div>
+<div id="say" aria-live="polite"></div>
+</div></section>
+<main>
+<section class="band"><div class="in"><h2>Fight sounds</h2><p>Tap to hear a sound and pick it. A is only my starting guess: I chose by file name and measurement and cannot hear them.</p><div id="combat"></div></div></section>
+<section class="band" style="padding-top:0"><div class="in"><h2>Rewards and interface</h2><p>Only the ones that need to stand apart. All other clicks, toggles, footsteps, coins and loot sounds stay as they are.</p><div id="ui"></div></div></section>
+</main>
+<section class="band end"><div class="in"><h2>Tell me what you picked</h2>
+<p>Copy this into the chat, or just write things like "sword B, whip none". The crit keeps the medium hit, as you chose earlier.</p>
+<button id="copy" type="button">Copy my picks</button><textarea id="out" readonly aria-label="Your picks"></textarea></div></section>
+<script>
+{
+const CLIPS=/*CLIPS*/[];
+// slot: [title, where it is heard, loudness the candidates play at (dB)]
+const COMBAT={
+'swing-blade':['Sword or dagger: swing','Cuts through the air',-20],'hit-blade':['Sword or dagger: landing','New. Today there is none',-13],
+'swing-haft':['Axe, hammer or staff: swing','Heavier and slower',-19],'hit-haft':['Axe, hammer or staff: landing','New',-12],
+'swing-point':['Spear: thrust','',-20],'hit-point':['Spear: landing','New',-13],
+'swing-unarmed':['Fists: swing','',-21],'hit-unarmed':['Fists: landing','New',-13],
+'swing-natural':['Teeth and claws: lunge','Beasts and natural weapons',-19],'hit-natural':['Teeth and claws: landing','New',-13],
+'swing-flexible':['Whip: swing','',-20],'hit-flexible':['Whip: landing','New',-13],
+'swing-bow':['Bow: release','Today plays an arrow landing as it is fired',-17],'hit-bow':['Bow: arrow lands','New',-14],
+'swing-gun':['Gun: shot','Today a gun sounds like the bow',-13],
+'swing-shield':['Shield: shove','',-20],'hit-shield':['Shield: landing','New',-13],
+'hit-fire':['Fire spell: landing','New. The casting sounds stay',-13],'hit-frost':['Frost spell: landing','New',-14],'hit-storm':['Storm spell: landing','New',-14],'hit-dark':['Dark spell: landing','New',-13],'hit-spirit':['Spirit spell: landing','New',-14],
+'stun':['Stunned','Today is a cartoon dizzy sound',-17],'poison':['Poisoned','Today is cartoon bubbles',-18]};
+const UI={
+'level-up':['Level up','You called today\'s bad',-14],'confirm':['Main button','Today it is far louder than a click',-24],
+'blueprint':['New blueprint','Shares one chime with box finds and prestige today',-18],'prestige':['Prestige rung reached','',-14],
+'find':['Box opened, below 4 stars','',-18],'spend':['Paying gold','Only the button click today',-22],'week-end':['End the week','',-18]};
+const ALL={...COMBAT,...UI};
+const W=[['blade','Sword'],['haft','Axe or hammer'],['point','Spear'],['unarmed','Fists'],['natural','Teeth and claws'],['flexible','Whip'],['bow','Bow'],['gun','Gun'],['shield','Shield'],['fire','Fire spell'],['frost','Frost spell'],['storm','Storm spell'],['dark','Dark spell'],['spirit','Spirit spell']];
+const T=[['flesh','Flesh'],['bone','Bone'],['stone','Stone'],['jelly','Slime'],['wood','Wood'],['metal','Blocked by a shield']];
+const S=[['small','Light'],['medium','Normal'],['big','Heavy']];
+const FIGHT=[['blade','flesh','medium'],['point','bone','medium'],['natural','flesh','small'],['bow','flesh','medium'],['haft','stone','big'],['fire','jelly','medium'],['unarmed','flesh','small'],['shield','metal','medium'],['flexible','flesh','medium'],['haft','flesh','big']];
+const $=i=>document.getElementById(i),name=(l,k)=>l.find(x=>x[0]===k)[1],gain=d=>10**((d+15)/20);
+const by={};for(const c of CLIPS)(by[c.slot]??={})[c.letter]=c;
+const letters=s=>Object.keys(by[s]);
+const pick={};for(const s in ALL)pick[s]='A';
+try{const o=JSON.parse(localStorage.getItem('airaider-sound-picks')||'{}');for(const s in o)if(s in pick&&(o[s]==='None'||by[s][o[s]]))pick[s]=o[s]}catch{}
+let sel={w:'blade',t:'flesh',s:'medium'},ctx,master,live=[],timers=[],vol=.6;
+async function on(){
+  if(!ctx){ctx=new (window.AudioContext||window.webkitAudioContext)();const k=ctx.createDynamicsCompressor();k.threshold.value=-12;k.knee.value=12;k.ratio.value=3;master=ctx.createGain();master.gain.value=vol;master.connect(k).connect(ctx.destination)}
+  if(ctx.state==='suspended')await ctx.resume();
+}
+const buf=c=>c.buf??=ctx.decodeAudioData(Uint8Array.from(atob(c.b64),x=>x.charCodeAt(0)).buffer);
+async function playAll(list,at=0){ // list: [{c clip, t seconds, v gain}]
+  const bs=await Promise.all(list.map(l=>buf(l.c))),t0=ctx.currentTime+.06+at;
+  list.forEach((l,i)=>{const s=ctx.createBufferSource(),g=ctx.createGain();s.buffer=bs[i];g.gain.value=l.v;s.connect(g).connect(master);s.start(t0+Math.max(0,l.t));live.push(s);s.onended=()=>{live=live.filter(x=>x!==s)}});
+}
+function stop(){timers.forEach(clearTimeout);timers=[];for(const s of live)try{s.stop()}catch{}live=[];$('say').textContent=''}
+const spell=w=>['fire','frost','storm','dark','spirit'].includes(w);
+const K=(s,extra=1)=>({c:by[s].Now,v:by[s].Now.vol*extra});
+// the same moments as the game's fight: wind-up, release, impact (seconds)
+function blow(w,t,s,proposed){
+  const wind=s==='big'?.38:.26,rel=s==='big'?.12:.1,far=w==='bow'||w==='gun'||spell(w),hit=wind+rel+(far?(w==='bow'||w==='gun'?.22:.35):0),out=[];
+  const add=(k,l,at)=>{if(k)out.push({...k,label:l,t:Math.max(0,at)})};
+  const own=slot=>{const p=pick[slot];return !slot||p==='None'||!by[slot]?null:{c:by[slot][p],v:p==='Now'?by[slot].Now.vol:gain(ALL[slot][2])}};
+  if(!proposed){
+    if(spell(w))add(K('cast-'+w),'Cast',wind);else if(far)add(K('shot-now'),'Bow',wind);
+    else add(K(s==='big'||w==='haft'?'swing-heavy-now':'swing-light-now'),'Swing',0);
+    add(K('hit-'+t),'What is struck',hit);add(K('hit-'+s,.6),'Force',hit);return out;
+  }
+  if(spell(w))add(K('cast-'+w),'Cast',wind);
+  else{const o=own('swing-'+w);if(o)add(o,far?'Shot':'Swing',far?wind-(w==='gun'?.04:0):hit-.07-Math.min(o.c.peak,.4))}
+  const blocked=t==='metal',land=w==='gun'?null:own('hit-'+w);
+  if(land&&(!blocked||spell(w)||w==='shield'))add(land,name(W,w)+' lands',hit-Math.min(land.c.peak,.05));
+  if(t==='bone')add({c:by['bone-fixed'].A,v:gain(-18)},'What is struck',hit-.04);else add(K('hit-'+t,blocked?1:.5),'What is struck',hit);
+  add(K('hit-'+s,.5),'Force',hit);
+  for(const o of out)if(o.label!=='Cast')o.v*=1.25; // as loud as today's blow, so louder does not win the comparison
+  return out;
+}
+by['shot-now']={Now:by['swing-bow'].Now};by['swing-light-now']={Now:by['swing-blade'].Now};by['swing-heavy-now']={Now:by['swing-haft'].Now};
+const TONE={Swing:'#f3b6c0',Shot:'#f3b6c0',Bow:'#f3b6c0',Cast:'#f3b6c0','What is struck':'#fff','Force':'#c98a96'};
+function draw(id,list){
+  const span=1.5,w=520,h=44,x0=0,sv=$(id);sv.setAttribute('viewBox',`0 0 ${w} ${4*h}`);
+  sv.innerHTML=[0,1,2,3].map(i=>{const l=list[i];if(!l)return'';const x=x0+l.t/span*w,mid=i*h+30,e=l.c.env,n=e.length,dx=.02/span*w,m=Math.max(...e);
+    const top=e.map((v,j)=>`${(x+j*dx).toFixed(1)},${(mid-Math.max(1,v/m*13)).toFixed(1)}`),bot=e.map((v,j)=>`${(x+j*dx).toFixed(1)},${(mid+Math.max(1,v/m*13)).toFixed(1)}`).reverse();
+    return `<polygon points="${top.concat(bot).join(' ')}" fill="${TONE[l.label]||'#ffd84d'}"/><text x="${Math.min(x,w-150)}" y="${i*h+13}">${l.label}</text>`}).join('');
+}
+function show(){
+  for(const [id,list,k] of [['weapons',W,'w'],['targets',T,'t'],['sizes',S,'s']])$(id).innerHTML=list.map(([v,l])=>`<button type="button" data-k="${k}" data-v="${v}" aria-pressed="${sel[k]===v}">${l}</button>`).join('');
+  lanes();
+}
+function lanes(){draw('snow',blow(sel.w,sel.t,sel.s,false));draw('snew',blow(sel.w,sel.t,sel.s,true))}
+function rows(id,set){
+  $(id).innerHTML=Object.entries(set).map(([s,[t,d]])=>`<div class="row"><div><h3>${t}</h3>${d?`<p>${d}</p>`:''}</div><div class="chips" role="group" aria-label="${t}">${letters(s).map(l=>`<button type="button" data-s="${s}" data-l="${l}" aria-pressed="${pick[s]===l}"><b>${l==='Now'?'Today':l}</b>${l==='Now'?'':by[s][l].note}</button>`).join('')}<button type="button" class="no" data-s="${s}" data-l="None" aria-pressed="${pick[s]==='None'}">None fits</button></div></div>`).join('');
+}
+function out(){$('out').value=Object.entries(ALL).map(([s,[t]])=>`${t}: ${pick[s]==='Now'?'Today':pick[s]}`).join('\n');try{localStorage.setItem('airaider-sound-picks',JSON.stringify(pick))}catch{}}
+const one=async proposed=>{stop();await on();playAll(blow(sel.w,sel.t,sel.s,proposed))};
+const whole=async proposed=>{stop();await on();FIGHT.forEach((f,i)=>timers.push(setTimeout(()=>{$('say').textContent=`${proposed?'Proposed':'Today'}: ${name(W,f[0])} on ${name(T,f[1]).toLowerCase()}, ${name(S,f[2]).toLowerCase()}`;playAll(blow(...f,proposed))},i*1250)));timers.push(setTimeout(()=>$('say').textContent='',FIGHT.length*1250+600))};
+$('fight').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(!b)return;sel[b.dataset.k]=b.dataset.v;for(const x of b.parentNode.children)x.setAttribute('aria-pressed',x===b);lanes();one(true)});
+document.querySelector('main').addEventListener('click',async e=>{const b=e.target.closest('[data-s]');if(!b)return;const {s,l}=b.dataset;pick[s]=l;for(const x of b.parentNode.children)x.setAttribute('aria-pressed',x===b);out();lanes();stop();if(l==='None')return;await on();playAll([{c:by[s][l],t:0,v:l==='Now'?by[s].Now.vol:gain(ALL[s][2])}])});
+$('pnow').onclick=()=>one(false);$('pnew').onclick=()=>one(true);$('fnow').onclick=()=>whole(false);$('fnew').onclick=()=>whole(true);$('stop').onclick=stop;
+$('vol').oninput=e=>{vol=(e.target.value/100)**2*1.7;if(master)master.gain.value=vol};
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('out').value);$('copy').textContent='Copied'}catch{$('out').select();$('copy').textContent='Select the text and copy it'}setTimeout(()=>$('copy').textContent='Copy my picks',2000)};
+show();rows('combat',COMBAT);rows('ui',UI);out();
+window.__bench={blow,W,T,S,by,on,buf,live:()=>live.length};
+}
+</script></body></html>
