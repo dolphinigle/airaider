@@ -339,12 +339,12 @@ export function Relics({ s, cs, send, act, toast }: ScreenProps) {
     const r = live.current.roster.relics.find(x => x.id === relic);
     if (!r || r.holder === unit) return;
     const ev = direct({ t: 'giveRelic', relic, unit });
-    if (ev) { sfx('drop'); toast(ev); setPop({ unit, n: Date.now() }); }
+    if (ev) { sfx('relic'); toast(ev); setPop({ unit, n: Date.now() }); }
   };
   /** D-1103 point 1327 (the designer: "you cant unqueip relic from mercs?"): take a held relic off at once, wherever it shows. */
   const takeOff = (relic: string): void => {
     const ev = direct({ t: 'takeRelic', relic });
-    if (ev) { sfx('drop'); toast(ev); }
+    if (ev) { sfx('unassign'); toast(ev); }
   };
   const pick = (u: Merc): void => {
     setSel(null);

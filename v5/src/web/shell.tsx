@@ -641,7 +641,7 @@ export function stepToasts(events: GameEvent[], before?: GameState | null, after
     if (e.t === 'shortage') pushToast({ icon: <GoodIcon good={e.good} />, text: `${cap(e.good)} short`, tone: 'bad', kind: `short:${e.good}` });
     else if (e.t === 'injury' && e.injury) pushToast({ icon: e.healed ? '💚' : '🩹', text: `${name(e.unit)}: ${e.injury}${e.healed ? ` healed${e.fee ? ` (treatment ${e.fee} gold)` : ''}` : e.short != null ? ` ready to heal: ${e.short} gold short` : ''}`, tone: e.healed ? 'ok' : 'bad' }); // D-0662
     else if (e.t === 'levelUp') pushToast({ icon: '⤒', text: `${name(e.unit)} Lv ${e.level}`, tone: 'ok', sound: 'level-up' });
-    else if (e.t === 'find') pushToast({ icon: '✨', text: e.headline, tone: 'gold', sound: 'loot-rare' });
+    else if (e.t === 'find') pushToast({ icon: '✨', text: e.headline, tone: 'gold', sound: events.some(x => x.t === 'reveal') ? null : 'loot-rare' }); // a ticket's card sounds it as it turns (point 1972)
   }
   if (before && after) {
     const was = new Set(levelSummary(before).ready), now = levelSummary(after).ready.filter(id => !was.has(id));
