@@ -31,7 +31,7 @@ details{margin-top:8px}summary{cursor:pointer;min-height:44px;padding:10px 0;fon
 <p class="key"><span><i></i>Old</span><span><i></i>New</span></p><div class="four" id="mix"></div></section>
 <section class="tint"><h2>The wolfkin men table, before and after</h2><p>Counted looks, not percent. The old armoured looks were sorted into heavy and light in the same pass.</p>
 <p class="key"><span><i></i>Before</span><span><i></i>After</span></p><div class="four" id="wolf"></div></section>
-<section><h2>__NPIC__ of the new outfits, drawn</h2><p>Quick looks from the lean prompt, drawn on the Codex subscription. Not final art.</p><div class="pics" id="pics"></div></section>
+<section><h2>__NPIC__ wolfkin, drawn</h2><p>Quick looks from the lean prompt, drawn on the Codex subscription. Not final art. Seven wear armour from the table. The barbarian is an extra, bare-chested on purpose.</p><div class="pics" id="pics"></div></section>
 <section class="tint"><h2>Every rewritten outfit</h2><p>Only the clothes and, where needed, their colours changed. The person, body and what he carries are the same.</p><div id="chg"></div></section>
 <section><h2>What comes next</h2><p>__NEXT__</p></section>
 <script>{
@@ -41,7 +41,7 @@ const chart=u=>([t,rs])=>{const m=Math.max(...rs.flatMap(r=>[r[1]||0,r[2]]));ret
 $('figs').innerHTML=D.figs.map(([a,b])=>`<div><span class="big">${e(a)}</span>${e(b)}</div>`).join('');
 $('strip').innerHTML=D.pics.slice(0,4).map(p=>`<img src="${e(p.pic)}" alt="${e(p.name)}">`).join('');
 $('mix').innerHTML=D.mix.map(chart('%')).join('');$('wolf').innerHTML=D.wolf.map(chart('')).join('');
-$('pics').innerHTML=D.pics.map(p=>`<article><img src="${e(p.pic)}" alt="${e(p.name)}, full figure" loading="lazy"><h3>${e(p.name)}</h3><p>${e(p.twist)}</p><p class="mut">${e(p.body[0].toUpperCase()+p.body.slice(1))}. ${e(p.fam)}: ${e(p.sub)}</p>${p.check?`<p>Check: ${e(p.check)}</p>`:''}<details><summary>Prompt (${p.prompt.split(/\s+/).length} words)</summary><pre>${e(p.prompt)}</pre></details></article>`).join('');
+$('pics').innerHTML=D.pics.map(p=>`<article><img src="${e(p.pic)}" alt="${e(p.name)}, full figure" loading="lazy"><h3>${e(p.name)}</h3>${p.note?`<p><b>${e(p.note)}</b></p>`:''}<p>${e(p.twist)}</p><p class="mut">${e(p.body[0].toUpperCase()+p.body.slice(1))}. ${e(p.fam)}: ${e(p.sub)}</p>${p.check?`<p>Check: ${e(p.check)}</p>`:''}<details><summary>Prompt (${p.prompt.split(/\s+/).length} words)</summary><pre>${e(p.prompt)}</pre></details></article>`).join('');
 const dots=p=>p.map(c=>`<i class="dot" title="${e(c[0])}" style="background:${/^#[0-9a-f]{6}$/i.test(c[1])?c[1]:'none'}"></i>`).join('');
 $('chg').innerHTML=D.chg.map(c=>`<div class="ch"><div><b>${e(c.name)}</b><p>${e(c.twist)}</p><p class="mut">${e(c.job)}</p></div><div class="mut"><p>Before: ${e(c.b.fam)}</p><p>${e(c.b.clothes)}</p>${dots(c.b.pal)}</div><div><p class="f">Now: ${e(c.a.fam)}, ${e(c.a.sub)}</p><p>${e(c.a.clothes)}</p>${dots(c.a.pal)}</div></div>`).join('');
 }</script></body></html>
