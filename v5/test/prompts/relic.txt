@@ -2,12 +2,12 @@
 You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
 
 === user
-A relic the company found, first seen as a bundle of oily hides: something to wear.
-It carries fine help with Intimidation (threats).
+A relic the company found, first seen as a bundle of oily hides: a work of art.
+It carries faint help with Crafting (making and mending), fine help with Ranged (bows, slings and thrown weapons).
 
-kind: what it is, one of cape, hat, boots, gloves, clothes, accessory.
+kind: what it is, one of painting, statue, tapestry, instruments, trophy.
 name: two to four words naming it as that kind, with its look.
-line: two plain sentences, under twenty-five words in total: what the piece is and how it looks, then what it is for, from what it carries.
+line: one or two plain sentences, twelve to thirty words: who owned the thing or what happened with it, around this loose theme, in your own words: missed a funeral; a whale; haunted. The past it tells suits what it carries, but never says it helps with anything; nobody is named.
 
 === schema
 {
@@ -22,12 +22,11 @@ line: two plain sentences, under twenty-five words in total: what the piece is a
   "kind": {
    "type": "string",
    "enum": [
-    "cape",
-    "hat",
-    "boots",
-    "gloves",
-    "clothes",
-    "accessory"
+    "painting",
+    "statue",
+    "tapestry",
+    "instruments",
+    "trophy"
    ]
   },
   "name": {

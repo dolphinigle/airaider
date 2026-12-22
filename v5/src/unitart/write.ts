@@ -6,6 +6,21 @@ import { thrallTemperament, type Deal } from './deal';
 import { DISPOSITION_GLOSS } from '../engine/roster/archetypes';
 import type { ArtInput } from './input';
 import { aiSkill } from '../ai/prompts/common';
+import { BUILDINGS } from '../engine/data';
+
+/** The designer 2026-12-20 (a hotfix): the buildings a trade works in (ledger.json's jobs on that skill; a teaching Trainer and the Patient
+ *  left out; a job for mercs only or thralls only kept for those alone), so the work pose is set in one of them, with its props. */
+export function workPlaces(trade: string, thrall: boolean): string[] {
+  const out: string[] = [];
+  for (const b of Object.values(BUILDINGS)) for (const j of b.jobs) {
+    const [skill, ...notes] = j.skill.split(';').map(x => x.trim()), note = notes.join(' ');
+    if (skill !== trade || /teaches/.test(note) || (thrall ? /mercs only/.test(note) : /thralls only/.test(note))) continue;
+    if (!out.includes(b.name)) out.push(b.name);
+  }
+  const first = (n: string) => (['Gatherers', 'Workshops'].includes(BUILDINGS[n]!.category) ? 0 : 1); // the production building first (the Smithy, then the Armory)
+  return out.sort((a, b) => first(a) - first(b));
+}
+const places = (ns: string[]): string => ns.map(n => `the ${n}`).join(' or ');
 
 /** P3's call: gpt-6-luna, reasoning medium, JSON mode (single-shot: an invalid answer ends the run). */
 export const WRITE_CALL = { model: 'gpt-6-luna', reasoning_effort: 'medium', response_format: { type: 'json_object' } } as const;
@@ -52,7 +67,7 @@ function parts(m: ArtInput): Parts {
   const weapon = m.battle.length ? m.weapon : undefined, style = m.styles[0] ?? '';
   // D-1103 point 939: an Animal companion's skin is the creature that fights beside them, never a weapon in the hands
   const companion = !!weapon && style === 'Animal companion';
-  const fight = m.thrall ? `${his} ${aiSkill(m.workSkills[0]!).toLowerCase()} tool (a thrall carries no other weapon)` // D-1103 point 1055
+  const fight = m.thrall && !weapon ? `${his} ${aiSkill(m.workSkills[0]!).toLowerCase()} tool (a thrall carries no other weapon)` // D-1103 point 1055; point 1518: a combat thrall its weapon
     : !weapon ? `no combat skill: ${he} fights with ${his} ${aiSkill(m.workSkills[0]!)} skill and its tool`
     : companion ? `${m.battle.join(', ')}; style Animal companion; game companion "${weapon}": the animal or spirit creature this names, fighting beside ${him}`
       : `${m.battle.join(', ')}; style ${style}; game weapon "${weapon}"`;
@@ -65,11 +80,14 @@ function parts(m: ArtInput): Parts {
     `Fights with: ${fight}.` + (companion ? ` The companion is drawn as a creature at ${his} side in every pose, never as a weapon in ${his} hands.`
       : weapon ? ' Where the lore names another weapon, the game weapon is the one drawn.' : ''),
     `Work skills: ${m.workSkills.map(aiSkill).join(', ')}.`,
+    // D-1103 point 1019 (the designer's hotfix, 2026-12-21): the main skill is the one the art shows
+    ...(m.main ? [`Main skill: ${aiSkill(m.main)}. The art centres on it: the look, the gear and the splash show it first.`] : []),
   ];
   const fl = furLine(m);
   const dealt = [
     `Body type for the art: ${BODY_GLOSS[m.body] ?? m.body}. Height: ${m.heightCm} cm.` + (fl ? ` Species look: ${fl}.` : ''),
-    BATTLE_JOB[m.job] ? `Work trade: ${aiSkill(m.job)} (the work pose is ${BATTLE_JOB[m.job]}).` : `Work trade: ${aiSkill(m.job)} (the work pose is this trade's job).`, // D-1103 point 1518
+    (BATTLE_JOB[m.job] ? `Work trade: ${aiSkill(m.job)} (the work pose is ${BATTLE_JOB[m.job]}).` : `Work trade: ${aiSkill(m.job)} (the work pose is this trade's job).`) // D-1103 point 1518
+      + (!BATTLE_JOB[m.job] && workPlaces(m.job, !!m.thrall).length ? ` ${capitalize(he)} works at ${places(workPlaces(m.job, !!m.thrall))}.` : ''), // the designer 2026-12-20: the work pose is set in the building
   ];
   const bodyWeapon = style === 'Natural weapons' || style === 'Unarmed';
   const noun = companion ? 'the companion' : bodyWeapon ? `${his} ${weapon}` : weapon ? `the ${weapon}` : `${his} tool`;
@@ -116,12 +134,13 @@ function poseRules(m: ArtInput, p: Parts, full: boolean): string[] {
     // D-1254, D-1256 and points 1400–1401: action and setting are separate.
     ...(full ? [
       // D-1103 point 1781 (a hotfix; E-0564 unit_table.py lean): the splash is one big painted picture, so its lines are its own, short and plain
-      `splash: one full-body moment that suits ${his} trade, fighting style or story. In 12 to 22 words: "Dynamic action shot: ${he} <one big movement with what ${he} carries>." Show the motion of cloth or weather if it helps. A quiet moment can omit "Dynamic action shot:".${m.thrall ? ` ${capitalize(his)} restraints must allow the movement.` : ''}`,
+      `splash: one full-body moment that suits ${his} ${m.main ? `main skill (${aiSkill(m.main).toLowerCase()}), ` : 'trade, '}fighting style or story. In 12 to 22 words: "Dynamic action shot: ${he} <one big movement with what ${he} carries>." Show the motion of cloth or weather if it helps. A quiet moment can omit "Dynamic action shot:".${m.thrall ? ` ${capitalize(his)} restraints must allow the movement.` : ''}`,
       'vignette: give the hour, weather outdoors and a PLAIN place in common words, 6 to 14 words. Choose a specific place where the action belongs.',
     ] : []),
     'attack and windup are one pair: choose the attack first (the body on the left, the strike or shot reaching right, shown by the pose and the weapon alone: the game draws every spell and effect), then a windup in the same stance with the weapon or casting hand drawn back upright or across the body.',
     'rest: sit, kneel, lean or stand in a compact pose. In a skirt, sit in seiza or fold legs to one side.',
-    "work: show the trade's real job with one tool and at most one small object.",
+    // the designer 2026-12-20 (a hotfix): "the work pose is like he is working in the corresponding in-game building, with props"; no crate hauling, it shows no workplace (D-1103 point 1888)
+    "work: caught in the middle of the trade's real job in one of the buildings on the Work trade line, with the tool and the building's work props, drawn full size: e.g. smithing strikes a red-hot bar on an anvil, or plunges a finished blade into a water trough; athletics shovels sand from a heap or splits a log on a chopping stump. Every prop belongs to that building, so the work shows where it is done. Name each prop in line, a and b. A prop stands on the ground in front of or beside the body, or is held, inside the narrow box.",
     'For rest and work, put the shared stance and gear in "line". In "a" and "b" give only the two visibly different ends of one motion, like cup at lips, then cup at knee.',
     'leisure: one held moment from what they probably like, going by their lore and traits, with the count of what they hold ("one cup").',
     ...(full ? ['faces: four distinct expressions in their own manner, 2 to 5 words each. Describe only the eyes, brows or mouth.'] : []),

@@ -116,7 +116,8 @@ export function sampleEntries(seed: number): [string, AiRequest][] {
   // D-1103 points 1140, 1141: a thrall speaks too, said to be one, with its disposition (a sample thrall at the Farm)
   const thrallReq = rep?.kind === 'report' && rm ? { ...rep, speakers: [...rep.speakers.slice(0, 2), { unit: rm.id, who: `${rm.name}${thrallWords({ ...rm, thrall: true })} (${speakerTone({ ...rm, thrall: true, disposition: 'Defiant' }, '')})`, about: 'worked at the Farm' }] } : undefined;
   const reportVariants: [string, AiRequest][] = rep?.kind === 'report' ? [
-    ['report-epithet', { ...rep, epithet }], ['report-epithet-alone', { ...rep, speakers: [], epithet }], ...(thrallReq ? [['report-thrall', thrallReq] as [string, AiRequest]] : []),
+    // D-1103 point 1889: the epithet its own call
+    ['epithet', { id: `epithet:${epithet.unit}:${epithet.milestone}`, kind: 'epithet', ref: epithet.unit, week: s.week, naming: epithet, fallback: {} }], ...(thrallReq ? [['report-thrall', thrallReq] as [string, AiRequest]] : []),
   ] : [];
   return [...out.entries(), ...reportVariants, ...thrallReqs, ...(capReq ? [['recruit-captive', capReq] as [string, AiRequest]] : []), ...(quirkReq ? [['recruit-quirk', quirkReq] as [string, AiRequest]] : []), ...(paperReq ? [['report-paper', paperReq] as [string, AiRequest]] : []), ...masks];
 }

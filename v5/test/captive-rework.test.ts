@@ -6,7 +6,7 @@ import { P, choices, newGame, step } from '../src/engine';
 import { buildingWp, makeBuilding, runHomeWork } from '../src/engine/base';
 import { learnable } from '../src/engine/base/training';
 import { BROKER, BROKER_SECOND, askCap, brokerBonus, brokerPlaces, dealBroker, dealRequest, hallWeek, notTraining, queueLines, queueThisWeek, queueWeeks, requestPay, trainQueue } from '../src/engine/contracts';
-import { PIT, buildingTicketOdds, ticketIr, captivePrice, fullyTrained, gainSkillXp, meanTicketStar, newMerc, sellables, skillXpNeed, skillXpTo, starPrice, trainNeed, unitStar, weeklyXp } from '../src/engine/roster';
+import { PIT, buildingTicketOdds, ticketIr, captivePrice, fullyTrained, gainSkillXp, meanTicketStar, newMerc, sellables, skillXpNeed, skillXpTo, starPrice, trainLeft, trainNeed, unitStar, weeklyXp } from '../src/engine/roster';
 import { JOBS, RESEARCH_NODES, type SkillName } from '../src/engine/data';
 import { CAPTIVE_MARKET, goodValue } from '../src/engine/base/tree';
 import { mendSave } from '../src/engine/text/ai';
@@ -134,16 +134,23 @@ function hall(seed = 5): { s: GameState; c3: Merc; c15: Merc; c2: Merc } {
 const weekOf = (s: GameState, wp: number): string[] => { s.base.output[BROKER] = wp; return hallWeek(s, []); };
 
 describe('the Broker\'s Hall queue (FT-109, D-1103 point 1669; captives.md "The rework" items 3, 4)', () => {
-  it('trains one captive at a time, the cheapest first; work left over goes to the next in the same week', () => {
+  it('trains one captive at a time, greedily (the least work left first); work left over goes to the next in the same week', () => {
     const { s, c3, c15, c2 } = hall();
     const q = trainQueue(s);
     expect(q.map(c => c.id).sort()).toEqual([c15, c2, c3].map(c => c.id).sort());
-    for (let i = 1; i < q.length; i++) expect(captivePrice(q[i]!)).toBeGreaterThanOrEqual(captivePrice(q[i - 1]!));
+    for (let i = 1; i < q.length; i++) expect(trainLeft(q[i]!)).toBeGreaterThanOrEqual(trainLeft(q[i - 1]!));
     const first = trainQueue(s)[0]!, second = trainQueue(s)[1]!;
     weekOf(s, trainNeed(first) + 0.5);
     expect(fullyTrained(first)).toBe(true);
     expect(second.obedience).toBeCloseTo(0.5);
     expect(trainQueue(s).map(c => c.id)).not.toContain(first.id);
+  });
+  it('a captive nearly done is not overtaken by a cheaper newcomer (D-1103 point 1896)', () => {
+    const { s, c3, c15 } = hall();
+    c3.obedience = trainNeed(c3) - 0.5; // the 3★ a sliver from done; the fresh 1.5★ needs more
+    expect(trainLeft(c3)).toBeLessThan(trainLeft(c15));
+    expect(captivePrice(c3)).toBeGreaterThan(captivePrice(c15));
+    expect(trainQueue(s)[0]!.id).toBe(c3.id);
   });
   it('"do not train" skips a captive; put first goes ahead of the cheaper ones; the weeks are counted down the queue', () => {
     const { s, c3, c15 } = hall();

@@ -40,7 +40,8 @@ export const dealtReply = (key: string, word: string, on: BarkOn): string => {
 };
 
 /** How a speaker of the week report takes its news (D-1103 point 1628), so a remark says more than the news itself. None puts a blame on
- *  anyone: the remark would state something untrue (E-0543). */
+ *  anyone: the remark would state something untrue (E-0543). Every take stays on the news: point 1907 cut "changes the subject to food or
+ *  the weather" (the designer: "very often the merc comment on the event is irrelevant and about food"; 14 of 137 remarks were stew). */
 const TAKES = ['brags about it', 'worries what comes next', 'finds it funny', 'is a little jealous', 'wants something because of it', 'makes a small plan', 'does not quite believe it', 'is secretly pleased',
-  'compares it to the old days', 'changes the subject to food or the weather', 'gives advice nobody asked for', 'shrugs it off', 'is proud of the company', 'complains about the work it means', 'asks a question about it', 'is relieved'] as const;
+  'compares it to the old days', 'gives advice nobody asked for', 'shrugs it off', 'is proud of the company', 'complains about the work it means', 'asks a question about it', 'is relieved'] as const;
 export const dealtTake = (key: string): string => hashPick(`${key}:take`, TAKES);

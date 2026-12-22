@@ -2,7 +2,7 @@
 // Obedience by itself and deals side quests that ask for trained captives.
 // - The queue (point 1669): its Handlers' work this week (one Job on Intimidation, mercs, unlimited places, summed; its Effectiveness
 //   from the tier steps, its three toggles and a Handler's relic) goes to one captive at a time: those a side quest is being trained for first (train and fulfill), then the ones put
-//   first, then the rest, the cheapest first. Work left over goes to the next in the same week. A captive worth X gold needs X / 10 WP
+//   first, then the rest greedily, the least work left first (point 1896). Work left over goes to the next in the same week. A captive worth X gold needs X / 10 WP
 //   (roster/captives trainNeed). A captive marked "do not train" waits; one in a conversion lesson or on the run is skipped.
 // - Fully trained, a captive marked "train, then sell" sells at its whole price at the Captive Market (once it stands), and one being
 //   trained for a side quest is handed over if the side quest still stands. Every other trained captive waits in its pen.
@@ -61,7 +61,8 @@ const aimedAt = (s: GameState, r: BrokerRequest): Merc | undefined => (r.unit ? 
 
 /**
  * The queue, in the order the work goes (point 1669): the captives side quests are being trained for (board order), those put first
- * (in order), then the rest, the cheapest first (the least work left on a tie, then the pens' order). Not fully trained, not marked
+ * (in order), then the rest greedily, the least work left first (point 1896: a captive a week from done is not overtaken by a newcomer
+ * three weeks long; the cheaper on a tie, then the pens' order). Not fully trained, not marked
  * "do not train", not converting, not on the run.
  */
 export function trainQueue(s: GameState): Merc[] {
@@ -70,7 +71,7 @@ export function trainQueue(s: GameState): Merc[] {
   const add = (c: Merc | undefined): void => { if (c && at.has(c.id) && !seen.has(c.id)) { seen.add(c.id); out.push(c); } };
   for (const { r } of openRequests(s)) add(aimedAt(s, r));
   for (const id of s.broker?.first ?? []) add(pens.find(c => c.id === id));
-  [...pens].sort((a, b) => captivePrice(a) - captivePrice(b) || trainLeft(a) - trainLeft(b) || at.get(a.id)! - at.get(b.id)!).forEach(add);
+  [...pens].sort((a, b) => trainLeft(a) - trainLeft(b) || captivePrice(a) - captivePrice(b) || at.get(a.id)! - at.get(b.id)!).forEach(add);
   return out;
 }
 /** The whole weeks until each queued captive is fully trained at `work` a week (null with no work), the week's own counted. */

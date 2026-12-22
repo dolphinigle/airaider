@@ -55,13 +55,14 @@ describe.skipIf(!RAW)('E-0429 v76 prompts, word for word', () => {
       const restored = sheet.replace(/^Style: .*$/m, oldStyle)
         .replace('with a mature adult face.', 'with a mature adult face and adult proportions.')
         .replace('The rest, work and walk pairs,', 'Each A and B pair,')
-        .replace(/2 idle B\. .*? 3 leisure/, oldIdle);
+        .replace(/2 idle B\. .*? 3 leisure/, oldIdle)
+        .replace('The leisure and rest cells show', 'The leisure, rest and work cells show').replace(/ The work cells draw the work props[^\n]*?inside the cell\./, ''); // the designer 2026-12-20: the work cells' props
       expect(withoutReference(pre919(pre1057(restored)))).toBe(withoutReference(previous));
     });
   }
 });
 
-it('uses Shaded Mini F and shows a visible breath without a head turn in both layouts (pts 1802, 1805)', () => {
+it('uses Shaded Mini G and shows a visible breath without a head turn in both layouts (pts 1802, 1805, 1923)', () => {
   const guide = readFileSync(resolve('../docs/design/art.md'), 'utf8');
   for (const inset of [false, true]) {
     const sheet = sheetPrompt(drawn('veylan'), inset);
@@ -69,7 +70,7 @@ it('uses Shaded Mini F and shows a visible breath without a head turn in both la
     expect(styles).toHaveLength(1);
     expect(styles[0]).toContain('Super-deformed anime miniatures, 2.5 heads tall');
     expect(styles[0]).toContain('broad compact torsos and oversized hands and feet');
-    expect(styles[0]).toContain('rich cel shading with layered shadows');
+    expect(styles[0]).toContain('sharp controlled linework, clean digital colouring, hard-edged cel shadows');
     expect(guide).toContain('> ' + styles[0]!.slice('Style: '.length));
     const idle = sheet.match(/2 idle B\. (.*?) 3 leisure/)![1]!;
     expect(guide).toContain('> ' + idle);
@@ -77,7 +78,7 @@ it('uses Shaded Mini F and shows a visible breath without a head turn in both la
     expect(sheet).not.toMatch(/heaved up|angle any held gear up|flat cut-paper|clean flat color fills|Each A and B pair|adult proportions/);
     expect(sheet).toContain('clearly different leg outlines');
     expect(sheet).toContain('Ink and paint: strong solid near-black outlines, thickest around the outer silhouette. Opaque shapes.');
-    expect(sheet).not.toMatch(/3\.5 heads tall|glossy highlight/);
+    expect(sheet).not.toMatch(/3\.5 heads tall/);
   }
 });
 
@@ -87,6 +88,7 @@ describe('the writer prompt', () => {
     const previous = readFileSync(new URL('./fixtures/write-firoz.txt', import.meta.url), 'utf8');
     const comparable = (p: string) => p.replace(/^- (?:(?:splash|vignette|faces|rest|work):|For rest and work,|Each (?:sprite )?pose line ).*\n/gm, '').replace(/\nANSWER with JSON[\s\S]*$/, '') // point 1781: the answer's lengths are the lean prompt's
       .replace(/^For look, .*$/m, '')
+      .replace(/ (?:He|She) works at the [^.\n]*\./, '') // the designer 2026-12-20: the work pose's buildings
       .replace(/^- A grown adult, sexy and hot, still safe for work.*\n/m, '')
       .replace('- The sprites face right', '- The figure faces right')
       .replace('- Every sprite box', '- The splash is its own big panel. Every other box');

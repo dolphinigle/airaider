@@ -184,14 +184,6 @@
       "label": "Clement Panchout",
       "url": "https://opengameart.org/users/clement-panchout-composer"
     },
-    "Bobjt": {
-      "label": "Bobjt",
-      "url": "https://opengameart.org/users/bobjt"
-    },
-    "Thimras": {
-      "label": "Thimras",
-      "url": "https://opengameart.org/users/thimras"
-    },
     "Eldritch Grim": {
       "label": "Eldritch Grim",
       "url": "https://opengameart.org/users/eldritch-grim"
@@ -211,14 +203,6 @@
     "Jon K. Fite": {
       "label": "Jon K. Fite",
       "url": "https://opengameart.org/users/jkfite01"
-    },
-    "ARoachIFoundOnMyPillow": {
-      "label": "ARoachIFoundOnMyPillow",
-      "url": "https://opengameart.org/users/aroachifoundonmypillow"
-    },
-    "nene": {
-      "label": "nene",
-      "url": "https://opengameart.org/users/nene"
     }
   },
   "hold": [
@@ -9908,20 +9892,6 @@
       "terrain": "wilderness"
     },
     {
-      "id": "victory-wilderness-syncopika-a-triumphant-theme-short-ver",
-      "title": "a triumphant theme (short ver.)",
-      "artist": "syncopika",
-      "license": "CC BY 3.0",
-      "source": "https://opengameart.org/content/a-triumphant-theme",
-      "download": "https://opengameart.org/sites/default/files/071914triumphanttheme%28shortver.%29_0.mp3",
-      "source_sha256": "2642dec11a09b93a8df4fe5e0a80f1bf2c1ad69ab743ce61ee8aeb558c4375da",
-      "clip_seconds": 31.0,
-      "fade_out_seconds": 2.0,
-      "loop_start_seconds": 7.75,
-      "terrain": "wilderness",
-      "credit_note": "Edited to 0–31 s with a 2 s fade-out."
-    },
-    {
       "id": "victory-wilderness-emma-ma-triumphant",
       "title": "Triumphant",
       "artist": "Emma_MA",
@@ -9936,19 +9906,33 @@
       "credit_note": "Edited to 1.5–25 s."
     },
     {
-      "id": "victory-mountains-frozen-north-tausdei-varyag-war-drum",
-      "title": "Varyag War Drum",
-      "artist": "Tausdei",
-      "license": "CC BY 3.0",
-      "source": "https://opengameart.org/content/varyag-war-drum",
-      "download": "https://opengameart.org/sites/default/files/varyag_war_drum.ogg",
-      "source_sha256": "bf3e7ad02b3a1a0f889c2963f78f044e69102c2e8248367f73bd2bbdad89187c",
-      "source_start_seconds": 8.0,
-      "clip_seconds": 32.0,
-      "fade_out_seconds": 3.0,
-      "loop_start_seconds": 8.0,
+      "id": "victory-mountains-frozen-north-alexander-nakarada-victory",
+      "title": "Victory!",
+      "artist": "Alexander Nakarada",
+      "license": "CC BY 4.0",
+      "source": "https://creatorchords.com/music/victory/",
+      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Victory.mp3",
+      "source_sha256": "c7cd471c1ba9e8dcf75cffa39b44e1f00b582d2e35dba5afd625534c9ed49512",
+      "clip_seconds": 35.5,
+      "fade_out_seconds": 1.0,
+      "loop_start_seconds": 8.875,
       "terrain": "mountains-frozen-north",
-      "credit_note": "Edited to 8–40 s with a 3 s fade-out."
+      "credit_note": "Edited to 0–35.5 s with a 1 s fade-out."
+    },
+    {
+      "id": "victory-mountains-frozen-north-shane-ivers-staldorn-suite",
+      "title": "Staldorn Suite",
+      "artist": "Shane Ivers",
+      "license": "CC BY 4.0",
+      "source": "https://www.silvermansound.com/free-music/staldorn-suite",
+      "download": "https://www.silvermansound.com/wp-content/uploads/staldorn-suite.mp3",
+      "source_sha256": "2d8c69a182f886ef1cefbfcb4b583c017f37a45fa84c3475e994b1af34839b28",
+      "source_start_seconds": 287.4,
+      "clip_seconds": 30.6,
+      "fade_out_seconds": 0.5,
+      "loop_start_seconds": 7.65,
+      "terrain": "mountains-frozen-north",
+      "credit_note": "Edited to 287.4–318 s with a 0.5 s fade-out."
     },
     {
       "id": "victory-caves-undercity-clement-panchout-horror-unsettling-victory",
@@ -9961,20 +9945,6 @@
       "clip_seconds": 23.9948,
       "loop_start_seconds": 5.9987,
       "terrain": "caves-undercity"
-    },
-    {
-      "id": "victory-caves-undercity-bobjt-orcs-victorious-2024",
-      "title": "Orcs Victorious (2024)",
-      "artist": "Bobjt",
-      "license": "CC0 1.0",
-      "source": "https://opengameart.org/content/orcs-victorious",
-      "download": "https://opengameart.org/sites/default/files/orcs_victorious_2024.ogg",
-      "source_sha256": "81cb617d57e30596e8a2b3395920ee40a7193c8d15baf465d3b173431e3da183",
-      "source_start_seconds": 30.0,
-      "clip_seconds": 30.0,
-      "loop_start_seconds": 7.5,
-      "terrain": "caves-undercity",
-      "credit_note": "Edited to 30–60 s."
     },
     {
       "id": "victory-caves-undercity-musmus-jingle-008",
@@ -9990,21 +9960,6 @@
       "loop_start_seconds": 3.3477,
       "terrain": "caves-undercity",
       "credit_note": "BGM:MusMus — (C) MusMus https://musmus.main.jp/ — Original title: ジングル008."
-    },
-    {
-      "id": "victory-waterside-thimras-a-sailor-s-chant",
-      "title": "A sailor's chant",
-      "artist": "Thimras",
-      "license": "CC0 1.0",
-      "source": "https://opengameart.org/content/a-sailors-chant",
-      "download": "https://opengameart.org/sites/default/files/oga_jam_menu_music_loopable_0.ogg",
-      "source_sha256": "f830d37ad4c15a31282dd792c050c36e16b97251d9a3b0150e8be645d75a1cc7",
-      "source_start_seconds": 13.0,
-      "clip_seconds": 14.0,
-      "fade_out_seconds": 2.0,
-      "loop_start_seconds": 3.5,
-      "terrain": "waterside",
-      "credit_note": "Edited to 13–27 s with a 2 s fade-out."
     },
     {
       "id": "victory-waterside-eldritch-grim-pirate-adventure",
@@ -10157,18 +10112,6 @@
       "terrain": "stronghold"
     },
     {
-      "id": "victory-sanctum-aroachifoundonmypillow-victory-fanfare-church-organ",
-      "title": "Victory Fanfare (church organ)",
-      "artist": "ARoachIFoundOnMyPillow",
-      "license": "CC0 1.0",
-      "source": "https://opengameart.org/content/victory-fanfare",
-      "download": "https://opengameart.org/sites/default/files/fanfare1_0.ogg",
-      "source_sha256": "c120cf8b3c60aacdcb9d48711aa250a701f6fe0ca97cd9a178daa9e3b9d5c4a1",
-      "clip_seconds": 6.8457,
-      "loop_start_seconds": 1.7114,
-      "terrain": "sanctum"
-    },
-    {
       "id": "victory-sanctum-peritune-choir-chant2",
       "title": "Choir Chant2",
       "artist": "PeriTune",
@@ -10179,18 +10122,6 @@
       "source_sha256": "7f85a9bbbdafd1eb03971950737bb125a407cc72620a2c934c4189e7e48d8061",
       "clip_seconds": 9.1005,
       "loop_start_seconds": 2.2751,
-      "terrain": "sanctum"
-    },
-    {
-      "id": "victory-sanctum-nene-hero-s-reprise",
-      "title": "Hero's Reprise",
-      "artist": "nene",
-      "license": "CC0 1.0",
-      "source": "https://opengameart.org/content/heros-reprise",
-      "download": "https://opengameart.org/sites/default/files/hero_reprise.ogg",
-      "source_sha256": "d84fdd82d483ac6051973f051afee114d2ecc5dc4fd564bac2c12722eb172f92",
-      "clip_seconds": 29.8846,
-      "loop_start_seconds": 7.4711,
       "terrain": "sanctum"
     },
     {

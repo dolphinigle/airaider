@@ -112,21 +112,12 @@ ol.ahead, ul.ahead { display: grid; grid-template-columns: repeat(12, minmax(0, 
 .pp-hero-t { display: flex; align-items: baseline; gap: var(--s2); margin: 0; font: 700 var(--t-2xl)/1.15 var(--display); color: var(--ink); }
 .pp-hero.good .pp-ct { color: var(--ok); }
 .pp-hero.bad .pp-ct { color: var(--bad); }
-.pp-hero .evpic-box { width: min(100%, calc(70vh * 1.5)); justify-self: center; }
-/* D-1103 point 1638 (the designer: "in general the more severe the thing the larger the news/iamge is"): the size by the stars: 1 a small
-   notice and 2 a column, the picture beside the text; 3 and 4 the picture over the text, wider a star; 5 the whole page */
-.pp-hero.st4 .evpic-box { width: min(86%, calc(60vh * 1.5)); }
-.pp-hero.st3 .evpic-box { width: min(70%, calc(50vh * 1.5)); }
+/* D-1103 point 1867 (the designer 2026-12-21, a hotfix; replaces point 1638's picture sizes and point 1639's side picture): "the newspaper event image is larger,
+   covering the entire span of the left column on all stars, not just the higher stars": every star's picture runs the card's full width, over
+   the text; the stars still size the title (point 1638) */
+.pp-hero .evpic-box { width: 100%; justify-self: stretch; }
 .pp-hero.st5 .pp-hero-t { font-size: calc(var(--t-2xl) * 1.2); }
 .pp-hero.st3 .pp-hero-t { font-size: var(--t-xl); }
-.pp-hero.st1, .pp-hero.st2 { grid-template-columns: 50% minmax(0, 1fr); grid-template-rows: auto auto 1fr; column-gap: var(--s3); align-items: start; }
-.pp-hero.st1 { grid-template-columns: 42% minmax(0, 1fr); }
-.pp-hero.st1 > *, .pp-hero.st2 > * { grid-column: 2; }
-/* point 1639 (the designer: "the event image for 1* events is too small. make it fill the horizontal height at least of the card"): the picture runs
-   to the card's top, left and bottom edges, never shorter than its own 3:2 */
-.pp-hero.st1 > .evpic-box, .pp-hero.st2 > .evpic-box { grid-column: 1; grid-row: 1 / 4; width: auto; align-self: stretch; justify-self: stretch; margin: calc(-1 * var(--s3)) 0 calc(-1 * var(--s3)) calc(-1 * var(--s3)); }
-.pp-hero.st1 > .evpic-box::before, .pp-hero.st2 > .evpic-box::before { content: ""; display: block; padding-top: 66.67%; }
-.pp-hero.st1 .evpic, .pp-hero.st2 .evpic { position: absolute; inset: 0; height: 100%; aspect-ratio: auto; border: 0; border-radius: calc(var(--r) - 2px) 0 0 calc(var(--r) - 2px); }
 .pp-hero.st1 .pp-hero-t { font-size: var(--t-lg); }
 .pp-hero.st2 .pp-hero-t { font-size: var(--t-xl); }
 .pp-hero.st1 .pp-hero-line, .pp-hero.st2 .pp-hero-line { font-size: var(--t-md); }
@@ -141,10 +132,6 @@ ol.ahead, ul.ahead { display: grid; grid-template-columns: repeat(12, minmax(0, 
 .pp-hero-foot > *, .pp-hero .pp-chips { min-width: 0; max-width: 100%; }
 .pp-hero .k-chip { max-width: 100%; height: auto; white-space: normal; }
 .pp-hero .k-chip .k-tx { min-width: 0; white-space: normal; overflow: visible; text-overflow: clip; }
-@media (max-width: 700px) {
-  .pp-hero.st1, .pp-hero.st2 { grid-template-columns: 38% minmax(0, 1fr); }
-  .pp-hero.st3 .evpic-box, .pp-hero.st4 .evpic-box { width: 100%; }
-}
 .pp-hero-foot { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2) var(--s3); }
 .pp-hero-line { flex: 1 1 100%; margin: 0; font-size: var(--t-lg); font-style: italic; color: var(--ink); }
 /* D-1103 point 1573: what made a list event fire, under its line (shown, never hover-only) */

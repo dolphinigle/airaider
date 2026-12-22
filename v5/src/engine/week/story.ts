@@ -2,13 +2,14 @@
 // +1 or -1 morale) (eg x baked some delicious cookies this week)" / "(it should be ai written and written in the same prompt that have
 // dialogues)"): each week one merc who worked at a base building this week gets a tiny story, good or bad, and the matching moodlet:
 // +1 or −1 Morale through the next week (P.moodlets.kinds storyUp / storyDown, a fixed Morale). The worker and the sign are hashed (no
-// s.rng draw); the report's AI call writes the story (text/ai.ts reportRequest), a stock line stands until it lands (and with the AI off).
+// s.rng draw). D-1103 point 1889 (the designer: "the tiny story i think just remove, just use stock info. nobody seems to read those"):
+// the stock line alone, no AI.
 
 import type { GameState, WeekReport, WeekStory } from '../types';
 import { giveMoodlet } from '../relations/moodlets';
 import { findMerc, hash } from '../util';
 
-/** The stock stories (the AI off, or until its reply lands): {name} the merc's first name, {building} where it worked. */
+/** The stock stories: {name} the merc's first name, {building} where it worked. */
 const STOCK: Record<'up' | 'down', string[]> = {
   up: [
     '{name} had a good day at the {building} and came back smiling.',

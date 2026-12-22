@@ -382,16 +382,21 @@ function findingProblems(ids, exps) {
 }
 
 // Relative links in our own Markdown (not the frozen archive, not code blocks) must point at real files.
+// In a sparse checkout (tools/code-checkout.sh) a file git left out of the working tree (flag S) is skipped and still counts as there.
 function linkProblems() {
   const problems = [];
-  const files = execSync('git ls-files --cached --others --exclude-standard -- "*.md"', { cwd: ROOT, encoding: 'utf8', maxBuffer: 1 << 28 })
-    .split('\n').filter(f => f && !f.startsWith('docs/archive/') && !f.startsWith('.claude/worktrees/'));
+  const git = args => execSync(`git ls-files -t ${args}`, { cwd: ROOT, encoding: 'utf8', maxBuffer: 1 << 28 }).split('\n').filter(Boolean);
+  const files = git('--cached --others --exclude-standard -- "*.md"').filter(l => !l.startsWith('S '))
+    .map(l => l.slice(2)).filter(f => !f.startsWith('docs/archive/') && !f.startsWith('.claude/worktrees/'));
+  const left = new Set();
+  for (const l of git('--cached').filter(l => l.startsWith('S ')))
+    for (let p = l.slice(2); p !== '.'; p = path.dirname(p)) left.add(p);
   for (const f of files) {
     const text = fs.readFileSync(path.join(ROOT, f), 'utf8').replace(/```[\s\S]*?```/g, '').replace(/`[^`\n]*`/g, '');
     for (const [, target] of text.matchAll(/\]\(([^)\s]+)\)/g)) {
       if (/^([a-z]+:|#)/.test(target)) continue;
       const p = path.resolve(path.dirname(path.join(ROOT, f)), decodeURI(target.split('#')[0]));
-      if (!fs.existsSync(p)) problems.push(`${f}: broken link ${target}`);
+      if (!fs.existsSync(p) && !left.has(path.relative(ROOT, p))) problems.push(`${f}: broken link ${target}`);
     }
   }
   return problems;

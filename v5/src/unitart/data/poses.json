@@ -2304,7 +2304,7 @@
    {
     "id": "stirring-a-small-cauldron",
     "name": "stirring a small cauldron",
-    "line": "Standing, feet apart over one small knee-high cauldron, stirring it with a long wooden paddle, the weapon slung on the back, a pleased look. A: the paddle pushed round the cauldron / B: the paddle lifted, a bubble popping in the cauldron",
+    "line": "Standing, feet apart over one knee-high cauldron, stirring it with a long wooden paddle, the weapon slung on the back, a pleased look. A: the paddle pushed round the cauldron / B: the paddle lifted, a bubble popping in the cauldron",
     "temperaments": [
      "Menacing",
      "Cheerful survivor",
@@ -2490,21 +2490,9 @@
     "count": 5
    },
    {
-    "id": "hoisting-a-sack",
-    "name": "hoisting a sack of sand",
-    "line": "Standing, feet apart, hoisting one full sack of sand from the boots to the chest, the weapon slung on the back, cheeks puffed. A: bent at the knees, both hands gripping the sack at the boots / B: upright, the sack hugged to the chest",
-    "temperaments": [
-     "Captured noble",
-     "Dramatic",
-     "Cheerful survivor",
-     "Fearful"
-    ],
-    "count": 3
-   },
-   {
     "id": "digging-a-sand-heap",
-    "name": "digging a heap of sand",
-    "line": "Standing, feet apart beside one small heap of sand, a spade in both hands, the weapon slung on the back, a steady rhythm. A: the spade driven into the sand heap / B: the spade lifted, full of sand, beside the heap",
+    "name": "shovelling a heap of sand",
+    "line": "Standing, feet apart beside one knee-high heap of sand, a shovel in both hands, the weapon slung on the back, a steady rhythm. A: the shovel driven into the sand heap / B: the shovel swung up, full of sand, over the heap",
     "temperaments": [
      "Cheerful survivor",
      "Resigned",
@@ -2529,7 +2517,7 @@
    {
     "id": "stirring-the-pot",
     "name": "stirring a pot with a ladle",
-    "line": "Standing, feet apart over one small pot at the boots, stirring it with a long ladle, the weapon slung on the back, sniffing it. A: the ladle pushed round the pot / B: the ladle lifted to the lips, a taste",
+    "line": "Standing, feet apart over one big cooking pot at the boots, stirring it with a long ladle, the weapon slung on the back, sniffing it. A: the ladle pushed round the pot / B: the ladle lifted to the lips, a taste",
     "temperaments": [
      "Docile",
      "Unruffled",
@@ -2648,7 +2636,7 @@
    {
     "id": "mallet-on-a-stool",
     "name": "knocking a stool leg home",
-    "line": "Kneeling on one knee beside one small stool, knocking its leg home with a wooden mallet, the weapon slung on the back, focused. A: the mallet drawn back to the shoulder by the stool / B: the mallet struck, the leg set in the stool",
+    "line": "Kneeling on one knee beside one stool, knocking its leg home with a wooden mallet, the weapon slung on the back, focused. A: the mallet drawn back to the shoulder by the stool / B: the mallet struck, the leg set in the stool",
     "temperaments": [
      "Menacing",
      "Masochistic",
@@ -2964,7 +2952,7 @@
    {
     "id": "pick-into-a-rock",
     "name": "swinging the pickaxe into a rock",
-    "line": "Standing, feet apart over one small rock, the pickaxe in both hands, the weapon slung on the back, jaw set. A: the pickaxe drawn back to shoulder height over the rock / B: the pickaxe struck into the rock",
+    "line": "Standing, feet apart over one knee-high ore rock, the pickaxe in both hands, the weapon slung on the back, jaw set. A: the pickaxe drawn back to shoulder height over the rock / B: the pickaxe struck into the rock",
     "temperaments": [
      "Defiant",
      "Enduring",
@@ -2976,7 +2964,7 @@
    {
     "id": "chiselling-a-rock",
     "name": "chiselling ore from a rock",
-    "line": "Kneeling on one knee over one small rock, a chisel set on it, a small hammer in hand, the weapon slung on the back, intent. A: the hammer lifted over the chisel on the rock / B: the hammer struck, a chip of ore off the rock",
+    "line": "Kneeling on one knee over one knee-high ore rock, a chisel set on it, a small hammer in hand, the weapon slung on the back, intent. A: the hammer lifted over the chisel on the rock / B: the hammer struck, a chip of ore off the rock",
     "temperaments": [
      "Earnest worker",
      "Shy",
@@ -2999,7 +2987,7 @@
    {
     "id": "prying-a-gem",
     "name": "prying a gem out of a rock",
-    "line": "Kneeling on one knee over one small rock, prying a gem out of it with the pick's point, the weapon slung on the back, greedy eyes. A: the pick's point wedged in the rock / B: the handle levered, the gem popping free of the rock",
+    "line": "Kneeling on one knee over one knee-high ore rock, prying a gem out of it with the pick's point, the weapon slung on the back, greedy eyes. A: the pick's point wedged in the rock / B: the handle levered, the gem popping free of the rock",
     "temperaments": [
      "Schemer",
      "Cold",
@@ -3011,7 +2999,7 @@
    {
     "id": "washing-ore",
     "name": "washing ore in a bucket",
-    "line": "Kneeling on one knee beside one small bucket of water, washing one lump of ore in both hands, the weapon slung on the back, calm. A: the ore dipped into the bucket / B: the ore lifted out of the bucket, dripping",
+    "line": "Kneeling on one knee beside one water trough, washing one lump of ore in both hands, the weapon slung on the back, calm. A: the ore dipped into the trough / B: the ore lifted out of the trough, dripping",
     "temperaments": [
      "Serene",
      "Resigned",
@@ -3235,7 +3223,7 @@
    {
     "id": "hammer-on-the-anvil",
     "name": "hammering a bar on the anvil",
-    "line": "Standing, feet apart over one small anvil, the tongs holding a red-hot bar on it, the hammer in hand, the weapon slung on the back. A: the hammer drawn up to head height over the anvil / B: the hammer struck down on the red-hot bar",
+    "line": "Standing, feet apart over one anvil, the tongs holding a red-hot bar on it, the hammer in hand, the weapon slung on the back. A: the hammer drawn up to head height over the anvil / B: the hammer struck down on the red-hot bar",
     "temperaments": [
      "Enduring",
      "Defiant",
@@ -3246,8 +3234,8 @@
    },
    {
     "id": "quenching-a-blade",
-    "name": "quenching a glowing blade",
-    "line": "Standing, feet apart over one small bucket of water, the tongs holding a red-hot blade, the weapon slung on the back, a cool stare. A: the red-hot blade held over the bucket / B: the blade plunged into the bucket",
+    "name": "quenching a finished blade in the trough",
+    "line": "Standing, feet apart beside one water trough, the tongs holding a finished red-hot blade, the weapon slung on the back, a cool stare. A: the red-hot blade held over the water trough / B: the blade plunged into the water trough",
     "temperaments": [
      "Cold",
      "Serene",
@@ -3259,7 +3247,7 @@
    {
     "id": "pumping-bellows",
     "name": "pumping a small hand bellows",
-    "line": "Kneeling on one knee, one small hand bellows worked at the knee, the weapon slung on the back, cheeks red from the heat. A: the bellows handles pulled open / B: the bellows squeezed shut, a puff of air",
+    "line": "Kneeling on one knee, one big forge bellows worked at the knee, the weapon slung on the back, cheeks red from the heat. A: the bellows handles pulled open / B: the bellows squeezed shut, a puff of air",
     "temperaments": [
      "Docile",
      "Shy",
@@ -3294,7 +3282,7 @@
    {
     "id": "beating-out-a-dent",
     "name": "beating a dent out of a helmet",
-    "line": "Kneeling on one knee by one small anvil, a company helmet on it, a small hammer in the other hand, the weapon slung on the back. A: the hammer lifted over the helmet / B: the hammer struck on the helmet's dent",
+    "line": "Kneeling on one knee by one anvil, a company helmet on it, a small hammer in the other hand, the weapon slung on the back. A: the hammer lifted over the helmet / B: the hammer struck on the helmet's dent",
     "temperaments": [
      "Masochistic",
      "Resentful",
@@ -3414,7 +3402,7 @@
    {
     "id": "washboard-scrub",
     "name": "scrubbing a shirt on a washboard",
-    "line": "Kneeling upright on both knees, one small washboard propped in a tub, scrubbing one shirt on it, the weapon slung on the back, huffing. A: the shirt pushed down the washboard / B: the shirt dragged back up the washboard, suds flying",
+    "line": "Kneeling upright on both knees, one washboard propped in a washtub, scrubbing one shirt on it, the weapon slung on the back, huffing. A: the shirt pushed down the washboard / B: the shirt dragged back up the washboard, suds flying",
     "temperaments": [
      "Resentful",
      "Enduring",

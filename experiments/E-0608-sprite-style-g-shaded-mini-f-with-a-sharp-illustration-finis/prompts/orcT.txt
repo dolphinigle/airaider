@@ -1,0 +1,24 @@
+Draw a production 2D RPG sprite sheet, 1280 × 1008 pixels (80:63), fourteen full-body animation frames of ONE adult. Input 1 is only a positioning template. Copy its thin cyan separators exactly, 3 rows of equal height, 5 + 5 + 4 cells with the final attack double width. Replace every placeholder. Input 2 shows this character in a game scene. Match face, species, hair, build, palette, clothing and kit; copy only the orc himself, all of him; leave out the scenery, the health bar above his head and the other figure cut off at the edge.
+Adult orc warrior, big and broad, green skin, short tusks, heavy brows, black hair in a topknot, grey fur mantle over a sleeveless hauberk of iron rings, red sash and brown belts, brown boots, one heavy two-handed axe with a single wide blade on one side, the haft ending at the blade.
+Super-deformed anime miniatures, 2.5 heads tall, expressive mature faces, broad compact torsos and oversized hands and feet. Japanese mobile RPG anime art: bold dark outlines, sharp controlled linework, clean digital colouring, hard-edged cel shadows and small hard-edged glossy highlights. Vibrant colors.
+Top row left to right:
+1 Idle A. Boots apart, the axe resting on one shoulder, one hand on the haft, stern.
+2 Idle B. An almost identical redraw of Idle A, with only the slightest natural breathing movement. Keep the same pose, expression, head angle, gaze and equipment placement.
+3 Leisure. Axe resting at a slant on one shoulder, free thumb hooked in his sash, weight on one hip, smirking.
+4 Rest A. Sit cross-legged, the axe propped against his knee at a slant, arms folded, dozing.
+5 Rest B. Same seat, axe propped against his knee, chin dropped to chest, arms slack.
+Middle row left to right:
+6 Serious. Plant boots apart, axe held at a slant across his body in both hands, head lowered, scowling.
+7 Hurt from right. Stagger back on one heel, axe dragging low, gritting his tusks, hauberk torn open at one shoulder.
+8 Victory. Boots apart, axe held up at a slant over one shoulder, other fist on hip, roaring a laugh.
+9 Work A. Stand wide at a knee-high chopping stump with a log on it, axe raised back by his ear in both hands.
+10 Work B. Same feet, bend forward striking the axe down, splitting the log on the same stump.
+Bottom row left to right:
+11 Walk A. Carry idle gear close, moving right with a long stride, front heel down and trailing toes down.
+12 Walk B. Same gear, passing step right, one leg straight under torso, other knee lifted and bent, feet close, arms reversed.
+13 Wind-up. Brace boots, axe drawn back behind one shoulder in both hands, snarling.
+14 Attack, wide cell. Body on left. Take a big lunging step, swinging the axe hard down to the right with both arms extended.
+Keep adult face, outfit and scale consistent. Face screen right in three-quarter view, feet on the template baseline. For rest, work and walk pairs change the pose clearly while keeping the body anchored. Only Hurt has clothing damage. No lettering, numbers, ground shadows or extra characters; the only furniture is the chopping stump in Work A and B. Sharp clean edges at full resolution.
+Ink and paint: strong solid near-black outlines, thickest around the outer silhouette. Opaque shapes. Fit whole bodies, ears, tails, hems and every weapon inside their individual cells with generous clear margins all around. Keep all characters entirely separate.
+No painted effects, light, motion lines, sparks, impacts or bursts. Show attack by pose and weapon alone. Remove template's burst and leave the cyan dividers intact.
+Background: solid uniform vivid magenta #FF00FF edge to edge behind every sprite, no magenta on any character.

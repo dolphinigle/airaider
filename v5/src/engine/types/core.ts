@@ -199,7 +199,7 @@ export type ReportDid = 'quest' | 'work' | 'lesson' | 'patient' | 'loan' | 'idle
  *  +1 or -1 morale) (eg x baked some delicious cookies this week)" / "(it should be ai written and written in the same prompt that have
  *  dialogues)"): the merc, where it worked, whether it went well (+1 Morale next week) or not (−1), and the story: a stock line until
  *  the report's AI call writes it (`ai`). */
-export interface WeekStory { unit: string; building: string; up: boolean; text: string; ai?: true }
+export interface WeekStory { unit: string; building: string; up: boolean; text: string } // D-1103 point 1889: the stock line only
 /** D-0600: what a report note is about, most notable first (week/notes.ts NOTE_RANK): its stock lines' key and the face's mood. */
 export type NoteKind = 'death' | 'left' | 'leveled' | 'held' | 'hurt' | 'rung' | 'ticket' | 'rich' | 'skill' | 'win' | 'loss' | 'newcomer' | 'built' | 'hungry' | 'sank' | 'cheered' | 'demoted'
   | 'lesson' | 'loan' | 'patient' | 'idle' | 'work'

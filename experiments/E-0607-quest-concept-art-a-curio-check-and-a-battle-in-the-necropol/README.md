@@ -1,0 +1,84 @@
+---
+id: E-0607
+title: Quest concept art: a curio check and a battle in the Necropolis, particles painted in
+date: 2026-12-22
+status: running
+type: lab
+question: Do a curio check and a fight in one quest place read as a show, with their particle effects painted in?
+verdict:
+decisions: [D-1103]
+commit:
+---
+
+## Question
+
+Pt 1918: the designer starts quest concept art on a new page, two pictures first, a curio and a battle, with particle effects painted in as needed. Do they read as one place, one squad, and a show (the goal in [presentation.md](../../docs/design/presentation.md): you can name the place; every merc visibly counts)?
+
+## Setup
+
+- **Place:** the Necropolis from [locations.json](../../v5/src/engine/data/locations.json) (Ruins × Skeletons, plains). Curio: the Tomb street's Bone-and-shield barricade (a Barrier, the Gate hazard), opened by Spirit ("snuff the grave-light in the skulls"). Fight: the Mausoleum row against three skeleton warriors. Dusk, mist.
+- **Squad:** three mercs of the mixed company, all invented here: an orc axeman, a catfolk archer (human-skinned, pt rule), a human priestess (the checker).
+- **Prompts:** `prompts/Q1.txt` (curio) and `prompts/Q2.txt` (battle), the style and stage lines of E-0601 (the accepted Sky Isles, pt 1829), no lettering anywhere: on-screen feedback is health bars and the check's gauge only.
+- **Method (E-0606's):** two zero-context Opus prompt readers before a draw; `draw.sh <id>` on the Codex subscription (opaque 1920 × 1080 asked); Haiku reads after, with a figure-by-figure age check; no crosses, no text.
+
+## Result
+
+Page: [Quest concept art](https://claude.ai/artifact/5Wi1xdTFkGcrPEXomZgMrp), tab "Round 1: a curio and a battle" (`page.py` builds it from `raw/page/rounds.json`; shell from E-0602's page). Finals: [curio](samples/curio.jpg) (`raw/pics/Q1n.png`), [battle](samples/battle.jpg) (`raw/pics/Q2n.png`), 1672 × 941 opaque.
+
+- **Readers** (two zero-context Opus): crosses at the bone tops and dome finials, the battle's "clear gap" against the axe landing, skeleton scale against the super-deformed mercs, the arrow's two moments, the split skull fires; all folded in (positions as fractions, a lintel beam, domes ending in stone balls, five skulls 2 out / 1 guttering / 2 burning, the skeletons in the mercs' style).
+- **Draws:** Q1 and Q2 in about 2.3 min each on the Codex sub.
+- **Haiku reads:** Q1 7/10, Q2 6/10; no crosses, no text. The catfolk archer read young in both (round face, small frame): redrawn by an edit (Q1e, Q2e; the battle's arrow streak also tied to her bow), merged back by `merge.py` (8% and 11% of the frame). Then the priestess read borderline in both and the battle's 8-point charm could read as a cross: redrawn by Q1f, Q2f (late thirties, as tall as the archer, a sunflower-rayed disc), merged (9%, 6%).
+- **Final reads:** every figure an adult in both; no crosses, text or seams. Q1 7/10 (the orc's feet a little high); Q2 6/10 (the axe arc, the arrow streak and the gold glow compete).
+
+### Round 2: redone in one style (pt 1919)
+
+The designer saw a style whiplash between the orc and the two women (they had been redrawn by edits merged into the first draws) and asked for a full redo; fights attack one at a time; and what sprite animation a curio check should use. Redrawn from scratch, no edits: `prompts/Q3.txt` (curio, the priestess in the proposed check pose: front foot forward, palm on the barricade's first shield, the charm raised), `prompts/Q4.txt` and then `Q5.txt` (the orc's attack alone, everyone else waiting). The adult reads went into the prompt (the women in their thirties, mature faces, standing to the orc's chin; the readers showed "a head shorter" at 2.5 heads would make them 60% of his height), with one identical sprite style named for every figure.
+
+- **Q3** [curio-2](samples/curio-2.jpg): one style across the three; all adult; the pose reads as her acting on the barricade; no crosses or text; Haiku 7/10.
+- **Q4**: the skeletons in finer, anatomical linework (a second whiplash) and the skeleton archer aiming; redrawn whole as **Q5** [battle-2](samples/battle-2.jpg) with the skeletons as thick rounded cartoon bones by the same hand and every waiting fighter's weapon down: one painter's hand, the orc the only attacker, the women at rest, the skeleton archer's bow at chest height with no arrow showing; crops read no crosses or text; Haiku 7/10.
+
+Page tab "Round 2: redone in one style".
+
+### Round 3: the game's sprite style; melee, ranged and magic (pt 1920)
+
+The designer asked whether the game's sprite style is closer to round 1's orc, and for a ranged and a magic attack beside the melee one. **The style check** (Haiku, blind: crops of both rounds' figures against the approved Shaded Mini F sheets, E-0586 03F and 04F): no figure was close. The round 1 orc 3-4 of 10 (7 in a second blind run), the round 2 orc 4, the women of both rounds 2-4: slim, about 5 heads, painterly, detailed anime faces, where the sheets are about 3 heads, one thick even outline, flat cel. So the quest prompt pulled every figure toward illustration, the women most; the edits of round 1 were not the only cause.
+
+**Fix:** the two sheets attached to every draw as the figures' style (`make-sprite-style.py`: Q3 -> Q8 curio, Q5 -> Q9 melee, Q6 -> Q10 ranged, Q7 -> Q11 magic; `make-attacks.py` writes Q6, Q7 from Q5), the style named in the figure line; readers' fixes: bullets in left-to-right order, the arrow's streak an arc over the orc, the spell a round burst around its target (a column with sparks out sideways reads as a cross), heights as ratios (at three heads "at his chin" would make the women small), the posts' tops under the lintel.
+
+- **Reads:** style match 6-7 of 10 in all four (was 2-4); one style within each picture; every figure an adult; one attacker in each fight, traceable for the arrow; no crosses, text, magenta or grid. Concept art 7/10 each. Second blind run (old and new crops mixed): new orc 8, round 1 orc 7, new women 5-6, round 2 women 3-4, round 1 women 3.
+- **Open:** the figures still come out about 4 heads (sheets 3), the women most; the spell has no line from caster to target (the shared gold ties them).
+
+Samples: [curio-3](samples/curio-3.jpg), [melee-3](samples/melee-3.jpg), [ranged-3](samples/ranged-3.jpg), [magic-3](samples/magic-3.jpg). Page tab "Round 3".
+
+### Round 4: Shaded Mini G; the curio in the attack pose; closer fights; foes in three sizes (pt 1925)
+
+The designer on round 3 (pt 1925): no new sprite for a curio (use an existing pose, "probably the attackinG"); the melee sample is the fight to follow, the others' sprites came out too small because the sides were spaced too widely; foes of different sizes. And the quest concepts resume in Shaded Mini G (pts 1923, 1924).
+
+**Measured first** (Haiku, round 3): the melee figures stood about 0.33-0.36 of the frame's height, ranged and magic 0.28 with a 0.10-0.16 gap between the sides: the designer's read held. **Prompts** (`make-g.py`, from Q8-Q11): E-0608's G sheets attached in place of F's (`raw/ref-03G.png`, `raw/ref-04G.png`) and the figure line in G's words; every picture asks for the orc at a third of the frame's height; ranged and magic at the melee's positions with a narrow strip (45-51%) between the lines; the curio's priestess in her magic cast (Q11's pose word for word) a few steps from the barricade, the check shown only by a gold bloom on it; the skeletons a warrior, a brute and an archer. Two zero-context Opus readers: "miniatures" can shrink the cast (now "figures"), four-point flares, panelled doors, a double axe head, an arrow across the bow, the needle across the gauge, the hunched brute losing height; all folded in.
+
+- **Q12-Q15:** figures big (0.35-0.48 of the height); one style in each, 6-7/10 against the G sheets; but the catfolk's face read youthful in three (teen in the magic one), the ranged front skeleton lunged, the brute only 1.0-1.15 x the orc, four-point flares at the hits.
+- **Q12b-Q15b** (whole redraws: an older, longer catfolk face; flashes as soft balls; the skeleton held still): the catfolk adult in ranged but still 16-18 in melee and magic; tiny cross-topped finials far back in ranged; the brute 1.2-1.4 x, the archer the warrior's height.
+- **Q12c-Q15c** (whole redraws: the catfolk in her early forties, angular and weathered, small heavy-lidded eyes, a scar; obelisks ending in a point; the brute asked at twice the orc, the archer lanky, taller than the warrior and half as broad, since a small skeleton risks reading childlike): **every woman an adult in all four** (catfolk 22-30, priestess 22-35); one attacker in each fight, the arrow traceable; the brute 1.3-1.45 x the orc, the archer 1.1-1.15 x the warrior in melee and ranged (0.95 in magic); concept art 6-7/10. One tiny cross-topped finial on a far dome in Q12c, edited out (`prompts/Q12ce.txt`, `merge.py`, pasted only inside its box): **Q12d**, read clean.
+
+Finals: [curio-4](samples/curio-4.jpg) (Q12d), [melee-4](samples/melee-4.jpg) (Q13c), [ranged-4](samples/ranged-4.jpg) (Q14c), [magic-4](samples/magic-4.jpg) (Q15c). Page tab "Round 4". **Open:** the figures still about 3-3.5 heads (G asks 2.5); the brute short of the asked size (the model undershoots size ratios by about a third).
+
+### Round 5: the curio's sprite by the curio; no foreground; weather (pts 1926, 1927)
+
+The designer on round 4: two more curio versions, one with the work sprite; a curio's sprite depends on the curio ("for beds, use the rest sprite on ALL mercs"); no foreground pieces (extra AI calls); a weather sample. `make-r5.py` writes them from round 4's Q12c and Q13c, with real curios of this location (`locations.json`, the necropolis) and "foreground pieces" dropped:
+- **Q16, work frames:** the same Bone-and-shield barricade by Smithing ("hammer the shield rims apart"): the orc plays his smithing pose at a shield rim, sparks where the hammer lands, one shield down, the gauge above him.
+- **Q17, rest frames on all:** the Mourners' washing basin (a Spring, healing; Doctor or Spirit): all three in their own rest poses, the priestess's blessing lighting the water, pale green motes drifting to each, health bars filling.
+- **Q18, weather:** the melee in steady rain (a Ruins weather): parallel streaks slanting with the axe handle, thick behind the figures and thin in front, splashes, puddles, wet sheen, steam off the braziers.
+
+Two zero-context Opus readers before drawing: the shield order, forge and axe leftovers, the hammer handle against the posts (a T), the priestess's "smooth clear cheeks" and a girlish seated pose (now sitting tall, shoulders back, "a mature woman's face, faint lines at the corners of her eyes"), a curled tail, a seated size anchor, rain crossing the axe handle at a right angle, capitalised place names that could become signs; all folded in.
+
+- **Reads (Haiku):** both women adult in all three (seated too); no text. Q17 7/10 (the healing motes faint; the game's particle code draws them anyway). Q16 drew stone blocks at both bottom corners unasked; Q18's axe blade lay across the skeleton's spine and a few flying bone bits made small X shapes: redrawn whole as **Q16b** (bare paving named to both corners) and **Q18b** (the axe chopping into the shoulder from above, a few big pieces far apart): both clean, adults clear, 7/10 each (Q18b's axe lands at the neck).
+
+Finals: [curio-work-5](samples/curio-work-5.jpg) (Q16b), [curio-rest-5](samples/curio-rest-5.jpg) (Q17), [melee-rain-5](samples/melee-rain-5.jpg) (Q18b). Page tab "Round 5", with round 4's attack-frame curio beside them.
+
+## Verdict
+
+Round 5 shown to the designer; waiting for the verdict.
+
+## Next
+
+The designer's read of round 1: the amount of painted effects, the interface without lettering, and which quest moments follow.

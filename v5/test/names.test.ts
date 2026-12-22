@@ -174,7 +174,7 @@ describe('rare personal epithets', () => {
     const lines = [award.line];
     s.report = { week: s.week, epithet: award.naming, company: lines, topics: { company: lines.map(text => ({ text, icon: '💬' })) } } as NonNullable<GameState['report']>;
     reportRequest(s);
-    return aiRequests(s).find(r => r.kind === 'report' && r.ref === String(s.week))!;
+    return aiRequests(s).find(r => r.kind === 'epithet')!; // D-1103 point 1889: its own call
   }
 
   it('remembers the first skill to cross each level, even before the first announcement', () => {
@@ -285,9 +285,9 @@ describe('rare personal epithets', () => {
     s.screen = { name: 'board' };
     s = step(s, { t: 'skipQuest' }).state;
     s = step(s, { t: 'endWeek' }).state;
-    const reports = s.ai.requests.filter(r => r.kind === 'report');
+    const reports = s.ai.requests.filter(r => r.kind === 'epithet'); // D-1103 point 1889: its own call
     expect(reports).toHaveLength(1);
-    expect(reports[0]).toMatchObject({ epithet: { unit: m.id, milestone: 'star-Doctor' } });
+    expect(reports[0]).toMatchObject({ naming: { unit: m.id, milestone: 'star-Doctor' } });
     s = step(s, { t: 'aiText', id: reports[0]!.id, out: { title: 'Sailstitch' } }).state;
     expect(s.report?.company?.at(-1)).toContain('Sailstitch');
     expect(s.chronicle?.filter(e => e.kind === 'epithet')).toHaveLength(1);

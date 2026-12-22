@@ -241,8 +241,9 @@ function buildTree(name: string): NodeDef[] {
   // T3, level 3 at T4, so a tier's own goods come before more of the old ones; level 4 (Lavish servings) is the building's T5-slot upgrade, below
   if (P.base.servings && need && needItems(need).some(i => i.goods.length)) for (let t = 2; t <= 3; t++) out.push({ id: LIFT_NODE(t), label: PORTIONS_NAME(t), kind: 'special', tier: t + 1, parent: tierParent(t + 1), max: 1 });
   // D-0790: the decay research, one repeatable node at the building's last tier
-  // D-1103 point 1240: the Torture Chamber's Iron Locks, a T3 special: the escapes come further apart (events/director.ts escapeGapNow)
-  if (name === P.threats.escapeLock.building) { const t = P.threats.escapeLock.tier; out.push({ id: ESCAPE_NODE, label: P.threats.escapeLock.label, kind: 'special', tier: t, parent: tierParent(t), max: 1 }); }
+  // D-1103 points 1240, 1790: each Control building's T3 special (Iron Locks, Leg Irons, Night Patrols): the escapes come further apart (events/threats.ts escapeGapNow)
+  const lock = P.threats.escapeLocks.at[name];
+  if (lock) { const t = P.threats.escapeLocks.tier; out.push({ id: ESCAPE_NODE, label: lock, kind: 'special', tier: t, parent: tierParent(t), max: 1 }); }
   // D-1103 point 1497 (the designer: "add a T4 upgrade for market that makes it open on winter but everything is 2x more expensive"): the
   // Market's one upgrade beside its tier steps (point 1294's "no upgrades except for direct tier upgrades" amended)
   if (name === MARKET && P.calendar.marketShut) { const w = P.calendar.winterStall; out.push({ id: WINTER_NODE, label: w.label, kind: 'special', tier: w.tier, parent: tierParent(w.tier), max: 1 }); }
@@ -301,7 +302,7 @@ export const OWN_NODE = (t: number): string => `special:own${t}`;
 export const OWN_NAME = (t: number): string => `${['', 'Fine own', 'Lavish own'][t - 2] ?? 'Lavish own'} comforts`.replace(/^ /, 'Own ');
 /** D-0790: the decay research node's id (in P.base.decaySlow.building's tree). */
 export const DECAY_NODE = 'special:decay';
-export const ESCAPE_NODE = 'special:locks'; // D-1103 point 1240
+export const ESCAPE_NODE = 'special:locks'; // D-1103 points 1240, 1790: one in each Control building
 export const WINTER_NODE = 'special:winter'; // D-1103 point 1497: the Market's Winter Stall
 export const nodeDef = (building: string, id: string): NodeDef | undefined => treeOf(building).find(n => n.id === id);
 

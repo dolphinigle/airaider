@@ -1,0 +1,260 @@
+{
+ "W": 1843,
+ "H": 1179,
+ "tick": 300,
+ "bg": "#1d1a17",
+ "layers": [
+  {
+   "key": "room",
+   "name": "Room image",
+   "items": [
+    {
+     "src": "room.jpg",
+     "x": 85,
+     "y": 72,
+     "w": 1672,
+     "h": 941
+    }
+   ]
+  },
+  {
+   "key": "workers",
+   "name": "Workers",
+   "items": [
+    {
+     "shadow": 1,
+     "x": 258,
+     "y": 867,
+     "w": 414,
+     "h": 75
+    },
+    {
+     "frames": [
+      "worker0a",
+      "worker0b"
+     ],
+     "x": 222,
+     "y": 475,
+     "w": 487,
+     "h": 433
+    },
+    {
+     "shadow": 1,
+     "x": 706,
+     "y": 868,
+     "w": 398,
+     "h": 72
+    },
+    {
+     "frames": [
+      "worker1a",
+      "worker1b"
+     ],
+     "x": 671,
+     "y": 461,
+     "w": 468,
+     "h": 447
+    },
+    {
+     "shadow": 1,
+     "x": 1128,
+     "y": 870,
+     "w": 374,
+     "h": 67
+    },
+    {
+     "frames": [
+      "worker2a",
+      "worker2b"
+     ],
+     "x": 1095,
+     "y": 449,
+     "w": 440,
+     "h": 459
+    }
+   ]
+  },
+  {
+   "key": "fore",
+   "name": "Room foreground",
+   "items": [
+    {
+     "src": "scuttle.png",
+     "x": 406,
+     "y": 758,
+     "w": 298,
+     "h": 203
+    },
+    {
+     "src": "bucket.png",
+     "x": 905,
+     "y": 786,
+     "w": 220,
+     "h": 175
+    },
+    {
+     "src": "bars.png",
+     "x": 1072,
+     "y": 807,
+     "w": 325,
+     "h": 154
+    },
+    {
+     "src": "lantern.png",
+     "x": 668,
+     "y": 112,
+     "w": 134,
+     "h": 385
+    },
+    {
+     "src": "hook.png",
+     "x": 1252,
+     "y": 12,
+     "w": 86,
+     "h": 418
+    },
+    {
+     "src": "hooks2.png",
+     "x": 1524,
+     "y": -48,
+     "w": 163,
+     "h": 467
+    }
+   ]
+  },
+  {
+   "key": "facade",
+   "name": "Facade",
+   "items": [
+    {
+     "src": "facade.png",
+     "x": 0,
+     "y": 0,
+     "w": 1843,
+     "h": 1037
+    }
+   ]
+  },
+  {
+   "key": "stairs",
+   "name": "Stairs",
+   "items": [
+    {
+     "src": "stairs.png",
+     "x": 1218,
+     "y": 390,
+     "w": 635,
+     "h": 583
+    }
+   ]
+  },
+  {
+   "key": "walkway",
+   "name": "Walkway + walkers",
+   "items": [
+    {
+     "src": "walkway.png",
+     "x": 0,
+     "y": 943,
+     "w": 1436,
+     "h": 236
+    },
+    {
+     "src": "walkway.png",
+     "x": 1436,
+     "y": 943,
+     "w": 1436,
+     "h": 236
+    },
+    {
+     "shadow": 1,
+     "x": 49,
+     "y": 974,
+     "w": 228,
+     "h": 39,
+     "walk": {
+      "from": -326,
+      "to": 1843,
+      "dur": 16
+     }
+    },
+    {
+     "frames": [
+      "walkerA",
+      "walkerB"
+     ],
+     "x": 0,
+     "y": 532,
+     "w": 326,
+     "h": 466,
+     "walk": {
+      "from": -326,
+      "to": 1843,
+      "dur": 16
+     }
+    }
+   ]
+  },
+  {
+   "key": "decor",
+   "name": "Decorations",
+   "items": [
+    {
+     "shadow": 1,
+     "x": 105,
+     "y": 979,
+     "w": 209,
+     "h": 38
+    },
+    {
+     "src": "palm.png",
+     "x": 60,
+     "y": 664,
+     "w": 299,
+     "h": 338
+    },
+    {
+     "shadow": 1,
+     "x": 1194,
+     "y": 983,
+     "w": 166,
+     "h": 30
+    },
+    {
+     "src": "rack.png",
+     "x": 1185,
+     "y": 715,
+     "w": 185,
+     "h": 287
+    }
+   ]
+  },
+  {
+   "key": "rail",
+   "name": "Rail",
+   "items": [
+    {
+     "src": "rail.png",
+     "x": 0,
+     "y": 959,
+     "w": 811,
+     "h": 96
+    },
+    {
+     "src": "rail.png",
+     "x": 811,
+     "y": 959,
+     "w": 811,
+     "h": 96
+    },
+    {
+     "src": "rail.png",
+     "x": 1622,
+     "y": 959,
+     "w": 811,
+     "h": 96
+    }
+   ]
+  }
+ ]
+}

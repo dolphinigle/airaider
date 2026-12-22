@@ -2,53 +2,48 @@
 You write character cards for a fantasy mercenary game. People talk plainly, as real people do. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
 
 === user
-A captive's card: Khatereh Moslemi, a Persian, Polynesian or island human woman, once a priest, now a prisoner of a mercenary company. How they came to the company: a chained smuggler from the river docks.
-Traits: Brave, Stubborn, Curvy.
-They already know Roguery (locks, traps and sneaking), Intimidation (threats).
-work: the two other skills that fit them best, from: Leadership (leading people), Nature (plants and weather), Negotiation (talk and bargains), Crafting (making and mending).
-background: their exact former trade in one or two words, a specific kind of priest.
+A captive's card: Faberia Pattakos, a European or Greco-Roman human woman, a prisoner of a mercenary company.
+Traits: Strong, Scarred, Lazy, Curvy.
+Best at: Melee (close combat, with weapons or bare hands): good; Roguery (locks, traps and sneaking): average; Doctor (wounds and sickness): average.
+background: the one of these that makes the best story with their skills and traits: Thug, Monk, Noble, Officer.
+trade: their exact former job within the background taken, one to three everyday words. Examples: Thug: brickyard hand, dust peddler, counting house guard; Monk: whey carrier, cabinet maker, confirmation teacher; Noble: lancer, church warden, peacock keeper; Officer: rigging master, black company captain, mace bearer.
 Archetypes that fit who they were:
-- born leader: Takes charge without being asked; people fall in behind them, and they carry everyone's weight.
-- berserker: Quiet off the field; in a fight a red frenzy takes them, and they swing until nothing stands.
-- tomboy: Blunt, sporty and competitive; one of the lads and hates being fussed over.
-- miser: Stingy to the bone; counts every copper and begrudges every expense.
-- know-it-all: Lectures and corrects everyone, and is right just often enough to be unbearable.
-- disciplinarian: Severe and exacting; demands perfect order from everyone, themselves first.
+- slacker: Lazy, drowsy and unbothered; does the bare minimum and somehow gets away with it.
+- spoiled rich: Pampered heir who has never once heard the word no.
+- laid-back: Relaxed and carefree; nothing is worth hurrying or worrying over.
+- freeloader: Shameless and cheerful; eats your food, borrows your coin, never pays back.
+- glutton: Always hungry; eats anything, anytime, and guards their food like treasure.
+- shundere: Gloomy and melancholic for no clear reason; rarely smiles, never quite gives up.
 archetypes: two of the six that are unlike each other, or one alone.
-persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, that word alone.
+persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, its name alone.
 voice: the one of the archetypes you took that leads how they talk.
-bio: a noun-phrase introduction beginning "A" or "An", one or two sentences: their former trade and life, then how they came to be taken; it ends at the capture, saying nothing of how they feel now. Anyone else in it goes by a role (a captain, a brother), never a name.
-The bio fits in two hundred eighty characters.
-Another captive's bio, for its shape only (write this one's own, in new words): A famine-year preacher who led a mob against a granary the company had been paid to defend.
+gist: one plain line of ten to twenty-two words that sums up Faberia's story, as you would sum up a person to a friend: one particular thing that happened, easy to picture. Build it from who she is: the trade, what she is best at, and whichever parts of her nature matter: Strong, Scarred, Lazy; loosely inspired by one or more of these, in your own words: was generous; a raven; noble.
+bio: that same story told in full, as a game wiki would write it: two to four short sentences, thirty to sixty words, everyday words, only facts, each following from the one before, and what it left her like. Somewhere in it, one quirk of her, told once, plainly, in your own words: one of these if it suits her, or another of the same size that suits her better: refuses to sit with their back to a door, and lectures others who do; insists on settling every disagreement before bed, even when the others are too tired to care; sleeps on the bare ground beside a perfectly good cot and mocks anyone who takes theirs. She is held by the company now (taken by the company); the story tells how she was first captured. Anyone else goes by a role (a captain, a brother), never a name.
 
 === schema
 {
  "type": "object",
  "additionalProperties": false,
  "required": [
-  "work",
   "background",
+  "trade",
   "archetypes",
   "persona",
   "voice",
+  "gist",
   "bio"
  ],
  "properties": {
-  "work": {
-   "type": "array",
-   "items": {
-    "type": "string",
-    "enum": [
-     "Leadership",
-     "Nature",
-     "Negotiation",
-     "Crafting"
-    ]
-   },
-   "minItems": 2,
-   "maxItems": 2
-  },
   "background": {
+   "type": "string",
+   "enum": [
+    "Thug",
+    "Monk",
+    "Noble",
+    "Officer"
+   ]
+  },
+  "trade": {
    "type": "string"
   },
   "archetypes": {
@@ -56,12 +51,12 @@ Another captive's bio, for its shape only (write this one's own, in new words): 
    "items": {
     "type": "string",
     "enum": [
-     "born leader",
-     "berserker",
-     "tomboy",
-     "miser",
-     "know-it-all",
-     "disciplinarian"
+     "slacker",
+     "spoiled rich",
+     "laid-back",
+     "freeloader",
+     "glutton",
+     "shundere"
     ]
    },
    "minItems": 1,
@@ -73,13 +68,16 @@ Another captive's bio, for its shape only (write this one's own, in new words): 
   "voice": {
    "type": "string",
    "enum": [
-    "born leader",
-    "berserker",
-    "tomboy",
-    "miser",
-    "know-it-all",
-    "disciplinarian"
+    "slacker",
+    "spoiled rich",
+    "laid-back",
+    "freeloader",
+    "glutton",
+    "shundere"
    ]
+  },
+  "gist": {
+   "type": "string"
   },
   "bio": {
    "type": "string"
