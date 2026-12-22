@@ -3742,3 +3742,7 @@ Built: in `loot()`, when the pull is a box's contents (`inBox`), a relic Unknown
 
 - **The no-events week's unrelated story has no title and no text,** only its picture, with placeholder bars where the text would go. This is an exception the designer made to pt 1998 for this decoration.
 - **Every quest card uses one fixed layout,** each fact always in the same place: banner, picture (difficulty top-left, squad size top-right), name, then the win and injury chances side by side (the two the player looks for), then weak and resist with the mods after them on the same row, then the route, then the reward.
+
+2028. **The paper is accepted; the quest card's win chance becomes a big stamp on the right with the injury chance beside it (2026-12-22; E-0615 round 10).** The designer, verbatim: "newspaper good now. for quest selction: the position of the 92% is bad i think. just make them bigger like a stamp on the right, with the heart somewhere nearby. your layout is very inefficient." So:
+- **The week's paper concept is accepted:** the quiet week (round 7), the company week (round 6), the no-events week (round 10).
+- **The quest card's body is split in two.** The win chance is a big round red wax stamp on the right, upright so it reads at a glance, with the injury heart just under it. The name, the foes row (weak, resist, mods), the route and the reward stack on the left beside it.
