@@ -148,5 +148,43 @@
   "variant": "spiked warhammer",
   "work": "Artistry: sings bawdy songs and juggles hammers in the tavern",
   "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-5",
+  "name": "Wolfkin greatsword smith",
+  "archetypeFamily": "showman",
+  "twist": "A proud wolfkin, once a greatsword smith, who fights with a huge greatsword he forged himself and flexes his arm at every chance.",
+  "personality": "proud, boastful, confident, hearty, always flexing his arm",
+  "expression": "a cocky, lopsided grin, chin up, sure of being admired",
+  "face": "a strong, handsome wolf face with tawny fur, a cream muzzle and cream cheeks, confident warm brown eyes under heavy dark tawny brows, a broad blunt muzzle, a wide black nose, a heavy square jaw, thick cheek ruffs, tall upright ears with dark brown tips; short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "towering bara furry build, tawny fur with a cream furry chest and belly, huge pecs, sculpted abs, a thick neck, very broad shoulders, enormous biceps and heavy smith's forearms, powerful thighs, a thick tawny tail with a dark brown tip",
+  "heightCm": 197,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "hide harness over a bare torso, smith's gear",
+  "clothes": "shirtless, a wide soot-brown hide harness crossing his bare furry chest and fastened with big hand-forged blued-steel clasps, upper arms bare, one scorched soot-brown hide smith's bracer on his left forearm, a broad molten-orange cloth sash around his waist under a thick hide belt with a blued-steel buckle, fitted soot-brown wool trousers with small scorch marks at the thighs, heavy soot-brown hide boots with blued-steel toe caps and shin plates",
+  "lowerGarment": "",
+  "palette": [
+   [
+    "molten orange",
+    "#ff5a1f"
+   ],
+   [
+    "soot brown",
+    "#3a2f2c"
+   ],
+   [
+    "blued steel",
+    "#7f9db8"
+   ]
+  ],
+  "kit": "an oversized, rugged greatsword he forged himself, with a thick slab blade, rough hammer marks along the flat, a plain heavy crossguard and a soot-brown hide grip",
+  "variant": "rough-forged slab greatsword",
+  "work": "Smithing: hammers out heavy blades at the anvil in the forge",
+  "mark": ""
  }
 ]

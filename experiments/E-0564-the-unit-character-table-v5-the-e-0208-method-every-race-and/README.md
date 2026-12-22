@@ -2,10 +2,10 @@
 id: E-0564
 title: The unit character table v5: the E-0208 method, every race and gender, mercs and thralls, character first (no poses or places)
 date: 2026-12-18
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: sim                 # sim | playtest | lab | judge | research
 question: Can the whole unit character table (5,481 looks; 3,591 mercs, 1,890 thralls) be made the way the original table was (E-0208, E-0354, E-0359), character first, before any pose, place or picture?
-verdict: Yes, 18 tables, 5,481 looks, the AI writer choosing every field to the guide; code only counts; repeat reads across each gender caught about 10% the per-table steps missed
+verdict: Yes, final (pt 1951): 18 tables, 5,482 looks, the AI writer choosing every field to the guide; code only counts; repeat reads across each gender caught about 10% the per-table steps missed
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -181,7 +181,7 @@ Elf women: `armour.py` with a women's line (shaped to bust and waist, bare shoul
 - **A full read** (`final_read.py`, Opus low, every row): 116 notes. The main fault: `bodyText` left behind by later outfit changes ("bare midriff" under full plate). `final_fix.py` (Opus medium, only the wrong words) mended 119 rows; code also sent it every armoured or rewritten look whose body line said bare. **A second read:** 19 notes, 16 mended; the other three are liked wolfkin and war-chief outfits, left alone. Not read a third time.
 - **Labels:** six looks filed as armour whose chest or belly is bare by design are now revealing or skimpy (four wolfkin men, an orc, an elf); their outfits are unchanged. "Neon" and "gunmetal" are gone.
 - **Armour repeats:** a third read named 8 repeats and 3 that read as plain clothes; the 11 written again. Men mercs now 353 armoured (19.7%), women 173 (9.6%), men thralls 91 (9.6%), women 49 (5.2%).
-- **Left for the designer:** the smith as a fifth look; bikini armour (none by name, about eight close); `work` waits for the building art (pt 1847). `unit_table.ask` passes `writes=False` to the shared writer, since this experiment writes no events.
+- **Ruled (pt 1951):** the smith joins as a fifth look (`extra.json` is gone), no bikini armour pass, more looks will come from play. `work` waits for the building art (pt 1847). `unit_table.ask` passes `writes=False` to the shared writer, since this experiment writes no events.
 - Page: tab "Final table", every look, searchable (`data/full-TABLE.json`).
 
 - **The last six tables** (dragonkin, Eastern and Southern men; Western, dragonkin and Southern women) ran by `chain.sh`, were checked and read by the session; small slips fixed by hand (denim, a second cropped woman, labels, "slave", "girl" in women's back stories, "Beach" as a people's name in sentences: "Island").
@@ -191,7 +191,7 @@ Elf women: `armour.py` with a women's line (shaped to bust and waist, bare shoul
 - **Colours:** `recolour` (35 inside a table) alternated with the new `xrecolour` (30 against the same job in other races; `gender_fix.py GEN --colours` writes `xnear.json`) until both were clean.
 - **Final check, all 18:** no archetype twice in a job, no thrall of a merc's archetype in its skill, no job's archetype in more than 3 races, no schemes under 35 in a table or under 30 across a job, bodies, clothing and dress within about 2 of the guide, no name or sentence twice, no lower garment off its words.
 
-**Next:** the designer reads the page. Then, after approval, the splash and pose generators are tried (another session settled the art style), and the in-game art rules are derived from the table (pt 1753).
+**Next (pts 1949, 1951):** the table is final. The splash is designed with the designer; its open points are in unit-art.md section 6. Then the faces and sheet, and the in-game art rules derived from the table (pt 1753).
 
 **How it was made, for a rerun:**
 1. The session reads every table's notes, lines and `check`, and fixes what is left (`redo`, `mend`, or by hand). The first human drafts (Northern men, Eastern women) were read and are good.

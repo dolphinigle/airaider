@@ -6,9 +6,12 @@ The one page for merc and thrall art: the concept table (mercs and thralls in on
 
 Sources in brackets: D-records, D-1103 points ("pt"), experiments (E-). *Claude's* marks a reading or number the designer has not ruled on.
 
-**The concept table is written and checked (2026-12-22, pt 1949): 5,481 looks in E-0564 `tables/*/rows`, waiting for the designer to call it final. The splash is not designed yet; it comes next.**
+**Status (2026-12-22): the concept table is final** (pts 1949, 1951): 5,482 looks, mercs and thralls, in E-0564 `tables/<race>-<gender>/rows/*.json`; every look is readable at claude.ai/artifact/EJSAbCG9azD3oMp97vBnQM, tab "Final table". It grows as the designer playtests: add a look by section 12. The mix in section 9 is approved (pt 1748), armour raised since (pt 1928).
 
-**Status (2026-12-17): the complete regeneration** (pts 1687, 1689, 1691, 1692). Sections 2 to 7 and 9 are rewritten from the first table's briefs for E-0564, the character first (2026-12-18, pts 1741, 1743-1748), and wait for the designer's read; the mix in section 9 is approved (pt 1748) and section 5's restraint table is ruled (pts 1718, 1719). To add entries, section 12. The merc and thrall concept tables are rewritten as one table and every look is drawn again on these rules. Kept as they are: the two fully painted looks promoted from playthroughs, `wolfkin-man/two-handed-heavy-8` and `catkin-man/frost-magic-7`; the other fourteen promoted looks leave the table (pt 1692). Until a new look is drawn and installed, the old art stays in the game.
+- **Next: the splash design, with the designer** (pt 1949: "splash prompt hasnt been designed"). Section 6 holds what was learned on quick looks, not a finished design.
+- **After it:** the faces, the sprite sheet, then the in-game art rules derived from the table (pt 1753). `work` is written again after the camp building concept art (pt 1847).
+- **Kept as they are:** the two fully painted looks promoted from playthroughs, `wolfkin-man/two-handed-heavy-8` and `catkin-man/frost-magic-7`; the other fourteen promoted looks leave the table (pt 1692). Until a new look is drawn and installed, the old art stays in the game.
+- To add entries, section 12.
 
 > **The order of work (pts 1749, 1751, 1752, 1753). Read this before building anything here.**
 > 1. **The table first.** The AI designs the people: it gets the empty slots, the approved distribution (section 9) and the archetype pool, and chooses every archetype, body, outfit and colour itself, the person first. Code rolls nothing; it counts afterwards. No engine code is involved.
@@ -39,11 +42,11 @@ One look = one concept row, drawn as two images and cut into game files:
 | Units | Group key | Looks per group | Groups | Looks |
 |---|---|---|---|---|
 | Mercs, work | race x gender x work skill (17) | 5; Intimidation 5 more per race, split men and women (D-1265) | 306 | 1,575 |
-| Mercs, combat | race x gender x fighting style (28) | 4 (pt 1758; was 6, D-1250) | 504 | 2,016 |
+| Mercs, combat | race x gender x fighting style (28) | 4 (pt 1758; was 6, D-1250); looks added from play come on top: wolfkin men two-handed heavy has 5 (pt 1951) | 504 | 2,017 |
 | Thralls | race x gender x top skill (17 work + 4 combat classes) | 5 (D-1253) | 378 | 1,890 |
 
 - Nine races x two genders (section 3). The 28 styles (D-0576, D-0580): Melee: two-handed heavy, two-handed graceful, polearm, weapon and shield, dual wield, single weapon, unarmed, natural weapons (wolfkin, catfolk, dragonkin) or beast form (humans, elves, orcs), unorthodox. Ranged: bow, crossbow, throwing, firearm, unorthodox. Magic: fire, frost, lightning, dark, elemental, blood, unorthodox. Spirit: fae, holy, nature, faith, draconic, animal companion, unorthodox.
-- A race and gender table holds about 200 merc looks and 105 thrall looks, 5,481 looks over the 18 tables (pt 1758). **The looks of one group are different people first of all by archetype: no archetype family twice in a group** (pt 1758: "the key thing for the options is the ARCHETYPES should be different": of the looks for wolfkin men with a greatsword, one is a stoic warrior, one a himbo, and so on). Plus the two kept promoted looks (status above). A look added later only takes some archetypes or dispositions over from its group (pt 1692).
+- A race and gender table holds about 200 merc looks and 105 thrall looks, 5,482 looks over the 18 tables (pts 1758, 1951). **The looks of one group are different people first of all by archetype: no archetype family twice in a group** (pt 1758: "the key thing for the options is the ARCHETYPES should be different": of the looks for wolfkin men with a greatsword, one is a stoic warrior, one a himbo, and so on). Plus the two kept promoted looks (status above). A look added later only takes some archetypes or dispositions over from its group (pt 1692).
 - A picture the designer picks in play and calls "add" becomes one more look in its group, its art and spec kept exactly, its concept written as a row (pts 1369, 1625).
 - A merc's art keys on its main skill: its top skill at recruit, fixed (pt 1019); a fighter on its own fighting style (pt 1204). A thrall's on its top skill, combat counted, combat by class (pt 1518).
 
@@ -146,6 +149,11 @@ Every command is E-0564 `unit_table.py COMMAND TABLE` (`TABLE` = `elf-woman`). M
 6. **`chain.sh man|woman RACE..`** does 2 to 4 for one gender's tables in turn, so each draft sees the ones before it; men and women run side by side.
 7. A few samples with pictures (`lean`, then draw) for a new kind of table, shown on the one artifact page. Record, commit, push. After the ninth table of a gender: the repeat read over that gender (pt 1769).
 8. **The repeat read, once a gender** (pts 1769, 1841): `gender_read.py GEN` (Opus low, by job and by archetype); `gender_fix.py GEN` writes each table's `redo-notes.json` and `mend.json` (the approved benchmark and drawn looks never change: their partner does; old notes and `redo-*.txt` move aside, or `redo` would reuse them); `fix_gender.sh GEN` runs `redo` and `mend`, three tables at a time. Then one second read, fixing only pairs that touch a look the first round made new, and stop: the low reader names a different sample each run. Code then counts one job's archetype in more than 3 races (`gender_read.py GEN count`; one of them is redone) and colours: `recolour` (35 in a table) and `xrecolour` (30 against the same job in other races, from `gender_fix.py GEN --colours`) in turn until both are clean.
+9. **The final checks, after the last change to any outfit** (pt 1949):
+   - `final_check.py`: every countable rule over all tables at once.
+   - `final_read.py TABLE` (Opus low, every row in full) finds rows that contradict themselves; `final_fix.py TABLE` (Opus medium) mends only the wrong words. Then a second read. The first found 116, the second 19.
+   - **Whoever changes `clothes` later also rereads `bodyText`, `mark`, `kit`, `keepsake`, `restraint`, `transform` and `clothingSubtype`.** That was the main fault: "bare midriff" left on a woman now in full plate, a pouch on a belt that was gone.
+   - A share raised after the table is done (armour, pt 1928): `armour.py` changes only the gap, the same people in new outfits; `armour_read.py` reads all armour of a gender side by side for repeats and for armour that hangs open.
 
 ### Later stages (after the character table)
 
@@ -274,7 +282,7 @@ The mix "kinda" follows E-0048's ideal (pt 1741), as the original quotas set it;
 | non-revealing, body-hugging | covered, but the build shows | armour moulded to the pecs, tight leggings, a shirt straining over the arms or belly, tight trousers, a fitted gown |
 | non-revealing, plain | covered and loose | long coats and greatcoats, robes and hooded robes, kimono and hakama, gowns, Gothic dresses with a cape or cloak, winter furs |
 | armoured, heavy (pt 1928) | metal armour is the outfit | full plate (a white-and-gold paladin and a black knight are different looks), mail with a surcoat or tabard, scale, brigandine, lamellar and samurai armour, half-plate; sleeveless or one-shouldered armour, a closed breastplate over bare skin; women also armour over clothes or over skimpy wear. Breastplates are the easy default: keep them a minority (E-0564 had 39% of the armour as breastplates) |
-| armoured, light (pt 1928) | leather or padded armour is the outfit | studded leather, a boiled-leather cuirass, ranger leathers with a hood, a padded gambeson or arming jack; sleeveless is fine. All armour, light and heavy, covers chest and belly and is shut (pt 1934); a coat open over a bare chest is revealing. Barbarian hide, fur and bone is not armour: it goes in revealing or skimpy |
+| armoured, light (pt 1928) | leather or padded armour is the outfit | studded leather, a boiled-leather cuirass, ranger leathers with a hood, a padded gambeson or arming jack; sleeveless is fine. All armour, light and heavy, covers chest and belly and is shut (pt 1934); a coat open over a bare chest is revealing. Barbarian hide, fur and bone is not armour: it goes in revealing or skimpy. So does bikini armour on women: a few exist, and that is enough (pt 1951: "no bikini armour as long as it exists its fine") |
 | military | officer coats, regimental jackets, sashes, epaulettes, peaked caps, gauntlets (E-0208 rule 9) | fitted (Live A Hero's Sadayoshi: a buttoned uniform, a cap, huge gauntlets) or open over the chest; cavalry, infantry, naval |
 | uniform, plain or body-hugging | a job's uniform; body-hugging when cut tight over muscle | a cook's or baker's coat, a maid's dress, a butler's tailcoat, a steward's coat, a healer's dress, a fitted officer jacket |
 | costume | a role worn as a costume | pirate, phantom thief, stage magician, ringmaster, witch, fortune-teller |
@@ -387,6 +395,12 @@ Each thrall look gets a weight, pieces, a collar or none and, when heavy, a sign
 ## 6. The splash (picture stage)
 
 **The character writer writes none of this section.** The splash is designed after the character table (section 2, "Later stages"): first the pose, then the place, both chosen to fit the finished character; then the picture. The table itself holds no pose: how a splash is posed never changes a table row (the designer, 2026-12-18: "doesnt matter for the table huh since the table is just concpet?").
+
+> **Not designed yet (pt 1949).** The designer and Claude design the splash next. Everything below is input to that: the lean prompt drew good quick looks ("the mercs are great"), and these points are open:
+> - **Thralls look alike in expression** (the designer, on 24 random looks). The lean prompt never states the disposition, so the image model picks the face itself. The splash should show each thrall's own disposition in face and pose.
+> - **Nearly every pose came out as a "Dynamic action shot"**, a resigned or frightened thrall too. Quiet people need quiet poses.
+> - **Clothed men drew slimmer than written:** four of twelve, three hunks and a bara.
+> - **The square splash with a face column or a tall splash alone:** the last samples were tall 2:3, the splash only.
 
 > **Splash notes, as settled on the wolfkin pilot (pts 1762 to 1768). Where an older line below differs, this wins.**
 > 1. **Pose:** one sentence. Lean dynamic, for any unit; vary which movement it is; calm only where the person is quiet. Formula: "Dynamic action shot: he <one big movement with his kit>, <what flies with it>, <his face>." Aim for the executioner: "he spins low, the great axe sweeping around him in a wide circle, his cloak and hair flying, eyes cold."
@@ -513,6 +527,7 @@ Shares in % of a gender's looks, to one decimal. **Source:** E-0564 `distributio
 - **The cross-table reader** (Opus at low): the same job across the race and gender tables and men against women: one idea per job in every race, man and woman twins (E-0208 critics, E-0354), the same signature kit or companion.
 - **Faces** (picture stage): reused facial identities across looks are told apart, keeping complexion, fur and scale colours (E-0487).
 - Thralls never repeat the mercs (D-0862; the family rule of pt 1769 prevents most of it in the draft).
+- **The last reader** (Opus at low, `final_read.py`): every row in full, for fields that contradict each other (section 2, runbook step 9).
 - **The session reads each table side by side before showing it** (pt 1771, *Claude's*): code cannot see that two rags of one cut are the same garment (two long smocks, two tunics strapped with cloth bands), or that two men share an old job (two hunters of runaways, four river boatmen) or a role (three kind gods). Repeats go to `unit_table.py redo` (another person) or `mend` (another outfit). **The wolfkin men table is the benchmark** for the other 17.
 
 ## 10. Making the set
@@ -567,6 +582,7 @@ The designer, verbatim: "in particular add instruction if someone wants to add n
 | To add | What to do |
 |---|---|
 | **More looks in a group** (a popular job, as D-1265 did for Intimidation) | Raise the group's count in section 2's table. Deal the new looks only, avoiding the group's used archetype families, bodies, clothing families and variants; one writer call writes them seeing the group. Rerun the group's mapping so the archetypes or dispositions spread over the larger group. |
+| **A person the designer likes in play** (pt 1951: "as i playtest the game more will be added") | A new row on top of the group's count, the same concept as the unit in the save (old life, weapon, habit, taste in clothes), with an archetype and a scheme the group does not have. Example: `wolfkin-man/two-handed-heavy-5`, the greatsword smith, from Brec Heathflank. Add it to `ADDED` in `unit_table.py`, so `check` accepts the count. |
 | **A picture picked in play** ("add", pts 1369, 1625) | Kept exactly, art and spec. Its concept is written as a row in its group from its spec, with its dealt-style fields (family, body, clothing family, variant, restraints) filled from what it shows, so later deals in that group avoid them. |
 | **An archetype or a disposition** | Add it in the game: `archetypes.json` (name, what, gender, clashes, talk, temperament) or the engine's captivity dispositions (gloss, face quartet in `v6/tools/thrall-looks/dispositions.mjs`, restraint shares in `v5/src/unitart/deal.ts`). The table follows: the mapping gives it a look in every group; it joins the weighted mix (section 9) with a share the next time a group is written. No look is redrawn for it. |
 | **A fighting style, work skill or thrall class** | A new group in every race and gender (counts in section 2). Write how the style shows (its real kit and its variants, section 4 and section 9's weapon row) and its moment leaning (section 6). Pilot one group, then deal and write the rest like any other. |

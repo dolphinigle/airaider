@@ -40,6 +40,7 @@ def ask(sysm, msg, effort):
     return P.ask(sysm, msg, effort=effort, writes=False)  # characters, never events: the event guide guard of E-0553 llm.py does not apply
 KEEP = {('wolfkin-man', 'melee-natural-or-beast'): 'the designer likes him, keep this very person, outfit and colours: ' + json.dumps(next(x for x in json.load(open(HERE + '/pilot/table.json')) if x['id'] == 'wolfkin-man-natural-weapons'), ensure_ascii=False),
         ('wolfkin-man', 'thrall-mining'): 'the designer: "wolfkin fallen tollmaster coal hauler is great". Keep this person, his look, clothes and restraints (the collar sits snug, not hanging low), as a heavy quiet grudge (Resentful): ' + json.dumps({k: v for k, v in next(x for x in json.load(open(glob.glob(X + 'E-0562-*/rows2/wolfkin-man-thrall-mining.json')[0]))['rows'] if 'tollmaster' in x['name']).items() if k in ('name', 'twist', 'personality', 'face', 'bodyText', 'heightCm', 'clothes', 'kit', 'palette', 'before', 'keepsake', 'restraint')}, ensure_ascii=False)}
+ADDED = {('wolfkin-man', 'two-handed-heavy'): 1}  # looks added from play over the count (pt 1951: the greatsword smith)
 NOTE = {('wolfkin-man', 'two-handed-heavy'): ' [a fifth look already exists: a steady charcoal-black greatsword medic, hunk, gold-edged harness; do not repeat him]', ('catkin-man', 'frost-magic'): ' [a fifth look already exists: a drowsy-browed orange tiger frost sentinel, bara; do not repeat him]'}
 KINW = {'wolfkin': 'a furry anthro wolf', 'catkin': 'a furry anthro cat', 'dragonkin': 'a fully scaled anthro dragon'}
 RN = {'northerner': 'Northern human', 'westerner': 'Western human', 'easterner': 'Eastern human', 'southerner': 'Southern human'}
@@ -322,11 +323,12 @@ def check():
         by = defaultdict(list); [by[x['group']].append(x) for x in R]
         for k, v in by.items():
             if len({x['archetypeFamily'] for x in v}) < len(v): print('  SAME FAMILY TWICE', k, [x['archetypeFamily'] for x in v])
-            if len(v) != dict((g[1], g[3]) for g in groups())[k]: print('  COUNT', k, len(v))
+            if len(v) != dict((g[1], g[3]) for g in groups())[k] + ADDED.get((T, k), 0): print('  COUNT', k, len(v))
         if kind == 'thrall': [print('  CLASH', b) for b in clash({x['id']: {'family': x['archetypeFamily']} for x in R})]
         for x in R:
             for f, df in (('archetypeFamily', 'family'), ('body', 'body')):
-                if x[f] != d[x['id']][df]: print('  moved from the draft', x['id'], f, d[x['id']][df], '->', x[f])
+                if x['id'] in d and x[f] != d[x['id']][df]:  # a look added from play has no draft line
+                    print('  moved from the draft', x['id'], f, d[x['id']][df], '->', x[f])
             t = json.dumps(x, ensure_ascii=False); bad = re.findall(r'\b(petite|child\w*|teen\w*|kid|kids|boyish|slave|latex|denim|zipper\w*|tank top' + (r'|girl\w*|lass|school\w*|student|doll\w*|tiny|little one' if GEN == 'woman' else '') + r')\b', ' '.join(str(x.get(k, '')) for k in ('name', 'face', 'bodyText', 'clothes', 'kit', 'expression', 'twist')), re.I)
             if bad: print('  word', x['id'], bad)
             if GEN == 'woman' and not x.get('mark') and re.search(r'\b(scar(?:s|red)?|nick\w*|notch\w*|tattoo\w*)\b', x['face'] + x['bodyText']): print('  a mark not counted', x['id'], x['face'], '|', x['bodyText'])

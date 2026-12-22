@@ -29,16 +29,16 @@ def page(T, title, folders, lede):  # one table: figures, before and after, pict
     pics = []
     for F in folders:
         for x in json.load(open(f'{D}/{F}/lean.json')):
-            i = x['id']; u = B.get(i) or EX[i]
-            if i in EX and F != 'brec': continue  # the first try, a cleaver barbarian: replaced
+            i = x['id']; u = B[i]
+            if i == 'two-handed-heavy-5' and F != 'brec': continue  # the first try, a cleaver barbarian: replaced
             f = f'{H}/raw/{T}-{F}/{i}.png'; pic = f'pics/{T}-{F}-{i}.webp'
             if not os.path.exists(f): print('no picture', T, F, i); continue
             Image.open(f).convert('RGB').save(f'{out}/{pic}', quality=90)
-            pics.append({'pic': pic, 'name': u['name'], 'note': '' if i in B else 'Your Brec concept. Not in the table yet.', 'twist': u['twist'], 'fam': name(u['clothingFamily']).capitalize(), 'sub': u['clothingSubtype'], 'body': u['body'], 'check': CHK.get(f'{T}/{i}', ''), 'prompt': open(f'{D}/{F}/prompts/{i}.txt').read()})
+            pics.append({'pic': pic, 'name': u['name'], 'note': 'Your Brec concept, now in the table.' if F == 'brec' else '', 'twist': u['twist'], 'fam': name(u['clothingFamily']).capitalize(), 'sub': u['clothingSubtype'], 'body': u['body'], 'check': CHK.get(f'{T}/{i}', ''), 'prompt': open(f'{D}/{F}/prompts/{i}.txt').read()})
     cl = lambda x: {'fam': name(x['clothingFamily']), 'sub': x['clothingSubtype'], 'clothes': x['clothes'], 'pal': x['palette']}
     chg = [{'name': B[x['id']]['name'], 'twist': x['twist'], 'job': ('Thrall, ' if B[x['id']]['kind'] == 'thrall' else 'Merc, ') + x['job'].split(' (')[0], 'b': cl(A[x['id']]), 'a': cl(B[x['id']])} for x in LOG if x['rewritten']]
     m, t = side('merc'), side('thrall'); nm = sum(x['kind'] == 'merc' for x in B.values()); nt = len(B) - nm; fp = [sum(k[c] for q in ('merc', 'thrall') for k in kinds(q) if k[0] == 'Full plate') for c in (1, 2)]; own = sum(c['b']['fam'] == 'armour' for c in chg)
-    print(T, 'changed outside the pass:', [i for i in B if A[i] != B[i] and i not in lab], len(chg), 'rewritten', own, 'were armour')
+    print(T, 'changed outside the pass:', [i for i in B if A.get(i) != B[i] and i not in lab], len(chg), 'rewritten', own, 'were armour')
     return {'id': title.lower().replace(' ', '-'), 'title': title, 'lede': f'{len(chg)} of {len(B)} outfits were rewritten: {len(chg) - own} people put into armour, and {own} armoured looks turned into full plate or mail. ' + lede, 'pics': pics, 'chg': chg,
             'figs': [[f'{m[0][1]} → {m[0][2]}', f'armoured mercs, of {nm}'], [f'{t[0][1]} → {t[0][2]}', f'armoured thralls, of {nt}'], [f'{m[2][1] + t[2][1]} → {m[2][2] + t[2][2]}', 'in light armour'], [f'{fp[0]} → {fp[1]}', 'in full plate']],
             'wolf': [[f'Mercs, clothing ({nm})', m], [f'Thralls, clothing ({nt})', t], ['Mercs, kinds of armour', kinds('merc')], ['Thralls, kinds of armour', kinds('thrall')]]}

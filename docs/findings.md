@@ -328,6 +328,7 @@ Rules:
 
 - **A sprite sheet's sharpness comes from its finish words, not its resolution: swapping only Shaded Mini F's finish line ("rounded forms, rich cel shading with layered shadows, warm midtones") for the illustration's ("sharp controlled linework, clean digital colouring, hard-edged cel shadows and small hard-edged glossy highlights") gave the clean, sharp look the designer liked, with the same template, splashes and poses** (E-0608, pts 1921-1924): the liked quest orc was drawn about 440 px tall, an F sheet's figure about 330 px, both shown smaller in play.
 - **The whole writing guide plus events agreed one by one makes a table that lands.** A one-line idea planner with its own short prompt had all 112 ideas rejected ("it makes no sense"); one Opus call given the guide whole and ten events agreed with the designer in chat wrote 38, of which the designer rejected one and I replaced two more of the same kind ("yup all of those looks good", then "excellent" with pictures). So: agree one event in chat, then a few, then write the group in one call (E-0553)
+- **A character table is made person first by the AI writer to a guide of shares, with code only counting; separate readers then catch what code cannot: repeats side by side across a gender (about 10% of looks), and rows that contradict themselves after later passes (116 of 5,481 at the first full read)** (E-0564)
 ## Doesn't work
 
 - **A divider position alone cannot set a splash canvas.** The offline worker omitted the square size. All 405 installed paintings from that path used taller originals. Ask for the full 1024 × 1024 square and the 768 × 1024 painted panel explicitly, then check the returned geometry and card crop independently of opacity. (E-0547)
@@ -465,6 +466,7 @@ Rules:
 - **An image edit asked to move a window restyles it in place; closing the old one and opening a new one named by a third of the frame and a nearby object moves it** (E-0606 round 3, pt 1876): a pixel diff by tenths of the width showed the first two edits changed only the old spot. Single-room first draws copy the attached reference's window and floor, so each room's brief names its own. New window glazing can come out as cross bars: read each window on a 2x crop.
 
 - **A Haiku blind pair read is no judge of style preference: it leaned slightly to F on all three units where the designer chose G; and a sheet drawn with the target figure as its character input copies the target, so it cannot test a style** (E-0608): test a style on a character written in words, drawn from his own splash.
+- **Code dealing each look's archetype, place and moment before the person: forced backgrounds and flat characters; and changing outfits later without rereading the body, gear and keepsake lines leaves old facts behind** (E-0564)
 ## Open
 
 - **Is choice around the roll enough ownership without tactics?** (E-0002)
