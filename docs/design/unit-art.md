@@ -468,7 +468,7 @@ The four face lines are written with the poses, after the character table, from 
   | rest A, rest B | **rest** (one frame) | sits or lies propped; also the ill, the wounded, the worn out and the low |
   | (none) | **talk** | mid-sentence, one open hand held out, mouth open, in this person's own way; switching with idle A makes them speak |
   | serious | **angry** | anger that reads at a glance, in their own way |
-  | hurt | **surprised** | a startled recoil, eyes wide; in battle it is the frame for being hit, so it must read as that too; torn clothes |
+  | hurt | **surprised** | **one pose that reads as both startled and taking damage** (the designer: "the surprised should be drawn that it also works as "taking damage / recoil""): the body thrown back from the right, weight on the back foot, arms flung up, eyes wide, mouth open; never a calm "oh" with a hand on the cheek. In battle it is the frame for being hit. Torn clothes |
   | victory | **celebrate** | joy of any kind, not only a won fight |
 
 - **v5 stays as it is** (the designer: "the sprite is for v6 only"): its sheets, prompts and frame names keep rest A and B, serious, hurt and victory. The faces do not change in either (neutral, happy, serious, shocked).
