@@ -225,7 +225,7 @@ def read_chunk(E):
          'if a step has no cause a player can see (a gift with no reason; somebody does a strange thing nobody would do); if it is absurd rather than funny or uncanny; if its interest is an odd place, prop or twist rather than who the people are; if a sentence is clumsy so that a player would read it twice; '
          'or if the effect does not follow plainly from the story (the size and kind of the chip fit what happened). Then, for each event, say whether its four variations are four different incidents (not one incident retold with other props).\n'
          'Answer with JSON lines only: one {"card":"<id> <number>","ok":true or false,"why":"a few words when false"} for every card, in order, and after each event\'s four one {"event":"<id>","distinct":true or false,"why":"a few words when false"}.\n\n' + '\n\n'.join(cards))
-    text, k = gated(RSYS, q, effort='low'); out = {'cards': {}, 'events': {}}
+    text, k = gated(RSYS, q, effort='low', writes=False); out = {'cards': {}, 'events': {}}
     for x in lines(text):
         if 'card' in x: out['cards'][x['card']] = x
         elif 'event' in x: out['events'][x['event']] = x
@@ -238,7 +238,7 @@ def dupes(cat):  # the whole category's general lines at once: which event retel
     q = ('Below are the events of one category of a game\'s event table, one line each: id, triggers, and the general line (the gist and the effect). '
          'Find every event that is the same event as one above it: the same cause and the same kind of incident, only with other props, names or wording. Two events that share a trigger but tell different incidents are fine. '
          'Answer with JSON lines only, one {"id":"<the later id>","of":"<the earlier id>","why":"a few words"} for each, and nothing when there are none.\n\n' + done_list(E))
-    text, k = gated(RSYS, q, effort='low'); return cat, {x['id']: x for x in lines(text) if x.get('id')}
+    text, k = gated(RSYS, q, effort='low', writes=False); return cat, {x['id']: x for x in lines(text) if x.get('id')}
 def problems(cat):
     st = json.load(open(f'{OUT}/stats.json'))['faults']; R = json.load(open(f'{OUT}/reads.json')).get(cat, {'cards': {}, 'events': {}}); P = {}
     for l in open(f'{OUT}/{cat}.jsonl'):

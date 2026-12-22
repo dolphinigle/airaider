@@ -9,7 +9,7 @@ SYS = 'You sort the events of a fantasy mercenary-company game by atmosphere: wh
 E = [e for f in sorted(glob.glob(f'{here}/table/{run}/*.jsonl')) for l in open(f) if l.strip() for e in [json.loads(l)] if str(e['star']) in stars]
 def one(part):
     txt = '\n'.join(f'{e["id"]} | {e["side"]} | {e["general"]} | cards: ' + '; '.join(v['incident'] for v in e['variations']) for e in part)
-    a = ask(SYS, txt, 'low')[0]
+    a = ask(SYS, txt, 'low', writes=False)[0]
     return dict(re.findall(r'^\W*([a-z]+-\d+)\W+(' + '|'.join(KINDS) + r')\b', a, re.M))
 parts = [E[i:i + 90] for i in range(0, len(E), 90)]; T = {}
 with ThreadPoolExecutor(6) as x:
