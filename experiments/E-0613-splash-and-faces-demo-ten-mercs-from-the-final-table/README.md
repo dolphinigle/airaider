@@ -40,3 +40,5 @@ The designer (pt 1971): attitude and quiet are good; none of the five big moveme
 - Page: the "Splash" tab, new five on top, the first five at the bottom.
 
 All six drawn on the first try, 87 to 194 seconds; scenes solid, the background behind the faces clear (code check only, no vision read). Waiting for the designer's look.
+
+**Faces to the viewer (pt 1973).** The designer wants most of them facing the viewer, naming the smith and the cook. Their pose sentence now ends "face turned to the viewer, eyes on the viewer", nothing else changed, and both are redrawn (the earlier pictures: `raw/pics/round2/`). The writer's text asks for about nine in ten, at work too.

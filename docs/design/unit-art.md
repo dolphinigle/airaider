@@ -406,7 +406,7 @@ Each thrall look gets a weight, pieces, a collar or none and, when heavy, a sign
 > 
 > Also ruled (pt 1958):
 > - **Two phases:** the splash and its four faces first; the sprite sheet is designed after that is finished.
-> - **Eyes on the viewer** in general.
+> - **Most face the viewer, eyes on the viewer, at work and in a fight too** (pt 1973: "i think i want MOST of them to face the viewer, e.g., the anvil and the cook"): the body does the action, the face turns to us. About nine in ten; a rare one looks away because of who they are.
 > - **A short pose text:** what the person is doing, no minute details ("short prompts draw better").
 > 
 > - **The mix: about 50% big movement, 40% attitude, 10% quiet** (pt 1966; a guide, from the census of all 1,088 units of Live A Hero, NIKKE and Fate/Grand Order, [E-0611](../../experiments/E-0611-pose-census-of-every-unit-in-live-a-hero-nikke-and-fate-gran/README.md)). About one in four sits, kneels, crouches or lies.

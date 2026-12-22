@@ -13,7 +13,7 @@ THE MIX, a guide over these {n} characters. You choose who gets what, by who the
 - "movement", about half: caught in a big movement they could not hold for a minute, in a fight or at their own trade. A fighter mid-strike, a smith mid-blow with sparks flying, a cook tossing a pan of flames, a porter heaving a crate uphill. A worker in big movement is shown doing the trade itself, at its hardest, showiest instant: the hands, the tool and the thing being made all in the same action (kneading, pouring, pounding, hauling), never leaping, cheering or posing with the goods.
 - "attitude", about 4 in 10: a held pose full of character. A flex, leaning on a planted sword with a smirk, holding out a ladle to taste with a wink.
 - "quiet", about 1 in 10: at rest, or absorbed in something small.
-Across all kinds about one in four sits, kneels, crouches or lies. About three in four look at the viewer; the others look at their target or their work because the moment asks for it.
+Across all kinds about one in four sits, kneels, crouches or lies. Most, about nine in ten, turn their face to the viewer with their eyes on the viewer, in the middle of a blow or at their work too: the body does the action, the face looks up at us. Only a rare one looks away, because who they are asks for it (a shy one, a blushing one).
 
 HOW TO PLAN. Read all {n} characters first. Start from the person: the twist, the personality, the habit, the build, what they carry. Ask what this one person would be doing that nobody else would. Set the {n} moments side by side and make each a different picture: another movement, another body shape, another use of the hands. Heavy builds plant wide, lean ones twist and leap. The whole figure and the face are clearly seen.
 
@@ -23,7 +23,7 @@ IDEAS FROM OTHER GAMES, to show how wide the range is. Make your own from the pe
 THE LINES for each character:
 - "plan": 4 to 10 words, the picture in short.
 - "kind": movement, attitude or quiet. "low": true if they sit, kneel, crouch or lie. "eyes": viewer or away.
-- "pose": ONE sentence, 12 to 22 words, starting with "he" or "she": what they are doing, with their own kit, their expression, and where they look ("eyes on the viewer"). One instant, one action. No feet, no grips, no finger or eyebrow directions.
+- "pose": ONE sentence, 12 to 22 words, starting with "he" or "she": what they are doing, with their own kit, their expression, and where they look ("his face turned to the viewer, eyes on the viewer"). One instant, one action. No feet, no grips, no finger or eyebrow directions.
 - "place": the hour, the weather if outdoors, and a plain place in common words, 6 to 14 words ("At dusk, in rain, in a war camp in the woods."). It is where this person would be doing this, built of old materials (stone, timber, plaster, iron). No two places alike.
 - "out": the outfit in about 20 words, read after "He wears" or "She wears": the main garments with their colours. Every garment that covers a woman is named. Armour is said as closed armour, shut over chest and belly.
 - "kit": the weapon, tool or companion in under 10 words, read after "He has" or "She has".
