@@ -223,10 +223,31 @@ CARDS.update({
     'tz-18': ('The Warlord Came Back', 0, {}, "a fort's open gate", [('the warlord', 'dragonkin', 'man', 'burly', 'in scarred black armour, on one knee, laying a huge axe on the ground, his head up, proud'), ('a merc', 'northerner', 'woman', 'athletic', 'in front of him, her hand still on her sword, staring in disbelief')],
              'awe', 'stormy sunset, wind in the cloaks', 'low, the axe on the ground in front, the warlord behind it'),
 })
+# The Prestige tier-up events, nine tiers up the ladder, a region each (the designer, 2026-12-22: "you are missing the prestige tier up event"): table/ideas/tierups.jsonl.
+CARDS.update({
+    'tk-1': ('Smoke Above the Fort', 0, {}, 'outside the shut gate of a small plain wooden fort among enormous old trees, a thin line of smoke rising behind the wall', [('the elven scout', 'elf', 'woman', 'slender', 'in a green hooded cloak, crouching to set a small red potion bottle on the doorstep, glancing up at the wall, curious')],
+             'curious, quiet', 'misty early morning', 'from the side, her and the bottle in front of the gate'),
+    'tk-2': ('A Story About Us', 0, {}, "the long wooden hall of a northern Jarl, a great fire in the middle, snow outside the door", [('the storyteller', 'northerner', 'woman', 'curvy', 'standing on a table, swinging an imaginary sword, in the middle of a fight story'), ('the Jarl', 'northerner', 'man', 'burly', 'on a carved chair, a fur cloak and a silver circlet, leaning forward, delighted, slapping his knee')],
+             'cosy, lively', 'snowy night, firelight', 'the storyteller in the middle, the Jarl beside her'),
+    'tk-3': ('Waved Over to Eat', 0, {}, 'the quay of a tropical harbour city, a long table under palm-leaf shade with grilled fish and fruit', [('a harbour woman', 'southerner', 'woman', 'thick', 'laughing, waving toward us with one arm, a big plate of grilled fish in the other hand'), ('a merc', 'northerner', 'man', 'muscular', 'already sitting down at the table, mouth full, happy'), ('a fisherman', 'southerner', 'man', 'athletic', 'pushing along the bench to make room, grinning')],
+             'friendly', 'sunny noon, bright blue water', 'from the front, as if we are being waved over'),
+    'tk-4': ('Guarding the River Crossing', 0, {}, 'a shallow river crossing on a wide plain, heavy orc wagons rolling through the water behind', [('a merc', 'westerner', 'woman', 'athletic', 'standing guard in the shallow water, sword drawn, calm, watching the far bank'), ('the Warchief', 'orc', 'man', 'burly', 'huge, in furs and iron, riding past on a great war boar, giving her a nod of respect')],
+             'steadfast', 'dusty golden evening', 'low, the guard in front, the Warchief beside her'),
+    'tk-5': ('Cheered to the Castle', 0, {}, 'a road between green fields leading up to a royal castle, flower petals in the air, small flags along the fence', [('a merc captain', 'dragonkin', 'man', 'muscular', 'riding at the front on a black horse, one hand raised, proud and a little shy'), ('a farmer', 'westerner', 'woman', 'curvy', 'reaching up to give him flowers, cheering'), ('a townsman', 'westerner', 'man', 'chubby', 'waving his hat in the air, shouting with joy')],
+             'jubilant', 'bright spring midday', 'from the front, the horse coming toward us between the cheering people'),
+    'tk-6': ('Seated by the Empress', 0, {}, 'a vast red and gold palace hall, a low banquet table set with lacquer and porcelain', [('the Empress', 'easterner', 'woman', 'slender', 'on a raised seat in splendid gold and red robes and many hairpins, holding her open hand out to the seat beside her'), ('a merc captain', 'orc', 'woman', 'athletic', 'in polished but worn armour, bowing, honoured and nervous'), ('a great lord', 'easterner', 'man', 'lean', 'in rich silk at the table, staring at the orc woman in astonishment')],
+             'stately', 'evening, hundreds of lanterns', 'wide, the Empress high in the middle'),
+    'tk-7': ('Across the Desert to See Us', 0, {}, 'a market of coloured awnings at a desert oasis, a camel resting behind', [('a merc', 'elf', 'man', 'athletic', 'trying to eat at a small table, a spoon halfway to his mouth, embarrassed'), ('a traveller', 'southerner', 'woman', 'voluptuous', 'dusty from the desert, leaning in to look at him, hands on her cheeks, starstruck'), ('the Bazaar Master', 'catfolk', 'woman', 'curvy', 'in silk and gold jewelry, standing behind them, counting coins with a very pleased smile')],
+             'bustling, funny', 'hot late afternoon, warm light through the awnings', 'close round the small table'),
+    'tk-8': ('Leading the Great Hunt', 0, {}, 'a deep snowy forest of giant dark pines, huge grey wolves running alongside', [('a merc captain', 'southerner', 'woman', 'muscular', 'riding at the very front, spear raised, a wolf-fur cloak flying behind her, fierce and proud'), ('the Chieftain', 'wolfkin', 'man', 'burly', 'riding just behind her, old scars, a bone necklace, howling')],
+             'solemn, wild', 'blue winter dusk, torchlight', 'low, the riders and wolves charging toward us'),
+    'tk-9': ('The Ruler Stood Up', 0, {}, 'a colossal golden throne hall inside a mountain, hills of treasure on both sides, light falling from an opening far above', [('the ruler', 'dragonkin', 'woman', 'voluptuous', 'in splendid red and gold robes and a crown, risen from her enormous throne, one hand on her heart, deeply respectful'), ('a merc captain', 'northerner', 'man', 'muscular', 'in worn armour and a travel cloak, standing before the steps, seen from behind, head high')],
+             'triumphant, awe', 'a single great beam of golden light', 'wide and low, the ruler standing high in the middle'),
+})
 def card(k):
     ev, n, names, place, ppl, mood, hour, view = CARDS[k]; 
-    if k.startswith(('tx', 'ty', 'tz')):
-        v = next(e for e in map(json.loads, open(here + '/table/ideas/' + {'x': 'pairs', 'y': 'mixed', 'z': 'families'}[k[1]] + '.jsonl')) if e['title'] == ev)
+    if k.startswith(('tx', 'ty', 'tz', 'tk')):
+        v = next(e for e in map(json.loads, open(here + '/table/ideas/' + {'x': 'pairs', 'y': 'mixed', 'z': 'families', 'k': 'tierups'}[k[1]] + '.jsonl')) if e['title'] == ev)
         return dict(title=v['title'], text=v['text'], names=names, roles={}, people=ppl, mood=mood, hour=hour, view=view, place=place, ev=v)
     run = 'person' if k.startswith('tw') else 'slice' if k.startswith('tv') else 'six' if k.startswith('tu') else 'full' if k.startswith(('tq', 'tr', 'ts')) else 'pilot2'
     e = next(json.loads(l) for l in open(f'{here}/table/{run}/{ev.split("-")[0]}.jsonl') if json.loads(l)['id'] == ev); v = e['variations'][n - 1]
