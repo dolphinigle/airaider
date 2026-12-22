@@ -91,6 +91,6 @@ def run(name, passes=3):
         if not F or p == passes: break
         for m in mend(L, F, S, name):
             if m.get('n') in F: E[m['n']] = {k: m.get(k, E[m['n']].get(k)) for k in KEYS}
-    out = [{**{k: v[1].get(k) for k in KEYS}, **{k: W[n][k] for k in ('kind', 'cat', 'row')}, 'news': W[n]['seed'] if W[n]['kind'] == 'small' else '', 'read': [v[2].get(k) for k in ('clear', 'sense', 'fun')], 'left': v[3]} for n, v in sorted(best.items())]
+    out = [{**{k: v[1].get(k) for k in KEYS}, **{k: W[n].get(k, '') for k in ('kind', 'cat', 'row', 'pick', 'own')}, 'news': W[n]['seed'] if W[n]['kind'] == 'small' else '', 'read': [v[2].get(k) for k in ('clear', 'sense', 'fun')], 'left': v[3]} for n, v in sorted(best.items())]
     open(f'{D}{name}.jsonl', 'w').write(''.join(json.dumps(e, ensure_ascii=False) + '\n' for e in out)); open(f'{D}{name}-log.jsonl', 'w').write(''.join(json.dumps(e, ensure_ascii=False) + '\n' for e in log)); print(len(out), 'kept,', sum(bool(e['left']) for e in out), 'with a fault left')
 if __name__ == '__main__': run(sys.argv[1], int(sys.argv[2]) if len(sys.argv) > 2 else 2)

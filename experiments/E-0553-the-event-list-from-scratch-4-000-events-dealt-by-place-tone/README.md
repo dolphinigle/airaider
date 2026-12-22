@@ -100,7 +100,16 @@ The designer: "just draft the list of alle vents from scratch again, and make th
   - The effect is as small as the star: "Two Spies in One Tree" is 1★ and costs the whole company work.
   - Name the game's own facts in the seed (what the step of a building is called, what the faction's paper does); every weak card came from a thin seed.
 
-**DO THIS NEXT, after the compact (point 2027): THE PILOT OF 100 EVENTS x 4 VARIANTS = 400 CARDS, TEN OF THEM DRAWN AT RANDOM.** The designer has said yes to it; start at once.
+**NOW (point 2029): THE THIRD PILOT OF 100 is on the page and waits for the designer's word. The four variants are POSTPONED (the designer: "pilot the 100 again then, the variant is postponed").**
+- **Why:** the dealer gave every seed its star before there was a story, so "Bought Through Us" (a plain sale) was a 5★. Now prompts.md has "What the stars mean" (every writer gets it, `guide.py` enforces it), the writer gives the star after the idea, and a star is dealt only where the game or the list fixes it (`given()` in `full_deal.py`: a building's days, a one-star row, "4★ or 5★" for the rare ones, the big events, the small news).
+- **Two blind readers** give each drawn story a star without seeing the writer's (`sizes()`, `restar()` in `full_check.py`); the middle of the three counts. They agree with each other almost always. `restar.py` gave the first two pilots' drawn events their stars again: 33 of 94 changed.
+- **Small news rarities follow the agreed list now** (the rare ones, a good's tier, "the unit's own"); some had been random.
+- **Run:** `full_deal.py 3 three two`, `full.py three` (7 min, 49k tokens), `full_check.py three 2` (raw: 15 of 98 faulty, no retold story; 1 left), `three_fix.py [read]` (my mends), `art_pass.py three 10 2029` (Opus writes the art rows of ten random events), `table_pics.py te`, `draw.sh`.
+- **Result:** the 47 drawn came out 24 / 12 / 6 / 3 / 2 at 1★ to 5★, which is the 50 / 25 / 12 / 6 / 3 aim without any quota. Readers: clear 99, sense 96, fun 72 of 100.
+- **After the designer's OK:** ask whether the variants come next (the plan below) or the full writing.
+
+
+**POSTPONED (point 2029), the plan of point 2027: THE PILOT OF 100 EVENTS x 4 VARIANTS = 400 CARDS, TEN OF THEM DRAWN AT RANDOM.**
 1. Read the writing guide whole (`python3 -c "import guide; print(guide.text())"`).
 2. **What an event and a variant are:** an event is one cause, one star and side, one effect and one general line (6-18 words, true of all four); its four variants are four different incidents of that cause and effect, never one scene with other props or genders, each with its own title, text, concept and sprites. The card of the pilots so far is ONE variant. Who is in each: nobody named = men / women / mixed / mixed; {A} = man / woman / man / woman; {A} and {B} = man+man / woman+woman / man+woman / woman+man (events.md Part 2, "Phase 1 in detail" and the four versions).
 3. **The deal:** 100 events, new ones, from every kind that has four variants: the 11 drawn categories and the seven big ones (something is brewing, a building opens, the Embassy opens, raiders are coming, the raid hit us, a faction comes to collect, an escape). The kinds with ONE card an event by the agreed list (fame, a faction's first times, a conflict's start and end, a faction may raid us, the eight small news groups) get one or two each ON TOP, so that the pilot still spans all 31 categories (point 2016).
