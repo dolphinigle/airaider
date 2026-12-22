@@ -5,7 +5,7 @@ date: 2026-12-22
 status: done
 type: lab
 question: What do the week's paper and the quest board (selection and assignment) look like as the finished game's screens, painted as concept art?
-verdict: works: the paper (three weeks and the story popup), quest selection (full and early) and assignment accepted (pt 2033); finals pts 2038-2040 in docs/img/concept-art/screens/
+verdict: works: the paper (three weeks and the story popup), quest selection (full, early, complications) and assignment accepted (pt 2033); finals pts 2038-2049 in docs/img/concept-art/screens/
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -118,6 +118,10 @@ Finals, second pass (2026-12-22/23, pts 2039, 2040; the six accepted with these 
 - **FQE, the early board:** Week 2, three quests (Robbers' Woods, Wolf Den, Old Barrow) in one row of the same grid, the board's planks bare below, three points on the map, the pointer on Old Barrow's Thorns icon with its tooltip ("Thorns" / "Foes hurt whoever hits them.", v5's words). One reader; its fixes (only this board's papers and badges, no timer chip) folded in. First try; Haiku: every label right, no extra print, no crosses.
 - **FQBg, FASg, mods as icons:** edits (`FQBm`, `FASm`) turned the "Thorns", "Regenerating" and "Elite" chips into round icons (a thorny stem on red, a leaf on green, a crown on purple), merged at the chips. Off: Ember Lair's crown icon sits close to its heart's "70%".
 - **FPAg, FPBg, FPEg, the masthead:** edits (`FPAn`, `FPBn`, `FPEn`) set "The Grey Lanterns Paper" and replaced the brass plaque with the edition line printed on the paper ("EDITION" over "WEEK 14"), merged across the masthead band (FPB's merge reached the band's bottom and right edge to drop the old plaque's last pixels). The rule breaks for the edition text, as on an old paper.
+
+Finals, third pass (2026-12-23, pts 2047, 2049):
+- **FPAh, FPBh, FPEh, the season:** edits (`FPAs`, `FPBs`, `FPEs`) put a round painted emblem in a brass ring (a blazing oak shedding leaves) and "AUTUMN" at the masthead's left, merged across the masthead band. A first, smaller version (an ink leaf) was stopped when the designer asked for something more visual.
+- **FQC, a week of complications:** `make-complex.py` from FQB's prompt, six quests in Week 18 showing what v5 already has: conditions (Blizzard, Dread Fog, Favourable Omens, Blood Moon) as a badge on the picture's bottom-left with their effects, a faction's weird mod as a gold-ringed request icon with its tooltip ("Needs an elf", v5's numbers from `weirdText`), favour gained and lost in the rewards, and a conflict quest with the other side's emblem on a red ribbon. One reader (its fixes: no "x4" glyph, a palisade with no crossbeams, the plus in a favour count allowed); first try. Haiku: every label right, no crosses, everyone adult. Off: Moonwell Grove has a stray badge on its picture's corner; Ember Lair's crown reward has no count.
 
 ## Verdict
 
