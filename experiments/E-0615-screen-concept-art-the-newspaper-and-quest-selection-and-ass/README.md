@@ -31,6 +31,15 @@ Round 1 (2026-12-22): the readers' 44 fixes (`fix-r1.py`: cross-proofing (plank 
 - **Off from the prompt:** the briefing's skeleton knight is a third skeleton with a spear, barely taller and not glowing; the orc holds a club, not an axe; the healer's head covering reads as a shawl (not a nun's veil).
 - On the Quest concept art page as the tab "Screens, round 1" (https://claude.ai/artifact/5Wi1xdTFkGcrPEXomZgMrp), for the designer's look.
 
+Round 2 (2026-12-22, pt 1984): several layouts each, `make-r2.py` (the readers' fixes folded in: geometry checked on 1672x941, cross-proofing, threat cards with no level or stars). Eleven drawn first try:
+- **The paper, four:** A split front page (picture left, words right), B picture first (full height, sidebar), C classic broadsheet (three columns), D a busy week (stories sized by stars). The event picture's people are not the mercs; the mercs it touched are faces beside it (Haiku: none matches a painted person, except D's wolves merc, redrawn as a huntress).
+- **Quest selection, four, seven cards** (the War Room's five and two threats): A posters in a row over the map, B cards pinned on the map with a detail panel, C a list with the picked quest large, D the war table.
+- **Assignment, three, about forty mercs:** A the stage over a face grid with filters, B the stage beside a list sorted by fit, C suggested squads and the company grouped by the room they work in.
+- **The 3:2 picture:** the model drew the paper's picture frames at 1.87 (A), 1.37 (B), 1.69 (C), 1.97 and 2.10 (D's small ones), and only D's lead near 1.51. `fit32.py` trims each to a true 3:2 inside its frame (snapping to the frame's ink border); `fills.py` fills what that frees with page parts: a column of text strokes beside A's picture, C's twelve-week calendar row above B's. A bare gap read as unfinished to Haiku; the fills read as part of the page.
+- **Fixed after drawing:** the scarred merc's scar read as an X in B, C, D: an edit made it a single line (A, B, D) or removed it (C), blended in at the portrait (`softbox.py`). A hooded bandit on board A's first poster read as a teen: an edit gave him a stubbled jaw and a heavy build. All checked on zoomed Haiku reads.
+- **Off from the prompts, left as drawn:** the grid printed made-up levels (Lv 51-58, the game's soft cap is 20); the list and groups print invented scores and room names; roster faces repeat across the three; board labels all spelled right.
+- On the page as the tab "Screens, round 2", for the designer's picks.
+
 ## Verdict
 
 What we now believe, in a sentence or two. What it changes, and any decision it proposes.
