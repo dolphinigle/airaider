@@ -51,6 +51,8 @@ Page: the "Wolfkin splash" tab of claude.ai/artifact/EJSAbCG9azD3oMp97vBnQM (E-0
 
 **Clothes.** A Haiku read of the shrine keeper found a bare chest and bare thighs on a man the table covers from neck to ankles. The prompt said "sculpted abs" and had lost "falling to the ankles". Fixed for the 32 men in plain covering clothes (30, as two officers wear open jackets on purpose); bow-3's robe also got its length back. The same Haiku called the solid-painted background "clear", so its word on transparency was thrown out.
 
-Prompts as sent: `prompts-1/` (the first 20), `prompts-2/` (the 8 redraws, `raw/picsb/`), `prompts/` (as they would go now).
+**The zweihander fencer** (two-handed-graceful-3): drawn as the table said, so the outfit itself was rewritten, in the E-0564 row and here (skintight to body-hugging; the first new colours sat 24 from two-handed-graceful-2, now none under 35), and he was redrawn.
+
+Prompts as sent: `prompts-1/` (the first 20), `prompts-2/` (the 9 redraws, `raw/picsb/`), `prompts/` (as they would go now).
 
 Waiting for the designer's look; no other table before it.
