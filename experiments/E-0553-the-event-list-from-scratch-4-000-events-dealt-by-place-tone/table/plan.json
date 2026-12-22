@@ -2245,7 +2245,7 @@
    "total": 360,
    "versions": 0,
    "texts": 0,
-   "star": "1★ to 4★ by difficulty",
+   "star": "1★",
    "ideas": [
     "The war camp in the woods: our squad went in before sunrise, while the camp was still asleep. They came out on the other side with the whole forest awake behind them.",
     "The river crossing: our squad had to fight for every step of the ford, up to the waist in cold water."
@@ -2381,6 +2381,95 @@
     "Rogue soldiers: the squad rides home on the soldiers' own horses, with their banner on the saddle."
    ],
    "note": ""
+  },
+  {
+   "cat": "Side quests done",
+   "what": "A merc or a thrall comes home from a loan, by the skill they were asked for",
+   "names": [
+    "Melee",
+    "Ranged",
+    "Magic",
+    "Spirit",
+    "Nature",
+    "Athletics",
+    "Cooking",
+    "Crafting",
+    "Tailoring",
+    "Mining",
+    "Artistry",
+    "Negotiation",
+    "Leadership",
+    "Intimidation",
+    "Lore",
+    "Smithing",
+    "Roguery",
+    "Animal Handling",
+    "Doctor",
+    "Alchemy",
+    "Survival"
+   ],
+   "unit": "skills",
+   "count": 21,
+   "each": 2,
+   "total": 42,
+   "versions": 2,
+   "texts": 84,
+   "star": "2★",
+   "ideas": [
+    "Cooking: {A} cooked for a wedding all week, and comes home with a whole ham as thanks.",
+    "Doctor: {A} spent the week in a village where half the people had a fever. Every one of them is up again."
+   ],
+   "note": ""
+  },
+  {
+   "cat": "Side quests done",
+   "what": "We deliver the goods somebody needed, by who made them",
+   "names": [
+    "Farm",
+    "Pasture",
+    "Hunter's Lodge",
+    "Work Yard",
+    "Mine",
+    "Workshop",
+    "Tailor",
+    "Smithy",
+    "Alchemy Lab",
+    "Apothecary",
+    "Kitchen",
+    "Brewery",
+    "Shrine",
+    "Mage Tower",
+    "Scriptorium",
+    "Atelier"
+   ],
+   "unit": "workplaces",
+   "count": 16,
+   "each": 2,
+   "total": 32,
+   "versions": 1,
+   "texts": 32,
+   "star": "2★",
+   "ideas": [
+    "Smithy: the buyer opens every crate, counts everything twice, finds nothing wrong, and pays.",
+    "Brewery: our barrels go down into the cellar of a new tavern, and the owner opens the first one before we have left."
+   ],
+   "note": "The game names the buyer and the goods."
+  },
+  {
+   "cat": "Side quests done",
+   "what": "A captive is handed over to a buyer",
+   "names": null,
+   "unit": "",
+   "count": 1,
+   "each": 10,
+   "total": 10,
+   "versions": 2,
+   "texts": 20,
+   "star": "the captive's own",
+   "ideas": [
+    "The buyer walks round {A} once, asks the guard two questions, and counts out the gold on the table."
+   ],
+   "note": "Only for a side quest. A plain sale stays out of the paper."
   },
   {
    "cat": "Our name and the factions",

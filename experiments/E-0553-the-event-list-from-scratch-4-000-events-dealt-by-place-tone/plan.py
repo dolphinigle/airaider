@@ -133,7 +133,6 @@ if __name__ == '__main__':
     sm = f'''<section id=small><h2>{N3} <em>{n3}</em></h2><p>When one of these things happens, the paper prints a small line about it. A click opens its picture and text. They have no effect and give nothing: they are only there to be read.</p>
 <p><b>Every one has a rarity, and the paper puts the rarest on top.</b></p>
 <p>If a kind has several variations, the player sees all of them before any comes twice. A variation has one picture. It has two when it names one unit (a man and a woman) and four when it names two.</p>{sm}
-<h3 class=g><span>Side quests: waiting for you to explain</span></h3><table class=stack><tbody>''' + ''.join(f'<tr><td class=pl><b>{h(a)}</b></td><td>{h(b)}</td></tr>' for a, b in SM.SIDE) + f'''</tbody></table>
 <h3 class=g><span>Samples you have already seen, now part of the small news</span></h3>{cards(SM.SHOWN)}
 <h3 class=g><span>What stays a plain line, with no picture</span></h3><table class=stack><tbody>''' + ''.join(f'<tr><td class=pl><b>{h(a)}</b></td><td>{h(b)}</td></tr>' for a, b in SM.PLAIN) + '</tbody></table></section>'
     bars = f'<a href="#small"><span>{N3}</span><i style="width:{n3 / top * 100:.1f}%"></i><b>{n3}</b></a>' + ''.join(f'<a href="#{key(i)}"><span>{h(c)}</span><i style="width:{n / top * 100:.1f}%"></i><b>{n}</b></a>' for i, (c, n) in enumerate([*W.items(), (F, n2)]) )
