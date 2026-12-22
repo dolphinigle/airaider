@@ -61,7 +61,7 @@ const CLIPS=/*CLIPS*/[];
 const COMBAT={
 'swing-blade':['Sword or dagger: swing','Cuts through the air',-20],'hit-blade':['Sword or dagger: landing','New. Today there is none',-13],
 'swing-haft':['Axe, hammer or staff: swing','Heavier and slower',-19],'hit-haft':['Axe, hammer or staff: landing','New',-12],
-'swing-point':['Spear: thrust','',-20],'hit-point':['Spear: landing','New',-13],
+'swing-point':['Spear: thrust','Longer and lighter',-20],'hit-point':['Spear: landing','New',-13],
 'swing-unarmed':['Fists: swing','',-21],'hit-unarmed':['Fists: landing','New',-13],
 'swing-natural':['Teeth and claws: lunge','Beasts and natural weapons',-19],'hit-natural':['Teeth and claws: landing','New',-13],
 'swing-flexible':['Whip: swing','',-20],'hit-flexible':['Whip: landing','New',-13],
@@ -119,7 +119,7 @@ function blow(w,t,s,proposed){
 by['shot-now']={Now:by['swing-bow'].Now};by['swing-light-now']={Now:by['swing-blade'].Now};by['swing-heavy-now']={Now:by['swing-haft'].Now};
 const TONE={Swing:'#f3b6c0',Shot:'#f3b6c0',Bow:'#f3b6c0',Cast:'#f3b6c0','What is struck':'#fff','Force':'#c98a96'};
 function draw(id,list){
-  const span=1.5,w=520,h=44,x0=0,sv=$(id);sv.setAttribute('viewBox',`0 0 ${w} ${4*h}`);
+  const span=1.5,h=44,x0=0,sv=$(id),w=Math.max(240,sv.clientWidth);sv.setAttribute('viewBox',`0 0 ${w} ${4*h}`);
   sv.innerHTML=[0,1,2,3].map(i=>{const l=list[i];if(!l)return'';const x=x0+l.t/span*w,mid=i*h+30,e=l.c.env,n=e.length,dx=.02/span*w,m=Math.max(...e);
     const top=e.map((v,j)=>`${(x+j*dx).toFixed(1)},${(mid-Math.max(1,v/m*13)).toFixed(1)}`),bot=e.map((v,j)=>`${(x+j*dx).toFixed(1)},${(mid+Math.max(1,v/m*13)).toFixed(1)}`).reverse();
     return `<polygon points="${top.concat(bot).join(' ')}" fill="${TONE[l.label]||'#ffd84d'}"/><text x="${Math.min(x,w-150)}" y="${i*h+13}">${l.label}</text>`}).join('');
@@ -128,6 +128,7 @@ function show(){
   for(const [id,list,k] of [['weapons',W,'w'],['targets',T,'t'],['sizes',S,'s']])$(id).innerHTML=list.map(([v,l])=>`<button type="button" data-k="${k}" data-v="${v}" aria-pressed="${sel[k]===v}">${l}</button>`).join('');
   lanes();
 }
+addEventListener('resize',()=>lanes());
 function lanes(){draw('snow',blow(sel.w,sel.t,sel.s,false));draw('snew',blow(sel.w,sel.t,sel.s,true))}
 function rows(id,set){
   $(id).innerHTML=Object.entries(set).map(([s,[t,d]])=>`<div class="row"><div><h3>${t}</h3>${d?`<p>${d}</p>`:''}</div><div class="chips" role="group" aria-label="${t}">${letters(s).map(l=>`<button type="button" data-s="${s}" data-l="${l}" aria-pressed="${pick[s]===l}"><b>${l==='Now'?'Today':l}</b>${l==='Now'?'':by[s][l].note}</button>`).join('')}<button type="button" class="no" data-s="${s}" data-l="None" aria-pressed="${pick[s]==='None'}">None fits</button></div></div>`).join('');

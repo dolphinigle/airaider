@@ -16,5 +16,5 @@ console.log(await p.evaluate(async () => {
     const x = (await c.startRendering()).getChannelData(0); let m = 0, pk = 0; for (let i = 0; i + 4410 < x.length; i += 1000) { let q = 0; for (let j = 0; j < 4410; j++) { q += x[i + j] ** 2; pk = Math.max(pk, Math.abs(x[i + j])); } m = Math.max(m, q / 4410); } return (10 * Math.log10(m)).toFixed(1) + ' (peak ' + pk.toFixed(2) + ')'; };
   for (const [w, name] of B.W) r.push(name.padEnd(16) + await loud(B.blow(w, 'flesh', 'medium', false)) + ' / ' + await loud(B.blow(w, 'flesh', 'medium', true)));
   return r.join('\n'); }));
-for (const w of [1200, 700, 390]) { await p.setViewportSize({ width: w, height: 950 }); console.log(w, 'px, sideways overflow:', await p.evaluate(() => document.documentElement.scrollWidth - innerWidth)); await p.screenshot({ path: `${here}/raw/shot-${w}.png`, fullPage: w !== 1200 }); }
+for (const w of [1200, 700, 390]) { await p.setViewportSize({ width: w, height: 950 }); console.log(w, 'px, sideways overflow:', await p.evaluate(() => document.documentElement.scrollWidth - innerWidth)); await p.waitForTimeout(100); await p.locator('.lanes').screenshot({ path: `${here}/raw/lanes-${w}.png` }); }
 console.log('picks box:', (await p.inputValue('#out')).split('\n').slice(0, 3).join(' | ')); console.log('errors:', errs.length ? errs : 'none'); await b.close();

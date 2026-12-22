@@ -25,6 +25,8 @@ D-1103 point 1955: free sounds only, the libraries already on disk; v5's sound "
 
 Rerun: `python3 cut.py && node check.mjs`.
 
+Page: https://claude.ai/artifact/BZM3yjjbYj4iYPnfb9bYpR (slug `557f8b58-b8c4-4c21-8948-e8159986e12a`).
+
 ## Result
 
 Faults found in v5 on the way:
