@@ -358,23 +358,41 @@ No picture is looked at in this phase. The bulk's pictures (phase 3) are never c
 
 Claude's numbers, asked for by the designer: "whats your propose fraction of event atmosphere / types? ... how many events to make for each star, whats the distribution you aim". They replace the older targets in "How many events" once accepted.
 
-**Atmosphere** is what a player feels reading the event; each event has one main one. The higher the star, the less homely.
+**Atmosphere** is what a player feels reading the event; each event has one main one. The first draft had ten made-up moods; the designer: "its missing so many atmosphere, like cool, etc. can you get a good resource for this?" So the list is built from:
+- the [NoveList Guide to Story Elements](https://about.ebsco.com/sites/g/files/nabnos191/files/acquiadam-assets/NoveList-Guide-to-Story-Elements.pdf), the moods librarians tag stories with (capitalised in "Drawn from"; left out: nonfiction terms, and those our rules exclude, like Gross, Gruesome and Explicit);
+- the [27 emotions](https://news.berkeley.edu/2017/09/06/27-emotions/) of the Berkeley study (lower case);
+- our own twelve tones (point 1651): funny, warm, proud, cool, tense, eerie, menacing, fierce, strange, tender, rowdy, hopeful.
 
-| Atmosphere | What it is | 1★ | 2★ | 3★ | 4★ | 5★ | Events | Kept 2-5★ now | 2-5★ aim |
-|---|---|---|---|---|---|---|---|---|---|
-| Cosy | rest, food, kindness, friendship | 24% | 11% | 7% | 5% | 3% | 646 | 7% | 8% |
-| Funny | mishaps, teasing, silly habits | 24% | 24% | 14% | 9% | 5% | 827 | 27% | 17% |
-| Lively | songs, games, contests, feasts | 15% | 11% | 9% | 7% | 7% | 490 | 7% | 10% |
-| Calm | a view, a memory, an hour alone | 14% | 8% | 4% | 3% | 2% | 393 | 4% | 6% |
-| Proud | good work, a win, a reward | 8% | 13% | 19% | 20% | 22% | 489 | 23% | 16% |
-| Romance | love, flirting, jealousy, weddings | 6% | 6% | 6% | 5% | 4% | 233 | 2% | 6% |
-| Wonder | magic, omens, the strange | 4% | 4% | 7% | 10% | 11% | 207 | 4% | 6% |
-| Sad | loss, quarrels, regret | 3% | 6% | 9% | 9% | 10% | 212 | 5% | 8% |
-| Tense | danger, fights, theft, storms | 0% | 11% | 18% | 22% | 25% | 316 | 16% | 16% |
-| Dark | cruelty, fear, punishment | 2% | 6% | 7% | 10% | 11% | 187 | 5% | 7% |
-| All |  | 100% | 100% | 100% | 100% | 100% | 4,000 |  |  |
+The 24 atmospheres and the aims are Claude's. They live in E-0553 `mix.py`.
 
-"Kept 2-5★ now" is the 1,018 finished 2-5★ events, tagged by Opus at low effort (`atmosphere.py`). They are too funny and too proud, and short of romance, calm, lively, sad and wonder, so the 982 2-5★ events still to write lean that way.
+| Family | Atmosphere | What it feels like | 1★ | 2★ | 3★ | 4★ | 5★ | Events | Drawn from | 2-5★ kept / aim |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Warm | Cosy | homely comfort: food, warmth, rest, company | 14% | 5% | 2% | 2% | 0% | 346 | Homespun, Feel-good | 34 / 66 |
+| Warm | Tender | kindness that touches you | 7% | 5% | 4% | 4% | 3% | 228 | Heartwarming, Moving | 43 / 88 |
+| Warm | Cute | sweet and adorable | 8% | 4% | 2% | 1% | 0% | 213 | Sweet | 5 / 53 |
+| Warm | Hopeful | things are looking up; relief | 4% | 4% | 4% | 4% | 4% | 160 | Hopeful, Upbeat; relief | 46 / 80 |
+| Fun | Funny | laugh out loud: mishaps, silliness | 13% | 11% | 6% | 3% | 2% | 413 | Funny, Silly; awkwardness | 141 / 153 |
+| Fun | Wry | dry wit, irony, a smirk | 6% | 10% | 9% | 4% | 2% | 281 | Sardonic, Darkly humorous | 151 / 161 |
+| Fun | Rowdy | loud high spirits: songs, contests, feasts | 7% | 5% | 4% | 4% | 2% | 226 | Noisy; joy; ours (rowdy) | 38 / 86 |
+| Fun | Whimsical | odd, playful, charming | 5% | 4% | 3% | 2% | 1% | 163 | Whimsical, Offbeat | 29 / 63 |
+| Quiet | Calm | peaceful, unhurried | 8% | 3% | 1% | 1% | 1% | 200 | Quiet; calmness | 24 / 40 |
+| Quiet | Nostalgic | memories, home, the past | 4% | 2% | 2% | 1% | 1% | 115 | Nostalgic, Reflective | 16 / 35 |
+| Quiet | Beautiful | a sight that stops you: sky, snow, light | 6% | 3% | 3% | 3% | 3% | 180 | Atmospheric; aesthetic appreciation | 2 / 60 |
+| Heat | Romantic | love and courting | 4% | 4% | 4% | 3% | 3% | 155 | Romantic | 10 / 75 |
+| Heat | Hot | sexy, flirty, charged; safe for work | 4% | 5% | 5% | 4% | 4% | 175 | Steamy, Mildly sensuous (kept safe for work) | 9 / 95 |
+| Heat | Juicy | gossip, scandal, jealousy, drama | 2% | 4% | 4% | 3% | 2% | 113 | Gossipy, High-drama | 42 / 73 |
+| Glory | Cool | badass: skill, style, swagger | 3% | 7% | 9% | 11% | 12% | 232 | ours (cool); admiration | 103 / 172 |
+| Glory | Proud | good work rewarded, honour earned | 3% | 6% | 6% | 8% | 8% | 190 | ours (proud); satisfaction | 81 / 130 |
+| Glory | Epic | huge, larger than life, awe | 0% | 1% | 5% | 11% | 17% | 102 | Dramatic; awe | 19 / 102 |
+| Danger | Tense | suspense: will it go wrong? | 0% | 4% | 6% | 6% | 7% | 102 | Suspenseful; anxiety | 53 / 102 |
+| Danger | Fierce | fights, rage, raw action | 0% | 4% | 6% | 7% | 7% | 105 | ours (fierce); anger, excitement | 32 / 105 |
+| Danger | Menacing | a threat, dread, intimidation | 0% | 2% | 4% | 5% | 7% | 69 | Menacing; fear | 32 / 69 |
+| Strange | Mysterious | secrets, magic, the unexplained | 1% | 2% | 3% | 4% | 5% | 77 | Mystical; interest, entrancement | 34 / 57 |
+| Strange | Eerie | creepy, haunting | 0% | 1% | 2% | 3% | 3% | 35 | Creepy, Haunting | 6 / 35 |
+| Dark | Bittersweet | sad, wistful, loss with some beauty | 1% | 2% | 3% | 3% | 3% | 70 | Bittersweet, Melancholy, Sad | 25 / 50 |
+| Dark | Grim | harsh, cruel, bleak | 0% | 2% | 3% | 3% | 3% | 50 | Bleak, Disturbing | 43 / 50 |
+
+The last column counts the 1,018 finished 2-5★ events, tagged by Opus at low effort (`atmosphere.py`), against the 2,000 wanted. Almost none are beautiful, cute, hot, romantic or eerie, and wry is nearly full, so the 982 still to write lean that way.
 
 **What sets it off,** in events:
 
@@ -401,7 +419,7 @@ Claude's numbers, asked for by the designer: "whats your propose fraction of eve
 - **Who is in it:** about half one named person, a quarter two, a quarter nobody named.
 - **Triggers:** about one event in five has none, and at most one in ten has three.
 
-**How the mix is kept.** An atmosphere is never dealt to an event, since dealt tones bent the stories (point 1742). The writer sees the aims and the count so far for the star, and picks stories that lean to what is short. A low-effort reader tags each event after it is written, and code counts. An atmosphere may end up to 4 points off its aim.
+**How the mix is kept.** An atmosphere is never dealt to an event, since dealt tones bent the stories (point 1742). The writer sees the aims and the count so far for the star, and picks stories that lean to what is short. A low-effort reader tags each event after it is written, and code counts. An atmosphere may end up to 2 points off its aim.
 
 **The variety checks,** by category while writing and over the whole table at the end: atmosphere, side, cast, triggers and effects against these aims; repeated ideas within a category; four different incidents in each event; repeated titles, title words, story words and openings.
 

@@ -3,9 +3,8 @@ import json, glob, sys, os, re, collections as C
 from concurrent.futures import ThreadPoolExecutor
 from llm import ask
 here = os.path.dirname(os.path.abspath(__file__)); run, stars = sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else '12345'
-KINDS = {'cosy': 'warm and homely: rest, food, kindness, friendship', 'funny': 'comic or wry: mishaps, teasing, silly habits', 'lively': 'high spirits: songs, games, contests, feasts, crowds', 'calm': 'quiet or wistful: a view, a memory, homesickness, an hour alone',
-         'proud': 'success and honour: good work, a win, a reward, glory', 'romance': 'love, flirting, jealousy, weddings', 'sad': 'loss, quarrels, hurt feelings, regret', 'tense': 'danger, fights, theft, threats, storms, urgent trouble',
-         'dark': 'cruelty, fear, punishment, grim hardship', 'wonder': 'magic, omens, the strange or uncanny'}
+from mix import MIX
+KINDS = {k: v[1] for k, v in MIX.items()}
 SYS = 'You sort the events of a fantasy mercenary-company game by atmosphere: what a player feels reading the event. Choose the ONE that fits its cards best:\n' + '\n'.join(f'- {k}: {v}' for k, v in KINDS.items()) + '\nAnswer one line an event and nothing else: id atmosphere'
 E = [e for f in sorted(glob.glob(f'{here}/table/{run}/*.jsonl')) for l in open(f) if l.strip() for e in [json.loads(l)] if str(e['star']) in stars]
 def one(part):
