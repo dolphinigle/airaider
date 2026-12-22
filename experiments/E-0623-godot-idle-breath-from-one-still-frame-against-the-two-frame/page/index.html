@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Idle from one picture</title>
+<meta name="claude:search" content="A comparison page of looping videos of five game characters standing idle: two drawn frames swapped, a simple stretch of one picture, and a breathing effect on one picture. Tap a video to pause it.">
+<style>
+:root { color-scheme: light dark; --bg: #f4f2ee; --ink: #23262b; --soft: #5d636c; --line: #d6d2ca; --stage: #4a515b; }
+@media (prefers-color-scheme: dark) { :root { --bg: #17191d; --ink: #eceae6; --soft: #a4aab4; --line: #343941; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.5 system-ui, sans-serif; }
+main { max-width: 1100px; margin: 0 auto; padding: 28px 16px 56px; }
+h1 { font-size: 28px; line-height: 1.2; margin: 0 0 8px; text-wrap: balance; }
+h2 { font-size: 20px; margin: 40px 0 6px; }
+p { margin: 0 0 12px; max-width: 68ch; }
+.soft { color: var(--soft); }
+dl { margin: 16px 0 0; display: grid; gap: 6px; max-width: 68ch; }
+dl div { display: grid; grid-template-columns: 1.6em 1fr; }
+dt { font-weight: 700; } dd { margin: 0; }
+video { display: block; width: 100%; height: auto; background: var(--stage); border-radius: 8px; }
+.swipe { overflow-x: auto; border-radius: 8px; margin: 0 0 16px; }
+.large video { min-width: 860px; }
+.game video { width: 800px; max-width: none; }
+.row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+figure { margin: 0; min-width: 0; }
+figcaption { margin-top: 6px; font-size: 15px; line-height: 1.35; }
+.only-phone { display: none; }
+@media (max-width: 640px) {
+  .row { grid-template-columns: 1fr 1fr; gap: 14px 8px; }
+  .c { order: 2; } .b { order: 3; }
+  .only-phone { display: block; }
+}
+</style>
+</head>
+<body>
+<main>
+<h1>Can one picture replace the second idle frame?</h1>
+<p>If the idle looks alive from the first picture alone, the cell of the second one can hold a sad pose. Everything here is recorded from Godot.</p>
+<dl>
+<div><dt>A</dt><dd>Today: the two drawn pictures, swapped every 0.52 seconds.</dd></div>
+<div><dt>B</dt><dd>Simple stretch: one picture, all of it grows a little from the feet.</dd></div>
+<div><dt>C</dt><dd>Breathing: one picture. The chest and shoulders rise, the head rides along, hair and cloth follow late. Feet and planted weapons stay still.</dd></div>
+</dl>
+
+<h2>All five with C</h2>
+<p class="soft only-phone">Swipe sideways to see everyone.</p>
+<div class="swipe large"><video src="lineup-large.mp4" width="1680" height="540" autoplay loop muted playsinline preload="metadata" aria-label="Five units standing together, breathing, large"></video></div>
+<p class="soft">At the size of the game, about 200 pixels tall:</p>
+<div class="swipe game"><video src="lineup-game.mp4" width="800" height="264" autoplay loop muted playsinline preload="metadata" aria-label="Five units standing together, breathing, at game size"></video></div>
+
+<h2>Slim rogue with a braid</h2>
+<div class="row">
+<figure class="a"><video src="slim-a.mp4" width="440" height="540" autoplay loop muted playsinline preload="metadata" aria-label="Slim rogue with a braid: A. Today, two pictures"></video><figcaption>A. Today, two pictures</figcaption></figure>
+<figure class="b"><video src="slim-b.mp4" width="440" height="540" autoplay loop muted playsinline preload="metadata" aria-label="Slim rogue with a braid: B. Simple stretch"></video><figcaption>B. Simple stretch</figcaption></figure>
+<figure class="c"><video src="slim-c.mp4" width="440" height="540" autoplay loop muted playsinline preload="metadata" aria-label="Slim rogue with a braid: C. Breathing"></video><figcaption>C. Breathing</figcaption></figure>
+</div>
+
+<h2>Very heavy orc in a long coat</h2>
+<div class="row">
+<figure class="a"><video src="heavy-a.mp4" width="440" height="540" autoplay loop muted playsinline preload="metadata" aria-label="Very heavy orc in a long coat: A. Today, two pictures"></video><figcaption>A. Today, two pictures</figcaption></figure>
+<figure class="b"><video src="heavy-b.mp4" width="440" height="540" autoplay loop muted playsinline preload="metadata" aria-label="Very heavy orc in a long coat: B. Simple stretch"></video><figcaption>B. Simple stretch</figcaption></figure>
+<figure class="c"><video src="heavy-c.mp4" width="440" height="540" autoplay loop muted playsinline preload="metadata" aria-label="Very heavy orc in a long coat: C. Breathing"></video><figcaption>C. Breathing</figcaption></figure>
+</div>
+
+<h2>Long hair, veil and robe, staff on the ground</h2>
+<div class="row">
+<figure class="a"><video src="cloth-a.mp4" width="440" height="540" autoplay loop muted playsinline preload="metadata" aria-label="Long hair, veil and robe, staff on the ground: A. Today, two pictures"></video><figcaption>A. Today, two pictures</figcaption></figure>
+<figure class="b"><video src="cloth-b.mp4" width="440" height="540" autoplay loop muted playsinline preload="metadata" aria-label="Long hair, veil and robe, staff on the ground: B. Simple stretch"></video><figcaption>B. Simple stretch</figcaption></figure>
+<figure class="c"><video src="cloth-c.mp4" width="440" height="540" autoplay loop muted playsinline preload="metadata" aria-label="Long hair, veil and robe, staff on the ground: C. Breathing"></video><figcaption>C. Breathing</figcaption></figure>
+</div>
+
+<h2>Long polearm planted on the ground</h2>
+<div class="row">
+<figure class="a"><video src="polearm-a.mp4" width="440" height="540" autoplay loop muted playsinline preload="metadata" aria-label="Long polearm planted on the ground: A. Today, two pictures"></video><figcaption>A. Today, two pictures</figcaption></figure>
+<figure class="b"><video src="polearm-b.mp4" width="440" height="540" autoplay loop muted playsinline preload="metadata" aria-label="Long polearm planted on the ground: B. Simple stretch"></video><figcaption>B. Simple stretch</figcaption></figure>
+<figure class="c"><video src="polearm-c.mp4" width="440" height="540" autoplay loop muted playsinline preload="metadata" aria-label="Long polearm planted on the ground: C. Breathing"></video><figcaption>C. Breathing</figcaption></figure>
+</div>
+
+<h2>Furry wolfkin with a tail</h2>
+<div class="row">
+<figure class="a"><video src="furry-a.mp4" width="440" height="540" autoplay loop muted playsinline preload="metadata" aria-label="Furry wolfkin with a tail: A. Today, two pictures"></video><figcaption>A. Today, two pictures</figcaption></figure>
+<figure class="b"><video src="furry-b.mp4" width="440" height="540" autoplay loop muted playsinline preload="metadata" aria-label="Furry wolfkin with a tail: B. Simple stretch"></video><figcaption>B. Simple stretch</figcaption></figure>
+<figure class="c"><video src="furry-c.mp4" width="440" height="540" autoplay loop muted playsinline preload="metadata" aria-label="Furry wolfkin with a tail: C. Breathing"></video><figcaption>C. Breathing</figcaption></figure>
+</div>
+
+</main>
+<script>
+// Play only what is on screen; a tap pauses or plays one clip.
+const see = new IntersectionObserver(es => es.forEach(e => { const v = e.target; if (e.isIntersecting && !v.dataset.held) v.play().catch(() => {}); else v.pause(); }), { rootMargin: '150px' });
+document.querySelectorAll('video').forEach(v => { v.muted = true; see.observe(v); v.addEventListener('click', () => { if (v.paused) { delete v.dataset.held; v.play(); } else { v.dataset.held = '1'; v.pause(); } }); });
+</script>
+</body>
+</html>
