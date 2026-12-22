@@ -74,7 +74,7 @@ Worked out with the designer one event at a time (points 1938-1945). They come b
 - **The personality is clear, worked into the sentence as the reason for what they do** (the designer: "many are not clear enough. for example, the sour one should say: {A}, honest to a fault, told him the batch was actually sour"). A player who reads it once knows which personality it is and that it caused what happened. Never a flat label on its own ("{A} is brave": "way too on the face"). Vary how it is said: a synonym that fits the story better than the trait's own word (the designer: "allow synonyms too": "the daredevil" for a brave merc on a wild horse, a miser, a hothead, a chatterbox); a phrase beside the name ({A}, honest to a fault, told him); what the moment called for (somebody brave was needed, and {A} volunteered); what everybody knows of them (they let {A} settle it, because he never lies); how others act around them (the thralls go quiet when {A} walks in, because he enjoys hurting them). **A personality is how somebody behaves, never a skill** (the designer, on a quiet merc who led the hunters to two deer: "why would a quiet merc good at hunting? pls avoid thigns liek that"). What comes of the event follows from the behaviour itself: a quiet merc listens, or never complains; he is not a better hunter for it.
 - **Rewards and penalties are varied, and come out of the story** (the designer: "the rewards are varied right? not just all morale? some can give specific goods, etc?"). Use the whole reward list: a specific good gained or spent (the fish he caught, the ale they drank), gold, a unit's work, a building's output, a need, XP, the quest's rewards. At 1★ the amounts are small. Morale, Terror or friendship alone is for a story where a feeling really is all that came of it: at most about one 1★ event in three.
 - **A personality gets two 1★ events, one good and one bad** (point 1940).
-- **A Prestige tier-up event is something that happens because we are now that famous** (point 1965; the designer: "say you reach run 5 which is named "famous". then should create an event that results from us being famous"). The tier's name is the cause (Noticed, Popular, Famous, Legendary), and the event is its result, one that could only happen at that level of fame; the gift comes out of it. **The test: take the fame away, and the event could not happen** (point 1969). A stall selling dolls of our mercs passes; a crowd chasing a pickpocket who robbed us fails ("it has nothing to do with us gaining a new fame tier"), and so does a client who pays early because we keep our word. The size grows with the tier: Legendary is awe, a thing people tell for generations (pilgrims visiting us was "too shallow for legendary"). The word prestige is never used, and it is not a party for the tier. Two a region a tier: one from the region's faction (only at a standing of 0 or better), one not about the faction (point 1967).
+- **A Prestige tier-up event has its own rules:** "Prestige tier-ups" below.
 
 #### The agreed events: the bar
 
@@ -94,6 +94,55 @@ The designer on this set: "yup all of those looks good", and with their pictures
 - **Somebody to Listen** (Quiet merc, good; that merc's Morale up): "One of the mercs was homesick and wanted to talk about it. She went to {A}, who never says much himself. He sat and listened to her all evening, and she felt a lot better in the morning."
 - **The Swollen Cheek** (Quiet thrall, bad; {A} works less this week): "{A}, a thrall of ours, had a bad toothache for days. She is so quiet that she never complained, and nobody knew. We only found out when her cheek swelled up, and now she has to stay in bed."
 - **Half the Reward** (Humble merc, bad; - gold): "{A} found a farmer's lost cows, and the farmer came to the fort with a purse of silver. Modest as ever, {A} said that anyone could have done it. The farmer agreed, and paid him only half."
+
+#### Prestige tier-ups
+
+One event each time the company reaches a new Prestige tier (points 1604, 1965-1970). The tier's name says how famous we are now, and the event is what comes of it. Agreed with the designer step by step:
+
+- **It happens because we are now that famous** (the designer: "say you reach run 5 which is named "famous". then should create an event that results from us being famous"). **The test: take the fame away, and the event could not happen.** A stall selling dolls of our mercs passes. A crowd chasing a pickpocket who robbed us fails ("it has nothing to do with us gaining a new fame tier"): a crowd chases any thief. So does a warchief who pays early because we keep our word.
+- **It belongs to that step of the climb:** too big for a company less known, too small for one better known. Think what would really happen to a company that is noticed, trusted, loved, famous: it is talked about, copied, asked to judge, used by impostors, mobbed by admirers, feared by robbers, put into songs, books and stone.
+- **The size grows with the tier.** The bottom is small and plain; Legendary is awe, a thing people tell for generations (pilgrims visiting us was "too shallow for legendary"; the oldest dragon coming down to see us is right).
+- **How famous we are is plain in the words,** as the reason, worded differently each time ("We are so popular that...", "Our name is so good now that..."). **Never the word prestige** ("instead of specifying prestige, you shouldnt. prestige is baically fame right"), never a party or a ceremony for reaching the tier ("celebration is wrong").
+- **The gift comes out of the story,** never a present for no reason: the impostor we caught, our share of the dolls, the loot the robbers dropped.
+- **Two a land a tier** ("have two per region sounds fun. one from the faction, one not about the faction"): one from the faction that rules the land, its people, leader and ways, named once; one that happens in the same land and has nothing to do with the faction. **The faction's comes only at a standing of 0 or better** ("the faction one requires your relationship to be at least non negative"); below it, the other one comes.
+- **The story is the whole company's, "we"**: no {A}, no quoted speech. A relic is called a relic (its kind is not known yet); a recruit or a prisoner is not described by race, sex or skill.
+- **No two share a moment, a kind of giver or a wording,** across the lands and up the climb.
+
+What each tier's name means, and its gift (point 1607; the names are the scenario's):
+
+| Tier | Name | How well we are known | Gift |
+|---|---|---|---|
+| 2 | Obscure | people know somebody lives in the fort, nobody knows who | a healing potion |
+| 3 | Noticed | people have noticed there is a new company | a recruit |
+| 4 | Mentioned | our name comes up now and then | a relic |
+| 5 | Familiar | the people around here know our faces | a recruit |
+| 6 | Recognized | our name and our mark are recognized on sight | a relic |
+| 7 | Well-Known | everyone in this land knows who we are | a relic |
+| 8 | Reputable | we have a good name: people trust it, and use it | a captive |
+| 9 | Respected | people step aside for us and ask what we think | a relic |
+| 10 | Popular | ordinary people love us | a captive |
+| 11 | Admired | people want to be like us | a relic |
+| 12 | Prominent | we count among the important and powerful | a relic |
+| 13 | Renowned | we are known abroad, for what we have done | a captive |
+| 14 | Famous | strangers everywhere know our name and our faces | a relic |
+| 15 | Celebrated | songs, plays and feasts are made about us | a captive |
+| 16 | Acclaimed | the masters themselves call us the best | a relic |
+| 17 | Illustrious | we are spoken of with the great heroes of history | a relic |
+| 18 | World-Famous | we are known in every land there is | a captive |
+| 19 | Fabled | people far away think we were made up | a relic |
+| 20 | Legendary | a living legend, the highest a company can climb | a relic |
+
+The agreed ones, the level to match and never told again ("yes those are good", "dolls of our merc is good", "those are great"):
+
+- **Talk of the New Company** (tier 3, Noticed, the faction's; a recruit): "The elves of the Elven Woods have noticed that there is a new company in the old fort, and they are all talking about it. Somebody looking for work heard them, and came to our gate to ask for a place."
+- **Two Clans, One Prisoner** (tier 8, Reputable, the faction's; a captive): "Two clans of the Orc Horde claimed the same prisoner and were ready to fight over it. Our company has a name for being fair now, so they came to us to decide. We kept the prisoner ourselves, and both clans accepted it."
+- **Somebody Using Our Name** (tier 8, Reputable, not the faction's; a captive): "Our name is so good now that people pay for it. Somebody on the plains was going from village to village, claiming to be one of us and taking money for jobs. We found the impostor, who is now our prisoner."
+- **They Brought the Thief to Us** (tier 10, Popular, the faction's; a captive): "We are more popular in the Western Kingdom than the King's own guards. When a village caught a thief this week, nobody called the guards. They tied the thief up and brought the prisoner to us instead."
+- **Over the Wall for a Shirt** (tier 10, Popular, not the faction's; a captive): "We are so popular that people wait at our gate all day just to see us. Last night one of them climbed over the wall to steal a merc's shirt as a keepsake. The guards caught the thief, who is now our prisoner."
+- **Dolls of Our Mercs** (tier 14, Famous, the faction's; a relic): "We are so famous that a stall at the Catfolk Bazaar has started selling little dolls of our mercs. They were sold out by noon. The stallholder has never earned so much, and gave us a relic as our share."
+- **The Robbers Ran Away** (tier 14, Famous, not the faction's; a relic): "Robbers stopped our cart in the desert, far from home. But we are so famous that they knew our faces at once, and they ran. They left all their loot behind, and there was a relic in it."
+- **Carved Beside the Legends** (tier 20, Legendary, the faction's; a relic): "The Dragon Throne carves its greatest legends into the walls of its great hall. This week the carvers finished a new one, and it is about us. The ruler invited us to see it, and gave us a relic to take home."
+- **The Old Dragon Came Down** (tier 20, Legendary, not the faction's; a relic): "The oldest dragon in the red mountains has not left its cave in a thousand years. It has heard the legends about us, and today it landed at our fort to see us for itself. It bowed its huge head, and left us a relic from its hoard."
 
 #### The rest of the rules
 

@@ -244,7 +244,7 @@ CARDS.update({
     'tk-9': ('The Ruler Stood Up', 0, {}, 'a colossal golden throne hall inside a mountain, hills of treasure on both sides, light falling from an opening far above', [('the ruler', 'dragonkin', 'woman', 'voluptuous', 'in splendid red and gold robes and a crown, risen from her enormous throne, one hand on her heart, deeply respectful'), ('a merc captain', 'northerner', 'man', 'muscular', 'in worn armour and a travel cloak, standing before the steps, seen from behind, head high')],
              'triumphant, awe', 'a single great beam of golden light', 'wide and low, the ruler standing high in the middle'),
 })
-# Tier-ups again, two a region, one from the faction and one not about it (points 1965 on): table/ideas/tierpairs.jsonl; five of the nine pairs drawn. They replace tk-.
+# Tier-ups again, two a region, one from the faction and one not about it (points 1965 on): table/ideas/tierpairs.jsonl; five of the nine pairs drawn. They replace tk-. tl-3, 4, 6 and 10 drew stories since replaced (point 1970): redraw them with the new texts.
 CARDS.update({
     'tl-1': ('The Jarl Wants to Know', 0, {}, "a small plain fort's guardroom with a glowing stove, the door open on a snowstorm", [("the Jarl's messenger", 'northerner', 'woman', 'curvy', 'covered in snow, a silver badge on her thick fur cloak, holding out a small red potion bottle, curious and grateful'), ('a merc', 'orc', 'man', 'muscular', 'offering her a folded blanket, a little awkward')],
              'curious, warm', 'night, snowstorm outside, stove light', 'close, the two of them by the stove'),

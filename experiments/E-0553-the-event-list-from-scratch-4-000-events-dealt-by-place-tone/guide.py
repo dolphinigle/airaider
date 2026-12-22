@@ -4,7 +4,7 @@ rejected all 112 of its ideas (D-1103 points 1940, 1947)."""
 import os
 P = os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../docs/design/prompts.md')
 HEADS = ('### The core tenet', '### What good writing is', '### Writing events')
-MUST = HEADS + ('#### The agreed rules', 'It makes sense, and that is the test', 'The personality is clear', 'never a skill', 'Rewards and penalties are varied', '#### The agreed events: the bar', 'A Little Sour')
+MUST = HEADS + ('#### The agreed rules', 'It makes sense, and that is the test', 'The personality is clear', 'never a skill', 'Rewards and penalties are varied', '#### The agreed events: the bar', 'A Little Sour', '#### Prestige tier-ups', 'take the fame away')
 def section(head):
     L = open(P).read().split('\n'); i = next(n for n, l in enumerate(L) if l.startswith(head)); out = [L[i]]
     for l in L[i + 1:]:
