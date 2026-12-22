@@ -109,9 +109,19 @@ Two zero-context Opus readers: the foes too wide for the slots (the brute "twice
 
 Finals: [crypt-magic-8](samples/crypt-magic-8.jpg) (Q30c), [crypt-spirit-8](samples/crypt-spirit-8.jpg) (Q31c), [woods-blink-8](samples/woods-blink-8.jpg) (Q32b), [woods-fireball-8](samples/woods-fireball-8.jpg) (Q33e). Page tab "Round 8".
 
+### Round 9: bleeding as a drippy red glow; attack up with a full aura (pt 1935)
+
+The designer on round 8: the blink picture's foes faced the wrong way; bleeding looked bad ("make him glow drippy red"); attack up needs an aura besides the soft glow (Limbus Company's auras); burning good, the rest accepted. `make-r9.py`: **Q32d, Q32e** Q32b redrawn with the bleed as a red wash and glowing rim dripping into a pool at the feet, and the aura (tall crimson energy tongues past the head, bright cores, dark edges, rising streaks); **Q33ge** an edit of Q33e adding only the aura, merged (`merge.py`) and blended back in a feathered box round the wolfkin as **Q33g** (a hard-edged box first left a visible rectangle, Haiku; feathered 40 px it reads clean, aura 9/10).
+
+- **Facing:** Q32d-e still had foes turned away (the hit bandit "rocked back to the right" turned his back to the squad). **Q32f, Q32g** ask each bandit to mirror the mercs, three-quarter toward the left, the hit one flinching toward her: no foe faces away in either; the brute stands near front-on, as in Q33e. Haiku's facing reads on small crops are unsteady; checked against Q33e as the accepted baseline.
+- **Q32f (pick):** aura 8/10 (a power aura, not a glow), drippy red glow 8/10 with no wound, dome 8, haze 6, fire on the target 9, the elf adult 8/10, no crosses or text. Q32g's aura read as a glow (5/10).
+- The image tool hit a per-minute rate limit once (429); the draws ran again one at a time.
+
+Finals: [woods-blink-9](samples/woods-blink-9.jpg) (Q32f), [woods-fireball-9](samples/woods-fireball-9.jpg) (Q33g). Page tab "Round 9".
+
 ## Verdict
 
-Round 8 shown to the designer; waiting for the verdict.
+Round 9 shown to the designer; waiting for the verdict.
 
 ## Next
 
