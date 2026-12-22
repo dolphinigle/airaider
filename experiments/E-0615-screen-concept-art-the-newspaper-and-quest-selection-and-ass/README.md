@@ -82,6 +82,11 @@ Round 8 (2026-12-22, pt 2021): `make-r8.py`, two pictures, first try (no prompt 
 - **QC8, quest selection:** every goods reward with its count (grain 20, gem 1, furs 12, crystal 2, logs 40); a captive reward on Robbers' Woods as a bandit's face with two stars. The crown came without a count.
 - On the page as the tab "Screens, round 8" (`page-r8.py`).
 
+Round 9 (2026-12-22, pt 2024): `make-r9.py`, two pictures, first try:
+- **PFD, the no-events week in the common layout:** an ordinary unrelated story (the old mill at Ashford) in the usual lead frame with its title over it, no merc comment, the right column only This Week, Coming Up and the button, filler only in the empty minor-news column. Drawn in colour; an edit (`prompts/PFDx.txt`) made it a brown-ink drawing (solid wheel, no spokes), blended into the picture's box only (PFDf).
+- **QC9, the cards rearranged:** squad size on the window's top-right, the win seal beside the name, the bottom row only the injury chance and the reward with counts; nothing squeezed (Haiku).
+- On the page as the tab "Screens, round 9" (`page-r9.py`).
+
 Quest board QS used one built-in Codex image generation with `prompts/QS.txt` verbatim, followed by the quest fight and world map references in that order. The opaque 1672 × 941 PNG is in `raw/pics/QS.png`, verified byte-for-byte against the generated file. The design review is pending.
 
 SQ5 used one built-in Codex generation with `prompts/SQ5.txt` verbatim and the quest fight and Shaded Mini G sheet references in that order. The opaque 1672 × 941 PNG in `raw/pics/SQ5.png` matches the generated file byte-for-byte. The sort menu sits above the first row of portraits. Design review is pending.

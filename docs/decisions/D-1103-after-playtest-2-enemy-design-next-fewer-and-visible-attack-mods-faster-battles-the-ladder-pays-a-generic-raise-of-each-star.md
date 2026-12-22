@@ -3728,3 +3728,9 @@ Built: in `loot()`, when the pull is a box's contents (`inBox`), a relic Unknown
 - **The quest board with fewer words is accepted.**
 - **Every goods reward shows its count,** such as the number of logs.
 - **A captive or thrall reward shows its face and its star.**
+
+2024. **Screen concepts, round 9: the no-events paper keeps the layout and has no merc comment; the quest card rearranged so its bottom is not squeezed (2026-12-22; E-0615 round 8).** The designer, verbatim: "can you change that news, its really weird lol. also mercs shouldnt comment ont hose. also why do you have those extra ads on the right, and the layout becomes different? - for the quest selection, you want to rearrange the content of the cards, theyre a bit squished especially the bottom one. i suggest moving the \"number of merc\" indicator to somewhere above where theres a lot of space." So:
+- **The no-events week's unrelated story is an ordinary piece of news,** not an oddity.
+- **Mercs comment only on events,** not on unrelated news.
+- **The no-events paper keeps the same layout as the other weeks** (Claude's reading of "the layout becomes different"): the story sits in the usual lead frame with its title over it; the right column holds only This Week, Coming Up and the button; filler goes only where the page has spare space (here the empty minor-news column).
+- **The quest card is rearranged:** the squad size moves up onto the picture's top-right corner, and the win seal moves beside the name, so the bottom row holds only the injury chance and the reward.
