@@ -295,10 +295,12 @@ CARDS.update({
     'tf-4': ('Hard to Let Go', 0, {}, 'the gate hall of a vault inside a mountain, gold shining behind an open round door', [('the Hoardlord', 'dragonkin', 'woman', 'voluptuous', 'in splendid red and gold robes, both arms wrapped tight around one end of a sealed golden chest, eyes squeezed shut, trying to let go'), ('a merc', 'northerner', 'man', 'athletic', 'holding the other end of the chest, waiting politely, embarrassed')],
              'funny, warm', 'inside, golden light from the vault', 'from the side, the chest between the two of them'),
 })
+import samples_art; CARDS.update({f'tm-{i}': (t, 0, *r) for i, (t, *r) in enumerate(samples_art.CARDS, 1)})  # the samples of the page "All the events"
 def card(k):
     ev, n, names, place, ppl, mood, hour, view = CARDS[k]; 
-    if k.startswith(('tx', 'ty', 'tz', 'tk', 'tl', 'tn', 'tf')):
-        v = next(e for e in map(json.loads, open(here + '/table/' + {'x': 'ideas/pairs', 'y': 'ideas/mixed', 'z': 'ideas/families', 'k': 'ideas/tierups', 'l': 'ideas/tierpairs', 'n': 'p100/pilot', 'f': 'p100/favour'}[k[1]] + '.jsonl')) if e['title'] == ev)
+    if k.startswith(('tx', 'ty', 'tz', 'tk', 'tl', 'tn', 'tf', 'tm')):
+        if k.startswith('tm'): v = next(e for f in ('p100/samples', 'p100/pilot', 'p100/favour', 'ideas/families') for e in map(json.loads, open(f'{here}/table/{f}.jsonl')) if e['title'] == ev)
+        else: v = next(e for e in map(json.loads, open(here + '/table/' + {'x': 'ideas/pairs', 'y': 'ideas/mixed', 'z': 'ideas/families', 'k': 'ideas/tierups', 'l': 'ideas/tierpairs', 'n': 'p100/pilot', 'f': 'p100/favour'}[k[1]] + '.jsonl')) if e['title'] == ev)
         return dict(title=v['title'], text=v['text'], names=names, roles={}, people=ppl, mood=mood, hour=hour, view=view, place=place, ev=v)
     run = 'person' if k.startswith('tw') else 'slice' if k.startswith('tv') else 'six' if k.startswith('tu') else 'full' if k.startswith(('tq', 'tr', 'ts')) else 'pilot2'
     e = next(json.loads(l) for l in open(f'{here}/table/{run}/{ev.split("-")[0]}.jsonl') if json.loads(l)['id'] == ev); v = e['variations'][n - 1]

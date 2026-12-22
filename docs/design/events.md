@@ -314,11 +314,13 @@ The step-by-step way the event list, its picture concepts, its texts and its pic
 
 #### Phase 1 in detail: the event table (points 1750-1770)
 
-**Writer TODO (FT-110).** When the cast appears on the card, choose each merc’s sprite pose for that event. See [the task](../future-todo.md#ft-110--event-writer-chooses-each-mercs-pose-for-the-event) before the next writer pass.
+**FT-110:** the writer's half is a rule now ("sprites" in the row below); the game still has to play them. See [the task](../future-todo.md#ft-110--event-writer-chooses-each-mercs-pose-for-the-event) before the next writer pass.
 
 `table.py` in the work folder runs it, and `BRIEF-TABLE.md` is the writer's brief. The brief is built from this page and [prompts.md](prompts.md): it takes "Good and bad sides", "Many small 1★ events", "Growing and flat effects", the "How many events" notes, "Every reward and penalty" and "Every trigger" from this page, and "The core tenet", "What good writing is" and "Writing events" from prompts.md. When a rule here changes, change the brief with it.
 
-**One row of the table:** slot, star, side (good or bad), triggers, needs (the triggers in plain words, as the card says why it came), cast, roles, effects, the general line, and four variations. Each variation has its incident (five to ten words, for the writer's planning), title and text. Nothing about the picture: no place, mood or view (those are phase 2).
+**One row of the table:** slot, star, side (good or bad), triggers, needs (the triggers in plain words, as the card says why it came), cast, roles, effects, the general line, and four variations. Each variation has its incident (five to ten words, for the writer's planning), title, text, **concept** and **sprites** (point 1994; the designer: "for each evnet, the table should generate the concept, and if units are involved, what sprite to use (eg leisure? walking? etc)"):
+- **concept:** the event in one plain sentence of 10 to 20 words, as an art director needs it: who does what, where, and the one thing to see. The art row of phase 2 (place, people, mood, hour, view) grows from it.
+- **sprites:** for each unit of ours in the story, the one sprite that shows what they do or feel: `{A}`, `{B}`, or `all` where the text names nobody but our people are in it; none where they are not. Two units in one event usually need two different ones. The nine there are: `idle` (stands, looks on), `walk`, `work` (their own trade), `leisure` (their off-duty pleasure), `rest` (sits, lies, dozes), `celebrate` (cheers), `attack` (strikes), `hurt` (struck or badly shocked, never for sadness), `serious` (grim, angry, stern).
 
 **The rules the writer follows:**
 - **One event is one cause and one effect.** Its four variations are four different incidents with that cause and effect. Another prop is not another incident: a taken bread, a taken blanket and taken boots are one incident. The writer names each variation's incident first.
