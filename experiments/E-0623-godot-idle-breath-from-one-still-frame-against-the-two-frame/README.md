@@ -24,7 +24,7 @@ Five idle A sprites from `v5/public/img/units` (`units.json`), rendered by Godot
 - A breath takes 3.15 s (slim, wolf), 3.6 s (elf, polearm) or 4.2 s (orc), in a little faster than out; phases differ in the line-up. At the game's 200 px height every distance is a bit under half.
 - Neck, chest, belt and ground come from each sprite's existing `.fx.json` read. The loose parts, the pinned weapon lines and the held things were set by hand per unit in `units.json` (from a Haiku grid read): every unit would need them.
 
-Run, one at a time: `OUT=<scratch dir> PY=<python with cv2> ./all.sh 322 && OUT=... ./encode.sh units`; `OUT=... FRAMES=1522 ./run.sh line large && OUT=... ./encode.sh large` (and `game`). Start Godot only through `run.sh`: it sets the .NET runtime and hides the real desktop. The page and its clips are in `page/`. The large line-up was stopped before it was rendered (the designer was waiting), so `lineup-large.mp4` does not exist; `lineup-game.mp4` is 6.6 MB, too big for git. The clips were encoded at crf 17, the slim rogue's A and B at crf 13 (`encode.sh` now says 13).
+Run, one at a time: `OUT=<scratch dir> PY=<python with cv2> ./all.sh 322 && OUT=... ./encode.sh units`; `OUT=... FRAMES=1522 ./run.sh line large && OUT=... ./encode.sh large` (and `game`). Start Godot only through `run.sh`: it sets the .NET runtime and hides the real desktop. The page is `page/index.html`; its clips stay out of git (made again by the lines above) and are on the artifact [Idle from one picture](https://claude.ai/artifact/WozVTF62VNkFxAhvCRh9mH). The clips were encoded at crf 17, the slim rogue's A and B at crf 13 (`encode.sh` now says 13).
 
 ## Result
 
