@@ -11,13 +11,14 @@ import { useState, type ReactNode } from 'react';
 import type { BuildingState, Choice, GameState, Merc } from '../../engine/types';
 import type { SkillName } from '../../engine/data/content';
 import { JOBS } from '../../engine/data';
-import { LESSON_BUILDINGS, activeNodes, activeSlots, awayIds, placeTier, placeName, placeShut, effLevelText, healFee, injuryLabel, worstInjury, jobOf, jobOutput, jobWho, skillGlyph, starCap, trainedLevel, whoRefusedText } from '../../engine/index';
+import { LESSON_BUILDINGS, activeNodes, buildingGlyph, activeSlots, awayIds, placeTier, placeName, placeShut, effLevelText, healFee, injuryLabel, worstInjury, jobOf, jobOutput, jobWho, skillGlyph, starCap, trainedLevel, whoRefusedText } from '../../engine/index';
 import { findChoice, trainingAt, unitById } from '../look';
 import { StarRow, JobWhoIcons } from '../icons';
 import { Badge, Chip, Popover, PortraitCard, Slot, num, tip, type BadgeSpec } from '../kit';
 import { dropKey, type DropAt } from './jobdrag';
 import type { ScreenProps } from './props';
 import { SkillIcon } from '../SkillIcon';
+import { BuildingIcon } from '../BuildingIcon';
 import './jobs.css'; // the slots' own styles (the Building card's Jobs; the old board's tiles are gone, D-1103 point 917)
 
 type Send = ScreenProps['send'];
@@ -85,7 +86,7 @@ function Worker({ s, b, k, id, away, training, dark, cs, send, compact, hold }: 
   );
 }
 
-/** A row in the assign Popover: the face, the skill badge, the preview's work, away and busy-elsewhere badges; D-1143: the work no tile would take, in the open. */
+/** A row in the assign Popover: the face, the skill badge, the preview's work, the away badge and the icon of the workplace a busy merc moves from; D-1143: the work no tile would take, in the open. */
 function Pick({ s, c, j, send, done }: { s: GameState; c: Choice; j: (typeof JOBS)[string][number]; send: Send; done: () => void }) {
   const cmd = c.cmd as { unit: string }, m = unitById(s, cmd.unit) as Merc | undefined, pv = c.preview as { level?: number; wp?: number; from?: number; to?: number; unused?: number; unusedWhy?: string } | undefined;
   const away = awayIds(s).includes(cmd.unit), now = m ? jobOf(s, m.id) : null;
@@ -99,7 +100,10 @@ function Pick({ s, c, j, send, done }: { s: GameState; c: Choice; j: (typeof JOB
       {pv?.wp != null && j.kind === 'worker' && <Chip size="sm" icon="⚒️" n={pv.wp} tip={['Work a week', `${num(pv.wp)}`, pv.level != null && j.skill ? `works at ${j.skill} ${num(pv.level)}` : null]} />}
       {pv?.from != null && pv.to != null && j.kind === 'worker' && <span className="jb-after" data-testid="assign-after" {...tip(['Building work a week', `${num(pv.from)} → ${num(pv.to)}`])}>{num(pv.from)} → {num(pv.to)}</span>}
       {away && <Badge kind="away" tip={['Away this week', 'the slot idles until the squad is back']} />}
-      {where && <Badge kind="warn" tip={['Busy elsewhere', `moves from ${where}`]} />}
+      {/* D-1103 point 1930 (the designer: "the assign menu, instead of warning sign, should have the icon of the workplace they are on") */}
+      {where && now && (buildingGlyph(now.building)
+        ? <span className="jb-where" data-testid="assign-where" {...tip(['Busy elsewhere', `moves from ${where}`])}><BuildingIcon name={now.building} tier={s.base.buildings[now.building]?.tier} /></span>
+        : <Badge kind="warn" tip={['Busy elsewhere', `moves from ${where}`]} />)}
       {pv?.unused != null && <span className="jb-unused" data-testid="assign-unused">⚠ {num(pv.unused)} of its work unused: {pv.unusedWhy}</span>}
     </button>
   );

@@ -57,3 +57,7 @@
 }
 /* D-0504: the building's work before and after the pick */
 .jb-after { font: 700 var(--t-sm) var(--mono); color: var(--ok); white-space: nowrap; }
+
+/* D-1103 point 1930: a busy merc's workplace icon in the assign list, where the warn badge was */
+.jb-where { display: inline-flex; flex: none; }
+.jb-where .bic { margin-right: 0; }
