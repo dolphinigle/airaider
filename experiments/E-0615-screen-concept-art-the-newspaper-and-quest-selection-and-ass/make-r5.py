@@ -100,6 +100,7 @@ Each merc is a different grown adult of a fantasy company: men and women of many
 
 {RULES}"""
 
+exec(open(os.path.join(here, 'fix-r5.py')).read())
 for k, v in dict(PE=PE, QC5=QC5, SQ5=SQ5).items():
     open(os.path.join(here, 'prompts', f'{k}.txt'), 'w').write(v + "\n")
     print(k, len(v.split()), 'words', v.count('"') // 2, 'quoted')
