@@ -322,7 +322,7 @@ The step-by-step way the event list, its picture concepts, its texts and its pic
 
 **The rules the writer follows:**
 - **One event is one cause and one effect.** Its four variations are four different incidents with that cause and effect. Another prop is not another incident: a taken bread, a taken blanket and taken boots are one incident. The writer names each variation's incident first.
-- **A 1★ event is low stakes, and most are a slice of life** (points 1723, 1724, 1782): an ordinary moment of the company's days with nothing at stake and nothing to solve (a dragonkin by the stove in winter, someone sitting outside a shop, two of them dozing in the sun on the wall). The moment itself is the event; the four variations are four different ordinary moments. About four in five 1★ events are written this way, the rest small mishaps or small wins, never a fight, a theft, a rescue, an escape or a scare. The designer, when the first full run had turned them into small stories with a twist: "no really slice of lifey thing? like someone just sitting outside a shop etc?"
+- **A 1★ event is a light slice of life** (points 1723, 1724, 1782): the small, pleasant or wry everyday things a player likes to see, with nothing at stake and nothing to solve. About two in three are a little everyday story, one in three a moment with no story (someone sitting outside a shop, two of them watching the sunset from the wall). No closing moral; never a fight, a theft, a rescue, an escape or a scare. The designer: "eh little story is kinda better", "just some should just be "no story" story".
 - **The effect's size follows from the story.** What happened must plainly bring or cost that much, that week: a week of lost sleep halves a week's work; one roll in the snow does not.
 - **Triggers:** zero to three, each a row of "Every trigger", with the game's own names (backgrounds, personalities, races, mood traits, buildings, biomes, factions as `{faction}` and `{other}`). Each category keeps to its own kind of trigger.
 - **Effects:** one or two rows of the reward list, together worth the star as a share of the company's week: 1★ up to 4.5% (aim 3%), 2★ 4-8.5% (6%), 3★ 8.5-17% (12%), 4★ 17-35% (25%), 5★ 35-70% (50%). The rows are sized by "The row values used throughout". Row 34 is 1-2★ only, and row 40 is 2-3★ only.
@@ -353,6 +353,57 @@ No picture is looked at in this phase. The bulk's pictures (phase 3) are never c
 - **The 1★ pilot** (point 1782): 52 light events, 1 card of 208 still failing after the fix passes; six drawn with the prompts aligned to [art.md](art.md): its style file, the E-0585 event frame, beastfolk in words, at most three people.
 - **Pilot 3:** 104 events, written in batches with the earlier events shown. One fix pass took the failed cards from 12.5% to 7%. The designer: "ok i think its fine". Then the bulk.
 
+
+#### The mix: how many of what (PROPOSED 2026-12-22, waiting for the designer)
+
+Claude's numbers, asked for by the designer: "whats your propose fraction of event atmosphere / types? ... how many events to make for each star, whats the distribution you aim". They replace the older targets in "How many events" once accepted.
+
+**Atmosphere** is what a player feels reading the event; each event has one main one. The higher the star, the less homely.
+
+| Atmosphere | What it is | 1★ | 2★ | 3★ | 4★ | 5★ | Events | Kept 2-5★ now | 2-5★ aim |
+|---|---|---|---|---|---|---|---|---|---|
+| Cosy | rest, food, kindness, friendship | 24% | 11% | 7% | 5% | 3% | 646 | 7% | 8% |
+| Funny | mishaps, teasing, silly habits | 24% | 24% | 14% | 9% | 5% | 827 | 27% | 17% |
+| Lively | songs, games, contests, feasts | 15% | 11% | 9% | 7% | 7% | 490 | 7% | 10% |
+| Calm | a view, a memory, an hour alone | 14% | 8% | 4% | 3% | 2% | 393 | 4% | 6% |
+| Proud | good work, a win, a reward | 8% | 13% | 19% | 20% | 22% | 489 | 23% | 16% |
+| Romance | love, flirting, jealousy, weddings | 6% | 6% | 6% | 5% | 4% | 233 | 2% | 6% |
+| Wonder | magic, omens, the strange | 4% | 4% | 7% | 10% | 11% | 207 | 4% | 6% |
+| Sad | loss, quarrels, regret | 3% | 6% | 9% | 9% | 10% | 212 | 5% | 8% |
+| Tense | danger, fights, theft, storms | 0% | 11% | 18% | 22% | 25% | 316 | 16% | 16% |
+| Dark | cruelty, fear, punishment | 2% | 6% | 7% | 10% | 11% | 187 | 5% | 7% |
+| All |  | 100% | 100% | 100% | 100% | 100% | 4,000 |  |  |
+
+"Kept 2-5★ now" is the 1,018 finished 2-5★ events, tagged by Opus at low effort (`atmosphere.py`). They are too funny and too proud, and short of romance, calm, lively, sad and wonder, so the 982 2-5★ events still to write lean that way.
+
+**What sets it off,** in events:
+
+| What sets it off | 1★ | 2★ | 3★ | 4★ | 5★ | Total |
+|---|---|---|---|---|---|---|
+| No trigger: anyone, any week | 490 | 180 | 80 | 30 | 10 | 790 |
+| A job | 200 | 110 | 70 | 25 | 5 | 410 |
+| On a quest | 120 | 110 | 80 | 40 | 10 | 360 |
+| A merc's own trait | 250 | 120 | 55 | 20 | 5 | 450 |
+| A people (race) | 100 | 40 | 10 | 0 | 0 | 150 |
+| A need item or toggle | 200 | 50 | 0 | 0 | 0 | 250 |
+| Two people | 180 | 80 | 30 | 10 | 0 | 300 |
+| A merc and a thrall | 140 | 70 | 30 | 10 | 0 | 250 |
+| The thralls | 150 | 70 | 25 | 5 | 0 | 250 |
+| The whole company | 80 | 70 | 50 | 35 | 15 | 250 |
+| Captives | 60 | 60 | 30 | 0 | 0 | 150 |
+| Factions | 30 | 40 | 40 | 25 | 15 | 150 |
+| Rare big ones | 0 | 0 | 0 | 100 | 140 | 240 |
+| Total | 2,000 | 1,000 | 500 | 300 | 200 | 4,000 |
+
+**The other aims:**
+- **Sides:** 60% good, 40% bad, at every star. A bad 1★ is a light mishap.
+- **1★:** all a light slice of life; about two in three a little everyday story, one in three a moment with no story (point 1782).
+- **Who is in it:** about half one named person, a quarter two, a quarter nobody named.
+- **Triggers:** about one event in five has none, and at most one in ten has three.
+
+**How the mix is kept.** An atmosphere is never dealt to an event, since dealt tones bent the stories (point 1742). The writer sees the aims and the count so far for the star, and picks stories that lean to what is short. A low-effort reader tags each event after it is written, and code counts. An atmosphere may end up to 4 points off its aim.
+
+**The variety checks,** by category while writing and over the whole table at the end: atmosphere, side, cast, triggers and effects against these aims; repeated ideas within a category; four different incidents in each event; repeated titles, title words, story words and openings.
 
 #### The one-pass way (points 1651-1737; replaced by the pipeline above from point 1750, kept as history)
 
