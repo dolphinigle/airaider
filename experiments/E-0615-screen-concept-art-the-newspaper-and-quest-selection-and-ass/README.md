@@ -40,6 +40,8 @@ Round 2 (2026-12-22, pt 1984): several layouts each, `make-r2.py` (the readers' 
 - **Off from the prompts, left as drawn:** the grid printed made-up levels (Lv 51-58, the game's soft cap is 20); the list and groups print invented scores and room names; roster faces repeat across the three; board labels all spelled right.
 - On the page as the tab "Screens, round 2", for the designer's picks.
 
+Quest board QS used one built-in Codex image generation with `prompts/QS.txt` verbatim, followed by the quest fight and world map references in that order. The opaque 1672 × 941 PNG is in `raw/pics/QS.png`, verified byte-for-byte against the generated file. The design review is pending.
+
 ## Verdict
 
 What we now believe, in a sentence or two. What it changes, and any decision it proposes.
