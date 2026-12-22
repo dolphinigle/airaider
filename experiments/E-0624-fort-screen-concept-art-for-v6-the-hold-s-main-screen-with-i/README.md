@@ -36,6 +36,10 @@ Round 1 (2026-12-23, pt 2063): `make-r1.py` + `fix-r1.py` (the two readers' fixe
 - **Left:** a walker on B's and C's ground walkway wears a sword with a small crossguard at her hip.
 - Samples: `samples/F1A.jpg`, `F1B.jpg`, `F1C.jpg`. On the Quest concept art page as "Fort screen, round 1" (`page-r1.py`).
 
+Round 2 (2026-12-23, pt 2064), quick and dirty, the designer's ask: `make-r2.py`, six fresh designs in one frame like Civilization's (the numbers in a slim top bar with End Week; the menus along the bottom, Build first; the view controls in the bottom-right corner around a small overview of the fort). They differ in the goods and the units: A an open ledger book (goods grid and faces), B a bottom console (goods with tabs, the selected room, faces), C the fort is the goods list (each room's goods under its plate, a ribbon of what runs short), D pull-out drawers, E pinned goods in the top bar and a full ledger over the fort, F slim icon rails with a group's flyout. Units are faces only, marks on the corners. No prompt readers; all six drew first try (about 2 minutes each, two at a time).
+- **Haiku reads (full pictures):** all six follow the frame (the same eleven bottom labels, the corner cluster), no garbled words; the goods grids hold about 40 to 60 icons, not 120. Left as drawn: four-pane dormer windows (A to D) and swords with crossguards on the forge wall (A, B). A small blonde woman carrying linen in F was flagged and read again at 4x: adult (profile, jaw, figure), about 4 heads tall.
+- Samples `samples/R2A.jpg` to `R2F.jpg`; on the page as "Fort screen, round 2" (`page-r2.py`).
+
 ## Verdict
 
 What we now believe, in a sentence or two. What it changes, and any decision it proposes.
