@@ -85,9 +85,8 @@ The designer: "just draft the list of alle vents from scratch again, and make th
 
 ## Resume here (2026-12-22)
 
-**NEXT, when the designer asks: rewrite all 342 Prestige tier-ups** (point 1970). Read prompts.md Part 1 "Writing events" and in it "Prestige tier-ups" first: the rules, the table of what each tier's name means and gives, the nine agreed events.
-- **What:** `v5/src/engine/data/tier-events.json`, 342 = nine regions x tiers 2-20 x two; today's ids `TI-<region>-<tier>a/b` (NW wolfkin, NO northerners, NE elves, WE westerners, centre dragonkin, EA easterners, SW orcs, SO southerners, SE catfolk). In the rewrite a = the faction's, b = not the faction's.
-- **How:** start from `tierpairs.py` (its prompt, `R` the lands), its 18 in `table/ideas/tierpairs.jsonl` (nine agreed; the others passed without a word). One tier a call (18 events, the nine lands side by side), each call given the titles and one-line ideas of the tiers already written, so no moment, giver or wording repeats up the climb. Read every one myself against the test (take the fame away), then a few from each part of the climb to the designer, text only, BEFORE the game's file changes.
+**The 342 Prestige tier-ups are REWRITTEN (point 1979), waiting for the designer's look; not in the game yet.** `table/tiers/full.jsonl` (tier, land, kind faction/other, title, text). Made by `tiers.py` (the ideas side by side, then the texts), checked by `tiers_check.py` (code rules; an editor reading each land bottom to top and each part of the climb), my rewrites in `tiers_fix.py` and `tiers_fix2.py`. The editor always finds something; two fix passes were enough.
+- **Where they go:** `v5/src/engine/data/tier-events.json`, ids `TI-<land>-<tier>a/b`: a = the faction's, b = not the faction's.
 - **Then, to build:** `tierEvent` in `events/tiers.ts` picks a (the faction's) only at a standing of 0 or better, else b; new texts keep the `test/must-events.test.ts` gift check (a relic tier says relic, tier 2 a potion). Open: a captive tier pays a recruit while no Prison stands, and the new texts say prisoner; the old pictures (E-0539) no longer fit the new stories, so they are drawn again.
 - **Waiting besides:** the read of page rounds 16-17 is done ("looks good" on 16; no words on 17 beyond the missing tier-ups); then the rest of the clashing pairs and the bulk of each family.
 
