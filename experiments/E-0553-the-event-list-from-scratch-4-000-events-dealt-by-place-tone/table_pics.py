@@ -302,10 +302,12 @@ if os.path.exists(f'{here}/table/p100/three-art.json'): CARDS.update({f'te-{i}':
 if os.path.exists(f'{here}/table/p100/four-art.json'): CARDS.update({f'tg-{i}': (r['title'], 0, r['names'], r['place'], [tuple(p) for p in r['people']] if isinstance(r['people'], list) else r['people'], r['mood'], r['hour'], r['view']) for i, r in enumerate(json.load(open(f'{here}/table/p100/four-art.json')), 1)})  # ten of the 400 cards of the four-variant pilot
 if os.path.exists(f'{here}/table/p100/five-art.json'): CARDS.update({f'th-{i}': (r['title'], 0, r['names'], r['place'], [tuple(p) for p in r['people']] if isinstance(r['people'], list) else r['people'], r['mood'], r['hour'], r['view']) for i, r in enumerate(json.load(open(f'{here}/table/p100/five-art.json')), 1)})  # ten of the fourth pilot of 100
 if os.path.exists(f'{here}/table/p100/six-art.json'): CARDS.update({f'ti-{i}': (r['title'], 0, r['names'], r['place'], [tuple(p) for p in r['people']] if isinstance(r['people'], list) else r['people'], r['mood'], r['hour'], r['view']) for i, r in enumerate(json.load(open(f'{here}/table/p100/six-art.json')), 1)})  # ten of the 400 cards of the second four-variant pilot
+if os.path.exists(f'{here}/table/p100/demo1-art.json'): CARDS.update({f'tj-{i}': (r['title'], 0, r['names'], r['place'], [tuple(p) for p in r['people']] if isinstance(r['people'], list) else r['people'], r['mood'], r['hour'], r['view']) for i, r in enumerate(json.load(open(f'{here}/table/p100/demo1-art.json')), 1)})  # eight of the full writing's first two tables
 def card(k):
     ev, n, names, place, ppl, mood, hour, view = CARDS[k]; 
-    if k.startswith(('tx', 'ty', 'tz', 'tk', 'tl', 'tn', 'tf', 'tm', 'sn', 'ta', 'te', 'tg', 'th', 'ti')):
-        if k.startswith('ti'): v = next(c for e in map(json.loads, open(f'{here}/table/p100/six-final.jsonl')) for c in e['cards'] if c['title'] == ev)
+    if k.startswith(('tx', 'ty', 'tz', 'tk', 'tl', 'tn', 'tf', 'tm', 'sn', 'ta', 'te', 'tg', 'th', 'ti', 'tj')):
+        if k.startswith('tj'): v = next(e for e in map(json.loads, open(f'{here}/table/p100/demo1-final.jsonl')) if e['title'] == ev)
+        elif k.startswith('ti'): v = next(c for e in map(json.loads, open(f'{here}/table/p100/six-final.jsonl')) for c in e['cards'] if c['title'] == ev)
         elif k.startswith('tg'): v = next(c for e in map(json.loads, open(f'{here}/table/p100/four-final.jsonl')) for c in e['cards'] if c['title'] == ev)
         elif k.startswith('th'): v = next(e for e in map(json.loads, open(f'{here}/table/p100/five-final.jsonl')) if e['title'] == ev)
         elif k.startswith('te'): v = next(e for e in map(json.loads, open(f'{here}/table/p100/three-final.jsonl')) if e['title'] == ev)
@@ -325,5 +327,5 @@ for sex, words in {'man': {'wolfkin': 'a furry wolfman with a muzzle, fur all ov
 if __name__ == '__main__':
     for k in [k for k in CARDS if k.startswith(ARGS[0] if ARGS else 'tp')]:
         c = card(k)
-        open(f'{here}/prompts/{k}.txt', 'w').write('\n\n'.join([AP.FRAME, AP.text(c), f"The place: {c['place']}.", (c['people'] if isinstance(c['people'], str) else AP.people(c) + (NEVER if any('thrall' in (p[4] if len(p) > 4 else '') for p in c['people']) else '')) + AP.look(c), AP.STYLE]) + '\n')
+        open(f'{here}/prompts/{k}.txt', 'w').write('\n\n'.join([AP.FRAME, AP.text(c), f"The place: {c['place']}.", (c['people'] if isinstance(c['people'], str) else AP.people(c).replace('The only people in the picture are the ones described above; the rest of the place is empty.', 'The only big figures are the ones described above; anybody else named in the view stays small behind them, and all of them are grown men and women.' if k.startswith('tj') else 'The only people in the picture are the ones described above; the rest of the place is empty.') + (NEVER if any('thrall' in (p[4] if len(p) > 4 else '') for p in c['people']) else '')) + AP.look(c), AP.STYLE]) + '\n')
     print(open(f'{here}/prompts/{k}.txt').read())

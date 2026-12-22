@@ -169,7 +169,11 @@ if __name__ == '__main__':
                 P = [e for e in X if e['cat'] == c]; o += f'<h3 class=g><span>{h(c)}</span><em>{len(P)}</em></h3>'
                 for e in P: o += f'<details class=ev><summary><b>{h(e["general"])}</b><small>{" · ".join(h(x) for x in ("★" * e["star"], e["side"], e["effect"]) if x)}</small><small><b>Comes when:</b> {h(e["needs"] or "any week")}</small></summary><div class=cards>' + ''.join(one100(dict(x, star=e['star'], side='', effect='', needs='', news='', yours=x['agreed']), same=True) for x in e['cards']) + '</div></details>'
         return o + '</section>'
-    hundred = sixth() + mean + f'<details class=old><summary>The pilot of 100 you said is good, with ten pictures: also the small news and the other kinds that have only one card</summary>{fifth}</details>'
+    DEMO = [json.loads(l) for l in open('table/p100/demo1-final.jsonl')]  # eight of the full writing's first two tables, picked by demo_pick.py
+    def demo(e):
+        m = ' · '.join(h(x) for x in ('★' * e['star'], e['side'], e['effect']) if x); return f'<article>{pic(e["title"])}<h3>{h(e["title"])}</h3><p>{h(e["text"])}</p><p class=when><b>Comes when:</b> {h(e["needs"] or "any week")}</p><small>{m}</small></article>'
+    new = f'<section id=new><h2>From the full writing <em>{len(DEMO)}</em></h2><p>Eight stories picked at random from the first two finished tables, each from another category. {{A}} and {{B}} are your units. The pictures are only a demo: the real ones come later.</p><div class=cards>{"".join(map(demo, DEMO))}</div></section>'
+    hundred = new + sixth() + mean + f'<details class=old><summary>The pilot of 100 you said is good, with ten pictures: also the small news and the other kinds that have only one card</summary>{fifth}</details>'
     hundred += f'<details class=old><summary>The third pilot of 100, with ten pictures</summary>{third}</details>'
     hundred += f'<details class=old><summary>The second pilot of 100, with its stars corrected</summary>{table100(B100, "second", "The second pilot of 100", "The one you have already read. Its stars are now given by the story.")}</details>'
     hundred += f'<details class=old><summary>The first pilot of 100, with six pictures and its stars corrected</summary>{table100(A100, "first", "The first pilot of 100", "The one you have already read.", "<div class=cards>" + "".join(one100(e, True) for e in SIX) + "</div>")}</details>'
@@ -196,5 +200,5 @@ em.y{{font-style:normal;font-size:13px;color:var(--hot)}}details.ev>summary>smal
 <p>{n1:,} are drawn by chance, at most one a week. Another {n2} are big events that come when something happens, such as a war. The last {n3} are small news.</p>
 <p>Of the {n1:,}, about 60% are good and 40% bad. Each has four versions, so the people in it can be men, women or both. A unit is a merc or a thrall.</p>
 <p>A number such as 9 for each building means the building is always part of it. One or two of the 9 need only the building. The rest can also need something more, such as a second building or a lazy worker.</p>
-<p><a class=jump href="#hundred">Read the four-variant pilot</a></p>{hundred}<h2>The whole list</h2><nav class=bars>{bars}</nav>{sm}{stars}{o}</main></body></html>"""
+<p><a class=jump href="#new">See eight finished stories with pictures</a></p>{hundred}<h2>The whole list</h2><nav class=bars>{bars}</nav>{sm}{stars}{o}</main></body></html>"""
     open(sys.argv[1], 'w').write(page)
