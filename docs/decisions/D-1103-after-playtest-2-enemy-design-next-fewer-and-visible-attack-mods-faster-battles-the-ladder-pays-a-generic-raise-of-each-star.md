@@ -3753,3 +3753,5 @@ Built: in `loot()`, when the pull is a box's contents (`inBox`), a relic Unknown
 - **Quest selection:** QC12 (round 12).
 - **Assignment:** SQ6 (round 6).
 The rules they carry are points 1978 to 2031. Next, after the compaction: the final versions of the newspaper and the quest screens.
+
+2036. **No "what they want back at the fort" end line (2026-12-22).** The designer, verbatim: "why does merc say weird things like \"back in the fort, i want my chair\" when returning?" The quest run call deals each merc alive at the end a topic for its line home; one was `home`, "what they want back at the fort" (*Claude's*, not a ruling), which drew lines off the run ("Back at the fort, I want my chair.", from a raid fought in the fort itself, where nobody comes back). So that topic is gone (`endTalk` in `quest/dialogue.ts`, with its stock lines); a merc with no topic left says the run's outcome (how it went, winning at a cost, what went wrong, pulling back alive).
