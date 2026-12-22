@@ -404,7 +404,12 @@ Each thrall look gets a weight, pieces, a collar or none and, when heavy, a sign
 > - **Lookalikes are found by reading the pose TEXTS. No vision read on the first pass;** perhaps one near release for errors such as three arms (pt 1954).
 > - **Clothed men drawn slimmer than written** are left alone (pt 1954).
 > 
-> Open: splash and sprite poses written together (as E-0213 did) or apart; where they look; the mix of big movement, attitude and quiet; how much the pose sentence says.
+> Also ruled (pt 1958):
+> - **Two phases:** the splash and its four faces first; the sprite sheet is designed after that is finished.
+> - **Eyes on the viewer** in general.
+> - **A short pose text:** what the person is doing, no minute details ("short prompts draw better").
+> 
+> Open: the mix of big movement, attitude and quiet, from the pose census of every unit in Live A Hero, NIKKE and Fate/Grand Order (E-0611); how thralls show their disposition (its own pilot, later).
 
 > **Splash notes, as settled on the wolfkin pilot (pts 1762 to 1768). Where an older line below differs, this wins.**
 > 1. **Pose:** one sentence. Lean dynamic, for any unit; vary which movement it is; calm only where the person is quiet. Formula: "Dynamic action shot: he <one big movement with his kit>, <what flies with it>, <his face>." Aim for the executioner: "he spins low, the great axe sweeping around him in a wide circle, his cloak and hair flying, eyes cold."
