@@ -296,11 +296,13 @@ CARDS.update({
              'funny, warm', 'inside, golden light from the vault', 'from the side, the chest between the two of them'),
 })
 import samples_art; CARDS.update({f'tm-{i}': (t, 0, *r) for i, (t, *r) in enumerate(samples_art.CARDS, 1)})  # the samples of the page "All the events"
+import pilot_all_art; CARDS.update({f'ta-{i}': (t, 0, *r) for i, (t, *r) in pilot_all_art.CARDS.items()})  # six of the pilot of 100 over every category
 import small_art; CARDS.update({f'sn-{i}': (t, 0, *r) for i, (t, *r) in small_art.CARDS.items()})  # the small news samples
 def card(k):
     ev, n, names, place, ppl, mood, hour, view = CARDS[k]; 
-    if k.startswith(('tx', 'ty', 'tz', 'tk', 'tl', 'tn', 'tf', 'tm', 'sn')):
-        if k.startswith('sn'): v = next(e for e in map(json.loads, open(f'{here}/table/p100/small.jsonl')) if e['title'] == ev)
+    if k.startswith(('tx', 'ty', 'tz', 'tk', 'tl', 'tn', 'tf', 'tm', 'sn', 'ta')):
+        if k.startswith('ta'): v = next(e for e in map(json.loads, open(f'{here}/table/p100/all.jsonl')) if e['title'] == ev)
+        elif k.startswith('sn'): v = next(e for e in map(json.loads, open(f'{here}/table/p100/small.jsonl')) if e['title'] == ev)
         elif k.startswith('tm'): v = next(e for f in ('p100/samples', 'p100/pilot', 'p100/favour', 'ideas/families') for e in map(json.loads, open(f'{here}/table/{f}.jsonl')) if e['title'] == ev)
         else: v = next(e for e in map(json.loads, open(here + '/table/' + {'x': 'ideas/pairs', 'y': 'ideas/mixed', 'z': 'ideas/families', 'k': 'ideas/tierups', 'l': 'ideas/tierpairs', 'n': 'p100/pilot', 'f': 'p100/favour'}[k[1]] + '.jsonl')) if e['title'] == ev)
         return dict(title=v['title'], text=v['text'], names=names, roles={}, people=ppl, mood=mood, hour=hour, view=view, place=place, ev=v)

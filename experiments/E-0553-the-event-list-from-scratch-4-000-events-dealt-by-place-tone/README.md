@@ -85,12 +85,19 @@ The designer: "just draft the list of alle vents from scratch again, and make th
 
 ## Resume here (2026-12-22)
 
-**DO THIS NEXT (point 2016): the pilot of 100 events over EVERY category, then the designer's look, then the full writing.** The designer: "do not make the same mistake where you only pilot one category, the 100 should span allt he categories".
-1. **Read the writing guide whole first** (`python3 -c "import guide; print(guide.text())"`), before one idea.
-2. **The deal is `pilot_deal.py`** (run it: 31 categories, 47 drawn + 21 big + 32 small = 100; it stops if a category of `plan.json` is missing). Inside a category take different rows of `plan.py` / `small.py`, those with no sample yet first. Star, side and needs as in the plan (about 60% good in the drawn ones).
-3. **Write as the full run will,** so the 100 are kept: a table of about 25 a call, four calls side by side, each mixing all three kinds; Opus medium through `llm.py`; two ideas an event and the better one kept; the titles told so far given; the game's own lists of peoples, traits, backgrounds and dispositions given and checked. Each row: title, text, concept, sprites (`{A}`, `{B}` or `all`), star, side, needs, effect (none for small news). One version each; the other versions come in the full run.
-4. **Check:** code rules (15-40 words, cast, sprites, lists, no digits), a fresh reader (`small_pick.py read`), a reader for twins across the 100 and everything told; read all 100 against the guide myself; at most three fix passes. Print the count a category at the end and compare it with the deal.
-5. **Show:** the 100 on the page "All the events" under their categories (cards with no picture are fine), five or six picked at random drawn, and a short message.
+**THE PILOT OF 100 OVER ALL 31 CATEGORIES IS WRITTEN (2026-12-22, point 2016), WAITING for the designer's look; the full writing starts only after their yes.** On the page "All the events", its first section.
+- **Scripts:** `pilot_deal.py` (the deal) -> `pilot_all.py` (98 seeds, four mixed tables side by side, Opus medium with the guide, two ideas a seed, 2 min 42 s) -> `table/p100/all-raw.jsonl` (196) -> `pilot_all_pick.py` (the one kept, my edits, all code checks, the count against the deal) -> `table/p100/all.jsonl`. `pilot_all_read.py` = four fresh readers and a twins reader side by side (25 s). Pictures `pilot_all_art.py` (`ta-1..6`, picked at random).
+- **The two fame events** come from the 342 already written (`table/tiers/full.jsonl`), so the pilot wrote 98.
+- **Result after three fix passes:** 31 of 31 categories as dealt, 0 code faults; clear 4 or 5 of 5 on all 100, sense 4 or 5 on 94, fun 4 or 5 on 77. The twins reader still names four loose pairs (two Inn openings, two ancient cities, two papers that let us hire a people, two honours for legends), kept as different moments.
+- **What it taught, for the full run:**
+  - 112 of the 196 drafts ran over 40 words: ask for 15 to 36 and let code send back the rest.
+  - Two ideas a seed is what fixed the twins and the thin ones: 11 of the 98 were swapped for the other idea after the reads, and 3 more (the hiring paper and both escapes) were written new by hand. Keep it.
+  - About one concept in eight showed only things (a crutch, two dice), leaving the people to the sprites: say in the prompt that the picture shows the people of the story.
+  - Titles alone do not stop a writer from telling a moment again: give the twins reader the texts, always.
+  - The writer invented one building (a Quarry): give it the list of buildings too, and check.
+  - Name the game's own facts in the seed (what the step of a building is called, what the faction's paper does); every weak card came from a thin seed.
+
+**After the designer's yes: the full writing,** kind by kind by `plan.py` and `small.py`, the same scripts with more seeds, then the versions (4 each for the drawn ones). No bulk pictures until the designer has seen the texts.
 
 **The 16 small news samples and the first autumn: the designer, "ok all very good" (point 2016).** `small_samples.py` (32 candidates side by side, Opus medium with the guide, two ideas a seed) -> `small_pick.py` (the one kept, my edits, concept and sprites; `read` = a fresh reader) -> `table/p100/small.jsonl`; pictures `small_art.py` (`sn-N`), and `small_room.py` for last week's quest (a room background of the location with the squad's sprites in front; an outdoor room's sky is see-through, so draw one). Two ideas a seed and keeping the better one worked well; watch for too many scenes at the gate.
 - **The first autumn (point 2012), a big event, once a game:** it explains winter; sample "Getting Ready for Winter" (`sn-17`). Its facts are `params.ts` calendar: change the text if those change.
