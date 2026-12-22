@@ -51,7 +51,7 @@ Blood, lights, materials, no attached style picture, and the words to avoid: [ar
 
 **The land behind** (pt 1852; D-1200): painted in three separate layers (far mountains, middle hills, near fields) for parallax, one picture per biome and season; the sky and the weather in code. A side cut-away has one horizon, so the land seen through the Gate and the open-backed rooms is the near fields of that same land.
 
-**Combat:** rooms are battle stages for raids (D-1224), and every foreground layer stays during a fight (pt 1836). *Claude's, not ruled:* the fighters stand on the corridor, in front of the room foreground and behind the rail.
+**Combat:** rooms are battle stages for raids (D-1224). A fight shows only the room's own layers, the room image and the room foreground (pt 1974, amending pt 1836): no facade, stair, walkway, decorations or rail. The fighters stand on the room's floor.
 
 **Figures in a concept scene** ([art.md section 3](art.md#people-in-any-picture)): small Shaded Mini sprites, every one a grown adult, the age read figure by figure on tiles covering the whole frame. In a whole-base view (40 or more tiny figures) name builds per people, human faces for every woman, full tunics, captives in linen shifts; leave out the Infirmary, Shrine and Reliquary (they drew crosses) and keep wolfmen and dragonkin men only (E-0605 findings).
 

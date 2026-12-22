@@ -40,9 +40,24 @@ The designer, on the list of concept art that remains (pt 1963): "oh right add q
 - **Haiku on the finals:** no cross, no text, no seam; all six figures adult.
 - **On the page:** tab "A fight at the fort" on the [Quest concept art](https://claude.ai/artifact/5Wi1xdTFkGcrPEXomZgMrp) page, after the fort reference.
 
+**Round 2 (pt 1974).** The designer: "for the fight: (1) the corridor, railing, facade etc should not be visible. Only the smithy foreground and background should be visible." `make-f2.py` writes `prompts/G1.txt`:
+- **The third picture** is now the Smithy's room image with its room foreground (`detail-9-smithy-foreground-in-room-mixed-T3.jpg`). Its layout on a Haiku 5% grid: floor 75-100%, the trough x 29-73% y 86-100%, the lantern and hook down to 36%.
+- **The fighters** stand on the room's floor just behind the trough.
+- **She carries the hand axe from the start**, after round 1's sword edits.
+- **The readers' fixes:** the trough's back rim below every foot; the hung pieces high and placed; poker and shovel for tongs; a plain coal bin, no vise; the quiver at the hip; the archer's adult cues; the hammer the one weapon crossing the gap.
+
+**Result.** Drawn first try (83 s). Haiku 7/10:
+- No wall, walkway or rail in front of the room, and everyone is on its floor.
+- The trough hides no one, the hit is clear, and the room matches the reference (the bench, coal bin and basin mostly behind the fighters).
+- No cross, no text; all six adult.
+- The figures again came out at about 35% of the frame (feet 86%, heads 45-54%).
+- Weak spot: the busy tool wall behind heads and health bars.
+
+On the page as tab "A fight at the fort, round 2", after the room reference.
+
 ## Verdict
 
-Waiting on the designer: which framing, and whether the fighters stand on the walkway.
+Waiting on the designer: does the room-only fight read, and the size.
 
 ## Next
 
