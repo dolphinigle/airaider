@@ -56,7 +56,16 @@ Round 4 (2026-12-22, pt 2001): `make-r4.py` + `fix-r4.py` (the readers' fixes, a
 - **Checks (Haiku):** every label right, no placeholders, no crosses, everyone adult, faces square; markers checked on each marked copy (three moved).
 - On the page as the tab "Screens, round 4", clean and marked copies with legends (`page-r4.py`).
 
+Round 5 (2026-12-22, pts 2007, 2011): `make-r5.py` + `fix-r5.py` (the readers) + `fix-r5b.py` (faction notices, full threat facts); three pictures; no marked copies (the designer: the numbered markers are not concept art).
+- **PE, the paper:** every story picture fills its frame with its title over it; the left column as eight minor-news picture tiles, more below; the lead without a cast; four-week seasons; the filler in spare space. Off: the tiles' mercs came out painted in, not as outlined sprites; the lead's frame is about 1.76 (left full-frame, as asked).
+- **QC5, quest selection:** posters three across, six visible, the seventh scrolls; each a quest notice on its giver's paper (company cream with a tack, the Elven Woods' pale green with vines and leaf and crescent symbols, the Wolfkin Tribes' rough hide with claw scratches and a bone fang, the Southern Isles' saffron with teal waves, the threats' dark red); the threats with every fact plus the deadline and "If nobody goes" (v5: events/threats.ts; rounds 4 and 5 had cut them by mistake); the map's points with lines to small tags, none crossing. A first draw before the faction note was set aside (`raw/pics/QC5-v0.png`).
+- **SQ5, assignment:** seven quest tabs to switch; the picked quest's card at the left; the stage, seats and summary in the middle; the selector with icon filters that toggle on their own and its sort menu open with every skill as an icon, sorted by Survival. Off: the faction tabs got only a thin coloured edge; the Wolfkin card's paper came out tan. First draw set aside (`raw/pics/SQ5-v0.png`).
+- **Checks (Haiku):** every label right, no placeholders, no crosses, everyone adult, faces square.
+- On the page as the tab "Screens, round 5" (`page-r5.py`).
+
 Quest board QS used one built-in Codex image generation with `prompts/QS.txt` verbatim, followed by the quest fight and world map references in that order. The opaque 1672 × 941 PNG is in `raw/pics/QS.png`, verified byte-for-byte against the generated file. The design review is pending.
+
+SQ5 used one built-in Codex generation with `prompts/SQ5.txt` verbatim and the quest fight and Shaded Mini G sheet references in that order. The opaque 1672 × 941 PNG in `raw/pics/SQ5.png` matches the generated file byte-for-byte. The sort menu sits above the first row of portraits. Design review is pending.
 
 ## Verdict
 
