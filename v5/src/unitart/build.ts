@@ -6,6 +6,7 @@ import type { UnitLook } from '../engine/types';
 import type { Deal } from './deal';
 import type { ArtInput } from './input';
 import { artRace } from './input';
+import { soundNote, type SoundNote } from './sound';
 import { tidy } from './tidy';
 import { MOODS, SHEET_SLOTS, SLOTS } from './write';
 
@@ -27,6 +28,7 @@ export type ArtSpec = {
     rest: PoseAB; work: PoseAB & { trade: string };
   };
   _kit: string[];
+  _sound?: SoundNote; // D-1103 point 1990: what its fight sounds like, for the sprites drawn from it
 };
 export type Source = number | 'own' | 'missing';
 
@@ -69,6 +71,7 @@ export function buildPoses(m: ArtInput, d: Deal, a: Record<string, unknown>, cur
   const old = cur.spec as unknown as ArtSpec, sources: Record<string, Source | string> = { ...cur.sources };
   const poses = posesOf(m, d, a.poses, SHEET_SLOTS, sources);
   const spec = tidy<ArtSpec>({ ...old, poses: { ...(poses as ArtSpec['poses']), splash: old.poses.splash } });
+  const sound = soundNote(a, spec); if (sound) spec._sound = sound;
   return { look: { ...cur, sources, spec: spec as unknown as Record<string, unknown> }, spec };
 }
 
@@ -109,6 +112,7 @@ export function build(m: ArtInput, d: Deal, a: Record<string, unknown>): { look:
     height_cm: m.heightCm, ...(posture ? { posture } : {}), ...(str(a.vignette) ? { vignette: str(a.vignette) } : {}),
     faces, poses: poses as ArtSpec['poses'], _kit: carried,
   });
+  const sound = soundNote(a, spec); if (sound) spec._sound = sound;
   const lookOut: UnitLook = {
     seed: typeof d.seed === 'number' ? d.seed : 0,
     look: { look, clothes: cv as string, gear: gv as string, colours },

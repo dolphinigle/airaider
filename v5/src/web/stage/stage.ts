@@ -13,7 +13,8 @@ import { FX, clamp, easeIO, elementOf, lerp, rnd, type WorkMaterial } from './fx
 import { Particles } from './particle-system';
 import { QUALITY, type Quality, type QualitySpec } from './quality';
 import { CurioOnStage, FOOT, H, Land, UNIT_H, W, Weather, breathShows, cleanSources, coverLight, drawSky, lightAt, loadImage, loadJson, sunAt, underlay, weatherLook, type CurioArt, type RoomArt, type RoomUnder } from './room';
-import { ambOf, wxOf, stepSound, type SoundCue, type SoundHook, type SoundName } from './sound';
+import { groundOf } from '../audio/labels';
+import { ambOf, detailOf, openBed, wxOf, stepSound, type SoundCue, type SoundHook, type SoundName } from './sound';
 
 /** E-0399's world scale: px per cm in world px (a 180 cm unit is 153 world px tall); the stage maps world px onto the room's px by Z. */
 const PXCM = 0.85, Z = UNIT_H / (180 * PXCM), WW = W / Z, GY = FOOT / Z;
@@ -35,7 +36,7 @@ export type StageBeat =
   // opens it with state 'open' (D-1116: the boss's hoard comes forward and opens)
   // add: a reward curio beside the room's own (D-1103 point 742: one curio a reward kind at the quest's end); naming it again moves or opens it
   | { t: 'curio'; curio: string | null; state?: 'closed' | 'open'; x?: number; scale?: number; move?: number; add?: boolean }
-  | { t: 'check'; actor: string; pass: boolean; impact?: WorkMaterial | 'none'; word?: string } // the checker steps up, works, the curio opens or holds
+  | { t: 'check'; actor: string; pass: boolean; impact?: WorkMaterial | 'none'; word?: string; act?: string; thing?: string } // the checker steps up, works, the curio opens or holds
   | ({ t: 'attack' } & AttackSpec)                                      // one fight action (beat.ts)
   | { t: 'status'; actor: string; set: Partial<Status>; hp?: number; dead?: boolean; shield?: number; ready?: number | null; cd?: number } // dead false: stands again (a downed merc at the next node, D-1116)
   | { t: 'say'; actor: string; text: string; ms?: number; wait?: boolean; voice?: string } // voice: the face sound the owner plays with it (D-1103 point 954)
@@ -54,6 +55,9 @@ const sharedJson = new Map<string, Promise<any>>();
 const jsonOnce = (src: string): Promise<any> => { let p = sharedJson.get(src); if (!p) { p = loadJson(src); sharedJson.set(src, p); } return p; };
 export interface StageOptions { quality?: Quality; onSound?: SoundHook; onCue?: (name: string, data: any) => void; assetBase?: string; hud?: boolean }
 export interface StageStats { fps: number; frameMs: number; drawMs: number; parts: number }
+
+/** A curio act that is speech, by the merc's own voice; and the acts too long to repeat at each stroke. */
+const SPOKEN: Record<string, string> = { talk: 'base', threaten: 'angry' }, LONG = new Set(['heave', 'pour', 'burn', 'read', 'magic', 'pray', 'music', 'shoot']);
 
 interface Runner { ready?: Promise<unknown>; done: boolean; step(dt: number): void; finish(): void }
 
@@ -254,7 +258,7 @@ export class Stage implements BeatHost {
     if (!role.startsWith('walk')) return;
     const g = u.P(u.fr().points.ground), loc = this.loc; this.fx.puff(g[0], g[1], u.f);
     const own = this.room ? this.own?.[this.room.slug]?.step : undefined; // a hold room's own footstep (D-1103 point 887)
-    if (own) this.sound(own, 0.5); else if (loc) this.sound(stepSound(loc.type, this.cover, this.weather), 0.5);
+    if (own) this.sound(own, 0.5); else if (loc) this.sound(stepSound(loc.type, this.cover, this.weather, groundOf(loc.dir, this.room?.slug ?? '')), 0.5);
   };
   private walkRunner(slug: string, setup: StageBeat[]): Runner {
     const p = this.loadRoom(slug); let art: RoomArt | null = null; p.then((a) => { art = a; }, () => {});
@@ -303,16 +307,30 @@ export class Stage implements BeatHost {
     if (!a) return { done: true, step: () => {}, finish: () => {} };
     const home = this.slotX(a);
     const target = (): number => { const bx = cu?.box(); return bx ? bx.x / Z - a.figH() * 0.32 : WW * 0.6; };
+    let strokes = 0, answer: (() => void) | null = null;
+    const person = b.thing === 'man' || b.thing === 'woman';
+    // what the merc does, heard as it works: words in its own voice, a long act once, any other at each stroke (E-0616)
+    const work = (): void => {
+      if (!b.act || (strokes++ && (SPOKEN[b.act] || LONG.has(b.act)))) return;
+      if (SPOKEN[b.act]) this.cue('check-speak', { actor: a.id, voice: SPOKEN[b.act] }); else this.sound(`act-${b.act}`);
+    };
     const workHook = (u: Actor, role: string): void => {
       this.stepHook(u, role);
+      if (role === 'work-b' || role === 'attack') work();
       if (role !== 'work-b' || b.impact === 'none') return;
       const F = u.fr('work-b'), it = u.mainItem(F), e = (it && (it.tip || it.head || it.emit || it.strike)) || F.points.handF || F.points.chest, q = u.P(e, 'work-b');
       this.fx.work(b.impact ?? 'wood', q[0], q[1], u.f);
     };
     const result = (): void => {
       this.cue('check-result', { actor: a.id, pass: b.pass });
-      if (b.pass) { cu?.open(); a.force = a.has('celebrate') ? 'celebrate' : null; this.sound('pass'); this.sound(cu?.art.form === 'person' ? 'door' : 'lock-open', 0.7); }
+      if (b.pass) { cu?.open(); a.force = a.has('celebrate') ? 'celebrate' : null; this.sound('pass'); }
       else { if (cu) cu.shake = 1; this.sound('fail'); const bx = cu?.box(); if (bx) { this.fx.puff((bx.x + bx.w / 2) / Z, FOOT / Z, -1, '#9a9a9a'); if (b.word) this.fx.text((bx.x + bx.w / 2) / Z, bx.y / Z, '', '#fff', 20, b.word, '#d8dbe2', 1.6); } }
+      // then the curio's own answer: a person speaks, a thing opens or holds
+      answer = (): void => {
+        if (person) this.cue('person-speak', { seed: cu?.art.slug ?? '', sex: b.thing, voice: b.pass ? 'happy' : 'angry', cut: true });
+        else if (b.thing) this.sound(`${b.pass ? 'open' : 'shut'}-${b.thing}`);
+        else if (b.pass) this.sound(cu?.art.form === 'person' ? 'door' : 'lock-open', 0.7);
+      };
     };
     const r: Runner = { done: false,
       step: (dt) => {
@@ -320,6 +338,7 @@ export class Stage implements BeatHost {
         if (phase === 0) { step = this.walkTo(a, target(), 600); this.sound('check-step'); phase = 1; }
         if (phase === 1 && step!(dt)) { phase = 2; t = 0; a.onFrame = workHook; a.loop = a.has('work') ? { roles: ['work', 'work-b'], ms: 300 } : { roles: ['windup', 'attack'], ms: 300 }; this.cue('check-roll', { actor: a.id, pass: b.pass }); }
         if (phase === 2 && t > 1.2) { phase = 3; t = 0; a.loop = { roles: ['idle', 'idle-b'], ms: 520 }; a.onFrame = this.stepHook; result(); }
+        if (phase === 3 && t > 0.2 && answer) { answer(); answer = null; }
         if (phase === 3 && t > 0.9) { phase = 4; a.force = null; step = this.walkTo(a, home, 600); }
         if (phase === 4 && step!(dt)) r.done = true;
       },
@@ -339,11 +358,12 @@ export class Stage implements BeatHost {
   }
 
   // ------------------------------------------------------------------ sound and cues
-  sound(name: SoundName, volume?: number): void { this.onSound?.({ name, kind: 'once', ...(volume !== undefined ? { volume } : {}), ...(this.cover === 'indoor' && (name === 'thunder' || name.startsWith('wx:')) ? { muffled: true } : {}) }); }
+  sound(name: SoundName, volume?: number, rate?: number): void { this.onSound?.({ name, kind: 'once', ...(volume !== undefined ? { volume } : {}), ...(rate !== undefined ? { rate } : {}), ...(this.cover === 'indoor' && (name === 'thunder' || name.startsWith('wx:')) ? { muffled: true } : {}) }); }
   cue(name: string, data: any): void { this.onCueFn?.(name, data); }
   private syncLoops(): void { // the ambience by place and the weather layer over it, muffled indoors
     const want = new Map<string, SoundCue>(), muffled = this.cover === 'indoor';
-    const amb = this.loc && !this.own ? ambOf(this.loc.dir) : undefined; if (amb) want.set(amb, { name: amb, kind: 'loop-start' });
+    const amb = this.loc && !this.own ? ambOf(this.loc.dir) : undefined; if (amb) want.set(amb, { name: amb, kind: 'loop-start', muffled: muffled && openBed(this.loc!) });
+    const detail = this.room ? detailOf(this.room.sources) : undefined; if (detail) want.set(detail, { name: detail, kind: 'loop-start' });
     const wx = wxOf(this.weather); if (wx) want.set(wx, { name: wx, kind: 'loop-start', muffled });
     for (const [k, c] of this.loops) { const w = want.get(k); if (!w || w.muffled !== c.muffled) { this.onSound?.({ ...c, kind: 'loop-stop' }); this.loops.delete(k); } }
     for (const [k, c] of want) if (!this.loops.has(k)) { this.loops.set(k, c); this.onSound?.(c); }

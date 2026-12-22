@@ -2,6 +2,7 @@
 // facts, its dealt body, height and trade, the numbered suggestions and pose ideas, the pose rules and the answer's shape. The
 // constants are write.py's, word for word; the Traits line is the merc's own traits (D-1212: Body type, Tall and Short among them).
 
+import { SOUND_SHAPE } from './sound';
 import { thrallTemperament, type Deal } from './deal';
 import { DISPOSITION_GLOSS } from '../engine/roster/archetypes';
 import type { ArtInput } from './input';
@@ -227,6 +228,7 @@ export function renderWrite(m: ArtInput, d: Deal): { system: string; user: strin
     ' "colours": [<first>, <second>, <third>]   (each a number or your own "name #hex"),',
     ' "gear": <number> or "<your own line, under 10 words>",',
     ` "carried": ${carried},`,
+    ...SOUND_SHAPE,
     th ? ' "name": "<the art label: race, the word thrall and what they work at, in three or four words, e.g. Elf thrall herb-gatherer; not the thrall\'s own name>",'
       : ' "name": "<the art label: race and fighting role in three or four words, e.g. Southerner brass stargazer; not the merc\'s own name>",',
     ` "body": "<the build, 12-25 words, adult: the body type by name, then its muscles or softness in full${idea ? `; the dealt body type's build, with the ${m.fur === 'furry' ? 'fur and tail' : m.fur === 'scales' ? 'scales and tail' : 'skin'} colours of the appearance idea you adapt` : ''}>",`,
@@ -260,7 +262,7 @@ export const SHEET_SLOTS = SLOTS.filter(k => k !== 'splash');
  */
 export function renderPoses(m: ArtInput, d: Deal, look: { look: string; clothes: string; gear: string; body: string }): { system: string; user: string } {
   const p = parts(m), th = m.thrall ? thrallLines(m, d, look.clothes) : null, who = th ? 'thrall' : 'merc'; // D-1103 point 1081
-  const shape = ['{', ' "poses": {', ...poseShape(SHEET_SLOTS, who), ' }', '}'].join('\n');
+  const shape = ['{', ...SOUND_SHAPE, ' "poses": {', ...poseShape(SHEET_SLOTS, who), ' }', '}'].join('\n');
   const user = [
     `Pose the sprites of this ${th ? 'thrall' : 'mercenary'}. The game already decided who they are, and their look is already drawn. You decide how they pose, by their traits, archetypes, lore and fighting.`,
     `For each pose: build it on one of its ideas (say which number in "from") and adapt the words to this ${who}, or write your own ("from": "own").`,

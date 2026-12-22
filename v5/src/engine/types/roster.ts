@@ -152,7 +152,11 @@ export interface ArtSet {
   /** D-1103 point 1242: the look, splash and faces only (a first draw): the unit's sprites are still the shared ones (web/look.ts spriteBase)
    *  until 'Redraw poses and sprites' draws its own from this splash */
   splashOnly?: true;
+  /** What these sprites sound like, the writer's words (D-1103 point 1990); absent: by the drawn weapon's shape. */
+  sound?: UnitSound;
 }
+/** Words from the closed lists of src/unitart/sound.ts: what a unit's attack sounds like, what a blow meets, an enemy's cry. */
+export interface UnitSound { weapon: string; body: string; voice?: string }
 /** D-1209, D-1211: the look one regenerate wrote (src/unitart build() fills it). The pose and face lines live in `spec` (its poses, faces). */
 export interface UnitLook {
   seed: number;            // the suggestion deal's seed

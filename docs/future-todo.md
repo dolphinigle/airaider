@@ -521,7 +521,7 @@ The designer, verbatim: "add a todo to merge the quest prompts into one prompt i
 
 ## FT-059 — Hit sounds by attack type
 
-**Status:** open, the real game (D-1103 point 782) · **Reported:** 2026-12-01
+**Status:** built in v5 (D-1103 point 1990, [sound.md](design/sound.md)); the real game carries it (D-1103 point 782) · **Reported:** 2026-12-01
 
 The designer, verbatim: "add todo for sound design in real game should have different sound depending on attack type, e.g., blade, blunt, etc." So a hit's sound follows the attack's kind (blade, blunt, pierce, arrow, bite or claw, the magic elements), on top of today's sounds by what is struck (E-0405's hit-flesh, hit-metal, hit-wood, ...).
 

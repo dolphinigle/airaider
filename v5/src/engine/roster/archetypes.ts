@@ -81,7 +81,7 @@ export const ARCHETYPE_SHOWN: Readonly<Record<string, string>> = {
 };
 /** The archetype as the player reads it (point 1142): the plain name where the stored word is a fandom term. */
 export const archetypeShown = (word: string): string => ARCHETYPE_SHOWN[word.toLowerCase()] ?? word;
-const hyphen = (n: string): string => n.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+export const hyphen = (n: string): string => n.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 /** D-0761, D-0785, D-0954: a unit's voice set (E-0365's ids: the archetype's name in hyphens, then the gender): its `voice` pick, else its
  *  first archetype; a thrall the set of that archetype's thrall temperament (`thrall-<temperament>--<gender>`, D-0861); null without
  *  either. Looks only: the GUI plays the set's clips. */

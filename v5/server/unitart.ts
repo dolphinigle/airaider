@@ -43,6 +43,8 @@ import type { ArtInput } from '../src/unitart/input';
 import type { InstalledLook } from '../src/unitart/shared';
 import { noBulge, SHEET_SIZE, SHEET_TEMPLATE, SPLASH_SIZE, sheetPrompt, splashPrompt } from '../src/unitart/prompts';
 import { applyLookEdits, lookText, poseText } from '../src/unitart/edits';
+import { soundOfSpec } from '../src/unitart/sound';
+import { lookSound } from '../src/web/audio/labels';
 import { BULGE, renderPoses, renderWrite, WRITE_CALL } from '../src/unitart/write';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -414,9 +416,11 @@ async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<RegenResult
     // a part keeps the other half's flags from the current set
     const kept = (cur?.art?.checks?.flags ?? []).filter(x => (keepsSprites || lost ? !isSplashFlag(x) : isSplashFlag(x)));
     const flags = [...mine, ...kept];
+    // point 1990: the sound goes with the sprites: the new sheet's own words, else what the kept sprites had
+    const sound = !keepsSprites && !lost ? soundOfSpec(look.spec as Partial<ArtSpec>) : ownSprites ? cur?.art?.sound : fromSet ? lookSound(fromSet) : undefined;
     const art: ArtSet = {
       base: `img/gen/${name}/u`, drawnCm: setSp ? setSp.cm : (keepsSprites || lost) && ownSprites ? cur!.art!.drawnCm : input.heightCm, week: 0,
-      checks: { ok: !flags.length, flags }, costUsd: usd, ...(splashOnly || (lost && !ownSprites) ? { splashOnly: true as const } : {}),
+      checks: { ok: !flags.length, flags }, costUsd: usd, ...(splashOnly || (lost && !ownSprites) ? { splashOnly: true as const } : {}), ...(sound ? { sound } : {}),
     };
     runLog({ ok: true, art, readSource: report.read?.source, haikuListUsd: report.cost?.haiku_list_usd ?? 0, ...(from || fromSet ? { kept: from || fromSet } : {}) });
     return { look, art, run, part, ...(typeof report.read?.source === 'string' ? { readSource: report.read.source as string } : {}) };

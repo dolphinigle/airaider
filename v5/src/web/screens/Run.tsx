@@ -26,13 +26,14 @@ import { SKILL_ICON, byId, cap, mercImg, pct, squadUnit, markFull } from '../loo
 import { GoodOr } from '../GoodIcon';
 import { Face } from '../ui';
 import { CountUp, Drawer, Gauge, IconBtn, NodeChip, Ring, Tabs, tip, useUnitCard, type ChipState } from '../kit';
-import { preloadVoices, speak, type VoiceKey } from '../voice';
+import { curioSound } from '../audio/labels';
+import { preloadAs, preloadVoices, speak, speakAs, type VoiceKey } from '../voice';
 import { ModChips, TypeChips } from './parts';
 import { FoeCard, type FoeLive } from './RunFoe';
 import type { ScreenProps } from './props';
 import { SkillIcon } from '../SkillIcon';
 import { StageView, foeSheet, type Quality, type Stage, type StageBeat } from '../stage';
-import { chimeOf, newMemo, nodeHour, nodeRoom, planNode, questAssets, type BossView, type CheckView, type LootFrom, type LootPiece, type QItem, type UiStep, pieceHtml } from '../quest/beats';
+import { chimeOf, newMemo, nodeCurio, nodeHour, nodeRoom, planNode, questAssets, type BossView, type CheckView, type LootFrom, type LootPiece, type QItem, type UiStep, pieceHtml } from '../quest/beats';
 import { NowPlaying } from '../sound';
 import { stageSound } from '../quest/sound';
 import { GFX, loadGfx } from '../stage/quality';
@@ -191,7 +192,11 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting, aiOn }: Scre
     for (const a of fxRef.current?.getAnimations({ subtree: true }) ?? []) { if (paused || carded) a.pause(); else a.play(); }
   }, [paused, carded]);
   useEffect(() => { try { localStorage.setItem(GFX, quality); } catch { /* storage off */ } }, [quality]);
-  useEffect(() => { preloadVoices(squad.map(id => squadUnit(first.current, id))); }, []); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => {
+    preloadVoices(squad.map(id => squadUnit(first.current, id)));
+    const dir = questLocation(q).dir; // the people its checks talk to
+    q.nodes.forEach((n, i) => { if (n.kind !== 'check') return; const c = nodeCurio(q, i), { thing } = curioSound(dir, c, n.skill); if (thing === 'man' || thing === 'woman') preloadAs(c, thing, ['happy', 'angry']); });
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => { // the space bar pauses; Enter answers the click before a fight or a claim
     const key = (e: KeyboardEvent): void => {
       if (e.repeat || foeOpen.current || (e.target as HTMLElement | null)?.closest('input, textarea, select, [contenteditable]')) return;
@@ -259,7 +264,7 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting, aiOn }: Scre
     void fly('💀', 'kill', p, to, 650, 34).then(() => setKills(k => ({ ...k, [killer]: (k[killer] ?? 0) + 1 })));
   };
   const squadSet = new Set(squad);
-  const onCue = (name: string, d: { target?: string; actor?: string; key?: string; index?: number; dmg?: number; kill?: boolean; voice?: string }): void => {
+  const onCue = (name: string, d: { target?: string; actor?: string; key?: string; index?: number; dmg?: number; kill?: boolean; voice?: string; seed?: string; sex?: string; cut?: boolean }): void => {
     if (ctl.current.all) return;
     if (name === 'hit' && d.target && d.actor) {
       if (squadSet.has(d.actor) && !squadSet.has(d.target) && d.dmg) setMeter(m => ({ ...m, [d.actor!]: (m[d.actor!] ?? 0) + d.dmg! }));
@@ -269,6 +274,8 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting, aiOn }: Scre
       else if (d.index === 0 && squadSet.has(d.actor) && Math.random() < 0.3) speak(squadUnit(first.current, d.actor), 'attack');
     } else if (name === 'kill' && d.target && d.actor && squadSet.has(d.actor) && !squadSet.has(d.target)) credit(d.target, d.actor);
     else if (name === 'say' && d.actor && squadSet.has(d.actor)) speak(squadUnit(first.current, d.actor), (d.voice ?? 'base') as VoiceKey, true); // point 954: a line's grunt
+    else if (name === 'check-speak' && d.actor) speak(squadUnit(first.current, d.actor), (d.voice ?? 'base') as VoiceKey, true);
+    else if (name === 'person-speak') speakAs(d.seed ?? '', d.sex ?? 'man', (d.voice ?? 'base') as VoiceKey, !!d.cut); // a curio's person, an enemy
     else if (name === 'check-roll') setRoll('go');
     else if (name === 'check-result') setRoll('done');
   };
@@ -352,7 +359,8 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting, aiOn }: Scre
           break;
         }
         case 'cutin': { const key = seq.current++; setCut({ actor: u.actor, move: u.move, el: u.el, key }); stageSound({ name: 'cutin', kind: 'once' }); await sleep(CUTIN_MS); setCut(x => (x?.key === key ? null : x)); break; }
-        case 'sound': stageSound({ name: u.name, kind: 'once', ...(u.volume != null ? { volume: u.volume } : {}) }); break;
+        case 'sound': stageSound({ name: u.name, kind: 'once', ...(u.volume != null ? { volume: u.volume } : {}), ...(u.rate != null ? { rate: u.rate } : {}) }); break;
+        case 'cry': speakAs(u.seed, u.sex, 'attack'); break;
         case 'fight': c.fighting = u.on; setFighting(u.on); break;
         case 'victory': if (run0) setVictoryMusic(run0.quest.id, seasonAt(live.current, live.current.week).name.toLowerCase(), atHome(run0.quest) ? 'stronghold' : questLocation(run0.quest).dir); break;
         case 'end': setBanner(u.result === 'win' ? 'Quest complete' : u.result === 'retreat' ? 'The squad pulls back' : u.result === 'wipe' ? 'Wiped out' : 'Quest failed'); break;

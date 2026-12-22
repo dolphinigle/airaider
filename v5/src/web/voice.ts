@@ -6,6 +6,8 @@
 // beyond the unit's voice pick, and nothing is changed.
 import { useEffect } from 'react';
 import { voiceSetOf } from '../engine/roster';
+import { ARCHETYPES, hyphen } from '../engine/roster/archetypes';
+import { hashPick } from '../engine/util';
 import type { Merc } from '../engine';
 import type { Mood } from './look';
 import { preloadVoice, voiceClip } from './sound';
@@ -24,6 +26,10 @@ export function speak(m: Who, key: VoiceKey, cut = false): void {
   if (!set) return;
   voiceClip(url(set, LINES.has(key) ? `${key}-${1 + Math.floor(Math.random() * 2)}` : key), cut);
 }
+/** Anyone else who speaks on the stage (an enemy, a curio's person): one of the recorded voices of their sex, always the same for the same `seed`. */
+export function speakAs(seed: string, sex: string, key: VoiceKey, cut = false): void { voiceClip(asUrl(seed, sex, key), cut); }
+const asUrl = (seed: string, sex: string, key: VoiceKey): string => url(`${hyphen(hashPick(seed, ARCHETYPES).name)}--${sex}`, key);
+export const preloadAs = (seed: string, sex: string, keys: readonly VoiceKey[]): void => preloadVoice(keys.map(k => asUrl(seed, sex, k)));
 /** the sound for the face a unit shows (a speech bubble's) */
 export const speakFace = (m: Who, mood: Mood = 'neutral'): void => speak(m, FACE[mood]);
 /** load the units' clips ahead */

@@ -5,7 +5,7 @@ import { createRequire } from 'node:module';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { lightAt, sunAt, weatherLook, breathShows, coverLight } from '../src/web/stage/room';
-import { stepSound, ambOf, wxOf } from '../src/web/stage/sound';
+import { detailOf, stepSound, ambOf, wxOf } from '../src/web/stage/sound';
 import { QUALITY } from '../src/web/stage/quality';
 import { DEMO_LOC, demoBeats, demoPlan } from '../src/web/stage/demo';
 import { Particles } from '../src/web/stage/particle-system';
@@ -46,6 +46,13 @@ describe('the stage', () => {
     expect(events.has('thunder')).toBe(true);
     for (const t of Object.keys(LOCATION_TYPES)) for (const c of ['outdoor', 'sheltered', 'indoor']) for (const w of ['clear', 'rain', 'snowfall']) expect(events.has(stepSound(t, c, w))).toBe(true);
     expect(stepSound('Wilderness', 'outdoor', 'clear')).toBe('step-dirt');
+    expect(stepSound('Stronghold', 'indoor', 'snowfall', 'cloth')).toBe('step-cloth');
+    expect(stepSound('Waterside', 'outdoor', 'snowfall', 'water')).toBe('step-water');
+    expect(stepSound('Waterside', 'outdoor', 'snowfall', 'wood')).toBe('step-snow');
+    expect(stepSound('Wilderness', 'outdoor', 'rain', 'dirt')).toBe('step-mud');
+    expect(stepSound('Wilderness', 'outdoor', 'rain', 'stone')).toBe('step-stone');
+    expect(detailOf([{ type: 'leaves' }, { type: 'water' }, { type: 'flame' }])).toBe('room-fire');
+    expect(detailOf([{ type: 'leaves' }])).toBeUndefined();
     expect(stepSound('Stronghold', 'indoor', 'rain')).toBe('step-stone');
   });
   it('has three graphics settings, cheaper as they go down', () => {

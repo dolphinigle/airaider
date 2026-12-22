@@ -3,7 +3,7 @@
 // volume inside their event's range; loops play gapless (the files loop clean) with short fades in and out, and muffle (lowpass and
 // less gain) under a roof. Buses: effects, ambience (beds, weather, fire), streamed music, under a master and a soft compressor.
 // The browser's autoplay rule: nothing exists before the first gesture (unlock); loops asked for before it start on it.
-import { busOf, fileOf, isLoop, loopParams, shotParams, sliderGain, SOUND_BASE, SOUNDS, type Bus, type CueLike } from './table';
+import { busOf, fileOf, filesOf, isLoop, loopParams, shotParams, sliderGain, SOUND_BASE, SOUNDS, type Bus, type CueLike } from './table';
 
 export interface Levels { muted: boolean; master: number; effects: number; ambience: number; music: number }
 export interface Cue extends CueLike { kind: 'once' | 'loop-start' | 'loop-stop' }
@@ -73,7 +73,7 @@ function load(file: string): Promise<AudioBuffer | null> {
 }
 /** Fetch and decode every one-shot ahead, one at a time in the background (1.5 MB), so the first hit of a fight is on time. */
 function warm(): void {
-  const files = Object.entries(SOUNDS).filter(([, t]) => !t.loop).map(([, t]) => t.file);
+  const files = [...new Set(Object.values(SOUNDS).filter(t => !t.loop).flatMap(filesOf))];
   const next = (): void => { const f = files.shift(); if (f && ctx) void load(f).then(next); };
   next();
 }

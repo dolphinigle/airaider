@@ -4,6 +4,7 @@
 // the idle frame's ground x and each frame's own ground y (so a crouch or a kneel stays on the walking line).
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import { Particles, type Emitters, type ParticleSource } from './particle-system';
+import type { UnitSound } from '../../engine/types';
 import { COL, EL, type Element, type World, clamp, easeOut, glowAt, lerp, rgba, rnd, silhouette } from './fx';
 
 export type P2 = [number, number];
@@ -16,7 +17,7 @@ export interface FxRead { v?: number; set?: string; layout?: string; frames: Rec
 /** Where a unit's art lives. `base` is the sheet's URL prefix: frames at `${base}-${role}.webp`, the read at `${base}.fx.json`. */
 /** `drawnCm`: a regenerated set (D-1215) is cut at one scale, CANVAS_PPC px a cm at this height (its height read), so the actor scales by
  * it; any other sheet maps its idle's box to `cm`, which counts a weapon held up over the head as height. */
-export interface SheetRef { base: string; kind: 'merc' | 'foe'; cm: number; material?: string; drawnCm?: number }
+export interface SheetRef { base: string; kind: 'merc' | 'foe'; cm: number; material?: string; drawnCm?: number; sound?: UnitSound } // sound: its words (audio/labels.ts)
 /** The regenerate's cut canvas: 220 cm on 501 px (server/unitart/cut.py PPC_CANVAS). */
 export const CANVAS_PPC = 501 / 220;
 /** A loaded sheet: the read (or a fallback built from the frames' alpha when the read is missing) and the frame images. */

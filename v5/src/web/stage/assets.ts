@@ -7,6 +7,7 @@ import { elementOf, type Element } from './fx';
 import UNIT_ART from '../unit-art.json';
 import FOE_ART from '../foe-art.json';
 import FOE_ARCH from '../foe-arch.json';
+import { foeSound, lookSound } from '../audio/labels';
 import type { SheetRef } from './actor';
 import { foeSheetSlug, shownCm, spriteBase, spriteUnit, type ArtUnit } from '../look';
 import { installedLook } from '../../unitart/shared';
@@ -32,7 +33,8 @@ export const mercSheetOf = (m0: ArtUnit): SheetRef | null => {
   const m = spriteUnit(m0)!, base = spriteBase(m); // D-1103 point 1242: a splash-only set fights in the shared sprites
   const shared = installedLook(m);
   const drawnCm = m.artSet?.drawnCm ?? (shared?.canvas === 'v3' ? shared.drawnCm ?? shared.cm : undefined);
-  return base ? { base, kind: 'merc', cm: shownCm(m0), material: 'flesh', ...(drawnCm !== undefined ? { drawnCm } : {}) } : null;
+  const sound = m.artSet ? m.artSet.sound : base ? lookSound(base) : undefined;
+  return base ? { base, kind: 'merc', cm: shownCm(m0), material: 'flesh', ...(drawnCm !== undefined ? { drawnCm } : {}), ...(sound ? { sound } : {}) } : null;
 };
 /** The element a merc's or thrall's weapon glows with, its attack's conversion (an enchanted attack's 'to' mod); null without one. The fight
  * and every sprite outside it (SpriteFx: the base, the week report, the homecoming, the merc card) read it here (D-1103 point 1205). */
@@ -58,7 +60,8 @@ export const foeArchSheet = (type: string, arch: string | undefined, base = '', 
   const ranked = version === 'normal' ? normal : `${normal}--${version}`;
   const key = ARCH[ranked] ? ranked : normal, a = ARCH[key];
   if (!a) return foeSheet(type, base);
-  return { base: `${base}img/units/foes/arch/${key}`, kind: 'foe', cm: a.cm, material: FOE_MATERIAL[foeSlugOf(type)] ?? 'flesh', ...(a.drawnCm ? { drawnCm: a.drawnCm } : {}) };
+  const sound = foeSound(key);
+  return { base: `${base}img/units/foes/arch/${key}`, kind: 'foe', cm: a.cm, material: FOE_MATERIAL[foeSlugOf(type)] ?? 'flesh', ...(a.drawnCm ? { drawnCm: a.drawnCm } : {}), ...(sound ? { sound } : {}) };
 };
 
 export const foeBossImage = (type: string, arch: string | undefined, base = ''): string => {

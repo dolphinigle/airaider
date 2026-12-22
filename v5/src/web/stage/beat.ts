@@ -5,7 +5,8 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import { Actor, END, DOT_TYPE, arcPoints, sweepBand, type FxArc, type FxItem } from './actor';
 import { Beam, COL, EL, FX, Pillar, Proj, RIM, SPEED, Stream, clamp, easeIn, easeIO, easeOut, glowAt, lerp, rgba, rnd, waveFx, type Element, type World } from './fx';
-import { HIT_SOUND, type SoundName } from './sound';
+import { bodyOf, lowBy, weaponOf } from '../audio/labels';
+import type { SoundName } from './sound';
 
 const CONTACT = new Set(['blade', 'haft', 'point', 'flexible', 'unarmed', 'natural', 'companion']);
 export const TELE = { light: 180, normal: 260, heavy: 380 }, REL = { light: 80, normal: 100, heavy: 120 }, STREAM = { light: 250, normal: 350, heavy: 500 };
@@ -36,7 +37,7 @@ export interface AttackSpec {
   ability?: string; // shown over the attacker on use (point 165)
   key?: string | number; // the caller's id for this action, handed back on its hit and kill cues (D-1116)
 }
-export interface BeatHost extends World { stop: number; shakeA: number; push: { x: number; y: number; a: number; a0: number } | null; whiteA: number; slow: number; finish?(target: string, actor: string, at?: number[]): void; sound(n: SoundName, volume?: number): void; cue(name: string, data: any): void }
+export interface BeatHost extends World { stop: number; shakeA: number; push: { x: number; y: number; a: number; a0: number } | null; whiteA: number; slow: number; finish?(target: string, actor: string, at?: number[]): void; sound(n: SoundName, volume?: number, rate?: number): void; cue(name: string, data: any): void }
 
 const itemEnd = (it: FxItem | null | undefined): number[] | undefined => (it ? it[END[it.shape]!] : undefined);
 
@@ -126,10 +127,12 @@ export function planBeat(A: Actor, Ts: Actor[], cfg: Required<Pick<AttackSpec, '
 
 /** The fight beat: plays one AttackSpec on the actors; `done` once its linger is over (about a second after the hold). */
 export class FightBeat {
-  p: any; t = 0; ev: { t: number; fn: () => void }[] = []; done = false; held = false;
+  p: any; private touch = false; private weapon = ''; private landed = false; t = 0; ev: { t: number; fn: () => void }[] = []; done = false; held = false;
   constructor(public sc: BeatHost, A: Actor, Ts: Actor[], spec: AttackSpec & { el: Element }) {
     const cfg = { kind: 'attack' as const, weight: 'normal' as const, outcome: 'normal' as const, applies: 'none' as const, ...spec };
     this.p = planBeat(A, Ts, cfg);
+    this.touch = this.p.del === 'contact';
+    this.weapon = weaponOf(A.S.sound, this.p.shape, this.touch);
     const p = this.p, fx: FX = sc.fx;
     for (const u of p.Ts as Actor[]) { u.ghost = cfg.outcome === 'ethereal'; u.bubble = cfg.outcome === 'blocked' ? 1 : 0; u.force = null; u.wash = -1; }
     const at = (t: number, fn: () => void): void => { const i = this.ev.findIndex((e) => e.t > t); this.ev.splice(i < 0 ? this.ev.length : i, 0, { t, fn }); };
@@ -137,11 +140,12 @@ export class FightBeat {
     // the telegraph's sound: a swing's whoosh, a bow's draw, a cast's charge
     at(0, () => {
       if (cfg.ability) { const hd = A.P(A.fr('idle').points.head, 'idle'); fx.text(A.x, hd[1] - A.figH() * 0.3, '', '#fff', 20, cfg.ability, '#f2e9ff', 1.1); }
-      if (p.shown === 'contact' || p.shown === 'cleave') sc.sound(cfg.weight === 'heavy' || p.shape === 'haft' ? 'swing-heavy' : 'swing-light');
     });
+    // the attacker's own weapon (its label): a swing whose whoosh leads the blow by about a tenth of a second, a shot at the release
+    if (this.touch) at(Math.max(0, p.T - 80), () => sc.sound(`swing-${this.weapon}`, undefined, lowBy(A.S.cm)));
     at(p.T, () => {
       if (p.shown !== 'contact' && p.shown !== 'wave') { const e = A.P(p.emit, p.rA); fx.glow(e[0], e[1], 34 * ws, c, 0.18, 1); fx.glow(e[0], e[1], 14 * ws, RIM[p.el as Element], 0.1); }
-      if (p.kind === 'arrow') sc.sound('shot-bow'); else if (p.kind === 'bomb') sc.sound('throw');
+      if (!p.castish && !this.touch && (p.kind || p.del === 'instant') && this.weapon) sc.sound(`swing-${this.weapon}`, undefined, lowBy(A.S.cm));
       else if (p.castish || p.del === 'stream' || p.del === 'beam' || p.del === 'instant') sc.sound(('cast-' + (p.el === 'Physical' ? 'physical' : (p.el as string).toLowerCase())) as SoundName);
       const trail = (arc: FxArc, shape: string): void => {
         const lungeOf = p.shown === 'contact' || p.shown === 'cleave' ? p.L : 0, toStage = (q: number[]): number[] => A.P(q, p.rA, lungeOf);
@@ -205,7 +209,7 @@ export class FightBeat {
     const dmg = hit.dmg;
     fx.text(u.x, head, out === 'immune' || dmg === undefined ? '' : String(dmg), out === 'crit' ? '#fff3b0' : out === 'resist' ? '#c0c4cc' : '#ffffff', out === 'crit' ? 44 : out === 'weak' ? 38 : 30, o.tag ?? null, o.tagCol ?? null);
     if (hit.hp !== undefined && u.bars) u.bars.hp = hit.hp;
-    if (out !== 'immune') { sc.sound(out === 'blocked' ? 'hit-metal' : HIT_SOUND[u.S.material] ?? 'hit-flesh'); sc.sound(p.tier === 'big' ? 'hit-big' : p.tier === 'medium' ? 'hit-medium' : 'hit-small', 0.6); }
+    if (out !== 'immune') this.land(u, i, out, !!hit.kill);
     if (out === 'crit') sc.sound('crit');
     if (hit.kill && u.boss && u.side !== 'squad') sc.finish?.(u.id, p.A.id, h); // point 1048: frozen on the impact: the boss in its hurt pose, the merc mid-attack
     if (i === 0) { sc.stop = Math.max(sc.stop, STOP[p.tier as Tier]); p.A.jolt = Math.max(p.A.jolt, SHAKE[p.tier as Tier]); if (PUSH[p.tier as Tier]) p.A.punch = Math.max(p.A.punch, PUSH[p.tier as Tier]); if (out === 'crit') sc.whiteA = 0.45; } // D-1103 point 316: the attacker and the hit unit punch in size, never the whole world
@@ -215,6 +219,20 @@ export class FightBeat {
     if (ap === 'stun') { fx.ring(c[0], c[1], 10, fh * 0.6, 0.4, '#ffffff', 4); sc.sound('debuff-stun'); }
     if (ap === 'weaken') { u.wash = 0; sc.sound('debuff-weaken'); }
     if (ap === 'mark') { u.markStamp = 0; sc.sound('debuff-mark'); }
+  }
+  /** A blow landing: the weapon, then the body it meets, louder with the blow; a heavy one draws the struck enemy's voice. A blow at
+   *  everyone lands once. A merc's own voice is the owner's (the 'hit' cue). */
+  private land(u: Actor, i: number, out: Outcome, kill: boolean): void {
+    if (this.landed) return; this.landed = true;
+    const p = this.p, sc = this.sc, k = p.tier === 'big' ? 1 : p.tier === 'medium' ? 0.85 : 0.7, spell = p.castish || !(this.touch || p.kind || p.del === 'instant');
+    if (p.kind !== 'bomb' || p.n === 1) sc.sound(spell ? `land-spell-${(p.el as string).toLowerCase()}` : `land-${this.weapon}`, k, spell ? undefined : lowBy(p.A.S.cm));
+    sc.sound(out === 'blocked' ? 'hit-metal' : `body-${bodyOf(u.S.sound, u.S.material)}`, k, lowBy(u.S.cm));
+    if (p.tier === 'big' && !kill) this.cry(u, i, 1);
+  }
+  private cry(u: Actor, i: number, rate: number): void {
+    const v = u.S.sound?.voice; if (u.side === 'squad' || !v) return;
+    if (v === 'man' || v === 'woman') this.sc.cue('person-speak', { seed: `${u.S.base}:${u.id}`, sex: v, voice: 'hurt' });
+    else this.sc.sound(`voice-${v}-hurt`, i ? 0.7 : 1, lowBy(u.S.cm) * rate);
   }
   afterHold(): void {
     if (this.held) return; this.held = true;
@@ -229,7 +247,8 @@ export class FightBeat {
         u.force = u.has('corpse') ? 'corpse' : 'hurt'; u.dead = true; u.st = { ...u.st, dot: null, stun: false, weak: false, mark: false, aura: null, ring: null };
         const pool = p.el === 'Fire' ? '#1a0d06' : ({ flesh: '#5a0a0e', bone: '#6a6050', stone: '#3a3632', plant: '#8a9a30', slime: u.S.body, spirit: '#1c2a36' } as Record<string, string>)[u.S.material] ?? '#5a0a0e';
         sc.fx.decal(u.x, sc.gy, u.figH() * 0.45, pool, 0.75, 600); // the fallen stay where they fell; the walk clears them
-        sc.sound(u.side === 'squad' ? 'merc-downed' : u.boss ? 'boss-death' : 'kill');
+        if (u.side === 'squad') sc.sound('merc-downed');
+        else { if (u.boss || !u.S.sound?.voice) sc.sound(u.boss ? 'boss-death' : 'kill'); this.cry(u, i, 0.86); sc.sound(`body-${bodyOf(u.S.sound, u.S.material)}`, 0.8, lowBy(u.S.cm) * 0.9); }
         if (p.tier === 'big') sc.slow = 0.5; // slow motion on the kill (point 183)
         sc.cue('kill', { target: u.id, actor: p.A.id, key: p.cfg.key });
         return;

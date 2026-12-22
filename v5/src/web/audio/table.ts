@@ -4,7 +4,8 @@
 // The files are outside git (/home/irvan/airaider-assets/sound/picked), served at `sound/` (v5/public/sound, a gitignored link).
 import SOUNDS_JSON from './sounds.json';
 
-export interface Take { file: string; pitch: readonly [number, number]; volume: readonly [number, number]; loop?: boolean; tune?: boolean }
+/** `more`: further takes of the same sound; a play never repeats the take before it (takeOf). */
+export interface Take { file: string; more?: readonly string[]; pitch: readonly [number, number]; volume: readonly [number, number]; loop?: boolean; tune?: boolean }
 export const SOUNDS: Readonly<Record<string, Take>> = SOUNDS_JSON as unknown as Record<string, Take>;
 /** A sounds.json event (fights, checks, the walk, home and the UI). */
 export type SoundEvent = keyof typeof SOUNDS_JSON;
@@ -20,6 +21,16 @@ export function fileOf(name: string): string | null {
   if (name.startsWith('wx:')) return name.length > 3 && name !== 'wx:clear' ? `amb/${name.slice(3)}/1.ogg` : null;
   return SOUNDS[name]?.file ?? null;
 }
+export const filesOf = (t: Take): string[] => [t.file, ...(t.more ?? [])];
+const lastTake = new Map<string, number>();
+/** A one-shot's take: any of its files but the one it played last. */
+export function takeOf(name: string, t: Take, r: number): string {
+  const all = filesOf(t), n = all.length;
+  if (n < 2) return t.file;
+  const last = lastTake.get(name), k = last === undefined ? Math.min(n - 1, Math.floor(r * n)) : (last + 1 + Math.min(n - 2, Math.floor(r * (n - 1)))) % n;
+  lastTake.set(name, k);
+  return all[k]!;
+}
 export const isLoop = (name: string): boolean => name.startsWith('amb:') || name.startsWith('wx:') || !!SOUNDS[name]?.loop;
 /** Beds, weather and the event loops (fire) are ambience; every one-shot is an effect. The soundtrack streams separately. */
 export const busOf = (name: string): Bus => (isLoop(name) ? 'ambience' : 'effects');
@@ -33,14 +44,15 @@ export const MUFFLE = { lowpassHz: 1400, gain: 0.65 } as const; // D-1103 point 
 export const OPEN_HZ = 20000;
 
 export interface PlayParams { file: string; bus: Bus; rate: number; gain: number; lowpassHz: number | null }
-export interface CueLike { name: string; volume?: number; muffled?: boolean }
+/** rate: on top of the drawn pitch (a big unit sounds lower) */
+export interface CueLike { name: string; volume?: number; muffled?: boolean; rate?: number }
 
 /** A one-shot's draw: a pitch (playback rate) and a gain inside its event's ranges, times the cue's own volume, muffled if heard from indoors. */
 export function shotParams(cue: CueLike, rnd: () => number = Math.random): PlayParams | null {
-  const t = SOUNDS[cue.name], file = fileOf(cue.name);
-  if (!t || !file) return null;
-  const rate = pickIn(t.pitch, rnd()), vol = pickIn(t.volume, rnd());
-  return { file, bus: 'effects', rate, gain: vol * (cue.volume ?? 1) * (cue.muffled ? MUFFLE.gain : 1), lowpassHz: cue.muffled ? MUFFLE.lowpassHz : null };
+  const t = SOUNDS[cue.name];
+  if (!t || !fileOf(cue.name)) return null;
+  const rate = pickIn(t.pitch, rnd()) * (cue.rate ?? 1), vol = pickIn(t.volume, rnd());
+  return { file: takeOf(cue.name, t, rnd()), bus: 'effects', rate, gain: vol * (cue.volume ?? 1) * (cue.muffled ? MUFFLE.gain : 1), lowpassHz: cue.muffled ? MUFFLE.lowpassHz : null };
 }
 
 /** A loop's level: the beds and weather loops at their files' own levels (the bed -30 LUFS under the weather's -24, E-0405), an event

@@ -13,6 +13,7 @@ import { BATTLE_ITEM, BATTLE_ITEMS, ENEMY_TYPES, ELITE_TEXT, itemGlyph, typeLabe
 import { P, atHome, dropWords, effLevel, hazardOf, hazardText, itemLabel, itemMoment, modChips, questLocation, questMaxHp, ruleOf } from '../../engine/index';
 import { abilityOf } from '../../engine/fight';
 import { RARITY_COLOR, wordOf } from '../../engine/loot/table';
+import { curioSound, lowBy } from '../audio/labels';
 import { foeArchSheet, foeBossImage, mercSheetOf, weaponGlowOf } from '../stage/assets';
 import type { ActorSpec, RoomSpec, StageBeat } from '../stage/stage';
 import { holdRoomSpecs } from '../hold/art';
@@ -52,7 +53,8 @@ export type UiStep =
   | { t: 'pop'; actor: string; text: string; tone: 'heal' | 'bad' | 'ward' | 'word' | 'xp' } // a number or a word over a unit
   | { t: 'item'; actor: string; icon: string; name: string; note: string } // D-1119: a battle item takes effect: its icon, name and what it did, big over its carrier
   | { t: 'cutin'; actor: string; move: string; el: string }          // a big moment's fast cut-in (point 183)
-  | { t: 'sound'; name: SoundName; volume?: number }
+  | { t: 'sound'; name: SoundName; volume?: number; rate?: number }
+  | { t: 'cry'; seed: string; sex: string }                          // a man or woman among the foes shouts as the fight opens
   | { t: 'fight'; on: boolean }                                      // a fight opens or closes
   | { t: 'victory' }
   | { t: 'end'; result: string };                                    // the quest is over
@@ -328,8 +330,10 @@ export function planNode({ before, after, events, foes, memo }: NodeCtx): NodePl
   if (node.kind === 'fight') {
     if (lineFoes.length) {
       memo.foes = lineFoes.map(f => f.id);
-      const people = ENEMY_TYPES.find(t => t.name === q.foeType)?.people;
-      U({ t: 'sound', name: people ? 'cry-man' : 'cry-monster' }); // the foes' battle cry as the fight opens (point 187)
+      // the foes' battle cry as the fight opens (point 187), in the voice of the boss or the first of them (E-0616)
+      const f = boss ?? lineFoes[0]!, sheet = foeArchSheet(q.foeType, f.arch, '', f.boss ? 'boss' : f.ver), v = sheet.sound?.voice;
+      if (v === 'man' || v === 'woman') U({ t: 'cry', seed: `${sheet.base}:${f.id}`, sex: v });
+      else U(v ? { t: 'sound', name: `voice-${v}-cry`, rate: lowBy(sheet.cm) } : { t: 'sound', name: ENEMY_TYPES.find(t => t.name === q.foeType)?.people ? 'cry-man' : 'cry-monster' });
     }
     if (boss) U({ t: 'boss', view: bossView(q, boss) });
     const buff = run.buff ?? 1; // D-1114: a Strengthen passed or a Weaken failed rides on this fight
@@ -497,7 +501,7 @@ export function planNode({ before, after, events, foes, memo }: NodeCtx): NodePl
         const rope = e.item && BATTLE_ITEM[e.item]?.effect === 'rope' ? BATTLE_ITEM[e.item]! : undefined; // D-1103 point 1583: the Climbing rope's flat bonus
         if (rope) showItem(e.unit, rope.id, 'buff', `+${pc(P.items.rope)}% chance`, itemMoment(rope.id, m?.name ?? e.unit));
         S({ t: 'wait', ms: 900 }); // the stake shows before the roll (point 13)
-        S({ t: 'check', actor: e.unit, pass: e.passed, impact: impactOf(node.skill, person), ...(e.passed ? {} : { word: person ? 'not today' : 'it holds' }) });
+        S({ t: 'check', actor: e.unit, pass: e.passed, impact: impactOf(node.skill, person), ...curioSound(questLocation(q).dir, nodeCurio(q, idx), node.skill), ...(e.passed ? {} : { word: person ? 'not today' : 'it holds' }) });
         S({ t: 'wait', ms: 500 });
         // D-1103 point 1516 (the designer: "when doing skill checks, the XP gained should be shown/animated too (if any)"): the skill XP it adds
         if (e.xp) { U({ t: 'pop', actor: e.unit, text: `✦ +${e.xp} ${e.skill} XP`, tone: 'xp' }); }
