@@ -97,7 +97,7 @@ describe('the quest player translator (D-1116)', () => {
       const u = uis(p.items), b = flat(p.items);
       expect(b.some(x => x.t === 'spawn' && x.enter === 'stand' && x.actors.every(a => a.side === 'foe'))).toBe(true);
       expect(b.some(x => x.t === 'spawn' && x.enter === 'walk' && x.actors.some(a => a.side === 'foe'))).toBe(false);
-      expect(u.some(x => x.t === 'sound' && (x.name === 'cry-man' || x.name === 'cry-monster'))).toBe(true);
+      expect(u.some(x => (x.t === 'cry' && !x.voice) || (x.t === 'sound' && /^voice-.*-cry$/.test(x.name)))).toBe(true); // in its own voice (point 1990)
       if (node.boss) {
         bosses++;
         expect(u.find(x => x.t === 'boss')).toMatchObject({ t: 'boss', view: { name: run.quest.bossName } });

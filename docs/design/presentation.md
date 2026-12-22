@@ -87,6 +87,8 @@ The goal is a watched quest that is fun because it is **a show** and because **e
 
 ## Sound (points 185, 192)
 
+**How it works now: [sound.md](sound.md)** (point 1990).
+
 v5 uses free packs (Sonniss GDC, Kenney CC0); GPT makes no sound effects. The set is about 60 sounds, varied by pitch, volume and alternating takes.
 
 ## The full game

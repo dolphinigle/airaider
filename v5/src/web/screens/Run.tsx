@@ -264,13 +264,13 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting, aiOn }: Scre
     void fly('💀', 'kill', p, to, 650, 34).then(() => setKills(k => ({ ...k, [killer]: (k[killer] ?? 0) + 1 })));
   };
   const squadSet = new Set(squad);
-  const onCue = (name: string, d: { target?: string; actor?: string; key?: string; index?: number; dmg?: number; kill?: boolean; voice?: string; seed?: string; sex?: string; cut?: boolean }): void => {
+  const onCue = (name: string, d: { target?: string; actor?: string; key?: string; index?: number; dmg?: number; kill?: boolean; outcome?: string; voice?: string; seed?: string; sex?: string; cut?: boolean }): void => {
     if (ctl.current.all) return;
     if (name === 'hit' && d.target && d.actor) {
       if (squadSet.has(d.actor) && !squadSet.has(d.target) && d.dmg) setMeter(m => ({ ...m, [d.actor!]: (m[d.actor!] ?? 0) + d.dmg! }));
       const w = d.key != null ? words.current[d.key] : undefined;
       if (d.index === 0 && w) popAt(d.target, w, 'word');
-      if (d.index === 0 && squadSet.has(d.target) && Math.random() < 0.5) speak(squadUnit(first.current, d.target), 'hurt', true);
+      if (d.index === 0 && squadSet.has(d.target) && d.outcome !== 'miss' && d.outcome !== 'immune' && Math.random() < 0.5) speak(squadUnit(first.current, d.target), 'hurt', true);
       else if (d.index === 0 && squadSet.has(d.actor) && Math.random() < 0.3) speak(squadUnit(first.current, d.actor), 'attack');
     } else if (name === 'kill' && d.target && d.actor && squadSet.has(d.actor) && !squadSet.has(d.target)) credit(d.target, d.actor);
     else if (name === 'say' && d.actor && squadSet.has(d.actor)) speak(squadUnit(first.current, d.actor), (d.voice ?? 'base') as VoiceKey, true); // point 954: a line's grunt
@@ -360,7 +360,7 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting, aiOn }: Scre
         }
         case 'cutin': { const key = seq.current++; setCut({ actor: u.actor, move: u.move, el: u.el, key }); stageSound({ name: 'cutin', kind: 'once' }); await sleep(CUTIN_MS); setCut(x => (x?.key === key ? null : x)); break; }
         case 'sound': stageSound({ name: u.name, kind: 'once', ...(u.volume != null ? { volume: u.volume } : {}), ...(u.rate != null ? { rate: u.rate } : {}) }); break;
-        case 'cry': speakAs(u.seed, u.sex, 'attack'); break;
+        case 'cry': speakAs(u.seed, u.sex, u.voice ?? 'attack'); break;
         case 'fight': c.fighting = u.on; setFighting(u.on); break;
         case 'victory': if (run0) setVictoryMusic(run0.quest.id, seasonAt(live.current, live.current.week).name.toLowerCase(), atHome(run0.quest) ? 'stronghold' : questLocation(run0.quest).dir); break;
         case 'end': setBanner(u.result === 'win' ? 'Quest complete' : u.result === 'retreat' ? 'The squad pulls back' : u.result === 'wipe' ? 'Wiped out' : 'Quest failed'); break;

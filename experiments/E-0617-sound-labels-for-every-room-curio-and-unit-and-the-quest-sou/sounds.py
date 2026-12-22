@@ -44,6 +44,8 @@ def loop(f, cap, d):
     on = np.abs(x) > np.abs(x).max() * .02; x = x[int(on.argmax()):len(x) - int(on[::-1].argmax())]; x = x[int(.3 * SR):] if len(x) > 4 * SR else x
     f_ = min(int(1.2 * SR), len(x) // 4); x = x[:int(cap * SR) + f_]; t = np.linspace(0, 1, f_); y = x[:-f_].copy(); y[:f_] = y[:f_] * np.sqrt(t) + x[-f_:] * np.sqrt(1 - t)
     y *= 10**(d / 20) / max(1e-6, np.sqrt((y**2).mean())); return np.clip(y, -.9, .9)
+REDONE = {'swing-gun': 'b'}  # a sound changed after it went live has a new file name: v6-swing-gun-b1.ogg
+def out_name(name, i): return f'v6-{name}-{REDONE.get(name, "")}{i}.ogg'
 def one(job):
     name, i, t, cap, d, lp = job; p, n = t if isinstance(t, tuple) else (t, None); f = find(p)
     if lp: y = loop(f, cap, d)
@@ -52,10 +54,11 @@ def one(job):
         if name.startswith(('swing-', 'land-', 'step-')) and 'kenney' not in f and 'land-spell' not in name: x = lowcut(x, 180 if name in ('step-gravel', 'step-metal', 'step-sand') else 90)
         if name.startswith(('land-', 'body-', 'shut-', 'step-', 'act-hammer', 'act-chop', 'act-strike')): x = at_peak(x, .03)
         if 'Hawk' in f: x = at_peak(x, .12)
+        elif name == 'swing-gun': x = at_peak(x, .03)  # the bang itself, without the hammer's click 0.2 s before it
         elif name.startswith('swing-'): x = at_peak(x, .12)
         if name.startswith('voice-'): x = at_peak(x, .5 if name.endswith('cry') else .2)
         y = level(x)[:int(cap * SR)].copy(); k = min(len(y) // 3, int(.12 * SR)); y[-k:] *= np.linspace(1, 0, k)**2; y = level(y)
-    out = f'v6-{name}-{i + 1}.ogg'; tmp = LIB + 'picked/.new-' + out
+    out = out_name(name, i + 1); tmp = LIB + 'picked/.new-' + out
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-c:a', 'libvorbis', '-q:a', '4', '-f', 'ogg', tmp], input=y.astype(np.float32).tobytes(), check=True); os.replace(tmp, LIB + 'picked/' + out)
     e = np.sqrt(np.convolve(y**2, np.ones(441) / 441, 'same')); F = np.abs(np.fft.rfft(y))**2; return name, out, f, round(len(y) / SR, 2), round(int(e.argmax()) / SR, 3), int((F * np.fft.rfftfreq(len(y), 1 / SR)).sum() / F.sum()), round(float(db(np.sqrt((y**2).mean()))), 1)
 if __name__ == '__main__':
@@ -70,5 +73,5 @@ if __name__ == '__main__':
     rows = []
     for k, (ts, c, d, v, lp) in S.items():
         g = 1 if lp else 10**((d + 15) / 20); w = 0 if lp else .06
-        rows.append(dict(event=k, file=f'v6-{k}-1.ogg', **({'more': [f'v6-{k}-{i + 1}.ogg' for i in range(1, len(ts))]} if len(ts) > 1 else {}), source=[find(t[0] if isinstance(t, tuple) else t) for t in ts], loop=lp, vary=dict(pitch=[round(1 - v, 2), round(1 + v, 2)], volume=[round(g * (1 - w), 3), round(g * (1 + w), 3)])))
+        rows.append(dict(event=k, file=out_name(k, 1), **({'more': [out_name(k, i + 1) for i in range(1, len(ts))]} if len(ts) > 1 else {}), source=[find(t[0] if isinstance(t, tuple) else t) for t in ts], loop=lp, vary=dict(pitch=[round(1 - v, 2), round(1 + v, 2)], volume=[round(g * (1 - w), 3), round(g * (1 + w), 3)])))
     open(HERE + '/quest.json', 'w').write('[\n' + ',\n'.join(json.dumps(r, ensure_ascii=False) for r in rows) + '\n]\n'); print(len(rows), 'events', len(jobs), 'files')
