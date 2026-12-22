@@ -77,6 +77,11 @@ Round 7 (2026-12-22, pt 2017): `make-r7.py` + `fix-r7.py`, two pictures, first t
 - **Checks (Haiku):** every label right, no crosses, everyone adult.
 - On the page as the tab "Screens, round 7" (`page-r7.py`). The company-week paper (PFBf) and assignment (SQ6) stand from round 6.
 
+Round 8 (2026-12-22, pt 2021): `make-r8.py`, two pictures, first try (no prompt readers: small changes from round 7):
+- **PFC, a week with no events:** one big unrelated story in the centre (a two-headed calf) with brown text and the merc's comment; filler only in the left column. Drawn as a colour painting with fence posts crossing rails and a steeple tile; an edit (`prompts/PFCx.txt`) made it a brown-ink engraving with a stone wall and a plain round tower, blended into the picture's frame (found from its border lines) and the tile (PFCf).
+- **QC8, quest selection:** every goods reward with its count (grain 20, gem 1, furs 12, crystal 2, logs 40); a captive reward on Robbers' Woods as a bandit's face with two stars. The crown came without a count.
+- On the page as the tab "Screens, round 8" (`page-r8.py`).
+
 Quest board QS used one built-in Codex image generation with `prompts/QS.txt` verbatim, followed by the quest fight and world map references in that order. The opaque 1672 × 941 PNG is in `raw/pics/QS.png`, verified byte-for-byte against the generated file. The design review is pending.
 
 SQ5 used one built-in Codex generation with `prompts/SQ5.txt` verbatim and the quest fight and Shaded Mini G sheet references in that order. The opaque 1672 × 941 PNG in `raw/pics/SQ5.png` matches the generated file byte-for-byte. The sort menu sits above the first row of portraits. Design review is pending.
