@@ -54,7 +54,7 @@ export type UiStep =
   | { t: 'item'; actor: string; icon: string; name: string; note: string } // D-1119: a battle item takes effect: its icon, name and what it did, big over its carrier
   | { t: 'cutin'; actor: string; move: string; el: string }          // a big moment's fast cut-in (point 183)
   | { t: 'sound'; name: SoundName; volume?: number; rate?: number }
-  | { t: 'cry'; seed: string; sex: string }                          // a man or woman among the foes shouts as the fight opens
+  | { t: 'cry'; seed: string; sex: string; voice?: 'hurt' }          // a man or woman among the foes: the shout as the fight opens, or a fall
   | { t: 'fight'; on: boolean }                                      // a fight opens or closes
   | { t: 'victory' }
   | { t: 'end'; result: string };                                    // the quest is over
@@ -465,7 +465,15 @@ export function planNode({ before, after, events, foes, memo }: NodeCtx): NodePl
         if (!fight.dead.has(e.unit)) {
           fight.dead.add(e.unit);
           S({ t: 'status', actor: e.unit, set: { dot: null, stun: false, weak: false, mark: false }, hp: 0, dead: true });
-          if (e.side === 'merc') { memo.down.add(e.unit); U({ t: 'sound', name: 'merc-downed' }); } else { fallen.push(e.unit); U({ t: 'sound', name: 'kill' }); }
+          if (e.side === 'merc') { memo.down.add(e.unit); U({ t: 'sound', name: 'merc-downed' }); } else {
+            // a fall outside a blow (poison, burning): the same voice and body as one under a blow (stage/beat.ts afterHold)
+            fallen.push(e.unit);
+            const f = lineFoes.find(x => x.id === e.unit), sh = f && foeArchSheet(q.foeType, f.arch, '', f.boss ? 'boss' : f.ver), v = sh?.sound?.voice;
+            if (f?.boss || !v) U({ t: 'sound', name: f?.boss ? 'boss-death' : 'kill' });
+            if (sh && (v === 'man' || v === 'woman')) U({ t: 'cry', seed: `${sh.base}:${e.unit}`, sex: v, voice: 'hurt' });
+            else if (sh && v) U({ t: 'sound', name: `voice-${v}-hurt`, rate: lowBy(sh.cm) * 0.86 });
+            if (sh?.sound) U({ t: 'sound', name: `body-${sh.sound.body}`, volume: 0.8, rate: lowBy(sh.cm) * 0.9 });
+          }
         }
         log(e.text, e.side === 'merc' ? 'bad' : undefined);
         break;

@@ -3,6 +3,7 @@
 # after a pull or checkout); .gitignore lists them. New media: commit and push it in ~/airaider/assets. A new media folder goes
 # here, in .gitignore and in the assets repo.
 v6/apps/game/music/audio
+v6/apps/game/sound/audio
 v6/merc-looks
 v6/thrall-looks
 v5/public/img/units

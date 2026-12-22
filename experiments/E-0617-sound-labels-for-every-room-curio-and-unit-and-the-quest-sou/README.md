@@ -37,6 +37,8 @@ Curios, weapons and voices agree less than in E-0616's small trial (96% of actio
 
 **In v5:** built and wired, with unit tests. Not checked: the sounds have not been listened to in the running game, and no unit has been redrawn for real with the new fields.
 
+**Found by a cold reader of the v6 handover** (it checked the design page against the code): a merc who dodged could still cry out in pain, and an enemy killed by poison fell without its voice; both fixed. The gun's bang came 0.1 s after its flash; cut again as `v6-swing-gun-b1.ogg`.
+
 ## Verdict
 
 The lists hold for the whole game, and the cheap model names a redrawn unit's sound well enough in the same call. The settled labels are good enough to ship as flavour; a wrong one is a slightly odd sound, never silence. How it works now: [sound.md](../../docs/design/sound.md).
