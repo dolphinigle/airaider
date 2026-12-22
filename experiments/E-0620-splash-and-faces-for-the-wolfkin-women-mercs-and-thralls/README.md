@@ -46,4 +46,17 @@ Drawn: ten mercs and ten thralls, at random (`sample.py`), 20 of 20 at the first
 
 Page: claude.ai/artifact/EJSAbCG9azD3oMp97vBnQM, tabs "Elf women mercs" and "Elf women thralls". Fixed there too: the Wolfkin thralls tab had shown the mercs' list and count, since two tabs shared element names.
 
-Waiting for the designer's look.
+## The ears
+
+The designer: "the elf ears are way too long on some lol, what gives?" and "you dont always have to show them, can hide them with hair if it make sense" (D-1103 point 2023). Every prompt said "long pointed ears" twice. `ears.py` (Haiku, three reads a face, median) gives ear length over face height:
+
+| | Before | A: "pointed ears" | B: "pointed ears only a little longer than human ears" |
+|---|---|---|---|
+| cooking-5 | 0.61 | 0.35 | 0.29 |
+| smithing-4 | 0.57 | 0.39 | 0.28 |
+| tailoring-4 | 0.65 | 0.46 | 0.32 |
+| thrall-nature-3 | 0.62 | 0.50 | 0.38 |
+
+"Ears hidden under her hair": none seen on 2 of 2; "tips just peeking through" and "partly covered": partly seen on 2 of 2 (`ears-c`). The twenty before: 0.34 to 0.76. Page tab "Elf ears".
+
+Waiting for the designer's pick; then the wording goes into `lean()` and the writer's brief, a call decides from each hairstyle whose ears are covered, and the same for the elf men.

@@ -105,5 +105,9 @@ for K in ('merc', 'thrall'):
         l, r = L20[k], R20[k]; f = f'{S20}/raw/elf-woman-{K}/keyed/{k}.png'; pic = webp(f, f'ew-{k}') if k in W20 and os.path.exists(f) else ''
         if k in W20 and not pic: print('no picture', k)
         data['ew'][K].append({'pic': pic, 'name': r['name'].removesuffix(' thrall'), 'disp': r.get('disposition', ''), 'twist': r['twist'], 'job': r['job'].split(' (')[0], 'kind': l['kind'], 'res': l.get('res', ''), 'pose': l['pose'], 'place': l['place'], 'faces': l['faces'], 'prompt': open(f'{B20}/prompts/{k}.txt').read() if pic else ''})
+# the elf ears (E-0620, the designer: "the elf ears are way too long on some lol"): old, then the shorter wordings and ears under the hair
+data['ears'] = []
+for v, i in [('b', i) for i in ('cooking-5', 'smithing-4', 'tailoring-4', 'thrall-nature-3')] + [('c', i) for i in ('lore-1', 'thrall-melee-1', 'weapon-and-shield-1', 'thrall-negotiation-3')]:
+    data['ears'].append({'name': R20[i]['name'].removesuffix(' thrall'), 'set': v, 'pics': [['Before', f'pics/ew-{i}.webp']] + [[t, webp(f'{S20}/raw/ears/k{q}/{i}.png', f'ear{q}-{i}')] for q, t in ([('a', 'A: "pointed ears"'), ('b', 'B: "only a little longer than human ears"')] if v == 'b' else [('c', 'Under the hair')])]})
 open(out + '/index.html', 'w').write(open(H + '/armour-template.html').read().replace('__DATA__', json.dumps(data, ensure_ascii=False).replace('</', '<\\/')))
 for t in []: print(t['title'], t['lede'], json.dumps(t['figs'], ensure_ascii=False), json.dumps(t['wolf'][2:], ensure_ascii=False))
