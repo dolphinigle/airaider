@@ -119,9 +119,15 @@ The designer on round 8: the blink picture's foes faced the wrong way; bleeding 
 
 Finals: [woods-blink-9](samples/woods-blink-9.jpg) (Q32f), [woods-fireball-9](samples/woods-fireball-9.jpg) (Q33g). Page tab "Round 9".
 
+### Round 10: two statuses on one figure (pt 1937)
+
+The designer on round 9: add an example of someone with two statuses at once, e.g. burning and powered up. An edit of Q32f (the accepted blink picture), blended back in feathered boxes (`merge.py`, then a 40 px soft box per figure): the wolfkin powered up and burning, the brute bleeding and weakened, two round markers side by side by each bar. Two edits (**Q32fe1/2**, merged as **Q32h/Q32i**): Q32h clearer; the brute's weakened wisps faint (4/10) and its second marker drawn as an empty grey disc, fixed by an edit of the brute alone (**Q32he** into **Q32j**, both 8/10, both markers lit); then the wolfkin's orange flames drowned his red aura (4-7/10), fixed by an edit of him alone asking a bigger deep crimson and dark magenta aura clear of the flames, two colours (**Q32je** into **Q32k**: aura 8, flames 7, told apart). No seams, crosses or text; the elf adult 9/10. Lesson: two effects of near colours on one figure merge; give stacked effects different colours and shapes.
+
+Finals: [two-statuses-10](samples/two-statuses-10.jpg) (Q32k). Page tab "Round 10".
+
 ## Verdict
 
-Round 9 shown to the designer; waiting for the verdict.
+Round 10 shown to the designer; waiting for the verdict.
 
 ## Next
 

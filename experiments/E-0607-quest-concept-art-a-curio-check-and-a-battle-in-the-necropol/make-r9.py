@@ -35,3 +35,37 @@ for n in ('Q32f', 'Q32g'):
       ("the brute with his club resting on his shoulder;", "the brute facing left with his club held down at his side, its head on the ground before him;"),
       ("the archer with his bow held down at his side.", "the archer facing left with his bow held down at his side, his bow hand toward the mercs.")])
 print('Q32f Q32g written')
+
+# round 10 (pt 1937): two statuses on one figure, an edit of Q32f (the wolfkin powered up AND burning; the brute bleeding AND weakened)
+TWO = ("Edit the attached picture. Keep everything in it exactly as it is (the framing, the forest and fog, all six figures, their poses and faces, "
+  "the fire burst, every other effect, the health bars and their markers, the light, the colours and the art style) and change only two things, "
+  "each figure now carrying two status effects at once, layered:\n\n"
+  "1. The grey wolf-headed warrior holding a glaive, the third figure from the left: keep his soft red glow and his tall crimson power aura behind him, "
+  "and add that he is also burning: tall see-through orange flames rising round his outline from his boots to his shoulders, every line of his drawing "
+  "showing through them, his face clear above them, bright embers and a trail of grey smoke rising off him, and a see-through orange wash over his "
+  "whole figure, the crimson aura still showing behind the flames. Beside his existing round marker, just right of his health bar, add a second round "
+  "marker the same size: an orange disc with a round flame shape, the two markers side by side.\n\n"
+  "2. The huge middle bandit with the club: keep his drippy red glow, the drips and the red pool at his feet, and add that he is also weakened: thick "
+  "dark violet wisps of smoke sinking off his shoulders and arms down to the ground, mingling with the red drips. Beside his existing round red marker, "
+  "add a second round marker the same size: a purple disc with a small solid downward triangle, the two markers side by side.\n\n"
+  "Nothing else changes. Every glow and spark is soft-edged, with no star points.\n\nNo text, letters or numbers anywhere.\n")
+for n in ('Q32fe1', 'Q32fe2'): open(f'{here}/prompts/{n}.txt', 'w').write(TWO)
+print('round 10 edit prompts written: Q32fe1 Q32fe2')
+# Q32he: Q32h's brute: the weakened wisps faint (4/10) and its second marker drawn as an unlit grey disc
+open(f'{here}/prompts/Q32he.txt', 'w').write(
+  "Edit the attached picture. Keep everything in it exactly as it is (the framing, the forest and fog, all six figures, their poses and faces, every effect, "
+  "the other health bars and markers, the light, the colours and the art style) and change only the huge middle bandit with the club, who carries two status effects at once:\n\n"
+  "Keep his drippy red glow, the drips and the red pool at his feet. Make his second effect, weakened, as clear as the first: thick glowing violet wisps of "
+  "smoke streaming off his whole body, shoulders, arms and sides, and sinking to the ground, bright violet against the fog, the red drips still showing. "
+  "His two round markers just right of his health bar, side by side and the same size, both bright and lit: the red disc with a drop shape, and beside it "
+  "a bright solid purple disc with a small solid white downward triangle.\n\nNothing else changes. Every glow is soft-edged, with no star points.\n\nNo text, letters or numbers anywhere.\n")
+# Q32je: Q32j's wolfkin: the orange flames drown his crimson aura (4-7/10); the aura bigger, deeper and clear of the flames
+open(f'{here}/prompts/Q32je.txt', 'w').write(
+  "Edit the attached picture. Keep everything in it exactly as it is (the framing, the forest and fog, all six figures, their poses and faces, every effect, "
+  "the health bars and markers, the light, the colours and the art style) and change only the grey wolf-headed warrior holding a glaive, the third figure "
+  "from the left, who carries two status effects at once:\n\n"
+  "Keep his see-through orange flames round his body and his two markers. Make his other effect, powered up, as clear as the flames: a big fierce power aura "
+  "of deep crimson and dark magenta energy behind him, wider than the flames by a hand on every side and towering well above his head, tall wavering tongues "
+  "with dark edges and bright crimson cores, thin streaks of crimson light rising through them, so the deep crimson aura shows clearly around and above the "
+  "orange flames, two different colours. His face stays clear. The aura stays below his health bar, between the carpenter and the open ground on his right.\n\n"
+  "Nothing else changes. Every glow is soft-edged, with no star points.\n\nNo text, letters or numbers anywhere.\n")
