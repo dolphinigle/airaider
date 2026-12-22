@@ -1,0 +1,9 @@
+"""The 12 single cards on top of the four-variant pilot, two written new, and two fame events of the 342 -> ones-final.jsonl"""
+import json
+E = {e['n']: e for e in map(json.loads, open('table/p100/ones.jsonl'))}
+E[1].update(title='The Court Expected the Palace', text='The Eastern Empire loves us like its own, so its finest fighter was free to choose where to serve next. The whole court expected the palace. The choice was us.', concept='Before a crowded golden court a fighter in splendid armour bows to our mercs, while the courtiers stare in surprise.')
+E[8].update(title='Did We Win?', text='{A} came home from the quest with a very bad wound. The healer told her not to talk, but she whispered one question: had the squad won? They had, and then she slept for two days.', concept='A badly wounded woman merc in a sickbed whispers up at the healer, two mercs at the foot of the bed nodding.')
+T = {t['title']: t for t in map(json.loads, open('table/tiers/full.jsonl'))}; L = [dict(E[n], left=[]) for n in sorted(E)]
+for i, (t, nm, cn, sp, m) in enumerate([('A Bet on Our Worth', 'Well-Known', 'A dragonkin appraiser with a long list counts the spoons on our table while our mercs watch.', {'all': 'idle'}, 'wry'), ('Peace with the Frost Giant', 'Prominent', 'A huge frost giant sits in the snow outside the fort gate, talking gravely with a few tiny mercs.', {'all': 'serious'}, 'awed')], 13):
+    L.append(dict(n=i, star=3 if i == 13 else 4, side='good', needs=f'our fame reaches {nm}; our fort stands in {T[t]["land"]}', title=t, text=T[t]['text'], effect='an unidentified relic', concept=cn, sprites=sp, mood=m, kind='big', cat='We become more famous', row='We become more famous', news='', pick='', own='', read=[], left=[]))
+open('table/p100/ones-final.jsonl', 'w').write(''.join(json.dumps(e, ensure_ascii=False) + '\n' for e in L)); print(len(L))

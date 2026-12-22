@@ -31,12 +31,13 @@ def code(e, s, titles):
     if e['star'] < 4 and s['kind'] == 'drawn' and (m := re.search(r'\bfortune\b', x + e['effect'])): o.append(f'"a fortune" belongs to 4★ and 5★ only; this is {e["star"]}★')
     return o
 STARS = guide.text().split('#### What the stars mean')[1].split('\n#### ')[0]
+ONLY = lambda t: [r for r in lines(t) if 'n' in r and 'star' in r]
 def sizes(E, W):
     """Two readers who never see the star say how big each story is (point 2029): the middle of the three is the star; a given star the story is too small or too big for is a fault."""
     E = [e for e in E if W[e['n']]['kind'] == 'drawn']
     def one(i):
         L = E[::-1] if i else E; q = 'These are events of a fantasy RPG about a mercenary company in a fort. What the stars mean:' + STARS + '\n\nGive every event below the star its story has earned, whatever it pays. Judge each on its own. One JSON line each and nothing else: {"n":1,"star":2}\n\n' + '\n'.join(f'{e["n"]}. {e["title"]}: {e["text"]}' for e in L)
-        return {r['n']: int(r['star']) for r in lines(ask('You are an honest judge. Answer only with JSON lines.', q, 'low', writes=False)[0])}
+        return {r['n']: int(r['star']) for r in ONLY(ask('You are an honest judge. Answer only with JSON lines.', q, 'low', writes=False)[0])}
     with ThreadPoolExecutor(2) as ex: a, b = ex.map(one, range(2))
     return {e['n']: (a.get(e['n'], e['star']), b.get(e['n'], e['star'])) for e in E}
 def restar(E, W):
@@ -61,7 +62,7 @@ def reads(E, W, old):
     def twins(_):
         q = 'Events of one game: new ones (N) and older ones (O). List every pair, with at least one N, that is really the same story told again: the same thing done, for the same reason, with the same outcome. A loose likeness, the same subject or the same place is no fault; leave it out. One JSON line each and nothing else: {"a":"N1","b":"O4","why":"under 15 words"}\n\n' + '\n'.join([f'N{e["n"]}. {e["title"]}: {e["text"]}' for e in E] + [f'O{i}. {e["title"]}: {e["text"]}' for i, e in enumerate(old, 1)])
         return lines(ask('You are a careful editor. Answer only with JSON lines.', q, 'low', writes=False)[0])
-    with ThreadPoolExecutor(5) as ex: t = ex.submit(twins, 0); R = {r['n']: r for p in ex.map(cards, range(4)) for r in p}; return R, t.result()
+    with ThreadPoolExecutor(5) as ex: t = ex.submit(twins, 0); R = {r['n']: r for p in ex.map(cards, range(4)) for r in p if 'n' in r}; return R, t.result()
 def faults(E, W, old, titles):
     with ThreadPoolExecutor(2) as ex: z = ex.submit(restar, E, W); R, T = reads(E, W, old); Z = z.result()
     F = collections.defaultdict(list); ti = {f'N{e["n"]}': e['title'] for e in E} | {f'O{i}': e['title'] for i, e in enumerate(old, 1)}; C = collections.Counter(e['title'].lower() for e in E)

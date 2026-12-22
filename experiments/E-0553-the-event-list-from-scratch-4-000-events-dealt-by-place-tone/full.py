@@ -8,7 +8,7 @@ from pilot_all import SPRITES
 D = 'table/p100/'
 K = {'drawn': "drawn by chance; {size}; {side}", 'big': "the game sets it off; {size}; {side}", 'small': "small news; {size}"}
 rd = lambda f: [json.loads(l) for l in open(f'table/{f}.jsonl')]
-def told(name): return [e for f in ('ideas/pairs', 'ideas/mixed', 'ideas/families', 'ideas/tierpairs', 'p100/pilot', 'p100/favour', 'p100/samples', 'p100/small') for e in rd(f)], (rd('p100/all') if name != 'all' else []) + (rd('p100/two-final') if name not in ('all', 'two') else [])
+def told(name): return [e for f in ('ideas/pairs', 'ideas/mixed', 'ideas/families', 'ideas/tierpairs', 'p100/pilot', 'p100/favour', 'p100/samples', 'p100/small') for e in rd(f)], (rd('p100/all') if name != 'all' else []) + (rd('p100/two-final') if name not in ('all', 'two') else []) + (rd('p100/three-final') if name not in ('all', 'two', 'three') else [])
 size = lambda s: f"as rare as {s['own'].replace(' own', '')} own star, which differs" if s.get('own') else f"you give the star{': 4★ or 5★' if s['pick'].startswith('4') else ''}" if s.get('pick') else f"{s['star']}★"
 def base(S):
     return ('This table mixes three kinds of event.\n- "drawn by chance": the week\'s event card. It has an effect.\n- "the game sets it off": the week\'s event card too, and it comes because of the thing named. What happened is plain in the words. It has an effect unless its line says no.\n- "small news": not the week\'s event. The newspaper prints one line, and a click opens the card. It brings nothing and costs nothing: never tell of a gain, a loss, a payment or a number that its line does not name. The text says plainly that this thing happened, and shows the one small moment of it that a player is glad to see.\n\nThe seeds:\n'

@@ -18,9 +18,10 @@ RAID = {'bandits': 'bandits', 'slavers': 'slavers, who catch people to sell', 'r
 TOOK = {'bandits': 'They took gold.', 'slavers': 'They took gold.', 'rogue soldiers': 'They took gold.', 'tribal raiders': 'They took gold.', 'wild beasts': 'They ate and spoiled part of our food.'}
 FIRST = [('starts to like us and has work for us for the first time: its first quest is on our board this week (never say what the job is)', 1), ('likes us, and one of its people, not yet a great fighter, joins us', 3), ('likes us, and sends us its first gift, a small sealed chest', 2), ('trusts us, and one of its skilled people joins us', 4), ('trusts us, and sends us a finer gift than before, a sealed chest', 3), ('sees us almost as family, and one of its strongest joins us', 4), ('sees us almost as family, and sends us a great treasure, still sealed', 4), ('loves us like its own, its greatest honour, and one of its very best joins us', 5)]
 MEN = 'Hunk Muscular Beefy Burly Chubby Lean Mature'.split()
-def seed(k, r, x, rng, star, side):
+def seed(k, r, x, rng, star, side, sexless=False):
     """-> (cast, words). k: drawn, big, small; r: the plan's row; x: its thing (or None)."""
     w = r['what']; g = rng.choice(['man', 'woman']); g2 = rng.choice(['man', 'woman']); he, his, him = ('he', 'his', 'him') if g == 'man' else ('she', 'her', 'her'); A = f'{{A}} a {g} merc'; N = 'nobody named'; low = x.lower() if isinstance(x, str) else ''
+    if sexless: g = g2 = ''; he, his, him = 'they', 'their', 'them'; A = '{A} a merc'  # an event with four variants: the variant says man or woman
     two = lambda a, b: f'{{A}} a {g} {a}, {{B}} a {g2} {b}'; free = 'the text must fit a merc and a thrall'
     p = rng.choice(['good', 'bad'])
     WHO = lambda b: A if 'mercs only' in json.dumps(B[b]) else f'{{A}} a {g} thrall' if 'thralls only' in json.dumps(B[b]) else f'{{A}} a {g}, a merc or a thrall'
@@ -98,7 +99,9 @@ def seed(k, r, x, rng, star, side):
      'Favour falls under −10 again: they may raid us': lambda: (N, f'The {x} has turned against us again, not for the first time, and may raid us from now on. {F[x]}'), 'Favour is back over −10: the debt is settled': lambda: (N, f'We owed the {x}, and the debt is settled now. It will not send anyone to raid us or collect any more. {F[x]}'),
      'Winter arrives, spring arrives': lambda: (N, 'Winter arrives, in any land. For the next weeks our Farm grows no food and the Market is shut.' if low == 'winter' else 'Spring arrives, in any land. The Farm can grow food again and the Market is open again.'), 'The new year': lambda: (N, 'The first day of the new year, in our fort: winter is just over and spring begins.'), 'Summer and autumn begin': lambda: (N, f'{x.capitalize()} begins, in any land. An ordinary day in the fort.'), 'A week without food or drink': lambda: (N, f'There was no {low} in our stores this week' + (' but a little water from the well.' if low == 'drink' else ' and everybody went hungry.')),
     }
-    return M[w]()
+    if not sexless: return M[w]()
+    f = lambda t: re.sub(r'\b([Tt])hey (is|breaks|has|leaves)\b', lambda m: f'{m[1]}hey ' + dict([('is', 'are'), ('breaks', 'break'), ('has', 'have'), ('leaves', 'leave')])[m[2]], re.sub(r' +', ' ', t)).replace(' ,', ',').replace(' a, a ', ' a ')
+    return tuple(map(f, M[w]()))
 def things(r):
     w = r['what']
     if w in ('Each location', 'The quest we did last week, by location'): return LOC
@@ -128,7 +131,7 @@ def given(k, r):
     """who gives the star (D-1103 point 2029): '' = the deal, because the game or the list fixes it; else what the writer may choose from."""
     if k != 'drawn' or r['what'] == 'Ordinary and bigger days at a job' or sum(map(bool, r['stars'])) == 1: return ''
     return '4★ or 5★' if not any(r['stars'][:3]) else 'any star'
-def deal(rng, used=(), counts=DEAL):
+def deal(rng, used=(), counts=DEAL, sexless=False):
     """counts a category -> seeds; rows not in `used` {(cat,row)} first, never one row twice while another of its category waits."""
     S = []
     for k, D in counts.items():
@@ -137,7 +140,7 @@ def deal(rng, used=(), counts=DEAL):
             if c == 'We become more famous': continue  # taken from the 342 written
             R = [r for r in rows if (r['cat'] if k != 'big' else r['what']) == c]; rng.shuffle(R); R.sort(key=lambda r: (c, r['what']) in used); T = {id(r): rng.sample(t := list(things(r)), len(t)) for r in R}; i = 0
             for j in range(n):
-                r = R[j % len(R)]; x = T[id(r)].pop() if T[id(r)] else rng.choice(things(r)); st, sd = star_side(k, r, x, rng); cast, words = seed(k, r, x, rng, st, sd); S.append(dict(kind=k, cat=c, row=r['what'], star=st, side=sd, cast=cast, seed=words, pick=given(k, r), own=r['star'] if k == 'small' and r['star'].endswith('own') and '4★' not in r['what'] else '', n=len(S) + 1))
+                r = R[j % len(R)]; x = T[id(r)].pop() if T[id(r)] else rng.choice(things(r)); st, sd = star_side(k, r, x, rng); cast, words = seed(k, r, x, rng, st, sd, sexless); S.append(dict(kind=k, cat=c, row=r['what'], star=st, side=sd, cast=cast, seed=words, pick=given(k, r), own=r['star'] if k == 'small' and r['star'].endswith('own') and '4★' not in r['what'] else '', n=len(S) + 1))
     return S
 if __name__ == '__main__':
     import pilot_all as A
