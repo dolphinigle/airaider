@@ -112,7 +112,7 @@ def card(k):
 # beastfolk in each person's own words, never the "real wolf's head" paragraph (pt 1696); at most three people. The style block already loads the shared file.
 AP.FRAME = "A wide landscape event illustration, 1536 × 1024 pixels (3:2, wider than tall), for a fantasy mercenary-company management game, shown on the event's card: one clear moment, read at a glance, the main action in the middle third."
 AP.BEASTS = ''
-for sex, words in {'man': {'wolfkin': 'a furry wolfman, fur all over', 'catfolk': 'a furry catman, fur all over', 'dragonkin': 'a scaled dragonman, scales all over'}, 'woman': {'wolfkin': 'a woman with wolf ears and a tail', 'catfolk': 'a woman with cat ears and a tail', 'dragonkin': 'a woman with small horns'}}.items(): AP.BEAST[sex].update(words)
+for sex, words in {'man': {'wolfkin': 'a furry wolfman with a muzzle, fur all over his face and body', 'catfolk': 'a furry catman with a muzzle, fur all over his face and body', 'dragonkin': 'a scaled dragonman with a snout, scales all over his face and body'}, 'woman': {'wolfkin': 'a woman with wolf ears and a tail', 'catfolk': 'a woman with cat ears and a tail', 'dragonkin': 'a woman with small horns'}}.items(): AP.BEAST[sex].update(words)
 if __name__ == '__main__':
     for k in [k for k in CARDS if k.startswith(ARGS[0] if ARGS else 'tp')]:
         c = card(k)
