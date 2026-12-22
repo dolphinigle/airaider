@@ -167,7 +167,7 @@ export function stockAfter(s: GameState, run: Run, f: NodeFacts): SpeechLine[] {
  * writes the line to that topic; the stock line is the topic's. Flavor only (D-0467).
  */
 export type EndTopic = 'bossEasy' | 'bossHard' | 'bossLost' | 'top' | 'tank' | 'hurt' | 'close' | 'full' | 'part' | 'none' | 'find' | 'itemGood' | 'itemIdle' | 'itemHurt'
-  | 'checkPass' | 'checkFail' | 'win' | 'costly' | 'fail' | 'retreat' | 'home' | 'moment';
+  | 'checkPass' | 'checkFail' | 'win' | 'costly' | 'fail' | 'retreat' | 'moment';
 export interface EndTalk { topic: EndTopic; about: string; words: string } // about: the merc the fact is about ('' none); words: the topic for the AI
 /** a topic's stock lines: `self` said by the merc it is about, `mate` by another ({n} their first name) */
 const END_LINES: Record<EndTopic, { self?: readonly string[]; mate?: readonly string[] }> = {
@@ -204,7 +204,6 @@ const END_LINES: Record<EndTopic, { self?: readonly string[]; mate?: readonly st
   // D-1103 point 1155: a fight's moment, by the merc who did it or to them
   moment: { self: ['Did you see that back there?', "I'll be telling that one for weeks.", 'Not bad, if I say so.', 'That one felt good.', 'Still shaking from that fight.'],
     mate: ['{n} was something else out there.', 'Did you all see {n} back there?', "I won't forget what {n} did.", 'Tell the others about {n}.', '{n} turned that fight.'] },
-  home: { self: ['I could use a drink.', 'A hot meal, then bed.', 'I want a bath.', 'Wake me next week.', 'I miss my own bunk.'] },
 };
 const PURSE = new Set<EndTopic>(['full', 'part', 'none']);
 
@@ -252,7 +251,9 @@ export function endTalk(s: GameState, run: Run): Record<string, EndTalk> {
       return [n.passed ? 'checkPass' : 'checkFail', n.actor!, prize ? `${name(n.actor!)} ${n.passed ? 'winning' : 'losing'} ${prize} at the ${placeOf(n)}` : `${name(n.actor!)} ${n.passed ? 'getting past' : 'failing at'} the ${placeOf(n)} on the way`]; }),
     // D-1103 point 1155: each fight's moment, but a huge blow taken (that one is the hurt merc's own, as close and hurt are)
     ...shown.flatMap((n): [EndTopic, string, string][] => (n.moment && n.moment.kind !== 'blow' && n.moment.kind !== 'foecrit' ? [['moment', n.moment.unit, `how ${momentWords(n.moment, name, run.quest.bossName)}`]] : [])),
-    [end, '', how[end]!], ['home', '', 'what they want back at the fort'],
+    // D-1103 point 2036 (the designer: "why does merc say weird things like 'back in the fort, i want my chair' when returning?"): no
+    // "what they want back at the fort" topic; every end line is about the run (a raid is fought in the fort: there is no coming back)
+    [end, '', how[end]!],
   ];
   const out: Record<string, EndTalk> = {}, taken = new Set<string>();
   for (const id of alive) {
@@ -264,7 +265,7 @@ export function endTalk(s: GameState, run: Run): Record<string, EndTalk> {
       // E-0468 audit class 4: a stat topic (the most damage, the most hits) or a fight's moment is a squadmate's to say, never its merc's own (14 of 17 went wrong)
       .filter(([t, about]) => !taken.has(`${t}:${about}`) && !(PURSE.has(t) && [...taken].some(k => PURSE.has(k.split(':')[0] as EndTopic))) && !((t === 'top' || t === 'tank' || t === 'moment') && about === id)
         && (about === id ? !!END_LINES[t].self : about ? !!END_LINES[t].mate : true));
-    const [topic, about, words] = opts[hash(`${s.seed}:${run.quest.id}:${id}:endtopic`) % opts.length] ?? ['home', '', 'what they want back at the fort'];
+    const [topic, about, words] = opts[hash(`${s.seed}:${run.quest.id}:${id}:endtopic`) % opts.length] ?? [end, '', how[end]!]; // none left: the run's outcome again
     taken.add(`${topic}:${about}`);
     out[id] = { topic, about, words };
   }
