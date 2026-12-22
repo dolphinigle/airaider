@@ -78,39 +78,38 @@ fixed('Two factions start a conflict or an alliance', 36, 'pairs of factions', 6
 fixed('Something is brewing between two factions', 'war, military alliance, trade war, trade alliance, cold war, spy alliance', 'kinds', 10, 4, 'The weeks before it starts', 'All 1★. One of our units hears of it: reads it in the newspaper, gets it from a pedlar, sees soldiers on the road.')
 fixed('Winter comes: one for each land', LANDS, 'lands', 1, 4, 'Every year')
 fixed('Winter comes: anywhere', 17, 'stories', 1, 4, 'Every year', 'With the 13 above, 30 in all.')
-fixed('Spring returns, and the new year', 'spring returns, the new year', 'days', 10, 4, 'Every year')
 fixed('A building opens', 'Inn, Warehouse, Prison', 'buildings', 5, 4, 'The week after we build it', '5 events × 4 versions, so 20 stories for each building.')
 fixed('The Embassy opens', FAC, 'factions', 3, 4, 'The week after we build it', 'The faction most of our mercs come from sends its envoy.')
 fixed('Raiders are coming', 'bandits, slavers, rogue soldiers, tribal raiders, wild beasts', 'raiders', 5, 4, 'The raid is sighted')
 fixed('The raid hit us', 'bandits, slavers, rogue soldiers, tribal raiders, wild beasts', 'raiders', 2, 4, 'We did not stop it in time')
-fixed('We owe a faction', FAC, 'factions', 3, 4, 'Favour falls too low', 'We fall into debt, the collectors come, the debt is settled.')
+fixed('We owe a faction', FAC, 'factions', 2, 4, 'Favour falls too low', 'We fall into debt, and the collectors come. That it is settled is small news.')
 fixed('A captive or thrall escapes', 1, '', 10, 4, 'Now and then, while we hold any', 'Ten ways to get out. Each puts the hunt on the quest board. The only event about captives.')
-fixed('Something changes between two units', 'friends, good friends, best friends, rivals, sworn enemies, drifting apart, making peace, falling in love, engaged, the wedding, trouble, breaking up, divorced, back together, lost family found, family in chains', 'turns', 4, 4, 'It happens between them')
-fixed('News from home', 'a good letter, a bad letter, homesick, an old comrade, worried for home', 'kinds', 2, 4, 'Now and then')
-fixed('A year with the company', 1, '', 4, 4, "A unit's anniversary")
 P2 = R
+import small as SM
+P3 = SM.rows(globals())
 SHOW = {'Two units': ['Beer Like Back Home', 'Paid to Wash Shirts', 'The Lady Cleans His Boots', 'The Roast Was Gone', 'Her Old Prisoner', 'Chained to the Same Saw'], 'On the quest': ['Carried Across the River', 'Pay Day at the Abbey'], 'Anybody, any week': ['The Guest Never Came Back', 'Testing a New Potion'],
         "One unit's own nature": ['He Just Stood There', 'He Hit the Overseer Back'], 'Work at a building': ['Only a Splinter', 'The Roof Came Down'], 'The factions': ['She Bought Every Rug', 'Too Slow for the Pack'], 'Rare and huge (4★ and 5★ only)': ['The Forest Spirit Walked By', 'The Giant Fell Asleep'],
         'The whole company': ['All Night in the Fields', 'Fish Again'], 'The thralls': ['The Village on the Wall', 'Supper in the Dark'], 'A need or a comfort in use': ['Dancing on the Table', 'Soap for the Thralls'], 'One of the nine peoples': ['Sixty Years Later', 'Along the Edge of the Roof']}
 SHOW2 = [('We become more famous', ['Dolls of Our Mercs', 'They Brought the Thief to Us']), ('A faction does something for us for the first time', ['They Fought for the Place', 'The Jarl Kept His Word']), ('Two factions start a conflict or an alliance', ['The Orcs March to War', 'Paid by Both Spies']),
-         ('Something is brewing between two factions', ["Salt Before It's Gone", 'No Bed at the Inn']), ('Winter comes: one for each land', ['Work at Noon Again', 'Sliding on Their Shields']), ('Winter comes: anywhere', ['Moths in the Winter Coats', 'Ice on the Well']), ('Spring returns, and the new year', ['The Hens Lay Again', 'Up Early This Year']),
+         ('Something is brewing between two factions', ["Salt Before It's Gone", 'No Bed at the Inn']), ('Winter comes: one for each land', ['Work at Noon Again', 'Sliding on Their Shields']), ('Winter comes: anywhere', ['Moths in the Winter Coats', 'Ice on the Well']),
          ('A building opens', ['Opening Night at the Inn', 'The First One In']), ('The Embassy opens', ['A Hug from the Envoy', 'First We Drink']), ('Raiders are coming', ['The Farmer Gave Our Name', 'Wolves Took the Flock']), ('The raid hit us', ['Gone with Our Own Wagon', 'Bears in the Smokehouse']), ('We owe a faction', ["The Tax Collector's Knights", 'The Very Polite Collector']),
-         ('A captive or thrall escapes', ['The Captive Played Sick', 'The Empty Cell']), ('Something changes between two units', ['Halfway Through the Vows', 'The Bed at the Other End']), ('News from home', ['The Flood Took the House', 'A Feast for One']), ('A year with the company', ['One of the Veterans', 'A Sword of Her Own'])]
+         ('A captive or thrall escapes', ['The Captive Played Sick', 'The Empty Cell'])]
 assert list(SHOW2) and [w for w, _ in SHOW2] == [r['what'] for r in P2], [r['what'] for r in P2]
 MORE = {'Dolls of Our Mercs': 'our fame reaches Famous · an unknown relic', 'They Brought the Thief to Us': 'our fame reaches Popular · a captive', 'They Fought for the Place': 'favour 20 with the Northern Jarldom · a recruit joins', 'The Jarl Kept His Word': 'favour 1000 with the Northern Jarldom · plans for the best Training Ground'}
 CARD = {}
 for f in ('ideas/families', 'ideas/tierpairs', 'p100/pilot', 'p100/favour', 'p100/samples'):
     for l in open(f'table/{f}.jsonl'): e = json.loads(l); CARD[e['title']] = e
-tot1 = [sum(r['stars'][i] for r in P1) for i in range(5)]; n1, n2 = sum(tot1), sum(r['total'] for r in P2); t2 = sum(r['texts'] for r in P2)
-CATS = list(dict.fromkeys(r['cat'] for r in P1)); print(tot1, n1, n2, n1 + n2, 'texts', n1 * 4, t2)
+tot1 = [sum(r['stars'][i] for r in P1) for i in range(5)]; n1, n2 = sum(tot1), sum(r['total'] for r in P2); t2 = sum(r['texts'] for r in P2); n3, t3 = sum(r['total'] for r in P3), sum(r['texts'] for r in P3)
+CATS = list(dict.fromkeys(r['cat'] for r in P1)); print(tot1, n1, n2, n3, n1 + n2 + n3, 'texts', n1 * 4, t2, t3, n1 * 4 + t2 + t3)
+for c in dict.fromkeys(r['cat'] for r in P3): print(sum(r['total'] for r in P3 if r['cat'] == c), c, sum(r['texts'] for r in P3 if r['cat'] == c))
 for c in CATS: print(f'{sum(r["total"] for r in P1 if r["cat"] == c):5} {c}', [sum(r['stars'][i] for r in P1 if r['cat'] == c) for i in range(5)])
 if __name__ == '__main__':
     assert tot1 == [2600, 1300, 650, 390, 260], tot1
-    json.dump(dict(random=P1, fixed=P2), open('table/plan.json', 'w'), ensure_ascii=False, indent=1)
+    json.dump(dict(random=P1, fixed=P2, small=P3), open('table/plan.json', 'w'), ensure_ascii=False, indent=1)
     ST = lambda v: ' '.join(f'<span>{i}★ {n:,}</span>' for i, n in enumerate(v, 1) if n)
     def what(r): return f'<b>{h(r["what"])}</b>' + (f'<small>{h(r["note"])}</small>' if r['note'] else '') + (f'<small class=n>{h(", ".join(r["names"]))}</small>' if r['names'] else '')
     def math(r): return f'{r["count"]} {h(r["unit"])} × {r["each"]}' if r['unit'] else 'one group'
-    key = lambda i: f'k{i}'; W = {c: sum(r['total'] for r in P1 if r['cat'] == c) for c in CATS}; F = 'Events the game sets off itself'; top = max(max(W.values()), n2)
+    key = lambda i: f'k{i}'; W = {c: sum(r['total'] for r in P1 if r['cat'] == c) for c in CATS}; F = 'Events the game sets off itself'; top = max(max(W.values()), n2, n3)
     import os; out = os.path.dirname(os.path.abspath(sys.argv[1])); argv, sys.argv = sys.argv, ['x']; import table_pics as TP; sys.argv = argv
     from PIL import Image
     PIC = {TP.CARDS[k][0]: k for k in TP.CARDS if os.path.exists(f'raw/pics/{k}.png')}; os.makedirs(out + '/img', exist_ok=True)
@@ -127,7 +126,16 @@ if __name__ == '__main__':
         def one(t):
             e = CARD[t]; m = ' · '.join(h(x) for x in ('★' * e['star'] if 'star' in e else '', e.get('side', 'good'), e.get('needs') or e.get('trigger') or MORE.get(t, ''), e.get('effect') or '') if x); return f'<article>{pic(t)}<h3>{h(t)}</h3><p>{h(e["text"])}</p><small>{m}</small>{row2(t, e)}</article>'
         return '<div class=cards>' + ''.join(map(one, ts)) + '</div>'
-    bars = ''.join(f'<a href="#{key(i)}"><span>{h(c)}</span><i style="width:{n / top * 100:.1f}%"></i><b>{n}</b></a>' for i, (c, n) in enumerate([*W.items(), (F, n2)]) )
+    N3 = 'Small news in the paper'; G = list(dict.fromkeys(r['cat'] for r in P3)); sm = ''
+    for g in G:
+        P = [r for r in P3 if r['cat'] == g]; tot = sum(r['total'] for r in P)
+        sm += f'<h3 class=g><span>{h(g)}</span><em>{tot}</em></h3><table class="stack small"><thead><tr><th>What happened, and ideas for it<th>The math<th>Events<th>Versions<th>In v5 today</thead><tbody>' + ''.join(f'<tr><td><b>{h(r["what"])}</b>' + ''.join(f'<p class=i>{h(x)}</p>' for x in r['ideas']) + (f'<small>{h(r["note"])}</small>' if r['note'] else '') + (f'<details><summary>All {len(r["names"])}</summary>{h(", ".join(r["names"]))}</details>' if r['names'] and len(r['names']) > 10 else f'<small class=n>{h(", ".join(r["names"]))}</small>' if r['names'] else '') + f'</td><td>{math(r)}</td><td class=t>{r["total"]}</td><td class=v>{r["versions"]}</td><td class=w>{h(r["v5"])}</td></tr>' for r in P) + '</tbody></table>'
+    sm = f'''<section id=small><h2>{N3} <em>{n3}</em></h2><p><b>New, for you to check.</b> When one of these things happens, the paper prints one small line about it. A click opens the event with its picture and text.</p>
+<p>They give nothing extra, since the thing itself already happened. They never take the place of the week\'s event. If a kind has several events, the player sees all of them before any comes twice.</p>
+<p>Things that happen often get more events. Things the player sees once in a game get one. Most have two versions, a man and a woman. Ties between two units have four. A step of a building, a new good and most faction news have one.</p>{sm}
+<h3 class=g><span>Samples you have already seen, now part of the small news</span></h3>{cards(SM.SHOWN)}
+<h3 class=g><span>What stays a plain line, with no picture</span></h3><table class=stack><tbody>''' + ''.join(f'<tr><td class=pl><b>{h(a)}</b></td><td>{h(b)}</td></tr>' for a, b in SM.PLAIN) + '</tbody></table></section>'
+    bars = f'<a href="#small"><span>{N3} (new)</span><i style="width:{n3 / top * 100:.1f}%"></i><b>{n3}</b></a>' + ''.join(f'<a href="#{key(i)}"><span>{h(c)}</span><i style="width:{n / top * 100:.1f}%"></i><b>{n}</b></a>' for i, (c, n) in enumerate([*W.items(), (F, n2)]) )
     o = ''
     for i, c in enumerate(CATS):
         P = [r for r in P1 if r['cat'] == c]
@@ -144,11 +152,11 @@ if __name__ == '__main__':
 *{{box-sizing:border-box;min-width:0}}body{{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 'Instrument Sans',system-ui,sans-serif;overflow-x:clip}}main{{max-width:1160px;margin:auto;padding:36px 20px 80px}}
 h1,h2,.bars b,.t{{font-family:'Sofia Sans Condensed',Impact,'Arial Narrow',sans-serif;font-weight:800;line-height:1.05}}h1{{font-size:clamp(38px,6vw,52px);margin:0 0 10px}}h2{{font-size:34px;margin:56px 0 10px;display:flex;justify-content:space-between;gap:16px;border-bottom:3px solid var(--ink);padding-bottom:8px}}h2 em{{font-style:normal;color:var(--hot)}}
 p{{max-width:68ch;margin:0 0 14px}}.bars{{margin:26px 0 0}}.bars a{{display:grid;grid-template-columns:230px minmax(0,1fr) 52px;gap:12px;align-items:center;color:inherit;text-decoration:none;padding:3px 0}}.bars a:hover span,.bars a:focus-visible span{{text-decoration:underline}}.bars i{{height:26px;background:var(--hot)}}.bars b{{font-size:22px;text-align:right}}
-table{{width:100%;border-collapse:collapse}}th{{text-align:left;font-size:14px;color:var(--dim);font-weight:600;padding:6px 14px 6px 0}}td{{border-top:1px solid var(--line);padding:11px 14px 11px 0;vertical-align:top}}td:nth-child(1){{width:50%}}td:nth-child(2){{width:21%}}.grid td:nth-child(1){{width:auto}}.grid td:nth-child(2){{width:auto}}.grid td{{padding:6px 10px 6px 0}}.grid th:nth-child(n+2),.grid .t{{text-align:right}}.grid .t{{font-size:19px}}.cards{{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0 6px}}article{{background:var(--soft);padding:14px 16px}}article img{{display:block;width:calc(100% + 32px);max-width:none;height:auto;margin:-14px -16px 12px}}article p{{margin:0 0 8px}}article small{{color:var(--dim)}}h3{{font-size:18px;margin:0 0 4px;line-height:1.25}}h4{{font-size:17px;margin:28px 0 -8px}}small{{display:block;font-size:14px;margin-top:2px}}small.n{{color:var(--dim)}}.t{{font-size:22px}}.s span{{white-space:nowrap;margin-right:8px;font-size:15px}}.sum td{{background:var(--soft);border-top:2px solid var(--ink);font-weight:600}}.sum td:first-child{{padding-left:10px}}
-@media(max-width:600px){{.cards{{grid-template-columns:minmax(0,1fr)}}.bars a{{grid-template-columns:minmax(0,1fr) 48px}}.bars i{{grid-row:2;height:14px}}.bars b{{grid-row:2;font-size:18px}}.bars span{{grid-column:1/-1}}td:nth-child(n){{width:auto}}table{{font-size:15px}}.stack thead{{display:none}}.stack tr{{display:block;padding:10px 0;border-top:1px solid var(--line)}}.stack td{{display:block;border:0;padding:2px 0}}.stack .t::after{{content:' events'}}.grid .t{{font-size:15px}}.grid td{{padding-right:6px}}.sum td{{padding-left:10px}}}}
-</style></head><body><main><h1>All the events: {n1 + n2:,}</h1>
-<p>{n1:,} are drawn by chance, at most one a week. The other {n2} come when something happens, such as a wedding or a war.</p>
+table{{width:100%;border-collapse:collapse}}th{{text-align:left;font-size:14px;color:var(--dim);font-weight:600;padding:6px 14px 6px 0}}td{{border-top:1px solid var(--line);padding:11px 14px 11px 0;vertical-align:top}}td:nth-child(1){{width:50%}}td:nth-child(2){{width:21%}}.grid td:nth-child(1){{width:auto}}.grid td:nth-child(2){{width:auto}}.grid td{{padding:6px 10px 6px 0}}.grid th:nth-child(n+2),.grid .t{{text-align:right}}.grid .t{{font-size:19px}}.cards{{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0 6px}}article{{background:var(--soft);padding:14px 16px}}article img{{display:block;width:calc(100% + 32px);max-width:none;height:auto;margin:-14px -16px 12px}}article p{{margin:0 0 8px}}article small{{color:var(--dim)}}h3.g{{display:flex;justify-content:space-between;gap:16px;font-size:24px;margin:40px 0 6px}}h3.g em{{font-style:normal;color:var(--hot)}}p.i{{margin:5px 0 0;padding-left:12px;border-left:3px solid var(--hot)}}details{{font-size:14px;margin-top:6px;color:var(--dim)}}summary{{cursor:pointer;color:var(--ink)}}.small td:nth-child(1){{width:56%}}.small td:nth-child(2){{width:15%}}td.pl{{width:24%!important}}h3{{font-size:18px;margin:0 0 4px;line-height:1.25}}h4{{font-size:17px;margin:28px 0 -8px}}small{{display:block;font-size:14px;margin-top:2px}}small.n{{color:var(--dim)}}.t{{font-size:22px}}.s span{{white-space:nowrap;margin-right:8px;font-size:15px}}.sum td{{background:var(--soft);border-top:2px solid var(--ink);font-weight:600}}.sum td:first-child{{padding-left:10px}}
+@media(max-width:600px){{.cards{{grid-template-columns:minmax(0,1fr)}}.bars a{{grid-template-columns:minmax(0,1fr) 48px}}.bars i{{grid-row:2;height:14px}}.bars b{{grid-row:2;font-size:18px}}.bars span{{grid-column:1/-1}}td:nth-child(n){{width:auto}}table{{font-size:15px}}.stack thead{{display:none}}.stack tr{{display:block;padding:10px 0;border-top:1px solid var(--line)}}.stack td{{display:block;border:0;padding:2px 0}}.stack .t::after{{content:' events'}}.stack .v::before{{content:'Versions: '}}.stack .w::before{{content:'In v5 today: '}}td.pl{{width:auto!important}}.grid .t{{font-size:15px}}.grid td{{padding-right:6px}}.sum td{{padding-left:10px}}}}
+</style></head><body><main><h1>All the events: {n1 + n2 + n3:,}</h1>
+<p>{n1:,} are drawn by chance, at most one a week. Another {n2} are big events that come when something happens, such as a war. The last {n3} are small news.</p>
 <p>Of the {n1:,}, about 60% are good and 40% bad. Each has four versions, so the people in it can be men, women or both. A unit is a merc or a thrall.</p>
 <p>A number such as 9 for each building means the building is always part of it. One or two of the 9 need only the building. The rest can also need something more, such as a second building or a lazy worker.</p>
-<nav class=bars>{bars}</nav>{stars}{o}</main></body></html>"""
+<nav class=bars>{bars}</nav>{sm}{stars}{o}</main></body></html>"""
     open(sys.argv[1], 'w').write(page)

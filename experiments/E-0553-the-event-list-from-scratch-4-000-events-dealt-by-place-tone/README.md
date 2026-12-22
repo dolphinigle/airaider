@@ -85,12 +85,12 @@ The designer: "just draft the list of alle vents from scratch again, and make th
 
 ## Resume here (2026-12-22)
 
-**NEXT, asked for by the designer (point 2002): the deterministic small news.** Events that surely follow from what happened ("forge has been built", "xxx becomes lovers / friends / etc"): a small line in the newspaper; clicking it shows the event with its picture. Do first: add them to `plan.py` as a table of their own (things × events each), update the page "All the events" (artifact 6smLwY6SNGm6TH3nc6aTW3, slug 2f9435aa-ba87-4207-bbb6-c1ece060b7d4, last version 1797942740-e586, built into the scratchpad's `allev/`), let the designer check the numbers; then samples with pictures, concepts and sprites. What the game knows today and posts as a plain line (Claude's candidates, not yet proposed):
-- **A building is built:** 53 buildings (`data/ledger.json`). The Inn, Warehouse, Prison and Embassy already have opening events that take the week's slot (point 1604). Perhaps a building's next tier too.
-- **Between two units** (`relations/index.ts`, 16 kinds): friend, good friend, best friend, rival, nemesis, drifted, hatchet buried, love, engaged, wedding, trouble, broke up, divorced, made up, kin found, kin in chains. `plan.py` has "Something changes between two units" (16 × 4 = 64) among the fixed ones: it belongs here.
-- **One unit** (`chronicle/index.ts` `notice`): joined, won over, a captive taken, became a thrall, a skill's new star, left, sold, escaped; a year with the company; a first kill, a boss beaten, an injury, healed.
-- **Factions** (`factions/index.ts`): a new standing, out of favour, debt settled. **Calendar:** spring, the new year.
-- **To build:** `EventClass` news and notice lines in the paper (`events/paper.ts`) carry a picture and open the card on a click.
+**The small news (point 2002): PROPOSED in numbers on the page "All the events", waiting for the designer's check.** `small.py` (read by `plan.py`) holds the list: 872 events, 1,671 tellings, seven groups, each row its things x events each, tellings, where v5 says it today (paper, week report, not shown) and ideas for it. A line in the paper, a click opens the card; no extra reward (Claude's proposal), beside the week's event.
+- **Moved here from the set-off list:** ties between two units (64, now 78: friends and rivals get 8, the rest 5 or 3), news from home (10), a year with us (4), spring and the new year (20), the debt settled (9). The whole is 5,200 drawn + 843 big + 872 small = 6,915 events, 24,034 tellings.
+- **Claude's own proposals, not yet ruled on:** 2 tellings (a man, a woman) for most, 1 for a building's step, a first good and most faction news, 4 for ties; the first win over each enemy and beating the raiders (no line in v5); what stays a plain line (`PLAIN`). A captive taken or sold stays plain, by the ruling that the escape is the only event about captives.
+- **Next:** the designer's changes, then two samples a group with pictures, concepts and sprites, then the writing.
+- **To build:** the paper's news and notice lines (`events/paper.ts`) carry a picture and open the card on a click.
+- Page: artifact 6smLwY6SNGm6TH3nc6aTW3, slug 2f9435aa-ba87-4207-bbb6-c1ece060b7d4, built by `python3 plan.py <scratchpad>/allev/index.html`.
 
 **The samples (58, all with pictures) are on the page; the designer has not said yes or no to them or to the full writing.**
 
