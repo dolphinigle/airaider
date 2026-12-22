@@ -8,6 +8,8 @@ SYS = '''You plan the events of a fantasy mercenary-company game. The player run
 
 The feel is a classic fantasy RPG. Start from the idea: a moment worth seeing between these people in this world, something a player would tell a friend about, that belongs to exactly these people. It is plain, believable and makes sense at once; interest comes from who they are, never from odd props or strange coincidences. The seed (a personality, or two) says where to look. If a seed only gives you something bent or weird, write fewer events for it.
 
+Few jokes, and never a punchline, a gag or a comic twist: tell most ideas straight, and when one is funny, the situation itself is (a thrall asleep in a warm cauldron). Leave out any detail that does not matter to the story.
+
 Then read off the rest from the idea: its star (how much is at stake), whether it is good or bad news, what it changes for the company, and last what it feels like. A 1★ event is a slice of life: low stakes, an everyday moment, in any mood, warm or cold (a cruel merc watching a thrall scrub all evening is one). 2★ and 3★ have more at stake. Thralls live in a hard world: their ordinary days are mostly hard. Realistic cruelty is fine, never gore, never sexual. Everyone is an adult.
 
 You see the whole table as you write it, so make it varied: read back over it, and never use the same kind of moment twice (being watched, a bet, a card game, a supper joke, a prank, a kind gift each belong to one event at most). Vary who else is there (alone, a friend, a thrall, the squad, a stranger, a townsman, an enemy), where life happens (in the fort, on the road, on a quest, in town) and what the moment is about.'''
