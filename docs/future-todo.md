@@ -743,6 +743,8 @@ The designer, verbatim: “add todo: v6 should have a "tutorial"”.
 
 v6 teaches a new player the game as they play it. The design is still open: what it covers (the base and Jobs, the week, the quest board and squad, a fight, the Embassy and factions), and whether it is a guided first stretch of weeks or prompts that fire the first time each screen or feature opens (the unlock-by-clicking upgrades already give each feature a natural first moment).
 
+**Note (2026-12-22, D-1103 point 2013):** the tutorial will probably be told as events, designed later ("the tutorial will be in form of events too i think"; "but not done now, done later when we design it"). The first is in the event list already: the first autumn explains winter (point 2012).
+
 ## FT-085 — Lootbox opening sounds by star, without spoiling it
 
 **Status:** v6 · **Reported:** 2026-12-07

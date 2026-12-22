@@ -84,6 +84,7 @@ fixed('A conflict or an alliance ends', FAC, 'factions', 6, 1, 'The week after i
 fixed('A faction may start raiding us', FAC, 'factions', 1, 1, 'Favour falls under −10 for the first time', 'One for each faction. Any later time is small news.')
 fixed('A faction comes to collect', FAC, 'factions', 1, 4, 'While favour is under −10', 'Their men come for the debt.')
 fixed('A captive or thrall escapes', 1, '', 10, 4, 'Now and then, while we hold any', 'Ten ways to get out. Each puts the hunt on the quest board. The only event about captives.')
+fixed('The first autumn', 1, '', 1, 1, 'The first week of the first autumn', 'Once a game. It tells the player how winter works: the Farm grows no food and the Market is shut.')
 P2 = R
 import small as SM
 P3 = SM.rows(globals())
@@ -93,12 +94,14 @@ SHOW = {'Two units': ['Beer Like Back Home', 'Paid to Wash Shirts', 'The Lady Cl
 SHOW2 = [('We become more famous', ['Dolls of Our Mercs', 'They Brought the Thief to Us']), ('A faction does something for us for the first time', ['They Fought for the Place', 'The Jarl Kept His Word']), ('Two factions start a conflict or an alliance', ['The Orcs March to War', 'Paid by Both Spies']),
          ('Something is brewing between two factions', ["Salt Before It's Gone", 'No Bed at the Inn']), ('A building opens', ['Opening Night at the Inn', 'The First One In']),
          ('The Embassy opens', ['A Hug from the Envoy', 'First We Drink']), ('Raiders are coming', ['The Farmer Gave Our Name', 'Wolves Took the Flock']), ('The raid hit us', ['Gone with Our Own Wagon', 'Bears in the Smokehouse']), ('A conflict or an alliance ends', []), ('A faction may start raiding us', []), ('A faction comes to collect', ["The Tax Collector's Knights", 'The Very Polite Collector']),
-         ('A captive or thrall escapes', ['The Captive Played Sick', 'The Empty Cell'])]
+         ('A captive or thrall escapes', ['The Captive Played Sick', 'The Empty Cell']), ('The first autumn', ['Getting Ready for Winter'])]
 assert list(SHOW2) and [w for w, _ in SHOW2] == [r['what'] for r in P2], [r['what'] for r in P2]
 MORE = {'Dolls of Our Mercs': 'our fame reaches Famous · an unknown relic', 'They Brought the Thief to Us': 'our fame reaches Popular · a captive', 'They Fought for the Place': 'favour 20 with the Northern Jarldom · a recruit joins', 'The Jarl Kept His Word': 'favour 1000 with the Northern Jarldom · plans for the best Training Ground'}
 CARD = {}
 for f in ('ideas/families', 'ideas/tierpairs', 'p100/pilot', 'p100/favour', 'p100/samples'):
     for l in open(f'table/{f}.jsonl'): e = json.loads(l); CARD[e['title']] = e
+SMALL = [json.loads(l) for l in open('table/p100/small.jsonl')]
+for e in SMALL: e.update(side='', needs=e['news']); CARD[e['title']] = e
 tot1 = [sum(r['stars'][i] for r in P1) for i in range(5)]; n1, n2 = sum(tot1), sum(r['total'] for r in P2); t2 = sum(r['texts'] for r in P2); n3, t3 = sum(r['total'] for r in P3), sum(r['texts'] for r in P3)
 CATS = list(dict.fromkeys(r['cat'] for r in P1)); print(tot1, n1, n2, n3, n1 + n2 + n3, 'texts', n1 * 4, t2, t3, n1 * 4 + t2 + t3)
 for c in dict.fromkeys(r['cat'] for r in P3): print(sum(r['total'] for r in P3 if r['cat'] == c), c, sum(r['texts'] for r in P3 if r['cat'] == c))
@@ -112,13 +115,13 @@ if __name__ == '__main__':
     key = lambda i: f'k{i}'; W = {c: sum(r['total'] for r in P1 if r['cat'] == c) for c in CATS}; F = 'Events the game sets off itself'; top = max(max(W.values()), n2, n3)
     import os; out = os.path.dirname(os.path.abspath(sys.argv[1])); argv, sys.argv = sys.argv, ['x']; import table_pics as TP; sys.argv = argv
     from PIL import Image
-    PIC = {TP.CARDS[k][0]: k for k in TP.CARDS if os.path.exists(f'raw/pics/{k}.png')}; os.makedirs(out + '/img', exist_ok=True)
+    PIC = {TP.CARDS[k][0]: k for k in TP.CARDS if os.path.exists(f'raw/pics/{k}.png')} | {'Nobody Spoke Out Loud': 'sn-9'}; os.makedirs(out + '/img', exist_ok=True)
     def pic(t):  # its picture, made small beside the page
         k = PIC.get(t)
         if not k: print('NO PICTURE', t); return ''
         if not os.path.exists(f'{out}/img/{k}.jpg'): im = Image.open(f'raw/pics/{k}.png').convert('RGB'); im.thumbnail((1200, 800)); im.save(f'{out}/img/{k}.jpg', quality=84)
         return f'<a href="img/{k}.jpg"><img src="img/{k}.jpg" width=1200 height=800 loading=lazy alt="{h(t)}"></a>'
-    MADE = {e['title']: e for e in map(json.loads, open('table/p100/samples-sprites.jsonl'))}
+    MADE = {e['title']: e for e in map(json.loads, open('table/p100/samples-sprites.jsonl'))} | {e['title']: e for e in SMALL}
     def row2(t, e):  # the concept and the sprites
         x = MADE[t]; who = {'all': 'our people', 'A': '{A}', 'B': '{B}'}; s = ', '.join(f'{who[k]}: {v}' for k, v in x['sprites'].items())
         return f'<small><b>Concept:</b> {h(x["concept"])}</small><small><b>Sprites:</b> {h(s or "none, no unit of ours is in it")}</small>'
@@ -129,7 +132,7 @@ if __name__ == '__main__':
     N3 = 'Small news in the paper'; G = list(dict.fromkeys(r['cat'] for r in P3)); sm = ''
     for g in G:
         P = [r for r in P3 if r['cat'] == g]; tot = sum(r['total'] for r in P)
-        sm += f'<h3 class=g><span>{h(g)}</span><em>{tot}</em></h3><table class="stack small"><thead><tr><th>What happened, and ideas for it<th>The math<th>Variations<th>Pictures<th>Rarity</thead><tbody>' + ''.join(f'<tr><td><b>{h(r["what"])}</b>' + ''.join(f'<p class=i>{h(x)}</p>' for x in r['ideas']) + (f'<small>{h(r["note"])}</small>' if r['note'] else '') + (f'<details><summary>All {len(r["names"])}</summary>{h(", ".join(r["names"]))}</details>' if r['names'] and len(r['names']) > 10 else f'<small class=n>{h(", ".join(r["names"]))}</small>' if r['names'] else '') + f'</td><td>{math(r)}</td><td class=t>{r["total"]}</td><td class=v>{r["texts"] or "none new"}</td><td class=w>{h(r["star"])}</td></tr>' for r in P) + '</tbody></table>'
+        sm += f'<h3 class=g><span>{h(g)}</span><em>{tot}</em></h3><table class="stack small"><thead><tr><th>What happened, and ideas for it<th>The math<th>Variations<th>Pictures<th>Rarity</thead><tbody>' + ''.join(f'<tr><td><b>{h(r["what"])}</b>' + ''.join(f'<p class=i>{h(x)}</p>' for x in r['ideas']) + (f'<small>{h(r["note"])}</small>' if r['note'] else '') + (f'<details><summary>All {len(r["names"])}</summary>{h(", ".join(r["names"]))}</details>' if r['names'] and len(r['names']) > 10 else f'<small class=n>{h(", ".join(r["names"]))}</small>' if r['names'] else '') + f'</td><td>{math(r)}</td><td class=t>{r["total"]}</td><td class=v>{r["texts"] or "none new"}</td><td class=w>{h(r["star"])}</td></tr>' for r in P) + '</tbody></table>' + cards([e['title'] for e in SMALL if e['group'] == g])
     sm = f'''<section id=small><h2>{N3} <em>{n3}</em></h2><p>When one of these things happens, the paper prints a small line about it. A click opens its picture and text. They have no effect and give nothing: they are only there to be read.</p>
 <p><b>Every one has a rarity, and the paper puts the rarest on top.</b></p>
 <p>If a kind has several variations, the player sees all of them before any comes twice. A variation has one picture. It has two when it names one unit (a man and a woman) and four when it names two.</p>{sm}

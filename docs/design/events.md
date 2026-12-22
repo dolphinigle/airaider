@@ -308,6 +308,10 @@ The step-by-step way the event list, its picture concepts, its texts and its pic
 
 What surely follows from what the player did or the week brought: a building stands, two units fall in love, somebody comes home hurt. **A small line in the newspaper; a click opens its picture and text. No effect and no reward** ("its just for newspaper"), and never in the week's event slot. **Each has a rarity, and the paper puts the rarest on top.** All variations of a kind are seen before one comes twice. A thing gets variations by how often the player meets it; a rare one gets one. The rows, their numbers and rarities: `small.py` in E-0553. A wound's text never names the body part (one set a star tier, from 2★). **Last week's quest** is small news too: one text a location, over a random room background of that location, with the squad's sprites. **Side quests done** are small news: a loan, by its skill; goods delivered, by who made them; a captive handed over to a buyer (a plain sale is not). **A high rarity is for the rare and the actionable** (a raid about to land); what happens every week is 1★, last week's quest too, however hard it was.
 
+### Events that teach the game (points 2012, 2013)
+
+**The first autumn** has its own event, once a game, in autumn's first week: it tells the player how winter works (the Farm grows no food and the Market is shut, for three weeks), in the words of the fort's own people. The designer thinks the whole tutorial will come as events too; that is designed later (FT-084).
+
 ### How events are made now (E-0553)
 
 **The pipeline from point 1750 on (the designer: "you should start with event concepts ONLY. once we have that table fixed THEN..."; replaces the one-pass deal-and-write below).** Each phase reads only the phase before it, and each runs: a pilot of the real script, my own read and statistics, the designer's OK, then the bulk (point 1742).

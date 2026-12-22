@@ -1,0 +1,20 @@
+"""The one kept of each pair of small_samples.py, with my edits, and the sprites -> table/p100/small.jsonl; `read` sends the cards alone to a fresh reader."""
+import json, sys
+from small_samples import S
+K = {1: ('a', {}, {'all': 'idle'}), 2: ('a', {}, {'all': 'celebrate'}), 3: ('a', {}, {'A': 'leisure', 'B': 'idle'}), 4: ('a', {}, {'A': 'idle', 'B': 'celebrate'}), 5: ('a', {}, {'A': 'idle'}), 6: ('b', dict(text='Today {A} was taken from her cell to get the iron collar of a thrall. As a noblewoman she is used to being obeyed, so she ordered the smith to stop. He closed the collar anyway.'), {'A': 'serious'}),
+ 7: ('b', dict(concept='A healer kneels to examine an old farmer at the fort gate, with a long line of sick villagers waiting behind.'), {'A': 'work'}), 8: ('b', {}, {'A': 'rest'}),
+ 9: ('b', dict(text='Our squad has been to the city that died of plague. The streets are empty, and ghosts look out of the windows. The mercs only whispered until they were outside the walls again.', concept="One of the city's own rooms, picked at random, with our squad's sprites walking close together in front of it."), {'all': 'walk'}),
+ 10: ('b', dict(title='How Long Is a Dragon', text='Our squad has beaten dragons for the first time, and everyone wanted to know how long a dragon is. One of the mercs paced it out across the yard, from the gate all the way to the stable.'), {'all': 'walk'}),
+ 11: ('b', dict(title='Hungry Mercs at the Gate', text='Somebody borrowed {A} for a week, because she cooks so well. When she came home today, hungry mercs were waiting for her at the gate. They asked her to cook for them tonight.'), {'A': 'walk'}),
+ 12: ('b', dict(title='The Load Stayed Dry', text='It rained all the way to the buyer, and what our Smithy makes can rust. Our people put their own cloaks over the cart and got soaked, but the goods were delivered perfectly dry.'), {'all': 'walk'}), 13: ('b', {}, {'all': 'serious'}), 14: ('a', {}, {'all': 'idle'}), 15: ('b', {}, {'all': 'work'}), 16: ('a', {}, {'all': 'rest'})}
+R = {(e['n'], e['v']): e for e in map(json.loads, open('table/p100/small-raw.jsonl'))}; E = []
+for n, (v, fix, sp) in K.items():
+    g, what, star, cast, _ = S[n - 1]; e = {**R[n, v], **fix, 'group': g, 'news': what, 'star': star, 'sprites': sp}; w = len(e['text'].split()); assert 15 <= w <= 40, (n, w)
+    assert {k for k in 'AB' if '{%s}' % k in e['text']} == set(sp) - {'all'}, n; E.append(e)
+# Not small news: the big one for the first autumn (the designer, 2026-12-22: "also add a new event on the first ever autumn: notice about winter, explaining how iwnter works to player"). True today: params.ts calendar (autumn and winter three weeks each, the Farm grows no food, the Market is shut).
+E.append(dict(n=17, group='', news='the first week of the first autumn', star=3, title='Getting Ready for Winter', text='It is autumn, and the cook called us all to the storeroom. In winter our Farm grows no food and the Market is shut, for three whole weeks. She wants the shelves full before the first cold day.',
+ concept='A cook in a half-empty storeroom points at the bare shelves while worried mercs look on, autumn leaves blowing in.', mood='earnest', sprites={'all': 'serious'}))
+open('table/p100/small.jsonl', 'w').write(''.join(json.dumps(e, ensure_ascii=False) + '\n' for e in E))
+if sys.argv[1:] == ['read']:
+    from llm import ask
+    print(ask('You read cards from the newspaper of a fantasy RPG in which the player runs a mercenary company in a fort (mercs are its fighters, thralls its captive workers). You have not seen them before.', 'Each is the news line, the title and the text; {A} and {B} are names. For each: score 1 to 5 how clear and sensible it is on one reading, and name in one short sentence anything that does not make sense, is not said, sounds like a forced joke or a clever line, or claims a gain or loss that the news line does not. Then say which two, if any, are the same moment told twice.\n\n' + '\n'.join(f'{e["n"]}. [{e["news"]}] {e["title"]}: {e["text"]}' for e in E), 'low', writes=False)[0])
