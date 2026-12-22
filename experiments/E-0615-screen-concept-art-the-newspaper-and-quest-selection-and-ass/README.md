@@ -67,6 +67,8 @@ Quest board QS used one built-in Codex image generation with `prompts/QS.txt` ve
 
 SQ5 used one built-in Codex generation with `prompts/SQ5.txt` verbatim and the quest fight and Shaded Mini G sheet references in that order. The opaque 1672 × 941 PNG in `raw/pics/SQ5.png` matches the generated file byte-for-byte. The sort menu sits above the first row of portraits. Design review is pending.
 
+QC6 used one built-in Codex generation with `prompts/QC6.txt` verbatim and the quest fight and world map references in that order. The opaque 1672 × 941 PNG in `raw/pics/QC6.png` matches the generated file byte for byte. Design review is pending.
+
 ## Verdict
 
 What we now believe, in a sentence or two. What it changes, and any decision it proposes.
