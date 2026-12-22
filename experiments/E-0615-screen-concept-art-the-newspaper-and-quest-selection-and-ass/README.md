@@ -58,6 +58,8 @@ Round 4 (2026-12-22, pt 2001): `make-r4.py` + `fix-r4.py` (the readers' fixes, a
 
 Quest board QS used one built-in Codex image generation with `prompts/QS.txt` verbatim, followed by the quest fight and world map references in that order. The opaque 1672 × 941 PNG is in `raw/pics/QS.png`, verified byte-for-byte against the generated file. The design review is pending.
 
+SQ5 used one built-in Codex generation with `prompts/SQ5.txt` verbatim and the quest fight and Shaded Mini G sheet references in that order. The opaque 1672 × 941 PNG in `raw/pics/SQ5.png` matches the generated file byte-for-byte. The sort menu sits above the first row of portraits. Design review is pending.
+
 ## Verdict
 
 What we now believe, in a sentence or two. What it changes, and any decision it proposes.
