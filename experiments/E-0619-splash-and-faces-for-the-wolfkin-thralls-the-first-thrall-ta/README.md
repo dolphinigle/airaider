@@ -38,3 +38,13 @@ D-1103 point 2003: the pilot (E-0618) is fine, the disposition need not be prova
 **The pictures.** Ten at random from the 72 plain-build men not drawn before: 4 movements, 4 attitudes, 2 quiet; no job or disposition twice (7 hunks, 2 bara, 1 musclegut). All ten drew first time with the scene to every edge (`frame.py`). Real transparency failed on two: `artistry-4` and `magic-3` had a half-clear haze behind the faces (`alpha.py`). So, as point 1997 allows, the faces went on magenta: those two and two more as a test (`negotiation-2`, `spirit-5`), keyed by `facekey.py` with the game's sprite key: 4 of 4 clear, no magenta in the scene; what magenta is left is one man's violet eyes. One see-through puff of breath had come out pink and is now soft white. **Magenta is the standard from here** (E-0564 `lean()`). The page shows the four on magenta and the other six as first drawn. `prompts-1/`: the ten as first sent; `prompts/`: the four redraws. No vision read of the art; Haiku only named the breath.
 
 **The designer: the splashes "doesnt make them feel like thralls" (pt 2010).** They read as free tradesmen in a collar. A new brief is proposed; these 105 lines are then rewritten.
+
+## Round 2: a slice of thrall life (D-1103 point 2010)
+
+The designer: "making them show a slice of life in THRALL LIFE is the way", "instead of what they were before becoming a thrall", "go ahead, rewrite them then demo again". The brief's "who they are" part became "a slice of thrall life" (`write.py`): one moment only a thrall has; labour, serving, the arena, the hold, their own hours; swagger and joy kept; the restraints take part and may be fixed to something; `before` no longer sent; what they hold may be the thing of the moment; the four faces start from the twist. The first writing is kept in `batches-3`.
+
+All 105 written again: 43 movements, 36 attitudes, 26 quiet; 29 low; 72 at the viewer. First read (`alike-1`): 3 alike inside, 14 near a merc, 4 impossible poses, 13 face sets; 10 pictures and 11 face sets rewritten. Second read (`alike-2`): 0 impossible, 4 pairs near each other (a lash and a pickaxe overhead; a bowl through bars and a cup in a cell; two servers among tables; two men slumped with a drink or soup), 12 near a merc, 14 face sets of like temperaments. Those four pairs wait for the designer's look at the direction.
+
+`demo.sh`: the same ten men drawn again, all on magenta (`prompts-life/`, `raw/life`, keyed `raw/lifek`): 10 of 10 first time, scene to every edge, clear behind every face. No vision read. The page shows new and old together.
+
+Waiting for the designer's look.

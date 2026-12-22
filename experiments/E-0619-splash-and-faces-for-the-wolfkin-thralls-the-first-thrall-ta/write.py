@@ -11,18 +11,24 @@ SHAPES = 'overhead, side swing, thrust, leap, draw or aim, cast, throw, brace or
 F = ('id', 'plan', 'kind', 'shape', 'low', 'eyes', 'pose', 'place', 'out', 'res', 'kit', 'look', 'faces')
 def system(n):
     b = H.system(n); i, j = b.index('THE DISPOSITION LEADS'), b.index('THE KINDS.')
-    b = b[:i] + '''WHO THEY ARE. Each has a disposition: how this one person carries being a thrall. Take it together with the twist, the old life, the job and the looks, and make the picture that suits this person best. It is one part of them, as a temperament is for a mercenary; the picture does not have to prove it.
-What a picture is about is work, pride, temper, weariness, hope and humour: never flirting with the keeper, never a pose offered up, never pain enjoyed, no beaten face.
-Defiant ones are angry in action, with their own work tool in hand and the restraints they wear, never straining at a chain fixed to a wall.
+    b = b[:i] + '''A SLICE OF THRALL LIFE. Each picture catches one moment of this person's life now, as a thrall of a mercenary company: a moment only a thrall has. Seen without a word of text, it says at once "this one is a thrall", and then "and what a character". Who they were before is over: it lives on in their clothes, their skill and their manner, never in the scene. They do not run the place they are in, and they are not out in the world on their own business.
+Thrall life is wide, and all of it is open: the labour (hauling, breaking stone, turning the mill wheel, the chain gang, the workshop they are locked in or chained to), serving (scrubbing floors, waiting at the masters' table, carrying their armour and baggage on the march), the arena (waiting behind the gate, fighting in chains, the crowd), the hold itself (the pens, the barracks, the cell, the wall ring, the stocks as a punishment), and the hours that are their own (the meal bowl, dice with the others, mending rags, a wash at the trough, sleep in the straw, a barred window, a small secret, a small rebellion). Take the everyday and the odd moment as gladly as the hard one.
+Each stays fully themselves in it, with all their swagger, pride, charm, temper or joy: a boaster boasts in the chain gang, a schemer has already won the guards' dice, a cheerful one makes the scrub bucket fun. Disposition, twist and looks decide how they carry the moment. They are as striking and as hot as any mercenary: bare muscle at heavy work, sweat, dirt, torn cloth, a chain taut across a chest.
+The restraints they wear are part of the moment: a chain drags, swings, pulls taut, rattles, gets in the way, is leaned on, is used. For a splash a worn restraint may also be fixed to something in the scene: a wall ring, a post, a cart, the work bench, another chain. Someone in little or no restraint shows it by the moment and the place.
+Never flirting with the keeper, never a pose offered up, never pain enjoyed, no beaten face.
 
-''' + b[j:]
+'''+ b[j:]
+    b = re.sub(r'- "movement": caught.*?\n', '- "movement": caught in a big movement they could not hold for a minute.\n', b)
+    b = b.replace("It is where this person would be doing this, built of", "It is a place of thrall life, where this happens to them, built of").replace('at their own trade or in the arena', 'at work or in the arena')
     b = b.replace('You choose freely, by who they are; the disposition decides:', 'You choose freely, by who they are:'); b = re.sub(r'- "shows":.*?\n', '', b)
+    b = re.sub(r'- "kit":.*?\n', '- "kit": what they hold or handle in this moment, in under 10 words, read after "He has" or "She has": the table\'s tool where the moment is their work, else the thing of the moment (a tin bowl, a scrub brush).\n', b)
+    b = b.replace("in this person's own way. A broken", "in this person's own way: start from the twist and the humour and use the whole face (ears, muzzle, tongue, fangs, the tilt of the head), so no two people share a set. A broken")
     return b + f'''
 - "shape": the body's one main shape, from: {', '.join(SHAPES)}. No shape for more than about one in six of these {n}.
-These {n} are part of one table of {len(ALL)} wolfkin men thralls, so players see them next to each other. Anyone may be shown away from the work.'''
+These {n} are part of one table of {len(ALL)} wolfkin men thralls, so players see them next to each other. The table's "work" is what they do in the hold; show it or any other hour of their life.'''
 def mercs(): return {x['id']: x for f in glob.glob(HERE + '/../E-0614-*/batches/*.json') for x in json.load(open(f))}
 def lines(): return {x['id']: x for f in sorted(glob.glob(HERE + '/batches/*.json')) for x in json.load(open(f))}
-def row(r): return json.dumps({'id': r['id'], 'disposition': r['disposition'] + ': ' + D[r['disposition']]} | {k: r[k] for k in ('name', 'before', 'twist', 'personality', 'expression', 'job', 'work', 'face', 'body', 'clothesKind', 'clothes', 'restraint', 'jobPiece', 'kit', 'keepsake', 'mark') if r.get(k) and r[k] != 'none'}, ensure_ascii=False)
+def row(r): return json.dumps({'id': r['id'], 'disposition': r['disposition'] + ': ' + D[r['disposition']]} | {k: r[k] for k in ('name', 'twist', 'personality', 'expression', 'job', 'work', 'face', 'body', 'clothesKind', 'clothes', 'restraint', 'jobPiece', 'kit', 'keepsake', 'mark') if r.get(k) and r[k] != 'none'}, ensure_ascii=False)
 def run(rows, extra, what):
     def go():
         r = P.lastjson(P.ask(system(len(rows)), '\n'.join(map(row, rows)) + extra + '\n\nReply with one JSON object per character, in this order, each on ONE line: {' + ', '.join(f'"{k}"' for k in F) + '}.', effort='low', writes=False)[0], len(rows)); assert [x['id'] for x in r] == [x['id'] for x in rows], 'ids'
@@ -44,7 +50,7 @@ def count():
     stop = set('a an the in on at of by with to and his he before under from after dawn dusk noon night morning afternoon evening midday sunset sunrise late early rain snow fog sun wind clear light heavy cold warm bright'.split())
     print('place words', C(w for x in L.values() for w in set(norm(x['place']).split()) - stop).most_common(22)); print('faces repeated', C(f.lower() for x in L.values() for f in x['faces']).most_common(6))
     print('viewer not said in the pose', [i for i, x in L.items() if x['eyes'] == 'viewer' and not re.search(r'viewer|at us', x['pose'])])
-    print('words to look at', [(i, m) for i, x in L.items() for m in re.findall(r'\b(?:boy|child\w*|petite|slave|latex|leather|ball gag|denim|tiled?|cheer\w*|flirt\w*|teas\w*|seduc\w*|invit\w*|smug|sly|moan\w*|beg\w*|bruis\w*|blood\w*|wall chain)\b', ' '.join([x['pose'], x['place'], x['out'], x['res'], *x['faces']]), re.I)])
+    print('words to look at', [(i, m) for i, x in L.items() for m in re.findall(r'\b(?:boy|child\w*|petite|slave|latex|leather|ball gag|denim|tiled?|cheer\w*|flirt\w*|teas\w*|seduc\w*|invit\w*|smug|sly|young\w*|moan\w*|beg\w*|bruis\w*|blood\w*|wall chain)\b', ' '.join([x['pose'], x['place'], x['out'], x['res'], *x['faces']]), re.I)])
 def ask(sysm, msg, what):
     L = lines()
     def go():
@@ -85,10 +91,14 @@ Reply with one JSON object per man, in this order, each on ONE line: {{"id", "fa
         for x in b: x['faces'] = new.get(x['id'], x['faces'])
         json.dump(b, open(g, 'w'), indent=1, ensure_ascii=False)
     for i in ids: print(i, '|', R[i]['disposition'], '|', new[i])
+def ten():
+    """The ten men of sample.json again with the thrall-life brief (D-1103 point 2010) -> life.json; the old lines are not shown to the writer."""
+    r = run([R[i] for i in json.load(open(HERE + '/sample.json'))], '', 'life'); json.dump(r, open(HERE + '/life.json', 'w'), indent=1, ensure_ascii=False)
+    for x in r: print('\n' + x['id'], '|', R[x['id']]['disposition'], '|', x['kind'], x['shape'], '|', x['eyes'], '\n  ', x['pose'], '\n  ', x['place'], '\n   res:', x['res'], '| kit:', x['kit'], '\n  ', x['faces'])
 def prompts(ids):
     L = lines(); Q = []; os.makedirs(HERE + '/prompts', exist_ok=True)
     for i in ids: l = L[i]; assert R[i]['bulge'] == 'none', i; Q.append(dict(id=i, out=l['out'], lower='', res=l['res'], kit=l['kit'], look=l['look'], pose='Dynamic action shot: ' + l['pose'] if l['kind'] == 'movement' else l['pose'], place=l['place'], faces=l['faces']))
     M.ask = lambda a, b, effort='low': ('\n'.join(json.dumps(d, ensure_ascii=False) for d in Q), 0); f = HERE + '/raw/tmp'; M.lean(os.path.relpath(f, M.D), ids)
     for i in ids: open(f'{HERE}/prompts/{i}.txt', 'w').write(open(f'{f}/prompts/{i}.txt').read())
 if __name__ == '__main__':
-    c = sys.argv[1]; {'brief': lambda: print(system(21), '\n\n', row(ALL[0])), 'batch': lambda: batch([int(x) for x in sys.argv[2:]]), 'count': count, 'alike': alike, 'redo': redo, 'faces': lambda: faces(sys.argv[2]), 'prompts': lambda: prompts(sys.argv[2:])}[c]()
+    c = sys.argv[1]; {'brief': lambda: print(system(21), '\n\n', row(ALL[0])), 'batch': lambda: batch([int(x) for x in sys.argv[2:]]), 'count': count, 'alike': alike, 'redo': redo, 'faces': lambda: faces(sys.argv[2]), 'ten': ten, 'prompts': lambda: prompts(sys.argv[2:])}[c]()

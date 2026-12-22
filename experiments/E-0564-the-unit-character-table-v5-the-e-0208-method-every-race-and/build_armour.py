@@ -90,10 +90,12 @@ for x, l in zip(json.load(open(S18 + '/pick.json')), json.load(open(S18 + '/line
 # the wolfkin men thralls (E-0619): all 105 written, ten drawn
 S19 = glob.glob(H + '/../E-0619-*')[0]; data['wtsplash'] = []; L19 = {x['id']: x for g in glob.glob(S19 + '/batches/*.json') for x in json.load(open(g))}; W19 = json.load(open(S19 + '/sample.json'))
 R19 = {x['id']: x for g in glob.glob(H + '/tables/wolfkin-man/rows/*.json') for x in json.load(open(g)) if x['kind'] == 'thrall'}; assert set(L19) == set(R19), len(L19)
+O19 = {x['id']: x for g in glob.glob(S19 + '/batches-3/*.json') for x in json.load(open(g))}  # the first writing, before the thrall-life brief (pt 2010)
+def webp(src, name): Image.open(src).convert('RGBA').save(f'{out}/pics/{name}.webp', quality=90); return f'pics/{name}.webp'
 for k in W19 + sorted(i for i in L19 if i not in W19):
-    l, r = L19[k], R19[k]; f = next((g for g in (f'{S19}/raw/magk/{k}.png', f'{S19}/raw/pics/{k}.png') if os.path.exists(g)), ''); pic = f'pics/splash-wm-{k}.webp' if k in W19 and os.path.exists(f) else ''
+    l, r = L19[k], R19[k]; f = f'{S19}/raw/lifek/{k}.png'; pic = webp(f, f'life-wm-{k}') if k in W19 and os.path.exists(f) else ''; old = {}
     if k in W19 and not pic: print('no picture', k)
-    if pic: Image.open(f).convert('RGBA').save(f'{out}/{pic}', quality=90)
-    data['wtsplash'].append({'pic': pic, 'name': r['name'].removesuffix(' thrall'), 'disp': r['disposition'], 'twist': r['twist'], 'job': r['job'].split(' (')[0], 'kind': l['kind'], 'res': l['res'], 'pose': l['pose'], 'place': l['place'], 'faces': l['faces'], 'prompt': open(next(g for g in (f'{S19}/prompts/{k}.txt', f'{S19}/prompts-1/{k}.txt') if os.path.exists(g))).read() if pic else ''})
+    if k in W19: old = {'pic': webp(next(g for g in (f'{S19}/raw/magk/{k}.png', f'{S19}/raw/pics/{k}.png') if os.path.exists(g)), f'splash-wm-{k}'), 'pose': O19[k]['pose'], 'place': O19[k]['place']}
+    data['wtsplash'].append({'pic': pic, 'old': old, 'name': r['name'].removesuffix(' thrall'), 'disp': r['disposition'], 'twist': r['twist'], 'job': r['job'].split(' (')[0], 'kind': l['kind'], 'res': l['res'], 'pose': l['pose'], 'place': l['place'], 'faces': l['faces'], 'prompt': open(f'{S19}/prompts-life/{k}.txt').read() if pic else ''})
 open(out + '/index.html', 'w').write(open(H + '/armour-template.html').read().replace('__DATA__', json.dumps(data, ensure_ascii=False).replace('</', '<\\/')))
 for t in []: print(t['title'], t['lede'], json.dumps(t['figs'], ensure_ascii=False), json.dumps(t['wolf'][2:], ensure_ascii=False))
