@@ -71,5 +71,14 @@ for n, x, l in [(n, x, l) for n in ('2', '') for x, l in zip(json.load(open(f'{S
     if not os.path.exists(f): print('no picture', k); continue
     im = Image.open(f).convert('RGBA'); bg = Image.new('RGBA', im.size, (238, 234, 232, 255)); bg.alpha_composite(im); bg.convert('RGB').save(f'{out}/{pic}', quality=90)  # the faces' clear background shown on light grey
     data['splash'].append({'kind': 'first' if not n and l['kind'] == 'movement' else l['kind'], 'pic': pic, 'name': x['row']['name'], 'twist': x['row']['twist'], 'job': x['row']['job'].split(' (')[0], 'pose': l['pose'], 'place': l['place'], 'faces': l['faces'], 'prompt': open(f'{S13}/prompts/{k}.txt').read()})
+# the wolfkin men mercs (E-0614): the drawn sample, then every written line
+S14 = glob.glob(H + '/../E-0614-*')[0]; R14 = load(f'{H}/tables/wolfkin-man', 'rows'); L14 = {x['id']: x for f in sorted(glob.glob(S14 + '/batches/*.json')) for x in json.load(open(f))}; data['wsplash'] = []
+for i in json.load(open(S14 + '/sample.json')):
+    f = f'{S14}/raw/pics/{i}.png'; pic = f'pics/splash-wolfkin-man-{i}.webp'; u, l = R14[i], L14[i]
+    if not os.path.exists(f): print('no picture', i); continue
+    im = Image.open(f).convert('RGBA'); bg = Image.new('RGBA', im.size, (238, 234, 232, 255)); bg.alpha_composite(im); bg.convert('RGB').save(f'{out}/{pic}', quality=90)
+    data['wsplash'].append({'kind': l['kind'], 'pic': pic, 'name': u['name'], 'twist': u['twist'], 'job': u['job'].split(' (')[0], 'pose': l['pose'], 'place': l['place'], 'faces': l['faces'], 'prompt': open(f'{S14}/prompts/{i}.txt').read()})
+data['wlines'] = [[R14[i]['name'], R14[i]['job'].split(' (')[0], l['kind'], l['pose'], l['place']] for i, l in sorted(L14.items(), key=lambda y: (R14[y[0]]['job'], y[0]))]
+data['wcount'] = [[k, sum(l['kind'] == k for l in L14.values())] for k in ('movement', 'attitude', 'quiet')]
 open(out + '/index.html', 'w').write(open(H + '/armour-template.html').read().replace('__DATA__', json.dumps(data, ensure_ascii=False).replace('</', '<\\/')))
 for t in []: print(t['title'], t['lede'], json.dumps(t['figs'], ensure_ascii=False), json.dumps(t['wolf'][2:], ensure_ascii=False))
