@@ -14,7 +14,8 @@ F = ('id', 'plan', 'kind', 'shape', 'low', 'eyes', 'pose', 'place', 'out', 'kit'
 def system(n):
     return S.system(P.WORLD, n) + f'''
 - "shape": the body's one main shape, from: {', '.join(SHAPES)}. No shape for more than about one in eight of these {n}; an overhead swing or raise for one or two at most.
-These {n} are part of one table of {len(ALL)} wolfkin men, so players see them next to each other. The big movements are shared evenly between fighters and workers. A fighter need not be mid-fight, and a worker's attitude or quiet moment may be away from the bench.'''
+These {n} are part of one table of {len(ALL)} wolfkin men, so players see them next to each other. The big movements are shared evenly between fighters and workers. A fighter need not be mid-fight, and a worker's attitude or quiet moment may be away from the bench.
+- In "out", clothes that cover the body say so as the table does: closed to the neck, falling to the ankles, long sleeves.'''
 def lines(): return {x['id']: x for f in sorted(glob.glob(HERE + '/batches/*.json')) for x in json.load(open(f))}
 def row(r): return json.dumps({k: r[k] for k in ('id', 'name', 'archetypeFamily', 'twist', 'personality', 'expression', 'job', 'work', 'face', 'body', 'clothingFamily', 'clothes', 'kit', 'mark') if r.get(k)}, ensure_ascii=False)
 ASK = '\n\nReply with one JSON object per character, in this order, each on ONE line: {' + ', '.join(f'"{k}"' for k in F) + '}.'

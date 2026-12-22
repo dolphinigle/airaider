@@ -45,4 +45,12 @@ Page: the "Wolfkin splash" tab of claude.ai/artifact/EJSAbCG9azD3oMp97vBnQM (E-0
 
 **Free choice (pt 1983).** The designer: "choosing freely is good, if you force i was mad". The writer had the mix as a guide and one variety line of Claude's (no pose shape over about one in eight of a batch, one or two overhead swings); a rewrite kept the kind the writer had chosen. Nothing was dealt.
 
+## The designer's look (pt 1988)
+
+**Painted squares.** The designer saw squares behind the faces and could not tell which were clear, because the page showed light grey behind every picture. By the corner pixels (`alpha.py`): 18 of 20 clear, though three of those only partly (dark-3, animal-handling-4, and haze); melee-unorthodox-3 painted solid, fae-1 painted half clear. In E-0613 the dragonkin and the elf had the same fault. Cause: the prompt said "each FILLING the entire square it occupies" and mentioned transparency mid-paragraph; the wording that fixed this for the game's redraws (E-0591 B, pt 1809) was never carried over. With it, 8 of 8 redraws are clear behind every face, the two worst included. The page now shows a pink and teal checkerboard through the clear parts.
+
+**Clothes.** A Haiku read of the shrine keeper found a bare chest and bare thighs on a man the table covers from neck to ankles. The prompt said "sculpted abs" and had lost "falling to the ankles". Fixed for the 32 men in plain covering clothes (30, as two officers wear open jackets on purpose); bow-3's robe also got its length back. The same Haiku called the solid-painted background "clear", so its word on transparency was thrown out.
+
+Prompts as sent: `prompts-1/` (the first 20), `prompts-2/` (the 8 redraws, `raw/picsb/`), `prompts/` (as they would go now).
+
 Waiting for the designer's look; no other table before it.
