@@ -38,19 +38,9 @@ const settle = () => page.waitForTimeout(1300); // the pop-in and the burst
 
 for (const [w, h, tag] of [[1366, 900, 'desk'], [400, 800, 'phone']]) {
   await load('popups-report.json', w, h);
-  const rung = page.locator('[data-testid="rung-popup"]');
-  await rung.waitFor();
-  await settle();
-  check(/Prestige 84 reached/.test(await rung.innerText()), 'the first popup is the small rung 84');
-  await shot(`rung-small-${tag}`);
-  await page.keyboard.press('Escape');
-  await page.waitForFunction(() => /Prestige 98 reached/.test(document.querySelector('[data-testid="rung-popup"]')?.textContent ?? ''));
-  await settle();
-  check(await page.locator('.rwp.loud').count() === 1, 'the prize rung 98 is the loud one');
-  await shot(`rung-prize-${tag}`);
-  await page.locator('[data-testid="rung-popup-ok"]').click();
   const lv = page.locator('[data-testid="levelup-popup"]');
   await lv.waitFor();
+  check(await page.locator('[data-testid="rung-popup"]').count() === 0, 'the two small Prestige rungs open no popup (D-1103 point 1980)');
   await settle();
   check(await lv.locator('[data-testid="levelup-unit"]').count() === 2, 'one level-up popup with two cards');
   await shot(`levelup-${tag}`);
@@ -64,11 +54,6 @@ for (const [w, h, tag] of [[1366, 900, 'desk'], [400, 800, 'phone']]) {
   await page.waitForTimeout(600);
   check(await page.locator('.rwp').count() === 0, 'a reload does not replay the popups');
 }
-
-await load('popups-ticket.json', 1366, 900);
-await page.locator('[data-testid="rung-popup"]').waitFor();
-await settle();
-await shot('rung-ticket-desk');
 
 for (const [w, h, tag] of [[1366, 900, 'desk'], [400, 800, 'phone']]) {
   await load('popups-merc.json', w, h);

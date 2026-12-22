@@ -66,7 +66,7 @@ function load(file: string): Promise<AudioBuffer | null> {
   let p = buffers.get(file);
   if (!p) {
     const c = ctx!;
-    p = fetch(SOUND_BASE + file).then(r => (r.ok ? r.arrayBuffer() : Promise.reject(new Error(`${r.status} ${file}`)))).then(b => c.decodeAudioData(b)).catch(() => null);
+    p = fetch(SOUND_BASE + file).then(r => (r.ok ? r.arrayBuffer() : Promise.reject(new Error(`${r.status} ${file}`)))).then(b => c.decodeAudioData(b)).catch(() => { buffers.delete(file); return null; }); // tried again at its next play
     buffers.set(file, p);
   }
   return p;

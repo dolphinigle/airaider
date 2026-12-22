@@ -632,14 +632,14 @@ export function stepToasts(events: GameEvent[], before?: GameState | null, after
   const name = (id: string): string => (after && unitById(after, id)?.name) ?? (before && unitById(before, id)?.name) ?? id;
   if (before && after) {
     const d = after.gold - before.gold;
-    if (Math.abs(d) >= 0.05) pushToast({ icon: '🪙', n: Math.round(d * 10) / 10, kind: 'gold', sound: d < 0 ? 'spend' : d >= 50 ? 'coins-pile' : 'coins-few' }); // a cost: coins into the pouch (D-1103 point 1968)
+    if (Math.abs(d) >= 0.05) pushToast({ icon: '🪙', n: Math.round(d * 10) / 10, kind: 'gold', sound: d < 0 ? null : d >= 50 ? 'coins-pile' : 'coins-few' }); // a cost: its press already sounded (App.tsx act)
   }
   const made = new Map<string, number>();
   for (const e of events) if (e.t === 'produced') made.set(e.good, (made.get(e.good) ?? 0) + e.amount);
   [...made].sort((a, b) => b[1] - a[1]).slice(0, 3).forEach(([g, n]) => pushToast({ icon: <GoodIcon good={g} />, n: Math.round(n * 10) / 10, text: cap(g), kind: `made:${g}`, sound: null }));
   for (const e of events) {
-    if (e.t === 'shortage') pushToast({ icon: <GoodIcon good={e.good} />, text: `${cap(e.good)} short`, tone: 'bad', kind: `short:${e.good}` });
-    else if (e.t === 'injury' && e.injury) pushToast({ icon: e.healed ? '💚' : '🩹', text: `${name(e.unit)}: ${e.injury}${e.healed ? ` healed${e.fee ? ` (treatment ${e.fee} gold)` : ''}` : e.short != null ? ` ready to heal: ${e.short} gold short` : ''}`, tone: e.healed ? 'ok' : 'bad' }); // D-0662
+    if (e.t === 'shortage') pushToast({ icon: <GoodIcon good={e.good} />, text: `${cap(e.good)} short`, tone: 'bad', sound: 'bad-news', kind: `short:${e.good}` });
+    else if (e.t === 'injury' && e.injury) pushToast({ icon: e.healed ? '💚' : '🩹', text: `${name(e.unit)}: ${e.injury}${e.healed ? ` healed${e.fee ? ` (treatment ${e.fee} gold)` : ''}` : e.short != null ? ` ready to heal: ${e.short} gold short` : ''}`, tone: e.healed ? 'ok' : 'bad', ...(e.healed ? {} : { sound: 'bad-news' as const }) }); // D-0662
     else if (e.t === 'levelUp') pushToast({ icon: '⤒', text: `${name(e.unit)} Lv ${e.level}`, tone: 'ok', sound: 'level-up' });
     else if (e.t === 'find') pushToast({ icon: '✨', text: e.headline, tone: 'gold', sound: events.some(x => x.t === 'reveal') ? null : 'loot-rare' }); // a ticket's card sounds it as it turns (point 1972)
   }
@@ -648,5 +648,5 @@ export function stepToasts(events: GameEvent[], before?: GameState | null, after
     if (now.length) pushToast({ icon: '⤒', text: now.length === 1 ? `${name(now[0]!)} can level` : `${now.length} can level`, tone: 'ok', kind: 'ready' });
   }
   events.filter(e => e.text && !NO_TEXT.has(e.t) && !(e.t === 'prestige' && !e.milestone)).slice(-3)
-    .forEach(e => pushToast({ icon: e.t === 'prestige' ? '🎁' : EVENT_ICON[e.t] ?? 'ℹ️', text: e.text, tone: TONE[e.t] ?? 'plain', ...(e.t === 'error' ? { sound: 'deny' as const } : {}) }));
+    .forEach(e => pushToast({ icon: e.t === 'prestige' ? '🎁' : EVENT_ICON[e.t] ?? 'ℹ️', text: e.text, tone: TONE[e.t] ?? 'plain', ...(e.t === 'error' ? { sound: 'deny' as const } : e.t === 'leave' || e.t === 'death' ? { sound: 'farewell' as const } : {}) }));
 }

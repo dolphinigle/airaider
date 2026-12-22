@@ -13,18 +13,19 @@
 import { useEffect, useState, type ReactNode } from 'react';
 import { playOnce } from '../present/sound';
 import { faceKey, useSpeakOnShow } from '../voice';
-import type { FactKind, FactPart, GameState, Merc, ReportSkillUp, RungPaid, TopicFact, WorkLine } from '../../engine/types';
+import type { FactKind, FactPart, GameState, Merc, ReportSkillUp, TopicFact, WorkLine } from '../../engine/types';
 import type { ReportTalk } from '../../engine/quest/dialogue';
 import { BUILDINGS } from '../../engine/data';
 import { FACTION } from '../../engine/data/factions';
 import { factionVars } from './boardBits';
-import { NEED_OF, P, blueprintNews, injuryTenths, moraleNeed, RESOURCE_GLYPH, RUNG_GLYPH, decayText, hungerStatus, isHalt, levelGain, levelNote, levelSummary, mpText, prestigeBar, stallNews, reportSections, rungsPaid, standingAt, questRoute, atHome, HOME_BACK, xpPct, type PrestigeBar } from '../../engine/index';
-import { KIND_ICON, SKILL_ICON, buildingImg, byId, cap, goodIcon, mercImg, mercPlay, r1, unitById, type Act, type Mood, markFull } from '../look';
+import { NEED_OF, P, blueprintNews, injuryTenths, moraleNeed, RESOURCE_GLYPH, decayText, hungerStatus, isHalt, levelGain, levelNote, levelSummary, prestigeBar, stallNews, reportSections, questRoute, atHome, HOME_BACK, xpPct } from '../../engine/index';
+import { SKILL_ICON, buildingImg, byId, cap, goodIcon, mercImg, mercPlay, r1, unitById, type Act, type Mood, markFull } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { TicketChips } from '../icons';
-import { TypeIcon } from '../TypeIcon';
 import { RewardPopup } from '../RewardPopup';
 import { unseenBoxes, useBoxesSeen } from '../BoxReveal';
+import { newsSound } from '../news';
+import { sfx } from '../sound';
 import { starNum } from '../icons';
 import { ChoiceBtn, Face, Silhouette, Sprite } from '../ui';
 import { Chip, CountUp, Drawer, Gauge, MoraleArrow, PortraitCard, ScreenHead, signed, num, tip, useUnitCard, type Tone } from '../kit';
@@ -553,13 +554,6 @@ function saveSeen(v: PopSeen): void {
   try { localStorage.setItem(POP_KEY, JSON.stringify(v)); } catch { /* storage off: the module copy holds it for the session */ }
 }
 
-/** A rung's reward as its picture: the good's or the relic Type's image, a ticket's kind icon, the gold coin. */
-function RungArt({ r }: { r: RungPaid }) {
-  if (r.kind === 'goods' && r.good) return <GoodIcon good={r.good} />;
-  if (r.kind === 'relic') return <TypeIcon type={r.type} />;
-  return <span aria-hidden="true">{KIND_ICON[r.kind] ?? RUNG_GLYPH[r.kind] ?? '🎁'}</span>;
-}
-
 /** One unit's card in the week's growth popup: the splash art, the name, 'Lv 4 → 5' and what the level gave (levelGain: HP, Power,
  *  wage) when it leveled, then each skill it raised this week (the designer, 2026-11-14: skill level-ups are popup news too). */
 function LevelCard({ s, m, lv, skills }: { s: GameState; m: Merc; lv?: { from: number; to: number }; skills: ReportSkillUp[] }) {
@@ -583,12 +577,13 @@ function LevelCard({ s, m, lv, skills }: { s: GameState; m: Merc; lv?: { from: n
 }
 
 /**
- * D-0593: as the report opens, one popup a Prestige rung paid this week (report.rungs; a big prize louder), then one popup for all
- * the week's level-ups (report.xp's `leveled`). Each shows once a save's week.
+ * D-0593: as the report opens, a popup for each blueprint, then one for all the week's level-ups (report.xp's `leveled`). Each shows once
+ * a save's week. D-1103 point 1980: a Prestige rung has none (the report's Prestige section tells what it paid); a new tier is StandingUp's.
  */
-function WeekPopups({ s, pb }: { s: GameState; pb: PrestigeBar }) {
+const toldNews = new Set<string>();
+function WeekPopups({ s }: { s: GameState }) {
   useBoxesSeen();
-  const r = s.report!, rungs = r.rungs ?? [];
+  const r = s.report!;
   const sk = r.skillUps ?? [];
   const ups = [...s.roster.mercs, ...s.roster.thralls].flatMap(m => {
     const lv = r.xp?.[m.id]?.leveled, skills = sk.filter(k => k.unit === m.id);
@@ -596,23 +591,19 @@ function WeekPopups({ s, pb }: { s: GameState; pb: PrestigeBar }) {
   });
   const leveled = ups.filter(u => u.lv).length;
   const bps = r.blueprints ?? []; // D-1103 point 1305: a blueprint is once a playthrough: its own loud popup
-  const n = rungs.length + bps.length + (ups.length ? 1 : 0);
-  const [i0, setI] = useState(() => { const v = readSeen(); return v && v.seed === s.seed && v.week === r.week ? v.done : 0; });
-  let i = i0; while (i < rungs.length && rungs[i]!.later) i++; // D-1103 point 1604: a new tier's rung has its own celebration (StandingUp), its gift with its event
+  const n = bps.length + (ups.length ? 1 : 0);
+  const [i, setI] = useState(() => { const v = readSeen(); return v && v.seed === s.seed && v.week === r.week ? v.done : 0; });
+  const clear = i >= n && unseenBoxes(s) === 0;
+  useEffect(() => { // point 1980: who joined or was lost sounds once the popups are done, once a week, never in last week's report opened again
+    const k = `${s.seed}:${r.week}`, snd = clear && s.phase === 'report' && !toldNews.has(k) ? newsSound(s) : null;
+    if (!snd) return;
+    const t = setTimeout(() => { toldNews.add(k); sfx(snd); }, 500);
+    return () => clearTimeout(t);
+  }, [clear, r.week]); // eslint-disable-line react-hooks/exhaustive-deps
   if (i >= n || unseenBoxes(s) > 0) return null; // D-1099: the week's lootbox reveals first
   const close = () => { saveSeen({ seed: s.seed, week: r.week, done: i + 1 }); setI(i + 1); };
-  const j = i;
-  if (j < rungs.length) {
-    const i = j, g = rungs[i]!, after = rungs[i + 1] ?? (pb.open ? pb.next : null);
-    const k = rungsPaid(s) - (rungs.length - 1 - i), st = standingAt(k), fresh = st.index > standingAt(k - 1).index; // D-0629: the standing at this rung
-    return (
-      <RewardPopup key={i} open onClose={close} testid="rung-popup" loud={g.prize} sound="prestige" button={g.prize ? 'Wonderful!' : 'Nice!'}
-        title={<>{P_ICON} Prestige {num(g.at)} reached</>} art={<RungArt r={g} />} headline={g.reward}
-        lines={[<span key="st" className="rwp-line" data-testid="rung-standing">🏅 {fresh ? `Prestige tier ${st.index + 1}: ${st.name}! Quests are now Lv ${st.index + 1}` : st.name}</span>, g.prize ? '🎁 A big prize' : null, g.detail ?? null, g.limit != null ? <span key="mp" className="rwp-line" data-testid="rung-manpower">👥 The manpower limit rises to {mpText(g.limit)}</span> : null, after ? <span className="rwp-line next" data-testid="rung-next">next: {P_ICON} {num(after.at)}: {after.reward}</span> : null]} />
-    );
-  }
-  if (j < rungs.length + bps.length) {
-    const b = bps[j - rungs.length]!, w = blueprintNews(b);
+  if (i < bps.length) {
+    const b = bps[i]!, w = blueprintNews(b);
     return (
       <RewardPopup key={i} open onClose={close} testid="blueprint-popup" loud sound="success" button="Wonderful!"
         title={<>📐 {w.title}</>} art={<span aria-hidden="true">📐</span>} headline={w.headline}
@@ -782,7 +773,7 @@ export function Report({ s, cs, send, aiWait, prepping, onClose, prefs }: Screen
       )}
       <Drawer open={moraleOpen} onClose={() => setMoraleOpen(false)} title="Morale" icon="🙂" testid="morale-list"><MoraleList s={s} /></Drawer>
       <Drawer open={notesOpen} onClose={() => setNotesOpen(false)} title="This week's notes" icon="📜" testid="report-notes-list"><div className="log wr-notes">{notes.map((l, i) => <div key={i}>{l}</div>)}</div></Drawer>
-      <WeekPopups key={`${s.seed}:${r.week}`} s={s} pb={pb} />
+      <WeekPopups key={`${s.seed}:${r.week}`} s={s} />
       <Rest cs={cs} send={send} handled={['continue']} />
     </section>
   );
