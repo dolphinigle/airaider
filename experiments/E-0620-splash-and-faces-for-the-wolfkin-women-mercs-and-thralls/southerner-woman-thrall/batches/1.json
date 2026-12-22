@@ -76,7 +76,7 @@
    "sidelong glower, cheeks puffed, sweat dripping",
    "water-wet face, eyes shut, surprised smile",
    "purple-red face, lips squashed tight",
-   "scowl upside down, brows up, blinking"
+   "scowl gone, brows up, blinking"
   ]
  },
  {
@@ -94,7 +94,7 @@
   "look": "warm tanned skin, long loose black waves past the shoulders, a fine coin chain across the brow, sleepy brown eyes, flour on one cheek",
   "faces": [
    "drowsy lids, dreamy half-smile",
-   "rosy cheeks, eyes melted shut",
+   "rosy cheeks, eyes shut, dreamy smile",
    "soft pout, puffed floury cheeks",
    "sleepy eyes suddenly round"
   ]
@@ -146,11 +146,11 @@
   "shape": "walk",
   "low": false,
   "eyes": "viewer",
-  "pose": "She strolls slowly in her heavy stock between frightened guards pressed flat against the walls, smiling cruelly, her face and eyes on the viewer.",
+  "pose": "She strolls slowly in the plank between frightened guards pressed flat against the walls, smiling cruelly, her face and eyes on the viewer.",
   "place": "By torchlight, deep at night, in a narrow stone corridor of barred cells.",
   "out": "a cracked, scuffed black hide sheath-robe, close-fitted and closed to its high round neck, sleeveless, buckled in tarnished brass at the hip, slit to mid-thigh, a faded deep-red sash, scuffed hide ankle boots",
-  "res": "a heavy rough wooden board locking her neck and both wrists, and dark iron ankle fetters joined by a short chain",
-  "kit": "a coiled rawhide whip dangling from one locked hand",
+  "res": "a heavy wooden plank that she carries on her shoulders: one flat, level board with her neck through a round hole in its middle, like a very wide collar, her left wrist through a round hole at its left end and her right wrist through a round hole at its right end, so both fists show beside her face; dark iron ankle fetters joined by a short chain",
+  "kit": "a coiled rawhide whip lying on the stone floor beside her",
   "look": "Desert woman, warm brown skin, long sleek black hair in a high tail, cruel gold-brown eyes lined with kohl, high-bridged nose, sharp arched brows, full dark lips",
   "faces": [
    "heavy lids, patient cold stare",
@@ -216,7 +216,7 @@
    "eyes closed, face smooth as sand",
    "blank face, ears glowing pink",
    "just one eye open, brows flat",
-   "eyes crossed at a sand grain"
+   "eyes snapped wide, lips tight"
   ]
  },
  {
@@ -273,10 +273,10 @@
   "kit": "a woven palm-frond basket of dates on her hip",
   "look": "warm brown skin, long loose black waves to the waist, warm amber eyes under heavy dark lashes, strong straight nose, full lips",
   "faces": [
-   "date stone bulging in one cheek",
+   "warm lazy eyes, teasing half-smile",
    "sticky-lipped grin, chin tucked double",
    "teasing gone, motherly scowl, lips tight",
-   "stone swallowed, eyes bulging, lips clamped"
+   "eyes bulging, brows high, lips clamped"
   ]
  },
  {
@@ -315,7 +315,7 @@
   "faces": [
    "half-lidded stare, faint closed smile",
    "smile deepens by a hair",
-   "one eye narrows, taking aim",
+   "one eye narrowed, lips pressed thin",
    "lids lift fully, smile gone"
   ]
  },

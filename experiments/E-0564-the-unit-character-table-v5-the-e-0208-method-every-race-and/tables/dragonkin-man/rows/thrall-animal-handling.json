@@ -9,7 +9,7 @@
   "twist": "A fatherly dragonkin yak herder who milks his herd patiently and looks after every new stablehand.",
   "personality": "fatherly, patient, steady, protective",
   "expression": "a warm, tired half-smile under heavy brows",
-  "face": "a broad dragon head with matt umber-brown scales and a lighter oat muzzle and throat, a blunt wide snout, shaggy-looking brow ridges of long overlapping scales, wide yak-like horns curving out and up, no head hair: smooth scales over his crown between the horns, warm grey eyes with soft creases at the corners",
+  "face": "a broad dragon head with matt umber-brown scales and a lighter oat muzzle and throat, a short, very broad, blunt snout, shaggy-looking brow ridges of long overlapping scales, a shaggy beard of short spines along his jaw, small drooping scaled ears, wide yak horns curving out and up, no head hair: smooth scales over his crown between the horns, warm grey eyes with soft creases at the corners",
   "body": "bear",
   "bodyText": "big, heavy bear build with thick arms, a broad scaled chest and a solid round belly, umber scales with an oat-coloured chest and belly, a thick heavy tail",
   "mark": "",
@@ -55,7 +55,7 @@
   "twist": "A gentle dragonkin goose keeper who loves his noisy flock and is happy in his place.",
   "personality": "gentle, sincere, trusting, contented",
   "expression": "a soft, open smile with bright eyes",
-  "face": "a handsome adult dragon face with smooth white scales, soft grey over the brow and cheeks, a buff throat, a strong square jaw and a short rounded snout, tiny upright horns, no head hair: sleek grey scales over his crown, round cornflower-blue eyes",
+  "face": "a handsome adult dragon face with smooth white scales, a soft grey cap over the brow and cheeks, a buff throat, a strong square jaw and a medium, smooth, gently tapered snout, smooth white horns backswept like a swan's raised wings, smooth sides to his head, no ears, no head hair: a soft white feathery crest over his crown, round cornflower-blue eyes",
   "body": "bara",
   "bodyText": "big bara build with a deep scaled chest, sculpted abs and thick arms, glossy white scales with grey over the shoulders and back, a buff chest and belly, a smooth white tail with a grey tip",
   "mark": "",
@@ -100,7 +100,7 @@
   "twist": "A cold dragonkin war-camel driver who breaks beasts for whoever owns him and asks no questions.",
   "personality": "cold, detached, practical, hard",
   "expression": "a flat, level one-eyed stare, mouth set",
-  "face": "a lean, hard dragon face with matt desert-ochre scales and a pale sand jaw and throat, a long narrow snout, high sharp cheek ridges, horns filed short to flat stubs, no head hair: smooth scales over his crown, one cold pale-blue eye, the right eye scarred shut under a straight healed scar",
+  "face": "a lean, hard dragon face with matt desert-ochre scales crossed by a pale crackle like dry earth, a pale sand jaw and throat, a narrow wedge snout like a viper's, a hard, jagged jawline, horns filed down to flat stubs, smooth sides to his head, no ears, no head hair: smooth scales over his crown, one cold pale-blue eye, the right eye scarred shut under a straight healed scar",
   "body": "hunk",
   "bodyText": "athletic hunk build with wide shoulders, hard defined arms and a narrow waist, desert-ochre scales with a pale sand chest and belly, a long whip-lean tail",
   "mark": "eye: right eye scarred shut",
@@ -145,7 +145,7 @@
   "twist": "A hushed dragonkin horse master who lost his homeland and brushes the mares without a word.",
   "personality": "silent, gentle-handed, grieving, obedient",
   "expression": "a blank, distant look with lowered eyes",
-  "face": "a long, noble dragon face with glossy dark bay-brown scales, near black along the straight snout, a dun throat, strong cheekbones and a heavy jaw, long horns sweeping low behind his head and worn smooth, no head hair: smooth dark scales over his crown, empty dark-brown eyes under heavy lids",
+  "face": "a long, noble dragon face with glossy dark bay-brown scales, near black along the long, straight, horse-like snout, a dun throat, strong cheekbones and a heavy jaw, smooth sides to his head, no ears, long horns sweeping low behind his head and worn smooth, no head hair: low spines like a clipped mane over his crown, empty dark-brown eyes under heavy lids",
   "body": "bara",
   "bodyText": "towering bara build with massive shoulders, a powerful scaled chest and sculpted abs, dark bay-brown scales with a dun chest and belly, a long thick tail darkening to black",
   "mark": "",
@@ -190,7 +190,7 @@
   "twist": "An excitable dragonkin zoo hand who knows every monster legend and tells them while he feeds.",
   "personality": "excitable, dramatic, talkative, warm-hearted",
   "expression": "wide, shining eyes and an eager, toothy grin",
-  "face": "a lively adult dragon face with bright parrot-green scales, a red-orange throat and lower jaw, a short hooked snout, a feathery red-orange crest behind short backswept horns, a swept-up blond tuft of hair growing from his crown between the horns, eager gold eyes with slit pupils",
+  "face": "a lively adult dragon face with bright parrot-green scales, a red-orange throat and lower jaw, a short, sharp snout hooked like an eagle's, four short backswept horns fanned like flight feathers, smooth sides to his head, no ears, a swept-up blond tuft of hair growing from his crown between the horns, eager gold eyes with slit pupils",
   "body": "hunk",
   "bodyText": "fit hunk build with a firm scaled chest, defined abs and strong forearms, glossy parrot-green scales with a red-orange chest and belly, a lively tail with a feathery tip",
   "mark": "",
@@ -223,6 +223,7 @@
   "restraintWeight": "middle",
   "restraint": "Rough iron manacles close round both wrists, joined by a long dark chain that hangs in a loop before his thighs, and a thick rope is knotted as a belt round his waist.",
   "jobPiece": "a wooden bucket of meat",
-  "keepsake": "a small painted wooden griffin charm on a cord round his neck"
+  "keepsake": "a small painted wooden griffin charm on a cord round his neck",
+  "wings": "bright feathered parrot-green wings with red-orange tips, spread wide in excitement"
  }
 ]

@@ -73,10 +73,10 @@
   "kit": "a heavy square paving stone",
   "look": "fair, sun-reddened skin, cropped black hair with a straight fringe, steady grey eyes under low straight brows, high-bridged nose, clean-shaven square jaw",
   "faces": [
-   "one eye shut, sighting along stones",
-   "chin tucked, admiring the ground, dimpled",
+   "one eye narrowed, lips quietly closed",
+   "chin tucked, eyes lowered, cheeks dimpled",
    "hard sideways stare, jaw set",
-   "eyes dropped to his toes, lips folded"
+   "eyes wide and lowered, lips folded"
   ]
  },
  {
@@ -133,7 +133,7 @@
   "kit": "a wounded gladiator, a rolled canvas stretcher on his back",
   "look": "fair skin, dark brown hair short on top with shaved sides, short dense dark beard, quiet blue eyes, heavy straight brow, square jaw",
   "faces": [
-   "head bowed, checking someone below, unhurried",
+   "head bowed, calm lowered eyes",
    "eyes shut in relief, cheeks loosened",
    "shushing lips, eyebrows sternly level",
    "lips rounded, blowing out slowly, brows lifted"
@@ -313,7 +313,7 @@
   "kit": "a tall yew longbow, one arrow, a hip quiver",
   "look": "fair skin, long light brown hair in one plain thick braid, still grey-green eyes under straight brows, high cheekbones, strong clean-shaven square jaw",
   "faces": [
-   "one eye shut, aiming at nothing",
+   "one eye shut, the other steady",
    "both eyes closed, long nose-breath out",
    "cold glare over shoulder, brows low",
    "both eyes open, brows uneven"
@@ -333,7 +333,7 @@
   "kit": "a round wooden tray, clay jug and two cups",
   "look": "fair skin, a deep blush over cheeks and ears, fluffy wheat-gold hair falling into his face, shy blue eyes with pale lashes, strong square chin",
   "faces": [
-   "tongue tip out, eyes fixed on pouring",
+   "tongue tip out, eyes lowered, intent",
    "lips sucked in, proud pink nose",
    "scolding himself, eyes screwed shut, crimson",
    "teeth clenched in apology, brows steepled"
@@ -346,11 +346,11 @@
   "shape": "turn",
   "low": false,
   "eyes": "viewer",
-  "pose": "He twists sharply away from an offered cup of water, padlock swinging from one trapped hand, flushed and glaring sideways at the viewer.",
+  "pose": "He twists sharply away from an offered cup of water, the plank swinging round with him, flushed and glaring sideways at the viewer.",
   "place": "On a hot afternoon, in a smoky stone forge with iron-barred shutters.",
   "out": "a close, faded dull-raspberry top of slantwise wool bands, high at the neck, long tight sleeves with scorched cuffs, a small steel buckle at the hip, close patched grey-brown breeches, scuffed ankle boots",
-  "res": "a thick iron-banded wooden stock holding his neck and both wrists at shoulder height, and a plain iron cuff on each ankle",
-  "kit": "a large iron padlock with a heavy shackle",
+  "res": "a heavy wooden plank that he carries on his shoulders: one flat, level board with his neck through a round hole in its middle, like a very wide collar, his left wrist through a round hole at its left end and his right wrist through a round hole at its right end, so both fists show beside his face; a plain iron cuff on each ankle",
+  "kit": "a large iron padlock with a heavy shackle, hanging at his belt",
   "look": "fair, flushed skin, choppy light auburn hair falling over one eye, narrow blue-green eyes, sharp brows, clean-shaven angular jaw, steel ring in one ear",
   "faces": [
    "sideways scowl, faint pink cheeks",

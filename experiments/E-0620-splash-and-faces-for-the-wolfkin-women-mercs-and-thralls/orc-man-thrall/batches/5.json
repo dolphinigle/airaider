@@ -14,7 +14,7 @@
   "look": "smooth pale-green skin, light-grey hair cut straight at brow and ears, vacant pale-turquoise eyes, perfectly matched short tusks, clean-shaven",
   "faces": [
    "empty smile, gaze past your ear",
-   "head bowed, smiling at clean hands",
+   "head bowed, placid smile, eyes lowered",
    "smile flattened, brows down, stare fixed",
    "smile forgotten, face lost and searching"
   ]
@@ -115,7 +115,7 @@
   "faces": [
    "chin up, honest eyes, faint smile",
    "biting back a grin, nose reddening",
-   "peering over a shield rim, brows low",
+   "steady glare, brows low, jaw set",
    "eyes shut tight, braced, tusks clamped"
   ]
  },
@@ -254,7 +254,7 @@
   "look": "grey-slate skin, close-cropped steel-grey hair, cold pale-blue eyes, thin dark brows, high hard cheekbones, blunt filed tusks, clean-shaven",
   "faces": [
    "one eye narrowed, counting under breath",
-   "fingers in ears, faintly smug",
+   "eyes narrowed, faintly smug smile",
    "both eyes narrowed, mouth clamped hard",
    "singed brows raised, lips still counting"
   ]
@@ -336,7 +336,7 @@
    "head tilted to listen, brows soft",
    "wheezing laugh, wiping one eye",
    "brows level and low, mouth firm",
-   "low whistle, eyes wide and amused"
+   "lips rounded, eyes wide and amused"
   ]
  },
  {
@@ -366,11 +366,11 @@
   "shape": "walk",
   "low": false,
   "eyes": "viewer",
-  "pose": "He walks unshaken across glowing coals, censer hanging from his locked hands, ember hawk gliding behind, jaw set, burning eyes on the viewer.",
+  "pose": "He walks unshaken across glowing coals, the plank steady before him, ember hawk gliding behind, jaw set, burning eyes on the viewer.",
   "place": "At nightfall, in a walled gladiator yard with a long fire pit, chained fighters staring.",
   "out": "a fitted, worn ash-white linen loincloth knotted at the hips, its edges singed ember-orange, a plain soot-dark cord belt, bare chest, bare legs and bare feet",
-  "res": "a thick wooden wrist stock holding both wrists before his chest, and a broad flat iron collar, its front smooth and plain",
-  "kit": "a small smoking clay censer on a short cord",
+  "res": "both his forearms pushed through two round holes, side by side, in one short thick wooden plank that sits across his wrists like a pair of heavy handcuffs, his open hands sticking out beyond it, holding nothing; a broad flat iron collar, its front smooth and plain",
+  "kit": "a small smoking clay censer hanging on a short cord at his belt",
   "look": "volcanic dark-olive skin, smooth bald head, narrow black chin braid, angled black brows, glowing ember-orange eyes, ash-whitened tusks",
   "faces": [
    "burning stare, jaw set",

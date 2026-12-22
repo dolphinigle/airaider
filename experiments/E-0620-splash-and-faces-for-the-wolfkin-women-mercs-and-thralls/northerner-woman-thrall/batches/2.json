@@ -166,11 +166,11 @@
   "shape": "sit",
   "low": true,
   "eyes": "viewer",
-  "pose": "She sits wide awake against the wall, exhausted prisoners asleep against her sides, a hard, mocking half-smile, fearless eyes on the viewer.",
+  "pose": "She sits wide awake, the plank leaning against the wall, exhausted prisoners asleep against her sides, a hard, mocking half-smile, fearless eyes on the viewer.",
   "place": "Deep in the night, in a crowded stone holding pit under an iron grate.",
   "out": "a dented dull-steel mail vest with round iron plates, closed over chest and belly, sleeveless, a torn forest-green sash, patched mud-brown riding trousers, cracked brown riding boots",
-  "res": "a heavy iron-bound wooden board holding her neck and both wrists at collarbone height, and iron ankle fetters joined by a short chain",
-  "kit": "a carved wooden crew whistle hanging from her neck board",
+  "res": "a heavy wooden plank that she carries on her shoulders: one flat, level board with her neck through a round hole in its middle, like a very wide collar, her left wrist through a round hole at its left end and her right wrist through a round hole at its right end, so both fists show beside her face; iron ankle fetters joined by a short chain",
+  "kit": "a carved wooden crew whistle hanging on a cord from her neck board",
   "look": "wind-burned fair skin, broad cheekbones, firm jaw, deep copper hair in one thick hip-long warrior braid, thick copper brows, fearless green eyes",
   "faces": [
    "level glare, chin high",
@@ -333,10 +333,10 @@
   "kit": "a worn deck of hand-painted picture cards",
   "look": "light cool skin, smoky black hair in a feathery pixie cut with one long lock beside her cheek, quick silver-green eyes, thin arched brows, pointed chin",
   "faces": [
-   "card held in lips, eyes windowward",
+   "eyes slid sideways, playful closed smile",
    "one brow hopping, cheeks sucked smugly",
    "yawning falsely, eyes sharp as pins",
-   "card dropping from mouth, brows uneven"
+   "smirk dropped, mouth open, brows uneven"
   ]
  },
  {
@@ -396,7 +396,7 @@
    "relaxed eyes, fond smile",
    "teasing grin, rosy cheeks",
    "motherly frown, pursed lips",
-   "surprised snort, hand-warm blush"
+   "brows up, laughing gasp, warm blush"
   ]
  },
  {
@@ -413,9 +413,9 @@
   "kit": "square wooden weaving tablets strung with linen and blue thread",
   "look": "very fair cool skin, white-blond hair in one waist-length fishtail braid tied with blue patterned braid, icy blue eyes, pale straight brows",
   "faces": [
-   "thread between lips, eyes lowered, counting",
+   "eyes lowered, lips silently counting",
    "eyes closed, chin up, perfectly satisfied",
-   "one eyelid twitching, thread bitten through",
+   "one eyelid twitching, lips pinched thin",
    "lips stuck mid-number, eyes crossed slightly"
   ]
  }

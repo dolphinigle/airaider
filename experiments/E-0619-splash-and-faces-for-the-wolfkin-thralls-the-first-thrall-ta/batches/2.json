@@ -16,7 +16,7 @@
    "one brow raised in judgement",
    "tight nod, ears proudly high",
    "nostrils flared, icy narrowed stare",
-   "monocle-wide eye, topknot bristling"
+   "one eye wide, topknot bristling"
   ]
  },
  {
@@ -36,7 +36,7 @@
    "level gaze, mouth softly closed",
    "slow blink, cheek ruffs lifting",
    "long heavy breath, jaw squared",
-   "ears up, chewing stopped"
+   "ears up, steady eyes widened"
   ]
  },
  {
@@ -54,9 +54,9 @@
   "look": "cream and apricot patched fur, cream chest and belly, white muzzle, apricot patch over the left eye, one apricot ear, no head hair, leaf-green eyes, dark brown nose",
   "faces": [
    "easy smile, eyes turned upward",
-   "upside-down grin, ears dangling",
+   "wide sunny grin, eyes crinkled",
    "cheeks puffed, brows down, ears back",
-   "teeth gritted, eyes tracking a fall"
+   "teeth gritted, eyes wide, ears up"
   ]
  },
  {
@@ -136,7 +136,7 @@
    "shy glance down, faint blush",
    "glowing cheeks, tiny tucked-in smile",
    "blushing scowl, small fangs gritted",
-   "paw-shy gasp, lashes fluttering wide"
+   "shy gasp, lashes fluttering wide"
   ]
  },
  {
@@ -146,11 +146,11 @@
   "shape": "brace or block",
   "low": false,
   "eyes": "viewer",
-  "pose": "He shields a cowering captive, hauling back on a whip caught round his raised wrist stock, snarling, his fierce glare on the viewer.",
+  "pose": "He shields a cowering captive with his body, ramming the plank forward as a barrier, snarling, his fierce glare on the viewer.",
   "place": "Under dark storm clouds, in a stone punishment court with a wooden whipping post.",
   "out": "a torn, dull pine-green war banner wrapped low round his hips as a short ragged kilt, split at the left hip, with a faded-ochre stripe along its edge and a twisted green cloth tie, bare chest, arms, lower legs and paws",
-  "res": "a scarred wooden wrist stock with iron bands holding both wrists in front of him, and a smooth hinged iron collar round his neck",
-  "kit": "a guard's rough hide whip wound round his wrist stock",
+  "res": "both his forearms pushed through two round holes, side by side, in one short thick wooden plank that sits across his wrists like a pair of heavy handcuffs, his open hands sticking out beyond it, holding nothing; a smooth hinged iron collar round his neck",
+  "kit": "a guard's rough hide whip lying coiled on the ground beside him",
   "look": "bronze-brown fur, pale buff muzzle and cheeks, long swept-back black mane, fierce copper-orange right eye, blind milky left eye under a long pale scar, black ear tips",
   "faces": [
    "hard one-eyed glare, chin square",
@@ -366,11 +366,11 @@
   "shape": "thrust",
   "low": false,
   "eyes": "viewer",
-  "pose": "He stamps a war dance, driving his knee up into the drum gripped below his wrist stock, grinning slowly, burning eyes on the viewer.",
+  "pose": "He stamps a war dance, driving his knee up into the drum hanging below the plank, grinning slowly, burning eyes on the viewer.",
   "place": "At night, by torchlight, in a round stone fighting pit, chained gladiators stamping along.",
   "out": "a torn brown bear pelt over only his left shoulder, held by a hide strap with a bone toggle, chest and abs bare, tight bear-brown hide trousers laced with bone-white cord down open sides, bare paws",
-  "res": "a thick iron-bound wooden stock locking both wrists before his stomach, a broad dark iron collar with a short broken chain",
-  "kit": "a small round skin drum sparking blue thunder",
+  "res": "both his forearms pushed through two round holes, side by side, in one short thick wooden plank that sits across his wrists like a pair of heavy handcuffs, his open hands sticking out beyond it, holding nothing; a broad dark iron collar with a short broken chain",
+  "kit": "a small round skin drum sparking blue thunder, hanging at his belt",
   "look": "smoke-black fur on chest and belly, ash-white muzzle and throat, long blue-painted braids with bone rings, ice-blue eyes, blue warpaint across eyes and ribs",
   "faces": [
    "burning stare, chin lowered",
@@ -415,7 +415,7 @@
   "faces": [
    "glaring up from work, fang bared",
    "eyes lowered proudly, lip finally uncurled",
-   "teeth bared, biting through a thread",
+   "teeth bared, brows slammed low",
    "head whipped round, ears spread wide"
   ]
  }

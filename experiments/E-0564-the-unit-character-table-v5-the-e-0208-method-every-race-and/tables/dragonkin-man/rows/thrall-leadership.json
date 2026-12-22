@@ -9,7 +9,7 @@
   "twist": "A silent dragonkin palace captain who directs the work crews with small, exact gestures.",
   "personality": "silent, disciplined, exact, dependable",
   "expression": "composed and attentive, mouth closed, level gaze",
-  "face": "steel-blue matt scales with a pale steel lower jaw and throat, a long straight snout, a strong square jaw, flat smooth brows, even horns swept straight back, no head hair: smooth scales over his crown between the horns, steady white-gold eyes",
+  "face": "steel-blue matt scales with a pale steel lower jaw and throat, a long, straight, noble snout, a strong square jaw, flat smooth brows, long straight dark-steel horns angled back in a V, smooth sides to his head, no ears, no head hair: smooth scales over his crown between the horns, steady white-gold eyes",
   "body": "bara",
   "bodyText": "massive bara build with a deep chest, heavy square shoulders and sculpted abs, steel-blue scales all over, pale steel scaled chest and belly, thick smooth tail",
   "mark": "",
@@ -54,7 +54,7 @@
   "twist": "A humble dragonkin temple steward who believes honest work is holy and keeps every crew fed.",
   "personality": "devout, humble, calm, generous, steadfast",
   "expression": "a serene, gentle half-smile, soft grey eyes lowered in quiet content",
-  "face": "a calm, handsome dragon face with sand-gold scales and an ivory lower jaw and throat, a long gently tapered snout, smooth rounded brows, fine scale ridges along the jaw, long ivory horns sweeping back in a slow even curve, long dark brown hair growing from his crown and tied back between the horns in a low tail, calm grey eyes",
+  "face": "a calm, handsome dragon face with sand-gold scales and an ivory lower jaw and throat, a long, narrow, gently tapered snout, smooth rounded brows, long ivory horns sweeping back in a slow even curve, smooth sides to his head, no ears, long dark brown hair growing from his crown and tied back between the horns in a low tail, calm grey eyes",
   "body": "bara",
   "bodyText": "massive bara build, huge chest and shoulders, thick arms, sculpted abs, heavy thighs; sand-gold scales all over, ivory scaled chest and belly, a thick sand-gold tail with an ivory underside",
   "mark": "",
@@ -100,7 +100,7 @@
   "twist": "A weary, firm dragonkin colonel who surrendered his fortress to save its townsfolk and now shields his crew.",
   "personality": "weary, firm, protective, honourable",
   "expression": "tired but steady, brow low, a grave look",
-  "face": "pine-green matt scales with a fawn lower jaw and throat, a long lean snout, hollow cheeks, a stern brow, battle-worn curved horns with scuffed tips, short cropped iron-grey hair growing from his crown between the horns, right eye brown, left eye clouded white",
+  "face": "pine-green matt scales with a fawn lower jaw and throat, a lean, stern wedge snout, hollow cheeks, a stern brow, a jagged, battle-nicked jawline, heavy forward-curving sickle horns with scuffed tips, smooth sides to his head, no ears, short cropped iron-grey hair growing from his crown between the horns, right eye brown, left eye clouded white",
   "body": "hunk",
   "bodyText": "tall, hard hunk build with broad shoulders, a firm chest and a narrow waist, pine-green scales all over, fawn scaled chest and belly, long strong tail",
   "mark": "eye: left eye clouded white",
@@ -133,7 +133,8 @@
   "restraintWeight": "middle",
   "restraint": "He wears a rough dark iron manacle on each wrist, the two joined by one short iron chain.",
   "jobPiece": "rolled parchment work roster",
-  "keepsake": "a dull brass regimental button on a cord around his neck"
+  "keepsake": "a dull brass regimental button on a cord around his neck",
+  "wings": "tattered old pine-green leathery wings folded wearily behind his shoulders"
  },
  {
   "kind": "thrall",
@@ -145,7 +146,7 @@
   "twist": "A grand dragonkin festival master who turns every morning muster into a splendid performance.",
   "personality": "grand, theatrical, warm, confident",
   "expression": "a wide, beaming stage smile with lifted brows",
-  "face": "glossy sunflower-yellow scales with a white lower jaw and throat, a broad rounded snout, full cheeks, expressive ridged brows, grand upswept horns, no head hair: a wide yellow head frill fanning out behind the horns, bright violet eyes",
+  "face": "glossy sunflower-yellow scales with a white lower jaw and throat, a short, broad, rounded snout, full cheeks, expressive ridged brows, smooth sides to his head, no ears, grand horns spiralling up and outward, no head hair: smooth yellow scales over his crown between the horns, bright violet eyes",
   "body": "musclegut",
   "bodyText": "big muscles with a big round belly, thick arms and wide shoulders, sunflower-yellow scales all over, white scaled chest and belly, thick frilled tail",
   "mark": "",
@@ -179,7 +180,8 @@
   "restraint": "He wears a broad rough iron cuff on each wrist, the two cuffs separate, with no chain.",
   "jobPiece": "tasselled marshal's cane",
   "keepsake": "",
-  "lowerGarment": "tight dirty-white wool breeches"
+  "lowerGarment": "tight dirty-white wool breeches",
+  "wings": "broad sunflower-yellow leathery wings spread grandly wide in mid-leap"
  },
  {
   "kind": "thrall",
@@ -191,7 +193,7 @@
   "twist": "A steady dragonkin caravan foreman who admires his master's leadership and works hard to learn from it.",
   "personality": "steady, admiring, hardworking, sincere",
   "expression": "a warm, respectful half-smile, eyes bright",
-  "face": "warm chestnut scales with an apricot lower jaw and throat, a blunt sturdy snout, a broad adult jaw, small scale ridges along the cheeks, full-grown ridged horns curving back and out, no head hair: smooth scales over his crown between the horns, steady blue eyes",
+  "face": "warm chestnut scales with an apricot lower jaw and throat, a heavy, square, sturdy snout, a broad adult jaw, low bony cheek guards, ridged ibex horns arching high and back, no head hair: smooth scales over his crown between the horns, steady blue eyes",
   "body": "hunk",
   "bodyText": "well-built hunk with a full chest, strong forearms, a flat firm stomach and solid thighs, chestnut scales all over, apricot scaled chest and belly, sturdy ridged tail",
   "mark": "",

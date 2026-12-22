@@ -34,7 +34,7 @@
    "gazing upward, one cheek full",
    "nose scrunched, tongue tip out, smiling",
    "stern brows, smile still on",
-   "eyes crossed at a nose-tip butterfly"
+   "wondering round eyes, mouth softly open"
   ]
  },
  {
@@ -48,7 +48,7 @@
   "place": "Late at night, in a ruined throne hall with tall broken windows.",
   "out": "a close floor-length obsidian gown with a boned black-scale corset bodice, bare shoulders, lined crimson lace side panels, a skirt slit to mid-thigh, long black gloves with silver claw rings, high black boots",
   "kit": "a coiling black dragon spirit with violet fire in its throat",
-  "look": "pale skin, very long black hair with a violet sheen, swept back in heavy waves, hot-violet slit eyes, crimson lips, huge ridged black horns",
+  "look": "pale skin, very long black hair with a violet sheen, swept back in heavy waves, hot-violet slit eyes, crimson lips, huge ridged black horns; wings: enormous ridged black leathery wings spread wide behind her",
   "faces": [
    "a cold look down her nose",
    "a slow, fanged, savouring smile",
@@ -67,12 +67,12 @@
   "place": "On a warm summer night, among tall bean rows in a cottage garden.",
   "out": "a firefly-green laced blouse cut short above a bare midriff, wide bell sleeves lined in peach, loose dusk-green trousers with a peach petal hem gathered at the ankles, soft green boots",
   "kit": "glowing winged firefly fairies and a small woven reed lantern",
-  "look": "light tan skin, short bright-green curls with peach blossoms, shining yellow eyes, dimples, one small fang, tiny dark green horns with glowing yellow tips",
+  "look": "light tan skin, short bright-green curls with peach blossoms, shining yellow eyes, dimples, one small fang, tiny dark green horns with glowing yellow tips; wings: small neat firefly-green wings spread and fluttering behind her",
   "faces": [
-   "eyes chasing a firefly, mid-giggle",
-   "lips shut, cheeks glowing from inside",
-   "fireflies gone dark, lips pushed forward",
-   "mid-hiccup, firefly leaving her lips"
+   "bright eyes glancing up, mid-giggle",
+   "cheeks rosy, eyes shut, merry grin",
+   "brows down, lips pushed forward",
+   "mid-hiccup, eyes round, lips popped open"
   ]
  },
  {
@@ -107,7 +107,7 @@
   "kit": "thin sheets of clear ice with fine white cracks",
   "look": "cool ivory skin, dark navy hair in an elegant back roll, one wave across the brow, pale-blue heavy-lidded eyes, slender frost-tipped crescent horns",
   "faces": [
-   "gaze lowered to your boots, smiling",
+   "gaze politely lowered, smiling",
    "ear cocked, eyes bright, lips pursed",
    "courtesy gone, brows low, mouth flat",
    "looking slowly down, lower lip bitten"
@@ -124,7 +124,7 @@
   "place": "At night, in a violent thunderstorm, on a ploughed hill above a small town.",
   "out": "a loose indigo wool pilgrim's shift falling to the ankles, wide elbow sleeves over a pale-lilac linen underdress closed to the neck, a broad copper collar, a knotted rope belt, copper-buckled sandals",
   "kit": "a shoulder-high forked copper staff running with pale lightning",
-  "look": "pale skin, gaunt cheeks, long rain-grey hair tied at the nape, shadowed deep blue eyes, two long upright horns, one charcoal-black, one lilac-white",
+  "look": "pale skin, gaunt cheeks, long rain-grey hair tied at the nape, shadowed deep blue eyes, two long upright horns, one charcoal-black, one lilac-white; wings: tattered charcoal-black wings with scorched edges folded against her back",
   "faces": [
    "a sorrowful, steady gaze",
    "a faint, undeserving smile",
@@ -164,8 +164,8 @@
   "kit": "an ochre sling on her tail and river stones",
   "look": "deep bronze skin, black hair in one thick plain braid to the waist, quiet brown slit eyes, granite-grey cheek scales, blunt boulder-grey horns",
   "faces": [
-   "cheek resting on a river stone",
-   "eyes shut, sparrow on one horn",
+   "head tilted, grave steady eyes",
+   "eyes shut, slow gentle smile",
    "head half turned, stony sidelong glare",
    "ducking, brows up, lips folded inward"
   ]
@@ -219,11 +219,11 @@
   "place": "In the early evening, in a noble house's marble ballroom under crystal chandeliers.",
   "out": "a sleeveless aubergine satin wrestling leotard closed to a high stiff collar, a jewelled belt with a peacock-blue half-train, opaque aubergine stockings, champagne laced ankle boots",
   "kit": "long champagne satin wrestling gloves with jewelled cuffs, no weapon",
-  "look": "warm olive skin, deep mahogany hair in a high coiled braid, haughty violet slit-pupilled eyes, spiral aubergine horns set with peacock-blue jewels",
+  "look": "warm olive skin, deep mahogany hair in a high coiled braid, haughty violet slit-pupilled eyes, spiral aubergine horns set with peacock-blue jewels; wings: smooth aubergine leathery wings folded elegantly behind her back",
   "faces": [
    "eyes shut, chin offered, awaiting apology",
    "one slow nod, both cheeks dimpled",
-   "sugary smile, brows pointing you out",
+   "sugary smile, brows sharply lowered",
    "one curl loose, eyes crossed at it"
   ]
  },
@@ -338,7 +338,7 @@
    "honest round eyes, hand on heart",
    "a cheek-splitting grin, one brow dancing",
    "grin switched off, brows dead level",
-   "staring down at dice, lips pinched"
+   "eyes dropped, wide, lips pinched"
   ]
  },
  {
@@ -373,10 +373,10 @@
   "kit": "a long string of red coral and a wooden shell tray",
   "look": "deep tan skin, long sandy-blonde locks bleached at the ends, threaded with shell beads, sea-green slit eyes, sea-blue temple scales, branching driftwood-brown horns",
   "faces": [
-   "shell at ear, eyes drifting upward",
-   "blowing a conch, cheeks round, merry",
+   "head tilted, eyes drifting upward",
+   "round cheeks, merry open grin",
    "brows down, frank stare, mouth hard",
-   "eyes rolled up, crab on horn"
+   "eyes rolled up, mouth crooked open"
   ]
  },
  {
@@ -411,10 +411,10 @@
   "kit": "a long needle, silk thread, silver thimble and folded silk",
   "look": "creamy skin, long ash-violet waves loosely tied at the nape, gentle violet slit eyes, a beauty spot under the left eye, pearl-ringed lilac-grey horns",
   "faces": [
-   "pins between lips, eyes gently creased",
+   "lips softly closed, eyes gently creased",
    "yawning into a smile, cheeks pink",
    "chin lowered, stern stare, brows level",
-   "pins dropping, mouth lopsided, brows up"
+   "mouth lopsided, brows up, eyes wide"
   ]
  }
 ]

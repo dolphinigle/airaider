@@ -53,7 +53,7 @@ for g in ('man', 'woman'): L = [x for x in data['all'] if x[0].endswith('-' + g)
 # the final table: every look, a file a table
 for t in [f'{r}-{g}' for r in NM for g in ('man', 'woman')]:
     G = {}
-    for x in load(f'{H}/tables/{t}', 'rows').values(): G.setdefault((x['kind'], x['job'].split(' (')[0]), []).append({'n': x['name'], 't': x['twist'], 'a': x['archetypeFamily'], 'd': x.get('disposition', ''), 'b': x['body'], 'h': x['heightCm'], 'f': name(x['clothingFamily'] or 'rags').capitalize(), 's': x['clothingSubtype'] or x.get('ragsCut', ''), 'c': x['clothes'], 'p': x['palette'], 'k': x['kit'], 'r': x.get('restraint', ''), 'm': x['mark'] or '', 'w': x['face']})
+    for x in load(f'{H}/tables/{t}', 'rows').values(): G.setdefault((x['kind'], x['job'].split(' (')[0]), []).append({'n': x['name'], 't': x['twist'], 'a': x['archetypeFamily'], 'd': x.get('disposition', ''), 'b': x['body'], 'h': x['heightCm'], 'f': name(x['clothingFamily'] or 'rags').capitalize(), 's': x['clothingSubtype'] or x.get('ragsCut', ''), 'c': x['clothes'], 'p': x['palette'], 'k': x['kit'], 'r': x.get('restraint', ''), 'm': x['mark'] or '', 'w': x['face'] + (f"; wings: {x['wings']}" if x.get('wings') else '')})
     json.dump([[k[0], k[1], v] for k, v in sorted(G.items(), key=lambda y: y[0])], open(f'{out}/data/full-{t}.json', 'w'), ensure_ascii=False, separators=(',', ':'))
 # the random sample (demo_pick.py): a merc from every table, then the thralls; notes in demo24-checks.json
 S = json.load(open(H + '/demo24.json')); DC = json.load(open(H + '/demo24-checks.json')) if os.path.exists(H + '/demo24-checks.json') else {}; data['demo'] = {'merc': [], 'thrall': []}
@@ -119,9 +119,16 @@ for q in X21.RACES:
             c21 = lambda i: dict(id=i, name=R21[i]['name'].removesuffix(' thrall'), disp=R21[i].get('disposition', ''), twist=R21[i]['twist'], job=R21[i]['job'].split(' (')[0], kind=L21[i]['kind'], res=L21[i].get('res', ''), pose=L21[i]['pose'], place=L21[i]['place'], faces=L21[i]['faces'])
             for i in P21[t][K]:
                 B = X21.where(t, K); f = next((f for f in (f'{S20}/raw/{t}-{K}/keyed/{i}.png', f'{B}/raw/lifek/{i}.png', f'{B}/raw/picsb/{i}.png', f'{B}/raw/pics/{i}.png') if os.path.exists(f)), None); pr = next((p for p in (f'{B}/prompts-life/{i}.txt', f'{B}/prompts-2/{i}.txt', f'{B}/prompts-1/{i}.txt', f'{B}/prompts/{i}.txt') if os.path.exists(p)), None)
+                again = glob.glob(f'{H}/../E-0625-*/raw/pilot/keyed/{t}-{i}.png'); f = again[0] if again else f  # drawn again after the designer's look (D-1103 point 2060)
                 if not f: print('no picture', t, i)
                 o = c21(i); m = re.search(r'1 neutral: (.*?); 2 happy: (.*?); 3 serious and angry: (.*?); 4 shocked: (.*?)\.\n', open(pr).read()) if pr else None; o['faces'] = list(m.groups()) if m else o['faces']  # as drawn: some angry faces were rewritten later
                 data['races'].append(o | dict(race=q, gen=g, th=K == 'thrall', pic=webp(f, f'r-{t}-{i}') if f else '', prompt=open(pr).read() if pr else ''))
+# the dragonkin men with their own heads (E-0625), two winged women, and the four pictures drawn again
+S25 = glob.glob(H + '/../E-0625-*')[0]; data['drag'] = []; E25 = {(k, x['id']): x for k in ('merc', 'thrall') for x in json.load(open(f'{S25}/extras-{k}.json'))}
+for t, K, i in json.load(open(S25 + '/pilot.json')):
+    r, l = X21.rows(t)[i], X21.lines(t, K)[i]; k = f'{S25}/raw/pilot/keyed/{t}-{i}.png'; e_ = E25.get((K, i), {}) if t == 'dragonkin-man' else {}
+    data['drag'].append(dict(name=r['name'].removesuffix(' thrall'), g='men' if t == 'dragonkin-man' else 'women' if t == 'dragonkin-woman' else 'again', th=K == 'thrall', tag=' · '.join(z for z in (e_.get('dino', ''), 'wings' if r.get('wings') else '', 'pillory' if 'plank' in l.get('res', '') else '') if z), look=l['look'], pose=l['pose'], faces=l['faces'], pic=webp(k, f'd-{t}-{i}') if os.path.exists(k) else '', prompt=open(f'{S25}/raw/pilot/prompts/{t}-{i}.txt').read()))
+for i in ('animal-handling-5', 'intimidation-2', 'thrall-lore-3'): data['drag'].append(next(x for x in data['drag'] if x['pic'] == f'pics/d-dragonkin-man-{i}.webp') | dict(g='first', pic=webp(f'{S25}/raw/pilot/keyed/first-{i}.png', f'd-first-{i}'), prompt=open(f'{S25}/raw/pilot/prompts/first-{i}.txt').read()))
 # the v5 in-game redraw on the new rules (E-0622): its five test pictures
 S22 = glob.glob(H + '/../E-0622-*')[0]; data['v5'] = []
 for i, n in (('02-westerner-woman', 'Westerner woman, merc'), ('05-elf-woman', 'Elf woman, merc'), ('08-dragonkin-man', 'Dragonkin man, merc'), ('09-wolfkin-man-thrall', 'Wolfkin man, thrall, first try'), ('r5-09-wolfkin-man-thrall', 'Wolfkin man, thrall, after the thrall-life fix')):

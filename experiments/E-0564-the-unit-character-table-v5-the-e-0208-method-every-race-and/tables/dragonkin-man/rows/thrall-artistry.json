@@ -9,7 +9,7 @@
   "twist": "A dazzling dragonkin hoop dancer who plays to every corner of the yard and lives for applause.",
   "personality": "dazzling, confident, warm, theatrical",
   "expression": "a wide, brilliant stage smile with bright eyes",
-  "face": "a handsome adult dragon face with glossy magenta scales, a pale pink muzzle underside and throat, a long tapered snout, high cheek ridges, polished silver-white crescent horns, sleek silver hair slicked back between the horns, and sparkling gold eyes under strong brows",
+  "face": "a handsome adult dragon face with glossy magenta scales, a pale pink muzzle underside and throat, a long, narrow, tapered snout, high cheek ridges, smooth sides to his head, no ears, polished silver-white crescent horns with tips nearly meeting overhead, sleek silver hair slicked back between the horns, and sparkling gold eyes under strong brows",
   "body": "hunk",
   "bodyText": "muscular hunk scaled build, broad shoulders, a trim waist and powerful dancer's thighs, magenta scales with a smooth pale pink scaled chest and belly, a thick magenta tail",
   "mark": "",
@@ -55,7 +55,7 @@
   "twist": "A vast, soft-voiced dragonkin gong player who keeps the evening rhythm and gladly pleases everyone.",
   "personality": "gentle, obliging, patient, soft-spoken",
   "expression": "a soft, close-mouthed smile with lowered eyes",
-  "face": "a broad, kind adult dragon face with matt cloud-grey scales, a powder-blue muzzle underside and throat, a wide blunt snout, a heavy rounded jaw, wide flat slate-grey horns reaching out to the sides, no head hair: smooth scales over his crown between the horns, and gentle dark eyes",
+  "face": "a broad, kind adult dragon face with matt cloud-grey scales, a powder-blue muzzle underside and throat, a short, wide, blunt snout, a heavy rounded chin, wide flat slate-grey ox horns reaching out to the sides, smooth sides to his head, no ears, no head hair: smooth scales over his crown between the horns, and gentle dark eyes",
   "body": "musclegut",
   "bodyText": "huge musclegut scaled build, big muscles with a big round belly, massive shoulders and thick forearms, cloud-grey scales with a powder-blue scaled chest and belly, a heavy grey tail",
   "mark": "",
@@ -100,7 +100,7 @@
   "twist": "A proud dragonkin storm god who sings the hymns once sung to him and bows to nobody.",
   "personality": "proud, majestic, stern, unbending",
   "expression": "a lofty, level stare with a raised chin",
-  "face": "a noble adult dragon face with deep storm-blue scales edged in gold, a white muzzle underside and throat, a long strong snout with trailing whiskers, a sharp golden brow ridge, branching lightning-shaped gold horns, a flowing white mane growing from his crown and between the horns down past his shoulders, and electric yellow eyes",
+  "face": "a noble adult dragon face with deep storm-blue scales, every one edged in gold, a white muzzle underside and throat, a long, straight, noble snout with long trailing whiskers, a sharp golden brow ridge, branching gold horns like forked lightning, smooth sides to his head, no ears, a flowing white mane growing from his crown and between the horns down past his shoulders, and electric yellow eyes",
   "body": "bara",
   "bodyText": "towering bara scaled build, huge pecs, sculpted abs and massive arms, storm-blue scales edged in gold with a white scaled chest and belly, a long blue tail with a white mane tuft",
   "mark": "",
@@ -133,7 +133,8 @@
   "restraintWeight": "heavy",
   "restraint": "A thick wooden stock locks round his neck and holds both wrists level beside it above his bare chest, and rough dark iron fetters joined by a short chain close round both ankles.",
   "jobPiece": "a small bronze temple bell",
-  "keepsake": ""
+  "keepsake": "",
+  "wings": "vast storm-blue leathery wings edged in gold, spread wide behind him"
  },
  {
   "kind": "thrall",
@@ -145,7 +146,7 @@
   "twist": "A flawless dragonkin court dancer who repeats every step perfectly and waits for the next signal.",
   "personality": "precise, disciplined, composed, attentive",
   "expression": "a calm, perfectly composed face with an attentive gaze",
-  "face": "a fine-boned, elegant adult dragon face with matt ivory scales, a pale grey muzzle underside and throat, a slim straight snout, narrow cheeks, fine needle-straight grey horns pointing back, no head hair: smooth scales over his crown between the horns, and cool jade eyes with dark-edged lids",
+  "face": "a fine-boned, elegant adult dragon face with matt ivory scales, a pale grey muzzle underside and throat, a slim, neat wedge of a snout, narrow cheeks, smooth sides to his head, no ears, fine needle-straight grey horns pointing back in parallel, no head hair: smooth scales over his crown between the horns, and cool jade eyes with dark-edged lids",
   "body": "lean",
   "bodyText": "tall, lean scaled build, long toned limbs, a narrow waist and tight, defined muscle, matt ivory scales with a pale grey scaled chest and belly, a slender ivory tail",
   "mark": "",
@@ -190,7 +191,7 @@
   "twist": "A cold, silent dragonkin palace acrobat who hides his face and never misses a landing.",
   "personality": "cold, silent, controlled, fearless",
   "expression": "a cool, unreadable stare above the veil",
-  "face": "a sharp adult dragon face with smooth dove-grey scales, the snout and jaw hidden under an old-ivory cloth veil-mask that leaves the eyes clear, a plum throat, angular brow ridges, dark forked horns, no head hair: smooth scales over his crown between the horns, and narrow pale lilac eyes",
+  "face": "a sharp adult dragon face with smooth dove-grey scales and a plum mask of scales round the eyes, the hawk-hooked snout and jaw hidden under an old-ivory cloth veil-mask that leaves the eyes clear, a plum throat, angular brow ridges, dark upright horns forked at the tips, smooth sides to his head, no ears, no head hair: a tall, narrow, knife-edged sail over his crown between the horns, and narrow pale lilac eyes",
   "body": "hunk",
   "bodyText": "athletic hunk scaled build, strong round shoulders, defined arms, a tight waist and powerful legs, dove-grey scales with a plum scaled chest and belly, a long flexible grey tail",
   "mark": "",
@@ -223,6 +224,7 @@
   "restraintWeight": "middle",
   "restraint": "A rough dark iron cuff closes round each wrist with a chain running between them, and a thin iron collar sits at the base of his neck, its front smooth and plain all the way round.",
   "jobPiece": "a set of three wooden juggling clubs",
-  "keepsake": ""
+  "keepsake": "",
+  "wings": "long narrow dove-grey gliding wings spread wide in the leap"
  }
 ]

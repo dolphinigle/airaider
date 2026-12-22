@@ -2,10 +2,10 @@
 id: E-0621
 title: Splash and faces pilot across all races, mercs and thralls, before the remaining tables
 date: 2026-12-22
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: sim                 # sim | playtest | lab | judge | research
 question: Do the agreed merc and thrall splash briefs hold for every race and both genders, written in full?
-verdict:                  # one line, filled in when done: the answer
+verdict: Yes; all races approved except the dragonkin men, whose heads were too alike and drawn with fin ears (E-0625).
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -44,4 +44,6 @@ All 16 tables written: 3,192 mercs and 1,680 thralls. With the two approved tabl
 
 Page: claude.ai/artifact/EJSAbCG9azD3oMp97vBnQM, tab "All races" (72 pictures, with eight the approved tables already had) and tab "v5 redraw" (E-0622's five).
 
-Waiting for the designer's look at the samples.
+## Verdict
+
+The agreed briefs hold for every race and both genders: the designer, "all good except dragonkin men" (D-1103 point 2060). The dragonkin men, the pillories and the literal portrait lines go on in E-0625.

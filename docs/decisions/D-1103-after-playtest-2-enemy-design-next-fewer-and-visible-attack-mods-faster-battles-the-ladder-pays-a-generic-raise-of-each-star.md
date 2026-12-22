@@ -3830,6 +3830,12 @@ Next: the remaining concept art (concept-art.md section 7).
    - *Claude's:* each table also sees what earlier tables wrote for the same kind of event; the first two tables are read whole and compared before the rest run.
    - The art prompts and the pictures come after, as their own step (point 2022).
 
+2060. **The splashes of all races are approved, except the dragonkin men (2026-12-23, the designer; E-0621, E-0625).** On the 72 samples: "i keep noticing this: pillories are often getting drawn wrong. for pillory ones be careful and likely have haiku vision review them afterwards. dragonkin: way too many have water dragon ears i think? pls check. the dragon features should vary more? (males only). slavic royal borzoi has tongue in one of his portraits without the dog. noridc dock spokeman on angry one also have weird thing on his face. european treaty pricne has three arms. all good except dragonkin men. pls fix then pilot the dragonkin men, like 10".
+- **Dragonkin men** get a new head each (horns, crown, sides of the head, snout, jaw, scale pattern) in the finished table and in the splash lines; the rest of the look stays.
+- **Wings and dinosaurs,** added while it was being written: "for the dragons, you can let some of them have wings too.", "same for the dragon girls", "you can also add dinosaurs", "but only the cool ones like trex", "no weird headed ones". Wings on about 1 in 6, dinosaur heads (big predators only) on about 1 man in 10: the shares are *Claude's*.
+- **Every pillory picture is reviewed by Haiku after drawing,** though the first pass has no other vision read (point 2032's rule stands for the rest).
+- **A portrait line names only what that person's own face does** (from "face licked", which drew a tongue with no dog, and "tongue in cheek").
+
 2062. **The full writing of the events starts; what each event holds (2026-12-23, the designer; E-0553; amends points 1994 and 2059).** Asked first "tell me for each event what are you writing?"; then "alright go".
    - **Once an event:** trigger, star, good or bad, effect, general line. **Each story:** title, text, sprites.
    - **The picture idea and the mood word move to the art pass** (the designer asked: "do you want to put this now or later during art prompt? same as mood"; Claude: later, both). So the table no longer holds the concept of point 1994; the sprites stay in it.

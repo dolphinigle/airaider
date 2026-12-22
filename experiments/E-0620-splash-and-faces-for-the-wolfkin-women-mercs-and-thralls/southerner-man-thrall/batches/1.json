@@ -146,17 +146,17 @@
   "shape": "overhead",
   "low": false,
   "eyes": "viewer",
-  "pose": "He pulls himself up from a high beam by his hooked wrist stock, baton between his teeth, expressionless, heavy-lidded eyes on the viewer.",
+  "pose": "He hangs from a high beam, the plank hooked over it, body drawn up, expressionless, heavy-lidded eyes on the viewer.",
   "place": "In dusty morning light, in a sunken stone training pit, exhausted fighters sprawled below.",
   "out": "a long worn salt-grey sailcloth smock to the knees, stained dull blue at the hem, sleeves torn off at the shoulder, neck slit a little open, a dark brown cord at the waist, bare calves and feet",
-  "res": "a rough wooden stock locking both wrists together, a broad flat iron collar, and iron ankle fetters joined by a short chain",
-  "kit": "a short smooth wooden training baton",
+  "res": "both his forearms pushed through two round holes, side by side, in one short thick wooden plank that sits across his wrists like a pair of heavy handcuffs, his open hands sticking out beyond it, holding nothing; a broad flat iron collar, and iron ankle fetters joined by a short chain",
+  "kit": "a short smooth wooden training baton lying on the ground below him",
   "look": "dark brown skin, sleek black hair slicked straight back, clean-shaven, pale grey-green eyes under heavy lids, a wide flat nose, full lips, a square jaw",
   "faces": [
-   "unblinking, lips sealed as if underwater",
-   "long bubble-blowing exhale, lids sinking",
+   "unblinking eyes, lips sealed tight",
+   "lids sinking, faint cool smile",
    "brow arched, freezing hard stare",
-   "surfacing gasp, chin up, brows high"
+   "chin up, brows high, mouth open"
   ]
  },
  {
@@ -226,11 +226,11 @@
   "shape": "haul or carry",
   "low": false,
   "eyes": "viewer",
-  "pose": "He trudges forward in his neck stock, dragging four skidding guards behind him on taut chains, silently glaring, his eyes on the viewer.",
+  "pose": "He trudges forward in the plank, dragging four skidding guards behind him on taut chains, silently glaring, his eyes on the viewer.",
   "place": "Under a heavy grey noon sky, on a steep cobbled ramp between high cell-block walls.",
   "out": "a short worn red-brown wrestling loincloth knotted firm at the hips, a thick twisted rope round the waist, bare chest and belly, bare legs and feet",
-  "res": "a hinged dark iron neck-and-wrist stock holding both wrists beside his neck, chained to the guards, and iron ankle fetters joined by a short heavy chain",
-  "kit": "a heavy round-headed wooden mace upright in one locked fist",
+  "res": "a heavy iron plank that he carries on his shoulders: one flat, level board with his neck through a round hole in its middle, like a very wide collar, his left wrist through a round hole at its left end and his right wrist through a round hole at its right end, so both fists show beside his face; chains running to the guards, and iron ankle fetters joined by a short heavy chain",
+  "kit": "a heavy round-headed wooden mace standing against the wall beside him",
   "look": "warm brown skin, clean-shaved head, thick black moustache, heavy dark brows, broad strong nose, quiet deep-set dark eyes",
   "faces": [
    "still, heavy-browed, breathing slowly",
@@ -413,10 +413,10 @@
   "kit": "a gold-thread handkerchief, a lace pillow under one arm",
   "look": "light olive skin, swept-back wavy black hair, neatly trimmed black beard, warm hazel eyes, straight dark brows, high-bridged nose, strong refined jaw",
   "faces": [
-   "eyes lowered to lace, brows serene",
+   "eyes lowered, brows serene",
    "laugh held behind lips, pink ears",
    "courteous smile gone, glare, temple pulsing",
-   "pricked finger, lips pursed, one-eyed wince"
+   "lips pursed, one-eyed wince"
   ]
  }
 ]

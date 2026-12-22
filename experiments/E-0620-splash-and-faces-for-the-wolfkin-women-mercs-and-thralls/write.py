@@ -108,6 +108,9 @@ def prompts(ids):
     for i in ids:
         p = open(f'{f}/prompts/{i}.txt').read()
         if RACE == 'elf': a = f'an elf {GEN}, pointed ears;'; assert p.count(a) == 1 and L[i]['ears'], i; p = p.replace(a, f"an elf {GEN}, {L[i]['ears'].strip().rstrip('.')};"); assert not re.search(r'(?:long|slender|slim)\b[\w ,-]{0,20}\bears', p), i
+        if T == 'dragonkin-man':  # a dinosaur-headed man is introduced as that dinosaur: called "an anthro dragon" he was drawn a plain lizard (E-0625)
+            d = re.search(r'tyrannosaurus(?: rex)?|(?:veloci)?raptor|allosaurus|giganotosaurus|carnotaurus|spinosaurus', L[i]['look'], re.I)
+            if d: n = {'tyrannosaurus': 'tyrannosaurus rex', 'raptor': 'velociraptor'}.get(d.group(0).lower(), d.group(0).lower()); assert p.count('a fully scaled anthro dragon') == 2; p = p.replace('a fully scaled anthro dragon', f"a fully scaled anthro {n}, a dinosaur man", 1).replace('a fully scaled anthro dragon', f'a fully scaled anthro {n}').replace('a thick dragon tail', 'a thick dinosaur tail')
         open(f'{O}/prompts/{i}.txt', 'w').write(p)
 def noears(s): return ', '.join(c for c in s.rstrip('.').split(', ') if not re.search(r'\bears\b', c)) if RACE == 'elf' else s
 def ears():

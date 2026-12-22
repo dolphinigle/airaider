@@ -33,7 +33,7 @@
   "kit": "a lively young stallion wearing a worn brown saddle",
   "look": "tanned fair skin, wavy chestnut-red hair loosely tied back, one lock by the cheek, narrow green eyes, stubbled pointed chin, slightly hooked nose",
   "faces": [
-   "chewing straw, eyes on the gate",
+   "sly sideways eyes, crooked half-smile",
    "lips puckered, cooing, eyes half shut",
    "horse-like snort, lips flapping, brows low",
    "innocent whistle, eyes up, sweating"
@@ -93,7 +93,7 @@
   "kit": "a copper bowl of stiff cream and a wire whisk",
   "look": "pale skin, sleek chin-length ice-blond bob tucked behind one ear, sharp blue eyes, slim pale brows, thin lips, clean-shaven",
   "faces": [
-   "squinting cross-eyed at one sugar grain",
+   "exacting squint, eyes crossed, lips pursed",
    "eyes closed, tasting, one tear",
    "smile strained, eyelid jumping, head tilted",
    "face gone slack, sugar-white, staring down"
@@ -114,7 +114,7 @@
   "look": "fair weathered skin, short swept-back ash-grey hair, square ash-grey goatee, one cold blue eye, black cloth patch over the left eye",
   "faces": [
    "one eye measuring you, lips counting",
-   "brows up, impressed by good timber",
+   "brows up, small approving nod",
    "measuring eye turned hard, jaw set",
    "wincing, shoulders up, awaiting the crash"
   ]
@@ -194,9 +194,9 @@
   "look": "fair skin, ash-blond hair in a loose topknot with fallen strands, short ash-blond beard, half-lidded teal eyes, slight bump on the nose",
   "faces": [
    "listening sideways, cheek resting on fist",
-   "foam on lip, contented sigh",
+   "eyes half shut, contented smile",
    "head lifted, easy eyes gone steely",
-   "eyebrows up, still sipping calmly"
+   "eyebrows up, mouth still calm"
   ]
  },
  {
@@ -335,7 +335,7 @@
   "faces": [
    "brilliant smile, one brow raised",
    "delighted laugh, eyes twinkling shut",
-   "dazzling smile, eyes like knives",
+   "dazzling smile, eyes cold and narrowed",
    "theatrical gasp, both brows flying"
   ]
  },
@@ -366,15 +366,15 @@
   "shape": "lie",
   "low": true,
   "eyes": "away",
-  "pose": "He lies on his back in the straw, wrist stock resting on his chest, smiling emptily up at the smoky crow perched on it.",
+  "pose": "He lies on his back in the straw, the plank resting on his chest, smiling emptily up at the smoky crow above it.",
   "place": "In blue moonlight, inside an iron cage beside the empty arena sand.",
   "out": "a sleeveless cuirass of tarnished black feather-shaped scales, closed armour shut over chest and belly, ragged crow-blue feather trim on the shoulders, arms bare, worn black trousers with torn knees, scuffed black boots",
-  "res": "a heavy wooden stock holding both wrists in front, a broad plain iron collar, and ankle fetters joined by a short chain",
-  "kit": "a short crow-feathered staff and a smoky blue-black crow spirit",
+  "res": "both his forearms pushed through two round holes, side by side, in one short thick wooden plank that sits across his wrists like a pair of heavy handcuffs, his open hands sticking out beyond it, holding nothing; a broad plain iron collar, and ankle fetters joined by a short chain",
+  "kit": "a short crow-feathered staff lying beside him, a smoky blue-black crow spirit floating",
   "look": "ashen fair skin, straight black shoulder-length hair, blank pale-grey eyes, full pale lips, clean-shaven, cracked bone-coloured wooden crow half-mask over brow and nose",
   "faces": [
    "head tilted far sideways, crow-like",
-   "beak-like pout, head tipped back, cawing",
+   "lips pouted, head tipped back, eyes gleaming",
    "chin sunk, staring up through mask",
    "brows knotted, mouthing a forgotten name"
   ]
@@ -413,10 +413,10 @@
   "kit": "a dripping white sheet, a heaped wicker laundry basket beside him",
   "look": "glowing pink-fair skin, thick wavy golden-blond hair swept back to the nape, happy bright-blue eyes, rosy cheeks, clean-shaven, cleft chin",
   "faces": [
-   "broad proud grin, soapsuds on chin",
-   "tongue between teeth, wringing, cheeks red",
+   "broad proud grin, cheerful eyes",
+   "tongue between teeth, grinning, cheeks red",
    "arms-crossed sulk, lower lip out, eyes away",
-   "guilty toothy grimace, brows up, sheet torn"
+   "guilty toothy grimace, brows up"
   ]
  }
 ]
