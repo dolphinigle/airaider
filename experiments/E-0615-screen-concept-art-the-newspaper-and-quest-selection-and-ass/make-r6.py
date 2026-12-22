@@ -81,6 +81,7 @@ SQ6 = fix('SQ6', SQ5, [
 ])
 SQ6 = SQ6.replace("The screen shows every quest as a tab to switch between them,", "The screen shows the quests as tabs to switch between them,")
 
+exec(open(os.path.join(here, 'fix-r6.py')).read())
 for k, v in dict(PFA=PFA, PFB=PFB, QC6=QC6, SQ6=SQ6).items():
     open(os.path.join(here, 'prompts', f'{k}.txt'), 'w').write(v + "\n")
     print(k, len(v.split()), 'words', v.count('"') // 2, 'quoted')
