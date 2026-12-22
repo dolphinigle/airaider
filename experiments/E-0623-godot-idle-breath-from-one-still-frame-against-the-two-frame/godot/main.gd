@@ -1,5 +1,5 @@
 extends Node2D
-# Renders the demo's clips (run.sh). Arguments after "--": scene=unit unit=0 | scene=line k=1.0 step=300
+# Renders the demo's clips (run.sh). Arguments after "--": scene=unit unit=0 | scene=line k=1.0 step=300 speed=1.5 move=1.7
 const UNITS := "/home/irvan/airaider/4/v5/public/img/units/"
 const FPS := 60.0
 const SWAP := 520.0 # ms, v5/src/web/look.ts PLAYS.idle
@@ -34,12 +34,12 @@ func stand(u: Dictionary, mode: int, at: Vector2, k: float) -> void: # at: where
 	var m := ShaderMaterial.new(); m.shader = load("res://breath.gdshader")
 	m.set_shader_parameter("tex", a); m.set_shader_parameter("size", size); m.set_shader_parameter("mode", mode); m.set_shader_parameter("sharp", k > 0.75)
 	m.set_shader_parameter("ground", Vector2(v(pt.ground).x, low)); m.set_shader_parameter("neck", v(pt.neck)); m.set_shader_parameter("chest", v(pt.chest)); m.set_shader_parameter("belt", v(pt.belt))
-	for n in ["lift", "wide", "sway", "tilt", "body"]: m.set_shader_parameter(n, float(u[n]))
+	for n in ["lift", "wide", "sway", "tilt", "body"]: m.set_shader_parameter(n, float(u[n]) * (1.0 if n == "body" else float(arg("move", "1"))))
 	m.set_shader_parameter("pins", u.planted.size()); m.set_shader_parameter("helds", u.held.size()); m.set_shader_parameter("looses", u.loose.size())
 	m.set_shader_parameter("pin", u.planted.map(seg)); m.set_shader_parameter("pin_r", u.planted.map(func(x): return float(x.r)))
 	m.set_shader_parameter("pin_fall", u.planted.map(func(x): return float(x.fall))); m.set_shader_parameter("feet", v(u.feet))
 	m.set_shader_parameter("held", u.held.map(seg)); m.set_shader_parameter("held_r", u.held.map(func(x): return float(x.r))); m.set_shader_parameter("grip", u.held.map(func(x): return v(x.grip)))
-	m.set_shader_parameter("loose", u.loose.map(func(x): return Vector4(x.box[0], x.box[1], x.box[2], x.box[3]))); m.set_shader_parameter("loose_a", u.loose.map(func(x): return float(x.amp)))
+	m.set_shader_parameter("loose", u.loose.map(func(x): return Vector4(x.box[0], x.box[1], x.box[2], x.box[3]))); m.set_shader_parameter("loose_a", u.loose.map(func(x): return float(x.amp) * float(arg("move", "1"))))
 	s.material = m; add_child(s)
 	live.append({m = m, a = a, b = b, u = u, mode = mode})
 
@@ -57,7 +57,7 @@ func _ready() -> void:
 func show_tick() -> void:
 	for l in live:
 		if l.mode == 0: l.m.set_shader_parameter("tex", l.a if int(floor(tick * 1000.0 / FPS / SWAP + 1e-6)) % 2 == 0 else l.b)
-		else: l.m.set_shader_parameter("turn", fposmod(tick / float(l.u.period) + float(l.u.phase), 1.0))
+		else: l.m.set_shader_parameter("turn", fposmod(tick * float(arg("speed", "1")) / float(l.u.period) + float(l.u.phase), 1.0))
 
 func _process(_d: float) -> void:
 	tick += 1; show_tick()

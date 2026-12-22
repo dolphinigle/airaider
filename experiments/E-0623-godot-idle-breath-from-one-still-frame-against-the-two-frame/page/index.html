@@ -21,6 +21,8 @@ dt { font-weight: 700; } dd { margin: 0; }
 video { display: block; width: 100%; height: auto; background: var(--stage); border-radius: 8px; }
 .swipe { overflow-x: auto; border-radius: 8px; margin: 0 0 16px; }
 .large video { min-width: 860px; }
+h3 { font-size: 17px; margin: 22px 0 2px; }
+.try video { min-width: 760px; }
 .game video { width: 800px; max-width: none; }
 .row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
 figure { margin: 0; min-width: 0; }
@@ -35,7 +37,27 @@ figcaption { margin-top: 6px; font-size: 15px; line-height: 1.35; }
 </head>
 <body>
 <main>
-<h1>Can one picture replace the second idle frame?</h1>
+<h1>Breathing from one picture</h1>
+<h2 id="tries">Faster or bigger?</h2>
+<p>The same five units, from calm to strong. Say a number.</p>
+<p class="soft only-phone">Swipe sideways to see everyone.</p>
+<h3>1. As it was</h3>
+<p class="soft">One breath every 3 to 4 seconds.</p>
+<div class="swipe try"><video src="try-1-1.mp4" width="1180" height="380" autoplay loop muted playsinline preload="metadata" aria-label="1. As it was"></video></div>
+<h3>2. Faster</h3>
+<p class="soft">Half as fast again, the same movement: a breath every 2 to 3 seconds.</p>
+<div class="swipe try"><video src="try-1.5-1.mp4" width="1180" height="380" autoplay loop muted playsinline preload="metadata" aria-label="2. Faster"></video></div>
+<h3>3. Bigger</h3>
+<p class="soft">The same speed, 1.7 times the movement.</p>
+<div class="swipe try"><video src="try-1-1.7.mp4" width="1180" height="380" autoplay loop muted playsinline preload="metadata" aria-label="3. Bigger"></video></div>
+<h3>4. Faster and bigger</h3>
+<p class="soft">Half as fast again, 1.7 times the movement.</p>
+<div class="swipe try"><video src="try-1.5-1.7.mp4" width="1180" height="380" autoplay loop muted playsinline preload="metadata" aria-label="4. Faster and bigger"></video></div>
+<h3>5. Strongest</h3>
+<p class="soft">1.8 times as fast, 2.2 times the movement.</p>
+<div class="swipe try"><video src="try-1.8-2.2.mp4" width="1180" height="380" autoplay loop muted playsinline preload="metadata" aria-label="5. Strongest"></video></div>
+
+<h2>The first round: can one picture replace the second idle frame?</h2>
 <p>If the idle looks alive from the first picture alone, the cell of the second one can hold a sad pose. Everything here is recorded from Godot.</p>
 <dl>
 <div><dt>A</dt><dd>Today: the two drawn pictures, swapped every 0.52 seconds.</dd></div>

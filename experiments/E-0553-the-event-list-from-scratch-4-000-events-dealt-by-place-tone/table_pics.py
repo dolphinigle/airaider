@@ -301,10 +301,12 @@ import small_art; CARDS.update({f'sn-{i}': (t, 0, *r) for i, (t, *r) in small_ar
 if os.path.exists(f'{here}/table/p100/three-art.json'): CARDS.update({f'te-{i}': (r['title'], 0, r['names'], r['place'], [tuple(p) for p in r['people']] if isinstance(r['people'], list) else r['people'], r['mood'], r['hour'], r['view']) for i, r in enumerate(json.load(open(f'{here}/table/p100/three-art.json')), 1)})  # ten of the third pilot, their art rows by art_pass.py
 if os.path.exists(f'{here}/table/p100/four-art.json'): CARDS.update({f'tg-{i}': (r['title'], 0, r['names'], r['place'], [tuple(p) for p in r['people']] if isinstance(r['people'], list) else r['people'], r['mood'], r['hour'], r['view']) for i, r in enumerate(json.load(open(f'{here}/table/p100/four-art.json')), 1)})  # ten of the 400 cards of the four-variant pilot
 if os.path.exists(f'{here}/table/p100/five-art.json'): CARDS.update({f'th-{i}': (r['title'], 0, r['names'], r['place'], [tuple(p) for p in r['people']] if isinstance(r['people'], list) else r['people'], r['mood'], r['hour'], r['view']) for i, r in enumerate(json.load(open(f'{here}/table/p100/five-art.json')), 1)})  # ten of the fourth pilot of 100
+if os.path.exists(f'{here}/table/p100/six-art.json'): CARDS.update({f'ti-{i}': (r['title'], 0, r['names'], r['place'], [tuple(p) for p in r['people']] if isinstance(r['people'], list) else r['people'], r['mood'], r['hour'], r['view']) for i, r in enumerate(json.load(open(f'{here}/table/p100/six-art.json')), 1)})  # ten of the 400 cards of the second four-variant pilot
 def card(k):
     ev, n, names, place, ppl, mood, hour, view = CARDS[k]; 
-    if k.startswith(('tx', 'ty', 'tz', 'tk', 'tl', 'tn', 'tf', 'tm', 'sn', 'ta', 'te', 'tg', 'th')):
-        if k.startswith('tg'): v = next(c for e in map(json.loads, open(f'{here}/table/p100/four-final.jsonl')) for c in e['cards'] if c['title'] == ev)
+    if k.startswith(('tx', 'ty', 'tz', 'tk', 'tl', 'tn', 'tf', 'tm', 'sn', 'ta', 'te', 'tg', 'th', 'ti')):
+        if k.startswith('ti'): v = next(c for e in map(json.loads, open(f'{here}/table/p100/six-final.jsonl')) for c in e['cards'] if c['title'] == ev)
+        elif k.startswith('tg'): v = next(c for e in map(json.loads, open(f'{here}/table/p100/four-final.jsonl')) for c in e['cards'] if c['title'] == ev)
         elif k.startswith('th'): v = next(e for e in map(json.loads, open(f'{here}/table/p100/five-final.jsonl')) if e['title'] == ev)
         elif k.startswith('te'): v = next(e for e in map(json.loads, open(f'{here}/table/p100/three-final.jsonl')) if e['title'] == ev)
         elif k.startswith('ta'): v = next(e for e in map(json.loads, open(f'{here}/table/p100/all.jsonl')) if e['title'] == ev)
