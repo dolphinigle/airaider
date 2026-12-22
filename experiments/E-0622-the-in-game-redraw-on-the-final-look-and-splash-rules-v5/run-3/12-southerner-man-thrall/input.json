@@ -1,0 +1,58 @@
+{
+ "input": {
+  "id": "m62511157",
+  "name": "Rasti Gholipour",
+  "race": "southerner",
+  "gender": "man",
+  "background": "Entertainer",
+  "styles": [],
+  "battle": [],
+  "traits": [
+   "Calm",
+   "Gregarious",
+   "Strong",
+   "Tall",
+   "Hunk"
+  ],
+  "personality": [
+   "Calm",
+   "Gregarious"
+  ],
+  "archetypes": [
+   "affably evil"
+  ],
+  "persona": "Affably evil",
+  "bio": "A herald and festival announcer, captured after loudly rallying the townsfolk from the steps of the well.",
+  "thrall": true,
+  "disposition": "Menacing",
+  "workSkills": [
+   "Athletics",
+   "Negotiation",
+   "Cooking",
+   "Tailoring"
+  ],
+  "body": "hunk",
+  "heightCm": 186,
+  "job": "Athletics",
+  "main": "Athletics"
+ },
+ "worn": "rags",
+ "restraint": "heavy",
+ "inspirations": [
+  {
+   "id": "roguery",
+   "name": "movement",
+   "line": "He waltzes across the wet floor with a mop as his partner, smiling serenely, his face toward the viewer, dreamy eyes gazing past the viewer"
+  },
+  {
+   "id": "artistry",
+   "name": "movement",
+   "line": "He dances high-kneed inside the turning treadwheel, striking his tambourine above his head, blushing with a determined smile, eyes on the viewer"
+  },
+  {
+   "id": "alchemy",
+   "name": "attitude",
+   "line": "He holds a brimming spoonful of syrup straight out toward the viewer, his face flat and cool, his softened eyes on the viewer"
+  }
+ ]
+}

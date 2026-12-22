@@ -1,0 +1,129 @@
+{
+ "errors_first": [
+  {
+   "slot": "leisure",
+   "msg": "leisure: no feet or stance named"
+  },
+  {
+   "slot": "splash",
+   "msg": "splash does not place the tailor's shears"
+  },
+  {
+   "slot": "idle",
+   "msg": "idle does not place the tailor's shears"
+  },
+  {
+   "slot": "windup",
+   "msg": "windup does not place the tailor's shears"
+  },
+  {
+   "slot": "hurt",
+   "msg": "hurt does not place the tailor's shears"
+  },
+  {
+   "slot": "victory",
+   "msg": "victory does not place the tailor's shears"
+  },
+  {
+   "slot": "serious",
+   "msg": "serious does not place the tailor's shears"
+  },
+  {
+   "slot": "leisure",
+   "msg": "leisure does not place the tailor's shears"
+  },
+  {
+   "slot": "rest",
+   "msg": "rest does not place the tailor's shears"
+  },
+  {
+   "slot": "work",
+   "msg": "work does not place the tailor's shears"
+  },
+  {
+   "slot": "attack",
+   "msg": "attack does not place the tailor's shears"
+  }
+ ],
+ "by_slot": {
+  "leisure": [
+   "leisure: no feet or stance named",
+   "leisure does not place the tailor's shears"
+  ],
+  "splash": [
+   "splash does not place the tailor's shears"
+  ],
+  "idle": [
+   "idle does not place the tailor's shears"
+  ],
+  "windup": [
+   "windup does not place the tailor's shears"
+  ],
+  "hurt": [
+   "hurt does not place the tailor's shears"
+  ],
+  "victory": [
+   "victory does not place the tailor's shears"
+  ],
+  "serious": [
+   "serious does not place the tailor's shears"
+  ],
+  "rest": [
+   "rest does not place the tailor's shears"
+  ],
+  "work": [
+   "work does not place the tailor's shears"
+  ],
+  "attack": [
+   "attack does not place the tailor's shears"
+  ]
+ },
+ "fallback": [],
+ "errors_after": [
+  {
+   "slot": "leisure",
+   "msg": "leisure: no feet or stance named"
+  },
+  {
+   "slot": "splash",
+   "msg": "splash does not place the tailor's shears"
+  },
+  {
+   "slot": "idle",
+   "msg": "idle does not place the tailor's shears"
+  },
+  {
+   "slot": "windup",
+   "msg": "windup does not place the tailor's shears"
+  },
+  {
+   "slot": "hurt",
+   "msg": "hurt does not place the tailor's shears"
+  },
+  {
+   "slot": "victory",
+   "msg": "victory does not place the tailor's shears"
+  },
+  {
+   "slot": "serious",
+   "msg": "serious does not place the tailor's shears"
+  },
+  {
+   "slot": "leisure",
+   "msg": "leisure does not place the tailor's shears"
+  },
+  {
+   "slot": "rest",
+   "msg": "rest does not place the tailor's shears"
+  },
+  {
+   "slot": "work",
+   "msg": "work does not place the tailor's shears"
+  },
+  {
+   "slot": "attack",
+   "msg": "attack does not place the tailor's shears"
+  }
+ ],
+ "warnings": []
+}

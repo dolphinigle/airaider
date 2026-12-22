@@ -1,0 +1,21 @@
+{
+ "errors_first": [
+  {
+   "slot": "field",
+   "msg": "body does not carry the skin colour (from body_note)"
+  }
+ ],
+ "by_slot": {
+  "field": [
+   "body does not carry the skin colour (from body_note)"
+  ]
+ },
+ "fallback": [],
+ "errors_after": [
+  {
+   "slot": "field",
+   "msg": "body does not carry the skin colour (from body_note)"
+  }
+ ],
+ "warnings": []
+}

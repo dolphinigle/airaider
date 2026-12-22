@@ -1,0 +1,21 @@
+{
+ "errors_first": [
+  {
+   "slot": "hurt",
+   "msg": "hurt does not place the grape knife"
+  }
+ ],
+ "by_slot": {
+  "hurt": [
+   "hurt does not place the grape knife"
+  ]
+ },
+ "fallback": [],
+ "errors_after": [
+  {
+   "slot": "hurt",
+   "msg": "hurt does not place the grape knife"
+  }
+ ],
+ "warnings": []
+}

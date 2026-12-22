@@ -346,6 +346,7 @@ Rules:
 - **A cross-like detail is fixed by swapping the object, not by reshaping it** (E-0612): an edit asking a sword's crossguard to become a round disc guard left the guard in place (F1b, F2b); an edit swapping the sword for a hand axe (a T shape) took at once, and the later draw gave her the axe from the start. Tongs that read as an X became straight pokers the same way. Again in E-0615: two banner poles with crossbars survived a pixel patch (copying the sky over the bar left a faint bar and a smear); an edit turning them into pennant poles, blended back in a small feathered box, came out clean. Pixel patching does work for a lone glint or a stray letter on a plain ground.
 - **Closed word lists make AI sound labels steady.** Two separate labellers chose the same word for 88% of room grounds, 96% of curio actions, 93% of curio objects and 99% of weapons; a rule by location type and roof got the ground wrong in 69 of 107 rooms (E-0616)
 - **A label made in play comes from the call that already writes the thing.** Two closed-list fields added to the redraw's look and pose prompts gave the right weapon and body sound in 8 of 8 trials on a cheap model, at no extra call; a small trial of offline labels overstated agreement (weapons 99% on the sample, 87% to 91% on the whole set) (E-0617)
+- **When a cheap writer makes one unit a call, the engine deals what a batch would have spread.** Left free, five of six scenes were at dusk; with the kinds always in one order the first took 9 of 12; naming the parts of thrall life in a dealt order, with one sign of it in the place line, turned free tradesmen into thralls (4 of 4). (E-0622)
 
 ## Doesn't work
 
@@ -487,6 +488,9 @@ Rules:
 - **Code dealing each look's archetype, place and moment before the person: forced backgrounds and flat characters; and changing outfits later without rereading the body, gear and keepsake lines leaves old facts behind** (E-0564)
 - **Prompt fixes applied as text replacements can undo each other: a later fix that rewrites a whole sentence from the original block puts back what an earlier fix removed** (E-0607 round 12): the trapper's freckles returned after the face fix and she read near a teen; fix the source block, or check the final prompt for the removed words before drawing. **Two near-colour effects on one figure merge** (orange flames swallowed a red aura): stacked statuses need distinct colours and shapes. **A struck beast drawn side-on often faces away**; "its head at the LEFT end of its body" fixed it. A hard-edged pasted box leaves a visible seam; a 30-40 px feathered box does not (E-0607).
 - **Size lines do not enlarge the fighters against a fort room picture** (E-0612): with the room attached as the place, the model drew the fighters at about 35-47% of the frame whether the lines asked for 54% or about 70% (F2, F3, G1), where the same lines lifted the quest fights to 44-51% (E-0607). The attached room's own scale seems to win; a bigger fighter needs the room shown closer.
+- **A colour named after a thing is drawn as the thing: "honeycomb breeches" came out with a honeycomb pattern.** Say the plain colour beside it. (E-0622)
+- **A Codex draw worker started inside the repo follows AGENTS.md: 4 of 6 ran `git pull --rebase` in the shared folder.** Start it from an empty folder. (E-0622)
+- **The claude CLI with a bare `{type: object}` schema returned an empty object for 3 of 7 Haiku calls; give it the answer's real fields.** (E-0622)
 
 ## Open
 

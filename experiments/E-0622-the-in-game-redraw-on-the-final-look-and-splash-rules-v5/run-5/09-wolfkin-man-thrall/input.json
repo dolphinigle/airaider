@@ -1,0 +1,59 @@
+{
+ "input": {
+  "id": "m627876",
+  "name": "Teague Rustruff",
+  "race": "wolfkin",
+  "gender": "man",
+  "background": "Engineer",
+  "styles": [],
+  "battle": [],
+  "traits": [
+   "Wrathful",
+   "Lustful",
+   "Dim",
+   "Short",
+   "Slender",
+   "Scarred"
+  ],
+  "personality": [
+   "Wrathful",
+   "Lustful"
+  ],
+  "archetypes": [
+   "bully"
+  ],
+  "persona": "Bully",
+  "bio": "A wolfkin engineer taken near the old capital.",
+  "thrall": true,
+  "disposition": "Resentful",
+  "workSkills": [
+   "Mining",
+   "Nature",
+   "Cooking"
+  ],
+  "body": "slender",
+  "heightCm": 187,
+  "fur": "furry",
+  "job": "Mining",
+  "main": "Mining"
+ },
+ "worn": "rags",
+ "restraint": "heavy",
+ "inspirations": [
+  {
+   "id": "doctor",
+   "name": "attitude",
+   "line": "He carries a bandaged gladiator thrall easily in his big arms, blushing with a shy smile, his eyes lowered tenderly to the patient"
+  },
+  {
+   "id": "alchemy",
+   "name": "attitude",
+   "line": "He pours a thin blue stream from his high-held flask into a steaming vat, sternly judging it, eyes on the falling dye"
+  },
+  {
+   "id": "intimidation",
+   "name": "attitude",
+   "line": "He leans in between the bunks, whirling his wooden rattle beside his cheek, with a fixed gentle smile, glassy eyes on the viewer"
+  }
+ ]
+}

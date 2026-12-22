@@ -1,0 +1,73 @@
+{
+ "look": "Braggart: a proud, deceitful former artist, scarred, curvy and sharp-tongued at the tailor's",
+ "colours": [
+  9,
+  4,
+  6
+ ],
+ "clothes": "Torn soot cloth chest wrap, midriff and shoulders bare; ragged dirt-brown breeches, one leg torn at mid-thigh; bone rope belt; soot strips on bare feet",
+ "cover": "shown",
+ "restraints": "A single thin cord is tied round her left wrist.",
+ "gear": "She has a dusty-rose pincushion, pins and threaded needle.",
+ "carried": [
+  "pincushion"
+ ],
+ "attackSound": "throw",
+ "hitSound": "flesh",
+ "name": "Orc thrall tailor",
+ "face": "Elegant adult orc face, long oval, fine straight nose, full plum lips, tiny tusks, heavy-lidded violet eyes, plum-brown hair in a soft chignon.",
+ "skin": "smooth sage-green skin",
+ "details": "thin scar across left cheek",
+ "kind": "attitude",
+ "splash": "She holds a half-stitched waistcoat up on one arm, grinning smugly, her face turned to the viewer, eyes on the viewer.",
+ "expression": "grinning smugly",
+ "vignette": "In a cramped workroom, late afternoon, light through a barred window.",
+ "faces": {
+  "neutral": "sly half-lidded smirk",
+  "happy": "wide proud grin, lashes fluttering",
+  "serious": "cold lidded stare, chin high",
+  "shocked": "mouth open, brows shot up"
+ },
+ "poses": {
+  "idle": {
+   "from": 1,
+   "line": "Hip cocked, pincushion upright in one hand, other hand on hip, chin tilted, knowing smirk to the right."
+  },
+  "windup": {
+   "from": 1,
+   "line": "Side-on, front foot forward, pincushion drawn back beside her ear, elbow up, free arm pointed right, eyes narrowed."
+  },
+  "attack": {
+   "from": 1,
+   "line": "Whipping sidearm throw to the right off the front foot, pincushion leaving her hand, pins spilling, eyes hard."
+  },
+  "hurt": {
+   "from": 2,
+   "line": "Knocked back on heels, hand to chest, scandalized gasp, pincushion held up, rags fraying at the edges."
+  },
+  "victory": {
+   "from": 3,
+   "line": "Hip cocked, feet crossed, blowing a kiss right with a wink, pincushion upright in other hand."
+  },
+  "serious": {
+   "from": 3,
+   "line": "Feet apart, arms folded, pincushion tucked under one arm, chin down, a cold stare to the right."
+  },
+  "leisure": {
+   "from": 1,
+   "line": "Hip out, hand mirror at face height, other hand fixing a lock of hair, pincushion at her hip."
+  },
+  "rest": {
+   "from": 1,
+   "line": "Kneeling on heels, knees together, fanning flushed face with one open hand, pincushion leaning against her shoulder.",
+   "a": "Fanning fast, cheeks puffed",
+   "b": "Fanning slow, eyes closed"
+  },
+  "work": {
+   "from": 1,
+   "line": "Standing at a cutting table, feet together, shears cutting a length of cloth, pincushion at her hip, precise.",
+   "a": "Shears opened on the cloth",
+   "b": "Shears closed, clean edge in the cloth"
+  }
+ }
+}

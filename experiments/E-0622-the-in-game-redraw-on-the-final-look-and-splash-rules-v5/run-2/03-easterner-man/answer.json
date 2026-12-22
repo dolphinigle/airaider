@@ -1,0 +1,72 @@
+{
+ "look": "kamidere alchemist: a vain, cruel ex-cook who brews his revenge on kin",
+ "colours": [
+  7,
+  6,
+  2
+ ],
+ "clothes": "nothing over his bare chest but a charcoal fur harness, an inspector grey apron tied low, tight night blue breeches and charcoal boots.",
+ "cover": "shown",
+ "gear": "vial belt and a brass ladle dripping green brew",
+ "carried": [
+  "ladle"
+ ],
+ "attackSound": "blunt",
+ "hitSound": "flesh",
+ "name": "Easterner ladle alchemist",
+ "face": "a Korean face: fair clear skin, long refined jaw, sharp cheekbones, single-lidded indifferent dark grey eyes, short ash-white hair slicked back close.",
+ "skin": "fair smooth-toned skin",
+ "details": "brass ring on a black cord",
+ "kind": "movement",
+ "splash": "He flings green brew from a brass ladle in a wide arc, face turned to the viewer, a cruel smirk.",
+ "expression": "a cruel smirk",
+ "vignette": "At dawn, in a salt marsh hut, mist curling over the reeds",
+ "faces": {
+  "neutral": "flat, unimpressed stare",
+  "happy": "thin, cruel smirk",
+  "serious": "cold, narrowed glare",
+  "shocked": "brow shot up, lips tight"
+ },
+ "poses": {
+  "idle": {
+   "from": 2,
+   "line": "feet apart, brass ladle planted by his right boot, hand on its top, a cool sneer right."
+  },
+  "windup": {
+   "from": 2,
+   "line": "side-on, feet apart, ladle drawn across his body to the left hip, bowl out, eyes narrowed right."
+  },
+  "attack": {
+   "from": 1,
+   "line": "level sweep right on a bent front leg, ladle at full reach, brew flicking off, jaw set."
+  },
+  "hurt": {
+   "from": 1,
+   "line": "rocked back on his heels, the harness strap tears at his chest, ladle held up, a sharp hiss."
+  },
+  "victory": {
+   "from": 2,
+   "line": "heels together, ladle hooked at the hip, pulling a leather glove tight finger by finger, half-lidded cruel smile."
+  },
+  "serious": {
+   "from": 1,
+   "line": "feet apart, ladle pointed down right, free hand behind his back, smile gone, a cold stare."
+  },
+  "leisure": {
+   "from": 1,
+   "line": "Standing, hip out, one small hand mirror at face height, other hand smoothing hair, ladle slung on back."
+  },
+  "rest": {
+   "from": 1,
+   "line": "Kneeling on heels, knees together, hands on thighs, back straight, ladle leaning upright against his shoulder.",
+   "a": "eyes closed, breathing in",
+   "b": "slow breath out, shoulders dropping"
+  },
+  "work": {
+   "from": 2,
+   "line": "Standing, feet apart over a bubbling copper vat at the boots, ladle in hand, pouring green brew into a flask at his chest.",
+   "a": "ladle dipped deep into the vat",
+   "b": "ladle tipped, green brew poured into flask"
+  }
+ }
+}

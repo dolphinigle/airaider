@@ -1,0 +1,55 @@
+{
+ "input": {
+  "id": "m623142",
+  "name": "Pulvilla Brinnius",
+  "race": "westerner",
+  "gender": "woman",
+  "background": "Jailer",
+  "styles": [],
+  "battle": [],
+  "traits": [
+   "Craven",
+   "Reckless",
+   "Cynical",
+   "Tall",
+   "Voluptuous",
+   "Sharp-eyed"
+  ],
+  "personality": [
+   "Craven",
+   "Reckless",
+   "Cynical"
+  ],
+  "archetypes": [
+   "opportunist"
+  ],
+  "persona": "Opportunist",
+  "bio": "A western human jailer from the north road; wants a roof and a meal.",
+  "workSkills": [
+   "Leadership",
+   "Athletics",
+   "Tailoring"
+  ],
+  "body": "voluptuous",
+  "heightCm": 175,
+  "job": "Leadership",
+  "main": "Leadership"
+ },
+ "inspirations": [
+  {
+   "id": "ranged-unorthodox",
+   "name": "movement",
+   "line": "She whirls her jewelled bolas in a glittering circle at her side, flaunting her bracelets and chatting, playful eyes on the viewer"
+  },
+  {
+   "id": "dark",
+   "name": "movement",
+   "line": "She flings her long apron wide, sending three round little shadows bounding out into the evening, smiling softly with her eyes on the viewer"
+  },
+  {
+   "id": "firearm",
+   "name": "attitude",
+   "line": "She holds the long musket levelled to the side, her face turned to the viewer with a dry half-smile, eyes on the viewer"
+  }
+ ]
+}

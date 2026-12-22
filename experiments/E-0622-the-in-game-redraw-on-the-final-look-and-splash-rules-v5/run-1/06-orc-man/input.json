@@ -1,0 +1,50 @@
+{
+ "input": {
+  "id": "m623539",
+  "name": "Gorbukk Rustcleaver",
+  "race": "orc",
+  "gender": "man",
+  "background": "Mercenary",
+  "styles": [],
+  "battle": [],
+  "traits": [
+   "Lazy",
+   "Tall",
+   "Bear"
+  ],
+  "personality": [
+   "Lazy"
+  ],
+  "archetypes": [
+   "airhead"
+  ],
+  "persona": "Airhead",
+  "bio": "An orc mercenary from the river towns; wants a roof and a meal.",
+  "workSkills": [
+   "Tailoring",
+   "Negotiation",
+   "Cooking"
+  ],
+  "body": "bear",
+  "heightCm": 199,
+  "job": "Tailoring",
+  "main": "Tailoring"
+ },
+ "inspirations": [
+  {
+   "id": "ranged-unorthodox",
+   "name": "movement",
+   "line": "He fires his disc launcher backwards over his shoulder without looking, steel discs streaking away, smirking with his eyes on the viewer"
+  },
+  {
+   "id": "two-handed-graceful",
+   "name": "movement",
+   "line": "He soars lightly over the water, sweeping his moon glaive beneath him, long black hair streaming, cool proud eyes on the viewer"
+  },
+  {
+   "id": "dark",
+   "name": "attitude",
+   "line": "He dangles three smoky curse dolls on glowing green threads like dancing puppets, smirking crookedly, his face turned to the viewer, eyes on the viewer"
+  }
+ ]
+}

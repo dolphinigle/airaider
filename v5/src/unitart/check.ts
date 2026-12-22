@@ -1,6 +1,6 @@
 // D-1214 (docs/design/unit-redraw.md section 4 step 3): the spec check, a port of E-0354's spec-check.mjs for one spec with structured
 // errors ({slot, msg}: a pose slot, 'face-<mood>', or 'field'), and E-0429 check.py's fallbacks (no re-roll): a failing pose slot takes
-// its first dealt idea's line with the carried noun put in, the wind-up and a face the template's own lines (prompt-final's WINDUP,
+// its first dealt idea's line with the carried noun put in, the splash a plain standing line, the wind-up and a face the template's own lines (prompt-final's WINDUP,
 // DEFAULT_FACES). Field errors (face, body, gear, clothes) are recorded, not fixed.
 
 import type { ArtSpec, PoseAB } from './build';
@@ -57,7 +57,6 @@ export function specCheck(sp: ArtSpec): SpecCheck {
     if (hi) err(k, `${k}: raised or shouldered in a narrow box: "${hi[0]}"`);
     if (!FEET.test(v + ' ' + (k === 'rest' ? `${p.rest.a} ${p.rest.b}` : k === 'work' ? `${p.work.a} ${p.work.b}` : ''))) err(k, `${k}: no feet or stance named`);
   }
-  if (!FEET.test(p.splash ?? '') && !sp.posture) warnings.push('splash: no feet or stance named');
   // a tongue out in one line at most: the first (pose slots in order, then the faces) stays, each later one fails
   const tongues = [...SLOTS.filter(k => /\btongue\b/i.test(slotText(sp, k))), ...MOODS.filter(m => /\btongue\b/i.test(sp.faces?.[m] ?? '')).map(m => `face-${m}`)];
   for (const k of tongues.slice(1)) err(k, `tongue in ${tongues.length} lines (max one pose)`);
@@ -137,7 +136,10 @@ export function checkSpec(spec: ArtSpec, deal: Deal): { spec: ArtSpec; check: Ch
     if (s === 'windup') delete sp.poses.windup;
     else if (s.startsWith('face-')) delete (sp.faces as Record<string, string>)[s.slice(5)];
     else if (s === 'work') sp.poses.work = { trade: sp.poses.work.trade, ...(fallbackLine('work', deal, sp._kit) as PoseAB) };
-    else (sp.poses as Record<string, unknown>)[s] = fallbackLine(s, deal, sp._kit);
+    else if (s === 'splash') { // its ideas are other people's pictures (point 2034): a plain line of its own
+      const [he, his] = sp.gender === 'woman' ? ['she', 'her'] : ['he', 'his'];
+      sp.poses.splash = `${he} stands tall${sp._kit[0] ? ` with the ${sp._kit[0]}` : ''}, ${sp.expression || 'calm and sure'}, ${his} face and eyes on the viewer`;
+    } else (sp.poses as Record<string, unknown>)[s] = fallbackLine(s, deal, sp._kit);
   }
   const drawn = fell.length ? tidy(sp) : sp;
   let after = fell.length ? specCheck(drawn).errors : first.errors;

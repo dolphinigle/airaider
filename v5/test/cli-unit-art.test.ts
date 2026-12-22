@@ -185,10 +185,11 @@ describe('D-1215: cli regen and art new|old', () => {
     // D-1103 point 1081: the trade's tool kit and gear, the undyed colours, a restraint weight; the thrall look in the writer
     expect(d.kit).toBe('tool');
     expect(d.restraint).toMatch(/^(none|light|middle|heavy)$/);
-    expect(d.suggest.colours.map(c => c.name)).toContain('sackcloth');
+    expect(['rags', 'worn-out']).toContain(d.worn);
+    if (d.worn === 'rags') expect(d.suggest.colours.map(c => c.name)).toContain('sackcloth'); // point 1746: worn-out clothes keep the table's colours, faded
     expect(w.user).toMatch(/^Design the art of this thrall\./m);
     expect(w.user).toMatch(/^A thrall: a captive kept to work/m);
-    expect(w.user).toMatch(/^Restraints, (none|light|middle|heavy)/m);
+    expect(w.user).toMatch(/^Restraints: (none|light|middle|heavy)/m);
     expect(w.user).not.toMatch(/^clothes \(the outfit, top to boots\):/m);
     expect(w.user).not.toMatch(/\bmerc\b(?!'s|s\b)/);
     const cap = newMerc(s, { rng: seedRng(98), id: 'cap902', captive: true }); s.roster.pens.push(cap);

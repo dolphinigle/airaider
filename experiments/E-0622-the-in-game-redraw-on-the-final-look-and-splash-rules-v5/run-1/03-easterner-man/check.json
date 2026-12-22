@@ -1,0 +1,21 @@
+{
+ "errors_first": [
+  {
+   "slot": "windup",
+   "msg": "windup: no feet or stance named"
+  }
+ ],
+ "by_slot": {
+  "windup": [
+   "windup: no feet or stance named"
+  ]
+ },
+ "fallback": [],
+ "errors_after": [
+  {
+   "slot": "windup",
+   "msg": "windup: no feet or stance named"
+  }
+ ],
+ "warnings": []
+}

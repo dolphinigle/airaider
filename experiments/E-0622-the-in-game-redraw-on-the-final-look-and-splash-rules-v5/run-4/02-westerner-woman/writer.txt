@@ -1,0 +1,141 @@
+You design how a character in a fantasy mercenary game looks and poses in its art. You answer with JSON only.
+
+Design the art of this mercenary. The game already decided who they are. You decide how they look and pose, by their traits, archetypes, lore and fighting.
+For look and colours: pick a suggestion by its number, or write your own text when your own fits this merc better. For clothes and gear: say one suggestion in fewer words, or write your own. For each sprite pose: build it on one of its ideas (say which number in "from") and adapt the words to this merc, or write your own ("from": "own").
+
+THE MERC
+Name: Eurydike Saleius. A westerner human woman, once a scientist.
+Traits: Brave, Temperate, Fickle, Tall, Slender.
+Archetypes: berserker (persona "Berserker").
+Lore: A western human scientist from the north road; is looking for steady pay.
+Fights with: no combat skill: she fights with her Smithing skill and its tool.
+Work skills: Smithing, Physical labor, Negotiation, Intimidation.
+Main skill: Smithing. The art centres on it: the look, the gear and the splash show it first.
+
+DEALT BY THE GAME (use as given)
+Body type for the art: slender (slim and graceful). Height: 171 cm.
+Work trade: Smithing (the work pose is this trade's job). She works at the Smithy or the Armory.
+People: the "face" field opens with one of "a European face" or "a Roman face", followed by a colon, and names the skin colour.
+
+SUGGESTIONS
+look (a character concept the art plays up: a short family label, a colon, one line about them):
+  1. tough survivor: A hard Roman border guard who survived the last siege and trusts only walls and bolts.
+  2. idol / diva: A glamorous European singer whose enchanted crystal goblets ring until enemies drop their swords.
+  3. berserker: A soft-spoken Roman gardener who hurls heavy axes and screams like a storm in battle.
+  4. gentle giant: A big, soft-voiced European almoner who carries a heavy relic chest and shelters anyone frightened.
+clothes (the outfit, top to boots):
+  1. a snow-grey thick leather hunter's armour set over the chest and belly with silver-blue studs in clusters of four, shaped to her slim bust and waist and buckled shut down the front with a row of narrow pine-black straps, a tall hard leather throat guard against bites, long fitted snow-grey sleeves under heavy pine-black forearm guards, a studded leather skirt split at both sides to mid-thigh over dark shorts, a pine-black belt, a snow-grey fur collar, close pine-black thigh-high boots, black shooting gloves and a low pine-black fur cap
+  2. a long black silk kimono robe patterned with jade-mist cranes, its orange-red lining showing at the wide sleeves and hem, worn loose off the shoulders over a firmly wrapped black under-bodice, held by a wide jade sash tied flat at the back, with a front opening to mid-thigh, white split-toe socks and black lacquered sandals; bare shoulders, nape and upper chest
+  3. a long loose oatmeal wool almoner's gown falling to the ankles with wide straight sleeves, a broad deep-forest-green wool cape collar spread over the shoulders to mid-chest, a deep forest hood lying back behind the neck, a thick candle-amber cord tied twice at the waist, and plain brown leather boots; only face and hands show
+  4. a snug knee-length badger-grey wool knit dress with bold cream stripes down the front and sleeves, a wide scooped neck and sleeves pushed to the elbows; a broad fresh-green hide belt with a carved bone buckle; thick dark grey knit leggings and cream fur-topped boots
+colours (choose three, main colour first; add your own "name #hex" where it fits better):
+  1. dark iron #3b3e42; 2. linen #efe4cc; 3. festival blue #2b9be8; 4. mouse brown #8f7a66; 5. candle amber #e09a3a; 6. wine #7d1f3a; 7. tomato #d9482f; 8. indigo #2b2470; 9. vine green #6f8f2f
+gear (the smithing tool she carries, since she has no weapon):
+  1. a long iron casting ladle of glowing bronze and a pair of clay cannon moulds bound with iron hoops
+  2. a heavy chain hammer, a length of thick iron chain and a tiny tin bird tucked in her belt
+  3. a matched pair of ringing forge hammers with gold-banded hafts
+  4. a flat grey whetstone, a slim finished kitchen knife with a plain wooden handle and a small roll of steel sewing needles
+appearance (adapt one for "face" and "skin": its skin colour, hair, eyes and face shape):
+  1. a European face, grown and elegant, very pale cool skin, long black hair falling loose beneath a sheer white veil, silver-violet eyes under heavy lashes, a long straight nose, high cheekbones, soft grey-rose lips | on the body: very pale skin on the throat and hands
+  2. a European face with very pale skin, a slim oval shape, deep-set eyes, a delicate high-bridged nose and soft pale lips; silvery grey eyes with long dark lashes; waist-long straight dark brown hair, parted in the centre and falling out of a deep hood | on the body: very pale skin
+  3. a European face with pale, cool-toned skin, a long oval shape, high smooth cheekbones, a narrow straight nose and thin soft lips; pale grey eyes with dark lashes under straight brows; dark brown hair in a long straight low tail, a few fine strands loose at the temples beneath a fur cap | on the body: smooth pale skin
+
+HOW TO WRITE THE LOOK
+- clothes: read after "She wears": the main garments in about 20 words, each named with one of your three colours, the plain colour beside it when its name is a thing ("honey yellow"). Name every garment that covers her bust and hips. Armour is closed: name the pieces over chest, belly, arms and legs. Clothes that cover the body say so: closed to the neck, long sleeves, falling to the ankles.
+- face: a grown woman's, skin, hair (its colour, length and cut), eyes, and one or two features that make it theirs.
+- details: one small thing, like an earring or a ring on a cord. A scar or a tattoo only when the traits or the lore name one.
+
+THE SPLASH AND FACES (one big painted picture of them and four portraits, drawn from your words alone)
+Pictures of other mercenaries, to show the range. Yours is a new one, about this person:
+  - She flings her long apron wide, sending three round little shadows bounding out into the evening, smiling softly with her eyes on the viewer.
+  - She flexes one strong arm for us to admire, her heavy pick over her shoulder, flushed and grinning wickedly with half-lidded eyes on the viewer.
+  - She pounces through the air with clawed hands spread, a glowing golden lioness leaping behind her, flushed and grinning at the viewer.
+- Start from the person: the twist, the temper, the build, what she carries. The twist is the line you wrote in "look". Ask what this one would be doing that nobody else would. It suits her main skill, smithing.
+- "kind": "movement" (a big movement nobody could hold for a minute, in a fight or at the trade), "attitude" (a held pose full of character: a stance, a look, something shown or offered) or "quiet" (at rest, or absorbed in something small). All three make good pictures: take the one that suits this person best. A big movement at work shows the trade itself at its showiest instant: hands, tool and the thing being made in one action.
+- "splash": one sentence, 12 to 22 words, starting "She": one instant, one action with her own kit, then the expression and where she looks. Plain words for the whole body; leave out feet, fingers and eyebrows. Nearly always she faces us, and the line ends so: "her face and eyes on the viewer".
+- "vignette": where it happens, 6 to 14 words: the hour, the weather if outdoors, and a plain place in common words, never a building by name, starting with At, In, On or Under. Here it is afternoon (outdoors: clear sky).
+- "faces": four expressions, 2 to 5 words each, in this person's own way: start from the twist and use the whole face (eyes, brows, mouth, blush, tilt of the head). Other people's, for the size: bright stare, quietly adding up / confident, winning, hungry grin / firm jaw, eyes like blades / eyes bulging at the price; or bored pout, one brow up / gloating grin, tongue tip out / sneering, freckled nose scrunched / smirk collapsed, eyes popping.
+
+SPRITE POSE IDEAS
+idle (battle stance, facing right):
+  1. on the toes, blades along the forearms: knees bent on the balls of the feet, the blades in reverse grip at the hips laid along the forearms, eyes narrowed to the right
+  2. weapon upright at the side: feet apart, the weapon held upright at the right side by the grip, the free hand loose at the hip, a level look to the right
+  3. tool in hand, the work held up: feet apart, the tool held at the hip in one hand, the trade's small object held at chest height in the other, eyes on the right
+windup (the moment before the attack):
+  1. coiled, weapon standing up by the shoulder: feet planted wide, knees bent, torso coiled away, both hands on the grip at the right hip, the weapon standing straight up beside the shoulder
+  2. weapon drawn across the body: side-on with the feet apart, the weapon drawn across the body to the opposite hip, edge out, ready to sweep backhand to the right, eyes right
+  3. tool raised, the work held out: feet apart, the tool raised beside the head in one fist, the trade's object held out before the chest in the other, eyes on the right
+attack (the signature attack to the right, in a box twice as wide):
+  1. brought down two-handed into the ground: stepping in from the left, the weapon brought down two-handed at full reach, a small burst where it strikes the ground, roaring
+  2. lash or rope cracked out level: feet set apart on the left, the whip, chain or rope flung out level to the right, a small burst where its end snaps
+  3. high lob dropping onto the far end: side-on, feet apart, the arm swung high to the right, a shot or throw just leaving the hand on a high angle
+hurt (hit by a blow from the right):
+  1. rocked back but laughing: rocked back onto one heel but laughing, chin up, the weapon held loose
+  2. forearm thrown up before the face: rocked onto one heel, a forearm up before the face, the weapon low, a hiss
+  3. a scandalized gasp, hand to the chest: knocked back onto the heels, a hand pressed to the chest, a scandalized gasp, the weapon held up
+victory (the win pose):
+  1. one-arm flex, booming laugh: feet wide, one arm curled in a biceps flex with the fist by the ear, the other hand on the planted weapon, a booming laugh
+  2. gloves pulled tight, a cruel smile: heels together, pulling one glove tight finger by finger at chest height, the weapon at the hip, eyes half-lidded, a sweet cruel smile
+  3. wiping the weapon clean: feet apart, wiping the weapon clean on a cloth at chest height, a cool sidelong look, a tiny hidden smile
+serious (a hard, held pose):
+  1. throwing weapons fanned in the fingers: side-on with the feet apart, three throwing weapons fanned between the fingers at chest height, the other hand forward, palm out, eyes narrowed right
+  2. weapon pointed down at the foe: feet apart, the weapon pointed down toward the right, the free hand behind the back, the smile gone, a cold stare
+  3. palm raised to halt, jaw set: feet apart, one hand raised palm-out at shoulder height toward the right, the weapon low in the other hand, jaw set
+leisure (their own off-duty moment, held):
+  1. admiring oneself in a hand mirror: Standing, one hip out, one small hand mirror held at face height, the other hand fixing a lock of hair, the weapon slung on the back.
+  2. plucking a daisy's petals: Standing, feet together, pulling the petals from one daisy one by one, lips moving, a fixed little smile, the weapon slung on the back.
+  3. reading one small book: Standing, ankles crossed, one small book held open in one hand at chest height, the weapon leaning upright against the shoulder, a faint absorbed smile.
+rest (an off-duty rest, two frames A and B):
+  1. chin in the hand, a big yawn: Sitting cross-legged, an elbow on the knee and the chin in the hand, the weapon leaning upright against the shoulder. A: a huge yawn / B: the mouth shut, eyes half-lidded
+  2. tearing into a roast leg: Sitting with one knee up, one roast leg of meat in one fist, the forearm on the knee, the weapon leaning upright against the shoulder. A: tearing off a big bite / B: chewing, a rumbling satisfied grin
+  3. dozing on the feet, arms folded: Standing, feet together and the arms folded, the weapon leaning upright against the shoulder, dozing like a sentry. A: the head nodding forward / B: snapping awake, blinking hard
+work (their trade, two frames A and B at the two ends of one motion):
+  1. hammering a bar on the anvil: Standing, feet apart over one small anvil, the tongs holding a glowing bar on it, the hammer in hand, the weapon slung on the back. A: the hammer drawn up to head height over the anvil / B: the hammer struck down on the glowing bar, sparks flying
+  2. quenching a glowing blade: Standing, feet apart over one small bucket of water, the tongs holding a glowing blade, the weapon slung on the back, a cool stare. A: the glowing blade held over the bucket / B: the blade plunged into the bucket, steam bursting up
+  3. sharpening a company blade: Standing, feet apart, one company blade held in one hand, a whetstone drawn along its edge in the other, the weapon slung on the back. A: the whetstone at the blade's heel / B: the whetstone drawn to the blade's tip
+
+HOW TO WRITE THE SPRITE POSES
+- Each sprite pose line shows one clear moment in 12 to 18 words. Show the stance, hands, expression and where her tool is.
+- The ideas say "the weapon" or "the focus" for whatever is carried: write her tool there, and leave out any part of an idea that does not fit it.
+- The sprites face right; blows come from the right. She is alone in every box; a companion (an animal or spirit that moves on its own) appears only if the gear names one.
+- Every sprite box except the attack is narrow, taller than wide: long weapons stand upright close to the body, and hands and weapons stay at head height or lower.
+- Name her tool and its place in every pose: in hand, at the hip, slung on the back, or leaning upright against the body. Her tool is both her weapon and her work tool.
+- The same outfit in every pose. Only hurt changes it, and the hurt line says what tears: tears on her sleeves, outer layer (coat, cloak, sash) and stockings or trouser legs below the knee; her top and skirt stay whole.
+- attack and windup are one pair: choose the attack first (the body on the left, the strike or shot reaching right, shown by the pose and the weapon alone: the game draws every spell and effect), then a windup in the same stance with the weapon or casting hand drawn back upright or across the body.
+- rest: sit, kneel, lean or stand in a compact pose. In a skirt, sit in seiza or fold legs to one side.
+- work: caught in the middle of the trade's real job in one of the buildings on the Work trade line, with the tool and the building's work props, drawn full size: e.g. smithing strikes a red-hot bar on an anvil, or plunges a finished blade into a water trough; athletics shovels sand from a heap or splits a log on a chopping stump. Every prop belongs to that building, so the work shows where it is done. Name each prop in line, a and b. A prop stands on the ground in front of or beside the body, or is held, inside the narrow box.
+- For rest and work, put the shared stance and gear in "line". In "a" and "b" give only the two visibly different ends of one motion, like cup at lips, then cup at knee.
+- leisure: one held moment from what they probably like, going by their lore and traits, with the count of what they hold ("one cup").
+- A grown adult, sexy and hot, still safe for work. The look and poses show off their body and their confidence. Props carry no readable writing. A tongue out in one pose at most.
+
+ANSWER with JSON in this shape. Replace each <...> with your answer. A pick is a bare number without quotes; your own text goes in quotes. Example values: "look": 3; "look": "brawler: one line about them"; "colours": [3, 7, "sea teal #2a8f88"]; "from": 2; "from": "own".
+{
+ "look": <number> or "<your own: a family label, a colon, one line about them, 8-15 words>",
+ "colours": [<first>, <second>, <third>]   (each a number or your own "name #hex"),
+ "clothes": "<one suggestion said shorter, or your own outfit, recoloured in those three by their names, 18-25 words>",
+ "cover": "armour" (closed armour over the chest and belly), "clothes" (closed, loose clothes) or "shown" (bare, open or fitted close),
+ "gear": "<one suggestion said shorter, or your own, read after She has, under 10 words>",
+ "carried": ["<the noun of her tool, e.g. pickaxe>"],
+ "attackSound": "<one word from this list, the nearest to what strikes in the attack pose: blade, knife, axe, blunt (a hammer, mace or staff), spear, fists, claws, bite (an animal companion), whip (a whip, chain or rope), slam (a shield or the whole body), bow, crossbow, gun, throw, flask (a thrown bottle or bomb), net, machine, spell, song>",
+ "hitSound": "<what a blow to their own chest meets: armour if a metal breastplate or mail covers it, else flesh>",
+ "name": "<the art label: race and fighting role in three or four words, e.g. Southerner brass stargazer; not the merc's own name>",
+ "face": "<the people, a colon, then as above, 12-25 words>",
+ "skin": "<the skin colour on the body, 2-8 words>",
+ "details": "<3-8 words>",
+ "kind": "movement" or "attitude" or "quiet",
+ "splash": "<one sentence, 12-22 words>",
+ "expression": "<the expression in the splash line, in the same words, 2-6 words>",
+ "vignette": "<the hour, the weather if outdoors, a plain place, 6-14 words>",
+ "faces": {"neutral": "<2-5 words>", "happy": "<2-5 words>", "serious": "<2-5 words>", "shocked": "<2-5 words>"},
+ "poses": {
+  "idle": {"from": <idea number> or "own", "line": "<your pose for this merc, adapted from the idea, 12-18 words>"},
+  "windup": {"from": <idea number> or "own", "line": "<your pose for this merc, adapted from the idea, 12-18 words>"},
+  "attack": {"from": <idea number> or "own", "line": "<your pose for this merc, adapted from the idea, 12-18 words>"},
+  "hurt": {"from": <idea number> or "own", "line": "<your pose for this merc, adapted from the idea, 12-18 words>"},
+  "victory": {"from": <idea number> or "own", "line": "<your pose for this merc, adapted from the idea, 12-18 words>"},
+  "serious": {"from": <idea number> or "own", "line": "<your pose for this merc, adapted from the idea, 12-18 words>"},
+  "leisure": {"from": <idea number> or "own", "line": "<your pose for this merc, adapted from the idea, 12-18 words>"},
+  "rest": {"from": <idea number> or "own", "line": "<your pose for this merc, adapted from the idea, 12-18 words>", "a": "<frame A, 3-10 words>", "b": "<frame B, 3-10 words>"},
+  "work": {"from": <idea number> or "own", "line": "<your pose for this merc, adapted from the idea, 12-18 words>", "a": "<frame A, 3-10 words>", "b": "<frame B, 3-10 words>"}
+ }
+}

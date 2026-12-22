@@ -1,0 +1,120 @@
+{
+ "errors_first": [
+  {
+   "slot": "splash",
+   "msg": "splash does not place the embroidery hoop"
+  },
+  {
+   "slot": "idle",
+   "msg": "idle does not place the embroidery hoop"
+  },
+  {
+   "slot": "windup",
+   "msg": "windup does not place the embroidery hoop"
+  },
+  {
+   "slot": "hurt",
+   "msg": "hurt does not place the embroidery hoop"
+  },
+  {
+   "slot": "victory",
+   "msg": "victory does not place the embroidery hoop"
+  },
+  {
+   "slot": "serious",
+   "msg": "serious does not place the embroidery hoop"
+  },
+  {
+   "slot": "leisure",
+   "msg": "leisure does not place the embroidery hoop"
+  },
+  {
+   "slot": "rest",
+   "msg": "rest does not place the embroidery hoop"
+  },
+  {
+   "slot": "work",
+   "msg": "work does not place the embroidery hoop"
+  },
+  {
+   "slot": "attack",
+   "msg": "attack does not place the embroidery hoop"
+  }
+ ],
+ "by_slot": {
+  "splash": [
+   "splash does not place the embroidery hoop"
+  ],
+  "idle": [
+   "idle does not place the embroidery hoop"
+  ],
+  "windup": [
+   "windup does not place the embroidery hoop"
+  ],
+  "hurt": [
+   "hurt does not place the embroidery hoop"
+  ],
+  "victory": [
+   "victory does not place the embroidery hoop"
+  ],
+  "serious": [
+   "serious does not place the embroidery hoop"
+  ],
+  "leisure": [
+   "leisure does not place the embroidery hoop"
+  ],
+  "rest": [
+   "rest does not place the embroidery hoop"
+  ],
+  "work": [
+   "work does not place the embroidery hoop"
+  ],
+  "attack": [
+   "attack does not place the embroidery hoop"
+  ]
+ },
+ "fallback": [],
+ "errors_after": [
+  {
+   "slot": "splash",
+   "msg": "splash does not place the embroidery hoop"
+  },
+  {
+   "slot": "idle",
+   "msg": "idle does not place the embroidery hoop"
+  },
+  {
+   "slot": "windup",
+   "msg": "windup does not place the embroidery hoop"
+  },
+  {
+   "slot": "hurt",
+   "msg": "hurt does not place the embroidery hoop"
+  },
+  {
+   "slot": "victory",
+   "msg": "victory does not place the embroidery hoop"
+  },
+  {
+   "slot": "serious",
+   "msg": "serious does not place the embroidery hoop"
+  },
+  {
+   "slot": "leisure",
+   "msg": "leisure does not place the embroidery hoop"
+  },
+  {
+   "slot": "rest",
+   "msg": "rest does not place the embroidery hoop"
+  },
+  {
+   "slot": "work",
+   "msg": "work does not place the embroidery hoop"
+  },
+  {
+   "slot": "attack",
+   "msg": "attack does not place the embroidery hoop"
+  }
+ ],
+ "warnings": []
+}

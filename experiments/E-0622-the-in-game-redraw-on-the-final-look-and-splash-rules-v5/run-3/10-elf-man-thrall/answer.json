@@ -1,0 +1,73 @@
+{
+ "look": "Shaman turned healer: a proud, cruel captive who still tends his fire",
+ "colours": [
+  9,
+  3,
+  5
+ ],
+ "clothes": "Long soot-black homespun tunic to the knees, stretched over his chest and belly, armholes torn wide to bare his arms, scraps of ash-grey fur at the collar, a rust-coloured cord belt, bare shins, ash-grey foot wraps.",
+ "cover": "clothes",
+ "restraints": "A rough dark iron chain loops round each shoulder and through each armpit to a ring between his shoulder blades, a riveted iron collar with smooth front, a rough iron cuff on each wrist.",
+ "gear": "He has a long iron blowpipe, its end holding a glowing bubble of molten fire.",
+ "carried": [
+  "blowpipe"
+ ],
+ "attackSound": "spell",
+ "hitSound": "flesh",
+ "name": "Elf thrall fire-mage",
+ "face": "Handsome mature elf, pointed ears, hollow cheeks, high-bridged nose, sharp clean-shaven jaw, fine lines at the eyes; piercing blue eyes under dark grey brows; steel-grey hair short, parted at the side.",
+ "skin": "fair skin",
+ "details": "Small iron ring on a cord at throat",
+ "kind": "attitude",
+ "splash": "He stands on a crate, blowpipe raised, glowing fire bubble at its tip, grinning cruelly as he sends it, his face turned to the viewer, eyes on the viewer.",
+ "expression": "cruel grin, eyes on the viewer",
+ "vignette": "At late afternoon, in a dusty arena yard, under a bright sky.",
+ "faces": {
+  "neutral": "cool, half-lidded, lips closed",
+  "happy": "thin cruel smile, eyes crinkled",
+  "serious": "brows drawn, jaw tight",
+  "shocked": "eyes narrowed, lips parting"
+ },
+ "poses": {
+  "idle": {
+   "from": 2,
+   "line": "Feet apart, blowpipe held upright at his right side by its grip, free hand loose at the hip, fire bubble glowing, a level cruel look right."
+  },
+  "windup": {
+   "from": 1,
+   "line": "Feet planted wide, knees bent, torso coiled away, both hands on the blowpipe at the right hip, pipe standing upright beside the shoulder, fire glowing."
+  },
+  "attack": {
+   "from": 3,
+   "line": "Long lunge right, back leg straight, blowpipe thrust out level at full reach, a burst of fire at its tip, eyes hard."
+  },
+  "hurt": {
+   "from": 2,
+   "line": "Rocked onto one heel, a forearm up before the face, blowpipe low, fire guttering, a hiss through the teeth."
+  },
+  "victory": {
+   "from": 2,
+   "line": "Heels together, pulling one black glove tight finger by finger, blowpipe at the hip with fire glowing, a sweet cruel smile."
+  },
+  "serious": {
+   "from": 3,
+   "line": "Feet apart, blowpipe pointed down toward the right, free hand behind his back, fire glowing low, the smile gone, a cold stare."
+  },
+  "leisure": {
+   "from": 2,
+   "line": "Standing, feet together, one flower held under the nose in one hand, eyes closed, a soft smile, blowpipe leaning upright against the shoulder."
+  },
+  "rest": {
+   "from": 1,
+   "line": "Sitting cross-legged, an elbow on the knee and chin in the hand, blowpipe leaning upright against the shoulder, fire glowing low.",
+   "a": "huge yawn, mouth wide open",
+   "b": "mouth shut, eyes half-lidded"
+  },
+  "work": {
+   "from": 2,
+   "line": "Standing at a forge-side anvil, a hot iron bar held in tongs before the chest, blowpipe leaning against the anvil, sparks flying.",
+   "a": "tongs raised, bar held high",
+   "b": "bar struck down onto the anvil"
+  }
+ }
+}

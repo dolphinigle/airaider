@@ -1,0 +1,72 @@
+{
+ "look": "\"Two-faced tailor: a proud dragonkin who smiles for every customer and stitches his own story.\"",
+ "colours": [
+  8,
+  4,
+  2
+ ],
+ "clothes": "A long ember brocade coat closed to the neck with collar gold buttons, long sleeves, falling to the ankles; cocoa black trousers, scuffed boots.",
+ "cover": "clothes",
+ "gear": "a giant bronze tailor's shears, shoulder-high, red cloth grip",
+ "carried": [
+  "tailor's shears"
+ ],
+ "attackSound": "blade",
+ "hitSound": "flesh",
+ "name": "Dragonkin tailor shearsman",
+ "face": "A strong, square-jawed adult dragon face, matt red-bronze scales, sand-coloured muzzle; thick horns curving forward like cheek guards; smooth crown; sharp clear blue eyes.",
+ "skin": "red-bronze scales, sand-coloured belly, heavy tail",
+ "details": "a gold thimble on a braided cord",
+ "kind": "movement",
+ "splash": "He slashes giant shears through a hanging brocade bolt, smug smile, face turned to the viewer, eyes on the viewer.",
+ "expression": "smug smile, eyes on the viewer",
+ "vignette": "At night, in falling snow, on a cobbled border-village square.",
+ "faces": {
+  "neutral": "sweet, guileless eyes",
+  "happy": "wide, honest-looking grin",
+  "serious": "one brow lifting, smile thinned",
+  "shocked": "brows high, mouth pursed"
+ },
+ "poses": {
+  "idle": {
+   "from": 1,
+   "line": "Hip cocked, free hand on hip, shears upright in the other, knowing smile to the right."
+  },
+  "windup": {
+   "from": 1,
+   "line": "Side-on, feet apart, shears drawn across the body to his opposite hip, points out, eyes right."
+  },
+  "attack": {
+   "from": 1,
+   "line": "Forward step, shears swept up from hip to head height, a rising cut to the right."
+  },
+  "hurt": {
+   "from": 1,
+   "line": "Rocked on heels, coat bursting open over chest, hand to chest, shears up, a scandalized gasp."
+  },
+  "victory": {
+   "from": 2,
+   "line": "Feet apart, coin flicked up from thumb, eyes following it, shears under one arm, sly grin."
+  },
+  "serious": {
+   "from": 2,
+   "line": "Feet apart, shears planted point-down, both hands stacked on the handles, chin down, hard glare to the right."
+  },
+  "leisure": {
+   "from": "own",
+   "line": "Ankles crossed, one silk scrap held to the light, shears slung on back, vain little smile."
+  },
+  "rest": {
+   "from": 1,
+   "line": "Sitting cross-legged, a small cup held in both hands, shears leaning upright against his shoulder.",
+   "a": "cup at lips, eyes closed in a sip",
+   "b": "cup lowered to knee, contented sigh"
+  },
+  "work": {
+   "from": "own",
+   "line": "Standing, feet apart, shears in hand, a cutting table and dress form beside him, cutting brocade.",
+   "a": "shears opened wide over the brocade on the table",
+   "b": "shears snapped shut, the cloth parted"
+  }
+ }
+}

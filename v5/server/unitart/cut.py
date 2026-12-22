@@ -4,7 +4,7 @@ figure, the ruler and the Haiku idle read, the canvas) and sep3.py (masks, bands
 
   python3 cut.py <rundir> <heightCm> [--no-ai] [--no-fx] [--hint <text>] [--part all|splash|sheet]
 
-Reads <rundir>/splash.png (the splash and four faces; 1024x1024, native portrait alpha since point 1787) and <rundir>/sheet.png (the 14 frames, 1280x1008, drawn on t-v76.png).
+Reads <rundir>/splash.png (the splash and four faces; 1024x1024, the faces on flat magenta since point 1997, on their own alpha before) and <rundir>/sheet.png (the 14 frames, 1280x1008, drawn on t-v76.png).
 Writes into <rundir>: u-splash.webp, u-face{,-happy,-serious,-shocked}.webp (256x256), u-<frame>.webp (640x512, the attack 1280x512;
 2.2773 px a cm, the lowest figure row on y 501; a part with nothing drawn gets a blank file and a flag), idle-ruler.jpg, u.fx.json
 and u-overlay.jpg (tools/fx-read.py's checks and writer), report.json.
@@ -159,8 +159,24 @@ def splash_gaps(im, rundir, mode=None):
     return res
 
 
+def face_key(rgb):
+    """The sprite sheet's magenta key on the face column, then what a close-up needs beyond it (E-0619 facekey.py): dark violet hair and cloth
+    the key thinned deep inside the figure get their drawn colour back, and pale breath over the magenta becomes white, as clear as it was."""
+    sys.path.insert(0, HERE); from magenta_key import key_sheet; from scipy import ndimage
+    f, info = key_sheet(rgb); c = rgb.astype(int); al = f[..., 3]
+    own = (al > 10) & (al < 250) & (ndimage.distance_transform_edt(al > 10) > 5) & (np.abs(c - np.array(info['K']).astype(int)).sum(2) > 150)
+    f[own, :3] = rgb[own]; f[own, 3] = 255
+    pale = (f[..., 3] > 0) & (c[..., 0] > 225) & (c[..., 2] > 225) & (c[..., 1] > 25) & (c[..., 1] < 215)
+    lab, n = ndimage.label(ndimage.binary_dilation(pale, iterations=2)); clear = ndimage.binary_dilation(f[..., 3] == 0, iterations=3); puffs = 0
+    for i in range(1, n + 1):
+        m = (lab == i) & pale
+        if m.sum() >= 40 and (m & clear).any(): f[m, :3] = 255; f[m, 3] = c[m][:, 1].clip(0, 255); puffs += 1
+    return f, {**info, 'own_px': int(own.sum()), 'puffs': puffs}
+
+
 def splash_full(im, rundir):
-    """Points 1599, 1787: save the complete painted panel as RGB. Preserve native-alpha portraits, key older opaque strips."""
+    """Points 1599, 1997: save the complete painted panel as RGB. The faces are drawn on flat magenta and keyed; a picture drawn with its own
+    alpha (points 1787 to 1997) keeps it."""
     H, W = im.shape[:2]; cy = masks(im)[0]; want = 0.75 * W
     # a thin band: a blue sky is cyan too, over many columns; nor does a sky at the image's rim mean a drawn border, so none is looked for
     vb = [b for b in bands(np.where(cy.mean(0) > 0.8)[0]) if 0.6 * W < b[0] < 0.9 * W and b[1] - b[0] < 0.015 * W]
@@ -172,9 +188,7 @@ def splash_full(im, rundir):
     res['splash'] = {'full': True, 'pass': True, 'box_w_h': [int(art.shape[1]), int(art.shape[0])]}
     Image.fromarray(art, 'RGB').save(os.path.join(rundir, 'u-splash.webp'), 'WEBP', quality=95, method=6)
     col = im[:, min(W - 1, v1 + 3):]
-    if col[..., 3].min() == 255:
-        sys.path.insert(0, HERE); from magenta_key import key_sheet
-        col, res['key'] = key_sheet(col[..., :3])
+    if col[..., 3].min() == 255: col, res['key'] = face_key(col[..., :3])
     # D-1103 points 1767, 1781: the faces fill their squares, a thin cyan line between one and the next: cut at those lines (a picture drawn before has none: gaps).
     # Only the lines go, never a face's own light blue (eyes, hair); a line the model left out is the thinnest row near its quarter
     cyan = cy[:, min(W - 1, v1 + 3):]; a = col[..., 3] > 40; h = H / 4
@@ -385,6 +399,7 @@ def splash_flags(splash):
     if not splash['splash'].get('pass') and not splash['splash'].get('missing'): flags.append('The splash touches its edge or the line')
     badf = [k.replace('face-', '') if k != 'face' else 'neutral' for k, v in splash['faces'].items() if not v.get('pass') and not v.get('missing')]
     if badf: flags.append('Some faces touch an edge: ' + ', '.join(badf))
+    if splash.get('key', {}).get('bgShare', 1) < .05: flags.append('Some faces keep a painted background (it was not drawn in the key colour)')
     sb = {k: v for k, v in splash['border_cyan_pct'].items() if v > BORDER_PCT
           and splash.get('delivery') != OPAQUE_PANEL}
     if sb: flags.append('A cyan line runs along an outer edge of the splash: ' + ', '.join(f'{k} {v}%' for k, v in sb.items()))

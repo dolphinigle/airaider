@@ -1,0 +1,72 @@
+{
+ "look": "\"paper tiger: a round, scarred runaway who roars like a storm, hiding fear\"",
+ "colours": [
+  9,
+  8,
+  7
+ ],
+ "clothes": "a floor-length indigo robe, nothing over his bare chest but open lapels edged in flame-yellow, a pale ash sash, slim indigo trousers and boots",
+ "cover": "shown",
+ "gear": "a brass rod of lightning spitting lemon sparks",
+ "carried": [
+  "rod"
+ ],
+ "attackSound": "spell",
+ "hitSound": "flesh",
+ "name": "Easterner lightning mage",
+ "face": "a Japanese face: fair skin, round cheeks, a short snub nose, narrowed brown eyes under heavy brows, black hair cut close with a fringe",
+ "skin": "fair, warm-toned skin",
+ "details": "pale scar cuts his left brow",
+ "kind": "attitude",
+ "splash": "He jabs a crackling rod at the viewer, snarling and puffed up, his face turned to the viewer, eyes on the viewer.",
+ "expression": "snarling and puffed up",
+ "vignette": "At sunset under a clear sky, on a bare hilltop of grey ash",
+ "faces": {
+  "neutral": "chin up, scowling",
+  "happy": "smug, puffed-up grin",
+  "serious": "jaw clenched, eyes narrowed",
+  "shocked": "eyes wide, bolting for cover"
+ },
+ "poses": {
+  "idle": {
+   "from": 2,
+   "line": "feet apart, lightning rod upright at his right side, free hand on his round hip, scowling right"
+  },
+  "windup": {
+   "from": 1,
+   "line": "rod in one hand, other palm drawn back by his ear, lightning crackling over it, eyes narrowed right"
+  },
+  "attack": {
+   "from": 3,
+   "line": "body on the left, feet apart, rod thrust out right, a short lightning burst spitting from its tip"
+  },
+  "hurt": {
+   "from": 1,
+   "line": "stumbling back on one heel, rod clutched, sash cords snapping, robe sleeves and trouser legs tearing, a yelp"
+  },
+  "victory": {
+   "from": 3,
+   "line": "feet apart, coin flicked up from his thumb, eyes following it, rod under his arm, smug grin"
+  },
+  "serious": {
+   "from": 3,
+   "line": "feet apart, lightning rod planted point-down, both hands stacked on top, chin down, hard glare right"
+  },
+  "leisure": {
+   "from": 2,
+   "line": "one small book held open at chest height, ankles crossed, rod leaning against his shoulder, faint smile"
+  },
+  "rest": {
+   "from": 2,
+   "line": "Sitting with knees drawn up, arms around them, chin on knees, lightning rod leaning upright against his shoulder",
+   "a": "eyes half-lidded, blinking slowly",
+   "b": "head nodded onto his knees"
+  },
+  "work": {
+   "from": 2,
+   "line": "Standing, feet together, relic in one hand, dusting it with a soft brush, lightning rod against shoulder",
+   "a": "brush set on the relic",
+   "b": "brush swept off the relic, dust drifting"
+  }
+ }
+}

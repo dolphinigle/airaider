@@ -1,0 +1,72 @@
+{
+ "look": "airhead: A lazy orc tailor who dozes over his needle for a roof and meal.",
+ "colours": [
+  8,
+  1,
+  2
+ ],
+ "clothes": "a short herb-green knitted shawl open over his bare chest and belly, a knee-length paprika linen hip wrap tied with an antique gold cord, sandals",
+ "cover": "bare chest and belly, open over the herb-green shawl",
+ "gear": "a wooden embroidery hoop with a half-stitched silver crane",
+ "carried": [
+  "embroidery hoop"
+ ],
+ "attackSound": "throw",
+ "hitSound": "flesh",
+ "name": "Orc tailor hoop-thrower",
+ "face": "A broad sleepy orc face, short dark brown hair, full dark beard, heavy-lidded hazel eyes, a wide nose, short tusks half hidden in the beard.",
+ "skin": "olive-green skin",
+ "details": "a bone thimble on a cord",
+ "kind": "movement",
+ "splash": "He whips a silk thread taut off his hoop, needle flashing, sleepy grin, face turned to the viewer, eyes on the viewer.",
+ "expression": "sleepy grin",
+ "vignette": "In the early evening on a still riverbank, under a pale sky.",
+ "faces": {
+  "neutral": "sleepy, come-along half-smile",
+  "happy": "head-back, carefree laugh",
+  "serious": "heavy-lidded, chin-out stare",
+  "shocked": "raised brows, startled blink"
+ },
+ "poses": {
+  "idle": {
+   "from": 1,
+   "line": "Feet apart, hoop gripped at his hip, a bun at chest height, sleepy eyes on the right."
+  },
+  "windup": {
+   "from": 1,
+   "line": "Side-on, front foot forward, hoop drawn back beside his ear, elbow up, free arm pointed right, eyes narrowed."
+  },
+  "attack": {
+   "from": 3,
+   "line": "Whipping sidearm throw to the right off the front foot, the hoop just leaving his hand, spinning, a lazy grin."
+  },
+  "hurt": {
+   "from": 2,
+   "line": "Knocked back on one heel, hoop hugged close, wrap cord snapping, shawl straps tearing, wincing, a yelp."
+  },
+  "victory": {
+   "from": 1,
+   "line": "Feet apart, a coin flicked up from his thumb, eyes following it, hoop under his arm, a sly grin."
+  },
+  "serious": {
+   "from": 3,
+   "line": "Feet apart, arms folded, hoop slung on his back, chin down, a cold stare right."
+  },
+  "leisure": {
+   "from": 2,
+   "line": "Standing, feet apart, one tankard raised in a toast, foam slopping, hoop slung on his back."
+  },
+  "rest": {
+   "from": 1,
+   "line": "Sitting, legs folded to one side, one round bun held in both hands, hoop leaning against his shoulder.",
+   "a": "a big happy bite into the bun",
+   "b": "cheeks full, chewing, eyes closed in bliss"
+  },
+  "work": {
+   "from": 2,
+   "line": "At the cutting table, feet apart, coat panel on his forearm, hoop slung on his back, sewing.",
+   "a": "needle pushed through the button",
+   "b": "thread drawn out at arm's length from the coat"
+  }
+ }
+}

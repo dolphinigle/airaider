@@ -1,0 +1,123 @@
+{
+ "errors_first": [
+  {
+   "slot": "windup",
+   "msg": "windup: raised or shouldered in a narrow box: \"held high\""
+  },
+  {
+   "slot": "splash",
+   "msg": "splash does not place the water bucket"
+  },
+  {
+   "slot": "idle",
+   "msg": "idle does not place the water bucket"
+  },
+  {
+   "slot": "windup",
+   "msg": "windup does not place the water bucket"
+  },
+  {
+   "slot": "hurt",
+   "msg": "hurt does not place the water bucket"
+  },
+  {
+   "slot": "victory",
+   "msg": "victory does not place the water bucket"
+  },
+  {
+   "slot": "serious",
+   "msg": "serious does not place the water bucket"
+  },
+  {
+   "slot": "leisure",
+   "msg": "leisure does not place the water bucket"
+  },
+  {
+   "slot": "rest",
+   "msg": "rest does not place the water bucket"
+  },
+  {
+   "slot": "work",
+   "msg": "work does not place the water bucket"
+  },
+  {
+   "slot": "attack",
+   "msg": "attack does not place the water bucket"
+  }
+ ],
+ "by_slot": {
+  "windup": [
+   "windup: raised or shouldered in a narrow box: \"held high\"",
+   "windup does not place the water bucket"
+  ],
+  "splash": [
+   "splash does not place the water bucket"
+  ],
+  "idle": [
+   "idle does not place the water bucket"
+  ],
+  "hurt": [
+   "hurt does not place the water bucket"
+  ],
+  "victory": [
+   "victory does not place the water bucket"
+  ],
+  "serious": [
+   "serious does not place the water bucket"
+  ],
+  "leisure": [
+   "leisure does not place the water bucket"
+  ],
+  "rest": [
+   "rest does not place the water bucket"
+  ],
+  "work": [
+   "work does not place the water bucket"
+  ],
+  "attack": [
+   "attack does not place the water bucket"
+  ]
+ },
+ "fallback": [
+  "windup"
+ ],
+ "errors_after": [
+  {
+   "slot": "splash",
+   "msg": "splash does not place the water bucket"
+  },
+  {
+   "slot": "idle",
+   "msg": "idle does not place the water bucket"
+  },
+  {
+   "slot": "hurt",
+   "msg": "hurt does not place the water bucket"
+  },
+  {
+   "slot": "victory",
+   "msg": "victory does not place the water bucket"
+  },
+  {
+   "slot": "serious",
+   "msg": "serious does not place the water bucket"
+  },
+  {
+   "slot": "leisure",
+   "msg": "leisure does not place the water bucket"
+  },
+  {
+   "slot": "rest",
+   "msg": "rest does not place the water bucket"
+  },
+  {
+   "slot": "work",
+   "msg": "work does not place the water bucket"
+  },
+  {
+   "slot": "attack",
+   "msg": "attack does not place the water bucket"
+  }
+ ],
+ "warnings": []
+}

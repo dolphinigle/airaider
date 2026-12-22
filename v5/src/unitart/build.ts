@@ -7,7 +7,8 @@ import type { Deal } from './deal';
 import type { ArtInput } from './input';
 import { artRace } from './input';
 import { soundNote, type SoundNote } from './sound';
-import { tidy } from './tidy';
+import { lowerFirst, tidy } from './tidy';
+import { BODY_LOOK, elfEars } from './prompts';
 import { MOODS, SHEET_SLOTS, SLOTS } from './write';
 
 export type Mood = (typeof MOODS)[number];
@@ -28,6 +29,10 @@ export type ArtSpec = {
     rest: PoseAB; work: PoseAB & { trade: string };
   };
   _kit: string[];
+  _cover?: 'clothes' | 'armour'; // D-1103 points 1988, 2034: what closes over the chest and belly (none: shown); the splash says the build under it
+  _restraints?: string;          // a thrall's: the end of its clothes line, which the splash prompt says on its own
+  _lean?: true;                  // written since point 2034: the outfit names its own colours, so the splash prompt says no colour line of its own
+  _own?: ('clothes' | 'colours' | 'personality')[]; // the lines the player wrote: clothes stand as typed, the other two the splash prompt says only then
   _sound?: SoundNote; // D-1103 point 1990: what its fight sounds like, for the sprites drawn from it
 };
 export type Source = number | 'own' | 'missing';
@@ -41,12 +46,13 @@ export function pick<T>(v: unknown, opts: readonly T[]): [T | string, Source] {
     const i = Math.trunc(Number(v));
     if (i >= 1 && i <= opts.length) return [opts[i - 1]!, i];
   }
-  if (typeof v === 'string' && v.trim()) return [v.trim(), 'own'];
+  if (str(v)) return [str(v), 'own'];
   return [opts[0]!, 'missing'];
 }
 
 const ideaNo = (fr: unknown): number | 'own' => (isNum(fr) || isDigits(fr) ? Math.trunc(Number(fr)) : 'own');
-const str = (v: unknown): string => (typeof v === 'string' ? v.trim() : '');
+/** A text field, without the quotes a cheap writer sometimes leaves round the whole of it. */
+const str = (v: unknown): string => (typeof v === 'string' ? v.trim().replace(/^"([^"]*)"$/, '$1').trim() : '');
 const obj = (v: unknown): Record<string, unknown> => (v && typeof v === 'object' && !Array.isArray(v) ? v as Record<string, unknown> : typeof v === 'string' ? { line: v, from: 'own' } : {});
 
 /** The answer's pose lines for the given slots (each its idea's name or 'own' in `sources`). */
@@ -92,8 +98,19 @@ export function build(m: ArtInput, d: Deal, a: Record<string, unknown>): { look:
     }
   }
   const twist = look.split(/:(.*)/s)[1]?.trim() ?? look.trim();
-  const clothes = cv as string; // D-1103 point 1093: a player's generated look carries no bulge phrase (the table's art keeps its own)
+  // point 2034: a thrall's restraints are written on their own and close the clothes line, so the sprites wear them too
+  const res = m.thrall && d.restraint !== 'none' ? str(a.restraints).replace(/[.;\s]+$/, '').replace(/^none$/i, '').replace(/^[A-Z](?=[a-z ])/, c => c.toLowerCase()) : '';
+  const after = (v: string) => lowerFirst(v.replace(/^(?:he|she) (?:wears|has|carries|holds) /i, '').replace(/ ?\(?#[0-9a-f]{6}\)?/gi, '')); // read after "He wears", "He has"
+  const worn = after(cv as string);
+  const clothes = res ? `${worn.replace(/[.;,\s]+$/, '')}, ${res}` : worn; // D-1103 point 1093: a player's generated look carries no bulge phrase (the table's art keeps its own)
   const poses = posesOf(m, d, a.poses, SLOTS, sources);
+  // the splash's kind (points 1966, 1983): only a big movement opens as an action shot
+  if (str(a.splash)) poses.splash = str(a.splash); // its own field since point 2034, beside the sprites' poses
+  const splash = (poses.splash as string).replace(/^dynamic action shot[:,]?\s*/i, '').replace(/^(?:He|She)\b/, x => x.toLowerCase());
+  poses.splash = a.kind === 'movement' && splash ? `Dynamic action shot: ${splash}` : splash;
+  // the build: E-0564's words for the dealt body type, then the writer's colour of the skin, fur or scales on it
+  const build = BODY_LOOK[m.gender === 'woman' ? 'woman' : 'man'][m.body], tone0 = str(a.skin).replace(/[.;\s]+$/, ''), tone = tone0 && !m.fur && !/\bskin\b/i.test(tone0) ? `${tone0} skin` : tone0, ears = artRace(m.race) === 'elf' ? elfEars : (x: string) => x;
+  const cover = (['armour', 'clothes'] as const).find(x => str(a.cover).toLowerCase().startsWith(x));
   const F = obj(a.faces), faces: Partial<Record<Mood, string>> = {};
   for (const mood of MOODS) {
     const f = obj(F[mood]), fr = ideaNo(f.from), opts = d.poses[`face-${mood}`] ?? [];
@@ -106,16 +123,16 @@ export function build(m: ArtInput, d: Deal, a: Record<string, unknown>): { look:
     _sheet: { body: m.body, bulge: 'none', body_hair: 'no', look_family: look },
     name: str(a.name), race: artRace(m.race), gender: m.gender, skill: (m.battle.length ? m.styles[0] : undefined) ?? m.job,
     furry: m.fur === 'furry' ? true : m.fur === 'scales' ? 'scales' : false,
-    body: str(a.body), face: str(a.face), details: str(a.details), clothes, gear: gv as string,
+    body: build && !str(a.body) ? build + (tone ? `, ${tone}` : '') : str(a.body), face: ears(str(a.face)), details: ears(str(a.details)), clothes, gear: after(gv as string),
     colors: colours.map(c => [c.name, c.hex] as [string, string]), ...(m.thrall ? { thrall: true as const } : {}), persona: m.persona,
-    personality: m.personality.map(t => t.toLowerCase()).join(', ') + '; ' + twist, expression: str(a.expression),
+    personality: m.personality.map(t => t.toLowerCase()).join(', ') + '; ' + twist, expression: str(a.expression).split(/,\s*/).filter(x => !/\bviewer\b/i.test(x)).join(', '),
     height_cm: m.heightCm, ...(posture ? { posture } : {}), ...(str(a.vignette) ? { vignette: str(a.vignette) } : {}),
-    faces, poses: poses as ArtSpec['poses'], _kit: carried,
+    faces, poses: poses as ArtSpec['poses'], _kit: carried, ...(cover ? { _cover: cover } : {}), ...(res ? { _restraints: res } : {}), _lean: true,
   });
   const sound = soundNote(a, spec); if (sound) spec._sound = sound;
   const lookOut: UnitLook = {
     seed: typeof d.seed === 'number' ? d.seed : 0,
-    look: { look, clothes: cv as string, gear: gv as string, colours },
+    look: { look, clothes, gear: gv as string, colours },
     ...(carried[0] ? { carried: carried[0] } : {}),
     sources, spec,
   };

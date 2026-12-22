@@ -1,0 +1,65 @@
+{
+ "errors_first": [
+  {
+   "slot": "windup",
+   "msg": "windup: no feet or stance named"
+  },
+  {
+   "slot": "splash",
+   "msg": "splash does not place the snare trap"
+  },
+  {
+   "slot": "hurt",
+   "msg": "hurt does not place the snare trap"
+  },
+  {
+   "slot": "leisure",
+   "msg": "leisure does not place the snare trap"
+  },
+  {
+   "slot": "work",
+   "msg": "work does not place the snare trap"
+  }
+ ],
+ "by_slot": {
+  "windup": [
+   "windup: no feet or stance named"
+  ],
+  "splash": [
+   "splash does not place the snare trap"
+  ],
+  "hurt": [
+   "hurt does not place the snare trap"
+  ],
+  "leisure": [
+   "leisure does not place the snare trap"
+  ],
+  "work": [
+   "work does not place the snare trap"
+  ]
+ },
+ "fallback": [],
+ "errors_after": [
+  {
+   "slot": "windup",
+   "msg": "windup: no feet or stance named"
+  },
+  {
+   "slot": "splash",
+   "msg": "splash does not place the snare trap"
+  },
+  {
+   "slot": "hurt",
+   "msg": "hurt does not place the snare trap"
+  },
+  {
+   "slot": "leisure",
+   "msg": "leisure does not place the snare trap"
+  },
+  {
+   "slot": "work",
+   "msg": "work does not place the snare trap"
+  }
+ ],
+ "warnings": []
+}

@@ -1,0 +1,61 @@
+{
+ "input": {
+  "id": "m6261016",
+  "name": "Thurka Miregrinder",
+  "race": "orc",
+  "gender": "woman",
+  "background": "Official",
+  "styles": [],
+  "battle": [],
+  "traits": [
+   "Proud",
+   "Greedy",
+   "Quiet",
+   "Frail",
+   "Strong",
+   "Tall",
+   "Slender"
+  ],
+  "personality": [
+   "Proud",
+   "Greedy",
+   "Quiet"
+  ],
+  "archetypes": [
+   "rival"
+  ],
+  "persona": "Rival",
+  "bio": "An orc official taken near the hill farms.",
+  "thrall": true,
+  "disposition": "Defiant",
+  "workSkills": [
+   "Leadership",
+   "Athletics",
+   "Negotiation",
+   "Mining"
+  ],
+  "body": "slender",
+  "heightCm": 184,
+  "job": "Leadership",
+  "main": "Leadership"
+ },
+ "worn": "rags",
+ "restraint": "light",
+ "inspirations": [
+  {
+   "id": "survival",
+   "name": "attitude",
+   "line": "She stands knee-deep in water, hugging her dripping eel trap up like a shield, peeking shyly past it, her eyes on the viewer"
+  },
+  {
+   "id": "ranged",
+   "name": "movement",
+   "line": "She crouches with her musket, tearing a paper cartridge open with her teeth, wary, her face turned to the viewer, eyes on the viewer"
+  },
+  {
+   "id": "intimidation",
+   "name": "attitude",
+   "line": "She stands tall among kneeling captives, training pole planted beside her, chin high, her hard level glare turned to the viewer, eyes on the viewer"
+  }
+ ]
+}

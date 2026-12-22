@@ -1,0 +1,66 @@
+{
+ "input": {
+  "id": "m6271174",
+  "name": "Pulung Abat",
+  "race": "southerner",
+  "gender": "man",
+  "background": "Shaman",
+  "weapon": "dark",
+  "styles": [
+   "Dark"
+  ],
+  "battle": [
+   "Magic"
+  ],
+  "traits": [
+   "Fickle",
+   "Wrathful",
+   "Greedy",
+   "Ugly",
+   "Weak",
+   "Hunk",
+   "Sharp-eyed"
+  ],
+  "personality": [
+   "Fickle",
+   "Wrathful",
+   "Greedy"
+  ],
+  "archetypes": [
+   "mood swinger"
+  ],
+  "persona": "Mood swinger",
+  "bio": "A keeper of sacred horses, knocked from a bareback mount while trying to drive the animals clear of the raid.",
+  "thrall": true,
+  "disposition": "Dramatic",
+  "workSkills": [
+   "Magic",
+   "Nature",
+   "Athletics",
+   "Mining"
+  ],
+  "body": "hunk",
+  "heightCm": 184,
+  "job": "Magic",
+  "main": "Magic"
+ },
+ "worn": "worn-out",
+ "restraint": "light",
+ "inspirations": [
+  {
+   "id": "smithing",
+   "name": "quiet",
+   "line": "He crouches beside the anvil, toasting a slab of bread over a red-hot iron bar, sneering, his sidelong glare on the viewer"
+  },
+  {
+   "id": "animal-handling",
+   "name": "quiet",
+   "line": "He sits against his resting ox, calmly holding his supper bowl while it licks his cheek, his patient eyes on the viewer"
+  },
+  {
+   "id": "cooking",
+   "name": "movement",
+   "line": "He tosses a great loop of steaming noodles up from the strainer, laughing loudly, his face to the viewer, bright eyes on the viewer"
+  }
+ ]
+}

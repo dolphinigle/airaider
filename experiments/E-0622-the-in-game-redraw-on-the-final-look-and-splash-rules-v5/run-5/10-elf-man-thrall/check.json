@@ -1,0 +1,23 @@
+{
+ "errors_first": [
+  {
+   "slot": "work",
+   "msg": "work: raised or shouldered in a narrow box: \"overhead\""
+  }
+ ],
+ "by_slot": {
+  "work": [
+   "work: raised or shouldered in a narrow box: \"overhead\""
+  ]
+ },
+ "fallback": [
+  "work"
+ ],
+ "errors_after": [
+  {
+   "slot": "work",
+   "msg": "work: no feet or stance named"
+  }
+ ],
+ "warnings": []
+}

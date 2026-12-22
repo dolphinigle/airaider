@@ -1,0 +1,52 @@
+{
+ "input": {
+  "id": "m626458",
+  "name": "Naerith Aspensong",
+  "race": "elf",
+  "gender": "woman",
+  "background": "Laborer",
+  "styles": [],
+  "battle": [],
+  "traits": [
+   "Deceitful",
+   "Greedy",
+   "Curvy"
+  ],
+  "personality": [
+   "Deceitful",
+   "Greedy"
+  ],
+  "archetypes": [
+   "mysterious"
+  ],
+  "persona": "Mysterious",
+  "bio": "An elf laborer from the ash woods; is running from something.",
+  "workSkills": [
+   "Mining",
+   "Leadership",
+   "Athletics",
+   "Survival"
+  ],
+  "body": "curvy",
+  "heightCm": 170,
+  "job": "Mining",
+  "main": "Mining"
+ },
+ "inspirations": [
+  {
+   "id": "artistry",
+   "name": "movement",
+   "line": "She dances along a long tavern table between the tankards, strumming her harp and singing out, shining eyes on the viewer"
+  },
+  {
+   "id": "spirit-unorthodox",
+   "name": "attitude",
+   "line": "She holds the fox mask over half her face, half-smiling at the viewer, while the owl and stag masks hover beside her"
+  },
+  {
+   "id": "draconic",
+   "name": "attitude",
+   "line": "She sits cross-legged on the edge of a bargaining table, offering her jade seal with a small closed smile, eyes on the viewer"
+  }
+ ]
+}

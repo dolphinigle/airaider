@@ -1,0 +1,60 @@
+{
+ "input": {
+  "id": "m625912",
+  "name": "Gentlefox Eldergrove",
+  "race": "elf",
+  "gender": "man",
+  "background": "Shaman",
+  "weapon": "fire",
+  "styles": [
+   "Fire"
+  ],
+  "battle": [
+   "Magic"
+  ],
+  "traits": [
+   "Cruel",
+   "Humble",
+   "Mature"
+  ],
+  "personality": [
+   "Cruel",
+   "Humble"
+  ],
+  "archetypes": [
+   "psycho"
+  ],
+  "persona": "Psycho",
+  "bio": "A camp healer who had served three chiefs, taken with the baggage train after the third chief's last battle.",
+  "thrall": true,
+  "disposition": "Menacing",
+  "workSkills": [
+   "Magic",
+   "Leadership",
+   "Intimidation"
+  ],
+  "body": "mature",
+  "heightCm": 184,
+  "job": "Magic",
+  "main": "Magic"
+ },
+ "worn": "rags",
+ "restraint": "heavy",
+ "inspirations": [
+  {
+   "id": "spirit",
+   "name": "quiet",
+   "line": "He lies on his side in the straw, curled round his glowing hearth-pot, grinning fondly, his crinkled eyes on the little ember spirit inside"
+  },
+  {
+   "id": "spirit",
+   "name": "movement",
+   "line": "He spins out of a finished strike, staff rings swinging as his opponent topples behind him, his cool half-lidded eyes on the viewer"
+  },
+  {
+   "id": "mining",
+   "name": "movement",
+   "line": "He thrusts his pickaxe overhead in both chained hands, roaring with a furious grin, his face turned to the viewer, eyes blazing at the viewer"
+  }
+ ]
+}

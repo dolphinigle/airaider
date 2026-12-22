@@ -1,0 +1,73 @@
+{
+ "look": "Narcissist: a vain ex-wizard, proud and deceitful, now a sold thrall duellist.",
+ "colours": [
+  6,
+  4,
+  2
+ ],
+ "clothes": "Faded dusk-purple shaman's cloak to the calves, hood down, hem frayed, over a long ivory tunic closed to the neck, poison-purple trousers, cloth-wrapped shins.",
+ "cover": "clothes",
+ "restraints": "A wide rough-hide cuff tied with cord on each wrist, the two not joined.",
+ "gear": "He has copper rods, navy grips, lightning crackling between tips.",
+ "carried": [
+  "rods"
+ ],
+ "attackSound": "spell",
+ "hitSound": "flesh",
+ "name": "Wolfkin thrall arena duellist",
+ "face": "Handsome grown wolf face, dark grey fur, smoke-pale muzzle and brows, strong square jaw, narrow pale-green eyes with slit pupils, short sleek crown fur.",
+ "skin": "dark grey fur, smoke-pale chest, dark grey tail",
+ "details": "a copper ring on a cord",
+ "kind": "movement",
+ "splash": "He snaps a copper rod up, lightning leaping from its tip, smirking, his face turned to the viewer, eyes on the viewer.",
+ "expression": "smirking",
+ "vignette": "At noon under cloud, on sand in a crowded arena.",
+ "faces": {
+  "neutral": "smug half-lidded look",
+  "happy": "wide smirk, ears up",
+  "serious": "cold narrowed stare",
+  "shocked": "ears flat, jaw slack"
+ },
+ "poses": {
+  "idle": {
+   "from": 1,
+   "line": "Weight on one hip, copper rod upright in hand, lightning crackling, free hand on hip, knowing smile right."
+  },
+  "windup": {
+   "from": 1,
+   "line": "Feet set apart, front foot right, rod drawn back upright by cheek, lightning at its tip, eyes narrowed."
+  },
+  "attack": {
+   "from": 1,
+   "line": "Long lunge right, back leg straight, copper rod thrust level, lightning bursting from its tip, eyes hard."
+  },
+  "hurt": {
+   "from": 2,
+   "line": "Twisted aside on one foot, lightning-sparking rod flung out, a yelp; tunic bursts open across chest."
+  },
+  "victory": {
+   "from": 2,
+   "line": "Heels together, one hand smoothing his cloak at chest, rod at hip, lightning crackling, half-lidded sly smile."
+  },
+  "serious": {
+   "from": 1,
+   "line": "Feet apart, rod planted point-down, both hands stacked on its top, lightning at its tip, hard glare right."
+  },
+  "leisure": {
+   "from": 3,
+   "line": "One hip out, a small hand mirror at face height, the other hand straightening his collar, rods slung on back."
+  },
+  "rest": {
+   "from": 1,
+   "line": "Sitting cross-legged, small cup in both hands, copper rod with faint lightning leaning upright against shoulder.",
+   "a": "small sip, eyes closed",
+   "b": "cup lowered, contented sigh"
+  },
+  "work": {
+   "from": "own",
+   "line": "Copper rod jabbed at a straw dummy on its post, lightning arcing down onto sand.",
+   "a": "rod cocked back, lightning sparking",
+   "b": "rod thrust at straw dummy, sparks flying"
+  }
+ }
+}

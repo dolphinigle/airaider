@@ -1,0 +1,56 @@
+{
+ "input": {
+  "id": "m62479",
+  "name": "Tyrax Garnetscale",
+  "race": "dragonkin",
+  "gender": "man",
+  "background": "Tailor",
+  "styles": [],
+  "battle": [
+   "Melee"
+  ],
+  "traits": [
+   "Deceitful",
+   "Proud",
+   "Very Handsome",
+   "Tough",
+   "Bara"
+  ],
+  "personality": [
+   "Deceitful",
+   "Proud"
+  ],
+  "archetypes": [
+   "two-faced"
+  ],
+  "persona": "Two-faced",
+  "bio": "A dragonkin tailor from a border village; was thrown out by kin.",
+  "workSkills": [
+   "Artistry",
+   "Nature",
+   "Intimidation"
+  ],
+  "body": "bara",
+  "heightCm": 194,
+  "fur": "scales",
+  "job": "Artistry",
+  "main": "Artistry"
+ },
+ "inspirations": [
+  {
+   "id": "polearm",
+   "name": "movement",
+   "line": "He braces his pike as a charging enemy's shield splinters on its point, shielding those behind him, sad, gentle eyes on the viewer"
+  },
+  {
+   "id": "firearm",
+   "name": "attitude",
+   "line": "He stands perfectly straight with his long musket levelled to the side, giving the viewer a cool, disapproving sidelong stare"
+  },
+  {
+   "id": "polearm",
+   "name": "movement",
+   "line": "He drives his partisan clean through a straw dummy, straw bursting everywhere, with a bright, determined grin and his eyes on the viewer"
+  }
+ ]
+}

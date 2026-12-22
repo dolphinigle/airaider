@@ -1,0 +1,72 @@
+{
+ "look": "\"blunt physician: a sharp-eyed ex-scientist who speaks plainly and mends what she can\"",
+ "colours": [
+  8,
+  1,
+  7
+ ],
+ "clothes": "ankle-length aquamarine wool sarafan cut close at bust and waist, white embroidery at neck and hem, over long-sleeved white blouse, deep blue sash, felt boots",
+ "cover": "fitted aquamarine bodice over bust and waist, white blouse closed to the throat",
+ "gear": "five enchanted cut-crystal goblets, rose-tinted, ringing in the air",
+ "carried": [
+  "goblets"
+ ],
+ "attackSound": "throw",
+ "hitSound": "flesh",
+ "name": "Southerner crystal-goblet doctor",
+ "face": "a Persian face: warm olive skin, sharp dark eyes under strong brows, long glossy black hair pinned up, a beauty mark by one eye",
+ "skin": "warm olive, sun-browned",
+ "details": "brass loupe on a cord at her throat",
+ "kind": "movement",
+ "splash": "She flicks a hand, five goblets ringing above a torn arm, a flat unimpressed stare, face turned, eyes on the viewer.",
+ "expression": "flat unimpressed stare",
+ "vignette": "At dusk on a wet harbour wall in a salt wind",
+ "faces": {
+  "neutral": "level, unimpressed brows",
+  "happy": "dry, reluctant smile",
+  "serious": "jaw locked, no nonsense",
+  "shocked": "brows shot up, blunt"
+ },
+ "poses": {
+  "idle": {
+   "from": 2,
+   "line": "feet apart, goblets hovering at her right side, one hand on her hip, a level, unimpressed look"
+  },
+  "windup": {
+   "from": 1,
+   "line": "side-on, feet apart, goblets drawn across to her left hip, ready to sweep right, eyes narrowed"
+  },
+  "attack": {
+   "from": 2,
+   "line": "long lunge right, back leg straight, goblets flung out level at full reach, a small gleam, eyes hard"
+  },
+  "hurt": {
+   "from": 3,
+   "line": "rocked back onto one heel, chin up, a dry laugh; blouse sleeves and sash torn, goblets held loose"
+  },
+  "victory": {
+   "from": 2,
+   "line": "heels together, pulling a clean glove tight at chest height, goblets at her hip, eyes half-lidded, dry smirk"
+  },
+  "serious": {
+   "from": 3,
+   "line": "feet apart, goblets pointed down toward the right, free hand behind her back, smile gone, a cold stare"
+  },
+  "leisure": {
+   "from": "own",
+   "line": "Sitting on a low stool, peeling one orange in a single unbroken spiral, goblets hovering idle, brows knit"
+  },
+  "rest": {
+   "from": 2,
+   "line": "Standing, feet apart, both hands pressed to the small of her back, goblets drifting at her hip",
+   "a": "leaning back, a long groan",
+   "b": "upright again, a satisfied sigh"
+  },
+  "work": {
+   "from": 1,
+   "line": "Standing, feet apart, at a bench, goblets ringing above a stone mortar, folding herbs into a linen pad",
+   "a": "herbs folded inside the linen pad",
+   "b": "twine pulled tight round the poultice"
+  }
+ }
+}

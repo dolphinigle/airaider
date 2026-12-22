@@ -1,0 +1,60 @@
+{
+ "input": {
+  "id": "m62790",
+  "name": "Wildreed Silversong",
+  "race": "elf",
+  "gender": "man",
+  "background": "Priest",
+  "weapon": "holy",
+  "styles": [
+   "Holy"
+  ],
+  "battle": [
+   "Spirit"
+  ],
+  "traits": [
+   "Honest",
+   "Wrathful",
+   "Mature"
+  ],
+  "personality": [
+   "Honest",
+   "Wrathful"
+  ],
+  "archetypes": [
+   "innocent"
+  ],
+  "persona": "Innocent",
+  "bio": "A shrine priest of a drowned valley, picked up while rowing back to salvage the sacred vessels.",
+  "thrall": true,
+  "disposition": "Docile",
+  "workSkills": [
+   "Spirit",
+   "Roguery",
+   "Survival"
+  ],
+  "body": "mature",
+  "heightCm": 186,
+  "job": "Spirit",
+  "main": "Spirit"
+ },
+ "worn": "worn-out",
+ "restraint": "none",
+ "inspirations": [
+  {
+   "id": "animal-handling",
+   "name": "attitude",
+   "line": "He leans hard against his taut back chain, dangling meat from the hook before a cowering caged beast, sneering, eyes on the viewer"
+  },
+  {
+   "id": "magic",
+   "name": "quiet",
+   "line": "He sits among huddled thralls, sheltering his wand's small flame with an open palm, smiling faintly and sadly, his tired eyes on the viewer"
+  },
+  {
+   "id": "cooking",
+   "name": "attitude",
+   "line": "He huddles under the mess table, hugging his porridge pot and ladle safe from the brawl, smiling nervously, wide eyes on the viewer"
+  }
+ ]
+}

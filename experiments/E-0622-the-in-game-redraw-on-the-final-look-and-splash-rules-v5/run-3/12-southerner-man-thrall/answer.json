@@ -1,0 +1,73 @@
+{
+ "look": "Affably evil: a tall, broad herald-turned-thrall, still performing his own ruin",
+ "colours": [
+  1,
+  4,
+  9
+ ],
+ "clothes": "A sleeveless salt-grey sailcloth smock of ash grey, torn off at the shoulders to bare his massive arms, neck slit open at the collarbone, a dirt brown cord tied at the waist, bare calves and feet, nothing over his bare chest but the torn open smock.",
+ "cover": "shown",
+ "restraints": "Heavy dark iron cross-chain over left shoulder, under right arm, taut across bare chest; rough iron manacles on both wrists joined by a short chain; spiked iron collar with broken chain; unfastened iron bit gag at the neck.",
+ "gear": "two wooden water buckets on rope handles",
+ "carried": [
+  "water bucket"
+ ],
+ "attackSound": "blunt",
+ "hitSound": "flesh",
+ "name": "Southerner human thrall water-carrier",
+ "face": "a Mediterranean face: tanned skin, loose collar-length black hair falling in his eyes, a light trimmed beard, cool green eyes under heavy brows, a high-bridged nose, a quick wide smile",
+ "skin": "tanned olive skin",
+ "details": "iron bit gag hanging at neck",
+ "kind": "movement",
+ "splash": "He hauls two full water buckets off the wet floor, roaring a ringing announcement, his face turned to the viewer, eyes on the viewer.",
+ "expression": "roaring, eyes on the viewer",
+ "vignette": "At dawn, in a cold wet yard under grey sky.",
+ "faces": {
+  "neutral": "calm, easy smile",
+  "happy": "wide, booming grin",
+  "serious": "cool, narrowed stare",
+  "shocked": "brows up, mouth open"
+ },
+ "poses": {
+  "idle": {
+   "from": 2,
+   "line": "Feet apart, both buckets hanging loose from his hands at his sides, shoulders squared, a level cool look to the right."
+  },
+  "windup": {
+   "from": 1,
+   "line": "Feet planted wide, knees bent, torso coiled away, both buckets swung back and held high by his right shoulder, eyes narrowed right."
+  },
+  "attack": {
+   "from": 1,
+   "line": "Stepping in from the left, both buckets swung down two-handed at full reach, a small splash burst at the ground, roaring."
+  },
+  "hurt": {
+   "from": 2,
+   "line": "Rocked back onto one heel but laughing, chin up, buckets held loose, smock tearing further at the shoulders."
+  },
+  "victory": {
+   "from": 3,
+   "line": "Feet wide, one arm curled in a biceps flex, fist by his ear, the other hand resting on a set-down bucket, booming laugh."
+  },
+  "serious": {
+   "from": 3,
+   "line": "Feet apart, a bucket set down beside his boot, the free hand behind his back, smile gone, a cold stare to the right."
+  },
+  "leisure": {
+   "from": 1,
+   "line": "Standing, one hip out, one small hand mirror at face height, the other hand fixing a lock of hair, the bucket slung on the back."
+  },
+  "rest": {
+   "from": 1,
+   "line": "Sitting cross-legged, an elbow on the knee and the chin in the hand, a bucket leaning upright against the shoulder.",
+   "a": "a huge yawn",
+   "b": "mouth shut, eyes half-lidded"
+  },
+  "work": {
+   "from": 1,
+   "line": "Standing, feet apart beside a stone trough, one bucket filled and lifted from the trough's edge to the chest, a wooden rope bucket.",
+   "a": "bent at the knees, bucket dipped in the trough",
+   "b": "upright, bucket hugged to the chest"
+  }
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "look": "Genki overseer: a bright, bossy border jailer who counts every key twice and grins.",
+ "colours": [
+  7,
+  5,
+  "cinnamon #b9653a"
+ ],
+ "clothes": "A close sky-enamel tunic-coat closed to a honeycomb collar, long sleeves with honeycomb cuffs, cut to mid-thigh, cinnamon belt, tight honeycomb breeches, cinnamon knee boots.",
+ "cover": "clothes",
+ "gear": "a tally board and a ring of barracks keys",
+ "carried": [
+  "tally board"
+ ],
+ "attackSound": "throw",
+ "hitSound": "flesh",
+ "name": "Westerner barracks overseer",
+ "face": "a European face: fair, freckled skin; round open face, warm hazel eyes, sandy bob to the jaw, small mole under one eye",
+ "skin": "fair freckled skin with rosy cheeks",
+ "details": "a brass key on a cord",
+ "kind": "movement",
+ "splash": "She leaps, flinging blank enlistment papers like confetti, tally board swung high, grinning, eyes bright, face turned to the viewer.",
+ "expression": "grinning, eyes bright",
+ "vignette": "At night, in light rain, on a muddy yard",
+ "faces": {
+  "neutral": "chin up, sharp-eyed, half-smirking",
+  "happy": "beaming, crinkle-eyed, teeth showing",
+  "serious": "brows drawn, lips pressed flat",
+  "shocked": "mouth open, brows shot up"
+ },
+ "poses": {
+  "idle": {
+   "from": 1,
+   "line": "Feet apart, tally board at her hip, key ring raised at chest, eyes bright on the right."
+  },
+  "windup": {
+   "from": 1,
+   "line": "Side-on, key ring drawn back by her ear, elbow high, tally board pointed right to aim, eyes narrowed."
+  },
+  "attack": {
+   "from": 1,
+   "line": "Side-on, feet apart, arm swung high right, a ring of keys just leaving her hand, high arc."
+  },
+  "hurt": {
+   "from": 2,
+   "line": "Twisted aside, tally board flung for balance, coat sleeves torn, breeches torn below knee, a yelp."
+  },
+  "victory": {
+   "from": 1,
+   "line": "Feet apart, free hand flung out in a showy ta-da, tally board in the other, huge grin."
+  },
+  "serious": {
+   "from": 2,
+   "line": "Feet apart, tally board pointed down toward the right, free hand behind her back, smile gone, cold stare."
+  },
+  "leisure": {
+   "from": 1,
+   "line": "Feet apart, juggling three apples at chest height, board slung on her back, big grin."
+  },
+  "rest": {
+   "from": 1,
+   "line": "Standing, feet apart, bent forward with both hands braced on her knees, tally board slung on her back.",
+   "a": "panting, head hung low",
+   "b": "half straightened, wiping brow with a wrist"
+  },
+  "work": {
+   "from": 2,
+   "line": "Standing, feet together, contract on a board on her forearm, seal stamp in hand, tally board slung behind.",
+   "a": "seal stamp lifted high over the contract",
+   "b": "seal stamp pressed down on the contract"
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "input": {
+  "id": "m624116",
+  "name": "Maximina Papius",
+  "race": "westerner",
+  "gender": "woman",
+  "background": "Jailer",
+  "styles": [],
+  "battle": [],
+  "traits": [
+   "Diligent",
+   "Slender"
+  ],
+  "personality": [
+   "Diligent"
+  ],
+  "archetypes": [
+   "genki"
+  ],
+  "persona": "Genki",
+  "bio": "A western human jailer from a border village; was thrown out by kin.",
+  "workSkills": [
+   "Leadership",
+   "Athletics",
+   "Mining",
+   "Tailoring"
+  ],
+  "body": "slender",
+  "heightCm": 168,
+  "job": "Leadership",
+  "main": "Leadership"
+ },
+ "inspirations": [
+  {
+   "id": "ranged-unorthodox",
+   "name": "attitude",
+   "line": "She props one boot on a badly dented knight's helmet, lazily twirling her sling, gloating with her eyes on the viewer"
+  },
+  {
+   "id": "dual-wield",
+   "name": "movement",
+   "line": "She soars in a wide split leap, both crescent knives flashing outward, her face turned to the viewer with a dazzling stage smile"
+  },
+  {
+   "id": "fae",
+   "name": "attitude",
+   "line": "She lies across a mountain of silk bolts like a princess, holding out an open palm for more, smirking smugly at the viewer"
+  }
+ ]
+}

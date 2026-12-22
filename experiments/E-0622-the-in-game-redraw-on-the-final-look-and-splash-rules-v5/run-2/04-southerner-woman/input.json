@@ -1,0 +1,53 @@
+{
+ "input": {
+  "id": "m62436",
+  "name": "Kealoha Okelani",
+  "race": "southerner",
+  "gender": "woman",
+  "background": "Nomad",
+  "styles": [],
+  "battle": [],
+  "traits": [
+   "Proud",
+   "Craven",
+   "Weak",
+   "Short",
+   "Slender"
+  ],
+  "personality": [
+   "Proud",
+   "Craven"
+  ],
+  "archetypes": [
+   "smug"
+  ],
+  "persona": "Smug",
+  "bio": "A southern human nomad from the river towns; is running from something.",
+  "workSkills": [
+   "Animal Handling",
+   "Nature",
+   "Intimidation"
+  ],
+  "body": "slender",
+  "heightCm": 166,
+  "job": "Animal Handling",
+  "main": "Animal Handling"
+ },
+ "inspirations": [
+  {
+   "id": "roguery",
+   "name": "attitude",
+   "line": "She reclines along the top of a harpsichord with her singing cone raised, her commanding smile and gold eyes on the viewer"
+  },
+  {
+   "id": "melee-natural-or-beast",
+   "name": "movement",
+   "line": "She pounces through the air with clawed hands spread, a glowing golden lioness leaping behind her, flushed and grinning at the viewer"
+  },
+  {
+   "id": "smithing",
+   "name": "movement",
+   "line": "She bends with a horse's hoof held between her knees, hammering on its new shoe as smoke billows, smiling earnestly at the viewer"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "input": {
+  "id": "m625842",
+  "name": "Bodmodr Greycoat",
+  "race": "wolfkin",
+  "gender": "man",
+  "background": "Cook",
+  "styles": [],
+  "battle": [],
+  "traits": [
+   "Diligent",
+   "Temperate",
+   "Reckless",
+   "Short",
+   "Musclegut"
+  ],
+  "personality": [
+   "Diligent",
+   "Temperate",
+   "Reckless"
+  ],
+  "archetypes": [
+   "klutz"
+  ],
+  "persona": "Klutz",
+  "bio": "An elderly feast cook, discovered in the ruins of a burned manor, still guarding what was left of the larder.",
+  "thrall": true,
+  "disposition": "Cheerful survivor",
+  "workSkills": [
+   "Survival",
+   "Nature",
+   "Athletics",
+   "Tailoring"
+  ],
+  "body": "musclegut",
+  "heightCm": 182,
+  "fur": "furry",
+  "job": "Survival",
+  "main": "Survival"
+ },
+ "worn": "worn-out",
+ "restraint": "light",
+ "inspirations": [
+  {
+   "id": "roguery",
+   "name": "movement",
+   "line": "He waltzes across the wet floor with a mop as his partner, smiling serenely, his face toward the viewer, dreamy eyes gazing past the viewer"
+  },
+  {
+   "id": "intimidation",
+   "name": "attitude",
+   "line": "He crouches down like an old friend and holds out a steaming tin cup, smiling warmly with his mouth closed, watchful eyes on the viewer"
+  },
+  {
+   "id": "intimidation",
+   "name": "attitude",
+   "line": "He leans in between the bunks, whirling his wooden rattle beside his cheek, with a fixed gentle smile, glassy eyes on the viewer"
+  }
+ ]
+}

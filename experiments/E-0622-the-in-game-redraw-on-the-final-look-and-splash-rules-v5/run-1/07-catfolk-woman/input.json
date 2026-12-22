@@ -1,0 +1,57 @@
+{
+ "input": {
+  "id": "m62365",
+  "name": "Mosi Amber",
+  "race": "catfolk",
+  "gender": "woman",
+  "background": "Witch",
+  "weapon": "frost",
+  "styles": [
+   "Frost",
+   "Unarmed"
+  ],
+  "battle": [
+   "Magic",
+   "Melee"
+  ],
+  "traits": [
+   "Gregarious",
+   "Deceitful",
+   "Voluptuous"
+  ],
+  "personality": [
+   "Gregarious",
+   "Deceitful"
+  ],
+  "archetypes": [
+   "smooth talker"
+  ],
+  "persona": "Smooth talker",
+  "bio": "A catfolk witch from the north road; is running from something.",
+  "workSkills": [
+   "Athletics",
+   "Tailoring"
+  ],
+  "body": "voluptuous",
+  "heightCm": 166,
+  "job": "Athletics",
+  "main": "Magic"
+ },
+ "inspirations": [
+  {
+   "id": "throwing",
+   "name": "movement",
+   "line": "She flings a fan of silver table knives sideways without looking, apron whipping round, her unimpressed stare fixed on the viewer"
+  },
+  {
+   "id": "faith",
+   "name": "movement",
+   "line": "She hurls her prayer book out on its glowing chain, body twisting, her cold thin smile and cutting eyes on the viewer"
+  },
+  {
+   "id": "two-handed-heavy",
+   "name": "movement",
+   "line": "She sweeps her enormous greatsword in a flat circle, hair and cloak streaming, teeth bared, her face and blazing eyes on the viewer"
+  }
+ ]
+}

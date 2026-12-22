@@ -1,0 +1,72 @@
+{
+ "look": "\"lecher: A scholar-turned-drifter from the river towns, who reads a room the way he reads a page, and he likes what he finds.\"",
+ "colours": [
+  2,
+  6,
+  8
+ ],
+ "clothes": "A long straight-cut frozen mint #7fe3c4 physician's coat buttoned to the waist over a bilberry #3f3a73 waistcoat and straight bilberry trousers, dried blood #6b2a2a neckcloth, plain black boots, nothing over his throat bar the loose collar.",
+ "cover": "clothes",
+ "gear": "a long leather scroll case, a slim case of brushes",
+ "carried": [
+  "scroll case"
+ ],
+ "attackSound": "blunt",
+ "hitSound": "flesh",
+ "name": "Northerner scholar lore-caster",
+ "face": "a Nordic face with pale skin, a sharp jaw, a narrow straight nose and high cheekbones; smooth ice-blond hair swept down over one eye and short at the nape, clean-shaven, violet-grey eyes under long pale lashes",
+ "skin": "pale cool-toned skin",
+ "details": "silver ring on a cord",
+ "kind": "attitude",
+ "splash": "He leans on a lectern with a rolled scroll tucked under one arm, smirking slyly, his face turned to the viewer, eyes on the viewer.",
+ "expression": "smirking slyly, eyes on the viewer",
+ "vignette": "At dusk in the library, a cold rain hammering the high windows.",
+ "faces": {
+  "neutral": "lazy half-smile, lashes low",
+  "happy": "slow, warm, knowing grin",
+  "serious": "cool, unblinking, closed-lipped stare",
+  "shocked": "pale lashes lifted, lips parted"
+ },
+ "poses": {
+  "idle": {
+   "from": 2,
+   "line": "Hip cocked, scroll case held upright in one hand, the other hand on his hip, chin tilted, a knowing smile to the right."
+  },
+  "windup": {
+   "from": 1,
+   "line": "Scroll case drawn back upright beside his cheek, point up, free hand forward, eyes narrowed right, feet set apart."
+  },
+  "attack": {
+   "from": 3,
+   "line": "Long lunge to the right, scroll case thrust out level at full reach, back leg straight, a small gleam at its tip, eyes hard."
+  },
+  "hurt": {
+   "from": 2,
+   "line": "Rocked onto one heel, a forearm thrown up before his face, the scroll case held low, a sharp hiss through his teeth."
+  },
+  "victory": {
+   "from": 1,
+   "line": "Hip cocked, feet crossed, blowing a kiss to the right from his fingertips with a wink, scroll case upright in the other hand."
+  },
+  "serious": {
+   "from": 2,
+   "line": "Feet apart, scroll case pointed down toward the right, free hand behind his back, the smile gone, a cold stare."
+  },
+  "leisure": {
+   "from": 1,
+   "line": "Standing, ankles crossed, one coin walking across the knuckles of a raised hand, the scroll case slung on his back, a sly smile."
+  },
+  "rest": {
+   "from": 3,
+   "line": "Sitting cross-legged, one small cup held in both hands at his chest, steam curling up, the scroll case leaning upright against his shoulder.",
+   "a": "a small sip, eyes closed",
+   "b": "the cup lowered, a contented sigh"
+  },
+  "work": {
+   "from": 2,
+   "line": "Kneeling on the heels, one long scroll rolled tight across the lap, tying it with a ribbon, the scroll case slung on his back, tidy.",
+   "a": "scroll rolled tight across the lap",
+   "b": "ribbon knotted round the scroll"
+  }
+ }
+}

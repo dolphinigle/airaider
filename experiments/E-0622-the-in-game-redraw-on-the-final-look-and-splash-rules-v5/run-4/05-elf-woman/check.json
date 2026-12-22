@@ -1,0 +1,125 @@
+{
+ "errors_first": [
+  {
+   "slot": "leisure",
+   "msg": "leisure: raised or shouldered in a narrow box: \"on her shoulder\""
+  },
+  {
+   "slot": "rest",
+   "msg": "rest: raised or shouldered in a narrow box: \"on her shoulder\""
+  },
+  {
+   "slot": "splash",
+   "msg": "splash does not place the pickaxe"
+  },
+  {
+   "slot": "idle",
+   "msg": "idle does not place the pickaxe"
+  },
+  {
+   "slot": "windup",
+   "msg": "windup does not place the pickaxe"
+  },
+  {
+   "slot": "hurt",
+   "msg": "hurt does not place the pickaxe"
+  },
+  {
+   "slot": "victory",
+   "msg": "victory does not place the pickaxe"
+  },
+  {
+   "slot": "serious",
+   "msg": "serious does not place the pickaxe"
+  },
+  {
+   "slot": "leisure",
+   "msg": "leisure does not place the pickaxe"
+  },
+  {
+   "slot": "rest",
+   "msg": "rest does not place the pickaxe"
+  },
+  {
+   "slot": "work",
+   "msg": "work does not place the pickaxe"
+  },
+  {
+   "slot": "attack",
+   "msg": "attack does not place the pickaxe"
+  }
+ ],
+ "by_slot": {
+  "leisure": [
+   "leisure: raised or shouldered in a narrow box: \"on her shoulder\"",
+   "leisure does not place the pickaxe"
+  ],
+  "rest": [
+   "rest: raised or shouldered in a narrow box: \"on her shoulder\"",
+   "rest does not place the pickaxe"
+  ],
+  "splash": [
+   "splash does not place the pickaxe"
+  ],
+  "idle": [
+   "idle does not place the pickaxe"
+  ],
+  "windup": [
+   "windup does not place the pickaxe"
+  ],
+  "hurt": [
+   "hurt does not place the pickaxe"
+  ],
+  "victory": [
+   "victory does not place the pickaxe"
+  ],
+  "serious": [
+   "serious does not place the pickaxe"
+  ],
+  "work": [
+   "work does not place the pickaxe"
+  ],
+  "attack": [
+   "attack does not place the pickaxe"
+  ]
+ },
+ "fallback": [
+  "leisure",
+  "rest"
+ ],
+ "errors_after": [
+  {
+   "slot": "splash",
+   "msg": "splash does not place the pickaxe"
+  },
+  {
+   "slot": "idle",
+   "msg": "idle does not place the pickaxe"
+  },
+  {
+   "slot": "windup",
+   "msg": "windup does not place the pickaxe"
+  },
+  {
+   "slot": "hurt",
+   "msg": "hurt does not place the pickaxe"
+  },
+  {
+   "slot": "victory",
+   "msg": "victory does not place the pickaxe"
+  },
+  {
+   "slot": "serious",
+   "msg": "serious does not place the pickaxe"
+  },
+  {
+   "slot": "work",
+   "msg": "work does not place the pickaxe"
+  },
+  {
+   "slot": "attack",
+   "msg": "attack does not place the pickaxe"
+  }
+ ],
+ "warnings": []
+}

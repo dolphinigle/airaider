@@ -1,0 +1,52 @@
+{
+ "input": {
+  "id": "m624552",
+  "name": "Mukk Bullgnasher",
+  "race": "orc",
+  "gender": "man",
+  "background": "Scientist",
+  "styles": [],
+  "battle": [],
+  "traits": [
+   "Patient",
+   "Short",
+   "Hunk",
+   "Scarred"
+  ],
+  "personality": [
+   "Patient"
+  ],
+  "archetypes": [
+   "paranoid"
+  ],
+  "persona": "Paranoid",
+  "bio": "An orc scientist from a fishing port; was thrown out by kin.",
+  "workSkills": [
+   "Smithing",
+   "Athletics",
+   "Negotiation",
+   "Intimidation"
+  ],
+  "body": "hunk",
+  "heightCm": 185,
+  "job": "Smithing",
+  "main": "Smithing"
+ },
+ "inspirations": [
+  {
+   "id": "doctor",
+   "name": "quiet",
+   "line": "He kneels grinding herbs in his dark stone bowl, absorbed, with a sorrowful half-smile and his eyes lowered to the work"
+  },
+  {
+   "id": "roguery",
+   "name": "attitude",
+   "line": "He lies draped along a velvet couch, lazily holding up his jewelled mirror, giving the viewer a smug, bored pout"
+  },
+  {
+   "id": "dark",
+   "name": "attitude",
+   "line": "He lounges on his stone sarcophagus like a throne, a honey cake in hand, black sun disc floating behind, looking haughtily at the viewer"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "errors_first": [
+  {
+   "slot": "splash",
+   "msg": "splash does not place the snare trap"
+  }
+ ],
+ "by_slot": {
+  "splash": [
+   "splash does not place the snare trap"
+  ]
+ },
+ "fallback": [],
+ "errors_after": [
+  {
+   "slot": "splash",
+   "msg": "splash does not place the snare trap"
+  }
+ ],
+ "warnings": []
+}

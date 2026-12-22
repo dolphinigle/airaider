@@ -1,0 +1,72 @@
+{
+ "look": "Control freak: a cruel, towering broom maker who demands perfect work.",
+ "colours": [
+  6,
+  3,
+  4
+ ],
+ "clothes": "a worn faded burnt-clay wool vest buttoned tight over his chest, sleeveless, a button missing, bare thick arms, dusty deep-teal trousers, hide belt, bare feet.",
+ "cover": "clothes",
+ "gear": "a dark iron barrel hoop and a hoop-driving hammer",
+ "carried": [
+  "hammer"
+ ],
+ "attackSound": "blunt",
+ "hitSound": "flesh",
+ "name": "Human thrall craftsman",
+ "face": "an Indian face: warm brown skin, long black hair tied at the nape, a huge black beard, glaring black eyes under heavy brows, broad cheekbones.",
+ "skin": "warm brown skin",
+ "details": "a brass ring on a leather cord",
+ "kind": "movement",
+ "splash": "He swings his hoop-driving hammer over a half-bound broom, bristles flying, scowling, his face turned to the viewer, eyes on the viewer.",
+ "expression": "scowling",
+ "vignette": "In early morning light, at a long wooden bench among stacked brooms.",
+ "faces": {
+  "neutral": "brows low, cold stare",
+  "happy": "a thin cruel smile",
+  "serious": "lips pressed, eyes narrowed hard",
+  "shocked": "nostrils flaring, eyes wide"
+ },
+ "poses": {
+  "idle": {
+   "from": 1,
+   "line": "Feet apart, hammer at his hip, iron hoop held up in the other hand, glaring right."
+  },
+  "windup": {
+   "from": 2,
+   "line": "Feet apart, hammer raised beside his head, the iron hoop held out before his chest, glaring right."
+  },
+  "attack": {
+   "from": 3,
+   "line": "Stepping in from the left, both hands bring the hammer down at full reach, roaring, teeth bared."
+  },
+  "hurt": {
+   "from": 1,
+   "line": "Pushed back onto his rear foot, hammer upright to block, vest bursting open on the chest, wincing."
+  },
+  "victory": {
+   "from": 3,
+   "line": "Feet apart, a finished broom held up at eye level, hammer in the other hand, a proud half-smile."
+  },
+  "serious": {
+   "from": 2,
+   "line": "Feet apart, hammer pointed down toward the right, free hand behind his back, smile gone, a cold stare."
+  },
+  "leisure": {
+   "from": 3,
+   "line": "Sitting on his heels, a sketchbook on one knee, charcoal in hand, hammer leaning on his shoulder, frowning."
+  },
+  "rest": {
+   "from": 2,
+   "line": "Feet apart, bent forward with both hands braced on his knees, the hammer slung across his back.",
+   "a": "panting, head hung low",
+   "b": "half straightened, wiping brow with wrist"
+  },
+  "work": {
+   "from": 2,
+   "line": "Standing, one boot on a plank over a low block, handsaw in hand, hammer slung behind, scowling.",
+   "a": "handsaw drawn back on the plank",
+   "b": "handsaw pushed through, plank's end dropping"
+  }
+ }
+}

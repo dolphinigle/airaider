@@ -1,0 +1,72 @@
+{
+ "look": "marsh onee-san: a quiet former shaman who owes money to the wrong people.",
+ "colours": [
+  9,
+  2,
+  1
+ ],
+ "clothes": "Tyrian red wool bodice closed to the neck, long close sleeves, tar black belt, long celadon-edged tar black skirt to the ankles, laced boots.",
+ "cover": "clothes",
+ "gear": "a black lace folding fan, ebony ribs, sea-glass tassel",
+ "carried": [
+  "fan"
+ ],
+ "attackSound": "throw",
+ "hitSound": "flesh",
+ "name": "Elf fan trickster",
+ "face": "adult elf face, heavy-lidded grey-green eyes, full mouth, straight nose, dark copper hair to the shoulders, pointed ear tips peeking out of the hair.",
+ "skin": "sun-bronzed skin, freckled shoulders",
+ "details": "a sea-glass ring on a cord",
+ "kind": "attitude",
+ "splash": "She flicks her lace fan open, hip cocked, face turned to the viewer, a slow sly smile, eyes on the viewer.",
+ "expression": "a slow sly smile",
+ "vignette": "At early morning, in grey marsh mist, on a reed-edged causeway.",
+ "faces": {
+  "neutral": "half-lidded, unreadable sidelong glance",
+  "happy": "slow, knowing smile, lips parted",
+  "serious": "cool, flat unblinking stare",
+  "shocked": "lashes flutter, mouth parts sharply"
+ },
+ "poses": {
+  "idle": {
+   "from": 3,
+   "line": "Hip cocked, closed fan in one hand, the other on her hip, a knowing smile to the right."
+  },
+  "windup": {
+   "from": 3,
+   "line": "Feet apart, fan snapped open and drawn back beside her cheek, the other hand forward, eyes narrowed right."
+  },
+  "attack": {
+   "from": 2,
+   "line": "Side-on, feet apart, arm swung high right, the fan flung open just leaving her hand."
+  },
+  "hurt": {
+   "from": 2,
+   "line": "Stumbling back on her rear foot, fan hugged to her chest, eyes shut; sleeves torn at the elbow."
+  },
+  "victory": {
+   "from": 1,
+   "line": "Hip cocked, feet crossed, blowing a kiss right with a wink, fan held open at her hip."
+  },
+  "serious": {
+   "from": 1,
+   "line": "Feet apart, arms folded, the closed fan tucked under one arm, chin down, a cold stare right."
+  },
+  "leisure": {
+   "from": 2,
+   "line": "Standing, ankles crossed, one small charm book open at chest, faint absorbed smile, fan at her belt."
+  },
+  "rest": {
+   "from": 2,
+   "line": "Legs folded to one side, small cup in both hands at her chest, closed fan at her hip.",
+   "a": "small sip, eyes closed",
+   "b": "cup lowered, contented sigh"
+  },
+  "work": {
+   "from": 3,
+   "line": "Standing, one hip cocked, leaning right over a salon counter of scent bottles, sly eyes, fan in hand.",
+   "a": "fan open beside her mouth, whispering behind it",
+   "b": "fan snapped shut, a knowing smile"
+  }
+ }
+}

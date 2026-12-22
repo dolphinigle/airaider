@@ -148,6 +148,33 @@ print(s.mode, s.size[0], s.size[1], f.size[0], f.getpixel((2, 2))[3], f.getpixel
     expect(Number(look[1])).toBeGreaterThan(1140); expect(Number(look[1])).toBeLessThan(1152); expect(look[2]).toBe('1532');
     expect(look.slice(3)).toEqual(['256', '0', '255']);
   }, 60_000);
+  it('point 2034: dark violet hair in a face stays solid, breath over the magenta turns white and see-through, a painted backdrop is flagged', () => {
+    const draw = (back: string): { d: string; report: any } => {
+      const d = mkdtempSync(join(tmpdir(), 'facekey-')); tmp.push(d);
+      expect(spawnSync('python3', ['-c', `
+from PIL import Image, ImageDraw
+im = Image.new('RGB', (1024, 1024), ${back}); g = ImageDraw.Draw(im); g.rectangle((0, 0, 767, 1023), fill=(90, 110, 60)); g.rectangle((766, 0, 768, 1023), fill=(0, 255, 255))
+for k in range(4): g.ellipse((800, 256 * k + 30, 990, 256 * k + 250), fill=(130, 30, 160), outline=(15, 15, 15), width=6); g.rectangle((775, 256 * k + 40, 795, 256 * k + 60), fill=(255, 190, 255))
+for k in (1, 2, 3): g.rectangle((766, 256 * k - 1, 1023, 256 * k + 1), fill=(0, 255, 255))
+im.save(r'${join(d, 'splash.png')}')`]).status).toBe(0);
+      expect(spawnSync('python3', [resolve(__dirname, '../server/unitart/cut.py'), d, '180', '--no-ai', '--no-fx', '--part', 'splash']).status).toBe(0);
+      return { d, report: JSON.parse(readFileSync(join(d, 'report.json'), 'utf8')) };
+    };
+    const { d, report } = draw('(255, 0, 255)');
+    expect(report.checks.flags).toEqual([]);
+    expect(report.checks.splash.key.puffs).toBe(4);
+    const px = JSON.parse(spawnSync('python3', ['-c', `
+import json, numpy as np
+from PIL import Image
+a = np.asarray(Image.open(r'${join(d, 'u-face.webp')}').convert('RGBA')).astype(int); al = a[..., 3]; hair = al[80:200, 90:180]
+soft = (al > 150) & (al < 230) & (a[..., :3].min(-1) > 240)
+print(json.dumps([int(hair.min()), a[140, 130, :3].tolist(), int(soft.sum()), int(al[2, 2])]))`], { encoding: 'utf8' }).stdout) as [number, number[], number, number];
+    expect(px[0]).toBe(255);
+    for (const [i, want] of [130, 30, 160].entries()) expect(Math.abs(px[1][i]! - want)).toBeLessThan(12);
+    expect(px[2]).toBeGreaterThan(200);
+    expect(px[3]).toBe(0);
+    expect(draw('(40, 60, 80)').report.checks.flags.join()).toContain('Some faces keep a painted background');
+  }, 60_000);
   it.each([false, true])('points 1781, 1787: cyan dividers preserve light blue faces (native alpha %s)', (native) => {
     const d = mkdtempSync(join(tmpdir(), 'linedfaces-')); tmp.push(d);
     const make = `
@@ -227,7 +254,7 @@ image.save(sys.stdout.buffer, 'PNG')
     expect(steps.map(s => s[2])).toEqual(STEP_LABELS.look);
     expect(steps.map(s => s[0])).toEqual(STEP_LABELS.look.map((_, i) => i + 1));
     expect(asked.map(a => a.url.split('/').pop())).toEqual(['completions', 'generations']); // no sheet call
-    expect(JSON.parse(asked[1]!.body as string)).toMatchObject({ background: 'transparent', size: '1024x1024' }); // point 1787: native portrait alpha
+    expect(JSON.parse(asked[1]!.body as string)).toMatchObject({ background: 'opaque', size: '1024x1024' }); // point 1997: the faces on magenta, keyed by the cut
     const chat = JSON.parse(asked[0]!.body as string);
     expect(chat).toMatchObject({ model: 'gpt-6-luna', reasoning_effort: 'medium', response_format: { type: 'json_object' } });
     expect(logged.map(x => x.kind)).toEqual(['art-look', 'art-splash']);
@@ -472,11 +499,17 @@ image.save(sys.stdout.buffer, 'PNG')
     const r = await regenerate({ ...input, edits }, { key: KEY, dir, fetch: two.f, seed: 50, part: 'splash', set: SET, ...cut });
     expect(two.asked.map(a => a.url.split('/').pop())).toEqual(['generations']);
     const sent = JSON.parse(String(two.asked[0]!.body)) as { prompt: string };
-    for (const k of ['body', 'face', 'expression', 'details', 'clothes', 'gear', 'colours', 'pose', 'neutral', 'happy', 'serious', 'shocked'] as const) expect(sent.prompt, k).toContain(edits[k]);
-    expect(sent.prompt).toContain(`A beautiful, womanly ${edits.name!.toLowerCase()}`);
+    for (const k of ['body', 'expression', 'details', 'clothes', 'gear', 'pose', 'neutral', 'happy', 'serious', 'shocked'] as const) expect(sent.prompt.toLowerCase(), k).toContain(edits[k]!.toLowerCase());
+    expect(sent.prompt).toContain(`${edits.name!.toLowerCase()}, ${edits.face!.replace(' face:', " woman;")}`); // the people once: "a Persian man; warm ..."
     expect(lookText(r.look.spec)).toMatchObject({ clothes: edits.clothes, colours: edits.colours, pose: edits.pose });
     expect(r.art!.drawnCm).toBe(setSprites(SET)!.cm); // the set's sprites stay
   }, 180_000);
+
+  it('point 2034: an answer that holds no look ends the redraw before a picture is paid for', async () => {
+    const { f, asked } = stubFetch('{}', ...images());
+    await expect(regenerate(input, { key: KEY, dir, fetch: f, ...cut })).rejects.toThrow(/^The look writer gave no usable answer/);
+    expect(asked).toHaveLength(1);
+  });
 
   it('poses and sprites without a kept look is refused before any call; a failed image call is logged as a fallback', async () => {
     const { f, asked } = stubFetch(answer(), ...images());
@@ -488,7 +521,7 @@ image.save(sys.stdout.buffer, 'PNG')
     await expect(regenerate(input, { key: KEY, dir, fetch: bad, log: x => logged.push(x) })).rejects.toThrow(/^The splash and faces could not be drawn \(OpenAI image 400: billing\)/);
     expect(logged.map(x => [x.kind, x.status])).toEqual([['art-look', 'ok'], ['art-splash', 'fallback']]);
     expect(logged[1]!.error).toBe('OpenAI image 400: billing');
-    expect(logged[1]!.prompt.user).toMatch(/^A square 1024 × 1024 transparent PNG game asset sheet/);
+    expect(logged[1]!.prompt.user).toMatch(/^A square 1024 × 1024 PNG game asset sheet/);
   });
 });
 
@@ -520,7 +553,7 @@ describe('D-1103 point 1568: cut.py\'s one height and effects read in the AI log
       setTimeout(() => { writeFileSync(join(o.cwd, 'report.json'), JSON.stringify(report)); child.stdout.write('STEP 1 Cutting\n'); child.emit('close', 0); }, 5);
       return child;
     }) as never;
-    const { f } = stubFetch(JSON.stringify({}), Buffer.from('s'), Buffer.from('h'));
+    const { f } = stubFetch(JSON.stringify({ face: 'a plain face' }), Buffer.from('s'), Buffer.from('h'));
     const logged: AiCallRecord[] = [];
     const r = await regenerate({ ...e0429InputLite, id: 'm7' }, { key: KEY, dir, fetch: f, spawn, seed: 1, log: x => logged.push(x) });
     return { logged, name: r.run.split('/').pop()! };

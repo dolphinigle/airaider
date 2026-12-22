@@ -1,0 +1,72 @@
+{
+ "look": "Kanedere: a scarred former dream-reader, a thrall who still reads every glance.",
+ "colours": [
+  1,
+  4,
+  14
+ ],
+ "clothes": "Twisted linen halter tied behind her neck, faded plum dye-splashed; dirt brown hide apron at one hip; frayed short linen trousers, cord waist.",
+ "cover": "shown",
+ "gear": "a worn iron sickle, smooth wooden grip",
+ "carried": [
+  "sickle"
+ ],
+ "attackSound": "blade",
+ "hitSound": "flesh",
+ "name": "Orc thrall garden-tender",
+ "face": "grown orc woman's heart-shaped face with full cheeks, full lips, short blunt tusks, large warm hazel eyes, light brown hair in a thick braided crown.",
+ "skin": "soft sage green skin",
+ "details": "a bone dream-charm on a thin cord",
+ "kind": "movement",
+ "splash": "She swings her sickle through a tangle of hop vines, sly smile, her face turned to the viewer, eyes on the viewer.",
+ "expression": "sly smile",
+ "vignette": "Under a clear afternoon sky, between rows of hop vines in a garden.",
+ "faces": {
+  "neutral": "lidded eyes, knowing half-smile",
+  "happy": "wide grin, eyes sparkling",
+  "serious": "smouldering stare, chin lifted",
+  "shocked": "brows shoot up, lips parted"
+ },
+ "poses": {
+  "idle": {
+   "from": 2,
+   "line": "Hip cocked, sickle upright in one fist, other hand on her hip, chin tilted, knowing smile right."
+  },
+  "windup": {
+   "from": 1,
+   "line": "Sickle drawn back beside her cheek, hooked point up, free hand forward, feet set, eyes narrowed right."
+  },
+  "attack": {
+   "from": 1,
+   "line": "Long lunge right, back leg straight, sickle thrust level at full reach, edge gleaming, eyes hard."
+  },
+  "hurt": {
+   "from": 3,
+   "line": "Rocked back onto her heels, hand pressed to her chest, sickle held up, scandalized gasp, trouser edges torn."
+  },
+  "victory": {
+   "from": 3,
+   "line": "Feet apart, a hop cone flicked up from her thumb, eyes following it, sickle under arm, sly grin."
+  },
+  "serious": {
+   "from": 1,
+   "line": "Feet apart, sickle pointed down toward the right, free hand behind her back, smile gone, cold stare."
+  },
+  "leisure": {
+   "from": 1,
+   "line": "Hip out, small mirror held at face height, free hand fixing a braid, sickle slung on her back."
+  },
+  "rest": {
+   "from": 3,
+   "line": "Sitting cross-legged, small cup in both hands at her chest, steam curling, sickle leaning on her shoulder.",
+   "a": "small sip, eyes closed",
+   "b": "cup lowered, contented sigh"
+  },
+  "work": {
+   "from": 2,
+   "line": "Kneeling by a stand of ripe hop bines, sickle in hand, wicker basket of cones beside her, unhurried.",
+   "a": "bine gathered in free hand, sickle set",
+   "b": "sickle drawn through, cones lifted in hand"
+  }
+ }
+}

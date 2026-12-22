@@ -1,0 +1,73 @@
+{
+ "look": "exacting ash-woods scientist: A proud dragonkin who measures twice and forgives no error.",
+ "colours": [
+  8,
+  9,
+  1
+ ],
+ "clothes": "nothing over his bare chest but slate green leather bib apron, mustard cords over shoulders, dark cherry forearm bands, slate breeches, high boots.",
+ "cover": "shown",
+ "gear": "brass dividers and a small wooden hand plane.",
+ "carried": [
+  "dividers",
+  "hand plane"
+ ],
+ "attackSound": "blade",
+ "hitSound": "flesh",
+ "name": "Dragonkin precision artificer",
+ "face": "Grown man: matt slate-green scales, pale throat, blunt snout, heavy square jaw, short thick back-angled horns, brow ridge, cold silver eyes, no head hair.",
+ "skin": "matt slate-green scales, pale belly, thick tail",
+ "details": "brass ring on a leather cord",
+ "kind": "movement",
+ "splash": "He drives a hand plane down a plank, dividers in his other hand, face turned to the viewer, cold proud stare.",
+ "expression": "cold proud stare",
+ "vignette": "At noon in a thunderstorm by a plain timber yard.",
+ "faces": {
+  "neutral": "level brows, lips pressed",
+  "happy": "smug, lidded, fang showing",
+  "serious": "brows low, jaw set hard",
+  "shocked": "snout up, eyes wide"
+ },
+ "poses": {
+  "idle": {
+   "from": 1,
+   "line": "Feet apart, plane planted by his right boot, hand on its top, thumb in belt, cool look right."
+  },
+  "windup": {
+   "from": 1,
+   "line": "Feet set apart, dividers drawn back upright beside his cheek, points up, free hand forward, eyes narrowed."
+  },
+  "attack": {
+   "from": 2,
+   "line": "Off a planted foot, a straight lunge of brass dividers right, points leading, a small shock ring."
+  },
+  "hurt": {
+   "from": 3,
+   "line": "Stumbling back on his rear foot, dividers hugged to his chest, eyes shut, apron cords snapping."
+  },
+  "victory": {
+   "from": 1,
+   "line": "A short proud bow, one foot slid behind, one hand on chest, dividers low at side, a thin smile."
+  },
+  "serious": {
+   "from": 2,
+   "line": "Feet apart, plane planted before him, both hands stacked on top, chin down, hard glare right."
+  },
+  "leisure": {
+   "from": 1,
+   "line": "Sitting on his heels, one sketchbook on his knee, charcoal in hand, dividers leaning on his shoulder, frowning."
+  },
+  "rest": {
+   "from": 2,
+   "line": "Sitting, legs folded to one side, one round bun in both hands, dividers leaning against his shoulder.",
+   "a": "a big happy bite",
+   "b": "cheeks full, chewing, eyes closed"
+  },
+  "work": {
+   "from": 1,
+   "line": "Kneeling on one knee, a short plank across the raised knee, hand plane pushed along it, dividers at hip, absorbed.",
+   "a": "plane set at near end of plank",
+   "b": "plane pushed along plank, shaving curling up"
+  }
+ }
+}

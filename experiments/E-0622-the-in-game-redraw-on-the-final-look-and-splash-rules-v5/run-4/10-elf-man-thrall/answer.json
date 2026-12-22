@@ -1,0 +1,73 @@
+{
+ "look": "Reluctant hero: a proud ex-malt merchant who cheats cards and still stays kind.",
+ "colours": [
+  6,
+  8,
+  4
+ ],
+ "clothes": "Faded coil-purple silk under-robe crossed low over his chest, frayed sleeves, hemp cords at the waist, night breeches, worn night slippers.",
+ "cover": "clothes",
+ "restraints": "A soft undyed cord is tied loosely round his left wrist.",
+ "gear": "a closed folding fan with dark wooden ribs",
+ "carried": [
+  "folding fan"
+ ],
+ "attackSound": "throw",
+ "hitSound": "flesh",
+ "name": "Elf thrall card-dealer",
+ "face": "Sun-bronzed face, pointed ears, broad square jaw, deep laugh lines, thick blond brows, sharp blue eyes, wild yellow-blond spiked hair.",
+ "skin": "sun-bronzed skin",
+ "details": "a brass merchant's ring on a cord",
+ "kind": "movement",
+ "splash": "He snaps his folding fan open in one wide arc, a wry bemused smile, his face and eyes on the viewer.",
+ "expression": "a wry bemused smile",
+ "vignette": "At night in a lamp-lit gaming hall, card tables and drinkers round him",
+ "faces": {
+  "neutral": "Sharp eyes, faint wry smile",
+  "happy": "Grinning, crinkled laugh lines",
+  "serious": "Thick brows lowered, jaw set",
+  "shocked": "Blue eyes wide, mouth open"
+ },
+ "poses": {
+  "idle": {
+   "from": 2,
+   "line": "Feet apart, folded fan planted by his boot, one hand on its top, a wary look right."
+  },
+  "windup": {
+   "from": 3,
+   "line": "Feet apart, front foot right, folded fan drawn back upright beside his cheek, free hand forward, eyes narrowed."
+  },
+  "attack": {
+   "from": 3,
+   "line": "Off the front foot he whips a sidearm throw to the right, the spinning folded fan just leaving his hand."
+  },
+  "hurt": {
+   "from": 2,
+   "line": "Pushed onto his rear foot, fan upright before him to block; frayed robe rips at the chest, wincing."
+  },
+  "victory": {
+   "from": 2,
+   "line": "Feet apart, dabbing the folded fan clean with a cloth at chest height, a cool sidelong look."
+  },
+  "serious": {
+   "from": 1,
+   "line": "Feet apart, arms folded, fan tucked at his hip, chin down, a cold stare right."
+  },
+  "leisure": {
+   "from": 2,
+   "line": "Ankles crossed, one coin walking across his raised knuckles, folded fan at hip, a sly smile."
+  },
+  "rest": {
+   "from": 2,
+   "line": "Standing, ankles crossed, forearms folded on the closed fan planted by his boot, cheek on arms.",
+   "a": "eyes closed, a slow breath",
+   "b": "a sleepy blink, cheek shifted"
+  },
+  "work": {
+   "from": 2,
+   "line": "Feet apart, a card deck riffled hand to hand, folded fan slung on his back, a sly grin.",
+   "a": "deck arched in one hand",
+   "b": "cards cascading into the other hand"
+  }
+ }
+}

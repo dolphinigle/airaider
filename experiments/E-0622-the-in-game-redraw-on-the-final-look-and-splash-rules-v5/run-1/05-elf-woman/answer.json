@@ -1,0 +1,72 @@
+{
+ "look": "\"alchemist: a fierce elf who brews her rage into bright tonics, a cook's warmth under the armour\"",
+ "colours": [
+  3,
+  9,
+  6
+ ],
+ "clothes": "A fitted sleeveless cuirass of small cloud white lamellar plates laced with carmine cord, a deep carmine split skirt to mid-thigh over dark faded indigo shorts, a broad faded apricot sash under a belt, bronze-free leather boots with plated greaves",
+ "cover": "armour, closed over the chest and belly with a fitted cuirass",
+ "gear": "three floating haunted teapots trailing wisps",
+ "carried": [
+  "teapot"
+ ],
+ "attackSound": "spell",
+ "hitSound": "armour",
+ "name": "Border elf alchemist brawler",
+ "face": "a ripe adult elf face with pointed ears pink at the tips, fair skin with flushed cheeks, a soft rounded jaw, full wine-red lips, burgundy hair in a tumbling half-up style with loose waves around the neck, heavy-lidded warm brown eyes",
+ "skin": "fair skin flushed pink over the shoulders",
+ "details": "gold hoop earring, a copper ring",
+ "kind": "movement",
+ "splash": "She hurls a blue-and-white teapot high in one arm, wisps streaming, her face turned to the viewer, eyes on the viewer, grinning fiercely.",
+ "expression": "fierce grin, eyes on the viewer",
+ "vignette": "At dusk, under a grey sky, in a stone-walled alchemy lab yard",
+ "faces": {
+  "neutral": "heavy-lidded, steady warm gaze",
+  "happy": "bright flushed grin, eyes crinkling",
+  "serious": "brows drawn, lips pressed tight",
+  "shocked": "eyes wide, cheeks flaring pink"
+ },
+ "poses": {
+  "idle": {
+   "from": 1,
+   "line": "She bounces on the balls of her feet, a teapot held up at her chest, an eager grin turned to the right."
+  },
+  "windup": {
+   "from": 3,
+   "line": "Coiled wide, she grips a teapot at her right hip, drawing it up beside her shoulder, eyes narrowed to the right."
+  },
+  "attack": {
+   "from": 2,
+   "line": "She steps forward and swings a teapot up from the hip to head height, wisps trailing a short curved arc."
+  },
+  "hurt": {
+   "from": 1,
+   "line": "Rocked back onto one heel but laughing, chin up, a teapot clutched loosely at her side, cheeks flushed."
+  },
+  "victory": {
+   "from": 2,
+   "line": "Front foot forward, one fist pumped to shoulder height, mouth open in a cheer, teapot held low in the other hand."
+  },
+  "serious": {
+   "from": 3,
+   "line": "Feet planted, a teapot held upright before her body in both hands, a cold stare turned to the right."
+  },
+  "leisure": {
+   "from": 2,
+   "line": "Standing, feet apart, one tankard raised to head height in a toast, foam slopping, the other fist on her hip."
+  },
+  "rest": {
+   "from": 2,
+   "line": "Sitting with knees drawn up and arms around them, chin on her knees, a teapot leaning upright against her shoulder.",
+   "a": "eyes half-lidded, blinking slowly",
+   "b": "head nodded onto her knees"
+  },
+  "work": {
+   "from": 3,
+   "line": "Standing, feet apart over a small cauldron, stirring it with a long wooden paddle, a teapot slung on her back, a pleased look.",
+   "a": "paddle pushed round the cauldron",
+   "b": "paddle lifted, a bubble popping in the cauldron"
+  }
+ }
+}

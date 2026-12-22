@@ -1,0 +1,72 @@
+{
+ "look": "berserker: A mild farm orc who turns a grape knife into a storm when provoked.",
+ "colours": [
+  4,
+  2,
+  6
+ ],
+ "clothes": "a short-sleeved thunder black mail shirt over chest and belly, a suede brown belt, a knee-length paprika strip skirt, suede brown bracers, heavy laced boots.",
+ "cover": "armour",
+ "gear": "a hooked grape knife and a heaped grape basket",
+ "carried": [
+  "grape knife"
+ ],
+ "attackSound": "blade",
+ "hitSound": "armour",
+ "name": "Orc grape-knife berserker",
+ "face": "a heavy-boned adult orc face with a square clean-shaven jaw, two small neat tusks, heavy-lidded storm-grey eyes, and long black hair worn loose",
+ "skin": "slate grey-green skin",
+ "details": "a plain iron ring on a cord",
+ "kind": "movement",
+ "splash": "He whips his grape knife through a hanging vine, dark grapes bursting out, grinning cruelly, eyes on the viewer.",
+ "expression": "grinning cruelly, eyes on the viewer",
+ "vignette": "On a wet vineyard slope, mid-morning, under light rain",
+ "faces": {
+  "neutral": "heavy-lidded, unbothered stare",
+  "happy": "a cruel, sweet grin",
+  "serious": "jaw locked, storm-grey glare",
+  "shocked": "brows snapped up, teeth bared"
+ },
+ "poses": {
+  "idle": {
+   "from": 1,
+   "line": "Feet apart, grape knife in reverse grip along his forearm, free hand loose, eyes narrowed right."
+  },
+  "windup": {
+   "from": 3,
+   "line": "Side-on, feet apart, grape knife drawn across his body to the opposite hip, edge out, eyes right."
+  },
+  "attack": {
+   "from": 3,
+   "line": "Stepping in from left on a bent front leg, grape knife swept level at full reach, jaw set."
+  },
+  "hurt": {
+   "from": 1,
+   "line": "Rocked onto one heel, forearm up before his face, mail shirt bursting open at chest, a hiss."
+  },
+  "victory": {
+   "from": 1,
+   "line": "Feet wide, one arm flexed fist by his ear, grape knife dangling, a cruel booming laugh."
+  },
+  "serious": {
+   "from": 2,
+   "line": "Feet apart, arms folded, grape knife tucked in his belt, chin down, a cold stare right."
+  },
+  "leisure": {
+   "from": "own",
+   "line": "Standing, one dark grape held up to the light, grape knife tucked at his hip, a lazy grin."
+  },
+  "rest": {
+   "from": 1,
+   "line": "Sitting, legs folded to one side, bunch of dark grapes in one fist, grape knife at his hip.",
+   "a": "tearing grapes off the stem with his teeth",
+   "b": "chewing, a rumbling satisfied grin"
+  },
+  "work": {
+   "from": 3,
+   "line": "Kneeling by a grapevine, grape knife hooked round a bunch, wicker basket at his knee, unhurried.",
+   "a": "knife set against the stem, free hand gathering the bunch",
+   "b": "knife drawn through, bunch of grapes in his hand"
+  }
+ }
+}

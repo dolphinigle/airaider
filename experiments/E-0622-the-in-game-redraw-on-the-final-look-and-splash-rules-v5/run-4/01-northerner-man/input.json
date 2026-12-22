@@ -1,0 +1,53 @@
+{
+ "input": {
+  "id": "m626015",
+  "name": "Kamil Strizek",
+  "race": "northerner",
+  "gender": "man",
+  "background": "Knight",
+  "styles": [],
+  "battle": [],
+  "traits": [
+   "Greedy",
+   "Kind",
+   "Hunk"
+  ],
+  "personality": [
+   "Greedy",
+   "Kind"
+  ],
+  "archetypes": [
+   "ambitious"
+  ],
+  "persona": "Ambitious",
+  "bio": "A northern human knight from the hill farms; owes money to the wrong people.",
+  "workSkills": [
+   "Animal Handling",
+   "Artistry",
+   "Nature",
+   "Tailoring",
+   "Survival"
+  ],
+  "body": "hunk",
+  "heightCm": 187,
+  "job": "Animal Handling",
+  "main": "Animal Handling"
+ },
+ "inspirations": [
+  {
+   "id": "lightning",
+   "name": "movement",
+   "line": "He leaps high, both copper rods blasting lightning into a log that bursts into firewood below, grinning hugely with eyes on the viewer"
+  },
+  {
+   "id": "bow",
+   "name": "movement",
+   "line": "He skids down a steep gravel slope with his longbow at full draw, stones flying, calm face and eyes on the viewer"
+  },
+  {
+   "id": "throwing",
+   "name": "movement",
+   "line": "He flings a glittering fan of knives while tugging the red blindfold down from his face, winking at the viewer with a cocky grin"
+  }
+ ]
+}

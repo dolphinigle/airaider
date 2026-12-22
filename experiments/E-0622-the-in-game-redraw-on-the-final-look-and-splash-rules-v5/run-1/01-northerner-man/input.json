@@ -1,0 +1,57 @@
+{
+ "input": {
+  "id": "m62302",
+  "name": "Thororn Lund",
+  "race": "northerner",
+  "gender": "man",
+  "background": "Officer",
+  "weapon": "single weapon",
+  "styles": [
+   "Single weapon",
+   "Bow"
+  ],
+  "battle": [
+   "Melee",
+   "Ranged"
+  ],
+  "traits": [
+   "Zealous",
+   "Greedy",
+   "Hunk",
+   "Scarred"
+  ],
+  "personality": [
+   "Zealous",
+   "Greedy"
+  ],
+  "archetypes": [
+   "nerd"
+  ],
+  "persona": "Nerd",
+  "bio": "A northern human officer from a fishing port; left after a bad season.",
+  "workSkills": [
+   "Animal Handling"
+  ],
+  "body": "hunk",
+  "heightCm": 186,
+  "job": "Animal Handling",
+  "main": "Melee"
+ },
+ "inspirations": [
+  {
+   "id": "doctor",
+   "name": "quiet",
+   "line": "He kneels grinding herbs in his dark stone bowl, absorbed, with a sorrowful half-smile and his eyes lowered to the work"
+  },
+  {
+   "id": "magic-unorthodox",
+   "name": "movement",
+   "line": "He sweeps his huge brush sideways, a droopy-eyed ink beast leaping from the wet black stroke, his weary stare on the viewer"
+  },
+  {
+   "id": "athletics",
+   "name": "movement",
+   "line": "He strains forward against the rope, dragging a stone sledge with a small stray dog riding on top, eyes flatly on the viewer"
+  }
+ ]
+}

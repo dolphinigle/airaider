@@ -45,7 +45,7 @@ import { noBulge, SHEET_SIZE, SHEET_TEMPLATE, SPLASH_SIZE, sheetPrompt, splashPr
 import { applyLookEdits, lookText, poseText } from '../src/unitart/edits';
 import { soundOfSpec } from '../src/unitart/sound';
 import { lookSound } from '../src/web/audio/labels';
-import { BULGE, renderPoses, renderWrite, WRITE_CALL } from '../src/unitart/write';
+import { BULGE, renderPoses, renderWrite, WRITE_CALL, type WriteCall } from '../src/unitart/write';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 export const CUT_PY = resolve(HERE, 'unitart/cut.py');
@@ -241,14 +241,14 @@ export function setWrittenLook(base: string): LookEdits | null {
  * Luna through the OpenAI API (medium); Sonnet and Haiku through the claude CLI with an any-object schema; Grok through the xAI API in
  * JSON-object mode at low reasoning; Grok (subscription) through the grok CLI (the object read out of its reply).
  */
-async function writeJson(writer: ArtWriter, o: RegenOpts, w: { system: string; user: string }, f: Fetch):
+async function writeJson(writer: ArtWriter, o: RegenOpts, w: WriteCall, f: Fetch):
   Promise<{ json: Record<string, unknown>; text: string; tokensIn: number; tokensOut: number; usd: number; model?: string }> {
   if (writer === 'luna') return callOpenaiJson(o.key, w.system, w.user, { model: WRITE_CALL.model, effort: WRITE_CALL.reasoning_effort }, f);
   const p = { name: 'art_write', system: w.system, user: w.user, schema: { type: 'object' } }, long = 180_000;
   const r = writer === 'grok' ? await callXai(o.xaiKey!, p, PROVIDERS.grok.model, long, { object: true, effort: 'low' })
     : writer === 'grok-sub' ? await callGrokCli(p, PROVIDERS['grok-sub'].model, long)
     : writer === 'codex-luna' || writer === 'codex-sol' ? await callCodex(p, writer, PROVIDERS[writer].model, long) // point 1562: no schema, the object read out of its answer
-    : await callClaude(p, writer, PROVIDERS[writer].model, long);
+    : await callClaude({ ...p, ...(w.schema ? { schema: w.schema } : {}) }, writer, PROVIDERS[writer].model, long);
   let json: unknown;
   try { json = JSON.parse(r.text); } catch { json = null; }
   if (!json || typeof json !== 'object' || Array.isArray(json)) throw new Error('not a JSON object');
@@ -307,16 +307,17 @@ async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<RegenResult
   /** The writer call (the look, or the poses), logged. */
   const writer = o.writer ?? DEFAULT_ART_WRITER;
   if ((writer === 'grok') && !o.xaiKey) throw new Error('The Grok writer needs XAI_API_KEY in the .env file');
-  const write = async (kind: string, w: { system: string; user: string }, label: string): Promise<Record<string, unknown>> => {
+  const write = async (kind: string, w: WriteCall, label: string): Promise<Record<string, unknown>> => {
     const t = Date.now(), wModel = writer === 'luna' ? WRITE_CALL.model : writer === 'grok' ? PROVIDERS.grok.model : PROVIDERS[writer].model;
     try {
       const ans = await writeJson(writer, o, w, f);
       calls.push({ step: kind, model: ans.model ?? wModel, tokensIn: ans.tokensIn, tokensOut: ans.tokensOut, usd: ans.usd, seconds: (Date.now() - t) / 1000 });
-      log(`art-${kind}`, t, { provider: writer, model: ans.model ?? wModel, tokensIn: ans.tokensIn, tokensOut: ans.tokensOut, cost: writer === 'luna' || writer === 'grok' ? ans.usd : 'subscription', prompt: w, raw: ans.text });
+      log(`art-${kind}`, t, { provider: writer, model: ans.model ?? wModel, tokensIn: ans.tokensIn, tokensOut: ans.tokensOut, cost: writer === 'luna' || writer === 'grok' ? ans.usd : 'subscription', prompt: { system: w.system, user: w.user }, raw: ans.text });
       save(run, 'answer.json', ans.json);
+      if (kind === 'look' && !(typeof ans.json.face === 'string' && ans.json.face.trim())) throw new Error('the answer holds no look'); // before a picture is paid for
       return ans.json;
     } catch (e) {
-      log(`art-${kind}`, t, { provider: writer, model: wModel, status: 'fallback', error: why(e), prompt: w });
+      log(`art-${kind}`, t, { provider: writer, model: wModel, status: 'fallback', error: why(e), prompt: { system: w.system, user: w.user } });
       throw new Error(`${label} gave no usable answer (${why(e)})`);
     }
   };
@@ -391,7 +392,7 @@ async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<RegenResult
     if (poses) { if (fromSet) setSplash(fromSet, run); else copyRun(from, run, SPLASH_FILES); splash = readFileSync(join(run, 'splash.png')); }
     else {
       step('Drawing splash and faces');
-      splash = await image('splash', 'The splash and faces', pSplash, SPLASH_SIZE, () => generateImage(o.key, pSplash, f, SPLASH_SIZE, undefined, gen.quality, 'transparent', gen.model), 'splash.png');
+      splash = await image('splash', 'The splash and faces', pSplash, SPLASH_SIZE, () => generateImage(o.key, pSplash, f, SPLASH_SIZE, undefined, gen.quality, 'opaque', gen.model), 'splash.png');
     }
     if (!keepsSprites) {
       step('Drawing the sprite sheet');

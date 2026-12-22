@@ -1,0 +1,55 @@
+{
+ "input": {
+  "id": "m625258",
+  "name": "Ikku Ogamino",
+  "race": "easterner",
+  "gender": "man",
+  "background": "Apprentice",
+  "weapon": "lightning",
+  "styles": [
+   "Lightning"
+  ],
+  "battle": [
+   "Magic"
+  ],
+  "traits": [
+   "Wrathful",
+   "Short",
+   "Chubby",
+   "Scarred"
+  ],
+  "personality": [
+   "Wrathful"
+  ],
+  "archetypes": [
+   "paper tiger"
+  ],
+  "persona": "Paper tiger",
+  "bio": "An eastern human apprentice from the ash woods; is running from something.",
+  "workSkills": [
+   "Lore",
+   "Cooking"
+  ],
+  "body": "chubby",
+  "heightCm": 176,
+  "job": "Lore",
+  "main": "Magic"
+ },
+ "inspirations": [
+  {
+   "id": "mining",
+   "name": "movement",
+   "line": "He stops a runaway ore cart with his armoured shoulder, sparks screaming off the wheels, his level, unreadable stare on the viewer"
+  },
+  {
+   "id": "animal-companion",
+   "name": "attitude",
+   "line": "He strolls along with his scarred hawk on his raised gauntlet nuzzling his cheek, smirking coolly with his eyes on the viewer"
+  },
+  {
+   "id": "intimidation",
+   "name": "attitude",
+   "line": "He sits back in a plain chair, legs crossed, holding up a running hourglass, his cool bored gaze on the viewer"
+  }
+ ]
+}

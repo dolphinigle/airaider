@@ -1,0 +1,72 @@
+{
+ "look": "Laid-back: a former knight who still leads, lazily, from the back of the line.",
+ "colours": [
+  4,
+  2,
+  5
+ ],
+ "clothes": "Worn charred-red aide's tailcoat, long sleeves, buttoned snugly from neck to waist, mended chalk facings, frayed tails; patched charcoal breeches, scuffed knee-high boots.",
+ "cover": "clothes",
+ "gear": "a folded command fan, dull black ribs",
+ "carried": [
+  "fan"
+ ],
+ "attackSound": "blunt",
+ "hitSound": "flesh",
+ "name": "Orc thrall gang-foreman",
+ "face": "adult orc face, long oval shape, hollow cheeks, narrow nose, tiny neat tusks; heavy-lidded blue eyes; long unbrushed black hair in loose tangles past shoulders",
+ "skin": "pale sage skin",
+ "details": "barley-ear charm on a knotted cord",
+ "kind": "movement",
+ "splash": "She whips her command fan open overhead mid-stride, chin up, a dry smirk, her face and eyes on the viewer.",
+ "expression": "a dry smirk",
+ "vignette": "In a stone hold at dawn, grey light through a barred window.",
+ "faces": {
+  "neutral": "lids low, lazy patience",
+  "happy": "slow, delighted smirk",
+  "serious": "chin up, cold stare",
+  "shocked": "brows up, mouth falls open"
+ },
+ "poses": {
+  "idle": {
+   "from": 1,
+   "line": "Slouched, shoulders loose, closed command fan dangling from one hand, thumb hooked in belt, bored squint right."
+  },
+  "windup": {
+   "from": 1,
+   "line": "Feet apart, command fan raised beside her head in one fist, the other hand open before her chest, eyes right."
+  },
+  "attack": {
+   "from": 2,
+   "line": "Bent front leg, command fan swung level to the right at full reach, a bright arc, jaw set."
+  },
+  "hurt": {
+   "from": 1,
+   "line": "Jolted back onto one heel, fan held in guard before her chest, a flat wince, the coat sleeve torn at the cuff."
+  },
+  "victory": {
+   "from": 3,
+   "line": "Feet apart, a coin flicked up from her thumb, eyes following it, closed fan under one arm, a sly grin."
+  },
+  "serious": {
+   "from": 2,
+   "line": "Feet apart, arms folded, command fan tucked under one arm, chin down, a cold stare right."
+  },
+  "leisure": {
+   "from": 2,
+   "line": "Ankles crossed, one small book held open at chest height, command fan leaning against her shoulder, faint smile."
+  },
+  "rest": {
+   "from": 2,
+   "line": "Sitting cross-legged, an elbow on the knee and chin in her hand, command fan leaning upright against her shoulder.",
+   "a": "a huge yawn",
+   "b": "mouth shut, eyes half-lidded"
+  },
+  "work": {
+   "from": 2,
+   "line": "Feet apart by a barley sack, command fan upright at her side, calling the drill count, free hand on hip.",
+   "a": "fan lifted a hand's width",
+   "b": "fan thumped onto the sack, mouth open"
+  }
+ }
+}

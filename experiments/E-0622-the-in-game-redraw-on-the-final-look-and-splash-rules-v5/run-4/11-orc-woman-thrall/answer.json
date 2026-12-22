@@ -1,0 +1,73 @@
+{
+ "look": "Rival: proud ex-official who still grades every hand around her",
+ "colours": [
+  14,
+  3,
+  6
+ ],
+ "clothes": "She wears a ragged ankle-length faded plum robe, high folded neck, long frayed sleeves, an ash grey shoulder drape, torn bone hem over bare feet.",
+ "cover": "clothes",
+ "restraints": "A thin collar of pale rawhide round her neck, front plain all the way round.",
+ "gear": "a rolled parchment duty chart tied with cord.",
+ "carried": [
+  "duty chart"
+ ],
+ "attackSound": "blunt",
+ "hitSound": "flesh",
+ "name": "Orc thrall overseer",
+ "face": "Adult orc woman with a long sharp-boned face, high cheekbones, small neat tusks; narrow pale blue eyes; rust-brown jaw-length hair, sleek, parted at the side.",
+ "skin": "smooth grey-green skin",
+ "details": "small plain steel hoop earring",
+ "kind": "attitude",
+ "splash": "She stands tall, tapping her rolled duty chart against her palm, a cool smirk, her face and eyes on the viewer.",
+ "expression": "a cool smirk",
+ "vignette": "At night, under a clear sky, in a stone yard by a gate.",
+ "faces": {
+  "neutral": "weighing you, lids lowered",
+  "happy": "smug smirk, chin up",
+  "serious": "cold, narrowed, unblinking stare",
+  "shocked": "brows high, lips parted, flustered"
+ },
+ "poses": {
+  "idle": {
+   "from": 2,
+   "line": "Feet apart, duty chart held upright at her side, free hand loose, a level look right."
+  },
+  "windup": {
+   "from": 2,
+   "line": "Front foot toward the right, duty chart drawn back upright beside her cheek, free hand forward, eyes narrowed."
+  },
+  "attack": {
+   "from": 3,
+   "line": "Long lunge right, back leg straight, duty chart thrust out level at full reach, a sharp glare."
+  },
+  "hurt": {
+   "from": 1,
+   "line": "Rocked back onto one heel, chin up, a bitter laugh, duty chart held loose, rags tearing at the sleeves."
+  },
+  "victory": {
+   "from": 2,
+   "line": "Feet wide, one arm curled in a flex, duty chart planted in her other hand, a smug grin."
+  },
+  "serious": {
+   "from": 1,
+   "line": "Feet apart, arms folded, duty chart tucked under one arm, chin down, a cold stare right."
+  },
+  "leisure": {
+   "from": 2,
+   "line": "Feet apart, one tankard raised in a toast, duty chart slung on her back, a smug smile."
+  },
+  "rest": {
+   "from": 1,
+   "line": "Sitting, knees drawn up, arms around them, chin on knees, duty chart leaning upright against her shoulder.",
+   "a": "eyes half-lidded, slowly blinking",
+   "b": "head nodded down onto knees"
+  },
+  "work": {
+   "from": 2,
+   "line": "Standing, feet apart, calling the gang's count beside a loaded stone barrow, duty chart upright, hand on hip.",
+   "a": "chart lifted a hand's width",
+   "b": "chart thumped down on the barrow"
+  }
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "look": "Old hand: patient ex-scientist who measures every barrel twice and fixes them in secret.",
+ "colours": [
+  9,
+  2,
+  3
+ ],
+ "clothes": "A patched dusty indigo shirt buttoned to the throat, sleeves rolled to the forearms, faded cream trousers stained at the knees, scuffed vat black boots.",
+ "cover": "clothes",
+ "restraints": "A thin rawhide cord collar snug round his thick neck over the shirt collar, plain at the front.",
+ "gear": "a dark iron barrel hoop and hoop-driving hammer",
+ "carried": [
+  "hammer"
+ ],
+ "attackSound": "blunt",
+ "hitSound": "flesh",
+ "name": "Human thrall cooper",
+ "face": "a Persian face: warm olive-brown skin, short wavy black hair, neat trimmed beard, deep brown eyes under heavy brows, a long straight nose.",
+ "skin": "warm olive-brown skin",
+ "details": "a thin brass ring on a cord",
+ "kind": "movement",
+ "splash": "He swings the hoop-driving hammer onto a barrel's iron hoop, a sly patient smile, his face and eyes on the viewer.",
+ "expression": "sly patient smile",
+ "vignette": "In a cask yard under a clear noon sky, beside a rack of staves.",
+ "faces": {
+  "neutral": "level eyes, faint knowing smile",
+  "happy": "crinkled eyes, soft grin",
+  "serious": "measuring stare, tight jaw",
+  "shocked": "brows high, lips parted"
+ },
+ "poses": {
+  "idle": {
+   "from": 3,
+   "line": "Feet apart, hammer upright at his right side, free hand loose at hip, level look right."
+  },
+  "windup": {
+   "from": 3,
+   "line": "Side-on, feet apart, hammer drawn across his body to the left hip, head turned right, eyes narrowed."
+  },
+  "attack": {
+   "from": 1,
+   "line": "Bent front leg, hammer swung level at full reach, a short bright arc at its head, jaw set."
+  },
+  "hurt": {
+   "from": 1,
+   "line": "Pushed back onto rear foot, hammer upright to block before his chest, wincing; shirt bursts open on chest."
+  },
+  "victory": {
+   "from": 1,
+   "line": "Feet apart, wiping the hammer clean on a rag at chest height, sidelong look, a tiny hidden smile."
+  },
+  "serious": {
+   "from": 1,
+   "line": "Feet apart, hammer planted head-down before him, both hands stacked on the haft, hard glare right."
+  },
+  "leisure": {
+   "from": "own",
+   "line": "Sitting with one knee up, one tin cup in hand, sipping slowly, hammer leaning upright against his shoulder."
+  },
+  "rest": {
+   "from": 3,
+   "line": "Kneeling on his heels, hands on thighs, back straight, hammer leaning upright against his shoulder.",
+   "a": "eyes closed, breathing in",
+   "b": "slow breath out, shoulders dropping"
+  },
+  "work": {
+   "from": 3,
+   "line": "Kneeling on one knee beside a barrel, driving its iron hoop down with the hammer, brows knit.",
+   "a": "hammer drawn back to his shoulder over the barrel",
+   "b": "hammer struck, hoop sliding down the staves"
+  }
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "look": "Klutz: a clumsy old feast cook still guarding his burned larder.",
+ "colours": [
+  6,
+  8,
+  4
+ ],
+ "clothes": "A worn burnt-umber wool tunic to mid-thigh, closed to the neck, long sleeves patched in sackcloth, sackcloth breeches torn at the knees, hide-black cord belt.",
+ "cover": "clothes",
+ "restraints": "A thin rawhide cord tied round his right wrist, nothing hanging from it.",
+ "gear": "a heavy iron snare trap, toothed jaws open",
+ "carried": [
+  "snare trap"
+ ],
+ "attackSound": "machine",
+ "hitSound": "flesh",
+ "name": "Wolfkin thrall hunter-trapper",
+ "face": "broad kindly wolf face, grizzled grey fur, pale grey muzzle, thick cheek ruffs, sleepy moss-green eyes, heavy square chin, old bite-scarred ear",
+ "skin": "grizzled grey fur, thick grey tail",
+ "details": "a little bone whistle on a cord",
+ "kind": "attitude",
+ "splash": "He hoists his open iron snare like a soup ladle, grinning sheepishly, face turned to the viewer, eyes on the viewer.",
+ "expression": "grinning sheepishly",
+ "vignette": "In a smoky back room at mid-morning, among hanging hides and straw.",
+ "faces": {
+  "neutral": "drowsy, crinkled-eye calm",
+  "happy": "crooked, toothy, eyes squeezed shut",
+  "serious": "brows low, muzzle set grim",
+  "shocked": "ears shot up, mouth agape"
+ },
+ "poses": {
+  "idle": {
+   "from": 1,
+   "line": "Feet apart, snare trap at his hip, a dried hare raised to chest height, eyes right."
+  },
+  "windup": {
+   "from": 1,
+   "line": "Side-on, snare trap cocked back beside his ear, elbow up, free arm pointed right, eyes narrowed."
+  },
+  "attack": {
+   "from": 3,
+   "line": "Body on the left, he whips the snare trap sidearm to the right, jaws spinning, just leaving his hand."
+  },
+  "hurt": {
+   "from": 1,
+   "line": "Stumbling back on one heel, free arm flailing, rags tearing at the sleeve, snare clutched, a yelp."
+  },
+  "victory": {
+   "from": 1,
+   "line": "Front foot forward, one fist pumped to shoulder height, mouth open in a cheer, snare trap held low."
+  },
+  "serious": {
+   "from": 1,
+   "line": "Feet apart, snare trap pointed down toward the right, free hand behind his back, smile gone, cold stare."
+  },
+  "leisure": {
+   "from": 1,
+   "line": "Feet apart, one tankard raised to head height in a toast, foam slopping, snare slung on his back."
+  },
+  "rest": {
+   "from": 2,
+   "line": "Feet apart, bent forward with both hands braced on his knees, snare trap slung on his back.",
+   "a": "panting, head hung",
+   "b": "half straightened, wiping brow with wrist"
+  },
+  "work": {
+   "from": 3,
+   "line": "Kneeling, small hide on a willow hoop, scraping it with a knife, snare slung on his back.",
+   "a": "knife set at the top of the hide",
+   "b": "knife drawn down the hide, scrapings falling"
+  }
+ }
+}

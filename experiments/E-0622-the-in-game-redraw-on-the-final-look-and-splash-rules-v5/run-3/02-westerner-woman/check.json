@@ -1,0 +1,32 @@
+{
+ "errors_first": [
+  {
+   "slot": "splash",
+   "msg": "splash does not place the throwing knife"
+  },
+  {
+   "slot": "serious",
+   "msg": "serious does not place the throwing knife"
+  }
+ ],
+ "by_slot": {
+  "splash": [
+   "splash does not place the throwing knife"
+  ],
+  "serious": [
+   "serious does not place the throwing knife"
+  ]
+ },
+ "fallback": [],
+ "errors_after": [
+  {
+   "slot": "splash",
+   "msg": "splash does not place the throwing knife"
+  },
+  {
+   "slot": "serious",
+   "msg": "serious does not place the throwing knife"
+  }
+ ],
+ "warnings": []
+}

@@ -45,7 +45,7 @@ describe('dealSuggestions', () => {
       expect(d.suggest.colours).toHaveLength(9);
       expect(new Set(d.suggest.colours.map(c => c.hex)).size).toBe(9);
       for (const c of d.suggest.colours) expect(c.hex).toMatch(/^#[0-9a-f]{6}$/);
-      expect(Object.keys(d.poses).sort()).toEqual(Object.keys(PA).sort());
+      expect(Object.keys(d.poses).sort()).toEqual([...Object.keys(PA), 'splash'].sort());
       for (const [slot, ideas] of Object.entries(d.poses)) expect(ideas, slot).toHaveLength(3);
     }
   });
@@ -53,6 +53,7 @@ describe('dealSuggestions', () => {
     for (const seed of seeds.slice(0, 10)) {
       const d = dealSuggestions(base, seed);
       for (const [slot, ideas] of Object.entries(d.poses)) {
+        if (slot === 'splash') continue; // inspirations, no pose of this slot
         if (slot === 'work') { for (const a of ideas) expect(PA.work.Smithing!.map(x => x.id)).toContain(a.id); continue; }
         for (const a of ideas) {
           const kits = PA[slot]!.find(x => x.id === a.id)!.kits ?? ['any'];
@@ -88,6 +89,51 @@ describe('dealSuggestions', () => {
       const d = dealSuggestions(input, i);
       expect(d.suggest.look).toHaveLength(4);
       expect(d.poses.work!.length).toBe(3);
+    }
+  });
+});
+
+describe('D-1103 point 2034: what the splash, the faces and a thrall\'s look are dealt', () => {
+  const many = Array.from({ length: 400 }, (_, i) => i * 31 + 7), th: ArtInput = { ...base, thrall: true, battle: [], styles: [], weapon: undefined, disposition: 'Defiant' };
+  it('three splash inspirations of the gender, a merc\'s for a merc, never its own job\'s, about 50/40/10 over many units', () => {
+    const kinds: Record<string, number> = {};
+    for (const seed of many) for (const x of dealSuggestions(base, seed).poses.splash!) {
+      kinds[x.name] = (kinds[x.name] ?? 0) + 1;
+      expect(['smithing', 'bow']).not.toContain(x.id);
+      expect(x.line).toMatch(/^He /);
+    }
+    const n = Object.values(kinds).reduce((a, b) => a + b, 0);
+    expect(n).toBe(many.length * 3);
+    for (const [k, share] of [['movement', 0.5], ['attitude', 0.4], ['quiet', 0.1]] as const) expect(Math.abs(kinds[k]! / n - share), k).toBeLessThan(0.05);
+    expect(dealSuggestions(th, 3).poses.splash!.every(x => x.line.startsWith('He '))).toBe(true);
+    expect(dealSuggestions({ ...th, gender: 'woman', body: 'curvy' }, 3).poses.splash!.every(x => x.line.startsWith('She '))).toBe(true);
+  });
+  it('two approved face sets, a wolf\'s ears and muzzle only for a furry man', () => {
+    for (const seed of many.slice(0, 60)) {
+      const f = dealSuggestions(base, seed).suggest.faces!;
+      expect(f).toHaveLength(2);
+      for (const set of f) { expect(set).toHaveLength(4); expect(set.join(' ')).not.toMatch(/\b(muzzle|ears?|fangs?|snout)\b/); }
+    }
+  });
+  it('a thrall\'s clothes are rags or worn-out clothes, half and half, and its restraints are written ones of its weight', () => {
+    let rags = 0;
+    for (const seed of many) {
+      const d = dealSuggestions(th, seed);
+      if (d.worn === 'rags') rags++;
+      expect(d.suggest.clothes).toHaveLength(4);
+      expect(d.suggest.clothes.every(x => x.family === d.worn)).toBe(true);
+      expect(d.suggest.restraints).toHaveLength(3); // Defiant: never none
+      expect(d.suggest.gear.length).toBeGreaterThan(2);
+    }
+    expect(Math.abs(rags / many.length - 0.5)).toBeLessThan(0.08);
+    expect(dealSuggestions(base, 4)).not.toHaveProperty('worn');
+    expect(dealSuggestions(base, 4).suggest).not.toHaveProperty('restraints');
+  });
+  it('the pools name no elf ear by its length, and a merc is never offered a thrall\'s rags', () => {
+    for (const race of ['elf', 'northerner', 'dragonkin']) for (const seed of many.slice(0, 60)) {
+      const s = dealSuggestions({ ...base, race, ...(race === 'dragonkin' ? { fur: 'scales' as const } : {}) }, seed).suggest;
+      for (const a of s.appearance) expect(a.face).not.toMatch(/\b(long|slender|very)[^,;]* ears?\b/i);
+      for (const x of s.look) expect(x.from).not.toMatch(/\bthrall\b/i);
     }
   });
 });

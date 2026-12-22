@@ -1,0 +1,62 @@
+{
+ "input": {
+  "id": "m624820",
+  "name": "Fenk Dusklope",
+  "race": "wolfkin",
+  "gender": "man",
+  "background": "Wizard",
+  "weapon": "lightning",
+  "styles": [
+   "Lightning"
+  ],
+  "battle": [
+   "Magic"
+  ],
+  "traits": [
+   "Lustful",
+   "Deceitful",
+   "Tall",
+   "Bara"
+  ],
+  "personality": [
+   "Lustful",
+   "Deceitful"
+  ],
+  "archetypes": [
+   "narcissist"
+  ],
+  "persona": "Narcissist",
+  "bio": "A self-taught spellcaster from a fishing village, netted by slavers and bought cheaply by the company's quartermaster.",
+  "thrall": true,
+  "disposition": "Captured noble",
+  "workSkills": [
+   "Magic",
+   "Animal Handling",
+   "Crafting"
+  ],
+  "body": "bara",
+  "heightCm": 195,
+  "fur": "furry",
+  "job": "Magic",
+  "main": "Magic"
+ },
+ "worn": "worn-out",
+ "restraint": "light",
+ "inspirations": [
+  {
+   "id": "roguery",
+   "name": "attitude",
+   "line": "He stretches up to a high shelf for a wine jug, his tiny jacket splitting, smiling crookedly over his shoulder, eyes on the viewer"
+  },
+  {
+   "id": "cooking",
+   "name": "movement",
+   "line": "He tosses a great loop of steaming noodles up from the strainer, laughing loudly, his face to the viewer, bright eyes on the viewer"
+  },
+  {
+   "id": "lore",
+   "name": "movement",
+   "line": "He strides between crowded benches with an ale barrel on one shoulder, holding out a foaming tankard, smiling broadly, soft eyes on the viewer"
+  }
+ ]
+}

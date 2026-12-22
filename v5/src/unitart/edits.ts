@@ -74,6 +74,11 @@ export function applyLookEdits<T extends Partial<ArtSpec>>(sp: T, e: LookEdits |
   const out: Partial<ArtSpec> = { ...sp };
   for (const k of PLAIN_KEYS) { const x = v(k); if (x) out[k] = x; }
   const c = v('colours'); if (c) out.colors = parseColours(c, sp.colors);
+  if (v('clothes')) delete out._cover; // D-1103 point 2034: what covers the chest was said of the old clothes
+  const own = (['clothes', 'colours', 'personality'] as const).filter(k => v(k)); if (own.length) out._own = [...new Set([...(sp._own ?? []), ...own])]; // clothes stand as typed; the other two are said in the splash only when the player wrote them
+  // the splash pose names the expression in its own sentence: a new expression goes into the kept pose too
+  const x0 = sp.expression?.trim(), x1 = v('expression'), ps = sp.poses?.splash;
+  if (x1 && x0 && ps?.includes(x0)) out.poses = { ...sp.poses, splash: ps.replace(x0, x1) } as ArtSpec['poses'];
   const p = v('pose'); if (p) out.poses = { ...(sp.poses ?? {}), splash: p } as ArtSpec['poses'];
   if (MOOD_KEYS.some(m => v(m))) out.faces = { ...(sp.faces ?? {}), ...Object.fromEntries(MOOD_KEYS.flatMap(m => (v(m) ? [[m, v(m)!]] : []))) };
   if (pe.length) {

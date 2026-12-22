@@ -1,0 +1,55 @@
+{
+ "input": {
+  "id": "m6249135",
+  "name": "Elaithrel Aspenfall",
+  "race": "elf",
+  "gender": "man",
+  "background": "Wanderer",
+  "styles": [],
+  "battle": [],
+  "traits": [
+   "Diligent",
+   "Reckless",
+   "Mature"
+  ],
+  "personality": [
+   "Diligent",
+   "Reckless"
+  ],
+  "archetypes": [
+   "earnest rookie"
+  ],
+  "persona": "Earnest rookie",
+  "bio": "An elf wanderer taken near the hill farms.",
+  "thrall": true,
+  "disposition": "Earnest worker",
+  "workSkills": [
+   "Survival",
+   "Intimidation",
+   "Crafting"
+  ],
+  "body": "mature",
+  "heightCm": 184,
+  "job": "Survival",
+  "main": "Survival"
+ },
+ "worn": "worn-out",
+ "restraint": "none",
+ "inspirations": [
+  {
+   "id": "magic",
+   "name": "attitude",
+   "line": "He stands in shadow, bound hands raising his orb, spinning a mist double asleep in the straw, coldly amused, his face and eyes on the viewer"
+  },
+  {
+   "id": "leadership",
+   "name": "attitude",
+   "line": "He stands perfectly straight, catching a toppling wine goblet upright on his message tray, smiling faintly, his calm eyes on the viewer"
+  },
+  {
+   "id": "alchemy",
+   "name": "attitude",
+   "line": "He pours a thin blue stream from his high-held flask into a steaming vat, sternly judging it, eyes on the falling dye"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "look": "\"berserker: a former northern scientist who swings forge hammers and laughs through the heat\"",
+ "colours": [
+  1,
+  5,
+  6
+ ],
+ "clothes": "a dark iron leather cuirass over chest and belly, wine sleeves under candle amber forearm guards, a dark iron apron skirt over wine leggings",
+ "cover": "armour",
+ "gear": "a matched pair of forge hammers, gold-banded hafts",
+ "carried": [
+  "hammer"
+ ],
+ "attackSound": "blunt",
+ "hitSound": "armour",
+ "name": "Westerner hammer berserker",
+ "face": "a European face: pale, cool-toned skin, long oval shape, high cheekbones, narrow nose; pale grey eyes; dark brown hair in a long low tail",
+ "skin": "smooth pale cool-toned skin",
+ "details": "a loose steel ring on a black cord",
+ "kind": "movement",
+ "splash": "She swings a forge hammer high, sparks flying, grinning wild, her face and eyes on the viewer.",
+ "expression": "grinning wild",
+ "vignette": "At a dusty open forge yard in the afternoon, under a clear sky",
+ "faces": {
+  "neutral": "cool, measuring, faintly amused",
+  "happy": "wild, delighted grin",
+  "serious": "firm jaw, eyes like blades",
+  "shocked": "eyes wide, brows flown up"
+ },
+ "poses": {
+  "idle": {
+   "from": 2,
+   "line": "feet apart, forge hammer gripped upright at her right side, free hand loose, a level look right"
+  },
+  "windup": {
+   "from": 1,
+   "line": "knees bent, torso coiled away, both hands on the haft, hammer standing upright beside her shoulder, eyes right"
+  },
+  "attack": {
+   "from": 1,
+   "line": "stepping in from the left, hammer brought down two-handed at full reach, small burst at the ground, roaring"
+  },
+  "hurt": {
+   "from": 1,
+   "line": "rocked onto one heel, laughing, chin up, hammer held loose; sleeve and leggings torn below the knee"
+  },
+  "victory": {
+   "from": 1,
+   "line": "one arm curled in a biceps flex, fist by the ear, other hand on the planted hammer, booming laugh"
+  },
+  "serious": {
+   "from": 2,
+   "line": "feet apart, hammer head pointed down toward the right, free hand behind her back, smile gone, cold stare"
+  },
+  "leisure": {
+   "from": 3,
+   "line": "ankles crossed, one small book open at chest height, hammer leaning upright on her shoulder, absorbed smile"
+  },
+  "rest": {
+   "from": 1,
+   "line": "legs folded to one side, elbow on knee, chin in hand, hammer leaning upright against her shoulder",
+   "a": "huge yawn, eyes squeezed shut",
+   "b": "mouth shut, eyes half-lidded"
+  },
+  "work": {
+   "from": 1,
+   "line": "Standing, feet apart at a small anvil, tongs holding a glowing bar, second hammer slung on her back",
+   "a": "hammer drawn up over the anvil, head height",
+   "b": "hammer struck down on the glowing bar, sparks flying"
+  }
+ }
+}

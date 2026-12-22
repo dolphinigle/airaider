@@ -1,0 +1,59 @@
+{
+ "input": {
+  "id": "m626916",
+  "name": "Filaren Dreamspire",
+  "race": "elf",
+  "gender": "man",
+  "background": "Merchant",
+  "styles": [],
+  "battle": [],
+  "traits": [
+   "Kind",
+   "Proud",
+   "Clumsy",
+   "Tall",
+   "Bara",
+   "Sharp-eyed"
+  ],
+  "personality": [
+   "Kind",
+   "Proud"
+  ],
+  "archetypes": [
+   "reluctant hero"
+  ],
+  "persona": "Reluctant hero",
+  "bio": "A malt dealer, captured after hiding in an empty vat while the rest of the brewhouse fled.",
+  "thrall": true,
+  "disposition": "Resigned",
+  "workSkills": [
+   "Roguery",
+   "Smithing",
+   "Nature",
+   "Negotiation"
+  ],
+  "body": "bara",
+  "heightCm": 194,
+  "job": "Roguery",
+  "main": "Roguery"
+ },
+ "worn": "worn-out",
+ "restraint": "light",
+ "inspirations": [
+  {
+   "id": "athletics",
+   "name": "movement",
+   "line": "He flings a full bucket of water into the flames, his manacle chain swinging, his firelit face calm, his steady eyes on the blaze"
+  },
+  {
+   "id": "intimidation",
+   "name": "attitude",
+   "line": "He crouches down like an old friend and holds out a steaming tin cup, smiling warmly with his mouth closed, watchful eyes on the viewer"
+  },
+  {
+   "id": "melee",
+   "name": "movement",
+   "line": "He blocks two trainees' wooden swords with his raised longsword, chain swinging below, his face calm, his level eyes on the crossed blades"
+  }
+ ]
+}

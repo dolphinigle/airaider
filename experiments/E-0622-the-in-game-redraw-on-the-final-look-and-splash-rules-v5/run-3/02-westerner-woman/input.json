@@ -1,0 +1,56 @@
+{
+ "input": {
+  "id": "m625118",
+  "name": "Maximilla Brocchus",
+  "race": "westerner",
+  "gender": "woman",
+  "background": "Assassin",
+  "weapon": "throwing",
+  "styles": [
+   "Throwing"
+  ],
+  "battle": [
+   "Ranged"
+  ],
+  "traits": [
+   "Lustful",
+   "Short",
+   "Slender",
+   "Sharp-eyed"
+  ],
+  "personality": [
+   "Lustful"
+  ],
+  "archetypes": [
+   "kanedere"
+  ],
+  "persona": "Kanedere",
+  "bio": "A western human assassin from a border village; left after a bad season.",
+  "workSkills": [
+   "Doctor",
+   "Intimidation",
+   "Crafting"
+  ],
+  "body": "slender",
+  "heightCm": 164,
+  "job": "Doctor",
+  "main": "Ranged"
+ },
+ "inspirations": [
+  {
+   "id": "melee-unorthodox",
+   "name": "movement",
+   "line": "She lunges with her closed iron parasol like a rapier, a full teacup steady in her other hand, cool eyes on the viewer"
+  },
+  {
+   "id": "animal-handling",
+   "name": "movement",
+   "line": "She bends over a plump sheep, shears flying, the whole fleece rolling off like a wave, laughing, her face and eyes on the viewer"
+  },
+  {
+   "id": "artistry",
+   "name": "attitude",
+   "line": "She holds a slow turn with her long turquoise scarf curling around her, half-smiling over her shoulder at the viewer"
+  }
+ ]
+}

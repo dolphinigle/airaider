@@ -1,0 +1,53 @@
+{
+ "input": {
+  "id": "m625017",
+  "name": "Brynthor Lovland",
+  "race": "northerner",
+  "gender": "man",
+  "background": "Assassin",
+  "styles": [],
+  "battle": [],
+  "traits": [
+   "Gregarious",
+   "Zealous",
+   "Tall",
+   "Bear"
+  ],
+  "personality": [
+   "Gregarious",
+   "Zealous"
+  ],
+  "archetypes": [
+   "affably evil"
+  ],
+  "persona": "Affably evil",
+  "bio": "A northern human assassin from the hill farms; owes money to the wrong people.",
+  "workSkills": [
+   "Alchemy",
+   "Tailoring",
+   "Intimidation",
+   "Survival"
+  ],
+  "body": "bear",
+  "heightCm": 189,
+  "job": "Alchemy",
+  "main": "Alchemy"
+ },
+ "inspirations": [
+  {
+   "id": "bow",
+   "name": "movement",
+   "line": "He leaps between rooftops and looses a crane-tied arrow from his great bow, robes streaming, smiling faintly with his eyes on the viewer"
+  },
+  {
+   "id": "negotiation",
+   "name": "attitude",
+   "line": "He stands proudly holding out brass scales heaped with bright spice, a hand on his belly, beaming warmly at the viewer"
+  },
+  {
+   "id": "two-handed-heavy",
+   "name": "movement",
+   "line": "He pole-vaults on his long warhammer over a row of ducking town guards, flashing a crooked fanged grin at the viewer"
+  }
+ ]
+}

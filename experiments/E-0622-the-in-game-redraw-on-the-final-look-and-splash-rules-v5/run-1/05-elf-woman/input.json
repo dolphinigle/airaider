@@ -1,0 +1,54 @@
+{
+ "input": {
+  "id": "m623446",
+  "name": "Eiriel Paleweave",
+  "race": "elf",
+  "gender": "woman",
+  "background": "Cook",
+  "styles": [],
+  "battle": [
+   "Spirit"
+  ],
+  "traits": [
+   "Brave",
+   "Wrathful",
+   "Clever",
+   "Short",
+   "Voluptuous"
+  ],
+  "personality": [
+   "Brave",
+   "Wrathful"
+  ],
+  "archetypes": [
+   "knight in shining armor"
+  ],
+  "persona": "Knight in shining armor",
+  "bio": "An elf cook from a border village; left after a bad season.",
+  "workSkills": [
+   "Alchemy",
+   "Cooking"
+  ],
+  "body": "voluptuous",
+  "heightCm": 168,
+  "job": "Alchemy",
+  "main": "Alchemy"
+ },
+ "inspirations": [
+  {
+   "id": "dark",
+   "name": "attitude",
+   "line": "She leans her folded arms on the back of an empty throne, pink threads trailing from her rings, smiling knowingly at the viewer"
+  },
+  {
+   "id": "artistry",
+   "name": "movement",
+   "line": "She juggles four balls in a high wild arc, knocking one up off her tambourine, laughing toothily, her face and eyes on the viewer"
+  },
+  {
+   "id": "crossbow",
+   "name": "attitude",
+   "line": "She lies on her side under a half-thrown blanket, one arm round her loaded crossbow, narrowed eyes on the viewer"
+  }
+ ]
+}

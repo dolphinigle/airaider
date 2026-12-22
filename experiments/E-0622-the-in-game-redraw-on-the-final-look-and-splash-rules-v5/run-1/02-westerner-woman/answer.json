@@ -1,0 +1,72 @@
+{
+ "look": 2,
+ "colours": [
+  2,
+  5,
+  1
+ ],
+ "clothes": "Rough iron half-plate shaped to the waist over a high-collared sunset gold jacket; legion green cape over the left shoulder, legion green breeches, brown boots.",
+ "cover": "Rough iron breastplate, shaped to the waist, closed over chest and belly; high-collared jacket closed to the neck.",
+ "gear": "She has a stores ledger and a big iron keyring.",
+ "carried": [
+  "ledger"
+ ],
+ "attackSound": "throw",
+ "hitSound": "armour",
+ "name": "Westerner ledger opportunist",
+ "face": "a European face: sun-flushed fair skin, freckled strong nose, generous mouth, blue-green eyes, long tangled dark gold waves.",
+ "skin": "sun-flushed fair skin",
+ "details": "a brass key on a cord",
+ "kind": "movement",
+ "splash": "She flings her thick ledger wide, keys whirling from her fist, sly grin, face turned to the viewer, eyes on the viewer.",
+ "expression": "sly grin",
+ "vignette": "At dusk, in drizzle, on a muddy north-road yard before the gate.",
+ "faces": {
+  "neutral": "shrewd, half-lidded, measuring you",
+  "happy": "greedy, bright-eyed smirk",
+  "serious": "flat, sharp-eyed, unblinking stare",
+  "shocked": "pale, eyes darting for exits"
+ },
+ "poses": {
+  "idle": {
+   "from": 2,
+   "line": "Hip cocked, ledger upright in one hand, free hand on hip, chin tilted, knowing smile right."
+  },
+  "windup": {
+   "from": 2,
+   "line": "Side-on, front foot forward, ledger drawn back beside her ear, elbow up, free arm pointed right, eyes narrowed."
+  },
+  "attack": {
+   "from": 1,
+   "line": "Whipping sidearm throw to the right off the front foot, ledger just leaving her hand, spinning."
+  },
+  "hurt": {
+   "from": 1,
+   "line": "Rocked onto one heel, forearm up before her face, ledger low, cape torn, breeches torn below the knee."
+  },
+  "victory": {
+   "from": 1,
+   "line": "Feet apart, coin flicked from her thumb, eyes following it, ledger under her arm, sly grin."
+  },
+  "serious": {
+   "from": 3,
+   "line": "Feet planted wide, ledger raised by her head, held before chest as guard, hard glare right."
+  },
+  "leisure": {
+   "from": 1,
+   "line": "Ankles crossed, one coin walking across her raised knuckles, ledger slung on her back, sly smile."
+  },
+  "rest": {
+   "from": 1,
+   "line": "Sitting cross-legged, elbow on knee, chin in hand, ledger leaning upright against her shoulder.",
+   "a": "huge yawn, mouth wide",
+   "b": "mouth shut, eyes half-lidded"
+  },
+  "work": {
+   "from": 1,
+   "line": "Standing, feet together, contract on a small board on her forearm, ledger slung on her back.",
+   "a": "seal stamp lifted high over the contract",
+   "b": "seal stamp pressed down on the contract"
+  }
+ }
+}

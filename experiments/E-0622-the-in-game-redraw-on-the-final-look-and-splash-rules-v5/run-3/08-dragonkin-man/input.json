@@ -1,0 +1,57 @@
+{
+ "input": {
+  "id": "m625733",
+  "name": "Ravok Ivoryhoard",
+  "race": "dragonkin",
+  "gender": "man",
+  "background": "Scientist",
+  "styles": [],
+  "battle": [],
+  "traits": [
+   "Cruel",
+   "Diligent",
+   "Proud",
+   "Nimble",
+   "Tall",
+   "Bara"
+  ],
+  "personality": [
+   "Cruel",
+   "Diligent",
+   "Proud"
+  ],
+  "archetypes": [
+   "blind loyalist"
+  ],
+  "persona": "Blind loyalist",
+  "bio": "A dragonkin scientist from the ash woods; wants a roof and a meal.",
+  "workSkills": [
+   "Crafting",
+   "Leadership",
+   "Nature",
+   "Athletics"
+  ],
+  "body": "bara",
+  "heightCm": 199,
+  "fur": "scales",
+  "job": "Crafting",
+  "main": "Crafting"
+ },
+ "inspirations": [
+  {
+   "id": "animal-handling",
+   "name": "movement",
+   "line": "He hauls back a huge lunging basilisk with one arm, swinging its feed bucket out of reach, smiling patiently, eyes on the viewer"
+  },
+  {
+   "id": "firearm",
+   "name": "attitude",
+   "line": "He stands perfectly straight with his long musket levelled to the side, giving the viewer a cool, disapproving sidelong stare"
+  },
+  {
+   "id": "animal-companion",
+   "name": "quiet",
+   "line": "He sits in deep snow with the white lynx curled against his side, snow settled on both, calm eyes on the viewer"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "look": "Ledger zealot: A fervent ex-officer who counts every coin and prays over every debt.",
+ "colours": [
+  5,
+  2,
+  3
+ ],
+ "clothes": "an ink black leather jerkin studded with wolfsbane gold, buckled over chest and belly, wolf pelt bracers, ink black trunks, bare legs, wolf pelt boots.",
+ "cover": "ink black leather jerkin, buckled shut over chest and belly",
+ "gear": "a straight officer's sword, silver guard, black grip",
+ "carried": [
+  "sword"
+ ],
+ "attackSound": "blade",
+ "hitSound": "flesh",
+ "name": "Northerner blade officer",
+ "face": "a Nordic face: pale cool-toned skin, cropped sandy-blond hair, grey-blue eyes, a square jaw, a narrow straight nose and high cheekbones.",
+ "skin": "pale cool-toned skin",
+ "details": "a pale scar across the left brow",
+ "kind": "movement",
+ "splash": "He sweeps his sword wide, a gold coin flicking from his fist, grinning fiercely, face turned to the viewer.",
+ "expression": "grinning fiercely",
+ "vignette": "At dusk, in cold sea wind, on a muddy pasture hill.",
+ "faces": {
+  "neutral": "grim, tight-lipped stare",
+  "happy": "greedy, gleeful grin",
+  "serious": "zealous, burning stare",
+  "shocked": "wide-eyed, mouth agape"
+ },
+ "poses": {
+  "idle": {
+   "from": 2,
+   "line": "Feet apart, sword upright by the grip at his right side, free hand loose, level look right."
+  },
+  "windup": {
+   "from": 3,
+   "line": "Side-on, feet apart, sword drawn across his body to the left hip, edge out, eyes right, ready to sweep."
+  },
+  "attack": {
+   "from": 2,
+   "line": "Level sweep right on a bent front leg, sword swung at full reach, a bright arc, jaw set."
+  },
+  "hurt": {
+   "from": 1,
+   "line": "Pushed back onto rear foot, sword upright before his chest to block, jerkin straps tearing, wincing."
+  },
+  "victory": {
+   "from": 2,
+   "line": "Front foot forward, one fist pumped to shoulder height, zealous cheer, sword low in the other hand."
+  },
+  "serious": {
+   "from": 2,
+   "line": "Feet apart, sword pointed down toward the right, free hand behind his back, smile gone, burning stare."
+  },
+  "leisure": {
+   "from": 1,
+   "line": "Standing, ankles crossed, one small book open at chest height, sword leaning against his shoulder, faint smile."
+  },
+  "rest": {
+   "from": 3,
+   "line": "Kneeling on his heels, hands on thighs, back straight, sword leaning upright against his shoulder.",
+   "a": "eyes closed, breathing in",
+   "b": "slow breath out, shoulders dropping"
+  },
+  "work": {
+   "from": 1,
+   "line": "Kneeling, a small lamb held still at his knee, clipping its fleece with hand shears, sword slung behind.",
+   "a": "the shears opened at the lamb's flank",
+   "b": "the shears closed, a tuft of fleece falling"
+  }
+ }
+}

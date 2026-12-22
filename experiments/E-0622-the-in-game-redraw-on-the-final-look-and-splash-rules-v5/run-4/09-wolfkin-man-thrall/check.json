@@ -1,0 +1,18 @@
+{
+ "errors_first": [
+  {
+   "slot": "rest",
+   "msg": "rest: raised or shouldered in a narrow box: \"on his shoulder\""
+  }
+ ],
+ "by_slot": {
+  "rest": [
+   "rest: raised or shouldered in a narrow box: \"on his shoulder\""
+  ]
+ },
+ "fallback": [
+  "rest"
+ ],
+ "errors_after": [],
+ "warnings": []
+}

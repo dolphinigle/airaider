@@ -1,0 +1,43 @@
+{
+ "errors_first": [
+  {
+   "slot": "field",
+   "msg": "gear holds a pose: \"spitting\""
+  },
+  {
+   "slot": "windup",
+   "msg": "windup: no feet or stance named"
+  },
+  {
+   "slot": "leisure",
+   "msg": "leisure: no feet or stance named"
+  }
+ ],
+ "by_slot": {
+  "field": [
+   "gear holds a pose: \"spitting\""
+  ],
+  "windup": [
+   "windup: no feet or stance named"
+  ],
+  "leisure": [
+   "leisure: no feet or stance named"
+  ]
+ },
+ "fallback": [],
+ "errors_after": [
+  {
+   "slot": "field",
+   "msg": "gear holds a pose: \"spitting\""
+  },
+  {
+   "slot": "windup",
+   "msg": "windup: no feet or stance named"
+  },
+  {
+   "slot": "leisure",
+   "msg": "leisure: no feet or stance named"
+  }
+ ],
+ "warnings": []
+}

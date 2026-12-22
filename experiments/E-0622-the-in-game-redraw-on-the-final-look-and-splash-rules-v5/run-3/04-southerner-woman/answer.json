@@ -1,0 +1,72 @@
+{
+ "look": "\"brass reverie: a tall hill-farm ex-scientist who forges in a calm, unbothered trance\"",
+ "colours": [
+  2,
+  5,
+  6
+ ],
+ "clothes": "\"a graphite leather vest laced to the throat over a long-sleeved oak shirt, an ember apron to the knee, graphite trousers, oak boots\"",
+ "cover": "clothes",
+ "gear": "\"a cross-peen forging hammer and smith's tongs\"",
+ "carried": [
+  "hammer"
+ ],
+ "attackSound": "blunt",
+ "hitSound": "flesh",
+ "name": "\"Southerner hill-farm smith\"",
+ "face": "\"a Persian face: warm olive-brown skin, straight nose, thick dark brows, full lips, dark curls tied high, bright amber eyes\"",
+ "skin": "\"warm olive-brown\"",
+ "details": "\"small brass pendant on grey cord\"",
+ "kind": "movement",
+ "splash": "\"She drives her hammer down on a glowing bar, sparks flying, calm smile, face turned to the viewer, eyes on them.\"",
+ "expression": "\"calm smile\"",
+ "vignette": "\"At evening, beside a dim forge fire, lamps low and warm\"",
+ "faces": {
+  "neutral": "placid, vacant stare",
+  "happy": "dreamy, glassy-eyed smile",
+  "serious": "flat, unblinking stare",
+  "shocked": "eyes widen, slow blink"
+ },
+ "poses": {
+  "idle": {
+   "from": 1,
+   "line": "Feet apart, hammer upright at her side, free hand loose at her hip, calm gaze right."
+  },
+  "windup": {
+   "from": 1,
+   "line": "Feet apart, hammer drawn back upright beside her cheek, free hand forward, eyes narrowed."
+  },
+  "attack": {
+   "from": "own",
+   "line": "Feet apart on the left, hammer swung flat to the right, sparks bursting off its head."
+  },
+  "hurt": {
+   "from": 3,
+   "line": "Rocked on one heel, forearm up, hammer low, a hiss; sleeve and trouser legs below knee tear."
+  },
+  "victory": {
+   "from": 3,
+   "line": "Feet apart, a finished blade held up at eye level, hammer in her other hand, calm half-smile."
+  },
+  "serious": {
+   "from": 3,
+   "line": "Feet apart, hammer planted head-down before her, both hands stacked on its handle, chin down, hard glare right."
+  },
+  "leisure": {
+   "from": "own",
+   "line": "Seated on a stool, one ore chunk held to the light, hammer leaning on her shoulder, brow puckered."
+  },
+  "rest": {
+   "from": 1,
+   "line": "Sitting, legs folded aside, a small keepsake clasped at her lips, hammer leaning against her shoulder.",
+   "a": "eyes closed, a dreamy smile",
+   "b": "one eye opening to check"
+  },
+  "work": {
+   "from": 3,
+   "line": "Standing, feet apart over a small anvil, tongs holding a glowing bar on it, hammer in her hand.",
+   "a": "hammer drawn up to head height",
+   "b": "hammer struck down on glowing bar, sparks flying"
+  }
+ }
+}

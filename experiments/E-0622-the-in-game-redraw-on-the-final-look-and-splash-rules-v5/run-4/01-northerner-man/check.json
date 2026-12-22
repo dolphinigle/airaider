@@ -1,0 +1,54 @@
+{
+ "errors_first": [
+  {
+   "slot": "splash",
+   "msg": "splash does not place the scrubbing brush"
+  },
+  {
+   "slot": "windup",
+   "msg": "windup does not place the scrubbing brush"
+  },
+  {
+   "slot": "hurt",
+   "msg": "hurt does not place the scrubbing brush"
+  },
+  {
+   "slot": "work",
+   "msg": "work does not place the scrubbing brush"
+  }
+ ],
+ "by_slot": {
+  "splash": [
+   "splash does not place the scrubbing brush"
+  ],
+  "windup": [
+   "windup does not place the scrubbing brush"
+  ],
+  "hurt": [
+   "hurt does not place the scrubbing brush"
+  ],
+  "work": [
+   "work does not place the scrubbing brush"
+  ]
+ },
+ "fallback": [],
+ "errors_after": [
+  {
+   "slot": "splash",
+   "msg": "splash does not place the scrubbing brush"
+  },
+  {
+   "slot": "windup",
+   "msg": "windup does not place the scrubbing brush"
+  },
+  {
+   "slot": "hurt",
+   "msg": "hurt does not place the scrubbing brush"
+  },
+  {
+   "slot": "work",
+   "msg": "work does not place the scrubbing brush"
+  }
+ ],
+ "warnings": []
+}

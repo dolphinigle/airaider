@@ -1,0 +1,41 @@
+{
+ "errors_first": [
+  {
+   "slot": "leisure",
+   "msg": "leisure: raised or shouldered in a narrow box: \"on his shoulder\""
+  },
+  {
+   "slot": "idle",
+   "msg": "idle does not place the dividers"
+  },
+  {
+   "slot": "serious",
+   "msg": "serious does not place the dividers"
+  }
+ ],
+ "by_slot": {
+  "leisure": [
+   "leisure: raised or shouldered in a narrow box: \"on his shoulder\""
+  ],
+  "idle": [
+   "idle does not place the dividers"
+  ],
+  "serious": [
+   "serious does not place the dividers"
+  ]
+ },
+ "fallback": [
+  "leisure"
+ ],
+ "errors_after": [
+  {
+   "slot": "idle",
+   "msg": "idle does not place the dividers"
+  },
+  {
+   "slot": "serious",
+   "msg": "serious does not place the dividers"
+  }
+ ],
+ "warnings": []
+}

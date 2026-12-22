@@ -1,0 +1,72 @@
+{
+ "look": "smug nomad: a proud southern drover who swaggers while running from her past.",
+ "colours": [
+  9,
+  1,
+  4
+ ],
+ "clothes": "A fitted chalk white linen blouse closed to the neck with long sleeves, a dark moss wrap skirt falling to the ankles, a bronze belt.",
+ "cover": "clothes",
+ "gear": "a stout shepherd's hook and brass goat bells",
+ "carried": [
+  "shepherd's hook"
+ ],
+ "attackSound": "blunt",
+ "hitSound": "flesh",
+ "name": "Southerner nomad drover",
+ "face": "a Polynesian islander face: warm brown skin, long black hair in a loose plait, dark almond eyes, a sharp nose, a proud tilted chin.",
+ "skin": "warm brown skin",
+ "details": "a bone hairpin, brass hoop earrings",
+ "kind": "movement",
+ "splash": "She hooks a bolting goat with her shepherd's hook, smug grin, face turned to the viewer, eyes on the viewer.",
+ "expression": "smug grin",
+ "vignette": "At midnight on a grassy pasture under heavy cloud.",
+ "faces": {
+  "neutral": "smirking, chin tilted high",
+  "happy": "smug, eyes half-lidded, grinning",
+  "serious": "cold, lofty stare, lips pursed",
+  "shocked": "eyes wide, chin trembling"
+ },
+ "poses": {
+  "idle": {
+   "from": 2,
+   "line": "Hip cocked, hook upright in one hand, other hand on hip, chin high, smug smile to the right."
+  },
+  "windup": {
+   "from": 2,
+   "line": "Feet apart, front foot right, shepherd's hook drawn back upright by her cheek, free hand forward, eyes narrowed."
+  },
+  "attack": {
+   "from": 2,
+   "line": "Feet apart, arm swung high to the right, shepherd's hook flung on a high arc, leaving her hand."
+  },
+  "hurt": {
+   "from": 2,
+   "line": "Knocked onto her heels, hand to her chest, scandalized gasp, hook held up, sleeves torn."
+  },
+  "victory": {
+   "from": 2,
+   "line": "Hip cocked, feet crossed, blowing a kiss right with a wink, shepherd's hook upright in her other hand."
+  },
+  "serious": {
+   "from": 2,
+   "line": "Feet apart, hook planted point-down before her, both hands stacked on top, chin up, a cold glare right."
+  },
+  "leisure": {
+   "from": 2,
+   "line": "Standing, ankles crossed, one coin walking across her knuckles, hook slung on her back, a sly smile."
+  },
+  "rest": {
+   "from": 1,
+   "line": "Seiza-sitting, one cup held in both hands at her chest, steam curling, hook leaning upright against her shoulder.",
+   "a": "a sip, eyes shut, smug",
+   "b": "cup lowered, a pleased sigh"
+  },
+  "work": {
+   "from": 3,
+   "line": "Kneeling beside a knee-high goat, brushing its coat with a stiff brush, hook slung on her back, humming.",
+   "a": "brush set at the goat's neck",
+   "b": "brush drawn along the goat's back, hair puffing"
+  }
+ }
+}

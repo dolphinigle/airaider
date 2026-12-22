@@ -1,0 +1,55 @@
+{
+ "input": {
+  "id": "m62612",
+  "name": "Eurydike Saleius",
+  "race": "westerner",
+  "gender": "woman",
+  "background": "Scientist",
+  "styles": [],
+  "battle": [],
+  "traits": [
+   "Brave",
+   "Temperate",
+   "Fickle",
+   "Tall",
+   "Slender"
+  ],
+  "personality": [
+   "Brave",
+   "Temperate",
+   "Fickle"
+  ],
+  "archetypes": [
+   "berserker"
+  ],
+  "persona": "Berserker",
+  "bio": "A western human scientist from the north road; is looking for steady pay.",
+  "workSkills": [
+   "Smithing",
+   "Athletics",
+   "Negotiation",
+   "Intimidation"
+  ],
+  "body": "slender",
+  "heightCm": 171,
+  "job": "Smithing",
+  "main": "Smithing"
+ },
+ "inspirations": [
+  {
+   "id": "dark",
+   "name": "movement",
+   "line": "She flings her long apron wide, sending three round little shadows bounding out into the evening, smiling softly with her eyes on the viewer"
+  },
+  {
+   "id": "mining",
+   "name": "attitude",
+   "line": "She flexes one strong arm for us to admire, her heavy pick over her shoulder, flushed and grinning wickedly with half-lidded eyes on the viewer"
+  },
+  {
+   "id": "melee-natural-or-beast",
+   "name": "movement",
+   "line": "She pounces through the air with clawed hands spread, a glowing golden lioness leaping behind her, flushed and grinning at the viewer"
+  }
+ ]
+}

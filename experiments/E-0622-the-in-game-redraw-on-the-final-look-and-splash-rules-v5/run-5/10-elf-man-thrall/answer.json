@@ -1,0 +1,72 @@
+{
+ "look": "Innocent: a grave shrine priest who still blesses the wounded in the hold.",
+ "colours": [
+  3,
+  1,
+  6
+ ],
+ "clothes": "a faded cream linen robe closed to the neck, long sleeves falling to the ankles, honey wool patches at the cuffs, frayed midnight plum stole.",
+ "cover": "clothes",
+ "gear": "a candle-gold reliquary mace, warm light through its windows.",
+ "carried": [
+  "mace"
+ ],
+ "attackSound": "blunt",
+ "hitSound": "flesh",
+ "name": "Elf thrall spirit-gladiator",
+ "face": "handsome mature face with fine eye lines, pointed ears; thick silver hair to the shoulders, neat silver beard, warm blue eyes, straight brows, square jaw.",
+ "skin": "fair skin",
+ "details": "silver shrine pendant on cord",
+ "kind": "attitude",
+ "splash": "He raises his candle-gold mace over huddled thralls, holy light spilling warm, a stubborn glare, his face and eyes on the viewer.",
+ "expression": "a stubborn glare",
+ "vignette": "At night in a crowded hold, straw underfoot, a barred window.",
+ "faces": {
+  "neutral": "calm, grave, patient eyes",
+  "happy": "warm, crinkled-eyed smile",
+  "serious": "stern, unblinking glare",
+  "shocked": "brows high, lips parted"
+ },
+ "poses": {
+  "idle": {
+   "from": 1,
+   "line": "Feet together, shoulders hunched, holy mace upright before his chest in both hands, peeking right."
+  },
+  "windup": {
+   "from": 1,
+   "line": "Feet wide, knees bent, torso coiled away, both hands on the grip, holy mace upright beside his shoulder."
+  },
+  "attack": {
+   "from": 1,
+   "line": "Level sweep right on a bent front leg, holy mace at full reach, golden arc, jaw set."
+  },
+  "hurt": {
+   "from": 1,
+   "line": "Stumbling back on rear foot, holy mace hugged to chest, robe torn open at the chest, eyes shut."
+  },
+  "victory": {
+   "from": 3,
+   "line": "Feet apart, knees a little shaky, one hand on his chest, holy mace held low, a weary smile."
+  },
+  "serious": {
+   "from": 1,
+   "line": "Feet planted, holy mace upright before him in both hands, reliquary head by his face, stern stare right."
+  },
+  "leisure": {
+   "from": 3,
+   "line": "Standing on one leg, one silver bell held to the light, holy mace slung on back, wide-eyed, hushed."
+  },
+  "rest": {
+   "from": 1,
+   "line": "Standing, ankles crossed, forearms folded on the holy mace planted upright, cheek resting on his arms.",
+   "a": "eyes closed, a slow breath",
+   "b": "a sleepy blink, the cheek shifted"
+  },
+  "work": {
+   "from": "own",
+   "line": "Holy mace swung overhead to strike a practice stake, spirit light bursting from the wood, feet apart.",
+   "a": "mace raised high over his head",
+   "b": "mace driven down into the stake"
+  }
+ }
+}

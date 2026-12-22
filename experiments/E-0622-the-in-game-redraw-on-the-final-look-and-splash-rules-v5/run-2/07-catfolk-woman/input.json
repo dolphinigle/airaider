@@ -1,0 +1,55 @@
+{
+ "input": {
+  "id": "m624628",
+  "name": "Lomi Mirror",
+  "race": "catfolk",
+  "gender": "woman",
+  "background": "Merchant",
+  "styles": [],
+  "battle": [
+   "Magic"
+  ],
+  "traits": [
+   "Deceitful",
+   "Cynical",
+   "Greedy",
+   "Short",
+   "Thick"
+  ],
+  "personality": [
+   "Deceitful",
+   "Cynical",
+   "Greedy"
+  ],
+  "archetypes": [
+   "two-faced"
+  ],
+  "persona": "Two-faced",
+  "bio": "A catfolk merchant from a fishing port; left after a bad season.",
+  "workSkills": [
+   "Roguery",
+   "Negotiation"
+  ],
+  "body": "thick",
+  "heightCm": 164,
+  "job": "Roguery",
+  "main": "Roguery"
+ },
+ "inspirations": [
+  {
+   "id": "melee-unorthodox",
+   "name": "movement",
+   "line": "She rides her bronze bell like a swing, its chain slung from a beam, swooping forward and shouting with joy, eyes on the viewer"
+  },
+  {
+   "id": "crossbow",
+   "name": "attitude",
+   "line": "She lies on her side under a half-thrown blanket, one arm round her loaded crossbow, narrowed eyes on the viewer"
+  },
+  {
+   "id": "artistry",
+   "name": "attitude",
+   "line": "She holds a slow turn with her long turquoise scarf curling around her, half-smiling over her shoulder at the viewer"
+  }
+ ]
+}

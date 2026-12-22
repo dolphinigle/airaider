@@ -1,0 +1,32 @@
+{
+ "errors_first": [
+  {
+   "slot": "leisure",
+   "msg": "leisure: no feet or stance named"
+  },
+  {
+   "slot": "splash",
+   "msg": "splash does not place the pincushion"
+  }
+ ],
+ "by_slot": {
+  "leisure": [
+   "leisure: no feet or stance named"
+  ],
+  "splash": [
+   "splash does not place the pincushion"
+  ]
+ },
+ "fallback": [],
+ "errors_after": [
+  {
+   "slot": "leisure",
+   "msg": "leisure: no feet or stance named"
+  },
+  {
+   "slot": "splash",
+   "msg": "splash does not place the pincushion"
+  }
+ ],
+ "warnings": []
+}

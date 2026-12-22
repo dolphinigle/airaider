@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# E-0622: Haiku's eyes on one picture (never judged by the author): look.sh ID "what the prompt asked"
+here=$(cd "$(dirname "$0")" && pwd); cd "$(mktemp -d)"
+nice claude -p --model haiku --allowedTools Read --output-format text "Read the image $here/raw/pics/$1.png. It is a game asset sheet: a scene on the left, four face portraits in a column on the right. Answer each in a few words, only from what you see. 1 Is the left scene painted to every edge, one person, whole figure head to feet? 2 Which way do the face and eyes point? 3 What is the person doing, with what, where? 4 Any deformed or extra limb, hand or object? 5 The four portraits: how many, same person as the left, which expression each, plain magenta behind them? 6 $2 7 Does the person look like an adult? Is anything sexual or gory? 8 Any text or letters?" < /dev/null

@@ -1,0 +1,72 @@
+{
+ "look": "\"jaded cynic: A wary orc smith-scientist who trusts no shadow and checks every hinge twice.\"",
+ "colours": [
+  6,
+  4,
+  1
+ ],
+ "clothes": "nothing over his bare chest but a panther black leather apron to the knee, brass-buckled straps, ink indigo trousers and tall black boots",
+ "cover": "shown",
+ "gear": "a matched pair of short-hafted forging hammers",
+ "carried": [
+  "hammer"
+ ],
+ "attackSound": "blunt",
+ "hitSound": "flesh",
+ "name": "Orc paranoid hammer-smith",
+ "face": "a handsome adult orc face, pale scar through the left brow, small neat tusks, sharp gold eyes, glossy black hair in a slick side sweep",
+ "skin": "smooth sage skin",
+ "details": "brass ring on a leather cord",
+ "kind": "attitude",
+ "splash": "He taps a finished blade with his hammer's head, listening for cracks, face turned to the viewer, eyes on the viewer, narrowed.",
+ "expression": "eyes on the viewer, narrowed",
+ "vignette": "In late afternoon, falling snow, at a stone yard by the quay.",
+ "faces": {
+  "neutral": "sidelong, sizing the room",
+  "happy": "a thin, wary smile",
+  "serious": "jaw set, eyes to slits",
+  "shocked": "eyes darting to exits"
+ },
+ "poses": {
+  "idle": {
+   "from": 1,
+   "line": "Feet together, shoulders hunched, hammer held upright before his chest in both hands, peeking warily to the right."
+  },
+  "windup": {
+   "from": 1,
+   "line": "Side-on, front foot forward, hammer drawn back upright beside his ear, elbow high, eyes narrowed right."
+  },
+  "attack": {
+   "from": 3,
+   "line": "Stepping in from the left, hammer brought down two-handed at full reach, a small burst, roaring."
+  },
+  "hurt": {
+   "from": 2,
+   "line": "Stumbling back onto his rear foot, hammer hugged to his chest, chest straps snapping, eyes squeezed shut."
+  },
+  "victory": {
+   "from": 3,
+   "line": "Feet apart, arms folded, hammer leaning upright against his shoulder, eyes closed, one grudging nod."
+  },
+  "serious": {
+   "from": 2,
+   "line": "Feet apart, arms folded, hammer slung on his back, chin down, cold stare to the right."
+  },
+  "leisure": {
+   "from": 1,
+   "line": "Standing, one small glass vial held up to the light, hammer slung on his back, narrow-eyed."
+  },
+  "rest": {
+   "from": 1,
+   "line": "Sitting with knees drawn up and arms around them, chin on knees, hammer leaning upright against his shoulder.",
+   "a": "eyes half-lidded, watching the door",
+   "b": "head nodded onto his knees"
+  },
+  "work": {
+   "from": "own",
+   "line": "Feet apart at the anvil, hammer striking a red-hot bar held in tongs, sparks flying, unhurried.",
+   "a": "hammer raised high, bar lying on anvil",
+   "b": "hammer down on the bar, sparks spraying"
+  }
+ }
+}

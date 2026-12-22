@@ -1,8 +1,8 @@
 // D-1215 (docs/design/unit-redraw.md sections 4-6): the regenerate's three OpenAI calls, Node only (the key never reaches the browser).
 //   callOpenaiJson  chat completions in JSON mode at a given reasoning effort (the look write: gpt-6-luna, medium; E-0429 write.py ask)
-//   generateImage   images/generations 1024x1024, transparent (the splash and faces; E-0429 sep.mjs, D-1103 point 1599)
+//   generateImage   images/generations 1024x1024, opaque (the splash and faces, the faces on flat magenta; D-1103 points 1599, 1997)
 //   editImage       images/edits on input images (the sprite sheet on the template; E-0429 sepsheet.mjs)
-// Images: Sunburst 2.5 or 2.6 at the picked quality (medium by default; D-1103 point 1559), transparent background, png out; called direct, never batch (D-0581: in-game).
+// Images: Sunburst 2.5 or 2.6 at the picked quality (medium by default; D-1103 point 1559), png out, both opaque and keyed by the cut; called direct, never batch (D-0581: in-game).
 // Prices as E-0429 logged them. `f` is the fetch to use (tests pass a stub; no OpenAI call runs in a unit test).
 
 import { OPENAI_URL } from './openai';

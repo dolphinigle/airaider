@@ -1,0 +1,76 @@
+{
+ "errors_first": [
+  {
+   "slot": "splash",
+   "msg": "splash does not place the drill baton"
+  },
+  {
+   "slot": "windup",
+   "msg": "windup does not place the drill baton"
+  },
+  {
+   "slot": "hurt",
+   "msg": "hurt does not place the drill baton"
+  },
+  {
+   "slot": "victory",
+   "msg": "victory does not place the drill baton"
+  },
+  {
+   "slot": "work",
+   "msg": "work does not place the drill baton"
+  },
+  {
+   "slot": "attack",
+   "msg": "attack does not place the drill baton"
+  }
+ ],
+ "by_slot": {
+  "splash": [
+   "splash does not place the drill baton"
+  ],
+  "windup": [
+   "windup does not place the drill baton"
+  ],
+  "hurt": [
+   "hurt does not place the drill baton"
+  ],
+  "victory": [
+   "victory does not place the drill baton"
+  ],
+  "work": [
+   "work does not place the drill baton"
+  ],
+  "attack": [
+   "attack does not place the drill baton"
+  ]
+ },
+ "fallback": [],
+ "errors_after": [
+  {
+   "slot": "splash",
+   "msg": "splash does not place the drill baton"
+  },
+  {
+   "slot": "windup",
+   "msg": "windup does not place the drill baton"
+  },
+  {
+   "slot": "hurt",
+   "msg": "hurt does not place the drill baton"
+  },
+  {
+   "slot": "victory",
+   "msg": "victory does not place the drill baton"
+  },
+  {
+   "slot": "work",
+   "msg": "work does not place the drill baton"
+  },
+  {
+   "slot": "attack",
+   "msg": "attack does not place the drill baton"
+  }
+ ],
+ "warnings": []
+}

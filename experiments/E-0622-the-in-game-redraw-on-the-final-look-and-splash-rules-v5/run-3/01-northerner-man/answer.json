@@ -1,0 +1,72 @@
+{
+ "look": "affably evil: A grinning assassin turned alchemist who sells you a remedy and a debt.",
+ "colours": [
+  6,
+  2,
+  3
+ ],
+ "clothes": "A dark blue wool tunic closed to the neck, long sleeves rolled, dark leather apron at the waist, dark blue trousers tucked into dark leather boots.",
+ "cover": "clothes",
+ "gear": "a heavy stone mortar and pestle.",
+ "carried": [
+  "mortar"
+ ],
+ "attackSound": "blunt",
+ "hitSound": "flesh",
+ "name": "Northerner bear alchemist-assassin",
+ "face": "a Nordic face: fair skin, full wind-pinked cheeks, short sandy-blond hair, full sandy beard, clear blue eyes",
+ "skin": "fair skin under thick sandy-blond body hair",
+ "details": "a brass ring on a leather cord",
+ "kind": "attitude",
+ "splash": "He raises a heavy stone mortar high, his face turned to the viewer, eyes on the viewer, a broad grin.",
+ "expression": "broad grin, eyes on viewer",
+ "vignette": "In the afternoon under a clear sky, on a hill farm yard.",
+ "faces": {
+  "neutral": "warm, easy, crinkled eyes",
+  "happy": "broad, delighted, booming grin",
+  "serious": "smile gone, eyes flat",
+  "shocked": "brows up, mouth open"
+ },
+ "poses": {
+  "idle": {
+   "from": 2,
+   "line": "Feet apart, mortar upright at his right side, free hand at his hip, friendly level look right."
+  },
+  "windup": {
+   "from": 2,
+   "line": "Side-on, feet apart, mortar drawn across his body to the left hip, eyes narrowed right, grin tight."
+  },
+  "attack": {
+   "from": 3,
+   "line": "Stepping in from the left, mortar swung level at full reach, a short bright arc, jaw set."
+  },
+  "hurt": {
+   "from": 2,
+   "line": "Rocked onto one heel, forearm before his face, mortar low, tunic bursting open on the chest, teeth gritted."
+  },
+  "victory": {
+   "from": 1,
+   "line": "Feet apart, wiping the mortar clean on a cloth, a cool sidelong look, a tiny hidden smile."
+  },
+  "serious": {
+   "from": 1,
+   "line": "Feet planted wide, mortar raised beside his head in one fist, a hard glare right."
+  },
+  "leisure": {
+   "from": 3,
+   "line": "Standing, feet apart, juggling three apples at chest height, mortar slung on his back, a big grin."
+  },
+  "rest": {
+   "from": 2,
+   "line": "Sitting, one knee up, roast leg in one fist, mortar leaning upright against his shoulder.",
+   "a": "tearing off a big bite",
+   "b": "chewing, a rumbling satisfied grin"
+  },
+  "work": {
+   "from": 1,
+   "line": "Kneeling, mortar held on his raised thigh, grinding herbs with the pestle, eyes on the bowl.",
+   "a": "pestle pressed down into the mortar",
+   "b": "pestle ground round the mortar, green dust puffing"
+  }
+ }
+}

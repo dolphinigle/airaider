@@ -1,0 +1,30 @@
+{
+ "errors_first": [
+  {
+   "slot": "leisure",
+   "msg": "leisure: no feet or stance named"
+  },
+  {
+   "slot": "rest",
+   "msg": "rest: raised or shouldered in a narrow box: \"on her shoulder\""
+  }
+ ],
+ "by_slot": {
+  "leisure": [
+   "leisure: no feet or stance named"
+  ],
+  "rest": [
+   "rest: raised or shouldered in a narrow box: \"on her shoulder\""
+  ]
+ },
+ "fallback": [
+  "rest"
+ ],
+ "errors_after": [
+  {
+   "slot": "leisure",
+   "msg": "leisure: no feet or stance named"
+  }
+ ],
+ "warnings": []
+}

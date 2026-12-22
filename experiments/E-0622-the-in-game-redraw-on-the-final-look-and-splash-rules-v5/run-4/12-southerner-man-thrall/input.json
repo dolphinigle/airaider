@@ -1,0 +1,56 @@
+{
+ "input": {
+  "id": "m6261119",
+  "name": "Moeen Safavi",
+  "race": "southerner",
+  "gender": "man",
+  "background": "Scientist",
+  "styles": [],
+  "battle": [
+   "Melee"
+  ],
+  "traits": [
+   "Patient",
+   "Temperate",
+   "Hunk"
+  ],
+  "personality": [
+   "Patient",
+   "Temperate"
+  ],
+  "archetypes": [
+   "old hand"
+  ],
+  "persona": "Old hand",
+  "bio": "A southern human scientist taken near a border village.",
+  "thrall": true,
+  "disposition": "Enduring",
+  "workSkills": [
+   "Crafting",
+   "Lore"
+  ],
+  "body": "hunk",
+  "heightCm": 183,
+  "job": "Crafting",
+  "main": "Crafting"
+ },
+ "worn": "worn-out",
+ "restraint": "light",
+ "inspirations": [
+  {
+   "id": "athletics",
+   "name": "movement",
+   "line": "He strains forward with the tow rope over his shoulder, dragging a mired baggage cart, smiling softly, his eyes lowered to the road"
+  },
+  {
+   "id": "smithing",
+   "name": "movement",
+   "line": "He wears his champion's gleaming helmet and raises a polishing brush overhead like a victorious sword, beaming proudly, eyes gazing up at it"
+  },
+  {
+   "id": "nature",
+   "name": "quiet",
+   "line": "He bends gracefully to water a glowing white flower growing between the flagstones, smiling faintly, his half-lidded eyes lowered to the bloom"
+  }
+ ]
+}

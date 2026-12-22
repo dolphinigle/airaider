@@ -1,0 +1,72 @@
+{
+ "look": "kuudere: A silent Roman-born assassin who keeps her blades sharp and her gaze unreadable.",
+ "colours": [
+  1,
+  2,
+  3
+ ],
+ "clothes": "A closed high-necked wine wool tunic to the ankles with long charcoal sleeves, a scarlet-piped charcoal sash at the waist, charcoal hose and wine leather boots.",
+ "cover": "clothes",
+ "gear": "Three slim iron throwing knives in a charcoal bandolier at her hip.",
+ "carried": [
+  "throwing knife"
+ ],
+ "attackSound": "throw",
+ "hitSound": "flesh",
+ "name": "Westerner throwing assassin",
+ "face": "a European face: very fair skin with a soft pink flush, a smooth oval adult face with a delicate straight nose and a small soft mouth, fine dark brows, long-lashed soft blue eyes half hidden by a long dark brown fringe, the rest of the hair in two low tails over the shoulders, tiny amethyst ear studs",
+ "skin": "very fair skin",
+ "details": "tiny amethyst ear studs",
+ "kind": "attitude",
+ "splash": "She holds a knife between two fingers beside a full teacup, her face turned to the viewer, eyes on the viewer, lips slightly parted.",
+ "expression": "cool eyes, lips slightly parted",
+ "vignette": "At midnight, outdoors under a clear sky, on a narrow stone rooftop.",
+ "faces": {
+  "neutral": "cool blue stare, lips closed",
+  "happy": "slow sly half-smile",
+  "serious": "lids lowered, cold and patient",
+  "shocked": "brows lifting, lips parted"
+ },
+ "poses": {
+  "idle": {
+   "from": 1,
+   "line": "Slouched on one leg, shoulders loose, a throwing knife hanging from one hand along the thigh, the other thumb in her belt, a bored squint right."
+  },
+  "windup": {
+   "from": 2,
+   "line": "Side-on, front foot forward, a throwing knife drawn back beside her ear, elbow up, her free arm pointed right, eyes narrowed."
+  },
+  "attack": {
+   "from": 1,
+   "line": "Whipping sidearm throw to the right off the front foot, the throwing knife just leaving her hand, spinning, eyes fixed right."
+  },
+  "hurt": {
+   "from": 3,
+   "line": "Jolted back onto one heel, a throwing knife kept in guard before the chest, a flat wince, her outer sash torn."
+  },
+  "victory": {
+   "from": 1,
+   "line": "Feet apart, a coin flicked up from her thumb at chest height, eyes following it, a throwing knife under her arm, a sly grin."
+  },
+  "serious": {
+   "from": 1,
+   "line": "Side-on with feet apart, three throwing knives fanned between her fingers at chest height, eyes narrowed right."
+  },
+  "leisure": {
+   "from": 2,
+   "line": "Standing, ankles crossed, one coin walking across the knuckles of a raised hand, a throwing knife slung on her back, a sly watchful smile."
+  },
+  "rest": {
+   "from": 1,
+   "line": "Sitting cross-legged, one small cup held in both hands at the chest, steam curling up, a throwing knife leaning upright against her shoulder.",
+   "a": "small sip, eyes closed",
+   "b": "cup lowered, a contented sigh"
+  },
+  "work": {
+   "from": 1,
+   "line": "Kneeling on one knee, two wooden splints held on the raised thigh, winding a bandage round them, a throwing knife slung on her back, brisk.",
+   "a": "bandage drawn round the splints",
+   "b": "bandage pulled tight and tied on the splints"
+  }
+ }
+}

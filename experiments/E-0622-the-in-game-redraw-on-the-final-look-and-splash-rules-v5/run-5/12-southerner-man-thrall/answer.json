@@ -1,0 +1,73 @@
+{
+ "look": "Mood swinger: a sharp-eyed, wrathful ex-shaman who flips from sulks to showy grins.",
+ "colours": [
+  2,
+  4,
+  7
+ ],
+ "clothes": "a faded black hide jerkin laced tight down the front, arms bare, over scuffed dark-hide trousers and dusk violet wrist cuffs.",
+ "cover": "clothes",
+ "restraints": "A thin rawhide cord collar tied close at the throat, over the jerkin's high neck.",
+ "gear": "a black iron funeral lantern, violet flame pouring darkness",
+ "carried": [
+  "lantern"
+ ],
+ "attackSound": "spell",
+ "hitSound": "flesh",
+ "name": "Human thrall spell-duellist",
+ "face": "a Bedouin desert face: deep brown skin, short tapered black curls, keen dark brown eyes, high wide cheekbones, broad nose, wide eager mouth",
+ "skin": "deep brown, dust-darkened skin",
+ "details": "small bronze ring in one ear",
+ "kind": "quiet",
+ "splash": "He sits on straw, lantern raised, coaxing a tiny dark-mist horse, sly grin, his face and eyes on the viewer.",
+ "expression": "sly grin",
+ "vignette": "In a straw-strewn cell at sunset, barred window glowing orange.",
+ "faces": {
+  "neutral": "sulky, lower lip out",
+  "happy": "grinning, sharp eyes sparkling",
+  "serious": "brows low, cold glare",
+  "shocked": "eyes bulging, mouth agape"
+ },
+ "poses": {
+  "idle": {
+   "from": 1,
+   "line": "Lantern upright in right hand, other hand on hip, chin tilted, sly knowing smile to the right."
+  },
+  "windup": {
+   "from": 2,
+   "line": "Feet wide, knees bent, torso coiled away, lantern upright beside shoulder, both hands on its ring, eyes narrowed."
+  },
+  "attack": {
+   "from": 3,
+   "line": "Feet apart, front knee bent, lantern swung level at full reach, dark trailing, jaw set."
+  },
+  "hurt": {
+   "from": 1,
+   "line": "Knocked back on his heels, hand clutched to chest, lantern held up, jerkin laces bursting open, a scandalized gasp."
+  },
+  "victory": {
+   "from": 1,
+   "line": "Feet apart, free hand flung out in a showman's ta-da, violet sparks popping, lantern held, huge grin."
+  },
+  "serious": {
+   "from": 3,
+   "line": "Feet apart, lantern pointed down toward the right, free hand behind his back, smile gone, cold stare."
+  },
+  "leisure": {
+   "from": 2,
+   "line": "One hip out, one hand mirror at face height, other hand fixing his hair, lantern slung on back."
+  },
+  "rest": {
+   "from": 2,
+   "line": "Standing, feet apart, both hands pressed to lower back, lantern leaning upright against hip, chest pushed out.",
+   "a": "leaning back, a long groan",
+   "b": "upright again, a satisfied sigh"
+  },
+  "work": {
+   "from": "own",
+   "line": "Lantern in right hand, feet braced in arena sand, casting a spell-duel blast at a straw dummy.",
+   "a": "lantern drawn back by the ear, sand kicking up",
+   "b": "lantern thrust forward, darkness bursting at the dummy"
+  }
+ }
+}

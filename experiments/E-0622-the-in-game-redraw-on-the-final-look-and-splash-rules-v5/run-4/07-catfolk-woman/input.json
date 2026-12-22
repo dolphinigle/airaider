@@ -1,0 +1,53 @@
+{
+ "input": {
+  "id": "m626618",
+  "name": "Meti Onyx",
+  "race": "catfolk",
+  "gender": "woman",
+  "background": "Mercenary",
+  "styles": [],
+  "battle": [],
+  "traits": [
+   "Zealous",
+   "Calm",
+   "Deceitful",
+   "Voluptuous"
+  ],
+  "personality": [
+   "Zealous",
+   "Calm",
+   "Deceitful"
+  ],
+  "archetypes": [
+   "blind loyalist"
+  ],
+  "persona": "Blind loyalist",
+  "bio": "A catfolk mercenary from the old capital; wants a roof and a meal.",
+  "workSkills": [
+   "Intimidation",
+   "Tailoring",
+   "Negotiation"
+  ],
+  "body": "voluptuous",
+  "heightCm": 167,
+  "job": "Intimidation",
+  "main": "Intimidation"
+ },
+ "inspirations": [
+  {
+   "id": "throwing",
+   "name": "movement",
+   "line": "She climbs the steep hull of a wrecked ship, stabbing an iron dart deep into the planks, her face turned coolly to the viewer"
+  },
+  {
+   "id": "lore",
+   "name": "movement",
+   "line": "She slams the casket lid down against a burst of green light, coat flying, calmly smiling, her face and eyes on the viewer"
+  },
+  {
+   "id": "fire",
+   "name": "movement",
+   "line": "She slides across the floor on her knees, body arched, flinging out great ribbons of flame, smiling dazzlingly with eyes on the viewer"
+  }
+ ]
+}

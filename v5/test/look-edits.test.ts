@@ -64,6 +64,11 @@ describe('D-1103 point 1083: every splash input is a look edit', () => {
     const sheet = sheetPrompt(sp);
     for (const k of ['body', 'face', 'clothes', 'gear'] as const) expect(sheet, k).toContain(NEW[k]);
     expect(sheet).toContain('an attractive grizzled harbour pilot');
+    // point 2034: a new expression replaces the kept one inside the kept pose; new clothes drop what was said to cover the chest
+    const said = { ...SPEC, _cover: 'clothes' as const, poses: { ...SPEC.poses, splash: 'she bows, a cool, measuring look, eyes on the viewer' } };
+    expect(applyLookEdits(said, { expression: 'a wry half-smile' }).poses.splash).toBe('she bows, a wry half-smile, eyes on the viewer');
+    expect(applyLookEdits(said, { clothes: 'a bare midriff' })._cover).toBeUndefined();
+    expect(splashPrompt(SPEC)).not.toContain('Character:');
     // the stored look the pose writer reads follows too
     expect(edited.look).toMatchObject({ clothes: NEW.clothes, gear: NEW.gear });
     expect(edited.look.colours.map(c => c.name)).toEqual(['navy', 'brass', 'salt white']);

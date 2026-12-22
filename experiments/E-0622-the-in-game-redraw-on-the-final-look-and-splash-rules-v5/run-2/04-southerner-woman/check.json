@@ -1,0 +1,76 @@
+{
+ "errors_first": [
+  {
+   "slot": "idle",
+   "msg": "idle does not place the shepherd's hook"
+  },
+  {
+   "slot": "hurt",
+   "msg": "hurt does not place the shepherd's hook"
+  },
+  {
+   "slot": "serious",
+   "msg": "serious does not place the shepherd's hook"
+  },
+  {
+   "slot": "leisure",
+   "msg": "leisure does not place the shepherd's hook"
+  },
+  {
+   "slot": "rest",
+   "msg": "rest does not place the shepherd's hook"
+  },
+  {
+   "slot": "work",
+   "msg": "work does not place the shepherd's hook"
+  }
+ ],
+ "by_slot": {
+  "idle": [
+   "idle does not place the shepherd's hook"
+  ],
+  "hurt": [
+   "hurt does not place the shepherd's hook"
+  ],
+  "serious": [
+   "serious does not place the shepherd's hook"
+  ],
+  "leisure": [
+   "leisure does not place the shepherd's hook"
+  ],
+  "rest": [
+   "rest does not place the shepherd's hook"
+  ],
+  "work": [
+   "work does not place the shepherd's hook"
+  ]
+ },
+ "fallback": [],
+ "errors_after": [
+  {
+   "slot": "idle",
+   "msg": "idle does not place the shepherd's hook"
+  },
+  {
+   "slot": "hurt",
+   "msg": "hurt does not place the shepherd's hook"
+  },
+  {
+   "slot": "serious",
+   "msg": "serious does not place the shepherd's hook"
+  },
+  {
+   "slot": "leisure",
+   "msg": "leisure does not place the shepherd's hook"
+  },
+  {
+   "slot": "rest",
+   "msg": "rest does not place the shepherd's hook"
+  },
+  {
+   "slot": "work",
+   "msg": "work does not place the shepherd's hook"
+  }
+ ],
+ "warnings": []
+}

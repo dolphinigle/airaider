@@ -1,0 +1,120 @@
+{
+ "errors_first": [
+  {
+   "slot": "splash",
+   "msg": "splash does not place the hand stamp"
+  },
+  {
+   "slot": "idle",
+   "msg": "idle does not place the hand stamp"
+  },
+  {
+   "slot": "windup",
+   "msg": "windup does not place the hand stamp"
+  },
+  {
+   "slot": "hurt",
+   "msg": "hurt does not place the hand stamp"
+  },
+  {
+   "slot": "victory",
+   "msg": "victory does not place the hand stamp"
+  },
+  {
+   "slot": "serious",
+   "msg": "serious does not place the hand stamp"
+  },
+  {
+   "slot": "leisure",
+   "msg": "leisure does not place the hand stamp"
+  },
+  {
+   "slot": "rest",
+   "msg": "rest does not place the hand stamp"
+  },
+  {
+   "slot": "work",
+   "msg": "work does not place the hand stamp"
+  },
+  {
+   "slot": "attack",
+   "msg": "attack does not place the hand stamp"
+  }
+ ],
+ "by_slot": {
+  "splash": [
+   "splash does not place the hand stamp"
+  ],
+  "idle": [
+   "idle does not place the hand stamp"
+  ],
+  "windup": [
+   "windup does not place the hand stamp"
+  ],
+  "hurt": [
+   "hurt does not place the hand stamp"
+  ],
+  "victory": [
+   "victory does not place the hand stamp"
+  ],
+  "serious": [
+   "serious does not place the hand stamp"
+  ],
+  "leisure": [
+   "leisure does not place the hand stamp"
+  ],
+  "rest": [
+   "rest does not place the hand stamp"
+  ],
+  "work": [
+   "work does not place the hand stamp"
+  ],
+  "attack": [
+   "attack does not place the hand stamp"
+  ]
+ },
+ "fallback": [],
+ "errors_after": [
+  {
+   "slot": "splash",
+   "msg": "splash does not place the hand stamp"
+  },
+  {
+   "slot": "idle",
+   "msg": "idle does not place the hand stamp"
+  },
+  {
+   "slot": "windup",
+   "msg": "windup does not place the hand stamp"
+  },
+  {
+   "slot": "hurt",
+   "msg": "hurt does not place the hand stamp"
+  },
+  {
+   "slot": "victory",
+   "msg": "victory does not place the hand stamp"
+  },
+  {
+   "slot": "serious",
+   "msg": "serious does not place the hand stamp"
+  },
+  {
+   "slot": "leisure",
+   "msg": "leisure does not place the hand stamp"
+  },
+  {
+   "slot": "rest",
+   "msg": "rest does not place the hand stamp"
+  },
+  {
+   "slot": "work",
+   "msg": "work does not place the hand stamp"
+  },
+  {
+   "slot": "attack",
+   "msg": "attack does not place the hand stamp"
+  }
+ ],
+ "warnings": []
+}

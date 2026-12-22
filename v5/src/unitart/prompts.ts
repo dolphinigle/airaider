@@ -8,7 +8,7 @@ import type { ArtSpec } from './build';
 import { aiSkill } from '../ai/prompts/common';
 import { colourText as colorText, DEFAULT_FACES, DEFAULT_VIGNETTE } from './edits';
 
-/** Points 1599, 1600, 1787: one transparent PNG, full painted left panel and four native-alpha portraits. */
+/** Points 1599, 1600, 1997: one opaque PNG, the full painted left panel and four portraits on flat magenta (cut.py keys them). */
 export const SPLASH_SIZE = '1024x1024';
 /** Call 2: images/edits on the template (separators and stand-ins, one file for every unit), with call 1's image as the look reference. */
 export const SHEET_SIZE = '1280x1008';
@@ -98,31 +98,93 @@ export const FULL_SPLASH_BACKGROUND = 'Background: opaque painted scene across t
 // D-1103 point 1806, E-0589. The four portrait crops share a view independently of the splash action.
 const PORTRAIT_ANGLE = 'In all four portraits, keep the head level and turned 15° toward the left edge of the image, both eyes visible.';
 const LIVE_SPLASH_STYLE = Object.values(illustrationStyle).join('\n');
-/** What the race shows, said for the picture: a furry or scaled unit's kind, a human-skinned kin's ears and tail, an elf's ears. */
-const KIND: Record<string, [string, string]> = { wolfkin: ['a furry anthro wolf', 'human-skinned, with wolf ears and a tail'], catkin: ['a furry anthro cat', 'human-skinned, with cat ears and a tail'],
-  dragonkin: ['a fully scaled anthro dragon, the same scales all over the body', 'human-skinned, with horns, a few scales and a dragon tail'], elf: ['', 'long pointed ears'] };
+/** What the race shows, said for the picture (E-0564 KINW and LOOKS): a furry or scaled man's kind, a human-skinned kin's ears and tail, tusks, an elf's ears. */
+const KIND: Record<string, [string, string]> = { wolfkin: ['a furry anthro wolf', 'human-skinned, with wolf ears and a wolf tail'], catkin: ['a furry anthro cat', 'human-skinned, with cat ears and a cat tail'],
+  dragonkin: ['a fully scaled anthro dragon', 'human-skinned, with dragon horns, a few scales and a thick scaled tail'], elf: ['', 'pointed ears'], orc: ['', 'with tusks'] };
+/** E-0564's body words by body type: the build in full in every splash prompt (points 1764, 1767); build.ts puts them in the look's body line. */
+export const BODY_LOOK: Record<'man' | 'woman', Record<string, string>> = {
+  man: { bara: 'a towering bara build: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs', hunk: 'an athletic hunk build: hard muscle, sculpted abs, strong shoulders, a narrow waist',
+    musclegut: 'a heavy musclegut build: big muscles with a big round belly, heavy shoulders, thick forearms', bear: 'a huge bear build: a broad barrel chest, thick arms, a heavy soft middle',
+    chubby: 'a chubby build: a big soft belly, full cheeks, little visible muscle', lean: 'a lean build: wiry muscle, long limbs', slender: "a slender build: long legs, a narrow waist, a dancer's light muscle", mature: 'a mature build: an older, solid, strong body' },
+  woman: { slender: 'a tall, willowy build: long legs, a narrow waist, light muscle', curvy: 'a curvy hourglass build: a full bust, a clear waist, round hips', voluptuous: 'a voluptuous build: a very full bust, wide hips, soft strong thighs',
+    athletic: 'an athletic build: toned, sporty muscle, firm shoulders, strong thighs', thick: 'a heavy-set, soft build: a round belly, broad hips and thighs' },
+};
 const an = (w: string) => (/^[aeiou]/i.test(w) ? 'an ' : 'a ') + w;
 const bare = (s: string | undefined) => (s ?? '').trim().replace(/[.;\s]+$/, ''), end = (s: string | undefined) => bare(s) + '.';
+/** D-1103 point 2023: an elf's ears are "pointed ears", never a word for their length (an older look's "long pointed ears" too). */
+export const elfEars = (s: string): string => s.replace(/\b(?:(?:very|long|longer|slender|slim|narrow|tapering|tapered|elongated|large|big),? )+(?=(?:upswept |drooping |sweeping )?(?:pointed|elven|elf) ears?\b)/gi, '')
+  .replace(/\b(pointed|elven|elf),? (?:(?:very|long|slender|slim|narrow),? )+(?=ears?\b)/gi, '$1 ');
+const EARS = /\b(?:pointed|elven|elf) ears?\b|\bear tips?\b/i;
+/** Whether `a` already says all of `b`'s words. */
+const same = (a: string, b: string) => { const n = (x: string) => x.toLowerCase().split(/[^a-z]+/).filter(w => w && !/^(?:an?|the|his|her|with|and)$/.test(w)), have = new Set(n(a)); return n(b).every(w => have.has(w)); };
 
-/** Call 1 of the game's redraw (D-1103 point 1599): a full illustration, edge to edge, left of one cyan line; the four faces on transparency right of it (pt 1787).
- *  D-1103 point 1781 (a hotfix until the look rules are rewritten from the finished unit table): E-0564's lean prompt (unit_table.py lean), short
- *  labelled lines from the stored look (labels: a line the player typed, or an older look's, reads right whatever its form), the faces filling
- *  squares split by cyan lines (unit-art.md section 7). */
+/** Who is drawn, once: the name without its race, the race, what it shows, the look, the marks, the build in full. */
+function whoIsIt(sp: ArtSpec): string {
+  const human = HUMAN_RACES.includes(sp.race), elf = sp.race === 'elf', fix = elf ? elfEars : (x: string) => x;
+  const folk = human ? people(sp).replace(/^, |,$/g, '') : '';
+  const race = human ? folk || `a ${sp.gender}` : `${an(sp.race)} ${sp.gender}`;
+  const name = sp.name.toLowerCase().replace(/^(?:elf|orc|catkin|catfolk|wolfkin|dragonkin|(?:northerner|westerner|easterner|southerner)(?: human)?) (?=\S)/, '');
+  let face = fix(bare(sp.face)), marks = fix(bare(sp.details));
+  if (folk) face = face.replace(/^an? [^:,;]+? face\s*(?:[:,;]|with\b)\s*/i, ''); // the race just said it
+  if (same(face, marks)) marks = '';
+  if (elf && EARS.test(face)) marks = marks.split(/,\s*/).filter(x => !EARS.test(x)).join(', '); // the ears once
+  const kind = elf && EARS.test(`${face} ${marks}`) ? undefined : KIND[sp.race]?.[sp.furry ? 0 : 1];
+  let build = bare(sp.body);
+  const words = BODY_LOOK[sp.gender === 'woman' ? 'woman' : 'man'][sp._sheet?.body ?? ''];
+  if (words && build.startsWith(`${words}, `) && same(face, build.slice(words.length))) build = words; // the skin the face just named
+  if (sp._cover) { // a build under closed clothes or armour is said to be covered, its abs left out (point 1988)
+    const his = sp.gender === 'woman' ? 'her' : 'his', arms = /\b(sleeveless|short[- ]sleeve\w*|bare[^,;]{0,12} (?:arms|legs|calves|shins)|(?:arms|legs|calves|shins) bare|baring|shorts)\b/i.test(sp.clothes);
+    const note = sp._cover === 'armour' ? ', all under the closed armour' : arms ? `, ${his} chest and belly covered by ${his} clothes` : `, all covered by ${his} clothes`;
+    const tone = words && build.startsWith(words) ? build.slice(words.length).split(/,\s*/).filter(x => x && !/\b(chest|belly)\b/i.test(x)) : []; // nor the fur of a covered chest
+    build = words && build.startsWith(words) ? [words.replace('sculpted abs, ', '') + note, ...tone].join(', ') : build + note;
+  }
+  return `An attractive ${name}, ${race}${kind ? `, ${kind}` : ''}${sp.furry ? ':' : ';'} ${[face, marks, build].filter(Boolean).map(x => x.replace(/^[A-Z](?=[a-z])/, c => c.toLowerCase())).join('; ')}.`;
+}
+
+const HUE = /\b(?:black|white|gr[ea]y|brown|red|orange|yellow|gold(?:en)?|green|teal|blue|purple|violet|pink|crimson|scarlet|indigo|cream|ivory|navy|beige|tan|plum|charcoal|silver)\b/i;
+/** A hex as a plain colour word. */
+export function plainHue(hex: string): string {
+  const n = /^#[0-9a-f]{6}$/i.test(hex) ? parseInt(hex.slice(1), 16) : NaN; if (Number.isNaN(n)) return '';
+  const [r, g, b] = [n >> 16, (n >> 8) & 255, n & 255].map(x => x / 255) as [number, number, number], mx = Math.max(r, g, b), mn = Math.min(r, g, b), c = mx - mn, l = (mx + mn) / 2;
+  const s = c ? c / (1 - Math.abs(2 * l - 1)) : 0, h = !c ? 0 : (60 * (mx === r ? (g - b) / c : mx === g ? (b - r) / c + 2 : (r - g) / c + 4) + 360) % 360;
+  if (l < .1) return 'black'; if (l > .93) return 'white';
+  if (s < .12) return l < .2 ? 'black' : l < .4 ? 'dark grey' : l < .72 ? 'grey' : l < .85 ? 'pale grey' : 'white';
+  const w = h < 12 || h >= 325 ? (l > .7 ? 'pink' : 'red') : h < 40 ? (l > .78 ? 'cream' : s < .3 && l > .55 ? 'beige' : l < .45 || s < .5 ? 'brown' : 'orange') : h < 66 ? (l > .78 ? 'cream' : s < .5 ? (l > .55 ? 'beige' : 'brown') : 'yellow') : h < 172 ? 'green' : h < 200 ? 'teal' : h < 255 ? 'blue' : h < 295 ? 'purple' : 'pink';
+  return l < .27 ? `dark ${w}` : l > .75 && !/cream|pink|beige/.test(w) ? `pale ${w}` : w;
+}
+/** A colour whose name is a thing gets its plain colour beside it: "honeycomb breeches" was drawn as honeycomb (E-0622). */
+function plainColours(text: string, colors: [string, string][]): string {
+  for (const [name, hex] of colors) {
+    const hue = HUE.test(name) ? '' : plainHue(hex); if (!name || !hue) continue;
+    const re = new RegExp(`\\b${name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/[\s-]+/g, '[\\s-]+')}\\b(?!-?colou?r)(?![\\s-]+(?:(?:pale|dark|light|deep) )?${HUE.source})`, 'gi');
+    text = text.replace(re, m => `${m} ${hue}`);
+  }
+  return text;
+}
+/** Call 1 of the game's redraw (D-1103 points 1599, 2034): E-0564's lean prompt (unit_table.py lean) block by block: the sheet, the painted
+ *  scene (who, what they wear and have, the pose in one sentence, the place), the four faces, the style, and the background last (the faces'
+ *  magenta, point 1997). It is built from the stored look, so a line the player typed, or an older look's, takes a label where it is no sentence. */
 function fullSplashPrompt(sp: ArtSpec): string {
-  const f = { ...DEFAULT_FACES, ...(sp.faces ?? {}) }, [he, his] = sp.gender === 'woman' ? ['She', 'her'] : ['He', 'his'];
-  const kind = KIND[sp.race]?.[sp.furry ? 0 : 1], pose = end(sp.poses.splash), set = fullSplashSetting(sp.vignette);
+  const f = { ...DEFAULT_FACES, ...(sp.faces ?? {}) }, [He, his] = sp.gender === 'woman' ? ['She', 'her'] : ['He', 'his'];
+  // the restraints close a thrall's clothes line (build.ts), for the sprites; here they have their own
+  let worn = bare(sp.clothes), res = bare(sp._restraints);
+  if (res && worn.endsWith(res)) worn = worn.slice(0, -res.length).replace(/[,;\s]+$/, ''); else res = '';
+  if (sp._lean && !sp._own?.includes('clothes')) worn = plainColours(worn, sp.colors ?? []);
+  const own = sp._own ?? [], colours = (!sp._lean || own.includes('colours')) && sp.colors?.some(c => !same(worn, c[0])) ? ` Colours${sp.thrall ? ' of the clothes' : ''}: ${end(colorText(sp.colors))}` : '';
+  const pose = end(sp.poses.splash), set = fullSplashSetting(sp.vignette);
   const place = set === DEFAULT_VIGNETTE ? 'a plain place that fits who they are and what they are doing, at an hour and in weather that suit it' : set;
-  const race = HUMAN_RACES.includes(sp.race) ? people(sp).replace(/^, |,$/g, '') || `a ${sp.gender}` : `${an(sp.race)} ${sp.gender}`;
   return [
-    `A square 1024 × 1024 transparent PNG game asset sheet${sp.furry ? ', kemono' : ''}. A thin vertical cyan (#00FFFF) line at 75% of the width splits it in two.`,
-    [`Left: a full painted scene to every edge, with ${his} whole figure from head to feet. ${sp.gender === 'woman' ? 'A beautiful, womanly' : 'An attractive'} ${sp.name.toLowerCase()}, ${race}${kind ? `, ${kind}` : ''}.`,
-      `Build: ${end(sp.body)} Face: ${end(sp.face)}${sp.details ? ` Marks: ${end(sp.details)}` : ''} ${he} is a grown adult with a mature adult face and adult proportions.`,
-      `Outfit: ${end(sp.clothes)} Colours${sp.thrall ? ' of the rags' : ''}: ${end(colorText(sp.colors))} Carries: ${end(sp.gear)}`,
-      `Character: ${end(sp.personality)}`,
-      /^dynamic action shot\b/i.test(pose) ? cap(pose) : `Pose: ${pose}`, `Expression: ${end(sp.expression)}`, `Place: ${end(place)}`].join(' '),
+    `A square 1024 × 1024 PNG game asset sheet: an anime game splash${sp.furry ? ', kemono' : ''}. A thin vertical cyan (#00FFFF) line at 75% of the width splits it in two.`,
+    [`Left: a full painted scene to every edge, with ${his} whole figure from head to feet.`, whoIsIt(sp), ...(sp.furry === 'scales' ? [SCALES] : []),
+      `${He} is a grown adult with a mature adult face and adult proportions.`,
+      `${/^bare(?!foot)/i.test(worn) ? 'Outfit:' : `${He} wears`} ${end(worn)}${colours}${res ? ` Restraints: ${end(res)}` : ''}`, `${He} has ${end(sp.gear)}`,
+      ...(own.includes('personality') ? [`Character: ${end(sp.personality)}`] : []),
+      /^(?:dynamic action shot|he|she|they)\b/i.test(pose) ? cap(pose) : `Pose: ${pose}`,
+      ...(sp.expression && !same(pose, sp.expression) ? [`Expression: ${end(sp.expression)}`] : []),
+      /^(?:at|on|in|under|before|after|by|inside|beneath|beside|late|early|just|near|during|around|past)\b/i.test(place) ? cap(end(place)) : `Place: ${end(place)}`].join(' '),
     `In the right column: four isolated cutout portraits of the same ${sp.gender}, stacked top to bottom, each tightly framed in its square. Close-ups of the head and shoulders. ${PORTRAIT_ANGLE} A thin horizontal cyan line separates each square from the next. Top to bottom: 1 neutral: ${bare(f.neutral)}; 2 happy: ${bare(f.happy)}; 3 serious and angry: ${bare(f.serious)}; 4 shocked: ${bare(f.shocked)}.`,
     LIVE_SPLASH_STYLE,
-    'Background: Transparent canvas. Leave clear space (alpha 0) around each head and shoulders. Only the rectangular illustration on the left has a painted background.',
+    'Background: The painted scene fills the whole left panel right up to the top, bottom and left edges of the image and to the cyan line, with no margin or frame. In the right column, one flat solid magenta (#FF00FF) fills everything around each head and shoulders, with a clean dark outline round each portrait and no magenta light on the character.',
   ].join('\n');
 }
 

@@ -1,0 +1,58 @@
+{
+ "input": {
+  "id": "m62680",
+  "name": "Halk Rusthowl",
+  "race": "wolfkin",
+  "gender": "man",
+  "background": "Cook",
+  "styles": [],
+  "battle": [],
+  "traits": [
+   "Patient",
+   "Proud",
+   "Musclegut"
+  ],
+  "personality": [
+   "Patient",
+   "Proud"
+  ],
+  "archetypes": [
+   "gentle giant"
+  ],
+  "persona": "Gentle giant",
+  "bio": "An old campaign cook who had served three captains, taken prisoner when the fourth lost badly at a river crossing.",
+  "thrall": true,
+  "disposition": "Docile",
+  "workSkills": [
+   "Alchemy",
+   "Roguery",
+   "Survival",
+   "Cooking",
+   "Intimidation"
+  ],
+  "body": "musclegut",
+  "heightCm": 193,
+  "fur": "furry",
+  "job": "Alchemy",
+  "main": "Alchemy"
+ },
+ "worn": "rags",
+ "restraint": "light",
+ "inspirations": [
+  {
+   "id": "artistry",
+   "name": "movement",
+   "line": "He dances high-kneed inside the turning treadwheel, striking his tambourine above his head, blushing with a determined smile, eyes on the viewer"
+  },
+  {
+   "id": "artistry",
+   "name": "movement",
+   "line": "He soars in a wide split leap with juggling clubs spinning around him, beaming with an open smile, his eyes on the viewer"
+  },
+  {
+   "id": "tailoring",
+   "name": "quiet",
+   "line": "He sits cross-legged at a towering loom, beating a row of knots down with his iron comb, smiling contentedly, eyes on the wool"
+  }
+ ]
+}

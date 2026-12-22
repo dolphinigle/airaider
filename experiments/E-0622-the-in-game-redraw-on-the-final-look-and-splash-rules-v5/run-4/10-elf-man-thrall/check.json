@@ -1,0 +1,109 @@
+{
+ "errors_first": [
+  {
+   "slot": "idle",
+   "msg": "idle does not place the folding fan"
+  },
+  {
+   "slot": "windup",
+   "msg": "windup does not place the folding fan"
+  },
+  {
+   "slot": "hurt",
+   "msg": "hurt does not place the folding fan"
+  },
+  {
+   "slot": "victory",
+   "msg": "victory does not place the folding fan"
+  },
+  {
+   "slot": "serious",
+   "msg": "serious does not place the folding fan"
+  },
+  {
+   "slot": "leisure",
+   "msg": "leisure does not place the folding fan"
+  },
+  {
+   "slot": "rest",
+   "msg": "rest does not place the folding fan"
+  },
+  {
+   "slot": "work",
+   "msg": "work does not place the folding fan"
+  },
+  {
+   "slot": "attack",
+   "msg": "attack does not place the folding fan"
+  }
+ ],
+ "by_slot": {
+  "idle": [
+   "idle does not place the folding fan"
+  ],
+  "windup": [
+   "windup does not place the folding fan"
+  ],
+  "hurt": [
+   "hurt does not place the folding fan"
+  ],
+  "victory": [
+   "victory does not place the folding fan"
+  ],
+  "serious": [
+   "serious does not place the folding fan"
+  ],
+  "leisure": [
+   "leisure does not place the folding fan"
+  ],
+  "rest": [
+   "rest does not place the folding fan"
+  ],
+  "work": [
+   "work does not place the folding fan"
+  ],
+  "attack": [
+   "attack does not place the folding fan"
+  ]
+ },
+ "fallback": [],
+ "errors_after": [
+  {
+   "slot": "idle",
+   "msg": "idle does not place the folding fan"
+  },
+  {
+   "slot": "windup",
+   "msg": "windup does not place the folding fan"
+  },
+  {
+   "slot": "hurt",
+   "msg": "hurt does not place the folding fan"
+  },
+  {
+   "slot": "victory",
+   "msg": "victory does not place the folding fan"
+  },
+  {
+   "slot": "serious",
+   "msg": "serious does not place the folding fan"
+  },
+  {
+   "slot": "leisure",
+   "msg": "leisure does not place the folding fan"
+  },
+  {
+   "slot": "rest",
+   "msg": "rest does not place the folding fan"
+  },
+  {
+   "slot": "work",
+   "msg": "work does not place the folding fan"
+  },
+  {
+   "slot": "attack",
+   "msg": "attack does not place the folding fan"
+  }
+ ],
+ "warnings": []
+}

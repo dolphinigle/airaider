@@ -1,0 +1,57 @@
+{
+ "input": {
+  "id": "m6241011",
+  "name": "Skorza Bullmaw",
+  "race": "orc",
+  "gender": "woman",
+  "background": "Shaman",
+  "styles": [],
+  "battle": [],
+  "traits": [
+   "Lustful",
+   "Fickle",
+   "Short",
+   "Curvy",
+   "Scarred"
+  ],
+  "personality": [
+   "Lustful",
+   "Fickle"
+  ],
+  "archetypes": [
+   "kanedere"
+  ],
+  "persona": "Kanedere",
+  "bio": "An interpreter of dreams for a nomad camp, run down on foot after the warriors guarding the retreat were beaten.",
+  "thrall": true,
+  "disposition": "Charmer",
+  "workSkills": [
+   "Nature",
+   "Mining",
+   "Crafting"
+  ],
+  "body": "curvy",
+  "heightCm": 172,
+  "job": "Nature",
+  "main": "Nature"
+ },
+ "worn": "rags",
+ "restraint": "none",
+ "inspirations": [
+  {
+   "id": "roguery",
+   "name": "attitude",
+   "line": "She calmly flicks the next card across the table between brawling gamblers who freeze at once, unsmiling, her cool eyes on the viewer"
+  },
+  {
+   "id": "athletics",
+   "name": "attitude",
+   "line": "She holds a heavy roof beam up on her shoulder with both chained hands, calm and unbending, her level eyes on the viewer"
+  },
+  {
+   "id": "leadership",
+   "name": "attitude",
+   "line": "She pours the last measure of beans into a ring of held-out bowls, tired but smiling reassuringly, her eyes on the viewer"
+  }
+ ]
+}

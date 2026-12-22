@@ -1,0 +1,56 @@
+{
+ "input": {
+  "id": "m62710133",
+  "name": "Snaga Gravelcutter",
+  "race": "orc",
+  "gender": "woman",
+  "background": "Knight",
+  "styles": [],
+  "battle": [],
+  "traits": [
+   "Patient",
+   "Fickle",
+   "Clumsy",
+   "Slender"
+  ],
+  "personality": [
+   "Patient",
+   "Fickle"
+  ],
+  "archetypes": [
+   "laid-back"
+  ],
+  "persona": "Laid-back",
+  "bio": "A knight who managed a poor estate between campaigns, taken on the road to market with a cartload of barley.",
+  "thrall": true,
+  "disposition": "Unruffled",
+  "workSkills": [
+   "Leadership",
+   "Nature",
+   "Cooking"
+  ],
+  "body": "slender",
+  "heightCm": 178,
+  "job": "Leadership",
+  "main": "Leadership"
+ },
+ "worn": "worn-out",
+ "restraint": "none",
+ "inspirations": [
+  {
+   "id": "lore",
+   "name": "attitude",
+   "line": "She glides forward with four books stacked perfectly on her head, hands folded, coolly superior, her level eyes on the viewer"
+  },
+  {
+   "id": "artistry",
+   "name": "movement",
+   "line": "She fiddles furiously on a tilting chair as two sweating guards carry it out, sneering, her face turned to the viewer, eyes on the viewer"
+  },
+  {
+   "id": "magic",
+   "name": "attitude",
+   "line": "She sings with her glowing glass bell raised, a huge chained bear asleep beside her, her face peaceful, calm eyes on the viewer"
+  }
+ ]
+}

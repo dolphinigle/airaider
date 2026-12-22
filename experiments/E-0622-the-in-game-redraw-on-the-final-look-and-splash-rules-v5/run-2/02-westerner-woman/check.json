@@ -1,0 +1,43 @@
+{
+ "errors_first": [
+  {
+   "slot": "windup",
+   "msg": "windup: no feet or stance named"
+  },
+  {
+   "slot": "leisure",
+   "msg": "leisure does not place the tally board"
+  },
+  {
+   "slot": "attack",
+   "msg": "attack does not place the tally board"
+  }
+ ],
+ "by_slot": {
+  "windup": [
+   "windup: no feet or stance named"
+  ],
+  "leisure": [
+   "leisure does not place the tally board"
+  ],
+  "attack": [
+   "attack does not place the tally board"
+  ]
+ },
+ "fallback": [],
+ "errors_after": [
+  {
+   "slot": "windup",
+   "msg": "windup: no feet or stance named"
+  },
+  {
+   "slot": "leisure",
+   "msg": "leisure does not place the tally board"
+  },
+  {
+   "slot": "attack",
+   "msg": "attack does not place the tally board"
+  }
+ ],
+ "warnings": []
+}

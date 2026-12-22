@@ -1,0 +1,72 @@
+{
+ "look": "fallen blood knight: reckless ex-knight who leads any fight for a roof and meal",
+ "colours": [
+  2,
+  1,
+  5
+ ],
+ "clothes": "closed burial red coat to the throat with long sleeves and gold-trimmed lapels, falling past the hips, ritual bone breeches, burial red leather boots",
+ "cover": "clothes",
+ "gear": "a copper-capped drill baton and green order case",
+ "carried": [
+  "drill baton"
+ ],
+ "attackSound": "blunt",
+ "hitSound": "flesh",
+ "name": "Catfolk blood knight leader",
+ "face": "narrow adult face, sharp cheekbones, fine straight nose; bright amber slit-pupilled eyes; long black hair cut blunt at shoulders; black cat ears",
+ "skin": "pale skin",
+ "details": "gold signet ring on a cord",
+ "kind": "movement",
+ "splash": "She flicks her copper-capped baton high, order case swinging, a calm daring smile, face and eyes on the viewer.",
+ "expression": "a calm daring smile",
+ "vignette": "On a fog-bound evening road by the old walls",
+ "faces": {
+  "neutral": "calm, eyes narrowed",
+  "happy": "reckless grin, fangs flashing",
+  "serious": "cold, level stare",
+  "shocked": "ears flat, mouth dropped open"
+ },
+ "poses": {
+  "idle": {
+   "from": 1,
+   "line": "on her toes, drill baton reversed along her forearm, knees bent, eyes narrowed to the right"
+  },
+  "windup": {
+   "from": 1,
+   "line": "feet wide, knees bent, both hands on the baton at her right hip, baton upright by her shoulder"
+  },
+  "attack": {
+   "from": 2,
+   "line": "stepping in from the left, baton brought two-handed at full reach, a burst at the ground"
+  },
+  "hurt": {
+   "from": 1,
+   "line": "rocked back onto one heel, laughing, chin up, baton loose, coat sleeve torn, trouser leg torn below knee"
+  },
+  "victory": {
+   "from": 2,
+   "line": "feet wide, one arm flexed fist by her ear, other hand on the planted baton, booming laugh"
+  },
+  "serious": {
+   "from": 2,
+   "line": "feet apart, arms folded, drill baton tucked under one arm, chin down, a cold stare to the right"
+  },
+  "leisure": {
+   "from": 1,
+   "line": "Standing, one hip out, one tin cup raised to her lips, drill baton slung on her back"
+  },
+  "rest": {
+   "from": 1,
+   "line": "Sitting cross-legged, elbow on knee, chin in hand, drill baton leaning upright against her shoulder.",
+   "a": "a huge yawn, mouth wide",
+   "b": "mouth shut, eyes half-lidded"
+  },
+  "work": {
+   "from": 2,
+   "line": "Standing, feet apart beside the muster table, baton upright, calling the count over the open ledger.",
+   "a": "baton lifted a hand's width over the muster table",
+   "b": "baton thumped down on the muster table, mouth open"
+  }
+ }
+}

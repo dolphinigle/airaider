@@ -1,0 +1,57 @@
+{
+ "input": {
+  "id": "m6241199",
+  "name": "Auditya Herawati",
+  "race": "southerner",
+  "gender": "man",
+  "background": "Craftsman",
+  "styles": [],
+  "battle": [],
+  "traits": [
+   "Cruel",
+   "Wrathful",
+   "Tall",
+   "Bara"
+  ],
+  "personality": [
+   "Cruel",
+   "Wrathful"
+  ],
+  "archetypes": [
+   "control freak"
+  ],
+  "persona": "Control freak",
+  "bio": "A broom maker swept up with a crowd of vagrants and sold by the town watch at so much a head.",
+  "thrall": true,
+  "disposition": "Earnest worker",
+  "workSkills": [
+   "Crafting",
+   "Nature",
+   "Cooking",
+   "Negotiation"
+  ],
+  "body": "bara",
+  "heightCm": 188,
+  "job": "Crafting",
+  "main": "Crafting"
+ },
+ "worn": "worn-out",
+ "restraint": "none",
+ "inspirations": [
+  {
+   "id": "magic",
+   "name": "movement",
+   "line": "He sweeps his sparking wand and sends wet shirts whirling round him in green light, smirking wearily, eyes rolled up at the laundry"
+  },
+  {
+   "id": "lore",
+   "name": "attitude",
+   "line": "He leans over the desk, warming a sealed letter above a candle to loosen its wax, smiling knowingly, half-lidded eyes on the viewer"
+  },
+  {
+   "id": "lore",
+   "name": "movement",
+   "line": "He holds up a toppling bookcase with his back, clutching one great book to his chest, gravely loyal, his face and eyes on the viewer"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "look": "Earnest rookie: proud ex-wanderer, diligent at snares, too reckless to wait.",
+ "colours": [
+  3,
+  4,
+  6
+ ],
+ "clothes": "a faded slate-indigo field shirt buttoned to the collarbone, sleeves rolled to the elbow, tucked into scorched-black trousers darned at both knees, scuffed boots.",
+ "cover": "clothes",
+ "gear": "a heavy iron snare trap with toothed jaws",
+ "carried": [
+  "snare trap"
+ ],
+ "attackSound": "blunt",
+ "hitSound": "flesh",
+ "name": "Elf thrall trapper",
+ "face": "tanned, handsome mature elf face, pointed ears, iron-grey hair cropped short, neat iron-grey beard, clear blue eyes, long straight nose, fine lines at eyes.",
+ "skin": "tanned skin",
+ "details": "a bone ring on a cord",
+ "kind": "movement",
+ "splash": "He swings his heavy iron snare overhead, jaws snapping, a reckless grin, face to the viewer, eyes on the viewer.",
+ "expression": "a reckless grin",
+ "vignette": "In the hunters' yard, early morning, under a clear sky.",
+ "faces": {
+  "neutral": "level, earnest, patient gaze",
+  "happy": "grin, eyes crinkled bright",
+  "serious": "jaw set, brows drawn",
+  "shocked": "eyes wide, breath caught"
+ },
+ "poses": {
+  "idle": {
+   "from": 1,
+   "line": "Feet apart, snare trap held at his hip, looped wire at chest height, eyes on the right."
+  },
+  "windup": {
+   "from": 2,
+   "line": "Feet apart, snare trap raised by his head, wire loop held out at chest, eyes on the right."
+  },
+  "attack": {
+   "from": 3,
+   "line": "Stepping in from the left, snare trap brought down two-handed at full reach, jaws biting ground, roaring."
+  },
+  "hurt": {
+   "from": 2,
+   "line": "Pushed onto the rear foot, snare trap upright before his body, shirt bursting open at chest, wincing."
+  },
+  "victory": {
+   "from": 1,
+   "line": "Front foot forward, fist pumped high, mouth open in a cheer, snare trap low in the other hand."
+  },
+  "serious": {
+   "from": 3,
+   "line": "Feet apart, snare trap pointed down toward the right, free hand behind his back, smile gone, cold stare."
+  },
+  "leisure": {
+   "from": 3,
+   "line": "Sitting on his heels, one sketchbook on his knee, charcoal in hand, snare trap leaning on shoulder, frowning."
+  },
+  "rest": {
+   "from": 2,
+   "line": "Standing, feet apart, bent forward with both hands braced on his knees, snare trap slung on his back.",
+   "a": "panting, head hung low",
+   "b": "half straightened, wiping brow with wrist"
+  },
+  "work": {
+   "from": 1,
+   "line": "Sitting on his heels, a game bird across his knees, plucking it, snare trap slung on his back.",
+   "a": "pinch of feathers gripped on the bird",
+   "b": "feathers pulled free and drifting"
+  }
+ }
+}

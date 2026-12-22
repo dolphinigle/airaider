@@ -1,0 +1,53 @@
+{
+ "input": {
+  "id": "m62561",
+  "name": "Pirri Spice",
+  "race": "catfolk",
+  "gender": "woman",
+  "background": "Knight",
+  "styles": [],
+  "battle": [],
+  "traits": [
+   "Reckless",
+   "Calm",
+   "Slender",
+   "Sharp-eyed"
+  ],
+  "personality": [
+   "Reckless",
+   "Calm"
+  ],
+  "archetypes": [
+   "blood knight"
+  ],
+  "persona": "Blood knight",
+  "bio": "A catfolk knight from the old capital; wants a roof and a meal.",
+  "workSkills": [
+   "Leadership",
+   "Animal Handling",
+   "Nature",
+   "Tailoring"
+  ],
+  "body": "slender",
+  "heightCm": 167,
+  "job": "Leadership",
+  "main": "Leadership"
+ },
+ "inspirations": [
+  {
+   "id": "negotiation",
+   "name": "attitude",
+   "line": "She holds out one gloved hand to be kissed, ivory fan open in the other, chin high, proud eyes on the viewer"
+  },
+  {
+   "id": "doctor",
+   "name": "movement",
+   "line": "She hurries along with her basket swinging, never noticing the bandages unrolling in long streamers behind her, beaming brightly at the viewer"
+  },
+  {
+   "id": "intimidation",
+   "name": "attitude",
+   "line": "She pauses mid-stride on her night round, key staff upright, raising her lantern toward the viewer with a perfectly blank, direct gaze"
+  }
+ ]
+}

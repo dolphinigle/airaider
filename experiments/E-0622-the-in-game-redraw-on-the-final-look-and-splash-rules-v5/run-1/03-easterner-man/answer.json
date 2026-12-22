@@ -1,0 +1,72 @@
+{
+ "look": "proud scholar-brawler: A former border thug who now guards the Library's shelves, proud and unbowed.",
+ "colours": [
+  3,
+  6,
+  5
+ ],
+ "clothes": "a knee-length iron hauberk, sleeves ending above the elbow, persimmon red hide belt, sunflower cloth at the hem, iron trousers, iron-capped boots.",
+ "cover": "iron mail hauberk over chest and belly, a persimmon red hide belt from ribs to hips",
+ "gear": "a folding chessboard and knee-high living chessmen",
+ "carried": [
+  "chessboard"
+ ],
+ "attackSound": "blunt",
+ "hitSound": "armour",
+ "name": "Easterner mailed lore brawler",
+ "face": "a Japanese face: fair skin, high-bridged nose, scornful deep-set red-brown eyes, sharp brows, hollow cheeks, glossy black feathery hair swept back, clean-shaven",
+ "skin": "fair skin over sculpted muscle",
+ "details": "a jade ring on a red cord",
+ "kind": "attitude",
+ "splash": "He stands square, snaps open his folding chessboard, and gives a proud scowl with face turned to the viewer.",
+ "expression": "a proud scowl",
+ "vignette": "At dusk, under grey cloud, on a rutted border road.",
+ "faces": {
+  "neutral": "cool, watchful, unbowed stare",
+  "happy": "smug, crooked, pleased grin",
+  "serious": "jaw locked, brows hard",
+  "shocked": "pride-cracked, wide-eyed gape"
+ },
+ "poses": {
+  "idle": {
+   "from": 3,
+   "line": "Feet apart, folded chessboard upright at his right side, free hand loose at his hip, level look right."
+  },
+  "windup": {
+   "from": 3,
+   "line": "Chessboard drawn across his body to the left hip, edges out, ready to sweep right, eyes right."
+  },
+  "attack": {
+   "from": 2,
+   "line": "Bent front leg, he sweeps the open chessboard level to the right, jaw set, a bright arc trailing."
+  },
+  "hurt": {
+   "from": 1,
+   "line": "Rocked onto one heel, laughing, chin up, mail bursting on the chest, sleeves torn, chessboard loose."
+  },
+  "victory": {
+   "from": 2,
+   "line": "Feet wide, one arm flexed by his ear, other hand on the planted chessboard, booming laugh."
+  },
+  "serious": {
+   "from": 1,
+   "line": "Feet planted, chessboard held upright before his body in both hands, edge beside his face, cold stare right."
+  },
+  "leisure": {
+   "from": 2,
+   "line": "Feet apart, curling one heavy round stone in his fist, chessboard slung on his back, flushed grin."
+  },
+  "rest": {
+   "from": 1,
+   "line": "Sitting, one knee up, roast leg in his fist, chessboard leaning upright against his shoulder.",
+   "a": "tearing off a big bite",
+   "b": "chewing, a rumbling satisfied grin"
+  },
+  "work": {
+   "from": 2,
+   "line": "Kneeling on his heels, a long scroll rolled tight across his lap, chessboard slung on his back, tidy hands.",
+   "a": "scroll rolled tight across the lap",
+   "b": "ribbon knotted round the scroll"
+  }
+ }
+}

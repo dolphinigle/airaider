@@ -1,0 +1,72 @@
+{
+ "look": "\"blind loyalist: a calm, deceitful catkin who swears loyalty for a roof and meal.\"",
+ "colours": [
+  3,
+  7,
+  2
+ ],
+ "clothes": "She wears a crimson coat buttoned over the bust, a long-sleeved oatmeal linen blouse closed to the neck, an oak-gall purple skirt to the ankles.",
+ "cover": "clothes",
+ "gear": "She has an iron-shod cudgel on a pen-key chain.",
+ "carried": [
+  "cudgel"
+ ],
+ "attackSound": "blunt",
+ "hitSound": "flesh",
+ "name": "Catfolk cudgel intimidator",
+ "face": "Mature square-jawed face, high-bridged nose, sharply arched dark brows, cold blue hooded eyes with slit pupils, dark brown hair in tight braids coiled flat.",
+ "skin": "smooth olive skin",
+ "details": "small gold stud in each ear",
+ "kind": "movement",
+ "splash": "She slams her cudgel down, keys flaring, and smiles sweetly, her face and eyes on the viewer.",
+ "expression": "smiles sweetly",
+ "vignette": "At sunset, under a clear sky, in a cobbled market square.",
+ "faces": {
+  "neutral": "calm, half-lidded stare",
+  "happy": "sweet smile, eyes cold",
+  "serious": "jaw set, hard glare",
+  "shocked": "brows high, pupils narrowing"
+ },
+ "poses": {
+  "idle": {
+   "from": 1,
+   "line": "Cudgel planted by her boot, one hand on its top, thumb hooked at her waist, cool look right."
+  },
+  "windup": {
+   "from": 1,
+   "line": "Front foot toward the right, cudgel drawn back upright beside her cheek, free hand forward, eyes narrowed."
+  },
+  "attack": {
+   "from": "own",
+   "line": "Off her front foot, she sweeps the iron-shod cudgel flat to the right, pen keys flaring."
+  },
+  "hurt": {
+   "from": 1,
+   "line": "Pushed onto her rear foot, cudgel upright before her body to block, coat sleeve torn, wincing."
+  },
+  "victory": {
+   "from": 1,
+   "line": "Small curtsy, one foot slid behind, hand on her chest, cudgel low at her side, prim smile."
+  },
+  "serious": {
+   "from": 2,
+   "line": "Feet apart, cudgel planted point-down, both hands stacked on its top, chin down, hard glare right."
+  },
+  "leisure": {
+   "from": 3,
+   "line": "Standing, feet together, one letter held open at chest height, cudgel slung behind her, reading and blushing."
+  },
+  "rest": {
+   "from": 2,
+   "line": "Sitting, legs folded to one side, one round bun in both hands, cudgel leaning against her shoulder.",
+   "a": "tearing off a big happy bite",
+   "b": "cheeks full, chewing, eyes shut"
+  },
+  "work": {
+   "from": 2,
+   "line": "Feet apart, pen-key chain rattled at chest height beside an iron floor shackle, cudgel under arm.",
+   "a": "key ring lifted at chest height",
+   "b": "key ring shaken, keys swinging"
+  }
+ }
+}

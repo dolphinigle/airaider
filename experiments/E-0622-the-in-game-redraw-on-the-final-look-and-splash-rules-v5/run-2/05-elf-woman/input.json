@@ -1,0 +1,52 @@
+{
+ "input": {
+  "id": "m62443",
+  "name": "Laerith Willowleaf",
+  "race": "elf",
+  "gender": "woman",
+  "background": "Laborer",
+  "styles": [],
+  "battle": [],
+  "traits": [
+   "Craven",
+   "Cynical",
+   "Slender",
+   "Sharp-eyed"
+  ],
+  "personality": [
+   "Craven",
+   "Cynical"
+  ],
+  "archetypes": [
+   "smug"
+  ],
+  "persona": "Smug",
+  "bio": "An elf laborer from the ash woods; is looking for steady pay.",
+  "workSkills": [
+   "Mining",
+   "Leadership",
+   "Athletics"
+  ],
+  "body": "slender",
+  "heightCm": 171,
+  "job": "Mining",
+  "main": "Mining"
+ },
+ "inspirations": [
+  {
+   "id": "magic-unorthodox",
+   "name": "attitude",
+   "line": "She sits on a giant floating golden music note like a swing, blowing a kiss, her shining eyes on the viewer"
+  },
+  {
+   "id": "faith",
+   "name": "attitude",
+   "line": "She sits on a table edge slapping her knee at her own joke, glowing relic held up, laughing eyes on the viewer"
+  },
+  {
+   "id": "faith",
+   "name": "attitude",
+   "line": "She bars the doorway, holding her glowing stone tablet out before her like a shield, stern and unwavering, eyes on the viewer"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "look": "Gentle giant: a patient old cook who now flips his alembic like a pan.",
+ "colours": [
+  8,
+  7,
+  2
+ ],
+ "clothes": "a moss drab tunic darned at the elbows, sleeves pushed up, a sackcloth wrap round his big belly, undyed wool trousers patched at the knees.",
+ "cover": "clothes",
+ "restraints": "A broad flat rawhide collar round his thick neck, smooth and plain all the way round.",
+ "gear": "a glass alembic with a copper spout",
+ "carried": [
+  "alembic"
+ ],
+ "attackSound": "blunt",
+ "hitSound": "flesh",
+ "name": "Wolfkin thrall alchemist",
+ "face": "a broad, kindly wolf face, grizzled salt-and-pepper grey fur, pale grey muzzle, fluffy cheek ruffs, sleepy moss-green eyes, heavy square chin, short sleek crown fur.",
+ "skin": "grey fur, off-white chest and belly, grey tail",
+ "details": "a tin ring on a cord",
+ "kind": "movement",
+ "splash": "He tosses an alembic, catching it as a cook flips a pan, a proud grin, his face and eyes on the viewer.",
+ "expression": "a proud grin",
+ "vignette": "On a walled stone yard, clear sky, late afternoon.",
+ "faces": {
+  "neutral": "sleepy moss-green gaze",
+  "happy": "broad warm grin, ears up",
+  "serious": "level gaze, jaw set",
+  "shocked": "ears snap up, muzzle parts"
+ },
+ "poses": {
+  "idle": {
+   "from": 3,
+   "line": "Feet apart, alembic held upright at his right side, free hand loose at the hip, patient look right."
+  },
+  "windup": {
+   "from": 1,
+   "line": "Feet wide, knees bent, torso coiled, both hands on the alembic standing upright beside his shoulder."
+  },
+  "attack": {
+   "from": 3,
+   "line": "Bent front leg, alembic swept level to the right at full reach, bright arc on the glass, jaw set."
+  },
+  "hurt": {
+   "from": 1,
+   "line": "Knocked back on one heel, alembic hugged to his belly away from the blow, tunic burst open on chest, wincing."
+  },
+  "victory": {
+   "from": 2,
+   "line": "Feet apart, a finished vial held up at eye level, the alembic in his other hand, a proud half-smile."
+  },
+  "serious": {
+   "from": 1,
+   "line": "Feet planted, alembic upright before his body in both hands, glass beside his face, a hard stare right."
+  },
+  "leisure": {
+   "from": 1,
+   "line": "Standing, heels together, one flower under his nose, eyes closed, a soft smile, alembic leaning on shoulder."
+  },
+  "rest": {
+   "from": 1,
+   "line": "Legs folded to one side, one round bun in both hands, alembic leaning upright on his shoulder.",
+   "a": "a big happy bite",
+   "b": "cheeks full, chewing, eyes closed in bliss"
+  },
+  "work": {
+   "from": 1,
+   "line": "Feet together, tilting the alembic's copper spout over a vial held at chest height, steady-eyed.",
+   "a": "alembic tipped, stream running into the vial",
+   "b": "alembic upright, the full vial corked"
+  }
+ }
+}

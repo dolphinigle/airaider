@@ -6,6 +6,8 @@ import ARCH from '../engine/data/archetypes.json';
 import { float, seedRng, shuffle, type RngState } from '../engine/rng';
 import POOLS from './data/pools.json';
 import POSES from './data/poses.json';
+import SPLASHES from './data/splashes.json';
+import THRALLS from './data/thralls.json';
 import { artRace, type ArtInput } from './input';
 
 export interface PoolRow {
@@ -25,12 +27,25 @@ export interface Deal {
     colours: { name: string; hex: string }[];
     gear: { line: string; from: string }[];
     appearance: { body: string; face: string; from: string }[]; // D-1103 point 1008
+    faces?: string[][];      // point 2034: two approved face sets (neutral, happy, serious, shocked), to show the kind of line
+    restraints?: string[];   // a thrall's: three written restraints of its weight
   };
-  poses: Record<string, PoseIdea[]>;
+  poses: Record<string, PoseIdea[]>;   // the sprites' ideas a slot, and three splash inspirations (name: the kind of moment)
+  worn?: 'rags' | 'worn-out';   // a thrall's (D-1103 point 1746: half and half): the kind of clothes its suggestions are
+  sky?: { hour: string; weather: string }; // the splash's hour and outdoor weather: left to itself a writer sets every scene at dusk (E-0622)
+  life?: string[];         // a thrall's: the parts of its life now, in a dealt order (the first named is taken most, E-0622)
   restraint?: Restraint;   // a thrall's (D-1103 point 1081): its restraints' weight, dealt by its temperament's shares (D-0863, D-0864)
 }
 
+/** The final unit table's thralls (E-0564, one a job a table). */
+interface ThrallRow { key: string; body: string; kind: 'rags' | 'worn-out'; clothing: string; weight: Restraint; restraint: string; gear: string; body_text: string; face: string }
+interface SplashLine { who: string; thrall: boolean; key: string; kind: 'movement' | 'attitude' | 'quiet'; line: string }
 const TABLES = POOLS as unknown as Record<string, PoolRow[]>;
+const THRALL_TABLES = THRALLS as unknown as Record<string, ThrallRow[]>;
+const SPLASH = SPLASHES as unknown as { splash: SplashLine[]; faces: { fur: boolean; thrall: boolean; line: string[] }[] };
+/** D-1103 point 1966's guide over many units (half big movement, two in five attitude, one in ten quiet). One call writes one unit and cannot
+ *  balance the next, so the inspirations it sees are dealt in this mix; the writer still chooses freely (point 1983). */
+const KIND_SHARES: [SplashLine['kind'], number][] = [['movement', 50], ['attitude', 40], ['quiet', 10]];
 const PA = POSES as unknown as Record<string, PoseArchetype[] | Record<string, PoseArchetype[]>>;
 
 // E-0429 common.py: an archetype's temperament (v5 archetypes.json, its gendered words too); the art table's families that are no v5
@@ -59,7 +74,8 @@ export const KIT: Record<string, string> = {
 /** The art table's keys by fight style (the gear pool); a non-fighter's key is its trade. */
 const STYLE_KEY: Record<string, string> = {
   'Two-handed heavy': 'two-handed-heavy', 'Two-handed graceful': 'two-handed-graceful', Polearm: 'polearm', 'Weapon and shield': 'weapon-and-shield',
-  'Dual wield': 'dual-wield', 'Single weapon': 'single-weapon', Unarmed: 'unarmed', 'Natural weapons': 'natural-weapons', 'Beast form': 'beast-form',
+  'Dual wield': 'dual-wield', 'Single weapon': 'single-weapon', Unarmed: 'unarmed', 'Natural weapons': 'natural-weapons', 'Beast form': 'natural-weapons', // the final table keeps the two in one group
+ 
   Bow: 'bow', Crossbow: 'crossbow', Throwing: 'throwing', Firearm: 'firearm', Fire: 'fire-magic', Frost: 'frost-magic',
   Lightning: 'lightning-magic', Dark: 'dark-magic', Elemental: 'elemental-magic', Blood: 'blood-magic', Fae: 'fae', Holy: 'holy',
   Nature: 'spirit-nature', Faith: 'faith', Draconic: 'draconic', 'Animal companion': 'animal-companion',
@@ -136,8 +152,12 @@ const RESTRAINT_SHARES: Record<string, [number, number, number, number]> = {
 /** A thrall's temperament: its stored disposition (D-1103 point 1141, the player's to change), else its first archetype's (D-0861: from the merc's archetype). */
 export const thrallTemperament = (input: Pick<ArtInput, 'archetypes' | 'disposition'>): string => input.disposition ?? TEMP[input.archetypes[0] ?? ''] ?? '';
 
+/** Point 2010: what a slice of thrall life can be. */
+const LIFE = ["at hard labour among other thralls, a guard watching", "serving at someone's table, bath or bedside", 'on show in the arena or a market ring, a crowd round', 'in the hold: barracks, cell or wall ring', 'in stolen hours of its own: a meal, dice, mending, straw, a small secret, a small rebellion'];
+const HOURS = ['dawn', 'early morning', 'mid-morning', 'noon', 'afternoon', 'late afternoon', 'sunset', 'evening', 'night', 'midnight'];
+const WEATHER: [string, number][] = [['clear sky', 4], ['sun and wind', 2], ['cloud', 1], ['light rain', 1], ['heavy rain', 1], ['fog', 1], ['falling snow', 1], ['a thunderstorm', 1]];
 export function dealSuggestions(input: ArtInput, seed: number): Deal {
-  const r = seedRng(seed), g = input.gender, table = `${artRace(input.race)}-${g}`, rows = TABLES[table] ?? [];
+  const r = seedRng(seed), g = input.gender, table = `${artRace(input.race)}-${g}`, all0 = TABLES[table] ?? [], rows = input.thrall ? all0 : all0.filter(x => !/\bthrall\b/i.test(x.name)); // a played thrall's rags are no merc's outfit
   const T = temperaments(input), K = kitOf(input);
   // look families, toward the merc's temperaments
   const fam = (row: PoolRow): [string, string | undefined] => [row.archetype_family, temperament(row.archetype_family)];
@@ -162,7 +182,8 @@ export function dealSuggestions(input: ArtInput, seed: number): Deal {
   const key = input.battle.length && (!input.thrall || BATTLE.includes(input.job)) // D-1103 point 1081: a thrall's gear is its trade's tool; point 1518: a combat thrall's, its fight style's
     ? STYLE_KEY[input.styles[0] ?? ''] ?? `unorthodox-${UNORTHODOX[input.battle[0]!]?.[1] ?? 'melee'}`
     : input.job.toLowerCase().replace(/ /g, '-');
-  const all = Object.entries(TABLES).flatMap(([t, rs]) => rs.filter(x => x.key === key).map(x => ({ ...x, _t: t })));
+  const tool = input.thrall && !BATTLE.includes(input.job); // a working thrall's tool: the final table's thralls of that job
+  const all = Object.entries(tool ? THRALL_TABLES : TABLES).flatMap(([t, rs]) => (rs as { key: string; gear: string; name?: string }[]).filter(x => x.key === key).map(x => ({ gear: x.gear, name: x.name ?? 'thrall table', _t: t })));
   const mine = all.filter(x => x._t.endsWith(`-${g}`)), gp = mine.length ? mine : all;
   const gear = spread(r, gp, 4, x => (x._t === table ? 3 : 1) * (x._t.endsWith(`-${g}`) ? 1.5 : 1), (a, b) => (a.gear === b.gear ? 2 : 0));
   // D-1103 point 1008 (the designer: "for generation you are missing the body description? eg the one from the table? for example, for
@@ -189,18 +210,31 @@ export function dealSuggestions(input: ArtInput, seed: number): Deal {
     }
     poses[slot] = pick.map(a => ({ id: a.id, name: a.name, line: a.line }));
   }
-  // D-1103 point 1081: a thrall's restraint weight, drawn last so every other draw stays as a merc's
+  // D-1103 points 1966, 1983, 2034: three approved splash poses as inspirations, of other jobs than this unit's (a pose of its own job would be copied)
+  const own = new Set([key.replace(/-magic$/, ''), key.replace(/^(unorthodox)-(.*)$/, '$2-$1'), ...input.workSkills.map(k => k.toLowerCase().replace(/ /g, '-')), ...input.battle.map(k => k.toLowerCase())]);
+  const lines = SPLASH.splash.filter(x => x.who === g && x.thrall === !!input.thrall && !own.has(x.key)), kinds = Array.from({ length: 3 }, () => KIND_SHARES[Math.max(0, wpick(r, KIND_SHARES, KIND_SHARES.map(k => k[1])))]![0]);
+  poses.splash = [];
+  for (const kind of kinds) poses.splash.push(...spread(r, lines.filter(x => x.kind === kind && !poses.splash!.some(y => y.line === x.line)), 1, () => 1, () => 0).map(x => ({ id: x.key, name: x.kind, line: x.line })));
+  const faces = spread(r, SPLASH.faces.filter(x => x.fur === (input.fur === 'furry') && x.thrall === !!input.thrall), 2, () => 1, () => 0).map(x => x.line);
+  // D-1103 point 1081: a thrall's restraint weight, drawn after everything a merc has too, so those draws stay as a merc's
   const shares = RESTRAINT_SHARES[thrallTemperament(input)] ?? RESTRAINT_SHARES.Enduring!, weights: Restraint[] = ['none', 'light', 'middle', 'heavy'];
   const restraint = input.thrall ? weights[Math.max(0, wpick(r, weights, shares))]! : undefined;
+  const sky = { hour: HOURS[Math.floor(float(r) * HOURS.length)]!, weather: WEATHER[Math.max(0, wpick(r, WEATHER, WEATHER.map(w => w[1])))]![0] };
+  // point 1746: a thrall's clothes are rags or worn-out clothes, half and half; the ideas are its own table's of that kind, its own job and body first
+  const worn = input.thrall ? (float(r) < 0.5 ? 'rags' as const : 'worn-out' as const) : undefined;
+  const thrallClothes = !worn ? [] : spread(r, (THRALL_TABLES[table] ?? []).filter(x => x.kind === worn), 4, x => (x.key === input.job.toLowerCase().replace(/ /g, '-') ? 3 : 1) * (x.body === input.body ? 2 : 1), () => 0);
+  const restraints = !restraint || restraint === 'none' ? undefined
+    : spread(r, Object.entries(THRALL_TABLES).filter(([t]) => t.endsWith(`-${g}`)).flatMap(([t, rs]) => rs.filter(x => x.weight === restraint && (t === table || !/\b(muzzle|snout|tail|horns?|ears?|paws?|fur|scales|boots?|waders?|sleeves?|stockings?)\b/i.test(x.restraint)))), 3, () => 1, (a, b) => (a.restraint === b.restraint ? 2 : 0)).map(x => x.restraint);
   return {
     seed, temperaments: T, kit: K,
     suggest: {
       look: looks.map(x => ({ family: x.archetype_family, twist: x.twist, from: x.name })),
-      clothes: clothes.map(x => ({ family: x.clothing_family, subtype: x.clothing_subtype, line: x.clothing, ...(x.dress ? { dress: x.dress } : {}) })),
-      colours: input.thrall ? THRALL_COLOURS : cols.map(([name, hex]) => ({ name, hex })),
+      clothes: worn ? thrallClothes.map(x => ({ family: x.kind, subtype: '', line: x.clothing })) : clothes.map(x => ({ family: x.clothing_family, subtype: x.clothing_subtype, line: x.clothing, ...(x.dress ? { dress: x.dress } : {}) })),
+      colours: worn === 'rags' ? THRALL_COLOURS : cols.map(([name, hex]) => ({ name, hex })),
       gear: gear.map(x => ({ line: x.gear, from: x.name })),
       appearance: appearance.map(x => ({ body: x.body_text!, face: x.face!, from: x.name })),
+      faces, ...(restraints ? { restraints } : {}),
     },
-    poses, ...(restraint ? { restraint } : {}),
+    poses, sky, ...(input.thrall ? { life: shuffle(r, LIFE) } : {}), ...(worn ? { worn } : {}), ...(restraint ? { restraint } : {}),
   };
 }

@@ -1,0 +1,72 @@
+{
+ "look": "\"fallen knight: A debt-chased Nordic ex-knight who herds beasts and spends coin he owes.\"",
+ "colours": [
+  4,
+  8,
+  1
+ ],
+ "clothes": "an ivy leather armour coat tooled with leaf lines, closed with copper clasps, skirts split in four, warm sand trousers, tall coin copper boots.",
+ "cover": "armour",
+ "gear": "a stiff scrubbing brush and a wooden feed bucket",
+ "carried": [
+  "scrubbing brush"
+ ],
+ "attackSound": "blunt",
+ "hitSound": "flesh",
+ "name": "Northerner stockman brawler",
+ "face": "a Nordic face: fair skin, high cheekbones, a straight nose, clean-shaven, golden-blond hair swept to one side, bright grey eyes.",
+ "skin": "fair, sun-warmed skin",
+ "details": "a pawned signet ring on a cord",
+ "kind": "movement",
+ "splash": "He swings a feed bucket high, flinging grain in a golden arc, grinning greedily, his face and eyes on the viewer.",
+ "expression": "grinning greedily",
+ "vignette": "In mid-morning fog on a hill pasture",
+ "faces": {
+  "neutral": "calculating, half-lidded smile",
+  "happy": "wide, coin-bright grin",
+  "serious": "jaw set, eyes narrowed",
+  "shocked": "brows up, mouth agape"
+ },
+ "poses": {
+  "idle": {
+   "from": 3,
+   "line": "Hip cocked, feet apart, scrubbing brush hung from one fist, other hand on hip, knowing grin right."
+  },
+  "windup": {
+   "from": 2,
+   "line": "Feet apart, brush raised beside his head, feed bucket held out before his chest, eyes right."
+  },
+  "attack": {
+   "from": 1,
+   "line": "Side-on, feet apart, arm swung high right, scrubbing brush just leaving his hand on a high arc."
+  },
+  "hurt": {
+   "from": 1,
+   "line": "Rocked onto one heel, forearm up, coat burst at the clasps, sleeve torn, brush low, a hiss."
+  },
+  "victory": {
+   "from": 2,
+   "line": "Feet apart, free hand flung out in a showman's ta-da, huge grin, scrubbing brush in the other hand."
+  },
+  "serious": {
+   "from": 2,
+   "line": "Feet apart, arms folded over his coat, scrubbing brush set at his boots, chin down, cold stare right."
+  },
+  "leisure": {
+   "from": 2,
+   "line": "Weight on one leg, one coin held to the light, scrubbing brush hooked on his back, wide-eyed."
+  },
+  "rest": {
+   "from": 3,
+   "line": "Standing, feet apart, scrubbing brush slung on his back, hands braced on his knees.",
+   "a": "panting, head hung low",
+   "b": "half straightened, wiping brow with a wrist"
+  },
+  "work": {
+   "from": 3,
+   "line": "Kneeling on one knee by a knee-high goat, stiff brush in hand, feed bucket at his side.",
+   "a": "brush set at the goat's neck",
+   "b": "brush drawn along the goat's back, loose hair puffing"
+  }
+ }
+}

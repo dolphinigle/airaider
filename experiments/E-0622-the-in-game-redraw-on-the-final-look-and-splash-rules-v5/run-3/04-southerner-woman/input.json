@@ -1,0 +1,53 @@
+{
+ "input": {
+  "id": "m625314",
+  "name": "Malakeh Sagvand",
+  "race": "southerner",
+  "gender": "woman",
+  "background": "Scientist",
+  "styles": [],
+  "battle": [],
+  "traits": [
+   "Calm",
+   "Dim",
+   "Beautiful",
+   "Tall",
+   "Athletic"
+  ],
+  "personality": [
+   "Calm"
+  ],
+  "archetypes": [
+   "brainwashed"
+  ],
+  "persona": "Brainwashed",
+  "bio": "A southern human scientist from the hill farms; was thrown out by kin.",
+  "workSkills": [
+   "Smithing",
+   "Roguery",
+   "Cooking",
+   "Negotiation"
+  ],
+  "body": "athletic",
+  "heightCm": 176,
+  "job": "Smithing",
+  "main": "Smithing"
+ },
+ "inspirations": [
+  {
+   "id": "weapon-and-shield",
+   "name": "movement",
+   "line": "She throws her weight behind her tall shield as arrows splinter against it, smiling tenderly back at the viewer, eyes on the viewer"
+  },
+  {
+   "id": "melee-natural-or-beast",
+   "name": "attitude",
+   "line": "She pushes herself up from one knee, muddy and grinning stubbornly at the viewer, her huge tusked boar form rising behind her"
+  },
+  {
+   "id": "athletics",
+   "name": "movement",
+   "line": "She heaves a sloshing water barrel uphill on her back, straining forward, water splashing, a small honest smile and eyes on the viewer"
+  }
+ ]
+}

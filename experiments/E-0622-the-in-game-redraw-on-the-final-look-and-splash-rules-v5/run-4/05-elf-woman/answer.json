@@ -1,0 +1,72 @@
+{
+ "look": "\"Ash-wood runaway: a deceitful elf who sells every secret she digs up.\"",
+ "colours": [
+  4,
+  1,
+  9
+ ],
+ "clothes": "She wears a fortune-purple leather bodice laced close over the bust, dead-leaf suede breeches snug at the hips and tall dead-leaf boots.",
+ "cover": "shown",
+ "gear": "She has a short-handled pick and a bag of rose quartz.",
+ "carried": [
+  "pickaxe"
+ ],
+ "attackSound": "blunt",
+ "hitSound": "flesh",
+ "name": "Ash-wood pick prospector",
+ "face": "A grown elf woman's heart-shaped face, pointed ear tips peeking out of the hair, ash-grey eyes under heavy lids, black hair to the shoulders.",
+ "skin": "warm tan skin, ash-dusted cheekbones",
+ "details": "a gold ring on a black cord",
+ "kind": "movement",
+ "splash": "She swings her pick high over a glittering rock, sly grin spreading, her face and eyes on the viewer.",
+ "expression": "sly grin spreading",
+ "vignette": "On a rocky hillside at sunset under a clear sky",
+ "faces": {
+  "neutral": "lids low, saying nothing",
+  "happy": "gleaming eyes, sly smile",
+  "serious": "heavy lids, unreadable stare",
+  "shocked": "caught out, lips parted"
+ },
+ "poses": {
+  "idle": {
+   "from": 3,
+   "line": "Feet apart, pick upright at her right side, free hand on hip, a sly level look."
+  },
+  "windup": {
+   "from": 2,
+   "line": "Knees bent, torso coiled away, both hands on the pick, its head standing up beside her shoulder."
+  },
+  "attack": {
+   "from": 1,
+   "line": "Body braced left, pick driven out level to the right, a small gleam at its tip, eyes hard."
+  },
+  "hurt": {
+   "from": 1,
+   "line": "Rocked onto one heel, forearm thrown up before her face, a hiss; sleeves and breeches torn below knee."
+  },
+  "victory": {
+   "from": 2,
+   "line": "Heels together, rolling a gem over her knuckles, pick at her hip, eyes half-lidded, a cruel smile."
+  },
+  "serious": {
+   "from": 1,
+   "line": "Feet apart, pick pointed down toward the right, free hand behind her back, smile gone, a cold stare."
+  },
+  "leisure": {
+   "from": 3,
+   "line": "Sitting, knee up, a long pipe at her lips, a smoke ring rising, pick leaning on her shoulder."
+  },
+  "rest": {
+   "from": 2,
+   "line": "Sitting cross-legged, a small cup in both hands, steam curling up, pick leaning on her shoulder.",
+   "a": "small sip, eyes closed",
+   "b": "cup lowered, a contented sigh"
+  },
+  "work": {
+   "from": 3,
+   "line": "Kneeling on one knee over a small rock, prying a gem out with the pick's point, greedy eyes.",
+   "a": "pick's point wedged in the rock",
+   "b": "handle levered, gem popping free"
+  }
+ }
+}

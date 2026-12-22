@@ -1,0 +1,73 @@
+{
+ "look": "Bully: a dim, wrathful ex-engineer who swings his pick at anyone smaller.",
+ "colours": [
+  6,
+  9,
+  2
+ ],
+ "clothes": "Soot sackcloth trousers patched at both knees, frayed at the ankles; a torn bone linen rag knotted at one hip; nothing over his bare chest.",
+ "cover": "shown",
+ "restraints": "Rough dark iron harness on his bare chest, spiked collar with broken chain, iron cuff on each wrist.",
+ "gear": "He has a heavy iron pickaxe with a split ash-wood haft.",
+ "carried": [
+  "pickaxe"
+ ],
+ "attackSound": "axe",
+ "hitSound": "flesh",
+ "name": "Wolfkin thrall miner",
+ "face": "Snow-white wolf face, slim muzzle crossed by an old scar, narrow violet eyes under white lashes, plum nose; ice-blue hair over his right eye.",
+ "skin": "white chest and belly, blue-grey back, white tail",
+ "details": "coal-dust grit in the white fur",
+ "kind": "movement",
+ "splash": "He hauls his pick overhead and smashes rock, sparks spraying, teeth bared in a sneer, his face and eyes on the viewer.",
+ "expression": "teeth bared in a sneer",
+ "vignette": "On a bare quarry ledge, afternoon sun and dry wind, a wall ring nearby",
+ "faces": {
+  "neutral": "sullen, slit-eyed squint",
+  "happy": "smug, ears flicking up",
+  "serious": "jaw locked, brows low",
+  "shocked": "ears flat, muzzle snapping back"
+ },
+ "poses": {
+  "idle": {
+   "from": 1,
+   "line": "Slouched on one leg, pick hanging from one fist, thumb hooked in belt, sneering squint right."
+  },
+  "windup": {
+   "from": 1,
+   "line": "Feet apart, pick raised beside his head in both fists, the chained wrists drawn up, eyes right."
+  },
+  "attack": {
+   "from": 2,
+   "line": "Stepping in from left, pick brought down two-handed, a small burst at the ground, roaring."
+  },
+  "hurt": {
+   "from": 2,
+   "line": "Rocked onto one heel, forearm before his face, rags tearing at the hip, pick low, a hiss."
+  },
+  "victory": {
+   "from": 1,
+   "line": "Feet apart, arms folded over his chest, pick leaning upright against his shoulder, a single grudging nod."
+  },
+  "serious": {
+   "from": 3,
+   "line": "Feet apart, pick pointed down toward the right, chained other hand behind his back, a cold stare."
+  },
+  "leisure": {
+   "from": "own",
+   "line": "Sitting with one knee up, holding one stolen wine skin, pick leaning upright against his shoulder, smirking."
+  },
+  "rest": {
+   "from": 3,
+   "line": "Sitting, one knee up, roast leg in one fist, forearm on his knee, pick leaning against his shoulder.",
+   "a": "tearing off a big bite",
+   "b": "chewing, a rumbling satisfied grin"
+  },
+  "work": {
+   "from": 2,
+   "line": "Kneeling on one knee over a rock, prying a gem loose with his pick's point, greedy eyes narrowed.",
+   "a": "pick point wedged in the rock",
+   "b": "handle levered, gem popping free"
+  }
+ }
+}

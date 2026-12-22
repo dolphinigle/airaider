@@ -1,0 +1,72 @@
+{
+ "look": "\"two-faced: a smiling ex-merchant who sells every buyer a different story.\"",
+ "colours": [
+  2,
+  3,
+  5
+ ],
+ "clothes": "Close-fitting charcoal leathers: a high-necked, long-sleeved jerkin laced in cerise, matching breeches laced along the outer legs, soft knee boots, a duckling yellow half-mask.",
+ "cover": "shown",
+ "gear": "She has a brass stamp and glowing wax discs.",
+ "carried": [
+  "hand stamp"
+ ],
+ "attackSound": "blunt",
+ "hitSound": "flesh",
+ "name": "Catfolk forger rogue",
+ "face": "Rosy-cheeked adult face, copper hair in a round bun with short temple wisps, friendly round brown eyes that never miss a price, thick copper brows.",
+ "skin": "rosy fair skin",
+ "details": "a gold coin earring",
+ "kind": "movement",
+ "splash": "She slams her brass stamp onto a glowing disc, face turned to the viewer, a sweet sly smile, eyes on the viewer.",
+ "expression": "a sweet sly smile",
+ "vignette": "At night, under a clear sky, on a fishing-port quay.",
+ "faces": {
+  "neutral": "innocent, sweet smile",
+  "happy": "greedy, purring grin",
+  "serious": "smile gone, cold stare",
+  "shocked": "scandalised, feigned gasp"
+ },
+ "poses": {
+  "idle": {
+   "from": 1,
+   "line": "Hip cocked, brass stamp in one hand, free hand on hip, a sweet knowing smile turned right."
+  },
+  "windup": {
+   "from": 3,
+   "line": "Side-on, feet apart, brass stamp drawn back upright by her cheek, free hand forward, eyes narrowed right."
+  },
+  "attack": {
+   "from": 3,
+   "line": "Bent front leg, stamp driven level to the right at full reach, a short bright arc, jaw set."
+  },
+  "hurt": {
+   "from": 1,
+   "line": "Rocked onto her heels, hand to chest, stamp held up, scandalised gasp; sleeve torn, leg torn below knee."
+  },
+  "victory": {
+   "from": 2,
+   "line": "Feet apart, a flicked coin rising from her thumb, eyes following it, stamp under her arm, sly grin."
+  },
+  "serious": {
+   "from": 2,
+   "line": "Feet apart, arms folded, brass stamp tucked at her hip, chin down, a cold stare to the right."
+  },
+  "leisure": {
+   "from": 1,
+   "line": "Ankles crossed, one coin walking across raised knuckles, stamp slung at her back, sly watchful smile."
+  },
+  "rest": {
+   "from": 1,
+   "line": "Cross-legged, small cup held in both hands at her chest, steam curling, stamp leaning against her shoulder.",
+   "a": "small sip, eyes closed",
+   "b": "cup lowered, a contented sigh"
+  },
+  "work": {
+   "from": "own",
+   "line": "Feet apart by a stack of casks, brass stamp over a glowing wax disc, a sly grin.",
+   "a": "stamp raised, wax disc hovering over cask",
+   "b": "stamp slammed down, ribbons flaring"
+  }
+ }
+}

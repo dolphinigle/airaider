@@ -1,0 +1,58 @@
+{
+ "input": {
+  "id": "m6251043",
+  "name": "Okeka Flintshank",
+  "race": "orc",
+  "gender": "woman",
+  "background": "Artist",
+  "styles": [],
+  "battle": [
+   "Melee"
+  ],
+  "traits": [
+   "Deceitful",
+   "Proud",
+   "Short",
+   "Curvy",
+   "Scarred"
+  ],
+  "personality": [
+   "Deceitful",
+   "Proud"
+  ],
+  "archetypes": [
+   "braggart"
+  ],
+  "persona": "Braggart",
+  "bio": "An orc artist taken near the hill farms.",
+  "thrall": true,
+  "disposition": "Dramatic",
+  "workSkills": [
+   "Tailoring",
+   "Nature"
+  ],
+  "body": "curvy",
+  "heightCm": 169,
+  "job": "Tailoring",
+  "main": "Tailoring"
+ },
+ "worn": "rags",
+ "restraint": "light",
+ "inspirations": [
+  {
+   "id": "intimidation",
+   "name": "attitude",
+   "line": "She stands at ease with a finger to her smiling lips, the unlit lantern hanging at her side, her half-lowered eyes on the viewer"
+  },
+  {
+   "id": "mining",
+   "name": "movement",
+   "line": "She pushes a heavy coal cart uphill, two tired miners asleep on the coal, smiling shyly, her eyes lowered to the sleepers"
+  },
+  {
+   "id": "magic",
+   "name": "attitude",
+   "line": "She sings with her glowing glass bell raised, a huge chained bear asleep beside her, her face peaceful, calm eyes on the viewer"
+  }
+ ]
+}

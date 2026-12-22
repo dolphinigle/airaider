@@ -1,0 +1,50 @@
+{
+ "input": {
+  "id": "m625537",
+  "name": "Ungkhag Warsmasher",
+  "race": "orc",
+  "gender": "man",
+  "background": "Farmer",
+  "styles": [],
+  "battle": [],
+  "traits": [
+   "Cruel",
+   "Tough",
+   "Bara"
+  ],
+  "personality": [
+   "Cruel"
+  ],
+  "archetypes": [
+   "psycho"
+  ],
+  "persona": "Psycho",
+  "bio": "An orc farmer from the old capital; wants a roof and a meal.",
+  "workSkills": [
+   "Nature",
+   "Doctor",
+   "Tailoring"
+  ],
+  "body": "bara",
+  "heightCm": 193,
+  "job": "Nature",
+  "main": "Nature"
+ },
+ "inspirations": [
+  {
+   "id": "alchemy",
+   "name": "movement",
+   "line": "He pours a teal flask into a yellow one as it erupts in a colourful blast, grinning wildly, eyes on the viewer"
+  },
+  {
+   "id": "ranged-unorthodox",
+   "name": "movement",
+   "line": "He flings both arms wide, sending two steel rings spinning out in bright arcs, grinning fiercely, eyes on the viewer"
+  },
+  {
+   "id": "ranged-unorthodox",
+   "name": "movement",
+   "line": "He fires his disc launcher backwards over his shoulder without looking, steel discs streaking away, smirking with his eyes on the viewer"
+  }
+ ]
+}
