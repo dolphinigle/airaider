@@ -104,8 +104,32 @@ CARDS.update({
     'tv-6': ('need-4', 4, {}, 'the timbered entrance of a mine in a hillside', [('a miner', 'catfolk', 'woman', 'athletic', 'sitting on an upturned bucket, dusty, sipping from a cup'), ('a miner', 'northerner', 'man', 'chubby', 'sitting on an upturned bucket, dusty, laughing'), ('a miner', 'orc', 'woman', 'curvy', 'sitting on an upturned bucket, dusty, face turned to the sun')],
              'content', 'midday sun', 'the group in front of the entrance'),
 })
+# Ten personality events (the designer, 2026-12-22: "demo like 5 single unit event, 5 two unit event. vary merc/thralls"; "the classic rpgey feeling"): table/person.
+T = 'a thrall in worn rags and an iron collar, '
+CARDS.update({
+    'tw-1': ('person-1', 3, {'A': 'Miro'}, "a fort's main gate", [('Miro', 'catfolk', 'man', 'athletic', 'leading the way in, singing with a mug raised, an arm round a new friend'), ('a new friend', 'orc', 'man', 'burly', 'singing at the top of his voice'), ('a new friend', 'westerner', 'woman', 'curvy', 'laughing, a fiddle under her chin')],
+             'rowdy', 'midnight, torches and a full moon', 'from inside the gate, the three coming in'),
+    'tw-2': ('person-2', 1, {'A': 'Drogan'}, 'a big castle kitchen', [('Drogan', 'dragonkin', 'man', 'chubby', T + 'fast asleep curled inside a huge iron cauldron, one arm and his tail hanging over the rim, a scrubbing brush in his hand'), ('the cook', 'northerner', 'man', 'burly', 'standing over the cauldron with a ladle, astonished')],
+             'funny', 'late afternoon, glow of the hearth', 'full figures, the cauldron in the middle'),
+    'tw-3': ('person-3', 1, {'A': 'Kofi'}, "a fort's training yard", [('Kofi', 'southerner', 'man', 'muscular', 'shirtless, sweating, his practice sword crossed with the other, a slow grin'), ('the swordmaster', 'easterner', 'man', 'hunk', 'shirt open, breathing hard, his face close to the other man, holding his gaze')],
+             'charged, flirtatious', 'golden evening sun, dust in the air', 'close, waist up, the two of them over crossed practice swords'),
+    'tw-4': ('person-4', 4, {'A': 'Astrid'}, 'a narrow stone bridge over a deep gorge', [('Astrid', 'northerner', 'woman', 'muscular', 'in battered plate and fur, planted alone in the middle of the bridge, swinging a greatsword'), ('an enemy raider', 'orc', 'man', 'burly', 'knocked back off his feet by her blow'), ('an enemy raider', 'wolfkin', 'man', 'muscular', 'charging at her with an axe')],
+             'epic, heroic', 'stormy dusk, wind and rain', 'low from the bridge behind the raiders, her facing us'),
+    'tw-5': ('person-5', 4, {'A': 'Mogra'}, "a fort's stone smithy with a newly built forge", [('Mogra', 'orc', 'woman', 'muscular', T + 'dusty with mortar, taking a hammer in both hands, proud and moved'), ('the smith', 'dragonkin', 'man', 'burly', 'in a leather apron, holding the hammer out to her with a nod')],
+             'proud, warm', 'night, the first fire roaring in the forge', 'the two of them before the forge'),
+    'tw-6': ('person-6', 4, {'A': 'Sylra', 'B': 'Rolf'}, "a fort's yard deep in snow", [('Rolf', 'wolfkin', 'man', 'lean', T + 'standing in the snow, shivering, holding out the pieces of a broken plate in both hands, eyes down'), ('Sylra', 'elf', 'woman', 'slender', 'in a rich fur cloak, leaning in a warm doorway with a cup of hot wine, watching him with a cold little smile')],
+             'grim, cold', 'winter dusk, snow falling', 'him in front, her in the lit doorway behind'),
+    'tw-7': ('person-7', 3, {'A': 'Edmund', 'B': 'Tika'}, 'a town horse market', [('Tika', 'catfolk', 'woman', 'curvy', 'one hand on the neck of a tired old horse with a bandaged leg, her sales smile freezing'), ('Edmund', 'westerner', 'man', 'beefy', 'shaking his head, plain-faced and honest'), ('the merchant', 'southerner', 'man', 'chubby', 'in fine robes, closing his purse, eyebrows raised')],
+             'funny', 'bright morning', 'full figures round the horse'),
+    'tw-8': ('person-8', 2, {'A': 'Amara', 'B': 'Vexa'}, "a fort's armoury", [('Vexa', 'dragonkin', 'woman', 'athletic', 'sitting on a bench in dented armour, tears running down her face, her stained hands held out'), ('Amara', 'southerner', 'woman', 'thick', 'kneeling before her, gently washing her hands in a bowl of water with a cloth')],
+             'tender', 'night, one candle', 'close on the two of them'),
+    'tw-9': ('person-9', 3, {'A': 'Jiro', 'B': 'Liora'}, "the snowy roof of a fort's great hall, pine forest beyond", [('Jiro', 'easterner', 'man', 'lean', T + 'a blanket round his shoulders, sitting on the roof ridge with a shovel across his knees, looking up'), ('Liora', 'elf', 'woman', 'athletic', T + 'a blanket round her shoulders, sitting beside him, looking up in wonder')],
+             'beautiful, still', 'the last of the night, green northern lights across the whole sky', 'wide, the two small under the huge sky'),
+    'tw-10': ('person-10', 1, {'A': 'Borgu', 'B': 'Eirik'}, "a fort's plain thralls' quarters", [('Eirik', 'northerner', 'man', 'muscular', T + 'sitting on a straw bed, holding a steaming bowl of soup, his hard face softening'), ('Borgu', 'orc', 'man', 'burly', 'a merc in leather armour, sitting on the floor beside him, elbows on his knees, listening')],
+             'tender', 'evening, lantern light', 'close, the two of them at one height'),
+})
 def card(k):
-    ev, n, names, place, ppl, mood, hour, view = CARDS[k]; run = 'slice' if k.startswith('tv') else 'six' if k.startswith('tu') else 'full' if k.startswith(('tq', 'tr', 'ts')) else 'pilot2'
+    ev, n, names, place, ppl, mood, hour, view = CARDS[k]; run = 'person' if k.startswith('tw') else 'slice' if k.startswith('tv') else 'six' if k.startswith('tu') else 'full' if k.startswith(('tq', 'tr', 'ts')) else 'pilot2'
     e = next(json.loads(l) for l in open(f'{here}/table/{run}/{ev.split("-")[0]}.jsonl') if json.loads(l)['id'] == ev); v = e['variations'][n - 1]
     return dict(title=v['title'], text=v['text'], names=names, roles={}, people=ppl, mood=mood, hour=hour, view=view, place=place, ev=e)
 # Aligned with art.md (the designer, 2026-12-22: "do realign the arsttyle with the core art document"): the approved E-0585 event frame;
