@@ -2237,6 +2237,23 @@
   },
   {
    "cat": "Quests and raids",
+   "what": "The quest we did last week, by location",
+   "names": null,
+   "unit": "locations",
+   "count": 360,
+   "each": 1,
+   "total": 360,
+   "versions": 0,
+   "texts": 0,
+   "star": "1★ to 4★ by difficulty",
+   "ideas": [
+    "The war camp in the woods: our squad went in before sunrise, while the camp was still asleep. They came out on the other side with the whole forest awake behind them.",
+    "The river crossing: our squad had to fight for every step of the ford, up to the waist in cold water."
+   ],
+   "note": "No new pictures: it shows a random room background from that location, with our squad's sprites in front. The game adds whether we won or lost, so the text fits both. The text is about the whole place, never one room."
+  },
+  {
+   "cat": "Quests and raids",
    "what": "The first win at each difficulty",
    "names": [
     "easy",
@@ -2366,7 +2383,39 @@
    "note": ""
   },
   {
-   "cat": "The factions",
+   "cat": "Our name and the factions",
+   "what": "Our fame slips, but our name still holds (grace left)",
+   "names": null,
+   "unit": "",
+   "count": 1,
+   "each": 3,
+   "total": 3,
+   "versions": 1,
+   "texts": 3,
+   "star": "2★",
+   "ideas": [
+    "The innkeeper in the village still gives us the good table. But this week, for the first time, somebody asked who we are."
+   ],
+   "note": ""
+  },
+  {
+   "cat": "Our name and the factions",
+   "what": "Our fame drops a step (no grace left)",
+   "names": null,
+   "unit": "",
+   "count": 1,
+   "each": 3,
+   "total": 3,
+   "versions": 1,
+   "texts": 3,
+   "star": "4★",
+   "ideas": [
+    "The innkeeper has given our table to another company, and put their banner up on the wall where ours used to hang."
+   ],
+   "note": ""
+  },
+  {
+   "cat": "Our name and the factions",
    "what": "A gift, again",
    "names": [
     "Northern Jarldom",
@@ -2392,7 +2441,7 @@
    "note": ""
   },
   {
-   "cat": "The factions",
+   "cat": "Our name and the factions",
    "what": "Favour falls under 10: no more work from them",
    "names": [
     "Northern Jarldom",
@@ -2418,7 +2467,7 @@
    "note": ""
   },
   {
-   "cat": "The factions",
+   "cat": "Our name and the factions",
    "what": "Favour is back over 10: they give us work again",
    "names": [
     "Northern Jarldom",
@@ -2444,7 +2493,7 @@
    "note": "New. The very first time over 10 has its own bigger event."
   },
   {
-   "cat": "The factions",
+   "cat": "Our name and the factions",
    "what": "Favour falls under −10 again: they may raid us",
    "names": [
     "Northern Jarldom",
@@ -2470,7 +2519,7 @@
    "note": "New. The first time is a bigger event, one for each faction."
   },
   {
-   "cat": "The factions",
+   "cat": "Our name and the factions",
    "what": "Favour is back over −10: the debt is settled",
    "names": [
     "Northern Jarldom",
