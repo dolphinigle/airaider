@@ -25,9 +25,9 @@ def kinds(kind):
     a, b = (Counter(make(x) for x in T.values() if x['kind'] == kind and x['clothingFamily'].startswith('armored')) for T in (A, B)); return [[n, a[n], b[n]] for n, _ in KIND + [('Other', '')] if a[n] or b[n]]
 name = lambda f, i: {'armored': 'armour'}.get(f, f.replace('armored, heavy', 'heavy armour').replace('armored, light', 'light armour'))
 CHK = json.load(open(H + '/armour4-checks.json')) if os.path.exists(H + '/armour4-checks.json') else {}; pics = []
-for x in json.load(open(D + '/armour4/lean.json')):
-    i = x['id']; u = B[i]; Image.open(f'{H}/raw/wolfkin-man-armour4/{i}.png').convert('RGB').save(f'{out}/pics/{i}.webp', quality=90)
-    pics.append({'pic': f'pics/{i}.webp', 'name': u['name'], 'twist': u['twist'], 'fam': name(u['clothingFamily'], i).capitalize(), 'sub': u['clothingSubtype'], 'check': CHK.get(i, ''), 'prompt': open(f'{D}/armour4/prompts/{i}.txt').read()})
+for F, x in [(F, x) for F in ('armour-bara', 'armour4') for x in json.load(open(f'{D}/{F}/lean.json'))]:
+    i = x['id']; u = B[i]; Image.open(f'{H}/raw/wolfkin-man-{F}/{i}.png').convert('RGB').save(f'{out}/pics/{i}.webp', quality=90)
+    pics.append({'pic': f'pics/{i}.webp', 'name': u['name'], 'twist': u['twist'], 'fam': name(u['clothingFamily'], i).capitalize(), 'sub': u['clothingSubtype'], 'body': u['body'], 'check': CHK.get(i, ''), 'prompt': open(f'{D}/{F}/prompts/{i}.txt').read()})
 side = lambda x: {'fam': name(x['clothingFamily'], x['id']), 'sub': x['clothingSubtype'], 'clothes': x['clothes'], 'pal': x['palette']}
 chg = [{'name': B[x['id']]['name'], 'twist': x['twist'], 'job': ('Thrall, ' if B[x['id']]['kind'] == 'thrall' else 'Merc, ') + x['job'].split(' (')[0], 'b': side(A[x['id']]), 'a': side(B[x['id']])} for x in LOG if x['rewritten']]
 m, t = wolf('merc'), wolf('thrall'); nm = sum(x['kind'] == 'merc' for x in B.values()); nt = sum(x['kind'] == 'thrall' for x in B.values()); fp = [sum(k[c] for q in ('merc', 'thrall') for k in kinds(q) if k[0] == 'Full plate') for c in (1, 2)]
@@ -35,7 +35,7 @@ data = {'figs': [[f'{m[0][1]} → {m[0][2]}', f'armoured mercs, of {nm}'], [f'{t
         'mix': [['Men, mercs', mix('men', 0)], ['Women, mercs', mix('women', 0)], ['Men, thralls', mix('men', 1)], ['Women, thralls', mix('women', 1)]],
         'wolf': [[f'Mercs, clothing ({nm})', m], [f'Thralls, clothing ({nt})', t], ['Mercs, kinds of armour', kinds('merc')], ['Thralls, kinds of armour', kinds('thrall')]], 'pics': pics, 'chg': chg}
 NEXT = 'Nothing outside the wolfkin men has changed. If you like these, the other 17 tables get the same pass: about 280 outfits. Tell me what looks wrong first, whether that is a kind of armour, too much or too little skin, or the split of heavy and light.'
-h = open(H + '/armour-template.html').read(); W = {3: 'Three', 4: 'Four'}[len(pics)]
+h = open(H + '/armour-template.html').read(); W = {3: 'Three', 4: 'Four', 6: 'Six'}[len(pics)]
 for k, v in {'__LEDE__': f'{len(chg)} of {len(B)} outfits were rewritten: {sum(c["b"]["fam"] != "armour" for c in chg)} people put into armour, and {sum(c["b"]["fam"] == "armour" for c in chg)} breastplate looks turned into full plate or mail. One mail-clad dual-wielder also had his wraps recoloured, because his colours came too close to a new outfit. Everyone else is untouched.', '__NPIC__': W, '__NEXT__': NEXT, '__DATA__': json.dumps(data, ensure_ascii=False).replace('</', '<\\/')}.items(): h = h.replace(k, v)
 open(out + '/index.html', 'w').write(h)
 for k in ('figs', 'mix', 'wolf'): print(json.dumps(data[k], ensure_ascii=False))

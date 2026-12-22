@@ -39,9 +39,9 @@ const D=__DATA__,$=i=>document.getElementById(i),e=s=>String(s??'').replace(/[&<
 const row=(m,u)=>([n,a,b,c])=>`<div class="r ${c||''}"><span class="n">${e(n)}</span><span class="b"><i style="width:${100*(a||0)/m}%"></i><i style="width:${100*b/m}%"></i></span><span class="v">${a==null?'none':a+u} → ${b+u}</span></div>`;
 const chart=u=>([t,rs])=>{const m=Math.max(...rs.flatMap(r=>[r[1]||0,r[2]]));return `<div><h3>${e(t)}</h3>${rs.map(row(m,u)).join('')}</div>`};
 $('figs').innerHTML=D.figs.map(([a,b])=>`<div><span class="big">${e(a)}</span>${e(b)}</div>`).join('');
-$('strip').innerHTML=D.pics.map(p=>`<img src="${e(p.pic)}" alt="${e(p.name)}">`).join('');
+$('strip').innerHTML=D.pics.slice(0,4).map(p=>`<img src="${e(p.pic)}" alt="${e(p.name)}">`).join('');
 $('mix').innerHTML=D.mix.map(chart('%')).join('');$('wolf').innerHTML=D.wolf.map(chart('')).join('');
-$('pics').innerHTML=D.pics.map(p=>`<article><img src="${e(p.pic)}" alt="${e(p.name)}, full figure" loading="lazy"><h3>${e(p.name)}</h3><p>${e(p.twist)}</p><p class="mut">${e(p.fam)}: ${e(p.sub)}</p>${p.check?`<p>Check: ${e(p.check)}</p>`:''}<details><summary>Prompt (${p.prompt.split(/\s+/).length} words)</summary><pre>${e(p.prompt)}</pre></details></article>`).join('');
+$('pics').innerHTML=D.pics.map(p=>`<article><img src="${e(p.pic)}" alt="${e(p.name)}, full figure" loading="lazy"><h3>${e(p.name)}</h3><p>${e(p.twist)}</p><p class="mut">${e(p.body[0].toUpperCase()+p.body.slice(1))}. ${e(p.fam)}: ${e(p.sub)}</p>${p.check?`<p>Check: ${e(p.check)}</p>`:''}<details><summary>Prompt (${p.prompt.split(/\s+/).length} words)</summary><pre>${e(p.prompt)}</pre></details></article>`).join('');
 const dots=p=>p.map(c=>`<i class="dot" title="${e(c[0])}" style="background:${/^#[0-9a-f]{6}$/i.test(c[1])?c[1]:'none'}"></i>`).join('');
 $('chg').innerHTML=D.chg.map(c=>`<div class="ch"><div><b>${e(c.name)}</b><p>${e(c.twist)}</p><p class="mut">${e(c.job)}</p></div><div class="mut"><p>Before: ${e(c.b.fam)}</p><p>${e(c.b.clothes)}</p>${dots(c.b.pal)}</div><div><p class="f">Now: ${e(c.a.fam)}, ${e(c.a.sub)}</p><p>${e(c.a.clothes)}</p>${dots(c.a.pal)}</div></div>`).join('');
 }</script></body></html>
