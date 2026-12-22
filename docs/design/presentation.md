@@ -6,6 +6,20 @@
 
 [The Sky Isles](https://chatgpt.com/space/page_178235cf0b588191aea8365cabefa4b3) follows one squad through seven accepted concept paintings from travel to homecoming ([E-0601](../../experiments/E-0601-quest-concept-art-from-the-first-steps-to-the-boss-and-back/README.md), pts 1827, 1829). The paintings preview particles and trails. Use [the core art direction](art.md#2-the-finishes) for the separate production assets.
 
+## Quest staging, from the concept art (pts 1918-1959)
+
+Three quests drawn as final concept sets in the Shaded Mini G sprite style, accepted (pt 1959): [concept-art.md section 4](concept-art.md#4-three-quests-25), on the [Quest concept art](https://claude.ai/artifact/5Wi1xdTFkGcrPEXomZgMrp) page ([E-0607](../../experiments/E-0607-quest-concept-art-a-curio-check-and-a-battle-in-the-necropol/README.md)). What they settle:
+- **One attack at a time;** everyone else waits in their idle pose (pt 1919).
+- **Every figure is a sprite in one of its own poses** (idle, attack, cast, work, serious, victory, rest, hurt, corpse): a picture never draws a pose the sprite set does not have (pts 1925, 1931).
+- **A curio check plays an existing sprite, chosen by its skill:** a battle skill the attack frames, a work skill the work frames, a social skill the serious pose; a rest place puts every merc in their rest pose (pts 1925, 1926, 1952). Every curio says at a glance what it is and what the merc is doing (pt 1929); across a set, each curio uses a different skill (pt 1952). A recruit curio ends with the new merc's health bar fading in; a capture ends with the captive bound and ready for transport (pts 1952, 1957).
+- **Rest sprites stand on their own:** nobody leans on, sits on or holds anything from the scene; the camp's things stand apart (pt 1931).
+- **No foreground pieces** in front of the figures (pt 1927). **One weather per quest,** drawn over the whole stage (pts 1927, 1929).
+- **Fights show three mercs,** big on the stage; foes vary in size and all face the squad (pts 1925, 1932, 1935).
+- **Effects never change a sprite's drawing:** a spell or status is only laid over or around the unchanged figure (a see-through colour wash, a glow or aura behind, particles, a dome, a ring on the ground), as the stage already draws them (pt 1932); effects strong enough to read at a glance (pt 1932).
+- **Statuses:** each an overlay plus a round marker by the health bar with a shape and no letters (pt 1931); bleeding a drippy red glow, attack up a full power aura, guarded the ward's hex dome, weakened a violet wash and wisps, burning see-through flames, stunned orbs round the head (pts 1931, 1935); two statuses layer on one figure in distinct colours and shapes, their markers side by side (pt 1937).
+- **The quest's moments, each shown:** a faction quest opens with the faction's envoy giving the job; curios; fights; a merc taking damage (hurt pose, white flash, the lost health fading on the bar); the boss (its aura and a long gold-rimmed bar); after a fight the fallen stay where they lie; the reward opening at the end (pt 1952).
+- **Open:** the faction marks in `factions.ts` include crosses (the Northern Jarldom's crossed axes), which the art cannot draw; the concept shows the faction's colours plain. The interface itself is next (pt 1952).
+
 ## The mocks (approved)
 
 | Mock | What it shows | Record |

@@ -16,6 +16,7 @@ This page lists and points. The rules that the pictures settle live in one home 
 | The work sprites: eight workers' work poses as a sheet, and the eight in their rooms with the layers, mixed company, T3 | `hold/detail-6-work-sprites-sheet-mixed.jpg`, `hold/detail-6-work-sprites-in-rooms-mixed-T3.jpg` | pt 1897 (pts 1887-1894) | E-0606 detail 6 (W6s, W10) | Detail 6 |
 | The layering: the Smithy pulled apart into its eight layers, the same pieces stacked, and the live demo's cut-out pieces, mixed company, T3 | `hold/detail-7-layering-sheet-mixed-T3.jpg`, `hold/detail-7-layers-stacked-mixed-T3.jpg`, `hold/detail-7-layer-pieces/` (21 pieces and `layout.json`) | pt 1899 (pts 1878-1880, 1898) | E-0606 detail 7 (L5, P1-P5) | Detail 7 (with the demo) |
 | Two rooms built from their layers: the Smithy at T3 and the Broker's Hall at T4, each stacked from its own room image, work sprites and room foreground and its tier's facade, walkway, decorations and rail, mixed company | Smithy: `hold/detail-9-smithy-layers-stacked-mixed-T3.jpg`, `hold/detail-9-smithy-foreground-in-room-mixed-T3.jpg`, `hold/detail-8-smithy-layers-full-size/` (facade, stair, walkway with walkers, decorations, rail, the foreground cut out), `hold/detail-9-smithy-layer-pieces/` (pieces and `layout.json`); Broker's Hall: `hold/detail-11-broker-layers-stacked-mixed-T4.jpg`, `hold/detail-11-broker-room-image-mixed.jpg`, `hold/detail-11-broker-work-sprites-mixed.jpg`, `hold/detail-11-broker-foreground-in-room-mixed.jpg`, `hold/detail-11-broker-layer-pieces/` (the T4 sheets, pieces and `layout.json`) | pt 1917 (pts 1900-1916) | E-0606 details 8-11 | Detail 8, 9, 11 (live demos on 9 and 11) |
+| Three quests in the sprite style: the crypt (8), the robbers' woods in fog (8), the snow wastes in snowfall (9): curios by sprite and skill, fights with statuses, a boss, a merc hit, after a fight, a faction envoy, the reward | `quest/crypt/`, `quest/robbers-woods/`, `quest/snow-wastes/` (25) | pt 1959 (pts 1918-1957) | [E-0607](../../experiments/E-0607-quest-concept-art-a-curio-check-and-a-battle-in-the-necropol/README.md) finals | Final: the crypt / the robbers' woods / the snow wastes, on the [Quest concept art](https://claude.ai/artifact/5Wi1xdTFkGcrPEXomZgMrp) page |
 | A quest from first steps to homecoming: The Sky Isles | `quest/sky-isles-A..G-*.jpg` (7) | pt 1829 | [E-0601](../../experiments/E-0601-quest-concept-art-from-the-first-steps-to-the-boss-and-back/README.md) | the [Sky Isles page](https://chatgpt.com/space/page_178235cf0b588191aea8365cabefa4b3) |
 
 The Hold pictures are also on the [Base screen concept art](https://claude.ai/artifact/7wM1UY2H9woDuXdiMBt5d7) page, one tab per set.
@@ -132,25 +133,37 @@ The rules are written out in [scene-art.md](scene-art.md#for-the-rooms-when-they
 
 One squad through seven paintings, from travel to homecoming: A chain bridge, B storm rod, C first fight, D boss entrance, E rimefall, F hoard, G homecoming. Use C and E together for the difference between an ordinary hit and a frost critical, B and G for credit to individual mercs. Character details, route icons and numbers vary between drawings; the exact interface and effects timing remain open. Rules: [presentation.md](presentation.md), [scene-art.md](scene-art.md) "Quest rooms".
 
-## 4. Not accepted
+## 4. Three quests (25)
+
+Final concept sets for three quests from `locations.json`, in the Shaded Mini G sprite style, three mercs a squad, the particle effects painted in; the files are numbered in the quest's order. The rules they settle are in [presentation.md](presentation.md#quest-staging-from-the-concept-art-pts-1918-1959).
+
+| Quest | Squad and foes | Pictures |
+|---|---|---|
+| **The crypt**: the necropolis (Ruins × Skeletons), clear dusk | a priestess, a catfolk huntress, an orc (a frost mage in for the catfolk in the magic and spirit fights); skeletons in three sizes; the boss, the Hollow Marshal | `crypt-1` curio, attack sprite (Ranged: a knight lurker), `-2` curio, work sprite (Smithing: the tomb-smiths' forge), `-3` rest (a gravediggers' camp), `-4` melee, `-5` ranged, `-6` magic (frost), `-7` spirit (holy light), `-8` the boss |
+| **The robbers' woods** (Wilderness × Bandits), fog | an elf fire mage, a carpenter shield-fighter, a wolfkin with a glaive; three bandits | `robbers-woods-1` curio, attack (Melee: a felled-tree barricade), `-2` curio, work (Crafting: the plunder cart), `-3` rest (a charcoal camp), `-4` melee, `-5` a merc hit, `-6` magic that blinks, with two statuses on one figure, `-7` a thrown fireball, `-8` after the fight, the fallen left lying |
+| **The snow wastes** (Mountains / Frozen North × Beasts), snowfall, a Northern Jarldom faction quest | a Northern shieldmaiden, a Western hunter, a Southern storm mage; a dire wolf, a cave bear, a lynx | `snow-wastes-1` the faction's envoy gives the job, `-2` curio, Spirit (a skull pole's blessing), `-3` curio, Doctor (a pinned trapper splinted and recruited), `-4` curio, Intimidation in the serious pose (a wolf-rider captured, bound for transport), `-5` rest (a hot-spring camp), `-6` melee, `-7` ranged, `-8` magic (lightning; two statuses on one merc), `-9` the reward opening |
+
+## 5. Not accepted
 
 - **The merc rounds 2-6** after the finals (wider rooms, painted wall colours, a composite over one landscape, smaller figures; pts 1858-1862) were dropped (pt 1864).
 - **The Codex rounds** E-0592 to E-0601's Hold work are history, not a source (pt 1831).
 - **The colour round** on the fourteen rooms (no Smithy reference, a colour grade toward the forts) was set aside: "ok nvm, ignore this iteration. Detail 3 is fine." (pt 1877). `grade.py` and `prepare-rooms.mjs colour` stay in E-0606 as an untaken option.
 
-## 5. Next
+## 6. Next
 
-For the mixed company, one picture at a time, each shown to the designer before the next (pt 1868):
+**Quests:** a mock-UI picture of a quest, its information taken from v5, the skill check shown better than a bare gauge bar over a merc (pt 1952).
+
+The Hold, for the mixed company: one picture at a time, each shown to the designer before the next (pt 1868):
 1. **More rooms built from their layers,** the two accepted (pt 1917) as the pattern: their room images as sections with depth where it fits, their own room foregrounds, at varied tiers.
 2. **The T1 and T2 sets** of shared pieces (facade, stair, walkway, rail, decorations) as cut-out sheets; T3 and T4 exist.
 3. **Open, not raised by the designer:** the Broker's Hall agents' thralls are dark silhouettes; the worker placement pictures (pt 1900, Detail 8) were shown without a verdict.
 
 The in-game work (camp-work redo, work poses) is not concept art (pt 1900).
 
-## 6. How the pictures are made
+## 7. How the pictures are made
 
 Briefs are written from the designer's verbatim points and the settled data (v5 ledger, decor list), never from Codex records (pt 1831). Pictures are drawn on the Codex subscription image tool (`draw.sh` in E-0606); a fix is an edit on the picture, merged back so untouched pixels stay (`merge.py`). Before a draw, two zero-context prompt readers; after it, code checks (size, mode, hashes) and Haiku reads only: content against the brief, and every figure's age read person by person. Method lessons are in [findings.md](../findings.md) (E-0605, E-0606).
 
-## 7. Updating this page
+## 8. Updating this page
 
-When the designer accepts a concept picture: copy it into `docs/img/concept-art/` under a plain name, add its row here with the point that accepted it, and write any rule it settles into its home page (section 1's links), not here. A dropped set moves to section 4.
+When the designer accepts a concept picture: copy it into `docs/img/concept-art/` under a plain name, add its row here with the point that accepted it, and write any rule it settles into its home page (section 1's links), not here. A dropped set moves to section 5.

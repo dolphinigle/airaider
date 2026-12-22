@@ -330,6 +330,8 @@ Rules:
 - **The whole writing guide plus events agreed one by one makes a table that lands.** A one-line idea planner with its own short prompt had all 112 ideas rejected ("it makes no sense"); one Opus call given the guide whole and ten events agreed with the designer in chat wrote 38, of which the designer rejected one and I replaced two more of the same kind ("yup all of those looks good", then "excellent" with pictures). So: agree one event in chat, then a few, then write the group in one call (E-0553)
 - **A character table is made person first by the AI writer to a guide of shares, with code only counting; separate readers then catch what code cannot: repeats side by side across a gender (about 10% of looks), and rows that contradict themselves after later passes (116 of 5,481 at the first full read)** (E-0564)
 - **Decide a sound by how often it is heard and how vital it is, then by material.** Civ VII's audio team, earcon research and player complaints agree: frequent sounds short, even in loudness and barely melodic; notes and length for rewards; polish the most-heard first. (E-0609)
+- **Quest concept art in the game's sprite style lands when every brief is held to what the game can draw: figures only in their own sprite poses, effects only laid over unchanged sprites, figure size pinned by a ground line and head-top lines** (E-0607, pts 1925-1959): asking a height ratio ("55% of the frame") changed nothing (0.36-0.45 either way); naming where the feet and head tops sit lifted figures to 0.44-0.51, and the drawn size still varies about ±4 points draw to draw, so the picks are the biggest clean draws. Two zero-context readers before each draw and Haiku reads after (person-by-person age, crosses, facing, a 5% grid for size, side-by-side pairs for close calls) carried 25 finals.
+
 ## Doesn't work
 
 - **A divider position alone cannot set a splash canvas.** The offline worker omitted the square size. All 405 installed paintings from that path used taller originals. Ask for the full 1024 × 1024 square and the 768 × 1024 painted panel explicitly, then check the returned geometry and card crop independently of opacity. (E-0547)
@@ -468,6 +470,8 @@ Rules:
 
 - **A Haiku blind pair read is no judge of style preference: it leaned slightly to F on all three units where the designer chose G; and a sheet drawn with the target figure as its character input copies the target, so it cannot test a style** (E-0608): test a style on a character written in words, drawn from his own splash.
 - **Code dealing each look's archetype, place and moment before the person: forced backgrounds and flat characters; and changing outfits later without rereading the body, gear and keepsake lines leaves old facts behind** (E-0564)
+- **Prompt fixes applied as text replacements can undo each other: a later fix that rewrites a whole sentence from the original block puts back what an earlier fix removed** (E-0607 round 12): the trapper's freckles returned after the face fix and she read near a teen; fix the source block, or check the final prompt for the removed words before drawing. **Two near-colour effects on one figure merge** (orange flames swallowed a red aura): stacked statuses need distinct colours and shapes. **A struck beast drawn side-on often faces away**; "its head at the LEFT end of its body" fixed it. A hard-edged pasted box leaves a visible seam; a 30-40 px feathered box does not (E-0607).
+
 ## Open
 
 - **Is choice around the roll enough ownership without tactics?** (E-0002)

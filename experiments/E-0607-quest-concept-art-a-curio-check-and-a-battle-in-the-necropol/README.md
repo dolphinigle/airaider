@@ -2,10 +2,10 @@
 id: E-0607
 title: Quest concept art: a curio check and a battle in the Necropolis, particles painted in
 date: 2026-12-22
-status: running
+status: done
 type: lab
 question: Do a curio check and a fight in one quest place read as a show, with their particle effects painted in?
-verdict:
+verdict: works: the final concept sets of three quests accepted (pt 1959), 25 pictures in docs/img/concept-art/quest/
 decisions: [D-1103]
 commit:
 ---
@@ -153,8 +153,8 @@ The designer on round 12: the capture should show the captive bound and ready fo
 
 ## Verdict
 
-The finals with rounds 12 and 13 shown to the designer; waiting for the verdict. The mock-UI picture is next (pt 1952). Once accepted, the finals go into [concept-art.md](../../docs/design/concept-art.md) and `docs/img/concept-art/quest/`.
+**Accepted (pt 1959):** the final sets of three quests, "great concept arts". Saved as 25 pictures in `docs/img/concept-art/quest/{crypt,robbers-woods,snow-wastes}/`, listed in [concept-art.md](../../docs/design/concept-art.md#4-three-quests-25); the staging rules they settle in [presentation.md](../../docs/design/presentation.md#quest-staging-from-the-concept-art-pts-1918-1959). Next: the mock-UI picture (pt 1952).
 
 ## Next
 
-The designer's read of round 1: the amount of painted effects, the interface without lettering, and which quest moments follow.
+The mock-UI picture of a quest (pt 1952): its information taken from v5 (what the stage and the quest screens show: health, cooldown and shield bars, status pills, the curio's skill, its odds and stakes, the squad, loot), the skill check shown better than a bare gauge bar over the merc; one of the accepted finals as its base. A new experiment.
