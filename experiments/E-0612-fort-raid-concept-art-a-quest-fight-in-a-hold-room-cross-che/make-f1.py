@@ -131,3 +131,22 @@ def write(name, stage, facade, walk, where, hang, rail):
 write('F1', STAGE_1, FACADE_1, WALK_1, 'every layer where the third picture has it', 'high above the health bars', 'its top at about 79%, its base on the walkway\'s front edge at about 83%')
 write('F2', STAGE_2, FACADE_2, WALK_2, 'every layer in the same order as the third picture, seen closer', 'high above the health bars, in the gaps between the figures', 'its top at about 87%, its base on the walkway\'s front edge at about 91%')
 print('F1 F2 written')
+
+# F3: F2 drew the figures at about 40% of the frame (feet 84%, heads 36-45%; Haiku on the grid), short of the quest fights' 44-51%; as in
+# E-0607 (PIN2), ask higher lines so the size lands near the quest finals
+t = open(f'{here}/prompts/F2.txt').read()
+for a, b in [("every foot on the walkway at about 88% of the frame's height from the top; standing upright the dragonkin's "
+              "head top would be at about 32%, in his lunge at about 34%; the tops of the other two mercs' heads at about 38%, the first bandit's and "
+              "the archer's at about 38%, the brute's at about 26%",
+              "every foot on the walkway at about 91% of the frame's height from the top; standing upright the dragonkin's "
+              "head top would be at about 22%, in his lunge at about 24%; the tops of the other two mercs' heads at about 28%, the first bandit's and "
+              "the archer's at about 28%, the brute's at about 16%"),
+             ("The figures are big, each standing over half the frame's height", "The figures are big, each standing about two thirds of the frame's height"),
+             ("The upper third of the room shows above the heads: the beams, the lantern and hook high up, the forge hood at the left, the top of the window,",
+              "A band of the room shows above the heads: the beams, the lantern and hook high up, the forge hood at the left, the top of the window,"),
+             ("its back edge at about 85% of the frame's height from the top and its front edge at about 91%", "its back edge at about 88% of the frame's height from the top and its front edge at about 94%"),
+             ("the room's floor edge, one step up, at about 83%", "the room's floor edge, one step up, at about 86%"),
+             ("its top at about 87%, its base on the walkway's front edge at about 91%", "its top at about 90%, its base on the walkway's front edge at about 94%")]:
+    assert a in t, a[:50]; t = t.replace(a, b)
+open(f'{here}/prompts/F3.txt', 'w').write(t)
+print('F3 written')

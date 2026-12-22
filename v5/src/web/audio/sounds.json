@@ -82,5 +82,7 @@
   "squad": {"file":"v6-squad.ogg","pitch":[0.97,1.03],"volume":[0.529,0.596]},
   "build": {"file":"v6-build.ogg","pitch":[0.97,1.03],"volume":[0.593,0.669]},
   "decline": {"file":"v6-decline.ogg","pitch":[0.98,1.02],"volume":[0.471,0.531]},
-  "spend": {"file":"v6-spend.ogg","pitch":[0.96,1.04],"volume":[0.42,0.473]}
+  "spend": {"file":"v6-spend.ogg","pitch":[0.96,1.04],"volume":[0.42,0.473]},
+  "assign": {"file":"v6-assign.ogg","pitch":[0.96,1.04],"volume":[0.471,0.531]},
+  "relic": {"file":"v6-relic.ogg","pitch":[1,1],"volume":[0.631,0.631]}
 }

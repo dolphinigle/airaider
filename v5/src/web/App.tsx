@@ -116,6 +116,7 @@ const BARK_MS = 2600;
 const CMD_SOUND: Partial<Record<Command['t'], Sfx>> = {
   build: 'build', buy: 'build', buyAndUpgrade: 'build', boost: 'build', goldLevel: 'build', research: 'build', openSlot: 'build',
   dismiss: 'decline', letGo: 'decline', pass: 'decline',
+  endLesson: 'unassign', toPens: 'unassign', move: 'assign', decor: 'assign', stair: 'assign', // point 1972: someone taken off; a piece set down on the hold
 };
 
 export function App() {

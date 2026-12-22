@@ -18,7 +18,12 @@ import { HitMark, Icon, IconKey, LeanChip, LeanChips, SkillStar, StarRow, Ticket
 import { KIND_ICON } from './look';
 import { qualityIcon } from './AttrIcon';
 import { Coins, ModSlots, RelicArt } from './RelicBits';
+import { sfx } from './sound';
+import { LOOT_SOUND } from './stage/sound';
 import './pull.css';
+
+/** A card's tune as it turns, by the rarity its glow shows (D-1103 point 1972: a ticket sounds like a box's find). */
+const tuneOf = (star: number): (typeof LOOT_SOUND)[number] => LOOT_SOUND[([0, 2, 3, 4] as const)[pullRarity(star) - 1]!]!;
 
 const reduced = (): boolean => { try { return window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch { return false; } };
 const pc = (p: number): string => `${Math.round(p * 1000) / 10}%`;
@@ -175,6 +180,12 @@ function MultiPull({ cards, onClose, note }: { cards: PullCard[]; onClose: () =>
     });
     return clear;
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
+  const heard = useRef<Set<number>>(new Set());
+  useEffect(() => { // of several turned at once, the rarest
+    const now = order.filter(i => flipped[i] && !heard.current.has(i));
+    now.forEach(i => heard.current.add(i));
+    if (now.length) sfx(tuneOf(Math.max(...now.map(i => cards[i]!.got))));
+  }, [flipped, order, cards]);
   const done = flipped.every(Boolean);
   return (
     <div className="wrap">
@@ -266,7 +277,8 @@ function Careful({ card, onClose, note }: { card: PullCard; onClose: () => void;
   const steps = useMemo(() => revealSteps(card), [card.ticket]); // eslint-disable-line react-hooks/exhaustive-deps
   const [n, setN] = useState(1), [auto, setAuto] = useState(true); // the reveal starts at once (designer 2026-11-11: the open screen should immediately start); Auto pauses it
   useEffect(() => { if (!auto || n >= steps.length) return; const t = window.setTimeout(() => setN(k => k + 1), reduced() ? 120 : 900); return () => clearTimeout(t); }, [auto, n, steps.length]);
-  const done = n >= steps.length;
+  const done = n >= steps.length, final = steps.slice(0, n).some(x => x.k === 'card');
+  useEffect(() => { if (final) sfx(tuneOf(card.got)); }, [final, card.got]);
   return (
     <div className="wrap cbox">
       <div className="rhead">

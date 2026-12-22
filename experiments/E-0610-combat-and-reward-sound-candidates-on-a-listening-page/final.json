@@ -11,5 +11,7 @@
 {"event": "squad", "file": "v6-squad.ogg", "source": ["kenney-rpg-audio/Audio/beltHandle1.ogg", "kenney-rpg-audio/Audio/metalLatch.ogg"], "loop": false, "vary": {"pitch": [0.97, 1.03], "volume": [0.529, 0.596]}},
 {"event": "build", "file": "v6-build.ogg", "source": ["kenney-impact-sounds/Audio/impactPlank_medium_000.ogg", "kenney-impact-sounds/Audio/impactPlank_medium_001.ogg"], "loop": false, "vary": {"pitch": [0.97, 1.03], "volume": [0.593, 0.669]}},
 {"event": "decline", "file": "v6-decline.ogg", "source": ["sonniss-gdc2026/Cinematic Sound Design - UI Interaction Elements/Deny Muted.wav"], "loop": false, "vary": {"pitch": [0.98, 1.02], "volume": [0.471, 0.531]}},
-{"event": "spend", "file": "v6-spend.ogg", "source": ["sonniss-lib/2018/Effectsworks - COINAGE/Coins_Pouch_Leather_Drop_Into_Takes_3.wav"], "loop": false, "vary": {"pitch": [0.96, 1.04], "volume": [0.42, 0.473]}}
+{"event": "spend", "file": "v6-spend.ogg", "source": ["sonniss-lib/2018/Effectsworks - COINAGE/Coins_Pouch_Leather_Drop_Into_Takes_3.wav"], "loop": false, "vary": {"pitch": [0.96, 1.04], "volume": [0.42, 0.473]}},
+{"event": "assign", "file": "v6-assign.ogg", "source": ["kenney-impact-sounds/Audio/impactWood_light_001.ogg", "kenney-impact-sounds/Audio/impactGeneric_light_001.ogg"], "loop": false, "vary": {"pitch": [0.96, 1.04], "volume": [0.471, 0.531]}},
+{"event": "relic", "file": "v6-relic.ogg", "source": ["raw/tunes/relic-C.wav"], "loop": false, "vary": {"pitch": [1.0, 1.0], "volume": [0.631, 0.631]}}
 ]

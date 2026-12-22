@@ -120,7 +120,7 @@ function Reveal({ b, onClose }: { b: Lootbox; onClose: () => void }) {
     const top = order.filter(i => now.includes(i)).at(-1)!, f = finds[top]!;
     sfx(f.drop ? LOOT_SOUND[flair(f) - 1]! : 'coins-few');
   }, [stage, flipped, finds, order]);
-  useEffect(() => { if (b.prestige) sfx('prestige'); }, [b]); // the box a Prestige rung gave opens with its milestone
+  useEffect(() => { if (b.prestige) sfx('prestige'); }, []); // eslint-disable-line react-hooks/exhaustive-deps -- once: the box a Prestige rung gave opens with its milestone
   // Escape and Enter close once everything is shown; the page under does not scroll
   useEffect(() => {
     // the reveal owns the keyboard: no other screen's shortcut runs under it (capture, stopped); Escape and Enter close once all is shown

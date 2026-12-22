@@ -72,9 +72,9 @@ function atOf(el: HTMLElement | null): DropAt | null {
   return { building: d.b ?? '', job: Number(d.k), unit: d.u || undefined };
 }
 
-/** A drop's sound by what it did (D-1103 point 1968): joining the squad, or only taking someone off; a Job keeps the drop. */
-export const dropSound = (steps: readonly { cmd: Command }[]): 'squad' | 'unassign' | 'drop' =>
-  steps.some(c => c.cmd.t === 'squad' && c.cmd.op === 'add') ? 'squad' : steps.length && steps.every(c => c.cmd.t === 'unassign' || (c.cmd.t === 'squad' && c.cmd.op === 'remove')) ? 'unassign' : 'drop';
+/** A drop's sound by what it did (D-1103 points 1968, 1972): joining the squad, taking a Job, or only taking someone off. */
+export const dropSound = (steps: readonly { cmd: Command }[]): 'squad' | 'assign' | 'unassign' | 'drop' =>
+  steps.some(c => c.cmd.t === 'squad' && c.cmd.op === 'add') ? 'squad' : steps.some(c => c.cmd.t === 'assign') ? 'assign' : steps.length && steps.every(c => c.cmd.t === 'unassign' || (c.cmd.t === 'squad' && c.cmd.op === 'remove')) ? 'unassign' : 'drop';
 
 export function TrayDragProvider({ s, act, toast, children }: {
   s: GameState; act: (cmd: Command) => StepResult | null; toast: (events: GameEvent[]) => void; children?: ReactNode;

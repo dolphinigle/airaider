@@ -97,7 +97,7 @@ describe('which sound a press or a drop makes', () => {
     expect(dropSound(c({ t: 'squad', op: 'remove' }, { t: 'squad', op: 'add' }))).toBe('squad');
     expect(dropSound(c({ t: 'squad', op: 'remove' }))).toBe('unassign');
     expect(dropSound(c({ t: 'unassign' }))).toBe('unassign');
-    expect(dropSound(c({ t: 'unassign' }, { t: 'assign' }))).toBe('drop');
+    expect(dropSound(c({ t: 'unassign' }, { t: 'assign' }))).toBe('assign');
     expect(dropSound([])).toBe('drop');
   });
 });

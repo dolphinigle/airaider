@@ -88,7 +88,7 @@ function TrainRow({ s, act, building, m, k, running }: { s: GameState; act: Act;
       <span className="tr-wk" data-testid="train-weeks"><Chip size="sm" icon="⏳" n={wk(pv.weeks)} tip={['To the target', `${weeksText(pv.weeks)} to Lv ${pv.reach}`, `+${num(pv.xpWeek)} XP a week`, pv.cap || null]} />{pv.cap && <Chip size="sm" icon="⚠" tone="warn" tip={['Capped', pv.cap]} />}</span>
       <span className="tr-go">
         {same ? <span className="tr-now" data-testid="train-running">🎯 Training</span>
-          : <button type="button" className="btn go tr-btn" data-testid="train-go" onClick={train} {...tip([`${t.name} teaches ${m.name} ${k} Lv ${from} → ${goal}`, `${weeksText(pv.weeks)} · +${num(pv.xpWeek)} XP a week`, pv.idles ? `this week ${pv.idles}` : null, rep || null])}>{done ? '✓ Set!' : running ? '🎯 Retrain' : '🎯 Train'}</button>}
+          : <button type="button" className="btn go tr-btn" data-testid="train-go" data-sfx="assign" onClick={train} {...tip([`${t.name} teaches ${m.name} ${k} Lv ${from} → ${goal}`, `${weeksText(pv.weeks)} · +${num(pv.xpWeek)} XP a week`, pv.idles ? `this week ${pv.idles}` : null, rep || null])}>{done ? '✓ Set!' : running ? '🎯 Retrain' : '🎯 Train'}</button>}
         {rep && !same && <small className="tr-rep">{rep}</small>}
       </span>
       {open && teachers.length > 1 && (
