@@ -95,12 +95,18 @@ The designer: "just draft the list of alle vents from scratch again, and make th
   - About one concept in eight showed only things (a crutch, two dice), leaving the people to the sprites: say in the prompt that the picture shows the people of the story.
   - Titles alone do not stop a writer from telling a moment again: give the twins reader the texts, always.
   - The writer invented one building (a Quarry): give it the list of buildings too, and check.
-  - **My own read of all 100, sameness between them (no single card shows it):** "somebody comes by, we help or host, they pay" is 7 of the 47 drawn ones and big ones (16, 20, 24, 27, 28, 29, 50); six of the seven Terror ones work because the other thralls see it (3, 22, 26, 39, 43, 56); 27 of 100 stand at night or dawn. So each table of the full run gets at most one passer-by who pays and one "the others saw it", code counts night and dawn words, and each table is told which effects are still unused (only one gives XP, none an item or a lootbox).
+  - **My own read of all 100, sameness between them (no single card shows it):** "somebody comes by, we help or host, they pay" is 7 of the 47 drawn ones and big ones (16, 20, 24, 27, 28, 29, 50); six of the seven Terror ones work because the other thralls see it (3, 22, 26, 39, 43, 56); 27 of 100 stand at night or dawn. **No caps and no counting for it (point 2020): the writer writes the whole table at once, as it does, and the prompt simply tells it to vary the stories.**
   - **The story happens to us, on stage** ("Their Captain Ran Off" did not): the reason somebody joins or pays is something the player sees in the card, never a thing said about us that the game has not shown.
   - The effect is as small as the star: "Two Spies in One Tree" is 1★ and costs the whole company work.
   - Name the game's own facts in the seed (what the step of a building is called, what the faction's paper does); every weak card came from a thin seed.
 
-**After the designer's yes: the full writing,** kind by kind by `plan.py` and `small.py`, the same scripts with more seeds, then the versions (4 each for the drawn ones). No bulk pictures until the designer has seen the texts.
+**DO THIS NEXT, after the compact: the full writing of the 7,368.** (The designer has said the pilot is fine and "ready for /compact first"; start when they resume.)
+1. Read the writing guide whole (`python3 -c "import guide; print(guide.text())"`).
+2. Turn `pilot_all.py` into the full writer: tables of about 25 a call, mixed over the categories, Opus medium, two ideas an event. Add to its prompt one plain line: vary the stories across the table, what happens, why, who comes, what it brings (no caps, point 2020); 15 to 36 words; the picture's concept shows the people of the story; the list of buildings. The 100 of `all.jsonl` count toward the total and are told titles.
+3. Checks as in the pilot: `pilot_all_pick.py`'s code rules, `pilot_all_read.py`'s fresh readers and twins reader (texts, not titles), at most three fix passes.
+4. Show a few of each category as they come; no pictures until the designer has seen the texts.
+
+**How:** kind by kind by `plan.py` and `small.py`, the same scripts with more seeds, then the versions (4 each for the drawn ones). No bulk pictures until the designer has seen the texts.
 
 **The 16 small news samples and the first autumn: the designer, "ok all very good" (point 2016).** `small_samples.py` (32 candidates side by side, Opus medium with the guide, two ideas a seed) -> `small_pick.py` (the one kept, my edits, concept and sprites; `read` = a fresh reader) -> `table/p100/small.jsonl`; pictures `small_art.py` (`sn-N`), and `small_room.py` for last week's quest (a room background of the location with the squad's sprites in front; an outdoor room's sky is see-through, so draw one). Two ideas a seed and keeping the better one worked well; watch for too many scenes at the gate.
 - **The first autumn (point 2012), a big event, once a game:** it explains winter; sample "Getting Ready for Winter" (`sn-17`). Its facts are `params.ts` calendar: change the text if those change.
