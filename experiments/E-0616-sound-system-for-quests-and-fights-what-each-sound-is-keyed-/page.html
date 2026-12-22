@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Airaider sound bench</title>
+<meta name="claude:search" content="A sound proposal for a fantasy mercenary game. Three small players compare today's sounds with the proposed ones: footsteps by room, a curio being opened, and a blow against different enemies. It says what each sound follows, how an AI labels everything once from short lists, and how a trial of that went. Further tabs hold the settled interface sounds and a mixer for blows. Deep red header, white page, sounds drawn as bars on a time line.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Grenze:wght@600;700&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1d1114);--ink:light-dark(#24161a,#f6ecec);--soft:light-dark(#6a5358,#c9b3b7);--line:light-dark(#e3d6d8,#46303a);--card:light-dark(#f8f1f2,#2a191e);--red:#6d1a2a;--deep:#4f101d;--pick:light-dark(#6d1a2a,#f0b9c1);--pickink:light-dark(#fff,#2a0d14)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Grenze,Georgia,serif;font-weight:700;line-height:1.05;margin:0}h1{font-size:clamp(34px,5vw,50px)}h2{font-size:32px}
+p{margin:8px 0;max-width:68ch}
+.band{padding:clamp(24px,3.5vw,48px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+.tabs{background:var(--deep);color:#fff;padding-block:10px}.tabs .in{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.tabs button{border-color:#ffffff55;font-weight:700}.tabs button[aria-selected=true]{background:#fff;color:var(--deep)}[hidden]{display:none!important}
+.lad{background:var(--deep);border-radius:10px;padding:14px;margin-top:12px}.lad header{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}.lad header b{font-size:20px}.lad header span{flex:1 1 220px}.rungs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin-top:10px}.rungs button{border-color:#ffffff66;padding:6px 4px;font-size:16px}.lad button[aria-pressed=true],.lad .on{background:#fff;color:var(--red);border-color:#fff}#boxsay{min-height:1.5em;font-weight:500}.red .set button{font-weight:700}
+.red,#fight{background:var(--red);color:#fff}
+button{font:inherit;font-weight:500;color:inherit;background:none;border:1.5px solid currentColor;border-radius:8px;min-height:44px;padding:6px 14px;cursor:pointer}
+button:focus-visible,input:focus-visible{outline:3px solid #ffd3da;outline-offset:2px}main button:focus-visible{outline-color:var(--pick)}
+.set{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 14px}.lab{font-weight:700;margin-top:10px}
+#fight .set button{border-color:#ffffff66}#fight .set button[aria-pressed=true]{background:#fff;color:var(--red);border-color:#fff}
+.lanes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:12px}
+.lane{background:var(--deep);border-radius:10px;padding:14px}
+.lane header{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:6px}.lane b{font-size:20px}
+.lane header button{background:#fff;color:var(--red);border-color:#fff;font-weight:700}
+svg{display:block;width:100%;height:auto}svg text{font:500 14px "Alegreya Sans",sans-serif;fill:#fff}
+#whole{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}#whole button{font-weight:700}#say{min-height:1.5em;font-weight:500}
+label.vol{display:flex;align-items:center;gap:8px;margin-left:auto}input[type=range]{accent-color:#fff;width:130px;height:44px}
+.row{display:grid;grid-template-columns:minmax(0,270px) minmax(0,1fr);gap:6px 24px;padding:16px 0;border-top:1px solid var(--line)}
+.row h3{margin:0;font-size:19px;line-height:1.25}.row p{margin:2px 0 0;color:var(--soft);font-size:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;align-content:start}
+.chips button{border-color:var(--line);background:var(--card);text-align:left;display:flex;gap:8px;align-items:center}
+.chips button b{font-size:18px}.chips button[aria-pressed=true]{background:var(--pick);color:var(--pickink);border-color:var(--pick)}
+.chips .no{border-style:dashed}.chips .hit{box-shadow:0 0 0 3px light-dark(#e79aa6,#a84a5b)}
+.end{background:var(--card)}.copy{background:var(--pick);color:var(--pickink);border-color:var(--pick);font-weight:700}
+textarea{width:100%;font:15px/1.4 ui-monospace,monospace;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:10px;margin-top:10px;min-height:120px}
+@media(max-width:640px){.rungs{grid-template-columns:repeat(3,minmax(0,1fr))}.lanes,.row{grid-template-columns:minmax(0,1fr)}label.vol{margin-left:0}}
+.pairs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px 28px;margin:6px 0 20px}.pair p{margin:0 0 8px}
+/*SYSCSS*/
+</style></head><body>
+<nav class="band tabs" role="tablist" aria-label="Pages"><div class="in"><button type="button" role="tab" id="t-sys" aria-controls="p-sys" aria-selected="true">Quests and fights</button><button type="button" role="tab" id="t-ui" aria-controls="p-ui" aria-selected="false">Interface, settled</button><button type="button" role="tab" id="t-fight" aria-controls="p-fight" aria-selected="false">Blow mixer</button><label class="vol" for="vol">Volume <input id="vol" type="range" min="0" max="100" value="60"></label></div></nav>
+/*SYSHTML*/
+<div id="p-ui" role="tabpanel" aria-labelledby="t-ui" hidden>
+<section class="band"><div class="in"><h2>Interface sounds, all in v5</h2><p>Tap to hear any of them again. Level up, the main button and new blueprint keep their earlier sounds. Delivering a side quest plays the gold sound.</p>
+<div id="done"></div>
+<h2 style="margin-top:28px">Try the rarity tune on a box</h2><p>Three cards turn over, the best one last.</p>
+<div class="set"><button type="button" data-box="today">Open a box, before</button><button type="button" data-box="pick">Open a box, now</button><button type="button" class="stopb">Stop</button></div>
+<div id="boxsay" aria-live="polite"></div></div></section>
+</div>
+<div id="p-fight" role="tabpanel" aria-labelledby="t-fight" hidden>
+<section class="band" id="fight"><div class="in">
+<h1>Hear a blow, today and proposed</h1>
+<p>Any weapon on any body, with first-draft sounds. Tap a sound further down to swap it in and hear the blow again.</p>
+<div class="lab" id="lw">Attack with</div><div class="set" id="weapons" role="group" aria-labelledby="lw"></div>
+<div class="lab" id="lt">What it strikes</div><div class="set" id="targets" role="group" aria-labelledby="lt"></div>
+<div class="lab" id="ls">How hard</div><div class="set" id="sizes" role="group" aria-labelledby="ls"></div>
+<div class="lanes">
+<div class="lane"><header><b>Today</b><button id="pnow" type="button">Play today</button></header><svg id="snow" role="img" aria-label="Sounds of this blow today, over time"></svg></div>
+<div class="lane"><header><b>Proposed</b><button id="pnew" type="button">Play proposed</button></header><svg id="snew" role="img" aria-label="Sounds of this blow as proposed, over time"></svg></div>
+</div>
+<div id="whole"><button id="fnow" type="button">Whole fight, today</button><button id="fnew" type="button">Whole fight, proposed</button><button id="stop" type="button">Stop</button></div>
+<div id="say" aria-live="polite"></div>
+</div></section>
+<main id="combatmain">
+<section class="band"><div class="in"><h2>The drafts behind it</h2><p>I choose these myself. If one sounds wrong to you, tell me its name and letter.</p><div id="combat"></div></div></section>
+</main>
+<textarea id="out" hidden></textarea></div>
+<script>
+{
+const CLIPS=/*CLIPS*/[];
+// slot: [title, where it is heard, loudness the candidates play at (dB)]
+const COMBAT={
+'swing-blade':['Sword or dagger: swing','Cuts through the air',-20],'hit-blade':['Sword or dagger: landing','New. Today there is none',-13],
+'swing-haft':['Axe, hammer or staff: swing','Heavier and slower',-19],'hit-haft':['Axe, hammer or staff: landing','New',-12],
+'swing-point':['Spear: thrust','Longer and lighter',-20],'hit-point':['Spear: landing','New',-13],
+'swing-unarmed':['Fists: swing','',-21],'hit-unarmed':['Fists: landing','New',-13],
+'swing-natural':['Teeth and claws: lunge','Beasts and natural weapons',-19],'hit-natural':['Teeth and claws: landing','New',-13],
+'swing-flexible':['Whip: swing','',-20],'hit-flexible':['Whip: landing','New',-13],
+'swing-bow':['Bow: release','Today plays an arrow landing as it is fired',-17],'hit-bow':['Bow: arrow lands','New',-14],
+'swing-gun':['Gun: shot','Today a gun sounds like the bow',-13],
+'swing-shield':['Shield: shove','',-20],'hit-shield':['Shield: landing','New',-13],
+'hit-fire':['Fire spell: landing','New. The casting sounds stay',-13],'hit-frost':['Frost spell: landing','New',-14],'hit-storm':['Storm spell: landing','New',-14],'hit-dark':['Dark spell: landing','New',-13],'hit-spirit':['Spirit spell: landing','New',-14],
+'stun':['Stunned','Today is a cartoon dizzy sound',-17],'poison':['Poisoned','Today is cartoon bubbles',-18]};
+const UI={'back':['Back and cancel','',-19.5],'deliver':['Deliver a side quest','Today the main button',-18]};
+const DONE=[['Rarity, box finds and quest loot',null],['Back and cancel','back','A',-19.5],['Prestige rung reached','prestige','A',-13],['Take someone off','unassign','C',-22],['Join the quest squad','squad','D',-20],['Start a building or upgrade','build','A',-19],['Decline or dismiss','decline','D',-21],['Paying gold','spend','B',-22],['Put someone on a job','assign','B',-21],['Give a relic','relic','C',-19],['End the week','week-end','E',-15],['Hire someone','hire','D',-17],['Take a captive into the pens','captive','D',-18],['Make a captive a thrall','thrall','D',-17],['Win a captive over','winover','D',-17],["Raise a skill's star",'starup','D',-16],['Someone leaves','loss','C',-16],['Bad news','badnews','B',-19],['Pick a quest from the board','poster','A',-20],["The week's paper opens",'paper','B',-14]];
+const RAR=['Common','Uncommon','Rare','Epic','Legendary','Mythic'],RDB=[-26,-24,-16.5,-15,-13.5,-12.5];
+const ALL={...COMBAT,...UI};
+const W=[['blade','Sword'],['haft','Axe or hammer'],['point','Spear'],['unarmed','Fists'],['natural','Teeth and claws'],['flexible','Whip'],['bow','Bow'],['gun','Gun'],['shield','Shield'],['fire','Fire spell'],['frost','Frost spell'],['storm','Storm spell'],['dark','Dark spell'],['spirit','Spirit spell']];
+const T=[['flesh','Flesh'],['bone','Bone'],['stone','Stone'],['jelly','Slime'],['wood','Wood'],['metal','Blocked by a shield']];
+const S=[['small','Light'],['medium','Normal'],['big','Heavy']];
+const FIGHT=[['blade','flesh','medium'],['point','bone','medium'],['natural','flesh','small'],['bow','flesh','medium'],['haft','stone','big'],['fire','jelly','medium'],['unarmed','flesh','small'],['shield','metal','medium'],['flexible','flesh','medium'],['haft','flesh','big']];
+const $=i=>document.getElementById(i),name=(l,k)=>l.find(x=>x[0]===k)[1],gain=d=>10**((d+15)/20);
+const by={};for(const c of CLIPS)(by[c.slot]??={})[c.letter]=c;
+const letters=s=>Object.keys(by[s]).sort((a,b)=>(b==='Now')-(a==='Now')||a.localeCompare(b));
+const pick={};for(const s in COMBAT)pick[s]='A';
+try{const o=JSON.parse(localStorage.getItem('airaider-sound-picks-6')||'{}');for(const s in o)if(s in ALL&&(o[s]==='None'||by[s][o[s]]))pick[s]=o[s]}catch{}
+let sel={w:'blade',t:'flesh',s:'medium'},ctx,master,live=[],timers=[],vol=.6;
+async function on(){
+  if(!ctx){ctx=new (window.AudioContext||window.webkitAudioContext)();const k=ctx.createDynamicsCompressor();k.threshold.value=-12;k.knee.value=12;k.ratio.value=3;master=ctx.createGain();master.gain.value=vol;master.connect(k).connect(ctx.destination)}
+  if(ctx.state==='suspended')await ctx.resume();
+}
+const buf=c=>c.buf??=ctx.decodeAudioData(Uint8Array.from(atob(c.b64),x=>x.charCodeAt(0)).buffer);
+async function playAll(list,at=0){ // list: [{c clip, t seconds, v gain}]
+  const bs=await Promise.all(list.map(l=>buf(l.c))),t0=ctx.currentTime+.06+at;
+  list.forEach((l,i)=>{const s=ctx.createBufferSource(),g=ctx.createGain();s.buffer=bs[i];g.gain.value=l.v;s.connect(g).connect(master);s.start(t0+Math.max(0,l.t));live.push(s);s.onended=()=>{live=live.filter(x=>x!==s)}});
+}
+function stop(){timers.forEach(clearTimeout);timers=[];for(const s of live)try{s.stop()}catch{}live=[];$('say').textContent=''}
+const spell=w=>['fire','frost','storm','dark','spirit'].includes(w);
+const K=(s,extra=1)=>({c:by[s].Now,v:by[s].Now.vol*extra});
+// the same moments as the game's fight: wind-up, release, impact (seconds)
+function blow(w,t,s,proposed){
+  const wind=s==='big'?.38:.26,rel=s==='big'?.12:.1,far=w==='bow'||w==='gun'||spell(w),hit=wind+rel+(far?(w==='bow'||w==='gun'?.22:.35):0),out=[];
+  const add=(k,l,at)=>{if(k)out.push({...k,label:l,t:Math.max(0,at)})};
+  const own=slot=>{const p=pick[slot];return !slot||p==='None'||!by[slot]?null:{c:by[slot][p],v:p==='Now'?by[slot].Now.vol:gain(ALL[slot][2])}};
+  if(!proposed){
+    if(spell(w))add(K('cast-'+w),'Cast',wind);else if(far)add(K('shot-now'),'Bow',wind);
+    else add(K(s==='big'||w==='haft'?'swing-heavy-now':'swing-light-now'),'Swing',0);
+    add(K('hit-'+t),'What is struck',hit);add(K('hit-'+s,.6),'Force',hit);return out;
+  }
+  if(spell(w))add(K('cast-'+w),'Cast',wind);
+  else{const o=own('swing-'+w);if(o)add(o,far?'Shot':'Swing',far?wind-(w==='gun'?.04:0):hit-.07-Math.min(o.c.peak,.4))}
+  const blocked=t==='metal',land=w==='gun'?null:own('hit-'+w);
+  if(land&&(!blocked||spell(w)||w==='shield'))add(land,name(W,w)+' lands',hit-Math.min(land.c.peak,.05));
+  if(t==='bone')add({c:by['bone-fixed'].A,v:gain(-18)},'What is struck',hit-.04);else add(K('hit-'+t,blocked?1:.5),'What is struck',hit);
+  add(K('hit-'+s,.5),'Force',hit);
+  for(const o of out)if(o.label!=='Cast')o.v*=1.25; // as loud as today's blow, so louder does not win the comparison
+  return out;
+}
+by['shot-now']={Now:by['swing-bow'].Now};by['swing-light-now']={Now:by['swing-blade'].Now};by['swing-heavy-now']={Now:by['swing-haft'].Now};
+const TONE={Swing:'#f3b6c0',Shot:'#f3b6c0',Bow:'#f3b6c0',Cast:'#f3b6c0','What is struck':'#fff','Force':'#c98a96'};
+function draw(id,list){
+  const span=1.5,h=44,x0=0,sv=$(id),w=Math.max(240,sv.clientWidth);sv.setAttribute('viewBox',`0 0 ${w} ${4*h}`);
+  sv.innerHTML=[0,1,2,3].map(i=>{const l=list[i];if(!l)return'';const x=x0+l.t/span*w,mid=i*h+30,e=l.c.env,n=e.length,dx=.02/span*w,m=Math.max(...e);
+    const top=e.map((v,j)=>`${(x+j*dx).toFixed(1)},${(mid-Math.max(1,v/m*13)).toFixed(1)}`),bot=e.map((v,j)=>`${(x+j*dx).toFixed(1)},${(mid+Math.max(1,v/m*13)).toFixed(1)}`).reverse();
+    return `<polygon points="${top.concat(bot).join(' ')}" fill="${TONE[l.label]||'#ffd84d'}"/><text x="${Math.min(x,w-150)}" y="${i*h+13}">${l.label}</text>`}).join('');
+}
+function show(){
+  for(const [id,list,k] of [['weapons',W,'w'],['targets',T,'t'],['sizes',S,'s']])$(id).innerHTML=list.map(([v,l])=>`<button type="button" data-k="${k}" data-v="${v}" aria-pressed="${sel[k]===v}">${l}</button>`).join('');
+  lanes();
+}
+addEventListener('resize',()=>{if(!$('p-fight').hidden)lanes()});
+function lanes(){draw('snow',blow(sel.w,sel.t,sel.s,false));draw('snew',blow(sel.w,sel.t,sel.s,true))}
+function rows(id,set){
+  $(id).innerHTML=Object.entries(set).map(([s,[t,d]])=>`<div class="row"><div><h3>${t}</h3>${d?`<p>${d}</p>`:''}</div><div class="chips" role="group" aria-label="${t}">${letters(s).map(l=>`<button type="button" data-s="${s}" data-l="${l}" aria-pressed="${pick[s]===l}"><b>${l==='Now'?'Today':l}</b>${l==='Now'?'':by[s][l].note}</button>`).join('')}<button type="button" class="no" data-s="${s}" data-l="None" aria-pressed="${pick[s]==='None'}">None fits</button></div></div>`).join('');
+}
+const said=p=>!p?'not picked yet':p==='Now'?'Today':p==='None'?'none fits':p;
+function out(){$('out').value=Object.entries(COMBAT).map(([s,[t]])=>`${t}: ${pick[s]==='Now'?'Today':pick[s]}`).join('\n');try{localStorage.setItem('airaider-sound-picks-6',JSON.stringify(pick))}catch{}}
+const one=async proposed=>{stop();await on();playAll(blow(sel.w,sel.t,sel.s,proposed))};
+const whole=async proposed=>{stop();await on();FIGHT.forEach((f,i)=>timers.push(setTimeout(()=>{$('say').textContent=`${proposed?'Proposed':'Today'}: ${name(W,f[0])} on ${name(T,f[1]).toLowerCase()}, ${name(S,f[2]).toLowerCase()}`;playAll(blow(...f,proposed))},i*1250)));timers.push(setTimeout(()=>$('say').textContent='',FIGHT.length*1250+600))};
+$('fight').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(!b)return;sel[b.dataset.k]=b.dataset.v;for(const x of b.parentNode.children)x.setAttribute('aria-pressed',x===b);lanes();one(true)});
+for(const m of [$('combatmain')])m.addEventListener('click',async e=>{const b=e.target.closest('[data-s]');if(!b)return;const {s,l}=b.dataset;pick[s]=l;for(const x of b.parentNode.children)x.setAttribute('aria-pressed',x===b);out();lanes();stop();if(l==='None')return;await on();playAll([{c:by[s][l],t:0,v:l==='Now'?by[s].Now.vol:gain(ALL[s][2])}])});
+$('pnow').onclick=()=>one(false);$('pnew').onclick=()=>one(true);$('fnow').onclick=()=>whole(false);$('fnew').onclick=()=>whole(true);$('stop').onclick=stop;
+$('vol').oninput=e=>{vol=(e.target.value/100)**2*1.7;if(master)master.gain.value=vol};
+for(const c of document.querySelectorAll('.copy'))c.onclick=async()=>{const t=$(c.dataset.out);try{await navigator.clipboard.writeText(t.value);c.textContent='Copied'}catch{t.select();c.textContent='Select the text and copy it'}setTimeout(()=>c.textContent='Copy my picks',2000)};
+// ---- the rarity sets
+const rung=(k,i)=>({c:by['loot-'+(i+1)][k],t:0,v:k==='Now'?by['loot-'+(i+1)].Now.vol:gain(RDB[i])});
+const later=(f,ms)=>timers.push(setTimeout(f,ms));
+$('done').innerHTML=DONE.map(([t,s],i)=>`<div class="row"><div><h3>${t}</h3></div><div class="chips">${s?`<button type="button" data-d="${i}">Play</button>`:RAR.map((r,n)=>`<button type="button" data-r="${n}">${r}</button>`).join('')}</div></div>`).join('');
+$('done').addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;stop();await on();const {d,r}=b.dataset;if(r)return playAll([rung('A',+r)]);const [,s,l,db]=DONE[d];playAll([{c:by[s][l],t:0,v:gain(db)}])});
+for(const b of document.querySelectorAll('[data-box]'))b.onclick=async()=>{stop();await on();const mine=b.dataset.box==='pick',k='A';
+  const f=[0,1+Math.floor(Math.random()*2),2+Math.floor(Math.random()*4)].sort((x,y)=>x-y),at=[300,1000,f[2]>=3?2900:2300],seen=[];
+  $('boxsay').textContent='The box opens';
+  f.forEach((r,n)=>later(()=>{seen.push(RAR[r]);$('boxsay').textContent=seen.join(', ')+(n<2?' ...':'');if(mine)playAll([rung(k,r)]);else if(n===2)playAll([{...K(r>=3?'level-up':'prestige'),t:0}])},at[n]))};
+/*SYSJS*/
+for(const b of document.querySelectorAll('.stopb'))b.onclick=()=>{stop();$('boxsay').textContent=''};
+const tab=w=>{stop();for(const t of ['sys','ui','fight']){$('t-'+t).setAttribute('aria-selected',t===w);$('p-'+t).hidden=t!==w}if(w==='fight')lanes()};
+$('t-sys').onclick=()=>tab('sys');$('t-ui').onclick=()=>tab('ui');$('t-fight').onclick=()=>tab('fight');
+show();rows('combat',COMBAT);out();
+window.__bench={blow,W,T,S,by,on,buf,live:()=>live.length};
+}
+</script></body></html>

@@ -1,0 +1,69 @@
+<div id="p-sys" role="tabpanel" aria-labelledby="t-sys">
+<section class="band"><div class="in duo">
+<div><h1>Every sound follows the thing that makes it</h1></div>
+<div><p class="lead">Footsteps follow the room. A curio plays the action, then the object. A blow plays the weapon, then the body. An AI labels all of it once, before the game ships, and the game only looks the label up.</p>
+<p>The players below compare today with the proposal. Their sounds are first drafts, there to show the idea.</p></div>
+</div></section>
+<section class="band end"><div class="in duo">
+<div><h2>Footsteps: by room</h2>
+<p>You guessed right. Today the game works out the floor from the kind of place and whether there is a roof. In a trial of 121 rooms that was wrong in 69 of the 107 rooms where both AI labellers agreed. One place often has three to five different grounds.</p>
+<ul class="does">
+<li><b>Each room gets one ground:</b> dirt, grass, gravel, sand, stone, wood, metal, carpet, mud, water or snow.</li>
+<li><b>Weather changes it outdoors:</b> snowfall covers the ground, and rain turns dirt to mud.</li>
+<li><b>Three takes a ground,</b> never the same one twice in a row. Today each ground has one.</li>
+</ul></div>
+<div class="play"><div class="lab" id="lr">Room</div><div class="set" id="s-room" role="group" aria-labelledby="lr"></div>
+<div class="lab" id="lx">Weather</div><div class="set" id="s-wx" role="group" aria-labelledby="lx"></div><div id="tl-step"></div></div>
+</div></section>
+<section class="band"><div class="in duo">
+<div><h2>Curios: by action, then by object</h2>
+<p>Both, at different moments. While the merc works you hear what they do. When it ends you hear what the curio is made of. Today every curio is silent during the work, then plays the same lock, or a door if it is a person.</p>
+<ul class="does">
+<li><b>The action</b> comes from the line each curio already has for each skill, such as "widen the lid's crack with a chisel". 10,848 lines share about 20 actions.</li>
+<li><b>The object</b> opens, or refuses, in its own material: wood, metal, stone, clay, cloth, plant, machine and so on.</li>
+<li><b>A person answers with a voice,</b> and your merc talks in their own recorded voice.</li>
+<li><b>What it did to you comes last:</b> healing, a wound, a blessing or a curse uses the sound that effect has in fights. The pass and fail sounds stay.</li>
+</ul></div>
+<div class="play"><div class="lab" id="lc">Curio</div><div class="set" id="s-cur" role="group" aria-labelledby="lc"></div>
+<div class="lab" id="la">What the merc does</div><div class="set" id="s-act" role="group" aria-labelledby="la"></div>
+<div class="lab" id="lp">How it ends</div><div class="set" id="s-end" role="group" aria-labelledby="lp"></div><div id="tl-cur"></div></div>
+</div></section>
+<section class="band end"><div class="in duo">
+<div><h2>Fights: by weapon, body and voice</h2>
+<p>Yes, it differs by enemy. But the label belongs to each enemy's own look, not only its type: one slime is a wall of jelly, another is a suit of armour with a sword.</p>
+<ul class="does">
+<li><b>Weapon:</b> how its attack swings and lands. Mercs get one too.</li>
+<li><b>Body:</b> what a hit on it sounds like: flesh, armour, bone, stone, metal, shell, wood, slime or spirit.</li>
+<li><b>Voice:</b> human-looking enemies use a man's or a woman's voice. Others use their kind's: beast, insect, dragon, ghost, machine and so on. Your mercs keep their own recorded voices.</li>
+<li><b>Size:</b> the bigger the creature, the lower its voice and landing. This uses the height it already has.</li>
+</ul>
+<p><b>To keep it readable:</b> at most three sounds a blow, one swing and one landing for an attack on everyone, and a voice only when the fight opens, on a heavy hit and on a fall. Spells, buffs and crits keep their sounds on top.</p></div>
+<div class="play"><div class="lab" id="lf">Enemy</div><div class="set" id="s-foe" role="group" aria-labelledby="lf"></div><div class="tag" id="s-tags"></div>
+<div class="lab" id="lm">Moment</div><div class="set" id="s-mom" role="group" aria-labelledby="lm"></div>
+<div id="wbox"><div class="lab" id="lw2">Your merc uses</div><div class="set" id="s-wep" role="group" aria-labelledby="lw2"></div></div><div id="tl-foe"></div></div>
+</div></section>
+<section class="band red"><div class="in">
+<h2>How the AI picks the right one</h2>
+<p>It never sees sound files. It reads what a thing is and picks one word from a short list, where every word is explained. Code turns the word into a sound.</p>
+<div class="steps">
+<div><h3>It reads</h3><p>The room, the curio's line, or the weapon as written in the unit table.</p></div>
+<div><h3>It picks a word</h3><p>Such as "chisel" or "stone". A word outside the list is refused.</p></div>
+<div><h3>It is checked</h3><p>A second AI labels the same things, and code compares the weapon with the one drawn. I settle what they disagree on.</p></div>
+<div><h3>It stays right</h3><p>New units and rooms get their labels when they are written. With no label, today's rule plays, so nothing goes silent.</p></div>
+</div>
+<div class="fig" id="s-fig"></div>
+<p>How often two separate AI labellers chose the same word, in a trial of 361 things. The weapon word also fitted the drawn weapon for 75 of 79 enemies. Those four are the kind I would look at by hand.</p>
+</div></section>
+<section class="band"><div class="in">
+<h2>Rain and places: keep them, add two things</h2>
+<p>You were right, I missed them. v5 already has a loop for each of the ten kinds of weather, muffled when you are indoors, and a quiet background for each place. Both stay as they are.</p>
+<div class="two">
+<div><h3>The place is muffled indoors too</h3><p>Today a forest stays just as loud when you step into a hut. It would soften, as the rain does.</p></div>
+<div><h3>You hear what moves in the picture</h3><p>A fire, running water, steam or a swarm you can see gets one soft loop. The pictures already mark these: 1,223 of the 2,778 marked rooms have one. It needs no AI.</p></div>
+</div></div></section>
+<section class="band end"><div class="in">
+<h2>What I would build, in order</h2>
+<div class="order"><div><h3>Footsteps and places</h3><p>First, because they are heard in every room.</p></div><div><h3>Curios</h3><p>Second: actions, objects and people's voices.</p></div><div><h3>Fights</h3><p>Last, the largest part.</p></div></div>
+<p>That is roughly 180 new short recordings, all free ones, which I choose. The whole labelling covers 4,364 rooms, 10,848 curio lines, 1,680 enemy looks and every fighting merc. It goes into v5 so you hear it in play, and v6 reads the same labels.</p>
+</div></section>
+</div>

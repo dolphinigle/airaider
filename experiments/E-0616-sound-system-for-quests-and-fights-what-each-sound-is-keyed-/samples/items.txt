@@ -1,0 +1,366 @@
+# ROOMS (id | place | room | open air, under a roof edge, or indoors)
+R1 | The sunken engines (Wilderness) | Reed causeway | outdoor
+R2 | The sunken engines (Wilderness) | Clockwork foundry | sheltered
+R3 | The sunken engines (Wilderness) | Sunken colossus | outdoor
+R4 | The sunken engines (Wilderness) | Pump house | sheltered
+R5 | The sunken engines (Wilderness) | Rail siding | outdoor
+R6 | The sunken engines (Wilderness) | Scrap heaps | outdoor
+R7 | The sunken engines (Wilderness) | Steam vents | outdoor
+R8 | The sunken engines (Wilderness) | Workshop shed | sheltered
+R9 | The sunken engines (Wilderness) | Gear bridge | outdoor
+R10 | The sunken engines (Wilderness) | Bog pools | outdoor
+R11 | The sunken engines (Wilderness) | Boiler yard | sheltered
+R12 | The sunken engines (Wilderness) | Inventor's camp | sheltered
+R13 | The nest cliffs (Mountains / Frozen North) | Cliff path | outdoor
+R14 | The nest cliffs (Mountains / Frozen North) | Under the nests | sheltered
+R15 | The nest cliffs (Mountains / Frozen North) | Burrow slope | sheltered
+R16 | The nest cliffs (Mountains / Frozen North) | Husk field | outdoor
+R17 | The nest cliffs (Mountains / Frozen North) | Webbed gully | sheltered
+R18 | The nest cliffs (Mountains / Frozen North) | Egg-sac hollow | sheltered
+R19 | The nest cliffs (Mountains / Frozen North) | Smoke-fire camp | sheltered
+R20 | The nest cliffs (Mountains / Frozen North) | Honey rocks | sheltered
+R21 | The nest cliffs (Mountains / Frozen North) | Collapsed nest heap | sheltered
+R22 | The nest cliffs (Mountains / Frozen North) | Cliff stair | sheltered
+R23 | The nest cliffs (Mountains / Frozen North) | Hive mound | outdoor
+R24 | The nest cliffs (Mountains / Frozen North) | Queen's chamber | indoor
+R25 | The green-copper lung (Caves / Undercity) | Limp vent mouth | outdoor
+R26 | The green-copper lung (Caves / Undercity) | Smelt sample stall | sheltered
+R27 | The green-copper lung (Caves / Undercity) | Draught stock shed | indoor
+R28 | The green-copper lung (Caves / Undercity) | Bellows spine | indoor
+R29 | The green-copper lung (Caves / Undercity) | Jammed duct turn | sheltered
+R30 | The green-copper lung (Caves / Undercity) | Heat-sink deck | indoor
+R31 | The green-copper lung (Caves / Undercity) | Lens blockage | indoor
+R32 | The green-copper lung (Caves / Undercity) | Old slide lab | indoor
+R33 | The green-copper lung (Caves / Undercity) | Capped lung shelf | indoor
+R34 | The green-copper lung (Caves / Undercity) | Copper wind break | sheltered
+R35 | The green-copper lung (Caves / Undercity) | Great forge lung | indoor
+R36 | The green-copper lung (Caves / Undercity) | Red clinker bowl | indoor
+R37 | The misty lake isle (Waterside) | Black jetty | outdoor
+R38 | The misty lake isle (Waterside) | Reed landing | outdoor
+R39 | The misty lake isle (Waterside) | Boathouse | sheltered
+R40 | The misty lake isle (Waterside) | Swan lawn | outdoor
+R41 | The misty lake isle (Waterside) | Willow walk | outdoor
+R42 | The misty lake isle (Waterside) | Island chapel | outdoor
+R43 | The misty lake isle (Waterside) | Drowned garden | outdoor
+R44 | The misty lake isle (Waterside) | Kitchen yard | outdoor
+R45 | The misty lake isle (Waterside) | Causeway | outdoor
+R46 | The misty lake isle (Waterside) | Roof walk | outdoor
+R47 | The misty lake isle (Waterside) | Manor gate | outdoor
+R48 | The misty lake isle (Waterside) | Great hall | outdoor
+R49 | The desert fort (Wastes) | Approach track | outdoor
+R50 | The desert fort (Wastes) | Outer palisade | outdoor
+R51 | The desert fort (Wastes) | Tent rows | outdoor
+R52 | The desert fort (Wastes) | Drill yard | outdoor
+R53 | The desert fort (Wastes) | Camel lines | outdoor
+R54 | The desert fort (Wastes) | Well yard | sheltered
+R55 | The desert fort (Wastes) | Wall walk | outdoor
+R56 | The desert fort (Wastes) | Quartermaster's store | indoor
+R57 | The desert fort (Wastes) | Punishment yard | sheltered
+R58 | The desert fort (Wastes) | Signal tower foot | outdoor
+R59 | The desert fort (Wastes) | Fort gate | outdoor
+R60 | The desert fort (Wastes) | Command tent | indoor
+R61 | The sunken receipt hall (Ruins) | Clerks' breach | outdoor
+R62 | The sunken receipt hall (Ruins) | Paving auction | sheltered
+R63 | The sunken receipt hall (Ruins) | Counter ring | indoor
+R64 | The sunken receipt hall (Ruins) | Blocked ramp | outdoor
+R65 | The sunken receipt hall (Ruins) | Pigeon gallery | sheltered
+R66 | The sunken receipt hall (Ruins) | Sealed register | indoor
+R67 | The sunken receipt hall (Ruins) | Tumbler lane | sheltered
+R68 | The sunken receipt hall (Ruins) | Ripped calendar | outdoor
+R69 | The sunken receipt hall (Ruins) | Salvage scales | indoor
+R70 | The sunken receipt hall (Ruins) | Fog docket | outdoor
+R71 | The sunken receipt hall (Ruins) | Gnomon court | outdoor
+R72 | The sunken receipt hall (Ruins) | Axle tribunal | indoor
+R73 | The blackwing rooftops (Settlement) | Talon tie corner | outdoor
+R74 | The blackwing rooftops (Settlement) | Pin shade | sheltered
+R75 | The blackwing rooftops (Settlement) | Feed hopper kitchen | indoor
+R76 | The blackwing rooftops (Settlement) | Beak parade | outdoor
+R77 | The blackwing rooftops (Settlement) | Looped jess shop | sheltered
+R78 | The blackwing rooftops (Settlement) | Hawkers' anteroom | indoor
+R79 | The blackwing rooftops (Settlement) | Slate wings lane | outdoor
+R80 | The blackwing rooftops (Settlement) | Claw resting bars | sheltered
+R81 | The blackwing rooftops (Settlement) | Overlapping wing signs | outdoor
+R82 | The blackwing rooftops (Settlement) | Passage of leather | indoor
+R83 | The blackwing rooftops (Settlement) | Three arches aviary | sheltered
+R84 | The blackwing rooftops (Settlement) | Sparrow watch | outdoor
+R85 | The patron's manor (Stronghold) | Manor drive | outdoor
+R86 | The patron's manor (Stronghold) | Front courtyard | outdoor
+R87 | The patron's manor (Stronghold) | Entrance hall | indoor
+R88 | The patron's manor (Stronghold) | Salon | indoor
+R89 | The patron's manor (Stronghold) | Library | indoor
+R90 | The patron's manor (Stronghold) | Kitchens | indoor
+R91 | The patron's manor (Stronghold) | Black chapel | indoor
+R92 | The patron's manor (Stronghold) | Patron's study | indoor
+R93 | The patron's manor (Stronghold) | Topiary garden | outdoor
+R94 | The patron's manor (Stronghold) | Servants' hall | indoor
+R95 | The patron's manor (Stronghold) | Gallery stair | indoor
+R96 | The patron's manor (Stronghold) | Hidden temple | indoor
+R97 | The patron's manor (Stronghold) | Great dining hall | indoor
+R98 | The robbed crypt (Sanctum) | Diggers' camp | sheltered
+R99 | The robbed crypt (Sanctum) | Broken entrance | indoor
+R100 | The robbed crypt (Sanctum) | Dug passage | indoor
+R101 | The robbed crypt (Sanctum) | Hall of kings | indoor
+R102 | The robbed crypt (Sanctum) | Loot sorting room | indoor
+R103 | The robbed crypt (Sanctum) | Queen's tomb | indoor
+R104 | The robbed crypt (Sanctum) | Guard's post | indoor
+R105 | The robbed crypt (Sanctum) | Water room | sheltered
+R106 | The robbed crypt (Sanctum) | Treasury of the dead | indoor
+R107 | The robbed crypt (Sanctum) | Snake gallery | indoor
+R108 | The robbed crypt (Sanctum) | Smugglers' den | indoor
+R109 | The robbed crypt (Sanctum) | Royal burial chamber | indoor
+R110 | The drumskin horizon (Otherworld) | Hide moon edge | outdoor
+R111 | The drumskin horizon (Otherworld) | Glazed striking shades | sheltered
+R112 | The drumskin horizon (Otherworld) | Calf drums room | indoor
+R113 | The drumskin horizon (Otherworld) | Finger chalk wall | outdoor
+R114 | The drumskin horizon (Otherworld) | Hoop rail tunnel | sheltered
+R115 | The drumskin horizon (Otherworld) | Red wall trumpet | indoor
+R116 | The drumskin horizon (Otherworld) | Amber signal posts | outdoor
+R117 | The drumskin horizon (Otherworld) | Split-hide lean-to | sheltered
+R118 | The drumskin horizon (Otherworld) | Model shell radius | outdoor
+R119 | The drumskin horizon (Otherworld) | Head stitch den | indoor
+R120 | The drumskin horizon (Otherworld) | Twin drum trophy yard | outdoor
+R121 | The drumskin horizon (Otherworld) | Giant ear basin | outdoor
+
+# ACTS (id | the thing, object or person | what the mercenary does)
+A1 | Trophy cabinet, object | pick the true treasure from the shelves
+A2 | Warm runoff tank, object | test the runoff water for poisons
+A3 | Bubbling acid cauldron, object | neutralize the acid with lye
+A4 | Sanity bell, object | ring a calming peal on the bell
+A5 | Dart-poison rack, object | practise with the blowguns and poison darts
+A6 | Strangler vine knot, object | pin the vine knot down with arrows
+A7 | Buried strongbox, object | dig the strongbox free with picks
+A8 | Rack of weighted nets, object | mend and fit the throwing nets
+A9 | Kiln keeper resting by the draft, person | threaten the kiln keeper into surrender
+A10 | Split-tusk tipping drum, object | chop the log off its trestle
+A11 | Ditch caretaker resting, person | command the caretaker to lay down arms
+A12 | Ration sled half buried, object | pick out the unspoiled salt pork
+A13 | Guardian with one lit eye, object | open the guardian's steam valves
+A14 | Acid crystal bloom, object | neutralize the crystals' acid before lifting
+A15 | Paint bowl and handprints, object | kindle the power in the paint
+A16 | Veteran warming his hands, person | offer the veteran better pay and warmth
+A17 | Toppled saint heap, object | find a safe path over the heap
+A18 | Net-mender on a crate, person | cow the net-mender into giving up
+A19 | Fused rockslide, object | haul everyone up over the lump
+A20 | Supply sled, object | hitch the slavers' sled dogs
+A21 | Loose drawhook cleat, object | rivet the drawhook back to its feet
+A22 | Tower runner lingering, person | block the runner's paths through snow
+A23 | Dry rescue gaiters, object | fit the snow gaiters to everyone
+A24 | Embalmers' shelf, object | test the jars for good oil
+A25 | Shattered gargoyle, object | lift the red stone out with a spell
+A26 | Demon's broken horn, object | carve the horn loose from the rock
+A27 | Miner on dark threads, person | sever the dark threads with a spell
+A28 | Evidence locker, object | pick the locker's grille lock
+A29 | Thorn-vine wall, object | hack a path through the thorn vines
+A30 | Glowing scorched rock, object | lead the squad round the heat
+A31 | Overseer's chair over the pit, person | scare the overseer into surrender
+A32 | Smelt-gauge barrel, object | pick the barrel's pinned bulkhead
+A33 | Sled rail plate, object | break the frame's locked footholds
+A34 | Shroud index bead, object | lay the bead's restless spirit down
+A35 | Spar and rope heap, object | salvage the best of the sailcloth
+A36 | Broken gargoyle wing, object | chip the crystal veins from the wing
+A37 | Toll brazier of coins, object | quell the demonic hold on the brazier
+A38 | Whispering conch, object | recall the words that hush the conch
+A39 | Bone fetish frame, object | shoo off the crows pecking the frame
+A40 | Seed-sower in waders, person | loom over the seed-sower with drawn blade
+A41 | Sailor tied to a mast stump, person | tend the sailor's burns and rope sores
+A42 | Rower-price strongbox, object | hammer the strongbox's hasp apart
+A43 | Capstan-stop gangway rope, object | scare off the devil gangway guard
+A44 | Buoy-stopper rune section, object | impress the old skald guarding the stopper
+A45 | Marsh footstop coil, object | unbolt the ropes from the elm frame
+A46 | Bat-packed amphorae, object | lull the bats with a sleep spell
+A47 | Riveted pay canister, object | cut the canister's rivets loose
+A48 | Cairn robber, person | sneak up on the digging robber
+A49 | Smouldering ash heap, object | find a safe path upwind
+A50 | Masons' coin bucket, object | lower the bucket unseen
+A51 | Camel-racer between races, person | bet with the racer for service
+A52 | Locust basket, object | make sure the locusts aren't poisoned
+A53 | Well-god stone, object | pour fresh water at the stone's feet
+A54 | Coins in a hollow palm log, object | find where the log's wood has rotted
+A55 | Camp guard sick of the trade, person | offer the guard honest paid work
+A56 | Rough sun-scute fork, object | lift the dragon ward off the scute
+A57 | Slow-trap ash bridge, object | shoot out the warm plank's hinge
+A58 | Sun-pressed mourning mouth, object | lay the mask's restless ghost to rest
+A59 | Soldered lead coffin, object | melt the coffin's soldered seams
+A60 | Clockwork songbird under glass, object | win over the songbird's keeper with song
+A61 | Gondola stranded on blocks, object | work the box free from the acid-eaten wood
+A62 | Wobbly scaffold tower, object | relash the scaffold's loose ropes
+A63 | Scout half buried in rubble, person | shore up the rubble around the scout
+A64 | Beam hanging by one nail, object | shoot the nail to drop the beam
+A65 | Freshwater cistern head, object | make sure the rainwater is safe to drink
+A66 | Fence's glass display case, object | haggle with the fence over the amulet
+A67 | Receipt skinned plate, object | pry the bark slabs from the rim
+A68 | Maker lift basket hurdle, object | heave the hurdle up its track
+A69 | Keel salt dendrite, object | chip the salt along its natural grain
+A70 | Model spore basket, object | keep the squad downwind of the growths
+A71 | Goblin in the chicken coop, object | stab through the coop's dark door
+A72 | Floating crockery cart, object | order the ghost to set down the crockery
+A73 | Fiddler with no dancers, person | dance to the fiddler's tune
+A74 | Puppet booth with red eyes, object | snuff the puppets' red eyes with a spell
+A75 | Overwound long-case clock, object | ease the clock's mainspring safely down
+A76 | Sealed healer's chest, object | sort the remedies from the drawers
+A77 | Dockhand under a fallen crate, person | rally the dockers to lift the crate
+A78 | Hat full of lifted purses, object | palm the purses out of the hat
+A79 | Village well, object | clean wounds with the well water
+A80 | Leasewick folding barricade, object | command the gate guards to fold it
+A81 | Warpweight double canister, object | sniff out what fills each canister
+A82 | Sailblock counterweight arch, object | heave the barrier up off the trestle
+A83 | Sulking pit champion, person | fight off the orcs mocking the champion
+A84 | Knight's grave gifts, object | ask the knight's spirit for leave
+A85 | Cracked knight statue, object | read the plinth's inscription for the catch
+A86 | Drain hermit, person | pay the hermit for a warm seat
+A87 | Toppling bookcase, object | wedge the bookcase's feet steady
+A88 | Spoiled ration crate, object | dose the squad against the bad rations
+A89 | Red ant mound, object | smoke the ants back into the mound
+A90 | Keepers' prod rack, object | pick the best poles from the rack
+A91 | Too-tall cloaked shape, person | strike the shape before it turns
+A92 | Pinion clasp of burrs, object | dress the cuts from the burrs
+A93 | Drawbough cut grain bowl, object | sort out the measured grain sections
+A94 | Hitchhorn braid-drop barrier, object | slip under the swaying hide panel
+A95 | Limewall compressed fiber, object | tease out the precious fibers intact
+A96 | Mourner shut in a tomb house, person | pick the tomb house's lock
+A97 | Toppled iron giant, object | hitch the tower's mule to drag the giant
+A98 | Copper bathtub, object | bathe the wounded in the warm water
+A99 | Overturned book cart, object | sort the spilled books to find the box
+A100 | Chained wagon barricade, object | hitch mules and haul a wagon aside
+A101 | Icon in a silk nest, object | unwind the silk from the icon
+A102 | Wild woman of the idol, person | share the hunt with the wild woman
+A103 | Untouched offering plate, object | bless the plate before taking the coins
+A104 | Lastweight folding barricade, object | direct the squad lifting the barricade
+A105 | Inkdelta tallow wood slab, object | lever the slab's silky bands apart
+A106 | Heelrune counting barrier, object | pay the bar keeper's toll
+A107 | Moltwing peel rack, object | unmortise the jesses from the comb
+A108 | Footman drunk on the dregs, person | lace the dregs to keep the footman out
+A109 | Soldier's memorial plinth, object | swear the squad to the soldier's memory
+A110 | Sleeper in a root cradle, person | unweave the roots from the sleeper
+A111 | Healer of the burned, person | trade for the healer's salve and care
+A112 | Folded-space ring, object | find the true path through the ring
+A113 | Carved ancestor log, object | pray to the ancestor for the amulet
+A114 | Legs under a silk tent, object | creep past the tent's edge
+A115 | Naturalist's easel, object | read the naturalist's labels on the vials
+A116 | Box on a blank pedestal, object | recall how blank-world boxes open
+A117 | Secondglass dry bitter sponge, object | neutralize the sponge's bitter dust
+A118 | Stillrain relic briquette, object | chip the metal flecks from the briquette
+A119 | Twicewinter salt cure stack, object | skim the dark scum off the pans
+A120 | Rootless route judge caught off duty, person | drive off the judge's grazing mount
+
+# WEAPONS (id | who | what they carry)
+F1 | Ant soldier of Shellbreak | its curved mandibles, one plain bite; natural (mandibles) · the jaws strike
+F2 | Jewel jumper of Moltglass | its great forward eyes; natural (eyes) · casts from the eyes
+F3 | Lead-slime brute of Vaultsediment | his own anvil-sized jelly fists; natural (fists)
+F4 | Hooded jelly of Bilestreak | its stare; natural (eyes) · casts from the hood
+F5 | Spawn-flinger of Colonycore | its budded spawn, a fist-sized slime on its side; companion (spawn)
+F6 | Household knife envoy | a baldric of slim steel throwing knives across her chest, one knife raised in her right hand; thrown (knife)
+F7 | Royal cabinet pomanderer | a gold pomander, a pierced gold ball of poisoned perfume, on a long chain held up in her right hand; focus (pomander) · casts from the gold ball
+F8 | Hook-arrow archer of Rail Camp | a big recurve war-bow of black horn and iron as tall as she is, and a quiver of hook-headed arrows at her hip; launcher (bow)
+F9 | Barb-spear raider of Slag Choir | a long iron spear with a cruel barbed head, held in his right hand; haft: the barbed head glows
+F10 | Hooded flicker-shade of Last Watch | two long thin bodkin daggers, one in each hand; blade ×2
+F11 | Wailing shade of Cold Knell | its own screaming mouth; natural (maw) · casts from the mouth
+F12 | Shut-eye shield-bearer of Second Seal | a tall almond-shaped shield of black iron shaped as a closed eye, its gilded lid riveted shut, on his left arm, and a short iron cudgel in his right hand; shield + haft
+F13 | Korean ichor-bearer of Covered Eye | glass flasks of black ichor sealed with wax sigils, one in her throwing hand; thrown (flask)
+F14 | Wolfkin eye-shield knight of Votive Circle | a black kite shield bearing a gold eye and a heavy flanged mace; shield + haft
+F15 | Spine fiend of Spine Flight | the long barbed spines on its tail, flicked out in volleys; natural (tail) · launches spines
+F16 | Korean gong warlock of Ash Choir | a round brass gong hung on a short black pole, struck with an iron hammer; focus (gong) · casts from the gong
+F17 | Khopesh warden of Nine Vaults | a curved bronze khopesh with a gold-wound grip in his right hand; blade
+F18 | Ember-rod priest of Assay Court | a long bronze rod tipped with a gold dragon's claw gripping a red ember-stone, pointed in his right hand; focus (rod) · casts from the ember-stone
+F19 | Weight-maul debt collector of Copper Gate | a huge two-handed maul whose head is a brass-bound iron market weight stamped with a gold key; haft: the weight head
+F20 | Card-reader hexer of Counting House | a fan of painted fortune cards held up in her right hand; focus (cards) · casts from the turned card
+F21 | Cheetah-leash courtesan of Locked Arcade | a short gold-headed spear in her right hand; at her side a hunting cheetah in a jewelled collar on a gold chain, its shoulder at her hip; companion (cheetah) + point
+F22 | Coin imp of Seizure Office | a fat purse of sharpened gold coins at its hip, one coin held up in its claws to throw; thrown (coin)
+F23 | Roman bound hedge-witch of Writ Choir | a small hand mirror in a gold frame, held up in her left hand; focus (hand mirror) · casts from the glass
+F24 | Ridge tracker of Winter Trail | a tall bow of dark ash with antler tips, a hide quiver of grey-fletched arrows at his hip; launcher (bow)
+F25 | Moon-claw berserker of Antler Lodge | his own long black claws, both hands open; natural (claws ×2) · the claws glow moonlight
+F26 | Goblin cutter of Scrap Gate | two notched knives with bone grips, one in each hand; blade ×2
+F27 | Goblin storm-caller of Crooked Hearth | a totem staff topped by a copper rod and a bird skull; focus (totem staff) · casts from the copper rod
+F28 | Shield-claw crab of Breakwater | its shield-flat great claw; natural (claw) · the claw slams
+F29 | Ink squid of Kelp Shoal | its own black ink sacs, thrown; thrown (ink sac)
+F30 | Coral-shield sharkman of Pearl Court | a round shield of red coral on his left arm and a whalebone mace studded with shark teeth in his right hand; shield + haft
+F31 | Horn-bow beast-warden of Skerry Watch | a short recurved bow of horn and sinew, a hip quiver of grey-fletched arrows; launcher (bow)
+F32 | Lur-horn skald of Hearth Guard | a tall curved bronze lur war-horn, held upright in both hands; focus (horn) · casts from the lur's mouth
+F33 | Plague-town watchman of Raised Barricade | a short broad falchion in its right hand; blade
+F34 | Marrow ghoul | a tall staff of pale grave-yew topped with a great pale fungus cap; focus (staff) · casts from the fungus cap
+F35 | Millstone-fist gargoyle of Gate Course | its own two fists of solid stone; unarmed: the stone fists
+F36 | Veiled idol of False Window | a shallow stone bowl held in both hands; focus (bowl) · casts from the bowl
+F37 | Gargoyle roost-mistress of Burial Porch | a short bronze goad in her right hand; at her side a stone griffin the size of a big cat, its stone wings half open; companion (stone griffin) + point (goad)
+F38 | Burr-hurler of Thorn Hedge | a spiked chestnut burr the size of a skull raised in his right hand, a net of more at his hip; thrown (burr)
+F39 | Nightshade dryad of Graft Grove | a sprig of nightshade flowers and berries held up in her right hand; focus (sprig) · casts from the berries
+F40 | Kobold dragon-gunner of Cliff Brood | a long bronze gun whose barrel is cast as a dragon's neck, its muzzle a dragon's open jaws, held braced in both hands; launcher (long gun) · fires from the dragon-jaw muzzle
+F41 | Dragonkin fang-blade of Obsidian Ring | a heavy curved sword whose blade is a single huge dragon fang set in a bronze hilt; blade: the fang blade glows
+F42 | Twin-cutlass corsair of Sun Quay | two short curved cutlasses, one in each hand; blade ×2
+F43 | Rain-stick caller of Storm Deck | a long rain-stick of carved bamboo as tall as he is, held upright in both hands; focus (rain-stick) · casts from the stick's end
+F44 | Legion shield skeleton of Ossuary Gate | a tall curved oblong bronze shield green with verdigris, and a short broad stabbing sword; shield + blade
+F45 | Grave-brine embalmer | a bandolier of sealed black clay vessels, one raised in its right hand to throw, and a great brass censer-bomb hung at its belt; thrown (bomb)
+F46 | Death-knight skeleton of Crypt Procession | a black kite shield bearing a white skull and a heavy flanged mace; shield + haft
+F47 | Tooth-arrow deep one of Drowned Fleet | a short double-curved bow of whalebone and a hip quiver of arrows tipped with anglerfish teeth; launcher (bow)
+F48 | Trench-shell herald | a tall staff of white coral hung with chimes of shell and pearl; focus (staff) · casts from the chimes
+F49 | Catkin bitten maid-at-arms of Crimson Household | a slim curved sabre; blade
+F50 | Ruby-wand vampire of Red Chamber | a slim wand of black bone capped with a large ruby; focus (wand) · casts from the ruby
+F51 | Iron-chapter headsman | a great executioner's axe with a broad crescent blade as long as his forearm on a haft as tall as his chest, held in both hands; haft: the axe head
+F52 | Penitent chanter of Ash Tribunal | a prayer book held open in both hands; focus (book) · casts from the book
+F53 | Leopard warden of Sealed Choir | a short spear in his right hand; at his side a white snow leopard on a gold chain leash; companion (snow leopard) + point
+F54 | Palace star-thrower | a bandolier of iron throwing stars across his chest, one star raised between two fingers of his right hand; thrown (throwing star)
+F55 | Fox-mask court lady of Gong Court | a white lacquered fox mask held up before her face in her left hand, a red cord trailing from it in her right; focus (fox mask) · casts from the mask's eyes
+F56 | Wolfkin cuffed arbalest of Puppet Line | a heavy arbalest, its windlass chained to her left wrist cuff; launcher (crossbow)
+F57 | Orc chain-fist thrall of Mesmer's Court | a long iron chain from his broken cuffs wound round his right fist and forearm; fist: the wound chain glows
+F58 | Leaf-blade dancer of Heartroot | two short swords with leaf-shaped silver blades, one in each hand; blade ×2
+F59 | Storm-leaf druid of Fen Circle | a tall staff of living white wood crowned with a cluster of silver leaves; focus (staff) · casts from the leaf crown
+F60 | Ancestor shield-warden of Boundary Stone | a great round shield of carved oak bossed with bronze, and a short bronze sword; shield + blade
+F61 | Sap-crock ancestor | a belt of amber globes full of sticky resin, one raised to throw; thrown (globe)
+F62 | Ancestor oath-guard of Ancestor Ring | a tall shield of white birch bark stretched on a bent-wood frame and painted with the clan spiral on his left arm, and a bronze war axe with a jade-inlaid head in his right hand; shield + haft
+F63 | Clay slinger of Throwing Court | a leather hand sling in its right hand and a pouch of fired clay pellets at its hip; launcher (sling)
+F64 | Drum-belly golem of Seal Chamber | its own hollow drum-belly and its two clay fists; focus (drum-belly) · casts from the drumhead
+F65 | Hollow man-at-arms of Lockworks | a plain steel arming sword in its right hand; blade
+F66 | Lens-eye walker of Lens Hall | its great focusing lens; focus (lens) · casts from the lens's centre
+F67 | Winged bull of the host of Meridian Guard | its own gold-capped horns and its great hooves; natural (horns) · the horns strike
+F68 | Lesser throne of Dawn Court | its own great eye; natural (eye) · casts from the eye
+F69 | Nordic eagle-keeper anointed of Antiphon Host | a short silver spear in his right hand; a great white eagle perched on his gloved left arm; companion (white eagle) + point (spear)
+F70 | Bandit hatchet-thrower of Shale Ridge | four small throwing hatchets in belt loops, one raised in her right hand; thrown (hatchet)
+F71 | Outcast poppet-witch of Stolen Toll | a nail-pierced cloth doll in her left hand and a long iron nail in her right; focus (doll) · casts from the doll
+F72 | Harpoon-bow taker of Chain Yard | a long heavy crossbow firing a barbed iron bolt that trails a rope line from a reel; launcher (crossbow)
+F73 | Pit-brawler thrall of Lockhouse | heavy iron cestus gauntlets on both fists, studded with iron rings; natural (fists) · the gauntlets glow amber
+F74 | Army skirmisher of Iron Company | two short broad-bladed swords, one in each hand; blade ×2
+F75 | Battery mage of Signal Office | a tall iron-shod staff topped by a steel cage holding a pale blue crystal; focus (staff) · casts from the crystal
+F76 | Islander shell-shield of Shell Lodge | a huge sea-turtle shell worn as a shield on his left arm and a short club studded with shark teeth; shield + haft
+F77 | Wolfkin venom-gourd thrower of Red Hide Camp | a net bag of round gourd bombs sealed with black wax, one gourd in her throwing hand; thrown (gourd bomb)
+F78 | Catkin hide-shield guard of Rattle Camp | a tall oval shield of painted buffalo hide and a stone-headed axe; shield + haft
+F79 | Quillback of High Ridge | its own quills, shot off its back in quick volleys; natural (quills) · loosed from the back
+F80 | Bugling elk of Deep Wood | its bugle call and its antlers; natural (throat) · casts from the open mouth
+M1 | Catkin twin-machete jungle raider | a pair of broad, heavy-tipped steel machetes with green cord grips
+M2 | Catkin war-scythe farmhand | a long war scythe, its curved farm blade reforged to stand straight up from a worn wooden shaft, with rust cloth bound around the grip
+M3 | Catkin windlass-crossbow courier | a windlass crossbow with a cranked winding handle and a walnut stock, an overfull bolt case, a broad leather letter bag with plain red wax-sealed letters
+M4 | Catkin claw berserker | her own long black claws and sharp fangs, no other weapon
+M5 | Dragonkin hyena bounty hunter | a spotted grey hyena in a spiked iron collar, a coil of capture rope and iron shackles on his belt
+M6 | Dragonkin warm-light healer | a warm, round healing glow between his open palms, a small cloth pouch of clean linen at the cord
+M7 | Dragonkin stone-axe warlord | a huge double-headed axe with two chipped grey stone blades lashed with hide cord to a thick wooden haft
+M8 | Dragonkin pink-flame show-off | a sparkling shower of bright pink fire
+M9 | Dragonkin steel-ring healer | a set of flat steel throwing rings with sharpened outer edges and henna-red cord grips, spares hung from her belt
+M10 | Korean magma-and-ice challenger | a dripping ball of molten magma and a jagged block of blue ice, one for each gloved hand
+M11 | Chinese one-eyed broadsword sellsword | a heavy single-edged Chinese broadsword with a wide curved blade, an iron ring pommel and a purple-wrapped grip, a fat coin pouch on the belt
+M12 | Korean night-jewel curse caster | a set of large faceted jewels made of solid shadow, set in gold rings and a long loose chain, each with a hot violet curse-light inside
+M13 | Korean iron-abacus paymistress | a heavy iron abacus as long as her forearm, with a thick riveted frame, steel rods and dark iron beads
+M14 | Elf deer poacher | a black recurve bow and a slim hip quiver of red-fletched arrows
+M15 | Elf lightning clockmaker | a compact hand-cranked engine of copper coils and a spinning glass globe full of lightning, with a folding wooden stool-pack to carry it
+M16 | Elf shield-line captain | a broadsword with a long spear-like tip and a copper-rimmed kite shield painted sun red
+M17 | Elf ice queen | a slender sceptre of clear blue ice, as long as her forearm, with a faceted amethyst crystal at its head and cold mist curling off it
+M18 | Elf zweihander fencer | a tall zweihander with a waved-edge steel blade, two small parrying lugs, a wide ring-ended crossguard and a long grip wrapped in straw-yellow leather
+M19 | Slavic snow hermit | a bright orange votive flame burning in a small open clay bowl
+M20 | Slavic thistle druid | a thistle spirit of long thorned green vines with glowing purple flower heads, and a small pouch of thistle seeds
+M21 | Nordic seax-and-hatchet survivor | a broad single-edged seax with a bone grip and a short iron hatchet with a cord-wrapped haft
+M22 | Nordic tundra dart hunter | a carved bone dart-thrower with a hooked end, and a seal-hide quiver of long feathered darts
+M23 | Orc grapple-crossbow burglar | a compact crossbow loaded with an iron three-pronged grappling bolt, its straw-coloured rope wound on a wooden reel under the stock, a spare rope coil at the belt
+M24 | Orc black-wolf war veteran | bare fists
+M25 | Orc boar swineherd | a bold, bristly brown boar with big curved tusks and a blue cloth collar, a feed pouch of acorns at her belt
+M26 | Orc paladin princess | a curved cavalry sabre with a gilded basket hilt, its blade shining with warm golden sunlight, in a white scabbard with gold fittings
+M27 | Orc champion show wrestler | bare hands, a broad gold-plated champion's belt with a plain star boss, and gold-studded leather wrist bands
+M28 | Mediterranean hearth-fire knight | a broad round bronze shield wreathed in slow rolling hearth fire
+M29 | Tribal barbed-spear fisherman | a bundle of long barbed fishing spears bound with blue cord
+M30 | Island tide priestess healer | a pale spiral conch and a driftwood staff with soft sea water and sea wind curling around it
+M31 | Tribal leaf-blade veteran | a broad leaf-shaped iron short sword with a hide-wrapped grip
+M32 | Roman dragon-god judge | bronze-coloured dragon fire and a pair of spectral bronze dragon wings
+M33 | European anchor-chain raider | a long, heavy, rust-brown ship's anchor-chain with thick links and a solid iron ball at its end
+M34 | European triple-arrow archer | a short, strongly curved wooden bow with three arrows on its string, and a wide striped back quiver
+M35 | Roman storm-wall guard | a shoulder-high storm javelin with a dark ash shaft and a broad copper head, pale lightning running along the metal
+M36 | European mirror-shield countess | a gold flanged mace set with rose jewels and a mirror-polished heater shield with a gold rim
+M37 | Wolfkin frost duke | a slender cavalry sabre with a silver hilt and a clear blade of frost-forged ice, trailing cold mist
+M38 | Wolfkin zweihander fencing rival | a zweihander with a wavy flame-shaped blade, a long violet leather grip and wide curled crossguards
+M39 | Wolfkin pilgrim guide | a shoulder-high wooden pilgrim staff with a brass relic lantern hung from its head, a small carved relic and a soft beeswax flame inside
+M40 | Wolfkin newt-spirit pond scholar | a cat-sized, glowing orange newt spirit with a frilled crest, a long-handled pond net, and a round glass flask of living pond water

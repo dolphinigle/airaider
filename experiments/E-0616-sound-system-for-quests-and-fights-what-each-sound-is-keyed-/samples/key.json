@@ -1,0 +1,3138 @@
+{
+ "rooms": [
+  {
+   "id": "R1",
+   "dir": "wilderness/constructs",
+   "type": "Wilderness",
+   "slug": "reed-causeway",
+   "name": "Reed causeway",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R2",
+   "dir": "wilderness/constructs",
+   "type": "Wilderness",
+   "slug": "clockwork-foundry",
+   "name": "Clockwork foundry",
+   "cover": "sheltered"
+  },
+  {
+   "id": "R3",
+   "dir": "wilderness/constructs",
+   "type": "Wilderness",
+   "slug": "sunken-colossus",
+   "name": "Sunken colossus",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R4",
+   "dir": "wilderness/constructs",
+   "type": "Wilderness",
+   "slug": "pump-house",
+   "name": "Pump house",
+   "cover": "sheltered"
+  },
+  {
+   "id": "R5",
+   "dir": "wilderness/constructs",
+   "type": "Wilderness",
+   "slug": "rail-siding",
+   "name": "Rail siding",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R6",
+   "dir": "wilderness/constructs",
+   "type": "Wilderness",
+   "slug": "scrap-heaps",
+   "name": "Scrap heaps",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R7",
+   "dir": "wilderness/constructs",
+   "type": "Wilderness",
+   "slug": "steam-vents",
+   "name": "Steam vents",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R8",
+   "dir": "wilderness/constructs",
+   "type": "Wilderness",
+   "slug": "workshop-shed",
+   "name": "Workshop shed",
+   "cover": "sheltered"
+  },
+  {
+   "id": "R9",
+   "dir": "wilderness/constructs",
+   "type": "Wilderness",
+   "slug": "gear-bridge",
+   "name": "Gear bridge",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R10",
+   "dir": "wilderness/constructs",
+   "type": "Wilderness",
+   "slug": "bog-pools",
+   "name": "Bog pools",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R11",
+   "dir": "wilderness/constructs",
+   "type": "Wilderness",
+   "slug": "boiler-yard",
+   "name": "Boiler yard",
+   "cover": "sheltered"
+  },
+  {
+   "id": "R12",
+   "dir": "wilderness/constructs",
+   "type": "Wilderness",
+   "slug": "inventor-s-camp",
+   "name": "Inventor's camp",
+   "cover": "sheltered"
+  },
+  {
+   "id": "R13",
+   "dir": "mountains-frozen-north/insects",
+   "type": "Mountains / Frozen North",
+   "slug": "cliff-path",
+   "name": "Cliff path",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R14",
+   "dir": "mountains-frozen-north/insects",
+   "type": "Mountains / Frozen North",
+   "slug": "under-the-nests",
+   "name": "Under the nests",
+   "cover": "sheltered"
+  },
+  {
+   "id": "R15",
+   "dir": "mountains-frozen-north/insects",
+   "type": "Mountains / Frozen North",
+   "slug": "burrow-slope",
+   "name": "Burrow slope",
+   "cover": "sheltered"
+  },
+  {
+   "id": "R16",
+   "dir": "mountains-frozen-north/insects",
+   "type": "Mountains / Frozen North",
+   "slug": "husk-field",
+   "name": "Husk field",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R17",
+   "dir": "mountains-frozen-north/insects",
+   "type": "Mountains / Frozen North",
+   "slug": "webbed-gully",
+   "name": "Webbed gully",
+   "cover": "sheltered"
+  },
+  {
+   "id": "R18",
+   "dir": "mountains-frozen-north/insects",
+   "type": "Mountains / Frozen North",
+   "slug": "egg-sac-hollow",
+   "name": "Egg-sac hollow",
+   "cover": "sheltered"
+  },
+  {
+   "id": "R19",
+   "dir": "mountains-frozen-north/insects",
+   "type": "Mountains / Frozen North",
+   "slug": "smoke-fire-camp",
+   "name": "Smoke-fire camp",
+   "cover": "sheltered"
+  },
+  {
+   "id": "R20",
+   "dir": "mountains-frozen-north/insects",
+   "type": "Mountains / Frozen North",
+   "slug": "honey-rocks",
+   "name": "Honey rocks",
+   "cover": "sheltered"
+  },
+  {
+   "id": "R21",
+   "dir": "mountains-frozen-north/insects",
+   "type": "Mountains / Frozen North",
+   "slug": "collapsed-nest-heap",
+   "name": "Collapsed nest heap",
+   "cover": "sheltered"
+  },
+  {
+   "id": "R22",
+   "dir": "mountains-frozen-north/insects",
+   "type": "Mountains / Frozen North",
+   "slug": "cliff-stair",
+   "name": "Cliff stair",
+   "cover": "sheltered"
+  },
+  {
+   "id": "R23",
+   "dir": "mountains-frozen-north/insects",
+   "type": "Mountains / Frozen North",
+   "slug": "hive-mound",
+   "name": "Hive mound",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R24",
+   "dir": "mountains-frozen-north/insects",
+   "type": "Mountains / Frozen North",
+   "slug": "queen-s-chamber",
+   "name": "Queen's chamber",
+   "cover": "indoor"
+  },
+  {
+   "id": "R25",
+   "dir": "caves-undercity/dragon-throne",
+   "type": "Caves / Undercity",
+   "slug": "limp-vent-mouth",
+   "name": "Limp vent mouth",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R26",
+   "dir": "caves-undercity/dragon-throne",
+   "type": "Caves / Undercity",
+   "slug": "smelt-sample-stall",
+   "name": "Smelt sample stall",
+   "cover": "sheltered"
+  },
+  {
+   "id": "R27",
+   "dir": "caves-undercity/dragon-throne",
+   "type": "Caves / Undercity",
+   "slug": "draught-stock-shed",
+   "name": "Draught stock shed",
+   "cover": "indoor"
+  },
+  {
+   "id": "R28",
+   "dir": "caves-undercity/dragon-throne",
+   "type": "Caves / Undercity",
+   "slug": "bellows-spine",
+   "name": "Bellows spine",
+   "cover": "indoor"
+  },
+  {
+   "id": "R29",
+   "dir": "caves-undercity/dragon-throne",
+   "type": "Caves / Undercity",
+   "slug": "jammed-duct-turn",
+   "name": "Jammed duct turn",
+   "cover": "sheltered"
+  },
+  {
+   "id": "R30",
+   "dir": "caves-undercity/dragon-throne",
+   "type": "Caves / Undercity",
+   "slug": "heat-sink-deck",
+   "name": "Heat-sink deck",
+   "cover": "indoor"
+  },
+  {
+   "id": "R31",
+   "dir": "caves-undercity/dragon-throne",
+   "type": "Caves / Undercity",
+   "slug": "lens-blockage",
+   "name": "Lens blockage",
+   "cover": "indoor"
+  },
+  {
+   "id": "R32",
+   "dir": "caves-undercity/dragon-throne",
+   "type": "Caves / Undercity",
+   "slug": "old-slide-lab",
+   "name": "Old slide lab",
+   "cover": "indoor"
+  },
+  {
+   "id": "R33",
+   "dir": "caves-undercity/dragon-throne",
+   "type": "Caves / Undercity",
+   "slug": "capped-lung-shelf",
+   "name": "Capped lung shelf",
+   "cover": "indoor"
+  },
+  {
+   "id": "R34",
+   "dir": "caves-undercity/dragon-throne",
+   "type": "Caves / Undercity",
+   "slug": "copper-wind-break",
+   "name": "Copper wind break",
+   "cover": "sheltered"
+  },
+  {
+   "id": "R35",
+   "dir": "caves-undercity/dragon-throne",
+   "type": "Caves / Undercity",
+   "slug": "great-forge-lung",
+   "name": "Great forge lung",
+   "cover": "indoor"
+  },
+  {
+   "id": "R36",
+   "dir": "caves-undercity/dragon-throne",
+   "type": "Caves / Undercity",
+   "slug": "red-clinker-bowl",
+   "name": "Red clinker bowl",
+   "cover": "indoor"
+  },
+  {
+   "id": "R37",
+   "dir": "waterside/vampires",
+   "type": "Waterside",
+   "slug": "black-jetty",
+   "name": "Black jetty",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R38",
+   "dir": "waterside/vampires",
+   "type": "Waterside",
+   "slug": "reed-landing",
+   "name": "Reed landing",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R39",
+   "dir": "waterside/vampires",
+   "type": "Waterside",
+   "slug": "boathouse",
+   "name": "Boathouse",
+   "cover": "sheltered"
+  },
+  {
+   "id": "R40",
+   "dir": "waterside/vampires",
+   "type": "Waterside",
+   "slug": "swan-lawn",
+   "name": "Swan lawn",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R41",
+   "dir": "waterside/vampires",
+   "type": "Waterside",
+   "slug": "willow-walk",
+   "name": "Willow walk",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R42",
+   "dir": "waterside/vampires",
+   "type": "Waterside",
+   "slug": "island-chapel",
+   "name": "Island chapel",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R43",
+   "dir": "waterside/vampires",
+   "type": "Waterside",
+   "slug": "drowned-garden",
+   "name": "Drowned garden",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R44",
+   "dir": "waterside/vampires",
+   "type": "Waterside",
+   "slug": "kitchen-yard",
+   "name": "Kitchen yard",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R45",
+   "dir": "waterside/vampires",
+   "type": "Waterside",
+   "slug": "causeway",
+   "name": "Causeway",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R46",
+   "dir": "waterside/vampires",
+   "type": "Waterside",
+   "slug": "roof-walk",
+   "name": "Roof walk",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R47",
+   "dir": "waterside/vampires",
+   "type": "Waterside",
+   "slug": "manor-gate",
+   "name": "Manor gate",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R48",
+   "dir": "waterside/vampires",
+   "type": "Waterside",
+   "slug": "great-hall",
+   "name": "Great hall",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R49",
+   "dir": "wastes/soldiers",
+   "type": "Wastes",
+   "slug": "approach-track",
+   "name": "Approach track",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R50",
+   "dir": "wastes/soldiers",
+   "type": "Wastes",
+   "slug": "outer-palisade",
+   "name": "Outer palisade",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R51",
+   "dir": "wastes/soldiers",
+   "type": "Wastes",
+   "slug": "tent-rows",
+   "name": "Tent rows",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R52",
+   "dir": "wastes/soldiers",
+   "type": "Wastes",
+   "slug": "drill-yard",
+   "name": "Drill yard",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R53",
+   "dir": "wastes/soldiers",
+   "type": "Wastes",
+   "slug": "camel-lines",
+   "name": "Camel lines",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R54",
+   "dir": "wastes/soldiers",
+   "type": "Wastes",
+   "slug": "well-yard",
+   "name": "Well yard",
+   "cover": "sheltered"
+  },
+  {
+   "id": "R55",
+   "dir": "wastes/soldiers",
+   "type": "Wastes",
+   "slug": "wall-walk",
+   "name": "Wall walk",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R56",
+   "dir": "wastes/soldiers",
+   "type": "Wastes",
+   "slug": "quartermaster-s-store",
+   "name": "Quartermaster's store",
+   "cover": "indoor"
+  },
+  {
+   "id": "R57",
+   "dir": "wastes/soldiers",
+   "type": "Wastes",
+   "slug": "punishment-yard",
+   "name": "Punishment yard",
+   "cover": "sheltered"
+  },
+  {
+   "id": "R58",
+   "dir": "wastes/soldiers",
+   "type": "Wastes",
+   "slug": "signal-tower-foot",
+   "name": "Signal tower foot",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R59",
+   "dir": "wastes/soldiers",
+   "type": "Wastes",
+   "slug": "fort-gate",
+   "name": "Fort gate",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R60",
+   "dir": "wastes/soldiers",
+   "type": "Wastes",
+   "slug": "command-tent",
+   "name": "Command tent",
+   "cover": "indoor"
+  },
+  {
+   "id": "R61",
+   "dir": "ruins/catfolk-bazaar",
+   "type": "Ruins",
+   "slug": "clerks-breach",
+   "name": "Clerks' breach",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R62",
+   "dir": "ruins/catfolk-bazaar",
+   "type": "Ruins",
+   "slug": "paving-auction",
+   "name": "Paving auction",
+   "cover": "sheltered"
+  },
+  {
+   "id": "R63",
+   "dir": "ruins/catfolk-bazaar",
+   "type": "Ruins",
+   "slug": "counter-ring",
+   "name": "Counter ring",
+   "cover": "indoor"
+  },
+  {
+   "id": "R64",
+   "dir": "ruins/catfolk-bazaar",
+   "type": "Ruins",
+   "slug": "blocked-ramp",
+   "name": "Blocked ramp",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R65",
+   "dir": "ruins/catfolk-bazaar",
+   "type": "Ruins",
+   "slug": "pigeon-gallery",
+   "name": "Pigeon gallery",
+   "cover": "sheltered"
+  },
+  {
+   "id": "R66",
+   "dir": "ruins/catfolk-bazaar",
+   "type": "Ruins",
+   "slug": "sealed-register",
+   "name": "Sealed register",
+   "cover": "indoor"
+  },
+  {
+   "id": "R67",
+   "dir": "ruins/catfolk-bazaar",
+   "type": "Ruins",
+   "slug": "tumbler-lane",
+   "name": "Tumbler lane",
+   "cover": "sheltered"
+  },
+  {
+   "id": "R68",
+   "dir": "ruins/catfolk-bazaar",
+   "type": "Ruins",
+   "slug": "ripped-calendar",
+   "name": "Ripped calendar",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R69",
+   "dir": "ruins/catfolk-bazaar",
+   "type": "Ruins",
+   "slug": "salvage-scales",
+   "name": "Salvage scales",
+   "cover": "indoor"
+  },
+  {
+   "id": "R70",
+   "dir": "ruins/catfolk-bazaar",
+   "type": "Ruins",
+   "slug": "fog-docket",
+   "name": "Fog docket",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R71",
+   "dir": "ruins/catfolk-bazaar",
+   "type": "Ruins",
+   "slug": "gnomon-court",
+   "name": "Gnomon court",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R72",
+   "dir": "ruins/catfolk-bazaar",
+   "type": "Ruins",
+   "slug": "axle-tribunal",
+   "name": "Axle tribunal",
+   "cover": "indoor"
+  },
+  {
+   "id": "R73",
+   "dir": "settlement/wolfkin-tribes",
+   "type": "Settlement",
+   "slug": "talon-tie-corner",
+   "name": "Talon tie corner",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R74",
+   "dir": "settlement/wolfkin-tribes",
+   "type": "Settlement",
+   "slug": "pin-shade",
+   "name": "Pin shade",
+   "cover": "sheltered"
+  },
+  {
+   "id": "R75",
+   "dir": "settlement/wolfkin-tribes",
+   "type": "Settlement",
+   "slug": "feed-hopper-kitchen",
+   "name": "Feed hopper kitchen",
+   "cover": "indoor"
+  },
+  {
+   "id": "R76",
+   "dir": "settlement/wolfkin-tribes",
+   "type": "Settlement",
+   "slug": "beak-parade",
+   "name": "Beak parade",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R77",
+   "dir": "settlement/wolfkin-tribes",
+   "type": "Settlement",
+   "slug": "looped-jess-shop",
+   "name": "Looped jess shop",
+   "cover": "sheltered"
+  },
+  {
+   "id": "R78",
+   "dir": "settlement/wolfkin-tribes",
+   "type": "Settlement",
+   "slug": "hawkers-anteroom",
+   "name": "Hawkers' anteroom",
+   "cover": "indoor"
+  },
+  {
+   "id": "R79",
+   "dir": "settlement/wolfkin-tribes",
+   "type": "Settlement",
+   "slug": "slate-wings-lane",
+   "name": "Slate wings lane",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R80",
+   "dir": "settlement/wolfkin-tribes",
+   "type": "Settlement",
+   "slug": "claw-resting-bars",
+   "name": "Claw resting bars",
+   "cover": "sheltered"
+  },
+  {
+   "id": "R81",
+   "dir": "settlement/wolfkin-tribes",
+   "type": "Settlement",
+   "slug": "overlapping-wing-signs",
+   "name": "Overlapping wing signs",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R82",
+   "dir": "settlement/wolfkin-tribes",
+   "type": "Settlement",
+   "slug": "passage-of-leather",
+   "name": "Passage of leather",
+   "cover": "indoor"
+  },
+  {
+   "id": "R83",
+   "dir": "settlement/wolfkin-tribes",
+   "type": "Settlement",
+   "slug": "three-arches-aviary",
+   "name": "Three arches aviary",
+   "cover": "sheltered"
+  },
+  {
+   "id": "R84",
+   "dir": "settlement/wolfkin-tribes",
+   "type": "Settlement",
+   "slug": "sparrow-watch",
+   "name": "Sparrow watch",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R85",
+   "dir": "stronghold/cultists",
+   "type": "Stronghold",
+   "slug": "manor-drive",
+   "name": "Manor drive",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R86",
+   "dir": "stronghold/cultists",
+   "type": "Stronghold",
+   "slug": "front-courtyard",
+   "name": "Front courtyard",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R87",
+   "dir": "stronghold/cultists",
+   "type": "Stronghold",
+   "slug": "entrance-hall",
+   "name": "Entrance hall",
+   "cover": "indoor"
+  },
+  {
+   "id": "R88",
+   "dir": "stronghold/cultists",
+   "type": "Stronghold",
+   "slug": "salon",
+   "name": "Salon",
+   "cover": "indoor"
+  },
+  {
+   "id": "R89",
+   "dir": "stronghold/cultists",
+   "type": "Stronghold",
+   "slug": "library",
+   "name": "Library",
+   "cover": "indoor"
+  },
+  {
+   "id": "R90",
+   "dir": "stronghold/cultists",
+   "type": "Stronghold",
+   "slug": "kitchens",
+   "name": "Kitchens",
+   "cover": "indoor"
+  },
+  {
+   "id": "R91",
+   "dir": "stronghold/cultists",
+   "type": "Stronghold",
+   "slug": "black-chapel",
+   "name": "Black chapel",
+   "cover": "indoor"
+  },
+  {
+   "id": "R92",
+   "dir": "stronghold/cultists",
+   "type": "Stronghold",
+   "slug": "patron-s-study",
+   "name": "Patron's study",
+   "cover": "indoor"
+  },
+  {
+   "id": "R93",
+   "dir": "stronghold/cultists",
+   "type": "Stronghold",
+   "slug": "topiary-garden",
+   "name": "Topiary garden",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R94",
+   "dir": "stronghold/cultists",
+   "type": "Stronghold",
+   "slug": "servants-hall",
+   "name": "Servants' hall",
+   "cover": "indoor"
+  },
+  {
+   "id": "R95",
+   "dir": "stronghold/cultists",
+   "type": "Stronghold",
+   "slug": "gallery-stair",
+   "name": "Gallery stair",
+   "cover": "indoor"
+  },
+  {
+   "id": "R96",
+   "dir": "stronghold/cultists",
+   "type": "Stronghold",
+   "slug": "hidden-temple",
+   "name": "Hidden temple",
+   "cover": "indoor"
+  },
+  {
+   "id": "R97",
+   "dir": "stronghold/cultists",
+   "type": "Stronghold",
+   "slug": "great-dining-hall",
+   "name": "Great dining hall",
+   "cover": "indoor"
+  },
+  {
+   "id": "R98",
+   "dir": "sanctum/bandits",
+   "type": "Sanctum",
+   "slug": "diggers-camp",
+   "name": "Diggers' camp",
+   "cover": "sheltered"
+  },
+  {
+   "id": "R99",
+   "dir": "sanctum/bandits",
+   "type": "Sanctum",
+   "slug": "broken-entrance",
+   "name": "Broken entrance",
+   "cover": "indoor"
+  },
+  {
+   "id": "R100",
+   "dir": "sanctum/bandits",
+   "type": "Sanctum",
+   "slug": "dug-passage",
+   "name": "Dug passage",
+   "cover": "indoor"
+  },
+  {
+   "id": "R101",
+   "dir": "sanctum/bandits",
+   "type": "Sanctum",
+   "slug": "hall-of-kings",
+   "name": "Hall of kings",
+   "cover": "indoor"
+  },
+  {
+   "id": "R102",
+   "dir": "sanctum/bandits",
+   "type": "Sanctum",
+   "slug": "loot-sorting-room",
+   "name": "Loot sorting room",
+   "cover": "indoor"
+  },
+  {
+   "id": "R103",
+   "dir": "sanctum/bandits",
+   "type": "Sanctum",
+   "slug": "queen-s-tomb",
+   "name": "Queen's tomb",
+   "cover": "indoor"
+  },
+  {
+   "id": "R104",
+   "dir": "sanctum/bandits",
+   "type": "Sanctum",
+   "slug": "guard-s-post",
+   "name": "Guard's post",
+   "cover": "indoor"
+  },
+  {
+   "id": "R105",
+   "dir": "sanctum/bandits",
+   "type": "Sanctum",
+   "slug": "water-room",
+   "name": "Water room",
+   "cover": "sheltered"
+  },
+  {
+   "id": "R106",
+   "dir": "sanctum/bandits",
+   "type": "Sanctum",
+   "slug": "treasury-of-the-dead",
+   "name": "Treasury of the dead",
+   "cover": "indoor"
+  },
+  {
+   "id": "R107",
+   "dir": "sanctum/bandits",
+   "type": "Sanctum",
+   "slug": "snake-gallery",
+   "name": "Snake gallery",
+   "cover": "indoor"
+  },
+  {
+   "id": "R108",
+   "dir": "sanctum/bandits",
+   "type": "Sanctum",
+   "slug": "smugglers-den",
+   "name": "Smugglers' den",
+   "cover": "indoor"
+  },
+  {
+   "id": "R109",
+   "dir": "sanctum/bandits",
+   "type": "Sanctum",
+   "slug": "royal-burial-chamber",
+   "name": "Royal burial chamber",
+   "cover": "indoor"
+  },
+  {
+   "id": "R110",
+   "dir": "otherworld/orc-horde",
+   "type": "Otherworld",
+   "slug": "hide-moon-edge",
+   "name": "Hide moon edge",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R111",
+   "dir": "otherworld/orc-horde",
+   "type": "Otherworld",
+   "slug": "glazed-striking-shades",
+   "name": "Glazed striking shades",
+   "cover": "sheltered"
+  },
+  {
+   "id": "R112",
+   "dir": "otherworld/orc-horde",
+   "type": "Otherworld",
+   "slug": "calf-drums-room",
+   "name": "Calf drums room",
+   "cover": "indoor"
+  },
+  {
+   "id": "R113",
+   "dir": "otherworld/orc-horde",
+   "type": "Otherworld",
+   "slug": "finger-chalk-wall",
+   "name": "Finger chalk wall",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R114",
+   "dir": "otherworld/orc-horde",
+   "type": "Otherworld",
+   "slug": "hoop-rail-tunnel",
+   "name": "Hoop rail tunnel",
+   "cover": "sheltered"
+  },
+  {
+   "id": "R115",
+   "dir": "otherworld/orc-horde",
+   "type": "Otherworld",
+   "slug": "red-wall-trumpet",
+   "name": "Red wall trumpet",
+   "cover": "indoor"
+  },
+  {
+   "id": "R116",
+   "dir": "otherworld/orc-horde",
+   "type": "Otherworld",
+   "slug": "amber-signal-posts",
+   "name": "Amber signal posts",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R117",
+   "dir": "otherworld/orc-horde",
+   "type": "Otherworld",
+   "slug": "split-hide-lean-to",
+   "name": "Split-hide lean-to",
+   "cover": "sheltered"
+  },
+  {
+   "id": "R118",
+   "dir": "otherworld/orc-horde",
+   "type": "Otherworld",
+   "slug": "model-shell-radius",
+   "name": "Model shell radius",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R119",
+   "dir": "otherworld/orc-horde",
+   "type": "Otherworld",
+   "slug": "head-stitch-den",
+   "name": "Head stitch den",
+   "cover": "indoor"
+  },
+  {
+   "id": "R120",
+   "dir": "otherworld/orc-horde",
+   "type": "Otherworld",
+   "slug": "twin-drum-trophy-yard",
+   "name": "Twin drum trophy yard",
+   "cover": "outdoor"
+  },
+  {
+   "id": "R121",
+   "dir": "otherworld/orc-horde",
+   "type": "Otherworld",
+   "slug": "giant-ear-basin",
+   "name": "Giant ear basin",
+   "cover": "outdoor"
+  }
+ ],
+ "acts": [
+  {
+   "id": "A1",
+   "dir": "wilderness/vampires",
+   "curio": "Trophy cabinet",
+   "form": "object",
+   "type": "Cabinet",
+   "skill": "Lore",
+   "act": "pick the true treasure from the shelves"
+  },
+  {
+   "id": "A2",
+   "dir": "wilderness/constructs",
+   "curio": "Warm runoff tank",
+   "form": "object",
+   "type": "Spring",
+   "skill": "Alchemy",
+   "act": "test the runoff water for poisons"
+  },
+  {
+   "id": "A3",
+   "dir": "wilderness/slimes",
+   "curio": "Bubbling acid cauldron",
+   "form": "object",
+   "type": "Exposure",
+   "skill": "Alchemy",
+   "act": "neutralize the acid with lye"
+  },
+  {
+   "id": "A4",
+   "dir": "wilderness/eldritch",
+   "curio": "Sanity bell",
+   "form": "object",
+   "type": "War cry",
+   "skill": "Artistry",
+   "act": "ring a calming peal on the bell"
+  },
+  {
+   "id": "A5",
+   "dir": "wilderness/tribesmen",
+   "curio": "Dart-poison rack",
+   "form": "object",
+   "type": "Arms cache",
+   "skill": "Ranged",
+   "act": "practise with the blowguns and poison darts"
+  },
+  {
+   "id": "A6",
+   "dir": "wilderness/plants",
+   "curio": "Strangler vine knot",
+   "form": "object",
+   "type": "Lurker",
+   "skill": "Ranged",
+   "act": "pin the vine knot down with arrows"
+  },
+  {
+   "id": "A7",
+   "dir": "wilderness/bandits",
+   "curio": "Buried strongbox",
+   "form": "object",
+   "type": "Hidden treasure",
+   "skill": "Mining",
+   "act": "dig the strongbox free with picks"
+  },
+  {
+   "id": "A8",
+   "dir": "wilderness/slavers",
+   "curio": "Rack of weighted nets",
+   "form": "object",
+   "type": "Arms cache",
+   "skill": "Tailoring",
+   "act": "mend and fit the throwing nets"
+  },
+  {
+   "id": "A9",
+   "dir": "wilderness/dragon-throne",
+   "curio": "Kiln keeper resting by the draft",
+   "form": "person",
+   "type": "Capture",
+   "skill": "Intimidation",
+   "act": "threaten the kiln keeper into surrender"
+  },
+  {
+   "id": "A10",
+   "dir": "wilderness/orc-horde",
+   "curio": "Split-tusk tipping drum",
+   "form": "object",
+   "type": "Deadfall",
+   "skill": "Melee",
+   "act": "chop the log off its trestle"
+  },
+  {
+   "id": "A11",
+   "dir": "wilderness/zombies",
+   "curio": "Ditch caretaker resting",
+   "form": "person",
+   "type": "Capture",
+   "skill": "Leadership",
+   "act": "command the caretaker to lay down arms"
+  },
+  {
+   "id": "A12",
+   "dir": "mountains-frozen-north/skeletons",
+   "curio": "Ration sled half buried",
+   "form": "object",
+   "type": "Storage",
+   "skill": "Cooking",
+   "act": "pick out the unspoiled salt pork"
+  },
+  {
+   "id": "A13",
+   "dir": "mountains-frozen-north/constructs",
+   "curio": "Guardian with one lit eye",
+   "form": "object",
+   "type": "Lurker",
+   "skill": "Crafting",
+   "act": "open the guardian's steam valves"
+  },
+  {
+   "id": "A14",
+   "dir": "mountains-frozen-north/slimes",
+   "curio": "Acid crystal bloom",
+   "form": "object",
+   "type": "Harvest",
+   "skill": "Alchemy",
+   "act": "neutralize the crystals' acid before lifting"
+  },
+  {
+   "id": "A15",
+   "dir": "mountains-frozen-north/cultists",
+   "curio": "Paint bowl and handprints",
+   "form": "object",
+   "type": "Blessing",
+   "skill": "Magic",
+   "act": "kindle the power in the paint"
+  },
+  {
+   "id": "A16",
+   "dir": "mountains-frozen-north/soldiers",
+   "curio": "Veteran warming his hands",
+   "form": "person",
+   "type": "Hire",
+   "skill": "Negotiation",
+   "act": "offer the veteran better pay and warmth"
+  },
+  {
+   "id": "A17",
+   "dir": "mountains-frozen-north/inquisitors",
+   "curio": "Toppled saint heap",
+   "form": "object",
+   "type": "Rockfall",
+   "skill": "Survival",
+   "act": "find a safe path over the heap"
+  },
+  {
+   "id": "A18",
+   "dir": "mountains-frozen-north/mermen",
+   "curio": "Net-mender on a crate",
+   "form": "person",
+   "type": "Capture",
+   "skill": "Intimidation",
+   "act": "cow the net-mender into giving up"
+  },
+  {
+   "id": "A19",
+   "dir": "mountains-frozen-north/dragons",
+   "curio": "Fused rockslide",
+   "form": "object",
+   "type": "Barrier",
+   "skill": "Athletics",
+   "act": "haul everyone up over the lump"
+  },
+  {
+   "id": "A20",
+   "dir": "mountains-frozen-north/slavers",
+   "curio": "Supply sled",
+   "form": "object",
+   "type": "Storage",
+   "skill": "Animal Handling",
+   "act": "hitch the slavers' sled dogs"
+  },
+  {
+   "id": "A21",
+   "dir": "mountains-frozen-north/dragon-throne",
+   "curio": "Loose drawhook cleat",
+   "form": "object",
+   "type": "Trap",
+   "skill": "Smithing",
+   "act": "rivet the drawhook back to its feet"
+  },
+  {
+   "id": "A22",
+   "dir": "mountains-frozen-north/northern-jarldom",
+   "curio": "Tower runner lingering",
+   "form": "person",
+   "type": "Capture",
+   "skill": "Survival",
+   "act": "block the runner's paths through snow"
+  },
+  {
+   "id": "A23",
+   "dir": "mountains-frozen-north/zombies",
+   "curio": "Dry rescue gaiters",
+   "form": "object",
+   "type": "Arms cache",
+   "skill": "Tailoring",
+   "act": "fit the snow gaiters to everyone"
+  },
+  {
+   "id": "A24",
+   "dir": "caves-undercity/skeletons",
+   "curio": "Embalmers' shelf",
+   "form": "object",
+   "type": "Storage",
+   "skill": "Alchemy",
+   "act": "test the jars for good oil"
+  },
+  {
+   "id": "A25",
+   "dir": "caves-undercity/gargoyles",
+   "curio": "Shattered gargoyle",
+   "form": "object",
+   "type": "Harvest",
+   "skill": "Magic",
+   "act": "lift the red stone out with a spell"
+  },
+  {
+   "id": "A26",
+   "dir": "caves-undercity/demons",
+   "curio": "Demon's broken horn",
+   "form": "object",
+   "type": "Harvest",
+   "skill": "Crafting",
+   "act": "carve the horn loose from the rock"
+  },
+  {
+   "id": "A27",
+   "dir": "caves-undercity/ensorcelled-thralls",
+   "curio": "Miner on dark threads",
+   "form": "person",
+   "type": "Rescue",
+   "skill": "Magic",
+   "act": "sever the dark threads with a spell"
+  },
+  {
+   "id": "A28",
+   "dir": "caves-undercity/inquisitors",
+   "curio": "Evidence locker",
+   "form": "object",
+   "type": "Treasure room",
+   "skill": "Roguery",
+   "act": "pick the locker's grille lock"
+  },
+  {
+   "id": "A29",
+   "dir": "caves-undercity/plants",
+   "curio": "Thorn-vine wall",
+   "form": "object",
+   "type": "Barrier",
+   "skill": "Melee",
+   "act": "hack a path through the thorn vines"
+  },
+  {
+   "id": "A30",
+   "dir": "caves-undercity/dragons",
+   "curio": "Glowing scorched rock",
+   "form": "object",
+   "type": "Exposure",
+   "skill": "Survival",
+   "act": "lead the squad round the heat"
+  },
+  {
+   "id": "A31",
+   "dir": "caves-undercity/slavers",
+   "curio": "Overseer's chair over the pit",
+   "form": "person",
+   "type": "Capture",
+   "skill": "Intimidation",
+   "act": "scare the overseer into surrender"
+  },
+  {
+   "id": "A32",
+   "dir": "caves-undercity/dragon-throne",
+   "curio": "Smelt-gauge barrel",
+   "form": "object",
+   "type": "Lucky find",
+   "skill": "Roguery",
+   "act": "pick the barrel's pinned bulkhead"
+  },
+  {
+   "id": "A33",
+   "dir": "caves-undercity/northern-jarldom",
+   "curio": "Sled rail plate",
+   "form": "object",
+   "type": "Barrier",
+   "skill": "Smithing",
+   "act": "break the frame's locked footholds"
+  },
+  {
+   "id": "A34",
+   "dir": "caves-undercity/zombies",
+   "curio": "Shroud index bead",
+   "form": "object",
+   "type": "Cabinet",
+   "skill": "Spirit",
+   "act": "lay the bead's restless spirit down"
+  },
+  {
+   "id": "A35",
+   "dir": "waterside/skeletons",
+   "curio": "Spar and rope heap",
+   "form": "object",
+   "type": "Storage",
+   "skill": "Tailoring",
+   "act": "salvage the best of the sailcloth"
+  },
+  {
+   "id": "A36",
+   "dir": "waterside/gargoyles",
+   "curio": "Broken gargoyle wing",
+   "form": "object",
+   "type": "Harvest",
+   "skill": "Mining",
+   "act": "chip the crystal veins from the wing"
+  },
+  {
+   "id": "A37",
+   "dir": "waterside/demons",
+   "curio": "Toll brazier of coins",
+   "form": "object",
+   "type": "Stash",
+   "skill": "Spirit",
+   "act": "quell the demonic hold on the brazier"
+  },
+  {
+   "id": "A38",
+   "dir": "waterside/eldritch",
+   "curio": "Whispering conch",
+   "form": "object",
+   "type": "Curse",
+   "skill": "Lore",
+   "act": "recall the words that hush the conch"
+  },
+  {
+   "id": "A39",
+   "dir": "waterside/tribesmen",
+   "curio": "Bone fetish frame",
+   "form": "object",
+   "type": "Shrine",
+   "skill": "Animal Handling",
+   "act": "shoo off the crows pecking the frame"
+  },
+  {
+   "id": "A40",
+   "dir": "waterside/plants",
+   "curio": "Seed-sower in waders",
+   "form": "person",
+   "type": "Capture",
+   "skill": "Intimidation",
+   "act": "loom over the seed-sower with drawn blade"
+  },
+  {
+   "id": "A41",
+   "dir": "waterside/dragons",
+   "curio": "Sailor tied to a mast stump",
+   "form": "person",
+   "type": "Rescue",
+   "skill": "Doctor",
+   "act": "tend the sailor's burns and rope sores"
+  },
+  {
+   "id": "A42",
+   "dir": "waterside/slavers",
+   "curio": "Rower-price strongbox",
+   "form": "object",
+   "type": "Stash",
+   "skill": "Smithing",
+   "act": "hammer the strongbox's hasp apart"
+  },
+  {
+   "id": "A43",
+   "dir": "waterside/devils",
+   "curio": "Capstan-stop gangway rope",
+   "form": "object",
+   "type": "Barrier",
+   "skill": "Intimidation",
+   "act": "scare off the devil gangway guard"
+  },
+  {
+   "id": "A44",
+   "dir": "waterside/northern-jarldom",
+   "curio": "Buoy-stopper rune section",
+   "form": "object",
+   "type": "Cabinet",
+   "skill": "Artistry",
+   "act": "impress the old skald guarding the stopper"
+  },
+  {
+   "id": "A45",
+   "dir": "waterside/wolfkin-tribes",
+   "curio": "Marsh footstop coil",
+   "form": "object",
+   "type": "Barrier",
+   "skill": "Crafting",
+   "act": "unbolt the ropes from the elm frame"
+  },
+  {
+   "id": "A46",
+   "dir": "wastes/vampires",
+   "curio": "Bat-packed amphorae",
+   "form": "object",
+   "type": "Vermin",
+   "skill": "Magic",
+   "act": "lull the bats with a sleep spell"
+  },
+  {
+   "id": "A47",
+   "dir": "wastes/constructs",
+   "curio": "Riveted pay canister",
+   "form": "object",
+   "type": "Stash",
+   "skill": "Smithing",
+   "act": "cut the canister's rivets loose"
+  },
+  {
+   "id": "A48",
+   "dir": "wastes/spirits",
+   "curio": "Cairn robber",
+   "form": "person",
+   "type": "Capture",
+   "skill": "Roguery",
+   "act": "sneak up on the digging robber"
+  },
+  {
+   "id": "A49",
+   "dir": "wastes/demons",
+   "curio": "Smouldering ash heap",
+   "form": "object",
+   "type": "Exposure",
+   "skill": "Survival",
+   "act": "find a safe path upwind"
+  },
+  {
+   "id": "A50",
+   "dir": "wastes/ensorcelled-thralls",
+   "curio": "Masons' coin bucket",
+   "form": "object",
+   "type": "Stash",
+   "skill": "Roguery",
+   "act": "lower the bucket unseen"
+  },
+  {
+   "id": "A51",
+   "dir": "wastes/tribesmen",
+   "curio": "Camel-racer between races",
+   "form": "person",
+   "type": "Hire",
+   "skill": "Negotiation",
+   "act": "bet with the racer for service"
+  },
+  {
+   "id": "A52",
+   "dir": "wastes/insects",
+   "curio": "Locust basket",
+   "form": "object",
+   "type": "Forage",
+   "skill": "Nature",
+   "act": "make sure the locusts aren't poisoned"
+  },
+  {
+   "id": "A53",
+   "dir": "wastes/mermen",
+   "curio": "Well-god stone",
+   "form": "object",
+   "type": "Blessing",
+   "skill": "Nature",
+   "act": "pour fresh water at the stone's feet"
+  },
+  {
+   "id": "A54",
+   "dir": "wastes/bandits",
+   "curio": "Coins in a hollow palm log",
+   "form": "object",
+   "type": "Stash",
+   "skill": "Nature",
+   "act": "find where the log's wood has rotted"
+  },
+  {
+   "id": "A55",
+   "dir": "wastes/slavers",
+   "curio": "Camp guard sick of the trade",
+   "form": "person",
+   "type": "Hire",
+   "skill": "Negotiation",
+   "act": "offer the guard honest paid work"
+  },
+  {
+   "id": "A56",
+   "dir": "wastes/dragon-throne",
+   "curio": "Rough sun-scute fork",
+   "form": "object",
+   "type": "Cabinet",
+   "skill": "Magic",
+   "act": "lift the dragon ward off the scute"
+  },
+  {
+   "id": "A57",
+   "dir": "wastes/northern-jarldom",
+   "curio": "Slow-trap ash bridge",
+   "form": "object",
+   "type": "Barrier",
+   "skill": "Ranged",
+   "act": "shoot out the warm plank's hinge"
+  },
+  {
+   "id": "A58",
+   "dir": "wastes/zombies",
+   "curio": "Sun-pressed mourning mouth",
+   "form": "object",
+   "type": "Shrine",
+   "skill": "Spirit",
+   "act": "lay the mask's restless ghost to rest"
+  },
+  {
+   "id": "A59",
+   "dir": "ruins/skeletons",
+   "curio": "Soldered lead coffin",
+   "form": "object",
+   "type": "Hidden treasure",
+   "skill": "Smithing",
+   "act": "melt the coffin's soldered seams"
+  },
+  {
+   "id": "A60",
+   "dir": "ruins/constructs",
+   "curio": "Clockwork songbird under glass",
+   "form": "object",
+   "type": "Cabinet",
+   "skill": "Artistry",
+   "act": "win over the songbird's keeper with song"
+  },
+  {
+   "id": "A61",
+   "dir": "ruins/slimes",
+   "curio": "Gondola stranded on blocks",
+   "form": "object",
+   "type": "Lucky find",
+   "skill": "Survival",
+   "act": "work the box free from the acid-eaten wood"
+  },
+  {
+   "id": "A62",
+   "dir": "ruins/cultists",
+   "curio": "Wobbly scaffold tower",
+   "form": "object",
+   "type": "Rockfall",
+   "skill": "Crafting",
+   "act": "relash the scaffold's loose ropes"
+  },
+  {
+   "id": "A63",
+   "dir": "ruins/soldiers",
+   "curio": "Scout half buried in rubble",
+   "form": "person",
+   "type": "Save",
+   "skill": "Mining",
+   "act": "shore up the rubble around the scout"
+  },
+  {
+   "id": "A64",
+   "dir": "ruins/inquisitors",
+   "curio": "Beam hanging by one nail",
+   "form": "object",
+   "type": "Deadfall",
+   "skill": "Ranged",
+   "act": "shoot the nail to drop the beam"
+  },
+  {
+   "id": "A65",
+   "dir": "ruins/mermen",
+   "curio": "Freshwater cistern head",
+   "form": "object",
+   "type": "Spring",
+   "skill": "Survival",
+   "act": "make sure the rainwater is safe to drink"
+  },
+  {
+   "id": "A66",
+   "dir": "ruins/bandits",
+   "curio": "Fence's glass display case",
+   "form": "object",
+   "type": "Cabinet",
+   "skill": "Negotiation",
+   "act": "haggle with the fence over the amulet"
+  },
+  {
+   "id": "A67",
+   "dir": "ruins/catfolk-bazaar",
+   "curio": "Receipt skinned plate",
+   "form": "object",
+   "type": "Harvest",
+   "skill": "Crafting",
+   "act": "pry the bark slabs from the rim"
+  },
+  {
+   "id": "A68",
+   "dir": "ruins/dragon-throne",
+   "curio": "Maker lift basket hurdle",
+   "form": "object",
+   "type": "Gate",
+   "skill": "Athletics",
+   "act": "heave the hurdle up its track"
+  },
+  {
+   "id": "A69",
+   "dir": "ruins/northern-jarldom",
+   "curio": "Keel salt dendrite",
+   "form": "object",
+   "type": "Harvest",
+   "skill": "Nature",
+   "act": "chip the salt along its natural grain"
+  },
+  {
+   "id": "A70",
+   "dir": "ruins/western-kingdom",
+   "curio": "Model spore basket",
+   "form": "object",
+   "type": "Foul air",
+   "skill": "Nature",
+   "act": "keep the squad downwind of the growths"
+  },
+  {
+   "id": "A71",
+   "dir": "settlement/greenskins",
+   "curio": "Goblin in the chicken coop",
+   "form": "object",
+   "type": "Lurker",
+   "skill": "Melee",
+   "act": "stab through the coop's dark door"
+  },
+  {
+   "id": "A72",
+   "dir": "settlement/ghosts",
+   "curio": "Floating crockery cart",
+   "form": "object",
+   "type": "Haunting",
+   "skill": "Spirit",
+   "act": "order the ghost to set down the crockery"
+  },
+  {
+   "id": "A73",
+   "dir": "settlement/spirits",
+   "curio": "Fiddler with no dancers",
+   "form": "person",
+   "type": "Hire",
+   "skill": "Artistry",
+   "act": "dance to the fiddler's tune"
+  },
+  {
+   "id": "A74",
+   "dir": "settlement/demons",
+   "curio": "Puppet booth with red eyes",
+   "form": "object",
+   "type": "Curse",
+   "skill": "Magic",
+   "act": "snuff the puppets' red eyes with a spell"
+  },
+  {
+   "id": "A75",
+   "dir": "settlement/ensorcelled-thralls",
+   "curio": "Overwound long-case clock",
+   "form": "object",
+   "type": "Trap",
+   "skill": "Crafting",
+   "act": "ease the clock's mainspring safely down"
+  },
+  {
+   "id": "A76",
+   "dir": "settlement/inquisitors",
+   "curio": "Sealed healer's chest",
+   "form": "object",
+   "type": "Cabinet",
+   "skill": "Alchemy",
+   "act": "sort the remedies from the drawers"
+  },
+  {
+   "id": "A77",
+   "dir": "settlement/mermen",
+   "curio": "Dockhand under a fallen crate",
+   "form": "person",
+   "type": "Save",
+   "skill": "Leadership",
+   "act": "rally the dockers to lift the crate"
+  },
+  {
+   "id": "A78",
+   "dir": "settlement/bandits",
+   "curio": "Hat full of lifted purses",
+   "form": "object",
+   "type": "Stash",
+   "skill": "Roguery",
+   "act": "palm the purses out of the hat"
+  },
+  {
+   "id": "A79",
+   "dir": "settlement/slavers",
+   "curio": "Village well",
+   "form": "object",
+   "type": "Spring",
+   "skill": "Doctor",
+   "act": "clean wounds with the well water"
+  },
+  {
+   "id": "A80",
+   "dir": "settlement/devils",
+   "curio": "Leasewick folding barricade",
+   "form": "object",
+   "type": "Gate",
+   "skill": "Leadership",
+   "act": "command the gate guards to fold it"
+  },
+  {
+   "id": "A81",
+   "dir": "settlement/golems",
+   "curio": "Warpweight double canister",
+   "form": "object",
+   "type": "Storage",
+   "skill": "Nature",
+   "act": "sniff out what fills each canister"
+  },
+  {
+   "id": "A82",
+   "dir": "settlement/southern-isles",
+   "curio": "Sailblock counterweight arch",
+   "form": "object",
+   "type": "Gate",
+   "skill": "Athletics",
+   "act": "heave the barrier up off the trestle"
+  },
+  {
+   "id": "A83",
+   "dir": "stronghold/greenskins",
+   "curio": "Sulking pit champion",
+   "form": "person",
+   "type": "Hire",
+   "skill": "Melee",
+   "act": "fight off the orcs mocking the champion"
+  },
+  {
+   "id": "A84",
+   "dir": "stronghold/skeletons",
+   "curio": "Knight's grave gifts",
+   "form": "object",
+   "type": "Shrine",
+   "skill": "Spirit",
+   "act": "ask the knight's spirit for leave"
+  },
+  {
+   "id": "A85",
+   "dir": "stronghold/gargoyles",
+   "curio": "Cracked knight statue",
+   "form": "object",
+   "type": "Hidden treasure",
+   "skill": "Lore",
+   "act": "read the plinth's inscription for the catch"
+  },
+  {
+   "id": "A86",
+   "dir": "stronghold/slimes",
+   "curio": "Drain hermit",
+   "form": "person",
+   "type": "Healer",
+   "skill": "Negotiation",
+   "act": "pay the hermit for a warm seat"
+  },
+  {
+   "id": "A87",
+   "dir": "stronghold/cultists",
+   "curio": "Toppling bookcase",
+   "form": "object",
+   "type": "Deadfall",
+   "skill": "Crafting",
+   "act": "wedge the bookcase's feet steady"
+  },
+  {
+   "id": "A88",
+   "dir": "stronghold/soldiers",
+   "curio": "Spoiled ration crate",
+   "form": "object",
+   "type": "Sickness",
+   "skill": "Doctor",
+   "act": "dose the squad against the bad rations"
+  },
+  {
+   "id": "A89",
+   "dir": "stronghold/insects",
+   "curio": "Red ant mound",
+   "form": "object",
+   "type": "Vermin",
+   "skill": "Animal Handling",
+   "act": "smoke the ants back into the mound"
+  },
+  {
+   "id": "A90",
+   "dir": "stronghold/beasts",
+   "curio": "Keepers' prod rack",
+   "form": "object",
+   "type": "Arms cache",
+   "skill": "Melee",
+   "act": "pick the best poles from the rack"
+  },
+  {
+   "id": "A91",
+   "dir": "stronghold/unknown",
+   "curio": "Too-tall cloaked shape",
+   "form": "person",
+   "type": "Lurker",
+   "skill": "Melee",
+   "act": "strike the shape before it turns"
+  },
+  {
+   "id": "A92",
+   "dir": "stronghold/celestials",
+   "curio": "Pinion clasp of burrs",
+   "form": "object",
+   "type": "Tainted object",
+   "skill": "Doctor",
+   "act": "dress the cuts from the burrs"
+  },
+  {
+   "id": "A93",
+   "dir": "stronghold/elven-woods",
+   "curio": "Drawbough cut grain bowl",
+   "form": "object",
+   "type": "Storage",
+   "skill": "Cooking",
+   "act": "sort out the measured grain sections"
+  },
+  {
+   "id": "A94",
+   "dir": "stronghold/orc-horde",
+   "curio": "Hitchhorn braid-drop barrier",
+   "form": "object",
+   "type": "Gate",
+   "skill": "Roguery",
+   "act": "slip under the swaying hide panel"
+  },
+  {
+   "id": "A95",
+   "dir": "stronghold/zombies",
+   "curio": "Limewall compressed fiber",
+   "form": "object",
+   "type": "Harvest",
+   "skill": "Nature",
+   "act": "tease out the precious fibers intact"
+  },
+  {
+   "id": "A96",
+   "dir": "sanctum/skeletons",
+   "curio": "Mourner shut in a tomb house",
+   "form": "person",
+   "type": "Rescue",
+   "skill": "Roguery",
+   "act": "pick the tomb house's lock"
+  },
+  {
+   "id": "A97",
+   "dir": "sanctum/constructs",
+   "curio": "Toppled iron giant",
+   "form": "object",
+   "type": "Barrier",
+   "skill": "Animal Handling",
+   "act": "hitch the tower's mule to drag the giant"
+  },
+  {
+   "id": "A98",
+   "dir": "sanctum/slimes",
+   "curio": "Copper bathtub",
+   "form": "object",
+   "type": "Spring",
+   "skill": "Doctor",
+   "act": "bathe the wounded in the warm water"
+  },
+  {
+   "id": "A99",
+   "dir": "sanctum/eldritch",
+   "curio": "Overturned book cart",
+   "form": "object",
+   "type": "Lucky find",
+   "skill": "Lore",
+   "act": "sort the spilled books to find the box"
+  },
+  {
+   "id": "A100",
+   "dir": "sanctum/soldiers",
+   "curio": "Chained wagon barricade",
+   "form": "object",
+   "type": "Barrier",
+   "skill": "Animal Handling",
+   "act": "hitch mules and haul a wagon aside"
+  },
+  {
+   "id": "A101",
+   "dir": "sanctum/insects",
+   "curio": "Icon in a silk nest",
+   "form": "object",
+   "type": "Cabinet",
+   "skill": "Tailoring",
+   "act": "unwind the silk from the icon"
+  },
+  {
+   "id": "A102",
+   "dir": "sanctum/beasts",
+   "curio": "Wild woman of the idol",
+   "form": "person",
+   "type": "Hire",
+   "skill": "Survival",
+   "act": "share the hunt with the wild woman"
+  },
+  {
+   "id": "A103",
+   "dir": "sanctum/unknown",
+   "curio": "Untouched offering plate",
+   "form": "object",
+   "type": "Stash",
+   "skill": "Spirit",
+   "act": "bless the plate before taking the coins"
+  },
+  {
+   "id": "A104",
+   "dir": "sanctum/catfolk-bazaar",
+   "curio": "Lastweight folding barricade",
+   "form": "object",
+   "type": "Gate",
+   "skill": "Leadership",
+   "act": "direct the squad lifting the barricade"
+  },
+  {
+   "id": "A105",
+   "dir": "sanctum/eastern-empire",
+   "curio": "Inkdelta tallow wood slab",
+   "form": "object",
+   "type": "Harvest",
+   "skill": "Crafting",
+   "act": "lever the slab's silky bands apart"
+  },
+  {
+   "id": "A106",
+   "dir": "sanctum/northern-jarldom",
+   "curio": "Heelrune counting barrier",
+   "form": "object",
+   "type": "Gate",
+   "skill": "Negotiation",
+   "act": "pay the bar keeper's toll"
+  },
+  {
+   "id": "A107",
+   "dir": "sanctum/wolfkin-tribes",
+   "curio": "Moltwing peel rack",
+   "form": "object",
+   "type": "Harvest",
+   "skill": "Crafting",
+   "act": "unmortise the jesses from the comb"
+  },
+  {
+   "id": "A108",
+   "dir": "otherworld/vampires",
+   "curio": "Footman drunk on the dregs",
+   "form": "person",
+   "type": "Capture",
+   "skill": "Alchemy",
+   "act": "lace the dregs to keep the footman out"
+  },
+  {
+   "id": "A109",
+   "dir": "otherworld/ghosts",
+   "curio": "Soldier's memorial plinth",
+   "form": "object",
+   "type": "Blessing",
+   "skill": "Leadership",
+   "act": "swear the squad to the soldier's memory"
+  },
+  {
+   "id": "A110",
+   "dir": "otherworld/spirits",
+   "curio": "Sleeper in a root cradle",
+   "form": "person",
+   "type": "Rescue",
+   "skill": "Nature",
+   "act": "unweave the roots from the sleeper"
+  },
+  {
+   "id": "A111",
+   "dir": "otherworld/demons",
+   "curio": "Healer of the burned",
+   "form": "person",
+   "type": "Healer",
+   "skill": "Negotiation",
+   "act": "trade for the healer's salve and care"
+  },
+  {
+   "id": "A112",
+   "dir": "otherworld/eldritch",
+   "curio": "Folded-space ring",
+   "form": "object",
+   "type": "Barrier",
+   "skill": "Lore",
+   "act": "find the true path through the ring"
+  },
+  {
+   "id": "A113",
+   "dir": "otherworld/tribesmen",
+   "curio": "Carved ancestor log",
+   "form": "object",
+   "type": "Shrine",
+   "skill": "Spirit",
+   "act": "pray to the ancestor for the amulet"
+  },
+  {
+   "id": "A114",
+   "dir": "otherworld/insects",
+   "curio": "Legs under a silk tent",
+   "form": "object",
+   "type": "Lurker",
+   "skill": "Survival",
+   "act": "creep past the tent's edge"
+  },
+  {
+   "id": "A115",
+   "dir": "otherworld/beasts",
+   "curio": "Naturalist's easel",
+   "form": "object",
+   "type": "Cabinet",
+   "skill": "Lore",
+   "act": "read the naturalist's labels on the vials"
+  },
+  {
+   "id": "A116",
+   "dir": "otherworld/unknown",
+   "curio": "Box on a blank pedestal",
+   "form": "object",
+   "type": "Lucky find",
+   "skill": "Lore",
+   "act": "recall how blank-world boxes open"
+  },
+  {
+   "id": "A117",
+   "dir": "otherworld/catfolk-bazaar",
+   "curio": "Secondglass dry bitter sponge",
+   "form": "object",
+   "type": "Foul air",
+   "skill": "Alchemy",
+   "act": "neutralize the sponge's bitter dust"
+  },
+  {
+   "id": "A118",
+   "dir": "otherworld/eastern-empire",
+   "curio": "Stillrain relic briquette",
+   "form": "object",
+   "type": "Harvest",
+   "skill": "Mining",
+   "act": "chip the metal flecks from the briquette"
+  },
+  {
+   "id": "A119",
+   "dir": "otherworld/northern-jarldom",
+   "curio": "Twicewinter salt cure stack",
+   "form": "object",
+   "type": "Foul air",
+   "skill": "Cooking",
+   "act": "skim the dark scum off the pans"
+  },
+  {
+   "id": "A120",
+   "dir": "otherworld/wolfkin-tribes",
+   "curio": "Rootless route judge caught off duty",
+   "form": "person",
+   "type": "Captive",
+   "skill": "Animal Handling",
+   "act": "drive off the judge's grazing mount"
+  }
+ ],
+ "foes": [
+  {
+   "id": "F1",
+   "type": "Insects",
+   "arch": "Balanced Fighter",
+   "rank": "elite",
+   "name": "Ant soldier of Shellbreak",
+   "gear": "its curved mandibles, one plain bite",
+   "item": "natural (mandibles) · the jaws strike",
+   "gender": "none"
+  },
+  {
+   "id": "F2",
+   "type": "Insects",
+   "arch": "Single Target Wizard",
+   "rank": "elite",
+   "name": "Jewel jumper of Moltglass",
+   "gear": "its great forward eyes",
+   "item": "natural (eyes) · casts from the eyes",
+   "gender": "none"
+  },
+  {
+   "id": "F3",
+   "type": "Slimes",
+   "arch": "Heavyweight",
+   "rank": "elite",
+   "name": "Lead-slime brute of Vaultsediment",
+   "gear": "his own anvil-sized jelly fists",
+   "item": "natural (fists)",
+   "gender": "man"
+  },
+  {
+   "id": "F4",
+   "type": "Slimes",
+   "arch": "Hexer",
+   "rank": "elite",
+   "name": "Hooded jelly of Bilestreak",
+   "gear": "its stare",
+   "item": "natural (eyes) · casts from the hood",
+   "gender": "none"
+  },
+  {
+   "id": "F5",
+   "type": "Slimes",
+   "arch": "Animal Master",
+   "rank": "elite",
+   "name": "Spawn-flinger of Colonycore",
+   "gear": "its budded spawn, a fist-sized slime on its side",
+   "item": "companion (spawn)",
+   "gender": "none"
+  },
+  {
+   "id": "F6",
+   "type": "Western Kingdom",
+   "arch": "Thrower",
+   "rank": "elite",
+   "name": "Household knife envoy",
+   "gear": "a baldric of slim steel throwing knives across her chest, one knife raised in her right hand",
+   "item": "thrown (knife)",
+   "gender": "woman"
+  },
+  {
+   "id": "F7",
+   "type": "Western Kingdom",
+   "arch": "Witch",
+   "rank": "elite",
+   "name": "Royal cabinet pomanderer",
+   "gear": "a gold pomander, a pierced gold ball of poisoned perfume, on a long chain held up in her right hand",
+   "item": "focus (pomander) · casts from the gold ball",
+   "gender": "woman"
+  },
+  {
+   "id": "F8",
+   "type": "Orc Horde",
+   "arch": "Sniper",
+   "rank": "elite",
+   "name": "Hook-arrow archer of Rail Camp",
+   "gear": "a big recurve war-bow of black horn and iron as tall as she is, and a quiver of hook-headed arrows at her hip",
+   "item": "launcher (bow)",
+   "gender": "woman"
+  },
+  {
+   "id": "F9",
+   "type": "Orc Horde",
+   "arch": "Frontline Mage",
+   "rank": "elite",
+   "name": "Barb-spear raider of Slag Choir",
+   "gear": "a long iron spear with a cruel barbed head, held in his right hand",
+   "item": "haft: the barbed head glows",
+   "gender": "man"
+  },
+  {
+   "id": "F10",
+   "type": "Ghosts",
+   "arch": "Rogue",
+   "rank": "elite",
+   "name": "Hooded flicker-shade of Last Watch",
+   "gear": "two long thin bodkin daggers, one in each hand",
+   "item": "blade ×2",
+   "gender": "none"
+  },
+  {
+   "id": "F11",
+   "type": "Ghosts",
+   "arch": "Area Damage Wizard",
+   "rank": "elite",
+   "name": "Wailing shade of Cold Knell",
+   "gear": "its own screaming mouth",
+   "item": "natural (maw) · casts from the mouth",
+   "gender": "none"
+  },
+  {
+   "id": "F12",
+   "type": "Cultists",
+   "arch": "Guardian",
+   "rank": "elite",
+   "name": "Shut-eye shield-bearer of Second Seal",
+   "gear": "a tall almond-shaped shield of black iron shaped as a closed eye, its gilded lid riveted shut, on his left arm, and a short iron cudgel in his right hand",
+   "item": "shield + haft",
+   "gender": "man"
+  },
+  {
+   "id": "F13",
+   "type": "Cultists",
+   "arch": "Alchemist",
+   "rank": "elite",
+   "name": "Korean ichor-bearer of Covered Eye",
+   "gear": "glass flasks of black ichor sealed with wax sigils, one in her throwing hand",
+   "item": "thrown (flask)",
+   "gender": "woman"
+  },
+  {
+   "id": "F14",
+   "type": "Cultists",
+   "arch": "Paladin",
+   "rank": "elite",
+   "name": "Wolfkin eye-shield knight of Votive Circle",
+   "gear": "a black kite shield bearing a gold eye and a heavy flanged mace",
+   "item": "shield + haft",
+   "gender": "man"
+  },
+  {
+   "id": "F15",
+   "type": "Demons",
+   "arch": "Shooter",
+   "rank": "elite",
+   "name": "Spine fiend of Spine Flight",
+   "gear": "the long barbed spines on its tail, flicked out in volleys",
+   "item": "natural (tail) · launches spines",
+   "gender": "none"
+  },
+  {
+   "id": "F16",
+   "type": "Demons",
+   "arch": "Support Mage",
+   "rank": "elite",
+   "name": "Korean gong warlock of Ash Choir",
+   "gear": "a round brass gong hung on a short black pole, struck with an iron hammer",
+   "item": "focus (gong) · casts from the gong",
+   "gender": "man"
+  },
+  {
+   "id": "F17",
+   "type": "Dragon Throne",
+   "arch": "Balanced Fighter",
+   "rank": "elite",
+   "name": "Khopesh warden of Nine Vaults",
+   "gear": "a curved bronze khopesh with a gold-wound grip in his right hand",
+   "item": "blade",
+   "gender": "man"
+  },
+  {
+   "id": "F18",
+   "type": "Dragon Throne",
+   "arch": "Single Target Wizard",
+   "rank": "elite",
+   "name": "Ember-rod priest of Assay Court",
+   "gear": "a long bronze rod tipped with a gold dragon's claw gripping a red ember-stone, pointed in his right hand",
+   "item": "focus (rod) · casts from the ember-stone",
+   "gender": "man"
+  },
+  {
+   "id": "F19",
+   "type": "Catfolk Bazaar",
+   "arch": "Heavyweight",
+   "rank": "elite",
+   "name": "Weight-maul debt collector of Copper Gate",
+   "gear": "a huge two-handed maul whose head is a brass-bound iron market weight stamped with a gold key",
+   "item": "haft: the weight head",
+   "gender": "man"
+  },
+  {
+   "id": "F20",
+   "type": "Catfolk Bazaar",
+   "arch": "Hexer",
+   "rank": "elite",
+   "name": "Card-reader hexer of Counting House",
+   "gear": "a fan of painted fortune cards held up in her right hand",
+   "item": "focus (cards) · casts from the turned card",
+   "gender": "woman"
+  },
+  {
+   "id": "F21",
+   "type": "Catfolk Bazaar",
+   "arch": "Animal Master",
+   "rank": "elite",
+   "name": "Cheetah-leash courtesan of Locked Arcade",
+   "gear": "a short gold-headed spear in her right hand; at her side a hunting cheetah in a jewelled collar on a gold chain, its shoulder at her hip",
+   "item": "companion (cheetah) + point",
+   "gender": "woman"
+  },
+  {
+   "id": "F22",
+   "type": "Devils",
+   "arch": "Thrower",
+   "rank": "elite",
+   "name": "Coin imp of Seizure Office",
+   "gear": "a fat purse of sharpened gold coins at its hip, one coin held up in its claws to throw",
+   "item": "thrown (coin)",
+   "gender": "none"
+  },
+  {
+   "id": "F23",
+   "type": "Devils",
+   "arch": "Witch",
+   "rank": "elite",
+   "name": "Roman bound hedge-witch of Writ Choir",
+   "gear": "a small hand mirror in a gold frame, held up in her left hand",
+   "item": "focus (hand mirror) · casts from the glass",
+   "gender": "woman"
+  },
+  {
+   "id": "F24",
+   "type": "Wolfkin Tribes",
+   "arch": "Sniper",
+   "rank": "elite",
+   "name": "Ridge tracker of Winter Trail",
+   "gear": "a tall bow of dark ash with antler tips, a hide quiver of grey-fletched arrows at his hip",
+   "item": "launcher (bow)",
+   "gender": "man"
+  },
+  {
+   "id": "F25",
+   "type": "Wolfkin Tribes",
+   "arch": "Frontline Mage",
+   "rank": "elite",
+   "name": "Moon-claw berserker of Antler Lodge",
+   "gear": "his own long black claws, both hands open",
+   "item": "natural (claws ×2) · the claws glow moonlight",
+   "gender": "man"
+  },
+  {
+   "id": "F26",
+   "type": "Greenskins",
+   "arch": "Rogue",
+   "rank": "elite",
+   "name": "Goblin cutter of Scrap Gate",
+   "gear": "two notched knives with bone grips, one in each hand",
+   "item": "blade ×2",
+   "gender": "man"
+  },
+  {
+   "id": "F27",
+   "type": "Greenskins",
+   "arch": "Area Damage Wizard",
+   "rank": "elite",
+   "name": "Goblin storm-caller of Crooked Hearth",
+   "gear": "a totem staff topped by a copper rod and a bird skull",
+   "item": "focus (totem staff) · casts from the copper rod",
+   "gender": "woman"
+  },
+  {
+   "id": "F28",
+   "type": "Mermen",
+   "arch": "Guardian",
+   "rank": "elite",
+   "name": "Shield-claw crab of Breakwater",
+   "gear": "its shield-flat great claw",
+   "item": "natural (claw) · the claw slams",
+   "gender": "none"
+  },
+  {
+   "id": "F29",
+   "type": "Mermen",
+   "arch": "Alchemist",
+   "rank": "elite",
+   "name": "Ink squid of Kelp Shoal",
+   "gear": "its own black ink sacs, thrown",
+   "item": "thrown (ink sac)",
+   "gender": "none"
+  },
+  {
+   "id": "F30",
+   "type": "Mermen",
+   "arch": "Paladin",
+   "rank": "elite",
+   "name": "Coral-shield sharkman of Pearl Court",
+   "gear": "a round shield of red coral on his left arm and a whalebone mace studded with shark teeth in his right hand",
+   "item": "shield + haft",
+   "gender": "man"
+  },
+  {
+   "id": "F31",
+   "type": "Northern Jarldom",
+   "arch": "Shooter",
+   "rank": "elite",
+   "name": "Horn-bow beast-warden of Skerry Watch",
+   "gear": "a short recurved bow of horn and sinew, a hip quiver of grey-fletched arrows",
+   "item": "launcher (bow)",
+   "gender": "man"
+  },
+  {
+   "id": "F32",
+   "type": "Northern Jarldom",
+   "arch": "Support Mage",
+   "rank": "elite",
+   "name": "Lur-horn skald of Hearth Guard",
+   "gear": "a tall curved bronze lur war-horn, held upright in both hands",
+   "item": "focus (horn) · casts from the lur's mouth",
+   "gender": "man"
+  },
+  {
+   "id": "F33",
+   "type": "Zombies",
+   "arch": "Balanced Fighter",
+   "rank": "elite",
+   "name": "Plague-town watchman of Raised Barricade",
+   "gear": "a short broad falchion in its right hand",
+   "item": "blade",
+   "gender": "none"
+  },
+  {
+   "id": "F34",
+   "type": "Zombies",
+   "arch": "Single Target Wizard",
+   "rank": "elite",
+   "name": "Marrow ghoul",
+   "gear": "a tall staff of pale grave-yew topped with a great pale fungus cap",
+   "item": "focus (staff) · casts from the fungus cap",
+   "gender": "none"
+  },
+  {
+   "id": "F35",
+   "type": "Gargoyles",
+   "arch": "Heavyweight",
+   "rank": "elite",
+   "name": "Millstone-fist gargoyle of Gate Course",
+   "gear": "its own two fists of solid stone",
+   "item": "unarmed: the stone fists",
+   "gender": "none"
+  },
+  {
+   "id": "F36",
+   "type": "Gargoyles",
+   "arch": "Hexer",
+   "rank": "elite",
+   "name": "Veiled idol of False Window",
+   "gear": "a shallow stone bowl held in both hands",
+   "item": "focus (bowl) · casts from the bowl",
+   "gender": "none"
+  },
+  {
+   "id": "F37",
+   "type": "Gargoyles",
+   "arch": "Animal Master",
+   "rank": "elite",
+   "name": "Gargoyle roost-mistress of Burial Porch",
+   "gear": "a short bronze goad in her right hand; at her side a stone griffin the size of a big cat, its stone wings half open",
+   "item": "companion (stone griffin) + point (goad)",
+   "gender": "woman"
+  },
+  {
+   "id": "F38",
+   "type": "Plants",
+   "arch": "Thrower",
+   "rank": "elite",
+   "name": "Burr-hurler of Thorn Hedge",
+   "gear": "a spiked chestnut burr the size of a skull raised in his right hand, a net of more at his hip",
+   "item": "thrown (burr)",
+   "gender": "man"
+  },
+  {
+   "id": "F39",
+   "type": "Plants",
+   "arch": "Witch",
+   "rank": "elite",
+   "name": "Nightshade dryad of Graft Grove",
+   "gear": "a sprig of nightshade flowers and berries held up in her right hand",
+   "item": "focus (sprig) · casts from the berries",
+   "gender": "woman"
+  },
+  {
+   "id": "F40",
+   "type": "Dragons",
+   "arch": "Sniper",
+   "rank": "elite",
+   "name": "Kobold dragon-gunner of Cliff Brood",
+   "gear": "a long bronze gun whose barrel is cast as a dragon's neck, its muzzle a dragon's open jaws, held braced in both hands",
+   "item": "launcher (long gun) · fires from the dragon-jaw muzzle",
+   "gender": "man"
+  },
+  {
+   "id": "F41",
+   "type": "Dragons",
+   "arch": "Frontline Mage",
+   "rank": "elite",
+   "name": "Dragonkin fang-blade of Obsidian Ring",
+   "gear": "a heavy curved sword whose blade is a single huge dragon fang set in a bronze hilt",
+   "item": "blade: the fang blade glows",
+   "gender": "man"
+  },
+  {
+   "id": "F42",
+   "type": "Southern Isles",
+   "arch": "Rogue",
+   "rank": "elite",
+   "name": "Twin-cutlass corsair of Sun Quay",
+   "gear": "two short curved cutlasses, one in each hand",
+   "item": "blade ×2",
+   "gender": "woman"
+  },
+  {
+   "id": "F43",
+   "type": "Southern Isles",
+   "arch": "Area Damage Wizard",
+   "rank": "elite",
+   "name": "Rain-stick caller of Storm Deck",
+   "gear": "a long rain-stick of carved bamboo as tall as he is, held upright in both hands",
+   "item": "focus (rain-stick) · casts from the stick's end",
+   "gender": "man"
+  },
+  {
+   "id": "F44",
+   "type": "Skeletons",
+   "arch": "Guardian",
+   "rank": "elite",
+   "name": "Legion shield skeleton of Ossuary Gate",
+   "gear": "a tall curved oblong bronze shield green with verdigris, and a short broad stabbing sword",
+   "item": "shield + blade",
+   "gender": "none"
+  },
+  {
+   "id": "F45",
+   "type": "Skeletons",
+   "arch": "Alchemist",
+   "rank": "elite",
+   "name": "Grave-brine embalmer",
+   "gear": "a bandolier of sealed black clay vessels, one raised in its right hand to throw, and a great brass censer-bomb hung at its belt",
+   "item": "thrown (bomb)",
+   "gender": "none"
+  },
+  {
+   "id": "F46",
+   "type": "Skeletons",
+   "arch": "Paladin",
+   "rank": "elite",
+   "name": "Death-knight skeleton of Crypt Procession",
+   "gear": "a black kite shield bearing a white skull and a heavy flanged mace",
+   "item": "shield + haft",
+   "gender": "none"
+  },
+  {
+   "id": "F47",
+   "type": "Eldritch",
+   "arch": "Shooter",
+   "rank": "elite",
+   "name": "Tooth-arrow deep one of Drowned Fleet",
+   "gear": "a short double-curved bow of whalebone and a hip quiver of arrows tipped with anglerfish teeth",
+   "item": "launcher (bow)",
+   "gender": "woman"
+  },
+  {
+   "id": "F48",
+   "type": "Eldritch",
+   "arch": "Support Mage",
+   "rank": "elite",
+   "name": "Trench-shell herald",
+   "gear": "a tall staff of white coral hung with chimes of shell and pearl",
+   "item": "focus (staff) · casts from the chimes",
+   "gender": "woman"
+  },
+  {
+   "id": "F49",
+   "type": "Vampires",
+   "arch": "Balanced Fighter",
+   "rank": "elite",
+   "name": "Catkin bitten maid-at-arms of Crimson Household",
+   "gear": "a slim curved sabre",
+   "item": "blade",
+   "gender": "woman"
+  },
+  {
+   "id": "F50",
+   "type": "Vampires",
+   "arch": "Single Target Wizard",
+   "rank": "elite",
+   "name": "Ruby-wand vampire of Red Chamber",
+   "gear": "a slim wand of black bone capped with a large ruby",
+   "item": "focus (wand) · casts from the ruby",
+   "gender": "man"
+  },
+  {
+   "id": "F51",
+   "type": "Inquisitors",
+   "arch": "Heavyweight",
+   "rank": "elite",
+   "name": "Iron-chapter headsman",
+   "gear": "a great executioner's axe with a broad crescent blade as long as his forearm on a haft as tall as his chest, held in both hands",
+   "item": "haft: the axe head",
+   "gender": "man"
+  },
+  {
+   "id": "F52",
+   "type": "Inquisitors",
+   "arch": "Hexer",
+   "rank": "elite",
+   "name": "Penitent chanter of Ash Tribunal",
+   "gear": "a prayer book held open in both hands",
+   "item": "focus (book) · casts from the book",
+   "gender": "man"
+  },
+  {
+   "id": "F53",
+   "type": "Inquisitors",
+   "arch": "Animal Master",
+   "rank": "elite",
+   "name": "Leopard warden of Sealed Choir",
+   "gear": "a short spear in his right hand; at his side a white snow leopard on a gold chain leash",
+   "item": "companion (snow leopard) + point",
+   "gender": "man"
+  },
+  {
+   "id": "F54",
+   "type": "Eastern Empire",
+   "arch": "Thrower",
+   "rank": "elite",
+   "name": "Palace star-thrower",
+   "gear": "a bandolier of iron throwing stars across his chest, one star raised between two fingers of his right hand",
+   "item": "thrown (throwing star)",
+   "gender": "man"
+  },
+  {
+   "id": "F55",
+   "type": "Eastern Empire",
+   "arch": "Witch",
+   "rank": "elite",
+   "name": "Fox-mask court lady of Gong Court",
+   "gear": "a white lacquered fox mask held up before her face in her left hand, a red cord trailing from it in her right",
+   "item": "focus (fox mask) · casts from the mask's eyes",
+   "gender": "woman"
+  },
+  {
+   "id": "F56",
+   "type": "Ensorcelled thralls",
+   "arch": "Sniper",
+   "rank": "elite",
+   "name": "Wolfkin cuffed arbalest of Puppet Line",
+   "gear": "a heavy arbalest, its windlass chained to her left wrist cuff",
+   "item": "launcher (crossbow)",
+   "gender": "woman"
+  },
+  {
+   "id": "F57",
+   "type": "Ensorcelled thralls",
+   "arch": "Frontline Mage",
+   "rank": "elite",
+   "name": "Orc chain-fist thrall of Mesmer's Court",
+   "gear": "a long iron chain from his broken cuffs wound round his right fist and forearm",
+   "item": "fist: the wound chain glows",
+   "gender": "man"
+  },
+  {
+   "id": "F58",
+   "type": "Elven Woods",
+   "arch": "Rogue",
+   "rank": "elite",
+   "name": "Leaf-blade dancer of Heartroot",
+   "gear": "two short swords with leaf-shaped silver blades, one in each hand",
+   "item": "blade ×2",
+   "gender": "woman"
+  },
+  {
+   "id": "F59",
+   "type": "Elven Woods",
+   "arch": "Area Damage Wizard",
+   "rank": "elite",
+   "name": "Storm-leaf druid of Fen Circle",
+   "gear": "a tall staff of living white wood crowned with a cluster of silver leaves",
+   "item": "focus (staff) · casts from the leaf crown",
+   "gender": "man"
+  },
+  {
+   "id": "F60",
+   "type": "Spirits",
+   "arch": "Guardian",
+   "rank": "elite",
+   "name": "Ancestor shield-warden of Boundary Stone",
+   "gear": "a great round shield of carved oak bossed with bronze, and a short bronze sword",
+   "item": "shield + blade",
+   "gender": "man"
+  },
+  {
+   "id": "F61",
+   "type": "Spirits",
+   "arch": "Alchemist",
+   "rank": "elite",
+   "name": "Sap-crock ancestor",
+   "gear": "a belt of amber globes full of sticky resin, one raised to throw",
+   "item": "thrown (globe)",
+   "gender": "man"
+  },
+  {
+   "id": "F62",
+   "type": "Spirits",
+   "arch": "Paladin",
+   "rank": "elite",
+   "name": "Ancestor oath-guard of Ancestor Ring",
+   "gear": "a tall shield of white birch bark stretched on a bent-wood frame and painted with the clan spiral on his left arm, and a bronze war axe with a jade-inlaid head in his right hand",
+   "item": "shield + haft",
+   "gender": "man"
+  },
+  {
+   "id": "F63",
+   "type": "Golems",
+   "arch": "Shooter",
+   "rank": "elite",
+   "name": "Clay slinger of Throwing Court",
+   "gear": "a leather hand sling in its right hand and a pouch of fired clay pellets at its hip",
+   "item": "launcher (sling)",
+   "gender": "none"
+  },
+  {
+   "id": "F64",
+   "type": "Golems",
+   "arch": "Support Mage",
+   "rank": "elite",
+   "name": "Drum-belly golem of Seal Chamber",
+   "gear": "its own hollow drum-belly and its two clay fists",
+   "item": "focus (drum-belly) · casts from the drumhead",
+   "gender": "none"
+  },
+  {
+   "id": "F65",
+   "type": "Constructs",
+   "arch": "Balanced Fighter",
+   "rank": "elite",
+   "name": "Hollow man-at-arms of Lockworks",
+   "gear": "a plain steel arming sword in its right hand",
+   "item": "blade",
+   "gender": "none"
+  },
+  {
+   "id": "F66",
+   "type": "Constructs",
+   "arch": "Single Target Wizard",
+   "rank": "elite",
+   "name": "Lens-eye walker of Lens Hall",
+   "gear": "its great focusing lens",
+   "item": "focus (lens) · casts from the lens's centre",
+   "gender": "none"
+  },
+  {
+   "id": "F67",
+   "type": "Celestials",
+   "arch": "Heavyweight",
+   "rank": "elite",
+   "name": "Winged bull of the host of Meridian Guard",
+   "gear": "its own gold-capped horns and its great hooves",
+   "item": "natural (horns) · the horns strike",
+   "gender": "none"
+  },
+  {
+   "id": "F68",
+   "type": "Celestials",
+   "arch": "Hexer",
+   "rank": "elite",
+   "name": "Lesser throne of Dawn Court",
+   "gear": "its own great eye",
+   "item": "natural (eye) · casts from the eye",
+   "gender": "none"
+  },
+  {
+   "id": "F69",
+   "type": "Celestials",
+   "arch": "Animal Master",
+   "rank": "elite",
+   "name": "Nordic eagle-keeper anointed of Antiphon Host",
+   "gear": "a short silver spear in his right hand; a great white eagle perched on his gloved left arm",
+   "item": "companion (white eagle) + point (spear)",
+   "gender": "man"
+  },
+  {
+   "id": "F70",
+   "type": "Bandits",
+   "arch": "Thrower",
+   "rank": "elite",
+   "name": "Bandit hatchet-thrower of Shale Ridge",
+   "gear": "four small throwing hatchets in belt loops, one raised in her right hand",
+   "item": "thrown (hatchet)",
+   "gender": "woman"
+  },
+  {
+   "id": "F71",
+   "type": "Bandits",
+   "arch": "Witch",
+   "rank": "elite",
+   "name": "Outcast poppet-witch of Stolen Toll",
+   "gear": "a nail-pierced cloth doll in her left hand and a long iron nail in her right",
+   "item": "focus (doll) · casts from the doll",
+   "gender": "woman"
+  },
+  {
+   "id": "F72",
+   "type": "Slavers",
+   "arch": "Sniper",
+   "rank": "elite",
+   "name": "Harpoon-bow taker of Chain Yard",
+   "gear": "a long heavy crossbow firing a barbed iron bolt that trails a rope line from a reel",
+   "item": "launcher (crossbow)",
+   "gender": "man"
+  },
+  {
+   "id": "F73",
+   "type": "Slavers",
+   "arch": "Frontline Mage",
+   "rank": "elite",
+   "name": "Pit-brawler thrall of Lockhouse",
+   "gear": "heavy iron cestus gauntlets on both fists, studded with iron rings",
+   "item": "natural (fists) · the gauntlets glow amber",
+   "gender": "woman"
+  },
+  {
+   "id": "F74",
+   "type": "Soldiers",
+   "arch": "Rogue",
+   "rank": "elite",
+   "name": "Army skirmisher of Iron Company",
+   "gear": "two short broad-bladed swords, one in each hand",
+   "item": "blade ×2",
+   "gender": "man"
+  },
+  {
+   "id": "F75",
+   "type": "Soldiers",
+   "arch": "Area Damage Wizard",
+   "rank": "elite",
+   "name": "Battery mage of Signal Office",
+   "gear": "a tall iron-shod staff topped by a steel cage holding a pale blue crystal",
+   "item": "focus (staff) · casts from the crystal",
+   "gender": "man"
+  },
+  {
+   "id": "F76",
+   "type": "Tribesmen",
+   "arch": "Guardian",
+   "rank": "elite",
+   "name": "Islander shell-shield of Shell Lodge",
+   "gear": "a huge sea-turtle shell worn as a shield on his left arm and a short club studded with shark teeth",
+   "item": "shield + haft",
+   "gender": "man"
+  },
+  {
+   "id": "F77",
+   "type": "Tribesmen",
+   "arch": "Alchemist",
+   "rank": "elite",
+   "name": "Wolfkin venom-gourd thrower of Red Hide Camp",
+   "gear": "a net bag of round gourd bombs sealed with black wax, one gourd in her throwing hand",
+   "item": "thrown (gourd bomb)",
+   "gender": "woman"
+  },
+  {
+   "id": "F78",
+   "type": "Tribesmen",
+   "arch": "Paladin",
+   "rank": "elite",
+   "name": "Catkin hide-shield guard of Rattle Camp",
+   "gear": "a tall oval shield of painted buffalo hide and a stone-headed axe",
+   "item": "shield + haft",
+   "gender": "woman"
+  },
+  {
+   "id": "F79",
+   "type": "Beasts",
+   "arch": "Shooter",
+   "rank": "elite",
+   "name": "Quillback of High Ridge",
+   "gear": "its own quills, shot off its back in quick volleys",
+   "item": "natural (quills) · loosed from the back",
+   "gender": "none"
+  },
+  {
+   "id": "F80",
+   "type": "Beasts",
+   "arch": "Support Mage",
+   "rank": "elite",
+   "name": "Bugling elk of Deep Wood",
+   "gear": "its bugle call and its antlers",
+   "item": "natural (throat) · casts from the open mouth",
+   "gender": "none"
+  }
+ ],
+ "mercs": [
+  {
+   "id": "M1",
+   "table": "catkin-man",
+   "group": "dual-wield",
+   "name": "Catkin twin-machete jungle raider",
+   "kit": "a pair of broad, heavy-tipped steel machetes with green cord grips"
+  },
+  {
+   "id": "M2",
+   "table": "catkin-man",
+   "group": "polearm",
+   "name": "Catkin war-scythe farmhand",
+   "kit": "a long war scythe, its curved farm blade reforged to stand straight up from a worn wooden shaft, with rust cloth bound around the grip"
+  },
+  {
+   "id": "M3",
+   "table": "catkin-woman",
+   "group": "crossbow",
+   "name": "Catkin windlass-crossbow courier",
+   "kit": "a windlass crossbow with a cranked winding handle and a walnut stock, an overfull bolt case, a broad leather letter bag with plain red wax-sealed letters"
+  },
+  {
+   "id": "M4",
+   "table": "catkin-woman",
+   "group": "melee-natural-or-beast",
+   "name": "Catkin claw berserker",
+   "kit": "her own long black claws and sharp fangs, no other weapon"
+  },
+  {
+   "id": "M5",
+   "table": "dragonkin-man",
+   "group": "animal-companion",
+   "name": "Dragonkin hyena bounty hunter",
+   "kit": "a spotted grey hyena in a spiked iron collar, a coil of capture rope and iron shackles on his belt"
+  },
+  {
+   "id": "M6",
+   "table": "dragonkin-man",
+   "group": "holy",
+   "name": "Dragonkin warm-light healer",
+   "kit": "a warm, round healing glow between his open palms, a small cloth pouch of clean linen at the cord"
+  },
+  {
+   "id": "M7",
+   "table": "dragonkin-man",
+   "group": "two-handed-heavy",
+   "name": "Dragonkin stone-axe warlord",
+   "kit": "a huge double-headed axe with two chipped grey stone blades lashed with hide cord to a thick wooden haft"
+  },
+  {
+   "id": "M8",
+   "table": "dragonkin-woman",
+   "group": "fire",
+   "name": "Dragonkin pink-flame show-off",
+   "kit": "a sparkling shower of bright pink fire"
+  },
+  {
+   "id": "M9",
+   "table": "dragonkin-woman",
+   "group": "throwing",
+   "name": "Dragonkin steel-ring healer",
+   "kit": "a set of flat steel throwing rings with sharpened outer edges and henna-red cord grips, spares hung from her belt"
+  },
+  {
+   "id": "M10",
+   "table": "easterner-man",
+   "group": "elemental",
+   "name": "Korean magma-and-ice challenger",
+   "kit": "a dripping ball of molten magma and a jagged block of blue ice, one for each gloved hand"
+  },
+  {
+   "id": "M11",
+   "table": "easterner-man",
+   "group": "single-weapon",
+   "name": "Chinese one-eyed broadsword sellsword",
+   "kit": "a heavy single-edged Chinese broadsword with a wide curved blade, an iron ring pommel and a purple-wrapped grip, a fat coin pouch on the belt"
+  },
+  {
+   "id": "M12",
+   "table": "easterner-woman",
+   "group": "dark",
+   "name": "Korean night-jewel curse caster",
+   "kit": "a set of large faceted jewels made of solid shadow, set in gold rings and a long loose chain, each with a hot violet curse-light inside"
+  },
+  {
+   "id": "M13",
+   "table": "easterner-woman",
+   "group": "melee-unorthodox",
+   "name": "Korean iron-abacus paymistress",
+   "kit": "a heavy iron abacus as long as her forearm, with a thick riveted frame, steel rods and dark iron beads"
+  },
+  {
+   "id": "M14",
+   "table": "elf-man",
+   "group": "bow",
+   "name": "Elf deer poacher",
+   "kit": "a black recurve bow and a slim hip quiver of red-fletched arrows"
+  },
+  {
+   "id": "M15",
+   "table": "elf-man",
+   "group": "lightning",
+   "name": "Elf lightning clockmaker",
+   "kit": "a compact hand-cranked engine of copper coils and a spinning glass globe full of lightning, with a folding wooden stool-pack to carry it"
+  },
+  {
+   "id": "M16",
+   "table": "elf-man",
+   "group": "weapon-and-shield",
+   "name": "Elf shield-line captain",
+   "kit": "a broadsword with a long spear-like tip and a copper-rimmed kite shield painted sun red"
+  },
+  {
+   "id": "M17",
+   "table": "elf-woman",
+   "group": "frost",
+   "name": "Elf ice queen",
+   "kit": "a slender sceptre of clear blue ice, as long as her forearm, with a faceted amethyst crystal at its head and cold mist curling off it"
+  },
+  {
+   "id": "M18",
+   "table": "elf-woman",
+   "group": "two-handed-graceful",
+   "name": "Elf zweihander fencer",
+   "kit": "a tall zweihander with a waved-edge steel blade, two small parrying lugs, a wide ring-ended crossguard and a long grip wrapped in straw-yellow leather"
+  },
+  {
+   "id": "M19",
+   "table": "northerner-man",
+   "group": "faith",
+   "name": "Slavic snow hermit",
+   "kit": "a bright orange votive flame burning in a small open clay bowl"
+  },
+  {
+   "id": "M20",
+   "table": "northerner-man",
+   "group": "spirit-nature",
+   "name": "Slavic thistle druid",
+   "kit": "a thistle spirit of long thorned green vines with glowing purple flower heads, and a small pouch of thistle seeds"
+  },
+  {
+   "id": "M21",
+   "table": "northerner-woman",
+   "group": "dual-wield",
+   "name": "Nordic seax-and-hatchet survivor",
+   "kit": "a broad single-edged seax with a bone grip and a short iron hatchet with a cord-wrapped haft"
+  },
+  {
+   "id": "M22",
+   "table": "northerner-woman",
+   "group": "ranged-unorthodox",
+   "name": "Nordic tundra dart hunter",
+   "kit": "a carved bone dart-thrower with a hooked end, and a seal-hide quiver of long feathered darts"
+  },
+  {
+   "id": "M23",
+   "table": "orc-man",
+   "group": "crossbow",
+   "name": "Orc grapple-crossbow burglar",
+   "kit": "a compact crossbow loaded with an iron three-pronged grappling bolt, its straw-coloured rope wound on a wooden reel under the stock, a spare rope coil at the belt"
+  },
+  {
+   "id": "M24",
+   "table": "orc-man",
+   "group": "melee-natural-or-beast",
+   "name": "Orc black-wolf war veteran",
+   "kit": "bare fists"
+  },
+  {
+   "id": "M25",
+   "table": "orc-woman",
+   "group": "animal-companion",
+   "name": "Orc boar swineherd",
+   "kit": "a bold, bristly brown boar with big curved tusks and a blue cloth collar, a feed pouch of acorns at her belt"
+  },
+  {
+   "id": "M26",
+   "table": "orc-woman",
+   "group": "holy",
+   "name": "Orc paladin princess",
+   "kit": "a curved cavalry sabre with a gilded basket hilt, its blade shining with warm golden sunlight, in a white scabbard with gold fittings"
+  },
+  {
+   "id": "M27",
+   "table": "orc-woman",
+   "group": "unarmed",
+   "name": "Orc champion show wrestler",
+   "kit": "bare hands, a broad gold-plated champion's belt with a plain star boss, and gold-studded leather wrist bands"
+  },
+  {
+   "id": "M28",
+   "table": "southerner-man",
+   "group": "fire",
+   "name": "Mediterranean hearth-fire knight",
+   "kit": "a broad round bronze shield wreathed in slow rolling hearth fire"
+  },
+  {
+   "id": "M29",
+   "table": "southerner-man",
+   "group": "throwing",
+   "name": "Tribal barbed-spear fisherman",
+   "kit": "a bundle of long barbed fishing spears bound with blue cord"
+  },
+  {
+   "id": "M30",
+   "table": "southerner-woman",
+   "group": "elemental",
+   "name": "Island tide priestess healer",
+   "kit": "a pale spiral conch and a driftwood staff with soft sea water and sea wind curling around it"
+  },
+  {
+   "id": "M31",
+   "table": "southerner-woman",
+   "group": "single-weapon",
+   "name": "Tribal leaf-blade veteran",
+   "kit": "a broad leaf-shaped iron short sword with a hide-wrapped grip"
+  },
+  {
+   "id": "M32",
+   "table": "westerner-man",
+   "group": "draconic",
+   "name": "Roman dragon-god judge",
+   "kit": "bronze-coloured dragon fire and a pair of spectral bronze dragon wings"
+  },
+  {
+   "id": "M33",
+   "table": "westerner-man",
+   "group": "melee-unorthodox",
+   "name": "European anchor-chain raider",
+   "kit": "a long, heavy, rust-brown ship's anchor-chain with thick links and a solid iron ball at its end"
+  },
+  {
+   "id": "M34",
+   "table": "westerner-woman",
+   "group": "bow",
+   "name": "European triple-arrow archer",
+   "kit": "a short, strongly curved wooden bow with three arrows on its string, and a wide striped back quiver"
+  },
+  {
+   "id": "M35",
+   "table": "westerner-woman",
+   "group": "lightning",
+   "name": "Roman storm-wall guard",
+   "kit": "a shoulder-high storm javelin with a dark ash shaft and a broad copper head, pale lightning running along the metal"
+  },
+  {
+   "id": "M36",
+   "table": "westerner-woman",
+   "group": "weapon-and-shield",
+   "name": "European mirror-shield countess",
+   "kit": "a gold flanged mace set with rose jewels and a mirror-polished heater shield with a gold rim"
+  },
+  {
+   "id": "M37",
+   "table": "wolfkin-man",
+   "group": "frost",
+   "name": "Wolfkin frost duke",
+   "kit": "a slender cavalry sabre with a silver hilt and a clear blade of frost-forged ice, trailing cold mist"
+  },
+  {
+   "id": "M38",
+   "table": "wolfkin-man",
+   "group": "two-handed-graceful",
+   "name": "Wolfkin zweihander fencing rival",
+   "kit": "a zweihander with a wavy flame-shaped blade, a long violet leather grip and wide curled crossguards"
+  },
+  {
+   "id": "M39",
+   "table": "wolfkin-woman",
+   "group": "faith",
+   "name": "Wolfkin pilgrim guide",
+   "kit": "a shoulder-high wooden pilgrim staff with a brass relic lantern hung from its head, a small carved relic and a soft beeswax flame inside"
+  },
+  {
+   "id": "M40",
+   "table": "wolfkin-woman",
+   "group": "spirit-nature",
+   "name": "Wolfkin newt-spirit pond scholar",
+   "kit": "a cat-sized, glowing orange newt spirit with a frilled crest, a long-handled pond net, and a round glass flask of living pond water"
+  }
+ ]
+}
