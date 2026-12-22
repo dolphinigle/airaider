@@ -461,18 +461,28 @@ The four face lines are written with the poses, after the character table, from 
 
 - **Finish** follows [Shaded Mini G and the shared Idle B instruction](art.md#prompt-lines) (pts 1797, 1802, 1923, E-0586, E-0608). Keep the sheet opaque on flat magenta with a bold near-black outline around every figure. Keep magenta off the character and put the Background line last (D-1245).
 - **No drawn effects:** attacks are the pose and the weapon alone; the game adds effects (`NO_FX`; D-1245).
-- **14 frames:** idle A, idle B (visible breath, pt 1805), leisure, rest, **talk** | **angry**, **surprised**, **celebrate**, work A, work B | walk A (mid-stride), walk B (passing), wind-up, attack (the wide cell) (D-0565). Point 2043: talk replaces rest B (mid-sentence, one open hand held out, mouth open, in this person's own way) and angry replaces serious (anger that reads at a glance, in their own way); Point 2045: surprised replaces hurt (a startled recoil, eyes wide, that also reads as being hit in battle; it keeps the torn clothes) and victory is called celebrate (joy, not only a won fight). Lines below that say "rest A and B", "serious", "hurt" or "victory" are older. The live v5 redraw still draws the old two.
+- **14 frames, for v6 (points 2043, 2045):** idle A, idle B (visible breath, pt 1805), leisure, rest, **talk** | **angry**, **surprised**, **celebrate**, work A, work B | walk A (mid-stride), walk B (passing), wind-up, attack (the wide cell). What changed from D-0565's fourteen:
+
+  | v5 | v6 | What it shows |
+  |---|---|---|
+  | rest A, rest B | **rest** (one frame) | sits or lies propped; also the ill, the wounded, the worn out and the low |
+  | (none) | **talk** | mid-sentence, one open hand held out, mouth open, in this person's own way; switching with idle A makes them speak |
+  | serious | **angry** | anger that reads at a glance, in their own way |
+  | hurt | **surprised** | a startled recoil, eyes wide; in battle it is the frame for being hit, so it must read as that too; torn clothes |
+  | victory | **celebrate** | joy of any kind, not only a won fight |
+
+- **v5 stays as it is** (the designer: "the sprite is for v6 only"): its sheets, prompts and frame names keep rest A and B, serious, hurt and victory. The faces do not change in either (neutral, happy, serious, shocked).
 - **Pose rules:** [E-0206 pose-writer-rules.md](../../experiments/E-0206-sprite-art-style-test-animatable-sprites-walk-frames-work-on/pose-writer-rules.md), read in full before writing or judging a pose. The core:
   - every pose fits its one narrow cell, weapon and companion included; only the attack spans two cells, reaching right (D-0569);
   - long weapons upright, planted or slung; level only in the attack (D-0569);
   - rest, work, leisure compact; no lying flat ("sleeping with one arm above one leg folded is doable", D-0568);
   - side-on facing right; feet named in every pose; raised hands at head height or below in narrow cells; carried items touch the body (E-0206);
   - solo: no second person, ghost or "the foe" (write "to the right"; E-0206);
-  - serious and leisure are held, never alternated, and differ per unit, not everyone arms crossed (D-0566, D-0567);
+  - rest, angry and leisure are held, never alternated, and differ per unit, not everyone arms crossed (D-0566, D-0567);
   - work A and B: the same work and tool at the two ends of its motion, clearly moved (E-0213);
   - one small object at most in leisure and rest cells; the game places furniture. Work cells get the building's props: the in-game generator since D-1276 (the designer 2026-12-20, a hotfix: mid-job in the trade's building, its props at full size, e.g. an anvil or a water trough for smithing, a sand heap, a chopping stump or a large crate for athletics; each prop named in A and B, on the ground or held, inside the cell); the E-0564 table's `work` lines, "sitting on a table working", after the concept art (pt 1847);
-  - the same clothes in every frame; hurt adds damage: men's tops burst open bare-chested, women's rips stay off bust and hips; hurt is "sexy but SFW" (memory, D-0565);
-  - Rest, work and walk pairs differ in silhouette (D-1266). Idle B shows a breath with the head angle and gaze of Idle A (pt 1805).
+  - the same clothes in every frame, except surprised, which adds damage (pt 2045): men's tops burst open bare-chested, women's rips stay off bust and hips; it is "sexy but SFW" (memory, D-0565);
+  - Work and walk pairs differ in silhouette (D-1266; in v5 the rest pair too). Idle B shows a breath with the head angle and gaze of Idle A (pt 1805).
 - **Walk:** stock step and passing, or a written walk line (pt 1371).
 - **Combat thralls** do gladiator drills in their work cells (pt 1518).
 
@@ -573,7 +583,7 @@ The designer is revisiting every restriction (pt 1692: "we want to revisit ALL r
 | Wooden ankle block and rope round the body dropped (read as bondage) | pt 1081 |
 | Gagged dispositions drew no gag (now gags are allowed) | pt 1383 |
 | Never a beaten face, on mercs too (30 rows have a split lip or bruise) | pt 1674 |
-| Hurt: women's rips stay off bust and hips | memory |
+| Surprised (v5: hurt): women's rips stay off bust and hips | memory |
 | A ragged outfit about one row a table | D-0586 |
 | Companion at most tiger-sized | D-0586 |
 | Body hair on Northern men only | E-0206 |
