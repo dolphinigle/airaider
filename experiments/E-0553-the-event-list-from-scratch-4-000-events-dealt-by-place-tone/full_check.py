@@ -2,12 +2,12 @@
 python3 full_check.py NAME [PASSES] : NAME-raw.jsonl -> NAME.jsonl (and NAME-log.jsonl: what was mended and why)"""
 import json, re, sys, collections
 from concurrent.futures import ThreadPoolExecutor
-import pilot100 as P
+import guide, pilot100 as P
 from llm import ask, lines
 from full_deal import B
 from full import base, tale, told, VARY, D, SPRITES
 GOODS = {g['name'] for g in json.load(open('../../v5/src/engine/data/ledger.json'))['goods']} | {'gold'}
-KEYS = ('n', 'star', 'side', 'needs', 'title', 'text', 'effect', 'concept', 'sprites', 'mood')
+KEYS = ('n', 'star', 'size', 'side', 'needs', 'title', 'text', 'effect', 'concept', 'sprites', 'mood')
 def code(e, s, titles):
     if e['effect'] in ('none', None): e['effect'] = ''
     if s['kind'] == 'small': e['effect'] = e['side'] = ''
@@ -28,21 +28,47 @@ def code(e, s, titles):
     if e['title'].lower() in titles: o.append('this title is used already')
     for b in re.findall(r"\b[Oo]ur (?:new |own )?([A-Z][a-z]+(?: [A-Z][a-z]+)*)", x):
         if b not in B and b not in ('Farm', 'Roadside Inn') and not any(b in l for l in s['seed'].split('.')): o.append(f'we have no building called {b}')
+    if e['star'] < 4 and s['kind'] == 'drawn' and (m := re.search(r'\bfortune\b', x + e['effect'])): o.append(f'"a fortune" belongs to 4★ and 5★ only; this is {e["star"]}★')
     return o
+STARS = guide.text().split('#### What the stars mean')[1].split('\n#### ')[0]
+def sizes(E, W):
+    """Two readers who never see the star say how big each story is (point 2029): the middle of the three is the star; a given star the story is too small or too big for is a fault."""
+    E = [e for e in E if W[e['n']]['kind'] == 'drawn']
+    def one(i):
+        L = E[::-1] if i else E; q = 'These are events of a fantasy RPG about a mercenary company in a fort. What the stars mean:' + STARS + '\n\nGive every event below the star its story has earned, whatever it pays. Judge each on its own. One JSON line each and nothing else: {"n":1,"star":2}\n\n' + '\n'.join(f'{e["n"]}. {e["title"]}: {e["text"]}' for e in L)
+        return {r['n']: int(r['star']) for r in lines(ask('You are an honest judge. Answer only with JSON lines.', q, 'low', writes=False)[0])}
+    with ThreadPoolExecutor(2) as ex: a, b = ex.map(one, range(2))
+    return {e['n']: (a.get(e['n'], e['star']), b.get(e['n'], e['star'])) for e in E}
+def restar(E, W):
+    """sets the stars the writer chose; returns the faults of the given ones."""
+    F = {}
+    for n, (a, b) in sizes(E, W).items():
+        e = next(x for x in E if x['n'] == n); p = W[n].get('pick', 'any star'); m = sorted((a, b, e['star']))[1]; e['size'] = [a, b]
+        if p == 'any star':
+            if m != e['star']: print(f"   star {e['star']} -> {m} ({a}, {b}) {e['title']}"); e['star'] = m
+        elif p: 
+            if max(a, b) < 4: F[n] = f'the story is only the size of {max(a, b)}★; this seed wants something truly huge in the story itself'
+            else: e['star'] = max(4, m)
+        else:
+            e['star'] = W[n]['star']
+            if abs(m - e['star']) and (a - e['star']) * (b - e['star']) > 0 and abs(a + b - 2 * e['star']) > 2: F[n] = f'the star is given, {e["star"]}★, but the story is the size of {a}★; find a story of the given size'
+    return F
 def reads(E, W, old):
     def cards(i):
         q = ('You play a fantasy RPG for the first time. You run a mercenary company in a fort: mercs are its fighters and workers, thralls its captive workers (their Terror going up is good for you: they obey). An event card comes up: a title and a short text. A [news] card is only small news from the paper and never gives or costs anything. {A} and {B} stand for names. You know nothing else.\n\nFor each card: "clear" 1-5, is it plain on one reading what happened and why; "sense" 1-5, would such people do this for this reason; "fun" 1-5, are you glad you saw it; and "fault": "" or, under 20 words, whatever makes no sense, is not said, comes from nowhere, reads as a forced joke or a clever line, or does not lead to its effect. Be honest and strict. One JSON line for every card and nothing else: {"n":1,"clear":5,"sense":5,"fun":4,"fault":""}\n\n'
              + '\n'.join(f'{e["n"]}. ' + (f'[news: {W[e["n"]]["row"]}] ' if W[e['n']]['kind'] == 'small' else f'[comes up when: {e["needs"]}] ') + f'{e["title"]}: {e["text"]}' + (f' Effect: {e["effect"]}' if e['effect'] else '') for e in E[i::4]))
         return lines(ask('You are a player and an honest reader. Answer only with JSON lines.', q, 'low', writes=False)[0])
     def twins(_):
-        q = 'Events of one game: new ones (N) and older ones (O). List every pair, with at least one N, that a player would feel is the same story again: the same thing done for the same reason, or the same moment. Not just the same subject. One JSON line each and nothing else: {"a":"N1","b":"O4","why":"under 15 words"}\n\n' + '\n'.join([f'N{e["n"]}. {e["title"]}: {e["text"]}' for e in E] + [f'O{i}. {e["title"]}: {e["text"]}' for i, e in enumerate(old, 1)])
+        q = 'Events of one game: new ones (N) and older ones (O). List every pair, with at least one N, that is really the same story told again: the same thing done, for the same reason, with the same outcome. A loose likeness, the same subject or the same place is no fault; leave it out. One JSON line each and nothing else: {"a":"N1","b":"O4","why":"under 15 words"}\n\n' + '\n'.join([f'N{e["n"]}. {e["title"]}: {e["text"]}' for e in E] + [f'O{i}. {e["title"]}: {e["text"]}' for i, e in enumerate(old, 1)])
         return lines(ask('You are a careful editor. Answer only with JSON lines.', q, 'low', writes=False)[0])
     with ThreadPoolExecutor(5) as ex: t = ex.submit(twins, 0); R = {r['n']: r for p in ex.map(cards, range(4)) for r in p}; return R, t.result()
 def faults(E, W, old, titles):
-    R, T = reads(E, W, old); F = collections.defaultdict(list); ti = {f'N{e["n"]}': e['title'] for e in E} | {f'O{i}': e['title'] for i, e in enumerate(old, 1)}; C = collections.Counter(e['title'].lower() for e in E)
+    with ThreadPoolExecutor(2) as ex: z = ex.submit(restar, E, W); R, T = reads(E, W, old); Z = z.result()
+    F = collections.defaultdict(list); ti = {f'N{e["n"]}': e['title'] for e in E} | {f'O{i}': e['title'] for i, e in enumerate(old, 1)}; C = collections.Counter(e['title'].lower() for e in E)
     for e in E:
         F[e['n']] += code(e, W[e['n']], titles) + (['two cards here share this title'] if C[e['title'].lower()] > 1 else []); r = R.get(e['n'])
         if r and min(r['clear'], r['sense']) < 4: F[e['n']].append('a reader: ' + (r['fault'] or 'not plain, or not believable'))
+    for n, f in Z.items(): F[n].append(f)
     for t in T:
         a, b = str(t.get('a')), str(t.get('b')); 
         if a not in ti or b not in ti: continue

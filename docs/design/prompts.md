@@ -76,6 +76,25 @@ Worked out with the designer one event at a time (points 1938-1945). They come b
 - **A personality gets two 1★ events, one good and one bad** (point 1940).
 - **A Prestige tier-up event has its own rules:** "Prestige tier-ups" below.
 
+#### What the stars mean
+
+The designer agreed this on 2026-12-22 (point 2029), after a plain sale to a proud faction had been dealt five stars. **The rarer the event, the bigger it is.** A star says both at once:
+
+| Star | How often | Worth to the company | The story |
+|---|---|---|---|
+| 1★ | every two weeks | 3% of its week | **An ordinary day.** Low stakes, in any mood: a sour batch of beer, rats in the cellar, a stubborn door, a chat on the wall |
+| 2★ | every four weeks | 6% | **Out of the ordinary.** People talk about it at supper: a good sale to an unusual buyer, a fight in the yard, a day's work ruined, a stranger with a strange request |
+| 3★ | every eight weeks | 12% | **A real adventure or a real loss.** People talk about it for weeks: a cart lost in a river, a bidding war at the market, a merc who goes back into a burning house, bandits outwitted |
+| 4★ | every four months | 25% | **Rare and huge.** Something most companies never see: two kings make peace in our hall, a phoenix rests on our tower, ghosts whom no armour stops, a queen wears our necklace |
+| 5★ | every eight months | 50% | **The biggest thing of the year,** told for the rest of their lives: a giant, a dragon, a god, a city saved, a disaster over the whole land |
+
+- **The idea first, then its star.** Think of the event, then ask how big it is, and give it the star of the table. Never think up a big reward to reach a star, and never stretch a small story.
+- **The story earns the star, never the reward.** Test: cover the sentence with the reward. What is left is the size of the event. Selling goods to somebody too proud to buy from an enemy is a good sale, 2★, and "we earned a fortune" does not make it 5★.
+- **Then the effect is as big as the star,** in the words too: a few coins or a little beer at 1★, a good price at 2★, a great deal at 3★; a fortune belongs to 4★ and 5★ alone.
+- **4★ and 5★ need something truly big in the story itself:** a creature of legend, a ruler, a war, a disaster, a wonder.
+- **Every star is as good an answer as any other.** Most of a year is 1★ and 2★, and a small event that is well told is what the game lives on.
+- **Sometimes the star is given,** because the game fixes it (a building's step, a job's ordinary and bigger days, the raids). Then find a story of that size.
+
 #### The agreed events: the bar
 
 The designer on this set: "yup all of those looks good", and with their pictures, "excellent" (point 1947). They show the level; never tell one of them again. All 48 are in `experiments/E-0553-*/table/ideas/pairs.jsonl`.
@@ -148,7 +167,7 @@ The agreed ones, the level to match and never told again ("yes those are good", 
 
 1. **Something a player would tell a friend about,** that belongs to these people. If it could happen unchanged to anybody anywhere, it is the wrong story.
 2. **Four tellings, four events.** Another place, another incident, another mood; if two can be summed up by the same sentence, one is rewritten. No two tellings in a batch share an incident, and the stock accidents (a rope snapping, a dropped lantern) are skipped because they say nothing about who the people are.
-3. **The trigger is why it happened, said in words, and the effect follows plainly.** A Clumsy unit's clumsiness causes it; a winter event looks like winter. One effect for all four tellings, one or two reward rows worth the star (3 / 6 / 12 / 25 / 50% of the company's week); a gift has a reason; a bad event takes only what it names.
+3. **The trigger is why it happened, said in words, and the effect follows plainly.** A Clumsy unit's clumsiness causes it; a winter event looks like winter. One effect for all four tellings, one or two reward rows worth the star (3 / 6 / 12 / 25 / 50% of the company's week; "What the stars mean"); a gift has a reason; a bad event takes only what it names.
 4. **The text:** a title of two to five words, a plain name for what happened; two or three short sentences, 15 to 40 words: what happened, why, and last what came of it.
 5. **The idea first; the tone follows from it** (points 1742, 1933): a tone is never dealt. The atmospheres and their rough shares are a guide in [events.md](events.md) ("The mix"); a funny one is funny, a menacing one dangerous. At most one story in fifty touches death or grief.
 6. **Who {A} and {B} can be:** any merc or thrall unless the trigger says otherwise; a part only a free merc could play is marked `free` (point 1636). A captive is never {A} or {B}.

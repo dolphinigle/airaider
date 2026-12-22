@@ -1,5 +1,5 @@
 """The dealer of the full writing: any row of table/plan.json x any of its things -> a seed with the game's own facts in words (every weak card of the first pilot came from a thin seed).
-python3 full_deal.py [SEED] prints a pilot's deal: pilot_deal.py's count a category, rows and things the first pilot did not use first."""
+python3 full_deal.py SEED NAME [OLDER NAMES] -> table/p100/NAME-deal.json: pilot_deal.py's count a category, rows the older tables did not use first. The star is dealt only where the game fixes it (`given`)."""
 import json, random, re, sys
 from pilot_deal import DEAL
 V = '../../v5/src/engine/data/'; P = json.load(open('table/plan.json')); L = json.load(open(V + 'ledger.json')); LOC = json.load(open(V + 'locations.json'))['locations']
@@ -109,6 +109,7 @@ def things(r):
     if w == 'A faction does something for us for the first time': return [(f, *s) for f in FN for s in FIRST]
     if w == 'Two factions start a conflict or an alliance': return [(a, b, k) for i, a in enumerate(FN) for b in FN[i + 1:] for k in WAR]
     return r['names'] or [None]
+TIER = {g['name']: g.get('tier', 1) for g in L['goods']}
 def star_side(k, r, x, rng):
     if k == 'drawn':
         s = rng.choices(range(1, 6), r['stars'])[0]; w = r['what']; return s, ('good' if x == 'somebody shone' or x == 'won' or w in ('Gold gained', 'Goods found or given', 'Somebody comes to us', 'News from home', 'Nothing but the mood: a small moment, a lovely view') or w.startswith(('An item', 'A lootbox')) else 'bad' if w in ('Gold lost', 'Goods lost') or x in ('lost', 'somebody went down', 'being punished') and rng.random() < .8 else 'good' if rng.random() < .6 else 'bad')
@@ -120,7 +121,13 @@ def star_side(k, r, x, rng):
     if w == 'The other ties': s = {'trouble': 1, 'drifting apart': 1, 'the wedding': 5, 'engaged': 4}.get(x, 3)
     if w == 'The first win at each difficulty': s = dict(easy=2, medium=3, hard=4, nightmare=5)[x]
     if '4★ and 5★' in w or '4★ or 5★' in w: s = rng.choice([4, 5])
+    if w == 'The rare ones': s = {'divorced': 2, 'back together': 2}.get(x, 4)
+    if w == 'We make something for the first time': s = min(4, max(1, int(TIER.get(x, 1))))
     return s, ''
+def given(k, r):
+    """who gives the star (D-1103 point 2029): '' = the deal, because the game or the list fixes it; else what the writer may choose from."""
+    if k != 'drawn' or r['what'] == 'Ordinary and bigger days at a job' or sum(map(bool, r['stars'])) == 1: return ''
+    return '4★ or 5★' if not any(r['stars'][:3]) else 'any star'
 def deal(rng, used=(), counts=DEAL):
     """counts a category -> seeds; rows not in `used` {(cat,row)} first, never one row twice while another of its category waits."""
     S = []
@@ -130,14 +137,14 @@ def deal(rng, used=(), counts=DEAL):
             if c == 'We become more famous': continue  # taken from the 342 written
             R = [r for r in rows if (r['cat'] if k != 'big' else r['what']) == c]; rng.shuffle(R); R.sort(key=lambda r: (c, r['what']) in used); T = {id(r): rng.sample(t := list(things(r)), len(t)) for r in R}; i = 0
             for j in range(n):
-                r = R[j % len(R)]; x = T[id(r)].pop() if T[id(r)] else rng.choice(things(r)); st, sd = star_side(k, r, x, rng); cast, words = seed(k, r, x, rng, st, sd); S.append(dict(kind=k, cat=c, row=r['what'], star=st, side=sd, cast=cast, seed=words, n=len(S) + 1))
+                r = R[j % len(R)]; x = T[id(r)].pop() if T[id(r)] else rng.choice(things(r)); st, sd = star_side(k, r, x, rng); cast, words = seed(k, r, x, rng, st, sd); S.append(dict(kind=k, cat=c, row=r['what'], star=st, side=sd, cast=cast, seed=words, pick=given(k, r), own=r['star'] if k == 'small' and r['star'].endswith('own') and '4★' not in r['what'] else '', n=len(S) + 1))
     return S
 if __name__ == '__main__':
     import pilot_all as A
-    rng = random.Random(int(sys.argv[1]) if len(sys.argv) > 1 else 2)
+    name, before = sys.argv[2], sys.argv[3:]; rng = random.Random(int(sys.argv[1]))  # SEED NAME [older deals whose rows wait]
     for k, t in (('drawn', 'random'), ('big', 'fixed'), ('small', 'small')):  # every row x every thing gives a seed
         for r in P[t]:
             if r['what'] in ('We become more famous', 'The first autumn'): continue
             for x in things(r): st, sd = star_side(k, r, x, rng); c, s = seed(k, r, x, rng, st, sd); assert 12 < len(s) < 1000 and 'None' not in s and '{}' not in s, (r['what'], x, s)
-    print('every row and thing gives a seed'); S = deal(rng, {(s['cat'], s['row']) for s in A.S}); print(len(S)); json.dump(S, open('table/p100/two-deal.json', 'w'), indent=0, ensure_ascii=False)
-    for s in S: print(f"{s['n']} [{s['cat']}: {s['row']}] {s['star']} {s['side']} | {s['cast']} | {s['seed'][:330]}")
+    print('every row and thing gives a seed'); S = deal(rng, {(s['cat'], s['row']) for s in A.S} | {(s['cat'], s['row']) for b in before for s in json.load(open(f'table/p100/{b}-deal.json'))}); print(len(S)); json.dump(S, open(f'table/p100/{name}-deal.json', 'w'), indent=0, ensure_ascii=False)
+    for s in S: print(f"{s['n']} [{s['cat']}: {s['row']}] {s['pick'] or s['own'] or s['star']} {s['side']} | {s['cast']} | {s['seed'][:330]}")
