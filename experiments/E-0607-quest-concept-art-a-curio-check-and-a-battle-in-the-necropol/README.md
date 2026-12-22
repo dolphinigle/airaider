@@ -97,9 +97,21 @@ Two zero-context Opus readers: the status names written in capitals would be dra
 
 Finals: [crypt-rest-7](samples/crypt-rest-7.jpg) (Q21d), [woods-rest-7](samples/woods-rest-7.jpg) (Q24c), [crypt-magic-7](samples/crypt-magic-7.jpg) (Q26), [crypt-spirit-7](samples/crypt-spirit-7.jpg) (Q27), [woods-blink-7](samples/woods-blink-7.jpg) (Q28), [woods-fireball-7](samples/woods-fireball-7.jpg) (Q29). Page tab "Round 7".
 
+### Round 8: three mercs, bigger; effects only laid over unchanged sprites (pt 1932)
+
+The designer on round 7: a fight shows three mercs, not four, drawn bigger; the frost on the brute and the bleeding gash cannot be done, since the game cannot redraw a sprite; effects stronger. The stage already draws its effects as layers over an unchanged sprite (`v5/src/web/stage/actor.ts`: the frost rime and weaken wash are whole-figure colour tints, the hit flash a white tint, auras behind, particles over, stun sparks round the head, the ward's hex dome), so the prompts ask only for those. `make-r8.py` (on `make-r7.py`): **Q30** crypt frost and **Q31** crypt holy light with the priestess, the frost mage and the orc (the catfolk sits out), the targets in their own hurt pose under a colour wash; **Q32** the woods blink and **Q33** the thrown fireball, statuses as strong overlays (attack up a red aura and embers, guarded the hex dome, bleeding red drops falling round the brute and spots on the ground with no wound, weakened a violet wash and wisps, burning see-through flames round the figure, stunned yellow orbs circling the head), a fist-sized round marker by each bar.
+
+Two zero-context Opus readers: the foes too wide for the slots (the brute "twice as broad"), "as tall as the women" with one woman, bones that "never overlap", quivers and a stun ring drawn as crosses or stars, opaque flames and a frost blast that paint into bodies, the fire ball over the target's face, a broken "bare a muddy forest track"; all folded in.
+
+- **Size, measured** (grid lines every 5% on each picture, Haiku reads head and feet; side-by-side pairs for the close calls): asking a height ratio (orc 55% of the frame) did nothing (round 7 0.33-0.41, Q30-Q33 0.36-0.45). Pinning lines did: "every foot on a ground line at about 90%, the lead's head top at about 32%" (Q30b, Q32b, Q33b) drew 0.44-0.51; asking the head at 22% (Q30c-Q33c) drew 0.40-0.50; the drawn size varies about ±4 points draw to draw for one prompt (Q33d 0.41, Q33e 0.46, Q33f 0.42). **The model will not draw figures much past half the frame's height**; picks are the biggest clean draws.
+- **Effects (Haiku, 1-10 at a glance):** frost arc 8, the brute's wash 6; gold wave 7; the blink burst 9 (the closing ring at her palm 5); statuses in Q32b aura 8, dome 8, drops 8, haze 6 against round 7's Q28 at 5, 8, 2, 6; fireball 9, flames 8, stun orbs 5. Nothing painted into a body in the picks.
+- **Checks:** three mercs in every picture; every woman adult (7-8/10); one attacker each; Q33's first draws missed the aim (the arc ending over the first bandit, 3/10): Q33d-f put the ball past the first bandit dropping onto the brute (7-8/10). No crosses or text (Q31c's charm read close-up: 10-12 rounded petals; the belt a T, the pendant a many-rayed sun), no UI panels. The elf's robe grazes the left edge in Q33e.
+
+Finals: [crypt-magic-8](samples/crypt-magic-8.jpg) (Q30c), [crypt-spirit-8](samples/crypt-spirit-8.jpg) (Q31c), [woods-blink-8](samples/woods-blink-8.jpg) (Q32b), [woods-fireball-8](samples/woods-fireball-8.jpg) (Q33e). Page tab "Round 8".
+
 ## Verdict
 
-Round 7 shown to the designer; waiting for the verdict.
+Round 8 shown to the designer; waiting for the verdict.
 
 ## Next
 
