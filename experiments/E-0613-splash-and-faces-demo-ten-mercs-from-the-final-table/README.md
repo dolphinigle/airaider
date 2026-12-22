@@ -31,4 +31,12 @@ Page: the "Splash" tab of claude.ai/artifact/EJSAbCG9azD3oMp97vBnQM (built by E-
 
 **Draw script fault, fixed:** parallel `draw.sh` calls rewrote one shared helper file, so one picture was never asked for.
 
+## Round 2
+
+The designer (pt 1971): attitude and quiet are good; none of the five big movements showed work. True: four were fighters, and the one worker leapt over a wave.
+
+- `pick2.py` -> `pick2.json`: five new movements, three of them workers at trades with a big movement in them (one a smith), two fighters, plus one bara man (bulge none) for the attitude group.
+- `splash.py write 2` -> `lines2.json`: the writer's system text now says a worker in big movement does the trade itself. The first try still had the bath-salt maker "leap for joy"; "never leaping, cheering or posing with the goods" was added and all six written again. Five movements, one attitude, one low pose, four of six at the viewer.
+- Page: the "Splash" tab, new five on top, the first five at the bottom.
+
 Waiting for the designer's look.

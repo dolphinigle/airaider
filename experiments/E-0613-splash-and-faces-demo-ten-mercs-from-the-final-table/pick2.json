@@ -1,0 +1,261 @@
+[
+ {
+  "table": "dragonkin-woman",
+  "id": "smithing-1",
+  "kind": "movement",
+  "row": {
+   "kind": "merc",
+   "group": "smithing",
+   "job": "Smithing (work skill)",
+   "id": "smithing-1",
+   "name": "Dragonkin arrowhead smith",
+   "archetypeFamily": "kuudere",
+   "twist": "A silent dragonkin who forges arrowheads by the thousand and lets no uneven point leave her anvil.",
+   "personality": "silent, exact, patient, cool-headed",
+   "expression": "calm and blank, eyes level, lips closed",
+   "face": "a narrow adult face with pale, cool skin, high cheekbones and a straight fine nose; pale orange eyes with slit pupils under thin straight brows; steel-blue hair drawn back smoothly into one long thin braid, a few straight strands at the temples; needle-straight black horns rising back from the brow; a small patch of dark steel scales at each temple",
+   "body": "slender",
+   "bodyText": "tall and willowy, long legs, a narrow waist, light muscle in the arms; pale skin with a few dark steel scales on the forearms; a long, thick dark steel scaled tail",
+   "mark": "",
+   "heightCm": 176,
+   "clothingFamily": "skintight",
+   "clothingSubtype": "fitted cassock-dress",
+   "clothes": "a forge-black fireproof hide cassock cut close from its high collar to the ankle, fastened down one side with a row of silver buckles, split to the knee over black hose, with narrow long sleeves, ember-orange piping at collar and cuffs, thin black gloves and plain black ankle boots",
+   "palette": [
+    [
+     "forge black",
+     "#202022"
+    ],
+    [
+     "silver",
+     "#bfc5c9"
+    ],
+    [
+     "ember",
+     "#e2592a"
+    ]
+   ],
+   "kit": "a small arrowhead hammer, slim long-nosed tongs and a belt pouch of finished steel arrowheads",
+   "variant": "arrowhead hammer",
+   "work": "Smithing: forges arrowheads and bolt heads at the forge"
+  }
+ },
+ {
+  "table": "northerner-man",
+  "id": "cooking-5",
+  "kind": "movement",
+  "row": {
+   "kind": "merc",
+   "group": "cooking",
+   "job": "Cooking (work skill)",
+   "id": "cooking-5",
+   "name": "Nordic ship's cook",
+   "archetypeFamily": "ruthless pragmatist",
+   "twist": "A blunt Nordic ship's cook who wastes nothing and keeps hungry crews alive on little.",
+   "personality": "blunt, practical, thrifty, unsentimental, dependable",
+   "expression": "a level, hard stare with a firm mouth",
+   "face": "a Nordic face, windburnt fair skin, a lean square jaw, sharp high cheekbones, a strong hooked nose, deep lines on the brow and beside narrow ice-blue eyes, steel-grey cropped hair, a short grey beard",
+   "body": "mature",
+   "bodyText": "a seasoned, sturdy muscular build with broad shoulders, a firm waist and strong corded forearms, fair skin windburnt at the neck and hands",
+   "mark": "",
+   "heightCm": 184,
+   "bulge": "none",
+   "clothingFamily": "non-revealing, plain",
+   "clothingSubtype": "long deck coat",
+   "clothes": "a loose knee-length squid-violet waxed canvas deck coat with a broad turned-up collar and horn toggles, worn open over a thick brine-green wool roll-neck, a long mustard-yellow half-apron tied at the waist, dark violet wool trousers tucked into tall black leather sea boots",
+   "palette": [
+    [
+     "squid violet",
+     "#4b4472"
+    ],
+    [
+     "brine green",
+     "#7fae9a"
+    ],
+    [
+     "mustard",
+     "#d8b020"
+    ]
+   ],
+   "kit": "a broad steel kitchen cleaver and a small iron-hooped barrel of salted meat",
+   "variant": "cleaver and salt barrel",
+   "work": "Cooking: butchers, salts and portions the kitchen's stores",
+   "heritage": "nordic",
+   "skin": "windburnt fair",
+   "dress": "northern",
+   "bodyHair": "none"
+  }
+ },
+ {
+  "table": "wolfkin-woman",
+  "id": "alchemy-3",
+  "kind": "movement",
+  "row": {
+   "kind": "merc",
+   "group": "alchemy",
+   "job": "Alchemy (work skill)",
+   "id": "alchemy-3",
+   "name": "Wolfkin bath-salt maker",
+   "archetypeFamily": "genki",
+   "twist": "A bouncing wolfkin who invents fizzing bath salts and wants everyone to try the newest colour.",
+   "personality": "bubbly, inventive, generous, tireless",
+   "expression": "a wide, open grin with bright eyes",
+   "face": "warm brown skin, a round-cheeked adult face with a broad soft nose, deep dimples and thick brows; sparkling brown eyes; springy black-brown curls to the jaw held back by a raspberry cloth headband; upright dark brown wolf ears",
+   "body": "curvy",
+   "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, strong soft thighs, warm brown skin, a bushy dark brown wolf tail",
+   "mark": "",
+   "heightCm": 161,
+   "clothingFamily": "skimpy",
+   "clothingSubtype": "open-backed short apron-dress over trunks",
+   "clothes": "a very short bright-turquoise apron-dress of waxed linen, cut in one flat piece from a high straight neckline to the upper thigh, its back and sides open and held by three big raspberry bows down each side, a scalloped lemon hem and one round lemon pocket, over fitted raspberry trunks, bare shoulders, back and legs, flat raspberry bathhouse clogs",
+   "palette": [
+    [
+     "bright turquoise",
+     "#2cc3bd"
+    ],
+    [
+     "raspberry",
+     "#d42f62"
+    ],
+    [
+     "lemon",
+     "#fbe87c"
+    ]
+   ],
+   "kit": "a hand-held wooden salt press and a belt rack of small glass jars filled with coloured salts",
+   "variant": "bath-salt press",
+   "work": "alchemy: mixes and presses fizzing bath salts for the bathhouse in the alchemy workshop"
+  }
+ },
+ {
+  "table": "westerner-man",
+  "id": "fire-2",
+  "kind": "movement",
+  "row": {
+   "kind": "merc",
+   "group": "fire",
+   "job": "Fire (Magic fighting style)",
+   "id": "fire-2",
+   "name": "Roman eternal-flame keeper",
+   "archetypeFamily": "stoic warrior",
+   "twist": "A silent Roman keeper of the eternal flame who walks through fire without changing expression.",
+   "personality": "silent, steadfast, disciplined, fearless",
+   "expression": "calm and unreadable, with a level gaze",
+   "face": "a Roman face with fair skin, a high-bridged aquiline nose, sharp cheekbones, a square clean-shaven jaw, firm full lips, heavy-lidded pale grey eyes under straight black brows, and short black hair with a blunt fringe",
+   "body": "hunk",
+   "bodyText": "tall hunk build, broad shoulders, firm chest, defined abs, narrow waist, fair skin",
+   "mark": "",
+   "heightCm": 184,
+   "bulge": "none",
+   "clothingFamily": "non-revealing, plain",
+   "clothingSubtype": "long ritual robe",
+   "clothes": "long loose pale-ash wool robe falling straight to the ankles, wide sleeves and hem edged in broad dark-bronze bands, a high stiff collar of overlapping bronze scales, a flame-vermilion sash at the waist, dark closed boots",
+   "palette": [
+    [
+     "pale ash",
+     "#cbbfb5"
+    ],
+    [
+     "dark bronze",
+     "#8c5a24"
+    ],
+    [
+     "flame vermilion",
+     "#e8562c"
+    ]
+   ],
+   "kit": "a small footed bronze brazier holding one steady white-gold flame",
+   "variant": "brazier flame",
+   "work": "mining: digs and hauls the coal that feeds the company's furnaces",
+   "heritage": "roman",
+   "skin": "fair",
+   "dress": "dragonkin"
+  }
+ },
+ {
+  "table": "elf-woman",
+  "id": "weapon-and-shield-1",
+  "kind": "movement",
+  "row": {
+   "kind": "merc",
+   "group": "weapon-and-shield",
+   "job": "Weapon and shield (Melee fighting style)",
+   "id": "weapon-and-shield-1",
+   "name": "Elf kite-shield guardian",
+   "archetypeFamily": "sweetheart",
+   "twist": "A kind elf guardian who shelters her friends behind a tall shield and prays for peace.",
+   "personality": "kind, devoted, patient, quietly brave",
+   "expression": "a tender, reassuring smile",
+   "face": "fair rosy skin, long pointed ears, a soft oval adult face with high cheekbones, a straight fine nose and full rose-pink lips, large tender blue eyes under gently arched brows, long honey-brown hair in soft waves with a half-up braid across the back of her head",
+   "body": "voluptuous",
+   "bodyText": "tall and voluptuous, a very full bust, wide hips, soft strong thighs, smooth fair rosy skin, firm shoulders from bearing a shield",
+   "mark": "",
+   "heightCm": 174,
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "armour over clothes, breastplate over a skirted gambeson",
+   "clothes": "a rounded bright silver breastplate with a softly fluted edge over a baby blue quilted gambeson, its long full skirt falling to the ankles with one front slit to mid-thigh over white stockings, small round silver shoulder plates, fitted blue sleeves with silver forearm guards, a wide rose sash tied at the waist, silver-toed white boots",
+   "palette": [
+    [
+     "baby blue",
+     "#a9d0f2"
+    ],
+    [
+     "bright silver",
+     "#d5dade"
+    ],
+    [
+     "rose",
+     "#e79aa8"
+    ]
+   ],
+   "kit": "a tall silver-rimmed kite shield painted baby blue with a plain rose blossom, and a light flanged silver mace",
+   "variant": "kite shield, mace",
+   "work": "Doctor: nurses the wounded in the infirmary, changing dressings and bathing fevers"
+  }
+ },
+ {
+  "table": "southerner-man",
+  "id": "polearm-1",
+  "kind": "attitude",
+  "row": {
+   "kind": "merc",
+   "group": "polearm",
+   "job": "Polearm (Melee fighting style)",
+   "id": "polearm-1",
+   "name": "Island fishing-trident spearman",
+   "archetypeFamily": "gentle giant",
+   "twist": "A giant, gentle Island spearman who catches blows on his long fishing trident and smiles apologetically.",
+   "personality": "gentle, patient, protective, modest, steady",
+   "expression": "a mild, apologetic smile",
+   "face": "a Polynesian islander face, warm brown skin, a broad soft nose, full lips, high rounded cheekbones, huge fluffy black curls, a short neat black beard, mild dark brown eyes under heavy brows",
+   "body": "bara",
+   "bodyText": "towering bara build, a massive sculpted brown chest and shoulders, thick arms, hard abs",
+   "mark": "",
+   "heightCm": 190,
+   "bulge": "none",
+   "clothingFamily": "skimpy",
+   "clothingSubtype": "bare-chested with a skirt",
+   "clothes": "a woven palm-straw shoulder guard strapped over one shoulder, bare chest, a knee-length reef-blue cloth wrap knotted at the hip with a coral-white woven border, bare feet",
+   "palette": [
+    [
+     "reef blue",
+     "#1b8bc4"
+    ],
+    [
+     "palm straw",
+     "#dcc27a"
+    ],
+    [
+     "coral white",
+     "#fdf3ea"
+    ]
+   ],
+   "kit": "a long three-pronged fishing trident with a pale wooden shaft bound in straw cord",
+   "variant": "fishing trident",
+   "work": "Survival: spearing and netting fish, gutting and drying the catch",
+   "heritage": "beach",
+   "skin": "brown",
+   "dress": "southern"
+  }
+ }
+]

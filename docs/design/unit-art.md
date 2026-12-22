@@ -411,6 +411,7 @@ Each thrall look gets a weight, pieces, a collar or none and, when heavy, a sign
 > 
 > - **The mix: about 50% big movement, 40% attitude, 10% quiet** (pt 1966; a guide, from the census of all 1,088 units of Live A Hero, NIKKE and Fate/Grand Order, [E-0611](../../experiments/E-0611-pose-census-of-every-unit-in-live-a-hero-nikke-and-fate-gran/README.md)). About one in four sits, kneels, crouches or lies.
 >   - **Big movement:** he could not hold it for a minute, in a fight or at his trade: a leap into a swing, a smith mid-blow with sparks flying, a cook tossing a pan of flames, a hauler heaving a crate uphill.
+>   - **A worker in big movement is doing the trade itself** (pt 1971): hands, tool and the thing being made in one action; never leaping, cheering or posing with the goods.
 >   - **Attitude:** a held pose with character: a flex, leaning on the planted sword with a smirk, holding out a ladle with a wink.
 >   - **Quiet:** at rest: sharpening the blade by a fire, dozing beside the pot. Small work (stitching, writing) is attitude or quiet.
 > 
