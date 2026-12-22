@@ -35,6 +35,14 @@ Page: the "Wolfkin splash" tab of claude.ai/artifact/EJSAbCG9azD3oMp97vBnQM (E-0
 
 54 in a low pose (27%), 191 facing the viewer (95%), no body shape over 11%, pose sentences 20 to 28 words, no plan, place or pose twice.
 
-**Lookalikes.** The first read named 19 of 201; six pictures were one group, a long hammer crashing down with pieces flying (each batch wrote its own, and batches written at the same time cannot see each other). Rewritten; the second read named 3 more, rewritten too (`alike-1.json`, `alike-2.json`). No third read. Overhead swings fell from 8 to 4.
+**Lookalikes.** The first read named 19 of 201; six pictures were one group, a long hammer crashing down with pieces flying (each batch wrote its own, and batches written at the same time cannot see each other). Rewritten; the second read named 3 more, rewritten too (`alike-1.json`, `alike-2.json`). A third read (`last_read.py`) checked those 3 and found one still close, rewritten again (dual-wield-4; not read once more). Overhead swings fell from 8 to 4.
+
+**Faces and places, read once** (`last-read.json`): 50 sets of four faces read like another man's, nearly always two men of the same temperament (calm, drowsy, sunny, scowling); 8 places sat in a group of four alike (palace gardens and salons at night, old-town streets, taverns, oak woods). Left as they are.
 
 **By hand:** four places said "tiled", which reads as modern; reworded.
+
+**The pictures.** 20 of 20 drawn on the first try, 85 to 191 seconds each. By code only: every scene solid (two have a clear sliver 4 to 6 px wide along the dividing line). The background behind the faces should be fully clear; in five (animal-handling-4, melee-unorthodox-3, dark-3, fae-1, nature-2) almost none of it is. No vision read, so nobody has looked at them before the designer. Page tested at 1300, 700 and 390 px: 36 splash pictures, none broken.
+
+**Free choice (pt 1983).** The designer: "choosing freely is good, if you force i was mad". The writer had the mix as a guide and one variety line of Claude's (no pose shape over about one in eight of a batch, one or two overhead swings); a rewrite kept the kind the writer had chosen. Nothing was dealt.
+
+Waiting for the designer's look; no other table before it.
