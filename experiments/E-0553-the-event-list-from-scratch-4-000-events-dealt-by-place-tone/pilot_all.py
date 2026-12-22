@@ -3,7 +3,7 @@ pilot_all_pick.py keeps one each. The two fame events come from the 342 already 
 import json, collections
 from concurrent.futures import ThreadPoolExecutor
 from pilot_deal import DEAL
-SPRITES = {'idle': 'stands, breathing, looking on', 'walk': 'walks on the spot', 'work': 'does their own trade with its tool', 'leisure': 'their own off-duty pleasure, held', 'rest': 'sits or lies down, dozing or relaxing', 'celebrate': 'cheers in triumph', 'attack': 'strikes with their weapon', 'hurt': 'struck, or badly shocked; never for sadness (that is serious or rest)', 'serious': 'a hard, held pose: grim, angry or stern'}
+SPRITES = {'idle': 'stands, breathing, looking on or listening', 'talk': 'in the middle of saying something, one open hand held out: chats, tells, asks, offers, bargains, gives an order', 'walk': 'walks on the spot', 'work': 'does their own trade with its tool', 'leisure': 'their own off-duty pleasure, held', 'rest': 'sits or lies down: resting, dozing, ill, wounded, worn out or low', 'celebrate': 'cheers with joy', 'attack': 'strikes with their weapon', 'angry': 'plainly angry: a quarrel, a threat, a glare', 'surprised': 'jumps back with wide eyes: startled, shocked, frightened, or hit at this very moment'}  # the designer, 2026-12-22: talk is new, serious -> angry, hurt -> surprised
 # (kind, category, row of the plan, star, side, cast, what brings it and what is true)
 S = []
 def d(cat, row, star, side, cast, seed): S.append(('drawn', cat, row, star, side, cast, seed))
