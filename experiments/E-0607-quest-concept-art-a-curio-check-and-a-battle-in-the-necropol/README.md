@@ -62,9 +62,22 @@ The designer on round 3 (pt 1925): no new sprite for a curio (use an existing po
 
 Finals: [curio-4](samples/curio-4.jpg) (Q12d), [melee-4](samples/melee-4.jpg) (Q13c), [ranged-4](samples/ranged-4.jpg) (Q14c), [magic-4](samples/magic-4.jpg) (Q15c). Page tab "Round 4". **Open:** the figures still about 3-3.5 heads (G asks 2.5); the brute short of the asked size (the model undershoots size ratios by about a third).
 
+### Round 5: the curio's sprite by the curio; no foreground; weather (pts 1926, 1927)
+
+The designer on round 4: two more curio versions, one with the work sprite; a curio's sprite depends on the curio ("for beds, use the rest sprite on ALL mercs"); no foreground pieces (extra AI calls); a weather sample. `make-r5.py` writes them from round 4's Q12c and Q13c, with real curios of this location (`locations.json`, the necropolis) and "foreground pieces" dropped:
+- **Q16, work frames:** the same Bone-and-shield barricade by Smithing ("hammer the shield rims apart"): the orc plays his smithing pose at a shield rim, sparks where the hammer lands, one shield down, the gauge above him.
+- **Q17, rest frames on all:** the Mourners' washing basin (a Spring, healing; Doctor or Spirit): all three in their own rest poses, the priestess's blessing lighting the water, pale green motes drifting to each, health bars filling.
+- **Q18, weather:** the melee in steady rain (a Ruins weather): parallel streaks slanting with the axe handle, thick behind the figures and thin in front, splashes, puddles, wet sheen, steam off the braziers.
+
+Two zero-context Opus readers before drawing: the shield order, forge and axe leftovers, the hammer handle against the posts (a T), the priestess's "smooth clear cheeks" and a girlish seated pose (now sitting tall, shoulders back, "a mature woman's face, faint lines at the corners of her eyes"), a curled tail, a seated size anchor, rain crossing the axe handle at a right angle, capitalised place names that could become signs; all folded in.
+
+- **Reads (Haiku):** both women adult in all three (seated too); no text. Q17 7/10 (the healing motes faint; the game's particle code draws them anyway). Q16 drew stone blocks at both bottom corners unasked; Q18's axe blade lay across the skeleton's spine and a few flying bone bits made small X shapes: redrawn whole as **Q16b** (bare paving named to both corners) and **Q18b** (the axe chopping into the shoulder from above, a few big pieces far apart): both clean, adults clear, 7/10 each (Q18b's axe lands at the neck).
+
+Finals: [curio-work-5](samples/curio-work-5.jpg) (Q16b), [curio-rest-5](samples/curio-rest-5.jpg) (Q17), [melee-rain-5](samples/melee-rain-5.jpg) (Q18b). Page tab "Round 5", with round 4's attack-frame curio beside them.
+
 ## Verdict
 
-Round 4 shown to the designer; waiting for the verdict.
+Round 5 shown to the designer; waiting for the verdict.
 
 ## Next
 
