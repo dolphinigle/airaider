@@ -87,6 +87,11 @@ Round 9 (2026-12-22, pt 2024): `make-r9.py`, two pictures, first try:
 - **QC9, the cards rearranged:** squad size on the window's top-right, the win seal beside the name, the bottom row only the injury chance and the reward with counts; nothing squeezed (Haiku).
 - On the page as the tab "Screens, round 9" (`page-r9.py`).
 
+Round 10 (2026-12-22, pt 2025): `make-r10.py`, two pictures (QC10 took two tries; the first returned no image):
+- **PFE, the no-events week:** the unrelated story a brown-ink picture only, no title, no words, four grey placeholder bars under it (the designer's exception to pt 1998 for this decoration).
+- **QC10, one card layout:** every card banner; picture (difficulty top-left, squad size top-right); name; the win seal and the injury heart side by side; weak, resist, then mods in one row; route; rewards with counts. Haiku: the same order on every card.
+- On the page as the tab "Screens, round 10" (`page-r10.py`).
+
 Quest board QS used one built-in Codex image generation with `prompts/QS.txt` verbatim, followed by the quest fight and world map references in that order. The opaque 1672 × 941 PNG is in `raw/pics/QS.png`, verified byte-for-byte against the generated file. The design review is pending.
 
 SQ5 used one built-in Codex generation with `prompts/SQ5.txt` verbatim and the quest fight and Shaded Mini G sheet references in that order. The opaque 1672 × 941 PNG in `raw/pics/SQ5.png` matches the generated file byte-for-byte. The sort menu sits above the first row of portraits. Design review is pending.
