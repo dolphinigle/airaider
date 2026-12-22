@@ -1,0 +1,187 @@
+[
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-1",
+  "name": "Elf field medic",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A blunt elf field medic who saves whoever can be saved and wastes no time comforting.",
+  "personality": "blunt, decisive, unsentimental, dependable",
+  "expression": "hard, level stare, mouth set firm",
+  "face": "a tanned elf face, long pointed ears, a square jaw under dark blond stubble, a straight strong nose, heavy straight brows, hard blue-grey eyes, dark blond hair cropped very short",
+  "body": "hunk",
+  "bodyText": "broad-shouldered muscular build, full chest, thick forearms, tanned skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted field tunic",
+  "clothes": "tight dull blue field tunic with a short stand collar, stretched over the chest and arms, sleeves pushed to the elbow, two iodine-orange canvas bandage straps crossed over the chest with rolled linen tucked in them, plain leather belt, fitted dark moss trousers, worn brown marching boots",
+  "palette": [
+   [
+    "iodine orange",
+    "#c86a24"
+   ],
+   [
+    "field blue",
+    "#5f80b0"
+   ],
+   [
+    "dark moss",
+    "#39452c"
+   ]
+  ],
+  "kit": "a steel bone saw with a wooden grip and a thick roll of clean linen bandage",
+  "variant": "bone saw",
+  "work": "Doctor: treats the badly wounded first and sets broken limbs in the infirmary"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-2",
+  "name": "Elf novice healer",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A careful elf novice healer who studies late and thanks every patient for their patience.",
+  "personality": "careful, polite, studious, sincere",
+  "expression": "attentive, earnest look with a small hopeful smile",
+  "face": "a fair young adult elf face, long slim pointed ears, high cheekbones, a narrow chin, a fine straight nose, earnest violet eyes, mint green hair in a short smooth bob tucked behind one ear",
+  "body": "slender",
+  "bodyText": "tall slim build, long limbs, narrow waist, light muscle, fair skin",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "healer's coat",
+  "clothes": "loose pale lilac infirmary coat to the knee with a soft round collar and leaf-green cloth buttons, cuffs rolled to the forearm, clean white waist apron tied with leaf-green strings, straight white trousers, soft lilac cloth shoes",
+  "palette": [
+   [
+    "pale lilac",
+    "#cdbfe6"
+   ],
+   [
+    "clean white",
+    "#fbfaf7"
+   ],
+   [
+    "leaf",
+    "#5fa36a"
+   ]
+  ],
+  "kit": "a wooden medicine tray with small stoppered bottles and spoons, and a closed leather notebook with a blank cover",
+  "variant": "medicine tray",
+  "work": "Doctor: brings medicines and changes dressings in the infirmary"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-3",
+  "name": "Elf bathhouse masseur",
+  "archetypeFamily": "nice guy",
+  "twist": "A friendly elf bathhouse hand who rubs sore shoulders and always has time to talk.",
+  "personality": "friendly, relaxed, attentive, good-natured",
+  "expression": "open, easy smile with warm eyes",
+  "face": "a golden-skinned elf face, long pointed ears flushed pink at the tips, a broad clean-shaven jaw, a wide smiling mouth, thick soft brows, friendly green eyes, short light brown hair damp and swept back",
+  "body": "bara",
+  "bodyText": "very big heavy muscle, huge chest and shoulders, sculpted abs, strong broad hands, golden skin",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "short white cotton bath jacket with wide elbow sleeves and river-blue edging, hanging open over the bare chest and abs, warm sand-coloured cloth sash knotted at the waist, loose white cotton trousers with broad river-blue hems ending at mid-calf, flat straw sandals",
+  "palette": [
+   [
+    "bath white",
+    "#f6f7f5"
+   ],
+   [
+    "river blue",
+    "#4f8fc0"
+   ],
+   [
+    "warm sand",
+    "#dcb888"
+   ]
+  ],
+  "kit": "a round clay flask of massage oil and a stack of folded warm towels",
+  "variant": "oil flask",
+  "work": "Doctor: massages sore muscles and eases stiff backs in the bathhouse"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-4",
+  "name": "Elf herb-healer sage",
+  "archetypeFamily": "ancient sage",
+  "twist": "A very old elf herb healer who has cured kings and farmers with the same patience.",
+  "personality": "patient, wise, kind, unhurried",
+  "expression": "calm, knowing half-smile",
+  "face": "a fair, handsome older elf face, very long pointed ears, fine lines around the eyes, hollow cheeks under high cheekbones, a long noble nose, wise green eyes under white brows, long white hair half tied back, a long soft white beard to the chest",
+  "body": "mature",
+  "bodyText": "tall, upright older build, still firm in the chest and shoulders, fair skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "layered robe",
+  "clothes": "floor-length undyed flax healer's robe in two loose layers with wide straight sleeves, a long moss-green wool stole falling down both sides, fastened at the chest by a carved dark wood leaf clasp, dark wood-brown cord belt, plain brown felt shoes",
+  "palette": [
+   [
+    "undyed flax",
+    "#d8cba9"
+   ],
+   [
+    "moss",
+    "#66783d"
+   ],
+   [
+    "dark wood",
+    "#553a2a"
+   ]
+  ],
+  "kit": "a dark wooden mortar and pestle filled with green herbs, and a steaming clay cup",
+  "variant": "herb mortar",
+  "work": "Doctor: prepares herbal cures and tends long illnesses in the infirmary"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-5",
+  "name": "Elf night physician",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A worn-out elf night physician who expects the worst and stays awake with every patient.",
+  "personality": "weary, dry, pessimistic, devoted",
+  "expression": "tired, heavy-lidded look, one brow slightly raised",
+  "face": "a dusky grey-skinned elf face, long pointed ears with a small plum stone stud in one, a lean angular jaw, sharp cheekbones, a slightly hooked nose, shadowed lilac eyes with dark circles beneath, loose messy dark blue hair to the shoulder with strands falling over the brow",
+  "body": "hunk",
+  "bodyText": "athletic muscular build, firm chest, trim waist, veined forearms, smooth dusky grey skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced waistcoat",
+  "clothes": "close black hide physician's waistcoat laced tight down the front with sickly-jade cord, moulded to the chest and waist, over a thin dark ink shirt with sleeves pushed above the elbow and the collar undone at the throat, loosened dull plum neckcloth, narrow black trousers, slim black ankle boots",
+  "palette": [
+   [
+    "dark ink",
+    "#26242f"
+   ],
+   [
+    "sickly jade",
+    "#7fae93"
+   ],
+   [
+    "dull plum",
+    "#74506b"
+   ]
+  ],
+  "kit": "a small brass fever lamp with a pale jade-green flame and a slim closed lancet case",
+  "variant": "fever lamp",
+  "work": "Doctor: keeps the night watch over fever patients in the infirmary"
+ }
+]

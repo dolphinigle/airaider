@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-1",
+  "name": "Dragonkin cymbal-throwing musician",
+  "archetypeFamily": "onee-san",
+  "twist": "A charming dragonkin musician who sends edged cymbals spinning and gently scolds whoever fails to duck.",
+  "personality": "warm, teasing, confident, caring",
+  "expression": "a soft, knowing smile with one eyebrow raised",
+  "face": "a grown woman's oval face with warm brown skin, full lips, a softly rounded nose and a few violet scales at the temples; smiling brown eyes with slit pupils; dark plum hair in soft, full curls past the shoulders; round, ringed gold horns that curl beside the head like polished bells",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and strong soft thighs; warm brown skin, small violet scales on the shoulders, a thick violet-scaled tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-front short jacket over a low bodice, bare waist",
+  "clothes": "a short seashell-pink stage jacket with wide elbow sleeves and burnished-gold braid, worn open over a low-necked, firmly boned soft-violet bodice; bare waist; a long, high-waisted violet pleated skirt with a gold hem band and a broad gold sash; flat pink slippers and round gold earrings",
+  "palette": [
+   [
+    "burnished gold",
+    "#cf9b2e"
+   ],
+   [
+    "soft violet",
+    "#7a4bb0"
+   ],
+   [
+    "seashell pink",
+    "#f6c5cf"
+   ]
+  ],
+  "kit": "a matched pair of broad burnished-gold cymbals with sharpened rims and violet leather hand straps",
+  "variant": "edged throwing cymbals",
+  "work": "Artistry: plays cymbals and leads the evening music for the company"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-2",
+  "name": "Dragonkin tail-sling hill guardian",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A grave dragonkin hill guardian who hurls river stones with a sling fastened to her tail.",
+  "personality": "grave, patient, steadfast, protective",
+  "expression": "calm and level, lips closed, a steady gaze",
+  "face": "a strong, handsome adult face with deep bronze skin, a broad straight nose, a square jaw, heavy dark brows and small granite-grey scales along the cheekbones; quiet brown eyes with slit pupils; black hair in one thick plain braid to the waist; heavy, blunt grey horns, rough as river boulders, sweeping back low",
+  "body": "voluptuous",
+  "bodyText": "a tall, solid figure with a very full bust, wide hips, powerful thighs and firm shoulders; deep bronze skin, granite-grey scales on the forearms, a very long, muscular grey-scaled tail",
+  "mark": "",
+  "heightCm": 183,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "side-wrapped knee-length battle sheath",
+  "clothes": "a close granite-grey sheath of heavy woven cloth, wrapped across the body and tied down one side with ochre cords, high-necked, sleeveless and knee length; a broad river-blue waist wrap; ochre hide bracers, river-blue shin wraps and flat hide boots",
+  "palette": [
+   [
+    "granite",
+    "#8b8d8b"
+   ],
+   [
+    "river blue",
+    "#336a8e"
+   ],
+   [
+    "ochre",
+    "#c08b35"
+   ]
+  ],
+  "kit": "a braided ochre hide sling buckled around the end of her tail, and a hide belt pouch of smooth round river stones",
+  "variant": "tail-mounted sling",
+  "work": "Mining: breaks and hauls building stone at the quarry"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-3",
+  "name": "Dragonkin fire-siphon siege officer",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A cold dragonkin siege officer who empties trenches with a brass fire-pump and reports only results.",
+  "personality": "cold, exact, efficient, unsentimental",
+  "expression": "blank and assessing, eyes slightly narrowed",
+  "face": "a narrow, sharp-boned adult face with pale olive skin, hollow cheeks, a long straight nose, thin lips and a few ash-dark scales at the temples; emotionless orange eyes with slit pupils; dark grey hair drawn into a tight low knot; narrow soot-dark horns running straight back close to the head",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle; pale olive skin, ash-dark scales along the outer forearms, a slim ash-grey scaled tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted siege officer's long coat",
+  "clothes": "an ash-black officer's coat of thick fireproof wool, double-breasted with copper buttons, cut close at the waist and falling straight to mid-calf, with a stiff standing collar and sulphur-yellow piping; long ash-black leather gauntlets to the elbow with copper cuffs; narrow black breeches and tall plain boots",
+  "palette": [
+   [
+    "ash black",
+    "#2b2a2c"
+   ],
+   [
+    "pump copper",
+    "#c27a45"
+   ],
+   [
+    "sulphur",
+    "#d9c75a"
+   ]
+  ],
+  "kit": "a hand-pumped brass fire-siphon with a flared nozzle, joined by a leather hose to a small riveted copper oil tank on a shoulder strap",
+  "variant": "brass fire-siphon",
+  "work": "Alchemy: refines lamp oil and pitch in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-4",
+  "name": "Dragonkin sun-mirror empress",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A majestic, self-crowned dragonkin who burns her foes with a great sun mirror and proclaims eternal noon.",
+  "personality": "grand, theatrical, proud, fearless",
+  "expression": "a blazing, triumphant smile with the chin held high",
+  "face": "a striking adult heart-shaped face with golden tan skin, high cheekbones, a proud arched nose, bold brows and small gold scales across the temples; dazzling orange eyes with slit pupils; a huge, radiant yellow-white mane swept back to the waist; several slender gold horns fanning out short and straight like sunrays",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips; golden tan skin, a scatter of gold scales on the shoulders, a thick, glossy gold-scaled tail",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "armored",
+  "clothingSubtype": "mirrored sun-plate with bare upper arms and a split skirt",
+  "clothes": "a mirror-polished noon-gold breastplate fluted with sunrays, over a high-necked eclipse-blue arming bodice; small rayed gold shoulder plates, bare upper arms and gold forearm plates; a blazing-white long skirt split to mid-thigh on both sides under a gold plate girdle, with an eclipse-blue lining; gold greaves over white boots",
+  "palette": [
+   [
+    "noon gold",
+    "#ffc93c"
+   ],
+   [
+    "blazing white",
+    "#fffaf0"
+   ],
+   [
+    "eclipse blue",
+    "#20264f"
+   ]
+  ],
+  "kit": "a great round mirror of polished gold-backed silver with a rim of short rays, set in a short two-handled eclipse-blue wooden frame",
+  "variant": "burning sun mirror",
+  "work": "Lore: charts the sun's course and keeps the calendar as a scribe in the library"
+ }
+]

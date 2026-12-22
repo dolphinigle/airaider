@@ -1,0 +1,164 @@
+[
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-1",
+  "name": "Desert water carrier",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, kindly Desert water carrier who fights with his heavy brass yoke and jars, slow to anger.",
+  "personality": "kind, patient, slow to anger, protective",
+  "expression": "a soft, patient half-smile",
+  "face": "a Desert face, sun-tanned skin, short dark curls under a wrapped headcloth, soft hazel eyes under thick straight brows, a strong high-bridged nose, a wide gentle mouth, short neat stubble along a broad square jaw",
+  "body": "musclegut",
+  "bodyText": "huge musclegut build, thick tanned shoulders and arms, a broad tanned chest over a big round belly",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open vest over bare chest and belly",
+  "clothes": "a short open terracotta wool vest with date-black braid trim ending above his round belly, bare chest and belly, fitted date-black wool breeches tucked into soft tan leather boots, a plain leather belt with nothing hanging from it, an oasis-teal headcloth wrapped neatly around his head",
+  "palette": [
+   [
+    "terracotta jar",
+    "#b8562e"
+   ],
+   [
+    "oasis teal",
+    "#1f8a80"
+   ],
+   [
+    "date black",
+    "#2c211c"
+   ]
+  ],
+  "kit": "a heavy brass carrying yoke with two lidded brass water jars on short chains",
+  "variant": "brass yoke and jars",
+  "work": "Athletics: hauling water to fill the work yard troughs",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern",
+  "lowerGarment": "fitted date-black wool breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-2",
+  "name": "Island outrigger-float brawler",
+  "archetypeFamily": "nice guy",
+  "twist": "A friendly Island islander who fights with a heavy carved outrigger float and cheers his rivals on.",
+  "personality": "friendly, generous, sporting, easy-going, warm",
+  "expression": "broad open grin, kind crinkled eyes",
+  "face": "a Polynesian islander face, deep brown skin, warm friendly brown eyes, a broad soft nose, full round cheeks, a wide smiling mouth, black hair in short tight curls, a soft short black beard",
+  "body": "musclegut",
+  "bodyText": "big musclegut build, heavy rounded deep brown shoulders and arms, broad chest over a big firm round belly, thick strong legs",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped jersey with bare belly",
+  "clothes": "a cropped tangerine knit sailor's jersey with the sleeves cut off, ending above his round belly, bare belly, snug koa-brown canvas breeches rolled to the knee, a plain belt with nothing hanging from it, a teal-and-white shell bracelet, bare feet",
+  "palette": [
+   [
+    "tangerine",
+    "#ff9a3c"
+   ],
+   [
+    "wave teal",
+    "#27b3a7"
+   ],
+   [
+    "koa wood",
+    "#9a5a30"
+   ]
+  ],
+  "kit": "a heavy carved koa-wood outrigger float with teal wave carvings and a rope grip",
+  "variant": "outrigger float club",
+  "work": "Cooking: pit-roasting fish and taro for the mess hall",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern",
+  "lowerGarment": "snug koa-brown canvas breeches rolled to the knee"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-3",
+  "name": "Mediterranean rudder-swinging ferryman",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A weary Mediterranean gondolier type of ferryman who fights with a ship's rudder and sighs before each swing.",
+  "personality": "weary, dry, sardonic, dependable, unhurried",
+  "expression": "half-lidded, unimpressed look with a faint sigh",
+  "face": "a Mediterranean face, light olive skin, tired hazel eyes under heavy lids, a long straight Roman nose, hollowed cheeks, a droopy brown moustache, flat wavy brown hair falling to the jaw",
+  "body": "musclegut",
+  "bodyText": "solid musclegut build, thick light olive arms and shoulders, a broad chest over a round firm belly",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight jerkin over the belly",
+  "clothes": "close canal-navy wool jerkin with small leaf-shaped silver buttons, stretched snug across the chest and belly, mist-green and cream striped sleeves, snug navy trousers, low straw-coloured leather boots",
+  "palette": [
+   [
+    "canal navy",
+    "#25345a"
+   ],
+   [
+    "mist green",
+    "#a9c3b0"
+   ],
+   [
+    "old straw",
+    "#d2bd80"
+   ]
+  ],
+  "kit": "a broken wooden ship's rudder blade with a rusted iron tiller fitting",
+  "variant": "broken ship's rudder",
+  "work": "Negotiation: haggling river fares and cargo prices as the camp's trader",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-4",
+  "name": "Indian whip-sword barbarian",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A laughing Indian warrior who whirls a flexible whip-sword around himself and dares anyone closer.",
+  "personality": "fierce, boisterous, daring, proud, untamed",
+  "expression": "wide reckless laugh, eyes blazing",
+  "face": "an Indian face, rich brown skin, blazing dark brown eyes under thick brows, a strong high-bridged nose, high sharp cheekbones, a long loose black mane, a wild full black beard, gold hoops in pierced ears",
+  "body": "bara",
+  "bodyText": "powerful sculpted bara build, broad rich brown chest and shoulders, hard cut abs, thick muscular thighs",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "festival loincloth",
+  "clothes": "crimson festival loincloth wound tight at the hips, thick twisted smoke-brown rope belt, bare chest and legs, steel-grey wrist bands, bare feet",
+  "palette": [
+   [
+    "festival crimson",
+    "#cc1f36"
+   ],
+   [
+    "whip steel",
+    "#bfc7cc"
+   ],
+   [
+    "smoke brown",
+    "#54403a"
+   ]
+  ],
+  "kit": "a long coiling flexible steel whip-sword with a brass-guarded hilt",
+  "variant": "flexible whip-sword",
+  "work": "Intimidation: Training Pit trainer drilling new fighters",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "eastern"
+ }
+]

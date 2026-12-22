@@ -1,0 +1,188 @@
+[
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-1",
+  "name": "Orc scout-turned-mapmaker",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A sombre orc, once an army scout, who copies road maps and speaks little of war.",
+  "personality": "sombre, careful, quiet, dependable",
+  "expression": "distant and tired, with a soft, steady gaze",
+  "face": "slate-green skin, a lean handsome face with a strong straight jaw, hollow cheeks and dark stubble, dark brown hair tied back at the nape with a few strands loose at the temples, hollow grey eyes under straight brows, slim medium tusks, long pointed ears",
+  "body": "hunk",
+  "bodyText": "tall, muscular build with a firm chest, flat hard stomach and long strong legs, slate-green skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted tunic straining over the chest and arms",
+  "clothes": "a mourning-black wool tunic buttoned to the collar and tight over the chest and arms, a soft ash-grey scarf wound at the neck, a slim black belt with a candle-gold buckle, narrow ash-grey trousers and worn black riding boots",
+  "palette": [
+   [
+    "mourning black",
+    "#1f2023"
+   ],
+   [
+    "ash",
+    "#a9a7a2"
+   ],
+   [
+    "candle gold",
+    "#e8c063"
+   ]
+  ],
+  "kit": "a sheaf of road map sheets drawn with plain ink lines and a long grey quill",
+  "variant": "road map sheets",
+  "work": "Lore: scribe, copies road maps for the company's archive"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-2",
+  "name": "Orc old campaign teacher",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned orc who teaches old campaigns with a stern voice and quiet, fatherly pride.",
+  "personality": "seasoned, stern, patient, proud of his pupils",
+  "expression": "a stern brow with a faint proud smile",
+  "face": "grey-green skin, a broad weathered face with a square chin, deep smile lines and a strong hooked nose, iron-grey hair swept back from a high forehead, a wide iron-grey moustache over thick blunt tusks, the left eye warm amber, the right eye clouded white",
+  "body": "mature",
+  "bodyText": "a solid older man's build, broad shoulders, a full firm chest and a thick strong waist, grey-green skin",
+  "mark": "eye: clouded white right eye",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, long coat",
+  "clothes": "a knee-length ink-blue map-room coat with turned-back cuffs, worn open over a bare grey-green chest, a wide seal-red sash around the waist, belted parchment-yellow trousers and tall dark blue boots",
+  "palette": [
+   [
+    "map ink",
+    "#2d3f7a"
+   ],
+   [
+    "parchment yellow",
+    "#ecd98a"
+   ],
+   [
+    "seal red",
+    "#b8322f"
+   ]
+  ],
+  "kit": "a bundle of rolled war maps and a slim wooden pointer",
+  "variant": "war maps, pointer",
+  "work": "Lore: curator of the campaign maps, teaches old battles to young officers"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-3",
+  "name": "Orc gentle-handed bookbinder",
+  "archetypeFamily": "gentle giant",
+  "twist": "A gentle orc who repairs broken books and turns every page with two careful fingers.",
+  "personality": "gentle, patient, shy, attentive",
+  "expression": "a small, warm, absorbed smile",
+  "face": "sage-green skin, a wide soft-cheeked face with a heavy rounded jaw, a broad flat nose and full lips, black hair in one long loose side braid over the shoulder, gentle brown eyes with thick lashes, short rounded tusks, clean-shaven",
+  "body": "bara",
+  "bodyText": "a towering, massive build with huge shoulders, a deep heavy chest, sculpted abs and very large hands, sage-green skin",
+  "mark": "",
+  "heightCm": 198,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "bookbinder's work coat",
+  "clothes": "a wide dusty-teal bookbinder's coat to the knee with big patch pockets and a round collar, cream linen sleeve covers tied above the elbows, an oxblood-brown neckerchief, long loose oxblood-brown trousers and soft cloth shoes",
+  "palette": [
+   [
+    "dusty teal",
+    "#4f8a86"
+   ],
+   [
+    "cream",
+    "#f3ead2"
+   ],
+   [
+    "oxblood brown",
+    "#6a2a26"
+   ]
+  ],
+  "kit": "a smooth bone folder, a small glue pot with a brush and an old book with a loose spine",
+  "variant": "bone folder, glue pot",
+  "work": "Lore: curator, mends and rebinds the library's damaged books"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-4",
+  "name": "Orc highborn court historian",
+  "archetypeFamily": "aloof prince",
+  "twist": "A slim, distant orc historian of noble blood who corrects kings about their own ancestors.",
+  "personality": "aloof, learned, proud, exact",
+  "expression": "cool and composed, chin level, eyes half-lowered",
+  "face": "smooth pale jade skin, a long elegant adult face with high cheekbones, a narrow straight nose and a fine pointed chin, black hair hip-length and perfectly straight with a centre part, cool violet eyes under thin arched brows, small slender tusks with silver caps, long pointed ears",
+  "body": "slender",
+  "bodyText": "a tall, slim build with long limbs, graceful shoulders, a narrow waist and light muscle, pale jade skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "trailing court robe",
+  "clothes": "a trailing indigo court robe with long wide sleeves, a high collar of silver lace, a pale jade silk lining showing at the cuffs and hem, a narrow silver belt and pointed indigo slippers",
+  "palette": [
+   [
+    "indigo",
+    "#2f2f7e"
+   ],
+   [
+    "silver lace",
+    "#cfd4e2"
+   ],
+   [
+    "pale jade",
+    "#a8cdb4"
+   ]
+  ],
+  "kit": "a large family chronicle with silver clasps, its pages filled with painted portraits and branching trees",
+  "variant": "illuminated family chronicle",
+  "work": "Lore: scribe, keeps the noble family records and house histories"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-5",
+  "name": "Orc battle-tale barkeep",
+  "archetypeFamily": "genki",
+  "twist": "A loud, happy orc barkeep who retells great battles and acts out every single part.",
+  "personality": "loud, cheerful, generous, tireless",
+  "expression": "a huge open grin with bright, excited eyes",
+  "face": "bright green skin, a round, ruddy-cheeked face with a wide mouth, a big rounded nose and dimples, bushy ginger hair and thick ginger mutton chops with a bare chin, lively blue eyes under bushy brows, large upturned tusks with copper rings",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick arms, a heavy chest and strong thighs, bright green skin",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "tiny cropped waistcoat with short trunks",
+  "clothes": "a tiny pink barkeep's waistcoat cropped high on the ribs and held by one big copper button across his bare chest, his round belly and arms bare, wide copper wristbands, short snug bright green wool trunks on a plain brown belt with nothing hanging from it, bare thighs, pink knee stockings, short brown boots",
+  "palette": [
+   [
+    "tavern green",
+    "#1f9a48"
+   ],
+   [
+    "towel pink",
+    "#f6b8b0"
+   ],
+   [
+    "tap copper",
+    "#b5652b"
+   ]
+  ],
+  "kit": "a row of foaming wooden beer mugs with copper bands",
+  "variant": "copper-banded beer mugs",
+  "work": "Lore: barkeep, pours the beer and tells the company's old battle stories",
+  "lowerGarment": "short snug bright green wool trunks"
+ }
+]

@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-1",
+  "name": "Nordic anchor smith",
+  "archetypeFamily": "gentle giant",
+  "twist": "A big, gentle Nordic who forges ship anchors and speaks softly beside the roaring furnace.",
+  "personality": "gentle, patient, strong, soft-spoken",
+  "expression": "a soft, calm smile with kind eyes",
+  "face": "a Nordic face, a grown woman's, broad and handsome, with ruddy skin, freckles across the cheeks and nose, high wide cheekbones, a short straight nose, full cheeks and a soft rounded chin; mild blue eyes under thick fair brows; a thick red-blond braid down her back, with loose wisps at the temples",
+  "body": "thick",
+  "bodyText": "tall, heavy-set and soft, a round belly, broad hips and thighs, big strong shoulders and upper arms, ruddy skin with freckled shoulders",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "sleeveless shirt straining over the arms and belly",
+  "clothes": "a sleeveless soft-heather thick wool shirt stretched tight over her belly and shoulders, arms bare, under a long toasted-tan leather apron tied at the waist, with sturdy anchor-green wool trousers tucked into heavy tan boots",
+  "palette": [
+   [
+    "anchor green",
+    "#22413f"
+   ],
+   [
+    "soft heather",
+    "#b79ac8"
+   ],
+   [
+    "toasted tan",
+    "#c7925c"
+   ]
+  ],
+  "kit": "an enormous long-handled forge hammer with a blunt iron head",
+  "variant": "anchor-forging hammer",
+  "work": "Smithing: forges ship anchors and other heavy ironwork at the forge",
+  "heritage": "nordic",
+  "skin": "fair, ruddy",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-2",
+  "name": "Slavic crown goldsmith",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A proud Slavic crown maker who works only in gold and considers iron beneath her.",
+  "personality": "proud, refined, exacting, confident",
+  "expression": "a haughty little smile, chin lifted, one brow raised",
+  "face": "a Slavic face, a grown woman's, elegant and sharp, with smooth fair skin, high broad cheekbones, a slim high-bridged nose, finely arched dark red brows and full wine-tinted lips; proud deep blue eyes with long lashes; long wine-red hair in an elaborate high braid wound close to the crown, its end falling behind one shoulder; small gold earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth fair shoulders and upper arms",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "scaled bodice with close leather skirt",
+  "clothes": "a close-fitted sleeveless fireproof bodice covered in small crown-gold scales, a broad black-bronze collar, a close black-bronze leather skirt to the knee with a short back slit, fitted sapphire leather gloves to the elbow, and sapphire ankle boots with bronze buckles; shoulders and upper arms bare",
+  "palette": [
+   [
+    "crown gold",
+    "#dba827"
+   ],
+   [
+    "black bronze",
+    "#3a2c1e"
+   ],
+   [
+    "sapphire",
+    "#1d48a6"
+   ]
+  ],
+  "kit": "a small jeweller's hammer and an unfinished gold crown with empty gem settings",
+  "variant": "jeweller's crown hammer",
+  "work": "Smithing: makes gold crowns, circlets and ceremonial fittings at the forge",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-3",
+  "name": "Slavic broken-sword mender",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A sorrowful Slavic who reforges broken swords because their owners cannot come back for them.",
+  "personality": "sorrowful, loyal, steady, quiet",
+  "expression": "a tired, distant gaze, lips gently closed",
+  "face": "a Slavic face, a grown woman's, lean and striking, with pale skin dusted with soot, wide cheekbones over slightly hollow cheeks, a straight nose, a firm jaw and faint shadows under the eyes; haunted blue eyes, deep-set beneath low straight brows; dark ash-blond hair in a ragged short tail, uneven strands falling around her face",
+  "body": "athletic",
+  "bodyText": "toned, working muscle, firm shoulders, defined arms and a flat strong midriff, strong thighs, pale skin with smudges of soot",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "breast band with low work trousers",
+  "clothes": "a plain pale-linen breast band wound firmly and knotted at the back, low-belted soot-violet hide work trousers with worn knees, quench-teal cloth wraps from wrist to elbow, a wide quench-teal belt and scuffed dark work boots; shoulders, midriff and back bare",
+  "palette": [
+   [
+    "quench teal",
+    "#2f8f8a"
+   ],
+   [
+    "soot violet",
+    "#4a3f55"
+   ],
+   [
+    "pale linen",
+    "#e9ddc8"
+   ]
+  ],
+  "kit": "long iron tongs and a half-mended sword blade with its break freshly joined",
+  "variant": "blade-mending tongs",
+  "work": "Smithing: reforges broken swords and repairs blades for the armoury",
+  "heritage": "slavic",
+  "skin": "pale",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-4",
+  "name": "Nordic rune smith",
+  "archetypeFamily": "mysterious",
+  "twist": "A mysterious Nordic rune smith who whispers over the steel and explains none of her signs.",
+  "personality": "secretive, calm, focused, knowing",
+  "expression": "a faint, unreadable smile, eyes half lowered",
+  "face": "a Nordic face, a grown woman's, long and fine-boned, with very pale skin, high cheekbones, a narrow straight nose, a pointed chin and thin dark brows; luminous pale ice-blue eyes; straight blue-black hair to the waist, parted at the side and half veiling her face",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle along the bare back, very pale smooth skin",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "backless gown with detached sleeves",
+  "clothes": "a gunmetal-green heavy-cloth forge gown with a high covered front, fastened at the nape with a silver leaf clasp and open down the back to the waist, its long fitted skirt reaching the ankles, with detached ash-white sleeves close to the wrist, thin rune-glow-blue seam embroidery and soft grey leather shoes; shoulders and back bare",
+  "palette": [
+   [
+    "gunmetal green",
+    "#48605a"
+   ],
+   [
+    "rune glow blue",
+    "#6fd3f0"
+   ],
+   [
+    "ash white",
+    "#dfe0da"
+   ]
+  ],
+  "kit": "a fine steel engraving chisel and a broad spearhead cut with faintly glowing blue knotwork lines",
+  "variant": "rune-engraving chisel",
+  "work": "Smithing: engraves enchanted patterns into weapons and armour for the armoury",
+  "heritage": "nordic",
+  "skin": "very pale",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-5",
+  "name": "Nordic cowbell caster",
+  "archetypeFamily": "genki",
+  "twist": "A merry Nordic who casts cowbells and rings each new one loudly for the whole camp.",
+  "personality": "merry, loud, generous, tireless",
+  "expression": "a wide, laughing grin with bright eyes",
+  "face": "a Nordic face, a grown woman's, warm and lively, with fair skin, rosy cheeks, deep dimples, rounded high cheekbones, a slightly upturned nose and a wide full-lipped mouth; laughing bright blue eyes; bright blond hair in a fluffy halo of curls around her head, just touching the shoulders",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, rounded capable arms, fair skin with a rosy warmth at the shoulders",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "short side-laced smock over shorts",
+  "clothes": "a very short sleeveless alpine-green wool smock with a scorched hem, laced up both open sides with cherry-pink cord, over fitted cherry-pink wool shorts, with a broad bell-bronze leather tool belt, matching leather wristbands and sturdy bell-bronze ankle boots; arms, sides and thighs bare",
+  "palette": [
+   [
+    "bell bronze",
+    "#b67b34"
+   ],
+   [
+    "alpine green",
+    "#2f8a57"
+   ],
+   [
+    "cherry pink",
+    "#ec6f8f"
+   ]
+  ],
+  "kit": "a long-handled casting ladle and a cluster of new bronze cowbells on a leather strap",
+  "variant": "bell-casting ladle",
+  "work": "Smithing: casts cowbells, harness bells and small bronze fittings at the forge",
+  "heritage": "nordic",
+  "skin": "fair, rosy",
+  "dress": "northern"
+ }
+]

@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-1",
+  "name": "European wig seller",
+  "archetypeFamily": "brat",
+  "twist": "A spoiled European wig seller who insults the first offer and always wins the second.",
+  "personality": "spoiled, sharp-tongued, vain, quick-witted",
+  "expression": "smug half-smile, one eyebrow raised",
+  "face": "a European face, a grown woman's, with powdered fair skin, high cheekbones, a pointed chin and a small upturned nose; narrow blue-violet eyes with long lashes, rose-painted lips; honey-blonde hair in two enormous ringlet tails tied high with lilac bows",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth powdered fair skin",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced bodice with fitted skirt",
+  "clothes": "a lemon brocade bodice laced tight down the front with a square neckline and lilac piping, a lilac satin overskirt cut close to the knee, frilled sage-grey elbow gloves, pale stockings and heeled lemon shoes; shoulders and upper arms bare",
+  "palette": [
+   [
+    "lemon",
+    "#f6e36b"
+   ],
+   [
+    "lilac",
+    "#b79bd6"
+   ],
+   [
+    "sage grey",
+    "#8d9a8c"
+   ]
+  ],
+  "kit": "a carved wooden wig stand with a tall curled silver wig, and a bundle of plain coloured price ribbons",
+  "variant": "wig stand",
+  "work": "Negotiation: trader, selling fine wigs and haggling up the price at the trading house",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-2",
+  "name": "Roman paper merchant",
+  "archetypeFamily": "dandere",
+  "twist": "A bashful Roman paper merchant who whispers fair prices and blushes at every handshake.",
+  "personality": "shy, honest, gentle, careful",
+  "expression": "shy small smile, blushing, eyes slightly lowered",
+  "face": "a Roman face, a grown woman's, with ivory skin, a straight high-bridged nose, a long oval shape and soft full lips; large soft brown eyes under straight brows, a blush over the cheeks; long straight chestnut hair parted to one side and hiding one cheek",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, slim ivory arms and graceful hands",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "shopkeeper's dress",
+  "clothes": "a long dusty-rose shopkeeper's dress with a softly pleated skirt to the ankle and full sleeves buttoned at the wrist, a paper-white fichu crossed over the chest, an ink-blue half apron with deep pockets, and flat dark blue shoes; only face, throat and hands show",
+  "palette": [
+   [
+    "ink blue",
+    "#2c4270"
+   ],
+   [
+    "paper",
+    "#f4eedf"
+   ],
+   [
+    "dusty rose",
+    "#cf9a98"
+   ]
+  ],
+  "kit": "a ribbon-tied sheaf of blank paper samples in soft colours and a small pair of brass hand scales",
+  "variant": "paper samples",
+  "work": "Negotiation: trader, weighing and selling fine paper at honest prices at the trading house",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-3",
+  "name": "Roman wine auctioneer",
+  "archetypeFamily": "idol / diva",
+  "twist": "A radiant Roman wine auctioneer who sings out the bids and makes buying feel glorious.",
+  "personality": "radiant, confident, generous, theatrical",
+  "expression": "dazzling open smile, bright eyes",
+  "face": "a Roman face, a grown woman's, with golden fair skin, a proud aquiline nose, strong arched black brows and wide full lips painted magenta; bright amber eyes lined in dark grape; glossy black waves falling to the hip, with large gold hoop earrings",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, a smooth golden fair waist and shoulders",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "wrap gown with bare waist",
+  "clothes": "a magenta silk wrap gown in two parts, a fitted short-sleeved bodice sewn with gold beads and a long wrapped skirt with a slit to mid-thigh, a sheer-edged grape silk drape sweeping from one shoulder, a jewelled gold girdle, stacked bangles and gold sandals; the waist and one shoulder bare",
+  "palette": [
+   [
+    "magenta",
+    "#c0307a"
+   ],
+   [
+    "grape",
+    "#4b2560"
+   ],
+   [
+    "bright gold",
+    "#f0c040"
+   ]
+  ],
+  "kit": "a gilded auction gavel and a set of small gold wine sample cups",
+  "variant": "wine auction gavel",
+  "work": "Negotiation: broker, auctioning casks of wine to the highest bidder at the trading house",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-4",
+  "name": "European shipping clerk",
+  "archetypeFamily": "ambitious",
+  "twist": "A driven European shipping clerk who treats every signed contract as a step toward the palace.",
+  "personality": "driven, precise, proud, tireless",
+  "expression": "keen, level stare with a faint confident smile",
+  "face": "a European face, a grown woman's, with clear fair skin, a narrow straight nose, sharp cheekbones and a firm jaw; sharp blue eyes under fine angled brows, thin well-shaped lips; auburn hair scraped back into a severe, sleek high tail",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, straight shoulders, clear fair skin",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted company jacket",
+  "clothes": "a navy wool company jacket with fine white pinstripes, cut close and nipped at the waist with two rows of brass buttons, a high starched white collar with a tangerine silk cravat, narrow navy trousers, white gloves and polished black ankle boots; fully covered, the long lean line showing",
+  "palette": [
+   [
+    "navy",
+    "#1c2c50"
+   ],
+   [
+    "white",
+    "#f7f7f5"
+   ],
+   [
+    "tangerine",
+    "#ee8434"
+   ]
+  ],
+  "kit": "a slim brown leather contract case with brass corners and a quill tucked in its strap",
+  "variant": "leather contract case",
+  "work": "Negotiation: broker, settling cargo rates and shipping contracts at the trading house",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-5",
+  "name": "European ribbon seller",
+  "archetypeFamily": "gyaru",
+  "twist": "A glittering, chatty European ribbon seller who knows every fashion and every engagement in town.",
+  "personality": "chatty, stylish, friendly, nosy",
+  "expression": "sparkling grin, eyes wide with gossip",
+  "face": "a European face, a grown woman's, with peachy fair skin, a soft heart shape, a short rounded nose and dimples; big green eyes with peacock-painted lids, glossy coral lips; big glossy caramel curls past the shoulders with one bright pink streak, and dangling gold earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth peachy fair skin",
+  "mark": "",
+  "heightCm": 160,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "two-piece with open bolero",
+  "clothes": "a hot coral silk bandeau edged with gold tassels, a tiny open peacock bolero patterned in gold, a low-slung short coral skirt over matching shorts and hung all round with peacock and gold ribbons, a small bell on the sash, gold anklets and soft slippers; midriff, shoulders and legs bare",
+  "palette": [
+   [
+    "hot coral",
+    "#ff6f61"
+   ],
+   [
+    "peacock",
+    "#127a8a"
+   ],
+   [
+    "soft gold",
+    "#e6c77a"
+   ]
+  ],
+  "kit": "a small wooden ribbon rack hung with bright silk rolls and a gilt hand mirror",
+  "variant": "ribbon rack",
+  "work": "Negotiation: trader, matching ribbons to customers and talking them into more at the trading house",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "catfolk"
+ }
+]

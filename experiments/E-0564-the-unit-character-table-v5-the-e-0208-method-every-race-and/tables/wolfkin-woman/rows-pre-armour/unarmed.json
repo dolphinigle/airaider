@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-1",
+  "name": "Wolfkin close-fighting master",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A severe wolfkin master of close fighting who corrects bad footwork faster than most people can see.",
+  "personality": "severe, exact, observant, fair",
+  "expression": "a cool, level stare with one brow slightly raised",
+  "face": "a striking adult face with deep brown skin, high sharp cheekbones, a straight nose and full, firmly set lips; black hair cropped to the scalp, showing a fine head shape; tall black wolf ears; piercing light-amber eyes under clean, arched brows",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, lean defined arms and shoulders, smooth deep brown skin, a sleek black wolf tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-shouldered body wraps",
+  "clothes": "saffron cotton fighting wraps wound close from one shoulder down to the ankles as a single fitted piece, the other shoulder and both arms bare, a broad indigo cloth belt knotted flat at the waist, rust-red bindings over the shins, bare feet",
+  "palette": [
+   [
+    "saffron",
+    "#f0b428"
+   ],
+   [
+    "indigo",
+    "#372d78"
+   ],
+   [
+    "rust red",
+    "#aa3c28"
+   ]
+  ],
+  "kit": "bare open hands for fast strikes and joint locks, narrow indigo cloth bands at the wrists",
+  "variant": "strikes and joint locks",
+  "work": "leadership: drill trainer who teaches recruits stance, footwork and marching order"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-2",
+  "name": "Wolfkin long-kick fighter",
+  "archetypeFamily": "tomboy",
+  "twist": "A dry, unhurried wolfkin, once a dock hand, who fights with long kicks and stays friendly afterwards.",
+  "personality": "dry, unhurried, sporty, friendly",
+  "expression": "a relaxed, lopsided half-smile with one fang showing",
+  "face": "a handsome, open adult face with light tan skin and freckles across the nose and cheeks, a strong jaw, a slightly broad nose and a wide mouth with one fang showing; sandy-blonde hair in a long, thick rope braid with loose strands at the brow; sandy wolf ears; level grey eyes",
+  "body": "athletic",
+  "bodyText": "very long, powerful legs, toned sporty muscle, firm shoulders, a flat defined stomach, freckled light tan skin, a thick sandy wolf tail",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bandeau and fight trunks",
+  "clothes": "a thick tangerine wrapped bandeau, loose bottle-green fight trunks cut short with a broad pale-buff waistband and pale-buff side stripes, bare stomach, arms and legs, pale-buff cloth wraps around the ankles and insteps, bare toes",
+  "palette": [
+   [
+    "tangerine",
+    "#f28a2e"
+   ],
+   [
+    "bottle green",
+    "#1d4a3c"
+   ],
+   [
+    "pale buff",
+    "#ecd9b0"
+   ]
+  ],
+  "kit": "no weapon but her long sweeping kicks, with padded pale-buff cloth wraps on both ankles",
+  "variant": "long sweeping kicks",
+  "work": "smithing: forge striker who swings the sledge for the smith and hauls iron bars to the fire"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-3",
+  "name": "Wolfkin gentle-hold fighter",
+  "archetypeFamily": "sweetheart",
+  "twist": "A gentle wolfkin who stops fights with firm holds and checks that everyone can stand afterwards.",
+  "personality": "gentle, caring, steady, quietly firm",
+  "expression": "a soft, reassuring smile",
+  "face": "a lovely, heart-shaped adult face with light skin and a warm pink tint on the cheeks, a small rounded nose, soft full lips and gently curved brows; long, soft pinkish-brown hair in a loose low braid with wispy strands framing the face; light brown wolf ears; tender honey eyes with long lashes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, soft arms with quiet strength, smooth light skin, a fluffy light brown wolf tail",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-back wrapped tunic dress",
+  "clothes": "a rose-pink wrapped tunic dress in soft matt cotton, crossed securely at the front and fully open across the back, short fluttering sleeves, a hazel cloth sash at the waist, the skirt ending at mid-thigh over opaque white leggings, flat hazel cloth shoes",
+  "palette": [
+   [
+    "rose pink",
+    "#ec8ea4"
+   ],
+   [
+    "white",
+    "#fdf9f4"
+   ],
+   [
+    "hazel",
+    "#9b7444"
+   ]
+  ],
+  "kit": "empty hands for gentle throws and firm holds, soft white cloth wraps around the palms",
+  "variant": "throws and holds",
+  "work": "doctor: infirmary bonesetter who eases dislocated joints back and helps patients walk again"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-4",
+  "name": "Wolfkin bear-hug wrestler",
+  "archetypeFamily": "lusty",
+  "twist": "A bold, flushed wolfkin wrestler who loves close holds and tells every opponent how strong they feel.",
+  "personality": "bold, flirtatious, hearty, frank, confident",
+  "expression": "flushed cheeks, heavy-lidded eyes and a hungry, open grin",
+  "face": "a sensual, mature adult face with deep tan skin always flushed across the cheeks and nose, strong dark brows, a proud curved nose and full dark lips; thick, wavy black hair falling loose past the shoulders; broad black wolf ears; heavy-lidded, hungry copper eyes",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, sturdy wrestler's arms and shoulders, warm deep tan skin flushed at the shoulders, a bushy black wolf tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "wrestling halter and trunks",
+  "clothes": "a sturdy wrestler-red halter top laced down the front with gold cord over a solid red lining, a bare midriff and back, high-cut red wrestling trunks with gold edging and a wide brown-black leather belt, brown-black knee-high ring boots with gold laces and turned-down red lining",
+  "palette": [
+   [
+    "wrestler red",
+    "#c9252b"
+   ],
+   [
+    "gold",
+    "#e7b53f"
+   ],
+   [
+    "brown black",
+    "#30211e"
+   ]
+  ],
+  "kit": "bare hands for bear hugs and leg locks, brown-black leather wrist cuffs with gold lacing",
+  "variant": "bear hugs, leg locks",
+  "work": "cooking: kitchen hand who kneads the great batches of bread dough and serves in the mess hall"
+ }
+]

@@ -52,7 +52,7 @@
   "mark": "",
   "heightCm": 189,
   "bulge": "none",
-  "clothingFamily": "armored",
+  "clothingFamily": "armored, heavy",
   "clothingSubtype": "ornate half-plate",
   "clothes": "fitted breastplate of overlapping amber-enamelled leaves edged in antique gold, layered antique gold leaf spaulders, bare upper arms, slim gold vambraces, close russet trousers, knee-high russet leather boots with gold trim, long russet velvet train fastened at the back of the belt and falling behind",
   "palette": [
@@ -126,17 +126,17 @@
   "mark": "",
   "heightCm": 192,
   "bulge": "none",
-  "clothingFamily": "skintight",
-  "clothingSubtype": "laced hide suit",
-  "clothes": "close-fitting sleeveless bark-green hide suit tooled with a bark pattern, high neck, cut away to leave both shoulders and arms bare, laced down the sides with foxglove-purple cord, belt of twisted silver roots, matching silver root armband, close bark-green hide boots",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "lamellar, sleeveless champion's coat of long silver plates",
+  "clothes": "a sleeveless coat of long, slender root-silver lamellar plates laced upright in four tiers with foxglove-purple cord, fitted close from a high collar over the chest, stomach and waist, its hem falling to a point at mid-thigh, buckled shut at the left side, bare shoulders and arms, a twisted silver root armband, silver forearm guards, close bark-green hide breeches, tall bark-green boots with silver shin plates",
   "palette": [
-   [
-    "bark green",
-    "#3f5937"
-   ],
    [
     "root silver",
     "#b9c4c0"
+   ],
+   [
+    "bark green",
+    "#3f5937"
    ],
    [
     "foxglove",

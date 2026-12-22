@@ -1,0 +1,167 @@
+[
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-1",
+  "name": "Nordic shield-wall warrior",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A calm Nordic who stands at the centre of the shield wall and never gives ground.",
+  "personality": "calm, steadfast, quiet, protective",
+  "expression": "level, unshaken gaze, mouth closed and firm",
+  "face": "a Nordic face with pale, cool-toned skin, broad high cheekbones, a long straight nose and a heavy square jaw, clean-shaven; steady grey-blue eyes under straight ash-blond brows; long ash-blond hair in two thick braids falling from under an open-faced helm onto his chest",
+  "body": "bara",
+  "bodyText": "huge sculpted bara build, very broad shoulders, thick pecs, hard defined abs, heavy arms, pale cool-toned skin all over",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "full mail with cloak",
+  "clothes": "a long-sleeved dark steel-grey mail shirt to mid-thigh, drawn in at the waist by a wide black leather belt so it lies close over his chest, a plain open-faced iron helm with a short nose guard, a heavy deep-blue wool cloak pinned at one shoulder with a round iron brooch, dark grey wool trousers, white wool leg wraps and black leather boots",
+  "palette": [
+   [
+    "dark mail",
+    "#5a6068"
+   ],
+   [
+    "cloak blue",
+    "#1d3f73"
+   ],
+   [
+    "round-shield white",
+    "#ebe7dc"
+   ]
+  ],
+  "kit": "a straight Viking broadsword with a lobed iron pommel and a large round wooden shield painted white with a plain blue ring and an iron boss",
+  "variant": "broadsword, round shield",
+  "work": "Smithing: links and rivets mail shirts in the armoury",
+  "heritage": "nordic",
+  "skin": "pale",
+  "dress": "northern",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-2",
+  "name": "Nordic sea raider",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A rowdy Nordic sea raider who leads the war songs and fights at the front with mace and shield.",
+  "personality": "rowdy, fearless, hearty, proud",
+  "expression": "wide, toothy battle grin, eyes alight",
+  "face": "a Nordic face with ruddy, wind-reddened skin, full cheeks, a broad strong nose and a heavy brow; bright blue eyes ringed with smeared blue war paint; long, loose, wavy ash-brown hair to the shoulder blades, thick brows and a long ash-brown beard forked into two bone-ringed points",
+  "body": "bear",
+  "bodyText": "big, burly bear build with massive shoulders, a thick chest, a solid round belly and heavy thighs, ruddy skin under thick ash-brown chest and belly hair, hairy forearms and legs, two broad smears of blue war paint over the chest",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with hide trunks",
+  "clothes": "bare-chested under three heavy strings of carved bone beads, thick grey-brown wolf-fur bracers on both forearms, low-slung tan raw-hide trunks laced at both sides and snug across the front, a narrow plain hide belt with nothing hanging from it, bare legs and low grey-brown wolf-fur boots",
+  "lowerGarment": "low-slung tan raw-hide trunks laced at both sides and snug across the front",
+  "palette": [
+   [
+    "wolf pelt",
+    "#8e8375"
+   ],
+   [
+    "blue war paint",
+    "#2a4fb8"
+   ],
+   [
+    "raw hide",
+    "#c08a55"
+   ]
+  ],
+  "kit": "a heavy mace with a knobbed whalebone head on a hide-wrapped haft and an oval shield of stretched raw hide rimmed with wolf fur",
+  "variant": "bone mace, hide shield",
+  "work": "Intimidation: trains new fighters in the Training Pit and toughens them with his roar",
+  "heritage": "nordic",
+  "skin": "ruddy fair",
+  "dress": "wolfkin",
+  "bodyHair": "standard"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-3",
+  "name": "Slavic potter shieldman",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A reluctant Slavic potter who would rather be at home but shields his neighbours bravely.",
+  "personality": "modest, anxious, kind, brave when needed",
+  "expression": "worried brows over a small, resolute smile",
+  "face": "a Slavic face with fair skin, wide soft cheekbones, a rounded broad-tipped nose and a warm flush on the cheeks; worried hazel eyes under thick, upward-tilted brows; short, slightly rumpled mousy brown hair and a neat, full round beard of the same brown",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick potter's forearms and strong, broad hands, sturdy legs, fair skin with a light dusting of brown hair on the chest and a trail down the belly",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over arms and belly",
+  "clothes": "a tight natural linen work shirt smudged with reddish clay, stretched over his arms and round belly with the sleeves rolled to the elbow, a short, close-fitting clay-red padded vest fastened with wooden toggles, dull blue wool trousers held by a wide brown leather belt, and worn brown ankle boots",
+  "palette": [
+   [
+    "potter's clay",
+    "#b5623f"
+   ],
+   [
+    "linen",
+    "#e9ddc3"
+   ],
+   [
+    "dull blue",
+    "#4e6787"
+   ]
+  ],
+  "kit": "a plain iron one-handed war hammer with an ash-wood haft and a tall kite shield painted dull blue with a clay-red border",
+  "variant": "war hammer, kite shield",
+  "work": "Cooking: slow-cooks stews and baked dishes in big clay pots for the mess hall",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "light"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-4",
+  "name": "Slavic knight's squire",
+  "archetypeFamily": "earnest rookie",
+  "twist": "An earnest young Slavic squire who polishes his shield nightly and dreams of true knighthood.",
+  "personality": "earnest, diligent, hopeful, polite",
+  "expression": "bright, determined smile, chin up",
+  "face": "a Slavic face, a handsome young adult man with fair skin and freckles over the nose and cheeks, high wide cheekbones, a straight nose with a slightly upturned tip and a strong, clean-shaven jaw; clear bright blue eyes; pale brown hair cropped short with a little tuft at the front",
+  "body": "bara",
+  "bodyText": "powerful sculpted bara build, broad shoulders, full pecs, crisp abs, thick arms and thighs, fair skin with freckles across the shoulders",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "half-plate with surcoat",
+  "clothes": "simple, brightly polished steel half-plate with round shoulder plates, full arm plates and gauntlets, a sleeveless white surcoat belted over the breastplate and cut short at the hip, a soft green wool scarf around the neck, fitted white breeches, steel knee guards and tall brown leather boots",
+  "palette": [
+   [
+    "bright plate",
+    "#cdd4da"
+   ],
+   [
+    "squire green",
+    "#2fa35a"
+   ],
+   [
+    "white",
+    "#fafaf5"
+   ]
+  ],
+  "kit": "a plain, well-kept arming sword with a straight crossguard and a mirror-polished steel heater shield with a green painted border",
+  "variant": "arming sword, heater shield",
+  "work": "Crafting: saws and planes planks into shield boards and sturdy benches in the workshop",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "western",
+  "bodyHair": "none"
+ }
+]

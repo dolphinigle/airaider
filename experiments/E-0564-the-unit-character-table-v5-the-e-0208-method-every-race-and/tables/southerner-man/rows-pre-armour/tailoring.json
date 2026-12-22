@@ -1,0 +1,203 @@
+[
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-1",
+  "name": "Indian silk weaver",
+  "archetypeFamily": "aesthete",
+  "twist": "A refined Indian silk weaver who lives for colour and dresses every guest like a painting.",
+  "personality": "refined, passionate, discerning, generous",
+  "expression": "a languid, admiring half-smile",
+  "face": "an Indian face with tanned golden-brown skin, long glossy black hair falling over one shoulder, kohl-lined amber eyes, a high-bridged nose, full lips, small gold hoops in pierced ears",
+  "body": "hunk",
+  "bodyText": "tall, broad-shouldered and smooth-muscled, a firm tanned chest and flat stomach",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest (draped shawl)",
+  "clothes": "a wide peacock-blue silk shawl with rose-gold woven borders draped over both shoulders and hanging open over his bare chest, pleated ivory silk trousers gathered at the ankle, a slim rose-gold armlet",
+  "palette": [
+   [
+    "peacock blue",
+    "#0a6f94"
+   ],
+   [
+    "rose gold",
+    "#d9987e"
+   ],
+   [
+    "ivory",
+    "#fbf5e3"
+   ]
+  ],
+  "kit": "a polished wooden silk shuttle and a bundle of jewel-dyed silk skeins",
+  "variant": "silk loom shuttle",
+  "work": "Tailoring: weaves fine patterned silk at the loom",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-2",
+  "name": "Island sailmaker",
+  "archetypeFamily": "gentle giant",
+  "twist": "A big, soft-spoken Island islander who sews great sails and mends sleeping mats for his neighbours.",
+  "personality": "gentle, patient, soft-spoken, kind",
+  "expression": "a shy, warm smile",
+  "face": "a Polynesian islander face with tanned brown skin, dark brown curly hair tied in a topknot, a short soft beard, gentle green eyes, a broad soft nose, high wide cheekbones",
+  "body": "bara",
+  "bodyText": "huge and heavily muscled, a massive tanned chest and thick arms, sculpted abs under the wool",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the arms",
+  "clothes": "a snug heather-purple wool shirt with barley-gold embroidery at the collar and cuffs, stretched tight over his chest and arms, a broad woven spruce-green belt, fitted spruce-green trousers, bare feet",
+  "palette": [
+   [
+    "heather",
+    "#9a78a8"
+   ],
+   [
+    "barley gold",
+    "#d8b24a"
+   ],
+   [
+    "spruce",
+    "#1e5a4c"
+   ]
+  ],
+  "kit": "a long curved bone sail needle, a coil of waxed twine and a rolled pandanus sleeping mat",
+  "variant": "bone sail needle",
+  "work": "Tailoring: sews and patches sailcloth and mends woven mats",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-3",
+  "name": "Desert tent weaver",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grave old Desert tent weaver who once sewed shrouds for soldiers and now makes shelters.",
+  "personality": "grave, quiet, steady, caring",
+  "expression": "a tired, distant gaze",
+  "face": "a Desert face with deep brown weathered skin, short silver waves, a full grey beard, tired deep-set dark brown eyes, a strong hooked nose, a lined brow",
+  "body": "mature",
+  "bodyText": "a strong, lean older build, broad brown shoulders and corded forearms",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long robe with mantle",
+  "clothes": "a long loose camel-and-faded-black striped desert robe to the ankles, a worn dusty-rose wool mantle over his shoulders, a plain rope belt, soft leather sandals",
+  "palette": [
+   [
+    "camel",
+    "#b98b54"
+   ],
+   [
+    "faded black",
+    "#3a3636"
+   ],
+   [
+    "dusty rose",
+    "#c48a86"
+   ]
+  ],
+  "kit": "a flat wooden weaving sword and a thick skein of black goat-hair yarn",
+  "variant": "tent-loom weaving sword",
+  "work": "Tailoring: weaves goat-hair tent cloth on the ground loom",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-4",
+  "name": "Tribal bead worker",
+  "archetypeFamily": "bad boy",
+  "twist": "A cocky Tribal bead worker who laughs at proper dress and makes every warrior look dangerous.",
+  "personality": "cocky, rebellious, playful, bold",
+  "expression": "a crooked, smirking grin",
+  "face": "a Tribal face with rich brown skin, black cornrows ending in turquoise and red beads, smirking brown eyes, a broad nose, a strong square jaw, beaded studs in pierced ears",
+  "body": "hunk",
+  "bodyText": "broad-shouldered and athletic, a bare sculpted brown chest and arms",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with breeches and bead collar",
+  "clothes": "a wide flat collar of turquoise and vermilion beads over his bare chest and shoulders, snug knee-length black hide breeches edged with bead fringes at the knee, a plain black hide belt with nothing hanging from it, beaded wrist cuffs",
+  "lowerGarment": "snug knee-length black hide breeches edged with bead fringes at the knee",
+  "palette": [
+   [
+    "jet",
+    "#17161a"
+   ],
+   [
+    "bead turquoise",
+    "#1fb5a8"
+   ],
+   [
+    "hot vermilion",
+    "#ee4a2b"
+   ]
+  ],
+  "kit": "a long beading needle and looped strings of bright glass beads",
+  "variant": "beading needle",
+  "work": "Tailoring: beads and embroiders collars and war-dress",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-5",
+  "name": "Mediterranean wardrobe keeper",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A devoted Mediterranean wardrobe keeper who presses his master's doublets and guards every loose button.",
+  "personality": "devoted, tidy, calm, dutiful",
+  "expression": "a calm, attentive look",
+  "face": "a Mediterranean face with light olive skin, short tidy chestnut curls, calm brown eyes, a straight nose, a clean-shaven jaw with a dimpled chin",
+  "body": "hunk",
+  "bodyText": "fit and well-built, broad olive shoulders and a firm chest under the doublet",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced quilted doublet with breeches",
+  "clothes": "a tight-laced dove-blue quilted doublet with chestnut piping fitted close to the chest and waist, snug chestnut knee breeches, buttercream stockings, buckled chestnut leather shoes",
+  "palette": [
+   [
+    "dove blue",
+    "#8fa6c4"
+   ],
+   [
+    "buttercream",
+    "#f6e7be"
+   ],
+   [
+    "chestnut",
+    "#6f3b22"
+   ]
+  ],
+  "kit": "a brass charcoal box iron and a small tin of spare buttons",
+  "variant": "brass box iron",
+  "work": "Tailoring: presses, launders and mends the officers' clothes",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "western"
+ }
+]

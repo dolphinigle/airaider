@@ -15,7 +15,7 @@
   "mark": "",
   "heightCm": 190,
   "bulge": "none",
-  "clothingFamily": "armored",
+  "clothingFamily": "armored, heavy",
   "clothingSubtype": "full plate, royal leaf plate",
   "clothes": "fitted full plate of overlapping amethyst-enamelled leaves edged in sunlit gold, a tall gold-rimmed gorget, layered leaf pauldrons and slim plated legs; an open-faced amethyst half-helm with small swept-back gold wings; a short pale blue cape to the waist; only the face and hair show",
   "palette": [
@@ -52,9 +52,9 @@
   "mark": "",
   "heightCm": 184,
   "bulge": "none",
-  "clothingFamily": "armored",
-  "clothingSubtype": "breastplate over sleeveless mail",
-  "clothes": "a weathered copper breastplate strapped over a thigh-length sleeveless shirt of dark mail, muscular arms bare down to short copper bracers; a sun-red scarf wrapped loosely around the neck; dark fitted trousers with strapped copper greaves over sturdy leather boots",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "mail, short-sleeved captain's hauberk with a sun of copper rings",
+  "clothes": "a knee-length hauberk of dark steel mail, tight over his broad chest and abs and split at both sides, a great sun with long rays woven into the chest and belly in bright copper rings, short mail sleeves ending above the elbow to show his muscular arms, long copper forearm guards, a sun-red scarf wrapped loosely around the neck, a wide brown leather belt drawing the mail in at the waist, dark fitted trousers under copper knee guards and greaves, sturdy leather boots",
   "palette": [
    [
     "copper",
@@ -89,9 +89,9 @@
   "mark": "",
   "heightCm": 194,
   "bulge": "none",
-  "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "padded coat straining over the belly",
-  "clothes": "a thick heather-mauve quilted coat to mid-thigh, buttoned tight and straining over the chest and round belly, with a butter-yellow collar and cuffs; a wide oak-brown leather shield strap across the chest and a broad belt under the belly; snug oak-brown wool trousers and heavy round-toed boots",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "padded gambeson, elbow-sleeved, quilted in rings like a round shield",
+  "clothes": "a very thick heather-mauve padded gambeson to mid-thigh, quilted in wide rings that spread out from the middle of his round belly like the face of a round shield, stretched snug over his big chest and buckled shut down one side with oak-brown leather straps, fat butter-yellow padded rolls at the collar and at the elbow-length sleeves, bare thick forearms with oak-brown leather bracers, a broad oak-brown belt under the belly, snug oak-brown wool trousers and heavy round-toed boots",
   "palette": [
    [
     "heather mauve",
@@ -126,9 +126,9 @@
   "mark": "fang or ear: upper half of one long ear gone, long healed",
   "heightCm": 187,
   "bulge": "large",
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "shoulder harness over a bare torso with trunks",
-  "clothes": "a single black leather shoulder strap set with iron spikes, buckled diagonally across a bare chest; fitted black wool trunks with iron studs along the side seams, cut high on the thigh, under a toxic-green belt with nothing hanging from it; black leather wraps on both forearms; tall black boots with rows of iron buckles; bare abs and thighs",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "boiled-leather brawler's jerkin, short-sleeved, with a jagged bear-trap front",
+  "clothes": "a toxic-green boiled-leather jerkin, hard and scuffed and moulded to his huge chest and abs, its two front halves locking shut down the middle in a row of big jagged teeth like a closed bear trap, every tooth rimmed in plain iron, ending at the waist, a stiff black leather collar open at the throat, short black leather sleeves with jagged edges tight on his upper arms, bare forearms with plain iron wrist guards, fitted spike-black wool breeches, a black leather belt with an iron buckle and nothing hanging from it, knee-high black leather boots with iron toe caps",
   "palette": [
    [
     "spike black",
@@ -146,6 +146,6 @@
   "kit": "a short-hafted iron hand axe and a small round black buckler with a long centre spike and a spiked rim",
   "variant": "hand axe, spiked buckler",
   "work": "Intimidation: the Training Pit's trainer, toughening new pit fighters and facing down troublemakers",
-  "lowerGarment": "fitted black wool trunks with iron studs along the side seams"
+  "lowerGarment": "fitted spike-black wool breeches"
  }
 ]

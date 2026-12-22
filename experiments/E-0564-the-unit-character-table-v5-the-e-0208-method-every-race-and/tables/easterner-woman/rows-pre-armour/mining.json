@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-1",
+  "name": "Japanese coal-seam crew mother",
+  "archetypeFamily": "onee-san",
+  "twist": "A motherly Japanese coal miner who teases her crew and brings everyone home for supper.",
+  "personality": "warm, teasing, capable, protective",
+  "expression": "a knowing, affectionate smile with one brow raised",
+  "face": "a Japanese face with light tan skin, a soft oval jaw, a small straight nose, full lips and a beauty spot under the mouth; warm hazel eyes with gently drooping outer corners; dark brown hair in a messy bun under a tied coral cloth, loose strands at the cheeks; a light smudge of coal on one cheek",
+  "body": "voluptuous",
+  "bodyText": "a tall, mature figure with a very full bust, wide hips and soft strong thighs; light tan shoulders, arms and midriff with a miner's firm upper arms",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "chest wrap with a short skirt over shorts",
+  "clothes": "a thick white cotton chest wrap wound firm and flat-knotted at the side, a short coal-black work skirt tied at the waist over close black shorts, a lamp-yellow cord belt, a soft coral headcloth, coal-black forearm covers and sturdy straw-soled work boots; shoulders, midriff and thighs bare",
+  "palette": [
+   [
+    "coal",
+    "#26282c"
+   ],
+   [
+    "lamp yellow",
+    "#f6c545"
+   ],
+   [
+    "soft coral",
+    "#ef8573"
+   ]
+  ],
+  "kit": "a short-handled coal pick and a small brass oil lantern",
+  "variant": "short coal pick",
+  "work": "mining: digs coal from the seam",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-2",
+  "name": "Chinese jade-seam cutter",
+  "archetypeFamily": "kuudere",
+  "twist": "A composed Chinese jade cutter who reads stone at a glance and never raises her voice.",
+  "personality": "composed, precise, observant, quietly caring",
+  "expression": "cool and level, lips closed, eyes attentive",
+  "face": "a Chinese face with fair, clear skin, high smooth cheekbones, a slim high-bridged nose and a fine pointed chin; long, narrow pale green eyes under straight thin brows; ink-black hair in a sleek asymmetrical jaw-length cut, longer on one side and tucked behind the other ear; small jade stud earrings",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle; fair, smooth arms and steady, long-fingered hands",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-piece work hide",
+  "clothes": "a sleeveless one-piece work hide in jade green, tooled all over with a small scale pattern and laced close down both sides to the ankle, a stiff bronze collar, bronze-brown kneepads with ridged plates, a slim ash-grey tool belt, ash-grey fingerless gloves and soft ankle boots; arms bare from the shoulder",
+  "palette": [
+   [
+    "jade",
+    "#4fae84"
+   ],
+   [
+    "ash grey",
+    "#8d8f92"
+   ],
+   [
+    "bronze brown",
+    "#7c5527"
+   ]
+  ],
+  "kit": "a small tapping hammer and a hide roll of fine steel chisels",
+  "variant": "fine chisels",
+  "work": "mining: cuts raw jade cleanly out of the seam",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-3",
+  "name": "Korean rock-breaker convict",
+  "archetypeFamily": "delinquent",
+  "twist": "A loud Korean convict who breaks rock for her sentence and runs the tunnel's card games.",
+  "personality": "loud, defiant, shrewd, loyal to her own",
+  "expression": "a wide, challenging grin, chin up",
+  "face": "a Korean face with light tan skin, broad cheekbones, a strong square-cut jaw and a short straight nose; sharp single-lidded dark eyes under thick angled brows; black hair streaked with red, shaved at the sides and swept back into a thick top tail; a row of plain iron rings in each ear",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; light tan skin, a firm bare stomach and hard, rounded shoulders and arms from the hammer",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-front ragged coat over a band top",
+  "clothes": "a dirty-orange prison coat with the sleeves ripped off and the hem torn ragged, hanging open over a broad off-white cloth band top, heavy gunpowder-grey trousers tucked into iron-toed boots, a wide hide belt with a rough iron buckle and boar-tusk toggles, and iron-studded wrist guards; arms and midriff bare",
+  "palette": [
+   [
+    "dirty orange",
+    "#c66a2b"
+   ],
+   [
+    "gunpowder grey",
+    "#4b4e52"
+   ],
+   [
+    "off-white",
+    "#ddd8c6"
+   ]
+  ],
+  "kit": "a long-handled iron sledgehammer, a thick splitting wedge and a worn deck of picture cards at the belt",
+  "variant": "sledgehammer and wedge",
+  "work": "mining: breaks rock into building stone",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-4",
+  "name": "Japanese mine-prop carrier",
+  "archetypeFamily": "gentle giant",
+  "twist": "A big, soft-hearted Japanese who shoulders the mine's props and always lets others rest first.",
+  "personality": "gentle, patient, strong, selfless",
+  "expression": "a small, kind smile with softened eyes",
+  "face": "a Japanese face with fair skin and pink-flushed cheeks, a broad, round adult face with a soft chin, a low gentle nose and a wide mouth; kind, deep brown eyes under thick, soft brows; glossy black hair in a thick short bob with rounded bangs",
+  "body": "thick",
+  "bodyText": "big, heavy-set and soft, with a round belly, broad hips and thighs, wide shoulders and powerful, padded arms; fair skin at the neck and forearms",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "stretched undershirt with work bib and tight leggings",
+  "clothes": "a close clay-red cotton undershirt with a round neck and long sleeves pushed to the forearm, stretched snug over her arms and belly; over it an oatmeal canvas work bib hung from straps crossed at the back, with one big front pouch for wedges; tight deep-teal work leggings to the ankle; a thick coil of oatmeal rope worn as a shoulder pad for carrying timber; deep-teal split-toed work boots; only neck and forearms show",
+  "palette": [
+   [
+    "clay red",
+    "#a65b45"
+   ],
+   [
+    "oatmeal",
+    "#d8c8a4"
+   ],
+   [
+    "deep teal",
+    "#1d4e55"
+   ]
+  ],
+  "kit": "a great wooden mallet with iron-banded ends and a pouch of timber wedges",
+  "variant": "great wooden mallet",
+  "work": "mining: sets the timber props and hauls the ore carts",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-5",
+  "name": "Chinese rock-salt miner",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A determined Chinese salt miner who fills her baskets first and then helps the others.",
+  "personality": "determined, honest, energetic, helpful",
+  "expression": "bright and resolute, with a ready smile",
+  "face": "a Chinese face with light tan skin and a healthy glow, a heart-shaped face with a firm chin, a neat rounded nose and dimples; large, bright brown eyes with double lids under straight, dark brows; black hair in one thick braid pinned around her head like a crown, short wisps at the temples",
+  "body": "curvy",
+  "bodyText": "a compact hourglass figure with a full bust, a clear waist and round hips; light tan bare arms with toned shoulders, and sturdy legs",
+  "mark": "",
+  "heightCm": 159,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-piece cotton body wrap",
+  "clothes": "a sleeveless one-piece work wrap of salt-white cotton, crossed at the chest and wound close over the body to the knee, held by a wide rose-quartz cloth belt with two narrow cords, steel-blue bindings wrapped tightly around the calves, steel-blue wrist wraps and flat cloth shoes; arms and shoulders bare",
+  "palette": [
+   [
+    "salt white",
+    "#f2f4f6"
+   ],
+   [
+    "rose quartz",
+    "#e5a3a8"
+   ],
+   [
+    "steel blue",
+    "#4a6f96"
+   ]
+  ],
+  "kit": "a double-pointed pickaxe and a bamboo carrying pole with two woven salt baskets",
+  "variant": "double-pointed pickaxe",
+  "work": "mining: digs and carries out rock salt",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern"
+ }
+]

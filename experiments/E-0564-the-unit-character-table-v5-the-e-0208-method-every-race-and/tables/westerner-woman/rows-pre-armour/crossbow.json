@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-1",
+  "name": "European windlass-crossbow sniper",
+  "archetypeFamily": "kuudere",
+  "twist": "An unreadable European sniper who winds her steel crossbow slowly and needs only one bolt.",
+  "personality": "calm, precise, reserved, patient",
+  "expression": "cool, level stare, lips closed, giving nothing away",
+  "face": "a European face with pale cool skin, a long oval shape, high smooth cheekbones, a straight narrow nose and thin dark brows; black hair in a straight jaw-length bob with a sharp blunt fringe; steady ice-blue eyes with long lashes",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle in the shoulders and arms, pale smooth skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted infantry sharpshooter's jacket with kilt",
+  "clothes": "a waist-length umber wool sharpshooter's jacket, closely buttoned, with ice-blue collar and cuffs; a short dull-violet cape over one shoulder; a pleated umber knee-length kilt with an ice-blue hem band; thick dull-violet stockings, black ankle boots, dark leather shooting gloves and a tilted umber beret",
+  "palette": [
+   [
+    "sniper umber",
+    "#4b3a36"
+   ],
+   [
+    "facing ice",
+    "#b8dce6"
+   ],
+   [
+    "dull violet",
+    "#6f5aa0"
+   ]
+  ],
+  "kit": "a long steel-limbed crossbow with a detachable two-handled windlass, and a slim belt case of heavy bolts",
+  "variant": "steel windlass crossbow",
+  "work": "crafting: turns and planes straight wooden shafts, pegs and tool handles in the workshop",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-2",
+  "name": "Roman border-guard arbalester",
+  "archetypeFamily": "tough survivor",
+  "twist": "A hard Roman border guard who survived the last siege and trusts only walls and bolts.",
+  "personality": "hard, wary, stubborn, resourceful",
+  "expression": "narrowed, watchful eyes and a set jaw",
+  "face": "a Roman face with weathered fair skin, a strong high-bridged nose, a square jaw, heavy straight brows and full unsmiling lips; dark umber hair pulled back in a short rough braid with loose strands at the temples; wary grey-green eyes",
+  "body": "curvy",
+  "bodyText": "a compact hourglass figure, a full bust, a clear waist, round hips, firm working arms and strong thighs, weathered fair skin",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced siege leathers with iron kneecaps",
+  "clothes": "scuffed dark brown hide siege leathers cut close from throat to ankle, laced up the front to a high collar with warning-red cord; dull iron kneecaps and riveted iron forearm guards; a broad iron-studded belt, a warning-red cloth band tied round one upper arm, and heavy hobnailed boots",
+  "palette": [
+   [
+    "siege brown",
+    "#5b4231"
+   ],
+   [
+    "dull iron",
+    "#777a7c"
+   ],
+   [
+    "warning red",
+    "#b93a24"
+   ]
+  ],
+  "kit": "a heavy crossbow with a thick iron foot stirrup, an iron belt hook for spanning it, and a hide quiver of broad-headed bolts",
+  "variant": "heavy stirrup crossbow",
+  "work": "mining: breaks and hauls building stone in the quarry",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-3",
+  "name": "European castle crossbow guard",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "An anxious European castle guard who triple-checks her crossbow and then shoots perfectly.",
+  "personality": "anxious, careful, kind, conscientious",
+  "expression": "worried brows, a nervous little smile and a blush",
+  "face": "a European face, an adult woman's, with fair skin quick to blush, soft full cheeks, a gently upturned nose, a small cleft in the chin and arched, worried brows; light brown hair in fluffy shoulder-length curls spilling from under her helmet; bright nervous blue eyes",
+  "body": "curvy",
+  "bodyText": "a soft hourglass figure, a full bust, a clear waist, round hips and smooth thighs, fair skin with a pink flush at the shoulders",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "armored",
+  "clothingSubtype": "half-mail with tabard and kettle hat",
+  "clothes": "a short-sleeved grey mail shirt to the hip under a pale yellow tabard with a plain castle-blue border, belted at the waist; castle-blue quilted sleeves and fitted quilted leggings; brown leather knee boots, and a brightly polished wide-brimmed steel kettle hat",
+  "palette": [
+   [
+    "tabard yellow",
+    "#f5dd7a"
+   ],
+   [
+    "mail grey",
+    "#a3a8ae"
+   ],
+   [
+    "castle blue",
+    "#3c5a8c"
+   ]
+  ],
+  "kit": "a light wooden crossbow with a hinged goat's-foot lever, and a neat blue belt quiver of short bolts",
+  "variant": "goat's-foot crossbow",
+  "work": "tailoring: mends and hems the company's shirts and bed linen in the tailor's shop",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-4",
+  "name": "European convoy crossbow guard",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A faithful European convoy guard who repairs every crossbow at night and takes the first watch.",
+  "personality": "faithful, diligent, steady, warm",
+  "expression": "an open, steady look and a small tired smile",
+  "face": "a European face with rosy fair skin, a broad forehead, a wide friendly mouth, a rounded nose with light freckles and soft thick brows; chestnut hair parted in the middle and worn in two long thick plaits; honest brown eyes",
+  "body": "voluptuous",
+  "bodyText": "a tall, full figure, a very full bust, wide hips, soft strong thighs and sturdy forearms, rosy fair skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "convoy guard's wool dress with fur vest",
+  "clothes": "a thick grey-green wool convoy guard's dress, loose and calf-length, with long sleeves and a deep-red woven band at cuffs and hem; a tan fur vest belted over it with a wide brown leather belt; a deep-red wool hood lying open at the neck, grey-green leg wraps and stout fur-topped boots",
+  "palette": [
+   [
+    "convoy wool",
+    "#7f8f6a"
+   ],
+   [
+    "fur tan",
+    "#b98a5c"
+   ],
+   [
+    "deep red",
+    "#8c2a30"
+   ]
+  ],
+  "kit": "a sturdy wooden hunting crossbow with a horn-faced bow, a fur-covered bolt quiver, and a small belt roll of spare strings and repair tools",
+  "variant": "wooden hunting crossbow",
+  "work": "doctor: washes, feeds and tends the sick in the infirmary",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "northern"
+ }
+]

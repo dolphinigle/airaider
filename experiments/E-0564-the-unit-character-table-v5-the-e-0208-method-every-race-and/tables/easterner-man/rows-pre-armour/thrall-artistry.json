@@ -1,0 +1,242 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-1",
+  "name": "Japanese stage-actor thrall",
+  "archetypeFamily": "showman",
+  "twist": "A magnificent Japanese stage actor who plays to the smallest crowd as if it were a palace.",
+  "personality": "grand, proud, passionate, generous",
+  "expression": "a blazing wide-eyed stare with a proud, theatrical smile",
+  "face": "a Japanese face with fair skin, a strong straight nose, high cheekbones and a firm jaw; intense dark eyes lined in bold black stage paint, sharply angled black brows; a huge swept-back crimson mane falling past his shoulders",
+  "body": "hunk",
+  "bodyText": "tall, muscular hunk build with a broad fair-skinned chest, defined abs and strong forearms",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "costume",
+  "clothingSubtype": "stage warrior",
+  "clothes": "a faded red-and-black stage warrior's robe with oversized square sleeves and a scuffed broad black sash, torn tarnished-gold cords at the chest and sleeves, the worn collar parted to show the top of his chest, over patched black trousers gathered at the shins",
+  "palette": [
+   [
+    "stage red",
+    "#a8433a"
+   ],
+   [
+    "black",
+    "#38343a"
+   ],
+   [
+    "tarnished gold",
+    "#b3934e"
+   ]
+  ],
+  "kit": "a wooden stage sword with chipped black paint and a red cord-wrapped grip",
+  "variant": "wooden stage sword",
+  "work": "Artistry: acts heroic plays and sword dances for the household",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Dramatic",
+  "before": "The leading actor of a famous city theatre",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A rough dark iron cuff sits on each wrist, the two cuffs separate with no chain between them.",
+  "jobPiece": "a wooden stage sword",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-2",
+  "name": "Chinese ribbon-dancer thrall",
+  "archetypeFamily": "narcissist",
+  "twist": "A vain Chinese nobleman who dances with ribbons and believes nobody deserves to watch him.",
+  "personality": "vain, haughty, graceful, spoiled",
+  "expression": "chin raised, a cool look down his nose with a faint superior smile",
+  "face": "a Chinese face with porcelain-fair skin, a fine high-bridged nose, a slim jaw and full, well-shaped lips; long haughty peach-brown eyes under thin arched brows; hip-long glossy black hair, half pinned up with a pale jade hairpin, the rest falling loose; small drop earrings in pierced ears",
+  "body": "slender",
+  "bodyText": "tall, slender adult build with porcelain-fair skin, elegant bare shoulders, clear collarbones and a dancer's lean, toned arms",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare-shouldered dancing robe",
+  "clothes": "a torn pearl-pink silk dancing robe worn off both shoulders, baring his collarbones and upper chest, with very long frayed water sleeves, a narrow pale-jade waist sash and a ripped trailing hem, over loose worn-white silk trousers",
+  "palette": [
+   [
+    "pearl pink",
+    "#d3aaa9"
+   ],
+   [
+    "worn white",
+    "#e3ddd0"
+   ],
+   [
+    "pale jade",
+    "#8fb39c"
+   ]
+  ],
+  "kit": "a slim lacquered wand with one long, worn-white silk ribbon",
+  "variant": "silk ribbon wand",
+  "work": "Artistry: performs court ribbon dances at evening gatherings",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Captured noble",
+  "before": "A count's heir who danced at the imperial court",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a long silk ribbon wand",
+  "keepsake": "a pale jade hairpin"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-3",
+  "name": "Korean story-singer thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sour Korean story-singer who scoffs at applause and sings for the sick anyway.",
+  "personality": "sour, blunt, weary, quietly kind",
+  "expression": "a tired, unimpressed look with one corner of his mouth pulled down",
+  "face": "a Korean face with light tan skin, a broad straight nose, wide cheekbones and a heavy square jaw under dark stubble; heavy-lidded, single-lidded brown eyes with faint shadows beneath; untidy black hair hanging to his shoulders",
+  "body": "bara",
+  "bodyText": "massive bara build with a thick neck, very broad shoulders, a deep light-tan chest, sculpted abs and big heavy hands",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long dishwater-grey hemp coat to the shins, wrapped closed over his broad chest and tied with a faded-maroon cloth strip, with a thick folded collar, oversized frayed cuffs and dull-olive patches, over baggy dull-olive trousers tied at the ankles",
+  "palette": [
+   [
+    "dish grey",
+    "#97968c"
+   ],
+   [
+    "dull olive",
+    "#6f6f50"
+   ],
+   [
+    "faded maroon",
+    "#7f4c4c"
+   ]
+  ],
+  "kit": "a large folding singer's fan of plain, blank cream paper on dark bamboo ribs",
+  "variant": "folding singer's fan",
+  "work": "Artistry: sings long story-songs for the household and the sick",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Resigned",
+  "before": "A market story-singer who mocked greedy officials",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "A broad flat iron collar sits round his neck with a short length of rough iron chain hanging loose from its front, and a separate iron cuff sits on each wrist.",
+  "jobPiece": "a folding singer's fan",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-4",
+  "name": "Japanese pole-climber thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "A roaming Japanese bamboo-pole climber who performs with a smile and dreams of the road.",
+  "personality": "carefree, warm, restless, wistful",
+  "expression": "a soft, easy smile with a faraway look in his eyes",
+  "face": "a Japanese face with sun-tanned skin, a short straight nose, a lean jaw and smile lines at the mouth; far-looking blue eyes under relaxed brows; windblown turquoise hair of medium length with one thin braid beside his cheek; a small wooden ring in one pierced ear",
+  "body": "hunk",
+  "bodyText": "athletic hunk build with a sun-tanned bare chest, firm pecs, tight abs and a climber's powerful shoulders and forearms",
+  "mark": "",
+  "heightCm": 173,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a patched washed-sky-blue tunic with ragged half sleeves, untied and hanging wide open over his bare chest and abs, over loose sand-coloured trousers with a cord waist, rolled below the knee, his feet bare",
+  "palette": [
+   [
+    "washed sky",
+    "#86a3b5"
+   ],
+   [
+    "sand",
+    "#c4ae86"
+   ],
+   [
+    "travel red",
+    "#b0573f"
+   ]
+  ],
+  "kit": "a short, smooth bamboo pole with cord-wrapped grips, no taller than his shoulder",
+  "variant": "short bamboo pole",
+  "work": "Artistry: performs bamboo-pole climbing and balancing tricks",
+  "heritage": "japanese",
+  "skin": "tanned",
+  "dress": "eastern",
+  "disposition": "Longing",
+  "before": "An acrobat who travelled from festival to festival",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A harness of rough hide straps runs over both shoulders and under his pecs to an iron ring at the breastbone, framing his bare chest, with a separate iron cuff on each wrist and an iron ring on each ankle joined by a short chain.",
+  "jobPiece": "a short bamboo pole",
+  "keepsake": "a red traveller's cord knotted round his neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-5",
+  "name": "Chinese palace-bell-player thrall",
+  "archetypeFamily": "brainwashed",
+  "twist": "A solemn Chinese palace bell player who answers only to music and strikes every note on command.",
+  "personality": "solemn, obedient, distant, precise",
+  "expression": "a blank, dreamy gaze with a still, unsmiling mouth",
+  "face": "a Chinese face with fair skin, a smooth oval adult shape, a long straight nose and a strong clean-shaven chin; dreamy, unfocused pale-brown eyes under straight, level brows; smooth black hair drawn up into a neat crown knot without a strand loose",
+  "body": "hunk",
+  "bodyText": "upright hunk build with square shoulders, a solid fair-skinned chest, a trim waist and strong, steady hands",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "court musician's robe",
+  "clothes": "a faded jade-green court musician's robe falling straight to the ankles, with stiff square shoulders, a worn white crossed collar, wide sleeves frayed at the edges, a pale white sash and dulled bronze-coloured trim, neatly closed and darned at the hem",
+  "palette": [
+   [
+    "faded jade",
+    "#7fa08c"
+   ],
+   [
+    "white",
+    "#dcd8ca"
+   ],
+   [
+    "bronze",
+    "#967444"
+   ]
+  ],
+  "kit": "a plain bronze hand bell and a small wooden striker",
+  "variant": "bronze hand bell",
+  "work": "Artistry: plays bell music for meals and ceremonies",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Brainwashed",
+  "before": "A bell player in the imperial palace orchestra",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin collar of rough hide sits close round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a bronze hand bell and striker",
+  "keepsake": ""
+ }
+]

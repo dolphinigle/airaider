@@ -1,0 +1,163 @@
+[
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-1",
+  "name": "Island knee-and-elbow boxer",
+  "archetypeFamily": "tsundere",
+  "twist": "A hot-tempered Island boxer who pulls drowning sailors out and insists he was only swimming past.",
+  "personality": "hot-tempered, proud, brave, secretly caring",
+  "expression": "a flushed scowl, glancing away",
+  "face": "an island face, warm tanned skin, short spiky reddish-brown hair, bright hazel eyes under strong straight brows, a straight nose, a firm jaw, a faint blush across the cheeks, a small gold ring in one ear",
+  "body": "hunk",
+  "bodyText": "tall athletic hunk, broad tanned shoulders, a defined chest and abs, long strong legs",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "boxing trunks",
+  "clothes": "short cherry-red boxing trunks with a mango-cream patterned hem trimmed with small brass bells, bare tanned chest and back, cloud-white cloth wraps on the hands and shins, barefoot",
+  "palette": [
+   [
+    "cherry red",
+    "#e0233f"
+   ],
+   [
+    "cloud",
+    "#eef2f7"
+   ],
+   [
+    "mango cream",
+    "#ffd08a"
+   ]
+  ],
+  "kit": "cloud-white cloth-wrapped fists and shins",
+  "variant": "knee-and-elbow boxing",
+  "work": "Athletics: hauling water to the Work Yard",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-2",
+  "name": "Indian pressure-point master",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A strict Indian martial teacher who strikes pressure points and corrects breathing before anything else.",
+  "personality": "exacting, disciplined, calm, demanding",
+  "expression": "a cool, appraising stare",
+  "face": "an Indian face, warm brown skin, black hair in a short neat crop, a trimmed black moustache, deep-set dark brown eyes, a high-bridged nose, sharp cheekbones",
+  "body": "hunk",
+  "bodyText": "upright, well-proportioned hunk, broad shoulders, a firm chest and strong arms, warm brown skin at the throat and hands",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted training jacket",
+  "clothes": "training-maroon jacket with high collar, closed to the throat and fitted tight over chest and arms, stitched with a bronze scale pattern, broad bell-bronze plated belt, close pale sage trousers wrapped at the ankles",
+  "palette": [
+   [
+    "training maroon",
+    "#74162c"
+   ],
+   [
+    "bell bronze",
+    "#a9803c"
+   ],
+   [
+    "pale sage",
+    "#cad8bf"
+   ]
+  ],
+  "kit": "bare open hands and a slim bronze case of steel healing needles",
+  "variant": "pressure-point palm strikes",
+  "work": "Doctor: pressing out knots and setting joints in the bathhouse",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-3",
+  "name": "Tribal sand-ring wrestler",
+  "archetypeFamily": "golden himbo",
+  "twist": "A sunny, simple Tribal sand wrestler who lifts opponents high and asks if they enjoyed it.",
+  "personality": "sunny, simple, friendly, strong, eager",
+  "expression": "a big beaming grin",
+  "face": "a Tribal face, deep brown skin, short black flat-top curls, wide bright brown eyes, a broad soft nose, full lips, high round cheekbones",
+  "body": "bara",
+  "bodyText": "massive bara, huge sculpted chest and shoulders, sharply defined abs, thick arms and thighs, oiled deep brown skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth",
+  "clothes": "twisted blue wrestling loincloth, bare oiled chest, sunset-amber charm armband on one arm, river-sand cord anklets, barefoot",
+  "palette": [
+   [
+    "wrestling blue",
+    "#2f6fe4"
+   ],
+   [
+    "river sand",
+    "#e5c896"
+   ],
+   [
+    "sunset amber",
+    "#f09a36"
+   ]
+  ],
+  "kit": "bare hands, nothing carried",
+  "variant": "lifting body slams",
+  "work": "Athletics: chopping and stacking logs in the Work Yard",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "lowerGarment": "twisted blue wrestling loincloth"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-4",
+  "name": "Mediterranean tavern bouncer",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A practical Mediterranean bouncer who breaks holds, noses and fights in whatever order works.",
+  "personality": "practical, blunt, unflappable, hard",
+  "expression": "a level, assessing look",
+  "face": "a Mediterranean face, olive skin, a clean-shaved head, a thick black moustache, heavy dark brows over level brown eyes, a broad strong nose, a square jaw",
+  "body": "musclegut",
+  "bodyText": "heavy musclegut, big muscled arms and shoulders over a big round olive belly crossed by a wide old pale gash scar",
+  "mark": "body scar: wide old gash across the belly",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "belly window",
+  "clothes": "bouncer-grey work shirt with the sleeves torn off, cut short above the bare belly, wine-red neckerchief, broad dark olive leather belt, fitted dark olive work trousers, heavy boots",
+  "palette": [
+   [
+    "bouncer grey",
+    "#7a7d80"
+   ],
+   [
+    "dark olive",
+    "#3c4227"
+   ],
+   [
+    "wine stain",
+    "#8e3a52"
+   ]
+  ],
+  "kit": "bare fists, no weapon",
+  "variant": "headbutts and elbows",
+  "work": "Smithing: working the bellows and hammering bar iron at the forge",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
+ }
+]

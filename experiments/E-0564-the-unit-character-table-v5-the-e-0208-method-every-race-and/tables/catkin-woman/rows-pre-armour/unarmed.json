@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-1",
+  "name": "Catkin bear-hug wrestler",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, tender catkin wrestler who hugs her opponents off the ground and sets them down softly.",
+  "personality": "tender, patient, protective, modest",
+  "expression": "a soft, warm smile with kind eyes",
+  "face": "a broad, gentle adult face with warm tan skin, full cheeks, a wide soft nose and a rounded chin; thick straight brows over soft brown eyes with slit pupils; black hair in a high topknot with loose sides falling to the jaw; big grey-brown tabby cat ears",
+  "body": "thick",
+  "bodyText": "very tall and heavy-set, a soft round belly, broad shoulders, big strong arms, wide hips and heavy thighs; warm tan skin; a thick grey-brown tabby tail",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "wrestling two-piece",
+  "clothes": "a broad wrestling-blue cotton chest wrap wound in thick flat layers, high-waisted blue wrestling trunks edged in apple red, a heavy twisted belt of tan rope, tan cloth leg wraps from ankle to knee and bare feet; belly, shoulders, arms and thighs bare",
+  "palette": [
+   [
+    "wrestling blue",
+    "#4178bd"
+   ],
+   [
+    "rope tan",
+    "#cfa873"
+   ],
+   [
+    "apple red",
+    "#d63a3a"
+   ]
+  ],
+  "kit": "bare hands, with apple-red cloth bands wrapped round both wrists",
+  "variant": "bear-hug wrestling",
+  "work": "Cooking: kneads the great batches of bread dough in the kitchen"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-2",
+  "name": "Catkin high-kick fighter",
+  "archetypeFamily": "brat",
+  "twist": "A taunting catkin kick fighter who dodges every blow and asks if that was everything.",
+  "personality": "smug, quick, sharp-tongued, fearless",
+  "expression": "a smug half-smile with one raised brow",
+  "face": "a sharp, elegant adult face with light beige skin, high cheekbones, a narrow straight nose and a pointed chin; narrow, upturned pink-red eyes with slit pupils under thin arched brows; glossy black hair in two neat side buns with long strands framing the cheeks; one small fang at the lip; golden cat ears with black tips",
+  "body": "slender",
+  "bodyText": "tall and willowy, very long toned legs, a narrow waist and light muscle; smooth light beige skin; a slim golden tail with a black tip",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "high-cut leotard with stockings",
+  "clothes": "a sleeveless, high-cut chick-yellow silk leotard with a standing collar and knotted cloth fastenings slanting across the front, a wide jet-brown sash tied at one side, raspberry-pink thigh-high stockings open at the toes and heels, and short jet-brown wrist cuffs; arms, outer hips and upper thighs bare",
+  "palette": [
+   [
+    "chick yellow",
+    "#fde24a"
+   ],
+   [
+    "jet brown",
+    "#2a1d1a"
+   ],
+   [
+    "raspberry pink",
+    "#e33f7e"
+   ]
+  ],
+  "kit": "no weapon, only her kicks, with narrow jet-brown leather bands strapped round both ankles",
+  "variant": "high spinning kicks",
+  "work": "Roguery: entertains guests in the Salon with teasing talk and court charm"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-3",
+  "name": "Catkin open-palm monk",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A calm catkin monk who fights with open palms, stays patient under attack and never boasts.",
+  "personality": "calm, patient, disciplined, humble",
+  "expression": "a level, serene gaze with a closed mouth",
+  "face": "a strong-boned, composed adult face with rich brown skin, a long straight nose, wide cheekbones, a firm square jaw and full lips; serene brown eyes with heavy lids and slit pupils; dark brown hair drawn back smoothly into one very long plait wound once round her neck; plain puma-tan cat ears with dark backs",
+  "body": "athletic",
+  "bodyText": "lean, hard-trained muscle, square firm shoulders, a defined midriff, corded forearms and strong thighs; rich brown skin; a long, smooth puma-tan tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shouldered robe, open side",
+  "clothes": "a knee-length temple-indigo cotton robe draped over one shoulder and open down the other side, over a firm river-stone grey chest wrap and fitted grey knee breeches, held by a broad persimmon cloth belt, with flat straw sandals; one shoulder, both arms and one side of the waist bare",
+  "palette": [
+   [
+    "temple indigo",
+    "#2f4a8c"
+   ],
+   [
+    "persimmon",
+    "#e8772e"
+   ],
+   [
+    "river stone",
+    "#93a19c"
+   ]
+  ],
+  "kit": "bare open hands, with river-stone grey cloth wrapped from wrist to mid-forearm",
+  "variant": "open-palm boxing",
+  "work": "Mining: splits and hauls building stone at the quarry"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-4",
+  "name": "Catkin show wrestler",
+  "archetypeFamily": "lusty",
+  "twist": "A flushed, hearty catkin wrestler who enjoys every hold and says so to the crowd.",
+  "personality": "bold, merry, frank, flirtatious, hearty",
+  "expression": "deeply flushed cheeks, a wide open grin and heavy-lidded eyes",
+  "face": "a lush, lively adult face with golden tan skin and a deep flush across the cheeks and nose; a rounded nose, a wide full-lipped mouth, dimples and a small fang; heavy-lidded hot-amber eyes with slit pupils and long lashes; thick dark red hair in a long, wavy high ponytail with a loose lock over the brow; golden leopard-spotted cat ears with small gold hoops",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft strong waist, wide hips, powerful soft thighs and rounded, sturdy arms; golden tan skin with a light sheen of oil and a flush over the shoulders; a long leopard-spotted tail",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "backless laced bodice with split skirt",
+  "clothes": "a structured hot-coral hide bodice laced up the front with berry-wine cord, with a halter neck and a fully bare back, a wide berry-wine leather belt with brass studs, a pale-sand split skirt to mid-thigh over fitted berry-wine shorts, and laced coral ankle boots; cleavage, back, arms and thighs show",
+  "palette": [
+   [
+    "hot coral",
+    "#ff6a4d"
+   ],
+   [
+    "berry wine",
+    "#7d1c4a"
+   ],
+   [
+    "pale sand",
+    "#f1dbb8"
+   ]
+  ],
+  "kit": "bare hands and a small stoppered flask of wrestling oil hung from her belt",
+  "variant": "oiled wrestling holds",
+  "work": "Doctor: kneads sore muscles and eases stiff joints in the bathhouse"
+ }
+]

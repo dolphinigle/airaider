@@ -52,7 +52,7 @@
   "mark": "",
   "heightCm": 188,
   "bulge": "none",
-  "clothingFamily": "armored",
+  "clothingFamily": "armored, heavy",
   "clothingSubtype": "full plate, enamelled, with a long cape",
   "clothes": "polished silver full plate with dawn-pink enamel on the breastplate, shoulder plates and knees, the breastplate shaped to his chest, a sunrise crest in raised silver, an open-faced silver helm with low swept wings, a long ivory cape with a pink hem",
   "palette": [
@@ -89,16 +89,16 @@
   "mark": "",
   "heightCm": 181,
   "bulge": "none",
-  "clothingFamily": "non-revealing, plain",
-  "clothingSubtype": "hooded cloak over a long robe",
-  "clothes": "long faded madder-red crusader's cloak with a lowered hood and a worn, pale sun emblem on the shoulder, over a loose ankle-length grey-green robe with neat patches at the elbows and hem, a plain pale cord at the waist, old brown leather boots",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "mail, old crusader's calf-length pale-gold hauberk with a cloth sun yoke",
+  "clothes": "a calf-length hauberk of pale-gold mail worn almost white with age, close over his chest and belly and split at the front from the thigh down, its wide sleeves ending at the elbow over grey-green padded sleeves, a broad faded madder-red cloth yoke with a worn pale sun emblem sewn across the shoulders and upper chest, a plain old leather belt, a long faded madder-red cloak with its hood lying down on his back, old brown leather boots",
   "palette": [
    [
     "faded madder",
     "#b98078"
    ],
    [
-    "pale dawn",
+    "pale dawn mail",
     "#f2e6b8"
    ],
    [

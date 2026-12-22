@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-1",
+  "name": "Elf crimson-thread blood mage",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A gentle-voiced elf whose crimson threads bind his enemies while he thanks them for coming.",
+  "personality": "polite, patient, calculating, soft-spoken",
+  "expression": "a gentle closed-lip smile, eyes narrowed",
+  "face": "a fine-boned, ageless adult elf face with pale fair skin, long pointed ears, high cheekbones, a slim straight nose and a smooth narrow jaw; narrow gold eyes under thin arched brows; blood-red hair, long and smooth to the waist, parted at the side and tucked behind one ear",
+  "body": "slender",
+  "bodyText": "tall slender build with long legs, a narrow waist, a lightly toned chest and flat stomach, pale fair skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, silk gown-coat",
+  "clothes": "long silk-white gown-coat with a tall collar, fitted at the waist and open in one narrow line from throat to navel over bare skin, crimson lining showing at the wide cuffs and split hem, pale gold clasp at the waist, tight pale gold trousers, white heeled boots",
+  "palette": [
+   [
+    "silk white",
+    "#f8f3ef"
+   ],
+   [
+    "crimson thread",
+    "#c5112d"
+   ],
+   [
+    "pale gold",
+    "#e5ca86"
+   ]
+  ],
+  "kit": "a loose web of fine glowing crimson threads of blood magic",
+  "variant": "crimson binding threads",
+  "work": "Negotiation: brokers supply contracts and settles prices with visiting merchants at the trading house"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-2",
+  "name": "Elf blood mage mentor",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned elf blood mage who drills young casters the hard way and quietly praises their progress.",
+  "personality": "seasoned, demanding, steady, quietly proud",
+  "expression": "a stern, level gaze with the faint hint of an approving smile",
+  "face": "long pointed elf ears, pale ash-grey skin, a lean, seasoned adult face with defined cheekbones, a strong straight nose and a firm clean-shaven jaw, faint lines at the corners of the eyes, pale red eyes under level black brows, long straight black hair falling smooth to the shoulder blades and tied low at the nape with a plain bone clasp, a single thin silver streak at the left temple",
+  "body": "hunk",
+  "bodyText": "tall and well built with broad shoulders, a firm muscled chest, strong arms and a narrow waist, pale ash-grey skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "sleeveless scale hauberk",
+  "clothes": "a sleeveless black scale hauberk fitted close over the chest and ending at mid-thigh, split at both sides, every edge bound in garnet-red leather, a broad dusk-mauve silk sash wound twice around the waist and knotted at the hip, bare grey arms with laced bone-white leather bracers from wrist to elbow, fitted black wool breeches, tall black boots with garnet-red stitching",
+  "palette": [
+   [
+    "dusk mauve",
+    "#8a6a8e"
+   ],
+   [
+    "garnet",
+    "#8c1c2e"
+   ],
+   [
+    "bone",
+    "#e8dfcc"
+   ]
+  ],
+  "kit": "a floating round shield of many small glowing crimson droplets of blood magic",
+  "variant": "droplet shield",
+  "work": "Leadership: steward who keeps the company's rosters and duty rotas"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-3",
+  "name": "Elf blood-magic researcher",
+  "archetypeFamily": "genius scientist",
+  "twist": "A gruff elf researcher who studies living blood under glass and trusts facts over manners.",
+  "personality": "brilliant, blunt, curious, impatient",
+  "expression": "a sharp, appraising stare with one brow raised",
+  "face": "a distinguished mature elf face with fair skin, long pointed ears, a high forehead, a hooked nose, lean cheeks and fine lines beside the eyes; keen red eyes, a brass-rimmed pale green monocle over one; thick grey hair swept straight back and a short, sharply pointed grey beard",
+  "body": "mature",
+  "bodyText": "trim, upright mature build with square shoulders, a firm chest and a solid waist, fair skin",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "tight buttoned hide coat",
+  "clothes": "ochre hide coat cut skintight over the chest and waist, high collar, one long row of carmine buttons from throat to hip, short split tails, long sealed carmine leather gloves to above the elbow, close dark ochre hide breeches, tall buckled boots, pale green glass vials in a narrow belt",
+  "palette": [
+   [
+    "ochre hide",
+    "#a07a2c"
+   ],
+   [
+    "carmine",
+    "#b81f4a"
+   ],
+   [
+    "lens green",
+    "#b4dcc0"
+   ]
+  ],
+  "kit": "three small glass globes filled with swirling, glowing crimson light",
+  "variant": "crimson glass globes",
+  "work": "Alchemy: brews strengthening tonics and healing salves at the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-4",
+  "name": "Elf crimson-sword blade for hire",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A scarred elf blade for hire who hardens crimson magic into swords and bills by the hour.",
+  "personality": "cold, professional, confident, unsentimental",
+  "expression": "a flat, cold stare with a slight curl of the lip",
+  "face": "a hard, striking adult elf face with deep brown skin, long pointed ears, a square jaw, a broad straight nose and full lips; a long healed slash scar from the brow across the nose to the jaw; cold crimson eyes under heavy white brows; white hair, short and jagged, clean-shaven",
+  "body": "hunk",
+  "bodyText": "tall, hard-muscled build with wide shoulders, thick bare arms and a tight waist, deep brown skin",
+  "mark": "face scar: long healed slash from brow across nose to jaw",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "breastplate over bare skin, sleeveless",
+  "clothes": "dark bronze-green breastplate moulded to the chest and worn over bare skin, thin glowing crimson lines running through the metal, arms and shoulders bare, bronze-green plated war belt over an ash-lilac waist wrap, fitted dark green trousers, plated shin guards and heavy boots",
+  "palette": [
+   [
+    "bronze green",
+    "#2c4a44"
+   ],
+   [
+    "vein crimson",
+    "#d01f3a"
+   ],
+   [
+    "ash lilac",
+    "#b9aec6"
+   ]
+  ],
+  "kit": "a floating broad-bladed sword of hardened crimson light",
+  "variant": "hardened crimson sword",
+  "work": "Smithing: forges and tempers sword blades for the company at the forge"
+ }
+]

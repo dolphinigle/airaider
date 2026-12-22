@@ -106,10 +106,14 @@
   "mark": "",
   "heightCm": 187,
   "bulge": "large",
-  "clothingFamily": "revealing",
-  "clothingSubtype": "open chest, one-sleeved arena jacket",
-  "clothes": "a waist-length faded rose arena jacket with worn gold embroidery and a single long sleeve, the other arm bare, hanging open over a bare chest and abs, a wide scuffed gilded belt with nothing hanging from it, tight ivory breeches with frayed seams, worn rose ankle boots",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "boiled-leather armour jacket, waist-length and double-breasted, harlequin diamonds with puffed elbow sleeves",
+  "clothes": "a battered showman's armour jacket of thick boiled hide, pieced from large harlequin diamonds in scuffed ivory and faded rose, close over his full chest, cut abs and narrow waist and ending at the waist, folded across the front and fastened shut to the collarbones with two rows of worn-gold buttons, broad turned-back ivory lapels, stiff puffed hide sleeves ending at the elbow with one split along its seam, a few diamonds cracked and restitched with rose cord, his scaled forearms bare, a narrow worn-gold cloth waistband with nothing hanging from it, fitted faded-rose trousers with a frayed worn-gold stripe down each outer side, tall scuffed ivory boots with folded tops",
   "palette": [
+   [
+    "ivory",
+    "#d9cfb4"
+   ],
    [
     "faded rose",
     "#bd6f78"
@@ -117,10 +121,6 @@
    [
     "worn gold",
     "#c2a052"
-   ],
-   [
-    "ivory",
-    "#d9cfb4"
    ]
   ],
   "kit": "a staff with a slim curved steel blade at each end and a rose cloth grip",
@@ -131,10 +131,10 @@
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "light",
-  "restraint": "A hinged iron collar with worn gilding is locked round his neck, its front smooth and plain all the way round.",
+  "restraint": "A pair of rough dark iron cuffs is locked on his bare forearms, one broad flat cuff round each wrist, with no chain between them.",
   "jobPiece": "twin-bladed staff",
   "keepsake": "a dried laurel sprig pinned to the jacket's lapel",
-  "lowerGarment": "tight ivory breeches"
+  "lowerGarment": "fitted faded-rose trousers with a frayed worn-gold stripe down each outer side"
  },
  {
   "kind": "thrall",

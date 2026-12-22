@@ -1,0 +1,149 @@
+[
+ {
+  "id": "thrall-intimidation-3",
+  "name": "Tribal war-camp guard thrall",
+  "twist": "A silent Tribal war-camp guard who trains new captives with patience and one steady look.",
+  "job": "Intimidation (top skill of a thrall)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "bone-plate breastplate over clothes",
+   "clothes": "worn-out scuffed breastplate of pale bone plates laced over a faded hide wrap top, bare shoulders and arms, a cracked faded hide skirt to the knee, dull red cord binding at the waist",
+   "palette": [
+    [
+     "bone",
+     "#dcd2bc"
+    ],
+    [
+     "faded hide",
+     "#87694c"
+    ],
+    [
+     "dull red",
+     "#8c4537"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "Rough dark iron fetters join her ankles with a short chain, and a broad flat iron collar sits snug at her throat, its front smooth and plain all the way round."
+  },
+  "after": {
+   "clothingFamily": "revealing",
+   "clothingSubtype": "bone-plate breastplate over clothes",
+   "clothes": "worn-out scuffed breastplate of pale bone plates laced over a faded hide wrap top, bare shoulders and arms, a cracked faded hide skirt to the knee, dull red cord binding at the waist",
+   "palette": [
+    [
+     "bone",
+     "#dcd2bc"
+    ],
+    [
+     "faded hide",
+     "#87694c"
+    ],
+    [
+     "dull red",
+     "#8c4537"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "Rough dark iron fetters join her ankles with a short chain, and a broad flat iron collar sits snug at her throat, its front smooth and plain all the way round."
+  }
+ },
+ {
+  "id": "thrall-melee-4",
+  "name": "Indian palace mace-bearer thrall",
+  "twist": "An unhurried Indian mace fighter who strolls into the arena and wins without a sweat.",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "a breastplate over clothes",
+   "clothes": "a scuffed, dented brass breastplate shaped to the torso, buckled at the sides, over a faded maroon dhoti skirt wrapped to the knee, ivory cloth sash at the waist, bare arms",
+   "palette": [
+    [
+     "faded brass",
+     "#a88a4c"
+    ],
+    [
+     "faded maroon",
+     "#6d3640"
+    ],
+    [
+     "ivory",
+     "#e3dccb"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "none"
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate: a fallen palace knight's battered maroon plate with lotus-petal hip plates",
+   "clothes": "a fallen palace knight's full plate in faded maroon lacquer, scratched to bare steel and edged in tarnished brass: a dented, closed breastplate shaped to her bust with one large round brass lotus on the chest, smooth jointed belly plates buckled shut at both sides, layered petal-shaped hip plates over patched ivory cloth breeches, full thigh, knee and shin plates with plated shoes, a domed right shoulder plate and full arm plates; the left shoulder plate and right gauntlet are gone, leaving that shoulder and hand bare",
+   "palette": [
+    [
+     "faded maroon",
+     "#6d3640"
+    ],
+    [
+     "tarnished brass",
+     "#a88a4c"
+    ],
+    [
+     "ivory",
+     "#e3dccb"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "none"
+  }
+ },
+ {
+  "id": "thrall-magic-3",
+  "name": "Tribal starlight-singer thrall",
+  "twist": "A radiant Tribal star singer whose silver light dazzles the crowd before every bout.",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "revealing",
+   "clothingSubtype": "a dress with a bare back",
+   "clothes": "a faded copper stage gown with a fitted bodice and a wide neck, cut open to the waist at the back, the long skirt split to mid-thigh, its silver bead trim half torn away, a midnight-blue sash at the waist",
+   "palette": [
+    [
+     "faded copper",
+     "#a8673f"
+    ],
+    [
+     "silver",
+     "#b5b6b8"
+    ],
+    [
+     "midnight",
+     "#2f3450"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "Rough dark iron cuffs close around both wrists."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "mail: midnight star mail with a halter neck and a hem short in front and long behind",
+   "clothes": "a sleeveless mail dress of midnight-blue darkened steel rings scattered with small stars of bright silver rings, close over her full bust and belly and buckled shut down the left side, held by a broad copper halter collar with a small cleavage opening below it, a dented copper plate belt at the waist, the torn hem cut to mid-thigh in front and falling to the calves behind, one round copper shoulder plate on the right and the left one gone, bare arms and thighs, tall scuffed dark hide boots with scratched copper shin plates",
+   "palette": [
+    [
+     "midnight",
+     "#2f3450"
+    ],
+    [
+     "silver",
+     "#b5b6b8"
+    ],
+    [
+     "faded copper",
+     "#a8673f"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "Rough dark iron cuffs close around both wrists."
+  }
+ }
+]

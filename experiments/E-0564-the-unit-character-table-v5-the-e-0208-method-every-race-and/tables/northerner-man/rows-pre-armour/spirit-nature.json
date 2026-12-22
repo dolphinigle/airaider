@@ -1,0 +1,168 @@
+[
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-1",
+  "name": "Slavic mushroom forest god",
+  "archetypeFamily": "divine entity",
+  "twist": "A playful Slavic forest god who grows mushrooms with a laugh and loves small offerings.",
+  "personality": "playful, generous, proud, earthy",
+  "expression": "a broad, mischievous grin with bright eyes",
+  "face": "a Slavic face with fair skin and ruddy cheeks, broad high cheekbones, a wide rounded nose and laugh lines; tangled shoulder-length brown hair tinted green at the ends; a full brown beard with soft moss growing through it; thick brows over glowing golden-green eyes",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy shoulders and thick thighs, fair skin flushed pink at the shoulders, a light trail of brown hair down the belly",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth",
+  "clothes": "a thick garland of deep green moss set with violet toadstools over both shoulders, bare chest and round belly, a low-slung brown bark-cloth loincloth on a plain twisted-root cord with nothing hanging from it, moss-green cuffs at the wrists, peach-coloured cord wraps around the calves, bare feet",
+  "palette": [
+   [
+    "toadstool violet",
+    "#7a40e8"
+   ],
+   [
+    "deep moss",
+    "#4a5f2a"
+   ],
+   [
+    "spore peach",
+    "#ffc890"
+   ]
+  ],
+  "kit": "a cluster of glowing violet mushrooms with drifting peach spores, and two knee-high walking root spirits",
+  "variant": "mushrooms and roots",
+  "work": "Alchemy: brews mushroom tonics and healing salves in the alchemy workshop",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "light",
+  "lowerGarment": "a low-slung brown bark-cloth loincloth"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-2",
+  "name": "Nordic sacred-mountain guardian",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Nordic who guards a sacred mountain with a stone spirit beside him.",
+  "personality": "silent, steadfast, patient, protective",
+  "expression": "a steady, level gaze with a closed mouth",
+  "face": "a Nordic face with weathered fair skin, a heavy square brow, a strong straight nose, deep-set steady grey eyes and wind-reddened cheekbones; long dark ash hair falling loose past the shoulders; a heavy dark ash beard to the chest, bound once with a stone ring",
+  "body": "bear",
+  "bodyText": "a huge, broad and thickset build, a deep chest over a solid heavy middle, massive forearms, weathered fair skin under thick dark ash chest and body hair",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long hide cloak",
+  "clothes": "a rough shin-length cloak of layered mountain-grey hides with a wide stiff collar, a loose dark earth-brown wool tunic to the knee, strings of grey stone beads, a broad iron-studded belt, lichen-yellow cord lacing on the sleeves, dark hide trousers and heavy wrapped boots",
+  "palette": [
+   [
+    "mountain grey",
+    "#7a7d79"
+   ],
+   [
+    "lichen yellow",
+    "#c9c355"
+   ],
+   [
+    "dark earth",
+    "#40312a"
+   ]
+  ],
+  "kit": "a waist-high stone spirit of stacked grey boulders patched with yellow lichen, and a fist-sized carved calling stone",
+  "variant": "stone spirit",
+  "work": "Survival: gathers mountain herbs and cures hides in the hunting lodge",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "orcish",
+  "bodyHair": "standard"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-3",
+  "name": "Nordic hare-spirit runner",
+  "archetypeFamily": "genki",
+  "twist": "A lively Nordic who races the wind with his hare spirit and never stops smiling.",
+  "personality": "lively, friendly, restless, optimistic",
+  "expression": "a wide, open smile with shining eyes",
+  "face": "a Nordic face with fair skin and freckles thick across the nose and cheeks, a short straight nose, a strong clean-shaven jaw and dimples; strawberry-blond hair in several short braids swept back from the brow with loose strands at the temples; bright blue eyes under light brows",
+  "body": "hunk",
+  "bodyText": "an athletic, well-muscled runner's build, a firm chest, a defined bare midriff and powerful thighs, fair skin freckled over the shoulders and waist",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "belly window",
+  "clothes": "a cropped hare-tan hide top with long fitted sleeves and a thick pale fur hem ending under the chest, the whole midriff bare, a narrow belt stitched with small flat clover-green feathers with nothing hanging from it, snug meadow-blue wool trousers, soft tan hide ankle boots with fur cuffs, a small bone-bead necklace",
+  "palette": [
+   [
+    "hare tan",
+    "#cfa678"
+   ],
+   [
+    "meadow blue",
+    "#5aa7e0"
+   ],
+   [
+    "clover",
+    "#74b84a"
+   ]
+  ],
+  "kit": "a large long-eared hare spirit glowing clover green, and a small bone whistle on a cord",
+  "variant": "hare spirit",
+  "work": "Animal Handling: feeds, brushes and exercises the livestock in the stables",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "wolfkin",
+  "bodyHair": "none",
+  "lowerGarment": "snug meadow-blue wool trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-4",
+  "name": "Slavic thistle druid",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A disdainful Slavic druid who prefers trees to people and still heals every wounded traveller.",
+  "personality": "disdainful, sharp-tongued, solitary, secretly kind",
+  "expression": "a cool, unimpressed look with one raised brow",
+  "face": "a Slavic face with pale skin, high sharp cheekbones, a long high-bridged nose and a firm thin mouth; long dark brown hair half tied back, the rest falling straight down his back; a short neat dark brown beard; narrow, heavy-lidded green eyes under straight dark brows",
+  "body": "bara",
+  "bodyText": "a tall, powerful build with a massive chest, sculpted abs, broad shoulders and a trim waist, pale skin at the throat and hands",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted tunic with tight leggings",
+  "clothes": "a fitted dark olive wool tunic to mid-thigh, drawn close over the chest and arms, with a high collar and thistle-purple leaf embroidery down one side, leather bracers cut like overlapping leaves, a slim pale bark-coloured belt, tight pale bark leggings and tall dark olive boots",
+  "palette": [
+   [
+    "dark olive",
+    "#4b4f25"
+   ],
+   [
+    "thistle",
+    "#a45fb0"
+   ],
+   [
+    "pale bark",
+    "#cbbfa6"
+   ]
+  ],
+  "kit": "a thistle spirit of long thorned green vines with glowing purple flower heads, and a small pouch of thistle seeds",
+  "variant": "thistle vines",
+  "work": "Alchemy: distils herbs into healing potions and wound salves in the alchemy workshop",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "elven",
+  "bodyHair": "none"
+ }
+]

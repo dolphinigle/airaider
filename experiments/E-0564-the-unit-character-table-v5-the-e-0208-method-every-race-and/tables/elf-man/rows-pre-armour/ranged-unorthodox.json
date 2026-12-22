@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-1",
+  "name": "Elf razor-line fisherman",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A disdainful elf who fights with a razor-edged fishing line and frees smaller prey.",
+  "personality": "scornful, sharp-tongued, patient, secretly merciful",
+  "expression": "a sour, unimpressed look with one corner of the mouth turned down",
+  "face": "ash-grey skin, long pointed ears, a lean adult face with a strong jaw, a straight narrow nose and heavy dark brows; dark blue-black hair, neck-length and wet-looking, pushed back with a few strands stuck to his cheek; narrow sour sea-green eyes; clean-shaven",
+  "body": "hunk",
+  "bodyText": "broad shoulders, firm chest and clear-cut abs in smooth ash-grey skin, strong forearms, trim waist",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "belly window, cropped oiled smock",
+  "clothes": "a dark sea-blue oiled smock cut short above the abs, with a wide oyster-coloured collar and sleeves pushed to the elbow, his whole midriff bare; a broad belt studded with corroded-green bronze fish hooks; fitted oyster canvas trousers rolled to mid-calf; dark sea-blue leather ankle boots",
+  "palette": [
+   [
+    "deep sea",
+    "#14324f"
+   ],
+   [
+    "oyster",
+    "#cfc8bb"
+   ],
+   [
+    "corroded green",
+    "#5f9080"
+   ]
+  ],
+  "kit": "a stout war fishing rod with a corroded-green bronze reel, a thin razor-edged steel line and a cluster of bladed hooks at its end",
+  "variant": "war fishing rod",
+  "work": "Survival: catches and guts river fish for the camp's stores"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-2",
+  "name": "Elf seed-pod gardener",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A sweet elf who fights by throwing seed pods that burst into soft, sticky flowers.",
+  "personality": "sweet, trusting, cheerful, caring",
+  "expression": "a warm, open smile with a light blush",
+  "face": "golden skin, long pointed ears, a handsome young adult face with high cheekbones, a slim straight nose and a defined jaw; peach-pink hair in soft ear-length waves, parted to one side; gentle green eyes under soft straight brows; clean-shaven",
+  "body": "slender",
+  "bodyText": "tall and slim with light, toned muscle, a narrow waist, long legs and even golden skin",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted gardener's jacket and snug breeches",
+  "clothes": "a petal-pink moleskin gardener's jacket, hip-length and cut close to his slim waist, with a sprout-green stand collar, green cuffs and a row of wooden buttons; a seed-brown belt of small round seed pouches; snug cream breeches; seed-brown knee boots with turned-down green tops",
+  "palette": [
+   [
+    "petal pink",
+    "#eda9bd"
+   ],
+   [
+    "sprout",
+    "#93c66b"
+   ],
+   [
+    "seed brown",
+    "#7a5a3c"
+   ]
+  ],
+  "kit": "a seed-brown leather sling pouch full of fat green seed pods, some split open with sticky pink flowers bursting out",
+  "variant": "bursting seed pods",
+  "work": "Nature: raises seedlings and tends the flower and vegetable beds in the garden"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-3",
+  "name": "Elf millstone hurler",
+  "archetypeFamily": "gentle giant",
+  "twist": "A massive, gentle elf who hurls a millstone on a rope and checks nobody is hurt badly.",
+  "personality": "gentle, calm, caring, strong, modest",
+  "expression": "a soft, slightly worried smile",
+  "face": "warm brown skin, long pointed ears, a broad, square-jawed adult face with a wide straight nose and thick white brows; white hair in short thick curls and a short, full white beard; soft amber eyes with smile lines at the corners",
+  "body": "bara",
+  "bodyText": "massive shoulders, a huge chest, sculpted abs, thick arms and heavy thighs in warm brown skin",
+  "mark": "",
+  "heightCm": 195,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a short waistcloth",
+  "clothes": "bare chest and bare abs; a broad flour-white waistcloth of plain, coarse sackcloth, wrapped to mid-thigh and patched at the hem, held by a wide toasted-rye leather belt; thick bright turquoise rope wrapped around both forearms from wrist to elbow; toasted-rye leather sandals laced up bare calves",
+  "palette": [
+   [
+    "flour white",
+    "#efe9dc"
+   ],
+   [
+    "rope turquoise",
+    "#1fb8c8"
+   ],
+   [
+    "toasted rye",
+    "#8a5a34"
+   ]
+  ],
+  "kit": "a round grey millstone as wide as his chest, a thick bright turquoise rope knotted through the hole in its middle",
+  "variant": "roped millstone",
+  "work": "Cooking: grinds the grain and bakes the day's bread in the kitchen"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-4",
+  "name": "Elf venom-flute assassin",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold elf killer who spits venom darts through a silver flute and collects payment silently.",
+  "personality": "cold, silent, precise, greedy",
+  "expression": "a blank, level stare with closed lips",
+  "face": "dusky violet-grey skin, long pointed ears, a narrow, elegant adult face with sharp cheekbones, hollow cheeks and thin dark lips; black hair, long, straight and sleek, falling behind his shoulders from a centre part; pale yellow eyes with no visible pupils under thin arched brows; clean-shaven",
+  "body": "lean",
+  "bodyText": "lean, wiry muscle, a long back with clear shoulder blades, a tight waist and smooth dusky violet-grey skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide with an open back",
+  "clothes": "a sleeveless viper-green laced hide top with a snake-scale pattern, closed high at the front and cut open over the whole back to the waist; a smooth silver collar ring; long night-black fitted gloves to the upper arm; tight night-black hide trousers with venom-yellow lacing down the outer seams; soft viper-green knee boots",
+  "palette": [
+   [
+    "viper green",
+    "#2a5a2c"
+   ],
+   [
+    "venom yellow",
+    "#cfd13a"
+   ],
+   [
+    "night",
+    "#17191c"
+   ]
+  ],
+  "kit": "a long, slim silver flute that is also a blowpipe, and a flat black thigh case of thin darts with venom-yellow tips",
+  "variant": "silver blow-flute",
+  "work": "Artistry: plays the flute for the evening shows in the tavern"
+ }
+]

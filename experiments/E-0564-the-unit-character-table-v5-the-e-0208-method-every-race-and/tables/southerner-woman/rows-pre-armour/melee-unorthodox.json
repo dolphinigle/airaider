@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-1",
+  "name": "Indian war-fan dancer",
+  "archetypeFamily": "idol / diva",
+  "twist": "A dazzling Indian stage dancer who fights with steel-ribbed fan blades and never loses her smile.",
+  "personality": "radiant, proud, graceful, showy, warm",
+  "expression": "a brilliant stage smile, one brow lifted",
+  "face": "an Indian face, rich brown skin, large heavy-lidded dark eyes lined thick with kohl, a fine straight nose, a sharp elegant jaw, full dark-rose lips, gold ear cuffs climbing both ears, very long glossy black hair in one thick braid to the hips wound with gold ornaments",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; rich brown bare arms, collarbones and one long leg",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "dance gown with a cleavage window and thigh slit",
+  "clothes": "fitted mango silk dance gown with a high collar and a keyhole cleavage window, sleeveless, the bodice close to the waist, a full knife-pleated skirt to the ankle slit to mid-thigh on one side, a broad ruby border along every hem, a smoke-violet silk sash knotted at the hip, gold arm cuffs, bare feet with a gold toe ring",
+  "palette": [
+   [
+    "mango",
+    "#f39c2a"
+   ],
+   [
+    "ruby",
+    "#9b1238"
+   ],
+   [
+    "smoke violet",
+    "#6c5b86"
+   ]
+  ],
+  "kit": "two folding war fans with steel ribs and razor-edged steel tips, their leaves of mango and ruby silk",
+  "variant": "twin steel war fans",
+  "work": "Artistry: dances for the camp's evening shows",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-2",
+  "name": "Mediterranean swordfish-bill fisherwoman",
+  "archetypeFamily": "tough survivor",
+  "twist": "A stern Mediterranean fisherwoman who fights with a great swordfish bill bound to a grip.",
+  "personality": "stern, hardy, blunt, dependable, wary",
+  "expression": "a level, unimpressed stare",
+  "face": "a Mediterranean face, sun-weathered light olive skin, black hair pulled into a tight high tail, steady grey eyes, strong dark brows, a high-bridged nose, a firm wide mouth",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, sun-weathered light olive forearms",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted Norse apron-dress",
+  "clothes": "a knee-length faded-indigo Norse apron-dress pinned at both shoulders with oval brass brooches and cut snug to the hips, over a tight oat linen underdress with sleeves rolled to the elbow, a sunflower-yellow bead strand between the brooches, tight oat leggings, sealskin boots",
+  "palette": [
+   [
+    "faded indigo",
+    "#3b4f8a"
+   ],
+   [
+    "sunflower",
+    "#f2c230"
+   ],
+   [
+    "oat",
+    "#e3d6b5"
+   ]
+  ],
+  "kit": "a great swordfish bill bound with tarred cord to a heavy wooden grip, a coil of fishing line at her belt",
+  "variant": "swordfish-bill blade",
+  "work": "Crafting: twists rope and mends net lines in the workshop",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-3",
+  "name": "Desert carpet-beater merchant",
+  "archetypeFamily": "schemer",
+  "twist": "A sly Desert carpet merchant who fights with a weighted iron carpet beater and smiles sweetly.",
+  "personality": "sly, charming, patient, calculating, gracious",
+  "expression": "a sweet smile that does not reach her eyes",
+  "face": "a Desert face, tanned golden-brown skin, long black waves under a jewelled headband with a sheer gauze dust scarf thrown back, kohl-lined amber eyes, a fine arched nose, full lips, gold drop earrings",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, tanned golden-brown waist and shoulders",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "short striped open vest over a bustier with bloomers",
+  "clothes": "a short fig-purple and jade striped silk vest with tasselled hems worn open over a pale-peach silk bustier patterned in fine fig-purple vines, bare midriff, low-slung short jade silk bloomers, a fig-purple sash strung with small bells at the hip, pointed slippers",
+  "palette": [
+   [
+    "fig purple",
+    "#6a2c5a"
+   ],
+   [
+    "jade",
+    "#2f9a7a"
+   ],
+   [
+    "pale peach",
+    "#f6d0b0"
+   ]
+  ],
+  "kit": "a long weighted iron carpet beater with a wound-leather grip, a rolled sample rug at her hip",
+  "variant": "iron carpet beater",
+  "work": "Negotiation: trades rugs and cloth as the company's broker",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-4",
+  "name": "Island board-rider brawler",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A breezy Island islander who fights with a carved iron-edged belly-board and an easy, laughing grace.",
+  "personality": "relaxed, easy-going, cheerful, unhurried, friendly",
+  "expression": "a lazy, sunny half-smile",
+  "face": "a Polynesian islander face, warm brown skin, long sun-bleached wavy hair loose to the waist, hazel eyes, a broad soft nose, high round cheekbones, a shell stud in each ear",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, sun-browned bare midriff and arms",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with shorts",
+  "clothes": "a sleeveless sun-yellow sailcloth vest laced at the front and cropped at the ribs, short ocean-blue breeches belted with knotted rope, a coral cord anklet, bare feet",
+  "palette": [
+   [
+    "sun yellow",
+    "#f7d44a"
+   ],
+   [
+    "ocean",
+    "#1f78b0"
+   ],
+   [
+    "coral",
+    "#ef7055"
+   ]
+  ],
+  "kit": "a hip-high carved hardwood belly-board edged with iron and painted with wave lines",
+  "variant": "iron-edged belly-board",
+  "work": "Athletics: hauls water and stacks driftwood logs in the Work Yard",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern"
+ }
+]

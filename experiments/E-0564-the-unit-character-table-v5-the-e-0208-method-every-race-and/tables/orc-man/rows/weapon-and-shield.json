@@ -15,7 +15,7 @@
   "mark": "",
   "heightCm": 187,
   "bulge": "none",
-  "clothingFamily": "armored",
+  "clothingFamily": "armored, heavy",
   "clothingSubtype": "full plate with surcoat",
   "clothes": "polished blue-steel full plate fitted close to his broad chest and narrow waist, a closed high steel collar, a spotless straight-cut white surcoat falling to the knee, a plain ink-black sword belt, black leather gloves and blue-steel greaves; only his head shows",
   "palette": [
@@ -90,7 +90,7 @@
   "mark": "eye: left eye scarred shut",
   "heightCm": 184,
   "bulge": "none",
-  "clothingFamily": "armored",
+  "clothingFamily": "armored, heavy",
   "clothingSubtype": "mail",
   "clothes": "a heavy short-sleeved shirt of bronze-ringed mail stretched over his big round belly, a thick collar of bristle-brown boar bristle, a wide brown leather belt, a knee-length faded-red leather strip skirt, brown leather bracers and heavy laced boots; his thick forearms are bare above the bracers",
   "palette": [
@@ -127,17 +127,17 @@
   "mark": "",
   "heightCm": 191,
   "bulge": "large",
-  "clothingFamily": "revealing",
-  "clothingSubtype": "belly window",
-  "clothes": "a close-fitting purple shirt with one long sleeve and one arm bare to the shoulder, a wide window cut across the middle showing his sculpted abs, bright green lacing at the collar, a bright green wrap on the bare forearm, tight matte grey hide trousers, a plain grey belt with nothing hanging from it and scuffed grey boots",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "studded leather, double-breasted street guard's jerkin",
+  "clothes": "a hide-grey double-breasted leather jerkin, thick and stiff, its wide front panel folded across his chest and abs and buckled shut on the left with five straps, a double line of steel studs along every edge, a small notch open at the collar, ending at the waist, one long fitted purple sleeve and the other arm bare to the shoulder, a bright green wrap on the bare forearm, tight matte grey hide trousers, a plain grey belt with nothing hanging from it and scuffed grey boots",
   "palette": [
-   [
-    "brawler purple",
-    "#7a2f9c"
-   ],
    [
     "hide grey",
     "#716e70"
+   ],
+   [
+    "brawler purple",
+    "#7a2f9c"
    ],
    [
     "bright green",

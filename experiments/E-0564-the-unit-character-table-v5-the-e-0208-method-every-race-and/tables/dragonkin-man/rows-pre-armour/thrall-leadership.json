@@ -1,0 +1,229 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-1",
+  "name": "Dragonkin palace-captain thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent dragonkin palace captain who directs the work crews with small, exact gestures.",
+  "personality": "silent, disciplined, exact, dependable",
+  "expression": "composed and attentive, mouth closed, level gaze",
+  "face": "gunmetal-blue matt scales with a pale steel lower jaw and throat, a long straight snout, a strong square jaw, flat smooth brows, even horns swept straight back, no head hair: smooth scales over his crown between the horns, steady white-gold eyes",
+  "body": "bara",
+  "bodyText": "massive bara build with a deep chest, heavy square shoulders and sculpted abs, gunmetal-blue scales all over, pale steel scaled chest and belly, thick smooth tail",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a straight slate-grey wool robe-tunic to the knee, worn thin and neatly patched, squared shoulders and long plain sleeves, a flat dull-bronze cloth belt, flat-white trousers bound close at the shins, only his head, hands and tail showing",
+  "palette": [
+   [
+    "slate",
+    "#5f6a72"
+   ],
+   [
+    "flat white",
+    "#cdc8ba"
+   ],
+   [
+    "dull bronze",
+    "#8c7043"
+   ]
+  ],
+  "kit": "a wooden crew tally stick cut with plain notches",
+  "variant": "crew tally stick",
+  "work": "Leadership: steward who sets the household work crews to their tasks",
+  "disposition": "Perfectly trained",
+  "before": "The captain of a palace guard",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "notched wooden crew tally stick",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-2",
+  "name": "Dragonkin temple-steward thrall",
+  "archetypeFamily": "zealot",
+  "twist": "A humble dragonkin temple steward who believes honest work is holy and keeps every crew fed.",
+  "personality": "devout, humble, calm, generous, steadfast",
+  "expression": "a serene, gentle half-smile, soft grey eyes lowered in quiet content",
+  "face": "a calm, handsome dragon face with sand-gold scales and an ivory lower jaw and throat, a long gently tapered snout, smooth rounded brows, fine scale ridges along the jaw, long ivory horns sweeping back in a slow even curve, long dark brown hair growing from his crown and tied back between the horns in a low tail, calm grey eyes",
+  "body": "bara",
+  "bodyText": "massive bara build, huge chest and shoulders, thick arms, sculpted abs, heavy thighs; sand-gold scales all over, ivory scaled chest and belly, a thick sand-gold tail with an ivory underside",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "hooded steward's robe",
+  "clothes": "a long faded russet steward's robe falling to the ankles, worn thin across his broad chest and shoulders, wide sleeves frayed at the hems and patched at one elbow, a frayed ash-grey hood lying back on his shoulders, a plain ash-grey cloth belt knotted at the waist, bare clawed feet",
+  "palette": [
+   [
+    "faded russet",
+    "#8e5a44"
+   ],
+   [
+    "ash grey",
+    "#8f8a82"
+   ],
+   [
+    "saffron cord",
+    "#c49a45"
+   ]
+  ],
+  "kit": "a wide wicker basket of round bread loaves",
+  "variant": "bread basket",
+  "work": "Leadership: steward who plans the stores and feeds the work crews",
+  "disposition": "Serene",
+  "before": "A temple steward who ran its kitchens and storerooms",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A single thong of rough rawhide tied snugly round his thick left forearm.",
+  "jobPiece": "a wide basket of bread loaves",
+  "keepsake": "a faded saffron cord tied round his left horn",
+  "lowerGarment": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-3",
+  "name": "Dragonkin fortress-colonel thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A weary, firm dragonkin colonel who surrendered his fortress to save its townsfolk and now shields his crew.",
+  "personality": "weary, firm, protective, honourable",
+  "expression": "tired but steady, brow low, a grave look",
+  "face": "pine-green matt scales with a fawn lower jaw and throat, a long lean snout, hollow cheeks, a stern brow, battle-worn curved horns with scuffed tips, short cropped iron-grey hair growing from his crown between the horns, right eye brown, left eye clouded white",
+  "body": "hunk",
+  "bodyText": "tall, hard hunk build with broad shoulders, a firm chest and a narrow waist, pine-green scales all over, fawn scaled chest and belly, long strong tail",
+  "mark": "eye: left eye clouded white",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted infantry colonel's coat",
+  "clothes": "a faded rifle-green colonel's coat fitted at the chest and waist, high collar undone at the throat, tarnished brass buttons, empty medal loops, scorched and ragged tails, mud-grey breeches with stained knees, scuffed dark hide boots",
+  "palette": [
+   [
+    "faded rifle green",
+    "#55654f"
+   ],
+   [
+    "mud grey",
+    "#8a8377"
+   ],
+   [
+    "tarnished brass",
+    "#9b8347"
+   ]
+  ],
+  "kit": "a rolled work roster of plain parchment, blank side out, tied with string",
+  "variant": "rolled work roster",
+  "work": "Leadership: steward who shares out the day's labour and rest among the crew",
+  "disposition": "Enduring",
+  "before": "A colonel who surrendered to save a town",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "He wears a rough dark iron manacle on each wrist, the two joined by one short iron chain.",
+  "jobPiece": "rolled parchment work roster",
+  "keepsake": "a dull brass regimental button on a cord around his neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-4",
+  "name": "Dragonkin festival-master thrall",
+  "archetypeFamily": "showman",
+  "twist": "A grand dragonkin festival master who turns every morning muster into a splendid performance.",
+  "personality": "grand, theatrical, warm, confident",
+  "expression": "a wide, beaming stage smile with lifted brows",
+  "face": "glossy sunflower-yellow scales with a white lower jaw and throat, a broad rounded snout, full cheeks, expressive ridged brows, grand upswept horns, no head hair: a wide yellow head frill fanning out behind the horns, bright violet eyes",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick arms and wide shoulders, sunflower-yellow scales all over, white scaled chest and belly, thick frilled tail",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open parade coat over a bare chest",
+  "clothes": "a moth-eaten faded-scarlet parade coat cut short at the front and hanging open over his bare chest and round belly, wide turned-back cuffs, gold braid unravelling at the shoulders and edges, tight dirty-white wool breeches with a flat plain waistband, nothing hanging from it, scuffed tall brown boots",
+  "palette": [
+   [
+    "faded scarlet",
+    "#b04a3c"
+   ],
+   [
+    "gold braid",
+    "#bd9a4c"
+   ],
+   [
+    "dirty white",
+    "#d2cab6"
+   ]
+  ],
+  "kit": "a marshal's wooden cane with a round brass top and a worn gold tassel",
+  "variant": "tasselled marshal's cane",
+  "work": "Leadership: steward who calls the morning muster and sends each crew to work",
+  "disposition": "Dramatic",
+  "before": "The master of a city's great festivals",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "He wears a broad rough iron cuff on each wrist, the two cuffs separate, with no chain.",
+  "jobPiece": "tasselled marshal's cane",
+  "keepsake": "",
+  "lowerGarment": "tight dirty-white wool breeches"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-5",
+  "name": "Dragonkin caravan-foreman thrall",
+  "archetypeFamily": "hero worshipper",
+  "twist": "A steady dragonkin caravan foreman who admires his master's leadership and works hard to learn from it.",
+  "personality": "steady, admiring, hardworking, sincere",
+  "expression": "a warm, respectful half-smile, eyes bright",
+  "face": "warm chestnut scales with an apricot lower jaw and throat, a blunt sturdy snout, a broad adult jaw, small scale ridges along the cheeks, full-grown ridged horns curving back and out, no head hair: smooth scales over his crown between the horns, steady blue eyes",
+  "body": "hunk",
+  "bodyText": "well-built hunk with a full chest, strong forearms, a flat firm stomach and solid thighs, chestnut scales all over, apricot scaled chest and belly, sturdy ridged tail",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a rust-brown homespun tunic pinned up with wooden pegs into the shape of a short fitted coat, snug over his chest and waist, a faded-plum cloth neckband tied neatly at the throat, sleeves folded to the elbow, close patched parchment-coloured trousers, bare clawed feet",
+  "palette": [
+   [
+    "rust brown",
+    "#855640"
+   ],
+   [
+    "parchment",
+    "#cdbd97"
+   ],
+   [
+    "faded plum",
+    "#6f5064"
+   ]
+  ],
+  "kit": "a large iron ring of plain storehouse keys",
+  "variant": "storehouse key ring",
+  "work": "Leadership: steward who opens the storehouses and hands out the day's supplies",
+  "disposition": "Devoted",
+  "before": "A foreman of long-distance trade caravans",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "iron ring of storehouse keys",
+  "keepsake": ""
+ }
+]

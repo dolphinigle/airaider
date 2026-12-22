@@ -1,0 +1,228 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-1",
+  "name": "Catkin swordsmith thrall",
+  "archetypeFamily": "craftsman",
+  "twist": "A tireless catkin swordsmith who folds each blade patiently and respects the steel.",
+  "personality": "patient, tireless, disciplined, respectful",
+  "expression": "calm and focused, steady eyes, mouth closed",
+  "face": "a handsome adult tiger's face, orange-brown fur with clean black stripes, white muzzle and cheeks, a broad straight nose bridge, a strong square jaw, focused gold eyes under heavy brows; thick black hair growing out of his crown fur, tied in a high topknot behind his clear round ears",
+  "body": "bara",
+  "bodyText": "bara furry build, huge shoulders and forearms, a deep white-furred chest, sculpted abs, thick striped thighs, a long striped tail",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "fundoshi with bare chest",
+  "clothes": "a snug white cotton fundoshi gone grey, wound flat with its ends tucked away behind, a rolled greyed-cotton towel headband, scorch-brown padded cloth shin guards tied with cord, bare feet; chest, belly, arms and thighs bare",
+  "lowerGarment": "a snug white cotton fundoshi gone grey, wound flat with its ends tucked away behind",
+  "palette": [
+   [
+    "greyed cotton",
+    "#b9b3a5"
+   ],
+   [
+    "scorch brown",
+    "#5b4334"
+   ],
+   [
+    "dull indigo",
+    "#4b5a78"
+   ]
+  ],
+  "kit": "a long-handled forging hammer with a heavy square iron head",
+  "variant": "swordsmith's forging hammer",
+  "work": "Smithing: forges and folds blades for the armoury",
+  "disposition": "Enduring",
+  "before": "A swordsmith who ran a small mountain forge",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle on each wrist, the two joined by a long iron chain, and a plain rawhide cord collar close round his neck.",
+  "jobPiece": "a forging hammer",
+  "keepsake": "an indigo silk sword tassel, tied to the side knot of his headband"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-2",
+  "name": "Catkin horseshoe smith thrall",
+  "archetypeFamily": "nice guy",
+  "twist": "A friendly catkin horseshoe smith who greets every customer and happily helps his fellow thralls.",
+  "personality": "friendly, helpful, honest, cheerful",
+  "expression": "a warm open smile, bright eyes",
+  "face": "a friendly, good-looking adult tabby's face, light brown fur with darker brown stripes on the brow and cheeks, white muzzle and chin, a wide pink-brown nose, full cheeks over a solid jaw, bright hazel eyes; upright ears, short sleek striped fur over his crown, no head hair",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, big muscles with a big round belly, thick arms, a white bib down the throat and chest, white paws, a thick ringed tail",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight wool tunic strained over arms and belly",
+  "clothes": "a faded leaf-green wool tunic with a short neck laced in horseshoe-grey cord and sleeves cut off at the elbow, stretched tight over his arms, chest and round belly, singed-brown wool trousers with grey knee patches, scuffed brown ankle boots; only the white bib at his throat and his forearms show",
+  "palette": [
+   [
+    "faded leaf green",
+    "#76895a"
+   ],
+   [
+    "singed brown",
+    "#5c4637"
+   ],
+   [
+    "horseshoe grey",
+    "#7f8080"
+   ]
+  ],
+  "kit": "a pair of long iron tongs gripping a glowing orange horseshoe",
+  "variant": "tongs and horseshoe",
+  "work": "Smithing: makes horseshoes and stable ironwork at the forge",
+  "disposition": "Devoted",
+  "before": "A village smith who shod horses at a crossroads",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A simple rope belt tied round his waist with one small blank tin tag at the hip.",
+  "jobPiece": "a glowing horseshoe in iron tongs",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-3",
+  "name": "Catkin armour smith thrall",
+  "archetypeFamily": "rival",
+  "twist": "A fiercely competitive catkin armour smith who must outwork every other hammer in the forge.",
+  "personality": "competitive, proud, stubborn, hard-working",
+  "expression": "a hot, challenging glare, one fang bared in a sneer",
+  "face": "a sharp, striking adult lynx's face, silver fur with faint grey flecks, pale muzzle and pointed cheek ruffs, a narrow nose bridge, fierce teal eyes with dark rims; tall ears with black tufts, a small nick in the right one; spiky grey hair with white tips swept up from his crown fur between the ears",
+  "body": "hunk",
+  "bodyText": "hunk furry build, compact and hard-muscled, round shoulders, a pale grey furry chest, tight abs, strong lean legs, a short black-tipped tail",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sleeveless jerkin, open chest",
+  "clothes": "a faded-violet sleeveless smith's jerkin of thick quilted cloth, split down the front to the waist over his bare chest and abs, dull copper studs along its frayed edges, tight scorched-black trousers with burn holes at the thighs, battered black work boots; arms bare to the shoulder",
+  "palette": [
+   [
+    "faded violet",
+    "#6b5580"
+   ],
+   [
+    "scorched black",
+    "#3a3430"
+   ],
+   [
+    "copper",
+    "#a8693f"
+   ]
+  ],
+  "kit": "a ball-faced armourer's hammer with a short ash-wood handle",
+  "variant": "ball-faced armourer's hammer",
+  "work": "Smithing: shapes breastplates and helmets for the armoury",
+  "disposition": "Defiant",
+  "before": "An armour smith who won every guild contest",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A riveted dark iron collar round his neck, an iron cuff on each wrist joined by a short chain, and an iron shackle on one ankle with a heavy chain fixed to the forge.",
+  "jobPiece": "a ball-faced hammer",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-4",
+  "name": "Catkin hinge-maker thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grave catkin cannoneer who now makes door hinges and prefers their quiet purpose.",
+  "personality": "grave, quiet, steady, gentle",
+  "expression": "a sober, distant look, lips closed, brow slightly lowered",
+  "face": "a rugged, handsome adult puma's face, dusty tan fur, white muzzle and chin with dark edges beside the nose, a long straight nose bridge, a heavy jaw; the right eye warm brown, the left eye clouded milky white; small rounded ears, short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "bara furry build, towering and broad-backed, a massive cream-furred chest, sculpted abs, powerful arms, a long heavy dark-tipped tail",
+  "mark": "eye: the left eye clouded white",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "long-sleeved blanket tunic",
+  "clothes": "a coarse powder-grey field blanket sewn into a long-sleeved tunic to mid-thigh, a broad faded-blue stripe across the chest and hem, dark powder stains on the shoulders, heavy field-brown trousers, thick scorched brown cloth mitts, flat rope-soled shoes; covered from neck to ankle, the cloth hanging square from his huge shoulders",
+  "palette": [
+   [
+    "powder grey",
+    "#74716c"
+   ],
+   [
+    "field brown",
+    "#7c6749"
+   ],
+   [
+    "faded blue",
+    "#5c6f86"
+   ]
+  ],
+  "kit": "a large iron door hinge and a flat iron file",
+  "variant": "hinge and file",
+  "work": "Smithing: makes hinges, latches and door fittings at the forge",
+  "disposition": "Resigned",
+  "before": "A cannoneer who mended guns through a long siege",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A plain rough iron cuff round each ankle, with no chain between them.",
+  "jobPiece": "an iron hinge and a file",
+  "keepsake": "a flattened lead button on a cord round his neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-5",
+  "name": "Catkin forge-god thrall",
+  "archetypeFamily": "divine entity",
+  "twist": "A haughty catkin forge god who still expects offerings while he hammers mortal iron.",
+  "personality": "haughty, majestic, demanding, unbowed",
+  "expression": "chin high, a cool, scornful half-smile",
+  "face": "a regal, beautiful adult lion's face, gleaming copper-gold fur, pale gold muzzle and chin, a long noble nose bridge, high cheekbones, glowing orange eyes with dark lids; a flowing flame-red mane sweeping back from his brow and down past his shoulders, rounded gold ears clear above it",
+  "body": "hunk",
+  "bodyText": "hunk furry build, statuesque, wide shoulders and a narrow waist, a pale gold furry chest, carved abs, long strong legs, a tail with a flame-red tuft",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a short pleated wrap",
+  "clothes": "a broad cracked-bronze sunburst collar lying flat over his collarbones and shoulders, a short ember-orange pleated wrap to mid-thigh with frayed, flaking gilding at the hem, a wide ash-black cloth waistband, worn bronze-trimmed sandals; chest, belly, upper arms and legs bare",
+  "palette": [
+   [
+    "ember orange",
+    "#b2623a"
+   ],
+   [
+    "cracked bronze",
+    "#8f6f42"
+   ],
+   [
+    "ash black",
+    "#3c3734"
+   ]
+  ],
+  "kit": "a bronze ritual hammer with a flame-shaped pattern on its heavy head",
+  "variant": "bronze ritual hammer",
+  "work": "Smithing: hammers iron bars and fine metal fittings at the forge",
+  "disposition": "Captured noble",
+  "before": "A forge god worshipped in a volcano temple",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A massive rough iron bracer on each forearm, the two joined by a thick dark chain, and an iron fetter on each ankle joined by a short chain.",
+  "jobPiece": "a bronze ritual hammer",
+  "keepsake": ""
+ }
+]

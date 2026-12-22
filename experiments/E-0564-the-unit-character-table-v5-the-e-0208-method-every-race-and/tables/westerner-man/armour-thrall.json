@@ -1,0 +1,737 @@
+[
+ {
+  "id": "thrall-artistry-2",
+  "name": "Roman arena-trumpeter thrall",
+  "twist": "A solemn Roman arena trumpeter who plays the same clear call each evening without fail.",
+  "job": "Artistry (top skill of a thrall)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "embossed parade cuirass",
+   "clothes": "worn-out parade armour: a dented aged-bronze cuirass shaped to the chest and abs, its embossed laurel pattern rubbed smooth, over a short-sleeved faded-red tunic with a frayed skirt ending above the knee, dust-coloured cloth wraps round the shins and scuffed sandals; thick arms and thighs bare",
+   "palette": [
+    [
+     "aged bronze",
+     "#94703f"
+    ],
+    [
+     "faded red",
+     "#95443b"
+    ],
+    [
+     "dust",
+     "#b7aa92"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A rough dark iron cuff on his left wrist is joined by a short chain to a ring on the side of a wide rawhide belt, and a plain iron anklet sits on each ankle."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "embossed parade cuirass",
+   "clothes": "worn-out parade armour: a dented aged-bronze cuirass shaped to the chest and abs, its embossed laurel pattern rubbed smooth, over a short-sleeved faded-red tunic with a frayed skirt ending above the knee, dust-coloured cloth wraps round the shins and scuffed sandals; thick arms and thighs bare",
+   "palette": [
+    [
+     "aged bronze",
+     "#94703f"
+    ],
+    [
+     "faded red",
+     "#95443b"
+    ],
+    [
+     "dust",
+     "#b7aa92"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A rough dark iron cuff on his left wrist is joined by a short chain to a ring on the side of a wide rawhide belt, and a plain iron anklet sits on each ankle."
+  }
+ },
+ {
+  "id": "thrall-leadership-1",
+  "name": "Roman mercenary-captain thrall",
+  "twist": "A cold Roman mercenary captain who directs the work crews as he once directed hired men.",
+  "job": "Leadership (top skill of a thrall)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "muscle cuirass over a short tunic",
+   "clothes": "a scratched black-bronze muscle cuirass moulded to the chest and abs, several shoulder straps missing, over a frayed worn-grey sleeveless tunic ending at mid-thigh, a faded rust-red cloth sash at the waist, scuffed hide sandals laced up the calves, arms and lower thighs bare",
+   "palette": [
+    [
+     "black bronze",
+     "#4f4538"
+    ],
+    [
+     "worn grey",
+     "#8b8985"
+    ],
+    [
+     "rust",
+     "#8b4d31"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A rough dark iron cuff on each wrist, the two joined by a short iron chain, and a riveted iron collar with one small ring at the front."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "muscle cuirass over a short tunic",
+   "clothes": "a scratched black-bronze muscle cuirass moulded to the chest and abs, several shoulder straps missing, over a frayed worn-grey sleeveless tunic ending at mid-thigh, a faded rust-red cloth sash at the waist, scuffed hide sandals laced up the calves, arms and lower thighs bare",
+   "palette": [
+    [
+     "black bronze",
+     "#4f4538"
+    ],
+    [
+     "worn grey",
+     "#8b8985"
+    ],
+    [
+     "rust",
+     "#8b4d31"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A rough dark iron cuff on each wrist, the two joined by a short iron chain, and a riveted iron collar with one small ring at the front."
+  }
+ },
+ {
+  "id": "thrall-melee-1",
+  "name": "European fallen-knight thrall",
+  "twist": "A bitter European knight who despises his old lords and shields weaker fighters with his morningstar.",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "half-plate, battered breastplate over a padded jacket",
+   "clothes": "a dented steel breastplate riding up over his round belly, one broken shoulder plate on the left, a short dull-crimson padded arming jacket with frayed sleeves ending at the waist, faded tan hide straps, tight grey padded breeches with worn knees, scuffed tan boots",
+   "palette": [
+    [
+     "dented steel",
+     "#8c8f91"
+    ],
+    [
+     "faded tan",
+     "#a08863"
+    ],
+    [
+     "dull crimson",
+     "#7f3b3e"
+    ]
+   ],
+   "lowerGarment": "tight grey padded breeches",
+   "restraint": "A rough dark iron cuff on each wrist, the two joined by a long slack chain, and a rough iron collar round his neck, its front plain all the way round."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "half-plate, battered breastplate over a padded jacket",
+   "clothes": "a dented steel breastplate riding up over his round belly, one broken shoulder plate on the left, a short dull-crimson padded arming jacket with frayed sleeves ending at the waist, faded tan hide straps, tight grey padded breeches with worn knees, scuffed tan boots",
+   "palette": [
+    [
+     "dented steel",
+     "#8c8f91"
+    ],
+    [
+     "faded tan",
+     "#a08863"
+    ],
+    [
+     "dull crimson",
+     "#7f3b3e"
+    ]
+   ],
+   "lowerGarment": "tight grey padded breeches",
+   "restraint": "A rough dark iron cuff on each wrist, the two joined by a long slack chain, and a rough iron collar round his neck, its front plain all the way round."
+  }
+ },
+ {
+  "id": "thrall-melee-3",
+  "name": "Roman standard-guard thrall",
+  "twist": "A grave Roman standard guard who survived his lost legion and fights with shield and short sword.",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "torn one-shouldered mail shirt",
+   "clothes": "a torn mail shirt of battered iron rings, cut down to the waist and hanging off the right shoulder so that arm and half the chest are bare, its left sleeve worn over a faded-madder padded sleeve, a wide faded-madder cloth wound round the waist, long dust-brown wool breeches patched at the knees and ending above bare ankles, worn strapped sandals",
+   "palette": [
+    [
+     "battered iron",
+     "#77797b"
+    ],
+    [
+     "faded madder",
+     "#8c4a41"
+    ],
+    [
+     "dust brown",
+     "#7b6a56"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A plain rough iron cuff sits round each ankle, with no chain between them."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "mail, legionary's short-sleeved shirt with doubled shoulder straps and an S-shaped chest hook, western dress",
+   "clothes": "an old legion mail shirt of battered iron rings, close over his deep chest and abs and ending at the hips, two broad straps of doubled mail coming forward over the shoulders and joined across the breastbone by one large S-shaped iron hook, every edge bound in faded-madder hide, a few rust spots and patches mended with thick wire, short mail sleeves over faded-madder wool sleeves to the elbow, a plain dust-brown hide belt, long dust-brown wool breeches patched at the knees and ending above bare ankles, worn strapped sandals",
+   "palette": [
+    [
+     "battered iron",
+     "#77797b"
+    ],
+    [
+     "faded madder",
+     "#8c4a41"
+    ],
+    [
+     "dust brown",
+     "#7b6a56"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A plain rough iron cuff sits round each ankle, with no chain between them."
+  }
+ },
+ {
+  "id": "thrall-ranged-5",
+  "name": "Roman javelin-thrower thrall",
+  "twist": "A brooding Roman javelin thrower who waits quietly until the gate opens and his fury begins.",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "one-shouldered gladiator armour",
+   "clothes": "a cracked bronze guard of layered plates over the right shoulder, held by two wide worn-black hide straps crossing the bare chest, a dented bronze belt plate, a torn black tunic skirt to mid-thigh with a ragged dried-red hem, dried-red cloth bound round the shins, strapped sandals",
+   "palette": [
+    [
+     "cracked bronze",
+     "#8f6b3b"
+    ],
+    [
+     "worn black",
+     "#39373a"
+    ],
+    [
+     "dried red",
+     "#7d3a33"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A dark iron chain loops round each shoulder and through each armpit, crossing at an iron ring between his shoulder blades, with a short-spiked iron collar round his neck and a thick iron cuff on each wrist."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "bronze plate cuirass, sleeveless, hammered into a snarling lion's face, gladiator, western dress",
+   "clothes": "a battered sleeveless arena cuirass of thick cracked bronze, its whole front hammered into one great snarling lion's face, the brow and mane spreading over his deep chest and the open jaws over his abs, dented and scratched, buckled shut at both sides with worn-black hide straps and ending at the waist, both arms bare, a torn black wool tunic skirt to mid-thigh with a ragged dried-red hem, dried-red cloth bound round the shins, strapped sandals",
+   "palette": [
+    [
+     "cracked bronze",
+     "#8f6b3b"
+    ],
+    [
+     "worn black",
+     "#39373a"
+    ],
+    [
+     "dried red",
+     "#7d3a33"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A dark iron chain loops round each shoulder and through each armpit, crossing at an iron ring between his shoulder blades, with a short-spiked iron collar round his neck and a thick iron cuff on each wrist."
+  }
+ },
+ {
+  "id": "thrall-spirit-3",
+  "name": "Roman hearth-temple guard thrall",
+  "twist": "A resolute Roman hearth-temple guard whose bronze serpent spirit coils protectively before his fellow fighters.",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "bronze plate collar over a long robe",
+   "clothes": "a broad collar of overlapping green-tarnished bronze plates covering the shoulders and upper chest, two plates missing at the left edge, over a long-sleeved, ankle-length ivory linen robe frayed at the hem and drawn close across the huge chest, one dented dark-bronze guard on the right forearm, worn sandals",
+   "palette": [
+    [
+     "tarnished green",
+     "#5f7f6d"
+    ],
+    [
+     "ivory",
+     "#d3c8ac"
+    ],
+    [
+     "dark bronze",
+     "#7a5a36"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A thin rope belt is knotted round his waist over the robe, with one small blank wooden tag hanging at the hip."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "half-plate, antique bell-shaped bronze cuirass with a flared waist rim and greaves, western dress",
+   "clothes": "an ancient temple guard's bell-shaped cuirass of thick bronze tarnished green, smooth and rounded over his huge chest and hard belly, two large raised spirals curling across the chest, a short upright neck rim and a wide rim flaring outward at the waist, dented and buckled shut at both sides with dark-bronze buckles, bare arms with one dented dark-bronze guard on the right forearm, a frayed ivory linen skirt to the knee, plain dark-bronze greaves over the shins, worn sandals",
+   "palette": [
+    [
+     "tarnished green",
+     "#5f7f6d"
+    ],
+    [
+     "ivory",
+     "#d3c8ac"
+    ],
+    [
+     "dark bronze",
+     "#7a5a36"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A thin rope belt is knotted round his hips over the linen skirt, just below the flared rim of the cuirass, with one small blank wooden tag hanging at the side."
+  }
+ },
+ {
+  "id": "thrall-ranged-4",
+  "name": "European forest-outlaw thrall",
+  "twist": "A jeering European forest outlaw who shoots his heavy crossbow brilliantly and mocks the master's box.",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "slashed studded brigandine",
+   "clothes": "a close dark-leaf-green hide brigandine set with dull iron studs, slashed across the ribs to show skin and missing its left sleeve so the arm is bare, a dull-purple padded sleeve on the right arm, a frayed purple sash at the waist, tight tan hose ripped at the thigh and knee, scuffed low boots",
+   "palette": [
+    [
+     "dark leaf",
+     "#46533a"
+    ],
+    [
+     "ripped tan",
+     "#a68960"
+    ],
+    [
+     "dull purple",
+     "#67506e"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A rigid dark iron bar holds his two wrist cuffs a forearm's length apart, a broad flat iron collar sits round his neck, its front smooth and plain all the way round, and iron fetters with a short chain join his ankles."
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "slashed studded brigandine",
+   "clothes": "a close dark-leaf-green hide brigandine set with dull iron studs, slashed across the ribs to show skin and missing its left sleeve so the arm is bare, a dull-purple padded sleeve on the right arm, a frayed purple sash at the waist, tight tan hose ripped at the thigh and knee, scuffed low boots",
+   "palette": [
+    [
+     "dark leaf",
+     "#46533a"
+    ],
+    [
+     "ripped tan",
+     "#a68960"
+    ],
+    [
+     "dull purple",
+     "#67506e"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A rigid dark iron bar holds his two wrist cuffs a forearm's length apart, a broad flat iron collar sits round his neck, its front smooth and plain all the way round, and iron fetters with a short chain join his ankles."
+  }
+ },
+ {
+  "id": "thrall-smithing-5",
+  "name": "European mercenary-farrier thrall",
+  "twist": "An unfeeling European mercenary farrier who shoes horses for his keep and calls it another contract.",
+  "job": "Smithing (top skill of a thrall)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "plate shoulders over a gambeson",
+   "clothes": "dull steel shoulder plates, split at the edges and dented, strapped over a faded-violet quilted gambeson, its sleeves cut off at the elbows and its collar open at the throat, sturdy hide-brown work trousers with scuffed knees, heavy worn brown boots",
+   "palette": [
+    [
+     "faded violet",
+     "#67607d"
+    ],
+    [
+     "dull steel",
+     "#8b8f93"
+    ],
+    [
+     "hide brown",
+     "#6d4e37"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A rough dark iron manacle is locked round each wrist, the two joined by a chain long enough to work with, and a plain iron cuff sits on each ankle over his boots."
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "plate shoulders over a gambeson",
+   "clothes": "dull steel shoulder plates, split at the edges and dented, strapped over a faded-violet quilted gambeson, its sleeves cut off at the elbows and its collar open at the throat, sturdy hide-brown work trousers with scuffed knees, heavy worn brown boots",
+   "palette": [
+    [
+     "faded violet",
+     "#67607d"
+    ],
+    [
+     "dull steel",
+     "#8b8f93"
+    ],
+    [
+     "hide brown",
+     "#6d4e37"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A rough dark iron manacle is locked round each wrist, the two joined by a chain long enough to work with, and a plain iron cuff sits on each ankle over his boots."
+  }
+ },
+ {
+  "id": "thrall-spirit-4",
+  "name": "European forest-warden thrall",
+  "twist": "A mild European forest warden whose mossy badger spirit does most of the fighting for him.",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "hide armour over wool",
+   "clothes": "a cracked bark-brown hide cuirass mended with thick moss-green stitching, strapped wide round the big belly, over a patched moss-green wool shirt with thick full sleeves, roomy mushroom-coloured wool trousers, scuffed and split hide boots cut low at the ankle",
+   "palette": [
+    [
+     "bark",
+     "#6a4f38"
+    ],
+    [
+     "moss green",
+     "#6d7d4a"
+    ],
+    [
+     "mushroom",
+     "#b7a68c"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A thick cuff of coiled rope is tied round each ankle above the boot, with no lead between them."
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "hide armour over wool",
+   "clothes": "a cracked bark-brown hide cuirass mended with thick moss-green stitching, strapped wide round the big belly, over a patched moss-green wool shirt with thick full sleeves, roomy mushroom-coloured wool trousers, scuffed and split hide boots cut low at the ankle",
+   "palette": [
+    [
+     "bark",
+     "#6a4f38"
+    ],
+    [
+     "moss green",
+     "#6d7d4a"
+    ],
+    [
+     "mushroom",
+     "#b7a68c"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A thick cuff of coiled rope is tied round each ankle above the boot, with no lead between them."
+  }
+ },
+ {
+  "id": "thrall-intimidation-4",
+  "name": "European fallen-count thrall",
+  "twist": "A cruel European count who smiles at frightened captives and enjoys breaking their confidence slowly.",
+  "job": "Intimidation (top skill of a thrall)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "revealing",
+   "clothingSubtype": "open front, torn-away shirt with order sash",
+   "clothes": "a black silk dress shirt with its whole front torn away from collar to hem, the chest and abs bare, its high ruffled collar and long sleeves still on, one cuff ripped off and the other whole, a frayed bottle-green order sash with a dull-ruby edge worn from the right shoulder to the left hip, tight faded-black breeches, scuffed bottle-green heeled shoes with tarnished buckles",
+   "palette": [
+    [
+     "bottle green",
+     "#2f4d43"
+    ],
+    [
+     "black",
+     "#2f2d31"
+    ],
+    [
+     "dull ruby",
+     "#85323e"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A hinged dark iron collar is joined by a chain down his bare chest to an iron manacle on each wrist, and a barred iron muzzle hangs loose on its rawhide strap just below the collar, leaving his face clear."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, courtly puffed-and-slashed plate, western dress",
+   "clothes": "scratched bottle-green enamelled full plate forged to look like a nobleman's puffed and slashed doublet, a breastplate moulded to his chest and narrow waist and buckled shut at the sides, round ribbed plates swelling at the shoulder and upper arms with dull-ruby enamel in the slashes, slim plates down the forearms, thighs and shins edged in black, the left shoulder plate torn away over a black padded sleeve, both gauntlets gone, pointed black steel shoes",
+   "palette": [
+    [
+     "bottle green",
+     "#2f4d43"
+    ],
+    [
+     "black",
+     "#2f2d31"
+    ],
+    [
+     "dull ruby",
+     "#85323e"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A hinged dark iron collar is joined by a chain down the front of his breastplate to an iron manacle on each wrist, and a barred iron muzzle hangs loose on its rawhide strap just below the collar, leaving his face clear."
+  }
+ },
+ {
+  "id": "thrall-negotiation-3",
+  "name": "Roman amber-trader thrall",
+  "twist": "A wise Roman caravan trader of the amber road who bargains calmly and deals fairly with everyone.",
+  "job": "Negotiation (top skill of a thrall)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "non-revealing, plain",
+   "clothingSubtype": "long travelling coat",
+   "clothes": "a long, faded amber travelling coat to the calves with deep wide sleeves and worn olive trim, closed over a yellowed-white high-necked shirt, loose yellowed-white trousers and scuffed olive felt boots",
+   "palette": [
+    [
+     "yellowed white",
+     "#d6ccb1"
+    ],
+    [
+     "amber",
+     "#b97f35"
+    ],
+    [
+     "olive",
+     "#797546"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "none"
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "mail, calf-length caravan rider's coat with broad hide borders, northern dress",
+   "clothes": "a calf-length riding coat of tarnished olive-bronze mail rings, split at the front from the thigh down and buckled shut from collar to waist with worn amber hide straps, wide sleeves ending at the elbow, broad borders of tooled amber hide round the neck, sleeves and hem, a palm-sized patch of rings torn out at one hip, over a yellowed-white high-necked shirt with long sleeves, loose yellowed-white trousers and scuffed amber hide boots",
+   "palette": [
+    [
+     "olive bronze",
+     "#797546"
+    ],
+    [
+     "amber",
+     "#b97f35"
+    ],
+    [
+     "yellowed white",
+     "#d6ccb1"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "none"
+  }
+ },
+ {
+  "id": "thrall-athletics-3",
+  "name": "European harbour-foreman thrall",
+  "twist": "A bold European harbour foreman who led the dockers' revolt and still speaks for everyone.",
+  "job": "Athletics (top skill of a thrall)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "non-revealing, body-hugging",
+   "clothingSubtype": "strained work shirt and tight trousers",
+   "clothes": "a battered sailcloth-cream docker's shirt with faded red stripes, strained tight over chest and arms, its sleeves split open along the biceps, its hem tucked in, tight tar-brown canvas trousers stained and patched at the knees, a plain rope belt with nothing hanging from it, scuffed dark hide boots",
+   "palette": [
+    [
+     "faded red",
+     "#a5483f"
+    ],
+    [
+     "tar brown",
+     "#3f342e"
+    ],
+    [
+     "sailcloth",
+     "#cfc3a6"
+    ]
+   ],
+   "lowerGarment": "tight tar-brown canvas trousers",
+   "restraint": "A broad dark iron collar with one chain running down to a manacle on the left wrist and another to a manacle on the right wrist, both pulled taut across his chest, and an iron fetter on each ankle joined by a short chain."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "brigandine, sleeveless and waist-length, rivets in threes, western dress",
+   "clothes": "a sleeveless brigandine of faded red canvas over steel plates, stretched tight over his huge chest and abs and ending at the waist, dark iron rivets set all over it in groups of three, buckled shut down the front with four tar-brown hide straps, the canvas ripped at one side to show the rusty plates beneath, a frayed sailcloth lining at the neck and armholes, thick arms bare, tight tar-brown canvas trousers stained and patched at the knees, a plain rope belt with nothing hanging from it, scuffed dark hide boots",
+   "palette": [
+    [
+     "faded red",
+     "#a5483f"
+    ],
+    [
+     "tar brown",
+     "#3f342e"
+    ],
+    [
+     "sailcloth",
+     "#cfc3a6"
+    ]
+   ],
+   "lowerGarment": "tight tar-brown canvas trousers stained and patched at the knees",
+   "restraint": "A broad dark iron collar with one chain running down to a manacle on the left wrist and another to a manacle on the right wrist, both pulled taut across his chest, and an iron fetter on each ankle joined by a short chain."
+  }
+ },
+ {
+  "id": "thrall-melee-4",
+  "name": "European cutlass-brawler thrall",
+  "twist": "A vicious European cutlass brawler who laughs in the arena and swings at his guards as readily.",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skimpy",
+   "clothingSubtype": "bare-chested with sailor breeches",
+   "clothes": "a bare chest under a torn off-white neckerchief, a frayed black sash wound flat round the waist and tucked in with nothing hanging from it, tight wine-and-off-white striped sailor breeches torn at the knee, bare calves, cracked black buckled shoes",
+   "palette": [
+    [
+     "wine stripe",
+     "#7c3b48"
+    ],
+    [
+     "off-white",
+     "#cfc5b0"
+    ],
+    [
+     "black",
+     "#333136"
+    ]
+   ],
+   "lowerGarment": "tight wine-and-off-white striped sailor breeches torn at the knee",
+   "restraint": "A heavy dark iron bracer covers each forearm, the two joined by a thick chain that hangs across his bare abs, with a broad flat iron collar round his neck and an iron fetter on each ankle joined by a short chain."
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "padded arming jack, sleeveless striped boarding jack, western dress",
+   "clothes": "a thick sleeveless padded boarding jack in broad upright stripes of faded wine and off-white, each stripe stuffed into a fat hard roll, tight over his chest and abs and ending at the waist, buckled shut down the front with five black hide straps, a stiff low collar, old blade cuts across the ribs with pale stuffing showing, thick arms bare, tight black sailor breeches torn at the knee with nothing hanging over them, bare calves, cracked black buckled shoes",
+   "palette": [
+    [
+     "wine stripe",
+     "#7c3b48"
+    ],
+    [
+     "off-white",
+     "#cfc5b0"
+    ],
+    [
+     "black",
+     "#333136"
+    ]
+   ],
+   "lowerGarment": "tight black sailor breeches torn at the knee",
+   "restraint": "A heavy dark iron bracer covers each forearm, the two joined by a thick chain that hangs across the front of his padded jack, with a broad flat iron collar round his neck and an iron fetter on each ankle joined by a short chain."
+  }
+ },
+ {
+  "id": "thrall-animal-handling-4",
+  "name": "European master-shearer thrall",
+  "twist": "A proud European master shearer who takes every fleece off whole and works with steady care.",
+  "job": "Animal Handling (top skill of a thrall)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skintight",
+   "clothingSubtype": "laced hide jerkin and breeches",
+   "clothes": "a scuffed worn-tan sleeveless hide jerkin laced tight up both sides, the lacing showing strips of bare ribs and waist, snug over his broad chest, its hem patched with faded juniper-green cloth, tight darker tan hide breeches with juniper-green patches on both knees, fleece-white wool tufts caught in the seams, scuffed hide ankle boots",
+   "palette": [
+    [
+     "worn saddle tan",
+     "#9a6f45"
+    ],
+    [
+     "faded juniper",
+     "#5b7064"
+    ],
+    [
+     "fleece white",
+     "#d9d0bc"
+    ]
+   ],
+   "lowerGarment": "",
+   "restraint": "A length of coarse rope is tied round each ankle with a short slack span between them, and a rough dark riveted iron collar circles his neck, a short iron chain hanging from its front."
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "boiled-leather cuirass, upright ridges with a fleece lining, western dress",
+   "clothes": "a sleeveless cuirass of thick boiled hide in faded juniper green, pressed into deep upright ridges and moulded hard to his broad chest and waist, buckled shut at both sides with worn tan straps and ending at the hips, a thick roll of fleece-white lining turned out at the collar and armholes, the front dented and scuffed pale by rams' horns, one lower corner cracked off, powerful arms bare, tight worn-tan hide breeches with juniper-green patches on both knees, scuffed hide ankle boots",
+   "palette": [
+    [
+     "faded juniper",
+     "#5b7064"
+    ],
+    [
+     "worn saddle tan",
+     "#9a6f45"
+    ],
+    [
+     "fleece white",
+     "#d9d0bc"
+    ]
+   ],
+   "lowerGarment": "",
+   "restraint": "A length of coarse rope is tied round each ankle with a short slack span between them, and a rough dark riveted iron collar circles his neck, a short iron chain hanging from its front."
+  }
+ },
+ {
+  "id": "thrall-melee-1",
+  "name": "European fallen-knight thrall",
+  "twist": "A bitter European knight who despises his old lords and shields weaker fighters with his morningstar.",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "half-plate, battered breastplate over a padded jacket",
+   "clothes": "a dented steel breastplate riding up over his round belly, one broken shoulder plate on the left, a short dull-crimson padded arming jacket with frayed sleeves ending at the waist, faded tan hide straps, tight grey padded breeches with worn knees, scuffed tan boots",
+   "palette": [
+    [
+     "dented steel",
+     "#8c8f91"
+    ],
+    [
+     "faded tan",
+     "#a08863"
+    ],
+    [
+     "dull crimson",
+     "#7f3b3e"
+    ]
+   ],
+   "lowerGarment": "tight grey padded breeches",
+   "restraint": "A rough dark iron cuff on each wrist, the two joined by a long slack chain, and a rough iron collar round his neck, its front plain all the way round."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, fallen knight's quartered plate, western dress",
+   "clothes": "a fallen knight's battered full plate in dented steel, its deep breastplate and rounded belly plate painted in four large quarters, two dull crimson and two bare steel, the paint scraped and flaking, buckled shut at the sides with faded tan hide straps, a large round shoulder plate on the left and the right one gone to show a crimson padded sleeve, plated arms with both gauntlets missing, steel plates strapped round the thighs, knees and shins over tight grey padded breeches with nothing over the front, dented steel shoes",
+   "palette": [
+    [
+     "dented steel",
+     "#8c8f91"
+    ],
+    [
+     "dull crimson",
+     "#7f3b3e"
+    ],
+    [
+     "faded tan",
+     "#a08863"
+    ]
+   ],
+   "lowerGarment": "tight grey padded breeches",
+   "restraint": "A rough dark iron cuff on each wrist, the two joined by a long slack chain, and a rough iron collar round his neck, its front plain all the way round."
+  }
+ }
+]

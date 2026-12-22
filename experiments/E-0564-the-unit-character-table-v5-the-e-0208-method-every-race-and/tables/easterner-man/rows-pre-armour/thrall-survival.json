@@ -1,0 +1,243 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-1",
+  "name": "Korean winter-trapper thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A patient Korean winter trapper who reads fresh snow silently and never returns without food.",
+  "personality": "patient, silent, hardy, dependable",
+  "expression": "calm and level, lips closed, watchful eyes",
+  "face": "a Korean face with wind-chapped fair skin, high flat cheekbones reddened by cold, a straight nose, single-lidded still dark eyes under straight black brows, a short neat black beard, long black hair bound low at the nape",
+  "body": "hunk",
+  "bodyText": "broad-shouldered hunk build, firm chest and defined abs, strong forearms, fair skin chapped pink at the hands and neck",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a thick pine-bark-brown felt coat to the knees, patched and frayed, closed with wooden toggles up to the neck, cuffs edged with scraps of grey fur, snow-white cloth wrappings wound round the lower legs over rough brown trousers, straw-stuffed felt shoes",
+  "palette": [
+   [
+    "bark brown",
+    "#6f5947"
+   ],
+   [
+    "fur grey",
+    "#a09a90"
+   ],
+   [
+    "snow",
+    "#dcdad2"
+   ]
+  ],
+  "kit": "a coil of thin snare cord with small wooden pegs",
+  "variant": "snare cord",
+  "work": "Survival: traps hares and small game in the winter forest and brings the meat and pelts home",
+  "heritage": "korean",
+  "skin": "fair, wind-chapped",
+  "dress": "eastern",
+  "disposition": "Enduring",
+  "before": "A winter trapper who fed a mountain village",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron cuff on each wrist over the fur-scrap cuffs, the two joined by a long dark iron chain, and a flat rough hide collar tied with cord, its front smooth and plain all the way round.",
+  "jobPiece": "a coil of snare cord",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-2",
+  "name": "Japanese mountain-god thrall",
+  "archetypeFamily": "divine entity",
+  "twist": "A proud Japanese mountain god who gathers wild herbs and still expects a respectful bow.",
+  "personality": "proud, majestic, demanding, dignified",
+  "expression": "chin high, a cool imperious look down the nose",
+  "face": "a Japanese face with glowing light tan skin, a long elegant jaw, a high slim nose, narrow upswept imperious gold eyes, fine dark orange brows, a full proud mouth, clean-shaven, floor-trailing autumn-orange hair, smooth and heavy, pinned back at one temple",
+  "body": "hunk",
+  "bodyText": "tall sculpted hunk build, wide chest, carved abs, smooth heavy shoulders, glowing light tan skin on the bare arms and flanks",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutouts, ceremonial robe with open sides",
+  "clothes": "a tattered maple-red sleeveless ceremonial robe, faded and torn at the hem, its sides open from armpit to hip to show bare arms, ribs and flanks, tied at the waist with a tarnished braided gold rope, over loose worn white trousers gathered at the ankles",
+  "palette": [
+   [
+    "maple red",
+    "#ad4b35"
+   ],
+   [
+    "tarnished gold",
+    "#b8984d"
+   ],
+   [
+    "white",
+    "#dfd9ca"
+   ]
+  ],
+  "kit": "a shallow woven basket of fresh wild herbs",
+  "variant": "herb basket",
+  "work": "Survival: gathers wild mountain herbs and roots for the kitchen and the infirmary",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Captured noble",
+  "before": "A mountain god honoured by the valley villages",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain wound several times round his chest and upper arms, pulled taut over the muscle and pinning the upper arms to his sides with the forearms free, and a broad flat iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a basket of wild herbs",
+  "keepsake": "a gold maple leaf hair ornament"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-3",
+  "name": "Chinese river-fisherman thrall",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned Chinese river fisherman who teaches beginners his nets and enjoys his settled days.",
+  "personality": "seasoned, patient, good-humoured, content",
+  "expression": "an easy closed-mouth smile, eyes crinkled",
+  "face": "a handsome older Chinese face with weathered light tan skin, deep laugh lines, broad cheekbones, a strong rounded nose, warm crinkled brown eyes, thick grey brows, short brushed-back grey hair and a short white chin beard",
+  "body": "mature",
+  "bodyText": "fit mature build, solid chest, thick rope-hardened forearms, sturdy calves, weathered light tan skin",
+  "mark": "",
+  "heightCm": 171,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug reed-brown quilted jerkin without sleeves, cross-tied at one side and patched in river grey, a dull orange cloth belt, tight river-grey trousers rolled to the knees, bare arms and calves, worn straw sandals",
+  "palette": [
+   [
+    "reed brown",
+    "#93805a"
+   ],
+   [
+    "river grey",
+    "#7a8889"
+   ],
+   [
+    "dull orange",
+    "#b07a4c"
+   ]
+  ],
+  "kit": "a round hand casting net with small clay weights",
+  "variant": "casting net",
+  "work": "Survival: nets river fish for the kitchen and teaches new fishers to cast",
+  "heritage": "chinese",
+  "skin": "light tan, weathered",
+  "dress": "eastern",
+  "disposition": "Content in slavery",
+  "before": "A river fisherman with forty years on the water",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a hand casting net",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-4",
+  "name": "Korean royal-hunt-master thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A scornful Korean former royal hunt master who despises courtly hunters and now tracks deer alone.",
+  "personality": "scornful, blunt, solitary, skilled",
+  "expression": "a curled lip and a flat, unimpressed stare",
+  "face": "a rugged Korean face with tanned skin, a heavy square jaw under thick dark stubble, a broad straight nose, hooded contemptuous brown eyes, deep lines beside the mouth, ragged grey-black hair hanging to the jaw, one nicked ear",
+  "body": "bara",
+  "bodyText": "massive bara build, huge chest and shoulders, sculpted abs, thick arms and thighs, tanned skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long coat, split hunting coat",
+  "clothes": "a long faded-mud hunting coat to the shins, split high at both sides for riding, scuffed and patched at the elbows, its quilted storm-grey hood lying down on the back, a dry-grass-coloured cloth sash, baggy storm-grey trousers tied at the ankles, battered felt boots",
+  "palette": [
+   [
+    "faded mud",
+    "#7e6a52"
+   ],
+   [
+    "storm grey",
+    "#6b7074"
+   ],
+   [
+    "dry grass",
+    "#b5a66c"
+   ]
+  ],
+  "kit": "a rolled tawny deerskin tied with cord",
+  "variant": "rolled deerskin",
+  "work": "Survival: tracks deer alone and brings venison and hides home",
+  "heritage": "korean",
+  "skin": "tanned",
+  "dress": "eastern",
+  "disposition": "Resigned",
+  "before": "A royal hunt master who insulted his prince",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A rough dark riveted iron collar sits close round his thick neck above the coat, its front smooth and plain all the way round.",
+  "jobPiece": "a rolled deerskin under one arm",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-5",
+  "name": "Japanese honey-gatherer thrall",
+  "archetypeFamily": "golden himbo",
+  "twist": "A cheerful, simple Japanese wild-honey gatherer who climbs tall trees and happily serves his new house.",
+  "personality": "cheerful, simple, eager, warm-hearted",
+  "expression": "a wide open grin, bright eyes",
+  "face": "a young adult Japanese man's face with deeply sun-tanned skin, a firm jaw, a short straight nose, thick brown brows, large sparkling aqua eyes, a wide white-toothed grin, clean-shaven, short tousled brown hair streaked blond by the sun",
+  "body": "hunk",
+  "bodyText": "athletic hunk build, round firm chest, crisp abs, climber's shoulders and powerful thighs, deeply sun-tanned skin all over",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cut-off breeches with a rope chest harness",
+  "clothes": "tight sun-bleached red cotton climbing breeches cut off raggedly at the knee, worn pale along the inner thighs, with a flat waistband with nothing hanging from it, a climber's harness of tan rope circling his bare chest below the pecs and looping over both shoulders, joined at the breastbone by a wooden ring, faded honey-amber cloth wraps round both shins, bare arms and feet",
+  "palette": [
+   [
+    "bleached red",
+    "#bd6655"
+   ],
+   [
+    "rope tan",
+    "#b9a57c"
+   ],
+   [
+    "honey amber",
+    "#cf9a3f"
+   ]
+  ],
+  "kit": "a small clay smoke pot for calming bees",
+  "variant": "bee smoke pot",
+  "work": "Survival: climbs for wild honeycomb and gathers honey and wax for the house",
+  "heritage": "japanese",
+  "skin": "tanned, deeply sun-browned",
+  "dress": "eastern",
+  "disposition": "Willing",
+  "before": "A wild-honey gatherer from a forest village",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A single thin rope cord is tied round one bare ankle below the shin wrap.",
+  "jobPiece": "a small clay smoke pot",
+  "keepsake": "an amber bead on a neck cord",
+  "lowerGarment": "tight sun-bleached red cotton climbing breeches"
+ }
+]

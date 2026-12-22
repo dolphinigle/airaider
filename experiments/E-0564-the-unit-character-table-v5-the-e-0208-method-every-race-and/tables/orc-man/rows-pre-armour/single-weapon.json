@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-1",
+  "name": "Orc broadsword bodyguard",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A faithful orc bodyguard whose broadsword and life have belonged to one family for years.",
+  "personality": "loyal, watchful, disciplined, modest",
+  "expression": "calm and alert, mouth closed, a steady protective look",
+  "face": "sage-green skin, a long clean-shaven face with a square jaw, straight nose and level black brows, small neat polished tusks, pointed ears, watchful brown eyes, black hair combed back smoothly into a neat tied queue at the nape",
+  "body": "hunk",
+  "bodyText": "tall, trim and muscular, broad straight shoulders, firm chest, narrow waist, smooth sage-green skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "breastplate with mail sleeves and half-cape",
+  "clothes": "fitted black breastplate edged in polished silver, close silver mail sleeves to the wrist, heraldic teal half-cape hanging behind the left shoulder, black leather gloves, plain black sword belt, close black wool trousers, black knee boots with silver buckles",
+  "palette": [
+   [
+    "heraldic teal",
+    "#147a7a"
+   ],
+   [
+    "polished silver",
+    "#ccd2d9"
+   ],
+   [
+    "deep black",
+    "#15171b"
+   ]
+  ],
+  "kit": "a straight, wide-bladed broadsword with a silver crossguard and teal-wrapped grip, and its black scabbard",
+  "variant": "knightly broadsword",
+  "work": "leadership: steward who runs the household staff and sets the guard rota"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-2",
+  "name": "Orc silk-draped scimitar diplomat",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A jovial orc, once an ambassador, who smiles warmly and plans every stroke of his scimitar.",
+  "personality": "jovial, shrewd, patient, charming, calculating",
+  "expression": "a broad warm smile under narrowed, measuring eyes",
+  "face": "deep jade-green skin, a smooth bald head, a wide clean-shaven face with full cheeks, a strong rounded nose and fine arched black brows, short thick tusks with gold caps, gold hoop earrings in pointed ears, narrow gold eyes with smile lines",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy chest, thick powerful arms, smooth deep jade-green skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "toga drape",
+  "clothes": "peacock-blue silk with a deep magenta border draped toga-like over the left shoulder, leaving the right arm, half the chest and half the round belly bare, wide deep magenta waist sash, loose wide silk-cream trousers gathered at the ankle, broad gold bracelets, magenta slippers with curled toes",
+  "palette": [
+   [
+    "peacock blue",
+    "#1463a5"
+   ],
+   [
+    "silk cream",
+    "#f4e6c2"
+   ],
+   [
+    "deep magenta",
+    "#8c1d63"
+   ]
+  ],
+  "kit": "a broad curved scimitar with a gold hilt set with magenta jewels, and its peacock-blue scabbard",
+  "variant": "jewelled scimitar",
+  "work": "negotiation: broker who settles contracts and trade terms at the trading house"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-3",
+  "name": "Orc arena cleaver gladiator",
+  "archetypeFamily": "showman",
+  "twist": "A roaring orc gladiator who wins with one huge cleaver and bows to every balcony.",
+  "personality": "flamboyant, fearless, proud, generous",
+  "expression": "a huge open-mouthed grin, brows raised, eyes flashing",
+  "face": "glossy bright-green skin, a bold handsome face with high cheekbones, a broad flat nose, a heavy clean jaw and a cleft chin, large curved white tusks with gold rings, pointed ears, flashing amber eyes lined in black, black hair in a tall crest of thick braids from brow to nape with close-cropped sides",
+  "body": "bara",
+  "bodyText": "massive and sculpted, huge chest, sharply cut abs, enormous shoulders and thighs, glossy oiled green skin",
+  "mark": "",
+  "heightCm": 197,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "gladiator strap and trunks",
+  "clothes": "single gilded shoulder plate on the right shoulder held by a sand-white leather strap across the bare chest, bare abs and back, tight crimson trunks, plain gold belt with nothing hanging from it, sand-white wrist wraps, tall gold-studded sandals laced to the knee",
+  "palette": [
+   [
+    "gladiator gold",
+    "#f2bd2c"
+   ],
+   [
+    "arena crimson",
+    "#c61f30"
+   ],
+   [
+    "sand white",
+    "#efe2c8"
+   ]
+  ],
+  "kit": "one huge square-bladed arena cleaver with a gilded spine and a crimson-wrapped one-handed grip",
+  "variant": "huge arena cleaver",
+  "work": "artistry: lead dancer and singer in the company's evening shows",
+  "lowerGarment": "tight crimson trunks"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-4",
+  "name": "Orc great-mace clan champion",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A fearless orc clan champion who charges with one great mace and laughs all the way.",
+  "personality": "fearless, boisterous, warm-hearted, stubborn",
+  "expression": "a wild laughing grin, eyes wide and bright",
+  "face": "dark olive-green skin, a broad rugged face with a heavy brow, a wide crooked nose and deep laugh lines, very large upcurved ivory tusks, pointed ears, wild yellow eyes, a huge tangled brown mane to the shoulder blades and a thick tangled brown beard down to the collarbones",
+  "body": "bear",
+  "bodyText": "huge, thick and heavy, barrel chest, broad solid belly, massive arms and legs, weathered dark olive-green skin",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "barbarian hide and iron",
+  "clothes": "thick red-brown mammoth-hide chest piece with riveted dark iron plates over the chest and belly, low pauldrons of curved ivory tusks, bare upper arms, red-brown hide bracers, wide iron-buckled belt, shaggy turquoise-dyed fur skirt to the knee, heavy red-brown hide boots with fur tops",
+  "palette": [
+   [
+    "mammoth red",
+    "#8a3b22"
+   ],
+   [
+    "tusk ivory",
+    "#efe6cf"
+   ],
+   [
+    "war turquoise",
+    "#1fb8a6"
+   ]
+  ],
+  "kit": "one great mace with a rough grey stone head bound in iron bands, a thick wooden haft and a turquoise-dyed leather grip",
+  "variant": "stone-headed mace",
+  "work": "survival: hunter who brings in big game and cures the hides at the hunting lodge"
+ }
+]

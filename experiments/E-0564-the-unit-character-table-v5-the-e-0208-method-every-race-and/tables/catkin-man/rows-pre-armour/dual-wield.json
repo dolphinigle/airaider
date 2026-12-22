@@ -1,0 +1,152 @@
+[
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-1",
+  "name": "Catkin hook-sword street fighter",
+  "archetypeFamily": "bad boy",
+  "twist": "A cocky catkin street fighter who spins two hooked swords and winks at the guards.",
+  "personality": "cocky, quick-witted, rebellious, flirtatious",
+  "expression": "a lopsided smirk with one fang showing, eyes half-lidded",
+  "face": "a black panther's face with sleek jet-black fur, a charcoal-grey muzzle and a black nose, a strong square jaw, sharp cheekbones and slanted mocking yellow eyes; crimson hair in an undercut, swept back over the crown between his upright round ears, the sides clipped short",
+  "body": "hunk",
+  "bodyText": "athletic, muscular furry build with broad shoulders, defined chest and abs and a narrow waist; short glossy black fur, a charcoal-grey chest, a long sleek black tail; red dragon lines tattooed over his bare right shoulder and chest",
+  "mark": "tattoo: red dragon lines over the bare right shoulder and chest",
+  "heightCm": 181,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, cropped jacket off one shoulder",
+  "clothes": "a cropped pitch-black cloth jacket with neon-red dragon embroidery along its edges, worn open and slipped off the right shoulder over a bare chest and abs, tight cool-grey wool trousers, a narrow black belt with nothing hanging from it, red cord wraps on both forearms, soft black ankle boots",
+  "lowerGarment": "tight cool-grey wool trousers",
+  "palette": [
+   [
+    "pitch black",
+    "#1a1a1e"
+   ],
+   [
+    "neon red",
+    "#f02b3c"
+   ],
+   [
+    "cool grey",
+    "#9ea4ad"
+   ]
+  ],
+  "kit": "a pair of steel hook swords with crescent hand guards and red-wrapped grips",
+  "variant": "twin hook swords",
+  "work": "Roguery: a courtier in the Salon, charming guests with bold flirting and quick talk"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-2",
+  "name": "Catkin twin-machete jungle raider",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A howling catkin jungle raider who fights with two machete blades and dances afterwards.",
+  "personality": "wild, joyful, fearless, loud, generous",
+  "expression": "a huge open-mouthed grin with bared fangs, eyes blazing",
+  "face": "a leopard's face with deep golden fur and bold black rosettes, a cream muzzle and chin, a broad pink-brown nose, a heavy jaw, thick cheek ruffs and wide wild amber eyes; long dark-brown locks falling behind his round ears to his shoulder blades, with green and blue feathers tied into them",
+  "body": "bara",
+  "bodyText": "huge, heavily muscled furry build with massive shoulders, a deep chest, sculpted abs and thick thighs; deep golden fur with large black rosettes, a cream chest and belly, a long thick spotted tail",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a feather mantle and hide leggings",
+  "clothes": "a short mantle of layered parrot-green and bright blue feathers lying over both shoulders and tied at the collarbones with green cord, bare chest, abs and back, tight hot-orange hide leggings with dark painted spots, cut low at the hips and ending in a ragged edge at the knee, a plain braided blue cord belt with nothing hanging from it, bare calves and bare paws",
+  "lowerGarment": "tight hot-orange hide leggings with dark painted spots",
+  "palette": [
+   [
+    "parrot green",
+    "#2fae55"
+   ],
+   [
+    "feather blue",
+    "#1f6fc0"
+   ],
+   [
+    "hot orange",
+    "#fb7d1f"
+   ]
+  ],
+  "kit": "a pair of broad, heavy-tipped steel machetes with green cord grips",
+  "variant": "twin broad machetes",
+  "work": "Artistry: a dancer in the tavern, performing fast, stamping jungle dances for the evening crowd"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-3",
+  "name": "Catkin rapier-and-dagger gentleman officer",
+  "archetypeFamily": "gentleman",
+  "twist": "A courteous catkin officer with rapier and parrying dagger who apologises before every victory.",
+  "personality": "courteous, composed, honourable, warm",
+  "expression": "a soft, apologetic smile with a steady, attentive gaze",
+  "face": "a pointed cat's face with smooth cream fur and a red-brown mask over the muzzle and around the eyes, tall red-brown ears, a slim straight muzzle, a refined jaw and clear, almond-shaped blue eyes; neat chestnut hair combed back between the ears and tied at the nape with a dusty-rose ribbon",
+  "body": "hunk",
+  "bodyText": "trim, muscular furry build with square shoulders, a firm chest, a narrow waist and long strong legs; smooth cream fur with a paler ivory chest, red-brown hands and a slender red-brown tail",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted cavalry dress coat",
+  "clothes": "a fitted dove-grey dress coat with two rows of silver buttons and short tails, buttoned over the chest and cut close at the waist, a dusty-rose silk sash from shoulder to hip, a white lace-edged cravat, small silver epaulettes, white gloves, slim white breeches and tall polished dark-grey riding boots",
+  "palette": [
+   [
+    "dove",
+    "#b9bcc4"
+   ],
+   [
+    "dusty rose",
+    "#cf7f93"
+   ],
+   [
+    "white",
+    "#fdfdfd"
+   ]
+  ],
+  "kit": "a slender rapier with a silver swept hilt and a matching parrying dagger with a shell-shaped guard",
+  "variant": "rapier, parrying dagger",
+  "work": "Negotiation: a broker in the trading house, settling contracts politely and fairly with visiting merchants"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-4",
+  "name": "Catkin baker twin-swordsman",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A reluctant catkin baker who picked up two short swords to defend his street and stayed.",
+  "personality": "modest, nervous, kind, dependable, brave",
+  "expression": "an uneasy half-smile with raised brows and a firm jaw",
+  "face": "a tabby's face with golden-brown fur and darker brown stripes on the brow and cheeks, an off-white muzzle and chin, a wide pink nose, full round cheeks, a strong blunt jaw and large nervous hazel eyes; short sleek striped fur over his crown, no head hair, and broad upright ears",
+  "body": "musclegut",
+  "bodyText": "heavy, powerful furry build with big muscles and a big round belly, thick baker's forearms and wide shoulders; golden-brown fur with dark tabby bars, an off-white chest and belly, a thick ringed tail",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the arms and belly",
+  "clothes": "a snug flour-blue linen shirt stretched over the arms and round belly, sleeves rolled above the elbows, a stitched crust-brown leather vest laced across the front, an off-white neckerchief, thick dark-brown wool trousers held by a wide leather belt, sturdy brown work boots",
+  "palette": [
+   [
+    "flour blue",
+    "#8fb0cf"
+   ],
+   [
+    "crust brown",
+    "#a56c3a"
+   ],
+   [
+    "off-white",
+    "#f7f1e3"
+   ]
+  ],
+  "kit": "two plain straight steel short swords with worn wooden grips and simple crossguards",
+  "variant": "two short swords",
+  "work": "Cooking: the baker in the kitchen, kneading dough and baking the mess hall's daily bread"
+ }
+]

@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-1",
+  "name": "Dragonkin salt miner",
+  "archetypeFamily": "lusty",
+  "twist": "A bawdy, flushed dragonkin salt miner who swings her pick to rude songs and loves a hard shift.",
+  "personality": "bawdy, merry, frank, tireless, flirtatious",
+  "expression": "a flushed, wide-mouthed grin with heavy-lidded eyes",
+  "face": "olive skin with a hot rosy flush across the cheeks and nose, a few dusky-red scales at the temples; a broad, full adult face, a strong rounded jaw, a short straight nose, deep dimples and a wide full-lipped mouth; warm brown eyes under thick dark straight brows and heavy lashes; thick black curls piled in a loose bun on top of her head, stray curls springing loose around the face and nape; short forked dusky-red horns rising from the temples",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, sturdy rounded arms; olive skin, dusky-red scales at the shoulders and forearms; a thick dusky-red scaled tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "laced hide jerkin with tight trousers",
+  "clothes": "a deep umber hide mining jerkin laced tight with salt-rose cord from the waist up to a high closed collar, fitted close over the bust and waist, long sleeves pushed above the elbow; tight salt-blue canvas trousers hugging the hips and thighs, tucked into knee-high umber hide boots; a wide umber leather belt with nothing hanging from it, a salt-rose kerchief knotted at the throat; bare forearms show and every line of her figure follows the cut",
+  "palette": [
+   [
+    "salt rose",
+    "#e8b4ae"
+   ],
+   [
+    "deep umber",
+    "#5a3424"
+   ],
+   [
+    "salt blue",
+    "#8fb7d6"
+   ]
+  ],
+  "kit": "a double-headed salt pick with a stout ash handle and a pale block of rock salt",
+  "variant": "double-headed salt pick",
+  "work": "Mining: cuts rock-salt blocks from the seam in the salt mine and hauls them up for the stores"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-2",
+  "name": "Dragonkin slate splitter",
+  "archetypeFamily": "kuudere",
+  "twist": "A cold, precise dragonkin who splits slate into perfect sheets without a word or a wasted blow.",
+  "personality": "cold, precise, silent, patient",
+  "expression": "cool and level, lips closed, eyes fixed and unreadable",
+  "face": "a lean, fine-boned adult face with cool ash-brown skin; smooth white hair drawn back into a low straight tail, no fringe; narrow slate-dark horns running straight back from the brow; silver eyes with thin slit pupils, straight white brows, high sharp cheekbones, a long narrow nose, a thin line of slate scales at each temple",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light wiry muscle in the arms; cool ash-brown skin with slate-grey scales along the outer forearms; a long slim slate-scaled tail",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "tight buckled coat-dress",
+  "clothes": "a close-cut slate-blue hide coat-dress fastened by a straight row of steel buckles from the high collar to the knee, narrow sleeves, a chalk-white lining at the collar and hem; long steel-grey leather gloves to the elbow, chalk-white stockings and plain steel-grey ankle boots; only the face and neckline edge show, every line of the figure follows the cut",
+  "palette": [
+   [
+    "slate blue",
+    "#5a6b80"
+   ],
+   [
+    "chalk",
+    "#eceae4"
+   ],
+   [
+    "steel",
+    "#9ba3ab"
+   ]
+  ],
+  "kit": "a broad thin-bladed slate-splitting chisel and a flat-faced wooden mallet, with a few thin slate sheets",
+  "variant": "splitting chisel, mallet",
+  "work": "Mining: splits quarried slate into roofing sheets at the stone quarry"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-3",
+  "name": "Dragonkin geode cracker",
+  "archetypeFamily": "airhead",
+  "twist": "A happy, forgetful dragonkin who cracks open geodes and gasps at each one as if it were the first.",
+  "personality": "happy, forgetful, curious, easily delighted",
+  "expression": "bright-eyed wonder, lips parted in a delighted smile",
+  "face": "a pretty, open adult face with fair skin and a light dusting of stone powder on one cheek; pale lilac hair in two thick fluffy braids with loose strands around the face; clear rose-pink crystal horns, short and swept outward; large turquoise eyes with slit pupils, soft arched brows, full cheeks, a wide smiling mouth with one small fang",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips and firm thighs; fair skin with small lilac scales on the shoulders and outer arms; a plump lilac-scaled tail with a pink crystal sheen at the tip",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "two-piece, chest wrap and short trunks",
+  "clothes": "a thick amethyst-lilac cloth chest wrap, knotted firmly at one side; short dust-brown canvas work trunks rolled at the thigh, on a wide quartz-pink cloth belt; very large dusty brown hide gloves, rolled pink socks and sturdy brown boots; bare shoulders, midriff and legs show",
+  "palette": [
+   [
+    "amethyst",
+    "#9c6ad0"
+   ],
+   [
+    "quartz pink",
+    "#f3cfd6"
+   ],
+   [
+    "dust brown",
+    "#94785f"
+   ]
+  ],
+  "kit": "a short round-headed geode hammer and a wicker basket of rough geodes, one split open with purple crystal inside",
+  "variant": "geode hammer, basket",
+  "work": "Mining: cracks and sorts geodes at the gem mine"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-4",
+  "name": "Dragonkin veteran tunnel boss",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned dragonkin tunnel boss who teaches new diggers the hard way and cheers their first ore.",
+  "personality": "seasoned, tough, fair, proud of her crew",
+  "expression": "a knowing half-smile, one brow raised, steady eyes",
+  "face": "a strong, handsome mature face with weathered bronze skin and fine laugh lines at the eyes; black hair with grey temples in one short thick braid at the nape; broad dark horns, sweeping out and back, dulled and worn smooth at the tips; wise dark brown eyes with slit pupils, thick brows, a broad straight nose, a square jaw, copper scales along the cheekbones",
+  "body": "curvy",
+  "bodyText": "a solid hourglass figure, a full bust, a firm waist and round hips, broad shoulders and strong working arms; weathered bronze skin with copper scales on the upper arms; a heavy copper-scaled tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "armored",
+  "clothingSubtype": "breastplate and shoulder plates over work clothes",
+  "clothes": "a dented ochre-brass breastplate with broad rounded shoulder plates over a coal-grey linen shirt, sleeves rolled above the elbow; a thick smoke-blue wool work skirt to mid-calf on a wide leather tool belt, brass knee guards over coal-grey hose, heavy hobnailed boots; bare forearms show",
+  "palette": [
+   [
+    "ochre",
+    "#c48a2a"
+   ],
+   [
+    "coal grey",
+    "#2e2c2e"
+   ],
+   [
+    "lamp-smoke blue",
+    "#8aa6c4"
+   ]
+  ],
+  "kit": "a short-handled tunnel pick with a well-worn head and a round brass oil lamp",
+  "variant": "tunnel pick, lamp",
+  "work": "Mining: leads the ore tunnel crew and teaches new diggers at the mine"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-5",
+  "name": "Dragonkin moonstone digger",
+  "archetypeFamily": "mysterious",
+  "twist": "A softly spoken, mysterious dragonkin who mines glowing moonstone deep below and keeps her paths to herself.",
+  "personality": "quiet, secretive, calm, watchful, gentle",
+  "expression": "a faint, knowing half-smile with lowered eyes",
+  "face": "dusky brown skin with a few pearly scales at the temples; a soft oval adult face with wide-set eyes, a broad gently rounded nose, a small full mouth and rounded cheeks; pale luminous lilac eyes with slit pupils and heavy lashes; straight silver-lilac hair falling to the waist with a blunt fringe cut level at the brows; long slender pearl-white horns swept straight back from the temples",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs; dusky brown skin with a few pearly scales along the shoulders and ribs; a long deep violet scaled tail",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sleeveless hooded tunic-dress with laced side cutouts over leggings",
+  "clothes": "a hooded sleeveless plum-night wool tunic-dress to mid-thigh, its hood resting back on the shoulders, laced moonstone-blue cords crossing open side cutouts from the ribs to the hip, a narrow glow-teal braided belt, fitted moonstone-blue leggings and soft plum ankle boots; bare arms, shoulders and skin along the sides show",
+  "palette": [
+   [
+    "plum night",
+    "#2e2343"
+   ],
+   [
+    "moonstone blue",
+    "#b9c8e6"
+   ],
+   [
+    "glow teal",
+    "#7fe3d0"
+   ]
+  ],
+  "kit": "a small silver-headed gem pick and a hand lamp of clear crystal shining soft teal, with a few pale moonstones in a cloth pouch",
+  "variant": "gem pick",
+  "work": "Mining: digs moonstone and gems from deep veins and sorts the stones for the trader"
+ }
+]

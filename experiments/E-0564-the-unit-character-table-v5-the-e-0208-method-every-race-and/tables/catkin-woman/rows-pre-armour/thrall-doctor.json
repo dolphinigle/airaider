@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-1",
+  "name": "Catkin stretcher-bearer thrall",
+  "archetypeFamily": "genki",
+  "twist": "An energetic catkin stretcher-bearer who carries patients at a run and promises each one a recovery.",
+  "personality": "energetic, hopeful, loud, brave, caring",
+  "expression": "a wide, bright grin with lively eyes",
+  "face": "an adult woman's face with sun-browned skin, a wide mouth with one small fang, a short straight nose and strong cheekbones; apricot hair in a short wavy bob pushed off her forehead; calico cat ears in white, orange and black; lively brown-gold eyes with slit pupils",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm arms and strong running legs, sun-browned skin, a stubby calico bobtail",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "military",
+  "clothingSubtype": "infantry field tunic, cut short",
+  "clothes": "a faded white field tunic with faded red collar, cuffs and front band, cut short at the waist and buttoned snugly, two brown satchel straps crossed over it, a patched faded red riding skirt to mid-thigh over short white breeches, scuffed brown ankle boots, bare sun-browned legs",
+  "palette": [
+   [
+    "field white",
+    "#ded8cb"
+   ],
+   [
+    "faded red",
+    "#b7504a"
+   ],
+   [
+    "strap brown",
+    "#755339"
+   ]
+  ],
+  "kit": "a thick roll of clean white linen",
+  "variant": "linen roll",
+  "work": "Doctor: carries patients into the infirmary and changes their dressings",
+  "disposition": "Cheerful survivor",
+  "before": "An army stretcher-bearer captured with her field hospital",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A broad cuff of rough hide tied with cord sits on each wrist, the two cuffs separate and unjoined.",
+  "jobPiece": "a roll of clean linen",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-2",
+  "name": "Catkin fever-healer thrall",
+  "archetypeFamily": "holy saint",
+  "twist": "A peaceful catkin fever healer who sits beside the sick all night and forgives every unkindness.",
+  "personality": "peaceful, patient, forgiving, steady",
+  "expression": "a calm, gentle smile with soft, steady eyes",
+  "face": "an ageless adult face with deep brown skin, high cheekbones, a broad soft nose and full lips; long silver-white hair in loose waves parted in the middle; slender pale gold cat ears; calm golden eyes with slit pupils under silver lashes",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, graceful long hands, smooth deep brown skin, a slender pale gold tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a pale ash linen wrap dress, frayed and neatly darned, crossed at the collarbone and bound close under the ribs with a wide faded gold cloth band, narrow sleeves to the wrist with misty blue patches at the elbows, falling straight and slim to the ankle, bare feet",
+  "palette": [
+   [
+    "pale ash",
+    "#c6c3b9"
+   ],
+   [
+    "faded gold",
+    "#c5a866"
+   ],
+   [
+    "misty blue",
+    "#9fb1bd"
+   ]
+  ],
+  "kit": "a wide, shallow clay bowl of cool water",
+  "variant": "water bowl",
+  "work": "Doctor: cools fevers and watches over the sick in the infirmary",
+  "disposition": "Serene",
+  "before": "A village healer who nursed fever patients",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A thin white cord is tied round her left wrist.",
+  "jobPiece": "a bowl of cool water",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-3",
+  "name": "Catkin sanatorium-nurse thrall",
+  "archetypeFamily": "brainwashed",
+  "twist": "A placid catkin sanatorium nurse who smiles softly and carries out each instruction without question.",
+  "personality": "placid, obedient, gentle, distant",
+  "expression": "a soft, empty smile with a blank, unfocused gaze",
+  "face": "a smooth oval adult face with pale skin, a slim straight nose, fine arched brows and soft pink lips; straight white-blonde hair in a neat rolled bun at the nape, not a strand loose; light grey cat ears; blank pale-aqua eyes with wide, dull pupils",
+  "body": "slender",
+  "bodyText": "a slim, long-limbed adult figure with a narrow waist, gentle curves and straight shoulders, pale even skin, a still light grey tail",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "side-buttoned infirmary tunic and trousers",
+  "clothes": "a worn powder-blue infirmary tunic, straight and loose to the knee, fastened from one shoulder down the side with small cloth buttons, with a narrow starch-white standing band at the neck, short wide sleeves over close white undersleeves and one large square pocket; loose, straight pale-grey cotton trousers with neatly darned hems; a starch-white folded headband and worn flat grey cloth shoes",
+  "palette": [
+   [
+    "powder blue",
+    "#a9c0d1"
+   ],
+   [
+    "starch white",
+    "#ece9e1"
+   ],
+   [
+    "pale grey",
+    "#b4b3b1"
+   ]
+  ],
+  "kit": "a small wooden tray of plain clay medicine cups",
+  "variant": "medicine tray",
+  "work": "Doctor: brings the infirmary's patients their medicine and makes up their beds",
+  "disposition": "Brainwashed",
+  "before": "A nurse in a remote mountain sanatorium",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a tray of medicine cups",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-4",
+  "name": "Catkin remedy-seller thrall",
+  "archetypeFamily": "penitent",
+  "twist": "A remorseful catkin remedy seller who once cheated the sick and now nurses them without rest.",
+  "personality": "remorseful, humble, hard-working, quiet",
+  "expression": "a sad, tired half-smile with lowered eyes",
+  "face": "a handsome adult face with olive skin, a strong curved nose, thick dark brows and a full, downturned mouth; dark brown hair cut bluntly at the jaw and tucked behind one side; dark smoke-grey cat ears held low; sorrowful violet-grey eyes with faint shadows beneath them",
+  "body": "curvy",
+  "bodyText": "a full hourglass figure with a full bust, a clear waist and wide round hips, soft arms and capable hands, warm olive skin, a lowered dark smoke-grey tail",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a coarse dun sackcloth robe falling loose to a frayed floor-length hem, a plain bitter-brown cape over the shoulders, sleeves bound close from elbow to wrist with dull lavender cloth strips, a knotted brown cord at the waist, worn rope sandals",
+  "palette": [
+   [
+    "coarse dun",
+    "#9b8565"
+   ],
+   [
+    "bitter brown",
+    "#5f4a3a"
+   ],
+   [
+    "dull lavender",
+    "#948aa3"
+   ]
+  ],
+  "kit": "a heavy stone mortar and pestle",
+  "variant": "mortar and pestle",
+  "work": "Doctor: grinds medicine and nurses the sickest patients in the infirmary",
+  "disposition": "Resigned",
+  "before": "A travelling seller of false remedies",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron shackle on each ankle is joined to the other by a short dark chain, and a plain rawhide collar is tied round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a stone mortar and pestle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-5",
+  "name": "Catkin tooth-puller thrall",
+  "archetypeFamily": "sadist",
+  "twist": "A wicked catkin tooth-puller who cures every ache and openly enjoys her patients' nervous faces.",
+  "personality": "wicked, confident, skilled, mocking",
+  "expression": "a slow, wicked smile with gleaming, half-lidded eyes",
+  "face": "a striking adult face with fair skin, a pointed chin, sharp cheekbones, thin arched brows and full dark red lips over small white fangs; long sleek blood-red hair with a deep side part, falling past one eye; white cat ears with black tips; gleaming red-brown eyes with narrow slit pupils",
+  "body": "voluptuous",
+  "bodyText": "tall, with a very full bust, a drawn-in waist, wide hips and soft strong thighs, firm forearms, smooth fair skin, a sinuous white tail with a black tip",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide bodice with a slim skirt",
+  "clothes": "a faded bone-white hide surgeon's bodice, scuffed and cracked at the seams, high-necked and sleeveless, laced tightly down the front with crimson cord, a slim dark wine wool skirt close to the knee with a short side slit, bone-white hide gloves rolled at the elbow, worn dark heeled boots to mid-calf",
+  "palette": [
+   [
+    "bone white",
+    "#ded4c0"
+   ],
+   [
+    "crimson lace",
+    "#9b2f3a"
+   ],
+   [
+    "dark wine",
+    "#482b35"
+   ]
+  ],
+  "kit": "a pair of long-handled iron dental pliers",
+  "variant": "dental pliers",
+  "work": "Doctor: pulls bad teeth and lances boils in the infirmary",
+  "disposition": "Menacing",
+  "before": "A feared tooth-puller in a harbour town",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A riveted iron collar sits round her neck, a dark chain runs from its front ring to a rough iron cuff on each wrist, and iron fetters joined by a short chain close round both ankles over her boots.",
+  "jobPiece": "iron dental pliers",
+  "keepsake": ""
+ }
+]

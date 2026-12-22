@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-1",
+  "name": "Desert oasis gardener",
+  "archetypeFamily": "genki",
+  "twist": "A sunny Desert gardener who coaxes date palms and melons from the oasis sand with laughter.",
+  "personality": "cheerful, tireless, loud, warm-hearted",
+  "expression": "a wide open grin, eyes bright",
+  "face": "a Desert face, warm brown skin, full lips and a broad bright smile, strongly arched black brows, high round cheekbones, amber eyes, glossy black hair pulled into a high bouncing tail",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; warm brown bare midriff, shoulders and arms",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with low shorts",
+  "clothes": "saffron linen crop top knotted under the bust, bare midriff, low-slung loose harem shorts striped saffron and palm green on a sand-coloured sash, woven sandals",
+  "palette": [
+   [
+    "saffron",
+    "#f4b400"
+   ],
+   [
+    "palm green",
+    "#2e7d32"
+   ],
+   [
+    "sand",
+    "#e8d5a3"
+   ]
+  ],
+  "kit": "a long wooden hoe and two leather water skins on a cord",
+  "variant": "hoe and water skins",
+  "work": "Nature: tends the farm's date palms and melon beds",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-2",
+  "name": "Island coconut-grove keeper",
+  "archetypeFamily": "airhead",
+  "twist": "A dreamy Island islander who tends coconut groves and hums to every sprouting seedling.",
+  "personality": "dreamy, sweet, easily distracted, gentle",
+  "expression": "a soft faraway smile, half-lidded eyes",
+  "face": "a Polynesian islander face, sun-tanned skin, a broad soft nose, full rounded cheeks, wide-set hazel eyes, long loose sun-streaked brown waves with a pink hibiscus tucked behind one ear",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs; sun-tanned shoulders, arms and legs",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "petal-sleeve gown with a front split",
+  "clothes": "a flowing cream silk elven gown with drifting hibiscus-pink petal sleeves worn off both shoulders, a lagoon-teal corset belt embroidered with leaf vines and laced at the front, the skirt open in a front split to mid-thigh over fitted lagoon-teal leggings, a silver leaf anklet",
+  "palette": [
+   [
+    "hibiscus pink",
+    "#e84a7f"
+   ],
+   [
+    "lagoon teal",
+    "#1fa3a3"
+   ],
+   [
+    "cream",
+    "#fff4e0"
+   ]
+  ],
+  "kit": "a woven palm-leaf basket of coconut sprouts and a small curved pruning knife",
+  "variant": "basket and pruning knife",
+  "work": "Nature: plants and tends the coconut grove",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-3",
+  "name": "Tribal millet-terrace farmer",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A calm Tribal farmer who works the millet terraces with patient strength and few words.",
+  "personality": "calm, patient, steady, quietly strong",
+  "expression": "level, serene gaze, mouth relaxed",
+  "face": "a Tribal face, deep brown skin, a long straight nose, strong jaw, high wide cheekbones, deep-set dark brown eyes, tight twin braids hanging to the waist strung with red clay beads",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, strong thighs; deep brown bare shoulders, arms and toned belly",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth",
+  "clothes": "ochre cloth wound tight into a high bodice that leaves the shoulders and midriff bare, a clay-red cloth hip wrap, and ochre bindings spiralled snug from hip to ankle, bone-coloured cord at the waist",
+  "palette": [
+   [
+    "ochre",
+    "#c8742b"
+   ],
+   [
+    "clay red",
+    "#9c3b25"
+   ],
+   [
+    "bone",
+    "#efe6d2"
+   ]
+  ],
+  "kit": "a tall long-handled iron-tipped digging stick and a seed gourd",
+  "variant": "digging stick",
+  "work": "Nature: digs and sows the millet terraces",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-4",
+  "name": "Indian cardamom farmer",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A diligent Indian spice farmer who tends the cardamom rows from dawn and never wastes a seedling.",
+  "personality": "diligent, sincere, thrifty, kind",
+  "expression": "an eager, earnest little smile",
+  "face": "an Indian face, warm tanned skin, large almond-shaped dark eyes under thick brows, a fine straight nose with a small gold stud, soft full lips, a long thick black braid woven with white jasmine",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; tanned bare waist, shoulder and arms",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sari with a midriff window",
+  "clothes": "cardamom-green cotton sari with a lilac border draped low across the hips and over one shoulder, a short chai-brown choli leaving the midriff bare, glass bangles",
+  "palette": [
+   [
+    "cardamom green",
+    "#6f9a4e"
+   ],
+   [
+    "chai brown",
+    "#8a5a3c"
+   ],
+   [
+    "lilac",
+    "#c3a6d9"
+   ]
+  ],
+  "kit": "a round brass watering pot and a small crescent sickle",
+  "variant": "watering pot and sickle",
+  "work": "Nature: plants and harvests the spice garden's cardamom",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-5",
+  "name": "Mediterranean vineyard heiress",
+  "archetypeFamily": "brat",
+  "twist": "A smug Mediterranean vineyard heiress who prunes her own vines and expects praise for every grape.",
+  "personality": "smug, spoiled, sharp-tongued, proud, secretly hard-working",
+  "expression": "a smug sidelong smirk, chin raised",
+  "face": "a Mediterranean face, light olive skin, a high-bridged aquiline nose, sharp cheekbones, a beauty mark by the lips, green eyes under arched brows, glossy dark curls pinned high with a few loose ringlets",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle; light olive neck and wrists",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted riding jacket and breeches",
+  "clothes": "wine-red linen riding jacket cut close to the waist with ivory piping and brass buttons, an ivory high-collared blouse, slim olive breeches tucked into tall brown boots",
+  "palette": [
+   [
+    "wine",
+    "#6b1f3a"
+   ],
+   [
+    "olive",
+    "#808f3d"
+   ],
+   [
+    "ivory",
+    "#f6efdc"
+   ]
+  ],
+  "kit": "a pearl-handled hooked vine knife and a small wicker grape basket",
+  "variant": "hooked vine knife",
+  "work": "Nature: prunes and harvests the vineyard",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "western"
+ }
+]

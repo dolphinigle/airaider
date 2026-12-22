@@ -102,10 +102,14 @@
   "bodyText": "even dark-jade skin, a tall powerful figure with a very full bust, wide hips, soft strong thighs and solid upper arms",
   "mark": "",
   "heightCm": 187,
-  "clothingFamily": "armored",
-  "clothingSubtype": "black lacquer half-plate",
-  "clothes": "a dented black lacquer breastplate with a high steel neck guard, matching square shoulder plates and forearm guards, the upper arms bare between them, a faded white tabard skirt split at both sides over dull teal quilted breeches, chipped black greaves and worn boots",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "full plate: a fallen palace knight's teal enamelled plate",
+  "clothes": "a fallen palace knight's full plate enamelled in dull teal with broad black lacquer edges, the enamel chipped to dark steel along every rim: a closed breastplate shaped to her full bust, three jointed belly plates buckled at the sides, a high black neck guard, one large square layered shoulder plate with the other gone and a faded white quilted sleeve showing in its place, full plate on both forearms, one steel gauntlet missing, a torn faded white cloth skirt split at both sides over dented thigh plates, knee guards and full greaves, plated boots",
   "palette": [
+   [
+    "dull teal",
+    "#4a6c6b"
+   ],
    [
     "worn black lacquer",
     "#34343b"
@@ -113,10 +117,6 @@
    [
     "faded white",
     "#d4ccbd"
-   ],
-   [
-    "dull teal",
-    "#4a6c6b"
    ]
   ],
   "kit": "a tall rectangular black lacquer shield with a plain scratched face, and a broad straight short sword",

@@ -1,0 +1,203 @@
+[
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-1",
+  "name": "Japanese boar-hide trapper",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A hard Japanese trapper who takes the surest shot and leaves nothing of the animal behind.",
+  "personality": "hard, practical, patient, unsentimental",
+  "expression": "cold, measuring stare, mouth set flat",
+  "face": "a Japanese face with light tan skin, a long straight nose, sharp high cheekbones and a lean hard jaw; narrow single-lidded cold brown eyes under straight black brows; black shoulder-length hair tied back roughly, a few strands loose at the temples",
+  "body": "hunk",
+  "bodyText": "broad-shouldered muscular build with a firm chest, defined abs and strong corded forearms, light tan skin",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "one-shouldered hide armour",
+  "clothes": "a fitted ochre boar-hide chest guard laced at the sides over a sleeveless pale sage undershirt, one dark iron shoulder cap on the left, the right arm bare to a hide bracer, a wide gore-red belt with a boar-tusk buckle, close ochre hide trousers, shins bound in pale sage cloth over sturdy boots",
+  "palette": [
+   [
+    "ochre hide",
+    "#a9782e"
+   ],
+   [
+    "gore red",
+    "#8c1d24"
+   ],
+   [
+    "pale sage",
+    "#b9cbaa"
+   ]
+  ],
+  "kit": "coiled snare wires on an iron ring and a broad skinning knife in a red-corded sheath",
+  "variant": "wire snares",
+  "work": "Survival: traps game and dresses the hides and meat for the hunting lodge",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-2",
+  "name": "Chinese hide tanner",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A big, mild Chinese hunter who never liked killing but tans every hide soft for the camp.",
+  "personality": "mild, gentle, patient, careful, quietly sad",
+  "expression": "a soft, slightly wistful half-smile",
+  "face": "a Chinese face with light tan skin, a wide flat-bridged broad nose, full rounded cheeks over a heavy square jaw and thick level brows; soft dark brown eyes with heavy lower lids; thick black hair gathered in a low loose tail at the nape and a short full black beard trimmed close along the jaw",
+  "body": "bear",
+  "bodyText": "big broad light tan frame, heavy rounded shoulders, a thick soft chest and a big round belly over solid, powerful arms and legs",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long fringed hide coat",
+  "clothes": "a loose elk-tan hide coat falling to the calves, closed across the chest with toggles of sky-blue glass beads, long hide fringe hanging along the sleeves and hem, a wide shaggy charcoal fur collar over the shoulders, a plain charcoal wool undershirt showing at the neck, a broad charcoal cloth sash at the waist, loose elk-tan trousers tucked into soft charcoal fur-topped boots",
+  "palette": [
+   [
+    "elk tan",
+    "#a8743f"
+   ],
+   [
+    "sky bead",
+    "#6fb0d8"
+   ],
+   [
+    "charcoal fur",
+    "#3a3634"
+   ]
+  ],
+  "kit": "a two-handled curved hide scraper with bone grips and a small wooden tanning frame laced with a stretched pale deer hide",
+  "variant": "hide scraper",
+  "work": "Survival: scrapes, stretches and tans hides for the camp",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-3",
+  "name": "Chinese cliff herb picker",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A tender Chinese herb picker who climbs the high cliffs and thanks every plant he takes.",
+  "personality": "tender, grateful, patient, brave",
+  "expression": "soft, open smile with a faint blush",
+  "face": "a Chinese face with light tan skin, full cheeks over a square adult jaw, a soft rounded nose and full lips; gentle round brown eyes under thick soft brows; dark brown short thick hair pushing out from under a mist-grey headcloth, clean-shaven",
+  "body": "bara",
+  "bodyText": "big climber's build with heavy round shoulders, a deep chest, sculpted abs and powerful thighs, light tan skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug jacket straining over the chest and arms",
+  "clothes": "a snug mountain-green crossover climbing jacket with mist-grey patches, stretched over the chest and upper arms, a woven straw pad on one shoulder, a wildflower-purple cloth belt, close mist-grey trousers under fitted green leg wraps, soft rope-soled climbing shoes",
+  "palette": [
+   [
+    "mountain green",
+    "#4f8a5a"
+   ],
+   [
+    "mist",
+    "#cfd9d6"
+   ],
+   [
+    "wildflower",
+    "#a46fd0"
+   ]
+  ],
+  "kit": "a small curved herb sickle and a tall woven back basket full of fresh roots, leaves and purple flowers",
+  "variant": "herb sickle",
+  "work": "Survival: gathers wild medicinal herbs for the infirmary and the alchemist",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-4",
+  "name": "Japanese river spearfisher",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A fiery Japanese spearfisher who dives into cold rapids and shouts with joy at every catch.",
+  "personality": "fiery, loud, fearless, joyful, tireless",
+  "expression": "a fierce, open-mouthed shout of a grin",
+  "face": "a Japanese face with deep sun-tanned skin, a strong angular jaw, a short hooked nose, sharp cheekbones and bold slanted black brows; bright, wide dark brown eyes; thick black hair cropped close at the sides with a tall spiky crest along the top, a river-navy cloth band knotted around the forehead with two long tails at the back",
+  "body": "bara",
+  "bodyText": "massive sun-tanned chest and shoulders, deep sculpted abs, thick muscular arms and heavy powerful thighs, long healed claw marks raked across the left ribs",
+  "mark": "body scar: long healed claw marks across the left ribs",
+  "heightCm": 178,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "knotted cord harness with short trunks",
+  "clothes": "a harness of thick sunrise-orange knotted cord crossing in a diamond over his bare chest and back, fitted river-navy wool trunks ending high on the thigh, a plain flat kelp-green cord belt with nothing hanging from it, a river-navy forehead band with long tails, sunrise-orange cord wrapped at the wrists and ankles, bare arms, legs and feet",
+  "palette": [
+   [
+    "sunrise orange",
+    "#f28c1e"
+   ],
+   [
+    "river navy",
+    "#233a70"
+   ],
+   [
+    "kelp green",
+    "#5f8a3a"
+   ]
+  ],
+  "kit": "a long ash-wood fishing spear with three barbed iron prongs and a kelp-green cord lashing, and a short string of silver river trout",
+  "variant": "barbed trident fishing spear",
+  "work": "Survival: spears and gathers river fish for the camp kitchen",
+  "heritage": "japanese",
+  "skin": "sun-tanned",
+  "dress": "eastern",
+  "lowerGarment": "fitted river-navy wool trunks"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-5",
+  "name": "Korean pearl diver",
+  "archetypeFamily": "genki",
+  "twist": "A bright Korean pearl diver who shouts from the waves and always surfaces with a grin.",
+  "personality": "bright, loud, tireless, friendly",
+  "expression": "huge, open-mouthed grin, eyes sparkling",
+  "face": "a Korean face with sun-warmed light tan skin, smooth high cheekbones, a straight nose with a rounded tip and a clean-cut jaw; sparkling dark brown monolid eyes under lively brows; teal-black short hair, wet-looking and pushed up off the forehead in loose spikes, clean-shaven",
+  "body": "hunk",
+  "bodyText": "swimmer's muscular build with wide shoulders, a smoothly cut chest and abs, a trim waist and strong calves, light tan skin",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a thin surf-white diving shirt hanging fully open over the bare chest and abs, sleeves rolled above the elbow, a starfish-orange netted belt, short deep-aqua wrapped trousers ending above the knee, bare shins, a cord necklace with a single pearl, light rope sandals",
+  "palette": [
+   [
+    "surf white",
+    "#f2f7f5"
+   ],
+   [
+    "deep aqua",
+    "#087f93"
+   ],
+   [
+    "starfish orange",
+    "#f58a4b"
+   ]
+  ],
+  "kit": "a round net bag of oysters with a gourd float, and a short flat iron prying hook",
+  "variant": "prying hook",
+  "work": "Survival: dives for pearls, oysters and other shellfish for the kitchen and the trader",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "southern"
+ }
+]

@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-1",
+  "name": "Nordic drum-maker thrall",
+  "archetypeFamily": "genki",
+  "twist": "A bright Nordic drum maker who tests each new drum loudly and lifts the whole workshop.",
+  "personality": "bright, loud, tireless, friendly",
+  "expression": "a wide open grin, eyes bright",
+  "face": "a Nordic woman's adult face with fair skin and dense freckles over the nose and cheeks, broad high cheekbones, a short straight nose, a wide mouth; bright copper hair in bouncy mid-length curls held back by a charcoal cloth band; sparkling blue eyes under light copper brows",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, soft strong arms, fair skin freckled over the shoulders, arms and midriff",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a rawhide-tan cloth wrap top crossed over the chest and knotted behind the neck, midriff bare; a short charcoal sackcloth skirt with a hem of mismatched dull red patches and a cloth tool loop at one side, over short charcoal under-shorts; bare legs, simple tan foot wraps",
+  "palette": [
+   [
+    "rawhide tan",
+    "#C2A078"
+   ],
+   [
+    "dull red",
+    "#A04F42"
+   ],
+   [
+    "charcoal",
+    "#4A4744"
+   ]
+  ],
+  "kit": "a small round wooden drum with a pale skin head and cord lacing",
+  "variant": "small wooden drum",
+  "work": "Crafting: shapes drum shells and other woodenware in the workshop",
+  "heritage": "nordic",
+  "skin": "fair, freckled",
+  "dress": "northern",
+  "disposition": "Cheerful survivor",
+  "before": "A drum maker for village dances",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a small wooden drum",
+  "keepsake": "a red woven thread tied round one wrist"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-2",
+  "name": "Slavic amber-inlay noblewoman thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A haughty Slavic noblewoman who inlays furniture with amber and considers every workbench beneath her.",
+  "personality": "haughty, proud, exacting, elegant",
+  "expression": "chin raised, a cool look of disdain",
+  "face": "a Slavic noblewoman's adult face with smooth ivory skin, high wide cheekbones, finely arched brows, a slim straight nose and full lips; golden-ash hair in elaborate looped braids pinned at the back of the head, two fine strands loose at the temples; cold blue eyes",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a defined waist, wide hips and soft strong thighs, smooth ivory shoulders and arms",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "corseted velvet sheath gown",
+  "clothes": "a faded amber velvet court gown with a boned bodice, a square neckline showing cleavage and snagged old-gold lacing down the front, cut close to the knee and flaring to the ankle; short dusty burgundy sleeves with one seam split, rubbed velvet at the waist, a frayed burgundy hem, scuffed burgundy court shoes",
+  "palette": [
+   [
+    "faded amber",
+    "#B97F35"
+   ],
+   [
+    "dusty burgundy",
+    "#6F3540"
+   ],
+   [
+    "old gold",
+    "#BFA25A"
+   ]
+  ],
+  "kit": "a small inlay chisel with a turned wooden handle",
+  "variant": "fine inlay chisel",
+  "work": "Crafting: inlays wooden chests and chairs with amber in the workshop",
+  "heritage": "slavic",
+  "skin": "fair, ivory",
+  "dress": "northern",
+  "disposition": "Captured noble",
+  "before": "A noblewoman whose family owned an amber workshop",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff on each wrist, the two joined by a short iron chain, and a broad flat iron collar round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a small inlay chisel",
+  "keepsake": "a pair of amber drop earrings"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-3",
+  "name": "Nordic gallows-carpenter thrall",
+  "archetypeFamily": "penitent",
+  "twist": "A remorseful Nordic carpenter who once built gallows and now makes only beds and benches.",
+  "personality": "remorseful, quiet, gentle, hard-working",
+  "expression": "a soft, tired look, lips closed",
+  "face": "a Nordic woman's adult face with pale skin, a long oval shape, a straight narrow nose, hollowed cheeks and faint shadows under the eyes; faded ash-blond hair, long and straight, parted in the middle and tied at the nape; soft grey eyes under straight pale brows",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle in the forearms, pale skin at the throat and hands",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long, loose peat-brown wool work shift falling to mid-calf, its wrist-length sleeves frayed at the ends, one ash-grey patch at the knee; a dull moss shawl crossed over the chest and tied behind the waist; flat ash-grey cloth shoes, bare ankles",
+  "palette": [
+   [
+    "peat brown",
+    "#574739"
+   ],
+   [
+    "ash",
+    "#A39E94"
+   ],
+   [
+    "dull moss",
+    "#6C7358"
+   ]
+  ],
+  "kit": "a wooden hand plane with a worn grip",
+  "variant": "wooden hand plane",
+  "work": "Crafting: planes and joins beds and benches in the workshop",
+  "heritage": "nordic",
+  "skin": "fair, pale",
+  "dress": "northern",
+  "disposition": "Resigned",
+  "before": "A town carpenter who built the gallows",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A single broad cuff of rough hide tied with cord round one bare ankle, with no chain.",
+  "jobPiece": "a wooden hand plane",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-4",
+  "name": "Slavic mask-carver thrall",
+  "archetypeFamily": "mysterious",
+  "twist": "An unreadable Slavic mask carver who gives every wooden face a feeling and shows none herself.",
+  "personality": "unreadable, cold, precise, silent",
+  "expression": "a still, blank face with a steady gaze",
+  "face": "a Slavic woman's adult face with moon-pale skin, high wide cheekbones, a long narrow nose, a small pale mouth and a fine pointed chin; blue-black hair, perfectly straight to the hips, with a blunt fringe just above the eyes; pale silver eyes with long dark lashes",
+  "body": "slender",
+  "bodyText": "tall and willowy, long neck, narrow waist, long legs and slim carver's hands, moon-pale skin down the bare back",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "robe-dress with a bare back",
+  "clothes": "a faded black wool festival robe-dress with a high neckline, a narrow upright cutout over the breastbone and a back open to the waist; long sleeves wide at the wrist, a dull vermilion cloth sash, a straight ankle-length skirt with a cracked painted hem of bone and vermilion leaves; worn black ankle boots",
+  "palette": [
+   [
+    "faded black",
+    "#3A383D"
+   ],
+   [
+    "bone",
+    "#D6CBB2"
+   ],
+   [
+    "dull vermilion",
+    "#A64B3B"
+   ]
+  ],
+  "kit": "a half-carved mask of pale bare wood, one side finished and the other still rough",
+  "variant": "half-carved wooden mask",
+  "work": "Crafting: carves wooden masks and fine woodenware in the workshop",
+  "heritage": "slavic",
+  "skin": "fair, moon-pale",
+  "dress": "northern",
+  "disposition": "Cold",
+  "before": "A carver of masks for winter festivals",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin black cord tied close round her neck, with nothing hanging from it.",
+  "jobPiece": "a half-carved wooden mask",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-5",
+  "name": "Nordic oar-maker thrall",
+  "archetypeFamily": "rival",
+  "twist": "A competitive Nordic oar maker who works hard all day to finish before everyone else.",
+  "personality": "competitive, diligent, confident, direct",
+  "expression": "a keen, challenging half-smile",
+  "face": "a Nordic woman's adult face with fair, sun-touched skin, a strong square jaw, broad cheekbones, a straight nose and firm lips; wheat-blond hair pulled into a high, tight horsetail that falls between the shoulder blades; keen blue eyes under level blond brows",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, defined bare arms and strong thighs, fair skin lightly sun-touched on the arms",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless pine-yellow canvas jerkin, snug to the body and closed to the collarbone, wrapped at the ribs and the waist with two dull blue cloth belts; close driftwood-grey trousers marked with sawdust, one thigh patched in dull blue; worn driftwood-grey ankle boots; arms bare",
+  "palette": [
+   [
+    "pine yellow",
+    "#C2A55E"
+   ],
+   [
+    "driftwood",
+    "#8D8070"
+   ],
+   [
+    "dull blue",
+    "#56708A"
+   ]
+  ],
+  "kit": "an unfinished short oar blade of pale wood, its edges still rough",
+  "variant": "unfinished oar blade",
+  "work": "Crafting: shapes oars and planks in the workshop",
+  "heritage": "nordic",
+  "skin": "fair, sun-touched",
+  "dress": "northern",
+  "disposition": "Earnest worker",
+  "before": "An oar maker at a busy shipyard",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A broad cuff of rough hide tied with cord round each wrist, the two not joined.",
+  "jobPiece": "an unfinished short oar blade",
+  "keepsake": ""
+ }
+]

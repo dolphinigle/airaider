@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-1",
+  "name": "European rapier musketeer",
+  "archetypeFamily": "tsundere",
+  "twist": "A proud European musketeer who duels for her friends' honour and denies it furiously.",
+  "personality": "proud, loyal, quick-tempered, easily flustered",
+  "expression": "a sharp sideways glare with flushed cheeks and a tight-lipped pout",
+  "face": "a European face with fair skin flushed pink over the cheeks, a pointed chin, a fine straight nose and high arched brows; flashing hazel eyes with long lashes; long auburn curls tied at the nape with a blue ribbon, a few loose at the temples",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light fencer's muscle, fair skin with a rosy flush at the shoulders",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted musketeer's uniform",
+  "clothes": "a short musketeer-blue tabard-coat with silver braid edging, belted close at the waist and flaring at mid-thigh, over a white shirt with a broad lace collar and deep lace cuffs; fitted cherry-red breeches, brown leather sword belt, cuffed brown knee boots; a wide blue hat with a low, backswept white plume",
+  "palette": [
+   [
+    "musketeer blue",
+    "#2f5fb3"
+   ],
+   [
+    "lace white",
+    "#f9f6ee"
+   ],
+   [
+    "cherry",
+    "#c22f48"
+   ]
+  ],
+  "kit": "a slim steel rapier with a polished cup hilt, and its brown leather scabbard",
+  "variant": "cup-hilted rapier",
+  "work": "lore: copies worn chronicles and maps into clean new books as a scribe in the library",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-2",
+  "name": "Roman curved-sword fencing mistress",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm, unhurried Roman swordswoman who praises a good parry and wins with the next stroke.",
+  "personality": "warm, unhurried, teasing, self-assured",
+  "expression": "a slow, fond smile with relaxed, half-lowered eyes",
+  "face": "a Roman face with warm ivory skin, a high-bridged nose, full lips, soft cheeks and strong dark brows; smiling deep-brown eyes; short, soft dark brown curls brushed back from the forehead and curling at the nape; small bronze hoop earrings",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and strong thighs, smooth warm ivory skin, rounded arms with a swordswoman's firmness",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-front sleeveless coat",
+  "clothes": "a long sleeveless tyrian-violet wrap-coat, its deep front open to the waist over a low-cut boned tyrian-violet bodice, held by a broad girdle of overlapping burnished-gold scales; fitted stone-white trousers showing where the coat parts, gold-trimmed dark leather ankle boots, one scale-patterned gold armlet; bare arms, shoulders and cleavage",
+  "palette": [
+   [
+    "tyrian violet",
+    "#5e2a7a"
+   ],
+   [
+    "burnished gold",
+    "#c8a03a"
+   ],
+   [
+    "stone white",
+    "#e8e2d6"
+   ]
+  ],
+  "kit": "a single-edged short sword with a forward-curving blade and a hooked gilded grip, and its tyrian-violet leather scabbard",
+  "variant": "curved short sword",
+  "work": "roguery: entertains guests as a courtier of the Salon, with easy conversation and court charm",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-3",
+  "name": "European longsword captain",
+  "archetypeFamily": "born leader",
+  "twist": "A bold European captain who raises her longsword once and the whole company follows.",
+  "personality": "bold, decisive, generous, steady under pressure",
+  "expression": "a confident, level gaze with a broad closed-mouth smile",
+  "face": "a European face with clear fair skin, a firm square jaw, a straight strong nose, wide cheekbones and thick dark-gold brows; confident bright blue eyes; shoulder-length dark gold hair swept back from the brow to one side",
+  "body": "athletic",
+  "bodyText": "tall and toned, firm broad shoulders, a flat strong stomach, powerful thighs, fair skin",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "armored",
+  "clothingSubtype": "polished half-plate",
+  "clothes": "polished steel half-plate shaped to the waist, with a plain breastplate, layered shoulder plates, full arm plates and gauntlets, over a high-collared buff arming jacket; a captain-green cape fastened over the left shoulder and falling to the hip; fitted buff riding breeches, a brown sword belt and tall brown boots with steel knee plates; head bare",
+  "palette": [
+   [
+    "captain green",
+    "#1f6b4a"
+   ],
+   [
+    "polished steel",
+    "#cfd4da"
+   ],
+   [
+    "buff",
+    "#e1c898"
+   ]
+  ],
+  "kit": "a plain knightly longsword with a straight crossguard, a round steel pommel and a green leather grip",
+  "variant": "knightly longsword",
+  "work": "leadership: trains new recruits in marching and formation as the company's drill trainer",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-4",
+  "name": "European scimitar wanderer",
+  "archetypeFamily": "free spirit",
+  "twist": "A roaming European sword-for-hire who follows warm roads and never signs a second contract.",
+  "personality": "carefree, independent, friendly, daring",
+  "expression": "an open, easy grin with bright, curious eyes",
+  "face": "a European face with fair skin sun-flushed across the nose and cheeks, light freckles, a rounded jaw, a small upturned nose and a wide mouth; light green eyes; long, windblown honey-brown hair held off the forehead by a sunset-pink scarf knotted at the side, its ends loose in the hair",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist with a lightly toned stomach, round hips, fair skin flushed pink by the sun on the shoulders",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open vest over a bust wrap",
+  "clothes": "an open, sleeveless dune-coloured desert vest with indigo stitched borders over a snug, thickly wound sunset-pink bust wrap; a low sunset-pink sash knotted at one side, wide flowing indigo trousers gathered at the ankle, flat tan leather sandals and a tan leather wrist guard; bare midriff and arms",
+  "palette": [
+   [
+    "dune",
+    "#e8cf9a"
+   ],
+   [
+    "sunset pink",
+    "#e8787a"
+   ],
+   [
+    "indigo",
+    "#31407f"
+   ]
+  ],
+  "kit": "a single curved scimitar with a brass crossguard and a pink-wrapped grip, and its plain tan leather scabbard",
+  "variant": "curved scimitar",
+  "work": "survival: gathers wild herbs and hunts small game for the camp stores",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "southern"
+ }
+]

@@ -1,0 +1,188 @@
+[
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-1",
+  "name": "Dragonkin cave-clan barkeep",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A booming dragonkin barkeep of the cave clans who tells old battles louder than the crowd.",
+  "personality": "boisterous, proud, generous, fearless",
+  "expression": "a wide fanged grin, eyes blazing with excitement",
+  "face": "a broad dragon face with matt clay-red scales and an ochre lower jaw, a blunt heavy snout, thick brow ridges, strong white fangs, loud yellow slit-pupilled eyes, broad upturned horns bound with brown leather rings, a thick shaggy brown mane growing from his crown between the horns and down his neck",
+  "body": "bara",
+  "bodyText": "a massive bara build, matt clay-red scales all over, a huge ochre scaled chest, sculpted ochre abs, very thick arms, a heavy red tail",
+  "mark": "",
+  "heightCm": 196,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with short hide shorts, barbarian",
+  "clothes": "two crossed necklaces of big beast teeth on cave-orange cords over a bare scaled chest, horn-brown leather bands around the upper arms, snug turquoise-dyed hide shorts with shaggy fur hems cut high on the thighs, a plain horn-brown belt with nothing hanging from it, orange cord wraps at the ankles, bare clawed feet",
+  "lowerGarment": "snug turquoise-dyed hide shorts with shaggy fur hems cut high on the thighs",
+  "palette": [
+   [
+    "dyed turquoise",
+    "#2a9d9a"
+   ],
+   [
+    "cave orange",
+    "#e2702a"
+   ],
+   [
+    "horn brown",
+    "#7a5238"
+   ]
+  ],
+  "kit": "a great bronze-rimmed clan drinking horn and a cluster of big wooden tankards",
+  "variant": "clan drinking horn",
+  "work": "lore: barkeep, pours the ale and keeps the clans' battle tales alive in the tavern"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-2",
+  "name": "Dragonkin novice copyist",
+  "archetypeFamily": "earnest rookie",
+  "twist": "An eager dragonkin copyist who ruins a few pages, apologises and starts again with care.",
+  "personality": "eager, sincere, diligent, polite",
+  "expression": "bright, attentive eyes and a hopeful, slightly nervous smile",
+  "face": "a handsome young adult dragon face with matt light blue scales and a cream muzzle underside, a clean medium-length snout, a strong jaw, small fin-like ears, earnest copper eyes, short straight unpolished grey-brown horns, no head hair: smooth scales over his crown",
+  "body": "hunk",
+  "bodyText": "a fit hunk build with broad shoulders and a trim waist, matt light blue scales, a firm cream scaled chest and belly, a smooth medium blue tail",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "scribe's gown",
+  "clothes": "a loose dove-blue scribe's gown falling to mid-calf with a small buttercream collar, wide sleeves gathered into dark ink-proof cuffs, a plain dark ink-blue belt, buttercream trousers showing below the hem, simple dark cloth shoes, only his neck and hands bare",
+  "palette": [
+   [
+    "dove blue",
+    "#8ea6c4"
+   ],
+   [
+    "ink",
+    "#20283d"
+   ],
+   [
+    "buttercream",
+    "#f7ebbd"
+   ]
+  ],
+  "kit": "a long white quill, a small ink pot and a wooden copy board holding a blank sheet",
+  "variant": "quill and copy board",
+  "work": "lore: scribe, copies worn old books onto fresh pages in the library"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-3",
+  "name": "Dragonkin map mender",
+  "archetypeFamily": "gentle giant",
+  "twist": "A shy, heavy dragonkin who mends torn maps and speaks softly even outside the library.",
+  "personality": "shy, gentle, patient, careful",
+  "expression": "a small bashful smile, eyes slightly lowered",
+  "face": "a wide, soft-featured dragon face with matt moss-green scales and a pale cream muzzle, a short rounded snout, full cheeks, timid green eyes behind small round brass spectacles, thick tan horns that curl and droop beside his jaw, no head hair: a low row of soft rounded spines over his crown",
+  "body": "musclegut",
+  "bodyText": "a big musclegut build, heavy round shoulders and thick arms, a big round firm belly in pale cream scales, matt moss-green scales on the back and limbs, a fat, blunt-tipped tail",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug knitted vest straining over the belly",
+  "clothes": "a snug rose cable-knit vest stretched over his round belly, a fitted slate-blue shirt with sleeves tight on his big arms and buttoned to the neck, a small spring-leaf green bow tie, fitted slate-blue wool trousers, soft leaf-green felt shoes",
+  "palette": [
+   [
+    "knitted rose",
+    "#d98a9c"
+   ],
+   [
+    "slate blue",
+    "#55708f"
+   ],
+   [
+    "spring leaf",
+    "#7fae4a"
+   ]
+  ],
+  "kit": "a small wooden screw press for flattening maps, a wide paste brush and a torn old map with inked coastlines and no writing",
+  "variant": "map press and brush",
+  "work": "lore: map conservator, pastes and presses torn maps whole again in the library"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-4",
+  "name": "Dragonkin temple god curator",
+  "archetypeFamily": "divine entity",
+  "twist": "An ancient dragonkin god who keeps the museum of his own old temples and enjoys correcting visitors.",
+  "personality": "majestic, proud, amused, all-knowing",
+  "expression": "a calm, superior half-smile, chin high",
+  "face": "a regal, ageless dragon face with radiant gold scales and a white throat, a long noble snout, sharp cheek crests, glowing gold eyes lined in lapis blue, great pale gold horns branching outward like the rays of the sun, a long flowing flame-orange mane from his crown to the middle of his back",
+  "body": "bara",
+  "bodyText": "a towering bara build, radiant gold scales, a vast white scaled chest with sculpted white abs, mighty shoulders, a long gold tail with a flame-orange tuft",
+  "mark": "",
+  "heightCm": 200,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, ceremonial mantle",
+  "clothes": "a wide ceremonial mantle of overlapping gold scales resting on both shoulders and open over his bare chest, a long lapis-blue cape falling from it behind, a broad gold belt set with lapis, a long white pleated waistcloth to the ankles, gold cuffs on the forearms, gold-strapped sandals",
+  "palette": [
+   [
+    "temple gold",
+    "#e9b93a"
+   ],
+   [
+    "lapis",
+    "#24479a"
+   ],
+   [
+    "marble",
+    "#f2efe9"
+   ]
+  ],
+  "kit": "an ancient gold sun disc and a small marble dragon statuette from his own temples",
+  "variant": "sun disc relic",
+  "work": "lore: museum keeper, looks after the temple relics and explains them to visitors in the museum"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-5",
+  "name": "Dragonkin gallery curator",
+  "archetypeFamily": "aesthete",
+  "twist": "A refined dragonkin curator who hangs each painting himself and speaks of beauty with real warmth.",
+  "personality": "refined, warm, attentive, romantic",
+  "expression": "a soft, admiring smile with relaxed eyes",
+  "face": "an elegant dragon face with glossy orchid-purple scales and a pearl-white muzzle underside, a slim tapered snout, fine high cheek ridges, long-lashed soft violet eyes, graceful lyre-shaped dark horns with silver tips, no head hair: sleek polished scales over his crown",
+  "body": "hunk",
+  "bodyText": "a sleek, well-proportioned hunk build, glossy orchid scales, a smooth pearl scaled chest, defined shoulders, a narrow waist, a long slender tail",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shouldered jacket over a bare chest",
+  "clothes": "a tailored orchid velvet jacket worn on one arm, slanting across his body to leave the other shoulder and half his pearl chest bare, champagne-gold embroidered edges, a fine gold chain across the bare side, slim gallery-blue trousers with a gold side stripe, a champagne silk belt, polished dark blue shoes, white gloves",
+  "palette": [
+   [
+    "orchid",
+    "#c25fc0"
+   ],
+   [
+    "champagne gold",
+    "#e6c76e"
+   ],
+   [
+    "gallery blue",
+    "#4a6fa8"
+   ]
+  ],
+  "kit": "a slim velvet-bound gallery catalogue with a blank cover and a small gilt-framed landscape painting",
+  "variant": "catalogue and framed painting",
+  "work": "lore: art curator, chooses, hangs and cares for the paintings in the museum's gallery"
+ }
+]

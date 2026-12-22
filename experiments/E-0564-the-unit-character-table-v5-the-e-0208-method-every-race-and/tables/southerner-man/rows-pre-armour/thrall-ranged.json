@@ -1,0 +1,243 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-1",
+  "name": "Island harpoon-thrower thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A big, mild Island harpoon thrower who throws true in the arena and hates seeing anyone hurt.",
+  "personality": "mild, obedient, kind-hearted, patient, soft-spoken",
+  "expression": "a soft, apologetic half-smile, eyes lowered",
+  "face": "a Polynesian islander face, tanned skin, close-cropped black hair, a thick short black beard, gentle dark eyes under heavy lids, a broad soft nose, a wide calm mouth, a broad rounded jaw",
+  "body": "musclegut",
+  "bodyText": "a huge, heavy-muscled build, a broad tanned chest, big round belly, thick powerful arms and shoulders, sturdy legs",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose sleeveless sackcloth shirt hanging open over his broad chest and round belly, frayed at the armholes, faded sea-blue cotton trousers rolled to mid-calf, a net-brown cord belt, bare feet",
+  "palette": [
+   [
+    "sackcloth",
+    "#bcaa86"
+   ],
+   [
+    "faded sea blue",
+    "#6684a0"
+   ],
+   [
+    "net brown",
+    "#6b5844"
+   ]
+  ],
+  "kit": "a long barbed wooden harpoon with a bone point and a coil of net-brown cord",
+  "variant": "barbed wooden harpoon",
+  "work": "Ranged: throwing harpoons at targets in arena shows",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Docile",
+  "before": "A village whale-hunter who harpooned from an outrigger canoe",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "A rough dark iron ankle iron on his left ankle and another on his right ankle, no chain between them.",
+  "jobPiece": "barbed wooden harpoon",
+  "keepsake": "",
+  "lowerGarment": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-2",
+  "name": "Tribal dart-hunter thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A timid Tribal spear thrower who trembles before every bout and throws true anyway.",
+  "personality": "timid, gentle, anxious, brave when it counts",
+  "expression": "wide worried eyes, biting his lower lip",
+  "face": "a tribal face, warm brown skin, high wide cheekbones, a broad nose, soft full lips, short cropped black hair, nervous dark eyes under gentle brows",
+  "body": "bara",
+  "bodyText": "tall sculpted build, broad warm brown chest and shoulders, hard defined abs, long powerful arms",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with breeches, bead-cord chest harness",
+  "clothes": "a frayed red-beaded cord crossing his bare brown chest from one shoulder to the opposite hip, and tight cracked bone-stitched hide breeches to the knee",
+  "palette": [
+   [
+    "bead red",
+    "#a23e36"
+   ],
+   [
+    "cracked hide",
+    "#6e5039"
+   ],
+   [
+    "bone",
+    "#dad0ba"
+   ]
+  ],
+  "kit": "a carved wooden spear-thrower and a bundle of light bone-tipped throwing darts",
+  "variant": "spear-thrower darts",
+  "work": "Ranged: ranged drills and dart-throwing bouts for show in the arena",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Fearful",
+  "before": "A grassland antelope hunter taken in a raid",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "carved spear-thrower and bundle of darts",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-3",
+  "name": "Indian palace-archer thrall",
+  "archetypeFamily": "blind loyalist",
+  "twist": "An obedient Indian palace archer who looses arrows only at his master's word.",
+  "personality": "obedient, steady, attentive, unquestioning",
+  "expression": "calm, attentive, waiting for the word",
+  "face": "an Indian face, fair wheat skin, a straight fine nose, strong arched brows, neat short black hair, a trimmed moustache, steady dark eyes",
+  "body": "bara",
+  "bodyText": "heavy sculpted build, broad fair-skinned shoulders, thick forearms and chest",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "quilted coat with plates",
+  "clothes": "a dented quilted cream archer's coat set with dull steel plates over the chest and upper arms, cut to the thigh, tied with a faded orange sash, and loose cream trousers",
+  "palette": [
+   [
+    "dented steel",
+    "#7c7f84"
+   ],
+   [
+    "faded orange",
+    "#c27a40"
+   ],
+   [
+    "quilted cream",
+    "#d8ceb6"
+   ]
+  ],
+  "kit": "a recurved horn bow and a faded orange cloth quiver of fletched arrows",
+  "variant": "horn recurve bow",
+  "work": "Ranged: ranged drills and archery bouts for show in the arena",
+  "heritage": "indian",
+  "skin": "fair",
+  "dress": "southern",
+  "disposition": "Blind loyalty",
+  "before": "A palace wall archer sworn to one raja",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "His wrists are bound together in front with coarse rope, the coils biting into his thick forearms.",
+  "jobPiece": "recurved horn bow and quiver",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-4",
+  "name": "Mediterranean crossbow-marksman thrall",
+  "archetypeFamily": "ambitious",
+  "twist": "An ambitious Mediterranean crossbowman who entered the arena willingly to win fame.",
+  "personality": "ambitious, confident, driven, self-assured",
+  "expression": "a confident, eager smile",
+  "face": "a Mediterranean face, light olive skin, a high-bridged Roman nose, a strong clean-shaven jaw, short wavy dark hair swept to one side, ambitious hazel eyes",
+  "body": "hunk",
+  "bodyText": "tall well-built hunk, broad light olive shoulders, firm chest, narrow waist",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "rags: pinned tunic",
+  "clothes": "a crisp dull grey linen tunic pinned neat at one shoulder and belted with a dark brown cord, cut short above the knee, and narrow dark brown trousers",
+  "palette": [
+   [
+    "dull grey",
+    "#8b8a86"
+   ],
+   [
+    "dark brown",
+    "#4b3b30"
+   ],
+   [
+    "faded gold",
+    "#b8974f"
+   ]
+  ],
+  "kit": "a heavy windlass crossbow and a dark brown hide belt of bolts",
+  "variant": "heavy windlass crossbow",
+  "work": "Ranged: ranged drills and crossbow bouts for show in the arena",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Willing",
+  "before": "A harbour-tower crossbowman hungry for a famous name",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A thin rawhide cord collar tied snug at his throat, its front smooth and plain all the way round.",
+  "jobPiece": "heavy windlass crossbow",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-5",
+  "name": "Desert fort-rifleman thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A shattered Desert musketeer who aims his long musket calmly and no longer hopes.",
+  "personality": "quiet, hollow, steady-handed, withdrawn",
+  "expression": "an empty, distant gaze",
+  "face": "a desert face, deep brown sun-weathered skin, a hooked nose, deep-set eyes, hollow cheeks, long grey-streaked black hair falling loose, empty dark eyes",
+  "body": "bara",
+  "bodyText": "heavy sculpted build, broad deep brown chest and shoulders, thick weathered arms",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long caravan coat",
+  "clothes": "a long faded rifle-green desert coat closed with tarnished brass toggles to the shins, its hem torn and dusty, over loose dust-coloured trousers",
+  "palette": [
+   [
+    "faded rifle green",
+    "#4d5e45"
+   ],
+   [
+    "dust",
+    "#b4a283"
+   ],
+   [
+    "tarnished brass",
+    "#9b7f45"
+   ]
+  ],
+  "kit": "a long-barrelled musket with a brass-inlaid stock",
+  "variant": "long inlaid musket",
+  "work": "Ranged: ranged drills and marksman bouts for show in the arena",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Broken will",
+  "before": "A desert fort rifleman whose garrison fell",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit to a ring between his shoulder blades, over his coat, with a riveted iron band collar at his throat, its front smooth and plain all the way round.",
+  "jobPiece": "long-barrelled musket",
+  "keepsake": "a tarnished brass powder-measure on a cord"
+ }
+]

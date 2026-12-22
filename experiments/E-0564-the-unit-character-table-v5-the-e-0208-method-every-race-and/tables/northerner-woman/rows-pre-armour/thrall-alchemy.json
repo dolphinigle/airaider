@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-1",
+  "name": "Nordic candle-dipper thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A dry-humoured Nordic candle dipper, once a lighthouse keeper, who stays steady through any storm.",
+  "personality": "steady, dry-humoured, warm, capable",
+  "expression": "a wry half-smile, one brow slightly raised",
+  "face": "a Nordic face, mature and handsome, warm fair skin, broad high cheekbones, a straight nose, a wide wry mouth, faint smile lines, steady grey-blue eyes; long honeyed-ash hair wound in a high thick coil, a few loose strands at the nape",
+  "body": "voluptuous",
+  "bodyText": "tall and full-figured, a very full bust, wide hips, soft strong thighs, warm fair skin over smooth shoulders and a long bare back",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "",
+  "clothingSubtype": "halter gown, open back",
+  "clothes": "a dull mulberry sacking gown with a halter neck tied at the nape and a low neckline showing cleavage, the back open to the waist, falling straight to the ankles, a narrow pale linen cord at the waist, the frayed hem spotted with drops of yellow beeswax, plain linen foot wraps",
+  "palette": [
+   [
+    "dull mulberry",
+    "#7B4F62"
+   ],
+   [
+    "beeswax",
+    "#D1B06A"
+   ],
+   [
+    "pale linen",
+    "#D8CFBB"
+   ]
+  ],
+  "kit": "a small wooden dipping rack hung with a row of fresh beeswax candles",
+  "variant": "candle rack",
+  "work": "Alchemy: melts beeswax and tallow and dips candles in the alchemy workshop",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Unruffled",
+  "before": "A lighthouse keeper who made her own candles",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a small wooden rack of dipped candles",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-2",
+  "name": "Slavic sealing-wax maker thrall",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A placid, exact Slavic sealing-wax maker who follows every recipe perfectly and asks no questions.",
+  "personality": "placid, exact, obedient, orderly",
+  "expression": "a fixed faint smile under calm, glassy eyes",
+  "face": "a Slavic face, adult and finely cut, pale smooth skin, high wide cheekbones, a slim straight nose, thin level brows, a small fixed smile, glassy blue eyes; light ash hair, perfectly straight, parted in the centre and cut exactly level at the waist",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, upright shoulders, pale smooth skin",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "workshop tunic-dress",
+  "clothes": "a faded vermilion wool workshop tunic-dress cut close from shoulder to knee, long tight sleeves with worn elbows, a stiff white bib collar gone slightly yellow at the edge, a row of dove-grey cloth buttons down one side, a neatly mended straight hem, dove-grey wool hose and scuffed flat shoes",
+  "palette": [
+   [
+    "faded vermilion",
+    "#B0503F"
+   ],
+   [
+    "stiff white",
+    "#DDD9D0"
+   ],
+   [
+    "dove grey",
+    "#8D8F94"
+   ]
+  ],
+  "kit": "a small long-handled copper pan of melted red sealing wax",
+  "variant": "wax pan",
+  "work": "Alchemy: melts resin, wax and red pigment into sealing wax in the alchemy workshop",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Brainwashed",
+  "before": "A sealing-wax maker who ran a strict chancery workshop",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A dark iron cuff on each wrist, the two joined by a short chain, and a broad flat iron collar round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a long-handled pan of melted red wax",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-3",
+  "name": "Nordic pine-tar boiler thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Nordic pine-tar boiler who accepts the smoke, the heat and her fate calmly.",
+  "personality": "silent, calm, patient, strong-willed",
+  "expression": "a quiet, level gaze, lips closed",
+  "face": "a Nordic face, strong and adult, fair skin smudged with smoke on one cheek, a square jaw, broad cheekbones, a straight strong nose, thick dark brows, quiet grey eyes; dark copper-brown hair in one thick twisted rope braid falling over the shoulder",
+  "body": "curvy",
+  "bodyText": "a sturdy hourglass figure, a full bust, a clear waist, round hips, firm working arms, fair skin with a sheen of sweat and smudges of soot on the forearms",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "",
+  "clothingSubtype": "side-laced jerkin and wrapped skirt",
+  "clothes": "a sleeveless hessian jerkin streaked with black tar, fitted snug to the body and laced up over one shoulder with tarred cord, the other shoulder plain, tucked into a heavy dull-spruce wool skirt wrapped and belted tight to mid-calf, feet and ankles bound in hessian strips",
+  "palette": [
+   [
+    "hessian",
+    "#9C8259"
+   ],
+   [
+    "tar black",
+    "#3A332E"
+   ],
+   [
+    "dull spruce",
+    "#50665A"
+   ]
+  ],
+  "kit": "a small wooden tar bucket with a rope handle, a thick bristle brush standing in it",
+  "variant": "tar bucket",
+  "work": "Alchemy: boils pine resin down into tar, pitch and lamp oil in the alchemy workshop",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Resigned",
+  "before": "A pine-tar boiler who supplied the shipyards",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A rough dark iron cuff on each wrist, the two cuffs separate, with no chain.",
+  "jobPiece": "a tar bucket with its brush",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-4",
+  "name": "Slavic moonshiner thrall",
+  "archetypeFamily": "delinquent",
+  "twist": "A brazen Slavic moonshiner who brews the strongest spirits and mocks every overseer to their face.",
+  "personality": "brazen, mocking, stubborn, fearless",
+  "expression": "a mocking sneer, chin up, eyes glaring",
+  "face": "a Slavic face, bold and adult, fair skin, wide cheekbones, a short strong nose, full lips curled in a sneer, thick arched brows, insolent blue-grey eyes; bushy dirty-blond hair to the shoulders, bursting out from under a faded blue scarf knotted on top of her head, gold hoop earrings",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft bare midriff, wide hips, strong thick thighs, firm arms, fair skin flushed at the shoulders",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "halter top with a short skirt",
+  "clothes": "a rough burlap halter top tied at the neck and back with twine, the midriff bare, a ragged scorched-brown short skirt slung low on a twine belt over short burlap shorts, one knee wrapped in faded blue cloth and the other in burlap, bare feet",
+  "palette": [
+   [
+    "burlap",
+    "#A88D62"
+   ],
+   [
+    "faded blue",
+    "#5C7391"
+   ],
+   [
+    "scorched brown",
+    "#54413A"
+   ]
+  ],
+  "kit": "a round brown stoneware jug with a cork stopper, plain and unmarked",
+  "variant": "stone jug",
+  "work": "Alchemy: distils strong spirits for tinctures and potions in the alchemy workshop",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Defiant",
+  "before": "A moonshiner who ran a hidden forest still",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A riveted dark iron collar with a chain running down from its front ring to a thick iron cuff on each wrist, the links taut across her chest, and an iron cuff on her left ankle chained to a heavy iron ball.",
+  "jobPiece": "a corked, unmarked stone jug",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-5",
+  "name": "Nordic enamel-colour maker thrall",
+  "archetypeFamily": "aesthete",
+  "twist": "A refined Nordic enamel colour maker who lives for beauty and seeks the perfect blue.",
+  "personality": "refined, passionate, theatrical, particular",
+  "expression": "a rapt, sweeping look, lips slightly parted",
+  "face": "a Nordic face, elegant and adult, alabaster skin, high sculpted cheekbones, a fine high-bridged nose, slender arched brows, softly curved lips, deep blue eyes with long pale lashes; pale platinum hair in a soft swept-up roll, loose tendrils at the temples and neck",
+  "body": "curvy",
+  "bodyText": "a graceful hourglass figure, a full bust, a clear waist, round hips, a long neck, alabaster skin, fingertips stained blue",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "draped gown, bare shoulder and side cutout",
+  "clothes": "a faded ultramarine wool-crepe gown draped from one shoulder, the other shoulder and arm bare, the side open from ribs to waist and held by a dull turquoise cord, a long folded skirt slit to mid-thigh on one side, the worn folds stained with white and turquoise pigment, the hem frayed, flat worn sandals",
+  "palette": [
+   [
+    "faded ultramarine",
+    "#44569A"
+   ],
+   [
+    "stained white",
+    "#DCD8CE"
+   ],
+   [
+    "dull turquoise",
+    "#62999A"
+   ]
+  ],
+  "kit": "a shallow white ceramic dish heaped with bright blue powdered pigment",
+  "variant": "pigment dish",
+  "work": "Alchemy: grinds minerals and mixes enamel colours and dyes in the alchemy workshop",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Dramatic",
+  "before": "An enamel colour maker to a royal jeweller",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin silver-grey cord tied round her neck as a collar, its front smooth and plain all the way round.",
+  "jobPiece": "a dish of blue pigment",
+  "keepsake": "a small blue enamel hairpin in her swept-up hair"
+ }
+]

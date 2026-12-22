@@ -1,0 +1,982 @@
+[
+ {
+  "id": "leadership-2",
+  "name": "Tribal war chieftain",
+  "twist": "A thunderous Tribal chieftain who drills recruits barefoot beside him and laughs when they improve.",
+  "job": "Leadership (work skill)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "barbarian scute armour over bare chest",
+   "clothes": "crocodile-green scute shoulder plates over a bare chest, a broad war-blue hide war belt, a short kilt of overlapping green scute plates, clay-pink bead bands at the ankles, barefoot",
+   "palette": [
+    [
+     "crocodile green",
+     "#4c5f36"
+    ],
+    [
+     "war blue",
+     "#2c7ec2"
+    ],
+    [
+     "clay pink",
+     "#dfa08c"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "skimpy",
+   "clothingSubtype": "barbarian scute armour over bare chest",
+   "clothes": "crocodile-green scute shoulder plates over a bare chest, a broad war-blue hide war belt, a short kilt of overlapping green scute plates, clay-pink bead bands at the ankles, barefoot",
+   "palette": [
+    [
+     "crocodile green",
+     "#4c5f36"
+    ],
+    [
+     "war blue",
+     "#2c7ec2"
+    ],
+    [
+     "clay pink",
+     "#dfa08c"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "intimidation-1",
+  "name": "Desert one-eyed cell guard",
+  "twist": "A feared one-eyed Desert guard whose gentleness shows in how carefully he handles wounded captives.",
+  "job": "Intimidation (work skill)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "sleeveless lamellar",
+   "clothes": "dark gunmetal-brown lamellar vest laced at the sides, bare muscled arms, a short iron chain collar, thick sand-coloured trousers gathered at the ankle, a wide blood-orange waist sash",
+   "palette": [
+    [
+     "gunmetal brown",
+     "#4b4540"
+    ],
+    [
+     "blood orange",
+     "#d9481c"
+    ],
+    [
+     "sand",
+     "#dcc08d"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "sleeveless lamellar",
+   "clothes": "dark gunmetal-brown lamellar vest laced at the sides, bare muscled arms, a short iron chain collar, thick sand-coloured trousers gathered at the ankle, a wide blood-orange waist sash",
+   "palette": [
+    [
+     "gunmetal brown",
+     "#4b4540"
+    ],
+    [
+     "blood orange",
+     "#d9481c"
+    ],
+    [
+     "sand",
+     "#dcc08d"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "polearm-2",
+  "name": "Desert bronze-scale lancer",
+  "twist": "A burned Desert lancer who lost his riders in the fire and still guards every column.",
+  "job": "Polearm (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "scale coat",
+   "clothes": "a long old-empire coat of tarnished bronze scales to mid-thigh with scale-motif collar, an ember-red sash knotted at the back, a plated bronze-and-dusk-grey lamé skirt over grey riding trousers, bronze greaves",
+   "palette": [
+    [
+     "tarnished bronze",
+     "#7b5e2c"
+    ],
+    [
+     "ember red",
+     "#a62c1a"
+    ],
+    [
+     "dusk grey",
+     "#6b6672"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "scale coat",
+   "clothes": "a long old-empire coat of tarnished bronze scales to mid-thigh with scale-motif collar, an ember-red sash knotted at the back, a plated bronze-and-dusk-grey lamé skirt over grey riding trousers, bronze greaves",
+   "palette": [
+    [
+     "tarnished bronze",
+     "#7b5e2c"
+    ],
+    [
+     "ember red",
+     "#a62c1a"
+    ],
+    [
+     "dusk grey",
+     "#6b6672"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "weapon-and-shield-2",
+  "name": "Indian mail-clad shield bearer",
+  "twist": "A cool, expressionless Indian shield bearer who holds the line with a broad sword and rarely speaks.",
+  "job": "Weapon and shield (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "short-sleeved riveted mail hauberk",
+   "clothes": "a long riveted blackened-steel mail shirt falling to mid-thigh with short sleeves that bare his heavy brown forearms and upper arms, a thick grey wolf-fur collar around the shoulders, a wide saffron wool sash knotted at the waist, deep-teal wool trousers tucked into deep-teal cloth leg wraps and low leather boots",
+   "palette": [
+    [
+     "blackened steel",
+     "#34373d"
+    ],
+    [
+     "deep teal",
+     "#0e5a78"
+    ],
+    [
+     "saffron",
+     "#f0a018"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "short-sleeved riveted mail hauberk",
+   "clothes": "a long riveted blackened-steel mail shirt falling to mid-thigh with short sleeves that bare his heavy brown forearms and upper arms, a thick grey wolf-fur collar around the shoulders, a wide saffron wool sash knotted at the waist, deep-teal wool trousers tucked into deep-teal cloth leg wraps and low leather boots",
+   "palette": [
+    [
+     "blackened steel",
+     "#34373d"
+    ],
+    [
+     "deep teal",
+     "#0e5a78"
+    ],
+    [
+     "saffron",
+     "#f0a018"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "bow-2",
+  "name": "Mediterranean warbow champion-copier",
+  "twist": "A starry-eyed Mediterranean archer who copies an old orc champion's armour, stance and gruff voice.",
+  "job": "Bow (Ranged fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "orcish spiked half-armour",
+   "clothes": "one heavy spiked iron shoulder guard on the left, a studded tan hide chest plate strapped over the torso, a broad scarlet trophy belt hung with carved bone tokens, snug tan hide trousers, scarlet cloth wraps on the forearms, iron-capped boots",
+   "palette": [
+    [
+     "borrowed iron",
+     "#62686c"
+    ],
+    [
+     "hero scarlet",
+     "#d9332e"
+    ],
+    [
+     "hide tan",
+     "#c09a63"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "orcish spiked half-armour",
+   "clothes": "one heavy spiked iron shoulder guard on the left, a studded tan hide chest plate strapped over the torso, a broad scarlet trophy belt hung with carved bone tokens, snug tan hide trousers, scarlet cloth wraps on the forearms, iron-capped boots",
+   "palette": [
+    [
+     "borrowed iron",
+     "#62686c"
+    ],
+    [
+     "hero scarlet",
+     "#d9332e"
+    ],
+    [
+     "hide tan",
+     "#c09a63"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "survival-4",
+  "name": "Desert dune guide",
+  "twist": "A cold Desert guide who leads anyone across the dunes and leaves once the coin stops.",
+  "job": "Survival (work skill)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "mail under wraps",
+   "clothes": "a close cold-grey light mail vest showing under a sun-bleached russet desert wrap crossed over one shoulder, lichen-yellow sash, fitted dark wrapped trousers, bound sandals, bare forearms",
+   "palette": [
+    [
+     "russet",
+     "#8a4a34"
+    ],
+    [
+     "cold mail",
+     "#8b96a3"
+    ],
+    [
+     "lichen",
+     "#c3cc6a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "mail under wraps",
+   "clothes": "a close cold-grey light mail vest showing under a sun-bleached russet desert wrap crossed over one shoulder, lichen-yellow sash, fitted dark wrapped trousers, bound sandals, bare forearms",
+   "palette": [
+    [
+     "russet",
+     "#8a4a34"
+    ],
+    [
+     "cold mail",
+     "#8b96a3"
+    ],
+    [
+     "lichen",
+     "#c3cc6a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "holy-2",
+  "name": "Desert sun-guard retainer",
+  "twist": "A devoted Desert sun guard who carries his lady's lantern-mace and never lets its light fail.",
+  "job": "Holy (Spirit fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "ritual scale cuirass",
+   "clothes": "a fitted sun-polished gold scale cuirass with sun-ridged shoulder plates over a long sunrise-coral under-robe split at the sides, a deep-indigo sash, gold-scaled bracers, bare upper arms",
+   "palette": [
+    [
+     "sun-polished gold",
+     "#e8c04a"
+    ],
+    [
+     "sunrise coral",
+     "#e86a4a"
+    ],
+    [
+     "deep indigo",
+     "#1f2558"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "ritual scale cuirass",
+   "clothes": "a fitted sun-polished gold scale cuirass with sun-ridged shoulder plates over a long sunrise-coral under-robe split at the sides, a deep-indigo sash, gold-scaled bracers, bare upper arms",
+   "palette": [
+    [
+     "sun-polished gold",
+     "#e8c04a"
+    ],
+    [
+     "sunrise coral",
+     "#e86a4a"
+    ],
+    [
+     "deep indigo",
+     "#1f2558"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "draconic-2",
+  "name": "Tribal feathered-dragon war chief",
+  "twist": "A bold Tribal war chief whose feathered dragon spirit gathers every clan under its wings.",
+  "job": "Draconic (Spirit fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "orcish war-gear with feathers",
+   "clothes": "heavy dark iron-banded shoulder plates riveted to a thick leather harness, a chest guard of overlapping quetzal-green feathers on hide over the upper chest, a wide plated red war belt over a knee-length red hide kilt, iron greaves, bare muscular arms",
+   "palette": [
+    [
+     "quetzal green",
+     "#00a36c"
+    ],
+    [
+     "chief red",
+     "#d4382c"
+    ],
+    [
+     "dark iron",
+     "#3f434a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "orcish war-gear with feathers",
+   "clothes": "heavy dark iron-banded shoulder plates riveted to a thick leather harness, a chest guard of overlapping quetzal-green feathers on hide over the upper chest, a wide plated red war belt over a knee-length red hide kilt, iron greaves, bare muscular arms",
+   "palette": [
+    [
+     "quetzal green",
+     "#00a36c"
+    ],
+    [
+     "chief red",
+     "#d4382c"
+    ],
+    [
+     "dark iron",
+     "#3f434a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "spirit-unorthodox-2",
+  "name": "Island drowned-crew bell warden",
+  "twist": "A silent Island guardian who commands a drowned crew's ghosts and has promised them all rest.",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "mail",
+   "clothes": "a hip-length dark green mail shirt crusted with small barnacles, pale whale-bone pauldrons, a kelp-dark half-cloak over one shoulder, bare brown forearms, fitted dark trousers, wrapped boots",
+   "palette": [
+    [
+     "drowned green",
+     "#37594f"
+    ],
+    [
+     "whale bone",
+     "#e3dcc8"
+    ],
+    [
+     "ghost blue",
+     "#86c5ee"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "mail",
+   "clothes": "a hip-length dark green mail shirt crusted with small barnacles, pale whale-bone pauldrons, a kelp-dark half-cloak over one shoulder, bare brown forearms, fitted dark trousers, wrapped boots",
+   "palette": [
+    [
+     "drowned green",
+     "#37594f"
+    ],
+    [
+     "whale bone",
+     "#e3dcc8"
+    ],
+    [
+     "ghost blue",
+     "#86c5ee"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "weapon-and-shield-1",
+  "name": "Mediterranean mirror-shield arena champion",
+  "twist": "A dazzling Mediterranean arena champion who bows behind his mirror shield before and after every fight.",
+  "job": "Weapon and shield (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skimpy",
+   "clothingSubtype": "bare-chested with a skirt",
+   "clothes": "a single polished silver shoulder guard topped with a short red plume, strapped across a bare oiled chest; a knee-short champion-blue pleated arena kilt on a silver-studded belt; laced leather sandals and silver greaves",
+   "palette": [
+    [
+     "mirror silver",
+     "#d3dbe2"
+    ],
+    [
+     "champion blue",
+     "#1e5bd8"
+    ],
+    [
+     "plume red",
+     "#e6303a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, mirror-polished arena champion's plate with blue wave borders",
+   "clothes": "mirror-polished silver full plate covering him from neck to foot, a breastplate and belly plates sculpted to his chest and abs like a statue and buckled shut at the sides, every plate bordered with a champion-blue enamel wave pattern, a short red plume on the left shoulder plate, slim plated arms and legs, a short champion-blue pleated arena skirt over the thigh plates",
+   "palette": [
+    [
+     "mirror silver",
+     "#d3dbe2"
+    ],
+    [
+     "champion blue",
+     "#1e5bd8"
+    ],
+    [
+     "plume red",
+     "#e6303a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "two-handed-heavy-4",
+  "name": "Desert twin-crescent axe palace guard",
+  "twist": "A faithful Desert palace guard whose enormous crescent axe has never left his prince's doorway.",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "revealing",
+   "clothingSubtype": "open chest kimono",
+   "clothes": "a palace-ochre kimono lowered from one shoulder, baring half the chest, a wide white-jade sash, wide night-indigo hakama and dark sandals",
+   "palette": [
+    [
+     "palace ochre",
+     "#c8882c"
+    ],
+    [
+     "night indigo",
+     "#202a5c"
+    ],
+    [
+     "white jade",
+     "#dfeee0"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "brigandine, knee-length palace guard's coat with steel shoulder guards",
+   "clothes": "a knee-length palace guard's brigandine coat of night-indigo cloth over steel plates, set all over with rows of round gilt rivets, close over his huge chest and abs and buckled shut down the middle, wide palace-ochre borders along the collar, front and hem, layered steel shoulder guards, plated forearm guards, a wide white-jade sash, loose indigo trousers tucked into black cloth boots",
+   "palette": [
+    [
+     "night indigo",
+     "#202a5c"
+    ],
+    [
+     "palace ochre",
+     "#c8882c"
+    ],
+    [
+     "white jade",
+     "#dfeee0"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "animal-handling-2",
+  "name": "Tribal crocodile keeper",
+  "twist": "A fearless Tribal crocodile keeper who feeds his beasts by hand while the crowd holds its breath.",
+  "job": "Animal Handling (work skill)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skimpy",
+   "clothingSubtype": "loincloth with shoulder strap",
+   "clothes": "a scaled crocodile-hide strap across one shoulder of his bare chest, a short swamp-olive loincloth edged with a row of crocodile teeth, yellow-dyed cord bands on his upper arms and ankles",
+   "palette": [
+    [
+     "swamp olive",
+     "#6b7a2c"
+    ],
+    [
+     "alarm yellow",
+     "#f7c815"
+    ],
+    [
+     "blackwater",
+     "#1c2a26"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "boiled-leather cuirass, sleeveless, of ridged crocodile leather",
+   "clothes": "a sleeveless bite-proof cuirass of thick boiled crocodile leather in swamp olive, big square ridged plates in level rows moulded to his chest and abs and ending at the waist, buckled shut at both sides with blackwater straps, its edges bound in alarm-yellow cord, one stiff ridged guard on the left shoulder, long hardened-leather forearm guards, a short blackwater hide loincloth, bare thighs, bare feet",
+   "palette": [
+    [
+     "swamp olive",
+     "#6b7a2c"
+    ],
+    [
+     "alarm yellow",
+     "#f7c815"
+    ],
+    [
+     "blackwater",
+     "#1c2a26"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "melee-natural-or-beast-3",
+  "name": "Desert black-jackal hunter",
+  "twist": "A cold Desert contract killer who hunts as a black jackal beast and never asks why.",
+  "job": "Beast form (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "non-revealing, plain",
+   "clothingSubtype": "long coat",
+   "clothes": "long jackal-black travelling coat lined with dark fur, high collar closed to the chin, frost-lilac inner lining at the hem, loose desert-bone trousers, black wrapped boots",
+   "palette": [
+    [
+     "jackal black",
+     "#18171a"
+    ],
+    [
+     "desert bone",
+     "#dfd0b0"
+    ],
+    [
+     "frost lilac",
+     "#a7a3c4"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "hardened-leather armour coat, sleeveless and mid-thigh, one broad band wound in a slanting spiral, with a black fur collar, northern dress",
+   "clothes": "a sleeveless mid-thigh armour coat made from one broad band of thick, hard desert-bone leather wound round him in a slanting spiral, each turn overlapping the last from the left hip up to the right shoulder, moulded tight to his chest, abs and narrow waist and buckled shut at the left hip with one large black iron buckle, every edge of the band bound in frost-lilac cord, a short flared skirt of the same slanting leather, a thick jackal-black fur collar lying round the base of the neck, bare tanned arms with long black leather bracers, close black trousers, soft black knee boots trimmed with black fur",
+   "palette": [
+    [
+     "desert bone",
+     "#dfd0b0"
+    ],
+    [
+     "jackal black",
+     "#18171a"
+    ],
+    [
+     "frost lilac",
+     "#a7a3c4"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "crossbow-1",
+  "name": "Desert caravan arbalest guard",
+  "twist": "A patient Desert caravan guard who carries the huge wagon crossbow and lets tired travellers ride.",
+  "job": "Crossbow (Ranged fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "non-revealing, body-hugging",
+   "clothingSubtype": "tight tunic",
+   "clothes": "a caravan-green wool tunic stretched tight over his chest and belly, rows of bronze studs at the collar and hem, a wide bronze scale belt, thick twilight-blue trousers tucked into copper-rose leather boots",
+   "palette": [
+    [
+     "caravan green",
+     "#4f7a4a"
+    ],
+    [
+     "copper rose",
+     "#c77b6a"
+    ],
+    [
+     "twilight",
+     "#3b3f78"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "padded gambeson, elbow-sleeved caravan guard's, quilted in eight-pointed stars",
+   "clothes": "a very thick caravan-green padded gambeson to mid-thigh, quilted all over in large eight-pointed stars with copper-rose thread, stretched over his heavy chest and round belly and buckled shut down the front with five copper-rose leather straps, padded sleeves ending at the elbow, a high bronze-studded collar, a wide bronze scale belt, thick twilight-blue trousers tucked into copper-rose leather boots",
+   "palette": [
+    [
+     "caravan green",
+     "#4f7a4a"
+    ],
+    [
+     "copper rose",
+     "#c77b6a"
+    ],
+    [
+     "twilight",
+     "#3b3f78"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "throwing-4",
+  "name": "Island shell-knife diver for hire",
+  "twist": "A cold Island diver for hire who throws shell-edged knives and counts coins, never friends.",
+  "job": "Throwing (Ranged fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skintight",
+   "clothingSubtype": "laced hide",
+   "clothes": "a close sand-bleached hide vest laced tight up the front with bare arms, a short soft seal-fur trim at the collar, tight deep-ocean-blue hide trousers, a knife belt with a pink abalone buckle",
+   "palette": [
+    [
+     "sand-bleached hide",
+     "#cbb48a"
+    ],
+    [
+     "deep ocean blue",
+     "#123c6a"
+    ],
+    [
+     "abalone pink",
+     "#e88fa0"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "studded leather, sleeveless hip-length jerkin with studs in shell fans",
+   "clothes": "a sleeveless jerkin of thick deep-ocean-blue leather set with bright steel studs in rows of spreading shell fans, moulded tight to his chest and abs and ending at the hips, buckled shut down the right side, a short pale seal-fur trim at the collar, bare arms with sand-bleached leather forearm guards, tight sand-bleached hide trousers, a knife belt with a pink abalone buckle, low hide boots",
+   "palette": [
+    [
+     "deep ocean blue",
+     "#123c6a"
+    ],
+    [
+     "sand-bleached hide",
+     "#cbb48a"
+    ],
+    [
+     "abalone pink",
+     "#e88fa0"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "spirit-nature-3",
+  "name": "Indian elephant-spirit forest guard",
+  "twist": "A hopeful Indian forest guard whose playful elephant-calf spirit is still learning alongside him.",
+  "job": "Nature (Spirit fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "revealing",
+   "clothingSubtype": "open chest",
+   "clothes": "a forest-green hunter's jacket with brass buttons worn open and shirtless over the bare chest and belly, buff breeches belted with brown leather, tall brown boots",
+   "palette": [
+    [
+     "forest coat",
+     "#3b6e2e"
+    ],
+    [
+     "buff",
+     "#e6cb97"
+    ],
+    [
+     "calf lilac",
+     "#a99bc4"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "boiled-leather forester's coat, short-sleeved, with a scalloped shoulder yoke",
+   "clothes": "a forest-green boiled-leather armour coat to mid-thigh, smooth and hard over his broad chest and round belly, buckled shut from collar to waist with six wide buff straps and brass buckles, a thick buff leather yoke with scalloped edges lying over the shoulders and upper chest, short stiff sleeves baring his forearms, buff breeches, tall brown boots",
+   "palette": [
+    [
+     "forest coat",
+     "#3b6e2e"
+    ],
+    [
+     "buff",
+     "#e6cb97"
+    ],
+    [
+     "calf lilac",
+     "#a99bc4"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "two-handed-heavy-2",
+  "name": "Mediterranean great-mace camp guardian",
+  "twist": "A bull-like Mediterranean maceman who guards the camp's cooks and porters as fiercely as family.",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "belly plate and pauldrons",
+   "clothes": "a rounded black steel belly plate strapped over a sleeveless dust-tan padded jerkin, black shoulder guards shaped with short curved bull horns, a wide arena-red waistcloth, dust-tan breeches and black boots",
+   "palette": [
+    [
+     "bull black",
+     "#1d1b1f"
+    ],
+    [
+     "arena red",
+     "#bf2a2a"
+    ],
+    [
+     "dust",
+     "#cdb892"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, rounded bull-horned plate with a bull's head belly plate",
+   "clothes": "bull-black steel full plate covering him from neck to foot, a broad breastplate over his heavy chest and one great rounded belly plate embossed with a bull's head, buckled shut at the sides with dust-tan straps, wide shoulder plates each with one short curved bull horn, thick plated arms and heavy gauntlets, a wide arena-red cloth wound round the waist, broad plated legs and boots",
+   "palette": [
+    [
+     "bull black",
+     "#1d1b1f"
+    ],
+    [
+     "arena red",
+     "#bf2a2a"
+    ],
+    [
+     "dust",
+     "#cdb892"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "single-weapon-1",
+  "name": "Indian pata swordsman",
+  "twist": "A silent Indian swordsman who keeps one gauntlet-hilted blade and has never needed a second stroke.",
+  "job": "Single weapon (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "breastplate over mail",
+   "clothes": "polished steel breastplate over a knee-length mail shirt, dark emerald sash wound at the waist, saffron-edged quilted sleeves rolled to the elbow, strong steel bracers, fitted dark trousers and soft boots",
+   "palette": [
+    [
+     "quiet steel",
+     "#a5acb3"
+    ],
+    [
+     "dark emerald",
+     "#0f6f5f"
+    ],
+    [
+     "deep saffron",
+     "#d98e1f"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "mail, knee-length Indian mail coat with golden zigzag rings and mail leggings",
+   "clothes": "a knee-length Indian coat of fine quiet-steel mail with deep-saffron brass rings woven through it in wide level zigzags, close over his huge chest and abs and split at the front from the thigh, a small pointed opening at the collar, sleeves to the elbow over strong steel bracers, a dark emerald sash wound at the waist, fitted mail leggings with round steel knee plates, soft dark boots",
+   "palette": [
+    [
+     "quiet steel",
+     "#a5acb3"
+    ],
+    [
+     "dark emerald",
+     "#0f6f5f"
+    ],
+    [
+     "deep saffron",
+     "#d98e1f"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "fire-3",
+  "name": "Mediterranean hearth-fire knight",
+  "twist": "A kindly Mediterranean volcano knight whose slow flames warm the sick and melt only weapons.",
+  "job": "Fire (Magic fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "old-empire scale plate",
+   "clothes": "a rounded red-bronze scale breastplate in old-empire style, curled horn-shaped pauldrons, warm yellow quilted padding at the arms and hips, a quiet-blue sash at the waist, scaled bronze greaves",
+   "palette": [
+    [
+     "red bronze",
+     "#a5502d"
+    ],
+    [
+     "hearth yellow",
+     "#ffd27a"
+    ],
+    [
+     "quiet blue",
+     "#2f6f8a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, old-empire red-bronze plate with scale-cut edges and curled horn shoulders",
+   "clothes": "warm red-bronze full plate covering him from neck to foot in the old-empire style, a deep rounded breastplate and four belly plates with edges cut like rows of dragon scales, buckled shut at the sides over his broad chest and abs, big shoulder plates curled like ram's horns, hearth-yellow quilted padding showing at the elbows and hips, a quiet-blue sash at the waist, rounded bronze leg plates and boots",
+   "palette": [
+    [
+     "red bronze",
+     "#a5502d"
+    ],
+    [
+     "hearth yellow",
+     "#ffd27a"
+    ],
+    [
+     "quiet blue",
+     "#2f6f8a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "dark-3",
+  "name": "Mediterranean siege-captain shadow knight",
+  "twist": "A grim Mediterranean siege captain who held a fallen fortress to the end and now hurls spears of shadow torn from its walls.",
+  "job": "Dark (Magic fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "sleeveless jagged half-plate",
+   "clothes": "jagged blackened-iron half-plate with spiked pauldrons, one shoulder hung with a short iron chain, bare olive arms, candle-wax quilted padding at the collar, a torn maroon waistcloth over dark fitted breeches, iron-shod boots",
+   "palette": [
+    [
+     "garrison iron",
+     "#3c3d42"
+    ],
+    [
+     "torn maroon",
+     "#6a1b2d"
+    ],
+    [
+     "candle wax",
+     "#efe2b8"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, siege captain's plate barred like a fortress gate",
+   "clothes": "scarred garrison-iron full plate covering him from neck to foot, its thick breastplate and belly plates crossed by raised riveted iron bars like a fortress gate and buckled shut over his huge chest and abs, broad shoulder plates with one row of short blunt spikes, a short iron chain hung across the left one, heavy plated arms, candle-wax quilted padding at the collar and elbows, a torn maroon waistcloth, plated legs and iron-shod boots",
+   "palette": [
+    [
+     "garrison iron",
+     "#3c3d42"
+    ],
+    [
+     "torn maroon",
+     "#6a1b2d"
+    ],
+    [
+     "candle wax",
+     "#efe2b8"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ }
+]

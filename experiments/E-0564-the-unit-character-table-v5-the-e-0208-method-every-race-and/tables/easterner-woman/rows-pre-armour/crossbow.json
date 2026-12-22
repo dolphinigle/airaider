@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-1",
+  "name": "Chinese heavy-crossbow bounty hunter",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A merciless Chinese bounty hunter who lets her heavy crossbow finish every discussion.",
+  "personality": "merciless, practical, patient, blunt",
+  "expression": "a cold, level stare with a closed, unimpressed mouth",
+  "face": "a Chinese face with light tan skin, high sharp cheekbones, a straight narrow nose and a firm pointed jaw; narrow dark eyes under straight black brows; thin dark red lips; black hair slicked back severely into a long straight tail",
+  "body": "slender",
+  "bodyText": "tall and slender, long legs, a narrow waist, lean firm arms and shoulders, smooth light tan skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted hide coat-dress with iron straps",
+  "clothes": "a black hide coat-dress cut close from its high closed collar to the knee, long tight sleeves, fastened down one side by cold-iron straps and buckles, a short slit at the side seam, a mustard cloth sash under a plain iron-plated belt, a single riveted iron shoulder guard, black gloves and tall black hide boots with iron toe caps",
+  "palette": [
+   [
+    "tar",
+    "#211c1a"
+   ],
+   [
+    "cold iron",
+    "#808b94"
+   ],
+   [
+    "mustard",
+    "#c9a227"
+   ]
+  ],
+  "kit": "a heavy windlass crossbow with a dark wooden stock and thick iron bow, a detachable two-handled crank, a belt case of broad-headed bolts",
+  "variant": "heavy windlass crossbow",
+  "work": "negotiation: brokers bounties and ransoms for the company and settles the price with clients",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-2",
+  "name": "Korean repeating-crossbow gate guard",
+  "archetypeFamily": "genki",
+  "twist": "A chirpy Korean gate guard who waves travellers through and reloads faster than anyone.",
+  "personality": "cheerful, energetic, friendly, alert",
+  "expression": "a wide, open smile with bright eyes",
+  "face": "a Korean face with fair skin, a softly rounded adult jaw, full rosy cheeks and a small straight nose; large cheerful brown eyes with single lids under soft straight brows; a wide coral-lipped smile; dark brown hair in a high bobbing tail tied with a lemon-yellow cord, light wispy bangs",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips and strong calves, fair skin with a warm flush",
+  "mark": "",
+  "heightCm": 159,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted gate guard's uniform",
+  "clothes": "a fitted gate-red guard's tunic with a crossed white-edged collar and narrow sleeves, its short skirts split at the sides to mid-thigh, under a close bright navy sleeveless vest with lemon-yellow piping, a wide navy belt pulled tight with a lemon-yellow knotted cord, snug navy trousers, red cloth wrist guards and black felt boots",
+  "palette": [
+   [
+    "gate red",
+    "#e23b3b"
+   ],
+   [
+    "bright navy",
+    "#27408f"
+   ],
+   [
+    "light lemon",
+    "#fbf0a0"
+   ]
+  ],
+  "kit": "a lever-worked repeating crossbow with a red-lacquered wooden bolt box on top, a hip quiver of short light bolts, a small brass signal horn",
+  "variant": "repeating box-magazine crossbow",
+  "work": "leadership: recruiter who welcomes newcomers and signs them on at the company's gate",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-3",
+  "name": "Japanese one-eyed siege-crossbow veteran",
+  "archetypeFamily": "old hand",
+  "twist": "A one-eyed Japanese veteran who teaches young crossbow crews roughly and worries about them privately.",
+  "personality": "gruff, experienced, steady, caring underneath",
+  "expression": "a dry half-smile under a stern, raised brow",
+  "face": "a handsome mature Japanese face with light tan skin, a strong square jaw, a high-bridged nose, broad cheekbones and fine lines at the corner of the eye; one sharp dark brown eye, the left eye covered by a black leather patch on a thin strap; thick dark brows; steel-grey hair in a short practical tail with a few loose strands at the temples",
+  "body": "curvy",
+  "bodyText": "a mature, sturdy hourglass figure, a full bust, a firm waist, broad hips, strong shoulders and forearms, light tan skin",
+  "mark": "eye: left eye covered by a black leather patch",
+  "heightCm": 164,
+  "clothingFamily": "armored",
+  "clothingSubtype": "battered iron cuirass over a kimono",
+  "clothes": "a dented old-iron cuirass of riveted plates, shaped to the waist, with one large iron shoulder plate on the left, over a tea-brown kimono with its right sleeve tied up to bare the forearm and its hem hitched to the knee, a dull green cloth sash, dull green trousers bound into iron-splinted shin guards, worn brown leather gloves and straw sandals over dark split-toed socks",
+  "palette": [
+   [
+    "old iron",
+    "#5c6165"
+   ],
+   [
+    "tea brown",
+    "#8c6640"
+   ],
+   [
+    "dull green",
+    "#6f8262"
+   ]
+  ],
+  "kit": "a broad siege crossbow with a thick steel bow and a scuffed oak stock, a long iron spanning lever, a leather back quiver of heavy square-headed bolts",
+  "variant": "steel-limbed siege crossbow",
+  "work": "intimidation: the Training Pit's trainer, who barks new fighters into shape",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-4",
+  "name": "Chinese fur-coated crossbow markswoman",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A drowsy Chinese markswoman who shoots lying down and sees no shame in comfort.",
+  "personality": "drowsy, easy-going, unashamed, quietly precise",
+  "expression": "a sleepy, contented smile with half-closed eyes",
+  "face": "a Chinese face with fair skin, a smooth oval shape, soft full cheeks and a low rounded nose; heavy-lidded brown eyes with long lashes under gently arched brows; full berry-tinted lips; a small beauty spot below the right eye; dark brown hair, long and sleep-tousled, falling in loose, uneven waves past her shoulders",
+  "body": "voluptuous",
+  "bodyText": "tall and voluptuous, a very full bust, a soft waist, wide hips, soft strong thighs, smooth fair shoulders and arms",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder laced dress under an open fur coat",
+  "clothes": "a huge snow-white fur coat with a deep collar, worn open and slipped down to the elbows, over a berry-red wool dress with bare shoulders, a low neckline and a firm bodice laced in front with winter-blue cord, the long skirt slit to mid-thigh on one side over thick winter-blue stockings, a woven blue belt and soft white fur-lined boots",
+  "palette": [
+   [
+    "snow fur",
+    "#f3eee8"
+   ],
+   [
+    "berry",
+    "#8e2457"
+   ],
+   [
+    "winter blue",
+    "#6f9ccb"
+   ]
+  ],
+  "kit": "a light, slim crossbow of pale birch with a folding two-legged wooden rest under its stock, a fur-trimmed pouch of slender blue-feathered bolts, a small rolled sheepskin",
+  "variant": "light crossbow with folding rest",
+  "work": "nature: tends the farm's pumpkin and squash beds and picks the ripe ones",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "northern"
+ }
+]

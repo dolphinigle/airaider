@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-1",
+  "name": "Catkin wild-honey gatherer",
+  "archetypeFamily": "onee-san",
+  "twist": "A generous catkin honey gatherer who smokes the wild hives and feeds hungry travellers.",
+  "personality": "generous, warm, teasing, unhurried, capable",
+  "expression": "a warm, knowing smile with relaxed eyes",
+  "face": "a mature adult face with dark tanned skin, full cheeks, a broad soft nose and full lips; heavy-lidded honey-coloured eyes with slit pupils under thick brows; dark honey-blonde hair, long and shaggy, falling in loose layers past her shoulders; rounded brown cat ears with darker spots",
+  "body": "voluptuous",
+  "bodyText": "tall and soft, a very full bust, wide hips, strong soft thighs and rounded arms, dark tanned skin all over, a thick bushy brown spotted tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-front fur-collared vest-dress",
+  "clothes": "a sleeveless bear-brown hide vest-dress to mid-calf with a thick brown fur collar, its front laced open with honeycomb-yellow cord over a fitted honeycomb-yellow linen bodice with a low neckline, arms bare, side slits to mid-thigh, a wide fern-green woven sash at the waist, soft brown hide ankle boots",
+  "palette": [
+   [
+    "honeycomb",
+    "#e0951b"
+   ],
+   [
+    "bear brown",
+    "#4d3322"
+   ],
+   [
+    "fern",
+    "#7d9c50"
+   ]
+  ],
+  "kit": "a lidded clay smoke pot on a short chain, a long flat-bladed honey knife and a covered wooden honey pail",
+  "variant": "honey gathering",
+  "work": "Survival: gathers wild honey and beeswax from forest hives for the company's stores"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-2",
+  "name": "Catkin forest poacher",
+  "archetypeFamily": "delinquent",
+  "twist": "A brazen catkin poacher who hunts in lords' forests and shares the venison with villagers.",
+  "personality": "brazen, defiant, quick-witted, loyal to common folk",
+  "expression": "a crooked, daring grin with one fang showing",
+  "face": "a lean adult face with sun-browned skin, sharp cheekbones, a narrow straight nose and a pointed chin; narrow bright green eyes with slit pupils and dark lashes; dirty-blonde hair in a choppy, wolfish cut to the collarbones with a ragged fringe; tawny bobcat ears with black edges and short dark tufts",
+  "body": "slender",
+  "bodyText": "lean and long-legged, a narrow waist, light wiry muscle on the stomach and arms, sun-browned skin, a short bobbed tawny tail with black bars",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "ragged band top and shorts",
+  "clothes": "a ragged brown fur band top tied firmly at the back, torn low-slung forest-black hide shorts on a rope belt, bare midriff, shoulders and upper thighs, a frayed red cloth knotted at the neck, uneven brown hide wraps from knee to ankle and worn soft black shoes",
+  "palette": [
+   [
+    "ragged brown",
+    "#73553c"
+   ],
+   [
+    "wanted red",
+    "#d1352b"
+   ],
+   [
+    "forest black",
+    "#1b2a20"
+   ]
+  ],
+  "kit": "a coil of cord deer snares, a short curved skinning knife and a rough game sack",
+  "variant": "snares, deer poaching",
+  "work": "Survival: snares deer and other game and dresses the venison for the camp's larder"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-3",
+  "name": "Catkin fine-fur trapper",
+  "archetypeFamily": "brat",
+  "twist": "A spoiled catkin trapper who brings back the rarest furs and wears the best herself.",
+  "personality": "spoiled, smug, sharp-tongued, skilled, vain",
+  "expression": "a smug half-smile with one raised eyebrow",
+  "face": "an elegant adult face with fair skin, high arched brows, a small straight nose, a defined jaw and berry-tinted lips; bright blue upturned eyes with slit pupils; glossy light red hair, long and smooth, in a high half-tail with two long strands framing her face; pointed fox-red cat ears with white tips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips and long shapely legs, smooth fair skin, a sleek red tail",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced suede sheath dress",
+  "clothes": "a close-cut suede-cream tunic-dress to mid-thigh, long-sleeved and high-necked, laced tightly down both sides with winter-berry cord over a matching cream lining, a thick fox-russet fur stole around the shoulders, a narrow berry belt with a gold buckle, fitted winter-berry suede thigh boots with russet fur cuffs",
+  "palette": [
+   [
+    "fox russet",
+    "#c45a23"
+   ],
+   [
+    "suede cream",
+    "#ecd3ae"
+   ],
+   [
+    "winter berry",
+    "#8e1b3d"
+   ]
+  ],
+  "kit": "a ring of fine wire traps, a slim pelt knife in a berry-red sheath and a bundle of rare pelts",
+  "variant": "wire traps, rare furs",
+  "work": "Survival: traps sable, marten and fox and prepares the finest pelts for sale"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-4",
+  "name": "Catkin marsh herbalist",
+  "archetypeFamily": "mysterious",
+  "twist": "A hooded catkin who gathers rare marsh herbs and appears wherever the mist is thickest.",
+  "personality": "secretive, quiet, observant, patient",
+  "expression": "a still, unreadable gaze with a faint closed-lip smile",
+  "face": "a long, fine-boned adult face with grey-toned fair skin, hollow cheeks, a slim high-bridged nose and pale lips; the right eye deep green with a slit pupil, the left eye clouded white; pale ash hair in long loose ropes falling from the hood to her waist; tall smoke-grey cat ears standing through slits in the hood",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, cool grey-toned fair skin, a long thin smoke-grey tail",
+  "mark": "eye: left eye clouded white",
+  "heightCm": 173,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "hooded wraps with tight leggings",
+  "clothes": "a marsh-green cloth hood and close wrapped tunic wound crosswise around the torso and arms to the wrists, a short mantle of layered fog-grey dried reeds over the shoulders, a murk-violet sash bound flat at the waist, tight murk-violet leggings and knee-high marsh-green waxed hide boots",
+  "palette": [
+   [
+    "marsh green",
+    "#5c6b45"
+   ],
+   [
+    "fog",
+    "#bcc6c2"
+   ],
+   [
+    "murk violet",
+    "#3d3350"
+   ]
+  ],
+  "kit": "a small curved herb sickle and a lidded reed basket of marsh herbs and pale roots",
+  "variant": "marsh herb gathering",
+  "work": "Survival: gathers rare marsh herbs and roots for the healers and alchemists"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-5",
+  "name": "Catkin berry forager",
+  "archetypeFamily": "sweetheart",
+  "twist": "A kind catkin forager who picks berries and healing herbs and always leaves some behind.",
+  "personality": "kind, gentle, thoughtful, steadfast",
+  "expression": "a soft, open smile with bright, attentive eyes",
+  "face": "a gentle oval adult face with light tan skin, rosy cheeks, a softly rounded nose and a warm wide mouth; large leaf-green eyes with slit pupils and soft straight brows; hazelnut-brown wavy hair to the shoulder blades, held back by a braid band across the crown; light brown tabby cat ears with cream insides",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips and soft arms, light tan skin with sun-warmed shoulders, a light brown tabby tail",
+  "mark": "",
+  "heightCm": 160,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare-shouldered laced pinafore dress",
+  "clothes": "a strawberry-red forester's pinafore dress with a fitted laced waist and a full skirt to the knee, worn over a buttermilk linen blouse with an off-shoulder neckline and short gathered sleeves, shoulders and collarbones bare, a meadow-green half apron with deep pockets, buttermilk knee stockings and sturdy brown laced boots",
+  "palette": [
+   [
+    "strawberry",
+    "#e44b57"
+   ],
+   [
+    "meadow",
+    "#94c973"
+   ],
+   [
+    "buttermilk",
+    "#fdf0cf"
+   ]
+  ],
+  "kit": "a round wicker basket of berries and leafy healing herbs, with a small pair of iron herb snips",
+  "variant": "berries, healing herbs",
+  "work": "Survival: forages berries and healing herbs for the kitchen and the infirmary"
+ }
+]

@@ -1,0 +1,275 @@
+[
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-1",
+  "name": "Slavic thrall-games mistress",
+  "archetypeFamily": "trickster",
+  "twist": "A sly, smiling Slavic who trains new thralls with games they never notice they are losing.",
+  "personality": "sly, playful, patient, observant",
+  "expression": "a sly, closed-lipped smile with one brow raised",
+  "face": "a Slavic face with fair skin, high wide cheekbones, a small upturned nose and a pointed chin; short copper-brown hair cut asymmetrically, cropped close to the nape on one side and falling to the jaw on the other; playful, slightly tilted amber-green eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; smooth fair arms and shoulders",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced satin vest-bodice with fitted breeches",
+  "clothes": "a sleeveless lime satin vest-bodice patterned with violet diamonds, laced tight up the front to a low square neckline; a violet silk sash hung with small brass bells; tight breeches with one ink-black leg and one violet leg; soft ink-black ankle boots; bare arms",
+  "palette": [
+   [
+    "lime",
+    "#b7d13a"
+   ],
+   [
+    "violet",
+    "#7d3cb5"
+   ],
+   [
+    "ink",
+    "#23202e"
+   ]
+  ],
+  "kit": "a short training crop wrapped in violet ribbon and a braided cord strung with brass bells",
+  "variant": "belled training crop",
+  "work": "Intimidation: thrall master, teaching new thralls obedience through games and rewards",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-2",
+  "name": "Nordic pit champion",
+  "archetypeFamily": "idol / diva",
+  "twist": "A dazzling Nordic pit champion who trains fighters and teaches them to win the crowd.",
+  "personality": "dazzling, confident, generous, proud",
+  "expression": "a brilliant, winning smile with her chin high",
+  "face": "a Nordic face with fair, glowing skin, broad high cheekbones, a straight nose, full lips and a strong rounded jaw; a huge mane of golden-blond curls tumbling past her shoulders; bright blue eyes under long lashes",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, with a fighter's firm shoulders; glowing fair skin on her arms, waist and legs",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "gilded two-piece with champion's belt",
+  "clothes": "a structured gilded metal bra top edged in thick white fur; a broad gold champion's belt with a plain sunburst plate; a short royal azure war-skirt split at both sides over fitted azure shorts; white fur-topped boots with gilded shin plates; bare shoulders, waist and thighs",
+  "palette": [
+   [
+    "champion gold",
+    "#f0bb3a"
+   ],
+   [
+    "white fur",
+    "#faf5ea"
+   ],
+   [
+    "royal azure",
+    "#1f6fe0"
+   ]
+  ],
+  "kit": "a pair of big padded azure leather training gauntlets with gilded cuffs",
+  "variant": "padded training gauntlets",
+  "work": "Intimidation: Training Pit trainer, drilling arena fighters in striking, presence and winning the crowd",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-3",
+  "name": "Slavic pit wrestling trainer",
+  "archetypeFamily": "tomboy",
+  "twist": "An easy-going Slavic pit trainer who wrestles with the fighters and treats them all as brothers.",
+  "personality": "easy-going, friendly, sturdy, frank",
+  "expression": "a relaxed, lopsided grin",
+  "face": "a Slavic face with fair skin, freckles across the nose and cheeks, wide cheekbones, a short straight nose and a square, handsome jaw; very short ash-blond hair, thick and tousled; friendly grey eyes under straight brows",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, defined arms and strong thighs; fair skin with freckled shoulders and forearms",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight undershirt with fitted trousers",
+  "clothes": "a tight short-sleeved knitted sailor's undershirt in butter and bottle-teal stripes; raspberry red cloth braces; snug high-waisted bottle-teal wool training trousers tucked into flat laced leather boots; raspberry cloth wraps around both wrists",
+  "palette": [
+   [
+    "bottle teal",
+    "#0f5e5a"
+   ],
+   [
+    "butter stripe",
+    "#f7e6a0"
+   ],
+   [
+    "raspberry red",
+    "#c23b6b"
+   ]
+  ],
+  "kit": "a pair of thick stuffed leather sparring pads and a short wooden staff",
+  "variant": "leather sparring pads",
+  "work": "Intimidation: Training Pit trainer, teaching holds, throws and steady nerves by wrestling with the fighters",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-4",
+  "name": "Slavic prison commander",
+  "archetypeFamily": "sadist",
+  "twist": "A cruel, elegant Slavic prison commander who enjoys silence, obedience and the sound of her boots.",
+  "personality": "cruel, elegant, controlled, exacting",
+  "expression": "a cold, thin smile under lowered lids",
+  "face": "a Slavic face with porcelain-pale skin, razor-sharp high cheekbones, a long narrow nose and thin dark red lips; white-blond hair, razor-straight and centre-parted, falling to her hips; cold red-brown eyes under fine arched brows",
+  "body": "slender",
+  "bodyText": "tall and willowy, with long legs, a narrow waist and light muscle; smooth porcelain-pale skin",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "military",
+  "clothingSubtype": "officer's greatcoat worn as a cape",
+  "clothes": "a long dove grey greatcoat with a high collar, arterial red lining and silver buttons, worn over the shoulders like a cape; a fitted jet black officer's tunic buttoned to the throat with a narrow red sash; tight dove grey breeches; tall polished jet boots; black leather gloves",
+  "palette": [
+   [
+    "dove grey",
+    "#b4b6bb"
+   ],
+   [
+    "arterial red",
+    "#9e0f22"
+   ],
+   [
+    "jet",
+    "#141316"
+   ]
+  ],
+  "kit": "a slim black riding crop with a silver tip",
+  "variant": "silver-tipped crop",
+  "work": "Intimidation: prison commander serving as thrall master, inspecting the captives and enforcing silence and obedience",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-5",
+  "name": "Nordic axe-drill rival",
+  "archetypeFamily": "rival",
+  "twist": "A fiercely competitive Nordic pit trainer who must out-fight every pupil before she praises them.",
+  "personality": "competitive, fierce, proud, fair",
+  "expression": "a challenging stare with a tight, eager smirk",
+  "face": "a Nordic face with ruddy skin, broad cheekbones, a strong straight nose and a firm, stubborn chin; copper hair pulled back hard into one long, whip-like braid; burning blue eyes under thick copper brows",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a firm waist and round hips over strong legs; ruddy skin flushed warm at the shoulders and bare arm",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "armored",
+  "clothingSubtype": "boiled-leather cuirass with one mail sleeve",
+  "clothes": "a fitted tan boiled-leather cuirass with iron rivets; one long iron-blue mail sleeve on the left arm, the right arm bare to a leather bracer; iron-blue plated hip guards on a vermilion belt; close dark blue wool leggings; tan boots with iron toe caps",
+  "palette": [
+   [
+    "iron blue",
+    "#3f5a7d"
+   ],
+   [
+    "tan",
+    "#cda36a"
+   ],
+   [
+    "vermilion",
+    "#e34a28"
+   ]
+  ],
+  "kit": "a one-handed training axe with a thick blunted iron head and a vermilion-wrapped haft",
+  "variant": "blunted training axe",
+  "work": "Intimidation: Training Pit trainer, testing every pupil in hard one-on-one bouts",
+  "heritage": "nordic",
+  "skin": "ruddy",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-6",
+  "name": "Nordic velvet-voiced warden",
+  "archetypeFamily": "schemer",
+  "twist": "A sweetly smiling Nordic warden who knows every prisoner's weakness and never needs a whip.",
+  "personality": "sweet-mannered, calculating, patient, perceptive",
+  "expression": "a sweet, gentle smile with watchful eyes",
+  "face": "a Nordic face with fair skin, soft full cheeks over high cheekbones, a small straight nose and rosy, gently curved lips; pale rose-gold hair swept into a loose side roll, with a few strands at the neck; calm grey-green eyes",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs; smooth fair shoulders and throat",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder gown with a deep neckline",
+  "clothes": "a floor-length dusty teal damask gown with a deep neckline edged in cream lace and bare shoulders; a boned mulberry corset waist laced at the back; fitted elbow sleeves ending in falls of cream lace; a silver key chatelaine at the waist; mulberry heeled shoes",
+  "palette": [
+   [
+    "dusty teal",
+    "#4f8787"
+   ],
+   [
+    "cream lace",
+    "#f3e8d6"
+   ],
+   [
+    "mulberry",
+    "#7a2348"
+   ]
+  ],
+  "kit": "a thick prison register with a blank mulberry leather cover and a chatelaine of silver cell keys",
+  "variant": "register and keys",
+  "work": "Intimidation: warden serving as thrall master, questioning captives softly and using their weaknesses to win obedience",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-7",
+  "name": "Slavic veteran pit master",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned Slavic pit master who trains beginners roughly and watches their first victories with pride.",
+  "personality": "seasoned, gruff, steady, quietly proud",
+  "expression": "a level, measuring look with the hint of a smile",
+  "face": "a Slavic face, mature and handsome, with weathered fair skin, high flat cheekbones, a strong arched nose and fine lines at the eyes; dark hair streaked with silver, tied up in a thick topknot with loose strands at the temples; steady grey eyes",
+  "body": "curvy",
+  "bodyText": "a mature hourglass figure with a full bust, a firm waist and round hips, her shoulders and forearms hardened by training; weathered fair skin",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shouldered training robe over a chest wrap",
+  "clothes": "an indigo cotton training robe dropped from the right shoulder, baring the arm and collarbone over a thick, tightly bound undyed hemp chest wrap; a broad moss green sash; loose undyed hemp trousers gathered at the ankle; straw sandals",
+  "palette": [
+   [
+    "indigo",
+    "#2d3a73"
+   ],
+   [
+    "undyed hemp",
+    "#d2c3a0"
+   ],
+   [
+    "moss",
+    "#6f8f3a"
+   ]
+  ],
+  "kit": "a long hardwood practice staff, worn smooth, with a moss green cloth grip",
+  "variant": "long practice staff",
+  "work": "Intimidation: Training Pit master, drilling beginners in footwork, guard and courage until their first win",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "eastern"
+ }
+]

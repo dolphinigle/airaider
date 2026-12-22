@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-1",
+  "name": "Wolfkin wildfire candle seller",
+  "archetypeFamily": "berserker",
+  "twist": "A mild wolfkin candle seller who burns wild in battle and laughs inside her own flames.",
+  "personality": "mild, friendly, reckless, fierce once roused",
+  "expression": "a wide, wild grin with bright, blazing eyes",
+  "face": "an adult wolfkin woman's face with light tan skin, soft round cheeks, a short straight nose and a full mouth with small fangs; blazing orange eyes under thick dark brows; wild, choppy flame-orange hair to the shoulders with dark roots, swept up and back; tall black wolf ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, light tan skin, a bare smooth back and firm arms; a bushy black wolf tail with an orange tip",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "apron-front halter with low trousers, ragged",
+  "clothes": "a scorched ember-red leather halter cut like a short apron front, lined and firmly laced at the neck and waist, leaving her back, sides and midriff bare; low-slung soot-black wool trousers burnt off raggedly at the knee, a candle-wax cream rope belt, cream cloth wraps around her forearms and flat black leather ankle boots",
+  "palette": [
+   [
+    "ember red",
+    "#d93b1e"
+   ],
+   [
+    "soot black",
+    "#2a2322"
+   ],
+   [
+    "candle wax",
+    "#f6e4b8"
+   ]
+  ],
+  "kit": "bare hands and uncontrolled orange wildfire pouring from both arms, a bundle of plain cream candles on her belt",
+  "variant": "uncontrolled arm wildfire",
+  "work": "crafting: carves wooden candlesticks and candle boxes in the workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-2",
+  "name": "Wolfkin flame-painting stage star",
+  "archetypeFamily": "idol / diva",
+  "twist": "A glittering wolfkin stage star who paints burning pictures in the air and bows between battles.",
+  "personality": "confident, charming, generous, hungry for applause",
+  "expression": "a dazzling stage smile with one brow lifted",
+  "face": "an adult wolfkin woman's face with warm brown skin, high cheekbones, a slim rounded nose and full magenta-painted lips; large dazzling gold eyes with long lashes and a sweep of gold eye paint; long, glossy golden-brown waves with red ends, parted at the side and falling to the waist; golden-brown wolf ears with small gold hoop earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a narrow waist and round hips, a dancer's straight back, smooth warm brown shoulders and arms; a long, brushed golden-brown wolf tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "showgirl leotard with a flame-panel bustle",
+  "clothes": "a high-cut hot-magenta satin showgirl leotard with a structured sweetheart bodice and long fitted sunset-orange sequinned sleeves, a short sequinned bustle of flame-shaped sunset-orange panels edged in gold fanning from the back of the hips, opaque honey-gold stockings, a single gold cuff on one wrist and gold heeled dance boots; collarbones and the line of the hips show",
+  "palette": [
+   [
+    "sunset orange",
+    "#f7853b"
+   ],
+   [
+    "hot magenta",
+    "#cf2f7b"
+   ],
+   [
+    "gold",
+    "#f4c95a"
+   ]
+  ],
+  "kit": "a slim gilded stage wand with a burning tip that trails ribbons of flame, drawing fiery birds and flowers in the air",
+  "variant": "flame-trailing stage wand",
+  "work": "artistry: sings and dances with painted flames on the tavern stage"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-3",
+  "name": "Wolfkin flame-wall battle mage",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A worn wolfkin battle mage who set one fire too many and now uses flame to shield.",
+  "personality": "weary, careful, protective, quietly kind",
+  "expression": "a tired, steady gaze with a faint, sad softness at the mouth",
+  "face": "a mature adult wolfkin woman's face with fair skin, a long elegant shape, hollow cheeks, a narrow high-bridged nose and pale lips; deep-set, dim orange eyes with faint shadows beneath them; loose, straight dark hair past the shoulders fading to grey ends, a few strands across her brow; dark grey wolf ears held low",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light, wiry muscle, fair skin; a long dark grey wolf tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "armored",
+  "clothingSubtype": "half-plate with cloak and armoured skirt",
+  "clothes": "a fitted steel cuirass heat-tinted deep blue, with matching blued shoulder plates and gauntlets over a high-necked dark grey arming shirt; a long scorched-grey wool cloak with a singed hem, an ankle-length grey skirt faced with overlapping blued steel strips, an ember-orange cloth sash and plain steel-toed boots",
+  "palette": [
+   [
+    "heat blue",
+    "#4b6382"
+   ],
+   [
+    "scorched grey",
+    "#69625f"
+   ],
+   [
+    "ember",
+    "#dc6b2c"
+   ]
+  ],
+  "kit": "open steel gauntlets that raise curved, shield-like walls of low ember-orange flame",
+  "variant": "protective flame walls",
+  "work": "smithing: keeps the forge fire at the right heat and tempers breastplates for the armoury"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-4",
+  "name": "Wolfkin sunset-queen fire mage",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A booming, good-humoured wolfkin who calls herself queen of the last sunset and fights with violet-edged fire.",
+  "personality": "theatrical, loud, good-humoured, proud, warm-hearted",
+  "expression": "a grand, laughing smile with her chin held high",
+  "face": "an adult wolfkin woman's face with tan skin, a strong jaw, a broad straight nose and a wide plum-painted mouth with showy fangs; burning-gold eyes lined in dark purple under bold arched brows; a huge, thick dark-red mane of hair with black tips, brushed back and spilling past the waist; large black wolf ears",
+  "body": "voluptuous",
+  "bodyText": "tall and grand, with a very full bust, wide hips and soft strong thighs, smooth tan skin and broad shoulders; a great bushy black wolf tail",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutout gown with a high-collared cape",
+  "clothes": "a dusk-purple velvet gown with a firmly boned bodice, a cleavage window and open cutouts at both sides of the waist, its long skirt slit to mid-thigh on one side and finished with a flame-shaped gold hem; over it a sweeping sunset-red cape with a stiff, standing collar up to her ears, fastened by a gold sun-shaped clasp, with long purple gloves and gold-heeled boots",
+  "palette": [
+   [
+    "last sunset",
+    "#ff5f46"
+   ],
+   [
+    "dusk purple",
+    "#55236e"
+   ],
+   [
+    "burning gold",
+    "#ffb43c"
+   ]
+  ],
+  "kit": "gold claw-shaped finger rings that send out great spirals of red-gold fire edged in violet",
+  "variant": "spiralling violet-edged fire",
+  "work": "lore: copies out old sagas and royal legends as a scribe in the library"
+ }
+]

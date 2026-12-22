@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-1",
+  "name": "Orc head-seamstress thrall",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A strict orc seamstress who inspects every hem twice and demands neat stitches from everyone.",
+  "personality": "strict, meticulous, diligent, fair, demanding",
+  "expression": "lips pressed thin, one brow raised in judgement",
+  "face": "a handsome, sharp adult orc face with deep olive skin, a defined heart-shaped jaw, a fine straight nose, high cheekbones, thin dark arched brows, sharp pale grey eyes, a small firm mouth and two short straight tusks, pointed ears, and sleek dark brown hair in a tight high bun pierced by one long silver pin, with short blunt bangs cut straight across the brow",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs under deep olive skin, with steady needlework hands",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "a fitted seamstress's dress",
+  "clothes": "a faded black-cherry wool seamstress's dress fitted close from a high stand collar to the waist, closed down the front by a long row of small dull silver buttons, a worn linen pin band stitched across the left side of the bodice and stuck with silver pins, long tight sleeves ending in pale linen cuffs darned at the edges, a calf-length skirt flaring below the hips with a patched hem, and scuffed black buttoned ankle boots; only her face and hands show",
+  "palette": [
+   [
+    "faded cherry",
+    "#7b3e4b"
+   ],
+   [
+    "pin silver",
+    "#a9a9a6"
+   ],
+   [
+    "worn linen",
+    "#d6ccb6"
+   ]
+  ],
+  "kit": "a long cloth measuring tape",
+  "variant": "measuring tape",
+  "work": "Tailoring: hemming and mending clothes at the sewing tables",
+  "disposition": "Earnest worker",
+  "before": "The head seamstress of a noble dressmaker's shop",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A narrow riveted band of rough dark iron sits close round her throat over the high collar, its front smooth and plain all the way round.",
+  "jobPiece": "a long cloth measuring tape",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-2",
+  "name": "Orc glove-maker thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A blank, obedient orc glove maker who smiles faintly and repeats each order as she sews.",
+  "personality": "obedient, placid, quiet, precise",
+  "expression": "a faint, empty smile with a calm unfocused gaze",
+  "face": "a smooth, beautiful adult orc face with ashen green skin, a long oval shape, a straight narrow nose, pale lips, tiny neat tusks and slim pointed ears; blank silver eyes; pale aqua hair, centre-parted and perfectly straight to the waist",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, even ashen green skin on her slim arms",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "",
+  "clothingSubtype": "tape-tied shift",
+  "clothes": "a plain washed-grey linen shift cut close to the body, sleeveless with a straight high neckline, drawn flat at the back by rows of pale blue tapes, a mended linen band at the knee-length hem, simple linen foot wraps",
+  "palette": [
+   [
+    "washed grey",
+    "#a8a59f"
+   ],
+   [
+    "pale blue",
+    "#93a5b3"
+   ],
+   [
+    "linen",
+    "#d5cbb6"
+   ]
+  ],
+  "kit": "a finished pair of pale linen gloves with fine even seams",
+  "variant": "sewn gloves",
+  "work": "Tailoring: cuts and stitches gloves at the tailor's shop",
+  "disposition": "Brainwashed",
+  "before": "A glove maker in a quiet market town",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a finished pair of gloves",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-3",
+  "name": "Orc blanket-maker thrall",
+  "archetypeFamily": "sweetheart",
+  "twist": "A devoted orc quilted-blanket maker who sews for the household and gives each stitch full care.",
+  "personality": "devoted, gentle, patient, caring",
+  "expression": "a tender, warm smile with soft eyes",
+  "face": "a sweet, warm adult orc face with soft sage skin, full cheeks with a light blush, a broad soft nose, small rounded tusks and pointed ears; warm green eyes; chocolate-brown hair in loose half-up curls to the shoulder blades",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, soft sage skin on her neck and sturdy forearms",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "needlewoman's dress",
+  "clothes": "a faded rose cotton needlewoman's dress with a modest round neck, puffed upper sleeves and a full calf-length skirt, under a long milk-white apron buttoned at the bib and patched in sage, with worn brown ankle boots",
+  "palette": [
+   [
+    "faded rose",
+    "#c08d8d"
+   ],
+   [
+    "milk",
+    "#e1d8c6"
+   ],
+   [
+    "sage",
+    "#869272"
+   ]
+  ],
+  "kit": "a folded quilted blanket in rose, milk and sage patches",
+  "variant": "quilted blanket",
+  "work": "Tailoring: pieces and quilts the household's blankets at the tailor's shop",
+  "disposition": "Devoted",
+  "before": "A quilted-blanket maker in a mountain village",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin collar of soft rawhide is tied loosely round her neck.",
+  "jobPiece": "a folded quilted blanket",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-4",
+  "name": "Orc nomad-weaver thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "A nomad orc saddle-blanket weaver who loves open country and refuses to call this home.",
+  "personality": "defiant, restless, proud, independent",
+  "expression": "an angry sidelong glare with a mocking half-sneer",
+  "face": "a striking, sun-warmed adult orc face with olive skin, broad high cheekbones, a strong hooked nose, sharp medium tusks and long pointed ears; fierce amber eyes; copper hair in many thin braids threaded with bone and red beads, falling past her shoulders",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle with firm shoulders, a lean flat stomach and strong rider's thighs, sunlit olive skin on her bare arms and midriff",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "",
+  "clothingSubtype": "side-laced blanket shift",
+  "clothes": "a straight shift made from one old wool saddle blanket in broad desert-red and sand stripes, a low slit neck cut through the fold, sleeveless and open down both sides from shoulder to hem, where loose sand-coloured cords lace the edges together over bare skin and brief faded red breeches, the fringed lower edge falling to the knee, bare feet; arms, sides of the waist and calves show",
+  "palette": [
+   [
+    "desert red",
+    "#a3543c"
+   ],
+   [
+    "sand",
+    "#cbb084"
+   ],
+   [
+    "faded indigo",
+    "#50597c"
+   ]
+  ],
+  "kit": "a thick handwoven saddle blanket in red and sand stripes",
+  "variant": "saddle blanket",
+  "work": "Tailoring: weaves saddle blankets and heavy cloth on the loom",
+  "disposition": "Defiant",
+  "before": "A saddle-blanket weaver who travelled with a nomad clan",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "Rough iron fetters joined by a short chain close round both bare ankles, and a wide rawhide collar circles her neck with a short broken chain hanging from its front.",
+  "jobPiece": "a striped saddle blanket",
+  "keepsake": "the faded indigo striped end of a woven belt, knotted round her upper arm"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-5",
+  "name": "Orc mill-overseer thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A hard orc cloth-mill overseer who cuts patterns without waste and spares nobody her judgement.",
+  "personality": "cold, exacting, blunt, efficient",
+  "expression": "a cold, level stare with lips pressed thin",
+  "face": "a severe, handsome adult orc face with dark slate-green skin, sharp cheekbones, a square jaw, a straight strong nose, thin arched brows, short blunt tusks and pointed ears; pale grey eyes; jet hair parted in the centre and drawn into a tight low knot",
+  "body": "curvy",
+  "bodyText": "a firm hourglass figure with a full bust, a hard-cinched waist and round hips, dark slate-green skin at the throat and hands",
+  "mark": "",
+  "heightCm": 185,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "tight coat-dress",
+  "clothes": "a charcoal wool twill coat-sheath cut to every line, with a stiff standing collar, long narrow sleeves and a row of pewter hooks up one side, its surface cracked and shiny with wear, dull wine piping frayed along the narrow calf-length hem, scuffed black heeled boots",
+  "palette": [
+   [
+    "charcoal",
+    "#45464c"
+   ],
+   [
+    "dull wine",
+    "#74404a"
+   ],
+   [
+    "pewter",
+    "#94938f"
+   ]
+  ],
+  "kit": "a pair of long, heavy iron cloth shears",
+  "variant": "cloth shears",
+  "work": "Tailoring: cuts patterns and cloth at the tailor's shop",
+  "disposition": "Cold",
+  "before": "An overseer who ran a large cloth mill",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles joined by a short chain close over both wrists, and a hinged iron collar sits round her standing collar, its front smooth and plain.",
+  "jobPiece": "heavy cloth shears",
+  "keepsake": ""
+ }
+]

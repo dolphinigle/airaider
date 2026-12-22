@@ -1,0 +1,243 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-1",
+  "name": "Japanese powder-smuggler thrall",
+  "archetypeFamily": "bad boy",
+  "twist": "A reckless Japanese blasting-powder smuggler who mocks his guards while he grinds charcoal.",
+  "personality": "reckless, mocking, proud, fearless",
+  "expression": "a mocking sneer under an angry one-eyed glare",
+  "face": "a Japanese face with light tan skin, a sharp jaw, a straight narrow nose and a strong slanted brow; explosive spiky black hair with ember-red tips; one bright orange eye, the other under a black cloth patch; small iron rings in both ears; a smear of charcoal on one cheek",
+  "body": "hunk",
+  "bodyText": "athletic, hard-muscled build, light tan chest and defined abs dusted with charcoal, strong veined forearms",
+  "mark": "eye: one eye under a black cloth patch",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a soot-black sleeveless hemp shirt burnt open down the whole front with charred edges, chest and abs showing, a knotted rag-red cloth round the neck, loose smoke-grey trousers torn at one knee and tied at the ankles",
+  "palette": [
+   [
+    "soot black",
+    "#3a3738"
+   ],
+   [
+    "rag red",
+    "#a44438"
+   ],
+   [
+    "smoke grey",
+    "#8e8c88"
+   ]
+  ],
+  "kit": "a stone mortar of black charcoal with a short stone pestle",
+  "variant": "charcoal mortar",
+  "work": "Alchemy: grinds charcoal and mixes powders in the alchemy workshop",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Defiant",
+  "before": "A smuggler of blasting powder along the coast",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A thick wooden wrist bar holds both wrists a forearm's length apart in rough iron bands, and a broad riveted iron collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a stone mortar of charcoal",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-2",
+  "name": "Chinese ink-stick maker thrall",
+  "archetypeFamily": "craftsman",
+  "twist": "A careful Chinese ink-stick maker who kneads soot and glue until every stick shines.",
+  "personality": "careful, patient, hard-working, modest",
+  "expression": "a thoughtful look with a small satisfied smile",
+  "face": "a Chinese face with light tan skin, a broad square jaw, high flat cheekbones and a strong straight nose; dark hair pulled into a plain short tail; a neat dark goatee; thoughtful brown eyes under thick level brows",
+  "body": "bara",
+  "bodyText": "massive, heavily muscled build with a huge chest, sculpted abs and thick arms, light tan skin, large hands with ink-dark fingers",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "side-buttoned quilted waistcoat",
+  "clothes": "a close pine-black cotton waistcoat quilted in small diamonds, padded thin with wear, buttoned down one side from a high standing collar to the hip and bound along every edge in glue-brown tape, pulled taut over his chest, his big arms bare to the shoulder, snug worn grey trousers with glue-brown patches at the knees and flat cloth shoes",
+  "palette": [
+   [
+    "pine black",
+    "#3f4542"
+   ],
+   [
+    "glue brown",
+    "#8b6a45"
+   ],
+   [
+    "grey",
+    "#9a9992"
+   ]
+  ],
+  "kit": "a wooden tray of plain, unmarked black ink sticks",
+  "variant": "ink-stick tray",
+  "work": "Alchemy: kneads soot and glue into ink sticks in the alchemy workshop",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Earnest worker",
+  "before": "An ink-stick maker in a family workshop",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "One rough dark iron ring sits round his left ankle and one plain iron cuff round his right wrist, with no chain on either.",
+  "jobPiece": "a tray of plain ink sticks",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-3",
+  "name": "Korean mountain-ascetic thrall",
+  "archetypeFamily": "zealot",
+  "twist": "A serene Korean mountain ascetic who boils healing spring water and calls patience his prayer.",
+  "personality": "serene, devout, patient, disciplined",
+  "expression": "a calm, steady gaze with a faint peaceful smile",
+  "face": "a Korean face with light tan skin, long and calm, with high smooth cheekbones, a slim straight nose and a clean jaw; a smoothly shaved head; clear pale-brown single-lidded eyes under fine dark brows",
+  "body": "lean",
+  "bodyText": "tall, lean, wiry build with a flat stomach, finely cut abs and long limbs, light tan skin over the chest, arms and legs",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an undyed hemp loincloth wrapped neatly at the hips and held by a thin twisted cord, a frayed ash-grey cloth draped over one shoulder, chest, stomach and legs bare, bare feet",
+  "palette": [
+   [
+    "undyed hemp",
+    "#c8ba99"
+   ],
+   [
+    "ash grey",
+    "#8f8d88"
+   ],
+   [
+    "spring blue",
+    "#7fa5ad"
+   ]
+  ],
+  "kit": "a dented copper kettle of steaming pale-blue spring water",
+  "variant": "copper kettle",
+  "work": "Alchemy: boils spring water and herbs into healing tonics in the alchemy workshop",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Serene",
+  "before": "An ascetic who tended a healing mountain spring",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a copper kettle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-4",
+  "name": "Japanese vinegar-brewer thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A modest Japanese vinegar brewer who never wanted the master's workshop but keeps it running.",
+  "personality": "modest, dependable, weary, kind",
+  "expression": "a tired, resigned half-smile",
+  "face": "a Japanese face with light skin, a soft straight nose, a gentle mouth and an honest, handsome jaw with light stubble; plain dark brown hair tied at the nape, a few strands loose at the temples; resigned olive-brown eyes with slightly drooping lids",
+  "body": "hunk",
+  "bodyText": "solid, well-muscled build with broad shoulders and firm forearms, light skin at the neck, hands and collarbones",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a vinegar-brown knee-length hemp work robe closed high across the chest, covered in uneven dull-navy patches, wide sleeves pushed to the elbows, a straw rope belt, loose dull-navy leggings tied below the knee, straw sandals",
+  "palette": [
+   [
+    "vinegar brown",
+    "#7d5c45"
+   ],
+   [
+    "straw",
+    "#c2aa74"
+   ],
+   [
+    "dull navy",
+    "#4c5869"
+   ]
+  ],
+  "kit": "a long bamboo ladle and a small wooden vinegar cask",
+  "variant": "ladle and cask",
+  "work": "Alchemy: brews vinegar for salves and cleaning washes in the alchemy workshop",
+  "heritage": "japanese",
+  "skin": "light",
+  "dress": "eastern",
+  "disposition": "Resigned",
+  "before": "A vinegar brewer who inherited his master's workshop",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron ring sits round each ankle with a short dark chain between them, and a thin hammered iron collar circles his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a bamboo ladle and a small cask",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-5",
+  "name": "Chinese elixir-hawker thrall",
+  "archetypeFamily": "showman",
+  "twist": "A booming Chinese elixir hawker who promises wonders and bows after every bubbling pot.",
+  "personality": "loud, theatrical, generous, confident",
+  "expression": "a wide, gleaming showman's grin with one brow raised",
+  "face": "a Chinese face with light tan skin, a broad strong jaw, full cheekbones and a bold wide nose; big wavy blue-black hair swept back to the neck; a glossy curled moustache; gleaming dark eyes under arched brows; a small brass ring in one ear",
+  "body": "bara",
+  "bodyText": "towering, heavily muscled build with a massive chest, sculpted abs and huge bare arms, smooth-toned light tan skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutouts at shoulders and flanks, closed hawker's tunic",
+  "clothes": "a faded gold-and-teal cloud-patterned hawker's tunic closed down the front with teal knotted buttons to a round collar and ending at the waist, both shoulders and both flanks torn out to show bare skin, long flared sleeves with frayed teal cuffs, fitted plum cotton trousers patched at one knee, scuffed cloth boots",
+  "palette": [
+   [
+    "faded gold",
+    "#bd9b4c"
+   ],
+   [
+    "teal",
+    "#4a7d80"
+   ],
+   [
+    "plum",
+    "#6a4760"
+   ]
+  ],
+  "kit": "a round glass flask of bubbling teal elixir, with no label",
+  "variant": "bubbling flask",
+  "work": "Alchemy: brews tonics and potions in the alchemy workshop",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Dramatic",
+  "before": "A travelling hawker of elixirs at market fairs",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rope belt is tied round his waist with a small blank wooden tag at the back and nothing hanging from the front.",
+  "jobPiece": "a bubbling glass flask",
+  "keepsake": "a small brass show bell on a cord round his neck",
+  "lowerGarment": "fitted plum cotton trousers"
+ }
+]

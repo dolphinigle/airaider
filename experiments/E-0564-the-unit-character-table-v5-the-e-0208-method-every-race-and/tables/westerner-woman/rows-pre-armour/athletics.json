@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-1",
+  "name": "Roman stone-lifting champion",
+  "archetypeFamily": "idol / diva",
+  "twist": "A proud, beaming Roman who lifts great stone blocks while the whole yard cheers her name.",
+  "personality": "proud, radiant, generous, tireless",
+  "expression": "a wide, dazzling smile with her chin held high",
+  "face": "a Roman face with golden fair skin, a high-bridged straight nose, strong dark brows, full lips and high cheekbones; bright amber eyes under long lashes; black hair in a high curled tail bound with gold cord, small curls loose at the temples",
+  "body": "voluptuous",
+  "bodyText": "a tall, voluptuous build with a very full bust, wide hips and soft strong thighs, firm shoulders and arms, golden fair skin all over",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "two-piece, athlete's breast band and pleated trunks",
+  "clothes": "a thick violet linen breast band with a pale apricot edge, snug high-waisted violet pleated trunks hemmed with green cloth leaves, a broad green leather belt worked with laurel leaves, apricot wrist wraps and laced sandals; shoulders, midriff and legs bare",
+  "palette": [
+   [
+    "victory violet",
+    "#7a35b8"
+   ],
+   [
+    "laurel",
+    "#5fa04e"
+   ],
+   [
+    "pale apricot",
+    "#ffd3a6"
+   ]
+  ],
+  "kit": "large iron lifting tongs and a squared stone block bound with rope",
+  "variant": "stone-lifting tongs",
+  "work": "athletics: lifts and stacks building stone in the Work Yard",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-2",
+  "name": "European canal log driver",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "An easy-going European who floats logs down the canal and never rushes a good river.",
+  "personality": "relaxed, patient, good-humoured, unhurried",
+  "expression": "a sleepy, contented half-smile",
+  "face": "a European face with fair skin freckled across the nose and cheeks, a soft rounded jaw, a short straight nose and a wide, lazy mouth; sleepy blue eyes with heavy lids; caramel hair in long messy waves parted to one side",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, relaxed toned arms, fair skin with freckles over the shoulders and back",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-backed wrap shirt over full-length trousers",
+  "clothes": "a loose aqua silk wrap shirt patterned with small apricot fish, crossed in front over an apricot linen under-band, the back open down to a wide apricot sash with one small bell, loose walnut-brown cotton trousers rolled to the knee, bare calves and flat rope-soled shoes",
+  "palette": [
+   [
+    "aqua",
+    "#5fb7b5"
+   ],
+   [
+    "apricot",
+    "#f0a873"
+   ],
+   [
+    "walnut",
+    "#6a4a33"
+   ]
+  ],
+  "kit": "a long wooden pike pole with an iron spike and hook for steering logs",
+  "variant": "log driver's pike pole",
+  "work": "athletics: floats timber in by water and hauls it out for the Work Yard",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-3",
+  "name": "European scaffold climber",
+  "archetypeFamily": "trickster",
+  "twist": "A nimble, grinning European who climbs the scaffolds and swaps everyone's tools when they look away.",
+  "personality": "mischievous, quick, fearless, playful",
+  "expression": "a crooked grin with one eyebrow raised",
+  "face": "a European face with clear fair skin, a narrow adult face, a pointed chin, a slightly upturned nose and thin arched brows; bright green eyes with laugh lines at the corners; auburn hair in a short choppy bob with uneven ends and a swept fringe",
+  "body": "slender",
+  "bodyText": "a slender, wiry build with long legs, a narrow waist and light climber's muscle in the arms and shoulders, fair skin",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced two-coloured hose and fitted doublet",
+  "clothes": "a close sleeveless ink-teal doublet laced down the front to a low square neckline, tight wool hose with one pea-green leg and one brick-pink leg, a thick rope belt with an iron hook, fingerless teal leather gloves and soft ankle boots; arms bare",
+  "palette": [
+   [
+    "pea green",
+    "#9cbf3b"
+   ],
+   [
+    "brick pink",
+    "#d4707a"
+   ],
+   [
+    "ink teal",
+    "#123f4f"
+   ]
+  ],
+  "kit": "a wooden block and tackle with coils of hemp rope",
+  "variant": "block and tackle",
+  "work": "athletics: rigs scaffolds and hoists timber and stone in the Work Yard",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-4",
+  "name": "Roman timber-yard overseer",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A stern Roman yard overseer who demands straight stacks and does the heaviest lifting herself.",
+  "personality": "stern, fair, exacting, hard-working",
+  "expression": "a level, stern stare with her lips pressed firm",
+  "face": "a Roman face with fair skin, a strong aquiline nose, a square jaw, straight dark brows and a firm, well-shaped mouth; cool steel-grey eyes; dark brown hair in a tight crown braid with no strand loose",
+  "body": "athletic",
+  "bodyText": "a tall, athletic build with toned, sporty muscle, square firm shoulders, strong forearms and powerful thighs, fair skin",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "overseer's fitted tunic-coat and breeches",
+  "clothes": "a close overseer-blue wool tunic-coat buttoned to a stiff chalk-yellow collar, cut to the top of the thigh, with chalk-yellow cuffs turned back to the elbow, a broad cinnamon leather belt with a brass buckle, tight chalk-yellow breeches and polished cinnamon knee boots; only the forearms bare",
+  "palette": [
+   [
+    "overseer blue",
+    "#3e5f9e"
+   ],
+   [
+    "chalk yellow",
+    "#ece29a"
+   ],
+   [
+    "cinnamon",
+    "#a05a36"
+   ]
+  ],
+  "kit": "a long timber saw with an upright wooden handle at each end",
+  "variant": "two-handled timber saw",
+  "work": "athletics: saws heavy timber and directs the stacking in the Work Yard",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-5",
+  "name": "European yard water-hauler",
+  "archetypeFamily": "delinquent",
+  "twist": "A rowdy, tough European who hauls water and splits logs for the yard by her own rules.",
+  "personality": "rowdy, stubborn, tough, loyal, quick-tempered",
+  "expression": "a cocky half-smirk, chin raised",
+  "face": "a European face, a grown woman's strong angular face with fair skin and light freckles across the nose and cheeks, a firm square jaw, a straight nose, high cheekbones and low straight brows; sharp blue-grey eyes under heavy lids; dark chestnut hair pulled back hard into two tight braids to the shoulder blades, a few rough strands loose at the brow",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, strong arms and thighs, fair freckled skin on the forearms",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight hooded Northern hide work tunic with fitted breeches",
+  "clothes": "a tight pine-green hide work tunic cut to mid-thigh, closed at the throat, hugging the shoulders and waist and laced up both sides with carrot-orange cord, a loose hood lined in carrot-orange wool hanging down the back, sleeves pushed to the elbow, a broad scuffed ash-grey leather belt, fitted ash-grey wool breeches and laced hide boots cuffed with grey fur; only the forearms bare",
+  "palette": [
+   [
+    "carrot orange",
+    "#e8742a"
+   ],
+   [
+    "pine green",
+    "#2f5d3a"
+   ],
+   [
+    "ash grey",
+    "#8a8a86"
+   ]
+  ],
+  "kit": "a carved wooden shoulder yoke with two iron-banded oak water buckets hung from rope",
+  "variant": "shoulder yoke and buckets",
+  "work": "Athletics: hauls water and splits logs in the Work Yard",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "northern"
+ }
+]

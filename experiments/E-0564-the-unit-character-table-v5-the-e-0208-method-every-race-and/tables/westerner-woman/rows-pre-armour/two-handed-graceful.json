@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-1",
+  "name": "European zweihander duellist",
+  "archetypeFamily": "kuudere",
+  "twist": "A reserved European duellist whose long slender zweihander never moves one inch too far.",
+  "personality": "reserved, precise, composed, quietly loyal",
+  "expression": "cool, level gaze, lips closed",
+  "face": "a European face with smooth porcelain skin, a long straight nose, high fine cheekbones and a narrow chin; pale blue eyes under straight dark brows; long sleek black hair drawn back in a low tail with a grey ribbon, two thin strands loose at the temples",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle in the arms and shoulders, porcelain-fair skin",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "quilted plastron jacket with tight breeches",
+  "clothes": "a waist-length fencing plastron jacket in duelling-plum quilted wool, its thick padded front panel closed down the left side by five silver buckles, a low collar lined in citron, tight sleeves with silver braid at the seams, skintight plum breeches, citron silk garters tied below the knee over silver-grey stockings, flat black fencing shoes and silver-grey kid gloves",
+  "palette": [
+   [
+    "duelling plum",
+    "#4a2c50"
+   ],
+   [
+    "silver thread",
+    "#c9d0dc"
+   ],
+   [
+    "citron",
+    "#cfd05a"
+   ]
+  ],
+  "kit": "a slender zweihander with a long straight blade, plain silver side rings and a plum leather grip",
+  "variant": "slender zweihander",
+  "work": "artistry: plays the viol at evening performances",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-2",
+  "name": "European field-sword wanderer",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A sleepy European wanderer whose long curved blade drifts lazily and always arrives in time.",
+  "personality": "easy-going, sleepy, kind, unshakeable",
+  "expression": "half-lidded eyes, a slow lazy smile",
+  "face": "a European face with fair skin and a light flush, a soft rounded jaw, a short straight nose and full lips; drowsy green eyes with heavy lids; thick chestnut hair in a loose messy topknot, long locks slipping down over her cheeks and neck",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, soft but strong arms, fair skin with a light flush on the shoulders",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "half-worn kimono over a chest wrap",
+  "clothes": "a pine-green kimono with a pattern of persimmon leaves, worn on one arm only with the other sleeve hanging at the waist, one shoulder and arm bare, a thick white cotton chest wrap, the kimono tucked into loose pale wisteria hakama with thin pine-green stripes, a persimmon cord belt and straw sandals",
+  "palette": [
+   [
+    "pine green",
+    "#2f6b4f"
+   ],
+   [
+    "persimmon",
+    "#f08a4b"
+   ],
+   [
+    "pale wisteria",
+    "#c9b8dc"
+   ]
+  ],
+  "kit": "a very long curved field sword with a round iron guard, a wisteria-wrapped grip and a plain lacquered scabbard",
+  "variant": "curved field sword",
+  "work": "nature: tends the fruit trees and melon beds on the farm",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-3",
+  "name": "European flame-blade swordswoman",
+  "archetypeFamily": "genki",
+  "twist": "A merry European who spins a flame-bladed greatsword like a dancing partner and laughs throughout.",
+  "personality": "merry, tireless, brave, warm-hearted",
+  "expression": "a wide open laugh, bright eyes",
+  "face": "a European face with rosy fair skin, round high cheekbones, a slightly upturned nose, a wide mouth and dimples; bright blue eyes with thick golden brows; dark gold hair in short curls that flip outward at the jaw",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a firm waist, round hips, strong shoulders and sturdy thighs, rosy fair skin",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "military",
+  "clothingSubtype": "slashed infantry doublet and hose",
+  "clothes": "a yellow and blue striped regimental doublet fitted at the waist, a square neckline over a white linen shirt, huge puffed sleeves slashed to show scarlet lining, short puffed breeches in the same stripes, snug hose with one blue leg and one yellow, flat leather shoes and a wide scarlet felt hat with a low curling yellow feather",
+  "palette": [
+   [
+    "regiment yellow",
+    "#f2c21a"
+   ],
+   [
+    "slashed blue",
+    "#2463b5"
+   ],
+   [
+    "scarlet",
+    "#d93030"
+   ]
+  ],
+  "kit": "a two-handed greatsword with a wavy flame-shaped blade, curled brass crossguard and a scarlet leather grip",
+  "variant": "flame-bladed greatsword",
+  "work": "leadership: recruits new soldiers and leads the beginners' drill",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-4",
+  "name": "European longblade pilgrim",
+  "archetypeFamily": "mysterious",
+  "twist": "A hushed European pilgrim who carries a moon-pale longblade and never says whom she seeks.",
+  "personality": "hushed, patient, secretive, gentle",
+  "expression": "a distant, searching look, the faintest smile",
+  "face": "a European face with very pale skin, a slim oval shape, deep-set eyes, a delicate high-bridged nose and soft pale lips; silvery grey eyes with long dark lashes; waist-long straight dark brown hair, parted in the centre and falling out of a deep hood",
+  "body": "slender",
+  "bodyText": "tall and willowy, long limbs, a narrow waist, slim toned arms, very pale skin",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "hooded mantle over layered robes",
+  "clothes": "a long mist-green wool mantle with a deep hood and a moon-silver leaf-patterned border, closed by a silver leaf clasp, over a flowing floor-length robe in moon-silver layers with long loose sleeves, a dusk-blue underrobe showing at the neck and hem, a thin dusk-blue cord belt and soft grey boots",
+  "palette": [
+   [
+    "moon silver",
+    "#c9d3d6"
+   ],
+   [
+    "mist green",
+    "#8fae9f"
+   ],
+   [
+    "dusk",
+    "#3a3f5e"
+   ]
+  ],
+  "kit": "a long two-handed sword with a pale, narrow leaf-shaped blade, a silver vine guard and a dusk-blue grip",
+  "variant": "leaf-shaped longblade",
+  "work": "lore: copies old maps and travel chronicles as a scribe in the library",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "elven"
+ }
+]

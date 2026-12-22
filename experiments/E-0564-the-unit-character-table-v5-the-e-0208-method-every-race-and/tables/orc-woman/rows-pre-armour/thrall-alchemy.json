@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-1",
+  "name": "Orc dye-mixer thrall",
+  "archetypeFamily": "genki",
+  "twist": "An excitable orc dye mixer who loves bright colours and turns work into a celebration.",
+  "personality": "excitable, cheerful, generous, tireless",
+  "expression": "a wide open grin, bright eager eyes",
+  "face": "an adult orc face with lively lime-green skin, high cheekbones, a short straight nose and two small neat white tusks; magenta hair with blue tips in a short cut flicked out at the ends; large yellow-green eyes under thin arched brows; long pointed ears",
+  "body": "slender",
+  "bodyText": "tall and willowy, lime-green skin, long legs, a narrow waist, a flat toned midriff, light muscle in the arms",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an undyed linen halter twisted at the front and tied behind the neck, splashed with magenta and blue dye, a tiny rough hide apron at one hip, frayed short linen trousers with a cord waist; midriff, back and legs bare, feet bare",
+  "palette": [
+   [
+    "linen",
+    "#cfc09f"
+   ],
+   [
+    "splashed magenta",
+    "#ad4f7d"
+   ],
+   [
+    "splashed blue",
+    "#4a77a3"
+   ]
+  ],
+  "kit": "a round glass jar of bright magenta dye with a cork lid",
+  "variant": "dye jar",
+  "work": "Alchemy: mixes dyes and coloured soaps in the alchemy workshop",
+  "disposition": "Cheerful survivor",
+  "before": "A dye mixer for a travelling festival troupe",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "very light",
+  "restraint": "A thin blue-dyed cord is knotted round her left wrist.",
+  "jobPiece": "a jar of bright dye",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-2",
+  "name": "Orc lamp-oil scholar thrall",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A bashful orc lamp-oil scholar who studies glowing mosses and whispers happily about her discoveries.",
+  "personality": "shy, curious, studious, gentle",
+  "expression": "a small bashful smile, a faint blush, eyes glancing aside",
+  "face": "an adult orc face with bluish sage skin, a soft oval jaw, a rounded nose, full lips and two tiny blunt tusks; dark green-black hair in a long messy plait with loose strands over the brow; luminous yellow eyes with heavy dark lashes; pointed ears that tip slightly down",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, bluish sage skin, a full bust, a clear waist, round hips, soft arms",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "lamp-maker's work dress",
+  "clothes": "a faded navy wool lamp-maker's dress, loose and ankle-long, belted at the waist, with a small flat collar and long sleeves buttoned at the wrist, a scuffed oil-yellow oilcloth apron over it, pale moss patches at the elbows, worn ankle boots; fully covered",
+  "palette": [
+   [
+    "faded navy",
+    "#434f6b"
+   ],
+   [
+    "oil yellow",
+    "#b79c46"
+   ],
+   [
+    "pale moss",
+    "#95a37c"
+   ]
+  ],
+  "kit": "a small glass hand lamp filled with golden oil",
+  "variant": "glass oil lamp",
+  "work": "Alchemy: presses and refines lamp oil in the alchemy workshop",
+  "disposition": "Shy",
+  "before": "A scholar who made lamp oil from glowing moss",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A narrow hinged iron collar sits round her neck, rough and dark, its front smooth and plain all the way round.",
+  "jobPiece": "a glass lamp of oil",
+  "keepsake": "a small brass-rimmed reading lens on a pale moss-green cord"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-3",
+  "name": "Orc massage-oil maker thrall",
+  "archetypeFamily": "lusty",
+  "twist": "A flushed, playful orc massage-oil maker who praises fine bodies and tests every blend herself.",
+  "personality": "flirtatious, merry, frank, confident",
+  "expression": "deeply flushed cheeks, heavy-lidded eyes, a slow inviting smile",
+  "face": "a mature adult orc face with glossy olive-jade skin and flushed cheeks, a broad graceful nose, very full lips and two small polished tusks; wine-red hair in long loose waves tumbling over one side; heavy-lidded violet eyes, strong dark brows; pointed ears with small bronze hoops",
+  "body": "voluptuous",
+  "bodyText": "a lush figure, glossy olive-jade skin, a very full bust, wide hips, soft strong thighs, smooth round shoulders",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open robe over a laced slip, cleavage and side slit",
+  "clothes": "a faded magenta velvet robe with worn cuffs, hanging open off the shoulders, over an opaque rose-oil satin slip with a firm laced bodice and a low neckline, the long skirt split up one side to mid-thigh, a loose dark bronze sash, flat bronze-brown slippers; shoulders, cleavage and one leg show",
+  "palette": [
+   [
+    "faded magenta",
+    "#9b4a74"
+   ],
+   [
+    "rose oil",
+    "#d09a8d"
+   ],
+   [
+    "dark bronze",
+    "#7c5b3b"
+   ]
+  ],
+  "kit": "a round stoppered glass flask of rose-coloured massage oil",
+  "variant": "rose oil flask",
+  "work": "Alchemy: blends massage oils and bath oils in the alchemy workshop",
+  "disposition": "Charmer",
+  "before": "A massage-oil maker with her own bathhouse stall",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a stoppered flask of rose oil",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-4",
+  "name": "Orc candle-maker thrall",
+  "archetypeFamily": "aesthete",
+  "twist": "A refined orc candle maker who pours slender scented candles and judges every flame by its beauty.",
+  "personality": "refined, theatrical, fussy, proud, sensitive",
+  "expression": "a pained, theatrical sigh under lifted brows",
+  "face": "a refined adult orc face with pale sage-green skin, a heart-shaped face narrowing to a delicate chin, a short fine straight nose, a small downturned mouth with soft dusky lips, small neat white tusks, long pointed ears, dark violet eyes under finely arched silver brows, and long silver-lilac hair smoothed back into a low knot at the nape",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, long graceful arms and fine hands, pale sage-green skin",
+  "mark": "",
+  "heightCm": 182,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a narrow ankle-length sheath of dusky violet linen, sleeveless and high-necked, wrapped snug to the body and spotted with cream wax drips, cinched at the waist by a wax-cream cord, a frayed slit at one side to mid-thigh, bare feet; arms and shoulders bare",
+  "palette": [
+   [
+    "dusky violet",
+    "#6e5f78"
+   ],
+   [
+    "wax cream",
+    "#d6c9a8"
+   ],
+   [
+    "pale glass blue",
+    "#8fb0bf"
+   ]
+  ],
+  "kit": "a bundle of tall beeswax candles",
+  "variant": "beeswax candles",
+  "work": "Alchemy: pouring scented candles in the alchemy workshop",
+  "disposition": "Dramatic",
+  "before": "A chandler who made scented candles for noble halls",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "Rough rope is tied round each wrist with a long slack length hanging between them, and a thin hammered dark iron ring collar sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a bundle of tall beeswax candles",
+  "keepsake": "a pale blue glass bead on a thread"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-5",
+  "name": "Orc potion-brewer thrall",
+  "archetypeFamily": "tsundere",
+  "twist": "A prickly orc potion brewer who resents her captors yet brews careful remedies for the sick thralls.",
+  "personality": "prickly, proud, bitter, caring, meticulous",
+  "expression": "a sullen sidelong glare with a tight frown and a faint, unwilling blush",
+  "face": "a sharp, handsome adult orc face with slate grey-green skin, a firm jaw tapering to a neat chin, a straight nose with a slight bump at the bridge, a full lower lip pressed into a frown, two small neat white lower tusks, narrow green eyes under straight dark-silver brows, long pointed ears, and ash-silver hair in a blunt chin-length bob with a sharp side fringe slanting over one brow",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, firm forearms, slate grey-green skin",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "a fitted apothecary's coat-dress",
+  "clothes": "a faded verdigris apothecary's coat-dress cut close through the bust and waist, buttoned high to a stand collar with a row of dull rust-brown buttons, flaring slightly to the knee and stained with old potion splashes, sleeves rolled to mid-forearm over stained parchment linen cuffs, parchment patches sewn on both elbows, a narrow dull rust hide belt with empty vial loops, scuffed rust-brown hide ankle boots; forearms and calves show",
+  "palette": [
+   [
+    "faded verdigris",
+    "#5f8577"
+   ],
+   [
+    "stained parchment",
+    "#d2c39c"
+   ],
+   [
+    "dull rust",
+    "#9a5a3e"
+   ]
+  ],
+  "kit": "a stoppered glass potion bottle of green remedy and a glass stirring rod",
+  "variant": "potion bottle and stirring rod",
+  "work": "Alchemy: brewing healing remedies in the alchemy lab",
+  "disposition": "Resentful",
+  "before": "A town apothecary's journeywoman who brewed fever draughts",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin plain rawhide cord collar is knotted at the side of her neck, with no chain or ring on it.",
+  "jobPiece": "a stoppered glass potion bottle",
+  "keepsake": ""
+ }
+]

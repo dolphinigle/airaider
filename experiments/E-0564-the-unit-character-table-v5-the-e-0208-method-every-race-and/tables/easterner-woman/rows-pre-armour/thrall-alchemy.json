@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-1",
+  "name": "Chinese firework-mixer thrall",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A bookish Chinese firework mixer who knows every powder and blushes whenever someone asks about them.",
+  "personality": "shy, bookish, precise, curious, easily flustered",
+  "expression": "a shy sideways glance, lips pressed together, cheeks blushing",
+  "face": "a Chinese face, an adult woman's, with pale skin, a long soft oval shape, a straight narrow nose and a blush across high cheekbones; large yellow-green eyes under straight dark brows; bushy blue-violet hair gathered in one lopsided tail, loose wisps around the ears",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, pale skin on slim arms and long hands",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "oversized work coat over a long skirt",
+  "clothes": "an oversized burn-spotted olive powder maker's coat with many patched pockets, its wide sleeves turned back to the forearms and its faded red lining showing, worn open at the collar over a powder-grey crossed shirt and a plain long powder-grey skirt with a singed hem",
+  "palette": [
+   [
+    "burn-spotted olive",
+    "#787648"
+   ],
+   [
+    "powder grey",
+    "#8d8b8c"
+   ],
+   [
+    "faded red",
+    "#a64d44"
+   ]
+  ],
+  "kit": "a plain red paper rocket tube with a short fuse",
+  "variant": "paper rocket tube",
+  "work": "Alchemy: grinds and measures the powders for the workshop's potions",
+  "heritage": "chinese",
+  "skin": "pale",
+  "dress": "eastern",
+  "disposition": "Shy",
+  "before": "A firework mixer for a city's festival makers",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rope belt is knotted round her waist over the coat, with one blank wooden tag hanging at the side.",
+  "jobPiece": "a plain red paper rocket tube",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-2",
+  "name": "Korean soap-maker thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A gentle, amused Korean soap maker who keeps the whole workshop calm, clean and well fed.",
+  "personality": "gentle, amused, capable, caring, unhurried",
+  "expression": "a warm, knowing smile with relaxed eyes",
+  "face": "a Korean face, an adult woman's, with fair skin, a smooth rounded jaw, a soft straight nose, full lips and a few light freckles; kind green single-lidded eyes; mahogany hair in a thick loose braid over one shoulder, soft strands falling at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, fair skin over soft shoulders and smooth forearms",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "",
+  "clothingSubtype": "off-shoulder blouse with a long skirt",
+  "clothes": "a ragged lavender-grey peasant blouse with a wide low neck slipping off both shoulders and showing cleavage, its frayed sleeves pushed to the elbow, tucked under a soap-cream apron cloth tied as a broad sash, with a patched herb-green long skirt",
+  "palette": [
+   [
+    "lavender grey",
+    "#a59fb0"
+   ],
+   [
+    "soap cream",
+    "#e5dcc2"
+   ],
+   [
+    "herb green",
+    "#78875f"
+   ]
+  ],
+  "kit": "a thick block of cut cream soap flecked with green herbs",
+  "variant": "herb soap block",
+  "work": "Alchemy: boils, pours and cuts the soap for the workshop",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Unruffled",
+  "before": "A soap maker with her own village shop",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a block of cut herb soap",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-3",
+  "name": "Japanese counterfeiter thrall",
+  "archetypeFamily": "schemer",
+  "twist": "A patient, polite Japanese counterfeiter who now mixes inks and dyes while quietly planning her freedom.",
+  "personality": "patient, polite, clever, secretive, determined",
+  "expression": "a courteous half-smile with watchful, narrowed eyes",
+  "face": "a Japanese face, an adult woman's, with porcelain skin, a pointed chin, a fine high-bridged nose and thin curved lips; fox-like brown eyes, narrow and tilted up at the corners, under slim arched brows; glossy black hair in a coiled knot at one side, one sleek lock loose along the cheek",
+  "body": "slender",
+  "bodyText": "slim and straight-backed, a long neck, a narrow waist, long legs, porcelain skin on bare shoulders and slender arms",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "strapped brocade bodice with a narrow wrap skirt",
+  "clothes": "a faded mulberry brocade bodice fitted close from chest to waist, frayed along its top edge and held by crossed cloth straps over a bare upper back, with a paper-white inner collar and a long tight smoke-blue wrap skirt, patched at the knee and split to mid-calf",
+  "palette": [
+   [
+    "faded mulberry",
+    "#7c3d5d"
+   ],
+   [
+    "paper white",
+    "#e6dcd2"
+   ],
+   [
+    "smoke blue",
+    "#69778c"
+   ]
+  ],
+  "kit": "a palm-sized white marble mortar of blue pigment with its pestle",
+  "variant": "pigment mortar",
+  "work": "Alchemy: grinds pigments and mixes inks and dyes with oils",
+  "heritage": "japanese",
+  "skin": "porcelain fair",
+  "dress": "eastern",
+  "disposition": "Schemer",
+  "before": "A counterfeiter who copied merchants' seals and papers",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Slim, rough dark iron manacles sit on both wrists, joined by a short chain, and a thin hammered iron collar circles her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a palm-sized marble mortar of blue pigment",
+  "keepsake": "a blank brass seal tucked into her waistband"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-4",
+  "name": "Korean tonic-brewer thrall",
+  "archetypeFamily": "lusty",
+  "twist": "A flushed, merry Korean tonic brewer who praises love openly and tests her cordials with pleasure.",
+  "personality": "lusty, merry, frank, charming, generous",
+  "expression": "deeply flushed cheeks, heavy-lidded eyes and an inviting open smile",
+  "face": "a Korean face, an adult woman's, with rosy light tan skin, cheeks always flushed, broad cheekbones, a softly rounded nose and full parted lips; sultry amber eyes with heavy lids and long lashes; tousled raspberry-brown hair in a long bob brushing the collarbones",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, a soft bare midriff, rosy light tan skin",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "halter top with a short skirt over shorts",
+  "clothes": "a faded raspberry velvet halter, rubbed bare at the seams and tied in a knot at the front, showing cleavage, bare shoulders and midriff, with a short layered dark fig skirt with a frayed honey-yellow hem over snug dark fig shorts, thighs bare",
+  "palette": [
+   [
+    "faded raspberry",
+    "#ab4766"
+   ],
+   [
+    "honey",
+    "#d4a354"
+   ],
+   [
+    "dark fig",
+    "#553849"
+   ]
+  ],
+  "kit": "a round pink glass bottle of cordial with a cork stopper",
+  "variant": "pink cordial bottle",
+  "work": "Alchemy: brews and bottles tonics and potions",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "southern",
+  "disposition": "Charmer",
+  "before": "A tonic brewer who sold cordials to lovers",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A broad flat collar of rough brown hide is tied at the back of her neck with cord, its front smooth and plain all the way round.",
+  "jobPiece": "a round pink glass bottle of cordial",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-5",
+  "name": "Chinese medicine-peddler thrall",
+  "archetypeFamily": "trickster",
+  "twist": "A grinning Chinese medicine peddler who could sell plain water and now bottles honest ointment.",
+  "personality": "cheeky, quick-witted, cheerful, persuasive, resilient",
+  "expression": "a broad, mischievous grin with one brow raised",
+  "face": "a Chinese face, an adult woman's, with golden-fair skin, a heart-shaped outline with a firm chin, a short broad nose and a wide mouth with a dimple on one side; mischievous dark eyes under lively angled brows; orange hair in a short cut, its ends flicked outward at the jaw",
+  "body": "curvy",
+  "bodyText": "a compact hourglass figure, a full bust, a clear waist, round hips, firm calves, golden-fair skin on bare arms and lower legs",
+  "mark": "",
+  "heightCm": 158,
+  "clothingFamily": "",
+  "clothingSubtype": "patchwork waistcoat over a belted shift and leggings",
+  "clothes": "a snug sleeveless patchwork waistcoat in faded green and patch yellow, tied at the front with mismatched cords, over a close dull-brown shift frayed at mid-thigh, with patched dull-brown leggings rolled to the knee, arms and calves bare",
+  "palette": [
+   [
+    "faded green",
+    "#6f8f6a"
+   ],
+   [
+    "patch yellow",
+    "#c4a455"
+   ],
+   [
+    "dull brown",
+    "#715c48"
+   ]
+  ],
+  "kit": "a squat clay jar of green ointment with a cloth cover",
+  "variant": "ointment jar",
+  "work": "Alchemy: mixes salves and fills the ointment jars",
+  "heritage": "chinese",
+  "skin": "golden-fair",
+  "dress": "eastern",
+  "disposition": "Cheerful survivor",
+  "before": "A travelling peddler of doubtful miracle medicines",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A separate rawhide cuff with a wooden buckle is fastened round each wrist, the two cuffs not joined.",
+  "jobPiece": "a squat clay jar of green ointment",
+  "keepsake": "a painted gourd bottle on a cord at her waist"
+ }
+]

@@ -1,0 +1,166 @@
+[
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-1",
+  "name": "Slavic paper-charm elder",
+  "archetypeFamily": "ancient sage",
+  "twist": "A serene old Slavic who burns paper charms and lets helpful ancestors speak through the smoke.",
+  "personality": "serene, wise, patient, kind",
+  "expression": "a calm, knowing half-smile",
+  "face": "a Slavic face, handsome in age, with pale, finely lined skin, high wide cheekbones, a long straight nose and deep-set serene grey eyes; long white hair in a high topknot with loose strands at the temples, a long thin white beard and soft white brows",
+  "body": "mature",
+  "bodyText": "a tall, trim older man's build, firm pale chest, flat stomach, lean strong forearms, fair lined skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest robe",
+  "clothes": "a loose ritual-white robe with wide sleeves and vermilion edging, open to the waist over his bare pale chest, tucked into high-waisted pleated wisteria-violet trousers with a flat vermilion cord, white split-toed socks and straw sandals",
+  "palette": [
+   [
+    "ritual white",
+    "#f6f3ef"
+   ],
+   [
+    "wisteria",
+    "#9d7fd1"
+   ],
+   [
+    "charm vermilion",
+    "#e5482d"
+   ]
+  ],
+  "kit": "a sheaf of paper charms painted with small ink pictures of birds and cranes, their edges smouldering, with pale ancestor spirits shaped from the smoke",
+  "variant": "burning paper charms",
+  "work": "Lore: curator who keeps the old family records and tells visitors their history in the library",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "eastern",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-2",
+  "name": "Slavic festival mask-maker",
+  "archetypeFamily": "masked mystery",
+  "twist": "A soft-voiced Slavic festival mask-maker who lets the spirits speak through his painted masks.",
+  "personality": "soft-spoken, secretive, gentle, observant",
+  "expression": "a faint, unreadable smile below the mask",
+  "face": "a Slavic face with smooth pale skin, a strong clean-shaven jaw, full lips and broad cheekbones below a cream half-mask painted with magenta and green cat-like markings; long-lashed dark grey eyes behind it, and a long thick copper-brown braid falling over one shoulder",
+  "body": "hunk",
+  "bodyText": "a tall, muscular build with broad shoulders, a narrow waist and strong craftsman's hands, smooth-toned pale skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "layered robes",
+  "clothes": "two layered ankle-length robes striped in spirit magenta and lacquer green, the shorter outer one with small brass bells along its hem and wide sleeves, closed high at the neck, a broad mask-cream sash knotted at the hip, soft green cloth boots, a painted cream half-mask",
+  "palette": [
+   [
+    "spirit magenta",
+    "#a0246e"
+   ],
+   [
+    "lacquer green",
+    "#1f6f55"
+   ],
+   [
+    "mask cream",
+    "#f3e2bd"
+   ]
+  ],
+  "kit": "a set of painted wooden spirit masks strung on a cord, a fox, an owl and a laughing demon, each with softly glowing eyes",
+  "variant": "painted spirit masks",
+  "work": "Crafting: carves and paints wooden masks, bowls and toys in the woodworking shop",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "catfolk",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-3",
+  "name": "Nordic ghost-hat magician",
+  "archetypeFamily": "showman",
+  "twist": "A dramatic Nordic stage magician whose hat is home to a whole family of friendly ghosts.",
+  "personality": "dramatic, charming, generous, confident",
+  "expression": "a broad, dazzling grin with one brow raised",
+  "face": "a Nordic face with fair, warm-cheeked skin, a square dimpled chin, a strong straight nose and lively bright blue eyes; wavy bright blond hair to the jaw and a neatly twirled blond moustache",
+  "body": "bara",
+  "bodyText": "a huge, powerful build with a massive chest, thick arms, sculpted abs and heavy thighs, fair skin with a rosy flush at the shoulders",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "costume",
+  "clothingSubtype": "stage magician",
+  "clothes": "a short stage-plum cape lined in ghost mint and edged with white fur, a snug plum waistcoat embroidered with yellow stars over a mint shirt with full sleeves gathered at the wrist, a star-yellow neck bow, fitted plum breeches, black fur-cuffed boots, a low plum top hat with a yellow band",
+  "palette": [
+   [
+    "stage plum",
+    "#6e2b7a"
+   ],
+   [
+    "star yellow",
+    "#f9dd57"
+   ],
+   [
+    "ghost mint",
+    "#c4f0dc"
+   ]
+  ],
+  "kit": "a low plum top hat with a family of small round mint-white ghosts peeking out of it, and a short yellow-tipped wooden wand",
+  "variant": "haunted top hat",
+  "work": "Crafting: builds trick boxes, wooden chests and stage furniture in the woodworking shop",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-4",
+  "name": "Nordic spirit-drum shaman",
+  "archetypeFamily": "scary softie",
+  "twist": "A fierce-faced Nordic drum shaman who comforts lost spirits and cries at their stories.",
+  "personality": "intimidating, tender-hearted, gruff, protective",
+  "expression": "a fierce scowl with softened, slightly wet eyes",
+  "face": "a Nordic face with pale skin, a heavy brow, a broad strong nose, hard cheekbones and fierce pale blue eyes; bold blue rune-like bands tattooed across the brow and cheeks, ash-grey hair shaved at the sides and braided back with bone beads, and a short ash-grey beard",
+  "body": "bara",
+  "bodyText": "a towering, heavily muscled build with a deep chest, sculpted abs and massive arms, pale skin with a light dusting of ash-grey hair on the chest",
+  "mark": "tattoo: blue rune-like bands across the brow and cheeks",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "barbarian bone and fur",
+  "clothes": "a fitted dark hide cuirass covered in rows of pale bone plates, a heavy grey wolf-fur mantle over both shoulders, bare upper arms above shaman-blue painted arm wraps, a wide dried-heather wool belt hung at the sides with bone beads, thick hide trousers and fur-wrapped boots",
+  "palette": [
+   [
+    "bone plate",
+    "#e0d3b4"
+   ],
+   [
+    "shaman blue",
+    "#2e6f8e"
+   ],
+   [
+    "dried heather",
+    "#8d5a78"
+   ]
+  ],
+  "kit": "a broad round hide spirit drum painted with blue wolves and a carved bone beater, with small pale-blue wisps of lost spirits drifting around it",
+  "variant": "spirit drum",
+  "work": "Doctor: sits with the feverish and changes their dressings in the infirmary",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "wolfkin",
+  "bodyHair": "light"
+ }
+]

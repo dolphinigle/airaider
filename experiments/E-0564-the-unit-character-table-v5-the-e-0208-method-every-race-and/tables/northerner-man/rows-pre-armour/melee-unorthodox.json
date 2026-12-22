@@ -1,0 +1,168 @@
+[
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-1",
+  "name": "Nordic ale-keg brewer",
+  "archetypeFamily": "foodie",
+  "twist": "A merry Nordic brewer who fights with a full ale keg and toasts every victory.",
+  "personality": "merry, generous, hearty, fearless",
+  "expression": "a broad open laugh, eyes crinkled",
+  "face": "a Nordic face with rosy fair skin, high wide cheekbones flushed pink, a broad blunt nose, laughing blue eyes under thick sandy brows, sandy-red curls spilling from under his cap, a big frothy sandy-red beard",
+  "body": "bear",
+  "bodyText": "a huge, heavy bear build with thick arms and a big solid belly, rosy fair skin, thick sandy-red hair over the chest, belly and forearms",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "brewer's smock",
+  "clothes": "a wide foam-cream linen brewer's smock with the sleeves rolled above thick hairy forearms and the collar loose at the throat, a long amber-brown leather apron with brass buckles, a soft brewer-green felt cap, roomy brewer-green wool trousers, sturdy brown boots",
+  "palette": [
+   [
+    "ale amber",
+    "#d98a1f"
+   ],
+   [
+    "brewer green",
+    "#33704a"
+   ],
+   [
+    "foam",
+    "#fbf3de"
+   ]
+  ],
+  "kit": "a full oak ale keg bound in iron hoops, with two thick rope handles and a brass tap",
+  "variant": "ale keg",
+  "work": "Cooking: brews the ale and serves it with supper in the mess hall",
+  "heritage": "nordic",
+  "skin": "fair, rosy",
+  "dress": "northern",
+  "bodyHair": "standard"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-2",
+  "name": "Slavic broken-chain penitent",
+  "archetypeFamily": "penitent",
+  "twist": "A remorseful Slavic, once a slaver, who fights only with his own broken chains.",
+  "personality": "remorseful, quiet, humble, steadfast",
+  "expression": "sorrowful and steady, brows drawn, lips closed",
+  "face": "a Slavic face with sunburnt fair skin, reddened across the nose and cheekbones, a strong straight nose, deep-set sorrowful grey eyes, heavy dark brows, close-shaved dark hair, a short dark beard along a square jaw",
+  "body": "bara",
+  "bodyText": "a massive bara build with a broad heavy chest, sculpted abs and thick arms, sunburnt fair skin, a wide healed burn scar over the left shoulder and chest",
+  "mark": "body scar: wide healed burn scar over the left shoulder and chest",
+  "heightCm": 183,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a sand-rose cotton wrap draped over the right shoulder only and ending at the ribs, leaving the chest, abs and scarred left shoulder bare, plain fitted turquoise cotton trousers, a narrow rust-brown leather belt with nothing hanging from it, rust-brown leather wrist wraps, simple flat sandals",
+  "palette": [
+   [
+    "sand rose",
+    "#e0b0a0"
+   ],
+   [
+    "rusted chain",
+    "#8b4a2c"
+   ],
+   [
+    "faded turquoise",
+    "#4fb0a8"
+   ]
+  ],
+  "kit": "two lengths of heavy rusted iron chain, each ending in a snapped link and an open, broken shackle",
+  "variant": "broken chains",
+  "work": "Mining: breaks and hauls stone in the quarry",
+  "heritage": "slavic",
+  "skin": "fair, sunburnt",
+  "dress": "southern",
+  "bodyHair": "none",
+  "lowerGarment": "plain fitted turquoise cotton trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-3",
+  "name": "Nordic cart-wheel wheelwright",
+  "archetypeFamily": "craftsman",
+  "twist": "A proud Nordic wheelwright who fights with an iron-rimmed cart wheel he built himself.",
+  "personality": "proud, hardworking, stubborn, dependable",
+  "expression": "a firm, satisfied look, chin up, a slight smile under the moustache",
+  "face": "a Nordic face with ruddy fair skin, a long straight nose, a broad cleft chin, firm blue eyes under level blond brows, a tidy dark blond crop, a thick dark blond moustache, cheeks and jaw shaved clean",
+  "body": "bara",
+  "bodyText": "a powerful bara build with very broad shoulders, a deep chest, sculpted abs and thick forearms, ruddy fair skin, a light dusting of dark blond hair on the chest",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted work doublet",
+  "clothes": "a padded bright blue wool work doublet buttoned tight to the neck and straining over the chest and arms, orange piping along the seams and collar, long soot-brown leather gauntlets to the elbow, a broad soot-brown belt, thick close-cut soot-brown trousers, heavy laced work boots",
+  "palette": [
+   [
+    "quench blue",
+    "#4aa0d0"
+   ],
+   [
+    "wheel-paint orange",
+    "#ff5a2a"
+   ],
+   [
+    "soot brown",
+    "#3c302c"
+   ]
+  ],
+  "kit": "a stout oak cart wheel with orange-painted spokes, a thick iron rim and a leather-wrapped grip at the hub",
+  "variant": "cart wheel",
+  "work": "Crafting: builds and mends cart wheels in the workshop",
+  "heritage": "nordic",
+  "skin": "fair, ruddy",
+  "dress": "northern",
+  "bodyHair": "light"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-4",
+  "name": "Slavic bronze-gong troublemaker",
+  "archetypeFamily": "bad boy",
+  "twist": "A loud Slavic troublemaker who swings a bronze gong and loves the noise it makes.",
+  "personality": "loud, cocky, rebellious, playful",
+  "expression": "a wide cocky grin, one brow raised",
+  "face": "a Slavic face with ruddy fair skin, broad flat cheekbones, a short wide nose, a heavy jaw dark with stubble, grinning green eyes under thick black brows, a short black mohawk with the sides shaved close, iron rings in both ears",
+  "body": "musclegut",
+  "bodyText": "a thick musclegut build, big muscles with a big round belly, heavy shoulders and arms, ruddy fair skin",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare belly, spiked hide yoke",
+  "clothes": "a stiff dark brown hide yoke closed at the throat with a round brass disc, covering only the shoulders and upper chest, set with rows of short iron spikes and a zigzag hem of brass studs, the big belly and arms bare below it, tight acid-green wool trousers, a wide dark hide belt with a round brass buckle and nothing hanging from it, a spiked hide bracer on each wrist, heavy iron-capped boots",
+  "palette": [
+   [
+    "gong brass",
+    "#d4a12c"
+   ],
+   [
+    "acid green",
+    "#7bd62a"
+   ],
+   [
+    "dark hide",
+    "#372a28"
+   ]
+  ],
+  "kit": "a heavy round bronze gong, shield-sized with a plain hammered face and a thick rim, on a short iron chain",
+  "variant": "bronze gong",
+  "work": "Artistry: plays gongs and drums in the tavern's evening shows",
+  "heritage": "slavic",
+  "skin": "fair, ruddy",
+  "dress": "orcish",
+  "bodyHair": "none",
+  "lowerGarment": "tight acid-green wool trousers"
+ }
+]

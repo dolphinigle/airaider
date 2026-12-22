@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-1",
+  "name": "Orc throwing-axe innkeeper",
+  "archetypeFamily": "onee-san",
+  "twist": "A teasing, fearless orc, once a roadside innkeeper, who guards her squad with heavy throwing axes.",
+  "personality": "warm, teasing, fearless, protective",
+  "expression": "a knowing, fond half-smile with one brow raised",
+  "face": "a handsome, mature orc face with warm moss-green skin, black-cherry hair in a short wavy bob tucked behind one long pointed ear, kind amber eyes with soft laugh lines, full lips, a strong straight nose and two neat, smooth lower tusks",
+  "body": "voluptuous",
+  "bodyText": "tall and full-figured, a very full bust, a soft waist, wide hips, strong round arms and soft strong thighs, smooth warm moss-green skin",
+  "mark": "",
+  "heightCm": 182,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "knitted sheath dress",
+  "clothes": "a close-fitting marigold ribbed-knit wool dress, long-sleeved and reaching almost to the ankle, with a wide scooped neckline and a short slit at the calf, two crossed spruce-blue leather axe belts slung at the waist, a soft mulberry neckerchief and spruce-blue ankle boots",
+  "palette": [
+   [
+    "knit marigold",
+    "#e8a52e"
+   ],
+   [
+    "spruce blue",
+    "#1f4f5c"
+   ],
+   [
+    "soft mulberry",
+    "#8a4a6e"
+   ]
+  ],
+  "kit": "a set of heavy, balanced bearded throwing axes with ash-wood handles, held in leather belt loops",
+  "variant": "heavy throwing axes",
+  "work": "Cooking: cooks big pots of inn stew and serves supper in the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-2",
+  "name": "Orc javelin coral diver",
+  "archetypeFamily": "free spirit",
+  "twist": "A drifting orc coral diver who throws light fishing javelins and follows the coast wherever it leads.",
+  "personality": "easy-going, curious, independent, quietly brave",
+  "expression": "a relaxed, faraway smile",
+  "face": "a fine-boned adult orc face with sun-browned green skin, a darker flush of sun over the nose and high cheekbones, cropped sea-bleached blonde curls, clear sky-blue eyes under pale brows, a wide easy mouth, two small slim white tusks and little coral drops in her long pointed ears",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, a swimmer's light muscle in the shoulders and back, sun-browned green skin",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "short wrapped swimming dress",
+  "clothes": "a sea-gold linen swimming dress wrapped over one shoulder and knotted at the side, ending high on the thigh over snug open-water-blue swim shorts, a low belt of white shells and red coral beads, a blue cord at one wrist, the other shoulder, arms and long legs bare, flat rope sandals",
+  "palette": [
+   [
+    "sea gold",
+    "#d6ac3c"
+   ],
+   [
+    "open water",
+    "#62b1ea"
+   ],
+   [
+    "red coral",
+    "#a9492c"
+   ]
+  ],
+  "kit": "a bundle of light fishing javelins with slim barbed iron heads and blue cord grips, tied with a net strap",
+  "variant": "light fishing javelins",
+  "work": "Survival: dives and spears fish, then cleans and dries the catch for the camp stores"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-3",
+  "name": "Orc fire-pot stores clerk",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "An anxious orc stores clerk who throws clay fire pots and checks every stopper twice.",
+  "personality": "anxious, careful, kind, clumsy, dependable",
+  "expression": "wide-eyed and worried, biting her lower lip",
+  "face": "a soft, round-cheeked adult orc face with pale olive-green skin, a frizzy dark blonde bun shedding loose strands around the temples, big grey eyes under worried, tilted brows, a short broad nose, a faint blush and two short, blunt tusks pressing on her upper lip",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, soft arms with a porter's quiet strength, pale olive-green skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "stores-keeper's uniform",
+  "clothes": "a loose, quilted clay-coloured tunic dress to mid-calf with a buttoned high collar and long sleeves, a thick soot-grey leather apron with deep pockets tied over it, a worried-blue neck scarf and blue woollen stockings, oversized soot-grey leather mitts and sturdy round-toed shoes",
+  "palette": [
+   [
+    "clay",
+    "#c87f58"
+   ],
+   [
+    "worried blue",
+    "#7c9fc9"
+   ],
+   [
+    "soot grey",
+    "#514d4c"
+   ]
+  ],
+  "kit": "round clay fire pots with waxed cork stoppers and short rope fuses, packed in a straw-lined carrying crate",
+  "variant": "clay fire pots",
+  "work": "Alchemy: measures and bottles lamp oil and salves in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-4",
+  "name": "Orc horseshoe hurler",
+  "archetypeFamily": "genki",
+  "twist": "A merry orc who throws iron horseshoes with terrible force and celebrates every ringer.",
+  "personality": "merry, loud, tireless, generous, competitive",
+  "expression": "a huge, open-mouthed grin with bright eyes",
+  "face": "a lively, broad-cheeked adult orc face with bright leaf-green skin and darker green freckles, strawberry-red hair in a thick, swinging high tail with a loose fringe, vivid cornflower-blue eyes, strong arched brows, a slightly upturned nose and two sturdy, gleaming tusks framing her grin",
+  "body": "curvy",
+  "bodyText": "a strong hourglass figure, a full bust, a firm waist, round hips, a thrower's solid shoulders and arms, bright leaf-green skin with darker freckles over the shoulders",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare-shouldered bodice with open skirt",
+  "clothes": "a saddle-orange leather riding bodice laced up the front with white cord, shoulders and arms bare, a long cornflower-blue riding skirt with a warm-white fringed hem, open down the front from mid-thigh over fitted warm-white knee breeches, a broad tooled orange belt with iron hooks and tall orange-brown riding boots",
+  "palette": [
+   [
+    "saddle orange",
+    "#e0862e"
+   ],
+   [
+    "cornflower",
+    "#5f7fe8"
+   ],
+   [
+    "warm white",
+    "#fdf4e1"
+   ]
+  ],
+  "kit": "a stack of oversized, weighted iron horseshoes with sharpened outer rims, hung from belt hooks",
+  "variant": "weighted iron horseshoes",
+  "work": "Athletics: hauls water and stacks split logs in the Work Yard"
+ }
+]

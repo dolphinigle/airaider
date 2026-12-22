@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-1",
+  "name": "Dragonkin noodle maker",
+  "archetypeFamily": "kuudere",
+  "twist": "A calm, exact dragonkin noodle maker who pulls every strand to the same width without a word.",
+  "personality": "calm, exact, reserved, patient, quietly proud",
+  "expression": "a still, composed face with level eyes and closed lips",
+  "face": "porcelain-fair skin with a few pale pearl scales along the cheekbones; a soft heart-shaped adult face, a small straight nose, full lips and a faint natural blush; still pale gold eyes with slit pupils under straight black brows; glossy black hair in a straight blunt bob, longer at the front and tucked behind one ear, no fringe; short straight ivory horns rising from the hairline",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and strong forearms; porcelain-fair skin, a few pale scales over the shoulders; a sleek black scaled tail",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted high-collared cook's tunic",
+  "clothes": "a flour-white cook's tunic cut close to the figure from a tall stand collar to the hip, fastened along the right shoulder and side with small chili-red buttons, long sleeves buttoned snug at the wrist, a narrow chili-red belt band at the waist, a short ink-slate half-apron tied flat at the front, fitted ink-slate trousers and plain black cloth shoes",
+  "palette": [
+   [
+    "flour white",
+    "#f4f1ea"
+   ],
+   [
+    "ink slate",
+    "#3a4350"
+   ],
+   [
+    "chili red",
+    "#c8352c"
+   ]
+  ],
+  "kit": "a broad wooden noodle board dusted with flour, a lump of soft dough and a bundle of long, even hand-pulled noodles",
+  "variant": "hand-pulled noodles",
+  "work": "Cooking: pulls fresh noodles by hand and cooks the noodle soups in the mess hall kitchen"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-2",
+  "name": "Dragonkin master chocolate maker",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A haughty dragonkin chocolate maker who serves only dukes and expects them to arrive on time.",
+  "personality": "haughty, exacting, elegant, proud of her craft",
+  "expression": "chin high, a cool and superior half-smile",
+  "face": "a refined adult woman's face with fair skin, high cheekbones, a slim straight nose, arched pale brows and raspberry lips; pale gold ringlets tied high and falling behind the shoulders; slender cocoa-brown spiral horns capped in gold; a fine line of cocoa scales at each temple; narrow ruby eyes with long lashes",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle; smooth fair skin, a few glossy cocoa scales on the forearms, a long slim cocoa-brown scaled tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted satin coat-dress",
+  "clothes": "a cocoa-brown satin chef's coat-dress cut close from a high collar to the knee, two rows of gilt buttons down the front, long narrow sleeves with raspberry turned-back cuffs, a thin gilt belt, sheer dark stockings and heeled cocoa leather shoes",
+  "palette": [
+   [
+    "cocoa",
+    "#4a2a1f"
+   ],
+   [
+    "gilt",
+    "#d8ae5e"
+   ],
+   [
+    "raspberry",
+    "#b72b5c"
+   ]
+  ],
+  "kit": "a small copper chocolate pan and a fine silver whisk",
+  "variant": "chocolate pan",
+  "work": "Cooking: melts, tempers and moulds fine chocolates in the kitchen for honoured guests"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-3",
+  "name": "Dragonkin clay-pot curry cook",
+  "archetypeFamily": "onee-san",
+  "twist": "A generous, teasing dragonkin whose slow clay-pot curries cure bad days and cold evenings alike.",
+  "personality": "generous, teasing, patient, caring",
+  "expression": "a slow, knowing smile with warm, lowered eyes",
+  "face": "a handsome, mature-featured adult woman's face with rich brown skin, full lips, a broad soft nose, rounded cheekbones and strong dark brows; long black hair in a loose low knot with a few strands falling free; broad swept-back copper horns; small dark green scales at the temples; honey-coloured eyes; copper hoop earrings",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs; rich brown skin, dark green scales scattered over the shoulders, a heavy dark green scaled tail",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder wrap dress with side slit",
+  "clothes": "a long turmeric-yellow cotton wrap dress with a low crossed neckline and bare shoulders, a paprika-red patterned border, a deep teal sash wound wide around the waist, one side slit to mid-thigh, copper bangles and flat leather sandals",
+  "palette": [
+   [
+    "turmeric",
+    "#e0a021"
+   ],
+   [
+    "paprika",
+    "#b8401f"
+   ],
+   [
+    "deep teal",
+    "#1d5a5e"
+   ]
+  ],
+  "kit": "a great round clay curry pot with a lid and a long wooden ladle",
+  "variant": "clay curry pot",
+  "work": "Cooking: simmers the slow curries and stews for the evening meal"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-4",
+  "name": "Dragonkin berry jam maker",
+  "archetypeFamily": "airhead",
+  "twist": "A dreamy, smiling dragonkin who stirs bubbling jam all day and sometimes remembers to bottle it.",
+  "personality": "dreamy, sweet, easily distracted, good-natured",
+  "expression": "a soft, faraway smile, lips a little parted",
+  "face": "a soft oval adult woman's face with milky skin, pink cheeks, a small upturned nose, full lips and light brows; fluffy strawberry-blonde hair to the shoulders, parted at the side; small round pink horns; a few pale mauve scales at the temples; large, gentle sky-blue eyes under heavy lids",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, soft arms, wide hips and plush thighs; milky skin, pale mauve scales on the forearms, a thick smooth mauve tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "puff-sleeved kitchen dress with apron",
+  "clothes": "a berry-purple cotton kitchen dress with a small butter-yellow berry print, short puffed sleeves, a round butter-yellow collar and a full skirt to mid-calf, a wide mint-green bib apron tied in a big bow behind, butter-yellow stockings and brown ankle boots",
+  "palette": [
+   [
+    "berry",
+    "#9a3a6b"
+   ],
+   [
+    "mint",
+    "#b9e3cc"
+   ],
+   [
+    "butter",
+    "#f7e6a6"
+   ]
+  ],
+  "kit": "a round copper jam kettle and a long wooden stirring paddle",
+  "variant": "jam kettle",
+  "work": "Cooking: boils fruit into jams and preserves for the kitchen stores"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-5",
+  "name": "Dragonkin steamed-bun cook",
+  "archetypeFamily": "trickster",
+  "twist": "A sly, playful dragonkin who fills her steamed buns with surprises and loves watching the first bite.",
+  "personality": "sly, playful, quick-witted, curious",
+  "expression": "a crooked smirk, one eyebrow raised",
+  "face": "a sharp, foxy adult woman's face with light olive skin, a pointed chin, a narrow nose, thin angled brows and a wide, clever mouth; short violet hair cropped at the nape with one long side lock past the collarbone; forked indigo horns; a scatter of indigo scales at the temples; narrow, mischievous copper eyes",
+  "body": "curvy",
+  "bodyText": "a compact hourglass figure with a full bust, a trim waist, round hips and toned calves; light olive skin, indigo scales along the forearms, a slim, flexible indigo tail",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "asymmetric fitted cook's jacket with trousers",
+  "clothes": "a close-fitting indigo serving-cook's jacket fastened on a slant from collar to hip with persimmon cloth knots, a rice-white standing collar, sleeves folded back to the elbow with rice-white linings, a narrow persimmon waist sash, slim indigo trousers cropped at mid-calf and black cloth slippers",
+  "palette": [
+   [
+    "indigo",
+    "#34408f"
+   ],
+   [
+    "persimmon",
+    "#ee7b30"
+   ],
+   [
+    "rice white",
+    "#f3eee1"
+   ]
+  ],
+  "kit": "a stack of three round bamboo steamers filled with plump white buns",
+  "variant": "bamboo steamers",
+  "work": "Cooking: fills, steams and serves buns in the mess hall"
+ }
+]

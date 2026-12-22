@@ -1,0 +1,228 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-1",
+  "name": "Elf court-beauty thrall",
+  "archetypeFamily": "narcissist",
+  "twist": "A vain elf court beauty who receives Salon guests as if they came to worship him.",
+  "personality": "vain, proud, elegant, demanding",
+  "expression": "chin high, a cool and self-satisfied half-smile",
+  "face": "a flawless, fine-boned adult elf face with porcelain-fair skin, long pointed ears with small silver studs, high cheekbones, a straight narrow nose, full lips, long-lashed grey eyes and glossy deep plum hair falling to his knees",
+  "body": "hunk",
+  "bodyText": "tall and well-muscled, with smooth porcelain-fair skin, broad shoulders, a firm chest, defined abs and a trim waist",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, off-the-shoulder court gown-coat",
+  "clothes": "a torn sapphire satin court gown-coat slipped off both shoulders and open to the waist over his bare chest, its long skirts ripped at the hem and edged with tarnished silver braid, over close-fitting snagged white hose and scuffed white court shoes",
+  "palette": [
+   [
+    "torn sapphire",
+    "#40598f"
+   ],
+   [
+    "tarnished silver",
+    "#a9abad"
+   ],
+   [
+    "snag white",
+    "#dcd8cd"
+   ]
+  ],
+  "kit": "a folding fan of pale silk with tarnished silver ribs",
+  "variant": "folding fan",
+  "work": "Roguery: courtier who receives and charms the guests of the Salon",
+  "disposition": "Captured noble",
+  "before": "A celebrated beauty at an elven royal court",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A slim dark iron collar sits round his neck with a short chain hanging from its front over his bare chest, and a rough iron cuff is locked round each wrist.",
+  "jobPiece": "a folding fan of pale silk",
+  "keepsake": "a small enamel rose brooch pinned to his coat"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-2",
+  "name": "Elf tea-host thrall",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A soft-spoken elf tea host who makes each guest feel adored and remembers everything they say.",
+  "personality": "charming, attentive, soft-spoken, calculating",
+  "expression": "a warm, knowing smile with narrowed eyes",
+  "face": "a smooth, foxlike adult elf face with golden skin, long slim pointed ears, a tapered jaw, thin arched brows, smiling narrowed green eyes and long black hair pinned up at the back with a plain wooden pin, one loose lock falling beside his cheek",
+  "body": "slender",
+  "bodyText": "tall and slim, with smooth golden skin, a long neck, clear collarbones, a lightly muscled chest and a narrow waist",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a thin, faded dusty-rose linen wrap shirt with frayed wide sleeves, gaping open to the waist over his bare chest, held by a low tea-green cloth belt, over loose, patched dark-plum trousers and straw sandals",
+  "palette": [
+   [
+    "dusty rose",
+    "#b78586"
+   ],
+   [
+    "tea green",
+    "#8b9470"
+   ],
+   [
+    "dark plum",
+    "#57424f"
+   ]
+  ],
+  "kit": "a round white porcelain teapot with a plain green glaze band",
+  "variant": "porcelain teapot",
+  "work": "Roguery: courtier who hosts tea and draws out the guests of the Salon",
+  "disposition": "Charmer",
+  "before": "The host of a fashionable city teahouse",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A thin rough-hide collar is tied close round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a white porcelain teapot",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-3",
+  "name": "Elf lamplighter thrall",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A tender elf lamplighter who welcomes lonely Salon guests and truly wishes to please his master.",
+  "personality": "tender, sincere, trusting, eager to please",
+  "expression": "a soft, open smile with a faint blush",
+  "face": "a gentle, handsome adult elf face with fair, rosy skin, long pointed ears pink at the tips, a clean defined jaw, a soft mouth, straight light brows, large warm brown eyes and soft short peach-pink curls",
+  "body": "slender",
+  "bodyText": "a grown man's slim, long-legged build, with fair skin flushed pink at the shoulders, toned arms, light muscle and a narrow waist",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless candle-cream linen tunic to the hip, wrapped close to his body and tied down both sides with faded coral ribbons that show slivers of bare skin, over snug fawn trousers with darned knees and soft cloth shoes",
+  "palette": [
+   [
+    "candle cream",
+    "#dccba3"
+   ],
+   [
+    "fawn",
+    "#b1936c"
+   ],
+   [
+    "faded coral",
+    "#c47f6d"
+   ]
+  ],
+  "kit": "a slim brass lamplighter rod, shorter than his shoulder, with a small lit wick at its curved tip",
+  "variant": "brass lamplighter",
+  "work": "Roguery: courtier who lights the lamps and keeps lonely guests company in the Salon",
+  "disposition": "Devoted",
+  "before": "A lamplighter in an elven hill town",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A thick collar of braided rope is knotted snugly round his neck.",
+  "jobPiece": "a slim brass lamplighter rod",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-4",
+  "name": "Elf court-butler thrall",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A flawless elf court butler who pours wine in silence and anticipates every wish.",
+  "personality": "composed, discreet, attentive, exact",
+  "expression": "calm and courteous, with a level, attentive gaze",
+  "face": "a refined, strong-jawed adult elf face with dusky brown skin, long pointed ears, a straight broad-bridged nose, neat silver brows, composed red-brown eyes and short silver hair combed back neatly",
+  "body": "hunk",
+  "bodyText": "an upright, athletic build with dusky brown skin, square shoulders, a deep chest, strong arms and a trim waist",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "butler's tailcoat",
+  "clothes": "a long faded-black butler's tailcoat with worn elbows and neatly mended seams, buttoned over a yellowed white shirt with a high collar and a faded-black neckcloth, straight dove-grey trousers, darned white gloves and old polished black shoes",
+  "palette": [
+   [
+    "faded black",
+    "#46434a"
+   ],
+   [
+    "dove grey",
+    "#a3a09b"
+   ],
+   [
+    "yellowed white",
+    "#ddd2b4"
+   ]
+  ],
+  "kit": "a cut-glass wine decanter filled with dark red wine",
+  "variant": "wine decanter",
+  "work": "Roguery: courtier who serves wine and sees to every guest's comfort in the Salon",
+  "disposition": "Perfectly trained",
+  "before": "The head butler of an elven palace",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a cut-glass wine decanter",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-5",
+  "name": "Elf sculptor's-model thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A still, dignified elf sculptor's model who lets Salon guests admire him without giving a smile.",
+  "personality": "dignified, patient, reserved, unbending",
+  "expression": "grave and distant, lips closed, eyes steady",
+  "face": "a classical adult elf profile with light olive skin, long pointed ears, a straight high-bridged nose, a strong chin, a firm full mouth, heavy dark brows, distant grey eyes and short curled dark-brown hair",
+  "body": "hunk",
+  "bodyText": "a statuesque build with light olive skin, a broad sculpted chest, carved abs, rounded shoulders and long powerful legs",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug marble-white linen loincloth knotted at one hip, with a frayed dull-laurel edge, his chest and legs bare, and flat rope-tan sandals",
+  "palette": [
+   [
+    "marble white",
+    "#d6d1c4"
+   ],
+   [
+    "dull laurel",
+    "#77835f"
+   ],
+   [
+    "rope tan",
+    "#b29468"
+   ]
+  ],
+  "kit": "a shallow bronze fruit bowl of grapes and figs",
+  "variant": "fruit bowl",
+  "work": "Roguery: courtier who offers fruit and is admired by the guests of the Salon",
+  "disposition": "Enduring",
+  "before": "A model for the sculptors of elven temples",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "Thick rope winds round his bare chest and upper arms, the muscle swelling between the coils and his forearms left free, with a broad dark iron collar round his neck and a rough iron cuff on each ankle.",
+  "jobPiece": "a shallow bronze fruit bowl",
+  "keepsake": "",
+  "lowerGarment": "a snug marble-white linen loincloth knotted at one hip"
+ }
+]

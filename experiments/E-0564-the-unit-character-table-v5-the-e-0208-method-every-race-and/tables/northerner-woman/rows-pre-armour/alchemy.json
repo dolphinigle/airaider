@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-1",
+  "name": "Slavic rosewater distiller",
+  "archetypeFamily": "sweetheart",
+  "twist": "A quiet, consoling Slavic, once a lady's maid, who distils rosewater and listens kindly to everyone.",
+  "personality": "gentle, attentive, discreet, patient",
+  "expression": "a soft, listening smile",
+  "face": "a Slavic woman's adult face with fair, rosy skin, high rounded cheekbones, a small straight nose and full soft lips; light copper hair in a short wavy bob tucked behind one ear; soft blue eyes under pale copper brows",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; fair, rosy skin on her smooth bare back and arms",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare-back wrap dress",
+  "clothes": "a sleeveless white linen wrap dress with a high neck and a fully open back, tied at the narrow waist with a long leaf-green sash, rose-pink embroidery along the collar and the calf-length hem, soft rose leather slippers; bare arms, shoulders and back",
+  "palette": [
+   [
+    "rose",
+    "#e88ea0"
+   ],
+   [
+    "leaf",
+    "#5c9a58"
+   ],
+   [
+    "white linen",
+    "#f9f3ea"
+   ]
+  ],
+  "kit": "a small round-bellied copper still and a shallow basket of rose petals",
+  "variant": "rosewater still",
+  "work": "Alchemy: distils rosewater and flower oils in the alchemy workshop",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-2",
+  "name": "Nordic glue boiler",
+  "archetypeFamily": "gruff grump",
+  "twist": "A grouchy Nordic glue boiler who complains about the smell and trusts no recipe but hers.",
+  "personality": "grouchy, stubborn, blunt, dependable",
+  "expression": "an unimpressed frown with one brow raised",
+  "face": "a Nordic woman's handsome, mature face with ruddy skin, broad cheekbones, a strong straight nose and a firm, full mouth; steel-blond hair tied up in a faded teal scarf with thick loose locks at the temples; frowning grey-blue eyes under heavy straight brows",
+  "body": "voluptuous",
+  "bodyText": "a tall, full figure with a very full bust, wide hips and soft strong thighs; ruddy fair skin, firm forearms flushed from the heat",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight knit pullover with fitted trousers",
+  "clothes": "a tight murky-yellow oiled-wool pullover with a ribbed high neck and sleeves pushed to the elbow, a tar-black waxed half-apron tied at the waist, close tar-black wool trousers rolled to mid-calf, a faded teal headscarf and sturdy black clogs; bare forearms and calves",
+  "palette": [
+   [
+    "murky yellow",
+    "#b59f3c"
+   ],
+   [
+    "tar",
+    "#30291f"
+   ],
+   [
+    "faded teal",
+    "#6ca09a"
+   ]
+  ],
+  "kit": "a heavy iron glue kettle and a long wooden stirring paddle",
+  "variant": "glue kettle",
+  "work": "Alchemy: boils hide glue and sizing in the alchemy workshop",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-3",
+  "name": "Slavic ink maker",
+  "archetypeFamily": "dandere",
+  "twist": "A bashful Slavic ink maker who speaks little and lets her beautiful colours greet people.",
+  "personality": "shy, careful, observant, warm-hearted",
+  "expression": "a small shy smile with a faint blush",
+  "face": "a Slavic woman's delicate adult face with pale skin, high wide cheekbones, a slim nose and a narrow chin; dark brown hair with a long fringe falling over her eyes and two low loose tails resting in front of her shoulders; shy grey eyes with long dark lashes, seen through the fringe",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle; pale skin, a long neck and slim, graceful hands",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "artisan's work smock",
+  "clothes": "a loose ink-indigo linen smock falling to the knee, with a wide boat neck, vermilion cross-stitch on the yoke and long cuffs buttoned at the wrist, over a rice-white pleated underskirt to the calf, white stockings and soft vermilion leather shoes; her neck and collarbones show",
+  "palette": [
+   [
+    "ink indigo",
+    "#28305f"
+   ],
+   [
+    "vermilion",
+    "#e2492f"
+   ],
+   [
+    "rice white",
+    "#f5f1e4"
+   ]
+  ],
+  "kit": "a thick glass mortar and pestle and a rack of small unlabelled bottles of bright ink",
+  "variant": "coloured inks",
+  "work": "Alchemy: grinds pigments and mixes inks in the alchemy workshop",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-4",
+  "name": "Nordic acid maker",
+  "archetypeFamily": "kuudere",
+  "twist": "A detached Nordic acid maker whose hands stay steady while everything around her smokes.",
+  "personality": "detached, precise, fearless, dry",
+  "expression": "a level, unblinking look, lips closed",
+  "face": "a Nordic woman's striking adult face with fair, cool-toned skin, sharp high cheekbones, a long straight nose and a defined jaw; platinum hair pulled into a severe high ponytail that falls straight to mid-back, no fringe; pale green eyes under thin, level brows",
+  "body": "voluptuous",
+  "bodyText": "a statuesque figure with a very full bust, a firm waist, wide hips and strong thighs; fair, cool-toned skin",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted waxed-hide coat-dress",
+  "clothes": "an ankle-length verdigris gown-coat of matt waxed hide embossed with small dragon scales, cut close from shoulder to knee and fastened down the front with dark bronze hooks, a knee-high back vent, a broad bronze throat collar, long dark-umber leather gloves with pale acid-yellow piping and umber heeled boots; covered from throat to ankle",
+  "palette": [
+   [
+    "verdigris",
+    "#3f9b83"
+   ],
+   [
+    "dark umber",
+    "#40291c"
+   ],
+   [
+    "pale acid",
+    "#e1ee9a"
+   ]
+  ],
+  "kit": "stoppered glass flasks of pale yellow-green acid and long bronze tongs",
+  "variant": "etching acids",
+  "work": "Alchemy: makes etching and metal-cleaning acids in the alchemy workshop",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-5",
+  "name": "Slavic court cosmetics maker",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A lofty Slavic cosmetics maker who blends royal face powders and calls plain soap barbaric.",
+  "personality": "lofty, refined, exacting, generous with praise when earned",
+  "expression": "a cool, superior smile with a lifted chin",
+  "face": "a Slavic woman's elegant adult face with porcelain-fair skin, high wide cheekbones, a fine high-bridged nose and full lips painted coral red; plum-tinted black hair in smooth looped court buns held with coral pins; cool blue eyes with a soft pink tint on the lids",
+  "body": "curvy",
+  "bodyText": "a poised hourglass figure with a full bust, a neat waist and round hips; porcelain-fair skin and a long, graceful neck",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted court artisan's jacket",
+  "clothes": "a powder-pink silk court jacket fastened at the side, with a stand collar and narrow sleeves, cut close to the waist, a wide coral-red sash embroidered with peonies, a narrow imperial-violet wrapped skirt to the ankle and violet silk slippers; only her neck and hands are bare",
+  "palette": [
+   [
+    "powder pink",
+    "#f7cfd6"
+   ],
+   [
+    "imperial violet",
+    "#6a3fa0"
+   ],
+   [
+    "coral red",
+    "#e0554f"
+   ]
+  ],
+  "kit": "lidded porcelain powder jars and a large swansdown puff",
+  "variant": "face powders",
+  "work": "Alchemy: blends face powders, rouge and creams in the alchemy workshop",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "eastern"
+ }
+]

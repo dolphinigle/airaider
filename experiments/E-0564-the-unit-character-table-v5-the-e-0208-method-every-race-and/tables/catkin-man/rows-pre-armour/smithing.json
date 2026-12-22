@@ -1,0 +1,189 @@
+[
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-1",
+  "name": "Catkin precision armourer",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "An exacting catkin armourer who measures every rivet and melts down anything less than perfect.",
+  "personality": "exacting, disciplined, proud, honest",
+  "expression": "a cool, appraising look with one brow raised",
+  "face": "a handsome white cat's face, short clean snow-white fur, a neat straight muzzle with a pale pink nose, upright ears with pink insides, sharp cheekbones, trim white whiskers, narrow cold blue eyes, cool silver-white hair combed flat back from the brow between the ears",
+  "body": "hunk",
+  "bodyText": "hunk furry build, broad square shoulders, firm chest and a trim waist, short smooth white fur with a softer pure white chest, slim white tail",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the arms",
+  "clothes": "a fitted cream smith's shirt buttoned to the throat and tight over the chest and upper arms, close buttoned cuffs, a cold blue neckcloth tucked in flat, a spotless coal-black leather apron belted at the waist, slim coal-black trousers and polished black boots",
+  "palette": [
+   [
+    "cream",
+    "#f3e8cf"
+   ],
+   [
+    "coal",
+    "#2c2b2e"
+   ],
+   [
+    "cold blue",
+    "#5b8fc7"
+   ]
+  ],
+  "kit": "steel calipers and a small riveting hammer, with a row of matched rivets in the apron pocket",
+  "variant": "calipers and riveting hammer",
+  "work": "Smithing: fits and rivets plate armour in the armoury"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-2",
+  "name": "Catkin berserker chain maker",
+  "archetypeFamily": "berserker",
+  "twist": "A fierce, restless catkin chain maker who hammers hot iron as hard as he fights.",
+  "personality": "fierce, restless, passionate, blunt",
+  "expression": "a hungry, fanged grin with blazing eyes",
+  "face": "a rugged puma's face, dark tan fur, a smoky grey-brown muzzle with a paler chin, a heavy jaw, strong brow, small rounded ears, long fangs, burning yellow eyes, a wide healed burn across the right cheek where the fur no longer grows, short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "bara furry build, huge shoulders and arms, a massive chest, sculpted abs and thick thighs, dark tan fur with a lighter sandy chest and stomach, long heavy tail with a dark tip",
+  "mark": "face scar: a wide healed burn across the right cheek",
+  "heightCm": 193,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "shorts and half-chaps with a chained shoulder cap",
+  "clothes": "snug molten-red wool shorts ending high on the thigh, with scorched-grey hide half-chaps buckled round the lower thighs and shins in brass, a plain scorched-grey belt with nothing hanging from it, one thick scorched-grey leather cap on the left shoulder held by two iron chains that run slantwise over his bare chest to a brass ring at the ribs, bare arms and abs, heavy dark boots",
+  "palette": [
+   [
+    "scorched grey",
+    "#57504d"
+   ],
+   [
+    "molten red",
+    "#f03e1c"
+   ],
+   [
+    "brass yellow",
+    "#d9aa3f"
+   ]
+  ],
+  "kit": "a matched pair of short, heavy forge hammers with brass-banded hafts",
+  "variant": "twin forge hammers",
+  "work": "Smithing: forges and welds heavy chain at the forge",
+  "lowerGarment": "snug molten-red wool shorts"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-3",
+  "name": "Catkin garden-bell smith",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A kind, innocent catkin who forges garden bells and gives the crooked ones away.",
+  "personality": "kind, trusting, gentle, generous",
+  "expression": "a soft, open smile with a faint blush",
+  "face": "a gentle adult lion's face, pale straw fur, a broad cream muzzle with a rosy-brown nose, rounded ears, full cheeks over a strong jaw, soft blue eyes with light lashes, a short fluffy wheat-gold mane growing from his crown down to his jaw",
+  "body": "bara",
+  "bodyText": "bara furry build, wide rounded shoulders, a big deep chest, sculpted abs and powerful arms, pale straw fur with a creamy white chest and stomach, tufted wheat-gold tail",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, sleeveless",
+  "clothes": "a sleeveless baby-green linen shirt unlaced down to the belt and tucked in, showing the bare chest and abs, a sunny yellow neckerchief, snug chestnut wool trousers, a plain chestnut belt with nothing hanging from it, short chestnut work gloves and soft brown boots",
+  "palette": [
+   [
+    "baby green",
+    "#b4dba0"
+   ],
+   [
+    "chestnut",
+    "#7c452b"
+   ],
+   [
+    "sunny yellow",
+    "#fbdc6a"
+   ]
+  ],
+  "kit": "a small hand anvil, a set of clay bell moulds and a few little brass garden bells",
+  "variant": "anvil and bell moulds",
+  "work": "Smithing: casts and tunes small bells at the forge",
+  "lowerGarment": "snug chestnut wool trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-4",
+  "name": "Catkin weary nail smith",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A tired catkin nail smith who sighs at every order and delivers them all on time.",
+  "personality": "tired, dry, reliable, patient",
+  "expression": "a flat, half-lidded stare with a crooked half-smile",
+  "face": "a broad tabby's face, stone-grey fur with darker bars on the brow and cheeks, a wide pale grey muzzle smudged with soot, a blunt dark nose, heavy cheeks, slightly lowered ears, flat copper eyes with heavy lids, messy black hair falling unevenly over his forehead",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, thick arms and heavy shoulders, big muscles with a big round belly, grey fur with dark tabby bars on the arms and sides, a lighter ash-grey chest and belly, thick ringed tail",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with trousers",
+  "clothes": "bare chest and bare round belly, loose low-slung stone-grey trousers with dull teal patches on the knees, a wide dull teal cloth sash wound under the belly, an old rusted-red leather neck strap, one long rusted-red forge glove, scuffed grey boots",
+  "palette": [
+   [
+    "stone grey",
+    "#8c8a84"
+   ],
+   [
+    "dull teal",
+    "#3f6c6c"
+   ],
+   [
+    "rusted red",
+    "#8e3b26"
+   ]
+  ],
+  "kit": "an iron nail header, long-jawed tongs and a small pail of finished nails",
+  "variant": "nail header and tongs",
+  "work": "Smithing: forges nails and fittings by the pailful at the forge"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-5",
+  "name": "Catkin alloy inventor",
+  "archetypeFamily": "genius scientist",
+  "twist": "A clever catkin who invents new alloys and proudly tests every armour on himself.",
+  "personality": "brilliant, curious, proud, daring",
+  "expression": "an excited, fanged grin with wide bright eyes",
+  "face": "a lively, handsome leopard's face, light gold fur with small dark rosettes on the brow and cheeks, a slim white muzzle with a dark pink nose, alert round ears, a clean angular jaw, excited orange eyes, a spiked dark brown tuft of hair with singed, frizzled reddish tips",
+  "body": "hunk",
+  "bodyText": "hunk furry build, athletic shoulders, a firm full chest and strong forearms, light gold fur with dark rosettes over the arms and back, a creamy white chest, long spotted tail",
+  "mark": "",
+  "heightCm": 173,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "mismatched half-plate",
+  "clothes": "mismatched half-plate over a padded burnt-plum tunic: a blued-steel breastplate, one large polished-brass shoulder guard and one small blued-steel one, a brass gauntlet on one hand and a bare hand on the other, a narrow brass visor lifted on a brow band that leaves the hair and ears free, fitted burnt-plum trousers, one brass and one blued-steel greave",
+  "palette": [
+   [
+    "blued steel",
+    "#3f5f8f"
+   ],
+   [
+    "polished brass",
+    "#d6a640"
+   ],
+   [
+    "burnt plum",
+    "#5b2f47"
+   ]
+  ],
+  "kit": "a small clay crucible in an iron holder and a ring of coloured metal alloy samples",
+  "variant": "crucible and alloys",
+  "work": "Smithing: mixes new alloys at the forge and proves armour plates for the armoury"
+ }
+]

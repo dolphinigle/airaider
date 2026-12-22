@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-1",
+  "name": "Roman partisan harbour guard",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Roman harbour guard who watches the great chain with her partisan and never leaves her post.",
+  "personality": "silent, steady, watchful, dutiful",
+  "expression": "calm, level gaze, lips closed",
+  "face": "a Roman face with fair skin, a long oval shape, a straight high-bridged nose, strong dark brows and a firm full mouth; calm brown eyes; black hair parted in the centre and drawn into one long low braid",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light firm muscle in the arms and shoulders, fair skin",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "armored",
+  "clothingSubtype": "long mail shirt with a hooded shoulder cape",
+  "clothes": "a knee-length shirt of bright steel mail with elbow-length sleeves, drawn in by a wide strap-brown leather belt, a short sea-green wool shoulder cape with its hood down, sea-green trousers wrapped to the knee with brown leather bands, brown leather bracers and sturdy ankle boots; forearms partly bare",
+  "palette": [
+   [
+    "mail steel",
+    "#9ea3a8"
+   ],
+   [
+    "sea green",
+    "#2f7f74"
+   ],
+   [
+    "strap brown",
+    "#6b4429"
+   ]
+  ],
+  "kit": "a long partisan with a trident-shaped steel head and a dark ash shaft bound in brown leather",
+  "variant": "trident-headed partisan",
+  "work": "athletics: hauls water barrels and stacks heavy logs in the Work Yard",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-2",
+  "name": "European veteran spontoon sergeant",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned European sergeant who teaches young pikemen the hard way and beams when they win.",
+  "personality": "experienced, blunt, hearty, proud of her soldiers",
+  "expression": "a broad, knowing grin with crinkled eyes",
+  "face": "a mature, handsome European face with weathered fair skin, a square jaw, a strong slightly broad nose, laugh lines and fine creases at the eyes; bright crinkled blue eyes; chestnut hair streaked with grey at the temples, tied in a thick low tail",
+  "body": "curvy",
+  "bodyText": "a sturdy hourglass figure, a full bust, a clear waist, round hips, strong forearms, weathered fair skin",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "military",
+  "clothingSubtype": "open infantry buff coat",
+  "clothes": "an old thick buff leather coat to mid-thigh, worn open with its sleeves rolled to the elbow, over a worn-black laced waistcoat and an open-collared buff linen shirt, a wide orange sash knotted at the waist, worn-black breeches, turned-down black boots and a broad low-crowned black felt hat with an orange band; throat and forearms bare",
+  "palette": [
+   [
+    "buff",
+    "#d4b06a"
+   ],
+   [
+    "sash orange",
+    "#e2661e"
+   ],
+   [
+    "worn black",
+    "#37322f"
+   ]
+  ],
+  "kit": "a sergeant's spontoon with a broad spear point, a small steel crossbar and a worn dark shaft",
+  "variant": "sergeant's spontoon",
+  "work": "leadership: drill trainer, teaches recruits to march and hold a line",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-3",
+  "name": "European flower-glaive guardian",
+  "archetypeFamily": "sweetheart",
+  "twist": "A gentle European who guards the wounded with a flower-bladed glaive and a soft word.",
+  "personality": "gentle, devoted, patient, quietly brave",
+  "expression": "a soft, reassuring smile",
+  "face": "a European face with rosy ivory skin, a soft heart shape, full cheeks, a small rounded nose and full pink lips; soft green eyes under light brows; honey-blonde hair in long loose waves with a few small braids falling among them",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips, soft strong thighs, smooth rounded shoulders, rosy ivory skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "deep-necked leaf-panel tabard over slim trousers",
+  "clothes": "a calf-length rose-white silk tabard sewn in long overlapping leaf-shaped panels, with a deep V neckline over a firm leaf-jade inner band, open down both sides from shoulder to hem and held at the waist by a slim belt of silver leaf links, slim leaf-jade trousers, silver leaf armlets on bare arms and soft rose-white ankle boots; cleavage, arms and the sides of the waist show",
+  "palette": [
+   [
+    "rose white",
+    "#fbe4e4"
+   ],
+   [
+    "leaf jade",
+    "#5fa583"
+   ],
+   [
+    "silver",
+    "#bcc5c9"
+   ]
+  ],
+  "kit": "a glaive with a broad leaf-shaped silver blade, a silver flower collar beneath it and a pale jade-wrapped shaft",
+  "variant": "leaf-bladed glaive",
+  "work": "doctor: changes dressings and bathes the wounded in the infirmary",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-4",
+  "name": "European poleaxe bridge captain",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A cold European bridge captain whose beaked poleaxe collects tolls and settles every argument.",
+  "personality": "cold, practical, exacting, unbending",
+  "expression": "a hard, appraising stare, one brow slightly raised",
+  "face": "a European face with pale skin, sharp high cheekbones, a narrow aquiline nose, a pointed chin and thin dark red lips; hard grey eyes under straight low brows; dark umber hair slicked straight back from the forehead to the shoulders",
+  "body": "curvy",
+  "bodyText": "a firm hourglass figure, a full bust, a tightly drawn waist, round hips, toned arms, pale skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "scale corset with leather breeches",
+  "clothes": "a stiff black leather corset of small overlapping scales, pointed at the front and hooked with toll-gold clasps, over a tight dried-blood red shirt with long sleeves, a toll-gold bronze gorget engraved with scales, skintight black leather breeches with red lacing down the outer seams, a narrow gold-buckled toll belt, fitted black gloves and tall black boots folded over at mid-thigh",
+  "palette": [
+   [
+    "scale black",
+    "#26302f"
+   ],
+   [
+    "toll gold",
+    "#c8932a"
+   ],
+   [
+    "dried blood",
+    "#6d2320"
+   ]
+  ],
+  "kit": "a poleaxe with a narrow axe blade, a long curved steel beak behind it and bronze bands on a black shaft, with a locked leather toll purse",
+  "variant": "beaked poleaxe",
+  "work": "negotiation: broker, bargains over tolls, freight prices and trade contracts",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "dragonkin"
+ }
+]

@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-1",
+  "name": "Dragonkin harvest captain",
+  "archetypeFamily": "born leader",
+  "twist": "A bold, big-voiced dragonkin harvest captain who leads the reapers down the fields and works hardest of all.",
+  "personality": "bold, loud, warm, hardworking, sure of herself",
+  "expression": "a wide, confident laugh with bright eyes",
+  "face": "sun-browned skin, glowing at the cheeks, with a few bronze scales along the jawline; a full-cheeked adult face, a strong rounded chin, a short broad nose and a wide generous mouth; bright warm brown eyes with slit pupils under thick copper brows; thick copper-red curls piled in a loose high knot with springy curls loose at the nape; broad bronze-gold horns sweeping back in a wide curve",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, strong rounded arms; sun-browned skin, bronze scales along the collarbones and shoulders; a thick bronze scaled tail",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "low-laced sleeveless bodice with kilted skirt",
+  "clothes": "a sleeveless brick-red linen field bodice laced low and firm down the front, showing deep cleavage over a short ripe-wheat chemise edge, bare arms and shoulders, a wide hedge-green wool skirt kilted up to the knee and tucked into a brick-red sash, a ripe-wheat underskirt showing below, bare calves and sturdy brown leather work boots",
+  "palette": [
+   [
+    "brick red",
+    "#8a2f22"
+   ],
+   [
+    "ripe wheat",
+    "#e8c46a"
+   ],
+   [
+    "hedge green",
+    "#2f4a2c"
+   ]
+  ],
+  "kit": "a harvest scythe with a short ash handle and a coil of sheaf-binding cord at her sash",
+  "variant": "harvest scythe",
+  "work": "Nature: leads the reaping crew, cuts and binds the grain and brings the harvest in"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-2",
+  "name": "Dragonkin palm-grove planter",
+  "archetypeFamily": "free spirit",
+  "twist": "A breezy dragonkin who plants palm groves along warm coasts and moves on once they stand.",
+  "personality": "breezy, independent, friendly, restless",
+  "expression": "an open, easy smile with bright eyes",
+  "face": "sun-tanned skin, warmer across the nose and cheeks, with a few green scales at the temples; a heart-shaped adult face, a short straight nose, a wide smiling mouth and a small pointed fang; amber eyes with slit pupils; loose sea-green curls to the shoulders; short sand-brown horns curled above the ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and firm walking legs; sun-tanned skin, a scatter of green scales over the shoulders; a thick palm-green scaled tail",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "halter top with short split skirt over shorts",
+  "clothes": "a sturdy halter top woven from palm-green leaf strips and tied at the neck, bare midriff, a short sand canvas skirt split at one side over fitted sand shorts, a knotted sunset-coral sash at the waist, bare legs and flat rope sandals",
+  "palette": [
+   [
+    "palm green",
+    "#3f8f4f"
+   ],
+   [
+    "sand",
+    "#dcc08a"
+   ],
+   [
+    "sunset coral",
+    "#f27a5e"
+   ]
+  ],
+  "kit": "a long-handled planting spade and a canvas sling of young palm seedlings",
+  "variant": "planting spade",
+  "work": "Nature: plants and waters young palms, and raises seedlings for the farm's groves"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-3",
+  "name": "Dragonkin lavender grower",
+  "archetypeFamily": "sweetheart",
+  "twist": "A tender dragonkin who grows long rows of lavender and gives a bunch to every visitor.",
+  "personality": "tender, generous, devoted, quietly firm",
+  "expression": "a soft, welcoming smile with warm cheeks",
+  "face": "fair rosy skin with a few pale lilac scales at the temples; a round-cheeked adult face, a gently curved nose, full pink lips and a soft chin; large, calm soft green eyes; honey-blonde hair in one thick side braid with loose wisps at the brow; small rounded cream horns showing on either side of her bonnet",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs; fair rosy skin, pale lilac scales on the forearms; a plump, smooth lilac scaled tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "grower's smock dress and apron",
+  "clothes": "a full lavender cotton smock dress to the mid-calf, gathered at a round yoke with loose sleeves buttoned at the wrist, a broad straw-coloured bib apron tied in a large bow at the back, a soft straw-coloured bonnet with moss ribbons, soft moss stockings and low leather shoes",
+  "palette": [
+   [
+    "lavender",
+    "#a592cf"
+   ],
+   [
+    "straw",
+    "#e6d59a"
+   ],
+   [
+    "soft moss",
+    "#7d8b52"
+   ]
+  ],
+  "kit": "a small curved harvest sickle and a wicker basket of cut lavender",
+  "variant": "harvest sickle",
+  "work": "Nature: grows and cuts the farm's lavender, then ties and dries it in bunches"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-4",
+  "name": "Dragonkin vineyard keeper",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A fretful, capable dragonkin vine grower who worries over every grape and brings in the finest harvest.",
+  "personality": "anxious, careful, gentle, skilled, devoted",
+  "expression": "a worried little frown with a bitten lower lip",
+  "face": "light olive skin with a faint warm flush on the cheeks; a rounded adult face, a neat small chin, a straight slim nose and soft full lips; big worried green eyes with slit pupils under softly arched brows; glossy chestnut hair parted in the middle and tied in two thick, neat low braids with grape-purple ribbons; small curled moss-green horns set close above the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; light olive skin, a few green scales on the shoulders; a moss-green scaled tail",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted vintner's waistcoat with blouse and pencil skirt",
+  "clothes": "a fitted vine-green vintner's waistcoat buttoned snug over the waist with cork-tan buttons, a grape-purple blouse with full sleeves gathered at the wrist and a small round collar, a close cork-tan knee-length skirt, purple-grey stockings and low brown laced shoes",
+  "palette": [
+   [
+    "vine green",
+    "#5a7f3a"
+   ],
+   [
+    "grape purple",
+    "#5e2a5a"
+   ],
+   [
+    "cork tan",
+    "#c9a273"
+   ]
+  ],
+  "kit": "a pair of iron pruning shears and a deep wicker grape basket",
+  "variant": "pruning shears",
+  "work": "Nature: prunes and tends the farm's vines and picks the grapes"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-5",
+  "name": "Dragonkin maize-terrace harrower",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A calm, enduring dragonkin who pulls the harrow herself across the steep maize terraces.",
+  "personality": "calm, enduring, disciplined, modest",
+  "expression": "a level, steady gaze with a relaxed, closed mouth",
+  "face": "bronze-brown skin with a line of small teal scales at each temple; a strong adult face with broad cheekbones, a high-bridged nose, a firm jaw and straight black brows; golden eyes with slit pupils; black hair pulled into a tight high tail that falls between the shoulder blades; long dark horns swept straight back",
+  "body": "athletic",
+  "bodyText": "tall with toned, powerful muscle, broad firm shoulders, a defined back and strong thighs; bronze-brown skin, teal scales over the tops of the shoulders; a long, muscular teal scaled tail",
+  "mark": "",
+  "heightCm": 183,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-backed sleeveless tunic",
+  "clothes": "a maize-yellow sleeveless field tunic with a high straight neckline, hip length, its back open from the nape to the waist, bare arms, a thick raw linen rope belt, loose slate teal trousers gathered at the ankle, raw linen wrist wraps and flat hide sandals",
+  "palette": [
+   [
+    "maize yellow",
+    "#e8c14a"
+   ],
+   [
+    "slate teal",
+    "#3f6670"
+   ],
+   [
+    "raw linen",
+    "#d9ccb4"
+   ]
+  ],
+  "kit": "a wooden hand harrow with iron teeth and a broad hide shoulder strap",
+  "variant": "hand harrow",
+  "work": "Nature: harrows the soil by hand, then sows and harvests the farm's maize"
+ }
+]

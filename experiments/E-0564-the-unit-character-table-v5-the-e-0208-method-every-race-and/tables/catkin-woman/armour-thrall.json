@@ -1,0 +1,247 @@
+[
+ {
+  "id": "thrall-ranged-2",
+  "name": "Catkin bounty-tracker thrall",
+  "twist": "A cold catkin former bounty tracker who studies each opponent patiently before she takes her shot.",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "lamellar with one armoured arm",
+   "clothes": "a scratched dark blue lamellar chest guard laced close at the sides with frayed cord, a worn steel shoulder plate and arm guard on the left arm only, the right arm bare, a narrow frost-grey surcoat skirt split to mid-thigh at both sides, scuffed dark blue knee boots",
+   "palette": [
+    [
+     "dark blue",
+     "#35435f"
+    ],
+    [
+     "worn steel",
+     "#8e949a"
+    ],
+    [
+     "frost grey",
+     "#c6cbcd"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "none"
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "lamellar with one armoured arm",
+   "clothes": "a scratched dark blue lamellar chest guard laced close at the sides with frayed cord, a worn steel shoulder plate and arm guard on the left arm only, the right arm bare, a narrow frost-grey surcoat skirt split to mid-thigh at both sides, scuffed dark blue knee boots",
+   "palette": [
+    [
+     "dark blue",
+     "#35435f"
+    ],
+    [
+     "worn steel",
+     "#8e949a"
+    ],
+    [
+     "frost grey",
+     "#c6cbcd"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "none"
+  }
+ },
+ {
+  "id": "thrall-spirit-1",
+  "name": "Catkin shrine-guardian thrall",
+  "twist": "A steadfast catkin shrine guardian who shields her new household because her temple commanded it.",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "scale vest with one shoulder guard",
+   "clothes": "a battered sleeveless vest of old-white and faded-jade scales, fitted and belted at the waist, one tarnished-brass shoulder guard shaped as a lion's face, a faded jade battle skirt split to mid-thigh over close white breeches, scuffed brass shin guards and cloth shoes; her arms are bare",
+   "palette": [
+    [
+     "faded jade",
+     "#5f8f78"
+    ],
+    [
+     "old white",
+     "#d9d4c6"
+    ],
+    [
+     "tarnished brass",
+     "#a0874c"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "none"
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "scale vest with one shoulder guard",
+   "clothes": "a battered sleeveless vest of old-white and faded-jade scales, fitted and belted at the waist, one tarnished-brass shoulder guard shaped as a lion's face, a faded jade battle skirt split to mid-thigh over close white breeches, scuffed brass shin guards and cloth shoes; her arms are bare",
+   "palette": [
+    [
+     "faded jade",
+     "#5f8f78"
+    ],
+    [
+     "old white",
+     "#d9d4c6"
+    ],
+    [
+     "tarnished brass",
+     "#a0874c"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "none"
+  }
+ },
+ {
+  "id": "thrall-melee-2",
+  "name": "Catkin net-fighter thrall",
+  "twist": "A composed catkin net fighter who gently teases her opponents and catches them with one throw.",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "half-plate over a wrapped skirt",
+   "clothes": "a weathered sea-bronze half-cuirass with scuffed wave edging over a net-tan cloth underbodice, one layered sea-bronze shoulder guard, the other shoulder and arm bare, a faded blue wrapped skirt to the calf, patched at the hem and split to mid-thigh, worn tan hide sandals",
+   "palette": [
+    [
+     "sea bronze",
+     "#7f8058"
+    ],
+    [
+     "faded blue",
+     "#6487a0"
+    ],
+    [
+     "net tan",
+     "#bca47b"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A thin plain cord is tied round her left ankle."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate: a fallen sea-knight's battered wave-edged plate",
+   "clothes": "a fallen sea-knight's full plate in weathered sea-bronze steel, dented and salt-stained, every plate edge rolled like a breaking wave: a closed breastplate shaped to her full bust and buckled at both sides, rippled belly bands down to the hip, one large rounded shoulder plate with the other gone and that shoulder bare, plated arms and gauntlets, short hip plates over a frayed faded-blue cloth skirt to the upper thigh, plated thighs and knees over net-tan padded hose, a full shin guard and steel shoe on the right leg, the left shin guard and shoe gone, leaving a bare calf and ankle above a worn tan hide sandal",
+   "palette": [
+    [
+     "sea bronze",
+     "#7f8058"
+    ],
+    [
+     "faded blue",
+     "#6487a0"
+    ],
+    [
+     "net tan",
+     "#bca47b"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A thin plain cord is tied round her left ankle."
+  }
+ },
+ {
+  "id": "thrall-animal-handling-2",
+  "name": "Catkin kennel-mistress thrall",
+  "twist": "A hushed, unreadable catkin hound keeper who quiets the kennel with a look and explains nothing.",
+  "job": "Animal Handling (top skill of a thrall)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skintight",
+   "clothingSubtype": "laced hide jerkin and breeches",
+   "clothes": "a scuffed sleeveless slate hide huntsman's jerkin laced tight down the front, its deep hood pushed back off the head, over tight faded-moss hide breeches laced up the outer seams, and worn knee boots with tarnished copper buckles; bare arms show",
+   "palette": [
+    [
+     "worn slate",
+     "#5e6670"
+    ],
+    [
+     "faded moss",
+     "#6b7352"
+    ],
+    [
+     "tarnished copper",
+     "#9c6a45"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "Rough dark iron cuffs on both wrists, joined by a short chain, and a hinged iron collar with a small front ring."
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "studded leather: houndmaster's bite-proof armour banded with hound-collar straps",
+   "clothes": "a sleeveless houndmaster's cuirass of thick worn-slate leather, scored with old tooth marks, five broad straps like hound collars buckled round the chest and belly and each set with one row of domed tarnished-copper studs, a few missing, shaped to her bust and waist and shut down the front, with a low round neckline, a deep faded-moss hood lying back on the shoulders and two studded leather guards over the hips; tight faded-moss hide breeches laced up the outer seams and worn slate knee boots with tarnished copper buckles; bare arms show",
+   "palette": [
+    [
+     "worn slate",
+     "#5e6670"
+    ],
+    [
+     "faded moss",
+     "#6b7352"
+    ],
+    [
+     "tarnished copper",
+     "#9c6a45"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "Rough dark iron cuffs on both wrists, joined by a short chain, and a hinged iron collar with a small front ring."
+  }
+ },
+ {
+  "id": "thrall-survival-5",
+  "name": "Catkin swamp-trapper thrall",
+  "twist": "A booming catkin swamp trapper who calls every eel a dread serpent and herself its destined slayer.",
+  "job": "Survival (top skill of a thrall)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "revealing",
+   "clothingSubtype": "long coat open over a low-necked bodice",
+   "clothes": "a faded bog-violet hunter's coat to the calf, with a ragged hem, wide turned-back cuffs and dull-bronze buttons, hanging open over a swamp-green laced bodice with a low neckline that shows cleavage; patched swamp-green short breeches with bare thighs; high, water-stained dark boots",
+   "palette": [
+    [
+     "bog violet",
+     "#5c4b6d"
+    ],
+    [
+     "swamp green",
+     "#5b6b45"
+    ],
+    [
+     "dull bronze",
+     "#9a7a48"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A plain, rough iron cuff is locked round each ankle over her boots, with no chain between them."
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "boiled-leather cuirass: serpent-slayer's embossed marsh armour",
+   "clothes": "a hard, water-stained bog-violet boiled-leather cuirass embossed with one great swamp-green serpent coiling round the belly and up over the chest, its paint half worn away, moulded to her full bust and waist with a small cleavage opening at the neck and shut down both sides with dull-bronze buckles, one ridged leather shoulder guard, the other torn off and leaving the shoulder bare, cracked violet forearm guards, a short skirt of pointed leather strips with two missing over patched swamp-green short breeches, bare thighs, and high, water-stained dark boots",
+   "palette": [
+    [
+     "bog violet",
+     "#5c4b6d"
+    ],
+    [
+     "swamp green",
+     "#5b6b45"
+    ],
+    [
+     "dull bronze",
+     "#9a7a48"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A plain, rough iron cuff is locked round each ankle over her boots, with no chain between them."
+  }
+ }
+]

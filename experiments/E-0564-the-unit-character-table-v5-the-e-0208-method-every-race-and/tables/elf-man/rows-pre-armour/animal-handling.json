@@ -1,0 +1,187 @@
+[
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-1",
+  "name": "Elf owl-and-crane keeper",
+  "archetypeFamily": "ancient sage",
+  "twist": "An ageless, patient elf who tends old owls and cranes and speaks to them softly.",
+  "personality": "patient, wise, gentle, unhurried",
+  "expression": "a soft, knowing half-smile, eyes calm",
+  "face": "an ageless, fine-boned adult elf face with warm brown skin, long pointed ears, high cheekbones, a long straight nose and a clean-shaven narrow jaw; pale amber eyes under straight dark brows; black hair streaked with grey, parted in the middle into two long plaits that reach the waist",
+  "body": "slender",
+  "bodyText": "tall and willowy, long limbs, narrow waist, light muscle, smooth warm brown skin, long elegant hands",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long keeper's coat",
+  "clothes": "a loose knee-length feather-grey felted wool coat with a soft stand collar and horn toggles, a cream neckcloth folded at the throat, loose dusk-purple wool trousers gathered into soft grey ankle boots, one thick cream leather perching glove reaching the elbow; only the face and one hand show",
+  "palette": [
+   [
+    "feather grey",
+    "#a6a49f"
+   ],
+   [
+    "cream",
+    "#f4ecd9"
+   ],
+   [
+    "dusk purple",
+    "#5d4a78"
+   ]
+  ],
+  "kit": "a round leather feeding pouch on a shoulder strap and a thick leather perching glove",
+  "variant": "perching glove",
+  "work": "Animal Handling: feeds and tends the old owls and cranes at the zoo"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-2",
+  "name": "Elf pig keeper",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A deadpan elf pig keeper who finds people tiresome and his herd mostly reasonable.",
+  "personality": "deadpan, dry, blunt, steady",
+  "expression": "a flat, bored stare with one brow slightly raised",
+  "face": "a ruggedly handsome adult elf face with fair skin, long pointed ears, a strong square jaw under brown stubble, a slightly crooked nose and heavy lids; bored hazel eyes; dull brown hair, thick and unkempt, falling to the neck with strands across the forehead",
+  "body": "hunk",
+  "bodyText": "broad shoulders, full firm chest, defined abs, thick working forearms, fair skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bib overalls on bare skin, one strap loose",
+  "clothes": "loose mud-brown canvas farm overalls worn on bare skin, the bib sagging low on one side with one dull-lime shoulder strap hanging loose, baring half the chest, the flanks, back and arms, a faded-pink patch on one knee, a faded-pink neckerchief knotted at the throat, legs splashed with mud and stuffed into heavy brown farm boots",
+  "palette": [
+   [
+    "faded pink",
+    "#cda09b"
+   ],
+   [
+    "mud",
+    "#5d4a38"
+   ],
+   [
+    "dull lime",
+    "#a9b35c"
+   ]
+  ],
+  "kit": "a plain hazelwood herding stick and a wooden feed bucket full of turnips and apples",
+  "variant": "herding stick, bucket",
+  "work": "Animal Handling: feeds, herds and mucks out the pigs at the farm"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-3",
+  "name": "Elf hound runner",
+  "archetypeFamily": "genki",
+  "twist": "A quick, laughing elf who exercises the racing hounds and outruns most of the pack.",
+  "personality": "energetic, cheerful, playful, competitive",
+  "expression": "a wide, bright, open-mouthed grin",
+  "face": "a lively adult elf face with rich brown skin, long pointed ears with small gold hoops, sharp cheekbones, a lean jaw, a broad smile and clean-shaven cheeks; lively bright blue eyes; white-blond hair in a short spiky crop, with white-blond brows",
+  "body": "lean",
+  "bodyText": "a runner's lean build, flat cut abs, narrow hips, long strong thighs and calves, rich brown skin",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped open vest with shorts",
+  "clothes": "a short sea-mint linen runner's vest with navy edging, open over a bare chest and ending above the ribs, short hot-coral cloth shorts laced up both sides with navy cord, a narrow navy belt, light navy lace-up leather shoes; the chest, midriff, arms and legs are bare",
+  "palette": [
+   [
+    "hot coral",
+    "#ff6f61"
+   ],
+   [
+    "sea mint",
+    "#8fe3cf"
+   ],
+   [
+    "navy",
+    "#26386b"
+   ]
+  ],
+  "kit": "a bundle of braided leather hound leashes and a small curved hunting horn on a cord",
+  "variant": "leashes and horn",
+  "work": "Animal Handling: exercises, feeds and brushes the racing hounds at the kennels"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-4",
+  "name": "Elf stallion groom",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A devoted elf groom who sleeps beside his lord's white stallions and knows their every mood.",
+  "personality": "devoted, diligent, discreet, protective",
+  "expression": "a composed, attentive look with a faint warm smile",
+  "face": "a clean-cut, handsome adult elf face with fair skin, long pointed ears, a smooth firm jaw, a straight nose and a small cleft in the chin; loyal dark blue eyes under level brows; pale blond hair brushed back smoothly into a tidy low tail",
+  "body": "hunk",
+  "bodyText": "an upright rider's build, broad shoulders, firm chest, trim waist, powerful thighs, clear fair skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted stable livery",
+  "clothes": "a waist-length oxblood wool livery jacket cut close over the chest and arms, a double row of silver buttons, a short stand collar with white piping, close-fitting stable-white riding breeches, a harness-tan leather belt and matching tan gloves, polished knee-high tan riding boots; covered to the throat, the build showing through the fit",
+  "palette": [
+   [
+    "oxblood",
+    "#6a1b22"
+   ],
+   [
+    "stable white",
+    "#f1eee6"
+   ],
+   [
+    "harness tan",
+    "#b07a45"
+   ]
+  ],
+  "kit": "an oval bristle grooming brush and a silver-studded tan leather bridle",
+  "variant": "brush, silver bridle",
+  "work": "Animal Handling: grooms, feeds and beds down the white stallions at the stables"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-5",
+  "name": "Elf yak herder",
+  "archetypeFamily": "gentle giant",
+  "twist": "A shy, broad elf who raises woolly mountain yaks and calms them with his deep voice.",
+  "personality": "shy, gentle, patient, dependable",
+  "expression": "a bashful, warm smile with rosy cheeks",
+  "face": "a broad, kind adult elf face with tanned skin and wind-rosy cheeks, long pointed ears, a wide strong nose, thick brows and soft laugh lines; kind dark eyes; long thick black hair loose over the back and a full, dense black beard",
+  "body": "bear",
+  "bodyText": "a huge, heavy-set build, massive shoulders, thick arms, a deep chest over a solid round belly, sturdy legs, tanned skin",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "belted felt jacket, snug trousers",
+  "clothes": "a thick russet felted wool jacket wrapped across the front and stretched over the chest and belly, a wide yak-brown leather belt pulled tight, shaggy yak-brown wool cuffs and collar, glacier-blue braided trim along the edges, snug yak-brown wool trousers, stout felt boots with blue lacing; covered to the neck, the great build clear beneath",
+  "palette": [
+   [
+    "russet",
+    "#a4512c"
+   ],
+   [
+    "yak brown",
+    "#4a352a"
+   ],
+   [
+    "glacier blue",
+    "#a7cfdd"
+   ]
+  ],
+  "kit": "a wide long-toothed wooden yak comb and a bulging sack of combed wool",
+  "variant": "yak comb, wool sack",
+  "work": "Animal Handling: combs, milks and feeds the woolly yaks at the farm"
+ }
+]

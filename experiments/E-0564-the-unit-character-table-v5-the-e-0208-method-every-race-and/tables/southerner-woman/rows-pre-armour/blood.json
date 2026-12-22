@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-1",
+  "name": "Tribal crimson-gauntlet smith",
+  "archetypeFamily": "tough survivor",
+  "twist": "A tough Tribal fighter who hardens crimson light into gauntlets and refuses to fall.",
+  "personality": "tough, stubborn, blunt, steady",
+  "expression": "a level, unbothered stare with a half-smile",
+  "face": "A Tribal face with deep warm brown skin, a broad soft nose, strong high cheekbones and a firm square jaw; amber eyes under straight dark brows; long black locs tied back and wound into a heavy crown at the nape",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders and strong thighs; deep brown arms and bare shoulders",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth",
+  "clothes": "rust-red cloth wrapped tight from bust to hips into a laced bodice, bare shoulders and arms, fitted teal cloth bindings wound down both legs to the ankle, pale lilac cord belt, bare feet",
+  "palette": [
+   [
+    "rust red",
+    "#a83a2a"
+   ],
+   [
+    "teal",
+    "#2a7a7a"
+   ],
+   [
+    "pale lilac",
+    "#d8c8e8"
+   ]
+  ],
+  "kit": "crimson light hardened into heavy, rough forge-iron-shaped gauntlets up to the elbow",
+  "variant": "forged light gauntlets",
+  "work": "smithing: hammering hoops and nails at the forge",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-2",
+  "name": "Indian blood-light officer",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool Indian blood mage who draws crimson needles of light from her open palm and wastes no words.",
+  "personality": "cool, precise, reserved, quietly loyal",
+  "expression": "a level, unreadable gaze, lips closed",
+  "face": "an Indian face, deep warm brown skin, a strong aquiline nose, heavy-lidded dark amber eyes under thick straight brows, a full lower lip, a small mole under the left eye, long straight black hair in a low braid laid over one shoulder",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; warm brown hands and throat",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted officer coat, infantry",
+  "clothes": "slate-navy achkan officer coat fitted close to the waist and flaring to the knee, high standing collar, rows of champagne frogging across the chest, a garnet silk sash wound tight at the waist, slim slate-navy trousers, black knee boots with champagne stitching",
+  "palette": [
+   [
+    "slate navy",
+    "#253046"
+   ],
+   [
+    "garnet",
+    "#8e1b2f"
+   ],
+   [
+    "champagne",
+    "#e7d3a1"
+   ]
+  ],
+  "kit": "a fan of thin crimson light needles hovering over one open palm",
+  "variant": "light needles",
+  "work": "Lore: keeps the company's records and archive as its scribe",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-3",
+  "name": "Mediterranean opera singer",
+  "archetypeFamily": "idol / diva",
+  "twist": "A glamorous Mediterranean opera singer who weaves crimson light into her songs and dazzles friend and foe alike.",
+  "personality": "glamorous, proud, passionate, generous",
+  "expression": "a radiant stage smile, chin lifted",
+  "face": "a Mediterranean face, warm olive skin, a strong straight Roman nose, full painted lips, heavy dark lashes over hazel-green eyes, high defined cheekbones, glossy black waves falling to the waist swept over one shoulder",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs; olive shoulders, waist and long legs",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "gown with side cutouts and thigh slit",
+  "clothes": "black-cherry velvet gown with a boned bodice and sweetheart neckline edged in rose-quartz satin, cutouts baring both sides of the waist, a long skirt slit to mid-thigh, sheer smoke-grey sleeves to the wrist, antique-silver drop earrings and a silver collar necklace, silver heeled slippers",
+  "palette": [
+   [
+    "black cherry",
+    "#3f0d1c"
+   ],
+   [
+    "rose quartz",
+    "#e8b4b8"
+   ],
+   [
+    "antique silver",
+    "#a7a9ac"
+   ]
+  ],
+  "kit": "ribbons of crimson light rising from both open palms",
+  "variant": "light ribbons",
+  "work": "Artistry: sings arias for the company in the tavern hall",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-4",
+  "name": "Desert red-light field healer",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grim Desert healer who lends her strength to the wounded through red light.",
+  "personality": "grave, quiet, tireless, kind underneath",
+  "expression": "tired, steady eyes and a closed mouth",
+  "face": "A Desert face with warm brown skin, deep-set dark eyes with faint shadows under them, a long straight nose and hollowed high cheekbones; long black hair in a single tight braid down her back",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle; warm brown hands and throat",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "healer's robe",
+  "clothes": "long charcoal healer's coat-robe buttoned high to the throat, sleeves rolled to the forearm, dusty-rose sash wrapped twice at the waist, pale sky-blue headcloth tied loose over the braid",
+  "palette": [
+   [
+    "dusty rose",
+    "#c08a8a"
+   ],
+   [
+    "charcoal",
+    "#33333a"
+   ],
+   [
+    "pale sky",
+    "#c4dcef"
+   ]
+  ],
+  "kit": "steady red light rising from one open palm, a brass water bowl at her belt",
+  "variant": "strength-sharing palm light",
+  "work": "doctor: tending the wounded in the infirmary",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern"
+ }
+]

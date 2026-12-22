@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-1",
+  "name": "Japanese quarry-worker thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A hardy Japanese quarry worker who welcomes the heaviest stone and goes home quietly satisfied.",
+  "personality": "stoic, hardy, hard-working, quietly content",
+  "expression": "a level, steady look with a small satisfied smile",
+  "face": "a Japanese face with tanned skin, a strong adult jaw, a straight nose, single-lidded dark grey eyes under straight thick brows, dark brown hair in a high warrior's tail with a few short strands loose at the temples",
+  "body": "athletic",
+  "bodyText": "tall and toned, tanned skin, firm shoulders, strong arms, a defined flat stomach and powerful thighs, a light dusting of pale stone powder",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a heavy stone-dust sackcloth miner's apron, its broad, double-thick bib covering the chest and tied at the neck and waist with dry-clay cords, the whole back and both sides bare, its front ending in a ragged edge at the hip; below it a ragged granite-grey loincloth-skirt of overlapping torn panels to mid-thigh over close granite shorts; bare arms and legs, rough dry-clay hide shoes",
+  "palette": [
+   [
+    "stone dust",
+    "#c5beb0"
+   ],
+   [
+    "granite",
+    "#77767a"
+   ],
+   [
+    "dry clay",
+    "#9c775a"
+   ]
+  ],
+  "kit": "a long-handled stone-breaking sledgehammer with a blunt iron head",
+  "variant": "stone sledgehammer",
+  "work": "Mining: breaking and cutting stone blocks at the quarry",
+  "heritage": "japanese",
+  "skin": "tanned",
+  "dress": "eastern",
+  "disposition": "Masochistic",
+  "before": "A quarry worker who cut castle foundation stones",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "middle",
+  "restraint": "Heavy rough iron manacles on both wrists joined by a dark iron chain, and a plain iron cuff round each ankle.",
+  "jobPiece": "a stone-breaking sledgehammer",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-2",
+  "name": "Korean gold-panner thrall",
+  "archetypeFamily": "tomboy",
+  "twist": "An easy-going Korean gold panner who splashes through the cold streams and whistles with the crew.",
+  "personality": "easy-going, cheerful, sporty, friendly",
+  "expression": "a wide, relaxed grin with bright eyes",
+  "face": "a Korean face with sun-tanned skin, high soft cheekbones, a slim adult jaw, a small straight nose, green-brown eyes with a friendly crinkle, light brown tousled ear-length hair pushed back off the forehead",
+  "body": "slender",
+  "bodyText": "lean and long-limbed, sun-tanned skin, a narrow waist, light muscle in the arms and stomach, long toned calves",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose, knee-length tunic-dress of muddy-ochre sacking with one wide sleeve to the elbow and the other shoulder bare, torn open down the bare side from underarm to hem and loosely laced across with faded stream-blue cord, a pebble-grey breast band showing in the gap; a low pebble-grey cloth belt, short faded stream-blue breeches beneath, the hem water-stained and ragged, bare calves and feet",
+  "palette": [
+   [
+    "muddy ochre",
+    "#a98a4f"
+   ],
+   [
+    "faded stream blue",
+    "#6f86a0"
+   ],
+   [
+    "pebble grey",
+    "#9b978c"
+   ]
+  ],
+  "kit": "a wide, shallow wooden panning dish with wet gravel and a few gold flecks",
+  "variant": "gold-panning dish",
+  "work": "Mining: washing river gravel for gold and small gems",
+  "heritage": "korean",
+  "skin": "tanned",
+  "dress": "eastern",
+  "disposition": "Cheerful survivor",
+  "before": "A gold panner who worked the mountain streams",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A thin rough-hide collar tied at the nape with cord, its front smooth and plain all the way round.",
+  "jobPiece": "a wide panning dish",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-3",
+  "name": "Chinese gem-heiress thrall",
+  "archetypeFamily": "brat",
+  "twist": "A spoiled Chinese gem merchant's heiress who smiles until somebody else pushes her ore cart.",
+  "personality": "spoiled, charming, smug, sharp-tongued, confident",
+  "expression": "a sweet, smug smile with one brow raised",
+  "face": "a Chinese face with fair skin, an elegant adult oval shape, high cheekbones, a fine nose, full lips, sharp upswept violet-pink eyes with long lashes, rose-brown hair in two long ringleted tails held by plain iron rings, a smudge of coal on one cheek",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, fair smooth skin, a full bust, a clear waist, round hips and soft shapely thighs",
+  "mark": "",
+  "heightCm": 160,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "qipao with a cleavage cutout",
+  "clothes": "a fitted dusty turquoise silk qipao with faded gold piping and knot buttons, a high collar over a keyhole cutout showing cleavage, short cap sleeves, the skirt torn short at mid-thigh over coal-grey shorts, scuffed at the hem and smudged with coal, worn flat cloth shoes",
+  "palette": [
+   [
+    "dusty turquoise",
+    "#5d9a9b"
+   ],
+   [
+    "coal smudge",
+    "#46444a"
+   ],
+   [
+    "faded gold",
+    "#b99b55"
+   ]
+  ],
+  "kit": "a small cloth sack of raw, uncut gems",
+  "variant": "raw gem sack",
+  "work": "Mining: sorting and grading raw gems from the ore carts",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Charmer",
+  "before": "A gem merchant's heiress who graded the finest stones",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A narrow rough iron cuff on each wrist, the two not joined, with no chain.",
+  "jobPiece": "a small sack of raw gems",
+  "keepsake": "a single turquoise ring"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-4",
+  "name": "Japanese smuggler thrall",
+  "archetypeFamily": "penitent",
+  "twist": "A remorseful Japanese smuggler who digs copper without rest to repay the harm she did.",
+  "personality": "remorseful, quiet, dutiful, humble",
+  "expression": "lowered, sad eyes and a closed, gentle mouth",
+  "face": "a Japanese face with pale skin, a long, refined adult shape, hollowed cheekbones, a slender nose, sad dark eyes with heavy lids and a small mole under the left one, faded lavender-grey hair, long and straight, tied low at the nape with strands falling beside the face",
+  "body": "slender",
+  "bodyText": "tall and willowy, pale skin, a long neck, narrow waist and slim wiry arms",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long sackcloth robe stained verdigris grey with copper, crossed high at the neck, with wide patched sleeves, its skirts hitched up at a dark umber cloth belt over loose sackcloth trousers bound at the shins, straw sandals, only the neck, hands and feet bare",
+  "palette": [
+   [
+    "verdigris grey",
+    "#768c82"
+   ],
+   [
+    "sackcloth",
+    "#b09b78"
+   ],
+   [
+    "dark umber",
+    "#4c3f36"
+   ]
+  ],
+  "kit": "a small iron miner's oil lamp with a wire handle",
+  "variant": "miner's oil lamp",
+  "work": "Mining: digging copper ore from the deep seams",
+  "heritage": "japanese",
+  "skin": "pale",
+  "dress": "eastern",
+  "disposition": "Resigned",
+  "before": "A smuggler who ran stolen copper by night",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron collar with a short broken-off length of chain hanging from its front, and rope tied round both wrists with a little slack between them.",
+  "jobPiece": "a small miner's lamp",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-5",
+  "name": "Chinese coal-miner thrall",
+  "archetypeFamily": "born leader",
+  "twist": "A brave Chinese coal miner who led a strike and still stands up for every worker.",
+  "personality": "brave, defiant, protective, commanding, warm to her own",
+  "expression": "a fierce, angry glare with a set jaw",
+  "face": "a Chinese face with light tan skin, a broad, handsome adult shape, strong cheekbones, a firm chin, bold dark brows, blazing gold-brown eyes, black hair in a thick windswept mane to the shoulder blades, a streak of coal dust across one cheekbone",
+  "body": "curvy",
+  "bodyText": "a strong hourglass figure, light tan skin, a full bust, a firm waist, round hips, solid thighs and bare, toned arms smudged with coal",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "canvas corset-vest with a narrow hide skirt",
+  "clothes": "a tight sleeveless corset-vest of coal-black canvas, hooked up the front with blunt iron clasps and rubbed grey at the seams, over a clinging sleeveless undershirt of faded scarlet cotton with a low round neck; a narrow worn-tan hide skirt fitted to the knee with a short back slit, thick coal-black stockings with tan patches, heavy scuffed work boots; arms and shoulders bare",
+  "palette": [
+   [
+    "coal black",
+    "#33343a"
+   ],
+   [
+    "worn tan hide",
+    "#94714d"
+   ],
+   [
+    "faded scarlet",
+    "#a5443a"
+   ]
+  ],
+  "kit": "a sturdy coal pick with a worn wooden handle",
+  "variant": "coal pick",
+  "work": "Mining: cutting coal at the mine face",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Defiant",
+  "before": "A coal miner who led a strike",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "One dark iron chain runs tight over the right shoulder, across the chest and under the left arm to close at the back, with a riveted iron collar, its front smooth and plain all the way round, and a heavy iron cuff on each wrist, the two not joined.",
+  "jobPiece": "a coal pick",
+  "keepsake": "a faded scarlet strike armband"
+ }
+]

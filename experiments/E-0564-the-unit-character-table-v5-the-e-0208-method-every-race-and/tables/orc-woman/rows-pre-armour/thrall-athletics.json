@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-1",
+  "name": "Orc fairground water-carrier thrall",
+  "archetypeFamily": "genki",
+  "twist": "A bright, tireless orc fairground water carrier who hurries through the yard and encourages everyone.",
+  "personality": "cheerful, energetic, generous, encouraging",
+  "expression": "a wide, open grin with bright eyes",
+  "face": "a lively adult orc face with bright jade skin, a rounded jaw, full cheeks with deep dimples, a short broad nose, small neat white tusks, large golden eyes under thick coral brows, pointed ears, and coral-orange hair in a high bouncing tail with loose wisps at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm carrier's shoulders and strong calves, bright jade skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "a crop top with short culottes",
+  "clothes": "a faded turquoise halter waistcoat cropped above the midriff, fastened with mismatched buttons and frayed at the hem, short flared culottes in faded turquoise and chalk stripes with a patched seat, chalk cloth wraps round the ankles and flat worn rope sandals; shoulders, midriff and legs bare",
+  "palette": [
+   [
+    "faded turquoise",
+    "#5f9c9a"
+   ],
+   [
+    "chalk",
+    "#ddd6c4"
+   ],
+   [
+    "coral",
+    "#c9745f"
+   ]
+  ],
+  "kit": "a full wooden water bucket with a rope handle",
+  "variant": "water bucket",
+  "work": "Athletics: hauling water for the Work Yard",
+  "disposition": "Cheerful survivor",
+  "before": "A water carrier at a travelling fair",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A plain rough iron cuff sits on each wrist, the two cuffs separate with no chain between them.",
+  "jobPiece": "a full wooden water bucket",
+  "keepsake": "a coral bead anklet"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-2",
+  "name": "Orc canal-digger thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A quiet orc canal digger who welcomes the heaviest loads and ends each day satisfied.",
+  "personality": "quiet, hardy, steadfast, content",
+  "expression": "a calm, level gaze with a faint satisfied smile",
+  "face": "a strong, handsome adult orc face with dark pine skin, high wide cheekbones, a square jaw, a straight flat-bridged nose, medium smooth ivory tusks, deep-set dark brown eyes under straight heavy brows, pointed ears, and black hair in tight braids wound close round the crown",
+  "body": "athletic",
+  "bodyText": "a tall, toned build with broad firm shoulders, defined arms, a hard flat stomach and powerful thighs, dark pine skin with a sheen of sweat",
+  "mark": "",
+  "heightCm": 186,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a flat mud-grey sackcloth breast band wound firmly and tucked at the side, umber canvas shorts with split outer seams and a plain cord waist, bone-coloured cloth strips bound round both knees, bare feet; shoulders, stomach and thighs bare",
+  "palette": [
+   [
+    "mud grey",
+    "#857b6d"
+   ],
+   [
+    "umber",
+    "#56422f"
+   ],
+   [
+    "bone",
+    "#cfc3aa"
+   ]
+  ],
+  "kit": "a thick split oak log",
+  "variant": "split oak log",
+  "work": "Athletics: splitting and stacking logs in the Work Yard",
+  "disposition": "Masochistic",
+  "before": "A canal digger on the great river works",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "Thick rough iron bracers cover both forearms and are joined by a heavy chain that hangs across her bare stomach, with a hinged iron collar round her neck, its front smooth and plain, and an iron fetter on each ankle linked by a short chain.",
+  "jobPiece": "a thick split oak log",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-3",
+  "name": "Orc woodcutter thrall",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned orc woodcutter who splits logs steadily and teaches younger thralls to swing safely.",
+  "personality": "patient, steady, dry-humoured, protective",
+  "expression": "a calm, level look with a faint knowing smile",
+  "face": "a handsome, mature adult orc face with weathered grey-green skin, a strong square jaw, high flat cheekbones, fine lines at the corners of the eyes, a broad straight nose, medium ivory tusks with chipped tips, pointed ears, steady grey eyes under thick straight iron-grey brows, three pale healed claw marks raking down across her left cheek, and thick iron-grey hair pulled back hard into one tight braid that hangs down her back",
+  "body": "athletic",
+  "bodyText": "a toned, sporty build with broad firm shoulders, strong corded forearms, a hard flat stomach and powerful thighs, weathered grey-green skin",
+  "mark": "face scar: three pale claw marks across her left cheek",
+  "heightCm": 181,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "a sleeveless jerkin open at the sides",
+  "clothes": "a faded juniper-green forester's wool jerkin, sleeveless and hip-length, its sides left open and loosely cross-laced with buckskin thongs over a wound buckskin linen chest band, patched at one shoulder, long oak-brown breeches tucked into scuffed buckskin boots, a plain broad belt with nothing hanging from it; arms, shoulders and both sides of her waist bare",
+  "palette": [
+   [
+    "faded juniper",
+    "#58705e"
+   ],
+   [
+    "worn buckskin",
+    "#a98b63"
+   ],
+   [
+    "oak brown",
+    "#7a5636"
+   ]
+  ],
+  "kit": "a long-handled splitting axe with a heavy wedge head",
+  "variant": "splitting axe",
+  "work": "Athletics: splitting and stacking firewood in the Work Yard",
+  "disposition": "Enduring",
+  "before": "A woodcutter who ran a forest logging camp",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a long-handled splitting axe",
+  "keepsake": "a carved oak acorn on a cord"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-4",
+  "name": "Orc lighthouse-stoker thrall",
+  "archetypeFamily": "tsundere",
+  "twist": "A prickly orc lighthouse stoker who scolds everyone and carries the weaker thralls' share too.",
+  "personality": "prickly, proud, stubborn, secretly kind",
+  "expression": "an angry sidelong glare with a faint blush",
+  "face": "a sharp adult orc face with moss-green skin, a narrow chin, lean cheeks with a smudge of coal dust, a slim pointed nose, slender upright tusks, narrow teal eyes under slanted crimson brows, pointed ears, and crimson hair in a choppy chin-length cut with an uneven fringe",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and lean wiry arms, moss-green skin with light coal smudges on the forearms",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug sleeveless coal-dark vest with a ragged turned-up collar, closed down the front by a row of faded red cloth knots, slim ash-grey trousers rolled to mid-calf with a faded red patch on one knee, a narrow cord belt and flat worn cloth shoes; arms and calves bare",
+  "palette": [
+   [
+    "coal",
+    "#3f3d40"
+   ],
+   [
+    "faded red",
+    "#93483d"
+   ],
+   [
+    "ash",
+    "#a29c93"
+   ]
+  ],
+  "kit": "a bulging sackcloth sack of coal",
+  "variant": "coal sack",
+  "work": "Athletics: hauling sacks of coal to the Work Yard's fuel store",
+  "disposition": "Defiant",
+  "before": "A stoker who kept a lighthouse fire burning",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron cuff sits on each ankle, the two joined by a short chain, and a broad flat iron collar circles her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a sack of coal",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-5",
+  "name": "Orc mill-hand thrall",
+  "archetypeFamily": "joker",
+  "twist": "An unshakable, joking orc mill hand who meets every heavy load with a calm, dry remark.",
+  "personality": "calm, witty, easy-going, dependable",
+  "expression": "a dry, lopsided half-smile with relaxed eyelids",
+  "face": "a friendly adult orc face with sage skin and dark freckles over the nose and cheeks, an oval outline, a long gently bent nose, a wide mouth with short blunt tusks, calm, amused blue eyes under soft sandy brows, pointed ears, and sandy hair in a frizzy loose bun with curls escaping at the neck",
+  "body": "curvy",
+  "bodyText": "a full hourglass figure with a full bust, a clear waist, round hips and sturdy forearms, sage skin with dark freckles over the shoulders and arms",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose knee-length flour-white sack tunic with a round neck and elbow sleeves, patched in mustard cloth, rope braces over both shoulders holding up wide faded blue trousers with large mismatched patches, and plain wooden clogs; only the forearms bare",
+  "palette": [
+   [
+    "flour white",
+    "#d9d0ba"
+   ],
+   [
+    "mustard",
+    "#b08d3f"
+   ],
+   [
+    "faded blue",
+    "#62758c"
+   ]
+  ],
+  "kit": "a long two-handed saw with a wooden grip at each end",
+  "variant": "two-handed saw",
+  "work": "Athletics: sawing logs into planks and firewood in the Work Yard",
+  "disposition": "Unruffled",
+  "before": "A mill hand who hauled grain and flour",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A rope belt is tied round her waist over the tunic, with a small blank wooden tag hanging at one side.",
+  "jobPiece": "a two-handed saw",
+  "keepsake": ""
+ }
+]

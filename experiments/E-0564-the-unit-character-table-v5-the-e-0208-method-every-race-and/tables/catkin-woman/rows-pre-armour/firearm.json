@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-1",
+  "name": "Catkin parade-musket showstopper",
+  "archetypeFamily": "idol / diva",
+  "twist": "A showy catkin who spins her gilded musket on stage and takes three bows per shot.",
+  "personality": "showy, confident, warm, generous, hungry for applause",
+  "expression": "a dazzling open smile, eyes bright",
+  "face": "a glamorous adult face with warm peach skin, high round cheekbones and full red-painted lips; large starry blue eyes with slit pupils and long dark lashes; long cherry-blonde waves falling past her shoulders, a small midnight-blue tricorne pinned to one side; upright cream tabby cat ears with soft darker stripes",
+  "body": "voluptuous",
+  "bodyText": "tall and full-figured, a very full bust, a defined waist, wide hips and soft strong thighs; smooth warm peach skin; a long cream tabby tail with darker rings",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder stage frock coat over a corset and short skirt",
+  "clothes": "a stage-red frock coat with flared tails and wide turned-back cuffs, worn off both shoulders, over a star-white boned corset laced down the front; a short pleated midnight-blue skirt over matching shorts, white stockings to mid-thigh and red heeled ankle boots with gilt buckles; bare shoulders, neckline and upper thighs show",
+  "palette": [
+   [
+    "stage red",
+    "#ee2f45"
+   ],
+   [
+    "star white",
+    "#fffdf5"
+   ],
+   [
+    "midnight",
+    "#1b1b4b"
+   ]
+  ],
+  "kit": "a gilded flintlock parade musket with a polished white stock and a red silk tassel, and a small midnight-blue powder flask on her belt",
+  "variant": "gilded parade musket",
+  "work": "Artistry: headlines the tavern stage with songs, dances and baton-twirling tricks"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-2",
+  "name": "Catkin jaeger markswoman",
+  "archetypeFamily": "kuudere",
+  "twist": "An icy catkin markswoman who cleans her long rifle, fires once and leaves without comment.",
+  "personality": "cold, precise, patient, private, quietly loyal",
+  "expression": "cool and unreadable, lips closed, a level stare",
+  "face": "a narrow, elegant adult face with pale cool skin, sharp cheekbones, a straight fine nose and thin pale-rose lips; pale blue eyes with slit pupils, one hidden by her hair; a sleek white-blonde bob cut blunt at the chin, its long fringe swept over one eye; frost-grey snow-lynx ears with long black tufts",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, a modest bust and light lean muscle; pale cool skin; a short, thick snow-lynx tail, frost grey with a black tip",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted jaeger rifle officer's uniform",
+  "clothes": "a jaeger-green wool coat cut close to the waist and ending at the upper thigh, buttoned to a high stand collar, with rows of pale frost-grey cords across the chest and plain grey cuffs; fitted russet wool breeches, tall dark russet riding boots and thin grey gloves; fully covered, with her long narrow line showing",
+  "palette": [
+   [
+    "jaeger green",
+    "#2e6e52"
+   ],
+   [
+    "frost grey",
+    "#b8c6d6"
+   ],
+   [
+    "russet",
+    "#b5622e"
+   ]
+  ],
+  "kit": "a long flintlock rifle with a dark walnut stock and a plain browned barrel, with a russet leather cartridge pouch on her belt",
+  "variant": "long flintlock rifle",
+  "work": "Smithing: files gunlocks and straightens barrels in the armoury"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-3",
+  "name": "Catkin pearl-pistol duellist",
+  "archetypeFamily": "brat",
+  "twist": "A bragging catkin who fires paired pearl pistols and expects payment for the privilege.",
+  "personality": "smug, spoiled, sharp-tongued, bold, skilled",
+  "expression": "a smug half-smile, one brow raised, a small fang showing",
+  "face": "a pretty, sharp-chinned adult face with light brown skin, arched silver brows, a small upturned nose and glossy rose lips with one small fang showing; upswept lilac eyes with slit pupils and a fine dark line along the lids; long silver-pink hair gathered into a sleek side ponytail over one shoulder; silver cat ears with dark grey spots and small pearl earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips and toned thighs; smooth light brown skin; a long, slim silver tail with dark grey spots",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "satin corset jacket with fitted breeches and thigh boots",
+  "clothes": "a lilac satin corset jacket, boned and laced up the front, with a square neckline, long tight sleeves and a short pointed peplum; pearl-white breeches fitted close to the leg, deep teal suede thigh boots with turned-down tops and a matching narrow teal pistol belt; her collarbones and upper chest show",
+  "palette": [
+   [
+    "lilac satin",
+    "#cba3ef"
+   ],
+   [
+    "pearl white",
+    "#fbf7ff"
+   ],
+   [
+    "deep teal",
+    "#0c5f5f"
+   ]
+  ],
+  "kit": "a matched pair of slim flintlock pistols with pearl handles and silver-chased barrels, with twin deep teal holsters on her belt",
+  "variant": "twin pearl-handled flintlocks",
+  "work": "Negotiation: haggles over contract fees and sells the company's spoils at the trading post"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-4",
+  "name": "Catkin dune caravan guard",
+  "archetypeFamily": "free spirit",
+  "twist": "A carefree catkin caravan guard who follows the dunes with her long musket and no master.",
+  "personality": "carefree, independent, friendly, brave, restless",
+  "expression": "an easy, sunny smile, eyes relaxed",
+  "face": "a warm, open adult face with bronze-brown skin, strong dark brows, a straight high-bridged nose and full natural lips; almond-shaped light amber eyes with slit pupils; loose dark brown waves spilling to her chest from under a sunset-purple headscarf tied loosely at the back; wide, low-set sand-cat ears, pale sand with dark tips, standing clear of the scarf",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist with a lightly toned midriff, round hips and strong walker's legs; sun-warmed bronze-brown skin; a long pale-sand tail with dark rings near the tip",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "wrapped band top with low billowing trousers",
+  "clothes": "a sunset-purple cotton band top wrapped firmly around the chest and knotted at the back; low-slung dune-coloured linen trousers, billowing and gathered at the ankle, held by a broad oasis-blue sash tied at one hip; a thin brass upper-arm ring and flat leather sandals; bare shoulders, arms, back and midriff show",
+  "palette": [
+   [
+    "dune",
+    "#e3bc7d"
+   ],
+   [
+    "sunset purple",
+    "#8e4a86"
+   ],
+   [
+    "oasis blue",
+    "#1f93b5"
+   ]
+  ],
+  "kit": "a long, slender desert musket with a curved stock inlaid with bone and brass, with a curved powder horn on a blue cord",
+  "variant": "inlaid desert musket",
+  "work": "Survival: tracks and hunts game for the company's stores and cures the hides"
+ }
+]

@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-1",
+  "name": "Mediterranean shadow noblewoman",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A haughty Mediterranean noblewoman who drapes her foes in velvet shadow and expects them to kneel.",
+  "personality": "proud, imperious, elegant, cool-headed, demanding",
+  "expression": "a faint superior smile, chin raised, eyes half-lidded",
+  "face": "a Mediterranean face, warm olive skin, thick straight black brows, a narrow elegant nose, full dark-rose lips, a small pointed chin, hazel eyes with long lashes, black hair in a sleek low chignon held by a jewelled antique-gold comb",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; warm olive throat, shoulders and arms",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "mermaid gown with high lace collar",
+  "clothes": "black satin mermaid gown fitted close from bust to knee and flaring into a pooled train, a high sheer silver lace collar over the throat, silver lace cap sleeves leaving the arms bare, emerald piping down the seams and along the hem, short silver silk gloves, emerald drop earrings",
+  "palette": [
+   [
+    "black",
+    "#15121a"
+   ],
+   [
+    "silver",
+    "#c4c8d0"
+   ],
+   [
+    "emerald green",
+    "#1e7a58"
+   ]
+  ],
+  "kit": "a slim silver-headed black cane and soft veils of velvet shadow drifting from her gloved hand",
+  "variant": "shadow veils and silver-headed cane",
+  "work": "Roguery: entertains noble guests as the Salon's courtier",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-2",
+  "name": "Desert shadow-thorn sorceress",
+  "archetypeFamily": "sadist",
+  "twist": "A cruel Desert sorceress who pins enemies with creeping shadow thorns and enjoys every moment of it.",
+  "personality": "cruel, elegant, patient, self-assured",
+  "expression": "a slow amused smile, half-lidded eyes",
+  "face": "a Desert face, deep tanned skin, long black waves over one shoulder, kohl-lined amber eyes, high arched brows, a strong straight nose, full dark lips",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, tanned shoulders and long tanned legs",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "crested-collar gown with a plunging window",
+  "clothes": "an oxblood silk ritual gown with a high bronze dragon-crest collar, a long scale-edged window plunging from the collar to the sternum over a fitted jade bodice, the skirt in long oxblood panels split at both sides to mid-thigh, a bronze scale girdle, bronze serpent armlets",
+  "palette": [
+   [
+    "oxblood",
+    "#5a1020"
+   ],
+   [
+    "jade",
+    "#2a8a6a"
+   ],
+   [
+    "bronze",
+    "#a07a3a"
+   ]
+  ],
+  "kit": "a coiled bronze serpent armlet that sends out crawling black shadow thorns",
+  "variant": "shadow thorns",
+  "work": "Intimidation: thrall master who breaks in the proudest new captives",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-3",
+  "name": "Island night-shade keeper",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A drowsy Island islander who fans out cool shade of night and drifts through battle without ever hurrying.",
+  "personality": "unhurried, mellow, kind, easily amused",
+  "expression": "sleepy half-closed eyes, a lazy smile",
+  "face": "a Polynesian islander face, warm brown skin, long loose dark waves with a lavender ribbon tucked in, sleepy deep brown eyes, a broad soft nose, full round cheeks",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, bare brown shoulders and arms",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "slipping off-shoulder knee tunic",
+  "clothes": "a loose midnight-blue cotton tunic-dress falling to the knee and slipping down to bare both shoulders and the top of her back, a wide lavender cloth sash tied loosely low on the hips, white shell anklets",
+  "palette": [
+   [
+    "midnight",
+    "#1a2048"
+   ],
+   [
+    "lavender",
+    "#a99ad4"
+   ],
+   [
+    "white",
+    "#fafafa"
+   ]
+  ],
+  "kit": "a large woven palm fan that sweeps out cool drifting night shade",
+  "variant": "shade fan",
+  "work": "Doctor: bathhouse keeper who runs the cool plunge and soothes feverish patients",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-4",
+  "name": "Tribal bullroarer shadow outlaw",
+  "archetypeFamily": "delinquent",
+  "twist": "A fierce Tribal outlaw who whirls a bullroarer to loose roaring shadow and stands up for her crew.",
+  "personality": "fierce, rowdy, loyal, defiant",
+  "expression": "a cocky, challenging grin",
+  "face": "a Tribal face, rich brown skin, thick coils braided into a high tail, bright amber eyes, a broad nose, a strong square jaw, small iron hoops in her ears",
+  "body": "athletic",
+  "bodyText": "toned sporty muscle, firm shoulders, a hard midriff, strong thighs, smooth brown skin",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bandeau and wolf-fur hip skirt",
+  "clothes": "a deep purple hide bandeau crossed with strings of bone beads, bare midriff, a ragged ash-grey wolf-fur hip skirt over orange hide shorts, orange-fringed fur forearm wraps, a bone-tooth necklace",
+  "palette": [
+   [
+    "deep purple",
+    "#3a1a5a"
+   ],
+   [
+    "orange",
+    "#e07a2a"
+   ],
+   [
+    "ash grey",
+    "#a0a0a8"
+   ]
+  ],
+  "kit": "a carved wooden bullroarer on a long cord that whirls out a roaring storm of shadow",
+  "variant": "shadow bullroarer",
+  "work": "Athletics: Work Yard hauler who drags logs and stacks stone",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "wolfkin"
+ }
+]

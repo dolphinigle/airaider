@@ -1,0 +1,228 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-1",
+  "name": "Catkin boat-builder thrall",
+  "archetypeFamily": "craftsman",
+  "twist": "A proud catkin boat builder who planes every plank smooth and never rushes good work.",
+  "personality": "proud, patient, hard-working, honest",
+  "expression": "a steady, satisfied half-smile",
+  "face": "a handsome adult brown tabby cat face, dark swirling stripes on warm brown fur, a buff muzzle, a broad straight nose, a strong square jaw, amber eyes under heavy brows, long brown hair growing out of his crown fur and tied at the nape, ears clear",
+  "body": "bara",
+  "bodyText": "massive bara furry build, huge shoulders and thick forearms, sculpted abs, brown fur with dark swirls along the flanks, buff furry chest, long ringed tail",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a thick sailcloth-coloured tunic to the knees, pitch-stained and coarsely patched, sleeves torn off at the elbow, a dull sea-blue cloth belt with tool loops, loose pitch-brown trousers frayed at the ankles, bare paws",
+  "palette": [
+   [
+    "sailcloth",
+    "#bfb08c"
+   ],
+   [
+    "pitch brown",
+    "#4b3c31"
+   ],
+   [
+    "dull sea blue",
+    "#557180"
+   ]
+  ],
+  "kit": "a long wooden plane with an iron blade",
+  "variant": "wood plane",
+  "work": "Crafting: planes planks smooth for the workshop",
+  "disposition": "Earnest worker",
+  "before": "A boat builder with his own slipway",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "He wears a hinged collar of rough dark iron, its front smooth and plain all the way round.",
+  "jobPiece": "a wood plane",
+  "keepsake": "a small brass boat nail on a cord"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-2",
+  "name": "Catkin bridge-carpenter thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A quiet catkin bridge carpenter who measures twice, works hard and speaks very little.",
+  "personality": "quiet, careful, tough, dependable",
+  "expression": "a calm, level gaze, mouth closed",
+  "face": "a lean, striking adult black panther face, glossy black fur with faint dark rosettes, a slate-grey muzzle, high cheekbones, a long straight nose, narrow pale gold eyes, small rounded ears, short sleek fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "tall muscular furry build, wide shoulders, a hard defined chest and a narrow waist, black fur with faint rosettes, slate-grey furry chest, long smooth black tail",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the arms, tight trousers",
+  "clothes": "a close-fitting faded-ochre canvas work jacket with a short stand collar, buttoned to the neck and straining over the chest and upper arms, one elbow split open, clay-brown patches at the shoulders, tight worn charcoal trousers, scuffed clay-brown ankle boots",
+  "palette": [
+   [
+    "faded ochre",
+    "#a98546"
+   ],
+   [
+    "charcoal",
+    "#45464a"
+   ],
+   [
+    "clay",
+    "#8b6a55"
+   ]
+  ],
+  "kit": "a heavy square-headed wooden mallet",
+  "variant": "wooden mallet",
+  "work": "Crafting: cuts and joins heavy beams in the workshop",
+  "disposition": "Enduring",
+  "before": "A carpenter who built river bridges",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "He wears a rough dark iron manacle on each wrist, the two joined by a short iron chain.",
+  "jobPiece": "a wooden mallet",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-3",
+  "name": "Catkin lute-maker thrall",
+  "archetypeFamily": "tsundere",
+  "twist": "A prickly young catkin lute maker who snaps at compliments and carves beautifully for them.",
+  "personality": "prickly, proud, gifted, secretly tender",
+  "expression": "an angry sideways glare with a faint blush",
+  "face": "a fine-boned, good-looking adult cheetah face, honey-gold fur with small black spots, black tear lines from eyes to mouth, a white muzzle, a slim nose, sharp red-brown eyes, messy ash-blond hair growing out of his crown fur and falling over one eye, ears clear",
+  "body": "lean",
+  "bodyText": "lean, wiry furry build, long limbs, tight light muscle and a slim waist, honey-gold spotted fur, white furry chest, long tail ringed in black at the tip",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced cloth vest with fitted hose",
+  "clothes": "a skintight faded-raspberry sleeveless cloth vest laced up the front to a high collar under the chin, its seams fraying and the spotted arms bare, varnish-gold lacing, close worn-black hose patched at the thigh and knee, scuffed low black shoes",
+  "palette": [
+   [
+    "faded raspberry",
+    "#9c5164"
+   ],
+   [
+    "worn black",
+    "#3b3638"
+   ],
+   [
+    "varnish gold",
+    "#b78e4b"
+   ]
+  ],
+  "kit": "an unfinished carved wooden lute neck without strings",
+  "variant": "lute neck",
+  "work": "Crafting: carves fine woodenware and instrument parts in the workshop",
+  "disposition": "Defiant",
+  "before": "A lute maker for travelling musicians",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "He wears a cuff of rough hide tied with cord on each wrist, the two cuffs not joined.",
+  "jobPiece": "an unfinished lute neck",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-4",
+  "name": "Catkin village-carpenter thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A nervous catkin village carpenter who builds sturdy ladders and flinches at raised voices.",
+  "personality": "nervous, kind, modest, reliable",
+  "expression": "a worried look with a small, hopeful smile",
+  "face": "a soft, handsome adult grey tabby face, dark grey stripes on the brow and full cheeks, a white muzzle, a broad pink nose, a heavy rounded jaw, big round green eyes with raised brows, short sleek fur over his crown, no head hair",
+  "body": "musclegut",
+  "bodyText": "heavy musclegut furry build, big muscles with a big round belly, thick arms and thighs, grey striped fur, white bib running down the furry chest and belly, thick ringed tail",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a thin sawdust-coloured wool singlet stretched tight over the chest and round belly, darned at the side and ending at the waist, bare striped arms, snug dull-moss trousers patched at both knees in soft brown, a plain cord belt with nothing hanging from it, bare paws",
+  "palette": [
+   [
+    "sawdust",
+    "#c0a67a"
+   ],
+   [
+    "dull moss",
+    "#69704f"
+   ],
+   [
+    "soft brown",
+    "#775d49"
+   ]
+  ],
+  "kit": "a short wooden ladder with five pegged rungs",
+  "variant": "short ladder",
+  "work": "Crafting: builds ladders and simple wooden goods in the workshop",
+  "disposition": "Fearful",
+  "before": "A village carpenter who mended barns",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "He wears a single twisted cord tied round his left ankle.",
+  "jobPiece": "a short wooden ladder",
+  "keepsake": "a carpenter's blue pencil stub on a string round his neck",
+  "lowerGarment": "snug dull-moss trousers patched at both knees in soft brown"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-5",
+  "name": "Catkin coffin-maker thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A dry-humoured catkin coffin maker who trusts nobody and still gives paupers his finest boxes.",
+  "personality": "dry, distrustful, weary, quietly generous",
+  "expression": "a tired, wry look with one brow raised",
+  "face": "an elegant adult seal-pointed cat face, cream fur with a dark brown mask over the muzzle and nose, dark brown ears, hollow cheeks, a long narrow nose, half-lidded vivid blue eyes, neat side-parted dark brown hair growing out of his crown fur, combed clear of the ears",
+  "body": "hunk",
+  "bodyText": "tall, firmly muscled furry build, square shoulders and a flat hard stomach, cream fur, paler cream furry chest, dark brown hands, feet and tail",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long coat",
+  "clothes": "a long rusty-black undertaker's coat to mid-calf, closed with mismatched buttons, its cuffs missing and its hem threadbare, wide flat lapels over a buttoned dust-grey shirt, loose dust-grey trousers, cracked black shoes",
+  "palette": [
+   [
+    "rusty black",
+    "#403a39"
+   ],
+   [
+    "dust grey",
+    "#979087"
+   ],
+   [
+    "faded violet",
+    "#6f6079"
+   ]
+  ],
+  "kit": "a broad hand saw with a worn wooden grip",
+  "variant": "hand saw",
+  "work": "Crafting: saws boards and builds boxes and chests in the workshop",
+  "disposition": "Resigned",
+  "before": "A coffin maker in a poor city quarter",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a hand saw",
+  "keepsake": "a faded violet silk ribbon tied through a buttonhole"
+ }
+]

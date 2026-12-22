@@ -1,0 +1,163 @@
+[
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-1",
+  "name": "Korean temple lantern healer",
+  "archetypeFamily": "gentle giant",
+  "twist": "A peaceful Korean temple giant whose warm light mends bones while he hums.",
+  "personality": "peaceful, patient, tender, steady",
+  "expression": "a soft closed-lip smile, calm half-lowered eyes",
+  "face": "a Korean face with light tan skin, a broad forehead, a soft rounded jaw, full cheeks over wide cheekbones, a straight low-bridged nose and full lips; closely cropped black hair, thick straight brows, peaceful single-lidded brown eyes",
+  "body": "bara",
+  "bodyText": "towering bara build, huge round shoulders, heavy pecs, sculpted abs, thick arms and big gentle hands, light tan skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "toga drape, one bare shoulder",
+  "clothes": "a soft turquoise-green linen robe draped over the left shoulder only, leaving the right shoulder, arm and half of the chest bare, a broad lantern-orange sash tied at the waist, wide plum trousers gathered at the ankles, plain straw sandals",
+  "palette": [
+   [
+    "temple turquoise",
+    "#2fc4a4"
+   ],
+   [
+    "lantern orange",
+    "#ff9a3c"
+   ],
+   [
+    "temple plum",
+    "#6e2c5c"
+   ]
+  ],
+  "kit": "a round brass hand lantern filled with warm golden healing light",
+  "variant": "healing lantern-light",
+  "work": "Doctor: sets broken bones and tends the beds in the infirmary",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-2",
+  "name": "Japanese sun-dancer",
+  "archetypeFamily": "berserker",
+  "twist": "A humble Japanese sun-dancer who becomes a storm of golden light when innocents are threatened.",
+  "personality": "humble, warm, protective, explosive in battle",
+  "expression": "a modest, gentle smile under intense glowing eyes",
+  "face": "a Japanese face with light tan skin, high cheekbones, a narrow straight nose, a firm pointed chin and strong upswept brows; long wild golden-orange hair falling past the shoulders in thick flame-like locks, sharp radiant gold eyes",
+  "body": "hunk",
+  "bodyText": "muscular dancer's build, broad shoulders, defined chest and abs, narrow waist, powerful thighs, light tan skin",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth with sun jewellery",
+  "clothes": "a wide gold sun-ray collar over a bare chest, plain gold armlets on both upper arms, a short white cotton hip wrap drawn close and smooth across the front with a narrow dawn-crimson edge, bare thighs, dawn-crimson cords wound around the ankles, bare feet",
+  "palette": [
+   [
+    "sun gold",
+    "#ffc81f"
+   ],
+   [
+    "blinding white",
+    "#fffdf5"
+   ],
+   [
+    "dawn crimson",
+    "#c9283a"
+   ]
+  ],
+  "kit": "bare hands wreathed in bursts of blazing golden sunlight",
+  "variant": "blazing sunlight bursts",
+  "work": "Athletics: chops firewood and hauls water in the Work Yard",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "southern",
+  "lowerGarment": "a short white cotton hip wrap drawn close and smooth across the front with a narrow dawn-crimson edge"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-3",
+  "name": "Chinese dawn emperor performer",
+  "archetypeFamily": "showman",
+  "twist": "A magnificent Chinese who plays the dawn emperor on stage and heals crowds with real light.",
+  "personality": "grand, confident, generous, theatrical",
+  "expression": "a proud, dazzling smile with one brow raised",
+  "face": "a Chinese face with fair skin, a high-bridged nose, long elegant eyes, sharp cheekbones and a strong tapered jaw; long glossy black hair, half tied up and threaded with gold ribbons, coral stage paint swept along the outer eyelids, commanding bright brown eyes",
+  "body": "hunk",
+  "bodyText": "tall, well-built stage fighter's body, square shoulders, firm chest, trim waist, fair skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "costume",
+  "clothingSubtype": "stage emperor",
+  "clothes": "a floor-length emperor-violet silk stage robe with overlapping scale embroidery and wide sleeves lined in sunrise coral, a high pale-lemon collar, a broad bronze belt set with small round sun mirrors, scaled bronze shoulder caps, a low gold crown with short horn-shaped points, coral boots",
+  "palette": [
+   [
+    "emperor violet",
+    "#7a2f9e"
+   ],
+   [
+    "sunrise coral",
+    "#ff8f70"
+   ],
+   [
+    "pale lemon",
+    "#faf0a0"
+   ]
+  ],
+  "kit": "a pair of round polished bronze hand mirrors that throw bright beams of dawn light",
+  "variant": "mirrored dawn beams",
+  "work": "Artistry: sings and performs grand stage dances for the company",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-4",
+  "name": "Korean queen's paladin",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A faithful Korean paladin who guards his queen with a shining blade and quiet devotion.",
+  "personality": "faithful, disciplined, modest, brave",
+  "expression": "a steady, earnest gaze with a faint warm smile",
+  "face": "a Korean face with fair skin, a square clean-shaven jaw, a straight nose, wide smooth cheekbones and a firm mouth; short neat dark brown hair brushed off the forehead, straight dark brows, devoted deep brown eyes with a soft fold",
+  "body": "bara",
+  "bodyText": "massive, upright bara build, very broad shoulders, thick chest, sculpted abs, strong neck and heavy arms, fair skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "paladin half-plate",
+  "clothes": "polished gilded half-plate with a breastplate moulded to a broad chest, rounded shoulder plates and full gauntlets, a violet half-cape hanging behind the left shoulder, a pale sky-blue quilted arming jacket showing at the neck and upper arms, fitted pale sky-blue padded breeches, gilded knee-high greaves",
+  "palette": [
+   [
+    "paladin gold",
+    "#e3b94a"
+   ],
+   [
+    "queen's violet",
+    "#5a3aa0"
+   ],
+   [
+    "pale sky",
+    "#cfe6f7"
+   ]
+  ],
+  "kit": "a straight knightly longsword with a gilded crossguard, its blade shining with clear white-gold light",
+  "variant": "shining longsword",
+  "work": "Leadership: drills new recruits as the company's drill trainer",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "western"
+ }
+]

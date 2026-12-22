@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-1",
+  "name": "Wolfkin ladder-maker thrall",
+  "archetypeFamily": "tsundere",
+  "twist": "A prickly wolfkin ladder maker who resents every order and quietly strengthens each weak rung.",
+  "personality": "prickly, proud, resentful, secretly caring",
+  "expression": "a sulky scowl with a faint blush, eyes cutting sideways",
+  "face": "light olive skin, a fine-boned adult face with a pointed chin, a straight narrow nose and sharp slanted brows; yellow-green wolf eyes; wavy slate-blue hair tied low at the nape with a short uneven fringe; upright slate-grey wolf ears with paler inner fur",
+  "body": "slender",
+  "bodyText": "willowy build with a narrow waist, long legs and lightly muscled arms, light olive skin, a slate-grey wolf tail",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sawdust-grey sackcloth jerkin fitted close to the body and fastened up one side with wooden toggles, close cropped sleeves frayed above the elbow, a narrow plum-brown knee-length work skirt with resin-yellow patches, bare calves and cloth-wrapped feet",
+  "palette": [
+   [
+    "sawdust grey",
+    "#a69d8a"
+   ],
+   [
+    "plum brown",
+    "#6a4b50"
+   ],
+   [
+    "resin",
+    "#b7833f"
+   ]
+  ],
+  "kit": "a wooden brace drill with an iron bit",
+  "variant": "brace drill",
+  "work": "Crafting: drills and fits ladder rungs in the workshop",
+  "disposition": "Resentful",
+  "before": "A ladder maker who supplied orchards and builders",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark riveted iron collar sits round her neck, and an iron cuff on each wrist is chained up close to it by a short chain, keeping both hands high in front of her chest.",
+  "jobPiece": "a wooden brace drill",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-2",
+  "name": "Wolfkin navy-rigger thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool, quiet wolfkin, once a navy rigger, who twists strong rope all day without a word.",
+  "personality": "cool, quiet, steady, patient, tough",
+  "expression": "a calm, level look with her lips pressed together",
+  "face": "a grown woman's strong, calm face with deep brown skin, broad high cheekbones, a wide straight nose, a firm squared jaw and full level lips; pale ice-blue eyes under straight dark brows; ash-silver hair in a tight crown braid wrapped close round the head, no fringe; grey wolf ears with dark tips standing clear of the braid",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and strong shoulders and forearms from years of hauling line, deep brown skin; a thick grey wolf tail with a dark tip",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "navy rigger's working uniform",
+  "clothes": "a loose faded slate-blue rigger's smock-shirt to the hip with a wide square gull-white sailor collar frayed at the corners, sleeves rolled above the elbow and patched at one shoulder, tucked into loose tarred-hemp canvas trousers rolled to mid-calf and stained dark at the knees, a plain rope belt, bare forearms and bare ankles above worn flat hide deck shoes",
+  "palette": [
+   [
+    "faded slate blue",
+    "#5e7187"
+   ],
+   [
+    "tarred hemp",
+    "#8c7550"
+   ],
+   [
+    "gull white",
+    "#dcd8cc"
+   ]
+  ],
+  "kit": "a coil of new hemp rope",
+  "variant": "hemp rope coil",
+  "work": "Crafting: twists hemp rope for the camp",
+  "disposition": "Enduring",
+  "before": "A navy rigger who worked the masts of warships",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Her wrists are tied together with rough hemp rope, a slack rope lead hanging from the knot, and a hinged iron collar sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "coil of new hemp rope",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-3",
+  "name": "Wolfkin trap-builder thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A hard-headed wolfkin trap builder who makes whatever is ordered and never asks its purpose.",
+  "personality": "cold, practical, unsentimental, precise",
+  "expression": "a flat, measuring stare with closed lips",
+  "face": "deep tan skin, a lean angular adult face with high cheekbones, a strong straight nose and thin level brows; narrow steel-grey eyes; straight platinum hair in a sharp jaw-length cut, parted at one side; tall pale ash wolf ears",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and lean toned shoulders, deep tan skin, a sleek pale ash wolf tail",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-piece work hides",
+  "clothes": "a scraped dark-teal hide bib suit cut close to the body, the high bib held by two crossed back straps with shoulders and arms bare, rust-brown buckled straps at each side, full-length close legs scuffed pale at the knees, pale ash stitched patches, worn flat ankle boots",
+  "palette": [
+   [
+    "scraped dark teal",
+    "#3f5f62"
+   ],
+   [
+    "rust",
+    "#93563a"
+   ],
+   [
+    "pale ash",
+    "#b9b5aa"
+   ]
+  ],
+  "kit": "a wooden spring trap with a blunt wooden jaw",
+  "variant": "spring trap",
+  "work": "Crafting: builds wooden traps, crates and frames in the workshop",
+  "disposition": "Cold",
+  "before": "A trap builder who sold to any buyer",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A rough dark iron cuff is locked round each ankle over her boots, the two unjoined and without any chain.",
+  "jobPiece": "a wooden spring trap",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-4",
+  "name": "Wolfkin kite-maker thrall",
+  "archetypeFamily": "airhead",
+  "twist": "A dreamy wolfkin kite maker who smiles at every breeze and loses her glue brush daily.",
+  "personality": "dreamy, cheerful, trusting, forgetful",
+  "expression": "a bright, faraway smile with lips a little parted",
+  "face": "rosy fair skin, a soft round-cheeked adult face with a small upturned nose, full lips and light feathery brows; large sky-blue eyes with long lashes; cloud-like pale pink curls to the waist; fluffy pale pink wolf ears with white inner fur",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, rosy fair skin, a round fluffy pale pink wolf tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a broad strip top of washed sky-blue kite cloth, folded double and tied behind the neck and back, bare midriff, a ragged short wrap skirt patched with faded coral diamonds over undyed cotton shorts, bare legs and feet",
+  "palette": [
+   [
+    "washed sky",
+    "#9dbccb"
+   ],
+   [
+    "faded coral",
+    "#cf8a72"
+   ],
+   [
+    "undyed cotton",
+    "#ddd2b8"
+   ]
+  ],
+  "kit": "a small paper kite painted with plain diamonds, with a short ribbon tail",
+  "variant": "paper kite",
+  "work": "Crafting: splits light wooden rods and twists cord in the workshop",
+  "disposition": "Cheerful survivor",
+  "before": "A kite maker from a windy hill town",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "very light",
+  "restraint": "A single soft rope loop is tied round her left ankle, with no chain or lead.",
+  "jobPiece": "a small paper kite with plain diamonds",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-5",
+  "name": "Wolfkin chair-maker thrall",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "An exact wolfkin chair maker who measures twice, obeys at once and expects perfect joints.",
+  "personality": "exact, disciplined, obedient, demanding",
+  "expression": "composed and attentive, chin level, one brow slightly raised",
+  "face": "brown skin, a handsome mature oval face with a high-bridged nose, defined full lips and strong, neatly shaped brows; dark amber eyes; black hair scraped back into a smooth braided bun; upright black wolf ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a firm narrow waist and round hips, upright shoulders, brown skin, a neatly brushed black wolf tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "guild waistcoat uniform",
+  "clothes": "a faded walnut-brown guild waistcoat buttoned close to the waist, over a starch-white shirt with a stiff standing collar and tight buttoned sleeves darned at the elbows, a narrow bottle-green calf-length skirt pleated at the back and rubbed pale at the knees, worn black ankle boots",
+  "palette": [
+   [
+    "faded walnut",
+    "#7a5b44"
+   ],
+   [
+    "starch white",
+    "#dad6c9"
+   ],
+   [
+    "bottle green",
+    "#4b6652"
+   ]
+  ],
+  "kit": "a plain unmarked wooden set square",
+  "variant": "set square",
+  "work": "Crafting: measures, cuts and joins chairs and benches in the workshop",
+  "disposition": "Perfectly trained",
+  "before": "A guild chair maker who trained new workers",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Straight dark iron manacles sit round both wrists, joined by a short chain, with a broad flat iron collar round her neck over the shirt collar, its front smooth and plain all the way round.",
+  "jobPiece": "a plain wooden set square",
+  "keepsake": ""
+ }
+]

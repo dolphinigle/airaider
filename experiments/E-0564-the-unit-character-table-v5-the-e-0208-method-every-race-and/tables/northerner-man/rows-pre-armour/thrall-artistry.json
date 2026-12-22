@@ -1,0 +1,248 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-1",
+  "name": "Nordic opera-tenor thrall",
+  "archetypeFamily": "narcissist",
+  "twist": "A vain Nordic opera tenor who believes that no voice or face could equal his own.",
+  "personality": "vain, proud, theatrical, demanding",
+  "expression": "chin high, a cool self-satisfied half-smile",
+  "face": "a handsome adult Nordic face with flawless fair skin, broad high cheekbones, a straight narrow nose and full well-shaped lips; long glossy platinum hair in deep waves past the shoulders, clean-shaven, slim arched brows, sapphire-blue eyes",
+  "body": "hunk",
+  "bodyText": "tall, well-proportioned muscular build, deep singer's chest, trim waist, long strong legs, flawless fair skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced silk doublet and hose",
+  "clothes": "a skintight yellowed-white silk stage doublet, its surface cracked with fine creases, laced up the front to a high throat and moulded to his chest and waist, faded-magenta piping at the seams, close-fitting pearl-grey hose snagged with small ladders, worn white silk shoes",
+  "palette": [
+   [
+    "yellowed white",
+    "#ded6c0"
+   ],
+   [
+    "pearl grey",
+    "#a9a8ab"
+   ],
+   [
+    "faded magenta",
+    "#94577b"
+   ]
+  ],
+  "kit": "a rolled music sheet tied with a thin magenta ribbon, its plain side outward",
+  "variant": "opera singer",
+  "work": "Artistry: sings arias for the company's evening performances",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "western",
+  "bodyHair": "none",
+  "disposition": "Captured noble",
+  "before": "A celebrated tenor at a royal opera house",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A slim rough iron cuff on each wrist, the two joined by a short chain, and a thin hammered iron collar over the doublet's high neck, its front smooth and plain all the way round.",
+  "jobPiece": "a rolled music sheet",
+  "keepsake": "a small chipped silver hand mirror tucked in at his waist"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-2",
+  "name": "Slavic sword-dancer thrall",
+  "archetypeFamily": "bad boy",
+  "twist": "A rebellious Slavic sword dancer who turns every performance into a challenge to his captors.",
+  "personality": "rebellious, bold, proud, hot-tempered",
+  "expression": "an angry glare under lowered brows, a mocking sneer",
+  "face": "a ruggedly handsome adult Slavic face with fair skin, wide sharp cheekbones, a strong slightly hooked nose and a hard square jaw; black hair in one long scalp-lock falling from the crown, the sides shaved close, a thin black moustache, heavy black brows, narrow pale green eyes",
+  "body": "bara",
+  "bodyText": "massive sculpted build, huge chest and shoulders, thick arms, hard defined abs, powerful dancer's thighs, fair skin with a light dusting of black chest hair and a thin trail down the abs",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with dance breeches",
+  "clothes": "bare-chested under two frayed faded-scarlet scarves crossed over the chest and knotted behind the back, tight worn-black wool dance breeches, a narrow black hide belt with a tarnished brass buckle and nothing hanging from it, cracked black knee boots with worn-down heels",
+  "palette": [
+   [
+    "faded scarlet",
+    "#a1443c"
+   ],
+   [
+    "worn black",
+    "#38353a"
+   ],
+   [
+    "tarnished brass",
+    "#a78d4e"
+   ]
+  ],
+  "kit": "a curved dancing sabre with a blunted edge and a tarnished brass hilt",
+  "variant": "sword dancer",
+  "work": "Artistry: performs sabre dances for the company's feasts",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "light",
+  "disposition": "Defiant",
+  "before": "A sword dancer in a rebel riding band",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rigid rough iron bar locked between his two wrist cuffs, a dark iron collar set with short blunt spikes around his neck, and an iron fetter on each ankle joined by a chain.",
+  "jobPiece": "a blunted dancing sabre",
+  "keepsake": "",
+  "lowerGarment": "tight worn-black wool dance breeches"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-3",
+  "name": "Slavic flute-player thrall",
+  "archetypeFamily": "tsundere",
+  "twist": "A touchy young Slavic flute player who snaps at praise and secretly treasures it.",
+  "personality": "touchy, proud, sensitive, secretly warm",
+  "expression": "an annoyed scowl to one side, cheeks flushed pink",
+  "face": "a fine-boned young adult Slavic face with pale, easily flushed skin, high wide cheekbones, a slim straight nose, a defined jaw and a firm pouting mouth; choppy ash-lilac hair falling unevenly over the brow and ears, clean-shaven, straight dark-ash brows, stormy grey eyes",
+  "body": "lean",
+  "bodyText": "lean adult build with light wiry muscle, defined collarbones, slim toned arms, a flat stomach and narrow hips, pale skin that flushes pink at the neck and shoulders",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "corded fitted tunic",
+  "clothes": "a narrow dull-violet linen tunic bound snug to the body by grey cord crossed from chest to hips, sleeves torn short to bare the arms, a frayed hem at the upper thigh, slim dark-fig trousers with a patched knee, soft grey cloth shoes",
+  "palette": [
+   [
+    "dull violet",
+    "#746386"
+   ],
+   [
+    "cord grey",
+    "#a5a19a"
+   ],
+   [
+    "dark fig",
+    "#4d3a45"
+   ]
+  ],
+  "kit": "a slender dark wooden flute with plain finger holes",
+  "variant": "flute player",
+  "work": "Artistry: plays flute music in the mess hall in the evenings",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "none",
+  "disposition": "Resentful",
+  "before": "A flute player with a travelling theatre company",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A rawhide cord collar wound twice around his neck and knotted at the back, its front smooth and plain all the way round.",
+  "jobPiece": "a wooden flute",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-4",
+  "name": "Nordic court-drummer thrall",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A faithful Nordic court drummer who still keeps perfect time for his fallen king.",
+  "personality": "faithful, steady, dignified, warm-hearted",
+  "expression": "a steady, sincere gaze and a small proud smile",
+  "face": "a broad, good-natured adult Nordic face with ruddy skin, full cheekbones, a strong blunt nose and a square chin; neat short reddish-blond hair combed back, a big curled reddish-blond moustache, chin shaved clean, fine lines at the corners of loyal blue eyes",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick drummer's forearms, broad shoulders and heavy thighs, ruddy skin under thick reddish-blond chest and belly hair",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted drummer's jacket",
+  "clothes": "a waist-length faded forest-green wool drummer's jacket buttoned snugly over the round belly, rows of frayed dirty-cream lacing across the chest, tarnished copper buttons, worn shoulder wings, tight dirty-cream breeches patched at the knees, scuffed brown boots",
+  "palette": [
+   [
+    "faded forest green",
+    "#4d6b50"
+   ],
+   [
+    "dirty cream",
+    "#d3c8ac"
+   ],
+   [
+    "tarnished copper",
+    "#a0694a"
+   ]
+  ],
+  "kit": "a wooden side drum with a dull copper rim and a pair of worn drumsticks",
+  "variant": "court drummer",
+  "work": "Artistry: drums for the company's music and dances",
+  "heritage": "nordic",
+  "skin": "ruddy",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "disposition": "Devoted",
+  "before": "The head drummer of a northern king's court",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a side drum and drumsticks",
+  "keepsake": "a pair of plain silver cuff buttons on his jacket sleeves"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-5",
+  "name": "Slavic stage-actor thrall",
+  "archetypeFamily": "hero otaku",
+  "twist": "A starry-eyed Slavic actor who plays the old heroes and believes every line he speaks.",
+  "personality": "passionate, sincere, dramatic, idealistic",
+  "expression": "a bright, stirred smile with shining eyes",
+  "face": "a strikingly handsome adult Slavic face with fair rosy skin, broad cheekbones, a bold straight nose, a strong cleft chin and a wide expressive mouth; thick auburn-red hair swept back from the forehead to the nape, clean-shaven, strong auburn brows, large shining blue eyes",
+  "body": "bara",
+  "bodyText": "powerful sculpted build, broad heroic shoulders, a heavy chest, defined abs, thick arms and thighs, fair rosy skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "costume",
+  "clothingSubtype": "stage knight",
+  "clothes": "a stage knight's quilted cloth cuirass painted dusty blue, with peeling gold lions on the chest, soft painted cloth shoulder plates fraying at the edges, a torn short faded-red cape to the waist, fitted dusty-blue trousers with cloth knee guards, worn brown boots with flaking gold paint",
+  "palette": [
+   [
+    "peeling gold",
+    "#b3964f"
+   ],
+   [
+    "faded red",
+    "#9b4c45"
+   ],
+   [
+    "dusty blue",
+    "#62789a"
+   ]
+  ],
+  "kit": "a wooden stage knight's sword with chipped gold paint on the hilt",
+  "variant": "stage actor",
+  "work": "Artistry: acts out heroic tales for the company's evening shows",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "western",
+  "bodyHair": "none",
+  "disposition": "Dramatic",
+  "before": "The leading man of a travelling theatre",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin collar of rough hide tied with cord around his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a wooden stage sword",
+  "keepsake": "a dull-gold tin hero's medal with a plain star, pinned to his chest"
+ }
+]

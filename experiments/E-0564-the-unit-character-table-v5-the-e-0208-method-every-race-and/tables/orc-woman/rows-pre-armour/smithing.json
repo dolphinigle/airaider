@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-1",
+  "name": "Orc star hammersmith",
+  "archetypeFamily": "idol / diva",
+  "twist": "A famous orc smith who hammers in rhythm and turns the whole forge into a show.",
+  "personality": "radiant, confident, generous, proud of her craft",
+  "expression": "a dazzling open smile, chin up",
+  "face": "polished emerald skin, a heart-shaped adult face with high round cheekbones, full lips and a strong straight nose; small neat white tusks; long pointed ears with gold hoops; bright ruby eyes under arched golden brows; long golden hair in a high tail that falls in glossy waves to the waist",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, firm smith's shoulders and arms, smooth emerald skin",
+  "mark": "",
+  "heightCm": 183,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "strapless half-corset with low work trousers",
+  "clothes": "a strapless sapphire leather half-corset with molten-gold studs and a firm laced front, bare shoulders and midriff, low-slung fitted sapphire wool work trousers with a copper-pink sash belt, one elbow-length sapphire leather gauntlet riveted in gold, sturdy gold-buckled boots",
+  "palette": [
+   [
+    "sapphire",
+    "#1746b8"
+   ],
+   [
+    "molten gold",
+    "#ffb52b"
+   ],
+   [
+    "copper pink",
+    "#f0917a"
+   ]
+  ],
+  "kit": "a matched pair of ringing forge hammers with gold-banded hafts",
+  "variant": "paired forge hammers",
+  "work": "Smithing: forges blades and fittings at the anvil in the forge"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-2",
+  "name": "Orc helmet maker",
+  "archetypeFamily": "airhead",
+  "twist": "A cheerful, scatterbrained orc who beats out perfect round helmets and tries on every one.",
+  "personality": "cheerful, scatterbrained, friendly, easily delighted",
+  "expression": "a wide happy smile, eyes a little dreamy",
+  "face": "light sage skin with a rosy warmth on the cheeks, a soft round adult face with a short broad nose and a wide smiling mouth; two short blunt tusks; pointed ears peeking through the hair; big sky-blue eyes; a smooth pale blonde bob to the jaw with a full straight fringe",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, rounded strong upper arms, a smooth light sage back",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "backless blouse under a full apron",
+  "clothes": "a tomato-red cotton work blouse with short puffed sleeves and a fully open back tied at the nape, under a wide butter-yellow leather apron that covers the front from chest to knee, loose pale steel-grey linen trousers tucked into short tomato-red leather boots",
+  "palette": [
+   [
+    "tomato",
+    "#ea5440"
+   ],
+   [
+    "pale steel",
+    "#c3ced6"
+   ],
+   [
+    "butter",
+    "#fae49c"
+   ]
+  ],
+  "kit": "a round-faced dishing hammer, a mushroom-topped iron helmet stake and a freshly shaped round steel helmet",
+  "variant": "dishing hammer and helmet stake",
+  "work": "Smithing: raises round steel helmets for the armoury"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-3",
+  "name": "Orc armour inspector",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A severe orc armour inspector who strikes each breastplate once and sends bad work back.",
+  "personality": "severe, exacting, fair, controlled",
+  "expression": "a cool level stare, lips pressed firm",
+  "face": "grey-green skin, a long handsome mature face with sharp cheekbones, a narrow high-bridged nose and a square jaw; slim straight tusks with pewter caps; pointed ears lying close to the head; cold blue eyes under straight steel-blonde brows; steel-blonde hair in one flat plait pinned tightly around the back of the head",
+  "body": "curvy",
+  "bodyText": "a firm hourglass figure with a full bust, a narrow waist and round hips, straight strong shoulders, even grey-green skin",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "buckled hide jacket and narrow hide trousers",
+  "clothes": "a close ox-brown oxhide forge jacket fastened to the chin with a straight row of pewter buckles, high stiff collar and long tight sleeves with cold-blue cuffs, narrow ox-brown hide trousers, a slim cold-blue leather belt, knee-high boots with pewter toe plates; fully covered, every line fitted",
+  "palette": [
+   [
+    "ox brown",
+    "#704236"
+   ],
+   [
+    "cold blue",
+    "#4a7fb0"
+   ],
+   [
+    "pewter",
+    "#8f959a"
+   ]
+  ],
+  "kit": "a slender long-hafted testing hammer and a steel proof stamp with a plain diamond mark",
+  "variant": "testing hammer and proof stamp",
+  "work": "Smithing: tests and stamps finished breastplates in the armoury"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-4",
+  "name": "Orc bell founder",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A shy, shut-in orc bell founder who casts bronze bells and knows every tone by heart.",
+  "personality": "shy, absorbed, gentle, precise, quietly passionate",
+  "expression": "shy downward glance under her bangs, a small private smile",
+  "face": "a delicate, pretty adult orc face with pale grey-green skin, a narrow pointed chin, a soft straight nose and a small full mouth; two slim pale tusks just showing at the lower lip; long pointed ears that sit back against the head, each with one small bronze bell earring; soft violet eyes half hidden behind long, uneven bangs; messy dark plum hair gathered in a loose low tail at the nape with many strands slipping free",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light lean muscle in the forearms, pale grey-green skin",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "foundry smock-dress with leather apron",
+  "clothes": "a loose soft sky linen foundry smock-dress to mid-calf with a round gathered neck and long full sleeves rolled to the elbow, under a heavy bell bronze leather apron that covers her from collarbone to knee and ties at the back, a furnace red cotton kerchief knotted over her hair at the back of the head, bell bronze leather cuffs on the forearms, soft sky wool stockings and sturdy bronze-brown laced boots",
+  "palette": [
+   [
+    "bell bronze",
+    "#a97b3a"
+   ],
+   [
+    "soft sky",
+    "#b9d6ea"
+   ],
+   [
+    "furnace red",
+    "#c2351f"
+   ]
+  ],
+  "kit": "a small felt-headed bronze tuning hammer and a two-part clay bell mould bound with iron bands, a little polished bronze handbell at the apron string",
+  "variant": "tuning hammer and bell mould",
+  "work": "Smithing: casts and tunes bronze bells at the forge"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-5",
+  "name": "Orc jewelled-knife maker",
+  "archetypeFamily": "brat",
+  "twist": "A boastful orc knife maker who sets jewels in her blades and demands admiration for each.",
+  "personality": "boastful, sharp-tongued, spoiled, talented",
+  "expression": "a smug one-sided grin, one brow raised",
+  "face": "bright jade skin, an angular adult face with a pointed chin, a small upturned nose and a wide smirking mouth; sharp curved tusks with a thin silver ring on each; pointed ears with several silver studs; narrow bright pink eyes with dark lashes; thick magenta hair swept up into a high spiked tail, a few sharp locks at the temples",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle with firm shoulders, defined arms, a flat hard stomach and strong thighs, smooth jade skin",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced leotard with leather hose",
+  "clothes": "a sleeveless magenta hide forge leotard laced with silver cord down both sides, a closed stand collar, dark plum leather chaps-hose buckled to a hip belt that leave a band of upper thigh bare, one long dark plum gauntlet with silver plates, the other arm bare, pointed plum ankle boots",
+  "palette": [
+   [
+    "magenta",
+    "#c81e86"
+   ],
+   [
+    "cool silver",
+    "#d4d8de"
+   ],
+   [
+    "dark plum",
+    "#3f1b3d"
+   ]
+  ],
+  "kit": "a set of slim silver knives with pink and violet jewels in the hilts, and fine long-nosed forge tongs",
+  "variant": "jewelled knives and tongs",
+  "work": "Smithing: forges fine knives and sets their jewelled hilts in the forge"
+ }
+]

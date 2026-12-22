@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-1",
+  "name": "Catkin shrine-guardian thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A steadfast catkin shrine guardian who shields her new household because her temple commanded it.",
+  "personality": "steadfast, obedient, calm, protective",
+  "expression": "a level, unwavering gaze, lips firmly closed",
+  "face": "a strong, handsome adult face with light tan skin, a square jaw, high cheekbones and a straight nose; thick straight black brows over steady dark-gold eyes with slit pupils; black hair pulled into a high warrior's tail that falls past her shoulders; rounded golden lion-tan cat ears",
+  "body": "athletic",
+  "bodyText": "tall and toned, firm shoulders, defined arms, a flat hard stomach and strong thighs; light tan skin; a long lion-tan tail with a dark tuft",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "armored",
+  "clothingSubtype": "scale vest with one shoulder guard",
+  "clothes": "a battered sleeveless vest of old-white and faded-jade scales, fitted and belted at the waist, one tarnished-brass shoulder guard shaped as a lion's face, a faded jade battle skirt split to mid-thigh over close white breeches, scuffed brass shin guards and cloth shoes; her arms are bare",
+  "palette": [
+   [
+    "faded jade",
+    "#5f8f78"
+   ],
+   [
+    "old white",
+    "#d9d4c6"
+   ],
+   [
+    "tarnished brass",
+    "#a0874c"
+   ]
+  ],
+  "kit": "a round temple shield of dented brass with a plain jade boss, giving off a soft golden glow",
+  "variant": "round temple shield",
+  "work": "Spirit: shield drills and shielding-light drills for the arena",
+  "disposition": "Blind loyalty",
+  "before": "A shrine guardian who kept a mountain temple's gate",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "round temple shield",
+  "keepsake": "a small jade temple token hanging from the side of her belt"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-2",
+  "name": "Catkin monkey-shaman thrall",
+  "archetypeFamily": "trickster",
+  "twist": "A playful catkin shaman whose monkey spirit copies her tricks and keeps the arena laughing.",
+  "personality": "playful, quick-witted, cheerful, bold",
+  "expression": "a crooked, impish grin with one brow raised",
+  "face": "a lively adult face with warm brown skin, a pointed chin, sharp cheekbones and a wide, mobile mouth; narrow, upturned impish gold eyes with slit pupils and a small fang showing in her grin; orange-brown hair in a spiky short bob; small rounded rusty-brown cat ears with darker spots",
+  "body": "slender",
+  "bodyText": "long-legged and wiry, a narrow waist, light springy muscle in the arms and calves; warm brown skin; a nimble rusty-brown tail with dark rings",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug sleeveless wrap vest pieced from nut-brown and faded-orange rags, crossed in front and knotted in two trailing ends at the back, close palm-green leggings cropped and frayed below the knee, strips of brown cloth wrapped round her feet; her arms and shins are bare",
+  "palette": [
+   [
+    "nut brown",
+    "#805c3e"
+   ],
+   [
+    "faded orange",
+    "#c98349"
+   ],
+   [
+    "palm green",
+    "#74855a"
+   ]
+  ],
+  "kit": "a dried-gourd spirit rattle with a wooden handle; a small monkey spirit of glowing orange light at her side",
+  "variant": "gourd rattle, monkey spirit",
+  "work": "Spirit: spirit-calling and dodging drills with her monkey spirit for the arena",
+  "disposition": "Cheerful survivor",
+  "before": "A jungle shaman who led her village's spirit dances",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A snug cuff of rough hide tied with cord sits round each ankle, the two cuffs not joined.",
+  "jobPiece": "gourd spirit rattle",
+  "keepsake": "a little monkey carved from a nutshell, on a cord at her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-3",
+  "name": "Catkin choir-singer thrall",
+  "archetypeFamily": "idol / diva",
+  "twist": "A beloved catkin choir singer whose hymns fill the arena with light and praise her household.",
+  "personality": "radiant, devoted, warm, proud of her voice",
+  "expression": "a glowing, open smile with shining eyes",
+  "face": "a beautiful adult face with deep brown skin, full cheeks, a broad soft nose and full lips; large, long-lashed radiant honey eyes; voluminous golden-brown curls piled in a tall soft crown with a few loose ringlets at the temples; honey-coloured cat ears rising clear of the curls",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, soft graceful arms; deep brown skin; a plush honey-coloured tail",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "choir robe",
+  "clothes": "a long faded sky-blue choir robe falling in deep folds from a pleated soft-white yoke, a worn gold band round the collar and hem, wide bell sleeves mended with small white stitches and lined in faded gold, flat white cloth slippers; only her neck and forearms show",
+  "palette": [
+   [
+    "choir blue",
+    "#7fa5c9"
+   ],
+   [
+    "faded gold",
+    "#cdae5f"
+   ],
+   [
+    "soft white",
+    "#ece7da"
+   ]
+  ],
+  "kit": "a small brass hand chime that sheds warm golden light",
+  "variant": "brass hand chime",
+  "work": "Spirit: battle-hymn and holy-light drills for the arena",
+  "disposition": "Devoted",
+  "before": "The lead singer of a great cathedral choir",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin white cord is tied round her left wrist.",
+  "jobPiece": "small brass hand chime",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-4",
+  "name": "Catkin river-princess thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A serene catkin river princess who prays with perfect grace and forgives those who hold her.",
+  "personality": "serene, gracious, forgiving, dignified",
+  "expression": "a tranquil, faint smile under lowered lashes",
+  "face": "an elegant adult face with light golden skin, a smooth oval shape, a slim nose, fine arched brows and a small beauty spot below one eye; long tranquil jade-green eyes; very long glossy black hair reaching her knees, with a smooth loop pinned at each side of her head; slim cream-white cat ears",
+  "body": "voluptuous",
+  "bodyText": "a stately figure with a very full bust, a soft waist, wide hips and full thighs; smooth light golden skin; a long, immaculately brushed cream-white tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "layered ceremonial robes",
+  "clothes": "two layered floor-length robes in faded lotus pink, crossed high at the neck, the under-robe river green and showing at collar and hem, a broad antique-gold sash tied flat at the back, long trailing sleeves with water-stained and carefully darned edges, worn green silk slippers",
+  "palette": [
+   [
+    "lotus pink",
+    "#d7a0aa"
+   ],
+   [
+    "river green",
+    "#5f8c86"
+   ],
+   [
+    "antique gold",
+    "#bb9a58"
+   ]
+  ],
+  "kit": "a carved wooden lamp shaped as an open lotus, holding a calm pale-green flame",
+  "variant": "carved lotus lamp",
+  "work": "Spirit: prayer and warding-light drills for the arena",
+  "disposition": "Serene",
+  "before": "A river princess who led her people's prayers",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle on each wrist is joined to the other by a fine iron chain, and a slim hinged iron collar sits at her neck, its front smooth and plain all the way round.",
+  "jobPiece": "carved lotus lamp",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-5",
+  "name": "Catkin false-prophet thrall",
+  "archetypeFamily": "schemer",
+  "twist": "A persuasive catkin false prophet who calls on her moth spirit and quietly gathers new followers.",
+  "personality": "persuasive, patient, cunning, charming",
+  "expression": "a slow, knowing half-smile with a steady, inviting gaze",
+  "face": "a striking mature woman's face with pale olive skin, a long high-bridged nose, hollow cheeks and full dark lips; hooded, persuasive eyes of amber ringed with violet; silver-brown hair in a long, smooth, centre-parted fall to the waist; large brown cat ears with smoke-dark edges",
+  "body": "voluptuous",
+  "bodyText": "tall and full-figured, a very full bust, wide hips and soft strong thighs, long-fingered hands; pale olive skin; a soft, thick brown-smoke tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a heavy moth-grey mantle robe of rough wool with its deep hood pushed back, worn over a dusky-violet sackcloth shift, the layered hems hanging in uneven ragged points to the ankle, wide frayed sleeves, a pale-amber cloth girdle knotted at one side, plain cord sandals",
+  "palette": [
+   [
+    "moth grey",
+    "#a39b8e"
+   ],
+   [
+    "dusky violet",
+    "#6a587a"
+   ],
+   [
+    "pale amber",
+    "#cfa968"
+   ]
+  ],
+  "kit": "a pierced bronze censer on a short chain, trailing violet smoke; a hand-sized moth spirit of pale amber light beside her",
+  "variant": "bronze censer, moth spirit",
+  "work": "Spirit: spirit-calling and smoke-veil drills with her moth spirit for the arena",
+  "disposition": "Schemer",
+  "before": "A false prophet who led a wandering sect",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "Coarse rope is wound round each wrist with a short length between them, and a riveted iron collar sits at her neck with a short loose chain hanging from its front.",
+  "jobPiece": "smoking bronze censer",
+  "keepsake": ""
+ }
+]

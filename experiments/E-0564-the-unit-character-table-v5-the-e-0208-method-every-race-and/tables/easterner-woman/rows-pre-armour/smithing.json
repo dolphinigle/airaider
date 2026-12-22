@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-1",
+  "name": "Japanese master swordsmith",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A focused Japanese swordsmith who folds steel in silence and lets the finished blade speak.",
+  "personality": "focused, silent, disciplined, steadfast",
+  "expression": "calm and intent, lips closed, steady gaze",
+  "face": "a Japanese face with light tan skin, a smooth oval shape, a straight narrow nose, single-lidded dark eyes and straight black brows; black hair tied up under a twisted ember-yellow cloth, a few short strands loose at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm smith's shoulders, light tan arms and collarbones",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth forge bodice",
+  "clothes": "a sleeveless blue-black bodice of thick wrapped cotton bound close from chest to waist, a flat tempered-blue cord belt over a short blue-black hide hip guard, tight blue-black trousers under tempered-blue leg wraps from knee to ankle, forearms bound in tempered-blue cloth, split-toed work boots; shoulders and upper arms bare",
+  "palette": [
+   [
+    "blue-black",
+    "#1b2a3a"
+   ],
+   [
+    "tempered blue",
+    "#4f86c6"
+   ],
+   [
+    "ember yellow",
+    "#ffc04d"
+   ]
+  ],
+  "kit": "a square-headed swordsmith's forging hammer and a bare, newly forged curved blade without a hilt",
+  "variant": "swordsmith's forging hammer",
+  "work": "Smithing: folds and forges sword blades at the forge",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-2",
+  "name": "Korean bronze-bell founder",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm Korean bell founder who teases the apprentices and knows exactly when bronze is ready.",
+  "personality": "warm, teasing, capable, patient",
+  "expression": "a knowing, affectionate smile",
+  "face": "a Korean face with fair skin, a soft heart shape, high smooth cheekbones, a small rounded nose, full lips and hazel eyes with gently lowered lids; dark brown hair in a long loose tail to the waist, tied with a violet cord and small bronze bells, soft wisps beside the cheeks",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs and rounded capable arms, fair skin over the shoulders and back",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "halter blouse with a bare back",
+  "clothes": "a deep violet silk halter blouse patterned with bronze-gold swirls, closed high at the neck and fully lined in front, the back and shoulders bare, a broad warm-pink sash knotted at the side with small bronze bells, full violet forge trousers gathered into sturdy brown leather boots, one thick leather founder's glove",
+  "palette": [
+   [
+    "bronze gold",
+    "#c0862f"
+   ],
+   [
+    "deep violet",
+    "#4d2f7d"
+   ],
+   [
+    "warm pink",
+    "#f08fa0"
+   ]
+  ],
+  "kit": "a long-handled iron casting ladle, a pair of crucible tongs and a small finished bronze bell on a cord",
+  "variant": "casting ladle and tongs",
+  "work": "Smithing: melts bronze and casts bells and bowls at the forge",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-3",
+  "name": "Chinese noble armourer",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A proud Chinese armourer of noble blood who forges only for officers and expects their gratitude.",
+  "personality": "proud, exacting, gracious, demanding",
+  "expression": "a cool, satisfied half-smile with one brow raised",
+  "face": "a Chinese face, a striking adult beauty with fair, cool-toned skin, a defined jaw and a firm chin, a high-bridged nose, narrow sharp dark brown eyes with a slight upward tilt under straight decisive black brows, and a firm mouth in dark berry red; long jet-black hair braided into a high crown pinned with plain gold pins, the rest falling in one straight glossy tail to the small of her back",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, fair smooth skin, strong forearms and capable hands",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted hussar officer's coat over a forge apron",
+  "clothes": "a tailored imperial blue hussar officer's coat buttoned to the waist and flaring to the hip, champagne gold frogging across the chest, a high standing collar edged in gold, small gold epaulettes, the sleeves turned back to the elbow over gold-braided cuffs to bare the forearms; over it a long oxblood leather forge apron from chest to shin on a gold-buckled strap; fitted cream breeches and tall polished oxblood riding boots; fully covered, cut close to the figure",
+  "palette": [
+   [
+    "imperial blue",
+    "#24418f"
+   ],
+   [
+    "champagne gold",
+    "#e4c27a"
+   ],
+   [
+    "oxblood leather",
+    "#5e1d1d"
+   ]
+  ],
+  "kit": "an ornate gilded armourer's planishing hammer with an engraved head and a small horned bench anvil, with a polished steel officer's breastplate",
+  "variant": "planishing hammer",
+  "work": "Smithing: forges, shapes and fits officers' breastplates in the armoury",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-4",
+  "name": "Korean master locksmith",
+  "archetypeFamily": "tsundere",
+  "twist": "A prickly Korean locksmith who calls every repair a nuisance and does it perfectly overnight.",
+  "personality": "prickly, proud, precise, secretly kind",
+  "expression": "an annoyed sideways look with a faint blush",
+  "face": "a Korean face with fair skin, a neat tapered chin, a slim straight nose, a small pursed mouth, fine arched brows drawn together and sharp dark hazel eyes; black hair in a side braid over one shoulder, tied with a copper ring, with loose bangs across the forehead",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a trim waist and round hips, slim nimble hands, fair skin",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug work jacket with fitted trousers",
+  "clothes": "a snug teal-green cotton work jacket buttoned from hip to a short standing collar with round copper buttons, pale-grey cuffs turned back at the wrist, a wide brown leather tool belt with copper buckles and small pouches, fitted pale-grey canvas trousers with teal side seams, laced ankle boots; fully covered and cut close to the figure",
+  "palette": [
+   [
+    "teal green",
+    "#2a8c82"
+   ],
+   [
+    "copper",
+    "#b8683c"
+   ],
+   [
+    "pale grey",
+    "#dfe1e0"
+   ]
+  ],
+  "kit": "a slim iron hand file, a large ring of plain keys and an open copper padlock with its springs showing",
+  "variant": "key files and padlock",
+  "work": "Smithing: makes and repairs locks, keys and strongbox fittings at the forge",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-5",
+  "name": "Japanese needle and knife maker",
+  "archetypeFamily": "dandere",
+  "twist": "A bashful Japanese needle and knife maker whose fine work is known far beyond her voice.",
+  "personality": "bashful, gentle, careful, diligent",
+  "expression": "a small shy smile, eyes lowered, cheeks pink",
+  "face": "a Japanese face with fair skin, an adult, slender shape, soft cheekbones, a delicate straight nose, pale lips and one visible shy brown eye with long lashes; mousy brown hair in a short soft bob, the long fringe covering the other eye",
+  "body": "slender",
+  "bodyText": "tall and willowy for her people, long legs, a narrow waist, light muscle in the forearms, fair skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "smith's work kimono with half-apron",
+  "clothes": "a loose soft-blue cotton smith's kimono with an iron-white under-collar, the wide sleeves tied back with an iron-white cord to bare the forearms, a dark-brown leather half-apron with a row of narrow tool pockets, loose soft-blue trousers gathered at the ankle, iron-white split-toed socks and straw sandals",
+  "palette": [
+   [
+    "soft blue",
+    "#8ab0dd"
+   ],
+   [
+    "dark brown",
+    "#432d22"
+   ],
+   [
+    "iron white",
+    "#e6e9ec"
+   ]
+  ],
+  "kit": "a flat grey whetstone, a slim finished kitchen knife with a plain wooden handle and a small roll of steel sewing needles",
+  "variant": "whetstone and knife",
+  "work": "Smithing: makes and sharpens needles and kitchen knives at the forge",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ }
+]

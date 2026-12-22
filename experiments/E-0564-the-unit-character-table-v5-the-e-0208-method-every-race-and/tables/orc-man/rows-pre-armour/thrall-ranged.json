@@ -1,0 +1,228 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-1",
+  "name": "Orc goat-farmer thrall",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A hopeful young adult orc goat farmer who volunteers for the arena and throws javelins bravely.",
+  "personality": "hopeful, brave, honest, hard-working",
+  "expression": "a bright, determined smile with raised brows",
+  "face": "tender grass-green skin, an open adult face with a strong jaw, a straight broad nose and a light flush over the cheekbones, small barely curved tusks, light-brown hair pulled into a tiny topknot with loose strands at the temples, hopeful grey-green eyes",
+  "body": "hunk",
+  "bodyText": "a fit, muscular build with strong throwing shoulders, firm forearms and grass-green skin",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a roomy wheat-coloured sackcloth tunic falling to the knee, its hood lying down on the back, dull blue patches on both elbows, a goat-brown cloth belt, loose goat-brown trousers and flat cloth shoes; only the neck, forearms and hands show",
+  "palette": [
+   [
+    "wheat",
+    "#c8ae7a"
+   ],
+   [
+    "patch blue",
+    "#6f85a0"
+   ],
+   [
+    "goat brown",
+    "#735a47"
+   ]
+  ],
+  "kit": "a tied bundle of short wooden javelins with plain iron tips",
+  "variant": "short javelins",
+  "work": "Ranged: gladiator drills, throwing javelins at straw targets for the arena",
+  "disposition": "Willing",
+  "before": "A goat farmer from a small hill village",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A thin hemp cord is tied round his left wrist.",
+  "jobPiece": "a bundle of short javelins",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-2",
+  "name": "Orc musket-hunter thrall",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "An icy orc musket hunter who shot for any paymaster and treats the arena no differently.",
+  "personality": "cold, detached, patient, professional",
+  "expression": "a flat, icy stare with a closed mouth",
+  "face": "cold ash-green skin, a long hard face with hollow cheeks and a high-bridged nose, plain thick tusks, slicked-back iron-black hair, a short trimmed iron-black beard, the right eye scarred shut by one vertical cut, the left eye pale grey and steady",
+  "body": "bara",
+  "bodyText": "a huge sculpted build, a broad chest, thick arms, sculpted abs and ash-green skin",
+  "mark": "eye: right eye scarred shut by a vertical cut",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a close long-sleeved shirt of gunsmoke-grey blanket cloth, wrapped tight over the chest with a high folded collar, two crossed dark-brown hide cartridge straps, narrow tarnish-green trousers bound at the shins with cloth strips, and scuffed dark-brown ankle shoes; the cloth follows the chest and arms, only the face and hands bare",
+  "palette": [
+   [
+    "gunsmoke",
+    "#77797d"
+   ],
+   [
+    "dark brown",
+    "#463830"
+   ],
+   [
+    "tarnish green",
+    "#66735f"
+   ]
+  ],
+  "kit": "a long flintlock musket with a plain dark wooden stock",
+  "variant": "long flintlock musket",
+  "work": "Ranged: gladiator drills, loading and firing his musket at wooden targets for the arena",
+  "disposition": "Cold",
+  "before": "A hired musket hunter who tracked men for pay",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "He wears a riveted dark iron collar, its front smooth and plain all the way round, and a rough iron cuff on each ankle, the two joined by a short chain.",
+  "jobPiece": "a long flintlock musket",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-3",
+  "name": "Orc drill-marksman thrall",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A flawless orc drill marksman who reloads his repeating crossbow in perfect time on command.",
+  "personality": "exact, disciplined, obedient, focused",
+  "expression": "composed and attentive, chin level, eyes fixed ahead",
+  "face": "clear cool-green skin, a handsome symmetrical face with a clean-shaven square jaw, high cheekbones and straight dark brows, short neatly trimmed tusks, a precise dark-brown crop with a razor-straight fringe, focused violet-grey eyes",
+  "body": "hunk",
+  "bodyText": "a trim, muscular build with square shoulders, a narrow waist, strong thighs and cool-green skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted padded jack and tight hose",
+  "clothes": "a faded wine-brown padded jack fitted close over the chest and waist, every dull-ivory bone button fastened up to the short standing collar, neatly mended dull-ivory hide bracers, tight stone-grey hose with small square darns, and worn wine-brown ankle boots; covered from neck to foot with the build showing through",
+  "palette": [
+   [
+    "faded wine brown",
+    "#7a4a45"
+   ],
+   [
+    "stone grey",
+    "#9b9a94"
+   ],
+   [
+    "dull ivory",
+    "#d7ccb2"
+   ]
+  ],
+  "kit": "a wooden repeating crossbow with a box magazine on top and an iron lever",
+  "variant": "repeating crossbow",
+  "work": "Ranged: gladiator drills, timed shooting and reloading on command for the arena",
+  "disposition": "Perfectly trained",
+  "before": "A drill marksman in a fortress crossbow company",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a repeating crossbow",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-4",
+  "name": "Orc river-bandit thrall",
+  "archetypeFamily": "sly rogue",
+  "twist": "A lazy-smiling orc river bandit who tangles every opponent with his bolas and takes his time.",
+  "personality": "sly, easy-going, teasing, unhurried",
+  "expression": "a lazy, lopsided smile with half-lidded eyes",
+  "face": "muddy green-brown skin, a broad roguish face with a wide nose, thick brows and smile lines, one tusk sitting lopsided, messy dark curls spilling from under a dull-turquoise headscarf, light stubble, one pierced ear with a turquoise bead on a short cord, teasing green eyes",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy shoulders, thick arms and muddy green-brown skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a torn faded-ochre shirt with river-brown stripes, its sleeves gone, hanging wide open over the bare chest and round belly, a knotted dull-turquoise headscarf, snug river-brown trousers with hide patches on the knees, a plain flat cord belt with nothing hanging from it, and bare feet",
+  "palette": [
+   [
+    "faded ochre",
+    "#b08a48"
+   ],
+   [
+    "river brown",
+    "#6e5642"
+   ],
+   [
+    "dull turquoise",
+    "#5b8786"
+   ]
+  ],
+  "kit": "bolas of three round river stones on braided cords",
+  "variant": "stone-weighted bolas",
+  "work": "Ranged: gladiator drills, casting bolas round wooden posts for the arena",
+  "disposition": "Unruffled",
+  "before": "A river bandit who robbed rich cargo boats",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "He wears a rough dark iron cuff on each wrist, snug against his thick forearms, the two not joined.",
+  "jobPiece": "stone-weighted bolas",
+  "keepsake": "a turquoise bead on a short ear cord",
+  "lowerGarment": "snug river-brown trousers with hide patches on the knees"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-5",
+  "name": "Orc siege-harpooner thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A brutal orc siege harpooner who wins by the shortest way and warns nobody first.",
+  "personality": "ruthless, blunt, practical, intimidating",
+  "expression": "a hard, threatening glare from under lowered brows",
+  "face": "dark bottle-slate skin, a massive square face with a heavy brow ridge, a flat wide nose and a thick neck, blunt-filed heavy tusks, black hair buzzed short, a heavy square-cut black beard, merciless pale-amber eyes",
+  "body": "bara",
+  "bodyText": "an enormous sculpted build, a deep chest, huge shoulders, sculpted abs, massive arms and dark bottle-slate skin",
+  "mark": "",
+  "heightCm": 199,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "breastplate over tarred sailor's clothes",
+  "clothes": "a pitted black-iron chest plate held by thick rope straps over a tarred-brown shirt with tight battered sleeves straining over the arms, heavy sea-green canvas sea trousers with worn knees, and cracked tarred-brown boots; the plate is moulded to the broad chest and ends above the waist",
+  "palette": [
+   [
+    "pitted iron",
+    "#44474b"
+   ],
+   [
+    "tarred brown",
+    "#54402f"
+   ],
+   [
+    "sea green",
+    "#55756a"
+   ]
+  ],
+  "kit": "a heavy wooden harpoon launcher built like a huge crossbow, loaded with one barbed iron harpoon",
+  "variant": "heavy harpoon launcher",
+  "work": "Ranged: gladiator drills, shooting harpoons into thick timber targets for the arena",
+  "disposition": "Menacing",
+  "before": "A siege harpooner who dragged defenders off castle walls",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A thick dark iron chain is wound several times round his torso over the chest plate, taut across his broad chest and pinning his upper arms, with a rough iron cuff on each wrist and a broad flat iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a heavy harpoon launcher",
+  "keepsake": ""
+ }
+]

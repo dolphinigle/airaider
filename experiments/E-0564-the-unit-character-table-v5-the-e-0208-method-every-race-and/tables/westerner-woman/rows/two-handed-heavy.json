@@ -14,7 +14,7 @@
   "bodyText": "tall hourglass figure with a full bust, clear waist and round hips, firm shoulders, fair skin",
   "mark": "",
   "heightCm": 176,
-  "clothingFamily": "armored",
+  "clothingFamily": "armored, heavy",
   "clothingSubtype": "full plate with surcoat",
   "clothes": "full silver-grey fluted plate armour shaped close at the waist, rounded pauldrons, plate gauntlets and greaves, under a sleeveless dark blue surcoat split at the front to mid-thigh, an oak-brown leather sword belt, no helmet",
   "palette": [
@@ -92,21 +92,21 @@
   "bodyText": "lean, sporty muscle, defined bare midriff, firm shoulders, strong thighs, fair skin",
   "mark": "",
   "heightCm": 170,
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "ragged crop vest with shorts",
-  "clothes": "a ragged grey wolf-pelt crop vest laced shut over a war-red cloth breast band, torn raw-hide shorts under a low iron chain belt, war-red cloth wraps on the forearms, knee-high raw-hide boots with grey fur cuffs, midriff and thighs bare",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "hardened-leather plates: outlaw's riveted coat of square leather plates, wolfkin dress",
+  "clothes": "a sleeveless raw-hide tan leather jack covered from chest to hip in large square plates of hardened leather, each riveted at its four corners and a few of them replaced in war-red leather, shaped to her bust and waist and buckled shut up the front with three heavy iron buckles, a ragged grey wolf-fur collar, bare muscular arms with war-red cloth wraps on the forearms, a low iron chain belt, a short torn leather skirt over fitted hide shorts, bare thighs and knee-high raw-hide boots with grey fur cuffs",
   "palette": [
    [
-    "wolf grey",
-    "#7f7c79"
+    "raw hide",
+    "#c79d68"
    ],
    [
     "war red",
     "#c2281f"
    ],
    [
-    "raw hide",
-    "#c79d68"
+    "wolf grey",
+    "#7f7c79"
    ]
   ],
   "kit": "a headsman's axe with a wide, flat, single-edged blade and a long haft bound in red cloth",

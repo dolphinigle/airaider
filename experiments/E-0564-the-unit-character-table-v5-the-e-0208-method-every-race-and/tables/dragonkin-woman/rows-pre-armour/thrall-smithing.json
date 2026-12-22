@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-1",
+  "name": "Dragonkin pot-mender thrall",
+  "archetypeFamily": "gruff grump",
+  "twist": "A sour dragonkin pot mender who complains about every dent and leaves no leak behind.",
+  "personality": "sour, stubborn, thorough, resentful, honest",
+  "expression": "a heavy scowl, lips pushed to one side",
+  "face": "a handsome, broad adult face with ruddy beige skin, full cheeks, a strong rounded nose and thick straight brows; scowling brown eyes with slit pupils; brown-grey hair pulled into a messy stubby tail with loose strands at the temples; short thick grey-brown horns with blunt broken tips; a few olive scales at the temples",
+  "body": "thick",
+  "bodyText": "heavy-set and soft, a round belly, broad hips and thighs, solid upper arms; ruddy beige skin, olive scales over the shoulders, a thick olive scaled tail",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a grimy olive sleeveless work smock split down the front over a tight soot-grey cloth chest band, frayed rust-brown cloth braces, baggy soot-grey trousers patched at the knees and rolled above the ankles, flat worn cloth shoes; her collarbones, arms and a strip of soft midriff show",
+  "palette": [
+   [
+    "grimy olive",
+    "#77775a"
+   ],
+   [
+    "soot",
+    "#454140"
+   ],
+   [
+    "worn rust",
+    "#9a6248"
+   ]
+  ],
+  "kit": "a big dented iron cooking pot with a fresh riveted patch",
+  "variant": "dented iron pot",
+  "work": "Smithing: patches and rivets the household's pots and pans at the forge",
+  "disposition": "Resentful",
+  "before": "A travelling tinker who mended pots from village to village",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "A riveted iron collar sits round her neck, its front smooth and plain all the way round, and a rough iron cuff on each ankle is joined to the other by a short dark chain.",
+  "jobPiece": "a dented iron pot",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-2",
+  "name": "Dragonkin wheel-rim smith thrall",
+  "archetypeFamily": "tomboy",
+  "twist": "A sporty dragonkin wheel-rim smith who laughs off threats and challenges the guards to lift her hammer.",
+  "personality": "bold, sporty, easy-going, competitive, unbowed",
+  "expression": "a wide mocking grin under a hard, daring glare",
+  "face": "a fresh, good-looking adult face with even brown skin, a firm square chin, a straight nose and high cheekbones; cheerful orange eyes with slit pupils and pale brows; short tousled white-blonde hair sticking up round stout upright bronze horns; small sky-blue scales along the temples; a small fang in her grin",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, defined arms and stomach, strong thighs; even brown skin, sky-blue scales on the outer forearms, a thick sky-blue scaled tail",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-backed forge bib with baggy trousers",
+  "clothes": "a scorched brown hide forge bib, high and square at the front and ending at the ribs, held by two wide straps crossed over an otherwise bare back; low, baggy singed sky-blue canvas trousers with burn holes at the thighs, tied in at the ankle with ash-white cloth strips, a wide plain hide belt and heavy scorched boots; arms, sides and stomach bare",
+  "palette": [
+   [
+    "singed sky blue",
+    "#7b9cb1"
+   ],
+   [
+    "scorched hide",
+    "#6f5039"
+   ],
+   [
+    "ash white",
+    "#cdc7ba"
+   ]
+  ],
+  "kit": "a wide iron wheel rim, hammered and unpainted",
+  "variant": "iron wheel rim",
+  "work": "Smithing: forges and fits iron rims for cart and wagon wheels at the forge",
+  "disposition": "Defiant",
+  "before": "A wheel smith at a busy wagon yard",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A dark iron chain loops round each shoulder and through each armpit to a ring between her bare shoulder blades, pulled snug over the bib's straps, and a thick rough iron cuff is locked on each wrist.",
+  "jobPiece": "an iron wheel rim",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-3",
+  "name": "Dragonkin foundry-worker thrall",
+  "archetypeFamily": "tough survivor",
+  "twist": "A hardy dragonkin foundry worker who welcomes the fiercest heat and goes to bed satisfied.",
+  "personality": "hardy, steady, proud, tireless",
+  "expression": "a satisfied half-smile, eyes bright with effort",
+  "face": "a striking adult face with deep copper skin, a strong arched nose, full lips and sharp cheekbones; intense hazel eyes with slit pupils under dark orange brows; dark orange hair wound into a rough braided knot at the back of the head, short wisps at the brow; swept-back volcanic-black horns with a cracked, stony surface; ember-orange scales at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips over firm working muscle; deep copper skin with a sheen of sweat, ember-orange scales on the shoulders, a thick ember-orange scaled tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a strapless charred-canvas corselet with a straight high top edge and large ember-orange cross-stitched seams, close dark iron-grey breeches with rough hide panels on the thighs, charred canvas strips bound round both upper arms, plain hide ankle shoes; her shoulders and collarbones are bare",
+  "palette": [
+   [
+    "charred canvas",
+    "#7d6c5a"
+   ],
+   [
+    "ember orange",
+    "#b26c42"
+   ],
+   [
+    "dark iron",
+    "#4b4a4b"
+   ]
+  ],
+  "kit": "a long-handled iron casting ladle with a deep blackened bowl",
+  "variant": "long casting ladle",
+  "work": "Smithing: melts iron and pours it into tool moulds at the forge",
+  "disposition": "Masochistic",
+  "before": "A furnace hand at a mountain iron foundry",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A broad, heavy cuff of rough dark iron is locked on each wrist, with no chain between them.",
+  "jobPiece": "a long casting ladle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-4",
+  "name": "Dragonkin weathervane-maker thrall",
+  "archetypeFamily": "genki",
+  "twist": "A joyful dragonkin weathervane maker who hammers copper birds and greets each morning with a shout.",
+  "personality": "joyful, loud, energetic, friendly, hopeful",
+  "expression": "a beaming open-mouthed smile, eyes wide and bright",
+  "face": "a warm, lovely adult face with light golden skin, round cheekbones, a short straight nose and a wide mouth; lively green eyes with slit pupils and long lashes; bright copper hair gathered in a high curly puff, with springy curls loose at the ears; small upswept verdigris-green horns; a few copper scales at the temples",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs and rounded, capable arms; light golden skin, copper scales on the shoulders, a thick glossy copper scaled tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a copper-brown cloth halter knotted behind the neck and back, a short flounced flour-linen sack skirt over knee-length verdigris-green breeches, a small scorched copper-brown spark apron at the waist, simple rope sandals; her shoulders, back and midriff are bare",
+  "palette": [
+   [
+    "copper brown",
+    "#a56c4a"
+   ],
+   [
+    "verdigris",
+    "#7a9c8b"
+   ],
+   [
+    "flour linen",
+    "#d6c8a8"
+   ]
+  ],
+  "kit": "a hammered copper weathervane shaped like a bird with spread wings",
+  "variant": "copper weathervane bird",
+  "work": "Smithing: hammers sheet copper into weathervanes and roof fittings at the forge",
+  "disposition": "Cheerful survivor",
+  "before": "A coppersmith who made weathervanes for village rooftops",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a copper weathervane bird",
+  "keepsake": "a little bright copper bird charm on a cord round her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-5",
+  "name": "Dragonkin knife-forger thrall",
+  "archetypeFamily": "delinquent",
+  "twist": "A dangerous dragonkin who forged street-gang knives and lunges whenever her guards come too close.",
+  "personality": "violent, fearless, quick-tempered, cunning, proud",
+  "expression": "a savage snarl that bares one gold fang",
+  "face": "a sharp, beautiful adult face with pale tan skin, a narrow jaw, hollow cheeks and angular dark brows; wild yellow eyes with slit pupils; purple hair shaved close on one side and falling straight to the chin on the other; dark horns hooked backward, each ringed with iron bands; plum scales at the temples; one gold upper fang",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a tight waist, round hips and wiry, hard forearms; pale tan skin, dark plum scales on the forearms, a thick plum scaled tail",
+  "mark": "fang or ear: one gold upper fang",
+  "heightCm": 172,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "high-laced hide breeches",
+  "clothes": "scuffed burnt-plum hide breeches cut to the knee and laced up the front to the ribs with dull copper eyelets, a tight cinder-black undershirt with one long scorched sleeve and the other torn off at the shoulder, torn cinder-black knee stockings, battered low boots; one arm is bare",
+  "palette": [
+   [
+    "burnt plum",
+    "#5f3d52"
+   ],
+   [
+    "cinder black",
+    "#3b3838"
+   ],
+   [
+    "dull copper",
+    "#a3704c"
+   ]
+  ],
+  "kit": "a pair of long iron smith's tongs",
+  "variant": "long smith's tongs",
+  "work": "Smithing: forges kitchen and workshop knives at the forge",
+  "disposition": "Violent",
+  "before": "A back-alley smith who forged knives for street gangs",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A hinged iron collar is locked round her neck, its front smooth and plain all the way round, and a rough iron cuff on each wrist is fastened to a heavy waist-high chain that runs to the forge.",
+  "jobPiece": "a pair of smith's tongs",
+  "keepsake": ""
+ }
+]

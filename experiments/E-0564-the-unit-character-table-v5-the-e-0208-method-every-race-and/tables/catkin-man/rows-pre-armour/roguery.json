@@ -1,0 +1,188 @@
+[
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-1",
+  "name": "Catkin sweet-natured Salon courtier",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A sweet, easily flattered catkin courtier whose honest smile wins every heart in the Salon.",
+  "personality": "sweet, honest, trusting, easily flattered",
+  "expression": "a warm, open smile with a faint blush",
+  "face": "a calico cat's face, mostly white fur with a large orange patch around the left eye and a small black patch at the base of the right ear, a white muzzle, a pink nose, a strong adult jaw, wide clear blue eyes, short fluffy ginger hair growing out of his crown fur and falling between his upright ears",
+  "body": "hunk",
+  "bodyText": "muscular hunk furry build, firm full chest and defined stomach, soft white fur with a pure white chest, a few orange and black patches on the shoulders and back, a ginger-and-white tail",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open shirt off one shoulder",
+  "clothes": "a loose peach silk shirt with full sleeves, half unbuttoned and slipping off one shoulder to bare the shoulder and one side of his furry chest, tucked into high-waisted fitted white trousers with a lilac silk sash, a lilac enamel flower brooch at the collar, soft white ankle boots",
+  "palette": [
+   [
+    "peach",
+    "#fbc29b"
+   ],
+   [
+    "white",
+    "#fffdf7"
+   ],
+   [
+    "lilac",
+    "#c4a3e0"
+   ]
+  ],
+  "kit": "a bouquet of lilac and peach flowers and a small silver tea tray",
+  "variant": "bouquet and tray",
+  "work": "roguery: a courtier of the Salon, greeting guests with flowers, tea and sincere compliments"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-2",
+  "name": "Catkin ambitious court companion",
+  "archetypeFamily": "ambitious",
+  "twist": "An ambitious catkin companion who climbs from couch to council with charm and careful planning.",
+  "personality": "ambitious, charming, patient, calculating",
+  "expression": "a confident half-smile with a keen, hungry gaze",
+  "face": "a cheetah's face, sleek gold fur with small black spots, bold black tear lines from the eyes to the mouth, a cream muzzle, high sharp cheekbones, hungry amber eyes lined in dark fur, small round ears, long slick black hair pulled back from his crown into a high smooth tail",
+  "body": "hunk",
+  "bodyText": "muscular hunk furry build, broad shoulders, a trim waist and long powerful legs, short glossy gold fur with black spots, a cream chest and stomach, a long tail ringed in black at the tip",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted silk tunic over leggings",
+  "clothes": "a close royal plum silk tunic to mid-thigh, woven with fine gold thread and moulded to his chest and waist, long tight sleeves, both sides slit to the hip over fitted rose silk leggings, a broad gold collar set with rose stones, a narrow gold belt, pointed plum slippers",
+  "palette": [
+   [
+    "royal plum",
+    "#6a1b6e"
+   ],
+   [
+    "gold thread",
+    "#dcb24c"
+   ],
+   [
+    "rose silk",
+    "#f08fa8"
+   ]
+  ],
+  "kit": "heavy gold signet rings and a tall gold wine goblet",
+  "variant": "rings and goblet",
+  "work": "roguery: a companion of the Salon, entertaining councillors and winning their favour for the company"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-3",
+  "name": "Catkin gentle ballad courtier",
+  "archetypeFamily": "gentle giant",
+  "twist": "A big, tender catkin courtier who sings low ballads and keeps lonely guests quiet company.",
+  "personality": "tender, gentle, patient, affectionate",
+  "expression": "a soft, sleepy-eyed smile",
+  "face": "a lynx's broad face, honey-brown fur with a cream muzzle, thick cream cheek ruffs, long dark ear tufts, a wide blunt nose, heavy-lidded tender green eyes, long thick brown hair growing out of his crown fur and falling behind his ears to the chest, with aqua and gold beads on several locks",
+  "body": "bear",
+  "bodyText": "big heavy bear furry build, massive shoulders and arms, a thick furry chest and a soft round belly, plush honey-brown fur with faint darker flecks, a cream chest and belly, a short dark-tipped tail",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "silk loincloth with bead chains",
+  "clothes": "a snug aqua silk loincloth wrapped close around the hips under a flat dark cocoa leather belt with nothing hanging from it, several strands of honey-amber beads and fine gold chain looped over his bare furry chest above a bare belly, wide gold bangles on both wrists and upper arms, dark cocoa cord anklets, bare feet",
+  "palette": [
+   [
+    "aqua",
+    "#5fc7c4"
+   ],
+   [
+    "honey",
+    "#e6ac4e"
+   ],
+   [
+    "dark cocoa",
+    "#4a2e26"
+   ]
+  ],
+  "kit": "a small round-bodied wooden lute and two plump aqua silk cushions",
+  "variant": "round lute",
+  "work": "roguery: a courtier of the Salon, singing ballads and keeping lonely guests company",
+  "lowerGarment": "a snug aqua silk loincloth wrapped close around the hips"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-4",
+  "name": "Catkin etiquette master",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A precise, elegant catkin master of etiquette who perfects every bow and teaches Salon courtesy with care.",
+  "personality": "precise, elegant, demanding, patient, courteous",
+  "expression": "a composed, appraising look with one brow lifted and a faint approving smile",
+  "face": "a broad, handsome British-blue cat's face, dense plush slate-grey fur, a pale silver muzzle and chin, full rounded cheeks over a strong square jaw, a short broad dark-grey nose, small rounded ears set wide apart, steady deep green eyes under neat straight brows; short silver-grey hair growing out of his crown fur, combed into a crisp side parting with one smooth wave, clear of his ears",
+  "body": "bara",
+  "bodyText": "bara furry build, a broad deep chest, sculpted abs, thick arms and powerful thighs; dense slate-grey fur with a pale silver furry chest, a thick plush slate-grey tail",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tailored long court coat",
+  "clothes": "a forest-green long court coat cut close over his broad chest and narrow waist, buttoned high with a row of old-gold buttons, flaring into stiff knee-length skirts with deep old-gold-embroidered cuffs, over a carnation-pink silk waistcoat and a neatly folded carnation-pink cravat at the throat; fitted forest-green breeches buckled at the knee, white silk stockings and polished black buckled shoes",
+  "palette": [
+   [
+    "forest green",
+    "#24563f"
+   ],
+   [
+    "old gold",
+    "#c39a45"
+   ],
+   [
+    "carnation pink",
+    "#e98aa0"
+   ]
+  ],
+  "kit": "a silver-tipped ebony walking cane and a pair of white kid gloves",
+  "variant": "silver-tipped walking cane",
+  "work": "Roguery: teaches courtly etiquette, bows and Salon manners to the courtiers"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-5",
+  "name": "Catkin world-weary Salon beauty",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A bored, beautiful catkin who has heard every compliment and answers them with dry wit.",
+  "personality": "bored, witty, elegant, cynical",
+  "expression": "half-lidded eyes and one faintly raised brow",
+  "face": "a pointed cat's elegant face, cream fur with a blue-grey mask over the muzzle and around the eyes, tall blue-grey ears, a long narrow muzzle, fine cheekbones, bored half-lidded blue eyes, long loose ash-grey hair growing out of his crown fur, parted in the centre and falling behind his ears to the waist",
+  "body": "lean",
+  "bodyText": "lean, long-limbed furry build, narrow waist and light defined muscle, silky cream fur with a pale ivory chest, blue-grey hands, feet and slim tail",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "trailing silk robes",
+  "clothes": "loose layered grey-lilac silk robes trailing to the floor, a high folded collar closed at the throat, very long wide sleeves lined in ink silk, a broad ink sash tied loosely at the waist, champagne embroidery along the collar and hems, ink velvet slippers",
+  "palette": [
+   [
+    "grey lilac",
+    "#a69db5"
+   ],
+   [
+    "ink",
+    "#2b2740"
+   ],
+   [
+    "champagne",
+    "#ecd9b0"
+   ]
+  ],
+  "kit": "a champagne silk folding fan with dark ribs and a shallow silver wine cup",
+  "variant": "folding fan",
+  "work": "roguery: a courtier of the Salon, amusing noble guests with dry conversation over wine"
+ }
+]

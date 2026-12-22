@@ -1,0 +1,230 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-1",
+  "name": "Catkin pirate-captain thrall",
+  "archetypeFamily": "born leader",
+  "twist": "A commanding catkin pirate captain who barks orders at every pit fighter and bows to nobody.",
+  "personality": "commanding, proud, defiant, loud, fearless",
+  "expression": "a fierce glare and a mocking sneer that bares his gold fang",
+  "face": "a sharp, handsome adult leopard face, golden fur with crisp black rosettes over the brow and cheeks, a cream muzzle and chin, a strong angular jaw, a straight dark-rose nose, bold black brow markings over narrow sea-green eyes, rounded black-backed ears, one gold fang showing at the corner of his mouth; long black hair growing from his crown fur, slicked straight back and tied in a low tail at the nape, the ears clear",
+  "body": "hunk",
+  "bodyText": "tall, broad-shouldered hunk furry build, a hard furry chest and flat abs in cream fur, golden rosetted fur over strong arms and flanks, a long spotted tail",
+  "mark": "fang or ear: one gold fang",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest (sleeveless captain's coat)",
+  "clothes": "a sleeveless faded navy wool captain's coat with a high turned-back collar and long tails, its tarnished brass buttons hanging undone so it falls open over his bare furry chest and abs, the hem frayed and one tail torn; fitted salt-stained buff breeches tucked into scuffed brown hide knee boots, a worn brown hide belt with a plain brass buckle",
+  "palette": [
+   [
+    "faded navy",
+    "#3f4d66"
+   ],
+   [
+    "salt-stained buff",
+    "#b9a988"
+   ],
+   [
+    "tarnished brass",
+    "#a08447"
+   ]
+  ],
+  "kit": "a blunted boarding cutlass with a battered brass bell guard",
+  "variant": "blunted boarding cutlass",
+  "work": "Intimidation: trains the pit fighters at the Training Pit, barking orders through their bouts",
+  "disposition": "Defiant",
+  "before": "A pirate captain who commanded a raiding sloop",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit to a ring between his shoulder blades, framing his bare chest, with a rough iron cuff on his left wrist, another rough iron cuff on his right wrist, and a riveted iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a blunted boarding cutlass",
+  "keepsake": "a tarnished brass compass on a cord",
+  "lowerGarment": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-2",
+  "name": "Catkin tavern-bouncer thrall",
+  "archetypeFamily": "lazy slacker",
+  "twist": "An easygoing catkin tavern bouncer who ends every brawl calmly and never raises his voice.",
+  "personality": "easygoing, calm, unhurried, good-natured",
+  "expression": "a relaxed, half-lidded easy smile",
+  "face": "a wide, friendly adult ginger tabby face, bright orange fur with darker orange stripes across the brow and cheeks, a white muzzle and chin, plump cheek fluff, a broad pink nose, long white whiskers, sleepy heavy-lidded amber eyes, round upright ears; a shaggy mop of dark-copper hair growing out of his crown fur, falling between and behind the ears",
+  "body": "musclegut",
+  "bodyText": "big musclegut furry build, thick powerful arms and shoulders, a broad chest and heavy round belly in white fur, orange striped fur down the arms and flanks, a thick ringed tail",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long loose oatmeal sackcloth shirt reaching mid-thigh, its sleeves torn off at the shoulder to bare his thick striped arms, cinched over his round belly with a knotted rope belt; loose ash-brown rough trousers patched at the knees, faded teal cloth wraps round both forearms, bare feet",
+  "palette": [
+   [
+    "oatmeal",
+    "#b8aa8c"
+   ],
+   [
+    "ash brown",
+    "#6d5f50"
+   ],
+   [
+    "faded teal",
+    "#5f8580"
+   ]
+  ],
+  "kit": "a padded sparring club wrapped in stitched canvas",
+  "variant": "padded sparring club",
+  "work": "Intimidation: trains the pit fighters at the Training Pit, calmly breaking up their sparring brawls",
+  "disposition": "Unruffled",
+  "before": "A bouncer at a rowdy harbour tavern",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A broad rough-hide collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a padded sparring club",
+  "keepsake": "",
+  "lowerGarment": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-3",
+  "name": "Catkin masked bailiff thrall",
+  "archetypeFamily": "masked mystery",
+  "twist": "A silent masked catkin bailiff who collects the stubborn and reveals nothing about himself.",
+  "personality": "silent, cold, watchful, secretive",
+  "expression": "a still, closed mouth and a steady, unreadable stare through the mask",
+  "face": "a lean adult smoky leopard face with dark grey fur, black rosettes and a paler ash-grey muzzle, a carved ochre wooden half-mask covering his brow, eyes and the bridge of his nose, glowing yellow eyes behind its narrow eyeholes, a firm square chin, long dark whiskers, rounded black-backed ears, short sleek fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "sleek, compact hunk furry build, firm chest, tight waist, strong thighs, dark grey fur patterned with black rosettes, ash-grey furry chest, long thick spotted tail",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide suit with a wooden half-mask",
+  "clothes": "a close-fitting grey-brown hide suit laced down the front and along both arms with midnight-blue cord, worn pale and patched at the thighs, low round neckline, soft midnight-blue cloth boots, a carved ochre wooden half-mask with a chipped edge",
+  "palette": [
+   [
+    "grey-brown hide",
+    "#675a4f"
+   ],
+   [
+    "mask ochre",
+    "#b18a52"
+   ],
+   [
+    "midnight",
+    "#2f3646"
+   ]
+  ],
+  "kit": "a ring of iron keys",
+  "variant": "iron key ring",
+  "work": "Intimidation: fetches stubborn captives from their cells and brings them to the Training Pit",
+  "disposition": "Cold",
+  "before": "A masked bailiff who seized debtors by night",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "He wears only a thin rawhide cord collar tied close round his throat.",
+  "jobPiece": "a ring of iron keys",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-4",
+  "name": "Catkin gang-enforcer thrall",
+  "archetypeFamily": "bad boy",
+  "twist": "A grinning catkin gang enforcer who scares newcomers easily and bows to nobody.",
+  "personality": "cocky, rough, fearless, stubborn",
+  "expression": "a wide, threatening grin with bared fangs",
+  "face": "a rugged adult black house cat face with dense black fur and a dark smoke-grey muzzle, a short broad nose, a strong square jaw, thick angled brows, bright lime eyes, large pointed ears each pierced with a small iron ring, short black hair slicked back between the ears",
+  "body": "bara",
+  "bodyText": "hulking bara furry build, huge pecs, sculpted abs, thick neck and heavy arms, black fur with one white spot in the middle of his furry chest, thick black tail",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a closed faded-black knitted jersey with long tight sleeves and a round neck, slashed by wide ragged rips across the chest, ribs and back that show his black fur and hard muscle, ending at the waist, two of the rips pulled together with coarse rust-red stitches; tight dull khaki trousers rolled to mid-calf, a narrow rust-red cloth belt with nothing hanging from it, bare feet",
+  "palette": [
+   [
+    "faded black",
+    "#454144"
+   ],
+   [
+    "dull khaki",
+    "#8d8359"
+   ],
+   [
+    "rust",
+    "#935638"
+   ]
+  ],
+  "kit": "a wooden cudgel",
+  "variant": "wooden cudgel",
+  "work": "Intimidation: keeps unruly newcomers in line as the Training Pit trainer's muscle",
+  "disposition": "Menacing",
+  "before": "An enforcer for a harbour street gang",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron cuff bites into each thick wrist over the jersey sleeve, the two joined by a short dark chain, and a wide rawhide collar holds a short broken chain that hangs down over the torn front of the jersey.",
+  "jobPiece": "a wooden cudgel",
+  "keepsake": "",
+  "lowerGarment": "tight dull khaki trousers rolled to mid-calf"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-5",
+  "name": "Catkin prison-guard thrall",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A detached catkin prison guard for hire who accepts his own chains without surprise.",
+  "personality": "detached, weary, practical, unsentimental",
+  "expression": "a flat, tired look with a faintly raised brow",
+  "face": "a weathered, handsome adult lynx face with sandy-grey fur, a pale cream muzzle and a thick white ruff along the jaw, a long blunt nose, faint dark stripes on the cheeks, heavy-lidded tired green eyes, tall ears with long black tufts, short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "broad bara furry build, massive shoulders, deep chest, sculpted abs, thick sandy-grey fur with a white furry chest, large paws, short black-tipped bobtail",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long watchman's cloak",
+  "clothes": "a heavy ankle-length dusk-blue wool watchman's cloak with a short shoulder cape and a frayed hem, over a loose, shapeless grey tunic to the knees, loose grey trousers and worn, cracked brown boots",
+  "palette": [
+   [
+    "dusk blue",
+    "#475569"
+   ],
+   [
+    "shapeless grey",
+    "#8a8883"
+   ],
+   [
+    "boot brown",
+    "#5a4638"
+   ]
+  ],
+  "kit": "an iron watch lantern",
+  "variant": "iron watch lantern",
+  "work": "Intimidation: walks the night watch over the captives and stares down any troublemaker",
+  "disposition": "Resigned",
+  "before": "A hired guard in other lords' prisons",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "an iron watch lantern",
+  "keepsake": ""
+ }
+]

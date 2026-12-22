@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-1",
+  "name": "Catkin fairy-glamour stage actress",
+  "archetypeFamily": "idol / diva",
+  "twist": "A celebrated catkin actress who fights with fairy glamour and charms every crowd she meets.",
+  "personality": "charming, confident, warm, dramatic, generous",
+  "expression": "a radiant, inviting smile with bright, sure eyes",
+  "face": "fair skin with a soft rose tint on the cheeks, a graceful adult oval face, high cheekbones, a slim straight nose and full mauve-tinted lips; large luminous green eyes with slit pupils and long lashes; pale mint hair in long loose waves past her shoulder blades, small mauve and white flowers set along one side; white cat ears with cream tips",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light dancer's muscle, fair smooth skin on her bare back and one bare arm; a long silky white tail with cream bands",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "asymmetric gown with a bare back",
+  "clothes": "petal-mauve silk theatre gown, fitted through the bodice, with one full trailing sleeve and the other arm and shoulder bare, the back open to the waist, an evening-green sash tied at the side, a long skirt cut in overlapping petal panels lined in firefly yellow-green, evening-green heeled stage slippers",
+  "palette": [
+   [
+    "firefly",
+    "#d8f26b"
+   ],
+   [
+    "petal mauve",
+    "#d59ae0"
+   ],
+   [
+    "evening green",
+    "#175244"
+   ]
+  ],
+  "kit": "a painted half-mask on a slim handle, edged with tiny firefly-coloured fairy lights, and a shimmer of glamour dust that changes the colours of her gown",
+  "variant": "glamour stage mask",
+  "work": "Artistry: acts and sings the leading roles in the company's evening plays"
+ },
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-2",
+  "name": "Catkin fairy-lore naturalist",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A studious catkin who collects fairy lore and has read every bargain ever written.",
+  "personality": "curious, studious, shy with strangers, eager, kind",
+  "expression": "a wide-eyed, absorbed look with a small excited smile",
+  "face": "light tan skin, a soft heart-shaped adult face with a rounded nose, thick expressive brows and a warm wide mouth; brown-green eyes with slit pupils behind round brass spectacles; dark brown hair in a full, springy curly bob to the jaw; ruddy cat ears with fine darker ticking",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips and soft arms, light tan skin; a ruddy ticked tail with a dark tip",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "naturalist's dress",
+  "clothes": "long toadstool-red and pale-fern checked wool dress with a buttoned front, a round white collar and sleeves rolled to the elbow, a wide ink-blue belt with small specimen pouches, a full skirt to the calf, ink-blue stockings, sturdy brown laced boots and a brown leather satchel",
+  "palette": [
+   [
+    "toadstool red",
+    "#c8402f"
+   ],
+   [
+    "pale fern",
+    "#b7d19a"
+   ],
+   [
+    "ink blue",
+    "#2c4a8a"
+   ]
+  ],
+  "kit": "a small brass-and-glass lantern with a tiny winged fairy light glowing inside, and a thick field book of ink drawings of toadstools and wings",
+  "variant": "fairy lantern",
+  "work": "Lore: copies old fairy tales and bargains as the library's scribe"
+ },
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-3",
+  "name": "Catkin marsh-light whisperer",
+  "archetypeFamily": "mysterious",
+  "twist": "A whispering catkin whom the marsh lights follow and who never tells what they ask.",
+  "personality": "secretive, soft-spoken, calm, watchful, alluring",
+  "expression": "a faint closed-lip smile with a steady, half-lidded gaze",
+  "face": "dusky brown skin, a long adult face with sculpted cheekbones, a strong straight nose, dark full lips and thin arched brows; glowing pale-blue eyes with slit pupils; very long, heavy, straight dark green hair parted in the centre and falling to her thighs; smoky-black cat ears",
+  "body": "voluptuous",
+  "bodyText": "tall, with a very full bust, a defined waist, wide hips and soft strong thighs, smooth dusky brown skin; a long smoky-black tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "velvet sheath gown",
+  "clothes": "dark moss velvet sheath gown fitted closely from shoulder to ankle, a wide square neckline showing her collarbones, long tight sleeves ending in points over the hands, a narrow peat-brown braided cord belt set with one wisp-blue glass stone, a short slit at the calf and soft peat-brown hide boots",
+  "palette": [
+   [
+    "moss velvet",
+    "#2e4a22"
+   ],
+   [
+    "wisp blue",
+    "#74e0ff"
+   ],
+   [
+    "peat",
+    "#3b2b24"
+   ]
+  ],
+  "kit": "five drifting will-o'-the-wisps, small round flames of pale blue light that float close around her",
+  "variant": "will-o'-the-wisps",
+  "work": "Nature: tends the farm's water garden, growing reeds, cress and water lilies"
+ },
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-4",
+  "name": "Catkin fairy-court envoy",
+  "archetypeFamily": "schemer",
+  "twist": "A polished catkin envoy who makes contracts with fairy lords and always reads the last line.",
+  "personality": "clever, polite, patient, calculating, self-assured",
+  "expression": "a small knowing smile with one brow slightly raised",
+  "face": "beige skin, a refined angular adult face with a pointed chin, a narrow nose and neat berry-red lips; almond-shaped violet-brown eyes with slit pupils and a fine line of verdigris on the lids; rose-brown hair swept smoothly into a sleek low twist held by a moth-shaped verdigris pin; cream cat ears with soft tabby stripes and small berry-red drop earrings",
+  "body": "slender",
+  "bodyText": "slim and elegant, long legs, a narrow waist, straight poised shoulders, light muscle along her bare back, beige skin; a slim cream tabby tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "high-collared dress with a bare back and slit",
+  "clothes": "pale moth-silk dress with a tall stiff collar and a smooth covered front, the back bare from the collar to the waist, fitted sleeves with royal-berry cuffs, a broad royal-berry waist sash with a verdigris clasp, a straight ankle-length skirt with fine moth-wing embroidery and one slit to mid-thigh, royal-berry heeled shoes",
+  "palette": [
+   [
+    "moth silk",
+    "#cfbfa6"
+   ],
+   [
+    "royal berry",
+    "#93205f"
+   ],
+   [
+    "verdigris",
+    "#4f9e8a"
+   ]
+  ],
+  "kit": "a rolled fairy contract of pale bark-paper closed with a glowing berry-red wax seal, its loose verdigris ribbons of light binding whoever breaks it, and a long silver quill",
+  "variant": "binding fairy contract",
+  "work": "Negotiation: brokers the company's trade deals and settles terms with merchants"
+ }
+]

@@ -1,0 +1,163 @@
+[
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-1",
+  "name": "Korean four-elements guardian",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A calm Korean guardian who balances fire, water, wood and stone with slow, steady hands.",
+  "personality": "calm, steady, patient, protective",
+  "expression": "level, quiet gaze, closed mouth",
+  "face": "a Korean face with light tan skin, high wide cheekbones, a straight nose and a strong square jaw; single-lidded steady brown eyes under thick straight brows; black hair in a neat high topknot, a short full black beard",
+  "body": "bara",
+  "bodyText": "massive bara build, light tan skin, huge rounded pecs, sculpted abs, thick shoulders and forearms",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare back and shoulders, separate sleeves",
+  "clothes": "a balance-white ramie tunic to mid-thigh with a tall stiff collar, smooth over the chest and fully backless to the waist, its leaf-green edging running round the bare shoulders, separate wide white sleeves tied on at the upper arms with leaf-green cords, a broad river-blue sash, loose river-blue trousers tied at the ankles, white cloth boots",
+  "palette": [
+   [
+    "balance white",
+    "#f4f0e4"
+   ],
+   [
+    "river blue",
+    "#2d73a8"
+   ],
+   [
+    "leaf green",
+    "#5c9c3f"
+   ]
+  ],
+  "kit": "four fist-sized elements circling him: a flame, a ball of clear water, a knot of living green wood and a smooth grey stone",
+  "variant": "four circling elements",
+  "work": "Nature: waters, warms and turns the soil of the farm's vegetable beds",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-2",
+  "name": "Japanese battlefield potter",
+  "archetypeFamily": "craftsman",
+  "twist": "A proud Japanese potter who shapes battlefield clay, water and flame like a favourite bowl.",
+  "personality": "proud, focused, hands-on, gruffly warm",
+  "expression": "absorbed look with a small satisfied smile",
+  "face": "a mature-looking Japanese face with light tan skin, full cheeks, a broad nose and laugh lines; narrow warm brown eyes under heavy brows; short greying black hair under a knotted celadon headcloth, salt-and-pepper stubble on a wide jaw",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, light tan skin, heavy chest, very thick forearms and strong broad hands",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the arms and belly",
+  "clothes": "a tight cobalt-blue knit shirt streaked with wet clay, stretched over his chest, arms and round belly; a long clay-brown hide potter's apron split down the middle into two leg panels; forearms bound in celadon cloth strips; close grey leggings and split-toed work boots",
+  "palette": [
+   [
+    "cobalt glaze",
+    "#2348a0"
+   ],
+   [
+    "wet clay",
+    "#c07a58"
+   ],
+   [
+    "celadon",
+    "#b4dcc0"
+   ]
+  ],
+  "kit": "a spinning mass of wet clay ringed by a ribbon of water and a band of kiln flame, with a wooden shaping rib tucked in the apron",
+  "variant": "wheel-spun clay",
+  "work": "Crafting: turns wooden bowls, cups and ladles for the company stores",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-3",
+  "name": "Chinese novice storm mage",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A diligent Chinese novice who writes down every breeze and is learning storms one by one.",
+  "personality": "diligent, curious, honest, eager",
+  "expression": "bright, attentive eyes and a hopeful smile",
+  "face": "a handsome young adult Chinese face with fair skin, a slim straight nose, a clean firm jaw and smooth high cheekbones; wide-set curious blue-green eyes under straight dark brows; short aqua-black hair swept lightly to one side, clean-shaven",
+  "body": "hunk",
+  "bodyText": "fit hunk build, fair skin, firm full chest, flat defined stomach, strong shoulders and long muscular legs",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced tunic and close hose",
+  "clothes": "a skintight sky-blue hip-length tunic with a high collar and long close sleeves, laced down the front with silver cords through sprout-green leaf-shaped eyelets, every line of his chest and arms showing; close cream hose, a slim silver-corded belt with a small blank-covered notebook in a loop at the hip, soft sprout-green ankle boots",
+  "palette": [
+   [
+    "open sky",
+    "#74b9ea"
+   ],
+   [
+    "cream hose",
+    "#f6ecd2"
+   ],
+   [
+    "sprout",
+    "#9bd15a"
+   ]
+  ],
+  "kit": "two small whirling breezes, each paired with its own palm-sized raincloud, and a reed pen",
+  "variant": "paired winds and rains",
+  "work": "Lore: copies weather records and worn books as a scribe in the library",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-4",
+  "name": "Korean magma-and-ice challenger",
+  "archetypeFamily": "rival",
+  "twist": "A hot-headed Korean who hurls magma and ice to outdo the mage who beat him.",
+  "personality": "hot-headed, competitive, proud, stubborn",
+  "expression": "fierce glare with a challenging smirk",
+  "face": "a Korean face with light tan skin, sharp cheekbones, a strong straight nose and a hard angular jaw; narrow single-lidded blue-green eyes under slashing dark brows; short spiky hair, bright red on top and white at the sides and nape, clean-shaven",
+  "body": "hunk",
+  "bodyText": "hard, athletic hunk build, light tan skin, square pecs, cut abs, broad shoulders and a tight waist",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "harness over a bare torso",
+  "clothes": "two black hide straps crossed over his bare chest and joined by a heavy iron ring; one scorched black glove to the upper arm with glowing magma-orange seams, one frost-blue glove to the elbow; fitted wool trousers, slag black on one leg and magma orange on the other, under a plain iron-studded belt with nothing hanging from it; heavy black hide boots",
+  "palette": [
+   [
+    "magma",
+    "#f04e1a"
+   ],
+   [
+    "glacier",
+    "#7fd6ee"
+   ],
+   [
+    "slag black",
+    "#2d2a2b"
+   ]
+  ],
+  "kit": "a dripping ball of molten magma and a jagged block of blue ice, one for each gloved hand",
+  "variant": "magma and ice",
+  "work": "Athletics: splits logs and hauls water in the Work Yard",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "orcish",
+  "lowerGarment": "fitted wool trousers, slag black on one leg and magma orange on the other"
+ }
+]

@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-1",
+  "name": "Nordic rune-stone seeress",
+  "archetypeFamily": "holy saint",
+  "twist": "A peaceful Nordic rune-stone keeper who lets kind ancestors rest, speak and protect the living.",
+  "personality": "peaceful, kind, patient, protective",
+  "expression": "a soft, calm smile with warm, steady eyes",
+  "face": "a Nordic face of a grown woman, fair skin with a light rose on broad high cheekbones, a straight nose and full pale-pink lips, peaceful pale-blue eyes under light brows, long snow-white hair in a loose thick plait with soft strands at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, smooth fair skin with a rosy tint at the shoulders",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "seeress's ritual robe",
+  "clothes": "a long white wool seeress robe with wide sleeves and a modest square neck, loosely belted with a woven lichen-grey band, a grey wool mantle pinned by two round amber brooches, strings of big amber beads hung between them, soft grey hide boots; only her neck and hands show",
+  "palette": [
+   [
+    "seeress white",
+    "#f3f1ea"
+   ],
+   [
+    "amber",
+    "#e39a2f"
+   ],
+   [
+    "lichen grey",
+    "#8a9a8d"
+   ]
+  ],
+  "kit": "a set of palm-sized ancestor stones carved with simple knotwork and glowing soft amber, in a grey wool pouch",
+  "variant": "ancestor rune stones",
+  "work": "lore: curator who tends the old carved stones and tells visitors their histories in the museum",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-2",
+  "name": "Slavic haunted-clock maker",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A dry, guarded Slavic clockmaker who repairs haunted clocks and prefers their ghosts to company.",
+  "personality": "dry, guarded, clever, absorbed",
+  "expression": "a cool sidelong look with one brow slightly raised",
+  "face": "a Slavic face of a grown woman, pale cool skin, high wide cheekbones, a slim slightly upturned nose and a small dry mouth, absorbed grey eyes with dark lashes and faint shadows beneath, sleek black chin-length hair parted at the side and tucked behind one ear",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a neat waist and round hips, soft arms, pale cool skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted tailcoat with tight trousers",
+  "clothes": "a close-cut brass-gold wool tailcoat with a high mahogany collar and a double row of brass buttons closed to the throat, long tails behind, narrow mahogany trousers, a ghost-blue silk neckcloth, a slim belt of small tool loops and polished dark ankle boots; covered from neck to foot, cut close to her figure",
+  "palette": [
+   [
+    "clock brass",
+    "#c29a35"
+   ],
+   [
+    "ghost blue",
+    "#8fb4f5"
+   ],
+   [
+    "mahogany",
+    "#5e1f1c"
+   ]
+  ],
+  "kit": "a haunted brass mantel clock with a plain unmarked face and a small pale-blue ghost curling out of its open door, and a brass winding key",
+  "variant": "haunted brass clock",
+  "work": "smithing: makes fine gears, springs and lock parts at the forge",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-3",
+  "name": "Nordic fox-stole charmer",
+  "archetypeFamily": "gyaru",
+  "twist": "A fashionable, chatty Nordic whose fox-fur stole is a spirit with excellent taste and sharp teeth.",
+  "personality": "chatty, stylish, confident, generous",
+  "expression": "a bright, glossy-lipped smile with sparkling eyes",
+  "face": "a Nordic face of a grown woman, lightly sun-tanned skin, broad high cheekbones with a warm glow, a short straight nose and full glossy coral lips, glamorous blue eyes with long lashes and violet-tinted lids, voluminous golden-blond waves with pink streaks falling past her shoulders, big gold hoop earrings",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, smooth lightly sun-tanned skin on bare shoulders and legs",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-the-shoulder short wrap dress",
+  "clothes": "a violet satin wrap dress worn off both shoulders, with a structured deep crossed neckline, a wide gold sash and a thigh-length skirt whose folded edges show a leopard-patterned lining, stacked gold bangles, a gold anklet and heeled violet satin slippers; shoulders, cleavage and legs show",
+  "palette": [
+   [
+    "fox orange",
+    "#f27d2f"
+   ],
+   [
+    "satin violet",
+    "#8d4fc9"
+   ],
+   [
+    "glitter gold",
+    "#ffdb70"
+   ]
+  ],
+  "kit": "a living fox-fur stole, a slim orange fox spirit with a cream-tipped tail, bright golden eyes and small sharp teeth, draped around her upper arms",
+  "variant": "fox-fur stole spirit",
+  "work": "tailoring: cuts and sews fine dresses and fur trims at the sewing table",
+  "heritage": "nordic",
+  "skin": "tanned",
+  "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-4",
+  "name": "Slavic lantern spirit hunter",
+  "archetypeFamily": "sadist",
+  "twist": "A laughing, theatrical Slavic spirit hunter who openly delights in the fear of her captives.",
+  "personality": "cruel, theatrical, gleeful, fearless",
+  "expression": "a wide, wicked laughing grin with gleaming eyes",
+  "face": "a Slavic face of a grown woman, fair skin with freckles over sharp high cheekbones, a narrow arched nose, a pointed chin and wide crimson-painted lips, gleaming pale-blue eyes under thin arched brows, a wild cloud of dark copper curls to the shoulder blades",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, fair skin with freckles over the shoulders and collarbones",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "boned mermaid gown",
+  "clothes": "a cruel-crimson satin mermaid gown, strapless with a firm boned bodice and black lacing down the back, moulded close to the knee and flaring into a black-lined hem, long black satin gloves above the elbow, a black velvet choker with a blue glass drop and black heeled boots; shoulders, collarbones and upper back show",
+  "palette": [
+   [
+    "cruel crimson",
+    "#c2143a"
+   ],
+   [
+    "glove black",
+    "#15131b"
+   ],
+   [
+    "spirit blue",
+    "#63c7ff"
+   ]
+  ],
+  "kit": "a barred silver hand lantern on a short chain, with small frightened blue spirits glowing inside",
+  "variant": "spirit-cage lantern",
+  "work": "intimidation: breaks in defiant new thralls for the thrall master",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ }
+]

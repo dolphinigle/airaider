@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-1",
+  "name": "Japanese noodle-stall owner thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A calm, teasing Japanese noodle-stall owner who feeds guards and captives with the same smile.",
+  "personality": "calm, teasing, warm, capable",
+  "expression": "a relaxed, knowing smile with one brow slightly raised",
+  "face": "a Japanese face, a grown woman in her thirties; fair skin, a soft oval face, gently drooping hazel eyes, straight dark brows, a small straight nose and full lips; dark chocolate hair in a messy high bun tied with a strip of red cloth, loose strands at the nape and cheeks",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, fair skin on her round shoulders, smooth arms and bare legs",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "low-necked tavern dress with a pinned-up skirt",
+  "clothes": "a worn tavern dress with a faded plum bodice laced up the front in soot-brown cord, a low square neckline showing cleavage, short puffed broth-cream sleeves sitting just below the bare shoulders, a full faded plum skirt with mended seams pinned up at the front to mid-thigh over a frayed broth-cream petticoat, a small soot-brown cloth pouch at the waist and scuffed brown shoes; shoulders and legs show",
+  "palette": [
+   [
+    "faded plum",
+    "#7c5068"
+   ],
+   [
+    "broth cream",
+    "#e2d2ae"
+   ],
+   [
+    "soot brown",
+    "#5a473b"
+   ]
+  ],
+  "kit": "a deep bamboo noodle strainer basket with a long wooden handle",
+  "variant": "noodle strainer",
+  "work": "Cooking: boils and serves the noodles in the mess hall",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Unruffled",
+  "before": "The owner of a busy night noodle stall",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a long-handled bamboo noodle strainer basket",
+  "keepsake": "a strip of her old red stall curtain, worn as a hair tie"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-2",
+  "name": "Korean pancake-seller thrall",
+  "archetypeFamily": "genki",
+  "twist": "A lively Korean pancake seller who flips breakfast for everyone and calls out every fresh batch.",
+  "personality": "lively, loud, friendly, tireless",
+  "expression": "a wide, open grin with bright eyes",
+  "face": "a Korean face, a grown woman in her twenties; peach-fair skin, high rounded cheekbones, a defined jaw, bright brown single-lidded eyes, a short straight nose and a wide smiling mouth; strawberry-pink hair in a bouncy high side tail with a wispy fringe",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, peach-fair skin on her bare shoulders, midriff and legs",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a flour-white sackcloth band top folded double and knotted at the back, a short faded mustard wrap skirt with a frayed hem over plain sackcloth shorts, a small washed-red waist apron stained with batter, midriff, shoulders and legs bare, cloth-wrapped feet",
+  "palette": [
+   [
+    "flour white",
+    "#dfd6c2"
+   ],
+   [
+    "faded mustard",
+    "#b89a4c"
+   ],
+   [
+    "washed red",
+    "#a45a4e"
+   ]
+  ],
+  "kit": "a flat round iron griddle pan with a short handle",
+  "variant": "iron griddle pan",
+  "work": "Cooking: fries the breakfast pancakes in the kitchen",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Cheerful survivor",
+  "before": "A market pancake seller with a loud morning call",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "light",
+  "restraint": "She wears a hinged collar of rough dark iron round her neck, its front smooth and plain all the way round, with no chain.",
+  "jobPiece": "a flat round iron griddle pan",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-3",
+  "name": "Chinese steamed-bun maker thrall",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A sleepy Chinese steamed-bun maker who kneads slowly and accepts each day as it comes.",
+  "personality": "sleepy, easy-going, accepting, gentle",
+  "expression": "drowsy and resigned, with half-closed eyes and a faint, tired smile",
+  "face": "a Chinese face, a grown woman in her late twenties; fair skin, a smooth heart-shaped face with a mature jaw, half-lidded dark eyes with long lashes, soft level brows, a low-bridged nose and full pale lips; long tousled smoke-grey hair falling loose past her shoulders, parted off-centre",
+  "body": "curvy",
+  "bodyText": "a soft hourglass figure with a full bust, a clear waist and round hips, fair skin on her bare arms and collarbones",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an oversized sleeveless dough-beige linen shirt with a low drooping neck over a steam-grey cloth band, wide armholes, half tucked into a gathered dull blue calf-length skirt with a patched hem, arms and collarbones bare, worn cloth slippers",
+  "palette": [
+   [
+    "dough beige",
+    "#d3c3a0"
+   ],
+   [
+    "steam grey",
+    "#9c9d99"
+   ],
+   [
+    "dull blue",
+    "#6a7d92"
+   ]
+  ],
+  "kit": "a stack of three small round bamboo steamers with a woven lid",
+  "variant": "bamboo steamers",
+  "work": "Cooking: kneads and steams the buns in the kitchen",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Resigned",
+  "before": "A steamed-bun maker at a quiet teahouse",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "She wears a thin rope belt tied round her waist with one small blank wooden tag hanging at the side.",
+  "jobPiece": "a stack of three small bamboo steamers",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-4",
+  "name": "Chinese wok-cook thrall",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A fiery Chinese wok cook who runs the hottest stove and shouts back at every guard.",
+  "personality": "fiery, proud, stubborn, hard-working",
+  "expression": "an angry glare with bared teeth and a mocking curl of the lip",
+  "face": "a Chinese face, a grown woman in her late twenties; light tan skin, sharp high cheekbones, a firm jaw, upswept amber eyes, thick slanted brows and a straight nose; flame-red hair pulled into a short spiky tail, jagged strands over her forehead",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle with firm shoulders, defined arms, a tight waist and strong thighs, light tan skin on her bare arms, shoulders and upper back",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "halter bodice with fitted trousers",
+  "clothes": "a scorched crimson heavy-cotton bodice with a high halter neck, laced tightly down the back and edged in worn brass-coloured braid, shoulders and arms bare, tight char-black trousers singed and patched at the knees, a narrow black cloth sash, scuffed flat boots",
+  "palette": [
+   [
+    "scorched crimson",
+    "#9b3b32"
+   ],
+   [
+    "char black",
+    "#37302d"
+   ],
+   [
+    "brass",
+    "#ab8640"
+   ]
+  ],
+  "kit": "a broad, fire-blackened iron wok with two loop handles",
+  "variant": "iron wok",
+  "work": "Cooking: runs the hottest stove in the kitchen",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Defiant",
+  "before": "The head wok cook of a crowded city restaurant",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "She wears a rough dark iron manacle on each wrist, the two joined by a short iron chain, and a riveted iron collar round her neck.",
+  "jobPiece": "a fire-blackened iron wok",
+  "keepsake": "a small plain brass ladle charm on a cord"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-5",
+  "name": "Korean royal food-taster thrall",
+  "archetypeFamily": "schemer",
+  "twist": "A polite Korean royal food taster who notices everything in the kitchen and quietly uses it.",
+  "personality": "polite, observant, clever, patient, secretive",
+  "expression": "a small, courteous smile with sharp, watchful eyes",
+  "face": "a Korean face, a grown woman in her early thirties; pale skin, a long slim face with high smooth cheekbones, narrow green single-lidded eyes, fine arched brows, a slender nose and thin rose lips; blue-black hair parted in the centre and drawn into a neat low chignon",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, pale skin on her long neck and slim hands",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "palace cook's double-breasted coat",
+  "clothes": "a loose, threadbare palace cook's coat of faded celadon cotton to the knee, double-breasted with two rows of dark jade cloth buttons, a flat linen-white collar and long straight sleeves with darned turned-back cuffs, tied at the waist with a long linen-white apron tie; wide linen-white trousers worn thin at the hems, a soft, low dark jade cloth cap and worn flat shoes",
+  "palette": [
+   [
+    "faded celadon",
+    "#8fa58d"
+   ],
+   [
+    "linen white",
+    "#e0dac8"
+   ],
+   [
+    "dark jade",
+    "#4a6655"
+   ]
+  ],
+  "kit": "a covered white porcelain soup bowl with a small round lid",
+  "variant": "porcelain soup bowl",
+  "work": "Cooking: tastes and seasons every dish in the kitchen",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Schemer",
+  "before": "A royal food taster who served three queens",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a covered white porcelain soup bowl",
+  "keepsake": "a small silver tasting spoon tucked into her apron tie"
+ }
+]

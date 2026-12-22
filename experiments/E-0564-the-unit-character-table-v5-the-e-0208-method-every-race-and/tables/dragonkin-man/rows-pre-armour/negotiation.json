@@ -1,0 +1,187 @@
+[
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-1",
+  "name": "Dragonkin masked pearl trader",
+  "archetypeFamily": "masked mystery",
+  "twist": "A masked dragonkin who trades rare pearls by candlelight and never reveals whom he serves.",
+  "personality": "secretive, composed, polite, watchful",
+  "expression": "a faint, unreadable smile below the mask",
+  "face": "iridescent black scales with a blue-violet sheen, a pearl-pale lower jaw and throat, a long refined snout, a smooth bronze half-mask over the brow and upper snout, luminous white eyes behind it, slender spiralling black horns; no head hair: smooth scales over his crown between the horns",
+  "body": "hunk",
+  "bodyText": "tall hunk build, broad shoulders, firm chest and narrow waist, iridescent black scales, smooth pearl-coloured belly scales, a long slim tail",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted silk coat-dress",
+  "clothes": "a pearl-black silk coat-dress cut close from its high collar to the knee, a slanting row of nacre buttons from shoulder to hip, nacre piping along the seams, long pearl-black silk gloves, a narrow aged-bronze belt, slim black boots, only his masked face and tail showing",
+  "palette": [
+   [
+    "pearl black",
+    "#23272f"
+   ],
+   [
+    "nacre",
+    "#d9d4e3"
+   ],
+   [
+    "aged bronze",
+    "#7c5f34"
+   ]
+  ],
+  "kit": "a small bronze pearl scale and a sealed black lacquer box of rare pearls",
+  "variant": "pearl scales",
+  "work": "negotiation: trader, selling rare pearls for the company to private buyers"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-2",
+  "name": "Dragonkin jewel dealer",
+  "archetypeFamily": "narcissist",
+  "twist": "A gorgeous, vain dragonkin jewel dealer who wears his own stock and expects to be admired.",
+  "personality": "vain, charming, confident, demanding",
+  "expression": "a self-satisfied smile with one brow raised",
+  "face": "polished rose-gold scales, an ivory lower jaw and throat, a handsome tapered snout with high cheek ridges, sapphire-blue eyes under long lashes, lyre-shaped ivory horns capped with small blue gems, long wavy blond hair growing from his crown and falling behind the horns",
+  "body": "hunk",
+  "bodyText": "well-kept hunk build, full scaled chest, defined abs and a trim waist, mirror-polished rose-gold scales, smooth ivory belly scales, a sleek tail with gold rings",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-the-shoulder open robe",
+  "clothes": "a sapphire silk robe worn off both shoulders and open to the waist, tied with a rose-gold cord, tiers of rose-gold necklaces and blue gems over his bare scaled chest, jewelled armbands and rings, smooth ivory silk trousers, ivory slippers",
+  "palette": [
+   [
+    "sapphire",
+    "#1d4fb0"
+   ],
+   [
+    "ivory",
+    "#f3ead6"
+   ],
+   [
+    "rose gold",
+    "#d99a86"
+   ]
+  ],
+  "kit": "a velvet-lined jewel tray of cut stones and a rose-gold loupe on a chain",
+  "variant": "jewel tray and loupe",
+  "work": "negotiation: trader, valuing and selling the company's gems and jewellery"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-3",
+  "name": "Dragonkin cattle broker",
+  "archetypeFamily": "nice guy",
+  "twist": "An honest, friendly dragonkin cattle broker who shakes every hand and keeps every promise.",
+  "personality": "honest, friendly, dependable, hearty",
+  "expression": "a broad, open smile",
+  "face": "matt russet scales, a cream lower jaw and throat, a wide sturdy snout, rounded cheeks, heavy friendly brow ridges, kind brown eyes, wide ox-like horns the colour of pale horn with dark tips; no head hair: short blunt crown spines between the horns",
+  "body": "bear",
+  "bodyText": "big bear build, thick arms, heavy shoulders and a solid round middle, matt russet scales, broad cream belly scales, a thick heavy tail",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug quilted waistcoat",
+  "clothes": "a hunter-green quilted waistcoat buttoned snugly over his chest and round middle, a cream linen shirt tight on the upper arms with sleeves rolled to show russet scaled forearms, a wide chestnut leather belt, fitted chestnut-brown wool trousers, sturdy ankle boots",
+  "palette": [
+   [
+    "hunter green",
+    "#2f5d34"
+   ],
+   [
+    "cream",
+    "#f5ead0"
+   ],
+   [
+    "chestnut",
+    "#8a4b2c"
+   ]
+  ],
+  "kit": "a bundle of knotted tally cords and a fat leather coin purse",
+  "variant": "tally cords",
+  "work": "negotiation: broker, buying and selling cattle for the company at fair prices"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-4",
+  "name": "Dragonkin iron buyer",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent dragonkin who buys the company's iron and lets one steady look settle the price.",
+  "personality": "silent, steady, disciplined, fair",
+  "expression": "a level, unblinking stare with a closed mouth",
+  "face": "glossy steel-grey scales, a paler grey lower jaw, a square blunt snout, a heavy straight brow and strong jaw, unblinking silver eyes, blunt straight dark-grey horns; no head hair: flat plate-like scales over his crown",
+  "body": "bara",
+  "bodyText": "massive bara build, huge chest and shoulders, sculpted abs, thick arms and thighs, glossy steel-grey scales, pale grey belly scales, a heavy plated tail",
+  "mark": "",
+  "heightCm": 195,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted quartermaster's coat",
+  "clothes": "an oxide-red double-breasted quartermaster's coat buttoned to the throat and fitted over his great chest, two rows of pale brass buttons, stiff black shoulder boards, black cuffs, a broad black belt with a brass buckle, straight black trousers, polished black knee boots",
+  "palette": [
+   [
+    "oxide red",
+    "#8e3a2b"
+   ],
+   [
+    "black",
+    "#1f1e20"
+   ],
+   [
+    "pale brass",
+    "#d8c27a"
+   ]
+  ],
+  "kit": "a ring of small iron sample bars and a brass-bound ledger chest with a carrying handle",
+  "variant": "iron samples",
+  "work": "negotiation: trader, buying iron and ore for the company's forge"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-5",
+  "name": "Dragonkin tea merchant",
+  "archetypeFamily": "gentle giant",
+  "twist": "A large, soft-voiced dragonkin who trades in tea and lets worried customers take their time.",
+  "personality": "gentle, patient, soft-spoken, generous",
+  "expression": "a soft, reassuring smile with relaxed eyes",
+  "face": "matt fern-green scales, a pale yellow lower jaw and throat, a broad rounded snout with two long trailing whiskers, full cheeks, gentle amber eyes, rounded curled tea-brown horns; no head hair: smooth scales over his crown",
+  "body": "musclegut",
+  "bodyText": "huge musclegut build, big muscles with a big round belly, broad sloping shoulders, matt fern-green scales, pale yellow belly scales, a long thick tail with a rounded tip",
+  "mark": "",
+  "heightCm": 198,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "loose merchant's robe",
+  "clothes": "a loose celadon cotton tea merchant's robe crossed over the chest and falling to the ankles, wide elbow-length sleeves over a tea-brown under-robe, a wide apricot sash tied round his big belly, soft tea-brown cloth slippers",
+  "palette": [
+   [
+    "celadon",
+    "#a8c9a5"
+   ],
+   [
+    "apricot",
+    "#f0ad72"
+   ],
+   [
+    "tea brown",
+    "#6f4a2f"
+   ]
+  ],
+  "kit": "a small wooden tea chest with brass corners and a stack of little celadon tasting cups",
+  "variant": "tea chest and cups",
+  "work": "negotiation: trader, selling tea and settling supply deals with nervous customers"
+ }
+]

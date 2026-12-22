@@ -1,0 +1,163 @@
+[
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-1",
+  "name": "Chinese fairy-feast peach grower",
+  "archetypeFamily": "foodie",
+  "twist": "A jolly Chinese peach grower who feasts with the fair folk and always brings dessert.",
+  "personality": "jolly, generous, hearty, easy to please",
+  "expression": "a wide, rosy-cheeked grin",
+  "face": "a Chinese face with light tan skin, a broad round shape, full cheeks, a wide soft nose, thick straight brows and jolly single-lidded brown eyes; black hair in a full topknot with a twig of pink peach blossom through it; a thick, round, neatly combed black beard",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick arms, heavy shoulders and a broad strong back, light tan skin",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutouts, backless halter apron",
+  "clothes": "a short ripe-peach cotton halter apron embroidered with peaches and green leaves, tied at the neck and ending above the navel, his back, sides and lower belly bare; a thick honey-gold cord belt knotted with peach blossoms; loose orchard-green trousers gathered at the ankles; plain honey-brown cloth shoes",
+  "palette": [
+   [
+    "ripe peach",
+    "#f9a178"
+   ],
+   [
+    "orchard green",
+    "#6da544"
+   ],
+   [
+    "honey wine",
+    "#c9842b"
+   ]
+  ],
+  "kit": "a woven basket of softly glowing enchanted peaches, with a swirl of fairy-lit peach blossom petals",
+  "variant": "enchanted peaches",
+  "work": "Nature: tends the farm's peach trees, pruning, grafting and picking the fruit",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-2",
+  "name": "Japanese fairy-forest guard",
+  "archetypeFamily": "scary softie",
+  "twist": "A fierce-looking Japanese forest guard whose shoulders are always full of sleeping fairies.",
+  "personality": "gruff, protective, patient, secretly tender",
+  "expression": "a stern frown with soft eyes",
+  "face": "a Japanese face with light tan skin, a heavy square jaw, high hard cheekbones, a strong straight nose, thick angled brows and deep-set, stern gold-green eyes; long, rough dark green hair falling past his shoulders, a few small leaves caught in it; clean-shaven",
+  "body": "bara",
+  "bodyText": "a towering bara build with a massive chest, sculpted abs, huge shoulders and arms and thick thighs, light tan skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth with a vine pauldron",
+  "clothes": "a large pauldron of woven forest-green vines on one shoulder, held by a bark-brown strap across his bare chest; a short fitted forest-green loincloth edged with small leaves, on a plain bark-brown hide belt with nothing hanging from it; bark-brown hide forearm wraps and soft knee-high hide boots; bare abs and thighs",
+  "lowerGarment": "a short fitted forest-green loincloth edged with small leaves",
+  "palette": [
+   [
+    "forest shade",
+    "#2d5d3b"
+   ],
+   [
+    "fairy glow",
+    "#d8f59a"
+   ],
+   [
+    "bark umber",
+    "#664532"
+   ]
+  ],
+  "kit": "a handful of tiny winged fairies glowing pale yellow-green, and thick living vines that grasp at his command",
+  "variant": "grasping vines",
+  "work": "Nature: plants and tends the farm's young trees and hedges, and clears blight from the garden",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-3",
+  "name": "Korean moon-court messenger",
+  "archetypeFamily": "cool guy",
+  "twist": "A cool Korean moon-court messenger who steps between mirrors of water without wetting his boots.",
+  "personality": "cool, composed, reliable, quietly confident",
+  "expression": "a calm gaze with a faint half-smile",
+  "face": "a Korean face with fair, clear skin, a long oval shape, a slim straight nose, smooth high cheekbones, a sharp clean jaw and narrow, single-lidded cool lavender eyes under straight brows; short silver-lilac hair swept back from the forehead; clean-shaven",
+  "body": "lean",
+  "bodyText": "a lean, long-legged build with defined light muscle, a narrow waist and straight shoulders, fair skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced silk doublet-suit with split tails",
+  "clothes": "a close-fitted moon-pearl grey silk doublet with a high collar, laced down the front and along both sleeves with silver-green vine cord, short split tails behind lined in deep indigo; matching skintight pearl-grey trousers; a slim indigo sash; soft knee-high indigo boots with silver vine stitching",
+  "palette": [
+   [
+    "moon pearl",
+    "#c6cbd6"
+   ],
+   [
+    "pool indigo",
+    "#3b3f8f"
+   ],
+   [
+    "silver vine",
+    "#8fa7a3"
+   ]
+  ],
+  "kit": "a slim silver message tube with a plain moon clasp, and floating round mirrors of moonlit water",
+  "variant": "moonlit water mirrors",
+  "work": "Negotiation: carries offers between buyers and sellers for the trade office and settles the terms",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-4",
+  "name": "Japanese fae-bargain envoy",
+  "archetypeFamily": "gentleman",
+  "twist": "A courteous Japanese who bargains politely with the fair folk and always keeps his word.",
+  "personality": "courteous, honest, patient, gracious",
+  "expression": "a calm, polite half-smile",
+  "face": "a Japanese face with fair skin, a long refined shape, smooth high cheekbones, a straight fine nose, a narrow clean-shaven jaw and gentle dark brown single-lidded eyes under softly arched brows, the left eye clouded a pale silver; dark brown hair swept back from the forehead to the nape, one loose strand falling over the brow",
+  "body": "hunk",
+  "bodyText": "broad fair-skinned chest and shoulders, firm flat abs, a narrow waist and long, strong legs",
+  "mark": "eye: left eye clouded a pale silver",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long elven coat with a high closed collar",
+  "clothes": "a flowing deep-forest-green elven coat to the calves with a high closed collar and a small moss-gold leaf clasp at the throat, fitted through the chest and waist and falling below the belt in long split panels, winding moss-gold vine embroidery along the collar, cuffs and hem, a slim foxglove-pink silk sash at the waist, fitted deep-forest-green trousers, soft knee-high dark brown leather boots",
+  "palette": [
+   [
+    "deep forest",
+    "#1f3d2e"
+   ],
+   [
+    "foxglove pink",
+    "#d06fa8"
+   ],
+   [
+    "moss gold",
+    "#b09a3e"
+   ]
+  ],
+  "kit": "a small bundle of rolled vellum bargains tied with moss-gold thread and closed with plain blank green wax seals, with a drift of glowing foxglove-pink glamour petals",
+  "variant": "sealed fae bargains",
+  "work": "Negotiation: brokers trades and fair prices for the camp",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "elven"
+ }
+]

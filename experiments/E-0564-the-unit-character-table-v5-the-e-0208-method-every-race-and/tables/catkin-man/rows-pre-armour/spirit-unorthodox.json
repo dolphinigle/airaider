@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-1",
+  "name": "Catkin soul-lantern royal guardian",
+  "archetypeFamily": "blind loyalist",
+  "twist": "An obedient catkin guardian who carries his dead king's soul in a lantern and follows it still.",
+  "personality": "obedient, devoted, solemn, unquestioning",
+  "expression": "calm and reverent, eyes lowered, mouth closed",
+  "face": "adult black panther face, deep black fur with a soft charcoal muzzle, broad square jaw, strong straight nose bridge, rounded black ears, short dark crop of hair a shade browner than his fur, steady obedient teal eyes",
+  "body": "bara",
+  "bodyText": "towering bara furry build, huge shoulders and chest, sculpted abs, thick arms, deep black fur with a charcoal chest, long sleek black tail",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "full plate, royal mourning guard",
+  "clothes": "fitted mourning-black full plate with royal-carmine edges, a plain carmine shield crest with no crown on the breastplate, broad layered pauldrons, a heavy carmine mantle hanging from both shoulders to the calves, black gauntlets and greaves, head bare",
+  "palette": [
+   [
+    "mourning black",
+    "#22232a"
+   ],
+   [
+    "royal carmine",
+    "#b0245a"
+   ],
+   [
+    "soul aqua",
+    "#7ff0dc"
+   ]
+  ],
+  "kit": "a large black iron lantern on a short chain, holding the dead king's soul as a bright aqua flame",
+  "variant": "king's soul lantern",
+  "work": "Leadership: steward who runs the company's household and duty rosters"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-2",
+  "name": "Catkin ghost-company gravekeeper",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A sleepless catkin gravekeeper who calls his lost company to march beside him once more.",
+  "personality": "weary, faithful, quiet, kind",
+  "expression": "tired, gentle gaze with a faint sad smile",
+  "face": "adult grey tabby face, dull grey fur with dark bars on the brow and cheeks, pale ash muzzle, heavy cheeks, blunt broad nose, short unkempt dark hair falling between his ears, sleepless pale-green eyes with shadowed lids",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, big muscles with a big round belly, heavy arms and shoulders, dull grey tabby fur with a pale ash chest and belly, a wide healed burn of smooth pinkish skin over one side of the belly, thick barred tail",
+  "mark": "body scar: a wide healed burn over the bare belly",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, unlaced gambeson",
+  "clothes": "faded gambeson-green quilted gambeson hanging unlaced from chest to belt over a bare chest and round belly, worn silver buckles, sleeves pushed to the elbows, wide old leather belt, loose dark charcoal trousers, scuffed heavy boots",
+  "palette": [
+   [
+    "gambeson green",
+    "#596b4a"
+   ],
+   [
+    "worn silver",
+    "#b4b8b5"
+   ],
+   [
+    "ghost blue",
+    "#a6d8f0"
+   ]
+  ],
+  "kit": "a wide iron ring strung with plain bronze company tokens that glow ghost blue when they chime",
+  "variant": "ghost-calling tokens",
+  "work": "Mining: cuts and hauls stone in the quarry"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-3",
+  "name": "Catkin spirit-trance dancer",
+  "archetypeFamily": "zealot",
+  "twist": "A joyful, fervent catkin who lets dancing spirits borrow his body during long trances.",
+  "personality": "fervent, joyful, fearless, generous",
+  "expression": "ecstatic open smile, bright wide gaze",
+  "face": "adult white cat face, snow-white fur with a pale cream muzzle, long elegant face, high cheekbones, pink nose, tall pointed ears, one blue and one gold eye, long white hair to the waist with small brass bells tied into thin braids",
+  "body": "slender",
+  "bodyText": "tall slender furry build, long legs, narrow waist, light dancer's muscle, snow-white fur with a pale cream chest, magenta and ochre painted rings around both upper arms, long plumed white tail",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "feathered ritual waistcloth",
+  "clothes": "short waistcloth of layered feather-white plumes over a fitted white loincloth, wide trance-magenta woven hip belt, bare chest crossed by two thin ritual-ochre cords strung with small bells, ochre cord anklets with bells, bare feet",
+  "palette": [
+   [
+    "feather white",
+    "#fbfaf4"
+   ],
+   [
+    "trance magenta",
+    "#d12c8e"
+   ],
+   [
+    "ritual ochre",
+    "#d89436"
+   ]
+  ],
+  "kit": "a short ochre wooden hand staff hung with brass bells and magenta ribbons, with small wisps of magenta spirit light around it",
+  "variant": "spirit possession dance",
+  "work": "Artistry: dances for the company and the tavern crowd"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-4",
+  "name": "Catkin ghost-bottle dealer",
+  "archetypeFamily": "sly rogue",
+  "twist": "A charming catkin who traps ghosts in wine bottles and sells their secrets carefully.",
+  "personality": "charming, sly, careful, patient",
+  "expression": "knowing half-smile, one brow raised",
+  "face": "adult calico cat face, white fur with a large black patch of fur around the left eye and an orange patch over the right ear, clean white muzzle, slim nose, strong neat jaw, sleek ginger hair combed back and tied at the nape, cunning green eyes",
+  "body": "hunk",
+  "bodyText": "athletic hunk furry build, firm broad chest, trim waist, strong arms, white fur with orange and black patches on the shoulders and back, pure white chest, long patchwork tail",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted waistcoat over a ruffled shirt",
+  "clothes": "wine-bottle-green waistcoat buttoned snugly over the chest and waist, cork-coloured shirt with a ruffled front and full sleeves gathered at the wrists, narrow green-and-cork striped trousers, ghost-violet silk neck ribbon, brown leather bottle belt, polished dark ankle boots",
+  "palette": [
+   [
+    "wine bottle green",
+    "#2c5f3f"
+   ],
+   [
+    "cork",
+    "#cfa97c"
+   ],
+   [
+    "ghost violet",
+    "#b79cf2"
+   ]
+  ],
+  "kit": "corked green wine bottles without labels, each holding a small glowing violet ghost, and a brass corkscrew",
+  "variant": "corked ghost bottles",
+  "work": "Alchemy: brews and bottles potions and scented oils"
+ }
+]

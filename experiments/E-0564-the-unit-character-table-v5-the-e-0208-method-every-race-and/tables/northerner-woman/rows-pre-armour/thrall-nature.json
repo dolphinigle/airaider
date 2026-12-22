@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-1",
+  "name": "Slavic orangery-keeper thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool Slavic orangery keeper who tends winter lemon trees precisely and shares no opinions.",
+  "personality": "cool, precise, quiet, self-contained",
+  "expression": "a level, unreadable look, lips closed",
+  "face": "a Slavic face with very fair, cool-toned skin, high wide cheekbones, a slim straight nose and a small firm mouth; ash-blond hair in a blunt jaw-length bob with a clean side parting; pale grey eyes under straight fair brows",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle; very fair, cool-toned skin on her neck, arms and calves",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a leaf-grey sleeveless bodice tunic wrapped snug and tied down one side with cloth tapes, ending at the hip with a frayed edge; a narrow dull-pine skirt to mid-calf, patched at one knee; bone-coloured cloth strips bound round both wrists; flat worn cloth shoes; bare upper arms and calves",
+  "palette": [
+   [
+    "leaf grey",
+    "#7F8878"
+   ],
+   [
+    "dull pine",
+    "#4A5A4C"
+   ],
+   [
+    "bone",
+    "#CFC6B0"
+   ]
+  ],
+  "kit": "a small pruning knife with a curved blade and a plain wooden handle",
+  "variant": "pruning knife",
+  "work": "Nature: prunes and tends the fruit trees in the garden",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Cold",
+  "before": "The keeper of a palace orangery",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered iron collar sits close round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a small pruning knife",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-2",
+  "name": "Nordic potato-farmer thrall",
+  "archetypeFamily": "trickster",
+  "twist": "A sly Nordic potato farmer, once a market swindler, who trades favours to win her friends extra rations.",
+  "personality": "sly, quick-witted, generous to friends, patient",
+  "expression": "a sly half-smile, one brow raised",
+  "face": "a Nordic face with fair, ruddy skin and many freckles over the nose and cheeks, broad cheekbones, a slightly upturned nose and a wide, clever mouth; copper hair in two loose low plaits with short wisps at the temples; bright green eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; fair, ruddy skin with freckles across her shoulders, bare back and arms",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sackcloth-tan field dress with wide shoulder straps, a low scooped neckline showing cleavage and a back cut low to the waist; a full earth-brown skirt to the calf with a frayed, muddy hem; a short faded-green waist apron patched with sacking; bare arms and simple foot wraps",
+  "palette": [
+   [
+    "earth brown",
+    "#6E5440"
+   ],
+   [
+    "sackcloth",
+    "#B39C78"
+   ],
+   [
+    "faded green",
+    "#6F8060"
+   ]
+  ],
+  "kit": "a round willow basket of earthy potatoes",
+  "variant": "potato basket",
+  "work": "Nature: plants, digs and sorts potatoes on the farm",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Schemer",
+  "before": "A market swindler who sold poor seed potatoes",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "Rough rope is tied round each wrist with a short slack of rope between them, and a rawhide cord collar is knotted round her neck.",
+  "jobPiece": "a willow basket of potatoes",
+  "keepsake": "a faded green braided ribbon tied at the end of one plait"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-3",
+  "name": "Slavic sunflower-grower thrall",
+  "archetypeFamily": "sweetheart",
+  "twist": "A warm Slavic sunflower grower who cares for her household as faithfully as for her fields.",
+  "personality": "warm, faithful, gentle, steady",
+  "expression": "a soft, tender smile with warm eyes",
+  "face": "a Slavic face with fair, rosy skin, full cheeks, broad cheekbones, a soft rounded nose and full pink lips; honey-ash blond hair in a thick crown braid with a few loose strands at the ears; large light blue eyes",
+  "body": "voluptuous",
+  "bodyText": "tall, with a very full bust, wide hips and soft strong thighs; fair, rosy skin on her neck and forearms",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "maid's dress",
+  "clothes": "a faded cornflower-blue estate maid's dress with a buttoned high-necked bodice, sleeves folded to the elbow and a full skirt to mid-calf, its hem darned; a worn-cream gathered apron with a patched pocket; a mended cream kerchief stitched with sunflower-yellow blossoms, tied behind the crown braid; scuffed low boots",
+  "palette": [
+   [
+    "faded cornflower",
+    "#7C93B5"
+   ],
+   [
+    "worn cream",
+    "#DDD2B8"
+   ],
+   [
+    "sunflower yellow",
+    "#D9A83A"
+   ]
+  ],
+  "kit": "a dented tin watering can with a long spout",
+  "variant": "watering can",
+  "work": "Nature: sows, waters and harvests sunflowers on the farm",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Devoted",
+  "before": "A maid who grew sunflowers on a farm estate",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A single thin cord is knotted loosely round her left wrist.",
+  "jobPiece": "a dented tin watering can",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-4",
+  "name": "Nordic cider-orchard-minder thrall",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "An unhurried Nordic cider-orchard minder who likes her quiet trees and wants no other life.",
+  "personality": "unhurried, easygoing, contented, kind",
+  "expression": "a drowsy, contented smile, eyelids half lowered",
+  "face": "a Nordic face with creamy fair skin and pink cheeks, a round, handsome adult face with a soft chin, a short straight nose and a wide, relaxed mouth; strawberry blond hair in a loose, messy bun with strands falling round the neck; sleepy blue-grey eyes",
+  "body": "thick",
+  "bodyText": "heavy-set and soft, a round belly, broad hips and thighs, strong round forearms; creamy fair skin on her shoulders and arms, pink at the elbows",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a wide faded-russet wool smock, unevenly dyed, falling loose to below the knee, with a drooping boat neck that shows her collarbones and full sleeves pushed up to the elbows; large oatmeal patches on the front and hem; bark-brown wool leg wraps and soft worn shoes",
+  "palette": [
+   [
+    "faded russet",
+    "#9A5F45"
+   ],
+   [
+    "oatmeal",
+    "#CBBB9C"
+   ],
+   [
+    "bark",
+    "#5C4A3B"
+   ]
+  ],
+  "kit": "a small slatted wooden crate of red cider apples",
+  "variant": "apple crate",
+  "work": "Nature: tends the apple trees and picks the cider fruit",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Content in slavery",
+  "before": "A hired hand in a cider orchard",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a small crate of cider apples",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-5",
+  "name": "Slavic hay-mower thrall",
+  "archetypeFamily": "delinquent",
+  "twist": "A rowdy Slavic hay mower who once led a band of runaways and still refuses to bow.",
+  "personality": "rowdy, proud, stubborn, loyal to her own",
+  "expression": "an angry glare with a mocking sneer",
+  "face": "a Slavic face with wind-ruddy fair skin, a strong square jaw, high cheekbones, a straight blunt nose and thick dark brows; dark ash hair in a rough chin-length crop with a choppy fringe; hard green eyes",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, a tight bare midriff, strong thighs; wind-ruddy fair skin, redder on her shoulders and forearms",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with shorts",
+  "clothes": "a faded poppy-red harvest bodice, laced firmly at the front, its sleeves torn off and its lower half ripped away at the ribs; frayed straw-coloured short breeches ending high on the thigh, held by a smoke-black cloth belt; smoke-black shin wraps and battered ankle boots; bare arms, midriff and thighs",
+  "palette": [
+   [
+    "faded poppy red",
+    "#A8483F"
+   ],
+   [
+    "straw",
+    "#C9AE73"
+   ],
+   [
+    "smoke black",
+    "#3B3735"
+   ]
+  ],
+  "kit": "a wooden hay rake with a broad head and worn pegs, no taller than her shoulder",
+  "variant": "hay rake",
+  "work": "Nature: mows, rakes and stacks hay on the farm",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Defiant",
+  "before": "A hay mower who led a band of runaways",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit to a ring between her shoulder blades, framing her firm shoulders, with a broad flat iron collar, its front smooth and plain, round her neck and a separate heavy iron cuff on each wrist.",
+  "jobPiece": "a wooden hay rake",
+  "keepsake": ""
+ }
+]

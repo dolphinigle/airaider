@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-1",
+  "name": "Desert date-orchard keeper thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm Desert date-orchard keeper who settles the whole field crew with a teasing smile.",
+  "personality": "warm, teasing, unhurried, steady, motherly",
+  "expression": "a relaxed, knowing half-smile",
+  "face": "a Desert face with warm brown skin, long black waves loose to the waist, warm amber eyes under heavy dark lashes, a strong straight nose and full lips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, smooth warm brown shoulders and arms",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "fitted",
+  "clothes": "a sand-linen wrap bodice knotted snug at the ribs with a dirt-brown cloth band under it, a narrow ankle-length sand skirt with a dull rust hem strip, bare arms and shoulders",
+  "palette": [
+   [
+    "sand linen",
+    "#cdbb98"
+   ],
+   [
+    "dirt brown",
+    "#6b5038"
+   ],
+   [
+    "dull rust",
+    "#8a4a32"
+   ]
+  ],
+  "kit": "a woven palm-frond harvest basket of dates",
+  "variant": "palm-frond basket",
+  "work": "Nature: picking and sorting dates on the farm",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Unruffled",
+  "before": "Kept her family's date orchard by an oasis",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A riveted dark iron collar sits close round her throat, its front smooth and plain all the way round.",
+  "jobPiece": "a palm-frond harvest basket",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-2",
+  "name": "Island breadfruit-grower thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "A wistful Island breadfruit grower who tends her trees and looks often toward the sea.",
+  "personality": "wistful, gentle, dreamy, restless",
+  "expression": "a soft faraway gaze, lips slightly parted",
+  "face": "a Polynesian islander face with sun-tanned skin, long loose sun-streaked brown hair, hazel eyes, a broad soft nose, full cheeks and a wide gentle mouth",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, tanned midriff and long tanned legs",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped twine-laced vest with rolled short trousers",
+  "clothes": "a faded sea-green sleeveless vest cut off above the ribs with ragged armholes and laced at the front with twine, bare midriff, short sun-bleached cream drawstring trousers rolled to mid-thigh on a twine belt, bare feet",
+  "palette": [
+   [
+    "faded sea green",
+    "#6f9c8a"
+   ],
+   [
+    "sun-bleached cream",
+    "#e6dcc0"
+   ],
+   [
+    "shell pink",
+    "#e7b7a6"
+   ]
+  ],
+  "kit": "a long wooden digging stick",
+  "variant": "digging stick",
+  "work": "Nature: tending and planting breadfruit trees on the farm",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Longing",
+  "before": "Grew breadfruit on a small island near the shore",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A plain cord tied round one wrist.",
+  "jobPiece": "a wooden digging stick",
+  "keepsake": "a small pink cone shell on a cord at her throat"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-3",
+  "name": "Tribal yam-farmer thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A big, gentle Tribal yam farmer who does as she is asked and helps everyone beside her.",
+  "personality": "gentle, obedient, patient, helpful, soft-spoken",
+  "expression": "a mild, open look with a small shy smile",
+  "face": "a Tribal face with deep brown skin, tight black coils gathered in a high puff, warm dark brown eyes, a broad soft nose, round full cheeks and full lips",
+  "body": "thick",
+  "bodyText": "heavy-set and soft, a round belly, broad hips and thighs, strong deep brown forearms",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "",
+  "clothingSubtype": "covered",
+  "clothes": "a wide dull-ochre sack dress to mid-calf with elbow sleeves, a square neck and two deep front pockets, an ash-grey cloth tie at the waist, a faded indigo patch on one hip",
+  "palette": [
+   [
+    "dull ochre",
+    "#a67c3d"
+   ],
+   [
+    "ash grey",
+    "#8b8680"
+   ],
+   [
+    "faded indigo",
+    "#4b5674"
+   ]
+  ],
+  "kit": "a long-handled wooden hoe",
+  "variant": "long-handled hoe",
+  "work": "Nature: hoeing and lifting yams on the farm",
+  "heritage": "tribal",
+  "skin": "deep brown",
+  "dress": "southern",
+  "disposition": "Docile",
+  "before": "Worked the yam fields of her village",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "Her wrists are roped together with rough cord leaving a short slack length, and a rawhide cord collar circles her neck.",
+  "jobPiece": "a long-handled hoe",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-4",
+  "name": "Indian tea-picker thrall",
+  "archetypeFamily": "dandere",
+  "twist": "A shy Indian tea picker who plucks the high terraces quietly and warms slowly to her crew.",
+  "personality": "shy, quiet, gentle, patient, warm once trusted",
+  "expression": "a small hesitant smile, a faint blush, eyes glancing down",
+  "face": "an Indian face with warm brown skin, soft round cheeks, large gentle dark eyes under thick soft brows, a small rounded nose, a soft full mouth and a faintly dimpled chin; soft black waves to the shoulder tucked behind her ears under a frayed linen headcloth tied back over the crown, a faded marigold ribbon in her hair",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, warm brown arms and throat",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long faded leaf-green cotton smock falling to the shins with a modest round neck and elbow sleeves, gathered at the waist by a narrow undyed linen cord so it shows her curves, frayed at the hem and patched on one sleeve, a frayed undyed linen headcloth tied back over her hair, bare feet",
+  "palette": [
+   [
+    "faded leaf green",
+    "#6d8358"
+   ],
+   [
+    "undyed linen",
+    "#d6cbb1"
+   ],
+   [
+    "faded marigold",
+    "#c98b3e"
+   ]
+  ],
+  "kit": "a wicker tea basket of fresh green leaves",
+  "variant": "tea basket",
+  "work": "Nature: picking and drying tea leaves in the garden",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Shy",
+  "before": "Picked tea leaves on hillside terraces",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a wicker tea basket",
+  "keepsake": "a faded marigold hair ribbon"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-5",
+  "name": "Mediterranean olive-grower thrall",
+  "archetypeFamily": "tsundere",
+  "twist": "A sharp-tongued Mediterranean olive grower who curses her keepers and saves the best fruit for others.",
+  "personality": "sharp-tongued, stubborn, defiant, secretly kind",
+  "expression": "a fierce glare and a scowl",
+  "face": "a Mediterranean face with light olive skin, a short black curly bob, bright green eyes, thick dark brows, a straight Greek nose and a firm jaw",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, sun-kissed olive arms and chest",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "",
+  "clothingSubtype": "open",
+  "clothes": "a torn olive-grey linen shirt unlaced to the breastbone over a bone-coloured band, sleeves ripped at the elbow, a rope belt, dirt-brown breeches rolled to the knee",
+  "palette": [
+   [
+    "olive grey",
+    "#7b7d5c"
+   ],
+   [
+    "bone",
+    "#ddd3bd"
+   ],
+   [
+    "dirt brown",
+    "#5e4634"
+   ]
+  ],
+  "kit": "an iron pruning hook on a short wooden handle",
+  "variant": "pruning hook",
+  "work": "Nature: pruning and harvesting olive trees on the farm",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Defiant",
+  "before": "Ran a small hillside olive grove",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "Rough dark iron ankle irons close round both ankles, with no chain.",
+  "jobPiece": "a pruning hook",
+  "keepsake": ""
+ }
+]

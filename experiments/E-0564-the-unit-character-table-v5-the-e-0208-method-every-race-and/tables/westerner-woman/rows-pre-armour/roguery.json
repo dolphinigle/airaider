@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-1",
+  "name": "Roman festival-robe courtesan",
+  "archetypeFamily": "lusty",
+  "twist": "A frank, flushed Roman courtesan who greets pleasure like an old friend and hides nothing.",
+  "personality": "frank, merry, sensual, generous",
+  "expression": "flushed cheeks, heavy-lidded eyes, an open inviting smile",
+  "face": "a Roman face, an adult woman with fair skin deeply flushed over the cheeks and nose, a strong high-bridged nose, full parted lips, thick dark brows, heavy-lidded brown eyes, black hair in a loose upsweep held by gilt hairpins with locks slipping down her neck",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, flushed fair skin on the shoulders, bare midriff and legs",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bra top under an open robe, with shorts",
+  "clothes": "a short scarlet silk festival robe with wide sleeves and a blossom-pink lining, worn untied and slipping off one shoulder, over a snug blossom-pink ribbon-wrapped bandeau and high-waisted night-blue silk shorts with a ribbon tie at the side, bare midriff and legs, lacquered wooden sandals",
+  "palette": [
+   [
+    "scarlet silk",
+    "#d4213d"
+   ],
+   [
+    "blossom",
+    "#fbd0d8"
+   ],
+   [
+    "night blue",
+    "#1d2350"
+   ]
+  ],
+  "kit": "a folding fan painted with pink blossoms and a shallow red lacquer wine cup",
+  "variant": "painted fan",
+  "work": "roguery: Salon courtesan who welcomes guests with wine, flattery and open flirting",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-2",
+  "name": "European chess-playing Salon beauty",
+  "archetypeFamily": "kuudere",
+  "twist": "A remote European beauty of the Salon who plays chess with princes and seldom smiles.",
+  "personality": "cool, reserved, clever, patient",
+  "expression": "calm and unreadable, a level gaze, closed lips",
+  "face": "a European face, an adult woman with smooth porcelain skin, a long oval face, a slim straight nose, fine arched brows, a small composed mouth in muted rose, icy blue eyes with long lashes, dark brown hair parted at the side and swept into a sleek low roll at the nape",
+  "body": "slender",
+  "bodyText": "tall and willowy, with long legs, a narrow waist and a long neck, porcelain skin at the throat and hands",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "mermaid gown",
+  "clothes": "a frost-teal satin mermaid gown with long fitted sleeves and a small stand collar, close from throat to knee and flaring into a floor-length hem lined in plum ink, a row of tiny silver-rose buttons down one side, a narrow plum-ink velvet belt, plum satin shoes",
+  "palette": [
+   [
+    "frost teal",
+    "#5fa3a8"
+   ],
+   [
+    "plum ink",
+    "#4a1f4f"
+   ],
+   [
+    "silver rose",
+    "#e2c3cf"
+   ]
+  ],
+  "kit": "a small folding chessboard with carved silver chess pieces",
+  "variant": "silver chess set",
+  "work": "roguery: Salon courtier who entertains noble guests over chess and quiet conversation",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-3",
+  "name": "European ballroom companion",
+  "archetypeFamily": "sweetheart",
+  "twist": "A gentle European companion who dances with shy guests and makes them feel brave.",
+  "personality": "gentle, encouraging, warm, attentive",
+  "expression": "a soft, encouraging smile with bright, kind eyes",
+  "face": "a European face, an adult woman with rosy fair skin, a softly rounded jaw, a short straight nose, dimples beside a full pink mouth, warm hazel eyes, honey-brown hair worn half up in soft curls with a spring-green ribbon, the rest falling past her shoulders",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, rosy fair skin on the bare shoulders, arms and upper back",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder dress with a bare back",
+  "clothes": "a pale primrose ball dress with a fitted, boned bodice, a soft ruffle below bare shoulders, an open back crossed with spring-green ribbons, a wide layered skirt to the ankle with green ribbon bows along the hem, a soft-brown velvet waist sash and soft-brown dancing slippers",
+  "palette": [
+   [
+    "primrose",
+    "#f8eca0"
+   ],
+   [
+    "spring green",
+    "#8fc27a"
+   ],
+   [
+    "soft brown",
+    "#9c7256"
+   ]
+  ],
+  "kit": "a small dance card decorated with ink flowers on a ribbon, and a posy of primroses",
+  "variant": "dance card, posy",
+  "work": "roguery: Salon companion who partners shy guests at the dances and puts them at ease",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-4",
+  "name": "European court dancing mistress",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "An exacting European dancing mistress who drills the Salon's court dances until every step is graceful.",
+  "personality": "exacting, poised, proud, fair",
+  "expression": "one brow raised, lips pressed, a sharp, assessing look",
+  "face": "a European face, a mature adult woman with pale skin, high sharp cheekbones, a narrow pointed chin, a fine aquiline nose, thin angled brows, sharp hazel eyes, dark red lips, copper-brown hair brushed back smooth into a low tail tied with a black ribbon",
+  "body": "slender",
+  "bodyText": "a lean dancer's build with a very straight back, a narrow waist and firm, lightly muscled legs, pale skin at the hands and neck",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "dancing mistress's fitted jacket and skirt",
+  "clothes": "a cropped, close-fitted burgundy wool bolero with long sleeves and covered buttons over a lace-white blouse with a high lace collar and lace cuffs, a high-waisted gunpowder-grey skirt smooth to the knee and flaring at the ankle, burgundy heeled dancing shoes",
+  "palette": [
+   [
+    "burgundy",
+    "#6b1730"
+   ],
+   [
+    "lace",
+    "#f8f4ea"
+   ],
+   [
+    "gunpowder",
+    "#4d5256"
+   ]
+  ],
+  "kit": "a waist-high dark wooden time-beating staff with a brass foot and burgundy ribbons",
+  "variant": "time-beating staff",
+  "work": "roguery: Salon dancing mistress who teaches the courtiers court dances, bearing and graceful manners",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-5",
+  "name": "Roman senators' courtier",
+  "archetypeFamily": "schemer",
+  "twist": "A smiling Roman courtier who praises senators sweetly and remembers everything they promise her.",
+  "personality": "charming, calculating, patient, ambitious",
+  "expression": "a sweet closed-lip smile with narrowed, knowing eyes",
+  "face": "a Roman face, an adult woman with smooth ivory skin, a proud straight-bridged nose, a broad smooth brow, full rose-brown lips, knowing green eyes lined in dark kohl, mahogany hair in rows of ringed curls around a low rose-gold diadem, two long curls resting on her neck",
+  "body": "voluptuous",
+  "bodyText": "a stately figure with a very full bust, a defined waist and wide hips, ivory skin on the bare shoulders, arms and one leg",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutout-shoulder blouse with a high slit skirt",
+  "clothes": "an iris-violet silk blouse with a soft standing collar, a keyhole opening at the front and both shoulders cut out above full sleeves gathered into long tight cuffs, tucked into a high-waisted pale-lime satin skirt that falls straight to the ankle with one side slit to mid-thigh, a broad rose-gold clasp belt, rose-gold buttons along the cuffs and iris heeled sandals",
+  "palette": [
+   [
+    "iris",
+    "#5a49b0"
+   ],
+   [
+    "rose gold",
+    "#d99a82"
+   ],
+   [
+    "pale lime",
+    "#dfe8a8"
+   ]
+  ],
+  "kit": "a ribbon-tied bundle of folded letters with plain wax seals, and a rose-gold ring with a poison-green stone",
+  "variant": "sealed letters, ring",
+  "work": "roguery: Salon courtier who wins over powerful guests with court charm and gathers their favours",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ }
+]

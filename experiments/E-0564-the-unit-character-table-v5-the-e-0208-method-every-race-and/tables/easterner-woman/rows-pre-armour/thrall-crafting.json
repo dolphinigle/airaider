@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-1",
+  "name": "Japanese comb-maker thrall",
+  "archetypeFamily": "sweetheart",
+  "twist": "A gentle Japanese comb maker who carves for the whole house and gives her best to others.",
+  "personality": "gentle, devoted, generous, quietly strong",
+  "expression": "a soft, warm smile with attentive eyes",
+  "face": "a Japanese face, adult and delicate, fair skin, a smooth oval shape with a small straight nose and softly arched brows, gentle single-lidded soft green eyes, wavy light brown hair falling to the waist, parted to one side",
+  "body": "slender",
+  "bodyText": "tall and willowy, fair smooth skin, long neck, narrow waist, long legs, light muscle in the forearms, deft carver's hands",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a faded dusty-mauve sackcloth kimono, ankle-length and loosely crossed, with long sleeves, square oat-linen patches at the elbows and hem, and a plain oat-linen cloth sash tied at the waist; only her collarbones, hands and bare feet show",
+  "palette": [
+   [
+    "dusty mauve",
+    "#9a7f92"
+   ],
+   [
+    "oat linen",
+    "#d2c4a6"
+   ],
+   [
+    "boxwood",
+    "#b88d52"
+   ]
+  ],
+  "kit": "a small wood rasp with a plain wooden handle",
+  "variant": "comb-maker's rasp",
+  "work": "Crafting: carves combs, spoons and small woodenware in the workshop",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Devoted",
+  "before": "A comb maker with a small riverside shop",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A single thin red cord is knotted round her left wrist.",
+  "jobPiece": "a small wood rasp",
+  "keepsake": "a worn boxwood comb tucked into her hair"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-2",
+  "name": "Korean zither-maker thrall",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A shut-in Korean zither maker who loves good wood and grows flustered when people visit.",
+  "personality": "shy, absorbed, knowledgeable, easily flustered",
+  "expression": "a shy sideways glance with a faint blush",
+  "face": "a Korean face, adult and softly rounded, pale skin, high smooth cheekbones, a short straight nose and full lower lip, big grey eyes under straight brows, messy dark violet hair to the shoulders with a long fringe brushing her lashes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, pale skin, a full bust, a clear waist, round hips, soft arms with strong, careful hands",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted gown",
+  "clothes": "a faded bottle-green wool gown, high-necked and ankle-length, close in the body and the long sleeves, with walnut-brown patches at the elbows and one shoulder, under a narrow glue-spotted parchment canvas carver's apron tied behind; scuffed walnut cloth shoes",
+  "palette": [
+   [
+    "faded bottle green",
+    "#4f6a57"
+   ],
+   [
+    "walnut",
+    "#6e4f38"
+   ],
+   [
+    "parchment",
+    "#d8c8a2"
+   ]
+  ],
+  "kit": "a small clay bowl of wood glue with a flat brush resting in it",
+  "variant": "glue bowl, brush",
+  "work": "Crafting: glues and joins fine woodenware, boxes and instrument bodies in the workshop",
+  "heritage": "korean",
+  "skin": "pale",
+  "dress": "western",
+  "disposition": "Shy",
+  "before": "A zither maker who rarely left her workshop",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a bowl of wood glue with a brush",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-3",
+  "name": "Chinese umbrella-maker thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A cold, exact Chinese umbrella maker who finishes flawless work and gives nobody a smile.",
+  "personality": "cold, exact, proud, self-controlled",
+  "expression": "a cool, level stare with closed lips",
+  "face": "a Chinese face, adult and sharply elegant, porcelain skin, high sculpted cheekbones, a slim high-bridged nose and a narrow chin, long pale blue eyes with upswept corners, silver-white hair in a razor-straight chin-length bob with a centre parting",
+  "body": "slender",
+  "bodyText": "tall and willowy, porcelain skin, straight shoulders, narrow waist, long bare arms and legs with light, taut muscle",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless charcoal sackcloth sheath with a straight neckline, wound tight round the middle with strips of rain-grey and faded oiled-yellow cloth, its frayed hem cut unevenly from mid-thigh to knee; bare arms and lower legs, rain-grey cloth wraps on the feet",
+  "palette": [
+   [
+    "charcoal",
+    "#4b4c50"
+   ],
+   [
+    "rain grey",
+    "#94a0a6"
+   ],
+   [
+    "oiled yellow",
+    "#bba35a"
+   ]
+  ],
+  "kit": "a half-ribbed umbrella, its bamboo ribs bare on one side and plain oiled paper on the other",
+  "variant": "half-made paper umbrella",
+  "work": "Crafting: splits bamboo, fits ribs and finishes umbrellas and light frames in the workshop",
+  "heritage": "chinese",
+  "skin": "porcelain fair",
+  "dress": "eastern",
+  "disposition": "Cold",
+  "before": "A master umbrella maker for wealthy city households",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "Rough rope is tied round each wrist with a slack length between them, and a rawhide cord collar sits close round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a half-ribbed paper umbrella",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-4",
+  "name": "Japanese basket-weaver thrall",
+  "archetypeFamily": "airhead",
+  "twist": "A smiling, absent-minded Japanese basket weaver who agrees to every order and enjoys the company.",
+  "personality": "sunny, agreeable, absent-minded, affectionate",
+  "expression": "a dreamy, open smile",
+  "face": "a Japanese face, adult and full-lipped, light tan skin, soft wide cheekbones, a small rounded nose and a beauty spot under one eye, round honey-coloured eyes with heavy lashes, caramel-blonde hair in long loose curls over both shoulders",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, light tan skin over a smooth bare back and rounded shoulders",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "halter one-piece with cutouts and an open back",
+  "clothes": "a sun-faded yellow cotton one-piece with a deep halter neckline tied behind the neck, the back open to the waist, a rounded cutout at each side of the waist edged in worn soft-white binding, and very wide, loose legs ending in frayed hems at the calf; a plaited reed-green cord belt, a few soft-white patches on the thighs, bare arms and straw sandals",
+  "palette": [
+   [
+    "sun-faded yellow",
+    "#d2b25e"
+   ],
+   [
+    "reed green",
+    "#8c9663"
+   ],
+   [
+    "soft white",
+    "#e8dfca"
+   ]
+  ],
+  "kit": "a half-woven reed basket with loose reed ends standing up round the rim",
+  "variant": "half-woven reed basket",
+  "work": "Crafting: weaves baskets, trays and reed mats in the workshop",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Willing",
+  "before": "A basket weaver at a lakeside market",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A slim, plain wooden cuff sits round each wrist, the two cuffs not joined.",
+  "jobPiece": "a half-woven reed basket",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-5",
+  "name": "Chinese rope-maker thrall",
+  "archetypeFamily": "joker",
+  "twist": "A joking Chinese rope maker who keeps the workshop laughing through the longest and dullest days.",
+  "personality": "funny, cheerful, quick-witted, hardy",
+  "expression": "a broad, laughing grin with one raised brow",
+  "face": "a Chinese face, adult and lively, golden-fair skin, a broad soft nose, full cheekbones and a wide mouth with laugh lines, laughing dark eyes under thick expressive brows, orange-brown hair in two messy buns with loose strands at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, golden-fair skin, a full bust, a clear waist, round hips, a bare midriff and firm rope-worker's arms",
+  "mark": "",
+  "heightCm": 158,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long patchwork smock-vest in faded brick and slate-blue squares, pulled on over the head, with a deep scooped neck showing cleavage, broad shoulder straps and sides hanging wide open from underarm to hip over bare skin, held at the waist by a twist of hemp-tan rope and falling in a full, uneven skirt to the knee over short hemp-tan breeches; bare arms, shins and feet",
+  "palette": [
+   [
+    "hemp tan",
+    "#b79c6d"
+   ],
+   [
+    "faded brick",
+    "#9c5b48"
+   ],
+   [
+    "slate blue",
+    "#66758a"
+   ]
+  ],
+  "kit": "a thick coil of new hemp rope",
+  "variant": "coil of rope",
+  "work": "Crafting: twists hemp and lays rope and cord in the workshop",
+  "heritage": "chinese",
+  "skin": "golden fair",
+  "dress": "eastern",
+  "disposition": "Cheerful survivor",
+  "before": "A rope maker at a busy river harbour",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron fetter is locked round each ankle with a short chain between them, and a thin hide collar sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a thick coil of new rope",
+  "keepsake": "a jester-faced wooden button sewn to her vest"
+ }
+]

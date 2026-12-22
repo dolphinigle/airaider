@@ -1,0 +1,290 @@
+[
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-1",
+  "name": "Orc whip-bearing thrall mistress",
+  "archetypeFamily": "sadist",
+  "twist": "A cruel, elegant orc thrall mistress who enjoys fear and rewards only perfect obedience.",
+  "personality": "cruel, elegant, controlled, demanding",
+  "expression": "a thin, pleased smile under cold half-lidded eyes",
+  "face": "dark pine-green skin, a long narrow adult face with sharp high cheekbones and a pointed chin, slim polished tusks, thin arched brows, crimson eyes, dark vermilion lips, sleek black hair parted in the centre and falling straight to the waist",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light firm muscle, smooth dark pine-green skin",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "moulded riding habit",
+  "clothes": "a jet-black riding habit of fine laced hide moulded close from its high collar to the hips, long tight sleeves with smoky lilac cuffs, a long black skirt split at the front to mid-thigh with a vermilion lining, fitted black breeches and tall black riding boots",
+  "palette": [
+   [
+    "jet",
+    "#121014"
+   ],
+   [
+    "vermilion",
+    "#e03a1e"
+   ],
+   [
+    "smoky lilac",
+    "#8e82a0"
+   ]
+  ],
+  "kit": "a long coiled whip of plaited black leather with a vermilion-wrapped handle",
+  "variant": "long whip",
+  "work": "Intimidation: thrall master, breaks in new thralls and keeps them obedient in the thrall quarters"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-2",
+  "name": "Orc pit trainer",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A calm, unbending orc pit trainer who drills fighters hard and never strikes one who is down.",
+  "personality": "calm, unbending, demanding, fair, honourable",
+  "expression": "calm, level stare, mouth set firm",
+  "face": "a strong, handsome adult orc face with moss-green skin, an angular jaw, a proud aquiline nose and a wide firm mouth; wide-set steady amber eyes under straight thick black brows; medium tusks flaring slightly outward; long pointed ears with plain hammered copper cuffs; thick black hair pulled up into a long high tail, braided tight along the crown and hanging loose to mid-back",
+  "body": "athletic",
+  "bodyText": "a toned, sporty build with firm broad shoulders, defined arms and strong thighs, moss-green skin",
+  "mark": "",
+  "heightCm": 183,
+  "clothingFamily": "armored",
+  "clothingSubtype": "sleeveless hardened-leather cuirass with ring-mail kilt",
+  "clothes": "a sleeveless deep teal hardened-leather cuirass moulded close from a low rounded collar to the waist, set with rows of hammered copper studs; a mid-thigh ring-mail kilt on a broad teal leather belt with a copper buckle, over fitted chalk linen breeches; chalk linen wraps from wrist to elbow, tall teal leather boots with copper buckles; shoulders and upper arms bare",
+  "palette": [
+   [
+    "deep teal",
+    "#1f5f63"
+   ],
+   [
+    "hammered copper",
+    "#b5713e"
+   ],
+   [
+    "chalk",
+    "#ece6d6"
+   ]
+  ],
+  "kit": "a long ash quarterstaff bound with iron bands at both ends and the middle",
+  "variant": "iron-banded quarterstaff",
+  "work": "Intimidation: trains fighters in the Training Pit"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-3",
+  "name": "Orc padded-mitt pit trainer",
+  "archetypeFamily": "genki",
+  "twist": "A booming, cheerful orc pit trainer who praises every bruise and shouts for one more round.",
+  "personality": "loud, cheerful, tireless, encouraging",
+  "expression": "a huge open-mouthed grin with bright, eager eyes",
+  "face": "bright green skin, a broad full-cheeked adult face with a strong chin and a short wide nose, small neat tusks in a big grin, thick golden brows, orange eyes, golden-blonde hair in two high bouncing tails tied with pink cord",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist with a hint of muscle, round hips, strong calves, bright green skin",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "training band with fight kilt",
+  "clothes": "a thick ring-blue training band laced down the front with yellow cord, bare midriff and shoulders, a short ring-blue fight kilt with hot-pink fringe over snug blue shorts, a wide sunny-yellow belt, yellow ankle wraps and flat laced leather fight boots",
+  "palette": [
+   [
+    "ring blue",
+    "#2a6fe0"
+   ],
+   [
+    "sunny yellow",
+    "#ffd23c"
+   ],
+   [
+    "hot pink",
+    "#ff5c8a"
+   ]
+  ],
+  "kit": "a pair of big round padded leather training mitts, yellow with hot-pink stitching",
+  "variant": "padded training mitts",
+  "work": "Intimidation: Training Pit trainer, toughens new fighters with mitt rounds and sparring"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-4",
+  "name": "Orc silver-coated prison officer",
+  "archetypeFamily": "kuudere",
+  "twist": "An unreadable orc prison officer whose level voice makes hardened raiders sit down at once.",
+  "personality": "calm, reserved, exact, fair",
+  "expression": "perfectly blank, with a cool direct gaze",
+  "face": "pale slate-green skin, a smooth oval adult face with a straight nose and a small firm mouth, short tusks filed neat, fine pale brows, pale blue eyes with white lashes, ash-white hair in a smooth chin-length bob",
+  "body": "curvy",
+  "bodyText": "an upright hourglass figure, a full bust, a clear waist, round hips, pale slate-green skin",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted officer's tunic",
+  "clothes": "a silver-grey wool officer's tunic, high-collared and fitted, with two rows of buttons, sulphur-yellow piping and small epaulettes, a narrow black-violet skirt to the knee, a black-violet belt, dark leather gloves, opaque dark stockings and polished black boots",
+  "palette": [
+   [
+    "silver grey",
+    "#aab2bb"
+   ],
+   [
+    "black violet",
+    "#2a1b45"
+   ],
+   [
+    "sulphur",
+    "#e3df7a"
+   ]
+  ],
+  "kit": "a steel ring of prison keys and a short black-violet lacquered baton",
+  "variant": "keys and baton",
+  "work": "Intimidation: thrall master, runs the cell blocks, roll calls and discipline hearings"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-5",
+  "name": "Orc fur-mantled thrall overseer",
+  "archetypeFamily": "onee-san",
+  "twist": "A sweetly teasing orc overseer who pats unruly thralls on the head until they behave.",
+  "personality": "teasing, warm, confident, patient",
+  "expression": "a fond, knowing smile with one brow raised",
+  "face": "warm jade skin, a soft heart-shaped adult face with full lips and a rounded nose, small smooth tusks, heavy-lidded plum eyes, deep blue-black hair in a sleek shoulder-length curve with a straight fringe, small gold hoop earrings",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips, soft strong thighs, smooth warm jade skin",
+  "mark": "",
+  "heightCm": 182,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "laced-neckline dress with side slit",
+  "clothes": "a long wine-red wool dress with a deep neckline laced in candle-gold cord, long close sleeves, a soft grey fur mantle over both shoulders, a broad gold-buckled belt, one side slit to mid-thigh and wine-red heeled ankle boots",
+  "palette": [
+   [
+    "wine",
+    "#7b2245"
+   ],
+   [
+    "soft fur grey",
+    "#a69d97"
+   ],
+   [
+    "candle gold",
+    "#e9bd62"
+   ]
+  ],
+  "kit": "a long wine-red leather leash with a plain gold-buckled collar",
+  "variant": "leash and collar",
+  "work": "Intimidation: thrall overseer, settles unruly thralls and leads them to their daily duties"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-6",
+  "name": "Orc work-gang thrall master",
+  "archetypeFamily": "born leader",
+  "twist": "A firm, fair orc thrall master who leads the work gangs from the front and keeps her word.",
+  "personality": "firm, fair, steady, protective, plain-spoken",
+  "expression": "a steady, level gaze, a small firm smile",
+  "face": "a strong, handsome adult orc face with deep slate-grey-green skin, a broad strong jaw, a straight strong nose and full calm lips; steady hazel eyes under heavy dark brows, faint lines at their corners; medium tusks capped in plain bronze; long pointed ears bare of rings; thick chestnut hair wound in a heavy braid around the crown of her head",
+  "body": "voluptuous",
+  "bodyText": "a tall, full figure with a very full bust, wide hips, soft strong thighs and sturdy working arms, deep slate-grey-green skin",
+  "mark": "",
+  "heightCm": 186,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "overseer's wrap tunic-dress with a long hooded mantle",
+  "clothes": "a heather plum wool tunic-dress wrapped across the front and tied at the waist with a broad ochre sash, falling loose to mid-calf with a side split over loose deep pine linen trousers tucked into tall dark boots; long sleeves rolled to the elbow; over it a long open deep pine wool mantle to the knees with its deep hood thrown back and an ochre lining",
+  "palette": [
+   [
+    "heather plum",
+    "#6a3e6e"
+   ],
+   [
+    "ochre",
+    "#c9962e"
+   ],
+   [
+    "deep pine",
+    "#1f3a30"
+   ]
+  ],
+  "kit": "a heavy iron chain of keys on a ring at the hip and a wooden tally board cut with plain notches",
+  "variant": "key chain and tally board",
+  "work": "Intimidation: the thrall master, sets the work gangs their tasks and oversees them"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-7",
+  "name": "Orc kind-hearted jailer",
+  "archetypeFamily": "sweetheart",
+  "twist": "A kind orc jailer who speaks gently to frightened captives and is firm with the rest.",
+  "personality": "kind, gentle, patient, firm",
+  "expression": "a soft, reassuring smile",
+  "face": "sage-green skin with darker green freckles over the nose, a gentle round-jawed adult face with a wide soft mouth, short blunt tusks, full brows, warm brown eyes with faint smile lines, caramel hair in a soft low bun with loose strands at the temples",
+  "body": "curvy",
+  "bodyText": "a soft hourglass figure, a full bust, a clear waist, round hips, capable working hands, freckled sage-green skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "jailer's cassock with a shoulder cape",
+  "clothes": "a jailer's straight ankle-length cassock in blue-grey wool, closed by a single long line of small clay-pink buttons, wide loose sleeves lined in warm cream, a rounded elbow-length shoulder cape with a cream edge, a heavy clay-pink leather key belt with iron hooks and plain soft boots; only her face, throat and hands show",
+  "palette": [
+   [
+    "blue grey",
+    "#71879b"
+   ],
+   [
+    "warm cream",
+    "#f5e6c4"
+   ],
+   [
+    "clay pink",
+    "#c98572"
+   ]
+  ],
+  "kit": "a big iron key ring and a wooden supper tray with a bowl of stew and bread",
+  "variant": "key ring and tray",
+  "work": "Intimidation: jailer of the thrall quarters, calms new captives, brings their meals and keeps the rules"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-8",
+  "name": "Orc hooded interrogator",
+  "archetypeFamily": "mysterious",
+  "twist": "A hooded orc interrogator who already seems to know the answers before she asks.",
+  "personality": "quiet, perceptive, secretive, unhurried",
+  "expression": "a faint closed smile with a searching gaze",
+  "face": "grey-violet-green skin, a lean adult face with hollow cheeks, a long fine nose and dark lips, thin tusks ringed in silver, deep-set pale green eyes shaded by a hood, long silver-violet hair spilling out on both sides of the hood",
+  "body": "slender",
+  "bodyText": "tall and lean, long neck, fine bare shoulders, a narrow waist, long legs, cool grey-violet-green skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare-shouldered open robe",
+  "clothes": "a deep-violet robe cut off both shoulders with a separate deep hood, wide sleeves edged in moon grey, worn open below a broad poison-green sash, a moon-grey wrapped bodice beneath, deep-violet trousers wound with grey cloth bands to the knee and soft pointed shoes",
+  "palette": [
+   [
+    "deep violet",
+    "#3f2463"
+   ],
+   [
+    "moon grey",
+    "#c5c8d0"
+   ],
+   [
+    "poison green",
+    "#7fbf3f"
+   ]
+  ],
+  "kit": "a small lantern of carved bone with a poison-green flame and a little silver hand bell",
+  "variant": "bone lantern and bell",
+  "work": "Intimidation: interrogator for the thrall master, questions captives and learns who they were"
+ }
+]

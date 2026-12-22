@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-1",
+  "name": "Orc relic-blade oathkeeper",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A grave orc oathkeeper who carries her order's relic blade and has never broken a vow.",
+  "personality": "grave, loyal, steadfast, honest",
+  "expression": "solemn, level gaze, closed lips",
+  "face": "a handsome adult orc face with dark sage-green skin, a strong square jaw, a straight broad nose and full lips over small, even ivory tusks; thick straight brows over deep-set dark blue eyes; pointed ears; deep bronze hair in a heavy, blunt shoulder-length cut, held by a plain iron circlet",
+  "body": "curvy",
+  "bodyText": "a tall, strong hourglass figure, a full bust, a clear waist, round hips, firm shoulders and solid upper arms, smooth dark sage-green skin",
+  "mark": "",
+  "heightCm": 182,
+  "clothingFamily": "armored",
+  "clothingSubtype": "cuirass over a long vow-cloth skirt",
+  "clothes": "a dull pewter cuirass shaped to the waist over a sleeveless relic-bone linen arming shirt, small round pauldrons, bare upper arms, pewter forearm guards, a long heavy vow-purple cloth skirt split at one side to mid-thigh, bone-coloured cord belt, plain pewter greaves over dark boots",
+  "palette": [
+   [
+    "pewter",
+    "#7a7f85"
+   ],
+   [
+    "vow purple",
+    "#4d2c73"
+   ],
+   [
+    "relic bone",
+    "#e4d9bd"
+   ]
+  ],
+  "kit": "an ancient broad relic longsword with a bone grip and a faint pale glow along the blade, knotted purple vow cords tied to its hilt",
+  "variant": "relic longsword",
+  "work": "Lore: curator of the company's collection, cataloguing and caring for old relics and records"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-2",
+  "name": "Orc war-road pilgrim",
+  "archetypeFamily": "tough survivor",
+  "twist": "A lean orc pilgrim who walked through war with only a prayer and a walking staff.",
+  "personality": "hardy, calm, resourceful, quietly hopeful",
+  "expression": "steady eyes, a faint dry smile",
+  "face": "a lean, weathered adult orc face with sun-browned green skin, high sharp cheekbones, a narrow chin, a slightly crooked nose and short blunt tusks; clear blue eyes with fine lines at the corners; pointed ears; short, ragged dark blonde hair, sun-faded at the ends and falling unevenly over her brow",
+  "body": "slender",
+  "bodyText": "tall and lean, long legs, a narrow waist, light wiry muscle in the arms and calves, sun-browned green skin",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "pilgrim body wraps",
+  "clothes": "patched pilgrim-hemp cloth wound close around the body from a high crossed neckline to the knee, road-dust brown patches and stitched seams, bare arms and bare shins, a faded indigo sash tied flat at the waist, a short faded indigo neck scarf, hemp wrist wraps, rope sandals",
+  "palette": [
+   [
+    "pilgrim hemp",
+    "#c2ae85"
+   ],
+   [
+    "road dust",
+    "#8a7360"
+   ],
+   [
+    "faded indigo",
+    "#55609a"
+   ]
+  ],
+  "kit": "a worn shoulder-high wooden walking staff shod with iron at both ends, a soft white prayer light glowing around its head",
+  "variant": "iron-shod staff",
+  "work": "Mining: quarries building stone in the mine, splitting blocks with wedges and hammer"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-3",
+  "name": "Orc candle-shrine keeper",
+  "archetypeFamily": "yandere",
+  "twist": "A fervent orc shrine keeper who loves one chosen saint-knight and prays for nobody else.",
+  "personality": "devoted, possessive, sweet-voiced, intense",
+  "expression": "a tender smile, a fixed stare, a light blush",
+  "face": "a beautiful heart-shaped adult orc face with soft sage-green skin, rounded cheekbones, a small straight nose, full garnet-tinted lips and slim, neat little tusks; large, heavy-lashed rose eyes with an unwavering stare; pointed ears; smooth garnet-red hair falling to the waist with a centre parting, a sheer rose half-veil pinned over one side of it",
+  "body": "curvy",
+  "bodyText": "a soft hourglass figure, a full bust, a clear waist, round hips, smooth arms, soft sage-green skin",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "shrine keeper's robe",
+  "clothes": "a loose, floor-length shrine robe in candle white with wide altar-rose sleeves and front panels, a closed round collar with deep garnet piping, a garnet leather belt with loops holding slim white candles, long white cloth gloves, soft rose slippers, a sheer altar-rose half-veil",
+  "palette": [
+   [
+    "altar rose",
+    "#e7a1b4"
+   ],
+   [
+    "candle white",
+    "#fff9ea"
+   ],
+   [
+    "deep garnet",
+    "#741b2c"
+   ]
+  ],
+  "kit": "a brass hand candelabrum of three votive candles whose rose-gold flames flare with her prayers, spare candles on her belt",
+  "variant": "votive candelabrum",
+  "work": "Tailoring: needleworker in the tailor's shop, embroidering banners and fine linen"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-4",
+  "name": "Orc creed-sworn templar",
+  "archetypeFamily": "blind loyalist",
+  "twist": "An obedient orc templar who repeats her commander's creed and follows it through any door.",
+  "personality": "obedient, disciplined, fearless, unquestioning",
+  "expression": "blank certainty, chin level, unblinking",
+  "face": "a striking oval adult orc face with deep green skin, a smooth high forehead, a long straight nose, a firm mouth and upright, polished medium tusks; straight pale brows over unwavering grey eyes; pointed ears; blonde hair cropped to the ears, combed flat from a sharp side parting",
+  "body": "athletic",
+  "bodyText": "tall and toned, sporty muscle, firm square shoulders, a trim waist, strong thighs, deep green skin",
+  "mark": "",
+  "heightCm": 187,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted templar tabard coat",
+  "clothes": "a sharply fitted templar-white tabard coat with creed-olive side panels and long tight olive sleeves, a stiff high collar edged in vow magenta, a narrow magenta belt, the coat ending at mid-thigh over close creed-olive hose, white gloves, tall olive leather boots",
+  "palette": [
+   [
+    "templar white",
+    "#f2f2ee"
+   ],
+   [
+    "creed olive",
+    "#6b6a1f"
+   ],
+   [
+    "vow magenta",
+    "#8a1c5c"
+   ]
+  ],
+  "kit": "a long-hafted flanged steel mace, waist-high, with a short plain magenta banner tied below its head, and a thick creed book with a blank olive cover hung from a belt strap",
+  "variant": "banner-mace",
+  "work": "Intimidation: guard under the thrall master, keeping the thralls in line and in order"
+ }
+]

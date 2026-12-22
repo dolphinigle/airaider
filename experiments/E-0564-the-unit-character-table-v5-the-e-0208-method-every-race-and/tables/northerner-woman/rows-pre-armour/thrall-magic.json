@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-1",
+  "name": "Slavic amber-countess thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A regal Slavic countess who commands burning amber light and grants her opponents one cool nod.",
+  "personality": "proud, composed, gracious, unyielding",
+  "expression": "a cool, level look down her nose, lips closed",
+  "face": "a Slavic face with creamy fair skin, a noble high-bridged nose, broad high cheekbones and finely arched brows; haughty grey eyes; rich copper-auburn hair in a tall coiled coiffure with long curls falling beside her neck",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a clear waist, wide hips and soft strong thighs; creamy fair skin on her bare shoulders and arms",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "court gown with a wide low neckline and split overskirt",
+  "clothes": "a torn, faded cinnamon brocade court gown with a wide low neckline edged in worn sable-brown fur, a boned bodice, tight elbow sleeves with ripped cuffs, and a long overskirt split at the front to mid-thigh over a frayed sable-brown underskirt; shoulders, cleavage and one leg show",
+  "palette": [
+   [
+    "faded cinnamon",
+    "#9A5B38"
+   ],
+   [
+    "sable brown",
+    "#43332C"
+   ],
+   [
+    "amber glow",
+    "#DDA343"
+   ]
+  ],
+  "kit": "a palm-sized orb of polished amber, glowing with burning golden light",
+  "variant": "amber light orb",
+  "work": "Magic: gladiator drills, training her amber light for arena shows",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Captured noble",
+  "before": "A countess who studied light magic at court",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff on each wrist, the two joined by a short iron chain, and a flat iron collar round her bare neck, its front smooth and plain all the way round.",
+  "jobPiece": "glowing amber orb",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-2",
+  "name": "Nordic geyser-mage thrall",
+  "archetypeFamily": "genki",
+  "twist": "A bouncy Nordic geyser mage who sends hot steam skyward and cheers at every splash.",
+  "personality": "cheerful, loud, tireless, friendly",
+  "expression": "a wide open-mouthed grin, eyes bright",
+  "face": "a Nordic face with dewy fair skin, pink cheeks, a short straight nose, wide cheekbones and a broad smile; clear aqua eyes; whitish aqua-blond hair in damp, bouncy short waves to the jaw",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and firm legs; dewy fair skin, flushed pink at the shoulders and knees",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "",
+  "clothingSubtype": "one-shouldered short shift over shorts",
+  "clothes": "a very short, ragged one-shouldered shift in faded aqua linen with a mineral-white stained hem, split up both sides over snug mineral-white cloth shorts and tied with a twisted clay-pink cord belt; one shoulder, both arms and her legs are bare, her feet in simple clay-pink cloth wraps",
+  "palette": [
+   [
+    "faded aqua",
+    "#6AA5A2"
+   ],
+   [
+    "mineral white",
+    "#DCD9CC"
+   ],
+   [
+    "clay pink",
+    "#BD8A7B"
+   ]
+  ],
+  "kit": "a round copper water bowl with hot steam and a small jet of water rising from it",
+  "variant": "steam water bowl",
+  "work": "Magic: gladiator drills, training her steam and hot-water spells for arena shows",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Cheerful survivor",
+  "before": "A hot-spring mage who heated village bathhouses",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "copper water bowl",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-3",
+  "name": "Slavic wind-mage thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "A dreamy Slavic wind mage who sends leaves over the arena wall and watches them go.",
+  "personality": "dreamy, gentle, restless, wistful",
+  "expression": "a faint, wistful smile, eyes on the distance",
+  "face": "a Slavic face with fair skin, light freckles over a slim straight nose, high wide cheekbones and a soft pointed chin; distant grey-green eyes; very long, loose maple-red hair blown to one side",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle; fair skin with light freckles on her shoulders and arms",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "",
+  "clothingSubtype": "wrap bodice with scarf and leggings",
+  "clothes": "a wind-frayed faded olive wrap bodice crossed snugly and tied at the side, a long tattered sky-grey scarf trailing down her back, close olive leggings patched in sky grey, and sky-grey cloth strips bound round her ankles and feet; her arms and collarbones are bare",
+  "palette": [
+   [
+    "faded olive",
+    "#7F8257"
+   ],
+   [
+    "sky grey",
+    "#AEB9C0"
+   ],
+   [
+    "autumn rust",
+    "#A96340"
+   ]
+  ],
+  "kit": "a hand-sized wind charm of grey feathers and small wooden rings on a cord, a few rust-coloured leaves circling it",
+  "variant": "feathered wind charm",
+  "work": "Magic: gladiator drills, training her wind spells for arena shows",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Longing",
+  "before": "A wandering wind mage who turned village windmills",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "One thin, rough iron cuff round her left ankle, over the cloth strips, with no chain.",
+  "jobPiece": "feathered wind charm",
+  "keepsake": "a small round glass locket on a cord holding a dried rust-brown oak leaf"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-4",
+  "name": "Nordic bonfire-mage thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "An empty-eyed Nordic bonfire mage who lost her village and lights her flames only when ordered.",
+  "personality": "silent, weary, obedient, sorrowful",
+  "expression": "a blank, downcast look, lips slightly parted",
+  "face": "a Nordic face with ashen fair skin, strong wide cheekbones, a straight nose, faint shadows under the eyes and a full, unsmiling mouth; dull blue eyes; faded red hair with grey strands, limp and shoulder-length",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips under the heavy cloth; ashen fair skin on her hands and calves",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "cloak wrapped as a long dress",
+  "clothes": "a heavy ash-grey wool cloak wrapped round her as a long dress, with a high folded collar, long trailing sleeves and small burnt holes edged in ember brown, belted at the waist with a wide ember-brown cloth strip over a soot-black underskirt, with soot-black foot wraps; only her face, hands and lower calves show",
+  "palette": [
+   [
+    "ash grey",
+    "#8B8782"
+   ],
+   [
+    "ember brown",
+    "#7A452F"
+   ],
+   [
+    "soot",
+    "#393637"
+   ]
+  ],
+  "kit": "a short wooden torch with a charred head, smouldering with low orange flame and drifting sparks",
+  "variant": "short smouldering torch",
+  "work": "Magic: gladiator drills, training her flames for arena shows",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Broken will",
+  "before": "A village fire mage who lit the festival bonfires",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "A rough hide cuff on each wrist, worn over the sleeves and tied together in front by a short rope, and a dark iron collar over the folded cloth at her neck, its front smooth and plain all the way round.",
+  "jobPiece": "short smouldering torch",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-5",
+  "name": "Nordic frost-flower mage thrall",
+  "archetypeFamily": "sweetheart",
+  "twist": "A gentle Nordic frost-flower mage who shields her rivals from harm and serves with a full heart.",
+  "personality": "gentle, devoted, protective, steadfast",
+  "expression": "a tender, warm smile with soft eyes",
+  "face": "a Nordic face with soft fair skin, rounded high cheekbones, a small straight nose, pale brows and full pink lips; gentle pale blue eyes; cool pearl-blond hair in one long braid threaded with white ribbon",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs; smooth, fair skin with a rosy tint at the hands and throat",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted wool gown",
+  "clothes": "a faded ice-pink wool gown with a high round neck, a close-fitted bodice and long tight sleeves, frost-white panels stitched with blossoms down the front, a smooth ankle-length skirt with a mended hem and a narrow dusk-blue woven belt, with scuffed dusk-blue felt boots; covered from throat to ankle, fitted close to her figure",
+  "palette": [
+   [
+    "faded ice pink",
+    "#D3B0B8"
+   ],
+   [
+    "frost white",
+    "#E1E3E4"
+   ],
+   [
+    "dusk blue",
+    "#65799A"
+   ]
+  ],
+  "kit": "a slim wand of frosted white birch with small ice flowers blooming at its tip",
+  "variant": "frosted birch wand",
+  "work": "Magic: gladiator drills, training her frost-flower shields for arena shows",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Devoted",
+  "before": "A frost mage who protected mountain gardens in winter",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin, plain cord tied round her left wrist over the sleeve.",
+  "jobPiece": "frosted birch wand",
+  "keepsake": ""
+ }
+]

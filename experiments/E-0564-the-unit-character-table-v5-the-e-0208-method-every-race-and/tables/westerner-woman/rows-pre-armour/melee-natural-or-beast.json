@@ -1,0 +1,162 @@
+[
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-1",
+  "name": "Roman fox-beast courier",
+  "archetypeFamily": "genki",
+  "twist": "A bright, tireless Roman courier who becomes a great russet fox beast and laughs as she runs.",
+  "personality": "bright, tireless, cheerful, quick, loyal",
+  "expression": "a wide open grin, bright eager eyes",
+  "face": "a Roman face, an adult woman's oval with fair skin, a long narrow straight nose, high arched auburn brows, a softly pointed chin and a wide bright smile; vivid green eyes with long lashes; glossy auburn ringlets gathered in a long high tail that falls to mid-back, tied with a cornflower ribbon",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips and strong runner's legs, fair skin",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "striped knit courier's tunic with fitted breeches",
+  "clothes": "a snug long-sleeved fox-russet knit tunic with narrow cornflower stripes, a high round neck and a hem at mid-thigh, close over her figure; a wide cornflower silk sash patterned with wheat diamonds, wrapped twice at the waist and knotted at the hip, its tasselled ends hung with small brass bells; fitted wheat wool breeches tucked into tall laced russet leather running boots; only face and hands show",
+  "palette": [
+   [
+    "fox russet",
+    "#c8562a"
+   ],
+   [
+    "cornflower",
+    "#6b8fd6"
+   ],
+   [
+    "wheat",
+    "#ead39a"
+   ]
+  ],
+  "kit": "a small curled brass post horn and a sealed leather message tube on a cord",
+  "variant": "fox beast form",
+  "work": "Animal Handling: feeds and grooms the camp's messenger ponies",
+  "transform": "a great lithe russet fox beast running on all fours, thick russet fur with a cream chest and black-socked legs, a huge white-tipped brush tail, tall pointed ears and bright green eyes, her striped tunic and belled sash stretched across its shoulders",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-2",
+  "name": "European golden-ram dairy farmer",
+  "archetypeFamily": "sweetheart",
+  "twist": "A tender European dairy farmer who becomes a golden ram beast whenever her flock is threatened.",
+  "personality": "tender, devoted, patient, brave when needed",
+  "expression": "a soft, warm smile with kind eyes",
+  "face": "a European face with rosy fair skin, a gently rounded adult face, a short soft nose, full lips and pink-flushed cheeks; large tender brown eyes with light lashes; wheat-gold curly hair in two thick braids over the shoulders, small curls loose at the temples",
+  "body": "curvy",
+  "bodyText": "a soft hourglass figure with a full bust, a clear waist and wide round hips, strong milking arms, rosy fair skin",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "dairy farmer's dress",
+  "clothes": "a loose mid-calf strong farm-blue wool farm dress with a laced front and sleeves rolled to the elbow, a fleece-white blouse showing at the neck, a thick curly sheepskin shawl fastened with a golden horn button, a wide cream linen apron, golden-tan leather ankle boots",
+  "palette": [
+   [
+    "fleece",
+    "#f6ecd4"
+   ],
+   [
+    "farm blue",
+    "#3f6fc0"
+   ],
+   [
+    "golden horn",
+    "#cf9d3d"
+   ]
+  ],
+  "kit": "a plain ash-wood shepherd's staff with a curled horn head, shoulder high",
+  "variant": "golden ram beast",
+  "work": "animal handling: milks the ewes and cows and shears the flock",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "transform": "a sturdy, full-figured golden ram woman with dense curly fleece, great spiralled golden horns, soft drooping ears, dark hooves and warm brown eyes, the loose blue dress filled out and its front lacing let wide"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-3",
+  "name": "Roman white-doe seeress",
+  "archetypeFamily": "mysterious",
+  "twist": "A quiet Roman seeress who becomes a moon-white doe beast and never explains the curse.",
+  "personality": "quiet, secretive, graceful, watchful",
+  "expression": "a calm, distant gaze with lips barely parted",
+  "face": "a Roman face with very pale, smooth skin, a high-bridged straight nose, a long oval shape and a full, still mouth; heavy-lidded luminous grey eyes with long dark lashes; dark brown hair parted in the centre and gathered into one loose braid that reaches the floor, tied with amethyst ribbon",
+  "body": "voluptuous",
+  "bodyText": "tall and statuesque, a very full bust, a defined waist, wide hips and soft long thighs, very pale skin across a smooth bare back",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "backless halter tunic with long tails over shorts",
+  "clothes": "a moonlight-grey silk halter tunic with a firm, softly draped front, fastened behind the neck by one dark laurel-green leaf clasp and backless to the waist, its hem short in front and falling behind in two long split tails to the calf, short fitted laurel-green silk shorts, an amethyst cord wound three times round the waist, bare legs and soft grey ankle-tied slippers",
+  "palette": [
+   [
+    "moonlight",
+    "#dfe3ea"
+   ],
+   [
+    "dark laurel",
+    "#2d4a3c"
+   ],
+   [
+    "amethyst",
+    "#8b6bb3"
+   ]
+  ],
+  "kit": "bare hands, a slim silver leaf bracelet on each wrist",
+  "variant": "white doe beast",
+  "work": "alchemy: distils calming oils and sleeping draughts",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "elven",
+  "transform": "a tall, graceful white doe woman with short moon-white fur, slender branching silver antlers, long soft ears, dark polished hooves and shining grey eyes, the draped gown drawn close over her larger frame and its panels trailing behind"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-4",
+  "name": "European brown-bear carpenter",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A reluctant European carpenter's widow who becomes a huge brown bear beast to protect the camp.",
+  "personality": "reluctant, protective, humble, steady, warm",
+  "expression": "a worried, gentle look with a small brave smile",
+  "face": "a European face with fair skin, a broad brow, a softly squared jaw, a straight nose and faint laughter lines; worried hazel eyes under full, slightly raised brows; chestnut hair in heavy loose waves past the shoulders, pushed back from the face",
+  "body": "voluptuous",
+  "bodyText": "tall and generously built, a very full bust, wide hips and soft strong thighs, broad bare shoulders and solid working arms, fair skin",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder wrap dress",
+  "clothes": "a loose bear-brown wool wrap dress with a thick oat-coloured fur trim along its wide off-shoulder neckline, a firm oat linen bodice beneath, long sleeves pushed up to the elbow, a broad pine-green knitted belt, the skirt overlapping and open to mid-thigh over pine-green wool stockings, sturdy brown leather boots",
+  "palette": [
+   [
+    "bear brown",
+    "#6c4426"
+   ],
+   [
+    "pine needle",
+    "#3f6a4d"
+   ],
+   [
+    "oat",
+    "#e4d4ad"
+   ]
+  ],
+  "kit": "a well-used carpenter's wood hatchet with a smooth ash handle",
+  "variant": "brown bear beast",
+  "work": "crafting: planes planks and builds stools, shutters and bed frames",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "northern",
+  "transform": "a huge, broad-shouldered brown bear woman with thick glossy chestnut-brown fur, a lighter oat-coloured muzzle and chest, rounded ears, heavy paws with dark claws and gentle hazel eyes, the wrap dress let out to its widest and the knit belt stretched around her waist"
+ }
+]

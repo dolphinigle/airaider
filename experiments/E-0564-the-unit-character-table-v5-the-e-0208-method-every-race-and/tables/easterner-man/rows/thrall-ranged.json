@@ -15,17 +15,17 @@
   "mark": "",
   "heightCm": 183,
   "bulge": "none",
-  "clothingFamily": "revealing",
-  "clothingSubtype": "slashed cutouts, high-necked sleeveless tunic",
-  "clothes": "a faded navy sleeveless tunic with a high neck and a worn cream wave pattern along the hem, closed all the way up but cut by long slanting slashes across the chest and ribs that show the skin beneath, a rust hide pistol belt with two empty holsters at the hips, loose, stained cream trousers with ragged ends at mid-calf, bare shins and straw sandals",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "mail, crossover mail jacket with one sleeve gone, eastern dress",
+  "clothes": "a hip-length jacket of small dark iron mail rings, rust-spotted and sewn onto faded navy cloth that shows through a few torn patches, crossed over at the front like a kimono and tied shut at the left side with three thick cords, lying tight over his big chest and abs with a small opening at the collar, a close mail sleeve to the left elbow and the right sleeve torn away to bare the whole arm, a rust hide pistol belt with two empty holsters at the hips, loose faded navy trousers with a worn pale wave pattern and ragged ends at mid-calf, bare shins and straw sandals",
   "palette": [
+   [
+    "dark iron",
+    "#6b6c70"
+   ],
    [
     "faded navy",
     "#42526c"
-   ],
-   [
-    "cream",
-    "#d7cbab"
    ],
    [
     "rust",
@@ -43,7 +43,7 @@
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "heavy",
-  "restraint": "A hinged iron collar of rough dark iron sits round his neck over the tunic's high neckband, an iron cuff on each wrist is chained up close to it by a short chain, and one plain iron ring is locked round his left ankle.",
+  "restraint": "A hinged iron collar of rough dark iron sits round his bare neck above the mail, an iron cuff on each wrist is chained up close to it by a short chain, and one plain iron ring is locked round his left ankle.",
   "jobPiece": "a pair of matchlock pistols",
   "keepsake": ""
  },
@@ -159,7 +159,7 @@
   "mark": "eye: the left eye clouded white",
   "heightCm": 181,
   "bulge": "none",
-  "clothingFamily": "armored",
+  "clothingFamily": "armored, heavy",
   "clothingSubtype": "samurai armour, broken lamellar",
   "clothes": "a cracked black-lacquered lamellar chest armour laced with faded navy cord, its plates dulled by salt and some laces hanging loose; one square lamellar shoulder guard on the right, the left one missing; a scorched grey cloth shirt with sleeves burnt short at the forearms; straight dark grey trousers bound below the knee with navy cloth; straw sandals",
   "palette": [

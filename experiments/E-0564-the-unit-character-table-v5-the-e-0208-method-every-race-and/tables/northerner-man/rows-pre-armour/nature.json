@@ -1,0 +1,209 @@
+[
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-1",
+  "name": "Slavic sunflower grower",
+  "archetypeFamily": "scary softie",
+  "twist": "A fierce-looking Slavic who grows sunflowers and looks after every seedling with soft hands.",
+  "personality": "gruff, gentle, patient, shy about praise",
+  "expression": "a hard scowl with soft eyes",
+  "face": "a Slavic face with ruddy fair skin, broad high cheekbones, a heavy square jaw and a strong straight nose, thick low brows over deep-set grey eyes, an ash-brown buzz cut and heavy stubble",
+  "body": "bara",
+  "bodyText": "huge sculpted chest, thick arms and hard abs, ruddy fair skin under thick ash-brown chest and belly hair",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with trousers",
+  "clothes": "bare-chested, wide leaf-green leather braces over the naked shoulders, fitted raw-linen trousers stitched with sunflower-yellow blossoms down the outer legs, a plain leather belt with nothing hanging from it, linen foot wraps and woven bast shoes",
+  "palette": [
+   [
+    "sunflower yellow",
+    "#f2b51d"
+   ],
+   [
+    "raw linen",
+    "#e4d8bd"
+   ],
+   [
+    "leaf green",
+    "#4c7a34"
+   ]
+  ],
+  "kit": "a long-handled iron hoe and a small leather seed pouch",
+  "variant": "long-handled hoe",
+  "work": "Nature: grows sunflowers and raises seedlings on the farm",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "lowerGarment": "fitted raw-linen trousers stitched with sunflower-yellow blossoms down the outer legs"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-2",
+  "name": "Nordic apple orchard keeper",
+  "archetypeFamily": "nice guy",
+  "twist": "A friendly Nordic who tends the apple orchard and gives a hand to every neighbour.",
+  "personality": "friendly, helpful, easy-going, honest",
+  "expression": "a warm, open smile",
+  "face": "a Nordic face with fair skin and freckles across the nose and cheeks, high cheekbones, a straight narrow nose, a clean-shaven strong chin with a slight cleft, clear blue eyes and tousled short strawberry-blond hair",
+  "body": "hunk",
+  "bodyText": "athletic V-shaped build with a firm chest, flat abs and strong bare arms, fair skin freckled over the shoulders",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced suede and hide leathers",
+  "clothes": "a sleeveless fresh-leaf-green suede jerkin laced tight down the front, moulded to the chest and waist with the arms bare, an apple-blossom-pink neckerchief, close-fitted plum-bark hide breeches and tall plum-bark leather boots",
+  "palette": [
+   [
+    "apple blossom",
+    "#f4b9c8"
+   ],
+   [
+    "fresh leaf",
+    "#5fb53a"
+   ],
+   [
+    "plum bark",
+    "#4a2f3f"
+   ]
+  ],
+  "kit": "a short curved grafting knife and a round wicker basket of red apples",
+  "variant": "grafting knife",
+  "work": "Nature: grafts and picks the apple trees in the orchard",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-3",
+  "name": "Nordic veteran barley farmer",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grim old Nordic soldier who found peace in growing barley on quiet ground.",
+  "personality": "grim, quiet, steady, weary, kind underneath",
+  "expression": "a distant, sombre gaze",
+  "face": "a handsome older Nordic face with weathered fair skin, long hollow cheeks, a high-bridged nose, deep lines around pale blue eyes, iron-grey hair to the shoulders and a full grey beard",
+  "body": "mature",
+  "bodyText": "tall, broad-shouldered older build, still hard with muscle, weathered fair skin with a light dusting of grey chest hair",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "winter furs",
+  "clothes": "a long storm-grey wolf-fur cloak closed at the shoulders with carved bone clasps, a loose barley-gold wool tunic to the knee, a wide dried-blood-red leather belt strung with bone beads, loose dark grey trousers and hide boots wrapped in dried-blood-red straps",
+  "palette": [
+   [
+    "storm grey",
+    "#5d656d"
+   ],
+   [
+    "barley gold",
+    "#cfae62"
+   ],
+   [
+    "dried blood",
+    "#6b2a2a"
+   ]
+  ],
+  "kit": "a curved iron harvest sickle and a tied sheaf of ripe barley",
+  "variant": "harvest sickle",
+  "work": "Nature: sows and reaps the barley fields",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "wolfkin",
+  "bodyHair": "light"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-4",
+  "name": "Slavic cabbage farmer",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sharp-tongued Slavic cabbage farmer who mocks everyone and quietly feeds the poor.",
+  "personality": "sharp-tongued, sarcastic, stubborn, secretly generous",
+  "expression": "a mocking half-smile, one brow raised",
+  "face": "a Slavic face with ruddy skin, wide cheekbones, a broad, slightly crooked nose, narrow sharp green eyes, dark ash hair showing under his cap, a thick drooping moustache and rough stubble",
+  "body": "bear",
+  "bodyText": "big, burly build with a wide chest, heavy arms and a solid thick middle, ruddy fair skin under dense dark ash body hair",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "quilted long coat",
+  "clothes": "a thick cabbage-green quilted padded coat to the knee, fastened down the front with wooden toggles, a beet-purple knitted scarf, a round beet-purple felt cap, baggy clay-brown wool trousers and heavy muddy clay-brown boots",
+  "palette": [
+   [
+    "cabbage green",
+    "#8fb27a"
+   ],
+   [
+    "beet purple",
+    "#6a2148"
+   ],
+   [
+    "clay",
+    "#a5775a"
+   ]
+  ],
+  "kit": "a four-tined iron garden fork and a wooden crate of cabbages, beets and turnips",
+  "variant": "garden fork",
+  "work": "Nature: grows cabbages and root vegetables in the garden beds",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "standard"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-5",
+  "name": "Slavic pumpkin grower",
+  "archetypeFamily": "genki",
+  "twist": "A cheerful Slavic pumpkin grower who sings to the fields and never seems to tire.",
+  "personality": "cheerful, loud, tireless, warm-hearted",
+  "expression": "a wide, beaming grin",
+  "face": "a Slavic face with fair skin and rosy cheeks, a broad, round-jawed shape, a short upturned nose, wide bright blue eyes with laugh lines, flaxen curls in a thick bowl cut and a short blond beard",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick arms and a heavy chest, fair rosy skin with a light trail of blond hair down the belly",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest shirt",
+  "clothes": "a milk-white linen shirt with pumpkin-orange embroidery at the collar and cuffs, open to the belt over the bare chest and round belly, sleeves rolled to the elbow, a pumpkin-orange neckerchief, snug cornflower-blue wool trousers, a plain brown belt with nothing hanging from it and short brown leather boots",
+  "palette": [
+   [
+    "pumpkin orange",
+    "#e0741f"
+   ],
+   [
+    "cornflower",
+    "#4f7fd0"
+   ],
+   [
+    "milk white",
+    "#f6f1e4"
+   ]
+  ],
+  "kit": "a broad iron spade and a wooden wheelbarrow of ripe pumpkins",
+  "variant": "broad spade",
+  "work": "Nature: plants, digs and harvests the pumpkin fields",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "light",
+  "lowerGarment": "snug cornflower-blue wool trousers"
+ }
+]

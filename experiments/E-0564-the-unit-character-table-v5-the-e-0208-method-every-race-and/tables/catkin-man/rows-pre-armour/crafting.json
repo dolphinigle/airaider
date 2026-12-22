@@ -1,0 +1,189 @@
+[
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-1",
+  "name": "Catkin basket weaver",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A gentle, trusting catkin who weaves cradles and baskets and smiles at every visitor.",
+  "personality": "gentle, trusting, patient, warm",
+  "expression": "open, happy smile",
+  "face": "a grown lynx's broad face, warm beige fur with faint brown flecks on the brow, a cream muzzle and a thick cream cheek ruff, tall ears with dark brown tufts, a wide pink-brown nose, big clear blue eyes, a fluffy light-brown mop of hair growing out of his crown fur and falling between his ears",
+  "body": "bear",
+  "bodyText": "big, heavy-set furry build, thick arms, a broad soft chest and a round solid belly, warm beige fur with a deep cream chest and belly, a short bobbed tail with a dark tip",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "loose work smock",
+  "clothes": "an oversized sky-blue linen smock to the knee with wide sleeves pushed up to the elbows and two deep pockets, a coral scarf patterned with small willow-green leaves around the neck, loose willow-green trousers, soft coral felt slippers",
+  "palette": [
+   [
+    "sky blue",
+    "#9cc9ea"
+   ],
+   [
+    "willow",
+    "#b7b56a"
+   ],
+   [
+    "coral",
+    "#f08a72"
+   ]
+  ],
+  "kit": "a bundle of peeled willow rods and a half-woven round basket frame",
+  "variant": "willow basket weaving",
+  "work": "Crafting: weaves baskets, cradles and wicker chairs in the woodworking shop"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-2",
+  "name": "Catkin wooden-clockwork inventor",
+  "archetypeFamily": "genius scientist",
+  "twist": "A brilliant, sleepless catkin who designs wooden clockwork and explains it far too quickly.",
+  "personality": "brilliant, restless, talkative, curious",
+  "expression": "bright-eyed, eager grin",
+  "face": "a grown grey cat's narrow, handsome face, dense blue-grey fur with a paler silver-grey muzzle, high cheekbones, large upright ears, a slate nose, long white whiskers, bright orange eyes with tired dark fur beneath them, messy silver hair tied back in a short tail with loose strands over the brow",
+  "body": "lean",
+  "bodyText": "lean, wiry furry build, narrow waist, defined slim arms, short blue-grey fur with a pale silver-grey chest, a long slim blue-grey tail",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide waistcoat and fitted breeches",
+  "clothes": "a teal hide waistcoat laced tight down the front from collar to waist, close-fitting linen sleeves striped in teal and ink black, narrow ink-black breeches that follow the legs, a slim belt with a round brass buckle, black ankle boots with brass eyelets",
+  "palette": [
+   [
+    "teal",
+    "#1f7a80"
+   ],
+   [
+    "brass",
+    "#c79a3c"
+   ],
+   [
+    "ink black",
+    "#1f1f26"
+   ]
+  ],
+  "kit": "a wooden brace drill with a brass collar and a set of toothed wooden gears",
+  "variant": "wooden clockwork gears",
+  "work": "Crafting: cuts wooden gears, pulleys and winches for the camp in the woodworking shop"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-3",
+  "name": "Catkin figurehead carver",
+  "archetypeFamily": "bad boy",
+  "twist": "A rebellious catkin wood carver who mocks his patrons and still carves them beautiful figureheads.",
+  "personality": "rebellious, mocking, proud, talented",
+  "expression": "lazy, mocking smirk",
+  "face": "a grown puma's strong face, tawny fur with a pale cream muzzle edged in dark brown, a square jaw, rounded ears with small silver rings, heavy-lidded green eyes, bleached blond hair swept to one side over a short dark undercut, growing out of his crown fur",
+  "body": "hunk",
+  "bodyText": "muscular, athletic furry build, broad shoulders, firm chest, cut abs and strong thighs, sleek tawny fur with a pale cream chest and belly, a long heavy tail with a dark brown tip",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "hide breechclout with chest straps",
+  "clothes": "bare furry chest and belly under two crossed driftwood-tan leather chisel straps with silver buckles, a snug violet hide breechclout laced at both hips, bare thighs, tall driftwood-tan carving gaiters buckled in silver from ankle to knee, a violet leather wristband",
+  "palette": [
+   [
+    "violet",
+    "#6a3fa0"
+   ],
+   [
+    "driftwood",
+    "#b59f85"
+   ],
+   [
+    "silver",
+    "#c4c8cf"
+   ]
+  ],
+  "kit": "a round wooden carving mallet and a set of long steel carving chisels",
+  "variant": "mallet and chisels",
+  "work": "Crafting: carves figureheads, bedposts and wooden signs with pictures in the woodworking shop",
+  "lowerGarment": "a snug violet hide breechclout laced at both hips"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-4",
+  "name": "Catkin drum maker",
+  "archetypeFamily": "scary softie",
+  "twist": "A scowling catkin drum maker who looks fearsome and patiently teaches shy customers to play.",
+  "personality": "stern-looking, patient, kind, quiet",
+  "expression": "deep, heavy-browed scowl",
+  "face": "a grown white cat's wide, heavy face, pure white fur with a soft ivory muzzle, a stocky square muzzle, a pink nose, thick cheek ruffs, small low-set ears with pink insides, a heavy brow over piercing red-gold eyes, no head hair: short smooth white fur over his crown",
+  "body": "bara",
+  "bodyText": "massive, heavily muscled furry build, huge shoulders and arms, a broad thick chest and sculpted abs, dense white fur with a soft ivory chest, a thick white tail",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "kimono dropped off both shoulders",
+  "clothes": "a brick-red cotton work kimono dropped off both shoulders and gathered at the waist, the whole broad furry chest and both arms bare, a wide petal-pink sash, walnut-brown cloth wrapped close around the calves, walnut-brown split-toed work boots",
+  "palette": [
+   [
+    "brick red",
+    "#a33b2c"
+   ],
+   [
+    "petal pink",
+    "#f6c6d0"
+   ],
+   [
+    "walnut",
+    "#553826"
+   ]
+  ],
+  "kit": "a long-handled turning gouge for his pole lathe and a half-finished wooden drum with a rope-laced hide skin",
+  "variant": "drum turning",
+  "work": "Crafting: turns drum shells, bowls and tool handles on the pole lathe in the woodworking shop"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-5",
+  "name": "Catkin master cooper",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned catkin cooper who teaches beginners the hard way and beams when they improve.",
+  "personality": "experienced, gruff, encouraging, hearty",
+  "expression": "proud, crooked grin",
+  "face": "a grown ginger tabby's round, rugged face, warm ginger fur with darker orange stripes on the brow and cheeks, a full cream muzzle and chin, a broad brick-pink nose, sturdy ears, kind brown eyes under thick brows, a short auburn crop of hair growing out of his crown fur",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, a stout furry build with thick forearms and heavy shoulders, striped ginger fur with a cream chest and belly, a thick ringed ginger tail",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted bib overall over a tight striped undershirt",
+  "clothes": "a snug mustard canvas bib overall stretched over his round belly, its flat bib buttoned at both shoulders with big wooden buttons and fitted with a chest pocket for chalk, the close legs ending at the ankle, over a tight short-sleeved undershirt striped in dusty blue and white that hugs his chest and upper arms, striped ginger forearms bare, sturdy cocoa-brown leather boots",
+  "palette": [
+   [
+    "mustard",
+    "#c99a2e"
+   ],
+   [
+    "cocoa",
+    "#5a3a2a"
+   ],
+   [
+    "dusty blue",
+    "#7f9bb3"
+   ]
+  ],
+  "kit": "a short-handled cooper's adze and a bundle of curved oak barrel staves with an iron hoop",
+  "variant": "cooper's adze",
+  "work": "Crafting: builds barrels, buckets and tubs and trains the new hands in the woodworking shop",
+  "lowerGarment": "a snug mustard canvas bib overall"
+ }
+]

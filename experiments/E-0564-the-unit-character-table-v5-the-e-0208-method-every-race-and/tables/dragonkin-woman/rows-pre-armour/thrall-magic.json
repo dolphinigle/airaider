@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-1",
+  "name": "Dragonkin mirror-mage thrall",
+  "archetypeFamily": "femme fatale",
+  "twist": "A sultry dragonkin mirror mage who blinds arena rivals with reflected light and smiles through every bout.",
+  "personality": "sultry, playful, confident, charming, quietly cunning",
+  "expression": "a slow, warm smile with heavy-lidded eyes and one dimple showing",
+  "face": "an adult dragonkin woman's broad oval face with warm tan skin, full rounded cheeks, a soft rounded chin, a short straight nose and a wide full mouth with a dimple at one corner; heavy-lidded amber eyes with slit pupils and thick dark lashes; long glossy black-cherry hair in heavy side-swept waves falling past the collarbone; curled ram-like horns in dark bronze; a scatter of dark teal scales along the jaw's edge",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs; warm tan skin with dark teal scales along both shoulders, a thick bronze-scaled tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shoulder gown with side cutouts",
+  "clothes": "a faded smoke-rose satin gown draped over one shoulder from a bronze-ringed clasp, the other shoulder bare, a structured bodice with an open cutout at each side of the waist, the skirt to the ankle with a dark-teal-lined slit to mid-thigh, the satin creased and water-spotted, the hem frayed, scuffed tarnished-brass sandals",
+  "palette": [
+   [
+    "faded smoke rose",
+    "#b48a8e"
+   ],
+   [
+    "dark teal",
+    "#3f5f62"
+   ],
+   [
+    "tarnished brass",
+    "#a28750"
+   ]
+  ],
+  "kit": "a round bronze hand mirror flashing with bright reflected light",
+  "variant": "bronze hand mirror",
+  "work": "Magic: gladiator drills, fighting for show in the arena",
+  "disposition": "Charmer",
+  "before": "A court illusionist who staged light shows for nobles",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle sits on her left wrist and another on her right, joined by a long slack chain, and a thin riveted iron collar rings her throat with a short chain hanging from its side.",
+  "jobPiece": "a round bronze hand mirror",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-2",
+  "name": "Dragonkin magma-mage rebel thrall",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A fiery dragonkin magma mage who roars at the master's box and never yields a step.",
+  "personality": "fiery, stubborn, fearless, loyal",
+  "expression": "a furious glare with bared teeth and small fangs",
+  "face": "adult face with rich dark brown skin, high broad cheekbones, a broad nose, thick angled brows and a strong jaw; molten yellow eyes with slit pupils; blazing scarlet hair in a thick spiked high tail with short loose spikes at the brow; heavy cracked obsidian horns curving up and back, glowing red at the seams; black-red scales along the temples",
+  "body": "curvy",
+  "bodyText": "rich dark brown skin, an hourglass figure with a full bust, a firm bare stomach, round hips and powerful thighs; black-red scales on the shoulders and forearms; a thick black scaled tail with dark red seams",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "",
+  "clothingSubtype": "cloth wrap top with a short split skirt",
+  "clothes": "a scorched black cloth band wrapped firmly round the chest, midriff and shoulders bare, a short black skirt split at both sides with an ash-grey burnt edge over snug magma-red breeches ending above the knee, ash-grey cloth bound round the shins, bare feet",
+  "palette": [
+   [
+    "scorched black",
+    "#3e3936"
+   ],
+   [
+    "magma red",
+    "#a9472f"
+   ],
+   [
+    "ash",
+    "#a9a297"
+   ]
+  ],
+  "kit": "a fist-sized lump of glowing molten rock, dripping orange, hovering over her hand",
+  "variant": "magma stone",
+  "work": "Magic: gladiator drills, magma casting against shields and armour",
+  "disposition": "Defiant",
+  "before": "A volcano village mage who fought off raiders",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron harness of two flat straps crossing between the breasts and buckled behind the back, framing her shoulders, and a heavy iron bracer on each forearm, the two joined by a short thick chain.",
+  "jobPiece": "a lump of glowing molten rock over one hand",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-3",
+  "name": "Dragonkin glass-mage marchioness thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A glacial dragonkin marchioness who commands blades of glass and regards the arena as vulgar.",
+  "personality": "haughty, cold, refined, disciplined",
+  "expression": "a cool, level stare down her nose, lips closed",
+  "face": "adult face with alabaster skin, a long elegant oval shape, a narrow high-bridged nose, thin arched brows and pale rose lips; frosty blue eyes with slit pupils under heavy lashes; pale violet hair in a tall braided chignon with long curls falling beside the neck; slender translucent horns like clear glass, curving smoothly up and back; tiny silver scales at the temples",
+  "body": "voluptuous",
+  "bodyText": "alabaster skin, a tall stately figure with a very full bust, a narrow waist, wide hips and long soft thighs; fine silver scales on the shoulders; a long silvery scaled tail",
+  "mark": "",
+  "heightCm": 182,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "mermaid court gown",
+  "clothes": "a worn white-violet satin court gown fitted closely from the throat to the knees, with a high yellowing lace neck, long tight sleeves, a boned bodice sewn with clouded blue glass beads, many missing, and a flared hem with a ripped, dirtied train, over scuffed silver slippers",
+  "palette": [
+   [
+    "faded white violet",
+    "#cfc6d8"
+   ],
+   [
+    "clouded glass blue",
+    "#8fa9b8"
+   ],
+   [
+    "worn silver",
+    "#9a9ca1"
+   ]
+  ],
+  "kit": "a cluster of long, sharp shards of blue, violet and clear glass floating around her hands",
+  "variant": "glass blades",
+  "work": "Magic: gladiator drills, precise glass-blade casting at targets",
+  "disposition": "Cold",
+  "before": "A marchioness who ruled a glassmaking valley",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A thick plain wooden wrist stock, banded with dark iron, locking both wrists side by side in front of her, and a close-fitting iron collar over the lace, its front smooth and plain all the way round.",
+  "jobPiece": "floating shards of coloured glass",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-4",
+  "name": "Dragonkin bubble-mage entertainer thrall",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A clumsy, good-natured dragonkin bubble mage who trips over her hem and floats safely away.",
+  "personality": "good-natured, clumsy, hopeful, kind",
+  "expression": "a bright, slightly flustered smile with flushed cheeks",
+  "face": "adult face with pinkish fair skin, a soft long face with defined cheekbones, a slightly upturned nose and a wide friendly mouth; bright round orange eyes with slit pupils; seafoam-blonde hair in crooked twin buns with loose strands at the neck; small wavy horns shaped like fins, pearly green; a few seafoam scales across the cheekbones",
+  "body": "slender",
+  "bodyText": "pinkish fair skin, a tall willowy adult figure with a modest bust, a narrow waist, long legs and light muscle; seafoam scales on the forearms; a smooth seafoam tail with a low wavy fin along the top",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "",
+  "clothingSubtype": "belted wrap tunic with bloomers",
+  "clothes": "a dull seafoam wrap tunic patched with washed-peach squares, wrapped snug from chest to waist under a twisted driftwood-brown cloth belt, its short sleeves uneven and its frayed hem longer on one side, over driftwood-brown bloomers tied at the knee, calves and feet bare",
+  "palette": [
+   [
+    "dull seafoam",
+    "#86aa9c"
+   ],
+   [
+    "washed peach",
+    "#d1a68d"
+   ],
+   [
+    "driftwood",
+    "#9a8870"
+   ]
+  ],
+  "kit": "a large shimmering water bubble, as wide as her shoulders, floating above her hands",
+  "variant": "water bubbles",
+  "work": "Magic: gladiator drills, bubble shields and floating tricks for the crowd",
+  "disposition": "Cheerful survivor",
+  "before": "A river-ferry mage who kept the passengers dry",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A plain rope cord knotted loosely round her left ankle.",
+  "jobPiece": "a large shimmering water bubble",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-5",
+  "name": "Dragonkin poison-mage mercenary thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A merciless dragonkin poison-mist mage who ends each bout quickly and watches her trainers even more closely.",
+  "personality": "merciless, patient, watchful, practical",
+  "expression": "a narrow, steady stare with a faint cold smile",
+  "face": "adult face with greyish tan skin, sharp cheekbones, hollow cheeks, a slim hooked nose and thin dark lips; acid-green eyes with slit pupils; black-green hair in a severe shoulder-length cut, parted in the centre and tucked behind the ears; dark downswept horns edged with short thorns; moss-green scales along the jaw and temples",
+  "body": "curvy",
+  "bodyText": "greyish tan skin, an hourglass figure with a full bust, a clear waist and round hips, the bare arms lean and toned; moss-green scales on the shoulders; a long moss-green tail with a row of small thorns",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "",
+  "clothingSubtype": "hooded open vest-robe",
+  "clothes": "a sleeveless dark-moss sackcloth vest-robe with its ragged hood down, open in a deep narrow V over tight bruise-purple chest wraps that show some cleavage, arms bare, tied with a sickly-green cloth strip at the waist, above a straight ankle-length moss skirt slit to mid-thigh on one side, purple foot wraps",
+  "palette": [
+   [
+    "dark moss",
+    "#4d5844"
+   ],
+   [
+    "sickly green",
+    "#94a064"
+   ],
+   [
+    "dull bruise purple",
+    "#65536b"
+   ]
+  ],
+  "kit": "a thick curl of glowing green poison mist coiling above her hand",
+  "variant": "poison mist",
+  "work": "Magic: gladiator drills, poison-mist casting in short practice bouts",
+  "disposition": "Menacing",
+  "before": "A siege mercenary who smoked defenders out of forts",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "One heavy, rough dark iron cuff locked round her right ankle, with no chain.",
+  "jobPiece": "a curl of green poison mist above one hand",
+  "keepsake": ""
+ }
+]

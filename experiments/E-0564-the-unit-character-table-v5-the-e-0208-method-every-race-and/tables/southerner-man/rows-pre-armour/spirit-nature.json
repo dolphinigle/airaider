@@ -1,0 +1,162 @@
+[
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-1",
+  "name": "Desert scorpion-spirit goat herder",
+  "archetypeFamily": "berserker",
+  "twist": "A quiet Desert goat herder whose sandstorm scorpion spirit takes him when wells are poisoned.",
+  "personality": "quiet, watchful, protective, slow to anger, ferocious when roused",
+  "expression": "a still, brooding stare with a hint of storm behind it",
+  "face": "a Desert face with warm brown skin, a high-bridged nose, deep-set storm-lit amber eyes under heavy straight brows, a strong square jaw with dark stubble, loose wild dark brown hair falling past the ears",
+  "body": "hunk",
+  "bodyText": "tall, broad-shouldered hunk build, defined chest and abs, long hard arms, warm brown skin over chest and back",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth",
+  "clothes": "storm-sand linen loincloth wrapped low on the hips under a plain leather belt, bare chest and back, glossy black scorpion-shell armguards from wrist to elbow, sand-wrapped shins, bare feet",
+  "palette": [
+   [
+    "storm sand",
+    "#d2a45e"
+   ],
+   [
+    "scorpion shell",
+    "#2d2320"
+   ],
+   [
+    "venom turquoise",
+    "#00b3a1"
+   ]
+  ],
+  "kit": "a tiger-sized scorpion spirit of swirling sand with a glowing turquoise sting, and a goat herder's crook",
+  "variant": "sandstorm scorpion spirit",
+  "work": "Animal Handling: milks, feeds and herds the company's goats in the stables",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-2",
+  "name": "Tribal baobab-spirit elder",
+  "archetypeFamily": "ancient sage",
+  "twist": "A merry old Tribal elder whose giant baobab spirit gives shade, fruit and unhurried advice.",
+  "personality": "warm, unhurried, wry, generous, wise",
+  "expression": "a slow, knowing grin with deep laugh lines",
+  "face": "a Tribal face with deep brown skin, a broad soft nose, full cheeks creased with laugh lines, merry dark brown eyes under thick white brows, short tight white curls and a round white beard",
+  "body": "bear",
+  "bodyText": "broad, heavy bear build, thick strong arms, deep chest and round firm belly, deep brown skin on arms and shoulders",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "body wrap",
+  "clothes": "a broad baobab-grey cloth wrapped from one shoulder to the ankles, printed with bold kola-red and leaf-gold patterns, the other shoulder and both arms bare, heavy necklaces of chunky wooden and clay beads, simple leather sandals",
+  "palette": [
+   [
+    "baobab grey",
+    "#97897b"
+   ],
+   [
+    "kola red",
+    "#a23b25"
+   ],
+   [
+    "leaf gold",
+    "#c9c03d"
+   ]
+  ],
+  "kit": "a waist-high walking baobab spirit with a swollen grey trunk and hanging golden fruit, and a crown of creeping roots",
+  "variant": "ancient baobab spirit",
+  "work": "Lore: curator who keeps and catalogues the company's carved story-boards and records",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-3",
+  "name": "Indian elephant-spirit forest guard",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A hopeful Indian forest guard whose playful elephant-calf spirit is still learning alongside him.",
+  "personality": "hopeful, earnest, hard-working, kind, a little clumsy",
+  "expression": "bright, eager eyes and an open, hopeful smile",
+  "face": "an Indian face with warm brown skin, wide eager brown eyes under thick dark brows, a straight nose, a soft rounded jaw, short black curls and a light moustache",
+  "body": "musclegut",
+  "bodyText": "sturdy musclegut build, thick arms and chest, big round belly, warm brown skin over chest and belly",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a forest-green hunter's jacket with brass buttons worn open and shirtless over the bare chest and belly, buff breeches belted with brown leather, tall brown boots",
+  "palette": [
+   [
+    "forest coat",
+    "#3b6e2e"
+   ],
+   [
+    "buff",
+    "#e6cb97"
+   ],
+   [
+    "calf lilac",
+    "#a99bc4"
+   ]
+  ],
+  "kit": "a small glowing lilac elephant-calf spirit and summoned stalks of swaying green bamboo",
+  "variant": "elephant calf spirit",
+  "work": "Nature: tends the vegetable beds and bamboo groves of the farm and garden",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-4",
+  "name": "Island manta-spirit wave-watcher",
+  "archetypeFamily": "cool guy",
+  "twist": "A calm Island wave-watcher who moves with his manta ray spirit and never fights the current.",
+  "personality": "calm, unhurried, self-assured, easy-going, observant",
+  "expression": "a relaxed, heavy-lidded half-smile",
+  "face": "a Polynesian islander face with brown skin, a broad nose, high wide cheekbones, unhurried heavy-lidded brown eyes, full lips, medium black wavy hair swept to one side, a manta ray tattoo curling up the side of his neck",
+  "body": "hunk",
+  "bodyText": "lean-muscled hunk build, broad shoulders, firm chest and arms, brown skin, black manta ray tattoos over neck and forearms",
+  "mark": "tattoo: manta ray design over neck and forearms",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted knit top",
+  "clothes": "a fitted storm-grey fisherman's knit top clinging to chest and arms with the sleeves pushed up to bare the tattooed forearms, dark kelp-green trousers belted with a pale rope cord, bare feet",
+  "palette": [
+   [
+    "manta black",
+    "#232b3b"
+   ],
+   [
+    "kelp",
+    "#77803a"
+   ],
+   [
+    "pale surf",
+    "#d9efef"
+   ]
+  ],
+  "kit": "a dark manta ray spirit with pale glowing wingtips and a swell of rolling surf",
+  "variant": "manta ray spirit",
+  "work": "Survival: nets and spears fish along the shore for the camp",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "northern"
+ }
+]

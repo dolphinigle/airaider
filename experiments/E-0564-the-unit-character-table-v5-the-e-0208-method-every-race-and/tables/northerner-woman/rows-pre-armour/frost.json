@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-1",
+  "name": "Slavic glacial ice mage",
+  "archetypeFamily": "kuudere",
+  "twist": "A majestic Slavic ice mage whose calm blue gaze stops battles before the snow begins.",
+  "personality": "calm, majestic, reserved, fair, quietly caring",
+  "expression": "cool, level gaze with closed, relaxed lips",
+  "face": "a Slavic face, porcelain-pale skin, a long oval shape with high broad cheekbones, a straight fine nose and full pale-rose lips; glacial blue eyes under long silver lashes; silver-white hair braided into a high crown, with two long loose strands at the temples",
+  "body": "voluptuous",
+  "bodyText": "tall and statuesque, a very full bust, a clear waist, wide hips and soft strong thighs; smooth porcelain-pale shoulders, arms and back",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder coat-robe over a bodice and trousers",
+  "clothes": "a sweeping glacial blue satin coat-robe falling off both shoulders, its wide sleeves and trailing hem lined in steel lilac, held at the waist by one frosted silver clasp and open over a boned polar white bodice with a straight low neckline, high-waisted full-length polar white trousers with a pressed front and pointed white shoes; shoulders, collarbones and cleavage bare",
+  "palette": [
+   [
+    "glacial blue",
+    "#5fb4e5"
+   ],
+   [
+    "polar white",
+    "#f9fcff"
+   ],
+   [
+    "steel lilac",
+    "#9a9fc4"
+   ]
+  ],
+  "kit": "towering clear blue ice crystals raised by her magic, no staff or weapon",
+  "variant": "towering ice crystals",
+  "work": "leadership: steward of the company hall, who assigns the duties and settles disputes",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-2",
+  "name": "Nordic dragon-ice claimant",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A dramatic Nordic who proclaims herself heir of the frozen dragon kings and bows to nobody.",
+  "personality": "dramatic, proud, fearless, sincere, loyal",
+  "expression": "a fierce, haughty grin with one raised eyebrow",
+  "face": "a Nordic face, ghost-pale skin, a narrow adult face with sharp high cheekbones, a slim high-bridged nose and a pointed chin; fierce violet eyes with dark lashes and strong slanted brows; perfectly straight pale-cyan hair to the thigh, parted at the side and swept clear of her forehead",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle; ghost-pale skin at the throat, collarbones and hands",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "asymmetric scale-hide jacket with a close split skirt",
+  "clothes": "a skintight black ice jacket of glossy scale-stitched hide, hooked in a jagged diagonal from shoulder to hip with bronze claws, its high bronze collar open at the throat, long sleeves ending in points over the hands, a close black hide skirt to the knee split high behind over a frozen cyan lining, one bronze pauldron with short curved horns on the left shoulder, opaque black stockings and bronze-toed ankle boots",
+  "palette": [
+   [
+    "black ice",
+    "#1b2a38"
+   ],
+   [
+    "frozen cyan",
+    "#7fe8f2"
+   ],
+   [
+    "bronze rime",
+    "#a58f72"
+   ]
+  ],
+  "kit": "large dragon claws of cyan ice formed over both hands by her magic",
+  "variant": "ice dragon claws",
+  "work": "artistry: performs dragon ballads and dramatic dances on the tavern stage",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-3",
+  "name": "Nordic ice-bath frost mage",
+  "archetypeFamily": "lusty",
+  "twist": "A hearty, flushed Nordic frost mage who loves ice baths, strong drink and warm company afterwards.",
+  "personality": "hearty, frank, flirtatious, generous, merry",
+  "expression": "deeply flushed, heavy-lidded eyes and a wide inviting smile",
+  "face": "a Nordic face, fair skin with a deep red flush over the cheeks and nose, a broad handsome face with round high cheekbones, a short straight nose and full parted lips; inviting bright blue eyes with heavy lids; damp strawberry-blond waves to the waist, pushed back from her forehead",
+  "body": "voluptuous",
+  "bodyText": "soft and strong, a very full bust, rounded arms, a soft waist, wide hips and thick strong thighs; fair skin flushed pink at the shoulders, chest and knees",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "high-cut laced leotard with a short cape",
+  "clothes": "a berry purple leotard of thick opaque wool, sleeveless and high-cut at the hips, laced down the front with ice aqua cord over a purple wool panel; a short white fur cape slipping off both shoulders, bare arms and thighs, a narrow white belt with a horn loop and tall white felt boots embroidered in ice aqua",
+  "palette": [
+   [
+    "fur white",
+    "#fff9f0"
+   ],
+   [
+    "berry purple",
+    "#8a2f8f"
+   ],
+   [
+    "ice aqua",
+    "#6fe0d8"
+   ]
+  ],
+  "kit": "drifting snow called by her magic and a large mead horn rimmed with frost",
+  "variant": "drifting snow",
+  "work": "doctor: runs the cold plunge and steam room of the bathhouse and eases sore muscles",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-4",
+  "name": "Slavic taiga frost scout",
+  "archetypeFamily": "tough survivor",
+  "twist": "A resilient Slavic scout who outlived the deep taiga and turned its cold against her enemies.",
+  "personality": "resilient, watchful, practical, stubborn, dry-humoured",
+  "expression": "an alert sidelong look with a small, hard half-smile",
+  "face": "a Slavic face, fair wind-chapped skin reddened over the nose and cheeks, wide flat cheekbones, a short slightly upturned nose and a firm square jaw; alert grey eyes under thick dark brows; dark brown hair in a ragged braid to the shoulder blade, with rough loose ends around the face",
+  "body": "curvy",
+  "bodyText": "a sturdy hourglass figure, a full bust, a clear waist, round hips and firm legs; fair skin, wind-reddened at the throat and hands",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "military",
+  "clothingSubtype": "patched winter infantry scout",
+  "clothes": "a taiga green quilted scout's jacket, hip-length and patched at the elbows and shoulder in cranberry wool, its pale rabbit-fur collar open over a laced pale ice-blue undershirt; two crossed pale hide belts with pouches and a broad waist belt pulling the jacket close, padded green trousers, cranberry wool leg wraps, fingerless gloves and heavy snow boots",
+  "palette": [
+   [
+    "taiga green",
+    "#2f6b4a"
+   ],
+   [
+    "pale ice",
+    "#a8e0f5"
+   ],
+   [
+    "cranberry",
+    "#9c1f4f"
+   ]
+  ],
+  "kit": "a set of jagged pale ice knives formed by her magic, and a belt of empty leather knife loops",
+  "variant": "jagged ice knives",
+  "work": "survival: sets snares and fishes through the ice to bring in meat and hides",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ }
+]

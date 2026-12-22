@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-1",
+  "name": "Desert map-copyist thrall",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A shut-in Desert map copyist who loves old caravan routes and whispers to visitors.",
+  "personality": "shy, absorbed, gentle, quietly passionate",
+  "expression": "a shy sideways glance, lips parted mid-whisper",
+  "face": "a Desert face, warm brown skin, long black hair in a thick messy side braid with loose strands at the temples, shy dark eyes under soft heavy lids, a straight narrow nose, full lips, ink smudged on one cheekbone",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, warm brown arms and hands with ink-stained fingertips",
+  "mark": "",
+  "heightCm": 160,
+  "clothingFamily": "",
+  "clothingSubtype": "covered",
+  "clothes": "a loose dust-brown hooded overmantle with wide rolled sleeves, hood fallen back, open over a long ink-spotted sand linen shift belted with a cord",
+  "palette": [
+   [
+    "dust brown",
+    "#85704f"
+   ],
+   [
+    "ink",
+    "#2f3140"
+   ],
+   [
+    "sand",
+    "#cbb995"
+   ]
+  ],
+  "kit": "a capped brown hide scroll case with rolled maps",
+  "variant": "scroll case",
+  "work": "Lore: scribe, copying caravan maps in the library",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Shy",
+  "before": "A caravan guild's map copyist who never left her room",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a scroll case",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-2",
+  "name": "Island storyteller thrall",
+  "archetypeFamily": "sweetheart",
+  "twist": "A kind Island storyteller who reads old sea legends to the other captives each night.",
+  "personality": "kind, devoted, patient, warm",
+  "expression": "a soft fond smile, eyes bright and gentle",
+  "face": "a Polynesian islander face, fair sun-warmed skin, long curly black hair in a loose cloud with a pink hibiscus flower behind one ear, kind brown eyes, round soft cheeks, a broad soft nose, full smiling lips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, fair sun-warmed shoulders and arms",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare shoulders",
+  "clothes": "a faded hibiscus-red wrap dress knotted above the bust, shoulders bare, soft knee hem patched at one side with sea-blue cloth, cream sash at the waist",
+  "palette": [
+   [
+    "faded hibiscus",
+    "#c56f73"
+   ],
+   [
+    "sea blue",
+    "#5a87a2"
+   ],
+   [
+    "cream",
+    "#e8dfca"
+   ]
+  ],
+  "kit": "a bound palm-leaf book of sea legends",
+  "variant": "palm-leaf book",
+  "work": "Lore: curator, keeping and reading the old legend books",
+  "heritage": "beach",
+  "skin": "fair",
+  "dress": "southern",
+  "disposition": "Devoted",
+  "before": "A village storyteller who kept the island's sea legends",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin braided cord bracelet tied round her left wrist.",
+  "jobPiece": "a palm-leaf book",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-3",
+  "name": "Tribal story-board keeper thrall",
+  "archetypeFamily": "holy saint",
+  "twist": "A peaceful Tribal story-board keeper who forgives her captors and teaches anyone who asks.",
+  "personality": "serene, forgiving, wise, generous",
+  "expression": "a calm, peaceful half-smile, eyes steady",
+  "face": "a Tribal face, deep brown skin, long locs gathered high in a crown knot, serene dark almond eyes, high wide cheekbones, a broad soft nose, full calm lips",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, deep brown shoulders and long arms",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "",
+  "clothingSubtype": "fitted",
+  "clothes": "a bone-white wrap robe drawn over one shoulder and bound tight to the waist with a faded clay sash, narrow to the ankle, a dull blue clay-bead collar at the throat",
+  "palette": [
+   [
+    "bone",
+    "#e0d7c2"
+   ],
+   [
+    "faded clay",
+    "#a7704e"
+   ],
+   [
+    "dull blue",
+    "#5a6a86"
+   ]
+  ],
+  "kit": "a carved wooden story board covered in small pictures",
+  "variant": "story board",
+  "work": "Lore: curator, keeping and explaining the carved story boards",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Serene",
+  "before": "A clan memory keeper who taught the old stories",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "Rough rawhide cuffs tied with cord on both wrists, snug against her slim forearms.",
+  "jobPiece": "a carved story board",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-4",
+  "name": "Indian noblewoman thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A haughty Indian noblewoman who keeps the camp's records in perfect order and expects due respect.",
+  "personality": "haughty, exacting, proud, composed, dutiful",
+  "expression": "chin lifted, a cool disdainful gaze, lips pressed in a faint unimpressed line",
+  "face": "an Indian face with light brown skin, long straight glossy black hair falling to the waist with a clean centre part, proud almond-shaped dark eyes under fine arched brows, a fine high-bridged nose, full shapely lips and a sharp elegant jawline",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, smooth light brown shoulders, arms and collarbones",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a torn ivory silk underslip to the ankle, ripped low at the neckline to show deep cleavage, its thin straps intact and its hem frayed and dirt-marked, a frayed faded-plum cotton shawl draped loosely round her shoulders and falling to her hips, bare feet",
+  "palette": [
+   [
+    "ivory",
+    "#e4dccb"
+   ],
+   [
+    "faded plum",
+    "#6e4a63"
+   ],
+   [
+    "gold",
+    "#c3a052"
+   ]
+  ],
+  "kit": "a lacquered writing box",
+  "variant": "lacquered writing box",
+  "work": "Lore: keeping the camp's ledgers and records as scribe",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Captured noble",
+  "before": "A noble house's daughter who kept the family accounts",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "Her wrists tied together in front with rough hemp cord, and a hinged dark iron collar at her throat, its front smooth and plain all the way round.",
+  "jobPiece": "a lacquered writing box",
+  "keepsake": "a single gold bangle on her left wrist"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-5",
+  "name": "Mediterranean rhetoric-tutor thrall",
+  "archetypeFamily": "rival",
+  "twist": "A competitive Mediterranean rhetoric tutor who must win every argument and bows to no master.",
+  "personality": "competitive, proud, sharp-tongued, defiant",
+  "expression": "a challenging glare, one brow raised in scorn",
+  "face": "a Mediterranean face, light olive skin, wavy dark brown hair in a high ponytail, sharp green eyes, strong dark brows, a high-bridged nose, a firm jaw",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, light olive arms and shoulders",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "fitted",
+  "clothes": "a linen shirt-tunic with short sleeves tied snug at the waist with a dull green cord, a long dull green skirt slit to mid-thigh, a faded red strip binding the hem",
+  "palette": [
+   [
+    "linen",
+    "#d9cfb7"
+   ],
+   [
+    "dull green",
+    "#66745c"
+   ],
+   [
+    "faded red",
+    "#9a4a43"
+   ]
+  ],
+  "kit": "a wooden wax tablet and bronze stylus",
+  "variant": "wax tablet",
+  "work": "Lore: scribe, drafting the household's letters",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Defiant",
+  "before": "A city rhetoric tutor who never lost a debate",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "heavy",
+  "restraint": "A rough iron cross-chain runs over her right shoulder and under her left arm, taut across her firm back and chest, with a riveted iron collar at her throat and dark iron fetters on both ankles.",
+  "jobPiece": "a wax tablet",
+  "keepsake": ""
+ }
+]

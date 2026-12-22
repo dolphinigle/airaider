@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-1",
+  "name": "Catkin marquise duellist thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A proud catkin marquise who fences in the arena as gracefully as she once fenced at court.",
+  "personality": "proud, poised, gracious, unbending",
+  "expression": "a cool, composed half-smile with a lifted chin",
+  "face": "a noble adult face with fair rosy skin, sharp high cheekbones, a slim high-bridged nose, a small cleft chin and finely drawn pale brows; cool sapphire-blue eyes with slit pupils under long silver lashes; platinum-blonde ringlets pinned up into a crown braid, a few short curls loose at the nape; white cat ears tipped in soft grey",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips and shapely legs, fair rosy skin on bare shoulders and collarbones; a long fluffy white tail",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-the-shoulder duelling gown with a cleavage window and thigh slit",
+  "clothes": "a faded ivory silk duelling gown worn off the shoulders, its firmly boned bodice with a diamond-shaped cleavage window edged in tarnished gold braid, short puffed sleeves, the skirt slit at the front to mid-thigh over fitted worn silver-grey hose, the hem frayed and grass-stained, scuffed ivory heeled boots",
+  "palette": [
+   [
+    "faded ivory",
+    "#ded6c4"
+   ],
+   [
+    "tarnished gold",
+    "#ad8f4e"
+   ],
+   [
+    "worn silver",
+    "#a8a9ad"
+   ]
+  ],
+  "kit": "a basket-hilted smallsword with a slim tapering blade and a tarnished gold hilt",
+  "variant": "basket-hilted smallsword",
+  "work": "Melee: fences in show duels as a gladiator in the arena",
+  "disposition": "Captured noble",
+  "before": "A marquise who fought duels of honour at court",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered iron collar, rough and dark, its front smooth and plain all the way round.",
+  "jobPiece": "a basket-hilted smallsword",
+  "keepsake": "a tarnished silver signet ring on her left hand"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-2",
+  "name": "Catkin net-fighter thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A composed catkin net fighter who gently teases her opponents and catches them with one throw.",
+  "personality": "composed, teasing, warm, patient",
+  "expression": "a relaxed, knowing half-smile",
+  "face": "a mature, beautiful adult face with olive skin, a straight nose, full lips and softly arched brows; warm sea-green eyes with slit pupils under long lashes; long wavy dark teal-brown hair in a loose low tail, a few strands free at the cheeks; grey ears with dark fishing-cat spots",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs and firm throwing arms, smooth olive skin, a thick grey tail with dark spots and rings",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "armored",
+  "clothingSubtype": "half-plate over a wrapped skirt",
+  "clothes": "a weathered sea-bronze half-cuirass with scuffed wave edging over a net-tan cloth underbodice, one layered sea-bronze shoulder guard, the other shoulder and arm bare, a faded blue wrapped skirt to the calf, patched at the hem and split to mid-thigh, worn tan hide sandals",
+  "palette": [
+   [
+    "sea bronze",
+    "#7f8058"
+   ],
+   [
+    "faded blue",
+    "#6487a0"
+   ],
+   [
+    "net tan",
+    "#bca47b"
+   ]
+  ],
+  "kit": "a weighted throwing net of knotted tan cord and a short three-pronged bronze trident, shoulder-high",
+  "variant": "net and trident",
+  "work": "Melee: gladiator drills, fighting for show in the arena",
+  "disposition": "Unruffled",
+  "before": "A net fighter in a harbour-town arena",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin plain cord is tied round her left ankle.",
+  "jobPiece": "a weighted net and a short trident",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-3",
+  "name": "Catkin street-brawler thrall",
+  "archetypeFamily": "delinquent",
+  "twist": "A rowdy catkin street brawler who fights in the arena with iron knuckles and loves a brutal brawl.",
+  "personality": "rowdy, reckless, hot-tempered, loyal to her own",
+  "expression": "a wild, grinning snarl that bares her gold fang",
+  "face": "a fierce adult face with light tan skin, a strong jaw, a short broad nose, full lips and heavy slanted dark brows; narrow yellow eyes with slit pupils; spiky dark-violet hair pulled back in tight braids along the scalp into a short bristling tail, rough wisps over the brow; ginger tabby cat ears with dark stripes; one gold upper fang",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips and strong thighs, light tan skin on a bare midriff and firm arms; a striped ginger tabby tail",
+  "mark": "fang: one gold upper fang",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a torn washed-red cloth chest band knotted tight at the back, ragged cut-off scuffed hide shorts held up by a rope belt, ash-grey cloth strips wrapped round her knuckles and shins, bare midriff, shoulders and legs, bare feet",
+  "palette": [
+   [
+    "washed red",
+    "#a84b42"
+   ],
+   [
+    "scuffed hide",
+    "#7a5b40"
+   ],
+   [
+    "ash grey",
+    "#8a8781"
+   ]
+  ],
+  "kit": "spiked iron knuckles on both fists",
+  "variant": "spiked iron knuckles",
+  "work": "Melee: fights bare-knuckle bouts for show as a gladiator in the arena",
+  "disposition": "Violent",
+  "before": "A bare-knuckle brawler who ruled the dockside alleys",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "Both wrists locked into a short rough iron wrist bar in front of her, a broad flat iron collar round her neck, its front smooth and plain all the way round, and rough iron fetters on both ankles joined by a short chain.",
+  "jobPiece": "spiked iron knuckles",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-4",
+  "name": "Catkin fencing-master thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A masterful catkin swordswoman who strikes exactly on command and returns to stillness at once.",
+  "personality": "obedient, precise, silent, disciplined",
+  "expression": "a calm, blank, level gaze",
+  "face": "a cool, elegant adult face with pale skin, a narrow nose, a fine pointed chin, thin straight brows and pale lips; empty lilac eyes with slit pupils; long straight lilac-grey hair parted at the centre and tied only at the very ends; white ears with black tips",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light fencer's muscle, smooth pale skin, a slender white tail with a black tip",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "sheath dress with stockings",
+  "clothes": "a faded pearl-white quilted fencing sheath dress, high-necked and close-fitted to the knee, darned along the seams and split on one side to mid-thigh, matt black cloth sleeves bound tight from shoulder to wrist, a muted lilac cord belt, opaque matt black stockings and scuffed flat black shoes",
+  "palette": [
+   [
+    "faded pearl",
+    "#d7d4cf"
+   ],
+   [
+    "matt black",
+    "#302f33"
+   ],
+   [
+    "muted lilac",
+    "#9488a6"
+   ]
+  ],
+  "kit": "a slim curved longsword with a plain round guard and a black-wrapped two-handed grip",
+  "variant": "curved longsword",
+  "work": "Melee: gladiator drills, fighting for show in the arena",
+  "disposition": "Perfectly trained",
+  "before": "A fencing master at a noble's private school of arms",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a curved longsword",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-5",
+  "name": "Catkin hammer-fighter thrall",
+  "archetypeFamily": "tough survivor",
+  "twist": "A rugged catkin hammer fighter who has outlasted every champion and rises after every blow.",
+  "personality": "tough, steady, stubborn, dependable",
+  "expression": "a firm, steady look with a set jaw",
+  "face": "a handsome, weathered adult face with tanned ruddy skin, a square jaw, a strong slightly crooked nose and heavy dark blonde brows; firm brown eyes with slit pupils; dark blonde hair in a thick crown braid with rough loose ends; rugged grey-brown wildcat ears",
+  "body": "voluptuous",
+  "bodyText": "tall and powerful, a very full bust, wide hips, thick strong thighs, broad shoulders and heavy arms, tanned ruddy skin, a bushy grey-brown tail with dark rings",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a thick sack-brown padded gambeson with the sleeves cut away, closed to the collarbone and strapped snug round the waist with dull iron buckles, bare muscled arms, faded green split skirt-trousers bound close from knee to ankle with sackcloth strips, heavy patched hide boots",
+  "palette": [
+   [
+    "sack brown",
+    "#856b4d"
+   ],
+   [
+    "dull iron",
+    "#6d7072"
+   ],
+   [
+    "faded green",
+    "#62775c"
+   ]
+  ],
+  "kit": "a long-handled war hammer with a blunt square iron head and a cord-wrapped ash haft, chest-high",
+  "variant": "long war hammer",
+  "work": "Melee: gladiator drills, fighting for show in the arena",
+  "disposition": "Enduring",
+  "before": "A hammer fighter in a border militia",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron manacle sits on each wrist with a long chain hanging between them, and a broad flat iron collar circles her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a long-handled war hammer",
+  "keepsake": "a worn green cloth favour tied to her belt"
+ }
+]

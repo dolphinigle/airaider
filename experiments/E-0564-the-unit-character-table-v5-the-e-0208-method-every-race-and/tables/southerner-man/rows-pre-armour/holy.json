@@ -1,0 +1,162 @@
+[
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-1",
+  "name": "Indian dawn-god healer",
+  "archetypeFamily": "divine entity",
+  "twist": "A radiant Indian dawn god in mortal form who heals the company with calm, golden light.",
+  "personality": "radiant, calm, gracious, gently proud",
+  "expression": "a serene, knowing half-smile",
+  "face": "an Indian face, deep warm brown skin, long black hair drawn up in a high topknot bound with stacked gold rings, glowing warm amber eyes under level dark brows, a straight strong nose, full calm lips, a clean-shaven square jaw",
+  "body": "bara",
+  "bodyText": "massive bara build, broad deep-brown shoulders, heavy pecs and sculpted abs, thick strong arms",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "long open vest over bare chest",
+  "clothes": "a long sleeveless dawn-apricot silk vest edged in sky-gold, open to the navel over his bare chest and abs and falling to the knees behind, loose deep-lapis silk trousers gathered at the ankles, a twisted sky-gold waist cord, wide gold cuffs on both wrists, bare feet",
+  "palette": [
+   [
+    "dawn apricot",
+    "#f7b38a"
+   ],
+   [
+    "sky gold",
+    "#f4cf4e"
+   ],
+   [
+    "deep lapis",
+    "#26407e"
+   ]
+  ],
+  "kit": "warm golden dawn light pouring from his open palms, and a small brass healing lamp",
+  "variant": "dawn halo light",
+  "work": "Doctor: tending the wounded in the infirmary",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-2",
+  "name": "Desert sun-guard retainer",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A devoted Desert sun guard who carries his lady's lantern-mace and never lets its light fail.",
+  "personality": "devoted, steady, dutiful, quietly proud",
+  "expression": "a firm, earnest gaze with a set jaw",
+  "face": "a Desert face, rich brown skin, a high-bridged aquiline nose, deep-set devoted amber eyes, strong cheekbones, short black hair and a neatly squared black beard",
+  "body": "bara",
+  "bodyText": "powerful bara build, broad brown chest and shoulders, thick muscular arms",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "ritual scale cuirass",
+  "clothes": "a fitted sun-polished gold scale cuirass with sun-ridged shoulder plates over a long sunrise-coral under-robe split at the sides, a deep-indigo sash, gold-scaled bracers, bare upper arms",
+  "palette": [
+   [
+    "sun-polished gold",
+    "#e8c04a"
+   ],
+   [
+    "sunrise coral",
+    "#e86a4a"
+   ],
+   [
+    "deep indigo",
+    "#1f2558"
+   ]
+  ],
+  "kit": "his lady's lantern-mace: a sunburst-flanged gold head caging a glowing sun-crystal",
+  "variant": "sunburst lantern-mace",
+  "work": "Leadership: steward who keeps the company hall in order",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-3",
+  "name": "Island sun-blesser healer",
+  "archetypeFamily": "nice guy",
+  "twist": "A cheerful Island sun-blesser who heals scraped knees and deep wounds with equal friendliness.",
+  "personality": "cheerful, friendly, kind, easygoing, generous",
+  "expression": "a big open grin with bright, friendly eyes",
+  "face": "a Polynesian islander face, sun-tanned golden-brown skin, a broad soft nose, wide warm cheekbones, friendly brown eyes, short tousled golden-brown curls, a small gold ring in one ear",
+  "body": "bara",
+  "bodyText": "solid bara build, broad tanned chest, thick sun-warmed shoulders and arms, firm abs",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare chest with short wrap",
+  "clothes": "a short sunrise-yellow wrap tied at the hip above the knee, a sun-patterned coral silk sash knotted at the waist, a little collar of brass bells, bare chest, aqua bead anklets, bare feet",
+  "palette": [
+   [
+    "sunrise yellow",
+    "#ffdf57"
+   ],
+   [
+    "silk coral",
+    "#ff7f6b"
+   ],
+   [
+    "clear aqua",
+    "#a7ecee"
+   ]
+  ],
+  "kit": "handfuls of soft sunrise light cupped in both palms",
+  "variant": "sunrise healing light",
+  "work": "Cooking: cooks for everyone in the mess hall",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-4",
+  "name": "Tribal exorcist for hire",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold Tribal exorcist who sells true light by the hour and feels nothing about demons.",
+  "personality": "cold, detached, mercenary, precise, unflappable",
+  "expression": "a flat, indifferent stare with a faintly bored mouth",
+  "face": "a Tribal face, tanned brown skin, sharp high cheekbones, a straight narrow nose, hooded indifferent pale brown eyes, short cropped black hair with a single white paint line across the brow",
+  "body": "hunk",
+  "bodyText": "tall, defined hunk build, tanned brown shoulders and arms, a hard flat stomach",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth",
+  "clothes": "stark white cloth wrapped tight around his chest and ribs, leaving the shoulders and arms bare, a bone-buckled belt, close burnt-umber leggings wrapped at the shins, bare feet",
+  "palette": [
+   [
+    "stark white",
+    "#f1f3f6"
+   ],
+   [
+    "bone buckle",
+    "#cdbb95"
+   ],
+   [
+    "burnt umber",
+    "#4a2a1d"
+   ]
+  ],
+  "kit": "burning white banishing light and a bone exorcist's rattle",
+  "variant": "white banishing light",
+  "work": "Negotiation: trader who sets the company's prices",
+  "heritage": "tribal",
+  "skin": "tanned",
+  "dress": "southern"
+ }
+]

@@ -52,17 +52,17 @@
   "mark": "",
   "heightCm": 198,
   "bulge": "large",
-  "clothingFamily": "revealing",
-  "clothingSubtype": "open chest, fur-lined coat",
-  "clothes": "a heavy mustard wool coat lined and collared with cloud-grey fur, worn wide open and swept back from a bare scaled chest and round cream belly, sleeves pushed up over thick forearms, a plain brown belt with nothing hanging from it, tight dark-berry wool breeches, and sturdy grey fur-topped boots",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "mail, waist-length shirt with a round belly plate",
+  "clothes": "a heavy cloud-grey steel mail shirt stretched over his chest and round belly and ending at the waist, one great round polished steel plate buckled over the belly with wide mustard leather straps, short wide mail sleeves baring his thick arms, a padded mustard wool collar edged with cloud-grey fur, a plain brown belt with nothing hanging from it, tight dark-berry wool breeches, and sturdy grey fur-topped boots",
   "palette": [
    [
-    "coat mustard",
-    "#d9a92e"
+    "mail cloud-grey",
+    "#b9c4d0"
    ],
    [
-    "fur cloud-grey",
-    "#b9c4d0"
+    "strap mustard",
+    "#d9a92e"
    ],
    [
     "dark berry",
@@ -90,7 +90,7 @@
   "mark": "",
   "heightCm": 184,
   "bulge": "none",
-  "clothingFamily": "armored",
+  "clothingFamily": "armored, heavy",
   "clothingSubtype": "plain blackened plate",
   "clothes": "plain, close-fitting blackened plate without ornament: a smooth breastplate, compact rounded shoulder plates and full arm guards over sand-coloured quilted padding that shows at the neck, elbows and waist, fitted sand padded trousers, oversized blackened knee guards, flat iron-shod boots, and a single signal-blue cloth band tied round the left upper arm",
   "palette": [

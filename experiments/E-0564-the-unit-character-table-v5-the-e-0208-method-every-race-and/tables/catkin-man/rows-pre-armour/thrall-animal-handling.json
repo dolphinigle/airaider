@@ -1,0 +1,229 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-1",
+  "name": "Catkin sheep-shearer thrall",
+  "archetypeFamily": "nice guy",
+  "twist": "A kindly catkin sheep shearer who loves his flock and feels content in the meadow.",
+  "personality": "kind, contented, patient, friendly",
+  "expression": "a warm, easy smile with soft eyes",
+  "face": "a calico house cat's face, white with a grey patch over one eye and an orange patch over the other, a short white muzzle, pink nose, full cheeks, soft green eyes; short curly ginger hair growing out of his crown fur, the ears clear",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, big muscles with a big round belly, thick forearms, white fur with grey and orange patches, a pure white furry chest and belly, a ringed orange-and-grey tail",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a worn cream fleece-lined jerkin, sleeveless and patched at the side, tied snugly over his round belly with dull grass-green cloth ties, his thick arms bare; close heather-brown trousers with frayed hems",
+  "palette": [
+   [
+    "fleece cream",
+    "#d4c8ab"
+   ],
+   [
+    "heather brown",
+    "#816a5d"
+   ],
+   [
+    "dull grass green",
+    "#768258"
+   ]
+  ],
+  "kit": "a pair of iron sheep shears",
+  "variant": "sheep shears",
+  "work": "Animal Handling: shears the sheep and tends the flock in the barn",
+  "disposition": "Content in slavery",
+  "before": "A hired shearer who travelled between hill farms",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a pair of iron sheep shears",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-2",
+  "name": "Catkin goatherd thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "A growling catkin goatherd who looks dreadful and dotes on every newborn kid goat.",
+  "personality": "gruff, devoted, tender, protective",
+  "expression": "a fierce glare with bared fangs, softening at the eyes",
+  "face": "a dark orange tiger's face with heavy black stripes, a broad white ruff, a wide white muzzle with strong fangs, a heavy brow, glaring yellow eyes, the left ear nicked; no head hair, short sleek striped fur over his crown",
+  "body": "bear",
+  "bodyText": "bear furry build, huge and heavy with massive shoulders, thick arms and a solid round belly, dark orange fur with bold black stripes, a white furry chest and belly, a thick striped tail",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a shaggy sleeveless dun herder's coat, matted and patched at the shoulders, cut to the waist and hanging wide open over his bare chest and belly; snug worn black-hide breeches, scuffed at the knees; scuffed dun ankle boots",
+  "palette": [
+   [
+    "shaggy dun",
+    "#96815f"
+   ],
+   [
+    "worn black hide",
+    "#3d3732"
+   ],
+   [
+    "faded cobalt",
+    "#4d648f"
+   ]
+  ],
+  "kit": "a wooden milk pail with a rope handle",
+  "variant": "milk pail",
+  "work": "Animal Handling: milks the goats and nurses the newborn ones in the barn",
+  "disposition": "Devoted",
+  "before": "A mountain goatherd with his own herd",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough rope ties his two wrists together with a length of slack between them, and a thick knotted rope collar sits round his neck.",
+  "jobPiece": "a wooden milk pail",
+  "keepsake": "a faded cobalt-blue goat bell ribbon tied round his upper arm",
+  "lowerGarment": "snug worn black-hide breeches"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-3",
+  "name": "Catkin camel-handler thrall",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A timid young adult catkin camel handler who swallows his fear and does his best.",
+  "personality": "timid, earnest, hardworking, gentle",
+  "expression": "wide, worried eyes over a brave, set mouth",
+  "face": "a young adult golden puma's face, smooth plain fur, a clean white muzzle edged with dark brown, a strong jaw, a straight broad nose, rounded ears, wide light brown eyes; no head hair, short sleek golden fur over his crown",
+  "body": "hunk",
+  "bodyText": "hunk furry build, broad shoulders, firm chest and a trim waist, smooth golden fur, a pale cream furry chest and belly, a long golden tail with a dark tip",
+  "mark": "",
+  "heightCm": 172,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a faded sand-pink short-sleeved tunic, frayed at the hem, wound closed and held tight to his chest and waist by a long dull-teal cloth strip; snug camel-and-sand striped leggings, darned at one thigh; flat rope sandals",
+  "palette": [
+   [
+    "sand pink",
+    "#bf9882"
+   ],
+   [
+    "camel",
+    "#a88659"
+   ],
+   [
+    "dull teal",
+    "#557b7c"
+   ]
+  ],
+  "kit": "a woven camel bridle with plain wool tassels",
+  "variant": "camel bridle",
+  "work": "Animal Handling: feeds, grooms and bridles the camels in the stables",
+  "disposition": "Fearful",
+  "before": "A new camel handler on a desert caravan",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered collar of rough dark iron sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a woven camel bridle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-4",
+  "name": "Catkin ox-driver thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, quiet catkin ox driver who walks beside his team all day with patient care.",
+  "personality": "quiet, patient, gentle, obedient, steady",
+  "expression": "a calm, sleepy-eyed look with a faint soft smile",
+  "face": "a long, broad-jawed adult tabby cat face, warm brown fur with dark brown mackerel stripes across the brow and down the cheeks, a cream muzzle and chin, a long straight nose bridge ending in a broad dusky-brown nose, thick white whiskers, tall upright ears, gentle brown eyes under heavy lids; shaggy dark-brown hair growing out of his crown fur, falling between and behind the ears and tied low at the nape with a twist of hemp",
+  "body": "bara",
+  "bodyText": "huge bara furry build, massive sculpted shoulders and arms, a deep broad cream-furred chest over hard sculpted abs, dark brown stripes down the arms, flanks and powerful thighs, a long thick striped tail",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug undyed hemp loincloth wrapped close round the hips on a rope-brown rope belt with nothing hanging from it; bare chest, abs, back and thighs; rope-brown cloth wraps round both ankles, bare paws",
+  "palette": [
+   [
+    "undyed hemp",
+    "#b9aa8a"
+   ],
+   [
+    "rope brown",
+    "#77624a"
+   ],
+   [
+    "bell brass",
+    "#a8873f"
+   ]
+  ],
+  "kit": "a shoulder-high wooden ox goad with a blunt iron tip",
+  "variant": "long ox goad",
+  "work": "Animal Handling: drives, feeds and grooms the camp's draught oxen",
+  "disposition": "Docile",
+  "before": "An ox driver hauling grain carts on country roads",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles close round both thick wrists, joined by a short chain, and a riveted iron collar sits on his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a wooden ox goad",
+  "keepsake": "a small brass ox bell tied on a cord round his left wrist above the manacle",
+  "lowerGarment": "a snug undyed hemp loincloth"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-5",
+  "name": "Catkin crane-keeper thrall",
+  "archetypeFamily": "ancient sage",
+  "twist": "A gentle, ageless catkin crane keeper who watches his birds and longs for distant marshes.",
+  "personality": "gentle, wise, wistful, patient",
+  "expression": "a faint, faraway smile with lowered eyes",
+  "face": "a white house cat's elegant, ageless adult face, long soft cheek fur, a slim white muzzle, pale pink nose, high cheekbones, long white whiskers, almond-shaped pale gold eyes; no head hair, smooth white fur over his crown",
+  "body": "lean",
+  "bodyText": "lean furry build, tall and long-limbed with light, firm muscle, a long soft white coat, a slightly creamier furry chest, a long plumed white tail",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "robes",
+  "clothes": "a flowing faded mist-blue hanfu with wide sleeves, crossed at the chest and darned along the collar, its long hem water-stained and frayed; a thinning white under-robe showing at the neck and hem; a narrow faded crane-red cloth sash; plain cloth shoes",
+  "palette": [
+   [
+    "mist blue",
+    "#8fa3b0"
+   ],
+   [
+    "worn white",
+    "#d8d5ca"
+   ],
+   [
+    "crane red",
+    "#a4463f"
+   ]
+  ],
+  "kit": "a round woven basket of grain",
+  "variant": "grain basket",
+  "work": "Animal Handling: feeds and tends the cranes and other rare birds at the zoo",
+  "disposition": "Longing",
+  "before": "The keeper of a marsh lord's cranes",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rope tied round each ankle joins them with a short slack length between, and a broad collar of soft rough hide sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a round woven basket of grain",
+  "keepsake": "a white crane feather bound with red thread, tucked into his sash"
+ }
+]

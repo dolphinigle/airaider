@@ -1,0 +1,162 @@
+[
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-1",
+  "name": "European alpine rescue wanderer",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, quiet European alpine wanderer whose shaggy rescue dog finds every lost traveller.",
+  "personality": "quiet, gentle, patient, dependable",
+  "expression": "a small, warm, closed-mouth smile",
+  "face": "a broad European face with fair skin and rosy, wind-warmed cheeks, kind blue eyes under thick straight brows, a wide straight nose, short honey-brown waves and a big soft honey-brown beard",
+  "body": "musclegut",
+  "bodyText": "towering build, big muscles with a big round belly, very broad shoulders, thick arms, fair skin with a rosy flush",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long winter coat with furs",
+  "clothes": "a long, roomy alpine-red felt coat with wooden toggles, a thick snow-cream fur collar and cuffs, a wide spruce-green wool belt, snow-cream knitted mittens, loose spruce-green wool trousers and heavy fur-topped boots; only his face shows",
+  "palette": [
+   [
+    "alpine red",
+    "#bf3030"
+   ],
+   [
+    "snow cream",
+    "#f5efe2"
+   ],
+   [
+    "spruce",
+    "#27513f"
+   ]
+  ],
+  "kit": "a shaggy giant cream-and-brown rescue dog with a small wooden cask on its collar, and a coil of rope at his belt",
+  "variant": "giant rescue dog",
+  "work": "Animal Handling: feeds, brushes and beds down the livestock in the barn",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-2",
+  "name": "European greyhound courier veteran",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A reserved European, once an army courier, who rides no more and walks beside his loyal greyhound.",
+  "personality": "reserved, loyal, watchful, weary, courteous",
+  "expression": "a steady, tired gaze with a faint softness in the eyes",
+  "face": "a strong, square European face with weathered fair skin, deep-set grey eyes with light shadows beneath, a high-bridged nose, a heavy clean-shaven jaw, a neat dark auburn crop and a thick dark auburn moustache",
+  "body": "bear",
+  "bodyText": "big, heavy and solid, a thick chest and waist, strong sloping shoulders, sturdy rider's thighs, weathered fair skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "worn cavalry officer's coat",
+  "clothes": "a worn copper-brown double-breasted cavalry coat to the knee, fitted over his thick chest, with pale frost-blue braid across the front and frayed cuffs, a high dark-plum collar, dark-plum riding breeches and muddy black riding boots",
+  "palette": [
+   [
+    "worn copper brown",
+    "#a5694a"
+   ],
+   [
+    "frost blue",
+    "#b9cfe0"
+   ],
+   [
+    "dark plum",
+    "#5a2350"
+   ]
+  ],
+  "kit": "a lean grey war greyhound in a padded dark-plum chest guard, and an old leather courier's satchel",
+  "variant": "grey war greyhound",
+  "work": "Leadership: interviews and signs on new volunteers as the company's recruiter",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-3",
+  "name": "Roman vineyard mastiff keeper",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A tender Roman vineyard hand whose big goose-guarding mastiff pup follows him adoringly everywhere.",
+  "personality": "tender, trusting, cheerful, modest",
+  "expression": "a bright, slightly bashful smile",
+  "face": "a handsome adult Roman face with fair skin and rosy cheeks, large warm hazel eyes, a straight Roman nose, full lips, a strong clean-shaven jaw and soft short dark brown curls falling over the forehead",
+  "body": "bara",
+  "bodyText": "massive sculpted muscle, a deep broad chest, defined abs, a firm waist, thick arms and thighs, smooth-toned fair skin with a rosy warmth",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug tunic and fitted hose",
+  "clothes": "a snug periwinkle-blue wool tunic to the upper thigh, stretched over his chest and arms, with sleeves pushed to the elbow, a soft pale vine-green neckerchief, a plain mulberry leather belt, fitted mulberry hose and laced ankle boots",
+  "palette": [
+   [
+    "periwinkle",
+    "#8590dc"
+   ],
+   [
+    "pale vine green",
+    "#cfe07a"
+   ],
+   [
+    "mulberry",
+    "#7b2a48"
+   ]
+  ],
+  "kit": "a big, broad fawn mastiff with a dark muzzle and a pale vine-green cloth collar, and a short wooden herding stick",
+  "variant": "fawn guard mastiff",
+  "work": "Tailoring: washes, mends and folds the company's linen in the laundry",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-4",
+  "name": "European wolverine trapper",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A fearless, quick-tempered European trapper who charges into every fight beside his tamed wolverine.",
+  "personality": "fearless, quick-tempered, proud, loyal",
+  "expression": "a fierce, toothy grin with lowered brows",
+  "face": "a rugged European face with ruddy fair skin, fierce green eyes under heavy dark brows, a broad blunt nose, hard cheekbones, a wide jaw with dark stubble, and a tall dark brown mohawk between shaved sides",
+  "body": "bara",
+  "bodyText": "huge, hard muscle, a wide chest, sculpted abs, a thick neck, powerful arms and thighs, ruddy fair skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped wool bodysuit with hide straps",
+  "clothes": "a close sleeveless bodysuit of wrapped moss-green wool that follows every line of his chest, abs and thighs, crossed dark-earth hide straps over the chest, a wide dark-earth hide belt with bone toggles, sunset-red cloth wraps on both forearms and dark fur-trimmed hide boots; his shoulders and upper arms are bare",
+  "palette": [
+   [
+    "moss hide",
+    "#7f8a3a"
+   ],
+   [
+    "sunset red",
+    "#d4553a"
+   ],
+   [
+    "dark earth",
+    "#3d2a22"
+   ]
+  ],
+  "kit": "a fierce, tamed dark brown wolverine with a sunset-red cloth collar, and a short trapper's hatchet",
+  "variant": "tamed wolverine",
+  "work": "Smithing: forges iron trap jaws, chains and hooks at the forge",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "wolfkin"
+ }
+]

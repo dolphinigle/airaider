@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-1",
+  "name": "Desert sand-mage duellist thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A cold Desert sand mage who raises dunes on command and shows nothing.",
+  "personality": "cold, controlled, watchful, precise",
+  "expression": "a blank, level stare with still lips",
+  "face": "a Desert face with fair skin, a narrow high-bridged nose, long dark lashes and sharp high cheekbones; long straight black hair in one smooth braid over one shoulder; pale grey-gold eyes",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, fair smooth skin on the bare shoulders and midriff",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "a crop top with a short skirt or shorts",
+  "clothes": "a faded sand silk bandeau wrapped snug across the bust, a low dusty-gold sash skirt knotted at one hip over short ash-grey shorts, midriff and long legs bare, worn and frayed at the edges",
+  "palette": [
+   [
+    "faded sand",
+    "#cbb187"
+   ],
+   [
+    "dusty gold",
+    "#b39750"
+   ],
+   [
+    "ash",
+    "#85817a"
+   ]
+  ],
+  "kit": "a clear glass orb filled with swirling golden sand",
+  "variant": "sand orb",
+  "work": "Magic: gladiator drills, fighting for show in the arena",
+  "heritage": "desert",
+  "skin": "fair",
+  "dress": "southern",
+  "disposition": "Cold",
+  "before": "A court sand mage who duelled for a sultan",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "Her wrists are chained up close to a broad flat iron collar, its front smooth and plain all the way round, the short rough dark chain holding both hands near her throat.",
+  "jobPiece": "a sand-filled glass orb",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-2",
+  "name": "Island tide-mage brawler thrall",
+  "archetypeFamily": "genki",
+  "twist": "A bubbly Island water mage who splashes the whole arena and laughs at every win.",
+  "personality": "bubbly, loud, tireless, warm-hearted",
+  "expression": "a wide open grin with bright crinkled eyes",
+  "face": "a Polynesian islander face with sun-tanned skin, a broad soft nose, round full cheeks and a wide smiling mouth; a big loose mass of long brown curls; bright brown eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, sun-tanned arms, belly and legs",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "",
+  "clothingSubtype": "fitted",
+  "clothes": "a shell-white wrap bodice patched with lagoon-blue scraps and knotted snug at the front, a short coral-pink tied skirt over plain shorts, shoulders and legs bare",
+  "palette": [
+   [
+    "shell",
+    "#e5d8c4"
+   ],
+   [
+    "lagoon",
+    "#5aa0a6"
+   ],
+   [
+    "washed coral",
+    "#d18a75"
+   ]
+  ],
+  "kit": "a carved coral wand trailing a ribbon of living sea water",
+  "variant": "coral wand",
+  "work": "Magic: gladiator drills, fighting for show in the arena",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Cheerful survivor",
+  "before": "A reef village rain-caller and festival swimmer",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A thin twisted cord collar sits loose around her neck.",
+  "jobPiece": "a carved coral wand",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-3",
+  "name": "Tribal starlight-singer thrall",
+  "archetypeFamily": "idol / diva",
+  "twist": "A radiant Tribal star singer whose silver light dazzles the crowd before every bout.",
+  "personality": "radiant, proud, theatrical, generous to her audience",
+  "expression": "a grand, glowing smile with her chin raised",
+  "face": "a Tribal face with deep brown skin, full lips, a broad soft nose and high rounded cheekbones; black hair braided up into a tall crown; radiant dark eyes",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, a bare deep brown back and shoulders",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "a dress with a bare back",
+  "clothes": "a faded copper stage gown with a fitted bodice and a wide neck, cut open to the waist at the back, the long skirt split to mid-thigh, its silver bead trim half torn away, a midnight-blue sash at the waist",
+  "palette": [
+   [
+    "faded copper",
+    "#a8673f"
+   ],
+   [
+    "silver",
+    "#b5b6b8"
+   ],
+   [
+    "midnight",
+    "#2f3450"
+   ]
+  ],
+  "kit": "a tall beaded staff crowned with small points of silver starlight",
+  "variant": "star staff",
+  "work": "Magic: gladiator drills, fighting for show in the arena",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Dramatic",
+  "before": "A famed festival singer of the great river towns",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "Rough dark iron cuffs close around both wrists.",
+  "jobPiece": "a beaded staff",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-4",
+  "name": "Indian wind-mage thrall",
+  "archetypeFamily": "ambitious",
+  "twist": "A proud Indian wind mage set on winning her freedom with every spell she casts.",
+  "personality": "proud, driven, disciplined, wistful",
+  "expression": "a faraway, determined gaze with set lips",
+  "face": "an Indian face with fair skin, large almond eyes, a fine straight nose and arched dark brows; long straight black hair with soft bangs; determined dark eyes",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, fair slim hands and neck",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "",
+  "clothingSubtype": "covered",
+  "clothes": "a washed sky-blue long-sleeved wrap bodice crossed high at the neck and tied at the side, a long tied linen skirt to the ankles, a narrow dull-green cloth girdle",
+  "palette": [
+   [
+    "washed sky blue",
+    "#7f9cb8"
+   ],
+   [
+    "linen",
+    "#d8ceb5"
+   ],
+   [
+    "dull green",
+    "#6a7a5c"
+   ]
+  ],
+  "kit": "a small brass hand bell whose ringing calls up spiralling gusts of wind",
+  "variant": "wind bell",
+  "work": "Magic: gladiator drills, fighting for show in the arena",
+  "heritage": "indian",
+  "skin": "fair",
+  "dress": "southern",
+  "disposition": "Longing",
+  "before": "A temple scholar's apprentice who dreamed of court office",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "Her wrists are roped together with rough hide cord, a short slack length between them.",
+  "jobPiece": "a small brass bell",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-5",
+  "name": "Mediterranean ember-mage thrall",
+  "archetypeFamily": "tsundere",
+  "twist": "A hot-tempered Mediterranean fire mage who insults her trainers and blushes at praise.",
+  "personality": "hot-tempered, prickly, proud, secretly soft",
+  "expression": "an angry glare with a faint blush",
+  "face": "a Mediterranean face with olive skin, a strong straight nose, full brows and a sharp chin; thick curly black hair worn half up; amber eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, warm olive arms, belly and thighs",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "a two-piece",
+  "clothes": "a scorched red halter top tied behind the neck with singed edges, a short soot-black skirt over fitted shorts, ember-gold cord at the hip, midriff and legs bare",
+  "palette": [
+   [
+    "scorched red",
+    "#9e3c35"
+   ],
+   [
+    "soot",
+    "#3a3838"
+   ],
+   [
+    "ember gold",
+    "#c99a45"
+   ]
+  ],
+  "kit": "a short black obsidian rod glowing with ember-orange fire at its tip",
+  "variant": "obsidian rod",
+  "work": "Magic: gladiator drills, fighting for show in the arena",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Defiant",
+  "before": "A harbour fire-signal keeper's hot-headed daughter",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "an obsidian rod",
+  "keepsake": ""
+ }
+]

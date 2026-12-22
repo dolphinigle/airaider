@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-1",
+  "name": "Orc thunder-drummer thrall",
+  "archetypeFamily": "idol / diva",
+  "twist": "A radiant orc thunder drummer whose rolling lightning brings every arena crowd to its feet.",
+  "personality": "radiant, proud, theatrical, generous to her crowd",
+  "expression": "a dazzling open smile, chin high, eyes bright",
+  "face": "a striking adult orc face with shining clear green skin, high cheekbones, a straight nose and a wide smiling mouth with two small neat lower tusks; long pointed ears; large electric-blue eyes under pale arched brows; white-gold hair in light, upswept spiky waves around her face",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle in the arms and shoulders, shining green skin",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "two-piece stage costume, tasselled band with a short skirt over shorts",
+  "clothes": "a faded electric-blue chest band edged with short pearl-grey tassels, a short flared skirt with a zigzag hem in faded blue and pale yellow over close blue shorts, long worn pearl-grey cloth gloves above the elbow and scuffed soft ankle boots; shoulders, midriff and long legs bare, the trim frayed and the dye rubbed thin",
+  "palette": [
+   [
+    "electric blue",
+    "#4b7fb3"
+   ],
+   [
+    "pale yellow",
+    "#d8c76c"
+   ],
+   [
+    "pearl grey",
+    "#b4b4b5"
+   ]
+  ],
+  "kit": "a round wooden hand drum with a pale hide skin and brass studs, small blue-white sparks of lightning running round its rim",
+  "variant": "thunder hand drum",
+  "work": "Magic: drills her lightning drumming for arena shows",
+  "disposition": "Dramatic",
+  "before": "A famous storm-festival drummer who led the opening parade",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered iron collar sits close round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a thunder hand drum",
+  "keepsake": "a yellow silk tassel from her old festival drum, tied at her skirt's waistband"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-2",
+  "name": "Orc blood-sorceress thrall",
+  "archetypeFamily": "femme fatale",
+  "twist": "A sinister orc blood sorceress who smiles beautifully while the whole arena holds its breath.",
+  "personality": "sinister, elegant, patient, seductive",
+  "expression": "a slow, beautiful, dangerous smile with a steady stare",
+  "face": "a beautiful mature orc face with dark sea-green skin, a long elegant nose, sharply cut cheekbones, full dark red lips and two slim polished lower tusks; long pointed ears; narrow, glowing crimson eyes under thin ash-white brows; ash-white hair in smooth heavy waves to the waist",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a clear waist, wide hips, soft strong thighs, smooth dark sea-green skin",
+  "mark": "",
+  "heightCm": 183,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced fitted jacket with tight breeches",
+  "clothes": "a faded blood-red brocade jacket moulded to the waist, laced down the front with dull garnet cord, its low square neckline baring the collarbones and cleavage, with close sleeves of worn black lace, narrow black wool breeches and scuffed black knee boots; the brocade rubbed bare at the seams and the lace torn at the cuffs",
+  "palette": [
+   [
+    "blood red",
+    "#86293a"
+   ],
+   [
+    "worn black lace",
+    "#2f2a31"
+   ],
+   [
+    "dull garnet",
+    "#5b2433"
+   ]
+  ],
+  "kit": "a hovering orb of glowing crimson light the size of an apple, ringed by fine red needles of light",
+  "variant": "crimson blood orb",
+  "work": "Magic: drills her blood magic for arena bouts",
+  "disposition": "Menacing",
+  "before": "A feared court sorceress who served a warlord",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A riveted iron collar is locked round her neck, a short rough iron chain runs from it to the iron cuff on each wrist and keeps both hands close to her collar, and iron fetters on both ankles are joined by a walking chain.",
+  "jobPiece": "a hovering orb of crimson light",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-3",
+  "name": "Orc snow-clearer thrall",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A nervous, willing orc, once a mountain-pass snow clearer, who carefully makes soft, deep snowdrifts on command.",
+  "personality": "nervous, willing, careful, kind",
+  "expression": "a worried, hopeful half-smile with raised brows",
+  "face": "a soft, pretty adult orc face with frosted mint skin, a rosy flush across the nose and full cheeks, a short broad nose, a gentle mouth and two small blunt lower tusks; pointed ears that tilt down a little; wide-set anxious blue eyes; snowy lavender hair pinned in two fluffy, lopsided buns at the nape with loose strands round her jaw",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, round hips and sturdy legs, soft frosted mint skin",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a thick knee-length dress sewn from pale snow-blue and cream blankets, with a big soft cowl, long loose sleeves and a row of wooden toggles fastened one hole out of line, loose cream wool leggings and cloth-wrapped felt boots; the hem frayed and the elbows patched, only her face showing",
+  "palette": [
+   [
+    "pale snow blue",
+    "#b1c3ca"
+   ],
+   [
+    "blanket cream",
+    "#ddd3be"
+   ],
+   [
+    "mitten red",
+    "#a95550"
+   ]
+  ],
+  "kit": "a broad wooden snow shovel with a worn handle, its blade rimmed with frost and trailing soft flakes of magic snow",
+  "variant": "snow shovel focus",
+  "work": "Magic: drills her snow magic for arena bouts",
+  "disposition": "Docile",
+  "before": "A snow clearer who kept a mountain pass open",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A soft rope is tied once round her left wrist, over the sleeve, with a short loose end.",
+  "jobPiece": "a wooden snow shovel",
+  "keepsake": "a pair of darned red wool mittens from her old work on the pass"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-4",
+  "name": "Orc lava-mage thrall",
+  "archetypeFamily": "delinquent",
+  "twist": "A furious orc lava mage who melts her cuffs whenever she can and respects no trainer.",
+  "personality": "furious, rebellious, fearless, loyal to fellow captives",
+  "expression": "a hard glare and a mocking, bared-tusk sneer",
+  "face": "a fierce, handsome adult orc face with dark olive skin of a warm volcanic tone, a strong square jaw, a broad flat-bridged nose, heavy straight black brows and two thick, sharp lower tusks; long pointed ears; molten orange eyes; long black hair fading to bright orange at the tips, swept back in rough spikes",
+  "body": "athletic",
+  "bodyText": "toned, hard muscle, firm broad shoulders, defined arms and abs, strong thighs, warm dark olive skin",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long sleeveless charred-black canvas vest with a burnt, ragged hem, hanging open over tight ash-grey cloth bindings round the chest, and rough black trousers with a lava-orange patch at the knee, one leg ripped away at mid-thigh and the other tied at the ankle, with bare feet; arms, midriff and one leg bare",
+  "palette": [
+   [
+    "charred black",
+    "#363031"
+   ],
+   [
+    "lava orange",
+    "#c25f2c"
+   ],
+   [
+    "ash",
+    "#958d84"
+   ]
+  ],
+  "kit": "a fist-sized lump of black lava rock with glowing orange cracks, small drops of molten light rising from it",
+  "variant": "molten lava rock",
+  "work": "Magic: drills her lava magic for arena bouts",
+  "disposition": "Defiant",
+  "before": "A street-gang boss from a volcano mining town",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A rough iron chain loops round each shoulder and through each armpit to an iron ring between her shoulder blades, a thick iron manacle is locked on each wrist with no chain between them, and a heavy weighted iron collar sits round her neck, its front smooth and plain.",
+  "jobPiece": "a glowing lump of lava rock",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-5",
+  "name": "Orc rope-enchantress thrall",
+  "archetypeFamily": "trickster",
+  "twist": "A playful orc enchantress whose living ropes tie up her rivals and test every gate.",
+  "personality": "playful, clever, observant, patient",
+  "expression": "a sly, lopsided grin with one raised brow",
+  "face": "a lively, foxy adult orc face with fern-green skin softly mottled in lighter and darker green, a pointed chin, a slightly upturned nose, a wide grinning mouth and two small curved lower tusks; long pointed ears; twinkling leaf-green eyes; chestnut-red hair in a loose fishtail braid over one shoulder, with wisps at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and nimble, toned arms, mottled fern-green skin",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless bodice pieced from faded leaf-green and chestnut-brown cloth, its seams corded with tan rope and tied snug with criss-cross cords down the front, a matching skirt with an uneven handkerchief hem from mid-thigh to the knee, and flat rope-soled sandals; arms, collarbones and lower legs bare, the patches frayed at the edges",
+  "palette": [
+   [
+    "faded leaf",
+    "#6c8350"
+   ],
+   [
+    "rope tan",
+    "#b59a6c"
+   ],
+   [
+    "chestnut",
+    "#704732"
+   ]
+  ],
+  "kit": "a thick coil of enchanted tan rope, its free end lifting by itself like a curious snake, with a faint green glow between the strands",
+  "variant": "living enchanted rope",
+  "work": "Magic: drills her rope magic for arena bouts",
+  "disposition": "Schemer",
+  "before": "A travelling rope-trick enchantress who robbed rich audiences",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "Rough rope is tied round each wrist with a short slack length between them, and a hinged iron collar sits round her neck with a short broken-off chain hanging from its front.",
+  "jobPiece": "a coil of enchanted rope",
+  "keepsake": ""
+ }
+]

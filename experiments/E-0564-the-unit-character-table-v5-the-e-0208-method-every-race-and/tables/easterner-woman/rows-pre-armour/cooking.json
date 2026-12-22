@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-1",
+  "name": "Japanese camp rice cook",
+  "archetypeFamily": "sweetheart",
+  "twist": "A kind Japanese who cooks rice and soup for the camp and remembers everyone's favourite dish.",
+  "personality": "kind, attentive, patient, quietly firm",
+  "expression": "a soft, welcoming smile",
+  "face": "a Japanese face, a grown woman with fair skin and naturally rosy cheeks, a soft rounded face with a small straight nose and full lips, gentle downturned brown eyes under soft straight brows, dark brown hair in a soft low bun held by a wooden comb, a few loose strands at the temples",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, smooth fair skin with a warm pink tint",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "cook's smock over a kimono",
+  "clothes": "a loose soft-white long-sleeved cook's smock, gathered at the cuffs and tied at the back, over a cherry-blossom pink kimono with a small white petal pattern showing at the collar and below the knee, a warm brown waist sash, white split-toed socks and brown wooden sandals",
+  "palette": [
+   [
+    "soft white",
+    "#fbf8f1"
+   ],
+   [
+    "cherry blossom",
+    "#f3bccb"
+   ],
+   [
+    "warm brown",
+    "#8a5a3c"
+   ]
+  ],
+  "kit": "a broad wooden rice paddle and a long-handled soup ladle, with a lidded iron rice pot",
+  "variant": "rice paddle and ladle",
+  "work": "Cooking: cooks the rice and soup in the kitchen and serves them in the mess hall",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-2",
+  "name": "Chinese dumpling kitchen boss",
+  "archetypeFamily": "gruff grump",
+  "twist": "A grumbling Chinese kitchen boss who complains about everyone and feeds them all twice.",
+  "personality": "gruff, blunt, hard-working, generous",
+  "expression": "a heavy-browed scowl with one corner of the mouth softening",
+  "face": "a Chinese face, a handsome mature woman with light tan skin, a broad face with a strong square jaw, full cheeks and a wide nose, narrow dark single-lidded eyes under thick straight brows, full lips pressed together, black hair in a rough high knot held by a single red chopstick, short wisps at the nape",
+  "body": "thick",
+  "bodyText": "heavy-set and soft, a round belly, broad hips and thighs, thick strong forearms and heavy shoulders, light tan skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug side-buttoned jacket and trousers",
+  "clothes": "a soy-brown cotton kitchen jacket with a short stand collar, buttoned down one side with chilli-red cloth knots and stretched snug over her build, sleeves rolled above the elbows to show garlic-ivory lining and bare forearms, a broad ivory cloth belt, close-fitting dark brown trousers and flat black cloth shoes",
+  "palette": [
+   [
+    "soy brown",
+    "#4a2c1c"
+   ],
+   [
+    "garlic ivory",
+    "#efe3c0"
+   ],
+   [
+    "chilli red",
+    "#c8201f"
+   ]
+  ],
+  "kit": "a broad rectangular kitchen cleaver and a stack of round bamboo steamer baskets filled with dumplings",
+  "variant": "cleaver and steamers",
+  "work": "Cooking: runs the kitchen, chops the fillings and steams dumplings for the mess hall",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-3",
+  "name": "Korean pastry cook",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A nervous but gifted Korean pastry cook who worries over every cake and drops the spoons.",
+  "personality": "nervous, gifted, careful, warm-hearted",
+  "expression": "a worried, hopeful half-smile with raised brows",
+  "face": "a Korean face, a grown woman with fair skin and light freckles across the nose, a slim heart-shaped face with high cheekbones and a defined chin, wide brown eyes under thin arched brows, a faint blush, light brown curly hair to the shoulders, held back on both sides by violet enamel clips",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle, slim deft hands, smooth fair skin",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted pastry cook's jacket and narrow skirt",
+  "clothes": "a fitted pistachio-green pastry cook's jacket with a butter-cream silk collar and cuffs, closed by two rows of small cloth buttons, a wide violet silk sash with a cream paisley pattern and two tiny bells at the knot, a narrow violet skirt to just below the knee, cream stockings and soft green slippers",
+  "palette": [
+   [
+    "pistachio",
+    "#b9cf7e"
+   ],
+   [
+    "violet",
+    "#7b5bb0"
+   ],
+   [
+    "butter cream",
+    "#fff0bd"
+   ]
+  ],
+  "kit": "a slim wooden rolling pin and a set of carved flower-shaped rice cake moulds, with a few wooden spoons in her sash",
+  "variant": "rolling pin and moulds",
+  "work": "Cooking: makes rice cakes and pastries in the kitchen for the mess hall",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-4",
+  "name": "Japanese fish-knife cook",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A quiet Japanese who slices fish with a swordswoman's focus and serves it without a word.",
+  "personality": "quiet, focused, disciplined, steady",
+  "expression": "a calm, level gaze with closed lips",
+  "face": "a Japanese face, a striking grown woman with fair skin, a long oval face with a high-bridged nose and a clean jawline, long dark blue eyes with straight black brows, a small firm mouth, smooth black hair parted at the side and drawn into a low tail that reaches her waist",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, a firm bare shoulder and toned arms, smooth fair skin",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-one-shoulder kimono over a chest wrap",
+  "clothes": "a midnight-blue kimono with a fine sea-grey wave pattern, slipped off the right shoulder to bare the arm and collarbone over a firmly wound sea-grey chest wrap, the left sleeve tied back with a salmon cord, a narrow salmon sash, a short sea-grey half-apron, the hem split to mid-thigh on one side, and dark wooden sandals",
+  "palette": [
+   [
+    "sea grey",
+    "#8fa3a8"
+   ],
+   [
+    "midnight blue",
+    "#151d3a"
+   ],
+   [
+    "salmon",
+    "#f0876a"
+   ]
+  ],
+  "kit": "a very long, slim single-edged fish-slicing knife with a pale wooden handle, and a cypress cutting board with a whole salmon",
+  "variant": "long fish slicer",
+  "work": "Cooking: cleans and slices the fish in the kitchen and plates it for the mess hall",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-5",
+  "name": "Chinese spit-roast cook",
+  "archetypeFamily": "delinquent",
+  "twist": "A rowdy Chinese who roasts meat over open fires and guards her kitchen like her territory.",
+  "personality": "rowdy, bold, territorial, loyal",
+  "expression": "a cocky, toothy grin with a challenging stare",
+  "face": "a Chinese face, a bold grown woman with tan skin, a lean angular face with high wide cheekbones and a pointed chin, sharp upturned amber eyes with smudged dark liner, slanted black brows, a wide mouth with one pointed canine tooth, bleached blonde hair with dark roots in a spiky high tail with jagged bangs, small bone hoops in both ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, a firm bare midriff and toned shoulders, warm tan skin",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped waistcoat with low trousers",
+  "clothes": "a cropped sleeveless smoke-black hide waistcoat with a shaggy bone-white fur collar, laced shut down the front with ember-orange cord, bare arms and a bare midriff, low-slung smoke-black hide trousers with bone toggles down the sides, a short scorched bone-coloured leather apron on an ember-orange belt, hide wristbands and heavy black boots",
+  "palette": [
+   [
+    "smoke black",
+    "#2a2624"
+   ],
+   [
+    "bone",
+    "#dccfb0"
+   ],
+   [
+    "hot ember",
+    "#ff6a2a"
+   ]
+  ],
+  "kit": "a pair of long iron roasting skewers threaded with browned meat, and a thick basting brush with a small clay sauce pot at her belt",
+  "variant": "roasting skewers",
+  "work": "Cooking: turns the spits and roasts the meat in the kitchen for the mess hall",
+  "heritage": "chinese",
+  "skin": "tan",
+  "dress": "wolfkin"
+ }
+]

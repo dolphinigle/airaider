@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-1",
+  "name": "Dragonkin fire-and-water adept",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent dragonkin who carries fire in one hand and water in the other, perfectly balanced.",
+  "personality": "silent, balanced, disciplined, steadfast",
+  "expression": "level, calm gaze, mouth closed",
+  "face": "a handsome adult dragon face with glossy scales split down the middle, warm red on his right side and deep blue on his left, a white lower jaw and throat, a straight medium-length snout, strong brows, matched black horns sweeping back evenly, long black hair growing from between the horns and tied in a high topknot, one red eye on the red side and one blue eye on the blue side",
+  "body": "hunk",
+  "bodyText": "athletic, well-cut muscular scaled build, broad shoulders and a narrow waist, red scales down his right side and blue down his left, a smooth white scaled chest and belly, a long tail split red and blue",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shouldered open robe",
+  "clothes": "a knee-length robe, red on its right half and blue on its left, worn off the right shoulder so that arm and most of the scaled chest are bare, one wide left sleeve, a flat black waist sash, straight black trousers, black cloth ankle wraps, bare clawed feet",
+  "palette": [
+   [
+    "half red",
+    "#c53a2e"
+   ],
+   [
+    "half blue",
+    "#2c6db5"
+   ],
+   [
+    "balance black",
+    "#202024"
+   ]
+  ],
+  "kit": "a steady red flame for one hand and a clear swirling ball of water for the other, equal in size",
+  "variant": "fire and water",
+  "work": "Nature: waters and warms the seedbeds on the farm so early crops survive the cold"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-2",
+  "name": "Dragonkin rainmaker cynic",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A scornful dragonkin who insults the rain while he sends it to the driest farms.",
+  "personality": "scornful, blunt, stubborn, secretly generous",
+  "expression": "annoyed scowl, one brow raised",
+  "face": "a rugged adult dragon face with matt mud-brown scales, a blue-grey lower jaw and throat, a broad heavy snout, a deep crease between thick brow ridges, short blunt spines along the jaw, gnarled dark horns twisting like old roots, no head hair: rough scales over his crown, annoyed clear blue eyes",
+  "body": "bear",
+  "bodyText": "big, heavy-set scaled build, thick arms and sloping shoulders, a solid round belly, matt mud-brown scales with a blue-grey scaled chest and belly, a thick blunt tail",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "heavy cloak and shawl",
+  "clothes": "a heavy mud-brown wool cloak to the calves, a wide rain-blue knitted shawl wrapped over the shoulders and pinned with a plain wooden pin, a loose dry-grass-yellow tunic, baggy mud-brown trousers, thick brown leather boots",
+  "palette": [
+   [
+    "cloak mud",
+    "#5c4a3a"
+   ],
+   [
+    "shawl rain",
+    "#6fa3bf"
+   ],
+   [
+    "dry grass",
+    "#cbbf73"
+   ]
+  ],
+  "kit": "a small dark raincloud, curling ribbons of wet mud and a warm wind carrying dry grass",
+  "variant": "rain, mud, wind",
+  "work": "Lore: scribe who keeps the weather and harvest records in the library"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-3",
+  "name": "Dragonkin glass-spear maker",
+  "archetypeFamily": "craftsman",
+  "twist": "A proud dragonkin who fuses sand, fire and wind into glass spears he shapes himself.",
+  "personality": "proud, skilled, patient, hard-working",
+  "expression": "proud, confident half-smile",
+  "face": "a strong-jawed adult dragon face with matt desert-sand scales, a warm amber lower jaw and throat, a short broad snout, high cheek ridges, two thick upswept horns clear as amber glass and darker at the base, no head hair: smooth scales over his crown, bright molten amber eyes",
+  "body": "bara",
+  "bodyText": "massive, powerful scaled build, huge shoulders and forearms, a thick chest and sculpted abs, matt desert-sand scales with a smooth amber scaled chest and belly, a heavy muscular tail",
+  "mark": "",
+  "heightCm": 195,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "harness over a bare torso",
+  "clothes": "one broad amber-orange leather glassmaker's strap from shoulder to hip over a bare scaled chest, a short padded hide guard on that shoulder, sturdy sand-coloured work shorts ending at mid-thigh, an amber-orange belt with a round glass-green buckle, glass-green beads at one wrist, open leather sandals",
+  "palette": [
+   [
+    "work sand",
+    "#d9bd84"
+   ],
+   [
+    "molten amber",
+    "#f2952b"
+   ],
+   [
+    "glass green",
+    "#6fcfb2"
+   ]
+  ],
+  "kit": "spears of fused glass, clear green with glowing amber tips, and a swirl of hot sand, flame and wind",
+  "variant": "fused glass spears",
+  "work": "Crafting: turns wooden bowls, cups and tool handles in the workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-4",
+  "name": "Dragonkin weather adviser",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A smiling dragonkin adviser who promises good weather and always arranges something in return.",
+  "personality": "charming, calculating, polite, patient",
+  "expression": "pleasant, knowing smile",
+  "face": "a refined adult dragon face with smooth white scales that shine faintly pink and green like opal, a turquoise lower jaw and throat, a slim tapered snout, fine arched brow ridges, small swept-back cheek fins, smooth pearly horns in a neat spiral, no head hair: smooth scales over his crown, pleasant teal eyes with slit pupils",
+  "body": "hunk",
+  "bodyText": "sleek, toned muscular scaled build, firm chest, trim waist and long legs, opal-sheened white scales with a turquoise scaled chest and belly, a long slender tail",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted silk coat-dress",
+  "clothes": "a close-cut pale turquoise silk coat-dress to the knee with a high collar, a slanted row of opal clasps from neck to hip and one side slit to mid-thigh, a narrow mauve sash, long white gloves past the elbow, close mauve hose, soft white ankle boots",
+  "palette": [
+   [
+    "opal turquoise",
+    "#8fded6"
+   ],
+   [
+    "adviser white",
+    "#f9f7ff"
+   ],
+   [
+    "sealed mauve",
+    "#8c5a82"
+   ]
+  ],
+  "kit": "three small obedient storms, each the size of an apple: one of rain, one of wind and one of lightning",
+  "variant": "small tame storms",
+  "work": "Roguery: courtier at the Salon who charms noble guests with compliments and smooth conversation"
+ }
+]

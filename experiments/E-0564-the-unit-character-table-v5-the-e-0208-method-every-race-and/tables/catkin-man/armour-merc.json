@@ -1,0 +1,2060 @@
+[
+ {
+  "id": "athletics-3",
+  "name": "Catkin veteran stone-hauler",
+  "twist": "A grim, steady catkin who once carried fallen comrades and now hauls stone in silence.",
+  "job": "Athletics (work skill)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "sleeveless brigandine",
+   "clothes": "a battered sleeveless gunpowder-grey brigandine with dull rivets and one mended side strap, both arms bare, a faded brick-red neck cloth, worn dried-moss wool trousers with patched knees, scuffed grey leather boots",
+   "palette": [
+    [
+     "gunpowder grey",
+     "#5b6068"
+    ],
+    [
+     "dried moss",
+     "#6e7350"
+    ],
+    [
+     "faded brick",
+     "#a2574a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "sleeveless brigandine",
+   "clothes": "a battered sleeveless gunpowder-grey brigandine with dull rivets and one mended side strap, both arms bare, a faded brick-red neck cloth, worn dried-moss wool trousers with patched knees, scuffed grey leather boots",
+   "palette": [
+    [
+     "gunpowder grey",
+     "#5b6068"
+    ],
+    [
+     "dried moss",
+     "#6e7350"
+    ],
+    [
+     "faded brick",
+     "#a2574a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "mining-5",
+  "name": "Catkin snow leopard shaft warden",
+  "twist": "A hard, practical catkin who closes dangerous shafts without argument and counts only living miners.",
+  "job": "Mining (work skill)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "breastplate over quilted padding",
+   "clothes": "a plain blackened-iron breastplate with a high neck guard over a fitted mauve-slate quilted jacket with long sleeves, close mauve-slate padded trousers, blackened-iron knee plates, a thick warning-yellow rope wound twice around the waist as a belt, black leather gloves and iron-toed boots",
+   "palette": [
+    [
+     "blackened iron",
+     "#2f3236"
+    ],
+    [
+     "warning yellow",
+     "#e5c31c"
+    ],
+    [
+     "mauve slate",
+     "#7c6e8e"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "breastplate over quilted padding",
+   "clothes": "a plain blackened-iron breastplate with a high neck guard over a fitted mauve-slate quilted jacket with long sleeves, close mauve-slate padded trousers, blackened-iron knee plates, a thick warning-yellow rope wound twice around the waist as a belt, black leather gloves and iron-toed boots",
+   "palette": [
+    [
+     "blackened iron",
+     "#2f3236"
+    ],
+    [
+     "warning yellow",
+     "#e5c31c"
+    ],
+    [
+     "mauve slate",
+     "#7c6e8e"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "leadership-2",
+  "name": "Catkin tiger drill trainer",
+  "twist": "An enormous, patient catkin drill trainer who steadies nervous recruits with a hand on the shoulder.",
+  "job": "Leadership (work skill)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "sleeveless padded armour with shoulder plates",
+   "clothes": "large rounded cobalt-blue steel shoulder plates strapped over a thick sleeveless sand-coloured quilted gambeson that ends at the hips, a wide dark-iron-studded belt, dark grey trousers and heavy strapped boots; the huge striped arms are bare and the padding sits snug over the great chest",
+   "palette": [
+    [
+     "cobalt",
+     "#2c56b8"
+    ],
+    [
+     "sand",
+     "#e0c997"
+    ],
+    [
+     "dark iron",
+     "#474a50"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "sleeveless padded armour with shoulder plates",
+   "clothes": "large rounded cobalt-blue steel shoulder plates strapped over a thick sleeveless sand-coloured quilted gambeson that ends at the hips, a wide dark-iron-studded belt, dark grey trousers and heavy strapped boots; the huge striped arms are bare and the padding sits snug over the great chest",
+   "palette": [
+    [
+     "cobalt",
+     "#2c56b8"
+    ],
+    [
+     "sand",
+     "#e0c997"
+    ],
+    [
+     "dark iron",
+     "#474a50"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "intimidation-7",
+  "name": "Catkin tiger gatekeeper",
+  "twist": "A silent catkin gatekeeper whose steady stare makes troublemakers lower their weapons.",
+  "job": "Intimidation (work skill)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "lamellar with armoured skirt",
+   "clothes": "a dark bronze lamellar cuirass laced with vermilion cord, a broad flared bronze neck guard, a knee-length split skirt of bronze lamellar plates over loose black trousers, vermilion cords bound around bare striped upper arms, black forearm guards, black split-toed boots",
+   "palette": [
+    [
+     "dark bronze",
+     "#6e5530"
+    ],
+    [
+     "vermilion",
+     "#e0452b"
+    ],
+    [
+     "black",
+     "#2b2829"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "lamellar with armoured skirt",
+   "clothes": "a dark bronze lamellar cuirass laced with vermilion cord, a broad flared bronze neck guard, a knee-length split skirt of bronze lamellar plates over loose black trousers, vermilion cords bound around bare striped upper arms, black forearm guards, black split-toed boots",
+   "palette": [
+    [
+     "dark bronze",
+     "#6e5530"
+    ],
+    [
+     "vermilion",
+     "#e0452b"
+    ],
+    [
+     "black",
+     "#2b2829"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "survival-5",
+  "name": "Catkin bone-armoured trapper",
+  "twist": "A soft-voiced catkin trapper who loses himself completely when wolves threaten the camp.",
+  "job": "Survival (work skill)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "barbarian hide and bone armour",
+   "clothes": "a fitted sleeveless cuirass of dark-rust boiled hide with rows of bone plates laced over the chest and ribs, one heavy bone-edged hide pauldron scored with old claw marks on the right shoulder, the left arm bare to a rust leather bracer; a short split skirt of hide strips over close trousers, thistle-purple wool wrapped tightly from thigh to ankle, fur-lined boots",
+   "palette": [
+    [
+     "bone",
+     "#e6dcc0"
+    ],
+    [
+     "thistle purple",
+     "#6f4fb0"
+    ],
+    [
+     "dark rust",
+     "#8a3d20"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "revealing",
+   "clothingSubtype": "barbarian hide and bone armour",
+   "clothes": "a fitted sleeveless cuirass of dark-rust boiled hide with rows of bone plates laced over the chest and ribs, one heavy bone-edged hide pauldron scored with old claw marks on the right shoulder, the left arm bare to a rust leather bracer; a short split skirt of hide strips over close trousers, thistle-purple wool wrapped tightly from thigh to ankle, fur-lined boots",
+   "palette": [
+    [
+     "bone",
+     "#e6dcc0"
+    ],
+    [
+     "thistle purple",
+     "#6f4fb0"
+    ],
+    [
+     "dark rust",
+     "#8a3d20"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "two-handed-heavy-1",
+  "name": "Catkin greatsword captain",
+  "twist": "A silent catkin captain who holds the breach alone with his huge slab of a greatsword.",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "full plate, black knight",
+   "clothes": "broad black full plate with aged-gold edges, a deep rounded breastplate, wide layered pauldrons, heavy gauntlets and plated boots, a long torn crimson cloak clasped at both shoulders, head bare",
+   "palette": [
+    [
+     "black plate",
+     "#24252b"
+    ],
+    [
+     "crimson",
+     "#a3162a"
+    ],
+    [
+     "aged gold",
+     "#bd9440"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, black knight",
+   "clothes": "broad black full plate with aged-gold edges, a deep rounded breastplate, wide layered pauldrons, heavy gauntlets and plated boots, a long torn crimson cloak clasped at both shoulders, head bare",
+   "palette": [
+    [
+     "black plate",
+     "#24252b"
+    ],
+    [
+     "crimson",
+     "#a3162a"
+    ],
+    [
+     "aged gold",
+     "#bd9440"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "two-handed-heavy-4",
+  "name": "Catkin warhammer champion",
+  "twist": "A devoted catkin champion whose great warhammer stands between his queen and every enemy.",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "full plate, paladin",
+   "clothes": "polished rose-silver full plate fitted close at the waist, low winged pauldrons with white-enamelled feathers, slim gauntlets and greaves, a deep royal-blue tabard with a white border and a plain white crown emblem, belted in white leather, head bare",
+   "palette": [
+    [
+     "rose silver",
+     "#d9bfc2"
+    ],
+    [
+     "royal blue",
+     "#24409a"
+    ],
+    [
+     "white",
+     "#f8f8fb"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, paladin",
+   "clothes": "polished rose-silver full plate fitted close at the waist, low winged pauldrons with white-enamelled feathers, slim gauntlets and greaves, a deep royal-blue tabard with a white border and a plain white crown emblem, belted in white leather, head bare",
+   "palette": [
+    [
+     "rose silver",
+     "#d9bfc2"
+    ],
+    [
+     "royal blue",
+     "#24409a"
+    ],
+    [
+     "white",
+     "#f8f8fb"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "polearm-3",
+  "name": "Catkin trident general",
+  "twist": "A commanding catkin general who plants his trident and rallies everyone who hears him.",
+  "job": "Polearm (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "sleeveless scale cuirass with cloak",
+   "clothes": "sleeveless gilded scale cuirass shaped to the huge chest and abs, a long sea-green cloak pinned at both shoulders with round gilt clasps, a wide belt with a gilt lion-face buckle, a knee-length garnet war-kilt under gilt-studded leather strips, gilded bracers and greaves, strapped sandals; the powerful upper arms and thighs bare",
+   "palette": [
+    [
+     "gilt",
+     "#d8a93a"
+    ],
+    [
+     "sea green",
+     "#1f8577"
+    ],
+    [
+     "garnet",
+     "#7f1f30"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "sleeveless scale cuirass with cloak",
+   "clothes": "sleeveless gilded scale cuirass shaped to the huge chest and abs, a long sea-green cloak pinned at both shoulders with round gilt clasps, a wide belt with a gilt lion-face buckle, a knee-length garnet war-kilt under gilt-studded leather strips, gilded bracers and greaves, strapped sandals; the powerful upper arms and thighs bare",
+   "palette": [
+    [
+     "gilt",
+     "#d8a93a"
+    ],
+    [
+     "sea green",
+     "#1f8577"
+    ],
+    [
+     "garnet",
+     "#7f1f30"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "weapon-and-shield-1",
+  "name": "Catkin spiked-mace shieldman",
+  "twist": "A scowling catkin shieldman who frightens enemies and is endlessly patient with the people he protects.",
+  "job": "Weapon and shield (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "sleeveless spiked plate",
+   "clothes": "sleeveless rust-red plate cuirass moulded to his chest, short iron spikes on both shoulder plates, a thick wolf-grey fur collar, bare striped upper arms above rust-red plated bracers, a wide riveted dark leather belt, a pale yellow quilted skirt to mid-thigh, wolf-grey trousers and plated boots",
+   "palette": [
+    [
+     "rust red",
+     "#93391f"
+    ],
+    [
+     "wolf grey",
+     "#8f9296"
+    ],
+    [
+     "pale yellow",
+     "#f5e59b"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "sleeveless spiked plate",
+   "clothes": "sleeveless rust-red plate cuirass moulded to his chest, short iron spikes on both shoulder plates, a thick wolf-grey fur collar, bare striped upper arms above rust-red plated bracers, a wide riveted dark leather belt, a pale yellow quilted skirt to mid-thigh, wolf-grey trousers and plated boots",
+   "palette": [
+    [
+     "rust red",
+     "#93391f"
+    ],
+    [
+     "wolf grey",
+     "#8f9296"
+    ],
+    [
+     "pale yellow",
+     "#f5e59b"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "weapon-and-shield-2",
+  "name": "Catkin heraldic household guard",
+  "twist": "A dutiful, broad-bellied catkin household guard whose shield has carried the same crest for life.",
+  "job": "Weapon and shield (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "mail with heraldic surcoat",
+   "clothes": "polished silver mail shirt with sleeves to the elbow, a sleeveless knee-length surcoat quartered in forest green and heraldic gold and drawn snug over his round belly by a brown sword belt, an open-faced steel helm with openings for his ears, forest-green hose, steel knee plates and brown boots",
+   "palette": [
+    [
+     "forest heraldry",
+     "#1f5a35"
+    ],
+    [
+     "heraldic gold",
+     "#f0c03e"
+    ],
+    [
+     "mail silver",
+     "#aab0b6"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "mail with heraldic surcoat",
+   "clothes": "polished silver mail shirt with sleeves to the elbow, a sleeveless knee-length surcoat quartered in forest green and heraldic gold and drawn snug over his round belly by a brown sword belt, an open-faced steel helm with openings for his ears, forest-green hose, steel knee plates and brown boots",
+   "palette": [
+    [
+     "forest heraldry",
+     "#1f5a35"
+    ],
+    [
+     "heraldic gold",
+     "#f0c03e"
+    ],
+    [
+     "mail silver",
+     "#aab0b6"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "melee-natural-or-beast-1",
+  "name": "Tiger catkin temple guardian",
+  "twist": "A grave catkin temple guardian who needs no blade, only patience and his great claws.",
+  "job": "Natural weapons (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "enamelled half-plate with temple cords",
+   "clothes": "malachite-enamelled half-plate with a fitted breastplate and broad layered shoulder plates, malachite gauntlets open at the fingers to free his claws, thick vermilion cords knotted across the chest and waist, temple-black trousers gathered into malachite greaves, bare striped upper arms and bare paws",
+   "palette": [
+    [
+     "malachite",
+     "#0f8a6a"
+    ],
+    [
+     "vermilion",
+     "#e8402c"
+    ],
+    [
+     "temple black",
+     "#25262c"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "enamelled half-plate with temple cords",
+   "clothes": "malachite-enamelled half-plate with a fitted breastplate and broad layered shoulder plates, malachite gauntlets open at the fingers to free his claws, thick vermilion cords knotted across the chest and waist, temple-black trousers gathered into malachite greaves, bare striped upper arms and bare paws",
+   "palette": [
+    [
+     "malachite",
+     "#0f8a6a"
+    ],
+    [
+     "vermilion",
+     "#e8402c"
+    ],
+    [
+     "temple black",
+     "#25262c"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "melee-unorthodox-4",
+  "name": "White catkin giant-key locksmith",
+  "twist": "A scathing catkin locksmith who fights with a giant iron key and frees unjust prisoners.",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "brigandine",
+   "clothes": "a fitted lockwork-green brigandine with rows of oiled-iron rivets, closed down the front with small iron latches, one large square oiled-iron pauldron shaped like a lock plate with a keyhole on his right shoulder, warm-amber shirt sleeves beneath, long black leather gloves to the elbow, a belt ring of small keys at the hip, slim iron-grey trousers and buckled black boots",
+   "palette": [
+    [
+     "lockwork green",
+     "#2b4a36"
+    ],
+    [
+     "oiled iron",
+     "#5a5e63"
+    ],
+    [
+     "warm amber",
+     "#df9f3c"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "brigandine",
+   "clothes": "a fitted lockwork-green brigandine with rows of oiled-iron rivets, closed down the front with small iron latches, one large square oiled-iron pauldron shaped like a lock plate with a keyhole on his right shoulder, warm-amber shirt sleeves beneath, long black leather gloves to the elbow, a belt ring of small keys at the hip, slim iron-grey trousers and buckled black boots",
+   "palette": [
+    [
+     "lockwork green",
+     "#2b4a36"
+    ],
+    [
+     "oiled iron",
+     "#5a5e63"
+    ],
+    [
+     "warm amber",
+     "#df9f3c"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "crossbow-1",
+  "name": "Catkin wall-sentry arbalester",
+  "twist": "A silent catkin wall sentry who loads, waits and has never missed a night watch.",
+  "job": "Crossbow (Ranged fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "lamellar",
+   "clothes": "thick lacquer-red lamellar cuirass laced in pale-sky cord over his broad chest and belly, heavy square lacquer-red shoulder boards, plain tower-blue quilted skirt guard to the knee, dark padded sleeves, lamellar forearm guards and sturdy dark boots, head bare",
+   "palette": [
+    [
+     "lacquer red",
+     "#9c1f2e"
+    ],
+    [
+     "pale sky",
+     "#a8dcf4"
+    ],
+    [
+     "tower blue",
+     "#1c2f52"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "lamellar",
+   "clothes": "thick lacquer-red lamellar cuirass laced in pale-sky cord over his broad chest and belly, heavy square lacquer-red shoulder boards, plain tower-blue quilted skirt guard to the knee, dark padded sleeves, lamellar forearm guards and sturdy dark boots, head bare",
+   "palette": [
+    [
+     "lacquer red",
+     "#9c1f2e"
+    ],
+    [
+     "pale sky",
+     "#a8dcf4"
+    ],
+    [
+     "tower blue",
+     "#1c2f52"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "firearm-1",
+  "name": "Catkin musket sellsword",
+  "twist": "A cold catkin mercenary who reloads without hurry and counts bodies like coins.",
+  "job": "Firearm (Ranged fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "musketeer's cuirass over a long coat",
+   "clothes": "dark steel cuirass strapped over a knee-length powder-brown wool coat, plain steel gorget at the throat, leather bandolier of small wooden powder flasks across the breastplate, dried-crimson sash at the waist, dark grey breeches, tall brown boots and worn brown gloves; only his head and tail show",
+   "palette": [
+    [
+     "powder brown",
+     "#5a4636"
+    ],
+    [
+     "dark steel",
+     "#4b545e"
+    ],
+    [
+     "dried crimson",
+     "#b01c2e"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "musketeer's cuirass over a long coat",
+   "clothes": "dark steel cuirass strapped over a knee-length powder-brown wool coat, plain steel gorget at the throat, leather bandolier of small wooden powder flasks across the breastplate, dried-crimson sash at the waist, dark grey breeches, tall brown boots and worn brown gloves; only his head and tail show",
+   "palette": [
+    [
+     "powder brown",
+     "#5a4636"
+    ],
+    [
+     "dark steel",
+     "#4b545e"
+    ],
+    [
+     "dried crimson",
+     "#b01c2e"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "ranged-unorthodox-4",
+  "name": "Catkin throwing-hoop recruit",
+  "twist": "An eager catkin who trains with throwing hoops borrowed from a circus and never gives up.",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "light lacquered half-armour",
+   "clothes": "a light, smooth lacquer-teal chest plate shaped to his torso and laced at the sides with yellow cord, over a clay-coloured padded jacket with quilted sleeves, a scarf-yellow cotton scarf knotted at the neck, fitted clay-brown breeches, short lacquer-teal greaves over soft leather boots, fingerless leather gloves",
+   "palette": [
+    [
+     "lacquer teal",
+     "#1c8f88"
+    ],
+    [
+     "scarf yellow",
+     "#ffd75a"
+    ],
+    [
+     "clay",
+     "#b9694b"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "light lacquered half-armour",
+   "clothes": "a light, smooth lacquer-teal chest plate shaped to his torso and laced at the sides with yellow cord, over a clay-coloured padded jacket with quilted sleeves, a scarf-yellow cotton scarf knotted at the neck, fitted clay-brown breeches, short lacquer-teal greaves over soft leather boots, fingerless leather gloves",
+   "palette": [
+    [
+     "lacquer teal",
+     "#1c8f88"
+    ],
+    [
+     "scarf yellow",
+     "#ffd75a"
+    ],
+    [
+     "clay",
+     "#b9694b"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "fire-1",
+  "name": "Catkin lighthouse-keeper fire guardian",
+  "twist": "A massive, kindly catkin lighthouse keeper whose warm flames shelter friends from the dark.",
+  "job": "Fire (Magic fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "rounded cuirass with lantern pauldrons",
+   "clothes": "rounded polished copper cuirass moulded over the chest, big copper pauldrons built like lanterns with glowing yellow glass panes, thick night-blue knitted wool sleeves, a wide night-blue belt, heavy night-blue wool trousers tucked into copper-capped boots",
+   "palette": [
+    [
+     "lantern copper",
+     "#c97345"
+    ],
+    [
+     "night sea",
+     "#1d3550"
+    ],
+    [
+     "glow yellow",
+     "#ffe08a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "rounded cuirass with lantern pauldrons",
+   "clothes": "rounded polished copper cuirass moulded over the chest, big copper pauldrons built like lanterns with glowing yellow glass panes, thick night-blue knitted wool sleeves, a wide night-blue belt, heavy night-blue wool trousers tucked into copper-capped boots",
+   "palette": [
+    [
+     "lantern copper",
+     "#c97345"
+    ],
+    [
+     "night sea",
+     "#1d3550"
+    ],
+    [
+     "glow yellow",
+     "#ffe08a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "lightning-3",
+  "name": "Catkin black-panther battle mage",
+  "twist": "A cold, efficient catkin battle mage who uses exactly enough lightning to stop each heart.",
+  "job": "Lightning (Magic fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "insulated half-plate",
+   "clothes": "a fitted half-plate of insulated-violet enamelled steel with live-copper edges and rivets, a high gorget, layered plates on both shoulders, slim copper grounding chains running from the shoulders to the belt, a quilted dark-violet coat to mid-thigh beneath, one long dark hide glove to the elbow, close dark-violet trousers and copper-capped boots, small spark-cyan glass studs down the breastplate; only his head shows",
+   "palette": [
+    [
+     "insulated violet",
+     "#3c2a5c"
+    ],
+    [
+     "live copper",
+     "#d57a3c"
+    ],
+    [
+     "spark cyan",
+     "#5ff0f0"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "insulated half-plate",
+   "clothes": "a fitted half-plate of insulated-violet enamelled steel with live-copper edges and rivets, a high gorget, layered plates on both shoulders, slim copper grounding chains running from the shoulders to the belt, a quilted dark-violet coat to mid-thigh beneath, one long dark hide glove to the elbow, close dark-violet trousers and copper-capped boots, small spark-cyan glass studs down the breastplate; only his head shows",
+   "palette": [
+    [
+     "insulated violet",
+     "#3c2a5c"
+    ],
+    [
+     "live copper",
+     "#d57a3c"
+    ],
+    [
+     "spark cyan",
+     "#5ff0f0"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "dark-1",
+  "name": "Catkin shadow knight sellsword",
+  "twist": "A cold catkin shadow knight who sells his curse to the highest bidder and feels nothing.",
+  "job": "Dark (Magic fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "jagged black-knight plate",
+   "clothes": "jagged gunpowder-violet plate armour with dead-silver edges, pointed layered pauldrons and a narrow fitted waist, closed clawed gauntlets, plated boots, a ragged short violet cape, thin curse-green lines glowing in the joints, his head bare",
+   "palette": [
+    [
+     "gunpowder violet",
+     "#3a3150"
+    ],
+    [
+     "dead silver",
+     "#9b9da6"
+    ],
+    [
+     "curse green",
+     "#5fe08a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "jagged black-knight plate",
+   "clothes": "jagged gunpowder-violet plate armour with dead-silver edges, pointed layered pauldrons and a narrow fitted waist, closed clawed gauntlets, plated boots, a ragged short violet cape, thin curse-green lines glowing in the joints, his head bare",
+   "palette": [
+    [
+     "gunpowder violet",
+     "#3a3150"
+    ],
+    [
+     "dead silver",
+     "#9b9da6"
+    ],
+    [
+     "curse green",
+     "#5fe08a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "elemental-4",
+  "name": "Catkin four-shrine guardian",
+  "twist": "A solemn catkin guardian of four shrines who wears their elements and speaks for none.",
+  "job": "Elemental (Magic fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "enamel lamellar",
+   "clothes": "heavy knee-length lamellar coat in four enamel bands of shrine red, shrine blue, pale stone and dark bronze, thick carved stone shoulder guards, braided red and blue cords across the chest, wide plain belt, dark padded sleeves and trousers, bronze-plated boots",
+   "palette": [
+    [
+     "shrine red",
+     "#b8372b"
+    ],
+    [
+     "shrine blue",
+     "#2f6bb0"
+    ],
+    [
+     "shrine stone",
+     "#b9b39d"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "enamel lamellar",
+   "clothes": "heavy knee-length lamellar coat in four enamel bands of shrine red, shrine blue, pale stone and dark bronze, thick carved stone shoulder guards, braided red and blue cords across the chest, wide plain belt, dark padded sleeves and trousers, bronze-plated boots",
+   "palette": [
+    [
+     "shrine red",
+     "#b8372b"
+    ],
+    [
+     "shrine blue",
+     "#2f6bb0"
+    ],
+    [
+     "shrine stone",
+     "#b9b39d"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "magic-unorthodox-3",
+  "name": "Catkin storybook-knight summoner",
+  "twist": "An excited catkin who summons storybook knights' weapons and knows every legend by heart.",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "hand-painted hero plate",
+   "clothes": "polished plate armour hand-painted in hero blue with hero-red shoulder guards and knee plates, a big star-white star crest on the breastplate, visible brush strokes along the edges, blue gauntlets, fitted dark-blue padding at the joints, and a long hero-red scarf wound around his neck with its ends trailing behind him; no helmet",
+   "palette": [
+    [
+     "hero blue",
+     "#2458d6"
+    ],
+    [
+     "hero red",
+     "#e63030"
+    ],
+    [
+     "star white",
+     "#fffbe8"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "hand-painted hero plate",
+   "clothes": "polished plate armour hand-painted in hero blue with hero-red shoulder guards and knee plates, a big star-white star crest on the breastplate, visible brush strokes along the edges, blue gauntlets, fitted dark-blue padding at the joints, and a long hero-red scarf wound around his neck with its ends trailing behind him; no helmet",
+   "palette": [
+    [
+     "hero blue",
+     "#2458d6"
+    ],
+    [
+     "hero red",
+     "#e63030"
+    ],
+    [
+     "star white",
+     "#fffbe8"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "holy-4",
+  "name": "Catkin stout reliquary guard",
+  "twist": "A faithful, stout catkin reliquary guard who has never left his saint's side.",
+  "job": "Holy (Spirit fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "enamelled breastplate over quilting",
+   "clothes": "a rounded pale blue enamel breastplate with candle-gold rims curving over his big belly, a knee-length quilted white tunic with full sleeves, a low rounded open-faced pale blue helm with ear openings, gold-rimmed elbow guards, a wide deep brown leather belt, deep brown trousers and sturdy boots",
+   "palette": [
+    [
+     "saint blue",
+     "#a5c9ee"
+    ],
+    [
+     "candle gold",
+     "#e2bb5c"
+    ],
+    [
+     "deep brown",
+     "#4d362a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "enamelled breastplate over quilting",
+   "clothes": "a rounded pale blue enamel breastplate with candle-gold rims curving over his big belly, a knee-length quilted white tunic with full sleeves, a low rounded open-faced pale blue helm with ear openings, gold-rimmed elbow guards, a wide deep brown leather belt, deep brown trousers and sturdy boots",
+   "palette": [
+    [
+     "saint blue",
+     "#a5c9ee"
+    ],
+    [
+     "candle gold",
+     "#e2bb5c"
+    ],
+    [
+     "deep brown",
+     "#4d362a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "draconic-3",
+  "name": "Catkin leopard dragon scholar",
+  "twist": "An enthusiastic catkin dragon scholar who has studied dragons all his life and proudly serves one.",
+  "job": "Draconic (Spirit fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "one-shouldered scale armour",
+   "clothes": "a padded, quilted blue tunic to mid-thigh with a short stand collar, one arm covered from shoulder to wrist by a long sleeve of big orange dragon scales under a large ridged shoulder guard, the other sleeve rolled to the elbow, an ivory-horn chest strap, a broad belt set with shed orange scales, fitted dark-blue trousers, sturdy ivory-laced brown boots",
+   "palette": [
+    [
+     "dragon orange",
+     "#f0782a"
+    ],
+    [
+     "tunic blue",
+     "#3f84c9"
+    ],
+    [
+     "ivory horn",
+     "#efe5cd"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "boiled-leather cuirass, embossed with one large coiled dragon, puffed quilted sleeves",
+   "clothes": "a dragon-orange boiled-leather cuirass, thick, hard and smooth, moulded to his solid chest and abs and ending at the hips, one large coiled dragon embossed in raised relief across the whole front from chest to belly, buckled shut at both sides with ivory straps, a broad ivory-horn rim round the neck and armholes, small rounded orange leather shoulder caps, puffed tunic-blue quilted sleeves gathered at the elbow, bare furry forearms, a plain brown belt with an ivory-horn buckle, fitted dark-blue trousers, sturdy brown boots with ivory laces",
+   "palette": [
+    [
+     "dragon orange",
+     "#f0782a"
+    ],
+    [
+     "tunic blue",
+     "#3f84c9"
+    ],
+    [
+     "ivory horn",
+     "#efe5cd"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "spirit-unorthodox-1",
+  "name": "Catkin soul-lantern royal guardian",
+  "twist": "An obedient catkin guardian who carries his dead king's soul in a lantern and follows it still.",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "full plate, royal mourning guard",
+   "clothes": "fitted mourning-black full plate with royal-carmine edges, a plain carmine shield crest with no crown on the breastplate, broad layered pauldrons, a heavy carmine mantle hanging from both shoulders to the calves, black gauntlets and greaves, head bare",
+   "palette": [
+    [
+     "mourning black",
+     "#22232a"
+    ],
+    [
+     "royal carmine",
+     "#b0245a"
+    ],
+    [
+     "soul aqua",
+     "#7ff0dc"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, royal mourning guard",
+   "clothes": "fitted mourning-black full plate with royal-carmine edges, a plain carmine shield crest with no crown on the breastplate, broad layered pauldrons, a heavy carmine mantle hanging from both shoulders to the calves, black gauntlets and greaves, head bare",
+   "palette": [
+    [
+     "mourning black",
+     "#22232a"
+    ],
+    [
+     "royal carmine",
+     "#b0245a"
+    ],
+    [
+     "soul aqua",
+     "#7ff0dc"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "single-weapon-2",
+  "name": "Catkin white-furred sword prince",
+  "twist": "A proud, withdrawn catkin prince whose slender sword leaves its sheath only for worthy foes.",
+  "job": "Single weapon (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "non-revealing, plain",
+   "clothingSubtype": "layered hanfu robes",
+   "clothes": "a long, loose ice-green hanfu in flowing layers with wide trailing sleeves, crossed high at the chest over a deep-ink inner robe with a silver-lilac collar edge, closed by a broad silver belt, the hem reaching his soft deep-ink boots, only his face and hands showing",
+   "palette": [
+    [
+     "ice green",
+     "#cfe9dc"
+    ],
+    [
+     "deep ink",
+     "#1f2b38"
+    ],
+    [
+     "silver lilac",
+     "#bdb5d6"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, slender prince's plate engraved with willow leaves",
+   "clothes": "ice-green enamelled full plate covering him from neck to foot, slim and smooth, a breastplate and narrow belly plates shaped to his lean chest and waist and engraved with fine falling willow leaves, every plate edged in silver-lilac, small layered shoulder plates, slender arm plates with fingered gauntlets, long narrow thigh plates and pointed plated boots, deep-ink silk showing at the joints and a deep-ink silk collar, a slim silver belt, head bare",
+   "palette": [
+    [
+     "ice green",
+     "#cfe9dc"
+    ],
+    [
+     "deep ink",
+     "#1f2b38"
+    ],
+    [
+     "silver lilac",
+     "#bdb5d6"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "spirit-unorthodox-2",
+  "name": "Catkin ghost-company gravekeeper",
+  "twist": "A sleepless catkin gravekeeper who calls his lost company to march beside him once more.",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "revealing",
+   "clothingSubtype": "open chest, unlaced gambeson",
+   "clothes": "faded gambeson-green quilted gambeson hanging unlaced from chest to belt over a bare chest and round belly, worn silver buckles, sleeves pushed to the elbows, wide old leather belt, loose dark charcoal trousers, scuffed heavy boots",
+   "palette": [
+    [
+     "gambeson green",
+     "#596b4a"
+    ],
+    [
+     "worn silver",
+     "#b4b8b5"
+    ],
+    [
+     "ghost blue",
+     "#a6d8f0"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "mail, old soldier's knee-length hauberk with crossed shoulder straps",
+   "clothes": "a worn silver mail hauberk to the knee, split at both sides and stretched over his chest and round belly, its sleeves ending at mid-forearm, a few mended patches of brighter rings, two broad gambeson-green leather straps buckled across it from shoulder to hip, a thick quilted gambeson-green collar open at the throat, a wide old leather belt under the belly, loose dark charcoal trousers, scuffed heavy boots",
+   "palette": [
+    [
+     "gambeson green",
+     "#596b4a"
+    ],
+    [
+     "worn silver",
+     "#b4b8b5"
+    ],
+    [
+     "ghost blue",
+     "#a6d8f0"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "smithing-2",
+  "name": "Catkin berserker chain maker",
+  "twist": "A fierce, restless catkin chain maker who hammers hot iron as hard as he fights.",
+  "job": "Smithing (work skill)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skimpy",
+   "clothingSubtype": "shorts and half-chaps with a chained shoulder cap",
+   "clothes": "snug molten-red wool shorts ending high on the thigh, with scorched-grey hide half-chaps buckled round the lower thighs and shins in brass, a plain scorched-grey belt with nothing hanging from it, one thick scorched-grey leather cap on the left shoulder held by two iron chains that run slantwise over his bare chest to a brass ring at the ribs, bare arms and abs, heavy dark boots",
+   "palette": [
+    [
+     "scorched grey",
+     "#57504d"
+    ],
+    [
+     "molten red",
+     "#f03e1c"
+    ],
+    [
+     "brass yellow",
+     "#d9aa3f"
+    ]
+   ],
+   "lowerGarment": "snug molten-red wool shorts",
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "mail, sleeveless waist-length vest of thick chain links with slanting red stripes",
+   "clothes": "a sleeveless mail vest of thick scorched-grey chain links he forged himself, tight over his huge chest and abs and ending at the waist, broad slanting stripes of molten-red enamelled links across the front, closed at both sides with heavy brass buckles, one thick scorched-grey leather cap on the left shoulder, bare arms; snug molten-red wool shorts ending high on the thigh, a plain scorched-grey belt with nothing hanging from it, scorched-grey hide half-chaps buckled in brass round the lower thighs and shins, heavy dark boots",
+   "palette": [
+    [
+     "scorched grey",
+     "#57504d"
+    ],
+    [
+     "molten red",
+     "#f03e1c"
+    ],
+    [
+     "brass yellow",
+     "#d9aa3f"
+    ]
+   ],
+   "lowerGarment": "snug molten-red wool shorts ending high on the thigh",
+   "restraint": null
+  }
+ },
+ {
+  "id": "draconic-4",
+  "name": "Catkin dragon-blood cavalry prince",
+  "twist": "An imperious catkin of dragon blood who speaks rarely and commands frost-scaled spirits.",
+  "job": "Draconic (Spirit fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "military",
+   "clothingSubtype": "cavalry officer",
+   "clothes": "a fitted, waist-length black-indigo cavalry jacket buttoned to a high collar, rows of silver braid shaped like dragon scales across the chest, a second indigo jacket edged in white fur worn on one shoulder by a silver cord, a pale aurora-green silk waist sash, slim white riding breeches, polished black knee-high boots, white gloves",
+   "palette": [
+    [
+     "imperial indigo",
+     "#2f2a80"
+    ],
+    [
+     "scale white",
+     "#eef3f8"
+    ],
+    [
+     "pale aurora",
+     "#9fe8d0"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "scale, cavalry prince's hip-length indigo scale coat with a fur-edged half-cape",
+   "clothes": "a hip-length cavalry coat of small imperial-indigo enamelled steel scales, each edged in bright silver, close over his lean chest and narrow waist and buckled shut down the left side, a high scaled collar, scaled sleeves to the elbow above silver forearm plates, a short indigo half-cape edged in white fur on one shoulder, a pale aurora-green silk waist sash, slim white riding breeches, silver knee plates over polished black knee-high boots, white gloves",
+   "palette": [
+    [
+     "imperial indigo",
+     "#2f2a80"
+    ],
+    [
+     "scale white",
+     "#eef3f8"
+    ],
+    [
+     "pale aurora",
+     "#9fe8d0"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "weapon-and-shield-4",
+  "name": "Catkin war-hammer shield veteran",
+  "twist": "A quiet catkin, last of his shield line, who still leaves room for absent friends.",
+  "job": "Weapon and shield (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "non-revealing, body-hugging",
+   "clothingSubtype": "fitted arming doublet",
+   "clothes": "close faded-blue quilted arming doublet buttoned to a short standing collar and tight over his chest and arms, two worn brown leather straps crossed over the front, a pale ash neck cloth, a broad leather belt, fitted grey hose and worn brown knee boots",
+   "palette": [
+    [
+     "faded blue",
+     "#7087a3"
+    ],
+    [
+     "worn leather",
+     "#7a5236"
+    ],
+    [
+     "pale ash",
+     "#cfcac0"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "boiled-leather cuirass, old painted shield-line cuirass with padded sleeves",
+   "clothes": "a battered boiled-leather cuirass painted faded blue, one hard smooth front moulded to his chest and abs with the paint worn through to brown along every edge, buckled shut at both sides with thick worn-leather straps, a row of short square leather flaps round the hips, small rounded leather shoulder caps over close pale-ash quilted sleeves, a pale ash neck cloth, a broad leather belt, fitted grey hose and worn brown knee boots",
+   "palette": [
+    [
+     "faded blue",
+     "#7087a3"
+    ],
+    [
+     "worn leather",
+     "#7a5236"
+    ],
+    [
+     "pale ash",
+     "#cfcac0"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "crossbow-3",
+  "name": "Catkin crossbow recruit",
+  "twist": "A hard-working catkin recruit who polishes his crossbow daily and counts each hit proudly.",
+  "job": "Crossbow (Ranged fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "non-revealing, body-hugging",
+   "clothingSubtype": "fitted quilted jacket",
+   "clothes": "tight turquoise quilted jacket buttoned to a short stand collar, stretched over his big chest and upper arms and cut off at the waist, wide recruit-orange bolt-belt, fitted spruce-grey trousers, recruit-orange cuffs and neatly polished brown ankle boots",
+   "palette": [
+    [
+     "turquoise",
+     "#25b8c8"
+    ],
+    [
+     "recruit orange",
+     "#f08a2a"
+    ],
+    [
+     "spruce grey",
+     "#4d5f5a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "padded gambeson, hip-length recruit's gambeson in large diamonds",
+   "clothes": "a thick turquoise padded gambeson quilted in large diamonds with recruit-orange thread, stretched over his big chest and abs and ending at the hips, buckled shut down the front with six neat brown straps, a high stuffed collar, thick padded sleeves with turned-back orange cuffs, stiff rounded brown leather caps on both shoulders, a wide recruit-orange bolt-belt, fitted spruce-grey trousers and neatly polished brown ankle boots",
+   "palette": [
+    [
+     "turquoise",
+     "#25b8c8"
+    ],
+    [
+     "recruit orange",
+     "#f08a2a"
+    ],
+    [
+     "spruce grey",
+     "#4d5f5a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "animal-companion-4",
+  "name": "Catkin boar-herder berserker",
+  "twist": "A soft-spoken catkin boar herder who charges in a blind rage beside his tusked friend.",
+  "job": "Animal companion (Spirit fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "non-revealing, body-hugging",
+   "clothingSubtype": "padded jerkin straining over the chest",
+   "clothes": "a tight boar-grey quilted jerkin with long sleeves, closed with horn toggles and straining over the chest and upper arms, a lichen-yellow wool neck scarf, a broad leather belt set with boar tusks, thick acorn-brown wool trousers close on the thighs, heavy dark-brown herder's boots",
+   "palette": [
+    [
+     "boar grey",
+     "#6a6a72"
+    ],
+    [
+     "acorn",
+     "#b07a3c"
+    ],
+    [
+     "lichen yellow",
+     "#c9cf6a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "boiled-leather cuirass, herder's rounded front with a ridged spine and laminated shoulders",
+   "clothes": "a boar-grey boiled-leather cuirass, thick, hard and rounded over his huge chest and abs, with one raised ridge down the middle and a stiff crest of dark bristle along the collar, buckled shut at both sides and ending at the hips, broad shoulder guards of three overlapping leather plates, bare upper arms above acorn-brown leather bracers, a lichen-yellow wool neck scarf, a broad belt set with boar tusks, thick acorn-brown wool trousers close on the thighs, heavy dark-brown herder's boots",
+   "palette": [
+    [
+     "boar grey",
+     "#6a6a72"
+    ],
+    [
+     "acorn",
+     "#b07a3c"
+    ],
+    [
+     "lichen yellow",
+     "#c9cf6a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "two-handed-heavy-3",
+  "name": "Catkin battle-cleaver butcher",
+  "twist": "A terrifying catkin camp butcher with a giant cleaver who always serves the hungriest first.",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "revealing",
+   "clothingSubtype": "belly window",
+   "clothes": "a sleeveless iron-grey hide tunic with a riveted iron collar and a large round window baring his whole belly, bare arms with broad iron wristbands, a wildflower-blue cloth sash knotted at one hip, heavy meat-red wool trousers tucked into thick grey boots",
+   "palette": [
+    [
+     "iron grey",
+     "#62686f"
+    ],
+    [
+     "wildflower blue",
+     "#6f86e0"
+    ],
+    [
+     "meat red",
+     "#9c2b2b"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "studded leather, sleeveless butcher's armour with square iron studs and an iron collar",
+   "clothes": "a sleeveless iron-grey leather armour, thick and stiff, stretched over his chest and whole round belly to the upper thigh, set with large square iron studs in a wide grid, buckled shut down the right side with four heavy straps, a riveted iron collar, bare thick arms with broad iron wristbands, a wildflower-blue cloth sash knotted at one hip, heavy meat-red wool trousers tucked into thick grey boots",
+   "palette": [
+    [
+     "iron grey",
+     "#62686f"
+    ],
+    [
+     "wildflower blue",
+     "#6f86e0"
+    ],
+    [
+     "meat red",
+     "#9c2b2b"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "single-weapon-3",
+  "name": "Catkin tiger headsman swordsman",
+  "twist": "A foul-mouthed catkin executioner's son who despises killers and spares everyone he can.",
+  "job": "Single weapon (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "revealing",
+   "clothingSubtype": "open chest, sleeveless leather coat",
+   "clothes": "a long sleeveless oxblood leather coat with a tall turned-up collar and pale slate lining, hanging wide open over his bare furry chest and abs, sturdy lichen-green trousers held by a heavy belt with an iron chain looped around it, pale slate cloth wraps on both forearms and worn oxblood boots",
+   "palette": [
+    [
+     "oxblood",
+     "#5c1f24"
+    ],
+    [
+     "lichen",
+     "#93a36b"
+    ],
+    [
+     "pale slate",
+     "#aebfd0"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "boiled-leather headsman's armour, sleeveless knee-length coat of level bands",
+   "clothes": "a sleeveless knee-length armour coat of oxblood boiled leather, broad stiff bands lying level one over another down his huge chest and abs, buckled shut from the throat to the waist with a double row of dark iron buckles, a tall turned-up collar lined in pale slate, the skirts split in four hard panels, bare arms with pale slate cloth wraps on both forearms, a heavy belt with an iron chain looped around it, sturdy lichen-green trousers and worn oxblood boots",
+   "palette": [
+    [
+     "oxblood",
+     "#5c1f24"
+    ],
+    [
+     "lichen",
+     "#93a36b"
+    ],
+    [
+     "pale slate",
+     "#aebfd0"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "fae-4",
+  "name": "Catkin fairy-court outlaw",
+  "twist": "A mischievous catkin outlaw of the fairy court who steals its wine and shares it.",
+  "job": "Fae (Spirit fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "revealing",
+   "clothingSubtype": "cutouts",
+   "clothes": "a fitted midnight-green velvet doublet with large leaf-shaped cutouts baring the middle of his chest, his abs and both flanks, the cutouts edged in fairy-wine red silk, short puffed sleeves slashed with the same red over bare muscular forearms, a belt of woven ivy, dark green-black wool trousers, worn black folded-top boots",
+   "palette": [
+    [
+     "midnight green",
+     "#0f3b33"
+    ],
+    [
+     "fairy wine",
+     "#9b1f5c"
+    ],
+    [
+     "firefly",
+     "#e6f06a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "studded leather, outlaw's cuirass with studs in curling vines and slashed short sleeves",
+   "clothes": "a midnight-green leather cuirass moulded to his broad chest and abs and ending at the hips, set with small firefly-yellow brass studs in long curling vine lines, buckled shut on a slant from the left shoulder to the right hip, a small notched opening at the collar, short stiff puffed sleeves slashed with fairy-wine red silk over bare muscular arms, dark leather bracers, a belt of woven ivy, dark green-black wool trousers, worn black folded-top boots",
+   "palette": [
+    [
+     "midnight green",
+     "#0f3b33"
+    ],
+    [
+     "fairy wine",
+     "#9b1f5c"
+    ],
+    [
+     "firefly",
+     "#e6f06a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "polearm-4",
+  "name": "Catkin war-scythe farmhand",
+  "twist": "A mild catkin farmhand whose long war scythe becomes a storm once he sees red.",
+  "job": "Polearm (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skimpy",
+   "clothingSubtype": "bare-chested with breeches",
+   "clothes": "a torn, frayed straw-coloured cloth knotted around the shoulders and ending above the chest, the chest, abs and back bare, tight dusky-violet wool breeches sitting low on the hips and ending below the knee, a plain narrow rust leather belt with nothing hanging from it, rust cloth wraps from wrist to mid-forearm, bare calves and worn brown ankle boots",
+   "palette": [
+    [
+     "straw",
+     "#e0cf7a"
+    ],
+    [
+     "dusky violet",
+     "#6c4a86"
+    ],
+    [
+     "rust",
+     "#b5532c"
+    ]
+   ],
+   "lowerGarment": "tight dusky-violet wool breeches",
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "padded arming jack, sleeveless farm militia jack of patched sackcloth",
+   "clothes": "a thick sleeveless padded militia jack of straw-coloured sackcloth, roughly quilted in big uneven squares with dusky-violet thread and mended with two rust patches, snug over his chest and abs and ending at the waist, belted shut across the front with three wide rust leather straps, a frayed padded collar, bare arms with rust cloth wraps from wrist to mid-forearm; tight dusky-violet wool breeches sitting low on the hips and ending below the knee, a plain narrow rust leather belt with nothing hanging from it, bare calves and worn brown ankle boots",
+   "palette": [
+    [
+     "straw",
+     "#e0cf7a"
+    ],
+    [
+     "dusky violet",
+     "#6c4a86"
+    ],
+    [
+     "rust",
+     "#b5532c"
+    ]
+   ],
+   "lowerGarment": "tight dusky-violet wool breeches sitting low on the hips and ending below the knee",
+   "restraint": null
+  }
+ },
+ {
+  "id": "throwing-3",
+  "name": "Catkin knife-throwing outlaw",
+  "twist": "A cocky catkin knife-throwing outlaw who flicks his daggers with a lazy smirk and loves trouble.",
+  "job": "Throwing (Ranged fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skimpy",
+   "clothingSubtype": "knife harness over a bare torso",
+   "clothes": "a harness of copper-brown leather straps crossing in an X over his bare furry chest and back, lined with small knife sheaths and joined by a round pale-gold buckle at the breastbone, chest, abs and arms all bare; fitted oxblood-plum wool trousers sitting low on the hips, a narrow copper-brown belt with nothing hanging from it, pale-gold cloth wraps from ankle to mid-shin and soft oxblood-plum leather ankle boots",
+   "palette": [
+    [
+     "copper",
+     "#b8642e"
+    ],
+    [
+     "oxblood plum",
+     "#4a1520"
+    ],
+    [
+     "pale gold",
+     "#f0d890"
+    ]
+   ],
+   "lowerGarment": "fitted oxblood-plum wool trousers",
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "hardened-leather cuirass, sleeveless crossover front lined with knife sheaths",
+   "clothes": "a sleeveless copper-brown hardened-leather cuirass, two thick curved panels crossing in an X over his chest and closing over his abs, moulded to his body and ending at the waist, small knife sheaths riveted along both crossing edges, buckled shut at the ribs with round pale-gold buckles, a small opening at the collar showing his chest fur, bare arms with copper-brown bracers; fitted oxblood-plum wool trousers sitting low on the hips, a narrow copper-brown belt with nothing hanging from it, pale-gold cloth wraps from ankle to mid-shin and soft oxblood-plum leather ankle boots",
+   "palette": [
+    [
+     "copper",
+     "#b8642e"
+    ],
+    [
+     "oxblood plum",
+     "#4a1520"
+    ],
+    [
+     "pale gold",
+     "#f0d890"
+    ]
+   ],
+   "lowerGarment": "fitted oxblood-plum wool trousers sitting low on the hips",
+   "restraint": null
+  }
+ },
+ {
+  "id": "ranged-unorthodox-1",
+  "name": "Catkin desert sling-staff hermit",
+  "twist": "A quiet catkin desert hermit whose spinning sling-staff has guarded one well for years.",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "non-revealing, plain",
+   "clothingSubtype": "layered desert robe",
+   "clothes": "a heavy, loose madder-red robe to the shins with wide sleeves over a pale-sand under-robe, a broad turquoise cloth sash wound around the waist, a layered headcloth in pale sand and madder red tied with a turquoise cord, flat rope sandals; only his face, mane, hands and feet show",
+   "palette": [
+    [
+     "madder red",
+     "#9a2e2a"
+    ],
+    [
+     "pale sand",
+     "#ebdfc0"
+    ],
+    [
+     "turquoise",
+     "#2a9fa0"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "boiled-leather desert armour, one great square front plate with curved side plates",
+   "clothes": "a desert guard's armour of madder-red boiled leather, one great square plate tooled with a turquoise star border covering his broad chest and belly, joined to curved side plates by thick buckled straps, square leather shoulder guards, tooled leather bracers, worn over a short pale-sand tunic with sleeves to the elbow, a broad turquoise cloth sash around the waist, loose pale-sand trousers bound at the shins, a layered headcloth in pale sand and madder red tied with a turquoise cord, flat rope sandals",
+   "palette": [
+    [
+     "madder red",
+     "#9a2e2a"
+    ],
+    [
+     "pale sand",
+     "#ebdfc0"
+    ],
+    [
+     "turquoise",
+     "#2a9fa0"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "bow-1",
+  "name": "Catkin cheetah battlefield sniper",
+  "twist": "A calculating catkin sniper who chooses the shot that ends the battle soonest.",
+  "job": "Bow (Ranged fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skintight",
+   "clothingSubtype": "wrapped cloth",
+   "clothes": "dun cloth strips wound tightly from neck to ankle over every line of his chest, arms and thighs, a short dun shoulder hood, close night-indigo hip wraps under a narrow indigo belt, one long indigo shooting glove, ice-mint cord bindings at the upper arm and calves, soft split-toed dun shoes",
+   "palette": [
+    [
+     "dun",
+     "#a58f6c"
+    ],
+    [
+     "night indigo",
+     "#35336b"
+    ],
+    [
+     "ice mint",
+     "#a9ecd2"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "hooded ranger leathers, slim long-sleeved sniper's leathers with one shoulder guard",
+   "clothes": "slim dun leather sniper's armour of narrow upright panels, fitted to every line of his chest, abs and waist and ending at the hips, buckled shut down the front with a close row of small dark buckles, long tight leather sleeves, one layered night-indigo leather guard on the left shoulder, a deep dun hood lying down on his back, one long indigo shooting glove, ice-mint cord bindings at the upper arm and calves, a narrow indigo belt, close night-indigo leather trousers with dun thigh guards, soft split-toed dun boots",
+   "palette": [
+    [
+     "dun",
+     "#a58f6c"
+    ],
+    [
+     "night indigo",
+     "#35336b"
+    ],
+    [
+     "ice mint",
+     "#a9ecd2"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "survival-4",
+  "name": "Catkin veteran hide tanner",
+  "twist": "A grim, silent catkin hide tanner who left the wars behind and works his skins in heavy quiet.",
+  "job": "Survival (work skill)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skintight",
+   "clothingSubtype": "laced hide jerkin and fitted hide breeches",
+   "clothes": "a sleeveless dark-oak hide jerkin laced tight up the front with tan-hide thongs from the waist to a short standing collar, fitted close to his chest and narrow waist, the white fur of his upper chest showing where the top lacing stands open, his black-furred arms bare; sage-green linen wraps from wrist to elbow; close-fitting tan-hide leather breeches laced along the outer seams, soft dark-oak knee boots",
+   "palette": [
+    [
+     "dark oak",
+     "#5e3b24"
+    ],
+    [
+     "tan hide",
+     "#d2a46a"
+    ],
+    [
+     "sage green",
+     "#8aa37a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "boiled-leather cuirass, sleeveless chequered hide plates",
+   "clothes": "a sleeveless cuirass of his own hard-boiled hides, palm-sized square plates in dark oak and pale tan riveted together like a chequerboard, fitted close over his chest and narrow waist and ending at the hips, buckled shut at both sides, a short stiff collar open at the throat on the white fur of his upper chest, his black-furred arms bare; sage-green linen wraps from wrist to elbow; close-fitting tan-hide leather breeches laced along the outer seams, soft dark-oak knee boots",
+   "palette": [
+    [
+     "dark oak",
+     "#5e3b24"
+    ],
+    [
+     "tan hide",
+     "#d2a46a"
+    ],
+    [
+     "sage green",
+     "#8aa37a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "smithing-5",
+  "name": "Catkin alloy inventor",
+  "twist": "A clever catkin who invents new alloys and proudly tests every armour on himself.",
+  "job": "Smithing (work skill)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "mismatched half-plate",
+   "clothes": "mismatched half-plate over a padded burnt-plum tunic: a blued-steel breastplate, one large polished-brass shoulder guard and one small blued-steel one, a brass gauntlet on one hand and a bare hand on the other, a narrow brass visor lifted on a brow band that leaves the hair and ears free, fitted burnt-plum trousers, one brass and one blued-steel greave",
+   "palette": [
+    [
+     "blued steel",
+     "#3f5f8f"
+    ],
+    [
+     "polished brass",
+     "#d6a640"
+    ],
+    [
+     "burnt plum",
+     "#5b2f47"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, inventor's mismatched plate in two metals",
+   "clothes": "full plate from neck to foot built from mismatched test pieces, a blued-steel breastplate and polished-brass belly plates fitted to his chest and waist and buckled shut at the sides, one large round brass shoulder plate and one small pointed blued-steel one, one arm plated in brass and the other in blued steel, a brass gauntlet on one hand and the other hand bare, thigh plates and greaves in swapped metals, plated boots, burnt-plum padding showing at every joint, head bare",
+   "palette": [
+    [
+     "blued steel",
+     "#3f5f8f"
+    ],
+    [
+     "polished brass",
+     "#d6a640"
+    ],
+    [
+     "burnt plum",
+     "#5b2f47"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "polearm-1",
+  "name": "Catkin halberd gate guard",
+  "twist": "A massive, peaceful catkin gate guard who pushes attackers back gently with his great halberd.",
+  "job": "Polearm (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "half-plate over quilted padding",
+   "clothes": "smooth rounded olive-green breastplate and big domed shoulder plates over a thick warm-cream quilted coat to mid-thigh, a broad olive gorget, a chunky dusty-coral knitted scarf tucked around the neck, cream quilted trousers, rounded olive knee plates and sturdy brown boots; fully covered, wide and soft in outline",
+   "palette": [
+    [
+     "olive green",
+     "#7a7d3e"
+    ],
+    [
+     "warm cream",
+     "#f5e7c9"
+    ],
+    [
+     "dusty coral",
+     "#d98a78"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, gate guard's round olive plate with bell-shaped hip plates",
+   "clothes": "smooth olive-green enamelled full plate covering him from neck to foot, a great rounded breastplate and three deep belly plates curving over his broad chest and belly, big domed shoulder plates, thick round arm plates with mitten gauntlets, wide bell-shaped hip plates, rounded thigh and knee plates and broad plated boots, warm-cream quilting puffing out at every joint, a chunky dusty-coral knitted scarf tucked around the neck, head bare",
+   "palette": [
+    [
+     "olive green",
+     "#7a7d3e"
+    ],
+    [
+     "warm cream",
+     "#f5e7c9"
+    ],
+    [
+     "dusty coral",
+     "#d98a78"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "holy-2",
+  "name": "Catkin sunlit banner captain",
+  "twist": "A brave catkin banner captain whose holy light shines brightest when his friends falter.",
+  "job": "Holy (Spirit fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "half-plate with half-cape",
+   "clothes": "a bright rose-gold half-plate with a shaped breastplate, rounded pauldrons and gauntlets, a sunlight-yellow enamel gorget with a plain sun emblem, a turquoise half-cape hanging from the left shoulder, close turquoise breeches and rose-gold greaves over tall boots",
+   "palette": [
+    [
+     "rose gold",
+     "#e8a58f"
+    ],
+    [
+     "turquoise",
+     "#1fa3b8"
+    ],
+    [
+     "sunlight",
+     "#ffe566"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, banner captain's rose-gold plate with a turquoise chest band and half-cape",
+   "clothes": "bright rose-gold full plate covering him from neck to foot, a breastplate and belly plates shaped to his chest and narrow waist with one broad turquoise enamel band running slantwise across the front, a sunlight-yellow enamel gorget with a plain sun emblem, smooth rounded shoulder plates, full arm plates and fingered gauntlets, fitted thigh plates, greaves and plated boots, turquoise cloth at the joints, a turquoise half-cape hanging behind the left shoulder, head bare",
+   "palette": [
+    [
+     "rose gold",
+     "#e8a58f"
+    ],
+    [
+     "turquoise",
+     "#1fa3b8"
+    ],
+    [
+     "sunlight",
+     "#ffe566"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "faith-2",
+  "name": "Catkin silent pilgrim knight",
+  "twist": "A solemn catkin pilgrim knight who keeps his vow of silence and prays with his shield.",
+  "job": "Faith (Spirit fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "plain half-plate with a pilgrim's cloak",
+   "clothes": "undecorated pilgrim-iron half-plate with a smooth breastplate, simple round shoulder plates and plain gauntlets over a dark grey quilted tunic, a rough pilgrim-linen cloak pinned at both shoulders, vow-blue cords tied in heavy knots around his upper arms and waist, grey trousers and worn iron-capped boots; his head is bare",
+   "palette": [
+    [
+     "pilgrim iron",
+     "#6f767c"
+    ],
+    [
+     "pilgrim linen",
+     "#dccfb3"
+    ],
+    [
+     "vow blue",
+     "#31538f"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "mail, pilgrim's mail with a pointed mail cape and knotted cords",
+   "clothes": "plain pilgrim-iron mail with no ornament, a long-sleeved mail shirt to mid-thigh close over his chest and waist, a separate mail cape over the shoulders ending in a deep point on the breastbone, vow-blue cords wound crosswise around the chest and waist over the mail and tied in heavy knots, simple iron elbow and knee plates, a rough pilgrim-linen cloak pinned at both shoulders and hanging behind him, close grey trousers and worn iron-capped boots, head bare",
+   "palette": [
+    [
+     "pilgrim iron",
+     "#6f767c"
+    ],
+    [
+     "pilgrim linen",
+     "#dccfb3"
+    ],
+    [
+     "vow blue",
+     "#31538f"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ }
+]

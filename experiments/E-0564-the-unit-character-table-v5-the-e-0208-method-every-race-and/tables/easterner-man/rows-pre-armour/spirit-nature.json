@@ -1,0 +1,162 @@
+[
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-1",
+  "name": "Japanese bear-spirit hunter",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Japanese mountain hunter who walks with a bear spirit and takes only what is needed.",
+  "personality": "silent, steady, respectful, self-reliant",
+  "expression": "calm, level gaze, closed mouth",
+  "face": "a Japanese face with light tan skin, deep-set brown eyes under straight heavy brows, high cheekbones and a strong straight nose; black wavy shoulder-length hair pushed back from the brow, a full black beard trimmed close at the cheeks",
+  "body": "bara",
+  "bodyText": "massive bara build, very broad shoulders, thick pecs and sculpted abs, heavy arms, light tan skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted patterned hide coat",
+  "clothes": "close-fitting hunter's-indigo hide coat to mid-thigh with bold lichen-green angular patterns along the hems, closed to the collar and tight over the chest and arms, thick bear-brown fur cuffs, a plain brown hide belt, snug indigo leggings bound with lichen cord, soft brown fur boots",
+  "palette": [
+   [
+    "hunter's indigo",
+    "#2e3d63"
+   ],
+   [
+    "bear brown",
+    "#6c4a35"
+   ],
+   [
+    "lichen",
+    "#b7c39a"
+   ]
+  ],
+  "kit": "a smoky brown bear spirit no taller than his waist, and a carved wooden spirit charm on a hide cord",
+  "variant": "bear spirit",
+  "work": "Survival: hunts game and prepares the hides at the hunting lodge",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-2",
+  "name": "Korean turtle-spirit village guardian",
+  "archetypeFamily": "daddy",
+  "twist": "A fatherly Korean village guardian whose old turtle spirit and kind words steady everyone.",
+  "personality": "fatherly, patient, reassuring, dependable",
+  "expression": "warm, crinkle-eyed smile",
+  "face": "a Korean face with light tan skin, a broad forehead, full cheeks, a wide soft nose and fatherly brown single-lidded eyes with laugh lines; greying black hair in a neat topknot, a big rounded grey-black beard",
+  "body": "bear",
+  "bodyText": "big, heavy bear build, wide shoulders, thick strong arms, a broad chest over a large round solid belly, light tan skin",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open long vest, bare belly",
+  "clothes": "sleeveless turtle-moss-green long vest hanging fully open over a bare chest and round belly, edged with a hexagonal shell pattern in sunset clay, a wide clay-coloured cloth sash, roomy field-hemp trousers tied at the ankles, straw shoes",
+  "palette": [
+   [
+    "turtle moss",
+    "#5f7f4c"
+   ],
+   [
+    "field hemp",
+    "#d7c59b"
+   ],
+   [
+    "sunset clay",
+    "#cf7250"
+   ]
+  ],
+  "kit": "a great stone-shelled turtle spirit, knee-high and broad, with moss growing on its shell, and a short carved wooden guardian staff",
+  "variant": "turtle spirit",
+  "work": "Nature: plants and waters the vegetable fields at the farm",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-3",
+  "name": "Chinese dolphin-spirit islander",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A sweet Chinese islander raised by the sea whose dolphin spirit swims beside him through air.",
+  "personality": "sweet, trusting, gentle, curious",
+  "expression": "open, bright smile with a faint blush",
+  "face": "a Chinese adult face with light tan skin, large trusting sea-brown eyes, soft straight brows, a smooth rounded nose, full lips and a clean-shaven firm jaw; long dark brown curls falling loose past the shoulders",
+  "body": "hunk",
+  "bodyText": "muscular swimmer's hunk build, broad shoulders, full pecs, defined abs, a trim waist and strong legs, light tan skin, bold dark blue island wave bands tattooed over the left chest and upper arm",
+  "mark": "tattoo: bold island wave bands over the chest and upper arm",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "short leaf wrap, bare-chested",
+  "clothes": "short woven palm-leaf-green wrap around the hips to mid-thigh over an opaque island-sea-blue underwrap, a twisted blue cord belt, a necklace of pink shells on the bare chest, a braided leaf anklet, bare legs and bare feet",
+  "palette": [
+   [
+    "island sea",
+    "#12a0b8"
+   ],
+   [
+    "palm leaf",
+    "#7dbb3c"
+   ],
+   [
+    "pink shell",
+    "#f7c4c0"
+   ]
+  ],
+  "kit": "a dolphin spirit of clear blue water, as long as his arm span, and a small polished conch shell for calling it",
+  "variant": "dolphin spirit",
+  "work": "Animal Handling: feeds and cares for the water beasts at the zoo",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-4",
+  "name": "Japanese ox-spirit forester",
+  "archetypeFamily": "berserker",
+  "twist": "A patient Japanese forester who shares his body with a raging ox spirit when trees burn.",
+  "personality": "patient, protective, stubborn, furious when roused",
+  "expression": "quiet frown, smouldering eyes",
+  "face": "a Japanese face with light tan skin, narrow red-brown eyes with a faint ember glow, thick angled brows, a high-bridged nose, a wide square jaw and no beard; a thick dark red-brown mane tied back, with rough locks loose at the temples",
+  "body": "hunk",
+  "bodyText": "powerful hunk build, thick neck, broad shoulders, hard-muscled arms, firm chest and abs, strong thighs, light tan skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "bark-and-iron plates with hide skirt",
+  "clothes": "layered chest plates of ash-blue iron and dark bark laced with ember-peach cord, one iron shoulder guard with two short curved ox horns, bare upper arms, ash-blue iron bracers, a thick oxblood hide skirt to the knee under a wide iron-studded belt, heavy oxblood hide boots",
+  "palette": [
+   [
+    "oxblood",
+    "#7a1c2a"
+   ],
+   [
+    "ember peach",
+    "#f7a868"
+   ],
+   [
+    "ash blue",
+    "#7d90a4"
+   ]
+  ],
+  "kit": "a charging red ox spirit, chest-high with ember-bright horns, and an iron ox bell on a thick cord",
+  "variant": "ox spirit",
+  "work": "Athletics: fells, saws and stacks timber in the Work Yard",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "orcish"
+ }
+]

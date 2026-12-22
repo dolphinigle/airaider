@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-1",
+  "name": "Dragonkin zweihander knight",
+  "archetypeFamily": "gentleman",
+  "twist": "A courteous dragonkin knight who duels with a zweihander and turns frightening only when angered.",
+  "personality": "courteous, composed, honourable, quietly dangerous",
+  "expression": "a polite, gentle half-smile with steady, watchful eyes",
+  "face": "a handsome adult dragon face with polished steel-blue scales and a pale grey lower jaw and throat, a long straight refined snout, a clean sharp jawline, a smooth brow ridge, elegant slate horns swept back in a long graceful curve, a short neat frill of fin-like spines behind each jaw, calm violet eyes with slit pupils; no head hair: smooth scales over his crown between the horns",
+  "body": "hunk",
+  "bodyText": "tall hunk build, broad shoulders, firm chest and arms, a trim waist, steel-blue scales all over, pale grey scaled chest and belly, a long tapering tail",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "full plate, fluted, under a surcoat",
+  "clothes": "polished fluted steel plate with a ridged breastplate, rounded pauldrons, articulated gauntlets and greaves, worn under a sleeveless deep teal-blue velvet surcoat open at the sides and edged in pale gold braid, a slim dark chestnut leather sword belt at the waist, chestnut-lined steel sabatons",
+  "palette": [
+   [
+    "deep teal-blue",
+    "#0f5f8a"
+   ],
+   [
+    "pale gold",
+    "#f0d98a"
+   ],
+   [
+    "dark chestnut",
+    "#3a2218"
+   ]
+  ],
+  "kit": "a long two-handed zweihander with a wavy-free straight blade, side rings at the guard, a dark chestnut leather ricasso wrap and a pale gold pommel",
+  "variant": "zweihander",
+  "work": "Negotiation: brokers contracts and prices for the company with visiting traders"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-2",
+  "name": "Dragonkin glaive banner-knight",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A devoted dragonkin knight who wields a long glaive with grace and never leaves his lord's banner.",
+  "personality": "devoted, steady, dutiful, quietly proud",
+  "expression": "a calm, level gaze with a faint, assured smile",
+  "face": "a lean, handsome adult dragon face with matt deep steel-blue scales darkening to slate along the snout and a pale ash-grey jaw and throat, a long tapered snout with a slight hook at the tip, high sharp cheek ridges, a row of short dark spines down the back of the head, long dark horns that fork near their tips and sweep back, steady grey eyes with slit pupils; long black hair growing from his crown between the horns and worn in a single thick braid down his back",
+  "body": "hunk",
+  "bodyText": "tall hunk build, broad shoulders, a firm chest and narrow waist, strong arms, matt deep steel-blue scales all over, pale ash-grey scaled chest and belly, a long tapering tail",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "mail hauberk with tabard",
+  "clothes": "a knee-length hauberk of fine silver mail with elbow-length sleeves and a mail coif folded down round the neck, a sleeveless oxblood tabard to the knee edged in cobalt blue and marked with one plain cobalt stripe down the chest, split front and back below a narrow cobalt cloth belt, polished steel vambraces over bare scaled forearms, dark oxblood leather boots to the knee",
+  "palette": [
+   [
+    "mail silver",
+    "#b9c0c7"
+   ],
+   [
+    "tabard oxblood",
+    "#6e1a2a"
+   ],
+   [
+    "banner blue",
+    "#2f5fb5"
+   ]
+  ],
+  "kit": "a long knightly glaive with a broad single-edged steel blade, a back hook, a small plain cobalt pennant tied below the head and a steel-shod ash shaft",
+  "variant": "knightly glaive",
+  "work": "Leadership: steward of the company hall, keeps its watches, stores and household in order"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-3",
+  "name": "Dragonkin willow-leaf greatsword master",
+  "archetypeFamily": "ancient sage",
+  "twist": "A serene old dragonkin master who moves slowly with his willow-leaf greatsword and is never hit.",
+  "personality": "serene, wise, patient, kind",
+  "expression": "calm, with a small knowing smile",
+  "face": "a distinguished, handsome older dragon face with faded jade scales and an ivory lower jaw, a long refined snout, fine lines at the eyes, long trailing ivory whiskers, long antler-like pale brown horns, white hair growing from his crown and tied in a neat topknot between the horns, calm jade eyes",
+  "body": "mature",
+  "bodyText": "upright, fit older anthro dragon build with lean, well-kept muscle, faded jade scales all over, a smooth ivory scaled chest and belly, firm shoulders, a long tail with a white tuft",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted crossover jacket and close trousers",
+  "clothes": "fitted bamboo-green crossover jacket with knotted cloth buttons, close over the chest and arms, turned-back white cuffs, narrow river-stone grey waist sash, close river-stone grey trousers, white ankle wraps, flat black cloth shoes",
+  "palette": [
+   [
+    "bamboo",
+    "#8bab4d"
+   ],
+   [
+    "cuff white",
+    "#f5f3ea"
+   ],
+   [
+    "river stone",
+    "#6f7f86"
+   ]
+  ],
+  "kit": "a slender two-handed sword with a gently curved willow-leaf blade, a small round guard and a long grey-corded grip",
+  "variant": "willow-leaf greatsword",
+  "work": "lore: copies and restores old sword manuals as a scribe in the library"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-4",
+  "name": "Dragonkin flame-blade longsword novice",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A hard-working dragonkin who trains daily with a flame-bladed longsword and bows after every mistake.",
+  "personality": "hard-working, sincere, polite, determined",
+  "expression": "determined, brows drawn, mouth set firm",
+  "face": "a strong, open, adult dragon face with glossy coral scales and a cream lower jaw, a broad short snout, a square jaw, small cheek fins, short upright cream horns, no head hair: smooth scales over his crown, bright determined brown eyes",
+  "body": "bara",
+  "bodyText": "huge, heavily muscled anthro dragon build, glossy coral scales all over, a massive cream scaled chest, sculpted cream abs, thick arms and thighs, a sturdy coral tail",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wound cloth training wraps",
+  "clothes": "wide training-coral cloth bands wound tightly round the torso from chest to hips and down over both thighs, opaque deep-aqua knee-length hose beneath them, broad white cloth belt tied flat at the waist, deep-aqua wrist wraps, bare shoulders, arms, calves and clawed feet",
+  "palette": [
+   [
+    "training coral",
+    "#f0705e"
+   ],
+   [
+    "belt white",
+    "#f8f5ee"
+   ],
+   [
+    "deep aqua",
+    "#1a7f8c"
+   ]
+  ],
+  "kit": "a two-handed longsword with a wavy flame-shaped blade, a plain steel crossguard and a deep-aqua cloth-wrapped grip",
+  "variant": "flame-bladed longsword",
+  "work": "tailoring: washes, presses and mends the company's clothes in the laundry"
+ }
+]

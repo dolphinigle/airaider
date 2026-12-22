@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-1",
+  "name": "Orc street tumbler thrall",
+  "archetypeFamily": "genki",
+  "twist": "A bright, tireless orc street tumbler who flips and cartwheels for every crowd with a huge grin.",
+  "personality": "cheerful, energetic, brave, friendly, resilient",
+  "expression": "a huge open grin with both small tusks showing and bright, crinkled eyes",
+  "face": "a lively adult orc face with sage-green skin, a broad oval face with firm high cheekbones and a strong rounded chin, a short straight nose dusted with darker green freckles, a wide grinning mouth with two small neat white lower tusks, bright amber eyes under thick copper brows, long pointed ears with a single small brass stud each, and copper-orange hair pulled into a high, springy ponytail wound with a faded teal headband, short curls loose at the brow",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, firm tumbler's shoulders and strong springy thighs, sage-green skin",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "a one-shouldered crop top with short trunks",
+  "clothes": "a faded one-shouldered tumbler's crop top patched in harlequin-red and washed-saffron diamonds, ending under the bust in a frayed row of diamond points, snug short saffron trunks with red diamond patches at the hips and a darned seam, saffron cloth wraps round the wrists and ankles, bare feet; one shoulder, midriff, arms and legs bare",
+  "palette": [
+   [
+    "faded harlequin red",
+    "#a95a4c"
+   ],
+   [
+    "washed saffron",
+    "#c4a258"
+   ],
+   [
+    "patched teal",
+    "#4f7d7b"
+   ]
+  ],
+  "kit": "a painted wooden tumbling hoop with chipped red and saffron stripes",
+  "variant": "tumbling hoop",
+  "work": "Artistry: tumbling and hoop acrobatics for the camp's crowds",
+  "disposition": "Cheerful survivor",
+  "before": "A travelling fair's street tumbler and hoop acrobat",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin hemp cord is tied round her left ankle in a tight knot.",
+  "jobPiece": "a painted wooden tumbling hoop",
+  "keepsake": "a faded teal headband from her fair troupe, wound round the base of her ponytail"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-2",
+  "name": "Orc tavern lutenist thrall",
+  "archetypeFamily": "brat",
+  "twist": "A smug orc tavern lutenist who sings sweetly, teases her listeners and expects every coin.",
+  "personality": "smug, charming, sharp-tongued, vain, playful",
+  "expression": "a smug, heavy-lidded smile with one brow arched in a tease",
+  "face": "a sultry adult orc face with jade-green skin, a softly rounded jaw and full cheeks, a short slightly hooked nose, full lips with a deep cupid's bow, two short polished white tusks, heavy-lidded hazel-gold eyes with long dark lashes under arched, expressive brows, long pointed ears, and dark chocolate hair in long loose waves falling past the shoulders from a deep side part, one heavy wave over a cheek",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, soft rounded arms and bare shoulders, jade-green skin",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a frayed, faded mulberry velvet doublet with its sleeves torn away, laced loosely down the front with fraying brass-coloured cord over a worn, low-cut undyed linen chemise that shows her cleavage, a ragged mid-calf skirt of undyed linen torn at one side to mid-thigh and patched with a mulberry scrap, bare feet; shoulders, arms and collarbones bare",
+  "palette": [
+   [
+    "faded mulberry",
+    "#7d4a5e"
+   ],
+   [
+    "chemise linen",
+    "#d8ccb2"
+   ],
+   [
+    "tarnished brass",
+    "#a3864a"
+   ]
+  ],
+  "kit": "a battered pear-shaped lute with a cracked soundboard and mismatched pegs",
+  "variant": "battered lute",
+  "work": "Artistry: singing and playing the lute for the camp's mess hall",
+  "disposition": "Charmer",
+  "before": "A tavern lutenist who sang for coin",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "A riveted dark iron collar sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a battered lute",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-3",
+  "name": "Orc throat-singer thrall",
+  "archetypeFamily": "mysterious",
+  "twist": "An unreadable orc throat singer who holds the room still and explains none of her songs.",
+  "personality": "reserved, composed, secretive, cold",
+  "expression": "a level, unblinking look that gives nothing away",
+  "face": "a striking long adult orc face with blue-tinged grey-green skin, hollow cheeks, a narrow high-bridged nose and thin dark lips over two slim, sharp, upright tusks; long backswept ears; straight low brows over narrow pale yellow eyes; midnight-blue hair hanging curtain-straight to the hips from an exact centre parting",
+  "body": "slender",
+  "bodyText": "tall and willowy, with long legs, a narrow waist and light muscle, cool grey-green skin with a blue tinge, a long neck and bare sinewy arms",
+  "mark": "",
+  "heightCm": 187,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "overlapping midnight-dark felt strips wound snugly from high on the throat down over the torso to the hips, arms and shoulders bare, the rough edges held with dull copper-coloured stitching, a narrow ankle-length skirt of grey felt with one side split to the knee, bare feet",
+  "palette": [
+   [
+    "midnight",
+    "#353b52"
+   ],
+   [
+    "felt grey",
+    "#7b7a7d"
+   ],
+   [
+    "dull copper",
+    "#96633f"
+   ]
+  ],
+  "kit": "a wide, flat frame drum of pale hide on a dark wooden hoop, with a small felt-headed beater",
+  "variant": "flat frame drum",
+  "work": "Artistry: performs throat songs to a slow drum for the hall",
+  "disposition": "Cold",
+  "before": "A throat singer at mountain funeral rites",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A plain rough iron cuff round each ankle, the two unjoined, with no chain.",
+  "jobPiece": "a flat frame drum",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-4",
+  "name": "Orc glass-chime player thrall",
+  "archetypeFamily": "dandere",
+  "twist": "A quiet orc glass-chime player who hides behind her music and blushes at applause.",
+  "personality": "shy, gentle, attentive, modest",
+  "expression": "a small bashful smile, cheeks pink, glancing sideways",
+  "face": "a pretty heart-shaped adult orc face with light celadon skin, a slim upturned nose, defined cheekbones with a pink blush and soft lips over two small pearly tusks; slender pointed ears; thin, worried brows and shy, long-lashed brown eyes; peach-pink hair in a soft rounded bob, its long fringe falling over one eye",
+  "body": "slender",
+  "bodyText": "a grown woman's slim figure with long legs, a narrow waist and gently rounded hips, light celadon skin, graceful arms and fine, careful hands",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose mid-calf shift of thin, worn pale mint cotton over an opaque pearl underlayer, the skirt in overlapping layers with petal-cut hems, long sleeves flaring wide at the wrists, a high neck tied with a limp dusty-pink bow, small pink patches along the side, flat cloth slippers",
+  "palette": [
+   [
+    "pale mint",
+    "#a9bda8"
+   ],
+   [
+    "pearl",
+    "#d9d3c6"
+   ],
+   [
+    "dusty pink",
+    "#bf9499"
+   ]
+  ],
+  "kit": "a small hand-held wooden rack hung with clear glass chimes, and a slim wooden striker",
+  "variant": "glass chimes",
+  "work": "Artistry: plays quiet chime music at meals and gatherings",
+  "disposition": "Shy",
+  "before": "A chime player in a quiet tea garden",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a rack of small glass chimes",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-5",
+  "name": "Orc fan-dance princess thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A dignified orc princess of the court fan dance who performs flawlessly and lowers her eyes to nobody.",
+  "personality": "dignified, proud, disciplined, gracious",
+  "expression": "a cool, regal gaze with the faintest smile",
+  "face": "a noble adult orc face with creamy green skin, sculpted cheekbones, a fine aquiline nose, a firm chin and dark rose lips over two small polished tusks, each with a thin silver cap; long pointed ears; slim arched brows over steady almond-shaped amethyst eyes; black hair dressed high in ornate twisted loops, with two long straight locks framing the face",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a trim dancer's waist and round hips, smooth creamy green skin, straight shoulders and toned legs",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "court dress with waist cutouts",
+  "clothes": "a faded amethyst brocade court dress with a structured straight-cut bodice and bare shoulders, curved cutouts baring both sides of the waist, tarnished silver embroidery along the edges, a pale jade silk sash, and a long skirt split to mid-thigh at one side, trailing into a torn, frayed train",
+  "palette": [
+   [
+    "faded amethyst",
+    "#7c5f92"
+   ],
+   [
+    "tarnished silver",
+    "#a7a39b"
+   ],
+   [
+    "pale jade",
+    "#9db59f"
+   ]
+  ],
+  "kit": "a large folding fan of pale jade silk painted with purple flowers",
+  "variant": "painted folding fan",
+  "work": "Artistry: performs court fan dances for the household's guests",
+  "disposition": "Captured noble",
+  "before": "A princess who led her court's fan dancers",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A matching iron manacle on each wrist, the two joined by a long fine chain, and a thin riveted iron collar round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a painted folding fan",
+  "keepsake": "a carved pale jade comb from her royal court"
+ }
+]

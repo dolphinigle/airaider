@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-1",
+  "name": "Indian palace-guard shieldmaiden",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A dependable Indian palace guard who polishes her round shield and never misses a watch.",
+  "personality": "diligent, dutiful, steady, warm, proud of her post",
+  "expression": "focused, earnest half-smile",
+  "face": "an Indian face, warm tanned skin, large dark almond eyes under strong arched brows, a straight nose, full lips; long thick black hair in a single braid to the waist bound with a saffron cord",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; warm tanned forearms and throat",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "armored",
+  "clothingSubtype": "Norse mail byrnie",
+  "clothes": "a knee-length short-sleeved steel ring mail byrnie over a maroon wool tunic, belted with a wide saffron-woven tablet belt, a rounded steel shoulder piece on the shield side, maroon wool leg wraps with steel shin plates, a short maroon cloak pinned at one shoulder with a brass brooch",
+  "palette": [
+   [
+    "steel",
+    "#8a9098"
+   ],
+   [
+    "saffron",
+    "#e8a02a"
+   ],
+   [
+    "maroon",
+    "#6d1f2a"
+   ]
+  ],
+  "kit": "a curved talwar sword and a polished round steel dhal shield with four brass bosses",
+  "variant": "talwar and dhal",
+  "work": "intimidation: thrall master, keeping the thralls' quarters in strict order",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-2",
+  "name": "Mediterranean shield-sister",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm, teasing Mediterranean shield-sister who guards the whole line with a boarding axe and oval shield.",
+  "personality": "warm, teasing, protective, confident, steady",
+  "expression": "a knowing half-smile, one brow raised",
+  "face": "a Mediterranean face, light olive skin, a strong straight nose with a slight bump at the bridge, heavy-lidded hazel-green eyes under thick dark lashes, full arched brows, a wide amused mouth with full lips, a defined jaw, thick dark-brown curls pulled into a high ponytail bound with copper rings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; light olive shoulders, arms, midriff and thighs with firm sword-arm muscle",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "strap harness over a breast band",
+  "clothes": "fitted aegean-blue linen breast band laced firmly at the back, a pomegranate leather strap harness crossing over it and around the ribs, studded with bright brass, bare midriff and shoulders, short pleated pomegranate leather war skirt over fitted aegean-blue linen shorts, brass-studded leather bracer on the axe arm, pomegranate leather greaves, laced sandals",
+  "palette": [
+   [
+    "pomegranate",
+    "#8e1f2c"
+   ],
+   [
+    "bright brass",
+    "#d9b23c"
+   ],
+   [
+    "aegean blue",
+    "#3f8fc8"
+   ]
+  ],
+  "kit": "a bearded boarding axe with a brass-bound haft and a wooden oval shield painted aegean blue with a pomegranate wave and a brass rim",
+  "variant": "bearded axe and oval shield",
+  "work": "Intimidation: trains new recruits in the Training Pit",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-3",
+  "name": "Desert caravan shieldmaiden",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A capable Desert caravan guard who stumbles over her own feet but never lets a blow past her shield.",
+  "personality": "clumsy, anxious, earnest, kind, steady when it counts",
+  "expression": "a nervous little smile, brows lifted in worry",
+  "face": "a Desert face, sun-tanned skin, a slender aquiline nose, long dark lashes, soft brows that knot with worry, a small mole under one eye, soft brown eyes, long brown hair in a loose side braid with strands escaping around her face",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; tanned forearms and throat",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "armored",
+  "clothingSubtype": "scale coat over loose trousers",
+  "clothes": "knee-length short-sleeved scale coat of enamelled ink-black scales edged in saffron gold, split front and back for riding, cinched at the waist with a saffron sash, loose coral-pink cotton trousers tucked into soft black leather boots, black leather bracers",
+  "palette": [
+   [
+    "saffron gold",
+    "#e4a72a"
+   ],
+   [
+    "ink black",
+    "#1d1d24"
+   ],
+   [
+    "coral pink",
+    "#f08a8a"
+   ]
+  ],
+  "kit": "a curved shamshir sword and a round steel shield with a short central spike",
+  "variant": "shamshir and spiked round shield",
+  "work": "Animal Handling: feeds and grooms the camp's camels and mules",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-4",
+  "name": "Island marine",
+  "archetypeFamily": "genki",
+  "twist": "A bright, tireless Island marine who charges ahead with cutlass and buckler and cheers her whole line on.",
+  "personality": "loud, cheerful, tireless, bold, warm",
+  "expression": "a big laughing grin, eyes wide and bright",
+  "face": "a Polynesian islander face, deep warm brown skin, high wide cheekbones, a strong wide nose, deep dimples, thick straight black brows, bright dark eyes, thick black curls gathered in a high puff under a small black tricorne",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs; warm brown bare forearms and calves",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "military",
+  "clothingSubtype": "naval marine jacket",
+  "clothes": "short fitted lobster-red wool marine jacket with brass buttons, buttoned at the ribs and open at the collar over a sail-white linen shirt laced at the neck, sleeves pushed to the elbow, crossed sail-white leather belts, sea-glass canvas breeches rolled below the knee, bare calves, buckled black shoes",
+  "palette": [
+   [
+    "lobster red",
+    "#cf3b2c"
+   ],
+   [
+    "sail white",
+    "#f5f3ec"
+   ],
+   [
+    "sea glass",
+    "#8ccfc0"
+   ]
+  ],
+  "kit": "a brass-hilted cutlass and a round iron buckler",
+  "variant": "cutlass and buckler",
+  "work": "Crafting: splices rope and mends the camp's cordage",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "western"
+ }
+]

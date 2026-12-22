@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-1",
+  "name": "Orc fire-ribbon show archer",
+  "archetypeFamily": "showman",
+  "twist": "A dashing orc archer who shoots fire-ribboned arrows and blows kisses to the crowd.",
+  "personality": "flamboyant, confident, charming, generous",
+  "expression": "a dazzling smile, one brow raised",
+  "face": "smooth jade-green skin, long violet hair swept over one side into a high ponytail, bright pink eyes with dark lashes, high cheekbones, a straight nose, clean-shaven chin, small polished tusks with gold caps, a gold hoop in one pointed ear",
+  "body": "hunk",
+  "bodyText": "tall muscular build, full chest, defined abs, trim waist, smooth jade-green skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, one-sleeved stage tunic",
+  "clothes": "a hip-length violet satin tunic with one full billowing sleeve, cut diagonally so the other shoulder, arm and half the chest are bare, flame-orange ribbon sash tied at the side, fitted white trousers, soft white ankle boots with orange lacing",
+  "palette": [
+   [
+    "satin violet",
+    "#8a3fd1"
+   ],
+   [
+    "ribbon flame",
+    "#ff8a3c"
+   ],
+   [
+    "stage white",
+    "#fbf9f5"
+   ]
+  ],
+  "kit": "a tall recurve bow painted violet and white, a white quiver of arrows tied with burning orange ribbons",
+  "variant": "painted recurve bow",
+  "work": "tailoring: cuts and sews satin shirts and festival clothes at the tailor's workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-2",
+  "name": "Orc master bowyer",
+  "archetypeFamily": "craftsman",
+  "twist": "A patient old orc bowyer who shoots only the yew bows he has carved himself.",
+  "personality": "patient, exacting, modest, kind",
+  "expression": "a calm, measuring look with a faint smile",
+  "face": "weathered dark sage-green skin, grey hair tied in a short ponytail, a long neat grey goatee, sharp brown eyes under thick grey brows, laugh lines, a broad strong nose, medium ivory tusks worn smooth",
+  "body": "mature",
+  "bodyText": "handsome older build, broad shoulders, solid chest, thick archer's forearms, dark sage-green skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the chest and arms",
+  "clothes": "a tight brown suede shirt closed with pale horn toggles and drawn close over the chest and upper arms, long yew-yellow leather bracers to the elbow, a plain brown belt with a small tool pouch, straight bottle-green wool trousers, sturdy brown ankle boots",
+  "palette": [
+   [
+    "suede brown",
+    "#8b5e3c"
+   ],
+   [
+    "yew yellow",
+    "#e0b565"
+   ],
+   [
+    "deep bottle",
+    "#21503f"
+   ]
+  ],
+  "kit": "a hand-carved yew longbow with horn tips, a plain leather quiver of grey-feathered arrows, a small drawknife at the belt",
+  "variant": "carved yew longbow",
+  "work": "crafting: splits, shaves and seasons wood for staves, tool handles and planks at the woodworking shop"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-3",
+  "name": "Orc rival heavy archer",
+  "archetypeFamily": "rival",
+  "twist": "A proud orc archer who counts every hit and must outshoot the man beside him.",
+  "personality": "proud, competitive, disciplined, fair",
+  "expression": "a challenging stare with a tight, confident smirk",
+  "face": "deep forest-green skin, black hair in a short undercut with one long narrow tail behind, burning blue eyes under straight heavy brows, a square clean-shaven jaw, a strong blunt nose, large upright tusks",
+  "body": "bara",
+  "bodyText": "massive build, huge shoulders and arms, thick chest, sculpted abs, forest-green skin",
+  "mark": "",
+  "heightCm": 195,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "hide corset over a fitted knit shirt",
+  "clothes": "a skin-close cream knitted wool shirt with long sleeves and a high rolled neck, a stiff cobalt hide archer's corset cinched over it from the ribs to the hips with red cross-lacing up the front, a red leather bracer on the left forearm, red leather finger tabs, close cobalt hide breeches, a broad cream belt, knee-high cobalt boots",
+  "palette": [
+   [
+    "split cobalt",
+    "#2146c7"
+   ],
+   [
+    "split cream",
+    "#f2e7cd"
+   ],
+   [
+    "tab red",
+    "#d93a2b"
+   ]
+  ],
+  "kit": "a heavy steel-backed bow with a red leather grip, a cobalt hip quiver of thick red-feathered arrows",
+  "variant": "steel-backed bow",
+  "work": "survival: hunts deer and boar for the camp's meat and hides"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-4",
+  "name": "Orc outlaw archer",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sour orc outlaw who calls everyone a fool and shoots the tax collectors' locks open.",
+  "personality": "sour, suspicious, sharp-tongued, secretly generous",
+  "expression": "a crooked sneer, eyes narrowed",
+  "face": "grey-green skin, stringy black chin-length hair falling beside the cheeks, suspicious yellow eyes with shadows beneath them, a long hooked nose, lean cheeks, rough black stubble, short uneven tusks, a small nick in one pointed ear",
+  "body": "hunk",
+  "bodyText": "rangy muscular build, wide shoulders, firm chest, hard flat stomach, grey-green skin",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "ragged hooded cloak",
+  "clothes": "a long dull-violet wool cloak with a deep hood, torn uneven hem and rust-orange lining, a loose faded violet shirt laced to the throat, a rust-orange cloth belt, loose moss-green wool trousers tucked into scuffed dark boots, fingerless leather gloves",
+  "palette": [
+   [
+    "ragged violet",
+    "#5c4a66"
+   ],
+   [
+    "moss",
+    "#8a9a4a"
+   ],
+   [
+    "rust lining",
+    "#d06a2a"
+   ]
+  ],
+  "kit": "a black short bow bound with rust-orange cord, a flat back quiver of black arrows with heavy chisel heads",
+  "variant": "black short bow",
+  "work": "roguery: the Salon's sharp-tongued courtier, whose dry wit entertains guests tired of flattery"
+ }
+]

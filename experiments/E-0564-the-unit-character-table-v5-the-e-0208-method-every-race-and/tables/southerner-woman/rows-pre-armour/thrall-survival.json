@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-1",
+  "name": "Desert gazelle-tracker thrall",
+  "archetypeFamily": "gruff grump",
+  "twist": "A grumbling Desert gazelle tracker who complains about every trail and never loses one.",
+  "personality": "grumbling, sharp-eyed, stubborn, quietly reliable",
+  "expression": "a deep scowl with narrowed eyes",
+  "face": "a Desert face, warm brown skin, a high-bridged nose, strong dark brows and a firm jaw; a thick black side braid with loose wisps at the temples; scowling dark brown eyes",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders and strong thighs, warm brown arms and lean bare shoulders",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "",
+  "clothingSubtype": "rags, fitted: wrap bodice and bound leggings",
+  "clothes": "a sand-coloured linen wrap bodice wound snug round the bust and ribs, shoulders bare, dull brown cloth leggings bound tight with strips from ankle to knee, a faded teal rag tied at the hip",
+  "palette": [
+   [
+    "sand",
+    "#c9ae82"
+   ],
+   [
+    "dull brown",
+    "#6c5139"
+   ],
+   [
+    "faded teal",
+    "#5a8582"
+   ]
+  ],
+  "kit": "a hunting snare of looped cord and a bent sapling trigger",
+  "variant": "cord snare",
+  "work": "Survival: setting snares and tracking game for the camp's meat",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Resentful",
+  "before": "A desert gazelle tracker for caravan hunting parties",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "Her wrists are roped together with rough cord, a short slack length between them, the coils biting into her toned forearms.",
+  "jobPiece": "a hunting snare",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-2",
+  "name": "Island cliff egg-gatherer thrall",
+  "archetypeFamily": "genki",
+  "twist": "A bright Island cliff egg-gatherer who climbs the sea crags and cheers up every weary captive.",
+  "personality": "sunny, tireless, warm, encouraging, loud",
+  "expression": "a wide sunny grin, bright eyes crinkled with laughter",
+  "face": "a Polynesian islander face with sun-tanned golden-brown skin, a broad soft nose and high round cheekbones; thick sun-streaked dark brown waves piled into a high messy bun with loose strands at the nape; warm hazel-brown eyes under soft straight brows; full lips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, sun-tanned golden-brown shoulders, midriff and legs",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "two-piece: bark-cloth tube top with a short wrap kilt",
+  "clothes": "a faded mango bark-cloth tube top patched at one side and fitted snug round the bust, bare shoulders and midriff, a short frayed weathered reef-green wrap kilt knotted at one hip over plain fitted shorts, a twisted twine belt, bare feet",
+  "palette": [
+   [
+    "faded mango",
+    "#d9984a"
+   ],
+   [
+    "weathered reef green",
+    "#3f6f6a"
+   ],
+   [
+    "scarlet feather",
+    "#c23a32"
+   ]
+  ],
+  "kit": "a woven palm-leaf egg basket",
+  "variant": "egg basket",
+  "work": "Survival: gathering wild seabird eggs and shore herbs for the larder",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Cheerful survivor",
+  "before": "Gathered seabird eggs from the sea cliffs of her island",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a woven palm-leaf egg basket",
+  "keepsake": "a scarlet tropicbird feather tucked in her hair"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-3",
+  "name": "Tribal chief's-daughter honey-gatherer thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A proud Tribal chief's daughter who gathers wild honey as though it were beneath her.",
+  "personality": "proud, haughty, graceful, dignified",
+  "expression": "chin raised, a cool disdainful look",
+  "face": "a Tribal face, deep brown skin, high wide cheekbones, full lips and a long elegant neck; long beaded braids piled in a high crown; haughty dark eyes under sleek brows",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, deep brown shoulders and arms",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "gown with bare shoulders and a split skirt",
+  "clothes": "a faded hide gown worked with rows of gold beads, a structured bodice cut straight across to bare both shoulders, a long skirt split to mid-thigh on one side, honey-coloured bead fringe at the hem",
+  "palette": [
+   [
+    "faded hide",
+    "#93724f"
+   ],
+   [
+    "bead gold",
+    "#c3a153"
+   ],
+   [
+    "honey",
+    "#c98b37"
+   ]
+  ],
+  "kit": "a round honey gourd stoppered with wax",
+  "variant": "honey gourd",
+  "work": "Survival: gathering wild honey and comb from the hives in the woods",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Captured noble",
+  "before": "A chief's daughter who ruled the village feasts",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "Her wrists are locked side by side in a rough wooden wrist stock, and a broad flat iron collar circles her long neck.",
+  "jobPiece": "a honey gourd",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-4",
+  "name": "Indian army-scout thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grave Indian former army scout who still sets fine snares but rarely lifts her eyes.",
+  "personality": "grave, quiet, watchful, weary, skilled",
+  "expression": "tired downcast eyes, a still closed mouth",
+  "face": "an Indian face with warm brown skin, high sharp cheekbones, deep-set tired dark eyes under straight dark brows, a long straight nose and full lips held still; long black hair in a single heavy braid down her back, the left side of her head shaved short",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, warm brown shoulders and bare brown arms",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a frayed dun cotton sleeveless kurta to mid-thigh, torn open to the breastbone over a snug wrapped dull olive cotton breast band, its side slits ragged, loose dull olive cloth leggings wrapped and tied at the calves, bare brown arms, bare feet",
+  "palette": [
+   [
+    "dun",
+    "#9c8a6a"
+   ],
+   [
+    "dull olive",
+    "#646c4e"
+   ],
+   [
+    "faded scarlet",
+    "#9a3f38"
+   ]
+  ],
+  "kit": "a string of game birds and a looped snare of fine cord",
+  "variant": "snare and game birds",
+  "work": "Survival: setting snares and bringing in game birds for the camp kitchen",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Broken will",
+  "before": "Scouted the hill passes for a royal army",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A plain rough hide cord tied round one wrist.",
+  "jobPiece": "a string of game birds",
+  "keepsake": "a frayed faded scarlet scout's armband tied round her upper arm"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-5",
+  "name": "Mediterranean sponge-diver thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A hard-headed Mediterranean sponge diver who dives deepest and wastes no words.",
+  "personality": "hard-headed, blunt, efficient, unsentimental",
+  "expression": "a flat, level stare",
+  "face": "a Mediterranean face, light olive skin, a straight Roman nose, a strong jaw and dark arched brows; black hair slicked back into a tight long braid from the crown; cool grey eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, light olive skin on her neck and hands",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight fisher's jersey and close trousers",
+  "clothes": "a snug faded sea-blue knitted fisher's jersey with a high collar, darned at the elbows and fitted close through the body, close slate wool trousers tucked into wrapped ankle cloths",
+  "palette": [
+   [
+    "faded sea blue",
+    "#4f6f8c"
+   ],
+   [
+    "sponge",
+    "#c7a86b"
+   ],
+   [
+    "slate",
+    "#5b616a"
+   ]
+  ],
+  "kit": "a knotted net bag full of sponges and a diver's stone weight",
+  "variant": "sponge net bag",
+  "work": "Survival: diving for sponges and shellfish off the shore",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Cold",
+  "before": "A sponge diver who outdove every man in harbour",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a net bag of sponges",
+  "keepsake": ""
+ }
+]

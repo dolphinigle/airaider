@@ -44,5 +44,11 @@ def page(T, title, folders, lede):  # one table: figures, before and after, pict
             'wolf': [[f'Mercs, clothing ({nm})', m], [f'Thralls, clothing ({nt})', t], ['Mercs, kinds of armour', kinds('merc')], ['Thralls, kinds of armour', kinds('thrall')]]}
 data = {'mix': [['Men, mercs', mix('men', 0)], ['Women, mercs', mix('women', 0)], ['Men, thralls', mix('men', 1)], ['Women, thralls', mix('women', 1)]],
         'tabs': [page('elf-woman', 'Elf women', ['armour5'], 'Everyone else is untouched.'), page('wolfkin-man', 'Wolfkin men', ['brec', 'armour-bara2', 'armour4'], 'One dual-wielder also had his wraps recoloured. Everyone else is untouched.')]}
+os.makedirs(out + '/data', exist_ok=True); NM = {'northerner': 'Northern', 'westerner': 'Western', 'easterner': 'Eastern', 'southerner': 'Southern', 'orc': 'Orc', 'elf': 'Elf', 'catkin': 'Catkin', 'wolfkin': 'Wolfkin', 'dragonkin': 'Dragonkin'}; data['all'] = []
+for g in ('man', 'woman'):  # every table: a line each, its outfits in data/TABLE.json
+    for r in NM:
+        t = f'{r}-{g}'; d = page(t, f'{NM[r]} {"men" if g == "man" else "women"}', [], ''); json.dump({'wolf': d['wolf'], 'chg': d['chg']}, open(f'{out}/data/{t}.json', 'w'), ensure_ascii=False)
+        m, h = d['wolf'][0][1], d['wolf'][1][1]; nm = int(re.search(r'\d+', d['wolf'][0][0]).group()); data['all'].append([t, d['title'], m[0][1], m[0][2], m[1][2], m[2][2], round(100 * m[0][2] / nm), h[0][1], h[0][2], len(d['chg'])])
+for g in ('man', 'woman'): L = [x for x in data['all'] if x[0].endswith('-' + g)]; print(g, 'mercs', sum(x[2] for x in L), '->', sum(x[3] for x in L), '| thralls', sum(x[7] for x in L), '->', sum(x[8] for x in L), '| outfits', sum(x[9] for x in L))
 open(out + '/index.html', 'w').write(open(H + '/armour-template.html').read().replace('__DATA__', json.dumps(data, ensure_ascii=False).replace('</', '<\\/')))
-for t in data['tabs']: print(t['title'], t['lede'], json.dumps(t['figs'], ensure_ascii=False), json.dumps(t['wolf'][2:], ensure_ascii=False))
+for t in []: print(t['title'], t['lede'], json.dumps(t['figs'], ensure_ascii=False), json.dumps(t['wolf'][2:], ensure_ascii=False))

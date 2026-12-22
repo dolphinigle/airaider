@@ -1,0 +1,202 @@
+[
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-1",
+  "name": "Korean porridge cook",
+  "archetypeFamily": "nice guy",
+  "twist": "A friendly Korean who cooks rice porridge for the early watch and knows everyone by name.",
+  "personality": "friendly, attentive, dependable, easy-going",
+  "expression": "a warm, open smile",
+  "face": "a Korean face with fair skin, smooth high cheekbones, a straight nose and a clean strong jaw; friendly brown single-lidded eyes under soft straight brows; neat black side-parted hair, short at the sides",
+  "body": "hunk",
+  "bodyText": "tall, well-built body with a full chest, broad shoulders, firm arms and a trim waist, fair skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted crossover cook's jacket",
+  "clothes": "a fitted apricot cook's jacket crossed over the chest and snug across the shoulders, sleeves folded to the elbow, a cornflower-blue cloth tie knotted round the waist, neat close-cut spruce-teal trousers and soft black cloth shoes; the forearms and collarbones show",
+  "palette": [
+   [
+    "apricot",
+    "#f7b97c"
+   ],
+   [
+    "spruce teal",
+    "#1d6b6b"
+   ],
+   [
+    "cornflower",
+    "#7f9fe8"
+   ]
+  ],
+  "kit": "a round iron rice pot with a wooden lid and a long wooden ladle",
+  "variant": "porridge pot and ladle",
+  "work": "Cooking: cooks the morning rice porridge in the kitchen and serves it in the mess hall",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-2",
+  "name": "Japanese dumpling fry cook",
+  "archetypeFamily": "scary softie",
+  "twist": "A fierce-looking Japanese who fries dumplings in grim silence and saves the crispest for shy recruits.",
+  "personality": "gruff, silent, kind-hearted, protective",
+  "expression": "a hard scowl with gentle eyes",
+  "face": "a Japanese face with light tan skin, a heavy square jaw, a broad straight nose and thick dark brows; sharp grey narrow eyes; a smooth old burn scar over the left cheek; steel-blue undercut, the longer top combed back",
+  "body": "bara",
+  "bodyText": "massive, powerful body with a huge chest, sculpted abs, thick neck and heavy arms, light tan skin",
+  "mark": "face scar: a smooth old burn over the left cheek",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "strained shirt and buttoned waistcoat",
+  "clothes": "a tight iron-grey linen shirt straining over the chest and arms, sleeves rolled above thick light tan forearms, a close tomato-red waistcoat with brass buttons, a short butter-yellow half-apron, fitted dark grey trousers and heavy black boots",
+  "palette": [
+   [
+    "iron grey",
+    "#5a5f69"
+   ],
+   [
+    "tomato",
+    "#d5412f"
+   ],
+   [
+    "butter",
+    "#f3dc95"
+   ]
+  ],
+  "kit": "a wide flat iron dumpling pan with a lid and a pair of long iron tongs",
+  "variant": "flat pan and tongs",
+  "work": "Cooking: fries dumplings in the kitchen for the mess hall's supper",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-3",
+  "name": "Chinese banquet carver",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "An exacting Chinese banquet cook who carves every vegetable himself and allows no uneven slice.",
+  "personality": "exacting, disciplined, proud, cool-headed",
+  "expression": "a cool, appraising look, lips pressed thin",
+  "face": "a Chinese face with fair skin, a long refined oval shape, a high-bridged slim nose and sharp cheekbones; cool black almond eyes under thin arched brows; black hair drawn into a sleek low bun beneath a folded cap",
+  "body": "slender",
+  "bodyText": "tall, slender body with straight shoulders, a narrow waist, light muscle and long elegant hands, fair skin",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "long kitchen robe",
+  "clothes": "a long, loose lilac kitchen robe with a crossed aubergine collar, wide sleeves tied back with spring-onion-green cords to bare the slim forearms, a flat green cloth belt, a folded aubergine cloth cap, straight aubergine trousers and black cloth shoes",
+  "palette": [
+   [
+    "lilac",
+    "#c3a8e0"
+   ],
+   [
+    "spring-onion green",
+    "#4f9a3c"
+   ],
+   [
+    "aubergine",
+    "#3c1f48"
+   ]
+  ],
+  "kit": "a thin, finely polished carving cleaver and a small round chopping block",
+  "variant": "thin carving cleaver",
+  "work": "Cooking: carves and prepares the vegetables for banquet dishes in the kitchen",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-4",
+  "name": "Chinese spiced-skewer seller",
+  "archetypeFamily": "sly rogue",
+  "twist": "A sly Chinese street cook who sells spiced skewers and charms the price up every time.",
+  "personality": "sly, charming, quick-witted, shameless",
+  "expression": "a lazy, knowing half-smile",
+  "face": "a Chinese face with light tan skin, a narrow chin, a neat straight nose and a wide expressive mouth; amused amber upturned eyes with one raised brow; dark red-brown hair half tied at the back, a loose fringe falling beside the eyes",
+  "body": "lean",
+  "bodyText": "lean, wiry body with a defined chest, a flat hard stomach, narrow hips and corded forearms, light tan skin",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-sleeved diagonal wrap top",
+  "clothes": "a hot-saffron wrap top cut on a steep diagonal, with one long loose sleeve and a broad beetroot-red border running from the covered shoulder to the opposite hip, the other shoulder, arm, half the chest and one side of the waist bare, loose pistachio-green trousers gathered at the ankles and flat hide sandals",
+  "palette": [
+   [
+    "hot saffron",
+    "#f5a81e"
+   ],
+   [
+    "beetroot",
+    "#8e1f5a"
+   ],
+   [
+    "pistachio",
+    "#b6d68a"
+   ]
+  ],
+  "kit": "a small iron charcoal grill, a bundle of meat skewers and a belt of cloth spice pouches",
+  "variant": "charcoal grill and skewers",
+  "work": "Cooking: grills and spices skewers for the mess hall's evening meal",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-5",
+  "name": "Japanese noodle master",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned Japanese noodle master who scolds his apprentices loudly and praises them quietly.",
+  "personality": "seasoned, loud, demanding, secretly proud",
+  "expression": "a stern frown with a hint of a smile",
+  "face": "a mature Japanese face with light tan skin, a broad forehead, a strong blunt nose, deep smile lines and a firm wide jaw; keen dark brown eyes under heavy grey brows; silver cropped hair and a trimmed grey moustache",
+  "body": "mature",
+  "bodyText": "solid, handsome older body with a broad firm chest, thick working arms and a sturdy waist, light tan skin",
+  "mark": "",
+  "heightCm": 170,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shouldered work jacket",
+  "clothes": "a smoked-violet cotton work jacket slipped off one shoulder to bare half the chest and one thick arm, a noodle-gold cloth belly band wound round the waist, loose dark violet trousers tied below the knee with scallion-green cords, a twisted green headband and straw sandals",
+  "palette": [
+   [
+    "smoked violet",
+    "#6f5591"
+   ],
+   [
+    "noodle gold",
+    "#edc66a"
+   ],
+   [
+    "scallion green",
+    "#6fae52"
+   ]
+  ],
+  "kit": "a long wooden rolling pin and a broad, straight-edged noodle knife",
+  "variant": "rolling pin, noodle knife",
+  "work": "Cooking: rolls and cuts fresh noodles in the kitchen and trains its apprentices",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern"
+ }
+]

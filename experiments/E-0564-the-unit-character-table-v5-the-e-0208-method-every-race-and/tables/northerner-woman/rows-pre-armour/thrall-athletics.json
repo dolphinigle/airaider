@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-1",
+  "name": "Nordic ship-hauler thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A calm Nordic ship hauler who steadies the whole rope crew with a teasing word.",
+  "personality": "calm, warm, teasing, dependable",
+  "expression": "a relaxed, knowing half-smile with warm eyes",
+  "face": "a Nordic face, a grown woman with fair skin and light freckles over the nose, broad high cheekbones, a straight nose and full soft lips; warm blue eyes under relaxed brows; pale wheat-blond hair in one heavy side braid to the waist",
+  "body": "voluptuous",
+  "bodyText": "tall, with a very full bust, wide hips, soft strong thighs and firm hauler's arms; fair, lightly freckled skin on the shoulders and chest",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "dress with a low neckline and a tucked-up side",
+  "clothes": "a worn-out faded sea-green wool strap overdress with a low square neck showing cleavage, over a sleeveless weathered-grey linen shift cut just as low, arms bare, the full skirt tucked up into a rope-tan woven belt on one side to bare one leg to mid-thigh, patched hem, scuffed grey ankle boots",
+  "palette": [
+   [
+    "faded sea green",
+    "#6E9488"
+   ],
+   [
+    "rope tan",
+    "#BFA57C"
+   ],
+   [
+    "weathered grey",
+    "#85888A"
+   ]
+  ],
+  "kit": "a thick coil of tan hauling rope",
+  "variant": "hauling rope",
+  "work": "Athletics: hauls logs and heavy loads by rope in the Work Yard",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Unruffled",
+  "before": "A ship hauler who led a rope crew",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a coil of hauling rope",
+  "keepsake": "a pair of dull bronze shoulder brooches fastening her overdress straps"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-2",
+  "name": "Slavic snow-shoveller thrall",
+  "archetypeFamily": "airhead",
+  "twist": "A sunny Slavic snow shoveller who smiles at every cold morning and everyone she meets.",
+  "personality": "sunny, friendly, carefree, hardy",
+  "expression": "a wide, open smile with bright eyes",
+  "face": "a Slavic face, a grown woman with milky fair skin, a flushed nose and cheeks, wide cheekbones, a softly rounded nose and a generous smiling mouth; round light blue eyes; platinum hair in fluffy shoulder-length waves with a loose side parting",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and firm legs; milky fair skin, pink at the shoulders and knees",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "",
+  "clothingSubtype": "chest wrap with a short wrap skirt",
+  "clothes": "a broad chest wrap torn from a faded sky-blue wool blanket, its frayed fringe hanging over a bare midriff, a short quilted wrap skirt of undyed wool with rust-coloured patches and a cord tie, bare arms and legs, thick undyed wool foot cloths bound to mid-calf with rust cord",
+  "palette": [
+   [
+    "faded sky",
+    "#9DB4C4"
+   ],
+   [
+    "undyed wool",
+    "#D8CDB8"
+   ],
+   [
+    "rust",
+    "#A5654A"
+   ]
+  ],
+  "kit": "a wide wooden snow shovel with a worn blade",
+  "variant": "wooden snow shovel",
+  "work": "Athletics: shovels snow and clears paths in the Work Yard",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Cheerful survivor",
+  "before": "A snow shoveller who cleared a mountain road",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "very light",
+  "restraint": "She wears one thin hide collar, its front smooth and plain all the way round, with no chain.",
+  "jobPiece": "a wide wooden snow shovel",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-3",
+  "name": "Nordic palace stove-tender thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A silent Nordic palace stove tender who stacks every log level and never needs telling twice.",
+  "personality": "silent, exact, composed, obedient",
+  "expression": "a cool, still face with an attentive gaze",
+  "face": "a Nordic face, a grown woman with porcelain-fair skin, high sharp cheekbones, a long straight nose and a small composed mouth; pale ice-blue eyes with light lashes; ice-blond hair in a centre parting, drawn into a sleek low knot",
+  "body": "slender",
+  "bodyText": "tall and willowy, with long legs, a narrow waist and light muscle in the arms; porcelain-fair skin on the neck and wrists",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "palace livery jacket with a close long skirt",
+  "clothes": "a worn-out faded charcoal livery jacket cut close to the waist, fastened by a straight row of tarnished brass hooks up to a short ash-white collar, a close ankle-length charcoal skirt with a small back vent and a singed hem, darned ash-white cloth gloves, plain dark ankle boots",
+  "palette": [
+   [
+    "faded charcoal",
+    "#55565C"
+   ],
+   [
+    "tarnished brass",
+    "#9C8350"
+   ],
+   [
+    "ash white",
+    "#D6D3CC"
+   ]
+  ],
+  "kit": "a neat armful of split logs",
+  "variant": "split firewood logs",
+  "work": "Athletics: carries and stacks split firewood in the Work Yard",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Perfectly trained",
+  "before": "A stove tender in a royal palace",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "She wears a plain rough iron cuff on each wrist over the glove ends, the two cuffs unchained.",
+  "jobPiece": "an armful of split logs",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-4",
+  "name": "Slavic pile-driver thrall",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A fiery Slavic pile driver who swings a great mallet and strikes at guards just as readily.",
+  "personality": "fiery, violent, fearless, proud",
+  "expression": "a blazing glare with bared teeth",
+  "face": "a Slavic face, a grown woman with ruddy fair skin, broad cheekbones, a strong jaw, a short straight nose and thick red brows; blazing green eyes; flame-red hair in wild short curls standing out around the face",
+  "body": "athletic",
+  "bodyText": "hard, toned muscle, with firm round shoulders, strong arms, a flat stomach and powerful thighs; ruddy fair skin with dense freckles on the shoulders",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "",
+  "clothingSubtype": "one-shouldered split gown",
+  "clothes": "a ragged dirty-ochre work gown held on one shoulder by a knot, the other shoulder, upper chest and both arms bare, roped high at the waist with mud-brown cord, the narrow skirt split to mid-thigh on both sides over dull-linen shorts, torn hem, mud-brown cloth wraps on the feet",
+  "palette": [
+   [
+    "dirty ochre",
+    "#A88443"
+   ],
+   [
+    "mud brown",
+    "#5B4636"
+   ],
+   [
+    "dull linen",
+    "#C4B698"
+   ]
+  ],
+  "kit": "a great long-handled wooden mallet with an iron-banded head",
+  "variant": "great wooden mallet",
+  "work": "Athletics: drives fence posts and timber piles in the Work Yard",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Violent",
+  "before": "A pile driver who built river bridges",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A broad flat iron collar is joined by a rough iron chain, taut down her chest, to an iron cuff on each wrist, and iron fetters with a short chain hold both ankles.",
+  "jobPiece": "a long-handled wooden mallet",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-5",
+  "name": "Nordic millstone-turner thrall",
+  "archetypeFamily": "tough survivor",
+  "twist": "A hardy Nordic millstone turner who outlived two famines and is glad of the heaviest work.",
+  "personality": "hardy, stubborn, tireless, content",
+  "expression": "a tough, satisfied grin with steady eyes",
+  "face": "a Nordic face, a grown woman with fair wind-tanned skin, a square jaw, a strong slightly wide nose, firm lips and straight dark-blond brows; steady steel-grey eyes; dark ash-blond hair in a tight single plait coiled at the back of the head",
+  "body": "curvy",
+  "bodyText": "a solid hourglass figure with a full bust, a clear waist, round hips, thick forearms and sturdy thighs; fair wind-tanned skin on the arms and neck",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "rope-bound jerkin with leggings",
+  "clothes": "a sleeveless flour-grey sackcloth jerkin, dusted white with flour and bound snugly by tan rope crossed over the front and round the waist, thick stitched pads on both shoulders, bare arms, close dull-blue wool leggings patched at the knees, flat hide shoes tied with cord",
+  "palette": [
+   [
+    "flour grey",
+    "#A9A69E"
+   ],
+   [
+    "dull blue",
+    "#5E6E80"
+   ],
+   [
+    "rope tan",
+    "#B89B6E"
+   ]
+  ],
+  "kit": "a full sack of grain tied with tan cord",
+  "variant": "grain sack",
+  "work": "Athletics: hauls grain sacks and other heavy loads in the Work Yard",
+  "heritage": "nordic",
+  "skin": "tanned",
+  "dress": "northern",
+  "disposition": "Masochistic",
+  "before": "A millstone turner who outlived two famines",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "She wears a riveted iron collar, its front smooth and plain all the way round, and a rough iron manacle on each wrist, the two joined by a short chain.",
+  "jobPiece": "a sack of grain",
+  "keepsake": ""
+ }
+]

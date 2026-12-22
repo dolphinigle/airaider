@@ -1,0 +1,203 @@
+[
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-1",
+  "name": "Indian court steward",
+  "archetypeFamily": "ambitious",
+  "twist": "An ambitious Indian steward who learns every officer's habits and means to outrank them all.",
+  "personality": "ambitious, observant, polished, patient, proud",
+  "expression": "a small confident smile, eyes quietly appraising",
+  "face": "an Indian face, fair warm-toned skin, black hair swept back short, a neat waxed moustache, keen dark brown eyes, a high-bridged nose, strong straight brows, a clean defined jaw",
+  "body": "hunk",
+  "bodyText": "broad-shouldered hunk build, firm defined muscle, fair warm-toned neck and hands",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted high-collared court officer's coat",
+  "clothes": "high-collared royal-sapphire court officer's coat fitted close over the chest and narrow at the waist, ivory buttons down the front, an ambitious-rose silk sash across the chest, narrow pistachio trousers tucked into tall dark boots",
+  "palette": [
+   [
+    "royal sapphire",
+    "#1c3fa0"
+   ],
+   [
+    "ambitious rose",
+    "#e8799c"
+   ],
+   [
+    "pistachio",
+    "#b9cf7a"
+   ]
+  ],
+  "kit": "lacquered sapphire staff of office, shoulder high, and a bundle of sealed duty rolls",
+  "variant": "staff of office",
+  "work": "Leadership: steward of the officers' household",
+  "heritage": "indian",
+  "skin": "fair",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-2",
+  "name": "Tribal war chieftain",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A thunderous Tribal chieftain who drills recruits barefoot beside him and laughs when they improve.",
+  "personality": "loud, fearless, generous, warm-hearted",
+  "expression": "a wide roaring laugh",
+  "face": "a Tribal savanna face, deep brown skin, long black locs strung with bone rings, fierce dark brown eyes, a broad strong nose, high wide cheekbones, a heavy square jaw",
+  "body": "bara",
+  "bodyText": "massive bara build, sculpted abs, deep brown skin over a huge chest and thick arms",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "barbarian scute armour over bare chest",
+  "clothes": "crocodile-green scute shoulder plates over a bare chest, a broad war-blue hide war belt, a short kilt of overlapping green scute plates, clay-pink bead bands at the ankles, barefoot",
+  "palette": [
+   [
+    "crocodile green",
+    "#4c5f36"
+   ],
+   [
+    "war blue",
+    "#2c7ec2"
+   ],
+   [
+    "clay pink",
+    "#dfa08c"
+   ]
+  ],
+  "kit": "hide-headed war drum and a blunt wooden training spear",
+  "variant": "war drum",
+  "work": "Leadership: drill trainer of new recruits",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-3",
+  "name": "Mediterranean company recruiter",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sarcastic Mediterranean recruiter who calls war a swindle and fights for every soldier's pay.",
+  "personality": "sarcastic, blunt, stubborn, loyal to the ranks",
+  "expression": "a crooked mocking half-smile",
+  "face": "a Mediterranean face, olive skin, dark brown wavy ear-length hair, a neat goatee, mocking brown eyes, an aquiline nose, arched sardonic brows, a small silver ring in one ear",
+  "body": "hunk",
+  "bodyText": "lean-waisted hunk build, light olive chest and arms, firm defined muscle",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest doublet",
+  "clothes": "raven-black doublet unlaced to the belt over a bare olive chest, parchment shirt sleeves rolled to the elbow, close black breeches, bitter-orange leather belt and cuffs, tall black boots",
+  "palette": [
+   [
+    "raven",
+    "#1e1d22"
+   ],
+   [
+    "parchment",
+    "#e9dcb8"
+   ],
+   [
+    "bitter orange",
+    "#d97218"
+   ]
+  ],
+  "kit": "small bitter-orange recruiting drum and an iron-bound pay chest",
+  "variant": "recruiting drum",
+  "work": "Leadership: recruiter of the company",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-4",
+  "name": "Desert caravan master",
+  "archetypeFamily": "gentleman",
+  "twist": "A courteous Desert caravan master who greets servant and prince alike and is always obeyed.",
+  "personality": "courteous, calm, dignified, fair",
+  "expression": "a gentle composed smile",
+  "face": "a Desert face, tanned skin, short grey-black hair under a neat headcloth, a trimmed grey-black beard, calm amber eyes, a high-bridged nose, deep-set eyes, fine laugh lines",
+  "body": "mature",
+  "bodyText": "mature build, broad steady shoulders, solid strong frame, tanned weathered hands and throat",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "layered desert robe and mantle",
+  "clothes": "layered chalk-white desert robe falling to the ankles, a deep brown-black mantle with an antique-gold embroidered edge, a neat chalk-white headcloth, soft brown boots",
+  "palette": [
+   [
+    "chalk",
+    "#f4f1e8"
+   ],
+   [
+    "deep brown-black",
+    "#33261f"
+   ],
+   [
+    "antique gold",
+    "#bb943f"
+   ]
+  ],
+  "kit": "rolled leather route map and a small silver whistle",
+  "variant": "route map",
+  "work": "Leadership: steward who plans the company's supply and marches",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-5",
+  "name": "Island camp steward",
+  "archetypeFamily": "nice guy",
+  "twist": "A friendly Island camp steward who finds everyone a bed and gladly shares what he has.",
+  "personality": "friendly, generous, dependable, easygoing",
+  "expression": "a wide open-hearted smile",
+  "face": "a Polynesian islander face, tanned skin, sandy brown cropped hair, clean-shaven, friendly brown eyes, a broad soft nose, full round cheeks, thick dark brows",
+  "body": "bara",
+  "bodyText": "big bara build, sculpted abs, tanned broad chest and heavy arms",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted short steward's tunic",
+  "clothes": "short waist-length fitted cream steward's tunic straining over the chest, sea-lavender trim, a warm-brown sash knotted at the side hip and tucked, snug fitted warm-brown cotton trousers on a plain belt with nothing hanging from it",
+  "lowerGarment": "snug fitted warm-brown cotton trousers on a plain belt with nothing hanging from it",
+  "palette": [
+   [
+    "sea lavender",
+    "#7d86c9"
+   ],
+   [
+    "rope yellow",
+    "#e6c04f"
+   ],
+   [
+    "warm brown",
+    "#7c4f2d"
+   ]
+  ],
+  "kit": "rolled woven sleeping mats and a rope-yellow bunk board marked in tally strokes",
+  "variant": "bunk board",
+  "work": "Leadership: camp steward who houses the company",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern"
+ }
+]

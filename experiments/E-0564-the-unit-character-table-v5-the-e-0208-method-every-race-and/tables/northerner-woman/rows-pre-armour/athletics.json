@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-1",
+  "name": "Slavic barrel roller",
+  "archetypeFamily": "genki",
+  "twist": "A lively, tireless Slavic who rolls heavy barrels across the yard and cheers everyone along.",
+  "personality": "lively, tireless, friendly, encouraging",
+  "expression": "a wide, bright open-mouthed grin",
+  "face": "a Slavic face, an adult woman with fair skin flushed pink over high wide cheekbones, a short straight nose, a broad smiling mouth, bright blue eyes, strawberry-blond hair in a high swinging ponytail with a full fringe",
+  "body": "athletic",
+  "bodyText": "toned, sporty build with firm shoulders, a flat muscled waist and strong thighs, fair skin with a warm flush",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with short shorts",
+  "clothes": "a lemon-white linen crop blouse with short puffed sleeves and bright red embroidery, tied in a firm knot at the front, a wide bright red leather belt, workyard-blue linen shorts rolled high, bare waist and legs, short red lace-up boots",
+  "palette": [
+   [
+    "bright red",
+    "#e0342c"
+   ],
+   [
+    "lemon white",
+    "#fff3b8"
+   ],
+   [
+    "workyard blue",
+    "#2b3f9a"
+   ]
+  ],
+  "kit": "a stout iron-hooped oak barrel and a thick wooden loading plank",
+  "variant": "barrel rolling",
+  "work": "Athletics: rolls and loads heavy barrels in the Work Yard",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-2",
+  "name": "Nordic shingle splitter",
+  "archetypeFamily": "dandere",
+  "twist": "A shy Nordic who splits roof shingles neatly and smiles when somebody notices her work.",
+  "personality": "shy, careful, quiet, sweet-natured",
+  "expression": "a small shy smile with a faint blush",
+  "face": "a Nordic face, an adult woman with pale freckled skin, a long oval face with high cheekbones, a slim straight nose, soft grey-blue eyes under pale lashes, white-blond hair with a long fringe brushing her eyes and a loose braid over one side",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle in the arms, pale skin freckled over the shoulders",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "long tunic with open laced sides",
+  "clothes": "a sleeveless calf-length sage wool tunic with a high neckline, held at the shoulders by silver leaf clasps, its sides open from underarm to thigh and crossed with silver cord over bare skin, fitted opaque plum hose, a slim silver leaf belt, soft plum ankle boots",
+  "palette": [
+   [
+    "sage",
+    "#9db28b"
+   ],
+   [
+    "silver",
+    "#c3cbd0"
+   ],
+   [
+    "plum",
+    "#6b3a5c"
+   ]
+  ],
+  "kit": "an iron shingle froe with an upright wooden handle, a round wooden mallet and a small bundle of split shingles",
+  "variant": "shingle splitting",
+  "work": "Athletics: splits logs into roof shingles in the Work Yard",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-3",
+  "name": "Slavic ice cutter lady",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A haughty Slavic who cuts ice blocks for the cellars and expects applause for perfect corners.",
+  "personality": "haughty, proud, exacting, hard-working",
+  "expression": "a proud, superior smile with a lifted chin",
+  "face": "a Slavic face, an adult woman with porcelain-fair skin, broad high cheekbones, a fine high-bridged nose, full rose lips, arched brows over violet-blue eyes, platinum ringlets gathered high on her head and falling behind her shoulders",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a drawn-in waist, wide hips and soft strong thighs, smooth porcelain-fair skin",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "boned riding bodice with fitted breeches",
+  "clothes": "a royal purple brocade riding bodice, boned and laced close with gold cord, with a square neckline and bare shoulders, tight ice-white wool breeches with gold side buttons, long purple gloves with thick white fur cuffs, knee-high purple leather boots with gold buckles",
+  "palette": [
+   [
+    "royal purple",
+    "#5c2d91"
+   ],
+   [
+    "ice white",
+    "#e6f1f7"
+   ],
+   [
+    "gold",
+    "#d9a92e"
+   ]
+  ],
+  "kit": "a long coarse-toothed ice saw with a wooden handle and a pair of iron ice tongs gripping a clear square block",
+  "variant": "ice cutting",
+  "work": "Athletics: saws and hauls ice blocks for the cellars in the Work Yard",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-4",
+  "name": "Nordic timber-sledge hauler",
+  "archetypeFamily": "scary softie",
+  "twist": "A fierce-looking Nordic who drags timber sledges all day and softens at the sight of puppies.",
+  "personality": "gruff, tough, loyal, tender-hearted",
+  "expression": "a hard, narrow-eyed scowl",
+  "face": "a Nordic face, an adult woman with ruddy, heavily freckled skin, a strong square jaw, a straight broad-bridged nose, thick red brows low over narrow green eyes, rough flame-red hair to the shoulders, half tied back with loose strands at the temples",
+  "body": "athletic",
+  "bodyText": "tall, powerful build with broad shoulders, hard arms, a firm waist and heavy thigh muscle, ruddy freckled skin",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight wool jersey with fitted trousers",
+  "clothes": "a thick ribbed charcoal wool jersey with a rolled neck, close over the arms and waist, sleeves pushed up to bare freckled forearms, a broad brick-red leather hauling harness strapped over the shoulders and waist, close charcoal hide trousers, heavy boots lined and cuffed with cream sheepskin",
+  "palette": [
+   [
+    "charcoal",
+    "#33363b"
+   ],
+   [
+    "brick",
+    "#96402f"
+   ],
+   [
+    "sheepskin",
+    "#e3d3b4"
+   ]
+  ],
+  "kit": "a low wooden timber sledge loaded with short logs and a thick hauling rope with an iron ring",
+  "variant": "sledge hauling",
+  "work": "Athletics: drags timber sledges and stacks logs in the Work Yard",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-5",
+  "name": "Slavic water-pump worker",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A contented, unhurried Slavic who works the water pump slowly and never spills a drop.",
+  "personality": "easy-going, contented, patient, good-humoured",
+  "expression": "a sleepy, satisfied half-smile",
+  "face": "a Slavic face, an adult woman with milk-fair skin and rosy full cheeks, a soft rounded jaw, a small broad nose, plump lips, heavy-lidded hazel-green eyes, wheat-blond hair in a messy loose bun with wisps at the neck",
+  "body": "thick",
+  "bodyText": "heavy-set and soft with a round belly, broad hips and thighs, plump strong arms, milk-fair skin with rosy shoulders",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-one-shoulder peasant dress",
+  "clothes": "a loose duck-egg linen peasant shift with a wide low neckline slipping from one bare shoulder over a laced terracotta under-bodice, full sleeves rolled to the elbow, a terracotta woven sash tied low under the belly, the knee-length hem hitched up at one side, bare calves, walnut leather clogs",
+  "palette": [
+   [
+    "duck-egg",
+    "#a9cfc4"
+   ],
+   [
+    "terracotta",
+    "#c46a45"
+   ],
+   [
+    "walnut",
+    "#58402f"
+   ]
+  ],
+  "kit": "a long detachable wooden pump handle with an iron fitting and a pair of full wooden water buckets",
+  "variant": "water pumping",
+  "work": "Athletics: pumps and carries the camp's water in the Work Yard",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ }
+]

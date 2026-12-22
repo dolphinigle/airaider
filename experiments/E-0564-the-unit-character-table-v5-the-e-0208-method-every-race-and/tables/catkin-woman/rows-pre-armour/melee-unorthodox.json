@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-1",
+  "name": "Catkin graveyard gardener",
+  "archetypeFamily": "kuudere",
+  "twist": "An unsmiling catkin graveyard gardener who reaps enemies and weeds with the same long scythe.",
+  "personality": "quiet, composed, diligent, blunt, privately kind",
+  "expression": "cool, level stare, lips closed, no smile",
+  "face": "a fine-boned adult face with ashen fair skin, high cheekbones, a straight narrow nose and pale lips; pale green eyes with slit pupils under long white lashes; straight white-grey hair to the waist, parted in the middle; charcoal cat ears standing up through the bonnet",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle in the arms, ashen fair skin; a long, sleek charcoal cat tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "sexton's caped overcoat and work trousers",
+  "clothes": "a sexton's loose overcoat of headstone-grey wool, hanging straight from the shoulders to the shin, with a single row of black buttons, a wide flat collar and a double-layered elbow-length cape edged in lily green; plain, straight mourning-black work trousers showing below the hem; a soft black bonnet with ear openings and lily-green ribbons, black work gloves and heavy black boots; only her face and hair show",
+  "palette": [
+   [
+    "headstone",
+    "#8d9096"
+   ],
+   [
+    "mourning black",
+    "#1d1d22"
+   ],
+   [
+    "lily green",
+    "#c8dba8"
+   ]
+  ],
+  "kit": "a long war scythe with a dark ash shaft and a broad, upright steel blade",
+  "variant": "war scythe",
+  "work": "Nature: tends the flower beds and herb rows in the company garden"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-2",
+  "name": "Catkin tambourine blade dancer",
+  "archetypeFamily": "idol / diva",
+  "twist": "A glittering catkin dancer who fights with bladed tambourines and keeps the beat throughout.",
+  "personality": "radiant, proud, passionate, generous, fearless",
+  "expression": "a dazzling, confident smile, chin high",
+  "face": "a striking adult face with warm brown skin, full lips, a softly rounded nose and strong arched brows; bright turquoise eyes with slit pupils, lined in dark kohl with gold on the lids; heavy dark brown curls past the shoulders, threaded with gold beads; golden ocelot ears with dark rosettes and small gold hoops",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft, strong dancer's thighs, smooth warm brown skin; a long golden ocelot tail with dark spots and rings",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "two-piece dancewear",
+  "clothes": "a structured royal-magenta dance top with wide shoulder straps and a fringe of gold coins along the hem, bare midriff; short layered hip scarves in magenta and turquoise, edged with coins, over fitted magenta shorts; gold armlets, stacked bangles, coin anklets and flat gold sandals; bare arms and legs",
+  "palette": [
+   [
+    "coin gold",
+    "#f0b93a"
+   ],
+   [
+    "royal magenta",
+    "#a3136b"
+   ],
+   [
+    "turquoise sky",
+    "#4cc7e0"
+   ]
+  ],
+  "kit": "a pair of large tambourines with curved steel blades around the rims and brass jingles between them",
+  "variant": "bladed tambourines",
+  "work": "Artistry: dances to her own tambourine rhythm for the evening crowd in the tavern"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-3",
+  "name": "Catkin oar-fighting ferrywoman",
+  "archetypeFamily": "gruff grump",
+  "twist": "A grumpy catkin ferrywoman who swings her iron-shod oar and complains about the passengers.",
+  "personality": "grumpy, blunt, hardy, dependable, stubborn",
+  "expression": "a sour frown, one brow raised, unimpressed",
+  "face": "a handsome, mature adult face with weathered tan skin, a strong jaw, a broad straight nose and faint lines at the eyes; storm-grey eyes with slit pupils under thick ash brows; short grey-blonde hair, windblown and swept off the forehead; tortoiseshell ears in mottled black and orange",
+  "body": "curvy",
+  "bodyText": "a sturdy hourglass figure, a full bust, a clear waist, round hips, firm rower's shoulders and forearms, weathered tan skin; a thick tortoiseshell tail in mottled black and orange",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted fisher's knit",
+  "clothes": "a close ribbed fisher-navy wool jersey with a rolled neck, sleeves pushed up to the elbows, tucked into a wide oilskin-yellow belt with an iron buckle; snug wet-wood-brown wool trousers with patched knees, tucked into tall dark sea boots with yellow turned-down tops; forearms bare",
+  "palette": [
+   [
+    "fisher navy",
+    "#2c3f58"
+   ],
+   [
+    "oilskin yellow",
+    "#e0b32c"
+   ],
+   [
+    "wet wood",
+    "#7a6552"
+   ]
+  ],
+  "kit": "a heavy steering oar of dark wood with a broad, iron-edged blade and a rope-wrapped grip",
+  "variant": "broad steering oar",
+  "work": "Survival: nets and traps river fish, then guts and smokes the catch for the stores"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-4",
+  "name": "Catkin grappling-hook burglar",
+  "archetypeFamily": "trickster",
+  "twist": "A nimble catkin burglar who fights with a grappling hook and vanishes over the roof.",
+  "personality": "playful, cunning, daring, quick-witted, light-hearted",
+  "expression": "a sly, lopsided grin, one small fang showing",
+  "face": "a sharp, foxy adult face with light brown skin, a pointed chin, a slim upturned nose and angled cheekbones; vivid orange eyes with slit pupils, bright through a moonlit-blue cloth half-mask over the eyes and brow; short, tousled ash-purple hair falling over the forehead; sleek black cat ears",
+  "body": "slender",
+  "bodyText": "lithe and long-legged, a narrow waist, light climber's muscle in the shoulders and arms, light brown skin; a long, slim black cat tail with a white tip",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced leathers",
+  "clothes": "close-fitting rooftop-green burglar's leathers: a high-necked, long-sleeved jerkin laced down the front in burnt orange, and matching tight breeches laced along the outer legs, with thin strips of skin between the laces; fingerless gloves, a moonlit-blue half-mask, a thick rope belt with small pouches and soft, flat knee boots",
+  "palette": [
+   [
+    "rooftop green",
+    "#2f5141"
+   ],
+   [
+    "moonlit blue",
+    "#8ea6d8"
+   ],
+   [
+    "burnt orange",
+    "#c9581b"
+   ]
+  ],
+  "kit": "a three-pronged iron grappling hook on a long coil of knotted rope",
+  "variant": "grappling hook",
+  "work": "Roguery: charms Salon guests as a masked courtier with witty talk and playful flirting"
+ }
+]

@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-1",
+  "name": "Wolfkin soap-boiler thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A big, gentle wolfkin soap boiler who stirs the great lye vats and speaks softly to everyone.",
+  "personality": "gentle, soft-spoken, patient, obedient",
+  "expression": "a soft, bashful smile with lowered eyes",
+  "face": "a grown woman's broad, round face with light brown skin, full soft cheeks, a small rounded nose, a wide gentle mouth and a dimpled chin; soft hazel eyes under low, level brows; long chestnut hair in one thick plait over the shoulder, a few wisps loose at the temples; big cream-and-chestnut wolf ears",
+  "body": "thick",
+  "bodyText": "a tall, heavy-set and soft build with a round belly, broad hips and thick strong thighs, light brown skin over big soft arms and shoulders; a bushy cream-and-chestnut wolf tail",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "soap-house smock-dress with bib apron",
+  "clothes": "a loose faded sea-foam linen smock-dress to mid-calf with short gathered sleeves rolled above the elbow, a suds-white bib apron tied at the back and blotched with lye stains, patched at one knee and frayed at the hem; a sea-foam kerchief knotted over the crown behind her ears, the plait hanging free; scuffed lye-brown hide clogs",
+  "palette": [
+   [
+    "faded sea-foam",
+    "#9cbcb0"
+   ],
+   [
+    "suds white",
+    "#e2ded2"
+   ],
+   [
+    "lye brown",
+    "#7d6650"
+   ]
+  ],
+  "kit": "a long wooden vat paddle, its blade pale and worn smooth",
+  "variant": "vat paddle",
+  "work": "Alchemy: boils lye and fat into soap in the workshop",
+  "disposition": "Docile",
+  "before": "A soap boiler at a busy town bathhouse",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A broad flat rawhide collar sits snug round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "long wooden vat paddle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-2",
+  "name": "Wolfkin syrup-brewer thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A tranquil wolfkin cough-syrup brewer who soothes sore throats and frayed tempers with equal patience.",
+  "personality": "tranquil, patient, warm, gently teasing",
+  "expression": "a slow, warm smile with soft, half-lowered eyes",
+  "face": "a mature wolfkin woman's soft oval face with rich brown skin, full lips, a broad gentle nose and rounded cheekbones; long, springy black curls tied back high with a plum cloth, a few loose at the temples; large black-brown wolf ears; calm honey-coloured eyes with long lashes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, smooth rich brown shoulders and arms, a full black-brown wolf tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a honey-stained undyed wool shawl wrapped round the body as a top, its low gathered front showing cleavage and its slipped edges leaving the shoulders and upper arms bare, held by a broad plum cloth belt over a long skirt of three ragged tiers in honey, plum and undyed wool, simple rope sandals",
+  "palette": [
+   [
+    "honey",
+    "#c1924a"
+   ],
+   [
+    "plum",
+    "#735067"
+   ],
+   [
+    "undyed wool",
+    "#d3c7ab"
+   ]
+  ],
+  "kit": "a round clay pot of thick amber syrup with a wooden dipper in it",
+  "variant": "syrup pot",
+  "work": "Alchemy: simmers honey and herbs into cough syrups and throat remedies",
+  "disposition": "Serene",
+  "before": "A village remedy brewer with a busy market stall",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a round clay pot of amber syrup",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-3",
+  "name": "Wolfkin ink-maker thrall",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A solemn wolfkin ink maker who whispers of her dark destiny and tends every batch devotedly.",
+  "personality": "solemn, theatrical, intense, devoted, possessive",
+  "expression": "a wide, burning stare with a small, secretive smile",
+  "face": "an adult wolfkin woman's sharp, angular face with tan skin, hollowed cheeks, a pointed chin, a slim high-bridged nose and dark-stained lips; a short, jagged white bob with ink-black tips, uneven fringe falling between the eyes; pale grey wolf ears; narrow, faintly glowing red eyes with smudged dark lids",
+  "body": "slender",
+  "bodyText": "lean and long-limbed with a narrow waist, slim hips and light muscle, tan skin, ink-darkened fingertips, a pale grey wolf tail",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "spiral-laced gown with hose",
+  "clothes": "a faded ink-violet cloth gown moulded to the figure by one black lace spiralling from the high collar to the hip, long tight sleeves ending in pointed cuffs over the hands, a short jagged overskirt lined in faded crimson, opaque black wool hose and scuffed pointed ankle boots, the seams worn pale and darned",
+  "palette": [
+   [
+    "ink violet",
+    "#463d5c"
+   ],
+   [
+    "black",
+    "#2e2c33"
+   ],
+   [
+    "faded crimson",
+    "#a04a52"
+   ]
+  ],
+  "kit": "a squat glass bottle of black ink with a cork stopper and no label",
+  "variant": "ink bottle",
+  "work": "Alchemy: grinds soot and oak gall and brews them into black and coloured inks",
+  "disposition": "Obsessive",
+  "before": "An ink maker for a secretive order of mages",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A single thin rawhide cord is tied as a collar round the high cloth neck of her gown, with nothing hanging from it.",
+  "jobPiece": "a corked glass bottle of black ink",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-4",
+  "name": "Wolfkin acid-maker thrall",
+  "archetypeFamily": "penitent",
+  "twist": "A remorseful wolfkin acid maker who gladly scrubs every vat to repay an old wrong.",
+  "personality": "remorseful, humble, hardy, hard-working",
+  "expression": "downcast eyes and a small, relieved smile, cheeks warm from hard work",
+  "face": "a mature wolfkin woman's square-jawed, gentle face with light brown skin, a strong straight nose, a wide soft mouth and faint tired lines under the eyes; ash-blond hair cut plainly at the nape, parted at the side and damp at the temples; ash-coloured wolf ears tilted low; downcast green eyes under thick straight brows",
+  "body": "curvy",
+  "bodyText": "a full hourglass figure with a full bust, round hips and firm, work-strong forearms, light brown skin, a low-hanging ash-coloured wolf tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a thick ankle-length gown of acid-grey wool, covered from neck to foot and speckled with pale acid spots and small burnt holes, a plain dull-green cowl lying back on the shoulders, full sleeves bound tight at the wrists with wax-coloured cloth strips, a dull-green cloth belt and heavy rough-hide overshoes",
+  "palette": [
+   [
+    "acid grey",
+    "#8b8c80"
+   ],
+   [
+    "dull green",
+    "#667257"
+   ],
+   [
+    "wax",
+    "#cfc39d"
+   ]
+  ],
+  "kit": "a long-handled vat brush with stiff, worn bristles",
+  "variant": "vat brush",
+  "work": "Alchemy: scrubs the vats and prepares etching acids and strong lye for soap",
+  "disposition": "Masochistic",
+  "before": "An acid maker whose careless work hurt others",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "Dark iron manacles close over the bound cuffs of both wrists, joined by a short rough chain, and a plain rawhide collar is tied round her neck above the cowl.",
+  "jobPiece": "a long-handled vat brush",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-5",
+  "name": "Desert wolfkin incense-blender thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "A nomad wolfkin incense blender who refuses every cage and fills her workshop with desert scents.",
+  "personality": "free-willed, proud, fiery, sensual",
+  "expression": "a hard, level glare over a mocking half-smile, one fang showing",
+  "face": "an adult wolfkin woman's bold, striking face with deep bronze skin, high wide cheekbones, a proud arched nose and full dark lips; dark wine-red hair in many long, thin braids falling past the waist; tall wine-brown wolf ears; blazing turquoise eyes lined in dark kohl under strong arched brows",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a defined waist, wide hips and soft, strong thighs, deep bronze shoulders and back, a thick wine-brown wolf tail held high",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutout dress with a bare back",
+  "clothes": "a faded saffron caravan dress of light desert cotton, its straps crossing over a bare back, a wide waist cutout edged with small dull coins, a dusk-purple sash slung low, and a full skirt faded to sandstone at the wind-torn hem and split to mid-thigh on one side, flat worn sandals",
+  "palette": [
+   [
+    "faded saffron",
+    "#d09a45"
+   ],
+   [
+    "dusk purple",
+    "#6f5577"
+   ],
+   [
+    "sandstone",
+    "#c79f7d"
+   ]
+  ],
+  "kit": "a small footed brass bowl of smouldering incense trailing thin pale smoke",
+  "variant": "incense bowl",
+  "work": "Alchemy: blends resins, spices and scented oils into incense and perfume",
+  "disposition": "Defiant",
+  "before": "A desert nomad who traded incense between caravans",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "One heavy rough iron chain runs over her left shoulder and under her right arm, drawn taut across her chest and bare back, with a dark iron cuff on each wrist and iron fetters on both ankles joined by a short chain.",
+  "jobPiece": "a small brass bowl of smoking incense",
+  "keepsake": "a dusk-purple tasselled cord anklet, worn just above the left ankle fetter"
+ }
+]

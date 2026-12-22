@@ -14,10 +14,14 @@
   "bodyText": "tall and full-figured, a very full bust, wide hips, soft strong thighs and firm arms, smooth golden-tan skin, a long fluffy red-brown cat tail",
   "mark": "",
   "heightCm": 175,
-  "clothingFamily": "revealing",
-  "clothingSubtype": "open-front coat-dress",
-  "clothes": "a long rust-plum wool coat-dress with thick fox-fur collar, cuffs and hem, worn open over a firmly laced plum bodice with a low square neckline, a dull-silver plate belt, a plum underskirt split to mid-thigh, and tall brown boots with silver buckles",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "mail: calf-length mail dress with wide bell sleeves and fox-fur trim",
+  "clothes": "a calf-length dress of thick dull-silver ring mail, close over her full bust and waist and buckled shut at both sides, with a low square neckline edged in rust-plum leather, wide bell sleeves to the elbow and a heavy skirt split at the front to mid-thigh, thick fox fur at the collar, cuffs and hem, a broad belt of dull-silver plates, a rust-plum wool underskirt showing at the split, plum stockings and tall brown boots with silver buckles",
   "palette": [
+   [
+    "dull silver",
+    "#a9afb4"
+   ],
    [
     "rust plum",
     "#8a3b4d"
@@ -25,10 +29,6 @@
    [
     "fox fur",
     "#cf8848"
-   ],
-   [
-    "dull silver",
-    "#a9afb4"
    ]
   ],
   "kit": "a long two-handed flail with an ash-wood haft, a short thick chain and a heavy ridged iron head",
@@ -50,7 +50,7 @@
   "bodyText": "very tall, heavy-set and soft over great strength, a round belly, broad hips and thighs, big powerful upper arms, deep brown skin, a long tawny lioness tail with a dark tuft",
   "mark": "",
   "heightCm": 180,
-  "clothingFamily": "armored",
+  "clothingFamily": "armored, heavy",
   "clothingSubtype": "heavy plate with bare upper arms and a fur mantle",
   "clothes": "matt blackened iron plate with a wide rounded breastplate, heavy forearm guards, broad thigh plates and plated boots, the upper arms left bare, a shaggy tawny fur mantle over the shoulders, and a deep crimson quilted skirt to the knee under the plates",
   "palette": [

@@ -1,0 +1,188 @@
+[
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-1",
+  "name": "Catkin leopard court harpist",
+  "archetypeFamily": "aesthete",
+  "twist": "A refined catkin harpist who plays only beautiful songs and dresses to match each one.",
+  "personality": "refined, sensitive, proud, graceful",
+  "expression": "a soft, knowing smile with half-lowered eyes",
+  "face": "a handsome leopard face with creamy gold fur and small dark brown rosettes, an ivory muzzle and chin, a straight elegant nose bridge, a rose-brown nose, long dark lashes, almond-shaped sea-green eyes; a long wavy auburn head of hair growing out of his crown fur, parted at the side and falling behind his clear rounded ears to the shoulder blades",
+  "body": "hunk",
+  "bodyText": "hunk furry build, broad shoulders, full firm chest, defined abs and a trim waist, creamy gold fur with dark brown rosettes on the arms and flanks, ivory furry chest and belly, a long spotted tail",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "toga drape",
+  "clothes": "an ankle-length iris-lilac silk toga draped over the left shoulder only, the right shoulder and most of the furry chest bare, gathered at the waist by a wide deep rose silk sash, smooth apricot-gold armlets on both upper arms, thin gold-edged hems, flat apricot-gold sandals",
+  "palette": [
+   [
+    "iris",
+    "#b8b4f5"
+   ],
+   [
+    "apricot gold",
+    "#f0b56b"
+   ],
+   [
+    "deep rose",
+    "#a02f5c"
+   ]
+  ],
+  "kit": "a gilded wooden lap harp with a curved leaf-carved frame and pale strings",
+  "variant": "lap harp",
+  "work": "Artistry: plays harp music for the guests of the tavern stage"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-2",
+  "name": "Catkin snow leopard longhorn player",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent catkin who plays the long bronze horn and holds every note like a vow.",
+  "personality": "silent, steadfast, disciplined, calm",
+  "expression": "a level, unmoved gaze with a closed mouth",
+  "face": "a broad, strong snow leopard face with thick pale grey fur and dark charcoal rosettes over the brow and cheeks, a white muzzle and chin, a heavy square jaw, full cheek ruffs, a wide dark grey nose, steady ice-grey eyes under a heavy brow, small rounded ears; short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "bara furry build, massive shoulders, a huge deep chest, thick arms and sculpted abs, dense pale grey fur with dark rosettes, white furry chest and belly, a very long thick ringed tail",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "heavy wool robe",
+  "clothes": "a heavy ink-violet wool robe crossed high at the chest, with wide straight sleeves and a thick shin-length skirt, a broad turmeric-yellow wool sash wound several times around the waist, a plain turmeric band along the collar, pale snowmelt-blue felt boots with thick soles",
+  "palette": [
+   [
+    "ink violet",
+    "#4b2e6b"
+   ],
+   [
+    "turmeric",
+    "#d99a1c"
+   ],
+   [
+    "snowmelt blue",
+    "#b7dbe0"
+   ]
+  ],
+  "kit": "a long straight bronze horn with a flared bell and plain raised rings along the tube, no longer than his shoulder height",
+  "variant": "long bronze horn",
+  "work": "Artistry: sounds slow, deep horn music at the evening concerts"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-3",
+  "name": "Catkin choir singer",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A shy catkin singer who never wanted the stage and still sings his heart out.",
+  "personality": "shy, gentle, sincere, earnest",
+  "expression": "a soft, bashful half-smile with lowered eyes and a faint blush",
+  "face": "a fluffy cream long-haired cat's face with soft rounded cheeks, a full white ruff framing a gentle jaw, a short delicate muzzle, a small rose-pink nose, long pale whiskers; a soft shaggy cream mop growing out of his crown fur, its bangs falling over one eye, the rounded ears clear of it; wide, clear blue eyes under soft brows",
+  "body": "hunk",
+  "bodyText": "hunk furry build, broad shoulders, a firm chest and a trim waist; long fluffy cream fur over the arms and back, a white furry chest under a thick ruff, a plumed cream tail",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "choir robe with broad collar",
+  "clothes": "a long loose candle-white linen choir robe falling to the ankles with wide bell sleeves, a broad rounded dusk-lilac collar laid flat over the shoulders and edged in deep claret piping, a soft dusk-lilac sash tied loosely at the waist with its ends falling at one hip, plain deep-claret felt slippers",
+  "palette": [
+   [
+    "dusk lilac",
+    "#9a86c4"
+   ],
+   [
+    "candle white",
+    "#f6f0e0"
+   ],
+   [
+    "deep claret",
+    "#6e2238"
+   ]
+  ],
+  "kit": "a small leather-bound songbook with a plain claret cover and a lilac ribbon marker",
+  "variant": "songbook",
+  "work": "Artistry: sings ballads and hymns for the company in the tavern hall"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-4",
+  "name": "Catkin tavern fiddler",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sneering catkin fiddler who mocks his whole audience and plays every tune with fierce skill.",
+  "personality": "scornful, sharp-tongued, proud, fiercely skilled",
+  "expression": "a crooked, mocking sneer with one brow raised",
+  "face": "a rugged adult silver tabby face with silver-grey fur and bold black stripes sweeping over the brow and cheeks, a pale silver muzzle and chin, a strong square jaw, a long straight nose bridge, a dark grey nose, one fang showing at the corner of his sneer; a stiff red-brown mohawk crest growing out of his crown fur and running back between his tall pointed ears; narrow, sharp grey eyes under heavy slanted brows",
+  "body": "bara",
+  "bodyText": "bara furry build, huge sculpted chest, deep-cut abs, thick arms and broad shoulders; silver-grey fur with black stripes banding the arms and flanks, a pale silver furry chest and abs, a long ringed tail",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with fitted breeches",
+  "clothes": "bare-chested, a short frayed ember-coral wool scarf knotted tight at the throat with its torn ends tucked behind his shoulders, fitted bottle-green wool breeches to the knee, a plain dark leather belt with nothing hanging from it, bone-grey wool stockings and worn bottle-green leather boots with tarnished buckles",
+  "palette": [
+   [
+    "bottle green",
+    "#1f5a3a"
+   ],
+   [
+    "ember coral",
+    "#f07a5a"
+   ],
+   [
+    "bone grey",
+    "#d6d0c4"
+   ]
+  ],
+  "kit": "a battered dark wooden fiddle with a cracked varnish and a horsehair bow",
+  "variant": "fiddle",
+  "work": "Artistry: plays fiery reels on the fiddle for the crowd in the tavern hall",
+  "lowerGarment": "fitted bottle-green wool breeches to the knee"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-5",
+  "name": "Catkin masked high-rope acrobat",
+  "archetypeFamily": "masked mystery",
+  "twist": "A mysterious masked catkin acrobat who walks the high rope and never gives his name.",
+  "personality": "mysterious, poised, fearless, private",
+  "expression": "a cool, unreadable look with the hint of a smile",
+  "face": "a sleek, fine-boned black cat face with short glossy jet fur, a narrow smoky charcoal muzzle, high angular cheekbones, a black nose, large luminous yellow eyes with thin slit pupils shining through a smooth white half-mask that covers the brow and cheeks and leaves the muzzle clear, tall pointed ears; short sleek fur over his crown, no head hair",
+  "body": "lean",
+  "bodyText": "lean furry build, long limbs, a narrow waist, tight wiry muscle in the shoulders and thighs, short glossy jet fur, a smoky charcoal furry chest, a long slim black tail",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted acrobat's suit",
+  "clothes": "a close-fitted long-sleeved acrobat's suit sewn from large jet-black and chalk-white cloth diamonds, laced up the back, a short chalk-white ruffled collar edged in cherry red, a narrow cherry-red silk waist sash, cherry ribbons bound around both wrists, soft black rope-walker's slippers, a plain white half-mask",
+  "palette": [
+   [
+    "jet",
+    "#18181c"
+   ],
+   [
+    "chalk",
+    "#f4f4f0"
+   ],
+   [
+    "cherry",
+    "#c2183f"
+   ]
+  ],
+  "kit": "a coiled white balance rope and two long cherry-red silk ribbons",
+  "variant": "rope and silks",
+  "work": "Artistry: performs high-rope walking and silk tricks for the evening show"
+ }
+]

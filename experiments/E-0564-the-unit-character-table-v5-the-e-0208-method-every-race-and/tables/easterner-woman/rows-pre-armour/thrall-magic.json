@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-1",
+  "name": "Korean fire-dancer thrall",
+  "archetypeFamily": "idol / diva",
+  "twist": "A radiant Korean fire dancer who charms the arena with glowing ribbons of flame.",
+  "personality": "radiant, charming, confident, warm",
+  "expression": "a dazzling, inviting smile with warm half-lowered eyes",
+  "face": "a Korean face with light tan skin, an adult heart-shaped face with high soft cheekbones, full lips and a small straight nose; single-lidded glowing amber eyes; long wavy fire-orange hair fading to gold at the ends",
+  "body": "voluptuous",
+  "bodyText": "light tan skin, a very full bust, a soft toned midriff, wide hips and strong dancer's thighs",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "dancing dress with bare midriff and slits",
+  "clothes": "worn-out dancing silks in faded singed orange: a structured, gold-edged bodice with bare shoulders, a bare midriff, and a low layered skirt of orange and smoky maroon silk split to mid-thigh on both sides, its hems scorched and patched",
+  "palette": [
+   [
+    "singed orange",
+    "#cf7940"
+   ],
+   [
+    "ember gold",
+    "#d5a84f"
+   ],
+   [
+    "smoky maroon",
+    "#6d3b3c"
+   ]
+  ],
+  "kit": "a pair of small pierced brass flame censers on short chains, trailing glowing ribbons of fire",
+  "variant": "fire-dance magic",
+  "work": "Magic: fights for show in the arena with fire magic and drills her flame dances in the Training Pit",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "southern",
+  "disposition": "Charmer",
+  "before": "A fire dancer who headlined a travelling show",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a pair of small brass flame censers",
+  "keepsake": "a singed orange silk dancing ribbon tied round her upper arm"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-2",
+  "name": "Japanese storm-caller thrall",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A solemn, theatrical Japanese storm caller who announces that the heavens themselves have chosen her.",
+  "personality": "solemn, theatrical, proud, sincere",
+  "expression": "a grave, lofty stare with a faint knowing smile",
+  "face": "a Japanese face with pale skin, an adult oval face with a pointed chin, a slim high-bridged nose and strong straight brows; one gold eye and one grey eye; choppy shoulder-length hair, black on top with bright yellow underlayers and tips",
+  "body": "curvy",
+  "bodyText": "pale skin, an hourglass figure with a full bust, a clear waist and round hips",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a tattered floor-length cloak-robe in storm grey and faded black sackcloth, closed high over the chest, with wide jagged-edged sleeves, faded lightning-yellow cords crossed over the bust and tied at the waist, and a ragged trailing hem",
+  "palette": [
+   [
+    "storm grey",
+    "#5a6070"
+   ],
+   [
+    "faded black",
+    "#3e3b43"
+   ],
+   [
+    "lightning yellow",
+    "#c9b457"
+   ]
+  ],
+  "kit": "a shoulder-high dark wooden staff topped with a forked iron lightning rod, small yellow sparks jumping between its prongs",
+  "variant": "storm magic",
+  "work": "Magic: fights for show in the arena with lightning magic and drills her storm calls in the Training Pit",
+  "heritage": "japanese",
+  "skin": "pale",
+  "dress": "eastern",
+  "disposition": "Dramatic",
+  "before": "A storm caller who brought rain to farming villages",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "She wears a thin cord collar round her neck, its front plain and its short ends knotted at the nape.",
+  "jobPiece": "a forked lightning rod staff",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-3",
+  "name": "Japanese mirror-mage thrall",
+  "archetypeFamily": "brat",
+  "twist": "A spoiled, menacing Japanese mirror mage who smirks as she turns her rivals' spells back on them.",
+  "personality": "spoiled, smug, sharp-tongued, menacing",
+  "expression": "a cold, superior smirk with one raised brow",
+  "face": "a Japanese face with porcelain skin, an elegant adult face with sharp high cheekbones, a narrow nose, thin arched brows and a small curling mouth; long cutting violet eyes; pale violet hair wound in a sleek high coil that leaves her neck bare",
+  "body": "slender",
+  "bodyText": "porcelain skin, tall and willowy, long legs, a narrow waist and light muscle",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted high-buttoned coat with tight hose",
+  "clothes": "a worn-out ice-violet velvet coat cut snug from throat to upper thigh, closed by a row of dark plum buttons, its velvet rubbed bald at the elbows and its cuffs frayed, over close frost-white hose and scuffed plum ankle boots",
+  "palette": [
+   [
+    "ice violet",
+    "#9ba0cc"
+   ],
+   [
+    "frost white",
+    "#e3e6e8"
+   ],
+   [
+    "dark plum",
+    "#51405f"
+   ]
+  ],
+  "kit": "a silver hand mirror with a cracked glass, pale violet light gathering on its surface",
+  "variant": "mirror magic",
+  "work": "Magic: fights for show in the arena by reflecting spells and drills her mirror magic in the Training Pit",
+  "heritage": "japanese",
+  "skin": "porcelain fair",
+  "dress": "western",
+  "disposition": "Menacing",
+  "before": "A rich lord's court mage who won spell duels",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A thick wooden wrist stock holds both her wrists side by side in front of her, its two rough planks bolted together, and a dark riveted iron collar sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a cracked silver hand mirror",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-4",
+  "name": "Chinese battle-sorceress thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A calculating Chinese battle sorceress who wastes no gesture, no spell and no pity.",
+  "personality": "calculating, ruthless, composed, efficient",
+  "expression": "a cold, level stare with a closed, unsmiling mouth",
+  "face": "a Chinese face with fair skin, a mature adult face with a strong jaw, high wide cheekbones, a straight nose and full dark red lips; narrow cold red eyes under flat black brows; straight black hair cut sharply at the jaw, longer in front",
+  "body": "voluptuous",
+  "bodyText": "fair skin, a statuesque build with a very full bust, a firm waist, wide hips and strong thighs",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted court sorcerer's uniform dress",
+  "clothes": "a worn-out court sorcerer's uniform dress in faded dark red wool, cut close from shoulders to knee, with a stiff graphite collar, dull brass buttons down one side, a broad tight graphite belt and long fitted sleeves ending in torn cuffs, over dark stockings and scuffed tall boots",
+  "palette": [
+   [
+    "dark court red",
+    "#74323a"
+   ],
+   [
+    "graphite",
+    "#4d4f55"
+   ],
+   [
+    "dull brass",
+    "#a48c58"
+   ]
+  ],
+  "kit": "a palm-sized dark iron orb with black shadow curling slowly from its seams",
+  "variant": "shadow magic",
+  "work": "Magic: fights for show in the arena with shadow magic and drills her precise strikes in the Training Pit",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Cold",
+  "before": "A court battle sorceress who served a defeated general",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle closes round each wrist, the two joined by a short iron chain, and a hinged iron collar sits above her uniform collar, its front smooth and plain.",
+  "jobPiece": "an iron orb of shadow",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-5",
+  "name": "Korean wind-mage thrall",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A frightened Korean wind mage who trembles at the gate and casts far better than she believes.",
+  "personality": "timid, clumsy, gentle, gifted",
+  "expression": "a worried look with raised brows and a nervous half-smile",
+  "face": "a Korean face with fair skin and light freckles over the nose and cheeks, a soft adult oval face with a rounded nose, gentle brows and a full lower lip; wide grey-green eyes; mint-green hair in a fluffy windblown bob",
+  "body": "curvy",
+  "bodyText": "fair freckled skin, a soft hourglass figure with a full bust, a clear waist and round hips and thighs",
+  "mark": "",
+  "heightCm": 160,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a patched pale sage linen tunic with short sleeves, pulled snug at the waist by a flax cloth belt tied in a crooked bow at the back, over a short frayed dusk-teal skirt, with loose flax stockings, one slipping below the knee, and flat cloth shoes",
+  "palette": [
+   [
+    "pale sage",
+    "#a3b596"
+   ],
+   [
+    "flax",
+    "#d5c59c"
+   ],
+   [
+    "dusk teal",
+    "#567a7a"
+   ]
+  ],
+  "kit": "a large fan of long white and grey-green feathers, a pale swirl of wind curling round its edge",
+  "variant": "wind magic",
+  "work": "Magic: fights for show in the arena with wind magic and drills her gusts in the Training Pit",
+  "heritage": "korean",
+  "skin": "fair, freckled",
+  "dress": "western",
+  "disposition": "Fearful",
+  "before": "A windmill mage who kept the sails turning",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "She wears a rough hide cuff tied with cord round each wrist, the two cuffs separate, with no chain between them.",
+  "jobPiece": "a large feather fan",
+  "keepsake": ""
+ }
+]

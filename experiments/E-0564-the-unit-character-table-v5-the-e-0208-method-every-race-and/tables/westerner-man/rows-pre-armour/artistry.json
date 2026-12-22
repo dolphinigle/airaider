@@ -1,0 +1,202 @@
+[
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-1",
+  "name": "Roman kithara maestro",
+  "archetypeFamily": "aloof prince",
+  "twist": "A distant Roman kithara maestro who plays for no one in particular and silences every hall.",
+  "personality": "aloof, proud, refined, quiet, gifted",
+  "expression": "cool, half-lidded, faraway gaze",
+  "face": "a Roman face with clear fair skin, a strong straight nose running from the brow, a heavy square jaw under a close-trimmed black beard, and full, unsmiling lips; cool grey eyes, heavy-lidded under thick level black brows; long glossy black hair in heavy waves to the shoulder blades, gathered low at the nape in a pale gold cord, a slim gold circlet across the brow",
+  "body": "bara",
+  "bodyText": "a massive sculpted build, fair skin over a broad bare chest, heavy pecs, deep-cut abs and thick powerful arms",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "toga drape, open chest",
+  "clothes": "a wide pearl-white wool himation draped from the left shoulder and wrapped round the hips to the shins, leaving the right half of his chest and the right arm bare, edged with a pale gold meander border and pinned at the shoulder with a round gold brooch, worn over a knee-length midnight-teal under-tunic that shows at the hem, a pale gold armband on the bare upper arm, sandals with pale gold straps laced to mid-calf",
+  "palette": [
+   [
+    "midnight teal",
+    "#164a57"
+   ],
+   [
+    "pale gold",
+    "#e4c46a"
+   ],
+   [
+    "pearl",
+    "#f3efe6"
+   ]
+  ],
+  "kit": "a large gilded wooden kithara with seven strings, a carved sound box and tall curved arms, and a bone plectrum on a midnight-teal cord",
+  "variant": "kithara",
+  "work": "Artistry: plays kithara recitals for the company and its guests",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-2",
+  "name": "European masked tragedian",
+  "archetypeFamily": "masked mystery",
+  "twist": "A mysterious European stage actor who never removes his mask and moves every audience to tears.",
+  "personality": "secretive, graceful, intense, soft-spoken",
+  "expression": "a faint, sad smile below the mask, steady eyes",
+  "face": "a European face, pale, the upper half hidden by a white porcelain weeping mask with one painted lilac tear; cool grey eyes with long lashes show through it, above a fine narrow jaw, a pointed chin and well-shaped lips, clean-shaven; long black hair in a low tail tied with a lilac ribbon, a few loose strands at the temples",
+  "body": "slender",
+  "bodyText": "tall, slim and long-limbed, with light muscle, a long neck and pale skin",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "costume",
+  "clothingSubtype": "stage tragedian",
+  "clothes": "a full-length curtain-red velvet cloak with a ghost-lilac satin lining and a tasselled gold cord, over a pale lemon shirt with a deep ruffled front and long ruffled cuffs, slim high-waisted dark red breeches, lilac stockings and black buckled shoes",
+  "palette": [
+   [
+    "curtain red",
+    "#8f1230"
+   ],
+   [
+    "pale lemon",
+    "#f6efa8"
+   ],
+   [
+    "ghost lilac",
+    "#a99cc8"
+   ]
+  ],
+  "kit": "a blunt stage dagger with a glass-jewelled hilt, and two spare painted masks, one laughing and one raging, hung from his belt",
+  "variant": "masks and stage dagger",
+  "work": "Artistry: performs tragic plays and monologues on the tavern stage",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-3",
+  "name": "European tavern satirist",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A mocking European satirist who insults princes in verse and shares his coins with beggars.",
+  "personality": "mocking, sharp-witted, fearless, generous",
+  "expression": "a crooked, knowing grin with one brow raised",
+  "face": "a European face, fair and ruddy across the cheeks, with a strong hooked nose, heavy expressive brows and laugh lines; warm hazel eyes; unkempt chestnut waves to the ears, a moustache and a short pointed chestnut beard",
+  "body": "musclegut",
+  "bodyText": "thick arms and heavy shoulders, a big chest above a big round firm belly, fair ruddy skin",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "waistcoat straining over the belly",
+  "clothes": "a worn bottle-green velvet waistcoat splashed with old wine stains, its brass buttons straining over his round belly, an old-paper linen shirt with sleeves rolled tight above thick forearms, a loose wine-red neckerchief, snug wine-brown breeches and scuffed turn-down boots",
+  "palette": [
+   [
+    "bottle green",
+    "#285443"
+   ],
+   [
+    "wine",
+    "#7b2740"
+   ],
+   [
+    "old paper",
+    "#e5d6ae"
+   ]
+  ],
+  "kit": "a battered wooden hand-held hurdy-gurdy with a worn crank and a patched leather strap",
+  "variant": "hurdy-gurdy",
+  "work": "Artistry: sings mocking verses about the mighty to his hurdy-gurdy in the tavern",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-4",
+  "name": "European harpsichord virtuoso",
+  "archetypeFamily": "kuudere",
+  "twist": "An expressionless European harpsichord player whose careful music says everything he will not.",
+  "personality": "reserved, precise, quiet, secretly tender",
+  "expression": "calm and blank, with a soft, direct gaze",
+  "face": "a European face, very fair and even-toned, with high smooth cheekbones, a slim straight nose and a small unsmiling mouth, clean-shaven; clear blue eyes under straight brows; ash-brown hair in a smooth chin-length bob, one side tucked behind the ear",
+  "body": "lean",
+  "bodyText": "lean and neatly toned, with straight shoulders, a narrow waist, long fine-fingered hands and very fair skin",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted brocade doublet and hose",
+  "clothes": "a waist-length silver-grey brocade doublet cut close to every line of his chest and waist, with a high stiff collar, a row of small deep-violet buttons and narrow frost-white lace at the wrists, close white hose, and deep-violet shoes with silver buckles",
+  "palette": [
+   [
+    "silver grey",
+    "#aab0b8"
+   ],
+   [
+    "frost white",
+    "#f4f7fa"
+   ],
+   [
+    "deep violet",
+    "#4a3a78"
+   ]
+  ],
+  "kit": "a small waist-high harpsichord in deep violet lacquer, painted with white flowers, on slim turned legs",
+  "variant": "small painted harpsichord",
+  "work": "Artistry: plays harpsichord recitals and accompanies singers in the tavern",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-5",
+  "name": "Roman hornpipe dance-player",
+  "archetypeFamily": "gentle giant",
+  "twist": "A shy, massive Roman whose soft hornpipe tunes coax everyone gently onto the dance floor.",
+  "personality": "shy, kind, patient, warm",
+  "expression": "a small bashful smile with a light blush",
+  "face": "a Roman face, fair with pink cheeks, with a broad straight nose, a wide square jaw and a dimpled chin under light stubble; gentle green eyes; light brown hair in short soft curls",
+  "body": "bara",
+  "bodyText": "massive shoulders, a huge chest, thick arms and sculpted abs, fair skin",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted felt tunic with embroidered yoke",
+  "clothes": "a close moss-green felt pullover tunic to the hip, moulded over the great chest and sculpted waist, with a broad round yoke of berry-red embroidered flowers across the shoulders, long fitted sleeves ending in oat knitted cuffs, snug oat wool trousers wound below the knee with berry-red woven bands, soft brown ankle boots",
+  "palette": [
+   [
+    "moss",
+    "#66753a"
+   ],
+   [
+    "berry red",
+    "#b23347"
+   ],
+   [
+    "oat",
+    "#e4d5b5"
+   ]
+  ],
+  "kit": "a carved wooden hornpipe with a curved cow-horn bell and a berry-red cord",
+  "variant": "wooden hornpipe",
+  "work": "Artistry: plays dance tunes on the hornpipe for the tavern's dance floor",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "northern"
+ }
+]

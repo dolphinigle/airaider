@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-1",
+  "name": "Wolfkin plains bolas huntress",
+  "archetypeFamily": "free spirit",
+  "twist": "A far-travelling wolfkin who hunts with whirling bolas and sleeps wherever the plains are widest.",
+  "personality": "independent, calm, observant, easy-going",
+  "expression": "a relaxed, closed-mouth smile, eyes on the distance",
+  "face": "copper-brown skin, a long oval adult face with high wide cheekbones, a straight strong nose and full lips; two long black braids wound with turquoise-blue cord, a centre parting; far-seeing dark brown eyes with a slight squint; dark grey wolf ears with paler inner fur",
+  "body": "athletic",
+  "bodyText": "toned, sporty build with firm shoulders, a lean flat stomach and strong runner's thighs; smooth copper-brown skin; a thick dark grey wolf tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped poncho-top with short breeches",
+  "clothes": "a cropped woven poncho-top in brick-red and maize stripes with a short fringed hem, over a plain brick-red chest band; bare waist and arms; short fitted tan hide riding breeches with a turquoise-blue woven belt; bare thighs, soft knee-high hide riding boots laced with blue cord",
+  "palette": [
+   [
+    "brick stripe",
+    "#c4553a"
+   ],
+   [
+    "maize",
+    "#f0c95e"
+   ],
+   [
+    "turquoise blue",
+    "#2a9ab0"
+   ]
+  ],
+  "kit": "three-stone bolas of braided leather cord with round hide-wrapped stones, a spare set looped at the belt",
+  "variant": "three-stone bolas",
+  "work": "animal handling: feeds, grooms and leads the herd animals out to graze"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-2",
+  "name": "Wolfkin pot-launcher tinkerer",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A keen wolfkin tinkerer who fires clay pots from a spring-arm launcher and takes notes after each.",
+  "personality": "curious, focused, talkative about her work, reclusive",
+  "expression": "bright-eyed and eager, lips parted as if about to explain",
+  "face": "light skin with a warm flush on the cheeks, a soft heart-shaped adult face with a short rounded nose and thick, expressive brows; dark teal hair in a messy bun with loose strands at the temples and nape; large excited amber eyes behind round brass-rimmed spectacles; grey-brown wolf ears, slightly ruffled",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, soft arms with a little working muscle; light skin; a fluffy grey-brown wolf tail",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug work jersey with a tool harness",
+  "clothes": "a snug ribbed leaf-green wool jersey with a high rolled neck and sleeves pushed to the elbows; an amber leather tool harness crossing the shoulders and buckled at the waist, hung with small wrenches and springs at the sides; sturdy violet-grey canvas overtrousers with patched knees, tucked into heavy brown work boots",
+  "palette": [
+   [
+    "workshop green",
+    "#73a55f"
+   ],
+   [
+    "violet grey",
+    "#6e6496"
+   ],
+   [
+    "amber",
+    "#f5af3c"
+   ]
+  ],
+  "kit": "a stocky wood-and-brass spring-arm launcher with a cupped throwing arm, a padded satchel of round clay pots, a small blank-covered notebook",
+  "variant": "spring pot launcher",
+  "work": "crafting: builds wooden cranks, pulleys and crates in the workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-3",
+  "name": "Wolfkin chain-dart acrobat",
+  "archetypeFamily": "trickster",
+  "twist": "A teasing wolfkin acrobat who fights with a hidden chain dart and loves a surprised face.",
+  "personality": "playful, teasing, quick-witted, confident",
+  "expression": "a sly, one-sided smile with one brow raised",
+  "face": "golden light skin, a narrow adult face with a pointed chin, a fine upturned nose and a wide, mobile mouth; short wavy plum-dyed hair swept to one side, ending at the cheekbones; tilted, mischievous seafoam-green eyes with dark lashes; near-black wolf ears, small tangerine drop earrings",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light, supple acrobat's muscle; golden light skin on bare arms and shoulders; a slim near-black wolf tail",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "harlequin bodysuit",
+  "clothes": "a sleeveless full-length bodysuit of fitted matt cloth in plum and darker plum harlequin diamonds, a line of seafoam diamonds down each side and laced closed at the back; a short ruffled seafoam collar; a narrow tangerine sash tied at one hip; bare arms with plum cloth wrist wraps; soft flat ankle boots in tangerine suede",
+  "palette": [
+   [
+    "harlequin plum",
+    "#5f2d6f"
+   ],
+   [
+    "seafoam",
+    "#9fe0c8"
+   ],
+   [
+    "tangerine",
+    "#f59031"
+   ]
+  ],
+  "kit": "a slim steel dart on a long fine chain, a seafoam silk tail tied behind the dart head",
+  "variant": "silk-tailed chain dart",
+  "work": "roguery: charms and entertains the Salon's guests as a courtier"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-4",
+  "name": "Wolfkin royal rocket mistress",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A haughty wolfkin mistress of the royal fireworks who fires brass rockets and expects warm applause.",
+  "personality": "haughty, proud, exacting, generous when praised",
+  "expression": "chin raised, a satisfied, superior smile",
+  "face": "fair skin, a stately adult face with a defined jaw, a slender high-bridged nose, arched copper brows and rose-painted lips; long wavy copper-gold hair falling past the shoulders under a small, low deep-rose cocked hat with gold edging; proud bright green eyes; copper wolf ears standing clear on either side of the hat",
+  "body": "voluptuous",
+  "bodyText": "a statuesque figure with a very full bust, a firm waist, wide hips and soft strong thighs; fair skin; a full, well-brushed copper wolf tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "military",
+  "clothingSubtype": "belted full-length artillery greatcoat",
+  "clothes": "an ankle-length royal-rose wool artillery greatcoat buttoned shut down one side from throat to knee, a broad ice-blue storm collar laid flat over the shoulders, a wide gold-buckled white belt drawing in the waist above a heavy flaring skirt, a slanting gold cord from shoulder to belt, thick ice-blue leather gunner's gauntlets to the elbow, dark brown boots; only her face and throat show",
+  "palette": [
+   [
+    "royal rose",
+    "#b9325f"
+   ],
+   [
+    "ice blue",
+    "#b4d7f0"
+   ],
+   [
+    "hunt gold",
+    "#cda54b"
+   ]
+  ],
+  "kit": "a hand-held engraved brass rocket tube with a wooden grip and flintlock striker, a hip case of slim paper-wrapped rockets",
+  "variant": "brass rocket tube",
+  "work": "leadership: drills the company's recruits in formation as their trainer"
+ }
+]

@@ -15,7 +15,7 @@
   "mark": "",
   "heightCm": 187,
   "bulge": "none",
-  "clothingFamily": "armored",
+  "clothingFamily": "armored, heavy",
   "clothingSubtype": "banded legionary cuirass with bare arms",
   "clothes": "a banded blued-iron cuirass closely shaped to his broad chest and waist, over a short-sleeved wine-red wool tunic that leaves his thick forearms bare, a long saffron wool cloak pinned at one shoulder, a skirt of brown leather strips to mid-thigh, bare knees, blued-iron greaves and strapped leather sandals",
   "palette": [
@@ -55,9 +55,9 @@
   "mark": "",
   "heightCm": 185,
   "bulge": "none",
-  "clothingFamily": "armored",
-  "clothingSubtype": "rough iron belly plate with spiked collar",
-  "clothes": "a rough dark iron plate hammered to the curve of his big round belly, a wide spiked iron collar, thick dusty-rose quilted padding showing at the neck, shoulders and hips, tight olive hide sleeves straining over his arms, heavy olive hide trousers with iron knee plates, and broad iron-toed boots",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "full plate, spiked raw-iron plate, orcish dress",
+  "clothes": "brutal raw dark iron full plate covering him from neck to foot, a thick breastplate and one great rounded belly plate buckled shut over his big round belly, huge domed shoulder plates each set with three short iron spikes, a wide spiked iron collar standing clear of the jaw, heavy plated arms and blunt gauntlets, broad leg plates with spiked knees, dusty-rose quilted padding and olive hide straps showing at the joints, broad iron boots",
   "palette": [
    [
     "raw iron",
@@ -95,9 +95,9 @@
   "mark": "",
   "heightCm": 179,
   "bulge": "none",
-  "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "fitted arming doublet",
-  "clothes": "a close leaf-green quilted arming doublet laced down the front and snug over his chest and arms, an oat linen shirt collar open at the throat, two saddle-brown leather belts at his trim waist, fitted oat wool hose, brown leather gloves and soft knee-high brown boots",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "padded arming jack, sleeveless with leather shoulder caps, western dress",
+  "clothes": "a sleeveless leaf-green padded arming jack quilted in tall pointed ovals, thick and snug over his chest and abs and ending at the hips, buckled shut down the front with four saddle-brown leather straps, rounded saddle-brown hardened-leather caps on both shoulders, an oat linen shirt with sleeves rolled above the elbows, brown leather bracers, fitted oat wool hose, soft knee-high brown boots",
   "palette": [
    [
     "leaf green",
@@ -135,17 +135,17 @@
   "mark": "",
   "heightCm": 175,
   "bulge": "large",
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "gladiator strap harness with short breeches",
-  "clothes": "two black leather straps crossed over his bare chest and joined by a round bronze disc, bare abs and arms, a wide black belt with a plain bronze buckle and nothing hanging from it, short fitted flame-red wool breeches, bare thighs, bright bronze greaves over black leg wraps, a black leather wrap on his sword arm and strapped sandals",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "boiled-leather gladiator's cuirass with three bronze discs, western dress",
+  "clothes": "a sleeveless black boiled-leather cuirass fitted hard over his chest and abs and ending at the waist, three large round bronze discs riveted across the front in a triangle, buckled shut at both sides, a thick flame-red padded guard strapped down the whole sword arm, the other arm bare, a wide black belt with a plain bronze buckle and nothing hanging from it, short fitted flame-red wool breeches, bare thighs, bright bronze greaves over black leg wraps, strapped sandals",
   "palette": [
-   [
-    "flame red",
-    "#e63b24"
-   ],
    [
     "strap black",
     "#2a2422"
+   ],
+   [
+    "flame red",
+    "#e63b24"
    ],
    [
     "bright bronze",

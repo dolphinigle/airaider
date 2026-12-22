@@ -1,0 +1,1227 @@
+[
+ {
+  "id": "mining-5",
+  "name": "Roman deep-tunnel survivor",
+  "twist": "A stubborn Roman miner who has outlasted the worst tunnels and still goes first into unsafe ground.",
+  "job": "Mining (work skill)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "bronze scale cape and breastplate",
+   "clothes": "a fitted aged-bronze breastplate with a plain ridged front, a short shoulder cape of overlapping bronze scales, a coal-black leather work skirt to the knee, split at one side to mid-thigh over black fitted breeches, a brick-rose wool sash under a heavy tool belt, coal-black leather gloves and iron-toed boots; bare upper arms",
+   "palette": [
+    [
+     "aged bronze",
+     "#8f6a35"
+    ],
+    [
+     "coal",
+     "#26262a"
+    ],
+    [
+     "brick rose",
+     "#b56a5c"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "bronze scale cape and breastplate",
+   "clothes": "a fitted aged-bronze breastplate with a plain ridged front, a short shoulder cape of overlapping bronze scales, a coal-black leather work skirt to the knee, split at one side to mid-thigh over black fitted breeches, a brick-rose wool sash under a heavy tool belt, coal-black leather gloves and iron-toed boots; bare upper arms",
+   "palette": [
+    [
+     "aged bronze",
+     "#8f6a35"
+    ],
+    [
+     "coal",
+     "#26262a"
+    ],
+    [
+     "brick rose",
+     "#b56a5c"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "intimidation-2",
+  "name": "Roman pit trainer",
+  "twist": "A growling Roman pit trainer who complains about everyone and never lets a beginner get hurt.",
+  "job": "Intimidation (work skill)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "rough iron plate over clothes",
+   "clothes": "a rounded belly plate of rough hammered iron strapped over a sleeveless mud-red padded tunic, iron shoulder guards with short blunt spikes, a heavy mud-red hide skirt to the knee with iron studs, a plaited straw-coloured rope belt, straw-coloured linen forearm wraps and thick hide boots; the strong upper arms are bare",
+   "palette": [
+    [
+     "rough iron",
+     "#62605d"
+    ],
+    [
+     "mud red",
+     "#8a4233"
+    ],
+    [
+     "straw",
+     "#d5b870"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "rough iron plate over clothes",
+   "clothes": "a rounded belly plate of rough hammered iron strapped over a sleeveless mud-red padded tunic, iron shoulder guards with short blunt spikes, a heavy mud-red hide skirt to the knee with iron studs, a plaited straw-coloured rope belt, straw-coloured linen forearm wraps and thick hide boots; the strong upper arms are bare",
+   "palette": [
+    [
+     "rough iron",
+     "#62605d"
+    ],
+    [
+     "mud red",
+     "#8a4233"
+    ],
+    [
+     "straw",
+     "#d5b870"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "two-handed-heavy-1",
+  "name": "European greatsword knight",
+  "twist": "A calm European knight who lets her enormous greatsword speak and shields those behind her.",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "full plate with surcoat",
+   "clothes": "full silver-grey fluted plate armour shaped close at the waist, rounded pauldrons, plate gauntlets and greaves, under a sleeveless dark blue surcoat split at the front to mid-thigh, an oak-brown leather sword belt, no helmet",
+   "palette": [
+    [
+     "plate silver",
+     "#b7bec8"
+    ],
+    [
+     "knight blue",
+     "#22407a"
+    ],
+    [
+     "oak",
+     "#7a5a38"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate with surcoat",
+   "clothes": "full silver-grey fluted plate armour shaped close at the waist, rounded pauldrons, plate gauntlets and greaves, under a sleeveless dark blue surcoat split at the front to mid-thigh, an oak-brown leather sword belt, no helmet",
+   "palette": [
+    [
+     "plate silver",
+     "#b7bec8"
+    ],
+    [
+     "knight blue",
+     "#22407a"
+    ],
+    [
+     "oak",
+     "#7a5a38"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "polearm-1",
+  "name": "Roman partisan harbour guard",
+  "twist": "A silent Roman harbour guard who watches the great chain with her partisan and never leaves her post.",
+  "job": "Polearm (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "long mail shirt with a hooded shoulder cape",
+   "clothes": "a knee-length shirt of bright steel mail with elbow-length sleeves, drawn in by a wide strap-brown leather belt, a short sea-green wool shoulder cape with its hood down, sea-green trousers wrapped to the knee with brown leather bands, brown leather bracers and sturdy ankle boots; forearms partly bare",
+   "palette": [
+    [
+     "mail steel",
+     "#9ea3a8"
+    ],
+    [
+     "sea green",
+     "#2f7f74"
+    ],
+    [
+     "strap brown",
+     "#6b4429"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "long mail shirt with a hooded shoulder cape",
+   "clothes": "a knee-length shirt of bright steel mail with elbow-length sleeves, drawn in by a wide strap-brown leather belt, a short sea-green wool shoulder cape with its hood down, sea-green trousers wrapped to the knee with brown leather bands, brown leather bracers and sturdy ankle boots; forearms partly bare",
+   "palette": [
+    [
+     "mail steel",
+     "#9ea3a8"
+    ],
+    [
+     "sea green",
+     "#2f7f74"
+    ],
+    [
+     "strap brown",
+     "#6b4429"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "weapon-and-shield-1",
+  "name": "Roman shield-wall centurion",
+  "twist": "A steadfast Roman centurion who plants her tall shield and has never yielded a gate.",
+  "job": "Weapon and shield (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "bronze muscle cuirass with bare arms",
+   "clothes": "a polished bronze muscle cuirass moulded to the waist, a bronze gorget with a low embossed crest, a pale sky-blue wool tunic showing at the short sleeves and hem, a deep porphyry-purple skirt of studded leather straps to mid-thigh, bronze greaves over laced brown boots, forearms and thighs bare",
+   "palette": [
+    [
+     "centurion bronze",
+     "#b07d3c"
+    ],
+    [
+     "porphyry",
+     "#6a1f4a"
+    ],
+    [
+     "pale sky",
+     "#cfe3f0"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "bronze muscle cuirass with bare arms",
+   "clothes": "a polished bronze muscle cuirass moulded to the waist, a bronze gorget with a low embossed crest, a pale sky-blue wool tunic showing at the short sleeves and hem, a deep porphyry-purple skirt of studded leather straps to mid-thigh, bronze greaves over laced brown boots, forearms and thighs bare",
+   "palette": [
+    [
+     "centurion bronze",
+     "#b07d3c"
+    ],
+    [
+     "porphyry",
+     "#6a1f4a"
+    ],
+    [
+     "pale sky",
+     "#cfe3f0"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "weapon-and-shield-3",
+  "name": "European mirror-shield countess",
+  "twist": "A grand European countess who fights behind a mirrored heater shield and demands proper introductions.",
+  "job": "Weapon and shield (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "sculpted plate over a battle gown",
+   "clothes": "a sculpted white breastplate with rose-enamel petal ridges and gold edging, closed high over the chest and leaving both shoulders bare, white-and-rose plate gauntlets to above the elbow, flared petal-shaped hip plates, a long full rose battle gown trimmed with white lace and split in front to mid-thigh, white plate greaves and heeled sabatons",
+   "palette": [
+    [
+     "rose enamel",
+     "#e79ab0"
+    ],
+    [
+     "white plate",
+     "#f6f4f2"
+    ],
+    [
+     "royal gold",
+     "#d8b044"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "sculpted plate over a battle gown",
+   "clothes": "a sculpted white breastplate with rose-enamel petal ridges and gold edging, closed high over the chest and leaving both shoulders bare, white-and-rose plate gauntlets to above the elbow, flared petal-shaped hip plates, a long full rose battle gown trimmed with white lace and split in front to mid-thigh, white plate greaves and heeled sabatons",
+   "palette": [
+    [
+     "rose enamel",
+     "#e79ab0"
+    ],
+    [
+     "white plate",
+     "#f6f4f2"
+    ],
+    [
+     "royal gold",
+     "#d8b044"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "single-weapon-3",
+  "name": "European longsword captain",
+  "twist": "A bold European captain who raises her longsword once and the whole company follows.",
+  "job": "Single weapon (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "polished half-plate",
+   "clothes": "polished steel half-plate shaped to the waist, with a plain breastplate, layered shoulder plates, full arm plates and gauntlets, over a high-collared buff arming jacket; a captain-green cape fastened over the left shoulder and falling to the hip; fitted buff riding breeches, a brown sword belt and tall brown boots with steel knee plates; head bare",
+   "palette": [
+    [
+     "captain green",
+     "#1f6b4a"
+    ],
+    [
+     "polished steel",
+     "#cfd4da"
+    ],
+    [
+     "buff",
+     "#e1c898"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "polished half-plate",
+   "clothes": "polished steel half-plate shaped to the waist, with a plain breastplate, layered shoulder plates, full arm plates and gauntlets, over a high-collared buff arming jacket; a captain-green cape fastened over the left shoulder and falling to the hip; fitted buff riding breeches, a brown sword belt and tall brown boots with steel knee plates; head bare",
+   "palette": [
+    [
+     "captain green",
+     "#1f6b4a"
+    ],
+    [
+     "polished steel",
+     "#cfd4da"
+    ],
+    [
+     "buff",
+     "#e1c898"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "melee-unorthodox-3",
+  "name": "European prison-chain fighter",
+  "twist": "A dogged European who fought her way out of prison with its chains and kept them.",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "mismatched iron plates over clothes",
+   "clothes": "a sleeveless prison-canvas tunic cut off at mid-thigh over snug canvas trousers, a dented raw-iron breastplate strapped on with rust-orange leather, one large riveted pauldron on the left shoulder, a single iron thigh plate on the right leg, a heavy belt of linked open shackles and iron-capped boots; both arms bare",
+   "palette": [
+    [
+     "prison canvas",
+     "#b3a78f"
+    ],
+    [
+     "raw iron",
+     "#4e5154"
+    ],
+    [
+     "rust orange",
+     "#b65a28"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "mismatched iron plates over clothes",
+   "clothes": "a sleeveless prison-canvas tunic cut off at mid-thigh over snug canvas trousers, a dented raw-iron breastplate strapped on with rust-orange leather, one large riveted pauldron on the left shoulder, a single iron thigh plate on the right leg, a heavy belt of linked open shackles and iron-capped boots; both arms bare",
+   "palette": [
+    [
+     "prison canvas",
+     "#b3a78f"
+    ],
+    [
+     "raw iron",
+     "#4e5154"
+    ],
+    [
+     "rust orange",
+     "#b65a28"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "bow-4",
+  "name": "European tournament archer",
+  "twist": "A fiercely proud European archer who trains until dusk to outshoot one old tournament partner.",
+  "job": "Bow (Ranged fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "half breastplate with one armoured shoulder",
+   "clothes": "a blued-steel half breastplate strapped across the left side of a fitted tournament doublet quartered in green and white, one layered blued-steel shoulder plate, the right sleeve rolled above a bare forearm, close white breeches, a green leather belt and tall green boots with steel knee guards",
+   "palette": [
+    [
+     "tournament green",
+     "#2fa05a"
+    ],
+    [
+     "white",
+     "#f6f3ee"
+    ],
+    [
+     "blued steel",
+     "#4a6384"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "half breastplate with one armoured shoulder",
+   "clothes": "a blued-steel half breastplate strapped across the left side of a fitted tournament doublet quartered in green and white, one layered blued-steel shoulder plate, the right sleeve rolled above a bare forearm, close white breeches, a green leather belt and tall green boots with steel knee guards",
+   "palette": [
+    [
+     "tournament green",
+     "#2fa05a"
+    ],
+    [
+     "white",
+     "#f6f3ee"
+    ],
+    [
+     "blued steel",
+     "#4a6384"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "crossbow-3",
+  "name": "European castle crossbow guard",
+  "twist": "An anxious European castle guard who triple-checks her crossbow and then shoots perfectly.",
+  "job": "Crossbow (Ranged fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "half-mail with tabard and kettle hat",
+   "clothes": "a short-sleeved grey mail shirt to the hip under a pale yellow tabard with a plain castle-blue border, belted at the waist; castle-blue quilted sleeves and fitted quilted leggings; brown leather knee boots, and a brightly polished wide-brimmed steel kettle hat",
+   "palette": [
+    [
+     "tabard yellow",
+     "#f5dd7a"
+    ],
+    [
+     "mail grey",
+     "#a3a8ae"
+    ],
+    [
+     "castle blue",
+     "#3c5a8c"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "half-mail with tabard and kettle hat",
+   "clothes": "a short-sleeved grey mail shirt to the hip under a pale yellow tabard with a plain castle-blue border, belted at the waist; castle-blue quilted sleeves and fitted quilted leggings; brown leather knee boots, and a brightly polished wide-brimmed steel kettle hat",
+   "palette": [
+    [
+     "tabard yellow",
+     "#f5dd7a"
+    ],
+    [
+     "mail grey",
+     "#a3a8ae"
+    ],
+    [
+     "castle blue",
+     "#3c5a8c"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "lightning-4",
+  "name": "Roman storm-wall guard",
+  "twist": "A grave Roman storm guard who stands on the highest wall and takes the thunder first.",
+  "job": "Lightning (Magic fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "scale hauberk with ridged shoulder plates",
+   "clothes": "a sleeveless dark copper scale hauberk shaped to the waist and ending at mid-thigh, large copper shoulder plates with raised lightning-shaped ridges, a high copper gorget, bare upper arms above scaled copper forearm guards, a wide thundercloud-grey leather belt, a heavy blue-grey wool skirt to the calf with a pale-bolt border and a side slit to mid-thigh, and copper greaves over dark boots",
+   "palette": [
+    [
+     "dark copper",
+     "#8a5233"
+    ],
+    [
+     "thundercloud",
+     "#4c5a6e"
+    ],
+    [
+     "pale bolt",
+     "#e9f0c9"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "scale hauberk with ridged shoulder plates",
+   "clothes": "a sleeveless dark copper scale hauberk shaped to the waist and ending at mid-thigh, large copper shoulder plates with raised lightning-shaped ridges, a high copper gorget, bare upper arms above scaled copper forearm guards, a wide thundercloud-grey leather belt, a heavy blue-grey wool skirt to the calf with a pale-bolt border and a side slit to mid-thigh, and copper greaves over dark boots",
+   "palette": [
+    [
+     "dark copper",
+     "#8a5233"
+    ],
+    [
+     "thundercloud",
+     "#4c5a6e"
+    ],
+    [
+     "pale bolt",
+     "#e9f0c9"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "fae-4",
+  "name": "European summer-fairy knight",
+  "twist": "A distant European knight of the summer fairies who keeps her sworn bargain without complaint.",
+  "job": "Fae (Spirit fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "beetle-shell plate",
+   "clothes": "a close-fitting breastplate of glossy beetle-green shell with a gold sheen and a ridge down the centre, rounded wing-case shoulder plates edged in shell gold, slim forearm guards, a fitted pale summer-haze undersuit showing at the upper arms and thighs, short overlapping hip plates, slender green greaves and a gauzy haze-lilac half-skirt falling behind like folded insect wings",
+   "palette": [
+    [
+     "beetle green",
+     "#1f7f5c"
+    ],
+    [
+     "shell gold",
+     "#bfae3a"
+    ],
+    [
+     "summer haze",
+     "#e8dff0"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "beetle-shell plate",
+   "clothes": "a close-fitting breastplate of glossy beetle-green shell with a gold sheen and a ridge down the centre, rounded wing-case shoulder plates edged in shell gold, slim forearm guards, a fitted pale summer-haze undersuit showing at the upper arms and thighs, short overlapping hip plates, slender green greaves and a gauzy haze-lilac half-skirt falling behind like folded insect wings",
+   "palette": [
+    [
+     "beetle green",
+     "#1f7f5c"
+    ],
+    [
+     "shell gold",
+     "#bfae3a"
+    ],
+    [
+     "summer haze",
+     "#e8dff0"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "holy-3",
+  "name": "Roman sun-standard paladin",
+  "twist": "A commanding Roman paladin who raises her sunlit standard and gives every soldier new heart.",
+  "job": "Holy (Spirit fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "breastplate with strap skirt",
+   "clothes": "a gilded sun-gold cuirass with raised sun rays spreading from the centre, small rounded gold shoulder plates, a dawn-pink cloak hanging behind from two round clasps, a knee-length skirt of sky-enamel blue leather straps tipped with gold over a short white underskirt, gold forearm guards, gilded greaves over laced sandals; her upper arms and knees are bare",
+   "palette": [
+    [
+     "sun gold",
+     "#f2bd3a"
+    ],
+    [
+     "dawn pink",
+     "#f4a6a0"
+    ],
+    [
+     "sky enamel",
+     "#2f78c0"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "breastplate with strap skirt",
+   "clothes": "a gilded sun-gold cuirass with raised sun rays spreading from the centre, small rounded gold shoulder plates, a dawn-pink cloak hanging behind from two round clasps, a knee-length skirt of sky-enamel blue leather straps tipped with gold over a short white underskirt, gold forearm guards, gilded greaves over laced sandals; her upper arms and knees are bare",
+   "palette": [
+    [
+     "sun gold",
+     "#f2bd3a"
+    ],
+    [
+     "dawn pink",
+     "#f4a6a0"
+    ],
+    [
+     "sky enamel",
+     "#2f78c0"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "holy-4",
+  "name": "European last-of-her-order crusader",
+  "twist": "A weary European crusader whose light still burns although she has buried most of her order.",
+  "job": "Holy (Spirit fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "battered plate with torn tabard",
+   "clothes": "thick battered-iron plate, dark and dented, with a riveted breastplate, one large jagged shoulder plate and one smaller one, heavy iron gauntlets and knee-high iron boots, over a torn faded-blue tabard with a frayed hem at the knee, dark padded trousers, a heavy iron chain wound twice as a belt and closed with a dull ember-orange clasp; only her face and throat show",
+   "palette": [
+    [
+     "battered iron",
+     "#54565a"
+    ],
+    [
+     "faded order blue",
+     "#5f86bd"
+    ],
+    [
+     "dying ember",
+     "#e0602a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "battered plate with torn tabard",
+   "clothes": "thick battered-iron plate, dark and dented, with a riveted breastplate, one large jagged shoulder plate and one smaller one, heavy iron gauntlets and knee-high iron boots, over a torn faded-blue tabard with a frayed hem at the knee, dark padded trousers, a heavy iron chain wound twice as a belt and closed with a dull ember-orange clasp; only her face and throat show",
+   "palette": [
+    [
+     "battered iron",
+     "#54565a"
+    ],
+    [
+     "faded order blue",
+     "#5f86bd"
+    ],
+    [
+     "dying ember",
+     "#e0602a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "draconic-1",
+  "name": "European dragon-oath knight",
+  "twist": "A resolute European dragon knight who shares an iron oath with a grey mountain dragon.",
+  "job": "Draconic (Spirit fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "dragon-scale plate with a war skirt",
+   "clothes": "fitted cuirass of overlapping dragon-grey scale plates, pauldrons with short swept-back horns, scaled gauntlets and greaves, a black padded arming coat showing at the neck and elbows, a wide black belt, and a heavy mountain-ochre wool war skirt to the knee, split at the sides over black breeches; no helmet",
+   "palette": [
+    [
+     "dragon grey",
+     "#7b8288"
+    ],
+    [
+     "mountain ochre",
+     "#b9822f"
+    ],
+    [
+     "oath black",
+     "#222428"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "dragon-scale plate with a war skirt",
+   "clothes": "fitted cuirass of overlapping dragon-grey scale plates, pauldrons with short swept-back horns, scaled gauntlets and greaves, a black padded arming coat showing at the neck and elbows, a wide black belt, and a heavy mountain-ochre wool war skirt to the knee, split at the sides over black breeches; no helmet",
+   "palette": [
+    [
+     "dragon grey",
+     "#7b8288"
+    ],
+    [
+     "mountain ochre",
+     "#b9822f"
+    ],
+    [
+     "oath black",
+     "#222428"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "animal-companion-3",
+  "name": "European lynx berserker",
+  "twist": "A mild European weaver of baskets who becomes as savage as her lynx when battle begins.",
+  "job": "Animal companion (Spirit fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "barbarian hide-and-bone armour, bare midriff",
+   "clothes": "a short, rigid breastplate of dark brown hide faced with rows of pale bone plates, ending above a bare midriff; thick tawny spotted lynx-fur shoulder pieces, war-green cloth wraps from wrist to elbow, a knee-length dark berry hide kilt over short fitted hide breeches, a braided war-green belt and fur-topped hide boots",
+   "palette": [
+    [
+     "lynx tawny",
+     "#c4915a"
+    ],
+    [
+     "war green",
+     "#6fae3f"
+    ],
+    [
+     "dark berry",
+     "#5c1f3d"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "skimpy",
+   "clothingSubtype": "barbarian hide-and-bone armour, bare midriff",
+   "clothes": "a short, rigid breastplate of dark brown hide faced with rows of pale bone plates, ending above a bare midriff; thick tawny spotted lynx-fur shoulder pieces, war-green cloth wraps from wrist to elbow, a knee-length dark berry hide kilt over short fitted hide breeches, a braided war-green belt and fur-topped hide boots",
+   "palette": [
+    [
+     "lynx tawny",
+     "#c4915a"
+    ],
+    [
+     "war green",
+     "#6fae3f"
+    ],
+    [
+     "dark berry",
+     "#5c1f3d"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "leadership-5",
+  "name": "European black-plate drill trainer",
+  "twist": "A grandiose European drill trainer who recruits soldiers for a destiny only she has read.",
+  "job": "Leadership (work skill)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "black fluted half-plate",
+   "clothes": "black steel half-plate with sharp fluted ridges, a fitted breastplate, pointed shoulder plates and full gauntlets, a short black cape lined in crimson and clasped at one shoulder, a pleated ash-lilac arming skirt to the knee with a crimson hem, black hose and plated knee boots",
+   "palette": [
+    [
+     "black steel",
+     "#23242b"
+    ],
+    [
+     "crimson",
+     "#c01830"
+    ],
+    [
+     "ash lilac",
+     "#a79bb5"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate: black Gothic plate with fan-shaped flutes and a long cape, western dress",
+   "clothes": "a full suit of black steel Gothic plate, its closed breastplate shaped to her bust and narrow waist with sharp flutes spreading upward like an open fan, pointed belly plates buckled at both sides, every edge lined in crimson enamel, tall pointed shoulder plates, full plate arms with winged elbow guards and clawed gauntlets, long pointed hip plates over plated thighs, winged knee guards, greaves and sharp-toed steel boots, a high ash-lilac silk collar at the throat and a long black cape lined in crimson; only the face bare, no helmet",
+   "palette": [
+    [
+     "black steel",
+     "#23242b"
+    ],
+    [
+     "crimson",
+     "#c01830"
+    ],
+    [
+     "ash lilac",
+     "#a79bb5"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "fire-2",
+  "name": "Roman fireball vanguard",
+  "twist": "A fierce Roman who breathes courage into the ranks and hurls fireballs from bronze gauntlets.",
+  "job": "Fire (Magic fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "cropped cuirass with bare midriff",
+   "clothes": "a cropped red-bronze cuirass with raised dragon-rib ridges and a scaled collar, ending above a bare midriff; a broad smoke-brown leather belt with flame-cut red-bronze tassets over fitted smoke-brown leather shorts, ridged bronze greaves over dark boots, fire-yellow cloth showing at the armour's edges; upper arms and thighs bare",
+   "palette": [
+    [
+     "red bronze",
+     "#a64b2a"
+    ],
+    [
+     "fire yellow",
+     "#ffc02e"
+    ],
+    [
+     "smoke brown",
+     "#3d2c28"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate: red-bronze dragon plate with flame-cut edges, dragonkin dress",
+   "clothes": "a full suit of polished red-bronze plate, its closed breastplate shaped to her bust with raised dragon-rib ridges curving down to the waist, overlapping belly bands buckled at both sides, a scaled bronze collar, rounded shoulder plates cut into flame points, fully plated arms, a short skirt of flame-shaped bronze hip plates over plated thighs, ridged knee guards, greaves and bronze-toed boots, smoke-brown leather showing at the joints and a fire-yellow cloth sash knotted at one hip; only the face bare, no helmet",
+   "palette": [
+    [
+     "red bronze",
+     "#a64b2a"
+    ],
+    [
+     "fire yellow",
+     "#ffc02e"
+    ],
+    [
+     "smoke brown",
+     "#3d2c28"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "bow-1",
+  "name": "European greenwood archer",
+  "twist": "A kind European forest archer who aims to frighten and hopes nobody needs to be hurt.",
+  "job": "Bow (Ranged fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "revealing",
+   "clothingSubtype": "off-shoulder dress with side cutouts",
+   "clothes": "a spring-green archer's dress with bare shoulders and a fitted, lined bodice, the sides open and laced with leaf-shaped ties over bare skin, a flared skirt to mid-thigh over birch-white shorts, a bluebell sash, a birch leather bracer and soft birch suede boots to the calf",
+   "palette": [
+    [
+     "spring leaf",
+     "#a8cf7d"
+    ],
+    [
+     "birch",
+     "#eee7d8"
+    ],
+    [
+     "bluebell",
+     "#6d78c9"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "hooded ranger leathers: bare-shouldered leaf-tooled forest armour, elven dress",
+   "clothes": "a spring-green leather ranger's cuirass tooled all over with fine leaf veins, thick and firm over the chest and belly, shaped to her bust and waist and buckled shut up the front with five small wooden-toggled straps, a short birch-white suede hood and collar lying open at the neck, bare shoulders, long birch leather bracers laced to the elbow, a bluebell cloth belt, a short skirt of long green leather leaves to the upper thigh over birch-white shorts, a band of bare thigh and tall soft birch suede boots over the knee",
+   "palette": [
+    [
+     "spring leaf",
+     "#a8cf7d"
+    ],
+    [
+     "birch",
+     "#eee7d8"
+    ],
+    [
+     "bluebell",
+     "#6d78c9"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "single-weapon-4",
+  "name": "European scimitar wanderer",
+  "twist": "A roaming European sword-for-hire who follows warm roads and never signs a second contract.",
+  "job": "Single weapon (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "revealing",
+   "clothingSubtype": "open vest over a bust wrap",
+   "clothes": "an open, sleeveless dune-coloured desert vest with indigo stitched borders over a snug, thickly wound sunset-pink bust wrap; a low sunset-pink sash knotted at one side, wide flowing indigo trousers gathered at the ankle, flat tan leather sandals and a tan leather wrist guard; bare midriff and arms",
+   "palette": [
+    [
+     "dune",
+     "#e8cf9a"
+    ],
+    [
+     "sunset pink",
+     "#e8787a"
+    ],
+    [
+     "indigo",
+     "#31407f"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "boiled-leather cuirass: star-stamped desert rider's armour with flowing trousers, southern dress",
+   "clothes": "a sleeveless indigo boiled-leather cuirass stamped all over with eight-pointed stars, moulded to her bust and waist from a small cleavage opening down to a rounded hem at the hip and buckled shut down the right side with brass buckles, one curved indigo leather shoulder guard on the sword arm, the other shoulder bare, a wide sunset-pink sash knotted at one side, loose dune-coloured cotton trousers gathered at the ankle, an indigo leather bracer on each forearm and flat tan leather boots",
+   "palette": [
+    [
+     "indigo",
+     "#31407f"
+    ],
+    [
+     "dune",
+     "#e8cf9a"
+    ],
+    [
+     "sunset pink",
+     "#e8787a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "dual-wield-1",
+  "name": "European twin-knife contract killer",
+  "twist": "A cold European contract killer who carries two plain knives and wastes neither steel nor words.",
+  "job": "Dual wield (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skintight",
+   "clothingSubtype": "tight leathers",
+   "clothes": "a matt charcoal leather jerkin laced close from waist to throat, with a narrow pale ash linen collar, matching charcoal leather breeches fitted to every line, two dull olive knife belts crossed at the waist, dull olive fingerless gloves and soft flat charcoal knee boots; only the face and fingers bare",
+   "palette": [
+    [
+     "charcoal",
+     "#35383d"
+    ],
+    [
+     "dull olive",
+     "#6d6b42"
+    ],
+    [
+     "pale ash",
+     "#c8c5bd"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "layered leather armour: assassin's slant-banded cuirass with a lowered hood, western dress",
+   "clothes": "a matt charcoal leather cuirass built from broad flat strips that cross the chest and belly on a steep slant, each overlapping the next, cut close to her narrow waist and buckled shut down the left side with small blackened buckles, a deep charcoal hood lying back over a pale ash linen collar, close charcoal leather sleeves with hard strip-plated forearm guards, two dull olive knife belts crossed at the hips, fitted charcoal leather breeches with stitched thigh guards, dull olive fingerless gloves and soft flat knee boots; only the face and fingers bare",
+   "palette": [
+    [
+     "charcoal",
+     "#35383d"
+    ],
+    [
+     "dull olive",
+     "#6d6b42"
+    ],
+    [
+     "pale ash",
+     "#c8c5bd"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "firearm-2",
+  "name": "European silver-bullet wolf-hunter",
+  "twist": "A quiet European wolf-hunter who loads silver bullets and watches the dark without blinking.",
+  "job": "Firearm (Ranged fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skintight",
+   "clothingSubtype": "fitted shooting coat-dress",
+   "clothes": "a snow-grey wool shooting coat-dress buttoned to a high collar and cut close from shoulder to hip, silver-blue piping, a pine-black belt at the narrow waist, a short skirt split at the sides to mid-thigh over dark shorts, thick snow-grey fur cuffs, close pine-black thigh-high gaiters over flat boots, black shooting gloves and a low pine-black fur cap",
+   "palette": [
+    [
+     "snow grey",
+     "#d3d6d8"
+    ],
+    [
+     "pine black",
+     "#1e2d29"
+    ],
+    [
+     "silver blue",
+     "#8fa9c4"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "studded leather: wolf-hunter's silver-studded armour with a tall throat guard, northern dress",
+   "clothes": "a snow-grey thick leather hunter's armour set over the chest and belly with silver-blue studs in clusters of four, shaped to her slim bust and waist and buckled shut down the front with a row of narrow pine-black straps, a tall hard leather throat guard against bites, long fitted snow-grey sleeves under heavy pine-black forearm guards, a studded leather skirt split at both sides to mid-thigh over dark shorts, a pine-black belt, a snow-grey fur collar, close pine-black thigh-high boots, black shooting gloves and a low pine-black fur cap",
+   "palette": [
+    [
+     "snow grey",
+     "#d3d6d8"
+    ],
+    [
+     "pine black",
+     "#1e2d29"
+    ],
+    [
+     "silver blue",
+     "#8fa9c4"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "two-handed-heavy-3",
+  "name": "European headsman's-axe outlaw",
+  "twist": "A laughing European outlaw who swings a stolen headsman's axe and never leaves a friend.",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skimpy",
+   "clothingSubtype": "ragged crop vest with shorts",
+   "clothes": "a ragged grey wolf-pelt crop vest laced shut over a war-red cloth breast band, torn raw-hide shorts under a low iron chain belt, war-red cloth wraps on the forearms, knee-high raw-hide boots with grey fur cuffs, midriff and thighs bare",
+   "palette": [
+    [
+     "wolf grey",
+     "#7f7c79"
+    ],
+    [
+     "war red",
+     "#c2281f"
+    ],
+    [
+     "raw hide",
+     "#c79d68"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "hardened-leather plates: outlaw's riveted coat of square leather plates, wolfkin dress",
+   "clothes": "a sleeveless raw-hide tan leather jack covered from chest to hip in large square plates of hardened leather, each riveted at its four corners and a few of them replaced in war-red leather, shaped to her bust and waist and buckled shut up the front with three heavy iron buckles, a ragged grey wolf-fur collar, bare muscular arms with war-red cloth wraps on the forearms, a low iron chain belt, a short torn leather skirt over fitted hide shorts, bare thighs and knee-high raw-hide boots with grey fur cuffs",
+   "palette": [
+    [
+     "raw hide",
+     "#c79d68"
+    ],
+    [
+     "war red",
+     "#c2281f"
+    ],
+    [
+     "wolf grey",
+     "#7f7c79"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "crossbow-4",
+  "name": "European convoy crossbow guard",
+  "twist": "A faithful European convoy guard who repairs every crossbow at night and takes the first watch.",
+  "job": "Crossbow (Ranged fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "uniform, plain",
+   "clothingSubtype": "convoy guard's wool dress with fur vest",
+   "clothes": "a thick grey-green wool convoy guard's dress, loose and calf-length, with long sleeves and a deep-red woven band at cuffs and hem; a tan fur vest belted over it with a wide brown leather belt; a deep-red wool hood lying open at the neck, grey-green leg wraps and stout fur-topped boots",
+   "palette": [
+    [
+     "convoy wool",
+     "#7f8f6a"
+    ],
+    [
+     "fur tan",
+     "#b98a5c"
+    ],
+    [
+     "deep red",
+     "#8c2a30"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "padded gambeson: convoy guard's knee-length wave-quilted gambeson, northern dress",
+   "clothes": "a thick deep-red wool gambeson to the knee, quilted all over in rows of wavy stitching, padded firmly over the chest and belly and buckled shut from throat to waist with broad tan leather straps, full padded sleeves with tan leather elbow patches, a tan fur collar over a grey-green wool hood lying open at the neck, a wide brown leather belt drawing in the waist, the skirt split at the front for walking over thick grey-green wool trousers, grey-green leg wraps and stout fur-topped boots; only the face and hands show",
+   "palette": [
+    [
+     "deep red",
+     "#8c2a30"
+    ],
+    [
+     "convoy wool",
+     "#7f8f6a"
+    ],
+    [
+     "fur tan",
+     "#b98a5c"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "smithing-4",
+  "name": "European mail armourer",
+  "twist": "An easy-going European armourer who rivets mail shirts beside the soldiers and jokes like one of them.",
+  "job": "Smithing (work skill)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "uniform, body-hugging",
+   "clothingSubtype": "armourer's riveted jerkin over rolled shirtsleeves",
+   "clothes": "a close-fitting forge-slate leather armourer's jerkin, sleeveless and cut to the hip, laced tight down both sides and studded over the shoulders and front with heavy brass rivets in orcish rows, worn over an ox-red linen shirt open at the collar with the sleeves rolled above the elbows; snug forge-slate leather breeches, a broad ox-red leather belt with blackened iron rings and a rivet-brass buckle, thick slate leather wrist cuffs, and heavy iron-capped riveted boots to the shin",
+   "palette": [
+    [
+     "forge slate",
+     "#4a5661"
+    ],
+    [
+     "rivet brass",
+     "#c49a3c"
+    ],
+    [
+     "ox red",
+     "#8e2f2f"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "padded arming jack: armourer's slant-quilted jack with riveted leather shoulders, orcish dress",
+   "clothes": "a hip-length forge-slate padded arming jack quilted in close slanting rows, thick over the chest and belly, fitted to her bust and waist and shut up the front with six heavy brass buckles, ox-red leather binding along every edge and short ox-red laces at the shoulders for tying on plate, broad blackened leather shoulder caps covered in brass rivets, padded sleeves ending at the elbow over bare forearms, thick slate leather wrist cuffs, a broad ox-red belt with iron rings, snug forge-slate leather breeches and heavy iron-capped boots to the shin",
+   "palette": [
+    [
+     "forge slate",
+     "#4a5661"
+    ],
+    [
+     "rivet brass",
+     "#c49a3c"
+    ],
+    [
+     "ox red",
+     "#8e2f2f"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ }
+]

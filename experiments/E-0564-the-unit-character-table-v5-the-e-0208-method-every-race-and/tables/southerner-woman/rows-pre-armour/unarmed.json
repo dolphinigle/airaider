@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-1",
+  "name": "Desert sun brawler",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A theatrical Desert brawler who calls her fists the twin suns of ruin and fights with grand flair.",
+  "personality": "theatrical, proud, fearless, bold, warm underneath",
+  "expression": "a dramatic, knowing smirk, one brow raised",
+  "face": "a Desert face, sun-tanned skin, bold winged black brows, large golden-brown eyes lined in kohl, a straight narrow nose, high sharp cheekbones, a wide confident mouth, long black hair in a high tail tied with a long trailing turquoise ribbon",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, strong thighs; sun-tanned bare midriff, arms and legs",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "halter crop top with short trunks",
+  "clothes": "turquoise linen halter crop top with gold sunburst trim around the neckline, bare toned midriff, short chalk-white wrapped cloth trunks bound at the waist with a narrow gold sash, turquoise cloth wraps from ankle to mid-shin, bare feet",
+  "palette": [
+   [
+    "turquoise",
+    "#2aa6b5"
+   ],
+   [
+    "sun gold",
+    "#f0b528"
+   ],
+   [
+    "chalk white",
+    "#f6f3ea"
+   ]
+  ],
+  "kit": "gold-studded leather fist wraps",
+  "variant": "studded fist wraps",
+  "work": "Artistry: performs a sun dance with brass finger cymbals for the camp",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-2",
+  "name": "Island sea-wrestler",
+  "archetypeFamily": "onee-san",
+  "twist": "A gentle, warm Island wrestler who pins her opponents with calm and patient strength.",
+  "personality": "warm, patient, teasing, protective, steady",
+  "expression": "a soft, knowing half-smile",
+  "face": "a Polynesian islander face, warm brown skin, long dark waves tied back in a thick low tail, deep dark eyes under heavy lashes, a broad soft nose, full lips, rounded high cheekbones",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, smooth brown shoulders and arms with solid strength under the softness",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "body wraps",
+  "clothes": "lagoon-blue island cloth wrapped tight from bust to knee and knotted firmly at one hip, a hibiscus-red wrestling band bound around the waist, bare shoulders and arms, black cloth wraps at the ankles, bare feet",
+  "palette": [
+   [
+    "lagoon blue",
+    "#2ab0c8"
+   ],
+   [
+    "hibiscus red",
+    "#c8283a"
+   ],
+   [
+    "black",
+    "#181818"
+   ]
+  ],
+  "kit": "bare hands, nothing carried",
+  "variant": "leg holds and pins",
+  "work": "doctor: lifting and turning the wounded in the infirmary and rubbing out cramped muscles",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-3",
+  "name": "Tribal pit boxer",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A hard-headed Tribal pit boxer who ends each bout with one clean blow and wastes no effort.",
+  "personality": "hard-headed, cool, focused, blunt, efficient",
+  "expression": "a level, unimpressed stare, mouth set",
+  "face": "a Tribal face, deep brown skin, a broad flat-bridged nose, full firm lips, a square strong jaw, low straight brows, steady dark brown eyes, black hair in neat cornrows pulled back into a tight bun",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; deep brown bare shoulders, midriff and thighs",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "hide two-piece",
+  "clothes": "khaki-olive hide two-piece of a bound breast band and short hide trunks, both edged with sewn iron rings, a sky-blue trophy sash knotted across one hip, iron-black cloth wraps from wrist to elbow, hide ankle wraps, bare feet",
+  "palette": [
+   [
+    "khaki olive",
+    "#7a7550"
+   ],
+   [
+    "sky blue",
+    "#79b6e0"
+   ],
+   [
+    "iron black",
+    "#2b2a2a"
+   ]
+  ],
+  "kit": "iron-knuckled hide hand wraps",
+  "variant": "iron-knuckled wraps",
+  "work": "Mining: breaks stone in the quarry with a sledge",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-4",
+  "name": "Indian kalari kick fighter",
+  "archetypeFamily": "tomboy",
+  "twist": "A cocky Indian kalari fighter who kicks high and dares anyone to land a blow.",
+  "personality": "cocky, easy-going, sporty, bold, friendly",
+  "expression": "a cocky lopsided grin, one brow raised",
+  "face": "an Indian face, warm tanned skin, a long black braid wound in a crown around her head, large brown eyes with a dark kohl line, thick arched brows, a fine straight nose, a confident pointed chin",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, a lithe tanned midriff and strong legs",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "midriff top over full-length bottoms",
+  "clothes": "cropped sleeveless black top with a high round neck, a bare midriff, full turmeric-yellow dhoti trousers wrapped and gathered at the waist and ankles, a peacock-green sash at the hip, bare feet with peacock-green ankle cords",
+  "palette": [
+   [
+    "black",
+    "#181818"
+   ],
+   [
+    "turmeric",
+    "#e0a51e"
+   ],
+   [
+    "peacock green",
+    "#0f7a6a"
+   ]
+  ],
+  "kit": "bare hands and feet, nothing carried",
+  "variant": "kalari leaps and kicks",
+  "work": "athletics: chopping and sawing firewood in the Work Yard",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "southern"
+ }
+]

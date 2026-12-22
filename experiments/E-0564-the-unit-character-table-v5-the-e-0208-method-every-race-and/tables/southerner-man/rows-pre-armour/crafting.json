@@ -1,0 +1,203 @@
+[
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-1",
+  "name": "Island paddle and outrigger carver",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Island islander who carves steering paddles and outriggers with slow and perfect strokes.",
+  "personality": "silent, patient, steady, dependable",
+  "expression": "calm, level gaze, mouth set",
+  "face": "a Polynesian islander face, warm brown skin, broad high cheekbones, a broad soft nose, a strong square jaw, steady black eyes under heavy straight brows, long black hair in one thick braid down his back",
+  "body": "bara",
+  "bodyText": "massive sculpted bara build, broad warm-brown chest and shoulders, carved abs, thick arms",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a skirt",
+  "clothes": "bare chest, knee-length driftwood-tan woven-leaf wrap tied at one hip with a deep-sea-blue cord, a carved wooden neck ring, bare feet",
+  "palette": [
+   [
+    "driftwood",
+    "#a58a6c"
+   ],
+   [
+    "deep sea",
+    "#0f4c5c"
+   ],
+   [
+    "shell pink",
+    "#f1c9b8"
+   ]
+  ],
+  "kit": "stone-bladed hand adze and a half-carved steering paddle",
+  "variant": "hand adze, paddle",
+  "work": "Crafting: carves paddles, outrigger floats and wooden planks in the workshop",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-2",
+  "name": "Indian lacquered-bangle maker",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A gentle Indian bangle maker who lacquers each ring with care and blushes at every compliment.",
+  "personality": "gentle, careful, sweet, modest",
+  "expression": "shy smile, faint blush",
+  "face": "an Indian face, warm brown skin, large dark brown eyes with long lashes, soft arched brows, a straight fine nose, full lips, fluffy chin-length black waves, small gold hoops in both ears",
+  "body": "hunk",
+  "bodyText": "fit hunk build, smooth brown chest and firm abs showing through the open neckline, toned arms",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "cream-and-pale-gold silk short kurta slit open from neck to sternum over his bare chest, lac-magenta sash trimmed with tiny bells, fitted parrot-green trousers, bare feet",
+  "palette": [
+   [
+    "lac magenta",
+    "#c2186b"
+   ],
+   [
+    "parrot green",
+    "#43a047"
+   ],
+   [
+    "pale gold",
+    "#f3dc9a"
+   ]
+  ],
+  "kit": "small bow-driven turning lathe and coloured lacquer sticks, a few finished bangles",
+  "variant": "bow lathe, lacquer",
+  "work": "Crafting: turns and lacquers wooden bangles and small woodenware in the workshop",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-3",
+  "name": "Tribal roof-pole hut builder",
+  "archetypeFamily": "golden himbo",
+  "twist": "A sunny, simple Tribal hut builder who loves heavy lifting and laughs as he raises roof poles.",
+  "personality": "sunny, simple, strong, cheerful",
+  "expression": "wide open grin, bright eyes",
+  "face": "a Tribal face, sun-tanned golden-brown skin, cheerful hazel eyes, a broad soft nose, round full cheeks, a wide bright smile, big fluffy light-brown curls",
+  "body": "bara",
+  "bodyText": "huge sculpted bara build, sun-tanned golden-brown chest, deep pecs and hard abs, thick round shoulders",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with trunks and knee guards",
+  "clothes": "bare chest, snug short sky-blue cloth trunks wrapped tight at the hips, a plain woven belt with nothing hanging from it, long yellow feather streamers tied at both upper arms, woven bark-brown knee guards, bark-soled sandals",
+  "palette": [
+   [
+    "feather yellow",
+    "#ffce2e"
+   ],
+   [
+    "bark",
+    "#69452c"
+   ],
+   [
+    "sky",
+    "#6cb8e6"
+   ]
+  ],
+  "kit": "a bundle of long roof poles and coils of lashing vine",
+  "variant": "roof poles, vine",
+  "work": "Crafting: cuts and lashes poles, planks and rope frames for camp huts in the workshop",
+  "heritage": "tribal",
+  "skin": "tanned",
+  "dress": "southern",
+  "lowerGarment": "snug short sky-blue cloth trunks"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-4",
+  "name": "Desert water-wheel designer",
+  "archetypeFamily": "genius scientist",
+  "twist": "A brilliant Desert water-wheel designer who talks in measurements and forgets to eat while building.",
+  "personality": "brilliant, restless, absent-minded, intense",
+  "expression": "distracted, eyes darting, half-smile",
+  "face": "a Desert face, fair skin, a high-bridged aquiline nose, sharp cheekbones, deep-set restless grey eyes, faint shadows under them, messy ear-length black hair tied off the brow with a cord",
+  "body": "lean",
+  "bodyText": "lean wiry build, long fair neck and slim strong forearms",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted coat",
+  "clothes": "long close-fitting midnight wrap-coat of scale-stitched hide with a high collar and oxidised-bronze clasps, sleeves bound tight at the wrists, slim midnight trousers with apricot side piping, soft boots",
+  "palette": [
+   [
+    "oxidised bronze",
+    "#7a7d43"
+   ],
+   [
+    "midnight",
+    "#1a2240"
+   ],
+   [
+    "apricot",
+    "#f5b27a"
+   ]
+  ],
+  "kit": "brass measuring compass and a wooden model water wheel",
+  "variant": "compass, model wheel",
+  "work": "Crafting: designs and builds water wheels and wooden mill parts in the workshop",
+  "heritage": "desert",
+  "skin": "fair",
+  "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-5",
+  "name": "Mediterranean lute maker",
+  "archetypeFamily": "scary softie",
+  "twist": "A scowling Mediterranean lute maker who looks like a brawler and cries when his instruments are played.",
+  "personality": "gruff, tender, proud, sentimental",
+  "expression": "heavy glare, eyes a little wet",
+  "face": "a Mediterranean face, light olive skin, glaring dark brown eyes under thick heavy brows, a broken-bridged broad nose, a square stubbled jaw, a heavy black moustache, cropped black hair",
+  "body": "musclegut",
+  "bodyText": "musclegut build, big light-olive arms and thick shoulders, a firm round belly",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted doublet",
+  "clothes": "wine wool doublet buttoned tight over his round belly and broad chest, short puffed smoke-blue sleeves over tight wine undersleeves, spruce-tan fitted breeches and smoke-blue stockings",
+  "palette": [
+   [
+    "wine",
+    "#6e1f33"
+   ],
+   [
+    "spruce wood",
+    "#e0b97d"
+   ],
+   [
+    "smoke blue",
+    "#7b93a6"
+   ]
+  ],
+  "kit": "a bending iron and an unfinished pear-shaped lute",
+  "variant": "bending iron, lute",
+  "work": "Crafting: bends ribs and carves woodenware and lutes in the workshop",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
+ }
+]

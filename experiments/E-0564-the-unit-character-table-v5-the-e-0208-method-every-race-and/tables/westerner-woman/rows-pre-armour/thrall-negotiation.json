@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-1",
+  "name": "European pearl-dealer thrall",
+  "archetypeFamily": "femme fatale",
+  "twist": "A frank, laughing European pearl dealer who wins over every buyer with bold and honest admiration.",
+  "personality": "frank, warm, bold, confident, flirtatious",
+  "expression": "an open, laughing smile with a bold, admiring look",
+  "face": "a European face with pearl-fair skin, high round cheekbones, a full laughing mouth and softly arched brows; dark blue eyes with long lashes; glossy chestnut hair in a braided low coil, a few loose strands at the temples",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a clear waist, wide hips and soft strong thighs; pearl-fair skin over smooth shoulders and a long bare back",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "halter gown with a bare back and side slit",
+  "clothes": "a faded oyster satin salon gown with a crossed halter front and a fully bare back, a smoky plum sash wound at the waist, a floor-length skirt with one worn slit to mid-thigh, pearl-grey trim frayed along the hem, scuffed plum slippers",
+  "palette": [
+   [
+    "oyster",
+    "#d1c6bb"
+   ],
+   [
+    "smoky plum",
+    "#6c4e61"
+   ],
+   [
+    "pearl grey",
+    "#a9a9ad"
+   ]
+  ],
+  "kit": "a flat velvet-lined pearl case with rows of loose pearls",
+  "variant": "pearl case",
+  "work": "Negotiation: sells pearls and fine jewels to wealthy buyers at the trading post",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Charmer",
+  "before": "A pearl dealer with her own city salon",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rawhide cord collar sits close round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a flat pearl case",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-2",
+  "name": "Roman tax-collector thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A hard Roman tax collector who names each sum once and never listens to excuses.",
+  "personality": "cold, exact, unsentimental, patient, proud",
+  "expression": "a level, unimpressed stare with a closed, straight mouth",
+  "face": "a Roman face with cool fair skin, a high-bridged aquiline nose, a long firm jaw and thin straight brows; steel-blue eyes; straight dark brown hair to the shoulders, tucked back behind both ears",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle; cool fair skin on a long neck and slim forearms",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an ash-brown sackcloth tunic dress folded in sharp pleats across the front and wrapped close to the body, a stiff dark wine cloth girdle bound high at the waist, narrow elbow-length sleeves with frayed bone-coloured edges, a straight calf-length skirt, flat rope sandals",
+  "palette": [
+   [
+    "ash brown",
+    "#7f7161"
+   ],
+   [
+    "dark wine",
+    "#623c43"
+   ],
+   [
+    "bone",
+    "#d4c8af"
+   ]
+  ],
+  "kit": "a wooden abacus with dark worn beads",
+  "variant": "bead abacus",
+  "work": "Negotiation: reckons debts and settles final prices with traders at the trading post",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Cold",
+  "before": "A tax collector feared in three provinces",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle closes round each wrist, the two joined by a short iron chain.",
+  "jobPiece": "a wooden abacus",
+  "keepsake": "a plain bronze counting token on a thin cord at her girdle"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-3",
+  "name": "European horse-trader thrall",
+  "archetypeFamily": "rival",
+  "twist": "A fiercely competitive European horse trader who must out-bargain one old rival at every single fair.",
+  "personality": "competitive, sharp, stubborn, driven, quick-witted",
+  "expression": "a fixed, narrow-eyed stare with a tight, challenging smirk",
+  "face": "a European face, grown and keen, with fair skin and a dusting of freckles over a straight narrow nose, a sharp jaw, angled cheekbones and thin determined lips; auburn hair cut blunt at the shoulder with a heavy straight fringe to the brows; sharp green eyes",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light lean muscle; fair freckled skin at her throat and wrists",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted hide riding habit",
+  "clothes": "a scuffed faded tobacco-brown hide riding habit cut close to the body, a fitted jacket buttoned with tarnished brass buttons from waist to throat under a dusty cream stock collar, its long narrow skirt split high at the front over close dusty cream breeches and worn tobacco riding boots to the knee, the hide creased and rubbed pale at the elbows and hem; only face and hands show, the long lean line clear",
+  "palette": [
+   [
+    "faded tobacco",
+    "#7d5a3e"
+   ],
+   [
+    "dusty cream",
+    "#d9ccb0"
+   ],
+   [
+    "brass",
+    "#b08f4e"
+   ]
+  ],
+  "kit": "a folded bill of sale closed with a plain wax seal",
+  "variant": "sealed bill of sale",
+  "work": "Negotiation: buys and sells horses and mules for the camp as its trader",
+  "heritage": "european",
+  "skin": "fair, freckled",
+  "dress": "western",
+  "disposition": "Obsessive",
+  "before": "A horse trader who worked the country fairs",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A hinged dark iron collar closes snug round her throat above the cream stock, its front smooth and plain all the way round.",
+  "jobPiece": "a sealed bill of sale",
+  "keepsake": "a small brass horse medallion on a cord at her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-4",
+  "name": "European treasure-map-seller thrall",
+  "archetypeFamily": "trickster",
+  "twist": "A glib European treasure-map seller who praises every worthless paper and studies the guards' routines.",
+  "personality": "glib, sly, observant, bold, playful",
+  "expression": "a pointed, knowing smile with quick, sideways eyes",
+  "face": "a European face with fair skin, a pointed chin, a narrow upturned nose and thin lively brows; quick green eyes; a foxy red-brown wolf cut, choppy round the cheeks, with a small tail at the nape",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a trim waist and round hips; fair skin on bare arms and a firm bare midriff",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a weathered parchment-brown sleeveless jacket with a ragged half-cloak falling from its shoulders, hanging open over a brick-red patterned cloth band wound firmly round the chest, a bare midriff, dull blue baggy trousers with a patched cloth waistband, cropped at the calf, worn flat shoes",
+  "palette": [
+   [
+    "parchment brown",
+    "#ab8c60"
+   ],
+   [
+    "dull blue",
+    "#566c80"
+   ],
+   [
+    "brick",
+    "#9a5848"
+   ]
+  ],
+  "kit": "a bundle of rolled maps drawn with ink pictures of hills, islands and ships",
+  "variant": "rolled picture maps",
+  "work": "Negotiation: talks up maps, curios and odd goods to travelling buyers",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Schemer",
+  "before": "A travelling seller of false treasure maps",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A small dark wooden stock locks both wrists side by side in front of her, a thick rope is wound twice round her bare waist, and a flat hinged iron collar closes round her neck.",
+  "jobPiece": "a bundle of rolled picture maps",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-5",
+  "name": "Roman apprentice-broker thrall",
+  "archetypeFamily": "hero worshipper",
+  "twist": "An eager Roman apprentice broker who copies her old mentor's every phrase and bargains proudly in her name.",
+  "personality": "eager, devoted, earnest, proud, warm",
+  "expression": "a bright, eager smile with shining, admiring eyes",
+  "face": "a Roman face, grown and open, with soft fair skin, a straight high-bridged nose, a gently rounded chin, full soft lips and fine arched brows; dark brown hair in a loose low bun with soft curls falling at the temples; warm hazel eyes",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle; soft fair skin on her throat and long hands",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "broker's gown",
+  "clothes": "a faded mulberry wool broker's gown falling straight to the ankle, with a deep linen-white collar folded wide over the shoulders, long close sleeves ending in linen-white cuffs blotted with ink, a narrow copper-buckled belt at the waist, the hem frayed and the wool worn thin at the elbows, scuffed flat brown shoes; fully covered, only face, throat and hands showing",
+  "palette": [
+   [
+    "faded mulberry",
+    "#7e4f64"
+   ],
+   [
+    "linen white",
+    "#e0dacb"
+   ],
+   [
+    "copper",
+    "#a8704a"
+   ]
+  ],
+  "kit": "a hinged wooden wax tablet and a bone stylus",
+  "variant": "wax tablet and stylus",
+  "work": "Negotiation: brokers the camp's deals with merchants and keeps the tallies",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Devoted",
+  "before": "Apprentice to a famous city grain broker",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a wax tablet and stylus",
+  "keepsake": "a copper seal ring on a cord at her neck"
+ }
+]

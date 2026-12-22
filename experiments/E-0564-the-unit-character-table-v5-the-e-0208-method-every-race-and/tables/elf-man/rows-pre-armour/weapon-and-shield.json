@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-1",
+  "name": "Elf royal shield guard",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A faithful elf royal guard who has held the same shield beside his queen for centuries.",
+  "personality": "faithful, composed, watchful, gracious",
+  "expression": "calm and devoted, the faintest smile",
+  "face": "an ageless, noble adult elf face with fair, clear skin, long slender pointed ears, high cheekbones, a straight fine nose and a firm clean-shaven jaw; pale blond hair, long, straight and smooth, falling past the shoulders; devoted deep green eyes under level blond brows",
+  "body": "hunk",
+  "bodyText": "tall, broad-shouldered and firmly muscled, a defined chest and flat hard stomach, long strong legs, fair even skin",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "full plate, royal leaf plate",
+  "clothes": "fitted full plate of overlapping amethyst-enamelled leaves edged in sunlit gold, a tall gold-rimmed gorget, layered leaf pauldrons and slim plated legs; an open-faced amethyst half-helm with small swept-back gold wings; a short pale blue cape to the waist; only the face and hair show",
+  "palette": [
+   [
+    "amethyst",
+    "#6a4aa0"
+   ],
+   [
+    "sunlit gold",
+    "#e8c25a"
+   ],
+   [
+    "cape blue",
+    "#cfe3f2"
+   ]
+  ],
+  "kit": "a leaf-shaped longsword with a gold hilt and a tall amethyst tower shield with a plain gold leaf crest, its rim worn smooth with age",
+  "variant": "longsword, tower shield",
+  "work": "Leadership: steward of the company hall, setting the household's duties and receiving its guests"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-2",
+  "name": "Elf shield-line captain",
+  "archetypeFamily": "born leader",
+  "twist": "A natural elf captain who steps into the gap first and gathers everyone behind his shield.",
+  "personality": "brave, confident, warm, decisive",
+  "expression": "a sure, encouraging half-smile",
+  "face": "a rugged, handsome adult elf face with sun-bronzed skin, long pointed ears, a strong square jaw, a broad straight nose and light creases at the eyes; dark brown hair, short and wavy, pushed back from the brow; a short, well-kept dark beard; confident amber eyes under thick brows",
+  "body": "hunk",
+  "bodyText": "athletic and powerful, wide shoulders, thick bare arms with strong forearms, a solid chest and trim waist, sun-bronzed skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "breastplate over sleeveless mail",
+  "clothes": "a weathered copper breastplate strapped over a thigh-length sleeveless shirt of dark mail, muscular arms bare down to short copper bracers; a sun-red scarf wrapped loosely around the neck; dark fitted trousers with strapped copper greaves over sturdy leather boots",
+  "palette": [
+   [
+    "copper",
+    "#b9673c"
+   ],
+   [
+    "sun red",
+    "#d9482b"
+   ],
+   [
+    "dark mail",
+    "#474c54"
+   ]
+  ],
+  "kit": "a broadsword with a long spear-like tip and a copper-rimmed kite shield painted sun red",
+  "variant": "broadsword, kite shield",
+  "work": "Leadership: drill trainer, teaching new recruits to hold a line together"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-3",
+  "name": "Elf round-shield protector",
+  "archetypeFamily": "gentle giant",
+  "twist": "A big, patient elf who blocks blow after blow and asks his enemies to go home.",
+  "personality": "patient, gentle, steadfast, kind",
+  "expression": "a soft, hopeful smile",
+  "face": "a broad, kindly adult elf face with fair skin and ruddy cheeks, long thick pointed ears, a wide rounded nose and full cheeks; red-brown hair braided back from the brow into one heavy braid; a full, short, neatly combed red-brown beard; soft blue eyes under bushy brows",
+  "body": "musclegut",
+  "bodyText": "huge and heavy, big muscles with a big round belly, massive shoulders and arms, thick thighs, fair skin with a ruddy flush",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "padded coat straining over the belly",
+  "clothes": "a thick heather-mauve quilted coat to mid-thigh, buttoned tight and straining over the chest and round belly, with a butter-yellow collar and cuffs; a wide oak-brown leather shield strap across the chest and a broad belt under the belly; snug oak-brown wool trousers and heavy round-toed boots",
+  "palette": [
+   [
+    "heather mauve",
+    "#9a7aa0"
+   ],
+   [
+    "butter",
+    "#f0dc8a"
+   ],
+   [
+    "oak",
+    "#8a6238"
+   ]
+  ],
+  "kit": "a short, blunt iron mace and a thick round oak shield with a plain iron boss",
+  "variant": "short mace, round shield",
+  "work": "Cooking: kneading and baking the mess hall's bread and serving it at the long tables"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-4",
+  "name": "Elf spiked-buckler brawler",
+  "archetypeFamily": "bad boy",
+  "twist": "A brawling elf who fights dirty with a spiked buckler and grins when he is outnumbered.",
+  "personality": "cocky, reckless, rowdy, fearless",
+  "expression": "a wide, wicked grin",
+  "face": "a rough, handsome adult elf face with tanned skin, a heavy jaw, a slightly crooked nose and sharp cheekbones; one ear long and pointed, the other with its upper half gone, an old healed edge; a bright green mohawk, a hand high, with the sides of the head shaved; gleaming yellow eyes under dark slanted brows",
+  "body": "bara",
+  "bodyText": "massively muscled, a huge bare chest, sculpted abs, thick arms and powerful bare thighs, tanned skin",
+  "mark": "fang or ear: upper half of one long ear gone, long healed",
+  "heightCm": 187,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "shoulder harness over a bare torso with trunks",
+  "clothes": "a single black leather shoulder strap set with iron spikes, buckled diagonally across a bare chest; fitted black wool trunks with iron studs along the side seams, cut high on the thigh, under a toxic-green belt with nothing hanging from it; black leather wraps on both forearms; tall black boots with rows of iron buckles; bare abs and thighs",
+  "palette": [
+   [
+    "spike black",
+    "#25222a"
+   ],
+   [
+    "toxic green",
+    "#8fd02f"
+   ],
+   [
+    "plain iron",
+    "#7d8287"
+   ]
+  ],
+  "kit": "a short-hafted iron hand axe and a small round black buckler with a long centre spike and a spiked rim",
+  "variant": "hand axe, spiked buckler",
+  "work": "Intimidation: the Training Pit's trainer, toughening new pit fighters and facing down troublemakers",
+  "lowerGarment": "fitted black wool trunks with iron studs along the side seams"
+ }
+]

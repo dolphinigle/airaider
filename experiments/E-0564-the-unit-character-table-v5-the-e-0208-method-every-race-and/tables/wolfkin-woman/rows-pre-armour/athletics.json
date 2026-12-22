@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-1",
+  "name": "Wolfkin gravel-cart runner",
+  "archetypeFamily": "genki",
+  "twist": "A cheerful, tireless wolfkin who pushes gravel carts all day and races anyone who tries to keep up.",
+  "personality": "cheerful, tireless, competitive, friendly",
+  "expression": "wide, open grin with bright eyes",
+  "face": "an adult wolfkin woman's face with tanned human skin, a strong jaw, a straight short nose and a wide mouth; thick copper brows, bright amber eyes; copper hair in a high bouncing tail with loose strands at the temples; upright orange-brown wolf ears",
+  "body": "athletic",
+  "bodyText": "toned, sporty build with tanned skin, firm shoulders, defined arms, a flat muscled stomach and strong runner's thighs; a bushy orange-brown wolf tail with a white tip",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bandeau top with short breeches",
+  "clothes": "a bright orange cotton band top knotted at the front, short canvas-coloured breeches cut to the upper thigh with a cobalt cloth belt, brown leather knee guards, cobalt wrist wraps and sturdy ankle boots; shoulders, midriff and thighs bare",
+  "palette": [
+   [
+    "orange",
+    "#ee7b2c"
+   ],
+   [
+    "canvas",
+    "#d9c7a0"
+   ],
+   [
+    "cobalt",
+    "#2c5aa8"
+   ]
+  ],
+  "kit": "a wooden wheelbarrow loaded with gravel and a broad iron shovel",
+  "variant": "wheelbarrow and shovel",
+  "work": "Athletics: hauls gravel and earth by the cartload for the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-2",
+  "name": "Wolfkin forest tree feller",
+  "archetypeFamily": "free spirit",
+  "twist": "A carefree wolfkin tree feller who works wherever the forest is quiet and takes orders from nobody.",
+  "personality": "carefree, independent, calm, good-natured",
+  "expression": "relaxed half-smile with a level gaze",
+  "face": "an adult wolfkin woman's face with olive human skin, a long oval shape, high cheekbones and a slim, slightly arched nose; almond-shaped leaf-green eyes under straight dark brows; loose dark-brown waves past the shoulders with two thin braids framing the face; tall dark-brown wolf ears",
+  "body": "slender",
+  "bodyText": "tall and willowy with olive skin, long legs, a narrow waist and light, wiry muscle in the arms and back; a long dark-brown wolf tail",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-sided sleeveless tunic",
+  "clothes": "a sleeveless buckskin tunic falling to mid-thigh, open down both sides and held by crossed leather laces, a fern-green woven belt, loose fern-green trousers gathered at the ankle, a sky-blue neck scarf and soft leather boots; arms, sides and waist bare",
+  "palette": [
+   [
+    "buckskin",
+    "#b98a55"
+   ],
+   [
+    "fern",
+    "#4f7a45"
+   ],
+   [
+    "sky",
+    "#9cc6dc"
+   ]
+  ],
+  "kit": "a long-handled felling axe with a narrow steel head and a plain ash haft",
+  "variant": "long felling axe",
+  "work": "Athletics: fells and limbs trees for the Work Yard's timber"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-3",
+  "name": "Wolfkin hay-bale carrier",
+  "archetypeFamily": "airhead",
+  "twist": "A sweet, dreamy wolfkin who carries huge hay bales easily and smiles at everyone in the yard.",
+  "personality": "sweet, dreamy, trusting, strong",
+  "expression": "soft, dreamy smile with faraway eyes",
+  "face": "an adult wolfkin woman's face with rosy fair human skin, a soft heart shape, full lips and a small rounded nose; large, gentle sky-blue eyes with pale lashes and a warm flush on the cheeks; fluffy pale-gold hair in low twin tails resting on the shoulders, with a wispy fringe; soft blonde wolf ears tipped slightly outward",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with rosy fair skin, a full bust, a clear waist, round hips and smooth, strong arms; a very bushy blonde wolf tail",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bandeau under an open cropped bolero with cuffed shorts",
+  "clothes": "a short open cherry-red quilted cotton bolero ending at the ribs, with puffed cap sleeves and white piping, over a firm white cotton bandeau; high-waisted wheat-yellow twill shorts with deep turned-up cuffs and two big white buttons at the waistband, white knee socks and brown leather work shoes; midriff, arms and thighs bare",
+  "palette": [
+   [
+    "wheat",
+    "#ecd27a"
+   ],
+   [
+    "cherry",
+    "#cf3b45"
+   ],
+   [
+    "white",
+    "#f7f4ea"
+   ]
+  ],
+  "kit": "a pair of wooden-handled iron baling hooks and a large rope-tied hay bale",
+  "variant": "baling hooks",
+  "work": "Athletics: carries and stacks hay bales for the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-4",
+  "name": "Wolfkin road-stone rammer",
+  "archetypeFamily": "gruff grump",
+  "twist": "A grumbling wolfkin who rams the road stones flat and complains about every crooked cart that passes.",
+  "personality": "grumpy, blunt, hard-working, dependable",
+  "expression": "unimpressed scowl with one raised brow",
+  "face": "a handsome mature wolfkin woman's face with ruddy human skin, broad full cheeks, a square chin, a strong wide nose and faint lines at the eyes; steel-grey eyes under heavy dark-grey brows; iron-grey hair in a thick rough plait with strands escaping at the forehead; broad dark-grey wolf ears",
+  "body": "thick",
+  "bodyText": "heavy-set and soft over solid muscle, with ruddy skin, thick forearms, wide shoulders, a round belly, broad hips and heavy thighs; a thick dark-grey wolf tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "knitted shirt straining over the arms and belly",
+  "clothes": "a stone-grey knitted wool shirt stretched snug over the arms and belly with sleeves pushed to the elbow, wide brick-red leather braces, heavy dark-navy wool trousers close at the thigh, a brick-red neckerchief and thick-soled iron-toed boots; only the forearms bare",
+  "palette": [
+   [
+    "stone grey",
+    "#85868a"
+   ],
+   [
+    "brick",
+    "#9d4733"
+   ],
+   [
+    "dark navy",
+    "#26304a"
+   ]
+  ],
+  "kit": "a waist-high iron paving rammer with two wooden side handles",
+  "variant": "iron paving rammer",
+  "work": "Athletics: lays paving stones and rams them level for the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-5",
+  "name": "Wolfkin kindling sawyer",
+  "archetypeFamily": "tsundere",
+  "twist": "A prickly wolfkin who saws kindling for the whole camp and insists she only wanted the exercise.",
+  "personality": "prickly, proud, diligent, secretly caring",
+  "expression": "sideways glare with a faint blush",
+  "face": "an adult wolfkin woman's face with light human skin, sharp cheekbones, a pointed chin and a small straight nose; narrow, upturned gold eyes under thin angled brows, with a faint blush; raspberry-red hair in a high side tail that curls at the end, with a side-swept fringe; pointed dark-red wolf ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with light skin, a full bust, a trim waist, round hips and toned bare arms; a sleek dark-red wolf tail",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "buckled hide romper with stockings",
+  "clothes": "a one-piece deep-teal hide work romper fitted close from a high collar to short legs, sleeveless and fastened down one side with small brass buckles, thick pale-pink ribbed wool stockings to mid-thigh, a raspberry waist sash, raspberry leather work gloves and laced teal ankle boots; arms and a band of upper thigh bare",
+  "palette": [
+   [
+    "deep teal",
+    "#146e6e"
+   ],
+   [
+    "raspberry",
+    "#c8285a"
+   ],
+   [
+    "pale pink",
+    "#f5c3cd"
+   ]
+  ],
+  "kit": "a curved wooden bow saw with a steel blade and a small folding sawhorse",
+  "variant": "curved bow saw",
+  "work": "Athletics: saws and bundles kindling for the camp's fires in the Work Yard"
+ }
+]

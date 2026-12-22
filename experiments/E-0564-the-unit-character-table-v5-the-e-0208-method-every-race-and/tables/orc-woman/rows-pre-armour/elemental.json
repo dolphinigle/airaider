@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-1",
+  "name": "Orc elemental sovereign",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A grandiose orc who calls fire, frost, storm and stone at once and proclaims herself their sovereign.",
+  "personality": "grandiose, theatrical, fearless, proud, secretly diligent",
+  "expression": "a wide, triumphant grin, chin raised, eyes blazing",
+  "face": "a bold, full-cheeked adult orc face with jade green skin, a strong straight nose, a wide expressive mouth with dark violet lips and a rounded firm chin; short sturdy white tusks; large amber eyes with sweeping winged black liner under thick arched black brows; short pointed ears with gold ear cuffs; long wild ink-black hair in loose tousled waves with one bright gold streak at the front, swept over one shoulder to the waist",
+  "body": "voluptuous",
+  "bodyText": "a tall, voluptuous figure with a very full bust, wide hips and soft strong thighs, rounded shoulders and strong arms, smooth jade green skin",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-front robe-coat over a laced bodice",
+  "clothes": "a long obsidian-black sorceress robe-coat cut in four panels from the waist, each panel edged in wildfire-gold embroidery of flames, snowflakes, lightning forks and stone blocks, worn open from collar to hem with a stiff standing collar and wide turned-back storm-violet cuffs; underneath, a storm-violet laced bodice with a low square neckline showing her cleavage, a wide wildfire-gold sash at the waist, slim obsidian breeches tucked into heeled black knee boots",
+  "palette": [
+   [
+    "obsidian",
+    "#1d1b24"
+   ],
+   [
+    "storm violet",
+    "#7b4fc4"
+   ],
+   [
+    "wildfire gold",
+    "#f2b32b"
+   ]
+  ],
+  "kit": "four fist-sized elemental orbs circling her: a ball of flame, a ball of frost, a crackling ball of lightning and a ball of rough stone",
+  "variant": "four orbiting elemental orbs",
+  "work": "Lore: copies maps and keeps the company's records as its scribe"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-2",
+  "name": "Orc elemental stage singer",
+  "archetypeFamily": "idol / diva",
+  "twist": "A magnificent orc performer who makes water, flame and petals of stone dance to her song.",
+  "personality": "radiant, confident, generous, dramatic",
+  "expression": "a dazzling open smile, bright eyes",
+  "face": "radiant emerald green skin, a heart-shaped adult face with full lips painted opal pink and a soft rounded nose, short white tusks with thin gold bands, long pointed ears with gold hoops, long-lashed lagoon-blue eyes with gold eyelid paint, very long blonde waves tinted pink, aqua and gold toward the ends",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips, soft strong thighs, bare emerald green shoulders and midriff",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "short corset two-piece",
+  "clothes": "a strapless boned opal pink short corset sewn with lagoon and gold gems, bare shoulders and midriff, low-slung lagoon silk balloon trousers with sheer side panels over opaque short breeches, a flame gold sash belt, long loose opal pink sleeves tied on at the upper arm, gold ankle cuffs and soft gold slippers",
+  "palette": [
+   [
+    "opal pink",
+    "#f6a5c0"
+   ],
+   [
+    "lagoon",
+    "#17b8c9"
+   ],
+   [
+    "flame gold",
+    "#ffae3d"
+   ]
+  ],
+  "kit": "a ribbon of clear water, a ribbon of golden flame and a swirl of thin rose-coloured stone petals, all moved by her singing",
+  "variant": "song-led water, flame and stone",
+  "work": "Artistry: sings the evening show on the tavern stage, with water and flame dancing to the music"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-3",
+  "name": "Orc shrine elder-sister",
+  "archetypeFamily": "holy saint",
+  "twist": "A serene orc elder-sister of the shrine who asks earth, water and wind for mercy.",
+  "personality": "serene, merciful, patient, wise",
+  "expression": "a soft, peaceful smile, calm steady gaze",
+  "face": "pale sage green skin, a long fine-boned adult face with a high forehead, a slender nose and gentle full lips, slim ivory tusks, long pointed ears without jewellery, calm leaf-green eyes under straight pale brows, straight cream-white hair parted in the centre and falling to the waist",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, a smooth bare back, pale sage green skin",
+  "mark": "",
+  "heightCm": 186,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "backless draped gown",
+  "clothes": "a long linen green gown of heavy opaque linen, gathered at a high neckline and draped in soft folds to the ankle, bare arms and a fully bare back to the waist, a thick warm earth brown rope belt wound twice and knotted, a narrow clear water blue shawl looped through the belt at one side, one side slit to mid-thigh, flat brown leather sandals",
+  "palette": [
+   [
+    "linen green",
+    "#cfe3bd"
+   ],
+   [
+    "clear water",
+    "#6fb7c9"
+   ],
+   [
+    "warm earth",
+    "#a0704a"
+   ]
+  ],
+  "kit": "a shallow clay bowl of glowing clear water, with a slow ring of smooth brown pebbles and a thread of pale wind circling it",
+  "variant": "balanced earth, water, wind",
+  "work": "Doctor: bathes and soothes fevered patients in the bathhouse with warm, clean water"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-4",
+  "name": "Orc flood-mender elementalist",
+  "archetypeFamily": "penitent",
+  "twist": "A remorseful orc who once flooded a valley and now uses the elements to rebuild.",
+  "personality": "remorseful, humble, hardworking, kind",
+  "expression": "a quiet, sorrowful look with a gentle mouth",
+  "face": "clay grey-green skin, a broad, handsome adult face with round cheeks, a wide flat nose and a strong chin, thick blunt tusks, short pointed ears, heavy dark brows, large sorrowful deep blue eyes, dark brown hair in a plain low bun with a few loose strands at the temples",
+  "body": "thick",
+  "bodyText": "heavy-set and soft, a full bust, a round belly, broad hips and thighs, strong thick forearms, clay grey-green skin",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug belted wool tunic",
+  "clothes": "a snug undyed coarse wool tunic with a plain round neck, stretched close over her belly and upper arms, sleeves pushed to the elbow and tied with rope, a wide clay red leather belt, a plain flood blue wool skirt to mid-calf, clay red wool stockings and heavy brown work boots",
+  "palette": [
+   [
+    "coarse wool",
+    "#a59a86"
+   ],
+   [
+    "flood blue",
+    "#3b6178"
+   ],
+   [
+    "clay red",
+    "#9a4f3f"
+   ]
+  ],
+  "kit": "a thick coil of blue-green river water and a few squared blocks of floating stone, with a plain wooden mason's mallet at her belt",
+  "variant": "river water, shaped stone",
+  "work": "Athletics: hauls water and stacks heavy logs in the Work Yard"
+ }
+]

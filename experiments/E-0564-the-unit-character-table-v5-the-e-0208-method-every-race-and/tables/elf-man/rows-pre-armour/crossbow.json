@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-1",
+  "name": "Elf noble crossbow hunter",
+  "archetypeFamily": "gentleman",
+  "twist": "A courteous elf crossbow hunter who bows to every rival and turns frightening when insulted.",
+  "personality": "courteous, proud, composed, dangerous when crossed",
+  "expression": "a polite, faint smile with cool, watchful eyes",
+  "face": "light olive-tanned skin, long pointed elf ears with the top half of the left ear gone in a healed, clean edge, a lean angular adult face with a sharp jaw and a firm cleft chin, clean-shaven, a straight narrow nose, dark slanted brows, calm grey eyes under heavy lids, neat short silver-white hair swept straight back from the brow, close-trimmed at the sides",
+  "body": "hunk",
+  "bodyText": "tall and broad-shouldered with a strong chest, defined arms and a trim waist, light olive-tanned skin",
+  "mark": "fang or ear: the top half of his left ear gone",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "polished cuirass over a riding coat",
+  "clothes": "a mirror-polished steel cuirass shaped to the chest and buckled at the sides, worn over a hunter-teal wool riding coat with a high standing collar, long close sleeves and long split skirts falling to the knee, a short mulberry velvet cape clasped over the left shoulder with a round steel brooch, a single polished steel couter at each elbow, brown leather hunting gloves, fitted dark teal breeches and tall polished brown riding boots",
+  "palette": [
+   [
+    "polished steel",
+    "#b8c0c8"
+   ],
+   [
+    "hunter teal",
+    "#1f5f5a"
+   ],
+   [
+    "mulberry",
+    "#6e2a55"
+   ]
+  ],
+  "kit": "an engraved walnut hunting crossbow with a steel bow and leaf-and-stag carving on the stock, and a mulberry leather quiver of slim bolts",
+  "variant": "engraved hunting crossbow",
+  "work": "Roguery: entertains guests as a courtier in the Salon"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-2",
+  "name": "Elf crossbow-maker marksman",
+  "archetypeFamily": "craftsman",
+  "twist": "A stubborn elf crossbow maker who tests every weapon himself and trusts no bought string.",
+  "personality": "stubborn, exacting, proud, honest",
+  "expression": "a sharp, appraising look with one brow raised",
+  "face": "a rugged, square-jawed elf face with tanned skin, long pointed ears, short bristly grey-brown hair, a thick square-cut grey-brown beard, heavy straight brows, a strong hooked nose and sharp brown eyes",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick neck, wide chest and powerful forearms, tanned skin",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt and jerkin straining over arms and belly",
+  "clothes": "a tight sleeveless work-olive wool jerkin toggled over a big round belly, a pale steel-grey linen shirt stretched over thick arms with the sleeves held above the elbow by varnish-brown leather garters, a thick varnish-brown belt hung at the sides with small carving tools, fitted dark olive trousers and sturdy brown ankle boots",
+  "palette": [
+   [
+    "work olive",
+    "#6f7336"
+   ],
+   [
+    "varnish",
+    "#b86a2c"
+   ],
+   [
+    "pale steel",
+    "#c1c9ce"
+   ]
+  ],
+  "kit": "a hand-carved stirrup crossbow with a glossy varnished stock and leaf carving, a coil of hand-twisted bowstring and a small case of bolts",
+  "variant": "carved stirrup crossbow",
+  "work": "Crafting: planes planks and carves tool handles and wooden bowls in the workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-3",
+  "name": "Elf drowsy sharpshooter",
+  "archetypeFamily": "lazy slacker",
+  "twist": "A soft, sleepy elf who shoots lying down and is annoyingly good at it.",
+  "personality": "lazy, easygoing, smug, good-natured",
+  "expression": "heavy-lidded eyes and a small, lazy smirk",
+  "face": "a soft, handsome adult elf face with fair skin, full cheeks and a rounded but firm jaw, clean-shaven, long pointed ears drooping slightly, fluffy lilac-grey hair to the neck falling over his brow, a straight nose, full lips and drowsy pink-grey eyes",
+  "body": "chubby",
+  "bodyText": "a grown man's broad, soft frame, a big soft belly, a plush chest, round shoulders and thick soft arms, little visible muscle, fair skin",
+  "mark": "",
+  "heightCm": 173,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder loose tunic, open chest",
+  "clothes": "a loose sleepy-blue linen tunic with a wide untied collar, slipping off one shoulder to bare it and half his soft chest, the hem resting over his round belly, a soft mulberry sash wound low at the waist, baggy pillow-white trousers gathered at the ankles and soft mulberry felt shoes",
+  "palette": [
+   [
+    "sleepy blue",
+    "#bcd3ee"
+   ],
+   [
+    "pillow white",
+    "#f7f5f0"
+   ],
+   [
+    "soft mulberry",
+    "#9a5c84"
+   ]
+  ],
+  "kit": "a light lever crossbow with a smooth pale wood stock, and a small mulberry cloth pouch of slim bolts",
+  "variant": "light lever crossbow",
+  "work": "Cooking: minds the slow-simmering soup pots in the kitchen"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-4",
+  "name": "Elf crossbow-line sergeant",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A disciplined elf sergeant who loads, aims and commands without ever changing his expression.",
+  "personality": "disciplined, composed, steady, reserved",
+  "expression": "a level, unreadable stare with a closed mouth",
+  "face": "a lean, striking elf face with brown skin, long pointed ears, short neat black hair combed back from a clear brow, clean-shaven with a sharp jaw, high cheekbones, straight black brows, a narrow high-bridged nose and level silver eyes",
+  "body": "hunk",
+  "bodyText": "tall, well-muscled build with square shoulders, a firm full chest, a trim waist and long strong legs, smooth brown skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "infantry, fitted buttoned coat",
+  "clothes": "a fitted vivid violet infantry coat buttoned to a high stiff collar with two rows of brass buttons, cut close at the waist with short split tails, crisp white cross-belts over the chest, brass shoulder bars, one brass-plated leather shooting glove to the elbow, close white breeches and tall polished black boots",
+  "palette": [
+   [
+    "regiment violet",
+    "#7a1fb8"
+   ],
+   [
+    "belt white",
+    "#eeece2"
+   ],
+   [
+    "signal brass",
+    "#d0a03c"
+   ]
+  ],
+  "kit": "a heavy military crossbow with a steel bow and brass-fitted dark stock, and a squared belt case of matched bolts",
+  "variant": "steel military crossbow",
+  "work": "Smithing: forges bolt heads and fits steel parts in the armoury"
+ }
+]

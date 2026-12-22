@@ -1,0 +1,163 @@
+[
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-1",
+  "name": "European greatsword gate knight",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent European knight whose enormous greatsword has held the castle gate for twenty winters.",
+  "personality": "silent, steadfast, patient, protective",
+  "expression": "level, unreadable stare, mouth firmly closed",
+  "face": "a European face with fair skin, a strong straight nose, a heavy square jaw and deep-set steady grey eyes under thick straight brows; short black hair brushed back, a dense black beard trimmed square",
+  "body": "bara",
+  "bodyText": "towering and massively muscled, very broad shoulders, thick chest and sculpted abs, powerful arms, fair skin",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "full plate, plain browned steel",
+  "clothes": "plain browned-steel full plate with large square pauldrons, a high steel collar and heavy gauntlets, a knee-length heraldic plum tabard edged in barley yellow and belted at the waist, head bare",
+  "palette": [
+   [
+    "browned steel",
+    "#7d7468"
+   ],
+   [
+    "heraldic plum",
+    "#6a2a5e"
+   ],
+   [
+    "barley",
+    "#e6cf85"
+   ]
+  ],
+  "kit": "an enormous wide-bladed greatsword with a plain straight crossguard and a plum leather grip",
+  "variant": "wide-bladed greatsword",
+  "work": "mining: cuts and lifts building stone at the quarry",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-2",
+  "name": "Roman bronze-maul stone carrier",
+  "archetypeFamily": "golden himbo",
+  "twist": "A proud, simple Roman who once carried temple stones and now swings a giant bronze maul happily.",
+  "personality": "cheerful, proud, simple, generous",
+  "expression": "broad, beaming grin, bright eyes",
+  "face": "a Roman face with fair, glowing skin, a high-bridged Roman nose, a broad chin with a cleft and warm hazel eyes; a smooth shaved head, thick dark brown brows and a big, full dark brown moustache",
+  "body": "bara",
+  "bodyText": "hugely muscled, a great broad chest, sculpted abs, boulder shoulders and thick arms, fair skin with a healthy glow",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, gold-scaled half-cape",
+  "clothes": "a short half-cape of overlapping gold scales lined in shell pink, hung over one shoulder and held by a gold chest strap, chest and abs bare, broad gold wristbands, fitted arena-violet wool trousers under a wide gold-buckled belt with nothing hanging from it, strapped leather sandals",
+  "lowerGarment": "fitted arena-violet wool trousers",
+  "palette": [
+   [
+    "scale gold",
+    "#e2b23c"
+   ],
+   [
+    "arena violet",
+    "#8a2fb8"
+   ],
+   [
+    "shell pink",
+    "#f7cdd0"
+   ]
+  ],
+  "kit": "a giant two-handed maul with a drum-shaped bronze head on a thick ash haft",
+  "variant": "bronze-headed maul",
+  "work": "athletics: hauls logs and water barrels in the Work Yard",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-3",
+  "name": "European great-axe squire",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A determined European squire who can barely lift his great axe and trains with it daily.",
+  "personality": "determined, earnest, hardworking, polite",
+  "expression": "determined frown, flushed cheeks, bright eyes",
+  "face": "a handsome young adult European face with fair skin, freckles over the nose and cheeks, a firm clean-shaven jaw, a straight nose and wide-set bright green eyes; short, scruffy chestnut hair sticking up at the crown",
+  "body": "hunk",
+  "bodyText": "fit and well-muscled, firm chest, defined abs, strong shoulders and thighs, fair skin with freckled shoulders",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted quilted gambeson, tight hose",
+  "clothes": "a tight hip-length squire-red quilted gambeson with a short stand collar and straw-coloured lacing, pulled close over chest and arms, thick straw-coloured padded gloves, a narrow brown belt, snug blue wool hose, sturdy brown ankle boots",
+  "palette": [
+   [
+    "squire red",
+    "#c44438"
+   ],
+   [
+    "hose blue",
+    "#4468a8"
+   ],
+   [
+    "straw",
+    "#ead79c"
+   ]
+  ],
+  "kit": "an oversized great axe with a broad bearded steel head and a long cloth-wrapped haft",
+  "variant": "bearded great axe",
+  "work": "animal handling: feeds and grooms the company's horses in the stable",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-4",
+  "name": "European great-flail company survivor",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grim European survivor of a broken company who carries its great flail into every fight.",
+  "personality": "grim, loyal, weary, quietly kind",
+  "expression": "tired, sombre gaze, brow lowered",
+  "face": "a ruggedly handsome, weathered European face with fair skin, high cheekbones, a broad strong nose and lines at the brow; one clear grey eye, the left eye scarred shut by a healed vertical scar; long, loose greying brown hair past the shoulders and a heavy greying beard",
+  "body": "bear",
+  "bodyText": "big and heavy-set, a thick barrel chest, solid round belly, wide back and strong heavy arms, weathered fair skin",
+  "mark": "eye: left eye scarred shut",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "mail with fur mantle, battered",
+  "clothes": "a battered knee-length dark mail shirt belted over the belly, a padded ash-rose tunic showing at the sleeves and hem, dented dark steel shoulder plates under a torn brown bearskin mantle, dark wool trousers, fur-topped leather boots",
+  "palette": [
+   [
+    "dark mail",
+    "#4a4f55"
+   ],
+   [
+    "bearskin",
+    "#5b3f2d"
+   ],
+   [
+    "ash rose",
+    "#b58a85"
+   ]
+  ],
+  "kit": "a long two-handed flail, its heavy iron-banded striking head joined by a short chain to a worn wooden shaft",
+  "variant": "two-handed great flail",
+  "work": "nature: digs, plants and harvests the farm's fields",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "northern"
+ }
+]

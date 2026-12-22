@@ -1,0 +1,162 @@
+[
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-1",
+  "name": "Island fishing-trident spearman",
+  "archetypeFamily": "gentle giant",
+  "twist": "A giant, gentle Island spearman who catches blows on his long fishing trident and smiles apologetically.",
+  "personality": "gentle, patient, protective, modest, steady",
+  "expression": "a mild, apologetic smile",
+  "face": "a Polynesian islander face, warm brown skin, a broad soft nose, full lips, high rounded cheekbones, huge fluffy black curls, a short neat black beard, mild dark brown eyes under heavy brows",
+  "body": "bara",
+  "bodyText": "towering bara build, a massive sculpted brown chest and shoulders, thick arms, hard abs",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a skirt",
+  "clothes": "a woven palm-straw shoulder guard strapped over one shoulder, bare chest, a knee-length reef-blue cloth wrap knotted at the hip with a coral-white woven border, bare feet",
+  "palette": [
+   [
+    "reef blue",
+    "#1b8bc4"
+   ],
+   [
+    "palm straw",
+    "#dcc27a"
+   ],
+   [
+    "coral white",
+    "#fdf3ea"
+   ]
+  ],
+  "kit": "a long three-pronged fishing trident with a pale wooden shaft bound in straw cord",
+  "variant": "fishing trident",
+  "work": "Survival: spearing and netting fish, gutting and drying the catch",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-2",
+  "name": "Desert bronze-scale lancer",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A burned Desert lancer who lost his riders in the fire and still guards every column.",
+  "personality": "grave, watchful, loyal, quiet, weary",
+  "expression": "a haunted, distant stare",
+  "face": "a Desert nomad face, deep brown skin, a high-bridged hooked nose, deep-set dark brown eyes, sharp hollow cheekbones, short black hair streaked with grey, a rough greying beard, a large healed burn scar across the right cheek",
+  "body": "hunk",
+  "bodyText": "tall, strong hunk build, broad deep brown shoulders, a firm chest, corded forearms",
+  "mark": "face scar: a large healed burn across the right cheek",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "scale coat",
+  "clothes": "a long old-empire coat of tarnished bronze scales to mid-thigh with scale-motif collar, an ember-red sash knotted at the back, a plated bronze-and-dusk-grey lamé skirt over grey riding trousers, bronze greaves",
+  "palette": [
+   [
+    "tarnished bronze",
+    "#7b5e2c"
+   ],
+   [
+    "ember red",
+    "#a62c1a"
+   ],
+   [
+    "dusk grey",
+    "#6b6672"
+   ]
+  ],
+  "kit": "a long cavalry lance with a slim steel head and a faded ember-red pennon",
+  "variant": "cavalry lance",
+  "work": "Animal Handling: grooming, feeding and shoeing the company's horses in the stable",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-3",
+  "name": "Mediterranean harbour-captain billman",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A blunt Mediterranean harbour captain who hooks riders down with a billhook and wastes no pity.",
+  "personality": "blunt, practical, hard, unsentimental, decisive",
+  "expression": "a hard, level stare",
+  "face": "a Mediterranean face, light olive skin, a strong broken nose, heavy dark brows, a square jaw, buzzed dark grey-brown hair, a dense square-cut beard, hard dark brown eyes",
+  "body": "musclegut",
+  "bodyText": "heavy musclegut build, big olive arms and shoulders, a thick chest over a big round hard belly",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "naval, fitted",
+  "clothes": "a buttoned storm-blue harbour captain's coat straining over the chest and belly, rust-brown cuffs and collar, a broad white leather belt with a plain brass buckle, dark grey trousers, tall black boots",
+  "palette": [
+   [
+    "storm blue",
+    "#2f4a68"
+   ],
+   [
+    "belt white",
+    "#f0f2f0"
+   ],
+   [
+    "rust brown",
+    "#8f4a2b"
+   ]
+  ],
+  "kit": "a heavy hooked billhook on a stout ash pole with a back spike",
+  "variant": "hooked billhook",
+  "work": "Leadership: drill trainer, drilling recruits in formation on the yard",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-4",
+  "name": "Indian novice spearman",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A keen Indian novice who practises with his long spear every sunrise and never skips a day.",
+  "personality": "earnest, eager, disciplined, polite, hopeful",
+  "expression": "a bright, determined look",
+  "face": "an Indian face, warm brown skin, large almond-shaped determined brown eyes, thick straight brows, a straight nose, a clean-shaven jaw, short neat black hair with a loose fringe, a small gold ring in one ear",
+  "body": "hunk",
+  "bodyText": "fit, athletic hunk build, smooth brown arms and shoulders, a firm chest, a narrow waist",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sleeveless, side cutouts",
+  "clothes": "a sleeveless knee-length tiger-gold silk tabard open down both sides showing his brown flanks, kitten-pink edging, a dark green sash printed with small paw marks, fitted dark green trousers, soft slippers",
+  "palette": [
+   [
+    "tiger gold",
+    "#eba430"
+   ],
+   [
+    "kitten pink",
+    "#f6a6b2"
+   ],
+   [
+    "dark green",
+    "#1d4d36"
+   ]
+  ],
+  "kit": "a long leaf-bladed spear with a bamboo shaft and a small pink tassel",
+  "variant": "leaf-bladed spear",
+  "work": "Tailoring: mending and washing the company's clothes at the laundry",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "catfolk"
+ }
+]

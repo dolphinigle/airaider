@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-1",
+  "name": "Dragonkin cavalry sabre officer",
+  "archetypeFamily": "ambitious",
+  "twist": "A hungry, brilliant dragonkin officer who sees every duel with his sabre as a step upward.",
+  "personality": "ambitious, brilliant, confident, competitive",
+  "expression": "a keen, confident half-smile, chin slightly raised",
+  "face": "a handsome adult dragon face with glossy crimson scales, a cream lower jaw and throat, a long sharp-edged snout, high angular cheek ridges, keen gold eyes with slit pupils under straight brow ridges, tall dark horns sweeping steeply upward; no head hair: smooth crimson scales over his crown between the horns",
+  "body": "hunk",
+  "bodyText": "tall, trim muscular build with square shoulders, a firm chest, a narrow waist and long strong legs; glossy crimson scales all over, cream scaled chest and belly, a long sleek crimson tail",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "cavalry, cropped and fitted",
+  "clothes": "a waist-length officer-violet cavalry jacket buttoned close over the chest, with rows of gold cord across the front, a stiff gold collar and gold cuffs, a narrow violet waist sash, fitted breech-coral riding breeches with a gold side stripe, and tall violet-black riding boots",
+  "palette": [
+   [
+    "officer violet",
+    "#6a35a8"
+   ],
+   [
+    "collar gold",
+    "#e5bd4f"
+   ],
+   [
+    "breech coral",
+    "#f07a5a"
+   ]
+  ],
+  "kit": "a curved cavalry sabre with a gilded knuckle guard and a violet sword knot, with its steel scabbard",
+  "variant": "cavalry sabre",
+  "work": "Negotiation: brokers the company's contracts and supply prices at the trading house"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-2",
+  "name": "Dragonkin broadsword knight of a fallen order",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A scarred dragonkin, last of a shattered order, who still carries its broad sword with honour.",
+  "personality": "honourable, grave, steadfast, lonely",
+  "expression": "a tired, steady one-eyed gaze, mouth firmly closed",
+  "face": "a rugged adult dragon face with matt ash-black scales, a grey lower jaw, a broad blunt snout, a heavy brow and short spines along the jaw, the left eye scarred shut under an old healed slash, the right eye a haunted clear blue; thick charcoal horns swept back, the right one snapped off halfway; no head hair: rough matt scales over his crown",
+  "body": "bara",
+  "bodyText": "massive, powerful build with very broad shoulders, a thick chest, sculpted abs and heavy forearms; matt ash-black scales all over, grey scaled chest and belly, a thick heavy ash-black tail",
+  "mark": "eye: left eye scarred shut under an old healed slash",
+  "heightCm": 196,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "worn knightly plate with a half-cape",
+  "clothes": "a cracked order-grey breastplate moulded to his broad chest, dented grey shoulder plates and thigh guards held by rust-red leather straps, a frayed ultramarine half-cape hanging behind the left shoulder, dark grey padded trousers and plated boots; thick scaled forearms bare from the elbow",
+  "palette": [
+   [
+    "order grey",
+    "#7c8288"
+   ],
+   [
+    "frayed ultramarine",
+    "#2f4fb5"
+   ],
+   [
+    "strap rust",
+    "#c2602f"
+   ]
+  ],
+  "kit": "a heavy one-handed broad sword with a wide, nicked straight blade, a plain iron crossguard and a rust-red leather grip",
+  "variant": "heavy broad sword",
+  "work": "Mining: cuts and hauls iron ore at the company mine"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-3",
+  "name": "Dragonkin roving rapier duellist",
+  "archetypeFamily": "free spirit",
+  "twist": "A carefree dragonkin duellist who roams the roads with a slim rapier and laughs off every rule.",
+  "personality": "carefree, cheerful, restless, quick-witted, brave",
+  "expression": "a wide, easy grin with bright, laughing eyes",
+  "face": "glossy jade-green scales with a pale mint lower jaw and throat, a slim tapering snout, a short fan-like frill behind each jaw, fine brow ridges, bright laughing blue eyes with slit pupils, slim pale horns swept smoothly back; no head hair: smooth jade scales over his crown between the horns",
+  "body": "hunk",
+  "bodyText": "tall hunk build, broad shoulders, a firm chest and flat abs, long legs, glossy jade-green scales all over, a pale mint scaled chest and belly, a long slim tail",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced leather fencing jerkin, fitted breeches",
+  "clothes": "a saffron leather fencing jerkin fitted tight from the high collar to the hips and laced up the front with ocean-blue cord, close sleeves to the wrist, tall dusky-rose leather gauntlet gloves reaching mid-forearm, slim ocean-blue breeches fitted to the thigh, a narrow dusky-rose belt, and tall saffron-trimmed ocean-blue boots",
+  "palette": [
+   [
+    "wanderer saffron",
+    "#efb02e"
+   ],
+   [
+    "ocean blue",
+    "#2b7fb0"
+   ],
+   [
+    "dusky rose",
+    "#c27a86"
+   ]
+  ],
+  "kit": "a slim swept-hilt rapier with a dusky-rose grip and a gilded basket of curved bars, with its blue leather scabbard",
+  "variant": "swept-hilt rapier",
+  "work": "Tailoring: stitches and mends the company's leather jerkins and cloaks at the needle bench"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-4",
+  "name": "Dragonkin scimitar duellist",
+  "archetypeFamily": "lecher",
+  "twist": "A shameless, laughing dragonkin who duels with a heavy scimitar and flirts between the blows.",
+  "personality": "shameless, merry, flirtatious, bold",
+  "expression": "a wide, openly thirsty grin with heavy-lidded eyes and a faint flush",
+  "face": "a roguishly handsome adult dragon face with glossy wine-red scales, a pink-tan lower jaw and throat, a short broad snout, full cheeks, a strong chin with two small spines, hungry amber eyes with slit pupils; thick dark horns curling around beside his head, each hung with gold hoops; no head hair: glossy scales over his crown",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy pecs, thick arms and stout thighs; glossy wine-red scales all over, pink-tan scaled chest and belly, a thick wine-red tail",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-sleeved wrap top, belly bare",
+  "clothes": "a magenta silk wrap top crossing the chest on a slant and tied in a flat side knot above his bare round belly, one long sleeve gathered into a deep gilt cuff, the sword arm and shoulder fully bare but for one broad gilt armband, tight black wool breeches under a plain gilt-buckled belt with nothing hanging from it, soft black ankle boots with gilt trim",
+  "lowerGarment": "tight black wool breeches",
+  "palette": [
+   [
+    "silk magenta",
+    "#c9307e"
+   ],
+   [
+    "breech black",
+    "#211c24"
+   ],
+   [
+    "gilt",
+    "#dcae4a"
+   ]
+  ],
+  "kit": "a heavy scimitar with a broad, deeply curved blade, a gilt hilt and a magenta silk tassel",
+  "variant": "heavy scimitar",
+  "work": "Roguery: charms and entertains the guests as a courtier at the Salon"
+ }
+]

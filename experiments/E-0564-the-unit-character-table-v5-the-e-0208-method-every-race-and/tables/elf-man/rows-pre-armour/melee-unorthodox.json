@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-1",
+  "name": "Elf ladder-fighting joker",
+  "archetypeFamily": "joker",
+  "twist": "A jolly, big-bellied elf who fights with a heavy ladder and jokes through every swing.",
+  "personality": "jolly, playful, warm, fearless",
+  "expression": "a broad, laughing grin with crinkled eyes",
+  "face": "fair, rosy skin, long pointed ears standing out from a curly mop of blond hair, a short curly blond beard, merry bright blue eyes, full cheeks, a strong rounded nose and thick blond brows",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick arms and heavy shoulders, fair skin flushed rosy",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "jerkin straining over the belly",
+  "clothes": "tight sleeveless jerkin in large orange and blue checks, its buttons straining over the round belly, a chalk-white shirt with sleeves rolled above thick forearms, a broad blue belt, stout chalk-white hose with orange and blue patches, sturdy turned-down ankle boots",
+  "palette": [
+   [
+    "clown orange",
+    "#f28a2e"
+   ],
+   [
+    "checker blue",
+    "#2f6db3"
+   ],
+   [
+    "chalk white",
+    "#f5f2e8"
+   ]
+  ],
+  "kit": "a short, heavy oak ladder with iron-shod feet and iron-bound rungs, chest-high",
+  "variant": "iron-shod ladder",
+  "work": "Artistry: performs juggling and comic balancing tricks for the company's evening shows"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-2",
+  "name": "Elf ribbon-blade executioner",
+  "archetypeFamily": "masked mystery",
+  "twist": "A nameless, silent elf executioner who travels alone and fights like a dancer with steel-edged ribbons.",
+  "personality": "silent, solitary, precise, graceful",
+  "expression": "a still, unreadable mouth and a cool, steady gaze",
+  "face": "smooth ash-grey skin, long slim pointed ears, short sleek dark violet hair combed close to the head, a plain bronze visor covering brow to cheekbones with pale blue eyes showing through its narrow slit, a fine straight jaw, sharp chin and well-shaped lips left bare",
+  "body": "slender",
+  "bodyText": "tall and slim with long legs, a narrow waist and light dancer's muscle, ash-grey skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "quilted fencing suit",
+  "clothes": "close-fitted black quilted fencing suit with ghost-grey side panels, a high collar and lacing all the way down the spine, long tight sleeves ending in black gloves, narrow bronze buckles at the wrists, slim black knee boots with soft soles",
+  "palette": [
+   [
+    "headsman black",
+    "#1d1d22"
+   ],
+   [
+    "ghost grey",
+    "#c9ccd1"
+   ],
+   [
+    "visor bronze",
+    "#9a6b3a"
+   ]
+  ],
+  "kit": "a pair of long ghost-grey ribbons with thin steel edges and small bronze weights at the ends",
+  "variant": "steel-edged ribbons",
+  "work": "Tailoring: hems and mends the company's fine cloth at the sewing table"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-3",
+  "name": "Elf boat-hook ferry builder",
+  "archetypeFamily": "reluctant hero",
+  "twist": "An unwilling elf ferry builder who fights with a heavy boat hook to protect his town.",
+  "personality": "modest, uneasy, dutiful, brave",
+  "expression": "a worried frown with a firmly set jaw",
+  "face": "tanned skin, long pointed ears, short salt-tousled dark blond hair falling over the forehead, stubble along a square jaw, uneasy grey eyes under straight low brows, a long straight nose and sun-reddened cheekbones",
+  "body": "hunk",
+  "bodyText": "broad shoulders, a firm full chest, defined abs and strong working forearms, evenly tanned skin",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutouts",
+  "clothes": "a buoy-yellow oiled-canvas boatwright's pullover with its sleeves hacked off at the shoulder and a wide square cut out of the front from the breastbone to the navel, the raw edges of the window whipped in faded-coral cord, bare arms, a broad faded-coral cloth sash wound flat at the waist, straight tar-brown canvas trousers rolled to the calf, tar-brown rope-soled shoes",
+  "palette": [
+   [
+    "buoy yellow",
+    "#f2d21b"
+   ],
+   [
+    "faded coral",
+    "#d9737a"
+   ],
+   [
+    "tar brown",
+    "#4a3a30"
+   ]
+  ],
+  "kit": "a heavy iron boat hook on a thick shoulder-high shaft, with a length of iron chain fixed to its end",
+  "variant": "boat hook and chain",
+  "work": "Crafting: saws and planes planks and twists rope for the company's boats and carts"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-4",
+  "name": "Elf grain-flail berserker",
+  "archetypeFamily": "berserker",
+  "twist": "A placid elf thresher who loses himself in fury once his grain flail starts to whirl.",
+  "personality": "placid, quiet, hard-working, furious in battle",
+  "expression": "a calm, heavy-lidded look with heat rising in the eyes",
+  "face": "golden skin, long pointed ears pushing through long, wild wheat-blond hair, hazel eyes reddening around the iris, a clean-shaven heavy jaw, high broad cheekbones, a strong nose and thick darker blond brows",
+  "body": "hunk",
+  "bodyText": "tall and powerfully built, wide back, thick shoulders, hard chest and strong thighs, golden skin",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "iron-banded hide coat with one horned pauldron",
+  "clothes": "thigh-length cornflower-blue hide coat belted at the waist, rough dark iron bands riveted around the chest and ribs, one large iron shoulder plate with a short curved horn, the other shoulder plain hide, a wheat-gold woven sash, thick husk-brown trousers, iron-strapped forearm guards and heavy brown field boots",
+  "palette": [
+   [
+    "cornflower",
+    "#5a7fd0"
+   ],
+   [
+    "wheat gold",
+    "#d9b050"
+   ],
+   [
+    "husk brown",
+    "#6b5a52"
+   ]
+  ],
+  "kit": "a long two-handed wooden threshing flail, its swinging beater studded with iron",
+  "variant": "studded threshing flail",
+  "work": "Nature: threshes and winnows the farm's grain and brings in the harvest"
+ }
+]

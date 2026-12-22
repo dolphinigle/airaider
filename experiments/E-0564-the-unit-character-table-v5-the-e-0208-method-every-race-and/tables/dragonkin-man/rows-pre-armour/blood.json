@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-1",
+  "name": "Dragonkin blood-magic field healer",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A kindly dragonkin midwife's son who hates his blood magic and uses it to keep friends standing.",
+  "personality": "kind, dutiful, self-doubting, protective",
+  "expression": "a soft, regretful half-smile",
+  "face": "matt rose-brown scales, a cream lower jaw and throat, a short broad snout with rounded nostrils, modest curled horns close to the head, heavy soft brow ridges, regretful warm brown eyes; no head hair: smooth scales over his crown between the horns",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick arms and heavy shoulders, matt rose-brown scales all over, a smooth cream scaled chest and belly, a thick rose-brown tail",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted healer's wrap jacket straining over the belly",
+  "clothes": "close dove grey-blue linen healer's wrap jacket crossed over the chest and tied at one hip, stretched snug over his round belly and thick arms, deep teal turned-back cuffs, fitted walnut-brown wool trousers, soft walnut-brown ankle boots",
+  "palette": [
+   [
+    "dove grey-blue",
+    "#8fa3b8"
+   ],
+   [
+    "deep teal",
+    "#1a6e6a"
+   ],
+   [
+    "walnut brown",
+    "#5a3e2b"
+   ]
+  ],
+  "kit": "fine steadying threads of glowing crimson light, a small walnut-brown linen healer's satchel",
+  "variant": "steadying crimson threads",
+  "work": "doctor: tends the weak and the newly recovered in the infirmary"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-2",
+  "name": "Dragonkin needle blood mage",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool, quiet dragonkin blood mage who draws crimson needles of light from his palm and rarely speaks.",
+  "personality": "cool, quiet, precise, watchful, quietly kind",
+  "expression": "a calm, half-lidded look with a faint unreadable line to the mouth",
+  "face": "glossy pale silver-grey scales with a pearly sheen and a white jaw and throat, a long narrow wedge-shaped snout, high sharp cheek ridges, a fine crest of small charcoal spines along the jawline, slender charcoal horns swept straight back, cold garnet eyes under level brows; no head hair: smooth scales over his crown between the horns",
+  "body": "hunk",
+  "bodyText": "tall hunk build, broad shoulders, firm chest and defined arms, glossy pale silver-grey scales all over, white-scaled chest and abs showing down the tunic's split, long tapering tail",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest: high-necked tunic split to the navel",
+  "clothes": "a frost-white silk high-necked sleeveless tunic falling to mid-calf with long side slits, split from the collar to the navel over a bare scaled chest and held loosely across by three fine garnet chains, bare scaled arms with a plain charcoal cuff on each wrist, slim fitted charcoal trousers and soft charcoal leather boots",
+  "palette": [
+   [
+    "frost white",
+    "#eef1f4"
+   ],
+   [
+    "garnet",
+    "#8a1538"
+   ],
+   [
+    "charcoal",
+    "#2e2f36"
+   ]
+  ],
+  "kit": "a fan of fine needles of glowing crimson light above his open palm",
+  "variant": "crimson light needles",
+  "work": "Doctor: sets broken bones and stitches wounds in the infirmary"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-3",
+  "name": "Dragonkin crimson-blade executioner",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A grave dragonkin executioner who raises a crimson blade of light and takes no pleasure in it.",
+  "personality": "grave, silent, just, steady",
+  "expression": "solemn and still, mouth closed",
+  "face": "matt garnet scales, a black jaw and throat, a deep heavy snout shaped like an axe head, a strong square jaw, thick dark horns sweeping downward past the cheeks, a straight stern brow, solemn dark red eyes; no head hair: smooth garnet scales over his crown",
+  "body": "bara",
+  "bodyText": "massive muscular build with huge shoulders, a deep chest, sculpted abs and thick forearms, matt garnet scales, a black scaled chest and belly, a heavy ridged tail",
+  "mark": "",
+  "heightCm": 198,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "dark plate over verdigris mail",
+  "clothes": "dark garnet plate breastplate moulded over a broad chest, large plain rounded pauldrons, a midnight-blue mail shirt showing at the upper arms and hips, bare scaled forearms, a plain wide burnt-orange leather belt, garnet thigh plates and greaves over dark trousers",
+  "palette": [
+   [
+    "garnet plate",
+    "#7a1230"
+   ],
+   [
+    "mail midnight",
+    "#2b3f66"
+   ],
+   [
+    "belt burnt orange",
+    "#c8702a"
+   ]
+  ],
+  "kit": "a great broad square-tipped executioner's blade of glowing crimson light on a plain dark iron hilt",
+  "variant": "crimson executioner's blade",
+  "work": "intimidation: serves as thrall master, keeping order with few words and fair judgement"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-4",
+  "name": "Dragonkin red-claw furnace stoker",
+  "archetypeFamily": "berserker",
+  "twist": "A quiet dragonkin stoker whose heart beats like a drum and turns his claws to red fire.",
+  "personality": "quiet, intense, hard-working, wild in battle",
+  "expression": "a burning stare with bared fangs",
+  "face": "matt dark maroon scales, a glowing red throat, a wide blunt snout with big fangs, rough thick horns curving up and out, rugged spines along the jaw, wild bright crimson eyes; no head hair: rough ridged scales over his crown",
+  "body": "bara",
+  "bodyText": "huge muscular build with a massive chest, sculpted abs, thick arms and powerful thighs, matt dark maroon scales, a red scaled chest and belly with a warm pulsing glow between the scales, a thick rough tail",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare painted chest with ragged breeches",
+  "clothes": "bare scaled chest and shoulders painted with broad crimson bands, fitted ragged soot-black wool breeches torn off at the knee, a plain narrow soot-black belt with nothing hanging from it, heavy verdigris-bronze bangles on both wrists and one ankle, bare clawed feet",
+  "palette": [
+   [
+    "painted crimson",
+    "#cf1b2b"
+   ],
+   [
+    "soot black",
+    "#2a2826"
+   ],
+   [
+    "verdigris bronze",
+    "#4f9a7a"
+   ]
+  ],
+  "kit": "his own long claws sheathed in blazing crimson light",
+  "variant": "crimson-light claws",
+  "work": "mining: digs and hauls coal in the mine for the company's furnaces",
+  "lowerGarment": "fitted ragged soot-black wool breeches torn off at the knee"
+ }
+]

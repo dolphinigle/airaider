@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-1",
+  "name": "Dragonkin ship's-rudder sea warden",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent dragonkin sea warden who fights with a ship's great rudder and gives no ground.",
+  "personality": "silent, steadfast, patient, protective",
+  "expression": "calm, level gaze, lips closed",
+  "face": "a strong, handsome adult face with tan skin, a square jaw, full lips and a straight nose; calm grey eyes with slit pupils under heavy straight brows; long black-green hair combed back with a wet sheen into one thick braid; heavy dark horns sweeping back, crusted with pale barnacles and sea salt; a few kelp-green scales at the temples",
+  "body": "voluptuous",
+  "bodyText": "tall and full-figured, a very full bust, wide hips, soft strong thighs and powerful shoulders; tan skin, kelp-green scales along the forearms, a long thick kelp-green tail",
+  "mark": "",
+  "heightCm": 182,
+  "clothingFamily": "armored",
+  "clothingSubtype": "plate shoulders and girdle over a battle dress",
+  "clothes": "broad harbour-blue plate pauldrons joined by a riveted steel collar, a matching plated girdle closed tight at the waist, over a sleeveless kelp-dyed wool battle dress with a square neckline and a skirt split to mid-thigh; buoy-orange rope lacing and edging, dark hide bracers, tall sea boots with blue knee plates",
+  "palette": [
+   [
+    "harbour blue",
+    "#3b5f8a"
+   ],
+   [
+    "buoy orange",
+    "#e0602e"
+   ],
+   [
+    "kelp",
+    "#7c7a35"
+   ]
+  ],
+  "kit": "a shoulder-high ship's rudder of dark oak, its broad blade shod with iron bands, its post wrapped in orange rope as a grip",
+  "variant": "ship's rudder",
+  "work": "Crafting: shapes planks and twists heavy rope in the woodshop"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-2",
+  "name": "Dragonkin croquet-mallet lady",
+  "archetypeFamily": "brat",
+  "twist": "A pampered dragonkin who fights with a gilded croquet mallet and insists the rules favour her.",
+  "personality": "spoiled, smug, sharp-tongued, competitive",
+  "expression": "smug half-smile, one brow raised, chin up",
+  "face": "a pretty, polished adult face with light tan skin and freckles over the nose and cheeks, high cheekbones, a pointed chin and glossy rose lips; smug bright blue eyes with slit pupils and long lashes; ginger hair in a long, perfectly smooth ponytail tied with a lawn-green ribbon; slender, dainty cream horns curving up and back with gilded tips; a few tiny pink scales at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips and long smooth legs; freckled light tan skin, small pink scales over the shoulders, a sleek candy-pink tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "boned sheath dress",
+  "clothes": "a rose-and-white striped lawn-game dress fitted like a glove from bodice to knee, with a boned waist, a low square neckline edged in white lace, short close sleeves and a small kick pleat at the hem; a narrow lawn-green satin belt with a gilt buckle, short white gloves, white stockings and green heeled ankle boots with gilt buttons",
+  "palette": [
+   [
+    "candy rose",
+    "#f29ab8"
+   ],
+   [
+    "lawn green",
+    "#5fae57"
+   ],
+   [
+    "gilt",
+    "#e6bb4f"
+   ]
+  ],
+  "kit": "an oversized croquet mallet with a heavy gilded barrel head, gilt end caps and a long white-lacquered handle ringed in rose and green",
+  "variant": "gilded croquet mallet",
+  "work": "Negotiation: sells luxury goods at the trading post and refuses to lower a price"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-3",
+  "name": "Dragonkin meteor-hammer plains wanderer",
+  "archetypeFamily": "free spirit",
+  "twist": "A wild dragonkin of the open plains who whirls a meteor hammer and kneels to no chief.",
+  "personality": "wild, proud, independent, warm-hearted",
+  "expression": "open, fearless grin, bright eyes",
+  "face": "a striking adult face with red-brown skin, broad high cheekbones, a strong arched nose and a wide mouth; bright copper eyes with slit pupils and dark, winged brows; long loose black hair swept over the crown, shaved at both sides, with red and turquoise beads strung through the front locks; tan horns rising outward and curving back, hung with short white-and-brown feathers; small tan scales at the temples",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, a defined bare stomach and strong thighs; red-brown skin with turquoise tribal bands tattooed around both arms and across the stomach, tan scales on the shoulders, a long limber tan tail",
+  "mark": "tattoo: turquoise tribal bands over both arms and the stomach",
+  "heightCm": 176,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "hide chest wrap and loincloth",
+  "clothes": "a prairie-tan hide chest wrap crossed and tied at the back with a long fringe along its lower edge, the midriff, arms and shoulders bare; a low war-red loincloth beaded in turquoise over short fitted tan hide shorts, a braided cord belt, bare thighs, red cloth ankle wraps and soft hide shoes",
+  "palette": [
+   [
+    "prairie tan",
+    "#c69a66"
+   ],
+   [
+    "sky turquoise",
+    "#35a7b5"
+   ],
+   [
+    "war red",
+    "#b53327"
+   ]
+  ],
+  "kit": "a meteor hammer: a fist-sized ribbed iron ball on a long red braided cord, with a smaller iron weight at the other end",
+  "variant": "meteor hammer",
+  "work": "Animal Handling: feeds and grooms the horses and cattle in the stables"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-4",
+  "name": "Dragonkin stretcher-pole field nurse",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A sorrowful dragonkin battlefield nurse who fights with the iron stretcher pole she once carried.",
+  "personality": "sorrowful, gentle, dutiful, quietly brave",
+  "expression": "sad, tired eyes, a faint soft smile",
+  "face": "a delicate, beautiful adult face with pale skin, hollow cheeks, a long slim nose and soft pale lips; large sad dark brown eyes with faint shadows beneath them and gently sloping brows; light brown hair in a low fraying bun, loose strands falling along the cheeks and neck; thin, smooth grey horns lying close to the head and turning up at the ends; a few blue-grey scales at the temples",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, a modest bust and light wiry muscle in the arms; pale skin, fine blue-grey scales along the forearms, a slim blue-grey tail",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "field nurse's dress",
+  "clothes": "a loose washed-out blue field nurse's dress to mid-calf with a soft linen-grey collar, the top two buttons open and the sleeves rolled to the elbow; a long linen-grey bib apron with faded rust-brown stains, tied at the waist, a plain rust-coloured neckerchief, a small leather bandage pouch on the belt and worn brown laced boots",
+  "palette": [
+   [
+    "washed blue",
+    "#8ba3bd"
+   ],
+   [
+    "linen grey",
+    "#d8d4cb"
+   ],
+   [
+    "rust",
+    "#9b5038"
+   ]
+  ],
+  "kit": "a shoulder-high iron stretcher pole with worn wooden hand grips at both ends and a torn strip of linen-grey canvas still tied to it",
+  "variant": "iron stretcher pole",
+  "work": "Doctor: changes dressings and sits with the wounded in the infirmary"
+ }
+]

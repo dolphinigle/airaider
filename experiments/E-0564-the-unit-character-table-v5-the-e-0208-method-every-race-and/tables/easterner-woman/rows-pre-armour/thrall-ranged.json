@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-1",
+  "name": "Japanese festival-slinger thrall",
+  "archetypeFamily": "genki",
+  "twist": "A bubbly Japanese festival slinger who waves to the crowd and never seems to tire.",
+  "personality": "cheerful, energetic, friendly, brave",
+  "expression": "a wide, bright grin with lively eyes",
+  "face": "a Japanese adult woman's face with light tan skin, a soft straight nose, high rounded cheekbones and a wide smiling mouth; bright orange hair in a short spiky bob; sky-blue almond eyes under quick, expressive brows",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, light tan skin on her bare midriff, toned arms and strong legs",
+  "mark": "",
+  "heightCm": 160,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "strap harness-top with a short split kilt",
+  "clothes": "a worn slinger's harness-top of broad faded festival-blue leather straps buckled over a shaped, lined leather chest piece, one long washed-white cotton sleeve tied on at the throwing arm's shoulder and the other arm bare; a short festival-blue hide kilt with faded red edging, split at both sides over snug washed-white shorts; midriff and legs bare, scuffed low leather boots",
+  "palette": [
+   [
+    "festival blue",
+    "#4b7fa6"
+   ],
+   [
+    "washed white",
+    "#e2dccb"
+   ],
+   [
+    "faded red",
+    "#bd5848"
+   ]
+  ],
+  "kit": "a braided cord sling and a patched cloth pouch of round stones",
+  "variant": "cord sling",
+  "work": "Ranged: a gladiator who fights for show in the arena with her sling",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Cheerful survivor",
+  "before": "A stone slinger at summer festival contests",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a cord sling with its stone pouch",
+  "keepsake": "a faded red festival headband tied round her brow"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-2",
+  "name": "Korean fortress-archer thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "An unwavering Korean fortress archer who shoots on command and still guards her old oath.",
+  "personality": "loyal, disciplined, calm, steadfast",
+  "expression": "a level, steady gaze with a closed, composed mouth",
+  "face": "a Korean adult woman's face with fair skin, a smooth oval shape, high wide cheekbones, straight dark brows and a small firm mouth; dark brown hair in a low tail tied with a dark pine cloth band, a few strands loose at the temples; calm black single-lidded eyes",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, fair skin, one bare arm showing a firm archer's shoulder",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "military",
+  "clothingSubtype": "long infantry garrison coat",
+  "clothes": "a long faded garrison-grey wool coat with a high collar and faded vermilion piping, fitted at the waist, its right sleeve removed to bare the arm, crossed dark pine cloth belts over the chest, close grey trousers and scuffed tall boots",
+  "palette": [
+   [
+    "garrison grey",
+    "#6d7174"
+   ],
+   [
+    "faded vermilion",
+    "#ad5540"
+   ],
+   [
+    "dark pine",
+    "#3d4f45"
+   ]
+  ],
+  "kit": "a tall horn recurve bow and a plain hip quiver of grey-feathered arrows",
+  "variant": "horn recurve bow",
+  "work": "Ranged: a gladiator who fights for show in the arena with her bow",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Blind loyalty",
+  "before": "An archer sworn to a mountain fortress",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin hemp cord is tied round her left wrist.",
+  "jobPiece": "a tall horn recurve bow",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-3",
+  "name": "Japanese hired-shooter thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "An unsentimental Japanese hired shooter who ends each bout with one shot and walks away.",
+  "personality": "cold, practical, precise, self-reliant",
+  "expression": "a flat, cool stare with an unsmiling mouth",
+  "face": "a Japanese adult woman's face with pale skin, a narrow jaw, sharp cheekbones, a slim straight nose and thin lips; sleek steel-grey hair in an asymmetrical bob, cropped at the left ear and falling to the collarbone on the right; flat dark blue eyes, narrow and heavy-lidded",
+  "body": "slender",
+  "bodyText": "lean and willowy with long legs, a narrow waist and light, wiry muscle, pale skin on her bare shoulders, arms and thighs",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "ink-grey sleeveless cloth wraps crossed high over the chest and wound snug to the waist, a frayed dull-taupe kilt to mid-thigh over short dark under-breeches, a wide rust-red cloth belt, taupe knee bindings and flat cloth shoes; shoulders and arms bare",
+  "palette": [
+   [
+    "ink grey",
+    "#40444c"
+   ],
+   [
+    "dull taupe",
+    "#93826f"
+   ],
+   [
+    "rust red",
+    "#8f4e3c"
+   ]
+  ],
+  "kit": "a long, plain flintlock musket with a dark wooden stock and a small powder horn",
+  "variant": "long flintlock musket",
+  "work": "Ranged: a gladiator who fights for show in the arena with her musket",
+  "heritage": "japanese",
+  "skin": "pale",
+  "dress": "eastern",
+  "disposition": "Cold",
+  "before": "A hired shooter for feuding merchant houses",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark ankle irons joined by a short iron chain, and a plain iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a long, plain flintlock musket",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-4",
+  "name": "Chinese militia-spearwoman thrall",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A dependable Chinese militia spearwoman who practises every throw and thanks her trainers each evening.",
+  "personality": "hardworking, honest, polite, dependable",
+  "expression": "an attentive, sincere look with a small, willing smile",
+  "face": "a Chinese adult woman's face with tanned skin, a broad brow, strong cheekbones, a gently rounded nose and full, honest lips; dark brown hair in a neat single braid pinned up at the back of her head; clear brown eyes under thick, straight brows",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle with firm shoulders, strong forearms and thighs, tanned skin",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a thick quilted tan militia smock to mid-thigh, side-fastened with cloth ties, padding showing at its split seams and its sleeves frayed at the elbow, a faded green cloth belt, full chalk-white cloth trousers bound at the shins and worn cloth shoes",
+  "palette": [
+   [
+    "quilted tan",
+    "#b08f64"
+   ],
+   [
+    "faded green",
+    "#62755a"
+   ],
+   [
+    "chalk white",
+    "#ddd5c2"
+   ]
+  ],
+  "kit": "a tied bundle of short javelins with ash shafts and plain iron heads",
+  "variant": "short javelins",
+  "work": "Ranged: a gladiator who fights for show in the arena with her javelins",
+  "heritage": "chinese",
+  "skin": "tanned",
+  "dress": "eastern",
+  "disposition": "Earnest worker",
+  "before": "A farm-town militia spearwoman who guarded the river crossing",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A plain rough iron cuff on each wrist, the two not joined.",
+  "jobPiece": "a bundle of short javelins",
+  "keepsake": "a small wooden militia token painted with a green leaf, on a cord at her belt"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-5",
+  "name": "Korean arena-archer thrall",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned Korean arena archer who trains the young gladiators roughly and is quietly proud of them.",
+  "personality": "gruff, patient, enduring, quietly proud",
+  "expression": "a steady, weathered half-smile with a set jaw",
+  "face": "a Korean adult woman's face with fair, weathered ruddy skin, a strong angular jaw, high flat cheekbones, a straight low-bridged nose and faint lines at the corners of the eyes; narrow single-lidded grey-brown eyes under straight dark brows; dark hair streaked with grey in a thick single braid down her back",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, firm archer's shoulders and fair ruddy arms",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide jerkin-dress, one arm bare",
+  "clothes": "a scuffed, patched oxblood hide archer's jerkin-dress with a high collar, laced close down the left side from bust to hip and ending at mid-thigh with short side slits, its left sleeve long and fitted, the right arm bare to the shoulder; a worn belt with dull bronze buckles at the waist, fitted faded dusk-green breeches and battered dark hide knee boots",
+  "palette": [
+   [
+    "worn oxblood",
+    "#6e3236"
+   ],
+   [
+    "dull bronze",
+    "#94763f"
+   ],
+   [
+    "dusk green",
+    "#4f6151"
+   ]
+  ],
+  "kit": "a heavy horn-backed short bow and a worn hip quiver of grey-fletched arrows",
+  "variant": "horn-backed short bow",
+  "work": "Ranged: shoots archery bouts for show in the arena and drills the young gladiators",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Enduring",
+  "before": "An archery instructor at a provincial garrison",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "She wears a riveted iron collar, rough and dark, its front smooth and plain all the way round, with one dark iron chain running down from it across her laced bodice to a heavy iron cuff on her left wrist and another to a heavy iron cuff on her right wrist, and rough iron fetters on her left and right ankles joined by a short chain.",
+  "jobPiece": "a heavy horn-backed short bow",
+  "keepsake": ""
+ }
+]

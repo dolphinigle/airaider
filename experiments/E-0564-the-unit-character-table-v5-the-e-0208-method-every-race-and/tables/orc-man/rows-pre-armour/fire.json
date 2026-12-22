@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-1",
+  "name": "Orc fire-roast gourmand",
+  "archetypeFamily": "foodie",
+  "twist": "A jolly, round orc gourmand who roasts whole boars with his fire magic and shares every bite.",
+  "personality": "jolly, warm, sharing, easygoing",
+  "expression": "a warm, rosy-cheeked smile with crinkled eyes",
+  "face": "a round, friendly adult orc face with warm olive-green skin, a smooth bald crown, a short neat grey-brown beard, kind brown eyes with laugh lines, full rosy cheeks, a broad snub nose and small rounded tusks",
+  "body": "chubby",
+  "bodyText": "a big soft belly, full cheeks, soft broad chest and round arms, little visible muscle, smooth warm olive-green skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "short knitted shawl with a hip wrap, bare-chested",
+  "clothes": "a short herb-green chunky knitted shawl around his shoulders, open over his bare chest and big soft belly, a knee-length paprika-red linen hip wrap tied at the side with an oven-black cord, oven-black leather wristbands, oven-black leather sandals",
+  "palette": [
+   [
+    "paprika flame",
+    "#d8452a"
+   ],
+   [
+    "herb green",
+    "#5f9a3a"
+   ],
+   [
+    "oven black",
+    "#2a2422"
+   ]
+  ],
+  "kit": "warm roasting flames rising from both open palms, a long iron spit fork",
+  "variant": "twin palm roasting flames",
+  "work": "Cooking: roasts the meat for the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-2",
+  "name": "Orc contract arsonist",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold orc arsonist for hire who burns only what the contract names.",
+  "personality": "cold, exact, businesslike, unsentimental",
+  "expression": "flat, level stare, mouth closed and unmoved",
+  "face": "a lean, handsome orc face with ash-grey skin, short white hair swept back and burnt dark at the tips, pale blue eyes, narrow white brows, a sharp jaw, a long straight nose, small neat steel-capped tusks and a wide healed burn over the right cheek",
+  "body": "hunk",
+  "bodyText": "tall athletic hunk build, broad shoulders, firm chest, trim waist, smooth ash-grey skin",
+  "mark": "face scar: wide healed burn over the right cheek",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "fitted scale armour with a long fireproof skirt",
+  "clothes": "a fitted sleeved cuirass of heat-blued iron scales with a high closed collar, closed heat-blue gauntlets, a match-red leather belt with a small iron buckle, a long heavy fireproof-grey hide skirt split at the sides over grey trousers, match-red laced iron-toed boots",
+  "palette": [
+   [
+    "heat blue",
+    "#3c5fa8"
+   ],
+   [
+    "fireproof grey",
+    "#97938b"
+   ],
+   [
+    "match red",
+    "#b02318"
+   ]
+  ],
+  "kit": "thin, needle-straight jets of blue-white fire from the gauntlet fingertips, a small iron tinderbox on the belt",
+  "variant": "blue-white fire jets",
+  "work": "alchemy: distils lamp oil and boils soap over a perfectly even flame in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-3",
+  "name": "Orc stove-lighter fire mage",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sarcastic orc who insults the freezing villagers while he lights all their stoves.",
+  "personality": "sarcastic, grumpy, dependable, secretly generous",
+  "expression": "one brow raised, scornful crooked smirk",
+  "face": "a broad orc face with moss-green skin, short thick black hair singed grey at the ends, a dense black beard with grey-singed edges, scornful orange eyes under heavy brows, a wide flat nose, full cheeks and thick blunt tusks, the left one ringed in copper",
+  "body": "musclegut",
+  "bodyText": "big heavy muscles with a big round belly, thick arms, a deep broad chest, moss-green skin",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "belly window, cropped quilted pullover",
+  "clothes": "a thick quilted soot-blue wool pullover cropped just under the chest, with very wide sleeves turned back to show an ember-red lining, his big round belly and lower back bare, an ember-red knitted scarf loose around the neck, loose mustard wool trousers on a broad soot-blue belt, soot-blue felt boots",
+  "palette": [
+   [
+    "soot blue",
+    "#34465e"
+   ],
+   [
+    "ember red",
+    "#ff5a3c"
+   ],
+   [
+    "mustard",
+    "#c9a227"
+   ]
+  ],
+  "kit": "a swarm of floating glowing stove embers, a short iron stove poker",
+  "variant": "floating stove embers",
+  "work": "smithing: keeps the forge fires at the right heat and hammers out iron stove doors and grates"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-4",
+  "name": "Orc kiln-fire potter",
+  "archetypeFamily": "craftsman",
+  "twist": "A skilled orc potter who fires his clay in the palm of his hand.",
+  "personality": "patient, focused, proud of his work, quietly warm",
+  "expression": "absorbed, steady gaze with a faint satisfied smile",
+  "face": "a rugged, good-looking orc face with warm olive-green skin, dark brown hair tied up at the back with a slip-yellow cloth strip and a few loose strands at the temples, a short neat dark brown beard, focused amber eyes, straight thick brows, a slightly hooked nose, a square chin and medium smooth tusks",
+  "body": "bara",
+  "bodyText": "huge bara build, wide shoulders, heavy chest, sculpted abs, powerful forearms and large careful hands, olive-green skin",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "work jerkin tight over the build",
+  "clothes": "a close kiln-brick leather jerkin smeared with pale clay, buckled down one side and tight over the chest and stomach, a slip-yellow linen shirt beneath with tight sleeves rolled above the elbows, fitted cobalt-blue trousers, a narrow brick-brown tool belt, sturdy brown ankle boots",
+  "palette": [
+   [
+    "kiln brick",
+    "#8e3a24"
+   ],
+   [
+    "cobalt glaze",
+    "#2b5fd0"
+   ],
+   [
+    "slip yellow",
+    "#f0d58a"
+   ]
+  ],
+  "kit": "a steady white kiln fire in the open palm, a small round clay jar glowing within it, wooden shaping tools on the belt",
+  "variant": "white kiln fire",
+  "work": "crafting: shapes and fires sturdy bowls, jars and cups beside the woodenware in the crafting workshop"
+ }
+]

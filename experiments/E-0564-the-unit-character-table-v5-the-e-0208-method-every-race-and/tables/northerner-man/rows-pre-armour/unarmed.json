@@ -1,0 +1,168 @@
+[
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-1",
+  "name": "Nordic tavern belt wrestler",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A grumpy Nordic tavern wrestler who insults everyone and always takes the hits for friends.",
+  "personality": "grumpy, blunt, stubborn, secretly caring, loyal",
+  "expression": "a deep scowl with one brow raised",
+  "face": "a Nordic face with ruddy, wind-reddened skin, a bald crown with short dirty-blond hair at the sides and back, a huge bushy dirty-blond beard, scowling grey eyes under heavy brows, a broad blunt nose and wide cheekbones",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick arms and a heavy chest, ruddy fair skin under thick dirty-blond chest and belly hair",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "wrestling trunks",
+  "clothes": "bare-chested, a thick mead-gold leather wrestling belt with an iron buckle and nothing hanging from it, short tight blue wool trunks, bare thighs, sturdy laced brown leather boots to mid-calf, brown leather wrist straps",
+  "palette": [
+   [
+    "wrestler's blue",
+    "#334f8d"
+   ],
+   [
+    "mead",
+    "#d39a3a"
+   ],
+   [
+    "boot brown",
+    "#523428"
+   ]
+  ],
+  "kit": "bare hands and a thick leather wrestling belt with two grip loops at the sides",
+  "variant": "belt wrestling",
+  "work": "Negotiation: haggles with brewers and merchants over the price of ale and grain at the trading post",
+  "heritage": "nordic",
+  "skin": "ruddy",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "lowerGarment": "short tight blue wool trunks"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-2",
+  "name": "Slavic open-hand grappler",
+  "archetypeFamily": "gentle giant",
+  "twist": "A gentle, towering Slavic who fights with slow throws and helps losers back up.",
+  "personality": "gentle, patient, calm, forgiving",
+  "expression": "a calm, kind look with a faint smile",
+  "face": "a Slavic face with fair skin, short dark brown hair on top with shaved sides, clean-shaven, calm brown-green eyes, high broad cheekbones, a straight strong nose and a wide square jaw",
+  "body": "bara",
+  "bodyText": "a towering, massive muscular build with a huge chest, sculpted abs and thick forearms, fair skin with a light dusting of dark hair on the chest",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shoulder wrap over a bare chest",
+  "clothes": "a deep red cloth wrap covering only the left shoulder and upper arm, held by large bronze rings and edged in pale green scale stitching, the chest and abs bare, fitted ochre wool trousers, a flat bronze-plated belt with nothing hanging from it, pale green ankle wraps, flat red leather shoes",
+  "palette": [
+   [
+    "temple ochre",
+    "#c98a22"
+   ],
+   [
+    "ancient red",
+    "#9b3325"
+   ],
+   [
+    "pale scale",
+    "#bcd0b0"
+   ]
+  ],
+  "kit": "bare open hands, with a broad bronze cuff on each wrist",
+  "variant": "open-hand throws",
+  "work": "Doctor: kneads sore backs and eases stiff joints for patients in the bathhouse",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "dragonkin",
+  "bodyHair": "light",
+  "lowerGarment": "fitted ochre wool trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-3",
+  "name": "Nordic fairground kick-fighter",
+  "archetypeFamily": "genki",
+  "twist": "A bouncing, cheerful Nordic fairground kick-fighter who greets every opponent warmly.",
+  "personality": "cheerful, energetic, friendly, fearless",
+  "expression": "a wide, bright grin",
+  "face": "a Nordic face with fair skin and freckles across the nose and cheeks, light orange hair in a short high ponytail with loose strands at the brow, clean-shaven, sparkling blue eyes, a short straight nose, dimples and a strong adult jaw",
+  "body": "bara",
+  "bodyText": "a compact, powerful muscular build with a broad chest, sculpted abs and very thick thighs and calves, fair freckled skin on the arms",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted wrap jacket",
+  "clothes": "a short-sleeved candy-pink wrap jacket with a woven spring-green diamond pattern, tied close across the chest and straining at the upper arms, a wide green sash knotted at the side with two small brass bells, fitted deep plum calf-length trousers, pink cloth wraps around the shins, soft plum ankle shoes",
+  "palette": [
+   [
+    "candy pink",
+    "#f2679b"
+   ],
+   [
+    "spring green",
+    "#7fd069"
+   ],
+   [
+    "deep plum",
+    "#42234f"
+   ]
+  ],
+  "kit": "bare fists and padded cloth wraps on both shins",
+  "variant": "fast kicks",
+  "work": "Cooking: fries dough cakes and serves hot meals to the company in the mess hall",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "catfolk",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-4",
+  "name": "Slavic gloved butler boxer",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A faultless Slavic butler who removes his jacket before he fights for his master.",
+  "personality": "composed, loyal, precise, courteous",
+  "expression": "a composed, level gaze with closed lips",
+  "face": "a Slavic face with pale, even skin, sleek dark ash hair combed back from a side part, clean-shaven, composed grey eyes, high sharp cheekbones, a narrow straight nose and a clean-cut jaw",
+  "body": "hunk",
+  "bodyText": "a trim, athletic muscular build with broad shoulders, a firm chest, defined abs and a narrow waist, pale skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "butler's waistcoat and shirt",
+  "clothes": "a tight black buttoned waistcoat with a sage silk back, a crisp white high-collared shirt fitted close over the chest and arms, sage silk sleeve garters, a neat sage silk cravat, thin grey leather gloves, slim pressed black trousers, polished black shoes",
+  "palette": [
+   [
+    "butler black",
+    "#17181d"
+   ],
+   [
+    "shirt white",
+    "#f7f5f1"
+   ],
+   [
+    "sage silk",
+    "#8fa58c"
+   ]
+  ],
+  "kit": "fists in thin grey leather gloves with stitched knuckle pads",
+  "variant": "precise gloved punches",
+  "work": "Tailoring: launders, presses and mends the company's fine shirts and coats in the laundry",
+  "heritage": "slavic",
+  "skin": "pale",
+  "dress": "western",
+  "bodyHair": "none"
+ }
+]

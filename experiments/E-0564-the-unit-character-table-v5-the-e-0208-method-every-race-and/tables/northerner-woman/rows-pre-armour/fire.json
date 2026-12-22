@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-1",
+  "name": "Slavic blue-flame artillery officer",
+  "archetypeFamily": "kuudere",
+  "twist": "An expressionless Slavic officer whose pale blue flames obey her faster than any soldier.",
+  "personality": "composed, precise, reserved, dutiful",
+  "expression": "blank, level stare, lips closed",
+  "face": "a Slavic face, adult and finely cut, with pale cool skin, high wide cheekbones, a straight narrow nose and a small firm mouth; ash-silver hair in a low tight roll with a clean side parting; blue-white eyes under straight ash brows",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, upright shoulders, pale cool skin",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted artillery officer's coat",
+  "clothes": "deep navy knee-length artillery coat, tailored close and buttoned to a high collar with two rows of silver buttons, gas-blue cuffs and coat lining, plain silver shoulder cords, a silver-white waist sash, white gloves, slim navy breeches and long polished black boots",
+  "palette": [
+   [
+    "gas blue",
+    "#4aa3ff"
+   ],
+   [
+    "deep navy",
+    "#15204a"
+   ],
+   [
+    "silver white",
+    "#e3e7ea"
+   ]
+  ],
+  "kit": "silent pale blue flame, smooth and smokeless, with a slim silver linstock as its focus",
+  "variant": "silent blue flame",
+  "work": "alchemy: distils lamp oil and burning spirits in the alchemy workshop",
+  "heritage": "slavic",
+  "skin": "pale",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-2",
+  "name": "Slavic wandering kettle-mender fire mage",
+  "archetypeFamily": "free spirit",
+  "twist": "An independent, wry Slavic kettle mender who travels between camps and shapes flame with her hands.",
+  "personality": "independent, wry, easy-going, resourceful",
+  "expression": "a crooked, knowing half-smile",
+  "face": "a Slavic face, adult and lively, with sun-bronzed skin, broad high cheekbones, a slightly upturned nose and a wide mouth; short dark brown curls falling loosely over the forehead and ears; dancing green eyes with faint laugh lines; small brass hoop earrings",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle in the arms, sun-bronzed shoulders and back",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "halter dress with a bare back and side slit",
+  "clothes": "long kettle-rust linen halter dress with a covered gathered front, bare shoulders and a bare back, a slit to mid-thigh on one side, a pale amber woven hem band, a smoke-plum scarf knotted at the waist under a wide brown tinker's belt of small pouches and rivet tins, flat laced leather sandals",
+  "palette": [
+   [
+    "kettle rust",
+    "#b5472a"
+   ],
+   [
+    "smoke plum",
+    "#5d4256"
+   ],
+   [
+    "pale amber",
+    "#f7c877"
+   ]
+  ],
+  "kit": "a small lidded brass firepot holding a living amber flame that melts and mends metal, with a tinker's hammer at her belt",
+  "variant": "living mending flame",
+  "work": "survival: smokes fish and cures hides at the hunters' lodge",
+  "heritage": "slavic",
+  "skin": "sun-bronzed",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-3",
+  "name": "Nordic war-furnace mage",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A hard-working Nordic furnace mage who feeds the war fires herself and checks every comrade afterwards.",
+  "personality": "diligent, sincere, caring, sturdy",
+  "expression": "an open, determined look with a small warm smile",
+  "face": "a Nordic face, adult and friendly, with ruddy, heat-flushed skin, rounded high cheekbones, a short straight nose and a strong chin; strawberry-blond hair in a thick bun wrapped in a scorched-tan cloth, with a few loose strands at the temples; sincere blue eyes under thick fair brows",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm working arms, ruddy fair skin flushed at the shoulders",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "armored",
+  "clothingSubtype": "iron furnace breastplate over work leathers",
+  "clothes": "thick dark iron breastplate with heavy rivets and a molten-orange enamelled grate pattern at the centre, bare upper arms, large plated iron gloves to the elbow, a scorched-tan leather skirt to the knee with singed edges over dark hose, a broad iron-buckled belt, heavy iron-capped boots",
+  "palette": [
+   [
+    "furnace iron",
+    "#4a4542"
+   ],
+   [
+    "molten orange",
+    "#ff8a1f"
+   ],
+   [
+    "scorched tan",
+    "#b98d5e"
+   ]
+  ],
+  "kit": "a long iron furnace poker with a hooked tip, which draws and shapes glowing molten slag",
+  "variant": "molten slag",
+  "work": "smithing: smelts ore and pours iron at the forge",
+  "heritage": "nordic",
+  "skin": "ruddy",
+  "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-4",
+  "name": "Nordic ember seer",
+  "archetypeFamily": "mysterious",
+  "twist": "A veiled-voiced Nordic seer who reads the embers and tells people only half of it.",
+  "personality": "secretive, calm, perceptive, patient",
+  "expression": "a faint closed smile, lowered lashes",
+  "face": "a Nordic face, adult and striking, with pale skin, broad high cheekbones, a long straight nose and full lips; long, loose smoke-grey hair parted in the centre, its ends turning ember orange; glowing amber eyes, deep-set under dark grey brows",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, smooth pale arms and shoulders",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-front draped gown over an opaque slip",
+  "clothes": "floor-length smouldering-plum wool gown, sleeveless and softly draped, open down the front and edged with angular ember-orange embroidery, over an opaque warm ash-grey slip with a low square neckline, bare arms with dark bronze upper-arm rings, a bronze-clasped belt closing the gown at the waist, soft plum ankle boots",
+  "palette": [
+   [
+    "smouldering plum",
+    "#4b1f52"
+   ],
+   [
+    "ember orange",
+    "#ff6428"
+   ],
+   [
+    "warm ash",
+    "#bdaaa6"
+   ]
+  ],
+  "kit": "a shallow bronze bowl of glowing fortune-telling embers that rise as sparks and orange fire",
+  "variant": "fortune-telling embers",
+  "work": "lore: records omens and old tales as a scribe in the library",
+  "heritage": "nordic",
+  "skin": "pale",
+  "dress": "northern"
+ }
+]

@@ -15,21 +15,21 @@
   "mark": "",
   "heightCm": 182,
   "bulge": "large",
-  "clothingFamily": "armored",
-  "clothingSubtype": "half-plate, battered breastplate over a padded jacket",
-  "clothes": "a dented steel breastplate riding up over his round belly, one broken shoulder plate on the left, a short dull-crimson padded arming jacket with frayed sleeves ending at the waist, faded tan hide straps, tight grey padded breeches with worn knees, scuffed tan boots",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "full plate, fallen knight's quartered plate, western dress",
+  "clothes": "a fallen knight's battered full plate in dented steel, its deep breastplate and rounded belly plate painted in four large quarters, two dull crimson and two bare steel, the paint scraped and flaking, buckled shut at the sides with faded tan hide straps, a large round shoulder plate on the left and the right one gone to show a crimson padded sleeve, plated arms with both gauntlets missing, steel plates strapped round the thighs, knees and shins over tight grey padded breeches with nothing over the front, dented steel shoes",
   "palette": [
    [
     "dented steel",
     "#8c8f91"
    ],
    [
-    "faded tan",
-    "#a08863"
-   ],
-   [
     "dull crimson",
     "#7f3b3e"
+   ],
+   [
+    "faded tan",
+    "#a08863"
    ]
   ],
   "kit": "a spiked iron morningstar on a thick tan-wrapped wooden shaft",
@@ -112,9 +112,9 @@
   "mark": "eye: right eye clouded white under a thin healed scar",
   "heightCm": 186,
   "bulge": "none",
-  "clothingFamily": "armored",
-  "clothingSubtype": "torn one-shouldered mail shirt",
-  "clothes": "a torn mail shirt of battered iron rings, cut down to the waist and hanging off the right shoulder so that arm and half the chest are bare, its left sleeve worn over a faded-madder padded sleeve, a wide faded-madder cloth wound round the waist, long dust-brown wool breeches patched at the knees and ending above bare ankles, worn strapped sandals",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "mail, legionary's short-sleeved shirt with doubled shoulder straps and an S-shaped chest hook, western dress",
+  "clothes": "an old legion mail shirt of battered iron rings, close over his deep chest and abs and ending at the hips, two broad straps of doubled mail coming forward over the shoulders and joined across the breastbone by one large S-shaped iron hook, every edge bound in faded-madder hide, a few rust spots and patches mended with thick wire, short mail sleeves over faded-madder wool sleeves to the elbow, a plain dust-brown hide belt, long dust-brown wool breeches patched at the knees and ending above bare ankles, worn strapped sandals",
   "palette": [
    [
     "battered iron",
@@ -160,9 +160,9 @@
   "mark": "fang or ear: one gold canine in his grin",
   "heightCm": 176,
   "bulge": "large",
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "bare-chested with sailor breeches",
-  "clothes": "a bare chest under a torn off-white neckerchief, a frayed black sash wound flat round the waist and tucked in with nothing hanging from it, tight wine-and-off-white striped sailor breeches torn at the knee, bare calves, cracked black buckled shoes",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "padded arming jack, sleeveless striped boarding jack, western dress",
+  "clothes": "a thick sleeveless padded boarding jack in broad upright stripes of faded wine and off-white, each stripe stuffed into a fat hard roll, tight over his chest and abs and ending at the waist, buckled shut down the front with five black hide straps, a stiff low collar, old blade cuts across the ribs with pale stuffing showing, thick arms bare, tight black sailor breeches torn at the knee with nothing hanging over them, bare calves, cracked black buckled shoes",
   "palette": [
    [
     "wine stripe",
@@ -188,10 +188,10 @@
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "heavy",
-  "restraint": "A heavy dark iron bracer covers each forearm, the two joined by a thick chain that hangs across his bare abs, with a broad flat iron collar round his neck and an iron fetter on each ankle joined by a short chain.",
+  "restraint": "A heavy dark iron bracer covers each forearm, the two joined by a thick chain that hangs across the front of his padded jack, with a broad flat iron collar round his neck and an iron fetter on each ankle joined by a short chain.",
   "jobPiece": "a chipped boarding cutlass",
   "keepsake": "",
-  "lowerGarment": "tight wine-and-off-white striped sailor breeches torn at the knee"
+  "lowerGarment": "tight black sailor breeches torn at the knee"
  },
  {
   "kind": "thrall",

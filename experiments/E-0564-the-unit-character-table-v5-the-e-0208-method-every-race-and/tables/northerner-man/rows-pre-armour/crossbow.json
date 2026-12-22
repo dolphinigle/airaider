@@ -1,0 +1,167 @@
+[
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-1",
+  "name": "Slavic crossbow officer",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A hard Slavic officer who uses whatever works and ends battles before they grow.",
+  "personality": "hard, practical, decisive, unsentimental",
+  "expression": "cold, level stare, mouth set firm",
+  "face": "a Slavic face with pale skin, broad high cheekbones, a straight strong nose and a heavy square jaw; cold grey eyes under thick straight black brows; black hair cropped short under a fur hat, a closely trimmed black beard",
+  "body": "bara",
+  "bodyText": "massive bara build, thick pecs, sculpted abs, wide shoulders and heavy arms, pale skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "infantry field coat, fitted",
+  "clothes": "a short field-grey wool coat buttoned to the neck and cut close over his big chest, signal-orange collar and turned-back cuffs, a black leather bandolier of bolts across the chest, a wide black belt, straight dark grey wool trousers, tall black boots, black leather gloves and a low black fur hat",
+  "palette": [
+   [
+    "field grey",
+    "#7b8078"
+   ],
+   [
+    "fur black",
+    "#2a2829"
+   ],
+   [
+    "signal orange",
+    "#e37b2a"
+   ]
+  ],
+  "kit": "a lever-worked repeating crossbow with a wooden bolt box on top, spare bolts in the bandolier",
+  "variant": "repeating crossbow",
+  "work": "Leadership: drill trainer, teaching recruits to hold a line and follow orders",
+  "heritage": "slavic",
+  "skin": "pale",
+  "dress": "northern",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-2",
+  "name": "Nordic crossbow engineer",
+  "archetypeFamily": "genius scientist",
+  "twist": "A clever Nordic engineer who built his own geared crossbow and improves it every week.",
+  "personality": "clever, curious, restless, confident",
+  "expression": "bright, keen look with a quick half-smile",
+  "face": "a Nordic face with fair skin, a long narrow nose, high cheekbones and a clean, sharp jaw; quick blue eyes behind round brass spectacles; untidy light blond hair falling in loose tufts over his forehead, clean-shaven",
+  "body": "hunk",
+  "bodyText": "trim hunk build, firm chest, flat defined stomach, narrow waist and strong forearms, fair skin",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted engineer's jacket",
+  "clothes": "a waist-length teal wool engineer's jacket with a slanted row of brass buttons, cut tight over his chest and arms, a pale blue-white shirt collar and cuffs showing, brown leather tool straps with brass buckles around the ribs and one thigh, narrow dark teal trousers and brown laced ankle boots",
+  "palette": [
+   [
+    "engineer teal",
+    "#2c7f88"
+   ],
+   [
+    "gear brass",
+    "#bf9238"
+   ],
+   [
+    "blueprint pale",
+    "#dbe7f2"
+   ]
+  ],
+  "kit": "a walnut crossbow with exposed brass gears and a brass sighting lens, a small leather case of spare lenses on his belt",
+  "variant": "geared crossbow",
+  "work": "Crafting: woodworker, making pulleys, wooden gears and cart parts in the workshop",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-3",
+  "name": "Nordic arbalest wall-guard",
+  "archetypeFamily": "lazy slacker",
+  "twist": "A lazy, easygoing Nordic crossbowman who loafs on the wall yet never misses a shot.",
+  "personality": "easygoing, unhurried, good-humoured, quietly sharp",
+  "expression": "a drowsy half-lidded grin",
+  "face": "a Nordic face with ruddy, weather-reddened skin, broad high cheekbones, a broad flat-bridged nose and a heavy rounded jaw; drowsy green eyes under thick copper-red brows, laugh lines at their corners; flame-red hair in a messy, uncombed shag over the brow and ears, a scruffy full flame-red beard",
+  "body": "musclegut",
+  "bodyText": "big strong shoulders and thick arms over a round, firm belly, ruddy weathered skin under thick flame-red chest and belly hair",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "brigandine jack, half-buckled",
+  "clothes": "a loose sleeveless brigandine jack of faded-brick canvas riveted with weathered steel plates, only the top two buckles fastened so it hangs open over his round belly and hairy chest, a honey-brown linen shirt beneath with its sleeves rolled above the elbows, a wide brown leather belt with a bolt case, loose dark grey wool trousers tucked into scuffed brown leather boots, a weathered steel gorget at the throat",
+  "palette": [
+   [
+    "weathered steel",
+    "#8e969c"
+   ],
+   [
+    "honey ale",
+    "#c99a3f"
+   ],
+   [
+    "faded brick",
+    "#a5533f"
+   ]
+  ],
+  "kit": "a heavy steel-limbed arbalest with a goat's-foot lever and a leather case of thick bolts",
+  "variant": "heavy arbalest with goat's-foot lever",
+  "work": "Survival: catches fish with net and line for the camp kitchen",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "standard"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-4",
+  "name": "Slavic wall-guard crossbowman",
+  "archetypeFamily": "scary softie",
+  "twist": "A growling Slavic crossbowman of the wall guard who gently watches over the camp's wounded.",
+  "personality": "gruff, intimidating, protective, tender-hearted",
+  "expression": "fierce glare and a deep scowl",
+  "face": "a Slavic face with pale skin, a blunt heavy nose, deep-set eyes and a wide, hard jaw; glaring green eyes under low dark brows; a dark brown buzz cut and dark stubble; a broad healed burn scar across his left cheek",
+  "body": "bara",
+  "bodyText": "towering bara build, huge pale pecs, deeply sculpted abs, thick neck and powerful arms",
+  "mark": "face scar: broad healed burn across the left cheek",
+  "heightCm": 190,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, patterned silk jacket",
+  "clothes": "a waist-length cat's-eye green silk jacket with a bold burnt-plum swirling pattern and apricot lining, worn wide open over his bare chest and abs, sleeves pushed up to the elbows, fitted burnt-plum wool trousers, a plain dark leather belt with nothing hanging from it, apricot cloth wraps around the forearms and soft dark ankle boots",
+  "palette": [
+   [
+    "cat's-eye green",
+    "#9fbf2f"
+   ],
+   [
+    "burnt plum",
+    "#4b1f33"
+   ],
+   [
+    "apricot",
+    "#f3a56b"
+   ]
+  ],
+  "kit": "a massive steel-limbed crossbow with a two-handled windlass, a leather case of thick bolts at his hip",
+  "variant": "windlass crossbow",
+  "work": "Doctor: infirmary orderly, lifting, washing and bandaging the wounded",
+  "heritage": "slavic",
+  "skin": "pale",
+  "dress": "catfolk",
+  "bodyHair": "none",
+  "lowerGarment": "fitted burnt-plum wool trousers"
+ }
+]

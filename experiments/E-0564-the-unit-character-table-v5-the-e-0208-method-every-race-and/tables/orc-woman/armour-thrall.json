@@ -1,0 +1,247 @@
+[
+ {
+  "id": "thrall-leadership-1",
+  "name": "Orc clan-chief thrall",
+  "twist": "A brave orc clan chief who led a great revolt and still stands before her people.",
+  "job": "Leadership (top skill of a thrall)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "scale, sleeveless",
+   "clothes": "a battered iron scale corselet, fitted to the waist and missing a few scales, her arms and shoulders bare, a torn crimson war-sash wound round the waist, a scuffed brown hide skirt split at the side to mid-thigh over short hide breeches, worn hide boots",
+   "palette": [
+    [
+     "battered iron",
+     "#74767a"
+    ],
+    [
+     "torn crimson",
+     "#93333a"
+    ],
+    [
+     "hide brown",
+     "#6b4b34"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A rough hinged iron collar is chained down to the iron manacle on each wrist, the two chains taut over her scale corselet, and iron fetters joined by a short chain close round both ankles."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "scale, sleeveless",
+   "clothes": "a battered iron scale corselet, fitted to the waist and missing a few scales, her arms and shoulders bare, a torn crimson war-sash wound round the waist, a scuffed brown hide skirt split at the side to mid-thigh over short hide breeches, worn hide boots",
+   "palette": [
+    [
+     "battered iron",
+     "#74767a"
+    ],
+    [
+     "torn crimson",
+     "#93333a"
+    ],
+    [
+     "hide brown",
+     "#6b4b34"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A rough hinged iron collar is chained down to the iron manacle on each wrist, the two chains taut over her scale corselet, and iron fetters joined by a short chain close round both ankles."
+  }
+ },
+ {
+  "id": "thrall-ranged-3",
+  "name": "Orc storm-crossbow gladiator thrall",
+  "twist": "A booming orc crossbow gladiator who calls herself the last storm's herald and plays every match like legend.",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "breastplate and single pauldron over a torn skirt",
+   "clothes": "a battered blackened steel breastplate with dull brass edging, one crooked wing-shaped pauldron no higher than her ear, the other shoulder bare, a torn storm-blue skirt to mid-thigh over black shorts, dented blackened greaves",
+   "palette": [
+    [
+     "blackened steel",
+     "#3c3c43"
+    ],
+    [
+     "torn storm blue",
+     "#48658a"
+    ],
+    [
+     "dull brass",
+     "#a2823f"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A broad band of rough dark iron with short blunt spikes is locked round each wrist, the two bands not joined."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "breastplate and single pauldron over a torn skirt",
+   "clothes": "a battered blackened steel breastplate with dull brass edging, one crooked wing-shaped pauldron no higher than her ear, the other shoulder bare, a torn storm-blue skirt to mid-thigh over black shorts, dented blackened greaves",
+   "palette": [
+    [
+     "blackened steel",
+     "#3c3c43"
+    ],
+    [
+     "torn storm blue",
+     "#48658a"
+    ],
+    [
+     "dull brass",
+     "#a2823f"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A broad band of rough dark iron with short blunt spikes is locked round each wrist, the two bands not joined."
+  }
+ },
+ {
+  "id": "thrall-melee-3",
+  "name": "Orc palace-guard thrall",
+  "twist": "An unshakable orc palace guard who fights wherever her master points and asks no questions.",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "black lacquer half-plate",
+   "clothes": "a dented black lacquer breastplate with a high steel neck guard, matching square shoulder plates and forearm guards, the upper arms bare between them, a faded white tabard skirt split at both sides over dull teal quilted breeches, chipped black greaves and worn boots",
+   "palette": [
+    [
+     "worn black lacquer",
+     "#34343b"
+    ],
+    [
+     "faded white",
+     "#d4ccbd"
+    ],
+    [
+     "dull teal",
+     "#4a6c6b"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "none"
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate: a fallen palace knight's teal enamelled plate",
+   "clothes": "a fallen palace knight's full plate enamelled in dull teal with broad black lacquer edges, the enamel chipped to dark steel along every rim: a closed breastplate shaped to her full bust, three jointed belly plates buckled at the sides, a high black neck guard, one large square layered shoulder plate with the other gone and a faded white quilted sleeve showing in its place, full plate on both forearms, one steel gauntlet missing, a torn faded white cloth skirt split at both sides over dented thigh plates, knee guards and full greaves, plated boots",
+   "palette": [
+    [
+     "dull teal",
+     "#4a6c6b"
+    ],
+    [
+     "worn black lacquer",
+     "#34343b"
+    ],
+    [
+     "faded white",
+     "#d4ccbd"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "none"
+  }
+ },
+ {
+  "id": "thrall-crafting-3",
+  "name": "Orc foot-soldier thrall",
+  "twist": "A quiet orc veteran who carves wooden bowls and spoons and keeps her old battles to herself.",
+  "job": "Crafting (top skill of a thrall)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "revealing",
+   "clothingSubtype": "a tunic dress with a laced cleavage window and a side slit",
+   "clothes": "a faded army-blue wool tunic dress to the knee, cut close and laced low at the neck with worn khaki cord over the edge of a tin-grey linen undershift, slit up one side to mid-thigh, sleeves cut off at the elbow and frayed, a khaki patch at one hip, a plain hide belt with a dull tin buckle, worn khaki wool stockings and scuffed army boots; the neckline, forearms and one thigh show",
+   "palette": [
+    [
+     "faded army blue",
+     "#55657a"
+    ],
+    [
+     "worn khaki",
+     "#a39874"
+    ],
+    [
+     "tin",
+     "#9b9a93"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A short rough hemp cord is knotted snugly round her right wrist."
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "padded gambeson: foot soldier's square-quilted jack with hide shoulder caps",
+   "clothes": "an old foot soldier's thick padded gambeson in faded army-blue wool, quilted all over in small raised squares, shaped to her full bust and waist and buckled shut down the middle with six dull tin buckles, a small cleavage opening above the top one, worn khaki hardened-hide caps strapped over both shoulders, padded sleeves cut off at the elbow with tufts of stuffing showing, a wide khaki hide belt, the short padded skirt slit at one hip and ending at mid-thigh, a khaki patch over an old spear tear, bare thighs above worn khaki wool stockings and scuffed knee-high army boots",
+   "palette": [
+    [
+     "faded army blue",
+     "#55657a"
+    ],
+    [
+     "worn khaki",
+     "#a39874"
+    ],
+    [
+     "tin",
+     "#9b9a93"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A short rough hemp cord is knotted snugly round her right wrist."
+  }
+ },
+ {
+  "id": "thrall-intimidation-1",
+  "name": "Orc toll-road enforcer thrall",
+  "twist": "A cold orc toll-road enforcer who breaks resistance quickly and wastes no words on pity.",
+  "job": "Intimidation (top skill of a thrall)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skintight",
+   "clothingSubtype": "laced hide riding sheath",
+   "clothes": "a scraped dark-olive hide riding sheath, sleeveless and high-necked, close from throat to calf, zigzag-laced down both sides with dried-blood-brown cord over an ash linen lining, a high split at the back for riding, long scuffed brown hide gauntlets to the upper arms, worn flat riding boots",
+   "palette": [
+    [
+     "dark olive",
+     "#4c4e38"
+    ],
+    [
+     "dried-blood brown",
+     "#6b3a32"
+    ],
+    [
+     "ash",
+     "#9b958a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A dark iron manacle on each wrist over the gauntlets, joined by a long, slack iron chain, and a riveted iron band collar round her neck, its front smooth and plain all the way round."
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "studded leather: road enforcer's ribbed riding armour",
+   "clothes": "a sleeveless dark-olive boiled-hide cuirass with raised upright ribs, a single line of flat ash-grey iron studs running down each rib and a few studs missing, cut close to her narrow waist from a stiff high collar to the hip and buckled shut down the right side with five dried-blood-brown straps, a deep gouge across the belly, two long studded hide thigh guards strapped over narrow ash-grey wool breeches, bare shoulders, long scuffed brown hide gauntlets to the upper arms, tall worn flat riding boots",
+   "palette": [
+    [
+     "dark olive",
+     "#4c4e38"
+    ],
+    [
+     "dried-blood brown",
+     "#6b3a32"
+    ],
+    [
+     "ash",
+     "#9b958a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A dark iron manacle on each wrist over the gauntlets, joined by a long, slack iron chain, and a riveted iron band collar round her neck, its front smooth and plain all the way round."
+  }
+ }
+]

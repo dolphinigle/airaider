@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-1",
+  "name": "Desert warhammer caravan guard",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm, towering Desert caravan guard who swings a two-handed warhammer and looks after the whole camp.",
+  "personality": "warm, protective, teasing, dependable, easy-going",
+  "expression": "a soft knowing smile, one brow raised",
+  "face": "a Desert face, rich brown skin, deep-set dark brown eyes under thick straight black brows, a strong straight nose, a wide generous mouth, a firm square jaw with a small cleft chin, long thick black hair gathered in a low tail wrapped with lapis cord",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, strong thighs; rich brown bare shoulders, arms and midriff with a hard flat stomach",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "strap harness over breast wrap",
+  "clothes": "lapis-blue cloth breast wrap bound snug across the bust, crossed deep-plum leather straps buckled over it and around the ribs, bare midriff and arms, wide peach cotton trousers slung low on the hips and gathered at the ankle, a plum leather belt with nothing hanging from it, plum leather sandals",
+  "palette": [
+   [
+    "lapis blue",
+    "#26619c"
+   ],
+   [
+    "peach",
+    "#f4b08a"
+   ],
+   [
+    "deep plum",
+    "#4a2040"
+   ]
+  ],
+  "kit": "a long two-handed iron warhammer with a square striking face and a back spike on a leather-wrapped haft",
+  "variant": "warhammer",
+  "work": "Cooking: cooks the mess hall's big pots of lentil stew and flatbreads",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-2",
+  "name": "Island flail sellsword",
+  "archetypeFamily": "lusty",
+  "twist": "A flushed, bawdy Island sellsword who swings a spiked flail and loves a loud brawl and a handsome foe.",
+  "personality": "bawdy, boisterous, bold, merry, reckless",
+  "expression": "flushed cheeks, a wide wicked grin, heavy-lidded eyes",
+  "face": "a Pacific islander face, warm tanned skin flushed pink across the cheeks, wide dark brown eyes under bold straight brows, a strong straight nose, a full cupid's-bow mouth, a deep dimple in one cheek, long wild black waves worn loose past her shoulders",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; warm tanned bare shoulders and arms, tanned skin showing at the laced sides",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth bodice-suit",
+  "clothes": "black tapa cloth printed with bone-cream geometric bands, wrapped tight from bust to ankle as one fitted bodice-suit, laced open down both sides with cream cord to show tanned skin from ribs to hip, bare shoulders and arms, a wide belt of reef-jade shell discs at the waist, bare feet with cream ankle wraps",
+  "palette": [
+   [
+    "tapa black",
+    "#201c1a"
+   ],
+   [
+    "reef jade",
+    "#2f9e7a"
+   ],
+   [
+    "bone cream",
+    "#efe4cc"
+   ]
+  ],
+  "kit": "a two-handed spiked iron flail, a heavy spiked iron ball on a short chain from a long jade-cord-wrapped haft",
+  "variant": "spiked flail",
+  "work": "Athletics: splits logs and hauls water barrels in the Work Yard",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-3",
+  "name": "Tribal basalt-maul berserker",
+  "archetypeFamily": "berserker",
+  "twist": "A soft-spoken Tribal warrior who swings a stone maul and rages in battle.",
+  "personality": "quiet, gentle, watchful, ferocious in battle",
+  "expression": "calm, heavy-lidded, a faint soft smile",
+  "face": "a Tribal face, deep brown skin, a wide flat-bridged nose, high rounded cheekbones, full lips, calm amber eyes, long thick locs tied high on her crown with bone rings and clay beads, small bone ear studs",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, deep brown shoulders and stomach",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-front coat over a bound chest",
+  "clothes": "a long terracotta hide coat with a fringed wolf-fur collar, sleeveless and worn open down the front over a slate-green cloth band bound around her chest, bare midriff, bead-and-bone belt, fitted slate-green hide leggings, pale wrapped forearms",
+  "palette": [
+   [
+    "terracotta",
+    "#c0603a"
+   ],
+   [
+    "slate green",
+    "#4a6b5a"
+   ],
+   [
+    "pale sky",
+    "#c7dcee"
+   ]
+  ],
+  "kit": "a two-handed war maul with a squared black basalt head lashed to a hide-wrapped ironwood haft hung with beads",
+  "variant": "basalt war maul",
+  "work": "mining: breaking and hauling stone in the quarry",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-4",
+  "name": "Indian gada-wielding rani",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A proud Indian rani who wields a gilded mace and expects the enemy to make room.",
+  "personality": "proud, regal, commanding, gracious to the loyal",
+  "expression": "chin raised, a cool satisfied smile",
+  "face": "an Indian face, fair warm skin, a fine high-bridged nose, arched brows, full rose-tinted lips, large dark almond eyes lined in kohl, long black hair in a thick jewelled braid, a gold forehead chain, gold drop earrings",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, fair warm arms and midriff",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "armored",
+  "clothingSubtype": "dragon-head breastplate with wing pauldrons and scale tassets",
+  "clothes": "a rose-gold breastplate embossed with a coiled dragon's head, small gilded pauldrons shaped like folded wings, over a long-sleeved ruby silk underdress, gilded scale tassets in rows over the hips, the ruby skirt falling to the ankle and slit to mid-thigh, a midnight-black scale-embroidered sash, gold-trimmed boots",
+  "palette": [
+   [
+    "ruby",
+    "#b0182e"
+   ],
+   [
+    "rose gold",
+    "#d6a07e"
+   ],
+   [
+    "midnight black",
+    "#181a2a"
+   ]
+  ],
+  "kit": "a great gilded gada, a heavy round ribbed mace head on a long gold-banded haft",
+  "variant": "gilded gada mace",
+  "work": "leadership: recruiter, receiving and choosing new recruits",
+  "heritage": "indian",
+  "skin": "fair",
+  "dress": "dragonkin"
+ }
+]

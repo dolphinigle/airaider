@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-1",
+  "name": "Catkin dragon-fist monk",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A quiet, steady catkin monk who channels a red dragon spirit through her bare fists and kicks.",
+  "personality": "quiet, steady, disciplined, watchful",
+  "expression": "a calm, level gaze with lips set in a firm, straight line",
+  "face": "a narrow, fine-boned adult face with deep tan skin, a pointed chin, a slim straight nose with a small bump at the bridge and a light dusting of freckles over the cheeks; upswept amber eyes with slit pupils under thin, arched copper brows; copper-red hair wound into a high bun with long loose strands falling past the temples; tall ginger cat ears with darker banded tips",
+  "body": "athletic",
+  "bodyText": "toned sporty muscle, firm shoulders, defined abs and strong long thighs, smooth deep tan skin, a long ginger tail ringed with darker bands",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crossed chest wrap with monk trunks",
+  "clothes": "a firm vermilion cotton chest wrap crossed over the bust and bound tight round the ribs, short cream cotton monk trunks cut high on the thigh, a long jade-grey silk sash knotted at one hip with its ends hanging to the knee, vermilion cloth wraps from wrist to elbow and from ankle to shin, bare feet; shoulders, arms, midriff and legs bare",
+  "palette": [
+   [
+    "dragon vermilion",
+    "#e0402a"
+   ],
+   [
+    "jade grey",
+    "#7f9a8c"
+   ],
+   [
+    "cream",
+    "#f4ecd8"
+   ]
+  ],
+  "kit": "bare fists and feet wrapped in vermilion cloth, and a slender red dragon spirit of living flame coiling round her arms",
+  "variant": "fire dragon spirit in fists and kicks",
+  "work": "Athletics: splits and stacks firewood for the camp in the work yard"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-2",
+  "name": "Catkin storm-dragon spearmaiden",
+  "archetypeFamily": "genki",
+  "twist": "A bubbly catkin who flies into battle beside her small storm dragon spirit and cheers it on.",
+  "personality": "bubbly, loud, brave, affectionate",
+  "expression": "a big open-mouthed cheer with bright, sparkling eyes",
+  "face": "a round, soft adult face with golden-tan skin, full cheeks with a single deep dimple on the left, a short rounded nose and full, wide lips; large sunny yellow eyes with slit pupils under thick straight brows; bright sky-blue hair in two long thick braids reaching the waist, tied off with lemon cords, and a short blunt fringe; white cat ears with sky-blue tips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, smooth golden-tan skin, a white tail with a sky-blue tip",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "armored",
+  "clothingSubtype": "fitted leather cuirass with scale tasset skirt",
+  "clothes": "a sky-blue boiled-leather cuirass moulded close to the bust and waist with lemon-yellow stitching, worn over a cloud-white quilted shirt with short puffed sleeves, a short skirt of overlapping sky-blue leather tassets cut like dragon scales over cloud-white shorts, sky-blue leather bracers edged in lemon, bare thighs and knee-high cloud-white leather boots",
+  "palette": [
+   [
+    "storm sky",
+    "#6aa6d8"
+   ],
+   [
+    "cloud white",
+    "#eef1f6"
+   ],
+   [
+    "lemon spark",
+    "#f2e14c"
+   ]
+  ],
+  "kit": "a short spear with a leaf-shaped steel head and a lemon-yellow tassel, and a cat-sized storm dragon spirit with a long body of blue cloud crackling with lemon-yellow sparks",
+  "variant": "storm dragon spirit with short spear",
+  "work": "Animal Handling: feeds and grooms the strange beasts kept at the zoo"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-3",
+  "name": "Catkin black-dragon mercenary",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A hard catkin mercenary who rents a black dragon's fire and pays it in conquered gold.",
+  "personality": "hard, calculating, unsentimental, confident",
+  "expression": "cool appraising stare, one brow raised",
+  "face": "brown skin, a sharp adult face with hooded eyes, sculpted cheekbones, a slightly hooked nose and full lips set firm; molten-gold eyes with narrow slit pupils; dark gold hair, long and perfectly straight, parted hard down the middle; sleek black cat ears with faint darker spots",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a tight waist and round hips, toned arms and long firm legs, smooth brown skin, a long black cat tail with faint darker spots",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced dragonhide with one armoured shoulder",
+  "clothes": "a close-fitted suit of matt black dragonhide laced up the front and down both outer thighs with furnace-red cord, a high collar, one bare arm, a single molten-gold pauldron shaped like a gripping dragon claw, a narrow gold belt and knee-high black hide boots with red soles",
+  "palette": [
+   [
+    "dragonhide",
+    "#23272a"
+   ],
+   [
+    "molten gold",
+    "#ffb000"
+   ],
+   [
+    "furnace red",
+    "#a11b0c"
+   ]
+  ],
+  "kit": "a heavy pouch of gold coins for payment, and a panther-sized black dragon spirit breathing deep red fire",
+  "variant": "black dragon's fire",
+  "work": "Intimidation: keeps captives in order as a thrall master"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-4",
+  "name": "Catkin jade-dragon healer",
+  "archetypeFamily": "sweetheart",
+  "twist": "A caring catkin who raised a young jade dragon spirit and lets it heal her friends.",
+  "personality": "caring, patient, warm, quietly brave",
+  "expression": "tender smile, soft eyes",
+  "face": "light beige skin, a soft oval adult face with rounded cheekbones, a small straight nose, full lips and a warm natural flush; gentle downturned jade eyes; dark jade hair, long and glossy, in a loose braid with wisps framing the face; cream cat ears with brown edges",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, light beige skin with bare arms and midriff, a fluffy cream cat tail banded in brown",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-sided long vest with bare midriff",
+  "clothes": "a sleeveless jade silk long vest fastened at the throat with a gold clasp and closed over a structured lotus-pink chest wrap, parting below it to bare the midriff, with open sides and knee-length back panels, a high-waisted lotus-pink pleated ankle skirt with a warm gold waistband, and flat gold sandals",
+  "palette": [
+   [
+    "jade silk",
+    "#5fc49a"
+   ],
+   [
+    "lotus pink",
+    "#f7a6bf"
+   ],
+   [
+    "warm gold",
+    "#d9b04a"
+   ]
+  ],
+  "kit": "a slim, dog-sized jade dragon spirit with a soft cream mane, breathing pale green healing mist",
+  "variant": "jade healing breath",
+  "work": "Doctor: treats wounds and fevers in the infirmary"
+ }
+]

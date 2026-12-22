@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-1",
+  "name": "Korean snare hunter",
+  "archetypeFamily": "genki",
+  "twist": "A bright, noisy Korean hunter who reads tracks at a run and shares every catch.",
+  "personality": "cheerful, loud, tireless, generous",
+  "expression": "a wide, open smile with shining eyes",
+  "face": "a Korean face, an adult woman with light tan skin and wind-pinked cheeks, high rounded cheekbones, a small straight nose, single-lidded shining brown eyes and full smiling lips; chestnut hair in two low fluffy tails with a wispy parted fringe",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm runner's thighs, light tan shoulders, belly and legs",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "fur halter top with short shorts",
+  "clothes": "a snow-white rabbit-fur halter tied at the neck and back, short forest-teal hide shorts with a bone-toggled belt, tangerine fringed leg warmers over soft hide boots, a string of bone and tangerine beads; bare shoulders, midriff and thighs",
+  "palette": [
+   [
+    "snow hare",
+    "#ece8e2"
+   ],
+   [
+    "forest teal",
+    "#2b6a66"
+   ],
+   [
+    "tangerine",
+    "#f27a24"
+   ]
+  ],
+  "kit": "a small hunting hatchet with a teal-wrapped handle and a bundle of looped cord snares on the belt",
+  "variant": "snares and hatchet",
+  "work": "Survival: hunts and snares small game for the camp's kitchen",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-2",
+  "name": "Japanese deer tracker",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A hard Japanese tracker who takes the shortest trail and leaves nothing useful behind.",
+  "personality": "cold, practical, focused, unsentimental",
+  "expression": "a flat, measuring stare with a closed mouth",
+  "face": "a Japanese face, a mature adult woman with light tan skin, a long oval shape, sharp cheekbones, a narrow high-bridged nose, straight black brows, hard dark eyes and thin firm lips; black hair pulled into a short tail at the nape, with a few strands loose at the temples",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and lean, wiry muscle, light tan shoulders and upper arms",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "hooded hide coat-tunic with thigh-high boots",
+  "clothes": "a close-cut scout's coat-tunic of pine-shadow green hide to mid-thigh, with a pointed hood lying back on the shoulders, a smooth closed front, dried-blood-red lacing down both sides from underarm to hem, and long tight sleeves ending in points over the hands; a slim ash-grey hide belt low on the hips, dark green leggings, and tall, soft ash-grey hide boots reaching over the thigh",
+  "palette": [
+   [
+    "pine shadow",
+    "#23382a"
+   ],
+   [
+    "ash",
+    "#a3a39b"
+   ],
+   [
+    "dried blood red",
+    "#6f231f"
+   ]
+  ],
+  "kit": "a broad single-edged skinning knife in a plain hide sheath and a coil of strong grey game cord",
+  "variant": "skinning knife",
+  "work": "Survival: tracks and hunts deer, then dresses the meat and hides for the camp",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-3",
+  "name": "Japanese mushroom gatherer",
+  "archetypeFamily": "dandere",
+  "twist": "A quiet Japanese mushroom gatherer who knows every forest path and is startled by company.",
+  "personality": "shy, gentle, observant, patient",
+  "expression": "a timid glance with a faint blush and a small smile",
+  "face": "a Japanese face, a young adult woman with fair skin and a faint blush, a soft heart-shaped face, a delicate low-bridged nose, large timid hazel eyes under fine brows and a small soft mouth; light brown hair, long and straight to the mid-back, held off one side of her face by a maple-red wooden clip",
+  "body": "slender",
+  "bodyText": "a slim, graceful adult figure with a narrow waist, a gentle bust and long legs, fair smooth shoulders and back",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "short kimono with a bare back",
+  "clothes": "a mushroom-beige travelling kimono cut to mid-thigh with a low open back, a wide maple-red sash tied at the side, fern-green shorts beneath, a short straw cape tied at the collar, fern-green leg wraps and straw sandals; bare upper back and a band of bare thigh",
+  "palette": [
+   [
+    "mushroom beige",
+    "#cbb295"
+   ],
+   [
+    "maple red",
+    "#cc4125"
+   ],
+   [
+    "fern",
+    "#5c8a45"
+   ]
+  ],
+  "kit": "a tall woven back basket filled with brown and red-capped mushrooms and herbs, with a small curved gathering knife",
+  "variant": "woven back basket",
+  "work": "Survival: gathers wild mushrooms and herbs for the kitchen and the infirmary",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-4",
+  "name": "Chinese river fisher",
+  "archetypeFamily": "trickster",
+  "twist": "A grinning Chinese fisher who tricks the cleverest carp and the cleverest customers alike.",
+  "personality": "sly, playful, confident, quick-witted",
+  "expression": "a crooked, teasing grin with one raised brow",
+  "face": "a Chinese face, an adult woman with sun-tanned skin, a lively diamond-shaped face, wide cheekbones, a softly rounded nose, upturned teasing brown eyes, arched brows and a wide, full-lipped mouth; black hair in a messy braid to the waist, with loose damp strands around her face and a carp-orange cord at its end",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a trim waist and round hips, toned arms, tanned shoulders, sides and belly",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "midriff top over full-length trousers",
+  "clothes": "a sleeveless carp-orange river blouse with a high collar and silk knot buttons, open down both sides and tied above the waist over a reed-cream chest wrap, long loose deep-blue trousers knotted at the calves, a reed-cream rope belt and flat sandals; bare arms, sides and midriff",
+  "palette": [
+   [
+    "carp orange",
+    "#ff8438"
+   ],
+   [
+    "deep water",
+    "#1b4f72"
+   ],
+   [
+    "reed cream",
+    "#e8e0b2"
+   ]
+  ],
+  "kit": "a weighted round cast net and a slim bamboo fishing rod with a cork float",
+  "variant": "cast net and rod",
+  "work": "Survival: catches river fish for the camp's kitchen",
+  "heritage": "chinese",
+  "skin": "tanned",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-5",
+  "name": "Korean hide tanner",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A dependable Korean hide tanner who walks far, works late and never complains about either.",
+  "personality": "dependable, hard-working, honest, modest",
+  "expression": "a calm, sincere look with a slight smile",
+  "face": "a Korean face, an adult woman with light tan skin and light freckles over the nose, a strong square jaw, broad cheekbones, a straight sturdy nose, thick natural brows, honest brown single-lidded eyes and full unpainted lips; dark brown hair in one thick plait over the shoulder, with short loose hairs at the brow",
+  "body": "athletic",
+  "bodyText": "toned, working muscle with firm broad shoulders, strong arms, a flat waist and powerful thighs, light tan skin at the throat and hands",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted hide apron-dress over a close undershirt",
+  "clothes": "a long raw-leather apron-dress wrapped twice around the body and fitted close to the waist, its wide shoulder straps held by dark iron rings, over a snug dull-yellow long-sleeved undershirt, with a broad iron-studded belt, dark iron-grey leggings and heavy hide boots; covered from collar to ankle, with the strong build showing through",
+  "palette": [
+   [
+    "raw leather",
+    "#a9713f"
+   ],
+   [
+    "dark iron",
+    "#3f464c"
+   ],
+   [
+    "dull yellow",
+    "#d5c05a"
+   ]
+  ],
+  "kit": "a two-handled curved iron hide scraper and a small wooden stretching frame laced with a deer hide",
+  "variant": "hide scraper and frame",
+  "work": "Survival: scrapes, stretches and tans the hunters' hides into leather",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "orcish"
+ }
+]

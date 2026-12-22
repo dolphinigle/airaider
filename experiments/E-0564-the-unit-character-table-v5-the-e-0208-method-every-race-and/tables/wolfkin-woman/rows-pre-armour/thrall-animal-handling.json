@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-1",
+  "name": "Wolfkin pig-keeper thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A comfortable, laughing wolfkin pig keeper who calms snorting boars and bad-tempered guards alike.",
+  "personality": "warm, unhurried, teasing, motherly, hard to upset",
+  "expression": "an easy, amused smile with relaxed eyes",
+  "face": "a handsome adult face with rosy tan skin, full cheeks, a wide smiling mouth and laugh lines at the eyes; warm grey eyes under soft thick brows; thick red-brown hair in a low messy bun with loose strands at the neck; tall red-brown wolf ears with oat-coloured inner fur",
+  "body": "voluptuous",
+  "bodyText": "tall, with a very full bust, wide hips, soft strong thighs and sturdy forearms; rosy tan skin; a wide, thick red-brown wolf tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a frayed mud-rose farm kirtle laced snugly up the front over an oat linen shift, its sleeves cut off short above the elbow, the trough-brown work skirt tucked up at one side to the knee, patched hide shin covers tied with cord over plain clogs",
+  "palette": [
+   [
+    "mud rose",
+    "#a77c74"
+   ],
+   [
+    "trough brown",
+    "#6e5743"
+   ],
+   [
+    "oat",
+    "#cdbb95"
+   ]
+  ],
+  "kit": "a wooden feed bucket with a rope handle, full of grain mash",
+  "variant": "feed bucket",
+  "work": "Animal Handling: feeds the pigs and cleans out the sties",
+  "disposition": "Unruffled",
+  "before": "A pig farmer who bred prize boars",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A plain rope belt is knotted round her waist with one small blank wooden tag hanging at the hip.",
+  "jobPiece": "a wooden feed bucket",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-2",
+  "name": "Wolfkin lamb-feeder thrall",
+  "archetypeFamily": "airhead",
+  "twist": "A sweet, simple-hearted wolfkin lamb feeder who loves her warm barn and needs nothing more.",
+  "personality": "sweet, trusting, dreamy, affectionate, content",
+  "expression": "a soft, open smile with a dreamy gaze",
+  "face": "a pretty adult face with light brown skin, high soft cheekbones, a short straight nose and full lips; round, bright blue eyes with long white lashes; a fluffy white bob curling outward at the ends; woolly white wolf ears",
+  "body": "curvy",
+  "bodyText": "a grown woman's hourglass figure with a full bust, a clear waist, round hips and a soft bare midriff; smooth light brown skin; a big, cloud-like white wolf tail",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a halter top pieced from dingy white fleece scraps, fastened in front with three wooden buttons, the midriff bare; a short, ragged hay-coloured woollen skirt over faded blue shorts, the legs bare down to fleece anklets and flat cloth shoes",
+  "palette": [
+   [
+    "dingy fleece",
+    "#ddd3bd"
+   ],
+   [
+    "hay",
+    "#c8ab64"
+   ],
+   [
+    "faded blue",
+    "#85a0b8"
+   ]
+  ],
+  "kit": "a stoneware milk bottle with a cloth stopper, for feeding lambs",
+  "variant": "lamb-feeding bottle",
+  "work": "Animal Handling: feeds the orphaned lambs and tends the ewes in the barn",
+  "disposition": "Content in slavery",
+  "before": "A hill shepherd who raised orphaned lambs",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a stoneware milk bottle for lambs",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-3",
+  "name": "Wolfkin donkey-driver thrall",
+  "archetypeFamily": "tsundere",
+  "twist": "A hot-cheeked wolfkin donkey keeper who shouts at her captors and spoils her stubborn herd.",
+  "personality": "hot-tempered, proud, stubborn, secretly tender",
+  "expression": "an angry glare with bared teeth and flushed cheeks",
+  "face": "a sharp, striking adult face with fair skin that flushes quickly, a pointed chin, a fine straight nose and fierce slanted brows; ruby-red eyes and one small fang showing; bright blond hair in twin braids to the waist, with loose strands over the brow; pointed blond wolf ears",
+  "body": "slender",
+  "bodyText": "slim and long-legged, with a narrow waist, light firm muscle and taut shoulders; fair skin; a sleek blond wolf tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide riding bodice with fitted breeches",
+  "clothes": "a scuffed rust-red hide riding bodice moulded close to the body and buttoned right up to the throat, its short cream linen sleeves torn at the edge; skin-tight donkey-grey breeches with cream knee patches, held by narrow rust-red hide straps buckled round the thighs; battered ankle boots",
+  "palette": [
+   [
+    "scuffed rust",
+    "#a0523a"
+   ],
+   [
+    "donkey grey",
+    "#84807a"
+   ],
+   [
+    "cream",
+    "#d8cdb3"
+   ]
+  ],
+  "kit": "a stiff-bristled wooden grooming brush",
+  "variant": "grooming brush",
+  "work": "Animal Handling: brushes, feeds and waters the donkeys and pack mules",
+  "disposition": "Defiant",
+  "before": "A mountain donkey driver who carried salt",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough rawhide harness crosses her chest and frames her shoulders, joined by dark iron rings at the breastbone and between the shoulder blades; a separate iron cuff sits tight on each wrist, and a short broken chain hangs from the front of her riveted iron collar.",
+  "jobPiece": "a stiff-bristled grooming brush",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-4",
+  "name": "Wolfkin pigeon-keeper thrall",
+  "archetypeFamily": "dandere",
+  "twist": "A quiet wolfkin pigeon keeper who speaks in whispers and knows every bird by its call.",
+  "personality": "shy, gentle, observant, patient",
+  "expression": "a bashful sidelong look with a faint blush and a small closed-mouth smile",
+  "face": "a delicate adult face with warm tan skin, a long oval shape, a slender nose and softly arched brows; rose-brown eyes, often lowered; smoky-grey hair parted in the middle and drawn into one thin, waist-long braid with a mauve-grey pigeon feather tucked in it; narrow pale grey wolf ears, tilted back",
+  "body": "slender",
+  "bodyText": "willowy, with long limbs, a narrow waist, a modest bust and graceful hands; warm tan skin; a narrow pale grey wolf tail",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose pigeon-grey smock with a frayed shoulder cape and a buttoned yoke, its long full sleeves dusted with yellow seed, over a plain dusky-mauve wool skirt to the ankle with one seed-yellow patch at the hem; soft cloth shoes",
+  "palette": [
+   [
+    "pigeon grey",
+    "#8f929b"
+   ],
+   [
+    "dusky mauve",
+    "#8d7482"
+   ],
+   [
+    "seed yellow",
+    "#c9ad62"
+   ]
+  ],
+  "kit": "a small empty wicker pigeon cage with a loop handle",
+  "variant": "wicker bird cage",
+  "work": "Animal Handling: feeds the pigeons, cleans the loft and looks after the young birds",
+  "disposition": "Shy",
+  "before": "A keeper of messenger pigeons in a watchtower",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A soft, rough-hide cuff is tied with cord round each wrist, the two cuffs unjoined.",
+  "jobPiece": "a small wicker pigeon cage",
+  "keepsake": "a mauve-grey pigeon feather tucked in her braid"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-5",
+  "name": "Wolfkin warhorse-breeder thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A businesslike wolfkin warhorse breeder who judges animals and buyers with the same hard eye.",
+  "personality": "cold, shrewd, blunt, disciplined, unsentimental",
+  "expression": "a cool, measuring stare with a straight mouth",
+  "face": "a severe, beautiful adult face with light tan skin, high hard cheekbones, a strong straight nose and a firm jaw; cool green eyes under level dark brows; dark auburn hair pulled back smoothly into a tight knotted tail; upright, smooth-furred dark auburn wolf ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and firm rider's thighs; light tan skin; a smooth dark auburn wolf tail",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted riding coat with tight breeches",
+  "clothes": "a faded forest-green breeder's coat tailored close through the waist and cut short at the hip, with black buttons to a worn turned-down collar and rubbed elbows; tight saddle-tan riding breeches with a darker hide seat and patched inner legs; scuffed black boots to the knee",
+  "palette": [
+   [
+    "faded forest",
+    "#4f6650"
+   ],
+   [
+    "saddle tan",
+    "#a5794e"
+   ],
+   [
+    "black",
+    "#37352f"
+   ]
+  ],
+  "kit": "a coiled hemp halter rope",
+  "variant": "halter rope",
+  "work": "Animal Handling: feeds and grooms the warhorses and manages their breeding",
+  "disposition": "Cold",
+  "before": "A horse breeder who sold chargers to armies",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A dark iron manacle closes round each wrist over the coat cuffs, the two joined by a short chain, and a flat riveted iron collar sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a coiled halter rope",
+  "keepsake": ""
+ }
+]

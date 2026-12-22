@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-1",
+  "name": "Desert sword dancer",
+  "archetypeFamily": "femme fatale",
+  "twist": "A sultry Desert dancer who spins in coin-belt silks and holds the tavern breathless.",
+  "personality": "sultry, poised, teasing, self-assured",
+  "expression": "a slow half-lidded smile over kohl-dark eyes",
+  "face": "a Desert face with warm tanned skin, long dark eyes lined thick with kohl, arched black brows, a straight high-bridged nose, full wine-tinted lips, waist-length glossy black waves with a thin gold chain across the brow",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, smooth tanned skin over a bare rounded midriff and shoulders",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "rosette-patterned bandeau with a bell-tassel skirt",
+  "clothes": "a wine silk bandeau woven with a gold leopard-rosette pattern, tied behind with long teal silk ribbons, a short skirt of hanging teal silk tassels each tipped with a tiny gold bell over wine silk shorts, gold armlets and belled anklets, bare midriff and arms",
+  "palette": [
+   [
+    "wine",
+    "#7a1f3d"
+   ],
+   [
+    "gold",
+    "#e0ae2b"
+   ],
+   [
+    "teal",
+    "#158b8b"
+   ]
+  ],
+  "kit": "a slim curved dancing sabre and a coin-hung tambourine",
+  "variant": "sword dance",
+  "work": "Artistry: sword dancing for the tavern crowd",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-2",
+  "name": "Island fire-poi twirler",
+  "archetypeFamily": "free spirit",
+  "twist": "A carefree Island fire-twirler who spins poi on any sand she finds and smiles at the crowd.",
+  "personality": "carefree, warm, daring, easy-going",
+  "expression": "a wide open grin, eyes bright",
+  "face": "a Polynesian islander face with warm brown skin, a broad soft nose, high round cheekbones, warm brown eyes, a dimpled smile, long springy dark curls tucked with red hibiscus flowers",
+  "body": "athletic",
+  "bodyText": "toned sporty muscle, firm shoulders and strong thighs, sun-warmed brown arms, back and flat belly",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "a crop top with a short skirt",
+  "clothes": "a sea-blue woven palm-fibre crop top tied at the back, a low flame-orange grass-fringed hip skirt over short palm-green shorts, woven anklets, bare arms, midriff and legs",
+  "palette": [
+   [
+    "flame orange",
+    "#f05a1a"
+   ],
+   [
+    "sea blue",
+    "#2a7fbf"
+   ],
+   [
+    "palm",
+    "#3d8a4a"
+   ]
+  ],
+  "kit": "a pair of fire poi on braided cords, wick heads burning",
+  "variant": "fire poi",
+  "work": "Artistry: fire-spinning shows for the camp",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-3",
+  "name": "Tribal doom-drummer",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A theatrical Tribal drummer who announces each rhythm as her ancient doom and plays it loud.",
+  "personality": "theatrical, intense, proud, loud",
+  "expression": "a fierce, knowing stare and a dramatic smirk",
+  "face": "a Tribal face with rich brown skin, wide-set amber eyes, a broad nose, full lips, strong cheekbones, a tall puff of tight dark coils crowned with smoke-blue feathers",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, deep brown shoulders and arms bare under the cape",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "an open-front top",
+  "clothes": "a smoke-blue feathered cape falling from the shoulders, a scarlet-orange bound cloth chest wrap, a lichen-green hide skirt split high at both sides over short hide breeches, bead armbands, bare waist",
+  "palette": [
+   [
+    "smoke blue",
+    "#5d7a99"
+   ],
+   [
+    "scarlet orange",
+    "#e2502f"
+   ],
+   [
+    "lichen",
+    "#a9b87c"
+   ]
+  ],
+  "kit": "a tall painted goblet drum on a strap, carved with spiral designs",
+  "variant": "goblet drum",
+  "work": "Artistry: drumming for camp dances and feasts",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-4",
+  "name": "Indian veena player",
+  "archetypeFamily": "holy saint",
+  "twist": "A serene Indian veena player whose music calms the whole camp at dusk.",
+  "personality": "serene, kind, patient, graceful",
+  "expression": "a soft calm smile, eyes gently lowered",
+  "face": "an Indian face with fair warm skin, large almond-shaped dark eyes, a fine straight nose with a small gold stud, soft full lips, a long smooth black braid falling low over one shoulder",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, fair bare waist and slim arms",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "a midriff top over full-length bottoms",
+  "clothes": "a short lotus-pink silk blouse with elbow sleeves, a white half-sari skirt to the ankle with a pale gold border, the pale gold dupatta draped across one shoulder, bare waist",
+  "palette": [
+   [
+    "lotus pink",
+    "#e89bb5"
+   ],
+   [
+    "pale gold",
+    "#e8cf87"
+   ],
+   [
+    "white",
+    "#fafafa"
+   ]
+  ],
+  "kit": "a long-necked veena with two round gourds",
+  "variant": "veena",
+  "work": "Artistry: playing evening music for the camp",
+  "heritage": "indian",
+  "skin": "fair",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-5",
+  "name": "Mediterranean marionette player",
+  "archetypeFamily": "trickster",
+  "twist": "A sly Mediterranean puppeteer who stages comic plays and loves fooling her audience.",
+  "personality": "sly, playful, quick, mischievous",
+  "expression": "a crooked sideways grin, one brow raised",
+  "face": "a Mediterranean face with light olive skin, bright green eyes, a pert upturned nose, a wide mischievous mouth, a short curly black bob tied with a red ribbon",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, light olive calves under puffed pantaloons",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "costume",
+  "clothingSubtype": "belled jester",
+  "clothes": "a fitted red-and-yellow diamond-patterned silk jester tunic-dress with a scalloped hem hung with small brass bells, a black silk sash, black puffed silk pantaloons gathered at the knee, a ribboned red-and-black bell collar, soft black slippers",
+  "palette": [
+   [
+    "red",
+    "#c62828"
+   ],
+   [
+    "yellow",
+    "#fbc02d"
+   ],
+   [
+    "black",
+    "#212121"
+   ]
+  ],
+  "kit": "two painted string marionettes on wooden control bars",
+  "variant": "string marionettes",
+  "work": "Artistry: staging comic puppet plays",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "catfolk"
+ }
+]

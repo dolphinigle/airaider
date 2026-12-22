@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-1",
+  "name": "Wolfkin mountain-hermit thrall",
+  "archetypeFamily": "holy saint",
+  "twist": "A serene wolfkin, once a mountain hermit, who hauls water up the camp hill with quiet grace.",
+  "personality": "serene, patient, kind, unhurried",
+  "expression": "a soft, peaceful half-smile with calm, lowered eyes",
+  "face": "a grown woman's calm, broad oval face with warm tan skin, wide-set eyes, a straight nose with a soft rounded tip, a small serene mouth and faint smile lines at the eyes; clear silver-blue eyes under fine silver brows; long silver-white hair parted in the centre and gathered in a loose low knot at the nape, a few fine strands falling free at the temples; soft pale grey wolf ears dusted silver at the tips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and strong calves, warm tan skin over the forearms and throat; a full pale grey wolf tail with a silver tip",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long undyed hemp wrap robe crossed high at the chest and tied at the waist with a thick knotted hemp rope, its wide sleeves rolled to the elbow, a deep hood of the same cloth fallen back round her shoulders, the frayed shin-length hem mended in stone-blue thread, bare feet; only her forearms, throat and calves show",
+  "palette": [
+   [
+    "undyed hemp",
+    "#cdbfa3"
+   ],
+   [
+    "stone blue",
+    "#7f8f9c"
+   ],
+   [
+    "moss",
+    "#6f7a55"
+   ]
+  ],
+  "kit": "a large round-bellied clay water jar",
+  "variant": "clay water jar",
+  "work": "Athletics: hauls water for the Work Yard",
+  "disposition": "Serene",
+  "before": "A mountain hermit who lived alone by a high spring",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A single braided hemp cord is tied round her left ankle.",
+  "jobPiece": "clay water jar",
+  "keepsake": "a smooth grey river stone on a moss-green cord round her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-2",
+  "name": "Wolfkin log-driver thrall",
+  "archetypeFamily": "tomboy",
+  "twist": "A sporty wolfkin log driver who rolls timber all day and grins back at every threat.",
+  "personality": "defiant, sporty, bold, easy-going with friends",
+  "expression": "a mocking, fanged grin under an angry glare",
+  "face": "a grown woman's lively, angular face with sun-bronzed skin, a straight nose, a strong chin and a wide mouth with small sharp fangs; bright hazel eyes with slit-narrowed lids and sandy brows; a tousled short sandy crop with a long fringe falling over the brow; upright sandy wolf ears",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm round shoulders, a flat defined stomach, strong thighs and sun-bronzed skin; a thick sandy wolf tail",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a faded pine-green and cream plaid shirt with the sleeves torn off, hanging open over a snug dull-cream wool chest band, the midriff bare, with rough bark-brown trousers hacked off raggedly at the knee, held by a knotted cloth belt, and scuffed low boots",
+  "palette": [
+   [
+    "faded pine",
+    "#5c7560"
+   ],
+   [
+    "bark brown",
+    "#6d523a"
+   ],
+   [
+    "dull cream",
+    "#d1c6a8"
+   ]
+  ],
+  "kit": "a long wooden log driver's pole with an iron hook and spike at the tip",
+  "variant": "hooked log pole",
+  "work": "Athletics: rolls, hooks and stacks logs in the Work Yard",
+  "disposition": "Defiant",
+  "before": "A river log driver who fought the toll guards",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit to a ring between her shoulder blades, pulled taut against her firm shoulders, with a separate iron cuff on each wrist and a riveted iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a hooked log pole",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-3",
+  "name": "Wolfkin ice-cutter thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool, quiet wolfkin ice cutter who hauls frozen blocks and wastes neither word nor movement.",
+  "personality": "cold, quiet, composed, efficient",
+  "expression": "a calm, blank look with cool half-lidded eyes",
+  "face": "a grown woman's long, elegant face with pale cool skin, high smooth cheekbones, a slim straight nose and full pale lips; ice-blue eyes with dark lashes; straight blue-black hair to the hips with a blunt fringe; tall charcoal wolf ears",
+  "body": "voluptuous",
+  "bodyText": "tall and statuesque, with a very full bust, a clear waist, wide hips, soft strong thighs and pale cool skin; a sleek charcoal wolf tail with a white tip",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "tight hide coat-suit",
+  "clothes": "a long, close-fitted glacier-blue hide coat fastened by a row of hooks down one side, scuffed pale at the elbows and seams, with a worn cream fleece collar and tight wrist-length sleeves, the skirt split at the sides over matching close hide leggings, the knees bound with charcoal cloth strips, and patched charcoal boots",
+  "palette": [
+   [
+    "scuffed glacier blue",
+    "#86a5b5"
+   ],
+   [
+    "old fleece",
+    "#cfc9ba"
+   ],
+   [
+    "charcoal",
+    "#4a4e55"
+   ]
+  ],
+  "kit": "large iron ice tongs gripping a clear block of ice",
+  "variant": "iron ice tongs",
+  "work": "Athletics: hauls and stacks ice blocks and other heavy loads in the Work Yard",
+  "disposition": "Cold",
+  "before": "An ice cutter on a frozen mountain lake",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A hinged iron cuff is closed round each wrist over the sleeve, rough and dark, with no chain between them.",
+  "jobPiece": "iron ice tongs with a block of ice",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-4",
+  "name": "Wolfkin fire-brigade water-carrier thrall",
+  "archetypeFamily": "hero worshipper",
+  "twist": "An eager wolfkin fire-brigade water carrier who copies her old captain and gives every task her best.",
+  "personality": "eager, loyal, hard-working, admiring",
+  "expression": "a bright, determined smile with shining eyes",
+  "face": "a grown woman's warm, oval face with light brown skin, a small high-bridged nose, defined cheeks and a full, ready smile; golden-brown eyes under arched auburn brows; auburn hair in a bouncy high tail with loose strands at the temples; perked auburn wolf ears with cream inner fur",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips, firm working arms and light brown skin; a fluffy auburn wolf tail",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug, singed red blanket-cloth vest with blackened edges, held tight by two cloth straps crossing over the back, worn over a close ash-grey short-sleeved linen undershirt, with ash-grey trousers belted at the waist and rolled below the knee, and grey foot wraps",
+  "palette": [
+   [
+    "singed red",
+    "#9c4a3c"
+   ],
+   [
+    "ash grey",
+    "#8f8b85"
+   ],
+   [
+    "brass",
+    "#b78f3d"
+   ]
+  ],
+  "kit": "a pair of iron-hooped wooden water buckets with rope handles",
+  "variant": "paired water buckets",
+  "work": "Athletics: hauls water for the Work Yard",
+  "disposition": "Earnest worker",
+  "before": "A water carrier in a city fire brigade",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a pair of wooden water buckets",
+  "keepsake": "a plain brass fire-brigade button on a cord round her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-5",
+  "name": "Wolfkin whaleboat-rower thrall",
+  "archetypeFamily": "tough survivor",
+  "twist": "A hardy wolfkin whaleboat rower who outlived a shipwreck and now saws beams without complaint.",
+  "personality": "hardy, steady, uncomplaining, watchful",
+  "expression": "a level, weary gaze with a firm, closed mouth",
+  "face": "a grown woman's lean, handsome face with weather-tanned skin, hollow cheeks, a long straight nose and a firm, thin-lipped mouth; steady grey-green eyes with faint lines at the corners; sun-streaked brown hair in a rough shoulder-length cut, half tied back; grey-brown wolf ears",
+  "body": "slender",
+  "bodyText": "tall and lean, with long legs, a narrow waist, ropy light muscle in the arms and back and weather-tanned skin; a lean grey-brown wolf tail",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted jersey with tight trousers",
+  "clothes": "a close-knit, high-necked teal wool seaman's jersey bleached pale by salt, darned in tar-dark yarn at both shoulders, the sleeves pushed up to the elbows, tucked into tight canvas-tan trousers patched at the knees and held by a tar-dark rope belt, with cracked tar-dark ankle boots",
+  "palette": [
+   [
+    "salt-bleached teal",
+    "#5f8a8b"
+   ],
+   [
+    "canvas",
+    "#bfae8b"
+   ],
+   [
+    "tar",
+    "#3f3a36"
+   ]
+  ],
+  "kit": "a large two-handed wooden-framed bow saw",
+  "variant": "two-handed bow saw",
+  "work": "Athletics: saws beams and firewood in the Work Yard",
+  "disposition": "Enduring",
+  "before": "A whaleboat rower who survived a shipwreck",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A dark iron fetter is locked round each ankle over the boots with a short chain between them, and a rough hide cuff tied with cord sits on each bare wrist, the two cuffs unjoined.",
+  "jobPiece": "a two-handed bow saw",
+  "keepsake": ""
+ }
+]

@@ -1,0 +1,162 @@
+[
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-1",
+  "name": "Mediterranean shaved-ice mage",
+  "archetypeFamily": "lazy slacker",
+  "twist": "A drowsy Mediterranean ice mage who does as little as possible and wins his fights anyway.",
+  "personality": "easy-going, lazy, good-humoured, quietly clever",
+  "expression": "half-lidded sleepy smile",
+  "face": "a Mediterranean face with light olive skin, bed-tousled brown curls and soft stubble, heavy-lidded sleepy green eyes, a straight Roman nose, full lips and a soft rounded jaw",
+  "body": "musclegut",
+  "bodyText": "big strong shoulders and arms over a big round belly, light olive chest and belly bare under the drape",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "keyhole tunic with half-cape",
+  "clothes": "a sleeveless ice-linen tunic cut with a deep keyhole from collar to navel over his chest and belly, a short fur-lined chilled-wine half-cape over one shoulder, a grape-leaf green belt, fitted chilled-wine wool trousers, soft felt boots",
+  "palette": [
+   [
+    "chilled wine",
+    "#8a2a4c"
+   ],
+   [
+    "ice linen",
+    "#e3eef2"
+   ],
+   [
+    "grape leaf",
+    "#7d9a4b"
+   ]
+  ],
+  "kit": "loose drifts of shaved ice and a clay wine cup rimmed with frost",
+  "variant": "shaved-ice drifts",
+  "work": "Cooking: keeps the mess hall's cold store and makes shaved-ice sweets",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-2",
+  "name": "Island ice-wave fisherman",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A shivering Island fisherman with unwanted ice magic who freezes the waves to rescue others.",
+  "personality": "kind, anxious, brave when needed, humble",
+  "expression": "worried brow, lips pressed together",
+  "face": "a Polynesian islander face with warm brown skin, short black curls and a round full beard, anxious dark brown eyes, a broad soft nose, wide cheeks and thick brows",
+  "body": "musclegut",
+  "bodyText": "heavy strong arms and chest over a big round belly, warm brown hands and neck",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight quilted waistcoat",
+  "clothes": "tight cold-navy quilted wool waistcoat buttoned over the belly, thick iceberg-blue wool shirt straining at the arms, long mustard knitted scarf wound twice, fitted navy breeches, sealskin boots",
+  "palette": [
+   [
+    "iceberg",
+    "#8fc6de"
+   ],
+   [
+    "scarf mustard",
+    "#d9a62b"
+   ],
+   [
+    "cold navy",
+    "#22304d"
+   ]
+  ],
+  "kit": "frozen waves and drifting ice floes, a coiled fishing net",
+  "variant": "frozen waves",
+  "work": "Crafting: twists rope and nets at the work bench",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-3",
+  "name": "Desert ice-spear officer",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A practical Desert officer who kills with cold at noon and sells the ice afterwards.",
+  "personality": "cold, calculating, shrewd, disciplined",
+  "expression": "flat, appraising stare",
+  "face": "a Desert face with tanned skin, cropped black hair and a sharp short black beard, icy light brown eyes under straight brows, a high-bridged hawk nose and high narrow cheekbones",
+  "body": "hunk",
+  "bodyText": "tall, broad-shouldered and trim, tanned throat and hands",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted desert officer's greatcoat",
+  "clothes": "long cold-plum officer's greatcoat buttoned to the throat with steel buttons, thick camel fur collar, ice-cyan cuffs and waist sash, grey leather gloves, tall dark boots",
+  "palette": [
+   [
+    "cold plum",
+    "#5e3a6e"
+   ],
+   [
+    "ice cyan",
+    "#9be4f2"
+   ],
+   [
+    "camel fur",
+    "#c08a4e"
+   ]
+  ],
+  "kit": "spears of clear ice and a curved officer's dagger",
+  "variant": "ice spears",
+  "work": "Negotiation: trader selling ice and cold goods to caravans",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-4",
+  "name": "Indian snow-crystal scholar",
+  "archetypeFamily": "genius scientist",
+  "twist": "A dreamy Indian mountain scholar who speaks softly of snow as a living language.",
+  "personality": "brilliant, dreamy, gentle, absent-minded",
+  "expression": "distant, softly fascinated",
+  "face": "an Indian face with fair skin, long black hair in a messy bun and a thin beard, distracted grey-brown eyes under fine arched brows, a long straight nose and hollow cheeks",
+  "body": "lean",
+  "bodyText": "lean and long-limbed, wiry fair forearms",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "layered scholar's robe",
+  "clothes": "long pashmina-lavender wool robe to the ankles, layered glacier-green shawls with saffron edging, fingerless lavender wool gloves, soft felt boots",
+  "palette": [
+   [
+    "pashmina lavender",
+    "#c4b2dd"
+   ],
+   [
+    "glacier green",
+    "#79b8a8"
+   ],
+   [
+    "saffron stamen",
+    "#d9571e"
+   ]
+  ],
+  "kit": "precise snow-crystal lattices and a leather-bound notebook of ink sketches",
+  "variant": "crystal lattices",
+  "work": "Lore: curator of the archive's maps and specimens",
+  "heritage": "indian",
+  "skin": "fair",
+  "dress": "southern"
+ }
+]

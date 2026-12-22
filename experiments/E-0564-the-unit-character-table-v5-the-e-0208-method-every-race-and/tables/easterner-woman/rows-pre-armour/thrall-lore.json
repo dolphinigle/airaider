@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-1",
+  "name": "Japanese star-chart copyist thrall",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A reclusive Japanese star-chart copyist who is perfectly content among scrolls and a warm lamp.",
+  "personality": "reclusive, studious, contented, gentle",
+  "expression": "a sleepy, contented half-smile",
+  "face": "a Japanese face, a grown woman's, pale skin, a soft oval shape with a small straight nose and a full lower lip; sleepy single-lidded blue-grey eyes behind round wire spectacles; long untidy dark brown hair with loose strands over the forehead and cheeks",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, pale skin on the neck and slim forearms",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose dusk-blue robe sewn from old blankets, with worn-wool patches at the elbows and hem, a soft hood lying back on the shoulders, wide sleeves pinned up to bare the forearms, a faded mustard cloth sash, and straw sandals",
+  "palette": [
+   [
+    "dusk blue",
+    "#56627d"
+   ],
+   [
+    "worn wool",
+    "#b8ab93"
+   ],
+   [
+    "faded mustard",
+    "#b4985a"
+   ]
+  ],
+  "kit": "a large rolled star chart painted with dots and fine lines",
+  "variant": "rolled star chart",
+  "work": "Lore: scribe, copying old charts and scrolls for the library",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Content in slavery",
+  "before": "A star-chart copyist in a hilltop observatory",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a rolled star chart",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-2",
+  "name": "Chinese calligrapher thrall",
+  "archetypeFamily": "dandere",
+  "twist": "A bashful Chinese calligrapher who hides behind her sleeve and writes the loveliest hand in town.",
+  "personality": "shy, gentle, careful, warm once she trusts",
+  "expression": "a shy, blushing glance with a small closed smile",
+  "face": "a Chinese face, a grown woman's, fair skin with a faint blush, high smooth cheekbones, a slim nose and a small soft mouth; pale green almond eyes under fine straight brows; soft black hair in two small loops at the back of the head, with long loose ends falling past the shoulders",
+  "body": "slender",
+  "bodyText": "slim and graceful, a long neck, a narrow waist, gentle hips and long legs, fair smooth skin",
+  "mark": "",
+  "heightCm": 160,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "silk column dress",
+  "clothes": "a faded white silk column dress fitted from a low round neckline to the ankles, close wrist-length sleeves, a neat mended seam down one side, a hem stained in soft grey-blue ink washes, a thin pale jade cord at the waist, and worn cloth slippers",
+  "palette": [
+   [
+    "aged white",
+    "#dfd8c8"
+   ],
+   [
+    "ink wash",
+    "#66717a"
+   ],
+   [
+    "pale jade",
+    "#93ad98"
+   ]
+  ],
+  "kit": "a large bamboo-handled ink brush with a dark wet tip",
+  "variant": "large ink brush",
+  "work": "Lore: scribe, writing out fine letters and records for the household",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Shy",
+  "before": "A calligrapher who wrote letters for a busy town",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A rawhide cord collar sits close around her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a large ink brush",
+  "keepsake": "a small pale jade brush rest, tied to her waist cord"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-3",
+  "name": "Korean town-crier thrall",
+  "archetypeFamily": "genki",
+  "twist": "A bouncy Korean town crier who knows all the news and makes old history sound exciting.",
+  "personality": "cheerful, loud, friendly, tireless",
+  "expression": "a wide, open grin with bright eyes",
+  "face": "a Korean face, a grown woman's, light tan skin, broad cheekbones, a defined jaw, a short rounded nose and a wide smiling mouth; sparkling brown eyes with smooth single lids; peach-blonde hair in two short bushy tails, with a wispy fringe",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips and firm legs, light tan skin across the bare midriff and arms",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped vest over a band top with short culottes",
+  "clothes": "a faded cobalt sleeveless crier's vest cropped at the ribs and worn open over a sunny cream cloth band top, short washed-orange culottes with a row of side buttons, bare midriff and thighs, and scuffed cobalt ankle boots with patched toes",
+  "palette": [
+   [
+    "faded cobalt",
+    "#4c6c9f"
+   ],
+   [
+    "sunny cream",
+    "#ead9a9"
+   ],
+   [
+    "washed orange",
+    "#c8804f"
+   ]
+  ],
+  "kit": "a brass hand bell with a turned wooden handle",
+  "variant": "brass hand bell",
+  "work": "Lore: barkeep, serving drinks and telling the news and old histories",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "western",
+  "disposition": "Cheerful survivor",
+  "before": "A town crier in a crowded market town",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rope belt is knotted low around her hips with one small blank wooden tag hanging at the side.",
+  "jobPiece": "a brass hand bell",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-4",
+  "name": "Chinese library-keeper thrall",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A drowsy Chinese library keeper who knows every shelf and never hurries for any visitor.",
+  "personality": "drowsy, unhurried, knowledgeable, easy-going",
+  "expression": "a heavy-lidded look with a lazy little smile",
+  "face": "a Chinese face, a grown woman's, fair skin, a smooth heart-shaped face with a low-bridged nose and full relaxed lips; drooping dark eyes with long lashes; pale lilac hair, very long and straight, parted at one side and loosely tied near the ends",
+  "body": "curvy",
+  "bodyText": "a soft hourglass figure, a full bust, a clear waist and round hips, fair skin on the bare shoulder and collarbones",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a ragged wrap-gown draped from one old tea-brown library curtain, gathered over one shoulder and falling in heavy loose folds to the ankle, the other shoulder and collarbones bare, a faded celadon curtain border running along the edge, open down one side in a deep slit to mid-thigh over an old-paper-coloured underskirt, tied at the waist with a frayed old-paper curtain cord; bare arms and feet",
+  "palette": [
+   [
+    "tea brown",
+    "#8e7153"
+   ],
+   [
+    "faded celadon",
+    "#9cae96"
+   ],
+   [
+    "old paper",
+    "#dccfae"
+   ]
+  ],
+  "kit": "a short stack of cloth-bound books with plain blank covers",
+  "variant": "stack of books",
+  "work": "Lore: curator, shelving, sorting and finding the library's books",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Unruffled",
+  "before": "The keeper of a quiet provincial library",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron cuff on each ankle is joined by one long dark chain, and a broad flat rough-hide collar sits around her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a stack of bound books",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-5",
+  "name": "Japanese palace-scribe thrall",
+  "archetypeFamily": "brainwashed",
+  "twist": "A calm, smiling Japanese palace scribe who copies each order exactly and asks no questions.",
+  "personality": "calm, obedient, exact, pleasant",
+  "expression": "a serene, fixed smile with an empty gaze",
+  "face": "a Japanese face, a grown woman's, flawless porcelain skin, a long elegant oval with a fine straight nose, a slender chin and softly curved lips; wide blank rose eyes with no shine; smooth pink hair in a chin-length bob with an even fringe",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a defined waist, wide hips and soft strong thighs, porcelain skin at the throat and hands",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "palace scribe's uniform",
+  "clothes": "a faded lavender scribe's kimono cut narrow and close to the body down to the ankles, slim straight sleeves with worn cuffs, a stiff palace-white collar crossed high, a wide dull-silver sash bound tight at the waist, a carefully darned hem, and white split-toed socks in flat sandals",
+  "palette": [
+   [
+    "faded lavender",
+    "#998db4"
+   ],
+   [
+    "palace white",
+    "#e4dfd3"
+   ],
+   [
+    "dull silver",
+    "#95979c"
+   ]
+  ],
+  "kit": "a flat wooden writing tablet with a blank sheet of paper, and a white quill",
+  "variant": "tablet and quill",
+  "work": "Lore: scribe, making exact copies of orders and ledgers",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Brainwashed",
+  "before": "A scribe who copied orders in a palace",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A broad flat band of rough dark iron is closed around her neck as a collar, its front smooth and plain all the way round.",
+  "jobPiece": "a writing tablet and quill",
+  "keepsake": ""
+ }
+]

@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-1",
+  "name": "Wolfkin stilt-dancer thrall",
+  "archetypeFamily": "idol / diva",
+  "twist": "A celebrated wolfkin stilt dancer who treats the muddy yard like the grandest theatre.",
+  "personality": "dramatic, proud, glamorous, generous to an audience",
+  "expression": "a dazzling stage smile, chin high, brows lifted",
+  "face": "light brown skin, a mature oval face with high cheekbones, a full mouth and a straight elegant nose; large magenta eyes under long lashes and arched brows; voluminous rose-gold hair swept over to one side in big waves; tall rose-gold wolf ears with cream inner fur",
+  "body": "voluptuous",
+  "bodyText": "light brown skin, a very full bust, a clear waist, wide hips, soft strong thighs and a dancer's firm calves; a grand, thick rose-gold wolf tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "plunging coat-dress with a bare back",
+  "clothes": "a faded magenta stage coat-dress with a boned, fitted bodice, a plunging neckline edged in limp cream ruffles, the back cut away to the waist, tarnished gold braid at the cuffs, a short front hem and long ragged coattails behind, over patched cream stockings and scuffed magenta ankle boots",
+  "palette": [
+   [
+    "faded magenta",
+    "#ad5b86"
+   ],
+   [
+    "tarnished gold",
+    "#b3924a"
+   ],
+   [
+    "cream",
+    "#e2d6bd"
+   ]
+  ],
+  "kit": "a pair of short wooden dance stilts with worn cloth foot straps",
+  "variant": "short dance stilts",
+  "work": "Artistry: dances on stilts in shows for the household and its guests",
+  "disposition": "Dramatic",
+  "before": "A star stilt dancer of a grand city theatre",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A riveted iron collar, worn smooth and dark, sits close round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a pair of short dance stilts held together under one arm",
+  "keepsake": "a tarnished gold star hairpin"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-2",
+  "name": "Wolfkin puppeteer thrall",
+  "archetypeFamily": "joker",
+  "twist": "A joking wolfkin puppeteer who makes tired captives laugh after the longest working days.",
+  "personality": "funny, warm, quick-witted, hopeful",
+  "expression": "a wide, crooked grin with laughing eyes",
+  "face": "tan skin, a round-cheeked adult face with a short upturned nose, deep smile lines and a wide mouth with one small fang showing; merry brown eyes under thick ginger brows; bouncy ginger curls cut to the chin; ginger wolf ears, one upright and one folded over at the tip",
+  "body": "curvy",
+  "bodyText": "tan skin, an hourglass figure with a full bust, a clear waist, round hips and soft arms; a curly ginger wolf tail",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug hip-length doublet pieced from dull blue, dull yellow and tomato-red scraps, tied at the waist with a frayed tomato-red cloth strip, one long sleeve blue and the other yellow, the open collar showing her throat, over close-fitting dull blue hose with mismatched knee patches and flat cloth shoes",
+  "palette": [
+   [
+    "dull blue",
+    "#6783a3"
+   ],
+   [
+    "dull yellow",
+    "#c2a551"
+   ],
+   [
+    "tomato",
+    "#b9573f"
+   ]
+  ],
+  "kit": "a small carved wooden hand puppet of a jester with a scrap-cloth body",
+  "variant": "wooden hand puppet",
+  "work": "Artistry: performs comic puppet plays for the thralls and the company",
+  "disposition": "Cheerful survivor",
+  "before": "A travelling puppeteer who played village fairs",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A single plain hemp cord is knotted round her left wrist.",
+  "jobPiece": "a small wooden hand puppet worn on one hand",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-3",
+  "name": "Wolfkin tower-acrobat thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A strong, quiet wolfkin who carries the acrobats' human tower and never lets anyone fall.",
+  "personality": "steady, quiet, dependable, protective",
+  "expression": "a calm, level gaze with a firm closed mouth",
+  "face": "dark brown skin, a strong adult face with a square jaw, broad cheekbones, a wide straight nose and full lips; steady dark gold eyes under straight black brows; black hair in tight, neat cornrow braids gathered at the nape; upright black wolf ears",
+  "body": "athletic",
+  "bodyText": "dark brown skin, broad firm shoulders, strong defined arms, a toned midriff and powerful thighs; a strong, thick black wolf tail",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped one-strap top with high-cut trunks",
+  "clothes": "a faded navy cropped tumbling top of sturdy quilted cotton with one wide shoulder strap, matching high-cut trunks under a broad worn bronze-brown cloth belt, her midriff, arms and thighs bare, chalk-white cloth wraps round her knees and bare feet",
+  "palette": [
+   [
+    "faded navy",
+    "#495a78"
+   ],
+   [
+    "chalk",
+    "#d6d1c4"
+   ],
+   [
+    "worn bronze",
+    "#98754a"
+   ]
+  ],
+  "kit": "a plain wooden balance pole, shoulder high, its grip wrapped in chalky cloth",
+  "variant": "wooden balance pole",
+  "work": "Artistry: performs feats of strength and balance as the base of the acrobats' tower",
+  "disposition": "Enduring",
+  "before": "The base of a travelling acrobat family's human tower",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A thick rawhide cuff on each wrist is joined to the other by a short dark iron chain, and a flat iron collar sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a shoulder-high wooden balance pole in one hand",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-4",
+  "name": "Wolfkin court-violinist thrall",
+  "archetypeFamily": "yandere",
+  "twist": "A devoted, jealous wolfkin violinist who plays every love song for one listener alone.",
+  "personality": "devoted, jealous, intense, soft-spoken",
+  "expression": "a tender, fixed smile with an unblinking stare and a faint blush",
+  "face": "milk-pale skin, a narrow adult face with a pointed chin, a fine long nose and thin curved lips; intense crimson eyes with slit pupils and dark lower lashes; long, straight black hair with a deep red inner layer, parted just off centre; slim black wolf ears",
+  "body": "slender",
+  "bodyText": "milk-pale skin, tall and willowy with long legs, a narrow waist, graceful shoulders and lightly muscled forearms; a slender black wolf tail",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "court musician's gown",
+  "clothes": "a faded wine court-orchestra gown with a high midnight-blue collar, an aged lace bib down the front, long loose sleeves gathered into frayed lace cuffs, a midnight-blue waistband and a full ankle-length skirt with a darned hem, worn with flat black shoes",
+  "palette": [
+   [
+    "faded wine",
+    "#7c4654"
+   ],
+   [
+    "aged lace",
+    "#dccfb6"
+   ],
+   [
+    "midnight",
+    "#3a3d52"
+   ]
+  ],
+  "kit": "a dark-varnished violin and its slim bow",
+  "variant": "violin and bow",
+  "work": "Artistry: plays the violin at dinners and evening gatherings",
+  "disposition": "Obsessive",
+  "before": "A first violinist in a duke's court orchestra",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "One slim hemp rope is tied round both ankles, with enough slack between them for an easy stride.",
+  "jobPiece": "a violin and bow held together in one hand",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-5",
+  "name": "Wolfkin lute-player thrall",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A sleepy wolfkin lute player who loves her quiet corner and has never needed another home.",
+  "personality": "easy-going, sleepy, contented, gentle",
+  "expression": "a drowsy half-smile with heavy eyelids",
+  "face": "golden-brown skin, a soft heart-shaped adult face with a rounded nose, a small cleft in the chin and full relaxed lips; sleepy green eyes; tousled shoulder-length caramel hair falling half over one eye; caramel wolf ears drooping lazily to the sides",
+  "body": "curvy",
+  "bodyText": "golden-brown skin, smooth bare shoulders, a full bust, a soft waist and round hips; a long, shaggy caramel wolf tail",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a huge washed-apricot linen shirt with a frayed wide neck slipping off one shoulder over a faded sage cloth chest band, its long sleeves pushed up unevenly, and slouchy driftwood-brown drawstring trousers bunched at the ankles above bare feet",
+  "palette": [
+   [
+    "washed apricot",
+    "#d3a57f"
+   ],
+   [
+    "faded sage",
+    "#93a084"
+   ],
+   [
+    "driftwood",
+    "#8d7a66"
+   ]
+  ],
+  "kit": "a round-backed wooden lute with a worn soundboard and a plain cloth strap",
+  "variant": "round-backed lute",
+  "work": "Artistry: plays soft lute music for meals and rest hours",
+  "disposition": "Content in slavery",
+  "before": "A house lute player raised in a wealthy manor",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a round-backed lute held by the neck in one hand",
+  "keepsake": ""
+ }
+]

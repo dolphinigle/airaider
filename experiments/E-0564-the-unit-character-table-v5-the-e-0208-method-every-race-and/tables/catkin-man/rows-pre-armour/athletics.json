@@ -1,0 +1,189 @@
+[
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-1",
+  "name": "Catkin tiger log-splitter",
+  "archetypeFamily": "scary softie",
+  "twist": "A fierce-looking catkin who splits logs all day and saves crumbs for the sparrows.",
+  "personality": "gruff, gentle, shy, hard-working",
+  "expression": "a heavy scowl with soft eyes",
+  "face": "a broad tiger face with deep orange fur and heavy black stripes, a white muzzle and thick white cheek ruffs, short sleek striped fur over his crown, no head hair, small round ears, pale yellow eyes under low heavy brows, a wide pink-brown nose, one lower fang showing over his lip",
+  "body": "bara",
+  "bodyText": "huge bara furry build, massive shoulders and arms, thick pecs and sculpted abs, deep orange fur with bold black stripes, white furry chest and stomach, a thick ringed tail",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with trousers",
+  "clothes": "bare-chested, a wide rust-orange leather belt with iron studs and nothing hanging from it, fitted matt black hide breeches, iron wristbands over pale blue cloth wraps, heavy black work boots",
+  "palette": [
+   [
+    "black",
+    "#26242a"
+   ],
+   [
+    "rust orange",
+    "#b8562a"
+   ],
+   [
+    "pale blue",
+    "#a9cfe2"
+   ]
+  ],
+  "kit": "a heavy long-handled splitting maul and a set of iron log wedges",
+  "variant": "splitting maul",
+  "work": "athletics: splits logs into firewood at the Work Yard",
+  "lowerGarment": "fitted matt black hide breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-2",
+  "name": "Catkin ginger plank-sawyer",
+  "archetypeFamily": "nice guy",
+  "twist": "A friendly catkin who saws planks with a steady rhythm and gladly helps with any load.",
+  "personality": "friendly, helpful, easy-going, reliable",
+  "expression": "an open, warm smile",
+  "face": "a handsome ginger cat face with soft orange tabby fur, a white muzzle and chin, a shaggy copper mop of hair growing out of his crown fur and falling between his tall pointed ears, bright green eyes, a pink nose, long white whiskers, a square friendly jaw",
+  "body": "hunk",
+  "bodyText": "athletic hunk furry build, broad shoulders, firm pecs and defined abs, ginger fur with faint darker bands, white furry chest and stomach, strong forearms, a long ginger tail with a white tip",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a cornflower-blue cotton work shirt worn fully open over his bare white-furred chest, sleeves rolled above the elbow, straight tan canvas trousers with a white cord belt, white cloth wraps around his palms, tan ankle boots",
+  "palette": [
+   [
+    "cornflower",
+    "#6a8fd8"
+   ],
+   [
+    "tan",
+    "#c9a577"
+   ],
+   [
+    "white",
+    "#f7f5ef"
+   ]
+  ],
+  "kit": "a long two-man saw with a worn wooden grip at each end",
+  "variant": "two-man saw",
+  "work": "athletics: saws logs into planks at the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-3",
+  "name": "Catkin veteran stone-hauler",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grim, steady catkin who once carried fallen comrades and now hauls stone in silence.",
+  "personality": "grim, steady, quiet, dependable",
+  "expression": "a tired, level stare",
+  "face": "a lean, strong-jawed grey cat face with dense slate fur, a paler grey muzzle, a short dark charcoal crop of hair, upright ears, tired copper eyes with darker fur beneath them, a straight grey nose, a firm closed mouth",
+  "body": "hunk",
+  "bodyText": "hard, weathered hunk furry build, wide back, corded bare arms and heavy shoulders, plain slate-grey fur, pale grey furry chest, a smooth slate tail",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "sleeveless brigandine",
+  "clothes": "a battered sleeveless gunpowder-grey brigandine with dull rivets and one mended side strap, both arms bare, a faded brick-red neck cloth, worn dried-moss wool trousers with patched knees, scuffed grey leather boots",
+  "palette": [
+   [
+    "gunpowder grey",
+    "#5b6068"
+   ],
+   [
+    "dried moss",
+    "#6e7350"
+   ],
+   [
+    "faded brick",
+    "#a2574a"
+   ]
+  ],
+  "kit": "a low wooden stone-hauling sledge with thick hemp ropes and a broad shoulder strap",
+  "variant": "stone sledge",
+  "work": "athletics: hauls building stone at the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-4",
+  "name": "Catkin snow leopard water-bearer",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A devoted catkin who fills every water barrel before dawn so his captain never waits.",
+  "personality": "devoted, humble, punctual, patient",
+  "expression": "a calm, attentive look with a small proud smile",
+  "face": "a round, dignified snow leopard face with white fur and small grey rosettes over the brow, full fluffy cheeks, a broad white muzzle, ash-grey hair tied up in a neat short topknot between small rounded ears, clear blue eyes, thick grey brows",
+  "body": "musclegut",
+  "bodyText": "stout musclegut furry build, big muscles with a big round belly, thick neck and powerful sloping shoulders, white fur with grey rosettes, a snowy furry chest, a very long thick spotted tail",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "jacket straining over the belly",
+  "clothes": "a tight jasper-green cotton wrap jacket with three-quarter sleeves, straining over his arms and round belly and closed to the collarbone, a wide pale-straw cloth binding around the waist, fitted plum-black trousers gathered at the calf, pale-straw shin wraps, plum-black cloth shoes",
+  "palette": [
+   [
+    "jasper green",
+    "#2f8f5b"
+   ],
+   [
+    "pale straw",
+    "#f0e29a"
+   ],
+   [
+    "plum black",
+    "#35213f"
+   ]
+  ],
+  "kit": "a smooth wooden shoulder yoke with two small iron-hooped water barrels on ropes",
+  "variant": "yoke and barrels",
+  "work": "athletics: draws and hauls water for the camp from the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-5",
+  "name": "Catkin lion timber-stacker",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A fiery catkin who stacks timber at a run and defends every smaller worker.",
+  "personality": "fiery, brave, protective, loud",
+  "expression": "a fierce, fanged grin",
+  "face": "a bold lion face with tawny fur, a cream muzzle and chin, a spiky flame-red mane sweeping up and back from his brow and down his jaw, rounded ears standing clear of it, blazing orange eyes, thick red brows, a broad brown nose, strong white fangs",
+  "body": "bara",
+  "bodyText": "towering bara furry build, enormous shoulders and upper arms, thick pecs and sculpted abs, short tawny fur, cream furry chest, powerful thighs, a tawny tail with a flame-red tuft",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "large",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide",
+  "clothes": "a skintight scarlet sleeveless hide jerkin laced up the front with bronze eyelets and ending at the waist, hugging every line of his chest and abs, bare shoulders, close-fitting sand-tan wool breeches, sand cloth wraps from wrist to elbow, bronze-brown leather boots with bronze buckles",
+  "palette": [
+   [
+    "scarlet",
+    "#d8232a"
+   ],
+   [
+    "sand",
+    "#dcc28f"
+   ],
+   [
+    "bronze",
+    "#8c6a34"
+   ]
+  ],
+  "kit": "a pair of curved iron timber hooks with wooden grips and a squared timber beam",
+  "variant": "timber hooks",
+  "work": "athletics: carries and stacks timber at the Work Yard",
+  "lowerGarment": "close-fitting sand-tan wool breeches"
+ }
+]

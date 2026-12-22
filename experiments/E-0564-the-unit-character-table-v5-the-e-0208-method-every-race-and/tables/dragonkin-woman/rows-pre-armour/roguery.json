@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-1",
+  "name": "Dragonkin pearl-silk Salon beauty",
+  "archetypeFamily": "airhead",
+  "twist": "A lovely, scatterbrained dragonkin whose delighted laugh makes every Salon guest believe they are wonderfully clever.",
+  "personality": "sweet, scatterbrained, trusting, affectionate, easily delighted",
+  "expression": "wide-eyed, delighted open smile",
+  "face": "an adult heart-shaped face with peach skin and softly flushed cheeks, round blue eyes with slit pupils and long lashes, full glossy lips, a soft rounded nose, a few pearl-pink scales at the temples; bubblegum-pink hair in long, loose curls to the waist; small, smooth, heart-curved rose-gold horns",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs and a soft waist; smooth peach skin, a scatter of pearl-pink scales on the shoulders, a thick pearl-pink scaled tail",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bandeau two-piece with layered sarong",
+  "clothes": "a structured pearl-white satin bandeau edged with strings of pearls, a low-slung ankle-length sarong of layered aqua-mint silk over an opaque pearl underskirt, parted to mid-thigh on one side, a rose-gold chain belt, loose gauzy mint sleeves tied at the upper arms, flat rose-gold sandals; bare shoulders and midriff",
+  "palette": [
+   [
+    "pearl",
+    "#f3e9e2"
+   ],
+   [
+    "aqua mint",
+    "#8fdcc8"
+   ],
+   [
+    "rose gold",
+    "#d88c84"
+   ]
+  ],
+  "kit": "a fluffy pearl-white feather fan with rose-gold ribs and a stemmed wine glass",
+  "variant": "feather fan",
+  "work": "Roguery: Salon courtier who keeps guests company over wine and charms them with warm, admiring talk"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-2",
+  "name": "Dragonkin flame-dress courtesan",
+  "archetypeFamily": "free spirit",
+  "twist": "An untamed dragonkin courtesan who dances with whom she pleases and belongs to no patron.",
+  "personality": "independent, passionate, playful, proud, frank",
+  "expression": "bold, laughing smile with one brow raised",
+  "face": "an adult face with olive-tan skin, a strong straight nose, high cheekbones and a wide red-painted mouth, laughing dark brown eyes with slit pupils under thick arched brows, a few deep red scales along the temples; loose black curls falling past the shoulders with a large red flower behind one ear; wide black horns curving outward and up, small gold hoop earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and firm dancer's legs; olive-tan skin, red scales down the outer forearms, a long flame-red scaled tail",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "backless dance dress with open-front skirt",
+  "clothes": "a flame-red dance dress with a boned, fitted bodice, wide shoulder straps and a bare back, its long skirt of black-edged ruffles open at the front from mid-thigh over fitted black shorts, a golden-yellow fringed sash knotted at one side of the waist, black heeled dance shoes with ankle straps",
+  "palette": [
+   [
+    "flame red",
+    "#e0301e"
+   ],
+   [
+    "black",
+    "#1a1718"
+   ],
+   [
+    "golden yellow",
+    "#f3b63f"
+   ]
+  ],
+  "kit": "a pair of small black wooden castanets on golden finger rings and a long-stemmed red rose",
+  "variant": "finger castanets",
+  "work": "Roguery: Salon courtesan who chooses her own dance partners and wins the room with bold court charm"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-3",
+  "name": "Dragonkin parlour-games hostess",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A bookish dragonkin who knows every parlour game ever played and charms the Salon by explaining them.",
+  "personality": "bookish, enthusiastic, precise, sincere, a little awkward",
+  "expression": "bright, eager look with a small smile",
+  "face": "an adult oval face with fair skin, a slim nose, a defined jaw and thin, expressive lips, bright green eyes with slit pupils behind thin round silver spectacles, a line of fine plum scales beside each eye; long, perfectly straight mauve hair to the hips with a blunt fringe; modest, smooth, dark plum horns swept close to the head",
+  "body": "slender",
+  "bodyText": "tall and willowy, with long legs, a narrow waist and light muscle; fair skin, a few small plum scales on the shoulders, a slim, plum-scaled tail",
+  "mark": "",
+  "heightCm": 182,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "games-host's waistcoat and pleated skirt",
+  "clothes": "a close-cut plum velvet waistcoat with two rows of jade buttons over a parlour-cream silk blouse with full sleeves, tight cuffs and a jade neck ribbon, a short pleated plum skirt with cream lining, opaque dark plum stockings and buckled heeled shoes",
+  "palette": [
+   [
+    "plum",
+    "#5f2d63"
+   ],
+   [
+    "parlour cream",
+    "#f3e6cf"
+   ],
+   [
+    "jade",
+    "#2e9b75"
+   ]
+  ],
+  "kit": "a flat, inlaid wooden game box with carved jade and cream playing pieces",
+  "variant": "inlaid game box",
+  "work": "Roguery: Salon games hostess who teaches guests parlour games and charms them across the table"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-4",
+  "name": "Dragonkin Salon revel-leader",
+  "archetypeFamily": "genki",
+  "twist": "A merry dragonkin who starts the Salon's drinking songs and pulls shy guests onto the floor.",
+  "personality": "merry, tireless, warm, loud, encouraging",
+  "expression": "beaming grin with sparkling eyes",
+  "face": "an adult round-cheeked face with brown skin, deep dimples, a broad soft nose and a wide smile with one small fang, bright hazel eyes with slit pupils, a sprinkle of leaf-green scales over the cheekbones; bouncy golden-brown curls cut to the chin; short, thick, honey-coloured horns in a single neat curl, magenta drop earrings",
+  "body": "curvy",
+  "bodyText": "a sturdy hourglass figure with a full bust, a clear waist, round hips and strong calves; warm brown skin, green scales across the tops of the shoulders, a thick apple-green scaled tail",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sweetheart-neck party gown",
+  "clothes": "an apple-green satin party gown with a laced, boned bodice and a low sweetheart neckline, short puffed champagne sleeves worn off the shoulders, a full swinging skirt to the knee over champagne petticoats, a broad magenta waist ribbon tied in a bow at the side, champagne stockings and magenta heeled ankle boots",
+  "palette": [
+   [
+    "apple green",
+    "#8cc63f"
+   ],
+   [
+    "champagne",
+    "#f6e2b3"
+   ],
+   [
+    "magenta",
+    "#bf2f86"
+   ]
+  ],
+  "kit": "a wooden tambourine with brass jingles and long magenta and champagne ribbons",
+  "variant": "ribboned tambourine",
+  "work": "Roguery: Salon entertainer who leads the drinking songs and draws shy guests into the company"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-5",
+  "name": "Dragonkin celadon tea companion",
+  "archetypeFamily": "dandere",
+  "twist": "A shy dragonkin companion who pours tea beautifully and listens as though nobody else were in the room.",
+  "personality": "shy, attentive, gentle, graceful, discreet",
+  "expression": "lowered gaze, faint blush and a small, soft smile",
+  "face": "an adult, fine-boned face with light ivory skin and a faint blush, a delicate straight nose, a small beauty spot below one eye and soft rose lips, long-lashed grey eyes with slit pupils, pale celadon scales at the temples; glossy black hair parted in the centre and worn in two low looped braids tied with plum-blossom ribbon; slender, branching, antler-like ivory horns",
+  "body": "curvy",
+  "bodyText": "a graceful hourglass figure with a full bust, a narrow waist and round hips; light ivory skin, a few celadon scales on the shoulders and wrists, a long, sleek celadon-scaled tail with a soft ink-blue tuft",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted wrapped tea robe",
+  "clothes": "a pale celadon silk tea-house robe wrapped close as a sheath, its crossed collar folded high at the throat and edged in ink-blue, the wrap ending in a slanting hem from knee to mid-calf, plum-blossom branches embroidered along the slanted edge; a wide ink-blue sash wound twice round the waist and tied in a flat bow at the back, long close sleeves ending in soft cuffs that fall over the knuckles, slim ink-blue ankle trousers beneath and ink-blue silk slippers",
+  "palette": [
+   [
+    "celadon",
+    "#b5d6c1"
+   ],
+   [
+    "ink blue",
+    "#26365e"
+   ],
+   [
+    "plum blossom",
+    "#ec9fb4"
+   ]
+  ],
+  "kit": "a white porcelain teapot with a blue blossom pattern and matching cups on a small lacquered tray",
+  "variant": "porcelain tea set",
+  "work": "Roguery: Salon companion who serves tea and wins guests' trust by listening closely"
+ }
+]

@@ -1,0 +1,210 @@
+[
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-1",
+  "name": "Nordic axe smith",
+  "archetypeFamily": "craftsman",
+  "twist": "A proud Nordic axe smith who folds his own steel and trusts no other hammer.",
+  "personality": "proud, exacting, stubborn, honest",
+  "expression": "a level, confident look with a faint proud smile",
+  "face": "a Nordic face, ruddy fair skin, broad high cheekbones, a strong straight nose, heavy copper brows over clear blue eyes, copper-blond hair in one short thick braid, a thick full copper beard",
+  "body": "bara",
+  "bodyText": "massive bara build, huge shoulders and forearms, heavy pecs, sculpted abs, ruddy fair skin with a light dusting of copper hair on the chest",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, shirt off one shoulder",
+  "clothes": "a heavy anvil-grey wool shirt with forge-orange knotwork trim, pulled off one shoulder so that arm and half the chest are bare, tucked into fitted hide-tan wool trousers, a plain wide leather belt with nothing hanging from it, one long leather forearm guard, sturdy dark boots",
+  "palette": [
+   [
+    "forge orange",
+    "#e45c1b"
+   ],
+   [
+    "anvil grey",
+    "#50555b"
+   ],
+   [
+    "hide tan",
+    "#bf9163"
+   ]
+  ],
+  "kit": "a cross-peen forging hammer and a set of newly forged bearded axe heads",
+  "variant": "cross-peen hammer",
+  "work": "Smithing: forges axe heads and felling axes at the forge",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "light",
+  "lowerGarment": "fitted hide-tan wool trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-2",
+  "name": "Slavic bell maker",
+  "archetypeFamily": "gentle giant",
+  "twist": "A gentle Slavic bell maker who works so softly that nobody fears his huge hands.",
+  "personality": "gentle, patient, modest, careful",
+  "expression": "a soft, closed-mouth smile with kind, lowered eyes",
+  "face": "a Slavic face, fair skin with warm pink cheeks, a wide round face, a broad soft nose, thick straight brows, gentle brown-green eyes, dark ash hair in a close crop, a full round dark ash beard",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick arms and very large hands, fair skin with thick dark ash hair over the chest, belly and forearms",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the arms and belly",
+  "clothes": "an olive linen shirt straining over his arms and round belly, sleeves rolled to the elbow, cream embroidery at the collar, a bell-bronze-brown leather apron tied at the waist, cream linen trousers tucked into tall brown boots",
+  "palette": [
+   [
+    "bell bronze",
+    "#b98a3c"
+   ],
+   [
+    "olive",
+    "#7a7b3a"
+   ],
+   [
+    "cream linen",
+    "#f0e6cf"
+   ]
+  ],
+  "kit": "a long-handled casting ladle and a few polished bronze hand bells",
+  "variant": "casting ladle",
+  "work": "Smithing: casts and finishes bronze bells and fittings at the forge",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "standard"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-3",
+  "name": "Slavic farrier",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A foul-tempered Slavic farrier who scorns careless riders and is endlessly patient with their horses.",
+  "personality": "gruff, scornful, blunt, patient with animals",
+  "expression": "a dark scowl with one brow raised and a scornful curl of the lip",
+  "face": "a Slavic face, ruddy wind-reddened skin, a heavy square jaw, a large hooked nose, deep-set steel-grey eyes under thick black brows, a thick tumble of black curls, a wild bushy black beard",
+  "body": "bear",
+  "bodyText": "broad, heavy bear build, thick neck, barrel chest, solid belly and powerful bare arms, ruddy skin with a light dusting of black hair on the chest and forearms",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted quilted doublet with tight breeches",
+  "clothes": "a tight soot-black quilted doublet buttoned to the neck and ending at the waist, its sleeves cut off at the shoulder to bare his thick arms, fitted dark blue wool breeches, a plain black belt with nothing hanging from it, thick hay-yellow leather gloves, knee-high black riding boots",
+  "palette": [
+   [
+    "soot black",
+    "#26211f"
+   ],
+   [
+    "dark blue",
+    "#2b4a7c"
+   ],
+   [
+    "hay yellow",
+    "#e0c870"
+   ]
+  ],
+  "kit": "long farrier's tongs and a ring of iron horseshoes",
+  "variant": "farrier's tongs",
+  "work": "Smithing: forges horseshoes and shoes the company's horses",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "light",
+  "lowerGarment": "fitted dark blue wool breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-4",
+  "name": "Nordic chain-forging showman",
+  "archetypeFamily": "showman",
+  "twist": "A laughing Nordic who hammers red-hot chains before a crowd and loves every cheer.",
+  "personality": "cheerful, bold, vain, generous",
+  "expression": "a wide, laughing grin with bright eyes",
+  "face": "a Nordic face, fair sun-flushed skin, a strong clean-shaven jaw with a cleft chin, high cheekbones, a straight nose, sparkling blue eyes, long bright blond hair in a high ponytail, a gold ring in one ear",
+  "body": "bara",
+  "bodyText": "huge bara build, wide shoulders, big round pecs, sculpted abs and a tight waist, fair skin flushed pink by the sun across the shoulders and chest",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with trousers",
+  "clothes": "bare-chested, broad bright-gold armbands on both upper arms, a thin hot-pink cloth headband, hot-pink cloth wraps around the wrists, tight turquoise cotton trousers low on the hips, a flat gold-plated belt with nothing hanging from it, tan leather sandals laced up the calves",
+  "palette": [
+   [
+    "turquoise",
+    "#19b5b0"
+   ],
+   [
+    "bright gold",
+    "#f2c230"
+   ],
+   [
+    "hot pink",
+    "#e0447d"
+   ]
+  ],
+  "kit": "a matched pair of short forging hammers and a length of heavy iron chain with red-hot links",
+  "variant": "twin forging hammers",
+  "work": "Smithing: forges and welds heavy chains at the forge",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "southern",
+  "bodyHair": "none",
+  "lowerGarment": "tight turquoise cotton trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-5",
+  "name": "Nordic siege-veteran armourer",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A sombre Nordic armourer who survived a long siege and finds calm in making dented armour whole.",
+  "personality": "sombre, quiet, steady, dutiful",
+  "expression": "a tired, distant look with a calm, closed mouth",
+  "face": "a Nordic face, pale skin, a lean handsome face with hollow cheeks and a sharp jaw, a narrow high-bridged nose, shadowed deep blue eyes, dark ash hair falling forward over his brow, short rough stubble",
+  "body": "hunk",
+  "bodyText": "tall-looking, well-cut hunk build, firm chest, defined arms and a trim waist, pale skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "brigandine with one plate arm",
+  "clothes": "a fitted midnight-blue vest faced with riveted, dented steel plates, one arm in full plate from shoulder to gauntlet, the other in a loose pale grey linen sleeve scorched at the cuff, slim midnight wool trousers, dark leather gaiters buckled over worn boots",
+  "palette": [
+   [
+    "dented steel",
+    "#838c95"
+   ],
+   [
+    "scorched linen",
+    "#cabfae"
+   ],
+   [
+    "midnight",
+    "#1d2740"
+   ]
+  ],
+  "kit": "a small riveting hammer and a dented steel breastplate under repair",
+  "variant": "riveting hammer",
+  "work": "Smithing: repairs and re-rivets the company's armour in the armoury",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "none"
+ }
+]

@@ -1,0 +1,189 @@
+[
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-1",
+  "name": "Dragonkin chainsmith",
+  "archetypeFamily": "golden himbo",
+  "twist": "A sunny, simple dragonkin chainsmith who hammers links all day and beams with pride at every coil.",
+  "personality": "sunny, simple, hard-working, proud, friendly",
+  "expression": "a wide, beaming grin with bright eager eyes",
+  "face": "a big-hearted adult dragonkin face with matt golden-tan scales, a cream jaw and throat, a scatter of darker bronze scales across a short, wide snout, round soft cheek ridges, a strong rounded jaw, short rounded tan horns curving back close to the head, bright happy amber eyes; no head hair: smooth golden-tan scales over his crown between the horns",
+  "body": "bara",
+  "bodyText": "broad bara build, heavy rounded shoulders, thick forearms, sculpted abs, matt golden-tan scales all over, wide cream-scaled chest and belly, thick tapering tail",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with cropped shoulder shrug and breechclout",
+  "clothes": "a bare cream-scaled chest, belly and arms, a tiny cropped leather-tan hide shrug with short puffed cap sleeves covering only the tops of his shoulders, tied once at the breastbone with a quench-blue thong, a snug quench-blue hide breechclout on a plain anvil-grey leather belt with nothing hanging from it, bare thighs, rivet-studded anvil-grey leather knee pads, chunky wooden forge clogs with anvil-grey iron toe caps",
+  "palette": [
+   [
+    "anvil grey",
+    "#5a5d63"
+   ],
+   [
+    "quench blue",
+    "#3a7ca5"
+   ],
+   [
+    "leather tan",
+    "#b5835a"
+   ]
+  ],
+  "kit": "a short riveting hammer with a rounded steel head and a coil of freshly linked iron chain",
+  "variant": "riveting hammer",
+  "work": "Smithing: forges and rivets iron chain links for the armoury",
+  "lowerGarment": "a snug quench-blue hide breechclout"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-2",
+  "name": "Dragonkin lantern tinsmith",
+  "archetypeFamily": "nice guy",
+  "twist": "A friendly dragonkin tinsmith who makes lanterns and gives a spare one to anybody walking home.",
+  "personality": "friendly, generous, dependable, easy-going",
+  "expression": "an open, welcoming smile",
+  "face": "a handsome adult dragonkin face with matt teal scales, a broad blunt snout with a sand-coloured muzzle and chin, even backswept cream horns, small smooth cheek ridges, open hazel eyes; no head hair: smooth scales over his crown between the horns",
+  "body": "bara",
+  "bodyText": "massive sculpted muscle, a huge scaled chest, thick arms and hard defined abs; matt teal scales, a sand-coloured chest and belly, a thick smooth teal tail",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted bib-breeches over a straining undershirt",
+  "clothes": "close-fitting teal hide bib-breeches with a high chest panel and broad shoulder straps on round tin buckles, tin-riveted knee patches, a fitted light tan long-sleeved undershirt stretched over his chest and arms with the sleeves pushed to the elbow, light tan ankle boots",
+  "palette": [
+   [
+    "teal",
+    "#2c8a8a"
+   ],
+   [
+    "light tan",
+    "#d3ab7c"
+   ],
+   [
+    "tin",
+    "#b4bcc0"
+   ]
+  ],
+  "kit": "long-handled tin snips, a wooden-handled soldering iron and a finished tin lantern with pierced star shapes",
+  "variant": "tin snips, soldering iron",
+  "work": "Smithing: cuts and solders tin lanterns, cups and lamp housings at the forge"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-3",
+  "name": "Dragonkin ploughshare blacksmith",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A sombre dragonkin who remakes broken swords into plough blades and sleeps better for it.",
+  "personality": "sombre, patient, honest, quietly kind",
+  "expression": "a distant, tired look with a closed mouth",
+  "face": "a rugged adult dragonkin face with matt soot-grey scales, a long heavy snout with a rust-coloured throat, one long backswept charcoal horn and one broken down to a short stub, low brow ridges, short blunt jaw spines, distant grey eyes; no head hair: rough scales over his crown",
+  "body": "bara",
+  "bodyText": "towering heavy muscle, a deep scaled chest, very broad back, powerful forearms and hard abs; matt soot-grey scales, a rust-coloured chest and belly, a long heavy grey tail with worn ridges",
+  "mark": "",
+  "heightCm": 197,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "old half-cuirass with one mail sleeve and a kilt",
+  "clothes": "an old scorched-steel half-cuirass strapped across his chest with dried-clay leather straps, one long scorched mail sleeve on the right arm, the left arm bare, a strip of rust belly scales showing above a wide dried-clay leather belt, a heavy knee-length night-violet forge kilt, worn steel-capped boots",
+  "palette": [
+   [
+    "scorched steel",
+    "#5d6169"
+   ],
+   [
+    "dried clay",
+    "#a2745a"
+   ],
+   [
+    "night violet",
+    "#352b48"
+   ]
+  ],
+  "kit": "long flat-jawed tongs and a heavy curved plough blade with part of an old sword still showing in the steel",
+  "variant": "plough blade, tongs",
+  "work": "Smithing: reforges broken swords from the armoury into plough blades and farm tools"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-4",
+  "name": "Dragonkin strongbox locksmith",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A grumbling dragonkin safe-maker who thinks every lock can be beaten and builds honest ones anyway.",
+  "personality": "grumpy, blunt, sceptical, honest",
+  "expression": "a sour scowl with one raised brow",
+  "face": "a gruff adult dragonkin face with dull bronze-green scales, a short wide snout with a tan chin, a heavy jaw, uneven thorny dark brown horns of different lengths, thick knobbed brow ridges, scowling orange eyes; no head hair: a low row of bumps over his crown",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, a thick scaled chest, heavy shoulders and stout arms; dull bronze-green scales, a smooth tan chest and belly, a short thick tail with thorny ridges",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "belly window",
+  "clothes": "a short-sleeved brown leather work shirt, high at the neck, with a wide oval window criss-crossed by lock-brass lacing that bares his round tan belly, its hem ending at the waist, snug violet-blue wool trousers, a brown belt with a square lock-brass buckle and nothing hanging from it, brown leather wrist cuffs, heavy brown boots",
+  "palette": [
+   [
+    "leather brown",
+    "#6b4327"
+   ],
+   [
+    "violet blue",
+    "#5a4fa8"
+   ],
+   [
+    "lock brass",
+    "#e0a03a"
+   ]
+  ],
+  "kit": "a small iron strongbox with an open brass lock plate and a set of slim metal files",
+  "variant": "strongbox, lock files",
+  "work": "Smithing: builds strongboxes, locks and keys for the armoury and the pay chests",
+  "lowerGarment": "snug violet-blue wool trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-5",
+  "name": "Dragonkin fine-blade cutler",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A demanding dragonkin who forges surgeon's blades and throws away any edge that catches.",
+  "personality": "exacting, disciplined, proud, composed",
+  "expression": "a cool, critical stare with narrowed eyes",
+  "face": "an elegant adult dragonkin face with glossy white scales, a narrow tapered snout with a silver lower jaw, straight needle-like silver horns, fine sharp cheek ridges, exact red eyes, and a short, neatly combed platinum crop growing from his crown",
+  "body": "hunk",
+  "bodyText": "trim athletic scaled build with square shoulders, a firm chest, a tight waist and long strong legs; glossy white scales, a silver chest and belly, a slender smooth white tail",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "side-laced hide jerkin with close trousers",
+  "clothes": "a skintight clean-white hide jerkin with a short standing collar and cap sleeves, laced down the left side in scarlet cord with a narrow line of silver scales showing between the laces, elbow-length graphite hide gloves, narrow graphite wool trousers, a slim scarlet belt, polished graphite knee boots",
+  "palette": [
+   [
+    "clean white",
+    "#f0f2f3"
+   ],
+   [
+    "graphite",
+    "#43474f"
+   ],
+   [
+    "scarlet",
+    "#cc2936"
+   ]
+  ],
+  "kit": "a small fine-grained grinding wheel on a wooden hand-cranked frame and a slim finished surgeon's blade",
+  "variant": "fine grinding wheel",
+  "work": "Smithing: forges and grinds surgeon's blades, razors and fine knives at the forge"
+ }
+]

@@ -1,0 +1,541 @@
+[
+ {
+  "id": "thrall-mining-3",
+  "name": "Catkin tunnel-fighter thrall",
+  "twist": "A savage catkin tunnel fighter who attacks the rock as fiercely as his old enemies.",
+  "job": "Mining (top skill of a thrall)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "half-plate, battered",
+   "clothes": "crushed, rust-brown iron shoulder plates strapped over a sleeveless padded grey shirt torn open down the chest, a frayed dark pine-green cloth belt, fitted padded-grey breeches stained with rust, dented iron shin guards",
+   "palette": [
+    [
+     "rust iron",
+     "#7b5a4a"
+    ],
+    [
+     "padded grey",
+     "#8f8c86"
+    ],
+    [
+     "dark pine",
+     "#3f4f45"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A rough iron chain loops round each shoulder and through each armpit to an iron ring between his shoulder blades, an iron cuff on each wrist is joined to the other by a chain, a dark iron collar with short blunt spikes sits round his neck, and old rope burns ring both upper arms."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "half-plate, sleeveless sapper's cuirass hammered in flat faces like cut rock, battered",
+   "clothes": "a battered sapper's half-plate in rust-brown iron, a thick sleeveless breastplate and belly plate hammered into big flat angular faces like rough-cut rock, fitted hard over his chest and abs and ending at the waist, buckled shut at both sides with dark pine-green straps, its edges chipped and one deep dent at the ribs, a thin roll of padded-grey quilting showing at the low neck and armholes, both arms bare, a frayed dark pine-green cloth belt, fitted padded-grey breeches stained with rust, one square iron thigh plate on the left leg, dented iron shin guards over scuffed dark boots",
+   "palette": [
+    [
+     "rust iron",
+     "#7b5a4a"
+    ],
+    [
+     "padded grey",
+     "#8f8c86"
+    ],
+    [
+     "dark pine",
+     "#3f4f45"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A rough iron chain loops round each shoulder and through each armpit to an iron ring between his shoulder blades, an iron cuff on each wrist is joined to the other by a chain, a dark iron collar with short blunt spikes sits round his neck, and old rope burns ring both upper arms."
+  }
+ },
+ {
+  "id": "thrall-negotiation-4",
+  "name": "Catkin mercenary-paymaster thrall",
+  "twist": "An icy catkin mercenary paymaster who priced every soldier's life and never softened a contract.",
+  "job": "Negotiation (top skill of a thrall)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "sleeveless scale armour",
+   "clothes": "a scratched steel-grey scale vest with missing scales, sleeveless and moulded to his broad chest with his thick furry arms bare, a torn faded-mustard sash tied at one side, thick patched dark-brown trousers, battered boots",
+   "palette": [
+    [
+     "steel grey",
+     "#6f757a"
+    ],
+    [
+     "faded mustard",
+     "#ad8d43"
+    ],
+    [
+     "dark brown",
+     "#4a3a30"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A wooden wrist stock with rough iron bands holds both wrists in front of his broad chest, and a broad riveted iron collar sits round his neck, its front smooth and plain all the way round."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "sleeveless scale armour",
+   "clothes": "a scratched steel-grey scale vest with missing scales, sleeveless and moulded to his broad chest with his thick furry arms bare, a torn faded-mustard sash tied at one side, thick patched dark-brown trousers, battered boots",
+   "palette": [
+    [
+     "steel grey",
+     "#6f757a"
+    ],
+    [
+     "faded mustard",
+     "#ad8d43"
+    ],
+    [
+     "dark brown",
+     "#4a3a30"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A wooden wrist stock with rough iron bands holds both wrists in front of his broad chest, and a broad riveted iron collar sits round his neck, its front smooth and plain all the way round."
+  }
+ },
+ {
+  "id": "thrall-leadership-1",
+  "name": "Catkin fortress-captain thrall",
+  "twist": "A steady catkin fortress captain who directs the work crews and never abandons a man.",
+  "job": "Leadership (top skill of a thrall)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "lamellar, battered",
+   "clothes": "a dented dark-green lacquered lamellar coat to mid-thigh, several plates missing over the ribs, tan rope tied in place of its lost straps, thick bare arms, worn iron-grey trousers and scuffed tan cloth boots",
+   "palette": [
+    [
+     "dark green lacquer",
+     "#3d5546"
+    ],
+    [
+     "cord tan",
+     "#b09a72"
+    ],
+    [
+     "iron grey",
+     "#696b6c"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A rough dark iron manacle on each wrist, the two joined by a short chain, and a riveted iron collar round his neck, its front smooth and plain all the way round."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "lamellar, battered",
+   "clothes": "a dented dark-green lacquered lamellar coat to mid-thigh, several plates missing over the ribs, tan rope tied in place of its lost straps, thick bare arms, worn iron-grey trousers and scuffed tan cloth boots",
+   "palette": [
+    [
+     "dark green lacquer",
+     "#3d5546"
+    ],
+    [
+     "cord tan",
+     "#b09a72"
+    ],
+    [
+     "iron grey",
+     "#696b6c"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A rough dark iron manacle on each wrist, the two joined by a short chain, and a riveted iron collar round his neck, its front smooth and plain all the way round."
+  }
+ },
+ {
+  "id": "thrall-spirit-2",
+  "name": "Catkin shrine-guard thrall",
+  "twist": "A faithful catkin shrine guard who fights beside a stone-dog spirit and honours his oath.",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "samurai armour, sleeveless and battered",
+   "clothes": "a chipped red-lacquer chest plate fitted close to the torso, frayed white cords at the shoulders, a short temple-grey armoured skirt with two missing plates, scuffed grey shin wraps and straw sandals, arms and lower thighs bare",
+   "palette": [
+    [
+     "chipped red lacquer",
+     "#93423a"
+    ],
+    [
+     "frayed white",
+     "#d6cfbe"
+    ],
+    [
+     "temple grey",
+     "#74757a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "He wears a pair of plain dark iron cuffs, one on each wrist, with no chain between them."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "samurai armour, sleeveless and battered",
+   "clothes": "a chipped red-lacquer chest plate fitted close to the torso, frayed white cords at the shoulders, a short temple-grey armoured skirt with two missing plates, scuffed grey shin wraps and straw sandals, arms and lower thighs bare",
+   "palette": [
+    [
+     "chipped red lacquer",
+     "#93423a"
+    ],
+    [
+     "frayed white",
+     "#d6cfbe"
+    ],
+    [
+     "temple grey",
+     "#74757a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "He wears a pair of plain dark iron cuffs, one on each wrist, with no chain between them."
+  }
+ },
+ {
+  "id": "thrall-doctor-4",
+  "name": "Catkin soldier-medic thrall",
+  "twist": "A humble catkin soldier who became a medic by necessity and stays with every patient.",
+  "job": "Doctor (top skill of a thrall)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "sleeveless hide cuirass",
+   "clothes": "a battered tan hide cuirass, sleeveless and ending above the waist, scuffed and patched, moulded to his chest with a strip of bare white-furred abs below, bandage-white linen rolls strapped at one shoulder, snug faded-blue wool trousers with a plain cloth belt with nothing hanging from it, and worn brown boots",
+   "palette": [
+    [
+     "battered tan hide",
+     "#a17c55"
+    ],
+    [
+     "faded blue",
+     "#5a7290"
+    ],
+    [
+     "bandage white",
+     "#d7d0bf"
+    ]
+   ],
+   "lowerGarment": "snug faded-blue wool trousers",
+   "restraint": "none"
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "boiled-leather cuirass, sleeveless field medic's with a painted white chest band and two riveted pockets",
+   "clothes": "a battered field medic's cuirass of thick tan boiled hide, sleeveless, one smooth hard front moulded to his heavy chest and abs and ending at the waist, a broad bandage-white band painted level round the chest and worn thin at the edges, two square hardened-hide pockets for bandages riveted side by side below it, buckled shut at both sides with scuffed brown straps, faded-blue cloth binding at the neck and armholes, thick furry arms bare, snug faded-blue wool trousers with a plain cloth belt with nothing hanging from it, worn brown boots",
+   "palette": [
+    [
+     "battered tan hide",
+     "#a17c55"
+    ],
+    [
+     "faded blue",
+     "#5a7290"
+    ],
+    [
+     "bandage white",
+     "#d7d0bf"
+    ]
+   ],
+   "lowerGarment": "snug faded-blue wool trousers",
+   "restraint": "none"
+  }
+ },
+ {
+  "id": "thrall-ranged-4",
+  "name": "Catkin hired-assassin thrall",
+  "twist": "A cold catkin assassin for hire who fires two hand crossbows and feels nothing afterwards.",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "studded hide armour",
+   "clothes": "a close-fitting sleeveless black-blue hide jack set with dull iron studs, scuffed and split at one side seam, its neck open on his pale furry throat, bare upper arms, cracked brown hide bracers, empty knife sheaths sewn flat along the ribs, narrow flat-grey trousers, worn soft boots",
+   "palette": [
+    [
+     "black-blue",
+     "#343d4b"
+    ],
+    [
+     "cracked hide",
+     "#6a5442"
+    ],
+    [
+     "flat grey",
+     "#86878a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A rough-hide harness with dark iron rings is strapped over his jack, framing his chest and shoulders, with a separate rough iron cuff on each wrist above the hand and a thick weighted iron collar round his neck."
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "studded hide armour",
+   "clothes": "a close-fitting sleeveless black-blue hide jack set with dull iron studs, scuffed and split at one side seam, its neck open on his pale furry throat, bare upper arms, cracked brown hide bracers, empty knife sheaths sewn flat along the ribs, narrow flat-grey trousers, worn soft boots",
+   "palette": [
+    [
+     "black-blue",
+     "#343d4b"
+    ],
+    [
+     "cracked hide",
+     "#6a5442"
+    ],
+    [
+     "flat grey",
+     "#86878a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A rough-hide harness with dark iron rings is strapped over his jack, framing his chest and shoulders, with a separate rough iron cuff on each wrist above the hand and a thick weighted iron collar round his neck."
+  }
+ },
+ {
+  "id": "thrall-melee-4",
+  "name": "Catkin arena-veteran thrall",
+  "twist": "A spent catkin arena champion who swings his chained flail without hope of leaving.",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "gladiator half-plate over bare skin",
+   "clothes": "a tarnished brass plated guard on the left shoulder held by a frayed hide strap, a dented round brass belly plate, a torn faded-plum pleated battle skirt to the knees with dull iron studs on its belt, worn strapped sandals, the chest and right arm bare",
+   "palette": [
+    [
+     "tarnished brass",
+     "#94793f"
+    ],
+    [
+     "faded plum",
+     "#694a60"
+    ],
+    [
+     "dull iron",
+     "#65666a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A heavy hinged collar of rough dark iron, its front smooth and plain all the way round."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, fallen champion's laurel-wreathed plate",
+   "clothes": "a fallen knight's battered full plate in tarnished brass, a broad breastplate with a large raised laurel wreath across the chest and one great rounded belly plate, deeply dented and buckled shut at both sides, a fluted fan-shaped guard on the left shoulder, plated left arm, thighs and shins and dull-iron plated boots; the neck guard and the whole right arm's plates gone, showing a torn faded-plum padded sleeve, and one knee plate missing over faded-plum padding",
+   "palette": [
+    [
+     "tarnished brass",
+     "#94793f"
+    ],
+    [
+     "faded plum",
+     "#694a60"
+    ],
+    [
+     "dull iron",
+     "#65666a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A heavy hinged collar of rough dark iron, its front smooth and plain all the way round."
+  }
+ },
+ {
+  "id": "thrall-smithing-5",
+  "name": "Catkin forge-god thrall",
+  "twist": "A haughty catkin forge god who still expects offerings while he hammers mortal iron.",
+  "job": "Smithing (top skill of a thrall)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skimpy",
+   "clothingSubtype": "bare-chested with a short pleated wrap",
+   "clothes": "a broad cracked-bronze sunburst collar lying flat over his collarbones and shoulders, a short ember-orange pleated wrap to mid-thigh with frayed, flaking gilding at the hem, a wide ash-black cloth waistband, worn bronze-trimmed sandals; chest, belly, upper arms and legs bare",
+   "palette": [
+    [
+     "ember orange",
+     "#b2623a"
+    ],
+    [
+     "cracked bronze",
+     "#8f6f42"
+    ],
+    [
+     "ash black",
+     "#3c3734"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A massive rough iron bracer on each forearm, the two joined by a thick dark chain, and an iron fetter on each ankle joined by a short chain."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, temple god's plate with a bronze sunburst collar",
+   "clothes": "scorched ash-black full plate covering him from the collarbones to the feet, its breastplate and belly plates moulded to his chest and abs and buckled shut at the sides, a broad cracked-bronze sunburst collar lying flat over the chest and both shoulders with two of its rays snapped off, long bronze rays inlaid down the thigh and shin plates, flaking ember-orange enamel along every edge, dented plated boots; both forearm plates and gauntlets gone, his furry forearms and hands bare",
+   "palette": [
+    [
+     "ash black",
+     "#3c3734"
+    ],
+    [
+     "cracked bronze",
+     "#8f6f42"
+    ],
+    [
+     "ember orange",
+     "#b2623a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A massive rough iron bracer on each forearm, the two joined by a thick dark chain, and an iron fetter on each ankle joined by a short chain."
+  }
+ },
+ {
+  "id": "thrall-melee-5",
+  "name": "Catkin sabre-prince thrall",
+  "twist": "A disdainful catkin prince who duels with a curved sabre and never begs for mercy.",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "revealing",
+   "clothingSubtype": "open chest",
+   "clothes": "a torn faded royal-blue silk jacket, waist-length and open over the bare chest, its right sleeve ripped away and its dull-gold embroidery fraying, a narrow dull-gold sash knotted flat at the side with nothing hanging from it, fitted dirty-white cotton trousers, scuffed blue court slippers",
+   "palette": [
+    [
+     "faded royal blue",
+     "#43598b"
+    ],
+    [
+     "dirty white",
+     "#d3ccb9"
+    ],
+    [
+     "dull gold",
+     "#b0904d"
+    ]
+   ],
+   "lowerGarment": "fitted dirty-white cotton trousers",
+   "restraint": "A broad flat iron collar with scratched gilding holds both iron-cuffed wrists close below it on two short chains, and an iron fetter on each ankle is joined to the other by a short chain."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "mail, waist-length prince's shirt with a gold diamond lattice",
+   "clothes": "a waist-length shirt of fine royal-blue steel mail, close over his chest and abs, with dull-gold rings woven through it in a lattice of large diamonds, buckled shut down the front with three small gold clasps below a small opening at the collar, its hem cut in short points at the waist, the left sleeve reaching the elbow and the right one torn away at the shoulder, rust spots and a few broken links along the ribs; fitted dirty-white cotton trousers with a mended knee, scuffed blue court slippers",
+   "palette": [
+    [
+     "faded royal blue",
+     "#43598b"
+    ],
+    [
+     "dirty white",
+     "#d3ccb9"
+    ],
+    [
+     "dull gold",
+     "#b0904d"
+    ]
+   ],
+   "lowerGarment": "fitted dirty-white cotton trousers with a mended knee",
+   "restraint": "A broad flat iron collar with scratched gilding holds both iron-cuffed wrists close below it on two short chains, and an iron fetter on each ankle is joined to the other by a short chain."
+  }
+ },
+ {
+  "id": "thrall-alchemy-4",
+  "name": "Catkin antidote-brewer thrall",
+  "twist": "A dutiful catkin antidote brewer who trusts his duke completely and drinks every test himself.",
+  "job": "Alchemy (top skill of a thrall)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "non-revealing, body-hugging",
+   "clothingSubtype": "fitted household tunic",
+   "clothes": "a hip-length faded navy household tunic cut close over his chest and arms, with tarnished silver buttons, worn dull-wine piping and a plain shield-shaped patch darned at the breast, over slim faded-navy trousers and scuffed silver-grey cloth gaiters buttoned to the knee",
+   "palette": [
+    [
+     "faded navy",
+     "#404e68"
+    ],
+    [
+     "household silver",
+     "#a9aaab"
+    ],
+    [
+     "dull wine",
+     "#78424d"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "He wears a thin cord collar with one small blank wooden tag at the front."
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "padded gambeson, short-sleeved household guard's, quilted in shield shapes",
+   "clothes": "a thick faded-navy padded gambeson from his duke's household guard, quilted all over in rows of small pointed shield shapes with silver-grey thread, pulled close over his chest and waist and ending at the upper thigh, buckled shut down the left side with four worn dull-wine hide straps, a low collar, short stiff sleeves that leave his forearms bare, the padding showing through a tear at one shoulder; slim faded-navy trousers and scuffed silver-grey cloth gaiters buttoned to the knee",
+   "palette": [
+    [
+     "faded navy",
+     "#404e68"
+    ],
+    [
+     "household silver",
+     "#a9aaab"
+    ],
+    [
+     "dull wine",
+     "#78424d"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "He wears a thin cord collar with one small blank wooden tag at the front."
+  }
+ },
+ {
+  "id": "thrall-survival-3",
+  "name": "Catkin forest-poacher thrall",
+  "twist": "A crafty catkin poacher who knows the king's forest better than any of his wardens.",
+  "job": "Survival (top skill of a thrall)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skintight",
+   "clothingSubtype": "laced hide",
+   "clothes": "a close-fitting fern-brown deerhide suit laced up the front and down the outer thighs with faded-orange cord, patched with dark-earth hide at the shoulder and knees, a torn faded-orange lined half-hood lying back, scuffed soft dark-earth knee boots; the open top lacing shows his rusty collarbones",
+   "palette": [
+    [
+     "fern brown",
+     "#6f6644"
+    ],
+    [
+     "dark earth",
+     "#43382e"
+    ],
+    [
+     "faded orange",
+     "#b2713f"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A plain dark iron cuff is locked round each ankle over his boots, with no chain between them."
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "hooded ranger leathers, sleeveless patchwork of hardened hide plates",
+   "clothes": "a sleeveless hip-length ranger's jerkin pieced from mismatched hardened deerhide plates in fern brown and dark earth, joined edge to edge with thick faded-orange cord, fitted to his lean chest and waist and buckled shut down the front with four short straps, a small opening at the collar showing his rusty collarbones, one plate torn away at the ribs over a rough patch, a deep faded-orange lined hood lying back, a scuffed hard hide guard on the left forearm; tight fern-brown hide breeches patched at the knees, soft dark-earth knee boots",
+   "palette": [
+    [
+     "fern brown",
+     "#6f6644"
+    ],
+    [
+     "dark earth",
+     "#43382e"
+    ],
+    [
+     "faded orange",
+     "#b2713f"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A plain dark iron cuff is locked round each ankle over his boots, with no chain between them."
+  }
+ }
+]

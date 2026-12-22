@@ -1,0 +1,227 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-1",
+  "name": "Dragonkin swamp-shaman thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "A monstrous-looking dragonkin swamp shaman who snarls at everyone and adores his little frog spirit.",
+  "personality": "gruff, fearsome, protective, secretly tender",
+  "expression": "a low menacing snarl, heavy brow lowered, lower fangs showing",
+  "face": "a broad adult anthro dragon face with warty swamp-green scales, a mustard-yellow lower jaw and throat, a wide blunt snout, thick jutting lower fangs, a heavy knobbly brow, bulging bright orange eyes with slit pupils, and gnarled dark brown horns twisting outward like old roots; no head hair: pebbled scales over his crown between the horns",
+  "body": "musclegut",
+  "bodyText": "massive scaled build, big muscles with a big round belly, thick neck and heavy arms, warty swamp-green scales with a smooth mustard-yellow chest and belly, a thick knobbly tail",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a ragged bog-brown sackcloth cloak-tunic falling to the knees, hung with rows of dry yellow reeds over the shoulders, a deep loose collar baring the throat, frayed swamp-green patches, over loose mud-stained brown trousers, feet bare",
+  "palette": [
+   [
+    "bog brown",
+    "#584a39"
+   ],
+   [
+    "reed",
+    "#a79a63"
+   ],
+   [
+    "swamp green",
+    "#5d6b46"
+   ]
+  ],
+  "kit": "a gourd spirit rattle bound with dry reeds, and a small round frog spirit glowing soft green",
+  "variant": "reed rattle, frog spirit",
+  "work": "Spirit: gladiator, fights for show with his frog spirit's bog magic",
+  "disposition": "Menacing",
+  "before": "A swamp shaman who guarded a marsh village",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit to a ring between his shoulder blades, pulled tight over the cloak-tunic, with thick rope binding his two wrists a forearm apart and a rough hide collar tied with cord round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a reed-bound gourd spirit rattle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-2",
+  "name": "Dragonkin war-chaplain thrall",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A severe dragonkin chaplain who drills with his white lion spirit until both move perfectly.",
+  "personality": "severe, disciplined, diligent, exacting",
+  "expression": "a stern level gaze, jaw set, full concentration",
+  "face": "a handsome, sharply cut adult anthro dragon face with glossy platinum scales, a soft grey lower jaw and throat, a long straight snout, high angular cheek ridges, narrow stern crimson-brown eyes, and two smooth pale horns sweeping back in exact matching arcs; no head hair: smooth platinum scales over his crown between the horns",
+  "body": "hunk",
+  "bodyText": "tall, upright scaled build with broad square shoulders, a firm chest, defined abs and a narrow waist, platinum scales with a smooth grey chest and belly, a long sleek tail",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted chaplain-officer's coat",
+  "clothes": "a faded grey-white chaplain-officer's coat buttoned to a high collar, fitted at the chest and waist, its seams neatly darned and cuffs worn thin, a faded dark red sash tied flat at the waist, over straight, rubbed black breeches and scuffed black boots",
+  "palette": [
+   [
+    "grey white",
+    "#c3c0b6"
+   ],
+   [
+    "dark red",
+    "#7b3538"
+   ],
+   [
+    "black",
+    "#34312f"
+   ]
+  ],
+  "kit": "a dark iron censer on a short chain trailing white smoke, and a tiger-sized white lion spirit with a mane of smoke",
+  "variant": "iron censer, lion spirit",
+  "work": "Spirit: gladiator, fights for show in exact step with his lion spirit",
+  "disposition": "Earnest worker",
+  "before": "A regimental chaplain who drilled the temple guard",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a dark iron censer on a short chain",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-3",
+  "name": "Dragonkin relic-hunter thrall",
+  "archetypeFamily": "sly rogue",
+  "twist": "A cunning dragonkin relic hunter who talks sweetly to ghosts and borrows their tricks in battle.",
+  "personality": "cunning, smooth-tongued, curious, patient",
+  "expression": "a sly half-smile, one brow raised, eyes measuring",
+  "face": "a lean, foxy adult anthro dragon face with tarnished-brass scales edged in verdigris green, a smoky grey lower jaw and throat, a slim tapering snout, a row of small spines along the jaw, narrow gold-green eyes with slit pupils, and slim dark horns twisted like corkscrews; no head hair: smooth brass scales over his crown between the horns",
+  "body": "hunk",
+  "bodyText": "compact, agile scaled build with a firm chest, hard abs and strong forearms, tarnished-brass scales edged in green with a smoky grey chest and belly, a slim whip-like tail",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "scavenged half-plate",
+  "clothes": "dented, scavenged bronze plates strapped over a torn dusk-purple sleeveless jerkin, one large ridged shoulder guard and one small round one, a single bronze thigh plate, bare upper arms, over fitted dust-grey trousers patched at the knees and worn wrapped boots",
+  "palette": [
+   [
+    "scavenged bronze",
+    "#8a6e42"
+   ],
+   [
+    "dusk purple",
+    "#574a62"
+   ],
+   [
+    "tomb dust",
+    "#b7aa90"
+   ]
+  ],
+  "kit": "a small bronze grave lamp holding a pale green ghostly flame with a faint sly face in it",
+  "variant": "grave lamp, ghost flame",
+  "work": "Spirit: gladiator, fights for show with tricks borrowed from ghosts",
+  "disposition": "Schemer",
+  "before": "A relic hunter who bargained with tomb ghosts",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles close round both wrists, joined by a forearm's length of chain, and a rough hide collar tied with cord sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a small bronze grave lamp",
+  "keepsake": "a worn, plain-faced copper burial coin on a thong"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-4",
+  "name": "Dragonkin festival-shaman thrall",
+  "archetypeFamily": "showman",
+  "twist": "A radiant dragonkin festival shaman who fights beside a phoenix spirit and adores the crowd.",
+  "personality": "radiant, dramatic, proud, generous",
+  "expression": "a dazzling wide grin, chin high, eyes blazing",
+  "face": "a strikingly handsome adult anthro dragon face with glossy scales shading from deep red at the crown to gold at the snout, a pale gold lower jaw and throat, a strong curved snout, bold cheek fins, blazing gold eyes, a low fan-shaped red-orange crest and short golden horns flaring out to the sides; no head hair: the scaled crest covers his crown",
+  "body": "bara",
+  "bodyText": "towering scaled build with a huge chest, sculpted abs, massive shoulders and thick thighs, scales running from deep red on the shoulders to gold at the hands and feet, a smooth pale gold chest and belly, a heavy tail tipped in gold",
+  "mark": "",
+  "heightCm": 199,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a feathered hip wrap",
+  "clothes": "a short faded-scarlet feather hip wrap with gaps where feathers have moulted, held by a wide belt of scratched gold sun discs, frayed faded-orange cloth streamers tied round both upper arms, the chest, belly and thighs bare, feet bare",
+  "palette": [
+   [
+    "faded scarlet",
+    "#b4503d"
+   ],
+   [
+    "faded orange",
+    "#cf8a48"
+   ],
+   [
+    "sun gold",
+    "#c4a24b"
+   ]
+  ],
+  "kit": "a broad ritual fan of red and gold feathers, and an eagle-sized phoenix spirit of golden fire",
+  "variant": "feathered fan, phoenix spirit",
+  "work": "Spirit: gladiator, fights for show with his phoenix spirit's fire",
+  "disposition": "Dramatic",
+  "before": "A shaman who led the midsummer fire festivals",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A plain rough dark iron cuff closes round each ankle, with no chain between them.",
+  "jobPiece": "a broad red and gold feathered ritual fan",
+  "keepsake": "a single bright orange plume tucked into the belt"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-5",
+  "name": "Dragonkin shrine-sweeper thrall",
+  "archetypeFamily": "nice guy",
+  "twist": "A friendly dragonkin shrine sweeper who fights beside his loyal dog spirit and trusts his master.",
+  "personality": "friendly, loyal, trusting, steady",
+  "expression": "a warm, open smile, soft attentive eyes",
+  "face": "a kind, good-looking adult anthro dragon face with matt russet scales, a cream lower jaw and throat, a short rounded snout, a strong square jaw, darker russet freckle-like spots across the cheeks, warm chestnut eyes, and short, smooth, light brown horns curving gently up; no head hair: smooth russet scales over his crown between the horns",
+  "body": "bara",
+  "bodyText": "broad, powerful scaled build with a deep chest, sculpted abs, thick arms and sturdy legs, matt russet scales with a smooth cream chest and belly, a thick blunt tail",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a washed-rust cotton tunic crossed at the chest and snug over the pecs and waist, short frayed sleeves, knotted shrine-white ties at one side, over close grey cotton trousers ending at the calf, patched at one knee, with plain straw sandals",
+  "palette": [
+   [
+    "washed rust",
+    "#a8694f"
+   ],
+   [
+    "cotton grey",
+    "#9b968b"
+   ],
+   [
+    "shrine white",
+    "#d6cfbd"
+   ]
+  ],
+  "kit": "a sturdy shoulder-high shrine broom of bound twigs, and a stocky curly-tailed dog spirit of pale white light",
+  "variant": "shrine broom, dog spirit",
+  "work": "Spirit: gladiator, fights for show side by side with his dog spirit",
+  "disposition": "Devoted",
+  "before": "A sweeper who tended a small hillside shrine",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A soft cord is tied round his left wrist with one small blank wooden tag hanging from it.",
+  "jobPiece": "a twig shrine broom",
+  "keepsake": ""
+ }
+]

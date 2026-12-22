@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-1",
+  "name": "Orc ox-beast gate guardian",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A calm orc guardian who becomes a great horned ox beast and holds any gate.",
+  "personality": "calm, steadfast, protective, patient",
+  "expression": "level, quiet gaze with closed, relaxed lips",
+  "face": "deep pine green skin, a strong, handsome adult face with a broad jaw, wide cheekbones and full dark lips, two small smooth tusks, straight heavy brows, calm brown eyes, long pointed ears, long straight black hair parted in the middle and falling to her waist",
+  "body": "voluptuous",
+  "bodyText": "tall and full-figured, a very full bust, wide hips, soft strong thighs and solid shoulders, smooth deep pine green skin",
+  "mark": "",
+  "heightCm": 187,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "side cutouts",
+  "clothes": "an ox-brown hide wrap dress to the knee with bare shoulders and sides open from underarm to waist, laced across with horn-cream cords, held by a very wide midnight-green leather belt with a horn buckle, over short midnight-green wrapped shorts, with horn-cream wrapped forearms and flat hide boots",
+  "palette": [
+   [
+    "ox hide",
+    "#7d4f33"
+   ],
+   [
+    "horn cream",
+    "#eadbb8"
+   ],
+   [
+    "midnight green",
+    "#123c33"
+   ]
+  ],
+  "kit": "bare fists with horn-cream hand wraps",
+  "variant": "horned ox beast",
+  "work": "Survival: dresses and cures hides from the hunt at the hunters' lodge",
+  "transform": "a towering, full-figured ox-woman with sleek dark brown hide, a long black mane, great forward-curving cream horns, heavy hoofed feet, powerful arms and calm glowing amber eyes, her hide dress and wide belt stretched to fit"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-2",
+  "name": "Orc hyena-beast ambusher",
+  "archetypeFamily": "trickster",
+  "twist": "A sly orc who turns into a sleek hyena beast and laughs while her enemies search.",
+  "personality": "sly, playful, quick-witted, shameless",
+  "expression": "a sidelong, toothy grin with narrowed eyes",
+  "face": "light olive green skin, a lean adult face with a pointed chin, high sharp cheekbones and a long narrow nose, two slim tusks showing in a wide mouth, thin arched brows, bright yellow eyes, pointed ears with small red bead earrings, tawny hair pulled into a ragged tail that stands up along her crown like a crest",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light, wiry muscle, smooth light olive green skin",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-sleeved hide sheath dress",
+  "clothes": "a close hyena-tan hide sheath dress with dark brown spots, one long sleeve and one bare arm, edged in short brown fur at the neckline and the mid-thigh hem, with a thin mischief-red cord wound twice around the waist, dark brown thigh-high stockings and soft ankle boots",
+  "palette": [
+   [
+    "hyena tan",
+    "#c9a265"
+   ],
+   [
+    "dark spot brown",
+    "#46301f"
+   ],
+   [
+    "mischief red",
+    "#dc3545"
+   ]
+  ],
+  "kit": "a small hooked dagger with a red-wrapped grip",
+  "variant": "spotted hyena beast",
+  "work": "Roguery: a courtier at the Salon who charms guests with banter and teasing card games",
+  "transform": "a sleek, long-limbed hyena-woman with spotted tan fur, a bristling tawny mane down her back, a dark muzzle with a fanged grin, large round ears, hooked black claws and gleaming yellow eyes, her spotted sheath stretched to fit"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-3",
+  "name": "Orc badger-beast brawler",
+  "archetypeFamily": "brat",
+  "twist": "A smug orc who becomes a silver-striped badger beast and boasts before, during and after.",
+  "personality": "smug, sharp-tongued, spoiled, fearless",
+  "expression": "a smug smirk with one raised brow",
+  "face": "bright jade green skin, an adult heart-shaped face with a small upturned nose, defined cheekbones and glossy full lips, two tiny neat white tusks, finely shaped black brows, heavy-lashed pink eyes, pointed ears with silver hoops, black hair with bold white streaks in two long, thick twin tails",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips and firm thighs, smooth bright jade green skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "strapless fur-trimmed playsuit",
+  "clothes": "a strapless black satin playsuit with a thick badger-white fur trim along the top edge, laced up the front with candy-pink ribbon and open at both sides from underarm to waist under more pink lacing, ending in very short puffed legs with white fur cuffs, black fingerless gloves, flat black ankle boots and a pink ribbon on each twin tail; shoulders, sides and thighs bare",
+  "palette": [
+   [
+    "badger white",
+    "#f0f0f2"
+   ],
+   [
+    "stripe black",
+    "#1c1c20"
+   ],
+   [
+    "candy pink",
+    "#ff86b3"
+   ]
+  ],
+  "kit": "bare hands with pink-lacquered nails",
+  "variant": "striped badger beast",
+  "work": "Tailoring: sews fur trims and linings onto coats at the tailor's workshop",
+  "transform": "a compact, curvy badger-woman with thick silver-grey fur, a white face with two bold black stripes, long white digging claws, small round ears, a bushy tail and bright pink eyes, her bolero, band top and skirt stretched to fit"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-4",
+  "name": "Orc flame-maned bear-beast champion",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A passionate orc who roars into battle as a flame-maned bear beast with her heart blazing.",
+  "personality": "passionate, brave, loud, loyal",
+  "expression": "a fierce, open-mouthed grin with blazing eyes",
+  "face": "vivid green skin, a bold adult face with a square jaw, a strong straight nose and broad cheeks, two sturdy upturned tusks, thick orange brows, wide red-gold eyes, pointed ears, a thick flame-orange mane of hair swept back from her brow and spilling wildly past her shoulders",
+  "body": "curvy",
+  "bodyText": "a strong hourglass figure, a full bust, a clear waist, round hips, firm shoulders and muscled arms, smooth vivid green skin",
+  "mark": "",
+  "heightCm": 182,
+  "clothingFamily": "armored",
+  "clothingSubtype": "sleeveless breastplate with a plated battle kilt",
+  "clothes": "a polished red-enamelled breastplate with ember-orange edging over a sleeveless dark quilted vest, bare upper arms, a knee-length battle kilt of dark iron plates on wide elastic-woven orange straps over dark fitted breeches, and red-enamelled greaves on heavy boots",
+  "palette": [
+   [
+    "enamel red",
+    "#cf2a1a"
+   ],
+   [
+    "ember orange",
+    "#f58a1f"
+   ],
+   [
+    "dark iron",
+    "#3e4045"
+   ]
+  ],
+  "kit": "a pair of heavy dark-iron battle gauntlets with red-enamelled knuckles",
+  "variant": "flame-maned bear beast",
+  "work": "Smithing: hammers out and enamels armour plates at the forge",
+  "transform": "a mighty, broad-shouldered bear-woman with deep russet fur, a huge mane of living orange flame, thick dark claws, strong fangs, round ears and molten red-gold eyes, her breastplate straps and plated kilt stretched to fit"
+ }
+]

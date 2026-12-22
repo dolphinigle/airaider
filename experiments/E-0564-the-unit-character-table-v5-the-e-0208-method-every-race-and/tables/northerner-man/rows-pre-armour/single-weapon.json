@@ -1,0 +1,168 @@
+[
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-1",
+  "name": "Nordic war-cleaver sellsword",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold Nordic mercenary with one heavy cleaver who fights for pay and nothing else.",
+  "personality": "cold, blunt, unsentimental, professional",
+  "expression": "a flat, unimpressed stare, mouth set hard",
+  "face": "a Nordic face with pale, cool-toned skin, grey-blond hair cropped close, thick stubble over a heavy square jaw, a strong straight nose, high broad cheekbones and low brows; the left eye pale blue, the right eye clouded white",
+  "body": "bara",
+  "bodyText": "massive sculpted build, huge shoulders and thick arms, hard carved abs, pale skin with a light dusting of grey-blond hair on the chest and forearms",
+  "mark": "eye: right eye clouded white",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "breastplate over bare skin, orcish",
+  "clothes": "a riveted pitch-black iron chest plate strapped over bare skin and ending above the navel, bare shoulders and abs showing, black iron bracers with short bleached-bone spikes, a wide rawhide-brown belt, a ragged knee-length skirt of layered rawhide-brown hide, heavy black boots with bone toggles",
+  "palette": [
+   [
+    "pitch iron",
+    "#2e3033"
+   ],
+   [
+    "rawhide",
+    "#94683f"
+   ],
+   [
+    "bleached bone",
+    "#d8d2bd"
+   ]
+  ],
+  "kit": "a single heavy war cleaver with a broad, chipped dark iron blade and a rawhide-wrapped grip",
+  "variant": "heavy war cleaver",
+  "work": "Intimidation: thrall master's enforcer, keeps new captives in line at the thrall quarters",
+  "heritage": "nordic",
+  "skin": "pale",
+  "dress": "orcish",
+  "bodyHair": "light"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-2",
+  "name": "Slavic cavalry-sabre fighter",
+  "archetypeFamily": "tsundere",
+  "twist": "A prickly young Slavic sabre fighter who blushes whenever someone thanks him for help.",
+  "personality": "prickly, proud, hardworking, secretly kind",
+  "expression": "an annoyed frown with a blush across the cheeks",
+  "face": "a Slavic face, a handsome young adult man with fair skin that flushes pink, messy auburn-red hair falling over the forehead, clean-shaven, bright green eyes under sharp angled brows, high wide cheekbones, a short straight nose and a firm chin",
+  "body": "hunk",
+  "bodyText": "athletic muscular build, broad shoulders, a firm full chest, a narrow waist and strong rider's thighs, fair skin with a pink flush",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "large",
+  "clothingFamily": "armored",
+  "clothingSubtype": "fitted brigandine",
+  "clothes": "a short fitted gunpowder-grey brigandine jacket with rows of brass studs, closed to the throat and ending at the waist, one polished steel pauldron on the left shoulder, dusty-rose sleeves, a narrow grey belt with nothing hanging from it, tight rose-grey wool breeches, knee-high dark grey riding boots with brass buckles",
+  "palette": [
+   [
+    "dusty rose",
+    "#cf7c8b"
+   ],
+   [
+    "gunpowder grey",
+    "#4d5058"
+   ],
+   [
+    "brass stud",
+    "#cfa94e"
+   ]
+  ],
+  "kit": "a curved cavalry sabre with a brass knuckle guard and a rose-coloured cord on the grip",
+  "variant": "curved cavalry sabre",
+  "work": "Smithing: forges and sharpens sword blades for the company at the forge",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "none",
+  "lowerGarment": "tight rose-grey wool breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-3",
+  "name": "Slavic greatcoat colonel",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A grey Slavic colonel who says little and ends every duel with a single stroke.",
+  "personality": "silent, disciplined, commanding, composed",
+  "expression": "a stern, level gaze, perfectly calm",
+  "face": "a Slavic face, a distinguished older man with pale, finely lined skin, thick steel-grey hair swept back from a high forehead, a heavy grey moustache over a clean-shaven chin, stern deep-set blue eyes, a high-bridged nose and lean, sharp cheeks",
+  "body": "mature",
+  "bodyText": "tall, upright older build, broad straight shoulders, a solid chest and firm trim waist, pale skin, strong veined hands",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "infantry officer's greatcoat",
+  "clothes": "a long black double-breasted greatcoat fitted at the waist and falling to the calves, deep red lining showing at the tall collar, turned-back cuffs and hem, ash-grey epaulettes, a small row of plain silver medals on the chest, a black sword belt, ash-grey trousers, black leather gloves, polished black knee boots",
+  "palette": [
+   [
+    "greatcoat black",
+    "#1f2024"
+   ],
+   [
+    "lining red",
+    "#b01f2a"
+   ],
+   [
+    "ash",
+    "#a2a3a7"
+   ]
+  ],
+  "kit": "a straight officer's sword with a slim steel blade, a plain silver guard and a black grip",
+  "variant": "straight officer's sword",
+  "work": "Leadership: drill trainer, teaches recruits formation and command on the drill ground",
+  "heritage": "slavic",
+  "skin": "pale",
+  "dress": "northern",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-4",
+  "name": "Nordic Viking-broadsword defender",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A fiery Nordic who charges with his broadsword whenever someone weaker needs defending.",
+  "personality": "fiery, brave, openhearted, impulsive",
+  "expression": "a fierce, confident grin, eyes blazing",
+  "face": "a Nordic face with ruddy, wind-warmed skin, bright copper hair in thick upswept spikes, a short copper beard along a strong jaw, vivid blue eyes under thick brows, a broad straight nose, high cheekbones and freckles over the nose",
+  "body": "bara",
+  "bodyText": "powerful sculpted build, a huge chest, thick shoulders and arms, deep-cut abs, ruddy skin with a light dusting of copper hair on the chest and a thin trail down the abs",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, torn sleeveless tunic",
+  "clothes": "a sleeveless blaze-orange wool tunic ripped open down the front and cropped ragged at the waist, bare chest and abs showing, sky-blue woven trim at the neck and armholes, sky-blue cloth wraps on the forearms, a wide oak-brown leather belt with nothing hanging from it, fitted oak-brown wool trousers, fur-topped brown leather boots",
+  "palette": [
+   [
+    "blaze orange",
+    "#ff6a1a"
+   ],
+   [
+    "oak brown",
+    "#5e3b22"
+   ],
+   [
+    "sky",
+    "#9ad0f0"
+   ]
+  ],
+  "kit": "a one-handed Viking broadsword with a wide fullered blade, a lobed bronze pommel and a sky-blue wrapped grip",
+  "variant": "Viking broadsword",
+  "work": "Athletics: chops and stacks firewood for the whole camp at the Work Yard",
+  "heritage": "nordic",
+  "skin": "ruddy fair",
+  "dress": "northern",
+  "bodyHair": "light",
+  "lowerGarment": "fitted oak-brown wool trousers"
+ }
+]

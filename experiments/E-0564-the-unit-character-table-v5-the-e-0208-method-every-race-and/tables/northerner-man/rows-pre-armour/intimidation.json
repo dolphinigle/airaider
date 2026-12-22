@@ -1,0 +1,332 @@
+[
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-1",
+  "name": "Nordic thrall master",
+  "archetypeFamily": "sadistic villain",
+  "twist": "A cruel, elegant Nordic thrall master who smiles gently while he breaks a captive's will.",
+  "personality": "cruel, elegant, patient, soft-spoken",
+  "expression": "a gentle smile under cold, pleased eyes",
+  "face": "a Nordic face, very pale clear skin, high sharp cheekbones, a long straight nose, a narrow jaw, thin pale brows, icy green eyes, long straight platinum hair falling past the shoulders, clean-shaven",
+  "body": "hunk",
+  "bodyText": "tall, defined hunk build, broad shoulders, firm chest, narrow waist, very pale bare arms",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "large",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "tight buckled hide coat",
+  "clothes": "a long-sleeved frost-white hide coat moulded skintight to the chest, arms and waist and ending at the hip bones, with a high closed neck and a slanted row of slim silver vine-shaped buckles from the left shoulder to the right hip, narrow venom-green piping along the seams, high-waisted tight venom-green wool trousers, close white knee boots",
+  "palette": [
+   [
+    "frost white",
+    "#f4f7f8"
+   ],
+   [
+    "venom green",
+    "#5fae3a"
+   ],
+   [
+    "silver vine",
+    "#aab4ba"
+   ]
+  ],
+  "kit": "a slim white riding crop and a pair of polished silver cuffs",
+  "variant": "riding crop",
+  "work": "Intimidation: thrall master, breaks in new captives and teaches them obedience in the thrall quarters",
+  "heritage": "nordic",
+  "skin": "very pale",
+  "dress": "elven",
+  "bodyHair": "none",
+  "lowerGarment": "high-waisted tight venom-green wool trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-2",
+  "name": "Slavic bearskin guard",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, gentle Slavic guard who only has to stand up for trouble to stop.",
+  "personality": "gentle, calm, patient, protective",
+  "expression": "a small, kind smile",
+  "face": "a Slavic face, ruddy skin, broad high cheekbones, a wide rounded nose, full cheeks, thick soft brows, kind blue eyes, short light brown hair, a full round light brown beard",
+  "body": "musclegut",
+  "bodyText": "enormous musclegut build, big muscles with a big round belly, massive shoulders and thighs, ruddy skin under thick light brown chest and belly hair",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with fur capelet and shorts",
+  "clothes": "a short chestnut bearskin capelet over the shoulders held by a chain clasp, bare chest and round belly, dusty-teal woven wristbands, a wide cream belt with nothing hanging from it, tight chestnut hide shorts, bare thighs, tall cream fur boots with teal lacing",
+  "palette": [
+   [
+    "chestnut",
+    "#7b4426"
+   ],
+   [
+    "warm cream",
+    "#f1e2c8"
+   ],
+   [
+    "dusty teal",
+    "#4f8a8b"
+   ]
+  ],
+  "kit": "a thick smooth wooden cudgel with a teal cord grip",
+  "variant": "wooden cudgel",
+  "work": "Intimidation: thrall guard, keeps order among the thralls at meals and roll call by his size alone",
+  "heritage": "slavic",
+  "skin": "ruddy",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "lowerGarment": "tight chestnut hide shorts"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-3",
+  "name": "Nordic debt collector",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold Nordic collector of debts who never asks names and never leaves empty-handed.",
+  "personality": "cold, silent, relentless, businesslike",
+  "expression": "a flat, empty stare",
+  "face": "a Nordic face, pale skin, a heavy square jaw, a strong broken-bridged nose, deep-set empty grey eyes under a low brow, ash-blond hair shaved at the sides and swept back on top, rough jaw stubble",
+  "body": "bara",
+  "bodyText": "massive bara build, thick neck, huge chest and shoulders, sculpted abs, pale skin with a light dusting of ash-blond chest hair",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long hide coat",
+  "clothes": "a heavy ankle-length bile-green hide coat closed to the throat with a row of big dull iron buckles, a stiff high collar with a sick-yellow lining, wide cuffs bound with short iron chain, iron-grey trousers, iron-capped boots",
+  "palette": [
+   [
+    "bile green",
+    "#6f8f2a"
+   ],
+   [
+    "sick yellow",
+    "#d9cf4a"
+   ],
+   [
+    "dull iron",
+    "#4c4f52"
+   ]
+  ],
+  "kit": "heavy iron knuckles and a long iron debt chain",
+  "variant": "iron knuckles, chain",
+  "work": "Intimidation: thrall master, brings in debtors sold into bondage and makes them work off what they owe",
+  "heritage": "nordic",
+  "skin": "pale",
+  "dress": "orcish",
+  "bodyHair": "light"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-4",
+  "name": "Slavic hussar pit trainer",
+  "archetypeFamily": "berserker",
+  "twist": "A mild-mannered Slavic pit trainer who turns into a storm once the fighting starts.",
+  "personality": "mild, polite, modest, furious in battle",
+  "expression": "a mild, slightly apologetic look",
+  "face": "a Slavic face, fair skin, wide flat cheekbones, a short straight nose, a strong cleft chin, calm pale blue eyes, a shaved head with one long dark blond warrior's scalp lock, a long drooping dark blond moustache, bare chin",
+  "body": "bara",
+  "bodyText": "powerful bara build, huge rounded shoulders and arms, deep chest, sculpted abs, thick thighs, fair skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted sleeveless hussar jacket",
+  "clothes": "an old waist-length hussar-red jacket with the sleeves cut off, buttoned tight over the chest with rows of worn white braid, big bare arms, white cloth wrapped around the forearms, a white sash, fitted horse-grey cavalry breeches, scuffed dark grey riding boots",
+  "palette": [
+   [
+    "hussar red",
+    "#b5202b"
+   ],
+   [
+    "braid white",
+    "#ede9df"
+   ],
+   [
+    "horse grey",
+    "#7f8287"
+   ]
+  ],
+  "kit": "a long training club padded with grey cloth and white cord",
+  "variant": "padded training club",
+  "work": "Intimidation: Training Pit trainer, teaches recruits to hold their nerve against a charging opponent",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-5",
+  "name": "Slavic prison warden",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A polite, smiling Slavic warden who always knows exactly what each prisoner is afraid of.",
+  "personality": "polite, observant, cunning, patient",
+  "expression": "a courteous, knowing smile",
+  "face": "a mature Slavic face, pale skin with fine lines at the eyes, high cheekbones, a slim hooked nose, hollow cheeks, narrow smiling hazel eyes, neatly combed salt-and-pepper hair with a side part, a thin dark moustache",
+  "body": "mature",
+  "bodyText": "trim, mature build, straight broad shoulders, a lean firm waist, pale skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "warden's coat",
+  "clothes": "a long straight ink-black warden's coat with two rows of brass buttons and a half cape over the shoulders, a pale lilac silk cravat with a small brass pin, black waistcoat, loose black trousers, black gloves, polished black shoes",
+  "palette": [
+   [
+    "ink black",
+    "#20202a"
+   ],
+   [
+    "cravat lilac",
+    "#d9c9f0"
+   ],
+   [
+    "key brass",
+    "#b5a642"
+   ]
+  ],
+  "kit": "a large ring of brass keys and a small notebook with a blank black cover",
+  "variant": "keys and notebook",
+  "work": "Intimidation: thrall master, questions new captives and decides how each one is best kept in line",
+  "heritage": "slavic",
+  "skin": "pale",
+  "dress": "western",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-6",
+  "name": "Slavic masked night watchman",
+  "archetypeFamily": "masked mystery",
+  "twist": "A silent masked Slavic who watches the cells at night and is never heard coming.",
+  "personality": "silent, watchful, calm, secretive",
+  "expression": "a steady, unreadable gaze above the mask",
+  "face": "a Slavic face, pale skin, high wide cheekbones, strong straight dark brows, slanted amber-green eyes with dark lashes, loose blue-black hair to the shoulders, clean-shaven, a smooth copper lacquered half-mask over the nose, mouth and chin",
+  "body": "bara",
+  "bodyText": "heavy bara build, wide shoulders, thick bare arms, a full muscular chest, sculpted abs, smooth pale skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutouts",
+  "clothes": "a sleeveless midnight-blue silk tunic to mid-thigh with long slanted slashes baring the chest and upper abs, a wide copper and smoke-lilac patterned sash, copper bands on the bare upper arms, loose midnight silk trousers gathered at the ankle, soft lilac cloth boots",
+  "palette": [
+   [
+    "midnight silk",
+    "#1b2048"
+   ],
+   [
+    "copper",
+    "#b8683a"
+   ],
+   [
+    "smoke lilac",
+    "#9a8fb0"
+   ]
+  ],
+  "kit": "a long dark braided whip with a copper handle, and the lacquered half-mask he wears",
+  "variant": "braided whip",
+  "work": "Intimidation: night warden, watches the thrall cells and stops escapes before they begin",
+  "heritage": "slavic",
+  "skin": "pale",
+  "dress": "catfolk",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-7",
+  "name": "Nordic lantern jailer",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A bored Nordic jailer who has heard every excuse and believes in none of them.",
+  "personality": "bored, dry, sceptical, steady",
+  "expression": "a tired, unimpressed look with one raised brow",
+  "face": "a Nordic face, fair skin, a broad blunt nose, heavy brows, drooping blue eyes with tired shadows under them, messy dirty-blond hair over the ears and forehead, a scruffy uneven dirty-blond beard",
+  "body": "bear",
+  "bodyText": "big, burly bear build, thick arms, a heavy chest and solid belly, fair skin under thick dirty-blond chest and belly hair",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted arming doublet",
+  "clothes": "a close quilted old-mustard arming doublet stretched over the chest and belly, tight sleeves tied on at the shoulders with brown leather laces, a wide worn leather belt, snug dark brown hose, brown boots with turned-down tops, a stone-grey neckcloth",
+  "palette": [
+   [
+    "old mustard",
+    "#b28a1e"
+   ],
+   [
+    "worn leather",
+    "#5f3e2b"
+   ],
+   [
+    "cold stone",
+    "#a3a8a6"
+   ]
+  ],
+  "kit": "a heavy iron lantern and a short iron bar",
+  "variant": "lantern, iron bar",
+  "work": "Intimidation: jailer, locks up the thralls each evening, counts them and hears out their complaints",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "standard"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-8",
+  "name": "Nordic pit master",
+  "archetypeFamily": "daddy",
+  "twist": "A fatherly Nordic pit master who scares new fighters straight and feeds them afterwards.",
+  "personality": "fatherly, stern, warm, loud",
+  "expression": "a broad, proud grin",
+  "face": "a Nordic face, ruddy freckled skin, a big straight nose, laugh lines, round cheeks, warm green eyes under bushy red brows, short red hair greying at the temples, a big full red beard with grey streaks",
+  "body": "musclegut",
+  "bodyText": "stout musclegut build, big muscles with a big round belly, thick hairy forearms, ruddy freckled skin under heavy greying red chest hair",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "trainer's tunic",
+  "clothes": "a roomy brick-red wool trainer's tunic to the thigh with an oatmeal collar and sleeves rolled above the elbows, a bright blue cloth armband on the upper arm, a plain brown belt resting under the belly, loose oatmeal trousers tucked into sturdy brown boots",
+  "palette": [
+   [
+    "brick",
+    "#a8492f"
+   ],
+   [
+    "armband blue",
+    "#3565b5"
+   ],
+   [
+    "oatmeal",
+    "#dccfb3"
+   ]
+  ],
+  "kit": "a broad wooden training sword and a brass hand bell",
+  "variant": "wooden training sword",
+  "work": "Intimidation: Training Pit master, toughens up new fighters with hard drills and a roaring voice",
+  "heritage": "nordic",
+  "skin": "ruddy",
+  "dress": "northern",
+  "bodyHair": "standard"
+ }
+]

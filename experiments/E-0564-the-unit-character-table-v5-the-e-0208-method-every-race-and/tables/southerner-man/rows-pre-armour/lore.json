@@ -1,0 +1,203 @@
+[
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-1",
+  "name": "Mediterranean sea-ballad chronicler",
+  "archetypeFamily": "hero otaku",
+  "twist": "An excited Mediterranean chronicler who collects sea-heroes' tales and proudly recites every last battle.",
+  "personality": "enthusiastic, warm, talkative, earnest, proud",
+  "expression": "wide bright grin, shining eyes",
+  "face": "a Mediterranean face, light olive skin, bouncy medium brown curls, shining hazel eyes, a straight strong nose, thick expressive brows, a wide easy smile",
+  "body": "hunk",
+  "bodyText": "broad, well-muscled hunk build, smooth light olive shoulder and arms, firm chest",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "toga drape",
+  "clothes": "knee-length marble-white linen tunic draped to bare one shoulder and half the chest, aegean-blue sash across the body, terracotta leather belt, laced terracotta sandals",
+  "palette": [
+   [
+    "aegean blue",
+    "#2469c4"
+   ],
+   [
+    "marble",
+    "#f1eee6"
+   ],
+   [
+    "terracotta",
+    "#cc6a42"
+   ]
+  ],
+  "kit": "a stack of sea-ballad scrolls tied with blue cord and a small wax tablet with stylus",
+  "variant": "sea-ballad scrolls",
+  "work": "Lore: scribe, copying the company's deeds and old sea tales into the records",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-2",
+  "name": "Desert tablet-archive keeper",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Desert keeper of ancient tablets who guards the archive door and forgets nothing written.",
+  "personality": "silent, steady, watchful, patient, unyielding",
+  "expression": "solemn, level gaze",
+  "face": "a Desert face, deep warm brown skin, black hair in a waist-length braid, a square black beard, solemn dark brown deep-set eyes, a high-bridged nose, a heavy firm brow",
+  "body": "bara",
+  "bodyText": "massive bara build, sculpted brown chest and thick arms, hard flat abs",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "fur mantle over long robe",
+  "clothes": "heavy peat-dark fur mantle over the shoulders, long clay-brown wrapped tunic to the ankles, frost-grey sash, carved bone toggles down the front",
+  "palette": [
+   [
+    "tablet clay",
+    "#b98464"
+   ],
+   [
+    "peat",
+    "#2e2723"
+   ],
+   [
+    "frost grey",
+    "#c3c8c6"
+   ]
+  ],
+  "kit": "an armful of inscribed clay tablets marked only with wedge strokes, and a small clay reading lamp",
+  "variant": "clay tablets",
+  "work": "Lore: curator of the tablet archive, sorting and keeping the old records",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-3",
+  "name": "Island coconut-wine barkeep",
+  "archetypeFamily": "nice guy",
+  "twist": "A good-natured Island barkeep who pours coconut wine and remembers every sailor's favourite story.",
+  "personality": "friendly, kind, attentive, easy-going",
+  "expression": "merry, open smile",
+  "face": "an Island Polynesian face, warm brown skin, short fluffy black hair, a neat black chinstrap beard, merry brown eyes, a broad soft nose, round full cheeks",
+  "body": "musclegut",
+  "bodyText": "big musclegut build, heavy brown arms and chest, a big round firm belly",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "belly window",
+  "clothes": "woven palm-green pandanus wrap-shirt tied loosely high on the chest, round brown belly showing, snug tan cotton trousers, plain belt with nothing hanging from it",
+  "palette": [
+   [
+    "palm green",
+    "#2fa35b"
+   ],
+   [
+    "coconut milk",
+    "#fbf3e0"
+   ],
+   [
+    "guava",
+    "#f26d7d"
+   ]
+  ],
+  "kit": "a carved gourd of coconut wine and a set of carved wooden cups",
+  "variant": "wine gourd",
+  "work": "Lore: barkeep, pouring and swapping tales at the company tavern",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern",
+  "lowerGarment": "snug tan cotton trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-4",
+  "name": "Indian treaty scribe",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A courteous Indian treaty scribe who drafts careful agreements so both sides believe they won.",
+  "personality": "courteous, clever, patient, persuasive, discreet",
+  "expression": "soft knowing smile",
+  "face": "an Indian face, fair warm skin, black hair under a flat pale cloth turban, a slim moustache, soft smiling brown almond eyes, a fine straight nose, high cheekbones, gold hoop earrings",
+  "body": "hunk",
+  "bodyText": "tall, fit hunk build, broad shoulders, fair warm-toned skin on the hands and throat",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "scribe's coat",
+  "clothes": "long brick-rose buttoned scribe's coat to the knee, high ink-blue collar and cuffs, loose mint-pale trousers, flat pale mint cloth turban",
+  "palette": [
+   [
+    "brick rose",
+    "#b5566a"
+   ],
+   [
+    "ink blue",
+    "#1f3f7a"
+   ],
+   [
+    "mint paper",
+    "#cfead8"
+   ]
+  ],
+  "kit": "a case of reed pens and two treaty scrolls sealed with plain wax",
+  "variant": "reed pens",
+  "work": "Lore: scribe, drafting the company's contracts and terms",
+  "heritage": "indian",
+  "skin": "fair",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-5",
+  "name": "Tribal last-of-the-band song keeper",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A sombre Tribal warrior, last of his war band, who teaches the old songs so they survive.",
+  "personality": "sombre, quiet, devoted, gentle, grave",
+  "expression": "distant, heavy-eyed",
+  "face": "a Tribal face, deep brown skin, short thick black locs with one white streak, distant brown hooded eyes, a broad nose, strong high cheekbones, a firm unsmiling mouth",
+  "body": "hunk",
+  "bodyText": "rugged hunk build, broad bare brown chest and shoulders, hard muscled arms",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a kilt",
+  "clothes": "bare chest, collar of trophy teeth on war-teal cord, heavy iron-link belt, rough ember-rust hide kilt to the knee, ghost-sage cloth wraps at the shins",
+  "palette": [
+   [
+    "war teal",
+    "#2f6f73"
+   ],
+   [
+    "ember rust",
+    "#b5562a"
+   ],
+   [
+    "ghost sage",
+    "#b9c7a0"
+   ]
+  ],
+  "kit": "a tall carved story staff covered in pictures of the old war band",
+  "variant": "carved story staff",
+  "work": "Lore: curator of the war band's relics and teacher of its old songs",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "orcish"
+ }
+]

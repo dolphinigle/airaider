@@ -1,0 +1,152 @@
+[
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-1",
+  "name": "Dragonkin giant-spoon jester",
+  "archetypeFamily": "joker",
+  "twist": "A round, grinning dragonkin who fights with a giant wooden spoon and a joke for every blow.",
+  "personality": "playful, cheeky, warm-hearted, fearless",
+  "expression": "a wide, toothy, mischievous grin",
+  "face": "a broad dragon face with glossy lime-green scales and a cream muzzle and throat, a short rounded snout, full cheeks, mismatched dark green horns, the left curving up and the right curving down, small fan-shaped ear frills, no head hair: smooth scales over his crown, bright mischievous orange eyes under raised brow ridges",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick arms and strong heavy thighs, glossy lime scales, a smooth cream scaled chest and belly, a thick lime tail",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with harlequin shorts",
+  "clothes": "a wide pleated neck ruff patterned in blue and yellow over a bare scaled chest and bare round belly, snug yellow-and-red diamond-patterned harlequin shorts ending high on the thigh, a plain red belt with nothing hanging from it, blue cloth wrist cuffs, soft blue ankle boots with curled toes, bare thighs",
+  "palette": [
+   [
+    "harlequin yellow",
+    "#ffcf1f"
+   ],
+   [
+    "harlequin red",
+    "#e1322f"
+   ],
+   [
+    "joke blue",
+    "#3b6fe0"
+   ]
+  ],
+  "kit": "a giant carved wooden spoon, nearly shoulder-high, with a deep heavy bowl and a red cloth-wrapped grip",
+  "variant": "giant wooden spoon",
+  "work": "artistry: performs comic songs and juggling tricks for the tavern crowd",
+  "lowerGarment": "snug yellow-and-red diamond-patterned harlequin shorts"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-2",
+  "name": "Dragonkin tavern-sign bruiser",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sour dragonkin who fights with a tavern sign on a pole and never drinks with heroes.",
+  "personality": "sour, blunt, proud, secretly fair",
+  "expression": "an unimpressed scowl with one brow ridge raised",
+  "face": "a square, rugged dragon face with matt brass scales and a dark brown muzzle underside and throat, a blunt heavy snout, a strong jaw edged with short spines, crooked short dark brown horns that bend at different angles, no head hair: flat overlapping scales over his crown, heavy-browed amber eyes",
+  "body": "bara",
+  "bodyText": "massive bara build with a huge chest, sculpted abs, thick neck and powerful arms, matt brass scales, a brown scaled chest and belly, a heavy blunt-tipped tail",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the arms",
+  "clothes": "a close bottle-brown hide vest buttoned up the front and moulded to his chest, over a tight brick-pink wool shirt with long sleeves straining over his arms, fitted mustard hose, a broad dark brown belt with an iron buckle, heavy brown knee boots; covered from neck to toe, the build showing through",
+  "palette": [
+   [
+    "bottle brown",
+    "#5d3b1e"
+   ],
+   [
+    "brick pink",
+    "#d97a62"
+   ],
+   [
+    "hose mustard",
+    "#c2a02f"
+   ]
+  ],
+  "kit": "a heavy oak tavern signboard in an iron frame, fixed to a thick shoulder-high pole, painted with a plain picture of a foaming tankard and no writing",
+  "variant": "tavern signboard",
+  "work": "alchemy: distils strong spirits into cleaning tonics and wound wash at the alchemist's workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-3",
+  "name": "Dragonkin iron-parasol gentleman",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A gracious, smiling dragonkin who fights with an iron parasol and never appears to hurry.",
+  "personality": "gracious, patient, calculating, unhurried",
+  "expression": "a serene smile with softly closed eyes",
+  "face": "a refined adult dragon face with glossy pale pink scales and a white muzzle underside and throat, a long slender snout, high smooth cheek ridges, delicate ivory horns curling back in a single loop, long plum hair pinned up in a loose knot with a silver pin, a few strands falling beside his jaw, smiling closed eyes with dark plum lash lines",
+  "body": "hunk",
+  "bodyText": "tall, well-cut hunk build with broad shoulders, a firm chest and a trim waist, glossy pale pink scales, a smooth white scaled chest and belly, a long tapering tail",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "layered silk robe",
+  "clothes": "a long loose silk robe in peony pink with broad silk-grey panels and collar, crossed high over the chest and falling to the ankles, wide sleeves bound close at the forearms with grey cord, a dark plum-black under-robe showing at the neck and hem, a flat grey silk sash, dark cloth shoes; only his head, hands and tail show",
+  "palette": [
+   [
+    "peony",
+    "#d9688f"
+   ],
+   [
+    "silk grey",
+    "#a7a9b5"
+   ],
+   [
+    "under-robe plum-black",
+    "#2d2438"
+   ]
+  ],
+  "kit": "a war parasol with sharpened iron ribs, a heavy steel shaft and a plain peony-pink canopy",
+  "variant": "iron war parasol",
+  "work": "negotiation: brokers silk and spice contracts for the company at the trading house"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-4",
+  "name": "Dragonkin chained-weight challenger",
+  "archetypeFamily": "rival",
+  "twist": "A competitive dragonkin who fights with a chained training weight and must outlift every man present.",
+  "personality": "competitive, proud, driven, honest",
+  "expression": "a challenging smirk with a hard, direct stare",
+  "face": "a sharp, handsome dragon face with glossy royal-blue scales and a silver muzzle underside and throat, a straight angular snout, a strong chin, long straight dark steel horns angled aggressively back, a low row of short spines down the middle of his crown, no head hair, narrow challenging red eyes",
+  "body": "hunk",
+  "bodyText": "athletic, hard-trained hunk build with round shoulders, thick forearms and defined abs, glossy royal-blue scales, a silver scaled chest and belly, a muscular tail ridged with short spines",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutouts",
+  "clothes": "a sleeveless cobalt-blue linen shirt ripped open down both sides from armpit to waist, its short hem tucked in, baring his flanks and the edges of his scaled chest, tight breech-grey wool breeches, a plain red belt with nothing hanging from it, red cloth wraps around both wrists, low grey leather boots",
+  "palette": [
+   [
+    "training cobalt",
+    "#1f55d6"
+   ],
+   [
+    "breech grey",
+    "#b0b4b8"
+   ],
+   [
+    "rival red",
+    "#b8262b"
+   ]
+  ],
+  "kit": "a heavy round iron lifting weight with a thick ring handle, fixed to a long iron chain with a red-wrapped grip",
+  "variant": "chained lifting weight",
+  "work": "athletics: splits and stacks the heaviest logs at the Work Yard",
+  "lowerGarment": "tight breech-grey wool breeches"
+ }
+]

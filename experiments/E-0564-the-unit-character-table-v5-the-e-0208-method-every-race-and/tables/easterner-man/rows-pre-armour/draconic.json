@@ -1,0 +1,163 @@
+[
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-1",
+  "name": "Korean dragon-spirit house guard",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A devoted Korean house guard whose ancestral dragon spirit stands watch over his lord with him.",
+  "personality": "devoted, steady, protective, solemn",
+  "expression": "a steady, watchful calm with a faint proud set to the mouth",
+  "face": "a Korean face with fair skin, a long face with wide flat cheekbones, a straight high-bridged nose, a firm cleft chin and a wide, level mouth; steady single-lidded dark brown eyes under straight black brows; long glossy black hair drawn up into a high knot bound with a dragon-red cord, the tail of it falling to his shoulder blades; clean-shaven",
+  "body": "bara",
+  "bodyText": "massive fair-skinned chest and shoulders, sculpted abs, thick arms and heavy, powerful thighs; dragon-scale tattoo markings in black and violet running from his right shoulder to his wrist",
+  "mark": "tattoo: dragon-scale markings from shoulder to wrist on his right arm",
+  "heightCm": 183,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "scale shoulder mantle with a loincloth",
+  "clothes": "a short black-lacquered shoulder mantle of overlapping dragon-scale plates over both shoulders, lined in dragon red and ending just above his bare chest, fastened at the collarbone with a round gold clasp; broad gold arm bands on both upper arms; imperial-gold silk wraps at the wrists; a fitted dragon-red wrapped loincloth with no front flap, held by a plain jet-black cord belt with nothing hanging from it; black-lacquered scale shin guards over bare legs and plain black cloth shoes",
+  "palette": [
+   [
+    "jet black",
+    "#1a1a1e"
+   ],
+   [
+    "dragon red",
+    "#c8322e"
+   ],
+   [
+    "imperial gold",
+    "#d9a62a"
+   ]
+  ],
+  "kit": "a tiger-sized ancestral dragon spirit of pale golden mist, long and serpentine, with a flowing dragon-red mane and calm golden eyes",
+  "variant": "ancestral guardian dragon spirit",
+  "work": "Leadership: steward who keeps the camp's guard rota and household duties",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "dragonkin",
+  "lowerGarment": "a fitted dragon-red wrapped loincloth with no front flap"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-2",
+  "name": "Chinese golden-dragon commander",
+  "archetypeFamily": "born leader",
+  "twist": "A fearless Chinese commander whose golden dragon spirit rises whenever his soldiers start to falter.",
+  "personality": "fearless, steady, commanding, generous",
+  "expression": "a bold, level gaze with a confident half-smile",
+  "face": "a Chinese face with light tan skin, a long high-bridged nose, straight heavy brows, strong cheekbones and bold amber-brown almond eyes; black hair drawn up smoothly into a knot held by a low gold cuff; a short, neatly trimmed black beard along a firm jaw",
+  "body": "bara",
+  "bodyText": "tall, broad and heavily muscled, light tan skin, wide shoulders, a deep chest, sculpted abs and a thick neck",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "mountain-scale armour",
+  "clothes": "polished dragon-gold mountain-scale armour with a shaped chest, broad layered shoulder guards and a knee-length split scale skirt, worn over a sea-indigo under-robe with bound sleeves, a wide jade belt with a carved lion-faced clasp, gold forearm guards, indigo trousers and black boots",
+  "palette": [
+   [
+    "dragon gold",
+    "#eab52a"
+   ],
+   [
+    "sea indigo",
+    "#24337e"
+   ],
+   [
+    "jade",
+    "#3fae8a"
+   ]
+  ],
+  "kit": "a tiger-sized golden cloud-dragon spirit with a flowing pale mane, and a jade command seal at his belt",
+  "variant": "golden cloud-dragon",
+  "work": "Leadership: trains recruits in marching and formation as the camp's drill trainer",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-3",
+  "name": "Korean dragon-egg keeper",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A hopeful Korean egg keeper who bonded with a tiny water dragon and studies its moods.",
+  "personality": "hopeful, attentive, patient, sincere",
+  "expression": "bright, attentive eyes and an eager smile",
+  "face": "a Korean young adult man's face with fair skin, a smooth defined jaw, a straight slim nose, soft straight brows, full lips and eager blue-brown eyes with smooth single lids; short dark blue-black hair with a loose fringe over the forehead; clean-shaven",
+  "body": "hunk",
+  "bodyText": "fit, well-muscled adult build with fair skin, a firm full chest, defined abs, strong arms and a trim waist",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted tunic and tight trousers",
+  "clothes": "a snug hatchling-blue hip-length tunic stitched all over in a raised scale pattern, stretched over the chest and arms and closed down one side with bronze clasps, a short stand collar, a narrow bronze-buckled belt, fitted soft-plum trousers, bronze-scaled wrist guards and soft plum ankle boots",
+  "palette": [
+   [
+    "hatchling blue",
+    "#57a8d6"
+   ],
+   [
+    "clasp bronze",
+    "#a9803e"
+   ],
+   [
+    "soft plum",
+    "#8f5a80"
+   ]
+  ],
+  "kit": "a playful cat-sized water dragon with clear blue scales and small fins, and a padded egg satchel",
+  "variant": "water dragon hatchling",
+  "work": "Animal Handling: warms eggs, feeds hatchlings and cleans the nests at the zoo",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-4",
+  "name": "Chinese river-dragon keeper",
+  "archetypeFamily": "gentle giant",
+  "twist": "A gentle Chinese river keeper whose old dragon spirit sleeps around his shoulders like a scarf.",
+  "personality": "gentle, unhurried, patient, protective",
+  "expression": "drowsy eyes and a soft, peaceful smile",
+  "face": "a Chinese face with light tan skin, a wide calm brow, a broad soft nose, rounded cheekbones, a heavy jaw and drowsy, heavy-lidded brown eyes; long straight dark grey-green hair, loosely tied at the nape with strands falling forward; a thin, soft dark beard on the chin",
+  "body": "bara",
+  "bodyText": "towering, heavily muscled build with light tan skin, very broad shoulders, thick bare arms, strong ribs and flanks and sculpted abs",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sleeveless, side cutouts",
+  "clothes": "a loose sleeveless old-river-green fisherman's tunic with a wave-navy wave pattern, cut away at both sides from armpit to waist to bare the ribs and flanks, bare arms, a lotus-pink cloth belt, wide wave-navy trousers rolled to the knee, bare calves and straw sandals",
+  "palette": [
+   [
+    "old river green",
+    "#7fa894"
+   ],
+   [
+    "wave navy",
+    "#2a4468"
+   ],
+   [
+    "lotus",
+    "#f0a8c4"
+   ]
+  ],
+  "kit": "a slender, sleepy old river-dragon spirit with faded green scales and long pale whiskers, the length of a scarf",
+  "variant": "sleepy river dragon",
+  "work": "Nature: waters the rice fields and tends the lotus ponds at the farm",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern"
+ }
+]

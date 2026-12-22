@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-1",
+  "name": "European ballroom-star thrall",
+  "archetypeFamily": "idol / diva",
+  "twist": "A famous European ballroom dancer who leads every Salon waltz as proudly as a royal premiere.",
+  "personality": "proud, theatrical, gracious, hungry for applause",
+  "expression": "a grand, radiant smile with her chin lifted",
+  "face": "a European face, fair skin with brightly rouged cheeks, high rounded cheekbones, a straight fine nose, full rose-painted lips and a long graceful neck; golden hair swept up into one sleek high roll; brilliant blue eyes under long dark lashes",
+  "body": "voluptuous",
+  "bodyText": "tall and full-figured, a very full bust, wide hips, a drawn-in waist and strong dancer's thighs, smooth fair skin",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "dancer's leotard with stockings and a back skirt",
+  "clothes": "a faded lilac satin dancer's leotard with a structured front, a wide scooped neckline and short puffed sleeves with one seam mended, a dark plum velvet waistband, a tiered ruffled skirt of lilac and plum gauze worn only behind and falling to the calf with a frayed hem, opaque dark plum stockings, tarnished silver thread along the seams and scuffed silver dancing shoes",
+  "palette": [
+   [
+    "faded lilac",
+    "#a58bb3"
+   ],
+   [
+    "dull silver",
+    "#b9bcc0"
+   ],
+   [
+    "dark plum",
+    "#573f58"
+   ]
+  ],
+  "kit": "a feathered hand fan of dark plum plumes on worn silver-painted sticks",
+  "variant": "feathered hand fan",
+  "work": "Roguery: the Salon's courtier, leading the guests in the waltz",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Dramatic",
+  "before": "A famous ballroom dancer who performed for royal courts",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "She wears a dark iron cuff on each wrist, the two joined by a fine iron chain, and a plain iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a feathered hand fan",
+  "keepsake": "a tarnished silver dancing-shoe buckle pinned at her waist"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-2",
+  "name": "Roman society-beauty thrall",
+  "archetypeFamily": "gyaru",
+  "twist": "A stylish Roman society beauty who shares fashion gossip and makes every Salon guest feel welcome.",
+  "personality": "chatty, fashionable, warm, cheerful, a little vain",
+  "expression": "a bright, glossy, open-mouthed smile",
+  "face": "a Roman face, glowing fair skin, a softly arched high-bridged nose, full glossy coral lips and neat curved brows; honey-streaked brown curls piled high with loose tendrils at the temples and nape; sparkling hazel eyes with a touch of gold paint on the lids; turquoise drop earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips and shapely calves, glowing fair skin",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "draped dress with side cutouts",
+  "clothes": "a faded tangerine party drape held at the bare shoulders by strings of turquoise beads, with an oval cutout at each side of the waist, a worn gold cord belt and a softly gathered knee-high hem with mended edges, over flat gold-strapped sandals",
+  "palette": [
+   [
+    "faded tangerine",
+    "#d38a5b"
+   ],
+   [
+    "turquoise",
+    "#4a9b98"
+   ],
+   [
+    "worn gold",
+    "#c3a057"
+   ]
+  ],
+  "kit": "a small round brass tray set with cups of sweet wine",
+  "variant": "sweet-wine tray",
+  "work": "Roguery: the Salon's courtier, welcoming guests with wine and gossip",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Cheerful survivor",
+  "before": "A society beauty who set the fashion at villa parties",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "She wears a single braided cord tied round one ankle.",
+  "jobPiece": "a tray of sweet wines",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-3",
+  "name": "European false-widow thrall",
+  "archetypeFamily": "femme fatale",
+  "twist": "An enticing European false widow who comforts wealthy Salon guests and always lets them feel needed.",
+  "personality": "seductive, soft-spoken, patient, calculating",
+  "expression": "a slow half-smile under lowered lids",
+  "face": "a European face, white-pale skin, hollowed high cheekbones, a narrow straight nose, a small pointed chin and deep wine-dark lips; raven hair in glossy finger waves cut to the cheekbone; low-lidded green eyes with heavy dark lashes",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, fine collarbones and light muscle, white-pale skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a ragged black-dyed crepe dress faded to rust at the folds, wound tight round the waist with strips of ash-mauve cloth, a neckline of torn bone-coloured lace, narrow sleeves frayed at the elbow and an uneven skirt falling from knee to ankle",
+  "palette": [
+   [
+    "rusty black",
+    "#403a3d"
+   ],
+   [
+    "ash mauve",
+    "#8d7b86"
+   ],
+   [
+    "bone lace",
+    "#d5c9b3"
+   ]
+  ],
+  "kit": "a cut-glass wine decanter with a round stopper, half full of dark red wine",
+  "variant": "glass wine decanter",
+  "work": "Roguery: the Salon's courtier, pouring wine and consoling wealthy guests",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Charmer",
+  "before": "A swindler who posed as a rich widow",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "She wears a dark hinged iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a wine decanter",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-4",
+  "name": "Roman garland-dancer thrall",
+  "archetypeFamily": "airhead",
+  "twist": "A sweet, dreamy Roman garland dancer who came gladly and says yes to every Salon waltz.",
+  "personality": "sweet, dreamy, trusting, agreeable",
+  "expression": "a soft, dreamy smile with parted lips",
+  "face": "a Roman face, creamy fair skin with peach-flushed cheeks, a softly rounded jaw, a straight classical nose and a full lower lip; long light-chestnut hair in loose curls tied here and there with small dried flowers; big hazel eyes with a faraway look",
+  "body": "voluptuous",
+  "bodyText": "a soft, full grown figure, a very full bust, a bare smooth midriff, wide hips and soft strong thighs, creamy fair skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a washed-rose cloth bandeau knotted at the front with frayed ends, and a loose short skirt of undyed ragged gauze tied with a leaf-green cloth strip over opaque rose shorts, midriff and legs bare, feet bare",
+  "palette": [
+   [
+    "washed rose",
+    "#c89492"
+   ],
+   [
+    "undyed gauze",
+    "#dfd3bd"
+   ],
+   [
+    "leaf green",
+    "#81906a"
+   ]
+  ],
+  "kit": "a long flower garland of pink blossoms and green leaves",
+  "variant": "flower garland",
+  "work": "Roguery: the Salon's courtier, dancing with the guests and crowning them with flowers",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Willing",
+  "before": "A garland dancer at spring festivals",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a flower garland",
+  "keepsake": "a dried garland bracelet, its petals still faintly pink"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-5",
+  "name": "European false-officer thrall",
+  "archetypeFamily": "trickster",
+  "twist": "A charming European impostor who once played officers and now plays every card game at the Salon.",
+  "personality": "charming, quick-witted, daring, sly, watchful",
+  "expression": "a crooked smile with one brow raised",
+  "face": "a European face, fair skin, mischievous high-arched brows, a slim slightly upturned nose, a wide mobile mouth and a firm, clean jaw; cinnamon hair drawn back into a jaunty low queue with a worn blue ribbon, one lock loose at the temple; bright grey eyes",
+  "body": "curvy",
+  "bodyText": "a trim hourglass figure, a full bust, a clear waist, round hips and firm legs, fair skin",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "military",
+  "clothingSubtype": "cavalry, half-open hussar jacket",
+  "clothes": "a faded yellow hussar jacket with mismatched tarnished-silver cords and one missing cuff button, half-buttoned over an open-necked ruffled white shirt, tight worn-blue riding breeches patched at one knee and scuffed black knee boots",
+  "palette": [
+   [
+    "faded yellow",
+    "#d0b25f"
+   ],
+   [
+    "worn blue",
+    "#49658a"
+   ],
+   [
+    "tarnished silver",
+    "#a9a9a4"
+   ]
+  ],
+  "kit": "a well-thumbed pack of cards painted with small pictures of suns, birds and crowns",
+  "variant": "picture-card pack",
+  "work": "Roguery: the Salon's courtier, hosting the card table and charming the players",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Schemer",
+  "before": "An impostor who lived well in borrowed officers' uniforms",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "She wears a rough iron cuff on each wrist, the two joined by a short iron chain, and a thin collar of plain rawhide.",
+  "jobPiece": "a pack of picture cards",
+  "keepsake": ""
+ }
+]

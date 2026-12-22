@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-1",
+  "name": "Wolfkin royal treasures curator",
+  "archetypeFamily": "onee-san",
+  "twist": "A charming wolfkin curator who shows visitors the old queens' treasures and tells their love stories.",
+  "personality": "warm, teasing, worldly, romantic",
+  "expression": "a warm, knowing smile with softly lowered eyes",
+  "face": "light tan skin, a mature oval face with high soft cheekbones, full lips and a beauty spot under one eye; warm violet eyes with long lashes; rolling honey-auburn waves falling past the shoulders from a deep side parting; tall auburn wolf ears with cream inner fur, small bronze drop earrings",
+  "body": "voluptuous",
+  "bodyText": "tall grown woman with a very full bust, wide hips and soft strong thighs, smooth light tan skin, a thick auburn wolf tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "gown with a keyhole front and bare back",
+  "clothes": "floor-length amethyst velvet gown with a structured bodice, a keyhole opening below an antique bronze collar, a fully bare back, long soft pale mint sleeves gathered at the wrist, a bronze filigree belt and a full sweeping skirt",
+  "palette": [
+   [
+    "amethyst",
+    "#7d55a5"
+   ],
+   [
+    "antique bronze",
+    "#96693c"
+   ],
+   [
+    "pale mint",
+    "#cde6cd"
+   ]
+  ],
+  "kit": "a velvet-lined display tray holding an old queen's necklace and rings, and a bronze-handled magnifying lens",
+  "variant": "treasure display tray",
+  "work": "Lore: curator who shows and explains the royal treasures in the museum"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-2",
+  "name": "Wolfkin sharp-tongued tavern barkeep",
+  "archetypeFamily": "tsundere",
+  "twist": "A sharp-tongued wolfkin barkeep who scolds her regulars and remembers each one's favourite old story.",
+  "personality": "sharp-tongued, proud, attentive, secretly fond",
+  "expression": "a cross little frown with a blush across her cheeks",
+  "face": "rosy fair skin, a heart-shaped adult face with a pointed chin, arched brows and a small upturned nose; bright emerald eyes; bright orange hair in short, flicked-out twin tails with a choppy fringe; fox-brown wolf ears with dark tips, a small fang at the lip",
+  "body": "curvy",
+  "bodyText": "grown woman with an hourglass figure, a full bust, a clear waist and round hips, firm forearms from carrying tankards, rosy fair skin, a bushy fox-brown wolf tail",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced sheath dress",
+  "clothes": "close-fitting tavern teal wool sheath dress to the knee, laced down the front with malt brown cord, square neckline, short fitted sleeves, a pumpkin half apron tied at the waist, dark brown stockings and malt brown buckled ankle boots",
+  "palette": [
+   [
+    "tavern teal",
+    "#198278"
+   ],
+   [
+    "pumpkin",
+    "#eb7d2d"
+   ],
+   [
+    "malt brown",
+    "#5f3728"
+   ]
+  ],
+  "kit": "a cluster of foaming wooden tankards and a striped bar towel",
+  "variant": "tankards and towel",
+  "work": "Lore: barkeep who serves the tavern and tells its old stories"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-3",
+  "name": "Wolfkin noble-house genealogist",
+  "archetypeFamily": "schemer",
+  "twist": "A quiet, smiling wolfkin genealogist who knows every noble family's secrets and when to mention them.",
+  "personality": "quiet, shrewd, patient, courteous, calculating",
+  "expression": "a thin closed-lip smile and narrowed, measuring eyes",
+  "face": "pale skin, a long elegant adult face with a straight narrow nose, fine brows and wine-tinted lips; narrow jade-green eyes; smooth black hair swept into a low twisted knot with carved jade pins, two long sleek strands framing the face; slim upright black wolf ears",
+  "body": "slender",
+  "bodyText": "tall and willowy grown woman with long legs, a narrow waist and light muscle, a long pale back and slim neck, a sleek black wolf tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "robe-gown with a bare back and side slits",
+  "clothes": "long dark jade silk robe-gown, crossed closed at the front and plunging open down the whole back, narrow wrist-length sleeves edged in pale gold, a broad wine sash, a straight skirt split at both sides to mid-thigh, wine silk slippers",
+  "palette": [
+   [
+    "dark jade",
+    "#1c5d52"
+   ],
+   [
+    "pale gold",
+    "#e2cd8f"
+   ],
+   [
+    "wine",
+    "#5f1a2f"
+   ]
+  ],
+  "kit": "a long family-tree scroll painted with branches and tiny portraits, and a black-feathered quill",
+  "variant": "family-tree scroll",
+  "work": "Lore: scribe who records noble family lines in the archive"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-4",
+  "name": "Wolfkin night-chart stargazer",
+  "archetypeFamily": "dandere",
+  "twist": "A shy wolfkin stargazer who keeps the night charts and speaks softly about distant constellations.",
+  "personality": "shy, gentle, dreamy, attentive",
+  "expression": "a small bashful smile with a soft blush",
+  "face": "deep brown skin, a soft round-cheeked adult face with a broad gentle nose and full lips; large midnight-blue eyes under thick lashes; soft dark curls to the shoulders, a few falling over the brow; fluffy dark brown wolf ears tilted slightly outward, tiny brass star earrings",
+  "body": "curvy",
+  "bodyText": "grown woman with a soft hourglass figure, a full bust, a clear waist and round hips, smooth deep brown skin, a fluffy dark brown wolf tail",
+  "mark": "",
+  "heightCm": 159,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "archivist's smock",
+  "clothes": "loose ankle-length twilight blue archive smock dotted with small pale yellow embroidered stars, a wide white collar tied with a pale yellow ribbon, full sleeves gathered into white knitted wrist warmers, a soft cloth belt with a pen pouch, dark felt shoes",
+  "palette": [
+   [
+    "twilight blue",
+    "#39477e"
+   ],
+   [
+    "white",
+    "#f6f6f2"
+   ],
+   [
+    "pale yellow",
+    "#f5e79e"
+   ]
+  ],
+  "kit": "a small brass star globe set with pinprick constellations, and a slim ink pen",
+  "variant": "brass star globe",
+  "work": "Lore: scribe who draws and keeps the star charts in the archive"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-5",
+  "name": "Wolfkin chronicle bookbinder",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A diligent wolfkin bookbinder who restores worn-out chronicles page by page and never skips a stitch.",
+  "personality": "diligent, careful, sincere, persistent",
+  "expression": "a bright, focused look with a small satisfied smile",
+  "face": "fair skin, a neat angular adult face with a defined jaw, straight brows and a slim nose; clear amber eyes; straight light-brown hair to the shoulder blades in a tidy half tail, the fringe brushed to one side; light brown wolf ears with pale inner fur",
+  "body": "slender",
+  "bodyText": "slim grown woman with long legs, a narrow waist and lightly toned arms, deft long-fingered hands, fair skin, a neatly brushed light brown wolf tail",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "bookbinder's fitted jacket and skirt",
+  "clothes": "waist-length salmon bindery jacket cut close to the body, a double row of page yellow buttons, a small stand collar and tight buttoned cuffs, a straight binding green skirt to mid-calf, a narrow tool belt with thread spools, brown laced boots",
+  "palette": [
+   [
+    "salmon",
+    "#e68c78"
+   ],
+   [
+    "binding green",
+    "#3c695f"
+   ],
+   [
+    "page yellow",
+    "#f5d782"
+   ]
+  ],
+  "kit": "a small wooden binding press clamped on a worn leather-bound chronicle, a glue brush, and a bone needle with waxed thread",
+  "variant": "hand binding press",
+  "work": "Lore: bookbinder who restores old chronicles for the archive"
+ }
+]

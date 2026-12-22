@@ -1,0 +1,188 @@
+[
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-1",
+  "name": "Catkin lion auctioneer",
+  "archetypeFamily": "showman",
+  "twist": "A booming catkin auctioneer with a golden smile who makes every sale feel like a festival.",
+  "personality": "loud, generous, confident, charming",
+  "expression": "a wide, laughing grin that shows his gold fang",
+  "face": "a handsome adult lion's face with rich gold fur, a cream muzzle and chin, a broad nose and a strong square jaw; a huge russet mane-like head of hair growing out of his crown fur, combed back in thick glossy waves, round ears clear of it; laughing amber eyes under heavy brows; a gleaming gold upper fang",
+  "body": "bara",
+  "bodyText": "massive bara furry build, rich gold fur, cream furry chest with huge pecs and sculpted abs, thick arms, a tufted russet tail",
+  "mark": "fang or ear: a gleaming gold upper fang",
+  "heightCm": 190,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, brocade coat",
+  "clothes": "knee-length crimson brocade coat with bright gold embroidery and wide turned-back cuffs, worn fully open over his bare chest and abs, heavy gold chains around his neck, fitted white wool trousers, a plain gold-buckled belt with nothing hanging from it, polished crimson boots",
+  "palette": [
+   [
+    "crimson",
+    "#b5122e"
+   ],
+   [
+    "bright gold",
+    "#f5c542"
+   ],
+   [
+    "white",
+    "#fbf8f2"
+   ]
+  ],
+  "kit": "a polished wooden auction gavel with gold bands and a small brass hand bell",
+  "variant": "auction gavel",
+  "work": "Negotiation: auctioneer at the trading house, selling the company's goods to the highest bidder",
+  "lowerGarment": "fitted white wool trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-2",
+  "name": "Catkin lynx wool merchant",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, soft-spoken catkin wool merchant who never haggles hard and always remembers names.",
+  "personality": "gentle, patient, honest, attentive",
+  "expression": "a small, warm smile with soft eyes",
+  "face": "a broad, kind adult lynx's face with russet-grey fur, a pale cream muzzle and long full cheek ruffs; tall ears with long black tufts; shaggy brown hair falling between the ears and over his brow; mild green eyes, a wide pink-brown nose",
+  "body": "bear",
+  "bodyText": "huge, heavy bear furry build, thick russet-grey fur, pale cream furry chest and belly, very broad round shoulders, big soft-padded hands, a short black-tipped tail",
+  "mark": "",
+  "heightCm": 195,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "knitted shirt and waistcoat straining over the chest and belly",
+  "clothes": "snug oat-coloured cable-knit wool shirt stretched over his big chest and arms, sleeves pushed to the elbows, a heather-purple wool waistcoat with horn buttons pulled tight over the belly, thick loden-green wool trousers, a wide leather belt and sturdy brown boots",
+  "palette": [
+   [
+    "heather purple",
+    "#8a6a9e"
+   ],
+   [
+    "oat wool",
+    "#e4d6b4"
+   ],
+   [
+    "loden green",
+    "#4a5a2e"
+   ]
+  ],
+  "kit": "brass hanging scales and a ring of dyed wool samples",
+  "variant": "wool scales",
+  "work": "Negotiation: wool trader at the trading house, weighing fleeces and agreeing fair prices with farmers and weavers"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-3",
+  "name": "Catkin tabby rug dealer",
+  "archetypeFamily": "lazy slacker",
+  "twist": "A lazy catkin rug dealer who bargains lying on his cushions and somehow always profits.",
+  "personality": "lazy, easygoing, shrewd, good-humoured",
+  "expression": "a sleepy, satisfied half-smile",
+  "face": "a round, handsome adult tomcat's face with ginger tabby fur, dark orange stripes across the brow, very broad cheeks and a cream muzzle; short sleek fur over his crown, no head hair; heavy-lidded sleepy amber eyes, a brick-pink nose, long white whiskers",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, big muscles with a big round belly, ginger tabby fur with darker stripes on the arms, cream furry chest and belly, a thick ringed tail",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "loose striped desert robe with a shawl",
+  "clothes": "loose ankle-length desert robe in wide desert-rose and sandstone stripes with roomy sleeves, a soft indigo sash tied low around the belly, a large fringed indigo shawl draped over one shoulder, soft sandstone felt slippers with curled toes",
+  "palette": [
+   [
+    "desert rose",
+    "#cf8f7c"
+   ],
+   [
+    "indigo",
+    "#343a78"
+   ],
+   [
+    "sandstone",
+    "#e3cfa5"
+   ]
+  ],
+  "kit": "small rolled carpets tied with cord and a brass-and-glass water pipe",
+  "variant": "rolled carpets",
+  "work": "Negotiation: rug dealer at the trading house, buying and selling carpets and cloth with caravan traders"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-4",
+  "name": "Catkin panther wine broker",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A dry, tired catkin wine broker who has tasted every lie and still offers fair terms.",
+  "personality": "dry, weary, perceptive, fair",
+  "expression": "a tired, knowing look with one brow raised",
+  "face": "a lean, striking adult black panther's face with velvety black fur, a slightly lighter charcoal muzzle and a long straight nose; loose wavy black hair to the jaw, parted off-centre, rounded ears clear of it; dull gold eyes with heavy lids and faint shadows beneath them",
+  "body": "hunk",
+  "bodyText": "hunk furry build, short velvety black fur, charcoal furry chest, broad shoulders, defined pecs and abs, a narrow waist, long muscular legs, a long sleek tail",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced velvet doublet and slim hose",
+  "clothes": "wine-dark velvet doublet laced tightly down the front and fitted to every line of his chest and waist, narrow sleeves with dusty-violet slashes, slim dusty-violet hose, a short grape-green cape fastened at one shoulder with a silver vine clasp, soft wine-dark ankle boots",
+  "palette": [
+   [
+    "wine",
+    "#5e1a3a"
+   ],
+   [
+    "grape green",
+    "#a9c46c"
+   ],
+   [
+    "dusty violet",
+    "#8577a5"
+   ]
+  ],
+  "kit": "a shallow silver tasting cup and a rolled contract scroll closed with a plain wax seal",
+  "variant": "silver tasting cup",
+  "work": "Negotiation: wine broker at the trading house, tasting each cask and settling terms between growers and taverns"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-5",
+  "name": "Catkin pearl tycoon",
+  "archetypeFamily": "daddy",
+  "twist": "A playful catkin pearl tycoon who spoils his crew and laughs warmly through every bargain.",
+  "personality": "playful, generous, warm, shrewd, protective",
+  "expression": "a wide, warm laugh with crinkled eyes",
+  "face": "a broad, handsome adult black panther's face with glossy blue-black fur, a short charcoal muzzle and a strong rounded jaw; long wavy black hair growing out of his crown fur, tied back low at the nape with a gold ring and falling between his shoulder blades, short rounded ears clear of it; bright warm gold eyes with laugh creases, a wide dark nose, a small gold hoop in one ear",
+  "body": "hunk",
+  "bodyText": "hunk furry build, broad shoulders, a firm muscular chest and a trim defined waist; glossy black fur with a faint sheen of hidden rosettes, charcoal furry chest, a long black tail with a gold ring near the tip",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with silk harem trousers",
+  "clothes": "bare chest and arms under long strands of rose-quartz pink pearls and one heavy gold chain; low-slung saffron silk harem trousers gathered at the ankles with peacock-teal cuffs, a gold-chain belt over a knotted peacock-teal silk sash, jewelled gold armlets set with teal stones on both upper arms, a light peacock-teal silk scarf around his neck, small gold ankle bells and bare paws",
+  "palette": [
+   [
+    "saffron silk",
+    "#f0a830"
+   ],
+   [
+    "peacock teal",
+    "#0f7f86"
+   ],
+   [
+    "rose quartz",
+    "#f2b8c0"
+   ]
+  ],
+  "kit": "a gold-framed jewelled abacus strung with pearl beads, and a small open teal-lined casket of pearls",
+  "variant": "jewelled abacus",
+  "work": "Negotiation: trades pearls and gems for the company at the market"
+ }
+]

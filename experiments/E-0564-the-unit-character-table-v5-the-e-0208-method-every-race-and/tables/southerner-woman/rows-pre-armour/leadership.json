@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-1",
+  "name": "Desert camp quartermaster",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A shut-in Desert quartermaster who keeps every supply list perfect from the comfort of her tent.",
+  "personality": "quiet, meticulous, private, sleepy, sharp-minded",
+  "expression": "half-lidded grey eyes, a faint drowsy smile",
+  "face": "a Desert face, fair skin with a faint warm tone, a narrow oval face, heavy-lidded sleepy grey eyes, thick straight dark brows, a long straight nose, a small wide mouth, messy dark-brown hair in a loose bun stuck through with a quill and soft strands falling at the cheeks",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle; fair warm-toned neck, wrists and hands",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted steward's coat-dress",
+  "clothes": "close-cut pewter-grey elven steward's coat-dress buttoned from a high collar to the waist with plum leaf-shaped buttons, fitted tight over the bust and waist, knee-length skirt split at both sides over slim plum breeches, plum leaf embroidery along the collar edge, wide mint cuffs turned back at the wrists, soft grey ankle boots",
+  "palette": [
+   [
+    "pewter grey",
+    "#8a8c8e"
+   ],
+   [
+    "plum",
+    "#5e2a5a"
+   ],
+   [
+    "mint",
+    "#a9dcc0"
+   ]
+  ],
+  "kit": "a wooden ledger board with clipped blank sheets, a long quill, and a stack of wax tablets tied on a cord",
+  "variant": "ledger board and wax tablets",
+  "work": "Leadership: steward, keeps the company's stores and supply lists in order",
+  "heritage": "desert",
+  "skin": "fair",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-2",
+  "name": "Island port singer",
+  "archetypeFamily": "idol / diva",
+  "twist": "A beaming Island singer who recruits in every port with songs, garlands and a bright smile.",
+  "personality": "radiant, outgoing, generous, theatrical",
+  "expression": "a wide, dazzling smile, eyes bright",
+  "face": "a Polynesian islander face: rich brown skin, long dark waves with a pink hibiscus behind one ear, dark sparkling eyes, a broad soft nose, full lips, round cheeks with dimples",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs; glowing brown shoulders and arms",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare shoulders: off-shoulder island gown",
+  "clothes": "flowing frangipani-white island gown with a fitted bodice cut straight across off both shoulders, hot pink hibiscus print at the hem, skirt slit to mid-thigh; palm-green sash at the waist; a heavy garland of white and pink blossoms around her neck",
+  "palette": [
+   [
+    "frangipani white",
+    "#fbf6ee"
+   ],
+   [
+    "hot pink",
+    "#e8467c"
+   ],
+   [
+    "palm",
+    "#2f7a3f"
+   ]
+  ],
+  "kit": "a large pink-lipped conch horn and an armful of flower garlands",
+  "variant": "conch horn",
+  "work": "Leadership: recruiter, sings up new soldiers in every port",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-3",
+  "name": "Tribal drill matron",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned Tribal drill trainer who teaches recruits the hard way and is proud when they grow.",
+  "personality": "seasoned, demanding, dry, quietly proud",
+  "expression": "a level, knowing look with a hint of a smile",
+  "face": "a Tribal face: deep brown skin, tight cornrows to the nape threaded with a few grey lines, amber eyes, high wide cheekbones, a strong jaw, faint laugh lines at the eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; firm deep brown arms and shoulders",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "beaded corset and tight breeches with a fringed cape",
+  "clothes": "a sky-blue beaded hide corset bodice laced at the back, tight bark-brown hide breeches to the calf, a short fringed bark-brown hide cape over the shoulders, a lime-yellow beaded collar, plain leather sandals",
+  "palette": [
+   [
+    "bark brown",
+    "#6b4e37"
+   ],
+   [
+    "sky blue",
+    "#6fa8dc"
+   ],
+   [
+    "lime yellow",
+    "#d4d96b"
+   ]
+  ],
+  "kit": "a tall hardwood staff carved with bands of ring patterns",
+  "variant": "carved staff",
+  "work": "Leadership: drill trainer, drills the recruits in the yard",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-4",
+  "name": "Indian company steward",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A cheerful Indian steward who keeps the company's ledgers in order and looks after everyone.",
+  "personality": "cheerful, kind, orderly, attentive",
+  "expression": "a soft, sunny smile",
+  "face": "an Indian face: tanned golden-brown skin, long hair in a loose side braid over one shoulder, warm brown almond eyes, a soft round face, a small straight nose, a tiny gold nose stud",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; smooth tanned golden-brown forearms",
+  "mark": "",
+  "heightCm": 160,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "steward's kurta dress",
+  "clothes": "long mint cotton steward's kurta dress to the calves with coral piping at the neck and cuffs; coral dupatta draped over one shoulder; white churidar trousers; a chatelaine chain at the waist",
+  "palette": [
+   [
+    "mint",
+    "#a7dbc0"
+   ],
+   [
+    "coral",
+    "#f07e6a"
+   ],
+   [
+    "white",
+    "#fafafa"
+   ]
+  ],
+  "kit": "a cloth-bound account ledger and a brass key ring on a chatelaine chain",
+  "variant": "ledger and keys",
+  "work": "Leadership: steward, keeps the company's accounts and stores",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-5",
+  "name": "Mediterranean recruiting officer",
+  "archetypeFamily": "schemer",
+  "twist": "A smooth Mediterranean recruiting officer who signs up the finest fighters with sweet words and quiet bargains.",
+  "personality": "smooth, charming, calculating, patient, persuasive",
+  "expression": "a sly closed-lip smile, one brow raised",
+  "face": "a Mediterranean face, warm olive skin, high sharp cheekbones, a narrow aquiline nose, strongly arched dark brows, dark green eyes, a wide smiling mouth, small gold hoop earrings, black hair in a sleek side-swept low knot",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle; warm olive throat and hands",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted officer coat with tails",
+  "clothes": "fitted ink-black officer coat buttoned to the waist with mustard buttons and long tails behind, mustard fringed epaulettes, collar open at the throat over an ice-blue silk cravat, a broad ice-blue sash from shoulder to hip, tight black breeches, tall black riding boots, a black tricorne edged in mustard braid",
+  "palette": [
+   [
+    "ink black",
+    "#1e1e24"
+   ],
+   [
+    "ice blue",
+    "#a9cde3"
+   ],
+   [
+    "mustard",
+    "#d1a128"
+   ]
+  ],
+  "kit": "a heavy leather purse of silver coins and a capped leather scroll case of blank enlistment papers",
+  "variant": "silver purse and scroll case",
+  "work": "Leadership: recruiter, signs on new fighters for the company",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "western"
+ }
+]

@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-1",
+  "name": "Japanese castle-guard thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A dignified Japanese castle guard who enters the arena calmly and fights every opponent fairly.",
+  "personality": "calm, dignified, fair, steadfast",
+  "expression": "composed and level, lips closed, a steady gaze",
+  "face": "a Japanese face, an adult woman with light tan skin, a straight narrow nose, high smooth cheekbones and a firm jaw; single-lidded steel-blue eyes under straight dark brows; black hair in a blunt shoulder-length cut, tied back from the brow with an ash-white cloth band",
+  "body": "athletic",
+  "bodyText": "tall, toned and sporty, light tan skin, firm shoulders, defined arms, a flat hard stomach and strong thighs",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a torn dull dark blue sleeveless fighting tunic crossed high at the neck and bound flat to the body with rounds of old tan rope from ribs to waist, over a ragged ash-white hakama split at both sides to mid-thigh, shins wrapped in ash-white cloth, straw sandals; bare arms and glimpses of thigh show",
+  "palette": [
+   [
+    "dull dark blue",
+    "#43506a"
+   ],
+   [
+    "old rope",
+    "#b29a6c"
+   ],
+   [
+    "ash white",
+    "#cfc9ba"
+   ]
+  ],
+  "kit": "a battered long spear with a straight double-edged blade and a worn dark wooden shaft",
+  "variant": "long straight spear",
+  "work": "Melee: gladiator, drills spear thrusts and guards for the arena bouts",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Enduring",
+  "before": "A gate guard at a mountain castle",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle on each wrist, each trailing a few links of a broken-open chain, and a broad flat iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a battered straight-bladed long spear",
+  "keepsake": "a worn round sword-guard of dark iron on a cord"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-2",
+  "name": "Korean wild-boar hunter thrall",
+  "archetypeFamily": "berserker",
+  "twist": "A soft-faced Korean hunter who falls into a red rage whenever the arena horn sounds.",
+  "personality": "quiet, restless, savage, fearless",
+  "expression": "a wide, burning stare with bared teeth",
+  "face": "a Korean face, an adult woman with pale skin, a soft oval outline, a small straight nose, full lips and smooth wide cheekbones; wild red eyes with smudged dark shadows beneath them; very long crimson hair in heavy tangles, falling ragged across her brow and down her back",
+  "body": "slender",
+  "bodyText": "lean and willowy, pale skin, long legs, a narrow waist, light wiry muscle standing out on the arms and stomach",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a shredded dark hide vest with a matted wolf-grey fur collar hanging open over tight dried-blood-red chest bindings, ripped dark hide trousers slung on a cord belt with one knee torn out, wolf-grey fur scraps tied round the calves, bare feet; bare arms and a bare midriff show",
+  "palette": [
+   [
+    "dried-blood red",
+    "#7c3a35"
+   ],
+   [
+    "wolf grey",
+    "#87837c"
+   ],
+   [
+    "dark hide",
+    "#4f3f35"
+   ]
+  ],
+  "kit": "a pair of short hatchets with chipped iron heads and cord-wrapped handles",
+  "variant": "twin hatchets",
+  "work": "Melee: gladiator, drills fast two-handed hatchet rushes for the arena bouts",
+  "heritage": "korean",
+  "skin": "pale",
+  "dress": "eastern",
+  "disposition": "Violent",
+  "before": "A boar hunter from a snowy mountain village",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A dark iron chain loops round each shoulder and through each armpit to a ring between the shoulder blades, pulled taut over her bare shoulders, with a riveted iron collar, its front smooth and plain, and a heavy iron on each ankle.",
+  "jobPiece": "a pair of chipped hatchets",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-3",
+  "name": "Japanese gambling-house bouncer thrall",
+  "archetypeFamily": "delinquent",
+  "twist": "A mocking Japanese gambling-house bouncer who stands like a wall and laughs at anyone who pushes her.",
+  "personality": "mocking, stubborn, bold, rowdy",
+  "expression": "a crooked sneer with one brow raised, eyes glaring",
+  "face": "a Japanese face, an adult woman with tanned skin, a strong square jaw, a broad straight nose, full lips and thick angled brows; narrow fierce yellow eyes; a long magenta mohawk falling to one side, both sides of the head shaved close; the top half of her left ear is gone, long healed",
+  "body": "voluptuous",
+  "bodyText": "tall and powerful, tanned skin, a very full bust, broad shoulders, thick strong arms, wide hips and heavy strong thighs",
+  "mark": "fang or ear: the top half of her left ear gone, long healed",
+  "heightCm": 172,
+  "clothingFamily": "armored",
+  "clothingSubtype": "armour over skimpy wear",
+  "clothes": "two big dented iron shoulder plates strapped over bare shoulders, a torn dirty-white cloth chest wrap wound thick and high, a wide studded iron belly guard on patched hide straps, baggy faded magenta trousers gathered at the shin, scuffed straw-soled sandals; bare arms and a strip of midriff show",
+  "palette": [
+   [
+    "dented iron",
+    "#74767a"
+   ],
+   [
+    "faded magenta",
+    "#93466e"
+   ],
+   [
+    "dirty white",
+    "#d4cab6"
+   ]
+  ],
+  "kit": "a broad, heavy single-edged cleaver-sword with a nicked square tip and a cloth-wrapped grip",
+  "variant": "heavy cleaver-sword",
+  "work": "Melee: gladiator, drills heavy cleaver-sword blows and blocks for the arena bouts",
+  "heritage": "japanese",
+  "skin": "tanned",
+  "dress": "eastern",
+  "disposition": "Defiant",
+  "before": "The door guard of a harbour gambling house",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough iron bar is fixed between the thick iron cuffs on her two wrists, holding them a forearm's length apart, and a heavy iron collar with short blunt spikes sits round her neck.",
+  "jobPiece": "a broad, heavy cleaver-sword",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-4",
+  "name": "Korean cavalry-heiress thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A courtly Korean cavalry heiress who salutes her enemies and refuses to kneel for anyone.",
+  "personality": "proud, courtly, brave, honourable",
+  "expression": "chin high, a cool and faintly haughty smile",
+  "face": "a Korean face, an adult woman with fair skin, a refined oval outline, a slim high-bridged nose, high cheekbones and a small beauty spot under the lower lip; proud almond-shaped blue eyes with long lashes; platinum-gold hair in long ringlets, drawn up at the back under a frayed royal blue ribbon",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, fair skin, a full bust, a clear waist, round hips and a rider's firm thighs",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "military",
+  "clothingSubtype": "cavalry, fitted",
+  "clothes": "a fitted faded royal blue cavalry coat with a high collar, a double row of worn gold buttons and torn gold braid hanging loose from one shoulder, the cuffs scuffed and one elbow patched, over short riding-cream skirts split at both sides above snug cream breeches ending over the knee, tall scuffed dark riding boots; covered above, a band of bare thigh shows at the splits",
+  "palette": [
+   [
+    "faded royal blue",
+    "#455f95"
+   ],
+   [
+    "worn gold",
+    "#b4944e"
+   ],
+   [
+    "riding cream",
+    "#dccfb4"
+   ]
+  ],
+  "kit": "a slender curved cavalry sabre with a tarnished gilt knuckle guard",
+  "variant": "cavalry sabre",
+  "work": "Melee: gladiator, drills sabre cuts and parries for the arena bouts",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Captured noble",
+  "before": "Heiress and captain of her family's cavalry regiment",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A hinged iron collar sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a slender cavalry sabre",
+  "keepsake": "her regiment's gold coat button on a thin blue cord"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-5",
+  "name": "Chinese arena-acrobat thrall",
+  "archetypeFamily": "idol / diva",
+  "twist": "A showy Chinese arena acrobat who fights with a whirling chain whip and bows to every stand.",
+  "personality": "showy, confident, warm, daring",
+  "expression": "a dazzling stage smile, eyes bright",
+  "face": "a Chinese face, an adult woman with golden tan skin, a heart-shaped outline with defined cheekbones, a neat rounded nose and a wide, full-lipped mouth; sparkling brown upturned eyes lined in faded red; glossy black hair swept back into one very long plait bound along its length with red cord",
+  "body": "curvy",
+  "bodyText": "a supple hourglass figure, golden tan skin, a full bust, a trim waist with light stomach muscle, round hips and springy strong legs",
+  "mark": "",
+  "heightCm": 160,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with shorts under an open jacket",
+  "clothes": "a faded ruby silk jacket cropped high with a standing collar, short sleeves and half its old-gold spangles missing, worn open over a snug night-blue band top, loose night-blue short trousers tied at mid-thigh with old-gold cords and patched on one side, a ruby waist sash, soft worn cloth slippers; midriff and legs bare",
+  "palette": [
+   [
+    "faded ruby",
+    "#a63c48"
+   ],
+   [
+    "old gold",
+    "#bf9a4a"
+   ],
+   [
+    "night blue",
+    "#384260"
+   ]
+  ],
+  "kit": "a nine-section iron chain whip with a pointed dart tip and a red cloth tuft on the handle",
+  "variant": "nine-section chain whip",
+  "work": "Melee: gladiator, drills chain whip spins and tumbling strikes for the arena bouts",
+  "heritage": "chinese",
+  "skin": "golden tan",
+  "dress": "eastern",
+  "disposition": "Dramatic",
+  "before": "The star acrobat of a travelling troupe",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a nine-section iron chain whip",
+  "keepsake": "a dented brass troupe medal with a plain face"
+ }
+]

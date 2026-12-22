@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-1",
+  "name": "Slavic shield-line swordswoman",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A calm Slavic who anchors the line with longsword and red shield and never steps aside.",
+  "personality": "calm, steadfast, patient, protective",
+  "expression": "level, composed gaze, lips closed",
+  "face": "a Slavic face with fair skin, high wide cheekbones, a straight nose and a firm, full mouth; steady grey eyes under straight dark-blond brows; a thick dark blond braid falling from beneath an open-faced conical steel helm",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, strong shoulders, fair skin",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "armored",
+  "clothingSubtype": "lamellar coat",
+  "clothes": "a fitted thigh-length coat of laced steel lamellar with short plated sleeves, a mail collar, a broad brown leather belt, a shield-red wool skirt split to mid-thigh over brown wool leggings, brown leather gloves, fur-trimmed winter-brown boots and a plain conical steel helm",
+  "palette": [
+   [
+    "shield red",
+    "#bf2c2c"
+   ],
+   [
+    "lamellar steel",
+    "#8794a0"
+   ],
+   [
+    "winter brown",
+    "#4c382b"
+   ]
+  ],
+  "kit": "a straight steel arming sword with a brown leather grip and a tall red almond-shaped shield with a steel rim and round boss",
+  "variant": "arming sword, almond shield",
+  "work": "smithing: rivets and laces armour plates in the armoury",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-2",
+  "name": "Nordic mace-and-shield squire",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "An anxious Nordic squire who apologises for her heavy mace and blocks every blow for her friends.",
+  "personality": "anxious, kind, clumsy, brave, loyal",
+  "expression": "worried brows, a small apologetic smile",
+  "face": "a Nordic face, a grown woman's, with fair freckled skin, broad soft cheekbones, a slightly upturned nose and a defined jaw; wide-set worried blue eyes under pale raised brows; a fluffy light-blond bob, always tousled, with strands across her forehead",
+  "body": "curvy",
+  "bodyText": "a soft hourglass figure with a full bust, a clear waist and round hips, sturdy arms, fair skin freckled over the shoulders",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "armored",
+  "clothingSubtype": "half-plate over a quilted skirt",
+  "clothes": "bright polished half-plate a little too large for her, with a rounded breastplate, wide shoulder plates and loose steel gauntlets, over a primrose-yellow quilted gambeson with a full knee-length skirt, a soft berry wool scarf, berry stockings and steel-capped leather boots",
+  "palette": [
+   [
+    "polished silver",
+    "#d3d9dd"
+   ],
+   [
+    "primrose",
+    "#f7e07c"
+   ],
+   [
+    "berry",
+    "#8e2f5e"
+   ]
+  ],
+  "kit": "a heavy steel mace with a round knobbed head and a primrose-yellow heater shield with a plain berry chevron",
+  "variant": "knobbed mace, heater shield",
+  "work": "cooking: stirs the stew pots and serves supper in the mess hall",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-3",
+  "name": "Nordic bearded-axe shieldmaiden",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A blazing-hearted Nordic shieldmaiden who beats axe on shield and runs gladly at the enemy.",
+  "personality": "fiery, fearless, loud, generous",
+  "expression": "fierce open grin, blazing eyes",
+  "face": "a Nordic face with ruddy, freckled skin, sharp high cheekbones, a strong straight nose and a square jaw; fierce pale-blue eyes under red brows; flame-red hair in one thick braid along the crown and down her back, the sides shaved close",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle with firm shoulders, defined abs and strong thighs; ruddy, freckled skin, with blue knotwork tattooed over one bare shoulder and down the arm",
+  "mark": "tattoo: blue knotwork winding over her bare shoulder and arm",
+  "heightCm": 174,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "high-cut hide one-piece with a fur shoulder cape",
+  "clothes": "a thick wolf-grey fur cape over one shoulder only, its strap crossing to the hip, the other shoulder and arm bare, over a sleeveless wildfire-orange hide one-piece cut high at the hips and laced down the front with woad-blue cord, a broad woad-blue belt with a square iron buckle, and close grey wolf-fur leggings gartered at mid-thigh over flat leather shoes; upper thighs and hips bare",
+  "palette": [
+   [
+    "wildfire",
+    "#f0531c"
+   ],
+   [
+    "woad",
+    "#1f5fae"
+   ],
+   [
+    "wolf grey",
+    "#9b9c98"
+   ]
+  ],
+  "kit": "a one-handed bearded axe with an ash haft and a round wooden shield painted in woad-blue and orange quarters with an iron boss",
+  "variant": "bearded axe, round shield",
+  "work": "athletics: chops and stacks the firewood in the Work Yard",
+  "heritage": "nordic",
+  "skin": "ruddy",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-4",
+  "name": "Slavic sabre-and-buckler sergeant",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A weathered Slavic sergeant whose sabre and buckler still guard comrades she cannot forget.",
+  "personality": "weary, watchful, dutiful, quietly kind",
+  "expression": "tired, steady look, a faint sad smile",
+  "face": "a Slavic face, mature and handsome, with pale skin, broad cheekbones, a high-bridged nose, full lips and fine lines at the eyes; the right eye deep blue, the left clouded white; long chestnut hair streaked with grey, loosely tied back with strands falling at the temples",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, solid soldier's shoulders, pale skin",
+  "mark": "eye: left eye clouded white",
+  "heightCm": 179,
+  "clothingFamily": "military",
+  "clothingSubtype": "infantry campaign coat",
+  "clothes": "a worn umber knee-length campaign coat, fitted at the waist, with neatly mended sleeves, faded-rose cuffs and dull brass buttons, its collar open over a cream shirt unbuttoned at the throat, two crossed leather sword belts, tarnish-green wool breeches and scuffed tall boots",
+  "palette": [
+   [
+    "worn umber",
+    "#6f5135"
+   ],
+   [
+    "faded rose",
+    "#c99a9a"
+   ],
+   [
+    "tarnish green",
+    "#7f8f6a"
+   ]
+  ],
+  "kit": "a curved cavalry sabre with a tarnished brass guard and a small round steel buckler",
+  "variant": "cavalry sabre, buckler",
+  "work": "intimidation: trains new fighters in the Training Pit",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ }
+]

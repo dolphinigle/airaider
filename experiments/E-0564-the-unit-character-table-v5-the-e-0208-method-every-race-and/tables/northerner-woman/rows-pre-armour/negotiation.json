@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-1",
+  "name": "Slavic salt merchant",
+  "archetypeFamily": "onee-san",
+  "twist": "An elegant Slavic salt merchant who pours the drinks, smiles kindly and never loses a bargain.",
+  "personality": "elegant, warm, teasing, shrewd, unhurried",
+  "expression": "a slow, kind smile under half-lowered lids",
+  "face": "a Slavic face with pale cool skin, high wide cheekbones, a straight fine nose and full rose lips, a small beauty mark beside the mouth, heavy-lidded ice-blue eyes, long thick ash-blond waves falling past the shoulders",
+  "body": "voluptuous",
+  "bodyText": "tall and lush, a very full bust, a soft waist, wide hips, soft strong thighs, pale cool skin",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open greatcoat over a low-cut dress",
+  "clothes": "a floor-length silver-fox fur greatcoat worn open over a deep garnet velvet dress with a low square neckline, a fitted waist and a side slit to mid-thigh, pale-gold satin piping and long pale-gold gloves, a rounded silver-fox fur hat, heeled dark boots; collarbones, cleavage and one thigh show",
+  "palette": [
+   [
+    "silver fox",
+    "#b9b8b4"
+   ],
+   [
+    "garnet",
+    "#8a1c3a"
+   ],
+   [
+    "pale gold",
+    "#e3c98a"
+   ]
+  ],
+  "kit": "a pair of silver merchant's hand scales and a small carved casket of white salt crystals",
+  "variant": "salt scales",
+  "work": "Negotiation: trader, weighs and sells salt and settles the price with buyers",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-2",
+  "name": "Nordic horse trader",
+  "archetypeFamily": "delinquent",
+  "twist": "A cocky Nordic horse trader who grins, spits in her palm and never takes the first price.",
+  "personality": "cocky, rowdy, quick-witted, stubborn, fair to friends",
+  "expression": "a lopsided, daring grin with one eyebrow up",
+  "face": "a Nordic face with fair, sun-ruddy skin, heavy freckles over a short, slightly upturned nose, a strong jaw and a wide mouth, bold green eyes under thick fair brows, tangled strawberry-blond hair in a high tail with loose strands around the face",
+  "body": "curvy",
+  "bodyText": "a firm hourglass figure, a full bust, a clear waist, round hips and strong rider's thighs, fair sun-ruddy skin with freckled shoulders",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced riding leathers",
+  "clothes": "a sleeveless saddle-tan hide riding jerkin laced tightly up the front with clover-green cord, matching close-cut hide breeches laced down the outer legs, a dusty violet neckerchief, a broad studded belt, scuffed knee boots with shaggy fur tops; freckled arms and shoulders bare",
+  "palette": [
+   [
+    "saddle tan",
+    "#b27a45"
+   ],
+   [
+    "clover green",
+    "#3fae5a"
+   ],
+   [
+    "dusty violet",
+    "#6a4f94"
+   ]
+  ],
+  "kit": "a braided leather horse bridle with brass rings and a fat coin pouch",
+  "variant": "bridle and pouch",
+  "work": "Negotiation: trader, buys and sells horses and haggles over every price",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-3",
+  "name": "Nordic whale-oil dealer",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Nordic whale-oil dealer who names one honest price and waits until it is accepted.",
+  "personality": "silent, honest, patient, steadfast",
+  "expression": "a level, steady gaze with closed, calm lips",
+  "face": "a Nordic face with pale, clear skin, a long oval shape, a high-bridged straight nose, sharp cheekbones and thin, calm lips, storm-grey eyes under straight pale brows, perfectly straight silver-white hair to the waist, parted at the side and tucked behind one ear",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light firm muscle in the arms and shoulders, pale clear skin",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted long tunic and narrow trousers",
+  "clothes": "a high-necked, long-sleeved deep sea-blue wool tunic cut close from throat to hip and falling to the knee, open at both sides from the hip, fine gold leaf embroidery at the collar and cuffs, a gilded belt of linked leaves, narrow pale jade trousers, slim dark blue boots; only face and hands show",
+  "palette": [
+   [
+    "deep sea",
+    "#123b57"
+   ],
+   [
+    "lamp-oil gold",
+    "#d9b84a"
+   ],
+   [
+    "pale jade",
+    "#b5d6c0"
+   ]
+  ],
+  "kit": "a slim rack of stoppered glass vials of golden lamp oil and a notched wooden tally rod",
+  "variant": "oil vials",
+  "work": "Negotiation: trader, sells whale oil by the cask at one fixed, fair price",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-4",
+  "name": "Nordic army wool buyer",
+  "archetypeFamily": "airhead",
+  "twist": "A sunny, dreamy Nordic army buyer who bargains for wool and grain with a warm, easy smile.",
+  "personality": "sunny, dreamy, warm, easy-going, kind",
+  "expression": "a soft, dreamy smile with half-lowered eyes",
+  "face": "a Nordic face with fair, rosy skin and a light spray of freckles over the nose and cheeks, broad high cheekbones, a short straight nose, a softly rounded jaw and a wide, sweet mouth; pale grey-green eyes with fair lashes; long loose strawberry-blond waves past the shoulders with a soft side fringe sweeping over one brow",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs; fair, rosy freckled skin at her throat and hands",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "military",
+  "clothingSubtype": "regimental quartermaster's jacket open at the collar over a full skirt",
+  "clothes": "a short slate-navy wool quartermaster's jacket cut to the waist with rows of mustard frogging across the front and mustard cuffs, fitted at the waist and open at the collar over a cream linen blouse with a modest scooped neck, a full heather-rose wool skirt to mid-calf gathered at the waist, dark navy laced leather boots; throat and collarbones show",
+  "palette": [
+   [
+    "slate navy",
+    "#2f3e5c"
+   ],
+   [
+    "mustard",
+    "#d9b13b"
+   ],
+   [
+    "heather rose",
+    "#c47a92"
+   ]
+  ],
+  "kit": "a bundle of wool sample swatches tied with cord and a fat leather coin purse",
+  "variant": "wool swatches",
+  "work": "Negotiation: buys wool and grain for the company stores",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-5",
+  "name": "Slavic timber agent",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A diligent Slavic timber agent who reads every contract twice and treats all parties fairly.",
+  "personality": "diligent, fair, careful, sincere",
+  "expression": "an attentive look with a small, sincere smile",
+  "face": "a Slavic face with fair, even skin, a heart shape, high cheekbones, a small straight nose and a firm chin, earnest deep blue eyes under neat dark brows, chestnut-ash hair in a smooth coronet braid with a few short wisps at the temples",
+  "body": "curvy",
+  "bodyText": "a neat hourglass figure with upright shoulders, a full bust, a clear waist, round hips, fair even skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted agent's jacket and skirt",
+  "clothes": "a trim resin-amber wool kaftan-jacket fastened down one side with dark wooden toggles, cut close at the waist and ending at the hip, a pale moss standing collar and cuffs, a narrow dark belt, a straight spruce-blue wool skirt to mid-calf with a back pleat, polished brown laced boots; neatly covered, the figure clear under the close cut",
+  "palette": [
+   [
+    "resin amber",
+    "#cf8f2f"
+   ],
+   [
+    "spruce blue",
+    "#2f5f78"
+   ],
+   [
+    "pale moss",
+    "#cdd9a8"
+   ]
+  ],
+  "kit": "a flat leather contract case with a brass clasp and a large pair of wooden timber callipers",
+  "variant": "timber callipers",
+  "work": "Negotiation: broker, measures timber and agrees fair contracts between sellers and buyers",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ }
+]

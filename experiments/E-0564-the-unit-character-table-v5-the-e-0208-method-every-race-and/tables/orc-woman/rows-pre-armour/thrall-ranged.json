@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-1",
+  "name": "Orc marsh-fowler thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A cold orc marsh fowler who fights with a long blowpipe and waits without moving.",
+  "personality": "cold, patient, silent, precise",
+  "expression": "a level, icy stare, lips closed",
+  "face": "an adult orc face with pale blue-grey green skin, high smooth cheekbones, a straight narrow nose, small neat white tusks, long pointed ears, frozen blue eyes under straight dark brows; dark slate hair pulled into a long high braid",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm thighs, pale blue-grey green skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide suit",
+  "clothes": "a scuffed frost-grey hide marsh suit fitted close from the collarbones to the ankles, laced down the back with dull white cord, dark slate patches worn smooth at the knees and elbows, flat dark slate hide boots",
+  "palette": [
+   [
+    "frost grey",
+    "#98a2a8"
+   ],
+   [
+    "dark slate",
+    "#414a55"
+   ],
+   [
+    "dull white",
+    "#d3cfc6"
+   ]
+  ],
+  "kit": "a long wooden blowpipe bound with dull white cord, and a small hide pouch of feathered darts",
+  "variant": "long blowpipe",
+  "work": "Ranged: gladiator drills, blowpipe shooting for the arena",
+  "disposition": "Cold",
+  "before": "A marsh fowler who hunted ducks for village markets",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain is wound several times round her torso beneath the bust, leaving both arms free, with a hinged iron collar round her neck and iron fetters joined by a short chain on her ankles.",
+  "jobPiece": "a long wooden blowpipe",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-2",
+  "name": "Orc chakram-thrower thrall",
+  "archetypeFamily": "mysterious",
+  "twist": "An enigmatic orc chakram thrower who watches one hidden figure in the stands every match.",
+  "personality": "secretive, intense, graceful, fixated",
+  "expression": "a faint private smile, one eye fixed and unblinking",
+  "face": "an adult orc face with dusky violet-green skin, a long elegant jaw, hollow cheeks, full dark lips, slender small tusks, long pointed ears, piercing yellow eyes; deep plum hair falling long and straight, one smooth curtain of it covering half the face",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle in the arms, dusky violet-green skin",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a ragged ankle-length robe of layered dark plum cloth with a high folded neck, a dusk-grey drape wrapped round both shoulders, long loose sleeves frayed at the wrists and an uneven torn hem over bare feet",
+  "palette": [
+   [
+    "dark plum",
+    "#4e3850"
+   ],
+   [
+    "dusk grey",
+    "#85808a"
+   ],
+   [
+    "faded gold",
+    "#a88d51"
+   ]
+  ],
+  "kit": "a broad steel chakram, a flat throwing ring with a sharp outer edge and a cloth-wrapped grip",
+  "variant": "bladed chakram",
+  "work": "Ranged: gladiator drills, chakram throwing for the arena",
+  "disposition": "Obsessive",
+  "before": "A silent night guard in a silk merchant's palace",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "Her wrists are bound with rope cuffs joined by a long slack rope, and she wears a thin flat iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a bladed steel chakram",
+  "keepsake": "a faded gold silk cord tied round her waist"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-3",
+  "name": "Orc storm-crossbow gladiator thrall",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A booming orc crossbow gladiator who calls herself the last storm's herald and plays every match like legend.",
+  "personality": "theatrical, loud, fearless, sincere",
+  "expression": "a wide, commanding grin, eyes blazing",
+  "face": "an adult orc face with deep emerald-grey skin, a strong square jaw, a bold broad nose, thick arched brows, sturdy curved tusks, long pointed ears, one red eye and one gold eye; huge dramatic ringlets of black hair streaked with gold",
+  "body": "voluptuous",
+  "bodyText": "a tall, powerful full figure with a very full bust, wide hips, soft strong thighs and solid upper arms, deep emerald-grey skin",
+  "mark": "",
+  "heightCm": 186,
+  "clothingFamily": "armored",
+  "clothingSubtype": "breastplate and single pauldron over a torn skirt",
+  "clothes": "a battered blackened steel breastplate with dull brass edging, one crooked wing-shaped pauldron no higher than her ear, the other shoulder bare, a torn storm-blue skirt to mid-thigh over black shorts, dented blackened greaves",
+  "palette": [
+   [
+    "blackened steel",
+    "#3c3c43"
+   ],
+   [
+    "torn storm blue",
+    "#48658a"
+   ],
+   [
+    "dull brass",
+    "#a2823f"
+   ]
+  ],
+  "kit": "a large wooden repeating crossbow with a box of bolts on top, a worn lever and dull brass fittings",
+  "variant": "repeating crossbow",
+  "work": "Ranged: gladiator drills, crossbow shooting for the arena",
+  "disposition": "Dramatic",
+  "before": "A mercenary crossbow captain known for storming walls",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A broad band of rough dark iron with short blunt spikes is locked round each wrist, the two bands not joined.",
+  "jobPiece": "a wooden repeating crossbow",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-4",
+  "name": "Orc mountain-shepherd sling thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A reluctant orc sling gladiator, once a mountain shepherd, who fights only because she must.",
+  "personality": "gentle, reluctant, steady, homesick, quietly brave",
+  "expression": "a soft faraway look with a small wistful frown",
+  "face": "a gentle adult orc face with pale celadon-green skin, wind-flushed cheeks with a light dusting of freckles, a straight slim nose, a soft wide mouth, small neat ivory tusks, long pointed ears, soft hazel eyes under gently arched chestnut brows, and long wind-tangled chestnut hair falling past her shoulders with two loose thin braids at the sides",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders and strong hill-walker's thighs and calves, a lean belly, pale celadon-green skin",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "side cutouts: a sleeveless side-laced tunic",
+  "clothes": "a faded heather-blue wool shepherd's tunic, sleeveless, laced loosely down both sides with fleece-cream cord so strips of skin show from ribs to hip, the hem cut short to mid-thigh and frayed, worn over close-fitting fleece-cream wool shorts, fleece-cream wool leg wraps to the knee and scuffed soft hide shepherd's shoes; arms, sides and thighs bare",
+  "palette": [
+   [
+    "faded heather blue",
+    "#6f7b96"
+   ],
+   [
+    "fleece cream",
+    "#d8ceb6"
+   ],
+   [
+    "tassel red",
+    "#9c4a42"
+   ]
+  ],
+  "kit": "a long braided wool-and-hide war sling, with a small cloth pouch of smooth river stones",
+  "variant": "war sling",
+  "work": "Ranged: sling bouts for show in the arena",
+  "disposition": "Longing",
+  "before": "A mountain shepherd who drove flocks to high pasture",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rawhide collar sits close round her neck, knotted at the side with two short loose ends.",
+  "jobPiece": "a long braided war sling",
+  "keepsake": "a small red woollen tassel from her old flock, tied into one side braid"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-5",
+  "name": "Orc whale-harpooner thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A devoted, motherly orc harpooner who fights for her household and comforts younger gladiators afterwards.",
+  "personality": "warm, loyal, protective, steady",
+  "expression": "a soft, reassuring smile",
+  "face": "an adult orc face with ocean-green skin, a wide gentle mouth, a rounded nose, laugh lines at the eyes, short rounded tusks, long pointed ears, tender aqua eyes; navy hair in long loose sea-tousled curls",
+  "body": "athletic",
+  "bodyText": "tall and toned with broad firm shoulders, strong throwing arms, a flat muscled stomach and powerful thighs, ocean-green skin",
+  "mark": "",
+  "heightCm": 183,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless sea-bleached blue wrap vest with frayed edges, crossed low over sailcloth chest bindings with cleavage showing, a patched knee-length sailcloth skirt tied with a driftwood-brown sash, bare arms and feet",
+  "palette": [
+   [
+    "sea-bleached blue",
+    "#7f98a3"
+   ],
+   [
+    "sailcloth",
+    "#d4c8a9"
+   ],
+   [
+    "driftwood",
+    "#86705a"
+   ]
+  ],
+  "kit": "a whaling harpoon with a barbed iron head, a driftwood-brown shaft and a short coil of line",
+  "variant": "whaling harpoon",
+  "work": "Ranged: gladiator drills, harpoon throwing for the arena",
+  "disposition": "Devoted",
+  "before": "A harpooner who looked after her whaling crew",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a whaling harpoon",
+  "keepsake": ""
+ }
+]

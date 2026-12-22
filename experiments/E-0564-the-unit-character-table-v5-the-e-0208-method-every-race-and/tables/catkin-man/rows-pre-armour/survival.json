@@ -1,0 +1,187 @@
+[
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-1",
+  "name": "Catkin elk-hide hunter",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, gentle catkin hunter who thanks every animal and guides lost travellers home.",
+  "personality": "gentle, patient, respectful, protective",
+  "expression": "a soft, closed-mouth smile with calm eyes",
+  "face": "a lynx face with reddish-grey fur, a pale cream muzzle and a thick cream-tipped cheek ruff; tall ears with black tufts; long auburn hair growing out of his crown fur, falling behind the ears with a few brown and white feathers tied in; mild gold eyes, a broad nose and a strong square jaw",
+  "body": "bara",
+  "bodyText": "massive bara furry build, huge shoulders and heavy pecs, sculpted abs, thick arms; reddish-grey fur with faint spots on the arms, a pale cream furry chest and a short black-tipped tail",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "toga drape",
+  "clothes": "one large fawn elk hide draped over the left shoulder and falling to mid-thigh, its edge trimmed in lingonberry-red dyed fur, leaving the right shoulder, arm and half the chest bare; a wide plain leather belt at the waist, storm-slate wool wraps from knee to ankle, soft elk-hide boots",
+  "palette": [
+   [
+    "fawn",
+    "#c49a6c"
+   ],
+   [
+    "lingonberry",
+    "#8e1f3a"
+   ],
+   [
+    "storm slate",
+    "#4f6478"
+   ]
+  ],
+  "kit": "a broad-bladed hunting spear with a storm-slate cord grip, and a tied bundle of furs",
+  "variant": "hunting spear",
+  "work": "survival: hunts game and brings in meat and hides for the camp"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-2",
+  "name": "Catkin river fisherman",
+  "archetypeFamily": "nice guy",
+  "twist": "A kind catkin river fisherman who shares his catch and teaches anyone how to swim.",
+  "personality": "kind, generous, patient, easy to talk to",
+  "expression": "a warm, open smile with crinkled eyes",
+  "face": "a ginger tabby face with darker orange stripes over the brow and cheeks, a white muzzle and chin; short sleek fur over his crown, no head hair; smiling green eyes, a pink nose, full round cheeks, long white whiskers and upright rounded ears",
+  "body": "bear",
+  "bodyText": "broad, heavy bear furry build, thick arms and barrel chest over a solid soft middle; ginger tabby fur with darker bands, a white furry chest and belly, white paws and a thick ringed tail",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the chest and belly",
+  "clothes": "a snug sea-green ribbed wool shirt stretched over the chest, arms and belly, sleeves pushed to the elbow and a sail-white knitted collar; a wide rope-tan leather belt with a plain iron buckle, high-waisted waterproof trousers of oiled tan hide, sturdy greased boots",
+  "palette": [
+   [
+    "sea green",
+    "#4fa58e"
+   ],
+   [
+    "sail white",
+    "#f5f0e2"
+   ],
+   [
+    "rope tan",
+    "#bf9a66"
+   ]
+  ],
+  "kit": "a weighted round casting net and a wicker creel of silver river fish",
+  "variant": "casting net",
+  "work": "survival: nets river fish for the camp kitchen"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-3",
+  "name": "Catkin honey hunter",
+  "archetypeFamily": "genki",
+  "twist": "A lively catkin honey hunter who climbs the tallest trees and laughs at every sting.",
+  "personality": "lively, fearless, cheerful, restless",
+  "expression": "a wide, bright grin showing his fangs",
+  "face": "a young adult leopard face with deep gold fur and crisp black rosettes, a cream muzzle and chin; short dark-brown curls tumbling out of his crown fur between small round ears; bright orange eyes, black-rimmed lids, a neat dark nose and a lean, sharp jaw",
+  "body": "hunk",
+  "bodyText": "athletic hunk furry build, wide climber's shoulders, strong forearms, defined chest and abs, powerful thighs; deep gold fur with black rosettes, a cream furry chest and stomach and a long spotted tail",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth",
+  "clothes": "a short leaf-green cloth loincloth with a honey-yellow hem, tied over a twisted bark-grey vine rope at the hips; a second vine rope looped slantwise over the bare chest, honey-yellow painted wooden armbands on both upper arms, bark-grey cord wraps at the wrists, bare thighs and bare feet",
+  "palette": [
+   [
+    "leaf green",
+    "#4da13a"
+   ],
+   [
+    "honey yellow",
+    "#f6b92c"
+   ],
+   [
+    "bark grey",
+    "#77695d"
+   ]
+  ],
+  "kit": "a coiled climbing rope with a wooden hook, and a small clay smoke pot on a cord",
+  "variant": "climbing rope",
+  "work": "survival: gathers wild honey and beeswax from the treetops"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-4",
+  "name": "Catkin veteran hide tanner",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grim, silent catkin hide tanner who left the wars behind and works his skins in heavy quiet.",
+  "personality": "grim, silent, patient, steady, private",
+  "expression": "a heavy, guarded stare with a set jaw",
+  "face": "a tuxedo cat's face with glossy black fur, a clean white muzzle and chin and a narrow white blaze up the bridge of a long straight nose; short sleek fur over his crown, no head hair; tall upright black ears, sharp cheekbones, yellow-green eyes, the left eye scarred half-shut under a pale healed line through the brow",
+  "body": "hunk",
+  "bodyText": "hunk furry build, broad shoulders, a firm chest and a narrow waist, long strong arms; glossy black fur with a white furry chest and white paws, a long black tail",
+  "mark": "eye: left eye scarred half-shut under a pale healed line through the brow",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide jerkin and fitted hide breeches",
+  "clothes": "a sleeveless dark-oak hide jerkin laced tight up the front with tan-hide thongs from the waist to a short standing collar, fitted close to his chest and narrow waist, the white fur of his upper chest showing where the top lacing stands open, his black-furred arms bare; sage-green linen wraps from wrist to elbow; close-fitting tan-hide leather breeches laced along the outer seams, soft dark-oak knee boots",
+  "palette": [
+   [
+    "dark oak",
+    "#5e3b24"
+   ],
+   [
+    "tan hide",
+    "#d2a46a"
+   ],
+   [
+    "sage green",
+    "#8aa37a"
+   ]
+  ],
+  "kit": "a curved two-handled fleshing knife and a deer hide stretched on a wooden frame",
+  "variant": "two-handled fleshing knife",
+  "work": "Survival: scrapes, tans and stretches hides at the tannery"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-5",
+  "name": "Catkin bone-armoured trapper",
+  "archetypeFamily": "berserker",
+  "twist": "A soft-voiced catkin trapper who loses himself completely when wolves threaten the camp.",
+  "personality": "quiet, watchful, protective, savage when roused",
+  "expression": "a still, tense stare with lips just parted over his fangs",
+  "face": "a snow leopard face with cream-grey fur and smoky rosettes, a white muzzle and chin; long black hair growing from his crown fur, pulled into several thick braids with bone rings that fall behind small rounded ears; wild pale ice-blue eyes with thin pupils, dark-lined lids, high cheekbones and long fangs",
+  "body": "hunk",
+  "bodyText": "tall, hard hunk furry build, broad shoulders, corded arms, a narrow waist and strong legs; cream-grey fur with smoky rosettes, a white furry chest and a very long, thick spotted tail",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "barbarian hide and bone armour",
+  "clothes": "a fitted sleeveless cuirass of dark-rust boiled hide with rows of bone plates laced over the chest and ribs, one heavy bone-edged hide pauldron scored with old claw marks on the right shoulder, the left arm bare to a rust leather bracer; a short split skirt of hide strips over close trousers, thistle-purple wool wrapped tightly from thigh to ankle, fur-lined boots",
+  "palette": [
+   [
+    "bone",
+    "#e6dcc0"
+   ],
+   [
+    "thistle purple",
+    "#6f4fb0"
+   ],
+   [
+    "dark rust",
+    "#8a3d20"
+   ]
+  ],
+  "kit": "a short bearded skinning axe and two steel jaw traps on a chain",
+  "variant": "steel jaw traps",
+  "work": "survival: runs the trap lines and skins the catch for hides"
+ }
+]

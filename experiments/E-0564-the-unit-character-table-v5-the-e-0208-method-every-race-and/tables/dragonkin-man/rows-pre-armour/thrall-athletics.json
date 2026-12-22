@@ -1,0 +1,230 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-1",
+  "name": "Dragonkin temple-porter thrall",
+  "archetypeFamily": "golden himbo",
+  "twist": "A sunny dragonkin temple porter who chose this service himself and loves every heavy load.",
+  "personality": "sunny, trusting, generous, tireless",
+  "expression": "a wide, open smile with bright eyes",
+  "face": "warm cinnamon scales with a pale peach muzzle and throat, a broad blunt snout, a strong square jaw, wide horns growing straight out to the sides, a shaggy blond mop of hair growing from his crown between the horns and falling over his brow, clear green eyes",
+  "body": "bara",
+  "bodyText": "huge bara build, massive shoulders and arms, deep scaled chest, sculpted abs, thick thighs, warm cinnamon scales with a pale peach chest and belly, a heavy cinnamon tail",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "tight wheat-coloured sackcloth shorts with slit sides and clay-brown patches on the hips, a flat folded bone-coloured waistband with nothing hanging from it, chest, belly and legs bare, barefoot",
+  "palette": [
+   [
+    "wheat",
+    "#c9ad74"
+   ],
+   [
+    "clay",
+    "#9a6a4a"
+   ],
+   [
+    "bone",
+    "#d8ccb0"
+   ]
+  ],
+  "kit": "two full wooden water buckets with rope handles, carried on one arm",
+  "variant": "water buckets",
+  "work": "Athletics: hauls water for the Work Yard",
+  "disposition": "Willing",
+  "before": "A temple porter who carried water and offerings",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "two full wooden water buckets on one arm",
+  "keepsake": "",
+  "lowerGarment": "tight wheat-coloured sackcloth shorts with slit sides and clay-brown patches on the hips"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-2",
+  "name": "Dragonkin shipbreaker thrall",
+  "archetypeFamily": "berserker",
+  "twist": "A furious dragonkin shipbreaker who splits logs like old enemies and lunges at any guard nearby.",
+  "personality": "furious, reckless, fearless, stubborn",
+  "expression": "a burning glare with bared fangs",
+  "face": "deep crimson scales with a charcoal lower jaw and throat, a long angular snout, heavy brow ridges, jagged black horns, the left one broken to a stub, one thick jagged scar straight across the bridge of the muzzle, no head hair: rough crimson scales over his crown, blazing yellow eyes with slit pupils",
+  "body": "hunk",
+  "bodyText": "hard, sharply cut hunk build, wide shoulders, corded arms, tight scaled abs, narrow waist, crimson scales with a charcoal chest and belly, a spined crimson tail",
+  "mark": "face scar: one thick jagged cut straight across the bridge of the muzzle",
+  "heightCm": 188,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with trousers",
+  "clothes": "tight worn-black wool breeches torn open at both knees, a wide cracked red hide belt with nothing hanging from it, ash-grey rags wrapped round his knuckles, chest and belly bare, scuffed black ankle boots",
+  "palette": [
+   [
+    "worn black",
+    "#35302e"
+   ],
+   [
+    "cracked red",
+    "#86362c"
+   ],
+   [
+    "ash grey",
+    "#8d8781"
+   ]
+  ],
+  "kit": "a heavy splitting axe with a wedge-shaped iron head and a worn ash handle",
+  "variant": "splitting axe",
+  "work": "Athletics: splits logs in the Work Yard",
+  "disposition": "Violent",
+  "before": "A shipbreaker who tore old war galleys apart",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "One rough dark iron chain runs over his right shoulder and under his left arm, taut across his bare chest, with an iron manacle on each wrist joined by a chain and a spiked iron collar round his neck.",
+  "jobPiece": "a heavy splitting axe",
+  "keepsake": "",
+  "lowerGarment": "tight worn-black wool breeches torn open at both knees"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-3",
+  "name": "Dragonkin litter-bearer thrall",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A loyal dragonkin litter bearer who once carried a queen and now serves his master as faithfully.",
+  "personality": "loyal, dignified, attentive, steady",
+  "expression": "a soft, respectful smile with a warm gaze",
+  "face": "smooth silver-lilac scales with a white muzzle and throat, a long elegant snout, high cheek ridges, a firm jaw, neat pale horns swept back evenly, no head hair: smooth scales over his crown between the horns, calm plum-coloured eyes",
+  "body": "bara",
+  "bodyText": "tall, powerful bara build with an upright bearing, very broad shoulders, full scaled chest, sculpted abs, strong straight legs, silver-lilac scales with a white chest and belly, a long smooth tail",
+  "mark": "",
+  "heightCm": 197,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a faded-lilac linen tunic with short sleeves and a low standing neckband, fitted close over the chest and arms and tucked flat into straight, close slate-grey trousers, a plain undyed linen waist wrap, neatly mended seams, flat linen foot wraps",
+  "palette": [
+   [
+    "faded lilac",
+    "#988aa3"
+   ],
+   [
+    "linen",
+    "#cbbf9f"
+   ],
+   [
+    "slate",
+    "#626a70"
+   ]
+  ],
+  "kit": "a chest-high wooden carrying pole, padded at one end with linen",
+  "variant": "carrying pole",
+  "work": "Athletics: carries timber and heavy loads in the Work Yard",
+  "disposition": "Devoted",
+  "before": "A litter bearer who carried a queen",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A thin rawhide cord collar sits round his neck just above the neckband, its front smooth and plain all the way round.",
+  "jobPiece": "a chest-high padded carrying pole",
+  "keepsake": "a strip of royal violet ribbon tied round his left wrist"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-4",
+  "name": "Dragonkin barge-hauler thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A scornful dragonkin barge hauler who curses every lord and always takes the heavier end himself.",
+  "personality": "scornful, blunt, weary, secretly kind",
+  "expression": "a tired scowl with one brow ridge raised",
+  "face": "muddy teal scales with a yellow-grey muzzle and throat, a short, heavy, blunt snout, a wide jaw, deep lines beside the mouth, thick ridged horns curving down behind the jaw, no head hair: coarse scales over his crown, pale green eyes under low brow ridges",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick neck, sloping heavy shoulders, massive forearms, muddy teal scales with a yellow-grey chest and belly, a short thick tail",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose sailcloth-grey tunic to mid-thigh, blotched with tar brown, its wide neck edged with stitched rope, elbow-length sleeves, baggy dull-blue trousers rolled to the shin, barefoot",
+  "palette": [
+   [
+    "sailcloth grey",
+    "#9c9787"
+   ],
+   [
+    "tar brown",
+    "#43372e"
+   ],
+   [
+    "dull blue",
+    "#58687a"
+   ]
+  ],
+  "kit": "a thick coil of tarred hauling rope, held in one hand",
+  "variant": "hauling rope",
+  "work": "Athletics: drags and stacks logs in the Work Yard",
+  "disposition": "Resigned",
+  "before": "A barge hauler on a lord's toll river",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "Thick rope is bound round each wrist with a forearm's length of rope between them, and a rough hide collar tied with cord sits round his neck.",
+  "jobPiece": "a thick coil of hauling rope",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-5",
+  "name": "Dragonkin barrel-roller thrall",
+  "archetypeFamily": "joker",
+  "twist": "A big, joking dragonkin barrel roller who keeps the whole work yard laughing until sunset.",
+  "personality": "funny, friendly, hearty, hopeful",
+  "expression": "a big laughing grin with crinkled eyes",
+  "face": "bright lime-green scales with a lemon-yellow muzzle and throat, a short, broad, rounded snout, full cheeks, a short frill along the jaw, small cream-coloured curly horns, no head hair: smooth scales over his crown, merry copper eyes with laugh lines",
+  "body": "bear",
+  "bodyText": "broad, stocky bear build, thick arms, heavy soft chest, big solid belly, sturdy legs, lime-green scales with a lemon-yellow chest and belly, a stout green tail",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "shirtless bib breeches, bare flanks",
+  "clothes": "snug barrel-brown wool bib breeches worn pale at the knees, the bib rising to mid-chest on two broad shoulder straps with dented iron buckles, one square patch of faded green-and-yellow checked cotton on the bib and another on the left knee, no shirt beneath, so his arms, shoulders, flanks and upper chest are bare, battered brown work boots",
+  "palette": [
+   [
+    "faded green",
+    "#7d8f58"
+   ],
+   [
+    "washed yellow",
+    "#cdb45e"
+   ],
+   [
+    "barrel brown",
+    "#6f4c33"
+   ]
+  ],
+  "kit": "a small oak barrel with iron hoops, carried under one arm",
+  "variant": "oak barrel",
+  "work": "Athletics: rolls and stacks barrels in the Work Yard",
+  "disposition": "Cheerful survivor",
+  "before": "A barrel roller at a busy river brewery",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A plain rough iron cuff sits round each wrist, with no chain between them.",
+  "jobPiece": "a small oak barrel under one arm",
+  "keepsake": "",
+  "lowerGarment": "snug barrel-brown wool bib breeches worn pale at the knees"
+ }
+]

@@ -107,12 +107,12 @@
   "mark": "",
   "heightCm": 193,
   "bulge": "none",
-  "clothingFamily": "armored",
-  "clothingSubtype": "mail, barbarian",
-  "clothes": "rusted short-sleeved mail shirt ripped open from the breastbone down so his round belly shows, one wide dented iron plate on the left shoulder over a strip of faded ice-blue wool, thick raider-grey wool trousers with darned knees, a scuffed wide hide belt, battered hide boots bound with cord",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "half-plate, sleeveless raider's cuirass of jagged plates like cracked ice, battered",
+  "clothes": "a battered sleeveless raider's half-plate of rust-brown iron, big jagged flat plates riveted close together like a cracked ice floe, curving over his barrel chest and whole round belly and ending at the hips, buckled shut at both sides with thick scuffed-hide straps, worn ice-blue paint along every broken edge, one wide jagged iron plate capping each shoulder, a thick roll of raider-grey wool padding at the neck and armholes, heavy arms bare, thick raider-grey wool trousers with darned knees, battered hide boots bound with cord",
   "palette": [
    [
-    "rusted mail",
+    "rusted iron",
     "#7c5a47"
    ],
    [
@@ -197,9 +197,9 @@
   "mark": "",
   "heightCm": 181,
   "bulge": "large",
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "wrestling trunks, sword-belt harness",
-  "clothes": "two scuffed faded-black hide sword belts with buckles of dull steel crossed over a bare chest, fitted faded-black wool wrestling trunks with a frayed hem and a flat waistband, dull-yellow cloth wraps from ankle to knee, bare thighs, worn flat black shoes",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "padded arming jack, waist-length, slant-buckled, duelling master",
+  "clothes": "a thick faded-black padded arming jack quilted in wide lines that fan out from the waist to the shoulders, moulded to his chest and abs and ending at the waist, buckled shut on a slant from the left shoulder to the right hip with five dull steel buckles, a low collar open at the throat, dull-yellow piping worn through at the edges, padded sleeves ending above the elbow with one ripped at the seam, fitted faded-black wool wrestling trunks with a frayed hem and a flat waistband, bare thighs, dull-yellow cloth wraps from ankle to knee, worn flat black shoes",
   "palette": [
    [
     "faded black",

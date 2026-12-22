@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-1",
+  "name": "Elf thunderbolt racer",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A fearless elf who races his own thunderbolts to reach anyone in trouble.",
+  "personality": "fearless, passionate, impulsive, generous",
+  "expression": "a wide, fired-up grin with bright, eager eyes",
+  "face": "golden-tan skin, long pointed ears swept back, spiky upswept yellow hair, electric blue eyes, thick angled yellow brows, a straight nose and a strong square jaw",
+  "body": "hunk",
+  "bodyText": "athletic muscular build, broad golden-tan chest, defined abs, powerful runner's thighs and calves",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "festival loincloth with a short open jacket",
+  "clothes": "a short bolt-blue festival jacket ending at the ribs, hanging open over the bare chest, its wide elbow-length sleeves and hem edged in thunder-gold zigzags, a snug hot-white cotton loincloth tied at the back with a thick twisted thunder-gold cord, bare abs, hips and legs, gold strapped sandals with small white wings at the ankles",
+  "palette": [
+   [
+    "thunder gold",
+    "#fbd02f"
+   ],
+   [
+    "bolt blue",
+    "#2457d6"
+   ],
+   [
+    "hot white",
+    "#fafcff"
+   ]
+  ],
+  "kit": "gold-soled winged sandals charged with crackling blue-white lightning for his kicks",
+  "variant": "lightning-charged kicks",
+  "work": "Athletics: hauls water and stacks split logs in the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-2",
+  "name": "Elf storm priest",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A gloomy elf storm priest without a temple who insults the sky and still saves villages.",
+  "personality": "gloomy, sarcastic, stubborn, secretly kind",
+  "expression": "a sour half-smile under a tired, unimpressed stare",
+  "face": "fair, cool-toned skin, long pointed ears, long wet dark grey hair clinging to his cheeks and neck, dark stubble, pale violet eyes with faint shadows beneath, a long narrow nose, sharp cheekbones and a lean hard jaw",
+  "body": "hunk",
+  "bodyText": "strong, well-muscled build, fair skin, broad shoulders, firm chest and solid arms",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "hooded robe with greatcloak",
+  "clothes": "a heavy ankle-length storm-violet hooded greatcloak darkened by rain, over a loose, soaked rain-grey wool robe with long sleeves and a high folded collar, a broad wet-stone grey hide belt with a plain copper buckle, sturdy dark boots",
+  "palette": [
+   [
+    "rain grey",
+    "#596470"
+   ],
+   [
+    "storm violet",
+    "#52407f"
+   ],
+   [
+    "wet stone",
+    "#a3a7a6"
+   ]
+  ],
+  "kit": "a shoulder-high bent copper storm rod with violet-white lightning crawling around its crooked tip",
+  "variant": "bent storm rod",
+  "work": "Lore: copies old weather records and worn scrolls as a scribe in the library"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-3",
+  "name": "Elf lightning-tower guardian",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent elf tower guardian who takes each lightning strike on his own armour.",
+  "personality": "silent, steadfast, patient, protective",
+  "expression": "a calm, unmoving stare with a firm closed mouth",
+  "face": "warm brown skin, long pointed ears, short white hair swept up from the brow, glowing white-blue eyes, heavy white brows, a broad straight nose, high cheekbones and a massive clean-shaven jaw",
+  "body": "bara",
+  "bodyText": "towering, massively muscled build, warm brown skin, huge shoulders and chest, sculpted abs, thick arms and thighs",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "ribbed full plate",
+  "clothes": "heavy olive-bronze full plate with raised live-copper ribs curving over the chest and thighs, broad rounded shoulder plates each set with three short copper spines, a low open gorget showing his brown neck, oversized copper-knuckled gauntlets, thick greaves, thin spark-cyan light glowing along the seams, no helmet",
+  "palette": [
+   [
+    "olive bronze",
+    "#6a6a2c"
+   ],
+   [
+    "live copper",
+    "#d27a45"
+   ],
+   [
+    "spark cyan",
+    "#7fe6ff"
+   ]
+  ],
+  "kit": "huge copper-knuckled gauntlets that drink in lightning and hold it as cyan sparks",
+  "variant": "lightning-drinking gauntlets",
+  "work": "Mining: breaks and hauls copper ore in the mine"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-4",
+  "name": "Elf lightning clockmaker",
+  "archetypeFamily": "genius scientist",
+  "twist": "A languid, gifted elf clockmaker who commands lightning through an engine of glass and copper.",
+  "personality": "languid, brilliant, curious, dry-humoured",
+  "expression": "a sleepy, knowing smile with half-lowered eyes",
+  "face": "smooth deep brown skin, long slim pointed ears, black hair in a loose half-bun with long strands falling around his face, drooping dark eyes with long lashes, fine arched brows, a slender nose, full lips and a narrow adult jaw",
+  "body": "lean",
+  "bodyText": "lean, lightly muscled build, smooth deep brown skin, narrow waist, long toned arms and legs",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide bib-breeches",
+  "clothes": "coil-purple soft hide bib-breeches laced close down both sides from ribs to ankle, over a thin glass-mint knit shirt with a wide neck baring his collarbones and tight long sleeves, fine dark gloves with wire-copper fingertips, a slim copper-buckled belt, soft purple ankle boots",
+  "palette": [
+   [
+    "coil purple",
+    "#5d3a9b"
+   ],
+   [
+    "wire copper",
+    "#c98748"
+   ],
+   [
+    "glass mint",
+    "#c4efe0"
+   ]
+  ],
+  "kit": "a compact hand-cranked engine of copper coils and a spinning glass globe full of lightning, with a folding wooden stool-pack to carry it",
+  "variant": "glass-globe engine",
+  "work": "Crafting: carves wooden gears and clock cases in the workshop"
+ }
+]

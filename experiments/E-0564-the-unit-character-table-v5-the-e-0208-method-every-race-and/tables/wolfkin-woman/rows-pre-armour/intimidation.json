@@ -1,0 +1,254 @@
+[
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-1",
+  "name": "Wolfkin arena champion trainer",
+  "archetypeFamily": "rival",
+  "twist": "A fiercely competitive wolfkin former arena champion who trains gladiators hard to beat one rival school.",
+  "personality": "competitive, proud, demanding, loyal to her fighters",
+  "expression": "a hard, challenging stare with one corner of the mouth raised",
+  "face": "a strong, handsome adult face with light olive skin, high cheekbones, a firm square chin, a straight Roman-bridged nose and dark straight brows; her left eye scarred half-closed under a pale healed line, the right a clear steel-grey; dark auburn hair in one thick braid laid over the shoulder, short loose strands at the temples; reddish-brown wolf ears",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs over solid shoulders and powerful arms; light olive skin; a thick reddish-brown wolf tail",
+  "mark": "eye: left eye scarred half-closed under a pale healed line",
+  "heightCm": 174,
+  "clothingFamily": "armored",
+  "clothingSubtype": "gladiator manica and strap harness",
+  "clothes": "a polished steel shoulder pauldron and segmented arm guard on the right arm, deep-wine leather straps crossing the chest over a fitted laurel-green leather breastband, a wide steel-studded belt, a short war skirt of deep-wine leather strips over fitted laurel shorts, steel greaves and laced sandals; the left arm, midriff and thighs bare",
+  "palette": [
+   [
+    "polished steel",
+    "#b8bec6"
+   ],
+   [
+    "laurel",
+    "#5d8f3a"
+   ],
+   [
+    "deep wine",
+    "#5a1630"
+   ]
+  ],
+  "kit": "a worn iron arena trident with a leather-wrapped shaft and a weighted fighter's net at her belt",
+  "variant": "arena trident",
+  "work": "Intimidation: trains the gladiators in the Training Pit"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-2",
+  "name": "Wolfkin thrall master",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm, unshakable wolfkin thrall master who keeps every captive fed and obedient with one look.",
+  "personality": "warm, steady, firm, protective, unshakable",
+  "expression": "a calm, knowing half-smile with steady, unblinking eyes",
+  "face": "a long, striking adult face with warm olive skin, a strong high-bridged nose, sharply arched dark brows, defined cheekbones and full dark-rose lips with a small mole on the chin; steady amber eyes with heavy dark lashes; thick dark auburn hair twisted into a heavy loose bun at the crown, held with plain iron pins, a long side-swept fringe falling past one cheek; tall russet wolf ears with darker tips",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, strong rounded arms; warm olive skin over the shoulders and throat; a thick bushy russet wolf tail",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "coat-dress open over a laced bodice",
+  "clothes": "a long wine-plum leather coat-dress with a high standing collar and long fitted sleeves, cut open in a deep V to the waist over a smoke-lavender bodice laced up the front with copper cord that shows cleavage, a wide copper-buckled plum belt with nothing hanging from it, the floor-length skirt split at the front to mid-thigh over opaque smoke-lavender stockings, and tall plum leather heeled boots",
+  "palette": [
+   [
+    "wine plum",
+    "#6a2340"
+   ],
+   [
+    "copper",
+    "#c2763c"
+   ],
+   [
+    "smoke lavender",
+    "#b7a9c9"
+   ]
+  ],
+  "kit": "a heavy iron ring of cell keys and a coiled black leather whip with a copper-capped handle",
+  "variant": "iron key ring and coiled whip",
+  "work": "Intimidation: thrall master who runs the thralls' quarters, sees to their meals and keeps order"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-3",
+  "name": "Wolfkin pit falls trainer",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, gentle wolfkin pit trainer who teaches new fighters to fall safely and never raises her voice.",
+  "personality": "gentle, patient, steady, protective",
+  "expression": "a calm, kind half-smile with soft eyes",
+  "face": "a broad, open adult face with deep warm brown skin, a wide square jaw, high full cheekbones, a broad nose and full lips; warm amber-brown eyes under thick level brows; thick black curls gathered in a round low puff at the nape; black wolf ears with a grey saddle",
+  "body": "thick",
+  "bodyText": "heavy-set and soft, broad strong shoulders, a round belly, broad hips and thick thighs; deep warm brown skin; a full black wolf tail with a grey saddle",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide wrestling suit",
+  "clothes": "a sleeveless sky-blue hide wrestling suit with a high round neck, laced up both sides with mustard cord and cut at mid-thigh, thick forest-charcoal padded shoulder guards, mustard cloth wraps from ankle to knee and soft charcoal wrestling boots; arms and thighs bare",
+  "palette": [
+   [
+    "sky blue",
+    "#79a9d6"
+   ],
+   [
+    "mustard",
+    "#c9a02a"
+   ],
+   [
+    "forest charcoal",
+    "#2e3a33"
+   ]
+  ],
+  "kit": "a long ash training staff padded at both ends with charcoal cloth",
+  "variant": "padded training staff",
+  "work": "Intimidation: the Training Pit's trainer, teaching new fighters to fall and grapple safely"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-4",
+  "name": "Wolfkin sword trainer",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A drowsy wolfkin former sellsword who trains pit fighters lazily and disarms them with barely a step.",
+  "personality": "lazy, unhurried, sharp-eyed, dryly amused, skilled",
+  "expression": "a sleepy, lopsided smirk under heavy lids",
+  "face": "a narrow, angular adult face with sun-browned skin, a long straight nose, a sharp jaw, thin straight brows and a wide, crooked mouth; heavy-lidded gold eyes; long straight black hair pulled into a loose high tail that hangs to her waist, a few strands falling across her face; tall black wolf ears tilted lazily back",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, strong thighs and a lean, defined stomach; sun-browned skin over the arms, midriff and legs; a long healed slash across her bare stomach; a sleek black wolf tail",
+  "mark": "body scar: a long healed slash across her bare stomach",
+  "heightCm": 178,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "open short jacket over a chest band with shorts",
+  "clothes": "a cropped worn-indigo cotton jacket hanging open with its sleeves shoved past the elbows, over a persimmon cloth band wrapped tightly round the chest, a bare midriff, low-slung straw-grey linen shorts on a knotted persimmon sash, persimmon cloth wraps from ankle to mid-calf, and worn flat straw sandals",
+  "palette": [
+   [
+    "persimmon",
+    "#e2702f"
+   ],
+   [
+    "worn indigo",
+    "#2e3f6b"
+   ],
+   [
+    "straw grey",
+    "#b9b49c"
+   ]
+  ],
+  "kit": "a long, blunt straight wooden training sword of dark oak with a cord-wrapped grip",
+  "variant": "blunt wooden training sword",
+  "work": "Intimidation: Training Pit trainer who spars with new pit fighters and teaches them to keep their guard"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-5",
+  "name": "Wolfkin yellow-sashed enforcer",
+  "archetypeFamily": "blind loyalist",
+  "twist": "An obedient wolfkin enforcer who stands beside the thrall master and carries out each word exactly.",
+  "personality": "obedient, devoted, disciplined, unquestioning",
+  "expression": "attentive and still, wide steady eyes, chin level",
+  "face": "golden skin, a neat adult face with smooth flat cheeks, a small straight nose and a firm closed mouth, unblinking red-brown eyes with short dark lashes, blunt black hair cut in a clean line at the jaw with a straight fringe, stiffly upright black wolf ears",
+  "body": "slender",
+  "bodyText": "golden skin, lean and straight-backed with a narrow waist, slim toned arms and long legs, a tidy black wolf tail",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted enforcer's livery tunic",
+  "clothes": "livery-blue hip-length tunic tailored close to the body, a high white-edged collar, hidden side fastening and long tight sleeves, a broad signal-yellow sash wound flat round the waist, fitted cold-white trousers, white gloves, polished dark blue knee boots",
+  "palette": [
+   [
+    "livery blue",
+    "#5f7396"
+   ],
+   [
+    "signal yellow",
+    "#f5d23c"
+   ],
+   [
+    "cold white",
+    "#f0f3f5"
+   ]
+  ],
+  "kit": "a straight dark-wood baton bound with iron bands, and a pair of iron shackles",
+  "variant": "iron-bound baton",
+  "work": "Intimidation: thrall master's enforcer, escorting thralls and carrying out punishments"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-6",
+  "name": "Wolfkin pit brawler",
+  "archetypeFamily": "delinquent",
+  "twist": "A grinning wolfkin gang fighter who teaches dirty tricks in the Training Pit and cheers every comeback.",
+  "personality": "rowdy, cheeky, bold, generous",
+  "expression": "a wide, crooked grin with one brow raised",
+  "face": "light brown skin, a lively adult face with a pointed chin, a slightly upturned nose and a wide mouth, mischievous yellow-green eyes lined in black, tousled collarbone-length black hair with bright lime tips thrown to one side, the other side shaved close, ragged-furred black wolf ears with steel hoop earrings",
+  "body": "curvy",
+  "bodyText": "light brown skin, an hourglass figure with a full bust, a clear waist, round hips and a firm bare stomach, a scruffy black wolf tail",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped jerkin with short breeches",
+  "clothes": "cropped sleeveless violet hide jerkin laced shut with lime cord, bare midriff and arms, a gunpowder-grey chain belt slung low, short grey breeches slashed at the thighs with lime lining showing through, one violet knee guard, scuffed grey ankle boots",
+  "palette": [
+   [
+    "violet hide",
+    "#6e3a99"
+   ],
+   [
+    "lime",
+    "#b5d334"
+   ],
+   [
+    "gunpowder grey",
+    "#4b4c52"
+   ]
+  ],
+  "kit": "lime cloth wraps padded over both sets of knuckles, and a short cloth-wrapped training chain",
+  "variant": "knuckle wraps and chain",
+  "work": "Intimidation: Training Pit trainer, teaching dirty fighting and nerve"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-7",
+  "name": "Wolfkin khaki taskmaster",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A cold, businesslike wolfkin taskmaster who sets the thralls' quotas and tolerates neither cruelty nor delay.",
+  "personality": "cold, practical, fair, impatient",
+  "expression": "a cool, measuring look with a faint frown",
+  "face": "olive skin, a mature angular adult face with a strong nose, defined cheekbones and a firm unpainted mouth, hard amber-brown eyes under thick straight brows, short brown hair slicked straight back from the forehead, close-furred brown wolf ears",
+  "body": "curvy",
+  "bodyText": "olive skin, an hourglass figure with a full bust, a trim waist, round hips and firm thighs, a brushed brown wolf tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "military",
+  "clothingSubtype": "belted overseer's field coat",
+  "clothes": "khaki wool field coat with broad turned-back lapels, two rows of black buttons and burnt-orange collar facings, pulled in by a wide black leather belt and ending at mid-thigh, a black neckcloth, khaki riding breeches with a burnt-orange side stripe, black leather gloves and tall black riding boots",
+  "palette": [
+   [
+    "khaki",
+    "#9a8a5c"
+   ],
+   [
+    "black",
+    "#24221f"
+   ],
+   [
+    "burnt orange",
+    "#c9642a"
+   ]
+  ],
+  "kit": "a brass-framed sandglass on a belt chain, and a wooden-framed slate marked with plain tally strokes",
+  "variant": "sandglass and slate",
+  "work": "Intimidation: thrall master, setting the thralls' daily quotas and holding them to it"
+ }
+]

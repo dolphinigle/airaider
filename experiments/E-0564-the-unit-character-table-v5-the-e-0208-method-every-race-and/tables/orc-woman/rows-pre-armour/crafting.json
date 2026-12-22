@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-1",
+  "name": "Orc scaffold carpenter",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A dependable orc who builds ladders and scaffolds and tests every rung before anyone climbs.",
+  "personality": "dependable, careful, hardworking, honest",
+  "expression": "an open, earnest smile with attentive eyes",
+  "face": "an attractive adult orc woman's face with fresh green skin, darker green freckles over a short straight nose, full cheeks and a firm chin; small neat white tusks, long pointed ears, clear green eyes under straight blonde brows; dark blonde hair in a short tail at the back of the head, a few loose strands at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, strong forearms and capable hands, smooth fresh green skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "carpenter's work dress",
+  "clothes": "a forest green heavy wool work dress to mid-calf, belted at the waist with a broad pine yellow leather tool belt, over an off-white linen shirt buttoned to the collar with sleeves rolled above the elbows; pine yellow leather knee pads strapped over off-white wool stockings, sturdy brown ankle boots; only the forearms bare",
+  "palette": [
+   [
+    "pine yellow",
+    "#dfb765"
+   ],
+   [
+    "forest green",
+    "#2f5d40"
+   ],
+   [
+    "off-white",
+    "#efe8d8"
+   ]
+  ],
+  "kit": "a square-headed wooden carpenter's mallet and a broad steel wood chisel, with wooden pegs in the belt pouch",
+  "variant": "mallet and chisel",
+  "work": "Crafting: builds ladders and scaffolds in the carpentry workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-2",
+  "name": "Orc shieldwright",
+  "archetypeFamily": "tomboy",
+  "twist": "A patient, dry-humoured orc who once held the shield wall and now builds sturdy wooden shields.",
+  "personality": "patient, dry-humoured, easy-going, sturdy",
+  "expression": "a lopsided half-smile with one brow raised",
+  "face": "a handsome adult orc woman's face with moss green skin, a square jaw, a strong blunt nose and a wide mouth; thick medium tusks, pointed ears with a plain steel ring in one, level orange eyes under heavy black brows; blue-black hair pulled back into a thick stubby plait at the nape",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle with broad firm shoulders, strong bare arms, a flat hard stomach and powerful calves, moss green skin",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bib top with a work kilt",
+  "clothes": "a thick orange leather bib top, high at the neck and cropped above the waist, tied behind with two birch-coloured cords; a steel blue heavy wool work kilt to the knee with a wide birch-coloured leather belt; laced brown boots with steel blue wool socks; bare arms, back, waist and knees",
+  "palette": [
+   [
+    "orange",
+    "#e27a2c"
+   ],
+   [
+    "steel blue",
+    "#5b7fa6"
+   ],
+   [
+    "birch",
+    "#ead9b5"
+   ]
+  ],
+  "kit": "a two-handled drawknife and a half-finished round shield of pale birch boards with a plain iron boss",
+  "variant": "drawknife and shield boards",
+  "work": "Crafting: shapes and joins wooden shields in the carpentry workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-3",
+  "name": "Orc roof-post carver",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A quiet, steady orc who carves the great roof posts and lets her chisels speak.",
+  "personality": "quiet, steady, focused, proud of her craft",
+  "expression": "a calm, level gaze with closed lips",
+  "face": "a striking mature adult orc woman's face with slate grey-green skin, a long oval shape, high sharp cheekbones, a long straight nose and hollow cheeks; slim upright tusks, long pointed ears, deep-set dark eyes under thin grey brows; iron-grey hair drawn smoothly back from a high forehead into one long braid down to the waist",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light wiry muscle in the arms and shoulders, slate grey-green skin",
+  "mark": "",
+  "heightCm": 186,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "close hide coat-dress",
+  "clothes": "a lake blue soft hide coat-dress fitted close from its short standing collar to the ankle, closed down the front with cedar orange wooden toggles and split behind to the knee for walking; long tight sleeves with pale lichen stitched cuffs, a narrow cedar orange belt with a chisel loop, pale lichen close hose and flat dark boots; only the face and hands bare",
+  "palette": [
+   [
+    "cedar orange",
+    "#c4632d"
+   ],
+   [
+    "lake blue",
+    "#1e4a6e"
+   ],
+   [
+    "pale lichen",
+    "#c3cf8a"
+   ]
+  ],
+  "kit": "a broad curved wood gouge and a short-handled carving adze with a steel blade",
+  "variant": "gouge and adze",
+  "work": "Crafting: carves roof posts and beams in the carpentry workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-4",
+  "name": "Orc clog painter",
+  "archetypeFamily": "airhead",
+  "twist": "A sunny, dreamy orc who carves and paints bright wooden clogs and smiles at everyone who wears them.",
+  "personality": "sunny, dreamy, friendly, trusting",
+  "expression": "a wide, happy smile with a faraway look",
+  "face": "a lovely adult orc woman's face with light spring green skin, a heart shape with rosy full cheeks, a soft rounded nose and full lips; tiny rounded tusks, pointed ears with small yellow wooden bead earrings, large heavy-lashed pale blue eyes; fluffy strawberry-blonde waves past the shoulders, parted loosely in the middle",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, rounded bare shoulders and soft arms, light spring green skin",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-the-shoulder blouse",
+  "clothes": "a lemon cotton peasant blouse gathered on a drawstring and worn off both shoulders, with short puffed sleeves, under a sky blue laced waist-cinch; a full tulip red skirt to the knee with a sky blue painted-flower hem; bare legs and lemon wooden clogs painted with red tulips; bare shoulders, neckline, arms and calves",
+  "palette": [
+   [
+    "tulip red",
+    "#e2433f"
+   ],
+   [
+    "lemon",
+    "#f8e06a"
+   ],
+   [
+    "sky",
+    "#78c0ea"
+   ]
+  ],
+  "kit": "a long-handled curved clog-carving knife, a round paintbrush and three small clay pots of bright paint",
+  "variant": "clog knife and paints",
+  "work": "Crafting: carves and paints wooden clogs in the carpentry workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-5",
+  "name": "Orc throne carver",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A proud orc lady who carves thrones and beds and accepts only clients worthy of them.",
+  "personality": "proud, exacting, elegant, confident",
+  "expression": "a haughty little smile with the chin lifted",
+  "face": "a beautiful adult orc woman's face with deep emerald skin, a sculpted oval shape, a fine arched nose, a beauty spot beside dark wine-painted lips; neat tusks capped in polished gold, long pointed ears with gold drop earrings, cool gold eyes under thin high-arched brows; long wine-red ringlets falling over both shoulders, held back by a slim gold comb",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a tightly drawn waist and round hips, an upright neck and smooth shoulders, deep emerald skin",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "velvet bodice-gown",
+  "clothes": "a burgundy velvet gown with a boned, front-laced bodice and a square neckline edged in antique gold braid, fitted closely down to the knee and flaring to the ankle below; long close sleeves, rosewood-brown kid leather gauntlet gloves with gold-stitched cuffs, a thin antique gold chain belt and rosewood heeled shoes; the collarbones and upper chest bare",
+  "palette": [
+   [
+    "burgundy",
+    "#6e1731"
+   ],
+   [
+    "antique gold",
+    "#c79a3f"
+   ],
+   [
+    "rosewood",
+    "#8f4b3e"
+   ]
+  ],
+  "kit": "a flat-bladed gilder's knife, a small book of gold leaf and a roll of fine rosewood-handled carving chisels",
+  "variant": "gilding knife and chisels",
+  "work": "Crafting: carves and gilds thrones and fine beds in the carpentry workshop"
+ }
+]

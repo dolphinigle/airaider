@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-1",
+  "name": "Catkin four-seasons mage",
+  "archetypeFamily": "onee-san",
+  "twist": "A nurturing catkin who carries spring rain, summer fire and winter wind in gentle hands.",
+  "personality": "nurturing, patient, teasing, capable",
+  "expression": "a warm, knowing smile with soft eyes",
+  "face": "golden-tan skin, a mature oval face with full cheeks, a soft rounded nose and full lips; leaf-green eyes with slit pupils under gently arched brows; long, thick brown hair in loose waves, shading to green from the shoulders down; calico cat ears patched in white, orange and black",
+  "body": "voluptuous",
+  "bodyText": "tall and soft, a very full bust, wide hips, soft strong thighs, smooth golden-tan shoulders and back, a long calico tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-sided panelled tabard over a cropped bodice",
+  "clothes": "a sleeveless, open-sided tabard falling to the shins in four long silk panels, spring green and deep green in front, autumn rust and winter blue behind, joined at the shoulders by leaf-shaped bronze clasps and belted with a braided rust cord; under it a fitted, high-necked spring-green bodice cropped at the ribs, and wide winter-blue trousers gathered at the ankle; bare arms and bare sides at the waist, flat laced sandals",
+  "palette": [
+   [
+    "spring green",
+    "#a0d468"
+   ],
+   [
+    "autumn rust",
+    "#b9501f"
+   ],
+   [
+    "winter blue",
+    "#8db9e8"
+   ]
+  ],
+  "kit": "magic of the four seasons: a drifting ring of spring raindrops, small summer flames, red autumn leaves and snowflakes",
+  "variant": "four-seasons magic",
+  "work": "Nature: waters, warms and shelters the seedbeds and orchard trees of the farm"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-2",
+  "name": "Catkin apothecary mage",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A fretful catkin mage whose fire, water and wind always mix by accident and win anyway.",
+  "personality": "anxious, clever, kind, clumsy, persistent",
+  "expression": "a worried, wobbly smile with raised brows and a faint blush",
+  "face": "fair skin, a slim adult face with high cheekbones, a narrow straight nose and a pointed chin; large round amber eyes under thin, worried brows; long blue-grey hair in two braids coming loose, with stray strands around her cheeks; cream cat ears with darker grey-brown points",
+  "body": "slender",
+  "bodyText": "slim and long-legged, a narrow waist, light muscle, fair skin, a thin cream tail with a dark tip",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "apothecary-mage's robe",
+  "clothes": "an oversized blue apothecary-mage's robe, buttoned from collar to shin, with very wide sleeves lined in orange and orange splashes along the hem; a cloud-white shirt collar and cuffs, a loose leather belt with small stoppered vials, a soft blue pointed hat with a low, folded-over tip, and brown ankle boots",
+  "palette": [
+   [
+    "robe blue",
+    "#4466aa"
+   ],
+   [
+    "spilled orange",
+    "#f59a55"
+   ],
+   [
+    "cloud",
+    "#ecebe6"
+   ]
+  ],
+  "kit": "four wobbling, fist-sized orbs of fire, water, wind and steam, their edges spilling into each other",
+  "variant": "wobbling element orbs",
+  "work": "Alchemy: heats, cools and stirs the salves and potions in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-3",
+  "name": "Catkin sea-wind sailor",
+  "archetypeFamily": "free spirit",
+  "twist": "A wandering catkin sailor who whistles up wind, spray and sand and goes where they lead.",
+  "personality": "carefree, curious, bold, friendly",
+  "expression": "an open, easy grin with bright eyes",
+  "face": "sun-bronzed skin, a broad-cheeked face with a strong jaw, a wide smile and a small fang; ocean-blue eyes with pale lashes and straight, sun-lightened brows; long, wild, salt-bleached blonde waves parted to one side; sandy cat ears with small coral ear studs",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, firm sun-bronzed arms and shoulders, a long sandy tail",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth bodice and fitted breeches",
+  "clothes": "a pale sea-spray sailcloth bodice wrapped tight in overlapping bands and knotted at the back, with bare arms and shoulders; tight marine-blue breeches laced at the sides and ending below the knee, a narrow coral-red rope belt, coral cord wristbands, bare calves and flat deck shoes",
+  "palette": [
+   [
+    "sea spray",
+    "#b6e6e2"
+   ],
+   [
+    "coral reef",
+    "#f26b5b"
+   ],
+   [
+    "marine",
+    "#125a8c"
+   ]
+  ],
+  "kit": "a brass bosun's whistle on a coral cord that calls curling streams of wind, sea spray and golden sand",
+  "variant": "bosun's whistle magic",
+  "work": "Negotiation: trades shells, salt and foreign cloth for the company at the trading post"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-4",
+  "name": "Catkin elemental duchess",
+  "archetypeFamily": "ojou-sama",
+  "twist": "An imperious catkin duchess who commands four elements like servants and expects prompt obedience.",
+  "personality": "imperious, proud, composed, exacting, fair",
+  "expression": "a cool, superior half-smile with a lifted chin",
+  "face": "light brown skin, a long, elegant adult face with sculpted cheekbones, a high-bridged nose and dark painted lips; narrow teal eyes with slit pupils under fine, high brows; straight, glossy dark plum hair falling to the waist, with a centre parting under a small silver tiara; sable-brown cat ears with ruby drop earrings",
+  "body": "curvy",
+  "bodyText": "a tall hourglass figure, a full bust, a clear waist, round hips, smooth light brown shoulders, a sleek sable tail",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open court coat over a bare-shouldered gown",
+  "clothes": "a long duchess-teal court coat with a stiff standing collar, silver embroidery and ruby lining, worn fully open and low on the arms to show her bare shoulders; under it a narrow opal-white silk column gown with a straight, boned neckline and a front slit to mid-thigh; a slim ruby belt and white heeled shoes",
+  "palette": [
+   [
+    "duchess teal",
+    "#0a7f86"
+   ],
+   [
+    "ruby",
+    "#c7153f"
+   ],
+   [
+    "opal white",
+    "#eef5f0"
+   ]
+  ],
+  "kit": "four large floating cut gems in silver settings, a ruby holding fire, a sapphire holding water, a clear crystal holding wind and a topaz holding stone",
+  "variant": "gem-bound elements",
+  "work": "Leadership: acts as steward, assigning duties and checking that every order in the keep is carried out"
+ }
+]

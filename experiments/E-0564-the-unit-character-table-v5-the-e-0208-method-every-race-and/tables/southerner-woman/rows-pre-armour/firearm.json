@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-1",
+  "name": "Mediterranean harbour-militia captain",
+  "archetypeFamily": "born leader",
+  "twist": "A bold Mediterranean harbour-militia captain who fights with a pistol-sword and shares every prize with her company.",
+  "personality": "bold, generous, decisive, warm, commanding",
+  "expression": "a confident half-smile, chin raised",
+  "face": "a Mediterranean face with light olive skin, a strong straight nose, full lips and dark arched brows; long glossy dark-brown curls falling from under a wide plumed hat; clear green eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; warm light olive shoulders and arms",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-front top: a short bolero over a low corset",
+  "clothes": "a cropped royal-blue bolero jacket with slashed puffed sleeves worn open over an oxblood laced corset with a low square neckline, high-waisted cream breeches, tall brown cuffed boots, a wide royal-blue hat with a cream plume",
+  "palette": [
+   [
+    "royal blue",
+    "#2a4aa0"
+   ],
+   [
+    "cream gold",
+    "#f0d890"
+   ],
+   [
+    "oxblood",
+    "#6a1e24"
+   ]
+  ],
+  "kit": "a flintlock pistol-sword: a basket-hilted sabre with a pistol barrel along its back",
+  "variant": "pistol-sword",
+  "work": "leadership: recruiter, signing on new mercenaries",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-2",
+  "name": "Desert gazelle hunter",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A calm Desert hunter who rests her long jezail on its forked stick and waits without a sound for the one shot.",
+  "personality": "calm, patient, watchful, quiet, steady",
+  "expression": "a level, unblinking gaze, lips closed",
+  "face": "a Desert face with warm brown skin, a fine high-bridged nose, high narrow cheekbones and long dark lashes; black hair hidden under a slate-grey headwrap with one loose tail at the nape; cool grey eyes",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle; warm brown hands and throat",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted crossover hunting kaftan",
+  "clothes": "a knee-length dune-pink suede hunting kaftan crossed over at the chest and fastened with olive toggles at the side, cut close to the ribs and hips with side slits, slate fur trim at the collar and cuffs, tight slate breeches, soft fur-lined boots, an olive leather bandolier of powder charges",
+  "palette": [
+   [
+    "dune pink",
+    "#d9a38a"
+   ],
+   [
+    "slate",
+    "#556070"
+   ],
+   [
+    "olive",
+    "#7a7a3a"
+   ]
+  ],
+  "kit": "a very long jezail musket with a curved inlaid stock and a forked wooden shooting rest",
+  "variant": "jezail with forked rest",
+  "work": "survival: hunting gazelle and dressing the hides",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-3",
+  "name": "Island harpoon-gun cook",
+  "archetypeFamily": "genki",
+  "twist": "A loud, happy Island cook who shoots big fish with her harpoon gun and feeds the whole camp.",
+  "personality": "loud, cheerful, tireless, generous, impulsive",
+  "expression": "a wide open grin, bright eyes",
+  "face": "an Island face with tanned golden-brown skin, a broad soft nose, round full cheeks and a wide mouth; a huge mass of wild light-brown curls held back by a raspberry headband; warm hazel eyes",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs; sun-tanned golden shoulders and belly",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "open pocketed waistcoat over a band top, short trunks",
+  "clothes": "a sleeveless tropical-green oiled-canvas fisher's waistcoat with many pockets worn open over a raspberry band top, bare midriff, loose sunflower-yellow drawstring trunks to mid-thigh, a powder flask on a rope belt, bare legs and rope sandals",
+  "palette": [
+   [
+    "tropical green",
+    "#2fa05a"
+   ],
+   [
+    "sunflower",
+    "#f5c518"
+   ],
+   [
+    "raspberry",
+    "#c2185b"
+   ]
+  ],
+  "kit": "a short brass flintlock harpoon gun with a barbed harpoon and a coiled line",
+  "variant": "flintlock harpoon gun",
+  "work": "cooking: grilling fish in the mess hall",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-4",
+  "name": "Tribal blunderbuss river bandit",
+  "archetypeFamily": "delinquent",
+  "twist": "A cocky Tribal river bandit who blasts away with a brass blunderbuss and grins through the smoke.",
+  "personality": "cocky, reckless, loud, loyal to her crew",
+  "expression": "a lopsided cocky grin, one brow raised",
+  "face": "a Tribal face, warm tanned skin, a long narrow face with a sharp chin, a straight slim nose, wide full lips, thick straight dark brows over heavy-lidded dark brown eyes; black hair shaved close on the left side, long thin twists falling over the right shoulder",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, strong thighs; warm tanned bare midriff, arms and shoulders",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bandoliers over a cropped bandeau with low breeches",
+  "clothes": "a cropped iron-grey hide bandeau riveted with small iron studs, two scorched-orange leather powder bandoliers crossed over it, bare midriff and arms, low-slung river-green canvas breeches cut off at the knee on a wide scorched-orange belt, iron-grey hide wraps from ankle to shin",
+  "palette": [
+   [
+    "river green",
+    "#3e7b6a"
+   ],
+   [
+    "scorched orange",
+    "#d4602a"
+   ],
+   [
+    "iron grey",
+    "#5c5f63"
+   ]
+  ],
+  "kit": "a short brass blunderbuss with a flared bell muzzle and a dark wooden stock",
+  "variant": "brass blunderbuss",
+  "work": "Athletics: hauls water barrels and stacks firewood in the Work Yard",
+  "heritage": "tribal",
+  "skin": "tanned",
+  "dress": "orcish"
+ }
+]

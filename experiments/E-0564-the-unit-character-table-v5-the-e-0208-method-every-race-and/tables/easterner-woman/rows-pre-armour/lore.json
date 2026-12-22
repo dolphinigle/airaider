@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-1",
+  "name": "Japanese scroll archivist",
+  "archetypeFamily": "kuudere",
+  "twist": "A quiet Japanese archivist who remembers every scroll's place and prefers them to conversation.",
+  "personality": "quiet, exact, reserved, observant, loyal",
+  "expression": "calm and unreadable, a level gaze over her spectacles",
+  "face": "a Japanese face, pale fair skin, a slim oval adult face with a small straight nose and a fine pointed chin; single-lidded light grey eyes behind round thin-rimmed spectacles; straight black hair in a long hime cut, blunt bangs and cheek-length sidelocks, the rest falling smooth down her back",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, slim shoulders, pale fair skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "scholar's kimono and overcoat",
+  "clothes": "a pale celadon scholar's kimono closed neatly at the throat, a plain dusty brick sash, a loose ankle-length mist-blue overcoat worn open over it, its wide sleeves tied back with brick-red cords to show her slim forearms, white split-toed socks and flat sandals",
+  "palette": [
+   [
+    "pale celadon",
+    "#bfe0c0"
+   ],
+   [
+    "dusty brick",
+    "#a8574a"
+   ],
+   [
+    "mist blue",
+    "#9db4dc"
+   ]
+  ],
+  "kit": "a slim bamboo writing brush and a bundle of rolled, blank-backed scrolls tied with brick-red cord",
+  "variant": "archive scrolls",
+  "work": "Lore: archivist, sorting, copying and keeping the company's scrolls in the archive",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-2",
+  "name": "Chinese tavern-tale barkeep",
+  "archetypeFamily": "airhead",
+  "twist": "A sweet, vague Chinese barkeep who mixes up her legends but pours with a lovely smile.",
+  "personality": "sweet, dreamy, generous, easily distracted",
+  "expression": "a soft, open smile with slightly faraway eyes",
+  "face": "a Chinese face, light tan skin, a round-cheeked adult face with a soft low-bridged nose, full lips and a dimple in each cheek; large round brown eyes under soft arched brows; caramel hair in big loose curls spilling past her shoulders, gold hoop earrings",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, smooth light tan shoulders and arms",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder blouse with an open skirt",
+  "clothes": "a bright mango blouse worn off both shoulders and knotted at the front, short puffed sleeves, a strip of bare waist, a fuchsia sash hung with small gold coins, a long palm-green skirt open at one side to mid-thigh over a fuchsia underskirt, flat gold-strapped sandals",
+  "palette": [
+   [
+    "mango",
+    "#ffb02e"
+   ],
+   [
+    "fuchsia",
+    "#d42a8b"
+   ],
+   [
+    "palm green",
+    "#2f7d4a"
+   ]
+  ],
+  "kit": "a round-bellied glazed wine jug and a small stack of clay cups",
+  "variant": "wine jug",
+  "work": "Lore: barkeep, pouring drinks and telling old legends in the tavern",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-3",
+  "name": "Japanese cursed-relic curator",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A dramatic Japanese curator who claims the cursed relics chose her as their rightful keeper.",
+  "personality": "dramatic, proud, passionate, knowledgeable, sincere",
+  "expression": "a grand, knowing half-smile with gleaming eyes",
+  "face": "a Japanese face, pale fair skin, a sharp heart-shaped adult face with high cheekbones and a slender nose; upswept dark violet eyes lined in black, thin arched brows, dark plum lips; long black hair in feathered layers fading to violet at the ends, a long fringe swept to one side",
+  "body": "slender",
+  "bodyText": "tall and lithe, long shapely legs, a narrow waist, light muscle, pale fair shoulders and thighs",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "high-cut leotard with stockings",
+  "clothes": "a raven-black high-cut silk leotard, opaque and closely fitted, under a broad collar of overlapping silver leaves, black thigh-high stockings with silver leaf garters and a band of bare thigh above them, a floor-length sheer poison-green gauze robe worn open, white gloves and black heeled ankle boots",
+  "palette": [
+   [
+    "raven black",
+    "#15131b"
+   ],
+   [
+    "silver",
+    "#bfc6d4"
+   ],
+   [
+    "poison green",
+    "#58c13b"
+   ]
+  ],
+  "kit": "a large round crystal lens on a silver handle and a small glass-sided relic case holding a tarnished black ring",
+  "variant": "crystal lens",
+  "work": "Lore: curator, examining, sealing and displaying cursed relics in the museum",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-4",
+  "name": "Korean camp chronicler",
+  "archetypeFamily": "sweetheart",
+  "twist": "A patient Korean storyteller who records the camp's history and reads aloud to the wounded.",
+  "personality": "patient, gentle, attentive, steadfast",
+  "expression": "a tender, listening smile",
+  "face": "a Korean face, fair skin with a light natural flush, a soft oval adult face with smooth wide cheekbones, a small rounded nose and straight gentle brows; warm brown eyes with a faint crease beneath them when she smiles; warm brown hair in soft shoulder-length waves, parted at the side and tucked behind one ear",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, fair skin",
+  "mark": "",
+  "heightCm": 160,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted hanbok jacket and straight skirt",
+  "clothes": "a dusty pink hanbok jacket in soft brushed cotton, cut close through the waist with snug wrist-length sleeves, a white collar edge and a long cocoa ribbon tie, a straight ankle-length sage skirt fitted smoothly from the waist, a narrow cocoa belt with a small pouch, cocoa cloth shoes",
+  "palette": [
+   [
+    "dusty pink",
+    "#d9a0a3"
+   ],
+   [
+    "sage",
+    "#93a886"
+   ],
+   [
+    "deep cocoa",
+    "#4f3328"
+   ]
+  ],
+  "kit": "a thick thread-bound chronicle with a plain cocoa cover and a rolled cloth case of brushes",
+  "variant": "bound chronicle",
+  "work": "Lore: scribe, writing the camp chronicle and reading it aloud to the wounded",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-5",
+  "name": "Chinese noble-house scholar",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A haughty Chinese scholar of noble houses who corrects everyone's history with great satisfaction.",
+  "personality": "haughty, learned, confident, exacting, elegant",
+  "expression": "a raised chin and a small, satisfied smile",
+  "face": "a Chinese face, fair skin, an elegant adult face with a high smooth forehead, a refined straight nose and a defined jaw; cool brown phoenix eyes with cinnabar shadow at the outer corners, slim high brows, cinnabar lips; glossy black hair in tall looped buns set with gold flowers, two long locks framing her neck",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, a long neck and smooth fair shoulders",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-shouldered hanfu",
+  "clothes": "a grand imperial yellow silk hanfu worn open off both shoulders over a cinnabar bodice wrapped straight across and fully lined, very wide floor-sweeping sleeves edged in porcelain-blue cloud embroidery, a high broad cinnabar sash with a gold clasp, a long flowing yellow skirt with a porcelain-blue underlayer, embroidered silk slippers",
+  "palette": [
+   [
+    "imperial yellow",
+    "#f2b90f"
+   ],
+   [
+    "cinnabar",
+    "#c23b22"
+   ],
+   [
+    "porcelain blue",
+    "#7fa6dc"
+   ]
+  ],
+  "kit": "a slender carved ivory pointer and a wide silk scroll of painted family crests, pictures only",
+  "variant": "ivory pointer",
+  "work": "Lore: scholar, keeping and teaching the family histories of noble houses in the library",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ }
+]

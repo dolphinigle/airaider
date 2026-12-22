@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-1",
+  "name": "Korean poison expert",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A practical Korean poison expert who asks only for the dose, the hour and the payment.",
+  "personality": "practical, cold, precise, unsentimental",
+  "expression": "a flat, level stare, lips closed",
+  "face": "a Korean face with pale fair skin, high smooth cheekbones, a slim straight nose and a defined jaw; flat dark single-lidded eyes under straight brows; black hair in a blunt jaw-length cut, parted at the side and tucked behind one ear; muted rose lips",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, pale fair skin on her shoulders and upper arms",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide apron-dress",
+  "clothes": "a sleeveless apron-dress of matt oil-black hide, high at the neck and laced close down both sides with acid-yellow cord, narrow to just below the knee, with a cold-blue cloth sash at the waist, long black hide gloves past the elbow and plain black ankle boots; shoulders and upper arms bare",
+  "palette": [
+   [
+    "oil black",
+    "#1d2022"
+   ],
+   [
+    "acid yellow",
+    "#d4d62a"
+   ],
+   [
+    "cold blue",
+    "#5a86a8"
+   ]
+  ],
+  "kit": "a small stone mortar and pestle, a slim glass dropper and a flat hide case of stoppered poison vials",
+  "variant": "mortar and dropper",
+  "work": "Alchemy: grinds and measures poisons for the company's blades and bolts",
+  "heritage": "korean",
+  "skin": "pale fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-2",
+  "name": "Chinese perfume maker",
+  "archetypeFamily": "airhead",
+  "twist": "A blissful Chinese perfume maker who forgets her recipes and still creates something wonderful.",
+  "personality": "blissful, forgetful, sweet, trusting",
+  "expression": "a dreamy, parted-lip smile",
+  "face": "a Chinese face with fair skin, a soft oval shape, full cheeks and a small rounded nose; dreamy light brown eyes with long lashes under soft arched brows; apricot hair in a smooth, loose side plait over one shoulder; full coral lips and small gold bell earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth fair skin on her midriff and shoulders",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped jacket with a low sarong",
+  "clothes": "a cropped hot-coral silk jacket with wide bell sleeves, tied in a firm double knot in front over a lilac silk band top, and a low-slung ankle-length lilac sarong patterned with honey-yellow flowers, held by a honey-yellow sash with small bells; flat silk sandals; the whole midriff bare",
+  "palette": [
+   [
+    "hot coral",
+    "#ff7d6e"
+   ],
+   [
+    "lilac",
+    "#c79be6"
+   ],
+   [
+    "honey",
+    "#f5c65a"
+   ]
+  ],
+  "kit": "a round blown-glass perfume bottle with a long stopper and a shallow basket of flower petals and scented soap cakes",
+  "variant": "perfume bottle, soaps",
+  "work": "Alchemy: blends perfume oils and presses scented soap for the camp and for sale",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-3",
+  "name": "Japanese camellia balm maker",
+  "archetypeFamily": "holy saint",
+  "twist": "A serene, kind Japanese balm maker who blends soothing oils for every aching soul and asks nothing back.",
+  "personality": "serene, kind, generous, patient, quietly steadfast",
+  "expression": "a calm, tender smile with softly hooded eyes",
+  "face": "a Japanese face, adult and gentle, fair skin with a warm peach undertone, a soft rounded face with full cheeks, gently hooded soft dark brown eyes under low feathered brows, a small rounded nose and full pale-rose lips; dark espresso-brown hair swept into a loose low bun at the nape, soft wisps framing her face, held by a single pale gold hairpin",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, fair smooth skin on her bare arms and collarbones, slim careful hands",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sleeveless crossed kosode with a deep neckline over hakama",
+  "clothes": "a sleeveless camellia-white linen kosode crossed low in front to a deep cleavage window, its edges trimmed with a narrow pale gold band, wrapped snug by a wide soft teal obi, over loose pale gold hakama trousers pleated to the ankle and plain white split-toe socks in straw sandals; arms, shoulders and neckline bare",
+  "palette": [
+   [
+    "camellia white",
+    "#f8f4ee"
+   ],
+   [
+    "pale gold",
+    "#e8cf7e"
+   ],
+   [
+    "soft teal",
+    "#6fb1a8"
+   ]
+  ],
+  "kit": "a small copper camellia-oil still with a coiled pipe, a slim glass dropper and a few lidded white ceramic balm pots",
+  "variant": "camellia-oil still",
+  "work": "Alchemy: presses and distils camellia oil and blends it into soothing balms and massage oils in the alchemy workshop",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-4",
+  "name": "Korean salve maker",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A worried but capable Korean salve maker who spills half her jars and labels the rest neatly.",
+  "personality": "anxious, capable, caring, clumsy",
+  "expression": "a worried, apologetic smile with a faint blush",
+  "face": "a Korean face with fair skin, a broad, gentle shape, soft cheekbones and a short straight nose; anxious brown eyes under raised, slightly slanted brows; dark blonde-dyed hair with brown roots in a loose bun, curls escaping at her temples and nape; natural pink lips",
+  "body": "curvy",
+  "bodyText": "a womanly hourglass figure, a full bust, a soft waist, round hips and sturdy calves, fair skin on her neck and forearms",
+  "mark": "",
+  "heightCm": 158,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "apothecary's smock",
+  "clothes": "a loose herb-green apothecary's smock with deep front pockets and sleeves pushed to the elbow, a chalk-white crossed hanbok collar showing at the neck, a short full chalk-white hanbok skirt below the hem, soft-brown leggings and soft-brown cloth shoes; only her neck and forearms show",
+  "palette": [
+   [
+    "herb green",
+    "#86b049"
+   ],
+   [
+    "chalk",
+    "#f1efe6"
+   ],
+   [
+    "soft brown",
+    "#a57b5a"
+   ]
+  ],
+  "kit": "a wooden tray of small clay salve jars with cloth lids and blank paper tags, and a broad wooden spatula",
+  "variant": "salve jars, spatula",
+  "work": "Alchemy: cooks and jars healing ointments and salves for the infirmary",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-5",
+  "name": "Chinese sleeping-draught blender",
+  "archetypeFamily": "femme fatale",
+  "twist": "A low-voiced, patient Chinese, once a court dancer, who blends sleeping draughts and captivates every buyer.",
+  "personality": "patient, seductive, observant, self-assured",
+  "expression": "a slow half-smile, eyes half-lidded",
+  "face": "a Chinese face with fair skin, a strong heart shape, high wide cheekbones and a fine high-bridged nose; long jade-green eyes with winged black liner under thin arched brows; copper hair cropped close to the head in polished waves; full dark-rose lips and long jade drop earrings",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a small waist, wide hips, soft strong dancer's thighs, smooth fair skin on her throat and hands",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted silk jacket and flared trousers",
+  "clothes": "a wasp-waisted peacock-blue silk jacket with a high collar, long tight sleeves and a slanted row of potion-green knot buttons, cut off at the hip, over dark-rose silk trousers that cling to the knee and flare wide to the floor, with peacock-blue heeled slippers; fully covered, every line showing",
+  "palette": [
+   [
+    "peacock blue",
+    "#0a4fa0"
+   ],
+   [
+    "potion green",
+    "#7ed957"
+   ],
+   [
+    "dark rose",
+    "#a8325e"
+   ]
+  ],
+  "kit": "a slim stoppered vial of pale green sleeping draught, a long-handled silver measuring spoon and a narrow lacquered vial case",
+  "variant": "vials, silver spoon",
+  "work": "Alchemy: blends and measures sleeping draughts for the infirmary and for private buyers",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ }
+]

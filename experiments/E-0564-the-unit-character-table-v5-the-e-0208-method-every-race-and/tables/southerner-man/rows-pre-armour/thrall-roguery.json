@@ -1,0 +1,244 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-1",
+  "name": "Desert coffee-house host thrall",
+  "archetypeFamily": "lecher",
+  "twist": "A shameless Desert coffee host who flirts with every Salon guest and enjoys their looks.",
+  "personality": "flirtatious, shameless, warm, playful",
+  "expression": "a slow, heavy-lidded smile with a teasing glance",
+  "face": "a Desert face, warm tanned skin, long glossy black curls to the shoulders, kohl-lined amber eyes, a strong straight nose, full lips, a small gold hoop in one ear",
+  "body": "hunk",
+  "bodyText": "tall handsome hunk build, broad tanned chest and flat stomach, smooth strong arms",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, wide-sleeved robe",
+  "clothes": "faded wine silk desert robe with wide sleeves and a worn gold-embroidered hem, open to the waist over his bare chest, low frayed gold-thread sash, snug dark umber trousers, soft scuffed slippers",
+  "palette": [
+   [
+    "faded wine",
+    "#7d3448"
+   ],
+   [
+    "gold thread",
+    "#b9963f"
+   ],
+   [
+    "dark umber",
+    "#3f3229"
+   ]
+  ],
+  "kit": "a long-spouted brass coffee pot and a small handleless cup",
+  "variant": "brass coffee pot",
+  "work": "Roguery: Salon courtier, serving coffee and charming the guests",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Charmer",
+  "before": "A caravanserai coffee host famed for his flattery",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rawhide cord collar sits loose at the base of his throat, knotted at the back.",
+  "jobPiece": "long-spouted brass coffee pot",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-2",
+  "name": "Island pool-attendant thrall",
+  "archetypeFamily": "golden himbo",
+  "twist": "A sunny, trusting Island pool attendant who carries cool drinks to Salon guests and laughs easily.",
+  "personality": "sunny, trusting, easygoing, eager to please",
+  "expression": "a big open grin and bright, guileless eyes",
+  "face": "a Polynesian islander face, warm brown skin, short tight curls with sun-bleached tips, bright brown eyes, a broad soft nose, wide cheekbones, a red hibiscus flower tucked behind one ear",
+  "body": "bara",
+  "bodyText": "massive bara build, deep brown chest, sculpted abs, thick arms and strong thighs",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "short white bath loincloth knotted at one hip, a thin shell-bead cord round the waist with nothing hanging from it, bare chest, legs and feet",
+  "palette": [
+   [
+    "bath white",
+    "#e5e0d4"
+   ],
+   [
+    "dull sand",
+    "#bca986"
+   ],
+   [
+    "hibiscus",
+    "#c94d55"
+   ]
+  ],
+  "kit": "a woven tray of coconut cups with cool drinks",
+  "variant": "tray of coconut cups",
+  "work": "Roguery: Salon courtier, carrying drinks and keeping guests merry",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Docile",
+  "before": "A beach resort's pool and bath attendant",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "middle",
+  "restraint": "His wrists are loosely bound together with soft rope, a slack rope collar knotted round his thick neck.",
+  "jobPiece": "tray of coconut cups",
+  "keepsake": "a red hibiscus flower behind one ear",
+  "lowerGarment": "short white bath loincloth knotted at one hip"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-3",
+  "name": "Indian court-poet thrall",
+  "archetypeFamily": "showman",
+  "twist": "A flamboyant older Indian poet who recites love verses to Salon guests with sweeping, theatrical gestures.",
+  "personality": "theatrical, romantic, warm, a little vain, wistful",
+  "expression": "a wistful, sweeping look, brows lifted and lips parted mid-verse",
+  "face": "an Indian face, tanned skin, silver hair swept back to the nape, a trimmed silver beard and moustache, expressive kohl-lined brown eyes, a high-bridged nose, fine laugh lines at the eyes, strong elegant cheekbones",
+  "body": "mature",
+  "bodyText": "a mature, broad-shouldered build, a firm tanned chest, strong arms, a waist just beginning to soften",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long patched saffron-grey cotton robe falling loose to the ankles with a frayed hem, open in a deep V at the neck over his tanned chest, a dull plum sash wound at the waist with a faded rose silk kerchief tucked into it, bare feet",
+  "palette": [
+   [
+    "faded saffron grey",
+    "#a79a7c"
+   ],
+   [
+    "dull plum",
+    "#6e4a5e"
+   ],
+   [
+    "rose",
+    "#c08a8e"
+   ]
+  ],
+  "kit": "a small hide-bound book of verse",
+  "variant": "hide-bound verse book",
+  "work": "Roguery: reciting love verses to guests as a Salon courtier",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Dramatic",
+  "before": "A court poet who wrote love verses for a prince",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered dark iron collar circles his neck, its front smooth and plain all the way round.",
+  "jobPiece": "small hide-bound book of verse",
+  "keepsake": "a faded rose silk kerchief",
+  "lowerGarment": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-4",
+  "name": "Mediterranean dice-house croupier thrall",
+  "archetypeFamily": "cool guy",
+  "twist": "A composed Mediterranean dice dealer who runs the Salon's games and never raises his voice.",
+  "personality": "composed, dry, observant, unflappable",
+  "expression": "a faint half-smile under half-lidded eyes",
+  "face": "a Mediterranean face, light olive skin, tousled dark brown hair falling over the brow, half-lidded grey eyes, a strong jaw with dark stubble, a slightly crooked Roman nose",
+  "body": "hunk",
+  "bodyText": "lean-waisted hunk build, light olive forearms and throat, broad shoulders under the snug shirt",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "dull cream linen shirt with torn-off cuffs, knotted snug at the waist and open at the collar, narrow faded black trousers, bare feet",
+  "palette": [
+   [
+    "dull cream",
+    "#d9d0b8"
+   ],
+   [
+    "faded black",
+    "#2d2b2a"
+   ],
+   [
+    "dusk teal",
+    "#3f6a6c"
+   ]
+  ],
+  "kit": "a dusk-teal hide dice cup and a pair of bone dice",
+  "variant": "dice cup and bone dice",
+  "work": "Roguery: Salon courtier, dealing games of chance for the guests",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Unruffled",
+  "before": "A harbour gaming house's coolest croupier",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "heavy",
+  "restraint": "Heavy rough iron bracers lock round both forearms, joined by a short dark chain, and a riveted iron collar circles his neck, its front smooth and plain all the way round.",
+  "jobPiece": "hide dice cup with bone dice",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-5",
+  "name": "Tribal fireside-storyteller thrall",
+  "archetypeFamily": "sly rogue",
+  "twist": "A smooth Tribal storyteller who holds the Salon with old tales and listens for secrets.",
+  "personality": "smooth, witty, watchful, scheming",
+  "expression": "an amused sideways smile with knowing eyes",
+  "face": "a tribal face, deep brown skin, short neat twists, a neatly trimmed beard, amused dark eyes, high wide cheekbones, a broad nose, a gold bead earring in one ear",
+  "body": "hunk",
+  "bodyText": "handsome hunk build, deep brown bare shoulder and arm, strong chest under the wrap",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "body wrap",
+  "clothes": "scuffed faded plum cloth wrap bound snug from chest to hips, one shoulder bare, tight dark brown hide leggings, worn gold-beaded armbands",
+  "palette": [
+   [
+    "faded plum",
+    "#5f3f58"
+   ],
+   [
+    "dark brown",
+    "#3e3128"
+   ],
+   [
+    "bead gold",
+    "#c09a48"
+   ]
+  ],
+  "kit": "a carved gourd cup of palm wine",
+  "variant": "palm-wine gourd",
+  "work": "Roguery: Salon courtier, telling tales to entertain the guests",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Schemer",
+  "before": "A chief's storyteller who traded in rumours",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "carved gourd cup of palm wine",
+  "keepsake": "a gold bead earring"
+ }
+]

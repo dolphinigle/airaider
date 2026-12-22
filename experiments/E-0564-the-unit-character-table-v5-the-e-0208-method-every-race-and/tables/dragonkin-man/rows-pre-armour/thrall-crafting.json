@@ -1,0 +1,229 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-1",
+  "name": "Dragonkin beehive-maker thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, mild dragonkin beehive maker who planes every board smooth and never argues with anyone.",
+  "personality": "mild, patient, obedient, careful",
+  "expression": "a soft, sleepy-eyed small smile",
+  "face": "a broad adult dragon face with honey-brown scales, a pale yellow muzzle and throat, a long blunt snout with a rounded nose, wide cheeks, big ram-curled horns the colour of dark wax, soft dark brown eyes under heavy brows; no head hair: smooth scales over his crown between the horns",
+  "body": "bara",
+  "bodyText": "a towering, massively muscled scaled build, very wide shoulders, thick arms and sculpted abs, matt honey-brown scales with a pale yellow scaled chest and belly, a heavy thick tail",
+  "mark": "",
+  "heightCm": 199,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a wide straw-coloured gunny gown hanging loose to the calf, its sleeves cut off at the elbow and fraying, two beeswax-yellow patches at the chest and hem, a plain bark-brown cloth belt; thick forearms and bare scaled feet show",
+  "palette": [
+   [
+    "straw",
+    "#c4ac74"
+   ],
+   [
+    "beeswax",
+    "#b88a45"
+   ],
+   [
+    "bark",
+    "#65503d"
+   ]
+  ],
+  "kit": "a wooden hand plane with a worn round grip",
+  "variant": "wood plane",
+  "work": "Crafting: planes boards and builds wooden boxes and beehives in the workshop",
+  "disposition": "Docile",
+  "before": "A village beehive maker who supplied the valley's beekeepers",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "He wears a thin, soft hide collar round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "wooden hand plane",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-2",
+  "name": "Dragonkin loom-builder thrall",
+  "archetypeFamily": "craftsman",
+  "twist": "A proud dragonkin loom builder who fits every joint by hand and respects well-seasoned timber.",
+  "personality": "proud, diligent, exact, honest",
+  "expression": "a level, focused look with a faint satisfied smile",
+  "face": "a handsome adult dragon face with satin walnut-brown scales, a biscuit-coloured muzzle and throat, a long straight snout, a strong squared jaw with a short row of chin spines, dark horns swept back close to the head, clear blue-grey eyes with a keen, steady look; no head hair: smooth scales over his crown between the horns",
+  "body": "hunk",
+  "bodyText": "a tall, well-cut muscular scaled build, square shoulders, firm chest, flat hard stomach and strong forearms, walnut-brown scales with a biscuit-coloured scaled chest and belly, a long tapering tail",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the arms",
+  "clothes": "a faded steel-blue ribbed work jersey with a round neck, stretched close over the chest and arms, its cuffs worn thin and pale with sawdust, tucked into tight canvas-coloured trousers with walnut-brown patches on both knees, scuffed walnut-brown ankle boots",
+  "palette": [
+   [
+    "faded steel blue",
+    "#64798c"
+   ],
+   [
+    "canvas",
+    "#b3a079"
+   ],
+   [
+    "walnut",
+    "#5d4331"
+   ]
+  ],
+  "kit": "a wooden brace drill with a round palm knob and an iron bit",
+  "variant": "wooden brace drill",
+  "work": "Crafting: drills and joins timber into looms and frames in the workshop",
+  "disposition": "Earnest worker",
+  "before": "A master loom builder for a weaving town",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "He wears a rough hide cuff tied with cord on each wrist, the two cuffs not joined.",
+  "jobPiece": "wooden brace drill",
+  "keepsake": "a small brass folding compass, the kind for drawing circles, on a cord round his neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-3",
+  "name": "Dragonkin drum-maker thrall",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A fiery dragonkin drum maker who stood up to a cruel lord and would do it again.",
+  "personality": "fiery, brave, stubborn, just",
+  "expression": "a burning glare with bared fangs",
+  "face": "a fierce, handsome adult dragon face with glossy flame-orange scales, a yellow muzzle and throat, a short strong snout, sharp cheek spines, long white fangs, bold dark horns sweeping upward, blazing gold eyes; a tall fire-red mohawk crest of hair growing from his crown between the horns and down the back of his neck",
+  "body": "hunk",
+  "bodyText": "a powerful, athletic muscular scaled build, broad scaled chest, hard defined abs and thick drummer's arms, flame-orange scales with a bright yellow chest and belly, a strong tail with a ridge of short spines",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless dull marigold homespun smock, closed and plain in front with a wide ragged neck, split from armpit to hem down both sides and laced in loose zigzags of faded red cord like the side of a drum, his flanks and ribs bare between the cords, its frayed hem ending at the waist, close umber trousers with frayed ankles, held by a flat cord belt with nothing hanging from it",
+  "palette": [
+   [
+    "dull marigold",
+    "#bd8a3d"
+   ],
+   [
+    "umber",
+    "#5e4433"
+   ],
+   [
+    "faded red",
+    "#9c4a3b"
+   ]
+  ],
+  "kit": "a half-finished round wooden drum frame without its skin",
+  "variant": "drum frame",
+  "work": "Crafting: bends and joins wooden hoops, drum frames and tubs in the workshop",
+  "disposition": "Defiant",
+  "before": "A drum maker who led his town against its lord",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A rough hide harness with dark iron rings runs over both shoulders and round his ribs on top of the smock, framing his broad chest, and a rough iron cuff on each wrist is joined to the other by a short, taut iron chain.",
+  "jobPiece": "half-finished drum frame",
+  "keepsake": "a red cord round his neck with one small drum-shaped bead",
+  "lowerGarment": "close umber trousers"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-4",
+  "name": "Dragonkin shingle-maker thrall",
+  "archetypeFamily": "daddy",
+  "twist": "A fatherly dragonkin shingle maker who looks after the whole workshop and misses his family every evening.",
+  "personality": "fatherly, warm, dependable, homesick",
+  "expression": "a kind, wistful half-smile",
+  "face": "a warm, rugged adult dragon face with cedar-red scales, a tan muzzle and throat, a broad heavy snout, full cheeks, a beard-like fringe of short tan spines along the jaw, thick dark horns curling forward beside the brow, kind olive-green eyes; no head hair: smooth scales over his crown between the horns",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy shoulders, huge arms and a broad scaled chest, cedar-red scales with a tan chest and belly, a short, very thick tail",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a cedar-brown wool singlet stretched snug over the chest and round belly, laced down both sides with moss-green cord so strips of scaled flank show, tucked into close wool-grey trousers with one moss-green thigh patch, a plain cord belt with nothing hanging from it, bare arms",
+  "palette": [
+   [
+    "cedar",
+    "#96604a"
+   ],
+   [
+    "wool grey",
+    "#86827a"
+   ],
+   [
+    "moss",
+    "#67704c"
+   ]
+  ],
+  "kit": "an iron shingle froe with a short wooden handle and a stout wooden mallet",
+  "variant": "froe and mallet",
+  "work": "Crafting: splits cedar blocks into shingles and planks in the workshop",
+  "disposition": "Longing",
+  "before": "A shingle maker who roofed his whole home village",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "He wears a rough iron manacle on each wrist, the two joined by a long iron chain that hangs in a loose curve between them, and his neck is bare.",
+  "jobPiece": "shingle froe and wooden mallet",
+  "keepsake": "a knotted blue yarn bracelet above one manacle",
+  "lowerGarment": "close wool-grey trousers"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-5",
+  "name": "Dragonkin scaffold-builder thrall",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A tired dragonkin scaffold builder who expects every beam to fall and checks each one anyway.",
+  "personality": "weary, cynical, thorough, dry",
+  "expression": "a flat, heavy-lidded stare",
+  "face": "a lean-jawed, ruggedly handsome adult dragon face with rough lichen-grey scales mottled in paler grey, an off-white muzzle and throat, a long angular snout, hollow cheeks, uneven weathered horns with chipped tips, one longer than the other, heavy-lidded dull yellow eyes with dark rims; no head hair: a low row of blunt spines over his crown",
+  "body": "bara",
+  "bodyText": "a big, heavily muscled scaled build, thick climber's shoulders and back, a deep bare chest, sculpted abs and powerful thighs, rough lichen-grey scales with an off-white chest and belly, a long ridged tail",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with cut-off breeches",
+  "clothes": "sun-bleached olive work breeches cut short at mid-thigh with ragged edges, a broad cracked brown hide tool belt with empty loops, one thick dust-coloured cloth pad strapped over the left shoulder, the scaled chest, abs and legs bare, dust-coloured cloth wraps round the feet",
+  "palette": [
+   [
+    "bleached olive",
+    "#8c8a61"
+   ],
+   [
+    "cracked brown",
+    "#644a37"
+   ],
+   [
+    "dust",
+    "#b7a98d"
+   ]
+  ],
+  "kit": "a tied bundle of long wooden scaffold pegs",
+  "variant": "wooden pegs",
+  "work": "Crafting: cuts pegs, poles and ladder rungs for scaffolds in the workshop",
+  "disposition": "Resigned",
+  "before": "A scaffold builder on great cathedral towers",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Thick rope binds his two wrists together with a short length between them, and a second rope is tied round each ankle with a long slack between his feet.",
+  "jobPiece": "bundle of wooden pegs",
+  "keepsake": ""
+ }
+]

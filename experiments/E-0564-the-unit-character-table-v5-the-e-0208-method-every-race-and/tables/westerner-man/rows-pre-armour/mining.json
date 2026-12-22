@@ -1,0 +1,204 @@
+[
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-1",
+  "name": "European slate-splitter berserker",
+  "archetypeFamily": "berserker",
+  "twist": "A quiet European slate splitter who turns savage with his pick when the rock resists.",
+  "personality": "quiet, intense, stubborn, fierce when roused",
+  "expression": "a low, smouldering stare with a tight jaw",
+  "face": "a ruggedly handsome European face, fair skin smudged with slate dust, wild shoulder-length dark brown hair falling in rough locks, storm-grey eyes under heavy straight brows, a strong broken-bridged nose, a square clean-shaven jaw",
+  "body": "bara",
+  "bodyText": "huge sculpted chest and shoulders, thick arms, hard carved abs, fair skin dusted with grey slate",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with hide breeches",
+  "clothes": "bare torso with a raw-red cord of fangs tied across the chest, raw-red cloth wraps on both forearms, a plain hide belt with nothing hanging from it, fitted matt slate-violet hide breeches laced down the outer thighs, tan fur shin wraps over sturdy hide boots",
+  "palette": [
+   [
+    "slate violet",
+    "#56506b"
+   ],
+   [
+    "raw red",
+    "#b03030"
+   ],
+   [
+    "fur tan",
+    "#b99063"
+   ]
+  ],
+  "kit": "a heavy double-headed slate pick with a worn ash-wood haft",
+  "variant": "double-headed slate pick",
+  "work": "Mining: breaks slate from the quarry face and splits it into roofing slabs",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "wolfkin",
+  "lowerGarment": "fitted matt slate-violet hide breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-2",
+  "name": "European chalk-digger sweetheart",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A kind European chalk digger who sings to the cart ponies and trusts everybody he meets.",
+  "personality": "kind, trusting, gentle, cheerful",
+  "expression": "an open, rosy smile with bright eyes",
+  "face": "a sweet, handsome European face of a grown man, fair skin with rosy full cheeks, a fluffy round bowl of dark gold curls, big clear blue eyes, soft thick brows, a rounded nose, a dimpled chin, clean-shaven",
+  "body": "musclegut",
+  "bodyText": "big strong arms and a heavy chest over a big round firm belly, thick thighs, fair skin with a rosy flush",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "knitted vest straining over the belly",
+  "clothes": "a tight primrose-pink cable-knitted wool vest stretched over the round belly, a chalk-blue linen shirt with sleeves rolled above thick forearms, snug hazel-brown wool trousers, a plain brown belt, chalk-dusted ankle boots",
+  "palette": [
+   [
+    "primrose pink",
+    "#f0a0b4"
+   ],
+   [
+    "chalk blue",
+    "#b9d3e6"
+   ],
+   [
+    "hazel brown",
+    "#8a6440"
+   ]
+  ],
+  "kit": "a broad flat chalk spade and a small wicker hand cart of white chalk lumps",
+  "variant": "broad chalk spade",
+  "work": "Mining: digs soft chalk from the pit and carts it out for lime and whitewash",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-3",
+  "name": "Roman silver-mine guardian",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Roman silver miner who holds the weakest tunnel himself until everyone is out.",
+  "personality": "silent, steadfast, brave, protective",
+  "expression": "a calm, level gaze with closed lips",
+  "face": "a noble Roman face, fair skin, short black hair with a fringe cut straight across the brow, steady pale grey eyes, a high-bridged straight nose, sharp cheekbones, a firm clean-shaven jaw",
+  "body": "hunk",
+  "bodyText": "broad shoulders, a full firm chest, a trim waist and defined muscular arms and thighs, smooth fair skin tone throughout",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "ridged bronze breastplate and shoulder plates",
+  "clothes": "an old-bronze breastplate shaped to the chest with scale-like ridges, large layered old-bronze shoulder plates, a short deep-green padded tunic ending at mid-thigh, bare upper arms, dust-coloured linen forearm wraps, fitted dust-coloured leggings, bronze knee guards and heavy dark boots",
+  "palette": [
+   [
+    "old bronze",
+    "#8f6b35"
+   ],
+   [
+    "deep green",
+    "#1f4a3c"
+   ],
+   [
+    "dust",
+    "#c9bda6"
+   ]
+  ],
+  "kit": "a heavy long-hafted sledge with a bronze-shod head and a small bronze oil lamp",
+  "variant": "bronze-shod sledge",
+  "work": "Mining: breaks silver ore in the deep galleries and keeps the weak tunnels safe",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-4",
+  "name": "European mine surveyor",
+  "archetypeFamily": "ambitious",
+  "twist": "A driven European mine surveyor who maps every seam and means to own the mountain someday.",
+  "personality": "driven, clever, confident, exacting",
+  "expression": "a keen, self-assured half-smile",
+  "face": "a sharp, elegant European face, pale skin, glossy black hair slicked back with one loose lock over the forehead, piercing light blue eyes, narrow arched brows, a slim straight nose, a pointed clean-shaven chin",
+  "body": "lean",
+  "bodyText": "a lean, wiry build with a narrow waist, long legs and light defined muscle, pale skin",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted engineer officer's coat",
+  "clothes": "a trim mustard engineer officer's coat buttoned to the chest, wide black lapels and cuffs, plain brass buttons, a sky-blue silk neckcloth and narrow sky-blue waist sash, slim black breeches, black gloves, polished black knee-high boots",
+  "palette": [
+   [
+    "mustard",
+    "#c99a2b"
+   ],
+   [
+    "black",
+    "#232326"
+   ],
+   [
+    "sky",
+    "#8fb8d6"
+   ]
+  ],
+  "kit": "a brass surveying compass with folding sights and a slim steel rock hammer",
+  "variant": "compass and rock hammer",
+  "work": "Mining: surveys the ore seams and marks where the next shaft is to be cut",
+  "heritage": "european",
+  "skin": "pale fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-5",
+  "name": "Roman quarry-stone giant",
+  "archetypeFamily": "gentle giant",
+  "twist": "A gentle Roman quarryman who lowers great stones by hand and never lets one slip.",
+  "personality": "gentle, patient, careful, dependable",
+  "expression": "a soft, reassuring smile",
+  "face": "a warm, handsome Roman face, fair skin sunburnt pink over the nose and cheeks, short curly chestnut hair, a thick curly chestnut beard, calm green eyes with laugh lines, a strong Roman nose, broad cheekbones",
+  "body": "bear",
+  "bodyText": "a massive, heavy-set build with a thick chest, soft sturdy belly, huge arms and broad back, fair skin sunburnt across the shoulders",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sleeveless with an open chest",
+  "clothes": "a sleeveless sand-coloured linen tunic-shirt gaping open to the breastbone and tucked in at the waist, bare sunburnt shoulders and arms, a quarry-blue neckerchief and quarry-blue wrist wraps, a thick rope belt with nothing hanging from it, tight earth-red wool trousers, strapped leather work sandals",
+  "palette": [
+   [
+    "sand",
+    "#d8bf94"
+   ],
+   [
+    "earth red",
+    "#94452f"
+   ],
+   [
+    "quarry blue",
+    "#6c8aa0"
+   ]
+  ],
+  "kit": "a thick coiled hoisting rope and a set of iron stone wedges",
+  "variant": "hoisting rope and wedges",
+  "work": "Mining: wedges building stone loose in the quarry and lowers the blocks by rope",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "lowerGarment": "tight earth-red wool trousers"
+ }
+]

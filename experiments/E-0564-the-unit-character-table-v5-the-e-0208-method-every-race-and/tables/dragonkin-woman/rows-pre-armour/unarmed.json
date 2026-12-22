@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-1",
+  "name": "Dragonkin courtly wrestling noblewoman",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A noble dragonkin who practises courtly wrestling and throws her opponents as if dismissing a servant.",
+  "personality": "proud, poised, demanding, honourable",
+  "expression": "chin high, a cool superior half-smile",
+  "face": "a regal adult face with warm olive skin, high cheekbones, a straight fine nose and full plum-tinted lips; haughty violet eyes with slit pupils under arched brows; deep mahogany hair in a high coiled braid; spiral aubergine horns set with small peacock-blue jewels; a few glossy aubergine scales at the temples",
+  "body": "voluptuous",
+  "bodyText": "tall and voluptuous, a very full bust, a defined waist, wide hips and soft strong thighs, warm olive skin, aubergine scales over the shoulders, a thick glossy aubergine tail",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "high-collared leotard with half-train",
+  "clothes": "a sleeveless aubergine satin wrestling leotard with a high stiff collar and boned front seams, smooth and close-fitted, champagne-pink satin gloves above the elbow, a peacock-blue satin half-train falling from the back of a jewelled belt, opaque aubergine stockings and champagne laced ankle boots; bare shoulders show",
+  "palette": [
+   [
+    "noble aubergine",
+    "#571845"
+   ],
+   [
+    "champagne pink",
+    "#f3c9b8"
+   ],
+   [
+    "peacock",
+    "#0f8f9a"
+   ]
+  ],
+  "kit": "no weapon, only long champagne satin wrestling gloves with reinforced palms and jewelled cuffs",
+  "variant": "courtly throws",
+  "work": "Negotiation: brokers the company's contracts with noble houses at the trading house"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-2",
+  "name": "Dragonkin hip-throwing infirmary orderly",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A flustered dragonkin infirmary orderly who trips into every fight and somehow throws everyone over her hip.",
+  "personality": "anxious, kind, clumsy, hard-working, brave",
+  "expression": "blushing, worried brows, an apologetic smile",
+  "face": "a soft adult face with fair skin and a strong blush over the cheeks and nose, a rounded jaw, a slightly upturned nose and thick worried brows; wide anxious blue eyes; brown hair in a collapsing bun with long strands falling loose around the neck; big, wide, unwieldy cocoa-brown horns that curve out past the ears; small pale green scales along the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and sturdy thighs, strong forearms from lifting patients, fair skin, pale green scales on the forearms, a heavy pale green tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "infirmary orderly's tunic dress",
+  "clothes": "a loose pale green linen orderly's tunic dress to the knee with sleeves rolled to the elbow, a plain white bib apron tied in a crooked bow at the back, loose white linen trousers tucked into flat cocoa leather ankle boots, a narrow cocoa belt; only the forearms and throat show",
+  "palette": [
+   [
+    "pale green",
+    "#b4d9b0"
+   ],
+   [
+    "plain white",
+    "#f7f6f0"
+   ],
+   [
+    "cocoa",
+    "#6d4a3c"
+   ]
+  ],
+  "kit": "bare hands, with a roll of clean linen bandage tucked in the apron pocket",
+  "variant": "accidental hip throws",
+  "work": "Doctor: lifts, washes and settles patients in the infirmary"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-3",
+  "name": "Dragonkin forbidden-fist doomsayer",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A theatrical dragonkin who names her ancient forbidden fists aloud and strikes exactly as she promised.",
+  "personality": "theatrical, intense, sincere, fearless",
+  "expression": "a burning stare and a knowing, dramatic smirk",
+  "face": "a sharp, striking adult face with light tan skin, a pointed chin, hollow cheeks, a narrow nose and dark straight brows; intense purple eyes with slit pupils, rimmed in smoky black; a rough silver-white crop with jagged bangs and one long thin braid falling from behind the left ear; long black horns swept back and up in a dramatic curve; matt black scales at the temples",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light, wiry muscle over a flat stomach, light tan skin, matt black scales on the shoulders and forearms, a long black tail",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "ragged long coat open over chest bindings",
+  "clothes": "a deep-crimson wool long coat with a tall collar, a ghost-lilac lining and a torn, tattered hem, worn open over firm black cloth chest bindings, high-waisted black trousers with a wide ghost-lilac sash, black knee boots with crossed straps; the collarbones and midriff show",
+  "palette": [
+   [
+    "void black",
+    "#16131d"
+   ],
+   [
+    "ritual crimson",
+    "#b7142c"
+   ],
+   [
+    "ghost lilac",
+    "#b8a6dc"
+   ]
+  ],
+  "kit": "black and ghost-lilac cloth wraps wound from knuckles to elbows, with faint crimson dragon-fire glowing at the knuckles",
+  "variant": "wrapped dragon fists",
+  "work": "Lore: copies and restores old fighting scrolls for the library"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-4",
+  "name": "Dragonkin jewelled-knuckle boxer",
+  "archetypeFamily": "gyaru",
+  "twist": "A fashionable dragonkin boxer who matches her knuckle rings to her shoes and talks through every round.",
+  "personality": "chatty, stylish, confident, friendly, competitive",
+  "expression": "a bright, glossy grin and a playful, sure look",
+  "face": "a glamorous adult face with deep tan skin, rounded cheekbones, a small broad nose, full glossy pink lips and long dark lashes; sparkling green eyes with a touch of gold on the lids; long honey-blonde hair in loose waves with one thick side braid; smooth gold-painted horns curving back, hung with small pink and gold charms; a small fang in her smile; a few rose-pink scales at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a trim waist, round hips and firm boxer's shoulders and thighs, deep tan skin, rose-pink scales over the shoulders, a thick glossy pink tail with a gold ring near the tip",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "boxing halter and short trunks",
+  "clothes": "a neon-rose satin boxing halter with a firm laced front and leopard-fur trim, short matching satin trunks with leopard side panels under a broad white-gold belt, white-gold laced ankle boots with pink jewelled buckles, gold hoop earrings; bare shoulders, midriff and legs show",
+  "palette": [
+   [
+    "neon rose",
+    "#f5468f"
+   ],
+   [
+    "leopard tan",
+    "#cf9a52"
+   ],
+   [
+    "white gold",
+    "#f4e6b8"
+   ]
+  ],
+  "kit": "a pair of heavy white-gold knuckle rings set with large pink jewels, over short rose hand wraps",
+  "variant": "jewelled knuckle rings",
+  "work": "Tailoring: cuts and sews fashionable trims and fighting outfits at the tailor's shop"
+ }
+]

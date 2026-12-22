@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-1",
+  "name": "Catkin sacred-lamp sage",
+  "archetypeFamily": "ancient sage",
+  "twist": "A serene, ageless catkin who has kept one sacred lamp burning through many wars.",
+  "personality": "serene, wise, patient, kind",
+  "expression": "a calm, knowing half-smile",
+  "face": "a broad, handsome lion face with pale grey-gold fur, a cream muzzle and chin, a wide dusky-pink nose, rounded ears and serene amber eyes under heavy, relaxed brows; a long, thick white-gold mane swept back from his forehead and gathered in a low tail, his ears clear of it",
+  "body": "bear",
+  "bodyText": "big, heavy bear furry build, thick arms, a broad soft chest and a round, solid belly; pale grey-gold fur with a cream chest and belly, a long tail with a white-gold tuft",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "wide-sleeved ceremonial robe",
+  "clothes": "a vast lamp-cream wool robe with deep folds and very wide sleeves, falling loose to the ankles, a faded-orange over-sash draped from one shoulder to the opposite hip, dark-olive lining at the collar and cuffs, plain wooden sandals; only his neck, hands and feet show",
+  "palette": [
+   [
+    "lamp cream",
+    "#f7ecd0"
+   ],
+   [
+    "faded orange",
+    "#dd9a5e"
+   ],
+   [
+    "dark olive",
+    "#4b4d2c"
+   ]
+  ],
+  "kit": "an old round-bellied bronze oil lamp on a short chain, its steady golden flame burning with quiet blessing",
+  "variant": "ever-burning lamp",
+  "work": "doctor: tends the fevered and the dying in the infirmary"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-2",
+  "name": "Catkin silent pilgrim knight",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A solemn catkin pilgrim knight who keeps his vow of silence and prays with his shield.",
+  "personality": "solemn, silent, steadfast, humble",
+  "expression": "a grave, steady look with a closed mouth",
+  "face": "a strong black panther face with plain, short black fur, a slightly lighter charcoal muzzle, a square jaw, a straight broad nose, small rounded ears and solemn deep-blue eyes; short black hair, cropped at the sides and brushed forward over the brow",
+  "body": "hunk",
+  "bodyText": "tall, muscular hunk furry build, square shoulders, a firm chest, a flat hard stomach and strong legs; plain black fur with a charcoal chest, a long sleek black tail",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "plain half-plate with a pilgrim's cloak",
+  "clothes": "undecorated pilgrim-iron half-plate with a smooth breastplate, simple round shoulder plates and plain gauntlets over a dark grey quilted tunic, a rough pilgrim-linen cloak pinned at both shoulders, vow-blue cords tied in heavy knots around his upper arms and waist, grey trousers and worn iron-capped boots; his head is bare",
+  "palette": [
+   [
+    "pilgrim iron",
+    "#6f767c"
+   ],
+   [
+    "pilgrim linen",
+    "#dccfb3"
+   ],
+   [
+    "vow blue",
+    "#31538f"
+   ]
+  ],
+  "kit": "a tall plain iron shield bound with knotted vow-blue cords, its rim glowing softly blue with his silent prayer",
+  "variant": "vow-knotted shield",
+  "work": "athletics: hauls water and stacks logs in the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-3",
+  "name": "Catkin hymn master",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A severe catkin hymn master who believes true prayer deserves correct posture and perfect pitch.",
+  "personality": "strict, exact, proud, devoted",
+  "expression": "a severe, critical stare with one brow raised",
+  "face": "an elegant pointed-cat face with off-white fur, a dark brown mask over the muzzle and cheeks, tall dark brown ears, a narrow straight nose, sharp cheekbones and severe, bright blue eyes under slim, angled brows; neat black hair combed back from a clean side parting",
+  "body": "hunk",
+  "bodyText": "trim, muscular hunk furry build, a full chest, a narrow waist and firm thighs; off-white fur with a paler cream chest, dark brown forearms, hands and feet, a slim dark brown tail",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted cantor's jacket",
+  "clothes": "a cantor-white jacket cut close over the chest and waist, with wine-red front panels and cuffs, a stiff high wine collar, a single row of organ-brass buttons and a short wine shoulder cape, sharply pressed wine trousers fitted along the thighs, polished black shoes; fully covered, the build clear under the cloth",
+  "palette": [
+   [
+    "cantor wine",
+    "#6a1a30"
+   ],
+   [
+    "cantor white",
+    "#f8f5ee"
+   ],
+   [
+    "organ brass",
+    "#c9a35a"
+   ]
+  ],
+  "kit": "a brass tuning chime with a slim striker, its pure note and his sung prayers spreading as rings of golden light",
+  "variant": "sung prayer chime",
+  "work": "artistry: leads the choir and sings evening concerts in the tavern"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-4",
+  "name": "Catkin sunrise blessing-giver",
+  "archetypeFamily": "golden himbo",
+  "twist": "A cheerful, simple catkin who prays loudly, believes completely and hugs away every doubt.",
+  "personality": "cheerful, simple, trusting, affectionate, loud",
+  "expression": "a huge, beaming, open-mouthed grin",
+  "face": "a broad, friendly ginger cat face with sunny orange fur, soft darker stripes on the brow and cheeks, a cream muzzle, a pink nose, a strong wide jaw, upright ears and beaming green eyes; short, spiky blond hair growing up from his crown between the ears",
+  "body": "bara",
+  "bodyText": "massive bara furry build, huge round shoulders, a deep heavy chest, thick arms, sculpted abs and powerful thighs; sunny orange fur with soft darker stripes, a cream chest and stomach, a thick striped tail",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shouldered drape",
+  "clothes": "a sunrise-orange cloth draped over one shoulder and tucked flat into the side of the waist, leaving the other shoulder, half the chest and most of the abs bare, snug fresh-green trousers with a plain berry-pink belt with nothing hanging from it, simple tan sandals",
+  "palette": [
+   [
+    "sunrise orange",
+    "#ff9e3d"
+   ],
+   [
+    "fresh green",
+    "#5fc25a"
+   ],
+   [
+    "berry pink",
+    "#e65a94"
+   ]
+  ],
+  "kit": "a palm-sized golden sun pendant on a short berry-pink neck ribbon, his open hands glowing with warm blessing light",
+  "variant": "blessed hugs",
+  "work": "cooking: kneads bread and serves hot breakfasts in the mess hall",
+  "lowerGarment": "snug fresh-green trousers"
+ }
+]

@@ -1,0 +1,188 @@
+[
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-1",
+  "name": "Dragonkin hammered-dulcimer player",
+  "archetypeFamily": "tsundere",
+  "twist": "A prickly dragonkin dulcimer player who blushes at applause and insists he was only practising.",
+  "personality": "prickly, proud, hard-working, easily flustered, secretly kind",
+  "expression": "cross frown with a hot blush",
+  "face": "a handsome adult anthro dragon face with glossy magenta scales and a pale pink lower jaw, a short angular snout, short sharp dark-rose horns, fanned pink ear frills, spiky white hair growing up from his crown between the horns, hot pink eyes under sharp brows, a deeper flush across the snout",
+  "body": "hunk",
+  "bodyText": "athletic, well-muscled scaled build, firm chest, narrow waist and strong thighs, glossy magenta scales with a pale pink chest and belly, a slim quick tail",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced doublet and close hose",
+  "clothes": "waist-length rose-violet doublet laced tight down the front and along the sleeves, high stiff pale-mint silk collar, close midnight-blue hose, soft midnight-blue ankle boots; every line of his chest, waist and legs shows under the cloth",
+  "palette": [
+   [
+    "rose violet",
+    "#a04a86"
+   ],
+   [
+    "stage midnight",
+    "#1f2550"
+   ],
+   [
+    "mint silk",
+    "#c8f0d8"
+   ]
+  ],
+  "kit": "a trapezoid hammered dulcimer of pale wood with two slender wooden hammers",
+  "variant": "hammered dulcimer",
+  "work": "artistry: plays dance tunes and slow airs on the dulcimer for the tavern's evening guests"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-2",
+  "name": "Dragonkin court singer",
+  "archetypeFamily": "aloof prince",
+  "twist": "A distant, elegant dragonkin who sings old court songs and never performs the same one twice.",
+  "personality": "distant, elegant, proud, exacting, quietly melancholy",
+  "expression": "cool, lowered gaze, lips barely parted",
+  "face": "a fine-boned adult anthro dragon face with glossy pearl-white scales and a soft gold throat, a long slender snout, long fine branching horns the colour of old ivory, a waist-long pale green mane flowing from his crown and between the horns, narrow cool jade eyes with long lashes",
+  "body": "slender",
+  "bodyText": "tall and slender scaled build with a long neck, graceful shoulders and light muscle, glossy pearl-white scales with a gold chest and belly, a long tapering tail",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "trailing court robe",
+  "clothes": "trailing white-gold silk court robe crossed high at the throat, long wide sleeves edged in bronze brocade, a belt of carved jade plaques at the waist, a plain white-gold under-robe to the ankles, flat bronze silk slippers; only his head, hands and tail show",
+  "palette": [
+   [
+    "white gold",
+    "#efe3bf"
+   ],
+   [
+    "jade",
+    "#3f9b78"
+   ],
+   [
+    "bronze",
+    "#8f6a35"
+   ]
+  ],
+  "kit": "a small bronze hand frame hung with slim jade chimes and a thin bronze striker",
+  "variant": "jade hand chimes",
+  "work": "artistry: sings old court songs to the sound of his chimes at feasts and formal evenings"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-3",
+  "name": "Dragonkin tavern hand-drummer",
+  "archetypeFamily": "genki",
+  "twist": "A bouncing dragonkin who plays the hand drums and dances until the whole tavern joins in.",
+  "personality": "cheerful, loud, tireless, generous",
+  "expression": "huge open-mouthed grin, eyes shining",
+  "face": "a broad, merry adult anthro dragon face with bright turquoise scales and a lemon-yellow lower jaw, a wide blunt snout and heavy jaw, small curling golden horns, a low ridge of soft aqua spines, no head hair: smooth scales over his crown between the horns, wide orange eyes",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy scaled chest, thick arms and powerful dancer's thighs, bright turquoise scales with a smooth lemon chest and belly, a thick lively tail",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with trunks",
+  "clothes": "bare scaled chest and big bare belly, violet cloth armlets with short aqua ribbons, tight papaya trunks with a narrow violet waistband and nothing hanging from it, aqua ankle wraps, bare clawed feet, jingling brass rings round the tail",
+  "palette": [
+   [
+    "papaya",
+    "#ff8a4c"
+   ],
+   [
+    "aqua",
+    "#2fc1c4"
+   ],
+   [
+    "violet",
+    "#6b3fa0"
+   ]
+  ],
+  "kit": "a joined pair of small wooden hand drums with hide heads and violet cords",
+  "variant": "paired hand drums",
+  "work": "artistry: drums and leads the dancing on the tavern's busiest nights",
+  "lowerGarment": "tight papaya trunks"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-4",
+  "name": "Dragonkin lullaby singer",
+  "archetypeFamily": "scary softie",
+  "twist": "A fearsome dragonkin with a thundering voice who sings lullabies better than anyone in the company.",
+  "personality": "gruff, tender, patient, protective",
+  "expression": "fierce scowl softened by gentle eyes",
+  "face": "a fearsome, ruggedly handsome adult anthro dragon face with jet-black matt scales and a blood-red throat, a massive square snout with the lower fangs showing, huge jagged black horns, heavy brow spines, no head hair: rough black scales over his crown between the horns, glowing red eyes",
+  "body": "bara",
+  "bodyText": "towering, massively muscled scaled build with a huge chest, sculpted abs, thick neck and enormous arms, jet-black matt scales with a blood-red chest and stomach, a heavy spined tail",
+  "mark": "",
+  "heightCm": 199,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the chest and arms",
+  "clothes": "tight black fine-wool shirt with a high folded roll collar, straining over his chest and upper arms, dove-grey cloth wraps at the wrists, broad iron-plated belt, fitted dark red wool trousers, heavy black boots; covered to the jaw, with the whole build showing through",
+  "palette": [
+   [
+    "black",
+    "#18181b"
+   ],
+   [
+    "dark red",
+    "#6e1616"
+   ],
+   [
+    "dove",
+    "#d2cfcb"
+   ]
+  ],
+  "kit": "a small pale-wood thumb harp with iron tongues, tiny in his big clawed hands",
+  "variant": "thumb harp",
+  "work": "artistry: sings lullabies and quiet songs to the thumb harp as the last performance of the evening"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-5",
+  "name": "Dragonkin fire juggler",
+  "archetypeFamily": "bad boy",
+  "twist": "A rebellious dragonkin fire juggler who ignores every rule of the stage except a good ending.",
+  "personality": "rebellious, daring, mocking, confident",
+  "expression": "crooked, mocking grin with one fang showing",
+  "face": "a roguishly handsome adult anthro dragon face with glossy violet scales and a dark plum-black lower jaw, a lean strong snout, swept-back dark horns set with steel studs, purple hair shaved close at the sides and falling long to one side of his crown, mocking yellow eyes with slit pupils",
+  "body": "bara",
+  "bodyText": "broad, powerfully muscled scaled build with a deep chest, sculpted abs, round shoulders and thick forearms, glossy violet scales with a dark plum-black chest and stomach, a long muscular tail",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "chest window, bare back",
+  "clothes": "a sleeveless deep-plum hide top with a tall buckled collar, a deep flame-shaped window edged in flame yellow baring his chest from collarbone to breastbone, the back fully open between two crossing straps, black hide wristbands, low-slung stone-grey trousers with thin steel chains looped at one hip, scuffed plum boots",
+  "palette": [
+   [
+    "deep plum",
+    "#4a1f4f"
+   ],
+   [
+    "flame yellow",
+    "#ffc531"
+   ],
+   [
+    "stone",
+    "#86827c"
+   ]
+  ],
+  "kit": "three short juggling torches with steel grips and burning yellow heads",
+  "variant": "juggling torches",
+  "work": "artistry: juggles fire as the closing act of the evening show"
+ }
+]

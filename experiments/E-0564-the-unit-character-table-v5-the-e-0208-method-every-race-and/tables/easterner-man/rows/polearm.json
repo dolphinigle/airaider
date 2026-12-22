@@ -15,7 +15,7 @@
   "mark": "",
   "heightCm": 184,
   "bulge": "none",
-  "clothingFamily": "armored",
+  "clothingFamily": "armored, heavy",
   "clothingSubtype": "long brigandine coat with a plumed helmet",
   "clothes": "a knee-length royal crimson brigandine coat set with rows of brass studs, fitted at the chest and waist and split at the front to show its red lining, brass-edged shoulder guards, a broad navy cloth belt, fitted navy trousers, black felt boots, and a low rounded navy helmet with a brass rim and a short red plume; face fully open",
   "palette": [
@@ -55,9 +55,9 @@
   "mark": "body scar: old healed claw marks raked across the bare belly",
   "heightCm": 188,
   "bulge": "large",
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "bare-chested with a fur mantle and trousers",
-  "clothes": "a shaggy steppe-gold and brown fur mantle over the shoulders and back only, a necklace of wolf fangs across the bare chest, bare arms and belly, a plain wide hide belt with nothing hanging from it, fitted matte wolf-brown hide trousers laced down the outer thighs, and fur-topped boots",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "hardened horsehide armour, piebald, one-sleeved with a crossover front and broad belly band, wolfkin dress",
+  "clothes": "a waist-length raider's armour of thick, stiff horsehide with the short hair left on, steppe gold with big wolf-brown patches like a piebald horse, its heavy front panel folded left over right across his big chest and buckled shut at the side with three iron buckles, a very broad sky-blue hardened-leather belly band strapped tight around his whole round belly, one long horsehide sleeve on the left arm with a crest of black horse mane running from shoulder to elbow, the right arm bare to the shoulder above a plain wolf-brown leather wristguard, a plain narrow hide belt with nothing hanging from it, fitted matte wolf-brown hide trousers with a steppe-gold stripe down each outer seam, and smooth knee-high steppe-gold riding boots with slightly upturned toes",
   "palette": [
    [
     "steppe gold",
@@ -78,7 +78,7 @@
   "heritage": "chinese",
   "skin": "light tan",
   "dress": "wolfkin",
-  "lowerGarment": "fitted matte wolf-brown hide trousers laced down the outer thighs"
+  "lowerGarment": "fitted matte wolf-brown hide trousers with a steppe-gold stripe down each outer seam"
  },
  {
   "kind": "merc",

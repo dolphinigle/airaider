@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-1",
+  "name": "Chinese radiant choir star",
+  "archetypeFamily": "idol / diva",
+  "twist": "A glowing Chinese choir star whose bright songs heal the wounded and blind the wicked.",
+  "personality": "radiant, generous, confident, hard-working",
+  "expression": "a warm, dazzling stage smile",
+  "face": "a Chinese face, a grown woman in her mid-twenties with fair, rosy skin, a soft oval face, a small straight nose, full coral lips and a dimple in one cheek; large, luminous brown eyes with long lashes; light gold-brown hair in long, bouncing curls, tied back at both temples with pale yellow ribbons",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; smooth fair skin with a rosy warmth at the shoulders",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "choir performer's robe dress",
+  "clothes": "a sunrise-coral performer's robe dress in smooth heavy silk, cut close from shoulder to knee, with a pale yellow crossed collar, a wide pale yellow sash tied at the side, long sleeves that flare at the wrist over dawn-blue linings, a short side slit showing the calf, and dawn-blue embroidered slippers",
+  "palette": [
+   [
+    "sunrise coral",
+    "#ff9e94"
+   ],
+   [
+    "halo lemon",
+    "#fff799"
+   ],
+   [
+    "dawn blue",
+    "#8f9cf0"
+   ]
+  ],
+  "kit": "her singing voice, which pours out as ribbons of golden light, with a thin halo of light close above her hair and a small brass hand chime",
+  "variant": "radiant song",
+  "work": "artistry: sings for the evening crowd and leads the company's chorus on the stage",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-2",
+  "name": "Japanese white-plate paladin",
+  "archetypeFamily": "kuudere",
+  "twist": "A calm Japanese paladin who places herself before the blow and never mentions it afterwards.",
+  "personality": "calm, protective, reserved, modest",
+  "expression": "a cool, level gaze with a closed, quiet mouth",
+  "face": "a Japanese face, a grown woman in her late twenties with clear fair skin, a slim face with a fine jaw, a narrow straight nose and thin straight brows; single-lidded, clear blue eyes; pale silver-blue hair cut short to the jaw and tucked behind one ear, with one slim braid down the other side",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light, trained muscle; even fair skin on her neck and arms",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "armored",
+  "clothingSubtype": "paladin half-plate",
+  "clothes": "slim white half-plate edged in pale brass: a smooth fitted breastplate, small rounded shoulder plates, slender gauntlets and plated knee-high boots, over a close cobalt-blue quilted tunic and white fitted breeches, with a cobalt-blue tabard-cape hanging only behind from the shoulders to the calves",
+  "palette": [
+   [
+    "paladin white",
+    "#e8eef5"
+   ],
+   [
+    "cobalt blue",
+    "#1f49a0"
+   ],
+   [
+    "pale brass",
+    "#dcc48a"
+   ]
+  ],
+  "kit": "a longsword with a brass hilt and a blade forged of steady white light, and a clear shining ward the size of a round shield",
+  "variant": "light-forged longsword",
+  "work": "leadership: trains recruits in guard drill and shield lines on the drill ground",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-3",
+  "name": "Korean plague-survivor healer",
+  "archetypeFamily": "tough survivor",
+  "twist": "A scrappy Korean healer who lived through a plague and drives out evil with a glowing staff.",
+  "personality": "tough, stubborn, practical, caring",
+  "expression": "a determined look with a crooked half-smile",
+  "face": "a Korean face, a grown woman in her late twenties with warm tan skin, high wide cheekbones, a firm chin, a short broad-bridged nose and strong dark brows; determined brown eyes with single lids; dark brown hair in a rough, uneven chin-length crop, pushed back off her forehead",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle with firm shoulders, a lean hard stomach and strong thighs; sun-tanned skin over her bare shoulders, midriff and legs",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "short wrapped top with half-skirt and shorts",
+  "clothes": "a short, sleeveless linen-white top wrapped crosswise and tied firmly at the side, leaving the midriff bare; a linen-white half-skirt knotted on one hip over snug road-brown shorts; an amber cord belt with a small herb pouch; linen wraps from wrist to elbow and flat brown leather sandals laced up the shins",
+  "palette": [
+   [
+    "linen white",
+    "#efe9db"
+   ],
+   [
+    "holy amber",
+    "#ffb62e"
+   ],
+   [
+    "road dust brown",
+    "#8d6e55"
+   ]
+  ],
+  "kit": "a shoulder-high, knotted wooden walking staff whose head glows with warm amber light",
+  "variant": "glowing walking staff",
+  "work": "doctor: nurses fever patients, changes bedding and gives out medicine in the infirmary",
+  "heritage": "korean",
+  "skin": "tanned",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-4",
+  "name": "Chinese sacred-lantern veteran",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grave Chinese veteran who prays for old comrades and still carries the army's sacred lantern.",
+  "personality": "grave, loyal, steady, sorrowful, kind",
+  "expression": "a tired, steady gaze with a faint, sad softness",
+  "face": "a Chinese face, a handsome woman in her late thirties with light tan skin, a long, strong face, defined cheekbones, a high-bridged nose and faint lines under her eyes; weary golden-brown eyes beneath low, straight brows; black hair with one broad white lock falling from the forehead, the rest in a loose low tail",
+  "body": "curvy",
+  "bodyText": "a mature hourglass figure with a full bust, a firm waist and round hips, with a soldier's straight shoulders; light tan skin, weathered a little darker at the throat and hands",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "military",
+  "clothingSubtype": "long infantry campaign coat",
+  "clothes": "a long, faded-white campaign coat with worn green cuffs and turned-back skirts, fitted at the waist and buttoned over the chest, under a broad collar of overlapping bronze scales; a wide campaign-green sash, fitted dark green trousers, and scuffed brown boots with bronze scale shin guards",
+  "palette": [
+   [
+    "faded white",
+    "#d9d4c6"
+   ],
+   [
+    "campaign green",
+    "#5b6a44"
+   ],
+   [
+    "lantern gold",
+    "#f2b54a"
+   ]
+  ],
+  "kit": "a heavy bronze army lantern on a short chain, filled with golden holy light, and a plain soldier's short sword in a worn scabbard",
+  "variant": "bronze holy lantern",
+  "work": "leadership: keeps the company's muster and settles new recruits into their squads as steward",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "dragonkin"
+ }
+]

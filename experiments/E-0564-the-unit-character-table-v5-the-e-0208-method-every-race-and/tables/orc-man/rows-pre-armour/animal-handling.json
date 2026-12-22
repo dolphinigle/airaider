@@ -1,0 +1,189 @@
+[
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-1",
+  "name": "Orc wild-horse drover",
+  "archetypeFamily": "free spirit",
+  "twist": "A carefree orc drover who brings wild horses down from the hills and rides on.",
+  "personality": "carefree, restless, bold, easy to like",
+  "expression": "an open, roguish grin",
+  "face": "a handsome adult orc face with clay-brown skin, a long straight nose, high cheekbones and a clean-shaven strong jaw; slim, short white tusks; bright green eyes under relaxed brows; black hair, long, loose and windblown past the shoulders; pointed ears",
+  "body": "hunk",
+  "bodyText": "a tall rider's build, broad shoulders, defined chest and flat abs, long strong thighs, warm clay-brown skin",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with trousers",
+  "clothes": "bare chest and stomach, a long windblown crimson-pink neck scarf trailing behind the shoulders, dusk-blue cloth wraps on both forearms, snug trail-tan wool riding breeches with fringe down the outer seams, a plain narrow belt with nothing hanging from it, soft tan riding boots",
+  "palette": [
+   [
+    "trail tan",
+    "#cf9f68"
+   ],
+   [
+    "crimson pink",
+    "#e0356a"
+   ],
+   [
+    "dusk blue",
+    "#4a5aa8"
+   ]
+  ],
+  "kit": "a long braided rope lasso",
+  "variant": "long lasso",
+  "work": "Animal Handling: catches, gentles and feeds wild horses for the stables",
+  "lowerGarment": "snug trail-tan wool riding breeches with fringe down the outer seams"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-2",
+  "name": "Orc war-rhino keeper",
+  "archetypeFamily": "gentle giant",
+  "twist": "A calm, heavy orc who looks after armoured war rhinos and scratches their ears.",
+  "personality": "calm, patient, kind, steady",
+  "expression": "a soft, closed-mouth smile",
+  "face": "a broad, friendly adult orc face with grey-green skin, full cheeks, a wide flat nose and a heavy square chin, clean-shaven; thick, blunt ivory tusks; kind dark brown eyes under heavy, gentle brows; short, shaggy dark brown hair over the forehead; pointed ears",
+  "body": "musclegut",
+  "bodyText": "a massive build, big muscles with a big round belly, thick neck, huge arms and hands, grey-green skin",
+  "mark": "",
+  "heightCm": 199,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "layered leather armour",
+  "clothes": "thick layered rhino-grey leather plates over the chest and shoulders, a broad curved leather-tan belly guard fastened with wide straps, quilted hay-gold padded sleeves, sturdy dark grey trousers, leather-tan knee guards, heavy round-toed boots",
+  "palette": [
+   [
+    "rhino grey",
+    "#87888a"
+   ],
+   [
+    "leather tan",
+    "#a0703f"
+   ],
+   [
+    "hay gold",
+    "#e7c75c"
+   ]
+  ],
+  "kit": "a long-handled stiff scrubbing brush and a large wooden feed bucket",
+  "variant": "brush and bucket",
+  "work": "Animal Handling: scrubs, feeds and tends the armoured war rhinos at the zoo"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-3",
+  "name": "Orc berserker bull handler",
+  "archetypeFamily": "berserker",
+  "twist": "A quiet orc bull handler who shares the temper of his bulls once it wakes.",
+  "personality": "quiet, intense, hot-blooded, fearless",
+  "expression": "a lowered, smouldering stare with a tight jaw",
+  "face": "a rugged adult orc face with dark pine-green skin, a thick neck, a broad nose, a heavy brow and a wide, clean-shaven jaw; large, upcurved tusks; intense red-brown eyes; a short, thick black mane running from the crown to the nape; pointed ears",
+  "body": "bara",
+  "bodyText": "a hulking, powerful build, huge chest and shoulders, sculpted abs, massive arms and thighs, dark pine-green skin",
+  "mark": "",
+  "heightCm": 195,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, ragged",
+  "clothes": "a ripped, waist-length ultramarine tunic with torn-off sleeves, open all the way down the front over a bare chest and abs, straw-coloured rope wraps on the forearms, a broad belt closed by one large iron nose ring with nothing hanging from it, tight bull-brown wool trousers, heavy dark boots",
+  "palette": [
+   [
+    "ripped ultramarine",
+    "#3a3fa0"
+   ],
+   [
+    "straw",
+    "#e0c15a"
+   ],
+   [
+    "bull brown",
+    "#6b3d2a"
+   ]
+  ],
+  "kit": "a shoulder-high iron bull staff with a hooked end and a coil of thick rope",
+  "variant": "iron bull staff",
+  "work": "Animal Handling: feeds, leads and pens the breeding bulls",
+  "lowerGarment": "tight bull-brown wool trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-4",
+  "name": "Orc donkey keeper",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sarcastic orc who claims to hate donkeys and has rescued every old one he met.",
+  "personality": "sarcastic, grumpy, proud, secretly caring",
+  "expression": "a dry, one-sided sneer with a raised brow",
+  "face": "a sharp, good-looking adult orc face with olive-green skin, hollow cheeks, a hooked nose and angular brows; medium, pointed tusks; narrowed amber eyes; a messy black fringe falling over the brow, short at the back, and a sharp black goatee; pointed ears",
+  "body": "bara",
+  "bodyText": "a big, hard-muscled build, thick chest, sculpted abs, broad back, strong arms and legs, olive-green skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted hide jerkin and hose",
+  "clothes": "a close-fitting dun-brown hide jerkin with a short stand collar, laced up the front with wool-blue cord and showing the lines of the chest and abs, bare upper arms, long vermilion leather gloves to above the elbow, matching dun-brown hide hose, wool-blue ankle boots",
+  "palette": [
+   [
+    "dun hide",
+    "#7a6650"
+   ],
+   [
+    "halter vermilion",
+    "#b8452a"
+   ],
+   [
+    "wool blue",
+    "#3a4f7a"
+   ]
+  ],
+  "kit": "a small sack of carrots and a rope donkey halter",
+  "variant": "carrots and halter",
+  "work": "Animal Handling: feeds, grooms and trims the hooves of the old pack donkeys"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-5",
+  "name": "Orc rabbit breeder",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A sweet orc who raises fluffy rabbits and is gentle with every one of them.",
+  "personality": "sweet, gentle, trusting, cheerful",
+  "expression": "a bright, bashful smile with a light blush",
+  "face": "a soft-featured, handsome adult orc face with light jade skin, a short rounded nose, a smooth square jaw and warm cheeks; small, neat tusks; big brown eyes with soft brows; light brown hair in a soft, curly bob to the jaw; pointed ears",
+  "body": "hunk",
+  "bodyText": "a solid, athletic build, full chest, broad shoulders, trim waist, strong arms, light jade skin",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted knit sweater",
+  "clothes": "a fluffy bunny-white knit wool sweater fitted close over the chest and arms, a small carrot-orange neckerchief, snug lavender corduroy trousers, short carrot-orange leather boots with white wool cuffs",
+  "palette": [
+   [
+    "bunny white",
+    "#fbf7f2"
+   ],
+   [
+    "lavender",
+    "#a996d6"
+   ],
+   [
+    "carrot",
+    "#f08a34"
+   ]
+  ],
+  "kit": "a soft wooden rabbit brush and a wicker basket of carrots",
+  "variant": "brush and basket",
+  "work": "Animal Handling: feeds, brushes and shears the long-haired rabbits for their wool"
+ }
+]

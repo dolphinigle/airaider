@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-1",
+  "name": "Dragonkin crimson-bead conjurer",
+  "archetypeFamily": "trickster",
+  "twist": "A playful dragonkin who hides glowing red beads in her hands and makes racing hearts skip.",
+  "personality": "playful, quick-witted, flirtatious, daring",
+  "expression": "a sly closed-lip smile, one eyebrow raised",
+  "face": "an adult heart-shaped face with tan skin, short curly black hair with bright red tips falling over her forehead, merry green eyes with slit pupils, arched black brows, a pointed chin and a dimple in one cheek; a few small scarlet scales at each temple; curled dark horns, the left curled tighter than the right",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; smooth tan skin, scarlet scales scattered over her shoulders, a thick scarlet scaled tail with a paler underside",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "halter dress with a bare back",
+  "clothes": "a conjurer's halter dress in scarlet and mint panels, its firm boned bodice fastened at the neck with a plum-grey collar, the back bare to the waist, the full skirt cut uneven from mid-thigh to knee over a mint underskirt; loose plum-grey cuffs at the wrists, bare arms and legs, soft plum-grey ankle boots",
+  "palette": [
+   [
+    "conjurer scarlet",
+    "#dc2436"
+   ],
+   [
+    "sky mint",
+    "#a5efd0"
+   ],
+   [
+    "plum grey",
+    "#5d4a66"
+   ]
+  ],
+  "kit": "a handful of small round beads of glowing red light, with a few more floating beside her",
+  "variant": "red light beads",
+  "work": "Roguery: courtier at the Salon, charming guests with sleight of hand and flattery"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-2",
+  "name": "Dragonkin crimson-crystal spear mage",
+  "archetypeFamily": "kuudere",
+  "twist": "An impassive dragonkin who grows spears of crimson crystal from empty air and never raises her voice.",
+  "personality": "impassive, precise, patient, quietly loyal",
+  "expression": "calm and unreadable, with a level gaze and closed lips",
+  "face": "a long, fine-boned adult face with pale cool skin, long straight wine-dark hair parted in the centre and falling smoothly to her hips, still ruby eyes under straight thin brows, high cheekbones, a narrow straight nose and pale lips; a small row of lavender scales along each temple; slim swept-back horns, translucent red like coloured glass",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle; pale cool skin, fine lavender scales on her forearms, a long smooth lavender scaled tail",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted cassock-gown",
+  "clothes": "a long ice-mint cassock-gown in matt wool, cut close from its high standing collar to the ankle, closed down the front by a single line of crimson crystal buttons and slit at one side to the knee; narrow dark aubergine sleeves ending in points over the hands, dark aubergine heeled boots",
+  "palette": [
+   [
+    "ice mint",
+    "#c9f0ea"
+   ],
+   [
+    "crystal crimson",
+    "#b00f2c"
+   ],
+   [
+    "dark aubergine",
+    "#3a1238"
+   ]
+  ],
+  "kit": "three long faceted spears of glowing crimson crystal floating at her side",
+  "variant": "crimson crystal spears",
+  "work": "Alchemy: distils clear oils and grows mineral salts for salves in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-3",
+  "name": "Dragonkin crimson-shield baker",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A homely dragonkin baker who dislikes her crimson gift but raises its shield whenever people need her.",
+  "personality": "modest, warm, stubborn, protective",
+  "expression": "a small, resigned smile with worried brows",
+  "face": "a soft, round-cheeked adult face with warm tan skin, thick brown hair in a loose bun dusted with flour, wavy strands at her ears, reluctant deep brown eyes with slit pupils, full brows, a broad soft nose and full lips; a few wheat-coloured scales at the temples; plain brown horns curving back over a crimson kerchief",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, with sturdy baker's forearms; warm tan skin, small wheat-coloured scales on her shoulders, a thick wheat-coloured scaled tail",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "baker's dress and apron",
+  "clothes": "a crust-brown wool baker's dress with a square neckline and a roomy calf-length skirt, sleeves rolled above the elbow, under a wide soft blue bib apron with deep pockets and a light dusting of flour; a crimson kerchief tied over her hair, thick brown stockings and flat leather shoes",
+  "palette": [
+   [
+    "crust brown",
+    "#a8683a"
+   ],
+   [
+    "soft blue",
+    "#a9c4e4"
+   ],
+   [
+    "kerchief crimson",
+    "#b51f3c"
+   ]
+  ],
+  "kit": "a broad curved barrier of glowing crimson light, and a wooden rolling pin tucked in her apron belt",
+  "variant": "crimson light barrier",
+  "work": "Cooking: bakes the company's bread and pies in the kitchen"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-4",
+  "name": "Dragonkin scarlet-dawn marshal",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A thunderous dragonkin self-styled marshal of the scarlet dawn who charges with a lance of red light.",
+  "personality": "theatrical, fearless, proud, loud, generous",
+  "expression": "a fierce, triumphant grin with blazing eyes",
+  "face": "a striking, strong-jawed adult face with fair skin, long thick scarlet hair swept back from her forehead and turning black at the ends, burning gold slit-pupilled eyes, sharp dark red brows, a proud high-bridged nose and a wide mouth with one small fang; scarlet scales at the temples; tall upright dark horns, each with gold rings holding a tiny plain scarlet pennant",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a firm waist, round hips and strong thighs; fair skin, scarlet scales across her shoulders and forearms, a heavy scarlet scaled tail with a dark ridge",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "military",
+  "clothingSubtype": "parade coat with epaulettes",
+  "clothes": "a fitted royal-purple parade coat with scarlet lapels and cuffs, double rows of gold buttons and huge fringed gold epaulettes, its long tails lined in scarlet; a broad gold sash at the waist, a short scarlet pleated battle skirt over purple shorts, a band of bare thigh above tall purple cavalry boots, white gloves",
+  "palette": [
+   [
+    "scarlet",
+    "#d8232f"
+   ],
+   [
+    "royal purple",
+    "#5a1f78"
+   ],
+   [
+    "parade gold",
+    "#e2b23c"
+   ]
+  ],
+  "kit": "a long cavalry lance of solid crimson light with a flared guard",
+  "variant": "crimson light lance",
+  "work": "Leadership: drill trainer who teaches recruits to march and hold formation"
+ }
+]

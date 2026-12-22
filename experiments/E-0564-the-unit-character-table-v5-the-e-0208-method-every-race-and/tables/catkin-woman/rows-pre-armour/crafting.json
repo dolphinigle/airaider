@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-1",
+  "name": "Catkin chair maker",
+  "archetypeFamily": "gentle giant",
+  "twist": "A big, soft-spoken catkin who builds sturdy chairs and tests that each one is comfortable.",
+  "personality": "gentle, patient, thoughtful, dependable",
+  "expression": "a slow, kind smile with soft eyes",
+  "face": "a full, handsome adult face with brown skin, round cheeks, a broad soft nose and full lips; soft hazel eyes under thick calm brows; a big cloud of dark brown curls; large rounded brown tabby cat ears standing out of the curls",
+  "body": "thick",
+  "bodyText": "very tall, heavy-set and soft, strong round arms, a round belly, broad hips and thighs, smooth brown skin, a thick brown tabby tail",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug knit tunic with fitted trousers",
+  "clothes": "a snug moss-green cable-knit tunic with a wool-cream rolled collar and cuffs, sleeves pushed up to the elbows, a wide walnut leather tool belt buckled over it, close-fitting cream canvas trousers with walnut knee patches, sturdy walnut leather ankle boots",
+  "palette": [
+   [
+    "moss",
+    "#77804a"
+   ],
+   [
+    "warm walnut",
+    "#6a432a"
+   ],
+   [
+    "wool cream",
+    "#ece0c6"
+   ]
+  ],
+  "kit": "a round-headed wooden mallet, a set of wood chisels in the tool belt and a bundle of turned chair legs",
+  "variant": "mallet and chisels",
+  "work": "Crafting: builds chairs, stools and benches in the workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-2",
+  "name": "Catkin wood turner",
+  "archetypeFamily": "sweetheart",
+  "twist": "A gentle catkin wood turner who makes smooth bowls and spoons for every new recruit.",
+  "personality": "gentle, caring, diligent, quietly firm",
+  "expression": "a tender, welcoming smile",
+  "face": "a soft heart-shaped adult face with light peach skin, a small straight nose, rosy cheeks and a gentle mouth; clear blue eyes with long lashes; light brown hair parted in the middle into two low braids resting on her chest; cream cat ears darkening to seal-brown points",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, light peach skin, slim capable hands, a sleek cream tail with a seal-brown end",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "wood turner's smock dress",
+  "clothes": "a long birch-coloured linen smock dress with a gathered yoke and a round neck, full sleeves tied at the cuffs with cornflower-blue ribbons, a cornflower sash at the waist, a short rosewood-red leather lap apron, cream stockings and rosewood leather clogs",
+  "palette": [
+   [
+    "birch",
+    "#e6d2ab"
+   ],
+   [
+    "cornflower",
+    "#6c8fd0"
+   ],
+   [
+    "rosewood",
+    "#8a3f3a"
+   ]
+  ],
+  "kit": "a long-handled turning gouge and a freshly turned wooden bowl, with a foot-driven pole lathe for her work",
+  "variant": "turning gouge",
+  "work": "Crafting: turns bowls, cups and spoons on the pole lathe in the workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-3",
+  "name": "Catkin rope maker",
+  "archetypeFamily": "rival",
+  "twist": "A fiercely competitive catkin rope maker who must twist the longest, strongest line every day.",
+  "personality": "competitive, proud, tireless, honest",
+  "expression": "a fierce, challenging grin with one small fang showing",
+  "face": "a lean, striking adult face with tanned skin, high cheekbones, a sharp jaw and a straight nose; bright orange eyes with slit pupils under angled brows; dark red hair in a long high ponytail with blunt bangs; small rounded golden cheetah ears with black spots",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, defined arms and a flat strong midriff, strong thighs, tanned skin, a long golden cheetah tail with black spots and a ringed end",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped canvas jacket with a leather tool kilt",
+  "clothes": "a boxy cropped carpenter's jacket of stiff hemp canvas with a turned-down collar and sleeves cut off at the shoulder, closed to the collarbone with four wooden toggles and ending at the ribs; a bare midriff; a short navy leather tool kilt to mid-thigh, split at both sides and set with riveted loops and pockets, over fitted navy shorts; a wide signal-orange webbing belt, navy leather palm guards, bare arms and legs, signal-orange rolled socks and flat navy work shoes",
+  "palette": [
+   [
+    "hemp",
+    "#c6ae78"
+   ],
+   [
+    "signal orange",
+    "#ee7420"
+   ],
+   [
+    "navy",
+    "#22345e"
+   ]
+  ],
+  "kit": "an iron rope hook with a wooden crank handle and a thick coil of half-twisted hemp strands",
+  "variant": "rope hook",
+  "work": "Crafting: twists hemp into rope and heavy cable on the rope walk"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-4",
+  "name": "Catkin door maker",
+  "archetypeFamily": "gruff grump",
+  "twist": "A grumbling catkin door maker who curses warped planks and hangs every door perfectly level.",
+  "personality": "grumpy, exacting, blunt, reliable",
+  "expression": "a dry scowl with one brow raised",
+  "face": "a handsome mature adult face with olive skin, a strong aquiline nose, a firm square chin and a wide downturned mouth; heavy-lidded yellow eyes under thick dark brows; black hair with broad grey streaks in a messy knot, loose strands at the temples; shaggy grey cat ears with rough, tufted fur",
+  "body": "curvy",
+  "bodyText": "a full hourglass figure, a full bust, a clear waist, round hips, a strong bare back and firm working arms, olive skin, a shaggy grey tail",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-strap work overalls with a bare back",
+  "clothes": "faded blue canvas work overalls held by one wide shoulder strap with a wooden toggle, the bib over a short iron-red linen chest band, bare shoulders, sides and back, straight legs rolled above the ankle, a sawdust-tan leather belt with a nail pouch, scuffed tan leather work boots",
+  "palette": [
+   [
+    "old work blue",
+    "#54708c"
+   ],
+   [
+    "sawdust",
+    "#d9b27c"
+   ],
+   [
+    "iron red",
+    "#7d3328"
+   ]
+  ],
+  "kit": "a long wooden hand plane and a plain unmarked folding wooden rule",
+  "variant": "hand plane",
+  "work": "Crafting: planes planks and builds doors, frames and shutters in the workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-5",
+  "name": "Catkin mask and puppet carver",
+  "archetypeFamily": "trickster",
+  "twist": "A playful catkin who carves masks and string puppets and enjoys surprising her customers.",
+  "personality": "playful, sly, inventive, good-humoured",
+  "expression": "a sly closed-mouth smile with a sparkle in her eyes",
+  "face": "a narrow, elegant adult face with fair skin and freckles across the nose and cheeks, a pointed chin, a slightly upturned nose and thin arched brows; upswept bright green eyes with slit pupils; an auburn bob flicking outward at the jaw; pointed tortoiseshell cat ears patched black, orange and cream",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, fair skin with freckled shoulders, a slim tortoiseshell tail",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "patchwork laced jerkin-suit with one bare leg",
+  "clothes": "a close-fitting one-piece jerkin-suit of diamond patches in jade and plum suede, laced up the front with marigold cord, a small pointed collar and one long plum sleeve, the other arm bare, one leg in tight jade hose and the other bare from mid-thigh, a narrow marigold sash, soft plum ankle boots with turned-down tops",
+  "palette": [
+   [
+    "jade",
+    "#2fa27c"
+   ],
+   [
+    "plum",
+    "#7b3563"
+   ],
+   [
+    "marigold",
+    "#f5a81c"
+   ]
+  ],
+  "kit": "a short curved carving knife, two painted wooden fox and moon masks hung from her sash and a small wooden string puppet of a bird",
+  "variant": "carving knife",
+  "work": "Crafting: carves wooden masks, toys and string puppets in the workshop"
+ }
+]

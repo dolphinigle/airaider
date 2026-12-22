@@ -1,0 +1,249 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-1",
+  "name": "Nordic dock spokesman thrall",
+  "archetypeFamily": "born leader",
+  "twist": "A proud Nordic dockworkers' spokesman who bargained hard for his crew and still speaks for every captive.",
+  "personality": "proud, outspoken, stubborn, protective",
+  "expression": "a hard, angry glare with his jaw set and his chin raised",
+  "face": "a Nordic face with fair wind-reddened skin, broad high cheekbones, a strong square jaw, a slightly crooked straight nose and deep-set pale blue eyes under heavy level brows; long ice-blond hair pulled back tight into a low tail, a short ice-blond beard braided at the chin",
+  "body": "hunk",
+  "bodyText": "a broad-shouldered hunky build with a defined chest, firm abs and thick arms, fair wind-reddened skin, thick ice-blond hair over the chest and down the belly",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "ragged sail-brown canvas trousers torn off unevenly at the knee and streaked with tarred black stains, held up by a knotted faded harbour-blue cloth waistband, chest, arms and back bare, bare feet",
+  "palette": [
+   [
+    "sail brown",
+    "#8a7254"
+   ],
+   [
+    "faded harbour blue",
+    "#4d6580"
+   ],
+   [
+    "tarred black",
+    "#34312e"
+   ]
+  ],
+  "kit": "a wooden tally stick notched with strokes",
+  "variant": "notched tally stick",
+  "work": "Negotiation: bargains with visiting traders over the camp's goods",
+  "heritage": "nordic",
+  "skin": "fair wind-reddened",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "disposition": "Defiant",
+  "before": "A dockworker who spoke for his crew at the harbour",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A rigid dark iron wrist bar holds his two rough iron cuffs a forearm apart below his bare chest, a riveted dark iron collar sits close on his thick neck with its front smooth and plain all the way round, and rough dark iron fetters on both ankles are joined by a short chain.",
+  "jobPiece": "a notched tally stick",
+  "keepsake": "",
+  "lowerGarment": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-2",
+  "name": "Nordic fish-auctioneer thrall",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A gloomy Nordic fish auctioneer who expects poor prices and still sells every last crate.",
+  "personality": "gloomy, dry, stubborn, dependable",
+  "expression": "a tired, unimpressed look, heavy eyelids and a flat mouth",
+  "face": "a Nordic face with wind-reddened fair skin, a broad blunt nose, a heavy brow and heavy-lidded blue-grey eyes; shaggy ash-brown hair streaked with grey, a thick heavy beard in the same salt-and-ash",
+  "body": "bear",
+  "bodyText": "huge, thick-set bear build with massive shoulders, heavy arms and a solid round belly, ruddy fair skin under thick ash-brown chest and body hair",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a heavy knee-length coat sewn from an old seaweed-green wool blanket, toggled shut with driftwood pegs, its deep hood drooping on the shoulders, frayed herring-grey patches at the elbows, loose herring-grey trousers and rag-wrapped shoes; only the face, the neck and the big hands show",
+  "palette": [
+   [
+    "seaweed",
+    "#56614d"
+   ],
+   [
+    "herring grey",
+    "#8c949a"
+   ],
+   [
+    "driftwood",
+    "#a69478"
+   ]
+  ],
+  "kit": "a brass auction hand bell with a worn wooden handle",
+  "variant": "auction hand bell",
+  "work": "Negotiation: trader, auctioning fish and camp goods at the trading post",
+  "heritage": "nordic",
+  "skin": "ruddy fair",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "disposition": "Resigned",
+  "before": "A fish auctioneer at a cold northern harbour",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "He wears a broad flat collar of rough dark iron, its front smooth and plain all the way round.",
+  "jobPiece": "a brass auction hand bell",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-3",
+  "name": "Nordic wine-merchant thrall",
+  "archetypeFamily": "gentleman",
+  "twist": "A gracious Nordic wine merchant who keeps his fine manners even with those who bought him.",
+  "personality": "gracious, dignified, attentive, proud",
+  "expression": "a composed, kindly half-smile with the chin held level",
+  "face": "a Nordic face with fair skin, a high-bridged nose, a strong refined jaw and kind deep-set grey eyes with faint laugh lines; wavy ash-blond hair falling to the jaw, a closely trimmed ash-blond beard",
+  "body": "hunk",
+  "bodyText": "well-kept muscular build with a full chest, defined abs and strong shoulders, fair skin with a light dusting of ash-blond hair on the chest",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, velvet frock coat",
+  "clothes": "a fitted knee-length frock coat of faded wine velvet, stained and rubbed bare at the elbows, with tarnished silver buttons, hanging open over a bare chest and abs, snug charcoal breeches and scuffed charcoal riding boots",
+  "palette": [
+   [
+    "faded wine",
+    "#6f3344"
+   ],
+   [
+    "charcoal",
+    "#46454a"
+   ],
+   [
+    "tarnished silver",
+    "#a3a4a6"
+   ]
+  ],
+  "kit": "a dark green wine bottle with no label and a shallow silver tasting cup",
+  "variant": "bottle and tasting cup",
+  "work": "Negotiation: broker, offering tastings and agreeing wine contracts at the trading post",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "western",
+  "bodyHair": "light",
+  "disposition": "Captured noble",
+  "before": "A noble-born wine merchant with his own cellars",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles on both wrists are joined by a short chain, and he wears a riveted iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a wine bottle and a silver tasting cup",
+  "keepsake": "a faded burgundy silk cravat, tied loosely below the collar"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-4",
+  "name": "Slavic cheese-trader thrall",
+  "archetypeFamily": "foodie",
+  "twist": "A jolly Slavic cheese trader who offers everyone a taste and bargains with a happy laugh.",
+  "personality": "jolly, generous, hearty, talkative",
+  "expression": "a wide open laugh, cheeks lifted and eyes bright",
+  "face": "a Slavic face with rosy fair skin, a broad soft nose, wide cheekbones, full ruddy cheeks and cheerful hazel eyes; curly light-copper hair, bushy copper sideburns down to the jaw, a bare dimpled chin",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick arms and a heavy chest, rosy fair skin with a light trail of copper hair down the belly",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a waist-length wrap cut from an old cheese-yellow blanket, knotted on the left shoulder and open down the right side, baring one side of the chest, the right arm and the round belly, with a frayed whey-coloured edge, snug crust-brown wool breeches with a plain rope belt with nothing hanging from it, whey-coloured foot wraps",
+  "palette": [
+   [
+    "cheese yellow",
+    "#c9a655"
+   ],
+   [
+    "crust brown",
+    "#79583c"
+   ],
+   [
+    "whey",
+    "#ddd5bd"
+   ]
+  ],
+  "kit": "a big golden wheel of cheese with one wedge cut out",
+  "variant": "wheel of cheese",
+  "work": "Negotiation: trader, giving out tastes and bargaining over food at the trading post",
+  "heritage": "slavic",
+  "skin": "rosy fair",
+  "dress": "northern",
+  "bodyHair": "light",
+  "disposition": "Cheerful survivor",
+  "before": "A cheese trader who travelled between country markets",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a big golden wheel of cheese",
+  "keepsake": "",
+  "lowerGarment": "snug crust-brown wool breeches"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-5",
+  "name": "Slavic honey-seller thrall",
+  "archetypeFamily": "nice guy",
+  "twist": "A friendly Slavic honey seller who deals fairly with everyone and gladly works for his master.",
+  "personality": "friendly, honest, willing, easy-going",
+  "expression": "a warm, open smile with relaxed brows",
+  "face": "a Slavic face with sun-touched fair skin, a straight rounded nose, a broad square jaw, light freckles over the cheekbones and warm blue eyes; short honey-blond hair brushed up from the forehead, a neat short honey-blond beard",
+  "body": "bara",
+  "bodyText": "massive, broad-shouldered build with a huge chest, sculpted abs and very thick arms, sun-touched fair skin on the neck and forearms",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted quilted waistcoat with knitted sleeves",
+  "clothes": "a fitted dull-amber trader's waistcoat quilted in small honeycomb shapes, washed thin and patched at one side, buttoned from waist to collarbone and taut over his huge chest, close beeswax-yellow knitted sleeves darned at the elbows and tight over the arms, close warm-grey trousers with mended knees, worn grey ankle boots",
+  "palette": [
+   [
+    "dull amber",
+    "#b5813a"
+   ],
+   [
+    "warm grey",
+    "#7f7a73"
+   ],
+   [
+    "beeswax",
+    "#d8bf84"
+   ]
+  ],
+  "kit": "a round stoneware crock of honey with a cloth cover tied over the top",
+  "variant": "crock of honey",
+  "work": "Negotiation: trader, selling honey and settling fair prices at the trading post",
+  "heritage": "slavic",
+  "skin": "fair, lightly sun-touched",
+  "dress": "northern",
+  "bodyHair": "none",
+  "disposition": "Willing",
+  "before": "A honey seller with a village market stall",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A rope belt is knotted round his waist over the waistcoat, with a small blank wooden tag hanging at the hip.",
+  "jobPiece": "a round stoneware crock of honey",
+  "keepsake": "a small wooden honey dipper on a cord round the neck"
+ }
+]

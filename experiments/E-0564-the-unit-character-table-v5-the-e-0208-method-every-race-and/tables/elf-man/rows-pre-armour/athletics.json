@@ -1,0 +1,189 @@
+[
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-1",
+  "name": "Elf palisade-maul berserker",
+  "archetypeFamily": "berserker",
+  "twist": "A quiet elf who drives palisade stakes with a huge maul and turns frightening when angered.",
+  "personality": "quiet, brooding, intense, hard-working, fierce when roused",
+  "expression": "a low, steady stare with a closed mouth",
+  "face": "a fair-skinned adult elf face with long pointed ears, long loose black hair with a rough fringe falling to the brows, pale red eyes, straight heavy brows, sharp cheekbones and a strong square jaw, clean-shaven",
+  "body": "hunk",
+  "bodyText": "tall, powerful hunk build with broad shoulders, a deep chest, hard defined abs and thick forearms, fair skin, a long jagged healed scar slashing across the bare chest",
+  "mark": "body scar: long jagged slash across the bare chest",
+  "heightCm": 187,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with breeches",
+  "clothes": "bare-chested, a wide black leather waist belt with a heavy iron buckle and nothing hanging from it, tight ox-blood red wool breeches cut off at the knee, sand linen wraps around both wrists, iron-capped dark leather boots",
+  "palette": [
+   [
+    "ox-blood",
+    "#7a1f24"
+   ],
+   [
+    "iron",
+    "#5d6267"
+   ],
+   [
+    "sand",
+    "#cdb48a"
+   ]
+  ],
+  "kit": "a huge iron-banded wooden post maul and a bundle of sharpened palisade stakes",
+  "variant": "post maul",
+  "work": "Athletics: drives palisade stakes and fence posts for the Work Yard",
+  "lowerGarment": "tight ox-blood red wool breeches cut off at the knee"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-2",
+  "name": "Elf veteran ditch-digger",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent, grey-haired elf who digs the camp's ditches straight and never leaves one unfinished.",
+  "personality": "silent, steady, disciplined, dependable",
+  "expression": "calm and level, with a firm closed mouth",
+  "face": "a tanned, handsome mature elf face with long pointed ears, iron-grey hair cropped short, a neatly trimmed iron-grey beard, clear blue eyes, a long straight nose and fine lines at the eyes",
+  "body": "mature",
+  "bodyText": "solid, well-kept mature build with square shoulders, a firm full chest, a thick strong waist and corded forearms, tanned skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted bib-and-brace overalls over a shirt",
+  "clothes": "fitted slate violet canvas bib-and-brace work overalls, the square bib snug across the chest and the wide braces fastened with clay-grey leather tabs, a double-stitched waist seam drawn in at the sides, over a close ochre yellow linen shirt with a small buttoned collar and sleeves folded to mid-forearm, legs tucked into tall clay-grey digging boots",
+  "palette": [
+   [
+    "ochre yellow",
+    "#d0a52c"
+   ],
+   [
+    "slate violet",
+    "#57507f"
+   ],
+   [
+    "ditch clay",
+    "#a59a8c"
+   ]
+  ],
+  "kit": "a long-handled trenching spade with a narrow steel blade",
+  "variant": "trenching spade",
+  "work": "Athletics: digs the camp's ditches and drains for the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-3",
+  "name": "Elf wandering pine-feller",
+  "archetypeFamily": "free spirit",
+  "twist": "A roaming elf who fells tall pines, sleeps anywhere, and takes work only where he likes it.",
+  "personality": "independent, easy-going, restless, frank",
+  "expression": "a relaxed half-smile with bright, wandering eyes",
+  "face": "a golden-skinned adult elf face with long pointed ears, sandy blond hair in a long loose tail tied with a leaf-green cord, loose strands at the temples, hazel eyes, a narrow nose, high cheekbones and a lean clean-shaven jaw",
+  "body": "lean",
+  "bodyText": "long-limbed lean build with wiry climber's arms, a flat tight stomach, a narrow waist and strong calves, golden skin",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide climbing suit",
+  "clothes": "a sleeveless one-piece climbing suit of soft buckskin fitted close from collar to ankle, laced with pine green cord down the chest and along both outer thighs, arms bare, a sky blue neck scarf, fingerless pine green gloves, pine green leather climbing boots with iron spikes",
+  "palette": [
+   [
+    "pine green",
+    "#2f5d45"
+   ],
+   [
+    "buckskin",
+    "#c99a5b"
+   ],
+   [
+    "sky blue",
+    "#8cc3e0"
+   ]
+  ],
+  "kit": "a long-handled felling axe and a coil of climbing rope",
+  "variant": "felling axe",
+  "work": "Athletics: fells and limbs tall pines for the Work Yard's timber"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-4",
+  "name": "Elf supply-wagon hauler",
+  "archetypeFamily": "golden himbo",
+  "twist": "A sunny, simple elf who pulls the loaded supply wagon himself and is delighted to be asked.",
+  "personality": "sunny, simple, generous, eager, trusting",
+  "expression": "a wide, beaming, open smile",
+  "face": "a golden-tanned adult elf face with long pointed ears, short bright gold curls, big sky-blue eyes, thick gold brows, a broad straight nose, dimples and a wide square jaw, clean-shaven",
+  "body": "bara",
+  "bodyText": "massive bara build with huge rounded shoulders, a heavy broad chest, sculpted abs, enormous arms and thick thighs, golden tan skin",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "harness over a bare torso with low-slung trousers",
+  "clothes": "wide honey gold leather hauling straps crossed over a bare chest and buckled at the back, low-slung full-length white canvas trousers, fitted over the hips and thighs and rolled at the shin to show a coral lining, a slim honey gold belt with nothing hanging from it, a coral cloth band around one thick upper arm, honey gold leather ankle boots",
+  "palette": [
+   [
+    "honey gold",
+    "#e8b23a"
+   ],
+   [
+    "white",
+    "#f8f5ec"
+   ],
+   [
+    "coral",
+    "#ee7a5c"
+   ]
+  ],
+  "kit": "a wagon hauling harness with iron rings and two thick pulling ropes",
+  "variant": "wagon harness",
+  "work": "Athletics: hauls loaded supply wagons in and out of the Work Yard",
+  "lowerGarment": "low-slung full-length white canvas trousers, fitted over the hips and thighs and rolled at the shin"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-5",
+  "name": "Elf work-yard foreman",
+  "archetypeFamily": "daddy",
+  "twist": "A warm, fatherly elf who runs the work yard and sends tired hands to rest early.",
+  "personality": "warm, fatherly, patient, responsible, good-humoured",
+  "expression": "a kind, crinkle-eyed smile",
+  "face": "a fair, ruddy-cheeked adult elf face with long pointed ears, dark blond hair going grey at the temples and swept back, full dark blond stubble, warm brown eyes with laugh lines, a strong slightly broad nose and a solid jaw",
+  "body": "hunk",
+  "bodyText": "sturdy hunk build with wide shoulders, a thick muscular chest, firm abs and big working arms, fair ruddy skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a sleeveless chestnut leather work vest hanging open over a bare chest and abs, a cornflower blue checked neckcloth, straight-cut pale lemon canvas work trousers with rolled cuffs, a chestnut leather belt, sturdy chestnut lace-up boots",
+  "palette": [
+   [
+    "chestnut leather",
+    "#8c4f2c"
+   ],
+   [
+    "cornflower check",
+    "#5f86d8"
+   ],
+   [
+    "lemon cloth",
+    "#f1e07a"
+   ]
+  ],
+  "kit": "a long two-man saw and a wooden tally stick cut with plain notches",
+  "variant": "two-man saw",
+  "work": "Athletics: saws logs and runs the labour crews of the Work Yard"
+ }
+]

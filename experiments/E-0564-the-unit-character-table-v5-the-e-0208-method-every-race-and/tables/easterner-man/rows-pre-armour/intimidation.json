@@ -1,0 +1,323 @@
+[
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-1",
+  "name": "Japanese silent bodyguard",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A devoted Japanese bodyguard who stands behind his lord in silence and misses no raised hand.",
+  "personality": "devoted, watchful, disciplined, quiet",
+  "expression": "calm and alert, lips closed, eyes fixed",
+  "face": "a Japanese face with fair skin, a long straight nose, high smooth cheekbones and a clean narrow jaw; single-lidded watchful dark blue eyes under straight brows; blue-black hair in a long low tail with a few strands loose at the temples",
+  "body": "hunk",
+  "bodyText": "fair-skinned, broad-shouldered and trim-waisted, with a firm chest, defined abs and strong forearms",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth",
+  "clothes": "a sleeveless midnight-teal guard's top of wrapped cloth, crossed high at the neck and bound close over chest and waist, a narrow amethyst sash knotted at the side, elbow-long dark gloves with dull brass plates over the knuckles and backs, close midnight-teal trousers bound with cloth wraps from knee to ankle, black split-toed boots, bare upper arms",
+  "palette": [
+   [
+    "midnight teal",
+    "#0f3b4a"
+   ],
+   [
+    "amethyst",
+    "#9b5fd0"
+   ],
+   [
+    "dull brass",
+    "#a89050"
+   ]
+  ],
+  "kit": "a short iron truncheon with an amethyst cord at the grip",
+  "variant": "iron truncheon",
+  "work": "Intimidation: the thrall master's guard, who keeps the thralls in order by watching them",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-2",
+  "name": "Chinese old master of the cells",
+  "archetypeFamily": "ancient sage",
+  "twist": "A serene old Chinese master of the cells who ends most quarrels with one quiet question.",
+  "personality": "serene, wise, patient, perceptive",
+  "expression": "a faint knowing smile, steady piercing gaze",
+  "face": "a handsome older Chinese face with fair skin, high wide cheekbones, fine lines at the eyes and a slim high-bridged nose; piercing black eyes under long grey brows; long iron-grey hair combed back and falling past the shoulders, a neat pointed iron-grey beard",
+  "body": "mature",
+  "bodyText": "fair-skinned, upright and lean-muscled for his age, with square shoulders and long strong hands",
+  "mark": "",
+  "heightCm": 173,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long robe under an overcoat",
+  "clothes": "a long straight ash-coloured robe crossed high at the collar, a broad dark teal overcoat with wide sleeves hanging open over it, a faded gold knotted cord belt, plain black cloth shoes, only the face and hands showing",
+  "palette": [
+   [
+    "ash",
+    "#b8b3a8"
+   ],
+   [
+    "dark teal",
+    "#1d4b50"
+   ],
+   [
+    "faded gold",
+    "#c6a65c"
+   ]
+  ],
+  "kit": "a long smooth bamboo cane with a faded gold cord near the top",
+  "variant": "bamboo cane",
+  "work": "Intimidation: the thrall master, who questions new thralls and settles their quarrels",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-3",
+  "name": "Chinese pit trainer",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned Chinese pit trainer who drills fighters the hard way and is quietly proud of them.",
+  "personality": "seasoned, demanding, gruff, quietly proud, fair",
+  "expression": "a stern, level stare with the hint of an approving smile",
+  "face": "a mature Chinese face with fair skin, a broad square jaw, high flat cheekbones, a short straight nose and deep lines across the brow; sharp dark eyes, the right one half-closed under an old pale scar running from brow to cheek; grey-streaked black hair pulled into a tight topknot bound with an ivory cord, a short clipped grey beard along the jaw",
+  "body": "mature",
+  "bodyText": "a solid mature build with fair skin, broad strong shoulders, thick forearms, a firm chest and a little weight at the waist",
+  "mark": "eye: right eye half-closed under an old pale scar",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted quilted training jacket",
+  "clothes": "a snug oxide-green quilted wool training jacket with long sleeves, crossed left over right and fitted close over his chest and thick arms, a broad lead-grey cloth belt wrapped twice and knotted flat at the side, fitted lead-grey wool trousers tucked into ivory shin wraps, ivory cloth wraps round both wrists, flat black cloth shoes, only the neck, face and hands showing",
+  "palette": [
+   [
+    "oxide green",
+    "#3f5e4a"
+   ],
+   [
+    "lead grey",
+    "#6c6f74"
+   ],
+   [
+    "ivory",
+    "#ece6d6"
+   ]
+  ],
+  "kit": "a pair of worn ivory-canvas padded striking mitts and a heavy shoulder-high ironwood staff with lead-grey grip wraps",
+  "variant": "striking mitts and ironwood staff",
+  "work": "Intimidation: trains fighters in the Training Pit",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-4",
+  "name": "Japanese kindly giant jailer",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A mild Japanese giant who never asked to guard prisoners and feeds them better than himself.",
+  "personality": "mild, kind, modest, dutiful",
+  "expression": "a worried, apologetic half-smile",
+  "face": "a broad Japanese face with light tan skin, full cheeks over a wide jaw, a rounded nose and thick brows that tilt up in the middle; worried brown eyes; dark brown hair in a flat-topped short crop, soft stubble along the jaw",
+  "body": "bara",
+  "bodyText": "light tan skin, enormous and heavily muscled, with a thick neck, wide chest, hard sculpted abs and great forearms",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "padded shirt straining over the chest and arms",
+  "clothes": "a swamp-yellow padded shirt with thick stitched rows, strained tight over chest and arms, sleeves pushed up to the elbows, a wide wine-brown hide belt set with iron studs, a small fog-blue neckcloth, heavy wine-brown trousers, iron-capped boots",
+  "palette": [
+   [
+    "swamp yellow",
+    "#a8983a"
+   ],
+   [
+    "wine brown",
+    "#5a2430"
+   ],
+   [
+    "fog blue",
+    "#9db4c4"
+   ]
+  ],
+  "kit": "a heavy iron ring of keys and a stout oak door bar",
+  "variant": "oak door bar",
+  "work": "Intimidation: the thrall master's jailer, who locks the cells and brings the thralls their meals",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-5",
+  "name": "Chinese lantern enforcer",
+  "archetypeFamily": "cool guy",
+  "twist": "A cool Chinese enforcer who lights a lantern, sits down and waits for people to confess.",
+  "personality": "cool, unhurried, confident, dry",
+  "expression": "half-lidded and unimpressed, a slight smirk",
+  "face": "a Chinese face with fair skin, a sharp jaw, a straight narrow nose and full lips; half-lidded dark brown eyes with long lashes; glossy black curtain hair parted in the centre and falling to the jaw",
+  "body": "hunk",
+  "bodyText": "fair skin, a smooth-cut muscular chest, tight abs, a tapered waist and long legs",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, greatcoat",
+  "clothes": "a long charcoal-violet wool greatcoat with wide lapels and smoky teal lining, worn open over a bare chest and abs, a broad tan leather belt with a plain buckle, fitted charcoal-violet trousers, tan knee boots",
+  "palette": [
+   [
+    "charcoal violet",
+    "#3b3547"
+   ],
+   [
+    "smoky teal",
+    "#4f8a8b"
+   ],
+   [
+    "tan",
+    "#c79f6c"
+   ]
+  ],
+  "kit": "an iron lantern with smoky teal glass and a pair of chain cuffs",
+  "variant": "lantern and cuffs",
+  "work": "Intimidation: the thrall master's questioner, who draws the truth from troublesome thralls by waiting",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-6",
+  "name": "Japanese demon-masked gate guard",
+  "archetypeFamily": "masked mystery",
+  "twist": "A silent Japanese gate guard in a demon mask whose shadow alone stops a brawl.",
+  "personality": "silent, imposing, steadfast, mysterious",
+  "expression": "an unblinking stare above the mask",
+  "face": "a Japanese face with light tan skin, a strong brow and a high-bridged nose, covered from the nose down by a demon-crimson lacquered half-mask with a fanged snarl; deep-set red-brown eyes under heavy black brows; a wild long white wig-like mane spilling over the shoulders and back",
+  "body": "bara",
+  "bodyText": "light tan skin, towering and thick-muscled, with a massive chest, broad back and corded bare forearms",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "samurai armour",
+  "clothes": "a deep pine-green lacquered cuirass moulded to a broad chest, square green shoulder plates laced with pale gold cord, a plated armour skirt over dark green trousers, a thick demon-crimson rope belt, plated shin guards, short under-sleeves ending at the elbow, forearms bare",
+  "palette": [
+   [
+    "deep pine lacquer",
+    "#14503a"
+   ],
+   [
+    "demon crimson",
+    "#b0142e"
+   ],
+   [
+    "pale gold",
+    "#f0dc90"
+   ]
+  ],
+  "kit": "a shoulder-high dark wooden staff capped with loose iron rings",
+  "variant": "iron-ringed staff",
+  "work": "Intimidation: the Training Pit's gate guard, who keeps fighters and thralls in order",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-7",
+  "name": "Korean belt-wrestling champion",
+  "archetypeFamily": "showman",
+  "twist": "A grand Korean belt wrestler who trains pit fighters loudly and frightens them with his laugh.",
+  "personality": "loud, proud, jovial, generous",
+  "expression": "a huge open-mouthed laugh, brows raised",
+  "face": "a round, strong Korean face with light tan skin, ruddy full cheeks, a broad nose and a wide chin; laughing brown eyes creased at the corners; short black hair brushed up from the brow, a proud thick black moustache with upturned ends",
+  "body": "musclegut",
+  "bodyText": "light tan skin, big muscles with a big round belly, heavy shoulders, a thick chest and tree-trunk thighs",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "wrestling trunks",
+  "clothes": "bare chest and big bare belly, a champion-blue wrestler's cloth rolled round the waist above the hips and looped round the right thigh with nothing hanging from it, short fitted chalk-white cotton trunks, marigold cords tied round both upper arms, chalk-white ankle wraps, bare feet",
+  "palette": [
+   [
+    "champion blue",
+    "#1f5fc0"
+   ],
+   [
+    "chalk",
+    "#efeee9"
+   ],
+   [
+    "marigold",
+    "#f5a81c"
+   ]
+  ],
+  "kit": "a coiled blue wrestling belt for his pupils and a small sack of ring sand",
+  "variant": "wrestling belt",
+  "work": "Intimidation: the Training Pit's wrestling trainer, who toughens new pit fighters in the sand ring",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "eastern",
+  "lowerGarment": "short fitted chalk-white cotton trunks"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-8",
+  "name": "Korean border sergeant",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A worn Korean border sergeant who keeps strict order because he remembers what chaos cost.",
+  "personality": "strict, weary, responsible, guarded",
+  "expression": "a distant, tired look, jaw set",
+  "face": "a weathered, handsome Korean face with light tan skin, lean cheeks, a firm straight nose and faint shadows under the eyes; distant dark brown single-lidded eyes; black rough-cut hair of uneven short lengths, grey at the temples, clean-shaven",
+  "body": "hunk",
+  "bodyText": "light tan skin, hard campaign-built muscle, square shoulders, a solid chest and a flat stomach",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "infantry field coat",
+  "clothes": "a faded red knee-length Korean soldier's field coat with narrow sleeves and worn hems, a black sleeveless soldier's vest over it, a wide dust-coloured cloth belt tight at the waist, dust-coloured trousers tucked into tall black boots",
+  "palette": [
+   [
+    "faded red",
+    "#a34a43"
+   ],
+   [
+    "black",
+    "#242426"
+   ],
+   [
+    "dust",
+    "#bfae90"
+   ]
+  ],
+  "kit": "a plain wooden guard's baton and a small signal horn on a cord",
+  "variant": "baton and horn",
+  "work": "Intimidation: the thrall master's sergeant, who runs the roll calls and the night watch",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "eastern"
+ }
+]

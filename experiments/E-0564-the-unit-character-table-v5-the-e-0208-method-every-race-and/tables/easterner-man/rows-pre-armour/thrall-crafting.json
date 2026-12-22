@@ -1,0 +1,243 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-1",
+  "name": "Japanese mask-carver thrall",
+  "archetypeFamily": "tsundere",
+  "twist": "A prickly Japanese mask carver who snaps at every kind word and blushes afterwards.",
+  "personality": "prickly, proud, stubborn, secretly soft-hearted",
+  "expression": "an angry sideways glare, jaw set, cheeks flushed",
+  "face": "a Japanese face, fair skin, a narrow adult jaw, a straight slim nose, sharp upturned teal eyes, thin slanted brows, choppy scarlet hair with long sidelocks in front of the ears, a blush across the cheekbones",
+  "body": "lean",
+  "bodyText": "lean, wiry build, fair skin, a flat defined stomach, narrow waist, corded carver's forearms",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, cropped jacket",
+  "clothes": "a short faded-crimson carver's jacket cut off at the ribs and torn open down the front, chest and midriff bare, frayed elbow-length sleeves, cedar-brown cloth wraps round both forearms, close-fitting worn charcoal trousers patched at one knee, straw sandals",
+  "palette": [
+   [
+    "faded crimson",
+    "#a04850"
+   ],
+   [
+    "charcoal",
+    "#43424a"
+   ],
+   [
+    "cedar",
+    "#b4855a"
+   ]
+  ],
+  "kit": "a half-carved wooden theatre mask and a small wood-carving chisel",
+  "variant": "mask carving",
+  "work": "Crafting: carves wooden masks, bowls and household woodenware in the crafting workshop",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Defiant",
+  "before": "A theatre mask carver who insulted a powerful patron",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A riveted dark iron collar, its front smooth and plain all the way round, one rough iron chain running over his left shoulder, across his bare chest and under his right arm, and a separate iron cuff on each wrist.",
+  "jobPiece": "a half-carved wooden mask",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-2",
+  "name": "Chinese waterwheel-builder thrall",
+  "archetypeFamily": "earnest rookie",
+  "twist": "An eager Chinese novice waterwheel builder who measures everything twice and wants to learn more.",
+  "personality": "eager, diligent, honest, hopeful",
+  "expression": "a bright, attentive smile with raised brows",
+  "face": "a Chinese face, light skin, a clean-shaven adult face with a firm square chin, high smooth cheekbones, a straight broad-tipped nose, bright dark eyes, straight thick brows, short black hair standing up above a dull-teal cloth headband",
+  "body": "hunk",
+  "bodyText": "athletic, well-muscled build, light skin, firm chest, strong rounded shoulders, bare muscular arms",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless sawdust-yellow cotton jerkin fitted snugly to the chest and waist and closed down the front with a row of small cloth ties, arms bare, close dun trousers with square patches on both knees, a dull-teal cloth headband, plain cloth shoes",
+  "palette": [
+   [
+    "sawdust",
+    "#c4a868"
+   ],
+   [
+    "dun",
+    "#8f7a5e"
+   ],
+   [
+    "dull teal",
+    "#55787a"
+   ]
+  ],
+  "kit": "a flat wooden waterwheel paddle and a knotted measuring cord",
+  "variant": "waterwheel building",
+  "work": "Crafting: saws, planes and fits planks for wheels, carts and buckets in the crafting workshop",
+  "heritage": "chinese",
+  "skin": "light",
+  "dress": "eastern",
+  "disposition": "Earnest worker",
+  "before": "A novice builder of village waterwheels",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a wooden wheel paddle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-3",
+  "name": "Korean raft-builder thrall",
+  "archetypeFamily": "lazy slacker",
+  "twist": "An easygoing Korean raft builder who planes his logs slowly and never minds a scolding.",
+  "personality": "easygoing, lazy, good-natured, unshakeable",
+  "expression": "a sleepy, lopsided half-smile",
+  "face": "a Korean face, light tan skin, a broad strong jaw with a scruffy chin, full lips, a straight nose, half-lidded single-lidded hazel eyes, relaxed brows, shaggy sandy-brown hair falling round the ears",
+  "body": "bara",
+  "bodyText": "huge, heavily muscled build, light tan skin, massive bare chest, sculpted abs, thick arms and broad sloping shoulders",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a waist-length sleeveless clay-pink hemp jerkin with armholes cut wide down to the ribs, laced with frayed cord only through its bottom two holes so it gapes open above in a broad V over his chest and abs, its hem ending at the waist; snug driftwood-brown knee breeches tied below the knee with sky-grey cord, a flat sky-grey cloth belt with nothing hanging from it, bare calves and bare feet",
+  "palette": [
+   [
+    "clay pink",
+    "#b5867a"
+   ],
+   [
+    "driftwood",
+    "#8c7a66"
+   ],
+   [
+    "sky grey",
+    "#94a2aa"
+   ]
+  ],
+  "kit": "a long wooden block plane",
+  "variant": "raft building",
+  "work": "Crafting: planes logs and cuts planks in the crafting workshop",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Unruffled",
+  "before": "A river raft builder who ignored his debts",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "One rough dark iron ring round his left ankle, with no chain on it.",
+  "jobPiece": "a wood plane",
+  "keepsake": "",
+  "lowerGarment": "snug driftwood-brown knee breeches"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-4",
+  "name": "Japanese trap-maker thrall",
+  "archetypeFamily": "masked mystery",
+  "twist": "A cold, masked Japanese trap maker who builds clever wooden locks and answers no questions.",
+  "personality": "cold, secretive, precise, watchful",
+  "expression": "a level, icy stare above the mask",
+  "face": "a Japanese face, pale skin, narrow ice-blue eyes with dark lashes, fine straight silver brows, high cheekbones, long silver hair tied in a low tail with loose strands at the temples, nose and mouth hidden by a plain pale-wood half-mask",
+  "body": "hunk",
+  "bodyText": "tall, honed, muscular build, pale skin at the neck and hands, defined chest and shoulders, narrow waist, long strong legs",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth ninja garb",
+  "clothes": "a scuffed ash-violet cloth ninja suit fitted to every line of the chest, arms and legs, faded at the elbows and mended at one thigh, bound with black-brown cloth strips round the forearms, waist and shins, a smooth plain pale-wood half-mask over the nose and mouth, split-toed cloth boots",
+  "palette": [
+   [
+    "ash violet",
+    "#6a6378"
+   ],
+   [
+    "black-brown",
+    "#3b342f"
+   ],
+   [
+    "pale wood",
+    "#c9ae84"
+   ]
+  ],
+  "kit": "a wooden puzzle lock of interlocking blocks",
+  "variant": "lock and trap making",
+  "work": "Crafting: makes wooden locks, latches and fitted boxes in the crafting workshop",
+  "heritage": "japanese",
+  "skin": "pale",
+  "dress": "eastern",
+  "disposition": "Cold",
+  "before": "A trap maker for a hidden mountain clan",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A thin hammered iron collar, its front smooth and plain all the way round, and an iron cuff on each wrist, the two cuffs joined by a short rough iron chain.",
+  "jobPiece": "a wooden puzzle lock",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-5",
+  "name": "Chinese cradle-maker thrall",
+  "archetypeFamily": "daddy",
+  "twist": "A fatherly Chinese cradle maker who hums as he works and longs for his family.",
+  "personality": "fatherly, gentle, patient, homesick",
+  "expression": "a soft, wistful smile with faraway eyes",
+  "face": "a Chinese face, light tan skin, a broad handsome face with a strong rounded jaw, a wide straight nose, kind brown eyes with faint laugh lines, thick brows, short dark hair combed back and greying at the temples, a neatly trimmed dark beard",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, light tan skin, wide heavy shoulders, thick forearms and large careful hands",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose wood-brown tunic hanging to mid-thigh over his round belly, wide sleeves pushed up to the forearms and patched in oat cloth, an oat-coloured cloth belt, thick loose wood-brown trousers, straw shoes",
+  "palette": [
+   [
+    "wood brown",
+    "#87694a"
+   ],
+   [
+    "oat",
+    "#c3b08c"
+   ],
+   [
+    "red thread",
+    "#a63c35"
+   ]
+  ],
+  "kit": "a carved wooden cradle rail and a small smoothing rasp",
+  "variant": "cradle making",
+  "work": "Crafting: makes cradles, stools and bed frames in the crafting workshop",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Longing",
+  "before": "A village cradle maker with a large family",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A single thin undyed cord tied round his right wrist.",
+  "jobPiece": "a carved cradle rail",
+  "keepsake": "a red thread bracelet on his left wrist"
+ }
+]

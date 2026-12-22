@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-1",
+  "name": "Nordic voulge house-guard",
+  "archetypeFamily": "blind loyalist",
+  "twist": "An unquestioning Nordic bodyguard who holds her voulge ready and trusts every word from her jarl.",
+  "personality": "devoted, obedient, sincere, alert",
+  "expression": "bright, fixed gaze with a small proud smile",
+  "face": "a Nordic face with fair skin and a light pink flush, high wide cheekbones, a straight short nose, a soft rounded chin and full pale-rose lips; neat golden-blond hair cut level at the shoulders and held off her brow by a dark green woven band; steady, wide-set clear blue eyes under straight blond brows",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm upright shoulders, smooth fair skin",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted house-guard's coat",
+  "clothes": "a house-green wool guard's coat cut close from shoulder to waist and ending above the knee, with a standing collar, antique-white piping and a slanted row of horn buttons; a wide black-brown leather belt with a plain round bronze crest plate; straight antique-white wool hose, black-brown knee boots and short leather gloves",
+  "palette": [
+   [
+    "house green",
+    "#2e7050"
+   ],
+   [
+    "antique white",
+    "#ece4cf"
+   ],
+   [
+    "black brown",
+    "#33261f"
+   ]
+  ],
+  "kit": "a broad-bladed voulge with a cleaver-like steel head strapped to a dark ash shaft by two iron bands",
+  "variant": "broad-bladed voulge",
+  "work": "athletics: splits and stacks the firewood in the Work Yard",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-2",
+  "name": "Slavic war-fork dark marshal",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A grandiose Slavic who raises a black war fork and commands armies only she can see.",
+  "personality": "theatrical, proud, fearless, imaginative, generous",
+  "expression": "a grand, knowing smirk with one brow raised",
+  "face": "a Slavic face with pale cool skin, high sharp cheekbones, a proud slightly hooked nose, a pointed chin and full wine-dark lips; long dark violet hair falling past her waist, with a heavy fringe swept to one side; large, upturned golden-brown eyes with a burning look under thin arched brows",
+  "body": "voluptuous",
+  "bodyText": "tall and stately with a very full bust, wide hips, soft strong thighs and a drawn-in waist, smooth pale skin",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "military",
+  "clothingSubtype": "dragon marshal's tailcoat",
+  "clothes": "an oxblood marshal's coat with a high stiff collar, fitted through the waist and opening into two long trailing tails lined in smoky lilac; layered dragon-bronze scale epaulettes, bronze claw clasps down the front and a smoky-lilac sash; close oxblood breeches, tall dark boots with bronze scaled shin plates and lilac gloves",
+  "palette": [
+   [
+    "oxblood",
+    "#6a1420"
+   ],
+   [
+    "dragon bronze",
+    "#a8793b"
+   ],
+   [
+    "smoky lilac",
+    "#a797b8"
+   ]
+  ],
+  "kit": "a black iron war fork with two long straight prongs, a bronze scaled collar and a black lacquered shaft",
+  "variant": "two-pronged war fork",
+  "work": "artistry: performs heroic war ballads and dramatic monologues on the tavern stage",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-3",
+  "name": "Nordic hewing-spear pass guard",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A steadfast Nordic who holds the narrow pass with a hewing spear and never boasts.",
+  "personality": "steadfast, quiet, modest, dependable",
+  "expression": "calm and level, lips closed, eyes watchful",
+  "face": "a Nordic face with fair skin reddened by wind across the cheeks and nose, a strong square jaw, broad cheekbones, a long straight nose and a wide firm mouth; white-blond hair drawn back from her forehead into a single thick war braid that hangs to the middle of her back; quiet, deep-set blue eyes under pale level brows",
+  "body": "athletic",
+  "bodyText": "tall and toned with broad firm shoulders, strong arms, a flat hard stomach and powerful thighs, fair skin with a ruddy tint at the neck and forearms",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "armored",
+  "clothingSubtype": "long mail with surcoat",
+  "clothes": "a knee-length riveted iron mail shirt with elbow sleeves under a sleeveless fjord-blue wool surcoat, belted firmly at the waist and split for walking; iron-banded leather shoulder guards and forearm plates; a wool-cream quilted collar and hem showing at the edges, cream wool leg wraps and sturdy leather boots",
+  "palette": [
+   [
+    "iron",
+    "#6f777d"
+   ],
+   [
+    "fjord blue",
+    "#24496e"
+   ],
+   [
+    "wool cream",
+    "#e1d5bd"
+   ]
+  ],
+  "kit": "a hewing spear with a long, broad, two-edged iron blade on a thick ash shaft bound with blue cord",
+  "variant": "broad hewing spear",
+  "work": "survival: hunts mountain game and dresses the hides for the camp",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-4",
+  "name": "Slavic lucerne-hammer caravan guard",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A sleepy Slavic caravan guard who leans on her lucerne hammer until somebody gives her work.",
+  "personality": "easy-going, drowsy, good-natured, unflappable",
+  "expression": "heavy-lidded with a slow, lazy smile",
+  "face": "a Slavic face with lightly tanned skin, a round soft jaw, broad full cheeks, a short slightly upturned nose and a plump lower lip; loose ash-blond hair spilling in long uneven waves from under a trailing dusk-rose scarf; drowsy, half-lidded green eyes with long fair lashes",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, a soft waist and soft strong thighs, rounded capable shoulders, lightly tanned skin on her chest, arms and midriff",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open desert robe",
+  "clothes": "a loose, wide-sleeved sand-coloured cotton robe worn open and slipping from one shoulder; under it a snugly wrapped dusk-rose bodice that leaves the collarbones and midriff bare; low-slung, full deep-teal silk trousers gathered at the ankle, a knotted rose sash, a trailing dusk-rose headscarf and flat leather sandals",
+  "palette": [
+   [
+    "sand",
+    "#dcc08f"
+   ],
+   [
+    "dusk rose",
+    "#b76d78"
+   ],
+   [
+    "deep teal",
+    "#1d5a66"
+   ]
+  ],
+  "kit": "a long lucerne hammer with a four-pronged steel head, a curved back beak and a top spike, its worn shaft wrapped in teal cloth",
+  "variant": "long lucerne hammer",
+  "work": "negotiation: trades caravan goods at the market stall, unhurried until the buyer meets her price",
+  "heritage": "slavic",
+  "skin": "tanned",
+  "dress": "southern"
+ }
+]

@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-1",
+  "name": "European dragon-oath knight",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A resolute European dragon knight who shares an iron oath with a grey mountain dragon.",
+  "personality": "resolute, steady, loyal, quiet",
+  "expression": "calm, level gaze, lips firmly closed",
+  "face": "a European face with fair skin, a strong square jaw, a straight nose and light freckles over broad cheekbones; firm green eyes under thick straight brows; chestnut hair in one long heavy braid over the shoulder, a few loose strands at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm shoulders and strong thighs, fair skin with light freckles on the shoulders",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "armored",
+  "clothingSubtype": "dragon-scale plate with a war skirt",
+  "clothes": "fitted cuirass of overlapping dragon-grey scale plates, pauldrons with short swept-back horns, scaled gauntlets and greaves, a black padded arming coat showing at the neck and elbows, a wide black belt, and a heavy mountain-ochre wool war skirt to the knee, split at the sides over black breeches; no helmet",
+  "palette": [
+   [
+    "dragon grey",
+    "#7b8288"
+   ],
+   [
+    "mountain ochre",
+    "#b9822f"
+   ],
+   [
+    "oath black",
+    "#222428"
+   ]
+  ],
+  "kit": "a shoulder-high dark steel lance, its long blade wreathed in pale grey dragonfire",
+  "variant": "dragonfire lance",
+  "work": "mining: cuts building stone and hauls the blocks out of the quarry",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-2",
+  "name": "European rose-dragon temple dancer",
+  "archetypeFamily": "idol / diva",
+  "twist": "A celebrated European temple dancer whose rose dragon spirit coils through her steps and guards the stage.",
+  "personality": "radiant, confident, generous, proud",
+  "expression": "a glowing, inviting smile",
+  "face": "a European face with smooth ivory skin, a soft oval shape, full rose-painted lips, dimples and a small upturned nose; glowing pink-brown eyes with long dark lashes; short glossy burgundy curls that frame the cheeks; small bronze scale earrings",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong dancer's thighs, smooth ivory back, shoulders and arms",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "backless halter dress",
+  "clothes": "dragon-rose halter dress sewn with small pink-gold scales, its structured bodice fastened to a gold scaled collar, the back bare to the waist, a deep-wine sash, the flowing skirt knee-length in front and falling to the calves behind over a wine lining; bronze rings on both bare upper arms, flat gold-laced dancing sandals",
+  "palette": [
+   [
+    "dragon rose",
+    "#ec6f8f"
+   ],
+   [
+    "scale gold",
+    "#e9c46a"
+   ],
+   [
+    "deep wine",
+    "#4e1330"
+   ]
+  ],
+  "kit": "a slender, translucent rose dragon spirit, no bigger than a big cat, with gold whiskers and a ribbon-like tail",
+  "variant": "coiling dragon spirit",
+  "work": "artistry: performs temple dances on the tavern stage",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-3",
+  "name": "Roman violet-flame dragon empress",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A grandiose Roman who calls herself the last dragon empress and breathes violet fire convincingly.",
+  "personality": "grandiose, theatrical, fearless, sincere",
+  "expression": "a haughty, triumphant smile with blazing eyes",
+  "face": "a Roman face with pale ivory skin, a high-bridged aquiline nose, a long elegant jaw and sharp high cheekbones; blazing violet eyes lined in black, fine arched black brows; long straight black hair parted in the centre and held back by two short gold pins shaped like dragon horns; dark plum lips",
+  "body": "slender",
+  "bodyText": "tall and willowy, with long legs, a narrow waist, light muscle and graceful shoulders, pale ivory skin",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "high-cut leotard with stockings",
+  "clothes": "close-fitted, opaque leotard of overlapping dragon-violet scales with a high neck, long sleeves and pointed cuffs, a stiff gold girdle at the waist, an obsidian silk half-skirt hanging only behind to the ankles, opaque obsidian stockings with a band of bare thigh above them, gold-tipped black heeled boots",
+  "palette": [
+   [
+    "dragon violet",
+    "#6d3bb0"
+   ],
+   [
+    "empress gold",
+    "#d8a52f"
+   ],
+   [
+    "obsidian",
+    "#17171f"
+   ]
+  ],
+  "kit": "a short gold sceptre topped with a dragon's claw gripping a violet flame, and violet dragonfire on her breath",
+  "variant": "claw sceptre, dragonfire",
+  "work": "intimidation: trains captives to obey as a thrall master",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-4",
+  "name": "European white-dragon lancer lady",
+  "archetypeFamily": "ojou-sama",
+  "twist": "An imperial European cavalry lady who rides beside her white dragon spirit and tolerates no disorder.",
+  "personality": "commanding, proud, disciplined, gracious",
+  "expression": "a cool, commanding look with a raised chin",
+  "face": "a European face with flawless porcelain skin, a heart-shaped outline, a slim straight nose, high arched brows and a neat, firm mouth; commanding blue eyes; dark gold hair in long curls gathered at the nape with a sapphire ribbon, under a low white-and-sapphire lancer cap; small pearl earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, upright shoulders and firm rider's thighs, porcelain skin",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "military",
+  "clothingSubtype": "cavalry lancer's coat",
+  "clothes": "waist-fitted white lancer's coat with a buttoned sapphire front panel, a high sapphire collar, silver epaulettes and silver braid, a silver-and-sapphire sash, a long white riding skirt split in front to mid-thigh over fitted sapphire breeches, white gloves, tall polished black riding boots",
+  "palette": [
+   [
+    "lancer white",
+    "#f5f6fa"
+   ],
+   [
+    "sapphire",
+    "#1d4fa8"
+   ],
+   [
+    "dragon silver",
+    "#b6becb"
+   ]
+  ],
+  "kit": "a curved cavalry sabre with a silver dragon-head hilt, and a sleek white dragon spirit the size of a tiger",
+  "variant": "sabre, dragon spirit",
+  "work": "leadership: drills the company's recruits in marching and formation",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ }
+]

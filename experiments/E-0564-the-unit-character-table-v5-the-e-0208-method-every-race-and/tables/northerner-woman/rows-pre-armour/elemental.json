@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-1",
+  "name": "Nordic sea-wind sailor mage",
+  "archetypeFamily": "tomboy",
+  "twist": "A breezy Nordic sailor who throws wind, spray and sparks about and slaps friends on the back.",
+  "personality": "easy-going, hearty, bold, loyal",
+  "expression": "a broad, friendly grin",
+  "face": "a Nordic face with sun-ruddy fair skin and freckles across the nose and cheeks, broad high cheekbones, a straight nose, a strong jaw and a wide mouth, easy blue eyes under thick blond brows, short windswept blond hair pushed back off the forehead",
+  "body": "athletic",
+  "bodyText": "tall, toned, sporty build with firm shoulders, strong arms and strong thighs, sun-ruddy fair skin with freckled shoulders and forearms",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug patterned fisher's knit with belted trousers",
+  "clothes": "a snug navy wool fisher's sweater with a band of white knitted patterns across the yoke, close to the body with the sleeves shoved up to the elbows, an orange neckerchief, high-waisted spray-white canvas trousers fitted at the hips and held by a wide brown leather belt, folded-top brown sea boots",
+  "palette": [
+   [
+    "fisher navy",
+    "#24456b"
+   ],
+   [
+    "spray white",
+    "#f4fafa"
+   ],
+   [
+    "spark orange",
+    "#f88a2b"
+   ]
+  ],
+  "kit": "bare-handed elemental magic: a curling gust of wind, a splash of sea spray and a scatter of bright orange sparks",
+  "variant": "wind, spray, sparks",
+  "work": "survival: hauls nets and catches fish for the company's stores",
+  "heritage": "nordic",
+  "skin": "fair, sun-ruddy",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-2",
+  "name": "Slavic hermit elementalist",
+  "archetypeFamily": "dandere",
+  "twist": "A quiet Slavic hermit whose small flames, raindrops and breezes say hello before she does.",
+  "personality": "shy, gentle, observant, kind",
+  "expression": "a small, bashful smile with a soft blush",
+  "face": "a Slavic face with fair skin and blushing cheeks, high wide cheekbones, a small rounded nose, full soft lips and a slender adult jaw, bashful downturned green eyes with long lashes, soft light-brown hair falling straight to the waist with the fringe braided to one side",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, fair smooth shoulders with a faint rosy flush",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-the-shoulder layered wrap gown",
+  "clothes": "an ankle-length wrap gown in thin layers of raindrop blue over an opaque moss-grey underlayer, crossed and tied firmly over the chest, both shoulders and collarbones bare, a slit to mid-thigh, a moss-grey cord at the waist, a fringed hearth-rose shawl printed with flowers slipped down to the elbows, soft grey felt ankle boots",
+  "palette": [
+   [
+    "raindrop blue",
+    "#86b8d8"
+   ],
+   [
+    "hearth rose",
+    "#d6786a"
+   ],
+   [
+    "moss grey",
+    "#8c937c"
+   ]
+  ],
+  "kit": "three small elements that orbit her: a tiny candle-sized flame, a floating raindrop and a curl of breeze",
+  "variant": "tiny orbiting elements",
+  "work": "nature: waters, warms and tends the seedlings in the garden",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-3",
+  "name": "Slavic fire-and-water circus star",
+  "archetypeFamily": "idol / diva",
+  "twist": "A bold, witty Slavic circus star who juggles water and fire before cheering crowds.",
+  "personality": "bold, witty, confident, generous",
+  "expression": "a dazzling, knowing stage smile",
+  "face": "a Slavic face with golden-tanned skin, high wide cheekbones, a fine straight nose, arched dark brows and full coral-painted lips, luminous blue eyes lined in dark kohl, short dark auburn curls framing the cheeks, large gold hoop earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, golden-tanned arms, shoulder and midriff",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shouldered sari drape over trousers, bare waist",
+  "clothes": "a fitted pearl-white choli under a fire-orange silk sari drape that crosses the chest, covers one shoulder and falls behind to the knee, the other shoulder and the waist bare, close-fitted water-blue silk trousers to the ankle with gold-embroidered cuffs, a narrow gold hip belt, gold armlets, flat pearl-white slippers",
+  "palette": [
+   [
+    "fire opal",
+    "#ff6b4a"
+   ],
+   [
+    "water blue",
+    "#1c86c8"
+   ],
+   [
+    "pearl foam",
+    "#f4f3e6"
+   ]
+  ],
+  "kit": "a ring of palm-sized juggling orbs, some of living fire and some of clear swirling water",
+  "variant": "juggled fire and water",
+  "work": "artistry: juggles and performs for the company's evening shows",
+  "heritage": "slavic",
+  "skin": "golden tan",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-4",
+  "name": "Nordic weather scout",
+  "archetypeFamily": "genki",
+  "twist": "A chirpy Nordic weather scout who greets rain, hail and sunshine with the same delighted shout.",
+  "personality": "cheerful, tireless, loud, encouraging",
+  "expression": "an excited, open-mouthed smile",
+  "face": "a Nordic face with fair, freckled skin, broad cheekbones, a slightly upturned nose, a firm adult chin and a wide, bright smile, excited blue eyes under light red brows, golden-red hair parted in the middle and wound into two side buns with loose strands at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a trim waist, round hips and firm walker's legs, fair skin with freckles on the shoulders and thighs",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "military",
+  "clothingSubtype": "short crossed-collar scout's coat with pleated shorts",
+  "clothes": "a hip-length hail-mint scout's coat with a scout-blue crossed collar, fitted at the waist, with blue frog fastenings and narrow sleeves in dark leather bracers, a broad sunshine-yellow sash knotted at one side, scout-blue pleated shorts to mid-thigh, bare thighs, knee-high brown leather marching boots with mint cuffs",
+  "palette": [
+   [
+    "hail mint",
+    "#8fe0c2"
+   ],
+   [
+    "scout blue",
+    "#3558a0"
+   ],
+   [
+    "sunshine",
+    "#ffc93c"
+   ]
+  ],
+  "kit": "changing weather magic: a small rain cloud, a spin of hailstones and a warm beam of sunlight, with a brass spyglass at the belt",
+  "variant": "rain, hail, sunlight",
+  "work": "leadership: drill trainer who leads the recruits' marches in any weather",
+  "heritage": "nordic",
+  "skin": "fair, freckled",
+  "dress": "eastern"
+ }
+]

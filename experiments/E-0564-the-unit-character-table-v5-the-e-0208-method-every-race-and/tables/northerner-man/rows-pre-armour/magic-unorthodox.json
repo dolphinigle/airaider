@@ -1,0 +1,167 @@
+[
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-1",
+  "name": "Nordic light-painter aesthete",
+  "archetypeFamily": "aesthete",
+  "twist": "A refined Nordic who paints the air with coloured light and fights only beautifully.",
+  "personality": "refined, dreamy, graceful, particular",
+  "expression": "soft, dreamy half-smile",
+  "face": "a Nordic face with fair skin, a straight slim nose, high broad cheekbones and a smooth strong jaw; long pale strawberry-blond waves falling past the shoulders; dreamy light blue eyes under fine brows; a coral drop earring in one ear; clean-shaven",
+  "body": "hunk",
+  "bodyText": "tall, well-cut hunk build with a firm fair chest, defined abs, rounded shoulders and a trim waist",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, sheer robe",
+  "clothes": "a long sheer iris-violet robe worn fully open over a bare chest and abs, its wide edges banded in coral and pale lime silk, opaque white draped trousers gathered at the ankle, a folded coral silk sash at the waist, flat gold sandals",
+  "palette": [
+   [
+    "iris",
+    "#7d6be0"
+   ],
+   [
+    "coral silk",
+    "#ff8f7a"
+   ],
+   [
+    "lime wash",
+    "#d3ec9a"
+   ]
+  ],
+  "kit": "a slim gilded paintbrush that leaves ribbons of coloured light, with a small seashell palette of glowing paints",
+  "variant": "light-painting brush",
+  "work": "Artistry: performs shows of painted light to music for the evening crowd",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "southern",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-2",
+  "name": "Slavic phantom spell-thief",
+  "archetypeFamily": "masked mystery",
+  "twist": "A masked Slavic phantom who steals spells from his enemies with a flick of his cape.",
+  "personality": "secretive, composed, daring, courteous",
+  "expression": "unreadable, with the faintest smile",
+  "face": "a Slavic face with pale skin, high wide cheekbones, a square jaw and full, well-shaped lips; glossy black hair slicked straight back; cool grey eyes behind a smooth moon-white half-mask that covers the brow, eyes and nose; clean-shaven",
+  "body": "bara",
+  "bodyText": "massive bara build with a very broad back, heavy pecs, thick arms and sculpted abs, pale skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "costume",
+  "clothingSubtype": "phantom thief",
+  "clothes": "a sweeping midnight-black cape lined in moonlight-white silk and clasped at the collarbone, a peacock-blue silk waistcoat buttoned close over the broad chest, a moonlight-white shirt with full sleeves and a knotted neckcloth, high-waisted midnight trousers, white gloves, polished black boots, a moon-white half-mask",
+  "palette": [
+   [
+    "phantom midnight",
+    "#16182e"
+   ],
+   [
+    "peacock",
+    "#00a0b0"
+   ],
+   [
+    "moonlight",
+    "#f2eedc"
+   ]
+  ],
+  "kit": "an enchanted silk-lined cape that catches spells, with stolen spells glowing as small peacock-blue lights in its folds",
+  "variant": "spell-catching cape",
+  "work": "Roguery: courtier of the Salon, charming masked guests with quiet talk and dancing",
+  "heritage": "slavic",
+  "skin": "pale",
+  "dress": "western",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-3",
+  "name": "Slavic war-bagpiper showman",
+  "archetypeFamily": "showman",
+  "twist": "A big, booming Slavic bagpiper whose pipes send bright waves of magic over the field.",
+  "personality": "loud, generous, proud, merry",
+  "expression": "wide, joyful grin",
+  "face": "a Slavic face with ruddy skin, a broad rounded nose, full red cheeks and a strong wide chin; thick dark blond curls; a splendid dark blond moustache with upswept ends; joyful bright blue eyes with laugh lines; chin and jaw shaved clean",
+  "body": "musclegut",
+  "bodyText": "huge musclegut build, big muscles with a big round belly, thick arms and powerful thighs; ruddy skin with a light dusting of dark blond hair on the chest and a trail down the belly",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "wrestling trunks with a festival collar",
+  "clothes": "a wide stiff shoulder collar in dance red, densely embroidered with teal flowers, over a bare chest and bare round belly, short fitted red wool trunks with teal side seams, a plain black belt with nothing hanging from it, teal-embroidered wristbands, high black leather boots to the knee, bare thighs",
+  "palette": [
+   [
+    "dance red",
+    "#e8252f"
+   ],
+   [
+    "embroidery teal",
+    "#1b8f84"
+   ],
+   [
+    "boot black",
+    "#262022"
+   ]
+  ],
+  "kit": "goatskin bagpipes with short carved wooden pipes and red tassels, sounding bright visible waves of teal and red magic",
+  "variant": "enchanted bagpipes",
+  "work": "Artistry: plays the bagpipes and leads the dancing at camp feasts",
+  "heritage": "slavic",
+  "skin": "ruddy",
+  "dress": "northern",
+  "bodyHair": "light",
+  "lowerGarment": "short fitted red wool trunks with teal side seams"
+ },
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-4",
+  "name": "Nordic spell-weaver sage",
+  "archetypeFamily": "ancient sage",
+  "twist": "An ancient Nordic who weaves spells into tapestry and is happy to explain each thread.",
+  "personality": "wise, patient, kindly, talkative",
+  "expression": "warm, knowing smile",
+  "face": "a handsome older Nordic face with pale, finely lined skin, a long straight nose, deep-set eyes and high cheekbones; silver hair cropped short; a neatly trimmed white beard; wise, clear grey eyes under thick silver brows",
+  "body": "mature",
+  "bodyText": "upright mature build, still firm, with square shoulders, a solid chest and strong lean forearms; pale skin with a light dusting of silver hair on the chest",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "gown with a tapestry poncho",
+  "clothes": "a heavy fringed tapestry poncho woven in olive-gold and loom-violet leaf patterns, reaching the hips, over a narrow ankle-length pale-rose gown with long fitted sleeves, a slim silver leaf brooch at the neck, a braided violet cord belt, soft olive-brown leather shoes",
+  "palette": [
+   [
+    "tapestry olive-gold",
+    "#8a7a1e"
+   ],
+   [
+    "loom violet",
+    "#5b3fa0"
+   ],
+   [
+    "pale rose",
+    "#f0cdd0"
+   ]
+  ],
+  "kit": "a small wooden hand loom strung with glowing violet and olive-gold threads, with a carved shuttle and a half-woven picture tapestry that holds a spell",
+  "variant": "spell-weaving hand loom",
+  "work": "Lore: curator of the old tapestries, explaining their pictured histories to visitors",
+  "heritage": "nordic",
+  "skin": "pale",
+  "dress": "elven",
+  "bodyHair": "light"
+ }
+]

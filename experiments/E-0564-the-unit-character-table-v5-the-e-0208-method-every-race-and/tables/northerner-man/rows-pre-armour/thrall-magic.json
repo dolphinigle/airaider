@@ -1,0 +1,248 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-1",
+  "name": "Nordic fountain-mage thrall",
+  "archetypeFamily": "brainwashed",
+  "twist": "An obedient Nordic water mage who follows every command with the same calm, empty smile.",
+  "personality": "obedient, calm, blank, gentle",
+  "expression": "a soft, empty smile with a distant, unblinking gaze",
+  "face": "a handsome adult Nordic face with milk-pale skin, high broad cheekbones, a straight narrow nose and a smooth clean-shaven jaw; glassy pale-blue eyes under fine silver brows; smooth chin-length silver-blue hair parted in the middle",
+  "body": "hunk",
+  "bodyText": "tall, well-cut hunk build with square shoulders, a firm chest and a trim waist, milk-pale skin on his neck, hands and feet",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a straight washed-aqua linen shift falling to the ankles, with a closed high neck, long narrow sleeves with bleached-white cuffs, a frayed hem and a few neat pewter-grey patches, covering him from throat to ankle over bare feet",
+  "palette": [
+   [
+    "washed aqua",
+    "#9dbcbc"
+   ],
+   [
+    "bleached white",
+    "#dfdcd1"
+   ],
+   [
+    "dull pewter",
+    "#8c9296"
+   ]
+  ],
+  "kit": "a floating orb of clear water the size of a melon",
+  "variant": "water orb",
+  "work": "Magic: water magic drills and arena show fights",
+  "heritage": "nordic",
+  "skin": "fair, milk-pale",
+  "dress": "northern",
+  "bodyHair": "none",
+  "disposition": "Brainwashed",
+  "before": "A mage who ran a lord's fountains",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff on each wrist, the two joined by a short chain, and a broad flat iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a floating orb of clear water",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-2",
+  "name": "Slavic windmill-mage thrall",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A hopeful young Slavic wind mage who trains every morning and gets a little stronger.",
+  "personality": "hopeful, hardworking, honest, determined",
+  "expression": "a bright, determined smile with raised brows",
+  "face": "a handsome young adult Slavic face with fair skin, freckles across broad cheekbones, a strong square jaw and a slightly upturned nose; determined green-blue eyes under thick brows; windswept sandy-brown hair, clean-shaven",
+  "body": "bara",
+  "bodyText": "big bara build with a deep chest, sculpted abs, thick bare arms and strong thighs, fair skin with freckles over the shoulders and upper arms",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a dull-teal sleeveless tunic held close to the chest by crossed oat-coloured cloth straps, its torn hem light and fluttering at the hips, snug patched oat trousers and cloth-wrapped ankles over worn shoes, his thick arms bare",
+  "palette": [
+   [
+    "dull teal",
+    "#4f7a78"
+   ],
+   [
+    "oat",
+    "#c9b88f"
+   ],
+   [
+    "faded coral",
+    "#bb7562"
+   ]
+  ],
+  "kit": "a short pale ash-wood wind wand with a small curl of wind at its tip",
+  "variant": "short wind wand",
+  "work": "Magic: wind magic drills and arena show fights",
+  "heritage": "slavic",
+  "skin": "fair, freckled",
+  "dress": "northern",
+  "bodyHair": "none",
+  "disposition": "Earnest worker",
+  "before": "A novice mage who kept village windmills turning",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a short wooden wind wand",
+  "keepsake": "a faded coral scarf round the neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-3",
+  "name": "Slavic shadow-mage thrall",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A worn-out Slavic shadow mage who has lost all hope and lets his lantern fight.",
+  "personality": "hopeless, bitter, tired, quiet",
+  "expression": "a hollow, downcast look with heavy eyelids",
+  "face": "a rugged, handsome adult Slavic face with greyish-pale skin, deep-set dull violet-grey eyes with dark shadows beneath them, a strong broad nose and heavy brows; long unkempt black-grey hair falling past the shoulders and a thick tangled black-grey beard",
+  "body": "bear",
+  "bodyText": "large, heavy bear build with wide sloping shoulders, thick arms and a broad solid belly, greyish-pale skin with a light dusting of dark hair on the chest",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "wizard's robe",
+  "clothes": "a sagging floor-length ink-purple wool wizard's robe with wide drooping sleeves, unravelling dull-silver moon embroidery along the edges, dust-grey patches at the elbows and a loose cord at the waist, hanging heavy and loose over his big frame",
+  "palette": [
+   [
+    "ink purple",
+    "#45385a"
+   ],
+   [
+    "dull moon silver",
+    "#a4a4a8"
+   ],
+   [
+    "dust",
+    "#8b8076"
+   ]
+  ],
+  "kit": "an old iron lantern filled with curling black shadow instead of flame",
+  "variant": "shadow lantern",
+  "work": "Magic: shadow magic drills and arena show fights",
+  "heritage": "slavic",
+  "skin": "fair, greyish-pale",
+  "dress": "western",
+  "bodyHair": "light",
+  "disposition": "Broken will",
+  "before": "A court wizard whose lord lost his lands",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A wide rough hide collar tied at the back with cord, its front smooth and plain all the way round.",
+  "jobPiece": "a shadow-filled iron lantern",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-4",
+  "name": "Nordic aurora-prince thrall",
+  "archetypeFamily": "aloof prince",
+  "twist": "A haughty Nordic prince who bends northern light through his mirror and never lowers his gaze.",
+  "personality": "haughty, proud, composed, distant",
+  "expression": "a cool, level stare with the chin held high",
+  "face": "a strikingly beautiful adult Nordic face with luminous fair skin, high sharp cheekbones, a long straight nose and a firm clean-shaven jaw; frosty green eyes under pale straight brows; straight hip-length pale-gold hair, a dented silver circlet low on the brow",
+  "body": "hunk",
+  "bodyText": "tall, elegant hunk build with broad shoulders, a defined chest, cut abs and a narrow waist, luminous fair skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, court robe",
+  "clothes": "a torn pale-green satin court robe with faded-violet lining and long split sleeves, open to the waist over his bare chest and abs, and fitted dirty-white trousers sewn with small pearls, many of them missing, tucked into scuffed pale boots",
+  "palette": [
+   [
+    "pale aurora green",
+    "#9fc0a5"
+   ],
+   [
+    "dirty pearl",
+    "#ddd8cb"
+   ],
+   [
+    "faded violet",
+    "#7d6b99"
+   ]
+  ],
+  "kit": "a round silver hand mirror shining with green and violet northern light",
+  "variant": "light-bending mirror",
+  "work": "Magic: light magic drills and arena show fights",
+  "heritage": "nordic",
+  "skin": "fair, luminous",
+  "dress": "northern",
+  "bodyHair": "none",
+  "disposition": "Captured noble",
+  "before": "A northern prince trained in his family's light magic",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A thin rough iron manacle on each wrist, the two joined by a short chain, and a hinged iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a silver hand mirror",
+  "keepsake": "a dented silver circlet"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-5",
+  "name": "Nordic lava-mage thrall",
+  "archetypeFamily": "berserker",
+  "twist": "A quiet Nordic lava mage whose fury melts stone as soon as the gates open.",
+  "personality": "quiet, brooding, fierce, dangerous",
+  "expression": "a low, burning glare with a clenched jaw",
+  "face": "a rugged, handsome adult Nordic face with heat-flushed fair skin, broad cheekbones, a heavy brow and a blunt strong nose; glowing orange eyes; thick swept-up dark hair with ember-red tips and a short dark beard",
+  "body": "bara",
+  "bodyText": "massive bara build with a huge chest, sculpted abs, thick arms and heavy thighs, heat-flushed fair skin smudged with ash",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug cinder-black wrapped loincloth with singed ember-orange edges, ash-grey cloth shin wraps and bare feet, his chest, arms and thighs fully bare",
+  "palette": [
+   [
+    "cinder black",
+    "#37312f"
+   ],
+   [
+    "ember orange",
+    "#b0552f"
+   ],
+   [
+    "ash",
+    "#98928a"
+   ]
+  ],
+  "kit": "a heavy gauntlet of dark cracked stone on the right hand, glowing with molten orange seams",
+  "variant": "molten stone gauntlet",
+  "work": "Magic: lava magic drills and arena show fights",
+  "heritage": "nordic",
+  "skin": "fair, heat-flushed",
+  "dress": "northern",
+  "bodyHair": "none",
+  "disposition": "Menacing",
+  "before": "A battle mage for a volcano clan",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A dark iron chain loops round each shoulder and through each armpit, framing his bare chest and crossing at an iron ring between the shoulder blades, with a rough iron cuff on each wrist and an iron ball chained to the left ankle.",
+  "jobPiece": "a molten stone gauntlet",
+  "keepsake": "",
+  "lowerGarment": "a snug cinder-black wrapped loincloth with singed ember-orange edges"
+ }
+]

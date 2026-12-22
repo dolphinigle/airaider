@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-1",
+  "name": "Orc granite-cutter thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A steady orc granite cutter who endures the deep quarry with patience and quiet pride.",
+  "personality": "steady, patient, proud, quiet",
+  "expression": "calm, level gaze with a closed, composed mouth",
+  "face": "a handsome adult orc face with deep moss-green skin, a strong square jaw, broad cheekbones, straight dark brows, calm brown eyes, full lips and two small neat tusks; long pointed ears; dark brown hair in a single thick braid down her back",
+  "body": "curvy",
+  "bodyText": "a strong hourglass figure, a full bust, a clear waist and round hips, firm working arms, deep moss-green skin",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a stone-dusted granite-grey sackcloth bodice, sleeveless and cross-laced snugly up the front, tucked into heavy dull navy trousers strapped close at the shins with dust-brown cloth bands, worn flat work boots; her shoulders and arms are bare",
+  "palette": [
+   [
+    "granite",
+    "#7f7e7c"
+   ],
+   [
+    "dust brown",
+    "#93806a"
+   ],
+   [
+    "dull navy",
+    "#46506a"
+   ]
+  ],
+  "kit": "a long-handled mason's sledgehammer with a blunt iron head",
+  "variant": "mason's sledgehammer",
+  "work": "Mining: cuts and breaks granite blocks in the quarry",
+  "disposition": "Enduring",
+  "before": "A granite cutter from a mountain quarry town",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron manacle on each wrist, the two joined by a slack dark chain, and a broad flat iron collar round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a mason's sledgehammer",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-2",
+  "name": "Orc clay-digger thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A big, mild orc clay digger who follows every order and shares her water with others.",
+  "personality": "mild, obedient, generous, gentle",
+  "expression": "a soft, shy smile with lowered, kindly eyes",
+  "face": "a round, pretty adult orc face with warm brown-green skin, full cheeks, a broad soft nose, soft hazel eyes under thick gentle brows, a wide mouth and two short rounded tusks; pointed ears; short fluffy russet curls",
+  "body": "thick",
+  "bodyText": "a tall, heavy-set and soft build, a round belly, broad hips and thighs, big strong arms, warm brown-green skin",
+  "mark": "",
+  "heightCm": 188,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a broad terracotta sackcloth poncho tunic stained with pale grey clay, its wide sides falling to the elbows, gathered by a thick rope sash over a loose oat-coloured shin-length skirt, plain clay-grey cloth foot wraps; only her forearms and lower shins show",
+  "palette": [
+   [
+    "terracotta",
+    "#a8694b"
+   ],
+   [
+    "clay grey",
+    "#a1968a"
+   ],
+   [
+    "oat",
+    "#d0c2a2"
+   ]
+  ],
+  "kit": "a round wooden tub heaped with wet clay",
+  "variant": "clay tub",
+  "work": "Mining: digs and hauls clay from the pit",
+  "disposition": "Docile",
+  "before": "A clay digger for a village brickworks",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A wide, dark iron collar round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a tub of wet clay",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-3",
+  "name": "Orc obsidian-digger thrall",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A solemn orc obsidian digger who declares herself the guardian sealing ancient darkness beneath the mine.",
+  "personality": "theatrical, solemn, imaginative, sincere",
+  "expression": "a grave, burning stare with a faint knowing smile",
+  "face": "a striking, narrow adult orc face with violet-grey green skin, high sharp cheekbones, a slim straight nose, long-lashed red eyes, dark arched brows, dark lips and two slender pointed tusks; long pointed ears; long black hair in jagged layers with scarlet streaks, one lock falling between her eyes",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle in the arms, violet-grey green skin",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide tunic with fitted breeches",
+  "clothes": "a faded black-violet hide tunic laced skin-tight down both sides with ember-red cord, long close sleeves and a scuffed open collar with two sharp turned-down points, narrow glass-grey breeches torn at one knee, battered black-violet knee boots; her throat and one knee show",
+  "palette": [
+   [
+    "black violet",
+    "#3d3148"
+   ],
+   [
+    "ember red",
+    "#9c3f36"
+   ],
+   [
+    "glass grey",
+    "#77747c"
+   ]
+  ],
+  "kit": "an ornate old pickaxe with a curved iron head and simple swirling engraving",
+  "variant": "ornate old pickaxe",
+  "work": "Mining: digs obsidian and gems from the deep tunnels",
+  "disposition": "Dramatic",
+  "before": "An obsidian digger at a volcano mine",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A dark iron manacle on each wrist, the two joined by one long hanging chain, and a thin iron collar with short blunt spikes round her neck.",
+  "jobPiece": "an ornate old pickaxe",
+  "keepsake": "a black glass pendant on a thin cord"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-4",
+  "name": "Orc silver-smuggler thrall",
+  "archetypeFamily": "trickster",
+  "twist": "A clever orc silver smuggler who knows every side tunnel and smiles when guards count heads.",
+  "personality": "clever, sly, playful, observant",
+  "expression": "a lopsided, secretive smile with narrowed eyes",
+  "face": "a foxy, heart-shaped adult orc face with sage-grey skin, a pointed chin, a slightly upturned nose, sly lime-green eyes, one brow arched higher than the other, and two tiny sharp tusks showing at a crooked smile; pointed ears; silver-blonde hair in a tousled wavy lob to the shoulders",
+  "body": "curvy",
+  "bodyText": "a supple hourglass figure, a full bust, a clear waist, round hips, smooth toned arms, sage-grey skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a dull silver-grey sleeveless work shirt with a ragged hood worn down, its neck split low to show cleavage, tucked into loose trousers with one moth-brown leg and one faded green leg, mismatched patches on both thighs, moth-brown rope belt, soft flat shoes; her arms are bare",
+  "palette": [
+   [
+    "dull silver",
+    "#a2a3a1"
+   ],
+   [
+    "moth brown",
+    "#7a6450"
+   ],
+   [
+    "faded green",
+    "#5e7256"
+   ]
+  ],
+  "kit": "a small iron ore lantern with a warm candle flame behind its glass",
+  "variant": "ore lantern",
+  "work": "Mining: finds and follows silver ore in the side tunnels",
+  "disposition": "Schemer",
+  "before": "A smuggler who carried silver through old mines",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A short wooden wrist bar edged with rough iron holds a cuff on each wrist a hand's width apart, a hinged iron collar sits round her neck, and an iron fetter on each ankle is joined by a short chain.",
+  "jobPiece": "a small ore lantern",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-5",
+  "name": "Orc salt-cutter thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A calm, precise orc salt miner who cuts flawless salt blocks exactly as she is told.",
+  "personality": "calm, precise, obedient, reserved",
+  "expression": "a still, unreadable face with a level, cool gaze",
+  "face": "a composed adult orc face with pale clay-brown skin, broad high cheekbones, a short straight nose, a soft rounded chin and full pale lips, small neat ivory tusks, long pointed ears, clear ice-blue eyes under fine pale brows, and straight pale blonde hair to the waist, gathered low at the nape and bound down its length with grey cord at even intervals",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, sturdy forearms, pale clay-brown skin",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long salt-crusted white linen smock falling to the ankles, a deep hood lying back on the shoulders, loose sleeves rolled once to the forearm, a faded rock-salt-pink patch darned over one hip, cinched at the waist by a frayed grey rope belt, grey linen foot wraps; only the face, forearms and hands show",
+  "palette": [
+   [
+    "salt white",
+    "#ddd8cc"
+   ],
+   [
+    "rope grey",
+    "#8d8a84"
+   ],
+   [
+    "rock-salt pink",
+    "#c9a3a0"
+   ]
+  ],
+  "kit": "a broad iron salt-cutting chisel and a small wooden mallet",
+  "variant": "salt-cutting chisel",
+  "work": "Mining: cutting salt blocks in the mine",
+  "disposition": "Perfectly trained",
+  "before": "A salt-block cutter at a royal salt mine",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a broad iron salt-cutting chisel",
+  "keepsake": ""
+ }
+]

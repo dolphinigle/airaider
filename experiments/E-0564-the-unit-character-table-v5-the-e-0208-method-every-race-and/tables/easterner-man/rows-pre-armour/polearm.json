@@ -1,0 +1,163 @@
+[
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-1",
+  "name": "Korean crescent-spear royal guard",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A devoted Korean royal guard who holds his crescent spear steady whatever happens around him.",
+  "personality": "devoted, steady, dutiful, brave, modest",
+  "expression": "calm, watchful, a soft resolve in the eyes",
+  "face": "a Korean face with fair skin, a strong square jaw, a straight nose, smooth single-lidded eyes in loyal dark brown, straight black brows and full, firmly closed lips; black hair tucked under the helmet, a few short strands loose at the temples; clean-shaven",
+  "body": "hunk",
+  "bodyText": "a tall, broad-shouldered hunk build with a full chest, defined abs and strong thighs; fair skin on his neck and hands",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "long brigandine coat with a plumed helmet",
+  "clothes": "a knee-length royal crimson brigandine coat set with rows of brass studs, fitted at the chest and waist and split at the front to show its red lining, brass-edged shoulder guards, a broad navy cloth belt, fitted navy trousers, black felt boots, and a low rounded navy helmet with a brass rim and a short red plume; face fully open",
+  "palette": [
+   [
+    "royal crimson",
+    "#a81c2f"
+   ],
+   [
+    "brass stud",
+    "#d1aa4d"
+   ],
+   [
+    "navy",
+    "#20294d"
+   ]
+  ],
+  "kit": "a moon spear with a broad crescent blade, a brass collar and a dark navy shaft",
+  "variant": "crescent moon spear",
+  "work": "Leadership: drill trainer who teaches new recruits to stand guard and march in step",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-2",
+  "name": "Chinese war-fork steppe raider",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A roaring Chinese steppe raider who swings a great war fork and toasts brave enemies.",
+  "personality": "boisterous, fearless, generous, hot-tempered",
+  "expression": "a wide, roaring grin with fierce, bright eyes",
+  "face": "a Chinese face with light tan, wind-reddened skin, high wide cheekbones, a broad strong nose, heavy black brows and wild brown eyes; a long black moustache hanging past a thick, bare chin; black hair in many small braids tied with bone beads, falling to his shoulders; one stripe of sky-blue war paint under each eye",
+  "body": "musclegut",
+  "bodyText": "a massive musclegut build, big muscles with a big round belly, heavy chest and thick arms; light tan skin, with old healed claw marks raked across the bare belly and bands of sky-blue paint around the upper arms",
+  "mark": "body scar: old healed claw marks raked across the bare belly",
+  "heightCm": 188,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a fur mantle and trousers",
+  "clothes": "a shaggy steppe-gold and brown fur mantle over the shoulders and back only, a necklace of wolf fangs across the bare chest, bare arms and belly, a plain wide hide belt with nothing hanging from it, fitted matte wolf-brown hide trousers laced down the outer thighs, and fur-topped boots",
+  "palette": [
+   [
+    "steppe gold",
+    "#c99b46"
+   ],
+   [
+    "wolf brown",
+    "#55392a"
+   ],
+   [
+    "sky paint",
+    "#4fa3d1"
+   ]
+  ],
+  "kit": "a heavy war fork with two long iron prongs and a thick wooden shaft wrapped in sky-blue cord",
+  "variant": "two-pronged war fork",
+  "work": "Animal Handling: tends the livestock, milking the mares and shearing the sheep",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "wolfkin",
+  "lowerGarment": "fitted matte wolf-brown hide trousers laced down the outer thighs"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-3",
+  "name": "Japanese cross-spear festival performer",
+  "archetypeFamily": "showman",
+  "twist": "A dashing Japanese festival spearman who spins his cross-bladed spear and bows to the crowd.",
+  "personality": "confident, charming, lively, warm",
+  "expression": "a dazzling open grin, one brow raised",
+  "face": "a Japanese face with light tan skin, a neat tapered jaw, a small straight nose, lively upturned eyes in sparkling brown, slim angled brows and a wide, bright smile; spiky black hair with orange tips, swept up from the forehead; clean-shaven",
+  "body": "hunk",
+  "bodyText": "a compact, athletic hunk build with round shoulders, a firm full chest, sharp abs and a trim waist; light tan skin over the bare chest and shoulders",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "festival coat worn off both shoulders",
+  "clothes": "a bright festival-pink short festival coat with lemon-cream wave patterns, slipped off both shoulders and hanging at the elbows, bare chest and shoulders, a snug leaf-green belly band wrapped around the waist, close-fitting lemon-cream trousers to the ankle, green wrist wraps and split-toed cloth boots",
+  "palette": [
+   [
+    "festival pink",
+    "#f2609a"
+   ],
+   [
+    "leaf green",
+    "#3aa84a"
+   ],
+   [
+    "lemon cream",
+    "#fdf2b0"
+   ]
+  ],
+  "kit": "a cross-bladed spear with a straight point, two curved side blades, a green lacquered shaft and a short pink tassel",
+  "variant": "cross-bladed spear",
+  "work": "Artistry: performs spinning tricks and festival dances for the evening crowd",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-4",
+  "name": "Chinese serpent-spear staff officer",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A smiling Chinese staff officer who praises his enemies and has already chosen where they fall.",
+  "personality": "clever, polite, patient, ruthless",
+  "expression": "a pleasant closed-lip smile, eyes narrowed and knowing",
+  "face": "a Chinese face with fair skin, a long elegant oval shape, a high slim nose, fine arched brows, narrow smiling green-brown eyes and thin, curved lips; sleek black hair drawn into a high bun held by a silver pin, with one long strand falling beside each cheek; clean-shaven",
+  "body": "lean",
+  "bodyText": "a tall, lean build with straight shoulders, a narrow waist, long legs and tight, light muscle; fair skin on his neck and long hands",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "general's war robe under a short stiff vest",
+  "clothes": "a general's pale-gold silk war robe with wide sleeves that billow at the elbow and are bound into long black bracers, under a short stiff black military vest ending at the ribs with squared shoulders and a jade-studded border, a broad jade sash wound high at the waist, the robe's full skirt split over loose pale-gold trousers, black cloth boots with upturned toes; covered to the throat",
+  "palette": [
+   [
+    "pale gold",
+    "#e5cf94"
+   ],
+   [
+    "black belt",
+    "#26211f"
+   ],
+   [
+    "jade",
+    "#2f9271"
+   ]
+  ],
+  "kit": "a slim spear with a long wavy serpent-shaped blade, a jade-green collar and a polished black shaft",
+  "variant": "serpent-bladed spear",
+  "work": "Negotiation: broker who settles contracts and supply prices with merchants and envoys",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ }
+]

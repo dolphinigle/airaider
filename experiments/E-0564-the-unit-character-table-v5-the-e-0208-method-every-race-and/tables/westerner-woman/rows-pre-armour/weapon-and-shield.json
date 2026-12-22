@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-1",
+  "name": "Roman shield-wall centurion",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A steadfast Roman centurion who plants her tall shield and has never yielded a gate.",
+  "personality": "steadfast, calm, disciplined, protective",
+  "expression": "level, unwavering gaze, lips closed and firm",
+  "face": "a Roman face, fair skin, a high-bridged straight nose, a strong square jaw, straight dark brows, unwavering hazel eyes, dark brown hair in tight braids wound into a knot at the back of the head",
+  "body": "athletic",
+  "bodyText": "tall, toned build, firm broad shoulders, fair well-muscled arms, strong fair thighs",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "armored",
+  "clothingSubtype": "bronze muscle cuirass with bare arms",
+  "clothes": "a polished bronze muscle cuirass moulded to the waist, a bronze gorget with a low embossed crest, a pale sky-blue wool tunic showing at the short sleeves and hem, a deep porphyry-purple skirt of studded leather straps to mid-thigh, bronze greaves over laced brown boots, forearms and thighs bare",
+  "palette": [
+   [
+    "centurion bronze",
+    "#b07d3c"
+   ],
+   [
+    "porphyry",
+    "#6a1f4a"
+   ],
+   [
+    "pale sky",
+    "#cfe3f0"
+   ]
+  ],
+  "kit": "a short broad-bladed gladius and a tall curved porphyry-purple scutum shield with a bronze boss and rim",
+  "variant": "gladius and scutum",
+  "work": "mining: cuts building stone at the quarry face",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-2",
+  "name": "European sword-and-shield squire",
+  "archetypeFamily": "hero worshipper",
+  "twist": "An eager European squire who copies her favourite knight's stance, speech and painted shield.",
+  "personality": "eager, admiring, loyal, brave",
+  "expression": "bright, admiring smile, shining eyes",
+  "face": "a European face of a grown young woman, fair skin with freckles over the nose and cheeks, a softly rounded nose, full cheekbones, a wide smiling mouth, shining brown eyes, light chestnut hair in twin war braids plaited close from the temples and falling to the collarbones",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, fair freckled shoulders and arms",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted quilted gambeson",
+  "clothes": "a snug squire-blue quilted gambeson ending at the upper thigh, stitched in diamonds and buckled down one side, gently padded sleeves, a thick cream knitted collar, a hero-red wool sash knotted at the hip, fitted cream wool hose, brown ankle boots with fur cuffs, fully covered with the figure showing through the close cut",
+  "palette": [
+   [
+    "squire blue",
+    "#3f7fc4"
+   ],
+   [
+    "wool cream",
+    "#efe2c6"
+   ],
+   [
+    "hero red",
+    "#cf3a36"
+   ]
+  ],
+  "kit": "a plain straight arming sword and a round wooden shield painted with a red hawk on cream",
+  "variant": "arming sword, round shield",
+  "work": "smithing: rivets mail and straightens dented helmets in the armoury",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-3",
+  "name": "European mirror-shield countess",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A grand European countess who fights behind a mirrored heater shield and demands proper introductions.",
+  "personality": "haughty, elegant, fearless, exacting, honourable",
+  "expression": "lifted chin, cool and superior half-smile",
+  "face": "a European face, porcelain fair skin with a touch of rose on the cheeks, a slim upturned nose, fine arched brows, full rose lips, haughty blue eyes with long lashes, dark gold hair in long drill ringlets over both shoulders, held back by a slim gold circlet",
+  "body": "voluptuous",
+  "bodyText": "a stately figure, a very full bust, a drawn-in waist, wide hips, soft strong thighs, smooth porcelain shoulders",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "armored",
+  "clothingSubtype": "sculpted plate over a battle gown",
+  "clothes": "a sculpted white breastplate with rose-enamel petal ridges and gold edging, closed high over the chest and leaving both shoulders bare, white-and-rose plate gauntlets to above the elbow, flared petal-shaped hip plates, a long full rose battle gown trimmed with white lace and split in front to mid-thigh, white plate greaves and heeled sabatons",
+  "palette": [
+   [
+    "rose enamel",
+    "#e79ab0"
+   ],
+   [
+    "white plate",
+    "#f6f4f2"
+   ],
+   [
+    "royal gold",
+    "#d8b044"
+   ]
+  ],
+  "kit": "a gold flanged mace set with rose jewels and a mirror-polished heater shield with a gold rim",
+  "variant": "jewelled mace, heater shield",
+  "work": "negotiation: bargains with noble houses over contracts and fees at the trading office",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-4",
+  "name": "Roman crowd-favourite gladiator",
+  "archetypeFamily": "idol / diva",
+  "twist": "A beloved Roman gladiator who salutes the crowd before and after every thrilling fight.",
+  "personality": "radiant, confident, generous, daring",
+  "expression": "dazzling open smile, sparkling eyes",
+  "face": "a Roman face, golden fair skin, a proud aquiline nose, high cheekbones, a dimpled smile, sparkling amber eyes lined in dark kohl, auburn hair in a long curled high tail with short sky-blue and gold feathers at the tie, small gold hoop earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a trim waist with light muscle, round hips, golden fair midriff, shoulders and thighs",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "arena straps with a short skirt",
+  "clothes": "a moulded sunburnt-red leather breast band held by crossed gilded straps, a single sleeve of overlapping gilded plates from shoulder to wrist, the other arm bare but for a gold armlet, a wide gilded belt, a short pleated sky-blue arena skirt over fitted red shorts, gilded greaves over strapped sandals, midriff and thighs bare",
+  "palette": [
+   [
+    "arena gold",
+    "#e3a72c"
+   ],
+   [
+    "sky cloth",
+    "#5fa9d8"
+   ],
+   [
+    "sunburnt red",
+    "#bf4630"
+   ]
+  ],
+  "kit": "a curved single-edged gladiator blade and a small square gilded shield embossed with a sunburst",
+  "variant": "curved sica, small square shield",
+  "work": "artistry: performs sword dances and victory songs on the tavern stage",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ }
+]

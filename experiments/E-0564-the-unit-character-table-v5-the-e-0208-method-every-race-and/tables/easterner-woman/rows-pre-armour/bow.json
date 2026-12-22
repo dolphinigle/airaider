@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-1",
+  "name": "Japanese longbow archer",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A still, patient Japanese archer who looses one arrow at a time and watches it land.",
+  "personality": "calm, patient, focused, modest",
+  "expression": "composed and level, lips closed, a steady gaze",
+  "face": "a Japanese face, a grown woman's long oval with fair skin, a slim straight nose, high smooth cheekbones and straight black brows; focused, narrow dark brown eyes; black hair drawn back into a long low tail, a few fine strands at the temples",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle in the shoulders and arms, fair skin",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth with a one-sleeved bodice",
+  "clothes": "a dark teal cloth bodice wound tightly around the torso with one long close sleeve, the other shoulder and arm bare; a small smooth persimmon lacquered leather chest guard on a cross strap; a persimmon waist cord; soft mauve hakama cut as narrow, close-fitting full-length trousers; a brown leather shooting glove, white split-toed socks and straw sandals",
+  "palette": [
+   [
+    "ink teal",
+    "#12454a"
+   ],
+   [
+    "persimmon",
+    "#d9662b"
+   ],
+   [
+    "soft mauve",
+    "#b58fd0"
+   ]
+  ],
+  "kit": "a very tall asymmetrical bamboo longbow with a persimmon-wrapped grip, and a slim lacquered back quiver of long white-feathered arrows",
+  "variant": "asymmetrical longbow",
+  "work": "Crafting: splits and planes bamboo into poles and planks in the workshop",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-2",
+  "name": "Korean noble huntress",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A noble Korean huntress who never misses and considers anything less to be bad manners.",
+  "personality": "proud, poised, exacting, gracious",
+  "expression": "chin high, a cool and satisfied little smile",
+  "face": "a Korean face, a grown woman's soft heart shape with fair, clear skin, a small high-bridged nose, full rose lips and finely arched brows; cool green-brown eyes with long lashes; dark auburn hair in a thick braided crown, the long ends falling smooth down her back; small silver leaf earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth fair skin",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "armored",
+  "clothingSubtype": "leaf-plated breastplate over a short gown",
+  "clothes": "a bright silver breastplate of overlapping leaf-shaped plates, shaped to the waist, with one small leaf pauldron; under it a short emerald riding gown with close long sleeves and a flared pleated skirt to mid-thigh; opaque royal plum stockings, slim silver greaves over emerald boots, and a short plum shoulder cape held by a silver leaf clasp",
+  "palette": [
+   [
+    "emerald",
+    "#0f8a56"
+   ],
+   [
+    "bright silver",
+    "#d2dae2"
+   ],
+   [
+    "royal plum",
+    "#642a66"
+   ]
+  ],
+  "kit": "a short, deeply recurved horn bow with silver tips, and an emerald leather hip quiver of silver-feathered arrows",
+  "variant": "recurved horn bow",
+  "work": "Leadership: trains the company's recruits in drill and good order on the drill ground",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-3",
+  "name": "Chinese horseback archer",
+  "archetypeFamily": "tomboy",
+  "twist": "A friendly Chinese archer who shoots from any saddle or rooftop and bets drinks on it.",
+  "personality": "friendly, daring, easy-going, competitive",
+  "expression": "a broad, open grin, one brow raised",
+  "face": "a Chinese face, a grown woman's firm square jaw and broad cheekbones, warm tan skin, a short straight nose and thick dark brows; friendly, single-lidded brown eyes; black hair in a short rough tail pulled up through a sunbaked orange cloth headband, choppy locks loose over the forehead",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, a flat defined stomach, strong thighs, warm tan skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped vest and chest wrap with short trousers",
+  "clothes": "a grass green cropped sleeveless archer's vest, stand-collared and open at the sides, worn unfastened over a snug milk-white chest wrap; short sunbaked orange cotton trousers ending high on the thigh, held by a wide green sash knotted at the side; bare midriff, arms and thighs; a leather forearm guard, milk-white calf wraps and soft brown riding boots",
+  "palette": [
+   [
+    "grass green",
+    "#5cb85a"
+   ],
+   [
+    "sunbaked orange",
+    "#d97f3f"
+   ],
+   [
+    "milk",
+    "#f9f4e8"
+   ]
+  ],
+  "kit": "a compact horn-and-wood horseback bow with a green grip, and a broad open hip quiver full of short arrows",
+  "variant": "compact horseback bow",
+  "work": "Animal Handling: feeds, waters and brushes the camp's ponies and mules in the stable",
+  "heritage": "chinese",
+  "skin": "tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-4",
+  "name": "Japanese yew-bow hunter",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "An anxious Japanese archer who apologises to her targets and hits them all regardless.",
+  "personality": "anxious, polite, kind, skilled",
+  "expression": "worried brows, a faint blush and a small apologetic smile",
+  "face": "a Japanese face, a grown woman's slim face with a softly pointed chin, defined cheekbones and fair skin, a small straight nose and slanted, worried brows; gentle hazel eyes; light brown hair in two loose, short low tails resting on the collarbones, with wispy side-swept bangs",
+  "body": "slender",
+  "bodyText": "slim and long-limbed, a narrow waist, light muscle in the back and arms, fair skin",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted hunting jacket with tight hose",
+  "clothes": "a snug moss green wool hunting jacket, buttoned to the neck and nipped at the waist, with a short flared hem; a blossom pink shoulder capelet with a scalloped edge; tight dark plum-brown hose showing the line of the legs; a dark plum-brown leather belt with a small pouch, dark plum-brown fingerless gloves and buckled leather shoes",
+  "palette": [
+   [
+    "moss green",
+    "#6b7f2e"
+   ],
+   [
+    "blossom pink",
+    "#f58fb0"
+   ],
+   [
+    "dark plum-brown",
+    "#3a2028"
+   ]
+  ],
+  "kit": "a plain, straight yew longbow with a worn leather grip, and a dark plum-brown leather back quiver of pink-feathered arrows",
+  "variant": "plain yew longbow",
+  "work": "Tailoring: hems and mends the company's cloaks and shirts with needle and thread in the tailor's shop",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "western"
+ }
+]

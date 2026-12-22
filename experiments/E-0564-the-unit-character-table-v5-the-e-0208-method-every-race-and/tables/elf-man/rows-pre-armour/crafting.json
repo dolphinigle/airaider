@@ -1,0 +1,188 @@
+[
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-1",
+  "name": "Elf chairmaker",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A scornful elf chairmaker who insults every customer and quietly repairs poor families' furniture.",
+  "personality": "scornful, sharp-tongued, proud, secretly kind",
+  "expression": "a cold sneer with one brow raised",
+  "face": "fair cool-toned skin, long pointed ears, dark brown hair slicked back with a few loose strands over the forehead, cold green eyes under straight heavy brows, a narrow high-bridged nose, sharp cheekbones, a clean-shaven hard jaw",
+  "body": "hunk",
+  "bodyText": "broad shoulders, firm full chest, tight waist and strong corded forearms, fair skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the arms and chest",
+  "clothes": "tight soot-black work shirt buttoned to the throat and straining over the chest and upper arms, close-cut yew-red leather carpenter's vest with tool loops, narrow dull green trousers, plain black ankle boots",
+  "palette": [
+   [
+    "soot black",
+    "#2a2a2d"
+   ],
+   [
+    "yew red",
+    "#9c4a2f"
+   ],
+   [
+    "dull green",
+    "#6d8060"
+   ]
+  ],
+  "kit": "a two-handled drawknife and a low wooden shaving horse with a half-shaped chair leg",
+  "variant": "drawknife",
+  "work": "Crafting: makes and mends chairs, stools and benches in the workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-2",
+  "name": "Elf harp carver",
+  "archetypeFamily": "ancient sage",
+  "twist": "A gentle, ancient elf who carves harps from fallen trees and knows each wood by smell.",
+  "personality": "gentle, wise, patient, serene",
+  "expression": "a soft, faraway smile",
+  "face": "fair, almost luminous skin, very long slender pointed ears, snow-white hair in one very long braid with a few fine strands loose at the temples, pale silver eyes with white lashes, an ageless adult face with high cheekbones, a long straight nose and a calm full mouth",
+  "body": "slender",
+  "bodyText": "tall and willowy with long limbs, light smooth muscle and graceful strong hands, fair skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "layered robe",
+  "clothes": "ankle-length layered birch-pale robe with a lichen-green under-layer showing at the collar and hem, wide sleeves tied back above the elbows with green cords, a girdle of old-silver leaves at the waist, soft pale leather shoes",
+  "palette": [
+   [
+    "birch",
+    "#ece4d2"
+   ],
+   [
+    "lichen green",
+    "#a6b48a"
+   ],
+   [
+    "old silver",
+    "#8f979b"
+   ]
+  ],
+  "kit": "a curved carving gouge and a small unstrung wooden harp frame with leaf carving",
+  "variant": "carving gouge",
+  "work": "Crafting: carves harp frames and fine woodenware in the workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-3",
+  "name": "Elf wagon-plank bender",
+  "archetypeFamily": "genki",
+  "twist": "A cheerful, tireless elf who steams and bends planks for wagons and whistles through it all.",
+  "personality": "cheerful, tireless, friendly, loud",
+  "expression": "a wide, bright grin",
+  "face": "warm tanned skin with a flush of heat on the cheeks, long pointed ears, short spiky orange hair pushed up off the brow, big bright green eyes, thick orange brows, a short straight nose, a square chin and a broad white smile",
+  "body": "hunk",
+  "bodyText": "wide shoulders, big rounded chest, defined abs, thick arms and powerful thighs, tanned skin with a light sheen of sweat",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "tiny open tool vest with low-slung trousers",
+  "clothes": "a tiny sleeveless maple-brown leather tool vest ending above the ribs, open over the bare chest, with small loops of wooden pegs and chisels on both sides and tangerine stitching, bare abs and arms, low-slung spring-green carpenter's trousers fitted over the hips and thighs, with big maple leather knee patches and tangerine turned-up cuffs, a plain maple belt with nothing hanging from it, sturdy maple-brown boots",
+  "lowerGarment": "low-slung spring-green carpenter's trousers fitted over the hips and thighs",
+  "palette": [
+   [
+    "spring green",
+    "#7fbf4d"
+   ],
+   [
+    "tangerine",
+    "#f08a34"
+   ],
+   [
+    "maple",
+    "#c99660"
+   ]
+  ],
+  "kit": "a big round-headed wooden mallet and a steam-bent wooden wagon hoop",
+  "variant": "bending mallet",
+  "work": "Crafting: steams and bends planks and hoops for the company's wagons in the workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-4",
+  "name": "Elf rope and bowstring maker",
+  "archetypeFamily": "cool guy",
+  "twist": "A calm, easy elf who twists bowstrings and ship's rope and never seems to hurry.",
+  "personality": "calm, easygoing, confident, steady",
+  "expression": "a relaxed half-smile with lowered lids",
+  "face": "smooth brown skin, long pointed ears with a small plain teal ring in one lobe, long black rope-like locks gathered high at the back of the head with the ends falling past the shoulders, calm teal eyes, a broad straight nose, full lips, a long clean jaw",
+  "body": "lean",
+  "bodyText": "long and lean with wiry shoulders, a flat hard stomach and sinewy arms, brown skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth and laced hide",
+  "clothes": "close night-blue cloth jacket wrapped crosswise over the chest and bound tight at the waist with a cool-teal sash knotted at the back, elbow-length sleeves, laced hemp-coloured leather forearm guards, slim night-blue hide trousers fitted to the leg, flat hemp-soled shoes",
+  "palette": [
+   [
+    "night blue",
+    "#25345a"
+   ],
+   [
+    "hemp",
+    "#cdb88a"
+   ],
+   [
+    "cool teal",
+    "#3f8f92"
+   ]
+  ],
+  "kit": "an iron rope-twisting hook with a wooden handle and a thick coil of pale hemp rope",
+  "variant": "rope hook",
+  "work": "Crafting: twists bowstrings, cord and ship's rope in the workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-5",
+  "name": "Elf secret-drawer cabinetmaker",
+  "archetypeFamily": "sly rogue",
+  "twist": "A sly elf cabinetmaker who builds chests with hidden drawers and keeps every buyer's secret.",
+  "personality": "sly, charming, clever, discreet",
+  "expression": "a knowing, crooked smile",
+  "face": "golden skin, long pointed ears with small brass hoops, glossy auburn hair in loose waves to the jaw tucked behind one ear, narrow golden eyes with long lashes, thin arched brows, a slim slightly upturned nose, a pointed chin and a dimple beside the mouth",
+  "body": "hunk",
+  "bodyText": "well-cut chest, defined abs, trim waist and strong smooth arms, golden skin",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest waistcoat",
+  "clothes": "short sleeveless peacock-blue waistcoat with brass-thread embroidery worn open on bare skin, chest, abs and arms showing, walnut-brown trousers with thin brass stripes rolled at the ankle, a narrow peacock sash, pointed walnut leather shoes with brass buckles",
+  "palette": [
+   [
+    "walnut brown",
+    "#6a4428"
+   ],
+   [
+    "peacock",
+    "#17707a"
+   ],
+   [
+    "brass",
+    "#c9a13f"
+   ]
+  ],
+  "kit": "a fine narrow wood chisel and a small brass puzzle lock",
+  "variant": "fine chisel",
+  "work": "Crafting: builds chests, cabinets and hidden drawers in the workshop"
+ }
+]

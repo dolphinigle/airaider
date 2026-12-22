@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-1",
+  "name": "Wolfkin briar-rose parlourmaid",
+  "archetypeFamily": "yandere",
+  "twist": "A devoted wolfkin parlourmaid who wears a fairy ring and lets no one else near her beloved.",
+  "personality": "devoted, attentive, possessive, soft-spoken, ruthless",
+  "expression": "a sweet, fixed smile with wide, unblinking eyes",
+  "face": "an adult heart-shaped face with pale skin and a faint flush high on the cheeks; long, smooth rose-brown hair with a straight fringe just above the brows; upright rose-brown wolf ears with pale pink inner fur; large pink-red eyes under long dark lashes, a small straight nose, full rose lips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; smooth pale skin, slim hands, a brushed, full rose-brown wolf tail",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "maid's dress, long and full",
+  "clothes": "a long briar-green wool maid's dress with a high buttoned collar, softly gathered sleeves and a full ankle-length skirt, a petal-white apron with a petal-scalloped hem and a large bow at the back, wild-rose ribbon cuffs and neck ribbon, briar-green buttoned ankle boots; only her face and hands show",
+  "palette": [
+   [
+    "briar green",
+    "#4a6b1e"
+   ],
+   [
+    "petal white",
+    "#fbeef0"
+   ],
+   [
+    "wild rose",
+    "#e0246a"
+   ]
+  ],
+  "kit": "a twisted silver fairy ring with a tiny rose-red stone on her finger, and living briar vines with wild-rose blossoms that grow at its call",
+  "variant": "ring-bound briar roses",
+  "work": "tailoring: washes, presses and mends the company's fine linen in the laundry"
+ },
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-2",
+  "name": "Wolfkin butterfly-fairy dreamer",
+  "archetypeFamily": "airhead",
+  "twist": "A giggling wolfkin who follows butterflies into the fairy hills and comes back with powerful friends.",
+  "personality": "cheerful, trusting, dreamy, affectionate",
+  "expression": "a delighted open smile with bright, wandering eyes",
+  "face": "an adult round-cheeked face with light golden skin and a warm peach blush; long, thick cotton-white curls dotted with primroses and pink blossoms; fluffy white wolf ears tilted slightly outward; big pastel-blue eyes with white lashes, a soft rounded nose, a wide mouth with one small fang",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs; glowing light golden skin, smooth bare back, a huge fluffy white wolf tail",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare-backed dress with butterfly sleeves",
+  "clothes": "a butterfly-blue dress with a gathered sweetheart bodice, primrose-yellow ribbon lacing and a fully bare back, wide sleeves cut and patterned like butterfly wings, a knee-length skirt of overlapping petal-pink and sky-blue layers, flat primrose sandals with ribbons tied round the ankles; her back, collarbones and calves show",
+  "palette": [
+   [
+    "butterfly blue",
+    "#8fb8ff"
+   ],
+   [
+    "primrose",
+    "#fbe99a"
+   ],
+   [
+    "petal",
+    "#f7b4d6"
+   ]
+  ],
+  "kit": "a cloud of palm-sized fairies with glowing blue, yellow and pink butterfly wings",
+  "variant": "butterfly fairy swarm",
+  "work": "nature: tends the flower beds and beehives in the company garden"
+ },
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-3",
+  "name": "Wolfkin fae-glamour lady",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A haughty wolfkin lady who wears a circlet of fairy glamour and expects every glade to bow.",
+  "personality": "haughty, poised, imperious, refined",
+  "expression": "a cool, lofty half-lidded gaze with a faint superior smile",
+  "face": "a long, narrow adult face with pale ivory skin, sharp high cheekbones, a slim straight nose, a pointed chin and fine silver-lilac brows; long straight silver-lilac hair parted in the middle and falling smooth to the waist, crowned by a thin circlet of silver thorns with tiny glowing pale-gold buds; tall, sleek snow-white wolf ears; rose-pink eyes under long pale lashes",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist, slim straight shoulders and light muscle; pale ivory skin; a long, sleek snow-white wolf tail",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "halter-neck moth-silk sheath with a petal hem",
+  "clothes": "a pale-gold moth-silk sheath dress with a high halter collar, fitted close from throat to knee, bare shoulders, arms and back, ending at mid-calf in short layered foxglove-pink petal ruffles shaped like hanging bells, a narrow deep-moss velvet sash knotted at the hip, thin silver thorn armlets on both upper arms, deep-moss laced heeled sandals",
+  "palette": [
+   [
+    "pale gold",
+    "#e6d58a"
+   ],
+   [
+    "foxglove",
+    "#b04e95"
+   ],
+   [
+    "deep moss",
+    "#304a2a"
+   ]
+  ],
+  "kit": "a slender forearm-long silver wand wound with thorned silver briars, a pale-gold glowing bud at its tip, with small drifting fairy lights around it",
+  "variant": "thorned silver wand",
+  "work": "Roguery: the Salon's courtier, greeting and charming noble guests with fine court manners"
+ },
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-4",
+  "name": "Wolfkin fairy-court go-between",
+  "archetypeFamily": "schemer",
+  "twist": "A graceful wolfkin go-between who carries messages for rival fairy courts and profits from both.",
+  "personality": "gracious, clever, calculating, patient, persuasive",
+  "expression": "a knowing half-smile with slightly narrowed eyes",
+  "face": "an adult diamond-shaped face with warm tawny skin; long copper-brown hair in loose, swept-back waves with thin gold leaves tucked above one temple; tapered copper-brown wolf ears, a small gold hoop in each; almond-shaped violet eyes flecked with gold, finely arched brows, a slightly aquiline nose, full bronze-tinted lips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and shapely legs; smooth tawny skin, a long, well-groomed copper-brown wolf tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-sided herald's tabard",
+  "clothes": "a knee-length autumn-rust herald's tabard with moss-gold leaf embroidery, open down both sides and held by a moss-gold cord belt, over a dusky-lilac wrap bodice with a deep V neckline, long flared rust sleeves with leaf-dagged edges tied on below bare shoulders, slim bronze leggings and soft moss-gold ankle boots; her shoulders, cleavage and the sides of her waist show",
+  "palette": [
+   [
+    "autumn rust",
+    "#b94b23"
+   ],
+   [
+    "moss gold",
+    "#afa546"
+   ],
+   [
+    "dusky lilac",
+    "#bea5c8"
+   ]
+  ],
+  "kit": "a moss-gold message satchel closed with two plain wax seals, and a string of fairy favour tokens, gold acorns and lilac glass beads, that burst into shimmering leaf glamour",
+  "variant": "favour-token glamour",
+  "work": "negotiation: brokers trade deals between merchants at the trading post"
+ }
+]

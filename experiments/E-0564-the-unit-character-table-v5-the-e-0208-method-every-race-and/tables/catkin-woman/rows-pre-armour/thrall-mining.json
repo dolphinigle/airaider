@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-1",
+  "name": "Catkin tin-miner thrall",
+  "archetypeFamily": "lusty",
+  "twist": "A flushed, merry catkin tin miner who flirts boldly with the guards and loves the sweaty work.",
+  "personality": "flirtatious, merry, bold, hardworking",
+  "expression": "a flushed, playful grin with a sly wink",
+  "face": "a lively adult face with warm tan skin and cheeks always deeply flushed, a soft oval jaw, a short straight nose, full curving lips and a grin that shows one gold fang; heavy-lidded honey-gold eyes with slit pupils under soft dark brows; long chestnut waves tied back in a loose low tail with a few strands falling at the temples; tawny cat ears with darker tips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, smooth warm tan skin with a sheen of sweat on her chest and forearms; a long tawny tail darkening to the tip",
+  "mark": "fang: one gold fang that shows in her grin",
+  "heightCm": 165,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sweat-damp oatmeal linen miner's shirt unlaced deep down the front over a firm dusty-cinnabar cloth band, sleeves rolled above the elbow, lamp-soot brown canvas trousers rolled to mid-calf and cinched with a rope belt, worn wooden clogs; cleavage, forearms and lower legs show",
+  "palette": [
+   [
+    "oatmeal",
+    "#cdbb99"
+   ],
+   [
+    "dusty cinnabar",
+    "#a5483c"
+   ],
+   [
+    "lamp-soot brown",
+    "#5a4638"
+   ]
+  ],
+  "kit": "a short-handled miner's pick with a worn iron head",
+  "variant": "short-handled pick",
+  "work": "Mining: digs tin ore from the seams in the mine",
+  "disposition": "Charmer",
+  "before": "A tin miner in a hill-country village pit",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles close round both wrists, joined by a long slack chain that hangs between her hands.",
+  "jobPiece": "a short-handled miner's pick",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-2",
+  "name": "Catkin amber-digger thrall",
+  "archetypeFamily": "genki",
+  "twist": "A tireless catkin amber digger who loves the hardest tunnels and comes up beaming every evening.",
+  "personality": "tireless, cheerful, hardy, eager",
+  "expression": "a wide, beaming grin with bright eyes",
+  "face": "a lively adult face with golden-brown skin, sunny blonde hair in a bouncing high tail with loose strands at the temples, small round cheetah-spotted ears, large honey eyes, a straight nose, a strong chin and a broad smile with small neat fangs",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle with firm shoulders, a defined flat stomach and strong thighs, golden-brown skin, a long cheetah-spotted tail with a dark-ringed tip",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with short breeches",
+  "clothes": "a faded amber-orange cropped vest laced up the front and frayed at the hem, short peat-brown miner's breeches with scuffed quilted pads on the thighs, sky-grey cloth wraps round both elbows, worn brown ankle boots, midriff and legs bare",
+  "palette": [
+   [
+    "faded amber",
+    "#cf8f3e"
+   ],
+   [
+    "peat brown",
+    "#58432f"
+   ],
+   [
+    "sky grey",
+    "#a3afb4"
+   ]
+  ],
+  "kit": "a woven basket filled with rough lumps of raw amber",
+  "variant": "amber basket",
+  "work": "Mining: digs raw amber from the narrowest tunnels",
+  "disposition": "Masochistic",
+  "before": "An amber digger on the cold coast",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "She wears one thin rawhide collar, its front smooth and plain all the way round.",
+  "jobPiece": "basket of raw amber",
+  "keepsake": "a small drop of raw amber on a cord round her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-3",
+  "name": "Catkin claim-broker thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A calculating catkin claim broker who maps the richest seams and trades safety for output.",
+  "personality": "calculating, cold, precise, unsentimental",
+  "expression": "a cool, appraising stare with a level mouth",
+  "face": "an elegant, angular adult face with cool brown skin, dark green hair pulled into a severe straight tail, upright slate-grey ears, narrow pale yellow slit-pupilled eyes, thin arched brows, a long straight nose and a firm, unsmiling mouth",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, cool brown skin, a slim slate-grey tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a ragged one-piece digger's coverall of green-grey sackcloth, closed up the front with a covered flap to a small turned-down collar, strapped close with iron-black hide bands at the waist, forearms and shins; square ochre patches at the elbows and one knee, frayed seams at the shoulders, flat iron-black cloth shoes",
+  "palette": [
+   [
+    "green grey",
+    "#5c655d"
+   ],
+   [
+    "iron black",
+    "#37383a"
+   ],
+   [
+    "ochre",
+    "#b18a45"
+   ]
+  ],
+  "kit": "a slim prospector's hammer with a square iron face and a pointed back",
+  "variant": "prospector's hammer",
+  "work": "Mining: tests the rock and marks the richest ore seams",
+  "disposition": "Cold",
+  "before": "A broker who bought and sold mining claims",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "She wears a pair of plain rough iron ankle irons, one on each ankle over the cloth, with no chain between them.",
+  "jobPiece": "prospector's hammer",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-4",
+  "name": "Catkin ore-washer thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A calm, motherly catkin ore washer who settles every quarrel at the troughs with a warm smile.",
+  "personality": "calm, motherly, patient, gently teasing",
+  "expression": "a warm, unhurried smile with soft eyes",
+  "face": "a beautiful mature adult face with brown skin, dark chocolate hair in a loose bun with long strands falling beside her cheeks, soft sable-brown ears, gentle amber eyes with long lashes, rounded cheekbones, a broad soft nose and full lips",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, rounded shoulders and capable arms, brown skin, a plush dark sable tail",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "dress with a wide neckline and a side slit",
+  "clothes": "a water-faded blue washerwoman's dress with a wide low neckline edged in warm white, short sleeves pushed up, a wet-stone-grey laced waistband, the long skirt tied up at one side to show one leg to mid-thigh over a mended white underskirt, worn wooden clogs",
+  "palette": [
+   [
+    "washed blue",
+    "#7b9bb3"
+   ],
+   [
+    "wet stone",
+    "#77746f"
+   ],
+   [
+    "warm white",
+    "#e9e1d0"
+   ]
+  ],
+  "kit": "a wide, shallow iron ore washing pan with a little wet gravel in it",
+  "variant": "ore washing pan",
+  "work": "Mining: washes crushed ore and sorts out the good metal",
+  "disposition": "Unruffled",
+  "before": "A washerwoman who ran a busy riverside laundry",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "ore washing pan",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-5",
+  "name": "Catkin marble-cutter thrall",
+  "archetypeFamily": "tough survivor",
+  "twist": "A hardy catkin marble cutter who survived two tunnel collapses and still trusts her own hands.",
+  "personality": "hardy, steady, self-reliant, quietly stubborn",
+  "expression": "a steady, direct look with a faint, tired half-smile",
+  "face": "a handsome, strong-jawed adult face with ruddy fair skin, a thick ash-brown braid down her back and short wisps at the forehead, pale grey snow leopard ears with dark rosettes, steady grey-blue eyes, straight thick brows, wind-flushed cheeks and a wide firm mouth",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, solid shoulders and strong forearms, ruddy fair skin, a very long, heavy snow leopard tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a marble-dust white sackcloth tunic-dress to mid-thigh, hung from one shoulder with a torn slanting neckline across a firm slate-blue under-band, open down one whole side and held there by four short rope ties; short brown hide breeches underneath, faded slate-blue cloth bound round both knees, both arms, one shoulder and one flank bare, heavy scuffed boots",
+  "palette": [
+   [
+    "marble dust",
+    "#d2cec4"
+   ],
+   [
+    "brown hide",
+    "#73543a"
+   ],
+   [
+    "faded slate blue",
+    "#66788c"
+   ]
+  ],
+  "kit": "a broad iron stone chisel with a worn, flattened head",
+  "variant": "stone chisel",
+  "work": "Mining: cuts marble blocks cleanly from the rock face",
+  "disposition": "Enduring",
+  "before": "A marble cutter in a mountain quarry",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "Her wrists are tied together in front with a short length of rough rope, and she wears a plain dark iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "stone chisel",
+  "keepsake": "a small blue stone chip on a cord round her neck"
+ }
+]

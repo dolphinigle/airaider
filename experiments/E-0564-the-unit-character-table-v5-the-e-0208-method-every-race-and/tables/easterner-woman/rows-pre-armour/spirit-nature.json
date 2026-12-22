@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-1",
+  "name": "Japanese deer-spirit wanderer",
+  "archetypeFamily": "free spirit",
+  "twist": "A barefoot Japanese who runs with a deer spirit and never asks where the path ends.",
+  "personality": "carefree, curious, independent, gentle",
+  "expression": "a light open smile, eyes bright and far-looking",
+  "face": "a Japanese face, adult and fine-boned, with sun-tanned skin, a small straight nose, a slim jaw and soft straight brows; bright green-brown almond eyes; light chestnut hair, long, loose and windblown to the mid-back, with a few green leaves caught in it",
+  "body": "slender",
+  "bodyText": "tall and willowy, long tanned legs with a runner's light muscle, a narrow waist, slim sun-tanned arms and bare feet",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped open-sided tabard with short trunks",
+  "clothes": "a short fawn deerskin tabard, high at the neck and open down both sides, held close at the waist by bone toggles and a river-slate braided cord, over small snug slate hide trunks; a new-leaf green woven band on one upper arm, sides, legs and feet bare",
+  "palette": [
+   [
+    "fawn",
+    "#c79a6a"
+   ],
+   [
+    "new leaf",
+    "#a5d65a"
+   ],
+   [
+    "river slate",
+    "#4f6d78"
+   ]
+  ],
+  "kit": "a slender deer spirit of pale green light with leafy antlers, and a short root-wood wand that calls quick roots from the ground",
+  "variant": "deer spirit",
+  "work": "Survival: gathers wild herbs and roots for the camp's stores",
+  "heritage": "japanese",
+  "skin": "tanned",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-2",
+  "name": "Chinese honeybee spirit-caller",
+  "archetypeFamily": "airhead",
+  "twist": "A placid Chinese who hums to the bees and is always surprised when they defend her.",
+  "personality": "placid, dreamy, trusting, kind",
+  "expression": "a vague sweet smile, brows a little raised",
+  "face": "a Chinese face, adult and softly oval, with fair skin, smooth full cheeks, a small rounded nose and full lips; vague, wide-set warm brown eyes under thin arched brows; golden-brown hair pinned in two round loops behind the ears with violet clover flowers, the rest falling down her back",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, with smooth fair shoulders and soft fair legs",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder hanfu with a short front hem",
+  "clothes": "a honey-yellow silk hanfu with wide sleeves worn off both shoulders, held by a firm bee-brown wrapped bodice and a clover-violet sash tied in a bow behind, the pleated skirt cut to mid-thigh in front and falling to the calves behind; flat brown cloth shoes, shoulders and legs bare",
+  "palette": [
+   [
+    "honey",
+    "#f2ab27"
+   ],
+   [
+    "clover violet",
+    "#b07fd8"
+   ],
+   [
+    "bee brown",
+    "#4a2c14"
+   ]
+  ],
+  "kit": "a small swarm of glowing golden honeybee spirits and a flowering branch with violet blossoms",
+  "variant": "honeybee spirits",
+  "work": "Animal Handling: keeps the farm's bees and feeds the goats and hens",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-3",
+  "name": "Korean owl shaman",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A dramatic Korean shaman who proclaims the great owl spirit of the night forest chose her alone.",
+  "personality": "theatrical, proud, devoted, intense, secretly warm",
+  "expression": "a grand, knowing half-smile under one raised brow",
+  "face": "a Korean face, adult and full-featured, light warm skin with a soft gold undertone, a rounded heart-shaped face with full cheeks, a small softly rounded nose and full dusky-rose lips; wide golden-amber eyes, single-lidded with a slight upward tilt and thick dark lashes, low straight brows; long ash-silver hair parted in the centre and woven into two thick twin braids to the hips, small grey-and-white owl feathers threaded through them",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, light warm smooth skin on the shoulders and arms, a soft round waist and full calves",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced leaf-silk bodice dress",
+  "clothes": "a long sleeveless dress of night-blue silk printed with darker leaf veins, fitted closely from the chest to the knees by a firmly boned bodice laced up the front with owl-amber cords, the skirt slit on one side to mid-thigh and flaring into a short train behind; a broad stand-up collar of overlapping silver feathers framing the neck and bare shoulders, long fitted night-blue gloves to above the elbow, a thin silver chain belt, and soft dark blue ankle boots",
+  "palette": [
+   [
+    "night blue",
+    "#1c2547"
+   ],
+   [
+    "owl amber",
+    "#e8a630"
+   ],
+   [
+    "silver feather",
+    "#c7ccd6"
+   ]
+  ],
+  "kit": "a great horned owl spirit of silver-blue light with glowing amber eyes, and a short carved yew wand tipped with a fan of grey owl feathers",
+  "variant": "owl spirit",
+  "work": "Nature: weeds, waters and harvests the herb beds in the farm's garden",
+  "heritage": "korean",
+  "skin": "light",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-4",
+  "name": "Japanese wildcat-spirit shaman",
+  "archetypeFamily": "tsundere",
+  "twist": "A touchy Japanese shaman who argues with her wildcat spirit and would do anything for it.",
+  "personality": "touchy, proud, stubborn, devoted",
+  "expression": "a sharp frown with a faint blush, lips pressed in a pout",
+  "face": "a Japanese face, adult and sharp-featured, with light tan skin, a pointed chin, a short straight nose and strong slanting brows; sharp, narrow, upturned green eyes; black-brown hair in a short rough crop with two uneven tufts standing up at the crown and choppy bangs",
+  "body": "athletic",
+  "bodyText": "compact and toned, firm light tan shoulders, a flat muscled waist and strong, springy light tan thighs",
+  "mark": "",
+  "heightCm": 159,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-sleeved silk sheath dress",
+  "clothes": "a close-fitted wildcat-tan silk sheath to mid-thigh, patterned with dark-leaf green stripes, high at the neck with one long tight sleeve and the other arm bare; a braided berry-red cord with small brass bells around the hips and dark green knee-high boots laced in red, the thighs bare between",
+  "palette": [
+   [
+    "wildcat tan",
+    "#d3a45c"
+   ],
+   [
+    "berry red",
+    "#c43352"
+   ],
+   [
+    "dark leaf",
+    "#2b4a2b"
+   ]
+  ],
+  "kit": "a bristling striped wildcat spirit of green-gold light, and a short belled rattle wound with living thorny vines",
+  "variant": "wildcat spirit",
+  "work": "Nature: weeds the vegetable garden and trains the berry canes on the farm",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "catfolk"
+ }
+]

@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-1",
+  "name": "Dragonkin first-dragon zealot",
+  "archetypeFamily": "zealot",
+  "twist": "A fervent dragonkin who believes the first dragon sleeps in his blood and fights to wake it.",
+  "personality": "fervent, fearless, intense, sincere",
+  "expression": "an ecstatic, wide-eyed smile with bared fangs",
+  "face": "an anthro dragon's face with matt blood-red scales and a paler bone-coloured jaw and throat, a long strong snout, a heavy brow ridge, sharp cheek spines, towering horns swept up and back and carved with plain ritual grooves, no head hair: smooth scales over his crown between the horns, ecstatic bright gold eyes",
+  "body": "bara",
+  "bodyText": "massive bara build, huge shoulders and arms, broad scaled chest, sculpted abs, matt blood-red scales with a bone-coloured belly, bold gold ritual markings over the chest and both arms, a thick red tail",
+  "mark": "tattoo: bold gold ritual markings over the chest and both arms",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a long waistcloth",
+  "clothes": "a broad collar of bone-white dragon bones lying over the shoulders, the marked chest and abs fully bare, a deep red ritual waistcloth hanging to the shins from a wide brass belt, plain brass cuffs at the wrists and ankles, bare clawed feet",
+  "palette": [
+   [
+    "ritual red",
+    "#97161c"
+   ],
+   [
+    "dragon bone",
+    "#e9e0c5"
+   ],
+   [
+    "ritual brass",
+    "#b88a2e"
+   ]
+  ],
+  "kit": "red-and-gold pact flames of the first dragon burning around his bare claws",
+  "variant": "first-dragon pact flames",
+  "work": "alchemy: renders resin and fat into lamp oil and salves in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-2",
+  "name": "Dragonkin mountain-dragon sage",
+  "archetypeFamily": "ancient sage",
+  "twist": "An ancient-hearted dragonkin who speaks with sleeping mountain dragons and passes on only their kinder advice.",
+  "personality": "wise, kind, patient, unhurried",
+  "expression": "a slow, knowing, kindly smile",
+  "face": "an anthro dragon's face with matt granite-grey scales edged in soft moss green, a paler grey muzzle and throat, a broad blunt snout, wide cheeks, huge weather-worn horns curving back and down beside the head, a long thick grey mane growing from his crown between the horns and falling over the shoulders, kindly deep green eyes",
+  "body": "bear",
+  "bodyText": "big heavy bear build, broad sloping shoulders, thick arms, a deep scaled chest and a wide solid belly, matt granite-grey scales with mossy green edges and a pale grey belly, a heavy blunt-ridged tail",
+  "mark": "",
+  "heightCm": 198,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "heavy robe with a mantle",
+  "clothes": "a thick stone-grey wool robe falling loose to the ankles with wide sleeves, a heavy moss-green mantle over both shoulders, closed at the collarbone by one large burnt-orange dragon-scale clasp, a plain grey cloth belt, simple hide sandals",
+  "palette": [
+   [
+    "robe stone",
+    "#8a8780"
+   ],
+   [
+    "mantle moss",
+    "#56703c"
+   ],
+   [
+    "scale clasp",
+    "#c26a3a"
+   ]
+  ],
+  "kit": "a fist-sized stone dragon head glowing soft green, through which a sleeping mountain dragon speaks",
+  "variant": "sleeping dragon's voice",
+  "work": "lore: writes down the old dragon histories as a scribe in the library"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-3",
+  "name": "Dragonkin fire-dragon squire",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A hopeful, sturdy dragonkin squire who shares his heart with a small, stubborn fire dragon spirit.",
+  "personality": "hopeful, hard-working, loyal, honest",
+  "expression": "a bright, determined grin",
+  "face": "a young adult anthro dragon's face with glossy copper scales and a cream muzzle and throat, a short broad snout, a strong square jaw, a row of small blunt spines along each cheek, short sturdy horns pointing back, no head hair: smooth copper scales over his crown, large hopeful blue eyes",
+  "body": "musclegut",
+  "bodyText": "stocky musclegut build, big muscles with a big round belly, thick arms and thighs, glossy copper scales with a cream chest and belly, a short thick tail",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "belly plate with a single scale pauldron",
+  "clothes": "a shiny new copper breastplate rounded over the belly, fitted berry-violet quilted sleeves and matching quilted breeches, one oversized spring-green dragon-scale pauldron on the left shoulder, brown leather side straps, copper knee guards and sturdy brown boots",
+  "palette": [
+   [
+    "new copper",
+    "#d4814e"
+   ],
+   [
+    "quilt berry-violet",
+    "#8a2f7a"
+   ],
+   [
+    "scale spring-green",
+    "#a8d86a"
+   ]
+  ],
+  "kit": "a cat-sized fire dragon spirit of orange flame with a stubborn scowl, at his side",
+  "variant": "small fire dragon spirit",
+  "work": "smithing: works the bellows and hammers out armour plates at the forge"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-4",
+  "name": "Dragonkin dragon-skull medium",
+  "archetypeFamily": "masked mystery",
+  "twist": "A masked dragonkin who wears a dead dragon's face and lends its voice to the silent.",
+  "personality": "mysterious, quiet, solemn, compassionate",
+  "expression": "an unreadable calm, the mouth closed and still below the mask",
+  "face": "an anthro dragon's face half hidden by a smooth bone-grey dragon-skull mask over the brow, eyes and upper snout, matt bone-white scales on the slim jaw and cheeks, a dark violet throat, long backswept horns that merge with the mask's bone, no head hair: smooth white scales behind the mask, violet eyes glowing like ghost light through the sockets",
+  "body": "hunk",
+  "bodyText": "tall athletic hunk build, wide shoulders, firm chest, defined abs and a narrow waist, matt bone-white scales with a dark violet belly, a long slim tail",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced scaled hide with cloth wraps",
+  "clothes": "a close-fitting bone-grey scaled hide jerkin with a high collar, laced in black down both sides, matching skintight hide trousers, dark violet cloth wraps wound around the waist, forearms and calves, black fingerless gloves, soft black boots, a bone-grey dragon-skull half-mask",
+  "palette": [
+   [
+    "hide bone-grey",
+    "#b5b1a5"
+   ],
+   [
+    "wrap violet",
+    "#4b2a78"
+   ],
+   [
+    "marrow black",
+    "#18151b"
+   ]
+  ],
+  "kit": "a dead dragon's echoing roar, seen as rippling rings of violet ghost light, called up through the skull mask",
+  "variant": "dead dragon's roar",
+  "work": "tailoring: cuts and stitches hides and mends burial shrouds in the tailor's workshop"
+ }
+]

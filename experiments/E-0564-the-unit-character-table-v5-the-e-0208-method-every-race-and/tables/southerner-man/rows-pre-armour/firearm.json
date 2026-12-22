@@ -1,0 +1,162 @@
+[
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-1",
+  "name": "Island blunderbuss smuggler",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A grumbling Island smuggler with a brass blunderbuss who trusts nobody and leaves nobody behind.",
+  "personality": "suspicious, sharp-tongued, stubborn, quietly loyal",
+  "expression": "a sour squint and a lopsided half-frown",
+  "face": "a Polynesian islander face, sun-tanned skin, brown hair thinning back into a short scruffy ponytail, a scruffy brown beard, squinting brown eyes under heavy brows, a broad soft nose, weathered cheeks, a brass hoop in one pierced ear",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick tanned arms and a broad sun-browned chest",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open waistcoat over bare chest and belly",
+  "clothes": "salt-stained faded-teal waistcoat hanging open over a bare chest and round belly, loose dark rum-brown canvas trousers rolled at the calf, a wide brass-buckled leather belt, rope sandals",
+  "palette": [
+   [
+    "faded teal",
+    "#3f8580"
+   ],
+   [
+    "brass",
+    "#c79a35"
+   ],
+   [
+    "dark rum",
+    "#4a2a1e"
+   ]
+  ],
+  "kit": "a short brass bell-mouthed blunderbuss with a folding spring bayonet",
+  "variant": "bayonet blunderbuss",
+  "work": "Roguery: Salon courtier, trading dry barbs and gossip with the guests",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-2",
+  "name": "Desert camel-corps musket marksman",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Desert marksman who waits beneath the sun with his long inlaid musket, perfectly still.",
+  "personality": "silent, patient, steady, disciplined",
+  "expression": "calm narrowed eyes, mouth set and unmoving",
+  "face": "a Bedouin desert face, warm brown skin, short black hair under a wrapped olive headcloth, a full black beard, narrowed black eyes set deep, a high-bridged nose, lean high cheekbones",
+  "body": "bara",
+  "bodyText": "massive sculpted bara build, broad shoulders, heavy chest and sculpted abs under warm brown skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted cavalry, camel corps",
+  "clothes": "fitted sun-faded rose camel-corps tunic with a stand collar and turquoise braid, two olive cartridge bandoliers crossed over the chest, a broad olive waist sash, wide trousers tucked into tall soft boots, a wrapped olive headcloth",
+  "palette": [
+   [
+    "sun-faded rose",
+    "#c98f8a"
+   ],
+   [
+    "cartridge olive",
+    "#6b6b2a"
+   ],
+   [
+    "inlay turquoise",
+    "#3fc0b8"
+   ]
+  ],
+  "kit": "a long-barrelled desert jezail musket with a curved stock inlaid with turquoise and bone",
+  "variant": "inlaid jezail musket",
+  "work": "Mining: cutting stone blocks at the quarry face",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-3",
+  "name": "Indian rocket-lance inventor",
+  "archetypeFamily": "genius scientist",
+  "twist": "A brilliant Indian rocket maker who fights with a bamboo fire lance and loves every bright launch.",
+  "personality": "brilliant, excitable, curious, talkative, absent-minded",
+  "expression": "wide bright eyes and an eager open grin",
+  "face": "an Indian face, fair skin, untidy collar-length black hair falling in his eyes, excited light brown eyes, thick expressive brows, a straight fine nose, a quick wide smile",
+  "body": "hunk",
+  "bodyText": "tall toned hunk build, firm chest and strong forearms, fair skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "inventor's workshop coat",
+  "clothes": "roomy knee-length inventor-green coat with silver leaf-shaped buttons and leaf embroidery at the hem, cuffs rolled back over parchment-grey shirt sleeves, a rocket-red waist sash, loose parchment-grey trousers, soft boots",
+  "palette": [
+   [
+    "inventor green",
+    "#5aa06a"
+   ],
+   [
+    "rocket red",
+    "#e4452f"
+   ],
+   [
+    "parchment grey",
+    "#d9d4c4"
+   ]
+  ],
+  "kit": "a hand-held bamboo-and-iron rocket fire lance with a row of spare paper-wrapped rockets at his belt",
+  "variant": "bamboo rocket lance",
+  "work": "Alchemy: brewing lamp oils and salves in the alchemist's shop",
+  "heritage": "indian",
+  "skin": "fair",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-4",
+  "name": "Tribal musket scout",
+  "archetypeFamily": "earnest rookie",
+  "twist": "An earnest Tribal scout, new to gunpowder, who reloads his musket slowly and perfectly every time.",
+  "personality": "earnest, careful, serious, hardworking, humble",
+  "expression": "a focused, serious little frown",
+  "face": "a Tribal face, tanned skin, shoulder-length straight black hair, a light black beard, serious brown eyes, broad high cheekbones, a wide flat nose, full lips",
+  "body": "bear",
+  "bodyText": "big heavy-set bear build, broad tanned chest and shoulders, thick arms and a round belly",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug woven shirt and hide leggings",
+  "clothes": "snug hand-woven blue shirt patterned with berry-red zigzags, stretched over a broad chest and round belly, a beaded belt carrying a cream powder horn, fitted tan hide leggings, bare feet",
+  "palette": [
+   [
+    "woven blue",
+    "#3b63a8"
+   ],
+   [
+    "powder horn",
+    "#e5d3ae"
+   ],
+   [
+    "berry",
+    "#a12a5e"
+   ]
+  ],
+  "kit": "a plain long hunting musket with a carved wooden stock and a ramrod",
+  "variant": "long hunting musket",
+  "work": "Nature: hoeing and weeding the vegetable plots on the farm",
+  "heritage": "tribal",
+  "skin": "tanned",
+  "dress": "southern"
+ }
+]

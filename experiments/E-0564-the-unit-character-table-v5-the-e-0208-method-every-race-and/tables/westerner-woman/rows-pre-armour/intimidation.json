@@ -1,0 +1,314 @@
+[
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-1",
+  "name": "European prison governess",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A severe European prison governess who corrects posture, manners and lies in the same cold tone.",
+  "personality": "strict, exact, composed, fair, unbending",
+  "expression": "a cool, level stare with one brow slightly raised",
+  "face": "a European face with pale skin, a long straight nose, sharp cheekbones and thin, neatly arched brows; dark brown hair in a tight high bun; ice-grey eyes behind slim steel-rimmed spectacles; a firm, finely shaped mouth",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, straight shoulders, smooth pale skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted governess jacket and pencil skirt",
+  "clothes": "a high-necked governess-black wool jacket cut close to the waist with a single row of black buttons, starched white collar edge and deep white cuffs, a long black pencil skirt to the ankle, a narrow moss-green belt and moss-green neck ribbon, polished black heeled ankle boots; only the face and hands show",
+  "palette": [
+   [
+    "governess black",
+    "#22232a"
+   ],
+   [
+    "starch white",
+    "#f5f3ee"
+   ],
+   [
+    "moss",
+    "#5f6b3f"
+   ]
+  ],
+  "kit": "a thin dark wooden cane and a moss-green cell register with a blank cover",
+  "variant": "thin governess cane",
+  "work": "Intimidation: drills new captives in order and manners for the thrall master",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-2",
+  "name": "Roman pit trainer",
+  "archetypeFamily": "gruff grump",
+  "twist": "A growling Roman pit trainer who complains about everyone and never lets a beginner get hurt.",
+  "personality": "gruff, blunt, stubborn, protective",
+  "expression": "a deep scowl with a grudging warmth in the eyes",
+  "face": "a Roman face with ruddy fair skin, a strong aquiline nose, full cheeks, a square chin and heavy dark brows; dark umber hair in short thick curls; scowling brown eyes; a wide, full mouth pulled down at one corner",
+  "body": "thick",
+  "bodyText": "heavy-set and soft over real strength, a round belly, broad hips and thighs, thick powerful arms, ruddy fair skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "armored",
+  "clothingSubtype": "rough iron plate over clothes",
+  "clothes": "a rounded belly plate of rough hammered iron strapped over a sleeveless mud-red padded tunic, iron shoulder guards with short blunt spikes, a heavy mud-red hide skirt to the knee with iron studs, a plaited straw-coloured rope belt, straw-coloured linen forearm wraps and thick hide boots; the strong upper arms are bare",
+  "palette": [
+   [
+    "rough iron",
+    "#62605d"
+   ],
+   [
+    "mud red",
+    "#8a4233"
+   ],
+   [
+    "straw",
+    "#d5b870"
+   ]
+  ],
+  "kit": "a thick wooden training club with a straw-coloured cord grip",
+  "variant": "wooden training club",
+  "work": "Intimidation: trains beginners as a trainer in the Training Pit",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-3",
+  "name": "European night jailer",
+  "archetypeFamily": "dandere",
+  "twist": "A shy European night jailer who hardly speaks and whose silence frightens prisoners terribly.",
+  "personality": "shy, quiet, watchful, gentle",
+  "expression": "a silent sidelong look with a faint blush",
+  "face": "a European face with pale skin, a soft oval shape, a small straight nose, a defined chin and full, closed lips; long straight black hair falling forward like a curtain over one cheek; large violet-grey eyes with long dark lashes and faint shadows beneath",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, soft pale skin",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "hooded jailer's dress-coat",
+  "clothes": "a long night-teal wool dress-coat falling loose to the ankle with a deep soft hood, horn buttons down the front and a candle-yellow lining at the hood and hem, a wide grey-brown leather lantern belt with iron hooks, thick grey-brown wool mittens and plain soft-soled boots; only the face and a little of the throat show",
+  "palette": [
+   [
+    "night teal",
+    "#1c4148"
+   ],
+   [
+    "candle",
+    "#f0d48a"
+   ],
+   [
+    "grey brown",
+    "#7d7067"
+   ]
+  ],
+  "kit": "a square iron lantern with a warm candle and a ring of heavy cell keys",
+  "variant": "lantern and keys",
+  "work": "Intimidation: keeps the night watch over the captives' cells for the thrall master",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-4",
+  "name": "Roman beast-pit keeper",
+  "archetypeFamily": "airhead",
+  "twist": "A smiling, absent-minded Roman beast-pit keeper who never notices how frightening her wolves look.",
+  "personality": "cheerful, dreamy, fearless, affectionate",
+  "expression": "a soft, dreamy open smile",
+  "face": "a Roman face with golden fair skin, a gently curved high-bridged nose, rounded cheekbones, a strong jawline and full smiling lips; honey-brown hair in a wild loose mane past the shoulders; dreamy amber eyes under relaxed thick brows",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, a smooth waist, golden fair skin warm from the sun",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "open fur coat over a hide band and low trousers",
+  "clothes": "a huge snow-white fur coat to the calf with a deep shaggy collar and wide sleeves, worn fully open over a firm chestnut hide band edged with rows of turquoise beads, a bare midriff, low-slung chestnut hide trousers fringed down the outer seams and tied with a braided turquoise cord, a bone bead necklace and soft flat hide boots",
+  "palette": [
+   [
+    "snow fur",
+    "#f1ece2"
+   ],
+   [
+    "bead teal",
+    "#6fc0b8"
+   ],
+   [
+    "chestnut hide",
+    "#8a4a2a"
+   ]
+  ],
+  "kit": "a waist-high wooden feeding pole with an iron meat hook and a heavy wolf chain with a broad leather collar",
+  "variant": "feeding pole, wolf chain",
+  "work": "Intimidation: keeps the Training Pit's wolves and steadies trainees who must face them",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-5",
+  "name": "European veteran captive guard",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A hollow-eyed European veteran who guards captives fairly because she was once one herself.",
+  "personality": "weary, fair, quiet, steadfast",
+  "expression": "a tired, steady gaze with closed lips",
+  "face": "a European face with tired fair skin, hollow cheeks under high cheekbones, a slim nose with a slight bend and fine lines at the eyes; ash-brown hair in a loose low tail with strands fallen at the temples; deep-set, shadowed grey eyes; a quiet, well-shaped mouth",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, firm soldier's shoulders, fair skin",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "military",
+  "clothingSubtype": "worn infantry line coat",
+  "clothes": "a faded olive infantry line coat belted at the waist, its turned-back cuffs and elbows patched in old-rose cloth, worn pewter buttons open at the throat over a soft old-rose neckcloth, a long storm-blue wool skirt split for walking over dark breeches, scuffed brown marching boots; the throat and hands show",
+  "palette": [
+   [
+    "faded olive",
+    "#7d7d4a"
+   ],
+   [
+    "old rose",
+    "#b98080"
+   ],
+   [
+    "storm blue",
+    "#3c5068"
+   ]
+  ],
+  "kit": "a shoulder-high guard's halberd with a plain, well-used blade",
+  "variant": "short guard's halberd",
+  "work": "Intimidation: guards the thrall master's captives and keeps order among them",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-6",
+  "name": "European velvet interrogator",
+  "archetypeFamily": "femme fatale",
+  "twist": "A beautiful, unhurried European interrogator whose gentle voice makes hard women confess everything.",
+  "personality": "patient, seductive, perceptive, calm, ruthless",
+  "expression": "a slow, knowing half-smile under lowered lashes",
+  "face": "a European face with porcelain skin, a heart-shaped outline, a fine straight nose and smooth high cheekbones; a small beauty spot beside full garnet-red lips; ash-brown hair in one heavy loose braid over the shoulder; calm grey, heavy-lidded eyes",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a narrow waist, wide hips, soft strong thighs, flawless porcelain skin",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "narrow one-shouldered velvet gown",
+  "clothes": "a deep green velvet gown fitted close from chest to ankle, embroidered with a climbing vine of pale pink roses from hem to shoulder, one long tight sleeve ending in a leaf point, the other shoulder and arm bare, a slim garnet satin girdle with a silver leaf clasp, garnet velvet slippers",
+  "palette": [
+   [
+    "velvet green",
+    "#2a6b3f"
+   ],
+   [
+    "rose petal",
+    "#eeb4c0"
+   ],
+   [
+    "garnet",
+    "#7d1230"
+   ]
+  ],
+  "kit": "a silver goblet and a small garnet glass bottle of truth draught",
+  "variant": "goblet, truth draught",
+  "work": "Intimidation: questions new captives for the thrall master",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-7",
+  "name": "European thrall-market duchess",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A disdainful European duchess who runs the thrall market and punishes bad manners first.",
+  "personality": "haughty, imperious, elegant, sharp-tongued",
+  "expression": "a disdainful look down her nose with a faint smirk",
+  "face": "a European face with very pale skin, a narrow upturned nose, a pointed chin and high, haughty thin brows; long black ringlets falling past the collarbones under a small tilted violet hat with black lace; cold lavender eyes with dark lashes; dark plum lips",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, elegant collarbones, very pale skin",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "Gothic court gown, front-parted skirt",
+  "clothes": "a royal-violet satin Gothic court gown with a boned bodice edged in black lace, a wide neckline baring the collarbones and shoulders, long violet sleeves with black lace falls, a full bustle skirt parted in front over a short opaque black lace-trimmed underskirt, black stockings, pale gold buttons and chain trim, heeled black boots",
+  "palette": [
+   [
+    "royal violet",
+    "#5b2d8c"
+   ],
+   [
+    "black lace",
+    "#1b181f"
+   ],
+   [
+    "pale gold",
+    "#e8d199"
+   ]
+  ],
+  "kit": "a folded black leather riding crop with a pale gold handle",
+  "variant": "folded riding crop",
+  "work": "Intimidation: runs the thrall market and its captives as thrall master",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-8",
+  "name": "Roman tragedy actress",
+  "archetypeFamily": "idol / diva",
+  "twist": "A magnificent Roman tragedy actress, retired from the stage, who trains captives in bearing and voice.",
+  "personality": "grand, confident, demanding, generous, passionate",
+  "expression": "a proud, radiant smile with lifted chin",
+  "face": "a Roman face with golden fair skin, a noble high-bridged nose, strong cheekbones, a broad clear brow and a long graceful neck; thick black curls swept up and pinned high with a gold comb, a few loose at the temples; expressive hazel eyes lined in dark kohl; generous plum-red lips; large gold disc earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, graceful bare arm and shoulder, golden fair skin",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-front stage mantle over a low-cut bodice",
+  "clothes": "a floor-length bright blue stage mantle with one wide sweeping sleeve and the other arm bare, worn fully open over a fitted apricot-gold brocade bodice with a low square neckline, high-waisted red-plum trousers close to the leg, a plum sash knotted at the side, a gold shoulder brooch and gilded sandals",
+  "palette": [
+   [
+    "victor blue",
+    "#3aa6e0"
+   ],
+   [
+    "apricot gold",
+    "#f7b45c"
+   ],
+   [
+    "red plum",
+    "#8e2450"
+   ]
+  ],
+  "kit": "a waist-high gilded speaking staff topped with a small tragic mask",
+  "variant": "gilded speaking staff",
+  "work": "Intimidation: trains captives in bearing and a commanding voice for the thrall master",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ }
+]

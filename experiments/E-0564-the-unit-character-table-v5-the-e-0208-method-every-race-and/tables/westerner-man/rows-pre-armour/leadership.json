@@ -1,0 +1,202 @@
+[
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-1",
+  "name": "European drill colonel",
+  "archetypeFamily": "daddy",
+  "twist": "A fatherly European drill colonel who knows every recruit and makes sure each one eats.",
+  "personality": "fatherly, hearty, dependable, protective",
+  "expression": "a warm, proud smile with crinkled eyes",
+  "face": "a European face, fair skin with rosy cheeks, a broad straight nose, a strong wide jaw, warm blue eyes with laugh lines, short chestnut hair greying at the sides, full chestnut-grey whiskers joined to a thick moustache",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick arms and heavy shoulders, fair rosy skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "infantry colonel's coat",
+  "clothes": "a broad brick-rose double-breasted colonel's coat with dark teal cuffs and lapels, buttoned snugly over his round belly, a wide powder-blue sash around the waist, fringed epaulettes, dark teal breeches and tall black boots",
+  "palette": [
+   [
+    "brick rose",
+    "#b5675a"
+   ],
+   [
+    "powder blue",
+    "#8fb0c4"
+   ],
+   [
+    "dark teal",
+    "#17484c"
+   ]
+  ],
+  "kit": "a polished wooden drill cane with a brass knob and a thick leather-bound roster book with a plain cover",
+  "variant": "drill cane",
+  "work": "Leadership: drill trainer, training the recruits in the drill yard",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-2",
+  "name": "Roman recruiting sergeant",
+  "archetypeFamily": "genki",
+  "twist": "A bright, tireless Roman recruiter who beats his drum through every market and welcomes everyone.",
+  "personality": "bright, loud, tireless, welcoming, warm",
+  "expression": "big open grin with lively eyes",
+  "face": "a Roman face with fair, pink-flushed skin, a bold aquiline nose, round full cheeks with deep dimples, thick black brows and a firm clean-shaven jaw; black curly hair cropped close to the head; lively hazel eyes",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, fair skin, thick strong arms, a broad heavy chest and sturdy thighs",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "infantry, fitted recruiting coat",
+  "clothes": "short-tailed poppy-red recruiting sergeant's coat with cream lapels and cuffs, buttoned snugly over his round belly, bunches of violet ribbon cockades pinned at the chest and shoulders, a low cream cocked cap with a violet ribbon rosette, cream breeches with a thin violet stripe down the outer seam, cream stockings and black buckled shoes",
+  "palette": [
+   [
+    "poppy",
+    "#e5492e"
+   ],
+   [
+    "ribbon violet",
+    "#6a3fa0"
+   ],
+   [
+    "cream",
+    "#f4ead3"
+   ]
+  ],
+  "kit": "a round poppy-red recruiting drum with cream cords and two wooden drumsticks, and a bundle of loose violet ribbons for new volunteers",
+  "variant": "recruiting drum",
+  "work": "Leadership: recruits volunteers for the company and signs them on",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-3",
+  "name": "European weary recruiter",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A tired European recruiter who warns every volunteer honestly and signs them up with a sigh.",
+  "personality": "weary, honest, dry, quietly kind",
+  "expression": "a tired half-lidded look with a faint wry smile",
+  "face": "a European face, fair skin with soft shadows under the eyes, a long straight nose, sharp cheekbones, a clean-shaven jaw, heavy-lidded hazel eyes, long dark brown hair half tied up with loose strands around the face",
+  "body": "hunk",
+  "bodyText": "a tall, well-cut muscular build with a firm chest and defined abs, fair skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, kimono coat",
+  "clothes": "a loose lichen grey-green kimono coat with wide sleeves and a dull orange lining, hanging open over his bare chest and abs, a narrow dull orange sash low on the waist, loose dark brown trousers gathered at the ankle and straw sandals",
+  "palette": [
+   [
+    "lichen",
+    "#8fa08a"
+   ],
+   [
+    "dark brown",
+    "#3c2d28"
+   ],
+   [
+    "dull orange",
+    "#c97d45"
+   ]
+  ],
+  "kit": "a rolled blank enlistment scroll tied with orange cord and a long-handled ink brush",
+  "variant": "enlistment scroll",
+  "work": "Leadership: recruiter, meeting volunteers and signing them up",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-4",
+  "name": "European drill trainer",
+  "archetypeFamily": "nice guy",
+  "twist": "A friendly, sporty European drill trainer who cheers every recruit on and runs beside them.",
+  "personality": "friendly, sporty, encouraging, patient, energetic",
+  "expression": "warm, cheering smile",
+  "face": "a European face with fair freckled skin, a square jaw with light chestnut stubble, high cheekbones and a slightly bumped nose bridge; short tousled chestnut hair; warm blue eyes under straight brows",
+  "body": "hunk",
+  "bodyText": "a tall athletic build with broad shoulders, a trim waist and strong legs, fair freckled skin over thick forearms",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted jerkin, shirt straining over the arms",
+  "clothes": "sleeveless forest-green leather jerkin fitted close to his chest and waist, fastened with brass buttons and piped in sunflower yellow, a white linen shirt beneath with its sleeves pulled tight over the upper arms and rolled to the elbow, collar open at the throat, a sunflower cloth band around one wrist, fitted dark brown buckskin breeches, white stockings and low brown running shoes",
+  "palette": [
+   [
+    "forest green",
+    "#2f6a3a"
+   ],
+   [
+    "sunflower",
+    "#f2c23a"
+   ],
+   [
+    "shirt white",
+    "#f7f5ee"
+   ]
+  ],
+  "kit": "a shoulder-height ash practice staff with a sunflower-wrapped grip, and a curved brass drill horn on a green cord",
+  "variant": "practice staff",
+  "work": "Leadership: drills and trains new recruits as the company's drill trainer",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-5",
+  "name": "European novice steward",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A newly promoted European steward who checks his lists twice and thanks everybody for their patience.",
+  "personality": "earnest, polite, careful, eager",
+  "expression": "a bright, slightly nervous smile",
+  "face": "a European face, an adult man in his mid-twenties, fair skin with freckles over the nose and cheeks, a straight nose, a clean-shaven firm jaw, wide green eyes, short copper-auburn hair with a cowlick at the crown",
+  "body": "hunk",
+  "bodyText": "an athletic, muscular build with a firm chest, a trim waist and strong thighs, fair freckled skin",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced suede doublet and hose",
+  "clothes": "a close-cut apricot suede doublet laced up the front and fitted to his chest and waist, teal leaf-shaped clasps at the collar and shoulders, a slim teal belt, close pale primrose hose and soft teal ankle boots with leaf-cut cuffs",
+  "palette": [
+   [
+    "apricot suede",
+    "#efa873"
+   ],
+   [
+    "leaf teal",
+    "#2e7d74"
+   ],
+   [
+    "pale primrose",
+    "#f8efb0"
+   ]
+  ],
+  "kit": "a wooden duty board with blank hanging tokens and a tied bundle of goose quills",
+  "variant": "duty board",
+  "work": "Leadership: steward, sharing out the camp's daily duties",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "elven"
+ }
+]

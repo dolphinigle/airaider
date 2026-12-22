@@ -1,0 +1,541 @@
+[
+ {
+  "id": "thrall-negotiation-5",
+  "name": "Dragonkin caravan-broker thrall",
+  "twist": "A cool, hard-bargaining dragonkin caravan broker who sizes up every deal and wastes no coin.",
+  "job": "Negotiation (top skill of a thrall)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "mail hauberk over gambeson",
+   "clothes": "a rusted iron mail hauberk to mid-thigh, torn open at one shoulder and ragged at the hem, worn over a faded mustard quilted gambeson that shows at the collar, sleeves and torn rings, a cracked worn-brown hide belt at the waist, loose faded mustard trousers and scuffed brown hide boots",
+   "palette": [
+    [
+     "rusted mail",
+     "#7d7670"
+    ],
+    [
+     "faded mustard",
+     "#a8904c"
+    ],
+    [
+     "worn hide",
+     "#5e4836"
+    ]
+   ],
+   "lowerGarment": "",
+   "restraint": "One rough dark iron fetter is clamped round his right ankle above the boot, with no chain."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "mail hauberk over gambeson",
+   "clothes": "a rusted iron mail hauberk to mid-thigh, torn open at one shoulder and ragged at the hem, worn over a faded mustard quilted gambeson that shows at the collar, sleeves and torn rings, a cracked worn-brown hide belt at the waist, loose faded mustard trousers and scuffed brown hide boots",
+   "palette": [
+    [
+     "rusted mail",
+     "#7d7670"
+    ],
+    [
+     "faded mustard",
+     "#a8904c"
+    ],
+    [
+     "worn hide",
+     "#5e4836"
+    ]
+   ],
+   "lowerGarment": "",
+   "restraint": "One rough dark iron fetter is clamped round his right ankle above the boot, with no chain."
+  }
+ },
+ {
+  "id": "thrall-survival-2",
+  "name": "Dragonkin jungle-scout thrall",
+  "twist": "A grim dragonkin jungle scout who survived a lost expedition and still walks ahead of the others.",
+  "job": "Survival (top skill of a thrall)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "brigandine",
+   "clothes": "a battered, mildewed bark-green cloth brigandine fitted to the chest with rows of rusted rivets, one long mud-brown sleeve left and the other torn off at the shoulder to bare a striped muscular arm, frayed mud-brown trousers wrapped with cloth strips from knee to ankle",
+   "palette": [
+    [
+     "mildew green",
+     "#596648"
+    ],
+    [
+     "rust",
+     "#8c5437"
+    ],
+    [
+     "jungle mud",
+     "#584838"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A rough dark iron cuff on each wrist with a short rigid iron bar joining the two cuffs, a riveted iron band collar with its front smooth and plain all the way round, and rope burns across both flexed forearms."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "brigandine",
+   "clothes": "a battered, mildewed bark-green cloth brigandine fitted to the chest with rows of rusted rivets, one long mud-brown sleeve left and the other torn off at the shoulder to bare a striped muscular arm, frayed mud-brown trousers wrapped with cloth strips from knee to ankle",
+   "palette": [
+    [
+     "mildew green",
+     "#596648"
+    ],
+    [
+     "rust",
+     "#8c5437"
+    ],
+    [
+     "jungle mud",
+     "#584838"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A rough dark iron cuff on each wrist with a short rigid iron bar joining the two cuffs, a riveted iron band collar with its front smooth and plain all the way round, and rope burns across both flexed forearms."
+  }
+ },
+ {
+  "id": "thrall-ranged-4",
+  "name": "Dragonkin royal-bodyguard thrall",
+  "twist": "A loyal dragonkin royal bodyguard who throws steel chakrams only at his master's word.",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "sleeveless scale vest",
+   "clothes": "a sleeveless vest of dulled brass scales fitted over his huge chest, with missing scales at the ribs showing the jade belly, bare arms, a faded blue-green sash knotted at the back with its ends hanging behind, padded cream trousers with darned knees, worn flat boots",
+   "palette": [
+    [
+     "dulled brass",
+     "#a4864a"
+    ],
+    [
+     "blue green",
+     "#4b7a78"
+    ],
+    [
+     "padded cream",
+     "#cfc3a2"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A thin rawhide cord collar lies close round his neck, its front smooth and plain all the way round."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "sleeveless scale vest",
+   "clothes": "a sleeveless vest of dulled brass scales fitted over his huge chest, with missing scales at the ribs showing the jade belly, bare arms, a faded blue-green sash knotted at the back with its ends hanging behind, padded cream trousers with darned knees, worn flat boots",
+   "palette": [
+    [
+     "dulled brass",
+     "#a4864a"
+    ],
+    [
+     "blue green",
+     "#4b7a78"
+    ],
+    [
+     "padded cream",
+     "#cfc3a2"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A thin rawhide cord collar lies close round his neck, its front smooth and plain all the way round."
+  }
+ },
+ {
+  "id": "thrall-spirit-3",
+  "name": "Dragonkin relic-hunter thrall",
+  "twist": "A cunning dragonkin relic hunter who talks sweetly to ghosts and borrows their tricks in battle.",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "scavenged half-plate",
+   "clothes": "dented, scavenged bronze plates strapped over a torn dusk-purple sleeveless jerkin, one large ridged shoulder guard and one small round one, a single bronze thigh plate, bare upper arms, over fitted dust-grey trousers patched at the knees and worn wrapped boots",
+   "palette": [
+    [
+     "scavenged bronze",
+     "#8a6e42"
+    ],
+    [
+     "dusk purple",
+     "#574a62"
+    ],
+    [
+     "tomb dust",
+     "#b7aa90"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "Rough dark iron manacles close round both wrists, joined by a forearm's length of chain, and a rough hide collar tied with cord sits round his neck, its front smooth and plain all the way round."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "scavenged half-plate",
+   "clothes": "dented, scavenged bronze plates strapped over a torn dusk-purple sleeveless jerkin, one large ridged shoulder guard and one small round one, a single bronze thigh plate, bare upper arms, over fitted dust-grey trousers patched at the knees and worn wrapped boots",
+   "palette": [
+    [
+     "scavenged bronze",
+     "#8a6e42"
+    ],
+    [
+     "dusk purple",
+     "#574a62"
+    ],
+    [
+     "tomb dust",
+     "#b7aa90"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "Rough dark iron manacles close round both wrists, joined by a forearm's length of chain, and a rough hide collar tied with cord sits round his neck, its front smooth and plain all the way round."
+  }
+ },
+ {
+  "id": "thrall-animal-handling-3",
+  "name": "Dragonkin war-camel driver thrall",
+  "twist": "A cold dragonkin war-camel driver who breaks beasts for whoever owns him and asks no questions.",
+  "job": "Animal Handling (top skill of a thrall)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "sleeveless hide lamellar",
+   "clothes": "a sleeveless lamellar vest of sun-cracked tan hide plates with broken lacing and a few plates gone at the ribs, fitted to the waist over bare scaled arms, a dusty red split underskirt to the knee, sand boots wrapped in tan cloth strips with dented iron toe caps",
+   "palette": [
+    [
+     "sun-cracked tan",
+     "#a5835b"
+    ],
+    [
+     "dusty red",
+     "#8e4c3e"
+    ],
+    [
+     "iron",
+     "#5b5a59"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A thick, rough iron collar sits round his neck, and from it one dark chain runs down over the front of his chest to the iron cuff on his left wrist and a second chain to the iron cuff on his right wrist."
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "sleeveless hide lamellar",
+   "clothes": "a sleeveless lamellar vest of sun-cracked tan hide plates with broken lacing and a few plates gone at the ribs, fitted to the waist over bare scaled arms, a dusty red split underskirt to the knee, sand boots wrapped in tan cloth strips with dented iron toe caps",
+   "palette": [
+    [
+     "sun-cracked tan",
+     "#a5835b"
+    ],
+    [
+     "dusty red",
+     "#8e4c3e"
+    ],
+    [
+     "iron",
+     "#5b5a59"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A thick, rough iron collar sits round his neck, and from it one dark chain runs down over the front of his chest to the iron cuff on his left wrist and a second chain to the iron cuff on his right wrist."
+  }
+ },
+ {
+  "id": "thrall-doctor-1",
+  "name": "Dragonkin stretcher-bearer thrall",
+  "twist": "A sullen dragonkin army stretcher-bearer who never wanted to nurse anyone and still saves every patient he can.",
+  "job": "Doctor (top skill of a thrall)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "boiled-hide cuirass over a torn shirt",
+   "clothes": "a cracked, scuffed boiled-hide cuirass in dark brown buckled at the sides over a torn off-white linen sleeveless shirt, its ragged hem hanging below the cuirass, a faded dull-tin cloth sash worn across the chest from the right shoulder, plain and unmarked, fitted worn brown wool breeches patched at one knee, battered brown hide boots, bare scaled arms",
+   "palette": [
+    [
+     "boiled hide",
+     "#7b5b3f"
+    ],
+    [
+     "torn linen",
+     "#c6ba9c"
+    ],
+    [
+     "dull tin",
+     "#8f918e"
+    ]
+   ],
+   "lowerGarment": "",
+   "restraint": "Rough dark iron manacles round both thick scaled wrists, joined by a short sagging chain, with a knotted rawhide cord collar snug round his neck."
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "boiled-hide cuirass over a torn shirt",
+   "clothes": "a cracked, scuffed boiled-hide cuirass in dark brown buckled at the sides over a torn off-white linen sleeveless shirt, its ragged hem hanging below the cuirass, a faded dull-tin cloth sash worn across the chest from the right shoulder, plain and unmarked, fitted worn brown wool breeches patched at one knee, battered brown hide boots, bare scaled arms",
+   "palette": [
+    [
+     "boiled hide",
+     "#7b5b3f"
+    ],
+    [
+     "torn linen",
+     "#c6ba9c"
+    ],
+    [
+     "dull tin",
+     "#8f918e"
+    ]
+   ],
+   "lowerGarment": "",
+   "restraint": "Rough dark iron manacles round both thick scaled wrists, joined by a short sagging chain, with a knotted rawhide cord collar snug round his neck."
+  }
+ },
+ {
+  "id": "thrall-intimidation-5",
+  "name": "Dragonkin bridge-guard thrall",
+  "twist": "An immovable dragonkin bridge guard who stands at the cell doors and outlasts every threat.",
+  "job": "Intimidation (top skill of a thrall)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "half-plate",
+   "clothes": "pitted grey half-plate with a dented breastplate and one remaining shoulder plate, the other shoulder showing the quilted brown arming coat underneath, its stuffing loose at the seams, sturdy brown trousers with dull-yellow patches, scuffed iron-capped boots",
+   "palette": [
+    [
+     "pitted grey",
+     "#777a7b"
+    ],
+    [
+     "quilted brown",
+     "#6f5440"
+    ],
+    [
+     "dull yellow",
+     "#b39a58"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "He wears only a rough rope belt knotted round his waist over the armour, with one small, plain, blank wooden tag at the hip."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, fallen bridge knight's hooped plate",
+   "clothes": "battered dull-yellow painted full plate, chipped to pitted grey iron along every edge, its chest and belly covered by wide overlapping iron hoops buckled shut at the side over his broad chest and waist, one big rounded shoulder plate, the other gone to show a quilted brown arming sleeve with loose stuffing, dented arm plates and heavy gauntlets, thick thigh plates, one shin plate missing over sturdy brown trousers, iron-plated boots",
+   "palette": [
+    [
+     "dull yellow",
+     "#b39a58"
+    ],
+    [
+     "pitted grey",
+     "#777a7b"
+    ],
+    [
+     "quilted brown",
+     "#6f5440"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "He wears only a rough rope belt knotted round his waist over the armour, with one small, plain, blank wooden tag at the hip."
+  }
+ },
+ {
+  "id": "thrall-magic-2",
+  "name": "Dragonkin ice-prince thrall",
+  "twist": "A haughty dragonkin ice prince who freezes the arena floor and grants the crowd no glance.",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skimpy",
+   "clothingSubtype": "bare-chested with a skirt",
+   "clothes": "a tattered frost-blue silk hip drape with a deep-navy waistband and a frayed knee-length hem, a cracked tarnished-silver ornamental collarpiece lying over the shoulders, one torn sheer frost-blue gauze sleeve, his chest and abs bare",
+   "palette": [
+    [
+     "frost blue",
+     "#8fb0c4"
+    ],
+    [
+     "cracked silver",
+     "#a9adb0"
+    ],
+    [
+     "deep navy",
+     "#343f5c"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A rough iron collar sits high on his neck above the silver collarpiece, and an iron cuff on each wrist is held by a short chain close up to the collar, so his forearms stay raised and flexed before his bare chest."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, fallen ice prince's crystal-edged plate",
+   "clothes": "cracked deep-navy enamelled full plate, its breastplate and belly plates moulded to his chest and abs and buckled shut at the sides, every plate edged in tarnished silver cut in sharp ice-crystal points, one tall jagged silver shoulder plate, the other shoulder and arm stripped of their plates and bare, no gauntlets, dented thigh and shin plates over torn frost-blue silk hose, pointed plated boots",
+   "palette": [
+    [
+     "deep navy",
+     "#343f5c"
+    ],
+    [
+     "cracked silver",
+     "#a9adb0"
+    ],
+    [
+     "frost blue",
+     "#8fb0c4"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A rough iron collar sits high on his neck above the edge of the breastplate, and an iron cuff on each bare wrist is held by a short chain close up to the collar, so his forearms stay raised and flexed before his armoured chest."
+  }
+ },
+ {
+  "id": "thrall-nature-4",
+  "name": "Dragonkin mountain-prince thrall",
+  "twist": "A curt, proud dragonkin mountain prince who tends the vineyard terraces and still expects deep bows.",
+  "job": "Nature (top skill of a thrall)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "non-revealing, plain",
+   "clothingSubtype": "long riding mantle over a high-necked tunic",
+   "clothes": "a long faded-jade wool riding mantle with a frayed hem and worn silver-thread border, clasped at one shoulder and falling to the calves, over a dirty-ivory high-necked long-sleeved tunic with darned cuffs, loose mud-stained ivory trousers tucked into scuffed grey riding boots",
+   "palette": [
+    [
+     "faded jade",
+     "#7fa08c"
+    ],
+    [
+     "dirty ivory",
+     "#cfc5aa"
+    ],
+    [
+     "tarnished silver",
+     "#8d9091"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A plain hinged collar of rough dark iron round his neck over the high tunic collar, its front smooth and plain all the way round."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "mail, prince's jade-ringed hauberk with a silver shoulder collar",
+   "clothes": "a prince's hauberk of faded jade-enamelled mail rings, close over his chest, abs and narrow waist and flaring to a scalloped hem at the knee, with sleeves to the elbow and a ragged tear at the ribs, a wide collar of overlapping tarnished-silver plates buckled across the shoulders with two plates gone, over a dirty-ivory high-necked long-sleeved tunic with darned cuffs, loose mud-stained ivory trousers tucked into scuffed grey riding boots",
+   "palette": [
+    [
+     "faded jade",
+     "#7fa08c"
+    ],
+    [
+     "dirty ivory",
+     "#cfc5aa"
+    ],
+    [
+     "tarnished silver",
+     "#8d9091"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A plain hinged collar of rough dark iron round his neck over the high tunic collar, its front smooth and plain all the way round."
+  }
+ },
+ {
+  "id": "thrall-ranged-1",
+  "name": "Dragonkin siege-gunner thrall",
+  "twist": "A sour dragonkin siege gunner who mocks the arena lords and shields the fighters beside him.",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "non-revealing, body-hugging",
+   "clothingSubtype": "quilted jerkin straining over the belly",
+   "clothes": "a powder-stained brown quilted jerkin straining at its burnt-orange buckled straps over his chest and round belly, scuffed grey shirt sleeves rolled above thick forearms, heavy patched brown trousers, battered ankle boots",
+   "palette": [
+    [
+     "powder brown",
+     "#6a5444"
+    ],
+    [
+     "grey",
+     "#8d8a84"
+    ],
+    [
+     "burnt orange",
+     "#b06a38"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A broad riveted iron collar sits tight on his thick neck, its front smooth and plain, and a rough dark chain runs from each side of it to a heavy iron cuff on each wrist, pulling taut across his broad chest."
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "padded gambeson, sleeveless gunner's, with one hide shoulder guard",
+   "clothes": "a very thick sleeveless burnt-orange padded gambeson quilted in rows of large fish-scale arcs, rounded over his chest and big belly and ending at the upper thigh, buckled shut down the front with four powder-brown hide straps, scorched black along one side with grey stuffing showing through the holes, a cracked powder-brown boiled-hide guard on the left shoulder, thick scaled arms bare, heavy patched brown trousers, battered ankle boots",
+   "palette": [
+    [
+     "burnt orange",
+     "#b06a38"
+    ],
+    [
+     "powder brown",
+     "#6a5444"
+    ],
+    [
+     "grey",
+     "#8d8a84"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A broad riveted iron collar sits tight on his thick neck, its front smooth and plain, and a rough dark chain runs from each side of it to a heavy iron cuff on each wrist, pulling taut across his broad chest."
+  }
+ },
+ {
+  "id": "thrall-melee-3",
+  "name": "Dragonkin arena-star thrall",
+  "twist": "A glamorous dragonkin arena star who spins his twin-bladed staff and bows to every seat.",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "revealing",
+   "clothingSubtype": "open chest, one-sleeved arena jacket",
+   "clothes": "a waist-length faded rose arena jacket with worn gold embroidery and a single long sleeve, the other arm bare, hanging open over a bare chest and abs, a wide scuffed gilded belt with nothing hanging from it, tight ivory breeches with frayed seams, worn rose ankle boots",
+   "palette": [
+    [
+     "faded rose",
+     "#bd6f78"
+    ],
+    [
+     "worn gold",
+     "#c2a052"
+    ],
+    [
+     "ivory",
+     "#d9cfb4"
+    ]
+   ],
+   "lowerGarment": "tight ivory breeches",
+   "restraint": "A hinged iron collar with worn gilding is locked round his neck, its front smooth and plain all the way round."
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "boiled-leather armour jacket, waist-length and double-breasted, harlequin diamonds with puffed elbow sleeves",
+   "clothes": "a battered showman's armour jacket of thick boiled hide, pieced from large harlequin diamonds in scuffed ivory and faded rose, close over his full chest, cut abs and narrow waist and ending at the waist, folded across the front and fastened shut to the collarbones with two rows of worn-gold buttons, broad turned-back ivory lapels, stiff puffed hide sleeves ending at the elbow with one split along its seam, a few diamonds cracked and restitched with rose cord, his scaled forearms bare, a narrow worn-gold cloth waistband with nothing hanging from it, fitted faded-rose trousers with a frayed worn-gold stripe down each outer side, tall scuffed ivory boots with folded tops",
+   "palette": [
+    [
+     "ivory",
+     "#d9cfb4"
+    ],
+    [
+     "faded rose",
+     "#bd6f78"
+    ],
+    [
+     "worn gold",
+     "#c2a052"
+    ]
+   ],
+   "lowerGarment": "fitted faded-rose trousers with a frayed worn-gold stripe down each outer side",
+   "restraint": "A pair of rough dark iron cuffs is locked on his bare forearms, one broad flat cuff round each wrist, with no chain between them."
+  }
+ }
+]

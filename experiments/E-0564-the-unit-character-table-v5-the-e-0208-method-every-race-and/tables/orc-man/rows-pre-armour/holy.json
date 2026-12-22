@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-1",
+  "name": "Orc outcast priest",
+  "archetypeFamily": "bad boy",
+  "twist": "A rebellious orc priest thrown out of three temples whose healing light never fails.",
+  "personality": "rebellious, cocky, blunt, secretly caring",
+  "expression": "a lazy, insolent smirk with one brow raised",
+  "face": "moss-green skin, a lean adult face with sharp cheekbones and a strong straight nose, medium tusks with a thin gold ring on the right one, black hair in an undercut slicked back from the brow, insolent gold eyes under angled black brows, clean-shaven, small gold hoops in both pointed ears",
+  "body": "bara",
+  "bodyText": "massive sculpted build, moss-green skin, heavy chest, hard-cut abs and obliques, wide back, thick arms",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutouts",
+  "clothes": "a sleeveless white priest's tunic closed at the front up to a high stiff collar, its sides and back torn out so the bare flanks and back show, loose gold cords slung around the waist, fitted black wool trousers, scuffed black boots",
+  "palette": [
+   [
+    "torn white",
+    "#fafaf5"
+   ],
+   [
+    "temple black",
+    "#202024"
+   ],
+   [
+    "halo orange",
+    "#ffae42"
+   ]
+  ],
+  "kit": "a crooked halo of warm orange-gold healing light, with no weapon",
+  "variant": "crooked healing halo",
+  "work": "Roguery: a courtier of the Salon who charms guests with bold talk and frank compliments"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-2",
+  "name": "Orc sun-flail crusader",
+  "archetypeFamily": "zealot",
+  "twist": "A fervent orc crusader whose shining flail drives back darkness and whose faith never bends.",
+  "personality": "fervent, fearless, unbending, intense",
+  "expression": "a burning, unwavering stare with a set jaw",
+  "face": "jade-green skin, a handsome square face with a strong clean-shaven jaw, a broad straight nose and a deep cleft chin, short thick tusks capped in gold, short-cropped blond hair showing at the brow of an open-faced helm, thick blond brows, burning blue eyes",
+  "body": "hunk",
+  "bodyText": "tall muscular build, jade-green skin, broad shoulders, firm chest, flat hard stomach, powerful thighs",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "full plate, crusader",
+  "clothes": "fitted ivory full plate etched with fine sun rays, rounded pauldrons and a narrow waist, a jade-green sash tied around the middle, a magenta tabard cloth hanging behind from the belt to the calves, an open-faced ivory helm with a low sunburst brow that leaves the whole face bare",
+  "palette": [
+   [
+    "etched ivory",
+    "#f3e9c9"
+   ],
+   [
+    "crusade magenta",
+    "#c2267f"
+   ],
+   [
+    "jade sash",
+    "#2a9d7c"
+   ]
+  ],
+  "kit": "a one-handed war flail with an ivory haft, a short steel chain and a spiked head of blazing white-gold light",
+  "variant": "blazing light flail",
+  "work": "Intimidation: a trainer in the Training Pit who drills fighters to stand firm against fear"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-3",
+  "name": "Orc golden-handed village healer",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A tender orc village healer whose golden hands close wounds and comfort crying soldiers.",
+  "personality": "tender, sincere, patient, easily moved",
+  "expression": "a soft, caring smile with slightly wet eyes",
+  "face": "light sage-green skin with a warm flush over the cheeks, an open adult face with a wide soft nose, full lips and a broad jaw, small smooth tusks, brown hair in soft shoulder-length waves tucked behind the pointed ears, large wet blue eyes with long lashes, gentle thick brows",
+  "body": "bara",
+  "bodyText": "huge powerful build, light sage-green skin, full broad chest, sculpted abs, rounded shoulders, thick forearms and big gentle hands",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a long waistcloth",
+  "clothes": "bare chest and arms with one thick braided white cord looped over the left shoulder and under the right arm, a long pale-yellow linen waistcloth wrapped low on the hips and falling in folds to the ankles, a narrow healing-rose border along its hem, plain white cloth wristbands, simple sandals",
+  "palette": [
+   [
+    "pale sunlight",
+    "#fff0a8"
+   ],
+   [
+    "cord white",
+    "#fdfdfb"
+   ],
+   [
+    "healing rose",
+    "#e88fa5"
+   ]
+  ],
+  "kit": "soft golden healing light glowing in both bare hands, with no weapon",
+  "variant": "golden healing hands",
+  "work": "Doctor: a healer in the infirmary who treats wounds and sits with the sick"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-4",
+  "name": "Orc masked pilgrim saint",
+  "archetypeFamily": "masked mystery",
+  "twist": "A veiled old orc saint who walks between battlefields, heals quietly and leaves no name.",
+  "personality": "silent, merciful, humble, mysterious",
+  "expression": "a calm, faint smile below the mask",
+  "face": "grey-green skin, a smooth gold half-mask covering the brow, eyes and nose, soft gold light glowing through its narrow eye slits, a handsome weathered mouth and a long firm jaw left bare, fine age lines beside the lips, long slim ivory tusks, clean-shaven, long straight white hair falling from beneath a grey hood",
+  "body": "mature",
+  "bodyText": "tall, strong older build, weathered grey-green skin, broad straight shoulders, solid chest, long veined hands",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "hooded robe",
+  "clothes": "a heavy pilgrim-grey wool mantle with a deep hood, draped over the shoulders and falling to the ankles, open down the front over a layered white under-robe with long wide sleeves and a high crossed neckline, a plain grey cloth belt, worn soft leather boots, a smooth gold half-mask",
+  "palette": [
+   [
+    "pilgrim grey",
+    "#8b8f96"
+   ],
+   [
+    "mask gold",
+    "#e4c05a"
+   ],
+   [
+    "under-robe white",
+    "#f6f5f1"
+   ]
+  ],
+  "kit": "a small gold hand lantern holding a silent ring of soft white-gold holy light in place of a flame",
+  "variant": "silent halo lantern",
+  "work": "Alchemy: a salve maker in the alchemy workshop who prepares healing ointments and clean soap"
+ }
+]

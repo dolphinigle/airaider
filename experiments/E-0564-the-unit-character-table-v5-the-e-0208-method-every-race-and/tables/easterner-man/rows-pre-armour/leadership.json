@@ -1,0 +1,202 @@
+[
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-1",
+  "name": "Japanese muster officer",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A severe Japanese muster officer who plans every watch and march and accepts no late report.",
+  "personality": "severe, exact, disciplined, fair",
+  "expression": "a cool, level stare with a firm mouth",
+  "face": "a Japanese face with fair skin, a long straight nose, high flat cheekbones and a sharp clean jaw; narrow single-lidded cold steel-grey eyes under straight black brows; black hair combed flat back from the forehead",
+  "body": "hunk",
+  "bodyText": "tall upright build with square shoulders, a firm chest, flat hard stomach and strong riding thighs; fair skin",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "cavalry officer, short shoulder cape",
+  "clothes": "a short prussian-blue cape fastened over both shoulders, a fitted prussian-blue field tunic with a high collar and brick-rose piping, belted tight over a sulphur-yellow waist sash, close brick-rose riding breeches and tall black boots; fully covered, the broad shoulders and narrow waist showing in the cut",
+  "palette": [
+   [
+    "prussian blue",
+    "#15426e"
+   ],
+   [
+    "sulphur",
+    "#e8dc4e"
+   ],
+   [
+    "brick rose",
+    "#b35a5a"
+   ]
+  ],
+  "kit": "a pair of hinged wooden duty boards marked with plain tally strokes and a brass hand bell",
+  "variant": "duty boards and bell",
+  "work": "Leadership: drill trainer, sets the watches and musters the company in the drill yard",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-2",
+  "name": "Korean house steward",
+  "archetypeFamily": "daddy",
+  "twist": "A fatherly Korean steward who settles every quarrel over supper and worries about thin coats.",
+  "personality": "fatherly, warm, patient, dependable",
+  "expression": "a warm, crinkled smile with a slightly worried brow",
+  "face": "a Korean face with light tan skin, a broad forehead, wide cheekbones, a straight rounded nose and laugh lines; warm brown single-lidded eyes under thick dark brows; short salt-and-pepper hair brushed up from the forehead and a neat full beard, greyest at the chin",
+  "body": "mature",
+  "bodyText": "solid, well-kept older build with a thick chest, sturdy waist, heavy forearms and broad hands; light tan skin",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted quilted vest over a snug jacket",
+  "clothes": "a knee-length sleeveless mulberry vest with fine quilted lines, fitted close over the thick chest and waist, over a snug barley-coloured crossover jacket tied with a ribbon at the breast, sleeves pushed up the forearms, spruce-green trousers tied at the ankles and soft padded shoes; covered, the solid build showing under the quilting",
+  "palette": [
+   [
+    "quilted mulberry",
+    "#a8446e"
+   ],
+   [
+    "barley",
+    "#dcc07a"
+   ],
+   [
+    "spruce",
+    "#1f5d50"
+   ]
+  ],
+  "kit": "a large iron ring of steward's keys and a wooden ration board hung with plain counting pegs",
+  "variant": "keys and ration board",
+  "work": "Leadership: steward, shares out rooms, rations and winter clothing in the company's house",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-3",
+  "name": "Chinese training marshal",
+  "archetypeFamily": "gentle giant",
+  "twist": "A towering, patient Chinese marshal who never shouts and waits until every recruit understands.",
+  "personality": "patient, calm, kind, steadfast",
+  "expression": "a calm, encouraging look with a small closed-mouth smile",
+  "face": "a Chinese face with light tan skin, a broad square jaw, full cheeks, a strong wide nose and full lips; calm brown eyes with heavy lids under thick level brows; black hair bound in a high warrior's knot with a bronze cuff, and a short dense black beard",
+  "body": "bara",
+  "bodyText": "towering, massively muscled build with a huge chest, sculpted abs, boulder shoulders and very thick arms; light tan skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "sleeveless lamellar",
+  "clothes": "a sleeveless porcelain-blue lamellar cuirass rounded over the great chest and laced with pearl-white cord, a wide bronze-plated belt, a padded pearl-white skirt guard edged in blue, bronze forearm guards, loose white trousers tucked into blue cloth boots; the bare upper arms and shoulders show",
+  "palette": [
+   [
+    "porcelain blue",
+    "#3d6fb5"
+   ],
+   [
+    "pearl white",
+    "#ebe9e2"
+   ],
+   [
+    "warm bronze",
+    "#a8713a"
+   ]
+  ],
+  "kit": "two small plain signal flags, one blue and one white, and a smooth wooden training staff no taller than his shoulder",
+  "variant": "signal flags and staff",
+  "work": "Leadership: drill trainer, teaches recruits formations and flag signals in the drill yard",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-4",
+  "name": "Japanese lord's heir",
+  "archetypeFamily": "aloof prince",
+  "twist": "A reserved Japanese lord's heir who manages the great house with a glance and perfect manners.",
+  "personality": "reserved, refined, observant, proud",
+  "expression": "a cool, half-lidded glance with composed lips",
+  "face": "a Japanese face with fair skin, a slim oval shape, a fine high-bridged nose, a narrow chin and elegant cheekbones; long pale blue eyes with dark lashes under thin silver brows; long straight silver hair gathered loosely over one shoulder",
+  "body": "lean",
+  "bodyText": "long-limbed lean build with a defined chest, a tight narrow waist and slim toned arms; fair skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, sleeveless long coat",
+  "clothes": "a sleeveless ankle-length frost-white coat embroidered with forest-silver vines along the edges, its tall collar open in a deep line to the waist over a bare chest, held by a narrow dusk-rose sash with a silver leaf clasp, slim forest-silver trousers and soft white boots; the bare arms, collarbones and centre of the chest show",
+  "palette": [
+   [
+    "frost white",
+    "#e8edf0"
+   ],
+   [
+    "dusk rose",
+    "#b26f82"
+   ],
+   [
+    "forest silver",
+    "#7c9484"
+   ]
+  ],
+  "kit": "a carved jade household seal on a rose silk cord and a slim ledger with a plain cloth cover",
+  "variant": "household seal and ledger",
+  "work": "Leadership: steward, directs the staff and approves the spending of the great house",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-5",
+  "name": "Chinese company recruiter",
+  "archetypeFamily": "earnest rookie",
+  "twist": "An earnest Chinese recruiter, new to the post, who greets every volunteer with a deep bow.",
+  "personality": "earnest, polite, eager, hopeful",
+  "expression": "a bright, open smile with eager eyes",
+  "face": "a young adult Chinese face with fair skin, a firm rounded jaw, a short straight nose, light freckles over the cheeks and a wide smile; bright black double-lidded eyes under expressive dark brows; short brown-black hair with a stubborn cowlick at the crown",
+  "body": "hunk",
+  "bodyText": "compact athletic build with a firm full chest, trim waist, strong arms and sturdy legs; fair skin",
+  "mark": "",
+  "heightCm": 172,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted recruiter's jacket",
+  "clothes": "a trim hip-length coral jacket with a short stand collar and a diagonal row of knotted mint buttons, cut close over the chest and arms, wide turned-back mint cuffs, a narrow indigo cloth belt, fitted indigo trousers and black cloth shoes with white soles; covered, the firm chest and trim waist showing in the fit",
+  "palette": [
+   [
+    "recruiter coral",
+    "#f26a5a"
+   ],
+   [
+    "fresh mint",
+    "#a6ead0"
+   ],
+   [
+    "indigo",
+    "#2f3590"
+   ]
+  ],
+  "kit": "a small red-lacquered recruiting drum with two sticks and a bundle of blank wooden name tags on mint cords",
+  "variant": "recruiting drum and tags",
+  "work": "Leadership: recruiter, welcomes and signs up volunteers at the recruiting hall",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ }
+]

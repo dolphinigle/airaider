@@ -1,0 +1,249 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-1",
+  "name": "Nordic palace roast-cook thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A quiet Nordic palace roast cook who serves every dish in perfect order and perfect silence.",
+  "personality": "quiet, composed, obedient, dignified",
+  "expression": "calm and attentive, lips closed, eyes level",
+  "face": "a Nordic face with fair skin, a long straight nose, high broad cheekbones and a strong clean-shaven jaw; neat side-parted platinum hair combed flat; cool grey eyes under straight pale brows",
+  "body": "hunk",
+  "bodyText": "tall, well-proportioned muscular build, broad fair-skinned chest, flat firm stomach, strong pale forearms",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "palace kitchen livery",
+  "clothes": "a worn straight-cut faded-slate kitchen livery coat buttoned to the collarbone, its off-white cuffs darned and turned back, a limp dull-burgundy neckcloth knotted low on the chest, loose faded-slate trousers thin at the knees, scuffed plain shoes",
+  "palette": [
+   [
+    "faded slate",
+    "#69727a"
+   ],
+   [
+    "off-white",
+    "#d9d4c6"
+   ],
+   [
+    "dull burgundy",
+    "#6e3b42"
+   ]
+  ],
+  "kit": "a long two-pronged carving fork and a covered pewter platter",
+  "variant": "carving fork",
+  "work": "Cooking: roasts and carves the meat in the kitchen and serves it in the mess hall",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "western",
+  "bodyHair": "none",
+  "disposition": "Perfectly trained",
+  "before": "A roast cook in a royal palace",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "He wears a thin rough-hide collar close round his bare neck above the neckcloth, its front smooth and plain all the way round.",
+  "jobPiece": "a covered pewter platter",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-2",
+  "name": "Slavic innkeeper thrall",
+  "archetypeFamily": "daddy",
+  "twist": "A fatherly Slavic innkeeper who folds dumplings all day and makes sure nobody goes hungry.",
+  "personality": "fatherly, patient, generous, hardy",
+  "expression": "a warm, tired smile under his moustache",
+  "face": "a Slavic face with ruddy skin, wide cheekbones, a broad sturdy nose and laugh lines; short iron-grey hair, a thick iron-grey moustache and stubble on a heavy jaw; warm blue eyes under bushy brows",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick ruddy arms, heavy shoulders, grey-dusted dark hair thick over the chest and belly",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a square bib cut from an old flour-grey flour sack with one dull-plum patch, tied with cord behind the neck and back and ending above the waistband, his hairy arms, sides, back and the edges of his chest and belly bare, snug chestnut-brown wool trousers held by a plain rope belt with nothing hanging from it, a dull-plum cloth band round one forearm, worn felt shoes",
+  "palette": [
+   [
+    "chestnut brown",
+    "#74513a"
+   ],
+   [
+    "flour grey",
+    "#b9b3a6"
+   ],
+   [
+    "dull plum",
+    "#6a4c5c"
+   ]
+  ],
+  "kit": "a wooden tray of folded dumplings",
+  "variant": "dumpling tray",
+  "work": "Cooking: folds and boils dumplings in the kitchen for the mess hall",
+  "heritage": "slavic",
+  "skin": "ruddy fair",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "disposition": "Enduring",
+  "before": "An innkeeper who ran a busy roadside inn",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "He wears a rough dark iron cuff on each thick wrist, the two cuffs separate with no chain between them.",
+  "jobPiece": "a wooden tray of dumplings",
+  "keepsake": "a plain iron inn key on a cord round his neck",
+  "lowerGarment": "snug chestnut-brown wool trousers"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-3",
+  "name": "Nordic pancake-cook thrall",
+  "archetypeFamily": "genki",
+  "twist": "A bubbly Nordic pancake cook who flips stacks high and cheers up the whole mess hall.",
+  "personality": "bubbly, energetic, friendly, optimistic",
+  "expression": "a wide, bright open grin",
+  "face": "a Nordic face with fair skin, freckles thick over the nose and cheeks, broad cheekbones, a slightly upturned nose and a square clean-shaven adult jaw; strawberry-blond hair in a bouncy short ponytail with loose strands at the brow; sparkling aqua eyes",
+  "body": "bara",
+  "bodyText": "massive sculpted muscle, huge chest and shoulders, defined abs, freckled fair skin with a light dusting of red-gold hair on the chest",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a patched dull-butter linen wrap shirt pulled snug across the chest and tied tight at one side, its short sleeves straining over the arms, a berry-stained cloth sash wound flat round the waist, close cocoa-brown knee breeches with frayed hems, bare calves and simple rope-soled shoes",
+  "palette": [
+   [
+    "dull butter",
+    "#d1b97a"
+   ],
+   [
+    "cocoa brown",
+    "#664a3a"
+   ],
+   [
+    "berry stain",
+    "#8a4a5f"
+   ]
+  ],
+  "kit": "a long-handled iron frying pan with a stack of pancakes in it",
+  "variant": "frying pan",
+  "work": "Cooking: fries pancakes in the kitchen and serves breakfast in the mess hall",
+  "heritage": "nordic",
+  "skin": "fair, freckled",
+  "dress": "northern",
+  "bodyHair": "light",
+  "disposition": "Cheerful survivor",
+  "before": "A pancake seller at harbour markets",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a long-handled iron frying pan",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-4",
+  "name": "Slavic butcher thrall",
+  "archetypeFamily": "berserker",
+  "twist": "A frightening Slavic butcher who works in silence until his temper breaks loose.",
+  "personality": "silent, menacing, hot-tempered, strong-willed",
+  "expression": "a cold, lowered glare, jaw set hard",
+  "face": "a Slavic face with ruddy skin, heavy dark brows, deep-set pale grey eyes, a strong hooked nose and wide hard cheekbones; short black hair cropped rough; a huge thick black beard",
+  "body": "bear",
+  "bodyText": "huge, heavy, powerful build with a thick solid belly, massive arms and thighs, ruddy skin under dense black hair on the chest, belly and legs",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a close-fitted stained-tan hide breechclout on a rough cord belt fastened at the hip with a bone toggle, nothing hanging from the belt, his hairy chest, belly and thighs bare, frayed dried-brick cloth wraps round both calves, bare feet",
+  "palette": [
+   [
+    "stained tan",
+    "#9c7a58"
+   ],
+   [
+    "dried brick",
+    "#7a3d33"
+   ],
+   [
+    "bone",
+    "#d3c6ab"
+   ]
+  ],
+  "kit": "a broad, heavy butcher's cleaver with a worn wooden grip",
+  "variant": "butcher's cleaver",
+  "work": "Cooking: butchers and portions the meat for the kitchen",
+  "heritage": "slavic",
+  "skin": "ruddy fair",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "disposition": "Menacing",
+  "before": "A butcher feared all over his market town",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "He wears a rough dark iron collar with short blunt spikes, iron manacles on both thick wrists joined by a short chain, and a heavy iron chain locked round his bare waist above the belt, running from the small of his back to a ring on his butcher's block.",
+  "jobPiece": "a butcher's cleaver",
+  "keepsake": "",
+  "lowerGarment": "a close-fitted stained-tan hide breechclout"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-5",
+  "name": "Nordic court-confectioner thrall",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "An exacting Nordic court confectioner who weighs every spoon of sugar and accepts nothing uneven.",
+  "personality": "exacting, diligent, proud, precise",
+  "expression": "a focused, critical look, one brow slightly raised",
+  "face": "a Nordic face with pale skin, sharp high cheekbones, a narrow high-bridged nose, thin lips and a fine clean-shaven jaw; a sleek chin-length ice-blond bob tucked behind one ear; sharp blue eyes under slim pale brows",
+  "body": "lean",
+  "bodyText": "lean, toned build with a narrow waist, pale skin, light clear muscle on the chest and arms, long legs",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted confectioner's jacket",
+  "clothes": "a narrow faded powder-blue confectioner's jacket cut close to the chest and waist, its double row of mismatched buttons carefully mended, a sugar-white stand collar left open at the throat and worn sugar-white cuffs, slim pale-grey trousers patched at one knee, scuffed low shoes",
+  "palette": [
+   [
+    "faded powder blue",
+    "#9fb3c0"
+   ],
+   [
+    "sugar white",
+    "#e2ddd0"
+   ],
+   [
+    "pale grey",
+    "#8f9092"
+   ]
+  ],
+  "kit": "a wire whisk and a small copper mixing bowl",
+  "variant": "whisk and bowl",
+  "work": "Cooking: makes sweets, creams and cakes in the kitchen",
+  "heritage": "nordic",
+  "skin": "pale fair",
+  "dress": "western",
+  "bodyHair": "none",
+  "disposition": "Earnest worker",
+  "before": "A confectioner who made sugarwork for a royal court",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "He wears a flat rough-hide collar, its front smooth and plain all the way round, and a dark iron fetter on each ankle over the trouser hems, the two joined by a short chain.",
+  "jobPiece": "a small copper mixing bowl",
+  "keepsake": ""
+ }
+]

@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-1",
+  "name": "Dragonkin light-dome guardian",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A solemn dragonkin whose quiet light shields the dying and never once wavers.",
+  "personality": "solemn, steadfast, quiet, protective",
+  "expression": "calm and grave, mouth closed, steady gaze",
+  "face": "a strong dragon face with matt white-gold scales, a cream lower jaw and throat, a broad blunt snout, a heavy straight brow, two thick ivory horns curving up and inward like an open halo, no head hair: smooth scales over his crown, serene gold eyes",
+  "body": "bara",
+  "bodyText": "massive bara build, huge shoulders, thick arms, broad cream-scaled chest and sculpted abs, matt white-gold scales all over, a heavy tail",
+  "mark": "",
+  "heightCm": 195,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "full plate, mantled",
+  "clothes": "smooth pale bronze full plate with a broad rounded breastplate moulded to his chest, a sun-carved gorget, a long white wool mantle falling from both shoulders to the calves, dusk-violet padding showing at the elbows and knees, a dusk-violet belt, bare-headed",
+  "palette": [
+   [
+    "pale bronze",
+    "#c9a876"
+   ],
+   [
+    "mantle white",
+    "#fbfaf5"
+   ],
+   [
+    "dusk violet",
+    "#54507f"
+   ]
+  ],
+  "kit": "a steady, see-through dome of golden light raised from his glowing bronze gauntlets",
+  "variant": "golden light dome",
+  "work": "smithing: hammers out breastplates and shields in the armoury"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-2",
+  "name": "Dragonkin warm-light healer",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A tender, round dragonkin who heals with warm light and holds the hands of frightened soldiers.",
+  "personality": "tender, trusting, patient, a little shy",
+  "expression": "a soft, open smile with a faint blush",
+  "face": "a gentle adult dragon face with pale peach scales, a white muzzle and throat, a short rounded snout, full cheeks with a rosy tint, small soft ear frills, two tiny rounded horns glowing warm gold, no head hair: smooth scales over his crown, large tender sky-blue eyes",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick soft-edged arms, a full white-scaled chest and belly, pale peach scales over the back and limbs, a plump tail",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open robe, bare chest and belly",
+  "clothes": "a soft lemon-white healer's robe with wide elbow sleeves hanging fully open over his bare scaled chest and round belly, a braided bright-blue cord tied low beneath the belly, loose blush-pink linen trousers gathered at the ankles, bare clawed feet",
+  "palette": [
+   [
+    "lemon white",
+    "#fcf4c4"
+   ],
+   [
+    "cord blue",
+    "#4d93d9"
+   ],
+   [
+    "blush",
+    "#f4b8b0"
+   ]
+  ],
+  "kit": "a warm, round healing glow between his open palms, a small cloth pouch of clean linen at the cord",
+  "variant": "warm palm glow",
+  "work": "doctor: washes, feeds and comforts the patients in the infirmary"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-3",
+  "name": "Dragonkin penitent paladin",
+  "archetypeFamily": "penitent",
+  "twist": "A remorseful dragonkin paladin who shields the weak with warm radiant light and never forgives himself.",
+  "personality": "remorseful, gentle, steadfast, protective, humble",
+  "expression": "a grave, soft gaze with lowered brows and a sorrowful half-frown",
+  "face": "matt dusky charcoal scales with a pale gold lower jaw and throat, a broad squared snout, a heavy smooth brow, two thick horns ground down to short blunt stubs above the temples, a fine row of gold-edged scales along the cheekbones, warm downcast gold eyes; no head hair: smooth charcoal scales over his crown between the stubs",
+  "body": "bara",
+  "bodyText": "broad, heavy bara build, huge shoulders and thick arms, sculpted abs, matt dusky charcoal scales all over, a broad pale-gold scaled chest and belly, a long thick tail",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "laced fitted tunic",
+  "clothes": "a sleeveless undyed oat linen tunic laced tight up both sides, straining over his chest and arms and falling to mid-thigh, a plain sorrow-green rope belt knotted at the hip, close-fitting sorrow-green wool breeches tucked into soft oat leather boots, candle-gold cloth wraps bound round both forearms",
+  "palette": [
+   [
+    "undyed oat",
+    "#d8ccb0"
+   ],
+   [
+    "sorrow green",
+    "#3f5f52"
+   ],
+   [
+    "candle gold",
+    "#e8b84a"
+   ]
+  ],
+  "kit": "a broad round shield of warm candle-gold light raised from his bare left palm",
+  "variant": "radiant light shield",
+  "work": "Doctor: cleans and binds the wounded's cuts in the infirmary and sits with them through the night"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-4",
+  "name": "Dragonkin blessing-seal prelate",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A gentle-voiced, smiling dragonkin prelate whose blessings are real and whose favours are carefully counted.",
+  "personality": "gracious, shrewd, patient, persuasive",
+  "expression": "a warm, knowing smile with narrowed eyes",
+  "face": "a handsome, refined dragon face with glossy champagne scales, a soft rose lower jaw and throat, a slim tapered snout, high smooth cheekbones, a row of small neat brow scales, two slender gilded horns sweeping back in a long graceful curve, no head hair: polished scales over his crown, benevolent narrowed green eyes",
+  "body": "hunk",
+  "bodyText": "tall, well-cut hunk build, broad shoulders, firm rose-scaled chest, trim waist, glossy champagne scales, a long sleek tail",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "prelate's cope, high collar",
+  "clothes": "a long, heavy rose silk prelate's cope closed at the chest with a round olive-gold clasp, broad olive-gold bands down both front edges, a stiff high collar up to the jaw, a straight floor-length rose under-robe, smooth pale blue gloves, covered from throat to feet",
+  "palette": [
+   [
+    "prelate rose",
+    "#c25b7c"
+   ],
+   [
+    "glove blue",
+    "#a9c3dd"
+   ],
+   [
+    "olive gold",
+    "#9a8a3a"
+   ]
+  ],
+  "kit": "three floating round seals of golden light, each a plain sunburst shape, and a small olive-gold seal stamp",
+  "variant": "golden blessing seals",
+  "work": "lore: keeps the company's records and copies its charters as a scribe"
+ }
+]

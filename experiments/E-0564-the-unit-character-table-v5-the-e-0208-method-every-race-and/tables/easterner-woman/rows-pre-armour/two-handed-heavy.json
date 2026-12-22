@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-1",
+  "name": "Japanese iron-club rear guard",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A solemn Japanese warrior who guards the rear with a giant studded club and never retreats.",
+  "personality": "solemn, steadfast, protective, sparing with words",
+  "expression": "calm and grave, level gaze, lips closed",
+  "face": "a Japanese face, adult and dignified, fair skin, a long oval shape with a straight narrow nose, single-lidded calm black eyes, straight dark brows and full, unsmiling lips; black hair in a long straight tail to the waist, tied high with red cord, two smooth locks framing the cheeks",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm strong upper arms and thighs, fair smooth skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "armored",
+  "clothingSubtype": "samurai armour, bare upper arms",
+  "clothes": "a black lacquered samurai cuirass laced with crimson cord and shaped to the waist, wide square shoulder plates edged in aged gold, upper arms bare above black armoured sleeves that start at the elbow, a laced plate skirt over fitted black trousers, lacquered shin guards and black split-toed boots",
+  "palette": [
+   [
+    "lacquer black",
+    "#1a1718"
+   ],
+   [
+    "cord crimson",
+    "#b3202e"
+   ],
+   [
+    "aged gold",
+    "#a98a4a"
+   ]
+  ],
+  "kit": "a great two-handed iron club, eight-sided and thick with blunt studs, its long grip wrapped in crimson cord",
+  "variant": "studded iron club",
+  "work": "Leadership: drill trainer who teaches recruits to hold a line",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-2",
+  "name": "Korean slab-greatsword bruiser",
+  "archetypeFamily": "genki",
+  "twist": "A cheerful Korean who fights with a greatsword as big as herself and a wide smile.",
+  "personality": "cheerful, tireless, loud, generous, fearless",
+  "expression": "a wide open smile, eyes bright with laughter",
+  "face": "a Korean face, adult and lively, light tan skin with a warm flush, a broad soft face with high round cheekbones, a short rounded nose dusted with freckles, laughing brown eyes with a gentle upward tilt and a wide, full mouth; orange hair in a thick bushy high tail, with loose tufts over the forehead",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, sturdy shoulders and powerful arms, a softly toned bare waist, light tan skin all over",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "two-piece with battle kilt",
+  "clothes": "a structured leaf-green hide top with riveted iron cups and broad shoulder straps, bare midriff and arms, a heavy iron-ringed belt hung at the sides with carved tusks and bright orange tassels, a short pleated green hide battle kilt over snug dark shorts, bare thighs, iron-capped knee boots and one iron forearm guard",
+  "palette": [
+   [
+    "leaf green",
+    "#58a83a"
+   ],
+   [
+    "iron",
+    "#596068"
+   ],
+   [
+    "bright orange",
+    "#ff8b1f"
+   ]
+  ],
+  "kit": "a broad slab-like iron greatsword as long as she is tall, with a plain blunt tip and a grip bound in orange cloth",
+  "variant": "slab greatsword",
+  "work": "Cooking: mess hall cook who makes huge pots of spicy stew",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-3",
+  "name": "Chinese moon-crescent greataxe warrior",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A grandiose Chinese who swings a crescent greataxe and announces that the moon commands her.",
+  "personality": "theatrical, proud, intense, sincere, brave",
+  "expression": "a lofty, knowing half-smile, chin high, eyes blazing with conviction",
+  "face": "a Chinese face, adult and striking, pale fair skin, a slim face with high sharp cheekbones, a fine high-bridged nose, long crimson-brown phoenix eyes lined in dark plum, thin arched black brows and plum-tinted lips; white-dyed hair, long and wild to the hips, fading to black at the tips, with an uneven fringe",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light wiry muscle in the arms and shoulders, pale fair skin",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "battle gown with cutouts, ragged hem",
+  "clothes": "a sleeveless black silk battle gown with a high collar, fitted through the body, one crescent-shaped cutout below the collarbones and one at each side of the waist, moonlit-blue edging, a blood-plum sash, the skirt cut short in front over black shorts and falling behind in a long torn train lined in moonlit blue, long black fingerless gloves and black thigh-high boots",
+  "palette": [
+   [
+    "moonlit blue",
+    "#8fa8e8"
+   ],
+   [
+    "black",
+    "#121218"
+   ],
+   [
+    "blood plum",
+    "#5e1230"
+   ]
+  ],
+  "kit": "a long-hafted two-handed greataxe with one huge crescent-shaped blade of pale blue steel and a black shaft with a plum silk tassel",
+  "variant": "crescent greataxe",
+  "work": "Lore: curator who catalogues old moon charts and star relics",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-4",
+  "name": "Chinese shield-breaker war hammerer",
+  "archetypeFamily": "brat",
+  "twist": "A boastful Chinese who flattens shields with a great war hammer and expects praise for it.",
+  "personality": "boastful, smug, sharp-tongued, competitive, spirited",
+  "expression": "a smug smirk, one brow raised, waiting for applause",
+  "face": "a Chinese face, adult and sharply pretty, fair skin with wind-pinked cheeks, a heart-shaped face with a pointed chin, a small straight nose, smug brown cat-like eyes, dark brows and a curved, cranberry-tinted mouth; blonde-dyed hair in a thick crown braid, with a few short wisps at the temples",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm round shoulders, a flat hard stomach and strong thighs, fair skin",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide one-piece suit",
+  "clothes": "a frost-white soft hide one-piece suit, close-fitted, with visible stitched seams and dark pine lacing up the front and along the outer legs, long sleeves ending in thick white fur cuffs, a standing fur-trimmed collar, a wide dark pine leather belt, a short cranberry wool cape fastened at the belt and covering only the back and sides of the hips, and dark pine fur-topped boots",
+  "palette": [
+   [
+    "frost white",
+    "#f0f6fa"
+   ],
+   [
+    "cranberry",
+    "#bf1f45"
+   ],
+   [
+    "dark pine",
+    "#20463c"
+   ]
+  ],
+  "kit": "a long-handled two-handed war hammer with a big round ribbed steel head and a dark pine shaft banded in cranberry leather",
+  "variant": "round-headed war hammer",
+  "work": "Mining: ore breaker who crushes the biggest rocks for the smelter",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "northern"
+ }
+]

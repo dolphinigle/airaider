@@ -1,0 +1,208 @@
+[
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-1",
+  "name": "Nordic fish-smoking cook",
+  "archetypeFamily": "foodie",
+  "twist": "A happy Nordic cook who smokes fish all day and always offers the first taste.",
+  "personality": "happy, generous, easy-going, hearty",
+  "expression": "a wide, beaming smile with raised cheeks",
+  "face": "a Nordic face, rosy fair skin, broad high cheekbones, a short rounded nose, smile lines beside bright blue eyes, thick wheat-blond brows, short tousled wheat-blond hair, a round full wheat-blond beard",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick forearms and heavy shoulders, rosy fair skin, a light dusting of blond hair on the chest and forearms",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "cook's smock",
+  "clothes": "a roomy sea-blue linen cook's smock falling to mid-thigh over his round belly, sleeves rolled above thick bare forearms, a white kerchief tied over the hair, a smoked-salmon pink cloth belt, loose white linen trousers, brown leather ankle shoes",
+  "palette": [
+   [
+    "sea blue",
+    "#3d7ea6"
+   ],
+   [
+    "smoked salmon",
+    "#ef8f6b"
+   ],
+   [
+    "white",
+    "#f5f5ef"
+   ]
+  ],
+  "kit": "a slim fish knife and a small wooden smoking rack hung with golden smoked fish",
+  "variant": "fish-smoking rack",
+  "work": "Cooking: smokes and fillets fish for the mess hall",
+  "heritage": "nordic",
+  "skin": "rosy fair",
+  "dress": "northern",
+  "bodyHair": "light"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-2",
+  "name": "Slavic beetroot-soup cook",
+  "archetypeFamily": "gentle giant",
+  "twist": "A big, quiet Slavic who cooks huge pots of beetroot soup and fills every bowl twice.",
+  "personality": "quiet, gentle, patient, generous",
+  "expression": "a small, shy smile with soft eyes",
+  "face": "a Slavic face, fair skin, a wide square jaw, broad flat cheekbones, a strong straight nose, deep-set brown-green eyes under heavy dark brows, short dark brown hair brushed forward, a thick full dark brown beard",
+  "body": "bear",
+  "bodyText": "a huge, thick bear build with a broad heavy chest, a solid belly and massive arms, fair skin under thick dark brown chest, belly and forearm hair",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "knitted shirt straining over the chest and belly",
+  "clothes": "a tight beet-red knitted wool shirt stretched over his chest and belly and ending at the waist, sour-cream white knit bands at the collar and cuffs, sleeves pushed up over hairy forearms, fitted black wool trousers, a plain black leather belt with nothing hanging from it, black leather boots",
+  "palette": [
+   [
+    "beet red",
+    "#a11d4b"
+   ],
+   [
+    "sour cream",
+    "#f1ece2"
+   ],
+   [
+    "black",
+    "#26232a"
+   ]
+  ],
+  "kit": "a great black iron soup pot full of deep red beetroot soup and a long iron ladle",
+  "variant": "soup pot and ladle",
+  "work": "Cooking: cooks the great soup pots and serves the mess hall",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "lowerGarment": "fitted black wool trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-3",
+  "name": "Nordic noodle cook",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A dry, tired Nordic noodle cook who expects little from life and cooks wonderfully anyway.",
+  "personality": "dry, weary, unhurried, quietly skilled",
+  "expression": "a flat, half-lidded look with one corner of the mouth raised",
+  "face": "a Nordic face, fair skin, a long strong jaw, high cheekbones, a high-bridged narrow nose, half-lidded grey eyes with faint tired shadows under them, ash-blond hair half tied in a small knot with the rest loose to the nape, ash-blond stubble",
+  "body": "bara",
+  "bodyText": "a massive, sculpted build with a broad deep chest, sharply cut abs, huge shoulders and arms, fair skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, short kimono jacket",
+  "clothes": "a short indigo cotton kimono jacket with a broth-gold collar band hanging wide open over his bare chest and abs, wide sleeves tied back with a broth-gold cord, loose ash-grey trousers gathered at the calf, an indigo cloth sash at the waist, straw sandals",
+  "palette": [
+   [
+    "indigo",
+    "#2d3770"
+   ],
+   [
+    "broth gold",
+    "#d79c45"
+   ],
+   [
+    "ash grey",
+    "#b9b5ad"
+   ]
+  ],
+  "kit": "extra-long wooden noodle chopsticks and a deep bamboo-handled strainer of steaming noodles",
+  "variant": "chopsticks and noodle strainer",
+  "work": "Cooking: boils noodles and simmers broth in the kitchen",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "eastern",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-4",
+  "name": "Slavic apprentice baker",
+  "archetypeFamily": "earnest rookie",
+  "twist": "An eager Slavic apprentice who kneads bread before sunrise and wants to master every loaf.",
+  "personality": "eager, diligent, sincere, hopeful",
+  "expression": "a bright, determined smile",
+  "face": "a handsome adult Slavic face, fair skin with light freckles and a faint dusting of flour across the nose and cheeks, high wide cheekbones, a firm clean-shaven jaw, a straight nose with a slightly rounded tip, bright green eyes, short honey-ash hair with a soft fringe over the brow",
+  "body": "hunk",
+  "bodyText": "a fit, muscular build with a firm chest, a trim waist and strong kneading forearms, fair skin with freckles over the shoulders",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted baker's jacket with waistcoat",
+  "clothes": "a fitted cream baker's jacket with a short standing collar, cut close over the chest and arms, a snug crust-brown waistcoat buttoned over it, a mint-green neckerchief, pressed crust-brown trousers, polished brown leather shoes",
+  "palette": [
+   [
+    "cream",
+    "#f4e6c6"
+   ],
+   [
+    "crust brown",
+    "#a9672f"
+   ],
+   [
+    "mint",
+    "#9fd3b5"
+   ]
+  ],
+  "kit": "a wooden rolling pin and a short flat wooden bread peel holding a round golden loaf",
+  "variant": "rolling pin and peel",
+  "work": "Cooking: kneads and bakes the bread for the mess hall",
+  "heritage": "slavic",
+  "skin": "fair, freckled",
+  "dress": "western",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-5",
+  "name": "Nordic ship's cook",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A blunt Nordic ship's cook who wastes nothing and keeps hungry crews alive on little.",
+  "personality": "blunt, practical, thrifty, unsentimental, dependable",
+  "expression": "a level, hard stare with a firm mouth",
+  "face": "a Nordic face, windburnt fair skin, a lean square jaw, sharp high cheekbones, a strong hooked nose, deep lines on the brow and beside narrow ice-blue eyes, steel-grey cropped hair, a short grey beard",
+  "body": "mature",
+  "bodyText": "a seasoned, sturdy muscular build with broad shoulders, a firm waist and strong corded forearms, fair skin windburnt at the neck and hands",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long deck coat",
+  "clothes": "a loose knee-length squid-violet waxed canvas deck coat with a broad turned-up collar and horn toggles, worn open over a thick brine-green wool roll-neck, a long mustard-yellow half-apron tied at the waist, dark violet wool trousers tucked into tall black leather sea boots",
+  "palette": [
+   [
+    "squid violet",
+    "#4b4472"
+   ],
+   [
+    "brine green",
+    "#7fae9a"
+   ],
+   [
+    "mustard",
+    "#d8b020"
+   ]
+  ],
+  "kit": "a broad steel kitchen cleaver and a small iron-hooped barrel of salted meat",
+  "variant": "cleaver and salt barrel",
+  "work": "Cooking: butchers, salts and portions the kitchen's stores",
+  "heritage": "nordic",
+  "skin": "windburnt fair",
+  "dress": "northern",
+  "bodyHair": "none"
+ }
+]

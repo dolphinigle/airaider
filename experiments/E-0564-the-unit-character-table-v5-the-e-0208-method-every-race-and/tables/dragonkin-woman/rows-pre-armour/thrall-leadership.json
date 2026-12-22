@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-1",
+  "name": "Dragonkin tavern-landlady thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm, capable dragonkin, once a tavern landlady, who keeps the work rota fair and everyone fed.",
+  "personality": "warm, capable, teasing, unhurried, fair",
+  "expression": "an easy, knowing smile with laughing eyes",
+  "face": "an adult dragonkin woman's round, open face with rich brown skin, a light dusting of darker freckles across a short wide nose, plump high cheeks and a wide, generous mouth; laughing brown eyes with slit pupils under thick straight brows; thick springy black curls gathered in a loose high bun, short curls loose at the nape; wide curved horns in dark amber sweeping out from the temples; small marigold scales at the temples",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, solid rounded arms; rich brown skin, marigold scales across the tops of the shoulders, a thick amber-scaled tail",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder blouse under a laced corset",
+  "clothes": "a faded marigold wool corset laced up the front and scuffed at the edges, over a worn linen-white blouse pulled off both shoulders with a low gathered neckline and loose sleeves pushed to the elbow, a long dark plum-brown skirt to the ankle with a mended hem and a patched hip, scuffed brown ankle boots; bare shoulders and collarbones show",
+  "palette": [
+   [
+    "faded marigold",
+    "#c8994f"
+   ],
+   [
+    "worn linen white",
+    "#ddd5c4"
+   ],
+   [
+    "dark plum-brown",
+    "#5e4448"
+   ]
+  ],
+  "kit": "a wooden-framed slate duty board marked only with plain chalk tally strokes",
+  "variant": "slate duty board",
+  "work": "Leadership: steward who sets the daily work rota and the meal turns",
+  "disposition": "Unruffled",
+  "before": "A landlady who ran a busy roadside tavern",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a slate duty board with chalk tally strokes",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-2",
+  "name": "Dragonkin rebel-empress thrall",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A theatrical dragonkin, once a self-proclaimed rebel empress, who drills the work gangs as her loyal legion.",
+  "personality": "theatrical, proud, loud, commanding, tireless",
+  "expression": "a wide, grandiose grin with blazing eyes",
+  "face": "an adult dragonkin woman's bold, strong-jawed face with pale ivory skin, a proud aquiline nose, sharp cheekbones and a wide grinning mouth; fierce crimson eyes with slit pupils under dark slanted brows; a band of glossy black scales running across the brow; long violet-black hair pulled into a high, swinging tail bound with a crimson rag; tall swept-back black horns rising like a crown, no more than a hand above her head",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm shoulders; pale ivory skin, black scales along the outer arms, a thick black-scaled tail",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a torn faded crimson banner-cloth tunic split open in a plunging V over a tightly wrapped bone-white cloth chest band, a smoke-black rag sash knotted at the waist, its ragged hem falling to mid-thigh over short smoke-black cloth shorts, bare legs and bare feet",
+  "palette": [
+   [
+    "faded banner crimson",
+    "#9b4a4c"
+   ],
+   [
+    "smoke black",
+    "#423e40"
+   ],
+   [
+    "bone white",
+    "#cfc6b0"
+   ]
+  ],
+  "kit": "a short wooden drill baton capped with dull iron",
+  "variant": "drill baton",
+  "work": "Leadership: drill trainer who marches and orders the work gangs",
+  "disposition": "Dramatic",
+  "before": "A rebel leader who crowned herself empress of the hills",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A heavy wooden neck-and-wrist stock banded in rough dark iron locks her neck and both wrists in one board before her chest, and rough iron fetters joined by a short chain sit on her bare ankles.",
+  "jobPiece": "a short drill baton",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-3",
+  "name": "Dragonkin temple-steward thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A flawless dragonkin temple steward who arranges every duty before anyone thinks to ask.",
+  "personality": "flawless, quiet, attentive, orderly",
+  "expression": "a smooth, calm, attentive face with lips lightly closed",
+  "face": "a fine, long adult face with smooth umber human skin, very high cheekbones, a slender broad-tipped nose and a neat full mouth; calm silver eyes with slit pupils and pale lashes; snow-white hair drawn into a high straight tail that falls to the waist; slender, perfectly symmetrical ivory horns curving up and back; a thin line of pearl-grey scales at each temple",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, smooth umber skin, fine pearl-grey scales on the outer forearms, a sleek pearl-grey tail",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "",
+  "clothingSubtype": "fitted column robe",
+  "clothes": "a straight ankle-length column robe pieced from bleached linen sacking, cut close to the body, with a flat pleated waistband in faded saffron, long narrow sleeves, a small round neck and perfectly even grey mending along every seam, with plain cloth sandals",
+  "palette": [
+   [
+    "bleached linen",
+    "#d5cebf"
+   ],
+   [
+    "faded saffron",
+    "#bf9a57"
+   ],
+   [
+    "cool grey",
+    "#8b8e91"
+   ]
+  ],
+  "kit": "a large iron ring of storeroom keys",
+  "variant": "ring of keys",
+  "work": "Leadership: steward who runs the household's storerooms and daily duties",
+  "disposition": "Perfectly trained",
+  "before": "A steward who ran a great mountain temple",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a ring of storeroom keys",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-4",
+  "name": "Dragonkin flagship-aide thrall",
+  "archetypeFamily": "hero worshipper",
+  "twist": "A dutiful dragonkin flagship aide who obeys without question and models herself on her old admiral.",
+  "personality": "dutiful, eager, disciplined, admiring",
+  "expression": "bright, earnest eyes and a proud, ready smile",
+  "face": "a fresh, clean-cut adult face with fair sunlit human skin, a light flush on defined cheeks, a straight short nose and a firm chin; earnest orange eyes with slit pupils under straight teal brows; teal hair in a neat nape-length cut with a tidy side parting; smooth navy horns swept close along the head; a few deep blue scales below the ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a trim waist and round hips, long firm legs, fair sunlit skin, small deep blue scales on the shoulders, a smooth deep blue tail",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "military",
+  "clothingSubtype": "naval, fitted",
+  "clothes": "a faded navy naval aide's jacket, waist-length and closely buttoned, with worn cream lapels and cuffs, tarnished brass buttons and a single frayed epaulette, over a short pleated cream skirt with navy shorts beneath, bare thighs and salt-scuffed dark knee boots",
+  "palette": [
+   [
+    "faded navy",
+    "#4c5b78"
+   ],
+   [
+    "worn cream",
+    "#dcd2ba"
+   ],
+   [
+    "tarnished brass",
+    "#a0854e"
+   ]
+  ],
+  "kit": "a pair of folded signal flags in plain navy and cream",
+  "variant": "signal flags",
+  "work": "Leadership: steward's aide who carries orders to the work crews",
+  "disposition": "Blind loyalty",
+  "before": "An admiral's aide aboard a war fleet's flagship",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rough-hide collar sits close round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a pair of folded signal flags",
+  "keepsake": "her admiral's old brass cap badge pinned to the jacket lapel"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-5",
+  "name": "Dragonkin court-chancellor thrall",
+  "archetypeFamily": "schemer",
+  "twist": "A soft-voiced dragonkin court chancellor who serves graciously and always knows who owes her loyalty.",
+  "personality": "gracious, patient, shrewd, secretive",
+  "expression": "a soft, closed-lipped smile under watchful half-lowered eyes",
+  "face": "a smooth, rounded adult face with dusky rose-brown human skin, soft full cheeks, a gently curved nose and wide dark lips; narrow golden eyes with slit pupils and heavy lashes; long wine-black hair swept smoothly back into a low tail tied with a mauve ribbon; elegant plum horns rising in a tall S-curve; tiny mulberry scales at the outer corners of the eyes",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, dusky rose-brown skin, mulberry scales scattered over the shoulders, a long thick mulberry tail",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "",
+  "clothingSubtype": "layered court robes",
+  "clothes": "layered floor-length robes of dull mulberry sackcloth over an ash-mauve under-robe, the deep neck crossed and folded closed, wide sweeping sleeves with frayed edges, a broad flat sash in muted bronze cloth and a patched trailing hem",
+  "palette": [
+   [
+    "dull mulberry",
+    "#7b5064"
+   ],
+   [
+    "ash mauve",
+    "#a39199"
+   ],
+   [
+    "muted bronze",
+    "#94794f"
+   ]
+  ],
+  "kit": "a cloth-bound ledger with a plain cover and a dark feather quill",
+  "variant": "ledger and quill",
+  "work": "Leadership: steward who manages the household's staff and accounts",
+  "disposition": "Schemer",
+  "before": "A chancellor who managed a royal court's affairs",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A wide rough-hide cuff tied with cord circles each wrist, half hidden under the sweeping sleeves, with no chain between them.",
+  "jobPiece": "a ledger and quill",
+  "keepsake": ""
+ }
+]

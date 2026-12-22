@@ -1,0 +1,162 @@
+[
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-1",
+  "name": "Nordic elk-beast milkmaid",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A reluctant Nordic milkmaid who becomes a great antlered elk whenever her village needs defending.",
+  "personality": "modest, kind, worried, dutiful, brave when needed",
+  "expression": "an uneasy half-smile, brows slightly raised",
+  "face": "a Nordic face, a grown woman in her late twenties; fair skin with freckles over the nose and cheeks, broad soft cheekbones, a short straight nose, full lips; uneasy blue eyes under straight light-brown brows; light brown hair in a plain crown braid with a few loose strands at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips; fair skin, freckled shoulders, firm forearms from dairy work",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "milkmaid's dairy dress",
+  "clothes": "a long milk-blue wool dairy dress with a full skirt and elbow-length sleeves, a loosely laced dairy-brown bodice over a cream underblouse open at the collarbones, a roomy cream apron with buttercup-yellow stitching, sturdy brown leather clogs",
+  "palette": [
+   [
+    "milk blue",
+    "#bfd3e0"
+   ],
+   [
+    "dairy brown",
+    "#7a5638"
+   ],
+   [
+    "buttercup",
+    "#f4cf4d"
+   ]
+  ],
+  "kit": "a stout wooden milking yoke with short rope ends",
+  "variant": "antlered elk beast",
+  "work": "animal handling: milks the cows and feeds the calves in the barn",
+  "heritage": "nordic",
+  "skin": "fair, freckled",
+  "dress": "northern",
+  "transform": "a tall, powerful elk-woman with warm brown fur, a cream throat ruff, broad antlers swept low and back, strong hooved legs and gentle blue eyes, her dairy dress and apron stretched to fit"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-2",
+  "name": "Slavic lynx-beast outlaw",
+  "archetypeFamily": "delinquent",
+  "twist": "A brash Slavic outlaw who turns into a huge tufted lynx and laughs at locked gates.",
+  "personality": "brash, rowdy, fearless, loyal to her own",
+  "expression": "a wide, defiant grin, chin up",
+  "face": "a Slavic face, a tough woman of about thirty; fair skin, high wide cheekbones, a strong jaw, a slightly upturned nose, a wide mouth; defiant yellow-green eyes under thick dark red brows; shaggy red-brown layered hair to the shoulders, choppy over the forehead",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, solid shoulders and arms; fair skin, a bare strip of waist",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open jacket, ragged outlaw hides",
+  "clothes": "a torn coal-black hide jacket with iron-spiked shoulders hanging open, a low-cut rust-brown leather bodice with spite-green lacing that ends above the waist, coal-black hide trousers ripped at the thighs and knees, a heavy iron-ringed belt, scuffed black boots",
+  "palette": [
+   [
+    "rust lynx",
+    "#b9783f"
+   ],
+   [
+    "spite green",
+    "#6fbf3a"
+   ],
+   [
+    "coal black",
+    "#262323"
+   ]
+  ],
+  "kit": "bare knuckles, with iron-studded leather straps round the wrists",
+  "variant": "tufted lynx beast",
+  "work": "intimidation: trains rough new fighters in the Training Pit",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "orcish",
+  "transform": "a huge, muscular lynx-woman with thick rust fur and dark spots, a pale cheek ruff, long black ear tufts, a short tail, heavy clawed paws and blazing yellow-green eyes, her torn jacket and trousers stretched to fit"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-3",
+  "name": "Slavic ermine-beast chambermaid",
+  "archetypeFamily": "yandere",
+  "twist": "A devoted Slavic chambermaid who becomes a white ermine beast when rivals approach her beloved.",
+  "personality": "devoted, jealous, attentive, soft-spoken, dangerous",
+  "expression": "a sweet, fixed smile, cheeks faintly flushed, eyes unblinking",
+  "face": "a Slavic face, an elegant woman in her mid-twenties; porcelain-pale skin with a faint flush, high cheekbones, a slim straight nose, a defined chin, soft coral lips; fixed rosy-brown eyes with long pale lashes; long straight silver-pink hair to the waist, parted at the side and tied half back with a coral ribbon",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle; smooth porcelain-pale skin, slim graceful hands",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted chambermaid's dress",
+  "clothes": "a closely fitted plum wool chambermaid's dress buttoned from throat to waist, a white ermine-fur collar, tight white-edged cuffs, a narrow calf-length skirt, a small white waist apron tied with a coral ribbon, black stockings and neat buttoned ankle boots",
+  "palette": [
+   [
+    "maid plum",
+    "#7b4a72"
+   ],
+   [
+    "ermine white",
+    "#f8f6f1"
+   ],
+   [
+    "lovesick coral",
+    "#ff6f6a"
+   ]
+  ],
+  "kit": "a slim silver letter knife with a coral ribbon on its handle",
+  "variant": "white ermine beast",
+  "work": "tailoring: launders, presses and mends the fine linen in the laundry",
+  "heritage": "slavic",
+  "skin": "porcelain pale",
+  "dress": "northern",
+  "transform": "a tall, sleek ermine-woman with snow-white fur, a long supple body, small rounded ears, needle-sharp fangs and claws, a black-tipped tail and glowing rosy eyes, her plum dress stretched to fit"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-4",
+  "name": "Nordic snow-owl-beast noblewoman",
+  "archetypeFamily": "kuudere",
+  "twist": "An aloof Nordic noble who becomes a snow owl beast and descends without a sound.",
+  "personality": "aloof, composed, observant, proud, quietly caring",
+  "expression": "a cool, level gaze, lips closed",
+  "face": "a Nordic face, a stately woman in her thirties; snow-pale skin, broad high cheekbones, a high-bridged nose, a smooth strong jaw, pale rose lips; large golden-grey eyes under fine white-blond brows; white-blond hair in feathered layers swept back from the face and falling past the shoulders",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, a long straight back; smooth snow-pale skin, bare back and upper arms",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutout tunic-gown with a feathered bolero",
+  "clothes": "a short, stiff bolero covered in layered white owl feathers, standing wide at the shoulders, over a knee-length ice-blue silk tunic-gown with a low square neckline edged in owl gold and a round cutout baring each side of the waist, slim feather-white silk trousers with gold-stitched ankles and flat pale pointed shoes",
+  "palette": [
+   [
+    "feather white",
+    "#f1f5f7"
+   ],
+   [
+    "sky ice",
+    "#8fc6ea"
+   ],
+   [
+    "owl gold",
+    "#b98f3a"
+   ]
+  ],
+  "kit": "a slim, shoulder-high ritual staff of pale wood with a small gold owl's head",
+  "variant": "snow owl beast",
+  "work": "lore: keeps and copies the old chronicles in the library",
+  "heritage": "nordic",
+  "skin": "snow-pale",
+  "dress": "elven",
+  "transform": "a majestic snow-owl-woman with dense white plumage flecked with grey, broad wings folded close at her back, a feathered ruff framing her face, curved black talons and bright golden eyes, her ice-blue gown stretched to fit"
+ }
+]

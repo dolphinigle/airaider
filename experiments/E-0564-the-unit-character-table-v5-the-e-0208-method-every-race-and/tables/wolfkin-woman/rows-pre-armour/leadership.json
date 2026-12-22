@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-1",
+  "name": "Wolfkin company adjutant",
+  "archetypeFamily": "kuudere",
+  "twist": "A composed wolfkin adjutant who writes the company's orders and settles any confusion with one sentence.",
+  "personality": "composed, precise, reserved, quietly loyal",
+  "expression": "cool level gaze, lips closed, one brow faintly raised",
+  "face": "fair cool-toned skin, a slim adult face with high cheekbones, a straight narrow nose and thin arched brows; smoke-grey hair combed smooth into a precise low tail, a few straight strands at the temples; upright grey wolf ears with paler inner fur; pale aqua eyes with dark lashes",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, smooth fair skin, a sleek grey wolf tail",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted staff officer's coat",
+  "clothes": "slim graphite wool officer's coat buttoned to a high collar, pale aqua lapel facings and cuffs, small silver buttons, coat-tails cut away at the front over tight white breeches, white gloves, tall graphite leather boots",
+  "palette": [
+   [
+    "graphite",
+    "#41464f"
+   ],
+   [
+    "pale aqua",
+    "#a5d5d8"
+   ],
+   [
+    "white",
+    "#f3f5f5"
+   ]
+  ],
+  "kit": "a slim leather-bound order book with a plain cover and a silver-tipped wooden pointer",
+  "variant": "order book, pointer",
+  "work": "leadership: company adjutant, drafts the day's orders and assigns the squads for the steward's office"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-2",
+  "name": "Wolfkin standard-bearer recruiter",
+  "archetypeFamily": "born leader",
+  "twist": "A bold wolfkin recruiter who stands before any crowd and makes people want to follow her.",
+  "personality": "bold, confident, inspiring, generous",
+  "expression": "proud, sure smile with a commanding look",
+  "face": "warm bronze skin, a strong handsome adult face with a firm jaw, a high-bridged nose, full lips and thick straight brows; a heavy dark-brown mane of hair swept back from the brow and loose to the waist; broad dark brown wolf ears; commanding gold eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, firm shoulders, glowing bronze skin, a thick dark brown wolf tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "armored",
+  "clothingSubtype": "bronze-edged half-plate over a riding skirt",
+  "clothes": "burnished bronze half-plate with raised edges, open at the throat and collarbones, layered shoulder plates and forearm guards over a deep teal sleeveless arming jacket, a wide saffron sash at the waist, a long deep teal riding skirt split to mid-thigh over bronze greaves and dark leather boots",
+  "palette": [
+   [
+    "burnished bronze",
+    "#a8733a"
+   ],
+   [
+    "saffron",
+    "#eda52a"
+   ],
+   [
+    "deep teal",
+    "#17525a"
+   ]
+  ],
+  "kit": "a shoulder-high recruiting standard with a plain saffron pennant bearing a wolf-head picture, and a rolled parchment muster roll tied with cord",
+  "variant": "standard, muster roll",
+  "work": "leadership: recruiter, speaks to the crowds and signs up new soldiers for the company"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-3",
+  "name": "Wolfkin spear drill trainer",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A quiet, steady wolfkin, once a pike sergeant, who trains the spear ranks with patience and few words.",
+  "personality": "quiet, patient, steady, dependable",
+  "expression": "calm, attentive look, mouth relaxed and serious",
+  "face": "light tan skin, a lean mature adult face with a long straight nose, defined cheekbones, a squared chin and faint lines at the corners of the eyes; auburn hair in a short, neat crop brushed to one side; tall auburn wolf ears, very visible above the short hair; calm brown eyes",
+  "body": "slender",
+  "bodyText": "long-limbed and lean, a narrow waist, light wiry muscle in the arms and shoulders, long legs, light tan skin, a straight auburn wolf tail",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped jerkin and bound trousers",
+  "clothes": "close sleeveless storm-blue cloth jerkin wrapped crosswise over the chest to a high neck, arms bare above straw-coloured wrist bindings, a broad bamboo-green waist wrap knotted at the side, fitted storm-blue trousers bound with plaited straw cord from knee to ankle, flat soft leather shoes",
+  "palette": [
+   [
+    "storm blue",
+    "#3c4178"
+   ],
+   [
+    "bamboo green",
+    "#7d964b"
+   ],
+   [
+    "straw",
+    "#ebd7a0"
+   ]
+  ],
+  "kit": "a long wooden practice spear with a blunt padded tip",
+  "variant": "practice spear",
+  "work": "leadership: drill trainer, teaches recruits to hold the spear line and move as one rank"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-4",
+  "name": "Wolfkin tavern-brawl recruiter",
+  "archetypeFamily": "delinquent",
+  "twist": "A cocky wolfkin recruiter who fills the company from tavern brawls and stands up for every misfit.",
+  "personality": "cocky, rowdy, street-smart, fiercely loyal",
+  "expression": "wide lopsided grin, chin up, daring look",
+  "face": "warm tan skin, a bold adult face with a broad jaw, a short strong nose, full lips and sharply angled dark brows; wild bleached-yellow hair in thick uneven layers past the shoulders, dark brown at the roots; dark brown wolf ears with ruffled fur; grinning green eyes, one small fang showing",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft firm waist, wide hips, strong soft thighs, sturdy arms, warm tan skin, a bushy dark brown wolf tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open studded coat over a laced band",
+  "clothes": "long faded-blue wool coat with silver studs on the collar and shoulders, sleeves pushed to the elbow, worn wide open over a snug hot-coral band top laced at the front, midriff bare, loose dark blue wool trousers on a heavy silver-buckled belt, scuffed leather boots",
+  "palette": [
+   [
+    "faded blue wool",
+    "#3f628c"
+   ],
+   [
+    "silver",
+    "#bac0c5"
+   ],
+   [
+    "hot coral",
+    "#f0604d"
+   ]
+  ],
+  "kit": "a small recruiting drum on a strap with two drumsticks, and a fat leather coin purse for signing pay",
+  "variant": "recruiting drum, purse",
+  "work": "leadership: recruiter, talks tavern fighters and outcasts into joining and pays their signing coin"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-5",
+  "name": "Wolfkin watch-roster steward",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A hard-working wolfkin steward who arranges every watch roster fairly and takes the worst shift herself.",
+  "personality": "diligent, fair, sincere, unselfish",
+  "expression": "earnest, attentive look with a small tired smile",
+  "face": "light skin with freckles over the nose and cheeks, a soft oval adult face with a rounded nose, a gentle chin and straight, serious brows; tidy auburn hair in one thick braid over the shoulder, tied with a forest-green ribbon, short wisps at the forehead; neat auburn wolf ears with cream inner fur; earnest hazel eyes",
+  "body": "curvy",
+  "bodyText": "a soft hourglass figure, a full bust, a clear waist, round hips, capable forearms, freckled light skin on the shoulders and arms, a fluffy auburn wolf tail",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "steward's open-sided surcoat",
+  "clothes": "a long sleeveless chestnut-brown wool surcoat falling straight to the shin, its deep armholes open down both sides to the hip and edged in forest-green braid, a row of wooden peg-shaped buttons at the neck, over a loose white wool gown to the ankle with full sleeves gathered at the wrist, a low-slung forest-green cloth girdle with a hanging iron key ring, flat brown shoes",
+  "palette": [
+   [
+    "chestnut",
+    "#8a5634"
+   ],
+   [
+    "white",
+    "#f8f4ea"
+   ],
+   [
+    "forest",
+    "#3b6646"
+   ]
+  ],
+  "kit": "a wooden roster board with rows of coloured pegs and no writing, and a large iron key ring",
+  "variant": "peg board, keys",
+  "work": "leadership: steward, sets the watch roster, shares out the duties and keeps the company's keys"
+ }
+]

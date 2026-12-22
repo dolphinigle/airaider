@@ -1,0 +1,166 @@
+[
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-1",
+  "name": "Nordic fortune-teller bolas trickster",
+  "archetypeFamily": "sly rogue",
+  "twist": "A merry Nordic trickster who fights with bolas and tells fortunes that always cost extra.",
+  "personality": "merry, sly, charming, greedy, quick-witted",
+  "expression": "a knowing grin with one eyebrow raised",
+  "face": "a Nordic face with fair, warm-cheeked skin, broad high cheekbones, a straight strong nose and laugh lines; red-blond curls spilling from under a mint turban, a short curly red-blond beard; twinkling green eyes lined with dark kohl; one big copper hoop earring",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick arms and heavy shoulders, fair skin with a warm pink flush",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "costume",
+  "clothingSubtype": "fortune-teller",
+  "clothes": "layered mystic-violet fringed shawls crossed over the chest and draped from the shoulders, a close violet wrap shirt rounded over the big belly with sleeves pushed up to bare thick forearms, a wide belt of overlapping copper coins, full violet trousers gathered at the ankle, soft copper-brown slippers, a low mint turban patterned with small stars",
+  "palette": [
+   [
+    "mystic violet",
+    "#9a2fb0"
+   ],
+   [
+    "star mint",
+    "#7fe0c0"
+   ],
+   [
+    "coin copper",
+    "#d08a50"
+   ]
+  ],
+  "kit": "bolas of three copper-banded weights on braided violet cords, with a small pouch of picture cards at the belt",
+  "variant": "weighted bolas",
+  "work": "Roguery: courtier at the Salon, charming guests with fortunes and flattery",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "southern",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-2",
+  "name": "Slavic sling herder",
+  "archetypeFamily": "genki",
+  "twist": "An energetic Slavic herder who whirls his sling and shouts encouragement across the whole field.",
+  "personality": "energetic, loud, friendly, encouraging, tireless",
+  "expression": "a wide, open-mouthed, beaming smile",
+  "face": "a Slavic face with fair skin and rosy cheeks, high wide cheekbones, a short slightly upturned nose and a strong square jaw; tousled sunny-blond hair falling over the forehead, thick blond eyebrows, clean-shaven; bright blue eyes",
+  "body": "bara",
+  "bodyText": "huge sculpted muscles, a massive chest, hard abs and powerful throwing shoulders, fair rosy skin with a light dusting of blond hair on the chest and a thin trail down the abs",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "side cutouts",
+  "clothes": "a long sleeveless folk-white linen tunic with broad bands of folk-red embroidery at the neck and hem, open down both sides from armpit to hem and loosely laced with red cord so the bare ribs, waist and hips' edge show, a woven grass-green belt, loose white linen trousers tucked into soft green-wrapped leather boots",
+  "palette": [
+   [
+    "folk red",
+    "#e0303a"
+   ],
+   [
+    "folk white",
+    "#fcf8ef"
+   ],
+   [
+    "grass green",
+    "#4fa83d"
+   ]
+  ],
+  "kit": "a long braided shepherd's sling with a leather cradle, and a grass-green pouch of smooth river stones",
+  "variant": "shepherd's sling",
+  "work": "Animal Handling: herds, feeds and shears the sheep at the livestock barn",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "light"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-3",
+  "name": "Nordic warship harpooner",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A quiet Nordic harpooner from a lost warship who still wakes to the sound of waves.",
+  "personality": "quiet, haunted, gentle, steady, loyal",
+  "expression": "a distant, tired gaze with a closed, soft mouth",
+  "face": "a Nordic face with pale skin, a long straight nose, hollow high cheekbones and a lean, firm jaw; dark ash hair in loose, heavy strands to the cheekbones, parted off-centre, dark ash stubble; deep-set, haunted sea-grey eyes with faint shadows beneath",
+  "body": "hunk",
+  "bodyText": "tall, well-cut muscle, broad swimmer's shoulders tapering to a narrow waist, strong rope-hauling arms, pale skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "naval, fitted",
+  "clothes": "a salt-faded navy double-breasted naval coat cut close to the waist and ending at mid-thigh, two rows of tarnished green-brass buttons, worn brass-green braid on the cuffs, the high collar unfastened over a faded coral scarf knotted at the bare throat, fitted dark navy breeches, tall weathered black sea boots",
+  "palette": [
+   [
+    "salt navy",
+    "#34466b"
+   ],
+   [
+    "faded coral",
+    "#d98a78"
+   ],
+   [
+    "tarnished brass",
+    "#8fa05a"
+   ]
+  ],
+  "kit": "a barbed iron war harpoon on a stout ash shaft, with a coil of tarred rope tied to its end",
+  "variant": "roped war harpoon",
+  "work": "Doctor: sets bones, changes dressings and sits with the sick at the infirmary",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-4",
+  "name": "Slavic net-launcher captor",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A practical Slavic who fights with a net launcher because captured enemies are worth more.",
+  "personality": "practical, ruthless, patient, blunt, calculating",
+  "expression": "a cool, measuring stare with a firm mouth",
+  "face": "a Slavic face with ruddy skin, broad flat cheekbones, a heavy brow, a blunt strong nose and a wide jaw; black hair shaved close at the sides and back with a short swept-back top, a full short black beard; hard grey eyes under straight black brows",
+  "body": "bara",
+  "bodyText": "massive sculpted muscle, a thick neck, a deep broad chest, hard abs and heavy forearms, ruddy skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "scrap plate over a hide coat",
+  "clothes": "a thick tar-red hide coat to the knee, sleeveless and buckled tight across the huge chest, big overlapping scrap-iron plates riveted over both shoulders, bare ruddy upper arms, scrap-iron forearm guards, a broad black belt hung with verdigris-green hooks, dark iron-grey hide trousers, heavy iron-toed boots",
+  "palette": [
+   [
+    "scrap iron",
+    "#5a6068"
+   ],
+   [
+    "verdigris",
+    "#5fc0a0"
+   ],
+   [
+    "tar red",
+    "#7a1f1a"
+   ]
+  ],
+  "kit": "a heavy crossbow-like wooden launcher with a verdigris-green bronze spring and a wide iron mouth, loaded with a folded, weighted rope net, and a spare net rolled at the belt",
+  "variant": "spring net launcher",
+  "work": "Intimidation: thrall master, keeps new captives in line at the thrall quarters",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "orcish",
+  "bodyHair": "none"
+ }
+]

@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-1",
+  "name": "Dragonkin fairy-bargain warlock",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A weary dragonkin bound by an old fairy bargain who fulfils each clause with a sigh.",
+  "personality": "weary, dry-witted, dutiful, patient, quietly kind",
+  "expression": "tired half-lidded look, one corner of the mouth pulled down",
+  "face": "a handsome, rugged adult dragon face with matt grey-green scales and a paler grey jaw and throat, a broad blunt snout, a heavy brow ridge, short chin spines, thick backswept horns overgrown with small-leaved ivy, weary lilac eyes with slit pupils; no head hair: smooth scales over his crown between the horns",
+  "body": "bara",
+  "bodyText": "massive bara build, wide shoulders, heavy pecs, sculpted abs and thick arms, matt grey-green scales with a pale scaled chest and belly, darker scales down his broad back, a thick heavy tail",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutouts",
+  "clothes": "a long sleeveless willow-green tunic to the knee, close over the chest and completely open across the bare scaled back, deep cutouts down both sides laced with dark briar-purple thorny cord that show his ribs and waist, a briar-purple cord belt, straight fog-grey trousers, bare clawed feet",
+  "palette": [
+   [
+    "willow",
+    "#9db07c"
+   ],
+   [
+    "briar",
+    "#5b2e3d"
+   ],
+   [
+    "fog grey",
+    "#9aa1a6"
+   ]
+  ],
+  "kit": "glowing pale green fairy contract seals shaped as plain leaf and thorn rings, with living briar vines that obey him",
+  "variant": "contract briars",
+  "work": "negotiation: brokers supply contracts for the company at the trading house and finds every hidden catch"
+ },
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-2",
+  "name": "Dragonkin moonflower knight",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A noble dragonkin knight of the fairy queen who keeps his oath in every season.",
+  "personality": "loyal, noble, gentle, steadfast, modest",
+  "expression": "calm devoted gaze with a faint warm smile",
+  "face": "a noble, fine-boned adult dragon face with pearlescent white scales shading to pale violet at the cheeks and brow, a long elegant snout, a smooth silver throat, slender branching horns swept back with small white blossoms at the tips, devoted violet eyes; long silky lavender hair growing from the crown between his horns and falling behind his shoulders",
+  "body": "hunk",
+  "bodyText": "tall hunk build, broad shoulders, firm defined chest and abs, a trim waist and long strong legs, pearlescent white-violet scales with a silver scaled chest and belly, a long smooth tail",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "half-plate, petal-shaped fairy knight armour",
+  "clothes": "a fitted moonflower-white breastplate shaped in overlapping petals, layered violet leaf-shaped pauldrons, close dew-silver mail sleeves, a slim violet sword belt, white petal-edged thigh guards over fitted silver-grey breeches, white greaves with violet leaf knees",
+  "palette": [
+   [
+    "moonflower",
+    "#f1eefc"
+   ],
+   [
+    "leaf violet",
+    "#7d57c2"
+   ],
+   [
+    "dew silver",
+    "#b8c6cc"
+   ]
+  ],
+  "kit": "a slender fairy longsword with a pale moonlit blade and a silver crossguard shaped like two leaves",
+  "variant": "moonlit fairy longsword",
+  "work": "animal handling: grooms, feeds and settles the company's horses in the stable"
+ },
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-3",
+  "name": "Dragonkin glamour trickster",
+  "archetypeFamily": "sly rogue",
+  "twist": "A charming dragonkin who borrows fairy faces, pays in songs and slips out before the reckoning.",
+  "personality": "charming, sly, playful, quick-witted, shameless",
+  "expression": "sly sidelong smile with one brow raised",
+  "face": "a sleek, good-looking adult dragon face with glossy iridescent beetle-green scales that flash blue and gold, a soft pink jaw and throat, a narrow pointed snout, small sharp fangs in an easy grin, high cheek ridges, thin horns curling at the tips like young ferns, sly magenta eyes; no head hair: smooth glossy scales over his crown between the horns",
+  "body": "hunk",
+  "bodyText": "lithe hunk build, square shoulders, a firm chest, tight abs, a narrow waist and strong dancer's thighs, glossy iridescent beetle-green scales with a pink scaled chest and belly, a slim whip-like tail",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide suit with a short cape",
+  "clothes": "a skintight beetle-green laced hide suit with a high collar, acorn-brown lacing down the front and along the outer thighs, every line of his chest and legs showing, a short sheer gossamer-pink cape pinned at both shoulders, a narrow acorn-brown belt with a small pouch at the side, pointed acorn-brown ankle boots",
+  "palette": [
+   [
+    "beetle green",
+    "#0f7a4f"
+   ],
+   [
+    "gossamer pink",
+    "#f4c6df"
+   ],
+   [
+    "acorn",
+    "#8c6239"
+   ]
+  ],
+  "kit": "a hand-sized fairy mask of shimmering pink glamour light, with a pouch of glittering fairy dust",
+  "variant": "glamour mask",
+  "work": "alchemy: blends perfumed oils, face salves and scented soaps in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-4",
+  "name": "Dragonkin midsummer god",
+  "archetypeFamily": "divine entity",
+  "twist": "A laughing dragonkin god of midsummer who feasts with the fair folk and grants small wishes.",
+  "personality": "jovial, generous, proud, carefree, warm",
+  "expression": "broad open laugh with bright eyes",
+  "face": "a big, handsome adult dragon face with bright leaf-green scales and a golden jaw and throat, a wide strong snout, round laughing cheeks, thick brow ridges, great antlers spreading wide to the sides with leaves and small yellow flowers on them, radiant gold eyes; a thick curly mane of deep green hair growing from his crown and around his neck with poppy-red blossoms in it",
+  "body": "musclegut",
+  "bodyText": "huge musclegut build, big muscles with a big round belly, heavy pecs, massive arms and thick thighs, bright leaf-green scales with a glowing golden scaled chest and belly, a thick tail with a leafy tuft at the tip",
+  "mark": "",
+  "heightCm": 198,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with short breeches and a flower garland",
+  "clothes": "a thick garland of midsummer-gold sunflowers and poppy-red poppies running from his right shoulder across the bare chest to his left hip, bare arms and bare round belly, a narrow gold belt with nothing hanging from it, snug midsummer-green moss-velvet short breeches ending at mid-thigh, poppy-red ribbons tied round both calves, bare clawed feet",
+  "palette": [
+   [
+    "midsummer gold",
+    "#f9c22e"
+   ],
+   [
+    "midsummer green",
+    "#3f9a3a"
+   ],
+   [
+    "poppy",
+    "#ee3e38"
+   ]
+  ],
+  "kit": "a golden wooden feasting cup brimming with warm wish-light, and a drifting swarm of golden fireflies",
+  "variant": "midsummer wish-light",
+  "work": "nature: grows sunflowers, berries and summer vegetables in the company garden",
+  "lowerGarment": "snug midsummer-green moss-velvet short breeches ending at mid-thigh"
+ }
+]

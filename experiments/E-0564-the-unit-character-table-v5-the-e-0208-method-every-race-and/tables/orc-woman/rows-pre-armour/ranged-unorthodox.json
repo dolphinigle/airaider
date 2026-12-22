@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-1",
+  "name": "Orc circus hoop-thrower",
+  "archetypeFamily": "idol / diva",
+  "twist": "A beloved orc circus star who throws bladed hoops and never misses her cue.",
+  "personality": "charming, confident, hardworking, generous, proud",
+  "expression": "a dazzling, wide stage smile with bright eyes",
+  "face": "an adult orc woman's heart-shaped face with shining jade-green skin, high round cheekbones and a full, smiling mouth with two small, neat white tusks; large gold eyes under long dark lashes, arched brows, long pointed ears with gold hoop earrings; big glossy teal-green waves past her shoulders, tied up at the back of the head with a big red bow",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, a softly toned stomach and strong, supple shoulders, smooth shining jade-green skin",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "midriff top with an open show skirt, circus",
+  "clothes": "a short, fitted circus-red stage jacket with ruffled cream cuffs and collar, worn open over a structured cream laced bodice top that ends above a bare midriff; a long, ruffled red show skirt lined in teal green, open at the front to mid-thigh over fitted teal shorts, with a wide gold-buckled waistband, cream stockings and red heeled ankle boots",
+  "palette": [
+   [
+    "circus red",
+    "#f02d3a"
+   ],
+   [
+    "spotlight cream",
+    "#fff3cf"
+   ],
+   [
+    "teal green",
+    "#008f7a"
+   ]
+  ],
+  "kit": "a set of three slim steel circus hoops with bladed outer edges and red-wrapped grips",
+  "variant": "bladed circus hoops",
+  "work": "artistry: performs hoop juggling and ring tricks for the evening crowd on the stage"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-2",
+  "name": "Orc staff-sling drifter",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A drowsy orc who slings river stones from a long staff and sits down between shots.",
+  "personality": "easygoing, unhurried, good-natured, steady",
+  "expression": "a sleepy, contented half-smile under heavy lids",
+  "face": "an adult orc woman's broad, soft face with warm olive-green skin, full cheeks, a wide flat nose and plump lips with two short, rounded tusks; heavy-lidded green eyes, thick straight brows, long pointed ears drooping a little at the tips; long, shaggy brown hair with a loose fringe falling to her brows, tumbling over her shoulders",
+  "body": "thick",
+  "bodyText": "heavy-set and soft, with a round belly, a full bust, broad hips and thighs, big sturdy arms and warm olive-green skin",
+  "mark": "",
+  "heightCm": 186,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "loose poncho and baggy trousers",
+  "clothes": "a huge, thick felt-green poncho with a wide folded neck and a rust-orange striped border, hanging loose to mid-thigh over a river-grey long-sleeved wool shirt; very baggy river-grey trousers gathered at the ankles and soft rust-orange hide moccasins with stitched toes",
+  "palette": [
+   [
+    "felt green",
+    "#8aa06a"
+   ],
+   [
+    "river stone",
+    "#9198a0"
+   ],
+   [
+    "rust orange",
+    "#c8632e"
+   ]
+  ],
+  "kit": "a shoulder-high wooden staff sling with a braided leather cradle, and a hide pouch of smooth round river stones",
+  "variant": "staff sling",
+  "work": "survival: gathers wild herbs, roots and mushrooms and dries them for the camp stores"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-3",
+  "name": "Orc hook-and-line caster",
+  "archetypeFamily": "kuudere",
+  "twist": "An impassive orc who casts a razor-edged fishing hook and reels in exactly whom she wants.",
+  "personality": "cool, patient, precise, quietly possessive",
+  "expression": "a level, unreadable gaze with closed lips",
+  "face": "an adult orc woman's long oval face with pale sea-green skin, sharp high cheekbones, a narrow straight nose and thin, composed lips with two slim, pointed tusks; narrow lavender eyes with cool, steady lids, fine straight brows, long pointed ears with small pearl studs; perfectly straight sea-green hair, centre-parted and falling to the hips",
+  "body": "slender",
+  "bodyText": "tall and willowy, with long legs, a narrow waist, a modest bust, light lean muscle in the bare arms and smooth pale sea-green skin",
+  "mark": "",
+  "heightCm": 182,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "eel-hide wrap sheath dress",
+  "clothes": "a sleeveless, knee-length wrap dress of glossy eel-black hide, close-fitted from a high neck to the hem, its overlapping panels edged in sea-foam piping and fastened down one side with small shell toggles; a narrow muted-violet sash knotted at the waist, bare arms, one black hide casting glove and flat, laced black ankle boots",
+  "palette": [
+   [
+    "eel black",
+    "#1f2b2e"
+   ],
+   [
+    "sea foam",
+    "#bfeadd"
+   ],
+   [
+    "muted violet",
+    "#74689a"
+   ]
+  ],
+  "kit": "a large, razor-edged steel fishing hook with a lead weight on a long braided line, wound on a wooden hand reel",
+  "variant": "weighted casting hook",
+  "work": "tailoring: weaves fine cloth on the loom and mends torn garments with small, exact stitches"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-4",
+  "name": "Orc throwing-club carpenter",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A devoted orc carpenter who hurls heavy wooden throwing clubs and carves new ones every evening.",
+  "personality": "diligent, sincere, cheerful, dependable",
+  "expression": "an eager, open smile with a determined brow",
+  "face": "an adult orc woman's square-jawed, friendly face with sage-green skin, darker green freckles over a short upturned nose, dimpled cheeks and a wide mouth with two sturdy, blunt tusks; bright, round brown eyes, thick expressive brows, pointed ears; red-brown hair in a thick bun high on the back of her head, with a few loose strands at the temples",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft, strong thighs, with firm working forearms and rounded shoulders, sage-green skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug laced shirt and breeches, carpenter",
+  "clothes": "a snug flannel-plum wool shirt laced up the front to the collarbone, its sleeves rolled tight above the elbows; close-fitting pine-green breeches held by new-wood tan leather braces, a broad tan leather toolbelt with a small mallet and carving knife, and sturdy brown laced work boots",
+  "palette": [
+   [
+    "flannel plum",
+    "#8a3d62"
+   ],
+   [
+    "new wood",
+    "#e4bf86"
+   ],
+   [
+    "pine needle",
+    "#35694a"
+   ]
+  ],
+  "kit": "a bundle of four heavy, hand-carved wooden throwing clubs with thick knobbed heads and cord-wrapped grips, in a leather strap",
+  "variant": "wooden throwing clubs",
+  "work": "crafting: saws and planes planks and carves bowls, handles and buckets in the workshop"
+ }
+]

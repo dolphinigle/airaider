@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-1",
+  "name": "Dragonkin fireproof-salve brewer",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A composed dragonkin who brews fireproof salve and tests every batch on her own steady hand.",
+  "personality": "composed, patient, brave, dependable",
+  "expression": "calm and level, lips closed, a steady look",
+  "face": "a strong, handsome adult face with reddish-brown skin, a straight broad nose, full lips and a firm jaw; calm blue eyes with slit pupils under thick straight brows; a few dark brick scales at the temples; dark brown hair in one plain thick braid; smooth sturdy dark brown horns swept back",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm forearms; reddish-brown skin, dark brick scales on the outer forearms, a thick dark brick tail",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "brewer's long coat with apron",
+  "clothes": "a roomy salve-blue brewer's long coat of heavy wool buttoned to the collar, wide cuffs folded back to bare the forearms, a wide clay-pink canvas apron tied over it to the shin, dark brick leather boots",
+  "palette": [
+   [
+    "salve blue",
+    "#5b8fb8"
+   ],
+   [
+    "clay pink",
+    "#e0a58c"
+   ],
+   [
+    "dark brick",
+    "#6a2a22"
+   ]
+  ],
+  "kit": "a small iron crucible of thick pale salve and a long stirring rod",
+  "variant": "salve crucible",
+  "work": "Alchemy: brews fireproof and burn salves in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-2",
+  "name": "Dragonkin nail-lacquer maker",
+  "archetypeFamily": "gyaru",
+  "twist": "A glamorous, gossipy dragonkin who mixes nail lacquers and never repeats a colour twice in one week.",
+  "personality": "glamorous, chatty, generous, vain, cheerful",
+  "expression": "a bright, knowing smile with one brow raised",
+  "face": "a glamorous adult face with golden tan skin, high round cheekbones, a small straight nose and glossy pink lips; blue eyes with long thick lashes and gold-dusted lids; a few shimmering turquoise scales at the temples; big blonde waves with candy-pink tips falling past the shoulders; curved horns lacquered glossy pink and set with small gems; gold hoop earrings",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs; golden tan skin, a scatter of turquoise scales on the shoulders, a thick glossy turquoise tail",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "corset-top with short skirt over shorts",
+  "clothes": "a strapless turquoise satin corset-top laced up the front with gold cord, a low-slung flared candy-pink party skirt to mid-thigh over snug turquoise shorts, a bare strip of waist between, gold bangles and heeled pink ankle boots",
+  "palette": [
+   [
+    "turquoise",
+    "#20c3bf"
+   ],
+   [
+    "candy pink",
+    "#ff7fb4"
+   ],
+   [
+    "gold glitter",
+    "#edc451"
+   ]
+  ],
+  "kit": "a tray of tiny glass lacquer bottles in many colours and a set of fine brushes",
+  "variant": "lacquer bottles",
+  "work": "Alchemy: mixes lacquers, tinted oils and nail colours in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-3",
+  "name": "Dragonkin wildflower-tincture wanderer",
+  "archetypeFamily": "free spirit",
+  "twist": "A roaming dragonkin who boils wildflower tinctures at the roadside and follows whatever is in bloom.",
+  "personality": "carefree, curious, warm, independent",
+  "expression": "an easy, sunlit smile with relaxed eyes",
+  "face": "an open, pretty adult face with warm brown skin and dark freckles over the nose and cheeks, a softly rounded nose, a wide mouth and a pointed chin; warm copper eyes with slit pupils; a few leaf-green scales at the temples; long loose auburn hair with thin braids threaded with wildflowers; slim brown horns branching like twigs",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, strong walker's calves; freckled brown skin, small green scales across the shoulders, a thick meadow-green tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "halter sundress with open back",
+  "clothes": "a patchwork halter sundress of poppy, meadow-green and cornflower cotton, fitted at the waist with a loose skirt to the knee, back and shoulders fully bare, a broad leather belt hung with little stoppered bottles, worn laced sandals",
+  "palette": [
+   [
+    "poppy",
+    "#e8543c"
+   ],
+   [
+    "meadow green",
+    "#88a85a"
+   ],
+   [
+    "cornflower",
+    "#5d7fd6"
+   ]
+  ],
+  "kit": "a dented copper travelling kettle and small stoppered bottles of flower tincture",
+  "variant": "travelling kettle",
+  "work": "Alchemy: boils flower tinctures and healing potions in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-4",
+  "name": "Dragonkin master perfumer",
+  "archetypeFamily": "aesthete",
+  "twist": "An elegant dragonkin perfumer who would rather smash a bottle than sell an ugly scent.",
+  "personality": "refined, exacting, proud, passionate",
+  "expression": "a cool, appraising look with a faint lift of the lips",
+  "face": "a refined adult face with porcelain skin, sharp high cheekbones, a long slender nose and finely drawn lips; long iris-purple eyes under thin arched brows; a small fan of pearly scales at each temple; ice-lilac hair in a smooth sculpted chignon; slender translucent horns in a tight spiral, tinted smoky topaz at the tips",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle; porcelain skin, a few pearly scales along the shoulders, a long, thick ivory tail with a smooth sheen",
+  "mark": "",
+  "heightCm": 182,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "lace-panelled sheath dress",
+  "clothes": "a close ivory sheath dress from high collar to ankle, panels of ivory lace laid over an opaque iris lining, long sleeves fitted to the elbow then trailing open, a narrow smoky-topaz silk belt and pointed iris slippers",
+  "palette": [
+   [
+    "ivory",
+    "#f6efdf"
+   ],
+   [
+    "iris",
+    "#6b5bc2"
+   ],
+   [
+    "smoky topaz",
+    "#a67434"
+   ]
+  ],
+  "kit": "a small tiered wooden perfume rack filled with cut-glass vials and a slim glass dropper",
+  "variant": "perfume vial rack",
+  "work": "Alchemy: blends perfumes and scented oils in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-5",
+  "name": "Dragonkin tar-boiler boss",
+  "archetypeFamily": "delinquent",
+  "twist": "A foul-mouthed dragonkin who boils boot polish and tar and fights anyone who cheats her workers.",
+  "personality": "brash, hot-tempered, fair, fiercely loyal",
+  "expression": "a crooked, challenging grin that bares one small fang",
+  "face": "a bold adult face with light brown skin, a broad nose, full lips, a square chin and a smudge of tar on one cheek; fiery red eyes with slit pupils under heavy dark brows; rough tar-brown scales at the temples; bleached white hair, shaggy and uneven to the neck with dark roots; thick blunt dark horns wrapped in coils of wire",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and heavy strong thighs, solid upper arms; light brown skin, rough dark scales on the forearms, a thick tar-brown tail",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight work jersey and trousers",
+  "clothes": "a close-fitting dirty-teal knit jersey stained with tar, sleeves shoved to the elbow, wide mustard braces, tight high-waisted tar-brown canvas work trousers tucked into heavy scuffed boots, a thick leather glove tucked in the belt",
+  "palette": [
+   [
+    "tar brown",
+    "#2e211c"
+   ],
+   [
+    "dirty teal",
+    "#3f9a94"
+   ],
+   [
+    "mustard",
+    "#d6b93a"
+   ]
+  ],
+  "kit": "a black iron tar kettle and a long wooden stirring paddle",
+  "variant": "tar kettle",
+  "work": "Alchemy: boils tar, boot polish and waterproofing oils in the alchemy workshop"
+ }
+]

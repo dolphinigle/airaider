@@ -56,9 +56,9 @@
   "mark": "",
   "heightCm": 183,
   "bulge": "none",
-  "clothingFamily": "armored",
-  "clothingSubtype": "belly plate and pauldrons",
-  "clothes": "a rounded black steel belly plate strapped over a sleeveless dust-tan padded jerkin, black shoulder guards shaped with short curved bull horns, a wide arena-red waistcloth, dust-tan breeches and black boots",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "full plate, rounded bull-horned plate with a bull's head belly plate",
+  "clothes": "bull-black steel full plate covering him from neck to foot, a broad breastplate over his heavy chest and one great rounded belly plate embossed with a bull's head, buckled shut at the sides with dust-tan straps, wide shoulder plates each with one short curved bull horn, thick plated arms and heavy gauntlets, a wide arena-red cloth wound round the waist, broad plated legs and boots",
   "palette": [
    [
     "bull black",
@@ -136,17 +136,17 @@
   "mark": "",
   "heightCm": 187,
   "bulge": "none",
-  "clothingFamily": "revealing",
-  "clothingSubtype": "open chest kimono",
-  "clothes": "a palace-ochre kimono lowered from one shoulder, baring half the chest, a wide white-jade sash, wide night-indigo hakama and dark sandals",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "brigandine, knee-length palace guard's coat with steel shoulder guards",
+  "clothes": "a knee-length palace guard's brigandine coat of night-indigo cloth over steel plates, set all over with rows of round gilt rivets, close over his huge chest and abs and buckled shut down the middle, wide palace-ochre borders along the collar, front and hem, layered steel shoulder guards, plated forearm guards, a wide white-jade sash, loose indigo trousers tucked into black cloth boots",
   "palette": [
-   [
-    "palace ochre",
-    "#c8882c"
-   ],
    [
     "night indigo",
     "#202a5c"
+   ],
+   [
+    "palace ochre",
+    "#c8882c"
    ],
    [
     "white jade",

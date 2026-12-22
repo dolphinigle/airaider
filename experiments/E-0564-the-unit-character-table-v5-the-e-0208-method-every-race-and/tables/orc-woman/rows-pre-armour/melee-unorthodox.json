@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-1",
+  "name": "Orc executioner's-wheel doomherald",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A grandiose orc who swings an executioner's wheel and proclaims the hour of judgement.",
+  "personality": "grandiose, dramatic, fearless, sincere",
+  "expression": "a haughty, burning stare with a slow, ominous smile",
+  "face": "a long, sharp adult face with dusky green skin, high cheekbones, a narrow straight nose and dark lips; slim, pointed white tusks; arched black brows over narrow crimson eyes lined in black; long pointed ears; very long straight black hair with bold red streaks, parted off-centre and falling past the waist",
+  "body": "slender",
+  "bodyText": "tall and willowy with dusky green skin, long legs, a narrow waist, light muscle in the arms and elegant shoulders",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutouts, ragged",
+  "clothes": "a ragged doom-black cape with a tall stiff collar and torn hem, over a floor-length judgement-red gown with a structured, boned bodice, cutouts at both sides of the waist and a slit to mid-thigh; corpse-lilac lining in the cape, a black leather belt with an iron buckle, long black fingerless gloves and black heeled boots",
+  "palette": [
+   [
+    "doom black",
+    "#18121c"
+   ],
+   [
+    "judgement red",
+    "#d11f2f"
+   ],
+   [
+    "corpse lilac",
+    "#b7a6cf"
+   ]
+  ],
+  "kit": "a spoked iron executioner's wheel with short curved blades around its rim, fixed to a shoulder-high black wooden haft",
+  "variant": "bladed execution wheel",
+  "work": "lore: curator who keeps the hall of old war relics and tells visitors the history of each piece"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-2",
+  "name": "Orc beer-barrel barmaid",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A nervous orc barmaid who fights with a beer barrel and apologises for every splash.",
+  "personality": "nervous, kind, hardworking, apologetic",
+  "expression": "a worried, apologetic smile with raised brows and a faint blush",
+  "face": "a soft, round-cheeked adult face with light sage skin, darker green freckles over a short, broad nose, and full lips; small, blunt, rounded tusks; wide bluebell-blue eyes under thick ginger brows; pointed ears that droop a little; long ginger-blonde hair in two loose braids with strands slipping out at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with light sage skin, a full bust, a clear waist, round hips and strong barmaid's forearms",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "maid's dress",
+  "clothes": "a tavern maid's ankle-length ale-brown wool dress with a full skirt, a square neckline over a foam-white blouse and sleeves pushed up to the elbows; a wide foam-white apron tied in a big bow behind, a ruffled white cap, a bluebell-blue neckerchief and sturdy brown ankle boots",
+  "palette": [
+   [
+    "ale brown",
+    "#8e5c2b"
+   ],
+   [
+    "foam",
+    "#fff8e3"
+   ],
+   [
+    "bluebell",
+    "#6f7fd6"
+   ]
+  ],
+  "kit": "a stout oak beer barrel bound with thick iron hoops, with a brass tap and a heavy leather swinging strap",
+  "variant": "iron-hooped beer barrel",
+  "work": "cooking: serves stew, bread and beer in the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-3",
+  "name": "Orc chained-ploughshare bruiser",
+  "archetypeFamily": "scary softie",
+  "twist": "A glaring orc who fights with a great ploughshare and melts whenever a puppy appears.",
+  "personality": "gruff, intimidating, tender-hearted, loyal",
+  "expression": "a fierce glare with a set jaw and heavy, lowered brows",
+  "face": "a broad, square-jawed, handsome adult face with dark olive skin, a strong flat-bridged nose and a wide mouth; big, thick ivory tusks rising over the upper lip; heavy black brows over fierce, deep-set orange eyes; pointed ears with plain steel rings; short, thick black hair standing up in rough spikes",
+  "body": "thick",
+  "bodyText": "heavy-set and powerful with dark olive skin, a soft round belly, broad hips and thighs, wide shoulders and big, strong upper arms",
+  "mark": "",
+  "heightCm": 187,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide one-piece with stockings",
+  "clothes": "a sleeveless one-piece of heavy bull-hide brown leather, cut like short breeches at the thigh, tightly laced up the front with thick dusky-pink cord and fitted close over her belly; a wide belt with plough-steel studs, thick dusky-pink wool stockings to mid-thigh, brown hide wrist guards and steel-toed farm boots; bare arms and shoulders",
+  "palette": [
+   [
+    "bull-hide brown",
+    "#5c2f1f"
+   ],
+   [
+    "dusky pink",
+    "#d99aa5"
+   ],
+   [
+    "plough steel",
+    "#7c8890"
+   ]
+  ],
+  "kit": "a great curved steel ploughshare with a sharpened edge, bolted to a heavy iron chain with a leather-wrapped grip",
+  "variant": "chained ploughshare",
+  "work": "animal-handling: feeds, brushes and yokes the plough oxen in the livestock barn"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-4",
+  "name": "Orc oil-ladle bath-keeper",
+  "archetypeFamily": "onee-san",
+  "twist": "A relaxed, motherly orc bath-keeper who fights with a giant ladle of scalding oil.",
+  "personality": "relaxed, motherly, teasing, unshakeable",
+  "expression": "a warm, knowing smile with soft, half-lowered eyes",
+  "face": "a smooth oval adult face with jade green skin and a dewy sheen, a gently rounded nose, full coral-tinted lips and laugh lines beside the mouth; small, neat, polished tusks; heavy-lidded, gentle amber eyes with long lashes; pointed ears with small coral drop earrings; thick, damp dark-green hair pinned up high with a cedar comb, with wet locks curling at the nape and cheeks",
+  "body": "voluptuous",
+  "bodyText": "tall and full-figured with smooth jade green skin, a very full bust, a soft waist, wide hips, soft strong thighs and firm, rounded arms",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "two-piece, chest band with wrapped skirt",
+  "clothes": "a wide, thickly layered band of steam-white silk wrapped firmly around the chest and knotted at the front, and an opaque deep-coral bath skirt slung low and knotted at one side, falling to the knee with a slit to mid-thigh; a cedar-green twisted cord around the waist, a folded white towel tucked at the back and a thin cedar-green cord on one ankle; bare shoulders, midriff and feet",
+  "palette": [
+   [
+    "steam white",
+    "#eaf1ee"
+   ],
+   [
+    "deep coral",
+    "#e36455"
+   ],
+   [
+    "cedar green",
+    "#3f6f5a"
+   ]
+  ],
+  "kit": "a giant long-handled iron ladle, shoulder-high, its deep bowl full of steaming golden oil, with a cedar-wood grip",
+  "variant": "giant oil ladle",
+  "work": "alchemy: blends bath oils, soaps and soothing salves in the alchemy workshop"
+ }
+]

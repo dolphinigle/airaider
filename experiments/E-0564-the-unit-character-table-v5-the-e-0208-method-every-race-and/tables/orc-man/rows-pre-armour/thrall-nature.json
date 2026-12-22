@@ -1,0 +1,228 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-1",
+  "name": "Orc beet-farmer thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sour old orc beet farmer who grumbles at every harvest and never lets a field fail.",
+  "personality": "sour, dry, stubborn, dependable",
+  "expression": "a dry, unimpressed look, one brow raised, mouth turned down",
+  "face": "a handsome older orc face with grey-green skin, a long straight nose, deep lines beside the mouth and strong cheekbones; small worn tusks; iron-grey hair tied in a low tail, a short grey beard; pale hazel eyes under heavy brows",
+  "body": "mature",
+  "bodyText": "a fit older build, broad straight shoulders, lean working muscle, strong forearms, grey-green skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long coat",
+  "clothes": "a long beet-brown wool field coat, loose and buttoned to the waist, with dull straw patches at the elbows and hem and a sagging collar that leaves the throat open, over loose ash-grey trousers and cracked brown hide boots",
+  "palette": [
+   [
+    "beet brown",
+    "#6b3f3a"
+   ],
+   [
+    "ash grey",
+    "#8b8780"
+   ],
+   [
+    "dull straw",
+    "#b5a273"
+   ]
+  ],
+  "kit": "a round wicker basket of dark red beets with their leaves on",
+  "variant": "beet basket",
+  "work": "Nature: grows and harvests the farm's beets and root crops",
+  "disposition": "Resigned",
+  "before": "A beet farmer who lost his land to debt",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered ring of rough dark iron sits round his neck as a collar, its front smooth and plain all the way round.",
+  "jobPiece": "a wicker basket of beets on one arm",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-2",
+  "name": "Orc sunflower-grower thrall",
+  "archetypeFamily": "genki",
+  "twist": "A hearty orc sunflower grower who sings in the rows and cheers up the whole field crew.",
+  "personality": "hearty, loud, sunny, tireless",
+  "expression": "a wide open-mouthed grin, eyes bright",
+  "face": "a broad, cheerful adult orc face with bright moss-green skin, a wide flat nose, a square jaw and laugh lines; wide blunt tusks; springy copper curls to the ears, clean-shaven; golden-brown eyes",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy chest and thick arms, bright moss-green skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "bare-chested with short trousers",
+  "clothes": "snug dull-ochre sackcloth short trousers rolled at the thigh, held by a twisted earth-brown cloth waistband with nothing hanging from it; chest, belly, legs and feet bare",
+  "palette": [
+   [
+    "dull ochre",
+    "#a9853f"
+   ],
+   [
+    "earth brown",
+    "#5f4630"
+   ],
+   [
+    "faded sunflower yellow",
+    "#d3ab3e"
+   ]
+  ],
+  "kit": "a long-handled farm hoe with a worn iron blade",
+  "variant": "farm hoe",
+  "work": "Nature: sows, hoes and harvests the farm's sunflower rows",
+  "disposition": "Cheerful survivor",
+  "before": "A sunflower grower who led the harvest songs",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a long-handled hoe",
+  "keepsake": "a small faded yellow cloth flower on a wrist cord",
+  "lowerGarment": "snug dull-ochre sackcloth short trousers rolled at the thigh"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-3",
+  "name": "Orc pikeman thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grim orc pikeman who plants young trees now and finds some quiet in the work.",
+  "personality": "grim, quiet, steady, careful",
+  "expression": "a tired, steady gaze, lips closed",
+  "face": "a lean, rugged orc face with dark pine-green skin, hollow cheeks, a strong high-bridged nose and a clean-shaven square chin; straight medium tusks; black hair cropped short with grey temples; tired grey eyes with shadows beneath them",
+  "body": "hunk",
+  "bodyText": "a tall, well-cut soldier's build, broad shoulders, firm chest, narrow waist, dark pine-green skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "long tunic",
+  "clothes": "a straight knee-length tunic cut from a dull pine-dyed wool blanket, with elbow-length sleeves, a frayed hem and a bone-coloured rope belt, over loose soil-brown trousers, the feet wrapped in bone-coloured cloth strips",
+  "palette": [
+   [
+    "dull pine",
+    "#4b5a47"
+   ],
+   [
+    "soil brown",
+    "#5a4636"
+   ],
+   [
+    "bone",
+    "#c9bea5"
+   ]
+  ],
+  "kit": "a young leafy sapling, its roots wrapped in sackcloth",
+  "variant": "wrapped sapling",
+  "work": "Nature: plants and tends young trees for the orchard and windbreaks",
+  "disposition": "Enduring",
+  "before": "A front-rank pikeman in a long border war",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle closes round each wrist, the two joined by a short iron chain.",
+  "jobPiece": "a young sapling with wrapped roots",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-4",
+  "name": "Orc boar-hunter thrall",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A menacing orc marsh boar hunter who tears out tree stumps and growls at every overseer.",
+  "personality": "fierce, proud, blunt, untamed",
+  "expression": "a low glare with bared teeth, brows drawn down",
+  "face": "a fierce, handsome orc face with deep olive-green skin, a heavy brow, a broad nose and a massive jaw; huge curved tusks; three pale claw marks across the cheek and nose; a wild black mane with thick braids and a full black beard; burning amber eyes",
+  "body": "bara",
+  "bodyText": "a towering, massively muscled build, huge shoulders, a deep chest, sculpted abs, thick arms, deep olive-green skin",
+  "mark": "face scar: three pale claw marks across the cheek and nose",
+  "heightCm": 198,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "one-shouldered blanket",
+  "clothes": "a ragged peat-brown blanket with a faded rust border, knotted over one shoulder and falling to the hip, leaving the other shoulder, half the chest and one side of the abs bare, over rough mud-green trousers torn at the shins, feet bare",
+  "palette": [
+   [
+    "peat brown",
+    "#453528"
+   ],
+   [
+    "mud green",
+    "#5c6142"
+   ],
+   [
+    "rust",
+    "#8a4b32"
+   ]
+  ],
+  "kit": "a heavy iron-headed mattock with a thick ash handle",
+  "variant": "heavy mattock",
+  "work": "Nature: clears new farmland, tearing out stumps and breaking hard soil",
+  "disposition": "Menacing",
+  "before": "A boar hunter from a free marsh clan",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "Heavy dark iron bracers cover both forearms and are joined by a thick chain, a riveted iron collar with a smooth, plain front circles his neck, and an iron fetter closes round each ankle with a short chain between them.",
+  "jobPiece": "a heavy mattock",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-5",
+  "name": "Orc seed-breeder thrall",
+  "archetypeFamily": "genius scientist",
+  "twist": "A brilliant orc seed breeder who studies every sprout and forgets his chains while he works.",
+  "personality": "brilliant, curious, single-minded, absent-minded",
+  "expression": "wide, intent eyes and a small fascinated smile",
+  "face": "a clever, striking adult orc face with light sage-green skin, a narrow straight nose, high cheekbones and a clean-shaven strong jaw; neat short tusks; untidy dark-violet hair pushed back from a high forehead; bright green eyes",
+  "body": "bara",
+  "bodyText": "a very big, muscular build, a thick chest, sculpted abs, broad back and large careful hands, light sage-green skin",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the chest and arms",
+  "clothes": "a faded lettuce-green cotton work shirt with small brass buttons, done up to the collarbone and pulled taut over the chest and upper arms, sleeves rolled to the elbow and cuffs soil-stained, tucked into snug umber trousers darned at both knees, with scuffed umber hide shoes",
+  "palette": [
+   [
+    "faded lettuce",
+    "#8fa06c"
+   ],
+   [
+    "umber",
+    "#5d4a36"
+   ],
+   [
+    "brass",
+    "#b08d4a"
+   ]
+  ],
+  "kit": "a shallow wooden tray of green seedlings in small clay pots",
+  "variant": "seedling tray",
+  "work": "Nature: breeds hardier seed and raises seedlings for the farm and garden",
+  "disposition": "Obsessive",
+  "before": "A seed breeder who supplied a duke's gardens",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin cord is tied round one wrist with a small blank wooden tag on it.",
+  "jobPiece": "a shallow wooden tray of seedlings",
+  "keepsake": "a small brass folding magnifier on a neck cord"
+ }
+]

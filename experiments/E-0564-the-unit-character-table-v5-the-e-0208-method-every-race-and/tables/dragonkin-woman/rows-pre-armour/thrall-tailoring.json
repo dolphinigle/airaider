@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-1",
+  "name": "Dragonkin indigo-dyer thrall",
+  "archetypeFamily": "mysterious",
+  "twist": "A quiet, mysterious dragonkin dyer who works the indigo vats alone and keeps her recipes to herself.",
+  "personality": "quiet, guarded, watchful, self-possessed",
+  "expression": "a cool, level gaze under the fringe, lips closed",
+  "face": "an adult dragonkin woman's long oval face with deep umber skin, a straight broad nose, full dark lips and a strong smooth jaw; dark violet eyes with slit pupils, half hidden under a heavy blunt fringe; straight blue-black hair falling past the hips; long smooth blue-black horns swept back low along the head; a few glossy indigo scales at the temples",
+  "body": "voluptuous",
+  "bodyText": "a very full figure with wide hips, soft strong thighs and round shoulders; deep umber skin, indigo scales at the wrists, hands stained faintly blue, a thick blue-black scaled tail",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose ankle-length smock of undyed linen soaked through in patchy stained-indigo blotches, its deep hood fallen back on the shoulders, a high rounded neckline, long sleeves bound at the wrists with faded blue-grey strips, a frayed blue-grey cord tied low at the hips, bare feet",
+  "palette": [
+   [
+    "stained indigo",
+    "#3f4b72"
+   ],
+   [
+    "faded blue-grey",
+    "#7d8899"
+   ],
+   [
+    "undyed linen",
+    "#cfc4ad"
+   ]
+  ],
+  "kit": "a long wooden dye paddle, its blade stained deep indigo and dripping",
+  "variant": "indigo dye paddle",
+  "work": "Tailoring: dyes cloth at the indigo vats",
+  "disposition": "Cold",
+  "before": "A dyer who guarded her guild's secret indigo recipes",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "heavy",
+  "restraint": "A riveted collar of rough dark iron sits round her neck, a chain running down from it to a rough iron manacle on her left wrist and another on her right wrist, and a rough iron fetter on each ankle is joined to the other by a short chain.",
+  "jobPiece": "a long indigo-stained dye paddle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-2",
+  "name": "Dragonkin cushion-maker thrall",
+  "archetypeFamily": "airhead",
+  "twist": "A merry, dreamy dragonkin cushion maker who loves soft things and naps beside her finished work.",
+  "personality": "merry, dreamy, affectionate, easily pleased",
+  "expression": "a sleepy, happy smile with half-lowered eyes",
+  "face": "an adult face with creamy skin, full soft cheeks, a rounded nose and a wide full-lipped mouth; sleepy turquoise eyes with long lashes; strawberry-blonde hair in big bouncy curls past the shoulders; small rose horns that curve inward like the top of a heart; a sprinkle of pink scales at the temples",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, creamy skin, a few pink scales on the forearms, a plump pink-scaled tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "patchwork bandeau and short skirt",
+  "clothes": "a thick padded bandeau of washed-pink and butter-linen quilt scraps held by two cloth bows at the shoulders, a short puffed patchwork skirt with soft blue-grey squares over snug linen shorts, midriff and legs bare, frayed cloth slippers",
+  "palette": [
+   [
+    "washed pink",
+    "#cda09c"
+   ],
+   [
+    "butter linen",
+    "#dccb98"
+   ],
+   [
+    "soft blue-grey",
+    "#94a3ad"
+   ]
+  ],
+  "kit": "a half-stuffed butter-linen cushion with white wool spilling from its open seam",
+  "variant": "half-stuffed cushion",
+  "work": "Tailoring: stuffs and sews cushions and mattresses for the household",
+  "disposition": "Cheerful survivor",
+  "before": "A cushion maker in a market town",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a half-stuffed cushion",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-3",
+  "name": "Dragonkin gown-designer thrall",
+  "archetypeFamily": "aesthete",
+  "twist": "A refined dragonkin gown designer who sighs over coarse cloth and still makes it look magnificent.",
+  "personality": "refined, dramatic, fussy, gifted",
+  "expression": "a pained, elegant look with one brow raised",
+  "face": "a striking adult face with dusky violet-brown skin, long sharp cheekbones, a slim high-bridged nose and full dark lips; heavy-lidded amber eyes; white hair in a sleek asymmetrical bob, jaw-length on one side and collarbone-length on the other; tall spiral plum horns with gold tips; fine plum scales along the temples",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, dusky violet-brown skin, plum scales over one bare shoulder, a long slim plum-scaled tail",
+  "mark": "",
+  "heightCm": 183,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted velvet gown",
+  "clothes": "a moulded black-cherry velvet gown, rubbed and faded at the seams, with a stiff sculpted collar fanning up on one side and the other shoulder bare, tarnished-gold piping down the body, a fluted dusty-rose hem at the knee, snagged elbow-length dusty-rose gloves, scuffed heeled shoes",
+  "palette": [
+   [
+    "faded black cherry",
+    "#6b3a48"
+   ],
+   [
+    "tarnished gold",
+    "#a68c54"
+   ],
+   [
+    "dusty rose",
+    "#c19a98"
+   ]
+  ],
+  "kit": "a pair of long steel dressmaker's shears",
+  "variant": "dressmaker's shears",
+  "work": "Tailoring: designs and cuts gowns and costumes at the cutting table",
+  "disposition": "Dramatic",
+  "before": "A celebrated gown designer at a royal court",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rawhide collar with a short iron chain hanging loose from its front ring sits round her bare neck, and rope is wound round each gloved wrist with a slack length joining the two.",
+  "jobPiece": "dressmaker's shears",
+  "keepsake": "a gold thimble on a dusty-rose ribbon, tied at her waist"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-4",
+  "name": "Dragonkin cloak-maker thrall",
+  "archetypeFamily": "tsundere",
+  "twist": "A grudging dragonkin cloak maker who resents every order and secretly lines the captives' cloaks with wool.",
+  "personality": "resentful, proud, prickly, secretly kind",
+  "expression": "a sharp sideways glare with a faint blush",
+  "face": "an adult face with light tan skin, a firm jaw, a short straight nose and strong slanted brows; sharp red eyes with slit pupils; one small fang showing at the lip; dark blue hair in a tight high tail with blunt bangs; jagged backswept cobalt horns; navy scales at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and firm working arms, light tan skin, navy scales on the forearms, a thick ridged navy tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "stitched blanket jacket and skirt",
+  "clothes": "a snug waist-length jacket-bodice cut from a rust wool blanket, closed down the front with large crossed stitches of undyed yarn, a high folded collar and tight elbow-length sleeves with raw edges, a narrow slate-wool skirt to the knee pleated at one side, undyed wool foot wraps in worn clogs",
+  "palette": [
+   [
+    "blanket rust",
+    "#9a6146"
+   ],
+   [
+    "slate wool",
+    "#6c7480"
+   ],
+   [
+    "undyed wool",
+    "#cabda2"
+   ]
+  ],
+  "kit": "a heavy folded slate-wool cloak with a thick undyed wool lining",
+  "variant": "heavy wool cloak",
+  "work": "Tailoring: sews and lines winter cloaks in the sewing room",
+  "disposition": "Resentful",
+  "before": "A cloak maker in a cold mountain town",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "A broad flat iron collar, its front smooth and plain all the way round, closes over the jacket's folded collar, and a rough iron manacle on each wrist is joined to the other by a short chain.",
+  "jobPiece": "a heavy folded cloak",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-5",
+  "name": "Dragonkin bed-linen-maker thrall",
+  "archetypeFamily": "sweetheart",
+  "twist": "A gentle dragonkin bed-linen maker who joined the household gladly and sews with a full heart.",
+  "personality": "gentle, devoted, warm, steady",
+  "expression": "a soft, open smile with kind eyes",
+  "face": "an adult face with honey-tan skin, an oval shape, a small straight nose and gently curved lips; warm brown eyes; light brown hair falling to the shoulder blades, the upper half tied back in a soft bow; smooth tan horns curling back behind the ears; a few periwinkle scales at the temples",
+  "body": "curvy",
+  "bodyText": "a soft hourglass figure with a full bust, a clear waist and round hips, honey-tan skin, periwinkle scales on the shoulders, a smooth thick periwinkle tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "seamstress's waistcoat with culottes",
+  "clothes": "a worn soft-white linen blouse with a small open collar and full sleeves gathered at the wrist, under a roomy faded-periwinkle sewing waistcoat buttoned to the hip, with rows of little thread pockets and pale-straw stitching; wide ankle-length periwinkle culottes with a darned hem and worn straw-coloured cloth shoes",
+  "palette": [
+   [
+    "faded periwinkle",
+    "#9099bd"
+   ],
+   [
+    "soft white",
+    "#e0dacb"
+   ],
+   [
+    "pale straw",
+    "#cdb987"
+   ]
+  ],
+  "kit": "a neat stack of folded soft-white linen sheets",
+  "variant": "folded linen sheets",
+  "work": "Tailoring: sews, washes and presses the household's bed linen",
+  "disposition": "Willing",
+  "before": "A bed-linen maker for a country inn",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A ribbon-narrow rawhide collar sits loosely round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a stack of folded sheets",
+  "keepsake": "a faded blue ribbon from home, tying back her hair"
+ }
+]

@@ -1,0 +1,163 @@
+[
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-1",
+  "name": "European nodachi wanderer",
+  "archetypeFamily": "cool guy",
+  "twist": "A cool European swordsman who wanders with his long nodachi and never hurries a cut.",
+  "personality": "calm, confident, unhurried, quietly kind",
+  "expression": "relaxed half-lidded gaze, faint smile",
+  "face": "a European face with fair skin, a straight narrow nose, high cheekbones and a clean-shaven, sharp jaw; half-lidded blue eyes under straight dark brows; long black hair in a high tail to the middle of his back, a few loose strands beside his face",
+  "body": "hunk",
+  "bodyText": "tall, well-cut hunk build, broad shoulders, defined chest and abs, narrow waist, fair skin on his bare upper arms",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth",
+  "clothes": "sleeveless dark teal cloth top wrapped tight across the chest and waist so every muscle shows, bare upper arms, black cloth forearm wraps, close-fitting black trousers bound at the shins, flat black boots, a long loose persimmon scarf around the neck",
+  "palette": [
+   [
+    "dark teal",
+    "#165a5f"
+   ],
+   [
+    "black",
+    "#1f2023"
+   ],
+   [
+    "persimmon",
+    "#ee7a3a"
+   ]
+  ],
+  "kit": "a slim, very long nodachi with a black-wrapped grip, a plain round guard and a dark teal scabbard",
+  "variant": "slim nodachi",
+  "work": "artistry: plays slow bamboo flute music for the evening audience",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-2",
+  "name": "European swan knight",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A devoted European swan knight who guards his queen with an elegant zweihander and spotless manners.",
+  "personality": "devoted, courteous, steady, protective, modest",
+  "expression": "warm, attentive look with a gentle smile",
+  "face": "a European face with fair skin, a strong square jaw, a straight nose and a lightly cleft chin, clean-shaven; clear, kind blue eyes under full brows; thick honey-brown hair in soft waves to the shoulder, parted to one side",
+  "body": "bara",
+  "bodyText": "towering bara build, huge shoulders and chest, sculpted abs, thick arms and thighs, smooth-toned fair skin",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "full plate, swan paladin",
+  "clothes": "polished swan-white full plate shaped to his broad chest, a swan embossed on the breastplate, layered feather-shaped shoulder plates, pale gold edges on every piece, white gauntlets and greaves, a long clear-blue cape fastened with two pale gold clasps, no helmet",
+  "palette": [
+   [
+    "swan white",
+    "#f6f7f8"
+   ],
+   [
+    "pale gold",
+    "#dcc88a"
+   ],
+   [
+    "clear blue",
+    "#4f93d8"
+   ]
+  ],
+  "kit": "a bright, polished zweihander with a pale gold wing-shaped crossguard and a blue leather grip",
+  "variant": "parade zweihander",
+  "work": "leadership: steward who runs the company's household and assigns its daily duties",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-3",
+  "name": "European gentleman duelling master",
+  "archetypeFamily": "gentleman",
+  "twist": "A courteous European duelling master who bows to every opponent and only raises his voice once.",
+  "personality": "courteous, composed, patient, firm",
+  "expression": "polite, knowing smile with steady eyes",
+  "face": "a mature European face with fair skin, a long aristocratic nose, lean cheeks and fine lines beside the eyes; sharp hazel eyes under dark grey brows; silver-grey hair combed neatly back, a closely trimmed silver beard and moustache",
+  "body": "mature",
+  "bodyText": "fit mature build, upright and trim, firm chest, squared shoulders, lean strong arms, fair skin",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted duelling officer's tailcoat",
+  "clothes": "tailored dark green military tailcoat with a high collar and two rows of ivory buttons, cut short in front over a fitted ivory waistcoat, old-rose silk sash around the waist, slim ivory breeches, ivory gloves, tall dark green leather boots",
+  "palette": [
+   [
+    "duelling green",
+    "#1e3b2a"
+   ],
+   [
+    "ivory",
+    "#f3ecd9"
+   ],
+   [
+    "old rose",
+    "#c98a98"
+   ]
+  ],
+  "kit": "a long two-handed estoc with a narrow, stiff thrusting blade, a ringed steel guard and an ivory grip",
+  "variant": "two-handed estoc",
+  "work": "lore: scribe who copies and illustrates old fencing manuals for the library",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-4",
+  "name": "Roman scimitar sword dancer",
+  "archetypeFamily": "showman",
+  "twist": "A dazzling Roman sword dancer whose curved great blade moves with the music and the applause.",
+  "personality": "charming, bold, playful, generous, proud",
+  "expression": "dazzling open grin, bright inviting eyes",
+  "face": "a Roman face with fair skin, a strong high-bridged nose, full lips and a rounded, clean-shaven jaw; bright green eyes lined with dark kohl under thick arched brows; long, oiled dark brown curls falling past his shoulders, small gold hoop earrings",
+  "body": "hunk",
+  "bodyText": "supple, muscular hunk build, full chest, cut abs, trim waist, strong dancer's thighs, fair skin with a light sheen of oil",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, sheer dancer's jacket",
+  "clothes": "sheer turquoise hip-length jacket with full sleeves and magenta embroidered edges, worn wide open over a bare chest and abs, a broad gold collar necklace, a narrow magenta belt set with jewels with nothing hanging from it, fitted sun-gold cotton trousers, gold ankle cuffs, soft magenta slippers",
+  "palette": [
+   [
+    "dancer turquoise",
+    "#24b3c0"
+   ],
+   [
+    "sun gold",
+    "#f1bd45"
+   ],
+   [
+    "magenta",
+    "#c42a86"
+   ]
+  ],
+  "kit": "a long, broad-curved two-handed scimitar with a gilded guard and a short magenta tassel on the pommel",
+  "variant": "two-handed scimitar",
+  "work": "roguery: Salon courtier who charms the guests and leads them in dancing",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "southern",
+  "lowerGarment": "fitted sun-gold cotton trousers"
+ }
+]

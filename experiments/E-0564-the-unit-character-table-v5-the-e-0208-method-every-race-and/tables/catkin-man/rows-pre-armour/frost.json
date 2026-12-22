@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-1",
+  "name": "Catkin frost captain",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A strict catkin frost captain whose ice walls are measured, level and never late.",
+  "personality": "strict, precise, punctual, dutiful, fair",
+  "expression": "level, critical stare, mouth set firm",
+  "face": "an adult snow leopard's face, white fur with sharp charcoal rosettes on the brow and cheeks, a pure white muzzle and a grey-pink nose; short black hair growing out of his crown fur, parted neatly at the side; small rounded ears with black backs; strict grey eyes under straight dark brows, a strong square jaw",
+  "body": "hunk",
+  "bodyText": "tall hunk furry build, broad shoulders, firm chest and narrow waist; white fur with crisp charcoal rosettes on the arms and back, plain white furry chest, long thick ringed tail",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted infantry greatcoat",
+  "clothes": "a knee-length arctic-teal wool greatcoat, double-breasted and buttoned to a high dark navy collar, tailored close at the chest and waist, two narrow frost-silver belts, white fur cuffs, dark navy gloves, straight dark navy trousers, polished navy knee boots, a teal peaked cap with a plain silver band and his ears free at the sides",
+  "palette": [
+   [
+    "arctic teal",
+    "#2c7f93"
+   ],
+   [
+    "frost silver",
+    "#d4e2ea"
+   ],
+   [
+    "dark navy",
+    "#18233f"
+   ]
+  ],
+  "kit": "straight, smooth-faced walls of magic ice and a short silver measuring rod with plain notches",
+  "variant": "measured ice walls",
+  "work": "leadership: drill trainer, teaching recruits to march and hold a straight line"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-2",
+  "name": "Catkin snowball fighter",
+  "archetypeFamily": "genki",
+  "twist": "A beaming catkin snowball fighter who slides into battle and makes winter feel like play.",
+  "personality": "cheerful, energetic, friendly, fearless",
+  "expression": "wide open grin, bright eager eyes",
+  "face": "an adult white cat's face with a broad strong jaw and very fluffy cheeks, snow-white fur with a soft cream muzzle and a rosy pink nose; spiky light-blue hair swept up from his crown fur, darker blue at the roots; upright pink-lined ears; big joyful bright-blue eyes, thick pale brows, small white fangs in his grin",
+  "body": "bara",
+  "bodyText": "massive bara furry build, huge shoulders and arms, heavy pecs, sculpted abs and thick thighs; thick snow-white fur, a soft cream furry chest, big fluffy white tail",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with fur capelet and shorts",
+  "clothes": "a short white fur capelet over the shoulders only, edged in berry red and tied at the collar with a berry-red cord, bare chest and abs, snug ice-blue wool shorts ending high on the thigh, a narrow berry-red belt with nothing hanging from it, ice-blue fingerless mittens, chunky white fur snow boots with berry-red laces",
+  "palette": [
+   [
+    "ice blue",
+    "#9fdcf7"
+   ],
+   [
+    "snow",
+    "#ffffff"
+   ],
+   [
+    "berry",
+    "#c22f5e"
+   ]
+  ],
+  "kit": "giant magic snowballs, packed hard and glittering with pale blue frost",
+  "variant": "giant snowballs",
+  "work": "animal handling: feeding the sheep and goats and brushing out their winter coats",
+  "lowerGarment": "snug ice-blue wool shorts"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-3",
+  "name": "Catkin winter warden",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A tired catkin winter warden who has seen every storm and shrugs at the next.",
+  "personality": "weary, dry, unimpressed, dependable",
+  "expression": "half-lidded, unimpressed look, one corner of the mouth down",
+  "face": "an adult lynx's broad face, ash-grey fur with darker smoky streaks on the brow, a pale sleet-white muzzle and a thick pale cheek ruff with black edges; short sleek fur over his crown, no head hair; tall ears with long black tufts; weary yellow eyes with heavy lids and dark rims, a wide blunt nose",
+  "body": "bear",
+  "bodyText": "big, heavy bear furry build, wide shoulders, thick arms and a solid round belly; dense ash-grey fur with faint dark flecks, a shaggy sleet-white furry chest, short black-tipped tail",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "winter hide overcoat",
+  "clothes": "a bulky shin-length dull-violet reindeer-hide overcoat, loose and straight, closed down the front with big bone toggles, a deep hood rimmed in sleet-grey fur with slits for the ears, a thick lamp-orange wool scarf, sleet-grey hide mittens, baggy dark violet trousers, soft hide boots wrapped to the knee in sleet-grey cloth with lamp-orange cords",
+  "palette": [
+   [
+    "dull violet",
+    "#74678c"
+   ],
+   [
+    "sleet",
+    "#bcc4c9"
+   ],
+   [
+    "lamp orange",
+    "#e8933f"
+   ]
+  ],
+  "kit": "slow drifting hailstones and jagged slabs of black ice",
+  "variant": "hail and black ice",
+  "work": "survival: trapping winter game and curing the hides for the camp"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-4",
+  "name": "Catkin ice butler",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A faithful catkin ice butler who shields his lady with snowflake barriers and perfect service.",
+  "personality": "faithful, attentive, polite, composed, protective",
+  "expression": "small courteous smile, alert eyes",
+  "face": "an adult grey cat's handsome round-cheeked face, smooth pale blue-grey fur, a pearl-white muzzle and chin and a dark slate nose; white hair slicked straight back from his crown fur, glossy and neat; tidy medium ears with slate tips; attentive clear blue eyes, fine white brows, long well-combed whiskers",
+  "body": "musclegut",
+  "bodyText": "stout musclegut furry build, big muscles with a big round belly, thick arms and a deep chest; short plush pale blue-grey fur, a pearl-white furry chest and belly, smooth slate-tipped tail",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted waistcoat and shirt",
+  "clothes": "a close ice-teal satin-backed waistcoat buttoned tight over the round belly, a pale primrose linen shirt straining at the chest and upper arms, an aubergine silk neckcloth with a small silver snowflake pin, spotless white gloves, fitted high-waisted aubergine trousers, polished dark aubergine buckled shoes",
+  "palette": [
+   [
+    "ice teal",
+    "#3fb0b0"
+   ],
+   [
+    "pale primrose",
+    "#f3f0b8"
+   ],
+   [
+    "aubergine",
+    "#47285a"
+   ]
+  ],
+  "kit": "broad snowflake-shaped shields of clear magic ice",
+  "variant": "snowflake shields",
+  "work": "tailoring: washing, starching and pressing the company's linen in the laundry"
+ }
+]

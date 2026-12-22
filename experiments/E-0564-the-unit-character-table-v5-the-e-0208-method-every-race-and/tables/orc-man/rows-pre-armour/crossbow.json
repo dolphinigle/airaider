@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-1",
+  "name": "Orc gate-sergeant crossbowman",
+  "archetypeFamily": "jaded cynic",
+  "twist": "An unimpressed orc gate sergeant who has seen every siege and reloads his crossbow anyway.",
+  "personality": "dry, weary, dependable, blunt",
+  "expression": "bored half-lidded stare, one brow slightly raised",
+  "face": "olive-green skin, a broad square face with heavy cheeks and a strong chin, thinning short grey-brown hair combed back from a high forehead, a thick well-kept grey-brown moustache between two blunt medium tusks, bored hazel eyes with laugh lines at the corners, a wide flat nose",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick arms, heavy chest and sturdy legs, olive-green skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted quilted coat straining over the belly",
+  "clothes": "a worn olive hip-length quilted coat buttoned tight over his chest and round belly, its sleeves snug on thick arms, stale-bread linen collar and turned-back cuffs, a loose maroon scarf, a plain brown leather belt, close brown wool hose and scuffed ankle boots",
+  "palette": [
+   [
+    "worn olive",
+    "#707048"
+   ],
+   [
+    "scarf maroon",
+    "#7a2b3a"
+   ],
+   [
+    "stale bread",
+    "#d3bd95"
+   ]
+  ],
+  "kit": "a heavy windlass crossbow with a worn walnut stock and a two-handled crank, a plain leather quiver of thick bolts at the belt",
+  "variant": "heavy windlass crossbow",
+  "work": "cooking: ladles out stew and bread to the company in the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-2",
+  "name": "Orc siege-crossbow guardian",
+  "archetypeFamily": "daddy",
+  "twist": "A protective orc father figure who covers the whole squad with his giant siege crossbow.",
+  "personality": "protective, warm, steady, patient",
+  "expression": "warm, reassuring smile with attentive eyes",
+  "face": "moss-green skin, a broad handsome mature-looking face with a strong brow and full cheeks, thick dark brown hair swept back, a full dark brown beard greying at the chin, large smooth tusks with plain bronze caps, warm gold eyes, a wide straight nose",
+  "body": "bear",
+  "bodyText": "huge, broad and heavy-set, a deep chest and thick solid belly, massive shoulders and forearms, moss-green skin",
+  "mark": "",
+  "heightCm": 196,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "brigandine with a sheepskin collar",
+  "clothes": "a wide sand-coloured brigandine with rows of bronze rivets, a thick cream sheepskin collar, a broad brown leather belly belt, an oak-green wool shirt with the sleeves rolled over bare forearms, roomy oak-green trousers and heavy brown boots",
+  "palette": [
+   [
+    "brigandine sand",
+    "#c9ab74"
+   ],
+   [
+    "sheepskin",
+    "#f5efe2"
+   ],
+   [
+    "oak green",
+    "#3e5c34"
+   ]
+  ],
+  "kit": "a giant siege crossbow with a thick oak stock and broad steel bow arms, a deep leather case of spear-sized bolts at the hip",
+  "variant": "giant siege crossbow",
+  "work": "leadership: trains new recruits to hold a line together as the company's drill trainer"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-3",
+  "name": "Orc grapple-crossbow burglar",
+  "archetypeFamily": "sly rogue",
+  "twist": "A quick-witted orc burglar whose rope-firing crossbow gets him in and out of anything.",
+  "personality": "quick-witted, sly, confident, playful",
+  "expression": "sly sideways smirk, eyes bright with mischief",
+  "face": "smooth slate-green skin, a lean angular young adult face with high cheekbones and a sharp clean-shaven jaw, short tousled black hair with one thin braid falling beside the left ear, small pointed tusks, narrow sly green eyes under arched brows, a small gold hoop in one ear",
+  "body": "hunk",
+  "bodyText": "athletic and well-muscled, a firm chest, wide shoulders, a trim waist and strong climber's thighs, smooth slate-green skin",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced climbing hides",
+  "clothes": "a dark grey matt hide climbing jerkin laced close down the front and both sides, long fitted sleeves ending in fingerless gloves, matching tight hide breeches with straw-coloured rope lacing down the outer legs, a bright orange neck scarf, a slim tool belt and soft grey split-toed boots",
+  "palette": [
+   [
+    "burglar grey",
+    "#3d424a"
+   ],
+   [
+    "scarf orange",
+    "#ee7b30"
+   ],
+   [
+    "rope straw",
+    "#dbc491"
+   ]
+  ],
+  "kit": "a compact crossbow loaded with an iron three-pronged grappling bolt, its straw-coloured rope wound on a wooden reel under the stock, a spare rope coil at the belt",
+  "variant": "rope-firing grapple crossbow",
+  "work": "crafting: twists and splices strong rope in the workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-4",
+  "name": "Masked orc repeating-crossbow marksman",
+  "archetypeFamily": "masked mystery",
+  "twist": "A masked orc marksman whom nobody has heard speak, though his bolts are always on time.",
+  "personality": "silent, watchful, precise, reliable",
+  "expression": "unreadable behind the mask, a steady amber gaze and a still mouth",
+  "face": "a smooth blank iron mask covering his face from brow to upper lip, two narrow eye slits with glowing amber eyes behind them, dark pine-green skin on a heavy square clean-shaven jaw, firm lips, two long pale tusks rising in front of the mask's lower edge, long straight black hair falling out of the hood over both sides of his chest",
+  "body": "bara",
+  "bodyText": "towering and massively muscled, a huge chest, sculpted abs, a thick neck and powerful arms, dark pine-green skin",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "hooded mantle over a long tunic",
+  "clothes": "a broad grey-brown hooded wool mantle hanging loose from wide shoulders to the knees, fastened with one dull amber clasp, a loose iron-grey tunic to mid-shin with a dull amber woven border, a plain dark belt, wrapped dark grey sleeves and tall plain boots",
+  "palette": [
+   [
+    "mantle taupe",
+    "#85786c"
+   ],
+   [
+    "mask iron",
+    "#50565e"
+   ],
+   [
+    "dull amber",
+    "#bd8a35"
+   ]
+  ],
+  "kit": "a slim black repeating crossbow with a top-mounted wooden bolt box and a long cocking lever, two spare bolt boxes at the belt",
+  "variant": "slim repeating crossbow",
+  "work": "alchemy: measures and bottles oils and salves in the alchemy workshop"
+ }
+]

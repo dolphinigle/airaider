@@ -1,0 +1,162 @@
+[
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-1",
+  "name": "Japanese battle-lute player",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Japanese whose three-stringed lute sends cutting notes and lets no one hurry him.",
+  "personality": "silent, patient, steady, proud",
+  "expression": "calm and level, lips closed",
+  "face": "a Japanese face with light tan skin, a long straight nose, high flat cheekbones and a firm clean-shaven jaw; quiet hazel single-lidded eyes under straight dark brows; long dark brown hair tied low at the nape, a few strands loose at the temples",
+  "body": "hunk",
+  "bodyText": "tall, broad-shouldered muscular build, defined chest and abs, strong forearms, light tan skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "pleated musician's mantle",
+  "clothes": "a pleated light rain-violet musician's mantle falling loose from the shoulders to the knees, a wrapped soft grey neckcloth, a dark moss under-tunic with a lute-amber cord belt, wide dark moss trousers tied at the ankles, plain black cloth shoes; only his face, hands and wrists show",
+  "palette": [
+   [
+    "light rain violet",
+    "#a58ad6"
+   ],
+   [
+    "lute amber",
+    "#c87a24"
+   ],
+   [
+    "dark moss",
+    "#35401f"
+   ]
+  ],
+  "kit": "a long-necked three-stringed lute with a square amber-wood body and a broad fan-shaped plectrum, its notes flying out as thin curved blades of violet light",
+  "variant": "blade-note lute",
+  "work": "Artistry: plays slow lute music for the evening audience at the stage",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-2",
+  "name": "Japanese woodblock print mage",
+  "archetypeFamily": "craftsman",
+  "twist": "A proud Japanese woodblock printer whose carved waves and cranes leap living from the page.",
+  "personality": "proud, skilled, exacting, warm-hearted",
+  "expression": "a keen look and a small satisfied smile",
+  "face": "a Japanese face with light tan skin, a broad square jaw, a strong wide nose and full cheekbones; keen brown eyes under thick black brows; black short thick hair brushed up from the forehead and a neatly trimmed black moustache",
+  "body": "bara",
+  "bodyText": "massive, heavily muscled build, huge chest and shoulders, sculpted abs, thick forearms and big hands, light tan skin",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "printer's work robe",
+  "clothes": "a roomy print-blue cotton work robe crossed at the chest and reaching the knees, its ink-spotted wide sleeves tied back with sunrise-pink cords to bare his thick forearms, a wood-brown cloth belt with carving-tool loops, loose wood-brown trousers and straw sandals",
+  "palette": [
+   [
+    "print blue",
+    "#2f6db5"
+   ],
+   [
+    "block wood",
+    "#c49461"
+   ],
+   [
+    "sunrise pink",
+    "#f6a3a0"
+   ]
+  ],
+  "kit": "a carved cherrywood printing block and a round flat rubbing pad, with living blue waves and small pink-tinted paper cranes springing from his picture prints",
+  "variant": "living woodblock prints",
+  "work": "Crafting: carves and planes wooden blocks, trays and boards in the workshop",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-3",
+  "name": "Chinese perfume mage",
+  "archetypeFamily": "lecher",
+  "twist": "An openly thirsty Chinese perfume mage whose scented mist makes everyone as warm as he is.",
+  "personality": "lustful, shameless, charming, generous",
+  "expression": "flushed cheeks, a hungry half-lidded gaze and a slow smile",
+  "face": "a Chinese face with light tan skin warmly flushed over the cheeks, a sculpted nose, full lips and a smooth strong jaw; hungry amber eyes with long dark lashes, heavy-lidded; wavy dark wine-red hair falling loose to the shoulders",
+  "body": "hunk",
+  "bodyText": "muscular, well-shaped build, full firm chest, clear abs, round bare shoulders, warm light tan skin with a soft sheen of scented oil",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sheer off-shoulder robe, open chest",
+  "clothes": "a sheer amber silk robe patterned with musk-rose blossoms, slipped off both shoulders and open to the waist over a bare chest and abs, a wide sultry-plum sash hung with small gold bells, loose opaque plum silk trousers gathered at the ankles, soft plum slippers",
+  "palette": [
+   [
+    "amber scent",
+    "#e09a3a"
+   ],
+   [
+    "sultry plum",
+    "#7b2456"
+   ],
+   [
+    "musk rose",
+    "#e8a5b5"
+   ]
+  ],
+  "kit": "a large cut-crystal perfume flask with a silk-tasselled squeeze bulb, breathing out curling rose-gold enchanted mist",
+  "variant": "enchanted perfume mist",
+  "work": "Alchemy: blends scented oils, soaps and massage salves in the alchemy workshop",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-4",
+  "name": "Chinese mask-changing conjurer",
+  "archetypeFamily": "bad boy",
+  "twist": "A cheeky Chinese street conjurer who changes masks in a blink and borrows your purse.",
+  "personality": "cheeky, bold, quick-witted, unruly",
+  "expression": "a crooked, daring grin with one brow raised",
+  "face": "a Chinese face with fair skin, a narrow pointed chin, sharp cheekbones and a slim straight nose; grinning dark brown upturned eyes under slanted brows; black hair in a short rakish tail, choppy loose strands over the forehead; a small gold hoop in one ear",
+  "body": "lean",
+  "bodyText": "lean, wiry build, tight flat abs, narrow waist, quick slim hands, fair skin",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "costume",
+  "clothingSubtype": "face-changer's stage costume",
+  "clothes": "a bright stage-green silk cape to the hips with a stiff yellow-edged collar, a close trick-black crossover stage jacket with green cuffs, a broad mask-yellow stage sash with two painted masks fixed at the hip, slim black trousers and soft black ankle boots; his own face uncovered",
+  "palette": [
+   [
+    "stage green",
+    "#12a150"
+   ],
+   [
+    "mask yellow",
+    "#ffd319"
+   ],
+   [
+    "trick black",
+    "#221a2b"
+   ]
+  ],
+  "kit": "a fan of thin painted silk spell masks in yellow, green and black, each with a different fierce face and its own coloured glow",
+  "variant": "face-changing masks",
+  "work": "Artistry: performs mask changes, juggling and sleight-of-hand tricks for the stage crowd",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ }
+]

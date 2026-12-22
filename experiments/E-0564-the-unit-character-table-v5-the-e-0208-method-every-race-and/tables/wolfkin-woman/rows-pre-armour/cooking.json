@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-1",
+  "name": "Wolfkin sugar-spinning confectioner",
+  "archetypeFamily": "kuudere",
+  "twist": "A silent, precise wolfkin confectioner who spins sugar into flawless shapes and never shows her pride.",
+  "personality": "silent, precise, patient, secretly proud",
+  "expression": "cool and level, lips closed, eyes intent",
+  "face": "porcelain-fair skin, a refined adult face with high cheekbones, a straight slim nose and a small composed mouth; ice-blue eyes with pale lashes; silver hair in a blunt chin-length bob with a straight fringe; upright white wolf ears with pale grey inner fur",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, slim steady hands; porcelain-fair skin; a smooth, full white wolf tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "tight coat-dress",
+  "clothes": "a long ice-white confectioner's coat-dress in smooth heavy cotton, cut close from shoulder to ankle and buttoned all the way down with small silver buttons, a high mint-edged collar, narrow fitted sleeves with mint cuffs, a slim pale mint apron panel hanging behind from a silver-grey waistband, white heeled ankle boots",
+  "palette": [
+   [
+    "ice white",
+    "#eef3f6"
+   ],
+   [
+    "pale mint",
+    "#b9dccb"
+   ],
+   [
+    "silver",
+    "#a9b0b8"
+   ]
+  ],
+  "kit": "a small copper sugar pan with a pouring lip and a fine wire whisk trailing threads of spun sugar",
+  "variant": "sugar pan, whisk",
+  "work": "Cooking: spins sugar and makes the sweets and fine desserts in the kitchen"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-2",
+  "name": "Wolfkin breakfast porridge cook",
+  "archetypeFamily": "dandere",
+  "twist": "A shy wolfkin who stirs the breakfast porridge before dawn and adds extra honey for tired faces.",
+  "personality": "shy, gentle, observant, caring",
+  "expression": "a small bashful smile, a faint blush, eyes a little lowered",
+  "face": "fair skin with a faint blush, a soft oval adult face with full cheeks, a rounded nose and a tender mouth; large lavender-grey eyes, one half hidden; soft mouse-brown hair falling over one eye and gathered in a low braid over her shoulder; light brown wolf ears, slightly lowered, on either side of her headscarf",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, soft arms; fair skin; a fluffy light brown wolf tail",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "cook's dress",
+  "clothes": "a loose oatmeal-coloured linen cook's dress to mid-calf with long gathered sleeves and a small round collar, a full lavender apron tied in a big bow behind, a matching lavender headscarf with the ears free, honey-yellow stitching at cuffs and hem, thick cream stockings and soft brown leather shoes",
+  "palette": [
+   [
+    "oatmeal",
+    "#dccdae"
+   ],
+   [
+    "lavender",
+    "#a793c4"
+   ],
+   [
+    "honey",
+    "#d99a32"
+   ]
+  ],
+  "kit": "a round-bellied porridge pot, a long wooden spoon and a small honey jar with a wooden dipper",
+  "variant": "porridge pot, spoon",
+  "work": "Cooking: makes the early porridge and serves breakfast in the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-3",
+  "name": "Wolfkin sausage maker",
+  "archetypeFamily": "tomboy",
+  "twist": "An easy-going wolfkin sausage maker who feeds the lads, steals a bite and joins their games.",
+  "personality": "easy-going, sporty, friendly, always hungry",
+  "expression": "a broad, lopsided grin, bright relaxed eyes",
+  "face": "warm brown skin, a handsome adult face with a firm jaw, a broad straight nose, thick dark brows and a wide mouth; light amber eyes; short tousled black hair pushed back off her forehead; black wolf ears, one tipped sideways",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, strong forearms, a flat defined stomach, strong thighs; warm brown skin; a bushy black wolf tail with a grey tip",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with short apron and breeches",
+  "clothes": "a sleeveless cropped cotton shirt in wide butcher-blue and white stripes, cut off above a bare midriff, arms and shoulders bare, a short white butcher's apron tied low at the waist over snug butcher-blue knee breeches, a paprika-red neckerchief, a wide brown leather belt, bare calves and sturdy low boots",
+  "palette": [
+   [
+    "butcher blue",
+    "#4a6f9d"
+   ],
+   [
+    "white",
+    "#f4f1e8"
+   ],
+   [
+    "paprika",
+    "#c6512e"
+   ]
+  ],
+  "kit": "a hand-cranked iron sausage press, a string of fresh sausages and a long carving knife",
+  "variant": "sausage press, carving knife",
+  "work": "Cooking: grinds, seasons and stuffs the sausages in the kitchen"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-4",
+  "name": "Wolfkin flaming-skillet star",
+  "archetypeFamily": "idol / diva",
+  "twist": "A dazzling wolfkin who cooks flaming skillets beside the tables and blows kisses to the hungry crowd.",
+  "personality": "dazzling, confident, flirtatious, generous",
+  "expression": "a radiant, inviting smile, sparkling half-lowered eyes",
+  "face": "glowing bronze skin, a glamorous adult face with full glossy lips, sculpted cheekbones and arched brows; long-lashed golden eyes; glossy dark-cherry curls pinned to one side with a gold comb and spilling over one shoulder; sleek mahogany wolf ears with small gold hoop earrings",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a defined waist, wide hips, soft strong thighs, smooth round shoulders; glowing bronze skin; a thick, glossy mahogany wolf tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "keyhole qipao with side slits",
+  "clothes": "a straight royal-violet silk qipao to the ankle with a high flame-orange collar, an almond-shaped keyhole showing cleavage, tiny cap sleeves, knotted orange fastenings running aslant from the collar, embroidered flames climbing from the hem and a slit to mid-thigh on both sides over a pale blush silk lining, a folded blush serving cloth tucked at one hip, bare arms, flame-orange heeled shoes",
+  "palette": [
+   [
+    "royal violet",
+    "#692da5"
+   ],
+   [
+    "flame orange",
+    "#ff822d"
+   ],
+   [
+    "pale blush",
+    "#facdd7"
+   ]
+  ],
+  "kit": "a long-handled iron skillet with tall orange flames leaping from the pan and a small brandy flask",
+  "variant": "long-handled flaming skillet",
+  "work": "Cooking: finishes flaming dishes beside the tables in the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-5",
+  "name": "Wolfkin smokehouse pit-master",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A slow, easy-going wolfkin pit-master who smokes meat all day and never hurries a fire.",
+  "personality": "easy-going, patient, warm, unhurried",
+  "expression": "a lazy, contented half-smile under heavy lids",
+  "face": "a broad, full adult face with deep brown skin, wide high cheekbones, a soft rounded nose, full lips with a small beauty mark beside the mouth and gently sloping brows; heavy-lidded warm gold eyes with thick dark lashes; thick springy honey-blonde curls piled high in a loose, lopsided bun with a few curls loose at the temples; tall sandy-tan wolf ears, relaxed and slightly turned out",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and soft strong arms; deep brown skin; a thick, bushy sandy-tan wolf tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sleeveless wrap dress with deep V and thigh slit",
+  "clothes": "a sleeveless ember-peach linen wrap-front kitchen dress crossed in a deep V to the waist and fastened with a wide smoke-blue cloth sash, bare shoulders and arms, the calf-length skirt slit to mid-thigh on one side, a heavy hickory-brown leather half-apron tied low over the skirt, smoke-blue headband under the bun, low brown leather boots",
+  "palette": [
+   [
+    "hickory",
+    "#6b4329"
+   ],
+   [
+    "ember peach",
+    "#f2a07b"
+   ],
+   [
+    "smoke blue",
+    "#7a8ea3"
+   ]
+  ],
+  "kit": "a long two-tined iron basting fork and a lidded black iron smoke pot with thin curls of hickory smoke rising from its vents",
+  "variant": "basting fork and smoke pot",
+  "work": "Cooking: smokes and slow-roasts the meat for the mess hall"
+ }
+]

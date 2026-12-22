@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-1",
+  "name": "Roman standard officer",
+  "archetypeFamily": "blind loyalist",
+  "twist": "An unquestioning Roman standard officer who repeats her commander's orders and carries out every one.",
+  "personality": "loyal, obedient, disciplined, earnest, tireless",
+  "expression": "steady, attentive and completely certain",
+  "face": "a Roman face, adult and clean-cut, fair skin, a straight high-bridged nose, level dark brows, a firm small mouth, steady dark brown eyes, black hair in a short neat bob that ends at the jaw, tucked behind both ears",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, straight shoulders, fair skin",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "military",
+  "clothingSubtype": "infantry, fitted tunic coat",
+  "clothes": "a fitted legion-green wool tunic coat buttoned to the throat with pale blue collar, cuffs and lapel facings and copper-red piping, two pale blue belts crossed over the chest with a copper buckle, a straight green skirt to mid-calf, buttoned pale blue gaiters over black shoes",
+  "palette": [
+   [
+    "legion green",
+    "#3d5a2a"
+   ],
+   [
+    "facing blue",
+    "#bcd4ee"
+   ],
+   [
+    "copper red",
+    "#c2502e"
+   ]
+  ],
+  "kit": "a short wooden drill baton with copper caps and a flat green leather order case on a strap",
+  "variant": "baton, order case",
+  "work": "Leadership: drill trainer, passes on the commander's orders and drills the recruits in step",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-2",
+  "name": "European recruiting hostess",
+  "archetypeFamily": "airhead",
+  "twist": "A sunny, forgetful European hostess who signs up recruits because she likes their faces.",
+  "personality": "sunny, forgetful, friendly, trusting, generous",
+  "expression": "a wide, open smile with bright, slightly lost eyes",
+  "face": "a European face, adult and soft-featured, rosy fair skin, full cheeks with dimples, a small upturned nose, full pink lips, round blue eyes under light arched brows, wheat-gold hair in fluffy long curls past the shoulders with a cherry-pink ribbon at one side",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, round bare shoulders, rosy fair skin",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder dress with cleavage and slit",
+  "clothes": "a sky-blue satin tea dress with a boned bodice, a heart-shaped neckline and bare shoulders, short puffed cream sleeves worn low on the arms, a cherry-pink waist sash, a full skirt with whipped-cream ruffles and a side slit to mid-thigh, white stockings and cherry-pink heeled shoes",
+  "palette": [
+   [
+    "sky",
+    "#8ec7f0"
+   ],
+   [
+    "whipped cream",
+    "#fff6e6"
+   ],
+   [
+    "cherry pink",
+    "#e4577d"
+   ]
+  ],
+  "kit": "a small brass table bell and a white china bowl full of wrapped sweets",
+  "variant": "bell, sweets bowl",
+  "work": "Leadership: recruiter, welcomes newcomers at the recruiting table and signs them up",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-3",
+  "name": "European castle chamberlain",
+  "archetypeFamily": "schemer",
+  "twist": "A courteous European chamberlain who assigns every duty and quietly owns everyone's gratitude.",
+  "personality": "courteous, patient, calculating, observant, ambitious",
+  "expression": "a small, polite smile and half-lowered, watchful eyes",
+  "face": "a European face, adult and elegant, pale skin, a long oval shape with high cheekbones, a slim pointed nose, thin curved lips in dark plum, narrow green eyes under fine sharp brows, dark brown braids coiled in a smooth crown and fixed with long gold pins",
+  "body": "slender",
+  "bodyText": "very tall and willowy, a long neck, long legs, a narrow waist, slim arms, pale skin",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "side-fastened scale-silk tunic with leggings",
+  "clothes": "a tight bronze-green silk tunic woven in a fine scale pattern, fastened from shoulder to hip down the right side with small gold scale clasps and ending in a sharp slanted hem at the hip, a tall stiff ritual-gold collar, close sleeves under engraved gold wrist cuffs, skintight black-plum leggings with a thin gold line down each side and pointed black-plum ankle boots",
+  "palette": [
+   [
+    "bronze green",
+    "#4d6a4a"
+   ],
+   [
+    "ritual gold",
+    "#cfa23b"
+   ],
+   [
+    "black plum",
+    "#2c1628"
+   ]
+  ],
+  "kit": "a small lacquered seal box with gold corners and a rolled duty roster marked only in tally strokes",
+  "variant": "seal box, roster",
+  "work": "Leadership: steward, assigns the household's duties and seals the rosters",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-4",
+  "name": "Roman head steward",
+  "archetypeFamily": "onee-san",
+  "twist": "A calm, affectionate Roman head steward who scolds tired officers to bed and manages everything.",
+  "personality": "calm, affectionate, capable, teasing, protective",
+  "expression": "a warm, knowing smile with one brow slightly raised",
+  "face": "a Roman face, a mature adult beauty, warm ivory skin, a softly arched nose, full lips, faint laugh lines, warm brown eyes with heavy lashes, mahogany hair in a thick loose side braid over one shoulder with soft strands at the temples",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, a clear waist, rounded arms, warm ivory skin",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "steward's waistcoat-gown",
+  "clothes": "a pearl-grey wool steward's gown with a fitted waistcoat bodice fastened by two rows of dark steel buttons, a wine silk cravat at the throat, close sleeves turned back to the elbow over wine lining, a smooth skirt fitted at the top and easing out to the ankle, a dark steel belt with a key hook, low black boots",
+  "palette": [
+   [
+    "pearl grey",
+    "#c5c4c8"
+   ],
+   [
+    "wine",
+    "#6f1f3c"
+   ],
+   [
+    "dark steel",
+    "#3c4450"
+   ]
+  ],
+  "kit": "a large iron ring of household keys and a thick wine-red ledger with a plain cover",
+  "variant": "key ring, ledger",
+  "work": "Leadership: steward, runs the officers' house, its stores, keys and staff",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-5",
+  "name": "European black-plate drill trainer",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A grandiose European drill trainer who recruits soldiers for a destiny only she has read.",
+  "personality": "theatrical, proud, passionate, brave, sincere",
+  "expression": "a bold, dramatic smirk with one blazing eye",
+  "face": "a European face, adult and striking, pale skin, a sharp chin, a fine straight nose, dark red lips, strong slanted brows, red-brown eyes, long burgundy-black hair with a heavy sweep of fringe that covers her left eye and loose ends down to the waist",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, firm legs, pale skin",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "armored",
+  "clothingSubtype": "black fluted half-plate",
+  "clothes": "black steel half-plate with sharp fluted ridges, a fitted breastplate, pointed shoulder plates and full gauntlets, a short black cape lined in crimson and clasped at one shoulder, a pleated ash-lilac arming skirt to the knee with a crimson hem, black hose and plated knee boots",
+  "palette": [
+   [
+    "black steel",
+    "#23242b"
+   ],
+   [
+    "crimson",
+    "#c01830"
+   ],
+   [
+    "ash lilac",
+    "#a79bb5"
+   ]
+  ],
+  "kit": "an ornate black marshal's baton with silver bands and a crimson glass tip",
+  "variant": "marshal's baton",
+  "work": "Leadership: drill trainer, recruits new soldiers and drills them in the ranks",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ }
+]

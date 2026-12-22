@@ -15,7 +15,7 @@
   "mark": "",
   "heightCm": 189,
   "bulge": "none",
-  "clothingFamily": "armored",
+  "clothingFamily": "armored, heavy",
   "clothingSubtype": "full mail with cloak",
   "clothes": "a long-sleeved dark steel-grey mail shirt to mid-thigh, drawn in at the waist by a wide black leather belt so it lies close over his chest, a plain open-faced iron helm with a short nose guard, a heavy deep-blue wool cloak pinned at one shoulder with a round iron brooch, dark grey wool trousers, white wool leg wraps and black leather boots",
   "palette": [
@@ -56,22 +56,22 @@
   "mark": "",
   "heightCm": 186,
   "bulge": "large",
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "bare-chested with hide trunks",
-  "clothes": "bare-chested under three heavy strings of carved bone beads, thick grey-brown wolf-fur bracers on both forearms, low-slung tan raw-hide trunks laced at both sides and snug across the front, a narrow plain hide belt with nothing hanging from it, bare legs and low grey-brown wolf-fur boots",
-  "lowerGarment": "low-slung tan raw-hide trunks laced at both sides and snug across the front",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "studded leather, sleeveless raider's jerkin, wolfkin dress",
+  "clothes": "a sleeveless jerkin of thick tan leather set with large round iron studs, buckled shut down the front with three wide straps over his broad chest and belly and ending at the waist, a bold war-paint-blue zigzag painted across the chest, a grey-brown wolf-fur collar with a string of carved bone beads, big arms bare above wolf-fur bracers, low-slung tan raw-hide trunks laced at both sides, a narrow plain hide belt with nothing hanging from it, bare legs and low grey-brown wolf-fur boots",
+  "lowerGarment": "low-slung tan raw-hide trunks laced at both sides",
   "palette": [
    [
-    "wolf pelt",
-    "#8e8375"
+    "raw hide",
+    "#c08a55"
    ],
    [
     "blue war paint",
     "#2a4fb8"
    ],
    [
-    "raw hide",
-    "#c08a55"
+    "wolf pelt",
+    "#8e8375"
    ]
   ],
   "kit": "a heavy mace with a knobbed whalebone head on a hide-wrapped haft and an oval shield of stretched raw hide rimmed with wolf fur",
@@ -139,9 +139,9 @@
   "mark": "",
   "heightCm": 183,
   "bulge": "none",
-  "clothingFamily": "armored",
-  "clothingSubtype": "half-plate with surcoat",
-  "clothes": "simple, brightly polished steel half-plate with round shoulder plates, full arm plates and gauntlets, a sleeveless white surcoat belted over the breastplate and cut short at the hip, a soft green wool scarf around the neck, fitted white breeches, steel knee guards and tall brown leather boots",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "full plate, plain squire's plate, western dress",
+  "clothes": "simple, brightly polished steel full plate with no ornament, a smooth round breastplate over his big chest, plain ball-shaped shoulder plates, full arm plates with mitten gauntlets, a short steel hoop skirt over a white cloth skirt to mid-thigh, plain thigh plates, round knee guards, greaves and blunt round-toed steel shoes, brown leather straps and buckles showing at the sides, a soft green wool scarf around the neck; head bare",
   "palette": [
    [
     "bright plate",

@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-1",
+  "name": "Slavic dumpling cook",
+  "archetypeFamily": "onee-san",
+  "twist": "A motherly Slavic who folds dumplings by the hundred and teases anyone who leaves hungry.",
+  "personality": "warm, teasing, capable, generous",
+  "expression": "a fond, knowing smile with one eyebrow raised",
+  "face": "a Slavic face, a grown woman's, with fair skin and warm pink cheeks, broad high cheekbones, a soft rounded jaw, a full lower lip and kind blue eyes with light lashes; light brown-blond hair in one thick braid over her shoulder, a few wisps loose at the temples under a flowered headscarf",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs and rounded forearms firm from kneading, fair skin with a warm flush",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "cook's blouse and pinafore",
+  "clothes": "a roomy flour-white linen cook's blouse with full sleeves gathered at the wrists, under an ankle-length periwinkle pinafore with wide shoulder straps and bands of sunflower-yellow and white flower embroidery at the chest and hem, a sunflower-yellow woven belt, a periwinkle headscarf printed with white flowers and knotted at the nape, soft brown leather boots",
+  "palette": [
+   [
+    "flour white",
+    "#faf6ec"
+   ],
+   [
+    "periwinkle",
+    "#7a8ad8"
+   ],
+   [
+    "sunflower",
+    "#f2c43a"
+   ]
+  ],
+  "kit": "a long wooden rolling pin and a round dumpling board with rows of folded dumplings",
+  "variant": "dumpling rolling pin",
+  "work": "Cooking: folds and boils dumplings for the mess hall",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-2",
+  "name": "Nordic smokehouse widow",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A sober Nordic war widow who smokes hams through the night because sleep comes slowly.",
+  "personality": "sober, quiet, steady, dutiful",
+  "expression": "a tired, level gaze with the faintest softness at the mouth",
+  "face": "a Nordic face, handsome and mature, with pale cool skin, a long straight nose, hollowed cheeks under high wide cheekbones, a firm unsmiling mouth and deep-set tired grey eyes with faint shadows beneath; iron-ash hair parted in the middle and drawn into a low knotted bun",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, lean capable forearms, pale skin",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted knitted dress",
+  "clothes": "a close-fitting smoke-grey fine-knit wool dress to the mid-calf with a high round neck, its long sleeves rolled above the elbow, a heavy oxblood leather half-apron buckled low at the waist, a plain straw-coloured linen kerchief tucked at the throat, dark wool stockings and oxblood ankle boots",
+  "palette": [
+   [
+    "smoke grey",
+    "#75797d"
+   ],
+   [
+    "oxblood",
+    "#5f1f22"
+   ],
+   [
+    "straw",
+    "#d8bd7a"
+   ]
+  ],
+  "kit": "a pair of iron smokehouse hooks with a smoked ham and a long narrow carving knife",
+  "variant": "ham hooks and carving knife",
+  "work": "Cooking: smokes and carves hams for the company kitchen",
+  "heritage": "nordic",
+  "skin": "pale",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-3",
+  "name": "Nordic flame-pan fish cook",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A fiery Nordic who fries fish over roaring flames and treats every supper like a battle.",
+  "personality": "fiery, loud, fearless, big-hearted",
+  "expression": "a fierce, open grin with blazing eyes",
+  "face": "a Nordic face, strong and adult, with ruddy skin, a square jaw, broad high cheekbones, a short straight nose, thick copper brows and fierce amber-green eyes; copper-red hair in rough spikes down to the shoulders, pushed up by a wide sea-green cloth headband",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, strong arms, a defined bare midriff and powerful thighs, ruddy skin with a sheen of heat",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bib top with short kilt",
+  "clothes": "a black leather bib top held by thick straps through iron rings at the collar and ribs, leaving the shoulders, back and waist bare, a low-slung short flame-orange hide kilt with iron studs over snug black shorts, a broad black belt with an iron ring buckle, sea-green cloth wraps on both forearms, heavy black hide boots to the mid-calf",
+  "palette": [
+   [
+    "flame orange",
+    "#ee6a1f"
+   ],
+   [
+    "black iron",
+    "#26262a"
+   ],
+   [
+    "sea green",
+    "#3f9c8c"
+   ]
+  ],
+  "kit": "a huge long-handled iron frying pan with whole fish sizzling in it",
+  "variant": "giant frying pan",
+  "work": "Cooking: fries fish for the mess hall over high flames",
+  "heritage": "nordic",
+  "skin": "ruddy",
+  "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-4",
+  "name": "Slavic cherry-wine sauce maker",
+  "archetypeFamily": "femme fatale",
+  "twist": "A sultry Slavic sauce maker whose low voice and dark cherry wine soften every stubborn guest.",
+  "personality": "sultry, patient, confident, persuasive",
+  "expression": "a slow half-smile under lowered lashes",
+  "face": "a Slavic face, mature and striking, with pale smooth skin, sharply cut high cheekbones, a narrow chin, full lips painted dark cherry and heavy-lidded smoky grey eyes; glossy dark auburn hair in deep waves falling over one eye and past her shoulders",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a narrow waist, wide hips and soft strong thighs, pale bare shoulders and arms",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced corset bodice with sheath skirt",
+  "clothes": "a boned dark-emerald satin bodice laced up the front with cherry-red ribbon, with wide shoulder straps and a low square neckline, a narrow matching emerald satin skirt fitted close to the ankle with a short walking slit at the back, a small black half-apron edged in cherry-red lace, a gold chain belt and gold drop earrings, black heeled ankle boots",
+  "palette": [
+   [
+    "dark emerald",
+    "#14533f"
+   ],
+   [
+    "cherry red",
+    "#b01e32"
+   ],
+   [
+    "gold",
+    "#d9b24a"
+   ]
+  ],
+  "kit": "a small copper saucepan of dark cherry wine sauce and a long gilded tasting ladle",
+  "variant": "saucepan and tasting ladle",
+  "work": "Cooking: simmers the sauces and wine reductions for the kitchen's best tables",
+  "heritage": "slavic",
+  "skin": "pale",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-5",
+  "name": "Nordic berry-waffle baker",
+  "archetypeFamily": "sweetheart",
+  "twist": "A tender Nordic who bakes berry waffles every morning and saves a warm one for everybody.",
+  "personality": "tender, thoughtful, cheerful, devoted",
+  "expression": "a gentle, bright smile with softly crinkled eyes",
+  "face": "a Nordic face, a grown woman's, with fair skin freckled across the nose and cheeks, an oval jaw, a small upturned nose, softly arched brows, rosy lips and gentle blue eyes; golden-blond hair in two low buns at the nape with loose curls beside the cheeks",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, fair freckled shoulders and soft arms",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder blouse with laced bodice",
+  "clothes": "a mint-cream cotton blouse with short puffed sleeves worn off both shoulders, a fitted lingonberry-red bodice laced in front with waffle-gold cord, a full lingonberry skirt to the knee under a mint-cream apron with a scalloped gold-stitched hem, white knitted stockings and tan buckled leather shoes",
+  "palette": [
+   [
+    "lingonberry",
+    "#c2334f"
+   ],
+   [
+    "waffle gold",
+    "#d9a05b"
+   ],
+   [
+    "mint cream",
+    "#cdeedd"
+   ]
+  ],
+  "kit": "a long-handled cast-iron waffle iron and a small bowl of lingonberries",
+  "variant": "long-handled waffle iron",
+  "work": "Cooking: bakes the morning waffles and berry sweets for the mess hall",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern"
+ }
+]

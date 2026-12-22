@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-1",
+  "name": "Dragonkin mountain goat hunter",
+  "archetypeFamily": "free spirit",
+  "twist": "A carefree dragonkin goat hunter who knows every ridge of her mountains and takes orders from nobody.",
+  "personality": "carefree, independent, good-humoured, sure-footed",
+  "expression": "an easy, open smile with bright, narrowed eyes",
+  "face": "an adult face with sun-brown skin and a warm flush over high round cheekbones; long, wavy dark copper hair, loose and windblown, parted off-centre; windswept twisted horns in sandy brown, curving back from the temples; smiling hazel eyes with slit pupils, thick straight brows, a wide mouth; a few small green scales at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, strong walker's legs; sun-brown skin, a scatter of green scales on the shoulders, a thick green scaled tail",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "midriff top over a full-length skirt",
+  "clothes": "a short canyon-magenta wool poncho-cape with a sand-yellow woven border, thrown open over a cropped sand-yellow blouse laced up the front, bare midriff, a long cactus-green riding skirt split to mid-thigh over brown hide riding boots, a wide woven magenta belt",
+  "palette": [
+   [
+    "canyon magenta",
+    "#a83a6a"
+   ],
+   [
+    "cactus green",
+    "#6d9c55"
+   ],
+   [
+    "sand yellow",
+    "#ecd27a"
+   ]
+  ],
+  "kit": "a light wooden hunting crossbow with a slim horn bow, and a small hide quiver of short bolts",
+  "variant": "light hunting crossbow",
+  "work": "Survival: hunts mountain goats and brings in meat and hides for the camp"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-2",
+  "name": "Dragonkin doom-herald crossbow markswoman",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A grandiose dragonkin who aims her winged black crossbow and pronounces judgement before every bolt.",
+  "personality": "grandiose, theatrical, proud, sincere",
+  "expression": "a lofty, knowing half-smile with her chin raised",
+  "face": "a long, elegant adult face with pale skin; dark purple hair, perfectly straight and falling to the hips, with a sharp centre parting; black horns shaped like spread bat wings, low and close to the head; glowing red eyes with slit pupils under thin arched brows, a narrow straight nose, dark plum lips; a line of tiny violet-black scales along each temple",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle; pale skin, fine violet-black scales on the forearms, a long violet-black scaled tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "mermaid gown with a corset",
+  "clothes": "an omen-violet velvet mermaid gown fitted from its high collar to the knee, a boned corset waist ending in a sharp point, long tight sleeves, an acid-teal satin hem flaring out below the knee, a short violet shoulder cape set with small tarnished-silver spikes, pointed black ankle boots",
+  "palette": [
+   [
+    "omen violet",
+    "#3a1260"
+   ],
+   [
+    "acid teal",
+    "#27c9b5"
+   ],
+   [
+    "tarnished silver",
+    "#9a9aa5"
+   ]
+  ],
+  "kit": "a black crossbow whose two limbs are carved as bat wings, and a slim silver-capped case of black bolts",
+  "variant": "winged black crossbow",
+  "work": "Alchemy: brews potions and lamp oils in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-3",
+  "name": "Dragonkin orchard guard",
+  "archetypeFamily": "airhead",
+  "twist": "A smiling, dreamy dragonkin orchard guard who drives off thieves with a pellet crossbow and forgives them quickly.",
+  "personality": "dreamy, sunny, trusting, forgiving",
+  "expression": "a soft, absent smile with wide, wondering eyes",
+  "face": "a soft, full-cheeked adult face with rosy skin and a light dusting of freckles; long strawberry-red hair in a loose, thick braid over one shoulder, with wispy strands around the face; little brown horns with small leaf-shaped tips, showing through the brim of her hat; wide, long-lashed green eyes, a gently rounded nose, full pink lips",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, rounded arms; rosy skin, a few pale green scales on the shoulders, a plump green scaled tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "orchard keeper's work dress",
+  "clothes": "an apple-green cotton orchard keeper's dress with a round collar, elbow-length gathered sleeves and a full skirt to mid-calf, a wide apple-cream apron with two deep pockets tied in a big bow at the back, a low flat straw hat with a cider-brown band, laced cider-brown ankle boots",
+  "palette": [
+   [
+    "apple green",
+    "#a4cf5a"
+   ],
+   [
+    "apple cream",
+    "#f8ecc4"
+   ],
+   [
+    "cider brown",
+    "#8a5426"
+   ]
+  ],
+  "kit": "a wooden pellet crossbow with a small pouch at the centre of its double string, and a cloth bag of round clay pellets",
+  "variant": "pellet crossbow",
+  "work": "Nature: prunes the fruit trees and picks the apples at the farm"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-4",
+  "name": "Dragonkin crossbow company captain",
+  "archetypeFamily": "born leader",
+  "twist": "A bold dragonkin company captain who plants her great shield and calls each volley herself.",
+  "personality": "bold, commanding, decisive, protective",
+  "expression": "a firm, confident look with a slight smile",
+  "face": "a strong, handsome adult face with bronze skin, a square jaw and broad cheekbones; thick dark red hair pulled into a high braid that falls to the waist; broad, proud dark red horns sweeping out and back; commanding gold eyes with slit pupils, heavy angled brows, a strong straight nose, full firm lips; a band of small red scales at each temple",
+  "body": "voluptuous",
+  "bodyText": "a tall, powerful full figure with a very full bust, wide hips, strong soft thighs and firm shoulders; bronze skin, red scales over the forearms, a heavy red scaled tail",
+  "mark": "",
+  "heightCm": 183,
+  "clothingFamily": "armored",
+  "clothingSubtype": "lacquered half-plate over quilted cloth",
+  "clothes": "a red-lacquered steel breastplate with bright steel edges and an open neck, thick pine-teal padded sleeves strapped with steel elbow plates, a knee-length skirt of overlapping red-lacquered plates over fitted pine-teal quilted hose, a broad steel-buckled belt, steel greaves over dark boots",
+  "palette": [
+   [
+    "lacquer red",
+    "#a9202a"
+   ],
+   [
+    "pine teal",
+    "#1f5a52"
+   ],
+   [
+    "bright steel",
+    "#cfd3d8"
+   ]
+  ],
+  "kit": "a heavy steel-limbed windlass crossbow, a chest-high red standing shield with a plain steel rim and a folding prop, and a belt case of thick bolts",
+  "variant": "windlass and shield",
+  "work": "Leadership: drills the company's recruits as their trainer"
+ }
+]

@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-1",
+  "name": "Orc night-wrapped wanderer",
+  "archetypeFamily": "masked mystery",
+  "twist": "A faceless orc wanderer wrapped in night whose shadows answer questions he leaves open.",
+  "personality": "mysterious, quiet, watchful, courteous",
+  "expression": "hidden behind a smooth mask, head slightly tilted, unreadable",
+  "face": "slate-grey orc skin at the jaw and long pointed ears, the face covered by a smooth featureless obsidian mask with a soft violet glow along its rim, two slim pale tusks curving up from under its lower edge, long loose black hair falling behind the mask to the shoulder blades",
+  "body": "hunk",
+  "bodyText": "athletic, well-cut build with broad shoulders, a firm chest and a narrow waist, smooth slate-grey skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth body wraps",
+  "clothes": "overlapping midnight-blue bandage wraps wound close from neck to ankles, following the chest, waist and thighs, slate-grey upper arms and fingers bare, dim violet cord bound at the waist and wrists, a short torn midnight cape, soft black split-toed boots, a smooth obsidian mask",
+  "palette": [
+   [
+    "midnight wrap",
+    "#1b1f38"
+   ],
+   [
+    "obsidian",
+    "#0e0e12"
+   ],
+   [
+    "dim violet",
+    "#6e5aa6"
+   ]
+  ],
+  "kit": "living ribbons of shadow with dim violet edges that trail from his wraps",
+  "variant": "shadow ribbons",
+  "work": "lore: curator who sorts and looks after the old relics in the museum"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-2",
+  "name": "Orc blackout tactician",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A practical orc, once a planner of prison breaks, who hides his company in blinding darkness.",
+  "personality": "practical, unsentimental, precise, dependable",
+  "expression": "flat, measuring stare, mouth set firm",
+  "face": "clay-brown orc skin, a broad square clean-shaven jaw, a blunt flat-bridged nose, heavy straight brows, flat green eyes, short thick tusks with plain iron caps, iron-grey hair pulled back into a single tight braid",
+  "body": "bara",
+  "bodyText": "massive, thick-muscled build with a heavy chest, sculpted abs and powerful forearms, clay-brown skin",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "long scale coat",
+  "clothes": "knee-length coat of blackened iron scales cut square at the shoulders and fitted over the big chest, thick brown hide sleeves, a plain wide brown belt with an iron buckle, sickly-green quilted lining showing at the collar and hem, dark grey trousers, heavy brown boots",
+  "palette": [
+   [
+    "blackened iron",
+    "#4b4d52"
+   ],
+   [
+    "plain brown",
+    "#7a5c44"
+   ],
+   [
+    "sickly green",
+    "#9fb85a"
+   ]
+  ],
+  "kit": "a squat iron smoke pot on a short chain that pours out clouds of blinding darkness",
+  "variant": "blinding dark clouds",
+  "work": "doctor: infirmary orderly who sorts the wounded by need and sets broken bones"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-3",
+  "name": "Orc funeral mourner",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A somber orc mourner who draws darkness from old grief and expects little comfort from anyone.",
+  "personality": "somber, quiet, cynical, steady",
+  "expression": "a heavy-lidded, unimpressed half-frown",
+  "face": "a broad, heavy-boned handsome adult orc face with slate grey-green skin, a wide clean-shaven square jaw, a low strong brow, a broad straight nose, full unsmiling lips, two small neat tusks, heavy-lidded storm-grey eyes and long straight black hair worn loose to the shoulders with a centre parting",
+  "body": "bara",
+  "bodyText": "a huge sculpted chest, hard defined abs, broad heavy shoulders and thick arms, smooth slate grey-green skin",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long greatcoat buttoned high",
+  "clothes": "a long mourning-black wool greatcoat falling to the shins, double-breasted and buttoned high to the throat with cold-silver buttons, broad shoulders and a tall turned-up collar, deep cuffs turned back to show lily-violet silk lining, a cold-silver silk cravat tied at the neck, black trousers and black buckled boots",
+  "palette": [
+   [
+    "mourning black",
+    "#16151b"
+   ],
+   [
+    "cold silver",
+    "#c8ccd4"
+   ],
+   [
+    "lily violet",
+    "#9a7cc8"
+   ]
+  ],
+  "kit": "a black iron funeral lantern on a short ring handle, a single pale violet flame inside it pouring out slow coils of darkness",
+  "variant": "funeral lantern",
+  "work": "Lore: curator who keeps the old relics and records of the company"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-4",
+  "name": "Orc curse executioner",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A still orc executioner of old curses who carries their darkness without any complaint.",
+  "personality": "stoic, dutiful, solemn, fair",
+  "expression": "still and grave, steady direct gaze",
+  "face": "ash-green orc skin, a long handsome face with high sharp cheekbones and a straight nose, narrow dark red eyes under fine level brows, long slender tusks banded in dark iron, black hair in a high tail with two long front locks framing the jaw",
+  "body": "hunk",
+  "bodyText": "tall, defined muscular build with a full bare chest, cut abs and strong bare arms, smooth ash-green skin",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open sleeveless robe",
+  "clothes": "sleeveless curse-black robe to the ankles worn fully open over a bare ash-green chest and stomach, a stiff upright collar with pale ash edging, a heavy iron chain around the waist, straight dark red trousers, pale ash cloth wraps on the forearms, black boots",
+  "palette": [
+   [
+    "curse black",
+    "#1a1418"
+   ],
+   [
+    "dark red",
+    "#7d1220"
+   ],
+   [
+    "pale ash",
+    "#d6d1cc"
+   ]
+  ],
+  "kit": "two great round iron hand seals with plain broken-ring faces, wreathed in black curse smoke",
+  "variant": "curse-dark great seals",
+  "work": "intimidation: thrall master who keeps order among the thralls with quiet authority"
+ }
+]

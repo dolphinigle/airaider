@@ -1,0 +1,163 @@
+[
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-1",
+  "name": "European storm duellist",
+  "archetypeFamily": "narcissist",
+  "twist": "A vain, dashing European storm duellist who calls golden lightning and admires himself after every strike.",
+  "personality": "vain, dashing, confident, showy, quick",
+  "expression": "self-satisfied smirk with one raised brow",
+  "face": "a European face with clear fair skin, high sculpted cheekbones, a narrow straight nose, a sharp clean jaw and elegantly arched brows; glossy dark-gold hair swept back from the brow in long waves to the shoulders, a neatly groomed thin moustache; bright blue eyes under long lashes",
+  "body": "hunk",
+  "bodyText": "tall, broad-shouldered and trim, fair skin, a firm chest and flat stomach, strong arms and long legs",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted, cavalry hussar",
+  "clothes": "a short plum hussar dolman buttoned snug to the waist with rows of gold frogging across the chest and gold braid on the high collar and cuffs, a pearl-white pelisse trimmed with white fur slung from one shoulder on a gold cord, a gold-and-plum barrel sash at the waist, tight pearl-white riding breeches with gold side braid and polished plum leather hussar boots with gold-trimmed tops",
+  "palette": [
+   [
+    "hussar plum",
+    "#6a1f5a"
+   ],
+   [
+    "braid gold",
+    "#e3b93e"
+   ],
+   [
+    "pearl white",
+    "#f5f2ea"
+   ]
+  ],
+  "kit": "a curved cavalry sabre with a gilded hilt, golden lightning crackling along its blade",
+  "variant": "lightning-charged sabre",
+  "work": "Artistry: performs flashing sabre dances lit by golden sparks for the camp's evening shows",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-2",
+  "name": "Roman signal-tower stormcaller",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A steady Roman, once a signal-tower guard, who calls lightning to his bident without a word.",
+  "personality": "steady, silent, watchful, dependable",
+  "expression": "calm, level stare, lips closed",
+  "face": "a Roman face with fair skin, a high-bridged aquiline nose, a square clean-shaven jaw and straight heavy brows; light brown hair tied back in a long tail, a few strands loose at the temples; deep-set green eyes",
+  "body": "bara",
+  "bodyText": "huge, broad-shouldered build with a massive chest, sculpted abs and thick arms, fair skin",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "lamellar",
+  "clothes": "a thunder-blue lamellar coat to mid-thigh, laced in cloud grey and belted tight at the waist, flared storm-bronze shoulder plates shaped like layered scales, bronze forearm guards, a short dark blue cloak to the waist, fitted grey trousers and bronze-capped boots",
+  "palette": [
+   [
+    "thunder blue",
+    "#2b5f8f"
+   ],
+   [
+    "storm bronze",
+    "#a57f3f"
+   ],
+   [
+    "cloud grey",
+    "#c4c9cc"
+   ]
+  ],
+  "kit": "a shoulder-high two-pronged bronze bident with white-blue lightning running between its prongs",
+  "variant": "lightning bident",
+  "work": "smithing: forges spearheads and mends mail in the armoury",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-3",
+  "name": "European spark-muscle strongman",
+  "archetypeFamily": "golden himbo",
+  "twist": "A beaming European who flexes to spark his lightning and thinks everyone can do it too.",
+  "personality": "sunny, simple, generous, confident",
+  "expression": "huge, beaming smile",
+  "face": "a European face with fair skin, a wide smile, a dimpled chin, a short straight nose and thick friendly brows; a honey-brown crop spiked up by static, clean-shaven; bright sky-blue eyes",
+  "body": "bara",
+  "bodyText": "enormous sculpted muscles, a huge bare chest, hard-cut abs, massive arms and thighs, fair skin with small cyan sparks over it",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "wrestling trunks",
+  "clothes": "a fully bare chest and belly, gold armlets hung with small round bells on both upper arms, tight lightning-yellow cotton trunks with a cyan zigzag down each side, a narrow cocoa-brown leather belt with nothing hanging from it, bare thighs, patterned cyan-and-cocoa cloth ankle wraps and soft brown shoes",
+  "lowerGarment": "tight lightning-yellow cotton trunks with a cyan zigzag down each side",
+  "palette": [
+   [
+    "bolt yellow",
+    "#ffe033"
+   ],
+   [
+    "vivid cyan",
+    "#27bfe8"
+   ],
+   [
+    "cocoa strap",
+    "#6b4630"
+   ]
+  ],
+  "kit": "bare hands, with bright cyan sparks leaping from his flexed muscles",
+  "variant": "muscle sparks",
+  "work": "mining: breaks ore and hauls the full carts up from the mine",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-4",
+  "name": "European storm brawler",
+  "archetypeFamily": "berserker",
+  "twist": "A hot-tempered European storm brawler who picks every fight and strikes with wild forks of lightning.",
+  "personality": "hot-tempered, reckless, proud, passionate",
+  "expression": "fierce, flushed, teeth-bared smirk",
+  "face": "a European face with fair, flushed skin, sharp cheekbones, a slightly crooked nose and low angled brows; short, ruffled dark gold hair falling over the forehead, rough stubble; burning hazel eyes",
+  "body": "hunk",
+  "bodyText": "a fit, hard-muscled build with a defined chest, tight abs and a narrow waist, fair skin, a pale branching lightning scar spreading over the bare chest",
+  "mark": "body scar: branching lightning scar over the bare chest",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, ragged",
+  "clothes": "a torn white linen shirt hanging fully open over the bare chest and abs, its sleeves ripped at the elbow with singed cuffs, a storm-purple cloth wound around the waist under a wide umber leather belt, fitted dark umber trousers with a torn knee and scuffed brown boots",
+  "palette": [
+   [
+    "torn white",
+    "#eeeae4"
+   ],
+   [
+    "storm purple",
+    "#4b2f8a"
+   ],
+   [
+    "burnt umber",
+    "#4c2f22"
+   ]
+  ],
+  "kit": "bare fists wrapped in wild, uncontrolled purple-white forks of lightning",
+  "variant": "wild forked lightning",
+  "work": "crafting: splits logs and planes them into planks at the workshop",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ }
+]

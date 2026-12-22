@@ -1,0 +1,250 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-1",
+  "name": "Nordic shield-brother thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A steady Nordic shield-brother who fights on with his long axe and outlasts every opponent.",
+  "personality": "steady, patient, stubborn, loyal",
+  "expression": "calm, level one-eyed gaze, mouth firmly set",
+  "face": "a Nordic face with weathered fair skin, a strong straight nose, broad high cheekbones and a heavy brow; right eye scarred shut under one bold healed scar, the left eye clear grey; long dark-blond hair in thick war braids, full braided beard",
+  "body": "bara",
+  "bodyText": "massive sculpted build with broad shoulders, heavy chest and hard abs, weathered fair skin under thick dark-blond chest and body hair",
+  "mark": "eye: right eye scarred shut",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "lamellar",
+  "clothes": "sleeveless rust-flecked iron lamellar vest with snapped faded-blue cords, gaping at the sides over bare skin, a knee-length studded dark-hide skirt with scuffed edges, one dented steel vambrace on the left forearm, worn dark-hide boots, bare upper arms",
+  "palette": [
+   [
+    "rust-flecked iron",
+    "#7b6f67"
+   ],
+   [
+    "faded blue",
+    "#506a84"
+   ],
+   [
+    "dark hide",
+    "#4b3a2f"
+   ]
+  ],
+  "kit": "a long bearded axe with a worn ash-wood haft",
+  "variant": "long bearded axe",
+  "work": "Melee: gladiator, axe drills and show fights for the arena",
+  "heritage": "nordic",
+  "skin": "fair, weathered",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "disposition": "Enduring",
+  "before": "A longship warrior who held the shield wall",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle on each wrist, the two joined by a long chain, and a riveted iron collar round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "long bearded axe",
+  "keepsake": "a blue-stained wooden arm ring"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-2",
+  "name": "Slavic steppe-raider thrall",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A ferocious Slavic steppe raider who swings a spiked mace and roars at the whole arena.",
+  "personality": "ferocious, loud, proud, fearless",
+  "expression": "a threatening glare with bared teeth",
+  "face": "a Slavic face with wind-tanned fair skin, wide flat cheekbones, a broad nose and thick black brows; deep-set dark grey eyes; shaved sides with a long black topknot, a long drooping black moustache, a bare heavy chin",
+  "body": "bear",
+  "bodyText": "huge, thick-set build with a barrel chest, a solid heavy belly and massive arms, wind-tanned fair skin under dense black chest and belly hair",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with trousers, barbarian shoulder guard",
+  "clothes": "a torn dark-hide shoulder guard trimmed with black horsehair on the right shoulder, bare chest and belly, snug ochre felt trousers with faded vermilion stitching down the outer seams, a plain hide belt with nothing hanging from it, battered black felt boots",
+  "palette": [
+   [
+    "dull ochre",
+    "#a77d3e"
+   ],
+   [
+    "horsehair black",
+    "#39322f"
+   ],
+   [
+    "faded vermilion",
+    "#a24d3a"
+   ]
+  ],
+  "kit": "a heavy spiked iron mace with a hide-wrapped grip",
+  "variant": "spiked mace",
+  "work": "Melee: gladiator, mace drills and show fights for the arena",
+  "heritage": "slavic",
+  "skin": "fair, wind-tanned",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "disposition": "Menacing",
+  "before": "A steppe raider who plundered rich caravans",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain wound several times round his bare chest and upper arms, pressing into the muscle and leaving his forearms free, a broad iron collar round his neck, its front smooth and plain all the way round, and an iron ball chained to a cuff on his left ankle.",
+  "jobPiece": "spiked iron mace",
+  "keepsake": "",
+  "lowerGarment": "snug ochre felt trousers"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-3",
+  "name": "Nordic fallen-baron thrall",
+  "archetypeFamily": "sadistic villain",
+  "twist": "A cruel Nordic baron who fights with twin hooked swords and savours his enemies' fear.",
+  "personality": "cruel, elegant, arrogant, violent",
+  "expression": "a thin, cold smile under a hungry stare",
+  "face": "a Nordic face with marble-pale skin, a narrow high-bridged nose, sharp cheekbones and a fine hard jaw; cruel crimson-brown eyes under slanted silver brows; sleek shoulder-length silver hair combed back from the forehead, clean-shaven",
+  "body": "hunk",
+  "bodyText": "tall, finely cut muscular build with a defined chest, tight abs and a narrow waist, marble-pale skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, nobleman's brocade coat",
+  "clothes": "a slashed black-violet brocade court coat hanging open over a bare chest, its front cut away at the waist and its long tails ragged behind, dull blood-red lining, tarnished silver embroidery on the high collar and cuffs, tight cracked-hide breeches dyed black, scuffed tall riding boots",
+  "palette": [
+   [
+    "black violet",
+    "#3d3048"
+   ],
+   [
+    "dull blood red",
+    "#7e3038"
+   ],
+   [
+    "tarnished silver",
+    "#a2a1a6"
+   ]
+  ],
+  "kit": "a matched pair of slim steel swords with hooked tips and tarnished silver guards",
+  "variant": "twin hooked swords",
+  "work": "Melee: gladiator, twin-sword drills and show fights for the arena",
+  "heritage": "nordic",
+  "skin": "fair, marble-pale",
+  "dress": "western",
+  "bodyHair": "none",
+  "disposition": "Violent",
+  "before": "A baron who ruled his valley through fear",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "An iron collar with short blunt spikes round his neck, an iron cuff on each wrist chained up close to the collar, and an iron fetter on each ankle joined by a short chain.",
+  "jobPiece": "two hooked swords",
+  "keepsake": "",
+  "lowerGarment": "tight cracked-hide breeches dyed black"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-4",
+  "name": "Slavic rebel-captain thrall",
+  "archetypeFamily": "born leader",
+  "twist": "A brave Slavic rebel captain who wields a war scythe and gives courage to every captive.",
+  "personality": "brave, commanding, warm, unbending",
+  "expression": "a fierce, angry glare with the chin held high",
+  "face": "a Slavic face with fair skin, broad cheekbones, a strong square jaw and a slightly broad nose; commanding blue eyes under straight thick brows; thick tawny-blond hair swept back to the nape, a proud full moustache and stubble",
+  "body": "bara",
+  "bodyText": "powerful field-worker's build with wide shoulders, a big chest, thick forearms and sculpted abs, fair skin with a dusting of tawny hair on the chest",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a ripped undyed homespun peasant shirt torn bare to the navel, full sleeves shredded at the elbow, a wide faded red-brown sash knotted at the hip, loose rough field-green trousers patched at the knees, cloth foot wraps",
+  "palette": [
+   [
+    "homespun",
+    "#c4b48f"
+   ],
+   [
+    "faded red-brown",
+    "#8c4b3b"
+   ],
+   [
+    "field green",
+    "#66704a"
+   ]
+  ],
+  "kit": "a war scythe, its long blade set upright on a stout wooden pole",
+  "variant": "war scythe",
+  "work": "Melee: gladiator, scythe drills and show fights for the arena",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "light",
+  "disposition": "Defiant",
+  "before": "A farmer who led a peasant uprising",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "A rough dark iron collar round his neck with a few links of broken chain hanging from its front ring.",
+  "jobPiece": "war scythe",
+  "keepsake": "a strip of red rebel cloth tied round the upper arm"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-5",
+  "name": "Slavic tavern-brawler thrall",
+  "archetypeFamily": "bad boy",
+  "twist": "A rowdy Slavic tavern brawler who loves the arena and fights happily with iron-studded fists.",
+  "personality": "rowdy, cocky, cheerful, tough",
+  "expression": "a cocky, contented grin with one brow raised",
+  "face": "a Slavic face with ruddy skin, a short broad nose, round strong cheekbones and a wide mouth; cocky hazel eyes under thick ginger brows; short bristly ginger hair, a neat chin-strap beard",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy shoulders and thick thighs, ruddy skin under thick ginger chest and belly hair",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "tight patched grey-red short trousers frayed at mid-thigh, a thick dirty-linen cloth band wrapped round the belly above the waistband with its ends tucked in, bare chest and bare legs, strips of dirty linen wrapped round the shins, bare feet",
+  "palette": [
+   [
+    "grey-red",
+    "#8a5550"
+   ],
+   [
+    "dirty linen",
+    "#c6b99c"
+   ],
+   [
+    "iron",
+    "#6e7073"
+   ]
+  ],
+  "kit": "a pair of studded iron knuckles fixed over linen hand wraps",
+  "variant": "studded iron knuckles",
+  "work": "Melee: gladiator, fist-fighting drills and show fights for the arena",
+  "heritage": "slavic",
+  "skin": "fair, ruddy",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "disposition": "Content in slavery",
+  "before": "A tavern brawler who fought for prize money",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "very light",
+  "restraint": "A thin rawhide cord collar tied round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "studded iron knuckles",
+  "keepsake": "",
+  "lowerGarment": "tight patched grey-red short trousers"
+ }
+]

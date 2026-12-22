@@ -1,0 +1,203 @@
+[
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-1",
+  "name": "Japanese incense maker",
+  "archetypeFamily": "daddy",
+  "twist": "A warm, burly Japanese incense maker who blends soothing oils and fusses over every tired recruit.",
+  "personality": "warm, attentive, patient, fatherly",
+  "expression": "a soft, reassuring smile",
+  "face": "a Japanese face with fair skin, a broad straight nose, a firm rounded jaw and faint laugh lines; kind deep-set dark brown eyes under thick level brows; black hair tied back in a short low tail with a few strands loose at the temples, neat dark stubble along the jaw",
+  "body": "hunk",
+  "bodyText": "broad fair-skinned shoulders and a deep chest, firm muscle filling out the arms, a solid waist and strong thighs",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug side-tied work jacket",
+  "clothes": "a short, collarless indigo cotton work jacket cut close to the body, wrapped across the chest and fastened with three pale-ash cords knotted at the right side seam, fitted tight over the shoulders and upper arms with sleeves ending neat at the wrist, a narrow sandalwood-brown cloth belt, fitted sandalwood-brown trousers tapering into pale-ash ankle wraps, plain indigo cloth shoes; covered, the broad chest and arms clearly shaped under the cloth",
+  "palette": [
+   [
+    "indigo dye",
+    "#2b3f7a"
+   ],
+   [
+    "sandalwood",
+    "#c8925a"
+   ],
+   [
+    "pale ash",
+    "#dcd8cc"
+   ]
+  ],
+  "kit": "a heavy grey stone incense mortar with a thick pestle, and a small wooden tray of round clay oil burners",
+  "variant": "stone incense mortar",
+  "work": "Alchemy: grinds incense and blends soothing oils",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-2",
+  "name": "Chinese old soldier oil presser",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grave Chinese old soldier who presses lamp oil and soap and keeps his memories to himself.",
+  "personality": "grave, quiet, steady, private",
+  "expression": "a tired, distant gaze",
+  "face": "a Chinese face with light tan skin, a square strong jaw, high firm cheekbones and a straight broad nose; tired deep-set dark eyes with faint shadows beneath them under heavy straight brows; black hair cropped short, grey at the temples, clean-shaven",
+  "body": "bara",
+  "bodyText": "massive light tan chest and shoulders, thick arms, sculpted abs and heavy muscular thighs, a long healed sword scar running diagonally across the chest",
+  "mark": "body scar: a long healed sword scar across the chest",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "army leather shoulder harness on a bare chest",
+  "clothes": "a worn ash-navy leather army harness of two broad straps crossing over his bare chest and joining at a round brass ring at the sternum, with a short leather guard over the left shoulder, fitted ash-navy wool trousers on a plain amber leather belt with nothing hanging from it, lamp-oil amber cloth wraps on the forearms, soap-white cloth bands below the knees, dark cloth boots; bare arms, chest and abs",
+  "palette": [
+   [
+    "lamp-oil amber",
+    "#c98f2a"
+   ],
+   [
+    "ash navy",
+    "#2b3550"
+   ],
+   [
+    "soap white",
+    "#ece8dc"
+   ]
+  ],
+  "kit": "a small wooden screw oil press with an iron crank, and a stack of carved wooden soap moulds",
+  "variant": "screw oil press",
+  "work": "Alchemy: presses lamp oil and pours soap",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "lowerGarment": "fitted ash-navy wool trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-3",
+  "name": "Japanese bubble-soap maker",
+  "archetypeFamily": "joker",
+  "twist": "A round, laughing Japanese soap maker who blows bubbles at customers and jokes through every sale.",
+  "personality": "funny, cheerful, generous, talkative",
+  "expression": "an open, hearty laugh with crinkled eyes",
+  "face": "a Japanese man's adult face with fair, rosy skin, full round cheeks, a short rounded nose, a wide laughing mouth, faint laugh lines and bright brown eyes under thick dark brows; short tufty hair dyed orange, dark at the roots, and a small tuft of dark beard on his chin",
+  "body": "chubby",
+  "bodyText": "a chubby grown man's build with a big soft belly, a soft chest, round shoulders and thick arms, little visible muscle, fair skin",
+  "mark": "",
+  "heightCm": 170,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with short baggy breeches",
+  "clothes": "a large pool-blue neck bow patterned with citrus dots and hung with one small brass bell, bare chest and soft bare belly, bright bubble-pink baggy breeches gathered above the knee under a wide citrus-yellow sash, bare calves, pool-blue cloth slippers",
+  "palette": [
+   [
+    "bubble pink",
+    "#f59fc0"
+   ],
+   [
+    "citrus",
+    "#f7cf3d"
+   ],
+   [
+    "pool blue",
+    "#49a8de"
+   ]
+  ],
+  "kit": "a wooden soap frame filled with pink and yellow soap bars, and a long-handled brass bubble ring",
+  "variant": "soap frame, bubble ring",
+  "work": "Alchemy: boils, colours and cuts scented soap in the alchemy workshop",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-4",
+  "name": "Korean medicine distiller",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A strict Korean distiller who measures every drop twice and throws out anything cloudy.",
+  "personality": "strict, precise, disciplined, honest",
+  "expression": "a stern, critical look, brows slightly drawn",
+  "face": "a Korean face with fair, clear skin, a firm squared jaw, a high straight nose, neat straight brows and stern black single-lidded eyes behind round copper-rimmed spectacles; short navy-black hair combed flat with an exact side part, clean-shaven",
+  "body": "hunk",
+  "bodyText": "a well-built hunk with broad, square shoulders, a firm chest and a trim waist, fair skin",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "distiller's coat",
+  "clothes": "a long, straight, loose-cut distiller's coat of pale mint linen, crossed at the front and tied at the side with a copper-red cord, a crisp glass-blue standing collar, wide sleeves bound flat to the forearms with glass-blue bands, loose mint trousers tied at the ankle, plain copper-red leather shoes",
+  "palette": [
+   [
+    "distiller's mint",
+    "#bfe8d2"
+   ],
+   [
+    "glass blue",
+    "#2a62d0"
+   ],
+   [
+    "copper red",
+    "#a8452c"
+   ]
+  ],
+  "kit": "a small glass still with a copper-red spout and a nested set of measuring cups",
+  "variant": "glass still, measuring cups",
+  "work": "Alchemy: distils clear medicines and flower waters in the alchemy workshop",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-5",
+  "name": "Chinese sauce-and-tonic brewer",
+  "archetypeFamily": "foodie",
+  "twist": "A jolly Chinese sauce and tonic brewer who tastes every jar and calls it research.",
+  "personality": "jolly, curious, hearty, sociable",
+  "expression": "a broad, satisfied grin",
+  "face": "a Chinese face with light tan skin, a strong wide jaw, a broad straight nose, a generous mouth, heavy arched brows and happy brown eyes; black hair gathered in a loose knot on top with thick strands falling free, and a short, full chin beard without a moustache",
+  "body": "bara",
+  "bodyText": "a massive bara build with a deep heavy chest, sculpted abs, boulder shoulders and thick bare arms, light tan skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "belly window, high-collared shirt",
+  "clothes": "a thick soy-brown brewer's shirt with a tall buttoned collar and long full sleeves gathered into bean-cream cuffs, a wide oval window edged in bean cream cut out over his bare abs, a narrow chilli-red cord tied below the window, roomy bean-cream trousers tucked into soy-brown cloth boots",
+  "palette": [
+   [
+    "soy brown",
+    "#4f2a1c"
+   ],
+   [
+    "chilli red",
+    "#d63a24"
+   ],
+   [
+    "bean cream",
+    "#ead9b2"
+   ]
+  ],
+  "kit": "a round-bellied glazed fermenting jar with a red cloth cover, two small tonic jars on a cord and a long wooden tasting spoon",
+  "variant": "fermenting jars, spoon",
+  "work": "Alchemy: ferments strengthening tonics and medicinal sauces in the alchemy workshop",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern"
+ }
+]

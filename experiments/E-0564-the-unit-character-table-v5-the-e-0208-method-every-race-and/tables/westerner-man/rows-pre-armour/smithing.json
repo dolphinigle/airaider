@@ -1,0 +1,204 @@
+[
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-1",
+  "name": "Roman bronze shieldsmith",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Roman shieldsmith who hammers with perfect patience and speaks only to the fire.",
+  "personality": "silent, patient, steady, exacting",
+  "expression": "calm, level gaze, closed mouth",
+  "face": "a Roman face with fair, soot-marked skin, a strong high-bridged nose, a heavy straight brow and a square jaw; short black curls, a close black beard, deep-set grey eyes",
+  "body": "bara",
+  "bodyText": "massive bara build, huge shoulders and thick forearms, heavy pecs and sculpted abs, fair skin smudged with soot",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "scale chest guard with one plated arm",
+  "clothes": "a forge-bronze scale-patterned chest guard strapped over bare skin, the sides and abs showing, one arm in overlapping bronze plates with verdigris edges, the other arm bare, a wide soot-brown belt, straight soot-brown wool trousers, heavy bronze-capped boots",
+  "palette": [
+   [
+    "forge bronze",
+    "#a86f2d"
+   ],
+   [
+    "soot brown",
+    "#33261f"
+   ],
+   [
+    "verdigris",
+    "#4f9c88"
+   ]
+  ],
+  "kit": "a bronze-headed shield hammer and a round bronze shield boss",
+  "variant": "shield hammer",
+  "work": "smithing: hammers out shields and shield bosses for the armoury",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-2",
+  "name": "Roman bronze smith",
+  "archetypeFamily": "lecher",
+  "twist": "A bold, openly flirtatious Roman bronze smith who winks at every customer across his anvil.",
+  "personality": "bold, flirtatious, warm, confident, playful",
+  "expression": "a sly wink and a wide, teasing grin",
+  "face": "a Roman face with warm fair skin glowing from the forge, a strong high-bridged nose, full lips, round cheeks and laugh lines; short dense curly black hair and a neat close-trimmed black beard framing a wide mouth; bright hazel eyes under thick dark lashes and arched black brows",
+  "body": "bear",
+  "bodyText": "big heavy build with thick soft muscle, a broad chest and a round belly, warm fair skin over massive shoulders and thick forearms, sturdy heavy thighs",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a short copper-red linen tunic laced open to the navel over his broad bare chest and belly, the sleeves rolled above the elbows, cinched at the waist with a wide aegean-teal leather belt set with bright brass studs, the hem at mid-thigh, teal wool calf wraps over hobnailed leather sandals, a plain brass armlet on one bare upper arm",
+  "palette": [
+   [
+    "copper red",
+    "#b8452c"
+   ],
+   [
+    "bright brass",
+    "#e0b44a"
+   ],
+   [
+    "aegean teal",
+    "#1f6f86"
+   ]
+  ],
+  "kit": "a pair of long iron casting tongs and a polished planishing hammer, with a freshly finished bronze bowl",
+  "variant": "casting tongs and planishing hammer",
+  "work": "Smithing: casts and planishes bronze fittings and vessels at the forge",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-3",
+  "name": "European cannon founder",
+  "archetypeFamily": "daddy",
+  "twist": "A warm European cannon founder who teaches his crew patiently and sends nobody home hungry.",
+  "personality": "warm, patient, generous, dependable",
+  "expression": "broad, fatherly smile, crinkled eyes",
+  "face": "a European face with fair, ruddy skin, full cheeks, a broad blunt nose and laugh lines; short auburn hair greying at the temples, a broad auburn beard streaked with grey, kind hazel eyes",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick arms, a heavy chest and a broad back, fair skin ruddy from the furnace",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, back-joined heat sleeves",
+  "clothes": "a pair of thick iron-black leather founder's heat sleeves from shoulder to wrist, joined across the upper back by one broad strap set with iron studs and stitched in molten orange, the chest and round belly bare, a molten-orange cloth knotted at the throat, tight rough-brown wool breeches, a wide plain iron-buckled belt with nothing hanging from it, heavy black boots with iron toe caps",
+  "lowerGarment": "tight rough-brown wool breeches",
+  "palette": [
+   [
+    "iron black",
+    "#303236"
+   ],
+   [
+    "molten orange",
+    "#f07a22"
+   ],
+   [
+    "rough brown",
+    "#7a5a3c"
+   ]
+  ],
+  "kit": "a long-handled iron casting ladle and thick founder's gloves",
+  "variant": "casting ladle",
+  "work": "smithing: casts cannon barrels and iron shot at the foundry furnace",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-4",
+  "name": "European rival bladesmith",
+  "archetypeFamily": "rival",
+  "twist": "A competitive European bladesmith who tests every sword against his rival's and demands a rematch.",
+  "personality": "competitive, proud, driven, fair",
+  "expression": "challenging smirk, narrowed eyes",
+  "face": "a European face with clear fair skin, sharp cheekbones, a narrow straight nose, a clean-cut jaw and strong angled eyebrows; spiky short black hair, piercing blue eyes, clean-shaven",
+  "body": "hunk",
+  "bodyText": "athletic hunk build, broad shoulders, hard cut arms, a tight waist and strong thighs, fair skin",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "large",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide jerkin and fitted breeches",
+  "clothes": "a sleeveless hot-crimson hide jerkin laced tight down the front and fitted to every muscle, waist-length with a short stand collar, bare arms, one black forge glove, tight black wool breeches, a slim belt with a bright steel buckle and nothing hanging from it, knee-high black boots",
+  "lowerGarment": "tight black wool breeches",
+  "palette": [
+   [
+    "hot crimson",
+    "#d62839"
+   ],
+   [
+    "black",
+    "#202024"
+   ],
+   [
+    "bright steel",
+    "#cdd5db"
+   ]
+  ],
+  "kit": "a swordsmith's hammer and a bright unhilted test blade",
+  "variant": "swordsmith's hammer",
+  "work": "smithing: forges and tests sword blades for the armoury",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-5",
+  "name": "European apprentice helmsmith",
+  "archetypeFamily": "earnest rookie",
+  "twist": "An earnest young European apprentice helmsmith who raises his first helmets carefully and asks for honest advice.",
+  "personality": "earnest, humble, careful, eager to learn",
+  "expression": "open, hopeful look with raised brows",
+  "face": "a European face of a grown young man with fair skin lightly flushed across the cheeks, a short straight nose, a wide friendly mouth, heavy dark brows and a square jaw with a faint shadow of stubble; chestnut hair in short tousled curls; warm hazel eyes",
+  "body": "bara",
+  "bodyText": "sculpted heavy muscle with broad shoulders, a deep chest, hard flat abs and thick forearms, fair skin flushed warm at the neck and arms",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted work shirt with apron",
+  "clothes": "a snug cornflower-blue linen work shirt fastened at the side of the neck, with rowan-red embroidered bands at the collar and hem, the sleeves rolled above the elbows and the cloth pulled tight across his chest and arms, a soot-black leather bib apron to the knee, close soot wool trousers tucked into sturdy black leather boots",
+  "palette": [
+   [
+    "cornflower",
+    "#6f8fd8"
+   ],
+   [
+    "rowan red",
+    "#b8322a"
+   ],
+   [
+    "soot",
+    "#2e2a2c"
+   ]
+  ],
+  "kit": "a round-faced helmsmith's raising hammer and a mushroom-headed iron anvil stake, with a half-raised steel helmet bowl",
+  "variant": "raising hammer and anvil stake",
+  "work": "Smithing: raises and planishes helmets in the armoury",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "northern"
+ }
+]

@@ -1,0 +1,163 @@
+[
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-1",
+  "name": "Japanese hearth god",
+  "archetypeFamily": "divine entity",
+  "twist": "A proud old hearth god in Japanese form who enjoys incense, praise and roasted chestnuts.",
+  "personality": "proud, generous, unhurried, easily flattered",
+  "expression": "a lordly, pleased half-smile with lowered eyes",
+  "face": "a Japanese face, ageless and adult, light tan skin, a broad strong jaw, a high-bridged nose, single-lidded eyes glowing ember orange, heavy dark red brows, long orange-red hair that floats weightlessly behind his shoulders",
+  "body": "bara",
+  "bodyText": "a massive bara build, huge rounded pecs, sculpted abs, thick arms and neck, warm light tan skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, ceremonial robe",
+  "clothes": "a wide-sleeved smoke-lilac ceremonial robe with an ember-orange flame pattern along the hems, open to the belt over his bare chest and abs, a thick twisted chestnut rope girdle, full chestnut-brown pleated trousers beneath, straw sandals",
+  "palette": [
+   [
+    "ember orange",
+    "#f26a1c"
+   ],
+   [
+    "smoke lilac",
+    "#b39ccf"
+   ],
+   [
+    "chestnut",
+    "#5a2c1c"
+   ]
+  ],
+  "kit": "a low crown of slow sacred flames burning just above his hair, and a small bronze incense burner",
+  "variant": "sacred flame crown",
+  "work": "Cooking: tends the kitchen hearths and roasts chestnuts, fish and rice for the mess hall",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-2",
+  "name": "Chinese kiln-fire brawler",
+  "archetypeFamily": "berserker",
+  "twist": "A loud, restless Chinese kiln stoker who loves a good fight and swings burning fists.",
+  "personality": "loud, restless, fearless, hot-tempered, loyal",
+  "expression": "a wild, toothy grin with blazing eyes",
+  "face": "a Chinese face, light tan skin, high wide cheekbones, a blunt strong nose, a square chin, thick slanted black brows, narrow smouldering orange-brown eyes, rough charcoal-black hair swept up and back with glowing red tips",
+  "body": "hunk",
+  "bodyText": "a hard, powerful hunk build, wide shoulders, heavy forearms, cut abs, light tan skin with a broad healed burn scar over the bare right shoulder and chest",
+  "mark": "body scar: broad healed burn over the bare right shoulder and chest",
+  "heightCm": 177,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with trousers, scaled sleeves",
+  "clothes": "bare chest and bare shoulders, separate burnt-bronze scaled sleeves from upper arm to wrist held by a cord tied across the back, a hot-yellow cloth belt wound flat at the waist with nothing hanging from it, fitted kiln-brick wool trousers scorched at the hems, heavy bronze-capped boots",
+  "palette": [
+   [
+    "kiln brick",
+    "#9b4a33"
+   ],
+   [
+    "burnt bronze",
+    "#755022"
+   ],
+   [
+    "hot yellow",
+    "#ffd23e"
+   ]
+  ],
+  "kit": "bare fists wreathed in roaring yellow-orange fire",
+  "variant": "burning fists",
+  "work": "Crafting: stokes the workshop kiln and fires its clay pots, tiles and storage jars",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "dragonkin",
+  "lowerGarment": "fitted kiln-brick wool trousers scorched at the hems"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-3",
+  "name": "Korean bridge-burner for hire",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold Korean hired to burn bridges, who watches the flames as calmly as rain.",
+  "personality": "cold, precise, detached, patient",
+  "expression": "a blank, level stare with a closed mouth",
+  "face": "a Korean face, fair clear skin, a long refined jaw, a straight narrow nose, sharp cheekbones, single-lidded indifferent dark grey eyes, straight black brows, short ash-white hair slicked back close to the head",
+  "body": "hunk",
+  "bodyText": "a tall, trim hunk build, broad straight shoulders, firm chest, narrow waist, fair smooth-toned skin at the face and throat",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "braided cavalry jacket with a short cape",
+  "clothes": "a waist-length cinder-grey cavalry jacket cut tight to the body, its front crossed by close rows of black braided cord, with a high collar and pointed crimson cuffs, a short cinder-grey cape edged in black fur hanging behind one shoulder on a crimson cord, black leather gloves, close black breeches with a crimson side stripe, polished black riding boots",
+  "palette": [
+   [
+    "cinder grey",
+    "#8b8884"
+   ],
+   [
+    "cuff crimson",
+    "#ab1a2c"
+   ],
+   [
+    "boot black",
+    "#1e1d1f"
+   ]
+  ],
+  "kit": "thin, ruler-straight streams of white-hot fire from his gloved fingertips, and a small steel tinderbox on his belt",
+  "variant": "white-hot fire streams",
+  "work": "Alchemy: renders and refines lamp oil and pitch over an exact flame in the alchemy workshop",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-4",
+  "name": "Chinese lantern-festival fire mage",
+  "archetypeFamily": "genki",
+  "twist": "A merry Chinese lantern-festival mage who throws sparks into shapes and dances beneath them.",
+  "personality": "merry, energetic, friendly, warm-hearted",
+  "expression": "a bright open laugh with crinkled eyes",
+  "face": "a Chinese face, a handsome young adult man, light tan skin, a soft straight nose, full cheekbones, dimples, a clean firm jaw, wide merry amber eyes, short bouncy brown hair with strawberry-red tips",
+  "body": "hunk",
+  "bodyText": "a springy dancer's hunk build, rounded chest, defined abs, strong bare arms and calves, light tan skin",
+  "mark": "",
+  "heightCm": 171,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare back, full-sleeved dancer's top",
+  "clothes": "a sunset-orange silk dancer's top with a high neck and full billowing sleeves caught at the wrists in deep-rose bands, smooth and closed at the front, the whole back bare from nape to waist under two thin crossed deep-rose cords, loose lantern-yellow trousers gathered at the ankle, thin brass anklets, light rope sandals",
+  "palette": [
+   [
+    "sunset",
+    "#ff7b54"
+   ],
+   [
+    "lantern yellow",
+    "#ffd86b"
+   ],
+   [
+    "deep rose",
+    "#b3245f"
+   ]
+  ],
+  "kit": "a few small birds made of golden sparks, and two small round plain paper lanterns on a cord",
+  "variant": "spark birds, lanterns",
+  "work": "Artistry: performs lantern dances and spark shows for the company's evening audiences",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "southern"
+ }
+]

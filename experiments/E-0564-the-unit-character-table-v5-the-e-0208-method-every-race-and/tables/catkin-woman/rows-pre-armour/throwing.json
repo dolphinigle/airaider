@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-1",
+  "name": "Catkin poison-dart sellsword",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A businesslike catkin who throws poisoned darts and counts her pay before the target falls.",
+  "personality": "businesslike, cold, precise, unsentimental",
+  "expression": "a cool, level stare with one brow slightly raised",
+  "face": "an adult catkin woman's face with smooth olive skin, a narrow jaw, high sharp cheekbones and a straight nose; black hair in a short cropped pixie cut with a pointed fringe swept to one side; tall sleek black cat ears; cold yellow eyes with slit pupils, thin dark brows and thin, unpainted lips",
+  "body": "slender",
+  "bodyText": "tall-looking and willowy, long legs, a narrow waist, light muscle in the arms and shoulders, olive skin, a thin sleek black cat tail",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "hooded knit tunic-dress with stockings",
+  "clothes": "a clinging tunic-dress of fine nightshade-purple ribbed knit, ending at mid-thigh, with a draped cowl that forms a hood lying back on the shoulders and long sleeves with thumb loops; venom-mint bands at the cuffs and hem; opaque darker purple ribbed stockings held above the knee by mint garters, a narrow band of bare thigh; two dull-brass-buckled dart belts crossed over the chest and a third at the waist, soft flat purple shoes",
+  "palette": [
+   [
+    "nightshade",
+    "#3c1f4f"
+   ],
+   [
+    "dull brass",
+    "#9d8444"
+   ],
+   [
+    "venom mint",
+    "#a6e3b0"
+   ]
+  ],
+  "kit": "weighted brass throwing darts with mint-green fletching, carried in rows on her belts, and a small stoppered vial of green poison",
+  "variant": "poison darts",
+  "work": "Alchemy: brews and bottles strong cleaning oils and medicinal tinctures in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-2",
+  "name": "Catkin discus athlete",
+  "archetypeFamily": "tomboy",
+  "twist": "A sporty catkin who hurls heavy discs and wrestles her friends for the last sausage.",
+  "personality": "sporty, easy-going, competitive, friendly",
+  "expression": "a wide, confident grin showing one small fang",
+  "face": "an adult catkin woman's face with warm sun-browned skin, a strong square jaw, a broad nose bridge and full cheeks when she grins; short spiky brown hair pushed up by a laurel-green cloth headband; rounded brown cat ears with darker spots; bright brown eyes with slit pupils and thick straight brows",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm round shoulders, strong throwing arms, a flat defined midriff, powerful thighs, sun-browned skin, a long brown spotted cat tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped athlete's top with split shorts",
+  "clothes": "a short sleeveless clay-red linen athlete's top with wide shoulder straps and a laurel-green border, ending above a bare midriff, short clay-red wool shorts split at the outer thigh with green edging, a broad victory-purple cloth belt, purple wrist wraps and flat strapped leather sandals laced to the calf; arms, waist and legs bare",
+  "palette": [
+   [
+    "clay court",
+    "#c8553a"
+   ],
+   [
+    "laurel green",
+    "#4c9a4a"
+   ],
+   [
+    "victory purple",
+    "#4a2f7a"
+   ]
+  ],
+  "kit": "a heavy sharp-edged bronze discus with a plain ringed pattern, and two spare discs in a leather hip sling",
+  "variant": "bronze discus",
+  "work": "Athletics: hauls water and stacks heavy logs in the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-3",
+  "name": "Catkin knife-throwing goatherd",
+  "archetypeFamily": "dandere",
+  "twist": "A quiet, shy catkin goatherd who throws her knives straight and speaks only when needed.",
+  "personality": "shy, quiet, gentle, observant, steady",
+  "expression": "a small, bashful smile with a faint blush",
+  "face": "an adult catkin woman's face with fair skin, a soft oval shape, a small straight nose and gently rounded cheeks; long pale sea-green hair in a loose low tail with soft strands framing the face; white cat ears with grey patches showing through slits in her hat brim; calm teal eyes with long pale lashes and a soft full lower lip",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, soft arms with firm forearms, fair skin, a fluffy grey cat tail",
+  "mark": "",
+  "heightCm": 160,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "herder's wool dress with cape and hat",
+  "clothes": "a long fleece-white wool herder's dress with full sleeves and a loose ankle-length skirt, a short heather-violet shoulder cape fastened with a horn toggle, a wide soft heather-violet felt hat with a juniper-green cord, a juniper-green woven sash at the waist and sturdy brown ankle boots; covered from throat to ankle",
+  "palette": [
+   [
+    "fleece white",
+    "#f1f0f4"
+   ],
+   [
+    "heather violet",
+    "#9a78bd"
+   ],
+   [
+    "juniper green",
+    "#3d7048"
+   ]
+  ],
+  "kit": "a matched set of six plain steel throwing knives with juniper-green cord-wrapped grips in a leather roll at her sash",
+  "variant": "plain throwing knives",
+  "work": "Animal Handling: milks, feeds and brushes the goats in the livestock barn"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-4",
+  "name": "Catkin cleaver-throwing outlaw",
+  "archetypeFamily": "delinquent",
+  "twist": "A loud catkin butcher turned outlaw who throws cleavers and roars when they stick.",
+  "personality": "loud, rowdy, fearless, hot-tempered, loyal",
+  "expression": "a fierce, toothy smirk with a challenging stare",
+  "face": "an adult catkin woman's face with rich brown skin, a wide strong jaw, broad cheekbones, a bold rounded nose and full lips; wild shaggy black hair past the shoulders with thick blonde bangs; tortoiseshell cat ears in black and orange with small iron hoop earrings; fierce orange eyes with slit pupils, heavy dark brows and two visible fangs",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, solid shoulders and thick butcher's arms, a soft firm midriff, brown skin, a thick tortoiseshell cat tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open sleeveless leather coat over a band top",
+  "clothes": "a scuffed-brown sleeveless leather coat, knee-length and split high at the back, worn open over a broad, thick butcher-red band top, a bare midriff, fitted ivory canvas breeches under a wide red belt with a bone buckle, studded brown leather wrist guards and heavy brown boots; arms, shoulders and waist bare",
+  "palette": [
+   [
+    "butcher red",
+    "#b0171f"
+   ],
+   [
+    "scuffed brown",
+    "#86623f"
+   ],
+   [
+    "ivory bone",
+    "#f2e8d4"
+   ]
+  ],
+  "kit": "four balanced steel throwing cleavers with square blades and ivory bone handles, hung in open leather loops on her belt",
+  "variant": "throwing cleavers",
+  "work": "Cooking: cuts and roasts the meat in the kitchen for the mess hall"
+ }
+]

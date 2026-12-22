@@ -1,0 +1,228 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-1",
+  "name": "Orc mail-armourer thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, mild orc armourer who rivets mail shirts patiently and feels at home by the warm forge.",
+  "personality": "mild, patient, gentle, content, unhurried",
+  "expression": "a soft, sleepy contented smile",
+  "face": "a broad, soft-featured adult orc face with clay-brown skin, heavy round cheeks, a wide flat nose and a deep rounded jaw; broad flat tusks; shaggy dark auburn hair falling to his jaw and a short thick auburn beard; sleepy grey eyes under heavy lids",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, massive arms and a heavy chest, clay-brown skin",
+  "mark": "",
+  "heightCm": 196,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a scorched scorch-grey sleeveless sackcloth vest hanging open over the bare chest, a heavy brown hide apron tied at the waist covering the belly to the knee, loose scorch-grey trousers patched in dull forge-ochre, arms bare",
+  "palette": [
+   [
+    "scorch grey",
+    "#6d6862"
+   ],
+   [
+    "apron hide",
+    "#6f5240"
+   ],
+   [
+    "forge ochre",
+    "#a77c45"
+   ]
+  ],
+  "kit": "a short riveting hammer and a folded length of iron mail",
+  "variant": "riveting hammer",
+  "work": "Smithing: rivets mail shirts in the armoury",
+  "disposition": "Content in slavery",
+  "before": "A clan armourer who riveted mail for raiders",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a riveting hammer and a fold of mail",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-2",
+  "name": "Orc blade-grinder thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent, disciplined orc blade grinder who sharpens every sword to order without wasting a word.",
+  "personality": "silent, disciplined, precise, steady",
+  "expression": "a still, level gaze, mouth set flat",
+  "face": "a lean, hard-cut adult orc face with deep jade-green skin, sharp cheekbones, a narrow straight nose and a tight clean-shaven jaw; sharp medium tusks; black hair shaved at the sides with a long tail tied at the crown; steady flat black eyes under low straight brows",
+  "body": "bara",
+  "bodyText": "heavily muscled with sculpted abs, broad chest and thick arms, deep jade-green skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "short cut-off ash-grey linen trousers ending at mid-thigh, fitted at the hips, held by a dark cord-brown belt cord with nothing hanging from it; chest, arms, legs and feet bare",
+  "palette": [
+   [
+    "ash grey",
+    "#8a8781"
+   ],
+   [
+    "cord brown",
+    "#4e4036"
+   ],
+   [
+    "whetstone blue",
+    "#5f6e7c"
+   ]
+  ],
+  "kit": "a long unhilted sword blade and a flat grey whetstone",
+  "variant": "whetstone and blade",
+  "work": "Smithing: grinds and sharpens sword blades in the armoury",
+  "disposition": "Perfectly trained",
+  "before": "A garrison armourer who kept the swords sharp",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "middle",
+  "restraint": "His wrists are bound together with rough hemp rope, a short slack length between them, and a broad flat dark iron collar sits round his thick neck, its front smooth and plain all the way round.",
+  "jobPiece": "a long sword blade and a whetstone",
+  "keepsake": "a dull blue cloth band tied round his upper arm",
+  "lowerGarment": "short cut-off ash-grey linen trousers ending at mid-thigh, fitted at the hips"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-3",
+  "name": "Orc travelling tinker thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "A carefree orc travelling tinker who mends pots and kettles cheerfully and dreams of the open road.",
+  "personality": "carefree, cheerful, restless, hardworking",
+  "expression": "a bright, eager half-smile, eyes on the work",
+  "face": "a handsome, open adult orc face with light olive-green skin, a sun-creased smile, a slightly crooked nose and a narrow jaw with light stubble; small tusks; wavy sandy-brown hair tied at the nape, a copper ring in one pointed ear; bright sea-green eyes",
+  "body": "hunk",
+  "bodyText": "broad shoulders, firm chest and a flat stomach, strong lean arms, light olive-green skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight knitted shirt and patched breeches",
+  "clothes": "a snug faded saffron hand-knitted wool shirt stretched over the chest and arms, darned at the elbows, tight road-brown breeches patched with copper-brown cloth at the knees, scuffed hide ankle boots",
+  "palette": [
+   [
+    "faded saffron",
+    "#c29a4c"
+   ],
+   [
+    "road brown",
+    "#6e5843"
+   ],
+   [
+    "copper",
+    "#a8693f"
+   ]
+  ],
+  "kit": "a dented copper kettle and a copper-headed soldering iron",
+  "variant": "tinker's soldering iron",
+  "work": "Smithing: mends pots, kettles and pans at the forge",
+  "disposition": "Earnest worker",
+  "before": "A travelling tinker who mended pots village to village",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "Heavy rough dark iron bracers lock round both forearms, joined by a short heavy chain, a hinged iron collar closes round his neck, its front smooth and plain all the way round, and rough iron fetters on both ankles are joined by a chain.",
+  "jobPiece": "a dented copper kettle and a soldering iron",
+  "keepsake": "a small copper bell on a cord"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-4",
+  "name": "Orc goldsmith-prince thrall",
+  "archetypeFamily": "aloof prince",
+  "twist": "A distant orc prince of a goldsmith clan who shapes royal crowns and answers nobody.",
+  "personality": "proud, distant, exacting, composed",
+  "expression": "cool and haughty, chin high, eyes half-lidded",
+  "face": "cool blue-green orc skin, a fine-cut, beautiful adult face with a narrow straight nose, sharp cheekbones and a clean jaw, slender tusks capped in silver, long midnight-blue hair drawn into a high tail with a tarnished silver clasp, pale gold eyes",
+  "body": "hunk",
+  "bodyText": "tall, well-cut hunk build, broad shoulders, a narrow waist and defined arms, smooth cool blue-green skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "courtly half-cuirass over torn silk",
+  "clothes": "a dented, tarnished-silver half-cuirass with scrolled edges and empty jewel settings, moulded to his chest, over a faded saffron silk shirt with torn full sleeves, fitted dark-aubergine trousers worn thin at the knees and scuffed dark boots",
+  "palette": [
+   [
+    "tarnished silver",
+    "#8c9095"
+   ],
+   [
+    "torn saffron",
+    "#c29340"
+   ],
+   [
+    "dark aubergine",
+    "#4a3848"
+   ]
+  ],
+  "kit": "a small, fine goldsmith's hammer with a polished steel head",
+  "variant": "goldsmith's hammer",
+  "work": "Smithing: shapes crowns, clasps and fine metal fittings at the forge",
+  "disposition": "Captured noble",
+  "before": "A prince of a famous goldsmith clan",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "He wears a rough dark iron cuff on each wrist, the two not joined.",
+  "jobPiece": "a small goldsmith's hammer in one hand",
+  "keepsake": "a thin saffron silk clan cord tied round his hair clasp"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-5",
+  "name": "Orc clan-bladesmith thrall",
+  "archetypeFamily": "ancient sage",
+  "twist": "A calm, ancient orc bladesmith who folds steel slowly and meets each day with quiet peace.",
+  "personality": "calm, wise, patient, serene",
+  "expression": "a faint, peaceful smile, eyes half-lowered",
+  "face": "a dignified, handsome old orc face with aged grey-green skin, deep lines at the eyes and mouth, a long strong nose and high worn cheekbones; long yellowed tusks; white hair in a tight topknot and a long braided white beard; deep calm green eyes under thick white brows",
+  "body": "mature",
+  "bodyText": "lean, aged but strong shoulders and arms, aged grey-green skin, faded dark clan-line tattoos running down both forearms",
+  "mark": "tattoo: faded clan lines down both forearms",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a heavy scorched canvas tunic falling to the knee with sleeves rolled to the elbow, under a dark apron-brown hide forge apron tied at the waist, loose canvas trousers frayed at the ankle and ember-rust cloth wraps on both wrists",
+  "palette": [
+   [
+    "scorched canvas",
+    "#9a8a6d"
+   ],
+   [
+    "apron brown",
+    "#5a4434"
+   ],
+   [
+    "ember rust",
+    "#8f5236"
+   ]
+  ],
+  "kit": "a folded steel billet held in long iron tongs",
+  "variant": "forge tongs and billet",
+  "work": "Smithing: folds and forges sword blades at the forge",
+  "disposition": "Serene",
+  "before": "A clan bladesmith who forged swords for chieftains",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A small blank iron tag hangs on a thin hemp cord round his neck.",
+  "jobPiece": "a folded steel billet in long tongs",
+  "keepsake": ""
+ }
+]

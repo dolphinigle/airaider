@@ -1,0 +1,227 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-1",
+  "name": "Elf law-scribe thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sarcastic elf law scribe who scorns every statute and secretly writes petitions for the poor.",
+  "personality": "sarcastic, weary, sharp-minded, secretly kind",
+  "expression": "a tired, crooked half-smile with one brow raised",
+  "face": "a handsome adult elf face with fair skin, long pointed ears, untidy dark-brown hair tied back with string and loose strands at the temples, light stubble, tired gold eyes under straight dark brows, a long narrow nose and a wry mouth",
+  "body": "lean",
+  "bodyText": "lean and wiry, fair skin, flat defined stomach, sharp collarbones, sinewy forearms",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a threadbare washed-linen library curtain with a worn ink-blue border and a torn fringe, draped in long folds over the left shoulder and falling to the knees, belted at the waist with a twisted ink-blue curtain cord, the right shoulder, arm and that side of the chest bare, over sagging dun trousers with frayed hems, bare feet",
+  "palette": [
+   [
+    "washed linen",
+    "#c8bca2"
+   ],
+   [
+    "ink blue",
+    "#3f4a66"
+   ],
+   [
+    "dun",
+    "#8d7a5e"
+   ]
+  ],
+  "kit": "a small round clay inkwell and a worn grey goose quill",
+  "variant": "inkwell and quill",
+  "work": "Lore: scribe, copying contracts and letters in the library",
+  "disposition": "Resigned",
+  "before": "A court law scribe who wrote petitions for the poor",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle on each wrist, the two joined by a short iron chain, and a thin hammered iron collar round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a small clay inkwell and a grey goose quill",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-2",
+  "name": "Elf cipher-clerk thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent elf cipher clerk who reads sealed letters, stands perfectly still and repeats nothing.",
+  "personality": "silent, disciplined, discreet, exact",
+  "expression": "a level, composed gaze with closed lips",
+  "face": "a striking adult elf face with smooth brown skin, long pointed ears, long straight dark-teal hair tied neatly at the nape, level black eyes, high cheekbones, a straight broad-bridged nose, full closed lips and a strong clean-shaven jaw",
+  "body": "hunk",
+  "bodyText": "tall and athletic, brown skin, broad square shoulders, firm full chest, narrow waist, strong arms",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a plain stone-white linen tunic wrapped left over right and drawn close over his chest, short straight sleeves with neat darns, a flat oxide-red cloth belt, pressed close-fitting cool-grey trousers and plain grey cloth shoes",
+  "palette": [
+   [
+    "stone white",
+    "#cfcabd"
+   ],
+   [
+    "cool grey",
+    "#7f868b"
+   ],
+   [
+    "oxide red",
+    "#8b4b42"
+   ]
+  ],
+  "kit": "a slim flat wooden letter case closed with a plain red wax seal",
+  "variant": "sealed letter case",
+  "work": "Lore: scribe, deciphering and filing sealed letters in the archive",
+  "disposition": "Perfectly trained",
+  "before": "A cipher clerk in a royal letter office",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a slim wooden letter case with a plain red wax seal",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-3",
+  "name": "Elf court-notary thrall",
+  "archetypeFamily": "penitent",
+  "twist": "A guilt-ridden elf notary who once lied in court and now copies true records without rest.",
+  "personality": "remorseful, humble, honest, tireless",
+  "expression": "a sorrowful, downcast look with softly parted lips",
+  "face": "a gaunt but handsome mature elf face with pale skin, long pointed ears, limp long grey-brown hair parted in the middle, an untrimmed grey-brown beard, downcast pale-grey eyes with fine lines beside them, hollow cheeks under high cheekbones and a fine aquiline nose",
+  "body": "mature",
+  "bodyText": "a mature, rangy build, pale skin, broad shoulders gone spare, long firm arms, strong veined hands",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long loose faded-mourning-violet shift to the ankles with frayed dust-coloured patches at the knees, a dust-grey hooded shawl with the hood down round his shoulders, a candle-wax-cream cloth strip as a belt, and bare feet",
+  "palette": [
+   [
+    "mourning violet",
+    "#655a70"
+   ],
+   [
+    "dust",
+    "#a69b8b"
+   ],
+   [
+    "candle wax",
+    "#d9cba4"
+   ]
+  ],
+  "kit": "a short stack of thick old record books with blank covers, tied with twine",
+  "variant": "record books",
+  "work": "Lore: scribe, copying the household's records in the library",
+  "disposition": "Broken will",
+  "before": "A city notary who lied in court",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A separate cuff of thick coiled rope round each wrist, not joined to each other.",
+  "jobPiece": "a short stack of old record books with blank covers",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-4",
+  "name": "Elf language-teacher thrall",
+  "archetypeFamily": "ancient sage",
+  "twist": "An ageless elf language teacher who greets his captors kindly and finds peace among old books.",
+  "personality": "serene, kind, wise, patient",
+  "expression": "a gentle, peaceful smile with soft eyes",
+  "face": "a beautiful ageless adult elf face with warm golden skin, very long pointed ears, floor-sweeping white hair loosely bound low with a walnut-brown ribbon, luminous silver eyes with long white lashes, high cheekbones, a slim straight nose and a calm mouth",
+  "body": "slender",
+  "bodyText": "tall and willowy, golden skin, graceful neck, light smooth muscle, long elegant hands",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "layered scholar's robe",
+  "clothes": "a loose layered faded-jade scholar's robe to the ankles with wide sleeves and threadbare elbows, an old-paper-cream under-robe showing at the crossed collar, a long moth-nibbled dark-walnut stole and worn cloth slippers",
+  "palette": [
+   [
+    "faded jade",
+    "#7fa08c"
+   ],
+   [
+    "old paper",
+    "#d6c8a5"
+   ],
+   [
+    "dark walnut",
+    "#574536"
+   ]
+  ],
+  "kit": "a long unrolled parchment scroll of faded ink pictures on a walnut roller",
+  "variant": "picture scroll",
+  "work": "Lore: curator, translating and caring for old books in the library",
+  "disposition": "Serene",
+  "before": "A teacher of old languages at an elven academy",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A single thin hemp cord tied round his left wrist.",
+  "jobPiece": "a long unrolled scroll of faded ink pictures",
+  "keepsake": "a dried golden ginkgo leaf in a small glass drop on a neck cord"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-5",
+  "name": "Elf deed-forger thrall",
+  "archetypeFamily": "sly rogue",
+  "twist": "A smooth elf deed forger who copies any handwriting and is always studying the locks.",
+  "personality": "smooth, observant, cunning, confident",
+  "expression": "a sly, closed-lip smirk with a sidelong glance",
+  "face": "a roguishly handsome adult elf face with olive-tan skin, long pointed ears, one pierced with a small gold ring, wavy caramel hair swept behind that ear, narrow foxlike green eyes, arched brows, a sharp nose and a smooth pointed chin",
+  "body": "hunk",
+  "bodyText": "sleek and muscular, olive-tan skin, firm sculpted chest, defined abs, toned arms, narrow hips",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest velvet jacket",
+  "clothes": "a faded violet-brown velvet jacket with rubbed elbows and tarnished mulled-gold braid, open in a deep front to the waist over his bare chest and abs, fitted soft-black trousers with thin faded gold stripes, and scuffed black hide shoes",
+  "palette": [
+   [
+    "violet brown",
+    "#6c5060"
+   ],
+   [
+    "mulled gold",
+    "#b0894a"
+   ],
+   [
+    "soft black",
+    "#3d3a3f"
+   ]
+  ],
+  "kit": "a round brass-rimmed magnifying lens with a short wooden handle",
+  "variant": "magnifying lens",
+  "work": "Lore: curator, checking old deeds and seals for fakes in the archive",
+  "disposition": "Schemer",
+  "before": "A forger of noble land deeds",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A hinged wooden wrist stock closed round both wrists in front of him, and a riveted band of rough dark iron round his neck with a short iron chain hanging from its front down his bare chest.",
+  "jobPiece": "a round brass-rimmed magnifying lens",
+  "keepsake": ""
+ }
+]

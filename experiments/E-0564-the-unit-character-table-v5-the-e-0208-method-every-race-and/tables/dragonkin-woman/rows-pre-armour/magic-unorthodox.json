@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-1",
+  "name": "Dragonkin tea-service enchantress",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A regal dragonkin whose enchanted tea service scalds, strikes and serves at her slightest nod.",
+  "personality": "regal, exacting, proud, gracious to those she respects",
+  "expression": "chin raised, cool half-smile, one brow lifted",
+  "face": "light brown skin with a few pale celadon scales at the temples; a mature oval face with high cheekbones, a straight fine nose and full rose-tinted lips; imperious dark blue eyes with slit pupils under arched grey brows; dove-grey hair in a grand upswept style with two soft curls at the neck; porcelain-white horns curling back in one smooth turn",
+  "body": "voluptuous",
+  "bodyText": "light brown skin, a very full bust, a defined waist, wide hips and soft strong thighs, celadon scales scattered over the shoulders, a thick glossy celadon-scaled tail",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder gown with an open-fronted skirt",
+  "clothes": "celadon silk tea gown with a wide neckline leaving the shoulders and collarbones bare, a boned and laced bodice, an overskirt parted in front over full rose-madder gathers to the ankle, elbow sleeves ending in deep falls of gilt lace, gilt-heeled celadon shoes",
+  "palette": [
+   [
+    "celadon china",
+    "#bfe0d0"
+   ],
+   [
+    "gilt",
+    "#c99a3a"
+   ],
+   [
+    "rose madder",
+    "#b52f5a"
+   ]
+  ],
+  "kit": "an enchanted celadon-and-gilt tea service that flies at her command: one steaming round teapot, four cups with saucers and a sugar bowl",
+  "variant": "flying tea service",
+  "work": "Cooking: brews the tea and runs the fine table in the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-2",
+  "name": "Dragonkin wax-seal clerk",
+  "archetypeFamily": "tsundere",
+  "twist": "A snappish dragonkin clerk whose enchanted wax seals bind enemies while she denies protecting anybody.",
+  "personality": "snappish, proud, precise, secretly caring",
+  "expression": "annoyed frown with a faint blush, lips pressed tight",
+  "face": "fair skin that reddens easily across the cheeks, a few tiny dark violet scales at the temples; a narrow adult face with a pointed chin, a slim nose and thin straight brows drawn together; annoyed amber eyes with slit pupils; long black hair in a smooth side braid over one shoulder, a few loose strands at the brow; neat, short backswept black horns with green tips",
+  "body": "slender",
+  "bodyText": "fair skin, tall and willowy, a narrow waist, long legs and light muscle, fine violet-black scales along the forearms, a slim violet-black scaled tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "clerk's waistcoat and narrow skirt",
+  "clothes": "double-breasted wax-green wool waistcoat cut close to the waist, pale blush blouse with a tall buttoned collar and tight cuffs, narrow ink-violet wool skirt to the knee with a short back slit, opaque dark violet stockings, laced black heeled ankle boots, a slim belt holding sticks of green sealing wax",
+  "palette": [
+   [
+    "wax green",
+    "#2f8a4a"
+   ],
+   [
+    "blush parchment",
+    "#f3d3c2"
+   ],
+   [
+    "ink violet",
+    "#35255c"
+   ]
+  ],
+  "kit": "a brass hand stamp with a plain dragon-claw mark, and palm-sized enchanted discs of glowing green wax trailing molten ribbons",
+  "variant": "binding wax seals",
+  "work": "Negotiation: draws up, checks and seals the company's trade contracts for the broker"
+ },
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-3",
+  "name": "Dragonkin war-drum berserker",
+  "archetypeFamily": "berserker",
+  "twist": "A mild dragonkin drummer whose enchanted war drum wakes a red fury she cannot play quietly.",
+  "personality": "mild, polite, warm, terrifying once roused",
+  "expression": "soft, apologetic smile with a red glow kindling in her eyes",
+  "face": "dark brown skin with small oxblood scales at the temples and along the cheekbones; a broad, handsome adult face with a wide soft nose, full lips and a small fang showing; gentle dark brown eyes that glow red from within; long loose dark red dreadlocks falling past the shoulders; forked dark horns ringed with carved bone bands",
+  "body": "curvy",
+  "bodyText": "dark brown skin, an hourglass figure with a full bust, a clear waist and round hips, firm drummer's shoulders and arms, oxblood scales over the shoulders, a heavy oxblood-scaled tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped hide poncho with low fringed trousers",
+  "clothes": "a cropped poncho of stiff hide painted blue with ochre zigzags, open at both sides and ending at the ribs over a firm oxblood cloth chest wrap, two drum straps crossing over it; bare midriff and arms, low-slung oxblood hide trousers with long fringe down the outer legs, a wide ochre-stitched belt, carved bone anklets and bare feet",
+  "palette": [
+   [
+    "painted blue",
+    "#3a78b8"
+   ],
+   [
+    "oxblood",
+    "#6b1a1e"
+   ],
+   [
+    "ochre yellow",
+    "#dcb043"
+   ]
+  ],
+  "kit": "an enchanted barrel-shaped war drum with a blue-painted body, ochre lacing and a hide head that glows red when struck, with two thick bone-headed beaters",
+  "variant": "enchanted war drum",
+  "work": "Artistry: drums for the company's dances and evening shows"
+ },
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-4",
+  "name": "Dragonkin hourglass enchantress",
+  "archetypeFamily": "onee-san",
+  "twist": "A calm, affectionate dragonkin who slows hurried enemies with a golden hourglass and tells them to breathe.",
+  "personality": "calm, affectionate, patient, gently teasing",
+  "expression": "tender, unhurried smile with softly lowered eyes",
+  "face": "golden-brown skin with a light dusting of gold scales at the temples; a soft heart-shaped adult face with rounded cheekbones, a gently curved nose and full warm lips; tender amber eyes with slit pupils and long dark lashes; long dark violet hair swept off the brow into a low loose tail; smooth sand-coloured horns that each curl in a double loop beside the head",
+  "body": "voluptuous",
+  "bodyText": "golden-brown skin, a very full bust, a soft waist, wide hips and strong thighs, rounded bare arms with a scatter of gold scales at the shoulders, a long thick sand-gold scaled tail",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "pleated mermaid gown",
+  "clothes": "sand-gold mermaid gown of fine pleated opaque silk, close from its high neck to the knee and flaring into a soft-sand hem at the ankle, sleeveless with bare arms, a broad twilight-violet sash wrapped flat around the waist, plain gold upper-arm bands, flat gold sandals",
+  "palette": [
+   [
+    "hourglass gold",
+    "#d6ab55"
+   ],
+   [
+    "twilight",
+    "#3b3368"
+   ],
+   [
+    "soft sand",
+    "#f1e2bf"
+   ]
+  ],
+  "kit": "an enchanted golden hourglass as long as her forearm, its glowing sand drifting out in slow golden ribbons",
+  "variant": "enchanted hourglass",
+  "work": "Doctor: times the soaking baths and calms anxious patients in the bathhouse"
+ }
+]

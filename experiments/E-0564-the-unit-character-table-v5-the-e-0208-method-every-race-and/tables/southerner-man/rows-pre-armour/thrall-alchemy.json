@@ -1,0 +1,243 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-1",
+  "name": "Mediterranean distiller thrall",
+  "archetypeFamily": "genius scientist",
+  "twist": "A cool, exact Mediterranean distiller who keeps careful notes on every essence he makes.",
+  "personality": "precise, curious, focused, quietly proud",
+  "expression": "intent and focused, one brow raised",
+  "face": "a Mediterranean face, light olive skin, wild dark curls, bright hazel eyes, a high-bridged nose, thick dark brows, a narrow clean-shaven jaw",
+  "body": "lean",
+  "bodyText": "lean, long-limbed build with wiry olive arms and a flat, defined stomach",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide",
+  "clothes": "stained moss-green hide jerkin laced tight down the front and both sides, arms bare, scuffed narrow dark-hide trousers, worn amber-stained cuffs of cloth at the wrists",
+  "palette": [
+   [
+    "stained green",
+    "#56704c"
+   ],
+   [
+    "dark hide",
+    "#4a3b30"
+   ],
+   [
+    "amber",
+    "#c48a35"
+   ]
+  ],
+  "kit": "a glass alembic with a copper spout",
+  "variant": "glass alembic",
+  "work": "Alchemy: distilling oils and essences in the alchemy workshop",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Earnest worker",
+  "before": "A coastal perfumery's distiller who recorded every recipe",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "a hinged collar of rough dark iron round his neck, its front smooth and plain all the way round",
+  "jobPiece": "glass alembic",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-2",
+  "name": "Desert lamp-oil presser thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sour Desert lamp-oil presser who expects the worst of every master and still presses clean oil.",
+  "personality": "sour, weary, dry, dependable, quietly proud of his craft",
+  "expression": "a tired, unimpressed half-lidded look, mouth set in a flat line",
+  "face": "a Desert face, warm tanned skin, black hair cropped short, a close-trimmed black beard along a broad jaw, heavy-lidded dark brown eyes under thick straight brows, a strong hooked nose, full lips turned down at the corners",
+  "body": "musclegut",
+  "bodyText": "a big, heavy-muscled build, thick tanned arms and broad shoulders, a full chest over a big round hard belly, sturdy legs",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long sackcloth-tan tunic falling to the shins, sleeves torn off at the shoulders to bare his thick arms, streaked with dark oil stains and lamp-soot smudges down the front, cinched over his belly with a frayed rope belt, bare feet",
+  "palette": [
+   [
+    "lamp soot",
+    "#4a4642"
+   ],
+   [
+    "dull oil amber",
+    "#a5843f"
+   ],
+   [
+    "sackcloth",
+    "#bfae8c"
+   ]
+  ],
+  "kit": "a round clay jar of pressed amber lamp oil with a cloth-stoppered neck",
+  "variant": "clay oil jar",
+  "work": "Alchemy: pressing and filtering lamp oil in the alchemy workshop",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Resigned",
+  "before": "A lamp-oil presser in a caravan town",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "clay jar of pressed lamp oil",
+  "keepsake": "",
+  "lowerGarment": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-3",
+  "name": "Island coral-salve mixer thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A homesick Island coral-salve mixer who works quietly and dreams of his island.",
+  "personality": "quiet, gentle, homesick, steady",
+  "expression": "wistful, eyes far away",
+  "face": "an Island face, sun-tanned skin, long black hair worn loose past the shoulders, wistful brown eyes, a broad soft nose, full lips",
+  "body": "hunk",
+  "bodyText": "broad, well-muscled sun-tanned chest and shoulders, a firm stomach, strong legs",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "trunks, bare chest",
+  "clothes": "faded turquoise swim trunks worn thin at the hems, a frayed belt of strung white shells, chest and legs bare",
+  "palette": [
+   [
+    "faded turquoise",
+    "#4f9a96"
+   ],
+   [
+    "shell",
+    "#e2dbcc"
+   ],
+   [
+    "dull sand",
+    "#bba684"
+   ]
+  ],
+  "kit": "a coconut-shell bowl of pale coral salve",
+  "variant": "coconut salve bowl",
+  "work": "Alchemy: grinding and mixing healing salves in the alchemy workshop",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Longing",
+  "before": "A village salve-maker on a coral island",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "his wrists bound together with rough rope, a short slack length between them",
+  "jobPiece": "coconut-shell bowl of salve",
+  "keepsake": "a white cowrie shell on a cord round his neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-4",
+  "name": "Tribal dye-boiler thrall",
+  "archetypeFamily": "hero otaku",
+  "twist": "An excited Tribal dye boiler who knows every hero chant and acts each one out.",
+  "personality": "excitable, theatrical, eager, warm-hearted",
+  "expression": "wide-eyed and beaming, mid-chant",
+  "face": "a Tribal face, deep brown skin, puffed short black hair, shining dark eyes, high wide cheekbones, a broad open grin",
+  "body": "hunk",
+  "bodyText": "broad, well-muscled deep brown shoulders and arms, a firm chest under the tunic",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "bound tunic",
+  "clothes": "short red-stained bark-cloth tunic bound tight to the body with cord, sleeveless, close ash-grey leggings to the calf",
+  "palette": [
+   [
+    "dye red",
+    "#9b3d34"
+   ],
+   [
+    "bark",
+    "#846548"
+   ],
+   [
+    "ash",
+    "#8d8a84"
+   ]
+  ],
+  "kit": "a long wooden stirring paddle stained red",
+  "variant": "dye paddle",
+  "work": "Alchemy: boiling bark tinctures and red dye-soap in the alchemy workshop",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Dramatic",
+  "before": "A clan dye boiler who sang the hero chants",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "heavy",
+  "restraint": "a rough dark iron chain wound three times round his chest and upper arms, pinning his arms to his sides, and a rawhide cord collar, its front smooth and plain all the way round",
+  "jobPiece": "dye-stained stirring paddle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-5",
+  "name": "Indian incense-blender thrall",
+  "archetypeFamily": "brainwashed",
+  "twist": "A placid Indian incense blender who repeats his master's sayings as his own beliefs.",
+  "personality": "placid, obedient, soft-spoken, calm",
+  "expression": "a calm, faraway smile",
+  "face": "an Indian face, tanned golden-brown skin, a smooth shaved head, calm smiling dark eyes, long lashes, a straight nose, a soft full mouth",
+  "body": "bara",
+  "bodyText": "massive tanned golden-brown chest and arms, sculpted abs, a thick neck",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight work tunic",
+  "clothes": "faded lilac incense maker's tunic buttoned close up to the throat, strained across the big chest and arms, long sleeves pinned at the wrist, slim smoke-grey trousers, a cream sash",
+  "palette": [
+   [
+    "faded lilac",
+    "#9c88a8"
+   ],
+   [
+    "smoke grey",
+    "#77736d"
+   ],
+   [
+    "cream",
+    "#ddd4bf"
+   ]
+  ],
+  "kit": "a flat brass tray of incense cones",
+  "variant": "incense cone tray",
+  "work": "Alchemy: blending incense and scented oils in the alchemy workshop",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Brainwashed",
+  "before": "A palace incense blender trained to perfect obedience",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "a plain cord tied round one wrist",
+  "jobPiece": "tray of incense cones",
+  "keepsake": ""
+ }
+]

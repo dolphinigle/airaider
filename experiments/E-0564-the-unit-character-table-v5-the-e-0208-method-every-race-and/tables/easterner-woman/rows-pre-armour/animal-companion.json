@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-1",
+  "name": "Korean white-hawk ranger officer",
+  "archetypeFamily": "kuudere",
+  "twist": "A reserved Korean ranger officer who trusts her white hawk more than any spoken order.",
+  "personality": "reserved, observant, precise, quietly loyal",
+  "expression": "cool, level gaze, lips closed",
+  "face": "a Korean face, adult and composed, with pale fair skin, a slim oval shape, a straight narrow nose and single-lidded cool grey eyes under fine straight brows; ash-grey hair in a smooth low side tail, parted cleanly at one side",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, pale fair skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted ranger officer's coat",
+  "clothes": "a close-cut ranger grey wool officer's coat to the knee, double-buttoned and nipped at the waist, with deep amber cuffs and collar edging, a feather white cravat, slim white breeches, tall dark grey leather boots and one long thick amber leather falconer's glove",
+  "palette": [
+   [
+    "ranger grey",
+    "#6f7a80"
+   ],
+   [
+    "feather white",
+    "#f5f7f8"
+   ],
+   [
+    "deep amber",
+    "#c77b1a"
+   ]
+  ],
+  "kit": "a white hawk with amber leather leg straps, a falconer's glove, a small bone whistle and a belt pouch of meat scraps",
+  "variant": "white hawk",
+  "work": "Survival: hunts hares and game birds with her hawk for the company's larder",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-2",
+  "name": "Japanese red-dog guardian",
+  "archetypeFamily": "sweetheart",
+  "twist": "A loving Japanese who fights beside her loyal red dog and feeds her before herself.",
+  "personality": "loving, loyal, generous, brave",
+  "expression": "warm, affectionate smile",
+  "face": "a Japanese face, adult and kind, with fair skin, softly rounded cheeks, a small straight nose, full smiling lips and affectionate brown eyes with gently sloping lids; warm brown shoulder-length hair with soft inward ends and a pink flower clip above one ear",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth fair shoulders and thighs",
+  "mark": "",
+  "heightCm": 160,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sleeveless hooded jacket with laced open sides",
+  "clothes": "a dog-red soft leather handler's jacket, sleeveless and waist-length, with a deep hood lined in gentle pink lying back on the shoulders, a keyhole opening at the chest below one big wooden toggle, and both sides open and laced with quiet blue cords over bare skin; a short quiet blue pleated skirt to mid-thigh over blue shorts, one padded red leather forearm guard, gentle pink knee socks and sturdy brown ankle boots",
+  "palette": [
+   [
+    "dog red",
+    "#d2773c"
+   ],
+   [
+    "gentle pink",
+    "#f9cfd0"
+   ],
+   [
+    "quiet blue",
+    "#4a6ea0"
+   ]
+  ],
+  "kit": "a sturdy red spitz dog with a cream chest, curled tail and braided blue rope collar, and a cloth pouch of dried meat treats",
+  "variant": "red spitz dog",
+  "work": "Animal Handling: feeds, brushes and beds down the company's goats and sheep",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-3",
+  "name": "Chinese snow-leopard mountain fighter",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A taciturn Chinese mountain fighter who hunts beside a snow leopard and moves as quietly.",
+  "personality": "taciturn, steady, watchful, hardy",
+  "expression": "calm, unreadable stare, firm mouth",
+  "face": "a Chinese face, adult and strong, with sun-tanned skin, high wide cheekbones, a firm jaw, a low-bridged nose, thick straight brows and narrow, quiet grey-brown eyes; black hair in tight rows of braids drawn back into a long tail bound with bone beads",
+  "body": "athletic",
+  "bodyText": "toned, hard mountain muscle, firm shoulders, defined arms, strong thighs, tanned skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "armored",
+  "clothingSubtype": "sleeveless bone-plated hide cuirass",
+  "clothes": "a sleeveless mountain grey hide cuirass, fitted and covered in overlapping rows of pale bone plates, thick grey-white fur over both shoulders, bare upper arms, bone-plated hide bracers, a deep glacier blue wool waist wrap with bone beads, close grey hide trousers, blue cloth leg wraps and fur-topped boots",
+  "palette": [
+   [
+    "mountain grey",
+    "#90989c"
+   ],
+   [
+    "bone plate",
+    "#e6dcc3"
+   ],
+   [
+    "deep glacier blue",
+    "#2c5670"
+   ]
+  ],
+  "kit": "a thick-furred snow leopard with a long heavy tail and a plain blue braided collar, and a coil of climbing rope at her belt",
+  "variant": "snow leopard",
+  "work": "Athletics: chops firewood and hauls water at the Work Yard",
+  "heritage": "chinese",
+  "skin": "tanned",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-4",
+  "name": "Korean lynx-keeping fashion beauty",
+  "archetypeFamily": "gyaru",
+  "twist": "A glamorous Korean who matches her jewels to her spotted lynx and talks fashion in battle.",
+  "personality": "glamorous, chatty, confident, warm-hearted",
+  "expression": "bright, flirty smile, one brow raised",
+  "face": "a Korean face, adult and glamorous, with light tan skin, smooth high cheekbones, a softly tapered chin, a neat nose, glossy rose-painted lips and lively brown eyes with winged black liner and long lashes; caramel-blonde hair in long, bouncy curled layers, and large gold hoop earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, glowing light tan skin",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "patterned silk sheath dress",
+  "clothes": "a sleeveless lynx-gold silk sheath with black leopard spots, high-collared and close-fitted to the knee, with hot rose piping and silk knot buttons down one side, a broad gold link belt, a glossy black fur stole, stacked gold bangles and black heeled ankle boots",
+  "palette": [
+   [
+    "lynx gold",
+    "#d8a75a"
+   ],
+   [
+    "hot rose",
+    "#f0457d"
+   ],
+   [
+    "glossy black",
+    "#1b1a1a"
+   ]
+  ],
+  "kit": "a spotted lynx with black ear tufts and a gold collar set with rose-pink jewels, and a small silk purse of spare jewellery",
+  "variant": "spotted lynx",
+  "work": "Tailoring: cuts and sews fashionable silk gowns at the tailor's shop",
+  "heritage": "korean",
+  "skin": "tanned",
+  "dress": "eastern"
+ }
+]

@@ -1,0 +1,243 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-1",
+  "name": "European gingerbread-baker thrall",
+  "archetypeFamily": "nice guy",
+  "twist": "A kindly European gingerbread baker who gladly feeds everyone and enjoys helping his new household.",
+  "personality": "kind, generous, cheerful, willing",
+  "expression": "a warm, open smile with bright eyes",
+  "face": "a European face, an adult man in his late twenties; fair skin with full pink cheeks, a soft rounded jaw, a short broad nose and a dimpled chin; fluffy strawberry-brown hair puffing out from under a cloth cap, clean-shaven; warm hazel eyes under soft brows",
+  "body": "chubby",
+  "bodyText": "a big soft belly, round shoulders and thick soft arms, little visible muscle, fair skin flushed pink at the elbows and neck",
+  "mark": "",
+  "heightCm": 172,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "baker's coat",
+  "clothes": "a roomy faded-ginger baker's jacket with two rows of cloth buttons, scuffed at the cuffs and patched at one elbow, a yellowed icing-cream bib apron tied over the round belly, loose cinnamon-brown trousers with floury knees, a limp cream cloth cap and worn brown shoes",
+  "palette": [
+   [
+    "faded ginger",
+    "#b97b46"
+   ],
+   [
+    "icing cream",
+    "#e0d3b5"
+   ],
+   [
+    "cinnamon",
+    "#74472f"
+   ]
+  ],
+  "kit": "a wooden tray of plain gingerbread biscuits",
+  "variant": "gingerbread tray",
+  "work": "Cooking: bakes the bread and sweet biscuits in the kitchen",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Willing",
+  "before": "A town baker known for his gingerbread",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a wooden tray of gingerbread",
+  "keepsake": "a tin star-shaped biscuit cutter hung from his apron string"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-2",
+  "name": "Roman banquet-cook thrall",
+  "archetypeFamily": "showman",
+  "twist": "A flamboyant Roman banquet cook who serves every plain dinner as if an emperor were watching.",
+  "personality": "flamboyant, proud, passionate, charming",
+  "expression": "a grand, dazzling smile with one brow raised",
+  "face": "a Roman face, a handsome man in his early thirties; fair skin, a high-bridged straight nose, strong cheekbones and full lips; glossy dark brown waves tied in a short tail with one loose lock at the temple, a closely shaped dark beard; amber-hazel eyes with thick lashes",
+  "body": "hunk",
+  "bodyText": "a tall, sculpted build with a broad firm chest, defined abs and strong rounded shoulders, fair skin with a light kitchen-heat glow",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "toga drape",
+  "clothes": "a faded-crimson banquet tunic draped from one shoulder so half the chest and one arm are bare, falling to mid-thigh with a frayed old-gold hem, belted with a wide wine-stained dark red sash, and scuffed strapped sandals",
+  "palette": [
+   [
+    "faded crimson",
+    "#9d3f45"
+   ],
+   [
+    "old gold",
+    "#b1934f"
+   ],
+   [
+    "wine stain",
+    "#5a2f38"
+   ]
+  ],
+  "kit": "a round copper pan with a long handle",
+  "variant": "copper pan",
+  "work": "Cooking: cooks and presents the dinners in the mess hall",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Dramatic",
+  "before": "A celebrated banquet cook in a senator's villa",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles on both wrists joined by one long slack chain, and a hinged iron collar round the neck, its front smooth and plain all the way round.",
+  "jobPiece": "a long-handled copper pan",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-3",
+  "name": "European tavern-cook thrall",
+  "archetypeFamily": "lazy slacker",
+  "twist": "An easygoing European tavern cook who stirs the stew slowly and lets no shouting disturb him.",
+  "personality": "easygoing, unhurried, good-natured, unshakeable",
+  "expression": "a sleepy, contented half-smile",
+  "face": "a European face, a big friendly man in his mid-thirties; fair skin, a broad soft nose, wide cheeks and heavy relaxed eyelids; sandy-brown bedhead sticking out on one side, a soft bushy sandy beard; sleepy grey eyes",
+  "body": "bear",
+  "bodyText": "a huge, heavy build with thick arms, a wide chest and a big solid belly, fair skin warmed pink over the chest",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a bib top cut from an old onion-skin tan flour sack, tied with faded-green cloth strips at the neck and across the back, covering only the front of the chest and belly and leaving the thick arms, sides and broad back bare, its lower edge tucked into snug pot-brown wool trousers, a plain cord belt with nothing hanging from it, bare feet",
+  "palette": [
+   [
+    "onion skin",
+    "#bd9160"
+   ],
+   [
+    "pot brown",
+    "#5c4534"
+   ],
+   [
+    "faded green",
+    "#7a8464"
+   ]
+  ],
+  "kit": "a long wooden stirring spoon",
+  "variant": "long wooden spoon",
+  "work": "Cooking: tends the big stew pots in the kitchen",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Unruffled",
+  "before": "A stew cook in a noisy crossroads tavern",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A single thin rawhide cord tied loosely round the neck.",
+  "jobPiece": "a long wooden spoon",
+  "keepsake": "",
+  "lowerGarment": "snug pot-brown wool trousers"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-4",
+  "name": "Roman fleet-butcher thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "An unsentimental Roman butcher-cook from a pirate fleet who works quickly and exactly with his cleaver.",
+  "personality": "unsentimental, efficient, exact, cold",
+  "expression": "a cool, level stare with a closed mouth",
+  "face": "a Roman face, a hard, handsome man in his late thirties; fair skin, a strong hooked nose, hollow cheeks and a square jaw; chestnut hair pulled back tightly into a small knot, a short trimmed beard with clean edges; straight heavy brows over cold blue eyes",
+  "body": "bara",
+  "bodyText": "a massive, sculpted build with a deep chest, hard square abs, huge shoulders and thick corded forearms, fair skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless iron-grey sackcloth tunic ending at the hips, strapped flat to the chest and waist with wide faded army-red cloth bands, both huge arms bare, close ash-grey trousers with darned knees, and shins bound in rough ash cloth",
+  "palette": [
+   [
+    "iron grey",
+    "#6d6f70"
+   ],
+   [
+    "army red",
+    "#8c3f35"
+   ],
+   [
+    "ash",
+    "#b4aca0"
+   ]
+  ],
+  "kit": "a broad, heavy kitchen cleaver with a plain wooden grip",
+  "variant": "broad kitchen cleaver",
+  "work": "Cooking: butchers and portions the meat in the kitchen",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Cold",
+  "before": "A butcher and cook aboard a pirate fleet",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A thick, rough dark iron bracelet locked round each wrist, the two not joined, with no chain.",
+  "jobPiece": "a broad kitchen cleaver",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-5",
+  "name": "European inn-cook thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sour European inn cook who insults his masters and quietly fills the hungriest bowls first.",
+  "personality": "sour, sharp-tongued, weary, secretly generous",
+  "expression": "a tired scowl with one corner of the mouth pulled down",
+  "face": "a European face, a rugged man in his mid-forties; fair skin with a reddened, slightly crooked nose, deep smile lines gone sour and a heavy stubbled chin; receding chestnut hair tied low at the nape, a thick drooping chestnut moustache; sharp green eyes under bushy brows",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, powerful sloping shoulders and meaty forearms, fair skin reddened by steam at the hands and neck",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose dull-olive smock to the knees with grease marks down the front and sleeves rolled above thick forearms, a long linen apron with grease-brown patches tied round the big belly, frayed grease-brown trousers cut off at mid-calf, and flat worn shoes",
+  "palette": [
+   [
+    "dull olive",
+    "#74724c"
+   ],
+   [
+    "grease brown",
+    "#54402f"
+   ],
+   [
+    "linen",
+    "#cabd9f"
+   ]
+  ],
+  "kit": "a chipped, lidded earthenware soup tureen",
+  "variant": "soup tureen",
+  "work": "Cooking: makes and serves the soup in the mess hall",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Resigned",
+  "before": "The cook and owner of a roadside inn",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "Rough iron cuffs on both ankles joined by a short dark chain, and a thin hammered iron collar round the neck, its front smooth and plain all the way round.",
+  "jobPiece": "a chipped soup tureen",
+  "keepsake": ""
+ }
+]

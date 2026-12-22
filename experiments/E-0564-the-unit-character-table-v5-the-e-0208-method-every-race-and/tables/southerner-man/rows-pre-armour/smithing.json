@@ -1,0 +1,203 @@
+[
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-1",
+  "name": "Indian rival spear-smith",
+  "archetypeFamily": "rival",
+  "twist": "A competitive Indian spear-smith who must forge faster and finer than the smith across the street.",
+  "personality": "competitive, proud, quick, restless, secretly generous",
+  "expression": "a sharp, challenging grin",
+  "face": "an Indian face, warm brown skin, short spiky black hair standing up from a burnt-rose headband, blazing black eyes under thick straight brows, a high-bridged nose, a strong clean jaw, a small gold hoop in one pierced ear",
+  "body": "hunk",
+  "bodyText": "a toned, broad-shouldered hunk build, warm brown chest and arms, sharp abs",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with trousers",
+  "clothes": "bare chest, a knotted spark-yellow silk belt hung with small brass bells, short baggy cobalt silk trousers gathered at the knee, a burnt-rose headband, bare feet",
+  "palette": [
+   [
+    "spark yellow",
+    "#ffd23a"
+   ],
+   [
+    "cobalt",
+    "#1f49c9"
+   ],
+   [
+    "burnt rose",
+    "#b55364"
+   ]
+  ],
+  "kit": "a light forging hammer and a glowing leaf-shaped spearhead held in tongs",
+  "variant": "spear-smith's hammer",
+  "work": "Smithing: forging spearheads at the armoury forge",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-2",
+  "name": "Island anchor-smith",
+  "archetypeFamily": "berserker",
+  "twist": "A calm Island anchor-smith who hammers like a storm and fights like one when angered.",
+  "personality": "calm, steady, protective, slow to anger, ferocious when roused",
+  "expression": "a still, heavy-lidded calm with fire behind it",
+  "face": "a Polynesian islander face, deep brown skin, black hair shaved on one side and swept long over the other, burning dark brown eyes, a broad soft nose, high wide cheekbones, full lips",
+  "body": "bara",
+  "bodyText": "a massive bara build with sculpted abs, broad deep brown chest and heavy arms, a large healed burn scar over the left shoulder and chest",
+  "mark": "body scar: large burn over the left shoulder and chest",
+  "heightCm": 188,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with shorts",
+  "clothes": "bare scarred torso, tight heavy shark-grey sharkskin shorts on a plain belt with nothing hanging from it, forearms wrapped in abyss-dark rope, bare feet",
+  "palette": [
+   [
+    "shark grey",
+    "#6f7f8c"
+   ],
+   [
+    "molten orange",
+    "#ff7a1f"
+   ],
+   [
+    "abyss",
+    "#0d2233"
+   ]
+  ],
+  "kit": "a huge anchor-forging sledgehammer and a glowing half-forged iron anchor fluke",
+  "variant": "anchor sledge",
+  "work": "Smithing: forging ship anchors and heavy fittings at the forge",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern",
+  "lowerGarment": "tight heavy shark-grey sharkskin shorts"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-3",
+  "name": "Tribal gong-smith showman",
+  "archetypeFamily": "showman",
+  "twist": "A grand Tribal smith who forges gongs before a crowd and dances between hammer blows.",
+  "personality": "flamboyant, joyful, confident, rhythmic, warm",
+  "expression": "a wide, flashing showman's smile",
+  "face": "a Tribal face, tanned brown skin, black hair in a tall ponytail tied with short red and blue feathers, flashing hazel eyes, a broad nose, strong cheekbones, gold rings in both pierced ears",
+  "body": "bara",
+  "bodyText": "a powerful bara build with sculpted abs, tanned brown chest and thick arms",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "an open macaw-red feathered shoulder cape with blue-tipped feathers over a bare chest, loose macaw-blue trousers banded with gold rings at the calves, a gold-plated belt",
+  "palette": [
+   [
+    "macaw red",
+    "#e3263a"
+   ],
+   [
+    "macaw blue",
+    "#1a7fd4"
+   ],
+   [
+    "gong gold",
+    "#e8b93f"
+   ]
+  ],
+  "kit": "a round-headed gong hammer and a gleaming bronze gong disc",
+  "variant": "gong hammer",
+  "work": "Smithing: casting and hammering bronze gongs at the forge",
+  "heritage": "tribal",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-4",
+  "name": "Desert pattern-steel swordsmith",
+  "archetypeFamily": "cool guy",
+  "twist": "A composed Desert swordsmith who folds wavy-patterned steel and lets the blade do the talking.",
+  "personality": "composed, quiet, precise, self-assured",
+  "expression": "a cool, faint half-smile",
+  "face": "a Desert face, tanned skin, loose collar-length black hair, a light trimmed beard, cool green eyes under heavy brows, a high-bridged nose, deep-set eyes",
+  "body": "hunk",
+  "bodyText": "a sleek, broad hunk build, tanned shoulders and arms, firm chest",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide top",
+  "clothes": "a sleeveless smoke-black hide top fitted close and embossed with a steel-grey scale pattern, sunset-rose side lacing, close charcoal trousers, steel-grey forge bracers on the forearms",
+  "palette": [
+   [
+    "watered steel",
+    "#98a3ad"
+   ],
+   [
+    "smoke black",
+    "#28292e"
+   ],
+   [
+    "sunset rose",
+    "#e08a7a"
+   ]
+  ],
+  "kit": "a long wavy-patterned watered-steel sword blade and forge tongs",
+  "variant": "pattern-welded blade",
+  "work": "Smithing: folding and forging pattern-steel swords at the armoury",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-5",
+  "name": "Mediterranean coppersmith",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A homesick Mediterranean coppersmith who wanted only to make pans and now arms a company.",
+  "personality": "gentle, patient, homesick, dependable, a little worried",
+  "expression": "a patient, wistful smile",
+  "face": "a Mediterranean face, light olive skin, thinning short dark brown curls, a round trimmed beard, patient brown eyes, a strong Roman nose, soft round cheeks",
+  "body": "musclegut",
+  "bodyText": "a musclegut build, heavy olive arms, a big round belly under a strong chest",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "straining shirt",
+  "clothes": "a tight pale enamel-blue linen shirt straining over the belly and arms, sleeves rolled to the elbow, thick bottle-pine work trousers, a copper-buckled leather belt",
+  "palette": [
+   [
+    "polished copper",
+    "#d17a45"
+   ],
+   [
+    "enamel blue",
+    "#a8cfe8"
+   ],
+   [
+    "bottle pine",
+    "#24483a"
+   ]
+  ],
+  "kit": "a planishing hammer and a stack of polished copper frying pans",
+  "variant": "planishing hammer",
+  "work": "Smithing: hammering copper cookware and fittings at the forge",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
+ }
+]

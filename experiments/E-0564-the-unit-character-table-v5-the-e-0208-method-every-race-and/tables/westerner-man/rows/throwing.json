@@ -15,7 +15,7 @@
   "mark": "",
   "heightCm": 181,
   "bulge": "none",
-  "clothingFamily": "armored",
+  "clothingFamily": "armored, heavy",
   "clothingSubtype": "light scale vest",
   "clothes": "a fitted sleeveless vest of small silver scales over a plain skirmish-green short-sleeved tunic ending above the knee, a wolf-brown wool cloak pinned at one shoulder, a plain brown leather belt, laced leather sandals, bare forearms and strong bare legs",
   "palette": [
@@ -55,10 +55,14 @@
   "mark": "face scar: three healed wolf-claw marks across the cheek and nose",
   "heightCm": 187,
   "bulge": "large",
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "bare-chested with breeches",
-  "clothes": "a short undyed white fleece cape over the shoulders only, a bare chest and bare abs, heather-mauve wool wraps around both forearms, tight slate-grey hide breeches, a carved bone belt with nothing hanging from it, fleece-topped hide boots",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "woven leather-strap armour, waist-length with a pale shoulder yoke, wolfkin dress",
+  "clothes": "a waist-length armour of broad, thick slate-grey leather straps woven tightly over and under each other like a wattle sheep fence, stiff and solid with no gaps, pulled hard over his huge chest and abs and buckled shut down the left side with three iron buckles, a smooth fleece-white leather yoke riveted across the collarbones and both shoulders, a heather-mauve wool undershirt with its sleeves rolled above the elbows, bare forearms, a carved bone belt with nothing hanging from it, tight slate-grey hide breeches, slate hide boots cross-laced with fleece-white wool cord",
   "palette": [
+   [
+    "slate hide",
+    "#46505a"
+   ],
    [
     "fleece white",
     "#efe9dc"
@@ -66,10 +70,6 @@
    [
     "heather mauve",
     "#8e6a8a"
-   ],
-   [
-    "slate hide",
-    "#46505a"
    ]
   ],
   "kit": "a brace of small wooden-handled throwing hatchets with plain iron heads",
@@ -96,7 +96,7 @@
   "mark": "",
   "heightCm": 190,
   "bulge": "large",
-  "clothingFamily": "armored",
+  "clothingFamily": "skimpy",
   "clothingSubtype": "barbarian fur and chain",
   "clothes": "massive dark fur pauldrons set with black iron spikes, two heavy black chains crossed over a bare chest and bare round belly, war-purple padded cloth sleeves under black iron bracers, tight tan hide breeches, a wide black iron-plated belt with nothing hanging from it, heavy fur-trimmed boots",
   "palette": [

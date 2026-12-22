@@ -1,0 +1,204 @@
+[
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-1",
+  "name": "Island reef spear-diver",
+  "archetypeFamily": "rival",
+  "twist": "A fiercely competitive Island spear diver who must always surface with the biggest fish of the day.",
+  "personality": "competitive, proud, bold, restless, generous in victory",
+  "expression": "a challenging lopsided grin, one brow raised",
+  "face": "a Polynesian islander face, tanned golden-brown skin, high wide cheekbones, a broad straight nose and a strong square jaw; long windblown salt-bleached brown locks falling past the shoulders; bright challenging sea-blue eyes",
+  "body": "hunk",
+  "bodyText": "a tall swimmer's hunk build, long powerful shoulders and back, tight abs, sun-tanned golden-brown skin across chest and arms",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "hip-knotted wrap",
+  "clothes": "a short faded coral-print cloth wrap knotted at one hip and cut high on the thigh, a shark-tooth cord at the throat, a thin tan rope anklet, bare chest and bare feet",
+  "palette": [
+   [
+    "faded coral",
+    "#f0907a"
+   ],
+   [
+    "tide blue",
+    "#5fb4d6"
+   ],
+   [
+    "sun tan",
+    "#cfa06b"
+   ]
+  ],
+  "kit": "a long single-barbed reef spear and a knotted tide-blue mesh catch bag",
+  "variant": "barbed reef spear",
+  "work": "Survival: spear-fishing the reef for the camp's fish",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-2",
+  "name": "Tribal savanna tracker",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, quiet Tribal tracker who reads the softest footprint and steps around nesting birds.",
+  "personality": "quiet, patient, gentle, observant, steady",
+  "expression": "a soft, calm half-smile, attentive eyes",
+  "face": "a Tribal face, deep brown skin, a broad soft nose, full lips and a heavy kind brow; short natural black curls and a light short beard; soft dark brown eyes",
+  "body": "bara",
+  "bodyText": "a towering bara build, massive chest and shoulders, sculpted abs, thick arms and legs, deep brown skin over every muscle",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with laced hide leggings",
+  "clothes": "bare chest, long close-fitting dark earth-brown hide leggings laced up the outer seams with acacia-green cord, a broad savanna-gold spotted-hide waistband with nothing hanging from it, a carved wooden ring on each upper arm, bare feet",
+  "palette": [
+   [
+    "savanna gold",
+    "#d8a93b"
+   ],
+   [
+    "acacia green",
+    "#56703c"
+   ],
+   [
+    "dark earth",
+    "#40281c"
+   ]
+  ],
+  "kit": "a heavy knobbed wooden throwing club and a corked water gourd on a cord",
+  "variant": "knobkerrie throwing club",
+  "work": "Survival: tracking and hunting game for the camp's larder",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "lowerGarment": "long close-fitting dark earth-brown hide leggings laced up the outer seams"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-3",
+  "name": "Mediterranean wild-caper forager",
+  "archetypeFamily": "foodie",
+  "twist": "A jolly Mediterranean forager who gathers capers, snails and wild thyme and cooks them at once.",
+  "personality": "jolly, warm, greedy for flavour, sociable, curious",
+  "expression": "a delighted wide smile, rosy cheeks",
+  "face": "a Mediterranean face, warm olive skin, full rosy clean-shaven cheeks, a rounded nose and dimples; round curly brown hair; bright delighted brown eyes",
+  "body": "chubby",
+  "bodyText": "a chubby build, a big soft belly, soft round arms and full cheeks, little visible muscle, warm olive skin at the open collar and forearms",
+  "mark": "",
+  "heightCm": 170,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "straining waistcoat",
+  "clothes": "a buttoned wild-thyme-green waistcoat pulled snug over the soft belly, a cream puffed-sleeve shirt with the cuffs rolled to the elbow, fitted caper-purple knee breeches, cream stockings and buckled shoes",
+  "palette": [
+   [
+    "wild thyme",
+    "#7d8f69"
+   ],
+   [
+    "snail cream",
+    "#ead9b6"
+   ],
+   [
+    "caper purple",
+    "#6b4a86"
+   ]
+  ],
+  "kit": "a wide wicker foraging basket of herbs and snails and a small bone-handled foraging knife",
+  "variant": "foraging knife",
+  "work": "Survival: gathering wild herbs, capers and snails for the kitchen",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-4",
+  "name": "Desert dune guide",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold Desert guide who leads anyone across the dunes and leaves once the coin stops.",
+  "personality": "cold, mercenary, capable, terse, unflinching",
+  "expression": "flat, unreadable, eyes half-lidded",
+  "face": "a Desert face, sun-tanned skin, a narrow hawkish nose, hollow cheeks and a sharp jaw under a dark shadow beard; short ragged black hair; empty pale brown eyes",
+  "body": "lean",
+  "bodyText": "a lean, wiry build, long ropy arms and a hard narrow torso, sun-tanned skin on the bare forearms and throat",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "mail under wraps",
+  "clothes": "a close cold-grey light mail vest showing under a sun-bleached russet desert wrap crossed over one shoulder, lichen-yellow sash, fitted dark wrapped trousers, bound sandals, bare forearms",
+  "palette": [
+   [
+    "russet",
+    "#8a4a34"
+   ],
+   [
+    "cold mail",
+    "#8b96a3"
+   ],
+   [
+    "lichen",
+    "#c3cc6a"
+   ]
+  ],
+  "kit": "a curved skinning knife and a bundle of slim marker poles for the dunes",
+  "variant": "curved skinning knife",
+  "work": "Survival: skinning and curing hides from the hunt",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-5",
+  "name": "Indian jungle huntsman",
+  "archetypeFamily": "daddy",
+  "twist": "A warm Indian jungle huntsman who teaches novices which vines hold water and which berries kill.",
+  "personality": "warm, protective, wise, patient, humorous",
+  "expression": "a fond, knowing smile, crinkled eyes",
+  "face": "an Indian face, brown skin, a strong high-bridged nose, deep-set eyes with laugh lines and thick brows; thick wavy black hair and a full greying beard; warm fatherly brown eyes",
+  "body": "bear",
+  "bodyText": "a heavy bear build, broad thick chest and a solid round belly, huge arms, brown skin on chest, belly and arms",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open vest",
+  "clothes": "a short open teak-brown leather vest over the bare broad chest and belly, snug monsoon-green trousers, a plain marigold cloth belt with nothing hanging from it, tan leg wraps at the calves",
+  "palette": [
+   [
+    "teak",
+    "#8a5a32"
+   ],
+   [
+    "monsoon green",
+    "#1f6650"
+   ],
+   [
+    "marigold dust",
+    "#efc45a"
+   ]
+  ],
+  "kit": "a broad jungle machete and coiled snare cords",
+  "variant": "jungle machete",
+  "work": "Survival: setting snares and hunting in the jungle for the camp",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern",
+  "lowerGarment": "snug monsoon-green trousers"
+ }
+]

@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-1",
+  "name": "Dragonkin black-bow huntress",
+  "archetypeFamily": "femme fatale",
+  "twist": "A sultry dragonkin archer, once a royal huntress, who is poised, patient and dangerous with her black bow.",
+  "personality": "poised, patient, seductive, dangerous",
+  "expression": "a slow half-smile under lowered lids, her gaze steady",
+  "face": "golden brown skin, long raven hair swept over one shoulder, smooth black lyre-shaped horns, hypnotic green eyes with slit pupils, high cheekbones, full lips, a fine arched nose, a few dark green scales at the temples",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a defined waist, wide hips and soft strong thighs, golden brown skin, dark green scales over the shoulders, a long thick dark green tail",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-front hunting jacket over a low bodice",
+  "clothes": "long midnight-green wool hunting jacket with black-gold embroidered lapels, worn open to the waist over a low-cut moon-cream laced bodice, a black-gold belt, long fitted midnight-green trousers and dark knee boots; her collarbones and cleavage show",
+  "palette": [
+   [
+    "midnight green",
+    "#0e3b33"
+   ],
+   [
+    "black gold",
+    "#8c6b2a"
+   ],
+   [
+    "moon cream",
+    "#efe7cf"
+   ]
+  ],
+  "kit": "a black horn recurve bow with gold-bound tips and a slim hip quiver of cream-fletched arrows",
+  "variant": "black horn recurve",
+  "work": "Roguery: the Salon's courtier, charming noble guests over wine and quiet conversation"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-2",
+  "name": "Dragonkin trick-shot archer",
+  "archetypeFamily": "trickster",
+  "twist": "A cheeky dragonkin who bounces arrows off walls and loves the moment nobody knows where she stands.",
+  "personality": "cheeky, quick-witted, playful, daring",
+  "expression": "a wide sly grin with one small fang showing, one eyebrow raised",
+  "face": "light tan skin, short fluffy orange hair with a swept fringe, small curly goat-like brown horns, playful green eyes, a broad adult jaw with dimpled cheeks, a slightly upturned nose, a few lime scales along the cheekbones",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and springy toned legs, light tan skin, small lime scales on the forearms, a thick lime tail",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "laced vest top with short breeches",
+  "clothes": "sleeveless lime hide vest top laced closed down the front and cut off above the midriff, short bark-brown breeches with leaf-cut hems, a narrow tangerine sash, one long tangerine glove and one short bark-brown glove, soft brown ankle boots; bare shoulders, midriff and thighs",
+  "palette": [
+   [
+    "lime",
+    "#b5d334"
+   ],
+   [
+    "bark brown",
+    "#5e4330"
+   ],
+   [
+    "tangerine",
+    "#f78f2f"
+   ]
+  ],
+  "kit": "a small light wooden bow and a belt quiver of oddly curved trick arrows with tangerine fletching",
+  "variant": "small trick bow",
+  "work": "Artistry: performs juggling and sleight-of-hand tricks for the evening crowd"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-3",
+  "name": "Dragonkin steel-bow outlaw",
+  "archetypeFamily": "delinquent",
+  "twist": "A reckless dragonkin outlaw who shoots a stolen steel bow and shares her bounty with the gang.",
+  "personality": "reckless, defiant, generous, loyal to her own",
+  "expression": "a crooked, challenging smirk with her chin up",
+  "face": "fair tan skin, long white-blonde hair thrown to one side with the other side shaved close, short spiked black horns with iron cuffs, defiant red eyes, thick straight brows, a strong jaw, purple scales at the temples, small iron earrings",
+  "body": "curvy",
+  "bodyText": "a full bust, a firm waist, round hips and strong thighs, toned arms, fair tan skin, purple scales across the shoulders, a heavy purple tail with blunt spines",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide romper with stockings",
+  "clothes": "one-piece sleeveless outlaw-black hide romper, tightly laced up the front and both sides and ending high on the thigh, ripped bruise-purple stockings, a raw-steel chain bandolier, black wrist wraps and heavy black steel-buckled boots; bare arms and a strip of thigh show",
+  "palette": [
+   [
+    "outlaw black",
+    "#19171b"
+   ],
+   [
+    "bruise purple",
+    "#6a3a7c"
+   ],
+   [
+    "raw steel",
+    "#b1b6ba"
+   ]
+  ],
+  "kit": "a stolen bare-steel bow with a purple cloth-wrapped grip and a battered black quiver of steel-headed arrows",
+  "variant": "stolen steel bow",
+  "work": "Mining: breaks coal from the seam with a pick and loads the carts"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-4",
+  "name": "Dragonkin longbow instructor",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A stern dragonkin archery instructor who counts every arrow and lets nobody lower their elbow.",
+  "personality": "stern, exacting, disciplined, fair",
+  "expression": "a cool, measuring stare with firmly closed lips",
+  "face": "light brown skin, dark brown hair in a sharp smooth French roll, long straight swept-back burgundy horns, exacting grey eyes, a long narrow face, a straight high-bridged nose, thin arched brows, a neat row of burgundy scales at each temple",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist, light muscle and firm archer's shoulders, light brown skin, burgundy scales along the forearms, a long sleek burgundy tail",
+  "mark": "",
+  "heightCm": 182,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted infantry instructor's coat",
+  "clothes": "dove-grey wool instructor's coat tailored close to the waist, with burgundy facings, a tall burgundy collar and two rows of polished brass buttons, a burgundy leather bracer over one sleeve, close dove-grey breeches and tall polished burgundy boots; fully covered, with a crisp narrow outline",
+  "palette": [
+   [
+    "dove grey",
+    "#b1aeb0"
+   ],
+   [
+    "burgundy",
+    "#6f1730"
+   ],
+   [
+    "polished brass",
+    "#c8a24a"
+   ]
+  ],
+  "kit": "a tall plain war longbow with brass-capped tips and a straight burgundy hip quiver of evenly matched grey-fletched arrows",
+  "variant": "tall war longbow",
+  "work": "Leadership: drill trainer, teaching recruits formation, timing and orders"
+ }
+]

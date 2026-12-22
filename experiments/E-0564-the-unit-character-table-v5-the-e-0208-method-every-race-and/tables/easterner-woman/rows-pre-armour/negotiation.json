@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-1",
+  "name": "Chinese jewel broker",
+  "archetypeFamily": "femme fatale",
+  "twist": "A captivating Chinese broker who smiles across the table until the price falls into her hand.",
+  "personality": "seductive, patient, confident, calculating",
+  "expression": "a slow, knowing half-smile under lowered lashes",
+  "face": "a Chinese face with fair, smooth skin, an elegant oval shape, high cheekbones and a fine straight nose; long upswept dark red-brown eyes with crimson shadow at the corners, full crimson lips; glossy black hair in sculpted waves falling over one eye and down past one shoulder; gold drop earrings with small sapphires",
+  "body": "voluptuous",
+  "bodyText": "a tall adult figure with a very full bust, a narrow waist, wide hips and soft strong thighs; fair, smooth skin",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "long close-cut qipao",
+  "clothes": "an ankle-length deep sapphire silk qipao cut close from its high collar to the hem, crimson piping and knot buttons running diagonally from the throat, champagne peach peony embroidery climbing one side, short cap sleeves, one side slit to mid-thigh showing a bare leg, crimson heeled silk shoes",
+  "palette": [
+   [
+    "deep sapphire",
+    "#123a8f"
+   ],
+   [
+    "crimson",
+    "#a80f2d"
+   ],
+   [
+    "champagne peach",
+    "#ffcfa0"
+   ]
+  ],
+  "kit": "a long slender lacquered pipe with a gold bowl, a slim crimson ledger with a plain cover, a small velvet tray of cut gems",
+  "variant": "pipe and gem tray",
+  "work": "Negotiation: brokers jewels and rare goods for the company at the trading house",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-2",
+  "name": "Chinese frontier fur trader",
+  "archetypeFamily": "genki",
+  "twist": "A chatty Chinese fur trader who befriends every customer before the bargaining even begins.",
+  "personality": "talkative, warm, energetic, generous, shrewd",
+  "expression": "a wide, open grin with bright eyes",
+  "face": "a Chinese face with light tan, sun-warmed skin, broad cheekbones, a small rounded nose and a dusting of freckles; large lively brown eyes, thick straight brows and a wide smiling mouth; reddish-brown hair in two thick braids to the chest, threaded with bone and green beads, with short wisps over the forehead",
+  "body": "curvy",
+  "bodyText": "an adult hourglass figure with a full bust, a clear waist, round hips and firm arms from carrying bales; light tan skin with a bare, softly toned midriff",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "midriff top over a full-length skirt",
+  "clothes": "a short sleeveless tawny hide vest with a thick cream fur collar, laced shut in front with pine green cord and ending above the bare midriff, strands of bone and green beads at the neck, a long tawny hide skirt with a pine green woven border and a fringed hem, a broad beaded belt, cream fur wrist cuffs, soft hide boots",
+  "palette": [
+   [
+    "tawny",
+    "#c98d4b"
+   ],
+   [
+    "pine green",
+    "#2f5d46"
+   ],
+   [
+    "bright cream",
+    "#fff3d3"
+   ]
+  ],
+  "kit": "a wooden hand balance with bronze pans and a rolled bundle of fur and leather samples tied with green cord",
+  "variant": "balance and furs",
+  "work": "Negotiation: buys and sells furs and leather for the company at the trading post",
+  "heritage": "chinese",
+  "skin": "tanned",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-3",
+  "name": "Korean spice-market trickster",
+  "archetypeFamily": "trickster",
+  "twist": "A sly Korean market seller who wins small wagers and somehow leaves her buyers smiling.",
+  "personality": "sly, playful, quick-witted, charming",
+  "expression": "a crooked smirk with one brow raised",
+  "face": "a Korean face with fair skin, a slim heart shape, a pointed chin and a small upturned nose; narrow single-lidded hazel eyes with a sly tilt, thin arched brows and a crooked smiling mouth; ginger-dyed hair in a choppy shoulder-length cut with feathered ends and a side-swept fringe; a small brass hoop in each ear",
+  "body": "slender",
+  "bodyText": "a slim, nimble adult figure with a narrow waist, long legs for her height, light muscle and quick, fine hands; fair skin",
+  "mark": "",
+  "heightCm": 158,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted kaftan coat",
+  "clothes": "a fitted raspberry wool kaftan coat buttoned close from its short stand collar to the waist and flaring to the knee, chartreuse floral embroidery down the front edge and around the cuffs, a narrow smoky blue sash, close smoky blue trousers, slim raspberry leather boots with slightly turned-up toes",
+  "palette": [
+   [
+    "raspberry",
+    "#c2356b"
+   ],
+   [
+    "chartreuse",
+    "#c5d13a"
+   ],
+   [
+    "smoky blue",
+    "#5d7f9e"
+   ]
+  ],
+  "kit": "three small brass wager cups with a red wooden ball, a fat embroidered coin purse, a string of little spice pouches",
+  "variant": "wager cups",
+  "work": "Negotiation: sells spices and curiosities for the company at the market stall",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-4",
+  "name": "Japanese contract officer",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A strict Japanese contract officer who checks every seal and tolerates no vague promises.",
+  "personality": "strict, precise, honest, unbending",
+  "expression": "a level, critical stare with firmly closed lips",
+  "face": "a Japanese face with fair, cool-toned skin, a long refined shape, a high-bridged narrow nose and a clean jawline; narrow black eyes under straight, slightly drawn brows, thin lips tinted burgundy; black hair pulled back smoothly from the forehead into a tight knot held by a plain silver stick",
+  "body": "slender",
+  "bodyText": "a tall, willowy adult figure with long legs, a narrow waist, light muscle and very straight shoulders; fair skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted clerk's uniform",
+  "clothes": "a close-cut pewter grey clerk's haori tailored in at the waist and fastened with a flat burgundy cord, a crisp white under-kimono with a stiff high collar, narrow sleeves with white cuffs, a straight narrow burgundy hakama-skirt with sharp pleats to the ankle, white split-toed socks and black lacquered sandals",
+  "palette": [
+   [
+    "pewter",
+    "#7d858d"
+   ],
+   [
+    "burgundy",
+    "#6b1c35"
+   ],
+   [
+    "crisp white",
+    "#f9f9f7"
+   ]
+  ],
+  "kit": "a dark wooden abacus, a bundle of blank scrolls tied with burgundy cord, a small seal case",
+  "variant": "abacus and scrolls",
+  "work": "Negotiation: draws up and checks grain contracts for the company at the trading house",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-5",
+  "name": "Japanese sake merchant",
+  "archetypeFamily": "onee-san",
+  "twist": "A relaxed, charming Japanese sake merchant who closes her best deals over a shared cup.",
+  "personality": "relaxed, charming, teasing, worldly, kind",
+  "expression": "a warm, lazy smile with a light flush on her cheeks",
+  "face": "a Japanese face with fair, warm-toned skin, a soft oval shape, a small straight nose and gently rounded cheeks; warm brown, slightly drooping eyes with long lashes, a small beauty spot below the left eye and soft peach lips; mahogany hair in a loose updo with a bottle green glass hairpin, long strands trailing at her temples and nape",
+  "body": "curvy",
+  "bodyText": "a soft adult hourglass figure with a full bust, a clear waist and round hips; fair, warm-toned skin over smooth bare shoulders and a long neck",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-sided tunic-vest with a cleavage window",
+  "clothes": "a hip-length plum brocade merchant's tunic-vest woven with large pale peach chrysanthemums, sleeveless with narrow shoulders and deep armholes open to the waist, a short stand collar above a rounded cleavage window, its front and back joined at the sides by bottle green silk loops; very wide pleated pale peach silk trousers falling to the floor, a thin bottle green cord belt with a small coin purse, wooden sandals",
+  "palette": [
+   [
+    "plum",
+    "#7a2f5d"
+   ],
+   [
+    "pale peach",
+    "#fbd5b8"
+   ],
+   [
+    "bottle green",
+    "#1f5a3d"
+   ]
+  ],
+  "kit": "a large polished sake gourd on a green cord, a stack of small square wooden cask cups, a shallow plum lacquer cup",
+  "variant": "gourd and cups",
+  "work": "Negotiation: trades sake and wine by the cask for the company at the trading house",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ }
+]

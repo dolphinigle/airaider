@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-1",
+  "name": "European brocade-mending baroness thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A stately European baroness who mends gold brocade beautifully and waits to be addressed correctly.",
+  "personality": "proud, dignified, exacting, patient",
+  "expression": "chin high, a cool level look, lips closed in faint disapproval",
+  "face": "a European face, mature and handsome, with smooth porcelain skin, proud arched brows, a long straight nose, high cheekbones and full rose lips; ice-blue eyes under heavy lashes; golden-brown hair in a tall soft pompadour with loose side curls",
+  "body": "voluptuous",
+  "bodyText": "tall and full-figured, a very full bust, a defined waist, wide hips and soft strong thighs, porcelain skin over round shoulders and a long neck",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder ball gown with a parted skirt",
+  "clothes": "a faded champagne brocade ball gown with a broad neckline baring the shoulders and cleavage, a boned bodice edged in tarnished gold braid, long sleeves split open from shoulder to wrist, and a full torn skirt parted at the front to mid-thigh over a faded burgundy underskirt, its hem frayed and patched",
+  "palette": [
+   [
+    "champagne",
+    "#d2ba8b"
+   ],
+   [
+    "faded burgundy",
+    "#7c454c"
+   ],
+   [
+    "tarnished gold",
+    "#a88a48"
+   ]
+  ],
+  "kit": "a folded length of gold brocade and a long needle with gold thread",
+  "variant": "gold brocade mending",
+  "work": "Tailoring: mends brocade, curtains and fine gowns in the sewing room",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Captured noble",
+  "before": "A baroness known for her fine gold embroidery",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A dark iron manacle on each wrist, the two joined by a fine iron chain, and a thin hammered iron ring collar at the base of her neck.",
+  "jobPiece": "a folded length of gold brocade with a threaded needle",
+  "keepsake": "a pearl hairpin set in her pompadour"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-2",
+  "name": "European buttonhole-sewer thrall",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A nervous European buttonhole sewer who startles at footsteps and still keeps every stitch small.",
+  "personality": "nervous, careful, gentle, clumsy, hard-working",
+  "expression": "wide-eyed and worried, brows raised, a small uncertain smile",
+  "face": "a European face, a young adult woman's, with very fair skin, pink cheeks, a slim oval shape, a soft straight nose and a slightly parted mouth; large wide-set grey eyes under fine worried brows; flyaway light brown hair in a crooked side braid with loose strands all round",
+  "body": "slender",
+  "bodyText": "tall and willowy for her frame, long legs, a narrow waist, light muscle, very fair skin, a graceful neck and fine collarbones",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "",
+  "clothingSubtype": "oversized patch dress",
+  "clothes": "an oversized shin-length dress pieced from washed-blue and oatmeal linen patches, its wide round collar slipping off one shoulder, long loose sleeves closed at the wrists with mismatched buttons, dusty rose patches at the elbows and a frayed uneven hem",
+  "palette": [
+   [
+    "washed blue",
+    "#93a6ae"
+   ],
+   [
+    "oatmeal",
+    "#cbbd9d"
+   ],
+   [
+    "dusty rose",
+    "#b5868a"
+   ]
+  ],
+  "kit": "a plump dusty-rose pincushion full of pins, with a threaded needle",
+  "variant": "pincushion and needle",
+  "work": "Tailoring: sews buttonholes and buttons on shirts and coats in the sewing room",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Fearful",
+  "before": "A buttonhole sewer in a busy shirt workshop",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A thin hinged iron collar, dark and rough, sits loosely round her neck.",
+  "jobPiece": "a plump pincushion full of pins",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-3",
+  "name": "Roman wool-spinner thrall",
+  "archetypeFamily": "genki",
+  "twist": "A bubbly Roman wool spinner who sings to her wheel and lightens the whole sewing room.",
+  "personality": "cheerful, talkative, warm, tireless",
+  "expression": "a broad open smile, bright laughing eyes",
+  "face": "a Roman face, grown and lively, with warm fair skin, deep dimples, a strong straight nose, full dark brows and a wide mouth; sparkling hazel eyes; springy black curls to the shoulders held back by a twisted raspberry yarn band",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips and firm legs, warm fair skin across a bare midriff and arms",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "",
+  "clothingSubtype": "backless wool apron-front over short drawers",
+  "clothes": "a patched undyed-wool apron-front with a high square bib, tied behind the neck and at the waist with twisted faded-raspberry yarn and fully backless, its ragged front panel falling to the upper thigh over short walnut-brown wool drawers frayed at the hem, one big raspberry-stitched wool pocket on the hip, bare arms, back and legs, and soft felted foot wraps",
+  "palette": [
+   [
+    "undyed wool",
+    "#ddd0b4"
+   ],
+   [
+    "faded raspberry",
+    "#a95c70"
+   ],
+   [
+    "walnut",
+    "#765940"
+   ]
+  ],
+  "kit": "a wooden drop spindle wound with raspberry yarn and a tuft of raw wool",
+  "variant": "drop spindle",
+  "work": "Tailoring: spins and winds wool for the looms in the sewing room",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Cheerful survivor",
+  "before": "A wool spinner at a hillside sheep farm",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a wooden drop spindle with a tuft of raw wool",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-4",
+  "name": "European lacemaker thrall",
+  "archetypeFamily": "dandere",
+  "twist": "A quiet European lacemaker who barely speaks and blushes whenever someone admires her fine patterns.",
+  "personality": "quiet, shy, patient, gentle, quietly proud of her work",
+  "expression": "a shy sidelong glance with a soft pink blush and a small closed smile",
+  "face": "a European face, a grown woman's, with fair rosy skin, a soft squarish jaw, a gently rounded nose tip, a wide soft mouth and straight light-brown brows; cornflower-blue eyes under lowered lashes; soft honey-brown hair in long loose waves to the middle of her back, a deep side-swept fringe falling across one brow",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle; fair rosy skin on her slim neck, wrists and hands",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long narrow faded-lavender wool dress with a high round neck, close long sleeves darned at the elbows in thread blue and a straight skirt to the ankles, under a plain undyed-linen bib pinafore with crossed straps at the back, tied at the waist and falling to the shins, its hem frayed and patched, with soft cloth foot wraps; only face, neck and hands show",
+  "palette": [
+   [
+    "faded lavender",
+    "#a499b3"
+   ],
+   [
+    "undyed linen",
+    "#d6cbb3"
+   ],
+   [
+    "thread blue",
+    "#6d7f95"
+   ]
+  ],
+  "kit": "a round stuffed lace pillow pinned with a half-made strip of white bobbin lace and hung with turned wooden bobbins",
+  "variant": "bobbin-lace pillow",
+  "work": "Tailoring: makes bobbin-lace collars, cuffs and trim in the sewing room",
+  "heritage": "european",
+  "skin": "fair rosy",
+  "dress": "western",
+  "disposition": "Shy",
+  "before": "Bobbin-lace maker for a town lace guild",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A single rough hemp cord is tied in a plain knot round her right wrist, its short ends hanging loose.",
+  "jobPiece": "a lace pillow with wooden bobbins",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-5",
+  "name": "European uniform-cutter thrall",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A strict European uniform cutter who measures everything twice and works harder than her helpers.",
+  "personality": "strict, precise, diligent, fair",
+  "expression": "a stern, focused look, brows slightly drawn, mouth firm",
+  "face": "a European face, mature and striking, with fair skin, sharp cheekbones, a narrow straight nose, a firm chin and straight dark brows; stern deep-set blue eyes; chestnut hair in a tight braided bun with every strand in place",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with an upright back, a full bust, a clear waist, round hips and firm forearms, fair skin",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "",
+  "clothingSubtype": "pinned bodice and straight sack skirt",
+  "clothes": "a close sleeveless bodice of faded navy cloth scraps pinned neatly up the front over a chalk-white linen shirt with a flat collar and frayed sleeves folded back to the elbow, and a straight calf-length sackcloth skirt fitted at the waist, with navy patches and pale chalk strokes near the hem",
+  "palette": [
+   [
+    "faded navy",
+    "#4c5a70"
+   ],
+   [
+    "sackcloth",
+    "#b09b79"
+   ],
+   [
+    "chalk",
+    "#dcd7c8"
+   ]
+  ],
+  "kit": "a pair of long iron cloth shears and a flat piece of tailor's chalk",
+  "variant": "long cloth shears",
+  "work": "Tailoring: cuts cloth for coats and uniforms in the sewing room",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Earnest worker",
+  "before": "A head cutter at an army uniform workshop",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A rough rope belt tied round her waist with a small plain wooden tag hanging at one hip.",
+  "jobPiece": "a pair of long iron cloth shears",
+  "keepsake": ""
+ }
+]

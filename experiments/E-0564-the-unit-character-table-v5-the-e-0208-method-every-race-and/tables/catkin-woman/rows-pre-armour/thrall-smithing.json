@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-1",
+  "name": "Catkin farrier thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "A glowering, rough-spoken catkin farrier who frightens the guards but goes soft over every foal.",
+  "personality": "gruff, intimidating, blunt, secretly tender",
+  "expression": "a hard green glare under a low warning scowl",
+  "face": "a fierce adult face with deep brown skin, a strong square jaw, high broad cheekbones, a broad straight nose and full lips set in a hard line; three healed claw scars across her left cheek; hard green eyes with slit pupils under heavy black brows; thick ash-black hair shaved close on the left side, the rest pulled into a heavy high tail; black cat ears with grey-white tips",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, powerful rounded arms and broad shoulders, smooth deep brown skin; a thick black cat tail with a grey-white tip",
+  "mark": "face scar: three healed claw marks across her left cheek",
+  "heightCm": 176,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug sleeveless burlap work vest laced tight up the front and patched with rough saddle-tan hide, bare arms, close-fitting anvil-grey breeches tucked into worn hide boots, and a scorched saddle-tan hide apron strip strapped down one thigh",
+  "palette": [
+   [
+    "anvil grey",
+    "#5e6164"
+   ],
+   [
+    "faded saddle tan",
+    "#a37c57"
+   ],
+   [
+    "burlap",
+    "#b5a17c"
+   ]
+  ],
+  "kit": "a farrier's hammer and an iron horseshoe",
+  "variant": "farrier's hammer",
+  "work": "Smithing: forges horseshoes and shoes the horses at the forge",
+  "disposition": "Menacing",
+  "before": "A village farrier who shod a lord's warhorses",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "heavy",
+  "restraint": "Rough dark iron chains loop round each shoulder and through each armpit to a ring between her shoulder blades, pulled taut across her chest; a rough iron manacle on her left wrist and another on her right wrist, joined by a short chain; and a riveted iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a farrier's hammer",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-2",
+  "name": "Catkin nail-maker thrall",
+  "archetypeFamily": "airhead",
+  "twist": "A contented, dreamy catkin nail maker who hums at the anvil and wants nothing more.",
+  "personality": "dreamy, contented, sweet, easy-going",
+  "expression": "a soft, faraway smile with half-lowered eyes",
+  "face": "a lovely adult face with glowing tan skin, smooth rounded cheekbones, a soft short nose and a wide, full mouth; dreamy light-green eyes under pale arched brows; milky blonde hair in a loose, messy side tail with strands slipping free; orange-and-white cat ears",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, rounded arms with a smith's firmness, glowing tan skin on the bare midriff and legs, a plush orange-and-white tail",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a broad washed-peach linen band wrapped double and tied in a flat knot in front, bare shoulders and midriff, a short pleated sackcloth skirt over matching shorts, a small iron-grey cloth bib apron tied at the waist, bare legs, flat rope-soled sandals",
+  "palette": [
+   [
+    "washed peach",
+    "#d3a182"
+   ],
+   [
+    "sackcloth",
+    "#ab9671"
+   ],
+   [
+    "iron grey",
+    "#73777a"
+   ]
+  ],
+  "kit": "a small wooden bucket filled with new iron nails",
+  "variant": "bucket of nails",
+  "work": "Smithing: cuts, points and heads iron nails at the forge",
+  "disposition": "Content in slavery",
+  "before": "A nail maker in a busy shipbuilding town",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "bucket of iron nails",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-3",
+  "name": "Catkin anchor-smith thrall",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A fiery catkin anchor smith who shouts over the furnace and challenges every unfair order.",
+  "personality": "fiery, loud, brave, stubborn, fair-minded",
+  "expression": "an angry glare with bared teeth and a small fang",
+  "face": "a striking adult face with dark bronze skin, high sharp cheekbones, a broad straight nose and a wide, bold mouth with a small fang; blazing orange eyes with slit pupils under slanted red brows; flame-red spiky hair swept back and cut to the nape; ginger-and-black tortoiseshell cat ears",
+  "body": "athletic",
+  "bodyText": "tall, toned and powerful, broad firm shoulders, defined arms, a hard flat stomach and strong thighs, dark bronze skin on the bare midriff and legs, a long ginger-and-black tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with short breeches",
+  "clothes": "a faded cobalt cloth wrap top crossed over the chest and scorched along its edges, a battered charred-brown hide guard on one shoulder, bare arms and midriff, low-slung short cobalt breeches with ember-red patches, worn hide shin guards over scuffed ankle boots",
+  "palette": [
+   [
+    "scorched cobalt",
+    "#3f5c92"
+   ],
+   [
+    "ember red",
+    "#b94b33"
+   ],
+   [
+    "charred brown",
+    "#493a32"
+   ]
+  ],
+  "kit": "a heavy long-handled sledgehammer with a blunt iron head",
+  "variant": "heavy sledgehammer",
+  "work": "Smithing: hammers and welds great ship's anchors at the forge",
+  "disposition": "Defiant",
+  "before": "A harbour anchor smith who led a dockyard revolt",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough iron chain locked round her bare waist runs down to an iron shackle on one ankle and on to the forge, where it is fixed, with a separate heavy iron cuff on each wrist and a hinged iron collar round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "heavy sledgehammer",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-4",
+  "name": "Catkin lantern-maker thrall",
+  "archetypeFamily": "genki",
+  "twist": "A bright, chatty catkin lantern maker who hangs her cheerful lights all through the dark forge.",
+  "personality": "bright, talkative, tireless, hopeful",
+  "expression": "a wide, open grin with sparkling eyes",
+  "face": "a pretty adult face with fair skin and freckles across the nose and cheeks, a slim upturned nose, a defined chin and deep smile lines; sparkling green eyes under lively copper brows; orange-blonde hair in twin braided loops pinned behind the jaw, with a wispy parted fringe; red classic-tabby cat ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a neat waist and round hips, nimble toned arms, fair freckled skin at the neck and forearms, a swirled red tabby tail",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug knit top with close-cut trousers",
+  "clothes": "a snug faded-marigold wool knit jersey with a high round neck, darned tin-grey elbows and sleeves pushed up the forearms, close-cut plum-brown work trousers with worn hide knees, a narrow cloth belt, patched low boots",
+  "palette": [
+   [
+    "faded marigold",
+    "#d8a23f"
+   ],
+   [
+    "tin grey",
+    "#959ca0"
+   ],
+   [
+    "plum brown",
+    "#664650"
+   ]
+  ],
+  "kit": "a round tin lantern with a pattern of punched holes and a warm candle glow",
+  "variant": "punched-tin lantern",
+  "work": "Smithing: cuts, punches and solders tin lanterns at the forge",
+  "disposition": "Cheerful survivor",
+  "before": "A travelling tinsmith who lit village festivals",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A plain rough iron cuff on each wrist, the two not joined.",
+  "jobPiece": "tin lantern",
+  "keepsake": "a small punched-tin star pinned to her jersey"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-5",
+  "name": "Catkin needle-maker thrall",
+  "archetypeFamily": "dandere",
+  "twist": "A quiet catkin needle maker who works in the farthest corner and speaks barely above a whisper.",
+  "personality": "quiet, shy, careful, kind",
+  "expression": "a shy sidelong look with a faint blush",
+  "face": "a delicate adult face with pale skin, a long oval shape, a fine narrow nose, high soft cheekbones and a small beauty spot under the lower lip; timid rose-brown eyes with long lashes; smoky pink hair in a low loose braid over one shoulder, long strands framing the cheeks; lilac-grey cat ears tilted back",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle, slim skilled hands, pale skin at the throat and hands, a thin lilac-grey tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose dull-mauve linen smock with a soft shawl collar, long sleeves buttoned close at the wrist with pale iron buttons, a plain hem falling to the ankle, soft-brown mended patches at the elbows, flat soft-brown cloth shoes",
+  "palette": [
+   [
+    "dull mauve",
+    "#92788a"
+   ],
+   [
+    "pale iron",
+    "#a9acab"
+   ],
+   [
+    "soft brown",
+    "#7f6754"
+   ]
+  ],
+  "kit": "a small round cloth cushion set with rows of fine steel needles",
+  "variant": "needle cushion",
+  "work": "Smithing: draws, points and polishes fine steel needles at the forge",
+  "disposition": "Shy",
+  "before": "A needle maker in her aunt's quiet workshop",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A thin rawhide collar round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "cushion of fine needles",
+  "keepsake": ""
+ }
+]

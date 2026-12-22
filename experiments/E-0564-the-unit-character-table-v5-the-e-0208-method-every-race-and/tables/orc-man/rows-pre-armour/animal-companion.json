@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-1",
+  "name": "Orc panther manhunter",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold orc manhunter whose silent black panther finds anyone with a price on him.",
+  "personality": "cold, patient, professional, unsentimental",
+  "expression": "flat, emotionless stare, mouth closed",
+  "face": "deep teal-green orc skin, a cleanly shaved head, a short stark-white beard trimmed close along a hard jaw, straight white brows, emotionless yellow eyes, a straight broad nose, high sharp cheekbones, medium tusks with plain iron caps, long pointed ears",
+  "body": "hunk",
+  "bodyText": "tall, athletic hunk build with broad shoulders, a firm chest, a narrow waist and defined bare upper arms, deep teal-green skin",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "brigandine",
+  "clothes": "sleeveless dark olive studded brigandine fitted to the chest and waist, bare upper arms, long tracker-grey leather bracers to the elbow, black belt hung with coils of grey rope, close black trousers, soft black knee boots",
+  "palette": [
+   [
+    "studded olive",
+    "#54572f"
+   ],
+   [
+    "tracker grey",
+    "#a1a5a6"
+   ],
+   [
+    "panther black",
+    "#121214"
+   ]
+  ],
+  "kit": "a sleek black panther with yellow eyes and a plain grey collar, and a short weighted rope net",
+  "variant": "black panther",
+  "work": "animal handling: feeds and grooms the big cats at the zoo"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-2",
+  "name": "Orc war-hound guardsman",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A loyal orc guardsman who raised two war hounds and serves his commander with all his heart.",
+  "personality": "loyal, warm, dependable, protective",
+  "expression": "steady, devoted look with a small proud smile",
+  "face": "moss-green orc skin, cropped black hair, a thick square-cut black beard, devoted warm brown eyes under heavy straight brows, a wide flat nose, full cheeks, stout blunt ivory tusks, a small steel ring in one pointed ear",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick neck, heavy chest and powerful forearms, moss-green skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the arms and belly",
+  "clothes": "fitted madder-red wool kennel-guard tunic stretched over the chest and round belly, pale sky-blue stand collar and cuffs, wide brown leather belt with a steel buckle, snug dark-olive breeches, sturdy brown ankle boots",
+  "palette": [
+   [
+    "guard madder",
+    "#a3262f"
+   ],
+   [
+    "collar sky",
+    "#b9d8ee"
+   ],
+   [
+    "dark olive",
+    "#4a4a1e"
+   ]
+  ],
+  "kit": "a pair of muscular short-haired grey war hounds in pale sky-blue leather collars, and a coiled double leash",
+  "variant": "paired war hounds",
+  "work": "animal handling: feeds, brushes and beds down the livestock in the animal pens"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-3",
+  "name": "Orc snowy-owl sage",
+  "archetypeFamily": "ancient sage",
+  "twist": "A wise old orc who follows his snowy owl through the dark and trusts its silence.",
+  "personality": "wise, serene, patient, kindly",
+  "expression": "calm, knowing half-smile",
+  "face": "pale grey-green orc skin, a handsome weathered older face, long loose white hair past the shoulders, a smooth white beard down to the chest, moon-yellow eyes with deep smile lines, a long arched nose, hollow cheeks, long slender tusks yellowed with age",
+  "body": "mature",
+  "bodyText": "fit, mature build with a broad firm chest, a lean stomach and strong sinewy arms, pale grey-green skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest robe",
+  "clothes": "long dusk-rose wool robe hanging open over a bare chest and stomach, wide sleeves, soft white feathers along the hem and cuffs, a moon-yellow cloth sash at the waist, loose night-blue trousers, flat dark blue felt shoes",
+  "palette": [
+   [
+    "dusk rose",
+    "#c99aa6"
+   ],
+   [
+    "moon yellow",
+    "#f4e27a"
+   ],
+   [
+    "night blue",
+    "#2b3f6b"
+   ]
+  ],
+  "kit": "a large white snowy owl with moon-yellow eyes and faint grey barring, and a thick night-blue leather perch glove",
+  "variant": "snowy owl",
+  "work": "alchemy: blends sleeping potions and soothing oils in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-4",
+  "name": "Orc serpent spymaster",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A pleasant orc spymaster whose green serpent whispers everything that happens in the camp.",
+  "personality": "pleasant, observant, calculating, smooth",
+  "expression": "pleasant closed-lip smile, narrowed watchful eyes",
+  "face": "glossy olive-green orc skin, sleek black hair drawn back into a low braid, smiling green eyes with slit pupils, slim arched brows, a clean-shaven strong jaw, a smooth straight nose, full lips, small polished tusks with thin gold bands, one gold earring",
+  "body": "bara",
+  "bodyText": "massive sculpted build with a huge chest, hard defined abs, thick arms and heavy thighs, glossy olive-green skin",
+  "mark": "",
+  "heightCm": 195,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted satin doublet and hose",
+  "clothes": "skintight emerald-black satin doublet following every line of the chest and abs, high collar, long close sleeves, a row of gold snake-shaped clasps down the front, narrow gold belt, close violet hose, soft emerald-black ankle boots",
+  "palette": [
+   [
+    "satin green black",
+    "#123226"
+   ],
+   [
+    "hose violet",
+    "#8459b0"
+   ],
+   [
+    "snake gold",
+    "#cdbb4c"
+   ]
+  ],
+  "kit": "a long, slender bright green serpent with golden eyes and smooth scales",
+  "variant": "green serpent",
+  "work": "roguery: a courtier at the Salon who charms noble guests with easy conversation"
+ }
+]

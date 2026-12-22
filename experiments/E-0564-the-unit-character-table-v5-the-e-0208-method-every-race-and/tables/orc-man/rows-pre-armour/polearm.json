@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-1",
+  "name": "Orc great-halberd commander",
+  "archetypeFamily": "born leader",
+  "twist": "A commanding orc who raises his great halberd and turns frightened men into a wall.",
+  "personality": "commanding, steady, generous, brave",
+  "expression": "a confident, rallying half-smile",
+  "face": "a broad, handsome adult orc face with forest green skin, a strong square jaw, a straight wide nose and heavy arched brows; large ivory tusks, each with one gold ring; long pointed ears; bright gold eyes; a long, thick black mane swept back from the forehead, with gold rings on several locks; clean-shaven",
+  "body": "bara",
+  "bodyText": "towering bara build, huge shoulders and chest, sculpted abs, massive arms, forest green skin",
+  "mark": "",
+  "heightCm": 197,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "scale armour with a fur cape",
+  "clothes": "a sapphire-blue lacquered scale cuirass shaped to his broad chest, wide round shoulder plates with thick copper rims, bare green upper arms, copper-edged blue bracers, a pale golden fur cape hanging behind from the shoulders, a short sapphire scale skirt over dark blue trousers, copper-capped boots",
+  "palette": [
+   [
+    "sapphire lacquer",
+    "#1f4fb0"
+   ],
+   [
+    "rim copper",
+    "#cf7a3e"
+   ],
+   [
+    "golden fur",
+    "#e8cf92"
+   ]
+  ],
+  "kit": "a great halberd with a broad axe blade, a long top spike and copper bands on a dark wood shaft",
+  "variant": "great halberd",
+  "work": "Leadership: recruits new fighters and trains them to stand together as one company"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-2",
+  "name": "Orc naginata duelist",
+  "archetypeFamily": "cool guy",
+  "twist": "An unhurried orc whose long naginata flicks once and leaves nobody else standing.",
+  "personality": "unhurried, composed, observant, quietly confident",
+  "expression": "a calm, level gaze with a faint smirk",
+  "face": "a lean, sharp-cut adult orc face with slate green skin, high cheekbones, a narrow straight nose and a clean jaw; small, slim white tusks; long pointed ears with one small silver hoop; calm silver eyes under straight brows; ash-white hair, short at the back with a long side fringe falling beside one eye",
+  "body": "hunk",
+  "bodyText": "tall athletic hunk build, broad shoulders, narrow waist, defined chest and abs, long muscular bare arms, smooth slate green skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth suit",
+  "clothes": "a sleeveless ink-blue suit of overlapping wrapped cloth bands, close over chest, waist and legs, with a high crossed collar and thin pale-lime edging, both arms bare, a single mist-silver plated guard on the left forearm, a pale-lime cord at the waist, a long split ink-blue skirt hanging only behind, soft dark split-toed boots",
+  "palette": [
+   [
+    "ink blue",
+    "#1c2f52"
+   ],
+   [
+    "mist silver",
+    "#c7d0d8"
+   ],
+   [
+    "pale lime",
+    "#cfe38a"
+   ]
+  ],
+  "kit": "a slim naginata with a long curved silver blade, an ink-blue lacquered shaft and a pale-lime cord below the blade",
+  "variant": "slim naginata",
+  "work": "Survival: spears river fish and gathers wild herbs for the company's stores"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-3",
+  "name": "Orc bardiche sellsword",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold orc who holds any bridge with his bardiche until the pay runs out.",
+  "personality": "cold, professional, blunt, unshakable",
+  "expression": "an empty, measuring stare",
+  "face": "a hard, ruggedly handsome adult orc face with ash grey-green skin, hollow cheeks, a heavy angular jaw and a strong crooked nose; a long healed pale scar slashing from the right brow across the cheek to the jaw, the eye unharmed; medium blunt yellowed tusks; pointed ears; empty grey eyes under low brows; black hair in a short jagged crop",
+  "body": "hunk",
+  "bodyText": "hard, rangy hunk build, broad shoulders, firm chest, tight stomach, corded forearms, ash grey-green skin",
+  "mark": "face scar: long healed slash from the right brow to the jaw",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "worn half-plate",
+  "clothes": "a scratched blackened-steel half-plate with a plain breastplate, a tall neck guard and one large dented shoulder plate on the left, a close black padded sleeve on the right arm, blackened-steel gauntlets, a torn dark oxblood waistcloth hanging from a belt of linked sour-yellow brass coins, dark trousers, steel-plated knee boots",
+  "palette": [
+   [
+    "blackened steel",
+    "#3a3836"
+   ],
+   [
+    "torn oxblood",
+    "#6e1e22"
+   ],
+   [
+    "sour yellow",
+    "#c9c04a"
+   ]
+  ],
+  "kit": "a heavy bardiche with a long, notched crescent axe blade on a thick iron-banded shaft",
+  "variant": "heavy bardiche",
+  "work": "Intimidation: serves as thrall master, keeping the work gangs obedient with a look and few words"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-4",
+  "name": "Orc war-spear hero",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A passionate orc who leaps ahead with his war spear whenever a friend cries out.",
+  "personality": "passionate, brave, loyal, impulsive, big-hearted",
+  "expression": "a fierce, blazing grin",
+  "face": "a bold, open adult orc face with bright green skin, a wide jaw, a short broad nose and thick fiery red brows; sturdy upturned white tusks; pointed ears with small yellow studs; vivid orange eyes; fiery red hair in thick, swept-up spikes; short red sideburns",
+  "body": "bara",
+  "bodyText": "powerful bara build, huge bare pecs, sculpted abs, thick arms and heavy thighs, bright green skin",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shouldered drape",
+  "clothes": "a flame-orange cloth pinned over the left shoulder with a round sun-yellow brooch, crossing the torso and leaving the right half of his chest and abs bare, its end tucked away behind a wide brown leather belt with nothing hanging from it, sun-yellow wrapped wrists, tight dark green wool breeches, sturdy brown boots with orange laces",
+  "lowerGarment": "tight dark green wool breeches",
+  "palette": [
+   [
+    "flame orange",
+    "#ff6a13"
+   ],
+   [
+    "dark green",
+    "#1c4632"
+   ],
+   [
+    "sun yellow",
+    "#ffd84d"
+   ]
+  ],
+  "kit": "a winged war spear with a broad leaf-shaped steel blade, two short side wings and a yellow-wrapped ash shaft",
+  "variant": "winged war spear",
+  "work": "Athletics: chops, saws and stacks heavy logs in the Work Yard"
+ }
+]

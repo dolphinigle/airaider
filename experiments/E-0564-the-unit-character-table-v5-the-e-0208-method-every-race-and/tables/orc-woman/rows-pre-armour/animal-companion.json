@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-1",
+  "name": "Orc ram-companion wanderer",
+  "archetypeFamily": "airhead",
+  "twist": "A happy orc who wanders into battle beside her shaggy ram and trusts her completely.",
+  "personality": "happy, trusting, dreamy, affectionate",
+  "expression": "a wide, carefree smile with bright, slightly unfocused eyes",
+  "face": "an adult orc woman's soft heart-shaped face, light spring-green skin with a rosy tint on the cheeks, large pink eyes with pale lashes, a short rounded nose, full lips, two small neat white tusks, long pointed ears, a big puffy cloud of cream-white curls to the shoulders",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear soft waist, round hips and strong smooth thighs, light spring-green skin",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "two-piece",
+  "clothes": "a fluffy lamb-cream wool band top with wide shoulder straps and matching high-cut fluffy wool shorts, a broad meadow-pink ribbon sash tied in a bow at one side, grass-green and cream striped knitted leg warmers over soft hide ankle boots; bare shoulders, midriff and thighs",
+  "palette": [
+   [
+    "lamb cream",
+    "#fff4dc"
+   ],
+   [
+    "meadow pink",
+    "#f58fb0"
+   ],
+   [
+    "grass",
+    "#5fae3b"
+   ]
+  ],
+  "kit": "a shaggy cream fighting ewe-ram with heavy curled horns, a pink ribbon and a small brass bell at her neck",
+  "variant": "shaggy fighting ram",
+  "work": "Animal Handling: shears, brushes and feeds the sheep in the livestock barn"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-2",
+  "name": "Orc magpie trickster",
+  "archetypeFamily": "trickster",
+  "twist": "A cunning orc whose clever magpie steals keys, rings and the enemy's attention.",
+  "personality": "cunning, playful, quick-witted, bold",
+  "expression": "a sly one-sided grin with one eyebrow raised",
+  "face": "an adult orc woman's narrow, sharp-chinned face, clear jade-green skin, tilted teal eyes with dark lashes, thin arched black brows, a slim straight nose, high cheekbones, small pointed tusks at the corners of a wide mouth, long pointed ears with small silver hoops, glossy black hair cut short and choppy with white ends",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light dancer's muscle, smooth jade-green skin",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "leotard with stockings, stage tailcoat",
+  "clothes": "a close black cloth leotard with a white laced front panel and high collar, joined to a fitted black tailcoat with long sleeves, white-feathered cuffs and two feathered tails edged in iridescent teal, opaque black stockings and black laced ankle boots; a band of bare thigh shows above the stockings",
+  "palette": [
+   [
+    "magpie black",
+    "#15181f"
+   ],
+   [
+    "magpie white",
+    "#f6f8fa"
+   ],
+   [
+    "iridescent teal",
+    "#1aa6a0"
+   ]
+  ],
+  "kit": "a trained black-and-white magpie with a teal sheen on its wings, a stolen brass key in its beak",
+  "variant": "trained magpie",
+  "work": "Artistry: performs sleight-of-hand and bird tricks on the tavern stage"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-3",
+  "name": "Orc vulture commander",
+  "archetypeFamily": "schemer",
+  "twist": "A silver-tongued orc commander whose vulture always seems to know which side will lose.",
+  "personality": "calculating, eloquent, patient, confident",
+  "expression": "a slow, knowing smile under half-lowered eyes",
+  "face": "an adult orc woman's handsome, mature face, smooth olive-green skin, heavy-lidded amber eyes, strong dark brows, a proud aquiline nose, full plum-painted lips, two medium polished ivory tusks, long pointed ears with bone-yellow drop earrings, dark plum hair swept up in a smooth high roll",
+  "body": "voluptuous",
+  "bodyText": "a tall, grand figure with a very full bust, a firm waist, wide hips and soft strong thighs, smooth olive-green skin",
+  "mark": "",
+  "heightCm": 184,
+  "clothingFamily": "military",
+  "clothingSubtype": "general's coat, open at the throat",
+  "clothes": "a knee-length general's coat in deep plum wool, double-breasted and belted at the waist, with bone-yellow braid, epaulettes and turned-back cuffs, a thick black feather collar standing around an open throat and neckline, fitted white trousers, tall vulture-brown leather boots and one heavy brown falconer's gauntlet",
+  "palette": [
+   [
+    "general plum",
+    "#5c1f4a"
+   ],
+   [
+    "vulture brown",
+    "#7b6152"
+   ],
+   [
+    "bone yellow",
+    "#e9d48f"
+   ]
+  ],
+  "kit": "a large trained black vulture with a pale bare head and a bone-yellow leather band on one leg",
+  "variant": "trained black vulture",
+  "work": "Leadership: serves as the company's recruiter, interviewing and signing new soldiers at the recruiting office"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-4",
+  "name": "Orc boar swineherd",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A fretful orc swineherd who worries about everything while her bold boar wins the fight.",
+  "personality": "anxious, caring, clumsy, hardworking",
+  "expression": "a worried, wobbly smile with raised brows and flushed cheeks",
+  "face": "an adult orc woman's round, full-cheeked face, mossy green skin with darker green freckles over the nose, big hazel eyes, thick soft brown brows, a broad button nose, a wide gentle mouth with short blunt tusks, long pointed ears that droop a little, brown hair in two uneven braids with loose strands at the forehead",
+  "body": "thick",
+  "bodyText": "heavy-set and soft with a round belly, a full bust, broad hips, thick thighs and sturdy working arms, mossy green skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "swineherd's pinafore dress",
+  "clothes": "a roomy pinafore-blue linen dress to the mid-calf with a bib front and two big pockets, patched in piglet pink and mud brown, over a cream blouse with sleeves rolled to the elbow, a pink-and-cream checked kerchief tied over her hair, and tall mud-brown leather boots; forearms bare",
+  "palette": [
+   [
+    "pinafore blue",
+    "#6d8fc4"
+   ],
+   [
+    "piglet pink",
+    "#f3b5a9"
+   ],
+   [
+    "mud",
+    "#7a5c40"
+   ]
+  ],
+  "kit": "a bold, bristly brown boar with big curved tusks and a blue cloth collar, a feed pouch of acorns at her belt",
+  "variant": "bold tusked boar",
+  "work": "Nature: grows turnips, beans and pumpkins in the farm's vegetable fields"
+ }
+]

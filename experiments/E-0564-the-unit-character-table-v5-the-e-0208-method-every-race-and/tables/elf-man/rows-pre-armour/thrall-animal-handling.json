@@ -1,0 +1,229 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-1",
+  "name": "Elf goatherd thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A timid elf goatherd who is frightened of the zoo's great beasts yet feeds them every day.",
+  "personality": "timid, gentle, dutiful, quietly brave",
+  "expression": "wide-eyed and nervous, brows drawn up, lips pressed together",
+  "face": "a gentle, fine-featured adult elf face with fair freckled skin, long pointed ears, a narrow straight nose, a soft mouth and a slim clean-shaven jaw, wide grey-green eyes under worried arched brows, light ash-brown hair in a soft shaggy cut falling past the ears",
+  "body": "lean",
+  "bodyText": "lean, wiry build, fair freckled skin over a flat chest, a narrow waist, slim hard arms and long legs",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short undyed goat-hair kilt wrap knotted at the left hip and falling to mid-thigh, tied at the waist with a narrow dull hide-brown cord; chest, arms and legs bare, bare feet",
+  "palette": [
+   [
+    "goat hair",
+    "#b5a78a"
+   ],
+   [
+    "dull hide brown",
+    "#6e5843"
+   ],
+   [
+    "bell copper",
+    "#b07a48"
+   ]
+  ],
+  "kit": "a heavy wooden bucket of raw meat with an iron handle",
+  "variant": "meat bucket",
+  "work": "Animal Handling: feeds the great beasts and cleans their pens at the zoo",
+  "disposition": "Fearful",
+  "before": "A mountain goatherd who kept a small village herd",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "middle",
+  "restraint": "Rough rope binds both his wrists together with a short slack length between them.",
+  "jobPiece": "a wooden bucket of raw meat",
+  "keepsake": "a small copper goat bell on a thong round his neck",
+  "lowerGarment": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-2",
+  "name": "Elf menagerie-tamer thrall",
+  "archetypeFamily": "showman",
+  "twist": "A cheerful elf menagerie trainer who once toured the fairs and still coaxes the zoo beasts into tricks.",
+  "personality": "cheerful, warm, showy, resilient, encouraging",
+  "expression": "a broad bright smile, eyes crinkled with good humour",
+  "face": "a handsome, open adult elf face with golden tanned skin, long pointed ears, a strong straight nose, high cheekbones and a firm clean-shaven jaw, warm hazel eyes under lively brows, deep smile lines, long chestnut hair tied in a loose low tail with a few strands free at the temples",
+  "body": "hunk",
+  "bodyText": "strong, athletic hunk build, golden tanned skin, broad shoulders, a firm chest and flat hard abs",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide tamer's suit",
+  "clothes": "a faded scarlet tamer's suit of laced hide, skin-close from a high collar to the ankles and laced up the front with scuffed black cord, its gold braid frogging half torn away across the chest, long sleeves pushed up to bare forearms, worn patches at the knees, scuffed black ankle boots",
+  "palette": [
+   [
+    "faded scarlet",
+    "#a8483f"
+   ],
+   [
+    "worn braid gold",
+    "#b0924e"
+   ],
+   [
+    "scuffed black",
+    "#3a3638"
+   ]
+  ],
+  "kit": "a large hoop of plaited willow for the beasts to leap through",
+  "variant": "willow hoop",
+  "work": "Animal Handling: trains and feeds the zoo's big cats and bears",
+  "disposition": "Cheerful survivor",
+  "before": "A travelling menagerie tamer who toured the fairs",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron cuffs close round both ankles, joined by a short iron chain, and a riveted iron band collar sits round his neck with a short broken chain hanging from its front.",
+  "jobPiece": "a hoop of plaited willow",
+  "keepsake": "",
+  "lowerGarment": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-3",
+  "name": "Elf snake-keeper thrall",
+  "archetypeFamily": "cool guy",
+  "twist": "A calm elf snake keeper who handles deadly serpents at the zoo without raising his voice.",
+  "personality": "calm, confident, quiet, watchful",
+  "expression": "a cool level gaze with the trace of a smile",
+  "face": "a sleek adult elf face with dusky violet-grey skin, long pointed ears pierced with small dark studs, long smooth dark-green hair parted in the middle and falling down his back, cool yellow eyes with heavy lids, a long straight nose, high sharp cheekbones and a smooth strong jaw",
+  "body": "hunk",
+  "bodyText": "tall and muscular with clean lines, dusky violet-grey skin, broad shoulders, a firm chest, a tapered waist and hard obliques",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "side cutouts",
+  "clothes": "a sleeveless wrap tunic in faded viper green, slit down both sides from armpit to hip so his bare flanks show, its frayed panels held by a worn dark-teal sash at the waist, slim sand-coloured trousers rubbed thin at the knees, scuffed dark-teal cloth shoes",
+  "palette": [
+   [
+    "viper green",
+    "#66804f"
+   ],
+   [
+    "sand",
+    "#c4ac7d"
+   ],
+   [
+    "dark teal",
+    "#35555a"
+   ]
+  ],
+  "kit": "a slender forked wooden snake staff, shoulder height",
+  "variant": "forked snake staff",
+  "work": "Animal Handling: feeds and handles the venomous snakes at the zoo",
+  "disposition": "Unruffled",
+  "before": "A snake keeper in a desert lord's menagerie",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "He wears a wide rawhide cuff on each wrist, tied shut with cord, with no chain between them.",
+  "jobPiece": "a forked snake staff",
+  "keepsake": "a pale bracelet of shed snakeskin worn just above the left cuff"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-4",
+  "name": "Elf duck-keeper thrall",
+  "archetypeFamily": "daddy",
+  "twist": "A kindly elf duck keeper who is happy by the pond and cares for every new helper.",
+  "personality": "kind, patient, protective, contented",
+  "expression": "a warm, easy smile with crinkled eyes",
+  "face": "a handsome mature elf face with tanned, laugh-lined skin, long pointed ears, wavy grey-blond hair swept back to the nape, a short neat silver beard, soft blue eyes with crow's feet, a strong straight nose and a broad forehead",
+  "body": "mature",
+  "bodyText": "solid, well-kept mature build, tanned skin, broad shoulders, a full chest, thick forearms and a sturdy waist",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose hooded smock in pond-grey sackcloth reaching the thigh, the hood folded back and the neck open at the collarbones, two huge sagging duckweed-green patch pockets, sleeves pushed up to bare forearms, wide warm-brown trousers rolled to the calf, bare feet",
+  "palette": [
+   [
+    "pond grey",
+    "#7f8c8a"
+   ],
+   [
+    "duckweed",
+    "#879256"
+   ],
+   [
+    "warm brown",
+    "#7c6149"
+   ]
+  ],
+  "kit": "a small plain sack of feed grain",
+  "variant": "grain sack",
+  "work": "Animal Handling: feeds the ducks, gathers their eggs and tends the poultry pens",
+  "disposition": "Content in slavery",
+  "before": "A duck keeper on a poor marsh farm",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a small sack of feed grain",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-5",
+  "name": "Elf wyvern-stablehand thrall",
+  "archetypeFamily": "hero worshipper",
+  "twist": "An admiring elf wyvern stablehand who worships his master's beast tamer and copies his every gesture.",
+  "personality": "admiring, eager, loyal, hardworking",
+  "expression": "a bright, eager look with a wide open smile",
+  "face": "a fresh, handsome adult elf face with fair skin, long pointed ears, messy short navy-blue hair sticking up at the crown, eager copper eyes under thick straight brows, a slightly upturned nose, a wide mouth and a firm square chin",
+  "body": "hunk",
+  "bodyText": "compact and muscular, fair skin, round firm shoulders, a strong chest, thick arms and a trim waist",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a brick-dyed sackcloth tunic cut short at the hip like a tamer's jacket, with a stiff stand-up collar and rough dull-gold stitching, pulled snug by two ash-grey cloth belts crossed over the chest, sleeves rolled above the elbow, close ash-grey trousers with patched knees, grey cloth foot wraps",
+  "palette": [
+   [
+    "brick dye",
+    "#9b5a48"
+   ],
+   [
+    "ash grey",
+    "#8c8984"
+   ],
+   [
+    "dull gold",
+    "#b4944f"
+   ]
+  ],
+  "kit": "a pair of long iron feeding tongs",
+  "variant": "long feeding tongs",
+  "work": "Animal Handling: feeds the young wyverns and cleans their stalls at the zoo",
+  "disposition": "Devoted",
+  "before": "A stablehand at a mountain lord's wyvern stables",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A single thin hemp cord is knotted round his right wrist.",
+  "jobPiece": "long iron feeding tongs",
+  "keepsake": "a shed wyvern scale in dull gold on a neck cord"
+ }
+]

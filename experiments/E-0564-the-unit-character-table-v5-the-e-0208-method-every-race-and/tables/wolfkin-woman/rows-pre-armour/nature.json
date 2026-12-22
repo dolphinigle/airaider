@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-1",
+  "name": "Wolfkin pumpkin grower",
+  "archetypeFamily": "rival",
+  "twist": "A fiercely competitive wolfkin pumpkin grower who means to beat one stubborn neighbour at the harvest fair.",
+  "personality": "competitive, proud, loud, hardworking, warm",
+  "expression": "a bold, challenging grin with one brow raised",
+  "face": "a round, sunny adult face with tanned skin and a heavy dusting of freckles over the nose and cheeks, a short straight nose, a strong chin and thick strawberry-blonde brows; long wavy strawberry-blonde hair pulled into a high, bouncing tail; bright ginger wolf ears standing straight up; wide-set hazel eyes",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, strong farm-worked arms; sun-tanned freckled skin over the shoulders and arms; a bushy ginger wolf tail",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "farm bodice with a cleavage window",
+  "clothes": "a harvest-orange laced farm bodice with a diamond-shaped cleavage window held by vine-green criss-cross lacing, short puffed straw-cream linen sleeves, a full flounced vine-green skirt to the knee over a straw-cream ruffled petticoat edge, a straw-cream waist sash tied at the side and sturdy brown laced ankle boots",
+  "palette": [
+   [
+    "harvest orange",
+    "#d9692b"
+   ],
+   [
+    "vine green",
+    "#4d7a2e"
+   ],
+   [
+    "straw cream",
+    "#f3e6b8"
+   ]
+  ],
+  "kit": "a broad, curved harvest knife with a wooden grip and a large ribbed orange pumpkin with a curling green stem",
+  "variant": "broad harvest knife",
+  "work": "Nature: grows pumpkins and squash in the garden plots and brings in the harvest"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-2",
+  "name": "Wolfkin head hedge gardener",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A stern, exact wolfkin who clips the garden hedges into perfect lines and expects tidy work from everyone.",
+  "personality": "stern, exact, orderly, fair",
+  "expression": "a cool, measuring look with lips pressed straight",
+  "face": "a long, elegant adult face with fair skin, sharp cheekbones, a straight narrow nose and thin arched brows; ash-grey hair pulled into a tight low bun without a loose strand; upright slate-grey wolf ears; pale green eyes",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist, straight shoulders and light muscle; fair skin; a neatly brushed slate-grey wolf tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "head gardener's tailcoat",
+  "clothes": "close-cut hedge-green wool tailcoat with a short front and long tails, buttoned lilac-grey waistcoat, high white neckcloth, narrow peat-brown breeches, fitted brown leather gloves and polished knee boots",
+  "palette": [
+   [
+    "hedge green",
+    "#3f7a3a"
+   ],
+   [
+    "lilac grey",
+    "#968cb9"
+   ],
+   [
+    "peat brown",
+    "#462d23"
+   ]
+  ],
+  "kit": "long-bladed steel hedge shears with wooden handles and a knotted measuring cord on a brass reel",
+  "variant": "long hedge shears",
+  "work": "Nature: clips and shapes the garden hedges and oversees the garden's upkeep"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-3",
+  "name": "Wolfkin bean-maze grower",
+  "archetypeFamily": "trickster",
+  "twist": "A playful wolfkin who trains climbing beans into leafy hiding places and laughs when people get lost.",
+  "personality": "playful, quick-witted, mischievous, friendly",
+  "expression": "a sly, open grin showing one small fang",
+  "face": "a lively, heart-shaped adult face with golden skin, a short upturned nose, dimples and thick expressive brows; chestnut hair in a full, curly bob to the jaw; red-brown wolf ears, one tipped sideways; bright hazel eyes and one small fang",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and springy, toned legs; golden skin; a fluffy red-brown wolf tail",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-piece hose-suit",
+  "clothes": "pea-green one-piece garden suit of fitted woven wool with bare shoulders, its neckline and hip edges cut into leaf-shaped points, plum lacing down both closed sides, plum hose-legs running into soft ankle boots, a straw-coloured twine belt and short plum work gloves",
+  "palette": [
+   [
+    "pea green",
+    "#7fb03a"
+   ],
+   [
+    "plum",
+    "#6a2f5c"
+   ],
+   [
+    "straw",
+    "#e4cf7a"
+   ]
+  ],
+  "kit": "a large coil of straw twine and a small bundle of waist-high bean poles with a curling green vine",
+  "variant": "twine and bean poles",
+  "work": "Nature: plants, ties and harvests the climbing beans in the farm garden"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-4",
+  "name": "Wolfkin garden beekeeper",
+  "archetypeFamily": "kuudere",
+  "twist": "A calm, wordless wolfkin beekeeper who tends the garden hives and never wastes a movement.",
+  "personality": "calm, quiet, unhurried, attentive, gentle",
+  "expression": "a still, half-lidded gaze with a small closed mouth",
+  "face": "a soft oval adult face with smooth light brown skin, full cheeks, a small rounded nose and full, calm lips; pale gold eyes under straight black brows; a sleek, glossy black bob cut level with the jaw and blunt bangs just above the eyes; black wolf ears set low and relaxed",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; light brown skin; a sleek black wolf tail",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "beekeeper's smock",
+  "clothes": "a long, loose smoke-white linen beekeeper's smock buttoned from the throat to the shins and drawn in at the waist by a honey-coloured cord, a wide-brimmed smoke-white straw hat with a fine net veil pinned up on the brim, a garden-rose kerchief knotted at the neck, honey-coloured leather gauntlets with wide cuffs to the elbow and soft smoke-white cloth boots",
+  "palette": [
+   [
+    "smoke white",
+    "#ecebe4"
+   ],
+   [
+    "honey",
+    "#d89a2a"
+   ],
+   [
+    "garden rose",
+    "#b5475a"
+   ]
+  ],
+  "kit": "a tin bee smoker with leather bellows, a flat steel hive tool and a wooden frame of golden honeycomb",
+  "variant": "bee smoker and hive tool",
+  "work": "Nature: keeps the garden beehives and gathers the honeycomb and wax"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-5",
+  "name": "Wolfkin seed and mushroom collector",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A shut-in wolfkin seed collector who raises rare mushrooms in the cellar and explains them happily.",
+  "personality": "curious, reclusive, knowledgeable, earnest",
+  "expression": "an absorbed look breaking into an eager smile",
+  "face": "a soft, narrow adult face with fair skin, freckles over the nose and cheeks, a long fine nose and faint shadows under the eyes; messy dust-blonde hair to the shoulders, tucked behind round brass spectacles; soft beige wolf ears, slightly lowered; grey-brown eyes",
+  "body": "slender",
+  "bodyText": "a slim, long-limbed grown woman's figure with a slight bust, a narrow waist, slender hands and little muscle; fair freckled skin; a fluffy, uncombed beige wolf tail",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "hooded robe",
+  "clothes": "oversized mushroom-brown wool gardening robe with a wide hood worn down, rows of deep seed pockets and turned-back sleeves, over a cream high-necked linen shirt, with a loose moss-green cloth belt, thick cream stockings and felt-lined clogs",
+  "palette": [
+   [
+    "mushroom brown",
+    "#9c8468"
+   ],
+   [
+    "cream",
+    "#efe4cf"
+   ],
+   [
+    "moss",
+    "#66703a"
+   ]
+  ],
+  "kit": "corked glass jars of colourful seeds without labels, a small wooden tray of pale mushrooms and a hand trowel",
+  "variant": "seed jars, trowel",
+  "work": "Nature: sorts and stores the farm's seed and raises mushrooms in the cellar beds"
+ }
+]

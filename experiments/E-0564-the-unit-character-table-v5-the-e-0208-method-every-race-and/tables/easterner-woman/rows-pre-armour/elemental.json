@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-1",
+  "name": "Chinese elemental theorist",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A secretive Chinese theorist who measures wind, fire and water and forgets to eat supper.",
+  "personality": "curious, secretive, absorbed, clever, awkward",
+  "expression": "bright-eyed, absorbed half-smile",
+  "face": "a Chinese face, fair skin, a soft oval shape with a small straight nose and fine arched brows; curious hazel eyes with faint tired shadows beneath; dark brown hair in a lopsided bun held by two slim writing brushes, loose strands at the cheeks",
+  "body": "slender",
+  "bodyText": "tall-lined and willowy, long legs, a narrow waist, light muscle, fair smooth skin, slim ink-smudged fingers",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-piece scholar's sheath dress",
+  "clothes": "a fitted ochre silk one-piece scholar's dress with a stand collar, slanting knotted buttons and narrow wrist-length sleeves, calf-length with a slit to the knee, sea-foam piping along every edge, an ink-brown leather instrument belt with small pouches, flat ink-brown ankle boots",
+  "palette": [
+   [
+    "ochre",
+    "#c98b2a"
+   ],
+   [
+    "sea foam",
+    "#a4dccb"
+   ],
+   [
+    "ink brown",
+    "#3a2723"
+   ]
+  ],
+  "kit": "three small floating orbs of fire, water and wind, with brass dividers and a little sandglass on her belt",
+  "variant": "three element orbs",
+  "work": "Alchemy: distils oils and potions over carefully measured heat in the alchemy workshop",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-2",
+  "name": "Japanese five-element oathbearer",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A booming Japanese who claims five elements swore an oath to her before she was born.",
+  "personality": "theatrical, loud, proud, sincere, fearless",
+  "expression": "grand, triumphant grin",
+  "face": "a Japanese face, fair skin, a sharp chin, a slim high nose and bold straight brows; mismatched single-lidded eyes, one blue and one amber, lined in vermilion; black hair streaked with teal in a long side tail, jagged bangs across the forehead",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, a fair bare shoulder and clear collarbones",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "layered robe off one shoulder",
+  "clothes": "a wide-sleeved layered robe in vermilion, water blue, leaf green, ochre and white, each hem showing below the last, slipped off one shoulder and open down the front over a black chest wrap and fitted black knee-length trousers, a broad vermilion sash with a thick blue cord, high black wooden sandals",
+  "palette": [
+   [
+    "flame vermilion",
+    "#e6492d"
+   ],
+   [
+    "water blue",
+    "#2c7fd4"
+   ],
+   [
+    "leaf green",
+    "#57a639"
+   ]
+  ],
+  "kit": "a ring of five palm-sized glowing discs, each bearing one simple picture: a flame, a water drop, a leaf, a stone and a metal bar",
+  "variant": "five circling seals",
+  "work": "Artistry: performs dramatic element shows with coloured flame and dancing water on the tavern stage",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-3",
+  "name": "Korean gentle-weather mage",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A contented Korean weather mage who calls a warm breeze, soft rain and a longer rest.",
+  "personality": "relaxed, contented, kind, unhurried",
+  "expression": "sleepy, contented smile",
+  "face": "a Korean face, light tan skin, a round-cheeked heart shape with a soft low-bridged nose and full lips; relaxed grey-brown eyes under heavy smooth lids and soft straight brows; ash-brown hair in long loose waves past the shoulders, a small bone bead tied into one lock",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, soft arms and a smooth light tan back",
+  "mark": "",
+  "heightCm": 160,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-back wrap with a long skirt",
+  "clothes": "a loose rain-blue wool wrap top edged in cream fur, crossed over the front and tied at the neck and waist, sleeves wide to the elbow, the back open to the waist, a long soft-moss skirt sitting low under a braided hide belt with bone beads, cream fur-topped soft boots",
+  "palette": [
+   [
+    "rain blue",
+    "#8db3d1"
+   ],
+   [
+    "soft moss",
+    "#9aa86e"
+   ],
+   [
+    "warm cream",
+    "#f7e6cb"
+   ]
+  ],
+  "kit": "a small drifting rain cloud, a curl of warm wind and a few round mossy stones that roll after her",
+  "variant": "gentle rain cloud",
+  "work": "Nature: waters the seedbeds and tends the vegetable rows on the farm",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-4",
+  "name": "Korean eruption berserker",
+  "archetypeFamily": "berserker",
+  "twist": "A soft-spoken Korean who loses herself when earth, fire and storm wake in her blood.",
+  "personality": "soft-spoken, intense, restrained, fierce, loyal",
+  "expression": "quiet, smouldering stare",
+  "face": "a Korean face, tan skin, high wide cheekbones, a strong jaw and a straight broad-bridged nose; glowing orange-brown single-lidded eyes under thick low brows; dark red hair in a loose tangled mane to the middle of her back",
+  "body": "athletic",
+  "bodyText": "toned, powerful muscle, firm shoulders, a defined bare tan midriff, strong arms and thighs",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "armored",
+  "clothingSubtype": "iron pauldrons over hide",
+  "clothes": "two heavy basalt-dark iron pauldrons joined by a riveted iron collar over a thick laced hide bodice that ends below the ribs, bare midriff, a broad iron belt plate on a lava-red sash, a knee-length dark hide battle skirt split at both sides over fitted storm-teal breeches, iron-capped hide boots, bare upper arms and dark hide bracers",
+  "palette": [
+   [
+    "basalt",
+    "#3b3a3e"
+   ],
+   [
+    "lava",
+    "#f2481b"
+   ],
+   [
+    "storm teal",
+    "#2f8f9d"
+   ]
+  ],
+  "kit": "bare hands wreathed in jagged chunks of molten rock, bursts of fire and a teal gale",
+  "variant": "erupting molten rock",
+  "work": "Mining: breaks stone and hauls ore from the deep seams of the mine",
+  "heritage": "korean",
+  "skin": "tan",
+  "dress": "orcish"
+ }
+]

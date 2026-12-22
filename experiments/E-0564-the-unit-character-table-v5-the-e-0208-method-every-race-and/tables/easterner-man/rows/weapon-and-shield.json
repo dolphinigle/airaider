@@ -15,7 +15,7 @@
   "mark": "",
   "heightCm": 184,
   "bulge": "none",
-  "clothingFamily": "armored",
+  "clothingFamily": "armored, heavy",
   "clothingSubtype": "scale armour, closed ceremonial",
   "clothes": "closed imperial-bronze scale cuirass moulded to his huge chest, a wide ritual gold collar, rounded scale pauldrons, vermilion sleeves under bronze bracers, a jet belt with a plain bronze buckle, bronze-plated thigh guards over jet trousers, jet boots with bronze shin plates; only his face and hands show",
   "palette": [
@@ -55,7 +55,7 @@
   "mark": "",
   "heightCm": 185,
   "bulge": "none",
-  "clothingFamily": "armored",
+  "clothingFamily": "armored, light",
   "clothingSubtype": "quilted cotton armour with a belly plate",
   "clothes": "thick quilted blue-grey cotton armour coat to mid-thigh, fitted round his big belly, a round dull-mustard lacquered belly plate held by wide mustard straps, a soft padded dark-moss neck guard worn open at the throat, quilted short sleeves over bare thick forearms, loose dark-moss trousers tied at the shins, sturdy cloth boots",
   "palette": [
@@ -135,9 +135,9 @@
   "mark": "",
   "heightCm": 182,
   "bulge": "none",
-  "clothingFamily": "military",
-  "clothingSubtype": "fitted infantry officer's greatcoat with fur",
-  "clothes": "deep violet-blue double-breasted officer's coat to the knee, tailored close over his broad chest and belted at the waist in dark leather, a thick wolf-fur collar and fur-edged cuffs, signal-gold shoulder clasps and buttons, the collar open at the throat, slim violet-blue trousers with a gold side stripe, tall fur-topped dark leather boots, fitted leather gloves",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "full plate, frontline officer's plate, northern dress",
+  "clothes": "violet-blue enamelled full plate cut as trim as an officer's uniform, a breastplate shaped to his broad chest and narrow waist with two straight rows of signal-gold rivets down the front, squared three-layer shoulder plates rimmed in gold, full arm plates and fingered gauntlets, thigh and shin plates with a gold stripe down the outer side, plated boots; a thick wolf-fur collar around the open neck and a dark leather sword belt at the waist; the head bare",
   "palette": [
    [
     "commander violet-blue",

@@ -1,0 +1,202 @@
+[
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-1",
+  "name": "Japanese pawnbroker",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A dry Japanese pawnbroker who believes no sad story and always pays exactly what he promised.",
+  "personality": "dry, sceptical, sharp-eyed, honest",
+  "expression": "one brow raised, a faint unimpressed half-smile",
+  "face": "a Japanese face with fair skin, a straight narrow nose, angular cheekbones and a clean-shaven firm jaw; sharp brown single-lidded eyes under straight dark brows; dark violet-black hair of medium length swept to one side, the nape cut short",
+  "body": "hunk",
+  "bodyText": "broad-shouldered, trim-waisted muscular build, firm full chest, strong forearms, fair skin",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted short coat, tight trousers",
+  "clothes": "a dark plum double-breasted short coat cut close over the chest and waist, with a padded crossover collar striped in rice gold, two rows of small gold knot buttons and narrow cuffs; slim cool-grey trousers fitted along the thighs; plain black split-toed ankle boots; covered to the neck, the muscular build clear under the cloth",
+  "palette": [
+   [
+    "rice gold",
+    "#d6b65e"
+   ],
+   [
+    "dark plum",
+    "#43243f"
+   ],
+   [
+    "cool grey",
+    "#9097a1"
+   ]
+  ],
+  "kit": "a round brass-rimmed eyeglass on a fine cord and a small pair of brass hand scales",
+  "variant": "eyeglass and scales",
+  "work": "Negotiation: values pledged goods and settles fair loans at the trading house",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-2",
+  "name": "Korean supply officer",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A blunt Korean supply officer who buys grain, boots and peace at the lowest honest price.",
+  "personality": "blunt, practical, unsentimental, fair",
+  "expression": "a level, hard stare, mouth set firm",
+  "face": "a Korean face with light tan skin, high wide cheekbones, a strong straight nose and a heavy square jaw; hard black single-lidded eyes under thick low brows; black hair tied up in a knot under his hat, a short dense black beard",
+  "body": "hunk",
+  "bodyText": "tall, solid soldier's build, wide shoulders, thick chest, firm waist and long strong legs, light tan skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "cavalry officer's coat, fitted",
+  "clothes": "a bottle-green officer's coat buttoned to the throat, fitted over the chest and falling to the knee in split riding skirts with brick-orange lining; a wide black belt with a brass buckle, brass shoulder studs and black bracers; dark fitted trousers in tall black boots; a low black felt hat with a round brim and a brick-orange cord under the chin",
+  "palette": [
+   [
+    "bottle green",
+    "#1f4d3a"
+   ],
+   [
+    "brass",
+    "#bf9a45"
+   ],
+   [
+    "brick orange",
+    "#c9603a"
+   ]
+  ],
+  "kit": "a heavy leather purse closed with a plain wax seal and a brass-hooked beam scale for weighing grain",
+  "variant": "purse and beam scale",
+  "work": "Negotiation: buys the company's grain, boots and stores in bulk at the trading house",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-3",
+  "name": "Chinese silk-seller showman",
+  "archetypeFamily": "showman",
+  "twist": "A booming Chinese silk seller who turns every market stall into a stage and loves haggling.",
+  "personality": "loud, merry, confident, persuasive, generous",
+  "expression": "a huge open grin, gold fang flashing, brows high",
+  "face": "a Chinese face with light tan skin, full ruddy cheeks, a broad rounded nose and a strong wide jaw; merry brown eyes with laugh lines at the corners; a glossy black moustache curled up at the ends; black hair in a thick, shining braid looped up behind his head; one bright gold fang in his grin",
+  "body": "musclegut",
+  "bodyText": "massive shoulders and arms, heavy chest, big muscles with a big round firm belly, light tan skin",
+  "mark": "fang or ear: one bright gold fang",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cropped buttoned jacket, bare belly",
+  "clothes": "a cropped royal violet silk jacket patterned with tangerine paw-and-flower roundels, buttoned across the chest with big tangerine knots and ending at the ribs, short wide bell-shaped sleeves lined in tangerine, his big round belly fully bare, wide mint silk trousers sitting below the belly on a tangerine cord with small brass bells at one hip, soft violet shoes with curled toes",
+  "palette": [
+   [
+    "royal violet",
+    "#6b35a6"
+   ],
+   [
+    "tangerine",
+    "#f28a2e"
+   ],
+   [
+    "mint",
+    "#a8e0c4"
+   ]
+  ],
+  "kit": "rolled bolts of patterned silk and a brass hand bell",
+  "variant": "silk bolts and bell",
+  "work": "Negotiation: sells silk and fine cloth to crowds of buyers at the trading house",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-4",
+  "name": "Korean noble-house trade clerk",
+  "archetypeFamily": "ambitious",
+  "twist": "An ambitious Korean trade clerk who studies every noble house and plans to outrank them all.",
+  "personality": "ambitious, polished, observant, disciplined",
+  "expression": "chin lifted, a cool, confident small smile",
+  "face": "a Korean face, a grown man in his late twenties, with clear fair skin, a slim high-bridged nose, refined cheekbones and a clean-shaven tapered jaw; keen blue-grey single-lidded eyes under neat slanting brows; sleek ash-blond hair in a precise side part, short at the sides",
+  "body": "lean",
+  "bodyText": "lean, upright build with light defined muscle, straight shoulders, a narrow waist and long legs, fair skin",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "steward's court jacket, fitted",
+  "clothes": "a slim ivory trade court jacket cut tight to the waist, with peacock-teal side panels and a high teal collar, a slanting row of silver leaf-shaped buttons and fine silver vine stitching on the cuffs; a narrow teal belt; pressed ivory trousers fitted to the leg; polished teal ankle boots; ivory gloves",
+  "palette": [
+   [
+    "ivory",
+    "#f0ead8"
+   ],
+   [
+    "peacock teal",
+    "#0f6f78"
+   ],
+   [
+    "silver",
+    "#bcc3ca"
+   ]
+  ],
+  "kit": "a slim teal leather contract case with silver corners and a silver hand seal bearing a plain leaf mark",
+  "variant": "contract case and seal",
+  "work": "Negotiation: drafts and closes trade contracts with noble houses at the trading house",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-5",
+  "name": "Japanese salt-and-fish trader",
+  "archetypeFamily": "lazy slacker",
+  "twist": "An easy-going Japanese salt and fish trader who lets long silences do his bargaining.",
+  "personality": "easy-going, patient, unhurried, quietly shrewd",
+  "expression": "half-closed eyes, a slow, sleepy smile",
+  "face": "a Japanese face with sun-warmed light tan skin, a broad soft nose, round cheeks and a wide, relaxed mouth; sleepy brown heavy-lidded eyes under thick soft brows; brown hair in a messy bun with loose strands around the ears, a full soft brown beard",
+  "body": "bear",
+  "bodyText": "big, heavy-set bear build, thick arms, broad soft chest and a sturdy round middle, light tan skin",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "loose robe with shawl",
+  "clothes": "a loose calf-length cotton beach robe in wide sea-foam and cream stripes, crossed over at the chest and tied with a driftwood-brown cord, its roomy sleeves reaching the forearms; a sun-faded red fringed shawl knotted around the shoulders; loose driftwood-brown linen trousers; plaited straw sandals on bare feet",
+  "palette": [
+   [
+    "sea-foam",
+    "#a6d5c8"
+   ],
+   [
+    "sun-faded red",
+    "#cc6a57"
+   ],
+   [
+    "driftwood",
+    "#a38f74"
+   ]
+  ],
+  "kit": "small plump sacks of sea salt, a string of dried fish and a little wooden scoop",
+  "variant": "salt sacks and scoop",
+  "work": "Negotiation: trades salt and dried fish with merchants at the trading house",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "southern"
+ }
+]

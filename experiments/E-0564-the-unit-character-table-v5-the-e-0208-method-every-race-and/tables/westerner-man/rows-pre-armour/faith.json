@@ -1,0 +1,162 @@
+[
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-1",
+  "name": "Roman shrine guard",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A solemn Roman shrine guard who prays once, plants his feet and lets nothing pass.",
+  "personality": "solemn, steadfast, patient, protective",
+  "expression": "level, unshaken gaze, mouth closed and calm",
+  "face": "a Roman face with fair skin, a strong high-bridged nose, a broad square jaw and deep-set hazel eyes under straight heavy brows; long chestnut hair tied low at the nape, a full chestnut beard in one thick braid with a bronze ring",
+  "body": "bara",
+  "bodyText": "massive sculpted build, fair skin, huge shoulders, thick arms, heavy chest and hard defined abs",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "scale armour with a fur-trimmed mantle",
+  "clothes": "plain dark iron scale shirt fitted over a heavy chest, knee-length poppy-red wool tunic showing below it, short pale sky-blue wool mantle trimmed with dark fur across both shoulders, wide dark leather belt, iron forearm guards, dark wool leg wraps and sturdy boots",
+  "palette": [
+   [
+    "dark iron",
+    "#33383d"
+   ],
+   [
+    "poppy red",
+    "#e0452f"
+   ],
+   [
+    "pale sky blue",
+    "#9ccbee"
+   ]
+  ],
+  "kit": "a shoulder-high bronze standard topped with a plain sunburst disc, raising a broad golden prayer ward",
+  "variant": "ward standard",
+  "work": "crafting: shapes planks and turns wooden bowls in the workshop",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-2",
+  "name": "European cathedral canon",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A strict European canon who keeps every vow, every hour and every candle in perfect order.",
+  "personality": "strict, precise, disciplined, dutiful",
+  "expression": "cool, appraising stare with one brow slightly raised",
+  "face": "a European face with pale skin, high sharp cheekbones, a straight narrow nose, a clean-shaven angular jaw and cool blue eyes with long dark lashes; dark brown hair combed flat in an exact side parting",
+  "body": "hunk",
+  "bodyText": "trained, well-cut build, pale skin, square shoulders, firm chest, flat hard stomach and a narrow waist",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted hip-length cassock",
+  "clothes": "black hip-length cassock jacket cut close to the chest and waist, one straight row of small black buttons, stiff white stand collar, narrow vesper-purple piping and a purple silk waist sash, sharply pressed black trousers, white gloves, polished black shoes",
+  "palette": [
+   [
+    "cassock black",
+    "#1d1c22"
+   ],
+   [
+    "collar white",
+    "#fcfcf8"
+   ],
+   [
+    "vesper purple",
+    "#7a3f95"
+   ]
+  ],
+  "kit": "a thick black prayer book with silver corners and a plain cover, on a fine silver chain, its pages shedding soft violet prayer light",
+  "variant": "chained prayer book",
+  "work": "leadership: steward who sets the duty rounds and keeps the household in order",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-3",
+  "name": "European miracle hermit",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A bashful European hermit whose prayers work miracles and who wishes someone else could do it.",
+  "personality": "bashful, kind, modest, dependable",
+  "expression": "shy, crooked smile with a warm blush",
+  "face": "a European face with fair rosy skin, full cheeks, a broad rounded nose, soft thick brows and gentle hazel eyes with laugh lines; a tousled ring of chestnut curls around a small bare crown, a big bushy chestnut beard",
+  "body": "bear",
+  "bodyText": "big, heavy, strong build, fair rosy skin, thick arms, broad soft chest and a solid round belly",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "baggy hooded friar's habit",
+  "clothes": "baggy ankle-length brown wool friar's habit with wide sleeves and a deep hood lying back on the shoulders, thick pale straw-coloured rope belt knotted under the belly, soft mint-green linen scarf tucked into the neck, worn leather sandals",
+  "palette": [
+   [
+    "friar brown",
+    "#7a5638"
+   ],
+   [
+    "straw rope",
+    "#e6d39a"
+   ],
+   [
+    "soft mint",
+    "#6fd0a8"
+   ]
+  ],
+  "kit": "a palm-sized wooden icon painted with a simple rising sun, giving off gentle mint-green miracle light",
+  "variant": "wooden icon",
+  "work": "alchemy: boils soap and blends herb salves in the workshop",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-4",
+  "name": "Roman penitent battle monk",
+  "archetypeFamily": "berserker",
+  "twist": "A humble Roman penitent monk whose whispered prayers become a roar when the innocent are struck.",
+  "personality": "humble, quiet, fierce, compassionate, wrathful in battle",
+  "expression": "lowered brows and a burning, barely held stare",
+  "face": "a Roman face with fair skin, a strong aquiline nose, hollowed cheeks, a heavy jaw and intense green eyes under thick low brows; dark brown hair cropped close to the skull, a short rough dark beard",
+  "body": "bara",
+  "bodyText": "powerful labourer's build, fair skin, bare slab-like chest, thick neck and forearms, broad back and deeply cut abs",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "ragged monk's robe, bare torso",
+  "clothes": "torn indigo monk's robe fallen from the shoulders and hanging in heavy folds from the waist to the shins, chest, back and arms fully bare, frayed bleached vow cords knotted around the waist with their broken ends loose, faded orange cloth wraps on both forearms, bare feet in rope sandals",
+  "palette": [
+   [
+    "monk indigo",
+    "#2f3358"
+   ],
+   [
+    "fervour orange",
+    "#f0a04a"
+   ],
+   [
+    "bleached cord",
+    "#e9e3cf"
+   ]
+  ],
+  "kit": "a heavy iron chain ending in a small iron relic casket, its links lit by orange battle-prayer fire",
+  "variant": "iron relic chain",
+  "work": "mining: breaks and hauls stone in the quarry",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ }
+]

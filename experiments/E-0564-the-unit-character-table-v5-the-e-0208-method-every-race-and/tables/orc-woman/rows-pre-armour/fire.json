@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-1",
+  "name": "Orc hearth-flame guardian",
+  "archetypeFamily": "sweetheart",
+  "twist": "A gentle orc whose small hearth flames warm cold hands and turn away cruel ones.",
+  "personality": "gentle, caring, patient, quietly brave",
+  "expression": "a soft, welcoming smile with warm, steady eyes",
+  "face": "soft moss-green skin with a warm glow on the cheeks, a heart-shaped adult face, full lips over two small neat ivory tusks, a short rounded nose, long pointed ears, gently arched brows, large orange-brown eyes, warm auburn hair in a loose low bun with wavy strands falling at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, soft moss-green shoulders and smooth, softly strong arms",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare-shouldered shawl-dress with an open upper back",
+  "clothes": "a soft hearth-orange wool shawl-dress wrapped across the chest and draped low around the upper arms, leaving the shoulders, collarbones and upper back bare, held by a broad laced cinder-brown bodice belt, over a long full skirt layered in orange and warm rose, with flat brown leather ankle boots",
+  "palette": [
+   [
+    "hearth orange",
+    "#f28c38"
+   ],
+   [
+    "warm rose",
+    "#e9a3a0"
+   ],
+   [
+    "cinder brown",
+    "#593a30"
+   ]
+  ],
+  "kit": "a wide brown clay bowl holding a cluster of small golden hearth flames",
+  "variant": "clay-bowl hearth flames",
+  "work": "cooking: simmers soups and stews over the kitchen hearth and serves them hot in the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-2",
+  "name": "Orc blue-flame scholar",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A reclusive orc who studies flame colours and talks eagerly about the hottest blue ones.",
+  "personality": "reclusive, curious, eager, absent-minded, precise",
+  "expression": "bright, absorbed eyes and a small, excited half-smile",
+  "face": "pale grey-green skin, a long fine-boned adult face with high cheekbones and a narrow straight nose, two slim short tusks, long pointed ears, faint tired shadows under bright blue eyes, round brass-rimmed spectacles, messy collarbone-length black hair with one vivid blue streak beside the face",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle, pale grey-green skin, long slim neck and forearms",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "scholar's work smock",
+  "clothes": "a loose singed-cream scholar's smock to the shins with browned, scorched hems, a wide open collar and sleeves pushed to the elbows, loosely belted with a copper-green sash, over a flame-blue high-necked linen shirt and straight dark trousers, with thick copper-green leather gloves and plain buckled shoes",
+  "palette": [
+   [
+    "flame blue",
+    "#2a7fff"
+   ],
+   [
+    "singed cream",
+    "#e8d9b5"
+   ],
+   [
+    "copper salt green",
+    "#3fae8a"
+   ]
+  ],
+  "kit": "a narrow, intensely hot blue flame conjured from the glove, and a belt rack of small unlabelled glass jars of coloured metal salts",
+  "variant": "salt-fed blue flame",
+  "work": "alchemy: distils lamp oils and heats potions at an exact flame in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-3",
+  "name": "Orc fire-burst leaper",
+  "archetypeFamily": "genki",
+  "twist": "A whooping orc who rides her own fire bursts across the field and lands laughing.",
+  "personality": "loud, fearless, tireless, cheerful, impulsive",
+  "expression": "a wide open-mouthed grin with blazing, excited eyes",
+  "face": "bright green skin, a broad-cheeked adult face with a strong chin, a wide grin showing two short sturdy tusks, a slightly upturned nose, long pointed ears with small brass hoops, thick lively red brows, vivid yellow eyes, spiky hair in a high tail fading from red at the roots to yellow at the tips",
+  "body": "curvy",
+  "bodyText": "a springy hourglass figure, a full bust, a firm waist, round hips and powerful thighs, bright green skin, toned bare forearms",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "quilted one-piece fighting suit",
+  "clothes": "a close-fitted rocket-red quilted cloth one-piece with short sleeves and full-length legs, laced up the front to an open collar, hot-yellow piping along the seams, a wide cobalt-grey leather belt, fingerless cobalt-grey leather gloves and heavy knee-high buckled boots with thick scorched soles",
+  "palette": [
+   [
+    "rocket red",
+    "#ff4326"
+   ],
+   [
+    "hot yellow",
+    "#ffc400"
+   ],
+   [
+    "cobalt grey",
+    "#4b5a78"
+   ]
+  ],
+  "kit": "roaring red-and-yellow bursts of fire from the palms and boot soles",
+  "variant": "propelling fire bursts",
+  "work": "smithing: pumps the great bellows and brings iron bars to forging heat at the forge"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-4",
+  "name": "Orc fire-wheel outlaw",
+  "archetypeFamily": "delinquent",
+  "twist": "A loud, grinning orc outlaw, once a charcoal burner, who sends wheels of fire rolling at her enemies.",
+  "personality": "rowdy, bold, defiant, loyal to her own",
+  "expression": "a cocky, toothy grin with a challenging stare",
+  "face": "deep green skin with a smudge of soot on one cheek, a strong square-jawed adult face, a broad nose, full dark lips parted by two thick upturned tusks, long pointed ears with iron rings, heavy slanted brows, hooded bright orange eyes, long wild ash-blonde tangles falling past the shoulders",
+  "body": "voluptuous",
+  "bodyText": "tall and powerful, a very full bust, wide hips and soft strong thighs, deep green skin, a bare softly muscled waist and strong arms",
+  "mark": "",
+  "heightCm": 185,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "backless leather bib apron over short breeches",
+  "clothes": "a thick soot-grey leather bib apron worn alone as a top, its broad front covering from collarbone to upper thigh with a curling, scorched edge, buckled behind the neck and again at the waist with lava-orange straps, the back and sides fully bare, over short charred-red hide breeches, one long soot-grey forge glove and rugged iron-buckled boots to mid-calf; shoulders, arms, back and thighs bare",
+  "palette": [
+   [
+    "soot grey",
+    "#7f7b78"
+   ],
+   [
+    "lava",
+    "#ff5500"
+   ],
+   [
+    "charred red",
+    "#3a1014"
+   ]
+  ],
+  "kit": "spinning knee-high wheels of lava-orange fire and a short iron charcoal rake hooked to the belt",
+  "variant": "rolling fire wheels",
+  "work": "mining: digs and hauls coal from the seams for the camp's forges"
+ }
+]

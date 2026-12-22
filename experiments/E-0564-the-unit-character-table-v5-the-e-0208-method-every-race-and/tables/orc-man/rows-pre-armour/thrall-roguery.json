@@ -1,0 +1,229 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-1",
+  "name": "Orc wine-estate lord thrall",
+  "archetypeFamily": "gentleman",
+  "twist": "A courteous old orc lord who pours wine for Salon guests with perfect, unbroken manners.",
+  "personality": "courteous, dignified, patient, proud",
+  "expression": "a gracious, composed half-smile with a level gaze",
+  "face": "distinguished grey-jade orc skin, a long strong face with fine lines at the eyes, a straight nose, pointed ears, medium polished ivory tusks, wavy silver hair combed back from a high forehead, a neat silver moustache over a clean-shaven jaw, gracious brown eyes",
+  "body": "mature",
+  "bodyText": "a tall, broad-shouldered older man's build, firm chest and solid waist, strong hands, grey-jade skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long house coat",
+  "clothes": "a long, loose faded-claret velvet house coat to the calves with frayed pearl-grey satin lapels and rubbed elbows, over a yellowed old-ivory shirt with a soft open collar, wide pearl-grey trousers and scuffed black house shoes",
+  "palette": [
+   [
+    "faded claret",
+    "#7a3d4c"
+   ],
+   [
+    "pearl grey",
+    "#a8a6a5"
+   ],
+   [
+    "old ivory",
+    "#dccfb1"
+   ]
+  ],
+  "kit": "a crystal wine decanter half full of red wine",
+  "variant": "crystal wine decanter",
+  "work": "Roguery: pours wine and keeps guests company as a courtier in the Salon",
+  "disposition": "Captured noble",
+  "before": "A lord who hosted great dinners at his vineyard estate",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A thin, rough dark-iron manacle on each wrist, the two joined by a short chain, and a hinged iron collar round the neck, its front smooth and plain all the way round.",
+  "jobPiece": "a crystal wine decanter",
+  "keepsake": "a plain carved ivory cuff button from his old dinner coat, sewn on one sleeve"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-2",
+  "name": "Orc escape-artist thrall",
+  "archetypeFamily": "sly rogue",
+  "twist": "A nimble orc escape artist who delights Salon guests with charm and watches every lock.",
+  "personality": "sly, charming, quick-witted, watchful",
+  "expression": "a sly, one-sided smile with narrowed, watching eyes",
+  "face": "smooth emerald orc skin, a lean handsome face with sharp cheekbones and a pointed chin, long pierced ears with small silver rings, sharp little tusks, asymmetric black hair cropped short on one side and falling to the jaw on the other with one purple lock, arched black brows, sly lime-green eyes",
+  "body": "hunk",
+  "bodyText": "a supple, well-cut muscular build, defined shoulders and arms, a narrow waist, long legs, smooth emerald skin",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide stage suit",
+  "clothes": "a scuffed midnight-purple hide stage suit, a high-necked jerkin and close trousers laced with dust-silver cord down both sides so slim lines of skin show, one sleeve torn away to bare the whole arm, a faded scarlet cloth sash wound flat at the waist, soft worn cloth shoes",
+  "palette": [
+   [
+    "scuffed purple",
+    "#4a3a5e"
+   ],
+   [
+    "dust silver",
+    "#9a9aa1"
+   ],
+   [
+    "faded scarlet",
+    "#a94c47"
+   ]
+  ],
+  "kit": "a fan of old playing cards painted with small pictures",
+  "variant": "picture playing cards",
+  "work": "Roguery: charms guests with card games and lively talk as a courtier in the Salon",
+  "disposition": "Schemer",
+  "before": "An escape artist in a travelling theatre company",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A riveted dark-iron collar with a short chain from each side up to an iron cuff on each wrist, holding both wrists close to the collar, and a separate rough iron cuff on each ankle.",
+  "jobPiece": "a fan of picture playing cards",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-3",
+  "name": "Orc tea-master thrall",
+  "archetypeFamily": "cool guy",
+  "twist": "A composed orc tea master who sits with lonely Salon guests and honours his master's house.",
+  "personality": "composed, attentive, loyal, quiet",
+  "expression": "a calm, steady look with the faintest warm smile",
+  "face": "matte olive-jade orc skin, a clean square-jawed face with a straight nose and full lower lip, pointed ears, short smooth tusks, thick dark-brown hair half tied back with the rest falling to the shoulders, straight dark brows, quiet slate-grey eyes",
+  "body": "hunk",
+  "bodyText": "a tall, balanced muscular build, broad shoulders, a firm chest, a trim waist, strong calves, matte olive-jade skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short-sleeved smoke-green wrap tunic of frayed, mended cloth folded close across the chest, with an unbleached linen edge at the neck, a narrow tea-brown cloth belt, straight unbleached linen trousers cut off ragged at the calf, flat woven straw sandals",
+  "palette": [
+   [
+    "smoke green",
+    "#75826e"
+   ],
+   [
+    "tea brown",
+    "#7a5a41"
+   ],
+   [
+    "unbleached linen",
+    "#d2c6ab"
+   ]
+  ],
+  "kit": "a small round clay teapot",
+  "variant": "clay teapot",
+  "work": "Roguery: serves tea and gives lonely guests quiet company as a courtier in the Salon",
+  "disposition": "Devoted",
+  "before": "A tea master who ran a small mountain teahouse",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a small clay teapot",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-4",
+  "name": "Orc bath-house greeter thrall",
+  "archetypeFamily": "golden himbo",
+  "twist": "A cheerful, trusting orc bath-house greeter who flexes for Salon guests whenever they ask him.",
+  "personality": "cheerful, trusting, friendly, eager to please",
+  "expression": "a wide, sunny grin with bright, open eyes",
+  "face": "glowing golden-green orc skin, a broad handsome face with a strong chin and dimpled cheeks, pointed ears, large white tusks, sun-bleached blond hair in a short ponytail with a few loose strands at the brow, thick blond brows, happy aqua eyes",
+  "body": "bara",
+  "bodyText": "a huge sculpted build, a massive bare chest, thick arms, sharply cut abs, powerful thighs, glowing golden-green skin",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with breeches",
+  "clothes": "bare chest, arms and midriff, a loose, fraying gold-thread ribbon round the neck, tight faded-turquoise satin breeches to the knee with a flat warm-tan cloth waistband and worn, patched knees, bare feet",
+  "palette": [
+   [
+    "faded turquoise",
+    "#5fa39f"
+   ],
+   [
+    "thread gold",
+    "#bf9d55"
+   ],
+   [
+    "warm tan",
+    "#b58c67"
+   ]
+  ],
+  "kit": "a round wooden tray of grapes, figs and peaches",
+  "variant": "fruit tray",
+  "work": "Roguery: welcomes guests, serves fruit and shows off his strength as a courtier in the Salon",
+  "disposition": "Docile",
+  "before": "A greeter at a busy city bath house",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A broad flat collar of rough hide round the neck, its front smooth and plain all the way round.",
+  "jobPiece": "a wooden tray of fruit",
+  "keepsake": "",
+  "lowerGarment": "tight faded-turquoise satin breeches"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-5",
+  "name": "Orc inn-host thrall",
+  "archetypeFamily": "daddy",
+  "twist": "A warm, easygoing older orc Salon companion who listens to weary guests and makes them feel at home.",
+  "personality": "warm, easygoing, patient, steady, kind",
+  "expression": "a soft, crinkle-eyed smile, calm and unhurried",
+  "face": "a weathered, ruggedly handsome older orc face with olive-green skin, a broad rounded nose, deep laugh lines and a strong square jaw; short tusks worn smooth and blunt; silver-grey hair cut short at the sides and swept back on top, a neat short full silver beard; kind crinkled brown eyes under thick silver brows",
+  "body": "mature",
+  "bodyText": "a firm, broad-shouldered older build with a solid chest and strong forearms, weathered olive-green skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a faded honey brocade waistcoat with worn silver buttons, scuffed and patched at one pocket, left unbuttoned over a bare chest, slim dusk-plum wool trousers frayed at the hems, soft scuffed plum cloth shoes; chest, arms and shoulders bare",
+  "palette": [
+   [
+    "faded honey",
+    "#b99556"
+   ],
+   [
+    "dusk plum",
+    "#5e4a5c"
+   ],
+   [
+    "worn silver",
+    "#9a9ca0"
+   ]
+  ],
+  "kit": "a small glazed clay bowl of sugared dates",
+  "variant": "bowl of sugared dates",
+  "work": "Roguery: keeps weary Salon guests company with easy talk and sweets",
+  "disposition": "Enduring",
+  "before": "A roadside inn host who sat up with tired travellers",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A narrow plaited rawhide collar sits close round his thick neck, its front smooth and plain all the way round.",
+  "jobPiece": "a small bowl of sugared dates",
+  "keepsake": "a tiny worn silver locket on a fine chain",
+  "lowerGarment": ""
+ }
+]

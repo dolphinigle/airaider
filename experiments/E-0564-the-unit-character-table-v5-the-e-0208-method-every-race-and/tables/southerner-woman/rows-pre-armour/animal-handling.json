@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-1",
+  "name": "Desert camel keeper",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A calm Desert camel keeper who handles the biggest bulls with quiet patience.",
+  "personality": "calm, patient, steady, protective",
+  "expression": "serene, level gaze, faint knowing smile",
+  "face": "a Desert face, warm brown skin, dark almond eyes lined with kohl, a high-bridged nose, strong straight brows, full lips, long black hair falling from under a loosely wrapped deep teal headscarf",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth warm brown arms and sides",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-sided robe over a band",
+  "clothes": "long sleeveless sand-rose cotton robe open down both sides from armpit to hip, showing a deep teal wrapped breast band and bare brown sides, loose charcoal trousers gathered at the ankle, braided leather belt, soft leather sandals",
+  "palette": [
+   [
+    "sand rose",
+    "#d6a690"
+   ],
+   [
+    "deep teal",
+    "#1d5c63"
+   ],
+   [
+    "charcoal",
+    "#3a3a3a"
+   ]
+  ],
+  "kit": "long hooked wooden camel cane and a braided nose-rope lead",
+  "variant": "hooked camel cane",
+  "work": "Animal Handling: keeping and calming the camp's bull camels",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-2",
+  "name": "Island turtle keeper",
+  "archetypeFamily": "genki",
+  "twist": "A cheerful Island turtle keeper who tends the hatchlings on the sand with bright energy.",
+  "personality": "bright, tireless, loud, caring",
+  "expression": "wide open grin, sparkling eyes",
+  "face": "a Polynesian islander face, sun-tanned golden skin, hazel eyes, a broad soft nose, round full cheeks, light freckles over the nose, messy short sun-streaked brown curls",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, sun-tanned golden shoulders and long bare legs",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped vest with short kilt",
+  "clothes": "sea-green laced leather vest cropped at the ribs over a bare midriff, short sunshine-yellow pleated linen kilt over shorts, shell anklets, barefoot",
+  "palette": [
+   [
+    "sea green",
+    "#2e9b80"
+   ],
+   [
+    "sunshine",
+    "#f6d046"
+   ],
+   [
+    "sand",
+    "#e8d6b0"
+   ]
+  ],
+  "kit": "shallow woven palm basket holding baby sea turtles, and a small wooden sand scoop",
+  "variant": "hatchling basket",
+  "work": "Animal Handling: tending the zoo's sea turtles and their hatchlings",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-3",
+  "name": "Tribal horse breaker",
+  "archetypeFamily": "scary softie",
+  "twist": "A hard-staring Tribal horse breaker who tames wild mounts and is soft-hearted underneath.",
+  "personality": "fierce, gruff, gentle underneath, fearless",
+  "expression": "hard narrow stare, a blush she hides",
+  "face": "a Tribal East African face, deep brown skin, amber eyes under heavy straight brows, high sharp cheekbones, a strong jaw, a wide mouth, long thick braids bound back with a leather cord",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, deep brown skin over a bare midriff",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "fur mantle over a breast band",
+  "clothes": "a short smoke-grey wolf-pelt shoulder mantle clasped with a bone toggle over a cream-yellow hide breast band strung with bone beads, bare midriff, close red-orange hide riding leggings laced up the outside of the leg, fur-topped soft boots",
+  "palette": [
+   [
+    "smoke",
+    "#6f6f6f"
+   ],
+   [
+    "cream yellow",
+    "#f2e2a0"
+   ],
+   [
+    "red-orange",
+    "#d9532c"
+   ]
+  ],
+  "kit": "thick braided rope halter and a coiled breaking line",
+  "variant": "braided rope halter",
+  "work": "Animal Handling: breaking and gentling wild horses for the stable",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-4",
+  "name": "Indian elephant keeper",
+  "archetypeFamily": "onee-san",
+  "twist": "A gracious Indian elephant keeper who raises the orphan calves and speaks to them warmly.",
+  "personality": "warm, teasing, capable, motherly",
+  "expression": "soft teasing smile, half-lidded warm eyes",
+  "face": "an Indian face, rich brown skin, large dark eyes under thick arched brows, a straight fine nose with a small gold stud, full lips, a soft rounded chin, long black hair in a loose heavy plait over one shoulder",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, rich brown skin on bare arms and calves",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-sided tunic",
+  "clothes": "knee-length saffron cotton tunic with sides open to the waist showing brown hips, a leaf-green sash tied low, short cream dhoti trousers wrapped above the knee, brass anklets, barefoot",
+  "palette": [
+   [
+    "saffron",
+    "#e9971d"
+   ],
+   [
+    "leaf green",
+    "#4f8f3b"
+   ],
+   [
+    "cream",
+    "#f6ecd6"
+   ]
+  ],
+  "kit": "brass-tipped ankus hook and a bundle of sugarcane",
+  "variant": "ankus and sugarcane",
+  "work": "Animal Handling: raising and feeding the zoo's orphan elephant calves",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-5",
+  "name": "Mediterranean pigeon-loft mistress",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A haughty Mediterranean lady who breeds the company's carrier pigeons and insists hers fly fastest.",
+  "personality": "proud, refined, demanding, secretly doting",
+  "expression": "chin raised, cool superior half-smile",
+  "face": "a Mediterranean face, light olive skin, green eyes with long lashes, a fine aquiline nose, sharp elegant cheekbones, a small beauty mark under one eye, dark glossy hair in a neat braid pinned into a coil at the nape",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, light olive skin at the throat and wrists",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "laced stable bodice with a divided riding skirt",
+  "clothes": "a sleeveless plum-brown leather stable bodice laced close at the front over a buff silk blouse with a high ruffled collar and a dusty-teal ribbon at the throat, a full buff riding skirt divided for the saddle, tall polished brown boots, buff leather gloves",
+  "palette": [
+   [
+    "plum brown",
+    "#5c3a4a"
+   ],
+   [
+    "buff",
+    "#d9c3a0"
+   ],
+   [
+    "dusty teal",
+    "#6aa3a3"
+   ]
+  ],
+  "kit": "a white carrier pigeon in a small wicker carrier and a silver feeding cup",
+  "variant": "pigeon carrier",
+  "work": "Animal Handling: breeding and training the company's carrier pigeons",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "western"
+ }
+]

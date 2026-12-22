@@ -1,0 +1,245 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-1",
+  "name": "Tribal keeper of songs thrall",
+  "archetypeFamily": "ancient sage",
+  "twist": "A wise old Tribal keeper of songs who remembers every clan's story and shares it freely.",
+  "personality": "wise, serene, generous, patient",
+  "expression": "a calm, kindly half-smile",
+  "face": "a Tribal face, deep brown skin, white close-cropped hair and a short white beard, deep dark eyes under heavy lids, a broad soft nose, high wide cheekbones, fine laugh lines",
+  "body": "mature",
+  "bodyText": "a lean, still-strong older build, deep brown skin over wiry shoulders and long arms",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "covered",
+  "clothes": "a sleeveless bark-brown mantle of beaten bark cloth knotted at one shoulder, over a plain cream ankle-length shift, frayed at the hem, bare arms",
+  "palette": [
+   [
+    "bark brown",
+    "#87694c"
+   ],
+   [
+    "plain shift",
+    "#cfc4a8"
+   ],
+   [
+    "faded ochre",
+    "#b0874d"
+   ]
+  ],
+  "kit": "a bundle of knotted record cords in many lengths",
+  "variant": "knotted record cords",
+  "work": "Lore: curator, keeping and reciting the knotted clan records",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Serene",
+  "before": "A clan elder who kept every family's songs",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A plain grass cord tied once round his left wrist.",
+  "jobPiece": "bundle of knotted record cords",
+  "keepsake": "a faded ochre clay-bead necklace"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-2",
+  "name": "Indian palm-leaf scribe thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "A gruff, glowering Indian palm-leaf scribe who snarls at visitors yet handles every brittle old leaf tenderly.",
+  "personality": "gruff, menacing, protective, careful, secretly gentle",
+  "expression": "a low warning glare under a heavy scowl, lip curled",
+  "face": "an Indian face, warm brown skin, thick black hair in a rough low knot, a short full black beard, deep-set dark brown eyes under a heavy scowling brow, a strong hooked nose, a broad heavy jaw, full firm lips",
+  "body": "musclegut",
+  "bodyText": "a big powerful build, broad warm brown shoulders, thick heavy arms, a deep chest and a big round hard belly",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a frayed ash-blue cotton shawl blotted with ink, wound snug over his chest and both shoulders and tucked at the side, the round of his belly pressing the cloth, thick forearms bare; a long patched undyed cotton dhoti wrapped to the ankles, bare feet",
+  "palette": [
+   [
+    "faded ash blue",
+    "#6e7d90"
+   ],
+   [
+    "undyed cotton",
+    "#cdc3aa"
+   ],
+   [
+    "old brass",
+    "#a5843e"
+   ]
+  ],
+  "kit": "a bundle of palm-leaf manuscript pages tied with cord, with an iron stylus",
+  "variant": "palm-leaf pages and iron stylus",
+  "work": "Lore: scribe copying old palm-leaf manuscripts in the archive",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Menacing",
+  "before": "A palace scribe who copied old palm-leaf records",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle on his left wrist and another on his right wrist, joined by a short chain and biting into his thick forearms; a hinged iron collar round his heavy neck, its front smooth and plain all the way round.",
+  "jobPiece": "bundle of palm-leaf manuscript pages with an iron stylus",
+  "keepsake": "a small old-brass inkwell on a cord at his neck",
+  "lowerGarment": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-3",
+  "name": "Mediterranean harbour barkeep thrall",
+  "archetypeFamily": "rival",
+  "twist": "A competitive Mediterranean barkeep who must pour faster and tell better tales than anyone.",
+  "personality": "competitive, proud, quick-tongued, stubborn",
+  "expression": "a challenging, mocking sneer",
+  "face": "a Mediterranean face, light olive skin, slicked-back dark hair, a neat goatee, competitive green eyes, a strong hooked nose, thick dark brows",
+  "body": "hunk",
+  "bodyText": "a tall, broad-shouldered hunk build, olive chest and defined abs showing through the open shirt",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a faded blue linen barkeep's shirt unbuttoned to the belly with sleeves pushed up, tight dark brown trousers with a plain belt with nothing hanging from it",
+  "lowerGarment": "tight dark brown trousers with a plain belt with nothing hanging from it",
+  "palette": [
+   [
+    "faded harbour blue",
+    "#5f7a9a"
+   ],
+   [
+    "worn white",
+    "#e3ddd1"
+   ],
+   [
+    "dark brown",
+    "#4a3b31"
+   ]
+  ],
+  "kit": "a clay wine jug",
+  "variant": "wine jug",
+  "work": "Lore: barkeep, pouring wine and telling tales",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Defiant",
+  "before": "A harbour tavern keeper famed for his tales",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles, one on each wrist, joined by a short length of chain.",
+  "jobPiece": "clay wine jug",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-4",
+  "name": "Island chief's-herald thrall",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A faithful Island chief's herald who keeps his lord's lineage chants and recites them word for word.",
+  "personality": "faithful, earnest, dignified, warm",
+  "expression": "an earnest, steady gaze with a soft, proud smile",
+  "face": "an Island Polynesian face, warm brown skin, thick wavy black hair to the shoulders held back by a woven pandanus band, clean-shaven, earnest warm brown eyes, a strong straight nose, high wide cheekbones, full lips",
+  "body": "bara",
+  "bodyText": "a huge, heavily sculpted build, a broad brown chest, hard ridged abs, thick rounded shoulders and powerful arms and thighs",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "costume",
+  "clothingSubtype": "herald's feather cape",
+  "clothes": "a faded red-feather herald's cape falling to the hips, frayed and patchy, tied at the throat and open over his bare chest; a short tapa-brown bark-cloth wrap knotted at one hip, its stamped patterns worn pale; bare legs and feet",
+  "palette": [
+   [
+    "faded feather red",
+    "#a14a3e"
+   ],
+   [
+    "tapa brown",
+    "#8a6a4a"
+   ],
+   [
+    "bone",
+    "#ddd3bd"
+   ]
+  ],
+  "kit": "a short carved wooden herald's staff covered in carved figures and topped with a bone finial",
+  "variant": "carved herald's staff",
+  "work": "Lore: curator of the company's trophies and keeper of its records",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Devoted",
+  "before": "A chief's herald who chanted the royal lineage",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "short carved herald's staff",
+  "keepsake": "a carved whale-tooth pendant on a cord",
+  "lowerGarment": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-5",
+  "name": "Desert archive servant thrall",
+  "archetypeFamily": "brainwashed",
+  "twist": "A calm Desert archive servant, trained long ago, who fetches every scroll with the same smile.",
+  "personality": "calm, obedient, placid, tidy",
+  "expression": "a serene, blank smile",
+  "face": "a Desert face, sun-tanned skin, neat short black hair, clean-shaven, calm blank dark eyes, a long straight nose, a strong square jaw",
+  "body": "hunk",
+  "bodyText": "a tall, well-built hunk frame, tanned skin on broad shoulders and strong forearms",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted tunic",
+  "clothes": "a faded sand linen archivist's tunic buttoned close up to the throat and snug over the chest, worn olive sash, slim olive trousers",
+  "palette": [
+   [
+    "faded sand",
+    "#c7b28d"
+   ],
+   [
+    "worn olive",
+    "#6f6e4e"
+   ],
+   [
+    "pale ivory",
+    "#e7e0cf"
+   ]
+  ],
+  "kit": "a hide scroll case",
+  "variant": "scroll case",
+  "work": "Lore: curator, fetching and shelving the archive's scrolls",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Brainwashed",
+  "before": "A palace archive servant trained since youth",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A broad flat iron collar, its front smooth and plain all the way round, with his left wrist cuff and his right wrist cuff chained up close beneath it, and iron fetters on his left ankle and his right ankle joined by a chain.",
+  "jobPiece": "scroll case",
+  "keepsake": ""
+ }
+]

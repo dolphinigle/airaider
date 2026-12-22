@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-1",
+  "name": "Dragonkin night-robe seamstress",
+  "archetypeFamily": "onee-san",
+  "twist": "A soothing dragonkin who sews soft night robes and tells tired soldiers to sleep properly.",
+  "personality": "soothing, warm, teasing, capable",
+  "expression": "a soft, knowing smile with relaxed eyes",
+  "face": "a mature, gentle oval face with creamy skin, full lips and a small beauty spot under the left eye; gentle violet eyes with slit pupils and long lashes; long ash-violet waves loosely tied at the nape; smooth lilac-grey horns sweeping backward, each with pearl rings; a few lilac-grey scales at the temples",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs; creamy skin with a sprinkle of lilac-grey scales on the shoulders; a thick, smooth lilac-grey scaled tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "robe with a cleavage window and slit",
+  "clothes": "a floor-length seafoam silk dressing gown-dress with wide loose sleeves and a lilac-grey quilted collar, open in a deep neckline over a lilac-grey laced bodice, closed by a wide rosewood sash tied at the back, a side slit to mid-thigh, soft rosewood slippers",
+  "palette": [
+   [
+    "seafoam",
+    "#a9e0cc"
+   ],
+   [
+    "lilac grey",
+    "#a79dc0"
+   ],
+   [
+    "rosewood",
+    "#8d4350"
+   ]
+  ],
+  "kit": "a long sewing needle with silk thread, a silver thimble and a folded length of seafoam silk",
+  "variant": "needle and silk",
+  "work": "Tailoring: sews night robes and bed linen for the barracks at the tailor's"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-2",
+  "name": "Dragonkin embroidery scholar",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A shut-in dragonkin who studies ancient embroidery stitches and talks about them with sudden delight.",
+  "personality": "reclusive, curious, absorbed, easily delighted",
+  "expression": "wide-eyed interest with lips just parted",
+  "face": "a slim adult face with pale skin, a pointed chin, a straight narrow nose and faint shadows under the eyes; big brown eyes behind round brass-rimmed spectacles; untidy teal hair falling past the shoulders with a long fringe brushing the spectacles; small branching jade-grey horns; a few jade scales along the temples",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, slim arms and light muscle; pale skin with small jade scales on the forearms; a long jade scaled tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "embroiderer's tunic dress and apron",
+  "clothes": "an oversized faded-jade linen tunic dress to the knee with dropped shoulders and pushed-up sleeves, its hem bordered in thread-red embroidery, under a parchment work apron hung with loops of red thread, thick parchment wool stockings and flat red felt shoes",
+  "palette": [
+   [
+    "faded jade",
+    "#7fae9a"
+   ],
+   [
+    "thread red",
+    "#bf2f3a"
+   ],
+   [
+    "parchment",
+    "#eadfc3"
+   ]
+  ],
+  "kit": "a round wooden embroidery frame with a half-finished red flower pattern and a brass-handled magnifying lens",
+  "variant": "embroidery frame and lens",
+  "work": "Tailoring: embroiders and restores old cloth at the tailor's"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-3",
+  "name": "Dragonkin block-print cloth maker",
+  "archetypeFamily": "genki",
+  "twist": "A lively dragonkin who stamps bright patterns on cloth and dances between the drying lines.",
+  "personality": "lively, loud, generous, tireless",
+  "expression": "a broad, open grin with bright eyes",
+  "face": "a round-cheeked adult face with warm brown skin, a broad soft nose, full lips and deep dimples; lively gold eyes with slit pupils; thick black curls piled up and tied with a lime-and-cobalt printed scarf, a few curls loose at the brow; short upright horns painted with cobalt and coral bands; tiny coral scales at the temples; large gold hoop earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips with firm dancer's legs; warm brown skin with coral scales scattered over the shoulders; a thick, bright coral scaled tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped choli with a low draped sari",
+  "clothes": "a lime-yellow cotton choli, short-sleeved, lined and cropped at the ribs, block-printed with small cobalt flowers; a long cobalt sari skirt with a bold coral leaf print, slung low on the hips and pleated at the front, its free end drawn across the bare midriff and over one shoulder; stacked coral and brass bangles on both wrists, flat coral sandals",
+  "palette": [
+   [
+    "lime yellow",
+    "#d8e03a"
+   ],
+   [
+    "cobalt",
+    "#1f4fc4"
+   ],
+   [
+    "coral",
+    "#ff7f66"
+   ]
+  ],
+  "kit": "two carved wooden printing blocks with flower and leaf patterns and a shallow wooden dye tray of cobalt dye",
+  "variant": "printing blocks",
+  "work": "Tailoring: dyes and block-prints cloth at the tailor's"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-4",
+  "name": "Dragonkin padded-armour quilter",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A diligent dragonkin who quilts padded armour and double-stitches every seam that might save a life.",
+  "personality": "diligent, careful, sincere, modest",
+  "expression": "a steady, attentive look with a small smile",
+  "face": "a heart-shaped adult face with light tan skin, straight thick brows, a short straight nose and lightly flushed cheeks; earnest brown eyes; brown hair in two neat braids coiled low behind the ears; plain ram-like horns in dull grey-brown curling beside the coils; a few teal scales at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, with strong hands and forearms; light tan skin with teal scales on the outer forearms; a sturdy teal scaled tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted quilted jacket with a straight skirt",
+  "clothes": "a dusty-teal quilted bodice-jacket fitted closely from its short stand collar to the waist, diamond-stitched in mustard thread and fastened with small horn toggles, snug full-length sleeves, a straight ankle-length mulberry wool skirt, a narrow mustard belt with a pincushion, plain brown ankle boots",
+  "palette": [
+   [
+    "dusty teal",
+    "#4d8b90"
+   ],
+   [
+    "mustard thread",
+    "#d0a83c"
+   ],
+   [
+    "mulberry",
+    "#7d2a55"
+   ]
+  ],
+  "kit": "a large curved needle with mustard thread and a small wooden quilting frame holding a padded armour panel",
+  "variant": "needle and quilting frame",
+  "work": "Tailoring: quilts gambesons and armour padding at the tailor's"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-5",
+  "name": "Dragonkin leather-coat stitcher",
+  "archetypeFamily": "delinquent",
+  "twist": "A brash dragonkin who stitches bold colours onto leather coats and stands up for every outcast who wears one.",
+  "personality": "brash, defiant, loyal, protective",
+  "expression": "a crooked, challenging smirk with one brow raised",
+  "face": "a strong-jawed adult face with olive skin, high cheekbones, a bold straight nose and dark angled brows; sharp green eyes with slit pupils; choppy scarlet hair to the shoulders, swept to one side; uneven spiky black horns, three points on one side and two on the other; small glossy black scales at the temples; a small pointed fang; plain steel ear studs",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, defined arms and strong thighs; olive skin with glossy black scales over the shoulders; a strong black scaled tail with short spines",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "tight leathers, patchwork jerkin-dress",
+  "clothes": "a sleeveless mid-thigh jerkin-dress of close-fitted oxblood and gunpowder-grey leather patches joined with thick acid-yellow stitching, a high collar, a row of steel buckles up the left side, bare arms with a gunpowder leather wrist guard, dark grey hose, tall oxblood boots to the knee",
+  "palette": [
+   [
+    "oxblood",
+    "#6e1f28"
+   ],
+   [
+    "acid yellow",
+    "#d8d23a"
+   ],
+   [
+    "gunpowder",
+    "#43464b"
+   ]
+  ],
+  "kit": "a wooden-handled leather awl and a spool of thick waxed acid-yellow thread",
+  "variant": "leather awl",
+  "work": "Tailoring: stitches and patches leather coats at the tailor's"
+ }
+]

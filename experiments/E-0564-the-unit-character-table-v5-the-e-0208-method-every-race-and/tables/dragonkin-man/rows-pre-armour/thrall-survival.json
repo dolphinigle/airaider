@@ -1,0 +1,228 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-1",
+  "name": "Dragonkin mountain-hermit thrall",
+  "archetypeFamily": "ancient sage",
+  "twist": "A wise, tranquil dragonkin mountain hermit who gathers herbs and thanks the forest for each one.",
+  "personality": "wise, tranquil, grateful, patient",
+  "expression": "a soft, peaceful smile with half-lowered eyes",
+  "face": "a handsome adult dragon face with mossy green scales flecked with silver, a paler stone-grey jaw and throat, a long gentle muzzle, smooth brow ridges, branching brown-grey horns like old wood, serene moss-green eyes, and long silver-green hair growing from the crown between the horns into one thick braid",
+  "body": "bara",
+  "bodyText": "a broad, powerful bara build with a heavy chest, sculpted abs and thick arms, mossy green scales flecked with silver, a smooth stone-grey scaled chest and belly, a long thick tail",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a layered brown bark-cloth mantle with rough frayed edges over a long, loose oat-coloured linen shift to the shins, gathered at the waist by a braided lichen-green grass belt, the thick forearms showing below wide sleeves, bare clawed feet",
+  "palette": [
+   [
+    "bark cloth",
+    "#8b6f52"
+   ],
+   [
+    "oat",
+    "#cdbd96"
+   ],
+   [
+    "lichen",
+    "#8b9572"
+   ]
+  ],
+  "kit": "a round woven herb basket full of fresh green leaves and roots",
+  "variant": "herb basket",
+  "work": "Survival: gathers wild healing herbs and roots for the infirmary and the kitchen",
+  "disposition": "Serene",
+  "before": "A mountain hermit who gathered herbs for nearby villages",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a round woven herb basket",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-2",
+  "name": "Dragonkin jungle-scout thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grim dragonkin jungle scout who survived a lost expedition and still walks ahead of the others.",
+  "personality": "grim, watchful, enduring, protective",
+  "expression": "a tired, steady stare with a set jaw",
+  "face": "a rugged, handsome adult dragon face with deep jungle-green scales crossed by dark stripes, a yellow jaw and throat, a strong square muzzle, heavy brow ridges, swept-back dark horns with fine vine scratches, watchful orange eyes, no head hair: smooth striped scales over the crown",
+  "body": "hunk",
+  "bodyText": "a hard, athletic hunk build with a firm chest, defined abs and corded arms, jungle-green scales with dark stripes over the shoulders, arms and tail, a yellow scaled chest and belly",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "brigandine",
+  "clothes": "a battered, mildewed bark-green cloth brigandine fitted to the chest with rows of rusted rivets, one long mud-brown sleeve left and the other torn off at the shoulder to bare a striped muscular arm, frayed mud-brown trousers wrapped with cloth strips from knee to ankle",
+  "palette": [
+   [
+    "mildew green",
+    "#596648"
+   ],
+   [
+    "rust",
+    "#8c5437"
+   ],
+   [
+    "jungle mud",
+    "#584838"
+   ]
+  ],
+  "kit": "a curved iron gathering sickle with a worn wooden grip",
+  "variant": "gathering sickle",
+  "work": "Survival: cuts wild herbs and edible plants and finds safe paths for the gathering crew",
+  "disposition": "Enduring",
+  "before": "A scout who guided a lost jungle expedition",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron cuff on each wrist with a short rigid iron bar joining the two cuffs, a riveted iron band collar with its front smooth and plain all the way round, and rope burns across both flexed forearms.",
+  "jobPiece": "a curved iron gathering sickle",
+  "keepsake": "a small brass expedition compass on a cord at the belt, its dial blank and its needle still"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-3",
+  "name": "Dragonkin ice-fishing guide thrall",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold dragonkin ice-fishing guide who knows every frozen lake and works only for his keep.",
+  "personality": "cold, practical, indifferent, self-reliant",
+  "expression": "a flat, bored look with lowered lids",
+  "face": "a handsome, hard adult dragon face with pale violet-grey scales, a white jaw and throat, a short blunt muzzle, high flat cheek ridges, smooth slate-coloured horns sweeping upward, flat black-gold eyes, no head hair: smooth scales over the crown between the horns",
+  "body": "hunk",
+  "bodyText": "a compact, solid hunk build with square shoulders, a firm chest and strong legs, pale violet-grey scales, a white scaled chest and belly, a thick smooth tail",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long winter coat",
+  "clothes": "a long, loose faded-violet padded coat to the knees with flattened quilting, patched elbows and a torn hood lying down the back, loose dune-coloured wool trousers bound at the ankles, thick scuffed dark-brown felt boots",
+  "palette": [
+   [
+    "faded violet",
+    "#8d7c93"
+   ],
+   [
+    "dune",
+    "#ccb285"
+   ],
+   [
+    "dark hide brown",
+    "#5a4435"
+   ]
+  ],
+  "kit": "an iron ice auger with a spiral blade and a wooden crank handle",
+  "variant": "ice auger",
+  "work": "Survival: drills fishing holes in frozen lakes and brings in the winter catch",
+  "disposition": "Resigned",
+  "before": "A hired guide for ice fishers on frozen lakes",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "One rough dark iron cuff closed round the left ankle over the felt boot, with no chain.",
+  "jobPiece": "an iron ice auger",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-4",
+  "name": "Dragonkin crab-catcher thrall",
+  "archetypeFamily": "genki",
+  "twist": "A boisterous dragonkin crab catcher who wades in singing and shares his catch with everyone.",
+  "personality": "boisterous, generous, cheerful, tireless",
+  "expression": "a huge open-mouthed grin with bright eyes",
+  "face": "a friendly, handsome adult dragon face with glossy lobster-red scales, a sandy jaw and throat, a wide rounded muzzle, full cheeks, small blunt brow bumps, pale pink coral-shaped horns, bright sea-blue eyes, no head hair: smooth red scales over the crown",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, a massive chest, thick arms and tree-trunk thighs, glossy lobster-red scales, a smooth sandy scaled chest and belly, a heavy tail",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug salt-faded red cotton fundoshi with a shell-white twisted waistband with nothing hanging from it, frayed green-brown kelp-cord armbands round thick upper arms, scaled chest, round belly, hips and legs bare, bare clawed feet",
+  "palette": [
+   [
+    "salt-faded red",
+    "#b05d4d"
+   ],
+   [
+    "kelp",
+    "#6b7348"
+   ],
+   [
+    "shell",
+    "#d8c8a8"
+   ]
+  ],
+  "kit": "a round wicker crab trap with two live crabs inside",
+  "variant": "wicker crab trap",
+  "work": "Survival: sets crab traps in the shallows and brings the catch to the kitchen",
+  "disposition": "Cheerful survivor",
+  "before": "A crab catcher who fed his whole fishing village",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "very light",
+  "restraint": "A single loose loop of rough rope tied round the right wrist.",
+  "jobPiece": "a round wicker crab trap",
+  "keepsake": "",
+  "lowerGarment": "a snug salt-faded red cotton fundoshi"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-5",
+  "name": "Dragonkin mountain-trapper thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "An icy, silent dragonkin mountain trapper who reads every track and never explains himself.",
+  "personality": "icy, silent, observant, proud",
+  "expression": "a cool, unreadable stare with a closed mouth",
+  "face": "a striking adult dragon face with glacier-white scales edged in blue, a pale jaw and throat, a long narrow muzzle, sharp cheekbones, a ridge of small spines along the brow, long straight icicle-sharp pale-blue horns, pale ice-blue eyes, no head hair: smooth white scales over the crown",
+  "body": "bara",
+  "bodyText": "a towering bara build with huge shoulders, a massive chest, sculpted abs and powerful thighs, glacier-white scales with blue edges, a paler smooth scaled chest and belly, a long spined tail",
+  "mark": "",
+  "heightCm": 198,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide suit",
+  "clothes": "a scuffed snow-grey hide climbing suit fitted close over the chest, abs and arms, a matted dark-fur lining at the open collar, cold-blue cord lacing down the outside of both thighs, worn patches stitched over the knees, rough dark-fur ankle boots",
+  "palette": [
+   [
+    "snow grey",
+    "#a6abac"
+   ],
+   [
+    "dark fur",
+    "#514a47"
+   ],
+   [
+    "cold blue",
+    "#5f7890"
+   ]
+  ],
+  "kit": "a coiled bundle of thin snare wires with small wooden pegs",
+  "variant": "snare wires",
+  "work": "Survival: sets snares, tracks game and brings back meat and hides",
+  "disposition": "Cold",
+  "before": "A fur trapper who lived alone on high peaks",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle on each wrist joined by a chain, and a thin hammered iron collar with its front smooth and plain all the way round, sitting just under the fur lining.",
+  "jobPiece": "a coiled bundle of snare wires",
+  "keepsake": ""
+ }
+]

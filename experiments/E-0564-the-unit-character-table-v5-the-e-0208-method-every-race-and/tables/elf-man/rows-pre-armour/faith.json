@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-1",
+  "name": "Elf sun pilgrim",
+  "archetypeFamily": "zealot",
+  "twist": "A burning-eyed elf pilgrim who has given up everything and preaches hope in plague towns.",
+  "personality": "fervent, selfless, fearless, intense",
+  "expression": "a burning, wide-awake stare with a fierce, hopeful half-smile",
+  "face": "warm brown skin, long pointed ears, burning gold eyes under strong straight black brows, high sharp cheekbones, a long straight nose, long matted black hair falling in thick ropes past the shoulders, a full rough black beard",
+  "body": "hunk",
+  "bodyText": "tall, hard-muscled build with a broad chest, cut abs and strong walker's thighs, warm brown skin all over",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth",
+  "clothes": "a snug rough hemp loincloth tied with a plain hemp cord with nothing hanging from it, bare chest, a heavy round wooden sun emblem painted red resting high on the chest on a thick cord, ash-white cloth wraps on the forearms and shins, worn rope sandals",
+  "palette": [
+   [
+    "hemp",
+    "#c6ab78"
+   ],
+   [
+    "sun emblem red",
+    "#cf4a22"
+   ],
+   [
+    "ash white",
+    "#ece8df"
+   ]
+  ],
+  "kit": "a shoulder-high wooden staff topped with a carved red sun disc, lit by a warm glow of fervent prayer",
+  "variant": "carved sun staff",
+  "work": "Survival: gathers wild healing herbs and roots for the company's stores",
+  "lowerGarment": "a snug rough hemp loincloth"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-2",
+  "name": "Elf shrine hermit",
+  "archetypeFamily": "daddy",
+  "twist": "A warm, fatherly elf hermit who keeps a small relic shrine and blesses every passing traveller.",
+  "personality": "warm, fatherly, patient, devout, welcoming",
+  "expression": "a broad, gentle smile with crinkled, kindly eyes",
+  "face": "long pointed elf ears, weathered fair skin with freckles and ruddy cheeks, a round broad adult face with full cheeks, a broad flat nose and deep laugh lines at the eyes, heavy soft brows, soft hazel eyes, short-cropped dark chocolate-brown hair and a short, thick, close-trimmed dark brown beard",
+  "body": "bear",
+  "bodyText": "big and heavy with broad rounded shoulders, thick strong arms, a deep chest and a soft round belly over solid muscle, weathered fair skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "hooded hermit's robe and mantle",
+  "clothes": "a loose ankle-length undyed grey wool hermit's robe with wide sleeves rolled once at the wrists, a short hooded moss-green wool mantle over the shoulders and upper chest with the deep hood folded back, a thick braided amber cord girdle tied loosely under the belly, plain brown leather sandals",
+  "palette": [
+   [
+    "undyed grey",
+    "#a9a59c"
+   ],
+   [
+    "moss green",
+    "#4a6a3a"
+   ],
+   [
+    "amber",
+    "#d8962c"
+   ]
+  ],
+  "kit": "a small carved wooden relic shrine with two folding doors, holding a plain smooth stone relic that gives off a soft golden blessing glow",
+  "variant": "portable relic shrine",
+  "work": "Crafting: carves wooden bowls, spoons and cups in the workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-3",
+  "name": "Elf field chaplain",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A tired elf field chaplain who doubts every sermon and still says one for each soldier.",
+  "personality": "weary, dry-witted, honest, quietly caring",
+  "expression": "a tired, crooked half-smile with one brow slightly raised",
+  "face": "tanned skin, long pointed ears, tired brown eyes with faint shadows beneath, a lean handsome mature face with deep smile lines, a slightly hooked nose, short untidy dark grey hair falling over the forehead, grey stubble",
+  "body": "mature",
+  "bodyText": "a fit older man's build with solid shoulders, a firm broad chest and a trim waist, tanned skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "open infantry chaplain's field coat",
+  "clothes": "a knee-length mulberry-grey field coat worn unbuttoned, with dull bronze buttons and turned-back cuffs, over a fitted bronze-brown linen shirt open at the throat, a loose pale green stole around the neck, straight mulberry-grey army trousers, a plain leather belt, worn brown marching boots",
+  "palette": [
+   [
+    "mulberry grey",
+    "#6d4a62"
+   ],
+   [
+    "stole green",
+    "#c9dcae"
+   ],
+   [
+    "dull bronze",
+    "#b07c34"
+   ]
+  ],
+  "kit": "a worn, thick prayer book with a blank leather cover and bronze corners, its pages shining pale green with blessing",
+  "variant": "worn prayer book",
+  "work": "Negotiation: bargains with merchants for the company's grain and blankets"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-4",
+  "name": "Elf lotus cult leader",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A serene, smiling elf cult leader whose followers adore him and never ask about the gold.",
+  "personality": "serene, charming, persuasive, greedy, unreadable",
+  "expression": "a gentle, knowing smile with half-closed eyes",
+  "face": "flawless fair skin, long slender pointed ears with small gold cuffs, half-closed lavender eyes with long pale lashes, a fine-boned adult face with a narrow chin and a slim straight nose, soft full lips, clean-shaven, long perfectly smooth white-gold hair parted in the centre and falling to the waist",
+  "body": "slender",
+  "bodyText": "tall, slim, graceful build with light muscle, long limbs and elegant hands, smooth fair skin",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "layered ceremonial robes",
+  "clothes": "immaculate floor-length layered robes, a crisp white under-robe beneath a lotus-pink outer robe with wide trailing sleeves and petal-shaped hems, a tall stiff collar worked in gold thread, a broad white sash with a gold lotus clasp, soft white slippers",
+  "palette": [
+   [
+    "lotus pink",
+    "#eab4cf"
+   ],
+   [
+    "immaculate white",
+    "#fefcf8"
+   ],
+   [
+    "thread gold",
+    "#dcb45a"
+   ]
+  ],
+  "kit": "a wide golden offering bowl filled with soft pink-gold light that swells with his chant",
+  "variant": "golden offering bowl",
+  "work": "Leadership: recruits new hands for the company with warm, persuasive speeches"
+ }
+]

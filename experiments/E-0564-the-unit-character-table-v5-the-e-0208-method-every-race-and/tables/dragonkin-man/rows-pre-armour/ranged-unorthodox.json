@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-1",
+  "name": "Dragonkin hand-ballista cartwright",
+  "archetypeFamily": "craftsman",
+  "twist": "A proud dragonkin cartwright who fights with a hand ballista of his own patient making.",
+  "personality": "proud, patient, hard-working, honest",
+  "expression": "a small, proud, closed-mouth smile",
+  "face": "a handsome adult dragon face with matt walnut-brown scales and a sand-coloured lower jaw and throat, a broad straight snout, a strong square chin, heavy level brow ridges, sturdy horns trimmed to blunt ends, no head hair: smooth scales over his crown between the horns, focused deep blue eyes",
+  "body": "bara",
+  "bodyText": "very broad shoulders, thick arms and a huge chest over sculpted abs, matt walnut scales with a smooth sand-coloured chest and belly, big strong hands with short blunt claws, a thick heavy tail",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight leather work jerkin over fitted sleeves",
+  "clothes": "a snug nut-brown leather jerkin buckled up the front with brass and moulded to his big chest, close-fitting washed-sky linen sleeves straining over his upper arms, a wide brown belt with leather tool loops, fitted dark brown wool trousers, sturdy ankle boots with brass eyelets",
+  "palette": [
+   [
+    "nut brown",
+    "#7e5230"
+   ],
+   [
+    "washed sky",
+    "#bcd8e6"
+   ],
+   [
+    "ballista brass",
+    "#cbaa55"
+   ]
+  ],
+  "kit": "a heavy hand ballista of polished oak with brass fittings, a thick rope string and a broad leather shoulder strap, with a hide quiver of short iron-tipped bolts",
+  "variant": "hand ballista",
+  "work": "Crafting: builds cart wheels, axles and wagon beds in the workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-2",
+  "name": "Dragonkin acid-spitter sellsword",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold dragonkin who spits blinding acid from afar and charges for each target.",
+  "personality": "cold, greedy, precise, unfeeling",
+  "expression": "a flat, unblinking stare with the lips slightly parted over his fangs",
+  "face": "a sleek, dangerous adult dragon face with glossy toxic-green scales and a black lower jaw, a long tapered snout, high sharp cheekbones, slim black horns swept close to the head, a wide cobra-like neck frill, green outside and black inside, no head hair: smooth scales over his crown, lidless bright yellow eyes with thin slit pupils",
+  "body": "hunk",
+  "bodyText": "a tall, cut, muscular build with a hard chest, narrow waist and long legs, glossy toxic-green scales with a smooth black chest and belly, bare defined arms, a long whip-slim tail",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "spiral hide wraps with one sleeve",
+  "clothes": "broad overlapping bands of black hide wound in a tight spiral round the torso from hips to armpits, each band edged in acid lime, the last one running over the right shoulder into one long fitted black sleeve pinned with bleached-bone studs, the left shoulder and arm bare, close black hide trousers with a single lime seam down each leg, a flat bone-buckled belt, tall soft black boots",
+  "palette": [
+   [
+    "throat black",
+    "#1b2020"
+   ],
+   [
+    "acid lime",
+    "#a6e22e"
+   ],
+   [
+    "bleached bone",
+    "#d8d3c2"
+   ]
+  ],
+  "kit": "no weapon in hand: his own innate acid spit, glowing lime green between his fangs",
+  "variant": "innate acid spit",
+  "work": "Intimidation: keeps the thralls in line for the thrall master with a look and a few cold words"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-3",
+  "name": "Dragonkin sandbag-throwing gentle giant",
+  "archetypeFamily": "gentle giant",
+  "twist": "A heavy, gentle dragonkin who launches sandbags from a long throwing spoon and hurts nobody badly.",
+  "personality": "gentle, patient, peaceful, kind",
+  "expression": "a soft, sleepy-eyed, contented smile",
+  "face": "a kind, wide adult dragon face with matt honey-coloured scales and a white muzzle underside, a short rounded snout, broad soft cheeks, a thick neck, smooth pale horns sloping gently down behind the head, no head hair: smooth scales over his crown, large peaceful violet eyes",
+  "body": "musclegut",
+  "bodyText": "big heavy muscles with a big round belly, matt honey scales with a smooth white chest and belly, massive forearms and wide hands, a thick, slow, rounded tail",
+  "mark": "",
+  "heightCm": 198,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "loose hooded smock with baggy trousers",
+  "clothes": "a roomy honey-brown heavy cotton smock pulled on overhead and hanging loose to the hips, a big soft hood lined in violet lying down his back, one wide violet pouch pocket across the belly, full sleeves gathered at the wrists, very baggy sack-coloured trousers tucked into honey-brown cloth gaiters, plain straw sandals",
+  "palette": [
+   [
+    "honey brown",
+    "#b87a3a"
+   ],
+   [
+    "sash violet",
+    "#8368b8"
+   ],
+   [
+    "sack",
+    "#ddd0b5"
+   ]
+  ],
+  "kit": "a long-handled wooden throwing spoon with a deep scooped bowl and an iron-bound neck, with a canvas satchel of small tied sandbags",
+  "variant": "sandbag-throwing spoon",
+  "work": "Mining: shovels and carts sand, clay and loose stone out of the quarry"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-4",
+  "name": "Dragonkin whalebone-hurling barbarian",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A boisterous dragonkin of the whaling coast who hurls a chained whale bone and laughs loudly.",
+  "personality": "boisterous, fearless, loud, generous, rough",
+  "expression": "a huge, open-mouthed, fanged laughing grin",
+  "face": "a rugged, handsome adult dragon face with matt grey-white scales and a paler jaw, a big blunt snout, a heavy jaw with short spines along it, rough dark grey horns spread wide to the sides, a shaved crown with one stiff black crest of hair growing from brow to nape between the horns, fierce bright yellow eyes under thick brow ridges",
+  "body": "bara",
+  "bodyText": "a massive, powerful build with a huge bare scaled chest, sculpted abs and thick thighs, matt grey-white scales with a pale chest and belly, three long healed claw marks across the bare ribs on his left side, a thick, rough-ridged tail",
+  "mark": "body scar: three claw marks across the bare ribs",
+  "heightCm": 195,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "rope harness over a bare torso with short shorts",
+  "clothes": "a knotted net-rope harness in pale whalebone cord crossing his bare scaled chest, wide sealskin bands on both forearms, snug sealskin-brown hide shorts cut high on the thigh, a plain rope belt with nothing hanging from it, coast-red cloth wraps around his ankles, bare clawed feet",
+  "palette": [
+   [
+    "whalebone",
+    "#ece4cf"
+   ],
+   [
+    "coast red",
+    "#b23a24"
+   ],
+   [
+    "sealskin brown",
+    "#4e3524"
+   ]
+  ],
+  "kit": "a huge bleached whale vertebra fixed to a long iron chain with a red cloth-wrapped grip",
+  "variant": "chained whale vertebra",
+  "work": "Animal Handling: feeds, waters and herds the oxen and goats in the livestock barn",
+  "lowerGarment": "snug sealskin-brown hide shorts cut high on the thigh"
+ }
+]

@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-1",
+  "name": "Wolfkin musketry instructor",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A strict wolfkin musketry instructor who demands clean barrels, straight lines and perfect volleys.",
+  "personality": "strict, exacting, fair, proud",
+  "expression": "a level, stern look, chin raised, lips pressed firm",
+  "face": "light skin, a handsome adult face with a straight nose, high cheekbones and a firm jaw; sharp blue eyes under dark, arched brows; dark chestnut hair braided tight and pinned in a neat bun at the back of the head; upright dark chestnut wolf ears with paler inner fur",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, square shoulders; light skin; a brushed dark chestnut wolf tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted infantry officer's coat",
+  "clothes": "a fitted claret double-breasted musketeer's coat with two rows of brass buttons, a standing collar and turned-back buttercup-gold cuffs, a buttercup-gold sash tied at the waist, a long pleated slate-grey wool skirt to the ankle, white gloves and polished black boots; fully covered, the waist sharply cut",
+  "palette": [
+   [
+    "claret",
+    "#8a1e3c"
+   ],
+   [
+    "buttercup gold",
+    "#f2c230"
+   ],
+   [
+    "slate grey",
+    "#4a5058"
+   ]
+  ],
+  "kit": "a long regimental flintlock musket with a polished walnut stock and a fixed bayonet, a plain black cartridge box on a belt",
+  "variant": "long regimental musket",
+  "work": "leadership: drill trainer, teaches recruits to march, load and hold a line in the training yard"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-2",
+  "name": "Wolfkin powder-keeper carbineer",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A nervous wolfkin powder keeper who jumps at every bang and hits exactly what she aims at.",
+  "personality": "nervous, careful, gifted, kind",
+  "expression": "wide, startled eyes and a small, uneasy smile",
+  "face": "fair skin with an easy blush, a fine-boned adult face with a narrow nose, a long jaw and soft full lips; large lavender eyes under pale, worried brows; wavy silver-blonde hair past the shoulders, half tied back with a crooked tangerine ribbon; light grey wolf ears, one tipped sideways",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle; fair skin; a fluffed light grey wolf tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced corset with fitted breeches",
+  "clothes": "a lavender-grey quilted corset laced down the front with tangerine cord, over a close black high-necked blouse with long tight sleeves, close black quilted breeches, a lavender-grey leather bandolier of small powder pouches and soft flat-heeled knee boots; covered from throat to toe, every line fitted",
+  "palette": [
+   [
+    "lavender grey",
+    "#a8a0b8"
+   ],
+   [
+    "powder black",
+    "#2c2b30"
+   ],
+   [
+    "tangerine",
+    "#f39a3d"
+   ]
+  ],
+  "kit": "a short flintlock carbine with a pale ash stock, a stoppered horn powder flask",
+  "variant": "short flintlock carbine",
+  "work": "alchemy: measures and mixes lamp oil and soap in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-3",
+  "name": "Wolfkin pirate gunner",
+  "archetypeFamily": "genki",
+  "twist": "A roaring, happy wolfkin pirate gunner who loves rum, sea wind and a double-barrelled pistol.",
+  "personality": "loud, joyful, fearless, generous",
+  "expression": "a huge open-mouthed grin, eyes bright with laughter",
+  "face": "sun-browned skin, a broad, striking adult face with full cheeks, a wide mouth and a strong rounded nose; laughing sea-blue eyes under thick dark-red brows; long curly dark-red hair spilling from a navy bandana; red-brown wolf ears, a large gold hoop earring in one",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, rounded sturdy arms; sun-browned skin; a bushy red-brown wolf tail",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "pirate crop top with short breeches",
+  "clothes": "a yellow-and-white striped cotton crop blouse knotted at the front with short loose sleeves, a wide hibiscus-pink sash knotted at one side, short navy canvas breeches ending high on the thigh, and folded-down brown leather sea boots; bare midriff, bare forearms and bare thighs",
+  "palette": [
+   [
+    "pirate yellow",
+    "#f5d746"
+   ],
+   [
+    "sea navy",
+    "#1e3554"
+   ],
+   [
+    "hibiscus",
+    "#eb5f8c"
+   ]
+  ],
+  "kit": "a heavy double-barrelled flintlock pistol with a brass butt cap, a small rum flask on the belt",
+  "variant": "double-barrelled pistol",
+  "work": "artistry: sings sea shanties and dances hornpipes for the evening crowd on the stage"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-4",
+  "name": "Wolfkin ship's markswoman",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A practical wolfkin, once a ship's marksman, who takes the winning shot and ignores talk of honour.",
+  "personality": "practical, cool, blunt, unsentimental",
+  "expression": "a cool, measuring gaze, one corner of the mouth barely raised",
+  "face": "fair, wind-weathered skin, a lean, mature adult face with hollow cheeks, a long straight nose and a sharp chin; narrow sea-grey eyes under straight ash brows; short ash-blonde hair combed smoothly to one side, clear of the nape; ash-grey wolf ears with darker edges",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, a firm flat stomach; fair weathered skin; a sleek ash-grey wolf tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open tailcoat with bare midriff",
+  "clothes": "a long charcoal wool tailcoat with brass buttons and wide lapels worn open, a short ash-rose brocade vest with a deep neckline and brass hooks, a bare midriff, long narrow charcoal trousers with a brass-buckled belt, and plain black ankle boots; throat, upper chest and stomach show",
+  "palette": [
+   [
+    "charcoal wool",
+    "#37383d"
+   ],
+   [
+    "ash rose",
+    "#b98a8e"
+   ],
+   [
+    "brass",
+    "#bd9142"
+   ]
+  ],
+  "kit": "a long-barrelled flintlock duelling pistol with a dark plain grip and brass sights, a slim leather holster on the belt",
+  "variant": "long-barrelled duelling pistol",
+  "work": "doctor: ship-trained surgeon's hand, sets broken bones and splints limbs in the infirmary"
+ }
+]

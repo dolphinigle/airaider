@@ -1,0 +1,188 @@
+[
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-1",
+  "name": "Elf orchid grower",
+  "archetypeFamily": "aloof prince",
+  "twist": "A proud, quiet elf who raises rare orchids under glass and lets few people near them.",
+  "personality": "proud, reserved, exacting, quietly tender",
+  "expression": "cool, lowered gaze, lips closed, chin slightly raised",
+  "face": "long pointed elf ears, fair porcelain skin, a narrow adult face with high cheekbones, a straight fine nose and a sharp jaw, thin arched brows, pale violet eyes with long lashes, silver-lilac hair straight to the waist, the upper half tied back with a plum cord",
+  "body": "slender",
+  "bodyText": "tall and willowy with long limbs, a narrow waist, light flat muscle and smooth fair skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long house robe",
+  "clothes": "a high-collared orchid-white silk house robe closed to the throat and trailing at the hem, wide deep plum cuffs and a plum waist sash, pale jade orchid embroidery climbing one side, pale jade embroidered slippers; only face and hands show",
+  "palette": [
+   [
+    "orchid white",
+    "#f1e9f2"
+   ],
+   [
+    "deep plum",
+    "#5a2a55"
+   ],
+   [
+    "pale jade",
+    "#a9cdb4"
+   ]
+  ],
+  "kit": "fine long-bladed pruning shears and a small glazed pot with a rare violet orchid",
+  "variant": "orchid shears",
+  "work": "Nature: grows rare orchids and delicate flowers for the garden"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-2",
+  "name": "Elf plough farmer",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, patient elf who pushes the heavy plough himself and speaks softly to the oxen.",
+  "personality": "patient, gentle, steady, modest",
+  "expression": "a soft, closed-mouth smile with calm, kind eyes",
+  "face": "long pointed elf ears, sun-bronzed skin, a broad square adult face with a strong nose and full cheeks, thick straight brows, warm brown eyes with laugh lines, thick short chestnut waves and a full short chestnut beard",
+  "body": "musclegut",
+  "bodyText": "huge and heavy with massive shoulders, thick arms, a deep chest and big muscles with a big round belly, sun-bronzed skin",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "side-laced smock snug over the belly",
+  "clothes": "a field-teal linen farmer's smock ending at the waist, its broad yoke finely gathered and stitched in clay orange across the chest, full sleeves gathered into tight cuffs at the forearms, the body pulled snug over the round belly by clay-orange lacing down both sides, thick fitted dark loam-brown wool field trousers on a plain leather belt with nothing hanging from it, heavy brown ankle boots",
+  "palette": [
+   [
+    "field teal",
+    "#3a9a98"
+   ],
+   [
+    "clay orange",
+    "#dc8446"
+   ],
+   [
+    "dark loam",
+    "#4a3020"
+   ]
+  ],
+  "kit": "a heavy wooden hand plough with an iron share",
+  "variant": "hand plough",
+  "work": "Nature: ploughs and sows the farm's grain fields",
+  "lowerGarment": "thick fitted dark loam-brown wool field trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-3",
+  "name": "Elf novice vine grower",
+  "archetypeFamily": "earnest rookie",
+  "twist": "An eager elf who learns the vineyard row by row and writes nothing off as too hard.",
+  "personality": "eager, diligent, honest, hopeful",
+  "expression": "an open, determined smile with bright, attentive eyes",
+  "face": "long pointed elf ears flushed at the tips, fair skin with freckles across the nose and cheeks, a handsome young adult face with a firm jaw and a slightly upturned nose, clear green eyes, short tousled copper hair falling over the brow",
+  "body": "hunk",
+  "bodyText": "fit and well-muscled with firm round shoulders, a defined chest and a trim waist, fair skin with freckled shoulders and arms",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "silk shirt with waist-cincher and high-waisted hose",
+  "clothes": "a skin-close morning-sky blue silk shirt with long tight sleeves and a small open collar, drawn smooth over the chest and arms, a wide boned vine-brown leather waist-cincher from ribs to hips with stitched leaf veins, high-waisted young-wine pink hose fitted close to the legs, low vine-brown garden shoes",
+  "palette": [
+   [
+    "young wine",
+    "#a8325f"
+   ],
+   [
+    "morning sky",
+    "#9ccbe6"
+   ],
+   [
+    "vine wood",
+    "#a5805a"
+   ]
+  ],
+  "kit": "a short hooked vine knife and a wicker basket of dark grapes",
+  "variant": "vine knife",
+  "work": "Nature: prunes the vines and picks the grapes in the farm's vineyard"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-4",
+  "name": "Forest-clan elf land clearer",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A loud forest-clan elf who clears thorny land by hand and sings over every new field.",
+  "personality": "loud, joyful, fearless, proud",
+  "expression": "a broad, toothy grin with blazing eyes",
+  "face": "long pointed elf ears with small wooden rings, tanned skin, a rugged adult face with a heavy jaw, a wide strong nose and bold slanted brows, fierce amber eyes, a long wild dark red mane with small braids at the temples, clean-shaven",
+  "body": "bara",
+  "bodyText": "massive and powerful with very broad shoulders, a huge chest, thick arms and thighs and sculpted abs, tanned skin",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a short kilt",
+  "clothes": "a carved thorn-wood collar at the neck, bare chest and arms, a short wild-indigo bark-fibre kilt with briar-rose pink stitched hems on a wide woven pink belt, shins wrapped in strips of brown bark cloth, simple bark-brown hide shoes; torso and thighs bare",
+  "palette": [
+   [
+    "wild indigo",
+    "#3b3a94"
+   ],
+   [
+    "briar rose",
+    "#e58aa0"
+   ],
+   [
+    "bark",
+    "#7a5a3c"
+   ]
+  ],
+  "kit": "a broad iron brush hook on a stout wooden haft",
+  "variant": "brush hook",
+  "work": "Nature: clears brush and thorns to open new fields for the farm"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-5",
+  "name": "Ash-skinned elf mushroom grower",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A tired, dry-witted elf who tends the mushroom cellars and expects little from the world above.",
+  "personality": "weary, dry-witted, unimpressed, dependable",
+  "expression": "a flat, sleepy look with one corner of the mouth raised",
+  "face": "long pointed elf ears drooping slightly, ash-grey skin, a lean adult face with hollow cheeks, a long straight nose and a defined jaw, heavy-lidded grey eyes with faint shadows beneath, messy chin-length white hair falling across the cheeks",
+  "body": "hunk",
+  "bodyText": "lean-waisted and muscular with a firm broad chest, defined abs and strong forearms, smooth ash-grey skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bib apron on bare skin, open sides and back",
+  "clothes": "a mushroom-beige hide gardener's bib apron worn on bare skin, its narrow bib covering only the middle of the chest, held by rust-red neck and waist straps, the skirt ending at mid-thigh with one wide pocket, arms, shoulders, flanks and whole back bare, loose slate-grey trousers, soft slate ankle boots",
+  "palette": [
+   [
+    "mushroom beige",
+    "#b8a590"
+   ],
+   [
+    "slate",
+    "#4c5560"
+   ],
+   [
+    "rust cap",
+    "#b4532a"
+   ]
+  ],
+  "kit": "a small curved mushroom knife and a shallow woven basket of rust-capped mushrooms",
+  "variant": "mushroom knife",
+  "work": "Nature: grows and harvests mushrooms in the farm's cellars"
+ }
+]

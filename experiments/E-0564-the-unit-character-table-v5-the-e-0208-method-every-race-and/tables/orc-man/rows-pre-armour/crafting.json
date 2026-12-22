@@ -1,0 +1,189 @@
+[
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-1",
+  "name": "Orc river-canoe carver",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A quiet orc who carves long river canoes and never speaks while he is working.",
+  "personality": "quiet, patient, focused, steady",
+  "expression": "calm, level gaze, closed mouth",
+  "face": "dark teal green skin, a long handsome face with high cheekbones, a straight broad nose and a strong clean-shaven jaw; medium, smooth ivory tusks; steady grey eyes under straight black brows; black hair parted in the middle into two thick braids that fall to his chest; long pointed ears",
+  "body": "bara",
+  "bodyText": "towering, massive build with huge shoulders, a deep chest, sculpted abs and thick forearms, smooth dark teal green skin",
+  "mark": "",
+  "heightCm": 195,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-sided sleeveless tunic",
+  "clothes": "a sleeveless canoe-red heavy linen tunic with very deep armholes, its sides open to the waist to show his ribs and flanks, a plain red cloth belt, woven reed-yellow wrist guards, long straight lake-blue trousers, flat brown leather shoes",
+  "palette": [
+   [
+    "canoe red",
+    "#b23a2e"
+   ],
+   [
+    "lake blue",
+    "#4a90b8"
+   ],
+   [
+    "reed yellow",
+    "#d8c56a"
+   ]
+  ],
+  "kit": "a curved adze with a long wooden handle and a bent wooden canoe rib",
+  "variant": "curved canoe adze",
+  "work": "Crafting: carves river canoes and paddles in the woodworking shop"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-2",
+  "name": "Orc war-club turner",
+  "archetypeFamily": "berserker",
+  "twist": "A mild orc who turns war clubs on the lathe and becomes a storm when provoked.",
+  "personality": "mild, polite, hardworking, explosive when provoked",
+  "expression": "a mild, polite half-smile under intense eyes",
+  "face": "clay-brown skin, a square, rugged face with a short broad nose, a heavy brow and a wide jaw with light dark red stubble; short, thick, blunt tusks; bright yellow eyes; dark red hair in a rough short crop; small pointed ears with a plain iron ring in each",
+  "body": "hunk",
+  "bodyText": "compact, powerful build with round shoulders, a firm chest, a tight waist and strong veined arms, warm clay-brown skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-piece laced work hide",
+  "clothes": "a one-piece pine-green hide work coverall fitted close from neck to ankle, laced up the front with sawdust-coloured cord, its sleeves cut off at the shoulder to bare his arms, cherry-red cloth wraps from wrist to elbow, a narrow sawdust-tan belt, short dark leather boots",
+  "palette": [
+   [
+    "pine green",
+    "#2f6a48"
+   ],
+   [
+    "cherry",
+    "#c22a4a"
+   ],
+   [
+    "sawdust",
+    "#e0c08c"
+   ]
+  ],
+  "kit": "a long-handled turning gouge and a half-turned wooden war club from his pole lathe",
+  "variant": "lathe turning gouge",
+  "work": "Crafting: turns war clubs, tool handles and table legs on the pole lathe"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-3",
+  "name": "Orc barracks bed builder",
+  "archetypeFamily": "daddy",
+  "twist": "A fatherly orc who builds sturdy beds for the barracks and tucks blankets on each.",
+  "personality": "fatherly, warm, dependable, protective",
+  "expression": "a warm, crinkle-eyed smile",
+  "face": "olive green skin, a broad, handsome middle-aged face with full cheeks, a rounded nose and laugh lines at the eyes; small, neat tusks rising from a thick, well-kept salt-and-pepper beard; warm brown eyes under bushy brows; short salt-and-pepper hair brushed back",
+  "body": "bear",
+  "bodyText": "big, burly build with heavy shoulders, a thick chest, a solid round belly and stout arms and thighs, olive green skin",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the belly",
+  "clothes": "a forest-green and oat checked wool shirt buttoned tight over his chest and round belly, sleeves rolled above the elbow, warm brown leather braces, snug oat wool trousers, sturdy warm brown ankle boots",
+  "palette": [
+   [
+    "forest green",
+    "#2d5b35"
+   ],
+   [
+    "oat",
+    "#dac79d"
+   ],
+   [
+    "warm brown",
+    "#7a4a2a"
+   ]
+  ],
+  "kit": "a wood-handled carpenter's saw and a big wooden mallet",
+  "variant": "saw and mallet",
+  "work": "Crafting: builds beds, bunks and benches for the barracks in the woodworking shop",
+  "lowerGarment": "snug oat wool trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-4",
+  "name": "Orc fisherman net-maker",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A proud young adult orc fisherman, newly hired to knot nets and full of eager questions.",
+  "personality": "eager, proud, curious, honest",
+  "expression": "bright, eager eyes and an open grin",
+  "face": "light sage green skin, a fresh, handsome adult face with a firm jaw, a straight nose and a dimpled chin, clean-shaven; small, white, pointed tusks; wide-set clear blue eyes under thick dark brows; dark brown hair with a choppy fringe over the forehead and a short back; pointed ears with a small coral bead in one",
+  "body": "hunk",
+  "bodyText": "athletic, muscular swimmer's build with wide shoulders, a full chest, defined abs and strong legs, light sage green skin",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth with a short net cape",
+  "clothes": "a short net-tan cape of knotted fishing net over his shoulders, ending above the chest and tied with a coral cord, his chest, stomach and legs bare, a snug sea-green wrapped cotton loincloth with a coral rope belt with nothing hanging from it, net-tan rope sandals laced at the ankle",
+  "palette": [
+   [
+    "sea green",
+    "#3fae98"
+   ],
+   [
+    "net tan",
+    "#cbb084"
+   ],
+   [
+    "coral",
+    "#ef7259"
+   ]
+  ],
+  "kit": "a flat wooden netting needle wound with cord and a ball of tan twine",
+  "variant": "wooden netting needle",
+  "work": "Crafting: knots fishing nets, cargo nets and rope in the ropery",
+  "lowerGarment": "a snug sea-green wrapped cotton loincloth"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-5",
+  "name": "Orc crutch-maker cynic",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A grumbling orc who sneers at generals and makes free crutches for their wounded soldiers.",
+  "personality": "grumbling, sarcastic, stubborn, secretly generous",
+  "expression": "a crooked sneer, one brow raised",
+  "face": "slate grey-green skin, a heavy, striking face with a hooked nose, deep-set eyes and hard lines beside the mouth; long, slightly uneven yellowed tusks; sharp amber eyes under low black brows; black hair slick with oil and tied back in a short tail, one strand loose at the temple; a pointed black goatee",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick neck, wide back and heavy arms, slate grey-green skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long loose work coat",
+  "clothes": "a long, loose tobacco-brown canvas work coat to the calf, stained with varnish, with big patch pockets and turned-back cuffs, worn open over a loose bone-coloured linen shirt that covers his belly, wide dull violet wool trousers, scuffed dark brown boots",
+  "palette": [
+   [
+    "tobacco",
+    "#7d5f3a"
+   ],
+   [
+    "dull violet",
+    "#564a6b"
+   ],
+   [
+    "bone",
+    "#ddd6c2"
+   ]
+  ],
+  "kit": "a two-handled draw knife and a half-made wooden crutch with a padded top",
+  "variant": "two-handled draw knife",
+  "work": "Crafting: shapes crutches, walking sticks and splints in the woodworking shop"
+ }
+]

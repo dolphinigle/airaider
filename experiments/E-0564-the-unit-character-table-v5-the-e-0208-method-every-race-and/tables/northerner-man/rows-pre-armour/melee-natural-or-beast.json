@@ -1,0 +1,171 @@
+[
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-1",
+  "name": "Nordic bear-blooded beekeeper",
+  "archetypeFamily": "berserker",
+  "twist": "A peaceful Nordic beekeeper who turns into a raging bear when his friends are hurt.",
+  "personality": "peaceful, patient, warm, protective, terrible when angered",
+  "expression": "a slow, easy smile with a steady gaze",
+  "face": "a Nordic face with ruddy, sun-warmed skin, broad high cheekbones, a strong straight nose and light freckles; long golden-red hair falling loose past the shoulders, a thick golden-red beard, heavy brows, pale blue eyes ringed with amber",
+  "body": "bara",
+  "bodyText": "massive sculpted build with a huge chest, hard defined abs and thick arms, ruddy skin under thick red-gold chest and body hair",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a kilt",
+  "clothes": "bare-chested under a heavy necklace of bear claws on a honey-yellow cord, a knee-length dark spruce-green hide kilt with honey-yellow stitched edges, a wide bear-brown leather belt, bear-brown leather wrist wraps, tall shaggy bear-brown fur boots",
+  "palette": [
+   [
+    "honeycomb",
+    "#e0a526"
+   ],
+   [
+    "bear umber",
+    "#55361f"
+   ],
+   [
+    "dark spruce",
+    "#2c4a3c"
+   ]
+  ],
+  "kit": "bare fists",
+  "variant": "werebear",
+  "work": "Nature: keeps the farm's beehives and gathers the honey and wax",
+  "heritage": "nordic",
+  "skin": "ruddy",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "transform": "a huge, handsome honey-brown werebear with a massive muscular build, thick glossy fur, a golden-red mane, long dark claws and glowing amber eyes, the spruce kilt and claw necklace stretched to fit"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-2",
+  "name": "Slavic wolf-blooded brawler",
+  "archetypeFamily": "scary softie",
+  "twist": "A grim-faced Slavic who becomes a great grey wolf and secretly loves being petted.",
+  "personality": "grim, gruff, loyal, tender-hearted, easily flustered",
+  "expression": "a dark glower with a faint blush",
+  "face": "a Slavic face with pale skin, wide heavy cheekbones, a broad blunt nose and deep-set eyes; unkempt black hair hanging over the forehead, a full black beard, thick low brows, glowering yellow-green eyes, slightly long canine teeth",
+  "body": "bear",
+  "bodyText": "big, heavy, broad-shouldered build with a thick chest, a solid round belly and powerful arms, pale skin under dense black chest and belly hair",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a long wolf-grey wool coat with a deep wine lining and a turned-up collar, worn wide open over a bare hairy chest and belly, tight deep-wine wool trousers with pale straw patches on the thighs, a plain dark leather belt with nothing hanging from it, scuffed grey leather boots",
+  "lowerGarment": "tight deep-wine wool trousers with pale straw patches on the thighs",
+  "palette": [
+   [
+    "wolf grey",
+    "#6e7378"
+   ],
+   [
+    "deep wine",
+    "#561b2c"
+   ],
+   [
+    "pale straw",
+    "#e2d3a1"
+   ]
+  ],
+  "kit": "bare fists",
+  "variant": "werewolf",
+  "work": "Animal Handling: feeds and brushes the camp's horses and cattle",
+  "heritage": "slavic",
+  "skin": "pale",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "transform": "a broad, powerful grey werewolf with a heavy muscular build, a thick dark ruff and pale straw chest fur, long black claws, a bushy tail and bright yellow-green eyes, the open coat and patched trousers stretched to fit"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-3",
+  "name": "Nordic stag-blooded lord",
+  "archetypeFamily": "aloof prince",
+  "twist": "A haughty Nordic lord who considers his white stag form far more beautiful than anyone's.",
+  "personality": "haughty, elegant, vain, composed, brave",
+  "expression": "a cool look down his nose with a faint, superior smile",
+  "face": "a Nordic face with very pale, clear skin, high sharp cheekbones, a long high-bridged nose and a clean, strong jaw; silver-white hair falling straight to the waist, clean-shaven, fine pale brows, frosty blue eyes under long white lashes",
+  "body": "hunk",
+  "bodyText": "tall, well-proportioned muscular build with broad shoulders, a firm chest and a trim waist, very pale skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long cloak over a tunic",
+  "clothes": "a sweeping floor-length glacier-blue wool cloak lined in royal navy and held by a silver antler clasp, a loose knee-length pearl-white tunic with pearl embroidery at the high collar and cuffs, a narrow royal navy sash, straight royal navy trousers, tall white leather boots",
+  "palette": [
+   [
+    "glacier blue",
+    "#b3d9ee"
+   ],
+   [
+    "pearl",
+    "#efe9ea"
+   ],
+   [
+    "royal navy",
+    "#18285a"
+   ]
+  ],
+  "kit": "a slim silver dress dagger with a pearl-set grip",
+  "variant": "white stag-man",
+  "work": "Lore: curates the collection of old chronicles and heraldic treasures in the library",
+  "heritage": "nordic",
+  "skin": "very pale",
+  "dress": "northern",
+  "bodyHair": "none",
+  "transform": "a tall, regal white stag-man with a lean muscular build, short gleaming white fur, a flowing silver mane, sweeping silver antlers, dark hooves and icy blue eyes, the blue cloak and pearl tunic stretched to fit"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-4",
+  "name": "Slavic boar-cursed cooper",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A nervous Slavic cooper who never wanted his boar form but uses it to protect people.",
+  "personality": "nervous, humble, kind, hard-working, brave when needed",
+  "expression": "a worried, crooked smile with raised brows",
+  "face": "a Slavic face with fair skin, wide soft cheekbones, a rounded nose, pink cheeks and light worry lines on the brow; short light brown hair thinning at the temples, a soft, short light brown beard, anxious blue eyes",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy rounded shoulders, thick forearms and strong hands, fair skin",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight double-breasted leather jacket",
+  "clothes": "a waist-length oak-tan leather cooper's jacket, double-breasted with two rows of flat iron buttons, buttoned tight over the chest and round belly, with a short turned-down collar and long close sleeves with iron-grey cuffs, a wide belt made from a grey iron barrel hoop with a leather buckle, thick boiled-red wool trousers tucked into sturdy iron-grey leather boots",
+  "palette": [
+   [
+    "barrel oak",
+    "#b07a41"
+   ],
+   [
+    "hoop iron",
+    "#62676b"
+   ],
+   [
+    "boiled red",
+    "#bb4b42"
+   ]
+  ],
+  "kit": "a heavy wooden cooper's mallet with iron-banded ends",
+  "variant": "wereboar",
+  "work": "Crafting: makes oak barrels, buckets and tubs in the workshop",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "none",
+  "transform": "a burly black boar-man with huge shoulders and a big round belly, coarse glossy black bristles rising in a crest down the back, curved ivory tusks, heavy hooved feet and gentle blue eyes, the tan shirt and red trousers stretched to fit"
+ }
+]

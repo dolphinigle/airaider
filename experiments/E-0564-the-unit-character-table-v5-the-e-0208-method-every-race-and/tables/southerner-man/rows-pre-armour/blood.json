@@ -1,0 +1,162 @@
+[
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-1",
+  "name": "Mediterranean blood count",
+  "archetypeFamily": "sadistic villain",
+  "twist": "A cruel, elegant Mediterranean count who savours fear like wine and thanks his victims politely.",
+  "personality": "cruel, refined, patient, courteous, hungry",
+  "expression": "a thin, pleased smile with half-lidded eyes",
+  "face": "a Mediterranean face, smooth olive skin, long slick black hair swept back from a sharp widow's peak, hungry red-brown eyes, a high-bridged aquiline nose, hollow cheeks and a narrow, clean-shaven jaw",
+  "body": "hunk",
+  "bodyText": "tall, broad-shouldered hunk build, firm olive chest and defined abs, long strong legs",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "high-collared midnight-teal velvet frock coat worn open over his bare chest, vein-scarlet silk lining showing at the lapels and flared tails, fitted black breeches, tall polished black boots, pale orchid silk gloves",
+  "palette": [
+   [
+    "vein scarlet",
+    "#c40f26"
+   ],
+   [
+    "midnight teal",
+    "#10403f"
+   ],
+   [
+    "pale orchid",
+    "#d9b3e0"
+   ]
+  ],
+  "kit": "a silver-rimmed wine goblet with glowing crimson light swirling up out of it in fine threads",
+  "variant": "crimson goblet light",
+  "work": "Intimidation: the thrall master, keeping the captives in strict, quiet order",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-2",
+  "name": "Tribal heartbeat drummer",
+  "archetypeFamily": "berserker",
+  "twist": "A quiet Tribal drummer whose own heartbeat becomes red thunder and carries him through enemy lines.",
+  "personality": "quiet, steady, fierce, loyal",
+  "expression": "calm, intent eyes with a faint red glow",
+  "face": "a Tribal face, deep brown skin, black hair shaved at the sides into a tall beaded crest, red-lit dark brown eyes, a broad strong nose, full lips and a heavy square jaw",
+  "body": "bara",
+  "bodyText": "massive bara build, deep brown skin over a huge chest, sculpted abs and thick arms",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a skirt",
+  "clothes": "bare torso crossed by a single red-beaded chest cord, knee-length dark teal fibre kilt on a woven honey-coloured belt, beaded honey cuffs at the wrists and ankles, bare feet",
+  "palette": [
+   [
+    "heartbeat red",
+    "#e01b2b"
+   ],
+   [
+    "kilt teal",
+    "#14606a"
+   ],
+   [
+    "drum honey",
+    "#d99a3c"
+   ]
+  ],
+  "kit": "a waisted honey-wood talking drum on a cord, with rings of pulsing red light beating out from its hide head",
+  "variant": "crimson drumbeat rings",
+  "work": "Artistry: drummer, playing the camp's feast and dance nights",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-3",
+  "name": "Indian blood-light healer",
+  "archetypeFamily": "scary softie",
+  "twist": "A frightening Indian blood mage who glares at patients while warming their cold hands with red light.",
+  "personality": "gruff, gentle, protective, blunt, caring",
+  "expression": "a fierce glare under heavy brows",
+  "face": "an Indian face, warm brown skin, long black hair tied back at the nape, a huge full black beard, glaring black eyes under thick heavy brows, a wide strong nose and broad cheekbones",
+  "body": "bara",
+  "bodyText": "towering bara build, brown skin, broad chest and huge arms straining the cloth",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the arms",
+  "clothes": "tight knee-length dark plum-grey wool kaftan-shirt with a high collar, snow-white embroidery down the side-buttoned front and cuffs, thick dark leather belt, fitted dark trousers tucked into soft felt boots",
+  "palette": [
+   [
+    "dark wool",
+    "#3a2d3c"
+   ],
+   [
+    "ruby light",
+    "#ff3b4e"
+   ],
+   [
+    "snowfield",
+    "#eef3f5"
+   ]
+  ],
+  "kit": "warm ruby light glowing in both open palms, and a fur-trimmed leather healer's satchel",
+  "variant": "hand-warming ruby glow",
+  "work": "Doctor: healer in the infirmary, warming and tending the sick",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-4",
+  "name": "Island rower blood mage",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A mild Island ex-rower who hates fighting and uses blood magic only to end fights fast.",
+  "personality": "mild, kind, uneasy, dependable",
+  "expression": "a worried, soft half-smile",
+  "face": "a Polynesian islander face, sun-tanned skin, short wavy brown hair, light stubble, uneasy hazel eyes under worried brows, a broad soft nose and full lips",
+  "body": "bara",
+  "bodyText": "broad bara build, tanned skin, huge rower's shoulders and back, sculpted chest",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the chest",
+  "clothes": "close brick-red-and-sand-cream striped wool sailor's shirt pulled tight over his chest and shoulders, sleeves pushed to the elbow, knotted rope belt, fitted faded sky-blue canvas trousers rolled at the ankle, bare feet",
+  "palette": [
+   [
+    "brick red",
+    "#b03a2e"
+   ],
+   [
+    "faded sky",
+    "#7fb6dc"
+   ],
+   [
+    "sand cream",
+    "#efe1bf"
+   ]
+  ],
+  "kit": "a curling, wave-shaped shield of glowing crimson light over one open hand",
+  "variant": "crimson wave shield",
+  "work": "Cooking: mess-hall cook, making big pots of fish stew",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern"
+ }
+]

@@ -1,0 +1,202 @@
+[
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-1",
+  "name": "European masked plague doctor",
+  "archetypeFamily": "masked mystery",
+  "twist": "A silent European plague doctor who visits every closed house and never shows his face.",
+  "personality": "silent, fearless, dutiful, private",
+  "expression": "calm, steady eyes behind the mask",
+  "face": "a European face hidden by a white beaked mask with round clear glass lenses, pale skin at the throat and jaw edge, calm deep-set blue eyes with fine lines around them, straight grey hair falling long past his shoulders beneath the hat",
+  "body": "mature",
+  "bodyText": "tall, upright older man's build, broad shoulders, firm lean muscle, pale skin on his throat and long-fingered hands",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long robe with a beaked mask",
+  "clothes": "floor-length waxed black robe with a short shoulder cape and a high collar, herb-green cord belt with small herb pouches, wide flat-brimmed black hat, smooth white beaked mask, plain black boots, only his pale hands bare",
+  "palette": [
+   [
+    "waxed black",
+    "#1c1e20"
+   ],
+   [
+    "beak white",
+    "#ece7db"
+   ],
+   [
+    "herb green",
+    "#6f9150"
+   ]
+  ],
+  "kit": "a bundle of dried fever herbs and a long, slim wooden pointer staff",
+  "variant": "fever herbs",
+  "work": "Doctor: treats fever patients in the infirmary's closed ward",
+  "heritage": "european",
+  "skin": "pale",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-2",
+  "name": "Roman army surgeon",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A scathing Roman army surgeon who calls every patient a fool and saves them anyway.",
+  "personality": "scathing, skilled, impatient, secretly caring",
+  "expression": "one raised brow and a scornful half-smile",
+  "face": "a Roman face with fair skin, a strong high-bridged nose, a square jaw under dark stubble, sharp green eyes beneath straight heavy brows, short ruffled dark brown hair",
+  "body": "hunk",
+  "bodyText": "athletic, well-cut build, firm fair chest and defined abs, strong bare arms",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, sleeveless",
+  "clothes": "sleeveless indigo surgeon's tunic hanging open over his bare chest and abs, wide copper-red leather instrument belt with tool loops, straight lemon linen trousers, strapped brown sandals",
+  "palette": [
+   [
+    "surgeon's indigo",
+    "#3a3f7d"
+   ],
+   [
+    "lemon linen",
+    "#f3e6a2"
+   ],
+   [
+    "copper red",
+    "#c4623f"
+   ]
+  ],
+  "kit": "a short bone saw and a set of slim bronze probes",
+  "variant": "bone saw",
+  "work": "Doctor: performs surgery in the infirmary",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-3",
+  "name": "European infirmary broth nurse",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A tender European infirmary cook-nurse who spoons out broth and remembers how everyone takes it.",
+  "personality": "tender, attentive, cheerful, patient",
+  "expression": "a soft, rosy smile",
+  "face": "a European face with fair skin and rosy cheeks, a broad adult jaw, clean-shaven, a rounded nose, warm blue eyes with laugh lines, short soft waves of strawberry-brown hair showing under a white cap",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick fair forearms, wide rounded shoulders, rosy fair skin",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "infirmary smock and apron",
+  "clothes": "loose pale blue infirmary smock with sleeves rolled over thick forearms, long cream apron tied around his round belly, cherry-red neckerchief, soft white cloth cap, loose cream trousers, brown clogs",
+  "palette": [
+   [
+    "pale blue",
+    "#bcd7ec"
+   ],
+   [
+    "cream",
+    "#fbf3df"
+   ],
+   [
+    "cherry",
+    "#d04a5a"
+   ]
+  ],
+  "kit": "a lidded copper broth pot with a wooden ladle and a roll of clean bandages",
+  "variant": "broth pot",
+  "work": "Doctor: feeds and nurses the patients in the infirmary",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-4",
+  "name": "European field surgeon",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A blunt European field surgeon who decides in seconds and has no patience for complaints.",
+  "personality": "blunt, decisive, tough, unsentimental",
+  "expression": "a hard, level stare",
+  "face": "a European face with fair skin, high flat cheekbones, a heavy clean-shaven jaw, a straight blunt nose, cold grey eyes under low brows, dark gold hair shaved at the sides and tied in a short top-knot",
+  "body": "bara",
+  "bodyText": "massive sculpted build, huge fair bare shoulders, thick chest, hard-cut abs, powerful thighs",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide",
+  "clothes": "sleeveless tawny sealskin jerkin laced tight down the front and moulded to his chest and abs, pale fur-edged collar, long glacier-teal leather gloves to the upper arm, bare shoulders, close berry-black hose, laced hide boots",
+  "palette": [
+   [
+    "tawny seal",
+    "#a8845c"
+   ],
+   [
+    "glacier teal",
+    "#2f8f9b"
+   ],
+   [
+    "berry black",
+    "#3b1d2e"
+   ]
+  ],
+  "kit": "a set of leather field tourniquets and a wooden-handled cautery iron",
+  "variant": "cautery iron",
+  "work": "Doctor: treats the worst wounded first in the infirmary",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-5",
+  "name": "Roman bathhouse healer",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A modest Roman bathhouse healer who never asked to lead the ward but never leaves it.",
+  "personality": "modest, dependable, kind, quietly brave",
+  "expression": "a small, modest smile",
+  "face": "a Roman face with fair skin, a broad arched nose, full cheeks above a thick round brown beard, gentle hazel eyes under soft brows, short rumpled brown hair",
+  "body": "bear",
+  "bodyText": "big, burly build, heavy shoulders, a thick chest and a solid, rounded belly, fair skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "wrap healer's jacket",
+  "clothes": "fitted jade-green cotton wrap jacket crossed over his broad chest and snug on his belly, rice-white collar band, wide rice-white sash knotted at the side, elbow-length sleeves, brown-black trousers tucked into white cloth leg wraps, flat cloth shoes",
+  "palette": [
+   [
+    "jade",
+    "#58a58a"
+   ],
+   [
+    "rice white",
+    "#f5f2e6"
+   ],
+   [
+    "brown black",
+    "#3b2e2a"
+   ]
+  ],
+  "kit": "a stack of folded steam towels and small glazed salve jars",
+  "variant": "steam towels",
+  "work": "Doctor: treats aches and sores with steam and salve in the bathhouse",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "eastern"
+ }
+]

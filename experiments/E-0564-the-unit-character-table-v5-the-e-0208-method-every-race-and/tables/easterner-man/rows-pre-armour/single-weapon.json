@@ -1,0 +1,162 @@
+[
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-1",
+  "name": "Japanese remorseful wandering swordsman",
+  "archetypeFamily": "penitent",
+  "twist": "A remorseful Japanese who once killed for a cruel lord and now protects strangers on the road.",
+  "personality": "remorseful, gentle, humble, protective",
+  "expression": "a soft, sorrowful look with a faint, kind smile",
+  "face": "a Japanese face with fair skin, a lean straight jaw, a slim straight nose, single-lidded sorrowful brown eyes under low straight brows, light stubble on the chin, rough black hair falling loose to the shoulders with uneven strands across the forehead",
+  "body": "hunk",
+  "bodyText": "a tall, lean-waisted hunk with firm chest and shoulders, hard swordsman's forearms, fair skin",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "travelling kimono with cloak",
+  "clothes": "a loose, worn faded-mulberry travelling kimono with faded, mended hems, crossed at the collar to show only the throat, a lichen grey-green cloth sash, a frayed weathered straw-coloured cloak over the shoulders, loose faded-mulberry trousers tied into lichen grey-green shin wraps, straw sandals, a wide shallow straw hat",
+  "palette": [
+   [
+    "faded mulberry",
+    "#6e3a52"
+   ],
+   [
+    "weathered straw",
+    "#c9b37e"
+   ],
+   [
+    "lichen grey-green",
+    "#8a9278"
+   ]
+  ],
+  "kit": "a plain katana with its sharp edge on the inner curve and a blunt outer edge, in a worn dark wooden scabbard",
+  "variant": "reverse-edged katana",
+  "work": "Doctor: washes and dresses the wounds of the sick and injured in the infirmary",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-2",
+  "name": "Chinese one-eyed broadsword sellsword",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold Chinese blade for hire who counts the coins twice and never asks a name.",
+  "personality": "cold, greedy, exact, fearless",
+  "expression": "a flat, icy stare with one corner of the mouth slightly raised",
+  "face": "a Chinese face with fair skin, high sharp cheekbones, a strong square chin, clean-shaven, a high-bridged nose, a black leather patch over the left eye, one narrow icy brown right eye under a slanted brow, black hair with bold white streaks tied back in a thick tail, two loose white strands at the temples",
+  "body": "hunk",
+  "bodyText": "a big, hard-cut hunk with wide shoulders, a deep chest, thick sword arms and strong thighs, fair skin",
+  "mark": "eye: black leather patch over the left eye",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "iron plates over fur, one-shouldered",
+  "clothes": "dull iron-grey chest and belly plates strapped over a thick frost-grey fur jerkin, one large iron pauldron with three curved wolf claws on the right shoulder, the left upper arm bare, iron bracers, a dull purple waist sash under a wide belt, fitted dark grey hide leggings, fur-topped boots",
+  "palette": [
+   [
+    "dull iron grey",
+    "#474d55"
+   ],
+   [
+    "frost fur",
+    "#c8ccd0"
+   ],
+   [
+    "dull purple",
+    "#594067"
+   ]
+  ],
+  "kit": "a heavy single-edged Chinese broadsword with a wide curved blade, an iron ring pommel and a purple-wrapped grip, a fat coin pouch on the belt",
+  "variant": "heavy dao broadsword",
+  "work": "Intimidation: thrall master who keeps the thralls in order with few words",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-3",
+  "name": "Korean masked belt-sword duellist",
+  "archetypeFamily": "masked mystery",
+  "twist": "A masked Korean duellist who moves like falling snow and gives no name to those he saves.",
+  "personality": "quiet, secretive, graceful, kind",
+  "expression": "calm and unreadable, lips closed in a faint smile",
+  "face": "a Korean face with clear fair skin, a smooth pale violet half-mask over the brow, nose and upper cheeks, luminous grey-green single-lidded eyes showing through it, a slim tapered adult jaw, full well-shaped lips, long straight dark teal hair parted in the centre and falling past the shoulder blades",
+  "body": "slender",
+  "bodyText": "a long-limbed, slender man with a narrow waist, light defined muscle and straight shoulders, fair skin",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth suit with short cape",
+  "clothes": "a close silver-green suit of wrapped silk bands with a high neck, crossed over the chest and following every line of the torso, arms and legs, shadow-blue binding at the waist and forearms, small silver leaf clasps down one side, a short sheer pale violet gauze cape to the ribs, soft shadow-blue knee boots",
+  "palette": [
+   [
+    "silver green",
+    "#a9c4b0"
+   ],
+   [
+    "shadow blue",
+    "#283a52"
+   ],
+   [
+    "pale violet",
+    "#c5b4e0"
+   ]
+  ],
+  "kit": "a thin, flexible, ribbon-like steel sword with a small silver leaf hilt that sheathes around the waist as a belt",
+  "variant": "flexible belt sword",
+  "work": "Tailoring: weaves fine silk and gauze at the loom in the tailor's workshop",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-4",
+  "name": "Chinese gentleman general",
+  "archetypeFamily": "gentleman",
+  "twist": "A courteous Chinese general of the old school who salutes every opponent and then defeats him.",
+  "personality": "courteous, dignified, confident, fair",
+  "expression": "a composed, gracious smile with steady eyes",
+  "face": "a handsome older Chinese face with fair skin, a broad forehead, a strong straight nose, fine lines beside courteous dark brown eyes, full arched brows, a silver-streaked black topknot held by a small jade cuff, a neat moustache and a trimmed long beard streaked with silver",
+  "body": "mature",
+  "bodyText": "a mature, upright build with broad shoulders, a full solid chest, a sturdy waist and still-strong arms, fair skin",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted long general's coat",
+  "clothes": "a long dark red general's coat with a high collar, fitted over the chest and waist and split below for riding, a square ivory chest panel embroidered with a flying crane, a wide belt of carved green jade plaques, turned-back warm ivory cuffs, dark red trousers, tall black boots with ivory soles",
+  "palette": [
+   [
+    "general's red",
+    "#7d1820"
+   ],
+   [
+    "jade belt green",
+    "#6db58e"
+   ],
+   [
+    "warm ivory",
+    "#eee2c6"
+   ]
+  ],
+  "kit": "an elegant straight double-edged jian with a jade-set guard and a long ivory silk tassel, in a dark red lacquered scabbard",
+  "variant": "tasselled straight jian",
+  "work": "Negotiation: broker who settles contracts and prices with visiting lords and merchants",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ }
+]

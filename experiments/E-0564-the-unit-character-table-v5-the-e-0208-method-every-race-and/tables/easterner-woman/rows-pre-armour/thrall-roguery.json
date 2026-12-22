@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-1",
+  "name": "Korean tragic-actress thrall",
+  "archetypeFamily": "idol / diva",
+  "twist": "A celebrated Korean tragic actress who treats the Salon as her stage and every guest as her audience.",
+  "personality": "dramatic, proud, passionate, generous with her charm",
+  "expression": "a grand, sorrowful stage smile, chin high and eyes shining",
+  "face": "a Korean face, adult and striking, with fair skin, a softly rounded jaw, a straight slim nose and full dusky-rose lips; bright amber eyes under long lashes and fine arched brows; black-cherry hair in big glossy waves past the shoulders, parted deep to one side",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; fair skin on smooth shoulders, arms and waist",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "stage gown with side cutouts",
+  "clothes": "a faded gold satin stage gown with a structured boned bodice, worn champagne feather trim along the shoulder straps, open cutouts at both sides of the waist, and a long skirt slit to mid-thigh that ends in a frayed, mended train; scuffed dusky-rose heeled slippers",
+  "palette": [
+   [
+    "faded gold",
+    "#c3a055"
+   ],
+   [
+    "champagne",
+    "#e5d3b0"
+   ],
+   [
+    "dusky rose",
+    "#a8606e"
+   ]
+  ],
+  "kit": "a gilded stage goblet with worn gilding",
+  "variant": "gilded goblet",
+  "work": "Roguery: Salon courtier who charms guests with grand speeches and tragic scenes",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Dramatic",
+  "before": "A celebrated tragic actress of a city theatre",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A slim hammered iron collar sits close round her neck, dark and rough, its front smooth and plain all the way round.",
+  "jobPiece": "a gilded stage goblet",
+  "keepsake": "a crumpled dusky-rose silk stage rose, pinned at the waist"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-2",
+  "name": "Japanese spy thrall",
+  "archetypeFamily": "femme fatale",
+  "twist": "A velvet-voiced Japanese spy who entertains generals and lets them think they are in control.",
+  "personality": "seductive, patient, observant, self-possessed",
+  "expression": "a slow, knowing half-smile under lowered lashes",
+  "face": "a Japanese face, adult and alluring, with pale skin, a narrow chin, a fine straight nose and wine-tinted lips; long, upswept red-violet eyes with heavy lashes; violet-black hair falling over one shoulder in loose waves, the other side tucked behind her ear",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs; pale skin on her collarbones, arms and long legs",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "",
+  "clothingSubtype": "ragged open robe",
+  "clothes": "a faded midnight-blue cotton robe cut down to rags, its front plunging open over a firmly wrapped smoke-grey chest band, the sleeves torn off at the elbow, a frayed wine-red cloth sash at the waist and an uneven hem that leaves one leg bare from mid-thigh; plain straw sandals",
+  "palette": [
+   [
+    "faded midnight",
+    "#3e4159"
+   ],
+   [
+    "smoke grey",
+    "#85838a"
+   ],
+   [
+    "wine",
+    "#7a3b4c"
+   ]
+  ],
+  "kit": "a small black lacquer tray with a plain sake flask and one cup",
+  "variant": "sake tray",
+  "work": "Roguery: Salon courtier who pours drinks and draws talk out of officers and nobles",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Charmer",
+  "before": "A spy who entertained enemy generals",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "A slim dark iron manacle closes round each wrist, the two joined by one long, slack chain, and a plain rawhide collar is tied round her neck, its front smooth.",
+  "jobPiece": "a small black lacquer tray with a sake flask",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-3",
+  "name": "Chinese society-beauty thrall",
+  "archetypeFamily": "brat",
+  "twist": "A pampered Chinese society beauty who enjoys every compliment while her guests compete to please her.",
+  "personality": "smug, spoiled, clever, flirtatious",
+  "expression": "a smug, sidelong smile with one brow raised",
+  "face": "a Chinese face, adult and elegant, with porcelain skin, high cheekbones, a slim tapered jaw and a small, neat nose; sharp pink eyes with a cat-like upward tilt and glossy apricot lips; platinum hair in a smooth low chignon with one long curled lock down the side",
+  "body": "slender",
+  "bodyText": "tall and willowy, with long legs, a narrow waist and light muscle; porcelain skin on bare shoulders, midriff and legs",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "camisole top with short shorts",
+  "clothes": "a faded mint silk camisole top, lined and lightly boned, cropped above a bare midriff, with high-waisted pearl silk short shorts scalloped at the hem and darned at one side, a sheer torn apricot shawl draped over the elbows, and worn mint silk slippers",
+  "palette": [
+   [
+    "faded mint",
+    "#9cc2ac"
+   ],
+   [
+    "pearl",
+    "#e8e1d3"
+   ],
+   [
+    "apricot",
+    "#d79e75"
+   ]
+  ],
+  "kit": "a round silk fan on a slim wooden handle, painted with plain apricot blossoms",
+  "variant": "round silk fan",
+  "work": "Roguery: Salon courtier who plays rival guests against each other for her favour",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Schemer",
+  "before": "A society beauty courted by rich rivals",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a round silk fan",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-4",
+  "name": "Japanese flower-arranger thrall",
+  "archetypeFamily": "aesthete",
+  "twist": "A peaceful Japanese flower-arranging hostess who finds something beautiful even in a patched sleeve.",
+  "personality": "serene, gentle, attentive, refined",
+  "expression": "a calm, faint smile with soft, resting eyes",
+  "face": "a Japanese face, adult and graceful, with fair skin, a long oval shape, a delicate high-bridged nose and pale, gently curved lips; calm lilac single-lidded eyes under straight, soft brows; long, straight moss-green hair, centre-parted and tied low at the back with a plain cord",
+  "body": "slender",
+  "bodyText": "tall and slim, with a long neck, a narrow waist and light muscle; fair skin on her throat, hands and forearms",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "",
+  "clothingSubtype": "layered patched robes",
+  "clothes": "two layered linen robes, a mist-grey one under a lichen-green one, crossed neatly at the neck, with long wide sleeves patched at the elbow, a narrow faded iris cloth sash and a floor-length hem darned in fine white thread; plain cloth socks and straw sandals",
+  "palette": [
+   [
+    "lichen green",
+    "#a0a98c"
+   ],
+   [
+    "mist",
+    "#cfd0c6"
+   ],
+   [
+    "iris",
+    "#7f75a0"
+   ]
+  ],
+  "kit": "a shallow glazed flower vase holding one purple iris",
+  "variant": "iris vase",
+  "work": "Roguery: Salon courtier who arranges the flowers and puts guests at ease with quiet talk",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Serene",
+  "before": "A teahouse hostess known for her flower arranging",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a shallow flower vase with one iris",
+  "keepsake": "a pressed purple iris in a small paper fold, tucked into the sash"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-5",
+  "name": "Chinese jeweller's-daughter thrall",
+  "archetypeFamily": "gyaru",
+  "twist": "A chatty, glamorous Chinese jeweller's daughter who loves pretty things and gossips warmly with every guest.",
+  "personality": "chatty, glamorous, sunny, warm, resilient",
+  "expression": "a bright, open-mouthed grin with sparkling eyes, mid-chatter",
+  "face": "a Chinese adult woman's face with light golden skin, a soft heart shape, full round cheeks, a small rounded nose and glossy coral-pink lips; bright almond-shaped dark brown eyes with long lashes under softly arched brows; honey-light brown hair in long loose waves with a deep side part, one side tucked behind her ear, small brass bead earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, smooth light golden shoulders, arms and calves",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "torn faded hot-pink silk curtain panels wound snug from a firmly knotted, double-wrapped chest band down to the knee, a frayed smoky taupe silk panel wound over the hips and tied at one side, the loose ends knotted with dull brass beads, a ragged slit to mid-thigh on one side; shoulders, arms and lower legs bare, feet bare",
+  "palette": [
+   [
+    "faded hot pink",
+    "#b85a85"
+   ],
+   [
+    "smoky taupe",
+    "#8a7b6e"
+   ],
+   [
+    "brass bead",
+    "#b08d45"
+   ]
+  ],
+  "kit": "a small red-and-black lacquered jewel box with a brass clasp, held in one hand",
+  "variant": "jewel box",
+  "work": "Roguery: chats and charms guests at the Salon, showing them pretty trinkets",
+  "heritage": "chinese",
+  "skin": "light golden",
+  "dress": "eastern",
+  "disposition": "Cheerful survivor",
+  "before": "A jeweller's daughter who served at her father's counter",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron cuffs close round both her bare ankles, the left cuff and the right cuff joined by a short iron chain.",
+  "jobPiece": "a small lacquered jewel box",
+  "keepsake": "a string of small brass beads round her right wrist, dull gold"
+ }
+]

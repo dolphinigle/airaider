@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-1",
+  "name": "Slavic field-surgeon thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A tired Slavic field surgeon who still hears the cannon and never lets her hands shake.",
+  "personality": "steady, tired, dutiful, quietly kind",
+  "expression": "a tired, level gaze with her lips gently closed",
+  "face": "a Slavic face, a grown woman with wan fair skin, high wide cheekbones, shadows under deep-set dark grey eyes, straight dark-ash brows and a firm, well-shaped mouth; ash-brown hair in a loosely pinned twist with fallen strands at her cheeks",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, wan fair skin, firm forearms and steady, long-fingered hands",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted infantry surgeon's coat",
+  "clothes": "a faded field-grey army surgeon's coat, double-breasted and fitted at the waist, its sleeves pinned up above the elbows and its cuffs frayed, a stained dried-wine belt, a bandage-white shirt collar open at the throat, a long dark wine-brown wool skirt and scuffed black boots",
+  "palette": [
+   [
+    "field grey",
+    "#7B8079"
+   ],
+   [
+    "dried wine",
+    "#6A373B"
+   ],
+   [
+    "bandage white",
+    "#D8D2C4"
+   ]
+  ],
+  "kit": "a thick roll of clean linen bandages",
+  "variant": "bandage roll",
+  "work": "Doctor: stitches wounds and sets broken limbs in the infirmary",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Enduring",
+  "before": "An army surgeon who served through a long siege",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron cuff on each wrist, the two joined by a long light chain that leaves her hands free to work, and a plain collar of rough hide round her neck.",
+  "jobPiece": "a roll of bandages",
+  "keepsake": "a plain brass regimental button on a cord round her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-2",
+  "name": "Nordic sauna-attendant thrall",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "An unhurried Nordic sauna attendant whose warm, slow hands ease the stiffest back.",
+  "personality": "relaxed, warm, unhurried, easy-going",
+  "expression": "a drowsy, contented half-smile",
+  "face": "a Nordic face, a grown woman with fair, dewy pink skin, broad soft cheekbones, a short straight nose, full relaxed lips and heavy-lidded blue-green eyes; long pale gold hair, damp and darkened at the ends, clipped up loosely with locks clinging to her neck",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs and rounded shoulders, fair skin flushed pink and dewy from steam",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a steam-softened off-white linen wrap, loosely crossed into a low neckline that shows her cleavage, one wide sleeve sliding off a bare shoulder, a twisted cedar-brown cloth sash at the waist, a faded birch-green patch along the frayed knee-length hem, bare calves and feet",
+  "palette": [
+   [
+    "steam white",
+    "#D9D3C5"
+   ],
+   [
+    "birch leaf",
+    "#8DA077"
+   ],
+   [
+    "cedar",
+    "#9A6B4E"
+   ]
+  ],
+  "kit": "a leafy birch whisk and a folded linen towel",
+  "variant": "birch whisk",
+  "work": "Doctor: eases sore muscles with steam and massage in the bathhouse",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Unruffled",
+  "before": "A sauna attendant at a lakeside bathhouse",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a leafy birch whisk and a towel",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-3",
+  "name": "Slavic anatomy-artist thrall",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A bookish Slavic anatomy artist who talks happily about bones and blushes at everything else.",
+  "personality": "shy, curious, bookish, precise",
+  "expression": "a shy, blushing smile with curious eyes",
+  "face": "a Slavic face, a grown woman with pale indoor skin and a blush across high cheekbones, a slim straight nose, a soft narrow mouth and bright aqua eyes behind round wire spectacles; dusty blond hair in a long messy plait that falls over her chest, loose wisps at her temples",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, pale smooth skin, slim arms and fine-boned hands with charcoal-smudged fingertips",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a charcoal-smeared buff linen tunic-dress fitted close to the body and ending above the knee, narrow sleeves pushed to the elbows, a faded aqua cloth pencil roll cinched round the waist as a belt, thin charcoal-grey darned hose and flat cloth shoes",
+  "palette": [
+   [
+    "buff",
+    "#C1AB86"
+   ],
+   [
+    "charcoal",
+    "#4C4A4B"
+   ],
+   [
+    "faded aqua",
+    "#7FA3A3"
+   ]
+  ],
+  "kit": "a wooden sketch board with charcoal drawings of bones, pictures only, and a stick of charcoal",
+  "variant": "anatomy sketch board",
+  "work": "Doctor: examines and splints broken bones in the infirmary, guided by her own drawings",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Shy",
+  "before": "An artist who drew bones for a surgeons' hall",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A thin, loose collar of rough dark iron rests at the base of her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a sketch board with bone drawings",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-4",
+  "name": "Nordic leech-keeper thrall",
+  "archetypeFamily": "sadist",
+  "twist": "A wicked Nordic leech keeper who cures fevers well and enjoys every nervous shiver.",
+  "personality": "wicked, confident, skilled, mocking",
+  "expression": "a slow, cruel smile with gleaming eyes",
+  "face": "a Nordic face, a striking grown woman with cold white skin, sharp high cheekbones, a narrow high-bridged nose, thin arched brows, full dark-rose lips and gleaming green eyes; deep red-tinged strawberry hair in a sleek high bun, a long fringe swept beside one eye",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a tightly drawn waist, wide hips and soft strong thighs, cold white skin on bare shoulders and upper arms",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "corset over a tight blouse with a narrow knee skirt",
+  "clothes": "a worn bottle-green satin corset with rubbed seams and tight black lacing, buckled over a close black high-necked blouse cut away to bare the shoulders and upper arms, a small fall of yellowed bone-coloured lace at the throat, a narrow bottle-green skirt fitted closely to the knee with a frayed back slit, darned black stockings, tight black elbow gloves worn thin at the fingertips and scuffed black heeled shoes",
+  "palette": [
+   [
+    "faded bottle green",
+    "#2F5547"
+   ],
+   [
+    "black",
+    "#322F33"
+   ],
+   [
+    "pale bone",
+    "#D3C8B2"
+   ]
+  ],
+  "kit": "a small round glass jar of dark leeches in clear water, with a cloth lid and no label",
+  "variant": "leech jar",
+  "work": "Doctor: treats fevers and swellings with leeches in the infirmary",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Menacing",
+  "before": "A leech keeper feared and paid by rich patients",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron wrist stock holds both wrists side by side in front of her with her gloved hands free, and a broad, heavy weighted iron collar sits round her neck, over the top of the blouse.",
+  "jobPiece": "a jar of leeches",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-5",
+  "name": "Slavic ward-nurse thrall",
+  "archetypeFamily": "joker",
+  "twist": "A joking Slavic ward nurse who keeps her patients laughing while she changes their bandages.",
+  "personality": "funny, cheerful, caring, quick-witted",
+  "expression": "a wide, funny grin with twinkling eyes",
+  "face": "a Slavic face, a grown woman with fair warm-toned skin, full high cheekbones, a slightly upturned nose, a wide mobile mouth, laugh lines and twinkling grey eyes; bright ginger shoulder-length hair with ends flipped outward, under a dusty pink kerchief with white dots",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, fair warm-toned skin, soft capable arms and shapely bare calves",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a nurse's wrap dress pieced from pale-yellow and soft-blue cotton patches, crossed snugly over the front and tied at the waist, a modest V neckline, one sleeve to the elbow and one torn short, a frayed dusty-pink petticoat hem showing above the knees, flat cloth shoes",
+  "palette": [
+   [
+    "pale yellow",
+    "#D8C98E"
+   ],
+   [
+    "soft blue",
+    "#8AA0B8"
+   ],
+   [
+    "dusty pink",
+    "#C4979A"
+   ]
+  ],
+  "kit": "a small tin wash basin and a round sea sponge",
+  "variant": "basin and sponge",
+  "work": "Doctor: washes patients and changes their bandages in the infirmary",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Cheerful survivor",
+  "before": "A ward nurse in a crowded town hospital",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A single soft cord is tied round her left ankle.",
+  "jobPiece": "a wash basin and sponge",
+  "keepsake": ""
+ }
+]

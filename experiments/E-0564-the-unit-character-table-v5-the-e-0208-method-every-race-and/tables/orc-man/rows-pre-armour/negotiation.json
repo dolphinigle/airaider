@@ -1,0 +1,187 @@
+[
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-1",
+  "name": "Orc horse trader",
+  "archetypeFamily": "sly rogue",
+  "twist": "A sly orc horse trader who praises every old nag and somehow always sells it.",
+  "personality": "sly, charming, quick-witted, shameless",
+  "expression": "a crooked, knowing smile with one brow raised",
+  "face": "olive-green skin, a long handsome face with a sharp jaw and high cheekbones, auburn hair in a slick ponytail, a thin auburn moustache, bright green eyes, slim pointed ears, small neat polished tusks",
+  "body": "hunk",
+  "bodyText": "tall athletic build with a broad chest, narrow waist and strong rider's thighs, smooth olive-green skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced suede riding suit",
+  "clothes": "a meadow-green suede riding suit cut close to every muscle, laced up the front with saddle-brown cord and open at the throat, a raspberry silk scarf knotted at the neck, a slim saddle-brown belt, tall saddle-brown riding boots to the knee",
+  "palette": [
+   [
+    "meadow suede",
+    "#5b8f6a"
+   ],
+   [
+    "raspberry scarf",
+    "#d13a6a"
+   ],
+   [
+    "saddle brown",
+    "#8a4b2c"
+   ]
+  ],
+  "kit": "a fat leather coin purse, a brass-studded horse bridle and a rolled bill of sale with a plain wax seal",
+  "variant": "bridle and purse",
+  "work": "Negotiation: horse trader, buying and selling the company's mounts at the trading post"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-2",
+  "name": "Orc honey trader",
+  "archetypeFamily": "genki",
+  "twist": "A bright, loud orc trader who praises his hometown's goods so happily that buyers cannot resist.",
+  "personality": "bright, loud, tireless, warm, proud of home",
+  "expression": "a big open-mouthed grin with sparkling eyes",
+  "face": "a broad, friendly adult orc face with soft grey-green skin, round full cheeks, a short wide nose, a strong rounded jaw under a short round chestnut beard, short tight chestnut curls, sparkling brown eyes under thick arched brows, and small neat white tusks",
+  "body": "bear",
+  "bodyText": "big and heavy, a broad thick chest and wide shoulders, a soft round belly over solid muscle, thick arms, smooth soft grey-green skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a loose lemon-yellow linen shirt unlaced down to the belly and open over his broad chest, sleeves rolled above the elbows, a wide berry-pink cloth sash knotted at the waist, wide flowing leaf-teal trousers gathered at the ankle, tan leather sandals",
+  "palette": [
+   [
+    "lemon",
+    "#f6dc4a"
+   ],
+   [
+    "berry pink",
+    "#d94d78"
+   ],
+   [
+    "leaf teal",
+    "#2f9a8a"
+   ]
+  ],
+  "kit": "two wicker baskets full of golden honey jars with plain wax-sealed lids, and a wooden honey dipper",
+  "variant": "honey jars",
+  "work": "Negotiation: trades his hometown's honey with merchants at the market"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-3",
+  "name": "Orc sea-cargo dealer",
+  "archetypeFamily": "cool guy",
+  "twist": "A cool orc who arranges sea cargoes and closes great deals with a slow nod.",
+  "personality": "calm, confident, quiet, decisive",
+  "expression": "a level, half-lidded gaze with the faintest smile",
+  "face": "teal-green skin, a square chiselled face with a strong clean-shaven jaw and a straight broad nose, shoulder-length hair dyed white and swept back from the brow, dark brows, ice-blue eyes, small copper hoops in both ears, medium tusks, smooth and pale",
+  "body": "bara",
+  "bodyText": "huge sculpted build with very broad shoulders, a deep chest, thick arms and hard carved abs, teal-green skin",
+  "mark": "",
+  "heightCm": 196,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long linen sea coat",
+  "clothes": "a long loose white linen sea coat to the calf with a broad turned-down collar and copper clasps, closed over a plain white linen shirt, a deep navy waist sash, loose deep navy trousers, open copper-buckled leather sandals",
+  "palette": [
+   [
+    "linen white",
+    "#f2efe6"
+   ],
+   [
+    "deep navy",
+    "#13294b"
+   ],
+   [
+    "copper",
+    "#c06c3a"
+   ]
+  ],
+  "kit": "a cargo list marked with small ink pictures of barrels and crates, and a rolled contract with a copper-coloured wax seal",
+  "variant": "cargo list and contract",
+  "work": "Negotiation: shipping broker, arranging cargoes and closing contracts at the trading post"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-4",
+  "name": "Orc clay-pot seller",
+  "archetypeFamily": "earnest rookie",
+  "twist": "An earnest orc who sells his family's clay pots and proudly refuses to cheat anyone.",
+  "personality": "earnest, honest, proud, hopeful",
+  "expression": "a wide, open smile with bright, attentive eyes",
+  "face": "pale lichen-green skin, the fresh, handsome face of a young adult man with a firm square jaw, a broad soft nose and a dimple in one cheek, black hair in short neat curls, thick straight brows, warm brown eyes, short blunt tusks",
+  "body": "hunk",
+  "bodyText": "fit, well-muscled build with square shoulders, a firm chest and strong potter's forearms, pale lichen-green skin",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "market guild smock",
+  "clothes": "a roomy guild-blue market smock to mid-thigh with wide sleeves turned back at the wrists, a neat terracotta collar and a terracotta band at the hem, a big terracotta leather coin pouch on a shoulder strap, straight chalk-white trousers, plain brown ankle boots",
+  "palette": [
+   [
+    "terracotta",
+    "#c7623f"
+   ],
+   [
+    "guild blue",
+    "#4b74b8"
+   ],
+   [
+    "chalk",
+    "#eee9dd"
+   ]
+  ],
+  "kit": "a pair of terracotta clay pots painted with blue and white bands, and a big leather coin pouch",
+  "variant": "painted clay pots",
+  "work": "Negotiation: market trader, selling pottery at fair prices at the trading post"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-5",
+  "name": "Orc brewer's agent",
+  "archetypeFamily": "daddy",
+  "twist": "A warm old orc brewer's agent who ends clan quarrels over beer and good advice.",
+  "personality": "warm, fatherly, patient, good-humoured",
+  "expression": "a broad, crinkle-eyed smile",
+  "face": "moss-green skin, a wide, weathered, handsome face with laugh lines and ruddy cheeks, grey-streaked brown hair swept back, a big round grey-streaked beard, bushy brows, hazel eyes, large thick tusks worn smooth with age",
+  "body": "bear",
+  "bodyText": "big, heavy, broad-chested build with thick arms and a solid round belly, weathered moss-green skin",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "waistcoat tight over the belly",
+  "clothes": "an ale-amber wool waistcoat buttoned tight over his broad chest and round belly, a cream linen shirt straining at the shoulders with sleeves rolled above thick forearms, a hop-green neckerchief, snug brown wool breeches, hop-green knitted stockings, sturdy brown buckled shoes",
+  "palette": [
+   [
+    "ale amber",
+    "#cf8520"
+   ],
+   [
+    "cream",
+    "#f6e8c8"
+   ],
+   [
+    "hop green",
+    "#71923b"
+   ]
+  ],
+  "kit": "a wooden tasting mug with a foaming head of beer and a notched wooden tally stick",
+  "variant": "mug and tally stick",
+  "work": "Negotiation: brewer's agent, trading ale and settling disputes between buyers at the trading post"
+ }
+]

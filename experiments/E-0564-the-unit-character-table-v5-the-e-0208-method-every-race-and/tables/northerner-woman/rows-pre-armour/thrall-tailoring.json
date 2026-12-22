@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-1",
+  "name": "Slavic silk-stocking maker thrall",
+  "archetypeFamily": "femme fatale",
+  "twist": "A velvety Slavic silk-stocking maker who flatters every visitor and usually gets what she wants.",
+  "personality": "seductive, charming, patient, persuasive",
+  "expression": "a slow, knowing smile under heavy-lidded eyes",
+  "face": "a Slavic face, adult and sultry, with creamy fair skin, high wide cheekbones, a softly rounded nose and full lips; deep wine-red hair in glossy waves swept over one side; heavy-lidded green eyes with long dark lashes",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a clear waist, wide hips and soft strong thighs, creamy fair skin on her shoulders and arms",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted silk sheath dress with stockings",
+  "clothes": "a faded plum silk sheath dress, sleeveless with a softly curved neckline, cut close from chest to mid-calf, long side seams laced with smoke-grey cord over an opaque dusty-rose lining, the silk rubbed dull and patched at one side, darned smoke-grey silk stockings and scuffed low plum shoes",
+  "palette": [
+   [
+    "faded plum",
+    "#74496A"
+   ],
+   [
+    "smoke",
+    "#8C8590"
+   ],
+   [
+    "dusty rose",
+    "#BE8C8E"
+   ]
+  ],
+  "kit": "a wooden spool of dusty-rose silk thread",
+  "variant": "silk thread spool",
+  "work": "Tailoring: knits and seams fine silk stockings in the tailor's workshop",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Charmer",
+  "before": "A silk-stocking maker with wealthy private customers",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A loose length of rope ties her two wrists together with slack enough to sew, and a riveted band of rough dark iron sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a wooden spool of silk thread",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-2",
+  "name": "Nordic braid-weaver thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A detached Nordic braid weaver who counts every thread silently and never makes a mistake.",
+  "personality": "detached, precise, quiet, patient",
+  "expression": "a cool, level look with closed lips",
+  "face": "a Nordic face, adult and fine-boned, with very fair cool skin, high cheekbones, a straight narrow nose, pale straight brows and a long neck; white-blond hair in one waist-length fishtail braid, a few fine strands loose at the temples; icy blue eyes",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle, very fair cool skin on her neck and bare arms",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a straight ankle-length dress pieced from dull frost-blue wool remnants, sleeveless with a shallow square neck, pleated high under the bust and tied snug round the body with crossed linen-coloured woven tapes, mismatched iron-grey patches at the hem, plain linen foot wraps",
+  "palette": [
+   [
+    "dull frost blue",
+    "#8FA3B3"
+   ],
+   [
+    "linen",
+    "#CFC5AE"
+   ],
+   [
+    "iron grey",
+    "#5B6066"
+   ]
+  ],
+  "kit": "a small stack of square wooden weaving tablets strung with linen and blue thread",
+  "variant": "tablet-weaving cards",
+  "work": "Tailoring: weaves patterned braid and trim for the household's clothes at the band loom",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Cold",
+  "before": "A braid weaver who trimmed cloaks for noble halls",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff closes round each bare wrist, the two cuffs joined by one short iron chain.",
+  "jobPiece": "a stack of wooden weaving tablets with thread",
+  "keepsake": "a strip of blue patterned braid tied round the end of her hair"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-3",
+  "name": "Slavic shawl-knitter thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A motherly Slavic shawl knitter who settles every worry in the sewing room with gentle teasing.",
+  "personality": "warm, calm, teasing, dependable",
+  "expression": "a soft, amused smile with one brow slightly raised",
+  "face": "a Slavic face, adult and handsome, with warm fair skin, broad cheekbones, a gently rounded nose and light laugh lines beside her eyes; smoky ash-brown hair in a thick loose braid over one shoulder, soft wisps round her face; kind grey eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, warm fair skin on her neck, shoulders and forearms",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose dove-brown peasant blouse with a wide, low gathered neckline that shows her collarbones and cleavage, frayed sleeves pushed to the elbows, a holed faded-lilac knitted shawl knotted round the waist, a full milk-coloured skirt to the calf with uneven patches, soft cloth shoes",
+  "palette": [
+   [
+    "dove brown",
+    "#A08C7C"
+   ],
+   [
+    "milk",
+    "#DED4C2"
+   ],
+   [
+    "faded lilac",
+    "#9587A3"
+   ]
+  ],
+  "kit": "a pair of long wooden knitting needles and a ball of lilac wool",
+  "variant": "long knitting needles",
+  "work": "Tailoring: knits shawls and blankets in the sewing room",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Unruffled",
+  "before": "A shawl knitter who ran a village wool shop",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "wooden knitting needles and a ball of wool",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-4",
+  "name": "Nordic mitten-maker thrall",
+  "archetypeFamily": "dandere",
+  "twist": "A timid Nordic mitten maker who startles at footsteps and knits the warmest pairs in the house.",
+  "personality": "timid, gentle, careful, kind",
+  "expression": "a wary, blushing glance with slightly parted lips",
+  "face": "a Nordic face, adult and soft-featured, with pale skin, pink cheeks, a short straight nose, defined cheekbones and fine arched brows; pale strawberry-blond hair in a soft chin-length bob that falls over one eye; shy light green eyes",
+  "body": "curvy",
+  "bodyText": "a full bust, a clear waist and round hips under the heavy wool, pale skin with a pink flush at her neck and bare calves",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long nubby heather-coloured wool dress with a high rolled collar, loosely tied at the waist with oat yarn, its long frayed sleeves covering half her hands, oat and dull-cranberry darning at the elbows, the ragged hem ending above bare ankles, flat felt slippers",
+  "palette": [
+   [
+    "heather",
+    "#8B7D8E"
+   ],
+   [
+    "oat",
+    "#CBBFA6"
+   ],
+   [
+    "dull cranberry",
+    "#8F4650"
+   ]
+  ],
+  "kit": "a half-knitted oat wool mitten on short bone needles",
+  "variant": "short bone needles",
+  "work": "Tailoring: knits mittens and winter woollens in the sewing room",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Fearful",
+  "before": "A mitten maker from a remote mountain farm",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A single thin cord wrapped in soft wool is tied round one bare ankle.",
+  "jobPiece": "a half-knitted mitten on its needles",
+  "keepsake": "a single cranberry-red mitten tucked into her yarn belt"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-5",
+  "name": "Slavic shirt-maker thrall",
+  "archetypeFamily": "yandere",
+  "twist": "An intense Slavic shirt maker who sews lovingly for one guard captain and resents every other helper.",
+  "personality": "intense, devoted, jealous, meticulous",
+  "expression": "a tender smile with a fixed, unblinking gaze",
+  "face": "a Slavic face, adult and striking, with pale cool skin, high sharp cheekbones, a slim straight nose, a small pointed chin and faint shadows under her eyes; long ash-black hair, half tied up in loops with dusk-violet ribbon, the rest falling straight down her back; pale violet-grey eyes with a fixed gaze",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a narrow waist, wide hips and soft thighs, pale cool skin on her bare shoulders and upper chest",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder dress with a cleavage window",
+  "clothes": "a faded crimson blouse-dress with bare shoulders, a structured heart-shaped neckline showing cleavage, full chalk-white sleeves gathered at the elbows with frayed dusk-violet ribbon, a ribbon-laced waist, a gathered skirt with a mended, uneven calf-length hem, worn black ankle boots",
+  "palette": [
+   [
+    "faded crimson",
+    "#9E3F48"
+   ],
+   [
+    "chalk",
+    "#E0D8CC"
+   ],
+   [
+    "dusk violet",
+    "#5B4B66"
+   ]
+  ],
+  "kit": "a pair of iron sewing scissors and a half-sewn white linen shirt",
+  "variant": "sewing scissors",
+  "work": "Tailoring: cuts and sews linen shirts for the household guards",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Obsessive",
+  "before": "A shirt maker who sewed for a city garrison",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered collar of rough dark iron closes round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "sewing scissors and a half-sewn white shirt",
+  "keepsake": "a woman's silver shirt button on a thin cord round her neck, below the collar"
+ }
+]

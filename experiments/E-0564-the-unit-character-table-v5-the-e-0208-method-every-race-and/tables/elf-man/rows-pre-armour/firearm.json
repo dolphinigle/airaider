@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-1",
+  "name": "Elf clan raider",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A roaring elf clan raider who fires a bronze hand cannon and charges in after the smoke.",
+  "personality": "loud, fearless, reckless, hearty",
+  "expression": "a wild open-mouthed grin with bared teeth and blazing eyes",
+  "face": "long pointed elf ears with small bone rings, ruddy tanned skin, a rugged adult face with high broad cheekbones, a short straight nose and a heavy square jaw, bold red tribal bands tattooed across both cheekbones, fierce green eyes under thick copper brows, wild copper-red hair in thick braids strung with bone beads, a short braided copper beard at the chin",
+  "body": "bara",
+  "bodyText": "massive and powerful with broad shoulders, a thick sculpted chest, sharply cut abs and heavy arms, ruddy tanned skin, red tribal bands tattooed across the chest",
+  "mark": "tattoo: red tribal bands across his chest and cheekbones",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "powder bandolier over a bare chest with a fur kilt",
+  "clothes": "a broad wolfsbane-purple leather powder bandolier slung across the bare chest, hung with small bone-capped powder flasks, a short ochre-dyed fur kilt to mid-thigh on a wide belt with a bone buckle, wolfsbane-purple cloth bands wound around both upper arms, fur-trimmed rust-red hide boots to the calf; chest, abs and arms bare",
+  "palette": [
+   [
+    "wolfsbane purple",
+    "#5b3a6e"
+   ],
+   [
+    "ochre",
+    "#c78a2a"
+   ],
+   [
+    "rust red",
+    "#a33a22"
+   ]
+  ],
+  "kit": "a bronze hand cannon, a short heavy bronze barrel on a carved wooden haft, with a coiled slow match cord",
+  "variant": "hand cannon",
+  "work": "Survival: hunts game and dresses the hides for the camp"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-2",
+  "name": "Elf veteran musket grenadier",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A grizzled elf grenadier who fires his long musket in silence and steadies the whole line.",
+  "personality": "silent, steady, disciplined, dependable",
+  "expression": "a calm, level gaze with a closed mouth",
+  "face": "a ruggedly handsome mature elf face with fair, weathered skin, long pointed ears, short white hair brushed back, a full trimmed white beard, steady grey eyes under heavy white brows, fine lines at the eyes, a strong aquiline nose",
+  "body": "mature",
+  "bodyText": "a solid, mature build with wide square shoulders, a deep fair chest, thick forearms and a firm waist",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "infantry, long grenadier coat",
+  "clothes": "a calf-length faded brick-rose grenadier coat buttoned close over the broad chest, deep turned-back midnight-blue cuffs and a standing midnight-blue collar, a wide pale pipe-clayed cross-belt with a black cartridge box, pale fitted breeches, tall black gaiters over sturdy shoes",
+  "palette": [
+   [
+    "brick rose",
+    "#b0505a"
+   ],
+   [
+    "midnight blue",
+    "#1b2550"
+   ],
+   [
+    "pipe clay",
+    "#dfe8ea"
+   ]
+  ],
+  "kit": "a long flintlock musket with a dark walnut stock and plain steel fittings",
+  "variant": "long flintlock musket",
+  "work": "Mining: sets blasting powder in the quarry and breaks out the loosened stone"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-3",
+  "name": "Elf sea gunner",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grim elf sea gunner who fires a blunderbuss steadily and still hears old cannon at night.",
+  "personality": "grim, steady, quiet, watchful",
+  "expression": "a steady, far-off look with a tight, unsmiling mouth",
+  "face": "long pointed elf ears, tanned weather-worn skin, a lean handsome adult face with hollow cheeks, a sharp narrow nose and a firm jaw under light salt-white stubble, tired dark grey eyes with faint lines at the corners under low straight brows, tousled short salt-white hair",
+  "body": "hunk",
+  "bodyText": "tall and broad-shouldered with a firm chest, defined abs and strong arms, tanned skin, a long healed burn scar across the chest",
+  "mark": "body scar: a long burn scar across his chest",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "naval gunner's jacket open over a bare chest",
+  "clothes": "a short weathered wine-dark naval gunner's jacket with pale gold collar and cuffs and tarnished brass buttons, worn open over the bare chest and abs, sleeves rolled to the forearms, fitted sail-white canvas breeches on a black leather belt, sail-white stockings and buckled black shoes",
+  "palette": [
+   [
+    "wine dark",
+    "#5a1e2e"
+   ],
+   [
+    "pale gold",
+    "#e8c870"
+   ],
+   [
+    "sail white",
+    "#e9e4d8"
+   ]
+  ],
+  "kit": "a brass-mouthed blunderbuss with a flared bell muzzle and a dark wooden stock, a horn powder flask",
+  "variant": "blunderbuss",
+  "work": "Crafting: splices and coils rope for the camp's stores"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-4",
+  "name": "Elf carbine recruit",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A nervous but determined elf recruit who reloads carefully and improves with every volley.",
+  "personality": "earnest, nervous, determined, careful",
+  "expression": "a shy, hopeful smile with determined eyes",
+  "face": "a fresh, good-looking young adult elf face with fair skin, freckles across the nose and cheeks, long pointed ears flushed pink at the tips, short light brown hair with a cowlick at the crown, big earnest blue eyes, thick soft brows, a clean-shaven firm jaw",
+  "body": "hunk",
+  "bodyText": "a fit, sturdy build with a full freckled fair chest, rounded shoulders, firm arms and strong thighs",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug quilted jacket and tight breeches",
+  "clothes": "a snug hip-length fawn quilted jacket pulled tight over the chest and arms, wooden toggles down the front, a recruit-blue neckerchief knotted at the throat, a narrow brown powder-horn strap across the chest, tight moss-grey breeches, blue knitted stockings, plain brown ankle boots",
+  "palette": [
+   [
+    "fawn",
+    "#d2ad7b"
+   ],
+   [
+    "recruit blue",
+    "#3c6bb0"
+   ],
+   [
+    "moss grey",
+    "#838b72"
+   ]
+  ],
+  "kit": "a light flintlock training carbine with a plain beech stock, a small powder horn",
+  "variant": "light training carbine",
+  "work": "Cooking: peels vegetables, kneads bread and serves bowls in the mess hall"
+ }
+]

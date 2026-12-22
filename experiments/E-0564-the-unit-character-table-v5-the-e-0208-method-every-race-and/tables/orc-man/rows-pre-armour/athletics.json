@@ -1,0 +1,189 @@
+[
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-1",
+  "name": "Orc mill-wheel pusher",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, gentle orc who turns the heavy mill wheel and lets smaller workers rest.",
+  "personality": "gentle, patient, protective, quiet",
+  "expression": "a soft, calm smile with kind eyes",
+  "face": "grey-green skin, a broad square face with a strong jaw and a wide flat nose, thick straight brows over warm brown eyes, two large blunt ivory tusks, long pointed ears, a loose black shoulder-length mane pushed back from his forehead, clean-shaven",
+  "body": "bara",
+  "bodyText": "towering and massively muscled, huge rounded shoulders and chest, sculpted abs, thick arms and thighs, smooth grey-green skin",
+  "mark": "",
+  "heightCm": 199,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a harness",
+  "clothes": "two wide russet leather pulling straps crossed over a bare chest and joined by an iron ring, a pale sky-blue cloth pad under the straps on each shoulder, snug mustard-green wool knee breeches, a plain russet belt with nothing hanging from it, pale sky-blue calf wraps, flat russet leather shoes",
+  "lowerGarment": "snug mustard-green wool knee breeches",
+  "palette": [
+   [
+    "mustard green",
+    "#9aa13a"
+   ],
+   [
+    "strap russet",
+    "#a0522d"
+   ],
+   [
+    "pale sky",
+    "#c4dff0"
+   ]
+  ],
+  "kit": "a thick oak push bar from the mill wheel, capped with iron at both ends",
+  "variant": "mill push bar",
+  "work": "Athletics: turns the heavy mill wheel at the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-2",
+  "name": "Orc hay-bale stacker",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A kind orc who stacks hay bales all day and thanks everyone who helps him.",
+  "personality": "kind, grateful, honest, hard-working",
+  "expression": "a bright, open smile with a faint blush",
+  "face": "pale lichen-green skin with darker green freckles over the nose and cheeks, a handsome adult face with a clean jaw and a straight rounded nose, large clear green eyes, short neat white tusks, pointed ears, tousled short copper curls, clean-shaven",
+  "body": "hunk",
+  "bodyText": "tall and athletic, broad shoulders, a firm full chest, a trim waist and strong forearms, pale lichen-green skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the chest and arms",
+  "clothes": "a close-fitting peach knitted henley shirt with wooden buttons at the neck, stretched over the chest, sleeves pushed up to the elbows, a leaf-green kerchief knotted at the throat, tight straw-coloured canvas work trousers with leaf-green knee patches, a woven leaf-green belt, short tan leather boots",
+  "palette": [
+   [
+    "peach",
+    "#f4a67c"
+   ],
+   [
+    "straw",
+    "#e3cc86"
+   ],
+   [
+    "leaf green",
+    "#3f8a4a"
+   ]
+  ],
+  "kit": "a short curved iron hay hook with a wooden handle and a coil of baling twine",
+  "variant": "hay hook",
+  "work": "Athletics: hauls and stacks hay bales at the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-3",
+  "name": "Orc barrel roller",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A weary orc who rolls barrels up the ramp and expects nothing good from tomorrow.",
+  "personality": "weary, dry, blunt, dependable",
+  "expression": "a flat, tired look with one corner of the mouth raised",
+  "face": "clay-brown skin, a long rugged face with a heavy jaw and a strong hooked nose, hooded tired yellow eyes with shadows beneath them, medium yellowed tusks, pointed ears, receding black hair slicked straight back, dark stubble over the jaw and upper lip",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy sloping shoulders, thick arms and wide flanks, clay-brown skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "side cutouts, sleeveless",
+  "clothes": "a worn grey sleeveless work tunic split down both sides from armhole to hip, held by two rust-orange side ties and showing bare flanks and the curve of the belly, a wide barrel-brown leather belt, baggy barrel-brown wool trousers gathered at the ankle, rust-orange cloth wraps round the palms, scuffed brown boots",
+  "palette": [
+   [
+    "worn grey",
+    "#8c8c88"
+   ],
+   [
+    "barrel brown",
+    "#5c3d28"
+   ],
+   [
+    "rust orange",
+    "#b5562b"
+   ]
+  ],
+  "kit": "an iron barrel hook with a wooden grip, an oak barrel and a short plank loading ramp",
+  "variant": "barrel hook",
+  "work": "Athletics: rolls and loads barrels at the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-4",
+  "name": "Orc roof-beam hoister",
+  "archetypeFamily": "showman",
+  "twist": "A proud orc who hoists roof beams single-handed and winks at everyone watching below.",
+  "personality": "proud, playful, confident, generous",
+  "expression": "a wide, dazzling grin and a wink",
+  "face": "deep forest-green skin, a bold handsome face with high cheekbones, a chiselled chin and a short broad nose, sharply arched red brows over bright gold eyes, large curved white tusks with polished gold caps, gold hoops in pointed ears, a bright red mohawk a hand high with the sides shaved clean, clean-shaven",
+  "body": "bara",
+  "bodyText": "enormous sculpted muscle, very wide shoulders, a deep chest, sharp abs and a tight waist, thick bare arms, glossy deep forest-green skin",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "large",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide top with fitted breeches",
+  "clothes": "an emerald sleeveless hide top laced with gold cord down the front, moulded to the chest and abs, arms fully bare, close black wool breeches, a broad black leather lifting belt with a big round bright-gold buckle and nothing hanging from it, emerald hide wristbands, tall black boots with gold-trimmed cuffs",
+  "lowerGarment": "close black wool breeches",
+  "palette": [
+   [
+    "emerald",
+    "#109a5c"
+   ],
+   [
+    "black",
+    "#1c1c1e"
+   ],
+   [
+    "bright gold",
+    "#f0c030"
+   ]
+  ],
+  "kit": "a wide leather beam sling with an iron ring, a wooden pulley and a coil of thick rope",
+  "variant": "beam sling and pulley",
+  "work": "Athletics: hoists roof beams and heavy timber at the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-5",
+  "name": "Orc well digger",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A modest orc who digs wells because villages need them, though he longs for home.",
+  "personality": "modest, dutiful, homesick, steady",
+  "expression": "a small, shy smile with wistful eyes",
+  "face": "dark olive-green skin, a round, sturdy, friendly face with full cheeks and a wide soft nose, gentle deep-set brown eyes under bushy brows, small rounded tusks showing through his beard, pointed ears half hidden by hair, a shaggy brown mop falling over the forehead, a bushy brown beard",
+  "body": "bear",
+  "bodyText": "broad, thick and heavy-set, a solid barrel chest over a sturdy belly, strong round shoulders and big hands, dark olive-green skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "loose smock and overtrousers",
+  "clothes": "a loose hip-length clay-coloured linen smock stained with dried mud at the hem and cuffs, a thick oat knitted scarf wound twice round the neck, wide well-blue waxed canvas overtrousers, oat wool socks folded over heavy clay-brown leather boots",
+  "palette": [
+   [
+    "clay",
+    "#a8714e"
+   ],
+   [
+    "well blue",
+    "#2c5a7c"
+   ],
+   [
+    "oat",
+    "#d9cdb0"
+   ]
+  ],
+  "kit": "a long-handled well spade with a narrow iron blade and a worn ash shaft",
+  "variant": "well spade",
+  "work": "Athletics: digs wells and hauls up the earth for the Work Yard"
+ }
+]

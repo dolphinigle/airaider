@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-1",
+  "name": "European shadow-rope sadist",
+  "archetypeFamily": "lusty",
+  "twist": "A flushed, lusty European sadist who binds enemies in warm shadow and savours their pleading.",
+  "personality": "lustful, cruel, patient, playful, self-assured",
+  "expression": "deeply flushed, half-closed eyes and a slow, hungry smile",
+  "face": "a European face with flushed pale skin, a strong blush across the cheeks and nose, hungry half-closed violet eyes under heavy lashes, high arched brows, a short straight nose, full rose-red lips, a soft rounded jaw, and long loose wine-red curls tumbling past her shoulders",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous adult figure with a very full bust, a narrow waist, wide hips and soft strong thighs, pale skin flushed pink at the shoulders and collarbones",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "cropped shawl-collar spencer with skintight suede breeches",
+  "clothes": "a short deep violet velvet spencer jacket cut tight to the ribs, with a wide plunging shawl collar faced in hot rose satin and fastened by a single hot rose cord frog under the bust, over a firm boned moth-grey satin underbodice that covers the bust; long close velvet sleeves with hot rose satin cuffs turned back to the forearm; skintight moth-grey suede breeches with hot rose stitching along the outer seams; a narrow violet velvet band at the bare strip of waist below the jacket; heeled violet leather boots to mid-thigh; cleavage, collarbones and a strip of waist show",
+  "palette": [
+   [
+    "velvet violet",
+    "#35145a"
+   ],
+   [
+    "hot rose",
+    "#ea3f77"
+   ],
+   [
+    "moth grey",
+    "#a9a3b5"
+   ]
+  ],
+  "kit": "long silken ropes of warm violet-black shadow, soft as ribbon, with a faint rose glow along their edges",
+  "variant": "silken shadow ropes",
+  "work": "Intimidation: a thrall master who breaks in stubborn captives and teaches them to obey",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-2",
+  "name": "European empty-castle shadow mistress",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A proud European mistress of an empty castle whose shadows curtsy before they strike.",
+  "personality": "proud, gracious, exacting, lonely, composed",
+  "expression": "chin raised, cool eyes, a small gracious smile",
+  "face": "a European face with very pale skin, crimson-brown eyes with a level, lofty gaze, thin straight brows, a long narrow nose, high cheekbones, a pointed chin, dark rose lips, and straight ash-brown hair parted at the side and gathered in a loose low tail with a tarnished-silver ribbon",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, very pale smooth shoulders and a long neck",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder robe over a slip dress",
+  "clothes": "a long midnight-blue velvet dressing robe with wide cuffs and tarnished-silver embroidery, slipping off both shoulders and loosely tied with a silver cord, over an opaque black-rose satin slip dress with a seamed, lace-edged bodice and a slit to mid-thigh, and dark velvet slippers; bare shoulders, collarbones and one leg",
+  "palette": [
+   [
+    "castle blue",
+    "#1c2448"
+   ],
+   [
+    "black rose",
+    "#2a0f1c"
+   ],
+   [
+    "tarnished silver",
+    "#a0a3ad"
+   ]
+  ],
+  "kit": "a branched tarnished-silver candlestick with dark-flamed candles, and a few knee-high, faceless shadow servants in maid and footman shapes",
+  "variant": "candlestick shadow servants",
+  "work": "Roguery: a Salon courtier who receives noble guests and charms them with perfect castle manners",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-3",
+  "name": "Roman shadow-gate sealer",
+  "archetypeFamily": "penitent",
+  "twist": "A remorseful Roman who once opened a dark gate and now seals others with her own shadow.",
+  "personality": "remorseful, humble, dutiful, steady, selfless",
+  "expression": "sorrowful eyes, lips pressed in quiet resolve",
+  "face": "a Roman face with pale skin, large sorrowful grey eyes with faint shadows beneath them, thick straight dark brows, a high-bridged aquiline nose, slightly hollow cheeks, a soft unpainted mouth, and black hair chopped unevenly at the shoulders with a few strands across her brow",
+  "body": "slender",
+  "bodyText": "a slender adult figure with long legs, a narrow waist and light working muscle in the arms and shoulders, pale skin",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "close belted tunic with tight leggings",
+  "clothes": "a close-fitting ash-rose wool tunic to mid-thigh with long tight sleeves, a broad hide belt hung with small amber-brown bone seals, a short brown fur shawl pinned with a bone toggle, snug gate-blue wool leggings and hide-wrapped ankle boots; fully covered, her slim shape clear",
+  "palette": [
+   [
+    "ash rose",
+    "#b08a90"
+   ],
+   [
+    "gate blue",
+    "#233d70"
+   ],
+   [
+    "seal amber",
+    "#c07a28"
+   ]
+  ],
+  "kit": "a set of palm-sized bone tablets carved with plain rings and notches, each holding a seal of dark blue shadow drawn from her own",
+  "variant": "bone-tablet shadow seals",
+  "work": "Athletics: hauls water and stacks split logs in the Work Yard, taking the heaviest loads without complaint",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-4",
+  "name": "European shadow-moth night reader",
+  "archetypeFamily": "kuudere",
+  "twist": "A silent European night reader whose ink-dark moths turn pages and put out enemy torches.",
+  "personality": "silent, calm, observant, learned, quietly kind",
+  "expression": "still and unreadable, with a steady, lowered gaze",
+  "face": "a European face with smooth porcelain skin, still dark blue eyes with long lower lashes, soft level brows, a slim straight nose, a smooth oval jaw, full pale lips, and very long straight dark brown hair with a centre parting, tied near the ends with a jade cord",
+  "body": "voluptuous",
+  "bodyText": "a tall voluptuous adult figure with a very full bust, a soft waist, wide hips and full thighs, porcelain-pale shoulders and nape",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "loose-shouldered kimono robe",
+  "clothes": "a long black silk kimono robe patterned with jade-mist cranes, its orange-red lining showing at the wide sleeves and hem, worn loose off the shoulders over a firmly wrapped black under-bodice, held by a wide jade sash tied flat at the back, with a front opening to mid-thigh, white split-toe socks and black lacquered sandals; bare shoulders, nape and upper chest",
+  "palette": [
+   [
+    "ink black",
+    "#14161c"
+   ],
+   [
+    "jade mist",
+    "#a8cfb4"
+   ],
+   [
+    "lining red",
+    "#d5502f"
+   ]
+  ],
+  "kit": "a swarm of small ink-black shadow moths with smoky wing edges, and an old cloth-bound picture book with a blank cover",
+  "variant": "shadow moth swarm",
+  "work": "Lore: a night scribe who copies fading chronicles and keeps the library's oldest books in order",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "eastern"
+ }
+]

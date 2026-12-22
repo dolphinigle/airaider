@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-1",
+  "name": "Tribal bone-dagger trickster",
+  "archetypeFamily": "trickster",
+  "twist": "A sly Tribal trickster who fights with twin bone daggers and fools every foe with quick feints.",
+  "personality": "sly, playful, quick-witted, mischievous",
+  "expression": "a lopsided knowing grin, one brow raised",
+  "face": "a Tribal face, deep brown skin, long thin braids falling loose past her shoulders with clay beads at the ends, bright amber eyes, high sharp cheekbones, a broad soft nose, full lips",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, smooth deep brown arms and shoulders",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide",
+  "clothes": "olive-drab laced hide bodice-suit fitted from collar to ankle, criss-cross lacing down both sides, dusk-plum cloth bindings wrapped up the forearms, ivory bead collar, bare shoulders",
+  "palette": [
+   [
+    "olive drab",
+    "#5c6b2f"
+   ],
+   [
+    "ivory",
+    "#ece0c6"
+   ],
+   [
+    "dusk plum",
+    "#5a3157"
+   ]
+  ],
+  "kit": "twin carved bone daggers with plum-wrapped grips",
+  "variant": "bone daggers",
+  "work": "roguery: a Salon courtier who charms guests with sleight-of-hand games",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-2",
+  "name": "Indian katar traveller",
+  "archetypeFamily": "free spirit",
+  "twist": "A free-spirited Indian traveller who fights with twin katars and never stays in one town for long.",
+  "personality": "carefree, warm, adventurous, easy-going",
+  "expression": "a relaxed open smile, eyes bright",
+  "face": "an Indian face, warm tanned skin, long black hair loose to the waist with vermilion and saffron ribbons tied in, large dark almond eyes, thick dark brows, a straight nose with a small gold nose stud, full soft lips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, a bare tanned midriff and arms",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "one-shoulder crop top with a short kilt",
+  "clothes": "a one-shouldered turquoise brocade wrap top cut short above the ribs, bare midriff and one bare shoulder, a vermilion leather blade belt slung diagonally from hip to waist, a short saffron-yellow wrapped kilt, vermilion cloth wraps from ankle to knee, gold anklets, bare feet",
+  "palette": [
+   [
+    "turquoise",
+    "#30c0c0"
+   ],
+   [
+    "vermilion",
+    "#e34234"
+   ],
+   [
+    "saffron yellow",
+    "#f4c430"
+   ]
+  ],
+  "kit": "twin long katars with forearm-length blades and brass H-shaped grips",
+  "variant": "long katars",
+  "work": "survival: gathering wild herbs and roots for the camp stores",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-3",
+  "name": "Mediterranean falcata duellist",
+  "archetypeFamily": "kuudere",
+  "twist": "A cold Mediterranean assassin who fights with two short falcata swords and wastes no words.",
+  "personality": "cool, reserved, precise, quietly loyal",
+  "expression": "calm, unreadable, a level grey stare",
+  "face": "a Mediterranean face, light olive skin, a sleek short black bob cut to the jaw, cool grey eyes under straight dark brows, a strong straight nose, a defined jaw, small unsmiling lips",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, strong thighs, light olive skin on her neck and hands",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted shinobi garb",
+  "clothes": "fitted charcoal shinobi garb: a crossed-front jacket cut tight to the body with a high collar and sleeves bound at the wrist, a wine-red obi sash cinched hard at the waist, close charcoal leggings wrapped with olive cloth bindings from ankle to knee, split-toe tabi boots",
+  "palette": [
+   [
+    "charcoal",
+    "#2e2e2e"
+   ],
+   [
+    "wine",
+    "#6a1d33"
+   ],
+   [
+    "olive",
+    "#7c8a3d"
+   ]
+  ],
+  "kit": "a pair of short forward-curved falcata swords",
+  "variant": "twin falcatas",
+  "work": "roguery: a Salon courtier who keeps guests' secrets and pours the wine",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-4",
+  "name": "Desert kilij street boss",
+  "archetypeFamily": "delinquent",
+  "twist": "A cocky Desert street boss who swings twin scimitars and always looks after her own crew.",
+  "personality": "cocky, rowdy, loyal, hot-tempered",
+  "expression": "a smug challenging smirk, chin up",
+  "face": "a Desert face, rich brown skin, long thick black hair pulled into a rough high tail, fierce amber eyes lined with kohl, bold arched brows, a high-bridged nose, wide full lips",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, bare rich brown arms and belly",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-front top",
+  "clothes": "long crimson-rose vest hanging open to the knees over a charcoal-blue wrapped breast band, bare midriff, wide pale-sand trousers gathered at the ankle, a thick knotted charcoal waist sash",
+  "palette": [
+   [
+    "crimson rose",
+    "#c0395a"
+   ],
+   [
+    "charcoal blue",
+    "#2f3e4e"
+   ],
+   [
+    "pale sand",
+    "#e8d9b5"
+   ]
+  ],
+  "kit": "a pair of heavy-tipped kilij scimitars",
+  "variant": "twin kilij",
+  "work": "athletics: hauling water and splitting logs in the work yard",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern"
+ }
+]

@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-1",
+  "name": "Wolfkin night-watch nurse",
+  "archetypeFamily": "onee-san",
+  "twist": "A soothing, motherly wolfkin who takes the infirmary's night watch and jokes gently with sleepless patients.",
+  "personality": "warm, teasing, patient, capable, reassuring",
+  "expression": "a soft, knowing smile with gently lowered eyes",
+  "face": "a mature, oval adult face with light brown skin, kind hazel eyes with long lashes, full lips, softly arched brows and a small beauty spot under the left eye; dark chestnut hair in a soft low bun with loose strands at the cheeks; upright chestnut wolf ears with paler inner fur",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, smooth light brown skin, a thick chestnut wolf tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "nurse's long dress with apron and short cape",
+  "clothes": "an ankle-length pistachio nurse's dress with a softly gathered skirt and long cuffed sleeves, a cream bib apron tied in a wide bow at the back, a short warm-rose shoulder cape closed with a cloth button, and soft cream slippers; only her face, throat and hands show",
+  "palette": [
+   [
+    "pistachio",
+    "#b9d78c"
+   ],
+   [
+    "warm rose",
+    "#d76e82"
+   ],
+   [
+    "cream",
+    "#faf3e1"
+   ]
+  ],
+  "kit": "a shaded brass night lamp and a wooden medicine tray with small cups and plain bottles",
+  "variant": "lamp and tray",
+  "work": "doctor: keeps the infirmary's night watch, giving medicine and settling restless patients"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-2",
+  "name": "Wolfkin tooth-puller",
+  "archetypeFamily": "scary softie",
+  "twist": "A scowling wolfkin tooth-puller who frightens every patient and then holds their hand through the worst.",
+  "personality": "gruff, intimidating, tender-hearted, loyal",
+  "expression": "a fierce scowl with bared fangs and worried eyes",
+  "face": "a bold, strong-jawed adult face with tan skin, fierce orange eyes, thick angled dark red brows, a broad nose and strong white fangs showing at the lips; a rough-cut dark red mane falling in uneven layers to the shoulder blades; large, shaggy dark red wolf ears",
+  "body": "voluptuous",
+  "bodyText": "a tall, powerful full figure, a very full bust, wide hips, soft strong thighs and firm forearms, tan skin, a heavy dark red wolf tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug work shirt with a fitted leather apron skirt",
+  "clothes": "a snug wool shirt in wine and cream stripes, buttoned to the collar with the sleeves rolled above the elbows, a close-fitting gunsmoke-grey leather apron skirt buckled high at the waist and reaching below the knee, dark grey stockings and sturdy wine-brown ankle boots; her forearms show",
+  "palette": [
+   [
+    "wine stripe",
+    "#86324a"
+   ],
+   [
+    "cream",
+    "#f0e6d4"
+   ],
+   [
+    "gunsmoke",
+    "#5c5d63"
+   ]
+  ],
+  "kit": "long-handled iron dental pliers and a small stoppered bottle of clove oil",
+  "variant": "dental pliers",
+  "work": "doctor: pulls bad teeth and treats sore gums at the infirmary"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-3",
+  "name": "Wolfkin penitent pain-healer",
+  "archetypeFamily": "penitent",
+  "twist": "A remorseful wolfkin who once served as a torturer and now eases pain wherever she finds it.",
+  "personality": "remorseful, quiet, gentle, humble, steadfast",
+  "expression": "a sorrowful, tender look with lowered eyes and closed lips",
+  "face": "a narrow, beautiful adult face with pale skin, high cheekbones, lowered grey-violet eyes with faint shadows beneath them, straight black brows and a thin, gentle mouth; black hair cut short at the nape with a longer side-swept front; slim dark grey wolf ears tilted slightly down",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle and long fine hands, smooth pale skin, a smooth dark grey wolf tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped linen column dress",
+  "clothes": "a plain ash-grey linen dress wrapped close in overlapping diagonal bands from throat to ankle, with tight long sleeves to the knuckles, a narrow dark umber cord wound twice round the waist, a faded blue lining showing at the collar and wrapped hem, and flat dark umber sandals; only her face, neck, hands and feet show",
+  "palette": [
+   [
+    "ash linen",
+    "#a9a59c"
+   ],
+   [
+    "dark umber",
+    "#4c3a30"
+   ],
+   [
+    "faded blue",
+    "#7d93a6"
+   ]
+  ],
+  "kit": "small clay flasks of warm oil and a stack of folded linen cloths",
+  "variant": "warm oils",
+  "work": "doctor: eases cramps, old aches and lasting pain at the infirmary with warm oils and compresses"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-4",
+  "name": "Wolfkin steam-bath healer",
+  "archetypeFamily": "airhead",
+  "twist": "A cheerful, scatterbrained wolfkin who runs the healing steam baths and makes everyone feel better.",
+  "personality": "cheerful, scatterbrained, affectionate, generous",
+  "expression": "a bright, dreamy open smile",
+  "face": "a soft, round-cheeked adult face with rosy tan skin, dreamy honey eyes, a short rounded nose, full peach lips and light green brows; damp mint-green waves pinned up loosely with curling strands at the neck and temples; fluffy cream wolf ears, one tip flopping over",
+  "body": "curvy",
+  "bodyText": "a soft hourglass figure, a full bust, a clear waist, round hips and smooth calves, rosy tan skin with a damp glow, a fluffy cream wolf tail",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder bath robe",
+  "clothes": "a thick cotton bath robe in lavender, worn off both shoulders over a firm sea-blue wrapped band top, wide sleeves pushed to the elbows, closed at the waist with a broad sunny-yellow sash tied in a big side bow, the hem at the knee with sea-blue edging, and wooden bath sandals; her shoulders, collarbones and calves show",
+  "palette": [
+   [
+    "bath lavender",
+    "#c8afeb"
+   ],
+   [
+    "sunny yellow",
+    "#ffe164"
+   ],
+   [
+    "sea blue",
+    "#4696c8"
+   ]
+  ],
+  "kit": "a round wooden water bucket and an armful of thick folded towels",
+  "variant": "bucket and towels",
+  "work": "doctor: runs the bathhouse's healing steam baths, heating the water and looking after the bathers"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-5",
+  "name": "Wolfkin burn healer",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A grave, steady wolfkin who treats burns and never looks away from what others cannot bear.",
+  "personality": "steady, grave, brave, compassionate",
+  "expression": "a calm, level gaze with a serious mouth",
+  "face": "a striking, long adult face with dark brown skin, steady dark-gold eyes, sculpted cheekbones, a broad straight nose, full lips and a strong chin; tight black cornrows gathered at the nape into a short bundle; tall, pointed black wolf ears",
+  "body": "slender",
+  "bodyText": "very tall and long-limbed, a straight back, square shoulders, a narrow waist and lean muscle, smooth dark brown skin, a sleek black wolf tail",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted healer's coat with slim trousers",
+  "clothes": "a sharply fitted terracotta healer's coat with a short stand collar, a diagonal row of cloth buttons and a hip-length hem, wide pale blue-grey turned-back cuffs, a matching narrow belt with two small pouches, slim dark plum trousers and flat dark plum knee boots; only her face, neck and hands show",
+  "palette": [
+   [
+    "terracotta",
+    "#be5f41"
+   ],
+   [
+    "water grey",
+    "#cddce1"
+   ],
+   [
+    "dark plum",
+    "#4b2d4b"
+   ]
+  ],
+  "kit": "lidded clay salve pots, a flat wooden spatula and rolls of clean gauze",
+  "variant": "burn salves",
+  "work": "doctor: treats burns at the infirmary with cooling salves and fresh dressings"
+ }
+]

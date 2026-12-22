@@ -1,0 +1,208 @@
+[
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-1",
+  "name": "Nordic woodland wanderer",
+  "archetypeFamily": "free spirit",
+  "twist": "A restless Nordic wanderer who forages through the forests and sleeps under open sky.",
+  "personality": "restless, easy-going, curious, independent",
+  "expression": "a relaxed, inviting half-smile",
+  "face": "a Nordic face with fair skin, freckles thick over a straight nose and high broad cheekbones; long loose honey-ash hair falling past the shoulders; clear green eyes under light brows; clean-shaven, a wide mouth and a firm jaw",
+  "body": "hunk",
+  "bodyText": "tall, well-cut hunk build with a firm chest, defined abs and strong long legs; fair skin with freckles over the shoulders and arms",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth with a shoulder drape",
+  "clothes": "a fern-green suede drape stitched with leaf shapes over one shoulder, leaving the chest and abs bare; a short buckskin loincloth on a braided twilight-lilac cord; lilac cloth wraps on the forearms; soft buckskin ankle boots, bare thighs",
+  "palette": [
+   [
+    "fern",
+    "#6fa65a"
+   ],
+   [
+    "buckskin",
+    "#c79a67"
+   ],
+   [
+    "twilight lilac",
+    "#8e7fc0"
+   ]
+  ],
+  "kit": "a woven foraging sling bag full of mushrooms and berries, and a small curved mushroom knife",
+  "variant": "foraging sling",
+  "work": "Survival: forages mushrooms, berries and wild herbs for the camp stores",
+  "heritage": "nordic",
+  "skin": "fair, freckled",
+  "dress": "elven",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-2",
+  "name": "Slavic bear hunter",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A roaring Slavic bear hunter who loves the wild and shares his meat with all.",
+  "personality": "loud, fearless, generous, hearty",
+  "expression": "a wide, toothy, roaring grin",
+  "face": "a Slavic face with ruddy skin, broad high cheekbones, a strong blunt nose and heavy dark brows; wild dark brown braids and a thick dark beard; bright amber-grey eyes; two broad stripes of berry-pink war paint across each cheek",
+  "body": "bara",
+  "bodyText": "massive bara build with a huge chest, thick arms and sculpted abs; ruddy skin under thick dark chest and body hair",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, barbarian fur",
+  "clothes": "a sleeveless shaggy brown bearskin vest hanging wide open over a bare hairy chest; a necklace of ivory-coloured bear teeth; berry-pink war paint bands round the bare upper arms; fitted dark brown hide trousers laced down the outer thighs, held by a plain belt with nothing hanging from it; fur-topped brown boots",
+  "lowerGarment": "fitted dark brown hide trousers laced down the outer thighs",
+  "palette": [
+   [
+    "bear brown",
+    "#4a2f22"
+   ],
+   [
+    "berry war paint",
+    "#e0408a"
+   ],
+   [
+    "tooth ivory",
+    "#efe4c8"
+   ]
+  ],
+  "kit": "a stout boar spear with a broad crossbarred blade, and a coil of rope snares",
+  "variant": "boar spear",
+  "work": "Survival: hunts big game and brings back meat for the whole camp",
+  "heritage": "slavic",
+  "skin": "ruddy",
+  "dress": "wolfkin",
+  "bodyHair": "standard"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-3",
+  "name": "Nordic ice fisherman",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Nordic ice fisherman who reads the frozen lake and never loses his way.",
+  "personality": "silent, patient, steady, observant",
+  "expression": "a calm, level gaze, mouth closed",
+  "face": "a Nordic face with windburnt fair skin, red over the cheekbones and the bridge of a broad straight nose; frosty blond hair in one thick braid and a long full frosty blond beard; deep-set pale blue eyes under thick pale brows",
+  "body": "bear",
+  "bodyText": "big, broad bear build with heavy shoulders, thick arms and a solid round belly; fair skin with a light dusting of blond hair on the chest and forearms",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "leather armour with fur shoulders",
+  "clothes": "a hardened seal-grey leather cuirass with large riveted plates, shaped round a broad chest and belly; thick walrus-tan fur over both shoulders; an ice-aqua wool undershirt with the sleeves pushed up over strong forearms; thick grey hide trousers; heavy iron-shod tan boots",
+  "palette": [
+   [
+    "seal grey",
+    "#4f5a63"
+   ],
+   [
+    "ice aqua",
+    "#a9dfe3"
+   ],
+   [
+    "walrus tan",
+    "#b08d68"
+   ]
+  ],
+  "kit": "an iron-bladed wooden ice auger and a three-pronged fishing spear",
+  "variant": "ice auger",
+  "work": "Survival: cuts holes in lake ice and catches pike and trout for the kitchen",
+  "heritage": "nordic",
+  "skin": "windburnt fair",
+  "dress": "northern",
+  "bodyHair": "light"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-4",
+  "name": "Slavic apprentice ranger",
+  "archetypeFamily": "earnest rookie",
+  "twist": "An eager Slavic apprentice ranger who studies every track and never complains of the rain.",
+  "personality": "eager, attentive, hardworking, good-natured",
+  "expression": "a bright, attentive smile",
+  "face": "a handsome young adult Slavic face with fair skin, rosy cheeks, high wide cheekbones, a slightly upturned nose and a square jaw; light brown tousled hair falling over the brow; wide hazel-green eyes under straight brows; clean-shaven",
+  "body": "hunk",
+  "bodyText": "fit hunk build with broad shoulders, a firm chest and strong legs; fair skin, rosy at the neck and shoulders",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "rain cape over a loose tunic",
+  "clothes": "a roomy knee-length rain-green cape of waxed wool with its wide hood down, closed at the collar with a wooden toggle; a loose slate-grey linen tunic under a broad leather belt; a marigold neckerchief; loose slate trousers tucked into high brown boots",
+  "palette": [
+   [
+    "rain green",
+    "#3e7f63"
+   ],
+   [
+    "wet slate",
+    "#66727a"
+   ],
+   [
+    "marigold",
+    "#f0b03a"
+   ]
+  ],
+  "kit": "a shoulder-high wooden tracking staff with plain notches, and a leather field satchel",
+  "variant": "tracking staff",
+  "work": "Survival: follows game trails and leads the camp's hunters to deer and hare",
+  "heritage": "slavic",
+  "skin": "fair, rosy",
+  "dress": "northern",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-5",
+  "name": "Nordic ivory hunter",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold Nordic ivory hunter who works for rich lords and trusts nobody's company.",
+  "personality": "cold, guarded, precise, mercenary",
+  "expression": "a cool, narrow-eyed stare",
+  "face": "a Nordic face with pale skin, sharp high cheekbones, a long narrow nose and thin lips; straight dark-ash hair to the shoulders, tucked behind one ear; a narrow, neatly trimmed dark-ash beard along the chin; pale, almost colourless blue eyes",
+  "body": "lean",
+  "bodyText": "lean, wiry build with hard, narrow muscle, a slim waist and long legs; pale, cool-toned skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped hide with thigh-high boots",
+  "clothes": "pale hoarfrost-white sealskin wrapped in close overlapping bands from the neck to the wrists and hips, following every line of the torso; dark hide straps crossed over the chest; tight pale sealskin breeches; dark hide thigh-high boots laced with fox-red cord; a narrow fox-red fur collar and fitted dark gloves",
+  "palette": [
+   [
+    "hoarfrost",
+    "#dbe6ea"
+   ],
+   [
+    "dark hide",
+    "#30292a"
+   ],
+   [
+    "fox red",
+    "#b9552a"
+   ]
+  ],
+  "kit": "a long slim-bladed hunting spear and a short fine-toothed ivory saw in a hide sheath",
+  "variant": "long hunting spear",
+  "work": "Survival: hunts walrus and brings back the tusks, hides and blubber",
+  "heritage": "nordic",
+  "skin": "pale",
+  "dress": "northern",
+  "bodyHair": "none"
+ }
+]

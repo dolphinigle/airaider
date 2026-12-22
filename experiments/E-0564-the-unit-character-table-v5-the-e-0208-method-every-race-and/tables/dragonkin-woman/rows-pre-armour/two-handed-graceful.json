@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-1",
+  "name": "Dragonkin swallow-blade dancer",
+  "archetypeFamily": "genki",
+  "twist": "A joyful dragonkin who whirls a swallow-tailed greatsword and thanks every opponent for the dance.",
+  "personality": "joyful, energetic, gracious, fearless",
+  "expression": "a wide, bright smile with sparkling eyes",
+  "face": "an adult heart-shaped face with light brown skin, a few glossy blue scales at the temples, bright orange slit-pupilled eyes, full cheeks, a short straight nose and a wide smiling mouth with one small fang; long sky-blue hair in a high swinging ponytail with loose strands at the brow; forked blue-grey horns tied with orange ribbons",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and a dancer's firm legs; light brown skin, small blue scales over the shoulders, a thick swallow-blue scaled tail with a paler underside",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "backless festival dress",
+  "clothes": "a swallow-blue festival dress with a fitted halter bodice, fully bare back and a light flared skirt cut short in front and long behind, separate sunrise-orange sleeves trailing ribbons from the upper arms, opaque pale lime leggings, soft orange ankle boots; shoulders and back bare",
+  "palette": [
+   [
+    "swallow blue",
+    "#2f6bd1"
+   ],
+   [
+    "sunrise orange",
+    "#ff9d4f"
+   ],
+   [
+    "pale lime",
+    "#e3f2a0"
+   ]
+  ],
+  "kit": "a light, slender greatsword whose blade ends in a forked swallow tail, with a long blue-wrapped grip and a short orange ribbon at the pommel",
+  "variant": "swallow-tailed greatsword",
+  "work": "Artistry: performs ribbon and sword dances for the company's evening shows"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-2",
+  "name": "Dragonkin glaive knight",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm, teasing dragonkin knight who sweeps a long crescent glaive in wide arcs and mothers her squad.",
+  "personality": "warm, teasing, protective, steady, quietly proud",
+  "expression": "a knowing sideways half-smile with soft, amused eyes",
+  "face": "deep brown skin with a few pearl-white scales along the cheekbones; a long, elegant adult face with high sculpted cheekbones, a straight, strong nose, a firm squared chin and a wide mouth with full lips; soft violet eyes with slit pupils under straight dark silver brows; long wavy silver-white hair falling to the waist, one side tucked behind a horn; long, smooth pearl horns sweeping straight back from the brow",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, broad capable shoulders and strong arms; deep brown skin, pearl-white scales along the shoulders and forearms; a thick pearl-scaled tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "armored",
+  "clothingSubtype": "knee-length scale coat over quilted gown",
+  "clothes": "a knee-length coat of small overlapping pewter scales with short capped sleeves and a high stand collar, split at the front below the waist and cinched by a broad deep-forest leather belt, over a dusk-rose quilted arming gown to the ankle with a side slit to the knee, deep-forest leather gauntlets and tall deep-forest riding boots; forearms and a glimpse of the gown's quilting show",
+  "palette": [
+   [
+    "pewter scale",
+    "#9aa0a8"
+   ],
+   [
+    "dusk rose",
+    "#c76f80"
+   ],
+   [
+    "deep forest",
+    "#1f3d33"
+   ]
+  ],
+  "kit": "a long-hafted glaive with a wide crescent-moon blade, a pearl-white haft wrapped in deep-forest leather and a small pewter butt cap",
+  "variant": "crescent-moon glaive",
+  "work": "Cooking: runs the mess hall kitchen, simmers big pots of stew and bakes bread for the squad"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-3",
+  "name": "Dragonkin mountain-pass guide",
+  "archetypeFamily": "tough survivor",
+  "twist": "A hardy, dry-humoured dragonkin mountain guide who keeps wolves and bandits off the pass with her longsword.",
+  "personality": "hardy, dry-humoured, watchful, dependable",
+  "expression": "a wry half-smile and alert, narrowed eyes",
+  "face": "a lean, adult, square-jawed face with weathered tan skin, matt grey scales at the temples, alert yellow slit-pupilled eyes, thick straight brows, a strong slightly broad nose and wind-chapped lips; uneven brown hair roughly hacked off at the shoulders; short, thick grey horns curving back, their surface rough like stone",
+  "body": "athletic",
+  "bodyText": "a toned, hard-working build with firm shoulders, a flat muscled stomach and strong climber's thighs; weathered tan skin, matt grey scales on the bare forearm, a thick rough-scaled grey tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "patched arming wraps",
+  "clothes": "worn-grey cloth arming wraps bound close from neck to hips and patched in lichen yellow, one full dried-rose leather sleeve strapped across the chest, the other arm bare from the shoulder, close grey hose bound at the knees with lichen-yellow cords, a narrow dried-rose belt, sturdy laced climbing boots",
+  "palette": [
+   [
+    "worn grey",
+    "#85827e"
+   ],
+   [
+    "lichen yellow",
+    "#b9b04e"
+   ],
+   [
+    "dried rose",
+    "#8c4a52"
+   ]
+  ],
+  "kit": "a plain, well-used two-handed longsword with a long narrow blade, its tip reground short and sharp, a simple straight guard and a worn leather grip",
+  "variant": "reground longsword",
+  "work": "Survival: hunts mountain game and cures the hides for the camp"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-4",
+  "name": "Dragonkin black-blade duelling officer",
+  "archetypeFamily": "sadist",
+  "twist": "A cold, elegant dragonkin officer who fights with a black longblade and enjoys making duels last.",
+  "personality": "cold, elegant, cruel, patient, self-assured",
+  "expression": "a thin, cruel smile under half-lowered eyes",
+  "face": "a narrow, elegant adult face with pale skin, a few glossy black scales at the temples, cruel scarlet slit-pupilled eyes with long white lashes, thin arched brows, sharp cheekbones, a slim straight nose and dark red lips; sleek white hair drawn into a long low tail; thin, razor-like black horns swept straight back",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light fencer's muscle; pale smooth skin, small black scales on the shoulders, a long, slim-tipped tail in glossy black scales",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted officer's coat",
+  "clothes": "a sharply tailored officer-white coat with a high closed collar, black frogging and black epaulettes, buttoned to the narrow waist, its long split tails showing arterial-red lining, a black sword belt, long black leather gloves, close black breeches and tall polished black boots; fully covered, every line crisp",
+  "palette": [
+   [
+    "officer white",
+    "#f1f0ee"
+   ],
+   [
+    "black",
+    "#121115"
+   ],
+   [
+    "arterial red",
+    "#c01427"
+   ]
+  ],
+  "kit": "a very long, gently curved odachi with a matt-black blade, a small round silver guard and a red-corded black grip, with its black lacquered scabbard",
+  "variant": "black-bladed odachi",
+  "work": "Intimidation: trains fighters in the Training Pit and keeps new thralls in order with a quiet word"
+ }
+]

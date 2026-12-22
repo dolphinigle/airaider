@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-1",
+  "name": "Dragonkin crossbow volley officer",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A rigid dragonkin crossbow officer who commands volleys by the count and forgives no early shot.",
+  "personality": "strict, exact, disciplined, proud, fair",
+  "expression": "a severe, level stare with a tightly closed mouth",
+  "face": "an adult anthro dragon face with glossy black scales and a white lower jaw and throat, a long, refined snout, high sharp cheek ridges, two exactly level straight black horns pointing back, a short, neatly combed white crop of hair between them, narrow severe blue eyes under straight brow ridges",
+  "body": "hunk",
+  "bodyText": "tall, trim hunk build covered in glossy black scales, square shoulders, firm chest and flat defined abs in smooth white belly scales, long strong legs, a straight black tail",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted infantry officer coat",
+  "clothes": "a fitted ivory officer's coat buttoned to the throat, its raspberry lapels, cuffs and standing collar edged in fine cord, a narrow raspberry waist sash, close powder-blue breeches, polished black knee boots and white gloves, only his head and tail bare",
+  "palette": [
+   [
+    "officer ivory",
+    "#efe8d6"
+   ],
+   [
+    "facing raspberry",
+    "#b8285a"
+   ],
+   [
+    "powder blue",
+    "#8fb4dc"
+   ]
+  ],
+  "kit": "a long military windlass crossbow with a polished dark stock and steel cranks, a flat powder-blue case of evenly matched bolts",
+  "variant": "windlass crossbow",
+  "work": "tailoring: cuts and fits the company's uniforms at the tailor's shop"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-2",
+  "name": "Dragonkin double-crossbow outlaw",
+  "archetypeFamily": "bad boy",
+  "twist": "A cheeky dragonkin outlaw who fires two bolts at once and laughs at wanted posters.",
+  "personality": "cheeky, daring, rebellious, flirtatious, quick-witted",
+  "expression": "a wide, crooked grin with one brow raised",
+  "face": "an adult anthro dragon face with glossy brick-red scales and a charcoal lower jaw, a short, strong snout with a fang showing in his grin, dark horns hooked forward at the tips with a wide gold cuff on the left one, a messy crimson mohawk falling to one side, daring yellow eyes with slit pupils",
+  "body": "bara",
+  "bodyText": "huge, powerful bara build covered in glossy brick-red scales, massive scaled chest and sculpted abs in charcoal scales, thick arms, heavy thighs, a strong brick-red tail",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "harness over a bare torso",
+  "clothes": "two brown leather bolt belts crossed over his bare scaled chest, a loose teal bandit scarf round the neck, snug ripped crimson wool trunks with frayed leg hems, a plain brown belt with nothing hanging from it, brown thigh-high leather boots with turned-down teal linings, his abs, arms and upper thighs bare",
+  "palette": [
+   [
+    "outlaw crimson",
+    "#a5172b"
+   ],
+   [
+    "bolt leather",
+    "#8b5e34"
+   ],
+   [
+    "bandit teal",
+    "#1f8f97"
+   ]
+  ],
+  "kit": "a stocky crossbow with two steel bows stacked one above the other and a pair of bolts loaded, spare red-feathered bolts in the crossed belts",
+  "variant": "double-bowed crossbow",
+  "work": "roguery: charms and entertains the guests as a courtier at the Salon",
+  "lowerGarment": "snug ripped crimson wool trunks with frayed leg hems"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-3",
+  "name": "Dragonkin wagon guard crossbowman",
+  "archetypeFamily": "scary softie",
+  "twist": "A scowling dragonkin wagon guard with a heavy crossbow who gives tired drivers his own seat.",
+  "personality": "gruff, kind, watchful, patient, shy about thanks",
+  "expression": "a heavy scowl with softened eyes",
+  "face": "an adult anthro dragon face with matt swamp-green scales and a dull yellow chin and throat, a broad, heavy snout with a deep crease between the brows, small blunt spines along the jaw, thick thorny dark brown horns curving up and out, no head hair: rough scales over his crown, glowering red-brown eyes",
+  "body": "bear",
+  "bodyText": "wide, heavy bear build covered in matt swamp-green scales, a deep chest and big solid round belly in dull yellow scales, thick arms and sloping shoulders, sturdy legs, a short, stout tail",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "buckled leather jerkin straining over the belly",
+  "clothes": "a close cornflower-blue leather driving jerkin with a row of side buckles pulled tight over his chest and round belly, fitted rose wool sleeves stretched over thick arms, a broad brown bolt belt, sturdy brown trousers, brown driving gloves and blunt-toed ankle boots",
+  "palette": [
+   [
+    "cornflower leather",
+    "#5b78b8"
+   ],
+   [
+    "sleeve rose",
+    "#e08a9a"
+   ],
+   [
+    "bolt-belt brown",
+    "#6a4a2f"
+   ]
+  ],
+  "kit": "a heavy crossbow with a thick oak stock and a broad iron foot stirrup, short stout bolts in the belt loops",
+  "variant": "heavy stirrup crossbow",
+  "work": "doctor: lifts, washes and settles the wounded at the infirmary"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-4",
+  "name": "Dragonkin tower guard arbalester",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent dragonkin tower guard who loads his great crossbow by hand and waits for dawn.",
+  "personality": "silent, patient, steadfast, calm, dependable",
+  "expression": "a calm, steady gaze with a relaxed, closed mouth",
+  "face": "an adult anthro dragon face with matt slate-blue scales and a pale blue lower jaw, a square, blunt snout and broad flat nose, heavy smooth brow ridges, wide grey horns swept out flat to the sides and back, no head hair: smooth scales over his crown, patient deep-set gold eyes",
+  "body": "bara",
+  "bodyText": "towering bara build covered in matt slate-blue scales, enormous shoulders and upper arms, a broad chest and sculpted abs in pale blue scales, thick legs, a long, heavy tail",
+  "mark": "",
+  "heightCm": 199,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "sleeveless scale coat",
+  "clothes": "a heavy sleeveless knee-length coat of deep-blue steel scales split at the sides for movement, a wide plain pale-iron collar guarding the throat, a broad dawn-orange cloth sash round the waist, pale-iron forearm guards, dark blue trousers and iron-capped boots, his huge upper arms bare",
+  "palette": [
+   [
+    "scale deep blue",
+    "#123a5c"
+   ],
+   [
+    "collar pale iron",
+    "#a3abb0"
+   ],
+   [
+    "dawn orange",
+    "#f0925a"
+   ]
+  ],
+  "kit": "an oversized rampart crossbow with a thick steel bow and a plain iron-bound stock, spanned by hand without a crank, a deep quiver of long bolts with dawn-orange feathers",
+  "variant": "hand-spanned rampart crossbow",
+  "work": "crafting: twists heavy rope and planes planks at the workshop"
+ }
+]

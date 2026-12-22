@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-1",
+  "name": "Dragonkin etiquette-tutor thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool, poised dragonkin etiquette tutor who corrects Salon guests with one glance and never raises her voice.",
+  "personality": "composed, exacting, reserved, quietly proud",
+  "expression": "a cool level gaze, one brow faintly raised, lips closed",
+  "face": "an adult dragonkin woman's narrow, elegant face with porcelain-pale skin, high fine cheekbones, a long straight nose and a small composed mouth; pale blue eyes with slit pupils under thin arched platinum brows; straight platinum hair cut blunt at the shoulders, its bangs cut straight across the brow and tucked behind one ear; slender straight silver horns rising back from the hairline; small silver scales along the jaw and down the throat",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle; porcelain-pale skin, a few silver scales along the jaw and throat, a sleek silver scaled tail",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "boned cuirass bodice with bustle skirt",
+  "clothes": "a faded ice-grey velvet cuirass bodice boned close from a high neckband down over the hips to a long point, its nap rubbed bare along the seams, long tight sleeves frayed at the wrists; a narrow ankle-length faded navy wool skirt cut close to the legs with fine knife pleats at the hem; a dusty lilac silk overskirt drawn back over the hips into a small worn bustle above the tail opening; a pleated dusty lilac lace jabot at the throat; scuffed navy hide heeled ankle boots",
+  "palette": [
+   [
+    "ice grey",
+    "#b4b8bd"
+   ],
+   [
+    "faded navy",
+    "#4c5470"
+   ],
+   [
+    "dusty lilac",
+    "#a493ad"
+   ]
+  ],
+  "kit": "a small silver hand bell with a slim turned handle",
+  "variant": "silver hand bell",
+  "work": "Roguery: teaches Salon guests court manners as the Salon's etiquette courtier",
+  "disposition": "Cold",
+  "before": "A court etiquette tutor to noble daughters",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thin hinged iron collar sits close round her neck just above the lace jabot, its front smooth and plain all the way round.",
+  "jobPiece": "a small silver hand bell",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-2",
+  "name": "Dragonkin lady-in-waiting thrall",
+  "archetypeFamily": "blind loyalist",
+  "twist": "A devoted dragonkin, once a royal lady-in-waiting, who serves Salon guests exactly as the household wishes.",
+  "personality": "devoted, gentle, attentive, obedient, graceful",
+  "expression": "a soft, serene smile with attentive downcast eyes",
+  "face": "an adult dragonkin woman's soft oval face with smooth brown skin, rounded cheekbones, a gently rounded nose and full, softly curved lips; gentle amber eyes with slit pupils and long dark lashes; long dark auburn hair gathered in a neat low chignon at the nape, a few smooth waves framing the brow; small curled pale cream horns; peach-gold scales scattered along the collarbones",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; soft brown skin, peach-gold scales along the collarbones and shoulders, a cream scaled tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-back court gown",
+  "clothes": "a faded peach silk court gown with a structured boned bodice and a low square neckline, long fitted sleeves, its back open to the waist behind a frayed dove-grey lace panel, a dull cornflower ribbon round the waist, a long straight skirt to the floor with a scuffed, darned hem and worn dove-grey slippers",
+  "palette": [
+   [
+    "faded peach",
+    "#d4a58c"
+   ],
+   [
+    "worn dove grey",
+    "#9c9a98"
+   ],
+   [
+    "dull cornflower",
+    "#7489b2"
+   ]
+  ],
+  "kit": "a small silver serving tray holding two stemmed wine cups",
+  "variant": "silver serving tray",
+  "work": "Roguery: serves wine and attends guests as a Salon courtier",
+  "disposition": "Devoted",
+  "before": "A royal lady-in-waiting to the queen",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a silver tray with two wine cups",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-3",
+  "name": "Dragonkin portrait-beauty thrall",
+  "archetypeFamily": "idol / diva",
+  "twist": "A famous dragonkin portrait beauty who strikes every Salon guest silent and expects nothing less.",
+  "personality": "grand, vain, expressive, charismatic",
+  "expression": "chin high, lips parted in a radiant, imperious smile",
+  "face": "a striking adult face with luminous fair skin, sculpted cheekbones, a long elegant nose and a full, finely drawn mouth; pale blue hair in deep sculpted waves to the waist, parted at one side; large deep blue eyes under high arched brows; magnificent ridged pearl horns spreading upward and outward like open fans, small lapis scales at the temples",
+  "body": "voluptuous",
+  "bodyText": "a statuesque build with a very full bust, a defined waist, wide hips and soft strong thighs; luminous fair skin, lapis scales across the shoulders, a long thick lapis-scaled tail",
+  "mark": "",
+  "heightCm": 182,
+  "clothingFamily": "",
+  "clothingSubtype": "draped goddess gown",
+  "clothes": "dulled white linen drapery torn from old curtains, folded and pinned into a close goddess bodice with one broad shoulder strap, twisted tight round the waist with a faded lapis cord, falling in a long narrow skirt of broken pleats with a frayed ankle hem; dim gold thread unravelling along the edges; bare feet",
+  "palette": [
+   [
+    "dulled white",
+    "#d9d3c5"
+   ],
+   [
+    "faded lapis",
+    "#5d729c"
+   ],
+   [
+    "dim gold",
+    "#ad9153"
+   ]
+  ],
+  "kit": "a large folding fan painted with blue flowers",
+  "variant": "painted folding fan",
+  "work": "Roguery: a courtier in the Salon who captivates guests with her beauty and grand conversation",
+  "disposition": "Dramatic",
+  "before": "A celebrated beauty who sat for court painters",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron manacle on each wrist, joined by a light iron chain with generous slack, and a broad flat iron collar with traces of worn gilding, its front smooth and plain all the way round.",
+  "jobPiece": "painted folding fan",
+  "keepsake": "a small gold locket holding her miniature portrait"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-4",
+  "name": "Dragonkin court-hairdresser thrall",
+  "archetypeFamily": "yandere",
+  "twist": "An adoring dragonkin Salon hairdresser who combs one favourite guest's hair and glares at all others.",
+  "personality": "adoring, jealous, meticulous, intense",
+  "expression": "a sweet, fixed smile with a faint blush and an unblinking stare",
+  "face": "a slim adult face with very pale skin, a pointed chin, a fine straight nose and thin rose lips; long, perfectly straight rose-pink hair with a fringe over the brows; wide ruby eyes with narrow slit pupils and a faint flush beneath them; delicate glossy red horns curling inward above the forehead, tiny rose-red scales at the temples",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle; very pale skin, fine rose-red scales along the forearms, a sleek rose-red scaled tail",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bra top under a cropped bed jacket",
+  "clothes": "a cropped quilted bed jacket of faded rose-red satin with wide elbow sleeves and frayed blush lace edging, hanging open over a lined wine-black satin bra top; bare midriff, long straight blush silk lounging trousers worn low, with a wine-black drawstring and a rose-red stripe down each side, the hems rubbed thin, and worn wine-black heeled slippers",
+  "palette": [
+   [
+    "faded rose red",
+    "#b5596a"
+   ],
+   [
+    "blush",
+    "#dcb3ac"
+   ],
+   [
+    "wine black",
+    "#4a343c"
+   ]
+  ],
+  "kit": "a fine-toothed comb with an engraved silver back",
+  "variant": "silver-backed comb",
+  "work": "Roguery: a courtier in the Salon who dresses guests' hair and charms them with devoted attention",
+  "disposition": "Obsessive",
+  "before": "A personal hairdresser to one noble household",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin red cord is tied snugly round her left wrist with a small plain knot.",
+  "jobPiece": "silver-backed comb",
+  "keepsake": "a lock of dark hair sealed in a small glass charm"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-5",
+  "name": "Dragonkin pickpocket thrall",
+  "archetypeFamily": "trickster",
+  "twist": "A nimble dragonkin pickpocket turned Salon dancer who charms guests and always returns their watches.",
+  "personality": "playful, quick, flirtatious, good-natured",
+  "expression": "a wink and a bright, lopsided grin",
+  "face": "a lively adult face with rich tan skin, wide cheekbones, a short upturned nose, a dimple in one cheek and a wide mouth; bouncy emerald-black curls cut to the jaw; bright hazel eyes with slit pupils; small golden horns twisting upward in a tight spiral, a sprinkle of emerald scales at the temples; small gold hoop earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and firm dancer's legs; rich tan skin, emerald scales on the shoulders, a supple, thick emerald-scaled tail",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "",
+  "clothingSubtype": "wrap top with a hip cloth",
+  "clothes": "a dull emerald cloth remnant wrapped snugly across the chest as an off-shoulder top and knotted at one side, midriff bare, tight faded-orange shorts under a short ragged emerald hip cloth hemmed with worn gold coins, bare legs, strips of faded orange cloth wound round the ankles, bare feet",
+  "palette": [
+   [
+    "dull emerald",
+    "#4f7d68"
+   ],
+   [
+    "faded orange",
+    "#c18456"
+   ],
+   [
+    "worn gold",
+    "#a98d50"
+   ]
+  ],
+  "kit": "a guest's round gold pocket watch on a short chain",
+  "variant": "gold pocket watch",
+  "work": "Roguery: a courtier in the Salon who entertains guests with dancing and harmless sleight of hand",
+  "disposition": "Charmer",
+  "before": "A pickpocket who worked crowded festival streets",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "middle",
+  "restraint": "Rope is tied round each wrist and joined by a short slack length, with a long rope lead hanging from it, and a plain rough hide collar tied with cord sits round her neck, its front smooth and plain.",
+  "jobPiece": "guest's gold pocket watch",
+  "keepsake": ""
+ }
+]

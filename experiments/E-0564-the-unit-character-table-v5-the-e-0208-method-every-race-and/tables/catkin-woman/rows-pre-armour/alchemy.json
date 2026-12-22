@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-1",
+  "name": "Catkin fizzing-tonic brewer",
+  "archetypeFamily": "genki",
+  "twist": "An excitable catkin who brews fizzing tonics and cheers whenever one of them pops.",
+  "personality": "excitable, cheerful, curious, tireless",
+  "expression": "a wide open grin, bright eager eyes",
+  "face": "an adult catkin woman's face with tanned skin, high cheekbones, a pointed chin and a wide mouth with one small fang; large lime-green eyes with slit pupils; short mint-green hair flipping outward at the ends, with a side-swept fringe; white cat ears with orange patches",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle, tanned skin, a slim white tail with orange patches",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped apron-top with shorts",
+  "clothes": "a short lime oilcloth apron-top with a high neck and berry ties, leaving the back, shoulders and midriff bare, puffed berry-red shorts with a cork-loop belt, sky-blue and lime striped stockings to mid-thigh, short berry ankle boots",
+  "palette": [
+   [
+    "fizzy lime",
+    "#c5ef4a"
+   ],
+   [
+    "berry",
+    "#a0266b"
+   ],
+   [
+    "sky",
+    "#71c9f5"
+   ]
+  ],
+  "kit": "two round glass flasks of bubbling sky-blue tonic, with a pouch of spare corks",
+  "variant": "fizzing tonic flasks",
+  "work": "Alchemy: brews and bottles fizzing health tonics in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-2",
+  "name": "Catkin master distiller",
+  "archetypeFamily": "kuudere",
+  "twist": "A quiet catkin distiller who measures each drop exactly and trusts numbers over people.",
+  "personality": "quiet, exact, reserved, patient",
+  "expression": "a level, unreadable gaze, lips closed",
+  "face": "an adult catkin woman's face with light brown skin, an oval shape, a straight narrow nose, full lips and fine straight brows; pale amber eyes with slit pupils under heavy lashes; long ash-brown hair drawn back from a centre parting into one tight fishtail braid; neat blue-grey cat ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, light brown skin, a sleek blue-grey tail",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "distiller's smock",
+  "clothes": "a long grey linen distiller's smock to mid-calf, closed down the front with a row of round amber glass buttons, faint-blue stand collar and turned-back cuffs, a narrow amber-brown leather belt with vial loops, plain grey ankle boots",
+  "palette": [
+   [
+    "distiller's grey",
+    "#9ea5a3"
+   ],
+   [
+    "amber glass",
+    "#b9701c"
+   ],
+   [
+    "faint blue",
+    "#d7e6ef"
+   ]
+  ],
+  "kit": "a small copper still with a curled spout, and a rack of slim clear glass vials",
+  "variant": "copper still",
+  "work": "Alchemy: distils pure spirits and plant essences for the company's potions"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-3",
+  "name": "Catkin poison and antidote dealer",
+  "archetypeFamily": "schemer",
+  "twist": "A charming catkin who sells the poison to one lord and the antidote to another.",
+  "personality": "charming, calculating, composed, greedy",
+  "expression": "a slow, knowing half-smile, narrowed eyes",
+  "face": "an adult catkin woman's face with olive skin, a long elegant jaw, a slightly hooked nose, arched dark brows and a thin curved mouth; narrow yellow-green eyes with slit pupils and dark-lined lids; long green-black curls swept to one side; golden-brown cat ears with dark bengal spots and small gold hoops",
+  "body": "curvy",
+  "bodyText": "a tall hourglass figure, a full bust, a clear waist, round hips and long legs, smooth olive skin, a long golden-brown tail with dark bengal spots",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted hide tailcoat with hose",
+  "clothes": "a serpent-green hide tailcoat with a snakeskin pattern, buttoned tight from waist to high collar with tarnished gold buttons, two narrow tails behind, close black-olive hose, black-olive heeled ankle boots with gold buckles",
+  "palette": [
+   [
+    "serpent green",
+    "#3d7a2a"
+   ],
+   [
+    "black olive",
+    "#2b2c1c"
+   ],
+   [
+    "tarnished gold",
+    "#bd9b45"
+   ]
+  ],
+  "kit": "a matched pair of small stoppered glass bottles on a gold chain, one of dark green poison and one of clear golden antidote",
+  "variant": "paired poison bottles",
+  "work": "Alchemy: brews poisons and their antidotes in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-4",
+  "name": "Catkin massage-oil blender",
+  "archetypeFamily": "lusty",
+  "twist": "A bold, flushed catkin who blends massage oils and recommends every one from happy experience.",
+  "personality": "bold, sensual, merry, frank",
+  "expression": "deeply flushed cheeks, a warm parted-lip smile, heavy-lidded eyes",
+  "face": "an adult catkin woman's face with brown skin and a deep flush across the cheeks and nose, a soft rounded jaw, a broad soft nose, very full lips and a beauty spot below one eye; heavy-lidded gold eyes with slit pupils; glossy black hair in a loose side knot with strands falling along her neck; warm tan cat ears with chocolate spots",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, glowing brown skin with flushed shoulders, a thick tan tail with chocolate spots",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder robe over a bodice",
+  "clothes": "a loose warm-amber silk robe slipped off both shoulders and belted low with a skin-rose sash, open at the front over a firmly laced cocoa-brown bodice, a long amber skirt with one slit to mid-thigh, flat cocoa sandals",
+  "palette": [
+   [
+    "warm amber",
+    "#eea33c"
+   ],
+   [
+    "skin rose",
+    "#e78f86"
+   ],
+   [
+    "cocoa",
+    "#6b3f2c"
+   ]
+  ],
+  "kit": "a shallow wooden tray of scented oils in rounded, stoppered glass bottles, gold, rose and amber",
+  "variant": "scented massage oils",
+  "work": "Alchemy: blends scented massage oils and warming rubs for sore soldiers"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-5",
+  "name": "Catkin soap maker",
+  "archetypeFamily": "tsundere",
+  "twist": "A short-tempered catkin soap maker who insists her gift soaps are only leftover pieces.",
+  "personality": "short-tempered, proud, diligent, secretly generous",
+  "expression": "a cross frown and a faint blush, eyes turned aside",
+  "face": "an adult catkin woman's face with fair skin, a slim heart shape, a small upturned nose, sharp brows and a firm mouth; violet eyes with slit pupils; ash-blonde hair in two long smooth braids, a wispy fringe above the brows; cream cat ears shading to lilac-grey points",
+  "body": "slender",
+  "bodyText": "slim and straight-backed, a narrow waist, gentle curves and toned forearms, fair skin, a slender cream tail with a lilac-grey tip",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted quilted jacket with slim trousers",
+  "clothes": "a waist-length lavender quilted jacket cut close to the body, with raspberry piping, cloth buttons and sleeves pushed to the elbow, a short soap-white linen apron, slim raspberry wool trousers, soft white ankle boots with lavender laces",
+  "palette": [
+   [
+    "lavender",
+    "#b9a5e6"
+   ],
+   [
+    "soap white",
+    "#f7f7ef"
+   ],
+   [
+    "raspberry",
+    "#c5325c"
+   ]
+  ],
+  "kit": "a long wooden lye paddle, and a carved wooden soap mould filled with lavender and white bars",
+  "variant": "soap mould and paddle",
+  "work": "Alchemy: boils, moulds and cuts scented soap for the bathhouse and laundry"
+ }
+]

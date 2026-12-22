@@ -1,0 +1,244 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-1",
+  "name": "Island pearl-diver thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool, unreadable Island pearl diver turned pit trainer who corrects fighters with one glance.",
+  "personality": "cool, reserved, exacting, unreadable",
+  "expression": "a flat, level stare under heavy lids, mouth set and still",
+  "face": "a Polynesian islander face, dark brown skin, sleek black hair slicked straight back from a high brow, clean-shaven, cool pale grey-green eyes under heavy lids, a wide flat nose, full lips, a strong square jaw",
+  "body": "bara",
+  "bodyText": "a huge, heavily sculpted swimmer's build, a massive deep brown chest, broad rounded shoulders, hard ridged abs, thick dark brown arms and calves",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long salt-grey sailcloth smock to the knees, stiff with salt stains and blotched sea-stain blue at the hem, its sleeves torn off at the shoulder to bare his massive arms, the neck slit a little open at the collarbone, a dark rope-brown cord tied at the waist, bare calves and feet",
+  "palette": [
+   [
+    "salt grey",
+    "#a9a69e"
+   ],
+   [
+    "sea-stain blue",
+    "#5d7286"
+   ],
+   [
+    "dark rope",
+    "#6e5a41"
+   ]
+  ],
+  "kit": "a short smooth wooden training baton",
+  "variant": "short wooden training baton",
+  "work": "Intimidation: training fighters in the Training Pit",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Cold",
+  "before": "A pearl diver on the deep outer reefs",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "heavy",
+  "restraint": "A rough wooden wrist stock locks both his thick wrists together before him, its dark iron pins driven through the wood; a broad flat dark iron collar sits close round his neck, its front smooth and plain all the way round; a rough dark iron fetter on his left ankle and another on his right ankle, joined by a short chain.",
+  "jobPiece": "short wooden training baton",
+  "keepsake": "",
+  "lowerGarment": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-2",
+  "name": "Tribal headhunter thrall",
+  "archetypeFamily": "sadistic villain",
+  "twist": "A cruel Tribal headhunter who smiles slowly and enjoys every captive's silence.",
+  "personality": "cruel, patient, calm, watchful",
+  "expression": "a slow, cold, heavy-lidded smile",
+  "face": "a Tribal face, deep brown skin, high sharp cheekbones, a long straight nose, full lips, long black locs tied high on the crown, heavy-lidded amber eyes",
+  "body": "hunk",
+  "bodyText": "tall sculpted hunk build, deep brown broad chest and shoulders, defined abs",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with trousers",
+  "clothes": "a short cracked mantle of small carved bone plates across his shoulders over a bare chest, close-fitting faded black hide breeches, matt and worn soft, a dried-red cord belt with nothing hanging from it",
+  "palette": [
+   [
+    "bone",
+    "#d9cfb7"
+   ],
+   [
+    "faded black",
+    "#2f2d2c"
+   ],
+   [
+    "dried red",
+    "#7d3330"
+   ]
+  ],
+  "kit": "a coiled braided hide whip",
+  "variant": "coiled hide whip",
+  "work": "Intimidation: thrall master, keeping the new captives in line",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Menacing",
+  "before": "A feared headhunter of a raiding jungle clan",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles close on each wrist, joined by a short chain, and a rawhide cord collar is knotted at the nape, its front smooth and plain all the way round.",
+  "jobPiece": "coiled hide whip",
+  "keepsake": "",
+  "lowerGarment": "close-fitting faded black hide breeches, matt and worn soft"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-3",
+  "name": "Indian palace-gatekeeper thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A gigantic, shy Indian gatekeeper whose size frightens captives before his kindness shows.",
+  "personality": "gentle, shy, kind, patient",
+  "expression": "a bashful downward glance with a faint blush",
+  "face": "an Indian face, warm brown skin, a broad soft nose, full cheeks, thick brows, short curly black hair, a full black beard, gentle dark eyes",
+  "body": "musclegut",
+  "bodyText": "enormous musclegut build, huge brown arms and shoulders, a big round belly",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "open",
+  "clothes": "short undyed cotton wrap jacket crossed loosely and tied with a faded saffron cord, falling open over his broad chest and round belly, dark brown cotton dhoti trousers gathered at the calf",
+  "palette": [
+   [
+    "undyed cotton",
+    "#d0c6ad"
+   ],
+   [
+    "dark brown",
+    "#4d3f35"
+   ],
+   [
+    "faded saffron",
+    "#c09550"
+   ]
+  ],
+  "kit": "a heavy dark iron key ring hung with long keys",
+  "variant": "iron key ring",
+  "work": "Intimidation: thrall master, guarding the captives' quarters",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Shy",
+  "before": "A palace gatekeeper who never once struck anyone",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "A pair of rough dark iron cuffs, one closed on each thick wrist, with no chain.",
+  "jobPiece": "heavy iron key ring",
+  "keepsake": "small clay elephant on a cord"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-4",
+  "name": "Mediterranean gate-sergeant thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grim Mediterranean former city-gate sergeant who stands like a wall and rarely speaks.",
+  "personality": "grim, steady, silent, enduring",
+  "expression": "a hard, unblinking stare",
+  "face": "a Mediterranean face, light olive skin, a strong hooked nose, deep-set eyes, a heavy square jaw, cropped grey-black hair, dark stubble, hard brown eyes",
+  "body": "bara",
+  "bodyText": "massive sculpted bara build, light olive thick arms and shoulders, solid chest",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "infantry, sleeveless over mail",
+  "clothes": "sleeveless faded red gate-watch tunic with tarnished brass buttons over a torn, rust-grey mail shirt, thick bare arms, tight grey wool trousers, scuffed boots",
+  "palette": [
+   [
+    "faded watch red",
+    "#96423a"
+   ],
+   [
+    "rusted mail grey",
+    "#6e6c69"
+   ],
+   [
+    "brass",
+    "#a3843e"
+   ]
+  ],
+  "kit": "a hooded iron watch lantern",
+  "variant": "hooded lantern",
+  "work": "Intimidation: thrall master, keeping the night watch over the cells",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Enduring",
+  "before": "A city-gate sergeant who held through a long siege",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "hooded lantern",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-5",
+  "name": "Desert pit-master thrall",
+  "archetypeFamily": "narcissist",
+  "twist": "A vain Desert pit champion's master who struts through the yard and expects admiration.",
+  "personality": "vain, proud, theatrical, demanding",
+  "expression": "a haughty, chin-high smirk",
+  "face": "a Desert face, tanned golden-brown skin, a high-bridged nose, sharp cheekbones, glossy long black hair, a sculpted short black beard, a pierced ear, proud dark eyes",
+  "body": "hunk",
+  "bodyText": "polished hunk build, tanned golden-brown shoulders and chest, defined arms",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "fitted",
+  "clothes": "torn faded-crimson silk sash wound tight round his torso as a one-shouldered tunic with a frayed gold-thread hem, one shoulder bare, narrow charcoal trousers",
+  "palette": [
+   [
+    "faded crimson",
+    "#9e3b3d"
+   ],
+   [
+    "charcoal",
+    "#383533"
+   ],
+   [
+    "gold",
+    "#bf9a45"
+   ]
+  ],
+  "kit": "a polished wooden training sword",
+  "variant": "wooden training sword",
+  "work": "Intimidation: Training Pit trainer, drilling fighters for show",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Captured noble",
+  "before": "A wealthy master of a champion fighting pit",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "His wrists are tied together with rough rope, and a rough hide collar tied with cord sits on his neck.",
+  "jobPiece": "wooden training sword",
+  "keepsake": ""
+ }
+]

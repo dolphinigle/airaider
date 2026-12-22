@@ -1,0 +1,152 @@
+[
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-1",
+  "name": "Catkin halberd gate guard",
+  "archetypeFamily": "gentle giant",
+  "twist": "A massive, peaceful catkin gate guard who pushes attackers back gently with his great halberd.",
+  "personality": "peaceful, patient, protective, soft-spoken",
+  "expression": "a small, sleepy, kind smile",
+  "face": "a broad adult lynx face with dark grey-brown fur, a cream muzzle and chin, a very thick cream-edged cheek ruff, tall ears with long black tufts, a wide dusky-pink nose, heavy brows and soft hazel eyes; short sleek fur over his crown, no head hair",
+  "body": "bear",
+  "bodyText": "a huge, heavy bear furry build, thick arms, a deep chest and a big solid belly, dense dark grey-brown fur with faint darker flecks, a cream furry chest and belly, large round paws and a short black-tipped tail",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "half-plate over quilted padding",
+  "clothes": "smooth rounded olive-green breastplate and big domed shoulder plates over a thick warm-cream quilted coat to mid-thigh, a broad olive gorget, a chunky dusty-coral knitted scarf tucked around the neck, cream quilted trousers, rounded olive knee plates and sturdy brown boots; fully covered, wide and soft in outline",
+  "palette": [
+   [
+    "olive green",
+    "#7a7d3e"
+   ],
+   [
+    "warm cream",
+    "#f5e7c9"
+   ],
+   [
+    "dusty coral",
+    "#d98a78"
+   ]
+  ],
+  "kit": "a great halberd with a very broad, blunt-cornered axe blade, a short top spike and a thick dark oak shaft",
+  "variant": "broad-bladed halberd",
+  "work": "nature: digs, plants and waters the vegetable beds at the farm"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-2",
+  "name": "Catkin lancer captain",
+  "archetypeFamily": "lecher",
+  "twist": "A laid-back, flirting catkin lancer captain who winks at every beauty and spears foes without hurry.",
+  "personality": "easygoing, flirtatious, confident, unhurried, charming",
+  "expression": "a lazy, lopsided grin with one eye half-winking, a gold fang glinting at the corner of his mouth",
+  "face": "a broad ginger tabby cat's face with bold dark-orange stripes across the brow and down the cheeks, a wide cream muzzle and chin, full fluffy cheek ruffs, a short pink nose and one gold fang; short copper hair growing out of his crown fur, combed and slicked straight back, clear of upright pointed ears; heavy-lidded honey-amber eyes under thick, amused brows",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, big muscles with a big round belly, heavy rounded shoulders and thick arms; ginger fur with dark-orange stripes on the arms and flanks, a cream furry chest and belly, a long striped tail",
+  "mark": "fang or ear: one gold fang",
+  "heightCm": 185,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest: short hussar dolman open over bare chest and belly",
+  "clothes": "a short hunter-green cavalry dolman jacket ending at the lower ribs, rows of pale-gold braid frogging across its front and pale-gold cuffs on the tight sleeves, worn hanging open over his bare furry chest and round belly; fitted jet-black wool riding breeches tucked into tall black cavalry boots, a narrow jet leather belt with a small pale-gold buckle and nothing hanging from it",
+  "palette": [
+   [
+    "hunter green",
+    "#1e5c46"
+   ],
+   [
+    "jet",
+    "#1c1c22"
+   ],
+   [
+    "pale gold",
+    "#e8d48a"
+   ]
+  ],
+  "kit": "a boar spear with a broad leaf-shaped steel blade and two short side lugs below it, on a black ash shaft wrapped with pale-gold cord at the grip",
+  "variant": "lugged boar spear",
+  "work": "Leadership: recruits new fighters for the company as recruiter",
+  "lowerGarment": "fitted jet-black wool riding breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-3",
+  "name": "Catkin trident general",
+  "archetypeFamily": "born leader",
+  "twist": "A commanding catkin general who plants his trident and rallies everyone who hears him.",
+  "personality": "commanding, confident, generous, bold",
+  "expression": "a proud, steady gaze with a confident half-smile",
+  "face": "a majestic adult lion face with rich golden fur, a pale cream muzzle, a strong square jaw, a broad straight nose, a short auburn chin beard and commanding orange eyes under heavy brows; a great flowing auburn mane swept back from the brow and falling past his shoulders, the rounded ears clear",
+  "body": "bara",
+  "bodyText": "a towering bara furry build, enormous shoulders and arms, a massive chest and sculpted abs, sleek golden fur, a cream furry chest and belly, a long tail with an auburn tuft",
+  "mark": "",
+  "heightCm": 195,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "sleeveless scale cuirass with cloak",
+  "clothes": "sleeveless gilded scale cuirass shaped to the huge chest and abs, a long sea-green cloak pinned at both shoulders with round gilt clasps, a wide belt with a gilt lion-face buckle, a knee-length garnet war-kilt under gilt-studded leather strips, gilded bracers and greaves, strapped sandals; the powerful upper arms and thighs bare",
+  "palette": [
+   [
+    "gilt",
+    "#d8a93a"
+   ],
+   [
+    "sea green",
+    "#1f8577"
+   ],
+   [
+    "garnet",
+    "#7f1f30"
+   ]
+  ],
+  "kit": "a heavy bronze war trident with three broad barbed prongs and a garnet leather-bound shaft",
+  "variant": "bronze war trident",
+  "work": "leadership: recruiter who speaks to volunteers and signs new soldiers into the company"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-4",
+  "name": "Catkin war-scythe farmhand",
+  "archetypeFamily": "berserker",
+  "twist": "A mild catkin farmhand whose long war scythe becomes a storm once he sees red.",
+  "personality": "mild, hard-working, absent-minded, ferocious when roused",
+  "expression": "a mild, faraway look with lips slightly parted",
+  "face": "a rugged, good-looking adult ginger cat face with warm orange fur, darker orange stripes on the brow and cheeks, a pale cream muzzle, a blunt pink nose, a strong jaw, one fang showing over the lip and unfocused bright green eyes; shaggy orange hair, a shade deeper than his fur, tumbling over the forehead and down the nape, the pointed ears clear",
+  "body": "hunk",
+  "bodyText": "a compact, work-hardened hunk furry build, thick forearms, round shoulders, a full chest and firm abs, orange fur with darker stripes over the arms, flanks and back, a pale cream furry chest and belly, a long striped tail",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with breeches",
+  "clothes": "a torn, frayed straw-coloured cloth knotted around the shoulders and ending above the chest, the chest, abs and back bare, tight dusky-violet wool breeches sitting low on the hips and ending below the knee, a plain narrow rust leather belt with nothing hanging from it, rust cloth wraps from wrist to mid-forearm, bare calves and worn brown ankle boots",
+  "palette": [
+   [
+    "straw",
+    "#e0cf7a"
+   ],
+   [
+    "dusky violet",
+    "#6c4a86"
+   ],
+   [
+    "rust",
+    "#b5532c"
+   ]
+  ],
+  "kit": "a long war scythe, its curved farm blade reforged to stand straight up from a worn wooden shaft, with rust cloth bound around the grip",
+  "variant": "straightened war scythe",
+  "work": "nature: mows hay and brings in the grain at the farm",
+  "lowerGarment": "tight dusky-violet wool breeches"
+ }
+]

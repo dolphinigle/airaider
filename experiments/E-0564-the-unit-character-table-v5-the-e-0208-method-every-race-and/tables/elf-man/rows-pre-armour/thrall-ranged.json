@@ -1,0 +1,227 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-1",
+  "name": "Elf shepherd thrall",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A nervous elf shepherd who trembles before each bout and still shoots his shortbow bravely.",
+  "personality": "nervous, honest, gentle, brave when it counts",
+  "expression": "wide-eyed and worried, lips pressed together, trying to look brave",
+  "face": "a fair, freckled adult elf face with long pointed ears, high cheekbones, a straight slim nose and a clean firm jaw; tousled strawberry-brown hair falling over his forehead; wide sky-blue eyes under soft, raised brows",
+  "body": "lean",
+  "bodyText": "lean and wiry with light, clear muscle, fair freckled shoulders and arms, strong forearms, a narrow waist",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a woolly cream sleeveless pullover of coarse homespun, frayed at the armholes and bound snug at the waist with a strip of faded meadow-green cloth, his freckled arms bare; close heather-grey trousers with patched knees; flat cloth shoes",
+  "palette": [
+   [
+    "woolly cream",
+    "#d6c9aa"
+   ],
+   [
+    "heather grey",
+    "#88808a"
+   ],
+   [
+    "meadow green",
+    "#74855a"
+   ]
+  ],
+  "kit": "a short, curved hunting shortbow of pale ash wood and a small cloth quiver of grey-feathered arrows",
+  "variant": "hunting shortbow",
+  "work": "Ranged: shortbow drills and archery bouts for show in the arena",
+  "disposition": "Fearful",
+  "before": "A hill shepherd who shot wolves to guard his flock",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A rough rawhide cuff tied with cord sits on each ankle, with no chain between them.",
+  "jobPiece": "hunting shortbow",
+  "keepsake": "a small carved wooden shepherd's whistle on a green cord"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-2",
+  "name": "Elf arbalester thrall",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A bored elf arbalester who sold his aim to both armies and shrugs at the arena.",
+  "personality": "cold, bored, practical, unsentimental",
+  "expression": "flat and bored, eyes half-lidded, mouth a straight line",
+  "face": "a fair elf face with long pointed ears, a hard square jaw, a straight nose and hollow cheeks under dark stubble; a blunt, short black crop; pale yellow eyes under low, straight brows; a healed burn scar down the left side of his jaw and neck",
+  "body": "hunk",
+  "bodyText": "broad-shouldered and muscular, with a deep chest, thick forearms and strong thighs, fair skin, the burn scar running down the left side of his neck",
+  "mark": "face scar: a healed burn down the left side of his jaw and neck",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "mail",
+  "clothes": "a rusted brown mail shirt with broken links and a ragged hem, short-sleeved and belted close over his chest, muscular forearms bare; a torn field-olive cloth hood pushed back around his shoulders; battered steel thigh plates strapped over patched olive trousers; scuffed old boots",
+  "palette": [
+   [
+    "rusted mail",
+    "#85604b"
+   ],
+   [
+    "field olive",
+    "#6f7048"
+   ],
+   [
+    "rivet steel",
+    "#8d8f90"
+   ]
+  ],
+  "kit": "a heavy arbalest with a thick steel bow and a worn wooden stock, with a belt case of short, broad bolts",
+  "variant": "heavy arbalest",
+  "work": "Ranged: arbalest drills and shooting bouts for show in the arena",
+  "disposition": "Resigned",
+  "before": "A mercenary arbalester paid by two armies at once",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A flat riveted iron collar, its front smooth and plain all the way round, sits at his throat, and an iron cuff on each ankle is joined to the other by a short rough chain.",
+  "jobPiece": "heavy arbalest",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-3",
+  "name": "Elf hammer-thrower thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "A grim-looking elf hammer thrower who obeys every trainer and apologises to the target dummies.",
+  "personality": "obedient, soft-hearted, polite, shy of praise",
+  "expression": "a heavy, glaring scowl with gentle, apologetic eyes",
+  "face": "a tanned, rugged elf face with long pointed ears, a heavy brow, a broad straight nose and a wide jaw; buzzed black hair and a heavy, dark full beard; glaring dark violet eyes under thick black brows",
+  "body": "bara",
+  "bodyText": "huge and powerfully muscled, with massive shoulders, a thick chest, sculpted abs and enormous arms, tanned skin",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a thick mustard-brown quilted tunic to the knees with square quilt-grey patches, stretched wide across his chest and shoulders, the half-sleeves torn off at the elbow to show his great tanned forearms; shins wrapped in quilt-grey cloth strips; plain rope sandals",
+  "palette": [
+   [
+    "mustard brown",
+    "#a07f42"
+   ],
+   [
+    "quilt grey",
+    "#7c7a78"
+   ],
+   [
+    "washed pink",
+    "#bd8a88"
+   ]
+  ],
+  "kit": "a pair of short throwing hammers with blunt iron heads and cord-wrapped wooden handles",
+  "variant": "paired throwing hammers",
+  "work": "Ranged: hammer-throwing drills and bouts for show in the arena",
+  "disposition": "Docile",
+  "before": "A village fairground hammer-throwing champion",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A plain rope belt is knotted round his waist with one small blank wooden tag tied to it.",
+  "jobPiece": "pair of throwing hammers",
+  "keepsake": "a scrap of washed pink ribbon tied round his left wrist"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-4",
+  "name": "Elf longbow-champion thrall",
+  "archetypeFamily": "rival",
+  "twist": "A driven elf longbow champion who trains without rest to beat the archer who ruined him.",
+  "personality": "driven, proud, intense, unforgiving",
+  "expression": "a burning, fixed stare with a tight, hungry half-smile",
+  "face": "a fair, sharply handsome elf face with long pointed ears, high cut cheekbones, a narrow high-bridged nose and a strong chin; long, straight fuchsia-red hair in a high tail, two loose strands at the temples; intense violet eyes under slanting brows",
+  "body": "hunk",
+  "bodyText": "tall and athletic-muscular, with wide archer's shoulders, a broad back, strong arms and a tight waist, fair skin bare along his arms and flanks",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutouts, open-sided tabard",
+  "clothes": "a faded tournament tabard split down the middle into violet and cream halves, sleeveless and open at both sides from armpit to hip to show his bare arms and flanks, its hem frayed and its trim half gone, held by a narrow arrow-brown belt; tight, scuffed arrow-brown trousers; worn ankle boots",
+  "palette": [
+   [
+    "tournament violet",
+    "#75609a"
+   ],
+   [
+    "cream",
+    "#d9cdb0"
+   ],
+   [
+    "arrow brown",
+    "#6d5340"
+   ]
+  ],
+  "kit": "a tall yew longbow with a worn violet grip and a slim hip quiver of cream-feathered arrows",
+  "variant": "tall yew longbow",
+  "work": "Ranged: longbow drills and champion bouts for show in the arena",
+  "disposition": "Obsessive",
+  "before": "A tournament champion ruined by a rival's false charge",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "Between bouts an iron cuff on each wrist is chained up close to a thick iron collar, plain at the front, drawing his bare arms tight against his chest, and rough iron fetters joined by a chain hold both ankles.",
+  "jobPiece": "tall longbow",
+  "keepsake": "a snapped silver arrowhead on a thin cord at his belt"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-5",
+  "name": "Elf bell-founder thrall",
+  "archetypeFamily": "craftsman",
+  "twist": "A proud elf bell founder who cast his own bronze hand cannon and fires it with care.",
+  "personality": "proud, careful, hard-working, steady",
+  "expression": "calm and focused, a small satisfied smile under his moustache",
+  "face": "a golden-brown elf face with long pointed ears, broad cheekbones, a strong hooked nose and a square, clean-shaven chin; a very short white crop and a big, thick grey moustache; focused green eyes with light creases at the corners",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy shoulders, thick arms and broad hands, golden-brown skin",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "breastplate over a quilted jacket",
+  "clothes": "a powder-burnt copper breastplate curved over his round belly, dented and dulled at the edges, over a quilted jacket with thick faded-navy sleeves, patched at the elbows and pushed up to his forearms; sturdy gunflint-grey hide trousers, scuffed at the knees; heavy old boots",
+  "palette": [
+   [
+    "powder copper",
+    "#9d6b4a"
+   ],
+   [
+    "faded navy",
+    "#475574"
+   ],
+   [
+    "gunflint",
+    "#77736c"
+   ]
+  ],
+  "kit": "a short, thick bronze hand cannon with a flared, bell-shaped muzzle on a wooden stock, with a powder horn and a pouch of round shot at his belt",
+  "variant": "bronze hand cannon",
+  "work": "Ranged: hand-cannon drills and gunnery bouts for show in the arena",
+  "disposition": "Earnest worker",
+  "before": "A master bell founder who also cast cannon",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "bronze hand cannon",
+  "keepsake": ""
+ }
+]

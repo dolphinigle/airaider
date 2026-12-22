@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-1",
+  "name": "Slavic fortress quartermaster arbalester",
+  "archetypeFamily": "onee-san",
+  "twist": "A dry, unhurried Slavic fortress quartermaster who keeps everyone supplied and guards the wall with her crossbow.",
+  "personality": "dry, unhurried, capable, caring, teasing",
+  "expression": "a small knowing smile, one brow slightly raised",
+  "face": "a Slavic face, mature and handsome, fair cool-toned skin, high wide cheekbones, a straight nose, full lips, a small mole beside her left eye, warm violet-blue eyes under heavy lids, dark ash hair in a thick braid pinned around the back of her head with a few loose strands at the temples",
+  "body": "voluptuous",
+  "bodyText": "tall voluptuous build, a very full bust, a clear waist, wide hips, soft strong thighs, fair smooth skin",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted infantry garrison jacket",
+  "clothes": "a short waist-length quilted garrison jacket in mulled violet with russet piping and a standing collar, its top buttons open over an eggshell-blue blouse, two russet leather bolt belts crossed over it, a long full russet wool riding skirt, eggshell-blue gloves and dark russet boots",
+  "palette": [
+   [
+    "mulled violet",
+    "#5f3f7f"
+   ],
+   [
+    "russet",
+    "#b5672f"
+   ],
+   [
+    "eggshell blue",
+    "#cfe3e6"
+   ]
+  ],
+  "kit": "a heavy windlass crossbow with a broad steel bow and a two-handled crank, thick bolts in her crossed belts",
+  "variant": "heavy windlass crossbow",
+  "work": "leadership: steward who shares out the company's food, blankets and bolts from the storehouse",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-2",
+  "name": "Nordic stage sharpshooter",
+  "archetypeFamily": "idol / diva",
+  "twist": "A sparkling Nordic stage shooter who splits apples with two hand crossbows and curtsies after each.",
+  "personality": "sparkling, confident, charming, precise",
+  "expression": "a dazzling open smile with bright, inviting eyes",
+  "face": "a Nordic face, fair skin with a light glow, broad high cheekbones, a small straight nose, a wide smiling mouth with apple-red lips, twinkling bright blue eyes with long pale lashes, very long cornsilk-blond hair in a high tail tied with a broad apple-red ribbon, a soft side-swept fringe",
+  "body": "curvy",
+  "bodyText": "hourglass figure, a full bust, a clear waist, round hips, long firm legs, fair glowing skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced satin performer's suit",
+  "clothes": "a close-fitted stage-blue satin performer's suit from high collar to ankle, laced up the front with silver cord and stitched with spangle-silver stars, a small keyhole opening below the collar, long tight sleeves ending in flared cuffs hung with little silver bells, a narrow apple-red sash, high-heeled apple-red leather boots to the knee",
+  "palette": [
+   [
+    "stage blue",
+    "#3a55e0"
+   ],
+   [
+    "spangle silver",
+    "#dfe3ec"
+   ],
+   [
+    "apple red",
+    "#d32a36"
+   ]
+  ],
+  "kit": "a matched pair of small silver-trimmed hand crossbows, slim red-feathered bolts in a case at her belt",
+  "variant": "paired hand crossbows",
+  "work": "artistry: stage performer of juggling and trick shows for the company's evenings",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-3",
+  "name": "Nordic smuggler queen crossbow raider",
+  "archetypeFamily": "delinquent",
+  "twist": "A loud Nordic smuggler queen who fires barbed bolts from deck and divides the loot honestly.",
+  "personality": "loud, bold, rebellious, fair, generous",
+  "expression": "a broad cocky grin with her chin up",
+  "face": "a Nordic face, fair skin sunburnt pink over the nose and cheeks, thick freckles, a strong jaw, a broad short nose, pale sun-bleached brows, cheeky sea-green eyes, long salt-tangled red-blond hair spilling wild from a storm-blue bandanna",
+  "body": "athletic",
+  "bodyText": "toned, sporty build, firm shoulders, a lean muscled waist, strong thighs, fair sunburnt skin with freckles over the shoulders and arms",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped waistcoat over a chest band with shorts",
+  "clothes": "a cropped sleeveless waistcoat of oilskin yellow laced loosely with cord over a snug storm-blue chest band, bare arms and bare midriff, short kelp-green canvas breeches cut high on the thigh, a wide rope-and-leather belt, bare legs above folded brown sea boots",
+  "palette": [
+   [
+    "oilskin yellow",
+    "#e3b928"
+   ],
+   [
+    "kelp",
+    "#3a5a3c"
+   ],
+   [
+    "storm blue",
+    "#3a6ea5"
+   ]
+  ],
+  "kit": "a stout wooden deck crossbow with a rope reel under the stock, barbed iron bolts tied to its line",
+  "variant": "line-firing deck crossbow",
+  "work": "negotiation: trader who haggles over cargo and sells the company's goods at the market",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-4",
+  "name": "Slavic heiress huntress",
+  "archetypeFamily": "ojou-sama",
+  "twist": "An exquisite Slavic heiress who hunts with a gilded crossbow and expects the stag to appreciate it.",
+  "personality": "proud, refined, exacting, self-assured",
+  "expression": "a cool superior half-smile, eyes slightly lowered",
+  "face": "a Slavic face, fine-boned and adult, porcelain-fair skin, high sculpted cheekbones, a slim high-bridged nose, a small curved mouth in rose, superior clear green eyes with arched brows, pale strawberry-blond hair in long neat ringlets under a low forest-green hunting hat with one curled cream feather",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, graceful bare shoulders, porcelain-fair skin",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-shouldered gown with a short front",
+  "clothes": "a hunt-rose brocade hunting gown with a structured boned bodice and gilded-cream lace trim, shoulders bare above long fitted sleeves, the ruffled skirt cut to mid-thigh in front and falling to the calves behind, opaque forest-green stockings with cream lace tops, cream kid gloves and slim green heeled ankle boots",
+  "palette": [
+   [
+    "hunt rose",
+    "#c45a74"
+   ],
+   [
+    "gilded cream",
+    "#f6e3b8"
+   ],
+   [
+    "forest shade",
+    "#1f3b2c"
+   ]
+  ],
+  "kit": "a slender gilded hunting crossbow with carved leaf scrolls on the stock, cream-feathered bolts in a small green quiver",
+  "variant": "gilded hunting crossbow",
+  "work": "animal handling: keeper who feeds, brushes and tends the company's horses and hounds in the stables",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "western"
+ }
+]

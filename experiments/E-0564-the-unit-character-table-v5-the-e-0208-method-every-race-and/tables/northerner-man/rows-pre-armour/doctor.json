@@ -1,0 +1,207 @@
+[
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-1",
+  "name": "Slavic puzzle-solving physician",
+  "archetypeFamily": "genius scientist",
+  "twist": "A brilliant, distracted Slavic physician who solves illnesses like puzzles and forgets to sleep.",
+  "personality": "brilliant, distracted, curious, tireless",
+  "expression": "bright, absorbed half-smile with tired eyes",
+  "face": "a handsome Slavic face with pale skin, high wide cheekbones, a straight narrow nose and a clean-shaven angular jaw; untidy dark brown hair falling over his forehead; keen grey eyes with faint shadows under them, a brass-rimmed monocle over the left eye",
+  "body": "hunk",
+  "bodyText": "tall, well-cut hunk build with broad shoulders, firm chest and a trim waist, pale skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "physician's long coat",
+  "clothes": "a long, straight-cut pale-green physician's coat buttoned to the waist, a loosely tied blood-orange neckcloth, a charcoal waistcoat and straight charcoal trousers, thin pale-green linen gloves, a charcoal leather instrument belt with small brass tools, plain black boots; only his face and throat show",
+  "palette": [
+   [
+    "physician green",
+    "#b9d8c2"
+   ],
+   [
+    "charcoal",
+    "#3e4248"
+   ],
+   [
+    "blood orange",
+    "#d94f2b"
+   ]
+  ],
+  "kit": "a brass listening horn and a small leather-bound notebook of ink anatomy drawings",
+  "variant": "brass listening horn",
+  "work": "Doctor: examines patients and finds the cause of their illness in the infirmary",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-2",
+  "name": "Nordic one-eyed ward healer",
+  "archetypeFamily": "scary softie",
+  "twist": "A fearsome one-eyed Nordic healer who scolds the sick and never leaves their side.",
+  "personality": "gruff, bossy, devoted, tender-hearted",
+  "expression": "stern scowl with a soft, worried eye",
+  "face": "a rugged Nordic face with ruddy skin, a heavy brow, a broad strong nose and full cheeks; rust-red hair cropped short, a thick rust-red beard; one vivid green eye, a black leather patch over the right eye",
+  "body": "musclegut",
+  "bodyText": "massive musclegut build, big muscles with a big round belly, thick arms, ruddy skin with thick rust-red hair over the chest, belly and forearms",
+  "mark": "eye: black leather patch over the right eye",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted wrap-front tunic",
+  "clothes": "a hip-length salmon linen healer's tunic, wrapped closed across the chest and stretched tight over his big arms and round belly, sleeves pushed up over hairy forearms, a wide navy cloth binding around the waist, honey-yellow cord ties and cuffs, close-fitting grey wool hose, low brown leather boots",
+  "palette": [
+   [
+    "salmon linen",
+    "#e58a7a"
+   ],
+   [
+    "healer navy",
+    "#2a3a80"
+   ],
+   [
+    "honey",
+    "#f0c050"
+   ]
+  ],
+  "kit": "a thick roll of clean linen bandage and a squat honey-yellow salve jar with a cloth lid",
+  "variant": "bandages and salve",
+  "work": "Doctor: dresses wounds and nurses the bedridden in the infirmary",
+  "heritage": "nordic",
+  "skin": "fair, ruddy",
+  "dress": "northern",
+  "bodyHair": "standard"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-3",
+  "name": "Nordic field medic",
+  "archetypeFamily": "nice guy",
+  "twist": "A kind Nordic field medic who stitches wounds with a steady hand and a reassuring word.",
+  "personality": "kind, steady, reassuring, patient, quietly brave",
+  "expression": "a warm, steady smile with calm eyes",
+  "face": "a Nordic face with fair skin and a scatter of freckles over the nose and cheekbones, a long face with a broad straight nose, a firm square jaw under a short neatly trimmed strawberry-blond beard, deep-set clear blue eyes under straight sandy brows, and strawberry-blond hair in a short tousled cut, longer on top and pushed back off the forehead",
+  "body": "hunk",
+  "bodyText": "broad shoulders, firm chest and strong forearms, fair freckled skin with a light dusting of strawberry-blond hair on the chest and forearms",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "healer's tunic",
+  "clothes": "a fitted salve-teal linen infirmary tunic with short sleeves, buttoned down the right side of the chest with plum-thread loops and stitched with plum piping at the collar and cuffs, tight across the chest and around the upper arms, a short warm-sand linen apron tied at the hips, fitted warm-sand wool trousers, and soft brown leather ankle boots",
+  "palette": [
+   [
+    "salve teal",
+    "#2f8f8a"
+   ],
+   [
+    "warm sand",
+    "#dcc39a"
+   ],
+   [
+    "plum thread",
+    "#7a2e5c"
+   ]
+  ],
+  "kit": "a curved steel suture needle threaded with plum silk and a roll of clean linen bandages",
+  "variant": "suture needle and bandages",
+  "work": "Doctor: stitches and dresses wounds in the infirmary",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "light"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-4",
+  "name": "Slavic master bonesetter",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned Slavic bonesetter who teaches young healers firmly and is proud of them all.",
+  "personality": "steady, firm, patient, proud",
+  "expression": "calm, approving look with a small smile in his beard",
+  "face": "a distinguished, mature Slavic face with weathered fair skin, broad high cheekbones, a strong hooked nose and deep smile lines; white hair cropped close, a full, well-kept white beard; steady deep-set blue eyes under thick white brows",
+  "body": "mature",
+  "bodyText": "solid mature build, still strong, with square shoulders, thick forearms and big capable hands, weathered fair skin",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "thick wool robe with a shawl",
+  "clothes": "a thick, loose dusky-purple wool robe falling to mid-calf, closed to the neck and belted with plain brown leather, a heavy knitted oatmeal shawl draped around the shoulders, oatmeal wool leg wraps, sturdy brown ankle boots, a worn rowan-orange leather satchel on a cross strap; only his face and hands show",
+  "palette": [
+   [
+    "dusky purple",
+    "#6a4a6a"
+   ],
+   [
+    "oatmeal",
+    "#cfc4a0"
+   ],
+   [
+    "rowan orange",
+    "#e0662a"
+   ]
+  ],
+  "kit": "a bundle of smooth wooden splints and wide leather bonesetter's straps",
+  "variant": "splints and straps",
+  "work": "Doctor: sets broken bones in the infirmary and trains the younger healers at it",
+  "heritage": "slavic",
+  "skin": "fair, weathered",
+  "dress": "northern",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-5",
+  "name": "Slavic birch-steam bathhouse keeper",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A tender-hearted Slavic bathhouse keeper who washes away aches and worries with birch steam.",
+  "personality": "tender, sincere, shy, attentive",
+  "expression": "shy, warm smile with flushed cheeks",
+  "face": "a soft-featured, handsome adult Slavic face with fair skin flushed pink across the cheeks, wide cheekbones, a slightly upturned broad nose and a clean-shaven square jaw; damp golden-brown hair curling at the forehead and nape; gentle blue eyes with long lashes",
+  "body": "bara",
+  "bodyText": "big, thickly muscled bara build with a deep chest, sculpted abs and strong thighs, flushed fair skin with a light golden-brown dusting of hair on the chest",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-chest bath wrap-shirt",
+  "clothes": "a loose steam-white linen bath wrap-shirt with short wide sleeves, open over his bare chest and upper abs and tied low at the waist with a birch-leaf-green woven sash, green leaf embroidery along the edges, short knee-length linen trousers in warm pine brown, bare calves, woven bast slippers",
+  "palette": [
+   [
+    "steam white",
+    "#f4f4ee"
+   ],
+   [
+    "birch leaf",
+    "#8fc06a"
+   ],
+   [
+    "warm pine",
+    "#cf9c62"
+   ]
+  ],
+  "kit": "a pair of leafy birch whisks and a long-handled pinewood water ladle",
+  "variant": "birch whisks and ladle",
+  "work": "Doctor: gives steam baths and birch-whisk treatments for sore muscles in the bathhouse",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "light"
+ }
+]

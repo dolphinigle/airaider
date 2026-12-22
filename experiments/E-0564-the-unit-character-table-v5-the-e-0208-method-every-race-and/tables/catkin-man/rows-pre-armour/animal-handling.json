@@ -1,0 +1,189 @@
+[
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-1",
+  "name": "Catkin tiger elephant keeper",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent catkin elephant keeper whom even the largest beasts obey without a word.",
+  "personality": "silent, calm, patient, commanding",
+  "expression": "tranquil, level gaze, closed mouth",
+  "face": "a pale gold tiger face with thin dark brown stripes, a white muzzle and white cheek ruffs, a broad straight nose bridge, a strong square jaw, tranquil deep green eyes under heavy lids, rounded ears, short sleek fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "tall, long-limbed muscular furry build, square shoulders, firm chest, pale gold fur with thin stripes, white chest and belly, long striped tail",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long wrapped robe with turban",
+  "clothes": "long ochre cotton robe wrapped across the chest and falling in loose folds to the ankles, wide peacock-green waist sash, broad dusty-white turban with his ears showing at the sides, plain leather sandals; only his forearms and feet show",
+  "palette": [
+   [
+    "ochre",
+    "#cc8b2f"
+   ],
+   [
+    "dusty white",
+    "#eee8dc"
+   ],
+   [
+    "peacock green",
+    "#1a6a5c"
+   ]
+  ],
+  "kit": "a short hooked bronze elephant goad with a dark wood handle, two plain canvas feed sacks tied with green cord",
+  "variant": "bronze elephant goad",
+  "work": "Animal Handling: feeds, washes and leads the elephants at the zoo"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-2",
+  "name": "Catkin tabby bull wrestler",
+  "archetypeFamily": "golden himbo",
+  "twist": "A sunny, simple catkin cattle hand who wrestles bulls and brushes them with a smile.",
+  "personality": "sunny, simple, good-hearted, fearless",
+  "expression": "wide, open, happy grin",
+  "face": "a cream classic tabby face with broad brown swirls on the cheeks, a cream-white muzzle, a blunt pink nose, a thick neck and wide jaw, big happy blue eyes, a short chestnut crop of hair growing out of his crown fur, upright ears",
+  "body": "bara",
+  "bodyText": "massive bara furry build, huge shoulders and arms, heavy pecs, sculpted abs, thick thighs, cream fur with broad brown swirls down the flanks, paler cream chest and belly, thick ringed tail",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with breeches and a single chest strap",
+  "clothes": "fitted sky-blue cotton drover's breeches worn low on the hips and rolled at the knee, a narrow red-clay belt with nothing hanging from it, one broad hay-gold leather strap running across his bare chest from shoulder to hip with a big brass buckle at the breastbone, bare arms, abs and back, bare striped calves above low red-clay leather work shoes dusted with hay",
+  "palette": [
+   [
+    "clear sky",
+    "#6cb8ee"
+   ],
+   [
+    "hay gold",
+    "#e3c063"
+   ],
+   [
+    "red clay",
+    "#ab4c33"
+   ]
+  ],
+  "kit": "a large wooden cattle brush with stiff bristles, a coiled hemp halter rope",
+  "variant": "cattle brush, halter",
+  "work": "Animal Handling: feeds, brushes and leads the cattle in the barn",
+  "lowerGarment": "fitted sky-blue cotton drover's breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-3",
+  "name": "Catkin puma cavalry groom",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A worn catkin cavalry groom who lost his old mounts and cares gently for new ones.",
+  "personality": "weary, gentle, quiet, dependable",
+  "expression": "tired, soft, faintly sad smile",
+  "face": "a grey-tan puma face with a pale cream muzzle edged in dark brown, a long broad nose, faint lines under the eyes, the right eye clouded milky white, the left a clear warm amber, a short dark brown crop of hair, small rounded ears",
+  "body": "musclegut",
+  "bodyText": "heavy musclegut furry build, big muscles with a big round belly, thick forearms, sloping strong shoulders, short grey-tan fur, pale cream chest and belly, long dark-tipped tail",
+  "mark": "eye: the right eye clouded milky white",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight riding jacket",
+  "clothes": "tight faded-red wool riding jacket buttoned to the neck with pewter buttons and straining over the round belly, saddle-tan leather patches on the elbows, close-fitting brown breeches, worn saddle-tan riding boots; covered from neck to toe, the heavy build plain under the cloth",
+  "palette": [
+   [
+    "faded red",
+    "#a85b52"
+   ],
+   [
+    "saddle tan",
+    "#b98a5b"
+   ],
+   [
+    "pewter",
+    "#7f8487"
+   ]
+  ],
+  "kit": "a round pewter-grey iron curry comb, a well-oiled leather bridle with pewter rings",
+  "variant": "curry comb, bridle",
+  "work": "Animal Handling: grooms, feeds and beds down the company's horses in the stable"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-4",
+  "name": "Catkin leopard zookeeper",
+  "archetypeFamily": "showman",
+  "twist": "A flamboyant catkin zookeeper who feeds strange beasts with a deep bow and a flourish.",
+  "personality": "flamboyant, charming, bold, generous",
+  "expression": "dazzling, showy smile, one brow raised",
+  "face": "a handsome orange-gold leopard face with crisp black rosettes, a cream muzzle, a slim tapered nose, high cheekbones, dazzling bright green eyes with dark rims, thick magenta hair swept back from his forehead and growing out of his crown fur, a small gold ring in one ear",
+  "body": "hunk",
+  "bodyText": "athletic hunk furry build, narrow waist, defined abs, full chest, strong legs, orange-gold fur with black rosettes, cream belly, long spotted tail",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cropped jacket, bare belly",
+  "clothes": "cropped vivid-violet velvet jacket with a tall stiff collar, gold buttons closed over the chest and tiger-orange lining at the collar and turned-back cuffs, ending above a bare cream-furred belly, tight cream wool breeches, slim plain belt with nothing hanging from it, polished knee-high violet boots",
+  "palette": [
+   [
+    "vivid violet",
+    "#7d35c1"
+   ],
+   [
+    "cream",
+    "#f6ecd0"
+   ],
+   [
+    "tiger orange",
+    "#f28a1e"
+   ]
+  ],
+  "kit": "a slim wooden feeding pole, shoulder-high with a blunt iron prong, an orange-painted bucket of meat",
+  "variant": "feeding pole, bucket",
+  "work": "Animal Handling: feeds and keeps the strange beasts at the zoo",
+  "lowerGarment": "tight cream wool breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-5",
+  "name": "Catkin black-cat goose keeper",
+  "archetypeFamily": "tsundere",
+  "twist": "A prickly catkin goose keeper who scolds his birds loudly and blushes when they cuddle him.",
+  "personality": "prickly, proud, easily flustered, caring",
+  "expression": "cross frown with blushing cheeks",
+  "face": "a sleek black cat face with a charcoal-grey muzzle, a short neat nose, sharp cheekbones, large slanted flashing gold eyes, a small fang showing at the lip, a blush over the cheeks, short spiky black hair with a soft blue sheen growing out of his crown fur, tall pointed ears",
+  "body": "hunk",
+  "bodyText": "compact, tightly muscled hunk furry build, firm rounded chest, trim waist, strong thighs, glossy black fur, charcoal-grey chest, white paws, slim black tail",
+  "mark": "",
+  "heightCm": 170,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "ribbed wool one-piece",
+  "clothes": "close-fitting goose-white ribbed-wool one-piece with short sleeves, buttoned down one side from shoulder to hip and ending at the knee, cherry-red ribbon tied in a bow at the neck, tall dove-blue-grey knitted stockings, low red-laced leather ankle shoes; black-furred forearms and white paws show",
+  "palette": [
+   [
+    "goose white",
+    "#f9f8f4"
+   ],
+   [
+    "cherry red",
+    "#d62f3f"
+   ],
+   [
+    "dove blue",
+    "#93a8c4"
+   ]
+  ],
+  "kit": "a slim shoulder-high wooden herding crook, a dove-blue wooden feed pail full of grain",
+  "variant": "goose crook, pail",
+  "work": "Animal Handling: feeds and herds the geese and gathers their eggs and down at the farm"
+ }
+]

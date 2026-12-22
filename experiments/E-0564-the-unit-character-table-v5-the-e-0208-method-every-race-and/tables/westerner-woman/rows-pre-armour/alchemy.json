@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-1",
+  "name": "European midnight-oil alchemist",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A booming European alchemist who promises immortal night and mostly brews excellent lamp oil.",
+  "personality": "theatrical, loud, proud, sincere, good-hearted",
+  "expression": "a grand, knowing smirk with one brow raised",
+  "face": "a European face, grown and striking, with pale skin, a straight narrow nose, a pointed chin and strongly arched brows; mismatched eyes, one gold and one grey, lined in dark kohl; violet-black hair in two long, sleek twin tails with a few loose strands at the temples; dark plum lips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, pale smooth skin on the throat and arms",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced tailcoat dress with stockings",
+  "clothes": "a close-fitting indigo wool tailcoat dress pinned with small gold stars, a gold-laced waist, a smoke-pink silk cravat and cuffs, a short front hem with two long tails behind, opaque black stockings and heeled black ankle boots",
+  "palette": [
+   [
+    "indigo",
+    "#2b2470"
+   ],
+   [
+    "alchemist gold",
+    "#d6ad3f"
+   ],
+   [
+    "smoke pink",
+    "#c9a0ac"
+   ]
+  ],
+  "kit": "a round glass flask of bubbling black oil with a gold stopper, and a small brass oil lamp hung from her belt",
+  "variant": "bubbling black flask",
+  "work": "alchemy: brews and refines lamp oil in the alchemy workshop",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-2",
+  "name": "Roman fruit-cordial brewer",
+  "archetypeFamily": "genki",
+  "twist": "A lively Roman who brews sparkling fruit cordials and needs everyone to taste them now.",
+  "personality": "lively, generous, impatient, sociable",
+  "expression": "a wide, open-mouthed grin with bright eyes",
+  "face": "a Roman face, grown and lively, with fair skin, a high-bridged nose, defined cheekbones and a wide mouth; sparkling green eyes under thick straight brows; short curly honey-brown hair held off her forehead by a silver leaf clip",
+  "body": "slender",
+  "bodyText": "tall and willowy in line, with long legs, a narrow waist and light muscle, fair skin on the bare arms, midriff and thighs",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with a short skirt over shorts",
+  "clothes": "a structured lime-green bodice top cut in overlapping leaf shapes, a bare midriff, a short raspberry skirt of layered cloth petals over fitted lime shorts, a leaf-silver belt of corked glass vials, silver leaf armlets and soft laced sandals",
+  "palette": [
+   [
+    "lime",
+    "#b6d94c"
+   ],
+   [
+    "raspberry",
+    "#d62f64"
+   ],
+   [
+    "leaf silver",
+    "#c9d6cc"
+   ]
+  ],
+  "kit": "a small wooden hand press for fruit and a set of corked glass vials of sparkling red and green cordial",
+  "variant": "cordial hand press",
+  "work": "alchemy: presses and brews fruit cordials and tonics in the alchemy workshop",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-3",
+  "name": "European lye and tar boiler",
+  "archetypeFamily": "gruff grump",
+  "twist": "A grumbling European who boils lye and tar and curses every blocked pipe she repairs.",
+  "personality": "grumpy, blunt, practical, dependable",
+  "expression": "a squinting scowl with one corner of the mouth pulled down",
+  "face": "a European face, mature and handsome, with ruddy fair skin, full cheeks, a short broad nose and a firm square jaw; squinting blue eyes under heavy dark brows; dark brown hair in a short bushy tail with a rough fringe pushed aside",
+  "body": "thick",
+  "bodyText": "heavy-set and soft, with a round belly, broad hips and thighs, strong thick forearms and ruddy fair skin",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight work jacket and breeches",
+  "clothes": "a tight black tarred-canvas jacket buttoned to the neck and straining at its horn buttons, sleeves pushed to the elbow, a thick brick-red leather belt, black breeches with lye-yellow and brick patches, a lye-yellow neckerchief and heavy black boots",
+  "palette": [
+   [
+    "tar",
+    "#2d2926"
+   ],
+   [
+    "lye yellow",
+    "#d8c56a"
+   ],
+   [
+    "brick",
+    "#a4513b"
+   ]
+  ],
+  "kit": "a squat copper cauldron of tar and a thick wooden stirring pole, with an iron pipe wrench in her belt",
+  "variant": "cauldron and stirring pole",
+  "work": "alchemy: boils lye for soap and tar for sealing in the alchemy workshop",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-4",
+  "name": "European perfumer maid",
+  "archetypeFamily": "yandere",
+  "twist": "A sweetly smiling European maid who blends perfumes that smell only of her beloved.",
+  "personality": "devoted, sweet, possessive, patient, intense",
+  "expression": "a sweet, flushed smile under an unblinking stare",
+  "face": "a European face, grown and lovely, with pale skin flushed across the cheeks, a soft oval shape, a small straight nose and full rose lips; large unblinking wine-brown eyes with long lashes; long straight black hair with a parted fringe and a red ribbon tied at one side",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, with pale skin flushed pink at the throat",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "long maid's dress",
+  "clothes": "a long dark rose wool maid's dress with a high collar, softly puffed shoulders and a full ankle-length skirt, a plain black bib apron tied in a large bow behind, powder-pink ribbons at the collar and cuffs, black stockings and black buttoned shoes",
+  "palette": [
+   [
+    "dark rose",
+    "#9c3557"
+   ],
+   [
+    "apron black",
+    "#221c22"
+   ],
+   [
+    "powder pink",
+    "#f6d5da"
+   ]
+  ],
+  "kit": "a small copper rose still and several cut-glass scent bottles with pink ribbons at their necks",
+  "variant": "rose still",
+  "work": "alchemy: distils perfume and scented oils in the alchemy workshop",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-5",
+  "name": "Roman burn-salve maker",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A quiet Roman who once made war fire and now brews only burn salves.",
+  "personality": "quiet, regretful, careful, kind",
+  "expression": "a tired, distant gaze with a faint, gentle mouth",
+  "face": "a Roman face, mature and beautiful, with pale skin, a long high-bridged nose, hollow cheeks and faint shadows under the eyes; weary grey eyes beneath low soft brows; long dark brown hair tied loosely at the nape, with strands falling around her face",
+  "body": "slender",
+  "bodyText": "tall and willowy, with long legs, a narrow waist and light muscle, pale skin on the bare shoulders and collarbones",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cropped hanbok jacket, bare waist and full skirt",
+  "clothes": "a cropped ash-blue cotton hanbok jacket with a low crossed neckline, softly curved sleeves and one long ember-orange ribbon tied at the front, ending above a bare waist, a very full deep-umber skirt gathered onto a broad flat waistband and sweeping to the ankle, ember stitching at its hem, white padded socks and flat umber cloth shoes; waist and collarbones bare",
+  "palette": [
+   [
+    "ash blue",
+    "#8496a8"
+   ],
+   [
+    "ember",
+    "#c75a30"
+   ],
+   [
+    "deep umber",
+    "#3f2d26"
+   ]
+  ],
+  "kit": "a heavy stone mortar and pestle and a few small clay salve jars with cloth lids",
+  "variant": "mortar and pestle",
+  "work": "alchemy: grinds herbs and brews burn salves in the alchemy workshop",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "eastern"
+ }
+]

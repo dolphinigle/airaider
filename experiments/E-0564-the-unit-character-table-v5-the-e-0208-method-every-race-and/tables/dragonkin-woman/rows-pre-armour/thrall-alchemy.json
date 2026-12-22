@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-1",
+  "name": "Dragonkin truth-potion brewer thrall",
+  "archetypeFamily": "schemer",
+  "twist": "A courteous dragonkin truth-potion brewer who serves perfectly and collects every careless word around her.",
+  "personality": "courteous, patient, observant, calculating",
+  "expression": "a polite closed-lipped smile under knowing, half-lowered eyes",
+  "face": "light golden skin, an elegant adult oval face with high cheekbones, a slim straight nose and full olive-rose lips; narrow yellow-green eyes with slit pupils; thin arched brows; dark olive hair, glossy and combed back into a waist-length tail; thin wavy viper-like dark horns sweeping back; a few fine olive scales at the temples",
+  "body": "curvy",
+  "bodyText": "light golden skin, an hourglass figure with a full bust, a clear waist and round hips, long smooth legs; small olive scales over the shoulders; a thick olive-green scaled tail",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "satin corselet with buttoned breeches",
+  "clothes": "a faded absinthe-green satin corselet, boned and ending in pointed hip tabs, closed by a slanting off-centre row of dull pearl buttons, over a tight sleeveless black-olive undershirt with a straight neckline; close black-olive satin breeches buttoned in pearl below the knee, dull-pearl stockings darned at the calf and scuffed buckled shoes; the satin rubbed dull, arms and collarbones bare",
+  "palette": [
+   [
+    "faded absinthe",
+    "#8c9a5c"
+   ],
+   [
+    "black olive",
+    "#45493a"
+   ],
+   [
+    "dull pearl",
+    "#cfc9b9"
+   ]
+  ],
+  "kit": "a small corked glass phial of clear green truth potion",
+  "variant": "truth-potion phial",
+  "work": "Alchemy: brews potions and cordials in the alchemy workshop",
+  "disposition": "Schemer",
+  "before": "A court potion brewer who sold overheard secrets",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles on both wrists joined by a short chain, and a hinged iron collar around her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a corked green phial",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-2",
+  "name": "Dragonkin glow-paint maker thrall",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A theatrical dragonkin glow-paint maker who proclaims each shining jar a captured piece of night.",
+  "personality": "theatrical, proud, imaginative, sincere",
+  "expression": "a grand, daring smirk with blazing wide eyes",
+  "face": "paper-white skin, a sharp adult face with a pointed chin, hollow cheeks and a long fine nose; luminous green eyes with slit pupils and dark lashes; straight indigo hair, short and choppy behind with two long front locks to the chest, every tip glowing pale green; jagged indigo horns zigzagging upward like lightning bolts; a small fang showing in her smile",
+  "body": "slender",
+  "bodyText": "paper-white skin, tall and willowy with a narrow waist, long legs and light muscle; a scatter of indigo scales along the forearms; a long indigo scaled tail",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "",
+  "clothingSubtype": "ragged sackcloth mantle",
+  "clothes": "a floor-length charcoal sackcloth mantle closed down the front, with a tall ragged collar standing around the jaw, one wide sleeve hanging loose and the other tied back to the elbow with dusty indigo cord, and a frayed hem dotted with pale glow-green painted stars; flat indigo cloth shoes",
+  "palette": [
+   [
+    "charcoal",
+    "#4b4a50"
+   ],
+   [
+    "pale glow green",
+    "#a9c19a"
+   ],
+   [
+    "dusty indigo",
+    "#5d6288"
+   ]
+  ],
+  "kit": "a round glass jar of softly glowing pale green paint",
+  "variant": "glow-paint jar",
+  "work": "Alchemy: mixes glowing paints and lamp oils in the alchemy workshop",
+  "disposition": "Dramatic",
+  "before": "A maker of glowing scenery for travelling theatres",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A pair of rough dark iron cuffs, one on each wrist, with no chain between them.",
+  "jobPiece": "a jar of glowing paint",
+  "keepsake": "a star-shaped tin brooch at her collar"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-3",
+  "name": "Dragonkin eye-drop maker thrall",
+  "archetypeFamily": "dandere",
+  "twist": "A timid dragonkin eye-drop maker who trembles at raised voices but measures every drop correctly.",
+  "personality": "timid, careful, gentle, precise",
+  "expression": "worried brows, moist eyes and slightly parted lips",
+  "face": "soft beige skin, a gentle adult heart-shaped face with a small rounded nose, a full lower lip and a faint blush; large moist violet eyes with long pale lashes; dove-grey hair in short soft waves falling over her cheeks; tiny pale blue horns pointing backward, half hidden in the hair; a few pale blue scales beside the eyes",
+  "body": "curvy",
+  "bodyText": "soft beige skin, an hourglass figure with a full bust, a neat waist, round hips and soft thighs; pale blue scales dusting the shoulders; a smooth pale blue scaled tail",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "",
+  "clothingSubtype": "fitted wrap bodice and skirt",
+  "clothes": "a cloud-blue cotton bodice wrapped snugly across the front and tied at the side, scraps of weak-violet ruffle along the shoulders, close sleeves to the elbow, and a patched soft-fawn skirt gathered at the waist and falling to the calf; a low crossed neckline, bare forearms and plain cloth slippers",
+  "palette": [
+   [
+    "cloud blue",
+    "#9db0bf"
+   ],
+   [
+    "soft fawn",
+    "#c1a88a"
+   ],
+   [
+    "weak violet",
+    "#9688a4"
+   ]
+  ],
+  "kit": "a small glass dropper bottle of clear eye drops",
+  "variant": "dropper bottle",
+  "work": "Alchemy: prepares eye drops and mild salves in the alchemy workshop",
+  "disposition": "Fearful",
+  "before": "An assistant to a travelling eye healer",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "Soft worn rope tied around each wrist with a slack length between them, and a thin hammered iron collar around her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a glass dropper bottle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-4",
+  "name": "Dragonkin vinegar brewer thrall",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned dragonkin vinegar brewer who teaches every newcomer patience and quietly praises good work.",
+  "personality": "patient, experienced, steady, quietly kind",
+  "expression": "a calm, approving half-smile",
+  "face": "tanned olive skin, a handsome mature face with a strong jaw, a broad straight nose and fine laugh lines at the eyes and mouth; wise brown eyes with slit pupils under thick brows; maroon hair streaked with steel grey in a sturdy crown braid; large weathered russet-brown horns with deep rings, curving back and out; a few russet scales on the cheekbones",
+  "body": "curvy",
+  "bodyText": "tanned olive skin, a mature hourglass figure with a full bust, a firm waist and broad round hips, strong working forearms; russet scales on the shoulders and outer arms; a heavy russet scaled tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "brewmistress's bodice and slim skirt",
+  "clothes": "a faded russet brewmistress's bodice buttoned close down the front, over a linen blouse with a high collar and cuffs rolled to the elbow, with a slim cellar-green ankle skirt and a narrow stained linen apron; patched elbows, rubbed seams and sturdy scuffed hide shoes",
+  "palette": [
+   [
+    "faded russet",
+    "#98593f"
+   ],
+   [
+    "linen",
+    "#d7cab0"
+   ],
+   [
+    "cellar green",
+    "#5e6b57"
+   ]
+  ],
+  "kit": "a long glass sampling tube half filled with amber vinegar",
+  "variant": "glass sampling tube",
+  "work": "Alchemy: ferments vinegars and steeps herbal tonics in the alchemy workshop",
+  "disposition": "Enduring",
+  "before": "A vinegar brewer who ran her own cellars",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A plain rope belt tied around her waist with one small blank wooden tag hanging at the side.",
+  "jobPiece": "a long glass sampling tube",
+  "keepsake": "an old brass tasting cup on a cord around her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-5",
+  "name": "Dragonkin bath-salt maker thrall",
+  "archetypeFamily": "airhead",
+  "twist": "A carefree dragonkin bath-salt maker who mixes her colours by whim and keeps the workshop in good humour.",
+  "personality": "carefree, merry, friendly, absent-minded",
+  "expression": "a wide, sunny open-mouthed smile",
+  "face": "rosy brown skin, a round-cheeked adult face with a broad soft nose, full lips and a dimple in each cheek; merry aquamarine eyes with light lashes; pale turquoise hair in a big loose fluffy updo with curls slipping down her neck; plain rounded cream horns curving gently upward; a few pastel blue scales at the temples",
+  "body": "voluptuous",
+  "bodyText": "rosy brown skin, a very full bust, a soft waist, wide hips and soft strong thighs; pastel blue scales across the shoulders; a plump pastel blue scaled tail",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "open sleeveless smock",
+  "clothes": "a sleeveless hip-length salt-blue smock with its buttons gone, hanging open over a broad washed-pink cloth chest band and a bare midriff, with wide oat-coloured sackcloth trousers rolled to mid-calf and tied with a pink drawstring; pale salt stains on the cloth, bare arms and bare feet",
+  "palette": [
+   [
+    "salt blue",
+    "#a9bfc8"
+   ],
+   [
+    "washed pink",
+    "#d0a2a6"
+   ],
+   [
+    "oat",
+    "#cfc0a0"
+   ]
+  ],
+  "kit": "a shallow wooden tray of bath salts in small pink, blue and cream heaps",
+  "variant": "bath-salt tray",
+  "work": "Alchemy: blends bath salts, soaps and scented oils in the alchemy workshop",
+  "disposition": "Cheerful survivor",
+  "before": "A bath-salt seller at a seaside market",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a tray of coloured bath salts",
+  "keepsake": ""
+ }
+]

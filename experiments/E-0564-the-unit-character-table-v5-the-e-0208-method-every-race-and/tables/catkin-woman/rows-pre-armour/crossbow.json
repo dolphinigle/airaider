@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-1",
+  "name": "Catkin steel-arbalest guard",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A patient catkin arbalester who plants her feet, takes aim and never steps back.",
+  "personality": "patient, steady, quiet, dependable",
+  "expression": "level, calm gaze with closed lips",
+  "face": "a strong, handsome adult face with warm brown skin, a square jaw, a broad straight nose and full lips; short neat black curls close around the head; upright dark grey cat ears; level amber eyes with slit pupils under straight black brows",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm shoulders and strong arms, warm brown skin, a sleek dark grey cat tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "armored",
+  "clothingSubtype": "brigandine over mail",
+  "clothes": "a fitted teal brigandine with rows of gold rivets over a short-sleeved dark steel mail shirt, a plain steel collar, dark steel thigh plates strapped over close black breeches, a broad belt, steel-capped boots, bare brown forearms above short leather gloves",
+  "palette": [
+   [
+    "dark steel",
+    "#4a545e"
+   ],
+   [
+    "brigandine teal",
+    "#2a7370"
+   ],
+   [
+    "rivet gold",
+    "#d2ae5c"
+   ]
+  ],
+  "kit": "a heavy arbalest with a thick steel bow and a dark wooden stock, a belt hook for drawing it, a hip quiver of broad-headed bolts",
+  "variant": "heavy steel arbalest",
+  "work": "Smithing: rivets brigandines and forges bolt heads in the armoury"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-2",
+  "name": "Catkin hidden-crossbow steward",
+  "archetypeFamily": "schemer",
+  "twist": "A courteous catkin steward who hides a small crossbow in her sleeve and secrets everywhere else.",
+  "personality": "courteous, clever, secretive, composed",
+  "expression": "a polite half-smile with knowing, narrowed eyes",
+  "face": "a refined adult face with light beige skin, high cheekbones, a slim nose and a pointed chin; a glossy dark violet bob cut sharply at the jaw and parted at the side; black cat ears with white inner fur; long violet eyes with slit pupils and dark lashes",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, smooth light beige skin, a slim black cat tail with a white tip",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "steward's tailcoat",
+  "clothes": "a sharply tailored black steward's tailcoat with slightly wide cuffs, a close violet silk waistcoat with black buttons, a paper-white high-collared shirt with a violet cravat, slim black trousers, white gloves and polished low-heeled black shoes",
+  "palette": [
+   [
+    "steward black",
+    "#202026"
+   ],
+   [
+    "violet silk",
+    "#8a55b5"
+   ],
+   [
+    "paper white",
+    "#f3f3ee"
+   ]
+  ],
+  "kit": "a small folding hand crossbow of black wood and steel on a forearm strap inside her sleeve, a row of slim bolts in the lining of her tailcoat",
+  "variant": "hidden hand crossbow",
+  "work": "Negotiation: brokers contracts and settles prices with buyers at the trading house"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-3",
+  "name": "Catkin windlass-crossbow courier",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A flustered catkin messenger who drops her bolts but always delivers both letter and shot.",
+  "personality": "anxious, clumsy, sincere, determined",
+  "expression": "wide-eyed and blushing, with a nervous smile",
+  "face": "a soft, pretty adult face with peach skin, rounded cheekbones, a short straight nose and a warm blush; pinkish-brown wavy hair to the shoulders, slipping out of several brass hairpins; small ginger cat ears folded forward; big brown eyes with slit pupils under worried brows",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, strong walker's calves, smooth peach skin, a fluffy ginger cat tail",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "courier's coat-dress",
+  "clothes": "a courier-tan wool coat-dress buttoned to the neck and belted at the waist, its full skirt falling below the knee, a short post-red capelet with a light sky-blue lining, a sky-blue neck scarf, thick cream stockings and laced brown ankle boots",
+  "palette": [
+   [
+    "courier tan",
+    "#c39259"
+   ],
+   [
+    "post red",
+    "#c94a3f"
+   ],
+   [
+    "light sky",
+    "#bfe0f2"
+   ]
+  ],
+  "kit": "a windlass crossbow with a cranked winding handle and a walnut stock, an overfull bolt case, a broad leather letter bag with plain red wax-sealed letters",
+  "variant": "windlass crossbow",
+  "work": "Lore: copies letters and sorts the records as a scribe in the library"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-4",
+  "name": "Catkin boar-hunting gamekeeper",
+  "archetypeFamily": "onee-san",
+  "twist": "A relaxed catkin gamekeeper who brings down boars cleanly and calls every nervous hunter darling.",
+  "personality": "relaxed, warm, teasing, capable",
+  "expression": "a slow, warm smile with half-lowered eyes",
+  "face": "a striking mature-featured adult face with tanned skin, wide cheekbones, a softly arched nose and full lips; long dark blonde hair in a loose thick braid with strands falling at the temples; tawny lynx ears with tall black tufts; moss-green eyes with slit pupils",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, toned archer's arms, sun-tanned skin, a short tawny lynx tail with a black tip",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-necked dress with a side slit",
+  "clothes": "a sleeveless hunter-green wool dress with a deep open neckline over a laced burgundy bodice, a long skirt slit to mid-thigh on one side, a wide antler-pale suede belt with a horn buckle, a burgundy leather bracer on one bare arm and tall antler-pale suede boots",
+  "palette": [
+   [
+    "hunter green",
+    "#2f6b2f"
+   ],
+   [
+    "antler",
+    "#cdb592"
+   ],
+   [
+    "burgundy wine",
+    "#8b2347"
+   ]
+  ],
+  "kit": "a heavy hunting crossbow with a horn-and-wood bow and an antler-inlaid stock, a hide quiver of broad boar bolts, a sheathed hunting knife",
+  "variant": "heavy hunting crossbow",
+  "work": "Survival: hunts boar and deer and dresses the hides at the hunting lodge"
+ }
+]

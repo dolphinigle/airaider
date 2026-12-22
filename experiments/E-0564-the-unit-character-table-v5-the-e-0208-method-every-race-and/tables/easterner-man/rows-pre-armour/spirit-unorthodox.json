@@ -1,0 +1,162 @@
+[
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-1",
+  "name": "Japanese storybook-hero summoner",
+  "archetypeFamily": "hero otaku",
+  "twist": "An excited Japanese who summons ghostly heroes from storybooks and begs each one for advice.",
+  "personality": "excitable, admiring, talkative, brave, sincere",
+  "expression": "wide starry eyes and an open, thrilled grin",
+  "face": "a Japanese face, a handsome young adult man with fair skin, a straight narrow nose, lively arched brows, a lean jaw and single-lidded starry brown eyes; tousled black hair sticking up over a sunny yellow headband",
+  "body": "hunk",
+  "bodyText": "fit, well-muscled build with square shoulders, a firm chest and a trim waist, fair skin on the neck and hands",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "costume",
+  "clothingSubtype": "storybook stage warrior",
+  "clothes": "a storybook warrior's stage armour: a bright magenta lacquered chest piece with big square shoulder plates and a short plated skirt, laced in sunny yellow, over a fitted ink-blue jacket and tapered ink-blue trousers; a small folded yellow paper crest on the headband, a long sunny yellow scarf, magenta shin guards; fully covered",
+  "palette": [
+   [
+    "storybook magenta",
+    "#e02f9a"
+   ],
+   [
+    "sunny yellow",
+    "#ffdf3a"
+   ],
+   [
+    "ink blue",
+    "#24479c"
+   ]
+  ],
+  "kit": "a thick picture storybook with painted pages, and three hand-high ghostly blue storybook heroes that rise from it",
+  "variant": "storybook hero ghosts",
+  "work": "Lore: copies and repairs picture scrolls and old hero tales as a scribe in the library",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-2",
+  "name": "Chinese offering-burner spirit medium",
+  "archetypeFamily": "zealot",
+  "twist": "A fervent Chinese spirit-talker who burns paper offerings and lets the dead borrow his voice.",
+  "personality": "fervent, intense, fearless, solemn, persuasive",
+  "expression": "an unblinking, burning stare with a faint rapt smile",
+  "face": "a Chinese face, a striking man in his thirties with fair skin, high sharp cheekbones, slightly hollow cheeks, a long straight nose, slanting brows and deep-set, fever-bright black eyes; black hair pulled into a tight topknot tied with a black cord, a thin moustache and a thin pointed chin beard",
+  "body": "hunk",
+  "bodyText": "tall, hard-muscled build with broad straight shoulders and a narrow waist under the robe, fair skin on the neck and strong hands",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "ritual robe",
+  "clothes": "a long, straight ritual yellow robe falling loose to the ankles, with a high crossed collar, wide sleeves and deep black hems, a spirit-green inner collar, a broad black belt hung with small bronze bells, and black cloth boots; fully covered",
+  "palette": [
+   [
+    "ritual yellow",
+    "#e8c22a"
+   ],
+   [
+    "hem black",
+    "#242024"
+   ],
+   [
+    "spirit green",
+    "#7fe0a3"
+   ]
+  ],
+  "kit": "a bronze hand bell and a sheaf of plain gold-leafed paper offerings that burn with spirit-green flame, pale green ghost smoke curling off them",
+  "variant": "burning paper offerings",
+  "work": "Intimidation: serves as a thrall master in the cells, where his stare and the borrowed voices of the dead keep order",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-3",
+  "name": "Korean ancestor-possessed rope maker",
+  "archetypeFamily": "berserker",
+  "twist": "A mild Korean rope maker who fights like thunder when his general ancestor's ghost wakes inside him.",
+  "personality": "mild, shy, hard-working, dutiful, terrifying when possessed",
+  "expression": "a soft, slightly worried smile",
+  "face": "a Korean face, a ruggedly handsome man with light tan skin, a broad jaw, wide flat cheekbones, a strong blunt nose, full lips, thick straight brows and gentle single-lidded brown eyes that glow pale blue when the ghost wakes; long straight black hair, loose to the shoulder blades, clean-shaven",
+  "body": "bara",
+  "bodyText": "massive, powerful build with huge shoulders, a deep chest and sculpted abs under the armour, thick light tan forearms and big rope maker's hands",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "lamellar, ancient and cracked",
+  "clothes": "his ancestor's old lamellar armour in cracked, tarnished jade-green plates, with a heavy chest piece, broad layered shoulder guards and a long split plated skirt, laced with faintly glowing violet ghost-cords, over a short-sleeved rust-brown padded tunic and rust-brown trousers, a thick rust-coloured rope knotted as a belt; forearms bare",
+  "palette": [
+   [
+    "tarnished jade",
+    "#5f9a86"
+   ],
+   [
+    "ghost violet",
+    "#a05ad8"
+   ],
+   [
+    "rust cord",
+    "#8a3420"
+   ]
+  ],
+  "kit": "the general's cracked jade command baton with a violet tassel, and his raging ghost, a violet flame-like glow around the armour and fists",
+  "variant": "possessing ancestor general",
+  "work": "Crafting: twists hemp into heavy rope and cordage in the workshop",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-4",
+  "name": "Japanese god of lost things",
+  "archetypeFamily": "divine entity",
+  "twist": "A playful old Japanese god of lost things who walks with a parade of small object spirits.",
+  "personality": "playful, generous, ancient, curious, unhurried",
+  "expression": "a broad, knowing smile with merry half-closed eyes",
+  "face": "a Japanese face, an ageless, handsome grown man with light tan skin, a wide strong jaw, a high-bridged nose, smile lines, thick violet brows and shining gold eyes with heavy lids; very long dark violet hair gathered in a huge loose tail, a few wavy locks falling beside his cheeks, clean-shaven",
+  "body": "bara",
+  "bodyText": "towering, heavily muscled build with a massive chest, sculpted abs and thick arms, light tan skin bare over one shoulder, one arm and half the chest",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "toga drape",
+  "clothes": "a huge patchwork quilt of teal, festival plum and cream squares, worn as a toga from one shoulder and fastened with an old brass pot lid as a pin, leaving the other shoulder, arm and half the chest bare; a twisted plum cloth belt, loose cream trousers gathered at the ankle, and straw sandals",
+  "palette": [
+   [
+    "patchwork teal",
+    "#3b9c94"
+   ],
+   [
+    "festival plum",
+    "#8c2f63"
+   ],
+   [
+    "lost-lamp cream",
+    "#fbe6b4"
+   ]
+  ],
+  "kit": "a little parade of living lost things, each no bigger than a cat: a glowing paper lantern with one friendly eye, a round iron teapot on stubby legs and a hopping wooden sandal",
+  "variant": "lost-object spirits",
+  "work": "Tailoring: patches torn blankets and mends worn clothes with needle and thread in the tailor's workshop",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern"
+ }
+]

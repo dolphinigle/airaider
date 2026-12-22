@@ -1,0 +1,189 @@
+[
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-1",
+  "name": "Dragonkin mule groom",
+  "archetypeFamily": "nice guy",
+  "twist": "A good-natured dragonkin who looks after the company mules and shares his apples fairly.",
+  "personality": "kind, fair, easygoing, dependable",
+  "expression": "an open, friendly smile",
+  "face": "a handsome dragon face with matt grass-green scales, a cream lower jaw and throat, a broad blunt snout, plain brown horns swept back, soft brow ridges and friendly amber eyes; no head hair: smooth scales over his crown between the horns",
+  "body": "hunk",
+  "bodyText": "a trim, muscular scaled build with a firm chest, strong forearms and a narrow waist, matt grass-green scales, a cream chest and belly, a sturdy green tail",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted jerkin and tight trousers",
+  "clothes": "a close apple-green wool jerkin buttoned to the collar and straining over his chest, its sleeves pushed up to the elbows, a wide cider-brown leather belt, snug plum trousers and short cider-brown stable boots",
+  "palette": [
+   [
+    "apple green",
+    "#8ccf3f"
+   ],
+   [
+    "cider amber",
+    "#c9822e"
+   ],
+   [
+    "plum skin",
+    "#7a2f5a"
+   ]
+  ],
+  "kit": "a stiff wooden-backed mule brush and a small wicker basket of red apples",
+  "variant": "brush and apples",
+  "work": "animal handling: feeds, brushes and beds down the company mules in the stable"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-2",
+  "name": "Dragonkin wild-ox breaker",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A shouting, laughing dragonkin who breaks wild oxen and sleeps among his herd under the stars.",
+  "personality": "loud, fearless, merry, big-hearted",
+  "expression": "a huge, fanged, laughing grin",
+  "face": "a rugged dragon face with dusty tan scales, a white muzzle and throat, a heavy square jaw, big white fangs, wide curved ox horns with dark tips and bold blue eyes; long black hair growing from his crown between the horns, in two thick braids tied with red cord",
+  "body": "bara",
+  "bodyText": "a towering scaled build with massive shoulders, a huge scaled chest, sculpted abs and thick thighs, dusty tan scales, a white chest and belly with broad bands of sky-blue paint over the pecs, a heavy tan tail",
+  "mark": "",
+  "heightCm": 197,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth, clan herdsman",
+  "clothes": "a bare chest painted with broad sky-blue bands, shaggy dun ox-hide forearm guards, a thick dun leather belt studded with short pieces of polished ox horn, a snug red hide breechclout with long fringes at the hips only, bare thighs and dun hide boots",
+  "palette": [
+   [
+    "herd red",
+    "#9c2f1f"
+   ],
+   [
+    "dun",
+    "#c1a27a"
+   ],
+   [
+    "sky paint",
+    "#4f9ed0"
+   ]
+  ],
+  "kit": "a carved wooden ox yoke with a braided rawhide lead rope",
+  "variant": "ox yoke",
+  "work": "animal handling: breaks wild oxen to the yoke, then feeds and waters the plough teams",
+  "lowerGarment": "a snug red hide breechclout with long fringes at the hips only"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-3",
+  "name": "Dragonkin lizard scholar",
+  "archetypeFamily": "genius scientist",
+  "twist": "A clever, distracted dragonkin who studies giant lizards at the zoo and sketches them while feeding.",
+  "personality": "clever, curious, distracted, good-humoured",
+  "expression": "a fascinated, wide-eyed half-smile",
+  "face": "a lively dragon face with bright lizard-green scales, a yellow lower jaw and throat, a short rounded snout, full cheeks, a small green crest, two nub horns and curious purple eyes; no head hair: smooth scales over his crown around the crest",
+  "body": "musclegut",
+  "bodyText": "a stocky scaled build with big muscles, heavy arms and a big round belly, bright lizard-green scales, a yellow chest and belly, a thick tail with darker green bands",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long coat, zookeeper",
+  "clothes": "a roomy knee-length khaki canvas zookeeper's coat with many buttoned pockets, worn over a loose ink-violet shirt, wide khaki trousers, lizard-green cloth gaiters over sturdy boots and a wide straw hat with a lizard-green band",
+  "palette": [
+   [
+    "khaki",
+    "#b5a76c"
+   ],
+   [
+    "lizard green",
+    "#3f8f4f"
+   ],
+   [
+    "ink violet",
+    "#43346b"
+   ]
+  ],
+  "kit": "long wooden feeding tongs and a small sketch tablet showing a charcoal drawing of a lizard",
+  "variant": "tongs and sketches",
+  "work": "animal handling: feeds the zoo's giant lizards and keeps them healthy"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-4",
+  "name": "Dragonkin reindeer drover",
+  "archetypeFamily": "free spirit",
+  "twist": "A roaming dragonkin who drives reindeer across the high country and stays nowhere for long.",
+  "personality": "free, calm, independent, warm",
+  "expression": "a relaxed, faraway smile",
+  "face": "a striking dragon face with matt sky-grey scales, a white muzzle and throat, a long elegant snout, high cheek ridges, pale antler-like branching horns and clear grey eyes; wind-tossed light brown hair growing from his crown and falling to his shoulders behind the horns",
+  "body": "hunk",
+  "bodyText": "a tall, muscular scaled build with a broad scaled chest, defined abs and long strong legs, matt sky-grey scales, a white chest and belly, a long smooth grey tail",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, highland herder",
+  "clothes": "a sleeveless white reindeer-hide vest with a soft fur edge, hanging open over his bare scaled chest and abs and cut short at the waist, lake-blue woven wristbands, a plain narrow belt, fitted lichen-green hide trousers laced in lake blue down the outer seams and soft white hide boots",
+  "palette": [
+   [
+    "reindeer white",
+    "#ebe3d3"
+   ],
+   [
+    "lake blue",
+    "#3a7fb0"
+   ],
+   [
+    "lichen",
+    "#a9b07a"
+   ]
+  ],
+  "kit": "a shoulder-high wooden herding staff with three small brass bells near the top",
+  "variant": "belled herding staff",
+  "work": "animal handling: herds, feeds and milks the reindeer",
+  "lowerGarment": "fitted lichen-green hide trousers laced in lake blue down the outer seams"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-5",
+  "name": "Dragonkin fighting-bear handler",
+  "archetypeFamily": "berserker",
+  "twist": "A soft-spoken dragonkin who handles the fighting bears and is more feared than any of them.",
+  "personality": "quiet, patient, intense, ferocious when roused",
+  "expression": "a still, heavy stare with his fangs just showing",
+  "face": "an imposing dragon face with dark brown scales, a red-tan lower jaw and throat, a short massive snout, a deep brow, blunt heavy horns, thick spines down the back of his neck and small red eyes; no head hair: rough scales over his crown between the horns",
+  "body": "bear",
+  "bodyText": "a massive, thickset scaled build with sloping shoulders, huge arms and a broad solid belly, dark brown scales, a red-tan chest and belly, thick spines running from his neck down to a heavy tail",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "leather armour, beast handler",
+  "clothes": "thick raw-umber leather plates scored by bear claws over his chest and belly, blue-steel chains linking the heavy shoulder guards, bare upper arms, oversized umber leather gauntlets with warning-yellow straps, padded umber hide trousers and iron-toed boots",
+  "palette": [
+   [
+    "raw umber",
+    "#5f4632"
+   ],
+   [
+    "chain blue-steel",
+    "#4f86b8"
+   ],
+   [
+    "warning yellow",
+    "#f2c230"
+   ]
+  ],
+  "kit": "a heavy blue-steel chain lead with a wide padded leather bear collar",
+  "variant": "chain lead and collar",
+  "work": "animal handling: feeds, grooms and calms the fighting bears at the zoo"
+ }
+]

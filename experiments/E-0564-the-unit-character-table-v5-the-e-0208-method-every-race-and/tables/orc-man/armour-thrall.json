@@ -1,0 +1,541 @@
+[
+ {
+  "id": "thrall-mining-3",
+  "name": "Orc rebel tunnel-captain thrall",
+  "twist": "A fearless orc tunnel captain who led his miners' uprising and still shields every one.",
+  "job": "Mining (top skill of a thrall)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "half-plate, battered",
+   "clothes": "dented rusty-iron shoulder plates and a curved iron belly guard strapped over torn sleeveless charcoal padding that bares the thick arms, heavy dark-brown trousers on a wide rough-hide belt, iron-toed work boots",
+   "palette": [
+    [
+     "charcoal",
+     "#3f4145"
+    ],
+    [
+     "rusty iron",
+     "#7d5c48"
+    ],
+    [
+     "rebel red",
+     "#a0403a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A thick dark iron chain wound several times round the chest and both upper arms, pinning them against the swelling muscle, a riveted iron collar with its front smooth and plain all the way round, and iron fetters on both ankles joined by a short chain."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "half-plate, battered",
+   "clothes": "dented rusty-iron shoulder plates and a curved iron belly guard strapped over torn sleeveless charcoal padding that bares the thick arms, heavy dark-brown trousers on a wide rough-hide belt, iron-toed work boots",
+   "palette": [
+    [
+     "charcoal",
+     "#3f4145"
+    ],
+    [
+     "rusty iron",
+     "#7d5c48"
+    ],
+    [
+     "rebel red",
+     "#a0403a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A thick dark iron chain wound several times round the chest and both upper arms, pinning them against the swelling muscle, a riveted iron collar with its front smooth and plain all the way round, and iron fetters on both ankles joined by a short chain."
+  }
+ },
+ {
+  "id": "thrall-intimidation-2",
+  "name": "Orc debt-guard thrall",
+  "twist": "A cold orc debt guard who frightens captives for his keep and feels nothing about it.",
+  "job": "Intimidation (top skill of a thrall)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "studded hide cuirass",
+   "clothes": "a close-fitting cracked brown hide cuirass set with rows of dull iron studs, mended at the sides with mismatched cord, over a faded mustard wool shirt with frayed full sleeves, worn dark slate trousers with patched knees, scuffed brown hide boots",
+   "palette": [
+    [
+     "cracked brown",
+     "#5a4233"
+    ],
+    [
+     "faded mustard",
+     "#a98e4b"
+    ],
+    [
+     "dark slate",
+     "#444b52"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A riveted band of rough dark iron sits round his neck as a collar, its front smooth and plain all the way round, with no chain."
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "studded hide cuirass",
+   "clothes": "a close-fitting cracked brown hide cuirass set with rows of dull iron studs, mended at the sides with mismatched cord, over a faded mustard wool shirt with frayed full sleeves, worn dark slate trousers with patched knees, scuffed brown hide boots",
+   "palette": [
+    [
+     "cracked brown",
+     "#5a4233"
+    ],
+    [
+     "faded mustard",
+     "#a98e4b"
+    ],
+    [
+     "dark slate",
+     "#444b52"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A riveted band of rough dark iron sits round his neck as a collar, its front smooth and plain all the way round, with no chain."
+  }
+ },
+ {
+  "id": "thrall-smithing-4",
+  "name": "Orc goldsmith-prince thrall",
+  "twist": "A distant orc prince of a goldsmith clan who shapes royal crowns and answers nobody.",
+  "job": "Smithing (top skill of a thrall)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "courtly half-cuirass over torn silk",
+   "clothes": "a dented, tarnished-silver half-cuirass with scrolled edges and empty jewel settings, moulded to his chest, over a faded saffron silk shirt with torn full sleeves, fitted dark-aubergine trousers worn thin at the knees and scuffed dark boots",
+   "palette": [
+    [
+     "tarnished silver",
+     "#8c9095"
+    ],
+    [
+     "torn saffron",
+     "#c29340"
+    ],
+    [
+     "dark aubergine",
+     "#4a3848"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "He wears a rough dark iron cuff on each wrist, the two not joined."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "courtly half-cuirass over torn silk",
+   "clothes": "a dented, tarnished-silver half-cuirass with scrolled edges and empty jewel settings, moulded to his chest, over a faded saffron silk shirt with torn full sleeves, fitted dark-aubergine trousers worn thin at the knees and scuffed dark boots",
+   "palette": [
+    [
+     "tarnished silver",
+     "#8c9095"
+    ],
+    [
+     "torn saffron",
+     "#c29340"
+    ],
+    [
+     "dark aubergine",
+     "#4a3848"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "He wears a rough dark iron cuff on each wrist, the two not joined."
+  }
+ },
+ {
+  "id": "thrall-melee-3",
+  "name": "Orc tundra-raider thrall",
+  "twist": "A thunderous orc tundra raider who swings a double-bladed axe and bellows at the stands.",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "mail, barbarian",
+   "clothes": "rusted short-sleeved mail shirt ripped open from the breastbone down so his round belly shows, one wide dented iron plate on the left shoulder over a strip of faded ice-blue wool, thick raider-grey wool trousers with darned knees, a scuffed wide hide belt, battered hide boots bound with cord",
+   "palette": [
+    [
+     "rusted mail",
+     "#7c5a47"
+    ],
+    [
+     "raider wool grey",
+     "#7f8386"
+    ],
+    [
+     "ice blue",
+     "#93a7b3"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "He wears a heavy dark iron cuff on each wrist, joined by one long chain that leaves his arms free to swing, and a thick rough-hide collar tied with cord."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "half-plate, sleeveless raider's cuirass of jagged plates like cracked ice, battered",
+   "clothes": "a battered sleeveless raider's half-plate of rust-brown iron, big jagged flat plates riveted close together like a cracked ice floe, curving over his barrel chest and whole round belly and ending at the hips, buckled shut at both sides with thick scuffed-hide straps, worn ice-blue paint along every broken edge, one wide jagged iron plate capping each shoulder, a thick roll of raider-grey wool padding at the neck and armholes, heavy arms bare, thick raider-grey wool trousers with darned knees, battered hide boots bound with cord",
+   "palette": [
+    [
+     "rusted iron",
+     "#7c5a47"
+    ],
+    [
+     "raider wool grey",
+     "#7f8386"
+    ],
+    [
+     "ice blue",
+     "#93a7b3"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "He wears a heavy dark iron cuff on each wrist, joined by one long chain that leaves his arms free to swing, and a thick rough-hide collar tied with cord."
+  }
+ },
+ {
+  "id": "thrall-ranged-5",
+  "name": "Orc siege-harpooner thrall",
+  "twist": "A brutal orc siege harpooner who wins by the shortest way and warns nobody first.",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "breastplate over tarred sailor's clothes",
+   "clothes": "a pitted black-iron chest plate held by thick rope straps over a tarred-brown shirt with tight battered sleeves straining over the arms, heavy sea-green canvas sea trousers with worn knees, and cracked tarred-brown boots; the plate is moulded to the broad chest and ends above the waist",
+   "palette": [
+    [
+     "pitted iron",
+     "#44474b"
+    ],
+    [
+     "tarred brown",
+     "#54402f"
+    ],
+    [
+     "sea green",
+     "#55756a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A thick dark iron chain is wound several times round his torso over the chest plate, taut across his broad chest and pinning his upper arms, with a rough iron cuff on each wrist and a broad flat iron collar, its front smooth and plain all the way round."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "breastplate over tarred sailor's clothes",
+   "clothes": "a pitted black-iron chest plate held by thick rope straps over a tarred-brown shirt with tight battered sleeves straining over the arms, heavy sea-green canvas sea trousers with worn knees, and cracked tarred-brown boots; the plate is moulded to the broad chest and ends above the waist",
+   "palette": [
+    [
+     "pitted iron",
+     "#44474b"
+    ],
+    [
+     "tarred brown",
+     "#54402f"
+    ],
+    [
+     "sea green",
+     "#55756a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A thick dark iron chain is wound several times round his torso over the chest plate, taut across his broad chest and pinning his upper arms, with a rough iron cuff on each wrist and a broad flat iron collar, its front smooth and plain all the way round."
+  }
+ },
+ {
+  "id": "thrall-magic-1",
+  "name": "Orc frost-mage gladiator thrall",
+  "twist": "A graceful orc frost mage gladiator who fights only in beautiful patterns and scorns an ugly win.",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "scale cuirass with one shoulder plate",
+   "clothes": "a battered silvered scale cuirass fitted close over the chest and waist, its frost-blue enamelled edges chipped and dented, a single silvered shoulder plate on the right shoulder, the left arm and both forearms bare, fitted dull-navy wool breeches worn thin at the knees, scuffed dark hide boots",
+   "palette": [
+    [
+     "tarnished silver",
+     "#8f959b"
+    ],
+    [
+     "chipped frost blue",
+     "#7ea0b6"
+    ],
+    [
+     "dull navy",
+     "#3d4a5e"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A heavy rough dark-iron cuff locked round his left ankle above the boot."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "scale cuirass with one shoulder plate",
+   "clothes": "a battered silvered scale cuirass fitted close over the chest and waist, its frost-blue enamelled edges chipped and dented, a single silvered shoulder plate on the right shoulder, the left arm and both forearms bare, fitted dull-navy wool breeches worn thin at the knees, scuffed dark hide boots",
+   "palette": [
+    [
+     "tarnished silver",
+     "#8f959b"
+    ],
+    [
+     "chipped frost blue",
+     "#7ea0b6"
+    ],
+    [
+     "dull navy",
+     "#3d4a5e"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A heavy rough dark-iron cuff locked round his left ankle above the boot."
+  }
+ },
+ {
+  "id": "thrall-crafting-5",
+  "name": "Orc shield builder thrall",
+  "twist": "A faithful orc shield builder who served one clan lord and now serves his master truly.",
+  "job": "Crafting (top skill of a thrall)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "breastplate over a padded tunic",
+   "clothes": "a dented dark-iron breastplate on mended hide straps, moulded to the broad chest, over a faded russet padded tunic to the hip with short sleeves tight on the arms, thick dark-brown work trousers, old scuffed boots",
+   "palette": [
+    [
+     "dark iron",
+     "#55585c"
+    ],
+    [
+     "faded russet",
+     "#93573f"
+    ],
+    [
+     "clan blue",
+     "#4d6690"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "none"
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, fallen clan knight's hammered plate",
+   "clothes": "battered full plate of thick dark iron with a rough hammered surface, a broad breastplate moulded to his big chest with one wide worn clan-blue stripe painted slantwise across it, three dented belly plates buckled shut at the sides, a heavy round plate on the right shoulder, the left one gone and faded russet padding showing there, full plated arms with the right gauntlet missing and that hand bare, scratched thigh plates, knee guards and greaves rusted at the rivets, plated iron boots",
+   "palette": [
+    [
+     "dark iron",
+     "#55585c"
+    ],
+    [
+     "faded russet",
+     "#93573f"
+    ],
+    [
+     "clan blue",
+     "#4d6690"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "none"
+  }
+ },
+ {
+  "id": "thrall-survival-1",
+  "name": "Orc border-scout thrall",
+  "twist": "A lonely orc border scout who reads every trail and longs for the plains he guarded.",
+  "job": "Survival (top skill of a thrall)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "non-revealing, plain",
+   "clothingSubtype": "long hooded scout's cloak",
+   "clothes": "a long weather-bleached umber wool scout's cloak with a frayed hem and its hood down, over a loose grey-green tunic belted with faded prairie-gold cloth, loose umber trousers and worn soft hide boots; only his face, neck and hands show",
+   "palette": [
+    [
+     "bleached umber",
+     "#84705a"
+    ],
+    [
+     "grey green",
+     "#6f7a68"
+    ],
+    [
+     "prairie gold",
+     "#bd9b55"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "none"
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "hooded ranger leathers, sleeveless strip-plated jerkin",
+   "clothes": "a sleeveless hip-length ranger's jerkin of thick bleached-umber hide, built from long upright overlapping strips riveted side by side, fitted to his chest and waist and buckled shut at both sides with dull prairie-gold buckles, two strips torn short at the hem, a short frayed grey-green hood lying down over his shoulders, bare upper arms, one long scuffed hide bracer on the left forearm with its pair lost, snug grey-green trousers patched at one knee, worn umber hide boots to the knee",
+   "palette": [
+    [
+     "bleached umber",
+     "#84705a"
+    ],
+    [
+     "grey green",
+     "#6f7a68"
+    ],
+    [
+     "prairie gold",
+     "#bd9b55"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "none"
+  }
+ },
+ {
+  "id": "thrall-spirit-1",
+  "name": "Orc tomb-gate guard thrall",
+  "twist": "A resolute orc tomb-gate guard whose stone-lion spirit protects whoever his master names.",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "non-revealing, body-hugging",
+   "clothingSubtype": "a padded shirt straining over the arms and chest",
+   "clothes": "faded granite-blue padded guard tunic stretched tight over the chest and arms, high collar, tight sleeves with patched sandstone elbows, scuffed aged-bronze buckles down one side, fitted sandstone trousers, battered hide greaves, worn boots",
+   "palette": [
+    [
+     "granite blue",
+     "#5f6d7d"
+    ],
+    [
+     "sandstone",
+     "#b89d78"
+    ],
+    [
+     "aged bronze",
+     "#86704a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "none"
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "mail, shin-length tomb guard's coat with bronze shoulder guards",
+   "clothes": "a long heavy mail coat of granite-blue iron rings falling to the shins and split up the front from the thigh, close over his broad chest and thick arms with sleeves to the wrist, torn open at one elbow, a mail hood lying back round his neck, a dented square aged-bronze guard on each shoulder with one corner broken off, a very broad aged-bronze belt plate buckled over the belly, fitted sandstone trousers, battered hide greaves, worn boots",
+   "palette": [
+    [
+     "granite blue",
+     "#5f6d7d"
+    ],
+    [
+     "sandstone",
+     "#b89d78"
+    ],
+    [
+     "aged bronze",
+     "#86704a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "none"
+  }
+ },
+ {
+  "id": "thrall-melee-5",
+  "name": "Orc duelling-master thrall",
+  "twist": "A proud orc, once a duelling-school master, who treats every bout as a contest of skill.",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skimpy",
+   "clothingSubtype": "wrestling trunks, sword-belt harness",
+   "clothes": "two scuffed faded-black hide sword belts with buckles of dull steel crossed over a bare chest, fitted faded-black wool wrestling trunks with a frayed hem and a flat waistband, dull-yellow cloth wraps from ankle to knee, bare thighs, worn flat black shoes",
+   "palette": [
+    [
+     "faded black",
+     "#37363b"
+    ],
+    [
+     "dull yellow",
+     "#c7a545"
+    ],
+    [
+     "buckle steel",
+     "#8b9299"
+    ]
+   ],
+   "lowerGarment": "fitted faded-black wool wrestling trunks with a frayed hem and a flat waistband",
+   "restraint": "He wears a rough dark iron cuff on each wrist, each with a short end of the same snapped chain hanging from it, and a flat iron collar, its front smooth and plain all the way round."
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "padded arming jack, waist-length, slant-buckled, duelling master",
+   "clothes": "a thick faded-black padded arming jack quilted in wide lines that fan out from the waist to the shoulders, moulded to his chest and abs and ending at the waist, buckled shut on a slant from the left shoulder to the right hip with five dull steel buckles, a low collar open at the throat, dull-yellow piping worn through at the edges, padded sleeves ending above the elbow with one ripped at the seam, fitted faded-black wool wrestling trunks with a frayed hem and a flat waistband, bare thighs, dull-yellow cloth wraps from ankle to knee, worn flat black shoes",
+   "palette": [
+    [
+     "faded black",
+     "#37363b"
+    ],
+    [
+     "dull yellow",
+     "#c7a545"
+    ],
+    [
+     "buckle steel",
+     "#8b9299"
+    ]
+   ],
+   "lowerGarment": "fitted faded-black wool wrestling trunks with a frayed hem and a flat waistband",
+   "restraint": "He wears a rough dark iron cuff on each wrist, each with a short end of the same snapped chain hanging from it, and a flat iron collar, its front smooth and plain all the way round."
+  }
+ },
+ {
+  "id": "thrall-cooking-5",
+  "name": "Orc caravan-guard thrall",
+  "twist": "A cold orc caravan guard who cooks camp stew now and calls it just another job.",
+  "job": "Cooking (top skill of a thrall)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "revealing",
+   "clothingSubtype": "belly window, crossed chest drape",
+   "clothes": "a long dust-red caravan cloth with a frayed sand-coloured border, passed round the back of the neck, crossed over the chest in a broad X and tied behind, leaving his shoulders, arms and whole midriff bare, tight scuffed-grey breeches patched at the knees, a flat sand-coloured cloth belt, battered sand-brown boots",
+   "palette": [
+    [
+     "dust red",
+     "#8f5345"
+    ],
+    [
+     "scuffed grey",
+     "#6c6b6b"
+    ],
+    [
+     "sand",
+     "#bfa981"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "Thick rope is tied round each wrist with a short slack length between them, and a rough hide collar tied with cord sits round his neck above the cloth."
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "boiled-leather cuirass, sleeveless, saddle-stitched panels",
+   "clothes": "a sleeveless cuirass of hard dust-red boiled hide made of large square panels joined edge to edge with thick sand-coloured saddle stitching, moulded to his heavy chest and abs and ending at the waist, buckled shut down the right side with three wide straps, cracked across the ribs and scuffed pale at the edges, one broad curved hide flap guarding the left shoulder and the right one torn off, thick arms bare, tight scuffed-grey breeches patched at the knees, a flat sand-coloured cloth belt, battered sand-brown boots",
+   "palette": [
+    [
+     "dust red",
+     "#8f5345"
+    ],
+    [
+     "scuffed grey",
+     "#6c6b6b"
+    ],
+    [
+     "sand",
+     "#bfa981"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "Thick rope is tied round each wrist with a short slack length between them, and a rough hide collar tied with cord sits round his bare neck above the cuirass."
+  }
+ }
+]

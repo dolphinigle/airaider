@@ -1,0 +1,188 @@
+[
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-1",
+  "name": "Orc wooden-limb physician",
+  "archetypeFamily": "genius scientist",
+  "twist": "A brilliant, sharp-tongued orc who builds wooden limbs and mutters over each tiny joint.",
+  "personality": "brilliant, impatient, exacting, sharp-tongued",
+  "expression": "narrowed, focused eyes and a wry half-smile",
+  "face": "pale grey-green skin, a narrow angular face with high cheekbones, a long straight nose and a clean-shaven pointed chin, slim short tusks, bright yellow eyes under thin arched brows, black hair in a wild knot stuck with wooden pencils, loose strands at the temples",
+  "body": "lean",
+  "bodyText": "lean, wiry build with a flat defined stomach, narrow waist and sinewy forearms, smooth pale grey-green skin",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted physician's coat",
+  "clothes": "a narrow grey-blue physician's coat buttoned close to the waist with small brass buttons, knee-length split tails, a short stand collar, long dark brown leather cuffs, close black trousers and slim brown ankle boots",
+  "palette": [
+   [
+    "physician blue",
+    "#6c8fae"
+   ],
+   [
+    "cuff brown",
+    "#5d3a27"
+   ],
+   [
+    "bright brass",
+    "#e1b14d"
+   ]
+  ],
+  "kit": "a jointed wooden hand with brass pins, and a roll of small carving knives, files and tweezers",
+  "variant": "jointed wooden hand",
+  "work": "Doctor: builds and fits wooden hands and legs for wounded soldiers in the infirmary"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-2",
+  "name": "Orc stretcher-bearer",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A loyal orc stretcher-bearer who carries the wounded home and never leaves one behind.",
+  "personality": "loyal, brave, dependable, modest",
+  "expression": "steady, reassuring gaze with a small firm smile",
+  "face": "moss green skin, a handsome square face with a strong clean-shaven jaw, a broad straight nose and thick level brows, medium even tusks, steady brown eyes, black hair in a close military crop",
+  "body": "hunk",
+  "bodyText": "athletic, muscular build with broad shoulders, a firm full chest, a trim waist and powerful thighs, moss green skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted field jacket",
+  "clothes": "a waist-length white field jacket fitted tight over the chest and arms, a plain red armband on the left sleeve, a broad brown leather carrying harness buckled over both shoulders, sturdy khaki tan trousers close on the thighs, brown marching boots",
+  "palette": [
+   [
+    "field white",
+    "#f2f2ee"
+   ],
+   [
+    "armband red",
+    "#d11f2d"
+   ],
+   [
+    "khaki",
+    "#b7a57a"
+   ]
+  ],
+  "kit": "a folded canvas stretcher with short wooden poles, and a bandage bag",
+  "variant": "folded stretcher",
+  "work": "Doctor: carries in the wounded, then washes and bandages them in the infirmary"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-3",
+  "name": "Orc bathhouse masseur",
+  "archetypeFamily": "gentle giant",
+  "twist": "A patient orc who kneads stiff backs with huge hands and a feather-light touch.",
+  "personality": "patient, gentle, quiet, attentive",
+  "expression": "soft, sleepy smile and relaxed eyes",
+  "face": "jade green skin, a broad calm face with a wide soft nose, full lips and a heavy smooth jaw, large blunt tusks, soft green eyes with long dark lashes, dark brown hair in a loose bun with a few strands falling by the ears",
+  "body": "bara",
+  "bodyText": "towering, massively muscled build with a huge chest, sculpted abs, a very broad back and thick arms with big hands, smooth jade green skin",
+  "mark": "",
+  "heightCm": 198,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open back and side cutouts",
+  "clothes": "a sleeveless lilac cotton bath tunic with a high plain neck, its back and sides cut open to show the broad back, ribs and flanks, held at the waist by a honey-brown cord with wooden toggles, loose mint-green trousers gathered at the ankle, honey-coloured wooden sandals",
+  "palette": [
+   [
+    "bath lilac",
+    "#c9b8ec"
+   ],
+   [
+    "mint leaf",
+    "#5fae7e"
+   ],
+   [
+    "honey wood",
+    "#c98a3c"
+   ]
+  ],
+  "kit": "a small jug of warm oil and a wooden bowl of smooth heated stones",
+  "variant": "oil and heated stones",
+  "work": "Doctor: massages stiff backs and sore shoulders in the bathhouse"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-4",
+  "name": "Orc fever-ward master",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A severe old orc who runs the fever ward and accepts only scrubbed, spotless hands.",
+  "personality": "strict, orderly, tireless, dutiful",
+  "expression": "cold, appraising stare with a firmly set mouth",
+  "face": "slate grey skin, a long distinguished older face with hollow cheeks, a high-bridged hooked nose and fine lines around the eyes, short polished tusks, cold blue eyes under sharp white brows, short white hair combed flat, a closely trimmed white beard",
+  "body": "mature",
+  "bodyText": "fit older man's build with square shoulders, a solid chest, a straight back and firm arms, slate grey skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long ward robe",
+  "clothes": "a loose ankle-length starched pale-yellow ward robe with a high closed collar and wide straight sleeves, a flat slate-teal sash at the waist, a white cloth mask tied loosely at the neck, spotless white cotton gloves, slate-teal slippers",
+  "palette": [
+   [
+    "ward yellow",
+    "#efe08a"
+   ],
+   [
+    "slate teal",
+    "#2f5963"
+   ],
+   [
+    "starch white",
+    "#f8f8f4"
+   ]
+  ],
+  "kit": "a stiff wooden scrubbing brush and a small fever chart marked only with ink strokes",
+  "variant": "scrubbing brush",
+  "work": "Doctor: runs the fever ward in the infirmary, tending the sick and keeping every bed clean"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-5",
+  "name": "Orc mud-bath keeper",
+  "archetypeFamily": "daddy",
+  "twist": "A jolly, fatherly orc who runs the mud baths and talks patients out of worrying.",
+  "personality": "jolly, fatherly, warm, easy-going",
+  "expression": "broad, warm grin with crinkled eyes",
+  "face": "olive green skin, a wide, ruggedly handsome middle-aged face with round cheeks, a broad flat nose and laugh lines, thick curved tusks, crinkled brown eyes under bushy brows, short wet grey-brown hair pushed back, a thick grey-brown beard",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy chest, thick arms and sturdy thighs, olive green skin flecked with drying mud",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "low bath-towel wrap with a shoulder cape",
+  "clothes": "a short teal bath towel wrapped tight and low round his hips, tucked flat at one side and ending high on the thighs, a small mud-brown cotton cape with a warm-sand border over his shoulders, ending above the chest, his chest, big round belly, arms and legs bare and flecked with mud, sand-coloured linen wrist wraps, bare feet",
+  "palette": [
+   [
+    "mud brown",
+    "#6a4c3a"
+   ],
+   [
+    "towel teal",
+    "#4fb3b3"
+   ],
+   [
+    "warm sand",
+    "#ecd2a8"
+   ]
+  ],
+  "kit": "a wooden bucket of warm healing mud and a broad short wooden paddle",
+  "variant": "mud bucket and paddle",
+  "work": "Doctor: prepares healing mud baths and eases aching patients in the bathhouse",
+  "lowerGarment": "a short teal bath towel wrapped tight and low round his hips, tucked flat at one side and ending high on the thighs"
+ }
+]

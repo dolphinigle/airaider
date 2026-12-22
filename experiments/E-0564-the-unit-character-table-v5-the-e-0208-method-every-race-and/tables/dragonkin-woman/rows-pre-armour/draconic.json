@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-1",
+  "name": "Dragonkin dragon-rider",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A steady, war-worn dragonkin dragon-rider who fights beside the spirit of her old war dragon and rarely speaks.",
+  "personality": "steady, quiet, loyal, watchful, gentle underneath",
+  "expression": "a level, faraway look with a faint tired softness at the mouth",
+  "face": "fair skin, wind-reddened across the cheeks and nose, with a scatter of freckles and a few bronze scales along the jaw; a broad-cheeked adult face, a strong straight nose, a firm full mouth and heavy straight brows; tired grey-green eyes with slit pupils and faint lines at their corners; dark auburn hair in a short shaggy bob, ragged at the ends and pushed back off the brow; heavy bronze horns curling back and down around the ears in thick ridged coils",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, strong shoulders and riding thighs; fair wind-reddened skin with bronze scales along the shoulders and forearms; a thick bronze-scaled tail",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "military",
+  "clothingSubtype": "cavalry: cropped dragon-rider's regimental jacket",
+  "clothes": "a short wine-dark leather dragon-rider's regimental jacket cut to the waist and buttoned snug with two rows of dull brass buttons, a thick bronze-dyed sheepskin collar turned up around the throat, lichen-slate wool facings at the cuffs and shoulder straps, a lichen-slate wool shirt collar showing at the neck, fitted wine-dark leather riding breeches, a plain wine-dark belt with nothing hanging from it, and tall worn black riding boots",
+  "palette": [
+   [
+    "wine-dark leather",
+    "#4a1a24"
+   ],
+   [
+    "lichen slate",
+    "#5d7a6e"
+   ],
+   [
+    "dragon bronze",
+    "#b07a3a"
+   ]
+  ],
+  "kit": "the spirit of her old bronze war dragon, as long as a tiger, with a torn wing, a frayed saddle strap still round its chest and soft amber eyes",
+  "variant": "old war-dragon spirit",
+  "work": "Survival: hunts game for the camp, skins it and dresses the hides"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-2",
+  "name": "Dragonkin golden-dragon songstress",
+  "archetypeFamily": "idol / diva",
+  "twist": "A radiant dragonkin singer whose golden dragon spirit harmonises with her while armies stop to listen.",
+  "personality": "radiant, confident, generous, proud of her voice",
+  "expression": "a glowing, welcoming smile with soft, shining eyes",
+  "face": "a mature oval face with ivory skin, high cheekbones, a fine straight nose and full vermilion lips; long black hair, half pinned up with golden flower ornaments, the rest falling in a glossy sheet down her back; brilliant jade eyes with slit pupils, lined in vermilion; short branching gold antler horns swept back close to the head; a few gold scales at the temples",
+  "body": "voluptuous",
+  "bodyText": "a tall, full figure with a very full bust, wide hips and soft strong thighs; smooth ivory skin, a scatter of gold scales along the collarbones; a long gold scaled tail with a soft black tuft",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "deep-necked hanfu with sheer sleeves",
+  "clothes": "a flowing dragon-gold silk hanfu with jade borders and a deep crossed neckline showing cleavage over an opaque, closely wrapped jade bodice, wide sheer gold sleeves over bare arms, a high-waisted pleated jade skirt to the ankle, a broad vermilion waist sash with a gold clasp, and vermilion silk slippers",
+  "palette": [
+   [
+    "dragon gold",
+    "#e8ad2d"
+   ],
+   [
+    "stage jade",
+    "#159c7c"
+   ],
+   [
+    "vermilion",
+    "#e04a2b"
+   ]
+  ],
+  "kit": "a slender golden dragon spirit, as long as a tiger, with a flowing pale mane and a singing voice",
+  "variant": "singing golden dragon",
+  "work": "Artistry: sings ballads and leads the evening concerts for the company"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-3",
+  "name": "Dragonkin ancient-dragon vessel",
+  "archetypeFamily": "brainwashed",
+  "twist": "A placid dragonkin temple vessel who smiles gently and lets an ancient dragon speak its commands.",
+  "personality": "placid, obedient, gentle, distant",
+  "expression": "a faint, peaceful smile under blank, glowing eyes",
+  "face": "a calm, long adult face with very fair skin, a slim straight nose, high smooth cheekbones and pale lips; long straight white hair to the waist, parted in the centre and cut perfectly even; white brows and lashes; blank glowing cyan eyes without pupils; smooth white horns in two matching backward curves; tiny pearl-white scales at the temples",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle; very fair skin, a few pearl-white scales on the forearms; a slim lavender scaled tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "temple vessel's robe",
+  "clothes": "a spotless pale primrose vessel's robe falling straight to the ankle, high-necked and long-sleeved with one row of small covered buttons, a flat cloud-lavender waist band, smooth lavender elbow gloves over the narrow sleeves, a broad dull silver collar with a plain round clasp, and soft lavender shoes",
+  "palette": [
+   [
+    "pale primrose",
+    "#f3edb0"
+   ],
+   [
+    "cloud lavender",
+    "#cfc6e8"
+   ],
+   [
+    "dull silver",
+    "#8f9aa6"
+   ]
+  ],
+  "kit": "a pale ancient dragon spirit, wolf-sized and mist-bodied, with long whiskers, a thin beard and the same cyan eyes",
+  "variant": "pale ancient dragon",
+  "work": "Doctor: washes patients and gives out medicine in the infirmary, exactly as instructed"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-4",
+  "name": "Dragonkin black-dragon tormentor",
+  "archetypeFamily": "sadist",
+  "twist": "A cruel, magnificent dragonkin who sets her black dragon spirit circling and enjoys the pleading.",
+  "personality": "cruel, magnificent, patient, commanding, amused",
+  "expression": "a slow, fanged smile with a cold downward look",
+  "face": "a striking mature face with pale skin, sharp cheekbones, a high-bridged nose, thin arched brows and dark crimson lips over two fine fangs; very long black hair with a violet sheen, swept back from the brow in heavy waves; narrow hot-violet slit eyes under dark lids; huge ridged black horns sweeping back behind the head; glossy black scales along the temples",
+  "body": "voluptuous",
+  "bodyText": "a tall, powerful hourglass figure with a very full bust, wide hips and soft strong thighs; pale skin, glossy black scales over the shoulders; a heavy black tail with a ridge of short spines",
+  "mark": "",
+  "heightCm": 183,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "scale corset-gown",
+  "clothes": "a close-fitting floor-length obsidian gown with a boned corset bodice of overlapping black scales, bare shoulders, crimson lace side panels over an opaque black lining, a narrow skirt slit to mid-thigh on one side, hot-violet lacing down the back, long black gloves with pointed silver claw rings, and high black boots",
+  "palette": [
+   [
+    "obsidian",
+    "#131118"
+   ],
+   [
+    "dragon crimson",
+    "#a50e24"
+   ],
+   [
+    "hot violet",
+    "#8a2be2"
+   ]
+  ],
+  "kit": "a coiling black dragon spirit, as long as a tiger, with smoke-edged scales, crimson eyes and violet fire in its throat",
+  "variant": "coiling black dragon",
+  "work": "Intimidation: breaks in defiant captives as the thrall master's overseer"
+ }
+]

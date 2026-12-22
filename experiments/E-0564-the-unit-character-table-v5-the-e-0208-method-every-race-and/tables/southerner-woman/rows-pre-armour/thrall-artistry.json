@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-1",
+  "name": "Desert caravan singer thrall",
+  "archetypeFamily": "idol / diva",
+  "twist": "A famous Desert caravan singer who treats every yard as her stage and expects silence.",
+  "personality": "proud, theatrical, commanding, vain, warm to a true listener",
+  "expression": "chin raised, a proud knowing half-smile",
+  "face": "A Desert face with warm brown skin, a high-bridged nose, full lips and strong dark brows; long glossy black hair in centre-parted waves to the waist; proud amber eyes lined with kohl; small gold hoop earrings",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs; smooth warm brown shoulders and arms",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder gown",
+  "clothes": "faded teal stage gown with a fitted laced bodice cut off both shoulders, a frayed old-gold coin trim at the neckline, a dusty rose sash at the waist and a torn trailing hem",
+  "palette": [
+   [
+    "faded teal",
+    "#3f7f7d"
+   ],
+   [
+    "old gold",
+    "#b9964d"
+   ],
+   [
+    "dusty rose",
+    "#b58588"
+   ]
+  ],
+  "kit": "a wooden tambourine ringed with brass jingles",
+  "variant": "jingle tambourine",
+  "work": "Artistry: sings and keeps time on the tambourine for the camp's evening shows",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Dramatic",
+  "before": "A famous singer who travelled with the spice caravans",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered iron ring collar sits close around her throat, rough and dark against her brown skin.",
+  "jobPiece": "a tambourine",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-2",
+  "name": "Island hand-drummer thrall",
+  "archetypeFamily": "genki",
+  "twist": "A bright Island drummer who keeps the whole yard dancing with her quick rhythms.",
+  "personality": "bright, loud, tireless, friendly, hopeful",
+  "expression": "a wide open grin, eyes crinkled with laughter",
+  "face": "A Polynesian islander face with sun-tanned skin, a broad soft nose, round full cheeks and a dusting of freckles; curly brown hair tied in two high bouncing puffs; bright brown eyes; a wide mouth made for laughing",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; tanned freckled shoulders and a bare tanned midriff",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "knotted bark-cloth bodice tied snug under the bust, a washed red cloth band wrapped at the waist, a short belted bark-cloth wrap skirt over bone linen shorts, bare legs and feet",
+  "palette": [
+   [
+    "bark cloth",
+    "#a88b68"
+   ],
+   [
+    "washed red",
+    "#ab5a4c"
+   ],
+   [
+    "bone",
+    "#e2d8c3"
+   ]
+  ],
+  "kit": "a small goatskin hand drum with a carved wooden shell",
+  "variant": "island hand drum",
+  "work": "Artistry: drums the beat for the camp's dances and work songs",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Cheerful survivor",
+  "before": "A festival drummer from a fishing village",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A plain rough cord is tied once round her left ankle.",
+  "jobPiece": "a small hand drum",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-3",
+  "name": "Tribal thumb-piano player thrall",
+  "archetypeFamily": "dandere",
+  "twist": "A shy Tribal thumb-piano player whose soft music says what she cannot say aloud.",
+  "personality": "shy, quiet, gentle, observant, warms up slowly",
+  "expression": "a shy sideways glance, a faint blush",
+  "face": "A Tribal face with brown skin, high wide cheekbones, a broad nose and soft full lips; short braids tipped with blue clay beads; shy dark eyes under long lashes; a long graceful neck",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle; slim brown arms and hands",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "long plain ash-brown dress falling straight to the ankle, high round neck and elbow sleeves, a hem stitched with a row of dull indigo beads, a narrow bone cord tied at the waist",
+  "palette": [
+   [
+    "ash brown",
+    "#7c6b5a"
+   ],
+   [
+    "dull indigo",
+    "#4a5470"
+   ],
+   [
+    "bone",
+    "#ded4bf"
+   ]
+  ],
+  "kit": "a wooden thumb piano with rows of iron tines",
+  "variant": "thumb piano",
+  "work": "Artistry: plays soft music for the camp's quiet evenings",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Shy",
+  "before": "A village musician who played at harvest gatherings",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "Her wrists are roped together with rough hemp, a short slack length between them.",
+  "jobPiece": "a wooden thumb piano",
+  "keepsake": "a strand of blue clay beads"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-4",
+  "name": "Indian temple-court dancer thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool Indian temple-court dancer who performs every step perfectly and shows nothing.",
+  "personality": "cool, precise, disciplined, reserved, proud",
+  "expression": "a still, unreadable face, eyes level",
+  "face": "An Indian face with tanned skin, large almond-shaped eyes, a straight fine nose and arched brows; a long black braid down her back; cool dark eyes lined with kohl; a small gold nose stud",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; a bare tanned midriff and smooth tanned arms",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with a skirt",
+  "clothes": "faded emerald short-sleeved dance choli cropped above the ribs, old-gold border worn thin, a low-slung pleated cream knee skirt over fitted emerald shorts, bare midriff and feet",
+  "palette": [
+   [
+    "faded emerald",
+    "#3f7a5a"
+   ],
+   [
+    "old gold",
+    "#b9984f"
+   ],
+   [
+    "cream",
+    "#e6ddc8"
+   ]
+  ],
+  "kit": "a pair of brass finger cymbals",
+  "variant": "finger cymbals",
+  "work": "Artistry: dances the formal court dances at the camp's feasts",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Cold",
+  "before": "A trained court dancer in a raja's hall",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Her wrists are joined by a short dark iron chain, and a hinged iron collar closes around her throat.",
+  "jobPiece": "a pair of finger cymbals",
+  "keepsake": "brass ankle bells on a cord"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-5",
+  "name": "Mediterranean lyre player thrall",
+  "archetypeFamily": "sweetheart",
+  "twist": "A tender Mediterranean lyre player who gives her music to her household with a full heart.",
+  "personality": "tender, devoted, kind, patient, steady",
+  "expression": "a soft, warm smile",
+  "face": "A Greek-style Mediterranean face with light olive skin, a straight nose, dark soft brows and a dimple in one cheek; long dark brown curls worn half up; gentle brown eyes; a rounded chin",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; bare light olive arms and shoulders",
+  "mark": "",
+  "heightCm": 160,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "household musician's chiton",
+  "clothes": "faded rose household musician's chiton pinned at both shoulders, sleeveless, a mended ivory border at the neck and hem, belted high under the bust with an olive cord, falling loose to the ankle",
+  "palette": [
+   [
+    "faded rose",
+    "#c48d8c"
+   ],
+   [
+    "ivory",
+    "#e8e1d0"
+   ],
+   [
+    "olive",
+    "#7d7d52"
+   ]
+  ],
+  "kit": "a small wooden lyre with gut strings",
+  "variant": "small lyre",
+  "work": "Artistry: plays the lyre at the household's meals and evenings",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Devoted",
+  "before": "A musician in a merchant family's villa",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a small wooden lyre",
+  "keepsake": ""
+ }
+]

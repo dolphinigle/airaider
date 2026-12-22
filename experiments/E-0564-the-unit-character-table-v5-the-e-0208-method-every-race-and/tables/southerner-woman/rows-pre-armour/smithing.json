@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-1",
+  "name": "Desert scimitar-smith",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A fiery Desert bladesmith who folds curved steel and cheers out loud each time a blade comes out true.",
+  "personality": "passionate, loud, proud, generous, impatient",
+  "expression": "a fierce, delighted grin",
+  "face": "a Desert face with warm brown skin, a strong straight nose, thick dark brows, full lips and bright amber eyes; black curls tied high in a bouncing crown tail",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders and strong thighs, warm brown arms and a flat brown stomach",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bra top under an open jacket",
+  "clothes": "short ember-orange canvas forge jacket worn open with the sleeves rolled, a charcoal wrapped breast band beneath, short charcoal leather forge shorts with brass rivets, wrapped calf boots",
+  "palette": [
+   [
+    "ember orange",
+    "#e45a1b"
+   ],
+   [
+    "charcoal",
+    "#2b2b2b"
+   ],
+   [
+    "brass",
+    "#b8893b"
+   ]
+  ],
+  "kit": "a glowing curved scimitar blank and a cross-peen forging hammer",
+  "variant": "scimitar blank",
+  "work": "Smithing: forges curved swords at the forge",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-2",
+  "name": "Island bangle coppersmith",
+  "archetypeFamily": "airhead",
+  "twist": "A sunny Island coppersmith who beats copper bangles and little pots and smiles at every customer.",
+  "personality": "sunny, dreamy, friendly, easily distracted, kind",
+  "expression": "a soft, open, happy smile",
+  "face": "a Polynesian islander face with tanned golden-brown skin, round soft cheeks, a broad soft nose and wide hazel eyes; long sun-streaked brown waves in two loose low tails",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, tanned golden-brown shoulders and midriff",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with a short skirt",
+  "clothes": "coral-pink halter crop top studded with small copper rivets, short slate-blue wrap skirt over shorts, a brass-buckled pouch belt, stacks of copper bangles on both wrists",
+  "palette": [
+   [
+    "brass yellow",
+    "#d4b03a"
+   ],
+   [
+    "coral pink",
+    "#ef8a8a"
+   ],
+   [
+    "slate blue",
+    "#4f6d8f"
+   ]
+  ],
+  "kit": "a small copper bracelet hammer and a round bangle stake",
+  "variant": "bangle stake",
+  "work": "Smithing: hammers copper bangles and pots at the forge",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-3",
+  "name": "Tribal bloomery smelter",
+  "archetypeFamily": "gruff grump",
+  "twist": "A gruff Tribal ironworker who smelts bog iron and grumbles until it pours right.",
+  "personality": "grumpy, blunt, stubborn, reliable, secretly caring",
+  "expression": "a scowl with pursed lips",
+  "face": "a Tribal face with deep brown skin, high rounded cheekbones, a broad nose, full lips and dark heavy-lidded eyes; short twists under a cornflower-blue headwrap",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, deep brown forearms",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "iron-scaled forge jerkin over a straining wool shirt",
+  "clothes": "a heavy deep-green leather forge jerkin laced snug at both sides and plated with small iron scales, over an ember-red wool shirt straining at the arms with the sleeves pushed to the elbows, bone-white buckskin breeches tight over the thighs, an iron-ring belt hung with a chained bone trophy, iron-capped boots, heavy leather gauntlets",
+  "palette": [
+   [
+    "deep green",
+    "#24503a"
+   ],
+   [
+    "ember red",
+    "#c4361e"
+   ],
+   [
+    "bone",
+    "#ece2c8"
+   ]
+  ],
+  "kit": "long bloomery tongs and a heavy bloom hammer",
+  "variant": "bloom hammer",
+  "work": "Smithing: smelts iron blooms at the forge",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-4",
+  "name": "Indian filigree goldsmith",
+  "archetypeFamily": "aesthete",
+  "twist": "A refined Indian goldsmith who crafts gold filigree necklaces and will not sell a piece that is not beautiful.",
+  "personality": "refined, exacting, graceful, proud, soft-spoken",
+  "expression": "a cool, appraising half-smile",
+  "face": "an Indian face with fair warm skin, a fine straight nose, arched brows and almond-shaped grey eyes; long black hair in a neat braid wound with gold thread, small gold studs in her ears",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs and a narrow waist, fair warm arms",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted silk choli and churidar",
+  "clothes": "deep-violet silk long-sleeved choli bodice fitted to the ribs, rose-gold churidar trousers tight to the ankle, a sheer pale-jade dupatta over one arm",
+  "palette": [
+   [
+    "rose gold",
+    "#d99b7c"
+   ],
+   [
+    "deep violet",
+    "#4b2a6b"
+   ],
+   [
+    "pale jade",
+    "#a8d5b5"
+   ]
+  ],
+  "kit": "a jeweller's loupe, a tiny chasing hammer and a half-made gold filigree necklace",
+  "variant": "filigree hammer",
+  "work": "Smithing: crafts gold jewellery at the forge",
+  "heritage": "indian",
+  "skin": "fair",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-5",
+  "name": "Mediterranean bronze armourer",
+  "archetypeFamily": "ambitious",
+  "twist": "A proud Mediterranean armourer who forges bronze cuirasses and means to own the finest workshop in the city.",
+  "personality": "ambitious, confident, hard-driving, proud, shrewd",
+  "expression": "a sure, chin-up smirk",
+  "face": "a Mediterranean face with light olive skin, a high-bridged nose, strong dark brows, a firm jaw and warm brown eyes; dark hair in a thick braid over one shoulder",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a clear waist and round hips, light olive arms and legs",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "armored",
+  "clothingSubtype": "knee-length scale coat",
+  "clothes": "a short-sleeved knee-length coat of overlapping polished-bronze dragon scales, split front and back for the stride and cinched with a wide oxblood sash, fitted cerulean linen leggings, bronze-plated work gauntlets, low bronze-capped boots",
+  "palette": [
+   [
+    "polished bronze",
+    "#b8862e"
+   ],
+   [
+    "cerulean",
+    "#2f86c8"
+   ],
+   [
+    "oxblood",
+    "#5e1a22"
+   ]
+  ],
+  "kit": "a bronze raising hammer and a small anvil stake",
+  "variant": "raising hammer",
+  "work": "Smithing: forges bronze armour at the armoury",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "dragonkin"
+ }
+]

@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-1",
+  "name": "Catkin tower-shield gatekeeper",
+  "archetypeFamily": "onee-san",
+  "twist": "A teasing, unhurried catkin who once kept a city gate and now holds the shield line.",
+  "personality": "teasing, unhurried, warm, protective, unshakable",
+  "expression": "a slow, amused half-smile with relaxed eyelids",
+  "face": "golden-brown skin, a mature oval face with high cheekbones, a straight nose and full lips; amused brown eyes with slit pupils under soft arched brows; short silver-blonde waves swept back from the forehead and curling at the nape; rounded blue-grey cat ears with paler inner fur, small bronze hoop earrings",
+  "body": "voluptuous",
+  "bodyText": "tall and full-figured, a very full bust, wide hips, soft strong thighs and firm shoulders, smooth golden-brown skin, a plush blue-grey cat tail",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "armored",
+  "clothingSubtype": "moulded cuirass over a long skirt, with a cape",
+  "clothes": "smooth moulded bronze cuirass with a scalloped lower edge over a sleeveless deep violet underdress, its heavy wool skirt falling to the ankle with one slit to mid-thigh, bronze forearm guards on bare arms, a broad brown belt, a pale blue wool cape lined with cream fur and clasped at both shoulders, bronze-capped brown boots",
+  "palette": [
+   [
+    "bronze",
+    "#a8743a"
+   ],
+   [
+    "deep violet",
+    "#5d3f94"
+   ],
+   [
+    "sky wool",
+    "#a9d3ee"
+   ]
+  ],
+  "kit": "a tall curved bronze-rimmed tower shield painted violet with a plain gate emblem, and a bronze flanged mace",
+  "variant": "tower shield, flanged mace",
+  "work": "Cooking: ladles out stew and keeps order in the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-2",
+  "name": "Catkin lion-shield commander",
+  "archetypeFamily": "born leader",
+  "twist": "A bold catkin commander who raises her lion shield and turns frightened soldiers into an army.",
+  "personality": "bold, inspiring, decisive, generous",
+  "expression": "a bright, fearless smile with a steady gaze",
+  "face": "tanned skin, a strong heart-shaped face with a firm chin, a broad straight nose and thick golden brows; bright blue eyes with slit pupils; a full golden mane of hair, thick and layered, swept back from the brow and spreading past her shoulders; round golden lion ears showing clearly through it, small neat fangs in her smile",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, strong shoulders and toned thighs, warm tanned skin, a slim golden lion tail with a dark gold tuft",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "armored",
+  "clothingSubtype": "brigandine with plated arms",
+  "clothes": "fitted bright scarlet brigandine covered in rows of golden studs, its high collar open at the throat, polished steel plate sleeves with gold-edged lion-faced shoulder guards, a banner-blue battle skirt split at both sides to mid-thigh over dark fitted breeches, a wide gold-buckled belt, steel knee guards and tall brown boots",
+  "palette": [
+   [
+    "lion gold",
+    "#e3aa2e"
+   ],
+   [
+    "bright scarlet",
+    "#c8202c"
+   ],
+   [
+    "banner blue",
+    "#1f3c88"
+   ]
+  ],
+  "kit": "a blue kite shield with a raised golden lion's head, and a straight longsword with a gilded crossguard",
+  "variant": "kite shield, longsword",
+  "work": "Leadership: drills new recruits into a steady shield line as drill trainer"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-3",
+  "name": "Catkin house guard",
+  "archetypeFamily": "blind loyalist",
+  "twist": "A devoted catkin house guard who follows her lord's every order with sword and round shield.",
+  "personality": "devoted, earnest, unquestioning, steady, proud",
+  "expression": "an earnest, unwavering gaze with a small, proud set to her lips",
+  "face": "a round-cheeked adult face with warm tawny skin, a soft square jaw, a short straight nose and full lips; wide dark gold eyes with slit pupils under straight dark brows; glossy dark brown hair cut sharp and straight at the jaw with a neat side part; tortoiseshell cat ears mottled black, ginger and cream, with cream inner fur",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, smooth warm tawny skin, a long tortoiseshell tail mottled black and ginger",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "halved livery doublet",
+  "clothes": "a fitted padded wool livery doublet halved down the middle, mustard on the left and deep forest green on the right, buttoned to a short standing collar with steel buttons and cut close over bust and waist, its short skirts flaring over the hips; matching halved sleeves with slashed puffs at the shoulders; fitted wool hose, forest green on one leg and mustard on the other, under short padded forest-green trunk hose; a narrow steel-buckled sword belt; knee-high dark brown leather boots; a small steel gorget at the throat",
+  "palette": [
+   [
+    "livery mustard",
+    "#d6a02a"
+   ],
+   [
+    "forest night",
+    "#1f3b2e"
+   ],
+   [
+    "steel",
+    "#a2abb3"
+   ]
+  ],
+  "kit": "a straight steel arming sword with a plain disc pommel, and a round wooden shield rimmed in steel, painted in quarters of mustard and forest green around a steel boss",
+  "variant": "arming sword and round shield",
+  "work": "Smithing: scours, oils and refits the household's mail and helmets in the armoury"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-4",
+  "name": "Catkin buckler runaway",
+  "archetypeFamily": "delinquent",
+  "twist": "A cheeky catkin runaway who fights dirty with buckler and falchion and stands by her crew.",
+  "personality": "cheeky, scrappy, defiant, loyal",
+  "expression": "a crooked, daring grin with one fang showing",
+  "face": "light brown skin, a lean adult face with sharp cheekbones, a pointed chin and a slightly upturned nose; narrow yellow eyes with slit pupils and one raised dark brow; short navy-dyed hair, messy and choppy, with uneven bangs and dark brown roots; scruffy grey tabby ears with ruffled fur, two pewter rings in the left one",
+  "body": "slender",
+  "bodyText": "tall and wiry, long legs, a narrow waist and light, quick muscle on bare arms, light brown skin, a scruffy grey tabby tail with dark rings",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "buckled leather jerkin with tight breeches",
+  "clothes": "sleeveless oxide-red leather jerkin, close-cut to the waist and fastened off-centre by a row of pewter buckles, its short collar turned up, bare arms with mismatched leather wrist wraps, tight teal leather breeches with oxide-red patches stitched at the knee and thigh, a narrow double-wrapped belt and scuffed dark boots folded down at the calf",
+  "palette": [
+   [
+    "oxide red",
+    "#8e3b2a"
+   ],
+   [
+    "teal leather",
+    "#20696b"
+   ],
+   [
+    "pewter",
+    "#9c9b98"
+   ]
+  ],
+  "kit": "a small dented pewter-grey steel buckler and a broad, single-edged falchion with a cord-wrapped grip",
+  "variant": "buckler, falchion",
+  "work": "Intimidation: toughens up new fighters in the Training Pit as a trainer"
+ }
+]

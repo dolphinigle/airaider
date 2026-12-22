@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-1",
+  "name": "Wolfkin mountain lion huntress",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm-voiced wolfkin huntress who spoils her tawny mountain lion and everyone who shares their fire.",
+  "personality": "warm, teasing, generous, confident, protective",
+  "expression": "a relaxed, affectionate half-smile",
+  "face": "a mature, beautiful adult face with warm brown skin, high rounded cheekbones, full lips and a soft straight nose; affectionate amber eyes under long lashes; long dark-bronze waves parted at the side and falling past her shoulder blades; tall bronze-brown wolf ears with paler inner fur",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; smooth warm brown skin, firm arms and strong thighs; a thick bronze-brown wolf tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide halter-gown",
+  "clothes": "a lioness-tawny suede halter-gown moulded close from neck to knee, with dark olive lacing down both sides, bare shoulders and arms, and a skirt split to mid-thigh on both sides for running; a narrow sunset-pink sash at the waist, plain gold armbands, and soft dark olive knee boots",
+  "palette": [
+   [
+    "lioness tawny",
+    "#c99150"
+   ],
+   [
+    "dark olive",
+    "#4c4e2c"
+   ],
+   [
+    "sunset pink",
+    "#ee9a86"
+   ]
+  ],
+  "kit": "a sleek tawny mountain lion with a broad dark olive leather collar; a small pouch of meat treats on her sash",
+  "variant": "mountain lion",
+  "work": "Tailoring: cuts and sews suede and hide clothing at the tailor's workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-2",
+  "name": "Wolfkin sheepdog companion fighter",
+  "archetypeFamily": "sweetheart",
+  "twist": "A soft-hearted wolfkin who fights beside a shaggy old sheepdog and shares her blanket with her.",
+  "personality": "gentle, devoted, patient, brave",
+  "expression": "a tender, open smile with rosy cheeks",
+  "face": "a soft, pretty adult face with rosy fair skin, full cheeks, a small rounded nose and a gentle wide mouth; loving brown eyes with slightly drooping outer corners; fluffy light-blonde hair in a thick loose side braid with wisps around her brow; soft blonde wolf ears with cream tufts",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs; rosy fair skin, sturdy farm-worker's arms; a big fluffy blonde wolf tail",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted knit jumper and skirt",
+  "clothes": "a snug strawberry-red ribbed wool jumper with long sleeves, a thick cream sheepskin collar, a high-waisted slate-green and cream checked wool skirt fitted over the hips and flaring to mid-calf, a wide brown leather belt, cream wool stockings and sturdy laced brown boots",
+  "palette": [
+   [
+    "strawberry",
+    "#e0566a"
+   ],
+   [
+    "sheepskin",
+    "#f4ead8"
+   ],
+   [
+    "slate green",
+    "#577067"
+   ]
+  ],
+  "kit": "a big shaggy old grey-and-white sheepdog with a strawberry wool neckerchief; a rolled wool blanket on a strap",
+  "variant": "shaggy sheepdog",
+  "work": "Animal Handling: shears the sheep and feeds the lambs in the livestock barn"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-3",
+  "name": "Wolfkin black-wolf marshal",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A grand wolfkin who commands one black wolf as her legion and salutes her before every battle.",
+  "personality": "theatrical, proud, fearless, loyal, sincere",
+  "expression": "a lofty, dramatic smile with one raised brow",
+  "face": "a striking, sharp-boned adult face with light skin, a narrow high-bridged nose, a pointed chin and thin arched dark brows; dramatic deep purple eyes with dark lashes; very long straight silver hair with one bold black streak beside the face; upright black wolf ears",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle; smooth light skin; a long, full black wolf tail",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted marshal's greatcoat",
+  "clothes": "a marshal-black wool coat cut close at the chest and waist, with a stand collar, broad shoulders with silver epaulettes, two rows of silver wolf-head clasps, and long coat-tails open at the front to show an imperial purple lining; a purple waist sash, slim black breeches, polished black over-knee boots and silver-grey gloves",
+  "palette": [
+   [
+    "marshal black",
+    "#222028"
+   ],
+   [
+    "imperial purple",
+    "#6a2fa0"
+   ],
+   [
+    "wolf silver",
+    "#c3c7cf"
+   ]
+  ],
+  "kit": "a huge black wolf with a purple officer's sash and a plain silver medal on its collar; a silver command whistle on a cord",
+  "variant": "huge black wolf",
+  "work": "Leadership: trains recruits in marching and formation as a drill trainer"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-4",
+  "name": "Wolfkin sighthound bodyguard",
+  "archetypeFamily": "yandere",
+  "twist": "A smiling, warm-voiced wolfkin bodyguard who guards her beloved captain with two pale hounds and fierce devotion.",
+  "personality": "devoted, possessive, sweet-mannered, watchful, ruthless",
+  "expression": "a sweet, adoring smile with an unblinking stare",
+  "face": "a lovely heart-shaped adult face with deep bronze skin, a broad soft nose, a defined jaw and full wine-tinted lips; large, adoring scarlet eyes that hold their gaze too long; thick springy wine-red curls falling past her shoulders, with a few over her brow; dark brown wolf ears with small gold earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a trim waist and round hips; smooth deep bronze skin, graceful shoulders and a toned back; a sleek dark brown wolf tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder dress with laced open back",
+  "clothes": "a pale lilac lace huntress dress over an opaque lilac lining, with a structured bodice, bare shoulders, loose lace sleeves from the upper arm to the wrist, and an open back criss-crossed with scarlet lacing; a long flowing ankle-length skirt with one slit to mid-thigh, a wide hound-fawn leather belt and fawn laced ankle boots",
+  "palette": [
+   [
+    "lilac lace",
+    "#e1d7f0"
+   ],
+   [
+    "lover's scarlet",
+    "#cd1e3c"
+   ],
+   [
+    "hound fawn",
+    "#b99169"
+   ]
+  ],
+  "kit": "a pair of lean pale cream sighthounds in matching scarlet collars; two coiled fawn leather leashes on her belt",
+  "variant": "paired sighthounds",
+  "work": "Survival: hunts deer and hares with her hounds to supply the company's larder"
+ }
+]

@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-1",
+  "name": "Elf bare-fist berserker",
+  "archetypeFamily": "berserker",
+  "twist": "A soft-spoken elf washer who fights with bare fists and stops only when dragged away.",
+  "personality": "soft-spoken, gentle, hard-working, unstoppable when angry",
+  "expression": "a quiet, gentle look with burning eyes",
+  "face": "ash-grey skin, long pointed ears, a broad handsome adult face with a heavy jaw, a straight strong nose and thick white brows; long white hair, wild and loose to the middle of the back; blazing crimson eyes",
+  "body": "bara",
+  "bodyText": "massive bara build, huge chest and shoulders, sculpted abs, thick arms and thighs, smooth ash-grey skin",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a torn waist wrap",
+  "clothes": "bare torso, a torn raw-crimson cloth wrap knotted low on the hips and ending in ragged edges at mid-thigh, a wide bruise-violet sash wound around the waist above it, rough cream linen strips bound around the fists and forearms, bare legs and bare feet",
+  "palette": [
+   [
+    "raw crimson",
+    "#b3202c"
+   ],
+   [
+    "bandage",
+    "#e3d8c3"
+   ],
+   [
+    "bruise violet",
+    "#5f4372"
+   ]
+  ],
+  "kit": "bare fists bound in rough cream linen strips",
+  "variant": "linen-bound fists",
+  "work": "Tailoring: scrubs, wrings and presses the company's clothes and linen in the laundry"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-2",
+  "name": "Elf grappling wrestler",
+  "archetypeFamily": "nice guy",
+  "twist": "A friendly elf wrestler who shakes hands before every bout and walks losers to supper.",
+  "personality": "friendly, fair, easy-going, dependable",
+  "expression": "a warm, open smile",
+  "face": "golden-tan skin, long pointed ears, an open, good-looking young adult face with a square chin, a slightly broad nose, dimples and straight brown brows; short spiky brown hair; friendly brown eyes",
+  "body": "hunk",
+  "bodyText": "muscular hunk build, full chest, strong neck, round shoulders, firm abs and powerful thighs, golden-tan skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder shirt",
+  "clothes": "loose training-green linen shirt with a wide stretched neck, slipping off one shoulder to bare half the chest, cropped at the waist, snug soft-grey wool wrestling breeches to the knee, a narrow warm-orange cloth belt with nothing hanging from it, warm-orange wrist wraps, soft grey lace-up boots",
+  "palette": [
+   [
+    "training green",
+    "#4c9a5b"
+   ],
+   [
+    "soft grey",
+    "#b9bcbd"
+   ],
+   [
+    "warm orange",
+    "#ec9a4f"
+   ]
+  ],
+  "kit": "open bare hands for grappling, with warm-orange cloth wrist wraps",
+  "variant": "open-handed grappling",
+  "work": "Athletics: hauls water barrels and stacks heavy logs in the Work Yard",
+  "lowerGarment": "snug soft-grey wool wrestling breeches to the knee"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-3",
+  "name": "Elf iron-knuckle bruiser",
+  "archetypeFamily": "scary softie",
+  "twist": "A scowling elf bruiser who breaks doors with his fists and adores the camp's kittens.",
+  "personality": "gruff, blunt, protective, secretly tender",
+  "expression": "a fierce scowl",
+  "face": "tanned skin, long pointed ears, a hard, rugged adult face with high sharp cheekbones, a strong hooked nose and heavy dark brows; four healed claw scars running down across the face from brow to jaw; dark grey hair in a short rough crop; fierce orange eyes",
+  "body": "hunk",
+  "bodyText": "tall, hard-muscled hunk build, wide shoulders, deep chest, thick forearms and a tight waist, tanned skin",
+  "mark": "face scar: four claw marks down across the face",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "side-tied quilted fighter's jacket",
+  "clothes": "dark raspberry diamond-quilted fighter's jacket, crossed flat over the chest and tied at the left side with two pale-apricot cords, hip-length and pulled in at the waist, thick short sleeves tight on the upper arms, pale-apricot binding along the crossed edge and hem, bare forearms, close iron-grey padded trousers, iron shin plates strapped over sturdy dark boots, iron-plated leather wraps over the knuckles",
+  "palette": [
+   [
+    "dark raspberry",
+    "#8a2548"
+   ],
+   [
+    "pale apricot",
+    "#f8cfa0"
+   ],
+   [
+    "iron",
+    "#878c90"
+   ]
+  ],
+  "kit": "a pair of heavy leather knuckle wraps plated with iron",
+  "variant": "iron-plated knuckles",
+  "work": "Animal Handling: feeds, brushes and beds down the livestock in the company's barn"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-4",
+  "name": "Elf champion prizefighter",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A weary elf prizefighter who has won everything twice and still shows up for the bell.",
+  "personality": "weary, dry, steady, experienced",
+  "expression": "a tired, dry half-smile",
+  "face": "fair skin, long pointed ears, a handsome mature face with a long jaw, a once-broken nose, lined eyes and hollow cheeks; short grey-blond hair swept back; grey stubble; tired green eyes",
+  "body": "mature",
+  "bodyText": "mature, well-kept boxer's build, solid chest, dense shoulders, long arms and a firm waist, fair skin",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "boxing trunks and champion's belt",
+  "clothes": "bare chest, loose faded-purple cloth boxing trunks to mid-thigh with worn-gold side bands, a wide old champion's belt of purple leather with a plain worn-gold plate, a white linen towel around the neck, white cloth wraps on the hands, low laced leather boots",
+  "palette": [
+   [
+    "faded purple",
+    "#87709e"
+   ],
+   [
+    "worn gold",
+    "#bfa050"
+   ],
+   [
+    "towel white",
+    "#efeee8"
+   ]
+  ],
+  "kit": "fists wrapped in white cloth for boxing",
+  "variant": "cloth-wrapped boxing",
+  "work": "Intimidation: trains new fighters in the Training Pit and keeps them in line"
+ }
+]

@@ -1,0 +1,198 @@
+[
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-1",
+  "name": "Desert perfumer",
+  "archetypeFamily": "mysterious",
+  "twist": "A secretive Desert perfumer who blends rare oils and shares little of her recipes.",
+  "personality": "secretive, poised, observant, softly amused",
+  "expression": "a faint knowing half-smile under lowered lids",
+  "face": "a Desert face, fair ivory skin, long straight black hair falling to the hips with fine gold chains woven through it, almond-shaped amber eyes lined in dark kohl, a slim high-bridged nose, full dark-rose lips, arched brows",
+  "body": "curvy",
+  "bodyHeight": "",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth fair ivory arms and shoulders",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted surcoat over a silk underdress",
+  "clothes": "a long plum velvet elven surcoat laced closed from hip to collarbone and fitted close to the bust, waist and hips, open at the sides below the hip over a flowing amber silk underdress to the ankle, long amber sleeves gathered at the wrist with gold leaf cuffs, a gold chain girdle, soft gold-embroidered slippers",
+  "palette": [
+   [
+    "amber",
+    "#d4891d"
+   ],
+   [
+    "plum",
+    "#5a2752"
+   ],
+   [
+    "gold",
+    "#d8b03c"
+   ]
+  ],
+  "kit": "a carved sandalwood box of tiny gold-capped glass attar vials",
+  "variant": "attar vial box",
+  "work": "Alchemy: blends perfumes, scented oils and attars in the workshop",
+  "heritage": "desert",
+  "skin": "fair",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-2",
+  "name": "Island coconut-soap maker",
+  "archetypeFamily": "airhead",
+  "twist": "A sunny, dreamy Island soap maker who boils coconut soap and smiles at whatever comes out.",
+  "personality": "sunny, dreamy, easily delighted, gentle",
+  "expression": "a wide unfocused happy smile, eyes half-dreaming",
+  "face": "a Polynesian islander face, warm tanned skin, a high bouncy ponytail of long sun-streaked brown waves, round hazel eyes, a broad soft nose, full cheeks with a light dusting of freckles, a wide easy smile",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, smooth sun-tanned back and shoulders",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "halter apron top with short shorts",
+  "clothes": "a coconut-cream canvas halter-apron top tied at the neck and the waist with coral cords, the back bare to the waist, lime-green cotton short shorts, a coral cord bracelet, bare feet",
+  "palette": [
+   [
+    "coconut cream",
+    "#f3ecd9"
+   ],
+   [
+    "lime",
+    "#9cc93a"
+   ],
+   [
+    "coral",
+    "#f07a5a"
+   ]
+  ],
+  "kit": "carved coconut-shell soap moulds and a long wooden stirring paddle",
+  "variant": "coconut-shell moulds",
+  "work": "Alchemy: boils coconut-oil soap and pours it into moulds in the workshop",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-3",
+  "name": "Tribal salve maker",
+  "archetypeFamily": "tsundere",
+  "twist": "A sharp-tongued Tribal salve maker who scolds clumsy helpers and slips each of them a pot of balm anyway.",
+  "personality": "sharp-tongued, proud, caring, hard-working",
+  "expression": "a stern frown with a faint blush, one brow raised",
+  "face": "a Tribal face, rich brown skin, a soft round face with full cheeks, wide-set dark brown eyes under straight thick brows, a broad rounded nose, full lips pursed in a pout, black coiled hair gathered in a big high puff bound with a rose wrapped band, small cream bead earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; rich brown bare shoulders, arms and calves",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth sheath",
+  "clothes": "deep emerald cotton cloth wound snug in overlapping bands from a firm wrapped band across the bust down to the knee, laced up both sides with crossed coral cords, bare shoulders and arms, a shea-cream knotted cord belt, cream bead anklets, bare feet",
+  "palette": [
+   [
+    "deep emerald",
+    "#1f6b4f"
+   ],
+   [
+    "coral",
+    "#f08070"
+   ],
+   [
+    "shea cream",
+    "#f1e4c3"
+   ]
+  ],
+  "kit": "a carved wooden salve paddle and a cluster of small stoppered gourd pots on a cord",
+  "variant": "salve paddle and gourd pots",
+  "work": "Alchemy: works shea butter and herbs into healing salves and balms in the workshop",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-4",
+  "name": "Indian tonic maker",
+  "archetypeFamily": "yandere",
+  "twist": "A devoted Indian ayurveda maker who brews tonics for one beloved and watches them closely.",
+  "personality": "devoted, sweet-voiced, watchful, possessive",
+  "expression": "a sweet doting smile, eyes fixed and unblinking",
+  "face": "an Indian face, warm tanned skin, long glossy black waves falling loose to the waist, large dark eyes with thick lashes, a fine straight nose with a small gold nose stud, full lips, a soft rounded chin",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, warm tanned arms",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "apothecary's dress",
+  "clothes": "a long turmeric-yellow cotton kurta dress to the ankles with three-quarter sleeves, a deep green cotton apron tied over it, a rose dupatta draped across one shoulder, gold bangles, soft flat slippers",
+  "palette": [
+   [
+    "turmeric",
+    "#e0a01c"
+   ],
+   [
+    "deep green",
+    "#255a3a"
+   ],
+   [
+    "rose",
+    "#d4728c"
+   ]
+  ],
+  "kit": "a brass mortar and pestle and a small stoppered brass tonic flask",
+  "variant": "brass mortar",
+  "work": "Alchemy: grinds herbs and brews tonics and salves in the workshop",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-5",
+  "name": "Mediterranean lemon distiller",
+  "archetypeFamily": "gentle giant",
+  "twist": "A cheerful Mediterranean distiller who makes lemon liqueur and lamp oil with sunny care.",
+  "personality": "cheerful, patient, warm, careful, steady",
+  "expression": "a broad warm smile, crinkled kind eyes",
+  "face": "a Mediterranean face, light olive skin, thick dark curls tied up under a cornflower-blue headscarf, warm brown eyes, a strong Roman nose, full rosy cheeks, a generous wide mouth",
+  "body": "thick",
+  "bodyText": "heavy-set and soft, a round belly, broad hips and thighs, strong olive arms",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted knit dress",
+  "clothes": "a snug lemon-yellow knitted wool dress to mid-calf with sleeves pushed to the elbows, hugging her belly and hips, a slate-grey waxed canvas apron over it, a cornflower-blue headscarf, sturdy leather clogs",
+  "palette": [
+   [
+    "lemon yellow",
+    "#f2dc4a"
+   ],
+   [
+    "cornflower",
+    "#6495ed"
+   ],
+   [
+    "slate grey",
+    "#5a5f66"
+   ]
+  ],
+  "kit": "a squat copper pot still and a woven basket of lemons",
+  "variant": "copper pot still",
+  "work": "Alchemy: distils lemon liqueur and lamp oil in the workshop",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
+ }
+]

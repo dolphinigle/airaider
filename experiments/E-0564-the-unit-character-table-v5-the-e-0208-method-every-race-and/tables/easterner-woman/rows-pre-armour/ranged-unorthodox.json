@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-1",
+  "name": "Chinese firecracker thrower",
+  "archetypeFamily": "genki",
+  "twist": "A bright Chinese firecracker thrower who loves noise, colour and a good running fight.",
+  "personality": "cheerful, loud, tireless, brave",
+  "expression": "a wide, open grin with bright eyes",
+  "face": "a Chinese face, a grown woman with fair skin, a soft oval face with high rounded cheekbones, a small straight nose and full red-tinted lips; large sparkling brown eyes under lively arched brows; red-brown hair in short curly twin tails tied with gold cord, loose curls at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, strong thighs, fair smooth skin on the arms and shoulders",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "high-cut leotard with stockings and a short cape",
+  "clothes": "a firecracker-red satin leotard with a high collar and a row of bright gold knot buttons down the front, cut high at the legs and sleeveless; a short dark plum cape lined in gold; dark plum thigh-high stockings patterned with gold sparks, a gold sash belt and red ankle boots; bare arms and upper thighs",
+  "palette": [
+   [
+    "firecracker red",
+    "#f5221f"
+   ],
+   [
+    "bright gold",
+    "#f9c846"
+   ],
+   [
+    "dark plum",
+    "#3c1636"
+   ]
+  ],
+  "kit": "long strings of red paper firecrackers, a belt quiver of small hand rockets on sticks and a slow-burning match cord in a brass holder",
+  "variant": "firecrackers, hand rockets",
+  "work": "alchemy: mixes lamp oil and boils coloured soap in the alchemy workshop",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-2",
+  "name": "Japanese war-top trickster",
+  "archetypeFamily": "trickster",
+  "twist": "A wily Japanese who fights with bladed spinning tops and enjoys every confused face.",
+  "personality": "wily, playful, quick-witted, confident",
+  "expression": "a sly, closed-lip smile with one brow raised",
+  "face": "a Japanese face, a grown woman with fair skin, a slim face with a pointed chin, a narrow straight nose and thin curved lips; narrow, upturned, impish brown eyes with a line of poppy-red paint at the corners; teal-dyed hair in a short sleek bob, one thin braid hanging in front of her ear",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, fair skin on the bare shoulder and slim arms",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder short kimono over leggings",
+  "clothes": "a spring-yellow kimono patterned with royal teal whirls, half-sleeved, worn off one shoulder over a teal chest wrap, its hem ending at mid-thigh; a wide poppy-red sash knotted at the side, close royal teal leggings to the ankle and flat straw sandals; one shoulder, the collarbones and forearms bare",
+  "palette": [
+   [
+    "spring yellow",
+    "#f3e45c"
+   ],
+   [
+    "royal teal",
+    "#0d6770"
+   ],
+   [
+    "poppy",
+    "#ee5a46"
+   ]
+  ],
+  "kit": "three heavy wooden war tops with iron blades around the rim, long red throwing cords and a teal cloth pouch for spare tops",
+  "variant": "bladed war tops",
+  "work": "roguery: entertains Salon guests as a witty courtier with charm and parlour games",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-3",
+  "name": "Chinese boomerang survivor",
+  "archetypeFamily": "tough survivor",
+  "twist": "A hardened Chinese survivor who throws a heavy returning boomerang and catches it without looking.",
+  "personality": "tough, watchful, blunt, dependable",
+  "expression": "a level, hard stare with a faint smirk",
+  "face": "a Chinese face, a grown woman with tan skin, a strong square jaw, high sharp cheekbones, a straight broad-bridged nose and full firm lips; hard golden-brown single-lidded eyes under straight dark brows; black hair cropped to the scalp, small iron hoop earrings",
+  "body": "athletic",
+  "bodyText": "toned, hard muscle with firm broad shoulders, defined arms, a flat stomach and strong thighs, tan skin all over",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "armored",
+  "clothingSubtype": "mismatched half-plate over sleeveless hide",
+  "clothes": "a burnt umber hide jerkin, sleeveless and laced firmly to the collarbone, under one large riveted iron shoulder plate and one smaller ridged one; unmatched patched-iron thigh plates strapped over fitted umber hide trousers, a thick sand-yellow cloth sash under an iron-buckled belt, one heavy leather catching glove and iron-toed boots; muscular upper arms bare",
+  "palette": [
+   [
+    "patched iron",
+    "#6a6d6a"
+   ],
+   [
+    "burnt umber",
+    "#7c3f22"
+   ],
+   [
+    "sand yellow",
+    "#e1c16e"
+   ]
+  ],
+  "kit": "a great curved hardwood boomerang as long as her arm, edged with iron and gripped with sand-yellow cord",
+  "variant": "iron-edged boomerang",
+  "work": "intimidation: trains new fighters and keeps them in line at the Training Pit",
+  "heritage": "chinese",
+  "skin": "tan",
+  "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-4",
+  "name": "Korean blowpipe wanderer",
+  "archetypeFamily": "free spirit",
+  "twist": "An untamed Korean wanderer who hunts with a blowpipe and answers to nobody at all.",
+  "personality": "independent, untamed, curious, calm",
+  "expression": "a bold, curious gaze with parted lips and a hint of a smile",
+  "face": "a Korean face, a grown woman with tan skin, broad high cheekbones, a softly tapered jaw, a low straight nose and wide natural lips; wild green-brown eyes, long and single-lidded, under thick straight brows; dark brown hair, long and loose to the waist, with blue and green feathers tied into it",
+  "body": "slender",
+  "bodyText": "lean and long-legged with a narrow waist, a lightly muscled stomach and supple shoulders, sun-warmed tan skin",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "one-shoulder half-top with low laced leggings",
+  "clothes": "a jungle-green hide half-top with one shoulder strap, edged with a thick row of feather-blue plumes and lined to cover her fully; low-slung raw hide leggings, laced open along the outer thighs with green cord, and a braided belt with bone toggles; soft hide ankle boots and a feathered band on one upper arm; bare midriff, one bare shoulder and strips of thigh showing",
+  "palette": [
+   [
+    "jungle green",
+    "#2e7d32"
+   ],
+   [
+    "feather blue",
+    "#4b8fe0"
+   ],
+   [
+    "raw hide",
+    "#cfa77a"
+   ]
+  ],
+  "kit": "a long carved wooden blowpipe bound with green cord, a hide dart case of blue-feathered darts and a small stoppered gourd of sleeping sap",
+  "variant": "long carved blowpipe",
+  "work": "survival: hunts game and gathers wild herbs for the camp's stores",
+  "heritage": "korean",
+  "skin": "tan",
+  "dress": "wolfkin"
+ }
+]

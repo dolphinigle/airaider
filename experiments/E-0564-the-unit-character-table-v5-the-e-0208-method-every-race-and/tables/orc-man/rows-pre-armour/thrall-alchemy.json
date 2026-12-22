@@ -1,0 +1,229 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-1",
+  "name": "Orc varnish-maker thrall",
+  "archetypeFamily": "genius scientist",
+  "twist": "A tireless orc glue and varnish maker who tests each batch and dreams of better recipes.",
+  "personality": "inventive, tireless, curious, focused",
+  "expression": "a keen, absorbed look with a quick half-smile",
+  "face": "a lean, handsome adult orc face with khaki-green skin, faint amber stains on one cheek, slim uneven tusks, high cheekbones, a straight nose, thick brows and intense yellow eyes; wild grey-brown hair pinned up with two thin wooden sticks, loose strands round the pointed ears",
+  "body": "hunk",
+  "bodyText": "a fit, well-cut build with firm shoulders, defined arms and a narrow waist, khaki-green skin with amber varnish stains on the hands and forearms",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "back-laced apron-tunic",
+  "clothes": "a sleeveless varnish-amber sackcloth apron-tunic, stained and patched, laced snug down the back so it follows the chest and waist, bare arms with tight pale-resin cloth bands wound round the forearms, narrow dark-umber trousers frayed at the ankles",
+  "palette": [
+   [
+    "varnish amber",
+    "#a8743a"
+   ],
+   [
+    "dark umber",
+    "#453629"
+   ],
+   [
+    "pale resin",
+    "#d0b985"
+   ]
+  ],
+  "kit": "a round glass flask of glossy amber varnish",
+  "variant": "varnish flask",
+  "work": "Alchemy: boils glue and mixes varnish in the alchemy workshop",
+  "disposition": "Earnest worker",
+  "before": "A glue and varnish maker for instrument builders",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A thin hinged iron collar, rough and dark, sits close round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a round glass flask of varnish",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-2",
+  "name": "Orc tallow-renderer thrall",
+  "archetypeFamily": "craftsman",
+  "twist": "A steady orc tallow renderer who stirs the great vats daily and respects honest work.",
+  "personality": "steady, patient, hard-working, honest",
+  "expression": "a calm, level gaze with a firm, closed mouth",
+  "face": "a broad, rugged, handsome adult orc face with gleaming dark fern-green skin, thick square tusks, a wide strong nose, a heavy brow and patient brown eyes; grey-flecked black hair tied in a stubby tail, a full black beard along the square jaw",
+  "body": "bara",
+  "bodyText": "a massive, powerful build with a huge chest, sculpted abs, thick arms and heavy thighs, dark fern-green skin gleaming with tallow and sweat",
+  "mark": "",
+  "heightCm": 196,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "hide loincloth",
+  "clothes": "a fitted tallow-brown hide loincloth, stained and frayed at the edges, a plain tan rope belt with nothing hanging from it, soot-grey cloth wraps round both wrists, bare chest, bare legs and bare feet",
+  "lowerGarment": "a fitted tallow-brown hide loincloth",
+  "palette": [
+   [
+    "tallow brown",
+    "#755a42"
+   ],
+   [
+    "rope tan",
+    "#b79d74"
+   ],
+   [
+    "soot grey",
+    "#57534f"
+   ]
+  ],
+  "kit": "a long wooden stirring paddle, its blade coated with pale tallow",
+  "variant": "stirring paddle",
+  "work": "Alchemy: renders tallow into oils and salve base in the alchemy workshop",
+  "disposition": "Enduring",
+  "before": "A tallow renderer who supplied a whole harbour town",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "middle",
+  "restraint": "A dark iron manacle is locked over the cloth wrap on each wrist, the two joined by a short iron chain, and a wide rough-hide collar tied with cord sits round his thick neck.",
+  "jobPiece": "a long wooden stirring paddle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-3",
+  "name": "Orc ship's caulker thrall",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A weary orc ship's caulker who boils pine tar and pitch now and expects no better days.",
+  "personality": "weary, resigned, dry, hardworking",
+  "expression": "a flat, tired half-lidded look, mouth set in a weary line",
+  "face": "a round, broad, handsome adult orc face with moss-green skin, full heavy cheeks, a thick neck, a low brow and a broad flat-bridged nose; small blunt tusks; shaggy dark brown hair pulled back in a short low tail with loose strands at the temples, thick dark stubble over the jaw and upper lip; tired amber eyes under drooping lids",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, a heavy chest and thick arms and thighs, moss-green skin with smudges of black tar on the forearms",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug tar-stained faded-linen loincloth on a knotted pitch-black cord belt with nothing hanging from it, a tar-brown rag tied round his brow as a sweatband; chest, belly, arms, legs and feet bare",
+  "palette": [
+   [
+    "pitch black",
+    "#2c2826"
+   ],
+   [
+    "tar brown",
+    "#5e4330"
+   ],
+   [
+    "faded linen",
+    "#c8bca3"
+   ]
+  ],
+  "kit": "a long iron tar ladle with a deep round bowl",
+  "variant": "tar ladle",
+  "work": "Alchemy: boils pine tar and pitch for sealing barrels and waterproofing",
+  "disposition": "Resigned",
+  "before": "A ship's caulker who sealed hulls with hot pitch",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "very light",
+  "restraint": "A small blank iron tag hangs from a rough hide thong tied round his left upper arm, the thong biting into the thick muscle.",
+  "jobPiece": "a long iron tar ladle",
+  "keepsake": "",
+  "lowerGarment": "a snug tar-stained faded-linen loincloth"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-4",
+  "name": "Orc incense-blender thrall",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A pleasant orc incense blender who soothes his guards kindly and remembers all their weaknesses.",
+  "personality": "pleasant, patient, observant, cunning",
+  "expression": "a soft, knowing smile under half-closed eyes",
+  "face": "a smooth, striking adult orc face with dusky jade skin, clean well-kept tusks, a long straight nose, full lips, fine arched brows and gentle half-closed crimson eyes; long black-brown hair in one thick side braid falling over the collarbone",
+  "body": "bara",
+  "bodyText": "a tall, very broad build with a deep chest, sculpted abs, wide shoulders and thick forearms, smooth dusky jade skin",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long draped robe",
+  "clothes": "a long faded-terracotta incense maker's robe draped in deep loose folds to the ankles, its hem frayed and scorched, long wide sleeves with threadbare edges, a charcoal inner robe closed high at the chest, a narrow smoke-white cloth belt, worn straw sandals",
+  "palette": [
+   [
+    "faded terracotta",
+    "#b06e50"
+   ],
+   [
+    "charcoal",
+    "#403e40"
+   ],
+   [
+    "smoke white",
+    "#cfcac0"
+   ]
+  ],
+  "kit": "a small round bronze incense burner with a pierced lid, giving off a thin ribbon of pale smoke",
+  "variant": "incense burner",
+  "work": "Alchemy: blends incense and scented oils in the alchemy workshop",
+  "disposition": "Schemer",
+  "before": "An incense blender who supplied rival noble courts",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A straight dark iron bar holds his wrists apart with a thick cuff at each end, a broad iron collar sits round his neck, its front smooth and plain all the way round, and a separate iron cuff is locked on each ankle.",
+  "jobPiece": "a small smoking incense burner",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-5",
+  "name": "Orc soap-maker thrall",
+  "archetypeFamily": "brainwashed",
+  "twist": "A placid orc palace soap maker, trained long ago to obey, who smiles at every order.",
+  "personality": "placid, obedient, polite, tidy",
+  "expression": "a mild, empty smile with a faraway gaze",
+  "face": "a smooth, clean-shaven, handsome adult orc face with even pale-green skin, perfectly matched short tusks, a strong jaw, a neat straight nose, relaxed brows and vacant pale-turquoise eyes; light-grey hair cut straight at the brow and at the ears",
+  "body": "hunk",
+  "bodyText": "a trim, muscular build with a firm chest, square shoulders and a flat stomach, clean, even pale-green skin",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "palace servant's uniform",
+  "clothes": "a faded sky-blue palace servant's tunic, hip-length and close over the chest and arms, buttoned to the neck with one button missing, worn-white turned-back cuffs and collar edge, darned elbows, slim cool-grey trousers, scuffed plain grey shoes",
+  "palette": [
+   [
+    "faded sky",
+    "#93acbd"
+   ],
+   [
+    "worn white",
+    "#dcd8cd"
+   ],
+   [
+    "cool grey",
+    "#85898d"
+   ]
+  ],
+  "kit": "a neat stack of plain, unstamped cream soap bars",
+  "variant": "soap bars",
+  "work": "Alchemy: boils, cuts and stacks soap in the alchemy workshop",
+  "disposition": "Brainwashed",
+  "before": "A soap maker raised to service in a palace",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a stack of plain soap bars",
+  "keepsake": ""
+ }
+]

@@ -1,0 +1,152 @@
+[
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-1",
+  "name": "Dragonkin twin-axe charger",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A fiery, loud dragonkin who charges in with twin hand axes and always shouts for his friends.",
+  "personality": "loud, brave, loyal, impatient, warm-hearted",
+  "expression": "a wide, fang-baring grin with blazing eyes",
+  "face": "a handsome adult dragon face with glossy bright copper-red scales and a gold lower jaw and throat, a short, square snout, a strong jaw, short thick horns curving forward over the brow, a row of small gold spines down each cheek, bright golden eyes; a spiked deep crimson head tuft of hair growing out of his crown fur-line between the horns, swept up and back",
+  "body": "hunk",
+  "bodyText": "tall hunk build, broad shoulders, strong arms, defined pecs and abs, glossy copper-red scales all over, a gold-scaled chest and belly, a long muscular tail",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with crossed sashes and short breeches",
+  "clothes": "two blaze-red cloth sashes crossed over his bare scaled chest and knotted behind his back, hot-amber leather bracers on both forearms, short fitted matt charcoal-brown leather breeches to mid-thigh on a plain hot-amber belt with nothing hanging from it, charcoal-brown leather wraps round his shins and clawed feet",
+  "palette": [
+   [
+    "blaze red",
+    "#d8261f"
+   ],
+   [
+    "hot amber",
+    "#f5a623"
+   ],
+   [
+    "charcoal brown",
+    "#3a2a22"
+   ]
+  ],
+  "kit": "a pair of bearded hand axes with broad hooked steel blades and short ash hafts wrapped in amber leather",
+  "variant": "twin bearded hand axes",
+  "work": "Athletics: splits logs and stacks firewood in the Work Yard",
+  "lowerGarment": "short fitted matt charcoal-brown leather breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-2",
+  "name": "Dragonkin twin-club guardian",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, patient dragonkin who blocks with two great clubs and waits for tempers to cool.",
+  "personality": "patient, gentle, steady, protective",
+  "expression": "soft, closed-mouth smile, relaxed brow",
+  "face": "adult dragon face with matt bright green scales and a yellow lower jaw and throat, a broad, rounded snout, a heavy square jaw, wide gentle-curved ivory horns, no head hair: smooth scales over his crown between the horns, soft brown eyes under thick, calm brow ridges",
+  "body": "bara",
+  "bodyText": "towering bara build with massive round shoulders, a huge scaled chest, thick arms and sculpted abs, matt bright green scales, a yellow chest and belly, a heavy, thick tail",
+  "mark": "",
+  "heightCm": 199,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder tunic",
+  "clothes": "a wide-necked leaf-green linen tunic worn off both shoulders, baring his shoulders, collar and upper chest, its short hem tucked in at the waist, a plain bark-red leather belt with nothing hanging from it, fitted straw-coloured wool trousers, bark-red wrist wraps and sturdy bark-red ankle boots",
+  "palette": [
+   [
+    "leaf",
+    "#6ea64f"
+   ],
+   [
+    "straw",
+    "#e7cd7c"
+   ],
+   [
+    "bark red",
+    "#7c3b2d"
+   ]
+  ],
+  "kit": "a pair of great knobbed oak clubs, thick as fence posts, with bark-red leather grips",
+  "variant": "paired oak clubs",
+  "work": "nature: ploughs the farm's fields and brings in the grain harvest",
+  "lowerGarment": "fitted straw-coloured wool trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-3",
+  "name": "Dragonkin twin-sickle sellsword",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold dragonkin for hire who fights with twin sickles and asks only about the fee.",
+  "personality": "cold, professional, unsentimental, precise",
+  "expression": "blank, cool stare, faintly bored",
+  "face": "adult dragon face with glossy dark purple scales and a grey lower jaw, a lean, angular snout, sharp cheek ridges, knife-thin dark horns rising through slits in his hood, no head hair: smooth scales over his crown, a long pale diagonal slash scar from brow to jaw, empty pale yellow eyes with slit pupils",
+  "body": "hunk",
+  "bodyText": "sleek, hard hunk build with square shoulders, a tight waist and sharply cut abs, glossy dark purple scales, a grey chest and belly, a long whip-like tail",
+  "mark": "face scar: long diagonal slash from brow to jaw",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "brigandine",
+  "clothes": "a close-fitted, sleeveless dark violet brigandine with rows of small coin-yellow rivets, a high collar and a short split skirt of plates to mid-thigh, polished steel plates over both forearms, bare purple-scaled upper arms, a slim black cloth hood, narrow black trousers and steel-capped black boots",
+  "palette": [
+   [
+    "brigandine violet",
+    "#3b2a55"
+   ],
+   [
+    "forearm steel",
+    "#9ba4ab"
+   ],
+   [
+    "coin yellow",
+    "#c9b037"
+   ]
+  ],
+  "kit": "a pair of war sickles with long, deeply curved steel blades and short black-wrapped handles, a small coin-yellow leather fee purse at the belt",
+  "variant": "twin war sickles",
+  "work": "roguery: keeps wealthy guests company at the Salon as a cool, attentive courtier"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-4",
+  "name": "Dragonkin twin-hammer toolmaker",
+  "archetypeFamily": "craftsman",
+  "twist": "A proud dragonkin toolmaker who fights with the two hammers he forged for his trade.",
+  "personality": "proud, hard-working, honest, stubborn",
+  "expression": "confident half-smile, chin up",
+  "face": "adult dragon face with matt iron-brown scales and an ochre lower jaw, a short, wide, blunt snout, thick horns with flat, anvil-like ends, a row of stubby spines along the jaw, no head hair: smooth scales over his crown between the horns, steady copper eyes",
+  "body": "musclegut",
+  "bodyText": "compact musclegut build with big muscles and a big round belly, heavy forearms and a thick neck, matt iron-brown scales, an ochre chest and belly, a short, stout tail",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "moulded hide tunic",
+  "clothes": "a thick red-ochre hide smith's tunic moulded closely over his chest and round belly, fastened down one side with iron-grey buckles, with snug elbow-length sleeves and a hem at the hips, a broad iron-grey belt, fitted birch-coloured quilted breeches and heavy iron-grey boots; his scaled forearms are bare",
+  "palette": [
+   [
+    "red ochre",
+    "#b2502f"
+   ],
+   [
+    "rivet iron",
+    "#55595c"
+   ],
+   [
+    "birch",
+    "#ead9b5"
+   ]
+  ],
+  "kit": "a pair of heavy forging hammers, one square-faced and one wedge-faced, with dark iron heads and pale birch handles",
+  "variant": "paired forging hammers",
+  "work": "smithing: forges hammers, tongs and chisels for the company's workshops at the forge"
+ }
+]

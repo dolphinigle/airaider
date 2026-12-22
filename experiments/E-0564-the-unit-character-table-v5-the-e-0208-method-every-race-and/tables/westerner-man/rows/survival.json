@@ -15,17 +15,17 @@
   "mark": "",
   "heightCm": 183,
   "bulge": "none",
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "bare-chested with a short hide wrap",
-  "clothes": "a sand-coloured fur stole edged with lagoon-green feathers around the shoulders, bare chest and abs, a short dusk-violet hide wrap belted low on the hips and ending at mid-thigh, bare thighs, soft sand-brown hide boots laced to the knee with green cord",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "hooded ranger leathers, short-sleeved with a slanting front, wolfkin dress",
+  "clothes": "a sand-tan leather ranger's jerkin with short cap sleeves, its thick front panel folded slantwise across his chest and abs and buckled shut at the hip with three straps, a lagoon-green hood lying loose on the shoulders with a thin sand-fur edge, bare arms with laced leather bracers, a short dusk-violet hide wrap belted low on the hips and ending at mid-thigh, bare thighs, soft sand-brown hide boots laced to the knee with green cord",
   "palette": [
+   [
+    "sand leather",
+    "#dcb98a"
+   ],
    [
     "dusk violet",
     "#8a5fa8"
-   ],
-   [
-    "sand fur",
-    "#dcb98a"
    ],
    [
     "lagoon green",
@@ -95,7 +95,7 @@
   "mark": "",
   "heightCm": 188,
   "bulge": "none",
-  "clothingFamily": "armored",
+  "clothingFamily": "armored, heavy",
   "clothingSubtype": "sleeveless mail with fur shoulders",
   "clothes": "a scuffed sleeveless steel mail vest to the hip over a pine-black padded tunic, thick pale snow-grey wolf-fur shoulders, bare upper arms, pine-black leather bracers, thick red-brown leather leggings laced up the sides, fur-topped boots",
   "palette": [

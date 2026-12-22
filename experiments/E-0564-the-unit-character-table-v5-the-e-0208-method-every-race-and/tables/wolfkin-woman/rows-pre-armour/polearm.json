@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-1",
+  "name": "Wolfkin palace halberdier",
+  "archetypeFamily": "brainwashed",
+  "twist": "A calm, blank-faced wolfkin palace halberdier who keeps her post exactly as trained and smiles at orders.",
+  "personality": "calm, obedient, precise, gentle, distant",
+  "expression": "a soft, fixed smile with still, unfocused eyes",
+  "face": "a delicate oval adult face with fair porcelain skin, a smooth high forehead, a small straight nose, a softly pointed chin and pale even brows; pale blonde hair braided into a neat crown around the head, not a strand loose; upright cream wolf ears; still light-blue eyes with long pale lashes",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist, straight shoulders and light muscle; fair porcelain skin; a smooth, carefully brushed cream wolf tail",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted palace guard tunic",
+  "clothes": "a close-fitted pale-gold palace guard tunic with a tall stiff collar, burgundy piping and a row of small silver buttons to the waist, a broad burgundy silk sash knotted at the hip, slim ivory-white breeches, polished burgundy knee boots, white gloves and a small pale-gold cap with a short white plume",
+  "palette": [
+   [
+    "pale gold",
+    "#e8d49a"
+   ],
+   [
+    "ivory white",
+    "#f6f4ee"
+   ],
+   [
+    "burgundy",
+    "#6e1e34"
+   ]
+  ],
+  "kit": "a polished ceremonial halberd on a shoulder-high haft, its bright steel axe blade etched with plain scrollwork and hung with a burgundy tassel",
+  "variant": "ceremonial halberd",
+  "work": "Tailoring: presses, mends and keeps the company's uniforms in perfect order"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-2",
+  "name": "Wolfkin gatekeeper spearwoman",
+  "archetypeFamily": "dandere",
+  "twist": "A shy wolfkin gatekeeper who hides behind her tall spear and never lets a friend be hurt.",
+  "personality": "shy, gentle, loyal, quietly brave",
+  "expression": "a small shy smile, a faint blush",
+  "face": "fair skin with a faint blush; straight dark-blonde hair to the shoulder blades, a long fringe falling over her eyes with one eye showing clearly; soft dark-blonde wolf ears tilted slightly back; timid blue-green eyes with long lashes, a slim oval adult face, a straight narrow nose and soft lips",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, fair skin, a smooth dark-blonde wolf tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "gatekeeper's coat-dress",
+  "clothes": "long grey-green wool coat-dress buttoned from collar to waist, its straight skirt falling to the ankle, maroon piping and a maroon belt with a plain iron gate key, a wide wheat-coloured knitted scarf wrapped high around the neck, soft maroon gloves, flat brown ankle boots",
+  "palette": [
+   [
+    "grey-green",
+    "#7f9484"
+   ],
+   [
+    "wheat",
+    "#e3cf9e"
+   ],
+   [
+    "maroon",
+    "#6b2a33"
+   ]
+  ],
+  "kit": "a tall ash spear with a long, plain leaf-shaped steel blade and a maroon cloth grip",
+  "variant": "leaf-bladed spear",
+  "work": "tailoring: weaves blankets and scarves at the camp loom"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-3",
+  "name": "Wolfkin boar hunter",
+  "archetypeFamily": "free spirit",
+  "twist": "A carefree wolfkin boar hunter who roams the deep forests with a winged spear and loves open sky.",
+  "personality": "carefree, bold, easy-going, restless",
+  "expression": "a wide, easy grin with bright, steady eyes",
+  "face": "a broad, open adult face with medium tan skin, rounded cheekbones, a short straight nose, a generous mouth and thick dark brows; dark brown hair in one long low braid down her back, a few loose strands at the temples; grey-brown agouti wolf ears; steady brown eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and strong legs; medium tan skin; a thick grey-brown agouti wolf tail",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide hunting suit",
+  "clothes": "a one-piece boar-umber hide hunting suit fitted close from high neck to ankle, laced with rowan-red cord down the front and the outer legs, a short birch-white fur shoulder mantle, a rowan-red leather belt with a skinning knife, and soft umber boots to the knee",
+  "palette": [
+   [
+    "boar umber",
+    "#5b3f2c"
+   ],
+   [
+    "rowan red",
+    "#b33a2e"
+   ],
+   [
+    "birch white",
+    "#e6e2d6"
+   ]
+  ],
+  "kit": "a winged boar spear on a shoulder-high ash haft, its broad leaf blade backed by two short steel lugs and bound in rowan-red cord",
+  "variant": "winged boar spear",
+  "work": "Survival: hunts boar and deer, and dresses the hides for the camp"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-4",
+  "name": "Wolfkin pike mercenary",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A cold wolfkin mercenary whose plain steel pike reaches first and whose fee is paid in advance.",
+  "personality": "cold, practical, disciplined, blunt",
+  "expression": "a flat, measuring stare, closed lips",
+  "face": "dark brown skin; black hair braided in tight rows back from the forehead into a short tail at the nape; straight black wolf ears; flat amber eyes, low straight brows, a broad nose, a square jaw and strong cheekbones on a handsome adult face",
+  "body": "athletic",
+  "bodyText": "toned, hard muscle, firm shoulders, defined bare arms and strong thighs, dark brown skin, a short-furred black wolf tail",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "armored",
+  "clothingSubtype": "breastplate and tassets over a sleeveless jerkin",
+  "clothes": "plain dull-steel breastplate with steel tassets over the upper thighs, buckled with buff-orange leather straps over a sleeveless dark petrol jerkin, arms bare from shoulder to wrist, buff-orange leather wrist guards, close dark petrol wool breeches, steel knee guards, worn dark leather boots",
+  "palette": [
+   [
+    "dull steel",
+    "#878f96"
+   ],
+   [
+    "dark petrol",
+    "#194146"
+   ],
+   [
+    "buff orange",
+    "#e6a56e"
+   ]
+  ],
+  "kit": "a plain ahlspiess, a long pike with a slim four-sided steel spike and a small round steel hand guard at its base",
+  "variant": "long ahlspiess",
+  "work": "intimidation: drills new fighters in the Training Pit as its trainer"
+ }
+]

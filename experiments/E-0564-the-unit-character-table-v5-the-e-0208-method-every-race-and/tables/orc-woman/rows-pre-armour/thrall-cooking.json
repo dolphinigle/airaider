@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-1",
+  "name": "Orc fritter-seller thrall",
+  "archetypeFamily": "genki",
+  "twist": "A lively orc fritter seller who fries all morning and greets every hungry face warmly.",
+  "personality": "lively, warm, talkative, hard-working",
+  "expression": "a wide, bright grin with lifted brows",
+  "face": "an adult orc face with fresh green skin, full round cheekbones, a short broad nose, a wide mouth with two small neat tusks, large warm brown eyes, long pointed ears; strawberry-pink curly hair tied in two high puffs with short curls loose at the forehead",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm forearms, fresh green skin",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "crop top with a short skirt",
+  "clothes": "a faded tomato-red and cream checked-cloth top knotted at the front, a short gathered cream wrap skirt with a frayed hem, a tiny mustard bib apron spotted with old oil; midriff, shoulders and legs bare, bare feet",
+  "palette": [
+   [
+    "faded tomato",
+    "#b8573f"
+   ],
+   [
+    "cream",
+    "#e0d3b3"
+   ],
+   [
+    "mustard",
+    "#bd9440"
+   ]
+  ],
+  "kit": "a long-handled iron skimmer",
+  "variant": "long-handled skimmer",
+  "work": "Cooking: fries fritters and flatcakes for the mess hall's breakfast",
+  "disposition": "Cheerful survivor",
+  "before": "A fritter seller at a busy market",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "very light",
+  "restraint": "A braided cord is tied round her left wrist.",
+  "jobPiece": "a long-handled skimmer",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-2",
+  "name": "Orc chieftain's-daughter thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A proud orc chieftain's daughter who cooks her clan's feast dishes with unbroken dignity.",
+  "personality": "proud, composed, exacting, dignified",
+  "expression": "a cool, level look with a raised chin and closed lips",
+  "face": "a refined adult orc face with cool jade skin, high sharp cheekbones, a long straight nose, slim arched silver brows, two slender polished tusks, narrow pale gold eyes, long pointed ears; silver-white hair in a thick coiled crown braid",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist, a long neck and light muscle, cool jade skin",
+  "mark": "",
+  "heightCm": 184,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted velvet sheath gown",
+  "clothes": "a faded teal velvet feast gown cut close from its high throat to its narrow ankle-length skirt, long fitted sleeves, tarnished gold embroidery at the collar and hem, an ivory lining showing where the seams have split; velvet scuffed bald at the elbows, worn ivory slippers",
+  "palette": [
+   [
+    "faded teal",
+    "#3f6f70"
+   ],
+   [
+    "tarnished gold",
+    "#a58a4e"
+   ],
+   [
+    "ivory",
+    "#ded3bb"
+   ]
+  ],
+  "kit": "a covered white porcelain serving dish",
+  "variant": "porcelain serving dish",
+  "work": "Cooking: prepares and plates the feast dishes for the high table in the mess hall",
+  "disposition": "Captured noble",
+  "before": "A chieftain's daughter who hosted her clan's feasts",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "She wears a slim hammered iron cuff on each wrist over the sleeve, the two cuffs separate with no chain between them.",
+  "jobPiece": "a porcelain serving dish",
+  "keepsake": "a carved ivory clan ring"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-3",
+  "name": "Orc inn-cook thrall",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A nervous orc inn scullery cook who startles easily and makes wonderful porridge every morning.",
+  "personality": "nervous, kind, clumsy, conscientious",
+  "expression": "wide, worried eyes and a small unsure smile",
+  "face": "a soft adult orc face with grey-green skin, a gentle heart-shaped outline, a small rounded nose with a faint flush across it, full lips with two tiny blunt tusks, thick worried brows, round grey eyes, long pointed ears that droop a little; mouse-brown hair in messy low pigtails with strands escaping over her cheeks",
+  "body": "curvy",
+  "bodyText": "a soft hourglass figure with a full bust, a clear waist and wide round hips, soft grey-green skin",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "cook's tunic and checked trousers",
+  "clothes": "a loose hip-length kitchen tunic in faded peach cotton with two rows of cloth buttons, one fastened in the wrong hole, wide sleeves turned back at the elbow and porridge stains down the front, over baggy off-white and cocoa checked trousers bunched at the ankle, a darned off-white neckcloth knotted at the collar and scuffed cocoa shoes",
+  "palette": [
+   [
+    "faded peach",
+    "#d3a283"
+   ],
+   [
+    "off-white",
+    "#ddd5c5"
+   ],
+   [
+    "cocoa",
+    "#735243"
+   ]
+  ],
+  "kit": "a small round iron porridge pot with a lid",
+  "variant": "lidded porridge pot",
+  "work": "Cooking: cooks the morning porridge in the kitchen and serves it in the mess hall",
+  "disposition": "Fearful",
+  "before": "A scullery cook at a crowded roadside inn",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rope is tied round each bare wrist with a long slack length between them, and a plain rope collar sits round her neck just above the knotted neckcloth.",
+  "jobPiece": "a porridge pot",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-4",
+  "name": "Orc smokehouse-keeper thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A motherly orc smokehouse keeper who feeds everyone calmly and teases whoever skips a meal.",
+  "personality": "motherly, calm, teasing, generous",
+  "expression": "a slow, knowing smile with relaxed eyes",
+  "face": "a handsome mature orc face with olive-brown skin, a strong rounded jaw, a broad straight nose, full lips between two medium ivory tusks, heavy-lidded warm copper eyes with fine laugh lines, long pointed ears; dark auburn hair in a heavy low roll at the nape, one loose wave beside her face",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs and sturdy arms, warm olive-brown skin",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "",
+  "clothingSubtype": "open-front wrap shirt",
+  "clothes": "a smoke-brown wrap shirt crossed low in front with a deep neckline, sleeves pushed above the elbows, an ember-orange cloth sash, a scarred brown hide half-apron over a long patched charcoal skirt; collarbones, cleavage and forearms bare, plain charcoal foot wraps",
+  "palette": [
+   [
+    "smoke brown",
+    "#78604c"
+   ],
+   [
+    "ember orange",
+    "#b06a3e"
+   ],
+   [
+    "charcoal",
+    "#403a37"
+   ]
+  ],
+  "kit": "a string of plump smoked sausages",
+  "variant": "smoked sausage string",
+  "work": "Cooking: smokes sausages, hams and fish for the kitchen and dishes out supper in the mess hall",
+  "disposition": "Unruffled",
+  "before": "A smokehouse keeper who fed a whole village",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a string of smoked sausages",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-5",
+  "name": "Orc army-cook thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A hollow-eyed orc army cook who lost her regiment and stirs the soup without speaking.",
+  "personality": "silent, weary, obedient, gentle",
+  "expression": "an empty, faraway stare with a slack, closed mouth",
+  "face": "a strong adult orc face with slate-green skin, a wide square jaw, a blunt flat-bridged nose, deep shadows under dull blue eyes, straight heavy brows, two thick short tusks, long pointed ears; iron-grey hair hanging limp and loose to the shoulders, parted unevenly",
+  "body": "thick",
+  "bodyText": "heavy-set and soft with a round belly, broad hips and thighs, wide shoulders and powerful upper arms, slate-green skin",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "",
+  "clothingSubtype": "belted blanket jerkin",
+  "clothes": "a sleeveless jerkin cut from an army-drab blanket with one faded rust stripe, belted snug with a wide rust cloth band, over a close knee-length linen shift with sleeves cut short and frayed; bare upper arms and calves, old drab foot wraps",
+  "palette": [
+   [
+    "army drab",
+    "#6c6a52"
+   ],
+   [
+    "rust",
+    "#8a5238"
+   ],
+   [
+    "linen",
+    "#c3b79c"
+   ]
+  ],
+  "kit": "a large iron soup ladle",
+  "variant": "large soup ladle",
+  "work": "Cooking: tends the big soup cauldron in the kitchen and fills the bowls in the mess hall",
+  "disposition": "Broken will",
+  "before": "An army cook whose regiment never came back",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A hinged iron collar of rough dark metal closes round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a large soup ladle",
+  "keepsake": ""
+ }
+]

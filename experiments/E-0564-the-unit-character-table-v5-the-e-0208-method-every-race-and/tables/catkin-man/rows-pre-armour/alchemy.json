@@ -1,0 +1,187 @@
+[
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-1",
+  "name": "Catkin syrup brewer",
+  "archetypeFamily": "foodie",
+  "twist": "A jolly catkin syrup brewer who tastes everything twice and gives out sweet cough drops.",
+  "personality": "jolly, generous, hearty, easily delighted",
+  "expression": "a wide, delighted grin with bright eyes",
+  "face": "a broad, round-cheeked adult calico cat face, orange and cream patches with a deep orange patch over one eye, a cream muzzle, a pink nose, short rounded ears, thick whiskers, delighted hazel eyes, a short ginger crop of head hair brushed forward between the ears",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, big muscles with a big round belly, thick arms and heavy shoulders, orange and cream patched fur, cream chest and belly, a thick patched tail",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the belly",
+  "clothes": "a tight blueberry-blue and cream striped shirt straining over his chest and round belly, sleeves rolled above thick forearms, a waxed pale-mint bib apron tied snugly at the back, fitted syrup-amber trousers, sturdy brown leather shoes",
+  "palette": [
+   [
+    "blueberry",
+    "#4b4fa8"
+   ],
+   [
+    "syrup amber",
+    "#e39a1f"
+   ],
+   [
+    "pale mint",
+    "#cdeccb"
+   ]
+  ],
+  "kit": "a round copper syrup kettle with a long wooden tasting spoon and a small tin of amber cough drops",
+  "variant": "copper syrup kettle",
+  "work": "alchemy: boils herb syrups and cough drops"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-2",
+  "name": "Catkin apprentice potion brewer",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A diligent young adult catkin who labels every bottle carefully and studies brewing until dawn.",
+  "personality": "diligent, earnest, careful, hopeful",
+  "expression": "an eager, attentive look with a small determined smile",
+  "face": "a handsome young adult tabby cat face with a firm jaw, silver-grey fur with crisp charcoal bars on the brow and cheeks, a white muzzle, a brick-pink nose, upright ears, earnest yellow eyes, tousled light brown head hair falling between the ears and over the brow",
+  "body": "hunk",
+  "bodyText": "hunk furry build, broad shoulders, firm chest and defined abs, silver-grey fur with charcoal bars on the arms and flanks, white chest, a long ringed tail",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "apprentice brewer's coat",
+  "clothes": "a loose knee-length lemon-yellow apprentice brewer's coat with wooden buttons and big patch pockets, a fern-green neckcloth over a plain linen shirt, straight graphite wool trousers, dark graphite leather gloves, laced ankle boots",
+  "palette": [
+   [
+    "lemon",
+    "#f4e06d"
+   ],
+   [
+    "graphite",
+    "#45464c"
+   ],
+   [
+    "fern",
+    "#5c9256"
+   ]
+  ],
+  "kit": "a stone mortar and pestle and a set of round glass flasks with blank paper labels",
+  "variant": "mortar and flasks",
+  "work": "alchemy: grinds ingredients and brews healing potions"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-3",
+  "name": "Catkin soap boiler",
+  "archetypeFamily": "scary softie",
+  "twist": "A frightening, growling catkin soap boiler who gives clean soap freely to the poor.",
+  "personality": "gruff, intimidating, generous, soft-hearted",
+  "expression": "a fierce glare with bared fangs",
+  "face": "a heavy-jawed adult lynx face, dark smoke-brown fur with a paler grey-brown muzzle and a thick pale cheek ruff, long black ear tufts, a broad dark nose, strong fangs, heavy brows over glaring red eyes, short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "bara furry build, massive chest and shoulders, sculpted abs, huge arms and powerful thighs, dark smoke-brown fur, paler grey-brown furry chest, a short black-tipped lynx tail",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "wrap kilt with crossed straps",
+  "clothes": "a short dark purple wrap kilt of heavy waxed cloth with a wide buckled belt, two violet-pink leather straps crossing from the neck over his bare chest to the belt, bare abs and thighs, long lye-white hide gloves to the upper arm, heavy dark purple boots",
+  "palette": [
+   [
+    "dark purple",
+    "#402456"
+   ],
+   [
+    "violet pink",
+    "#d58fd0"
+   ],
+   [
+    "lye white",
+    "#eef2ee"
+   ]
+  ],
+  "kit": "a stout iron-hooped soap vat and a thick wooden stirring pole, with a stack of plain white soap bars",
+  "variant": "soap vat and pole",
+  "work": "alchemy: boils lye and fat into soap"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-4",
+  "name": "Catkin poisoner",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold catkin poisoner who sells acids and venoms to any side that pays.",
+  "personality": "cold, precise, detached, mercenary",
+  "expression": "a flat, icy stare with no smile",
+  "face": "a narrow, sharp-cheeked adult snow leopard face, pale grey fur with faint smoky rosettes fading up the brow, a white muzzle, a slim grey nose, small rounded ears, long pale green eyes rimmed in black, short iron-grey head hair combed back from the brow",
+  "body": "lean",
+  "bodyText": "lean furry build, long limbs, narrow waist and tight wiry muscle, pale grey fur with faint rosettes, white chest, a very long thick tail",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "close-buttoned coat",
+  "clothes": "a narrow venom-green leather coat buttoned close from the high collar to the thigh, fitted to his chest and waist, with dull-violet cuffs and lining, slim black leather gloves, close black breeches, tall black boots over the knee",
+  "palette": [
+   [
+    "venom green",
+    "#7fb026"
+   ],
+   [
+    "black leather",
+    "#201f20"
+   ],
+   [
+    "dull violet",
+    "#6d5a85"
+   ]
+  ],
+  "kit": "a belt rack of stoppered acid flasks and a long glass dropper",
+  "variant": "acid flasks, dropper",
+  "work": "alchemy: distils acids and venoms"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-5",
+  "name": "Catkin penitent salve maker",
+  "archetypeFamily": "penitent",
+  "twist": "A remorseful catkin who once sold false cures and now gives true medicine away.",
+  "personality": "remorseful, humble, honest, gentle",
+  "expression": "a sorrowful, gentle gaze with a faint smile",
+  "face": "a handsome, strong-boned adult puma face, pale fawn fur with a white muzzle edged in dark brown, a long straight nose, rounded dark-backed ears, sorrowful grey eyes under low brows, shaggy dark brown head hair hanging past the cheeks and behind the ears",
+  "body": "hunk",
+  "bodyText": "hunk furry build, broad chest, defined abs and strong arms, pale fawn fur, creamy white furry chest, a long dark-tipped tail",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "robe off one shoulder",
+  "clothes": "a plain coarse sackcloth-brown robe fallen from one shoulder, baring that arm and most of his chest, belted with a thick bright healing-green rope, its hem at mid-calf over loose dusty-indigo trousers, simple leather sandals",
+  "palette": [
+   [
+    "sackcloth",
+    "#b08a6a"
+   ],
+   [
+    "bright healing green",
+    "#7ee07a"
+   ],
+   [
+    "dusty indigo",
+    "#3d3a78"
+   ]
+  ],
+  "kit": "a wooden carrying tray of small clay salve jars sealed with green wax, and a flat wooden salve spreader",
+  "variant": "healing salve jars",
+  "work": "alchemy: mixes healing salves and ointments"
+ }
+]

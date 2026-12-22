@@ -1,0 +1,2060 @@
+[
+ {
+  "id": "artistry-3",
+  "name": "Orc clan sword dancer",
+  "twist": "A silent orc who performs the slow clan sword dance and never once smiles at the applause.",
+  "job": "Artistry (work skill)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "sleeveless lamellar over a pleated kilt",
+   "clothes": "a sleeveless deep-jade lamellar vest of small lacquered plates laced with dawn-coral cord, cut short at the ribs, with a stiff high jade collar, bare shoulders and arms, a wide dawn-coral sash at the waist, a knee-length pleated ink-indigo kilt, ink-indigo cloth shin wraps, bare feet",
+   "palette": [
+    [
+     "deep jade",
+     "#1f7a5a"
+    ],
+    [
+     "dawn coral",
+     "#f08c7a"
+    ],
+    [
+     "ink indigo",
+     "#262a5c"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "sleeveless lamellar over a pleated kilt",
+   "clothes": "a sleeveless deep-jade lamellar vest of small lacquered plates laced with dawn-coral cord, cut short at the ribs, with a stiff high jade collar, bare shoulders and arms, a wide dawn-coral sash at the waist, a knee-length pleated ink-indigo kilt, ink-indigo cloth shin wraps, bare feet",
+   "palette": [
+    [
+     "deep jade",
+     "#1f7a5a"
+    ],
+    [
+     "dawn coral",
+     "#f08c7a"
+    ],
+    [
+     "ink indigo",
+     "#262a5c"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "animal-handling-2",
+  "name": "Orc war-rhino keeper",
+  "twist": "A calm, heavy orc who looks after armoured war rhinos and scratches their ears.",
+  "job": "Animal Handling (work skill)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "layered leather armour",
+   "clothes": "thick layered rhino-grey leather plates over the chest and shoulders, a broad curved leather-tan belly guard fastened with wide straps, quilted hay-gold padded sleeves, sturdy dark grey trousers, leather-tan knee guards, heavy round-toed boots",
+   "palette": [
+    [
+     "rhino grey",
+     "#87888a"
+    ],
+    [
+     "leather tan",
+     "#a0703f"
+    ],
+    [
+     "hay gold",
+     "#e7c75c"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "layered leather armour",
+   "clothes": "thick layered rhino-grey leather plates over the chest and shoulders, a broad curved leather-tan belly guard fastened with wide straps, quilted hay-gold padded sleeves, sturdy dark grey trousers, leather-tan knee guards, heavy round-toed boots",
+   "palette": [
+    [
+     "rhino grey",
+     "#87888a"
+    ],
+    [
+     "leather tan",
+     "#a0703f"
+    ],
+    [
+     "hay gold",
+     "#e7c75c"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "intimidation-7",
+  "name": "Orc veteran pit master",
+  "twist": "A grim orc veteran who trains pit fighters hard and hopes none of them ever see real war.",
+  "job": "Intimidation (work skill)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "half-plate over a sleeveless padded jack",
+   "clothes": "a battered, dented iron-grey steel breastplate and a single left pauldron over a sleeveless bruise-violet quilted padded jack, both thick arms bare, lantern-yellow arming cords tied at the shoulder, a wide iron-grey tasset belt, loose grey wool trousers tucked into heavy iron-toed boots, worn steel vambraces",
+   "palette": [
+    [
+     "iron grey",
+     "#5d6168"
+    ],
+    [
+     "bruise violet",
+     "#5e3a6e"
+    ],
+    [
+     "lantern yellow",
+     "#e6c34a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "half-plate over a sleeveless padded jack",
+   "clothes": "a battered, dented iron-grey steel breastplate and a single left pauldron over a sleeveless bruise-violet quilted padded jack, both thick arms bare, lantern-yellow arming cords tied at the shoulder, a wide iron-grey tasset belt, loose grey wool trousers tucked into heavy iron-toed boots, worn steel vambraces",
+   "palette": [
+    [
+     "iron grey",
+     "#5d6168"
+    ],
+    [
+     "bruise violet",
+     "#5e3a6e"
+    ],
+    [
+     "lantern yellow",
+     "#e6c34a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "survival-1",
+  "name": "Orc crocodile hunter",
+  "twist": "A hard, practical orc who hunts crocodiles for hide and meat and wastes neither.",
+  "job": "Survival (work skill)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "leather armour, crocodile hide",
+   "clothes": "fitted croc-green crocodile-hide cuirass with ridged back scales running down the chest, matching ridged shoulder plates edged with tooth-white crocodile teeth, bare muscular upper arms, swamp-brown hide bracers, dark swamp-brown trousers tucked into thigh-high waxed wading boots",
+   "palette": [
+    [
+     "croc green",
+     "#4c5f2a"
+    ],
+    [
+     "swamp brown",
+     "#3f3222"
+    ],
+    [
+     "tooth white",
+     "#ece7d6"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "leather armour, crocodile hide",
+   "clothes": "fitted croc-green crocodile-hide cuirass with ridged back scales running down the chest, matching ridged shoulder plates edged with tooth-white crocodile teeth, bare muscular upper arms, swamp-brown hide bracers, dark swamp-brown trousers tucked into thigh-high waxed wading boots",
+   "palette": [
+    [
+     "croc green",
+     "#4c5f2a"
+    ],
+    [
+     "swamp brown",
+     "#3f3222"
+    ],
+    [
+     "tooth white",
+     "#ece7d6"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "two-handed-heavy-1",
+  "name": "Orc greatsword captain",
+  "twist": "A silent orc captain who lifts his stone-cleaving greatsword only when no other way remains.",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "matte full plate with bare upper arms",
+   "clothes": "matte dark green plate armour with a flat-fronted breastplate and thick squared pauldrons edged in cold steel, bare upper arms between pauldrons and heavy steel-rimmed gauntlets, a muted purple waistcloth under a broad steel-buckled belt, dark green plate greaves over black padded trousers",
+   "palette": [
+    [
+     "matte green",
+     "#2f4a3a"
+    ],
+    [
+     "cold steel",
+     "#9aa5ad"
+    ],
+    [
+     "muted purple",
+     "#7a4f8f"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "matte full plate with bare upper arms",
+   "clothes": "matte dark green plate armour with a flat-fronted breastplate and thick squared pauldrons edged in cold steel, bare upper arms between pauldrons and heavy steel-rimmed gauntlets, a muted purple waistcloth under a broad steel-buckled belt, dark green plate greaves over black padded trousers",
+   "palette": [
+    [
+     "matte green",
+     "#2f4a3a"
+    ],
+    [
+     "cold steel",
+     "#9aa5ad"
+    ],
+    [
+     "muted purple",
+     "#7a4f8f"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "two-handed-graceful-4",
+  "name": "Orc silver sabre master",
+  "twist": "A charming old orc sword master who teaches calmly and catches every falling student.",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "half-sleeve lamellar over a skirted tunic",
+   "clothes": "aged-bronze lamellar cuirass of small laced plates with half sleeves to the elbows, laced with indigo cord, over a long indigo tunic with a full skirt to the shins, a silver-white inner collar open at the throat and upper chest, bare forearms with short bronze wrist guards, dark indigo trousers and tall soft boots",
+   "palette": [
+    [
+     "aged bronze",
+     "#9c7238"
+    ],
+    [
+     "indigo",
+     "#35407a"
+    ],
+    [
+     "silver hair white",
+     "#e8e8ea"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "half-sleeve lamellar over a skirted tunic",
+   "clothes": "aged-bronze lamellar cuirass of small laced plates with half sleeves to the elbows, laced with indigo cord, over a long indigo tunic with a full skirt to the shins, a silver-white inner collar open at the throat and upper chest, bare forearms with short bronze wrist guards, dark indigo trousers and tall soft boots",
+   "palette": [
+    [
+     "aged bronze",
+     "#9c7238"
+    ],
+    [
+     "indigo",
+     "#35407a"
+    ],
+    [
+     "silver hair white",
+     "#e8e8ea"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "polearm-1",
+  "name": "Orc great-halberd commander",
+  "twist": "A commanding orc who raises his great halberd and turns frightened men into a wall.",
+  "job": "Polearm (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "scale armour with a fur cape",
+   "clothes": "a sapphire-blue lacquered scale cuirass shaped to his broad chest, wide round shoulder plates with thick copper rims, bare green upper arms, copper-edged blue bracers, a pale golden fur cape hanging behind from the shoulders, a short sapphire scale skirt over dark blue trousers, copper-capped boots",
+   "palette": [
+    [
+     "sapphire lacquer",
+     "#1f4fb0"
+    ],
+    [
+     "rim copper",
+     "#cf7a3e"
+    ],
+    [
+     "golden fur",
+     "#e8cf92"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "scale armour with a fur cape",
+   "clothes": "a sapphire-blue lacquered scale cuirass shaped to his broad chest, wide round shoulder plates with thick copper rims, bare green upper arms, copper-edged blue bracers, a pale golden fur cape hanging behind from the shoulders, a short sapphire scale skirt over dark blue trousers, copper-capped boots",
+   "palette": [
+    [
+     "sapphire lacquer",
+     "#1f4fb0"
+    ],
+    [
+     "rim copper",
+     "#cf7a3e"
+    ],
+    [
+     "golden fur",
+     "#e8cf92"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "weapon-and-shield-1",
+  "name": "Orc tower-shield guardsman",
+  "twist": "An exacting orc guardsman who holds his tower shield to the inch and expects the same.",
+  "job": "Weapon and shield (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "full plate with surcoat",
+   "clothes": "polished blue-steel full plate fitted close to his broad chest and narrow waist, a closed high steel collar, a spotless straight-cut white surcoat falling to the knee, a plain ink-black sword belt, black leather gloves and blue-steel greaves; only his head shows",
+   "palette": [
+    [
+     "blue steel",
+     "#5f7fa0"
+    ],
+    [
+     "surcoat white",
+     "#f7f7f7"
+    ],
+    [
+     "ink black",
+     "#20222a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate with surcoat",
+   "clothes": "polished blue-steel full plate fitted close to his broad chest and narrow waist, a closed high steel collar, a spotless straight-cut white surcoat falling to the knee, a plain ink-black sword belt, black leather gloves and blue-steel greaves; only his head shows",
+   "palette": [
+    [
+     "blue steel",
+     "#5f7fa0"
+    ],
+    [
+     "surcoat white",
+     "#f7f7f7"
+    ],
+    [
+     "ink black",
+     "#20222a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "weapon-and-shield-3",
+  "name": "Orc one-eyed shield veteran",
+  "twist": "A steady orc veteran behind a round iron shield who has never once stepped back.",
+  "job": "Weapon and shield (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "mail",
+   "clothes": "a heavy short-sleeved shirt of bronze-ringed mail stretched over his big round belly, a thick collar of bristle-brown boar bristle, a wide brown leather belt, a knee-length faded-red leather strip skirt, brown leather bracers and heavy laced boots; his thick forearms are bare above the bracers",
+   "palette": [
+    [
+     "bronze ring",
+     "#b07b3c"
+    ],
+    [
+     "bristle brown",
+     "#4a3527"
+    ],
+    [
+     "faded red",
+     "#9e3b36"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "mail",
+   "clothes": "a heavy short-sleeved shirt of bronze-ringed mail stretched over his big round belly, a thick collar of bristle-brown boar bristle, a wide brown leather belt, a knee-length faded-red leather strip skirt, brown leather bracers and heavy laced boots; his thick forearms are bare above the bracers",
+   "palette": [
+    [
+     "bronze ring",
+     "#b07b3c"
+    ],
+    [
+     "bristle brown",
+     "#4a3527"
+    ],
+    [
+     "faded red",
+     "#9e3b36"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "single-weapon-4",
+  "name": "Orc great-mace clan champion",
+  "twist": "A fearless orc clan champion who charges with one great mace and laughs all the way.",
+  "job": "Single weapon (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "barbarian hide and iron",
+   "clothes": "thick red-brown mammoth-hide chest piece with riveted dark iron plates over the chest and belly, low pauldrons of curved ivory tusks, bare upper arms, red-brown hide bracers, wide iron-buckled belt, shaggy turquoise-dyed fur skirt to the knee, heavy red-brown hide boots with fur tops",
+   "palette": [
+    [
+     "mammoth red",
+     "#8a3b22"
+    ],
+    [
+     "tusk ivory",
+     "#efe6cf"
+    ],
+    [
+     "war turquoise",
+     "#1fb8a6"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "barbarian hide and iron",
+   "clothes": "thick red-brown mammoth-hide chest piece with riveted dark iron plates over the chest and belly, low pauldrons of curved ivory tusks, bare upper arms, red-brown hide bracers, wide iron-buckled belt, shaggy turquoise-dyed fur skirt to the knee, heavy red-brown hide boots with fur tops",
+   "palette": [
+    [
+     "mammoth red",
+     "#8a3b22"
+    ],
+    [
+     "tusk ivory",
+     "#efe6cf"
+    ],
+    [
+     "war turquoise",
+     "#1fb8a6"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "melee-natural-or-beast-4",
+  "name": "Orc grizzly-beast hero fan",
+  "twist": "An excited orc who becomes a great grizzly bear beast just like the heroes in his legends.",
+  "job": "Beast form (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "homemade breastplate with a cape",
+   "clothes": "a homemade heroic-blue enamelled steel breastplate with polished brass edging and a plain round brass boss on the chest, fitted snug over his chest and round belly, bare thick arms, a short cape-red wool cape clasped at both shoulders with brass discs, brass-trimmed blue elbow guards, fitted dark blue wool trousers, a brass-buckled brown belt, brown knee boots with brass toe caps",
+   "palette": [
+    [
+     "heroic blue",
+     "#2b5fb0"
+    ],
+    [
+     "polished brass",
+     "#d8b04a"
+    ],
+    [
+     "cape red",
+     "#c8323a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "homemade breastplate with a cape",
+   "clothes": "a homemade heroic-blue enamelled steel breastplate with polished brass edging and a plain round brass boss on the chest, fitted snug over his chest and round belly, bare thick arms, a short cape-red wool cape clasped at both shoulders with brass discs, brass-trimmed blue elbow guards, fitted dark blue wool trousers, a brass-buckled brown belt, brown knee boots with brass toe caps",
+   "palette": [
+    [
+     "heroic blue",
+     "#2b5fb0"
+    ],
+    [
+     "polished brass",
+     "#d8b04a"
+    ],
+    [
+     "cape red",
+     "#c8323a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "melee-unorthodox-1",
+  "name": "Orc castle-door shepherd",
+  "twist": "A trusting orc shepherd who fights with a broken castle door and protects whole villages.",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "wooden slat armour with fleece",
+   "clothes": "a thick chest guard of oak-brown wooden slats bound with leather straps, deep cream fleece over both shoulders, a padded meadow-green tunic to mid-thigh with sleeves ending at the elbow, bare forearms, oak-brown wool trousers and fleece-topped boots",
+   "palette": [
+    [
+     "door oak",
+     "#9a6a3a"
+    ],
+    [
+     "fleece",
+     "#f4eddc"
+    ],
+    [
+     "meadow green",
+     "#68a84d"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "wooden slat armour with fleece",
+   "clothes": "a thick chest guard of oak-brown wooden slats bound with leather straps, deep cream fleece over both shoulders, a padded meadow-green tunic to mid-thigh with sleeves ending at the elbow, bare forearms, oak-brown wool trousers and fleece-topped boots",
+   "palette": [
+    [
+     "door oak",
+     "#9a6a3a"
+    ],
+    [
+     "fleece",
+     "#f4eddc"
+    ],
+    [
+     "meadow green",
+     "#68a84d"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "crossbow-2",
+  "name": "Orc siege-crossbow guardian",
+  "twist": "A protective orc father figure who covers the whole squad with his giant siege crossbow.",
+  "job": "Crossbow (Ranged fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "brigandine with a sheepskin collar",
+   "clothes": "a wide sand-coloured brigandine with rows of bronze rivets, a thick cream sheepskin collar, a broad brown leather belly belt, an oak-green wool shirt with the sleeves rolled over bare forearms, roomy oak-green trousers and heavy brown boots",
+   "palette": [
+    [
+     "brigandine sand",
+     "#c9ab74"
+    ],
+    [
+     "sheepskin",
+     "#f5efe2"
+    ],
+    [
+     "oak green",
+     "#3e5c34"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "brigandine with a sheepskin collar",
+   "clothes": "a wide sand-coloured brigandine with rows of bronze rivets, a thick cream sheepskin collar, a broad brown leather belly belt, an oak-green wool shirt with the sleeves rolled over bare forearms, roomy oak-green trousers and heavy brown boots",
+   "palette": [
+    [
+     "brigandine sand",
+     "#c9ab74"
+    ],
+    [
+     "sheepskin",
+     "#f5efe2"
+    ],
+    [
+     "oak green",
+     "#3e5c34"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "ranged-unorthodox-4",
+  "name": "Orc net-throwing hunter",
+  "twist": "A devoted orc who copies a legendary hunter's throwing nets, gear and slow, steady walk.",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "one-shouldered leather armour with fishbone",
+   "clothes": "moulded chest plate of wine-dyed boiled leather over a sleeveless dark brown tunic, a single large shoulder guard of layered pale fishbone, long marigold scarf wound around the neck with its ends down the back, bare upper arms, wine leather bracers, fitted dark brown trousers, laced hunting boots with fishbone toggles",
+   "palette": [
+    [
+     "fishbone",
+     "#e9e6da"
+    ],
+    [
+     "wine leather",
+     "#7a2440"
+    ],
+    [
+     "idol marigold",
+     "#f2a81d"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "one-shouldered leather armour with fishbone",
+   "clothes": "moulded chest plate of wine-dyed boiled leather over a sleeveless dark brown tunic, a single large shoulder guard of layered pale fishbone, long marigold scarf wound around the neck with its ends down the back, bare upper arms, wine leather bracers, fitted dark brown trousers, laced hunting boots with fishbone toggles",
+   "palette": [
+    [
+     "fishbone",
+     "#e9e6da"
+    ],
+    [
+     "wine leather",
+     "#7a2440"
+    ],
+    [
+     "idol marigold",
+     "#f2a81d"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "fire-2",
+  "name": "Orc contract arsonist",
+  "twist": "A cold orc arsonist for hire who burns only what the contract names.",
+  "job": "Fire (Magic fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "fitted scale armour with a long fireproof skirt",
+   "clothes": "a fitted sleeved cuirass of heat-blued iron scales with a high closed collar, closed heat-blue gauntlets, a match-red leather belt with a small iron buckle, a long heavy fireproof-grey hide skirt split at the sides over grey trousers, match-red laced iron-toed boots",
+   "palette": [
+    [
+     "heat blue",
+     "#3c5fa8"
+    ],
+    [
+     "fireproof grey",
+     "#97938b"
+    ],
+    [
+     "match red",
+     "#b02318"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "fitted scale armour with a long fireproof skirt",
+   "clothes": "a fitted sleeved cuirass of heat-blued iron scales with a high closed collar, closed heat-blue gauntlets, a match-red leather belt with a small iron buckle, a long heavy fireproof-grey hide skirt split at the sides over grey trousers, match-red laced iron-toed boots",
+   "palette": [
+    [
+     "heat blue",
+     "#3c5fa8"
+    ],
+    [
+     "fireproof grey",
+     "#97938b"
+    ],
+    [
+     "match red",
+     "#b02318"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "dark-2",
+  "name": "Orc blackout tactician",
+  "twist": "A practical orc, once a planner of prison breaks, who hides his company in blinding darkness.",
+  "job": "Dark (Magic fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "long scale coat",
+   "clothes": "knee-length coat of blackened iron scales cut square at the shoulders and fitted over the big chest, thick brown hide sleeves, a plain wide brown belt with an iron buckle, sickly-green quilted lining showing at the collar and hem, dark grey trousers, heavy brown boots",
+   "palette": [
+    [
+     "blackened iron",
+     "#4b4d52"
+    ],
+    [
+     "plain brown",
+     "#7a5c44"
+    ],
+    [
+     "sickly green",
+     "#9fb85a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "long scale coat",
+   "clothes": "knee-length coat of blackened iron scales cut square at the shoulders and fitted over the big chest, thick brown hide sleeves, a plain wide brown belt with an iron buckle, sickly-green quilted lining showing at the collar and hem, dark grey trousers, heavy brown boots",
+   "palette": [
+    [
+     "blackened iron",
+     "#4b4d52"
+    ],
+    [
+     "plain brown",
+     "#7a5c44"
+    ],
+    [
+     "sickly green",
+     "#9fb85a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "blood-4",
+  "name": "Orc crimson-spike battle mage",
+  "twist": "A ruthless orc battle mage who hardens red magic into spikes and ends wars sooner.",
+  "job": "Blood (Magic fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "sleeveless riveted plate",
+   "clothes": "sleeveless breastplate of overlapping riveted maroon iron plates, squared maroon shoulder plates over fully bare muscular arms, riveted iron wrist guards, broad plain brown leather belt, sturdy mud-brown trousers, maroon iron knee plates, heavy brown boots",
+   "palette": [
+    [
+     "riveted maroon",
+     "#5a1f2a"
+    ],
+    [
+     "trench brown",
+     "#665443"
+    ],
+    [
+     "spike red",
+     "#e0283a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "sleeveless riveted plate",
+   "clothes": "sleeveless breastplate of overlapping riveted maroon iron plates, squared maroon shoulder plates over fully bare muscular arms, riveted iron wrist guards, broad plain brown leather belt, sturdy mud-brown trousers, maroon iron knee plates, heavy brown boots",
+   "palette": [
+    [
+     "riveted maroon",
+     "#5a1f2a"
+    ],
+    [
+     "trench brown",
+     "#665443"
+    ],
+    [
+     "spike red",
+     "#e0283a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "fae-2",
+  "name": "Orc autumn court prince",
+  "twist": "A haughty orc prince of the autumn court whose glamour makes even kings bow.",
+  "job": "Fae (Spirit fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "ornate half-plate",
+   "clothes": "fitted breastplate of overlapping amber-enamelled leaves edged in antique gold, layered antique gold leaf spaulders, bare upper arms, slim gold vambraces, close russet trousers, knee-high russet leather boots with gold trim, long russet velvet train fastened at the back of the belt and falling behind",
+   "palette": [
+    [
+     "leaf amber",
+     "#d8761c"
+    ],
+    [
+     "antique gold",
+     "#a98a3c"
+    ],
+    [
+     "russet",
+     "#7e3217"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "ornate half-plate",
+   "clothes": "fitted breastplate of overlapping amber-enamelled leaves edged in antique gold, layered antique gold leaf spaulders, bare upper arms, slim gold vambraces, close russet trousers, knee-high russet leather boots with gold trim, long russet velvet train fastened at the back of the belt and falling behind",
+   "palette": [
+    [
+     "leaf amber",
+     "#d8761c"
+    ],
+    [
+     "antique gold",
+     "#a98a3c"
+    ],
+    [
+     "russet",
+     "#7e3217"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "holy-2",
+  "name": "Orc sun-flail crusader",
+  "twist": "A fervent orc crusader whose shining flail drives back darkness and whose faith never bends.",
+  "job": "Holy (Spirit fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "full plate, crusader",
+   "clothes": "fitted ivory full plate etched with fine sun rays, rounded pauldrons and a narrow waist, a jade-green sash tied around the middle, a magenta tabard cloth hanging behind from the belt to the calves, an open-faced ivory helm with a low sunburst brow that leaves the whole face bare",
+   "palette": [
+    [
+     "etched ivory",
+     "#f3e9c9"
+    ],
+    [
+     "crusade magenta",
+     "#c2267f"
+    ],
+    [
+     "jade sash",
+     "#2a9d7c"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, crusader",
+   "clothes": "fitted ivory full plate etched with fine sun rays, rounded pauldrons and a narrow waist, a jade-green sash tied around the middle, a magenta tabard cloth hanging behind from the belt to the calves, an open-faced ivory helm with a low sunburst brow that leaves the whole face bare",
+   "palette": [
+    [
+     "etched ivory",
+     "#f3e9c9"
+    ],
+    [
+     "crusade magenta",
+     "#c2267f"
+    ],
+    [
+     "jade sash",
+     "#2a9d7c"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "faith-1",
+  "name": "Orc oath-bound temple knight",
+  "twist": "An obedient orc temple knight for whom the high priest's word is the only truth.",
+  "job": "Faith (Spirit fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "full plate, smooth temple knight",
+   "clothes": "smooth, undecorated white-bronze full plate shaped close to a broad chest and narrow waist, a high closed collar up to the jaw, rounded plain pauldrons, iron-blue padded cloth at the elbows and knees, a wide vow-purple sash knotted at the back with its long ends hanging behind, head bare",
+   "palette": [
+    [
+     "white bronze",
+     "#d8ccb0"
+    ],
+    [
+     "vow purple",
+     "#5b2a86"
+    ],
+    [
+     "iron blue",
+     "#46586b"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, smooth temple knight",
+   "clothes": "smooth, undecorated white-bronze full plate shaped close to a broad chest and narrow waist, a high closed collar up to the jaw, rounded plain pauldrons, iron-blue padded cloth at the elbows and knees, a wide vow-purple sash knotted at the back with its long ends hanging behind, head bare",
+   "palette": [
+    [
+     "white bronze",
+     "#d8ccb0"
+    ],
+    [
+     "vow purple",
+     "#5b2a86"
+    ],
+    [
+     "iron blue",
+     "#46586b"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "draconic-3",
+  "name": "Orc dragon-pact mercenary",
+  "twist": "A calculating orc who sold years of his life to a dragon for strength he needed.",
+  "job": "Draconic (Spirit fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "asymmetrical half-plate, dragon scale",
+   "clothes": "a fitted bronze-green dragon-scale half-plate over the chest and right shoulder that seems to grow from his own scales, its seams glowing ember orange, a matching clawed gauntlet to the right elbow, a dark grey high-collared shirt with a plain left sleeve, straight dark grey trousers, a narrow buckled belt, black ankle boots",
+   "palette": [
+    [
+     "dragon bronze green",
+     "#5e7a4a"
+    ],
+    [
+     "dark pact grey",
+     "#37393d"
+    ],
+    [
+     "ember orange",
+     "#f2742b"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "asymmetrical half-plate, dragon scale",
+   "clothes": "a fitted bronze-green dragon-scale half-plate over the chest and right shoulder that seems to grow from his own scales, its seams glowing ember orange, a matching clawed gauntlet to the right elbow, a dark grey high-collared shirt with a plain left sleeve, straight dark grey trousers, a narrow buckled belt, black ankle boots",
+   "palette": [
+    [
+     "dragon bronze green",
+     "#5e7a4a"
+    ],
+    [
+     "dark pact grey",
+     "#37393d"
+    ],
+    [
+     "ember orange",
+     "#f2742b"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "draconic-4",
+  "name": "Orc black-dragon oathkeeper",
+  "twist": "A grave orc oathkeeper whose ancient black dragon speaks through him only in war.",
+  "job": "Draconic (Spirit fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "full scale plate, horn-ridged",
+   "clothes": "heavy matt black scale plate with rows of short horn ridges along the chest and both wide shoulders, a carved bone throat guard, black vambraces edged in bone, a knee-length split skirt of black scales over black padded trousers, armoured boots, a tattered indigo cape falling behind to the calves",
+   "palette": [
+    [
+     "ridge black",
+     "#222129"
+    ],
+    [
+     "horn bone",
+     "#d9ccb0"
+    ],
+    [
+     "tattered indigo",
+     "#40458f"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full scale plate, horn-ridged",
+   "clothes": "heavy matt black scale plate with rows of short horn ridges along the chest and both wide shoulders, a carved bone throat guard, black vambraces edged in bone, a knee-length split skirt of black scales over black padded trousers, armoured boots, a tattered indigo cape falling behind to the calves",
+   "palette": [
+    [
+     "ridge black",
+     "#222129"
+    ],
+    [
+     "horn bone",
+     "#d9ccb0"
+    ],
+    [
+     "tattered indigo",
+     "#40458f"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "animal-companion-1",
+  "name": "Orc panther manhunter",
+  "twist": "A cold orc manhunter whose silent black panther finds anyone with a price on him.",
+  "job": "Animal companion (Spirit fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "brigandine",
+   "clothes": "sleeveless dark olive studded brigandine fitted to the chest and waist, bare upper arms, long tracker-grey leather bracers to the elbow, black belt hung with coils of grey rope, close black trousers, soft black knee boots",
+   "palette": [
+    [
+     "studded olive",
+     "#54572f"
+    ],
+    [
+     "tracker grey",
+     "#a1a5a6"
+    ],
+    [
+     "panther black",
+     "#121214"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "brigandine",
+   "clothes": "sleeveless dark olive studded brigandine fitted to the chest and waist, bare upper arms, long tracker-grey leather bracers to the elbow, black belt hung with coils of grey rope, close black trousers, soft black knee boots",
+   "palette": [
+    [
+     "studded olive",
+     "#54572f"
+    ],
+    [
+     "tracker grey",
+     "#a1a5a6"
+    ],
+    [
+     "panther black",
+     "#121214"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "dark-4",
+  "name": "Orc curse executioner",
+  "twist": "A still orc executioner of old curses who carries their darkness without any complaint.",
+  "job": "Dark (Magic fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "revealing",
+   "clothingSubtype": "open sleeveless robe",
+   "clothes": "sleeveless curse-black robe to the ankles worn fully open over a bare ash-green chest and stomach, a stiff upright collar with pale ash edging, a heavy iron chain around the waist, straight dark red trousers, pale ash cloth wraps on the forearms, black boots",
+   "palette": [
+    [
+     "curse black",
+     "#1a1418"
+    ],
+    [
+     "dark red",
+     "#7d1220"
+    ],
+    [
+     "pale ash",
+     "#d6d1cc"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, black executioner's plate",
+   "clothes": "curse-black full plate covering him from neck to foot, a smooth breastplate and belly plates shaped to his chest and narrow waist and inlaid with branching pale-ash lines like cracks, a tall upright steel collar edged in pale ash, shoulder plates rising to blunt points, full black arm and leg plates with dark red padded cloth at the elbows and knees, a heavy iron chain wound around the waist, plated black boots",
+   "palette": [
+    [
+     "curse black",
+     "#1a1418"
+    ],
+    [
+     "dark red",
+     "#7d1220"
+    ],
+    [
+     "pale ash",
+     "#d6d1cc"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "blood-2",
+  "name": "Orc blood-ward battle mage",
+  "twist": "A warm, fatherly orc battle mage whose crimson blood light shields every young soldier near him.",
+  "job": "Blood (Magic fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skimpy",
+   "clothingSubtype": "harness over a bare torso",
+   "clothes": "a raw-umber hide harness of two broad straps crossed over his bare chest and joined at a round bronze ring on the sternum, raw-umber leather bracers, fitted verdigris-teal wool breeches, a plain umber leather belt, tall umber hide boots; his chest, abs, shoulders and arms bare",
+   "palette": [
+    [
+     "verdigris teal",
+     "#2a7f74"
+    ],
+    [
+     "raw umber",
+     "#6b4a2e"
+    ],
+    [
+     "blood scarlet",
+     "#d0213a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, old bronze guardian's plate",
+   "clothes": "old bronze full plate weathered to verdigris teal, a broad breastplate and three belly plates buckled shut over his chest and waist with raw-umber leather straps, one tall curved guard plate standing up from the left shoulder like a small shield, a plain round plate on the right shoulder, fan-shaped elbow and knee guards, full arm and leg plates, open-palmed gauntlets, a blood-scarlet cloth sash knotted at the waist",
+   "palette": [
+    [
+     "verdigris teal",
+     "#2a7f74"
+    ],
+    [
+     "raw umber",
+     "#6b4a2e"
+    ],
+    [
+     "blood scarlet",
+     "#d0213a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "leadership-3",
+  "name": "Orc fortress castellan",
+  "twist": "A grave old orc castellan who keeps the fortress in order with very few words.",
+  "job": "Leadership (work skill)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "non-revealing, plain",
+   "clothingSubtype": "long robe and mantle",
+   "clothes": "a heavy floor-length stone green wool mantle fastened at both shoulders with square granite clasps, over a plain, loose dark umber robe with long sleeves and a high neck, a wide granite grey belt and plain dark umber boots",
+   "palette": [
+    [
+     "stone green",
+     "#6f7f72"
+    ],
+    [
+     "granite",
+     "#9a9a9a"
+    ],
+    [
+     "dark umber",
+     "#3d2b1f"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "mail, shin-length hauberk with a two-coloured surcoat",
+   "clothes": "an old-fashioned granite-grey mail hauberk falling to the shins, with long wide sleeves to the wrists and a close mail collar, under a sleeveless knee-length wool surcoat split down the middle in stone green and dark umber and closed over the chest and belly, a wide granite-studded leather belt with an iron buckle, plain dark umber gloves and heavy dark umber boots",
+   "palette": [
+    [
+     "stone green",
+     "#6f7f72"
+    ],
+    [
+     "granite",
+     "#9a9a9a"
+    ],
+    [
+     "dark umber",
+     "#3d2b1f"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "crossbow-1",
+  "name": "Orc gate-sergeant crossbowman",
+  "twist": "An unimpressed orc gate sergeant who has seen every siege and reloads his crossbow anyway.",
+  "job": "Crossbow (Ranged fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "non-revealing, body-hugging",
+   "clothingSubtype": "fitted quilted coat straining over the belly",
+   "clothes": "a worn olive hip-length quilted coat buttoned tight over his chest and round belly, its sleeves snug on thick arms, stale-bread linen collar and turned-back cuffs, a loose maroon scarf, a plain brown leather belt, close brown wool hose and scuffed ankle boots",
+   "palette": [
+    [
+     "worn olive",
+     "#707048"
+    ],
+    [
+     "scarf maroon",
+     "#7a2b3a"
+    ],
+    [
+     "stale bread",
+     "#d3bd95"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "mail, elbow-sleeved shirt with a buckled chest flap",
+   "clothes": "a dull iron mail shirt stretched over his chest and round belly and ending at the hips, a square mail flap buckled shut across the upper chest, every edge bound in worn olive leather, thick olive leather shoulder caps, sleeves to the elbow over worn-olive quilted undersleeves, a loose maroon scarf, a broad olive leather belly belt, close brown wool hose and scuffed ankle boots",
+   "palette": [
+    [
+     "worn olive",
+     "#707048"
+    ],
+    [
+     "scarf maroon",
+     "#7a2b3a"
+    ],
+    [
+     "dull iron",
+     "#8b8d8c"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "fae-4",
+  "name": "Orc fairy queen's champion",
+  "twist": "A wordless orc champion who fights a fairy queen's duels with a glowing spear and steady calm.",
+  "job": "Fae (Spirit fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skintight",
+   "clothingSubtype": "laced hide suit",
+   "clothes": "close-fitting sleeveless bark-green hide suit tooled with a bark pattern, high neck, cut away to leave both shoulders and arms bare, laced down the sides with foxglove-purple cord, belt of twisted silver roots, matching silver root armband, close bark-green hide boots",
+   "palette": [
+    [
+     "bark green",
+     "#3f5937"
+    ],
+    [
+     "root silver",
+     "#b9c4c0"
+    ],
+    [
+     "foxglove",
+     "#b65bb0"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "lamellar, sleeveless champion's coat of long silver plates",
+   "clothes": "a sleeveless coat of long, slender root-silver lamellar plates laced upright in four tiers with foxglove-purple cord, fitted close from a high collar over the chest, stomach and waist, its hem falling to a point at mid-thigh, buckled shut at the left side, bare shoulders and arms, a twisted silver root armband, silver forearm guards, close bark-green hide breeches, tall bark-green boots with silver shin plates",
+   "palette": [
+    [
+     "root silver",
+     "#b9c4c0"
+    ],
+    [
+     "bark green",
+     "#3f5937"
+    ],
+    [
+     "foxglove",
+     "#b65bb0"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "two-handed-heavy-2",
+  "name": "Orc spiked-maul wrecker",
+  "twist": "A cocky orc who swings a spiked maul and grins widest when everything starts breaking.",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skimpy",
+   "clothingSubtype": "chain-and-hide harness with fighting trunks",
+   "clothes": "a black hide harness joined by silver chains over a bare torso, a hot pink cloth band tied round one bare upper arm, short ripped black cotton fighting trunks with a hot pink waistband, bare thighs, spiked black iron shin guards over heavy black boots",
+   "palette": [
+    [
+     "breaker black",
+     "#1d1a22"
+    ],
+    [
+     "hot pink",
+     "#f0387f"
+    ],
+    [
+     "chain silver",
+     "#a9b0b8"
+    ]
+   ],
+   "lowerGarment": "short ripped black cotton fighting trunks with a hot pink waistband",
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "studded leather, sleeveless hot pink wrecker's cuirass",
+   "clothes": "a sleeveless cuirass of thick hot pink leather set with rows of big silver pyramid studs, moulded to his chest and abs and ending at the waist, buckled shut down the front with four black straps, a short black leather collar with silver spikes, a silver chain across each bare shoulder, short ripped black cotton fighting trunks, a plain black belt with nothing hanging from it, bare thighs, spiked black iron shin guards over heavy black boots",
+   "palette": [
+    [
+     "hot pink",
+     "#f0387f"
+    ],
+    [
+     "breaker black",
+     "#1d1a22"
+    ],
+    [
+     "chain silver",
+     "#a9b0b8"
+    ]
+   ],
+   "lowerGarment": "short ripped black cotton fighting trunks",
+   "restraint": null
+  }
+ },
+ {
+  "id": "dual-wield-1",
+  "name": "Orc twin-axe woodcutter",
+  "twist": "A fearsome, soft-voiced orc, once a woodcutter, who fights with two axes and protects the weak.",
+  "job": "Dual wield (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skimpy",
+   "clothingSubtype": "loincloth with a fur shoulder wrap",
+   "clothes": "a thick black fur wrap over both shoulders, a bare chest and abs, a snug oxblood-dyed wolf-hide breechclout on a plain black belt with nothing hanging from it, bare thighs, and tall oxblood leather boots cross-laced to the knee with pale yellow cord",
+   "palette": [
+    [
+     "oxblood",
+     "#6a1a1c"
+    ],
+    [
+     "lacing yellow",
+     "#f9e07a"
+    ],
+    [
+     "black fur",
+     "#211e20"
+    ]
+   ],
+   "lowerGarment": "a snug oxblood-dyed wolf-hide breechclout",
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "hardened-leather splint cuirass, sleeveless, with a fur collar",
+   "clothes": "a sleeveless cuirass of tall upright splints of black hardened leather, laced edge to edge with thick pale-yellow cord, tight over his huge chest and abs and ending at the waist, buckled shut at both sides, a thick black fur collar lying over the shoulders, bare arms, laced black leather forearm guards, a snug oxblood-dyed wolf-hide breechclout on a plain black belt with nothing hanging from it, bare thighs, tall oxblood leather boots cross-laced to the knee with pale-yellow cord",
+   "palette": [
+    [
+     "oxblood",
+     "#6a1a1c"
+    ],
+    [
+     "lacing yellow",
+     "#f9e07a"
+    ],
+    [
+     "black leather",
+     "#211e20"
+    ]
+   ],
+   "lowerGarment": "a snug oxblood-dyed wolf-hide breechclout",
+   "restraint": null
+  }
+ },
+ {
+  "id": "polearm-4",
+  "name": "Orc war-spear hero",
+  "twist": "A passionate orc who leaps ahead with his war spear whenever a friend cries out.",
+  "job": "Polearm (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "revealing",
+   "clothingSubtype": "one-shouldered drape",
+   "clothes": "a flame-orange cloth pinned over the left shoulder with a round sun-yellow brooch, crossing the torso and leaving the right half of his chest and abs bare, its end tucked away behind a wide brown leather belt with nothing hanging from it, sun-yellow wrapped wrists, tight dark green wool breeches, sturdy brown boots with orange laces",
+   "palette": [
+    [
+     "flame orange",
+     "#ff6a13"
+    ],
+    [
+     "dark green",
+     "#1c4632"
+    ],
+    [
+     "sun yellow",
+     "#ffd84d"
+    ]
+   ],
+   "lowerGarment": "tight dark green wool breeches",
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "boiled-leather cuirass, layered flame-cut edges, one shoulder guard",
+   "clothes": "a sleeveless flame-orange boiled-leather cuirass in three overlapping layers with edges cut like licking flames, fitted hard over his chest and abs and ending at the waist, buckled shut down the right side with sun-yellow straps, a large flame-cut leather guard on the left shoulder, the other shoulder and both thick arms bare, sun-yellow wrapped wrists, tight dark green wool breeches, a plain brown belt with nothing hanging from it, sturdy brown boots with orange laces",
+   "palette": [
+    [
+     "flame orange",
+     "#ff6a13"
+    ],
+    [
+     "dark green",
+     "#1c4632"
+    ],
+    [
+     "sun yellow",
+     "#ffd84d"
+    ]
+   ],
+   "lowerGarment": "tight dark green wool breeches",
+   "restraint": null
+  }
+ },
+ {
+  "id": "weapon-and-shield-4",
+  "name": "Orc spiked-shield bruiser",
+  "twist": "A brash, charming orc, once a smuggler's bodyguard, who taunts his enemies onto his spiked shield.",
+  "job": "Weapon and shield (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "revealing",
+   "clothingSubtype": "belly window",
+   "clothes": "a close-fitting purple shirt with one long sleeve and one arm bare to the shoulder, a wide window cut across the middle showing his sculpted abs, bright green lacing at the collar, a bright green wrap on the bare forearm, tight matte grey hide trousers, a plain grey belt with nothing hanging from it and scuffed grey boots",
+   "palette": [
+    [
+     "brawler purple",
+     "#7a2f9c"
+    ],
+    [
+     "hide grey",
+     "#716e70"
+    ],
+    [
+     "bright green",
+     "#57d06b"
+    ]
+   ],
+   "lowerGarment": "tight matte grey hide trousers",
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "studded leather, double-breasted street guard's jerkin",
+   "clothes": "a hide-grey double-breasted leather jerkin, thick and stiff, its wide front panel folded across his chest and abs and buckled shut on the left with five straps, a double line of steel studs along every edge, a small notch open at the collar, ending at the waist, one long fitted purple sleeve and the other arm bare to the shoulder, a bright green wrap on the bare forearm, tight matte grey hide trousers, a plain grey belt with nothing hanging from it and scuffed grey boots",
+   "palette": [
+    [
+     "hide grey",
+     "#716e70"
+    ],
+    [
+     "brawler purple",
+     "#7a2f9c"
+    ],
+    [
+     "bright green",
+     "#57d06b"
+    ]
+   ],
+   "lowerGarment": "tight matte grey hide trousers",
+   "restraint": null
+  }
+ },
+ {
+  "id": "animal-handling-3",
+  "name": "Orc berserker bull handler",
+  "twist": "A quiet orc bull handler who shares the temper of his bulls once it wakes.",
+  "job": "Animal Handling (work skill)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "revealing",
+   "clothingSubtype": "open chest, ragged",
+   "clothes": "a ripped, waist-length ultramarine tunic with torn-off sleeves, open all the way down the front over a bare chest and abs, straw-coloured rope wraps on the forearms, a broad belt closed by one large iron nose ring with nothing hanging from it, tight bull-brown wool trousers, heavy dark boots",
+   "palette": [
+    [
+     "ripped ultramarine",
+     "#3a3fa0"
+    ],
+    [
+     "straw",
+     "#e0c15a"
+    ],
+    [
+     "bull brown",
+     "#6b3d2a"
+    ]
+   ],
+   "lowerGarment": "tight bull-brown wool trousers",
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "padded bull-handler's jack, sleeveless, ragged",
+   "clothes": "a very thick sleeveless ultramarine padded jack quilted in fat slanting rolls, torn in places with straw stuffing poking out, tight over his huge chest and abs and ending at the waist, strapped shut across the front with three broad bull-brown leather belts, a frayed padded collar, bare arms, straw-coloured rope wraps on the forearms, a broad belt closed by one large iron nose ring with nothing hanging from it, tight bull-brown wool trousers, heavy dark boots",
+   "palette": [
+    [
+     "ripped ultramarine",
+     "#3a3fa0"
+    ],
+    [
+     "straw",
+     "#e0c15a"
+    ],
+    [
+     "bull brown",
+     "#6b3d2a"
+    ]
+   ],
+   "lowerGarment": "tight bull-brown wool trousers",
+   "restraint": null
+  }
+ },
+ {
+  "id": "spirit-nature-4",
+  "name": "Orc snake-spirit outlaw",
+  "twist": "A wild orc who runs with a snake spirit and laughs when the king's foresters chase him.",
+  "job": "Nature (Spirit fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skintight",
+   "clothingSubtype": "laced hide leathers",
+   "clothes": "a sleeveless snake-olive hide vest with a diamond snakeskin pattern, laced tight up the front with venom-lime cord so every line of chest and abs shows, bare arms with coiled-bronze armlets winding from wrist to elbow, skintight dark olive hide trousers laced down the outer thighs in venom lime, a flat coiled-bronze belt clasp, soft split-toe hide boots",
+   "palette": [
+    [
+     "snake olive",
+     "#8a8b2a"
+    ],
+    [
+     "venom lime",
+     "#c6f03c"
+    ],
+    [
+     "coiled bronze",
+     "#94602d"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "leather scale, sleeveless snakeskin-patterned cuirass",
+   "clothes": "a sleeveless cuirass of small diamond-shaped hardened-leather scales in snake olive, darker scales forming a zigzag band down the middle, close over his chest and abs to the hips and closed at the side with coiled-bronze clasps, venom-lime cord binding the armholes and low round collar, bare arms with coiled-bronze armlets winding from wrist to elbow, tight dark olive hide trousers, a flat coiled-bronze belt clasp, soft split-toe hide boots",
+   "palette": [
+    [
+     "snake olive",
+     "#8a8b2a"
+    ],
+    [
+     "venom lime",
+     "#c6f03c"
+    ],
+    [
+     "coiled bronze",
+     "#94602d"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "firearm-1",
+  "name": "Orc hand-cannon grenadier",
+  "twist": "A scowling orc grenadier with a hand cannon who knits little gloves for the drummers.",
+  "job": "Firearm (Ranged fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "military",
+   "clothingSubtype": "fitted grenadier coat",
+   "clothes": "dark mulberry wool grenadier coat buttoned to the collar and straining across the chest, straw-yellow cross-belts with a powder pouch, mint-green knitted wool cuffs, dark mulberry breeches, tall straw-yellow boots",
+   "palette": [
+    [
+     "grenadier mulberry",
+     "#5a2048"
+    ],
+    [
+     "belt straw",
+     "#e6c878"
+    ],
+    [
+     "wool mint",
+     "#7fe0b0"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "buff-leather coat, grenadier's, with hardened shoulder plates",
+   "clothes": "a heavy straw-yellow buff-leather grenadier's coat, stiff and thick, straining over his huge chest and fastened shut from throat to waist with iron hooks and two wide straps, its split skirts reaching the knee, layered hardened-leather plates on both shoulders, dark mulberry wool sleeves with mint-green knitted cuffs, a dark mulberry leather cross-belt with a powder pouch, dark mulberry breeches, tall straw-yellow boots",
+   "palette": [
+    [
+     "buff straw",
+     "#e6c878"
+    ],
+    [
+     "grenadier mulberry",
+     "#5a2048"
+    ],
+    [
+     "wool mint",
+     "#7fe0b0"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "bow-4",
+  "name": "Orc outlaw archer",
+  "twist": "A sour orc outlaw who calls everyone a fool and shoots the tax collectors' locks open.",
+  "job": "Bow (Ranged fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "non-revealing, plain",
+   "clothingSubtype": "ragged hooded cloak",
+   "clothes": "a long dull-violet wool cloak with a deep hood, torn uneven hem and rust-orange lining, a loose faded violet shirt laced to the throat, a rust-orange cloth belt, loose moss-green wool trousers tucked into scuffed dark boots, fingerless leather gloves",
+   "palette": [
+    [
+     "ragged violet",
+     "#5c4a66"
+    ],
+    [
+     "moss",
+     "#8a9a4a"
+    ],
+    [
+     "rust lining",
+     "#d06a2a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "hooded ranger leathers, ragged, with a pointed-hem mantle",
+   "clothes": "a dull-violet leather ranger's jerkin of broad stitched panels, fitted over his chest and stomach and buckled shut down the front to the hips, a short hooded leather mantle over the shoulders with a torn, pointed hem and rust-orange lining, long scuffed leather forearm guards, a rust-orange cloth belt, moss-green wool trousers with leather thigh guards strapped over them, fingerless leather gloves and scuffed dark boots",
+   "palette": [
+    [
+     "ragged violet",
+     "#5c4a66"
+    ],
+    [
+     "moss",
+     "#8a9a4a"
+    ],
+    [
+     "rust lining",
+     "#d06a2a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "doctor-2",
+  "name": "Orc stretcher-bearer",
+  "twist": "A loyal orc stretcher-bearer who carries the wounded home and never leaves one behind.",
+  "job": "Doctor (work skill)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "non-revealing, body-hugging",
+   "clothingSubtype": "fitted field jacket",
+   "clothes": "a waist-length white field jacket fitted tight over the chest and arms, a plain red armband on the left sleeve, a broad brown leather carrying harness buckled over both shoulders, sturdy khaki tan trousers close on the thighs, brown marching boots",
+   "palette": [
+    [
+     "field white",
+     "#f2f2ee"
+    ],
+    [
+     "armband red",
+     "#d11f2d"
+    ],
+    [
+     "khaki",
+     "#b7a57a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "padded gambeson, long-sleeved field gambeson",
+   "clothes": "a thick field-white padded gambeson quilted in a small brick pattern, fitted close over his chest, stomach and arms and ending at the upper thigh, a high padded collar, buckled shut down the front with short brown straps, a plain red armband on the left sleeve, a broad brown leather carrying harness over both shoulders, brown leather forearm guards, sturdy khaki tan trousers close on the thighs, brown marching boots",
+   "palette": [
+    [
+     "field white",
+     "#f2f2ee"
+    ],
+    [
+     "armband red",
+     "#d11f2d"
+    ],
+    [
+     "khaki",
+     "#b7a57a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "animal-companion-2",
+  "name": "Orc war-hound guardsman",
+  "twist": "A loyal orc guardsman who raised two war hounds and serves his commander with all his heart.",
+  "job": "Animal companion (Spirit fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "non-revealing, body-hugging",
+   "clothingSubtype": "shirt straining over the arms and belly",
+   "clothes": "fitted madder-red wool kennel-guard tunic stretched over the chest and round belly, pale sky-blue stand collar and cuffs, wide brown leather belt with a steel buckle, snug dark-olive breeches, sturdy brown ankle boots",
+   "palette": [
+    [
+     "guard madder",
+     "#a3262f"
+    ],
+    [
+     "collar sky",
+     "#b9d8ee"
+    ],
+    [
+     "dark olive",
+     "#4a4a1e"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "studded leather, long-sleeved bite-proof kennel armour",
+   "clothes": "a bite-proof kennel guard's armour of thick madder-red leather, rounded over his chest and big belly and ending at the hips, buckled shut down the left side, a tall stiff collar ringed with steel studs, long heavy leather sleeves studded thickly from elbow to wrist, pale sky-blue piping along the seams, a wide brown leather belt with a steel buckle, snug dark-olive breeches, studded shin guards over sturdy brown ankle boots",
+   "palette": [
+    [
+     "guard madder",
+     "#a3262f"
+    ],
+    [
+     "collar sky",
+     "#b9d8ee"
+    ],
+    [
+     "dark olive",
+     "#4a4a1e"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "single-weapon-1",
+  "name": "Orc broadsword bodyguard",
+  "twist": "A faithful orc bodyguard whose broadsword and life have belonged to one family for years.",
+  "job": "Single weapon (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "breastplate with mail sleeves and half-cape",
+   "clothes": "fitted black breastplate edged in polished silver, close silver mail sleeves to the wrist, heraldic teal half-cape hanging behind the left shoulder, black leather gloves, plain black sword belt, close black wool trousers, black knee boots with silver buckles",
+   "palette": [
+    [
+     "heraldic teal",
+     "#147a7a"
+    ],
+    [
+     "polished silver",
+     "#ccd2d9"
+    ],
+    [
+     "deep black",
+     "#15171b"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, black-and-silver house guard's plate",
+   "clothes": "full plate from neck to foot in alternating bands of polished silver and deep black steel, a rounded breastplate fitted to his chest and narrow waist with one broad black band down the middle, layered banded shoulder plates, full arm and leg plates, silver fingered gauntlets, a heraldic teal half-cape hanging behind the left shoulder, a plain black sword belt, pointed silver plate boots",
+   "palette": [
+    [
+     "heraldic teal",
+     "#147a7a"
+    ],
+    [
+     "polished silver",
+     "#ccd2d9"
+    ],
+    [
+     "deep black",
+     "#15171b"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "two-handed-heavy-4",
+  "name": "Orc warhammer farmer",
+  "twist": "A gentle orc farmer who carries a huge warhammer and worries about hurting his enemies.",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "rounded breastplate over a quilted tunic",
+   "clothes": "a smooth pale-blue breastplate rounded over his big belly, a knee-length quilted wheat-coloured tunic with elbow-length sleeves beneath it, a clover green neckerchief and cloth belt, oversized pale-blue steel gauntlets, loose clover green trousers tucked into sturdy brown farm boots",
+   "palette": [
+    [
+     "pale blue",
+     "#9cc3e0"
+    ],
+    [
+     "wheat",
+     "#e9cf8b"
+    ],
+    [
+     "clover green",
+     "#58954a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, pale blue rounded plate",
+   "clothes": "smooth pale-blue enamelled full plate covering him from neck to foot, a rounded breastplate and a deep belly plate curving over his big belly, both edged with a raised wheat-gold rim, wide bowl-shaped shoulder plates, thick plated arms with oversized gauntlets, a short flared skirt of steel hoops over plated legs, a clover green neckerchief and cloth belt, broad round-toed plate boots",
+   "palette": [
+    [
+     "pale blue",
+     "#9cc3e0"
+    ],
+    [
+     "wheat",
+     "#e9cf8b"
+    ],
+    [
+     "clover green",
+     "#58954a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "polearm-3",
+  "name": "Orc bardiche sellsword",
+  "twist": "A cold orc who holds any bridge with his bardiche until the pay runs out.",
+  "job": "Polearm (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "worn half-plate",
+   "clothes": "a scratched blackened-steel half-plate with a plain breastplate, a tall neck guard and one large dented shoulder plate on the left, a close black padded sleeve on the right arm, blackened-steel gauntlets, a torn dark oxblood waistcloth hanging from a belt of linked sour-yellow brass coins, dark trousers, steel-plated knee boots",
+   "palette": [
+    [
+     "blackened steel",
+     "#3a3836"
+    ],
+    [
+     "torn oxblood",
+     "#6e1e22"
+    ],
+    [
+     "sour yellow",
+     "#c9c04a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "mail, rusted long-sleeved sellsword's hauberk",
+   "clothes": "a long-sleeved mail hauberk rusted to a dark oxblood red, close over his chest and stomach and falling to a ragged, torn hem at the knee, a blackened-steel neck guard, one large dented blackened-steel shoulder plate buckled on the left by a strap across the chest, blackened-steel gauntlets, a belt of linked sour-yellow brass coins, dark trousers, steel-plated knee boots",
+   "palette": [
+    [
+     "blackened steel",
+     "#3a3836"
+    ],
+    [
+     "rusted oxblood",
+     "#6e1e22"
+    ],
+    [
+     "sour yellow",
+     "#c9c04a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "frost-1",
+  "name": "Orc ice-wall gatekeeper",
+  "twist": "A silent orc who keeps the northern gate behind walls of ice and asks for nothing.",
+  "job": "Frost (Magic fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "heavy plate with a fur mantle",
+   "clothes": "thick frosted-iron breastplate and broad plain shoulder plates, a heavy blue-black bear-fur mantle over the shoulders, big iron gauntlets rimmed with glacier-blue ice, a blue-black padded tunic to mid-thigh, iron greaves over dark fur-lined boots; only the face shows",
+   "palette": [
+    [
+     "frosted iron",
+     "#aebfcb"
+    ],
+    [
+     "blue black",
+     "#18222f"
+    ],
+    [
+     "glacier",
+     "#5fb4da"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "mail, heavy large-ringed hauberk with a fur mantle",
+   "clothes": "a massive knee-length hauberk of very large frosted-iron mail rings, hanging heavy over his huge chest and belly, its long sleeves and hem crusted with short glacier-blue icicles, a tall mail collar, a blue-black bear-fur mantle over the shoulders, a wide blue-black leather belt with a square iron buckle, big iron gauntlets rimmed with glacier-blue ice, iron greaves over dark fur-lined boots; only the face shows",
+   "palette": [
+    [
+     "frosted iron",
+     "#aebfcb"
+    ],
+    [
+     "blue black",
+     "#18222f"
+    ],
+    [
+     "glacier",
+     "#5fb4da"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ }
+]

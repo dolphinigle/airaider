@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-1",
+  "name": "Orc hop-field keeper",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A calm, steadfast orc who tends the tall hop fields and works through any weather.",
+  "personality": "calm, steadfast, patient, quietly proud",
+  "expression": "level, composed gaze, lips closed",
+  "face": "a strong, handsome adult orc face with dark pine green skin, a long straight nose, high broad cheekbones and a firm jaw; steady grey eyes under straight black brows; small neat white tusks; long pointed ears with plain wooden studs; black hair drawn back from the brow into one thick braid to the waist",
+  "body": "curvy",
+  "bodyText": "a tall hourglass figure with a full bust, a clear waist and round hips, firm working shoulders and arms, dark pine green skin",
+  "mark": "",
+  "heightCm": 184,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-piece work hide, side-laced",
+  "clothes": "a close-fitted sleeveless one-piece field hide in hop green, high at the neck and full length in the leg, laced down both sides with dark bark cord over narrow strips of bare skin; a broad dark bark leather belt, pale straw linen wraps from ankle to knee, flat dark leather shoes, bare arms",
+  "palette": [
+   [
+    "hop green",
+    "#7fa03a"
+   ],
+   [
+    "dark bark",
+    "#3b2a1e"
+   ],
+   [
+    "pale straw",
+    "#e6d592"
+   ]
+  ],
+  "kit": "a long ash-handled hop-cutting hook with a curved iron blade, a coil of straw twine at the belt",
+  "variant": "hop-cutting hook",
+  "work": "Nature: tends, strings and cuts the hop bines at the farm"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-2",
+  "name": "Orc turnip farmhand",
+  "archetypeFamily": "genki",
+  "twist": "A bright, tireless orc who pulls turnips by the cartload and cheers on the whole field.",
+  "personality": "cheerful, loud, tireless, encouraging",
+  "expression": "huge open grin, bright eyes",
+  "face": "a lively, pretty adult orc face with light sage green skin, full rounded cheekbones, a short broad nose and a wide mouth; large amber eyes with thick orange brows; short stout tusks that show when she grins; orange curls gathered in two high, springy puffs with loose ringlets at the temples",
+  "body": "curvy",
+  "bodyText": "a sturdy hourglass figure with a full bust, a firm bare waist, round hips and strong thighs, light sage green skin",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "halter top with short shorts",
+  "clothes": "a short turnip pink and cream gingham halter tied at the neck and in a big bow at the back, midriff bare; high-cut cream canvas shorts with thick rolled cuffs, held by a wide leaf green cloth belt; cream sackcloth knee wraps and muddy brown leather ankle boots, arms and thighs bare",
+  "palette": [
+   [
+    "turnip pink",
+    "#d9648f"
+   ],
+   [
+    "cream",
+    "#f7ecd2"
+   ],
+   [
+    "leaf green",
+    "#3f8f46"
+   ]
+  ],
+  "kit": "a broad turnip fork with blunt ball-tipped tines, a bunch of pink turnips tied by their leaves",
+  "variant": "broad turnip fork",
+  "work": "Nature: pulls, tops and carts the turnip crop at the farm"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-3",
+  "name": "Orc strawberry gardener",
+  "archetypeFamily": "scary softie",
+  "twist": "A scowling orc who grows sweet strawberries and quietly saves the best for the shy recruits.",
+  "personality": "gruff, kind, protective, easily embarrassed",
+  "expression": "fierce scowl with a faint blush",
+  "face": "a bold, striking adult orc face with slate green skin, a heavy square jaw, a broad flat-bridged nose and full lips; sharp red-brown eyes under thick, lowered brows; large upcurved tusks, each with a plain iron ring; a short, rough brown crop with an uneven fringe",
+  "body": "thick",
+  "bodyText": "heavy-set and soft with a round belly, broad hips and thighs, big strong forearms, slate green skin",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "gardener's smock dress",
+  "clothes": "a loose pale mint cotton gardener's smock dress to mid-calf, gathered at the yoke, sleeves pushed to the elbow; a mulberry canvas apron with strawberry red patches and deep pockets; a wide-brimmed straw sun hat with a strawberry red band, thick mulberry stockings and wooden-soled garden shoes",
+  "palette": [
+   [
+    "strawberry",
+    "#e0405a"
+   ],
+   [
+    "pale mint",
+    "#c4ecc9"
+   ],
+   [
+    "mulberry",
+    "#5a2350"
+   ]
+  ],
+  "kit": "an iron hand trowel and a round wicker basket full of ripe strawberries",
+  "variant": "trowel, berry basket",
+  "work": "Nature: plants, weeds and picks the strawberry beds in the garden"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-4",
+  "name": "Orc saffron grower",
+  "archetypeFamily": "schemer",
+  "twist": "A smiling, patient orc who grows costly saffron and always knows which lord will pay most.",
+  "personality": "patient, shrewd, charming, calculating",
+  "expression": "small knowing smile, half-lowered eyes",
+  "face": "an elegant adult orc face with pale jade skin, a narrow oval shape, fine arched brows, a slim high-bridged nose and a small beauty spot below one eye; long, narrow violet eyes; small slender tusks; glossy black hair parted at the side and coiled in a smooth low bun behind one ear; long gold drop earrings",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist, light muscle and graceful shoulders, smooth pale jade skin",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-sleeved wrap gown with a slit",
+  "clothes": "an ankle-length saffron silk wrap gown with one long fitted sleeve, the other shoulder and arm bare, crossed firmly over an ivory under-bodice and slit at one side to mid-thigh; a broad crocus purple sash tied flat at the waist, ivory piping on every edge, purple silk slippers",
+  "palette": [
+   [
+    "saffron",
+    "#f0a818"
+   ],
+   [
+    "crocus purple",
+    "#6b4aa0"
+   ],
+   [
+    "ivory",
+    "#f4eee0"
+   ]
+  ],
+  "kit": "slim steel saffron snips and a stack of shallow wooden drying trays with red saffron threads and purple crocuses",
+  "variant": "saffron snips, trays",
+  "work": "Nature: grows, picks and dries saffron crocuses at the farm"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-5",
+  "name": "Orc wayside fig planter",
+  "archetypeFamily": "free spirit",
+  "twist": "A carefree orc who plants fig trees along the road and rests wherever the shade is good.",
+  "personality": "carefree, generous, easy-going, curious",
+  "expression": "relaxed, sunny half-smile",
+  "face": "a warm, sensual adult orc face with warm olive green skin, a soft heart shape, a rounded nose, full lips and a dimple in one cheek; wide-set hazel eyes with heavy lashes; medium tusks with blunt, rounded tips; loose copper waves falling to the hips, a few thin strands wrapped in teal thread; small wooden hoop earrings",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, warm olive green skin, sun-darkened on the shoulders",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open vest over a band top, split wrap skirt",
+  "clothes": "a loose sleeveless fig plum linen vest hanging open over a snug sand cotton band top, midriff and arms bare; a long dusty teal wrap skirt knotted at one side, split to mid-thigh, with a fig plum leaf pattern along the hem; a braided sand cord belt, leather anklets and flat strapped sandals",
+  "palette": [
+   [
+    "fig plum",
+    "#5b2c4f"
+   ],
+   [
+    "dusty teal",
+    "#5fa39a"
+   ],
+   [
+    "sand",
+    "#d9b98a"
+   ]
+  ],
+  "kit": "a hooked pruning knife, a stitched leather seed pouch and a bundle of fig cuttings wrapped in damp sackcloth",
+  "variant": "pruning knife, cuttings",
+  "work": "Nature: plants, prunes and grafts the fig trees at the farm"
+ }
+]

@@ -1,0 +1,243 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-1",
+  "name": "European eel-fisher thrall",
+  "archetypeFamily": "cool guy",
+  "twist": "A calm European eel fisher who waits by the river all day and takes everything easily.",
+  "personality": "calm, patient, easygoing, quietly confident",
+  "expression": "a relaxed half-smile, eyes half-lidded",
+  "face": "a European face with fair, lightly tanned skin, a long straight nose, a strong jaw under light stubble and a small cleft in the chin; damp honey-brown hair in a loose half-knot, a few wet strands at the cheeks; relaxed blue-grey eyes under level brows",
+  "body": "hunk",
+  "bodyText": "tall, easy muscular build with broad shoulders, a firm chest, defined abs and long legs; fair, lightly tanned skin, a little darker on the forearms",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "open sleeveless shirt",
+  "clothes": "a river-brown sleeveless linen shirt with frayed armholes, unlaced to the belt and showing his chest and abs, a braided reed-green cloth belt, loose wet-grey trousers rolled to the knee with damp hems, bare feet",
+  "palette": [
+   [
+    "river brown",
+    "#73624a"
+   ],
+   [
+    "reed green",
+    "#838a5f"
+   ],
+   [
+    "wet grey",
+    "#6c7378"
+   ]
+  ],
+  "kit": "a long wicker eel trap with a narrow woven neck",
+  "variant": "wicker eel trap",
+  "work": "Survival: traps eels and river fish for the kitchen",
+  "heritage": "european",
+  "skin": "fair, lightly tanned",
+  "dress": "western",
+  "disposition": "Unruffled",
+  "before": "An eel fisher on a slow lowland river",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A single knotted rope cord sits loosely round his left ankle, tied to nothing.",
+  "jobPiece": "a wicker eel trap",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-2",
+  "name": "Roman sponge-diver thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, soft-voiced Roman sponge diver who gathers from the seabed and obeys without a word.",
+  "personality": "gentle, quiet, obedient, strong, kind",
+  "expression": "a soft, shy smile with lowered eyes",
+  "face": "a Roman face with fair, salt-flushed skin, a broad high-bridged nose, full cheeks and a wide, kind mouth; wet dark curls down to the neck and a dense dark beard; large, gentle sea-green eyes under thick brows",
+  "body": "bear",
+  "bodyText": "huge, heavy build with massive rounded shoulders, a deep broad chest, a big solid belly and thick thighs; fair skin flushed pink by salt and sun over the shoulders",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth",
+  "clothes": "a faded deep-blue cotton diving breechclout, snug and worn thin at the edges, a flat belt of knotted tan net with nothing hanging from it, a chipped coral-coloured shell armband round one upper arm, bare chest, belly and legs, bare feet",
+  "palette": [
+   [
+    "faded deep blue",
+    "#3f6079"
+   ],
+   [
+    "net tan",
+    "#b59d74"
+   ],
+   [
+    "coral",
+    "#bd7360"
+   ]
+  ],
+  "kit": "a tan net bag full of round yellow sea sponges",
+  "variant": "net sponge bag",
+  "work": "Survival: dives for sponges, shellfish and seaweed",
+  "heritage": "roman",
+  "skin": "fair, salt-flushed",
+  "dress": "western",
+  "disposition": "Docile",
+  "before": "A deep-water sponge diver from a fishing island",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A broad, rough dark iron cuff lined with raw hide sits on each wrist, with no chain between them.",
+  "jobPiece": "a net bag of sponges",
+  "keepsake": "",
+  "lowerGarment": "a faded deep-blue cotton diving breechclout, snug and worn thin at the edges"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-3",
+  "name": "European stag-hunter thrall",
+  "archetypeFamily": "showman",
+  "twist": "A boastful European stag hunter who tells grand hunting tales and happily provides his master's table.",
+  "personality": "boastful, cheerful, generous, bold, willing",
+  "expression": "a broad, proud grin with one brow raised",
+  "face": "a European face with fair, ruddy skin, high cheekbones, a bold straight nose and laugh lines at the eyes; thick auburn hair swept back from the forehead, a bold pointed moustache and a neat chin beard; bright hazel eyes",
+  "body": "bara",
+  "bodyText": "massive, sculpted build with a huge chest, heavy arms, a tight waist with hard abs and powerful thighs; fair, ruddy skin, pinker at the neck and forearms",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "cavalry, hussar-cut jacket",
+  "clothes": "a short hunting-green hussar-cut wool jacket with rows of dull gold lacing across the chest, buttoned tight but torn at one shoulder seam, its high collar folded open and its cuffs frayed, close tan riding breeches splashed with mud, scuffed tall brown boots",
+  "palette": [
+   [
+    "hunting green",
+    "#476046"
+   ],
+   [
+    "dull gold",
+    "#b0914c"
+   ],
+   [
+    "tan",
+    "#a98a62"
+   ]
+  ],
+  "kit": "a curved hunting horn with worn brass bands",
+  "variant": "curved hunting horn",
+  "work": "Survival: hunts deer and boar for the master's table",
+  "heritage": "european",
+  "skin": "fair, ruddy",
+  "dress": "northern",
+  "disposition": "Willing",
+  "before": "The chief stag hunter of a forest lord",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A broad flat band of rough dark iron is closed round his neck as a collar, its front smooth and plain all the way round, with no chain.",
+  "jobPiece": "a curved hunting horn",
+  "keepsake": "a carved antler button on a tan cord round one wrist"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-4",
+  "name": "European smugglers'-guide thrall",
+  "archetypeFamily": "sly rogue",
+  "twist": "A quick European smugglers' guide who knows every hidden path and never reveals the best one.",
+  "personality": "quick, sly, observant, charming, secretive",
+  "expression": "a crooked, knowing smile and a sidelong look",
+  "face": "a European face with fair skin, a lean jaw, a narrow, slightly hooked nose, sharp cheekbones and a crooked smile; uneven black-brown hair falling over the brow from under a hood; clever amber-hazel eyes under slanted brows",
+  "body": "hunk",
+  "bodyText": "compact, agile muscular build with square shoulders, a firm chest, a narrow waist and strong climber's legs; fair skin on the neck, forearms and hands",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "fitted hooded tunic",
+  "clothes": "a dusk-brown hooded tunic to the hip, patched at the elbows with smoke-blue cloth and bound snug round chest and waist with thin crossed cords, the sleeves pushed up to the elbow, close moss-green trousers, shins wrapped in smoke-blue cloth strips, soft flat shoes",
+  "palette": [
+   [
+    "dusk brown",
+    "#5f5048"
+   ],
+   [
+    "moss",
+    "#6b7350"
+   ],
+   [
+    "smoke blue",
+    "#6c7c8a"
+   ]
+  ],
+  "kit": "a tied bundle of wild garlic with long green leaves and white bulbs",
+  "variant": "wild garlic bundle",
+  "work": "Survival: forages wild garlic, roots and herbs",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Schemer",
+  "before": "A guide for smugglers over the border hills",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "Coarse rope is wound round each wrist with a short slack length between them, and a rough iron cuff on each ankle is joined to the other by a short chain.",
+  "jobPiece": "a bundle of wild garlic",
+  "keepsake": "a worn round bone compass case on a cord at his neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-5",
+  "name": "Roman legion-scout thrall",
+  "archetypeFamily": "blind loyalist",
+  "twist": "An unswerving Roman scout who gathers, tracks and returns because his commander's word is enough.",
+  "personality": "loyal, steadfast, disciplined, serious, trusting",
+  "expression": "a steady, certain gaze, mouth firm",
+  "face": "a Roman face with fair, weathered skin, a strong straight nose, a broad square jaw, clean-shaven, and a firm, full mouth; very short dark blond hair lying flat; unwavering grey eyes under straight brows",
+  "body": "bara",
+  "bodyText": "powerful, sculpted build with very broad shoulders, a thick chest, hard abs and heavy marcher's calves; fair skin weathered on the neck, forearms and knees",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "caped tunic",
+  "clothes": "a heavy fog-brown wool cape to the knee, pinned at one shoulder with a plain wooden pin, its edge ragged, over a straight faded-red wool tunic to the knee with short sleeves, a plain dark-green cloth belt, calves bound in dark-green cloth, worn strapped sandals",
+  "palette": [
+   [
+    "fog brown",
+    "#857767"
+   ],
+   [
+    "faded red",
+    "#8d4b40"
+   ],
+   [
+    "dark green",
+    "#4c5a45"
+   ]
+  ],
+  "kit": "a drawstring cloth pouch full of freshly gathered green herbs",
+  "variant": "herb pouch",
+  "work": "Survival: gathers healing herbs and tracks game",
+  "heritage": "roman",
+  "skin": "fair, weathered",
+  "dress": "western",
+  "disposition": "Blind loyalty",
+  "before": "A forward scout for a Roman legion commander",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a pouch of gathered herbs",
+  "keepsake": ""
+ }
+]

@@ -1,0 +1,884 @@
+[
+ {
+  "id": "leadership-3",
+  "name": "Japanese lamellar drill captain",
+  "twist": "A dignified Japanese drill captain who speaks rarely and leads every exercise from the front.",
+  "job": "Leadership (work skill)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "lamellar cuirass over clothes",
+   "clothes": "a fitted iron-blue lamellar cuirass laced with dark red cord, with a broad wolf-grey fur collar, over a knee-length belted blue wool tunic with dark red woven hems, plain iron forearm guards, a wide leather belt, fitted grey wool trousers and fur-topped leather boots",
+   "palette": [
+    [
+     "iron blue",
+     "#3c5873"
+    ],
+    [
+     "wolf grey",
+     "#a7a59f"
+    ],
+    [
+     "dark red",
+     "#7b1a1a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "lamellar cuirass over clothes",
+   "clothes": "a fitted iron-blue lamellar cuirass laced with dark red cord, with a broad wolf-grey fur collar, over a knee-length belted blue wool tunic with dark red woven hems, plain iron forearm guards, a wide leather belt, fitted grey wool trousers and fur-topped leather boots",
+   "palette": [
+    [
+     "iron blue",
+     "#3c5873"
+    ],
+    [
+     "wolf grey",
+     "#a7a59f"
+    ],
+    [
+     "dark red",
+     "#7b1a1a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "intimidation-5",
+  "name": "Japanese silver-streaked gate guard",
+  "twist": "A weary Japanese gate guard whose distant stare makes even drunk soldiers lower their voices.",
+  "job": "Intimidation (work skill)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "worn samurai half-armour",
+   "clothes": "an old samurai cuirass of rust-brown iron plates laced with faded indigo cord, with matching laced thigh guards and a single shoulder plate on the left; beneath it a washed-out indigo kimono with sleeves tied back, the collar loose at the throat, pale straw-coloured trousers gathered into cloth shin wraps, iron-backed hand guards and straw sandals",
+   "palette": [
+    [
+     "faded indigo",
+     "#5a6687"
+    ],
+    [
+     "rusted iron",
+     "#7a4b36"
+    ],
+    [
+     "pale straw",
+     "#dcd0a8"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "worn samurai half-armour",
+   "clothes": "an old samurai cuirass of rust-brown iron plates laced with faded indigo cord, with matching laced thigh guards and a single shoulder plate on the left; beneath it a washed-out indigo kimono with sleeves tied back, the collar loose at the throat, pale straw-coloured trousers gathered into cloth shin wraps, iron-backed hand guards and straw sandals",
+   "palette": [
+    [
+     "faded indigo",
+     "#5a6687"
+    ],
+    [
+     "rusted iron",
+     "#7a4b36"
+    ],
+    [
+     "pale straw",
+     "#dcd0a8"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "two-handed-heavy-1",
+  "name": "Japanese iron-club rear guard",
+  "twist": "A solemn Japanese warrior who guards the rear with a giant studded club and never retreats.",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "samurai armour, bare upper arms",
+   "clothes": "a black lacquered samurai cuirass laced with crimson cord and shaped to the waist, wide square shoulder plates edged in aged gold, upper arms bare above black armoured sleeves that start at the elbow, a laced plate skirt over fitted black trousers, lacquered shin guards and black split-toed boots",
+   "palette": [
+    [
+     "lacquer black",
+     "#1a1718"
+    ],
+    [
+     "cord crimson",
+     "#b3202e"
+    ],
+    [
+     "aged gold",
+     "#a98a4a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "samurai armour, bare upper arms",
+   "clothes": "a black lacquered samurai cuirass laced with crimson cord and shaped to the waist, wide square shoulder plates edged in aged gold, upper arms bare above black armoured sleeves that start at the elbow, a laced plate skirt over fitted black trousers, lacquered shin guards and black split-toed boots",
+   "palette": [
+    [
+     "lacquer black",
+     "#1a1718"
+    ],
+    [
+     "cord crimson",
+     "#b3202e"
+    ],
+    [
+     "aged gold",
+     "#a98a4a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "polearm-3",
+  "name": "Chinese crescent-blade general",
+  "twist": "A commanding Chinese general who raises her great-bladed polearm and steadies the whole line.",
+  "job": "Polearm (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "mountain-scale general's armour",
+   "clothes": "a fitted cuirass of interlocking gilded mountain scales with rounded shoulder guards over jade-white silk sleeves gathered into gilded bracers, a broad belt with a bronze lion-face buckle, a general's-red battle skirt split at both sides to mid-thigh over short jade-white trousers, and gilded greaves over red boots; a glimpse of thigh shows at the splits",
+   "palette": [
+    [
+     "gilded scale",
+     "#d6a02c"
+    ],
+    [
+     "general's red",
+     "#a3191f"
+    ],
+    [
+     "jade white",
+     "#dcebe0"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "mountain-scale general's armour",
+   "clothes": "a fitted cuirass of interlocking gilded mountain scales with rounded shoulder guards over jade-white silk sleeves gathered into gilded bracers, a broad belt with a bronze lion-face buckle, a general's-red battle skirt split at both sides to mid-thigh over short jade-white trousers, and gilded greaves over red boots; a glimpse of thigh shows at the splits",
+   "palette": [
+    [
+     "gilded scale",
+     "#d6a02c"
+    ],
+    [
+     "general's red",
+     "#a3191f"
+    ],
+    [
+     "jade white",
+     "#dcebe0"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "weapon-and-shield-1",
+  "name": "Korean palace shield guard",
+  "twist": "A silent Korean palace guard who stands behind her round shield like a closed gate.",
+  "job": "Weapon and shield (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "brigandine coat",
+   "clothes": "a knee-length brigandine coat of maroon cloth set with rows of small brass-studded plates, shaped at the waist by a dark maroon belt, over a grey-blue high-collared underrobe and grey-blue trousers; brass-edged plated arm guards, black leather boots, and a low rounded maroon helmet with a brass rim, open at the face, with a short grey-blue plume",
+   "palette": [
+    [
+     "brigandine maroon",
+     "#6a2420"
+    ],
+    [
+     "brass stud",
+     "#cda349"
+    ],
+    [
+     "clear grey-blue",
+     "#8fb8e0"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "brigandine coat",
+   "clothes": "a knee-length brigandine coat of maroon cloth set with rows of small brass-studded plates, shaped at the waist by a dark maroon belt, over a grey-blue high-collared underrobe and grey-blue trousers; brass-edged plated arm guards, black leather boots, and a low rounded maroon helmet with a brass rim, open at the face, with a short grey-blue plume",
+   "palette": [
+    [
+     "brigandine maroon",
+     "#6a2420"
+    ],
+    [
+     "brass stud",
+     "#cda349"
+    ],
+    [
+     "clear grey-blue",
+     "#8fb8e0"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "bow-2",
+  "name": "Korean noble huntress",
+  "twist": "A noble Korean huntress who never misses and considers anything less to be bad manners.",
+  "job": "Bow (Ranged fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "leaf-plated breastplate over a short gown",
+   "clothes": "a bright silver breastplate of overlapping leaf-shaped plates, shaped to the waist, with one small leaf pauldron; under it a short emerald riding gown with close long sleeves and a flared pleated skirt to mid-thigh; opaque royal plum stockings, slim silver greaves over emerald boots, and a short plum shoulder cape held by a silver leaf clasp",
+   "palette": [
+    [
+     "emerald",
+     "#0f8a56"
+    ],
+    [
+     "bright silver",
+     "#d2dae2"
+    ],
+    [
+     "royal plum",
+     "#642a66"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "leaf-plated breastplate over a short gown",
+   "clothes": "a bright silver breastplate of overlapping leaf-shaped plates, shaped to the waist, with one small leaf pauldron; under it a short emerald riding gown with close long sleeves and a flared pleated skirt to mid-thigh; opaque royal plum stockings, slim silver greaves over emerald boots, and a short plum shoulder cape held by a silver leaf clasp",
+   "palette": [
+    [
+     "emerald",
+     "#0f8a56"
+    ],
+    [
+     "bright silver",
+     "#d2dae2"
+    ],
+    [
+     "royal plum",
+     "#642a66"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "crossbow-3",
+  "name": "Japanese one-eyed siege-crossbow veteran",
+  "twist": "A one-eyed Japanese veteran who teaches young crossbow crews roughly and worries about them privately.",
+  "job": "Crossbow (Ranged fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "battered iron cuirass over a kimono",
+   "clothes": "a dented old-iron cuirass of riveted plates, shaped to the waist, with one large iron shoulder plate on the left, over a tea-brown kimono with its right sleeve tied up to bare the forearm and its hem hitched to the knee, a dull green cloth sash, dull green trousers bound into iron-splinted shin guards, worn brown leather gloves and straw sandals over dark split-toed socks",
+   "palette": [
+    [
+     "old iron",
+     "#5c6165"
+    ],
+    [
+     "tea brown",
+     "#8c6640"
+    ],
+    [
+     "dull green",
+     "#6f8262"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "battered iron cuirass over a kimono",
+   "clothes": "a dented old-iron cuirass of riveted plates, shaped to the waist, with one large iron shoulder plate on the left, over a tea-brown kimono with its right sleeve tied up to bare the forearm and its hem hitched to the knee, a dull green cloth sash, dull green trousers bound into iron-splinted shin guards, worn brown leather gloves and straw sandals over dark split-toed socks",
+   "palette": [
+    [
+     "old iron",
+     "#5c6165"
+    ],
+    [
+     "tea brown",
+     "#8c6640"
+    ],
+    [
+     "dull green",
+     "#6f8262"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "ranged-unorthodox-3",
+  "name": "Chinese boomerang survivor",
+  "twist": "A hardened Chinese survivor who throws a heavy returning boomerang and catches it without looking.",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "mismatched half-plate over sleeveless hide",
+   "clothes": "a burnt umber hide jerkin, sleeveless and laced firmly to the collarbone, under one large riveted iron shoulder plate and one smaller ridged one; unmatched patched-iron thigh plates strapped over fitted umber hide trousers, a thick sand-yellow cloth sash under an iron-buckled belt, one heavy leather catching glove and iron-toed boots; muscular upper arms bare",
+   "palette": [
+    [
+     "patched iron",
+     "#6a6d6a"
+    ],
+    [
+     "burnt umber",
+     "#7c3f22"
+    ],
+    [
+     "sand yellow",
+     "#e1c16e"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "mismatched half-plate over sleeveless hide",
+   "clothes": "a burnt umber hide jerkin, sleeveless and laced firmly to the collarbone, under one large riveted iron shoulder plate and one smaller ridged one; unmatched patched-iron thigh plates strapped over fitted umber hide trousers, a thick sand-yellow cloth sash under an iron-buckled belt, one heavy leather catching glove and iron-toed boots; muscular upper arms bare",
+   "palette": [
+    [
+     "patched iron",
+     "#6a6d6a"
+    ],
+    [
+     "burnt umber",
+     "#7c3f22"
+    ],
+    [
+     "sand yellow",
+     "#e1c16e"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "draconic-1",
+  "name": "Chinese azure-dragon princess",
+  "twist": "An imperious Chinese dragon princess who commands her azure spirit like a favourite servant.",
+  "job": "Draconic (Spirit fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "scale breastplate over a silk gown",
+   "clothes": "a polished azure scale breastplate with a pearl-white collar edge and layered azure scale pauldrons over a sleeveless pearl silk gown, a wide imperial red sash at the waist, the long skirt split to mid-thigh on both sides over white silk shorts, azure scale bracers and red knee boots with scale shin guards",
+   "palette": [
+    [
+     "azure scale",
+     "#1f8ac9"
+    ],
+    [
+     "pearl",
+     "#f3f1ee"
+    ],
+    [
+     "imperial red",
+     "#cf1f2c"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "scale breastplate over a silk gown",
+   "clothes": "a polished azure scale breastplate with a pearl-white collar edge and layered azure scale pauldrons over a sleeveless pearl silk gown, a wide imperial red sash at the waist, the long skirt split to mid-thigh on both sides over white silk shorts, azure scale bracers and red knee boots with scale shin guards",
+   "palette": [
+    [
+     "azure scale",
+     "#1f8ac9"
+    ],
+    [
+     "pearl",
+     "#f3f1ee"
+    ],
+    [
+     "imperial red",
+     "#cf1f2c"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "animal-companion-3",
+  "name": "Chinese snow-leopard mountain fighter",
+  "twist": "A taciturn Chinese mountain fighter who hunts beside a snow leopard and moves as quietly.",
+  "job": "Animal companion (Spirit fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "sleeveless bone-plated hide cuirass",
+   "clothes": "a sleeveless mountain grey hide cuirass, fitted and covered in overlapping rows of pale bone plates, thick grey-white fur over both shoulders, bare upper arms, bone-plated hide bracers, a deep glacier blue wool waist wrap with bone beads, close grey hide trousers, blue cloth leg wraps and fur-topped boots",
+   "palette": [
+    [
+     "mountain grey",
+     "#90989c"
+    ],
+    [
+     "bone plate",
+     "#e6dcc3"
+    ],
+    [
+     "deep glacier blue",
+     "#2c5670"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "non-revealing, body-hugging",
+   "clothingSubtype": "sleeveless bone-plated hide cuirass",
+   "clothes": "a sleeveless mountain grey hide cuirass, fitted and covered in overlapping rows of pale bone plates, thick grey-white fur over both shoulders, bare upper arms, bone-plated hide bracers, a deep glacier blue wool waist wrap with bone beads, close grey hide trousers, blue cloth leg wraps and fur-topped boots",
+   "palette": [
+    [
+     "mountain grey",
+     "#90989c"
+    ],
+    [
+     "bone plate",
+     "#e6dcc3"
+    ],
+    [
+     "deep glacier blue",
+     "#2c5670"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "spirit-unorthodox-1",
+  "name": "Japanese ancestor-armour spirit fighter",
+  "twist": "An admiring Japanese who copies her heroic ancestor and fights with the old warrior's spirit armour.",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "half-plate over fitted clothes",
+   "clothes": "a polished steel cuirass with leaf-shaped edges and slim steel arm plates over a fitted spirit-blue long-sleeved tunic split at the sides, close blue trousers, a banner-orange waist sash and steel-capped boots",
+   "palette": [
+    [
+     "spirit blue",
+     "#5fa8f5"
+    ],
+    [
+     "polished steel",
+     "#c9d1d6"
+    ],
+    [
+     "banner orange",
+     "#f58a2e"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "half-plate over fitted clothes",
+   "clothes": "a polished steel cuirass with leaf-shaped edges and slim steel arm plates over a fitted spirit-blue long-sleeved tunic split at the sides, close blue trousers, a banner-orange waist sash and steel-capped boots",
+   "palette": [
+    [
+     "spirit blue",
+     "#5fa8f5"
+    ],
+    [
+     "polished steel",
+     "#c9d1d6"
+    ],
+    [
+     "banner orange",
+     "#f58a2e"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "two-handed-heavy-2",
+  "name": "Korean slab-greatsword bruiser",
+  "twist": "A cheerful Korean who fights with a greatsword as big as herself and a wide smile.",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skimpy",
+   "clothingSubtype": "two-piece with battle kilt",
+   "clothes": "a structured leaf-green hide top with riveted iron cups and broad shoulder straps, bare midriff and arms, a heavy iron-ringed belt hung at the sides with carved tusks and bright orange tassels, a short pleated green hide battle kilt over snug dark shorts, bare thighs, iron-capped knee boots and one iron forearm guard",
+   "palette": [
+    [
+     "leaf green",
+     "#58a83a"
+    ],
+    [
+     "iron",
+     "#596068"
+    ],
+    [
+     "bright orange",
+     "#ff8b1f"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate: massive green war plate, orcish dress",
+   "clothes": "a full suit of thick iron plate enamelled leaf green with raw iron rims and big round rivets: a deep breastplate shaped to her full bust, three broad belly bands buckled shut at both sides, huge domed shoulder plates, fully plated arms and wide gauntlets, a short skirt of heavy square iron plates over plated thighs, round spiked knee guards and iron-capped plate boots; bright orange padding shows at the joints and two orange tassels hang at the sides of the belt; covered from neck to toe",
+   "palette": [
+    [
+     "leaf green",
+     "#58a83a"
+    ],
+    [
+     "iron",
+     "#596068"
+    ],
+    [
+     "bright orange",
+     "#ff8b1f"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "dual-wield-1",
+  "name": "Japanese twin-sword shadow agent",
+  "twist": "An expressionless Japanese shadow agent who uses twin short swords and leaves no sound behind.",
+  "job": "Dual wield (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skintight",
+   "clothingSubtype": "wrapped cloth, ninja garb",
+   "clothes": "shadow-grey cloth wound close around the torso over a fitted sleeveless tunic, a muted purple waist sash, opaque grey leggings bound with purple cords at thigh and shin, fine dark mesh sleeves showing the pale arms, steel-white hand guards, a short purple scarf at the throat and soft split-toed boots",
+   "palette": [
+    [
+     "shadow grey",
+     "#3a3d4a"
+    ],
+    [
+     "muted purple",
+     "#6b5a8e"
+    ],
+    [
+     "steel white",
+     "#d3d9df"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "padded armour: hexagon-quilted ninja jack, eastern dress",
+   "clothes": "a sleeveless shadow-grey padded jack stitched all over in small raised hexagons, fitted close from a high collar to the hip and buckled shut down the left side with four flat steel-white buckles, a short split skirt of the same hexagon padding, a muted purple sash wound flat at the waist, fine dark mesh sleeves showing the pale arms, padded grey forearm guards with steel-white hand plates, close grey leggings with hexagon-quilted knee guards, a short purple scarf at the throat and soft split-toed boots",
+   "palette": [
+    [
+     "shadow grey",
+     "#3a3d4a"
+    ],
+    [
+     "muted purple",
+     "#6b5a8e"
+    ],
+    [
+     "steel white",
+     "#d3d9df"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "polearm-1",
+  "name": "Korean crescent-spear outlaw",
+  "twist": "A rowdy Korean outlaw who leads with a crescent spear and never abandons her band.",
+  "job": "Polearm (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "revealing",
+   "clothingSubtype": "dress with a laced cleavage window and side split",
+   "clothes": "a sleeveless knee-length dress of shaggy fur-grey hide with a deep neckline laced in wild cherry cord, split up one side to mid-thigh over close moss-gold wool leggings, a wide cherry-red cloth belt strung with bone beads, grey hide wrist wraps and fur-topped ankle boots; arms, shoulders and cleavage bare",
+   "palette": [
+    [
+     "fur grey",
+     "#8a857f"
+    ],
+    [
+     "wild cherry",
+     "#d11f4f"
+    ],
+    [
+     "moss gold",
+     "#b5a52a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "studded leather: fur-collared outlaw's armour with a flared skirt, wolfkin dress",
+   "clothes": "a sleeveless wild-cherry red leather cuirass set with diamond patterns of round moss-gold brass studs, shaped to her bust and waist and buckled shut up the front with five broad straps, a small cleavage opening below a thick fur-grey collar, a flared studded leather skirt to mid-thigh, a wide grey hide belt strung with bone beads, one studded shoulder cap on the right, long studded forearm guards, bare upper arms and thighs, and tall grey hide boots with fur tops and studded shin guards",
+   "palette": [
+    [
+     "fur grey",
+     "#8a857f"
+    ],
+    [
+     "wild cherry",
+     "#d11f4f"
+    ],
+    [
+     "moss gold",
+     "#b5a52a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "two-handed-graceful-3",
+  "name": "Japanese wandering glaive ronin",
+  "twist": "A carefree Japanese ronin who wanders from war to war with a long glaive and no master.",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "non-revealing, body-hugging",
+   "clothingSubtype": "fitted travelling tunic and trousers",
+   "clothes": "a close-fitting sleeveless linen tunic in sun-bleached blue with a high notched neckline and a faded sand-coloured woven border, ending at the upper thigh, a wide dusk-red sash wound several times around the waist, fitted desert-sand cotton trousers, worn leather forearm wraps and flat strapped leather sandals",
+   "palette": [
+    [
+     "sun-bleached blue",
+     "#93b8c9"
+    ],
+    [
+     "desert sand",
+     "#dcb77b"
+    ],
+    [
+     "dusk red",
+     "#9c3b33"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "hardened-leather lamellar: desert traveller's laced armour, southern dress",
+   "clothes": "a sleeveless desert-sand cuirass of long, upright hardened-leather plates laced in close rows with dusk-red cord, shaped to her full bust and waist and buckled shut down the right side, with a low square neckline over a sun-bleached blue linen undershirt, two laced leather panels guarding the hips, a wide dusk-red sash wound around the waist, bare shoulders, worn leather forearm guards, fitted sun-bleached blue cotton trousers, laced leather shin guards and flat strapped sandals",
+   "palette": [
+    [
+     "sun-bleached blue",
+     "#93b8c9"
+    ],
+    [
+     "desert sand",
+     "#dcb77b"
+    ],
+    [
+     "dusk red",
+     "#9c3b33"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "single-weapon-2",
+  "name": "Japanese katana attendant",
+  "twist": "A timid Japanese attendant who draws her katana faster than she can finish a greeting.",
+  "job": "Single weapon (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "uniform, plain",
+   "clothingSubtype": "steward's tabard-coat over wide trousers",
+   "clothes": "a loose dove-grey wool steward's tabard-coat to the knee, with a plain round neck, straight panels front and back closed down each side with three leaf-teal cloth ties, and long, roomy white sleeves gathered into buttoned cuffs; wide white cotton trousers falling straight to the ankle, a leaf-teal band along the coat's hem and flat grey felt shoes; only the face, neck and hands show",
+   "palette": [
+    [
+     "dove grey",
+     "#a9adb5"
+    ],
+    [
+     "white",
+     "#fcfcfc"
+    ],
+    [
+     "leaf teal",
+     "#357f78"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "boiled-leather cuirass: smooth lacquered samurai leather, eastern dress",
+   "clothes": "a smooth, rounded boiled-leather samurai cuirass lacquered dove grey, plain across the chest and belly and strapped shut under the right arm with two small buckles, a hanging skirt of seven separate grey leather panels laced with leaf-teal cord, small square leather shoulder guards, a white kimono beneath with a neat crossed collar and full sleeves gathered into laced grey leather forearm guards, wide white trousers tucked into grey leather shin guards, white split-toed socks and straw sandals; only the face, neck and hands show",
+   "palette": [
+    [
+     "dove grey",
+     "#a9adb5"
+    ],
+    [
+     "white",
+     "#fcfcfc"
+    ],
+    [
+     "leaf teal",
+     "#357f78"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "holy-2",
+  "name": "Japanese white-plate paladin",
+  "twist": "A calm Japanese paladin who places herself before the blow and never mentions it afterwards.",
+  "job": "Holy (Spirit fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "paladin half-plate",
+   "clothes": "slim white half-plate edged in pale brass: a smooth fitted breastplate, small rounded shoulder plates, slender gauntlets and plated knee-high boots, over a close cobalt-blue quilted tunic and white fitted breeches, with a cobalt-blue tabard-cape hanging only behind from the shoulders to the calves",
+   "palette": [
+    [
+     "paladin white",
+     "#e8eef5"
+    ],
+    [
+     "cobalt blue",
+     "#1f49a0"
+    ],
+    [
+     "pale brass",
+     "#dcc48a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate: slender white paladin's plate, western dress",
+   "clothes": "a full suit of white-enamelled knight's plate with fine upright ridges and pale brass edges: a closed breastplate tapering to a narrow waist, jointed belly plates buckled at the sides, a high plate collar, small layered shoulder plates, fully plated arms and slender gauntlets, a short skirt of pointed white plates, long plated legs with winged brass knee guards and pointed plate boots; cobalt-blue quilting shows at the joints and a cobalt-blue cape hangs behind from the shoulders to the calves; covered from neck to toe",
+   "palette": [
+    [
+     "paladin white",
+     "#e8eef5"
+    ],
+    [
+     "cobalt blue",
+     "#1f49a0"
+    ],
+    [
+     "pale brass",
+     "#dcc48a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "elemental-4",
+  "name": "Korean eruption berserker",
+  "twist": "A soft-spoken Korean who loses herself when earth, fire and storm wake in her blood.",
+  "job": "Elemental (Magic fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "iron pauldrons over hide",
+   "clothes": "two heavy basalt-dark iron pauldrons joined by a riveted iron collar over a thick laced hide bodice that ends below the ribs, bare midriff, a broad iron belt plate on a lava-red sash, a knee-length dark hide battle skirt split at both sides over fitted storm-teal breeches, iron-capped hide boots, bare upper arms and dark hide bracers",
+   "palette": [
+    [
+     "basalt",
+     "#3b3a3e"
+    ],
+    [
+     "lava",
+     "#f2481b"
+    ],
+    [
+     "storm teal",
+     "#2f8f9d"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "mail: heavy ring-mail dress with iron pauldrons, orcish dress",
+   "clothes": "a sleeveless mail dress of thick, heavy basalt-dark iron rings, crossed by jagged bands of lava-red lacquered rings, close over the chest and belly from a riveted iron collar to a ragged hem at mid-thigh and buckled shut at both shoulders, two heavy basalt-dark iron pauldrons, a broad iron belt plate on a lava-red sash, bare upper arms, dark iron forearm guards, fitted storm-teal breeches and iron-capped hide boots with ridged iron shin plates",
+   "palette": [
+    [
+     "basalt",
+     "#3b3a3e"
+    ],
+    [
+     "lava",
+     "#f2481b"
+    ],
+    [
+     "storm teal",
+     "#2f8f9d"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ }
+]

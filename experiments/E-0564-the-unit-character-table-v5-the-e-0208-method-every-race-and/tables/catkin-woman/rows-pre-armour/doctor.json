@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-1",
+  "name": "Catkin healing-bath keeper",
+  "archetypeFamily": "onee-san",
+  "twist": "A gentle, teasing catkin who runs the healing baths and soaks every ache away.",
+  "personality": "warm, teasing, capable, unhurried",
+  "expression": "a soft, knowing smile with half-lowered eyes",
+  "face": "a mature adult face with warm peach skin and a light flush from the steam, full lips, a soft rounded jaw, long-lashed aqua eyes with slit pupils, dark blue-green hair pinned up high with damp strands loose at the neck and temples, cream cat ears with darker seal-brown points",
+  "body": "voluptuous",
+  "bodyText": "tall and voluptuous, a very full bust, wide hips, soft strong thighs, smooth peach skin, a cream cat tail with a seal-brown tip",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder wrap dress with a slit",
+  "clothes": "a jade-green wrapped bath dress of thick cotton, folded firmly across the chest with both shoulders bare, a wide camellia-red sash knotted at the waist, the calf-length skirt open at one side to mid-thigh, cedar-brown wooden sandals and a cedar hairpin",
+  "palette": [
+   [
+    "bath jade",
+    "#4fb58e"
+   ],
+   [
+    "camellia",
+    "#c9284a"
+   ],
+   [
+    "cedar",
+    "#8a5a3a"
+   ]
+  ],
+  "kit": "a long-handled cedar bath ladle and a small lidded wooden tub of healing salts",
+  "variant": "healing baths",
+  "work": "Doctor: runs the bathhouse's healing baths, mixing salts and herbs into hot water to ease sore muscles and stiff joints"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-2",
+  "name": "Catkin bone anatomist",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A bookish catkin anatomist who prefers bones to conversation and knows the name of each.",
+  "personality": "bookish, reclusive, precise, blunt",
+  "expression": "an absorbed, slightly sleepy stare",
+  "face": "a narrow adult face with pale skin, high cheekbones, a pointed chin and faint shadows under the eyes, olive-green eyes with slit pupils behind round thin-rimmed spectacles, tousled short dark green hair falling over the brow, upright grey cat ears",
+  "body": "slender",
+  "bodyText": "slender and long-limbed, long legs, a narrow waist, light muscle, pale skin, a slim grey cat tail",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "high-cut leotard with stockings under an open coat",
+  "clothes": "a black long-sleeved, high-necked leotard of thick matt knit, opaque black thigh-high stockings with a band of bare thigh above them, a long surgeon's-green linen coat worn open with deep pockets and bone-coloured buttons and cuffs, flat black ankle boots",
+  "palette": [
+   [
+    "bone",
+    "#e7dcc1"
+   ],
+   [
+    "surgeon's green",
+    "#5f8f80"
+   ],
+   [
+    "black",
+    "#0b0b0f"
+   ]
+  ],
+  "kit": "a fine steel bone probe and a roll of parchment charts with ink pictures of bones, no writing",
+  "variant": "bone anatomy",
+  "work": "Doctor: examines broken and badly healed bones in the infirmary and plans how each should be set"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-3",
+  "name": "Catkin veteran field medic",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A weary catkin field medic who lost too many friends and refuses to lose more.",
+  "personality": "weary, steadfast, protective, quiet",
+  "expression": "a tired, steady gaze with a faint, kind frown",
+  "face": "a strong adult face with warm brown skin, a straight broad nose, firm full lips and heavy dark brows, tired green eyes with slit pupils, black hair in a loose knot at the nape with strands falling along the cheeks, dark brown tabby cat ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm working forearms, warm brown skin, a dark brown striped tabby tail",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "military",
+  "clothingSubtype": "worn infantry medic's uniform",
+  "clothes": "a faded olive military tunic with brass buttons, the collar undone and the sleeves rolled above the elbow, a wide brown leather belt, a sturdy teal wool skirt to the knee, a dried-rose neckerchief, dark knee-high marching boots, neat mends at the hem and elbows",
+  "palette": [
+   [
+    "campaign olive",
+    "#6f7046"
+   ],
+   [
+    "medic's teal",
+    "#2f8a94"
+   ],
+   [
+    "dried rose",
+    "#c26a72"
+   ]
+  ],
+  "kit": "a plain leather satchel of clean rolled bandages and a small bone saw in a leather sheath",
+  "variant": "field medicine",
+  "work": "Doctor: receives the wounded at the infirmary, decides who needs help first, and splints and bandages them"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-4",
+  "name": "Catkin infirmary stitching nurse",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "An anxious catkin nurse who tangles her bandages but stitches wounds beautifully under pressure.",
+  "personality": "anxious, caring, clumsy, brave under pressure",
+  "expression": "a flustered, hopeful smile with raised brows and pink cheeks",
+  "face": "a soft heart-shaped adult face with fair, rosy skin, a small straight nose and a full lower lip, wide blue eyes with slit pupils, a light pink wavy bob to the jaw, grey cat ears folded forward",
+  "body": "curvy",
+  "bodyText": "a soft hourglass figure, a full bust, a clear waist, round hips, fair skin, a plush grey cat tail",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "nurse's dress",
+  "clothes": "a primrose-yellow cotton nurse's dress with a round white collar, short puffed sleeves and a full skirt below the knee, a cornflower-blue bib apron tied in a large bow at the back, a small plain primrose cap, rosewood-pink stockings and buttoned brown shoes",
+  "palette": [
+   [
+    "primrose yellow",
+    "#f7e27a"
+   ],
+   [
+    "cornflower blue",
+    "#5a82d8"
+   ],
+   [
+    "rosewood pink",
+    "#b5697a"
+   ]
+  ],
+  "kit": "an armful of white bandage rolls, one coming loose, and a small tin case of curved needles and silk thread",
+  "variant": "wound stitching",
+  "work": "Doctor: cleans and stitches wounds and changes dressings on the infirmary ward"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-5",
+  "name": "Catkin devoted private physician",
+  "archetypeFamily": "yandere",
+  "twist": "A devoted catkin physician who guards her one chosen patient and trusts nobody else near them.",
+  "personality": "devoted, possessive, meticulous, soft-spoken",
+  "expression": "a sweet, unblinking smile",
+  "face": "an elegant oval adult face with porcelain skin, a slim nose, a small beauty mark under the mouth and dark red lips, long wine-red eyes with slit pupils, straight dark plum hair to the chest with blunt bangs, sleek black cat ears",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, porcelain skin, a long sleek black cat tail",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted physician's jacket and slim skirt",
+  "clothes": "a mint-green physician's jacket cut close to the body, buttoned down one side with heart-red buttons, with a high closed collar and long narrow sleeves, a slim dark-grape skirt to the ankle with a short back slit, thin dark-grape gloves, heart-red heeled ankle boots",
+  "palette": [
+   [
+    "mint",
+    "#9fe0c0"
+   ],
+   [
+    "heart red",
+    "#c8102e"
+   ],
+   [
+    "dark grape",
+    "#3a1d45"
+   ]
+  ],
+  "kit": "a small silver tray with one stoppered red medicine bottle with a blank label, and a polished silver spoon",
+  "variant": "bedside medicine",
+  "work": "Doctor: prepares and gives each dose of medicine in the infirmary and watches over long recoveries"
+ }
+]

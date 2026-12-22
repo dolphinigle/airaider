@@ -15,7 +15,7 @@
   "mark": "",
   "heightCm": 195,
   "bulge": "none",
-  "clothingFamily": "armored",
+  "clothingFamily": "armored, heavy",
   "clothingSubtype": "full plate, mantled",
   "clothes": "smooth pale bronze full plate with a broad rounded breastplate moulded to his chest, a sun-carved gorget, a long white wool mantle falling from both shoulders to the calves, dusk-violet padding showing at the elbows and knees, a dusk-violet belt, bare-headed",
   "palette": [
@@ -89,17 +89,17 @@
   "mark": "",
   "heightCm": 192,
   "bulge": "none",
-  "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "laced fitted tunic",
-  "clothes": "a sleeveless undyed oat linen tunic laced tight up both sides, straining over his chest and arms and falling to mid-thigh, a plain sorrow-green rope belt knotted at the hip, close-fitting sorrow-green wool breeches tucked into soft oat leather boots, candle-gold cloth wraps bound round both forearms",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "full plate, penitent's plate shaped like a monk's robe with a hooped steel skirt",
+  "clothes": "matt sorrow-green full plate covering him from neck to foot and shaped like a monk's robe, a smooth plain breastplate moulded to his broad chest and abs and buckled shut at both sides, a wide bell-shaped skirt of level steel hoops falling from the waist to the knees, a thick knotted rope belt sculpted in candle-gold metal around the middle, a broad round steel shoulder cape like a monk's cowl lying below his bare throat, full arm plates with one gauntlet on the right hand and the left hand bare, undyed oat quilted padding showing at the neck and elbows, plain green greaves and blunt plated boots",
   "palette": [
-   [
-    "undyed oat",
-    "#d8ccb0"
-   ],
    [
     "sorrow green",
     "#3f5f52"
+   ],
+   [
+    "undyed oat",
+    "#d8ccb0"
    ],
    [
     "candle gold",

@@ -1,0 +1,203 @@
+[
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-1",
+  "name": "Japanese bamboo cutter",
+  "archetypeFamily": "golden himbo",
+  "twist": "A sunny, simple Japanese who cuts bamboo all day and proudly carries home the biggest bundles.",
+  "personality": "sunny, simple, proud, generous",
+  "expression": "a wide, open grin",
+  "face": "a Japanese face with light tan skin, a strong square jaw, a short straight nose, thick straight brows and bright brown single-lidded eyes; black short spiky hair standing up over a twisted vermilion headband",
+  "body": "hunk",
+  "bodyText": "broad light tan chest and shoulders, firm abs, a narrow waist and strong, muscular thighs",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "short breeches with crossed straw braces",
+  "clothes": "short fitted bamboo-green cotton farm breeches rolled to mid-thigh, held up by two thick plaited straw braces that cross over his bare chest and end in small straw knots at the shoulders, a plain flat waistband with nothing hanging from it, a twisted vermilion headband, vermilion knee bands, bare arms and shins, plain straw shoes",
+  "palette": [
+   [
+    "bamboo green",
+    "#6fae3d"
+   ],
+   [
+    "straw",
+    "#e3c77a"
+   ],
+   [
+    "vermilion",
+    "#d8432b"
+   ]
+  ],
+  "kit": "a long fine-toothed bamboo saw and a short broad-bladed hatchet, with a roped bundle of green bamboo poles",
+  "variant": "bamboo saw",
+  "work": "Nature: cuts and bundles bamboo for the farm",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "lowerGarment": "short fitted bamboo-green cotton farm breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-2",
+  "name": "Korean persimmon grower",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A dry-witted Korean who grows persimmons and expects every harvest to disappoint him.",
+  "personality": "dry-witted, pessimistic, patient, quietly caring",
+  "expression": "a tired half-smile, one brow raised",
+  "face": "a Korean face with fair skin, a long narrow jaw, high flat cheekbones, a slim straight nose and tired grey-brown single-lidded eyes with faint shadows beneath; ash-brown shaggy hair to the chin, falling loosely across the forehead",
+  "body": "lean",
+  "bodyText": "long-limbed and lean, with fair skin, wiry forearms, a flat stomach and light, defined muscle",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "loose patched long coat",
+  "clothes": "a loose pond-teal cotton long coat crossed at the chest and patched in dusk purple, a ripe-persimmon cloth sash, wide dusk-purple trousers tied at the cuffs, plain straw shoes and a wide, low woven hat; only the face, neck and hands show",
+  "palette": [
+   [
+    "pond teal",
+    "#4f7f78"
+   ],
+   [
+    "ripe persimmon",
+    "#e2702a"
+   ],
+   [
+    "dusk purple",
+    "#54365e"
+   ]
+  ],
+  "kit": "a long wooden fruit-picking pole with a forked tip and a round wicker basket of ripe persimmons",
+  "variant": "fruit-picking pole",
+  "work": "Nature: grows and picks persimmons for the farm",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-3",
+  "name": "Chinese chrysanthemum breeder",
+  "archetypeFamily": "craftsman",
+  "twist": "A proud Chinese who breeds prize chrysanthemums and trusts only his own patient hands.",
+  "personality": "proud, patient, exacting, devoted",
+  "expression": "a focused gaze with a small, satisfied smile",
+  "face": "a Chinese face with light tan skin, broad cheekbones, a strong high-bridged nose, full lips and intent dark brown eyes under heavy arched brows; black hair pulled into a tight topknot and a short, neatly shaped black beard",
+  "body": "bara",
+  "bodyText": "massive light tan shoulders and arms, a huge thick chest, sculpted abs and heavy, powerful thighs",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug sleeveless knot-buttoned jacket",
+  "clothes": "a snug chrysanthemum-yellow sleeveless cotton jacket with a short standing collar, closed by plum knotted buttons and stretched across the chest, a broad pale-celadon cloth belt, close-fitting plum trousers rolled to mid-calf and flat black cloth shoes; the thick arms are bare",
+  "palette": [
+   [
+    "chrysanthemum yellow",
+    "#f0c02e"
+   ],
+   [
+    "plum",
+    "#5d2b52"
+   ],
+   [
+    "pale celadon",
+    "#bcd6c0"
+   ]
+  ],
+  "kit": "iron pruning shears with wide looped handles and glazed celadon flower pots of large yellow chrysanthemums",
+  "variant": "pruning shears",
+  "work": "Nature: breeds and prunes flowers for the garden",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-4",
+  "name": "Korean ginseng grower",
+  "archetypeFamily": "gentle giant",
+  "twist": "A big, tender Korean who tends the ginseng beds and gives the best roots to the sick.",
+  "personality": "tender, calm, generous, protective",
+  "expression": "a soft, warm smile",
+  "face": "a Korean face with light tan skin, a wide jaw, full cheeks, a broad soft nose and gentle warm brown eyes under thick, low brows; a dark brown bowl cut with a heavy, even fringe and soft stubble along the jaw",
+  "body": "musclegut",
+  "bodyText": "very broad and heavy, with light tan skin, big muscles, thick arms, a wide chest and a big round firm belly",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open jacket over a bare belly",
+  "clothes": "a short hemp-white wide-sleeved jacket hanging untied, sleeves pushed up to the elbows, loose earth-brown hemp trousers gathered at the ankles under a thick berry-red waist cord, and woven straw shoes; the chest and round belly are bare",
+  "palette": [
+   [
+    "hemp white",
+    "#ece4d0"
+   ],
+   [
+    "earth brown",
+    "#7b5236"
+   ],
+   [
+    "berry red",
+    "#b5263a"
+   ]
+  ],
+  "kit": "a short-handled two-pronged root-digging fork and a moss-lined basket of pale ginseng roots",
+  "variant": "root-digging fork",
+  "work": "Nature: tends and digs the farm's ginseng beds",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-5",
+  "name": "Japanese plum orchard keeper",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A modest Japanese who wanted only his quiet plum orchard and now feeds an army from it.",
+  "personality": "modest, dependable, kind, homesick",
+  "expression": "a shy, slightly weary smile",
+  "face": "a Japanese face with fair skin, a smooth oval jaw, a fine straight nose, a small mole under the left eye and soft hazel eyes with slightly drooping corners; dusty pink-brown tousled hair of medium length, curling over the ears and nape",
+  "body": "hunk",
+  "bodyText": "fair-skinned and well built, with a full firm chest, defined abs, rounded shoulders and strong forearms",
+  "mark": "",
+  "heightCm": 173,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open fur vest over a bare chest",
+  "clothes": "a thick wolf-grey fur vest worn open, a plum-blossom-pink woven scarf loose around the neck, a wide bark-brown belt sewn with bone beads, straight bark-brown hide trousers with pink side stitching and grey fur-topped boots; the chest, abs and arms are bare",
+  "palette": [
+   [
+    "wolf grey",
+    "#7c8288"
+   ],
+   [
+    "plum blossom pink",
+    "#e79bb0"
+   ],
+   [
+    "bark",
+    "#4b3a30"
+   ]
+  ],
+  "kit": "a small bone-handled grafting knife and slatted wooden crates of ripe plums",
+  "variant": "grafting knife",
+  "work": "Nature: grafts plum trees and harvests fruit for the farm",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "wolfkin"
+ }
+]

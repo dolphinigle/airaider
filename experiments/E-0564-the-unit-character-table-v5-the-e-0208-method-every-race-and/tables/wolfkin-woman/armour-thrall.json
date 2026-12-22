@@ -1,0 +1,247 @@
+[
+ {
+  "id": "thrall-intimidation-2",
+  "name": "Wolfkin fortress-captain thrall",
+  "twist": "A tired, distant wolfkin, once a fortress captain, who now trains pit fighters with quiet orders.",
+  "job": "Intimidation (top skill of a thrall)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "brigandine vest over a torn arming shirt",
+   "clothes": "a sleeveless brigandine vest of faded oxblood cloth riveted with dented, blackened steel plates, laced shut at both sides with worn hide cord; one battered blackened-steel pauldron on the left shoulder; a worn-bone linen arming shirt beneath, its sleeves ripped off above the elbow and its collar torn open at the throat; fitted faded oxblood wool breeches patched at the knees, scuffed dark hide boots; forearms and throat bare",
+   "palette": [
+    [
+     "blackened steel",
+     "#4a4c50"
+    ],
+    [
+     "faded oxblood",
+     "#7e3e3c"
+    ],
+    [
+     "worn bone",
+     "#cbbfa6"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A rough dark iron chain loops round each of her shoulders and through each armpit to a ring between her shoulder blades, a rough iron cuff closes on her left wrist and another on her right wrist, a riveted iron collar sits at her throat with a short chain hanging from its front, and iron fetters join her ankles."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "brigandine vest over a torn arming shirt",
+   "clothes": "a sleeveless brigandine vest of faded oxblood cloth riveted with dented, blackened steel plates, laced shut at both sides with worn hide cord; one battered blackened-steel pauldron on the left shoulder; a worn-bone linen arming shirt beneath, its sleeves ripped off above the elbow and its collar torn open at the throat; fitted faded oxblood wool breeches patched at the knees, scuffed dark hide boots; forearms and throat bare",
+   "palette": [
+    [
+     "blackened steel",
+     "#4a4c50"
+    ],
+    [
+     "faded oxblood",
+     "#7e3e3c"
+    ],
+    [
+     "worn bone",
+     "#cbbfa6"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A rough dark iron chain loops round each of her shoulders and through each armpit to a ring between her shoulder blades, a rough iron cuff closes on her left wrist and another on her right wrist, a riveted iron collar sits at her throat with a short chain hanging from its front, and iron fetters join her ankles."
+  }
+ },
+ {
+  "id": "thrall-melee-2",
+  "name": "Wolfkin pit-fighter thrall",
+  "twist": "A quiet, gentle wolfkin pit fighter who turns into a howling storm once the arena gates open.",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "sleeveless scale vest with fur mantle",
+   "clothes": "a battered sleeveless vest of rusted iron scales to the hips, dented and missing scales, laced at the sides over a grey wool undershirt; a torn grey wolf-fur mantle over one shoulder; faded war-red wool breeches fitted to the knee, grey hide wraps to the calf; arms bare",
+   "palette": [
+    [
+     "rusted iron",
+     "#7a6a5e"
+    ],
+    [
+     "worn fur grey",
+     "#9d968c"
+    ],
+    [
+     "faded war red",
+     "#9a4038"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "rough dark iron manacles on both wrists joined by a short chain, and a hinged iron collar with a broken length of chain hanging from its front"
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "sleeveless scale vest with fur mantle",
+   "clothes": "a battered sleeveless vest of rusted iron scales to the hips, dented and missing scales, laced at the sides over a grey wool undershirt; a torn grey wolf-fur mantle over one shoulder; faded war-red wool breeches fitted to the knee, grey hide wraps to the calf; arms bare",
+   "palette": [
+    [
+     "rusted iron",
+     "#7a6a5e"
+    ],
+    [
+     "worn fur grey",
+     "#9d968c"
+    ],
+    [
+     "faded war red",
+     "#9a4038"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "rough dark iron manacles on both wrists joined by a short chain, and a hinged iron collar with a broken length of chain hanging from its front"
+  }
+ },
+ {
+  "id": "thrall-ranged-4",
+  "name": "Wolfkin frontier-trapper thrall",
+  "twist": "A grim wolfkin frontier trapper who survived years alone and throws axes to stay alive.",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "sleeveless scale and boiled-hide patchwork",
+   "clothes": "a battered sleeveless vest of boiled bear-brown hide, patched with rows of rusted iron scales and buckled close down both sides; a worn bear-brown fur guard over one shoulder, the other shoulder and both arms bare; snow-grey wool leggings torn at the thigh and knee; scuffed hide boots bound with cord",
+   "palette": [
+    [
+     "bear brown",
+     "#6c4e3a"
+    ],
+    [
+     "rusted iron",
+     "#8a5a44"
+    ],
+    [
+     "snow grey",
+     "#b9bab5"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A riveted band collar of rough dark iron is joined by a long chain down her front to an iron cuff on each wrist, and iron fetters with a short chain between them close round both ankles."
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "sleeveless scale and boiled-hide patchwork",
+   "clothes": "a battered sleeveless vest of boiled bear-brown hide, patched with rows of rusted iron scales and buckled close down both sides; a worn bear-brown fur guard over one shoulder, the other shoulder and both arms bare; snow-grey wool leggings torn at the thigh and knee; scuffed hide boots bound with cord",
+   "palette": [
+    [
+     "bear brown",
+     "#6c4e3a"
+    ],
+    [
+     "rusted iron",
+     "#8a5a44"
+    ],
+    [
+     "snow grey",
+     "#b9bab5"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A riveted band collar of rough dark iron is joined by a long chain down her front to an iron cuff on each wrist, and iron fetters with a short chain between them close round both ankles."
+  }
+ },
+ {
+  "id": "thrall-smithing-5",
+  "name": "Wolfkin arms-house heiress thrall",
+  "twist": "A refined wolfkin arms-house heiress who engraves blades beautifully and looks down on plain iron.",
+  "job": "Smithing (top skill of a thrall)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skintight",
+   "clothingSubtype": "boned satin sheath gown",
+   "clothes": "a faded steel-violet satin gown cut close from shoulder to knee, with a boned and seamed waist, a deep square neckline filled in with aged cream lace, long tight sleeves singed brown at the cuffs, small tarnished rose-gold buttons down one side, a narrow ankle-length skirt with a short frayed kick pleat at the back hem, scuffed violet heeled shoes",
+   "palette": [
+    [
+     "steel violet",
+     "#756f94"
+    ],
+    [
+     "aged lace",
+     "#d9cdb9"
+    ],
+    [
+     "rose gold",
+     "#b98570"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "none"
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate: arms-house showpiece plate engraved with thorn branches and running wolves",
+   "clothes": "a battered full suit of violet-tinted steel plate, once her house's showpiece, engraved all over with thorn branches and running wolves and edged in tarnished rose gold: a dented, closed breastplate shaped to her full bust and buckled at both sides, a small cleavage opening at the neck edged in torn aged lace, jointed belly plates drawn in to her waist, one rounded pauldron with the other gone to show a frayed lace-cream linen sleeve, full steel arm guards with both gauntlets missing, short pointed hip plates, and scratched thigh plates, knee guards, greaves and steel shoes; only the hands, throat and cleavage bare",
+   "palette": [
+    [
+     "steel violet",
+     "#756f94"
+    ],
+    [
+     "aged lace",
+     "#d9cdb9"
+    ],
+    [
+     "rose gold",
+     "#b98570"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "none"
+  }
+ },
+ {
+  "id": "thrall-doctor-5",
+  "name": "Wolfkin shoulder-setter thrall",
+  "twist": "An unshakable wolfkin shoulder-setter, once a wrestling trainer, who jokes patients through the worst.",
+  "job": "Doctor (top skill of a thrall)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "revealing",
+   "clothingSubtype": "an open-front top",
+   "clothes": "a faded sea-blue wrestling trainer's robe, hip-length with the sleeves torn away, hanging open down to a broad red-clay cloth belt over a tight sand-coloured chest wrap, bare arms and stomach showing, with loose sand trousers patched at the knees and gathered at the ankles, bare feet",
+   "palette": [
+    [
+     "faded sea blue",
+     "#5f8ba0"
+    ],
+    [
+     "sand",
+     "#cdb78d"
+    ],
+    [
+     "red clay",
+     "#a25d46"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A rough hide cuff is tied round each wrist, the two joined by a length of rope, and a riveted iron collar sits round her neck, its front smooth and plain all the way round."
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "padded arming jack: wrestling trainer's ring-quilted practice armour with a short padded skirt",
+   "clothes": "a thick sleeveless padded arming jack of faded sea-blue canvas, quilted across the chest and belly in large rings one inside another like a target, shaped to her bust and waist and buckled shut down the right side with four red-clay hide straps, its low round collar split and one shoulder seam leaking pale wadding; a broad red-clay hide belt, a short skirt of thick padded sea-blue flaps, one torn away, over fitted sand-coloured shorts, and scuffed sand padded guards strapped from knee to ankle; bare arms, thighs and feet",
+   "palette": [
+    [
+     "faded sea blue",
+     "#5f8ba0"
+    ],
+    [
+     "sand",
+     "#cdb78d"
+    ],
+    [
+     "red clay",
+     "#a25d46"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A rough hide cuff is tied round each wrist, the two joined by a length of rope, and a riveted iron collar sits round her neck, its front smooth and plain all the way round."
+  }
+ }
+]

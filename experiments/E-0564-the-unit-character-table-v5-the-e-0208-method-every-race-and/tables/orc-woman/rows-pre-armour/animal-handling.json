@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-1",
+  "name": "Orc war-boar breeder",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool, quiet orc who raises war boars and brings them to heel with one look.",
+  "personality": "cool, quiet, observant, self-possessed",
+  "expression": "level, unreadable gaze, lips closed",
+  "face": "an adult orc face with slate-green skin, a long oval shape, high cheekbones and a straight narrow nose, small slim white tusks, long pointed ears, thin straight brows, ice-grey eyes under heavy lids, straight blue-black hair drawn into a sleek low tail with a centre parting",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light firm muscle, smooth slate-green skin",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide riding one-piece",
+  "clothes": "a close-fitting boar-brown hide riding one-piece with a high neck and long sleeves, laced down both sides with frost-blue cord, a single coal-black boar-fur mantle on the left shoulder, a narrow coal belt, coal leather gloves and knee-high riding boots",
+  "palette": [
+   [
+    "boar brown",
+    "#5a4334"
+   ],
+   [
+    "frost blue",
+    "#a9c4d4"
+   ],
+   [
+    "coal",
+    "#2c2c31"
+   ]
+  ],
+  "kit": "a slim ash-wood boar goad with a blunt iron tip and an iron-banded feed pail",
+  "variant": "boar goad",
+  "work": "Animal Handling: feeds, grooms and raises the war boars in the pens"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-2",
+  "name": "Orc bison tamer",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A fiery orc who tames wild bison by the horns and roars with joy doing it.",
+  "personality": "fiery, fearless, joyful, loud, big-hearted",
+  "expression": "a wide, fierce grin with blazing eyes",
+  "face": "an adult orc face with vivid green skin, a strong square jaw, broad cheekbones and a wide nose, sturdy upward-curving tusks, pointed ears with small bone hoops, thick red brows, bright gold eyes, a wild flame-red mane swept back from her brow and falling past her shoulders",
+  "body": "athletic",
+  "bodyText": "tall and powerful, toned sporty muscle, firm broad shoulders, a hard flat stomach, strong thighs, vivid green skin",
+  "mark": "",
+  "heightCm": 187,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "hide chest band with a short kilt",
+  "clothes": "a thick shaggy bison-brown hide chest band laced with blazing-red cord, a short split hide kilt over close brown hide shorts, a wide belt of plaited dry-grass-coloured rope, red cloth wraps on the forearms and fur-cuffed hide boots, the shoulders, midriff and thighs bare",
+  "palette": [
+   [
+    "bison brown",
+    "#7a4b2a"
+   ],
+   [
+    "blazing red",
+    "#ef3b24"
+   ],
+   [
+    "dry grass",
+    "#d8c06a"
+   ]
+  ],
+  "kit": "a heavy coiled bison rope and a pair of padded leather horn caps tied to the belt",
+  "variant": "bison rope",
+  "work": "Animal Handling: tames, feeds and brushes down the bison herd in the paddock"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-3",
+  "name": "Orc peacock breeder",
+  "archetypeFamily": "brat",
+  "twist": "A vain orc who breeds prize peacocks and thinks they are almost as pretty as herself.",
+  "personality": "vain, smug, sharp-tongued, playful, proud",
+  "expression": "a smug half-smile, chin up, one brow raised",
+  "face": "a polished adult orc face with bright jade skin, a heart shape with defined cheekbones, a short upturned nose and full antique-pink lips, neat small tusks buffed to a shine, pointed ears with green glass drop earrings, arched brows, bright blue eyes with long lashes, glossy teal hair in a long curled side tail",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth bright jade skin",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "halter dress with a bare back",
+  "clothes": "a peacock-blue halter dress with a structured pleated bodice and an open back, its full skirt cut above the knee in front and falling to the calves behind, bright-green lining and feather-eye embroidery along the hem, an antique-pink silk sash, opaque green stockings and pink heeled ankle boots, the shoulders and back bare",
+  "palette": [
+   [
+    "peacock blue",
+    "#0f6fa8"
+   ],
+   [
+    "bright green",
+    "#37b36b"
+   ],
+   [
+    "antique pink",
+    "#e3a4ae"
+   ]
+  ],
+  "kit": "a slender bird crook trimmed with peacock feathers and an embroidered seed pouch",
+  "variant": "feather crook",
+  "work": "Animal Handling: feeds, preens and breeds the prize peacocks in the aviary"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-4",
+  "name": "Orc lambing shepherdess",
+  "archetypeFamily": "sweetheart",
+  "twist": "A caring orc who bottle-feeds orphan lambs and stays with every ewe through the night.",
+  "personality": "caring, gentle, patient, devoted, steady",
+  "expression": "a soft, tender smile with warm eyes",
+  "face": "a soft-featured adult orc face with light moss-green skin, full rosy cheeks, a broad rounded nose with darker green freckles across it, short blunt tusks, pointed ears that droop a little, soft straight brows, warm hazel eyes with faint laugh lines, thick fluffy cream-blonde hair in two loose braids resting on her collar",
+  "body": "curvy",
+  "bodyText": "a soft hourglass figure, a full bust, a clear waist, round hips, strong forearms, light moss-green skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "shepherd's work dress with apron",
+  "clothes": "a roomy long meadow-green wool shepherd's dress with a thick fleece-white collar and sleeves rolled to the elbow, a wide fleece-white linen apron with deep pockets, a barn-red knitted shoulder shawl tied in front and barn-red felt boots, only the forearms bare",
+  "palette": [
+   [
+    "fleece white",
+    "#f3eee3"
+   ],
+   [
+    "meadow green",
+    "#7fb069"
+   ],
+   [
+    "barn red",
+    "#9f3b33"
+   ]
+  ],
+  "kit": "a curved wooden shepherd's crook and a stoneware milk bottle with a leather teat",
+  "variant": "shepherd's crook",
+  "work": "Animal Handling: bottle-feeds the lambs, tends the ewes and shears the flock in the sheepfold"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-5",
+  "name": "Orc mule breeder",
+  "archetypeFamily": "schemer",
+  "twist": "A pleasant orc mule breeder who sells the stubborn ones to people she dislikes.",
+  "personality": "pleasant, shrewd, composed, vindictive",
+  "expression": "a courteous smile with narrowed, knowing eyes",
+  "face": "a handsome mature-looking orc face with olive-green skin, a smooth full jaw, a strong aquiline nose and wide dark-cherry lips, medium tusks with plain bronze bands, long pointed ears, thin angled brows, narrow amber eyes, dark auburn hair swept off the forehead into a sleek roll at the back of the head",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a firm waist, wide hips, soft strong thighs, smooth olive-green skin",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted riding coat with long skirt",
+  "clothes": "a close-cut dove-blue riding coat buttoned firmly from waist to throat, with russet lapels and cuffs, an oat-cream silk neckcloth, a long fitted russet wool skirt with a short walking pleat behind, oat kid gloves and polished russet boots, covered from throat to ankle with the figure showing",
+  "palette": [
+   [
+    "dove blue",
+    "#6f8fb3"
+   ],
+   [
+    "russet",
+    "#9a4a24"
+   ],
+   [
+    "oat cream",
+    "#e8dcc0"
+   ]
+  ],
+  "kit": "two brass-fitted leather mule bridles and a stiff-bristled grooming brush",
+  "variant": "mule bridles",
+  "work": "Animal Handling: breeds, grooms and bridle-trains the mules in the stable"
+ }
+]

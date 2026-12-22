@@ -1,0 +1,203 @@
+[
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-1",
+  "name": "European silk painter",
+  "archetypeFamily": "aesthete",
+  "twist": "A refined European silk painter who judges every colour in the room and dresses divinely.",
+  "personality": "refined, discerning, vain, sensitive, candid",
+  "expression": "cool appraising look, one brow slightly raised",
+  "face": "a delicate European face with porcelain-fair skin, a long oval shape, high fine cheekbones, a slim straight nose and a small beauty spot under the left eye; heavy-lidded green eyes; honey-brown hair worn loose to the waist, parted at the side",
+  "body": "slender",
+  "bodyText": "tall slender build, long neck, fine collarbones, narrow waist, light lean muscle, porcelain-fair shoulders and chest",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, silk robe off one shoulder",
+  "clothes": "long mist-jade silk robe painted with large peony-pink blossoms, slipping off one shoulder to bare the collarbones and half the chest, wide ink-plum sash at the waist, slim pale jade trousers, ink-plum silk slippers",
+  "palette": [
+   [
+    "peony",
+    "#d9608f"
+   ],
+   [
+    "mist jade",
+    "#b5d3c2"
+   ],
+   [
+    "ink plum",
+    "#432a4d"
+   ]
+  ],
+  "kit": "a set of fine bamboo-handled silk brushes and a small wooden frame stretched with half-painted silk",
+  "variant": "silk-painting brushes",
+  "work": "Tailoring: paints flowers and patterns on silk for gowns and robes in the tailor's workshop",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-2",
+  "name": "European military tailor",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A weary European military tailor who has dressed three losing armies and still sews straight seams.",
+  "personality": "weary, dry, precise, honest, dependable",
+  "expression": "tired half-lidded stare with a faint wry smile",
+  "face": "a handsome, lined European face with pale skin, hollow cheeks, a strong aquiline nose, deep creases beside the mouth and shadows under the eyes; narrow grey eyes; silver-black hair combed back from a high forehead, a short neat goatee",
+  "body": "mature",
+  "bodyText": "mature, upright build, square shoulders, firm chest, trim waist, pale skin, long sinewy hands",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "long tailor's work coat",
+  "clothes": "long straight-cut slate wool tailor's coat to the knee, bone linen cuffs folded back and stuck with pins, loosened faded-lilac neckcloth over an open-collared bone shirt, loose slate trousers, plain dark shoes",
+  "palette": [
+   [
+    "slate",
+    "#59636f"
+   ],
+   [
+    "faded lilac",
+    "#b7a6c4"
+   ],
+   [
+    "bone",
+    "#ece4d2"
+   ]
+  ],
+  "kit": "long steel cloth shears and a plain notched wooden measuring stick",
+  "variant": "shears and measuring stick",
+  "work": "Tailoring: cuts and sews the company's coats and uniforms in the tailor's workshop",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-3",
+  "name": "Roman sandal maker",
+  "archetypeFamily": "scary softie",
+  "twist": "A scowling Roman sandal maker who looks ready for murder and pads every sole for comfort.",
+  "personality": "gruff, intimidating, thoughtful, patient, kind",
+  "expression": "fierce scowl, jaw set, with gentle eyes",
+  "face": "a brutally handsome Roman face with fair skin, a heavy square jaw, a thick bent Roman nose, a broad neck and low, thick black brows; deep-set hazel eyes; black hair with shaved sides and a thick top pushed back, heavy black stubble",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, massive shoulders, thick forearms, heavy chest, fair skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "leather strap harness over a bare torso",
+  "clothes": "two broad oxhide leather straps crossed over a bare chest and joined by a heavy iron ring, round belly bare, dull-teal cloth wraps on both forearms, one iron-studded shoulder guard, plain iron-buckled belt with nothing hanging from it, tight matt oxhide breeches, thick-soled strapped sandals",
+  "palette": [
+   [
+    "oxhide",
+    "#9b5a2e"
+   ],
+   [
+    "iron",
+    "#55585c"
+   ],
+   [
+    "dull teal",
+    "#3b7a78"
+   ]
+  ],
+  "kit": "a stout wooden-handled leather awl, a coil of waxed thread and a half-stitched padded sandal",
+  "variant": "leather awl",
+  "work": "Tailoring: cuts, pads and stitches sandals and boots for the company in the tailor's workshop",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "orcish",
+  "lowerGarment": "tight matt oxhide breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-4",
+  "name": "European ribbon weaver",
+  "archetypeFamily": "genki",
+  "twist": "A lively European ribbon weaver who races his loom and greets every customer like family.",
+  "personality": "lively, friendly, quick, talkative, generous",
+  "expression": "wide open grin, bright eager eyes",
+  "face": "a cheerful, adult European face with fair skin, freckles across the nose and cheeks, a short upturned nose, a wide mouth, dimples and a firm cleft chin; big round blue eyes; bushy copper-auburn curls pushed up by a mandarin-orange patterned headband",
+  "body": "hunk",
+  "bodyText": "compact muscular hunk build, full chest, round shoulders, narrow waist, strong springy legs, fair skin freckled over the shoulders",
+  "mark": "",
+  "heightCm": 171,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced silk doublet and close hose",
+  "clothes": "skintight sleeveless silk doublet in mandarin and lemon stripes, laced up the front, freckled arms bare, lemon patterned sash trimmed with small brass bells, close turquoise hose showing the legs, soft turquoise ankle shoes, lemon ribbons tied around both wrists",
+  "palette": [
+   [
+    "turquoise",
+    "#2fb5b0"
+   ],
+   [
+    "mandarin",
+    "#f58a35"
+   ],
+   [
+    "lemon",
+    "#f8e36a"
+   ]
+  ],
+  "kit": "a polished wooden loom shuttle and a string of spools wound with bright ribbon",
+  "variant": "ribbon loom shuttle",
+  "work": "Tailoring: weaves ribbons, trims and sashes on the ribbon loom in the tailor's workshop",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-5",
+  "name": "Roman wool fuller",
+  "archetypeFamily": "daddy",
+  "twist": "A warm Roman fuller who washes the company's wool and fusses over anyone sent out cold.",
+  "personality": "warm, fatherly, protective, fussy, steady",
+  "expression": "fond, crinkle-eyed smile",
+  "face": "a warm, rugged Roman face with fair skin, a strong straight nose, broad cheekbones, laugh lines and a wide jaw; soft hazel eyes under full brows; short dark brown waves greying at the temples, a neat full beard touched with grey",
+  "body": "bara",
+  "bodyText": "towering bara build, huge chest and shoulders, sculpted abs, thick arms, powerful thighs, fair skin with water-reddened hands",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tailored doublet with slashed sleeves",
+  "clothes": "a neatly tailored washed-coral wool doublet, closed edge to edge with hidden hooks and shaped snugly to the huge chest and waist, a low notched collar, long sleeves slashed from shoulder to elbow to show pebble-grey lining, a short flared skirt at the hips, fitted deep-ocean-blue wool trousers, sturdy pebble-grey boots",
+  "palette": [
+   [
+    "washed coral",
+    "#ee9a86"
+   ],
+   [
+    "pebble grey",
+    "#8a8580"
+   ],
+   [
+    "deep ocean",
+    "#1d4560"
+   ]
+  ],
+  "kit": "a heavy wooden fulling bat and a thick folded length of clean wool cloth",
+  "variant": "wooden fulling bat",
+  "work": "Tailoring: washes, beats and thickens the company's wool cloth in the laundry",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ }
+]

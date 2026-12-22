@@ -92,7 +92,7 @@
   "bodyText": "a soft hourglass figure, a full bust, a clear waist, round hips and smooth thighs, fair skin with a pink flush at the shoulders",
   "mark": "",
   "heightCm": 162,
-  "clothingFamily": "armored",
+  "clothingFamily": "armored, heavy",
   "clothingSubtype": "half-mail with tabard and kettle hat",
   "clothes": "a short-sleeved grey mail shirt to the hip under a pale yellow tabard with a plain castle-blue border, belted at the waist; castle-blue quilted sleeves and fitted quilted leggings; brown leather knee boots, and a brightly polished wide-brimmed steel kettle hat",
   "palette": [
@@ -131,10 +131,14 @@
   "bodyText": "a tall, full figure, a very full bust, wide hips, soft strong thighs and sturdy forearms, rosy fair skin",
   "mark": "",
   "heightCm": 171,
-  "clothingFamily": "uniform, plain",
-  "clothingSubtype": "convoy guard's wool dress with fur vest",
-  "clothes": "a thick grey-green wool convoy guard's dress, loose and calf-length, with long sleeves and a deep-red woven band at cuffs and hem; a tan fur vest belted over it with a wide brown leather belt; a deep-red wool hood lying open at the neck, grey-green leg wraps and stout fur-topped boots",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "padded gambeson: convoy guard's knee-length wave-quilted gambeson, northern dress",
+  "clothes": "a thick deep-red wool gambeson to the knee, quilted all over in rows of wavy stitching, padded firmly over the chest and belly and buckled shut from throat to waist with broad tan leather straps, full padded sleeves with tan leather elbow patches, a tan fur collar over a grey-green wool hood lying open at the neck, a wide brown leather belt drawing in the waist, the skirt split at the front for walking over thick grey-green wool trousers, grey-green leg wraps and stout fur-topped boots; only the face and hands show",
   "palette": [
+   [
+    "deep red",
+    "#8c2a30"
+   ],
    [
     "convoy wool",
     "#7f8f6a"
@@ -142,10 +146,6 @@
    [
     "fur tan",
     "#b98a5c"
-   ],
-   [
-    "deep red",
-    "#8c2a30"
    ]
   ],
   "kit": "a sturdy wooden hunting crossbow with a horn-faced bow, a fur-covered bolt quiver, and a small belt roll of spare strings and repair tools",

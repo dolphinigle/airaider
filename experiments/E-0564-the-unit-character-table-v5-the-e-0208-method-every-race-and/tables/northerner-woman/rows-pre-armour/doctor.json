@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-1",
+  "name": "Slavic chief physician",
+  "archetypeFamily": "onee-san",
+  "twist": "A reassuring Slavic chief physician who teases brave soldiers while she stitches them up.",
+  "personality": "warm, teasing, capable, unflappable",
+  "expression": "a knowing, tender half-smile",
+  "face": "a Slavic face, a grown woman's, with fair skin, high wide cheekbones, a softly rounded jaw and a small mole beneath her full lower lip; tender blue eyes under heavy lids; long dark ash hair in a low loose tail, a few strands falling by her cheek",
+  "body": "voluptuous",
+  "bodyText": "tall and lush, a very full bust, a defined waist, wide hips, soft strong thighs, fair smooth skin",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted physician's coat",
+  "clothes": "a clean white wool physician's coat cut close to the body, thick white fur collar, lake-blue piping and cuffs, a broad black belt tight at the waist; a narrow black knee-length skirt, black stockings and heeled black ankle boots",
+  "palette": [
+   [
+    "clean white",
+    "#fafcfc"
+   ],
+   [
+    "black",
+    "#202126"
+   ],
+   [
+    "lake blue",
+    "#3c86b4"
+   ]
+  ],
+  "kit": "a black leather surgeon's satchel and a slim silver needle case with blue silk thread",
+  "variant": "suturing needles",
+  "work": "Doctor: chief physician of the infirmary, stitching wounds and directing the ward",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-2",
+  "name": "Nordic bathhouse mistress",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A grand Nordic mistress of the bathhouse who considers good health a matter of proper manners.",
+  "personality": "proud, gracious, fussy, generous",
+  "expression": "chin lifted, a satisfied, queenly smile",
+  "face": "a Nordic face, a grown woman's, with fair skin, a straight narrow nose, high cheekbones and arched pale brows; commanding blue eyes; pale gold ringlets pinned up with pearls, long curls falling behind her shoulders; pearl drop earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth fair shoulders and long legs",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-shouldered gown with a short front hem",
+  "clothes": "a seafoam cotton bathing gown with ruffled sleeves set below bare shoulders, a rose satin corset laced with ivory-gold ribbon, tiered ruffled skirts cut above the knee in front and falling to the calf behind, ruffled seafoam shorts beneath, ivory stockings and rose satin slippers",
+  "palette": [
+   [
+    "seafoam",
+    "#a6dccb"
+   ],
+   [
+    "rose satin",
+    "#df7f95"
+   ],
+   [
+    "ivory gold",
+    "#ecd9a4"
+   ]
+  ],
+  "kit": "a silver tray with sea sponges and small silver flasks of bath oil",
+  "variant": "bath oils and sponges",
+  "work": "Doctor: mistress of the bathhouse, preparing healing baths and oil treatments",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-3",
+  "name": "Slavic alley bonesetter",
+  "archetypeFamily": "delinquent",
+  "twist": "A rough-voiced Slavic bonesetter who fights in alleys and fixes whoever she knocked down.",
+  "personality": "brash, tough, blunt, fair-minded",
+  "expression": "a crooked, daring grin",
+  "face": "a Slavic face, a grown woman's, with pale freckled skin, broad cheekbones, a strong square jaw and a short blunt nose; challenging green eyes under thick dark brows; a bleached-white mohawk swept to one side over dark shaved sides; small iron rings in both ears",
+  "body": "athletic",
+  "bodyText": "tall and hard-trained, firm broad shoulders, defined bare arms, a flat strong stomach, powerful thighs, pale freckled skin",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "strapped hide leathers",
+  "clothes": "a sleeveless high-necked jerkin of pitch-black hide pulled tight by rows of iron-buckled side straps, arms bare; tight black hide trousers with worn-red knee patches and coarse acid-yellow stitching, a worn-red cloth knotted around one thigh, iron bracers and heavy iron-toed boots",
+  "palette": [
+   [
+    "pitch",
+    "#1d1e20"
+   ],
+   [
+    "acid yellow",
+    "#d8d62f"
+   ],
+   [
+    "worn red",
+    "#a33a34"
+   ]
+  ],
+  "kit": "a bundle of wooden splints and a coil of broad leather strapping",
+  "variant": "splints and strapping",
+  "work": "Doctor: infirmary bonesetter, setting broken bones and putting joints back in place",
+  "heritage": "slavic",
+  "skin": "pale",
+  "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-4",
+  "name": "Nordic infirmary nurse",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A devoted Nordic nurse who changes every dressing on time and never complains of long nights.",
+  "personality": "diligent, kind, honest, tireless",
+  "expression": "an open, earnest smile",
+  "face": "a Nordic face, a grown woman's, with fair skin, freckles thick over her nose and cheeks, a slightly upturned nose, a wide mouth and a firm chin; honest blue eyes; carrot-red hair in a thick braid pinned around the back of her head, with loose wisps at her temples",
+  "body": "curvy",
+  "bodyText": "a sturdy hourglass figure, a full bust, a clear waist, round hips, capable forearms, fair freckled skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "nurse's dress and apron",
+  "clothes": "a calf-length cotton nurse's dress in hospital-blue and white stripes, sleeves rolled to the elbow, a round white collar with a carrot-orange ribbon; a broad white bib apron tied in a large bow behind, a folded white headcloth, thick white stockings and sturdy brown lace-up shoes",
+  "palette": [
+   [
+    "hospital blue",
+    "#7ea2cc"
+   ],
+   [
+    "apron white",
+    "#fdfdf9"
+   ],
+   [
+    "carrot",
+    "#e57a35"
+   ]
+  ],
+  "kit": "a wicker basket of rolled linen bandages and a white enamelled wash basin",
+  "variant": "bandages and basin",
+  "work": "Doctor: infirmary nurse, washing patients and changing their dressings",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-5",
+  "name": "Slavic fever physician",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool Slavic fever physician who never raises her voice and has never abandoned a patient.",
+  "personality": "cool, composed, precise, loyal",
+  "expression": "a still, level gaze, lips closed",
+  "face": "a Slavic face, a grown woman's, with ghost-pale skin, long elegant features, hollowed cheeks under high cheekbones, a fine straight nose and thin pale brows; lilac-grey eyes; silver hair in a blunt, perfectly straight shoulder-length cut, parted at the side and tucked behind one ear",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, a long neck, ghost-pale skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long coat with capelet",
+  "clothes": "a straight soot-black wool coat falling loose to the ankles, covered buttons to the throat, a deep elbow-length black capelet lined in fever rose, a narrow fever-rose neck ribbon, pale mint kid gloves and plain black boots",
+  "palette": [
+   [
+    "soot black",
+    "#242629"
+   ],
+   [
+    "cool mint",
+    "#a5dfc6"
+   ],
+   [
+    "fever rose",
+    "#c7607c"
+   ]
+  ],
+  "kit": "a small brass-framed sandglass for timing a pulse and a stack of folded mint cooling cloths",
+  "variant": "pulse glass",
+  "work": "Doctor: infirmary fever physician, timing pulses and cooling fevers",
+  "heritage": "slavic",
+  "skin": "pale",
+  "dress": "northern"
+ }
+]

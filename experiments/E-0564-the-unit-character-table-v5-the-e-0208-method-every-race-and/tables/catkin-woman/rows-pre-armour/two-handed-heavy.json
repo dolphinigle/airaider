@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-1",
+  "name": "Catkin great-flail matron",
+  "archetypeFamily": "onee-san",
+  "twist": "A cheerful, motherly catkin who swings a huge flail and scolds her foes for fighting.",
+  "personality": "cheerful, motherly, teasing, brave",
+  "expression": "a warm, knowing smile with one brow raised",
+  "face": "golden-tan skin, a soft oval adult face with full lips, a straight nose and laugh lines at the eyes; warm amber eyes with slit pupils; long loose auburn waves past the shoulders; large fluffy red-brown cat ears",
+  "body": "voluptuous",
+  "bodyText": "tall and full-figured, a very full bust, wide hips, soft strong thighs and firm arms, smooth golden-tan skin, a long fluffy red-brown cat tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-front coat-dress",
+  "clothes": "a long rust-plum wool coat-dress with thick fox-fur collar, cuffs and hem, worn open over a firmly laced plum bodice with a low square neckline, a dull-silver plate belt, a plum underskirt split to mid-thigh, and tall brown boots with silver buckles",
+  "palette": [
+   [
+    "rust plum",
+    "#8a3b4d"
+   ],
+   [
+    "fox fur",
+    "#cf8848"
+   ],
+   [
+    "dull silver",
+    "#a9afb4"
+   ]
+  ],
+  "kit": "a long two-handed flail with an ash-wood haft, a short thick chain and a heavy ridged iron head",
+  "variant": "long two-handed flail",
+  "work": "Cooking: simmers the big stews in the kitchen and serves them out in the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-2",
+  "name": "Catkin slab-greatsword ironclad",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A broad, unshakable catkin who carries a slab-like greatsword and lets its weight answer.",
+  "personality": "stoic, steady, patient, dependable",
+  "expression": "a calm, level gaze with closed lips",
+  "face": "deep brown skin, a broad handsome adult face with high round cheekbones, a wide nose, full lips and a strong jaw; steady gold eyes under heavy lids; a thick tawny mane of hair tied back at the nape; rounded tawny lioness ears",
+  "body": "thick",
+  "bodyText": "very tall, heavy-set and soft over great strength, a round belly, broad hips and thighs, big powerful upper arms, deep brown skin, a long tawny lioness tail with a dark tuft",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "armored",
+  "clothingSubtype": "heavy plate with bare upper arms and a fur mantle",
+  "clothes": "matt blackened iron plate with a wide rounded breastplate, heavy forearm guards, broad thigh plates and plated boots, the upper arms left bare, a shaggy tawny fur mantle over the shoulders, and a deep crimson quilted skirt to the knee under the plates",
+  "palette": [
+   [
+    "black iron",
+    "#2e3236"
+   ],
+   [
+    "tawny",
+    "#b88a4e"
+   ],
+   [
+    "deep crimson",
+    "#7a1420"
+   ]
+  ],
+  "kit": "a huge slab-like greatsword with a wide single-edged cleaver blade, a square-cut tip and a long crimson-wrapped grip",
+  "variant": "cleaver greatsword",
+  "work": "Athletics: hauls and stacks the heaviest logs in the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-3",
+  "name": "Catkin greataxe sunbeam",
+  "archetypeFamily": "airhead",
+  "twist": "A beaming, dreamy catkin who swings an enormous axe with ease and smiles through every battle.",
+  "personality": "sunny, dreamy, friendly, fearless",
+  "expression": "a wide, beaming smile with bright, faraway eyes",
+  "face": "light brown skin, a heart-shaped adult face with full cheeks, a short rounded nose, a wide mouth and one small fang showing; big leaf-green eyes with slit pupils; thick cinnamon-red twin braids to the waist with loose curls at the brow; ginger cat ears with white tips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips and strong shoulders and thighs, smooth light brown skin, a fluffy ginger-and-white cat tail",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped fur vest with a split war kilt",
+  "clothes": "a cropped sleeveless vest of thick white fur with a deep shaggy collar, laced tightly shut down the front with bubble-blue cord and ending at the ribs; a bare midriff; a heavy bubble-blue hide war kilt to the knee, split at both sides to the upper thigh over fitted blue shorts and edged with a row of brass plates; a broad belt with a round brass buckle, brass armbands, and shin-high white fur boots strapped in brass",
+  "palette": [
+   [
+    "snow fur",
+    "#f7f4f0"
+   ],
+   [
+    "bubble blue",
+    "#5fb4f2"
+   ],
+   [
+    "brass",
+    "#b98f2e"
+   ]
+  ],
+  "kit": "an enormous double-bladed greataxe with wide curved steel blades, brass fittings and a blue-wrapped haft",
+  "variant": "double-bladed greataxe",
+  "work": "Animal Handling: feeds, brushes and shears the sheep and goats in the livestock barn"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-4",
+  "name": "Catkin war-pick survivor",
+  "archetypeFamily": "tough survivor",
+  "twist": "A stubborn catkin who has outlived three companies and trusts only her great war pick.",
+  "personality": "stubborn, wary, tough, dry",
+  "expression": "a hard, sidelong look with a faint crooked smirk",
+  "face": "tanned skin, a lean, striking adult face with sharp cheekbones, a slightly hooked nose, thin straight brows and a firm chin; narrow grey eyes with slit pupils; dark brown hair in a rough, uneven crop to the jaw; pointed brown mackerel-striped cat ears",
+  "body": "athletic",
+  "bodyText": "hard, toned muscle, firm shoulders, defined abs, strong thighs, tanned skin, three wide healed claw marks slanting across the bare midriff, a slim brown mackerel-striped cat tail",
+  "mark": "body scar: three wide claw marks across her bare midriff",
+  "heightCm": 171,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "tight laced leathers, open waist",
+  "clothes": "a close-fitting sleeveless hide suit in patched tan and gravel grey with heavy visible stitching, a high collar, wide lacing left open across the waist to bare the midriff, a faded teal cloth wrapped around one upper arm and the belt, grey fingerless gloves and worn grey knee boots",
+  "palette": [
+   [
+    "patched tan",
+    "#a2784c"
+   ],
+   [
+    "gravel",
+    "#6f6f69"
+   ],
+   [
+    "faded teal",
+    "#417a78"
+   ]
+  ],
+  "kit": "a great two-handed war pick with a long curved steel beak, a blunt hammer back and a worn, leather-bound haft",
+  "variant": "two-handed war pick",
+  "work": "Smithing: forges pick heads, axe heads and nails at the forge"
+ }
+]

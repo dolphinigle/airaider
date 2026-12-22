@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-1",
+  "name": "European twin-knife contract killer",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A cold European contract killer who carries two plain knives and wastes neither steel nor words.",
+  "personality": "cold, practical, disciplined, blunt",
+  "expression": "a flat, measuring stare, mouth set",
+  "face": "a European face, adult and angular, with pale cool skin, hollow cheeks, a long straight nose and a firm narrow jaw; flat grey eyes under low straight brows; dark brown hair in a close short crop, side-parted and combed flat, ears showing",
+  "body": "slender",
+  "bodyText": "tall and spare, long legs, a narrow waist, lean wiry muscle in the arms and shoulders, pale skin",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "tight leathers",
+  "clothes": "a matt charcoal leather jerkin laced close from waist to throat, with a narrow pale ash linen collar, matching charcoal leather breeches fitted to every line, two dull olive knife belts crossed at the waist, dull olive fingerless gloves and soft flat charcoal knee boots; only the face and fingers bare",
+  "palette": [
+   [
+    "charcoal",
+    "#35383d"
+   ],
+   [
+    "dull olive",
+    "#6d6b42"
+   ],
+   [
+    "pale ash",
+    "#c8c5bd"
+   ]
+  ],
+  "kit": "two long plain straight-bladed knives with olive cord-wrapped grips and no ornament",
+  "variant": "long plain knives",
+  "work": "intimidation: thrall master who keeps the thrall quarters in order with few words",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-2",
+  "name": "Roman curved-dagger dancer",
+  "archetypeFamily": "genki",
+  "twist": "A merry Roman who dances through fights with twin curved daggers and cheers her rivals.",
+  "personality": "merry, tireless, generous, loud",
+  "expression": "a wide, open-mouthed grin, eyes shining",
+  "face": "a Roman face, adult and lively, with warm fair skin, a proud high-bridged nose, full cheeks, a wide mouth and strong dark brows; gleeful brown eyes; chestnut hair in two big curly puff tails tied with orchid ribbons, loose curls at the temples; small gold hoop earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, a dancer's firm calves and soft toned midriff, warm fair skin",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with shorts",
+  "clothes": "a snug orchid silk halter sewn all over with rows of jingling gold coins, a wide tangerine sash knotted at one side, short orchid silk trousers bloused and gathered above the knee with gold cuffs, stacked gold bangles and flat tangerine slippers; midriff, shoulders, arms and lower legs bare",
+  "palette": [
+   [
+    "tangerine",
+    "#f58a2e"
+   ],
+   [
+    "orchid",
+    "#b455a8"
+   ],
+   [
+    "coin gold",
+    "#efcf60"
+   ]
+  ],
+  "kit": "twin broad curved daggers with gold hilts and tangerine tassels",
+  "variant": "twin curved daggers",
+  "work": "cooking: serves the mess hall and cooks big spiced stews for the company",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-3",
+  "name": "European twin-rapier butler",
+  "archetypeFamily": "kuudere",
+  "twist": "An expressionless European butler who serves tea with one hand and draws two rapiers flawlessly.",
+  "personality": "composed, exact, loyal, reserved",
+  "expression": "a calm, blank, courteous look",
+  "face": "a European face, adult and finely cut, with smooth porcelain skin, an oval outline, high cheekbones, a small straight nose and a soft closed mouth; cool violet eyes with long lashes, half-lidded; glossy black hair with a straight fringe to the brows, the rest in a smooth low tail tied with a tea rose ribbon",
+  "body": "slender",
+  "bodyText": "tall and willowy, very long legs, a narrow waist, upright shoulders, light fencer's muscle, porcelain skin",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "butler's tailcoat",
+  "clothes": "a butler black tailcoat cut close at the waist with two long tails behind, a fitted white double-buttoned waistcoat over a high-collared white shirt, a tea rose silk cravat, narrow black trousers pressed to a sharp crease, white gloves and polished black low-heeled shoes; only the face bare",
+  "palette": [
+   [
+    "butler black",
+    "#1a1b20"
+   ],
+   [
+    "waistcoat white",
+    "#f8f8f6"
+   ],
+   [
+    "tea rose",
+    "#c98a7f"
+   ]
+  ],
+  "kit": "a matched pair of slim rapiers with plain silver swept hilts, in black scabbards at the belt",
+  "variant": "paired slim rapiers",
+  "work": "tailoring: launders, presses and mends the company's uniforms and linen",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-4",
+  "name": "European fan-blade spy",
+  "archetypeFamily": "femme fatale",
+  "twist": "An alluring European spy who hides two fan-hilted blades and leaves before the last dance.",
+  "personality": "alluring, observant, patient, secretive",
+  "expression": "a slow, knowing half-smile under lowered lashes",
+  "face": "a European face, adult and heart-shaped, with ivory skin, soft full cheeks, a slightly arched nose, full lacquer-red lips and fine arched brows; smoky green eyes with dark-lined lids; black hair pinned up in glossy rolls with two red lacquer hairpins, one long loose lock falling beside the neck",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft defined waist, wide hips, soft strong thighs, smooth rounded shoulders, ivory skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "short qipao with a cleavage window and stockings",
+  "clothes": "a short peacock silk qipao scattered with cherry-pale petals, with a high collar, a teardrop cleavage window edged in lacquer-red piping, small cap sleeves and a mid-thigh hem slit at both sides over fitted cherry-pale silk shorts, lacquer-red stockings to above the knee, a red tassel cord at one hip and red heeled shoes; arms, cleavage and a band of thigh show",
+  "palette": [
+   [
+    "peacock",
+    "#0a7a78"
+   ],
+   [
+    "lacquer red",
+    "#c3263a"
+   ],
+   [
+    "cherry pale",
+    "#f8d0dc"
+   ]
+  ],
+  "kit": "two short straight steel blades, each with a folding fan of peacock silk and red lacquer ribs as its hilt",
+  "variant": "fan-hilted short blades",
+  "work": "roguery: the Salon's courtier, who charms noble guests with dance and conversation",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "eastern"
+ }
+]

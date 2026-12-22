@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-1",
+  "name": "Wolfkin rain-bringer storm mage",
+  "archetypeFamily": "onee-san",
+  "twist": "A generous wolfkin who brings rain to dry fields and turns the same storms on raiders.",
+  "personality": "generous, warm, teasing, capable, protective",
+  "expression": "a warm, knowing smile with relaxed eyes",
+  "face": "warm brown skin, an adult oval face with high round cheekbones, a broad soft nose and full lips; calm green-gold eyes under thick arched brows; long dark-brown waves past the shoulder blades, strung with blue, red and green clay beads; tall dark brown wolf ears with paler inner fur",
+  "body": "voluptuous",
+  "bodyText": "tall, a very full bust, wide hips and soft strong thighs, smooth warm brown skin, a thick dark brown wolf tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare-shouldered wrap dress with a side slit",
+  "clothes": "an ankle-length wrap dress made of woven shawls in rain blue, earth red, leaf green and cream, crossed firmly over the chest and knotted at the waist, shoulders and arms bare, short fringe along the edges, a side slit to mid-thigh, flat earth-red leather sandals laced at the ankle",
+  "palette": [
+   [
+    "rain blue",
+    "#5f94c9"
+   ],
+   [
+    "earth red",
+    "#b4593c"
+   ],
+   [
+    "leaf",
+    "#8bbf5a"
+   ]
+  ],
+  "kit": "a small grey rain cloud, a ribbon of rich soil and a swirl of warm wind, with a carved gourd rattle for calling them",
+  "variant": "rain, soil, wind",
+  "work": "Nature: waters and tends the grain fields on the farm"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-2",
+  "name": "Wolfkin four-element court mage",
+  "archetypeFamily": "kuudere",
+  "twist": "A reserved wolfkin court mage who balances four elements perfectly and answers praise with a nod.",
+  "personality": "reserved, exact, composed, dutiful, quietly kind",
+  "expression": "a cool, level look with closed lips",
+  "face": "fair skin, an adult heart-shaped face with a straight narrow nose, a defined jaw and a small firm mouth; cool teal eyes with long pale lashes; ash-blonde hair in a straight long bob to the collarbones, parted at the side and tucked behind one shoulder; upright ash-blonde wolf ears with small garnet ear studs",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, upright shoulders, fair skin, a well-brushed ash-blonde wolf tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted court mage's coat and narrow skirt",
+  "clothes": "a close-tailored court-white wool coat to the hip, buttoned to a high collar with garnet piping, each cuff banded in red, blue, green and pale gold, a long narrow azure-grey skirt with a short back vent, a slim garnet belt, white gloves and polished grey heeled ankle boots",
+  "palette": [
+   [
+    "court white",
+    "#f2f3f0"
+   ],
+   [
+    "azure grey",
+    "#7796b0"
+   ],
+   [
+    "garnet",
+    "#8a2236"
+   ]
+  ],
+  "kit": "four fist-sized orbiting spheres of fire, water, earth and wind, each held in a thin silver ring",
+  "variant": "four orbiting spheres",
+  "work": "Alchemy: blends healing salves and lamp oils in exact measures in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-3",
+  "name": "Wolfkin hermit of wind, river and stone",
+  "archetypeFamily": "holy saint",
+  "twist": "A serene wolfkin hermit who asks the winds, rivers and stones for help and thanks them afterwards.",
+  "personality": "serene, humble, patient, grateful, steadfast",
+  "expression": "a soft, peaceful half-smile",
+  "face": "tawny skin, a long, fine-boned adult face with hollowed cheeks, a high-bridged nose and gentle lips; tranquil blue, slightly downturned eyes under straight pale brows; very long grey-blonde hair, loose and centre-parted, falling to the thighs; soft pale grey wolf ears",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, tawny skin on the bare shoulder, arm and back, a long pale grey wolf tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shouldered drape with a bare upper back",
+  "clothes": "a single long length of thick undyed raw wool draped over one shoulder and folded across the chest, the other shoulder, both arms and the upper back bare, gathered at the waist by a doubled river-blue cord, falling in heavy straight folds to the ankles, a stone-grey woven border, bare feet with a thin blue cord at one ankle",
+  "palette": [
+   [
+    "raw wool",
+    "#e8dcc4"
+   ],
+   [
+    "river blue",
+    "#4a8fb0"
+   ],
+   [
+    "stone",
+    "#9a968c"
+   ]
+  ],
+  "kit": "three slim waist-high pillars of smooth river stone, clear water and pale turning wind",
+  "variant": "elemental pillars",
+  "work": "Nature: plants and tends the fruit trees in the garden"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-4",
+  "name": "Wolfkin fire-and-water trickster mage",
+  "archetypeFamily": "trickster",
+  "twist": "A cheeky wolfkin who swaps fire for water at the last moment and laughs at the steam.",
+  "personality": "cheeky, quick-witted, playful, bold, good-natured",
+  "expression": "a teasing, lopsided grin with one brow raised",
+  "face": "golden-tan skin, an adult face with wide cheekbones, a pointed chin, a short straight nose and a wide mouth; teasing amber eyes with thick dark lashes; a wavy jaw-length bob parted in the middle, one half bright red and the other half bright blue; light brown wolf ears with small steel hoop earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a trim waist, round hips and firm thighs, golden-tan skin, a bushy light brown wolf tail",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crossed two-tone sashes with a sarong",
+  "clothes": "one wide red sash and one wide blue sash crossed firmly over the chest, pinned to a steam-white lining and knotted behind the neck, bare arms, back and waist, a knee-length cotton sarong split into a red half and a blue half with the sides swapped, knotted low at the front with long steam-white ends over fitted white shorts, one red and one blue cloth wristband, odd red and blue flat sandals",
+  "palette": [
+   [
+    "half red",
+    "#e8453c"
+   ],
+   [
+    "half blue",
+    "#2f74d0"
+   ],
+   [
+    "steam white",
+    "#f1f4f6"
+   ]
+  ],
+  "kit": "a ball of fire and a ball of water that trade places mid-cast in a burst of white steam",
+  "variant": "swapped fire and water",
+  "work": "Cooking: boils the soups and steams the dumplings in the kitchen"
+ }
+]

@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-1",
+  "name": "Orc ghost-queen standard bearer",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A booming orc who summons a spectral war chariot's skull standard and names herself queen of ghosts.",
+  "personality": "theatrical, loud, fearless, proud, generous",
+  "expression": "a wide, triumphant grin with blazing eyes",
+  "face": "an adult orc face with dusky green skin, a strong square jaw, high cheekbones, a broad nose and small upright tusks; thick arched dark-green brows; glowing green eyes rimmed with black kohl; long, wild ghost-green hair swept back from the brow in a heavy mane to the waist; long pointed ears with plain bone earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm arms and strong thighs, smooth dusky green skin",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "armored",
+  "clothingSubtype": "long bone lamellar coat",
+  "clothes": "a knee-length, long-sleeved war coat of overlapping grave-bone lamellar plates laced in rows with bright ghost-green cord, closed down the front and split behind for riding, a tall crypt-blue cloth collar, a broad crypt-blue belt with a carved beast-skull buckle, loose dark blue trousers and bone-toed boots; covered from throat to foot",
+  "palette": [
+   [
+    "ghost green",
+    "#7dffb0"
+   ],
+   [
+    "grave bone",
+    "#ded5bd"
+   ],
+   [
+    "crypt blue",
+    "#20304a"
+   ]
+  ],
+  "kit": "a shoulder-high haunted war standard topped with a horned beast skull and a small spoked chariot wheel, with ragged crypt-blue cloth and ghost-green flame in the skull's eyes",
+  "variant": "haunted skull standard",
+  "work": "Artistry: performs thunderous ghost ballads and war songs on the tavern stage"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-2",
+  "name": "Orc haunted-teapot collector",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A secretive orc who collects haunted teapots and knows the ghost in each one by name.",
+  "personality": "secretive, bookish, gentle, obsessive, dry",
+  "expression": "a sleepy, guarded look with a tiny private smile",
+  "face": "an adult orc face with pale sage skin, a long oval shape, hollow cheeks, a narrow straight nose and tiny neat tusks; tired, heavy-lidded blue eyes with soft shadows beneath them; thin straight brows; long, unbrushed black hair falling in loose tangles past the shoulders, with uneven strands across the forehead; long pointed ears poking through the hair",
+  "body": "slender",
+  "bodyText": "tall and willowy, with long legs, a narrow waist, light muscle and long fine hands, pale sage skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "quilted housecoat",
+  "clothes": "an oversized quilt-mauve housecoat with diamond stitching, wide cuffs and deep pockets, hanging loose to the calf over a plain tea-brown wool shift, a very long knitted scarf in porcelain-blue and tea-brown stripes, thick blue stockings and soft brown wool slippers",
+  "palette": [
+   [
+    "quilt mauve",
+    "#a987b0"
+   ],
+   [
+    "porcelain blue",
+    "#4f7fc0"
+   ],
+   [
+    "tea brown",
+    "#a4713f"
+   ]
+  ],
+  "kit": "three mismatched haunted teapots, one blue-and-white porcelain, one brown clay and one dented copper, with small pale-blue ghost wisps curling from their spouts",
+  "variant": "haunted teapots",
+  "work": "Lore: curates the museum's old and haunted household relics, cleaning, sorting and recording each piece"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-3",
+  "name": "Orc crystal-skull medium",
+  "archetypeFamily": "schemer",
+  "twist": "A velvet-mannered orc medium who lets the dead tell her everything the living hide.",
+  "personality": "charming, calculating, patient, discreet, confident",
+  "expression": "a knowing half-smile under lowered lashes",
+  "face": "a mature-looking adult orc face with deep jade skin, a soft heart shape, rounded cheekbones, full dark-plum lips and small polished tusks; long-lashed, almond-shaped aqua eyes with smoky lilac lids; finely shaped black brows; black hair smoothed into a low roll at the nape, with a small black lace veil pinned at one side and leaving both eyes clear; long pointed ears with silver drop earrings",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, smooth deep jade skin over rounded shoulders",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "mourning gown with a deep neckline and side slit",
+  "clothes": "a floor-length mourning-black gown of lace over an opaque black silk lining, with a deep framed neckline, a structured laced bodice, sheer black lace sleeves, an ash-lilac satin sash, one side slit to mid-thigh showing a dark stocking, and black heeled shoes",
+  "palette": [
+   [
+    "mourning black",
+    "#1b1720"
+   ],
+   [
+    "ash lilac",
+    "#a79bb8"
+   ],
+   [
+    "spirit aqua",
+    "#5fe0d2"
+   ]
+  ],
+  "kit": "a palm-sized clear crystal skull on a silver chain, filled with swirling spirit-aqua light, with thin whispering wisps drifting from it",
+  "variant": "whispering crystal skull",
+  "work": "Roguery: entertains the Salon's noble guests as a courtier, with private seances and polished conversation"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-4",
+  "name": "Orc iron-nail spirit binder",
+  "archetypeFamily": "sadist",
+  "twist": "A merciless orc who binds spirits in iron nails and smiles while they beg for release.",
+  "personality": "cruel, controlled, exacting, self-assured",
+  "expression": "a thin, pleased smile with a cold, steady stare",
+  "face": "an adult orc face with slate green skin, a sharp angular shape, a pointed chin, hard high cheekbones, a slim hooked nose and short sharp tusks; narrow pale mint eyes with dark rust shadow; thin, steeply angled brows; straight blood-red hair to the collarbones, with a sharp long fringe cut level with the lashes; long pointed ears with plain iron rings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a tightly drawn waist and round hips, firm shoulders and toned thighs, cool slate green skin",
+  "mark": "",
+  "heightCm": 183,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-sleeved hide bodysuit with an iron-ring skirt",
+  "clothes": "a close-fitted rust-black hide bodysuit with a high buckled neck, one long sleeve and one bare arm, bitter-rust lacing down both sides, a split knee-length skirt of linked iron rings over the hide-covered legs, a wide nail-studded belt, one iron-plated glove and tall black hide boots",
+  "palette": [
+   [
+    "nail iron",
+    "#5b5552"
+   ],
+   [
+    "bitter rust",
+    "#a43e16"
+   ],
+   [
+    "sickly mint",
+    "#b8f0c8"
+   ]
+  ],
+  "kit": "a set of hand-long, square-cut iron spirit nails, each trailing a bound wisp of sickly mint light, with a short iron hammer and a hide nail roll on the belt",
+  "variant": "spirit-binding iron nails",
+  "work": "Intimidation: serves as a thrall master, breaking the defiance of new captives with threats and strict orders"
+ }
+]

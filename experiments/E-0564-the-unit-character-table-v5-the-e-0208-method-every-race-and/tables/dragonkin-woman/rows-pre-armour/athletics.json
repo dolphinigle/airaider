@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-1",
+  "name": "Dragonkin roof-beam carrier",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent, steady dragonkin who carries the great roof beams and never sets one down early.",
+  "personality": "silent, steady, dependable, proud",
+  "expression": "calm, level gaze, lips closed",
+  "face": "dark brown skin, short white hair in tight curls, heavy black horns curving forward past the brow, a few dark teal scales at the temples, pale grey slit-pupilled eyes, high broad cheekbones, a strong jaw and full lips",
+  "body": "athletic",
+  "bodyText": "tall and powerful, dark brown skin, firm round shoulders, toned arms, a strong back and strong thighs, dark teal scales over the shoulder tops, a thick dark teal scaled tail",
+  "mark": "",
+  "heightCm": 183,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-shouldered body wraps",
+  "clothes": "storm-teal cloth labour wraps wound close from one shoulder down to the knee, the other shoulder and both arms bare, clay-pink binding along the edges, a broad dark-plum hide belt, a clay-pink shoulder pad and flat dark-plum hide boots",
+  "palette": [
+   [
+    "storm teal",
+    "#2f6f78"
+   ],
+   [
+    "clay pink",
+    "#c98f7c"
+   ],
+   [
+    "dark plum",
+    "#3d2238"
+   ]
+  ],
+  "kit": "a great squared oak roof beam and a padded wooden carrying yoke",
+  "variant": "roof beam and yoke",
+  "work": "Athletics: carries roof beams and heavy timber in the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-2",
+  "name": "Dragonkin sawing-bench forewoman",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm, teasing dragonkin who runs the sawing benches and rubs sore shoulders after the shift.",
+  "personality": "warm, teasing, capable, caring",
+  "expression": "a knowing, affectionate smile",
+  "face": "peach skin, long wavy chestnut hair spilling from under a tied dark-olive headscarf, smooth brown horns curling round beside the ears, a few terracotta scales at the temples, warm brown eyes with soft lashes, a rounded face, full lips and a dimple in one cheek",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, peach skin, smooth rounded shoulders, sturdy forearms with a scatter of terracotta scales, a thick terracotta scaled tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder blouse with a knee skirt",
+  "clothes": "a powder-blue cotton work blouse worn off both shoulders with a gathered neckline and sleeves pushed to the elbow, tucked into a high-waisted terracotta-pink knee skirt buttoned down the front, a dark-olive leather belt and laced dark-olive boots",
+  "palette": [
+   [
+    "terracotta pink",
+    "#d98a78"
+   ],
+   [
+    "powder blue",
+    "#b4cfe6"
+   ],
+   [
+    "dark olive",
+    "#4a4a1e"
+   ]
+  ],
+  "kit": "a big wooden-framed bow saw with a coarse steel blade",
+  "variant": "big bow saw",
+  "work": "Athletics: runs the sawing benches and cuts timber to length in the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-3",
+  "name": "Dragonkin shed-wrecker",
+  "archetypeFamily": "delinquent",
+  "twist": "A rowdy dragonkin who knocks down old sheds with a sledgehammer and grins through the dust.",
+  "personality": "rowdy, bold, stubborn, loyal to her crew",
+  "expression": "a wide, daring grin with small fangs showing",
+  "face": "light tan skin, a bright orange mohawk with shaved sides, short jagged black horns, a few dark red scales at the temples, fierce yellow slit-pupilled eyes under thick orange brows, a straight bold nose, a wide mouth with small sharp fangs and black ring earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust and round hips, light tan skin, a bare firm waist, strong arms with dark red scales along the forearms, a heavy dark red scaled tail",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "ragged knotted shirt with short breeches",
+  "clothes": "a torn crimson sleeveless shirt knotted high above a bare midriff, dust-grey hide breeches cut off ragged at the upper thigh, a black studded belt, one long black cloth wrap from thigh to ankle on the left leg with the right leg bare, black work gloves and heavy scuffed black boots",
+  "palette": [
+   [
+    "crimson",
+    "#c42c3a"
+   ],
+   [
+    "dust grey",
+    "#a39d96"
+   ],
+   [
+    "black",
+    "#1f1d20"
+   ]
+  ],
+  "kit": "a long-handled demolition sledgehammer with a blunt iron head",
+  "variant": "demolition sledgehammer",
+  "work": "Athletics: knocks down old sheds and breaks up the timber for reuse in the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-4",
+  "name": "Dragonkin timber stacker",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool, exact dragonkin who bundles and stacks the timber so neatly that nobody dares touch it.",
+  "personality": "cool, exact, quiet, patient",
+  "expression": "a cool, unreadable look with one brow slightly raised",
+  "face": "very fair skin, navy hair in a blunt chin-length bob with a straight fringe, thin upright silver horns, a few blue-grey scales at the temples, narrow ice-blue eyes, fine straight brows, a slim nose and a pointed adult chin",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, very fair skin, slim strong hands, a few blue-grey scales on the forearms, a long sleek blue-grey scaled tail",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted knit shirt with narrow trousers",
+  "clothes": "a close ice-blue fine-knit shirt with a high neck and long sleeves, narrow ash-grey wool work trousers, an ink-dark rope harness crossed neatly over the chest and round the waist, ink leather gloves and tall plain ink boots",
+  "palette": [
+   [
+    "ice blue",
+    "#a9cfe0"
+   ],
+   [
+    "ash grey",
+    "#6f757c"
+   ],
+   [
+    "ink",
+    "#232a3b"
+   ]
+  ],
+  "kit": "iron log tongs and a neat coil of binding rope",
+  "variant": "log tongs and rope",
+  "work": "Athletics: bundles, binds and stacks the cut timber in the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-5",
+  "name": "Dragonkin log-splitting star",
+  "archetypeFamily": "idol / diva",
+  "twist": "A beaming dragonkin who splits logs in perfect rhythm while the whole yard claps along.",
+  "personality": "radiant, confident, generous, hard-working",
+  "expression": "a dazzling, open smile with bright eyes",
+  "face": "golden tan skin, rose-pink hair in a bouncing high ponytail with loose strands at the cheeks, glossy gold horns rising round the head like a low crown, a few pink scales at the temples, bright magenta eyes with long lashes, a heart-shaped adult face, glossy lips and small gold earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, golden tan skin, toned bare arms, a few glossy pink scales on the shoulders, a smooth pink scaled tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-sided vest-tunic with full-length trousers",
+  "clothes": "a sleeveless vermilion vest-tunic to the hip, open down both sides over a pale-turquoise wrapped chest band, its waist held by a broad violet-blue sash, high-waisted full-length trousers striped in violet blue and pale turquoise, vermilion wrist wraps and short violet-blue boots",
+  "palette": [
+   [
+    "vermilion",
+    "#f04e23"
+   ],
+   [
+    "pale turquoise",
+    "#a8ece4"
+   ],
+   [
+    "violet blue",
+    "#4a3fb0"
+   ]
+  ],
+  "kit": "a twin-bitted felling axe with a polished ash handle",
+  "variant": "twin-bitted axe",
+  "work": "Athletics: splits logs for firewood in the Work Yard"
+ }
+]

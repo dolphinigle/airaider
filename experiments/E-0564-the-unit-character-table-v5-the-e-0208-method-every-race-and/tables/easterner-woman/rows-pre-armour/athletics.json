@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-1",
+  "name": "Chinese firewood stacker",
+  "archetypeFamily": "genki",
+  "twist": "A tireless, cheerful Chinese who stacks the firewood and sings to keep the whole yard moving.",
+  "personality": "cheerful, tireless, loud, encouraging",
+  "expression": "a wide, bright, open-mouthed smile",
+  "face": "a Chinese face, a grown woman in her twenties; fair skin with a warm glow on the cheeks, a soft oval face with high rounded cheekbones, a small straight nose and full lips; bright brown almond eyes under lively arched brows; black hair in two high buns with long loose tails falling from them and a few strands at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; fair skin on bare shoulders, back and midriff, light working muscle in the arms, strong calves",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "halter belly-cover with short trousers",
+  "clothes": "a bright red diamond-shaped halter belly-cover embroidered with yellow flowers, lined and firmly tied at the neck and back, leaving the shoulders, back and sides of the waist bare; short sunny yellow wrapped trousers ending above the knee, tied with a red cloth sash; birch-white cloth wraps on the forearms and shins, flat red cloth shoes",
+  "palette": [
+   [
+    "bright red",
+    "#e0322f"
+   ],
+   [
+    "sunny yellow",
+    "#ffd34d"
+   ],
+   [
+    "birch white",
+    "#efe6d2"
+   ]
+  ],
+  "kit": "a thick rope log sling with wooden handles and a low wooden sledge loaded with split firewood",
+  "variant": "log sling and sledge",
+  "work": "Athletics: stacks and moves the firewood in the Work Yard",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-2",
+  "name": "Japanese beam sawyer",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A calm, steady Japanese who saws great beams in silence and never leaves work unfinished.",
+  "personality": "calm, steady, disciplined, reliable",
+  "expression": "a level, composed gaze with closed lips",
+  "face": "a Japanese face, a grown woman of about thirty; light tan skin, a long, clean-cut face with a firm jaw, a slim straight nose and a calm, even mouth; steady black single-lidded eyes under straight dark brows; black hair pulled into a high straight tail that reaches between the shoulder blades, the forehead clear",
+  "body": "athletic",
+  "bodyText": "a tall, toned build with firm shoulders, defined arms, a flat hard stomach and strong thighs; light tan skin on bare arms and shoulders",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "body wraps under tight labourer's overalls",
+  "clothes": "straw-yellow cotton wraps wound closely around the chest and waist, under tight river-blue labourer's overalls with a low square bib, crossed cloth straps and slim legs fitted down to the ankle; arms and shoulders bare; a clay-pink cloth belt knotted at the side, clay-pink wrist wraps, dark blue split-toed work boots",
+  "palette": [
+   [
+    "river blue",
+    "#1d5c78"
+   ],
+   [
+    "straw yellow",
+    "#d8cf58"
+   ],
+   [
+    "clay pink",
+    "#d99a8c"
+   ]
+  ],
+  "kit": "a broad-bladed timber saw with a long two-handed wooden grip, and an ink-line reel at the belt",
+  "variant": "broad timber saw",
+  "work": "Athletics: saws great beams for the Work Yard",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-3",
+  "name": "Chinese log splitter",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A fiery Chinese who splits the toughest logs and throws her whole heart into every swing.",
+  "personality": "fiery, passionate, stubborn, big-hearted",
+  "expression": "a fierce, eager grin with blazing eyes",
+  "face": "a Chinese face, a grown woman in her late twenties; sun-tanned skin, a strong heart-shaped face with broad high cheekbones, a short straight nose and a wide, bold mouth; golden upswept eyes under thick, sharply angled brows; dark red hair in wild shoulder-length layers, swept back from the face and sticking out at the ends",
+  "body": "curvy",
+  "bodyText": "a powerful hourglass figure with a full bust, a firm waist, round hips and strong thighs; tan skin on one bare shoulder, bare arms and the sides of the waist, clear muscle in the upper arms",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shouldered tunic with open sides",
+  "clothes": "an ember-orange hide wrap tunic fastened over one shoulder with an iron ring, the other shoulder and both arms bare, its sides open at the waist and laced with dark cords; a heavy belt of iron-grey plates; a knee-length dark hide skirt split at both sides to mid-thigh over short dark leggings; one studded iron-grey forearm guard, heavy dark hide boots with iron toe caps",
+  "palette": [
+   [
+    "ember orange",
+    "#d9541e"
+   ],
+   [
+    "iron grey",
+    "#6f7479"
+   ],
+   [
+    "dark hide",
+    "#3d2a20"
+   ]
+  ],
+  "kit": "a heavy long-handled splitting maul and two thick iron wedges",
+  "variant": "splitting maul, wedges",
+  "work": "Athletics: splits the toughest logs in the Work Yard",
+  "heritage": "chinese",
+  "skin": "tan",
+  "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-4",
+  "name": "Korean bathwater hauler",
+  "archetypeFamily": "lusty",
+  "twist": "A frank, flushed Korean who hauls bathwater all day and openly admires every strong back nearby.",
+  "personality": "frank, flirtatious, merry, hard-working",
+  "expression": "deeply flushed cheeks, half-lidded eyes and a hungry, playful smile",
+  "face": "a Korean face, a grown woman of about thirty; fair, rosy skin with a deep flush across the cheeks and nose, a soft rounded face with smooth cheekbones, a small rounded nose and very full parted lips; half-lidded hazel eyes with long lashes under soft, low brows; wine-brown hair in long damp waves swept over one shoulder",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft, strong thighs; fair, rosy skin on a fully bare back, shoulders and midriff, glistening with water, firm upper arms",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped knotted shirt with a short skirt",
+  "clothes": "a cropped water-carrier's shirt in thick, opaque peach cotton, its wide neck slipping off both shoulders, with loose elbow-length sleeves, a low-cut back and the front tails knotted firmly under the bust; a short teal linen work skirt, dark with water and hitched up at one hip with a rose-red cord, over close teal shorts; bare midriff and legs, a rose-red cloth band around one upper arm, simple straw sandals",
+  "palette": [
+   [
+    "peach",
+    "#f7b48f"
+   ],
+   [
+    "teal",
+    "#14797d"
+   ],
+   [
+    "rose red",
+    "#c22f55"
+   ]
+  ],
+  "kit": "a curved wooden shoulder yoke with two rope-hung wooden water buckets",
+  "variant": "yoke and buckets",
+  "work": "Athletics: hauls water for the baths from the Work Yard",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-5",
+  "name": "Korean stone carrier",
+  "archetypeFamily": "rival",
+  "twist": "A competitive Korean who carries the heaviest load in the yard and always counts her lead.",
+  "personality": "competitive, proud, driven, fair",
+  "expression": "a confident, challenging half-smile with one brow raised",
+  "face": "a Korean face, a grown woman in her mid-twenties; fair, clear skin, a slim face with a pointed chin, smooth flat cheekbones, a narrow straight nose and thin, smiling lips; sharp grey-brown monolid eyes under fine, straight brows; ash-brown hair in one tight side braid falling over the collarbone, with a short fringe brushed to one side",
+  "body": "slender",
+  "bodyText": "a willowy build with long legs, a narrow waist and lean, wiry muscle in the shoulders and arms; fair skin on the bare forearms and throat",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted knit jersey and trousers",
+  "clothes": "a close-knit ice-blue wool jersey with a band of navy Nordic patterning across the shoulders, snug through the body, its sleeves pushed up to the elbow; a wide navy leather lifting belt with two steel buckles; fitted navy wool trousers tucked into sturdy laced boots; an orange-red wool scarf knotted short at the neck and orange-red cuffs on the boots",
+  "palette": [
+   [
+    "ice blue",
+    "#a5cfe3"
+   ],
+   [
+    "navy",
+    "#1f2c4f"
+   ],
+   [
+    "orange-red",
+    "#e8552b"
+   ]
+  ],
+  "kit": "an A-shaped wooden back frame with padded straps, loaded with cut stones and a small barrel",
+  "variant": "wooden back frame",
+  "work": "Athletics: carries stone and barrels for the Work Yard",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "northern"
+ }
+]

@@ -1,0 +1,164 @@
+[
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-1",
+  "name": "European war-scythe harvester",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A hard-headed European harvest hand who fights with a war scythe and does whatever wins.",
+  "personality": "hard-headed, practical, blunt, tireless",
+  "expression": "flat, unimpressed half-squint",
+  "face": "a European face with fair, sun-reddened skin, a broad flat-bridged nose, a heavy square jaw under dark stubble, wind-chapped cheeks and a deep line between the brows; dark brown hair buzzed short to the head; flinty grey eyes under thick straight brows",
+  "body": "bara",
+  "bodyText": "massive sculpted muscle with hard abs, fair skin sun-reddened across the shoulders and forearms, a broad deep chest, thick bare arms with a band of black knotwork tattooed around the right upper arm, heavy thighs",
+  "mark": "tattoo: a band of black knotwork around the right upper arm",
+  "heightCm": 186,
+  "bulge": "large",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide, sleeveless",
+  "clothes": "sleeveless midnight-blue hide jerkin laced up both sides with poppy-red cord and fitted tight over his chest and abs, bare shoulders and arms, tight oatmeal-grey wool breeches, a plain midnight-blue leather belt with nothing hanging from it, poppy-red linen wraps at the wrists and sturdy midnight-blue calf boots",
+  "palette": [
+   [
+    "midnight blue",
+    "#1f2a4a"
+   ],
+   [
+    "poppy red",
+    "#d9442c"
+   ],
+   [
+    "oatmeal grey",
+    "#c9c2b0"
+   ]
+  ],
+  "kit": "a war scythe: a long curved steel blade set straight on a shoulder-high ash-wood haft with a leather-wrapped grip",
+  "variant": "war scythe",
+  "work": "Athletics: scythes the camp's hay meadows and hauls and stacks the bales in the Work Yard",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "lowerGarment": "tight oatmeal-grey wool breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-2",
+  "name": "Roman marble-pillar column carver",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A quiet Roman column carver who fights with a length of marble pillar and perfect calm.",
+  "personality": "calm, quiet, patient, steadfast",
+  "expression": "a level, untroubled gaze with closed lips",
+  "face": "a Roman face with fair skin lightly dusted with marble, a straight high-bridged nose, a heavy brow, deep-set grey eyes, a square jaw under a short dark brown beard, and close dark brown curls",
+  "body": "bara",
+  "bodyText": "massive sculpted chest and shoulders, carved abs, thick forearms and large strong hands, fair skin pale with stone dust",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long draped mantle over a loose tunic",
+  "clothes": "a long marble-white wool mantle draped in heavy folds over both shoulders and fastened with a round green stone brooch, over a loose shin-length granite-rose tunic with elbow sleeves and a broad vein-green woven belt, with sturdy laced leather sandals",
+  "palette": [
+   [
+    "marble dust",
+    "#dedbd4"
+   ],
+   [
+    "vein green",
+    "#5e8f76"
+   ],
+   [
+    "rose granite",
+    "#a8606a"
+   ]
+  ],
+  "kit": "a short, thick, fluted white marble pillar with green veins, chest-high, with a leather-wrapped grip carved into its middle",
+  "variant": "marble pillar",
+  "work": "Nature: digs the vegetable beds and builds up the farm's planting terraces",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-3",
+  "name": "European anchor-chain raider",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A laughing European raider who whirls a stolen ship's anchor-chain and sings through the fight.",
+  "personality": "wild, merry, bold, rowdy, generous",
+  "expression": "an open-mouthed laugh with fierce, bright eyes",
+  "face": "a European face with ruddy fair skin, high wide cheekbones, a strong crooked nose, a broad clean-shaven chin, wild blue eyes under thick copper brows, and copper-red auburn hair shaved at the sides with one long thick braid from the crown",
+  "body": "bara",
+  "bodyText": "huge sculpted chest, hard abs and powerful thighs, ruddy fair skin, with black jagged tattoo bands around both bare arms",
+  "mark": "tattoo: black jagged bands around both bare arms",
+  "heightCm": 189,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "harness over a bare torso",
+  "clothes": "a rust-brown leather harness joined by a large iron ring at the centre of his bare chest, snug studded raider-green hide shorts with a matt finish, a plain iron-buckled belt with nothing hanging from it, wide cuffs set with small ivory tusks, bare thighs, and heavy rust-brown strapped boots",
+  "palette": [
+   [
+    "raider green",
+    "#3d6a35"
+   ],
+   [
+    "rusted chain",
+    "#95512f"
+   ],
+   [
+    "tusk",
+    "#ede0c0"
+   ]
+  ],
+  "kit": "a long, heavy, rust-brown ship's anchor-chain with thick links and a solid iron ball at its end",
+  "variant": "ship's chain and ball",
+  "work": "Intimidation: trains fighters in the Training Pit and toughens them against a charging foe",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "orcish",
+  "lowerGarment": "snug studded raider-green hide shorts with a matt finish"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-4",
+  "name": "European clock-hand clockmaker",
+  "archetypeFamily": "craftsman",
+  "twist": "A proud European clockmaker who fights with a tower clock's great hand he forged himself.",
+  "personality": "proud, exact, hardworking, confident",
+  "expression": "a small, satisfied smile with a keen, measuring look",
+  "face": "a European face with clear fair skin, a narrow straight nose, lean cheeks, a cleft chin, sharp green eyes under straight black brows, a small neat black moustache, and black hair in tidy side-parted waves",
+  "body": "hunk",
+  "bodyText": "broad shoulders, a firm full chest, a trim waist and well-muscled forearms, smooth-toned fair skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "leather armour with brass plates",
+  "clothes": "a fitted dark brown leather breastguard riveted with polished brass plates, one round gear-toothed brass pauldron on the left shoulder, a midnight-teal linen shirt with sleeves rolled above the elbows, brown leather bracers, straight midnight-teal work trousers, a slim tool belt and sturdy brown boots",
+  "palette": [
+   [
+    "clock brass",
+    "#c99b3f"
+   ],
+   [
+    "oiled leather",
+    "#553726"
+   ],
+   [
+    "midnight teal",
+    "#15424d"
+   ]
+  ],
+  "kit": "a tower clock's great brass hand made into a two-handed blade, with a long tapering sharpened edge, a spade-shaped point, a pierced round hub as the guard and a leather-wrapped grip",
+  "variant": "clock-hand blade",
+  "work": "Crafting: saws planks and turns wooden wheels, pulleys and bowls in the workshop",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ }
+]

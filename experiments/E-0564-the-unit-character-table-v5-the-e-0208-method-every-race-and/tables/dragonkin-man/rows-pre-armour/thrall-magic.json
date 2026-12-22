@@ -1,0 +1,227 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-1",
+  "name": "Dragonkin thunder-mage thrall",
+  "archetypeFamily": "berserker",
+  "twist": "A brooding dragonkin thunder mage whose lightning runs wild whenever the crowd begins to shout.",
+  "personality": "brooding, intense, short-tempered, dangerous",
+  "expression": "a dark, lowered glare with bared fangs",
+  "face": "a fierce adult dragon face with glossy thundercloud-purple scales, an electric-yellow throat and underjaw, a long angular snout, a heavy brow ridge, strong fangs and white glowing eyes; jagged zigzag horns in dark slate; no head hair: smooth scales over his crown between the horns",
+  "body": "bara",
+  "bodyText": "massive bara build with a huge scaled chest, sculpted abs and thick arms; thundercloud-purple scales, an electric-yellow chest and belly, a heavy purple tail",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a singed storm-grey cloth loincloth with a scorched ragged hem, held by a plaited dull-yellow cloth belt, scorched dark rags wrapped round both wrists, his chest, abs and thighs bare",
+  "palette": [
+   [
+    "storm grey",
+    "#6a7078"
+   ],
+   [
+    "scorched",
+    "#413b39"
+   ],
+   [
+    "dull yellow",
+    "#bda04d"
+   ]
+  ],
+  "kit": "a crackling ball of white-yellow lightning",
+  "variant": "ball lightning",
+  "work": "Magic: gladiator drills, lightning fighting for the arena shows",
+  "disposition": "Menacing",
+  "before": "A storm-caller who guarded a mountain pass",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain winds several times round his ribs and upper arms, pinning the arms to his sides and pulling taut across his chest, and a broad iron collar sits on his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a crackling ball of lightning",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-2",
+  "name": "Dragonkin ice-prince thrall",
+  "archetypeFamily": "aloof prince",
+  "twist": "A haughty dragonkin ice prince who freezes the arena floor and grants the crowd no glance.",
+  "personality": "haughty, cold, dignified, self-controlled",
+  "expression": "a cool, disdainful look with the chin held high",
+  "face": "a handsome, regal adult dragon face with diamond-pale blue scales, a white muzzle underside and throat, a long slim snout, high cheek ridges and narrow cold sapphire eyes; a crown of clear pale crystal horns; long straight white hair growing from his crown between the horns and falling down his back",
+  "body": "hunk",
+  "bodyText": "tall hunk build with broad shoulders, a firm scaled chest, defined abs and long strong legs; diamond-pale blue scales with a faint sparkle, a white chest and belly, a long pale blue tail",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a skirt",
+  "clothes": "a tattered frost-blue silk hip drape with a deep-navy waistband and a frayed knee-length hem, a cracked tarnished-silver ornamental collarpiece lying over the shoulders, one torn sheer frost-blue gauze sleeve, his chest and abs bare",
+  "palette": [
+   [
+    "frost blue",
+    "#8fb0c4"
+   ],
+   [
+    "cracked silver",
+    "#a9adb0"
+   ],
+   [
+    "deep navy",
+    "#343f5c"
+   ]
+  ],
+  "kit": "a long sharp shard of glowing blue ice",
+  "variant": "ice shard",
+  "work": "Magic: gladiator drills, ice fighting for the arena shows",
+  "disposition": "Captured noble",
+  "before": "A prince of a frozen mountain kingdom",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough iron collar sits high on his neck above the silver collarpiece, and an iron cuff on each wrist is held by a short chain close up to the collar, so his forearms stay raised and flexed before his bare chest.",
+  "jobPiece": "a shard of blue ice",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-3",
+  "name": "Dragonkin lamplighter thrall",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A bashful, kind dragonkin lamplighter whose warm golden light orbs dazzle his opponents without hurting them.",
+  "personality": "bashful, kind, gentle, sincere",
+  "expression": "a small shy smile with blushing cheeks",
+  "face": "a warm, broad adult dragon face with soft matt apricot scales, a cream muzzle underside and throat, a short blunt snout, a strong wide jaw, a rosy blush over the cheeks and shy dark-lashed brown eyes; thick, smooth, rounded cream horns; no head hair: smooth scales over his crown between the horns",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy shoulders and thick forearms; soft apricot scales, a cream chest and belly, a thick blunt apricot tail",
+  "mark": "",
+  "heightCm": 195,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a billowing pale-grey muslin smock to the knees with wide gathered sleeves, rounding out over his belly, a drooping dusty-rose cloth bow at the neck, loose faded sky-blue trousers with patched knees",
+  "palette": [
+   [
+    "muslin grey",
+    "#bcbab2"
+   ],
+   [
+    "faded sky",
+    "#94abba"
+   ],
+   [
+    "dusty rose",
+    "#bd9490"
+   ]
+  ],
+  "kit": "a floating orb of soft golden light",
+  "variant": "golden light orb",
+  "work": "Magic: gladiator drills, dazzling light for the arena shows",
+  "disposition": "Shy",
+  "before": "A lamplighter in a quiet river town",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a floating orb of golden light",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-4",
+  "name": "Dragonkin shadow-mage thrall",
+  "archetypeFamily": "bad boy",
+  "twist": "A reckless dragonkin shadow mage who fights dirty, laughs loudly and spits towards the master's box.",
+  "personality": "reckless, rebellious, mocking, bold",
+  "expression": "a mocking, fanged sneer with angry eyes",
+  "face": "a sharp, roguish adult dragon face with matt black scales, a deep purple throat and underjaw, a lean pointed snout, a crooked fanged grin, angled brow spines and wicked lime-yellow slit eyes; devilish black horns hooked forward at the tips; a spiked violet head tuft growing from his crown between the horns",
+  "body": "hunk",
+  "bodyText": "compact, athletic hunk build with a hard scaled chest, tight abs and wiry strong arms; matt black scales, a purple chest and belly, a whip-like black tail",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a shredded ink-black cloak-shirt hanging from one shoulder in long torn strips, the other shoulder, chest and abs bare, rough maroon trousers with ripped knees, tied with an ash-grey cord",
+  "palette": [
+   [
+    "ink black",
+    "#322f36"
+   ],
+   [
+    "rough maroon",
+    "#6d383c"
+   ],
+   [
+    "ash",
+    "#98928a"
+   ]
+  ],
+  "kit": "a writhing ribbon of violet-black shadow",
+  "variant": "shadow ribbon",
+  "work": "Magic: gladiator drills, shadow fighting for the arena shows",
+  "disposition": "Defiant",
+  "before": "A shadow mage who robbed rich tax collectors",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "Rough iron manacles joined by a short chain hold his wrists, and a cracked iron collar on his neck has a short broken chain hanging from its front, the last link snapped open.",
+  "jobPiece": "a writhing ribbon of shadow",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-5",
+  "name": "Dragonkin hearth-mage thrall",
+  "archetypeFamily": "daddy",
+  "twist": "A warm, fatherly dragonkin hearth-fire mage who shields the newer fighters behind walls of flame.",
+  "personality": "warm, fatherly, steady, protective",
+  "expression": "a calm, reassuring half-smile",
+  "face": "a rugged, kind adult dragon face with hearth-brick red scales, a golden muzzle underside and throat, a broad square snout, a wide strong jaw with short blunt chin spines, and glowing amber eyes under heavy brows; sturdy dark brown horns curled beside the head; no head hair: smooth scales over his crown between the horns",
+  "body": "bear",
+  "bodyText": "broad, heavy bear build with a deep chest, thick arms and a solid soft belly; hearth-brick red scales, a golden chest and belly, a stout brick-red tail",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "mage's robe with a shawl",
+  "clothes": "a roomy faded-terracotta wool mage's robe to the ankles with wide patched sleeves and an ember-brown burnt hem, a thick darned cream knitted shawl round the shoulders, the neck open at the throat",
+  "palette": [
+   [
+    "faded terracotta",
+    "#b0694c"
+   ],
+   [
+    "ember brown",
+    "#694433"
+   ],
+   [
+    "knitted cream",
+    "#d1c2a0"
+   ]
+  ],
+  "kit": "a round, steady orange hearth flame",
+  "variant": "hearth flame",
+  "work": "Magic: gladiator drills, fire shielding for the arena shows",
+  "disposition": "Enduring",
+  "before": "A hearth mage who kept a mountain refuge warm",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A plain rough hide collar sits round his neck above the shawl, its front smooth and plain all the way round.",
+  "jobPiece": "a cupped hearth flame",
+  "keepsake": "a little dark iron stove-door charm on a cord at the belt"
+ }
+]

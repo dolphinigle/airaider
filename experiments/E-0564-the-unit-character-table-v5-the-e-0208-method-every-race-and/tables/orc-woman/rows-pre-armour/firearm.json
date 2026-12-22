@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-1",
+  "name": "Orc rum-loving privateer",
+  "archetypeFamily": "lusty",
+  "twist": "A flushed, laughing orc privateer who loves rum, broadsides and every handsome sailor aboard.",
+  "personality": "lusty, merry, bold, generous, frank",
+  "expression": "flushed and laughing, with an inviting half-lidded look",
+  "face": "warm emerald green skin with a deep rosy flush over the cheeks and nose, a full adult face with a strong rounded jaw, wide full lips, small neat white tusks, thick arched black brows, heavy-lidded bright green eyes, pointed ears with gold hoops, wild black curls tumbling past her shoulders",
+  "body": "voluptuous",
+  "bodyText": "tall and lush, a very full bust, wide hips, soft strong thighs and firm rounded arms, smooth warm emerald skin",
+  "mark": "",
+  "heightCm": 182,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-front coat over a corset, naval",
+  "clothes": "a long navy blue sea coat with brass buttons and wide turned-back cuffs, worn fully open over a rum-amber leather corset laced up the front with a low neckline, bare collarbones, a flushed-rose silk sash at the waist, fitted navy breeches, tall brown turned-down boots and a navy tricorne with amber trim",
+  "palette": [
+   [
+    "sea navy",
+    "#173a6b"
+   ],
+   [
+    "rum amber",
+    "#c8791c"
+   ],
+   [
+    "flushed rose",
+    "#e8798a"
+   ]
+  ],
+  "kit": "a heavy flintlock volley pistol with four brass barrels and a walnut grip, a powder horn and a small rum flask on her belt",
+  "variant": "four-barrelled volley pistol",
+  "work": "negotiation: trader who sells the company's captured cargo and rum to harbour merchants"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-2",
+  "name": "Orc regal musket colonel",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A regal orc colonel who fires an engraved musket and accepts surrender with a gracious nod.",
+  "personality": "regal, proud, gracious, composed",
+  "expression": "a small gracious smile, chin high, cool confident eyes",
+  "face": "polished jade green skin, an elegant oval adult face with high cheekbones, a straight slim nose, rose-painted lips, small polished tusks, fine silver-blonde brows, long-lashed purple eyes, pointed ears with pearl drops, glossy silver-blonde ringlets falling to her chest",
+  "body": "curvy",
+  "bodyText": "an upright hourglass figure, a full bust, a clear waist, round hips and long firm legs, smooth polished jade skin",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted infantry dress uniform with a pleated skirt",
+  "clothes": "a fitted turquoise dress-uniform jacket buttoned to a high ivory collar, with ivory braid across the front and fringed ivory epaulettes, a wide court-rose sash from shoulder to waist, an ivory pleated skirt to mid-thigh over opaque ivory stockings, white gloves, tall polished turquoise boots and a low turquoise shako with a short rose plume",
+  "palette": [
+   [
+    "regal turquoise",
+    "#0f9aa0"
+   ],
+   [
+    "court rose",
+    "#e86a92"
+   ],
+   [
+    "ivory",
+    "#f7f1dd"
+   ]
+  ],
+  "kit": "a long flintlock musket with an ivory-inlaid stock and silver lock plates engraved with curling leaves, a turquoise cartridge box on a white belt",
+  "variant": "engraved ivory-stocked musket",
+  "work": "leadership: drill trainer who teaches recruits to march and hold a line on the parade ground"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-3",
+  "name": "Orc swivel-gun crewwoman",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A hardworking orc gun crewwoman who hauls her small swivel cannon and keeps it spotless.",
+  "personality": "diligent, earnest, modest, reliable",
+  "expression": "an attentive, earnest look with a small willing smile",
+  "face": "fresh moss green skin, a long adult face with a defined jaw, a straight nose with a slightly broad tip, short blunt tusks, straight black brows, earnest deep brown eyes, pointed ears, black hair pulled back into a short practical braid with a few loose strands at the temples",
+  "body": "slender",
+  "bodyText": "tall and lean, long legs, a narrow waist, light wiry muscle in the shoulders and forearms, fresh moss green skin",
+  "mark": "",
+  "heightCm": 185,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted gun-crew work uniform",
+  "clothes": "a close-fitted gunner-blue wool jacket with a short stand collar and two rows of brass buttons, sleeves rolled to the elbow over bare forearms, a narrow dark grey leather apron tied tight at the waist, snug dark grey breeches, a brass-buckled tool belt and sturdy knee-high black boots",
+  "palette": [
+   [
+    "gunner blue",
+    "#3a6ea5"
+   ],
+   [
+    "brass",
+    "#d1a03a"
+   ],
+   [
+    "dark grey",
+    "#3c3c40"
+   ]
+  ],
+  "kit": "a small polished brass swivel cannon with an iron yoke, a wooden stock and a broad leather carrying strap, a short ramrod and a pouch of iron shot",
+  "variant": "portable swivel gun",
+  "work": "smithing: casts and bores gun barrels at the forge for the company armoury"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-4",
+  "name": "Orc hand-mortar bombardier",
+  "archetypeFamily": "genki",
+  "twist": "A loud, happy orc who fires a stubby hand mortar and cheers every distant boom.",
+  "personality": "loud, cheerful, tireless, fearless, friendly",
+  "expression": "a huge open grin with bright, excited eyes",
+  "face": "bright spring green skin, a broad heart-shaped adult face with strong cheekbones and a firm chin, a short wide nose, a big mouth with two stout little tusks, thick smoky brows, lively cherry-red eyes, pointed ears, smoky grey-pink hair in two thick puffy tails with a choppy fringe, round brass-rimmed goggles pushed up on her forehead",
+  "body": "curvy",
+  "bodyText": "a compact hourglass figure, a full bust, a clear waist with a softly toned stomach, round hips and strong thighs, bright spring green skin",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "low-backed quilted romper",
+  "clothes": "a sleeveless gunner's romper of blast-yellow cotton quilted in fat diamonds, buckled at each shoulder with smoke-blue leather straps, scooped low across the back and cut high on the thigh with padded rolled edges, a cherry-red powder pouch strapped round one bare thigh, one cherry-red leather glove reaching the upper arm, and heavy smoke-blue ankle boots with yellow laces; arms, upper back and legs bare",
+  "palette": [
+   [
+    "blast yellow",
+    "#ffdd33"
+   ],
+   [
+    "smoke blue",
+    "#5f7486"
+   ],
+   [
+    "cherry red",
+    "#e3173e"
+   ]
+  ],
+  "kit": "a stubby flintlock hand mortar with a wide bronze barrel and a short thick wooden stock, a satchel of round black iron grenades",
+  "variant": "flintlock hand mortar",
+  "work": "mining: sets powder charges to break open new stone and ore faces in the mine"
+ }
+]

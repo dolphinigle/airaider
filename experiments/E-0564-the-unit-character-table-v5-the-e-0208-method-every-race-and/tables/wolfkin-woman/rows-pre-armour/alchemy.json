@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-1",
+  "name": "Wolfkin glow-powder alchemist",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A reclusive wolfkin who mixes glowing powders all night and lights up whenever someone asks about them.",
+  "personality": "reclusive, curious, absorbed, awkward, warm once she is talking",
+  "expression": "sleepy eyes with a small, eager smile",
+  "face": "very pale skin, a soft oval adult face with a straight narrow nose and faint shadows under tired green eyes; long tangled lilac hair falling past her shoulders with loose strands over her cheeks; tall grey wolf ears; round brass goggles pushed up on her brow",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, very pale skin, a fluffy grey wolf tail",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "alchemist's work robe",
+  "clothes": "a baggy dull-violet alchemist's robe to the ankle with thick, wide sleeves pushed up at the wrists, a dark grey canvas apron splashed with glow-green powder stains, a loose dark grey cord belt and soft dark grey felt boots; only her neck, collarbones and hands show",
+  "palette": [
+   [
+    "dull violet",
+    "#75629b"
+   ],
+   [
+    "glow green",
+    "#a6f06b"
+   ],
+   [
+    "dark grey",
+    "#3b3b42"
+   ]
+  ],
+  "kit": "a dark stone mortar and pestle, and small corked glass jars of glowing green powder hung from her belt",
+  "variant": "luminous powders",
+  "work": "alchemy: grinds and mixes glowing powders for lamps and signal lights in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-2",
+  "name": "Wolfkin court perfumer",
+  "archetypeFamily": "brat",
+  "twist": "A sharp-tongued wolfkin perfumer, once of the royal court, who blends costly scents and teases every buyer.",
+  "personality": "smug, sharp-tongued, spoiled, refined, playful",
+  "expression": "a smug half-smile with one raised eyebrow",
+  "face": "smooth olive skin, a heart-shaped adult face with high cheekbones, a small straight nose and full lips painted hot pink; haughty hazel eyes with long dark lashes; sleek black hair in a chin-length bob with a clean side parting; pointed black wolf ears with small gold earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth olive shoulders and arms, a glossy black wolf tail",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "high-necked silk sheath dress",
+  "clothes": "a champagne silk sheath dress with a high neck and bare shoulders, cut close from throat to mid-calf with a short slit at the back, a short sable-brown fur collar, a wide hot-pink silk sash knotted at the side and sable-brown heeled ankle boots; bare shoulders and arms show",
+  "palette": [
+   [
+    "champagne",
+    "#f0d9b0"
+   ],
+   [
+    "hot pink",
+    "#e8408a"
+   ],
+   [
+    "sable",
+    "#4a3330"
+   ]
+  ],
+  "kit": "a faceted crystal perfume flask with a hot-pink silk tassel and a slim glass dropper",
+  "variant": "perfume flask",
+  "work": "alchemy: blends fine perfumes and scented oils in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-3",
+  "name": "Wolfkin bath-salt maker",
+  "archetypeFamily": "genki",
+  "twist": "A bouncing wolfkin who invents fizzing bath salts and wants everyone to try the newest colour.",
+  "personality": "bubbly, inventive, generous, tireless",
+  "expression": "a wide, open grin with bright eyes",
+  "face": "warm brown skin, a round-cheeked adult face with a broad soft nose, deep dimples and thick brows; sparkling brown eyes; springy black-brown curls to the jaw held back by a raspberry cloth headband; upright dark brown wolf ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, strong soft thighs, warm brown skin, a bushy dark brown wolf tail",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "open-backed short apron-dress over trunks",
+  "clothes": "a very short bright-turquoise apron-dress of waxed linen, cut in one flat piece from a high straight neckline to the upper thigh, its back and sides open and held by three big raspberry bows down each side, a scalloped lemon hem and one round lemon pocket, over fitted raspberry trunks, bare shoulders, back and legs, flat raspberry bathhouse clogs",
+  "palette": [
+   [
+    "bright turquoise",
+    "#2cc3bd"
+   ],
+   [
+    "raspberry",
+    "#d42f62"
+   ],
+   [
+    "lemon",
+    "#fbe87c"
+   ]
+  ],
+  "kit": "a hand-held wooden salt press and a belt rack of small glass jars filled with coloured salts",
+  "variant": "bath-salt press",
+  "work": "alchemy: mixes and presses fizzing bath salts for the bathhouse in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-4",
+  "name": "Wolfkin tonic-show singer",
+  "archetypeFamily": "idol / diva",
+  "twist": "A showy wolfkin who sells her healing tonics from a little stage and sings their praises beautifully.",
+  "personality": "showy, charming, confident, persuasive, big-hearted",
+  "expression": "a dazzling stage smile with lowered lashes",
+  "face": "glowing olive skin, a long elegant adult face with a proud high-bridged nose, a beauty spot beside her mouth and full ruby-red lips; bright emerald eyes under arched brows; long glossy red-violet hair in one deep wave swept over her left shoulder; dark plum wolf ears with pale gold drop earrings",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, a defined waist, glowing olive shoulders and arms, a long dark plum wolf tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sweetheart gown with a ruffled slit",
+  "clothes": "a floor-length bright-emerald gown sewn with glittering sequins, a structured sweetheart neckline, a skirt with a ruby-ruffled side slit to mid-thigh, a pale gold corded belt, long pale gold gloves and ruby heeled shoes; bare shoulders, cleavage and one leg show",
+  "palette": [
+   [
+    "bright emerald",
+    "#139a5c"
+   ],
+   [
+    "ruby",
+    "#c2203f"
+   ],
+   [
+    "pale gold",
+    "#f2dc9b"
+   ]
+  ],
+  "kit": "a ruby glass tonic bottle with a gold stopper and an open velvet-lined wooden show case of unlabelled tonic bottles",
+  "variant": "healing tonics",
+  "work": "alchemy: brews and bottles healing tonics in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-5",
+  "name": "Wolfkin antidote apothecary",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A blunt wolfkin who brews antidotes from deadly venom and charges whatever the hour demands.",
+  "personality": "blunt, calculating, unsentimental, steady, sharp-eyed",
+  "expression": "a cool, level stare with a closed mouth",
+  "face": "tawny skin, a lean angular adult face with hollow cheeks, a sharp jaw, a narrow aquiline nose and thin straight brows; cold yellow-green eyes; straight near-black hair pulled into a severe low tail with a centre parting; narrow dark brown wolf ears",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, tawny skin, a sleek dark brown wolf tail",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted apothecary's coat",
+  "clothes": "a close-cut steel-blue wool apothecary's coat buttoned to a stiff standing collar, long fitted wine leather sleeves, venom-lime piping along the front seam, a narrow steel-blue skirt to just below the knee, a wine leather vial belt and tall wine leather boots; covered to the throat and wrists",
+  "palette": [
+   [
+    "steel blue",
+    "#4b6e91"
+   ],
+   [
+    "venom lime",
+    "#c3dc3c"
+   ],
+   [
+    "wine",
+    "#641e32"
+   ]
+  ],
+  "kit": "a long glass dropper and a row of stoppered vials of lime-coloured venom in her belt",
+  "variant": "venom antidotes",
+  "work": "alchemy: distils venom into antidotes in the alchemy workshop"
+ }
+]

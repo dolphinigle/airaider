@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-1",
+  "name": "Catkin silk dyer",
+  "archetypeFamily": "aesthete",
+  "twist": "A refined catkin silk dyer who spends days seeking one shade of truly beautiful blue.",
+  "personality": "refined, patient, exacting, dreamy",
+  "expression": "a soft, absorbed gaze with a faint smile",
+  "face": "an elegant adult face with light beige skin, a long straight nose, high cheekbones and a small full mouth; half-lidded sapphire eyes with slit pupils; teal-black hair in a loose chignon with long strands slipping free at the nape; blue-grey cat ears",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, smooth light beige skin, a graceful bare back, a slim blue-grey cat tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-backed gown",
+  "clothes": "a sleeveless, high-necked gown of hand-dyed silk, pale water blue at the collar deepening to indigo at the ankle-length hem, cut loose and flowing with the whole back open to the waist, a narrow peony-pink silk cord tied at the waist, flat indigo slippers",
+  "palette": [
+   [
+    "indigo",
+    "#2f3c8f"
+   ],
+   [
+    "water blue",
+    "#9fd0e0"
+   ],
+   [
+    "peony",
+    "#e07a9f"
+   ]
+  ],
+  "kit": "a long wooden dye paddle stained blue and several lengths of freshly dyed silk",
+  "variant": "silk dyeing",
+  "work": "Tailoring: dyes silk and thread in the vats for the company's tailors"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-2",
+  "name": "Catkin flag maker",
+  "archetypeFamily": "genki",
+  "twist": "A bouncy catkin who sews bright flags and ribbons and waves each one to test it.",
+  "personality": "cheerful, energetic, friendly, loud",
+  "expression": "a wide, open-mouthed grin with sparkling eyes",
+  "face": "a lively adult face with warm brown skin, round cheekbones, a short broad nose and a wide smile showing one small fang; bright amber eyes with slit pupils and thick lashes; orange curls gathered in two big puffs; calico cat ears in white, orange and black",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, strong legs, warm brown skin with a bare midriff and shoulders, a calico cat tail",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "backless patchwork pinafore-romper",
+  "clothes": "a one-piece pinafore-romper of scarlet, turquoise and lemon cotton patches, with a broad, firmly lined square bib, wide scarlet ribbon straps crossed over a fully bare back, open sides above the waist, and short puffed legs gathered at the upper thigh with lemon ribbon; a turquoise waistband with a large flat pocket, bare arms and legs, rolled lemon ankle socks and laced scarlet shoes",
+  "palette": [
+   [
+    "scarlet",
+    "#ea3434"
+   ],
+   [
+    "turquoise",
+    "#22b5b0"
+   ],
+   [
+    "lemon",
+    "#fbe04f"
+   ]
+  ],
+  "kit": "a pair of giant tailor's scissors, a belt strung with wooden ribbon spools and a small plain striped flag",
+  "variant": "flag sewing",
+  "work": "Tailoring: cuts and sews the company's flags, pennants and ribbons"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-3",
+  "name": "Catkin cloak maker",
+  "archetypeFamily": "onee-san",
+  "twist": "A motherly catkin cloak maker who wraps shivering recruits up and teases them until they smile.",
+  "personality": "warm, teasing, capable, generous",
+  "expression": "a fond, knowing smile with one raised eyebrow",
+  "face": "a warm, mature-looking adult face with tan skin, a soft oval jaw, a gently curved nose, full lips and a small beauty spot under the mouth; honey-coloured eyes with slit pupils; long dark brown waves swept over one shoulder; fluffy brown cat ears",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, rounded arms, warm tan skin, a thick fluffy brown cat tail",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted gown",
+  "clothes": "a long-sleeved, ankle-length teal wool gown cut close from shoulder to knee with a modest round neckline, a short rose wool shawl draped around the shoulders and fastened with a honey-amber brooch, a honey-brown leather belt, soft brown boots",
+  "palette": [
+   [
+    "teal wool",
+    "#2f7f86"
+   ],
+   [
+    "shawl rose",
+    "#d98a94"
+   ],
+   [
+    "honey",
+    "#d79a3c"
+   ]
+  ],
+  "kit": "heavy iron cloak shears, a bolt of thick teal wool and a honey-coloured pincushion at the belt",
+  "variant": "cloak cutting",
+  "work": "Tailoring: cuts and lines warm wool cloaks for the recruits"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-4",
+  "name": "Catkin leather stitcher",
+  "archetypeFamily": "scary softie",
+  "twist": "A scowling catkin leather stitcher who mends soldiers' gloves and adores soft rabbit-fur linings.",
+  "personality": "gruff, intimidating, tender-hearted, reliable",
+  "expression": "a hard scowl with a faint blush",
+  "face": "a sharp adult face with olive skin, a strong square jaw, a straight nose, heavy dark brows and a firm mouth with two small fangs; narrow, sharp yellow eyes with slit pupils; black chin-length hair cut in jagged layers, falling across the brow; black cat ears with white tips",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm bare shoulders and arms, a flat hard stomach, strong thighs, olive skin, a black cat tail with white patches",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide bodice with leggings",
+  "clothes": "a sleeveless charcoal hide bodice fitted tight to the body and cross-stitched down the front in thick saddle-tan thread, tight charcoal leggings laced in tan up the outer thighs, a low tan tool belt, fingerless tan work gloves lined with powder-pink rabbit fur, charcoal knee boots with matching pink fur cuffs",
+  "palette": [
+   [
+    "charcoal",
+    "#3a3a40"
+   ],
+   [
+    "saddle tan",
+    "#b5763d"
+   ],
+   [
+    "powder pink",
+    "#f2bccb"
+   ]
+  ],
+  "kit": "a wooden-handled stitching awl, a reel of waxed thread and a half-mended leather glove lined with rabbit fur",
+  "variant": "leather stitching",
+  "work": "Tailoring: stitches and mends the soldiers' leather gloves, straps and linings"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-5",
+  "name": "Catkin glove maker",
+  "archetypeFamily": "femme fatale",
+  "twist": "A sultry catkin glove maker who measures each hand slowly and is never forgotten by customers.",
+  "personality": "sultry, confident, observant, unhurried",
+  "expression": "a slow, inviting half-smile under lowered lids",
+  "face": "a striking adult face with deep brown skin, sculpted cheekbones, a broad soft nose, a pointed chin and full lips painted red; long-lashed emerald eyes with slit pupils; a glossy black bob set in close finger waves, with small pearl earrings; sleek black cat ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, long smooth legs, deep brown skin with bare shoulders, a sleek black cat tail",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "evening dress with lace back and slit",
+  "clothes": "a floor-length ink-blue satin evening dress with a structured sweetheart bodice on thin straps, a back panel of sheer ink lace and a side slit to mid-thigh, long lipstick-red kid gloves to above the elbow, a fine pearl-beaded belt, ink heeled shoes",
+  "palette": [
+   [
+    "ink",
+    "#1b1f33"
+   ],
+   [
+    "lipstick red",
+    "#c01f3c"
+   ],
+   [
+    "pearl",
+    "#e9e2dc"
+   ]
+  ],
+  "kit": "polished wooden glove stretchers, a silver thimble and a pair of unfinished pearl-white kid gloves",
+  "variant": "glove making",
+  "work": "Tailoring: measures hands, then cuts and sews fine gloves to order"
+ }
+]

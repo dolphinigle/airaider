@@ -1,0 +1,187 @@
+[
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-1",
+  "name": "Orc bog-remedy sage",
+  "archetypeFamily": "ancient sage",
+  "twist": "A merry ancient orc who brews bog remedies and welcomes anyone willing to listen.",
+  "personality": "merry, wise, welcoming, talkative",
+  "expression": "a broad, twinkling smile",
+  "face": "dark moss-green skin, a broad handsome old face with deep laugh lines, round cheeks and a wide flat nose, thick worn ivory tusks, bushy white brows, bright pale green eyes, an enormous frizzy white mane and a huge frizzy white beard, long pointed ears",
+  "body": "bear",
+  "bodyText": "a wide, heavy bear build with a big solid belly, thick arms and sloping strong shoulders, dark moss-green skin",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "layered shawls over a long robe",
+  "clothes": "two layered bog-brown wool shawls with marsh-violet fringes, a long loose moss-light robe with wide sleeves, a thick rope belt hung with small marsh-violet cloth pouches, soft bog-brown hide boots; only his face and hands show",
+  "palette": [
+   [
+    "bog brown",
+    "#54452f"
+   ],
+   [
+    "moss light",
+    "#a3b35f"
+   ],
+   [
+    "marsh violet",
+    "#7d6aa0"
+   ]
+  ],
+  "kit": "a round clay cauldron of bubbling green remedy and a long wooden stirring spoon",
+  "variant": "clay cauldron",
+  "work": "Alchemy: brews bog-herb remedies and tonics in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-2",
+  "name": "Orc antidote brewer",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A contemptuous orc who calls poisoners idiots and brews free antidotes for their victims.",
+  "personality": "contemptuous, clever, blunt, secretly generous",
+  "expression": "a cold sneer with one brow raised",
+  "face": "grey-green skin, a lean handsome face with sharp cheekbones, a straight narrow nose and a clean-shaven hard jaw, short sharp tusks, thin arched black brows, narrow acid-green eyes, black hair slicked back with one loose strand over the forehead, long pointed ears",
+  "body": "hunk",
+  "bodyText": "a tall, trim hunk build with a firm broad chest, a narrow waist and long muscular legs, grey-green skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide doublet",
+  "clothes": "a dark teal hide doublet laced tight down the front from its high stiff collar to the hips, long glove-yellow hide gloves to the elbows, close smoke-grey breeches, a dark teal vial belt with smoke-grey buckles, tall dark teal boots; the tight hide follows his chest and waist and only his face shows",
+  "palette": [
+   [
+    "dark teal",
+    "#0f4a50"
+   ],
+   [
+    "glove yellow",
+    "#f1cf2d"
+   ],
+   [
+    "smoke",
+    "#8d9196"
+   ]
+  ],
+  "kit": "a belt of slim stoppered antidote vials and a small glass funnel",
+  "variant": "antidote vials",
+  "work": "Alchemy: brews and bottles antidotes in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-3",
+  "name": "Orc hair-tonic charmer",
+  "archetypeFamily": "sly rogue",
+  "twist": "A smooth-talking orc who sells hair tonic and lets his own locks do the persuading.",
+  "personality": "smooth, vain, playful, persuasive",
+  "expression": "a lazy wink and a crooked smile",
+  "face": "warm olive-green skin, a strikingly handsome face with a strong cleft chin, full lips and a broad straight nose, medium polished tusks with a thin gold ring on one, warm hazel eyes under neat thick brows, huge lustrous chestnut waves swept to one side and falling past the shoulders, small gold hoops in long pointed ears",
+  "body": "bara",
+  "bodyText": "a massive bara build with a huge heavy chest, sculpted abs and thick round arms, glossy warm olive-green skin",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open vest over a bare chest",
+  "clothes": "a sleeveless paisley-violet silk vest with tonic-amber paisley patterns, worn wide open over his bare chest and abs, three gold chains of different lengths, a tonic-amber sash wound flat around the waist, loose pale mint trousers gathered at the ankles, pointed violet slippers; chest, abs and arms bare",
+  "palette": [
+   [
+    "paisley violet",
+    "#7a4fc4"
+   ],
+   [
+    "tonic amber",
+    "#e39b2e"
+   ],
+   [
+    "pale mint",
+    "#a9e0bf"
+   ]
+  ],
+  "kit": "slender glass bottles of amber hair tonic and a wide carved horn comb",
+  "variant": "hair tonic bottles",
+  "work": "Alchemy: mixes hair tonics and scented hair oils in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-4",
+  "name": "Orc lamp-oil refiner",
+  "archetypeFamily": "nice guy",
+  "twist": "A helpful orc who refines clear lamp oil and fills the poor streets' lanterns free.",
+  "personality": "helpful, friendly, dependable, modest",
+  "expression": "an open, friendly smile",
+  "face": "moss-green skin, a broad good-looking face with full cheeks, a rounded nose and a warm wide mouth, small blunt tusks, thick straight brown brows, friendly green eyes, short thick brown hair brushed forward and a full round brown beard, pointed ears",
+  "body": "musclegut",
+  "bodyText": "a big musclegut build with powerful shoulders, thick forearms and a large round firm belly, moss-green skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "lamp-oiler's work coat",
+  "clothes": "a roomy lamp-oiler-blue canvas work coat to the knees with flame-yellow piping and big square pockets, sleeves rolled above the forearms, a worn-leather bib apron over the front, a flame-yellow neckerchief, loose blue work trousers, sturdy worn-leather boots; forearms bare",
+  "palette": [
+   [
+    "lamp-oiler blue",
+    "#3b63a0"
+   ],
+   [
+    "flame yellow",
+    "#ffd86b"
+   ],
+   [
+    "worn leather",
+    "#8a5c38"
+   ]
+  ],
+  "kit": "a small copper oil still and a long-spouted copper oil can",
+  "variant": "oil still, can",
+  "work": "Alchemy: refines clear lamp oil in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-5",
+  "name": "Orc burn-salve brewer",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A quiet orc survivor of a burned city who now brews salve for every burn.",
+  "personality": "quiet, sorrowful, gentle, steadfast",
+  "expression": "a distant, sad gaze",
+  "face": "clay-brown skin, a rugged handsome face with a heavy square clean-shaven jaw, hollow cheeks and a strong hooked nose, large smooth tusks, distant grey eyes with tired shadows beneath, straight black hair with a long fringe covering the brow and falling close over the eyes, short at the nape, long pointed ears",
+  "body": "bara",
+  "bodyText": "a towering bara build with a deep broad chest, sculpted abs, wide back and very large hands, smooth clay-brown skin",
+  "mark": "",
+  "heightCm": 196,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight knit shirt with a waist apron",
+  "clothes": "an ash-rose ribbed wool shirt with a high rolled neck, knitted close over his chest, abs and arms, long sleeves pushed up to mid-forearm, a soft-grey waxed apron tied at the waist, fitted charred-brown wool trousers, plain charred-brown ankle boots; hands and forearms bare",
+  "palette": [
+   [
+    "ash rose",
+    "#b07f80"
+   ],
+   [
+    "soft grey",
+    "#c9c8c4"
+   ],
+   [
+    "charred brown",
+    "#3a2e2b"
+   ]
+  ],
+  "kit": "a wide stoneware pot of pale burn salve and a flat wooden spatula",
+  "variant": "salve pot",
+  "work": "Alchemy: brews cooling burn salves in the alchemy workshop"
+ }
+]

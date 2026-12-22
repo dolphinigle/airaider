@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-1",
+  "name": "Wolfkin blizzard herald",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A theatrical wolfkin who calls herself herald of the endless winter and fights with spiralling blizzards.",
+  "personality": "theatrical, proud, earnest, dramatic, warm underneath",
+  "expression": "a grand, knowing half-smile under one raised brow",
+  "face": "a soft oval adult face with cool rosy fair skin, high rounded cheekbones, a small straight nose and full lips; pale grey eyes with silver-white lashes; long ice-blue hair in heavy waves to the hips, deep bangs swept over her left eye; large silver-grey wolf ears with white tips",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs; cool rosy fair skin on her bare shoulders and arms; a big plush silver-grey wolf tail with a white tip",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder open coat-dress over a corset",
+  "clothes": "glacier-navy wool coat-dress worn off both shoulders with a broad collar and cuffs of silver fur, open from the bust down over a firmly boned frost-lilac corset, the long navy skirt slit to mid-thigh on both sides, frost-lilac embroidery of spirals along the hem, silver fur-topped navy over-knee boots",
+  "palette": [
+   [
+    "glacier navy",
+    "#1d2f52"
+   ],
+   [
+    "frost lilac",
+    "#c6c1ea"
+   ],
+   [
+    "silver fur",
+    "#d9dde2"
+   ]
+  ],
+  "kit": "a spiralling blizzard of snow and glittering ice shards conjured around her hands, and a silver snowflake brooch at the corset's top",
+  "variant": "spiral blizzard",
+  "work": "Lore: copies and keeps the company's records as the archive scribe"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-2",
+  "name": "Wolfkin frost healer",
+  "archetypeFamily": "sweetheart",
+  "twist": "A loving wolfkin who spreads cool, gentle frost over wounds and raises snow shelters for the weary.",
+  "personality": "loving, patient, gentle, steadfast",
+  "expression": "a warm, tender smile with softly lowered eyes",
+  "face": "a soft heart-shaped adult face with rosy light skin, a dusting of freckles over a small rounded nose, pink cheeks and a gentle wide mouth; kind green eyes; soft pale-brown hair in a loose braid over one shoulder, with wisps framing her cheeks; light grey wolf ears with white inner fur",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; rosy light skin, soft arms and capable hands; a fluffy light grey wolf tail",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "quilted healer's wrap jacket and trousers",
+  "clothes": "a padded frost-blue infirmary jacket to the hip, quilted in broad diamonds, wrapped across the front and tied at one side with two heather-purple ribbons, a soft fir-green shawl collar and wide turned-back fir-green cuffs, over full heather-purple quilted trousers gathered into thick frost-blue knitted socks, and brown lined ankle boots",
+  "palette": [
+   [
+    "frost blue",
+    "#b4d2f0"
+   ],
+   [
+    "heather",
+    "#9169b4"
+   ],
+   [
+    "fir green",
+    "#326455"
+   ]
+  ],
+  "kit": "soft healing frost glowing pale blue around her palms, a small domed shelter of packed snow raised by her magic, and a satchel of clean linen",
+  "variant": "healing frost",
+  "work": "doctor: cools fevers and burns in the infirmary and sits with the patients who cannot sleep"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-3",
+  "name": "Wolfkin snowfall mage",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A drowsy wolfkin who lets the snow pile up on her enemies while she stays wrapped up.",
+  "personality": "drowsy, easy-going, unbothered, good-natured",
+  "expression": "half-closed eyes and a small, contented smile",
+  "face": "a round-cheeked adult face with warm light brown skin, a broad soft nose, full lips and a strong, smooth jaw; sleepy aqua eyes with heavy lids and dark lashes; long, thick, tousled cream hair with loose strands across her forehead; large cream wolf ears, one drooping sideways",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a soft waist and round hips under all the layers; smooth light brown skin; a giant, very fluffy cream wolf tail nearly as wide as she is",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "winter coat over a loose gown",
+  "clothes": "an enormous quilted plum coat reaching her shins, with a high padded collar and oversized sleeves, worn unfastened over a loose, ankle-length caramel wool gown; thick pale blue knitted mittens, caramel wool socks and plum felt slippers with pale blue lining",
+  "palette": [
+   [
+    "plum jam",
+    "#783764"
+   ],
+   [
+    "caramel",
+    "#d79b5a"
+   ],
+   [
+    "icy sky",
+    "#96c8f5"
+   ]
+  ],
+  "kit": "a small, heavy grey snow cloud that drops slow, thick snowfall wherever she sends it",
+  "variant": "heavy snowfall",
+  "work": "cooking: minds the slow soups and overnight stews in the kitchen and serves them hot in the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-4",
+  "name": "Wolfkin champion ice skater",
+  "archetypeFamily": "brat",
+  "twist": "A cool, boastful wolfkin champion skater who fights on blades of ice and loves being watched.",
+  "personality": "boastful, cool-headed, competitive, teasing, vain",
+  "expression": "a smug, one-sided smile with her chin raised",
+  "face": "a sharp, elegant adult face with fair skin, a pointed chin, a narrow upturned nose and arched brows; gleaming magenta eyes with long upswept lashes and a small fang showing at the corner of her smile; pale-blue hair in a sleek high knot, with two long loose side locks falling past her collarbones; slim blue-grey wolf ears",
+  "body": "slender",
+  "bodyText": "tall and willowy, with very long legs, a narrow waist and light, firm muscle in the thighs and calves; smooth fair skin; a sleek blue-grey wolf tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "high-necked skating leotard-dress with stockings",
+  "clothes": "a close-fitted crystal-blue velvet leotard-dress with a high neck, long tight sleeves and a very short flared skirt, silver-white frost embroidery across the front and thick white fur cuffs; opaque magenta stockings and laced white leather ankle boots with fur tops",
+  "palette": [
+   [
+    "crystal blue",
+    "#73c6f2"
+   ],
+   [
+    "snow",
+    "#f9fcff"
+   ],
+   [
+    "magenta",
+    "#d63d9a"
+   ]
+  ],
+  "kit": "long, curved blades of clear magical ice formed under her boots, razor-sharp along the edge",
+  "variant": "ice-blade boots",
+  "work": "artistry: performs skating dances with spins and leaps for the company's evening shows"
+ }
+]

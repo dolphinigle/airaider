@@ -1,0 +1,154 @@
+[
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-1",
+  "name": "Orc twin-axe woodcutter",
+  "archetypeFamily": "scary softie",
+  "twist": "A fearsome, soft-voiced orc, once a woodcutter, who fights with two axes and protects the weak.",
+  "personality": "gentle, protective, soft-spoken, brave",
+  "expression": "a heavy frown with soft, kind eyes",
+  "face": "deep moss-green skin, a smooth bald head, a full rust-red beard down to the collarbones, thick rust-red brows over deep-set pale red eyes, a broad flat nose, a heavy square jaw and two large thick ivory tusks",
+  "body": "bara",
+  "bodyText": "massive bara build, deep moss-green skin, huge round shoulders, a broad heavy chest, sculpted abs, thick forearms and powerful thighs",
+  "mark": "",
+  "heightCm": 197,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth with a fur shoulder wrap",
+  "clothes": "a thick black fur wrap over both shoulders, a bare chest and abs, a snug oxblood-dyed wolf-hide breechclout on a plain black belt with nothing hanging from it, bare thighs, and tall oxblood leather boots cross-laced to the knee with pale yellow cord",
+  "palette": [
+   [
+    "oxblood",
+    "#6a1a1c"
+   ],
+   [
+    "lacing yellow",
+    "#f9e07a"
+   ],
+   [
+    "black fur",
+    "#211e20"
+   ]
+  ],
+  "kit": "two bearded axes with long ash-wood hafts and broad, well-worn steel heads",
+  "variant": "twin bearded axes",
+  "work": "animal-handling: bottle-feeds the orphaned lambs and shears the sheep in the livestock barn",
+  "lowerGarment": "a snug oxblood-dyed wolf-hide breechclout"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-2",
+  "name": "Orc pirate captain",
+  "archetypeFamily": "lecher",
+  "twist": "A laid-back, openly flirtatious orc pirate captain who fights with twin cutlasses and winks at handsome rivals.",
+  "personality": "laid-back, flirtatious, bold, easy-going, shameless",
+  "expression": "a lazy, lopsided grin with one eye half-winking",
+  "face": "a handsome, sun-weathered adult orc face with jade-green skin, a strong angular jaw under a short trimmed dark brown beard, a straight proud nose, full lips, warm gold-brown eyes under thick dark brows, two medium ivory tusks each ringed with a thin gold band, and dark brown hair pulled back loosely into a low tail with a few strands falling at the temples",
+  "body": "hunk",
+  "bodyText": "tall and broad-shouldered, sculpted chest and defined abs, strong arms, smooth jade-green skin",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "belly window",
+  "clothes": "a coral silk shirt with full billowing sleeves, left unbuttoned and knotted high under his chest so his abs and midriff are bare, tight tide-navy wool breeches tucked into tall black cuffed sea boots, a plain black leather belt with a doubloon-gold buckle and nothing hanging from it, a small doubloon-gold hoop in one pointed ear",
+  "palette": [
+   [
+    "tide navy",
+    "#1f3550"
+   ],
+   [
+    "coral silk",
+    "#f07a63"
+   ],
+   [
+    "doubloon gold",
+    "#e3b53c"
+   ]
+  ],
+  "kit": "two matched steel cutlasses with doubloon-gold basket hilts",
+  "variant": "twin cutlasses",
+  "work": "Roguery: charms and entertains guests as a courtier in the Salon",
+  "lowerGarment": "tight tide-navy wool breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-3",
+  "name": "Orc twin-club strongman",
+  "archetypeFamily": "golden himbo",
+  "twist": "A beaming orc who fights with two big clubs and compliments everybody's effort.",
+  "personality": "cheerful, simple, generous, encouraging",
+  "expression": "a wide, beaming grin",
+  "face": "warm olive-green skin, thick dark brown curls tied up in a full bunch on the crown, big bright brown eyes, soft straight brows, a short broad nose, a clean-shaven dimpled chin and two short blunt white tusks in a wide smile",
+  "body": "bara",
+  "bodyText": "big bara build, warm olive-green skin, a very broad chest, sculpted abs, thick bare arms, strong bare flanks and heavy thighs",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutouts, open laced sides",
+  "clothes": "a sleeveless white linen tunic cut off at the waist, its sides fully open and loosely laced with sunny gold cord over bare flanks, tight sky-blue wool trousers, a broad gold-yellow leather belt with nothing hanging from it, white wrist wraps and soft tan ankle boots",
+  "palette": [
+   [
+    "clean white",
+    "#fdfbf4"
+   ],
+   [
+    "happy blue",
+    "#3fa0f0"
+   ],
+   [
+    "sunny gold",
+    "#ffcb3d"
+   ]
+  ],
+  "kit": "two big, smooth wooden war clubs, thick at the head, with gold-yellow cord grips",
+  "variant": "twin wooden clubs",
+  "work": "athletics: hauls water barrels and stacks split logs in the Work Yard",
+  "lowerGarment": "tight sky-blue wool trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-4",
+  "name": "Orc war-pick fixer",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A smiling, smooth-talking orc fixer who fights with two iron war picks and always has a plan ready.",
+  "personality": "smooth, smiling, calculating, patient, persuasive",
+  "expression": "a narrow-eyed, knowing smile",
+  "face": "a broad, sharp-featured adult orc face with olive-green skin, high hard cheekbones, a long hooked nose, narrow yellow eyes under sleek arched brows, a neatly trimmed black goatee, one large ivory tusk and the other broken off short, and oiled black hair drawn up tight into a neat topknot",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick arms and heavy shoulders, smooth olive-green skin",
+  "mark": "fang: one tusk broken off short",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide jerkin",
+  "clothes": "a sleeveless mustard-saffron hide jerkin laced tight up the front over his chest and round belly and ending at the waist, bare thick arms, a rose-quartz silk scarf knotted neatly at the throat with its ends tucked in, fitted raven-violet wool breeches, a plain raven-violet leather belt with nothing hanging from it, dark violet ankle boots",
+  "palette": [
+   [
+    "mustard saffron",
+    "#e0a21a"
+   ],
+   [
+    "raven violet",
+    "#3a1f4f"
+   ],
+   [
+    "rose quartz",
+    "#e8a0b0"
+   ]
+  ],
+  "kit": "two short-hafted iron war picks with curved spikes and rose-wrapped grips",
+  "variant": "twin war picks",
+  "work": "Survival: traps game and trades hides for the camp",
+  "lowerGarment": "fitted raven-violet wool breeches"
+ }
+]

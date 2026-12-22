@@ -15,7 +15,7 @@
   "mark": "",
   "heightCm": 197,
   "bulge": "none",
-  "clothingFamily": "armored",
+  "clothingFamily": "armored, heavy",
   "clothingSubtype": "scale armour with a fur cape",
   "clothes": "a sapphire-blue lacquered scale cuirass shaped to his broad chest, wide round shoulder plates with thick copper rims, bare green upper arms, copper-edged blue bracers, a pale golden fur cape hanging behind from the shoulders, a short sapphire scale skirt over dark blue trousers, copper-capped boots",
   "palette": [
@@ -89,16 +89,16 @@
   "mark": "face scar: long healed slash from the right brow to the jaw",
   "heightCm": 190,
   "bulge": "none",
-  "clothingFamily": "armored",
-  "clothingSubtype": "worn half-plate",
-  "clothes": "a scratched blackened-steel half-plate with a plain breastplate, a tall neck guard and one large dented shoulder plate on the left, a close black padded sleeve on the right arm, blackened-steel gauntlets, a torn dark oxblood waistcloth hanging from a belt of linked sour-yellow brass coins, dark trousers, steel-plated knee boots",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "mail, rusted long-sleeved sellsword's hauberk",
+  "clothes": "a long-sleeved mail hauberk rusted to a dark oxblood red, close over his chest and stomach and falling to a ragged, torn hem at the knee, a blackened-steel neck guard, one large dented blackened-steel shoulder plate buckled on the left by a strap across the chest, blackened-steel gauntlets, a belt of linked sour-yellow brass coins, dark trousers, steel-plated knee boots",
   "palette": [
    [
     "blackened steel",
     "#3a3836"
    ],
    [
-    "torn oxblood",
+    "rusted oxblood",
     "#6e1e22"
    ],
    [
@@ -126,9 +126,9 @@
   "mark": "",
   "heightCm": 193,
   "bulge": "large",
-  "clothingFamily": "revealing",
-  "clothingSubtype": "one-shouldered drape",
-  "clothes": "a flame-orange cloth pinned over the left shoulder with a round sun-yellow brooch, crossing the torso and leaving the right half of his chest and abs bare, its end tucked away behind a wide brown leather belt with nothing hanging from it, sun-yellow wrapped wrists, tight dark green wool breeches, sturdy brown boots with orange laces",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "boiled-leather cuirass, layered flame-cut edges, one shoulder guard",
+  "clothes": "a sleeveless flame-orange boiled-leather cuirass in three overlapping layers with edges cut like licking flames, fitted hard over his chest and abs and ending at the waist, buckled shut down the right side with sun-yellow straps, a large flame-cut leather guard on the left shoulder, the other shoulder and both thick arms bare, sun-yellow wrapped wrists, tight dark green wool breeches, a plain brown belt with nothing hanging from it, sturdy brown boots with orange laces",
   "lowerGarment": "tight dark green wool breeches",
   "palette": [
    [

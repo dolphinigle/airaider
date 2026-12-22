@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-1",
+  "name": "Japanese crow-spirit medium thrall",
+  "archetypeFamily": "mysterious",
+  "twist": "A secretive Japanese medium who whispers to one old crow spirit and wants no other company.",
+  "personality": "secretive, possessive, soft-spoken, intense",
+  "expression": "a faint private smile, eyes fixed and unblinking",
+  "face": "a Japanese face, very pale skin, a mature oval face with a slim straight nose and a small beauty mark under the lower lip, long narrow dark gold eyes with round pupils, waist-long straight white hair with black tips, parted in the middle",
+  "body": "voluptuous",
+  "bodyText": "very pale skin, a very full bust, wide hips, soft strong thighs, smooth rounded arms",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a faded grey-white sackcloth shift wrapped snugly from ribs to hips with dark indigo cloth bands, one long frayed sleeve trailing past the hand and the other arm bare, a narrow patched skirt to mid-calf with a faded cinnabar hem, straw sandals",
+  "palette": [
+   [
+    "ghost grey",
+    "#b5b3b8"
+   ],
+   [
+    "dark indigo",
+    "#3f4263"
+   ],
+   [
+    "faded cinnabar",
+    "#a14f41"
+   ]
+  ],
+  "kit": "a small paper spirit lantern with a blue flame, and one old crow spirit of pale blue smoke",
+  "variant": "spirit lantern",
+  "work": "Spirit: drills spirit calling and lantern fighting for the arena shows",
+  "heritage": "japanese",
+  "skin": "very pale",
+  "dress": "eastern",
+  "disposition": "Obsessive",
+  "before": "A village medium who spoke for the dead",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "Rough rope binds each wrist with a long slack length between them, and a plain rawhide cord collar sits close round her neck.",
+  "jobPiece": "a blue spirit lantern",
+  "keepsake": "a white crow feather tucked behind one ear"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-2",
+  "name": "Japanese forest-shrine keeper thrall",
+  "archetypeFamily": "dandere",
+  "twist": "A hushed Japanese forest shrine keeper whose broad old badger spirit steps forward whenever she cannot.",
+  "personality": "shy, gentle, dutiful, quietly brave",
+  "expression": "a shy sidelong look with a soft blush",
+  "face": "a Japanese face, fair skin with a faint blush, a soft heart-shaped adult face with full cheeks and a small rounded nose, large timid green eyes under straight brows, long dark brown hair gathered loosely at the nape with a white tie, wispy fringe",
+  "body": "curvy",
+  "bodyText": "fair skin, an hourglass figure, a full bust, a clear waist, round hips, soft arms",
+  "mark": "",
+  "heightCm": 158,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "shrine keeper's uniform",
+  "clothes": "a worn white shrine jacket with wide sleeves, crossed neatly at the collar and mended at the elbows, tucked into a long pleated skirt of faded shrine red with a frayed hem, a cedar-brown cloth waist tie, white split-toe socks and straw sandals",
+  "palette": [
+   [
+    "shrine white",
+    "#e2dccf"
+   ],
+   [
+    "faded shrine red",
+    "#ab5046"
+   ],
+   [
+    "cedar",
+    "#6d5341"
+   ]
+  ],
+  "kit": "a short leafy branch hung with small brass bells, and a broad old badger spirit of soft green light, the size of a large dog",
+  "variant": "bell branch",
+  "work": "Spirit: drills guarding and spirit summoning for the arena shows",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Shy",
+  "before": "A keeper of a small forest shrine",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "She wears one thin hammered iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a branch hung with small bells",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-3",
+  "name": "Korean fallen holy-knight thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A hollow-eyed Korean holy knight whose light still shields others though her own hope is gone.",
+  "personality": "weary, selfless, silent, dutiful",
+  "expression": "a hollow, distant gaze, lips barely parted",
+  "face": "a Korean face, pale skin, a strong adult face with high wide cheekbones, a firm jaw and faint shadows under the eyes, faded blue single-lidded eyes, pale ash-blonde hair cut unevenly at the shoulders with loose strands over the brow",
+  "body": "curvy",
+  "bodyText": "pale skin, an hourglass figure, a full bust, a clear waist, round hips, firm shoulders and strong thighs",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "armored",
+  "clothingSubtype": "holy knight's half-plate over a surcoat",
+  "clothes": "a cracked, dull silver breastplate fitted at the waist and a single battered pauldron over a faded white sleeveless surcoat split at both sides to mid-thigh, ash-blue quilted breeches beneath, one dented greave and scuffed boots",
+  "palette": [
+   [
+    "cracked silver",
+    "#a3a8ad"
+   ],
+   [
+    "faded white",
+    "#dad6ca"
+   ],
+   [
+    "ash blue",
+    "#6c7c90"
+   ]
+  ],
+  "kit": "a dented round steel shield covered by a pale, steady glow of holy light",
+  "variant": "shield of light",
+  "work": "Spirit: drills shield work and warding light for the arena shows",
+  "heritage": "korean",
+  "skin": "pale",
+  "dress": "western",
+  "disposition": "Broken will",
+  "before": "A holy knight who outlived her whole company",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "She wears only a thin, plain hide collar round her neck.",
+  "jobPiece": "a dented round shield of light",
+  "keepsake": "a dead comrade's tarnished silver ring on a cord round her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-4",
+  "name": "Chinese temple bell-dancer thrall",
+  "archetypeFamily": "idol / diva",
+  "twist": "A graceful Chinese temple bell dancer who devotes every dance and every victory to her scarlet pheasant spirit.",
+  "personality": "graceful, devoted, proud, radiant",
+  "expression": "a warm, shining smile with lowered lashes",
+  "face": "a Chinese face, fair skin, an elegant adult face with a smooth high forehead, a fine-bridged nose and full lips tinted red, luminous jade upswept eyes, glossy emerald-black hair in high loops tied with pearl-white ribbons, long loose ends behind",
+  "body": "voluptuous",
+  "bodyText": "fair skin, a very full bust, wide hips, soft strong thighs, graceful rounded shoulders",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "dancing dress with side cutouts",
+  "clothes": "a faded vermilion silk ceremonial dress with a structured bodice, bare shoulders and cutouts at both sides of the waist, a long skirt slit to mid-thigh with a worn dull-gold border, detached pearl-white floating sleeves torn at the ends, flat cloth dancing shoes",
+  "palette": [
+   [
+    "faded vermilion",
+    "#c25a41"
+   ],
+   [
+    "pearl",
+    "#e6e0cf"
+   ],
+   [
+    "dull gold",
+    "#b5984f"
+   ]
+  ],
+  "kit": "a pair of bronze hand bells with short handles, and a scarlet pheasant spirit with a glowing tail",
+  "variant": "paired hand bells",
+  "work": "Spirit: drills bell dances and spirit strikes for the arena shows",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Devoted",
+  "before": "A temple dancer who led the great festivals",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a pair of bronze hand bells",
+  "keepsake": "a single red feather earring"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-5",
+  "name": "Japanese ghost-summoner thrall",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A booming Japanese ghost summoner who proclaims herself empress of the dead before every bout.",
+  "personality": "theatrical, loud, proud, fearless",
+  "expression": "a grand, wide grin with one brow raised",
+  "face": "a Japanese face, pale skin, a sharp adult face with a pointed chin, high cheekbones and a narrow high-bridged nose, glowing green eyes under bold arched brows, dark violet lips, deep purple hair in long jagged layers to the middle of the back",
+  "body": "slender",
+  "bodyText": "pale skin, tall and willowy, long legs, a narrow waist, light muscle",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "black-violet rags wound tightly into a sleeveless bodice with a stiff ragged high collar, a tattered floor-length train hanging from the back of the waist, close dark leggings bound with bone-white cloth strips, bare arms, worn cloth boots",
+  "palette": [
+   [
+    "grave violet",
+    "#4f4162"
+   ],
+   [
+    "bone white",
+    "#d8ceb8"
+   ],
+   [
+    "ghost green",
+    "#7fa58c"
+   ]
+  ],
+  "kit": "a cracked bone flute trailing small wisps of ghost-green fire",
+  "variant": "bone flute",
+  "work": "Spirit: drills ghost summoning and stage entrances for the arena shows",
+  "heritage": "japanese",
+  "skin": "pale",
+  "dress": "eastern",
+  "disposition": "Dramatic",
+  "before": "A travelling summoner who raised ghosts for paying crowds",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "heavy",
+  "restraint": "A broad, rough iron collar is joined by one dark chain to an iron cuff on her left wrist and another to an iron cuff on her right wrist, and iron fetters with a short chain close round both ankles.",
+  "jobPiece": "a cracked bone flute",
+  "keepsake": ""
+ }
+]

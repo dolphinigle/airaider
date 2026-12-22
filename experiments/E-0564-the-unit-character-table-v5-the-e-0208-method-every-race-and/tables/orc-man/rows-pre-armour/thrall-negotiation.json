@@ -1,0 +1,229 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-1",
+  "name": "Orc salt-broker thrall",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A soft-spoken orc salt broker who agrees with everyone and always ends up ahead.",
+  "personality": "polite, patient, calculating, smooth",
+  "expression": "a mild closed-lip smile, narrowed knowing eyes",
+  "face": "pale grey-jade orc skin, a lean handsome adult face with high cheekbones and a clean jaw, long pointed ears, small polished tusks, smooth dark-green hair tied at the nape, thin arched brows, smiling narrow gold eyes",
+  "body": "hunk",
+  "bodyText": "tall, trim muscular build, firm chest, narrow waist, long strong legs, smooth pale grey-jade skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced brocade doublet and hose",
+  "clothes": "a faded bronze-green brocade doublet laced tight from waist to throat, its long sleeves rubbed thin at the elbows and its salt-white piping frayed, close worn-black hose mended at the knees, scuffed low black shoes",
+  "palette": [
+   [
+    "faded bronze green",
+    "#6b6f45"
+   ],
+   [
+    "worn black",
+    "#333136"
+   ],
+   [
+    "salt white",
+    "#d9d6cc"
+   ]
+  ],
+  "kit": "a pair of small brass hand scales with two shallow pans",
+  "variant": "hand scales",
+  "work": "Negotiation: trader, weighing goods and settling prices with buyers for his master",
+  "disposition": "Schemer",
+  "before": "A salt broker who supplied three rival towns",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rough-hide collar sits close round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a pair of brass hand scales",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-2",
+  "name": "Orc spice-trader thrall",
+  "archetypeFamily": "foodie",
+  "twist": "A cheerful, round orc spice trader who loves good food and bargains happily for his master's kitchen.",
+  "personality": "cheerful, easygoing, obliging, food-loving",
+  "expression": "a soft, merry smile, cheeks round and eyes crinkled",
+  "face": "a round, warm, good-natured adult orc face with soft warm olive-green skin, full cheeks, a broad button nose, thick black brows and crinkled laugh lines; small neat tusks; short tight black curls and a round, neatly trimmed black beard; merry dark brown eyes",
+  "body": "chubby",
+  "bodyText": "a big soft belly, full cheeks and broad soft chest, little visible muscle, soft warm olive-green skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short, wide-sleeved saffron-stained sackcloth jacket ending above the waist and hanging open over his bare chest and round bare belly, a faded cinnamon-red cloth sash knotted low at the hip, loose pepper-brown linen knee breeches, bare feet",
+  "palette": [
+   [
+    "saffron stain",
+    "#c2963f"
+   ],
+   [
+    "pepper brown",
+    "#5c4636"
+   ],
+   [
+    "cinnamon red",
+    "#9a5440"
+   ]
+  ],
+  "kit": "a tied cloth bundle of rolled cinnamon bark",
+  "variant": "spice bundle",
+  "work": "Negotiation: haggles with merchants for spices and kitchen stores at the trading post",
+  "disposition": "Docile",
+  "before": "A spice trader who ran a busy market stall",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "Rough rope ties both his ankles together with a short slack length between them, and a thin rawhide collar sits snug round his thick neck, its front smooth and plain all the way round.",
+  "jobPiece": "a cloth bundle of cinnamon bark",
+  "keepsake": "a faded cinnamon-red sash knotted at the hip",
+  "lowerGarment": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-3",
+  "name": "Orc pearl-merchant thrall",
+  "archetypeFamily": "lecher",
+  "twist": "A bold orc pearl merchant who admires every handsome customer aloud and charms his price upward.",
+  "personality": "flirtatious, bold, generous, confident",
+  "expression": "a warm, hungry grin, one brow raised",
+  "face": "rich peacock-green orc skin, a broad, roguishly handsome adult face with a square jaw and full lips, smooth ivory tusks, wavy wine-red hair to the shoulders, a thin wine-red moustache, pierced ears with small gold hoops, heavy-lidded warm amber eyes",
+  "body": "bara",
+  "bodyText": "big, powerful build, heavy sculpted chest, defined abs, thick arms and thighs, rich peacock-green skin",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, silk shirt",
+  "clothes": "a faded aquamarine silk shirt unbuttoned to the waist over his bare chest and abs, its full sleeves snagged and its tails tucked in, tight faded-wine wool trousers with worn knees and a plain flat waistband with nothing hanging from it, scuffed pointed wine-coloured shoes",
+  "palette": [
+   [
+    "faded aquamarine",
+    "#6fa5a0"
+   ],
+   [
+    "wine",
+    "#6d3545"
+   ],
+   [
+    "pearl",
+    "#ddd5c8"
+   ]
+  ],
+  "kit": "a small open wooden jewel case lined with pearl-white cloth, rows of loose pearls inside",
+  "variant": "jewel case",
+  "work": "Negotiation: broker, showing jewels to wealthy buyers and raising the price for his master",
+  "disposition": "Charmer",
+  "before": "A pearl merchant who sold to harbour nobles",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A slim rough iron cuff is locked round each wrist, the two cuffs separate and not joined.",
+  "jobPiece": "a small open jewel case",
+  "keepsake": "a single white pearl on a thin neck cord",
+  "lowerGarment": "tight faded-wine wool trousers"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-4",
+  "name": "Orc village-spokesman thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A modest orc village elder's son who never wanted to bargain but speaks up for his neighbours.",
+  "personality": "modest, dutiful, honest, worried",
+  "expression": "an uneasy half-smile, brows drawn together",
+  "face": "plain leaf-green orc skin, a wide, honest adult face with a broad soft nose and round cheeks, short uneven tusks, brown bowl-cropped hair, light brown stubble along a solid jaw, worried hazel eyes",
+  "body": "musclegut",
+  "bodyText": "big farm-strong muscles with a big round belly, thick forearms, heavy shoulders, leaf-green skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a split barley-coloured grain sack wrapped round his belly from just under the chest to the hip, held up by one rope strap over the left shoulder and gaping down one side, his chest, shoulders and arms bare, snug mended-olive trousers with dull-brown knee patches, dull-brown cloth strips round the wrists, bare feet",
+  "palette": [
+   [
+    "barley",
+    "#c0a973"
+   ],
+   [
+    "mended olive",
+    "#6c6b45"
+   ],
+   [
+    "dull brown",
+    "#604a3a"
+   ]
+  ],
+  "kit": "a small open sack of sample grain, golden barley showing at the top",
+  "variant": "sample grain sack",
+  "work": "Negotiation: trader, showing the harvest to buyers and agreeing a fair price",
+  "disposition": "Resigned",
+  "before": "A village elder's son who spoke for his neighbours",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a small sack of sample grain",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-5",
+  "name": "Orc perfume-dealer thrall",
+  "archetypeFamily": "narcissist",
+  "twist": "A vain orc perfume dealer who sells well because he believes everyone came to see him.",
+  "personality": "vain, theatrical, charming, proud",
+  "expression": "a radiant, self-satisfied smile, chin lifted",
+  "face": "flawless pale jade orc skin, a strikingly beautiful adult man's face with a straight nose, sharp cheekbones and a sculpted jaw, slender white tusks, long glossy rose-gold hair brushed to one side, groomed brows, long-lashed pink-brown eyes",
+  "body": "hunk",
+  "bodyText": "elegant muscular build, well-shaped chest and shoulders, tight waist, toned bare arms, flawless pale jade skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a faded rose bedsheet wrapped close round his chest and waist and pleated over one shoulder like court dress, its frayed hem ending at the hip, both arms bare, a twisted strip of the same cloth as a belt, slim dirtied-cream trousers patched at one thigh, thin cream cloth slippers",
+  "palette": [
+   [
+    "faded rose",
+    "#b98087"
+   ],
+   [
+    "dirtied cream",
+    "#d5c8ac"
+   ],
+   [
+    "mirror silver",
+    "#a7adb3"
+   ]
+  ],
+  "kit": "a cut-glass perfume bottle with a round stopper, half full of pale pink scent",
+  "variant": "perfume bottle",
+  "work": "Negotiation: trader, selling perfumes and fine goods to rich customers for his master",
+  "disposition": "Dramatic",
+  "before": "A perfume dealer with a fashionable city shop",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A broad flat collar of rough dark iron is locked round his neck, its front smooth and plain all the way round, with no chain.",
+  "jobPiece": "a cut-glass perfume bottle",
+  "keepsake": "a small silver hand mirror tucked into his cloth belt"
+ }
+]

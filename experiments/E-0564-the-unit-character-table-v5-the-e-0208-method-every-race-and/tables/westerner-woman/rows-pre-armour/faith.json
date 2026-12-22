@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-1",
+  "name": "European relic-bearing almoner",
+  "archetypeFamily": "gentle giant",
+  "twist": "A big, soft-voiced European almoner who carries a heavy relic chest and shelters anyone frightened.",
+  "personality": "gentle, patient, protective, soft-spoken, steady",
+  "expression": "a soft, reassuring dimpled smile, kind eyes",
+  "face": "a European face, a grown woman's broad soft heart shape with fair rosy skin, wide full cheeks with deep dimples, a short straight nose and a generous mouth; warm hazel eyes under thick honey-brown brows; honey-brown hair in a thick braid wound into a crown, with a short curled fringe across the forehead",
+  "body": "thick",
+  "bodyText": "heavy-set and soft, a round belly, broad hips and thighs, broad strong shoulders, fair rosy skin",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "hooded almoner's gown with cape collar",
+  "clothes": "a long loose oatmeal wool almoner's gown falling to the ankles with wide straight sleeves, a broad deep-forest-green wool cape collar spread over the shoulders to mid-chest, a deep forest hood lying back behind the neck, a thick candle-amber cord tied twice at the waist, and plain brown leather boots; only face and hands show",
+  "palette": [
+   [
+    "oatmeal",
+    "#dccba3"
+   ],
+   [
+    "deep forest",
+    "#2c4a36"
+   ],
+   [
+    "candle amber",
+    "#e09a3a"
+   ]
+  ],
+  "kit": "a heavy iron-bound oak relic chest with a plain brass lock, warm candle-amber light glowing through the seams of its lid",
+  "variant": "relic chest",
+  "work": "Cooking: bakes bread and ladles stew in the mess hall",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-2",
+  "name": "Roman wine-pouring abbess",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm Roman abbess who pours wine, hears every sin and forgives most before supper.",
+  "personality": "warm, worldly, forgiving, teasing, wise",
+  "expression": "a knowing, affectionate smile with one brow slightly raised",
+  "face": "a Roman face with warm ivory skin, a proud aquiline nose, high rounded cheekbones, full wine-tinted lips and faint laugh lines at the eyes; forgiving hazel eyes under soft arched brows; long auburn curls falling loose from under a light cream scarf set far back on the crown",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft defined waist, wide hips and soft strong thighs, warm ivory skin on round bare shoulders and arms",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "draped gown with a cleavage window",
+  "clothes": "a grape-rose floor-length vestment gown in heavy draped folds, with a gathered neckband, a keyhole opening at the front and both shoulders bare, a thick old-gold cord wound twice around the waist, a narrow pale lilac stole with plain old-gold edging, a light pale lilac scarf and old-gold sandals",
+  "palette": [
+   [
+    "grape rose",
+    "#a0446e"
+   ],
+   [
+    "old gold",
+    "#a8742c"
+   ],
+   [
+    "pale lilac",
+    "#ddd0ee"
+   ]
+  ],
+  "kit": "an old two-handled gold relic chalice, its rim worn smooth, filled with softly glowing wine",
+  "variant": "relic chalice",
+  "work": "Lore: keeps the bar, pours the wine and tells the old temple stories to the drinkers",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-3",
+  "name": "European sun-hatted pilgrim",
+  "archetypeFamily": "airhead",
+  "twist": "A happy, muddled European pilgrim who mixes up her prayers and is answered all the same.",
+  "personality": "happy, muddled, trusting, kind",
+  "expression": "a bright open smile with slightly puzzled eyes",
+  "face": "a European face with rosy fair skin, full cheeks over a soft adult jaw, a short rounded nose with a dusting of freckles and a wide smiling mouth; cheerful blue eyes with pale lashes; honey-blonde hair in one loose fluffy braid, with wispy strands escaping around the face",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips and sturdy walker's calves, rosy fair skin with light freckles on the forearms",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "pilgrim's wrap dress",
+  "clothes": "a loose sun-yellow cotton pilgrim's wrap dress to mid-calf with wide elbow sleeves, crossed modestly at the front and tied at the side with a sky-blue sash, a short road-dust tan shoulder cape, a wide flat straw hat with a blue ribbon and flat tan leather sandals; forearms and calves show",
+  "palette": [
+   [
+    "pilgrim yellow",
+    "#f9d65c"
+   ],
+   [
+    "road dust",
+    "#cbb08a"
+   ],
+   [
+    "sky prayer",
+    "#7fb6dd"
+   ]
+  ],
+  "kit": "a shoulder-high pale wooden pilgrim's staff hung with white seashells on blue cords, with a soft sky-blue glow among the shells",
+  "variant": "shell-hung staff",
+  "work": "Cooking: kneads the bread and ladles out soup in the mess hall",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-4",
+  "name": "European vow-keeping inquisitor",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A severe European inquisitor who demands honest confession and keeps every one of her own vows.",
+  "personality": "severe, honest, disciplined, unbending",
+  "expression": "a cool, searching stare with firmly closed lips",
+  "face": "a European face with pale cool-toned skin, sharp high cheekbones, slightly hollow cheeks, a long narrow nose and thin, well-shaped lips; piercing grey eyes under straight black brows; black hair scraped back from a high forehead into one long tight braid",
+  "body": "slender",
+  "bodyText": "very tall and willowy, long legs, a narrow waist, straight shoulders and light, taut muscle, pale cool-toned skin",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "quilted pourpoint with ruff and skintight breeches",
+  "clothes": "a close quilted oxide-red wool pourpoint fitted tight from a high neck to the hip, where it ends in a straight hard edge, closed down the centre by a long row of hidden hooks so the front reads as one smooth panel, its long tight sleeves quilted in narrow vertical channels and finished with stiff pale verdigris turned-back cuffs; a small round pale verdigris millstone ruff closed snug under the jaw; skintight ash-violet knitted breeches; a narrow ash-violet belt worn low on the hips; ash-violet gloves and pointed ash-violet boots to just below the knee; covered from ruff to boot, the long lean line showing",
+  "palette": [
+   [
+    "oxide red",
+    "#8c2b22"
+   ],
+   [
+    "pale verdigris",
+    "#a9d6c4"
+   ],
+   [
+    "ash violet",
+    "#5f5470"
+   ]
+  ],
+  "kit": "a thick iron-bound vow book with a blank ash-violet leather cover and a heavy clasp, pale verdigris light leaking from its closed pages",
+  "variant": "iron-bound book",
+  "work": "Intimidation: serves as thrall master, questioning new captives and enforcing the rules",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ }
+]

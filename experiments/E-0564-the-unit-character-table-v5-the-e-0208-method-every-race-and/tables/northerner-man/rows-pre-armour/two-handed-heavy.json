@@ -1,0 +1,169 @@
+[
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-1",
+  "name": "Nordic great-axe cattle drover",
+  "archetypeFamily": "berserker",
+  "twist": "A fierce, quick-tempered Nordic cattle drover whose fury grows with every swing of his great axe.",
+  "personality": "fierce, quick-tempered, fearless, stubborn, honest",
+  "expression": "a hot glare with bared teeth",
+  "face": "a Nordic face with fair skin flushed red over broad high cheekbones, a straight strong nose, a heavy brow and a square jaw; platinum hair pulled back into one thick braid, a short platinum beard, pale blue eyes under thick fair eyebrows",
+  "body": "bara",
+  "bodyText": "huge sculpted muscle, a massive chest, hard-cut abs and thick thighs; fair skin flushed at the shoulders, thick pale-blond hair over the chest and down the abs",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "harness over a bare torso, one hide sleeve",
+  "clothes": "a single shaggy black cowhide shoulder-sleeve covering the right arm, held by one wide black leather strap across his bare chest; short fitted berserk-red hide shorts on a plain black belt with nothing hanging from it; bare thighs, shaggy cream sheep's-wool leg wraps bound with black cord from knee to ankle, black hide boots",
+  "palette": [
+   [
+    "berserk red",
+    "#bf1b1b"
+   ],
+   [
+    "cowhide black",
+    "#2b2422"
+   ],
+   [
+    "sheep's wool",
+    "#dfd6c2"
+   ]
+  ],
+  "kit": "a long-bearded great axe with a broad plain steel blade, a long ash haft and a red leather grip",
+  "variant": "bearded great axe",
+  "work": "Animal Handling: feeds, grooms and milks the camp's cattle in the barn",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "lowerGarment": "short fitted berserk-red hide shorts"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-2",
+  "name": "Slavic stone-maul giant",
+  "archetypeFamily": "gentle giant",
+  "twist": "A gentle Slavic giant with a huge stone maul who hates to hurt anyone.",
+  "personality": "gentle, patient, shy, protective",
+  "expression": "a soft, slightly worried smile",
+  "face": "a Slavic face with ruddy fair skin, wide cheekbones, a broad blunt nose and full cheeks; three healed claw marks slanting across one cheek and the nose; shaggy dark brown hair falling over his forehead, a bushy dark brown beard, soft grey eyes under thick sloping eyebrows",
+  "body": "bear",
+  "bodyText": "a very broad, heavy build with thick arms, a deep chest and a big solid belly; ruddy fair skin under thick dark brown hair on the chest, belly and forearms",
+  "mark": "face scar: three claw marks across the cheek and nose",
+  "heightCm": 190,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "belly window, orcish war shirt",
+  "clothes": "a high-necked, short-sleeved boulder-grey hide war shirt with iron studs over the chest and shoulders, cut with one wide window that bares his whole hairy belly and laced at the sides with soft green cord; thick fitted umber hide trousers on a plain wide belt with nothing hanging from it; soft green wool forearm wraps, heavy iron-capped umber boots",
+  "palette": [
+   [
+    "boulder grey",
+    "#8c8a82"
+   ],
+   [
+    "hide umber",
+    "#6b4b2e"
+   ],
+   [
+    "soft green",
+    "#8db48e"
+   ]
+  ],
+  "kit": "a huge maul with a rough-hewn grey boulder head bound in iron bands on a thick oak haft",
+  "variant": "stone-headed maul",
+  "work": "Mining: breaks and hauls building stone at the quarry",
+  "heritage": "slavic",
+  "skin": "ruddy fair",
+  "dress": "orcish",
+  "bodyHair": "standard",
+  "lowerGarment": "thick fitted umber hide trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-3",
+  "name": "Slavic greatsword captain",
+  "archetypeFamily": "born leader",
+  "twist": "A commanding Slavic captain who charges first with his greatsword and brings everyone home.",
+  "personality": "commanding, brave, steady, responsible",
+  "expression": "a firm, confident gaze with a slight smile",
+  "face": "a Slavic face with fair skin, high wide cheekbones, a high-bridged nose and a strong cleft chin; thick dark blond hair swept back from the forehead, a strong short dark blond beard, deep-set clear blue eyes under straight eyebrows",
+  "body": "bara",
+  "bodyText": "powerful sculpted muscle with very wide shoulders, a thick chest, a firm waist and defined abs; fair skin with a light dusting of dark blond hair on the chest",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "fluted half-plate over a skirted coat",
+  "clothes": "a blackened steel breastplate with fluted ridges and broad layered pauldrons over a banner-violet wool coat, its full skirts split for riding and reaching the knee; a thick silver fur collar around the shoulders, blackened steel gauntlets, a black sword belt, fitted black breeches and tall black boots with steel knee plates",
+  "palette": [
+   [
+    "banner violet",
+    "#7a3fc0"
+   ],
+   [
+    "blackened steel",
+    "#2c2d33"
+   ],
+   [
+    "silver fur",
+    "#b8c0c4"
+   ]
+  ],
+  "kit": "a broad two-handed greatsword with a wide straight blade, a blackened crossguard and a violet leather grip",
+  "variant": "broad greatsword",
+  "work": "Leadership: drills new recruits into a fighting line as the camp's drill trainer",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "light"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-4",
+  "name": "Nordic great-flail arena star",
+  "archetypeFamily": "showman",
+  "twist": "A dashing Nordic arena star who whirls a giant flail and bows to the crowd.",
+  "personality": "dashing, confident, playful, generous",
+  "expression": "a bright, winning grin with one eyebrow raised",
+  "face": "a handsome Nordic face with fair, lightly freckled skin, high cheekbones, a slim straight nose and a clean-cut jaw; flowing gold-blond hair to the shoulders, neatly trimmed golden stubble, bright green eyes, a bronze ring in one ear",
+  "body": "hunk",
+  "bodyText": "a tall athletic V-shape with a full firm chest, crisp abs, a narrow waist and strong legs; fair skin with a few freckles on the shoulders",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shouldered arena armour over a bare chest",
+  "clothes": "polished bronze armour on the left side only, a dragon-scaled pauldron and full scaled arm guard held by a slim bronze-buckled ivory strap across his bare chest and abs; flame-scarlet fitted breeches on a narrow bronze belt with nothing hanging from it; an ivory leather wrist guard on the bare right arm, knee-high ivory boots with bronze scaled shin plates",
+  "palette": [
+   [
+    "arena bronze",
+    "#cd8b3a"
+   ],
+   [
+    "flame scarlet",
+    "#f03a22"
+   ],
+   [
+    "ivory",
+    "#f6ecd6"
+   ]
+  ],
+  "kit": "a giant two-handed flail with a long scarlet-wrapped shaft, a short thick chain and one large spiked bronze ball",
+  "variant": "two-handed spiked flail",
+  "work": "Artistry: performs juggling and feats of skill on the camp stage",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "dragonkin",
+  "bodyHair": "none",
+  "lowerGarment": "flame-scarlet fitted breeches"
+ }
+]

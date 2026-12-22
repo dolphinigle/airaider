@@ -1,0 +1,229 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-1",
+  "name": "Dragonkin stretcher-bearer thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A sullen dragonkin army stretcher-bearer who never wanted to nurse anyone and still saves every patient he can.",
+  "personality": "sullen, bitter, stubborn, quietly caring",
+  "expression": "a resentful scowl, tired eyes narrowed in a sour glare",
+  "face": "a lean adult dragon's face with dusky teal-grey matt scales and a pale sage lower jaw and throat, a long narrow snout with a hard straight bridge, sunken cheeks, a low heavy brow, a row of short blunt spines along each jaw, tired hazel eyes with slit pupils, short dark grey horns swept straight back; a long pale burn scar across his left cheek and snout; no head hair: smooth teal-grey scales over his crown between the horns",
+  "body": "hunk",
+  "bodyText": "tall hunk build, broad shoulders, firm chest, defined arms, a trim hard waist; dusky teal-grey matt scales all over, pale sage scaled chest and belly, a long tapering teal-grey tail with a sage underside",
+  "mark": "face scar: a long pale burn across his left cheek and snout",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "boiled-hide cuirass over a torn shirt",
+  "clothes": "a cracked, scuffed boiled-hide cuirass in dark brown buckled at the sides over a torn off-white linen sleeveless shirt, its ragged hem hanging below the cuirass, a faded dull-tin cloth sash worn across the chest from the right shoulder, plain and unmarked, fitted worn brown wool breeches patched at one knee, battered brown hide boots, bare scaled arms",
+  "palette": [
+   [
+    "boiled hide",
+    "#7b5b3f"
+   ],
+   [
+    "torn linen",
+    "#c6ba9c"
+   ],
+   [
+    "dull tin",
+    "#8f918e"
+   ]
+  ],
+  "kit": "a rolled canvas stretcher bound on two short ash poles",
+  "variant": "rolled stretcher",
+  "work": "Doctor: carries the wounded in and tends their beds in the infirmary",
+  "disposition": "Resentful",
+  "before": "An army stretcher-bearer taken when his regiment fell",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles round both thick scaled wrists, joined by a short sagging chain, with a knotted rawhide cord collar snug round his neck.",
+  "jobPiece": "a rolled canvas stretcher",
+  "keepsake": "a dented tin field-medic's whistle on a cord",
+  "lowerGarment": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-2",
+  "name": "Dragonkin army-medic thrall",
+  "archetypeFamily": "blind loyalist",
+  "twist": "A faithful dragonkin army medic who served one general for years and obeys his master without question.",
+  "personality": "faithful, obedient, steady, earnest, gentle-handed",
+  "expression": "an earnest, attentive gaze with a small ready nod, waiting for the next order",
+  "face": "an adult dragon's face with deep glossy bronze scales and a cream lower jaw and throat, a broad blunt snout, heavy rounded cheeks, a thick soft jaw, a short row of rounded spikes along the chin, short tightly curled ram-like bronze horns, warm earnest amber eyes with slit pupils; no head hair: smooth bronze scales over his crown between the horns",
+  "body": "bear",
+  "bodyText": "big heavy bear build, broad thick shoulders, strong heavy arms, a full rounded chest over a big round belly, thick sturdy thighs; deep glossy bronze scales all over, a cream scaled chest and belly, a thick bronze tail with a cream underside",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a torn sleeveless field-hospital smock in faded army grey, slit open down the chest from collar to hem to show his cream scaled chest and the top of his belly, its ragged hem ending at the waist, bandage-linen stitching along the frayed armholes, snug patched army-grey wool trousers with bandage-linen patches at both knees, a plain rope belt with nothing hanging from it, bare clawed feet",
+  "palette": [
+   [
+    "faded army grey",
+    "#7c7f78"
+   ],
+   [
+    "bandage linen",
+    "#cfc6ae"
+   ],
+   [
+    "faded red",
+    "#9a4a3e"
+   ]
+  ],
+  "kit": "a thick roll of clean linen bandages",
+  "variant": "linen bandage roll",
+  "work": "Doctor: dresses and binds wounds in the infirmary",
+  "disposition": "Blind loyalty",
+  "before": "An army medic who served one general for years",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A thin braided rawhide cord collar sits snug round his thick neck, its front smooth and plain all the way round.",
+  "jobPiece": "a roll of linen bandages",
+  "keepsake": "a faded red general's armband tied round his left upper arm",
+  "lowerGarment": "snug patched army-grey wool trousers"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-3",
+  "name": "Dragonkin ship's-surgeon thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "An unsentimental dragonkin ship's surgeon who saves whom he can and wastes no words.",
+  "personality": "cold, decisive, blunt, steady, unsentimental",
+  "expression": "a flat, icy stare with a hard, closed mouth",
+  "face": "an adult dragon face with matt shark-grey scales and a white lower jaw and throat; a blunt, wedge-shaped snout, hollow cheeks, a heavy straight brow; narrow icy green eyes; a tall webbed fin crest from brow to nape between two short blunt dark horns; no head hair",
+  "body": "hunk",
+  "bodyText": "hard, defined swimmer's build with wide shoulders, corded bare arms and a narrow waist, sleek shark-grey scales, white scaled chest and belly, long grey tail with a finned tip",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "tight laced hide jerkin",
+  "clothes": "a skintight storm-blue hide jerkin laced up the front from waist to throat, stiff and streaked with salt white, its sleeves roughly cut off to show his arms, with close-fitting worn black breeches and cracked black knee-high sea boots",
+  "palette": [
+   [
+    "storm blue",
+    "#40566a"
+   ],
+   [
+    "black",
+    "#312f30"
+   ],
+   [
+    "salt white",
+    "#c9c5b9"
+   ]
+  ],
+  "kit": "a canvas roll of steel surgical tools: a bone saw, forceps and small blades",
+  "variant": "surgical tool roll",
+  "work": "Doctor: performs the infirmary's surgery, setting wounds and stitching cuts",
+  "disposition": "Cold",
+  "before": "A surgeon aboard a war galleon",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron fetters close round both ankles over his boots, joined by a short iron chain, and a broad flat iron collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a canvas roll of surgical tools",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-4",
+  "name": "Dragonkin army bone-setter thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A blunt, gloomy dragonkin army bone-setter who scolds patients for fighting and stays beside them all night.",
+  "personality": "blunt, gloomy, grumbling, loyal, caring",
+  "expression": "a tired scowl, one brow raised, a corner of the mouth pulled down",
+  "face": "an adult dragon face with dull maroon scales and a beige muzzle and throat; a short, broad, heavy snout, a thick jaw, deep creases under the eyes, bristling brow spines; grumpy copper eyes; thick dark horns of uneven length, the left curling lower than the right; no head hair: rough scales over his crown",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy shoulders and thick forearms, dull maroon scales, broad beige scaled chest and belly, stout maroon tail",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder quilted bed-jacket, belly showing",
+  "clothes": "a faded turnip-purple bed-jacket quilted in small squares, slipped down off both shoulders to the elbows, held by two mismatched buttons just beneath his bare chest and parting below them over his round belly, flattened stuffing and a torn towel-white lining showing at the edges, a frayed towel-white cloth belt below the belly, loose, baggy dull-brown trousers, worn straw slippers",
+  "palette": [
+   [
+    "turnip purple",
+    "#76587a"
+   ],
+   [
+    "towel white",
+    "#d4ccb8"
+   ],
+   [
+    "dull brown",
+    "#715841"
+   ]
+  ],
+  "kit": "a bundle of flat wooden splints tied with linen strips",
+  "variant": "wooden splints",
+  "work": "Doctor: sets broken bones and eases bad joints in the infirmary",
+  "disposition": "Resigned",
+  "before": "A bone-setter who followed a losing army",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A rough-hide collar tied shut with cord sits round his thick neck, with no chain.",
+  "jobPiece": "a bundle of wooden splints",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-5",
+  "name": "Dragonkin court-nurse thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "An expressionless dragonkin court nurse who answers every bell at once and has careful, steady hands.",
+  "personality": "quiet, composed, attentive, precise, obedient",
+  "expression": "a still, blank calm with a level gaze",
+  "face": "an adult dragon face with glossy frost-blue scales and a snow-white muzzle and throat; a smooth, tapered snout, a strong clean jaw, small frill-like fins at the cheeks; still silver eyes under heavy lids; glassy, translucent pale-blue horns sweeping up and back; no head hair: smooth scales over his crown",
+  "body": "bara",
+  "bodyText": "huge sculpted build with very broad shoulders, big pecs, thick arms and clear-cut abs, glossy frost-blue scales, snow-white scaled chest and belly, heavy smooth tail",
+  "mark": "",
+  "heightCm": 197,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "side-closed fitted tunic",
+  "clothes": "a bleached ice-blue linen tunic with short sleeves, patched at the side and fastened along one shoulder with cloth ties, snug over his pecs and abs, belted with a flat dull-slate cloth band, its hem cut exactly level at the hip, over slim mended white-grey trousers; bare forearms and bare scaled feet",
+  "palette": [
+   [
+    "ice blue",
+    "#a9bcc5"
+   ],
+   [
+    "white grey",
+    "#cfcdc5"
+   ],
+   [
+    "dull slate",
+    "#6b7780"
+   ]
+  ],
+  "kit": "a small pewter medicine cup",
+  "variant": "medicine cup",
+  "work": "Doctor: gives out medicines and watches over patients in the infirmary at night",
+  "disposition": "Perfectly trained",
+  "before": "A sickroom nurse in a royal court",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a small pewter medicine cup",
+  "keepsake": ""
+ }
+]

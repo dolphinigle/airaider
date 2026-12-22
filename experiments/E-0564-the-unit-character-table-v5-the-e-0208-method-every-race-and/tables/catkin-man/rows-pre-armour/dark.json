@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-1",
+  "name": "Catkin shadow knight sellsword",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold catkin shadow knight who sells his curse to the highest bidder and feels nothing.",
+  "personality": "cold, detached, professional, greedy",
+  "expression": "a flat, cold stare with a closed mouth",
+  "face": "a handsome adult black cat face with dull black fur, a smoky charcoal muzzle, a straight narrow nose and sharp cheekbones, tall clean ears, cold green eyes with slit pupils under low brows, long straight dark hair growing out of his crown fur and falling behind the ears to over his collar",
+  "body": "hunk",
+  "bodyText": "muscular, broad-shouldered furry build with a trim waist, dull black fur, a smoky charcoal chest and a long sleek black tail",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "jagged black-knight plate",
+  "clothes": "jagged gunpowder-violet plate armour with dead-silver edges, pointed layered pauldrons and a narrow fitted waist, closed clawed gauntlets, plated boots, a ragged short violet cape, thin curse-green lines glowing in the joints, his head bare",
+  "palette": [
+   [
+    "gunpowder violet",
+    "#3a3150"
+   ],
+   [
+    "dead silver",
+    "#9b9da6"
+   ],
+   [
+    "curse green",
+    "#5fe08a"
+   ]
+  ],
+  "kit": "a pair of long jagged blades made of solid shadow with curse-green edges",
+  "variant": "shadow blades",
+  "work": "mining: cuts ore from the deep seams of the mine for a fixed price per cart"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-2",
+  "name": "Catkin night nurse shadow mage",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A gentle, trusting catkin night nurse whose friendly shadows comfort everyone who cannot sleep.",
+  "personality": "gentle, trusting, caring, soft-spoken",
+  "expression": "a soft, open smile with warm eyes",
+  "face": "a broad, kind adult ginger cat face with orange fur and faint darker stripes, full cream cheeks and a cream muzzle, a pink nose, rounded ears, trusting round green eyes, a rumpled mop of deeper ginger hair growing out of his crown fur and falling between the ears",
+  "body": "bear",
+  "bodyText": "big, heavy, thick-furred bear build with strong round shoulders, thick arms and a soft solid belly, ginger furry body with a fluffy cream chest and belly and a thick striped tail",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutouts, crescent chest window and slit sleeves",
+  "clothes": "a night-blue healer's tunic to the hip with a high closed neck and one large crescent-moon-shaped cutout edged in moon cream that bares the middle of his fluffy cream chest, long sleeves slit from shoulder to cuff and caught at the wrist so his ginger arms show, two deep front pockets, soft shadow-plum trousers, moon-cream felt slippers",
+  "palette": [
+   [
+    "night blue",
+    "#2d3a75"
+   ],
+   [
+    "moon cream",
+    "#fbf2cf"
+   ],
+   [
+    "shadow plum",
+    "#42304e"
+   ]
+  ],
+  "kit": "several soft, round-fingered shadow hands that float around him, one holding a small shaded night lamp",
+  "variant": "friendly shadow hands",
+  "work": "tailoring: sews and mends quilts, blankets and nightshirts in the tailor's workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-3",
+  "name": "Catkin shadow scholar",
+  "archetypeFamily": "genius scientist",
+  "twist": "A brilliant catkin scholar of shadows who forgets meals but never forgets a formula.",
+  "personality": "brilliant, obsessive, absent-minded, excitable",
+  "expression": "a wide, intense gaze with a quick, eager grin",
+  "face": "a sharp, striking adult pointed cat face with silver-cream fur and a crisp black mask over the muzzle and brows, black ears, a long elegant nose, intense blue eyes with faint shadows beneath them, wild black hair sticking up and out from his crown fur between the ears",
+  "body": "lean",
+  "bodyText": "lean, wiry furry build with long limbs and light firm muscle, silver-cream fur with a paler cream chest, black forearms and hands and a slim black tail",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long scholar's coat",
+  "clothes": "a long, loose eggplant coat with black ink stains on the cuffs and hem, a tall flaring collar lined in eclipse red-orange, a buttoned pale-lichen shirt beneath, loose pale-lichen trousers, a belt of padded bottle loops and scuffed eggplant ankle boots",
+  "palette": [
+   [
+    "eggplant",
+    "#3a1f4f"
+   ],
+   [
+    "pale lichen",
+    "#cfd89a"
+   ],
+   [
+    "eclipse red",
+    "#ff5a36"
+   ]
+  ],
+  "kit": "stoppered glass bottles of swirling darkness with no labels, and a roll of shadow diagrams drawn only as circles and moon shapes",
+  "variant": "bottled darkness",
+  "work": "lore: copies and catalogues old manuscripts as a scribe in the library"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-4",
+  "name": "Catkin grave warden",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent catkin grave warden who walks with the night and lets nothing pass him.",
+  "personality": "silent, steadfast, solemn, watchful",
+  "expression": "a calm, level gaze with a firm mouth",
+  "face": "a strong, square-jawed adult leopard face with black-brown fur and darker rosettes, a lighter umber muzzle, a broad flat nose, heavy brows and thick cheek ruffs, small rounded ears, moon-pale eyes, short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "massive bara furry build with a huge chest, thick arms and sculpted abs, black-brown fur with dark rosettes, a lighter umber chest and a long heavy spotted tail",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted warden's tunic",
+  "clothes": "a close charcoal-green high-necked wool tunic stretched over his chest and arms, long fitted sleeves, tarnished-silver grave chains crossing from shoulder to hip, a wide dark belt with a candle-red wax seal stamped with a plain moon, fitted dark green-black trousers and heavy dark boots",
+  "palette": [
+   [
+    "grave green",
+    "#2f3f38"
+   ],
+   [
+    "tarnished silver",
+    "#a5a79f"
+   ],
+   [
+    "candle red",
+    "#b83224"
+   ]
+  ],
+  "kit": "a heavy cloak of living night that flows from his shoulders like dark smoke, with faint pale stars inside it",
+  "variant": "living night cloak",
+  "work": "nature: digs the beds and tends the yew hedges and night-blooming flowers in the garden"
+ }
+]

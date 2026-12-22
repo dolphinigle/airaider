@@ -152,9 +152,9 @@
   "mark": "",
   "heightCm": 185,
   "bulge": "none",
-  "clothingFamily": "armored",
-  "clothingSubtype": "gladiator half-plate over bare skin",
-  "clothes": "a tarnished brass plated guard on the left shoulder held by a frayed hide strap, a dented round brass belly plate, a torn faded-plum pleated battle skirt to the knees with dull iron studs on its belt, worn strapped sandals, the chest and right arm bare",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "full plate, fallen champion's laurel-wreathed plate",
+  "clothes": "a fallen knight's battered full plate in tarnished brass, a broad breastplate with a large raised laurel wreath across the chest and one great rounded belly plate, deeply dented and buckled shut at both sides, a fluted fan-shaped guard on the left shoulder, plated left arm, thighs and shins and dull-iron plated boots; the neck guard and the whole right arm's plates gone, showing a torn faded-plum padded sleeve, and one knee plate missing over faded-plum padding",
   "palette": [
    [
     "tarnished brass",
@@ -197,9 +197,9 @@
   "mark": "",
   "heightCm": 183,
   "bulge": "large",
-  "clothingFamily": "revealing",
-  "clothingSubtype": "open chest",
-  "clothes": "a torn faded royal-blue silk jacket, waist-length and open over the bare chest, its right sleeve ripped away and its dull-gold embroidery fraying, a narrow dull-gold sash knotted flat at the side with nothing hanging from it, fitted dirty-white cotton trousers, scuffed blue court slippers",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "mail, waist-length prince's shirt with a gold diamond lattice",
+  "clothes": "a waist-length shirt of fine royal-blue steel mail, close over his chest and abs, with dull-gold rings woven through it in a lattice of large diamonds, buckled shut down the front with three small gold clasps below a small opening at the collar, its hem cut in short points at the waist, the left sleeve reaching the elbow and the right one torn away at the shoulder, rust spots and a few broken links along the ribs; fitted dirty-white cotton trousers with a mended knee, scuffed blue court slippers",
   "palette": [
    [
     "faded royal blue",
@@ -225,6 +225,6 @@
   "restraint": "A broad flat iron collar with scratched gilding holds both iron-cuffed wrists close below it on two short chains, and an iron fetter on each ankle is joined to the other by a short chain.",
   "jobPiece": "a curved sabre",
   "keepsake": "a single sapphire earring from his royal house",
-  "lowerGarment": "fitted dirty-white cotton trousers"
+  "lowerGarment": "fitted dirty-white cotton trousers with a mended knee"
  }
 ]

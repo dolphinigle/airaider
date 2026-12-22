@@ -1,0 +1,314 @@
+[
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-1",
+  "name": "Desert thrall mistress",
+  "archetypeFamily": "lusty",
+  "twist": "A flushed, lusty Desert thrall mistress who loves breaking proud captives and laughs about it.",
+  "personality": "bold, frank, merry, cruel, sensual",
+  "expression": "flushed cheeks, a wide wicked laugh, heavy-lidded eyes",
+  "face": "a Desert face, warm tanned skin, long glossy black waves falling past her hips, kohl-lined amber eyes, full lips, a high-bridged nose, strong arched brows",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, smooth tanned shoulders and belly",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "a strap harness",
+  "clothes": "a black halter bodice of crossed leather straps with gold coin chains, a bare midriff, a low-slung sheer blood-red skirt over black shorts, gold armlets and ankle chains",
+  "palette": [
+   [
+    "black",
+    "#121212"
+   ],
+   [
+    "blood red",
+    "#8c0f1e"
+   ],
+   [
+    "gold",
+    "#d9a62f"
+   ]
+  ],
+  "kit": "a long braided camel-leather whip with a gold-capped handle",
+  "variant": "braided lash whip",
+  "work": "Intimidation: the thrall master, breaking in new captives",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-2",
+  "name": "Island pit trainer",
+  "archetypeFamily": "scary softie",
+  "twist": "A scarred, glaring Island pit trainer who bellows at fighters and melts over the camp's kittens.",
+  "personality": "loud, fierce, demanding, soft-hearted, protective",
+  "expression": "a hard one-eyed glare, jaw set",
+  "face": "a Polynesian islander face, deep brown skin, cropped tight black curls, dark brown eyes, the left eye scarred shut by a pale claw scar from brow to cheek, a broad soft nose, wide high cheekbones",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; bare brown forearms",
+  "mark": "eye: the left eye scarred shut by an old claw scar",
+  "heightCm": 176,
+  "clothingFamily": "armored",
+  "clothingSubtype": "riveted leather corselet with a chain-mail mantle",
+  "clothes": "a battered weathered-brown boiled leather corselet bound with riveted steel bands, a steel chain-mail mantle over both shoulders hung with iron rings and trophy buckles, bare forearms, a heavy sea-green leather strap kilt to the knee over fitted breeches, iron-shod boots",
+  "palette": [
+   [
+    "weathered brown",
+    "#6e5236"
+   ],
+   [
+    "steel",
+    "#8a9098"
+   ],
+   [
+    "sea green",
+    "#2f7f6f"
+   ]
+  ],
+  "kit": "a pair of rattan sparring sticks bound with cord",
+  "variant": "rattan sparring sticks",
+  "work": "Intimidation: the Training Pit's trainer, drilling new fighters",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-3",
+  "name": "Tribal gate warden",
+  "archetypeFamily": "gentle giant",
+  "twist": "A towering, kind Tribal gate warden who lets nobody pass without leave and greets everyone warmly.",
+  "personality": "calm, kind, patient, immovable, protective",
+  "expression": "a calm, warm half-smile",
+  "face": "a Tribal face, deep brown skin, short black twists, dark brown eyes, a broad soft nose, full cheeks, a strong round jaw",
+  "body": "thick",
+  "bodyText": "heavy-set and soft, a round belly, broad hips and thighs, broad brown shoulders",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "a snug padded tunic",
+  "clothes": "a snug quilted moss-grey guard tunic stretched over her belly and arms, a broad plum leather belt, buff wrapped leggings, cloth-wrapped boots",
+  "palette": [
+   [
+    "moss grey",
+    "#6e7a5a"
+   ],
+   [
+    "plum",
+    "#6b3a63"
+   ],
+   [
+    "buff",
+    "#d8c08c"
+   ]
+  ],
+  "kit": "a heavy broad-bladed spear with a buff-wrapped shaft",
+  "variant": "heavy broad spear",
+  "work": "Intimidation: the thrall master, keeping the stockade gate",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-4",
+  "name": "Indian interrogator",
+  "archetypeFamily": "mysterious",
+  "twist": "A soft-voiced Indian interrogator who listens more than she speaks and always learns the truth.",
+  "personality": "quiet, patient, perceptive, unreadable, elegant",
+  "expression": "a faint, knowing smile, eyes half-lowered",
+  "face": "an Indian face, fair warm skin, long loose straight black hair, large dark almond eyes, a straight fine nose, full lips, a small gold nose stud",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, a fair bare back",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "a sari with a bare back",
+  "clothes": "a deep teal silk sari draped low at the waist, a backless smoked-lavender blouse tied with copper cords, copper bangles",
+  "palette": [
+   [
+    "deep teal",
+    "#0f4c4c"
+   ],
+   [
+    "smoked lavender",
+    "#9a8fb5"
+   ],
+   [
+    "copper",
+    "#b06a3b"
+   ]
+  ],
+  "kit": "a slim silver hairpin dagger",
+  "variant": "hairpin dagger",
+  "work": "Intimidation: the thrall master, questioning new captives",
+  "heritage": "indian",
+  "skin": "fair",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-5",
+  "name": "Mediterranean thrall master",
+  "archetypeFamily": "brat",
+  "twist": "A smug Mediterranean thrall master who expects every captive to bow and enjoys always being right.",
+  "personality": "smug, sharp-tongued, proud, exacting",
+  "expression": "a small knowing smirk, one brow raised",
+  "face": "a Mediterranean face, light olive skin, straight glossy black hair cut in a sharp blunt bob at the jaw with a heavy straight fringe, pale grey eyes under thin high-arched brows, a narrow straight nose, a pointed chin, thin dark lips",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle; light olive bare midriff and waist",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "midriff top over full-length bottoms",
+  "clothes": "a cropped slate-blue hanfu jacket with a high stiff collar and wide sleeves edged in oyster silk, crossed and closed under the bust, bare midriff, a long deep plum skirt split at both sides to mid-thigh over fitted slate-blue breeches, black cloth shoes",
+  "palette": [
+   [
+    "slate blue",
+    "#4d6478"
+   ],
+   [
+    "oyster",
+    "#e9e4da"
+   ],
+   [
+    "deep plum",
+    "#3d2236"
+   ]
+  ],
+  "kit": "a heavy iron key ring and a coiled braided leather lead",
+  "variant": "key ring and leather lead",
+  "work": "Intimidation: thrall master, keeps the captives' quarters in order",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-6",
+  "name": "Desert pit brawler",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A fiery Desert brawler who trains pit fighters and throws her whole heart into every bout.",
+  "personality": "fiery, loud, passionate, brave, generous",
+  "expression": "a fierce open grin, eyes blazing",
+  "face": "a Desert face, warm brown skin, shaved sides with a long black top tail, dark brown eyes, a high-bridged nose, strong cheekbones, a square jaw",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, defined brown belly, strong thighs",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "an open vest over a breast wrap",
+  "clothes": "a cropped iron-studded black leather vest open over a teal breast wrap, a bare midriff, low crimson harem trousers, a broad iron-plated belt",
+  "palette": [
+   [
+    "crimson",
+    "#b3202e"
+   ],
+   [
+    "teal",
+    "#1c7c72"
+   ],
+   [
+    "black",
+    "#161616"
+   ]
+  ],
+  "kit": "heavy cloth fist wraps banded with iron",
+  "variant": "iron fist wraps",
+  "work": "Intimidation: the Training Pit's trainer, sparring with fighters",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-7",
+  "name": "Island dockside overseer",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A stern Island dockside overseer who counts every crate the thralls load and permits no delay.",
+  "personality": "stern, efficient, cold, exacting",
+  "expression": "lips pressed thin, a level unblinking stare",
+  "face": "a Polynesian islander face, warm tanned skin, black hair in a tight high bun, brown eyes, wide high cheekbones, a broad soft nose, straight heavy brows",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, tanned forearms",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "a fitted harbour coat",
+  "clothes": "a fitted white linen harbour coat with a stand collar and short sleeves, a deep teal sash cinched at the waist, a slim khaki calf-length skirt, laced sandals",
+  "palette": [
+   [
+    "khaki",
+    "#a99a6c"
+   ],
+   [
+    "deep teal",
+    "#145a5a"
+   ],
+   [
+    "white",
+    "#f5f5f5"
+   ]
+  ],
+  "kit": "a knotted tally cord and a brass hand bell",
+  "variant": "tally cord",
+  "work": "Intimidation: the thrall master, setting the thralls' work",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-8",
+  "name": "Tribal pit trainer",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A theatrical Tribal pit trainer who tells every fighter they are destined for greatness and drills them hard.",
+  "personality": "dramatic, passionate, demanding, proud",
+  "expression": "a grand fierce smile, chin raised",
+  "face": "a Tribal face, rich brown skin, long box braids gathered into a thick high tail wound with lilac cord, dark brown eyes under heavy lids, high rounded cheekbones, a wide generous mouth, a strong square chin",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs; rich brown arms and skin showing at the laced sides",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth sheath",
+  "clothes": "a mahogany cloth sheath printed with lilac and pale lime zigzag bands, wound snug from a high collar to the ankle, laced up both sides over bare brown skin, sleeveless, heavy iron rings on both upper arms, wrapped leather sandals",
+  "palette": [
+   [
+    "mahogany",
+    "#6a2c1c"
+   ],
+   [
+    "lilac",
+    "#b7a0d8"
+   ],
+   [
+    "pale lime",
+    "#d6e39a"
+   ]
+  ],
+  "kit": "a long rattan training cane bound with lilac cord at the grip",
+  "variant": "rattan training cane",
+  "work": "Intimidation: trainer at the Training Pit, drills the pit fighters",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern"
+ }
+]

@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-1",
+  "name": "European flame-commanding heiress",
+  "archetypeFamily": "ojou-sama",
+  "twist": "An imperious European ambassador's heiress who commands fire with perfect poise and expects immediate obedience.",
+  "personality": "imperious, poised, proud, demanding, fearless",
+  "expression": "chin raised, cool half-lidded stare, a faint superior smile",
+  "face": "a European face with smooth porcelain skin, a long straight nose, high arched brows and a sharply cut jaw; burning amber eyes under heavy lashes, deep red lips; dark red hair swept up into a smooth high roll, small gold drop earrings",
+  "body": "voluptuous",
+  "bodyText": "tall and full-figured, a very full bust, a narrow waist, wide hips, soft strong thighs, porcelain-fair skin on throat, shoulders and arms",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-front riding coat over a low corset",
+  "clothes": "a long black wool riding redingote with wide lapels and bright flame-orange silk lining, worn fully open over a low-cut black brocade corset edged in candle gold; slim black riding trousers, polished black knee boots with gold buckles, short black gloves; throat, collarbones and cleavage show",
+  "palette": [
+   [
+    "flame",
+    "#f2561d"
+   ],
+   [
+    "ball black",
+    "#1a1416"
+   ],
+   [
+    "candle gold",
+    "#f5c65a"
+   ]
+  ],
+  "kit": "a three-armed gold candelabrum set with red jewels, its candles burning with tall orange flames that she throws as fire",
+  "variant": "jewelled candelabrum",
+  "work": "leadership: recruiter who interviews new hires and assigns them their posts",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-2",
+  "name": "Roman fireball vanguard",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A fierce Roman who breathes courage into the ranks and hurls fireballs from bronze gauntlets.",
+  "personality": "fierce, brave, passionate, loud, loyal",
+  "expression": "a wide battle grin, brows drawn down, eyes alight",
+  "face": "a Roman face with warm fair skin flushed across the cheeks, a strong high-bridged nose, thick dark brows and a full wide mouth; blazing hazel eyes; short black curls swept upward off the forehead, small bronze ear studs",
+  "body": "curvy",
+  "bodyText": "a compact hourglass figure, a full bust, a clear waist with a firm bare midriff, round hips, strong shoulders, flushed fair skin",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "armored",
+  "clothingSubtype": "cropped cuirass with bare midriff",
+  "clothes": "a cropped red-bronze cuirass with raised dragon-rib ridges and a scaled collar, ending above a bare midriff; a broad smoke-brown leather belt with flame-cut red-bronze tassets over fitted smoke-brown leather shorts, ridged bronze greaves over dark boots, fire-yellow cloth showing at the armour's edges; upper arms and thighs bare",
+  "palette": [
+   [
+    "red bronze",
+    "#a64b2a"
+   ],
+   [
+    "fire yellow",
+    "#ffc02e"
+   ],
+   [
+    "smoke brown",
+    "#3d2c28"
+   ]
+  ],
+  "kit": "a pair of oversized bronze gauntlets with dragon-claw fingers and glowing vents, a roaring yellow fireball in the palm",
+  "variant": "bronze fire gauntlets",
+  "work": "smithing: furnace hand at the forge who heats the metal and hammers out armour plates",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-3",
+  "name": "European wandering fire-eater",
+  "archetypeFamily": "free spirit",
+  "twist": "A roaming European fire-eater who sleeps by a different campfire every night and loves them all.",
+  "personality": "carefree, warm, curious, independent",
+  "expression": "a relaxed, crooked smile and bright, friendly eyes",
+  "face": "a European face with fair skin and freckles over a slim upturned nose, wide cheekbones and a pointed chin; warm gold-brown eyes lined in dark plum; long auburn hair in many thin braids tipped with tiny brass bells, a pair of brass hoop earrings",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light dancer's muscle, fair freckled skin on the bare back, sides and arms",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-sided tabard with bare back",
+  "clothes": "a spice-red silk tabard patterned with pistachio leaves, high at the neck, backless and open down both sides, held by a wide night-plum sash hung with small brass bells; loose pistachio silk trousers gathered at the ankle, soft plum slippers, brass bangles; bare arms, back and waist show",
+  "palette": [
+   [
+    "spice red",
+    "#c94a2a"
+   ],
+   [
+    "pistachio",
+    "#b9d08b"
+   ],
+   [
+    "night plum",
+    "#3a2148"
+   ]
+  ],
+  "kit": "two short brass-handled batons trailing long dancing ribbons of flame, a small oil flask at the sash",
+  "variant": "dancing flame ribbons",
+  "work": "artistry: fire-eater and torch juggler who performs for the tavern crowd",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-4",
+  "name": "Roman hearth-flame priestess",
+  "archetypeFamily": "onee-san",
+  "twist": "A comforting Roman hearth priestess whose steady flame warms the camp and scorches intruders.",
+  "personality": "comforting, patient, teasing, protective",
+  "expression": "a soft knowing smile and warm, steady eyes",
+  "face": "a Roman face, a graceful oval with warm ivory skin, a straight classical nose, rounded cheeks and full rose lips; soft brown eyes with long lashes; mahogany hair in thick braids wound like a crown, loose curls falling at the temples and nape",
+  "body": "voluptuous",
+  "bodyText": "tall and generously built, a very full bust, a soft waist, wide hips, soft strong thighs, rounded arms, smooth warm ivory skin",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "close-pleated column gown",
+  "clothes": "a sleeveless ember-orange gown of fine, dense pleats gathered close to the body from chest to ankle, with a modest square neckline and a crossed ash-rose cord girdle; a broad white wool stole pinned at one shoulder with a plain bronze brooch, flat ash-rose leather sandals; bare arms and collarbones show",
+  "palette": [
+   [
+    "ember",
+    "#d9662b"
+   ],
+   [
+    "stole white",
+    "#fbf4e6"
+   ],
+   [
+    "ash rose",
+    "#b98d88"
+   ]
+  ],
+  "kit": "a wide, shallow bronze bowl holding a steady golden-orange eternal flame",
+  "variant": "eternal flame bowl",
+  "work": "cooking: hearth cook who tends the kitchen fires and simmers stews for the mess hall",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ }
+]

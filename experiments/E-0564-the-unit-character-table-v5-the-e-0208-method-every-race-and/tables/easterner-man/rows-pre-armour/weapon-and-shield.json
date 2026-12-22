@@ -1,0 +1,162 @@
+[
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-1",
+  "name": "Chinese palace shield guard",
+  "archetypeFamily": "blind loyalist",
+  "twist": "An obedient Chinese palace guard whose sword and shield move only at his emperor's word.",
+  "personality": "obedient, silent, disciplined, unquestioning",
+  "expression": "blank, composed stare, lips closed",
+  "face": "a Chinese face with light tan skin, high flat cheekbones, a straight broad nose, a heavy square jaw, clean-shaven, straight black brows over single-lidded blank black eyes, black hair bound tight to the head under a low bronze brow band",
+  "body": "bara",
+  "bodyText": "massive bara build, very broad shoulders, huge pecs, sculpted abs and thick thighs, smooth-lined light tan skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "scale armour, closed ceremonial",
+  "clothes": "closed imperial-bronze scale cuirass moulded to his huge chest, a wide ritual gold collar, rounded scale pauldrons, vermilion sleeves under bronze bracers, a jet belt with a plain bronze buckle, bronze-plated thigh guards over jet trousers, jet boots with bronze shin plates; only his face and hands show",
+  "palette": [
+   [
+    "imperial bronze",
+    "#9a6a2a"
+   ],
+   [
+    "vermilion",
+    "#d63f22"
+   ],
+   [
+    "jet",
+    "#1e1b1b"
+   ]
+  ],
+  "kit": "a broad straight double-edged sword with a vermilion-wrapped grip and a large round bronze shield with a raised dragon face",
+  "variant": "broad straight sword",
+  "work": "Intimidation: stands guard over the thralls for the thrall master and keeps order in the quarters",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-2",
+  "name": "Korean great-shield protector",
+  "archetypeFamily": "gentle giant",
+  "twist": "A big, patient Korean who shelters his whole squad behind a tall wooden shield.",
+  "personality": "patient, kind, protective, steady",
+  "expression": "warm, easy smile with soft eyes",
+  "face": "a Korean face with light tan skin, a broad round face, full cheeks, a wide soft nose, thick gentle brows over kind brown single-lidded eyes, a short round dark brown beard, dark brown hair in a full topknot with a few loose strands at the temples",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy sloping shoulders, thick arms and a broad back, light tan skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "quilted cotton armour with a belly plate",
+  "clothes": "thick quilted blue-grey cotton armour coat to mid-thigh, fitted round his big belly, a round dull-mustard lacquered belly plate held by wide mustard straps, a soft padded dark-moss neck guard worn open at the throat, quilted short sleeves over bare thick forearms, loose dark-moss trousers tied at the shins, sturdy cloth boots",
+  "palette": [
+   [
+    "quilt blue-grey",
+    "#8fa8c8"
+   ],
+   [
+    "mustard",
+    "#d4a028"
+   ],
+   [
+    "dark moss",
+    "#3f5a30"
+   ]
+  ],
+  "kit": "a tall rectangular wooden shield of thick planks with iron edging, and a short round-headed iron mace",
+  "variant": "short mace, tall shield",
+  "work": "Cooking: simmers the big soup pots in the kitchen and serves the mess hall",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-3",
+  "name": "Japanese hatchet-and-buckler mercenary",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A practical Japanese mercenary who fights with hatchet and buckler and wastes no strength on honour.",
+  "personality": "practical, ruthless, blunt, level-headed",
+  "expression": "hard, measuring look, mouth set",
+  "face": "a Japanese face with light tan skin, a lean angular jaw, clean-shaven, a high-bridged nose, sharp cheekbones, low straight brows over narrow hard grey eyes, a long healed slash scar running from the left brow down the cheek to the jaw, black hair buzzed at the sides with a flat short top",
+  "body": "hunk",
+  "bodyText": "hard, athletic hunk build, defined chest and abs, strong shoulders, corded forearms and a tight waist, light tan skin",
+  "mark": "face scar: long healed slash from left brow to jaw",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "riveted leather jerkin with strapped trousers",
+  "clothes": "tight raw-umber leather jerkin with rows of dull-steel rivets and a stiff high collar, moulded to his chest and waist, close dark-teal sleeves pushed to the elbow over leather-wrapped forearms, a wide iron-buckled belt, snug dark-teal trousers with umber straps round the thighs, heavy umber boots with short steel spikes at the toes",
+  "palette": [
+   [
+    "raw umber",
+    "#6f4e33"
+   ],
+   [
+    "dull steel",
+    "#8b949c"
+   ],
+   [
+    "dark teal",
+    "#174046"
+   ]
+  ],
+  "kit": "a broad-bladed iron hatchet with a plain wooden haft and a small round iron buckler",
+  "variant": "hatchet and buckler",
+  "work": "Crafting: splits and shaves planks in the workshop for crates, handles and shield boards",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-4",
+  "name": "Korean frontline captain",
+  "archetypeFamily": "born leader",
+  "twist": "A steady Korean captain who steps forward first and makes frightened men feel safe.",
+  "personality": "steady, brave, confident, reassuring",
+  "expression": "calm, confident half-smile, direct gaze",
+  "face": "a Korean face with fair skin, a handsome oval face with a firm chin, a straight slim nose, strong arched brows over commanding brown eyes, a short neat dark brown beard along the jaw, dark brown medium-length hair swept back from the forehead",
+  "body": "hunk",
+  "bodyText": "tall, well-proportioned hunk build, broad square shoulders, full firm chest, flat stomach and long strong legs, fair skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted infantry officer's greatcoat with fur",
+  "clothes": "deep violet-blue double-breasted officer's coat to the knee, tailored close over his broad chest and belted at the waist in dark leather, a thick wolf-fur collar and fur-edged cuffs, signal-gold shoulder clasps and buttons, the collar open at the throat, slim violet-blue trousers with a gold side stripe, tall fur-topped dark leather boots, fitted leather gloves",
+  "palette": [
+   [
+    "commander violet-blue",
+    "#3a2f8c"
+   ],
+   [
+    "wolf fur",
+    "#b09a88"
+   ],
+   [
+    "signal gold",
+    "#f4c430"
+   ]
+  ],
+  "kit": "a straight single-edged officer's sabre with a gold guard and a round iron shield with a plain raised boss",
+  "variant": "straight officer's sabre",
+  "work": "Leadership: drills the new recruits in line and shield work as the company's drill trainer",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "northern"
+ }
+]

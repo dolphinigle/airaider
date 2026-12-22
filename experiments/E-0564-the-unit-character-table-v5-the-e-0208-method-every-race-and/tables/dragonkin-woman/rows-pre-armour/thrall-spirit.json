@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-1",
+  "name": "Dragonkin moon-priestess thrall",
+  "archetypeFamily": "holy saint",
+  "twist": "A serene dragonkin moon priestess who calms her opponents to sleep with silver light and bears no grudge.",
+  "personality": "serene, forgiving, patient, quietly brave",
+  "expression": "a soft, peaceful half-smile with calm, steady eyes",
+  "face": "an adult oval face with light olive skin, high smooth cheekbones, a straight slender nose and full, calm lips; long-lashed peaceful grey eyes with slit pupils; long straight blue-black hair, parted in the centre and falling past her shoulder blades; smooth pale crescent horns rising from her temples, a few small silver scales beside her eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; light olive skin, a few silver scales on her shoulders, a thick smooth silver-scaled tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "priestess robe with shoulder cape",
+  "clothes": "a worn moon-silver priestess robe, loose and floor-length with wide sleeves, under a layered round shoulder cape edged in faded twilight blue; a soft ivory cloth belt at the waist, a neatly mended hem and flat ivory cloth shoes",
+  "palette": [
+   [
+    "moon silver",
+    "#b7bac3"
+   ],
+   [
+    "faded twilight",
+    "#6b7195"
+   ],
+   [
+    "soft ivory",
+    "#ded7c6"
+   ]
+  ],
+  "kit": "a palm-sized glowing silver orb filled with soft moonlight",
+  "variant": "moonlight orb",
+  "work": "Spirit: gladiator, fights for show in the arena with sleep-bringing moonlight",
+  "disposition": "Serene",
+  "before": "A moon priestess who kept a hilltop night shrine",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a glowing silver orb",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-2",
+  "name": "Dragonkin hearth-keeper thrall",
+  "archetypeFamily": "sweetheart",
+  "twist": "A devoted dragonkin hearth keeper whose small fox-fire spirit warms her household and guards her in battle.",
+  "personality": "devoted, warm, gentle, protective",
+  "expression": "a tender, welcoming smile with loving eyes",
+  "face": "an adult heart-shaped face with warm light skin, soft cheeks with a natural glow, a small rounded nose and a generous mouth; large loving blue eyes under gentle brows; cinnamon hair with a soft side-swept fringe, gathered in two low loops tied with cord at the nape; softly curved cream horns, a few cinnamon scales at the temples",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs; warm light skin, a scatter of cinnamon scales on her forearms, a thick cinnamon-scaled tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "hearth keeper's quilted housecoat",
+  "clothes": "a faded cinnamon quilted hearth coat, loose and knee-length, wrapped double across the front and tied with ivory cords, a rounded hood fallen back on the shoulders, deep patch pockets smudged with old soot and sleeves rolled to the elbow with quiet-blue turned-back cuffs; a long plain ivory underdress to the ankle with a darned hem, a short quiet-blue half-apron tied at the waist, and worn flat brown cloth shoes; forearms bare",
+  "palette": [
+   [
+    "faded cinnamon",
+    "#a56b4c"
+   ],
+   [
+    "ivory",
+    "#ddd2b8"
+   ],
+   [
+    "quiet blue",
+    "#748ba0"
+   ]
+  ],
+  "kit": "a small iron hearth lamp with a ring handle, with a cat-sized fox spirit of warm orange flame",
+  "variant": "fox-fire lamp",
+  "work": "Spirit: gladiator, fights for show in the arena beside her fox-fire spirit",
+  "disposition": "Devoted",
+  "before": "A housekeeper who tended a village shrine's hearth",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin plaited cord is tied round her left wrist like a bracelet.",
+  "jobPiece": "a small iron hearth lamp",
+  "keepsake": "a small folded ivory paper fox charm hanging from her apron tie"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-3",
+  "name": "Dragonkin temple-dancer thrall",
+  "archetypeFamily": "idol / diva",
+  "twist": "A blank, radiant dragonkin temple dancer who smiles on command while her peacock spirit spreads its tail.",
+  "personality": "radiant, obedient, graceful, distant",
+  "expression": "a perfect, bright smile under glassy, faraway eyes",
+  "face": "a striking adult face with burnished copper skin, sculpted cheekbones, a fine high-bridged nose and full lips tinted gold; wide glassy teal eyes lined in dark kohl; long straight gold hair to the waist, its centre parting set with a slim jewelled chain; plain backswept horns sheathed in smooth gold, small teal scales along her temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a dancer's firm waist and round hips; burnished copper skin, teal scales dotting her shoulders, a long thick tail in peacock blue-green scales",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "halter temple dress with side cutouts",
+  "clothes": "a faded peacock-blue temple dancing dress with a tarnished gold halter yoke set with dull teal stones, closed over the front and open at both sides from ribs to waist; a wide gold girdle over long pleated peacock and pale smoke skirt panels parted to mid-thigh, frayed at the hem; gold-trimmed sandals",
+  "palette": [
+   [
+    "faded peacock",
+    "#3f7f86"
+   ],
+   [
+    "dulled gold",
+    "#b3964f"
+   ],
+   [
+    "pale smoke",
+    "#c5c2b8"
+   ]
+  ],
+  "kit": "a hand-sized brass ring hung with small ritual bells, with a peacock spirit of shimmering teal light",
+  "variant": "ritual bell ring",
+  "work": "Spirit: gladiator, fights for show in the arena with her peacock spirit",
+  "disposition": "Brainwashed",
+  "before": "The lead dancer of a rich river temple",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A broad flat band of rough dark iron sits round her neck as a collar, its front smooth and plain all the way round.",
+  "jobPiece": "a ring of ritual bells",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-4",
+  "name": "Dragonkin hill-outlaw thrall",
+  "archetypeFamily": "delinquent",
+  "twist": "A brawling dragonkin hill outlaw whose boar spirit charges with her and respects no master.",
+  "personality": "defiant, rowdy, fearless, loyal to her own",
+  "expression": "a hard glare with a mocking, bared-teeth sneer",
+  "face": "a bold adult face with sunburnt tan skin, a strong square jaw, a broad straight nose and thick angled brows; fierce orange eyes with slit pupils and one small sharp fang showing at the lip; a tall brick-red mohawk with closely shaved sides; thick ivory horns curving forward and up like boar tusks, rough brown-red scales at the temples",
+  "body": "athletic",
+  "bodyText": "toned, hard muscle with firm broad shoulders, defined arms, a flat strong stomach and powerful thighs; sunburnt tan skin, brown-red scales over her shoulders, a heavy ridged brown-red tail",
+  "mark": "",
+  "heightCm": 182,
+  "clothingFamily": "",
+  "clothingSubtype": "one-shouldered pelt with a split war skirt",
+  "clothes": "a ragged bristle-brown boar pelt slung over one shoulder and belted at the waist with knotted rope, open all down the other side over tight dirty-bone cloth chest bindings, one shoulder, the ribs and both arms bare; a torn dull war-red hide war skirt to the knee, split at both hips over short dirty-bone breeches, and rough cloth foot wraps",
+  "palette": [
+   [
+    "bristle brown",
+    "#66503f"
+   ],
+   [
+    "dull war red",
+    "#944a3e"
+   ],
+   [
+    "dirty bone",
+    "#c2b595"
+   ]
+  ],
+  "kit": "a short heavy wooden spirit club studded with boar teeth, with a stocky, dog-sized boar spirit of dull red light",
+  "variant": "boar-tooth club",
+  "work": "Spirit: gladiator, fights for show in the arena with her boar spirit",
+  "disposition": "Defiant",
+  "before": "An outlaw who robbed tax wagons in the hills",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "Heavy rough-iron bracers cover both her forearms, joined by a thick chain that hangs taut between her flexed arms, with a riveted iron collar round her neck and a single iron fetter on her right ankle.",
+  "jobPiece": "a boar-tooth spirit club",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-5",
+  "name": "Dragonkin fairy-caller thrall",
+  "archetypeFamily": "brat",
+  "twist": "A pampered, sly dragonkin fairy caller who lets her glittering sprites win fights and steal secrets.",
+  "personality": "sly, spoiled, sharp-tongued, confident",
+  "expression": "a smug, knowing smirk with one brow raised",
+  "face": "an elegant adult face with creamy skin and light freckles across the nose, a pointed chin, sharp cheekbones and a curved, smirking mouth; narrow sly magenta eyes with long lashes; pale spring-green hair swept into one long curled side tail over her left shoulder; dainty horns curling like vine tendrils, tiny petal-pink scales at the temples",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle; creamy freckled skin, a few petal-pink scales on her shoulders, a sleek petal-pink tail",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "",
+  "clothingSubtype": "fitted petal-patch bodice and skirt",
+  "clothes": "a snug sleeveless bodice pieced from petal-shaped scraps of dull pink cloth, with a pointed moss-green collar and long pale gold ties at the back that fall like folded wings; a short tulip-shaped skirt of overlapping pink scraps over close-fitting patched moss-green hose, and thin cloth slippers",
+  "palette": [
+   [
+    "dull petal pink",
+    "#c397a1"
+   ],
+   [
+    "moss green",
+    "#7c8a62"
+   ],
+   [
+    "pale gold",
+    "#cdb77d"
+   ]
+  ],
+  "kit": "a slim forearm-long wand of blossoming branch, ringed by a few tiny glittering sprites of golden light",
+  "variant": "blossom wand",
+  "work": "Spirit: gladiator, fights for show in the arena with her fairy sprites",
+  "disposition": "Schemer",
+  "before": "A noble house's fairy caller who sold its secrets",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "Rough rope is wound round each wrist with a slack length hanging between them, and a thin hammered iron collar circles her neck.",
+  "jobPiece": "a blossom wand",
+  "keepsake": "a small pale gold dragonfly hairpin at the base of her side tail"
+ }
+]

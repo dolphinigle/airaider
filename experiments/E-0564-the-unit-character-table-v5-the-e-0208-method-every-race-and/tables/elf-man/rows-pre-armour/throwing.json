@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-1",
+  "name": "Elf steel-needle thrower",
+  "archetypeFamily": "kuudere",
+  "twist": "An expressionless elf who throws ice-thin needles and quietly treasures every kind word.",
+  "personality": "calm, quiet, precise, secretly tender",
+  "expression": "blank, level gaze, lips closed",
+  "face": "fair cool-toned skin, long slim pointed ears, a narrow adult face with high cheekbones, a straight fine nose and a smooth jaw, pale blue chin-length hair falling smooth and even with a side part, blank indigo eyes under straight pale brows",
+  "body": "slender",
+  "bodyText": "tall slender build, long legs, narrow waist, light defined muscle, fair cool-toned skin",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth suit with split coat tails",
+  "clothes": "pale ice-blue high-necked suit of wrapped cloth bound close from throat to ankle, slate-violet crossed bindings at the waist and thighs, short slate-violet coat tails split at the back, silver needle bracers on both forearms, soft slate-violet ankle boots, every line of his lean body showing",
+  "palette": [
+   [
+    "pale ice",
+    "#d5e7f0"
+   ],
+   [
+    "slate violet",
+    "#5b5b85"
+   ],
+   [
+    "silver",
+    "#bcc3ca"
+   ]
+  ],
+  "kit": "fans of long thin steel throwing needles, with more sheathed in his silver bracers",
+  "variant": "steel needles",
+  "work": "Doctor: treats aching backs and stiff joints with fine needles in the infirmary"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-2",
+  "name": "Elf champion-styled javelin thrower",
+  "archetypeFamily": "hero worshipper",
+  "twist": "A starry-eyed elf who copies a famous spear champion down to his scarf and his throw.",
+  "personality": "eager, admiring, sporty, loyal, open-hearted",
+  "expression": "wide, bright-eyed grin",
+  "face": "golden-tan skin, long pointed ears angled upward, a handsome square-jawed young adult face with a strong chin and thick blond brows, bright blond spiky hair with dyed cherry-red tips, shining warm brown eyes",
+  "body": "hunk",
+  "bodyText": "athletic hunk build, broad shoulders, big bare throwing arms, firm chest and tight waist, golden-tan skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "gilt shoulder plates over a sleeveless arming vest",
+  "clothes": "large gilt champion's shoulder plates strapped over a fitted white sleeveless arming vest, a gilt-buckled cherry belt, close white breeches with gilt knee guards, cherry leather boots, a long white-and-cherry striped scarf trailing behind to the thigh, muscular arms bare",
+  "palette": [
+   [
+    "champion gilt",
+    "#d9a520"
+   ],
+   [
+    "cherry",
+    "#d1294b"
+   ],
+   [
+    "training white",
+    "#f4f2ea"
+   ]
+  ],
+  "kit": "a bundle of short ash-wood javelins with gilt-collared steel points and cherry cord grips",
+  "variant": "short javelins",
+  "work": "Athletics: splits and stacks firewood in the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-3",
+  "name": "Elf jungle axe hurler",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A wild jungle elf who hurls throwing axes from the treetops and howls at every hit.",
+  "personality": "wild, fearless, loud, proud",
+  "expression": "fierce, open-mouthed grin",
+  "face": "deeply tanned skin, long broad pointed ears with small wooden ear studs, a rugged adult face with a heavy brow, a broad nose and a wide clean-shaven jaw, bright copper hair cropped into a short upright crest stiffened with pale clay, fierce green eyes",
+  "body": "bara",
+  "bodyText": "massive bara build, huge pecs, sculpted abs, thick arms and powerful bare thighs, deeply tanned skin",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "breechclout with an open leaf skirt",
+  "clothes": "snug toucan-orange cotton breechclout, a short jungle-green skirt of layered broad leaves at the hips and back only, fully open at the front, a narrow dark cacao woven bark band around the waist with nothing hanging from it, cacao bark-cord wraps on the forearms and shins, bare feet, bare chest, abs and thighs",
+  "palette": [
+   [
+    "jungle green",
+    "#2f8a3e"
+   ],
+   [
+    "toucan orange",
+    "#f5792a"
+   ],
+   [
+    "dark cacao",
+    "#3b2419"
+   ]
+  ],
+  "kit": "a pair of heavy double-bladed throwing axes with dark wood hafts and orange cord grips",
+  "variant": "double-bladed axes",
+  "work": "Nature: climbs, prunes and harvests the fruit trees on the farm",
+  "lowerGarment": "snug toucan-orange cotton breechclout"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-4",
+  "name": "Elf poison-ring merchant",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A pleasant, half-blind elf who throws poisoned rings and has already studied your weaknesses.",
+  "personality": "pleasant, observant, patient, calculating",
+  "expression": "soft, knowing smile",
+  "face": "fair skin, long pointed ears with a small bronze ring in each, a refined mature-jawed adult face with a long elegant nose and smooth cheeks, silver-brown hair worn long and gathered over one shoulder, one sharp yellow eye and one clouded white eye",
+  "body": "hunk",
+  "bodyText": "tall hunk build, broad square shoulders, firm chest and trim waist, fair skin",
+  "mark": "eye: one clouded white eye",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long merchant's gown-coat",
+  "clothes": "long loose dove-blue merchant's gown-coat falling to the ankles, wide sleeves lined in bronze silk, a tall stiff black-cherry collar closed at the throat, a broad black-cherry sash with a bronze clasp, loose black-cherry trousers and soft dark shoes, only his face and hands showing",
+  "palette": [
+   [
+    "dove blue",
+    "#8fa6d6"
+   ],
+   [
+    "bronze lining",
+    "#9a6a2c"
+   ],
+   [
+    "black cherry",
+    "#4a1424"
+   ]
+  ],
+  "kit": "a set of flat bronze throwing rings with dark poison-stained edges, and a small sealed poison flask",
+  "variant": "poisoned throwing rings",
+  "work": "Negotiation: brokers bulk trade deals for the company at the trading house"
+ }
+]

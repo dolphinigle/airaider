@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-1",
+  "name": "Nordic bread-oven mistress thrall",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A firm Nordic bread-oven mistress who times every loaf and keeps her kitchen in perfect order.",
+  "personality": "firm, precise, hard-working, fair",
+  "expression": "a level, appraising look, lips pressed, one brow slightly raised",
+  "face": "a Nordic face, an elegant grown woman with fair cool skin, high wide cheekbones, a straight narrow nose and a fine firm jaw; silver-blond hair braided and wound into a tight bun at the back of the head; sharp grey eyes under straight pale brows",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist, light muscle in the forearms and fair cool skin",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted baker's coat",
+  "clothes": "a faded rye-brown baker's jacket cut close to the waist, two rows of wooden pegs down the front, a small flour-white stand collar, worn cuffs turned back to the forearm, a slim dull-slate ankle-length skirt and a narrow flour-white apron with darned corners",
+  "palette": [
+   [
+    "rye brown",
+    "#8A6B4C"
+   ],
+   [
+    "flour white",
+    "#E2DCCF"
+   ],
+   [
+    "dull slate",
+    "#66707A"
+   ]
+  ],
+  "kit": "a long wooden bread peel with a scorched flat blade, shoulder-high",
+  "variant": "bread peel",
+  "work": "Cooking: bakes the household's bread in the kitchen",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Earnest worker",
+  "before": "The mistress of a town's bread ovens",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a long wooden bread peel",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-2",
+  "name": "Slavic jam-maker thrall",
+  "archetypeFamily": "airhead",
+  "twist": "A dreamy Slavic jam maker who hums over her kettles and happily licks every spoon.",
+  "personality": "dreamy, cheerful, sweet-natured, absent-minded",
+  "expression": "a soft, faraway smile with dimples showing",
+  "face": "a Slavic face, a lovely grown woman with rosy fair skin, broad soft cheekbones, deep dimples, a small rounded nose and full pink lips; strawberry blond hair in two high, thick curly tails with loose curls at the temples; hazy blue eyes with heavy lashes",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips, soft strong thighs and rosy fair skin on the bare midriff and legs",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with a short skirt over shorts",
+  "clothes": "a faded raspberry crop blouse with short puffed sleeves and a gathered cream neckline, the midriff bare, a short flounced cream apron skirt with a worn leaf-green waistband and mended frills over snug raspberry shorts, scuffed low cloth shoes",
+  "palette": [
+   [
+    "faded raspberry",
+    "#B5586A"
+   ],
+   [
+    "cream",
+    "#E3D6BE"
+   ],
+   [
+    "leaf green",
+    "#7D9468"
+   ]
+  ],
+  "kit": "a round copper jam ladle with a long handle, red with jam",
+  "variant": "copper jam ladle",
+  "work": "Cooking: boils fruit into jam and preserves in the kitchen",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Cheerful survivor",
+  "before": "A jam maker with a village market stall",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A rough hide band tied with cord round her left wrist, a small blank wooden tag hanging from it.",
+  "jobPiece": "a copper jam ladle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-3",
+  "name": "Slavic honey-cake decorator thrall",
+  "archetypeFamily": "gyaru",
+  "twist": "A chatty, stylish Slavic honey-cake decorator who came to this kitchen gladly and loves its gossip.",
+  "personality": "chatty, stylish, friendly, confident",
+  "expression": "a bright, knowing smile, eyes eager for news",
+  "face": "a Slavic face, a glamorous grown woman with peach-fair skin, high rounded cheekbones, a slim upturned nose, neatly arched brows and a beauty spot beside her glossy lips; pale rose-blond hair in long, shining ringlets past the shoulders; bright turquoise eyes with long curled lashes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips, smooth shoulders and peach-fair skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "dress with bare shoulders and a laced open back",
+  "clothes": "a faded rose-pink dress printed with small worn-white and honey flowers, a fitted boned bodice, sleeves sitting below the open shoulders, the back open under criss-crossed honey-yellow ribbon lacing, a full swinging skirt to the knee with a patched hem, worn-white ankle boots",
+  "palette": [
+   [
+    "faded rose pink",
+    "#C98D99"
+   ],
+   [
+    "honey",
+    "#CC9A45"
+   ],
+   [
+    "worn white",
+    "#E4DED2"
+   ]
+  ],
+  "kit": "a cone-shaped cloth icing bag with a small brass tip, filled with white icing",
+  "variant": "cloth icing bag",
+  "work": "Cooking: bakes and decorates honey cakes in the kitchen",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Willing",
+  "before": "A honey-cake decorator at a fashionable town bakery",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thin hinged collar of rough dark iron round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a cloth icing bag",
+  "keepsake": "a string of painted wooden beads in honey yellow and rose, worn round one wrist"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-4",
+  "name": "Nordic herring-packer thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A quiet Nordic herring packer who salts fish from dawn to dark and never complains.",
+  "personality": "quiet, steady, tough, patient",
+  "expression": "calm and closed, a steady gaze, mouth at rest",
+  "face": "a Nordic face, a handsome grown woman with pale weathered skin, wind-pinked broad cheekbones, a strong straight nose and a square chin; sandy ash hair in one thick braid pinned round the head like a band, short wisps at the ears; deep-set grey-blue eyes",
+  "body": "curvy",
+  "bodyText": "a sturdy hourglass figure with a full bust, a firm waist, round hips, strong working shoulders and pale weathered skin on the bare upper arms",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless salt-grey oilcloth bodice, stiff and salt-stained, with a straight neckline and tight tar-brown cord lacing down the spine, a narrow faded-teal wool skirt to mid-calf with a frayed hem, tar-brown cloth strips bound round both forearms, plain worn ankle boots",
+  "palette": [
+   [
+    "salt grey",
+    "#9BA3A5"
+   ],
+   [
+    "tar brown",
+    "#4F433A"
+   ],
+   [
+    "faded teal",
+    "#55787B"
+   ]
+  ],
+  "kit": "a short gutting knife with a wooden handle and a silver herring",
+  "variant": "gutting knife",
+  "work": "Cooking: guts, salts and packs fish for the kitchen",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Enduring",
+  "before": "A herring packer on a cold northern quay",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle on each wrist, closed over the cloth bindings and joined by a short iron chain.",
+  "jobPiece": "a short gutting knife and a herring",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-5",
+  "name": "Slavic river-barge helmswoman thrall",
+  "archetypeFamily": "tomboy",
+  "twist": "A brash Slavic stew cook, once a river-barge helmswoman, who talks back to every guard.",
+  "personality": "brash, outspoken, brave, good-humoured with friends",
+  "expression": "an angry glare over a mocking half-grin",
+  "face": "a Slavic face, a striking grown woman with light sun-flushed skin, broad cheekbones, a snub nose, thick dark brows and a wide mouth; black-brown hair in one long thick plait down the back, short loose strands over the forehead; lively grey-green eyes",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle with firm shoulders, a strong bare back, a flat hard stomach, strong thighs and light sun-flushed skin",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short apron-dress of rough canvas striped in faded navy and dull white, a high wide bib wrapping round the sides, broad straps crossed over a bare back, a ragged hem at the upper thigh with one paprika-red patch, over close faded-navy leggings torn off below the knee, flat rope-soled shoes",
+  "palette": [
+   [
+    "faded navy",
+    "#465670"
+   ],
+   [
+    "dull white",
+    "#D3CCBD"
+   ],
+   [
+    "paprika",
+    "#B0583A"
+   ]
+  ],
+  "kit": "a big iron stew ladle with a deep bowl",
+  "variant": "iron stew ladle",
+  "work": "Cooking: cooks the daily stew for the mess hall",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Defiant",
+  "before": "A river-barge helmswoman who also cooked for the crew",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A broad flat collar of rough dark iron round her neck, an iron cuff on each wrist held up close to the collar by a short taut chain, and an iron cuff on each ankle joined by a chain.",
+  "jobPiece": "a big iron stew ladle",
+  "keepsake": "a paprika-red neckcloth from her barge days, knotted just below the collar"
+ }
+]

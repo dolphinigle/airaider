@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-1",
+  "name": "Wolfkin stage-beauty thrall",
+  "archetypeFamily": "brat",
+  "twist": "A pampered wolfkin stage beauty who flutters her lashes until every Salon guest obeys.",
+  "personality": "spoiled, flirtatious, confident, sharp-tongued",
+  "expression": "a smug, knowing smile under lowered lashes",
+  "face": "an adult, high-cheeked face with rosy ivory skin, long dark lashes, arched brows and full glossy lips; golden eyes with slit pupils; bubblegum-pink hair in a curled chin-length bob with a violet ribbon tied at one side; upright pink-white wolf ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; rosy ivory skin on bare shoulders and long legs; a fluffy pink-white wolf tail",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bustier with ruffled shorts",
+  "clothes": "a faded flamingo-pink satin bustier with worn pearl piping and a large drooping bow at the back, short ruffled pearl-white tap shorts with a frayed hem, a small faded violet shrug edged with thinning feathers, scuffed pink heeled slippers; shoulders and legs bare",
+  "palette": [
+   [
+    "faded flamingo",
+    "#d58a92"
+   ],
+   [
+    "pearl",
+    "#e5dcd2"
+   ],
+   [
+    "faded violet",
+    "#8f79a5"
+   ]
+  ],
+  "kit": "a folding fan of faded violet silk with plain pearl-white ribs",
+  "variant": "silk folding fan",
+  "work": "Roguery: Salon courtier who flatters and teases guests into good spirits",
+  "disposition": "Charmer",
+  "before": "A leading beauty of a city theatre",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A slim riveted iron collar sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a violet silk folding fan",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-2",
+  "name": "Wolfkin tea-pourer thrall",
+  "archetypeFamily": "dandere",
+  "twist": "A shy wolfkin tea pourer whose quiet kindness draws the Salon's loneliest guests to her table.",
+  "personality": "shy, kind, attentive, soft-spoken",
+  "expression": "a faint blush and a small, hesitant smile",
+  "face": "a soft oval adult face with smooth brown skin, a straight narrow nose, gentle brows and a faint blush; shy lilac eyes, one hidden behind a long side fringe; long straight dark-cocoa hair falling past the shoulders; cocoa wolf ears tipped slightly back",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and slim arms; soft brown skin; a smooth cocoa wolf tail held low",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a tea-brown muslin dress worn thin, wrapped close at the ribs with faded sage ribbon ties, small puffed rose-milk shoulders with frayed edges, a modest round neckline, a narrow calf-length skirt with rose-milk patches and a ragged hem, flat cloth shoes; forearms and calves bare",
+  "palette": [
+   [
+    "tea brown",
+    "#a08264"
+   ],
+   [
+    "rose milk",
+    "#d6b7a9"
+   ],
+   [
+    "faded sage",
+    "#94a38c"
+   ]
+  ],
+  "kit": "a small round clay teapot with a plain sage glaze",
+  "variant": "small clay teapot",
+  "work": "Roguery: Salon courtier who pours tea and keeps lonely guests company",
+  "disposition": "Shy",
+  "before": "A tea pourer in a quiet mountain guesthouse",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A thin cord is tied round her left wrist.",
+  "jobPiece": "a small clay teapot",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-3",
+  "name": "Wolfkin card-reader thrall",
+  "archetypeFamily": "mysterious",
+  "twist": "An enigmatic wolfkin card reader who meets every Salon guest with one knowing, distant glance.",
+  "personality": "enigmatic, cold, observant, composed",
+  "expression": "a cool, level gaze with closed, unsmiling lips",
+  "face": "a long, sculpted adult face with dark bronze skin, high sharp cheekbones, a fine high-bridged nose and full dark lips; narrow silver eyes with slit pupils; straight midnight-blue hair parted in the centre and falling to the thighs; tall indigo-black wolf ears, a silver crescent earring in the left one",
+  "body": "voluptuous",
+  "bodyText": "a tall, stately figure with a very full bust, wide hips and soft strong thighs; dark bronze skin on bare shoulders, back and arms; a long, sleek indigo-black wolf tail",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "halter gown with bare back and front slit",
+  "clothes": "a long faded indigo halter gown scattered with tiny dull-silver stars, its cloth draped in soft folds over a lined bodice, the back bare to the waist, a fraying smoke-grey scarf knotted low at one side, a front slit to mid-thigh with a worn hem, flat silver-grey sandals",
+  "palette": [
+   [
+    "faded indigo",
+    "#4b4f7c"
+   ],
+   [
+    "dull silver",
+    "#a6a8b0"
+   ],
+   [
+    "smoke",
+    "#6f6a74"
+   ]
+  ],
+  "kit": "a hand of worn fortune cards painted with moons, beasts and flowers, with no writing",
+  "variant": "painted fortune cards",
+  "work": "Roguery: Salon courtier who reads the cards and intrigues wealthy guests",
+  "disposition": "Cold",
+  "before": "A private card reader to a ducal court",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle closes round each wrist, the two joined by a fine chain that hangs in a loose curve between them.",
+  "jobPiece": "a hand of painted fortune cards",
+  "keepsake": "a silver crescent earring"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-4",
+  "name": "Wolfkin ballroom-hostess thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm, teasing wolfkin ballroom hostess who loosens every stiff guest with one slow laugh.",
+  "personality": "warm, teasing, poised, unhurried",
+  "expression": "a slow, amused smile with relaxed, half-lowered eyes",
+  "face": "a warm, mature heart-shaped face with light olive skin, soft cheeks, a gently curved nose and a wide, generous mouth; warm chocolate-brown eyes with faint laugh lines; honey-brown hair in a loose elegant updo with wavy strands at the neck; honey-coloured wolf ears; garnet drop earrings",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and full thighs; smooth light olive skin; a thick, luxurious honey-brown wolf tail",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "velvet leotard with a satin hip drape",
+  "clothes": "a worn faded-cocoa velvet leotard cut close from a wide boat neckline to a high leg, long tight sleeves rubbed bare at the elbows, a seam of small garnet glass buttons down the front, a ragged champagne satin drape knotted at one hip and trailing behind to the calf, opaque champagne stockings darned at the knees, scuffed cocoa heeled dancing shoes",
+  "palette": [
+   [
+    "faded cocoa",
+    "#7d5a4e"
+   ],
+   [
+    "champagne",
+    "#d8c29a"
+   ],
+   [
+    "garnet",
+    "#8c3b45"
+   ]
+  ],
+  "kit": "a cut-glass wine decanter half full of red wine",
+  "variant": "cut-glass wine decanter",
+  "work": "Roguery: Salon courtier who hosts the evening and puts stiff guests at ease",
+  "disposition": "Unruffled",
+  "before": "The hostess of a grand city ballroom",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a cut-glass wine decanter",
+  "keepsake": "garnet drop earrings"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-5",
+  "name": "Wolfkin dance-teacher thrall",
+  "archetypeFamily": "sweetheart",
+  "twist": "A tender wolfkin dance teacher who puts nervous guests at ease and cares for her household.",
+  "personality": "tender, devoted, patient, encouraging",
+  "expression": "a soft, open smile with attentive eyes",
+  "face": "a gentle, broad-cheeked adult face with fair skin, freckles across the cheeks and a short straight nose, soft full brows and a dimple in one cheek; bright blue-green eyes; light-brown hair in a thick, plain braid over one shoulder with loose wisps at the brow; light-brown wolf ears with cream inner fur",
+  "body": "curvy",
+  "bodyText": "a full bust, a clear waist, round hips and firm dancer's calves; fair skin with freckles on the shoulders and chest; a soft light-brown wolf tail",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a soft peach-grey wrap dress with a loose, low crossed neckline over a cream cloth band, flutter sleeves torn into shreds, a frayed dove-blue sash tied at the side, a full swinging knee-length skirt with cream patches and an uneven hem, worn dove-blue dancing slippers; collarbones, arms and calves bare",
+  "palette": [
+   [
+    "peach grey",
+    "#cfa893"
+   ],
+   [
+    "dove blue",
+    "#8c9cae"
+   ],
+   [
+    "cream",
+    "#e4dac6"
+   ]
+  ],
+  "kit": "a small round lantern of plain cream paper on a short wooden handle",
+  "variant": "round paper lantern",
+  "work": "Roguery: Salon courtier who leads nervous guests through their first dances",
+  "disposition": "Devoted",
+  "before": "A dance teacher in a small market town",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "Soft rope ties her wrists together in front with a long lead hanging from the knot, and a rough hide collar sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a small cream paper lantern",
+  "keepsake": ""
+ }
+]

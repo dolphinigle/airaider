@@ -1,0 +1,230 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-1",
+  "name": "Elf spearhead-smith thrall",
+  "archetypeFamily": "craftsman",
+  "twist": "A proud elf spearhead smith who shapes each point by hand and respects good steel.",
+  "personality": "proud, diligent, exacting, honest",
+  "expression": "a level, focused look with a small satisfied smile",
+  "face": "deep bronze skin, long pointed elf ears, black hair in a short tight topknot, full short black beard, amber eyes, strong straight nose, high cheekbones, thick level brows",
+  "body": "bara",
+  "bodyText": "massive deep-bronze shoulders and arms, heavy chest, sculpted abs, thick thighs, a light smudge of soot",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a knee-length scorched-brown hide kilt with a ragged hem, a thick faded ember-orange cloth wrap round the waist, one burnt hide forearm guard on the left arm, rough iron-grey foot wraps, chest, abs and shoulders bare",
+  "palette": [
+   [
+    "scorched hide",
+    "#694a37"
+   ],
+   [
+    "ember orange",
+    "#b9693a"
+   ],
+   [
+    "iron",
+    "#66686b"
+   ]
+  ],
+  "kit": "long-jawed iron smith's tongs gripping a leaf-shaped spearhead",
+  "variant": "smith's tongs",
+  "work": "Smithing: forges spearheads for the armoury",
+  "disposition": "Earnest worker",
+  "before": "A spearhead smith with his own small forge",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "very light",
+  "restraint": "A thin rough hide collar tied with cord sits close round his neck.",
+  "jobPiece": "smith's tongs",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-2",
+  "name": "Elf sword-lore smith thrall",
+  "archetypeFamily": "hero otaku",
+  "twist": "An excited elf swordsmith who knows every famous blade and describes each one with shining eyes.",
+  "personality": "excitable, talkative, dramatic, knowledgeable, warm",
+  "expression": "wide shining eyes and an open, thrilled grin",
+  "face": "fair skin, long pointed elf ears poking out through spiky bright-orange hair, shining blue eyes, expressive orange brows, a slim straight nose, a clean-shaven square jaw",
+  "body": "hunk",
+  "bodyText": "fair skin, broad shoulders, firm chest, toned forge-strong arms, a trim waist",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "homemade breastplate over a tunic",
+  "clothes": "a homemade hero's breastplate of crooked dull-tin plates edged in worn bronze and dented at the ribs, one small mismatched shoulder plate, a faded-blue short-sleeved tunic tight on the upper arms, singed slim dark-blue trousers, scuffed boots",
+  "palette": [
+   [
+    "dull tin",
+    "#9a9c9b"
+   ],
+   [
+    "faded hero blue",
+    "#5672a0"
+   ],
+   [
+    "worn bronze",
+    "#99743f"
+   ]
+  ],
+  "kit": "an unfinished longsword blade with a bare tang and no hilt",
+  "variant": "unfinished sword blade",
+  "work": "Smithing: forges and grinds sword blades for the armoury",
+  "disposition": "Dramatic",
+  "before": "A town swordsmith who made copies of famous blades",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "unfinished sword blade",
+  "keepsake": "a tiny tin sword pendant on a cord"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-3",
+  "name": "Elf sledge-striker thrall",
+  "archetypeFamily": "golden himbo",
+  "twist": "A beaming, simple elf sledge striker who hits where he is told and loves the sparks.",
+  "personality": "cheerful, simple, obedient, good-hearted",
+  "expression": "a broad, sunny, trusting smile",
+  "face": "sun-bronzed skin, long pointed elf ears, short glossy black curls, cheerful aqua eyes, a broad smile with dimples, a clean-shaven strong chin, a short wide nose",
+  "body": "hunk",
+  "bodyText": "sun-bronzed skin with a sheen of sweat, round heavy shoulders, full chest, defined abs, long powerful legs",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth",
+  "clothes": "a low-slung scorched-purple hide loincloth, fitted and worn thin, a thick soot-grey rope belt with nothing hanging from it, faded brass-yellow cloth wraps round the forearms, scuffed soot-grey ankle boots, chest, hips and thighs bare",
+  "palette": [
+   [
+    "scorched purple",
+    "#765f88"
+   ],
+   [
+    "soot grey",
+    "#57545a"
+   ],
+   [
+    "brass yellow",
+    "#bf9b4d"
+   ]
+  ],
+  "kit": "a long two-handed sledgehammer with a blunt iron head",
+  "variant": "two-handed sledge",
+  "work": "Smithing: strikes hot iron with the sledge for the forge's master smith",
+  "disposition": "Docile",
+  "before": "A sledge striker in a busy town forge",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A rough dark iron bracelet cuff is locked round each wrist, the two cuffs separate with no chain.",
+  "jobPiece": "two-handed sledge",
+  "keepsake": "",
+  "lowerGarment": "a low-slung scorched-purple hide loincloth"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-4",
+  "name": "Elf blade-smith thrall",
+  "archetypeFamily": "zealot",
+  "twist": "A fierce, devout elf blade smith who forges with burning resolve and turns on anyone who mocks his faith.",
+  "personality": "fervent, fierce, single-minded, quick to violence",
+  "expression": "a burning glare, brows drawn hard, teeth bared in a low snarl",
+  "face": "a narrow, intense, handsome adult elf face with light olive-golden skin, long pointed ears, hollow cheeks, a long high-bridged nose and a sharp clean-shaven jaw, intense dark amber eyes under thin slanting black brows, long straight black hair pulled into a high tight knot with a long tail falling from it to his shoulder blades",
+  "body": "hunk",
+  "bodyText": "lean-muscled hunk build, light olive-golden skin, a hard defined chest, tight ridged abs, sinewy forge-strong forearms and shoulders",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a singed sleeveless flax sackcloth shirt split down the front to the waist, showing the chest and abs, a dull vermilion cloth wound tight round the waist, loose coal-grey linen trousers tucked into rough coal-grey foot wraps, bare arms",
+  "palette": [
+   [
+    "singed flax",
+    "#b39a72"
+   ],
+   [
+    "coal grey",
+    "#4c4a4e"
+   ],
+   [
+    "dull vermilion",
+    "#a24e3a"
+   ]
+  ],
+  "kit": "a heavy cross-peen forging hammer with a soot-blackened iron head and a worn ash-wood handle",
+  "variant": "cross-peen hammer",
+  "work": "Smithing: draws out and shapes sword blades at the forge",
+  "disposition": "Violent",
+  "before": "A temple guard who forged the order's ceremonial blades",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles close round both wrists, joined by a short iron chain, and a hinged rough iron collar locks round his neck with a short chain hanging from its front.",
+  "jobPiece": "a cross-peen hammer",
+  "keepsake": "",
+  "lowerGarment": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-5",
+  "name": "Elf axe-smith thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "A terrifying elf axe smith who growls at everyone and makes tiny iron flowers in secret.",
+  "personality": "gruff, menacing, guarded, secretly tender",
+  "expression": "a heavy scowl with bared teeth",
+  "face": "tanned skin, long pointed elf ears, the left one nicked, slicked-back dark-red hair, a thick dark-red beard, fierce yellow eyes, a heavy brow, a broad strong nose, three healed claw marks running from the right brow to the jaw",
+  "body": "bara",
+  "bodyText": "tanned skin, huge shoulders and arms, a deep heavy chest, sculpted abs, a thick neck and powerful thighs",
+  "mark": "face scar: three healed claw marks from right brow to jaw",
+  "heightCm": 193,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a burn-spotted burnt-grey sleeveless singlet bound tight at the ribs with rust-pink cloth strips and straining over the chest, close-fitting heavy-brown wool trousers with patched knees, a plain cord belt with nothing hanging from it, heavy scuffed boots, shoulders and arms bare",
+  "palette": [
+   [
+    "burnt grey",
+    "#6c6866"
+   ],
+   [
+    "heavy brown",
+    "#54402f"
+   ],
+   [
+    "rust pink",
+    "#a8685c"
+   ]
+  ],
+  "kit": "a glowing bearded axe head hung on a long iron forge hook",
+  "variant": "axe head on hook",
+  "work": "Smithing: forges and tempers axe heads for the armoury",
+  "disposition": "Menacing",
+  "before": "An axe smith who armed a mountain clan",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "heavy",
+  "restraint": "Heavy dark iron bracers are locked round both forearms and joined by a short thick chain, and a broad riveted iron collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "glowing axe head on a hook",
+  "keepsake": "a small iron daisy on a cord",
+  "lowerGarment": "close-fitting heavy-brown wool trousers with patched knees"
+ }
+]

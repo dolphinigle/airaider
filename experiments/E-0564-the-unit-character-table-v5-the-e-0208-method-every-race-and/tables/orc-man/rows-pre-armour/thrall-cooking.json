@@ -1,0 +1,229 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-1",
+  "name": "Orc porridge-cook thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, mild orc porridge cook who ladles out breakfast gently and never raises his voice.",
+  "personality": "gentle, patient, obedient, soft-spoken",
+  "expression": "a soft, calm look with a small closed-mouth smile",
+  "face": "soft moss-green skin, a broad handsome adult face with a strong square jaw and a wide flat nose, broad low tusks, chin-length chestnut hair tucked behind long pointed ears, thick relaxed brows, gentle dark-brown eyes",
+  "body": "bara",
+  "bodyText": "towering and very broad, huge rounded chest and shoulders, sculpted abs, thick arms, soft moss-green skin",
+  "mark": "",
+  "heightCm": 198,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a milk-grey short-sleeved rough linen tunic crossed over the chest and tied behind, pulled snug over the pecs and arms, close walnut-brown patched breeches, a small faded-blue cloth tied at the waist, bare feet",
+  "palette": [
+   [
+    "milk grey",
+    "#b9b3a6"
+   ],
+   [
+    "walnut",
+    "#64493a"
+   ],
+   [
+    "faded blue",
+    "#6f8296"
+   ]
+  ],
+  "kit": "a large wooden ladle",
+  "variant": "wooden ladle",
+  "work": "Cooking: boils the morning porridge and serves it in the mess hall",
+  "disposition": "Docile",
+  "before": "A porridge cook at a mountain travellers' hostel",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A hinged collar of rough dark iron sits round his thick neck, its front smooth and plain all the way round.",
+  "jobPiece": "a large wooden ladle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-2",
+  "name": "Orc bread-baker thrall",
+  "archetypeFamily": "hero worshipper",
+  "twist": "An eager orc bread baker who copies his famous old master's every move and proudly bakes his recipes.",
+  "personality": "eager, proud, devoted, earnest",
+  "expression": "a bright, eager smile, eyes shining",
+  "face": "a fresh, handsome adult orc face with bright jade-green skin, a straight short nose, round cheeks with a light dusting of flour and a clean-shaven firm chin; small neat ivory tusks; dark brown curly hair cropped short with a loose fringe falling over the brow; wide eager hazel eyes under soft straight brows",
+  "body": "hunk",
+  "bodyText": "broad shoulders, firm chest and defined abs, strong forearms, bright jade-green skin dusted with flour",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a flour-dusted undyed sackcloth vest with no sleeves, hanging open over his bare chest and abs, a short crust-brown linen baker's apron tied low at the hips to mid-thigh, loose patched oatmeal trousers rolled to the calf, worn crust-brown cloth shoes, arms bare",
+  "palette": [
+   [
+    "flour white",
+    "#ddd6c6"
+   ],
+   [
+    "crust brown",
+    "#8a5a3a"
+   ],
+   [
+    "faded red",
+    "#a5534a"
+   ]
+  ],
+  "kit": "a long wooden bread peel with a broad flat blade",
+  "variant": "bread peel",
+  "work": "Cooking: kneads and bakes the mess hall's daily bread",
+  "disposition": "Devoted",
+  "before": "An apprentice to a famous town bread master",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a long wooden bread peel",
+  "keepsake": "a faded red neckerchief knotted at his throat, like his old master's",
+  "lowerGarment": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-3",
+  "name": "Orc chowder-cook thrall",
+  "archetypeFamily": "daddy",
+  "twist": "A warm, fatherly orc fishing-village chowder cook who keeps the kitchen calm and everyone fed.",
+  "personality": "warm, patient, steady, fatherly",
+  "expression": "a calm, tired warm smile, eyes crinkled",
+  "face": "a broad, ruggedly handsome middle-aged orc face with weathered olive-green skin, a wide flat nose, deep laugh lines and wind-creased cheeks; broad short tusks; thick salt-and-pepper black hair tied in a short low tail and a full salt-and-pepper beard; warm brown eyes under heavy greying brows",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy chest and thick arms, weathered olive-green skin",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long patched sail-grey linen smock falling to the knee, straining over his chest and round belly, sleeves rolled above thick forearms, a stained oat-coloured apron tied over it, bare calves and rough rope-soled sandals",
+  "palette": [
+   [
+    "sail grey",
+    "#8d918f"
+   ],
+   [
+    "oat",
+    "#c4b38e"
+   ],
+   [
+    "harbour blue",
+    "#5c7590"
+   ]
+  ],
+  "kit": "a wooden board stacked with cleaned fish",
+  "variant": "fish board",
+  "work": "Cooking: cooks fish chowder and stew for the mess hall",
+  "disposition": "Enduring",
+  "before": "A fishing-village cook who fed the boat crews",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops round each of his broad shoulders and through each armpit to an iron ring between his shoulder blades, a hinged iron collar closes round his thick neck, its front smooth and plain all the way round, a rough dark iron cuff bites into his left wrist and another into his right wrist.",
+  "jobPiece": "a wooden board stacked with cleaned fish",
+  "keepsake": "a faded blue knitted fisherman's cap",
+  "lowerGarment": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-4",
+  "name": "Orc banquet-carver thrall",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A precise orc banquet carver who slices every roast evenly and keeps his bench spotless.",
+  "personality": "precise, diligent, strict, tidy",
+  "expression": "a cool, focused look with one brow slightly raised",
+  "face": "cool sage-green skin, a lean handsome adult face with high cheekbones, a straight nose and a clean-shaven sharp jaw, polished slim tusks, jet-black hair combed flat with a neat side parting, pointed ears, sharp grey eyes",
+  "body": "hunk",
+  "bodyText": "tall and well-proportioned, a firm chest, defined arms, a trim waist, cool sage-green skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a scrubbed ash-linen tunic to the knees with frayed hems and squarely folded sleeves, a long cool-grey apron mended with neat dull-burgundy patches, straight cool-grey trousers, plain cloth shoes",
+  "palette": [
+   [
+    "ash linen",
+    "#cfc8b8"
+   ],
+   [
+    "cool grey",
+    "#85878a"
+   ],
+   [
+    "dull burgundy",
+    "#6d3b42"
+   ]
+  ],
+  "kit": "a long slim carving knife",
+  "variant": "carving knife",
+  "work": "Cooking: carves and portions the roasts for the mess hall",
+  "disposition": "Earnest worker",
+  "before": "A meat carver at a wealthy lord's banquets",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A single plain cord is tied round his left wrist.",
+  "jobPiece": "a long slim carving knife",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-5",
+  "name": "Orc caravan-guard thrall",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold orc caravan guard who cooks camp stew now and calls it just another job.",
+  "personality": "cold, detached, practical, resigned",
+  "expression": "a flat, indifferent stare with a set mouth",
+  "face": "grey-olive skin, a hard handsome adult face with hollow cheeks, a hooked nose and a heavy jaw with dark stubble, medium tusks with an iron ring on the right one, dark hair shaved at the sides and tied in a short tail, pointed ears, flat pale-yellow eyes",
+  "body": "bara",
+  "bodyText": "massive and hard, a broad bare chest, sculpted abs, thick bare arms, heavy shoulders, grey-olive skin",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "belly window, crossed chest drape",
+  "clothes": "a long dust-red caravan cloth with a frayed sand-coloured border, passed round the back of the neck, crossed over the chest in a broad X and tied behind, leaving his shoulders, arms and whole midriff bare, tight scuffed-grey breeches patched at the knees, a flat sand-coloured cloth belt, battered sand-brown boots",
+  "palette": [
+   [
+    "dust red",
+    "#8f5345"
+   ],
+   [
+    "scuffed grey",
+    "#6c6b6b"
+   ],
+   [
+    "sand",
+    "#bfa981"
+   ]
+  ],
+  "kit": "a black iron stew pot with a hoop handle",
+  "variant": "iron stew pot",
+  "work": "Cooking: boils the evening stew and fills the bowls in the mess hall",
+  "disposition": "Resigned",
+  "before": "A hired guard on the desert caravan roads",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Thick rope is tied round each wrist with a short slack length between them, and a rough hide collar tied with cord sits round his neck above the cloth.",
+  "jobPiece": "a black iron stew pot carried by its hoop handle",
+  "keepsake": ""
+ }
+]

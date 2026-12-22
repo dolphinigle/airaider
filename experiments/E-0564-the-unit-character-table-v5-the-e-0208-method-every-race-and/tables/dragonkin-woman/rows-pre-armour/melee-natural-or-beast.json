@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Natural weapons (Melee fighting style)",
+  "id": "melee-natural-or-beast-1",
+  "name": "Dragonkin fire-breath brawler",
+  "archetypeFamily": "tsundere",
+  "twist": "A hot-tempered dragonkin who breathes fire whenever she is praised and swears it was only a cough.",
+  "personality": "hot-tempered, proud, easily flustered, loyal",
+  "expression": "a blushing scowl, chin up, a small fang showing",
+  "face": "an adult heart-shaped face with fair skin and flushed cheeks, small crimson scales at the temples, sharp upright dark-red horns, blazing red hair in two long high twin tails with loose strands at the brow, bright yellow eyes with slit pupils, thin arched brows, one small fang",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, fair skin, crimson scales over the shoulders, a thick crimson scaled tail with a paler belly",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "one-shouldered crop wrap with split fighting trousers",
+  "clothes": "a thick hot-coral cloth wrap covering the chest and crossing over one shoulder, edged in flame yellow and cropped at the ribs, the other shoulder and the midriff bare; low, loose smoke-violet fighting trousers split up the outer legs from ankle to mid-thigh and tied at the ankle, a broad flame-yellow sash knotted at the back, coral cloth wraps on both hands and flat violet shoes",
+  "palette": [
+   [
+    "hot coral",
+    "#f2503c"
+   ],
+   [
+    "flame yellow",
+    "#fbc02d"
+   ],
+   [
+    "smoke violet",
+    "#6f5a9e"
+   ]
+  ],
+  "kit": "no weapon in hand, her own fire breath in short bright bursts",
+  "variant": "fire breath",
+  "work": "Cooking: lights the ovens and roasts meat in the camp kitchen"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Natural weapons (Melee fighting style)",
+  "id": "melee-natural-or-beast-2",
+  "name": "Dragonkin great-tail guardian",
+  "archetypeFamily": "onee-san",
+  "twist": "A relaxed, motherly dragonkin who sweeps whole ranks aside with her mighty tail and calls it housekeeping.",
+  "personality": "relaxed, motherly, teasing, confident",
+  "expression": "a warm, lazy smile with soft half-lowered eyes",
+  "face": "a mature adult oval face with warm brown skin, a few storm-green scales along the cheekbones, broad smooth slate-grey horns swept back, long wavy navy hair falling past the shoulders, kind amber eyes, full lips, a broad soft nose",
+  "body": "voluptuous",
+  "bodyText": "a tall figure with a very full bust, wide hips and soft strong thighs, warm brown skin, green scales down the spine, an enormous storm-green tail as thick as her waist, plated with heavy natural scales and tipped with blunt ridges",
+  "mark": "",
+  "heightCm": 183,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "backless gown with a side slit",
+  "clothes": "a long storm-green gown of heavy matt cloth with a wide shawl collar and a structured, covered front, the back bare to the waist, a shell-pink sash draped low and knotted at one side, one slit to mid-thigh, slate leather bracers, flat slate sandals laced at the ankle",
+  "palette": [
+   [
+    "storm green",
+    "#1d6b52"
+   ],
+   [
+    "shell pink",
+    "#f4b7a6"
+   ],
+   [
+    "slate",
+    "#5b6b86"
+   ]
+  ],
+  "kit": "no weapon in hand, her own huge armoured tail",
+  "variant": "armoured tail sweep",
+  "work": "Animal Handling: milks the cows and grooms the plough oxen in the barn"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Natural weapons (Melee fighting style)",
+  "id": "melee-natural-or-beast-3",
+  "name": "Dragonkin black-claw fighting mistress",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A severe dragonkin claw-fighting mistress who corrects her enemy's guard before opening it.",
+  "personality": "severe, exact, disciplined, fair",
+  "expression": "a cool, level stare with one brow slightly raised",
+  "face": "a lean adult face with light olive skin, high cheekbones and a narrow straight nose, a neat line of dark teal scales at each temple, two slim black horns curving back in an exact mirrored pair, black hair in a tight braid coiled at the back of the head, stern silver eyes with slit pupils, thin firm lips",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light, hard muscle in the arms, light olive skin, dark teal scales from the elbows to the hands, long hardened black claws, a slim dark teal tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fighting qipao over tight trousers",
+  "clothes": "a close-fitted sleeveless black qipao with dark teal side panels, a closed high collar and chalk-white knotted fastenings, knee length with side slits to mid-thigh, over tight black cloth trousers, a flat teal waist sash, chalk-white ankle wraps and black cloth shoes, bare arms",
+  "palette": [
+   [
+    "dark teal",
+    "#135257"
+   ],
+   [
+    "black",
+    "#19191c"
+   ],
+   [
+    "chalk white",
+    "#eeece6"
+   ]
+  ],
+  "kit": "no weapon in hand, her own long hardened black claws",
+  "variant": "hardened black claws",
+  "work": "Leadership: drills recruits in stance and guard as the company's drill trainer"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Natural weapons (Melee fighting style)",
+  "id": "melee-natural-or-beast-4",
+  "name": "Dragonkin ram-horned headbutter",
+  "archetypeFamily": "joker",
+  "twist": "A clowning dragonkin who wins her fights with huge headbutts and keeps the whole company laughing.",
+  "personality": "funny, bold, good-natured, tough",
+  "expression": "a wide, toothy grin with laughing eyes",
+  "face": "a round-cheeked adult face with tanned skin, a strong jaw and a short upturned nose, pea-green scales across the forehead, very large ridged cream-brown horns in full ram curls beside the ears, messy bright-yellow hair to the jaw sticking out between them, laughing brown eyes, thick brows",
+  "body": "curvy",
+  "bodyText": "a sturdy hourglass figure with a full bust, a clear waist and round hips, a strong neck and firm shoulders, tanned skin, pea-green scales on the forearms, a stout pea-green tail with a yellowish belly",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "midriff jacket over full-length trousers",
+  "clothes": "a short patchwork jacket in patch red and pea green, laced closed at the front with a wide open collar and elbow sleeves, a bare midriff, baggy powder-blue checked trousers gathered at the ankle, a broad red cloth belt, soft green leather boots with turned-up toes",
+  "palette": [
+   [
+    "patch red",
+    "#d94a4a"
+   ],
+   [
+    "pea green",
+    "#8fb53a"
+   ],
+   [
+    "powder blue",
+    "#a9cbe8"
+   ]
+  ],
+  "kit": "no weapon in hand, her own great curling horns",
+  "variant": "ram-horn headbutt",
+  "work": "Artistry: performs juggling and comic tumbling for the camp's evening shows"
+ }
+]

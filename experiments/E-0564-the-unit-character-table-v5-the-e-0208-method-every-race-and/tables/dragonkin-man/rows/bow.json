@@ -52,7 +52,7 @@
   "mark": "",
   "heightCm": 193,
   "bulge": "none",
-  "clothingFamily": "armored",
+  "clothingFamily": "armored, heavy",
   "clothingSubtype": "scale cuirass with one long shoulder plate",
   "clothes": "a fitted red-bronze scale cuirass over a hall-blue padded coat with close, full-length sleeves, one long layered bronze plate covering the left shoulder to the elbow, white-edged blue cloth panels at the hips, bronze bracers, dark blue trousers and bronze-capped boots",
   "palette": [
@@ -127,17 +127,17 @@
   "mark": "",
   "heightCm": 186,
   "bulge": "none",
-  "clothingFamily": "non-revealing, plain",
-  "clothingSubtype": "hooded hunting coat",
-  "clothes": "a long dusty-rose wool hunting coat reaching to the calves, its deep hood pushed back off the head, wide loose sleeves rolled to the forearm, the front loosely wrapped and tied with a broad honey-mustard cloth sash at the waist; loose deep-teal wool breeches gathered at the ankle; a honey-mustard hide arm guard on the left forearm; soft teal hide boots",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "hooded ranger leathers, sleeveless, side-laced",
+  "clothes": "a sleeveless honey-mustard leather ranger's armour of long curved panels, moulded to his chest and waist and flaring to mid-thigh, buckled shut down the front with four wide deep-teal straps and laced along both sides with teal cord, a soft dusty-rose wool hood and short mantle lying down on his shoulders, loose dusty-rose linen sleeves rolled to the forearm, a deep-teal hide arm guard on the left forearm, loose deep-teal wool breeches gathered at the ankle, soft teal hide boots",
   "palette": [
-   [
-    "dusty rose",
-    "#c07f8a"
-   ],
    [
     "honey mustard",
     "#cf9e2c"
+   ],
+   [
+    "dusty rose",
+    "#c07f8a"
    ],
    [
     "deep teal",

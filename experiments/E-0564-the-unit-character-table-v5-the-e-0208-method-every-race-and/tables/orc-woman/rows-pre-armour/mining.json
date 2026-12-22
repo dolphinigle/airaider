@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-1",
+  "name": "Orc tunnel surveyor",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A hard, practical orc who surveys the tunnels and closes any seam that costs too much.",
+  "personality": "practical, blunt, exacting, unsentimental",
+  "expression": "a cool, measuring stare, one brow slightly raised",
+  "face": "a handsome adult orc face with smooth grey slate skin, a strong straight nose, sharp cheekbones and a square chin; small neat white tusks, dark full lips; narrow bright yellow eyes under straight black brows; black hair in a short sharp bob cut level with the jaw; long pointed ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a firm clear waist and round hips, strong shoulders, smooth grey slate skin",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-piece work hide",
+  "clothes": "a one-piece shale-grey tunnel hide fitted close from neck to ankle, closed by a slanting row of bone-white horn buckles, with a short stand collar left open at the throat, elbow-length sleeves, signal-orange leather straps at the waist and thighs, two flat map pouches on the belt and sturdy dark grey boots",
+  "palette": [
+   [
+    "shale",
+    "#5c5f5e"
+   ],
+   [
+    "signal orange",
+    "#ee7b1d"
+   ],
+   [
+    "bone white",
+    "#e8e2d2"
+   ]
+  ],
+  "kit": "a square-headed steel survey hammer and a brass plumb bob on an orange line",
+  "variant": "survey hammer",
+  "work": "Mining: surveys the coal and ore tunnels, tests the rock and marks which seams to dig or close"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-2",
+  "name": "Orc rose quartz digger",
+  "archetypeFamily": "sweetheart",
+  "twist": "A tender orc who digs rose quartz and polishes a small piece for each new friend.",
+  "personality": "tender, generous, patient, quietly strong",
+  "expression": "a soft, open smile with a faint blush",
+  "face": "a soft-featured adult orc face with warm sage-green skin, a broad gentle nose, full cheeks and darker green freckles; short rounded ivory tusks, full rosy lips; large rosy brown eyes with long lashes; honey-blonde hair in one thick side braid with loose strands at the temples; pointed ears with small pink quartz drops",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, rounded sturdy arms, soft sage-green skin with freckled shoulders",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare back",
+  "clothes": "a rose-pink sleeveless pinafore tunic of heavy cotton, laced down the front with dusty-brown cord over a low square neckline, the back open to the waist under crossed straps, a flared thigh-length hem with fern-green stitching, over sturdy dusty-brown leggings with leather knee patches and fern-green ankle boots",
+  "palette": [
+   [
+    "rose quartz",
+    "#f0b3c0"
+   ],
+   [
+    "dusty brown",
+    "#7d604a"
+   ],
+   [
+    "fern",
+    "#6f9a58"
+   ]
+  ],
+  "kit": "a small short-handled pick, a fern-green polishing cloth and a belt bag of rough rose quartz",
+  "variant": "small gem pick",
+  "work": "Mining: digs rose quartz from the gem seams, then cleans and polishes the stones"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-3",
+  "name": "Orc mine rescuer",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A sombre orc who digs out cave-ins and never leaves until everyone is accounted for.",
+  "personality": "sombre, steadfast, watchful, selfless",
+  "expression": "a tired, steady gaze, lips closed and unsmiling",
+  "face": "a lean, beautiful adult orc face with ashen green skin, a long narrow nose, hollow cheeks and high cheekbones; slim pale tusks, thin greyish lips; deep-set hollow grey eyes with dark shadows beneath them; dull black hair tied low at the nape, a few long strands falling beside the face; long drooping pointed ears",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light wiry muscle, ashen green skin",
+  "mark": "",
+  "heightCm": 184,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted long coat",
+  "clothes": "a soot-black felted wool tunnel coat cut close through the shoulders, arms and waist, hooked up to a high collar and split at the sides from the hip to its knee-length hem, with lamp-yellow bands at the cuffs, a faded-blue neck scarf, faded-blue hose buckled snugly down the calves, thick black leather knee pads and heavy boots",
+  "palette": [
+   [
+    "soot",
+    "#2b2826"
+   ],
+   [
+    "lamp yellow",
+    "#f3cf57"
+   ],
+   [
+    "faded blue",
+    "#7d93ad"
+   ]
+  ],
+  "kit": "a broad iron rescue spade and a caged safety lantern with a warm yellow flame",
+  "variant": "rescue spade",
+  "work": "Mining: digs out cave-ins, clears fallen rock and makes the tunnels safe again"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-4",
+  "name": "Orc iron ore breaker",
+  "archetypeFamily": "tomboy",
+  "twist": "A sporty orc who breaks iron ore beside the boys and drinks with them afterwards.",
+  "personality": "easy-going, sporty, frank, competitive",
+  "expression": "a wide, lopsided grin showing both tusks",
+  "face": "a lively adult orc face with bright olive-green skin, a short broad nose, a strong jaw and a dimple in one cheek; sturdy upturned white tusks, thick expressive brows; clear green eyes; red-brown hair pulled into a short spiky tail with a choppy fringe; pointed ears with plain iron hoops",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle with firm broad shoulders, defined arms, a flat hard stomach and strong thighs, bright olive-green skin",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "chest wrap with low breeches",
+  "clothes": "a sandstone linen chest wrap crossed firmly over the front and tied behind the neck, bare shoulders, arms and midriff, baggy iron-red canvas breeches slung low and gathered below the knee, a wide bottle-green leather belt with an iron buckle, sandstone wrist wraps and scuffed bottle-green boots",
+  "palette": [
+   [
+    "iron red",
+    "#913a2a"
+   ],
+   [
+    "sandstone",
+    "#d3a877"
+   ],
+   [
+    "bottle green",
+    "#1f4b3a"
+   ]
+  ],
+  "kit": "a heavy double-pointed iron pickaxe with a worn ash handle",
+  "variant": "heavy pickaxe",
+  "work": "Mining: breaks iron ore from the rock face and loads it for the smelter"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-5",
+  "name": "Orc copper shift leader",
+  "archetypeFamily": "onee-san",
+  "twist": "A motherly orc who leads the copper shift and checks each lamp before the ladder goes down.",
+  "personality": "warm, capable, teasing, protective",
+  "expression": "a warm, knowing smile with relaxed eyes",
+  "face": "a warm, mature adult orc face with verdant green skin, a softly arched nose, round cheekbones and a beauty spot below the lower lip; small tusks with polished copper rings, full lips; heavy-lidded amber eyes; chestnut hair under a verdigris headscarf, loose curls spilling over the forehead and one shoulder; pointed ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and broad round hips, strong forearms, verdant green skin",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "quilted miner's jacket and baggy trousers",
+  "clothes": "a boxy copper-coloured quilted cotton miner's jacket, worn closed with big wooden toggles and a high padded collar, straight wide sleeves turned back once to a verdigris lining, over very baggy dark-umber trousers tied below the knee with verdigris cord, a verdigris headscarf knotted at the nape, two small brass lamps clipped to the jacket's lower edge, thick umber stockings and hobnailed shoes",
+  "palette": [
+   [
+    "copper",
+    "#c26b3a"
+   ],
+   [
+    "verdigris",
+    "#58a68c"
+   ],
+   [
+    "dark umber",
+    "#3d2c22"
+   ]
+  ],
+  "kit": "a copper-headed pick and a shoulder-high wooden lamp pole with one hanging brass lamp",
+  "variant": "copper-headed pick",
+  "work": "Mining: leads the copper shift, checks the lamps and ladders and digs copper ore with the crew"
+ }
+]

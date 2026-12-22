@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-1",
+  "name": "Desert stargazing astronomer",
+  "archetypeFamily": "aesthete",
+  "twist": "A refined Desert astronomer who maps the stars and finds every constellation beautiful.",
+  "personality": "refined, dreamy, gentle, exacting",
+  "expression": "a soft, faraway smile",
+  "face": "A Desert face, fair skin, long black hair in a loose messy bun with stray strands, grey eyes under long dark lashes, a fine straight nose, soft full lips, delicate arched brows",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, fair smooth arms and shoulders",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "high-collared gown with a cowl hood",
+  "clothes": "a long flowing twilight-violet elven gown with long close sleeves, a pale-gold leaf vine embroidered up the high collar and around the hem, a loose rose-dust silk cowl hood resting on the shoulders, soft slippers",
+  "palette": [
+   [
+    "twilight violet",
+    "#4a3b7a"
+   ],
+   [
+    "pale gold",
+    "#e6d08a"
+   ],
+   [
+    "rose dust",
+    "#c99aa5"
+   ]
+  ],
+  "kit": "a brass star-sighting quadrant and a rolled celestial chart",
+  "variant": "star quadrant",
+  "work": "Lore: curator, keeping the observatory charts",
+  "heritage": "desert",
+  "skin": "fair",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-2",
+  "name": "Island rum barkeep",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "An easy-going Island barkeep who pours rum slowly and tells old sea legends to anyone who stays.",
+  "personality": "easy-going, warm, unhurried, wry",
+  "expression": "a lazy half-lidded smile",
+  "face": "An Island face, warm brown skin, long curly black hair tied up in a turquoise scarf, dark heavy-lidded eyes, a broad soft nose, full lips, round high cheekbones",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth brown shoulders and arms",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder blouse with a slit skirt",
+  "clothes": "cream ruffled cotton blouse worn off both shoulders, a laced turquoise waist cincher, a long rum-brown wrap skirt slit to mid-thigh, bare feet",
+  "palette": [
+   [
+    "rum brown",
+    "#7a4a28"
+   ],
+   [
+    "turquoise",
+    "#1fb0b0"
+   ],
+   [
+    "cream",
+    "#f5ead3"
+   ]
+  ],
+  "kit": "a dark rum bottle and a pewter tankard",
+  "variant": "rum bottle",
+  "work": "Lore: barkeep, pouring at the tavern",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-3",
+  "name": "Tribal story-stick chronicler",
+  "archetypeFamily": "mysterious",
+  "twist": "A serene Tribal chronicler who keeps her people's history in carved story sticks.",
+  "personality": "serene, perceptive, quiet, patient",
+  "expression": "a calm, knowing gaze",
+  "face": "A Tribal face, deep brown skin, long locs bound with clay and teal beads, dark almond eyes, high sculpted cheekbones, a wide nose, full calm lips",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, strong thighs, deep brown skin over lean arms",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth",
+  "clothes": "long copper-brown cloth wrapped close from bust to ankle in crossing bands, a midnight-blue sash binding the waist, a wide pale-aqua bead collar over bare shoulders",
+  "palette": [
+   [
+    "copper",
+    "#b8642e"
+   ],
+   [
+    "midnight blue",
+    "#1e2a5a"
+   ],
+   [
+    "pale aqua",
+    "#b4e4dc"
+   ]
+  ],
+  "kit": "a bundle of carved wooden story sticks",
+  "variant": "story sticks",
+  "work": "Lore: scribe, recording the company's history",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-4",
+  "name": "Indian palm-leaf scribe",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A cheerful Indian scribe who copies the great epics on palm leaves and works until every page is perfect.",
+  "personality": "cheerful, diligent, earnest, kind",
+  "expression": "a bright, eager smile",
+  "face": "An Indian face, warm tanned skin, a long thick black braid over one shoulder, large brown eyes, a small gold nose stud, a rounded chin, soft dimpled cheeks",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, tanned forearms",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "scribe's dress",
+  "clothes": "long ink-blue scribe's kurta dress to the ankle, a lotus-pink dupatta pinned across the chest, ivory cuffs stained with ink, soft flat sandals",
+  "palette": [
+   [
+    "ink blue",
+    "#23356b"
+   ],
+   [
+    "lotus",
+    "#e7a0b8"
+   ],
+   [
+    "ivory",
+    "#f7f0e0"
+   ]
+  ],
+  "kit": "a reed pen and a bound palm-leaf book",
+  "variant": "palm-leaf book",
+  "work": "Lore: scribe, copying the archive's epics",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-5",
+  "name": "Mediterranean relic-hall curator",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A dramatic Mediterranean curator who swears she is the last heir of a fallen sea empire and guards its bronze relics.",
+  "personality": "theatrical, proud, passionate, devoted",
+  "expression": "a grand, knowing smirk",
+  "face": "A Mediterranean face, light olive skin, dark glossy curls under a thin gold band, green eyes lined dark, a strong straight nose, full lips, sharp defined brows",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, light olive shoulders and back",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutout-back gown",
+  "clothes": "floor-length wine-black draped gown with a deep cutout bare back, a wide bronze plate collar, verdigris silk lining showing at the hem",
+  "palette": [
+   [
+    "bronze",
+    "#8c6a2f"
+   ],
+   [
+    "wine black",
+    "#3b1a24"
+   ],
+   [
+    "verdigris",
+    "#5fa38e"
+   ]
+  ],
+  "kit": "an old bronze crown relic and a pierced bronze lantern",
+  "variant": "crown relic",
+  "work": "Lore: curator, keeping the museum's relic hall",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "western"
+ }
+]

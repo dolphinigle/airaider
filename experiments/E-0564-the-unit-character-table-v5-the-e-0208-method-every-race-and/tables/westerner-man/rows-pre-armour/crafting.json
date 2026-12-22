@@ -1,0 +1,203 @@
+[
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-1",
+  "name": "European gentle giant cartwright",
+  "archetypeFamily": "gentle giant",
+  "twist": "A soft-spoken European cartwright who lifts whole wagons alone and sands every seat smooth.",
+  "personality": "gentle, patient, modest, dependable",
+  "expression": "a small, kind smile with soft eyes",
+  "face": "a European face with fair skin lightly pink over the cheeks, a broad straight nose, a wide square jaw, thick straight brows and warm green eyes; long dark gold hair tied back at the nape with a few loose strands, a short, neat dark gold beard",
+  "body": "bara",
+  "bodyText": "massive bara build with a huge fair-skinned chest, sculpted abs, very broad shoulders, thick arms and heavy thighs",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight knitted jumper straining over the chest and arms",
+  "clothes": "tight robin-blue ribbed wool jumper ending at the waist, stretched over his chest and upper arms, sleeves pushed to the elbows, broad cart-red leather belt with nothing hanging from it, fitted pine-green wool trousers, sturdy brown ankle boots",
+  "palette": [
+   [
+    "robin blue",
+    "#5fb0c4"
+   ],
+   [
+    "cart red",
+    "#a83a2c"
+   ],
+   [
+    "pine",
+    "#2f5b48"
+   ]
+  ],
+  "kit": "a two-handled spokeshave and a heavy wooden wagon jack with an iron crank",
+  "variant": "spokeshave and wagon jack",
+  "work": "crafting: shapes spokes and builds wagons and carts in the workshop",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "northern",
+  "lowerGarment": "fitted pine-green wool trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-2",
+  "name": "European devoted carriage builder",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A devoted European carriage builder who keeps his lady's coaches gleaming and serves with quiet pride.",
+  "personality": "devoted, courteous, diligent, quietly proud",
+  "expression": "a composed, attentive look with a faint proud smile",
+  "face": "a European face with clear fair skin, a long straight nose, high cheekbones, a clean-shaven chiselled jaw, slim dark brows and steady grey eyes; black hair in a neat, glossy side parting",
+  "body": "hunk",
+  "bodyText": "tall, well-proportioned hunk build with a firm fair-skinned chest, defined abs, square shoulders and a trim waist",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted coachman's livery jacket",
+  "clothes": "fitted blue-violet coachman's jacket cut to the waist with two rows of brass buttons and a short stand collar, worn open at the top over a snug coach-yellow waistcoat and white neckcloth, pressed black-walnut trousers close on the thighs, polished dark boots, thin leather work gloves",
+  "palette": [
+   [
+    "coach violet",
+    "#454a9a"
+   ],
+   [
+    "coach yellow",
+    "#f0cf4a"
+   ],
+   [
+    "black walnut",
+    "#3b2a24"
+   ]
+  ],
+  "kit": "a wide, soft varnish brush and a small round-headed wooden carriage mallet",
+  "variant": "varnish brush and mallet",
+  "work": "crafting: joins, panels and varnishes coach bodies in the workshop",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-3",
+  "name": "Roman veteran hive maker",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A quiet Roman who once built army bridges and now makes beehives far from any war.",
+  "personality": "quiet, weary, careful, kind",
+  "expression": "a tired, distant gaze that stays gentle",
+  "face": "a Roman face with fair, tired skin, a strong high-bridged nose, deep-set hazel eyes with shadows beneath them, heavy brows and light lines across the forehead; greying brown hair in a rough crop, a full greying brown beard",
+  "body": "bear",
+  "bodyText": "big, heavy bear build with a thick fair-skinned chest, a solid round belly, wide sloping shoulders and strong forearms",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "old military cloak over a loose tunic",
+  "clothes": "heavy faded-madder wool military cloak pinned at one shoulder with a plain bronze disc, loose straw-coloured long-sleeved tunic falling to the knee, wide smoke-grey cloth belt, smoke-grey wool leg wraps, thick worn leather boots",
+  "palette": [
+   [
+    "faded madder",
+    "#a5615a"
+   ],
+   [
+    "straw",
+    "#d8c48a"
+   ],
+   [
+    "smoke",
+    "#66666b"
+   ]
+  ],
+  "kit": "a short-handled carpenter's adze and a half-built wooden box hive",
+  "variant": "adze and wooden hive",
+  "work": "crafting: cuts boards and joins wooden beehives in the workshop",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-4",
+  "name": "European bad-boy skittle carver",
+  "archetypeFamily": "bad boy",
+  "twist": "A cheeky European skittle carver who mocks the guild masters and carves better than they do.",
+  "personality": "cheeky, rebellious, confident, skilled",
+  "expression": "a lopsided smirk with one brow raised",
+  "face": "a European face with pale skin, a narrow pointed chin, sharp cheekbones, a slim, slightly upturned nose and narrow bright green eyes; choppy auburn hair with a long fringe falling over one brow, clean-shaven, a small copper ring in one pierced ear",
+  "body": "lean",
+  "bodyText": "lean, wiry build with a pale, tightly defined chest and stomach, narrow hips and sinewy arms",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutouts, high-collared knit with bare chest and sides",
+  "clothes": "a close black fine-knit top with a high folded collar and long tight sleeves, a wide oval cutout baring the pale chest and deep cutaways baring both sides of the waist, copper rings joining the knit at the hips, slim apple-green trousers, a narrow black belt with a copper buckle, scuffed black ankle boots with apple-green laces",
+  "palette": [
+   [
+    "black",
+    "#1f1f24"
+   ],
+   [
+    "apple green",
+    "#7fb23c"
+   ],
+   [
+    "copper",
+    "#c0703a"
+   ]
+  ],
+  "kit": "a hooked carving knife and a few rough wooden skittle blanks",
+  "variant": "hooked knife and skittles",
+  "work": "crafting: carves skittles, bowls and other small woodenware in the workshop",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-5",
+  "name": "Roman apprentice cooper",
+  "archetypeFamily": "earnest rookie",
+  "twist": "An earnest Roman apprentice cooper who bends his first staves carefully and never gives up.",
+  "personality": "earnest, hopeful, hardworking, stubborn",
+  "expression": "a bright, determined look with a hopeful smile",
+  "face": "a Roman face of a grown young man with fair skin, a strong aquiline nose, a broad firm jaw, full lips, thick dark brows and wide-set hazel eyes; thick dark brown hair in a short crop pushed up by a white headband, clean-shaven",
+  "body": "bara",
+  "bodyText": "broad, powerful bara build with a big fair-skinned chest, sculpted abs, round shoulders and thick bare thighs",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "breechcloth with a short open work jacket",
+  "clothes": "short indigo cotton work jacket with wide elbow-length sleeves, hanging open over his bare chest and abs and ending at the waist, snug white wrapped breechcloth that leaves the thighs bare, twisted white cotton headband, indigo shin wraps, oak-brown straw sandals",
+  "palette": [
+   [
+    "indigo",
+    "#33407f"
+   ],
+   [
+    "white",
+    "#f7f7f2"
+   ],
+   [
+    "oak",
+    "#b58a55"
+   ]
+  ],
+  "kit": "a short, square-headed cooper's hammer and a set of iron barrel hoops",
+  "variant": "cooper's hammer and hoops",
+  "work": "crafting: bends staves and hoops barrels and buckets in the workshop",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "eastern"
+ }
+]

@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-1",
+  "name": "Catkin otter-spirit river shaman",
+  "archetypeFamily": "genki",
+  "twist": "A frisky catkin who plays tag with her otter spirit and fights just as joyfully.",
+  "personality": "playful, energetic, friendly, fearless",
+  "expression": "a wide open grin with bright, eager eyes",
+  "face": "a grown woman's lively heart-shaped face with tanned skin, a short straight nose, full cheeks and a small fang showing in her grin; big blue-green eyes with slit pupils; glossy brown hair, slick as if wet, in two short tails at the nape with loose strands on her brow; rounded olive-brown cat ears with dark fishing-cat spots",
+  "body": "slender",
+  "bodyText": "a slim adult swimmer's figure with a narrow waist, long legs and light muscle; smooth tanned skin; a thick olive-brown cat tail with dark spots and a ringed tip",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with a short skirt over shorts",
+  "clothes": "a snug cropped top of woven river-grass green with a braided neck cord, bare shoulders and midriff, a short skirt of overlapping green leaves over fitted otter-brown hide shorts, a splash-blue cord belt with river shells, brown ankle wraps and bare feet",
+  "palette": [
+   [
+    "river grass",
+    "#6fb043"
+   ],
+   [
+    "otter brown",
+    "#7f5a3e"
+   ],
+   [
+    "splash blue",
+    "#5cc8ef"
+   ]
+  ],
+  "kit": "a sleek otter spirit of clear splash-blue water, and a smooth river-stone charm on a grass cord",
+  "variant": "water otter spirit",
+  "work": "Nature: waters the farm's vegetable beds and keeps the irrigation ditches running"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-2",
+  "name": "Catkin hare-spirit flower shaman",
+  "archetypeFamily": "sweetheart",
+  "twist": "A loving catkin shaman whose hare spirit brings wildflowers to every injured friend.",
+  "personality": "loving, gentle, devoted, quietly brave",
+  "expression": "a tender smile with soft, caring eyes",
+  "face": "a grown woman's soft oval face with peach skin, a warm natural blush, a small rounded nose, full rosy lips and gently sloping brows; lilac-blue eyes with long lashes; light chestnut hair falling long and loose in soft waves under a wreath of violet and white wildflowers; fluffy cream cat ears",
+  "body": "voluptuous",
+  "bodyText": "a full, soft adult figure with a very full bust, a defined waist, wide hips and soft strong thighs; smooth peach skin; a long fluffy cream cat tail",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open sleeveless long coat over a low laced bodice",
+  "clothes": "a long sleeveless coat of wildflower-violet wool, open all the way down the front and falling to the calf, its edges and armholes thick with daisy and leaf embroidery; under it a daisy-white linen bodice with a low round neckline, laced firmly in new-leaf green ribbon; a calf-length skirt in three gathered tiers of pale green and daisy white; bare arms and collarbones, a braided green cord belt with a petal pouch, soft white ankle boots",
+  "palette": [
+   [
+    "wildflower violet",
+    "#9c6fe0"
+   ],
+   [
+    "daisy",
+    "#fffbe0"
+   ],
+   [
+    "new leaf",
+    "#7cc46a"
+   ]
+  ],
+  "kit": "a softly glowing white hare spirit with flowers growing along its ears, and a small pouch of healing petals",
+  "variant": "white hare spirit",
+  "work": "Tailoring: embroiders flowers on clothes and weaves soft blankets at the loom"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-3",
+  "name": "Catkin briar-armoured thorn shaman",
+  "archetypeFamily": "tough survivor",
+  "twist": "A scrappy catkin of the wild briars whose thorn spirit has kept her alive for years.",
+  "personality": "tough, wary, stubborn, resourceful",
+  "expression": "a hard, watchful stare with a slight snarl",
+  "face": "a grown woman's strong angular face with brown skin, high cheekbones, a broad straight nose, heavy dark brows and a firm square jaw; narrow, wary green eyes with slit pupils; dark brown hair in thick rough braids tied back with hide cord, a few loose at the temples; tall sandy-brown jungle-cat ears with short black tufts",
+  "body": "curvy",
+  "bodyText": "a strong hourglass figure with a full bust, a clear waist, round hips, firm arms and powerful thighs; warm brown skin; a sandy-brown cat tail with dark rings and a black tip",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "armored",
+  "clothingSubtype": "leather armour with bark-and-bone plates",
+  "clothes": "a fitted briar-green hide cuirass laced at the sides, layered shoulder plates of rusty bark edged with pale bone, bare upper arms, bark-plated forearm guards, a wide belt of braided thorn stems with a thistle-violet hip cloth at one side, a short split hide battle skirt over dark green breeches, and rugged rust-brown boots",
+  "palette": [
+   [
+    "briar green",
+    "#3f5f2c"
+   ],
+   [
+    "thistle violet",
+    "#7d4fa0"
+   ],
+   [
+    "rusty bark",
+    "#a8663a"
+   ]
+  ],
+  "kit": "a creeping thorn spirit of living green briars with violet thistle blooms and two glowing eyes, and a hooked bone knife",
+  "variant": "thorn briar spirit",
+  "work": "Survival: gathers wild roots and healing herbs and sets snares for the camp's meat"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-4",
+  "name": "Catkin raccoon-spirit trickster shaman",
+  "archetypeFamily": "trickster",
+  "twist": "A sly catkin shaman who shares her raccoon spirit's clever hands and its sense of fun.",
+  "personality": "sly, witty, charming, curious",
+  "expression": "a lopsided smirk with one raised eyebrow",
+  "face": "a grown woman's slim, sharp face with light brown skin, a pointed chin, a narrow nose, thin arched brows and stolen-berry lips; long upturned orange-brown eyes with slit pupils and a soft smudge of dark paint around them; very long dark brown hair in two low tails bound at intervals with golden bands; pointed grey cat ears with dark edges",
+  "body": "slender",
+  "bodyText": "a tall, willowy adult figure with a narrow waist, long elegant legs and light muscle; smooth light brown skin; a long, full grey cat tail with dark rings",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-legged body wrap",
+  "clothes": "a close one-piece body wrap of raccoon-slate bark cloth wound in neat diagonal bands from chest to hips, one leg wrapped to the ankle and the other bare from mid-thigh, bare arms with maple-red wrist wraps, a broad collar of lichen-green and maple-red leaves, a narrow maple-red waist cord with small pouches, and soft slate-grey split-toed shoes",
+  "palette": [
+   [
+    "raccoon slate",
+    "#4e5870"
+   ],
+   [
+    "maple red",
+    "#c43c28"
+   ],
+   [
+    "lichen green",
+    "#8ca07a"
+   ]
+  ],
+  "kit": "a slate-grey raccoon spirit with a glowing lichen-green mask and nimble paws, and a small carved acorn rattle",
+  "variant": "raccoon spirit",
+  "work": "Roguery: charms the Salon's guests as a courtier with sleight of hand and witty talk"
+ }
+]

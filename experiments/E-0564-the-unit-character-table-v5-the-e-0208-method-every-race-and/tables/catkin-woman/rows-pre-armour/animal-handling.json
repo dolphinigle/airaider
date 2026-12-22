@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-1",
+  "name": "Catkin dairy hand",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A dependable catkin who milks the cows before sunrise and checks every stall before bed.",
+  "personality": "dependable, diligent, honest, good-natured",
+  "expression": "a bright, ready smile with a steady look",
+  "face": "a grown woman's open, friendly face with peach skin and freckles across the nose and cheeks, a rounded jaw, full brows, a short straight nose, warm brown eyes with slit pupils, red-brown hair in two thick shoulder-length plaits with a loose parted fringe, black-and-white patched cat ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm working forearms, freckled peach skin on the shoulders, a black-and-white patched cat tail",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "dairy worker's dungaree dress",
+  "clothes": "a barn-red heavy canvas dungaree dress with a square bib, wide buttoned straps and a knee-length skirt, over a milk-white linen blouse with sleeves rolled above the elbow, a hay-yellow neckerchief and waist cloth, tall brown leather boots; forearms and knees show",
+  "palette": [
+   [
+    "milk",
+    "#f8f5ea"
+   ],
+   [
+    "barn red",
+    "#a43a2f"
+   ],
+   [
+    "hay",
+    "#d8b454"
+   ]
+  ],
+  "kit": "two wooden milk pails with iron bands and a three-legged milking stool",
+  "variant": "milk pails",
+  "work": "Animal Handling: milks the dairy cows and tends their stalls in the barn"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-2",
+  "name": "Catkin rabbit keeper",
+  "archetypeFamily": "airhead",
+  "twist": "A blissful catkin who keeps the rabbits and talks softly to every one of them.",
+  "personality": "dreamy, gentle, cheerful, trusting",
+  "expression": "a soft, blissful smile with a faraway look",
+  "face": "a grown woman's soft oval face with golden skin, full cheeks, plump lips, a small rounded nose, heavy-lashed pink-brown eyes with slit pupils, toffee-brown loose curls tumbling past the shoulders, long soft fawn cat ears with cream insides",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, a smooth bare golden back and round shoulders, a fluffy fawn cat tail",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "knitted dress with a bare back",
+  "clothes": "a sleeveless fleece-white ribbed wool dress with a high folded collar, close at the waist and ending above the knee, the back open from the neck to the waist, a carrot-orange knitted sash, clover-green wool stockings and soft ankle boots; bare arms, shoulders and back show",
+  "palette": [
+   [
+    "fleece",
+    "#f3e9e4"
+   ],
+   [
+    "carrot",
+    "#f08a3c"
+   ],
+   [
+    "clover",
+    "#82b86a"
+   ]
+  ],
+  "kit": "a wicker basket of fresh carrots and a soft bristle brush, with a plump white rabbit",
+  "variant": "carrot basket",
+  "work": "Animal Handling: feeds, brushes and shears the long-haired rabbits at the hutches"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-3",
+  "name": "Catkin bull handler",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A steady, fearless catkin who handles the great bulls and calms them with one hand.",
+  "personality": "steady, fearless, patient, quiet",
+  "expression": "a calm, level stare with closed lips",
+  "face": "a grown woman's strong, handsome face with olive skin, a square jaw, high cheekbones, a straight long nose, dark straight brows, pale green eyes with slit pupils, short dark copper waves swept back from the forehead, one black and one white cat ear",
+  "body": "athletic",
+  "bodyText": "toned, powerful muscle, broad firm shoulders, defined olive arms, strong thighs, a sleek black cat tail with a white tip",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-piece work hide",
+  "clothes": "a sleeveless bull-brown hide one-piece laced up the front to a short stand collar, its fitted legs ending at mid-thigh, a broad ochre leather belt with an iron buckle, ochre wrist guards, stone-grey cloth bindings from the knee to flat hide boots; bare arms, shoulders and lower thighs show",
+  "palette": [
+   [
+    "bull brown",
+    "#5a2f1c"
+   ],
+   [
+    "ochre",
+    "#cb8f30"
+   ],
+   [
+    "stone",
+    "#b3aea2"
+   ]
+  ],
+  "kit": "a shoulder-high wooden bull staff with an iron hook and a coiled thick lead rope",
+  "variant": "bull staff",
+  "work": "Animal Handling: leads, feeds and grooms the breeding bulls in the cattle pens"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-4",
+  "name": "Catkin racehorse breeder",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A haughty catkin who breeds champion racing horses and rides them better than any jockey.",
+  "personality": "haughty, elegant, exacting, competitive",
+  "expression": "a raised chin and a cool, superior smile",
+  "face": "a grown woman's refined, narrow face with fair skin, arched thin brows, a slim high-bridged nose, sculpted cheekbones, a pointed chin, cool grey eyes with slit pupils, glossy dark chestnut hair in a netted low bun, dark smoke-grey cat ears standing through a small green velvet riding cap",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light rider's muscle, fair skin, a long sleek dark smoke-grey cat tail",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted riding uniform",
+  "clothes": "a racing-green silk riding coat cut close to the waist with short tails, primrose-yellow lapels, cuffs and covered buttons, a blush-white high cravat, tight blush-white breeches, polished black knee boots and thin primrose gloves; fully covered, with the long line of the legs showing",
+  "palette": [
+   [
+    "racing green",
+    "#0e5c3a"
+   ],
+   [
+    "primrose",
+    "#f9e98e"
+   ],
+   [
+    "blush white",
+    "#fbeeea"
+   ]
+  ],
+  "kit": "a slim braided leather riding whip and a silver-backed horse grooming comb",
+  "variant": "riding whip",
+  "work": "Animal Handling: breeds, grooms and exercises the horses at the stables"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-5",
+  "name": "Catkin owl and bat keeper",
+  "archetypeFamily": "dandere",
+  "twist": "A hushed catkin who tends owls and bats by night and trusts them with her secrets.",
+  "personality": "shy, quiet, gentle, observant",
+  "expression": "a shy sidelong look with a faint blush",
+  "face": "a grown woman's delicate, long face with pale beige skin, a fine straight nose, soft thin lips, faint shadows under the eyes, large gold eyes with slit pupils, long straight dark brown hair falling over the left eye and down the chest, grey-brown ticked cat ears",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, slim pale beige hands and neck, a thin grey-brown ticked cat tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "hooded gown",
+  "clothes": "a loose ankle-length twilight-blue wool gown with long wide sleeves and a deep hood lined in moon cream, a layered owl-brown feathered shawl over the shoulders, a moon-cream cord belt and soft brown boots; only the face, neck and one hand show",
+  "palette": [
+   [
+    "owl brown",
+    "#8f7558"
+   ],
+   [
+    "twilight",
+    "#4a4f86"
+   ],
+   [
+    "moon cream",
+    "#f1e7c3"
+   ]
+  ],
+  "kit": "one long thick leather handling glove and a belt feed pouch, with a small barn owl",
+  "variant": "owl glove",
+  "work": "Animal Handling: feeds and cares for the owls and bats in the zoo's night house"
+ }
+]

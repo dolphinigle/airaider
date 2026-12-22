@@ -1,0 +1,152 @@
+[
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-1",
+  "name": "Orc short-spear rookie",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A cheerful orc, once a courier, who throws short spears and proudly volunteers for every task.",
+  "personality": "cheerful, eager, dependable, proud",
+  "expression": "a bright, open grin with raised brows",
+  "face": "a handsome young adult orc face with pale sage green skin, a strong square jaw, clean-shaven cheeks, a straight broad nose, small neat white tusks, pointed ears, thick auburn brows, auburn hair in a short brush cut and lively brown eyes",
+  "body": "hunk",
+  "bodyText": "a trim, muscular runner's build with firm round pecs, a tight waist and powerful thighs and calves, pale sage green skin all over",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted padded jacket and breeches",
+  "clothes": "a snug sky-grey quilted jacket buttoned to a short stand collar and moulded to his chest and arms, two brown leather spear straps buckled diagonally across it, a hopeful-yellow neckerchief, fitted brown wool breeches and worn brown knee boots with yellow laces",
+  "palette": [
+   [
+    "recruit grey",
+    "#9fb0bd"
+   ],
+   [
+    "strap brown",
+    "#64432c"
+   ],
+   [
+    "hopeful yellow",
+    "#f7d34e"
+   ]
+  ],
+  "kit": "a bundle of short ash-wood throwing spears with leaf-shaped iron heads and yellow cord grips, in a brown leather back quiver",
+  "variant": "short spears",
+  "work": "smithing: hammers out spearheads, nails and hinges at the forge"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-2",
+  "name": "Orc iron-pot hurler",
+  "archetypeFamily": "foodie",
+  "twist": "A merry orc who hurls iron cooking pots and always brings one filled with stew.",
+  "personality": "merry, generous, hearty, easy-going",
+  "expression": "a wide, dimpled smile with crinkled eyes",
+  "face": "a broad, good-looking orc face with bright olive green skin, full dimpled cheeks, a wide rounded nose, thick blunt tusks, pointed ears, bouncy brown curls to the ears, a short curly brown beard and jolly hazel eyes",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy pecs, thick arms and broad shoulders, bright olive green skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with breeches and a shoulder belt",
+  "clothes": "a bare chest and bare round belly crossed by one wide pot-iron grey leather shoulder belt hung with ladles at his side, a tomato-red neckcloth, tight bright-blue wool breeches on a plain grey belt with nothing hanging from it, grey leather wrist cuffs and sturdy grey ankle boots",
+  "palette": [
+   [
+    "bright blue",
+    "#4fa3e0"
+   ],
+   [
+    "pot iron",
+    "#4a4d52"
+   ],
+   [
+    "tomato red",
+    "#e2432f"
+   ]
+  ],
+  "kit": "several small round iron cooking pots with stout loop handles for throwing, and one lidded pot full of stew",
+  "variant": "iron cooking pots",
+  "work": "cooking: simmers the company's big stews and serves them in the mess hall",
+  "lowerGarment": "tight bright-blue wool breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-3",
+  "name": "Orc axe-hurling woodsman",
+  "archetypeFamily": "berserker",
+  "twist": "A quiet orc woodsman who hurls huge axes faster and faster as the rage rises.",
+  "personality": "quiet, intense, hardworking, fierce",
+  "expression": "a heavy, smouldering stare with a clenched jaw",
+  "face": "a rugged, handsome orc face with deep olive green skin, a heavy brow, hard cheekbones, a strong flat-bridged nose, long curved tusks, pointed ears, a clean-shaven square chin, long straight black hair tied back with red cord with loose strands at the temples, and amber eyes reddening at the rims",
+  "body": "bara",
+  "bodyText": "a massive, sculpted build with huge pecs, carved abs, enormous shoulders and forearms and thick bare thighs, deep olive green skin, one long healed slash scar running across the stomach",
+  "mark": "body scar: long healed slash across the stomach",
+  "heightCm": 196,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "breechclout with axe straps",
+  "clothes": "a bare torso under two crossed pine-tan leather straps with axe loops, a snug dark blue hide breechclout on a plain tan belt with nothing hanging from it, bare thighs, rage-red cloth wraps around both forearms, and tall dark blue hide boots topped with pine-tan fur",
+  "palette": [
+   [
+    "hide blue",
+    "#1f3a5f"
+   ],
+   [
+    "rage red",
+    "#cf1f1f"
+   ],
+   [
+    "pine wood",
+    "#d6a86b"
+   ]
+  ],
+  "kit": "four heavy broad-bladed throwing axes with thick pine hafts and red cord grips",
+  "variant": "heavy throwing axes",
+  "work": "athletics: fells, splits and stacks timber in the Work Yard",
+  "lowerGarment": "a snug dark blue hide breechclout"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-4",
+  "name": "Orc glass-bomb inventor",
+  "archetypeFamily": "genius scientist",
+  "twist": "A clever orc who throws glass bombs of his own design and measures each explosion.",
+  "personality": "clever, curious, confident, daring",
+  "expression": "a keen, excited half-smile with one raised brow",
+  "face": "a sharp, striking orc face with teal-green skin, high cheekbones, a long straight nose, a narrow strong chin, slim pointed tusks, long pointed ears, angular white brows, thick white hair standing upswept as if electrified, and bright orange eyes behind round black-rimmed lenses",
+  "body": "hunk",
+  "bodyText": "a lean-waisted, muscular build with defined pecs, clear abs and strong throwing shoulders, smooth teal-green skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutouts, scorched blast tunic",
+  "clothes": "a singed mint padded blast tunic to mid-thigh, closed at the side with black toggles up to a tall stiff collar, one sleeve blown off to bare the shoulder and arm, several round scorched holes with black edges showing his abs and one side of his waist, a black leather belt with bomb loops, straight powder-black trousers, black leather gloves with warning-orange cuffs, black buckled boots",
+  "palette": [
+   [
+    "singed mint",
+    "#8ccfae"
+   ],
+   [
+    "powder black",
+    "#2a2826"
+   ],
+   [
+    "warning orange",
+    "#f4641f"
+   ]
+  ],
+  "kit": "round glass bombs filled with glowing orange powder, stoppered with black wax and short fuses, and a brass pair of measuring dividers",
+  "variant": "glass powder bombs",
+  "work": "alchemy: distils lamp oils and mixes cleaning potions in the alchemy workshop"
+ }
+]

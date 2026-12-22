@@ -1,0 +1,205 @@
+[
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-1",
+  "name": "Tribal copper-hammer miner",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A roaring Tribal copper miner who breaks rock with stone hammers and feasts with his whole crew.",
+  "personality": "loud, fearless, generous, rowdy",
+  "expression": "a wide roaring grin",
+  "face": "a Tribal face, warm brown skin, wild shoulder-length black curls, a short black beard, blazing amber eyes, a broad strong nose, heavy brows, high wide cheekbones",
+  "body": "bara",
+  "bodyText": "massive sculpted bara build, deep warm brown chest and shoulders, carved abs, thick arms and thighs",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "harness over bare torso",
+  "clothes": "a crossed clay-cream leather harness riveted with raw copper rings over the bare chest and back, stacked raw copper neck rings, snug knee-length malachite-green wool breeches, a plain copper-buckled belt with nothing hanging from it, hide wraps around the shins",
+  "palette": [
+   [
+    "raw copper",
+    "#c96f3b"
+   ],
+   [
+    "malachite",
+    "#1f8a5f"
+   ],
+   [
+    "clay cream",
+    "#e8d2b4"
+   ]
+  ],
+  "kit": "a two-handed stone-headed hammer bound with rawhide and a woven ore basket of green-streaked copper ore",
+  "variant": "stone-headed maul",
+  "work": "Mining: breaking copper ore at the mine face",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "lowerGarment": "snug knee-length malachite-green wool breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-2",
+  "name": "Mediterranean sulphur digger",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A scornful Mediterranean sulphur digger who curses mine owners and takes the worst shift for others.",
+  "personality": "scornful, sharp-tongued, stubborn, quietly selfless",
+  "expression": "a narrow-eyed sneer",
+  "face": "a Mediterranean face, light olive skin, shaggy collar-length black hair, rough stubble, narrow dark brown eyes, a strong straight nose, hollow cheeks, a sharp jaw",
+  "body": "hunk",
+  "bodyText": "fit hunk build, olive chest and flat stomach dusted pale yellow, firm arms",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a loose ash-grey linen shirt hanging fully open and knotted at the waist behind, bare chest, dusty volcanic-brown work trousers, worn leather boots",
+  "palette": [
+   [
+    "sulphur",
+    "#e5d43b"
+   ],
+   [
+    "ash",
+    "#8d8a84"
+   ],
+   [
+    "volcanic brown",
+    "#3d2a25"
+   ]
+  ],
+  "kit": "a short iron pick and a sulphur basket heaped with yellow crystals",
+  "variant": "short iron pick",
+  "work": "Mining: digging sulphur from the vents",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-3",
+  "name": "Desert salt-mine foreman",
+  "archetypeFamily": "daddy",
+  "twist": "A fatherly Desert salt-mine foreman who shares his water first and counts every man back out.",
+  "personality": "warm, protective, steady, patient",
+  "expression": "a kind, crinkle-eyed smile",
+  "face": "a Desert face, sun-tanned skin, short dark brown hair, a big curly dark brown beard, warm hazel eyes, a high-bridged nose, deep-set eyes, laugh lines",
+  "body": "bear",
+  "bodyText": "big bear build, broad tanned shoulders, a heavy chest, a solid round belly, thick strong arms",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight undershirt",
+  "clothes": "a tight short-sleeved dune-sand wool undershirt straining over his chest and belly, a broad brick-red waist wrap tucked flat with nothing hanging from it, fitted dune-tan wool trousers, low boots",
+  "palette": [
+   [
+    "salt pink",
+    "#f2cfc4"
+   ],
+   [
+    "brick red",
+    "#a4402f"
+   ],
+   [
+    "dune",
+    "#c9a36a"
+   ]
+  ],
+  "kit": "a long-toothed salt saw and a full leather water skin",
+  "variant": "salt saw",
+  "work": "Mining: cutting rock-salt blocks as foreman",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern",
+  "lowerGarment": "fitted dune-tan wool trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-4",
+  "name": "Island obsidian-digger recruit",
+  "archetypeFamily": "earnest rookie",
+  "twist": "An eager Island recruit who digs obsidian on the volcano and asks to carry one basket more.",
+  "personality": "eager, earnest, hardworking, polite",
+  "expression": "bright, hopeful eyes and a ready smile",
+  "face": "a Polynesian islander face, tanned brown skin, short tousled dark brown hair under an orange headband, eager brown eyes, a broad soft nose, full lips, round open cheeks",
+  "body": "hunk",
+  "bodyText": "fit hunk build, smooth tanned chest and arms, firm abs, strong legs",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "fundoshi with short happi",
+  "clothes": "a short open obsidian-black happi-cut work vest over a bare chest, a snug white fundoshi loincloth wound at the hips with nothing hanging in front, a lava-orange headband, straw sandals",
+  "palette": [
+   [
+    "obsidian",
+    "#1b1c24"
+   ],
+   [
+    "clean white",
+    "#fafafa"
+   ],
+   [
+    "lava orange",
+    "#f25a1d"
+   ]
+  ],
+  "kit": "a broad iron obsidian chisel and a woven carrying basket of glossy black glass",
+  "variant": "obsidian chisel",
+  "work": "Mining: digging obsidian on the volcano slopes",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "eastern",
+  "lowerGarment": "a snug white fundoshi loincloth"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-5",
+  "name": "Indian sapphire miner",
+  "archetypeFamily": "sly rogue",
+  "twist": "A charming Indian gem miner who finds the best sapphires and always forgets to mention one.",
+  "personality": "charming, sly, quick, playful",
+  "expression": "a knowing half-smile",
+  "face": "an Indian face, warm brown skin, wavy black hair with a fringe over one brow, sly green eyes, long dark lashes, a fine straight nose, a neat clean jaw, a small silver ring in one ear",
+  "body": "hunk",
+  "bodyText": "lean-muscled hunk build, smooth brown chest and stomach, defined arms",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a long sapphire-blue elven vest with flowing hems, held by one silver leaf clasp at the waist and open over his bare chest, slim violet-grey trousers, soft leaf-silver boots",
+  "palette": [
+   [
+    "sapphire",
+    "#2146b8"
+   ],
+   [
+    "violet grey",
+    "#8b7fa8"
+   ],
+   [
+    "leaf silver",
+    "#cfd9d2"
+   ]
+  ],
+  "kit": "a slim hand pick, brass gem tongs and a velvet pouch of rough sapphires",
+  "variant": "hand pick, gem tongs",
+  "work": "Mining: picking sapphires from the gem gravels",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "elven"
+ }
+]

@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-1",
+  "name": "Roman lyre aesthete",
+  "archetypeFamily": "aesthete",
+  "twist": "A refined Roman lyre player who believes a single ugly note can spoil a day.",
+  "personality": "refined, exacting, sensitive, poised",
+  "expression": "serene, with half-lowered eyes and a faintly critical lift of one brow",
+  "face": "a Roman face with smooth porcelain skin, a straight high-bridged nose, a long graceful jaw and a small full mouth; pale green almond eyes under fine arched brows; dark gold hair in a braided coronet with loose curls at the temples and nape",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, porcelain skin on her long neck, bare arms and back",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sheer gown over an opaque slip, low back",
+  "clothes": "a floor-length column gown of finely pleated sheer ivory-rose layers over an opaque ivory-rose slip, pinned at both shoulders with antique-gold clasps, arms bare and back open to the waist, a narrow laurel-green girdle wound twice and edged in gold, flat gold sandals",
+  "palette": [
+   [
+    "ivory rose",
+    "#f6e3dc"
+   ],
+   [
+    "laurel green",
+    "#6b8f5a"
+   ],
+   [
+    "antique gold",
+    "#c19a3e"
+   ]
+  ],
+  "kit": "a gilded lyre with curved arms and a small ivory plectrum on a green cord",
+  "variant": "gilded lyre",
+  "work": "artistry: plays lyre recitals for the company's evening audiences",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-2",
+  "name": "European war-drum delinquent",
+  "archetypeFamily": "delinquent",
+  "twist": "A wild-grinning European drummer who plays loud enough to wake three camps and likes it.",
+  "personality": "rowdy, bold, defiant, loyal",
+  "expression": "a wide, wild grin with bright, daring eyes",
+  "face": "a European face with fair skin, a strong square jaw, a short broad-tipped nose, a wide mouth and thick angled brows; yellow-hazel eyes rimmed in smudged black; dark red hair left long on top and thrown over to one side, both sides shaved close; small iron rings in both ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, firm drummer's shoulders and forearms; fair skin, a black flame tattoo covering the whole left arm",
+  "mark": "tattoo: black flame pattern down her whole left arm",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "strap vest with low trousers",
+  "clothes": "a cropped pitch-black hide vest closed by broad buckled straps, with short iron spikes along the shoulders, bare arms and bare midriff, low-slung pitch-black hide trousers laced down the outer seams in acid green, a blood-orange cloth sash hung with iron chain, heavy black boots",
+  "palette": [
+   [
+    "pitch",
+    "#1e1c1b"
+   ],
+   [
+    "acid green",
+    "#a3c63a"
+   ],
+   [
+    "blood orange",
+    "#e0512a"
+   ]
+  ],
+  "kit": "a pair of big iron-banded war drums with hide heads and two thick wooden beaters wrapped in orange cord",
+  "variant": "iron-banded war drums",
+  "work": "artistry: drums for the company's feasts and stage shows",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-3",
+  "name": "European tightrope dancer",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A nervous European tightrope dancer who trembles on the ground and never falls in the air.",
+  "personality": "nervous, gentle, graceful, determined",
+  "expression": "a worried, hopeful smile with blushing cheeks",
+  "face": "a European face, a grown woman's slim oval with high cheekbones, fair skin quick to blush, a narrow slightly upturned nose and soft lips; wide blue eyes under anxious tilted brows; light brown hair in a curled bob, with thin shell-pink ribbons tied through the curls",
+  "body": "slender",
+  "bodyText": "tall and willowy, long dancer's legs, a narrow waist, light firm muscle in the calves and shoulders, fair skin flushed pink at the shoulders",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "silk leotard with stockings",
+  "clothes": "a close-fitting baby-blue silk leotard with a straight neckline, short fitted sleeves and silver-grey embroidered seams, a shell-pink sash of small silver bells at the waist, opaque silver-grey stockings cross-tied with pink ribbons to mid-thigh, soft baby-blue rope slippers",
+  "palette": [
+   [
+    "baby blue",
+    "#a9d3ee"
+   ],
+   [
+    "shell pink",
+    "#f7c6cb"
+   ],
+   [
+    "silver grey",
+    "#9aa0aa"
+   ]
+  ],
+  "kit": "a slim wooden balance pole with pink ribbon grips and a coil of pale walking rope",
+  "variant": "balance pole, rope",
+  "work": "artistry: performs the tightrope dance in the company's shows",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-4",
+  "name": "European tragic-queen soprano",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A majestic European soprano who sings tragic queens and receives applause as her natural due.",
+  "personality": "majestic, proud, passionate, gracious",
+  "expression": "a lofty, satisfied smile with her chin raised",
+  "face": "a European face with smooth ivory skin, a proud aquiline nose, full ruby-painted lips, a rounded strong chin and heavy dark lashes; deep crimson-brown eyes under high sweeping brows; raven hair piled in towering curls, held by a low jewelled champagne-gold comb, with one long curl falling beside her neck",
+  "body": "voluptuous",
+  "bodyText": "tall and stately, a very full bust, wide hips, soft strong thighs, rounded arms, smooth ivory skin on her open back",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "column gown with keyhole front and open back",
+  "clothes": "a floor-length ruby velvet column gown with a high jet-lace collar, a keyhole opening below the throat and a back open to the waist, long hanging sleeves lined in champagne silk, a narrow jet-beaded belt, jet satin shoes",
+  "palette": [
+   [
+    "ruby",
+    "#a3122f"
+   ],
+   [
+    "jet",
+    "#17141a"
+   ],
+   [
+    "champagne",
+    "#efd9ae"
+   ]
+  ],
+  "kit": "a large champagne-feathered fan with jet ribs and a velvet-bound songbook of painted pictures",
+  "variant": "feathered fan, songbook",
+  "work": "artistry: sings the great tragic roles in the company's stage concerts",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-5",
+  "name": "Roman club juggler",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A hard-working Roman juggler who practises every morning and gives each tired audience her best.",
+  "personality": "diligent, cheerful, modest, reliable",
+  "expression": "a bright, focused smile with encouraging eyes",
+  "face": "a Roman face with warm fair skin, broad cheekbones, a softly curved strong nose, a dimpled chin and a generous mouth; amber eyes under straight dark brows; dark brown hair in two braids looped up behind the ears and tied with sea-green cord, a few short wisps at the forehead",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, toned forearms and steady strong legs, warm fair skin",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted long tunic over gathered trousers",
+  "clothes": "a close-fitting cotton tunic to mid-thigh in sunflower and linen vertical stripes, with a small round neckline, narrow elbow-length sleeves and short side splits, a wide sea-green sash wrapped firmly at the waist, linen trousers gathered into sea-green ankle bands, flat tan leather shoes",
+  "palette": [
+   [
+    "sunflower",
+    "#f4bd2f"
+   ],
+   [
+    "sea green",
+    "#2c8a78"
+   ],
+   [
+    "linen",
+    "#efe4cc"
+   ]
+  ],
+  "kit": "five wooden juggling clubs painted in sunflower and sea-green bands, with a linen carrying bag",
+  "variant": "painted juggling clubs",
+  "work": "artistry: juggles for the company's evening shows",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "southern"
+ }
+]

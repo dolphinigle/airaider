@@ -1,0 +1,243 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-1",
+  "name": "European miller's-man thrall",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A bashful European miller's man who pours wine for Salon guests and tries very hard.",
+  "personality": "shy, earnest, gentle, hardworking",
+  "expression": "a shy, hopeful half-smile under a deep blush",
+  "face": "a European face, a grown young man's, fair skin with a deep blush over the cheeks and ears, fluffy wheat-gold hair falling into his face, shy blue eyes with pale lashes, a straight soft-tipped nose, a strong square chin",
+  "body": "hunk",
+  "bodyText": "tall muscular build with broad shoulders, thick forearms and a firm full chest from hauling flour sacks, fair skin that flushes pink at the neck and collarbones",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a washed-peach linen wrap shirt crossed snugly over the chest and tied at the side of the waist, frayed sleeves pushed up to the elbows, a small V of fair skin at the neck, close-fitting patched cream trousers to the ankle, bare feet",
+  "palette": [
+   [
+    "washed peach",
+    "#d3a083"
+   ],
+   [
+    "cream",
+    "#ded2b8"
+   ],
+   [
+    "cornflower",
+    "#6f87ad"
+   ]
+  ],
+  "kit": "a round wooden wine tray with a small clay jug and two cups",
+  "variant": "wine tray",
+  "work": "Roguery: Salon courtier, pours wine for the guests and wins them over with shy, honest kindness",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Shy",
+  "before": "A miller's man who carried flour to market",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A soft undyed cord is tied loosely round his left wrist.",
+  "jobPiece": "a round wooden wine tray",
+  "keepsake": "a faded cornflower-blue ribbon tied through a buttonhole-sized tear at his shirt collar"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-2",
+  "name": "Roman villa-host thrall",
+  "archetypeFamily": "daddy",
+  "twist": "A warm Roman villa host who makes every lonely Salon guest feel at home again.",
+  "personality": "warm, fatherly, relaxed, generous, contented",
+  "expression": "a warm, crinkle-eyed smile",
+  "face": "a Roman face, handsome and mature, fair skin with laugh lines at the eyes, wavy silver-streaked black hair brushed back from the brow, a groomed silver beard, a high-bridged Roman nose, thick dark eyebrows, warm hazel eyes",
+  "body": "mature",
+  "bodyText": "solid, well-kept older man's build with broad shoulders, a full firm chest and a thick waist, fair skin with a warm tone",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "keyhole-front gown with laced open sides",
+  "clothes": "a floor-length faded-wine banquet gown with long narrow sleeves, closed at the throat by a worn gilt button above a deep keyhole opening that bares the full chest, both sides open from the ribs to the hip under loose cream lacing, rubbed gilt embroidery round the keyhole and cuffs, a frayed hem, scuffed flat sandals",
+  "palette": [
+   [
+    "faded wine",
+    "#7f3f4a"
+   ],
+   [
+    "worn gilt",
+    "#b2955a"
+   ],
+   [
+    "cream",
+    "#d9ccb0"
+   ]
+  ],
+  "kit": "a two-handled painted clay wine jug",
+  "variant": "two-handled jug",
+  "work": "Roguery: Salon courtier, welcomes lonely guests, keeps their cups full and charms them into staying",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Content in slavery",
+  "before": "The host of a seaside villa's banquets",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a two-handled clay wine jug",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-3",
+  "name": "European treaty-negotiator thrall",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A polished European treaty negotiator who settles Salon quarrels charmingly and leaves both sides owing him favours.",
+  "personality": "charming, polished, calculating, patient",
+  "expression": "a soft, knowing smile with half-closed eyes",
+  "face": "a European face, adult and elegant, smooth fair skin, sleek red-gold hair swept to one side and tucked behind one ear, half-closed violet-blue eyes, fine arched eyebrows, a slim straight nose, high cheekbones, a narrow clean-shaven jaw",
+  "body": "lean",
+  "bodyText": "lean, trim build with a narrow waist, light defined muscle and long legs, smooth fair skin",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "cavalry half-cape over a belted tunic",
+  "clothes": "a frayed turquoise cavalry half-cape with a black lining, slung from the left shoulder on a tarnished-silver cord across the chest, over a plain black regimental tunic with a low folded collar, buttoned down the front to the hip and belted at the narrow waist with a tarnished-silver buckle, sleeves worn through at the cuffs, slim faded-turquoise breeches, scuffed black knee boots",
+  "palette": [
+   [
+    "faded turquoise",
+    "#58908f"
+   ],
+   [
+    "black",
+    "#36353a"
+   ],
+   [
+    "tarnished silver",
+    "#a1a29e"
+   ]
+  ],
+  "kit": "a deck of old playing cards with plain turquoise backs",
+  "variant": "playing cards",
+  "work": "Roguery: Salon courtier, hosts the card table and smooths over quarrels between important guests",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Charmer",
+  "before": "A diplomat who negotiated treaties between rival courts",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A slim, dark iron cuff sits on each wrist, showing just below his frayed sleeves, with no chain between them.",
+  "jobPiece": "a deck of playing cards",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-4",
+  "name": "Roman love-god thrall",
+  "archetypeFamily": "divine entity",
+  "twist": "A magnificent Roman love god who blesses every Salon guest and expects their admiration.",
+  "personality": "majestic, theatrical, affectionate, proud",
+  "expression": "a radiant, lordly smile with lowered eyelids",
+  "face": "a Roman face, godlike and adult, luminous fair skin, flowing golden curls to the shoulders, gold-flecked green eyes, a straight classical nose, full lips, a strong cleft chin, small gold rings in both pierced ears",
+  "body": "bara",
+  "bodyText": "huge statuesque build with massive pecs, sculpted abs, heavy round shoulders and powerful thighs, luminous fair skin shining with oil",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth",
+  "clothes": "a wide tarnished-gold collarpiece of thin hammered leaves resting on the collarbones, the chest, belly and legs bare, a snug torn rose-pink silk loincloth wrapped close at the hips with a frayed pearl-white edge, a narrow gold cloth belt with nothing hanging from it, bare feet",
+  "palette": [
+   [
+    "faded rose",
+    "#c08088"
+   ],
+   [
+    "tarnished gold",
+    "#ad8c45"
+   ],
+   [
+    "pearl",
+    "#ddd3c6"
+   ]
+  ],
+  "kit": "a shallow silver incense dish with a thin curl of rose-coloured smoke",
+  "variant": "incense dish",
+  "work": "Roguery: Salon courtier, receives guests like worshippers and flatters them with blessings",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Dramatic",
+  "before": "A love god worshipped in a hillside temple",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron cuff flecked with old gold paint sits on each wrist, the two joined by a short iron chain, and a plain iron cuff sits on each ankle with no chain between them.",
+  "jobPiece": "a shallow silver incense dish",
+  "keepsake": "a chipped gilded laurel wreath worn low in his curls",
+  "lowerGarment": "a snug torn rose-pink silk loincloth"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-5",
+  "name": "European chivalry-devotee thrall",
+  "archetypeFamily": "hero otaku",
+  "twist": "A romantic European who knows every chivalric tale and courts Salon guests like a true knight.",
+  "personality": "romantic, devoted, idealistic, courteous",
+  "expression": "a bright, adoring gaze and an eager smile",
+  "face": "a European face, adult and noble, fair skin with a light flush, bright chestnut hair in a wavy jaw-length pageboy cut, starry blue eyes, straight earnest eyebrows, a neat straight nose, a clean-shaven, firm jaw",
+  "body": "hunk",
+  "bodyText": "athletic muscular build with square shoulders, strong bare arms and a trim waist, clear fair skin",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an old white linen tablecloth worn as a knight's long tabard, covering the chest and falling straight to mid-shin, its edge trimmed with a worn dull-red woven stripe, over a plain sleeveless off-white tunic that leaves the arms bare, belted with a wide strip of knight-blue cloth, loose off-white trousers, cloth-wrapped feet",
+  "palette": [
+   [
+    "table white",
+    "#d9d4c8"
+   ],
+   [
+    "knight blue",
+    "#4d6795"
+   ],
+   [
+    "dull red",
+    "#9c4b47"
+   ]
+  ],
+  "kit": "a single long-stemmed red rose",
+  "variant": "long-stemmed rose",
+  "work": "Roguery: Salon courtier, courts the guests with gallant compliments and tales of chivalry",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Devoted",
+  "before": "A castle page-turner who collected tales of knights",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A broad, flat rawhide collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a single long-stemmed red rose",
+  "keepsake": "a lady's white lace handkerchief with dull-red stitching, tucked into his blue belt"
+ }
+]

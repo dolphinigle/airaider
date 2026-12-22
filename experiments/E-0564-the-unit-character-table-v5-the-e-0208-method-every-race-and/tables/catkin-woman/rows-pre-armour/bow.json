@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-1",
+  "name": "Catkin longbow sentinel",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A watchful catkin archer who once guarded a fallen city and still studies every horizon.",
+  "personality": "watchful, quiet, loyal, weary, steady",
+  "expression": "a distant, steady gaze with lips closed",
+  "face": "a mature adult face with olive skin, a strong straight nose, high cheekbones and faint shadows under the eyes; distant grey eyes with slit pupils under straight dark brows; dark ash hair in a loose braid over one shoulder, a few strands free at the temples; upright wild-cat ears, grey-brown with dark stripes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm archer's shoulders, smooth olive skin; a thick grey-brown wild-cat tail with dark rings and a blunt black tip",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced scout hides with a half-cape",
+  "clothes": "close-fitted lichen grey-green hide jerkin with a high collar, laced down the front and along both sleeves, matching tight hide trousers laced up the outer legs, scorched-brown belt, bracer and knee boots, and a dull violet half-cape with a torn hem hanging from one shoulder",
+  "palette": [
+   [
+    "lichen",
+    "#98a584"
+   ],
+   [
+    "scorched brown",
+    "#5b3a2c"
+   ],
+   [
+    "dull violet",
+    "#73698a"
+   ]
+  ],
+  "kit": "a tall black longbow with a worn brown leather grip, and a hip quiver of grey-fletched arrows",
+  "variant": "black longbow",
+  "work": "Survival: hunts deer and wildfowl for the camp and brings in the hides"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-2",
+  "name": "Catkin festival archer",
+  "archetypeFamily": "genki",
+  "twist": "A merry catkin who shoots whistling arrows from her small bow and whoops at each hit.",
+  "personality": "merry, loud, tireless, friendly, bold",
+  "expression": "a wide open grin with bright eyes",
+  "face": "a lively adult face with golden-brown skin, round cheekbones, a short broad nose, full lips and one small fang showing in her grin; big teal eyes with slit pupils; reddish-brown curls in a bouncing high ponytail, short curls loose over the forehead; ginger ears with darker spots and small brass hoop earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a neat waist, round hips and springy strong legs, warm golden-brown skin; a slim ginger tail with darker spots",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "tunic with slashed sleeves and side cutouts over knee breeches",
+  "clothes": "a festival-orange tunic with a straight boat neckline, closely belted and ending at the upper thigh, with a large round cutout at each side of the waist edged in popcorn braid; long loose sleeves slashed open from shoulder to wrist and caught at the cuffs, showing the bare arms; fitted sky-teal knee breeches with orange side buttons, a narrow teal belt with popcorn tassels at the back, a soft leather forearm guard, bare shins and flat cream shoes",
+  "palette": [
+   [
+    "festival orange",
+    "#ff7f3f"
+   ],
+   [
+    "sky teal",
+    "#3cc3b4"
+   ],
+   [
+    "popcorn",
+    "#fff3c4"
+   ]
+  ],
+  "kit": "a short recurve bow wrapped in orange and teal cord, and a small hip quiver of arrows with carved bone whistle heads",
+  "variant": "short recurve bow",
+  "work": "Cooking: grills skewers and flatbreads and serves them in the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-3",
+  "name": "Catkin flatbow fletcher",
+  "archetypeFamily": "dandere",
+  "twist": "A bashful catkin fletcher who makes her own arrows and blushes when one hits dead centre.",
+  "personality": "shy, careful, modest, kind",
+  "expression": "a small shy smile with blushing cheeks",
+  "face": "a fine-boned adult face with pale skin, a pink blush across the cheeks, a slim nose and a soft narrow mouth; gentle hazel eyes with long lashes and slit pupils; straight light ash-brown hair to the collarbones, parted in the middle and falling over both cheeks; soft dove-grey ears turned slightly outward",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist, slim arms with light muscle and pale skin; a slender dove-grey tail with a paler tip",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "fletcher's smock dress",
+  "clothes": "loose feather-grey linen smock dress to mid-calf with a gathered yoke, full sleeves buttoned at the wrist and two deep pockets, over a blush-pink high-collared blouse, with a willow-green neck ribbon held by a grey feather brooch, leather three-finger shooting gloves, green wool stockings and flat laced shoes",
+  "palette": [
+   [
+    "feather grey",
+    "#c2bdb6"
+   ],
+   [
+    "willow",
+    "#8da35f"
+   ],
+   [
+    "blush pink",
+    "#f4b5b0"
+   ]
+  ],
+  "kit": "a pale willow flatbow with broad smooth limbs, and a slim quiver of handmade arrows with grey and pink feathers",
+  "variant": "willow flatbow",
+  "work": "Crafting: shaves wooden shafts, pegs and tool handles in the workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-4",
+  "name": "Catkin horn-bow lounger",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A languid catkin who shoots from any comfortable branch and never wastes a second arrow.",
+  "personality": "relaxed, confident, patient, good-humoured",
+  "expression": "heavy-lidded eyes and a slow, lazy smile",
+  "face": "a sultry adult face with deep tan skin, a wide soft nose, full lips and a rounded jaw; sleepy half-closed gold eyes with slit pupils and dark lashes; thick dark brown wavy hair to the hips, uncombed and falling over one shoulder; small rounded clouded-leopard ears, tawny with black edges",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, deep tan skin glowing over bare shoulders and midriff; a very long, thick tawny tail with dark cloud-shaped patches",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "silk chest wrap with a low hip skirt",
+  "clothes": "broad lazy-lilac silk chest wrap crossed at the front and knotted behind the neck, bare shoulders and midriff, a deep-lagoon silk skirt draped low on the hips to the knee with one side open to mid-thigh, a sunlit-tan woven hip sash, a tan leather bracer, a thin gold anklet and flat sandals",
+  "palette": [
+   [
+    "lazy lilac",
+    "#c79bd8"
+   ],
+   [
+    "sunlit tan",
+    "#d7a566"
+   ],
+   [
+    "deep lagoon",
+    "#0f5f73"
+   ]
+  ],
+  "kit": "a deeply curved bow of polished dark horn with a lilac silk grip, and a flat tan leather quiver holding a few long arrows",
+  "variant": "curved horn bow",
+  "work": "Animal Handling: feeds and brushes the goats and milks them in the evening"
+ }
+]

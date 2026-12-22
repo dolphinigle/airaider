@@ -1,0 +1,244 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-1",
+  "name": "Desert date-palm climber thrall",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned Desert date-palm climber who teaches new hands the hard way and is quietly proud.",
+  "personality": "seasoned, patient, gruff, quietly proud",
+  "expression": "a weathered, steady half-smile",
+  "face": "a Desert face, tanned weathered skin, short grey-streaked black hair under a faded indigo headcloth, a trimmed grey beard, dark brown deep-set eyes with sun lines, a high-bridged nose, lean hollow cheeks",
+  "body": "mature",
+  "bodyText": "a lean, wiry older build, sinewy tanned forearms and calves, hard climber's hands",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "long gown",
+  "clothes": "a long patched ash-brown palm-fibre gown to the shins, sleeves rolled to the elbow, tied with a dull sand rope belt, a faded indigo headcloth",
+  "palette": [
+   [
+    "ash brown",
+    "#6e5f50"
+   ],
+   [
+    "dull sand",
+    "#b8a685"
+   ],
+   [
+    "faded indigo",
+    "#3f4f7a"
+   ]
+  ],
+  "kit": "a curved iron date sickle with a worn wooden grip",
+  "variant": "curved date sickle",
+  "work": "Nature: climbing and harvesting date palms on the farm",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Enduring",
+  "before": "A date-palm climber who trained every new picker",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A plain cord tied round his right wrist.",
+  "jobPiece": "curved date sickle",
+  "keepsake": "a faded indigo headcloth"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-2",
+  "name": "Island taro farmer thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "A carefree Island taro farmer who digs the wet fields and longs for the open sea.",
+  "personality": "carefree, warm, restless, dreamy",
+  "expression": "a soft, wistful smile with faraway eyes",
+  "face": "a Polynesian islander face, warm brown skin, long sun-streaked black waves tied low at the nape, warm brown eyes, a broad soft nose, full lips, wide cheekbones",
+  "body": "hunk",
+  "bodyText": "a tall, well-muscled build, broad brown chest and shoulders, a flat toned stomach, strong legs",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "net shirt with rolled breeches",
+  "clothes": "a knotted washed-teal fishing-net shirt worn thin and torn at one shoulder over his bare chest, frayed rope-tan knee breeches rolled up, bare feet, a shell-pink bead cord at his neck",
+  "palette": [
+   [
+    "washed teal",
+    "#4f8a86"
+   ],
+   [
+    "rope tan",
+    "#b49a6a"
+   ],
+   [
+    "shell pink",
+    "#e7b9a8"
+   ]
+  ],
+  "kit": "a long-handled wooden taro spade with a worn flat blade",
+  "variant": "wooden taro spade",
+  "work": "Nature: digging and planting taro in the wet fields of the farm",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Longing",
+  "before": "A fisherman's son who farmed taro by the shore",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A rough dark iron ankle iron on his left ankle and another on his right ankle, no chain between them.",
+  "jobPiece": "wooden taro spade",
+  "keepsake": "a shell pink bead cord round his neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-3",
+  "name": "Tribal yam farmer thrall",
+  "archetypeFamily": "berserker",
+  "twist": "A quiet Tribal yam farmer who hoes in silence until a dangerous anger takes him.",
+  "personality": "quiet, brooding, volatile, dangerous",
+  "expression": "a low, smouldering glare, jaw clenched",
+  "face": "a Tribal face, deep brown skin, short twists on top with shaved sides, deep amber eyes under heavy brows, a broad nose, a strong square jaw",
+  "body": "bara",
+  "bodyText": "a huge, heavily sculpted build, a massive deep brown chest, hard ridged abs, thick arms and thighs",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "breechclout",
+  "clothes": "a rough mud-red hide breechclout snug at the hips, a dirt-brown cord belt with nothing hanging from it, bare chest, bare legs",
+  "palette": [
+   [
+    "mud red",
+    "#7a3f32"
+   ],
+   [
+    "dirt brown",
+    "#5a4636"
+   ],
+   [
+    "bone",
+    "#d8cdb4"
+   ]
+  ],
+  "kit": "a heavy iron hoe on a thick wooden haft",
+  "variant": "heavy iron hoe",
+  "work": "Nature: hoeing and harvesting yam mounds on the farm",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Violent",
+  "before": "A yam farmer who killed a raider barehanded",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit, crossing at a ring between his shoulder blades and taut across his straining chest; a riveted iron collar, its front smooth and plain all the way round; a dark iron fetter on his left ankle and another on his right ankle, joined by a short chain.",
+  "jobPiece": "heavy iron hoe",
+  "keepsake": "",
+  "lowerGarment": "a rough mud-red hide breechclout snug at the hips"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-4",
+  "name": "Indian tea picker thrall",
+  "archetypeFamily": "blind loyalist",
+  "twist": "A devoted Indian tea picker who works wherever his master points without one question.",
+  "personality": "devoted, obedient, diligent, earnest",
+  "expression": "an attentive, open gaze waiting for the word",
+  "face": "an Indian face, tanned golden-brown skin, neat side-parted black hair, a thin moustache, dark almond eyes, a straight nose, a small gold ring in one ear",
+  "body": "hunk",
+  "bodyText": "a fit, well-muscled build, broad tanned shoulders, firm arms, a trim waist",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the arms",
+  "clothes": "a faded estate-green kurta shirt to the hip, tight across the shoulders and arms, the cream piping worn, snug worn-cream cotton trousers, a dusty maroon waist cord",
+  "palette": [
+   [
+    "faded tea green",
+    "#5d7a55"
+   ],
+   [
+    "worn cream",
+    "#d9cfb2"
+   ],
+   [
+    "dusty maroon",
+    "#6e3a3e"
+   ]
+  ],
+  "kit": "a wicker tea basket half full of fresh green leaves",
+  "variant": "wicker tea basket",
+  "work": "Nature: picking tea leaves on the garden terraces",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Blind loyalty",
+  "before": "A hill-estate tea picker sold with the estate",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "His wrists tied together with rough rope, and a rawhide cord collar knotted at his throat.",
+  "jobPiece": "wicker tea basket",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-5",
+  "name": "Mediterranean olive-estate steward thrall",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A smooth Mediterranean olive-estate steward who smiles at every order and plans quietly.",
+  "personality": "smooth, affable, calculating, patient",
+  "expression": "a polite, knowing smile",
+  "face": "a Mediterranean face, light olive skin, curly dark brown hair, a short neat beard, hazel eyes with a sly glint, a strong aquiline nose, full cheeks",
+  "body": "musclegut",
+  "bodyText": "a big, powerful build, thick olive arms and shoulders, a broad chest over a big round belly",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "short tucked tunic",
+  "clothes": "a short olive-grey linen tunic tucked into fitted linen-coloured trousers rolled to the calf, a cord belt with nothing hanging from it, a brass ring on a cord at his neck",
+  "palette": [
+   [
+    "olive grey",
+    "#77775a"
+   ],
+   [
+    "linen",
+    "#cfc4a6"
+   ],
+   [
+    "brass",
+    "#b08d3c"
+   ]
+  ],
+  "kit": "a long wooden olive-picking rake with short tines",
+  "variant": "long olive rake",
+  "work": "Nature: harvesting olives in the estate grove",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Schemer",
+  "before": "An olive-estate steward who kept two ledgers",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "long olive-picking rake",
+  "keepsake": "a brass ring on a cord",
+  "lowerGarment": "fitted linen-coloured trousers rolled to the calf"
+ }
+]

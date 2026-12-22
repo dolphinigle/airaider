@@ -1,0 +1,166 @@
+[
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-1",
+  "name": "Slavic sabre-school master",
+  "archetypeFamily": "aloof prince",
+  "twist": "A proud, reserved Slavic master of an old sword school who guards its ancient manuals.",
+  "personality": "proud, reserved, disciplined, dutiful",
+  "expression": "cool, level gaze, chin slightly raised",
+  "face": "a Slavic face, very pale skin, high wide cheekbones, a long straight nose, cool hazel eyes under straight brows, a clean-shaven sharp jaw, long honey-ash hair tied low at the nape with a few loose strands at the temples",
+  "body": "hunk",
+  "bodyText": "tall, athletic hunk build with a defined chest, firm abs and sculpted bare arms, very pale skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, elven tunic",
+  "clothes": "sleeveless silver-grey silk tunic embroidered with fine leaves, slit from throat to waist over his bare chest, arms fully bare, a winter-lilac sash at the waist, slim white trousers, ink-blue knee boots with silver leaf clasps",
+  "palette": [
+   [
+    "silver leaf",
+    "#c6d0d4"
+   ],
+   [
+    "winter lilac",
+    "#a99bd0"
+   ],
+   [
+    "ink blue",
+    "#1c2450"
+   ]
+  ],
+  "kit": "a slender, gently curved two-hand sabre with a long ink-blue grip and a silver leaf-shaped guard",
+  "variant": "curved two-hand sabre",
+  "work": "Lore: curator who keeps, repairs and copies the old sword manuals in the archive",
+  "heritage": "slavic",
+  "skin": "very pale",
+  "dress": "elven",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-2",
+  "name": "Nordic nodachi exile",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A weary Nordic exile who fights with a nodachi and still hears old battles at night.",
+  "personality": "weary, quiet, steadfast, kind underneath",
+  "expression": "tired, distant eyes, mouth set and calm",
+  "face": "a rugged Nordic face, pale weathered skin, a heavy brow, a broad strong nose, tired blue eyes with faint shadows beneath, greying blond hair pulled into a rough topknot with loose strands, a rough blond beard streaked with grey",
+  "body": "bara",
+  "bodyText": "massive bara build with a thick chest, sculpted abs and heavy shoulders, pale skin with a light dusting of greying blond chest hair",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "samurai armour, worn",
+  "clothes": "worn black lacquered samurai cuirass with chipped edges and faded blue lacing, one broad plated shoulder guard, the other thick arm bare above a black armoured sleeve, wide faded-blue hakama, a torn dark-red scarf around the neck, straw sandals over dark split-toed socks",
+  "palette": [
+   [
+    "worn lacquer",
+    "#27252b"
+   ],
+   [
+    "faded blue",
+    "#6b86a8"
+   ],
+   [
+    "old blood",
+    "#7d2b26"
+   ]
+  ],
+  "kit": "a very long curved nodachi with a faded-blue cord-wrapped grip, a plain round iron guard and a worn dark-red scabbard",
+  "variant": "long nodachi",
+  "work": "Crafting: planes planks and carves wooden bowls in the workshop",
+  "heritage": "nordic",
+  "skin": "pale",
+  "dress": "eastern",
+  "bodyHair": "light"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-3",
+  "name": "Slavic longsword cavalry officer",
+  "archetypeFamily": "gentleman",
+  "twist": "A courteous Slavic cavalry officer who salutes every opponent before drawing his long sword.",
+  "personality": "courteous, honourable, warm, confident",
+  "expression": "a warm, gallant half-smile",
+  "face": "a handsome Slavic face, fair skin with a little colour in the cheeks, broad cheekbones, a strong square chin, friendly hazel-green eyes, neat chestnut-ash waves combed back from a side parting, a full groomed moustache with lightly curled tips",
+  "body": "bara",
+  "bodyText": "powerful bara build with a broad full chest, sculpted abs and thick thighs, fair skin with a light trail of chestnut hair down the stomach",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "cavalry, fitted",
+  "clothes": "fitted white cavalry officer's coat buttoned to a high collar, rows of silver frogging across his broad chest, silver epaulettes, a wide blue sash at the waist, white gloves, close-fitted blue riding breeches with a silver side stripe, tall polished black riding boots",
+  "palette": [
+   [
+    "parade white",
+    "#f3f3f7"
+   ],
+   [
+    "sash blue",
+    "#2766b8"
+   ],
+   [
+    "frogging silver",
+    "#a9aeb8"
+   ]
+  ],
+  "kit": "an elegant straight two-handed longsword with a silver cross-guard, a blue leather grip and a blue sword knot",
+  "variant": "straight two-handed longsword",
+  "work": "Leadership: drill trainer who teaches recruits marching, formation and good conduct",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "light"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-4",
+  "name": "Nordic estoc fencing master",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A demanding Nordic fencing master who corrects every stance, beginning with his own.",
+  "personality": "demanding, precise, self-critical, fair",
+  "expression": "a sharp, assessing look, one brow raised",
+  "face": "a lean Nordic face, pale skin, high cheekbones with hollow cheeks, a narrow high-bridged nose, thin arched brows, sharp blue eyes, a clean-shaven pointed chin, smooth platinum hair drawn back and tied with a yellow ribbon",
+  "body": "lean",
+  "bodyText": "lean, wiry fencer's build with a narrow waist, tight defined muscle and long strong legs, pale skin",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted fencing doublet and hose",
+  "clothes": "black quilted fencing doublet buttoned tightly from waist to throat and moulded to his lean torso, a crisp chalk-white folded collar and cuffs, narrow sharp-yellow piping along the seams, tight grey hose showing his long legs, black leather fencing gloves, low black buckled shoes",
+  "palette": [
+   [
+    "fencing black",
+    "#2a2a2e"
+   ],
+   [
+    "chalk",
+    "#e9e6de"
+   ],
+   [
+    "sharp yellow",
+    "#e6d21f"
+   ]
+  ],
+  "kit": "a long, slim two-hand estoc sword with a stiff needle-pointed blade, steel side rings at the guard and a black wire-bound grip",
+  "variant": "two-hand estoc",
+  "work": "Tailoring: cuts and sews fitted doublets and coats at the tailor's bench",
+  "heritage": "nordic",
+  "skin": "pale",
+  "dress": "western",
+  "bodyHair": "none"
+ }
+]

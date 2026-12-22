@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-1",
+  "name": "Catkin rapier swashbuckler",
+  "archetypeFamily": "trickster",
+  "twist": "A laughing catkin swashbuckler who cuts belts with her rapier and bows to the victim.",
+  "personality": "playful, daring, quick-witted, charming",
+  "expression": "a wide, laughing grin with one eyebrow raised",
+  "face": "sun-tanned skin, a lean adult face with high cheekbones, a pointed chin and a wide mouth with one small fang showing; bright sea-green eyes with slit pupils; long dark caramel hair in loose waves down her back under a wide teal hat with a mustard feather; ginger cat ears through the hat brim, a small gold hoop in one",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light fencer's muscle; sun-tanned skin, a long slim ginger cat tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-front top, swashbuckler",
+  "clothes": "a loose ruffle-white shirt with full sleeves, its front laces open in a deep neckline and its collar slipping off one sun-tanned shoulder, a laced sea-teal waist cincher, fitted dark teal breeches, a mustard-gold sash knotted at the side and high brown cuffed boots",
+  "palette": [
+   [
+    "ruffle white",
+    "#f8f3e8"
+   ],
+   [
+    "sea teal",
+    "#187a8c"
+   ],
+   [
+    "mustard gold",
+    "#cc9420"
+   ]
+  ],
+  "kit": "a slim rapier with a swept gold hilt and a teal leather scabbard",
+  "variant": "swept-hilt rapier",
+  "work": "Negotiation: haggles with travelling merchants at the trading post and talks their prices down"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-2",
+  "name": "Catkin straight-sword duellist",
+  "archetypeFamily": "kuudere",
+  "twist": "A detached catkin who ends fights with one straight cut and cleans her blade in silence.",
+  "personality": "calm, reserved, exact, quietly considerate",
+  "expression": "a cool, level gaze with closed lips",
+  "face": "pale beige skin, a smooth oval adult face with a straight nose, long dark lashes and full, unsmiling lips; cool blue almond-shaped eyes with slit pupils; very long, straight dark blue hair with even bangs; cream cat ears darkening to blue-grey tips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and firm thighs; pale beige skin, a sleek blue-grey cat tail",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth suit with split overskirt",
+  "clothes": "a close-fitting ink-blue suit of wrapped matt cloth with a high collar and long sleeves, pale grey binding along the crossed front, a wide muted-teal waist sash, a short ink-blue overskirt split at both sides over tight matching leggings, pale grey forearm wraps and soft dark ankle boots",
+  "palette": [
+   [
+    "ink blue",
+    "#1f2f57"
+   ],
+   [
+    "pale grey",
+    "#cdd2d6"
+   ],
+   [
+    "muted teal",
+    "#4f8d93"
+   ]
+  ],
+  "kit": "a straight single-edged sword with a small square guard, a grey-wrapped grip and a plain ink-blue scabbard",
+  "variant": "straight single-edged sword",
+  "work": "Doctor: cleans and stitches wounds in the infirmary with a steady hand"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-3",
+  "name": "Catkin hussar sabre officer",
+  "archetypeFamily": "brat",
+  "twist": "A conceited catkin cavalry officer who duels with a gilded sabre and announces every point.",
+  "personality": "smug, spoiled, sharp-tongued, competitive, brave",
+  "expression": "a smug smile with her chin raised and eyes half-lidded",
+  "face": "peach skin, a heart-shaped adult face with defined cheekbones, arched blonde brows, a slightly upturned nose and glossy rose lips; bright pink eyes with slit pupils and long lashes; pale gold hair in short, thick, polished curls around the jaw; fluffy cream cat ears with small gold studs",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a trim waist, round hips and strong rider's thighs; smooth peach skin, a very fluffy cream cat tail",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "military",
+  "clothingSubtype": "cavalry, fitted hussar jacket",
+  "clothes": "a fitted waist-length hussar-rose jacket with rows of gold cord across the front, a high gold-trimmed collar and small gold epaulettes, a short pleated polar-white skirt over white shorts, a bare band of thigh, knee-high white riding boots with gold tassels and white gloves",
+  "palette": [
+   [
+    "hussar rose",
+    "#e0718f"
+   ],
+   [
+    "gold cord",
+    "#e7bd45"
+   ],
+   [
+    "polar white",
+    "#f2f6fb"
+   ]
+  ],
+  "kit": "a curved cavalry sabre with a gilded knuckle guard, a gold sword knot and a white scabbard with gilt fittings",
+  "variant": "gilded cavalry sabre",
+  "work": "Artistry: performs showy sabre dances for the tavern crowd"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-4",
+  "name": "Catkin longsword follower",
+  "archetypeFamily": "hero worshipper",
+  "twist": "An admiring catkin who carries her hero's old longsword and copies every word she said.",
+  "personality": "admiring, loyal, eager, sincere",
+  "expression": "an eager, open smile with shining eyes",
+  "face": "fair skin with freckles across the nose and cheeks, a long, soft-jawed adult face with straight thick brows and a small gap between her front teeth; large shining blue eyes with slit pupils; light brown hair in a short ponytail with loose strands at the temples; brown tabby cat ears",
+  "body": "slender",
+  "bodyText": "slim and long-limbed with a narrow waist, light muscle and firm swordswoman's forearms; fair skin with freckled shoulders, a striped brown tabby cat tail",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted tunic and tight hose",
+  "clothes": "a snug hero-red wool tunic to the upper thigh with close sleeves and a dawn-blue collar, a broad oak-brown leather belt, a short red shoulder cape with a plain brass clasp, tight dawn-blue hose, oak-brown leather bracers and folded calf boots",
+  "palette": [
+   [
+    "hero red",
+    "#cc3d32"
+   ],
+   [
+    "oak",
+    "#94683f"
+   ],
+   [
+    "dawn blue",
+    "#a9c9e8"
+   ]
+  ],
+  "kit": "an old, well-kept longsword with a worn brown leather grip, a round steel pommel and a scuffed oak-brown scabbard",
+  "variant": "inherited longsword",
+  "work": "Crafting: shapes and sands wooden practice swords and tool handles in the workshop"
+ }
+]

@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-1",
+  "name": "Catkin well-digger thrall",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A diligent catkin well digger who enjoys heavy work and is proud of her strong arms.",
+  "personality": "diligent, hardy, proud, good-natured",
+  "expression": "a glad, determined grin, a little out of breath",
+  "face": "an adult face with sun-browned skin, a firm jaw, a straight nose and full brows; sandy hair in a short high ponytail with loose strands at the temples; puma-tan cat ears with pale inner fur; warm brown eyes with slit pupils",
+  "body": "athletic",
+  "bodyText": "toned, sporty build with firm shoulders, strong defined arms, a flat muscled midriff and strong thighs; sun-browned skin all over; a long tan puma tail",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a broad clay-brown chest wrap stained with dried clay and knotted at the back, frayed cut-off hemp shorts with an ash-grey cloth waistband; shoulders, midriff and legs bare",
+  "palette": [
+   [
+    "clay brown",
+    "#94684a"
+   ],
+   [
+    "hemp",
+    "#bba982"
+   ],
+   [
+    "ash grey",
+    "#85827c"
+   ]
+  ],
+  "kit": "a long-handled wooden shovel with a worn, clay-caked blade",
+  "variant": "wooden shovel",
+  "work": "Athletics: digs wells and hauls water for the Work Yard",
+  "disposition": "Masochistic",
+  "before": "A village well digger who worked the deepest shafts",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "middle",
+  "restraint": "Rough iron manacles on both wrists joined by a long dark chain, and a riveted iron collar round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "wooden shovel",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-2",
+  "name": "Catkin siege-sapper thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A broken catkin siege sapper who carries timber all day and speaks only when asked.",
+  "personality": "quiet, weary, obedient, withdrawn",
+  "expression": "a distant, tired look with lowered eyes",
+  "face": "a fine-boned adult face with pale skin, hollow cheeks, a long straight nose and faint shadows under the eyes; ash-blonde hair falling loose and uneven to the jaw; faded grey tabby cat ears held low; tired grey eyes with slit pupils",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and lean working muscle in the arms; pale skin; a thin faded grey tabby tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long slate sackcloth coat-shirt to the knee, closed with dull-bone wooden pegs, its wide shoulders drooping and its cuffs frayed, over loose dust-brown trousers with patched knees; only the neck, hands and bare feet show",
+  "palette": [
+   [
+    "slate",
+    "#626a70"
+   ],
+   [
+    "dust brown",
+    "#8c7e6a"
+   ],
+   [
+    "dull bone",
+    "#cfc6b0"
+   ]
+  ],
+  "kit": "a bundle of rough planks tied with cord",
+  "variant": "plank bundle",
+  "work": "Athletics: carries and stacks timber in the Work Yard",
+  "disposition": "Broken will",
+  "before": "An army sapper who dug tunnels under besieged walls",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A broad flat band of dark rough iron as a collar round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "bundle of rough planks",
+  "keepsake": "a small brass regimental button on a cord round her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-3",
+  "name": "Catkin brewery-porter thrall",
+  "archetypeFamily": "airhead",
+  "twist": "A sunny, scatterbrained catkin brewery porter who rolls her barrels along and greets everyone twice.",
+  "personality": "sunny, scatterbrained, friendly, trusting",
+  "expression": "a wide, carefree smile with bright eyes",
+  "face": "a soft oval adult face with rosy fair skin, warm pink cheeks, a small rounded nose and full lips; fluffy butter-blonde hair to the shoulders with a full fringe; fluffy white cat ears; round sky-blue eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and sturdy thighs; rosy fair skin; a thick fluffy white tail",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "laced crop bodice with short shorts",
+  "clothes": "a faded hop-green half-bodice laced up the front with barrel-brown cord, its seams patched, short canvas shorts rolled at the hem, sagging cream-canvas knee socks and scuffed brown ankle shoes; shoulders, midriff and thighs bare",
+  "palette": [
+   [
+    "hop green",
+    "#8a9a58"
+   ],
+   [
+    "canvas",
+    "#cdb98e"
+   ],
+   [
+    "barrel brown",
+    "#704b30"
+   ]
+  ],
+  "kit": "a small oak ale keg with dark iron hoops, its wood plain",
+  "variant": "small ale keg",
+  "work": "Athletics: rolls and stacks barrels in the Work Yard",
+  "disposition": "Cheerful survivor",
+  "before": "A brewery porter who delivered ale to the taverns",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rope belt tied round her waist with one small plain, blank wooden tag hanging at the side.",
+  "jobPiece": "small ale keg",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-4",
+  "name": "Catkin lumberjack thrall",
+  "archetypeFamily": "lusty",
+  "twist": "A flushed, hearty catkin lumberjack who flirts openly with the yard crew and laughs at blushes.",
+  "personality": "bold, flirtatious, hearty, merry, frank",
+  "expression": "cheeks deeply flushed, a bold half-lidded smile",
+  "face": "a handsome adult face with olive skin and a constant deep flush over the cheeks, strong dark brows, a wide full-lipped mouth and one small fang showing; chestnut hair in a wild mane of big curls past the shoulders; pointed lynx ears with long dark tufts; golden eyes with slit pupils",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips, soft strong thighs and firm woodcutter's arms; flushed olive skin; a short bobbed lynx tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a faded brick-red checked shirt with the sleeves torn off, open to the waist over a tight flax cloth band, tucked into a long umber skirt knotted high on one side to show one leg to mid-thigh; arms and cleavage bare",
+  "palette": [
+   [
+    "faded brick",
+    "#9e5443"
+   ],
+   [
+    "umber",
+    "#574234"
+   ],
+   [
+    "flax",
+    "#d3c39c"
+   ]
+  ],
+  "kit": "a double-headed felling axe with a long ash-wood handle",
+  "variant": "double-headed felling axe",
+  "work": "Athletics: fells trees and splits firewood for the Work Yard",
+  "disposition": "Charmer",
+  "before": "A lumberjack in a busy mountain logging camp",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "double-headed felling axe",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-5",
+  "name": "Catkin water-bearer thrall",
+  "archetypeFamily": "berserker",
+  "twist": "A quiet catkin water carrier who hauls heavy buckets calmly until any fight wakes her red rage.",
+  "personality": "quiet, steady, patient, explosive when provoked",
+  "expression": "a low, smouldering glare with a tight jaw",
+  "face": "a strong adult face with deep brown skin, a broad brow, high rounded cheekbones, a wide nose and full lips; three healed claw lines across her left cheek; fierce gold eyes with slit pupils under heavy straight brows; thick dark-auburn curls tied in a high bushy tail; tawny lion-coloured cat ears with pale inner fur",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders and strong thighs, smooth deep brown skin on bare arms and shoulders; a long tawny tail with a dark tuft at its tip",
+  "mark": "face scar: three healed claw lines across her left cheek",
+  "heightCm": 174,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "water-bearer's guild dress, sleeves torn off",
+  "clothes": "a battered washed-blue heavy wool water-bearer's guild dress with a fitted bodice patched in damp-grey cloth, its sleeves torn off at the shoulder leaving the arms bare, a faded rust guild band round the waist, and the long skirt knotted up at one hip to the knee over frayed damp-grey breeches, feet bare",
+  "palette": [
+   [
+    "washed well blue",
+    "#5c7893"
+   ],
+   [
+    "damp grey",
+    "#7c7b75"
+   ],
+   [
+    "guild rust",
+    "#9e5e3c"
+   ]
+  ],
+  "kit": "a heavy wooden water bucket with dark iron hoops and a rope handle",
+  "variant": "wooden water bucket",
+  "work": "Athletics: hauls water from the well for the Work Yard",
+  "disposition": "Violent",
+  "before": "A water-bearer for a city guild of well-keepers",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron-and-rawhide harness strapped over both shoulders and buckled round her ribs, framing her firm shoulders; a rough iron cuff on her left wrist and a rough iron cuff on her right wrist, each chained short to the harness at her sides; and a riveted iron collar round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a heavy wooden water bucket",
+  "keepsake": ""
+ }
+]

@@ -1,0 +1,228 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-1",
+  "name": "Catkin map-seller thrall",
+  "archetypeFamily": "sly rogue",
+  "twist": "A quick-witted catkin map seller who makes every bargain sound like a generous gift.",
+  "personality": "quick-witted, charming, sly, confident",
+  "expression": "a lopsided, knowing smile with one brow raised",
+  "face": "a handsome adult leopard face, pale gold fur with large dark rosettes, a cream muzzle, a strong narrow jaw, sharp green eyes, a small plain ring in his left ear, tousled black hair growing out of his crown fur and falling between his ears",
+  "body": "hunk",
+  "bodyText": "athletic, muscular furry build with a trim waist, pale gold fur with large open rosettes, cream furry chest and belly, long spotted tail",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, cropped traveller's jacket",
+  "clothes": "a cropped faded-olive traveller's jacket with scuffed elbows and frayed seams, open over his bare furry chest and abs, a knotted dull-saffron scarf at his neck, narrow patched saddle-brown trousers, worn ankle boots",
+  "palette": [
+   [
+    "faded olive",
+    "#7c7c4d"
+   ],
+   [
+    "saddle brown",
+    "#6e4c35"
+   ],
+   [
+    "dull saffron",
+    "#c08f41"
+   ]
+  ],
+  "kit": "a rolled parchment map with inked hills and rivers",
+  "variant": "rolled map",
+  "work": "Negotiation: trader, selling the company's goods at the trading post",
+  "disposition": "Schemer",
+  "before": "A travelling map seller who worked the caravan roads",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A pair of rough hide cuffs tied with cord, one round each wrist, with no chain between them.",
+  "jobPiece": "a rolled map",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-2",
+  "name": "Catkin caravan-master thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent, steady catkin caravan master who bargains in few words and never gives way.",
+  "personality": "silent, steady, stubborn, patient, fair",
+  "expression": "a level, unmoving stare with a firmly closed mouth",
+  "face": "a broad, handsome adult tiger face, deep orange fur with bold black stripes over the brow and cheeks, a white muzzle and chin, big bold white cheek ruffs, a wide straight nose bridge, a heavy square jaw, steady gold eyes under a low heavy brow, rounded black-backed ears; short sleek striped fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "massive bara furry build, broad sculpted chest and hard abs in white fur, deep orange fur with bold black stripes over the shoulders, arms and flanks, a long healed slash running pale across his chest, a thick striped tail",
+  "mark": "body scar: a long healed slash across his chest",
+  "heightCm": 191,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short sleeveless vest of dusty saffron-brown canvas, frayed at the armholes, hanging open over his bare furry chest and abs and ending at the waist; snug faded-indigo trousers patched with road-brown cloth at the knees, on a plain road-brown rope belt with nothing hanging from it; bare feet with road-brown cloth wrapped at the ankles",
+  "palette": [
+   [
+    "dusty saffron",
+    "#b08a4a"
+   ],
+   [
+    "road brown",
+    "#6a543f"
+   ],
+   [
+    "faded indigo",
+    "#4d5a78"
+   ]
+  ],
+  "kit": "a dark iron steelyard balance with a hanging hook and a sliding counterweight",
+  "variant": "iron steelyard balance",
+  "work": "Negotiation: trader, weighing and bargaining over the camp's goods with passing merchants",
+  "disposition": "Enduring",
+  "before": "A caravan master on the long desert trade road",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A heavy rough iron chain is wound twice round his bare chest, pinning his upper arms to his sides, a rough iron cuff closes on each wrist, and a broad flat iron collar sits at his throat, its front smooth and plain all the way round.",
+  "jobPiece": "a dark iron steelyard balance",
+  "keepsake": "",
+  "lowerGarment": "snug faded-indigo trousers"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-3",
+  "name": "Catkin tea-trader thrall",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A hopeful young adult catkin tea trader who practises his offers and keeps every promise.",
+  "personality": "hopeful, honest, diligent, polite",
+  "expression": "a bright, slightly nervous smile",
+  "face": "a fresh, handsome young adult cat face, cream fur with a chocolate-brown mask over the muzzle and brown ears, a clean firm jaw, high cheekbones, large clear blue eyes, short sleek cream fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "trim, well-muscled furry build with firm shoulders and a flat stomach, cream fur with a paler cream chest, chocolate-brown hands, feet and tail",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a tea-stained hemp shirt with a high collar, tied down the front with dull leaf-green cloth loops and fitted close over his chest and arms, close ankle-length tea-brown trousers with a patched knee, bare feet",
+  "palette": [
+   [
+    "tea brown",
+    "#a17e57"
+   ],
+   [
+    "hemp",
+    "#c2b48f"
+   ],
+   [
+    "dull leaf green",
+    "#6f7f58"
+   ]
+  ],
+  "kit": "a small wooden tea chest with a plain lid",
+  "variant": "tea chest",
+  "work": "Negotiation: trader, selling tea and dry goods at the trading post",
+  "disposition": "Earnest worker",
+  "before": "A junior partner in a hill-country tea house",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a small tea chest",
+  "keepsake": "a dull green tea tin charm"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-4",
+  "name": "Catkin mercenary-paymaster thrall",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "An icy catkin mercenary paymaster who priced every soldier's life and never softened a contract.",
+  "personality": "icy, exact, unsentimental, proud",
+  "expression": "a flat, cold stare with a closed mouth",
+  "face": "a severe, handsome adult puma face, plain grey-brown fur, a white muzzle with dark edges, a square heavy jaw, a straight broad nose, cold pale green eyes under a low brow, short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "massive muscular furry build with huge shoulders, thick arms and sculpted abs, plain grey-brown fur, white furry chest, long thick tail",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "sleeveless scale armour",
+  "clothes": "a scratched steel-grey scale vest with missing scales, sleeveless and moulded to his broad chest with his thick furry arms bare, a torn faded-mustard sash tied at one side, thick patched dark-brown trousers, battered boots",
+  "palette": [
+   [
+    "steel grey",
+    "#6f757a"
+   ],
+   [
+    "faded mustard",
+    "#ad8d43"
+   ],
+   [
+    "dark brown",
+    "#4a3a30"
+   ]
+  ],
+  "kit": "a heavy cloth coin pouch tied with cord",
+  "variant": "coin pouch",
+  "work": "Negotiation: broker, settling contracts and wages at the trading post",
+  "disposition": "Cold",
+  "before": "A paymaster who hired soldiers for a mercenary army",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A wooden wrist stock with rough iron bands holds both wrists in front of his broad chest, and a broad riveted iron collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a cloth coin pouch",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-5",
+  "name": "Catkin desert-prince thrall",
+  "archetypeFamily": "aloof prince",
+  "twist": "A proud catkin desert prince who negotiates as an envoy and never bows his head.",
+  "personality": "proud, aloof, eloquent, dignified",
+  "expression": "a cool, level gaze with his chin held high",
+  "face": "a noble adult caracal face, smooth red-gold fur, a white chin and muzzle with fine black lines beside the nose, tall black-backed ears with long black tufts, a long elegant nose, deep amber eyes, long straight black hair falling behind his ears to his chest",
+  "body": "hunk",
+  "bodyText": "tall, graceful muscular furry build with broad shoulders and a narrow waist, red-gold fur, pale cream furry chest, short red-gold tail",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long desert robe",
+  "clothes": "a long loose sun-faded turquoise desert robe with wide sleeves, worn thin at the shoulders, its tarnished-gold hem torn and trailing threads, a plain sand-coloured cloth sash, loose desert-sand trousers, scuffed sandals",
+  "palette": [
+   [
+    "faded turquoise",
+    "#5f9593"
+   ],
+   [
+    "desert sand",
+    "#cdb487"
+   ],
+   [
+    "tarnished gold",
+    "#a98443"
+   ]
+  ],
+  "kit": "a rolled blank scroll closed with a plain wax seal",
+  "variant": "sealed scroll",
+  "work": "Negotiation: envoy, settling trade agreements with visiting merchants",
+  "disposition": "Captured noble",
+  "before": "A desert prince captured on a peace mission",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough iron manacles with faint gold scratches on both wrists, joined by a short chain, and a flat iron collar round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a sealed blank scroll",
+  "keepsake": "a turquoise signet ring on a cord"
+ }
+]

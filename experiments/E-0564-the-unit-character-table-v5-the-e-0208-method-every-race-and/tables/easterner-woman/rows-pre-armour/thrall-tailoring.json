@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-1",
+  "name": "Chinese wedding-dress maker thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A composed Chinese wedding-dress maker who steadies every nervous helper with a warm, teasing word.",
+  "personality": "composed, warm, teasing, capable",
+  "expression": "a calm, knowing half-smile with one brow slightly raised",
+  "face": "a Chinese face, a grown woman in her thirties; fair skin, a smooth oval face with high cheekbones, long almond-shaped deep brown eyes, a straight slim nose and full lips; glossy black hair swept into a low side chignon with one soft strand at the temple",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a clear waist, wide hips and soft strong thighs; fair, smooth shoulders and arms",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "mermaid gown",
+  "clothes": "a faded wine satin mermaid dress, close from the neckline to the knee and flaring into a scuffed, frayed hem, with short rose-beige capped sleeves, a structured boned bodice with a modest sweetheart neckline, worn antique-gold knotted fastenings down one side and a neat mended patch on the side seam; arms and collarbones show",
+  "palette": [
+   [
+    "faded wine",
+    "#7f3f4c"
+   ],
+   [
+    "rose beige",
+    "#cda795"
+   ],
+   [
+    "antique gold",
+    "#a88a4e"
+   ]
+  ],
+  "kit": "a round cloth pincushion full of pins, strapped to one wrist with a ribbon",
+  "variant": "wrist pincushion",
+  "work": "Tailoring: sews and fits gowns and fine clothes at the tailor's workshop",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Unruffled",
+  "before": "A wedding-dress maker with her own bridal shop",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a round cloth pincushion strapped to one wrist",
+  "keepsake": "a small red silk marriage knot pinned at her waist"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-2",
+  "name": "Japanese indigo-dyer thrall",
+  "archetypeFamily": "genki",
+  "twist": "A busy Japanese indigo dyer who sings at her vats and always finishes the last bolt.",
+  "personality": "bright, hard-working, tireless, friendly",
+  "expression": "a wide, open smile with eager eyes",
+  "face": "a Japanese face, a grown woman in her twenties; light tan skin, a heart-shaped face with a defined jaw, bright blue eyes under straight dark brows, a small straight nose and a wide, smiling mouth; navy-blue hair in a short ponytail with a blunt fringe",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and firm working arms; light tan midriff, shoulders and legs, her hands and forearms stained indigo blue",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless tabard pieced from long strips of dyed offcuts running from vat indigo to faded sky, covering the chest from a wide, shallow neckline and falling to uneven points at the upper thigh, the sides fully open and the back cut away to bare skin, belted at the waist with a plaited raw-cotton cord; brief raw-cotton shorts splashed with dye; bare arms, sides, legs and feet",
+  "palette": [
+   [
+    "vat indigo",
+    "#3f5580"
+   ],
+   [
+    "faded sky",
+    "#8ea6b8"
+   ],
+   [
+    "raw cotton",
+    "#d9cfb6"
+   ]
+  ],
+  "kit": "a long wooden dye paddle, its blade stained deep blue",
+  "variant": "dye paddle",
+  "work": "Tailoring: dyes and rinses bolts of cloth for the loom and laundry",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Earnest worker",
+  "before": "An indigo dyer in a busy river town",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "light",
+  "restraint": "She wears a single broad rough-hide collar, its front smooth and plain all the way round.",
+  "jobPiece": "a long wooden dye paddle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-3",
+  "name": "Korean sail-mender thrall",
+  "archetypeFamily": "gruff grump",
+  "twist": "A grumbling Korean sail mender who curses the thread, the light and whoever bought her.",
+  "personality": "grumpy, blunt, stubborn, skilled",
+  "expression": "a heavy scowl with a sideways, resentful glare",
+  "face": "a Korean face, a handsome grown woman in her late thirties; ruddy light tan skin, a broad face with wide cheekbones and full cheeks, dark narrow single-lidded eyes, thick straight brows and a firm, downturned mouth; dark red-brown hair pulled into a rough topknot with loose ends at the nape",
+  "body": "thick",
+  "bodyText": "heavy-set and soft, with a round belly, a full bust, broad hips and thighs and thick, strong forearms; ruddy light tan arms and calves",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a heavy, loose smock of old cream sailcloth reaching the shins, with a wide plain neck, sleeves pushed up past the elbows, big sea-grey patches and dark tar stains, tied at the waist with a tar-brown rope belt; forearms and lower calves show",
+  "palette": [
+   [
+    "old sailcloth",
+    "#c8bca0"
+   ],
+   [
+    "tar brown",
+    "#54453a"
+   ],
+   [
+    "sea grey",
+    "#7a8a8d"
+   ]
+  ],
+  "kit": "a rough hide palm guard on one hand and a thick curved sail needle threaded with waxed cord",
+  "variant": "sail needle",
+  "work": "Tailoring: stitches canvas, tents and heavy work cloth at the tailor's workshop",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "western",
+  "disposition": "Resentful",
+  "before": "A sail mender at a crowded fishing harbour",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "She wears a rough dark iron manacle on each wrist, joined by a short iron chain, with faded red rope burns round both forearms.",
+  "jobPiece": "a thick sail needle with a palm guard",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-4",
+  "name": "Japanese button-maker thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A timid Japanese button maker who avoids every quarrel but speaks up when others are wronged.",
+  "personality": "timid, conscientious, kind, quietly brave",
+  "expression": "a wary, anxious look with worried brows and lips pressed together",
+  "face": "a Japanese adult woman's face with pale fair skin, a soft oval shape tapering to a small rounded chin, a gently upturned nose, faint freckles across the cheekbones and thin straight brows; large, slightly downturned dark brown eyes; dark brown hair in a straight shoulder-length bob with blunt bangs, tucked behind one ear",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle; slim pale fair shoulders and arms",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long faded lilac linen smock to the ankles with a wide boat neck and elbow-length sleeves, patched at the hem and elbows, covered by a pinafore pieced from sewn offcut strips in button bone and soft moss, tied at the waist with a frayed moss cord; collarbones, forearms and bare feet show",
+  "palette": [
+   [
+    "faded lilac",
+    "#9c8aa8"
+   ],
+   [
+    "button bone",
+    "#ddd2bc"
+   ],
+   [
+    "soft moss",
+    "#77805a"
+   ]
+  ],
+  "kit": "a shallow wooden tray of carved horn buttons with a needle and thread",
+  "variant": "button tray",
+  "work": "Tailoring: sews buttons onto coats and mends worn clothes",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Fearful",
+  "before": "A button carver in a small market-town workshop",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "She wears a thin rawhide cord tied loosely round her neck, its ends hanging short at the side.",
+  "jobPiece": "a wooden tray of horn buttons",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-5",
+  "name": "Chinese blanket-weaver thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A steady Chinese blanket weaver from the army stores who works her loom in patient silence.",
+  "personality": "steady, quiet, patient, tough",
+  "expression": "a level, steady gaze with closed, unsmiling lips",
+  "face": "a Chinese face, a grown woman around thirty; light tan skin, a long face with a strong straight jaw and flat high cheekbones, black single-lidded eyes, straight black brows and a straight nose; black hair in one tight crown braid, with her forehead and ears clear",
+  "body": "slender",
+  "bodyText": "tall and straight-backed, with long legs, a narrow waist and lean muscle in the arms and shoulders; light tan neck and hands",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a thigh-length woven wool tunic in faded rust and wool-grey stripes, close in the body with narrow wrist-length sleeves and a frayed hem, belted tightly with a deep-brown cloth strip, over worn deep-brown cloth leggings patched at the knees; covered, with the lean build showing",
+  "palette": [
+   [
+    "faded rust",
+    "#94583f"
+   ],
+   [
+    "wool grey",
+    "#8f8a80"
+   ],
+   [
+    "deep brown",
+    "#4e4038"
+   ]
+  ],
+  "kit": "a smooth wooden weaver's shuttle wound with rust-red wool",
+  "variant": "weaving shuttle",
+  "work": "Tailoring: weaves blankets and plain cloth at the loom",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Enduring",
+  "before": "A blanket weaver for the army stores",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "She wears a rope cuff tied round each wrist with a long slack rope between them, and a broad flat collar of rough dark iron, its front smooth and plain all the way round.",
+  "jobPiece": "a wooden weaver's shuttle wound with wool",
+  "keepsake": ""
+ }
+]

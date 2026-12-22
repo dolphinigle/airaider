@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-1",
+  "name": "Catkin interrogator thrall",
+  "archetypeFamily": "brat",
+  "twist": "A smug catkin interrogator who smiles sweetly at frightened captives until they tell her everything.",
+  "personality": "smug, sharp-tongued, patient, cruel, sure of herself",
+  "expression": "a sweet, smug smile under narrowed eyes, one small fang showing",
+  "face": "a grown woman's heart-shaped face with pale skin, high cheekbones, a pointed chin and full lips; narrowed magenta eyes with slit pupils and long dark lashes; thin arched brows; magenta hair in short, tight drill curls that end at the jaw, with a side-swept fringe; tall black cat ears with a violet sheen",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; smooth pale skin; a whip-thin black cat tail with a violet sheen",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide coatee with striped hose",
+  "clothes": "a worn-out violet-black hide coatee, cracked at the elbows and seams, laced up the front to the throat with dull magenta cord, long tight sleeves and a short flared hem over the upper thighs; tight opaque hose striped in violet-black and ash white, darned at one knee; scuffed black ankle boots",
+  "palette": [
+   [
+    "violet black",
+    "#40334a"
+   ],
+   [
+    "dull magenta",
+    "#974a73"
+   ],
+   [
+    "ash white",
+    "#d5d0ca"
+   ]
+  ],
+  "kit": "a large iron ring of old cell keys",
+  "variant": "cell key ring",
+  "work": "Intimidation: questions new captives for the thrall master",
+  "disposition": "Menacing",
+  "before": "An interrogator in a city prison",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A thick, rough iron bracer is locked round each forearm, the two joined by a short heavy chain, and a dark iron collar with short blunt spikes sits round her neck.",
+  "jobPiece": "iron ring of cell keys",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-2",
+  "name": "Catkin warlord's-bodyguard thrall",
+  "archetypeFamily": "blind loyalist",
+  "twist": "An unquestioning catkin warlord's bodyguard who trains captives exactly as ordered and never doubts.",
+  "personality": "loyal, obedient, fearless, disciplined, blunt",
+  "expression": "a level, unwavering stare with a firm, closed mouth",
+  "face": "a grown woman's strong oval face with bronze skin, a square jaw, a straight nose and wide cheekbones; unwavering deep brown eyes with slit pupils under straight black brows; glossy black hair pulled into a tight topknot, its long tail falling behind her; rounded golden leopard ears with black spots",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle with firm shoulders, defined bare arms and strong thighs; smooth bronze skin; a long golden leopard tail with black spots",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a ragged dark ochre quilted vest, sleeveless and high-necked, strapped flat to the body with three dull black cloth bands, its stuffing showing at the frayed shoulders; dull black rough-cloth trousers bound close with strips from ankle to knee; arms bare; flat wrapped cloth shoes",
+  "palette": [
+   [
+    "dark ochre",
+    "#9a7438"
+   ],
+   [
+    "dull black",
+    "#393633"
+   ],
+   [
+    "faded red",
+    "#a14c3f"
+   ]
+  ],
+  "kit": "a plain wooden training staff, shoulder height, its grip wrapped in cord",
+  "variant": "wooden training staff",
+  "work": "Intimidation: trains captives in the Training Pit",
+  "disposition": "Blind loyalty",
+  "before": "A bodyguard sworn to a hill warlord",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A plain band of rough hide is tied round her left wrist.",
+  "jobPiece": "wooden training staff",
+  "keepsake": "a faded red cloth clan armband round her right upper arm"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-3",
+  "name": "Catkin dungeon-turnkey thrall",
+  "archetypeFamily": "gruff grump",
+  "twist": "A grumpy catkin turnkey who growls at new captives and complains about every cold corridor.",
+  "personality": "grumpy, blunt, stubborn, bitter, dependable",
+  "expression": "a deep scowl with knitted brows and a jutting lower lip",
+  "face": "a mature adult woman's broad, handsome face with fair ruddy skin, red-flushed cheeks, a short strong nose and a full mouth; scowling moss-green eyes with slit pupils under thick red-brown brows; a thick mass of frizzy red-brown hair spilling to the collarbones from under a loose hood; small, wide-set, smoky grey Persian ears with long tufts, standing clear through slits in the hood",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, with sturdy forearms; fair skin, ruddy at the knuckles and elbows; a thick, shaggy smoky grey tail",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a bulky mouse-brown wool gown to mid-shin with a loose attached hood, patched in cold grey at the elbows and hem, the wide sleeves shoved up above the elbows; a wide moss-green cloth girdle wound tight at the waist; thick grey footwraps in worn wooden clogs",
+  "palette": [
+   [
+    "mouse brown",
+    "#7c6a5a"
+   ],
+   [
+    "cold grey",
+    "#969996"
+   ],
+   [
+    "moss",
+    "#66704c"
+   ]
+  ],
+  "kit": "a heavy iron lantern with a ring handle and a lit candle inside",
+  "variant": "iron lantern",
+  "work": "Intimidation: keeps new captives in line on the thrall master's night rounds",
+  "disposition": "Resentful",
+  "before": "A turnkey in an old castle dungeon",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A heavy iron cuff, rough and dark, is locked round each ankle over the footwraps, with no chain between them.",
+  "jobPiece": "iron lantern",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-4",
+  "name": "Catkin penal-warden thrall",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A rigid catkin penal-colony warden who now drills captives to the same standards she follows herself.",
+  "personality": "strict, orderly, hard-working, fair, proud",
+  "expression": "a stern, measuring look with one brow slightly raised",
+  "face": "a grown woman's long, elegant face with light olive skin, hollow cheeks, a narrow high-bridged nose and thin, well-shaped lips; piercing blue, slightly slanted eyes with slit pupils; neat dark brows; dark brown hair braided tightly and coiled into a smooth bun at the back of the head; large, pointed dark-brown Siamese ears",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle; smooth light olive skin; a slim, straight dark-brown tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "warden's tunic-dress",
+  "clothes": "a worn-out warden's tunic-dress in faded sand wool, cut close from shoulder to a narrow knee-length hem, with a stiff stand collar and cuffs faced in steel blue, two buttoned chest pockets, one mismatched horn button and neat darns at the elbows; a hard, cracked dark-brown belt; opaque steel-blue stockings and scuffed brown laced boots",
+  "palette": [
+   [
+    "warden sand",
+    "#bda77c"
+   ],
+   [
+    "belt brown",
+    "#573e2c"
+   ],
+   [
+    "steel blue",
+    "#64798e"
+   ]
+  ],
+  "kit": "a short, slim wooden pointer with a worn grip",
+  "variant": "wooden pointer",
+  "work": "Intimidation: drills captives in order and posture for the thrall master",
+  "disposition": "Earnest worker",
+  "before": "The warden of a desert penal colony",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "short wooden pointer",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-5",
+  "name": "Catkin debt-enforcer thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A cold catkin debt enforcer who states the consequences once and always carries them out.",
+  "personality": "cold, direct, practical, unforgiving, controlled",
+  "expression": "a flat, unblinking stare with a still mouth",
+  "face": "a grown woman's sculpted face with deep brown skin, high sharp cheekbones, a broad soft nose and full lips; unblinking ice-blue, hooded eyes with slit pupils; straight silver brows; sleek silver hair in a sharp angled bob, short at the nape and longer at the chin, parted at the side; smooth grey cat ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a firm narrow waist and round hips, with smooth, strong bare arms; deep brown skin; a smooth, sleek grey tail",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a ragged ash-black draped vest, sleeveless, its two frayed front panels crossed low over tight bone-coloured chest bindings and tucked into a bruised-blue cloth sash; a long ash-black skirt with a torn hem, split up one side to mid-thigh over short dark breeches; arms bare; flat cord sandals",
+  "palette": [
+   [
+    "ash black",
+    "#3e3d3f"
+   ],
+   [
+    "bone",
+    "#cabfa5"
+   ],
+   [
+    "bruised blue",
+    "#56637b"
+   ]
+  ],
+  "kit": "a long bone-coloured tally cord tied with rows of knots",
+  "variant": "knotted tally cord",
+  "work": "Intimidation: warns and punishes unruly captives for the thrall master",
+  "disposition": "Cold",
+  "before": "A debt enforcer for a harbour moneylender",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron manacle is locked round each wrist, the two joined by a chain, and a broad flat iron collar sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "knotted tally cord",
+  "keepsake": ""
+ }
+]

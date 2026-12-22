@@ -1,0 +1,163 @@
+[
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-1",
+  "name": "Chinese melon-hammer gatekeeper",
+  "archetypeFamily": "gentle giant",
+  "twist": "A giant, kindly Chinese gatekeeper who swings a great melon-headed hammer only when words fail.",
+  "personality": "kind, patient, steady, protective",
+  "expression": "a warm, closed-mouth smile with calm eyes",
+  "face": "a Chinese face with light tan skin, broad and strong-boned, wide cheekbones, a broad straight nose, thick straight brows, kind single-lidded black eyes, a broad short black beard, black hair in a neat topknot tied with a red cord",
+  "body": "bara",
+  "bodyText": "towering bara build, huge rounded shoulders, a deep chest, sculpted abs and thick arms, light tan skin all over",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "mirror armour over mail",
+  "clothes": "two large rounded gilt chest mirrors strapped over a grey mail shirt that sits close on his broad chest, thick padded cinnabar-red sleeves gathered into gilt forearm guards, a wide red waist sash under a gilt belt plate, a split grey mail skirt guard edged in red over loose dark red trousers, sturdy black cloth boots",
+  "palette": [
+   [
+    "gilt",
+    "#cfa545"
+   ],
+   [
+    "cinnabar",
+    "#bf3a2b"
+   ],
+   [
+    "grey mail",
+    "#868b90"
+   ]
+  ],
+  "kit": "a long-hafted war hammer with a huge round, ribbed gilt-iron head shaped like a melon, its red-lacquered wooden haft capped in iron",
+  "variant": "melon-headed hammer",
+  "work": "Leadership: drill trainer who teaches new recruits to stand watch and hold a line",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-2",
+  "name": "Japanese ship-cutting sword brawler",
+  "archetypeFamily": "bad boy",
+  "twist": "A reckless Japanese dock brawler who fights with a ship-cutting sword and laughs at the odds.",
+  "personality": "reckless, cocky, fearless, loyal to his crew",
+  "expression": "a wide, mocking grin with one brow raised",
+  "face": "a Japanese face with light tan skin, a sharp jaw, a straight narrow nose, high cheekbones, slanted mocking brown eyes under dark angled brows, bleached blond spiky hair with dark roots, small silver hoops in both ears",
+  "body": "hunk",
+  "bodyText": "muscular hunk build with a firm chest, cut abs and strong rope-hauler's arms, light tan skin, a bold blue tattoo of rolling waves over the chest and one shoulder",
+  "mark": "tattoo: rolling blue waves over the bare chest and one shoulder",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, one-armed kimono",
+  "clothes": "a short wave-blue kimono with a sunset-pink lining worn on one arm only, the other half hanging down behind his hip, his tattooed chest, shoulder and arm bare, a wide sunset-pink belly wrap wound snugly round his waist, tight black trousers, black shin wraps and straw sandals",
+  "palette": [
+   [
+    "wave blue",
+    "#2a4fa0"
+   ],
+   [
+    "sunset pink",
+    "#ee7d8c"
+   ],
+   [
+    "black",
+    "#1d1a20"
+   ]
+  ],
+  "kit": "an oversized single-edged ship-cutting greatsword with a broad, slightly curved steel blade and a long grip wrapped in black cord",
+  "variant": "ship-cutting greatsword",
+  "work": "Crafting: saws ship planks and twists heavy rope in the crafting workshop",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-3",
+  "name": "Korean great-axe veteran",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A tired Korean axeman who has outlived every banner and still turns up for the fight.",
+  "personality": "weary, dry, blunt, dependable",
+  "expression": "a flat, bored look with a faint crooked smirk",
+  "face": "a Korean face with fair skin, long and ruggedly handsome, a high-bridged nose, hollow cheeks, a strong unshaven jaw, heavy straight brows, one bored single-lidded brown eye, the right eye scarred shut under an old healed cut, shaggy dark grey hair falling round his ears",
+  "body": "hunk",
+  "bodyText": "hard, seasoned hunk build with broad shoulders, a solid chest and thick forearms, fair skin",
+  "mark": "eye: right eye scarred shut under an old healed cut",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight tunic straining over the chest and arms",
+  "clothes": "a tight pewter-blue wool tunic stretched over his chest and upper arms, with a high dark wool collar and dark wool bands at the hem and cuffs, a wide plain iron belt cinched at the waist, fitted dark wool trousers, heavy dark hide boots topped with thick rust-orange fox fur, dark hide forearm wraps",
+  "palette": [
+   [
+    "pewter blue",
+    "#64798c"
+   ],
+   [
+    "fox fur",
+    "#b46a38"
+   ],
+   [
+    "dark wool",
+    "#35302e"
+   ]
+  ],
+  "kit": "a broad two-handed great axe with one wide, plain steel blade, a worn ash haft and a grip bound in dark hide",
+  "variant": "broad great axe",
+  "work": "Mining: breaks and hauls building stone at the quarry face",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-4",
+  "name": "Chinese nine-ring cleaver charger",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A hot-headed Chinese who charges first with a giant ringed cleaver and shouts his friends' names.",
+  "personality": "hot-headed, brave, loud, big-hearted",
+  "expression": "a fierce, open-mouthed battle grin",
+  "face": "a Chinese face with light tan skin, a square clean-shaven jaw, a short strong nose, bold upswept dark brows, fierce upturned gold eyes, crimson hair pulled into a high spiky tail with loose spikes over his forehead",
+  "body": "bara",
+  "bodyText": "massive bara build with a heavy chest, sharply sculpted abs, broad back and powerful arms, light tan skin",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with breeches and one armoured arm",
+  "clothes": "a verdigris-green bronze arm guard of overlapping dragon scales covering one arm from shoulder to wrist, held by a single dark copper strap across his bare chest, his other arm bare with a dark copper wristband, a broad dark copper belt with nothing hanging from it, tight scarlet wool breeches, verdigris scaled greaves over dark brown boots",
+  "palette": [
+   [
+    "scarlet",
+    "#ee3a1c"
+   ],
+   [
+    "verdigris",
+    "#3f9c8c"
+   ],
+   [
+    "dark copper",
+    "#5c2f1c"
+   ]
+  ],
+  "kit": "a giant two-handed cleaver with a wide, heavy steel blade, nine copper rings set along its thick back edge, and a long grip wrapped in scarlet cloth",
+  "variant": "nine-ring great cleaver",
+  "work": "Smithing: hammers out heavy blades and axe heads at the forge",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "dragonkin",
+  "lowerGarment": "tight scarlet wool breeches"
+ }
+]

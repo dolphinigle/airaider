@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-1",
+  "name": "Desert screen-carver thrall",
+  "archetypeFamily": "schemer",
+  "twist": "A polite Desert screen carver who serves sweetly and quietly learns every secret of the house.",
+  "personality": "polite, observant, patient, quietly ambitious",
+  "expression": "a soft, sweet smile with knowing eyes",
+  "face": "a Desert face, fair skin, long sleek black hair gathered in a loose low knot at the nape, almond-shaped amber eyes lined with kohl, high arched brows, a straight fine nose, full lips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; fair smooth skin on the shoulders and arms",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "robe with a cleavage window and side slit",
+  "clothes": "faded plum ankle-length carver's robe, scuffed and mended at the cuffs, a deep V neckline to the breastbone over a laced plum under-bodice, a dusty gold cloth sash, a side slit to mid-thigh, sandalwood-brown sandals",
+  "palette": [
+   [
+    "faded plum",
+    "#7a4d6a"
+   ],
+   [
+    "sandalwood",
+    "#b48a5e"
+   ],
+   [
+    "dusty gold",
+    "#b89b5a"
+   ]
+  ],
+  "kit": "a carved wooden lattice screen panel with a star pattern, a small carving knife in the sash",
+  "variant": "lattice screen panel",
+  "work": "Crafting: carves wooden lattice screens and window panels in the workshop",
+  "heritage": "desert",
+  "skin": "fair",
+  "dress": "southern",
+  "disposition": "Schemer",
+  "before": "a fine screen carver for a merchant's mansion",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "Rough rawhide cuffs tied with cord on both wrists, snug over her slim forearms, no chain between them.",
+  "jobPiece": "a carved wooden lattice panel",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-2",
+  "name": "Island mat-weaver thrall",
+  "archetypeFamily": "sweetheart",
+  "twist": "A gentle Island mat weaver who joined the household gladly and weaves for everyone at its table.",
+  "personality": "gentle, devoted, generous, cheerful",
+  "expression": "a warm, open smile with soft eyes",
+  "face": "a Polynesian islander face, tanned golden skin, shoulder-length springy brown curls tucked behind one ear, soft round brown eyes, broad soft nose, full cheeks, a wide warm mouth",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; tanned golden shoulders and arms",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "ankle-length palm-fibre cloth tube dress in pale straw, knotted over one shoulder with a woven shoulder tie, the other shoulder bare, a dull green braided sash at the waist, frayed hem",
+  "palette": [
+   [
+    "palm straw",
+    "#c9b27c"
+   ],
+   [
+    "dull green",
+    "#6f7d5e"
+   ],
+   [
+    "bone",
+    "#e0d6c0"
+   ]
+  ],
+  "kit": "a rolled woven palm mat with a diamond weave pattern",
+  "variant": "palm mat",
+  "work": "Crafting: weaves palm-fibre mats and baskets for the household",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Devoted",
+  "before": "a village mat weaver for her clan's longhouse",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A plain rope belt round her waist with a small blank wooden tag hanging at the hip.",
+  "jobPiece": "a rolled woven palm mat",
+  "keepsake": "a woven bracelet of small dried white flowers"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-3",
+  "name": "Tribal bowl-carver thrall",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A shut-in Tribal bowl carver who loves fine grain and hides when visitors come.",
+  "personality": "shy, absorbed, meticulous, quietly passionate",
+  "expression": "a shy sideways glance, a faint blush",
+  "face": "a Tribal face, warm brown skin, a short rounded natural afro, large shy dark eyes under long lashes, a broad soft nose, high rounded cheekbones, a small full mouth",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle; smooth warm brown arms",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted work tunic and close trousers",
+  "clothes": "patched snug faded teak carver's tunic to the hip, long close sleeves, a dusty teal panel down the front with tool loops holding small gouges, close cream trousers patched at the knee, wrapped ankles",
+  "palette": [
+   [
+    "faded teak",
+    "#8a6343"
+   ],
+   [
+    "dusty teal",
+    "#5b8381"
+   ],
+   [
+    "cream",
+    "#e3d9c3"
+   ]
+  ],
+  "kit": "a smooth round carved wooden bowl with a fine swirling grain, a small hooked gouge",
+  "variant": "turned bowl",
+  "work": "Crafting: carves wooden bowls and woodenware in the workshop",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Shy",
+  "before": "a bowl carver who rarely left her hut",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a carved wooden bowl",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-4",
+  "name": "Indian sandalwood-carver thrall",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A theatrical Indian sandalwood carver who names every small box a vessel of ancient fate.",
+  "personality": "theatrical, proud, imaginative, intense",
+  "expression": "a dramatic narrow-eyed smirk",
+  "face": "an Indian face, tanned skin, long glossy black hair in a high tail tied with a violet ribbon, large dark eyes heavily lined, sharp arched brows, a straight nose, a full curved mouth",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs; tanned smooth skin on the arms and shoulders",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "black-dyed sleeveless tunic with a ragged plunging neckline over a dark band top, a cord belt, a ragged faded violet split skirt to the ankle with shorts beneath, bare arms",
+  "palette": [
+   [
+    "dull black",
+    "#3a3638"
+   ],
+   [
+    "faded violet",
+    "#6c5a7e"
+   ],
+   [
+    "ash",
+    "#8d877f"
+   ]
+  ],
+  "kit": "a small carved sandalwood box with a lotus lid",
+  "variant": "sandalwood box",
+  "work": "Crafting: carves small sandalwood boxes and caskets",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Dramatic",
+  "before": "a bazaar box carver who told fortunes",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "Her wrists roped together with rough cord and a short slack length, a rawhide cord collar tied snug round her neck.",
+  "jobPiece": "a carved sandalwood box",
+  "keepsake": "a violet hair ribbon"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-5",
+  "name": "Mediterranean siege-carpenter thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A weary Mediterranean siege carpenter who shapes plain planks now and rarely looks up.",
+  "personality": "weary, silent, hardworking, withdrawn",
+  "expression": "a tired, lowered gaze, mouth set",
+  "face": "a Mediterranean face, light olive skin, chin-length dark brown hair cropped rough and uneven, tired grey-green deep-set eyes, a strong straight nose, dark heavy brows, a firm jaw",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, strong thighs; light olive arms, shoulders and midriff",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped vest over low breeches",
+  "clothes": "torn faded hide sapper's vest laced at the front and cut to the ribs, midriff bare, low scuffed mud-grey breeches on a plain belt, tarnished iron buckles, worn ankle boots",
+  "palette": [
+   [
+    "faded hide",
+    "#8a6e52"
+   ],
+   [
+    "mud grey",
+    "#6b675e"
+   ],
+   [
+    "tarnished iron",
+    "#59606a"
+   ]
+  ],
+  "kit": "a cooper's adze with a worn ash handle",
+  "variant": "cooper's adze",
+  "work": "Crafting: shapes planks and staves in the workshop",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Broken will",
+  "before": "a legion sapper who built siege towers",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Her ankles chained together with a short dark iron chain between rough fetters, a broad flat iron collar round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a cooper's adze",
+  "keepsake": ""
+ }
+]

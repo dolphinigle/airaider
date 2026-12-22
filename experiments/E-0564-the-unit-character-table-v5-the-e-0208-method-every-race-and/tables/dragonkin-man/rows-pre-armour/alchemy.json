@@ -1,0 +1,188 @@
+[
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-1",
+  "name": "Dragonkin tonic brewer",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A contemptuous dragonkin who calls noble tonics coloured water and brews honest medicine for soldiers.",
+  "personality": "scornful, blunt, principled, secretly caring",
+  "expression": "a curled lip and one raised brow ridge",
+  "face": "a handsome adult dragon face with dark teal scales and a yellow lower jaw and throat, a strong angular snout, heavy brow ridges, twisted dark horns of uneven length, short spines along the jaw, narrow acid-yellow eyes; no head hair, smooth scales over his crown",
+  "body": "bara",
+  "bodyText": "massive bara build with a deep scaled chest, sculpted abs, thick arms and a broad muscled back, dark teal scales with a yellow chest and belly, heavy teal tail",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutouts, deep chest keyhole and bare back",
+  "clothes": "a stained teal sleeveless smock with a high buttoned throat, a deep keyhole baring his yellow scaled chest and an open back, belted at the waist with black-brown leather, acid-yellow stitching along every edge, straight black-brown trousers and sturdy ankle boots",
+  "palette": [
+   [
+    "stained teal",
+    "#1f6b70"
+   ],
+   [
+    "acid yellow",
+    "#d6e03f"
+   ],
+   [
+    "black brown",
+    "#2c211c"
+   ]
+  ],
+  "kit": "a long-necked glass retort of bright yellow tonic, with two round corked flasks on his belt",
+  "variant": "glass retort",
+  "work": "alchemy: brews strengthening tonics and fever medicine for the soldiers in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-2",
+  "name": "Dragonkin lamp-oil seller",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold dragonkin, once a siege-camp oil boiler, who sells lamp oil to either army.",
+  "personality": "cold, businesslike, controlled, unsentimental",
+  "expression": "a flat, level stare with a closed mouth",
+  "face": "a hard, handsome adult dragon face with matt plum-grey scales and a buff lower jaw, a square blunt snout, a straight heavy brow, high flat cheek plates, short blunt charcoal horns, cold pale blue eyes; no head hair, close flat scales over his crown",
+  "body": "hunk",
+  "bodyText": "tall, hard hunk build with square shoulders, a firm scaled chest, flat defined abs and strong thighs, matt plum-grey scales with a buff chest and belly, thick blunt-ended tail",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-piece work hide with waist corset",
+  "clothes": "a one-piece waxed-grey work hide fitted close from shoulders to ankles, with long tight sleeves and a low square neckline showing his buff scaled collar and upper chest, a broad violet hide corset laced at the front round his waist, short violet gloves, tall night-blue boots",
+  "palette": [
+   [
+    "waxed grey",
+    "#8b8f84"
+   ],
+   [
+    "glove violet",
+    "#6a2c91"
+   ],
+   [
+    "night",
+    "#191d2b"
+   ]
+  ],
+  "kit": "a wide copper funnel and three square glass flasks of clear golden lamp oil in a leather carrier",
+  "variant": "copper oil funnel",
+  "work": "alchemy: boils, strains and bottles lamp oil in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-3",
+  "name": "Dragonkin love-potion seller",
+  "archetypeFamily": "sly rogue",
+  "twist": "A sly, quick-tongued dragonkin who sells love potions that are mostly cinnamon and confidence.",
+  "personality": "sly, charming, quick-witted, shameless",
+  "expression": "a crooked, knowing smile",
+  "face": "a lively, good-looking adult dragon face with glossy cinnamon scales and a cream muzzle underside and throat, a slim tapered snout, arched brows, rakish dark brown horns swept back close to the head, sly green eyes; chin-length auburn hair growing from his crown between the horns, parted to one side and tucked behind one horn",
+  "body": "lean",
+  "bodyText": "lean, wiry build with a narrow waist, light defined muscle and long legs, glossy cinnamon scales with a cream chest and belly, long slim whip-like tail",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted waistcoat and slim trousers",
+  "clothes": "a narrow raspberry waistcoat buttoned tight over his lean waist, a fitted shirt in pale cream and raspberry stripes with sleeves gathered by moss-green garters, a loosely knotted raspberry neck ribbon, slim moss-green trousers and pointed brown shoes",
+  "palette": [
+   [
+    "raspberry",
+    "#c02d62"
+   ],
+   [
+    "pale stripe",
+    "#f3dcd0"
+   ],
+   [
+    "moss green",
+    "#5a6b35"
+   ]
+  ],
+  "kit": "a folding wooden potion case with rows of small heart-shaped pink bottles and a bundle of cinnamon sticks",
+  "variant": "folding potion case",
+  "work": "alchemy: mixes spiced cordials and love potions in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-4",
+  "name": "Dragonkin perfumed-soap maker",
+  "archetypeFamily": "showman",
+  "twist": "A grand dragonkin soap maker who whips up perfumed foam for market crowds and bows deeply.",
+  "personality": "grand, generous, confident, playful",
+  "expression": "a broad, dazzling grin",
+  "face": "a striking adult dragon face with shimmering green-gold scales and a bright gold jaw and throat, a long proud snout, bold cheek frills, a tall fan of five golden crown horns, sparkling orange eyes; no head hair, gleaming scales over his crown",
+  "body": "bara",
+  "bodyText": "towering bara build with a huge scaled chest, sculpted abs, round shoulders and powerful calves, shimmering green-gold scales with a polished gold chest and belly, thick tail with a small fan of fins at the tip",
+  "mark": "",
+  "heightCm": 195,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "ribbon harness over a bare torso",
+  "clothes": "wide orange ribbons crossed over his bare gold scaled chest and tied in a large bow at the back, mint-green ribbon cuffs on both wrists, fitted soap-cobalt cotton knee breeches rolled at the hem, a plain mint belt with nothing hanging from it, bare clawed feet",
+  "palette": [
+   [
+    "soap cobalt",
+    "#2340c9"
+   ],
+   [
+    "mint foam",
+    "#39d07a"
+   ],
+   [
+    "ribbon orange",
+    "#ff7a1f"
+   ]
+  ],
+  "kit": "a long-handled wooden soap whisk thick with mint-green foam, and a tray of shell-shaped soap moulds",
+  "variant": "long soap whisk",
+  "work": "alchemy: boils, perfumes and moulds soap in the alchemy workshop",
+  "lowerGarment": "fitted soap-cobalt cotton knee breeches rolled at the hem"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-5",
+  "name": "Dragonkin cough-syrup apothecary",
+  "archetypeFamily": "daddy",
+  "twist": "A fatherly dragonkin who brews winter cough syrup and reminds everyone to wear their scarves.",
+  "personality": "fatherly, warm, attentive, steady",
+  "expression": "a soft, crinkle-eyed smile",
+  "face": "a warm, handsome adult dragon face with matt maroon scales and a tan muzzle underside and throat, a broad rounded snout, full cheeks, a short beard-like row of tan chin spines, thick ivory horns curled beside his head, crinkled amber eyes; no head hair, smooth scales over his crown",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, wide shoulders and heavy forearms, matt maroon scales with a tan chest and belly, stout heavy tail",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "apothecary's coat",
+  "clothes": "a roomy caramel wool apothecary's coat to the knee with big square pockets and wide turned-back cuffs, closed over his round belly with large milk-white buttons, a thick knitted red scarf wrapped twice round his neck, loose milk-white trousers and soft brown boots",
+  "palette": [
+   [
+    "caramel",
+    "#c68a4a"
+   ],
+   [
+    "knit red",
+    "#b83a36"
+   ],
+   [
+    "milk glass",
+    "#e4ece8"
+   ]
+  ],
+  "kit": "a small lidded enamel kettle of dark red syrup and a long-handled wooden spoon, with milk-glass bottles in his coat pockets",
+  "variant": "enamel syrup kettle",
+  "work": "alchemy: simmers and bottles winter cough syrup in the alchemy workshop"
+ }
+]

@@ -1,0 +1,207 @@
+[
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-1",
+  "name": "Nordic romance-loving scribe",
+  "archetypeFamily": "hero otaku",
+  "twist": "A starry-eyed Nordic scribe who copies knightly romances and knows every hero by heart.",
+  "personality": "enthusiastic, warm, dreamy, talkative, loyal",
+  "expression": "wide, delighted smile with shining eyes",
+  "face": "a Nordic face, rosy fair skin, broad high cheekbones, full flushed cheeks, a short straight nose, a thick curly mop of light blond hair, a soft short blond beard, shining blue eyes behind round brass spectacles",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick arms and heavy shoulders, rosy fair skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the arms and belly, knightly",
+  "clothes": "tight heraldic-blue quilted doublet straining over his arms and round belly, sewn with small lemon-yellow badges of lions, towers and swords, a small white collar, blue-and-lemon striped hose, ink-brown belt and ankle boots",
+  "palette": [
+   [
+    "heraldic blue",
+    "#2f55c4"
+   ],
+   [
+    "lemon",
+    "#f3dc5a"
+   ],
+   [
+    "ink brown",
+    "#4b372c"
+   ]
+  ],
+  "kit": "a long goose quill and a thick brown leather hero book with painted pictures of knights",
+  "variant": "quill and picture-book",
+  "work": "Lore: scribe who copies and illustrates the library's books",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "western",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-2",
+  "name": "Slavic scroll archivist",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A strict Slavic archivist who keeps every scroll in order and forgives no smudge.",
+  "personality": "strict, precise, proud, composed",
+  "expression": "cool, appraising look with one brow slightly raised",
+  "face": "a Slavic face, very pale skin, high sharp cheekbones, a long narrow nose, a fine clean-shaven jaw, thin dark brows, straight black hair tied low at the nape, cool grey eyes behind thin silver-rimmed spectacles",
+  "body": "slender",
+  "bodyText": "tall and slender, long limbs, a narrow waist, light lean muscle, very pale skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "archivist's coat",
+  "clothes": "ankle-length periwinkle archivist's coat with a high stiff collar and one straight row of covered buttons, parchment-coloured linen sleeve covers to the elbow, a seal-green sash at the waist, narrow dark trousers, polished black shoes",
+  "palette": [
+   [
+    "periwinkle",
+    "#8f95d6"
+   ],
+   [
+    "parchment",
+    "#efe6c4"
+   ],
+   [
+    "seal green",
+    "#1f7a3f"
+   ]
+  ],
+  "kit": "a long cylindrical leather scroll case, sticks of green sealing wax and a brass seal stamp",
+  "variant": "scroll case, seals",
+  "work": "Lore: archivist who sorts, seals and stores the library's scrolls",
+  "heritage": "slavic",
+  "skin": "very fair",
+  "dress": "northern",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-3",
+  "name": "Nordic map-guardian warrior",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A quiet Nordic warrior who guards the old maps and answers questions in few words.",
+  "personality": "quiet, steady, watchful, dependable",
+  "expression": "calm, level gaze with a closed mouth",
+  "face": "a Nordic face, fair skin, a strong square jaw, a high-bridged straight nose, heavy brows over deep-set blue-grey eyes, long silver-blond hair worn half up, a short well-kept silver-blond beard",
+  "body": "bara",
+  "bodyText": "massive sculpted muscle, very broad shoulders, thick chest and cut abs, fair skin with a light dusting of blond chest hair",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "layered robe with mantle",
+  "clothes": "layered deep-teal wool robe falling to the ankles, crossed high at the chest, a belt of linked silver leaves, a long moon-silver over-mantle hanging open from his broad shoulders, umber leather forearm wraps and soft umber boots",
+  "palette": [
+   [
+    "deep teal",
+    "#17606b"
+   ],
+   [
+    "moon silver",
+    "#cfd8dc"
+   ],
+   [
+    "warm umber",
+    "#7b5a41"
+   ]
+  ],
+  "kit": "a great umber leather-bound atlas of painted maps with silver corners, and a silver compass on a cord",
+  "variant": "atlas and compass",
+  "work": "Lore: curator who keeps and repairs the library's map collection",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "elven",
+  "bodyHair": "light"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-4",
+  "name": "Slavic folk-tale keeper",
+  "archetypeFamily": "ancient sage",
+  "twist": "A wise old Slavic who keeps folk tales alive and welcomes every curious visitor.",
+  "personality": "wise, welcoming, patient, good-humoured",
+  "expression": "knowing, crinkle-eyed smile",
+  "face": "a handsome old Slavic face, weathered fair skin, broad cheekbones, a strong hooked nose, deep laugh lines, bushy grey brows over bright hazel eyes, long loose grey-white hair, a long tangled grey-white beard with a few bone beads in it",
+  "body": "mature",
+  "bodyText": "a fit older man's build, firm broad chest and sinewy arms, weathered fair skin under thick grey chest and belly hair",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, shaman coat",
+  "clothes": "knee-length wolf-brown hide shaman coat with shaggy fur trim, hanging open over his bare hairy chest, rows of bone beads stitched along the cuffs and hem, a short bone-bead necklace, a berry-violet woven belt, loose brown wool trousers and fur-topped boots",
+  "palette": [
+   [
+    "bone bead",
+    "#e8dcbf"
+   ],
+   [
+    "wolf brown",
+    "#6a5140"
+   ],
+   [
+    "berry violet",
+    "#7c3a78"
+   ]
+  ],
+  "kit": "a thick bundle of knotted memory cords in violet and bone-white, hung with small carved animals",
+  "variant": "knotted memory cords",
+  "work": "Lore: curator who keeps the old tales and tells them to visitors",
+  "heritage": "slavic",
+  "skin": "fair, weathered",
+  "dress": "wolfkin",
+  "bodyHair": "standard"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-5",
+  "name": "Nordic teahouse keeper",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A sweet Nordic teahouse keeper who listens to travellers and writes their stories down.",
+  "personality": "sweet, attentive, gentle, sincere",
+  "expression": "soft, open smile with a faint blush",
+  "face": "a Nordic man's face, fair skin with freckles across the nose and cheeks, wide cheekbones, a firm clean-shaven jaw, a soft full mouth, pale strawberry-blond hair cut to the chin and tucked behind one ear, round clear blue eyes",
+  "body": "hunk",
+  "bodyText": "fit, well-cut muscle, firm chest, rounded shoulders, a trim waist, fair skin with freckled shoulders",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-the-shoulder kimono",
+  "clothes": "soft peach kimono with a faint celadon leaf pattern, slipped off one shoulder to bare half his chest, tied with a wide celadon sash, slim cream under-trousers showing below the hem, rosewood-brown wooden sandals",
+  "palette": [
+   [
+    "soft peach",
+    "#f7c3a0"
+   ],
+   [
+    "celadon",
+    "#9cc5ac"
+   ],
+   [
+    "rosewood",
+    "#7d3a35"
+   ]
+  ],
+  "kit": "a round celadon teapot, a slim rosewood writing brush and a fold of blank paper",
+  "variant": "teapot and brush",
+  "work": "Lore: barkeep of the teahouse who serves travellers and records their stories",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "eastern",
+  "bodyHair": "none"
+ }
+]

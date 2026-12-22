@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-1",
+  "name": "Desert bellows-worker thrall",
+  "archetypeFamily": "lusty",
+  "twist": "A bold, flushed Desert bellows worker who loves the forge heat and the strong smiths around her.",
+  "personality": "bold, flirtatious, warm, playful, shameless",
+  "expression": "flushed cheeks, a wide teasing smile, eyes half-lidded",
+  "face": "a Desert face with warm tanned skin, long wavy dark auburn hair tied high with a rag and falling down her back, honey-brown eyes, a slim slightly hooked nose, full lips and cheeks flushed pink",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, tanned shoulders and arms bare and shining with forge sweat",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a soot-streaked sleeveless sackcloth vest laced loosely and low at the front with twine, a narrow charcoal cloth band wrapped snug beneath it, ragged charcoal knee trousers tied with a rope belt, bare tanned arms and calves, bare feet",
+  "palette": [
+   [
+    "soot sack",
+    "#8c8170"
+   ],
+   [
+    "charcoal",
+    "#43403e"
+   ],
+   [
+    "copper",
+    "#b06a3c"
+   ]
+  ],
+  "kit": "a goatskin forge bellows with wooden handles",
+  "variant": "goatskin bellows",
+  "work": "Smithing: working the bellows and feeding charcoal to the forge fire",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Charmer",
+  "before": "Pumped the bellows at a desert caravan forge",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "A thin rawhide cord collar sits close round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a goatskin forge bellows",
+  "keepsake": "a worn copper coin on a cord at her throat"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-2",
+  "name": "Island nail-smith thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A relaxed Island nail smith who works the bellows with an easy smile and looks after every young helper.",
+  "personality": "warm, teasing, unhurried, capable",
+  "expression": "a lazy, knowing half-smile with soft eyes",
+  "face": "A Polynesian islander face: sun-tanned golden-brown skin, a broad soft nose, wide full lips, rounded high cheekbones, warm brown eyes under heavy lashes; long wavy brown hair tied high in a loose, falling tail, a small coral bead earring in one ear",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs; sun-tanned shoulders and soft golden-brown arms",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "rags, open shirt and sarong",
+  "clothes": "a sleeveless smoke-grey sailcloth shirt, unlaced to the breastbone and knotted under the bust, showing cleavage and a strip of belly, over a low hide-brown wrapped sarong skirt to mid-calf, frayed at the hem and tied at one hip",
+  "palette": [
+   [
+    "smoke grey",
+    "#6f6d6a"
+   ],
+   [
+    "hide brown",
+    "#7b5b40"
+   ],
+   [
+    "washed coral",
+    "#c9856f"
+   ]
+  ],
+  "kit": "a pair of long iron forge tongs",
+  "variant": "nail-header tongs",
+  "work": "Smithing: nail smith at the forge, heading nails and working the bellows",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Unruffled",
+  "before": "A harbour nail smith for island boatbuilders",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a pair of forge tongs",
+  "keepsake": "a washed-coral bead earring"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-3",
+  "name": "Tribal iron-smelter thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "A glaring Tribal iron smelter who frightens the apprentices and melts over small animals.",
+  "personality": "gruff, intimidating, secretly tender, watchful",
+  "expression": "a deep glower under heavy brows",
+  "face": "A Tribal face: deep brown skin, a broad strong nose, heavy straight brows, a square jaw, glaring dark eyes, full lips set in a hard line; short twists standing up from her crown",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; deep brown arms and shoulders, strong from the furnace",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "rags, wrapped corset",
+  "clothes": "soot-black cloth wound tight round her bust and ribs like a laced corset, a rust-red sash knotted at the waist, and heavy sackcloth trousers bound close below the knee with strips of rag, her shoulders and arms bare",
+  "palette": [
+   [
+    "soot",
+    "#3d3b3a"
+   ],
+   [
+    "rust",
+    "#8b4b34"
+   ],
+   [
+    "sackcloth",
+    "#b5a283"
+   ]
+  ],
+  "kit": "a heavy-headed iron forge hammer",
+  "variant": "bloomery hammer",
+  "work": "Smithing: iron smelter, working the bloomery and beating out the bloom",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Menacing",
+  "before": "A village iron smelter at a clay furnace",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "Her wrists are roped together with coarse rope pulled snug over her forearms, and a broad flat iron collar sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a forge hammer",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-4",
+  "name": "Indian silver-wire drawer thrall",
+  "archetypeFamily": "dandere",
+  "twist": "A quiet Indian silver-wire drawer who blushes at any notice and lets her fine filigree speak for her.",
+  "personality": "quiet, shy, careful, gentle",
+  "expression": "a faint blush with lowered eyes",
+  "face": "An Indian face: warm tanned skin, large almond-shaped dark eyes under long lashes, a slim straight nose, soft arched brows, a small full mouth; a long black braid over one shoulder, a few loose strands framing her face",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle; slim tanned wrists and hands",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "rags, long tunic over trousers",
+  "clothes": "a long ash-blue cotton kurta tunic with a high round neck and side slits to the hip, frayed and patched at the hem, over loose linen pajama trousers gathered at the ankle",
+  "palette": [
+   [
+    "ash blue",
+    "#73839a"
+   ],
+   [
+    "linen",
+    "#d8cdb4"
+   ],
+   [
+    "silver grey",
+    "#a9abaf"
+   ]
+  ],
+  "kit": "a pair of fine iron pliers and a coil of silver wire",
+  "variant": "pliers and wire",
+  "work": "Smithing: wire drawer at the armoury, drawing fine wire for mail and filigree",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Shy",
+  "before": "A silver-wire drawer for a filigree jeweller",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A thin cord collar tied at the back of her neck.",
+  "jobPiece": "pliers and a coil of silver wire",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-5",
+  "name": "Mediterranean armourer thrall",
+  "archetypeFamily": "blind loyalist",
+  "twist": "A loyal Mediterranean armourer who forges whatever her master orders and never asks why.",
+  "personality": "loyal, devoted, diligent, unquestioning",
+  "expression": "a calm, devoted gaze with a soft smile",
+  "face": "A Mediterranean face: light olive skin, a strong high-bridged Roman nose, dark arched brows, full lips, devoted brown eyes; black hair coiled in a heavy knot at the nape",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs; light olive arms and shoulders, firm from the hammer",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide corset with fitted breeches",
+  "clothes": "a worn faded bronze-brown hide work corset laced tight up the front, scuffed and patched, over tight soot-dark breeches tucked into scorched hide boots, with a narrow dull-green cloth tied at the waist; her arms and shoulders bare",
+  "palette": [
+   [
+    "faded bronze",
+    "#8a6a3f"
+   ],
+   [
+    "soot",
+    "#393737"
+   ],
+   [
+    "dull green",
+    "#5e6b55"
+   ]
+  ],
+  "kit": "a bronze crested helmet and a small planishing hammer",
+  "variant": "helm and planisher",
+  "work": "Smithing: armourer at the armoury, raising and planishing helmets",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Blind loyalty",
+  "before": "A legion armourer who served one commander",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "Heavy rough iron bracers are locked round each forearm, joined by a short thick chain that pulls taut between them, and a hinged iron collar is riveted shut at her throat.",
+  "jobPiece": "a bronze helmet",
+  "keepsake": ""
+ }
+]

@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-1",
+  "name": "Dragonkin furniture-auctioneer thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A motherly dragonkin furniture auctioneer who enjoys her place here and puts every nervous buyer at ease.",
+  "personality": "motherly, contented, reassuring, gently teasing",
+  "expression": "a warm, settled smile with soft eyes",
+  "face": "a mature adult face with warm beige skin, full cheeks, a soft rounded nose and full lips; kind hazel eyes with slit pupils under gently arched brows; mahogany hair in a full low bun with loose strands at the temples; smooth, rounded chestnut-brown horns sweeping back from the hairline; a few small chestnut scales at each temple",
+  "body": "voluptuous",
+  "bodyText": "warm beige skin, a very full bust, a soft waist, wide hips and soft strong thighs, a sprinkle of chestnut scales on the shoulders, a thick chestnut scaled tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "auction-house steward's waistcoat and skirt",
+  "clothes": "a faded chestnut wool auction-house waistcoat, closely buttoned and nipped at the waist, its seams rubbed pale, over a worn cream blouse with a soft open collar and sleeves rolled to the elbow; a close, dull teal long skirt to the ankle with a mended back pleat; scuffed brown ankle boots",
+  "palette": [
+   [
+    "faded chestnut",
+    "#8a5c45"
+   ],
+   [
+    "worn cream",
+    "#ddd0b5"
+   ],
+   [
+    "dull teal",
+    "#5f7f80"
+   ]
+  ],
+  "kit": "a turned wooden auction gavel with a worn handle",
+  "variant": "auction gavel",
+  "work": "Negotiation: auctions the household's furniture and goods to visiting buyers at the trading post",
+  "disposition": "Content in slavery",
+  "before": "An auctioneer of fine furniture in a busy town",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a wooden auction gavel",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-2",
+  "name": "Dragonkin tea-broker thrall",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "An easy-going dragonkin tea broker who haggles slowly over every cup and never lets a deal rush her.",
+  "personality": "unhurried, easy-going, patient, quietly shrewd",
+  "expression": "a lazy, knowing half-smile under half-lidded eyes",
+  "face": "an adult dragonkin woman's long, narrow, elegant face with light tan skin, a fine straight nose, a pointed chin and a wide relaxed mouth; half-lidded green eyes with slit pupils under level silver brows; long silver-grey hair drawn loosely into a lazy low tail at the nape, a few strands slipping free at the cheeks; slim, knobbly pale-jade horns curving back like thin bare twigs; a few small jade scales at the temples",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle; light tan skin, smooth pale jade scales along the forearms, a slim pale jade scaled tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "side-slit tunic dress",
+  "clothes": "a faded tea-brown silk tunic-dress with a high round collar and short cap sleeves, cut close to the body and slit at both sides to mid-thigh, its silk rubbed thin and its hem frayed, worn over loose, patched pale jade linen trousers gathered at the ankle; a dull saffron cloth sash knotted low at the hip; worn flat cloth slippers",
+  "palette": [
+   [
+    "faded tea brown",
+    "#9a7b5a"
+   ],
+   [
+    "pale jade",
+    "#a7bfa2"
+   ],
+   [
+    "dull saffron",
+    "#bd9b5b"
+   ]
+  ],
+  "kit": "a round unglazed clay teapot and a small clay tasting cup",
+  "variant": "clay teapot",
+  "work": "Negotiation: brokers tea and spice deals with visiting traders",
+  "disposition": "Unruffled",
+  "before": "A tea broker who haggled at a river market",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a clay teapot and tasting cup",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-3",
+  "name": "Dragonkin ship-insurer thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A hard dragonkin ship insurer who calculates every loss exactly and gives sympathy no discount.",
+  "personality": "cold, exact, unsentimental, self-possessed",
+  "expression": "a level, unimpressed stare with closed lips",
+  "face": "a striking adult face with cool olive skin, a straight high-bridged nose, sharp cheekbones and thin, firm lips; cold grey eyes with narrow slit pupils under straight dark brows; iron-blue hair in a razor-straight long bob, parted at the centre; straight, polished steel-grey horns raked back like spear points; a neat line of dark blue scales along each temple",
+  "body": "curvy",
+  "bodyText": "cool olive skin, an hourglass figure with a full bust, a clear waist and round hips, dark blue scales on the outer forearms, a smooth, heavy dark blue scaled tail",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a fitted jacket-dress remade from iron-grey sacking with thin chalk pinstripes, a flat folded collar, a straight row of mismatched bone buttons, the waist taken in with iron pins, narrow sleeves ending above the wrist and a straight frayed hem at the knee; a sea-dark blue cloth belt; plain dark foot wraps laced up the calf",
+  "palette": [
+   [
+    "iron grey",
+    "#6b6e72"
+   ],
+   [
+    "chalk",
+    "#cfcabe"
+   ],
+   [
+    "sea-dark blue",
+    "#465868"
+   ]
+  ],
+  "kit": "a dark wooden abacus with worn bone beads",
+  "variant": "wooden abacus",
+  "work": "Negotiation: prices cargo risks and settles contracts with merchants at the trading post",
+  "disposition": "Cold",
+  "before": "An insurer of merchant ships in a great harbour",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A plain, rough dark iron cuff on her left wrist and a matching one on her right, with no chain between them.",
+  "jobPiece": "a wooden abacus",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-4",
+  "name": "Dragonkin scarf-seller thrall",
+  "archetypeFamily": "gyaru",
+  "twist": "A chatty, fashionable dragonkin scarf seller who finds every customer's best colour and shares all the gossip.",
+  "personality": "chatty, fashionable, cheerful, generous",
+  "expression": "a bright, open grin with lively eyes",
+  "face": "a pretty adult face with deep honey-tan skin, a short straight nose, a broad smile and glossy full lips; bright blue eyes with slit pupils, long lashes and a sweep of soft pink eye paint; bleached blonde waves past the shoulders, fading to pink at the ends; small white horns with neat rings along their length; a dusting of aqua scales high on the cheekbones; small gold hoop earrings",
+  "body": "curvy",
+  "bodyText": "deep honey-tan skin, an hourglass figure with a full bust, a trim waist, round hips and shapely legs, aqua scales scattered over the shoulders, a glossy aqua scaled tail",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sundress with open sides",
+  "clothes": "a faded aqua cotton sundress with a washed hot pink and soft lemon scarf print, a gathered front on wide tied straps, both sides open from rib to waist under crossed ribbons, and a flared, sun-bleached skirt with a frayed hem at the knee; worn flat sandals with pink ties",
+  "palette": [
+   [
+    "faded aqua",
+    "#7fb0ae"
+   ],
+   [
+    "washed hot pink",
+    "#c47a94"
+   ],
+   [
+    "soft lemon",
+    "#d9c880"
+   ]
+  ],
+  "kit": "an armful of patterned silk and cotton scarves in many soft colours",
+  "variant": "patterned scarves",
+  "work": "Negotiation: sells scarves and cloth to customers at the market stall",
+  "disposition": "Cheerful survivor",
+  "before": "A scarf seller with a popular bazaar stall",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin, rough hide band tied round her right ankle.",
+  "jobPiece": "an armful of patterned scarves",
+  "keepsake": "a stack of pink and lemon enamel bangles on her left wrist"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-5",
+  "name": "Dragonkin second-hand-bookseller thrall",
+  "archetypeFamily": "dandere",
+  "twist": "A soft-spoken dragonkin second-hand book seller who hides behind her stock and never overcharges anyone.",
+  "personality": "shy, honest, gentle, thoughtful",
+  "expression": "a faint blush and a small, hesitant smile, eyes lowered",
+  "face": "a soft, oval adult face with light brown skin, a small rounded nose, a full lower lip and a faint blush; lowered pink eyes with slit pupils and heavy lashes, one of them hidden; long, dark plum hair falling straight and veiling half her face; modest, matt mauve-brown horns curling down behind the ears; a few tiny mauve scales beside the visible eye",
+  "body": "voluptuous",
+  "bodyText": "light brown skin, a very full bust, a soft waist, wide hips and soft strong thighs, pale mauve scales across the tops of the shoulders, a thick mauve scaled tail",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a roomy wrap gown of tea-stained brown wool with a broad, page-cream shawl collar folded high at the chest, wide sleeves hanging to the knuckles and a heavy, uneven hem at the ankle; a muted plum cloth sash knotted at the side; soft patched felt slippers",
+  "palette": [
+   [
+    "tea brown",
+    "#9a7d5e"
+   ],
+   [
+    "muted plum",
+    "#735b6b"
+   ],
+   [
+    "page cream",
+    "#d8ccb0"
+   ]
+  ],
+  "kit": "a bundle of old books with plain, unmarked covers, tied with string",
+  "variant": "tied book bundle",
+  "work": "Negotiation: buys and sells second-hand books at the market stall",
+  "disposition": "Shy",
+  "before": "A second-hand book seller on a quiet street",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A rawhide cord collar knotted at the side of her neck and a single plain iron cuff on her left ankle, with no chain.",
+  "jobPiece": "a tied bundle of old books",
+  "keepsake": "a pressed-flower bookmark with a faded violet bloom, tucked into her sash"
+ }
+]

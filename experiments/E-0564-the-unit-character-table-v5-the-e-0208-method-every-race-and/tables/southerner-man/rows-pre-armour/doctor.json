@@ -1,0 +1,203 @@
+[
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-1",
+  "name": "Indian herb-lore healer",
+  "archetypeFamily": "ancient sage",
+  "twist": "A wise old Indian healer who mixes herbs by memory and listens longer than he speaks.",
+  "personality": "wise, patient, kind, quiet, observant",
+  "expression": "a gentle, knowing half-smile",
+  "face": "an Indian face, warm brown skin, long white hair in a neat bun, a long soft white beard, kind deep-set black eyes with laugh lines, a high-bridged nose, high cheekbones",
+  "body": "mature",
+  "bodyText": "mature build, lean and upright, firm warm brown forearms and collarbones",
+  "mark": "",
+  "heightCm": 170,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long kurta and draped shawl",
+  "clothes": "a loose knee-length lotus-mauve cotton kurta over a wrapped pale mauve waistcloth, a broad deep-teal shawl draped over both shoulders, dark walnut wooden sandals",
+  "palette": [
+   [
+    "lotus mauve",
+    "#b07aa1"
+   ],
+   [
+    "deep teal",
+    "#0f5e5a"
+   ],
+   [
+    "dark walnut",
+    "#3e2a1c"
+   ]
+  ],
+  "kit": "a flat stone grinding slab with its stone roller and a brass-bound wooden chest of small herb tins",
+  "variant": "grinding slab, herb tins",
+  "work": "Doctor: infirmary herbalist, grinding and dosing herbal remedies for the sick",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-2",
+  "name": "Mediterranean court physician",
+  "archetypeFamily": "narcissist",
+  "twist": "A vain, handsome Mediterranean physician who heals with perfect skill and expects every patient to admire him.",
+  "personality": "vain, brilliant, meticulous, charming, proud",
+  "expression": "a pleased, self-admiring half-smile",
+  "face": "a Mediterranean face, smooth light olive skin, glossy black hair in long soft waves to the shoulders, bright green almond-shaped eyes under arched black brows, a straight fine nose, high sculpted cheekbones, a clean-shaven pointed chin",
+  "body": "slender",
+  "bodyText": "tall slender build, long light olive neck and graceful olive hands",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "flowing elven robe",
+  "clothes": "a flowing ankle-length pearl-white silk robe in the elven cut, long wide sleeves lined in rose-quartz pink, a high collar edged with a silver leaf-pattern band, a narrow verdigris silk sash tied loosely at the waist, soft pearl slippers",
+  "palette": [
+   [
+    "pearl",
+    "#f2eee8"
+   ],
+   [
+    "rose quartz",
+    "#e3a3b5"
+   ],
+   [
+    "verdigris",
+    "#3f8f84"
+   ]
+  ],
+  "kit": "a slim verdigris leather case of silver lancets and a set of small rose-glass salve jars with silver lids",
+  "variant": "silver lancets",
+  "work": "Doctor: treating the wounded and dressing their cuts in the infirmary",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-3",
+  "name": "Tribal healer's apprentice",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A hopeful Tribal healer's apprentice who grinds bark medicine carefully and checks every dose again.",
+  "personality": "earnest, careful, hopeful, diligent, humble",
+  "expression": "wide-eyed focus with a hopeful smile",
+  "face": "a Tribal face, tanned brown skin, chin-length straight black hair with one blue feather tied in, earnest brown eyes, a broad soft nose, full lips, high wide cheekbones",
+  "body": "hunk",
+  "bodyText": "hunk build, firm chest and flat toned stomach, tanned brown shoulders and arms",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shoulder mantle, open chest",
+  "clothes": "a willow-brown hide mantle over one shoulder leaving the chest bare, a cord of cream bone beads, a feather-blue woven belt, soft fitted cream hide leggings, wrapped ankles",
+  "palette": [
+   [
+    "willow bark",
+    "#8a6b4a"
+   ],
+   [
+    "feather blue",
+    "#3a78b5"
+   ],
+   [
+    "salve cream",
+    "#f3e6c4"
+   ]
+  ],
+  "kit": "a leather pouch of shaved willow bark and a bundle of cream bandage rolls",
+  "variant": "bark pouch, bandages",
+  "work": "Doctor: infirmary apprentice, preparing bark medicine and changing dressings",
+  "heritage": "tribal",
+  "skin": "tanned",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-4",
+  "name": "Desert street physician",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sour Desert physician who insults his patients' habits and treats the poor before the rich.",
+  "personality": "sarcastic, sharp, principled, impatient, fair",
+  "expression": "a narrow-eyed sneer of disapproval",
+  "face": "a Desert face, fair sun-touched skin, short black hair under a pale yellow headcloth, a sharp pointed black beard, narrow scathing grey-green eyes, a hooked high-bridged nose, hollow cheeks",
+  "body": "lean",
+  "bodyText": "lean build, long-limbed and wiry, fair sun-touched forearms and throat",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "physician's coat",
+  "clothes": "a long loose deep madder physician's coat to the shins, buttoned high, wide sea glass cuffs turned back, a pale saffron headcloth wrapped close, soft brown boots",
+  "palette": [
+   [
+    "deep madder",
+    "#7d1f24"
+   ],
+   [
+    "sea glass",
+    "#9ccfc0"
+   ],
+   [
+    "pale saffron",
+    "#f2d58a"
+   ]
+  ],
+  "kit": "a folding leather instrument case of lancets, probes and brass forceps",
+  "variant": "instrument case",
+  "work": "Doctor: infirmary physician, diagnosing and treating patients",
+  "heritage": "desert",
+  "skin": "fair",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-5",
+  "name": "Island bonesetter",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Island bonesetter whose big hands put joints right before the patient can worry.",
+  "personality": "silent, steady, calm, gentle, reliable",
+  "expression": "a level, unreadable calm",
+  "face": "an Island face, deep brown skin, black hair shaved at the sides and tied in a short knot, level dark brown eyes, a broad soft nose, thick brows, a heavy square jaw",
+  "body": "bara",
+  "bodyText": "bara build, massive chest and shoulders, sculpted abs, thick arms and big hands, deep brown skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with fitted shorts",
+  "clothes": "a wide slate-dyed leather belt ringed in iron with nothing hanging from it, bare chest and arms, tight rough tan hide shorts ending mid-thigh, bare feet",
+  "palette": [
+   [
+    "slate",
+    "#55636e"
+   ],
+   [
+    "leather tan",
+    "#b9854f"
+   ],
+   [
+    "sea-foam white",
+    "#e6f4ee"
+   ]
+  ],
+  "kit": "a bundle of bamboo splints and rolls of sea-foam white linen binding",
+  "variant": "bamboo splints",
+  "work": "Doctor: infirmary bonesetter, setting joints and splinting breaks",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "orcish",
+  "lowerGarment": "tight rough tan hide shorts"
+ }
+]

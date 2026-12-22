@@ -1,0 +1,164 @@
+[
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-1",
+  "name": "Island fire-knife dancer",
+  "archetypeFamily": "showman",
+  "twist": "A dazzling Island fire-knife dancer who spins flames into wheels and lives for the gasp.",
+  "personality": "flamboyant, bold, warm, crowd-loving",
+  "expression": "a wide, dazzling showman's grin",
+  "face": "a Polynesian islander face, warm brown skin, a broad soft nose, full lips, a strong square jaw, bright fire-lit brown eyes, long black curls tied back with a magenta cloth",
+  "body": "hunk",
+  "bodyText": "tall athletic hunk build, broad warm-brown shoulders, a defined chest and flat abs",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "open bolero over a bare chest",
+  "clothes": "a short open amber fire-dancer's bolero with flame-cut hems ending above the ribs, bare chest and abs, snug lagoon-teal knee breeches, a plain belt with nothing hanging from it, magenta leaf armbands and anklets, bare feet",
+  "palette": [
+   [
+    "hot magenta",
+    "#d81e73"
+   ],
+   [
+    "ember amber",
+    "#ff9b21"
+   ],
+   [
+    "lagoon teal",
+    "#1c7c8c"
+   ]
+  ],
+  "kit": "a shoulder-high double-ended fire-knife staff with a hooked blade and a burning wick at each end, its rings bound in teal cord",
+  "variant": "fire-knife staff",
+  "work": "Artistry: fire-dance performer on the camp's stage",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern",
+  "lowerGarment": "snug lagoon-teal knee breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-2",
+  "name": "Tribal volcano fire-wrestler",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A booming Tribal volcano dweller who scoops up lava fire and challenges the mountain to wrestle.",
+  "personality": "boisterous, fearless, loud, generous",
+  "expression": "a roaring, delighted laugh",
+  "face": "a tribal face, deep brown skin, a broad flat nose, a heavy brow, a wide laughing mouth, ember-brown eyes, a bristling black mane with red-dyed ends and a thick full beard",
+  "body": "bear",
+  "bodyText": "huge heavy bear build, thick deep-brown arms and shoulders, a broad chest over a solid round belly",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "breechclout",
+  "clothes": "a heavy lava-stone bead necklace, bare broad chest and belly, basalt-violet cord wraps on the forearms, a sulphur-yellow hide breechclout on a plain cord belt with nothing hanging from it",
+  "palette": [
+   [
+    "magma",
+    "#e8480c"
+   ],
+   [
+    "sulphur crust",
+    "#d6d04a"
+   ],
+   [
+    "basalt violet",
+    "#5a4a66"
+   ]
+  ],
+  "kit": "glowing handfuls of molten lava fire carried in his bare hands",
+  "variant": "lava fire",
+  "work": "Mining: breaking basalt and ore in the mine",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "lowerGarment": "a sulphur-yellow hide breechclout"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-3",
+  "name": "Mediterranean hearth-fire knight",
+  "archetypeFamily": "gentle giant",
+  "twist": "A kindly Mediterranean volcano knight whose slow flames warm the sick and melt only weapons.",
+  "personality": "gentle, patient, protective, soft-spoken",
+  "expression": "a calm, kindly half-smile",
+  "face": "a Mediterranean face, light olive skin, a high-bridged Roman nose, deep-set warm brown eyes with a soft glow, a wide gentle mouth, short dark brown curls and a broad dark beard",
+  "body": "bara",
+  "bodyText": "towering bara build, massive olive-skinned shoulders and chest, sculpted abs, thick strong arms",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "old-empire scale plate",
+  "clothes": "a rounded red-bronze scale breastplate in old-empire style, curled horn-shaped pauldrons, warm yellow quilted padding at the arms and hips, a quiet-blue sash at the waist, scaled bronze greaves",
+  "palette": [
+   [
+    "red bronze",
+    "#a5502d"
+   ],
+   [
+    "hearth yellow",
+    "#ffd27a"
+   ],
+   [
+    "quiet blue",
+    "#2f6f8a"
+   ]
+  ],
+  "kit": "a broad round bronze shield wreathed in slow rolling hearth fire",
+  "variant": "hearth-fire shield",
+  "work": "Cooking: hearth cook in the mess hall",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-4",
+  "name": "Indian lamp-flame mage",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A gracious Indian lamp mage whose hundred small flames listen politely at every window.",
+  "personality": "gracious, charming, observant, calculating",
+  "expression": "a soft, knowing smile",
+  "face": "an Indian face, warm brown skin, almond-shaped kohl-lined amber eyes, a straight fine nose, arched brows, a fine black moustache, smooth black shoulder-length hair, small gold hoops in pierced ears",
+  "body": "hunk",
+  "bodyText": "lean-shouldered hunk build, smooth warm-brown chest and toned abs",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a plum silk robe-coat patterned with tiny gold vine-and-paw motifs, open to the waist over a bare chest, small brass bells on a dark jade sash, loose lamplight-gold silk trousers",
+  "palette": [
+   [
+    "lamplight",
+    "#ffcf70"
+   ],
+   [
+    "secret plum",
+    "#6f2158"
+   ],
+   [
+    "dark jade",
+    "#0f5a4a"
+   ]
+  ],
+  "kit": "a small brass filigree oil lamp on a chain, its tiny flames floating loose around him",
+  "variant": "oil-lamp flames",
+  "work": "Lore: barkeep at the camp tavern",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "catfolk"
+ }
+]

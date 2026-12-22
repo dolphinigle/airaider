@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-1",
+  "name": "Chinese Salon house madam",
+  "archetypeFamily": "onee-san",
+  "twist": "A gracious Chinese house madam who welcomes every Salon guest and runs the evening effortlessly.",
+  "personality": "gracious, warm, teasing, capable",
+  "expression": "a warm, knowing smile",
+  "face": "a Chinese face with fair skin, a soft oval shape, full cheeks, a small straight nose and full plum-red lips; warm dark almond eyes with long lashes; black hair in smooth rolled waves to the shoulders, a pink peony tucked above one ear",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a defined waist, wide hips and soft strong thighs; fair, smooth shoulders and arms",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "mermaid gown",
+  "clothes": "a floor-length plum velvet mermaid gown, close-fitted from its high collar to the knee and flaring below, cap sleeves leaving the arms bare, a slanting row of gold silk knot buttons from collar to side seam, pearl pink satin lining showing in the flared hem, gold drop earrings",
+  "palette": [
+   [
+    "velvet plum",
+    "#5a1846"
+   ],
+   [
+    "pearl pink",
+    "#f4d3d6"
+   ],
+   [
+    "bright gold",
+    "#eebb3a"
+   ]
+  ],
+  "kit": "a pearl pink feather fan with gilded ribs and a small gold wine cup",
+  "variant": "feather fan",
+  "work": "Roguery: house madam of the Salon, receiving the guests and hosting the evening",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-2",
+  "name": "Korean court-charm courtesan",
+  "archetypeFamily": "schemer",
+  "twist": "A soft-spoken Korean courtesan who flatters great women and quietly decides what they do next.",
+  "personality": "soft-spoken, observant, patient, calculating",
+  "expression": "a small, polite smile with watchful eyes",
+  "face": "a Korean face with pale fair skin, a slim jaw, high smooth cheekbones, a narrow nose and small blackberry-tinted lips; narrow single-lidded grey-brown eyes under straight brows; black hair in a large braided crown, pinned with blackberry enamel pins, the nape bare",
+  "body": "slender",
+  "bodyText": "tall and willowy, long neck, narrow waist, long legs and light muscle; pale fair shoulders and collarbones",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare shoulders and side slit",
+  "clothes": "a court hanbok with bare shoulders: a blackberry silk chest band with a pale citron ribbon tie, separate wide sheer misty blue sleeves from the upper arms, and a high-waisted full misty blue silk skirt open at one side to mid-thigh over a blackberry underskirt, embroidered silk slippers",
+  "palette": [
+   [
+    "misty blue",
+    "#a8bfd9"
+   ],
+   [
+    "blackberry",
+    "#5a2450"
+   ],
+   [
+    "pale citron",
+    "#d8e07a"
+   ]
+  ],
+  "kit": "a slim long-necked lute of dark wood and a few folded letters closed with plain wax seals",
+  "variant": "lute and letters",
+  "work": "Roguery: courtier of the Salon, winning noble patrons with music, flattery and court charm",
+  "heritage": "korean",
+  "skin": "pale fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-3",
+  "name": "Japanese pleasure-house courtesan",
+  "archetypeFamily": "lusty",
+  "twist": "A flushed, laughing Japanese courtesan who loves her work and tells everyone exactly why.",
+  "personality": "lusty, frank, merry, generous",
+  "expression": "deeply flushed, an open laughing smile and a hungry gaze",
+  "face": "a Japanese face with tanned skin and a rosy flush over the cheeks and nose, a rounded jaw, a short soft nose and a wide, full-lipped mouth; bright amber upturned eyes; dark cherry hair in long tousled waves falling to the mid-back, amber glass earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips; warm tanned midriff, arms and legs with a rosy glow",
+  "mark": "",
+  "heightCm": 160,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "two-piece",
+  "clothes": "a ruby silk two-piece thickly sewn with amber beads: a structured halter top and short fitted shorts, a sea teal silk scarf with a beaded fringe knotted at one hip over the shorts, stacked gold and amber bangles on the upper arms and wrists, bare midriff and legs, flat gold sandals",
+  "palette": [
+   [
+    "ruby",
+    "#d0103f"
+   ],
+   [
+    "amber",
+    "#ffb545"
+   ],
+   [
+    "sea teal",
+    "#0e8f93"
+   ]
+  ],
+  "kit": "a small tray of stoppered perfumed oil bottles and a long sea teal silk scarf",
+  "variant": "perfumed oils",
+  "work": "Roguery: pleasure hostess of the Salon, entertaining guests with scented oils, flirting and frank talk",
+  "heritage": "japanese",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-4",
+  "name": "Chinese Salon card hostess",
+  "archetypeFamily": "trickster",
+  "twist": "A playful Chinese card hostess who charms the tables and lets guests believe they nearly won.",
+  "personality": "playful, sly, quick-witted, charming",
+  "expression": "a sly half-smile with one raised brow",
+  "face": "a Chinese face with fair skin, a heart shape with a pointed adult chin, defined cheekbones, a fine high-bridged nose and blush-pink lips; bright green cat-like eyes with winged black liner; black hair in a curled bob at the jaw, one long front lock falling to the collarbone",
+  "body": "slender",
+  "bodyText": "slim and long-legged, a narrow waist, light muscle in the thighs and arms; fair skin",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "short sheath dress with stockings",
+  "clothes": "a short jade green satin qipao, close-cut and sleeveless, ending at mid-thigh, with a high collar, black piping and blush silk knot fastenings, long black satin gloves above the elbow, sheer black stockings patterned with blush blossoms, black heeled shoes",
+  "palette": [
+   [
+    "jade green",
+    "#1fa36c"
+   ],
+   [
+    "black",
+    "#18191b"
+   ],
+   [
+    "blush",
+    "#f6b7b7"
+   ]
+  ],
+  "kit": "a deck of painted picture cards with flowers and birds, and a black lacquered dice cup with ivory dice",
+  "variant": "cards and dice",
+  "work": "Roguery: games hostess of the Salon, running the card and dice tables and keeping the guests playing",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-5",
+  "name": "Korean royal companion",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A regal Korean companion who grants her company like a favour and is never refused.",
+  "personality": "regal, proud, composed, demanding",
+  "expression": "a cool, lofty look with a faint smile",
+  "face": "a Korean face with fair skin, a long elegant shape, high wide cheekbones, a straight slender nose and a firm rose-coloured mouth; light brown, heavy-lidded eyes under fine arched dark brows; platinum-dyed hair, straight and parted in the centre, falling to the waist under a thin silver circlet",
+  "body": "curvy",
+  "bodyText": "a tall hourglass figure, a full bust, a clear waist, round hips and long legs; fair bare back and arms",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare-backed draped gown",
+  "clothes": "a moon white draped silk gown falling in long folds to the floor, softly gathered across a lined bodice, the back bare to the waist, dark leaf green enamelled leaf-shaped clasps holding it at both shoulders, a narrow ice violet sash crossed at the waist with its ends trailing behind, slim silver arm rings",
+  "palette": [
+   [
+    "moon white",
+    "#f2f3fa"
+   ],
+   [
+    "ice violet",
+    "#b3a5e0"
+   ],
+   [
+    "dark leaf",
+    "#25523a"
+   ]
+  ],
+  "kit": "a tall crystal goblet and a small silver-strung lap harp of pale wood",
+  "variant": "goblet and harp",
+  "work": "Roguery: the Salon's most exclusive companion, keeping company with royal and noble guests",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "elven"
+ }
+]

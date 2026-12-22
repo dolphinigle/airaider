@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-1",
+  "name": "European lightning tower engineer",
+  "archetypeFamily": "tsundere",
+  "twist": "A quick-tempered European tower engineer whose sparks fly whenever her comrades praise her.",
+  "personality": "quick-tempered, proud, skilled, secretly caring",
+  "expression": "a flustered scowl with a hot blush, eyes glancing aside",
+  "face": "a European woman's adult face with flushed fair skin, freckles over a short straight nose, strong arched brows, a small stubborn chin and full lips; vivid green eyes; rust-red hair in two short, thick twin tails with a choppy fringe",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; fair, lightly freckled skin on her arms and thighs",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted engineer's jacket with a short skirt",
+  "clothes": "a fitted engineer-green wool jacket with a stand collar, brass buttons and spark-violet cuffs, a short green skirt buttoned down the front over dark fitted shorts, a brown leather tool belt, thick violet stockings that leave a band of thigh bare, sturdy brown ankle boots, and round brass goggles worn up on her hair",
+  "palette": [
+   [
+    "engineer green",
+    "#2e6e57"
+   ],
+   [
+    "brass",
+    "#cf9f45"
+   ],
+   [
+    "spark violet",
+    "#8a5fd0"
+   ]
+  ],
+  "kit": "a short copper wand with a coiled wire grip and a round brass tip, snapping with violet sparks",
+  "variant": "copper coil wand",
+  "work": "smithing: forges copper rods and brass fittings at the forge",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-2",
+  "name": "European storm-kite flyer",
+  "archetypeFamily": "genki",
+  "twist": "A joyful European kite flyer who pulls lightning from the clouds and laughs at thunder.",
+  "personality": "joyful, loud, fearless, tireless, friendly",
+  "expression": "a wide open laugh with bright, shining eyes",
+  "face": "a European woman's adult face with peachy fair skin, round cheekbones, a slightly upturned nose, a wide mouth and deep dimples; large warm brown eyes; honey-brown wavy hair in a high side tail tied with a magenta cord, loose strands around her face",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a soft toned waist, round hips and strong thighs; peachy fair skin on her bare midriff, arms and legs",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "open cropped happi over a chest wrap with short trunks",
+  "clothes": "a cropped kite-lime cotton happi jacket with wide short sleeves and a festival-blue wave hem, worn open over a snug white cloth chest wrap, a bare midriff, short festival-blue cotton trunks tied with a thick hot-magenta rope sash, bare legs, magenta ankle cords and straw sandals",
+  "palette": [
+   [
+    "kite lime",
+    "#c8e04a"
+   ],
+   [
+    "festival blue",
+    "#2b9be8"
+   ],
+   [
+    "hot magenta",
+    "#d83a9a"
+   ]
+  ],
+  "kit": "a diamond-shaped magenta and lime silk storm kite with a ribbon tail, its copper-threaded line wound on a wooden reel and crackling with blue lightning",
+  "variant": "silk storm kite",
+  "work": "crafting: shaves light wooden spars and twists rope and cord in the workshop",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-3",
+  "name": "European thunder-giant scholar",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A dramatic European scholar who declares that she alone can wake the sleeping thunder giant.",
+  "personality": "dramatic, grandiose, learned, sincere",
+  "expression": "a grand, knowing smile with one brow raised and blazing eyes",
+  "face": "a European woman's adult face with pale, cool skin, a long narrow nose, high sharp cheekbones, thin arched brows and dark violet lips; electric violet eyes with heavy lashes; long straight black hair cut on a slant, chin-length on one side and falling past the waist on the other, with one pale white streak at the front",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle; smooth pale skin on her bare shoulders and one bare arm",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "satin corset dress with a jagged hem",
+  "clothes": "a close storm-purple satin corset dress with a firm boned bodice laced in acid yellow, bare shoulders, a narrow skirt cut to a jagged lightning-shaped hem at the knee and edged in bolt white, one long bolt-white glove to the upper arm with the other arm bare, sheer black stockings and pointed purple heeled boots",
+  "palette": [
+   [
+    "storm purple",
+    "#46308a"
+   ],
+   [
+    "bolt white",
+    "#f1f0ff"
+   ],
+   [
+    "acid yellow",
+    "#d9e021"
+   ]
+  ],
+  "kit": "a cracked glass orb in a black iron claw mount, yellow-white lightning forking out through the cracks",
+  "variant": "cracked glass orb",
+  "work": "lore: copies and sorts old storm legends as the library's scribe",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-4",
+  "name": "Roman storm-wall guard",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A grave Roman storm guard who stands on the highest wall and takes the thunder first.",
+  "personality": "grave, steadfast, brave, protective",
+  "expression": "a level, unblinking stare with a firm, closed mouth",
+  "face": "a Roman woman's adult face with fair skin, a strong high-bridged nose, straight heavy brows, a square jaw and a full, serious mouth; steady grey eyes; dark brown hair drawn back from a centre parting into one thick braid that reaches her waist, bound with copper rings",
+  "body": "curvy",
+  "bodyText": "a tall, strong hourglass figure with a full bust, a clear waist, broad hips and firm shoulders; fair skin on her bare upper arms",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "armored",
+  "clothingSubtype": "scale hauberk with ridged shoulder plates",
+  "clothes": "a sleeveless dark copper scale hauberk shaped to the waist and ending at mid-thigh, large copper shoulder plates with raised lightning-shaped ridges, a high copper gorget, bare upper arms above scaled copper forearm guards, a wide thundercloud-grey leather belt, a heavy blue-grey wool skirt to the calf with a pale-bolt border and a side slit to mid-thigh, and copper greaves over dark boots",
+  "palette": [
+   [
+    "dark copper",
+    "#8a5233"
+   ],
+   [
+    "thundercloud",
+    "#4c5a6e"
+   ],
+   [
+    "pale bolt",
+    "#e9f0c9"
+   ]
+  ],
+  "kit": "a shoulder-high storm javelin with a dark ash shaft and a broad copper head, pale lightning running along the metal",
+  "variant": "copper-headed storm javelin",
+  "work": "mining: breaks and hauls copper ore in the mine",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "dragonkin"
+ }
+]

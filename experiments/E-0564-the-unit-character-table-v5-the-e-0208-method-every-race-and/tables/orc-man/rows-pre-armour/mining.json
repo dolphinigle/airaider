@@ -1,0 +1,190 @@
+[
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-1",
+  "name": "Orc coal hewer",
+  "archetypeFamily": "tsundere",
+  "twist": "A prickly orc coal hewer who snaps at his partners and quietly shores up their tunnels.",
+  "personality": "prickly, stubborn, secretly caring, hard-working",
+  "expression": "a sharp scowl with a faint blush across the cheeks",
+  "face": "a hard, handsome adult orc face with moss-green skin, a heavy brow, a strong straight nose, a square clean-shaven jaw, two medium curved white tusks, narrowed amber eyes under thick black brows, and black hair shaved at the sides and pulled into a short tied topknot",
+  "body": "bara",
+  "bodyText": "massive sculpted chest and shoulders, deep-cut abs, thick arms and thighs, smooth moss-green skin",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "harness over a bare torso",
+  "clothes": "a bare chest under a crossed anthracite-black leather miner's harness with ember-amber brass rings at the centre, snug dusty-rose canvas trunks cut high on the thighs, a plain anthracite leather belt with nothing hanging from it, anthracite leather knee pads strapped over bare legs, sturdy anthracite ankle boots",
+  "palette": [
+   [
+    "anthracite",
+    "#2c2e33"
+   ],
+   [
+    "ember amber",
+    "#e8962a"
+   ],
+   [
+    "dusty rose",
+    "#c4808e"
+   ]
+  ],
+  "kit": "a short double-ended coal pick with an iron head and a soot-dark ash haft",
+  "variant": "double-ended coal pick",
+  "work": "Mining: hews coal from the seam in the mine",
+  "lowerGarment": "snug dusty-rose canvas trunks cut high on the thighs"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-2",
+  "name": "Orc marble quarryman",
+  "archetypeFamily": "zealot",
+  "twist": "A humble, fervent orc who quarries white marble for temple altars and works as if praying.",
+  "personality": "humble, devout, earnest, steady, intense",
+  "expression": "a calm, earnest half-smile with a far, fervent gaze",
+  "face": "a long, refined adult orc face with jade-green skin, a high forehead, high cheekbones, a narrow straight nose, a clean-shaven tapered jaw, small neat tusks capped in pale silver, pale grey eyes under level ash-brown brows, and ash-brown hair cropped short with a neat side part",
+  "body": "hunk",
+  "bodyText": "broad shoulders, a firm defined chest and flat abs, long strong arms, smooth jade-green skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest (long work coat)",
+  "clothes": "a long garnet-red wool work coat reaching the calves, worn open over a bare chest and abs, sleeves rolled to the forearm, a quartz-pink linen neckcloth loosely knotted at the throat, fitted slate-blue wool breeches tucked into dark slate knee boots",
+  "palette": [
+   [
+    "garnet",
+    "#8a1f3a"
+   ],
+   [
+    "quartz pink",
+    "#f2c4d0"
+   ],
+   [
+    "slate blue",
+    "#4a5c7a"
+   ]
+  ],
+  "kit": "a set of steel marble-splitting wedges and a heavy round-headed wooden mallet",
+  "variant": "splitting wedges and mallet",
+  "work": "Mining: quarries and splits white marble blocks"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-3",
+  "name": "Orc river gold-panner",
+  "archetypeFamily": "lazy slacker",
+  "twist": "A lazy orc who pans the river for gold and finds it without really trying.",
+  "personality": "lazy, easygoing, lucky, good-natured",
+  "expression": "drowsy half-smile with heavy eyelids",
+  "face": "light khaki-green skin, brown hair in a messy bun with loose strands at the neck, scruffy brown beard, sleepy green eyes, wide soft nose, full sun-flushed cheeks, small rounded tusks, one thin gold hoop in an ear",
+  "body": "bear",
+  "bodyText": "big, burly and soft-edged, heavy chest, smooth round belly, thick arms and thighs, light khaki-green skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with short breeches",
+  "clothes": "bare chest and belly, a shallow-aqua neckcloth knotted loosely at the throat, snug short river-tan cotton breeches ending above the knee, a plain nugget-gold sash-cord belt with nothing hanging from it, a wide frayed river-tan straw hat, bare calves and feet",
+  "palette": [
+   [
+    "river tan",
+    "#c8ad78"
+   ],
+   [
+    "nugget gold",
+    "#ffc72c"
+   ],
+   [
+    "shallow aqua",
+    "#7fcfc4"
+   ]
+  ],
+  "kit": "a wide, shallow gold pan with a few bright nuggets in it",
+  "variant": "gold pan",
+  "work": "Mining: pans gold from the river gravel for the mine",
+  "lowerGarment": "snug short river-tan cotton breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-4",
+  "name": "Orc clay-pit climber",
+  "archetypeFamily": "genki",
+  "twist": "A lively orc who climbs down clay pits on ropes and shouts happily from the bottom.",
+  "personality": "lively, loud, fearless, friendly",
+  "expression": "huge open grin with bright, wide eyes",
+  "face": "jade-green skin, short bouncy black dreadlocks sticking out in every direction, bright yellow eyes, thick lively eyebrows, short upturned nose, sharp cheekbones, clean-shaven adult jaw, small pointed white tusks",
+  "body": "hunk",
+  "bodyText": "athletic V-shaped build, round climber's shoulders, defined arms, tight waist and strong thighs, jade-green skin",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide climbing suit",
+  "clothes": "sleeveless coral-red hide climbing suit laced up the front and fitted close from collar to ankle, shoulders and arms bare, a buckled sky-blue rope harness around chest, waist and thighs, dark navy fingerless gloves and soft dark navy climbing boots",
+  "palette": [
+   [
+    "coral red",
+    "#f2505a"
+   ],
+   [
+    "rope sky blue",
+    "#5cc8f0"
+   ],
+   [
+    "dark navy",
+    "#1c2350"
+   ]
+  ],
+  "kit": "a narrow long-bladed clay spade and a thick coil of climbing rope with an iron hook",
+  "variant": "clay spade",
+  "work": "Mining: digs potter's clay from the deep pits and ropes it up"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-5",
+  "name": "Orc mine-lift keeper",
+  "archetypeFamily": "gentle giant",
+  "twist": "A gentle orc who works the mine lift by hand and never lets the basket shake.",
+  "personality": "gentle, patient, careful, reassuring",
+  "expression": "soft, calm smile with warm eyes",
+  "face": "grey-green skin, short tight black curls, soft brown eyes with long lashes, wide kind face with a rounded jaw, clean-shaven, broad nose, full lower lip, large smooth tusks each with a thin brass band",
+  "body": "bara",
+  "bodyText": "towering and massively muscled, enormous chest and back, sculpted abs, huge rounded arms, grey-green skin",
+  "mark": "",
+  "heightCm": 199,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the muscles",
+  "clothes": "tight plum ribbed-knit undershirt with long sleeves pushed above the elbow, stretched over his chest, abs and upper arms, a wide soot-dark leather kidney belt with two brass buckles and nothing hanging from it, fitted soot-dark wool trousers, sturdy brass-studded ankle boots",
+  "palette": [
+   [
+    "plum",
+    "#5f3560"
+   ],
+   [
+    "soot",
+    "#39353a"
+   ],
+   [
+    "brass",
+    "#c49a45"
+   ]
+  ],
+  "kit": "a hand-cranked lift winch with a wooden drum and a long, heavy iron chain",
+  "variant": "hand winch",
+  "work": "Mining: works the mine's hand lift, raising ore and miners from the shaft",
+  "lowerGarment": "fitted soot-dark wool trousers"
+ }
+]

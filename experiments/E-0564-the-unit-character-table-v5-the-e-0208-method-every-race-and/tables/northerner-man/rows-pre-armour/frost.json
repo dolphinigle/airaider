@@ -1,0 +1,166 @@
+[
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-1",
+  "name": "Slavic ice-wall warden",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Slavic warden whose frozen shield wall has never once been broken.",
+  "personality": "silent, steadfast, watchful, protective",
+  "expression": "level, unblinking stare, mouth firmly closed",
+  "face": "a Slavic face with pale skin, broad high cheekbones, a straight heavy nose and a square jaw; black hair swept back to the nape, frosted grey at the temples and tips; short dense black beard touched with grey; pale blue eyes under thick straight brows",
+  "body": "bara",
+  "bodyText": "massive sculpted build, huge shoulders and chest, hard abs, thick arms; pale skin with a light dusting of black hair on the chest",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "lamellar, white-enamelled",
+  "clothes": "knee-length coat of white-enamelled lamellar plates laced with black cord, a high black fur gorget around the neck, broad layered white shoulder plates, an ice-blue sash tied at the waist, black iron forearm guards, thick black wool trousers and iron-capped black boots; only the head is bare",
+  "palette": [
+   [
+    "enamel white",
+    "#e6edf2"
+   ],
+   [
+    "ice blue",
+    "#6fb5e0"
+   ],
+   [
+    "iron black",
+    "#2b2f36"
+   ]
+  ],
+  "kit": "tall shield-shaped walls of clear blue ice, raised with heavy black iron gauntlets rimed with frost",
+  "variant": "ice shield wall",
+  "work": "Intimidation: keeps order among the captives as the thrall master's warden",
+  "heritage": "slavic",
+  "skin": "pale",
+  "dress": "northern",
+  "bodyHair": "light"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-2",
+  "name": "Nordic snowfall mage",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A cuddly, kind Nordic who makes soft snow fall and keeps everyone warm afterwards.",
+  "personality": "kind, cuddly, trusting, cheerful",
+  "expression": "wide, warm smile with rosy cheeks",
+  "face": "a Nordic face with rosy fair skin, full cheeks, a broad soft nose reddened by the cold and gentle laugh lines; fluffy light blond hair curling out from under a knitted cap; a soft, full blond beard; big kind blue eyes under pale brows",
+  "body": "bear",
+  "bodyText": "big, broad and heavy, thick arms, a soft strong chest and a round solid belly; rosy fair skin under thick light blond chest and belly hair",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "winter coat, quilted",
+  "clothes": "wide berry-pink quilted wool coat to the knee, closed with wooden toggles, a deep snow-white sheepskin collar and cuffs, sky-blue knitted mittens and a matching knitted cap, loose white wool trousers tucked into fleece-topped felt boots; warmly covered from neck to toe",
+  "palette": [
+   [
+    "frosted berry",
+    "#f06a8a"
+   ],
+   [
+    "snow white",
+    "#fbfcff"
+   ],
+   [
+    "winter sky",
+    "#7ac4f0"
+   ]
+  ],
+  "kit": "large round snowballs packed by magic, with a flurry of soft, glittering snowflakes",
+  "variant": "snowballs and snowfall",
+  "work": "Animal Handling: feeds, brushes and beds down the sheep and goats in the livestock barn",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "standard"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-3",
+  "name": "Nordic frost-dart spell-soldier",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold Nordic spell-soldier who freezes his targets and counts his silver in silence.",
+  "personality": "cold, exact, greedy, unsentimental",
+  "expression": "cool, bored look with one brow slightly raised",
+  "face": "a Nordic face with very pale skin, a long narrow nose, sharp high cheekbones, a lean clean-shaven jaw and thin lips; long, straight platinum hair tied in a low tail, a few loose strands at the temples; narrow mint-grey eyes with pale lashes",
+  "body": "hunk",
+  "bodyText": "tall, well-cut muscular build, broad shoulders, firm chest, defined abs and a trim waist; very pale, cool-toned skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted officer's coat, elven cut",
+  "clothes": "fitted mint-green officer's coat with a high standing collar, curling leaf-shaped pale gold braid across the chest and long pointed tails, buttoned to the throat and nipped at the waist, close wine-red breeches, pale gold gloves and tall polished wine-red boots; covered, with the trim build showing through the cut",
+  "palette": [
+   [
+    "frozen mint",
+    "#7fe3c4"
+   ],
+   [
+    "pale gold braid",
+    "#e6dca0"
+   ],
+   [
+    "frozen wine",
+    "#5a1530"
+   ]
+  ],
+  "kit": "a spread of thin, needle-sharp ice darts, with a small leather coin purse on the belt",
+  "variant": "thin ice darts",
+  "work": "Negotiation: bargains over prices and contracts as the company's broker in the trading house",
+  "heritage": "nordic",
+  "skin": "very pale",
+  "dress": "elven",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-4",
+  "name": "Slavic wolf-skull frost wanderer",
+  "archetypeFamily": "masked mystery",
+  "twist": "A masked Slavic winter wanderer who speaks rarely and leaves frost wherever he walks.",
+  "personality": "mysterious, quiet, solitary, calm",
+  "expression": "unreadable glowing gaze, lips faintly parted",
+  "face": "a Slavic face with pale skin, the brow, nose and upper cheeks hidden by an ivory wolf-skull half-mask; a strong clean-shaven jaw, a cleft chin and full lips show below it; very long, loose dark grey hair falling past the shoulders; glowing pale silver-blue eyes behind the mask",
+  "body": "bara",
+  "bodyText": "powerful sculpted build, heavy round shoulders, a huge bare chest, deep-cut abs and thick arms; pale, cool skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, ragged",
+  "clothes": "ragged ivory-white fur mantle hanging open from both shoulders over a fully bare chest and abs, fastened by a cord of bone beads at the collarbones, winter-violet cloth wraps around the forearms, a wide violet waist wrap, dark pelt trousers with torn hems and shaggy dark fur boots, with an ivory wolf-skull half-mask",
+  "palette": [
+   [
+    "skull ivory",
+    "#e3dccb"
+   ],
+   [
+    "winter violet",
+    "#6b6fa8"
+   ],
+   [
+    "dark pelt",
+    "#3a3538"
+   ]
+  ],
+  "kit": "creeping hoarfrost that spreads in fern-like white patterns from bare fingertips",
+  "variant": "creeping hoarfrost",
+  "work": "Survival: traps winter game and brings back hides and meat for the hunting lodge",
+  "heritage": "slavic",
+  "skin": "pale",
+  "dress": "wolfkin",
+  "bodyHair": "none"
+ }
+]

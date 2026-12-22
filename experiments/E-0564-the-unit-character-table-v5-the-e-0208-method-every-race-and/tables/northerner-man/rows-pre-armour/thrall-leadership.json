@@ -1,0 +1,248 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-1",
+  "name": "Slavic hussar-prince thrall",
+  "archetypeFamily": "aloof prince",
+  "twist": "A remote Slavic prince who directs the work crews as calmly as he once ruled.",
+  "personality": "remote, composed, proud, fair-minded",
+  "expression": "cool and level, chin slightly raised",
+  "face": "a Slavic face with pale fine skin, broad high cheekbones, a straight narrow nose and a smooth strong jaw; cold violet-blue eyes under straight pale brows; straight ice-white hair falling to the waist, clean-shaven",
+  "body": "hunk",
+  "bodyText": "tall, defined hunk build with square shoulders, a firm chest and a narrow waist, pale fine skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted cavalry, Cossack cherkeska officer's coat",
+  "clothes": "a worn, faded-midnight wool Cossack officer's coat fitted close at the chest and waist and flaring to the knee, a deep V front showing a dirty-white high-collared undershirt, two rows of cartridge tubes with tarnished-silver caps across the breast (several tubes missing, the empty loops sagging), long sleeves frayed at the cuffs, the skirt torn at one side of the hem, a narrow cracked hide belt with a tarnished-silver buckle, close dirty-white wool trousers and soft scuffed black knee boots",
+  "palette": [
+   [
+    "faded midnight",
+    "#3a4560"
+   ],
+   [
+    "tarnished silver",
+    "#a1a3a6"
+   ],
+   [
+    "dirty white",
+    "#d6d0c2"
+   ]
+  ],
+  "kit": "a roll of work plans tied with cord, the outside blank",
+  "variant": "rolled work plans",
+  "work": "Leadership: steward who sets the work crews their daily tasks",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "none",
+  "disposition": "Captured noble",
+  "before": "A prince who ruled a small northern realm",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles on both wrists joined by a short chain, and a broad flat iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "rolled work plans",
+  "keepsake": "a silver signet ring with a blue stone"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-2",
+  "name": "Nordic castle-marshal thrall",
+  "archetypeFamily": "blind loyalist",
+  "twist": "A devoted Nordic castle marshal who obeys his master's word and expects the same of everyone.",
+  "personality": "devoted, dutiful, firm, unquestioning",
+  "expression": "steady and earnest, mouth set firm",
+  "face": "a Nordic face with fair skin, a heavy square jaw, a broad straight nose and a strong brow; unwavering blue eyes; a short straight pale-blond crop and a thick square-cut pale-blond beard",
+  "body": "bara",
+  "bodyText": "massive bara build with a deep chest, thick arms and sculpted abs, fair skin",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "half-plate over a tabard",
+  "clothes": "scratched steel half-plate with a dented breastplate and broad shoulder plates over a darned, faded gold-brown tabard to mid-thigh, a steel gauntlet on the left hand and the right hand bare, close dark-oak-brown wool trousers and worn dark boots",
+  "palette": [
+   [
+    "scratched steel",
+    "#85888b"
+   ],
+   [
+    "faded gold-brown",
+    "#a5813f"
+   ],
+   [
+    "dark oak",
+    "#493a30"
+   ]
+  ],
+  "kit": "a plain dark-oak steward's staff with a steel cap, shoulder height",
+  "variant": "steward's staff",
+  "work": "Leadership: steward who passes on the master's orders and sees them done",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "western",
+  "bodyHair": "none",
+  "disposition": "Blind loyalty",
+  "before": "A castle marshal who served one lord",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "steward's staff",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-3",
+  "name": "Slavic road-gang foreman thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A gentle Slavic road-gang foreman who lifts the heaviest stones so nobody else has to.",
+  "personality": "gentle, patient, protective, modest",
+  "expression": "a soft, mild smile with kind eyes",
+  "face": "a Slavic face with ruddy skin, wide cheekbones, a broad rounded nose and full warm cheeks; mild grey eyes under thick brows; thick brown-ash hair pulled into a stubby tail and a soft full beard",
+  "body": "musclegut",
+  "bodyText": "huge musclegut build, big muscles with a big round belly, thick forearms and heavy shoulders, ruddy skin with a light dusting of brown-ash hair on the chest",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a wide sand-coloured sackcloth tunic to the knees with short frayed sleeves that bare his thick forearms, dull-brick patches on the shoulders and side, a rope girdle tied over the round belly, loose road-dust-grey trousers and cloth-wrapped shoes",
+  "palette": [
+   [
+    "sand",
+    "#bfa77f"
+   ],
+   [
+    "dull brick",
+    "#8d594a"
+   ],
+   [
+    "road dust",
+    "#8b8377"
+   ]
+  ],
+  "kit": "a heavy wooden paving rammer with an iron-shod foot",
+  "variant": "paving rammer",
+  "work": "Leadership: foreman who leads the labour crew and shares out the loads",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "light",
+  "disposition": "Docile",
+  "before": "A foreman who built roads with his crew",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A wide rawhide cuff tied with cord on each wrist, the two cuffs not joined.",
+  "jobPiece": "paving rammer",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-4",
+  "name": "Nordic harbourmaster thrall",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A precise Nordic harbourmaster who keeps every worker, barrel and ship exactly on time.",
+  "personality": "precise, strict, diligent, reliable",
+  "expression": "stern and attentive, one brow slightly raised",
+  "face": "a Nordic face, handsome and mature, with fair lined skin, a long high-bridged nose, lean cheeks and a firm chin; stern pale-blue eyes with fine creases at the corners; immaculate steel-grey hair in a sharp side part and a clipped steel-grey moustache",
+  "body": "mature",
+  "bodyText": "trim, upright mature build with firm shoulders and a solid chest, fair skin with a few lines",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a harbour blue-grey tunic to the hip, taken in close to the chest and waist with a neat row of wooden pegs, squared chalk-white patches at the elbows, sleeves folded evenly to the forearm, narrow worn-black trousers and plain cloth shoes",
+  "palette": [
+   [
+    "harbour blue-grey",
+    "#66788a"
+   ],
+   [
+    "worn black",
+    "#3b3a3d"
+   ],
+   [
+    "chalk",
+    "#d9d5c8"
+   ]
+  ],
+  "kit": "a wooden ledger board marked with tally strokes, and a grey goose quill",
+  "variant": "ledger board",
+  "work": "Leadership: steward who plans the work shifts and checks every delivery",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "none",
+  "disposition": "Earnest worker",
+  "before": "A harbourmaster who ran a busy northern port",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A thin hide collar, its front smooth and plain all the way round.",
+  "jobPiece": "ledger board and quill",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-5",
+  "name": "Nordic pirate-captain thrall",
+  "archetypeFamily": "bad boy",
+  "twist": "A swaggering Nordic pirate captain who commands every crew and swears he will sail again.",
+  "personality": "swaggering, rebellious, bold, charismatic",
+  "expression": "a mocking, angry grin that bares a gold tooth",
+  "face": "a Nordic face with sun-reddened fair skin, freckles over a strong crooked nose, high wide cheekbones and a hard jaw; sea-green eyes under heavy brows; long windblown dirty-blond dreadlocks and a forked beard; a gold canine tooth shows in his grin",
+  "body": "bara",
+  "bodyText": "powerful bara build with a broad heavy chest, sculpted abs and rope-hauler's arms, sun-reddened fair skin, thick dirty-blond hair over the chest and down the stomach",
+  "mark": "fang or ear: a gold canine tooth showing in his grin",
+  "heightCm": 185,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a shredded dirty-white sailor's shirt with pitch-black stripes, hanging open from the shoulders and torn off at the waist to bare the chest and abs, low-slung tight pitch-black trousers frayed at the calf, a faded-coral cord belt with nothing hanging from it, bare feet",
+  "palette": [
+   [
+    "dirty white",
+    "#cfc7b4"
+   ],
+   [
+    "pitch black",
+    "#35343a"
+   ],
+   [
+    "faded coral",
+    "#b16657"
+   ]
+  ],
+  "kit": "a brass bosun's pipe and a short knotted rope end",
+  "variant": "bosun's pipe",
+  "work": "Leadership: drill trainer who calls the pace for the work crews",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "western",
+  "bodyHair": "standard",
+  "disposition": "Defiant",
+  "before": "A pirate captain who raided the northern coast",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A heavy dark iron collar with a chain running down his bare chest to an iron cuff on each wrist, and iron fetters on both ankles joined by a short chain.",
+  "jobPiece": "bosun's pipe and rope end",
+  "keepsake": "a coral earring",
+  "lowerGarment": "low-slung tight pitch-black trousers frayed at the calf"
+ }
+]

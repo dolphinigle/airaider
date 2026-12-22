@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-1",
+  "name": "Slavic birch-sap gatherer thrall",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A diligent Slavic birch-sap gatherer who is first into the forest and last to return.",
+  "personality": "diligent, honest, cheerful, dependable",
+  "expression": "a bright, determined look with a small eager smile",
+  "face": "a Slavic adult face with healthy fair skin, pink cheeks and pink ear tips, high wide cheekbones, a short straight nose, straight brows and honest green eyes; tawny ash-blond hair, loose down her back with a braided band across the crown",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm working arms, healthy fair skin with a pink flush at the shoulders",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted felt jacket and leggings",
+  "clothes": "a close-cut lichen-yellow felt jacket, faded and patched at the elbows, fastened with wooden toggles up to a short birch-white standing collar, over snug bark-black wool leggings with mended knees and scuffed low felt boots",
+  "palette": [
+   [
+    "lichen yellow",
+    "#B5A55C"
+   ],
+   [
+    "birch white",
+    "#D9D5C9"
+   ],
+   [
+    "bark black",
+    "#46413C"
+   ]
+  ],
+  "kit": "a birch-bark sap pail with a rope handle",
+  "variant": "sap pail",
+  "work": "Survival: gathers birch sap, herbs and wild greens in the forest for the household",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Earnest worker",
+  "before": "A birch-sap gatherer from a small forest village",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A plain rough-hide cuff tied with cord sits around each ankle, with no chain between them.",
+  "jobPiece": "birch-bark sap pail",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-2",
+  "name": "Nordic net-fisher thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm Nordic net fisher who feeds everybody well and calls this household her home.",
+  "personality": "warm, generous, teasing, contented",
+  "expression": "an easy, fond smile with relaxed eyes",
+  "face": "a Nordic adult face with salt-kissed fair skin, a light flush over broad high cheekbones, a straight nose, a wide soft mouth and warm sea-blue eyes; sandy strawberry hair in one thick loose braid wound with net cord, soft strands free at the temples",
+  "body": "voluptuous",
+  "bodyText": "a tall, very full-busted figure with wide hips, soft strong thighs and strong rower's shoulders, fair skin lightly pinked by sea wind",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug sea-brown wool bodice wrapped crosswise with old net cord, close foam-grey wool sleeves frayed at the wrists, and a full sea-brown skirt bunched up at the sides over a ragged foam-grey underskirt, with a faded buoy-orange cloth belt and bare feet",
+  "palette": [
+   [
+    "sea brown",
+    "#6F6253"
+   ],
+   [
+    "foam grey",
+    "#B9BFBC"
+   ],
+   [
+    "faded buoy orange",
+    "#BD7748"
+   ]
+  ],
+  "kit": "a gathered fishing net with small wooden floats",
+  "variant": "fishing net",
+  "work": "Survival: nets fish for the household's kitchen",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Content in slavery",
+  "before": "A net fisher who fed a whole fjord village",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "fishing net",
+  "keepsake": "a small carved whale-tooth charm on a cord at her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-3",
+  "name": "Slavic bird-snarer thrall",
+  "archetypeFamily": "dandere",
+  "twist": "A quiet Slavic bird snarer who knows every woodland call and rarely uses her own voice.",
+  "personality": "shy, gentle, patient, observant",
+  "expression": "a shy, watchful look with lips softly closed and a faint blush",
+  "face": "a Slavic adult face with pale skin and small freckles across the cheekbones, a slim oval shape, a fine narrow nose, soft straight brows and watchful pale green eyes with long lashes; long, soft dark ash hair falling forward from under her hood",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, pale skin with a few freckles on the shoulders",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose leaf-brown wool poncho with a deep hood and a ragged pointed hem, sewn with feather-shaped stitches in mist grey, over a long plain mist-grey underdress with a mended dull-berry hem band, and soft cloth-wrapped shoes",
+  "palette": [
+   [
+    "leaf brown",
+    "#7A6348"
+   ],
+   [
+    "mist grey",
+    "#A5A99F"
+   ],
+   [
+    "dull berry",
+    "#7E4A5A"
+   ]
+  ],
+  "kit": "a small empty bird cage of woven willow",
+  "variant": "willow bird cage",
+  "work": "Survival: snares woodland fowl for the kitchen",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Shy",
+  "before": "A bird snarer who lived alone in the woods",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A thin plain cord is tied round her left wrist.",
+  "jobPiece": "willow bird cage",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-4",
+  "name": "Nordic deer-poacher thrall",
+  "archetypeFamily": "trickster",
+  "twist": "A cheeky Nordic deer poacher who smiles at every gamekeeper and studies every path.",
+  "personality": "cheeky, cunning, bold, patient",
+  "expression": "a sly, lopsided grin with one brow raised",
+  "face": "a Nordic adult face with sun-freckled fair skin, a lean jaw, sharp high cheekbones, a slightly upturned nose and narrow, mischievous green eyes; light red hair, short and swept back, with one thin rat-tail braid falling from the nape",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle with firm shoulders, a flat hard midriff and strong runner's thighs, fair skin freckled over the shoulders and arms",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a ragged buckskin hunting dress hung from one shoulder, the other shoulder and both arms bare, open down one side from underarm to hip and held by loose shadow-brown thongs over bare skin, a fern-green cloth strip tied at the waist, the knee-length hem torn into points with two fern-green leaf-shaped patches, bare legs and soft shadow-brown hide shoes",
+  "palette": [
+   [
+    "buckskin",
+    "#B08E62"
+   ],
+   [
+    "fern",
+    "#65784F"
+   ],
+   [
+    "shadow brown",
+    "#463A32"
+   ]
+  ],
+  "kit": "a brace of rabbits tied together with cord",
+  "variant": "brace of rabbits",
+  "work": "Survival: hunts and traps small game for the kitchen and its hides",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Schemer",
+  "before": "A poacher who hunted deer in a lord's forest",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "A rough-hide cuff on each wrist is joined to the other by a short slack rope, and a hinged dark iron collar sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "brace of rabbits",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-5",
+  "name": "Nordic avalanche-rescuer thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A homesick Nordic avalanche rescuer who never wanted danger and still climbs for anyone lost.",
+  "personality": "brave, modest, homesick, caring, enduring",
+  "expression": "a worried, resolute look with a tired half-smile",
+  "face": "a Nordic adult face with fair skin flushed by frost at the cheeks and nose, a soft square jaw, a straight nose, gently slanted brows and worried blue eyes; pale brown-blond hair of medium length in a loose half-tail, strands blown across her forehead",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and sturdy climber's legs, fair skin with frost-pink hands",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "winter furs",
+  "clothes": "a bulky thigh-length mountain coat of faded orange wool, weather-stained and patched at the shoulders, closed with horn toggles, with a matted cream lambswool hood lying back and lambswool cuffs, over loose quilted granite-grey trousers tucked into battered fur-topped boots",
+  "palette": [
+   [
+    "faded mountain orange",
+    "#C0764A"
+   ],
+   [
+    "lambswool",
+    "#DAD0BC"
+   ],
+   [
+    "granite",
+    "#6F7277"
+   ]
+  ],
+  "kit": "a slim wooden snow probe pole, shoulder-high, with an iron tip",
+  "variant": "snow probe pole",
+  "work": "Survival: gathers mountain herbs and checks the high snares in winter",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Enduring",
+  "before": "A mountain villager who dug travellers out of avalanches",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A dark iron cuff round each ankle, worn over the boots, is joined to the other by a long walking chain, and a broad rough-hide collar tied with cord sits round her neck.",
+  "jobPiece": "wooden snow probe pole",
+  "keepsake": ""
+ }
+]

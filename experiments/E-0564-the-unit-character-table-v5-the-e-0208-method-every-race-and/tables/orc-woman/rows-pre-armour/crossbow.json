@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-1",
+  "name": "Orc night-watch crossbow sentry",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A sleepless orc, once a river-fort sentry, who keeps watch with her crossbow so others can rest.",
+  "personality": "watchful, quiet, protective, weary, kind",
+  "expression": "a tired, steady gaze with a faint soft smile",
+  "face": "a handsome adult orc face with ashen green skin, a long oval shape, a straight broad nose and full muted lips; two small, neat ivory tusks; heavy-lidded shadowed violet eyes with faint dark circles under them, straight soft brows; long pointed ears; sandy brown hair parted in the middle and wound into a thick low rope twist that falls over one shoulder, a few loose strands at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and firm thighs, smooth ashen green skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced quilted one-piece",
+  "clothes": "a close-fitted night-olive quilted cloth one-piece from a low standing collar to the ankles, long-sleeved, laced down both sides with lantern-amber cord over narrow watch-violet insets, a broad dark leather belt with a plain iron buckle, watch-violet cuffs, flat night-olive ankle boots; only her face, throat and hands are bare",
+  "palette": [
+   [
+    "night olive",
+    "#3f4020"
+   ],
+   [
+    "watch violet",
+    "#7a58a0"
+   ],
+   [
+    "lantern amber",
+    "#e8963a"
+   ]
+  ],
+  "kit": "a heavy wooden siege crossbow with a steel bow and a two-handled windlass, a leather case of thick bolts at her belt",
+  "variant": "windlass siege crossbow",
+  "work": "Smithing: mends helmets and rivets mail in the armoury"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-2",
+  "name": "Orc log-raft crossbow ranger",
+  "archetypeFamily": "tomboy",
+  "twist": "A boisterous orc, once a log-raft driver, who handles her heavy crossbow with easy good humour.",
+  "personality": "boisterous, easy-going, brave, good-humoured",
+  "expression": "a wide, open grin with bright eyes",
+  "face": "a strong, friendly adult orc face with bright moss green skin, a square jaw, a short broad nose and darker green freckles over high cheeks; two sturdy upturned tusks in a wide mouth; lively hazel eyes under thick ginger brows; pointed ears with small wooden ear studs; long, very thick ginger hair in one heavy plait down to the waist, short wisps loose over the forehead",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, broad firm shoulders, strong arms, a flat hard stomach and powerful thighs, bright moss green skin with freckled shoulders",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bolero and band top with short breeches",
+  "clothes": "a short-sleeved buckskin bolero laced loosely across the front over a wide raft-red wrapped cloth band, short buckskin breeches with fringed hems to the upper thigh, a river-teal woven belt, teal cloth wraps on both forearms, sturdy brown calf boots with red laces; bare waist and bare thighs",
+  "palette": [
+   [
+    "raft red",
+    "#d13b3b"
+   ],
+   [
+    "buckskin",
+    "#d0a25f"
+   ],
+   [
+    "river teal",
+    "#246b63"
+   ]
+  ],
+  "kit": "a stout ash-wood crossbow with a big iron foot stirrup, a buckskin hip quiver of red-fletched bolts",
+  "variant": "stirrup crossbow",
+  "work": "Athletics: hauls, saws and stacks logs in the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-3",
+  "name": "Orc rampart crossbow captain",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A stern orc rampart captain who times every reload and accepts only straight shooting.",
+  "personality": "stern, exacting, fair, composed",
+  "expression": "a cool, level stare with one brow slightly raised",
+  "face": "an elegant, severe adult orc face with smooth sage green skin, sharp high cheekbones, a narrow high-bridged nose, a pointed chin and thin dark lips; two slim, straight, polished tusks; narrow sharp yellow eyes under fine arched brows; long pointed ears with small plain brass studs; dark green hair drawn back without a loose strand into a high, hard-pinned bun held by two brass pins",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist, straight shoulders and light lean muscle, smooth sage green skin",
+  "mark": "",
+  "heightCm": 186,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted rampart officer's coat",
+  "clothes": "a close-tailored brick-brown wool coat to the top of the hips, high collar, two rows of brass buttons, canary-yellow piping along the seams and cuffs, over a narrow deep-green wool skirt to just below the knee with a short back vent, dark brown hose, fitted deep-green leather gloves, polished brown heeled ankle boots, a slim belt; covered from throat to boots, every line close to the body",
+  "palette": [
+   [
+    "rampart brick",
+    "#8a4a3c"
+   ],
+   [
+    "canary",
+    "#f7dd3d"
+   ],
+   [
+    "deep green",
+    "#1d4f40"
+   ]
+  ],
+  "kit": "a slim dark-wood crossbow with a long steel cocking lever, a small brass-framed sand timer and a flat bolt case on her belt",
+  "variant": "lever-cocked crossbow",
+  "work": "Intimidation: trains and disciplines the fighters of the Training Pit"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-4",
+  "name": "Orc smuggler with a folding crossbow",
+  "archetypeFamily": "trickster",
+  "twist": "A winking orc smuggler who hides a folding crossbow and always has another way out.",
+  "personality": "sly, playful, charming, quick-witted",
+  "expression": "a knowing half-smile and a wink",
+  "face": "a warm, alluring adult orc face with golden olive skin, rounded cheekbones, a soft slightly hooked nose and full wine-tinted lips; two small, curved tusks showing at the corners of her smile; large teal eyes with thick dark lashes; pointed ears with big gold hoop earrings; a thick cloud of dark wine-red curls to the shoulders, held off her face by a knotted teal kerchief",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, a smooth bare back, golden olive skin",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "backless waistcoat with loose trousers",
+  "clothes": "a sleeveless smuggler's-teal brocade waistcoat with a deep V neckline, buttoned firmly at the front and cut away behind to two crossed straps, loose ivory trousers with plum-wine stripes gathered into soft brown folded-top boots, a wide plum-wine sash knotted at one side, a teal kerchief, plain gold bangles; bare arms, shoulders and back",
+  "palette": [
+   [
+    "smuggler's teal",
+    "#188a8d"
+   ],
+   [
+    "plum wine",
+    "#762a5c"
+   ],
+   [
+    "stripe ivory",
+    "#f6ecd5"
+   ]
+  ],
+  "kit": "a small one-handed crossbow with hinged folding brass limbs, short bolts tucked in a row through her sash",
+  "variant": "folding hand crossbow",
+  "work": "Negotiation: brokers deals and trades rare goods at the market"
+ }
+]

@@ -1,0 +1,243 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-1",
+  "name": "European dead-language scholar thrall",
+  "archetypeFamily": "genius scientist",
+  "twist": "A brilliant European language scholar who deciphers dead scripts all night and forgets everything else.",
+  "personality": "brilliant, obsessive, absent-minded, tireless",
+  "expression": "a feverish, fixed stare with a small excited smile",
+  "face": "a handsome European face, fair skin with faint shadows under the eyes, messy dark blond hair twisted up and held by a quill, loose strands at the temples, intense grey eyes behind round wire glasses, a long straight nose, fine cheekbones, a clean-shaven narrow jaw",
+  "body": "slender",
+  "bodyText": "tall slender adult build, fair skin, long neck, sharp collarbones, lean forearms, long ink-stained fingers",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "oversized nightshirt-tunic",
+  "clothes": "an oversized stained-ivory linen nightshirt-tunic falling loose to the shins, spattered with ink blue at the cuffs and front, the wide neck slipping to show his collarbones, the long sleeves pushed up to the elbows, a frayed dove-grey shawl knotted round the shoulders, bare feet",
+  "palette": [
+   [
+    "stained ivory",
+    "#d2c6a8"
+   ],
+   [
+    "ink blue",
+    "#3c4661"
+   ],
+   [
+    "dove grey",
+    "#98958f"
+   ]
+  ],
+  "kit": "a hand-sized fragment of carved stone tablet covered in worn picture carvings",
+  "variant": "carved tablet fragment",
+  "work": "Lore: curator, deciphering and cataloguing old tablets for the library",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Obsessive",
+  "before": "A university scholar who deciphered dead languages",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron cuff on each ankle, the two joined by a short dark chain, and a light iron cuff on each wrist with no chain between them.",
+  "jobPiece": "a fragment of carved stone tablet",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-2",
+  "name": "Roman oracle-scribe thrall",
+  "archetypeFamily": "masked mystery",
+  "twist": "A silent masked Roman oracle's scribe who records every secret and gives none of them away.",
+  "personality": "silent, guarded, observant, cold",
+  "expression": "unreadable, lips closed, a level cold gaze through the mask",
+  "face": "a Roman face, fair skin, straight black hair cut evenly to the jaw, a smooth aged-ivory half-mask covering the brow and eyes down to the cheekbones, pale blue eyes clear through its openings, a high-bridged nose, full closed lips, a strong clean-shaven jaw",
+  "body": "hunk",
+  "bodyText": "tall muscular hunk build, fair skin, broad shoulders, a full firm chest, a narrow waist, long strong thighs",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth with laced sides",
+  "clothes": "a close-fitting night-purple top of wrapped cloth, faded and frayed at the edges, moulded to the chest and waist, long tight sleeves, aged-ivory lacing down both sides showing narrow strips of fair skin, close scuffed-grey leggings patched at the knees, worn soft grey ankle boots",
+  "palette": [
+   [
+    "night purple",
+    "#493f5e"
+   ],
+   [
+    "scuffed grey",
+    "#84828a"
+   ],
+   [
+    "aged ivory",
+    "#cfc3a5"
+   ]
+  ],
+  "kit": "a long cylindrical scroll case of dark wood, closed with a plain wax seal",
+  "variant": "sealed scroll case",
+  "work": "Lore: scribe, recording and filing the household's confidential papers",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Cold",
+  "before": "A masked scribe who recorded an oracle's secrets",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain wound several times round the chest and upper arms, pinning the upper arms to the sides and pressing into the muscle, an iron cuff on each wrist with the forearms left free, and a broad flat iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a sealed wooden scroll case",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-3",
+  "name": "European tavern-keeper thrall",
+  "archetypeFamily": "foodie",
+  "twist": "A merry European tavern keeper who knows every local story and shares it over supper.",
+  "personality": "merry, generous, talkative, hearty",
+  "expression": "a broad laughing grin, eyes crinkled with good humour",
+  "face": "a European face, fair skin with rosy cheeks, thick golden-red wavy hair swept back from the brow, full golden-red mutton-chop whiskers with a bare strong chin, laughing hazel eyes, a broad rounded nose, deep smile lines",
+  "body": "musclegut",
+  "bodyText": "big heavy muscles with a big round belly, fair skin flushed pink at the neck and forearms, thick arms, wide shoulders, sturdy thighs",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug side-tied wrap jacket",
+  "clothes": "a snug cranberry wool wrap jacket crossed over the chest and round belly and tied in a flat knot at the left side, ending exactly at the waist, a wide shawl collar in worn ale-gold cloth open on the upper chest, three-quarter sleeves tight over the thick arms, snug fawn wool trousers with patched knees and nothing hanging over them, scuffed brown ankle boots",
+  "lowerGarment": "snug fawn wool trousers with patched knees",
+  "palette": [
+   [
+    "cranberry",
+    "#94404a"
+   ],
+   [
+    "fawn",
+    "#b4966d"
+   ],
+   [
+    "ale gold",
+    "#b98d3d"
+   ]
+  ],
+  "kit": "a large wooden tankard full of foaming ale",
+  "variant": "foaming tankard",
+  "work": "Lore: barkeep, pouring ale and telling local tales to the tavern's guests",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Cheerful survivor",
+  "before": "A village tavern keeper who collected local stories",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a foaming wooden tankard",
+  "keepsake": "a small pewter spoon on a cord round his neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-4",
+  "name": "European captive-prince thrall",
+  "archetypeFamily": "aloof prince",
+  "twist": "A remote European prince who copies law books by hand and never asks for anything.",
+  "personality": "proud, reserved, dignified, disciplined",
+  "expression": "cool and distant, chin level, eyes slightly lowered",
+  "face": "a strikingly handsome European face, flawless fair skin, long dark gold hair tied at the nape with a worn white ribbon, cool deep-blue eyes under straight brows, high cheekbones, a slim straight nose, a firm clean-shaven jaw",
+  "body": "hunk",
+  "bodyText": "tall athletic hunk build, smooth-toned fair skin, square shoulders, a firm chest, a trim waist, long legs, elegant strong hands",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "fitted stand-collar tunic",
+  "clothes": "a faded blue-grey linen tunic cut close to the chest and waist, a straight frayed stand collar left open at the throat, a row of plain cloth ties down the front, neatly mended long sleeves, a narrow worn-white cloth sash, close worn-white trousers thin at the knees, simple grey cloth shoes",
+  "palette": [
+   [
+    "blue grey",
+    "#8b9bab"
+   ],
+   [
+    "worn white",
+    "#d9d5c9"
+   ],
+   [
+    "old gold",
+    "#a98f52"
+   ]
+  ],
+  "kit": "a long white quill and a thick ledger with a plain cover",
+  "variant": "quill and ledger",
+  "work": "Lore: scribe, copying law books by hand for the library",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Captured noble",
+  "before": "A prince captured when his family's castle fell",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered iron collar close round the neck, its front smooth and plain all the way round.",
+  "jobPiece": "a quill and a plain-covered ledger",
+  "keepsake": "a broken piece of an old-gold circlet pinned to his sash"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-5",
+  "name": "Roman senate-secretary thrall",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A faithful Roman senator's secretary who remembers every speech and serves his new master sincerely.",
+  "personality": "faithful, attentive, sincere, modest",
+  "expression": "a warm, attentive look with a small honest smile",
+  "face": "a Roman face, fair skin, neat brown curls cut short, a trimmed brown beard along the jawline, honest green eyes under thick soft brows, a strong aquiline nose, a broad square chin",
+  "body": "bara",
+  "bodyText": "massive bara build, fair skin, a huge broad chest, sculpted abs, heavy round shoulders, thick arms",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "open vest with a long wrap",
+  "clothes": "a sleeveless oatmeal linen vest with neatly folded edges, hanging open over the bare chest and sculpted abs, a long umber-brown pleated wrap from the waist to the ankles, frayed at the hem, a wide faded laurel-green cloth belt, worn rope-soled sandals",
+  "palette": [
+   [
+    "oatmeal",
+    "#c6b592"
+   ],
+   [
+    "umber",
+    "#67503e"
+   ],
+   [
+    "laurel green",
+    "#66794f"
+   ]
+  ],
+  "kit": "a hinged wooden writing tablet with blank wax faces and a slim bronze writing stylus",
+  "variant": "wax writing tablet",
+  "work": "Lore: scribe, taking down letters and meeting records for the household",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Devoted",
+  "before": "A senator's secretary who memorised every speech",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A thin rawhide cord collar tied close round the neck, its front smooth and plain all the way round.",
+  "jobPiece": "a wax writing tablet",
+  "keepsake": ""
+ }
+]

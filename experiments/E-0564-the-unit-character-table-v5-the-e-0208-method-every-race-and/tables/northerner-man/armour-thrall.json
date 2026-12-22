@@ -1,0 +1,541 @@
+[
+ {
+  "id": "thrall-crafting-5",
+  "name": "Nordic siege-builder thrall",
+  "twist": "A detached Nordic siege builder who made war engines for any lord who paid him.",
+  "job": "Crafting (top skill of a thrall)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "breastplate over a padded jacket",
+   "clothes": "a dented plain dull-iron breastplate on frayed dark walnut straps, worn over a faded ochre quilted jacket with thick padded sleeves split at one elbow, scuffed dark walnut wool trousers patched at the knees, heavy battered boots",
+   "palette": [
+    [
+     "dull iron",
+     "#777a7c"
+    ],
+    [
+     "faded ochre",
+     "#a8803f"
+    ],
+    [
+     "dark walnut",
+     "#4a382c"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "Rough rope binds both wrists with a short working length between them, and a hinged dark iron collar circles his neck with a short loose chain hanging from its front."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "breastplate over a padded jacket",
+   "clothes": "a dented plain dull-iron breastplate on frayed dark walnut straps, worn over a faded ochre quilted jacket with thick padded sleeves split at one elbow, scuffed dark walnut wool trousers patched at the knees, heavy battered boots",
+   "palette": [
+    [
+     "dull iron",
+     "#777a7c"
+    ],
+    [
+     "faded ochre",
+     "#a8803f"
+    ],
+    [
+     "dark walnut",
+     "#4a382c"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "Rough rope binds both wrists with a short working length between them, and a hinged dark iron collar circles his neck with a short loose chain hanging from its front."
+  }
+ },
+ {
+  "id": "thrall-smithing-4",
+  "name": "Slavic royal-armourer thrall",
+  "twist": "A dutiful Slavic royal armourer who polishes each plate as though his lord still wore it.",
+  "job": "Smithing (top skill of a thrall)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "sleeveless brigandine with a mail skirt",
+   "clothes": "a battered sleeveless brigandine covered in faded violet cloth, its rows of rivets dulled and some plates showing through worn patches, moulded to the chest and leaving the arms bare, over a dull mail skirt to mid-thigh with missing rings, darned worn-cream quilted trousers and scratched steel knee guards",
+   "palette": [
+    [
+     "faded violet",
+     "#65557c"
+    ],
+    [
+     "dull mail",
+     "#7e8184"
+    ],
+    [
+     "worn cream",
+     "#cfc5ad"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "none"
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "sleeveless brigandine with a mail skirt",
+   "clothes": "a battered sleeveless brigandine covered in faded violet cloth, its rows of rivets dulled and some plates showing through worn patches, moulded to the chest and leaving the arms bare, over a dull mail skirt to mid-thigh with missing rings, darned worn-cream quilted trousers and scratched steel knee guards",
+   "palette": [
+    [
+     "faded violet",
+     "#65557c"
+    ],
+    [
+     "dull mail",
+     "#7e8184"
+    ],
+    [
+     "worn cream",
+     "#cfc5ad"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "none"
+  }
+ },
+ {
+  "id": "thrall-melee-1",
+  "name": "Nordic shield-brother thrall",
+  "twist": "A steady Nordic shield-brother who fights on with his long axe and outlasts every opponent.",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "lamellar",
+   "clothes": "sleeveless rust-flecked iron lamellar vest with snapped faded-blue cords, gaping at the sides over bare skin, a knee-length studded dark-hide skirt with scuffed edges, one dented steel vambrace on the left forearm, worn dark-hide boots, bare upper arms",
+   "palette": [
+    [
+     "rust-flecked iron",
+     "#7b6f67"
+    ],
+    [
+     "faded blue",
+     "#506a84"
+    ],
+    [
+     "dark hide",
+     "#4b3a2f"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A rough dark iron manacle on each wrist, the two joined by a long chain, and a riveted iron collar round his neck, its front smooth and plain all the way round."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "lamellar",
+   "clothes": "sleeveless rust-flecked iron lamellar vest with snapped faded-blue cords, gaping at the sides over bare skin, a knee-length studded dark-hide skirt with scuffed edges, one dented steel vambrace on the left forearm, worn dark-hide boots, bare upper arms",
+   "palette": [
+    [
+     "rust-flecked iron",
+     "#7b6f67"
+    ],
+    [
+     "faded blue",
+     "#506a84"
+    ],
+    [
+     "dark hide",
+     "#4b3a2f"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A rough dark iron manacle on each wrist, the two joined by a long chain, and a riveted iron collar round his neck, its front smooth and plain all the way round."
+  }
+ },
+ {
+  "id": "thrall-ranged-4",
+  "name": "Nordic walrus-hunter thrall",
+  "twist": "A hulking Nordic javelin thrower who growls at everyone and melts at the sight of kittens.",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "one-shouldered hide armour",
+   "clothes": "a cracked brown walrus-hide cuirass set with rows of bone studs, moulded over his chest and belly, one shaggy grey-brown fur pauldron on the left shoulder, the right shoulder and both arms bare, thick patched storm-blue wool trousers, worn fur-topped boots",
+   "palette": [
+    [
+     "cracked hide",
+     "#6a503d"
+    ],
+    [
+     "bone",
+     "#d4c8ac"
+    ],
+    [
+     "storm blue",
+     "#4b5c6e"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A broad rough iron collar with one dark chain running from its front ring to an iron cuff on the left wrist and another to an iron cuff on the right wrist, and an iron fetter on each ankle joined by a short chain."
+  },
+  "after": {
+   "clothingFamily": "revealing",
+   "clothingSubtype": "one-shouldered hide armour",
+   "clothes": "a cracked brown walrus-hide cuirass set with rows of bone studs, moulded over his chest and belly, one shaggy grey-brown fur pauldron on the left shoulder, the right shoulder and both arms bare, thick patched storm-blue wool trousers, worn fur-topped boots",
+   "palette": [
+    [
+     "cracked hide",
+     "#6a503d"
+    ],
+    [
+     "bone",
+     "#d4c8ac"
+    ],
+    [
+     "storm blue",
+     "#4b5c6e"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A broad rough iron collar with one dark chain running from its front ring to an iron cuff on the left wrist and another to an iron cuff on the right wrist, and an iron fetter on each ankle joined by a short chain."
+  }
+ },
+ {
+  "id": "thrall-ranged-5",
+  "name": "Slavic castle-crossbowman thrall",
+  "twist": "A faithful Slavic castle crossbowman who still guards whatever gate his master points to.",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "scale",
+   "clothes": "a dented round dull-steel helm with no visor that leaves the whole face clear, a sleeveless steel scale vest with several scales missing, worn over a patched gambeson with faded-orange quilted sleeves, a wide dark brown belt, dark brown wool trousers and scuffed boots",
+   "palette": [
+    [
+     "dull steel",
+     "#7d8286"
+    ],
+    [
+     "faded orange",
+     "#b5703f"
+    ],
+    [
+     "dark brown",
+     "#493930"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "none"
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "scale",
+   "clothes": "a dented round dull-steel helm with no visor that leaves the whole face clear, a sleeveless steel scale vest with several scales missing, worn over a patched gambeson with faded-orange quilted sleeves, a wide dark brown belt, dark brown wool trousers and scuffed boots",
+   "palette": [
+    [
+     "dull steel",
+     "#7d8286"
+    ],
+    [
+     "faded orange",
+     "#b5703f"
+    ],
+    [
+     "dark brown",
+     "#493930"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "none"
+  }
+ },
+ {
+  "id": "thrall-spirit-5",
+  "name": "Slavic crow-shaman thrall",
+  "twist": "A masked Slavic crow shaman who obeys every order and has forgotten his own name.",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "sleeveless scale armour",
+   "clothes": "a sleeveless cuirass of tarnished black feather-shaped scales moulded to the chest and abs, several scales missing, a ragged crow-blue feather trim across the shoulders that leaves the throat bare, thick bare arms, worn black trousers with torn knees, scuffed black boots, and a cracked bone-coloured wooden crow half-mask",
+   "palette": [
+    [
+     "tarnished black",
+     "#33353c"
+    ],
+    [
+     "crow blue",
+     "#3f5170"
+    ],
+    [
+     "cracked bone",
+     "#cabfa5"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A heavy wooden wrist stock holds both wrists in front of him, his thick forearms straining against the wood, with a broad rough iron collar round his bare throat, its front smooth and plain all the way round, and an iron fetter on each ankle joined by a short chain."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "sleeveless scale armour",
+   "clothes": "a sleeveless cuirass of tarnished black feather-shaped scales moulded to the chest and abs, several scales missing, a ragged crow-blue feather trim across the shoulders that leaves the throat bare, thick bare arms, worn black trousers with torn knees, scuffed black boots, and a cracked bone-coloured wooden crow half-mask",
+   "palette": [
+    [
+     "tarnished black",
+     "#33353c"
+    ],
+    [
+     "crow blue",
+     "#3f5170"
+    ],
+    [
+     "cracked bone",
+     "#cabfa5"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A heavy wooden wrist stock holds both wrists in front of him, his thick forearms straining against the wood, with a broad rough iron collar round his bare throat, its front smooth and plain all the way round, and an iron fetter on each ankle joined by a short chain."
+  }
+ },
+ {
+  "id": "thrall-leadership-2",
+  "name": "Nordic castle-marshal thrall",
+  "twist": "A devoted Nordic castle marshal who obeys his master's word and expects the same of everyone.",
+  "job": "Leadership (top skill of a thrall)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "half-plate over a tabard",
+   "clothes": "scratched steel half-plate with a dented breastplate and broad shoulder plates over a darned, faded gold-brown tabard to mid-thigh, a steel gauntlet on the left hand and the right hand bare, close dark-oak-brown wool trousers and worn dark boots",
+   "palette": [
+    [
+     "scratched steel",
+     "#85888b"
+    ],
+    [
+     "faded gold-brown",
+     "#a5813f"
+    ],
+    [
+     "dark oak",
+     "#493a30"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "none"
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, fallen castle marshal's",
+   "clothes": "battered full plate in scratched plain steel, each plate edged with a worn gold-brown band, a deep rounded breastplate with a dented side buckled shut over the chest and belly, layered hip plates down to the mid-thigh, plated arms, thighs, shins and pointed steel shoes, the right shoulder plate and right gauntlet gone so a faded gold-brown quilted sleeve and his bare hand show, cracked dark-oak-brown hide straps, his neck and head bare",
+   "palette": [
+    [
+     "scratched steel",
+     "#85888b"
+    ],
+    [
+     "faded gold-brown",
+     "#a5813f"
+    ],
+    [
+     "dark oak",
+     "#493a30"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "none"
+  }
+ },
+ {
+  "id": "thrall-roguery-4",
+  "name": "Nordic royal-bodyguard thrall",
+  "twist": "A composed Nordic royal bodyguard who now escorts Salon guests with flawless manners.",
+  "job": "Roguery (top skill of a thrall)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skimpy",
+   "clothingSubtype": "bare-chested with silk breeches",
+   "clothes": "bare-chested, with a broad tarnished-gold band round each upper arm; snug faded-jade silk-and-wool breeches to the knee, darned at the thighs, with a flat frayed ivory waistband and nothing hanging from it; worn flat ivory cloth shoes",
+   "palette": [
+    [
+     "faded jade",
+     "#5f8a72"
+    ],
+    [
+     "tarnished gold",
+     "#a88b4a"
+    ],
+    [
+     "ivory",
+     "#ddd4bd"
+    ]
+   ],
+   "lowerGarment": "snug faded-jade silk-and-wool breeches to the knee",
+   "restraint": "An iron cuff with its gilding worn down to dark metal sits on each wrist, the two joined by a short chain, with a thin hammered iron collar round his neck, its front smooth and plain all the way round."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "mail, sleeveless mail-and-plate palace guard shirt",
+   "clothes": "a sleeveless mail shirt of tarnished-gold rings fitted close over his chest and abs and ending at the waist, two columns of small rectangular gilt plates set into the front and buckled shut down the middle, a few plates missing and the gilding rubbed down to dark metal, a low round neckline edged in frayed ivory silk, thick arms bare with a broad tarnished-gold band round each upper arm; snug faded-jade silk-and-wool breeches to the knee, darned at the thighs, with a flat ivory waistband and nothing hanging from it; worn flat ivory cloth shoes",
+   "palette": [
+    [
+     "tarnished gold",
+     "#a88b4a"
+    ],
+    [
+     "faded jade",
+     "#5f8a72"
+    ],
+    [
+     "ivory",
+     "#ddd4bd"
+    ]
+   ],
+   "lowerGarment": "snug faded-jade silk-and-wool breeches to the knee",
+   "restraint": "An iron cuff with its gilding worn down to dark metal sits on each wrist, the two joined by a short chain, with a thin hammered iron collar round his neck, its front smooth and plain all the way round."
+  }
+ },
+ {
+  "id": "thrall-intimidation-3",
+  "name": "Slavic fortress-gaoler thrall",
+  "twist": "A booming Slavic fortress gaoler who scares every newcomer and slips the frightened ones sweets.",
+  "job": "Intimidation (top skill of a thrall)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "revealing",
+   "clothingSubtype": "open chest, sleeveless gaoler's coat",
+   "clothes": "a worn sleeveless faded-maroon gaoler's coat cut short at the hip, hanging wide open over his bare chest and round belly, scuffed dull-brass buttons and a patched stand collar, tight worn-black wool trousers with mended knees, a plain belt with nothing hanging from it, battered black boots",
+   "palette": [
+    [
+     "faded maroon",
+     "#743d42"
+    ],
+    [
+     "worn black",
+     "#3a3739"
+    ],
+    [
+     "dull brass",
+     "#a58a52"
+    ]
+   ],
+   "lowerGarment": "tight worn-black wool trousers",
+   "restraint": "A broad dark iron collar set with blunt studs sits round his thick neck, with no chain."
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "studded leather, sleeveless gaoler's jerkin",
+   "clothes": "a sleeveless jerkin of thick faded-maroon hide moulded over his chest and round belly and ending at the waist, set with large domed dull-brass studs in a wide diamond pattern, several studs missing, overlapping across the front and buckled shut down the right side with three heavy black straps, short stiff flaps capping the shoulders, his thick arms bare, tight worn-black wool trousers with mended knees, a plain belt with nothing hanging from it, battered black boots",
+   "palette": [
+    [
+     "faded maroon",
+     "#743d42"
+    ],
+    [
+     "worn black",
+     "#3a3739"
+    ],
+    [
+     "dull brass",
+     "#a58a52"
+    ]
+   ],
+   "lowerGarment": "tight worn-black wool trousers with mended knees",
+   "restraint": "A broad dark iron collar set with blunt studs sits round his thick neck, with no chain."
+  }
+ },
+ {
+  "id": "thrall-doctor-2",
+  "name": "Nordic army-surgeon thrall",
+  "twist": "A frank Nordic army surgeon who treats the worst wounds first and speaks plainly to everyone.",
+  "job": "Doctor (top skill of a thrall)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "non-revealing, body-hugging",
+   "clothingSubtype": "a shirt straining over the chest with tight trousers",
+   "clothes": "a fitted faded-oxblood linen shirt buttoned to the collarbones with steel-grey buttons, its sleeves cut off at the shoulder to bare his arms, the seams mended in grey thread, tucked into tight worn-black breeches and scuffed low black shoes",
+   "palette": [
+    [
+     "faded oxblood",
+     "#6e3a38"
+    ],
+    [
+     "worn black",
+     "#39383c"
+    ],
+    [
+     "steel",
+     "#90959a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A dark iron fetter on each ankle, the two joined by a short chain, and a flat iron collar, its front smooth and plain all the way round."
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "padded gambeson, short-sleeved, laced front",
+   "clothes": "a thick faded-oxblood linen gambeson quilted in large even squares, fitted close to his chest and waist and reaching the upper thighs, laced shut down the middle with steel-grey cord through iron eyelets, a low padded collar open at the throat, short padded sleeves ending above his bare biceps, old blade cuts neatly stitched in grey thread, a worn black hide belt, tight worn-black breeches and scuffed low black shoes",
+   "palette": [
+    [
+     "faded oxblood",
+     "#6e3a38"
+    ],
+    [
+     "worn black",
+     "#39383c"
+    ],
+    [
+     "steel",
+     "#90959a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A dark iron fetter on each ankle, the two joined by a short chain, and a flat iron collar, its front smooth and plain all the way round."
+  }
+ },
+ {
+  "id": "thrall-survival-1",
+  "name": "Slavic marsh-guide thrall",
+  "twist": "A crabby Slavic marsh guide who complains about travellers and never loses a single one.",
+  "job": "Survival (top skill of a thrall)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "non-revealing, plain",
+   "clothingSubtype": "long coat",
+   "clothes": "a bulky knee-length reed-brown oilcloth coat, scuffed and patched, with a wide torn collar and wooden toggles, over a thick mist-grey wool shirt, and tall cracked bog-green waders reaching the thighs",
+   "palette": [
+    [
+     "reed brown",
+     "#7a6b45"
+    ],
+    [
+     "bog green",
+     "#4c5a45"
+    ],
+    [
+     "mist",
+     "#aeb4ad"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "One rough dark iron band is locked round his right ankle over the wader, with no chain."
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "boiled-leather scale coat",
+   "clothes": "a heavy mid-thigh coat of large round-ended reed-brown boiled-hide plates overlapping in rows like roof tiles, cracked and water-stained with a few plates torn away, covering his chest and round belly and buckled shut down the front, broad layered hide shoulder guards, a wide belt of plain bog-green hide, the loose sleeves of a thick mist-grey wool shirt showing below the shoulders, and tall cracked bog-green waders reaching the thighs",
+   "palette": [
+    [
+     "reed brown",
+     "#7a6b45"
+    ],
+    [
+     "bog green",
+     "#4c5a45"
+    ],
+    [
+     "mist",
+     "#aeb4ad"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "One rough dark iron band is locked round his right ankle over the wader, with no chain."
+  }
+ }
+]

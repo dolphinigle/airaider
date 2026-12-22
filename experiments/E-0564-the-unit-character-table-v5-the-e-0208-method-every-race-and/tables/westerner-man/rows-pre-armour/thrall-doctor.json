@@ -1,0 +1,242 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-1",
+  "name": "European field-orderly thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A steady European field orderly who lifts the wounded with care and never leaves his ward.",
+  "personality": "steady, quiet, careful, dependable",
+  "expression": "calm and level, mouth closed, a quiet steady gaze",
+  "face": "a European face with fair skin, a heavy straight brow, a strong square jaw and a broad straight nose; dark brown hair short on top and shaved at the sides, a short dense dark beard; quiet blue eyes",
+  "body": "bara",
+  "bodyText": "massive bara build, thick chest and shoulders, sculpted abs, huge forearms, fair skin lightly reddened at the arms",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a plain sage-grey linen gown to the knees, frayed at the hem and patched in pale linen at one shoulder, sleeves rolled above the thick forearms, a wide dark-brown cloth belt at the waist, bare calves and simple cloth shoes",
+  "palette": [
+   [
+    "sage grey",
+    "#8d977f"
+   ],
+   [
+    "linen",
+    "#d1c6aa"
+   ],
+   [
+    "dark brown",
+    "#56453a"
+   ]
+  ],
+  "kit": "a rolled canvas stretcher with two short wooden poles",
+  "variant": "canvas stretcher",
+  "work": "Doctor: carries and settles patients in the infirmary",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Enduring",
+  "before": "An army orderly who carried wounded men to safety",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A rough dark iron cuff sits round each ankle, with no chain between them.",
+  "jobPiece": "a rolled canvas stretcher",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-2",
+  "name": "European travelling tooth-puller thrall",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A genial European travelling tooth-puller who treats patients cheerfully and bargains for small comforts in return.",
+  "personality": "genial, shrewd, persuasive, patient",
+  "expression": "a warm, knowing smile under the moustache, eyes narrowed in good humour",
+  "face": "a handsome older European face with fair skin, fine smile lines at the eyes, high cheekbones and a long straight nose; curly dark grey hair swept off the forehead, a big full grey moustache, a clean-shaven chin; smiling grey eyes",
+  "body": "mature",
+  "bodyText": "fit mature build, broad shoulders, firm chest, trim waist, fair skin",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long coat",
+  "clothes": "a long faded-lilac showman's coat to the calves with wide worn wine-velvet lapels and scuffed cuffs, over a buttoned pale-stone shirt and a limp wine neckcloth, loose pale-stone trousers with patched knees, scuffed buckled shoes",
+  "palette": [
+   [
+    "faded lilac",
+    "#9c8aa4"
+   ],
+   [
+    "pale stone",
+    "#cfc5b3"
+   ],
+   [
+    "wine",
+    "#6f3b4a"
+   ]
+  ],
+  "kit": "a corked brown glass medicine bottle with a blank paper label",
+  "variant": "medicine bottle",
+  "work": "Doctor: pulls bad teeth and doses patients in the infirmary",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Schemer",
+  "before": "A tooth-puller who worked the travelling fairs",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A slim iron manacle sits on each wrist, the two joined by a long slack chain, and a thin hammered iron collar circles his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a corked medicine bottle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-3",
+  "name": "European monastery-infirmarian thrall",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A devoted European monastery infirmarian who sits up with the sick and puts his patients first.",
+  "personality": "devoted, gentle, attentive, tireless",
+  "expression": "an earnest, tender look with a small reassuring smile",
+  "face": "a European face with fair skin, full cheeks, a rounded nose and soft thick brows; tidy chestnut hair combed to a side parting, a thick well-kept chestnut beard; earnest hazel eyes",
+  "body": "bear",
+  "bodyText": "big bear build, heavy chest and shoulders, a solid round belly, thick arms, fair skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt and waistcoat straining over the arms and belly",
+  "clothes": "a faded royal-blue waistcoat with a full row of dull brass buttons, pulled tight over the chest and round belly, its edges worn pale, over a tight soft-grey shirt straining at the upper arms with darned cuffs, snug soft-grey trousers patched at the knee, worn brown shoes",
+  "palette": [
+   [
+    "faded royal",
+    "#4f6393"
+   ],
+   [
+    "soft grey",
+    "#a5a39d"
+   ],
+   [
+    "brass",
+    "#a98a4b"
+   ]
+  ],
+  "kit": "a small pewter bowl of water with a folded linen compress",
+  "variant": "bowl and compress",
+  "work": "Doctor: nurses fevered patients through the night in the infirmary",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Devoted",
+  "before": "An infirmarian who nursed the sick at a monastery",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A flat band of plain brown hide is tied round his neck as a collar, its front smooth and plain all the way round.",
+  "jobPiece": "a bowl and folded compress",
+  "keepsake": "a small silver medicine spoon with a leaf engraved on its handle, tucked in the waistcoat pocket"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-4",
+  "name": "European back-alley surgeon thrall",
+  "archetypeFamily": "bad boy",
+  "twist": "A reckless European back-alley surgeon who treats outlaws for free and spits at his captors' orders.",
+  "personality": "reckless, defiant, sharp-tongued, generous to outcasts",
+  "expression": "an angry sneer, chin up, glaring",
+  "face": "a European face with fair skin, a lean sharp jaw, hard cheekbones and slanting dark brows; shaggy bleached-gold hair with dark roots falling round the eyes, clean-shaven, two small ear rings in one ear; sneering green eyes",
+  "body": "hunk",
+  "bodyText": "hard, athletic hunk build, defined chest and abs, strong veined forearms, fair skin with a sheen of sweat",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare back, ragged surgeon's gown",
+  "clothes": "a worn-black linen surgeon's gown reaching mid-thigh, sleeveless and high at the front, tied only at the nape and the back of the waist with bandage-white strips so the whole back, the shoulders and the sides are bare, its hem ragged and one edge split to the hip, tight rust trousers frayed at the hems, scuffed black boots",
+  "palette": [
+   [
+    "worn black",
+    "#37363a"
+   ],
+   [
+    "rust",
+    "#974f35"
+   ],
+   [
+    "bandage white",
+    "#d8d0bd"
+   ]
+  ],
+  "kit": "a thick roll of clean white bandages",
+  "variant": "bandage roll",
+  "work": "Doctor: stitches and binds wounds in the infirmary",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Defiant",
+  "before": "A surgeon who treated outlaws in a back alley",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops round each bare shoulder and through each armpit, pulled tight at the edges of his gown and crossing at an iron ring between the bare shoulder blades, a heavy iron manacle sits on each wrist with a short chain between them, and a pulled-down cloth gag hangs loose round his neck.",
+  "jobPiece": "a roll of bandages",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-5",
+  "name": "Roman bath-attendant thrall",
+  "archetypeFamily": "brainwashed",
+  "twist": "A calm Roman bath attendant, trained long ago to obey, who washes every patient with one smile.",
+  "personality": "calm, obedient, gentle, distant",
+  "expression": "a small, even, placid smile with an unfocused gaze",
+  "face": "a Roman face with smooth fair skin, a high-bridged straight nose, full lips and a clean rounded jaw; perfectly even light brown short curls, clean-shaven; placid, unfocused light blue eyes",
+  "body": "hunk",
+  "bodyText": "statue-like hunk build, firm chest, narrow waist, long strong legs, smooth fair skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a spotless bleached-aqua short-sleeved linen wrap tunic, thin from washing, crossed snugly over the chest and fastened with even pale-grey ties down one side, its hip-length hem neatly mended, close-fitting white linen trousers to the ankle, plain pale-grey cloth slippers",
+  "palette": [
+   [
+    "bleached aqua",
+    "#a3c0bd"
+   ],
+   [
+    "white",
+    "#e0dccf"
+   ],
+   [
+    "pale grey",
+    "#b0afaa"
+   ]
+  ],
+  "kit": "a neat stack of folded white towels",
+  "variant": "folded towels",
+  "work": "Doctor: washes and dries patients in the bathhouse",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Brainwashed",
+  "before": "A bath attendant trained to obey every order",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a stack of folded towels",
+  "keepsake": ""
+ }
+]

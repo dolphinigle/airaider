@@ -1,0 +1,164 @@
+[
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-1",
+  "name": "Roman fountain sage",
+  "archetypeFamily": "ancient sage",
+  "twist": "A cheerful old Roman sage who lives beside four fountains and teaches the elements to play.",
+  "personality": "cheerful, wise, patient, playful",
+  "expression": "a broad, merry smile with crinkled eyes",
+  "face": "a Roman face, fair skin sunburnt pink over the cheeks and nose, a strong high-bridged nose, bright blue eyes with deep laugh lines, thick white brows, curly white hair to the ears, a great bushy white beard down to the collarbones",
+  "body": "bear",
+  "bodyText": "a broad, heavy old bear build, thick shoulders and arms, a big round belly, fair skin sunburnt pink on the chest and forearms",
+  "mark": "",
+  "heightCm": 173,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a loose sun-bleached linen robe with wide sleeves hanging fully open over his bare chest and round belly, fountain-teal and clay-red sashes wound low around his waist, loose clay-red linen trousers gathered at the ankle, flat leather sandals",
+  "palette": [
+   [
+    "sunbleached",
+    "#efe0bf"
+   ],
+   [
+    "fountain teal",
+    "#3ba39b"
+   ],
+   [
+    "clay red",
+    "#b8553a"
+   ]
+  ],
+  "kit": "four small floating orbs, one each of fire, water, earth and wind",
+  "variant": "four element orbs",
+  "work": "nature: waters and tends the vegetable beds on the farm",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-2",
+  "name": "European landslide warden",
+  "archetypeFamily": "gentle giant",
+  "twist": "A mild European giant who holds back landslides and floods and asks only for a quiet supper.",
+  "personality": "mild, steady, modest, protective",
+  "expression": "a small, shy smile under soft eyes",
+  "face": "a European face, fair skin with rosy cheeks, a wide square jaw, a broad straight nose, gentle green eyes under heavy dark brows, short dark brown hair brushed forward, a thick, short dark brown beard",
+  "body": "musclegut",
+  "bodyText": "a towering musclegut build, big muscles with a big round belly, huge shoulders and forearms, a thick neck, fair skin flushed rosy at the neck and arms",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the arms and belly",
+  "clothes": "a moss-brown heavy wool shirt stretched tight over his chest, arms and round belly and tucked in at the waist, sleeves rolled to the elbow, flood-blue stitching along the shoulder seams, a wide belt of riveted iron plates with nothing hanging from it, tight dark green wool trousers, heavy iron-capped boots",
+  "palette": [
+   [
+    "moss brown",
+    "#72643a"
+   ],
+   [
+    "flood blue",
+    "#4a8fc2"
+   ],
+   [
+    "iron",
+    "#4c5054"
+   ]
+  ],
+  "kit": "a rising slab of earth and a thick, flowing band of clear blue water",
+  "variant": "earth and water",
+  "work": "athletics: hauls water barrels and stacks heavy logs in the Work Yard",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "orcish",
+  "lowerGarment": "tight dark green wool trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-3",
+  "name": "European marsh hunter",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A proud, grinning European marsh hunter who hurls burning boulders on the wind and fears nothing.",
+  "personality": "proud, fearless, wild, boisterous",
+  "expression": "a wide, fierce grin and a challenging stare",
+  "face": "a European face, ruddy fair skin, high hard cheekbones, a strong hooked nose, a cleft chin, piercing blue eyes under slanted black brows, thick black hair pulled up into a high, rough topknot, dark stubble along the jaw",
+  "body": "bara",
+  "bodyText": "a massive bara build, a huge bare chest, sculpted abs, thick arms and powerful thighs, ruddy fair skin reddened by wind on the shoulders",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with hide shorts",
+  "clothes": "a short mantle of layered white marsh-bird feathers over both shoulders, tied across the collarbones with a bone-beaded cord, a fully bare chest and abs, snug slate-grey hide shorts laced at the hips, wildfire-orange cloth wraps from ankle to knee, flat hide shoes",
+  "palette": [
+   [
+    "hill slate",
+    "#54626b"
+   ],
+   [
+    "wildfire",
+    "#f25a1c"
+   ],
+   [
+    "feather white",
+    "#f4efe2"
+   ]
+  ],
+  "kit": "two burning boulders carried on a spiralling wind",
+  "variant": "wind-borne burning boulders",
+  "work": "animal handling: feeds and tends the strange beasts at the zoo",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "wolfkin",
+  "lowerGarment": "snug slate-grey hide shorts laced at the hips"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-4",
+  "name": "European cadet elementalist",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A nervous European cadet mage who juggles three elements, drops one and bravely begins again.",
+  "personality": "earnest, nervous, brave, persistent",
+  "expression": "a nervous, hopeful smile with raised brows",
+  "face": "a handsome young adult European face, fair skin with freckles across the nose and cheeks, a firm clean-shaven jaw, a straight narrow nose, wide-set blue eyes, honey-brown hair in a tidy crop with one stray tuft standing up at the crown",
+  "body": "hunk",
+  "bodyText": "a fit hunk build, square shoulders, a firm chest, a trim waist and strong legs, fair skin freckled over the shoulders and forearms",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted cadet jacket",
+  "clothes": "a trim waist-length lavender cadet jacket buttoned to its stand collar, two rows of brass buttons, yellow piping on the cuffs and small yellow shoulder tabs, a narrow yellow waist sash knotted at the side, fitted chestnut-brown breeches, polished brown knee boots, white gloves",
+  "palette": [
+   [
+    "cadet lavender",
+    "#b7a9e6"
+   ],
+   [
+    "cadet yellow",
+    "#f3cb4d"
+   ],
+   [
+    "chestnut brown",
+    "#7a3f22"
+   ]
+  ],
+  "kit": "a small unsteady flame, a wobbling ball of water and a thin curl of breeze",
+  "variant": "flame, water, breeze",
+  "work": "alchemy: stirs and pours soap and simple salves in the workshop",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ }
+]

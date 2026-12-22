@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-1",
+  "name": "Orc bass viol player",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm orc who plays the deep bass viol and soothes the rowdiest tavern.",
+  "personality": "warm, teasing, patient, self-assured",
+  "expression": "a slow, knowing half-smile under lowered lids",
+  "face": "a mature adult orc face with smooth olive-green skin, a soft oval jaw, full mauve-tinted lips and small neat white tusks; heavy-lidded brown eyes, a beauty spot beneath the left one; long pointed ears with champagne pearl drops; smoky silver-blonde hair in a low loose chignon, one long curl falling at the neck",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, smooth olive-green skin, rounded shoulders and a long bare back",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "evening gown with a bare back",
+  "clothes": "a floor-length deep green velvet evening gown with a wide scooped neckline, the back open to the waist, long soft sleeves gathered at the wrists, champagne satin edging along the neckline and back, a dusky mauve satin sash at the waist and mauve satin slippers",
+  "palette": [
+   [
+    "velvet green",
+    "#17523a"
+   ],
+   [
+    "champagne",
+    "#ecd8a7"
+   ],
+   [
+    "dusky mauve",
+    "#8d6480"
+   ]
+  ],
+  "kit": "a tall, dark-varnished bass viol with a carved scroll, and a long horsehair bow",
+  "variant": "bass viol",
+  "work": "Artistry: plays slow evening music on the bass viol for the tavern's guests"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-2",
+  "name": "Orc fire-breather",
+  "archetypeFamily": "delinquent",
+  "twist": "A wild, grinning orc who breathes fire on stage and loves a crowd that shouts back.",
+  "personality": "wild, fearless, rowdy, loyal to her own",
+  "expression": "a wide, daring grin with both tusks showing",
+  "face": "a bold adult orc face with deep green skin, a strong square jaw, a broad nose, thick dark brows and sharp medium tusks; bright yellow eyes rimmed in smudged black kohl; pointed ears with stacked iron rings; a long flame-orange mohawk falling to one side, the sides of the head shaved short",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, a firm bare midriff, strong arms, deep green skin",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bandeau with low trousers",
+  "clothes": "a wide pitch-black leather bandeau with iron studs and a buckled front, the midriff and shoulders bare, low-slung loose black trousers with scarlet and orange flame shapes sewn up from the hems, a broad scarlet leather belt, stacked iron bangles on both forearms and heavy black ankle boots",
+  "palette": [
+   [
+    "flame orange",
+    "#ff6a13"
+   ],
+   [
+    "pitch black",
+    "#17130f"
+   ],
+   [
+    "scarlet",
+    "#c7161c"
+   ]
+  ],
+  "kit": "a pair of short iron-handled fire torches with burning cloth heads, and a small leather-wrapped fuel flask at the belt",
+  "variant": "fire torches",
+  "work": "Artistry: performs a fire-breathing and torch-twirling show for paying crowds"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-3",
+  "name": "Orc war-horn herald",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A solemn orc who sounds the great war horn and can silence a hall with one note.",
+  "personality": "solemn, steady, dignified, dutiful",
+  "expression": "a level, grave gaze with closed lips",
+  "face": "a stately adult orc face with dark moss-green skin, high broad cheekbones, a straight strong nose, a firm wide mouth and thick, evenly curved tusks with bronze bands; pale grey eyes beneath straight black brows; black hair in twin thick braids reaching the waist, bound with bronze rings",
+  "body": "curvy",
+  "bodyText": "a tall hourglass figure with a full bust, a clear waist and round hips, firm broad shoulders and strong thighs, dark moss-green skin",
+  "mark": "",
+  "heightCm": 187,
+  "clothingFamily": "armored",
+  "clothingSubtype": "ceremonial lamellar",
+  "clothes": "a fitted ceremonial cuirass of old-bronze lamellar plates laced with maroon cord, matching short shoulder guards, a thick frost-grey fur collar, a fitted deep maroon long-sleeved under-tunic, bronze bracers, a wide plated belt and a long pleated deep maroon battle skirt over tall dark boots",
+  "palette": [
+   [
+    "old bronze",
+    "#96703a"
+   ],
+   [
+    "deep maroon",
+    "#55191f"
+   ],
+   [
+    "frost grey",
+    "#cdd2d3"
+   ]
+  ],
+  "kit": "a long curved war horn of dark polished horn with engraved bronze bands and a maroon carrying cord",
+  "variant": "great war horn",
+  "work": "Artistry: sounds the great horn and performs the old battle calls at feasts and ceremonies"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-4",
+  "name": "Orc ribbon dancer",
+  "archetypeFamily": "airhead",
+  "twist": "A smiling, floating orc dancer who twirls ribbons beautifully and loses all sense of time.",
+  "personality": "dreamy, sweet, graceful, forgetful",
+  "expression": "a soft, faraway smile",
+  "face": "a delicate-featured adult orc face with light mint-green skin, a long slim jaw, high cheekbones, a narrow nose and slim, small tusks; large aqua eyes with long pale lashes and a touch of peach on the lids; long pointed ears; long, straight pale pink hair to the waist, half of it tied up with a lilac ribbon",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and a dancer's light muscle, light mint-green skin, slim bare arms",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "leotard with stockings",
+  "clothes": "a close-fitted, opaque pale peach silk leotard with a softly curved neckline and thin shoulder straps, an aqua gauze half-skirt tied at the waist and open at the front, opaque peach stockings criss-crossed with lilac ribbons, and soft lilac dancing slippers",
+  "palette": [
+   [
+    "peach",
+    "#ffc9a3"
+   ],
+   [
+    "aqua",
+    "#66d3cf"
+   ],
+   [
+    "lilac",
+    "#c9a6e6"
+   ]
+  ],
+  "kit": "two long silk dancing ribbons, one aqua and one lilac, on short polished wooden wands",
+  "variant": "silk ribbons",
+  "work": "Artistry: dances graceful ribbon dances on the evening stage"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-5",
+  "name": "Orc tavern bagpiper",
+  "archetypeFamily": "lusty",
+  "twist": "A flushed, laughing orc who plays the bagpipes loudly and flirts between every merry tune.",
+  "personality": "lusty, merry, frank, generous",
+  "expression": "flushed cheeks and a laughing, inviting look",
+  "face": "a round, handsome adult orc face with warm green skin, deeply flushed full cheeks, dimples, a short broad nose, full raspberry lips and blunt, sturdy tusks; bright green eyes with laugh lines at the corners; big loose ginger curls spilling past the shoulders",
+  "body": "thick",
+  "bodyText": "heavy-set and soft with a very full bust, a round belly, broad hips and thighs and plump strong arms, warm green skin with a flush across the chest",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "low-necked dress with a pinned-up skirt",
+  "clothes": "an ale-amber tavern dress with a low round neckline, short puffed sleeves and a sturdy front laced with raspberry cord, the full skirt pinned up above one knee over a tartan-green petticoat, a wide brown leather belt, one raspberry garter ribbon, green knee stockings and buckled shoes",
+  "palette": [
+   [
+    "ale amber",
+    "#cf8a22"
+   ],
+   [
+    "tartan green",
+    "#2e6e3e"
+   ],
+   [
+    "raspberry",
+    "#b92b5b"
+   ]
+  ],
+  "kit": "a set of bagpipes with a plump patched leather bag, dark wooden pipes and raspberry tassels",
+  "variant": "leather bagpipes",
+  "work": "Artistry: plays loud dance tunes on the bagpipes for tavern nights"
+ }
+]

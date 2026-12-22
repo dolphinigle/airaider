@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-1",
+  "name": "Island harbour-watch markswoman",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool Island islander who watches the harbour mouth with a heavy crossbow and speaks only when she must.",
+  "personality": "calm, reserved, watchful, precise",
+  "expression": "level grey stare, lips barely parted, unreadable",
+  "face": "a Polynesian islander face, warm tanned skin, broad high cheekbones, full lips and a straight strong brow; long straight black hair in a low sleek tail; cool grey eyes under heavy lashes",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, warm tanned shoulders and arms",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted elven long tunic",
+  "clothes": "a grey-teal elven silk long tunic fitted close from a high collar to the knee, embroidered with coral leaf vines at the hem and cuffs, long tight sleeves, side slits to the hip over fitted dark plum leggings, soft knee boots",
+  "palette": [
+   [
+    "grey teal",
+    "#5f8a8a"
+   ],
+   [
+    "coral pink",
+    "#f0909a"
+   ],
+   [
+    "dark plum",
+    "#3e2a3a"
+   ]
+  ],
+  "kit": "heavy cranequin crossbow with its geared winder and a quiver of long bolts",
+  "variant": "cranequin crossbow",
+  "work": "survival: fishing the harbour shallows and smoking the catch",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-2",
+  "name": "Tribal hill-lookout crossbowwoman",
+  "archetypeFamily": "genki",
+  "twist": "A cheerful Tribal hill lookout who shouts warnings with a laugh and shoots her light crossbow quick and often.",
+  "personality": "bright, loud, tireless, friendly, brave",
+  "expression": "wide open-mouthed grin, eyes sparkling",
+  "face": "a Tribal face, warm medium-brown skin, round full cheeks, a broad soft nose and a wide bright smile; puffy dark curls held back by a lime-green beaded headband; big amber eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, warm brown bare midriff and shoulders",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "halter with short skirt",
+  "clothes": "orange beaded halter top tied at the neck, short cobalt fringed hide skirt over fitted shorts, beaded orange arm cuffs and ankle bands, bare midriff and legs, sandals",
+  "palette": [
+   [
+    "orange",
+    "#f28c28"
+   ],
+   [
+    "cobalt",
+    "#2a52be"
+   ],
+   [
+    "pale lime",
+    "#dbe9a0"
+   ]
+  ],
+  "kit": "light crossbow with a beaded strap and a hip pouch of short bolts",
+  "variant": "light crossbow",
+  "work": "crafting: carving wooden bowls and spoons at the bench",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-3",
+  "name": "Indian festival markswoman",
+  "archetypeFamily": "idol / diva",
+  "twist": "A famous Indian festival markswoman who splits targets with her gilded crossbow before roaring crowds.",
+  "personality": "radiant, proud, showy, confident, warm to her fans",
+  "expression": "a dazzling knowing smile, chin lifted",
+  "face": "an Indian face, rich brown skin, a high-bridged nose, thick straight dark brows, large light brown eyes under long lashes, full lips, a softly squared jaw with a dimpled chin; long glossy black waves falling loose past the shoulders, a gold maang tikka chain along the centre parting",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs; rich brown bare shoulders, arms and midriff",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sheer open-front overgown over a fitted bodice",
+  "clothes": "a sheer pale-saffron silk overgown dotted with small gold spots, worn open down the front and floor-length with wide sleeves, over a fitted sunset-rose silk bodice laced up the front and hung with rows of tiny brass bells along the neckline and hem, bare midriff, ink-teal silk harem trousers gathered at the ankle, a wide ink-teal sash at the hips, gold armlets and belled anklets",
+  "palette": [
+   [
+    "sunset rose",
+    "#e3667a"
+   ],
+   [
+    "ink teal",
+    "#1f4f5f"
+   ],
+   [
+    "pale saffron",
+    "#f6d98a"
+   ]
+  ],
+  "kit": "a gilded light crossbow with a long saffron-tasselled stock and a teal silk quiver of short bolts",
+  "variant": "gilded light crossbow",
+  "work": "Animal Handling: feeds and grooms the zoo's peacocks and caged cheetah",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-4",
+  "name": "Mediterranean courtier's-agent crossbowwoman",
+  "archetypeFamily": "schemer",
+  "twist": "A smooth Mediterranean courtier's agent who carries an ivory-inlaid crossbow and says less than she knows.",
+  "personality": "smooth, patient, observant, discreet",
+  "expression": "half-lidded knowing smile",
+  "face": "a Mediterranean face, light olive skin, almond green eyes, a straight Roman nose and a small beauty mark by the lips; dark brown hair in a smooth low chignon with loose wisps at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, light olive shoulders and collarbones",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "plunging wrap tunic with a belled sash",
+  "clothes": "a long hunter-green paisley-patterned silk wrap tunic with a deep plunging neckline, a wide blush silk sash hung with small brass bells at the waist, slit up both sides to mid-thigh over fitted chestnut silk trousers, chestnut gloves and soft heeled boots",
+  "palette": [
+   [
+    "hunter green",
+    "#2e5e3e"
+   ],
+   [
+    "blush",
+    "#f0c0c0"
+   ],
+   [
+    "chestnut",
+    "#8a4a2a"
+   ]
+  ],
+  "kit": "slim crossbow with a chestnut stock inlaid with ivory, a velvet bolt case",
+  "variant": "ivory-inlaid crossbow",
+  "work": "roguery: the Salon's courtier, charming guests over cards and wine",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "catfolk"
+ }
+]

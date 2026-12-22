@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-1",
+  "name": "Chinese living-ink painter",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A bookish Chinese painter who rarely leaves her room and fights with beasts of living ink.",
+  "personality": "bookish, reclusive, absorbed, dry-humoured, quietly proud",
+  "expression": "sleepy half-smile, eyes half-lidded",
+  "face": "a Chinese face, an adult woman with pale fair skin, a slim oval face, a small straight nose, long sleepy single-lidded dark eyes with faint shadows under them, soft straight brows, a small smudge of ink on one cheek; long messy black hair to her waist, half twisted up around a slim paintbrush, loose strands falling over her face",
+  "body": "slender",
+  "bodyText": "tall-limbed slender build, narrow waist, long bare legs, light muscle, pale fair skin on her bare shoulder and thighs, ink-stained fingertips",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "oversized robe off one shoulder over short trousers",
+  "clothes": "an oversized rice-paper white painter's robe with wide ink-splashed sleeves, sliding off one shoulder and hanging open over a malachite green laced silk bodice, short malachite trousers to the upper thigh, a loose seal-red cord belt, bare legs and flat black cloth shoes",
+  "palette": [
+   [
+    "rice paper",
+    "#f5efdb"
+   ],
+   [
+    "malachite",
+    "#2fa58a"
+   ],
+   [
+    "seal red",
+    "#c9302c"
+   ]
+  ],
+  "kit": "a staff-long paintbrush with a thick black bristle head, a round ink pot on a red cord, a lean tiger and a small crane made of flowing black ink",
+  "variant": "living ink brush",
+  "work": "Artistry: performs painting shows in the tavern, making her ink animals leap and dance for the crowd",
+  "heritage": "chinese",
+  "skin": "pale fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-2",
+  "name": "Japanese paper-bird folder",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A dutiful Japanese papermaker who folds protective paper birds and checks every crease twice.",
+  "personality": "dutiful, careful, modest, persistent, protective",
+  "expression": "attentive, with a small determined smile",
+  "face": "a Japanese face, an adult woman with fair skin, a soft heart-shaped face with a firm chin, a low neat nose, large attentive brown eyes, tidy straight brows, a light flush on her cheeks; dark brown hair in two neat braids crossed over the crown of her head, with short side-parted bangs",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, fair skin, firm bare forearms and nimble hands",
+  "mark": "",
+  "heightCm": 160,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted craft guild kimono with apron",
+  "clothes": "a fitted origami-blue guild kimono wrapped close through the waist, with leaf-gold collar edging and a flat gold sash, sleeves tied back with gold cords to bare the forearms, a narrow blush-white apron with folding tools in its pocket, a straight ankle-length skirt, white split-toed socks and wooden sandals",
+  "palette": [
+   [
+    "origami blue",
+    "#6f9fe8"
+   ],
+   [
+    "leaf gold",
+    "#e0b84a"
+   ],
+   [
+    "blush white",
+    "#fbe6ea"
+   ]
+  ],
+  "kit": "a flock of palm-sized folded white paper birds, several long folded paper blades with sharp edges, a flat belt case of blank paper sheets",
+  "variant": "folded paper birds",
+  "work": "Crafting: makes paper from pulped bark and builds paper screens, lanterns and packing boxes in the workshop",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-3",
+  "name": "Chinese dream-incense mage",
+  "archetypeFamily": "mysterious",
+  "twist": "A veiled Chinese incense mage whose scented smoke shows people what they most fear.",
+  "personality": "mysterious, soft-spoken, observant, composed, unsettling",
+  "expression": "a faint, knowing smile with a steady gaze",
+  "face": "a Chinese face, an adult woman with light tan skin, a long oval face with high cheekbones, a slender high-bridged nose, full lips painted dark amber, upturned pale gold eyes lined in violet, thin arched brows; black hair in one long braid over her shoulder, a sheer smoke-white scarf draped loosely over the back of her hair and held by a fine gold brow chain, her whole face visible",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, light tan skin on her neck and hands",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "silk body-wrap dress",
+  "clothes": "an ankle-length incense-violet silk dress wound close around the body in overlapping diagonal bands, with long tight sleeves ending in points over the hands, a slim open neckline and a slit to the knee, a low jewelled belt of dark amber stones with smoke-white silk tassels, amber drop earrings and soft violet slippers",
+  "palette": [
+   [
+    "incense violet",
+    "#8052a8"
+   ],
+   [
+    "smoke white",
+    "#dcd8e2"
+   ],
+   [
+    "dark amber",
+    "#a8651d"
+   ]
+  ],
+  "kit": "a round pierced brass hand censer on a short chain, trailing curls of pale violet smoke, a small belt box of incense cones",
+  "variant": "dream incense censer",
+  "work": "Alchemy: blends incense, scented oils and perfumed soap in the alchemy workshop",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-4",
+  "name": "Korean rune-charm carver",
+  "archetypeFamily": "scary softie",
+  "twist": "A fierce-looking Korean rune carver who terrifies strangers and carves charms for stray kittens.",
+  "personality": "gruff, intimidating, tender-hearted, loyal, easily embarrassed",
+  "expression": "a deep scowl with a faint blush",
+  "face": "a Korean face, an adult woman with fair skin, a broad strong-jawed face with wide cheekbones, a straight blunt nose, narrow scowling dark eyes under heavy angled brows, full lips pressed together; thick black hair in a rough shoulder-length cut, choppy at the ends and pushed back from her forehead",
+  "body": "voluptuous",
+  "bodyText": "a tall, imposing voluptuous build, a very full bust, wide hips, soft strong thighs, solid shoulders, fair skin, strong carver's hands",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted wool tunic with fur mantle",
+  "clothes": "a tight charcoal-grey wool tunic to mid-thigh with long close sleeves and rune-cyan woven trim at the collar and cuffs, a shaggy pine-brown fur mantle over the shoulders, a wide pine-brown leather belt hung with carving knives at one side, fitted charcoal wool trousers and heavy brown fur-topped boots",
+  "palette": [
+   [
+    "rune cyan",
+    "#37c7c9"
+   ],
+   [
+    "charcoal wool",
+    "#4a4744"
+   ],
+   [
+    "pine brown",
+    "#7b5a3a"
+   ]
+  ],
+  "kit": "a handful of palm-sized wooden charms on leather cords, carved with simple knot and animal shapes that glow cyan, and a short hooked carving knife",
+  "variant": "carved wooden charms",
+  "work": "Crafting: carves bowls, spoons and tool handles in the workshop",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "northern"
+ }
+]

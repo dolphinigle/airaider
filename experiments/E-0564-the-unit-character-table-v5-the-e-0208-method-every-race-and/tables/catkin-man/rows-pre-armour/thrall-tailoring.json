@@ -1,0 +1,229 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-1",
+  "name": "Tiger catkin pit-guard thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "A terrifying catkin pit guard who makes delicate lace and hides his pride in it.",
+  "personality": "gruff, intimidating, careful, secretly proud",
+  "expression": "a hard, threatening glare with one fang showing",
+  "face": "a broad tiger face with deep orange fur and bold black stripes, full white cheek ruffs and a white muzzle, three healed claw marks running across the muzzle and one cheek, a heavy brow, a square jaw, fierce yellow eyes, rounded black-backed ears; short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "huge bara furry build, massive shoulders and arms, thick pecs and sculpted abs, deep orange fur with black stripes, a white furry chest and stomach, a long striped tail",
+  "mark": "face scar: three healed claw marks across the muzzle and cheek",
+  "heightCm": 191,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug dark hemp breechclout wound flat round the hips, coarse ink-grey ankle wraps tied with thread-white cord, chest, arms and thighs bare",
+  "palette": [
+   [
+    "dark hemp",
+    "#7a6a50"
+   ],
+   [
+    "ink grey",
+    "#4c4d52"
+   ],
+   [
+    "thread white",
+    "#d4ccb8"
+   ]
+  ],
+  "kit": "a small round lace pillow with wooden bobbins and a strip of unfinished white lace",
+  "variant": "bobbin lace pillow",
+  "work": "Tailoring: makes lace trims and collars at the tailor's workshop",
+  "disposition": "Menacing",
+  "before": "A guard who kept order in a fighting pit",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron harness frames his shoulders and straps tight across his bare chest, and an iron cuff on each wrist is joined to the other by a chain long enough to work with.",
+  "jobPiece": "a lace pillow with wooden bobbins",
+  "keepsake": "",
+  "lowerGarment": "a snug dark hemp breechclout wound flat round the hips"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-2",
+  "name": "Catkin wool-dyer thrall",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A bashful, kind-hearted catkin wool dyer who colours cloth beautifully and always speaks very softly.",
+  "personality": "shy, kind, gentle, soft-spoken, careful",
+  "expression": "a small shy smile with eyes glancing aside and a faint blush",
+  "face": "an adult pointed house cat face, soft cream fur with warm brown points on the muzzle mask and ears, a short gentle muzzle, a dusky pink nose, soft rounded cheeks over a firm adult jaw, deep blue eyes with long lashes; a soft chestnut fringe growing out of his crown fur and falling over one eye, the ears clear",
+  "body": "hunk",
+  "bodyText": "tall, broad-shouldered hunk furry build, a firm muscled chest and strong arms in cream fur, the brown points darkening his hands, feet and long tail",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a knee-length undyed hemp tunic with a closed round neck, frayed at the hem, its long sleeves stained woad-blue from the cuffs to the elbows, gathered at the waist by a knotted faded madder-pink rag belt; his furry calves bare, feet in undyed hemp foot wraps",
+  "palette": [
+   [
+    "undyed hemp",
+    "#bfb293"
+   ],
+   [
+    "woad blue",
+    "#4f6584"
+   ],
+   [
+    "faded madder pink",
+    "#b07a80"
+   ]
+  ],
+  "kit": "a long wooden dye paddle stained blue and pink",
+  "variant": "wooden dye paddle",
+  "work": "Tailoring: dyes wool and cloth in the dye vats beside the loom",
+  "disposition": "Shy",
+  "before": "A wool dyer in a busy cloth-making town",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a wooden dye paddle",
+  "keepsake": "a faded madder-pink ribbon tied round his tail",
+  "lowerGarment": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-3",
+  "name": "Lynx catkin banner-weaver thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A disciplined catkin banner weaver who works in perfect silence and obeys the smallest gesture.",
+  "personality": "disciplined, silent, attentive, composed",
+  "expression": "a calm, level gaze with the mouth closed",
+  "face": "a strong, dignified lynx face with reddish fur, a cream muzzle and short cream cheek ruffs, tall ears with black tufts, a straight broad nose, calm amber eyes under a steady brow; dark brown hair growing out of his crown fur, drawn up into a neat topknot",
+  "body": "musclegut",
+  "bodyText": "powerful musclegut furry build, big muscles with a big round belly, heavy shoulders and thick forearms, reddish fur with faint darker flecks, a cream furry chest and belly, a short black-tipped tail",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, kimono lowered to the waist",
+  "clothes": "a faded indigo kimono lowered to the waist with its worn sleeves hanging at the hips and its old crimson lining showing, chest and belly bare, wide weathered-grey hakama with a frayed hem, flat straw sandals",
+  "palette": [
+   [
+    "faded indigo",
+    "#4c5a7d"
+   ],
+   [
+    "weathered grey",
+    "#83827f"
+   ],
+   [
+    "old crimson",
+    "#8a3e42"
+   ]
+  ],
+  "kit": "a long smooth wooden weaving shuttle wound with crimson thread",
+  "variant": "weaving shuttle",
+  "work": "Tailoring: weaves banners and heavy cloth on the loom at the tailor's workshop",
+  "disposition": "Perfectly trained",
+  "before": "A banner weaver sworn to a warlord's house",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A broad flat collar of rough dark iron sits close round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a wooden weaving shuttle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-4",
+  "name": "Tabby catkin debt-collector thrall",
+  "archetypeFamily": "penitent",
+  "twist": "A remorseful catkin debt collector who mends blankets for the poor and asks nothing.",
+  "personality": "remorseful, humble, kind, quiet",
+  "expression": "a heavy, sorrowful look with lowered brows and a soft mouth",
+  "face": "a wide, rugged tabby face with thick dark grey-brown fur and black stripes, a clear striped M on the brow, full shaggy cheeks, a pale chin and muzzle, a blunt nose, sad hazel eyes; short thick fur over his crown, no head hair",
+  "body": "bear",
+  "bodyText": "big heavy bear furry build, barrel chest, broad soft belly over strong muscle, thick arms, dense dark striped fur, a pale furry chest, a bushy ringed tail",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long grey-brown mourning shift of coarse wool hanging straight to the shins, patched with dull navy at the elbows and hem, a loose bone-lined hood worn down on the shoulders, sleeves falling past the wrists",
+  "palette": [
+   [
+    "grey-brown",
+    "#7d7063"
+   ],
+   [
+    "bone",
+    "#cfc4ab"
+   ],
+   [
+    "dull navy",
+    "#474f63"
+   ]
+  ],
+  "kit": "a half-mended bone-coloured wool blanket with dull navy patches, a thick darning needle trailing yarn",
+  "variant": "blanket and darning needle",
+  "work": "Tailoring: darns and patches worn blankets at the tailor's workshop",
+  "disposition": "Resigned",
+  "before": "A debt collector who took poor families' last belongings",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "A short length of thick rope is tied from ankle to ankle, and a rope belt round his waist is knotted by its loose end to his left wrist.",
+  "jobPiece": "a half-mended blanket",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-5",
+  "name": "White longhair catkin count thrall",
+  "archetypeFamily": "gentleman",
+  "twist": "A courteous catkin count who embroiders beautifully and thanks even the guards who watch him.",
+  "personality": "courteous, refined, patient, dignified",
+  "expression": "a gracious, composed smile with the chin held high",
+  "face": "an elegant adult longhaired house cat face with silky white fur, long feathery cheeks, a slim straight muzzle, a pale pink nose, fine high cheekbones, clear blue-grey eyes, tall ears with white wisps; long cream hair growing out of his crown fur, combed smooth and tied low with a dull gold ribbon",
+  "body": "slender",
+  "bodyText": "tall slender furry build, long limbs, narrow waist, light graceful muscle, long silky white fur, a cream-white furry chest, a full plumed tail",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "gown, a nobleman's loose morning gown",
+  "clothes": "a loose ankle-length faded-celadon morning gown wrapped closed, its wide old-ivory satin collar fraying and its dull gold edging worn thin, wide old-ivory trousers, scuffed cloth slippers",
+  "palette": [
+   [
+    "faded celadon",
+    "#94a88e"
+   ],
+   [
+    "old ivory",
+    "#d8cfb4"
+   ],
+   [
+    "dull gold",
+    "#a98a50"
+   ]
+  ],
+  "kit": "a round wooden embroidery hoop holding ivory cloth with a half-finished spray of green leaves, a fine needle on gold thread",
+  "variant": "embroidery hoop",
+  "work": "Tailoring: embroiders fine garments and linens at the tailor's workshop",
+  "disposition": "Captured noble",
+  "before": "A count whose lands were lost in a war",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin silken cord is tied round his right wrist, with nothing hanging from it.",
+  "jobPiece": "an embroidery hoop",
+  "keepsake": "a single gold cufflink on a thread round his neck"
+ }
+]

@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-1",
+  "name": "Slavic pit fighter",
+  "archetypeFamily": "tough survivor",
+  "twist": "A hard-bitten Slavic pit fighter who has been knocked down often and always stands up again.",
+  "personality": "stubborn, wary, blunt, enduring",
+  "expression": "a hard, level stare with a set jaw",
+  "face": "a Slavic face, adult and striking, pale freckled skin, high wide cheekbones, a strong square jaw, a straight short nose, hard grey eyes under low straight brows, short choppy dirty-blond hair with a ragged fringe",
+  "body": "athletic",
+  "bodyText": "toned, hard muscle, firm shoulders, defined arms, a flat strong stomach and powerful thighs, pale freckled skin, long healed claw scars across her bare midriff",
+  "mark": "body scar: long healed claw scars across her bare midriff",
+  "heightCm": 171,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "chest wrap with fighting trunks",
+  "clothes": "a plain canvas chest wrap bound flat and tight, low-slung bruise-violet wool fighting trunks cut short, a thick moss-green rope belt knotted at the side, canvas ankle wraps and bare feet; shoulders, midriff and legs bare",
+  "palette": [
+   [
+    "canvas",
+    "#cbb994"
+   ],
+   [
+    "bruise violet",
+    "#6a4a86"
+   ],
+   [
+    "moss stain",
+    "#5f6b3a"
+   ]
+  ],
+  "kit": "bare fists wrapped in worn canvas strips from knuckles to mid-forearm",
+  "variant": "wrapped bare fists",
+  "work": "mining: breaks coal from the seam and loads the carts",
+  "heritage": "slavic",
+  "skin": "pale",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-2",
+  "name": "Nordic wolf-pelt raider",
+  "archetypeFamily": "berserker",
+  "twist": "A roaring Nordic raider who loves every fight and laughs all the way through it.",
+  "personality": "fierce, loud, fearless, merry",
+  "expression": "a wild, open-mouthed laugh with blazing eyes",
+  "face": "a Nordic face, adult and boldly handsome, ruddy skin, broad high cheekbones, a strong straight nose, a wide mouth, pale burning ice-blue eyes under thick dark brows, long dark brown hair in many tight war braids falling past her shoulders, tied with bone rings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips over solid muscle, strong shoulders and arms, ruddy fair skin",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shouldered side-open wrestling tunic",
+  "clothes": "a shaggy pelt-grey wolfskin wrestling tunic hung from one shoulder by a bone toggle and ending at mid-thigh, the other shoulder and both arms bare, open down the bare side and caught with three war-red thongs, a very wide war-red belt knotted in front, close tallow-pale hide breeches to the knee, bare calves and low grey fur shoes",
+  "palette": [
+   [
+    "pelt grey",
+    "#7b7f83"
+   ],
+   [
+    "war red",
+    "#c7271f"
+   ],
+   [
+    "tallow",
+    "#e7dab8"
+   ]
+  ],
+  "kit": "thick hide fist wraps studded with blunt bone knobs over the knuckles",
+  "variant": "bone-studded fist wraps",
+  "work": "survival: hunts big game and brings back meat and hides",
+  "heritage": "nordic",
+  "skin": "ruddy fair",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-3",
+  "name": "Slavic festival wrestler",
+  "archetypeFamily": "airhead",
+  "twist": "A cheerful, easily distracted Slavic festival wrestler who greets every opponent with a wide, sunny smile.",
+  "personality": "cheerful, friendly, distracted, trusting",
+  "expression": "a wide, sunny smile with a dreamy gaze",
+  "face": "a Slavic face, adult and lovely, lightly sun-tanned skin, soft high cheekbones, a rounded nose, full lips, large cloudless blue eyes with long lashes, cropped dark-blond curls that leave her ears and neck clear",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, rounded powerful arms, smooth light-tan skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "one-shouldered athlete's tunic over trunks",
+  "clothes": "a very short hibiscus-pink linen athlete's tunic pinned on one shoulder and pleated to the upper thigh, snug palm-green wrestling trunks beneath, a wide vanilla leather wrestling belt with a round brass buckle, flat laced sandals; one shoulder, arms and legs bare",
+  "palette": [
+   [
+    "hibiscus",
+    "#ee4f78"
+   ],
+   [
+    "palm green",
+    "#2e9a5a"
+   ],
+   [
+    "vanilla",
+    "#fdf0cf"
+   ]
+  ],
+  "kit": "open hands with soft vanilla cotton wraps around the wrists",
+  "variant": "open-hand wrestling",
+  "work": "doctor: runs the hot baths and massages sore muscles in the bathhouse",
+  "heritage": "slavic",
+  "skin": "light tan",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-4",
+  "name": "Nordic trickster grappler",
+  "archetypeFamily": "trickster",
+  "twist": "A grinning Nordic grappler who slips out of every hold and taps opponents on the nose.",
+  "personality": "playful, sly, quick, cheeky",
+  "expression": "a mischievous grin with one brow raised",
+  "face": "a Nordic face, adult and sharply pretty, fair freckled skin, high slim cheekbones, a pointed chin, a narrow upturned nose, mischievous almond-shaped green eyes, short wavy rose-pink hair swept to one side above the jaw",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light supple muscle, slim bare shoulders with freckles on fair skin",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "two-coloured laced grappling suit",
+  "clothes": "a close-cut sleeveless grappling suit of heavy silk, candy red on one half and black on the other, laced down both sides and ending at mid-calf, a separate black collar hung with small round bells, a narrow lemon sash tied at the waist, soft black wrestling slippers; shoulders and arms bare",
+  "palette": [
+   [
+    "candy red",
+    "#e83a4f"
+   ],
+   [
+    "black satin",
+    "#1f1c24"
+   ],
+   [
+    "lemon",
+    "#f9ea7a"
+   ]
+  ],
+  "kit": "padded fingerless grappling gloves in lemon-yellow leather",
+  "variant": "slippery grappling",
+  "work": "roguery: entertains the Salon's guests as a witty, flirting courtier",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "catfolk"
+ }
+]

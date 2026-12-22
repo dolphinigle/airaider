@@ -92,7 +92,7 @@
   "bodyText": "tall and toned, firm broad shoulders, a flat strong stomach, powerful thighs, fair skin",
   "mark": "",
   "heightCm": 178,
-  "clothingFamily": "armored",
+  "clothingFamily": "armored, heavy",
   "clothingSubtype": "polished half-plate",
   "clothes": "polished steel half-plate shaped to the waist, with a plain breastplate, layered shoulder plates, full arm plates and gauntlets, over a high-collared buff arming jacket; a captain-green cape fastened over the left shoulder and falling to the hip; fitted buff riding breeches, a brown sword belt and tall brown boots with steel knee plates; head bare",
   "palette": [
@@ -131,10 +131,14 @@
   "bodyText": "an hourglass figure, a full bust, a clear waist with a lightly toned stomach, round hips, fair skin flushed pink by the sun on the shoulders",
   "mark": "",
   "heightCm": 164,
-  "clothingFamily": "revealing",
-  "clothingSubtype": "open vest over a bust wrap",
-  "clothes": "an open, sleeveless dune-coloured desert vest with indigo stitched borders over a snug, thickly wound sunset-pink bust wrap; a low sunset-pink sash knotted at one side, wide flowing indigo trousers gathered at the ankle, flat tan leather sandals and a tan leather wrist guard; bare midriff and arms",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "boiled-leather cuirass: star-stamped desert rider's armour with flowing trousers, southern dress",
+  "clothes": "a sleeveless indigo boiled-leather cuirass stamped all over with eight-pointed stars, moulded to her bust and waist from a small cleavage opening down to a rounded hem at the hip and buckled shut down the right side with brass buckles, one curved indigo leather shoulder guard on the sword arm, the other shoulder bare, a wide sunset-pink sash knotted at one side, loose dune-coloured cotton trousers gathered at the ankle, an indigo leather bracer on each forearm and flat tan leather boots",
   "palette": [
+   [
+    "indigo",
+    "#31407f"
+   ],
    [
     "dune",
     "#e8cf9a"
@@ -142,10 +146,6 @@
    [
     "sunset pink",
     "#e8787a"
-   ],
-   [
-    "indigo",
-    "#31407f"
    ]
   ],
   "kit": "a single curved scimitar with a brass crossguard and a pink-wrapped grip, and its plain tan leather scabbard",

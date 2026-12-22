@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-1",
+  "name": "Elf shadow walker",
+  "archetypeFamily": "masked mystery",
+  "twist": "A masked elf shadow walker who speaks rarely, steps through darkness and leaves no trace behind.",
+  "personality": "silent, watchful, patient, aloof",
+  "expression": "a still, unreadable look with a faint closed-lip line and a steady gold gaze",
+  "face": "long pointed elf ears, pale violet-grey skin, a long fine adult face with high sharp cheekbones, a narrow straight nose and a thin calm mouth, a smooth white porcelain mask covering the left half of the face from brow to jaw, pale gold eyes, long straight silver hair falling loose to the waist",
+  "body": "slender",
+  "bodyText": "tall and slender with long limbs, narrow shoulders and light lean muscle, pale violet-grey skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "hooded mantle over a long robe",
+  "clothes": "a floor-length bone-grey mantle with wide draped sleeves and a hood lying back on the shoulders, lined in moon teal, worn over a high-collared ink-black robe to the ankles, a narrow moon-teal cord belt, soft black boots; only the face and long pale hands show",
+  "palette": [
+   [
+    "bone grey",
+    "#c8c3b8"
+   ],
+   [
+    "ink black",
+    "#18171d"
+   ],
+   [
+    "moon teal",
+    "#4fa3a0"
+   ]
+  ],
+  "kit": "a dark oval shadow doorway hanging in the air beside him and coils of black mist around his hands",
+  "variant": "shadow doorways",
+  "work": "Alchemy: distils oils and brews potions in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-2",
+  "name": "Elf soul-chain necromancer",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A cold, practical elf necromancer who binds the fallen with soul chains to hold the line, wasting no pity.",
+  "personality": "cold, practical, unsentimental, disciplined, watchful",
+  "expression": "a level, unimpressed stare with a firmly set mouth",
+  "face": "long pointed elf ears, deep dusky brown skin, a long angular adult face with high hard cheekbones, a narrow straight nose and a firm clean-shaven jaw, low straight black brows, cool pale violet eyes, long straight black hair drawn back smooth and tied in a low tail reaching between the shoulder blades",
+  "body": "hunk",
+  "bodyText": "tall and broad-shouldered with firm muscular bare arms, a strong chest and a trim waist, deep dusky brown skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "sleeveless knee-length lamellar coat",
+  "clothes": "a sleeveless knee-length coat of small black lacquered lamellar plates laced in rows with soul-violet cord, a stiff high collar closed to the throat, fitted close over the chest and split from the waist down the front and back, bare muscular arms with broad tarnished silver bracers from wrist to elbow, a soul-violet silk sash wound twice around the waist and knotted at the left hip, fitted black wool breeches and tall black riding boots",
+  "palette": [
+   [
+    "lamellar black",
+    "#1d1b22"
+   ],
+   [
+    "soul violet",
+    "#8b5fd0"
+   ],
+   [
+    "tarnished silver",
+    "#8d9196"
+   ]
+  ],
+  "kit": "long chains of pale violet light linked from glowing rings around both silver bracers",
+  "variant": "soul-binding chains",
+  "work": "Intimidation: thrall master keeping the captives' work rota"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-3",
+  "name": "Elf shadowflame warlock",
+  "archetypeFamily": "bad boy",
+  "twist": "A smirking elf warlock who stole his power from a demon and dares it to collect.",
+  "personality": "reckless, cocky, defiant, charming",
+  "expression": "a crooked, daring smirk with one brow raised",
+  "face": "ash-grey skin, long pointed ears with small dark hoops, a lean adult face with a square jaw, a straight nose and slanted dark brows; short white hair in an undercut, the choppy top pushed forward and tipped in black; glowing green eyes",
+  "body": "hunk",
+  "bodyText": "muscular and athletic, broad shoulders, firm chest, tight waist and strong thighs; smooth ash-grey skin",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide leathers",
+  "clothes": "a sleeveless abyss-violet hide jerkin laced tight down the front and open at the throat and collarbones, matching close-fitted hide trousers laced along the outer legs, seams glowing hellfire green like embers, one long pitch-black glove with clawed fingertips, a narrow pitch-black belt and tall black boots",
+  "palette": [
+   [
+    "abyss violet",
+    "#3a1d5c"
+   ],
+   [
+    "hellfire green",
+    "#5fe07a"
+   ],
+   [
+    "pitch",
+    "#15131a"
+   ]
+  ],
+  "kit": "stolen green shadowflame with a black heart, burning around the clawed glove",
+  "variant": "green shadowflame",
+  "work": "Alchemy: potion brewer, who boils strong tonics and lamp oils over his own green fire"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-4",
+  "name": "Elf shadow-shield knight",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A devoted elf knight whose shadow rises to take every blow meant for his lady.",
+  "personality": "devoted, solemn, dutiful, selfless",
+  "expression": "a calm, solemn gaze with a soft mouth",
+  "face": "fair skin, long pointed ears, a handsome oval adult face with a strong chin, a long straight nose and level dark brows; long dark brown hair tied low with a white ribbon, a few loose strands at the temples; solemn deep blue eyes",
+  "body": "hunk",
+  "bodyText": "tall and well-muscled, broad straight shoulders, a solid chest and a trim waist; fair smooth skin",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "full plate with a surcoat",
+  "clothes": "smooth, unadorned shadow-grey full plate fitted close to the body, a raised pale pink rose crest on the breastplate, rounded shoulder plates edged in pale pink, and a long twilight-blue surcoat belted at the waist and open down the front, its hem fading into wisps of shadow; no helmet",
+  "palette": [
+   [
+    "shadow grey",
+    "#43444d"
+   ],
+   [
+    "pale rose",
+    "#f0c3cf"
+   ],
+   [
+    "twilight blue",
+    "#5d7fb8"
+   ]
+  ],
+  "kit": "a plain knight's longsword and a tall kite shield formed of solid dark shadow",
+  "variant": "solid shadow shield",
+  "work": "Tailoring: needleworker, who mends and embroiders the household's fine linen and cloaks"
+ }
+]

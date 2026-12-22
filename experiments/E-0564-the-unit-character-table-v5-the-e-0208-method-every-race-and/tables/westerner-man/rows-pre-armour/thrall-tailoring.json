@@ -1,0 +1,242 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-1",
+  "name": "European disguise-maker thrall",
+  "archetypeFamily": "sly rogue",
+  "twist": "A clever European disguise maker who sews quietly, smiles often and always plans his next move.",
+  "personality": "clever, patient, charming, secretive",
+  "expression": "a small knowing smile, one brow raised",
+  "face": "a European face with fair skin, red-brown hair parted to one side and falling over one brow, a thin neat moustache, sharp green eyes, a narrow straight nose, high cheekbones, a small plain hoop in one ear",
+  "body": "hunk",
+  "bodyText": "trim, well-cut muscle, firm chest and flat hard stomach, fair skin on strong forearms and neck",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless patchwork tunic of dull plum and mouse-grey scraps, cut neatly to his chest and waist with small even stitches, a frayed hem at the hip, narrow patched charcoal trousers, bare arms",
+  "palette": [
+   [
+    "dull plum",
+    "#6f4b62"
+   ],
+   [
+    "mouse grey",
+    "#8d8982"
+   ],
+   [
+    "charcoal",
+    "#403e42"
+   ]
+  ],
+  "kit": "a sewing needle with dark thread and a half-made coat sleeve",
+  "variant": "needle and sleeve",
+  "work": "Tailoring: sews and alters coats in the tailor's workshop",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Schemer",
+  "before": "A disguise maker for spies and runaway nobles",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "His wrists are tied with rough rope, a short length of slack between them, and he wears a thin iron collar with a short broken chain hanging from its front.",
+  "jobPiece": "a needle and a half-made coat sleeve",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-2",
+  "name": "European court-dandy thrall",
+  "archetypeFamily": "narcissist",
+  "twist": "A vain European court dandy who mends shirts beautifully and considers himself the finest garment present.",
+  "personality": "vain, elegant, proud, witty",
+  "expression": "a cool, self-satisfied smile with lowered lashes",
+  "face": "a European face with clear porcelain-fair skin, long glossy honey-blond hair swept over one shoulder, sapphire-blue eyes with long lashes, a slim straight nose, a fine jaw, a beauty spot under one eye",
+  "body": "slender",
+  "bodyText": "tall and slim, long lines of light muscle, a smooth toned chest, narrow waist, porcelain-fair skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest robe",
+  "clothes": "a torn faded rose-gold satin dressing gown open in a deep front down to the waist, his chest bare, fraying tarnished-silver embroidery on the wide cuffs, snug ivory knee breeches with a mended seam, scuffed ivory court slippers",
+  "palette": [
+   [
+    "faded rose gold",
+    "#c4917f"
+   ],
+   [
+    "ivory",
+    "#e3d8c2"
+   ],
+   [
+    "tarnished silver",
+    "#9c9c98"
+   ]
+  ],
+  "kit": "a round wooden embroidery hoop with a half-finished flower on ivory cloth",
+  "variant": "embroidery hoop",
+  "work": "Tailoring: mends and embroiders fine shirts in the tailor's workshop",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Captured noble",
+  "before": "A court dandy who set the palace fashions",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "He wears a narrow rough iron cuff on each wrist, with no chain between them.",
+  "jobPiece": "an embroidery hoop",
+  "keepsake": "a small cracked silver hand mirror tucked into his waistband"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-3",
+  "name": "Roman toga-maker thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A timid Roman toga maker who jumps at loud voices and still finishes every hem.",
+  "personality": "timid, gentle, diligent, kind",
+  "expression": "worried eyes, brows drawn up, lips slightly parted",
+  "face": "a Roman face with fair skin, short dark brown waves, gentle heavy brows, worried blue eyes, a strong straight high-bridged nose, a broad clean-shaven jaw",
+  "body": "bara",
+  "bodyText": "a huge, powerful build, heavy chest, sculpted abs and thick arms, fair skin on his broad neck and shoulders",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a wide chalk-white draped shift falling in soft folds to the ankles, patched with dove-grey squares, elbow-length loose sleeves, a long strip of dove-grey cloth wound round the waist, a frayed hem over bare feet",
+  "palette": [
+   [
+    "chalk white",
+    "#d5cfc0"
+   ],
+   [
+    "dove grey",
+    "#9b9a98"
+   ],
+   [
+    "faded purple",
+    "#7c6483"
+   ]
+  ],
+  "kit": "a folded bolt of white wool cloth",
+  "variant": "bolt of wool",
+  "work": "Tailoring: cuts and hems woollen cloth in the tailor's workshop",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Fearful",
+  "before": "A toga maker who dressed the city's senators",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A single soft rope loop is tied round one wrist.",
+  "jobPiece": "a folded bolt of white wool",
+  "keepsake": "a strip of faded purple toga border tied round his upper arm"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-4",
+  "name": "European ship's-steward thrall",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A devoted European ship's steward who mends his master's linen and follows his word without question.",
+  "personality": "devoted, steady, tidy, obedient",
+  "expression": "calm and attentive, a faint proud smile",
+  "face": "a European face with fair skin, wavy sandy-brown hair combed back, a short neat beard, steady brown-hazel eyes, level brows, a square chin, faint lines at the eyes",
+  "body": "hunk",
+  "bodyText": "broad shoulders, a full firm chest, a tight waist and strong forearms, fair skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "steward's mess waistcoat",
+  "clothes": "a faded burgundy double-breasted mess waistcoat buttoned tight over his chest, one button mismatched, a starch-white shirt with thin charcoal stripes straining over the arms, sleeves rolled to the elbow, slim charcoal trousers worn shiny at the knees, scuffed black shoes",
+  "palette": [
+   [
+    "faded burgundy",
+    "#74363f"
+   ],
+   [
+    "charcoal",
+    "#45454a"
+   ],
+   [
+    "starch white",
+    "#dcd6c8"
+   ]
+  ],
+  "kit": "a heavy black flat iron with a wooden handle",
+  "variant": "flat iron",
+  "work": "Tailoring: washes, presses and mends linen in the laundry",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Blind loyalty",
+  "before": "A ship's steward who served one captain for years",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a heavy flat iron",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-5",
+  "name": "European hat-maker thrall",
+  "archetypeFamily": "joker",
+  "twist": "A jolly European hat maker who jokes through long days and keeps the sewing room laughing.",
+  "personality": "jolly, playful, warm, hardy",
+  "expression": "a wide open laugh, eyes crinkled",
+  "face": "a European face with fair skin and round apple-red cheeks, thick curly orange-brown hair, a round curly beard, twinkling blue eyes, a broad rounded nose, bushy brows",
+  "body": "bear",
+  "bodyText": "a big, sturdy bear build, heavy shoulders, thick arms and a firm round belly, fair skin with a rosy flush",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless waistcoat pieced from felt scraps in faded teal, mustard and warm brown, hanging open over his bare chest and round belly, loose warm-brown trousers patched with teal felt at the knees, a mustard cloth belt, bare feet",
+  "palette": [
+   [
+    "felt teal",
+    "#5f8583"
+   ],
+   [
+    "mustard",
+    "#b8933f"
+   ],
+   [
+    "warm brown",
+    "#6e4d36"
+   ]
+  ],
+  "kit": "a rounded wooden hat block with a piece of teal felt stretched over it",
+  "variant": "hat block",
+  "work": "Tailoring: shapes felt and sews hats in the tailor's workshop",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Cheerful survivor",
+  "before": "A hat maker with a busy market shop",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "He wears a rough dark iron cuff on each ankle, with no chain between them.",
+  "jobPiece": "a wooden hat block",
+  "keepsake": "a squashed faded-green felt hat from his old shop, worn on his curls"
+ }
+]

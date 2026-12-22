@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-1",
+  "name": "Desert lamp-peddler thrall",
+  "archetypeFamily": "trickster",
+  "twist": "A quick-tongued Desert lamp peddler who praises every dented lamp and watches the gate.",
+  "personality": "quick-witted, charming, sly, watchful, bold",
+  "expression": "a sly sideways half-smile, one brow raised",
+  "face": "a Desert face with warm brown skin, high curved cheekbones, a fine high-bridged nose and full lips; long glossy black curls spilling from under a knotted faded-madder headscarf; sly dark eyes lined with soft kohl",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; warm brown bare arms and shoulders",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "",
+  "clothingSubtype": "fitted",
+  "clothes": "a long faded-madder sash cloth cross-wrapped over the bust into a snug bodice and pinned at the side with a brass pin, bare arms and shoulders, loose dust-coloured trousers gathered at the ankle, a dull teal cloth tie at the waist",
+  "palette": [
+   [
+    "faded madder",
+    "#94503f"
+   ],
+   [
+    "dust",
+    "#b8a888"
+   ],
+   [
+    "dull teal",
+    "#5c8580"
+   ]
+  ],
+  "kit": "a dented brass oil lamp",
+  "variant": "brass oil lamp",
+  "work": "Negotiation: trader, selling brass lamps and trinkets at the trading post",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Schemer",
+  "before": "A bazaar lamp peddler who talked her way past every gate",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "Rough dark iron cuffs, one on each wrist, with no chain between them.",
+  "jobPiece": "a dented brass oil lamp",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-2",
+  "name": "Island fish-trader thrall",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A diligent Island fish trader who counts every catch fairly and works until sundown.",
+  "personality": "diligent, honest, steady, warm, tireless",
+  "expression": "an earnest, open look with a small determined smile",
+  "face": "a Polynesian islander face with sun-tanned skin, broad high cheekbones, a soft rounded nose and full brows; long black wavy hair loose down her back; earnest brown eyes",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs; sun-tanned forearms and calves",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "covered",
+  "clothes": "a calf-length sun-faded blue boat-necked shift dress with a row of shell buttons down the front, sleeves rolled to the elbow, a knotted sand-coloured cloth sash at the waist",
+  "palette": [
+   [
+    "sun-faded blue",
+    "#7a93a5"
+   ],
+   [
+    "sand",
+    "#cdbd9b"
+   ],
+   [
+    "shell",
+    "#e8dccb"
+   ]
+  ],
+  "kit": "a string of dried fish",
+  "variant": "string of dried fish",
+  "work": "Negotiation: trader, weighing and selling the catch at the trading post",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Earnest worker",
+  "before": "A harbour fish trader known for honest scales",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A thin plain cord tied round her neck as a collar.",
+  "jobPiece": "a string of dried fish",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-3",
+  "name": "Tribal cattle-trader thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm Tribal cattle trader who settles every bargain with a teasing laugh.",
+  "personality": "warm, teasing, capable, easy-going, generous",
+  "expression": "an amused, knowing smile, eyes half-lidded",
+  "face": "a Tribal face with deep brown skin, high broad cheekbones, a broad soft nose and full curved lips; tall wrapped braids built into a crown; amused dark eyes under strong brows",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs; deep brown bare shoulders and arms",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bolero over a chest band, low tiered skirt",
+  "clothes": "a worn faded-indigo short fitted bolero laced across a cream chest band, bare midriff, a long tiered red-clay skirt hung low on the hips to the ankle, frayed and patched",
+  "palette": [
+   [
+    "faded indigo",
+    "#485b85"
+   ],
+   [
+    "red clay",
+    "#a85a3d"
+   ],
+   [
+    "cream",
+    "#e2d6bc"
+   ]
+  ],
+  "kit": "a carved wooden tally stick",
+  "variant": "carved tally stick",
+  "work": "Negotiation: broker, settling livestock bargains at the trading post",
+  "heritage": "tribal",
+  "skin": "deep brown",
+  "dress": "southern",
+  "disposition": "Unruffled",
+  "before": "A cattle trader who brokered herds between villages",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a carved wooden tally stick",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-4",
+  "name": "Indian cloth-broker thrall",
+  "archetypeFamily": "joker",
+  "twist": "A merry Indian cloth broker who jokes through every haggle and keeps the whole yard laughing.",
+  "personality": "merry, quick-witted, warm, shrewd, resilient",
+  "expression": "a wide dimpled grin, eyes crinkled with laughter",
+  "face": "an Indian face with warm tanned skin, deep dimples in both cheeks, thick black curls cut bouncy to the jaw, laughing dark brown eyes under full arched brows, a rounded nose and a wide expressive mouth",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, warm tanned forearms and throat",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "draper's fitted jacket with churidar",
+  "clothes": "a faded rust-orange cotton draper's jacket buttoned snug down the front to the waist and flaring short over the hips, an open round neckline, elbow sleeves turned back to show faded print-blue block-printed cuff linings, a patch at one elbow, slim patched cream churidar trousers gathered in folds at the ankles, a frayed print-blue cloth tie at the waist, scuffed flat sandals",
+  "palette": [
+   [
+    "faded rust orange",
+    "#b56a3c"
+   ],
+   [
+    "patched cream",
+    "#e0d5bd"
+   ],
+   [
+    "faded print blue",
+    "#5a6e94"
+   ]
+  ],
+  "kit": "a bolt of block-printed cotton cloth",
+  "variant": "cloth bolt",
+  "work": "Negotiation: haggling cloth and goods prices as the camp's trader",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Cheerful survivor",
+  "before": "Brokered cloth bolts between village weavers and city drapers",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron cuffs on each wrist joined by a short chain, and a broad flat dark iron collar at her throat, its front smooth and plain all the way round.",
+  "jobPiece": "a bolt of block-printed cotton cloth",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-5",
+  "name": "Mediterranean harbour-clerk thrall",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A nervous Mediterranean harbour clerk who trembles before buyers and never miscounts a coin.",
+  "personality": "anxious, precise, clumsy, honest, kind",
+  "expression": "an anxious look, a faint blush, lips pressed together",
+  "face": "a Mediterranean face with light olive skin, a straight Greek nose, soft round cheeks and full brows; dark brown hair in a loose low bun with stray strands falling free; anxious hazel eyes",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle; light olive neck and collarbone",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-front top",
+  "clothes": "a worn faded-navy clerk's blouse unbuttoned low at the neck with ink-stained cuffs, tucked into a slim ivory skirt slit at one side to mid-thigh, a narrow ink-dark belt",
+  "palette": [
+   [
+    "faded navy",
+    "#3d4a68"
+   ],
+   [
+    "ink",
+    "#2c2c34"
+   ],
+   [
+    "ivory",
+    "#e5dfd0"
+   ]
+  ],
+  "kit": "a ledger and a quill",
+  "variant": "ledger and quill",
+  "work": "Negotiation: broker, keeping the trade accounts at the trading post",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Fearful",
+  "before": "A harbour clerk who tallied cargo and coin",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "Rough hide cuffs tied with cord, one on each wrist, with no chain between them.",
+  "jobPiece": "a ledger and a quill",
+  "keepsake": ""
+ }
+]

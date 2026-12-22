@@ -1,0 +1,167 @@
+[
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-1",
+  "name": "Slavic mirror-plate paladin",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A flawless Slavic paladin who holds himself to the strictest vows and expects the same.",
+  "personality": "strict, disciplined, proud, honest, demanding",
+  "expression": "stern, level gaze, lips pressed firm",
+  "face": "a Slavic face, pale clear skin, high wide cheekbones, a straight narrow nose, a sharp clean-shaven jaw, stern blue eyes under straight dark brows, dark brown hair cut precisely short with a razor-straight side parting",
+  "body": "hunk",
+  "bodyText": "tall, well-proportioned muscular build, broad shoulders, firm chest, defined abs and a narrow waist, pale smooth-toned skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "full plate, mirror-polished paladin",
+  "clothes": "mirror-bright steel full plate fitted close to a broad chest and narrow waist, thin white-gold edging on every plate, a high steel gorget, a sky-blue silk sash tied around the waist, a long spotless white cape from both shoulders, head bare",
+  "palette": [
+   [
+    "mirror steel",
+    "#d9e1e8"
+   ],
+   [
+    "holy sky",
+    "#58a9e8"
+   ],
+   [
+    "white gold",
+    "#efdfae"
+   ]
+  ],
+  "kit": "a longsword with a white-gold hilt and a blade made of pure radiant light",
+  "variant": "radiant light sword",
+  "work": "Leadership: drill trainer, teaches recruits formation and discipline in the training yard",
+  "heritage": "slavic",
+  "skin": "pale",
+  "dress": "northern",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-2",
+  "name": "Nordic healing-light giant",
+  "archetypeFamily": "gentle giant",
+  "twist": "A mountain of a Nordic whose warm light mends wounds and calms frightened hearts.",
+  "personality": "gentle, patient, warm, protective",
+  "expression": "soft, reassuring smile",
+  "face": "a Nordic face, fair skin with a light flush, a broad strong brow, a wide straight nose, full cheeks over a heavy square jaw, soft blue eyes with faint laugh lines, sandy-blond hair in short loose waves, a short soft sandy beard",
+  "body": "bara",
+  "bodyText": "towering, massively muscular build, huge shoulders, thick pecs, sculpted abs, heavy arms and big warm hands, fair skin with a light dusting of sandy hair on the chest and forearms",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "wide wool robe",
+  "clothes": "a wide ankle-length white wool robe hanging in heavy folds from huge shoulders, sunrise-gold stitching along the hem, neckline and wide sleeves, a broad soft lavender cloth sash around the waist, simple brown leather sandals on bare feet",
+  "palette": [
+   [
+    "wool white",
+    "#f9f4e8"
+   ],
+   [
+    "sunrise gold",
+    "#f5b942"
+   ],
+   [
+    "soft lavender",
+    "#b7a8dc"
+   ]
+  ],
+  "kit": "no weapon, large bare hands glowing with warm golden healing light",
+  "variant": "healing hands",
+  "work": "Nature: gardener, grows vegetables and healing herbs in the camp garden",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "light"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-3",
+  "name": "Nordic sun-disc zealot",
+  "archetypeFamily": "zealot",
+  "twist": "A fervent Nordic who carries a blazing sun disc and walks gladly into darkness.",
+  "personality": "fervent, fearless, intense, generous",
+  "expression": "burning stare, fierce joyful smile",
+  "face": "a Nordic face, fair skin flushed warm by the sun, broad high cheekbones, a strong high-bridged nose, a hard clean-shaven jaw with a cleft chin, intense pale blue eyes, a shaved head with one light blond topknot bound in a bronze ring",
+  "body": "bara",
+  "bodyText": "powerful, heavily muscled build, huge pecs, sharply sculpted abs, thick arms and thighs, sun-flushed fair skin with a light blond dusting on the chest and a thin trail below the navel",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth with a ritual bronze collar",
+  "clothes": "a wide bronze collar of overlapping scale-shaped sun rays resting on the shoulders above a bare chest and bare abs, red-enamelled bronze armbands, bright white cloth wraps on the forearms, a short fitted gold cotton loincloth under a narrow bronze belt with nothing hanging from it, bare thighs, bronze-strapped sandals",
+  "palette": [
+   [
+    "sun bronze",
+    "#d08f2e"
+   ],
+   [
+    "blinding white",
+    "#fffdf3"
+   ],
+   [
+    "ritual red",
+    "#b22d25"
+   ]
+  ],
+  "kit": "a shield-sized bronze sun disc with a rayed rim, blazing with white holy light",
+  "variant": "radiant sun disc",
+  "work": "Mining: ore miner, breaks and hauls ore in the deepest tunnels of the mine",
+  "heritage": "nordic",
+  "skin": "fair, sun-flushed",
+  "dress": "dragonkin",
+  "bodyHair": "light",
+  "lowerGarment": "a short fitted gold cotton loincloth"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-4",
+  "name": "Slavic golden-barrier novice",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A round-bellied young Slavic novice who prays hard and shields friends with golden light.",
+  "personality": "earnest, hopeful, hard-working, loyal",
+  "expression": "bright, determined smile",
+  "face": "a young adult Slavic face, fair skin with rosy cheeks, a broad soft nose, wide cheekbones, a sturdy rounded clean-shaven jaw, thick brown brows, hopeful green eyes, short fluffy brown hair falling over the forehead",
+  "body": "musclegut",
+  "bodyText": "stocky, strong adult build, big muscles with a big round belly, thick arms, heavy shoulders and sturdy legs, rosy fair skin",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "padded breastplate with a single pauldron",
+  "clothes": "a plain cream quilted breastplate with brown leather side straps, rounded over a big belly, one oversized polished golden pauldron on the left shoulder, a thigh-length cream wool tunic with short sleeves and bare forearms, a berry-blue cloth belt, loose berry-blue trousers tucked into sturdy brown boots",
+  "palette": [
+   [
+    "novice cream",
+    "#f7ebcd"
+   ],
+   [
+    "pauldron gold",
+    "#dfa32b"
+   ],
+   [
+    "berry blue",
+    "#3e4f9b"
+   ]
+  ],
+  "kit": "a round, see-through barrier of golden light cast from a plain golden gauntlet",
+  "variant": "golden light barrier",
+  "work": "Athletics: Work Yard labourer, chops firewood, hauls water and stacks logs",
+  "heritage": "slavic",
+  "skin": "fair, rosy",
+  "dress": "northern",
+  "bodyHair": "none"
+ }
+]

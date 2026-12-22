@@ -15,9 +15,9 @@
   "mark": "",
   "heightCm": 183,
   "bulge": "none",
-  "clothingFamily": "armored",
-  "clothingSubtype": "polished half-plate with tabard",
-  "clothes": "polished steel half-plate with rounded pauldrons, breastplate and gauntlets, its small old dents buffed smooth, a knee-length storybook-coral tabard belted at the waist, fitted plume-blue hose, steel greaves, and an open-faced steel helm with a short plume-blue feather",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "full plate, storybook knight's plate with scallop-shell joints, western dress",
+  "clothes": "old-fashioned polished steel full plate covering him from neck to foot, a rounded breastplate and belly plates shaped to his chest and waist, every plate bordered with a broad storybook-coral enamel band, large scallop-shell shapes at the shoulders, elbows and knees, smooth gauntlets and pointed steel shoes, its small old dents buffed smooth, a plume-blue silk sash tied round the waist and a short plume-blue cape",
   "palette": [
    [
     "storybook coral",
@@ -135,10 +135,14 @@
   "mark": "",
   "heightCm": 178,
   "bulge": "large",
-  "clothingFamily": "revealing",
-  "clothingSubtype": "belly window, cropped fencing shirt",
-  "clothes": "a cropped washed-jade linen fencing shirt with short sleeves and a quilted front, laced loosely at the throat and cut off just under the chest to leave the whole round belly bare, one dark-date leather guard buckled over the sword shoulder, broad dark-date wrist guards, a plain dark-date leather belt with nothing hanging from it, fitted desert-rose cotton trousers and dark-date leather sandals",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "scale, sleeveless pointed-scale champion's vest, southern dress",
+  "clothes": "a worn sleeveless vest of large pointed iron scales lacquered dark date-brown, curving over his chest and whole round belly and ending at the waist, buckled shut down the left side, a washed-jade cotton border at the neck and armholes with a small opening at the collar, bare thick arms, broad dark-date leather wrist guards, a plain dark-date leather belt with nothing hanging from it, fitted desert-rose cotton trousers, dark-date leather sandals",
   "palette": [
+   [
+    "dark date",
+    "#4f2d2a"
+   ],
    [
     "washed jade",
     "#7fbf9f"
@@ -146,10 +150,6 @@
    [
     "desert rose",
     "#d98a7a"
-   ],
-   [
-    "dark date",
-    "#4f2d2a"
    ]
   ],
   "kit": "a heavy forward-curved falcata with a hooked bronze hilt",

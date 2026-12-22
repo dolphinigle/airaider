@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-1",
+  "name": "Desert water-finding scout",
+  "archetypeFamily": "tough survivor",
+  "twist": "A tough Desert scout who finds water in the dunes and never loses her way.",
+  "personality": "hardy, watchful, blunt, dependable",
+  "expression": "narrowed, steady eyes and a firm mouth",
+  "face": "a Desert face, warm brown skin, black hair wound under an indigo headwrap with a few loose strands at the temple, dark eyes under strong straight brows, high cheekbones, a narrow aquiline nose",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, strong thighs, lean warm brown arms",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "tight leathers",
+  "clothes": "high-necked sleeveless sand camel-suede body-jerkin laced tight up both sides to the hip, fitted indigo riding breeches, rust leather forearm wraps and wrapped desert boots, indigo headwrap with a loose trailing tail, bare arms",
+  "palette": [
+   [
+    "sand",
+    "#d6bd8a"
+   ],
+   [
+    "indigo",
+    "#24346f"
+   ],
+   [
+    "rust",
+    "#a0482a"
+   ]
+  ],
+  "kit": "a goatskin water skin and a curved skinning knife",
+  "variant": "water skin, curved knife",
+  "work": "Survival: finding water, hunting and gathering on desert scouting runs",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-2",
+  "name": "Island crab trapper",
+  "archetypeFamily": "tomboy",
+  "twist": "An easy-going Island crab trapper who hauls her pots on the reef and laughs with the fishermen.",
+  "personality": "easy-going, sporty, friendly, blunt, hardy",
+  "expression": "a wide lopsided grin, one brow raised",
+  "face": "a Polynesian islander face, deep sun-tanned skin, a broad soft nose, a strong square jaw with deep dimples, thick straight dark brows, bright brown eyes, shaggy straight jaw-length brown hair with sun-bleached tips and a choppy side-swept fringe",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; deep tanned bare midriff, arms and legs",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "knotted crop top with short trunks",
+  "clothes": "salt-white and kelp-olive striped short-sleeved cotton top knotted tight at the ribs, bare midriff, short crab-orange canvas trunks with rolled hems on a knotted rope belt, woven reef sandals",
+  "palette": [
+   [
+    "kelp olive",
+    "#6b7a34"
+   ],
+   [
+    "crab orange",
+    "#e86b33"
+   ],
+   [
+    "salt white",
+    "#f4f1ea"
+   ]
+  ],
+  "kit": "a long iron-tipped crab hook and a woven rattan reef trap on a rope",
+  "variant": "crab hook and reef trap",
+  "work": "Survival: traps crabs and spiny lobsters on the reef for the kitchen",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-3",
+  "name": "Tribal root-and-herb forager",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A bookish Tribal forager who knows every root and herb and gathers them with care.",
+  "personality": "studious, absorbed, precise, quietly enthusiastic",
+  "expression": "wide, intent eyes, lips parted in focus",
+  "face": "a Tribal savanna face, deep brown skin, a tall puff of tight black coils, bright amber eyes, a broad soft nose, full lips, round open cheeks",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, strong thighs, a lean deep brown midriff",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "fur-edged bib top and fringed shorts",
+  "clothes": "a red hide bib top laced at the neck and back and edged with feather-white fur, bare midriff and back, short earth-brown hide shorts hung with a bone-bead fringe, fur ankle wraps",
+  "palette": [
+   [
+    "earth brown",
+    "#6c4425"
+   ],
+   [
+    "red",
+    "#a32b22"
+   ],
+   [
+    "feather white",
+    "#f3efe6"
+   ]
+  ],
+  "kit": "a short hooked root knife and a stuffed hide herb satchel with bundles tied in cord",
+  "variant": "root knife, satchel",
+  "work": "Survival: digging roots and gathering wild herbs for the stores",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-4",
+  "name": "Indian jungle herb gatherer",
+  "archetypeFamily": "dandere",
+  "twist": "A gentle Indian herb gatherer who walks the jungle quietly and knows which leaves heal a fever.",
+  "personality": "gentle, shy, observant, kind",
+  "expression": "soft, downcast smile and a faint blush",
+  "face": "an Indian face, tanned golden-brown skin, a long thick black braid over one shoulder, soft brown almond eyes, a gently rounded face, a small straight nose with a tiny gold stud",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, tanned golden-brown hands and throat",
+  "mark": "",
+  "heightCm": 160,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted elven forester's surcoat",
+  "clothes": "a close-fitting jungle-green elven forester's surcoat to the knee with long narrow sleeves, laced along both sides to hug her waist and hips, marigold vine embroidery trailing along the leaf-cut hem and cuffs, over fitted white linen breeches and soft green knee boots",
+  "palette": [
+   [
+    "jungle green",
+    "#2e6a3b"
+   ],
+   [
+    "marigold",
+    "#f2a32a"
+   ],
+   [
+    "white",
+    "#fafafa"
+   ]
+  ],
+  "kit": "a woven bamboo herb basket on a strap and a small curved sickle",
+  "variant": "bamboo basket, sickle",
+  "work": "Survival: gathering medicinal leaves and herbs for the infirmary",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-5",
+  "name": "Mediterranean cliff goat hunter",
+  "archetypeFamily": "joker",
+  "twist": "A cheerful Mediterranean goat hunter who climbs the cliffs and jokes with the herders.",
+  "personality": "cheerful, playful, bold, sociable",
+  "expression": "wide laughing grin, bright eyes",
+  "face": "a Mediterranean face, light olive skin, dark curls tied back with loose ringlets at the cheeks, hazel eyes, a strong high-bridged nose, a wide mouth with dimples",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, sun-warmed olive arms and shoulders",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-front top",
+  "clothes": "sleeveless olive linen tunic cut short at the hip and laced loosely open down the chest, fitted sky-blue trousers rolled to mid-calf, wide terracotta sash, laced climbing sandals",
+  "palette": [
+   [
+    "olive",
+    "#7b8a3a"
+   ],
+   [
+    "sky",
+    "#8fc0e2"
+   ],
+   [
+    "terracotta",
+    "#c35a32"
+   ]
+  ],
+  "kit": "a coil of braided climbing rope and a short hunting spear",
+  "variant": "short hunting spear",
+  "work": "Survival: hunting wild goats on the cliffs and dressing the meat",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
+ }
+]

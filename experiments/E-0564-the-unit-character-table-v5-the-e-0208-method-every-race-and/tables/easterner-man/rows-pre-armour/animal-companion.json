@@ -1,0 +1,163 @@
+[
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-1",
+  "name": "Korean snow ranger with a golden eagle",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A quiet Korean snow ranger who hunts with a golden eagle and trusts its eyes completely.",
+  "personality": "quiet, watchful, steady, self-reliant",
+  "expression": "calm and level, eyes on the distance",
+  "face": "a Korean face with fair, lightly wind-flushed skin, high wide cheekbones, a straight nose and a firm jaw under light black stubble; narrow single-lidded brown eyes with a far-seeing look, straight dark brows; black medium-length hair blown back and to one side by the wind",
+  "body": "hunk",
+  "bodyText": "tall, muscular hunk build with broad shoulders, a full fair-skinned chest, defined abs and strong forearms",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, winter fur coat",
+  "clothes": "a heavy knee-length eagle-brown fur coat with a thick snow-white fur collar, worn open over a bare chest and abs and held at one shoulder by a round iron brooch; a thick brown leather falconer's glove on the left hand, a wide plain leather belt, straight steel-blue wool trousers and white fur-topped boots",
+  "palette": [
+   [
+    "eagle brown",
+    "#7d5426"
+   ],
+   [
+    "snowfield",
+    "#f0f3f5"
+   ],
+   [
+    "steel sky",
+    "#5b86ad"
+   ]
+  ],
+  "kit": "a trained golden eagle with bronze-brown feathers and plain leather leg straps",
+  "variant": "golden eagle",
+  "work": "Survival: hunts winter game and brings meat and hides to the hunting lodge",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-2",
+  "name": "Chinese grassland mastiff fighter",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A wild Chinese grassland fighter who charges beside his giant mastiff and howls along with it.",
+  "personality": "wild, fearless, loud, loyal",
+  "expression": "a wide, fierce grin with bright eyes",
+  "face": "a Chinese face with light tan, sun-warmed skin, broad cheekbones, a strong wide nose and a heavy square jaw with a short black beard; wild dark-gold eyes under thick slanted brows; long loose black hair with a braid at each side of the face, threaded with bone and red beads",
+  "body": "bara",
+  "bodyText": "huge bara build with massive shoulders, a thick light-tan chest, sculpted abs, heavy arms and powerful thighs",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with breeches, short open bolero",
+  "clothes": "a very short sleeveless teal felt riding bolero edged in saddle-red braid, open over a bare chest and bare abs; black fur wristbands, a braided black horsehair belt with nothing hanging from it, close fleece-cream wool riding breeches, and tall black felt boots with saddle-red trim and upturned toes",
+  "palette": [
+   [
+    "felt teal",
+    "#17787a"
+   ],
+   [
+    "saddle red",
+    "#b8382a"
+   ],
+   [
+    "fleece cream",
+    "#efe3c4"
+   ]
+  ],
+  "kit": "a giant shaggy black mastiff with a thick neck ruff and a broad teal felt collar",
+  "variant": "giant mastiff",
+  "work": "Animal Handling: feeds and grooms the herds and shears the sheep at the livestock pens",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "wolfkin",
+  "lowerGarment": "close fleece-cream wool riding breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-3",
+  "name": "Japanese snow monkey handler",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A grouchy Japanese monkey handler who blames the animal for everything and shares every meal.",
+  "personality": "grouchy, sarcastic, stubborn, secretly caring",
+  "expression": "a tired scowl with one brow raised",
+  "face": "a Japanese face with light tan skin, a blunt straight nose, a strong chin and a wide, downturned mouth; hooded grouchy brown eyes under low heavy brows; dark brown short bristly hair standing up at the front, with thick sideburns down to the jaw",
+  "body": "hunk",
+  "bodyText": "compact, solid hunk build with a thick neck, round shoulders, a firm light-tan chest, a trim waist and sturdy legs",
+  "mark": "",
+  "heightCm": 172,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "close belted travelling jacket and snug leggings",
+  "clothes": "a close-fitting hip-length russet cotton travelling jacket, crossed high at the chest and pulled taut over the pecs and arms, with a monkey-tan collar band and cuffs; a narrow storm-indigo cloth belt knotted at the side, snug storm-indigo leggings, tan cloth gaiters tied below the knee and straw sandals over dark split-toed socks",
+  "palette": [
+   [
+    "travel russet",
+    "#a94f31"
+   ],
+   [
+    "monkey tan",
+    "#cdaa80"
+   ],
+   [
+    "storm indigo",
+    "#33416f"
+   ]
+  ],
+  "kit": "a clever snow monkey with thick tan fur, a pink face and a tiny indigo vest, with a small pouch of roasted nuts",
+  "variant": "snow monkey",
+  "work": "Artistry: performs juggling and tumbling tricks with his monkey on the tavern stage",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-4",
+  "name": "Korean leopard bounty officer",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold Korean bounty officer whose spotted leopard finds the target while he collects the fee.",
+  "personality": "cold, greedy, precise, patient",
+  "expression": "a cool, bored look with a faint smirk",
+  "face": "a Korean face with fair, smooth skin, a slim high-bridged nose, sharp cheekbones and a narrow clean-shaven jaw; long single-lidded eyes in a pitiless light brown under thin straight brows; glossy black hair parted off-centre, falling beside the cheekbones and long at the nape",
+  "body": "lean",
+  "bodyText": "tall, lean build with long legs, a narrow waist, tight wiry muscle and a flat, fair-skinned stomach",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted officer's coat, patterned silk",
+  "clothes": "a slim thigh-length black officer's coat with a tone-on-tone rosette pattern woven into the silk, buttoned to a high stand collar, with cold-mint cuffs and lining and one gold cord at the shoulder; a wide spotted-gold silk sash wrapped tight at the waist, black gloves, narrow black breeches and polished knee-high black boots",
+  "palette": [
+   [
+    "spotted gold",
+    "#d9a648"
+   ],
+   [
+    "officer black",
+    "#1b1a1f"
+   ],
+   [
+    "cold mint",
+    "#a5dccb"
+   ]
+  ],
+  "kit": "a silent spotted leopard with a slim gold collar, with a sealed fee purse at his sash",
+  "variant": "spotted leopard",
+  "work": "Negotiation: brokers contracts and settles fees at the trading office",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "catfolk"
+ }
+]

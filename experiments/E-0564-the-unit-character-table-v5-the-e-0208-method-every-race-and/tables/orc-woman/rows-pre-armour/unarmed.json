@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-1",
+  "name": "Orc champion show wrestler",
+  "archetypeFamily": "idol / diva",
+  "twist": "A dazzling orc wrestler who lifts opponents overhead and blows a kiss to the stands.",
+  "personality": "confident, generous, flirtatious, proud",
+  "expression": "a wide, dazzling smile with one brow raised",
+  "face": "gleaming emerald green skin, an adult heart-shaped face with high round cheekbones, full lips and a strong chin, small polished white tusks, long pointed ears with gold hoops, huge golden-blonde curls past the shoulders, electric blue eyes with long dark lashes",
+  "body": "voluptuous",
+  "bodyText": "tall and powerful with a very full bust, wide hips, thick strong thighs and firm round shoulders, gleaming emerald green skin",
+  "mark": "",
+  "heightCm": 186,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "two-piece, show wrestler",
+  "clothes": "a structured electric blue halter ring top sewn with white stars and edged in gold braid, high-waisted white champion's trunks with gold side lacing, a broad gold-plated belt, knee-high blue leather boots with white laces; bare arms, midriff and thighs",
+  "palette": [
+   [
+    "ring gold",
+    "#f7cd46"
+   ],
+   [
+    "electric blue",
+    "#1f5fff"
+   ],
+   [
+    "hot white",
+    "#fffdf5"
+   ]
+  ],
+  "kit": "bare hands, a broad gold-plated champion's belt with a plain star boss, and gold-studded leather wrist bands",
+  "variant": "overhead lift wrestling",
+  "work": "artistry: sings and performs feats of strength for the evening crowd on the tavern stage"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-2",
+  "name": "Orc nerve-strike adept",
+  "archetypeFamily": "kuudere",
+  "twist": "An expressionless orc fighter who finds one nerve, presses it, and the match is over.",
+  "personality": "calm, precise, reserved, observant",
+  "expression": "a level, unreadable gaze with closed lips",
+  "face": "pale grey-green skin, a long oval adult face with a straight narrow nose, sharp cheekbones and thin straight brows, very small neat tusks, pointed ears, black hair drawn back into a smooth bun at the crown, cool pale jade eyes",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light, finely cut muscle in the arms and back, pale grey-green skin",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped leotard with footless stockings",
+  "clothes": "a sleeveless pale jade leotard of overlapping wrapped cloth with a high crossed neckline, a wide plum sash knotted at one hip, opaque sand-white footless stockings bound at the ankles with plum cord; bare arms, shoulders and feet",
+  "palette": [
+   [
+    "pale jade",
+    "#a6d6bd"
+   ],
+   [
+    "plum wine",
+    "#6b1f4a"
+   ],
+   [
+    "sand white",
+    "#f3ecd8"
+   ]
+  ],
+  "kit": "bare hands with sand-white linen wrapped around each finger and the wrists",
+  "variant": "pressure-point strikes",
+  "work": "doctor: presses out cramps and sets stiff joints for patients in the bathhouse"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-3",
+  "name": "Orc iron-fist challenger",
+  "archetypeFamily": "rival",
+  "twist": "A competitive orc brawler who trains every day to outpunch the one who beat her.",
+  "personality": "competitive, driven, proud, honest",
+  "expression": "a fierce, eager smirk with a direct stare",
+  "face": "vivid moss green skin, a square-jawed adult face with a short strong nose, thick angled brows and a broad mouth, medium upright tusks, pointed ears with small brass studs, short full violet curls falling over the forehead, bright orange eyes",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle with broad firm shoulders, a defined back, a flat hard stomach and strong thighs, vivid moss green skin",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare back, side-split fight tunic",
+  "clothes": "a fitted purple sleeveless fight tunic with a high coral-edged collar and a fully open back, its knee-length panels split at both hips over close coral knee breeches, a dull brass-buckled leather belt, flat laced ankle boots; bare back, arms and calves",
+  "palette": [
+   [
+    "fight purple",
+    "#7a2fb0"
+   ],
+   [
+    "neon coral",
+    "#ff6f61"
+   ],
+   [
+    "dull brass",
+    "#a98a3c"
+   ]
+  ],
+  "kit": "heavy leather fist wraps with riveted iron bands over the knuckles",
+  "variant": "iron-banded boxing",
+  "work": "athletics: splits and stacks the heaviest logs in the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-4",
+  "name": "Orc grappling instructor",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A dutiful orc who practises her holds before breakfast and helps every beginner afterwards.",
+  "personality": "diligent, patient, kind, modest",
+  "expression": "an open, encouraging smile",
+  "face": "fresh sage green skin, a soft round-cheeked adult face with a broad gentle nose, a warm wide mouth and full natural brows, short blunt tusks, pointed ears, brown hair in a short bouncy tail with loose strands at the temples, clear green eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips over sturdy legs and strong forearms, fresh sage green skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "training-hall uniform",
+  "clothes": "a thick canvas-beige training jacket crossed closed over a leaf-lime undershirt, sleeves rolled to the elbow, a knotted indigo cloth belt, loose indigo calf-length trousers, beige hand wraps and plain flat cloth shoes; bare forearms and lower calves",
+  "palette": [
+   [
+    "canvas beige",
+    "#dac9a6"
+   ],
+   [
+    "training indigo",
+    "#33439c"
+   ],
+   [
+    "leaf lime",
+    "#7db83a"
+   ]
+  ],
+  "kit": "bare hands in beige cloth wraps that leave the fingers free for gripping",
+  "variant": "grappling holds",
+  "work": "crafting: twists and splices strong hemp rope in the crafting workshop"
+ }
+]

@@ -1,0 +1,247 @@
+[
+ {
+  "id": "thrall-leadership-5",
+  "name": "Japanese castle-lady thrall",
+  "twist": "A noble Japanese castle lady who commands the household staff as calmly as her lost garrison.",
+  "job": "Leadership (top skill of a thrall)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "samurai armour over a torn kimono",
+   "clothes": "a red-lacquered samurai cuirass, chipped and scratched, laced at the sides with dull black cord, over a torn aged-ivory silk kimono with one sleeve ripped away at the shoulder and the skirt split to mid-thigh, a single red-lacquered thigh guard on the left leg, dull black cloth shin wraps and worn straw sandals",
+   "palette": [
+    [
+     "chipped lacquer red",
+     "#93332f"
+    ],
+    [
+     "aged ivory",
+     "#dccfb2"
+    ],
+    [
+     "dull black",
+     "#3a3638"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A broad flat collar of rough dark iron circles her neck, and a heavy iron cuff on each wrist is held up close to it by a short taut chain."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "samurai armour over a torn kimono",
+   "clothes": "a red-lacquered samurai cuirass, chipped and scratched, laced at the sides with dull black cord, over a torn aged-ivory silk kimono with one sleeve ripped away at the shoulder and the skirt split to mid-thigh, a single red-lacquered thigh guard on the left leg, dull black cloth shin wraps and worn straw sandals",
+   "palette": [
+    [
+     "chipped lacquer red",
+     "#93332f"
+    ],
+    [
+     "aged ivory",
+     "#dccfb2"
+    ],
+    [
+     "dull black",
+     "#3a3638"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A broad flat collar of rough dark iron circles her neck, and a heavy iron cuff on each wrist is held up close to it by a short taut chain."
+  }
+ },
+ {
+  "id": "thrall-melee-3",
+  "name": "Japanese gambling-house bouncer thrall",
+  "twist": "A mocking Japanese gambling-house bouncer who stands like a wall and laughs at anyone who pushes her.",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "armour over skimpy wear",
+   "clothes": "two big dented iron shoulder plates strapped over bare shoulders, a torn dirty-white cloth chest wrap wound thick and high, a wide studded iron belly guard on patched hide straps, baggy faded magenta trousers gathered at the shin, scuffed straw-soled sandals; bare arms and a strip of midriff show",
+   "palette": [
+    [
+     "dented iron",
+     "#74767a"
+    ],
+    [
+     "faded magenta",
+     "#93466e"
+    ],
+    [
+     "dirty white",
+     "#d4cab6"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A rough iron bar is fixed between the thick iron cuffs on her two wrists, holding them a forearm's length apart, and a heavy iron collar with short blunt spikes sits round her neck."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "samurai folding armour: linked oblong iron plates with square shoulder flaps, eastern dress",
+   "clothes": "a battered sleeveless Japanese folding armour of flat, palm-sized oblong iron plates set edge to edge in straight rows and joined by narrow strips of iron mail, dented and scratched, with a few plates replaced in rougher iron; it covers her from collarbone to hip without a gap, shaped to her very full bust and waist and shut down the front with five heavy iron clasps, a low round neckline and wide-cut armholes bound in frayed faded magenta cloth; two broad square shoulder flaps of the same linked plates over bare arms, a torn dirty-white cloth sash knotted low on the hips, baggy faded magenta trousers gathered at the shin, dirty-white cloth shin wraps and scuffed straw-soled sandals",
+   "palette": [
+    [
+     "dented iron",
+     "#74767a"
+    ],
+    [
+     "faded magenta",
+     "#93466e"
+    ],
+    [
+     "dirty white",
+     "#d4cab6"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A rough iron bar is fixed between the thick iron cuffs on her two wrists, holding them a forearm's length apart, and a heavy iron collar with short blunt spikes sits round her neck."
+  }
+ },
+ {
+  "id": "thrall-spirit-3",
+  "name": "Korean fallen holy-knight thrall",
+  "twist": "A hollow-eyed Korean holy knight whose light still shields others though her own hope is gone.",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "holy knight's half-plate over a surcoat",
+   "clothes": "a cracked, dull silver breastplate fitted at the waist and a single battered pauldron over a faded white sleeveless surcoat split at both sides to mid-thigh, ash-blue quilted breeches beneath, one dented greave and scuffed boots",
+   "palette": [
+    [
+     "cracked silver",
+     "#a3a8ad"
+    ],
+    [
+     "faded white",
+     "#dad6ca"
+    ],
+    [
+     "ash blue",
+     "#6c7c90"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "She wears only a thin, plain hide collar round her neck."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate: a fallen holy knight's white fluted plate",
+   "clothes": "a fallen holy knight's full plate, its faded white enamel chipped and flaking to cracked silver steel, every plate ridged with fine upright flutes: a closed breastplate shaped to her bust and waist and cut low at the throat, jointed plates over the belly, one large round shoulder plate on the left and the right one gone to show an ash-blue quilted sleeve, full arm plates and dented gauntlets, a torn knee-length ash-blue cloth skirt split wide at the front over plated thighs and knees, a steel greave on the right shin, the left greave missing over a scuffed ash-blue boot",
+   "palette": [
+    [
+     "faded white",
+     "#dad6ca"
+    ],
+    [
+     "cracked silver",
+     "#a3a8ad"
+    ],
+    [
+     "ash blue",
+     "#6c7c90"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "She wears only a thin, plain hide collar round her neck."
+  }
+ },
+ {
+  "id": "thrall-ranged-5",
+  "name": "Korean arena-archer thrall",
+  "twist": "A seasoned Korean arena archer who trains the young gladiators roughly and is quietly proud of them.",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skintight",
+   "clothingSubtype": "laced hide jerkin-dress, one arm bare",
+   "clothes": "a scuffed, patched oxblood hide archer's jerkin-dress with a high collar, laced close down the left side from bust to hip and ending at mid-thigh with short side slits, its left sleeve long and fitted, the right arm bare to the shoulder; a worn belt with dull bronze buckles at the waist, fitted faded dusk-green breeches and battered dark hide knee boots",
+   "palette": [
+    [
+     "worn oxblood",
+     "#6e3236"
+    ],
+    [
+     "dull bronze",
+     "#94763f"
+    ],
+    [
+     "dusk green",
+     "#4f6151"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "She wears a riveted iron collar, rough and dark, its front smooth and plain all the way round, with one dark iron chain running down from it across her laced bodice to a heavy iron cuff on her left wrist and another to a heavy iron cuff on her right wrist, and rough iron fetters on her left and right ankles joined by a short chain."
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "boiled-leather cuirass: slant-fronted arena archer's armour with one armoured arm",
+   "clothes": "a hard, scuffed oxblood boiled-hide cuirass shaped to her bust and waist, its thick front crossing over the chest and belly and shut along a slanting edge with five dull bronze buckles, a high stiff collar, the left arm covered from shoulder to wrist in overlapping bands of boiled hide with one band torn away, the right arm bare to the shoulder, a short skirt of four broad cracked oxblood hide panels edged in dull bronze, one panel missing, over fitted faded dusk-green breeches and battered dark hide knee boots",
+   "palette": [
+    [
+     "worn oxblood",
+     "#6e3236"
+    ],
+    [
+     "dull bronze",
+     "#94763f"
+    ],
+    [
+     "dusk green",
+     "#4f6151"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "She wears a riveted iron collar, rough and dark, its front smooth and plain all the way round, with one dark iron chain running down from it across her hide cuirass to a heavy iron cuff on her left wrist and another to a heavy iron cuff on her right wrist, and rough iron fetters on her left and right ankles joined by a short chain."
+  }
+ },
+ {
+  "id": "thrall-survival-2",
+  "name": "Japanese fur-trapper thrall",
+  "twist": "A prickly Japanese fur trapper who denies caring and always leaves food for the others.",
+  "job": "Survival (top skill of a thrall)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "revealing",
+   "clothingSubtype": "midriff-baring hunting coat with shorts",
+   "clothes": "a short, scuffed fox-brown hunting coat with matted winter-white fur at the collar and cuffs, toggled shut across the chest and falling open below it over a bare midriff; tight, mended pine-green shorts over patched dark pine leggings; worn fur-topped hide boots",
+   "palette": [
+    [
+     "worn fox brown",
+     "#9b6b45"
+    ],
+    [
+     "winter white",
+     "#dcd6c8"
+    ],
+    [
+     "pine green",
+     "#43594a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A rough dark iron chain loops round each shoulder and through each armpit over her coat, crossing at an iron ring between her shoulder blades, and a thick rawhide cuff is laced tight round each wrist."
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "padded gambeson: short stitched trapper's jack with a fur collar",
+   "clothes": "a short, thick fox-brown padded jack stitched all over in winter-white thread with rows of overlapping half-circles, fitted to her bust and waist and buckled shut from collar to hem with six worn hide straps, a matted winter-white fur collar, stiff padded shoulder caps, sleeves ending at the elbow, a claw-torn hem at the top of the thigh with pale stuffing showing, over tight, mended pine-green shorts; bare thighs above tall fur-topped hide boots with scratched boiled-hide shin guards",
+   "palette": [
+    [
+     "worn fox brown",
+     "#9b6b45"
+    ],
+    [
+     "winter white",
+     "#dcd6c8"
+    ],
+    [
+     "pine green",
+     "#43594a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A rough dark iron chain loops round each shoulder and through each armpit over her padded jack, crossing at an iron ring between her shoulder blades, and a thick rawhide cuff is laced tight round each wrist."
+  }
+ }
+]

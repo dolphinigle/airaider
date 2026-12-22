@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-1",
+  "name": "Wolfkin pilgrim guide",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm, teasing wolfkin pilgrim guide who leads travellers by relic lantern and blesses each at parting.",
+  "personality": "warm, teasing, devout, steady, caring",
+  "expression": "a knowing half-smile with one brow raised",
+  "face": "a mature adult face with olive skin, a long straight nose, a defined jaw and a wide, curving mouth; warm hazel eyes set wide under dark arched brows; dark brown hair in loose waves past the shoulders with one thin braid down the left side; tall dark-brown wolf ears with paler inner fur",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs; olive skin on the arms and shoulders; a thick dark-brown wolf tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "pilgrim robe with a cleavage window and side slits",
+  "clothes": "a plum-wine wool hooded pilgrim robe with the hood down on the shoulders, fitted to the waist by a beeswax-yellow corded belt, a diamond window at the neckline laced across with grey cord showing cleavage, wide sleeves turned back at the wrist, long side slits to mid-thigh over fitted pilgrim-grey wool leggings, a short grey travelling capelet, and worn grey leather sandals laced up the calf",
+  "palette": [
+   [
+    "plum wine",
+    "#6e2f4f"
+   ],
+   [
+    "beeswax",
+    "#e7b85a"
+   ],
+   [
+    "pilgrim grey",
+    "#9b9792"
+   ]
+  ],
+  "kit": "a shoulder-high wooden pilgrim staff with a brass relic lantern hung from its head, a small carved relic and a soft beeswax flame inside",
+  "variant": "relic lantern staff",
+  "work": "Doctor: runs the bathhouse's warm soaks and rubs out tired travellers' sore muscles"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-2",
+  "name": "Wolfkin prophet of the final dawn",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A dramatic wolfkin who calls herself the prophet of the final dawn and preaches loudly in battle.",
+  "personality": "dramatic, fervent, fearless, loud, sincere",
+  "expression": "a wide, blazing-eyed grin of total conviction",
+  "face": "tan skin, a striking adult heart-shaped face with a pointed chin, a straight narrow nose and a wide expressive mouth; fervent dawn-pink eyes lined in dark red; long wild white-blonde hair in windswept layers, uneven strands over the brow; pale cream wolf ears with ruffled fur",
+  "body": "curvy",
+  "bodyText": "hourglass figure, a full bust, a clear waist, round hips and firm legs, warm tan skin, a big shaggy pale cream wolf tail",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "ragged robe with open sides",
+  "clothes": "a ragged prophet's robe in broad red and aged-ivory panels, bare shoulders, sides open from underarm to hip and laced with dawn-pink cords over a fitted ivory bandeau and short red breeches, frayed calf-length hem, a wide flat gilded collar of sun rays lying on the collarbones, strapped sandals",
+  "palette": [
+   [
+    "prophet red",
+    "#c63a2b"
+   ],
+   [
+    "aged ivory",
+    "#eee0bd"
+   ],
+   [
+    "dawn pink",
+    "#f2a08f"
+   ]
+  ],
+  "kit": "a shoulder-high wooden staff topped with a small gilded sun disc that flares with dawn-pink light at her prophecies",
+  "variant": "thundering prophecies",
+  "work": "Lore: keeps the company's chronicle and copies old prophecies as a scribe"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-3",
+  "name": "Wolfkin war chaplain",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grave wolfkin war chaplain who swings a battered relic censer and still prays for fallen comrades.",
+  "personality": "grave, devoted, gentle, steadfast, quietly sorrowful",
+  "expression": "a grave, steady gaze with a faint, sad softness at the corners of the mouth",
+  "face": "a calm, oval adult face with pale ivory skin, a fine straight nose, high soft cheekbones, a small full mouth and straight dark-grey brows; one cool grey eye, the left eye scarred shut by a pale old healed slash running from brow to cheek; ash-grey hair in one long, thick low braid falling over one shoulder to the waist, with a short soft fringe across the brow; tall grey wolf ears with silver-tipped fur, standing upright",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle; pale ivory skin at the throat and hands; a long grey wolf tail with a silver tip",
+  "mark": "eye: left eye scarred shut by an old healed slash",
+  "heightCm": 176,
+  "clothingFamily": "military",
+  "clothingSubtype": "high-buttoned regimental chaplain's coat",
+  "clothes": "a frayed sage-green wool regimental chaplain's coat with a high standing collar buttoned to the throat with deep blue enamel buttons, cut close through the waist and flaring to the knee in skirts split at the back, deep blue facings, cuffs and shoulder boards with black piping, fine black-iron relic chains looped across the chest from button to button, a deep blue silk sash knotted at the hip, slim sage-green breeches and tall black riding boots with black-iron buckles",
+  "palette": [
+   [
+    "chaplain sage",
+    "#7f9a78"
+   ],
+   [
+    "mourning black",
+    "#222024"
+   ],
+   [
+    "vow blue",
+    "#2f52a0"
+   ]
+  ],
+  "kit": "a battered black-iron relic censer on a long black chain, giving off a thin pale smoke that glows faintly with her prayers",
+  "variant": "chained relic censer",
+  "work": "Doctor: tends and comforts the wounded in the infirmary"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-4",
+  "name": "Wolfkin siege-survivor pilgrim guard",
+  "archetypeFamily": "tough survivor",
+  "twist": "A stubborn wolfkin who outlived a long siege on prayer alone and still guards pilgrims with it.",
+  "personality": "stubborn, enduring, protective, blunt",
+  "expression": "a firm, level stare with a set jaw",
+  "face": "dark tan, sun-weathered skin, a lean, handsome adult face with a square jaw, hollow cheeks, a strong straight nose and thick brows; unbroken grey eyes; sandy-brown hair dragged into a rough short tail, loose ends at the temples; sandy grey wolf ears",
+  "body": "athletic",
+  "bodyText": "toned, hard-working muscle, firm shoulders, defined arms, a flat strong stomach and strong thighs, dark tan skin, a coarse sandy grey wolf tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "armored",
+  "clothingSubtype": "breastplate with bare arms",
+  "clothes": "a dented dull-iron chest plate buckled over a sleeveless dark grey padded vest, bare muscular arms with plain iron wrist guards, a long frayed yellow vow-scarf wound at the neck, loose dusty violet wool trousers tucked into worn iron-capped boots",
+  "palette": [
+   [
+    "siege iron",
+    "#646469"
+   ],
+   [
+    "vow yellow",
+    "#e6be32"
+   ],
+   [
+    "dusty violet",
+    "#7d5a8c"
+   ]
+  ],
+  "kit": "a shoulder-high iron staff hung with small relic cases and yellow vow ribbons, glowing faintly with her whispered vows",
+  "variant": "relic-hung iron staff",
+  "work": "Mining: breaks and hauls building stone in the quarry"
+ }
+]

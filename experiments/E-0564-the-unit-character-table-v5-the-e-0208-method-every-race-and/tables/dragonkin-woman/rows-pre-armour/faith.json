@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-1",
+  "name": "Dragonkin handbell sister",
+  "archetypeFamily": "kuudere",
+  "twist": "A silent dragonkin sister who answers the battlefield with one clear handbell and an unshaken prayer.",
+  "personality": "silent, composed, devout, steady, quietly kind",
+  "expression": "calm and unreadable, lips closed, a level gaze",
+  "face": "a smooth oval adult face with light brown skin, a straight nose, full closed lips and tranquil grey eyes under straight silver brows; smooth silver hair, centre parted and falling straight to the collarbones under a short slate-violet head-cloth; simple curved grey horns rising through the cloth; a few small violet-grey scales at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; light brown skin, a scatter of violet-grey scales on the shoulders, a thick smooth violet-grey tail",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "sister's habit dress",
+  "clothes": "a long slate-violet wool habit dress falling straight to the ankle with wide plain sleeves, a broad pale linen collar, a candle-wax yellow cord belt knotted at the waist, a short slate-violet head-cloth and flat dark leather shoes; only the face and hands show",
+  "palette": [
+   [
+    "slate violet",
+    "#5f5a78"
+   ],
+   [
+    "pale collar",
+    "#f1eff0"
+   ],
+   [
+    "candle wax",
+    "#e8d9a8"
+   ]
+  ],
+  "kit": "a polished brass prayer handbell with a turned wooden handle",
+  "variant": "prayer handbell",
+  "work": "Tailoring: washes, mends and presses the company's linen in the laundry"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-2",
+  "name": "Dragonkin reliquary high matriarch",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A splendid dragonkin high matriarch who carries the holy reliquary and expects kings to kneel first.",
+  "personality": "regal, proud, commanding, demanding, generous to the loyal",
+  "expression": "chin high, a small superior smile",
+  "face": "a striking adult face with golden-fair skin, high sculpted cheekbones, a fine arched nose, deep red lips and lofty green eyes with slit pupils under arched brows; deep auburn hair wound into a tall coiled braid bound with gold cord; grand backswept horns covered in gilding; small glossy crimson scales at the temples",
+  "body": "voluptuous",
+  "bodyText": "a statuesque figure with a very full bust, wide hips and soft strong thighs; golden-fair skin, glossy crimson scales along the forearms, a long heavy crimson tail",
+  "mark": "",
+  "heightCm": 182,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "brocade mermaid vestment with a corseted waist",
+  "clothes": "a crimson brocade vestment gown woven with gold leaf patterns, cut close from shoulder to knee with a boned waist, long tight sleeves and a tall stiff gold-edged collar, flaring into a trailing hem lined in royal blue, with royal blue silk gloves and a narrow gold girdle",
+  "palette": [
+   [
+    "vestment crimson",
+    "#a3122e"
+   ],
+   [
+    "relic gold",
+    "#e5b84c"
+   ],
+   [
+    "royal blue",
+    "#21408f"
+   ]
+  ],
+  "kit": "a jewelled golden reliquary shaped like a small domed shrine, with a crystal window and a warm holy glow inside",
+  "variant": "golden reliquary",
+  "work": "Leadership: serves as high steward, assigning the company's duties and ruling on its disputes"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-3",
+  "name": "Dragonkin hymn-scroll scholar",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A reclusive dragonkin collector of forgotten hymns who argues happily over old wording and fights with holy verse.",
+  "personality": "bookish, excitable, reclusive, stubborn, sincere",
+  "expression": "bright-eyed and eager, lips parted as if about to explain",
+  "face": "a narrow adult face with deep tan skin, a long slim nose, a wide expressive mouth, defined cheekbones and eager dark brown eyes under thick brows; light blue hair in one thick messy braid with loose strands around the cheeks; thin straight pen-like horns of dark ivory; tiny green scales at the temples",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle; deep tan skin, fine green scales over the backs of the forearms, a slim chapel-green tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "scholar-priest's fitted tunic and skirt",
+  "clothes": "a cream hip-length scholar-priest's tunic fitted to the body, with a row of small cloth buttons and a low standing collar, sleeves pushed up to show tanned, green-scaled forearms, a long hymn-coral stole, a slim ink-teal skirt to mid-calf and soft ink-teal ankle boots",
+  "palette": [
+   [
+    "scroll cream",
+    "#f2e4c3"
+   ],
+   [
+    "hymn coral",
+    "#e06a4a"
+   ],
+   [
+    "ink teal",
+    "#1f4f6a"
+   ]
+  ],
+  "kit": "a very long parchment hymn scroll on two wooden rollers, painted with small ink pictures and flowing wave lines that shine with soft holy light",
+  "variant": "unrolled hymn scroll",
+  "work": "Lore: restores and copies old songbooks as a scribe in the library"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-4",
+  "name": "Dragonkin candle-staff oath-guard",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A solemn dragonkin oath-guard who carries a candle staff into battle and has never let it go out.",
+  "personality": "solemn, resolute, loyal, disciplined, protective",
+  "expression": "grave and steadfast, jaw set, eyes fixed ahead",
+  "face": "a strong, beautiful adult face with dark brown skin, broad high cheekbones, a wide straight nose, full lips, a firm jaw and resolute gold eyes; black hair cropped to the scalp, showing the fine shape of her head; long smooth dark horns sweeping back from the brow; a line of violet-black scales at each temple",
+  "body": "curvy",
+  "bodyText": "a powerful hourglass figure with a full bust, a clear waist, round hips, firm shoulders and strong thighs; dark brown skin, violet-black scales over the shoulders, a thick violet-black tail",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "armored",
+  "clothingSubtype": "carved breastplate with plated arms over a battle skirt",
+  "clothes": "a green-grey breastplate carved from stone with a raised flame relief, matching stone-plated arm guards from shoulder to wrist over a close deep garnet undershirt, a wide saffron vow sash tied at the waist, a heavy deep garnet wool skirt to the ankle split at one side to the knee, and dark armoured boots",
+  "palette": [
+   [
+    "stone green",
+    "#8fa08a"
+   ],
+   [
+    "saffron",
+    "#f0a32c"
+   ],
+   [
+    "deep garnet",
+    "#6b1220"
+   ]
+  ],
+  "kit": "a shoulder-high dark iron staff topped with one thick saffron wax candle burning with a tall, steady holy flame",
+  "variant": "candle staff",
+  "work": "Smithing: rivets, fits and repairs breastplates in the armoury"
+ }
+]

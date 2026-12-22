@@ -1,0 +1,229 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-1",
+  "name": "Elf antique-dealer thrall",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A weary elf antique dealer who expects every buyer to cheat and quotes his prices anyway.",
+  "personality": "weary, dry, sceptical, shrewd",
+  "expression": "a tired, flat look with one brow slightly raised",
+  "face": "a handsome mature elf face with long pointed ears, pale skin, fine lines at the eyes, high cheekbones and a long straight nose; thick long grey hair loosely tied at the nape, grey stubble, heavy-lidded dull blue eyes",
+  "body": "mature",
+  "bodyText": "tall, spare mature build with firm shoulders and lean muscle, pale skin, long pale forearms",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a dust-grey floor rug worn as a heavy poncho to mid-thigh, with a worn border pattern in faded carpet red and a frayed fringe, over a long loose dust-grey linen shift with wide sleeves, and loose patched grey trousers; only the neck and forearms show",
+  "palette": [
+   [
+    "dust grey",
+    "#918b82"
+   ],
+   [
+    "faded carpet red",
+    "#8d4f4a"
+   ],
+   [
+    "bronze",
+    "#8c7145"
+   ]
+  ],
+  "kit": "a small pair of bronze hand scales with two shallow pans",
+  "variant": "bronze hand scales",
+  "work": "Negotiation: trader, values old wares and sells them at the trading post",
+  "disposition": "Resigned",
+  "before": "An antique dealer who sold heirlooms of fallen elf houses",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A plain rough iron cuff sits on each wrist, the two cuffs separate with no chain between them.",
+  "jobPiece": "small bronze hand scales",
+  "keepsake": "a pair of old bronze spectacles with one cracked lens"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-2",
+  "name": "Elf black-market dealer thrall",
+  "archetypeFamily": "bad boy",
+  "twist": "A reckless elf black-market dealer who insults his buyers and never accepts the first offer.",
+  "personality": "reckless, insolent, proud, sharp-tongued",
+  "expression": "an angry glare over a mocking sneer",
+  "face": "a sharp, handsome adult elf face with long pointed ears, tanned skin, a strong angular jaw, slanted dark brows and a narrow nose; platinum hair shaved close on one side and falling long over the other, bright purple eyes, several small brass rings in both ears",
+  "body": "hunk",
+  "bodyText": "broad-shouldered hunk build with a hard chest, cut abs and a narrow waist, smooth lines of muscle under tanned skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "mesh panels, sheer shirt under a waist-cincher",
+  "clothes": "a battered mustard brocade waist-cincher with missing hooks, laced over a torn sheer dull-purple shirt with a high standing collar, the shirt ripped open down the chest and at one shoulder so the tanned pecs show, with tight scuffed charcoal trousers and worn ankle boots",
+  "palette": [
+   [
+    "battered mustard",
+    "#b48f3f"
+   ],
+   [
+    "charcoal",
+    "#444348"
+   ],
+   [
+    "dull purple",
+    "#6a4f72"
+   ]
+  ],
+  "kit": "a pair of loaded bone dice with plain round pips",
+  "variant": "loaded bone dice",
+  "work": "Negotiation: broker, haggles over rare goods at the trading post",
+  "disposition": "Defiant",
+  "before": "A black-market dealer who sold stolen goods to nobles",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "One rough dark iron chain crosses his chest, running over one shoulder and under the other arm; an iron manacle is locked on each wrist with a short chain between them, and a thick iron collar has a short broken chain hanging from its front.",
+  "jobPiece": "a pair of loaded bone dice",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-3",
+  "name": "Elf silk-house lord thrall",
+  "archetypeFamily": "aloof prince",
+  "twist": "A haughty elf noble who sells his master's silks with cool contempt and never lowers his price.",
+  "personality": "proud, cold, refined, unbending",
+  "expression": "chin raised in cool disdain, eyes half lidded, lips pressed thin",
+  "face": "a fine-boned, ageless adult elf face with very fair, almost porcelain skin, long pointed ears, high fine cheekbones, a long straight nose with a slight hook and a narrow clean-shaven chin; cold silver-grey eyes under thin arched dark brows; platinum hair worn in a single long plait over one shoulder, tied at the end with a frayed claret ribbon, a few fine strands loose at the temples",
+  "body": "slender",
+  "bodyText": "tall, slender build, porcelain-fair skin, long limbs, a narrow waist, light lean muscle on the arms and chest",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced silk doublet",
+  "clothes": "a faded celadon silk doublet laced skin-close down the front with dull silver cord, long tight sleeves frayed at the cuffs, its tall lace collar torn and drooping at one side, faded claret silk hose snagged at the knees and fitted close to the legs, scuffed soft grey ankle boots",
+  "palette": [
+   [
+    "faded celadon",
+    "#9cb0a0"
+   ],
+   [
+    "faded claret",
+    "#6a3b47"
+   ],
+   [
+    "dull silver",
+    "#a3a5a6"
+   ]
+  ],
+  "kit": "a folded bolt of pale shimmering silk",
+  "variant": "silk bolt",
+  "work": "Negotiation: sells his master's silks to the visiting traders at the best price",
+  "disposition": "Captured noble",
+  "before": "A lord's younger son who ran his family's silk house",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A slim hammered rough iron collar sits round his neck with a short dark chain hanging from its front, and coarse rope binds his two wrists with a short slack length between them.",
+  "jobPiece": "a folded bolt of silk",
+  "keepsake": "a dull silver signet ring on his right hand",
+  "lowerGarment": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-4",
+  "name": "Elf caravan factor thrall",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A steady, faithful elf caravan factor who bargains hard for his master and keeps every account honest.",
+  "personality": "steady, faithful, shrewd, honest",
+  "expression": "calm and warm, a steady gaze and a small loyal smile",
+  "face": "a strong, handsome adult elf face with light olive-gold skin, long pointed ears, a squared jaw under a short neatly trimmed dark-brown beard, a straight broad nose and level dark brows; calm steel-grey eyes; short dark-brown hair in a neat crop with a clean side parting",
+  "body": "hunk",
+  "bodyText": "strong, broad-shouldered hunk build, light olive-gold skin, firm full arms, a solid chest and a flat hard stomach",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug sleeveless faded russet canvas wrap jerkin crossed over the chest and closed at the side with wooden toggles, the arms and shoulders bare, loose flax trousers tied at the ankle, a wound road-grey cloth belt, worn rope-soled sandals",
+  "palette": [
+   [
+    "faded russet",
+    "#94593c"
+   ],
+   [
+    "flax",
+    "#c9bb98"
+   ],
+   [
+    "road grey",
+    "#77746e"
+   ]
+  ],
+  "kit": "a wooden-framed wax tablet and a bone stylus",
+  "variant": "wax tablet",
+  "work": "Negotiation: bargains with the traders for the camp's supplies and keeps the accounts",
+  "disposition": "Devoted",
+  "before": "A caravan factor who kept a merchant house's accounts",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a wax tablet and stylus",
+  "keepsake": "",
+  "lowerGarment": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-5",
+  "name": "Elf timber-merchant thrall",
+  "archetypeFamily": "daddy",
+  "twist": "A steady elf timber merchant who deals honestly and stands between his men and bad masters.",
+  "personality": "steady, honest, protective, warm",
+  "expression": "a calm, firm gaze with a faint warm smile",
+  "face": "a broad, rugged adult elf face with long pointed ears, ruddy fair skin, a strong wide nose, thick auburn brows and creases at the eyes; short auburn hair greying at the temples, a big full auburn beard, deep green eyes",
+  "body": "musclegut",
+  "bodyText": "massive build, big muscles with a big round belly, thick arms, heavy chest and wide shoulders, ruddy fair skin",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a heavy sleeveless vest cut from a forest-brown blanket, with coarse dull-orange stitching along the frayed edges, hanging open over the bare chest and big round belly, with rough thick lichen-grey trousers patched at the knees, a plain rope belt and worn work boots",
+  "palette": [
+   [
+    "forest brown",
+    "#67553f"
+   ],
+   [
+    "lichen",
+    "#94997a"
+   ],
+   [
+    "dull orange",
+    "#b4713f"
+   ]
+  ],
+  "kit": "a squared sample block of pale oak with clear grain",
+  "variant": "oak sample block",
+  "work": "Negotiation: trader, buys and sells timber and building goods at the trading post",
+  "disposition": "Enduring",
+  "before": "A timber merchant who ran a river lumber yard",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "A thick rough iron manacle is locked on each wrist with a short chain between them, and a wide rough-hide collar tied with cord sits round his neck, its front smooth and plain.",
+  "jobPiece": "a squared sample block of oak",
+  "keepsake": ""
+ }
+]

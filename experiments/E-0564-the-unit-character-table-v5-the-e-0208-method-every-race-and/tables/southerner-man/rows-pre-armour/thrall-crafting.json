@@ -1,0 +1,245 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-1",
+  "name": "Indian palace-door carver thrall",
+  "archetypeFamily": "craftsman",
+  "twist": "A proud Indian carpenter who carves palace doors and lets no rough edge leave his bench.",
+  "personality": "proud, focused, exacting, hardworking",
+  "expression": "focused, determined, a small proud set of the mouth",
+  "face": "an Indian face, warm brown skin, a strong high-bridged nose, heavy dark brows over deep-set deep dark eyes, broad cheekbones, thick black hair wound in a bun, a full black beard",
+  "body": "bear",
+  "bodyText": "big heavy-set build, thick strong arms, broad warm brown chest dusted with sawdust, round solid belly",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "bare",
+  "clothes": "a short undyed cotton loincloth wrap pulled tight at the hips, its ends tucked in at the side, sawdust on his bare chest, a faded indigo cloth band tied round his bun",
+  "palette": [
+   [
+    "undyed cotton",
+    "#d3c8b0"
+   ],
+   [
+    "sawdust",
+    "#b89a6c"
+   ],
+   [
+    "faded indigo",
+    "#47567e"
+   ]
+  ],
+  "kit": "a wooden mallet and a flat carving chisel",
+  "variant": "mallet and chisel",
+  "work": "Crafting: carves wooden door panels, bowls and spoons in the workshop",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Earnest worker",
+  "before": "A master carpenter of carved palace doors",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "middle",
+  "restraint": "His wrists are roped together with rough cord biting into his thick forearms, and a broad rough-hide collar tied with cord sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "wooden mallet and chisel",
+  "keepsake": "",
+  "lowerGarment": "a short undyed cotton loincloth wrap pulled tight at the hips, its ends tucked in at the side"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-2",
+  "name": "Mediterranean wine-house cooper thrall",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A faithful Mediterranean cooper who served one wine house and sets every hoop exactly.",
+  "personality": "faithful, steady, precise, courteous",
+  "expression": "composed and attentive, a polite calm gaze",
+  "face": "a Mediterranean face, light olive skin, a straight strong nose, a square clean-shaven jaw, steady warm brown eyes under level brows, neat short brown hair combed to one side",
+  "body": "hunk",
+  "bodyText": "tall handsome muscular build, broad shoulders, firm chest, strong light olive forearms",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "cooper's uniform",
+  "clothes": "a faded burgundy cooper's waistcoat buttoned tight over his chest, a yellowed linen shirt with sleeves rolled above the elbows, slim oak-brown trousers, scuffed hide work boots",
+  "palette": [
+   [
+    "faded burgundy",
+    "#7b3a45"
+   ],
+   [
+    "yellowed linen",
+    "#ddd0ad"
+   ],
+   [
+    "oak brown",
+    "#6e5236"
+   ]
+  ],
+  "kit": "a dark iron barrel hoop and a small hoop-driving hammer",
+  "variant": "barrel hoop",
+  "work": "Crafting: raises and hoops wooden casks and buckets in the workshop",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "western",
+  "disposition": "Perfectly trained",
+  "before": "A cooper who served one wine house for years",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A plain rope belt knotted round his waist carries a small blank wooden tag at the hip.",
+  "jobPiece": "iron barrel hoop",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-3",
+  "name": "Desert saddle-frame maker thrall",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A weary Desert saddle-frame maker who expects nothing and still shapes every frame well.",
+  "personality": "weary, dry, skilled, quietly patient",
+  "expression": "a tired half-smile, heavy-lidded eyes",
+  "face": "a Desert face, fair sun-touched skin, a long aquiline nose, fine lines at the eyes, hollow lean cheeks, tired grey-green eyes, cropped silver-streaked dark hair, a short grey beard",
+  "body": "mature",
+  "bodyText": "lean, mature, still firm build, wiry fair forearms, a long straight back",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "covered",
+  "clothes": "a long camel-hair robe to the shins with a frayed hem and loose open sleeves, an ash-grey cloth sash at the waist, worn sandals",
+  "palette": [
+   [
+    "camel",
+    "#a68b65"
+   ],
+   [
+    "ash",
+    "#8b857c"
+   ],
+   [
+    "faded red",
+    "#9b4038"
+   ]
+  ],
+  "kit": "a carved wooden saddle frame and a small drawknife",
+  "variant": "saddle frame",
+  "work": "Crafting: shapes wooden saddle frames and pack-saddle trees in the workshop",
+  "heritage": "desert",
+  "skin": "fair",
+  "dress": "southern",
+  "disposition": "Resigned",
+  "before": "A saddle-frame maker for desert caravans",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "Rough dark iron ankle irons close round each ankle above his sandals.",
+  "jobPiece": "wooden saddle frame",
+  "keepsake": "a faded red silk tassel tied at his sash"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-4",
+  "name": "Island rope-maker thrall",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A smooth Island rope maker who smiles at every overseer and quietly trades favours for comfort.",
+  "personality": "smooth, charming, patient, calculating",
+  "expression": "a sly, easy half-smile, one brow raised",
+  "face": "a Polynesian islander face, tanned skin, a broad soft nose, high wide cheekbones, amused dark eyes under relaxed brows, long wavy black hair tied back in a loose knot, a short black beard",
+  "body": "bara",
+  "bodyText": "a huge, heavily sculpted build, a broad tanned chest, hard ridged abs, thick arms and forearms, powerful thighs",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a faded sail-cream sailcloth jerkin cut short at the waist, laced loosely open to the navel over his bare chest, patched at one shoulder, fitted sea-grey breeches to the calf, a worn teal cloth belt with nothing hanging from it, bare feet",
+  "palette": [
+   [
+    "faded sail cream",
+    "#d6ccb2"
+   ],
+   [
+    "sea grey",
+    "#6f7a80"
+   ],
+   [
+    "worn teal",
+    "#3f6f6c"
+   ]
+  ],
+  "kit": "a coil of twisted coconut-fibre rope and a wooden rope-laying top",
+  "variant": "coconut-fibre rope coil",
+  "work": "Crafting: twisting and laying coconut-fibre rope in the workshop",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Schemer",
+  "before": "A harbour rope maker who smuggled goods for captains",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A rough dark iron cuff on his left wrist and another on his right wrist, biting into his thick forearms, no chain between them.",
+  "jobPiece": "coil of coconut-fibre rope",
+  "keepsake": "",
+  "lowerGarment": "fitted sea-grey breeches to the calf"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-5",
+  "name": "Tribal mask-carver thrall",
+  "archetypeFamily": "showman",
+  "twist": "A grand Tribal mask carver who sings over every finished mask and shows it off to anyone.",
+  "personality": "theatrical, warm, proud, loud",
+  "expression": "a wide, beaming grin, eyes bright",
+  "face": "a Tribal face, deep brown skin, short twisted locs gathered up into a high crown, bright dark eyes under lively arched brows, a wide grin, high cheekbones, a broad nose, a clean-shaven strong jaw",
+  "body": "hunk",
+  "bodyText": "a tall, well-built frame, broad deep brown shoulders, a firm chest, defined arms, long strong legs",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short dull-indigo-stained bark-cloth wrap bound tight round him from the ribs to mid-thigh with bark-tan cord, frayed at the hem, shoulders, arms and legs bare, bare feet",
+  "palette": [
+   [
+    "dull indigo",
+    "#44506e"
+   ],
+   [
+    "bark tan",
+    "#9a7c5a"
+   ],
+   [
+    "ochre bead",
+    "#b58a45"
+   ]
+  ],
+  "kit": "a carved wooden festival mask and a small iron-bladed adze",
+  "variant": "mask-carving adze",
+  "work": "Crafting: carving wooden masks and bowls in the workshop",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Dramatic",
+  "before": "A village mask carver who led festival dances",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle on his left wrist and another on his right wrist, joined by a short chain; a hinged iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "carved wooden mask",
+  "keepsake": "a carved ochre wooden bead on a cord",
+  "lowerGarment": ""
+ }
+]

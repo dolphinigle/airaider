@@ -1,0 +1,229 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-1",
+  "name": "Dragonkin tea-picker thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A quiet dragonkin tea picker who works the steep terraces all day and never complains.",
+  "personality": "quiet, steady, patient, proud",
+  "expression": "calm, level gaze, mouth closed and firm",
+  "face": "an adult dragon's face with deep tea-green matt scales and a pale green-cream throat, a long narrow snout, a strong straight brow ridge, steady amber eyes with slit pupils, dark horns swept straight back; no head hair: smooth scales over his crown between the horns",
+  "body": "hunk",
+  "bodyText": "tall, hard-muscled hunk build, broad shoulders, defined abs, long strong legs; deep tea-green scales all over, pale green-cream scaled chest and belly, a long thick green tail",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short dull-olive hemp wrap knotted at one hip and ending at mid-thigh, plaited straw shin guards tied with earth-brown cord, bare clawed feet, his scaled chest, belly and thighs bare",
+  "palette": [
+   [
+    "dull olive",
+    "#6f7048"
+   ],
+   [
+    "straw",
+    "#b9a36c"
+   ],
+   [
+    "earth brown",
+    "#5c4632"
+   ]
+  ],
+  "kit": "a round wicker tea basket half full of fresh green leaves",
+  "variant": "wicker tea basket",
+  "work": "Nature: picks and sorts tea leaves on the farm",
+  "disposition": "Enduring",
+  "before": "A tea picker from a poor mountain village",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles on both wrists joined by a short chain, and a thin hammered iron collar round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a wicker tea basket",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-2",
+  "name": "Dragonkin tobacco-smuggler thrall",
+  "archetypeFamily": "bad boy",
+  "twist": "A rebellious dragonkin tobacco smuggler who hoes his rows with a sneer and never apologises.",
+  "personality": "rebellious, bold, sharp-tongued, proud",
+  "expression": "an angry glare over a mocking sneer, one fang showing",
+  "face": "an adult dragon's face with glossy black scales and a burnt-orange lower jaw and throat, a broad angular snout, heavy slanted brows, hot orange eyes with slit pupils, long white fangs, black forked horns; no head hair: glossy scales over his crown between the horns",
+  "body": "bara",
+  "bodyText": "massive bara build, huge chest and shoulders, thick arms, sculpted abs, heavy thighs; glossy black scales all over, burnt-orange scaled chest and belly, a heavy black tail with an orange underside",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare back, laced open sides",
+  "clothes": "a sleeveless high-necked top in faded plum brocade, closed smoothly over the chest and ending at the waist, its back fully bare from neck to belt and its open sides laced with buff cord over strips of bare scales, a row of tarnished brass buttons up the frayed collar, tight patched buff wool breeches, a plain scuffed belt with nothing hanging from it, battered brown boots",
+  "palette": [
+   [
+    "faded plum",
+    "#6b4257"
+   ],
+   [
+    "buff",
+    "#b59b73"
+   ],
+   [
+    "tarnished brass",
+    "#94783f"
+   ]
+  ],
+  "kit": "a long-handled iron field hoe",
+  "variant": "long-handled hoe",
+  "work": "Nature: hoes and weeds the tobacco rows on the farm",
+  "disposition": "Defiant",
+  "before": "A smuggler who ran untaxed tobacco over the border",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit to a ring between his bare shoulder blades, pulling the brocade tight across his broad chest muscles, with a riveted iron collar round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a long-handled hoe",
+  "keepsake": "",
+  "lowerGarment": "tight patched buff wool breeches"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-3",
+  "name": "Dragonkin mushroom-grower thrall",
+  "archetypeFamily": "nice guy",
+  "twist": "A friendly dragonkin mushroom grower who likes his cool cellar and helps everyone carry their baskets.",
+  "personality": "friendly, helpful, contented, easy-going",
+  "expression": "a warm, open smile with relaxed eyes",
+  "face": "a broad, handsome adult dragon's face with warm tan scales and a cream muzzle and throat, a short blunt snout, full strong cheeks, soft brow ridges, kind brown eyes, short curled horns the colour of dark honey; no head hair: smooth scales over his crown between the horns",
+  "body": "bear",
+  "bodyText": "big, heavy-set bear build, thick arms, wide chest and a solid, rounded middle; warm tan scales all over, cream scaled chest and belly, a thick blunt-tipped tan tail",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a roomy mushroom-brown homespun tunic to the knees with a wide bone-coloured collar, sleeves pushed up over thick forearms and one big faded-rust patch pocket across the front, loose bone-coloured trousers with patched knees, cloth-wrapped feet",
+  "palette": [
+   [
+    "mushroom brown",
+    "#8a7462"
+   ],
+   [
+    "bone",
+    "#cbbfa6"
+   ],
+   [
+    "faded rust",
+    "#8f5a40"
+   ]
+  ],
+  "kit": "a shallow wooden crate full of plump brown and cream mushrooms",
+  "variant": "mushroom crate",
+  "work": "Nature: grows and gathers mushrooms in the farm's cellar beds",
+  "disposition": "Content in slavery",
+  "before": "A mushroom grower who sold at village markets",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a crate of mushrooms",
+  "keepsake": "a small carved wooden mushroom on a cord round his neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-4",
+  "name": "Dragonkin mountain-prince thrall",
+  "archetypeFamily": "aloof prince",
+  "twist": "A curt, proud dragonkin mountain prince who tends the vineyard terraces and still expects deep bows.",
+  "personality": "proud, curt, dignified, reserved",
+  "expression": "cool, half-lidded stare with the chin raised",
+  "face": "a refined adult dragon's face with smoky wine-red scales and a dusky rose muzzle and throat, a slim, elegant snout, high sharp cheek ridges, narrow violet eyes with slit pupils, short polished dark horns swept back; neatly cropped black hair growing out of his crown between the horns",
+  "body": "hunk",
+  "bodyText": "tall, well-cut hunk build, square shoulders, firm chest, trim waist, very straight bearing; smoky wine-red scales all over, dusky rose scaled chest and belly, a long sleek wine-red tail",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long riding mantle over a high-necked tunic",
+  "clothes": "a long faded-jade wool riding mantle with a frayed hem and worn silver-thread border, clasped at one shoulder and falling to the calves, over a dirty-ivory high-necked long-sleeved tunic with darned cuffs, loose mud-stained ivory trousers tucked into scuffed grey riding boots",
+  "palette": [
+   [
+    "faded jade",
+    "#7fa08c"
+   ],
+   [
+    "dirty ivory",
+    "#cfc5aa"
+   ],
+   [
+    "tarnished silver",
+    "#8d9091"
+   ]
+  ],
+  "kit": "a small hooked iron vine knife with a wooden grip",
+  "variant": "hooked vine knife",
+  "work": "Nature: prunes and ties the vines in the farm's vineyard",
+  "disposition": "Captured noble",
+  "before": "The ruling prince of a small mountain realm",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A plain hinged collar of rough dark iron round his neck over the high tunic collar, its front smooth and plain all the way round.",
+  "jobPiece": "a hooked vine knife",
+  "keepsake": "a silver mantle pin shaped like a vine leaf, holding the mantle at his shoulder"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-5",
+  "name": "Dragonkin date-farmer thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, gentle dragonkin date farmer who carries whole harvests and does whatever he is asked.",
+  "personality": "gentle, obedient, patient, kind",
+  "expression": "a mild, soft-eyed look with a small smile",
+  "face": "a wide, strong-jawed adult dragon's face with sandstone-coloured scales in soft tan bands and a buttery yellow muzzle and throat, a big rounded snout, a heavy, gentle brow, soft hazel eyes, thick blunt horns like worn stone; no head hair: smooth scales over his crown between the horns",
+  "body": "musclegut",
+  "bodyText": "enormous musclegut build, big muscles with a big round belly, massive arms and shoulders, tree-trunk legs; sandstone scales all over, buttery yellow scaled chest and belly, a very thick sandstone tail",
+  "mark": "",
+  "heightCm": 199,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "one wide length of sand-coloured sackcloth knotted in a thick bunch on the left shoulder and crossing the chest in a deep, sagging harvest fold to the right ribs, edged with a frayed band of dusty-green palm cloth, the right shoulder, both arms and the big round belly bare, snug date-brown wool trousers worn low under the belly and frayed at the ankles, a plain rope belt with nothing hanging from it, bare clawed feet",
+  "palette": [
+   [
+    "sand",
+    "#c2a878"
+   ],
+   [
+    "date brown",
+    "#6a4530"
+   ],
+   [
+    "dusty green",
+    "#7a8460"
+   ]
+  ],
+  "kit": "a huge, heavy bunch of ripe brown dates on its cut stem",
+  "variant": "bunch of dates",
+  "work": "Nature: harvests and carries dates from the farm's palms",
+  "disposition": "Docile",
+  "before": "A date farmer at a small desert oasis",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A single soft cord is tied round his left wrist.",
+  "jobPiece": "a heavy bunch of dates",
+  "keepsake": "",
+  "lowerGarment": "snug date-brown wool trousers"
+ }
+]

@@ -1,0 +1,163 @@
+[
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-1",
+  "name": "Chinese hand-cannon gunnery officer",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A practical Chinese gunnery officer who spends powder before men and never apologises for it.",
+  "personality": "practical, decisive, unsentimental, sharp-minded",
+  "expression": "cool, measuring stare, lips pressed in a faint hard line",
+  "face": "a Chinese face with light tan skin, high sharp cheekbones, a straight narrow nose and a firm angular jaw, clean-shaven; calculating brown single-lidded eyes under straight black brows; black hair cropped at the sides and combed back",
+  "body": "hunk",
+  "bodyText": "tall muscular build with broad shoulders, a firm chest and a trim waist, light tan skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted artillery officer's coat with scaled shoulders",
+  "clothes": "a fitted knee-length royal purple artillery coat buttoned to a high collar with two rows of old-gold buttons, overlapping old-gold metal scales covering both shoulders, gold-edged cuffs, a royal purple leather waist belt, slim dark slate breeches, black gloves and tall black boots",
+  "palette": [
+   [
+    "royal purple",
+    "#5b2a86"
+   ],
+   [
+    "old gold",
+    "#cfa544"
+   ],
+   [
+    "dark slate",
+    "#3b4450"
+   ]
+  ],
+  "kit": "a short, thick-barrelled bronze hand cannon with a dragon-mouth muzzle and a dark wooden stock, and a hard leather powder case",
+  "variant": "bronze hand cannon",
+  "work": "Mining: plans the blasting and breaks out ore and stone in the mine",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-2",
+  "name": "Japanese matchlock volley captain",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A rigid Japanese matchlock captain who drills each volley until it sounds like one shot.",
+  "personality": "strict, disciplined, exacting, proud, fair",
+  "expression": "stern and upright, one brow slightly raised in judgement",
+  "face": "a Japanese face with fair skin, a long refined oval shape, a high-bridged nose, thin firm lips and a smooth clean-shaven jaw; exacting dark brown narrow eyes under fine slanted brows; black hair drawn into a tight topknot beneath a flat hat",
+  "body": "hunk",
+  "bodyText": "well-trained upright build with square shoulders, a solid chest and strong forearms, fair skin",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "infantry, sleeveless samurai surcoat",
+  "clothes": "a crisp sleeveless maroon surcoat with stiff wide shoulders and a plain round brass crest on the chest, worn open over a black lacquered breastplate, a thick pale sky-blue cord crossed over the chest, close black sleeves with brass-edged forearm guards, maroon hakama gathered into black shin guards, and a wide flat black lacquered hat with a brass rim",
+  "palette": [
+   [
+    "volley maroon",
+    "#6a1430"
+   ],
+   [
+    "pale sky cord",
+    "#a9d0f0"
+   ],
+   [
+    "brass",
+    "#c8962c"
+   ]
+  ],
+  "kit": "a very long matchlock musket with a slim dark barrel, brass fittings and a coiled slow match, and a small lacquered powder flask",
+  "variant": "long matchlock musket",
+  "work": "Leadership: drill trainer who teaches recruits to march, load and keep time together",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-3",
+  "name": "Chinese harbour-guard musketeer",
+  "archetypeFamily": "nice guy",
+  "twist": "A friendly Chinese harbour guard who greets every ship and keeps his old musket spotless.",
+  "personality": "friendly, dependable, easy-going, tidy",
+  "expression": "broad welcoming smile with crinkled eyes",
+  "face": "a Chinese face with light tan skin, a broad square shape, full cheeks, a wide soft nose and a neat, full black beard; welcoming brown eyes under thick relaxed brows; short wavy black hair pushed off the forehead",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick arms and heavy shoulders, light tan skin",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt and waistcoat straining over the belly",
+  "clothes": "a snug harbour-blue wool waistcoat with its brass buttons pulling over the round belly, a biscuit linen shirt open at the throat with sleeves rolled tight above the elbows, a tarred-brown leather belt, fitted tarred-brown knee breeches, biscuit stockings and sturdy brown buckled shoes",
+  "palette": [
+   [
+    "harbour blue",
+    "#5596c4"
+   ],
+   [
+    "biscuit",
+    "#e1c193"
+   ],
+   [
+    "tarred brown",
+    "#4f3b30"
+   ]
+  ],
+  "kit": "a short flintlock musket with a worn, well-oiled walnut stock and a brightly polished lock, and a brown leather shot pouch",
+  "variant": "short flintlock musket",
+  "work": "Survival: sets the nets and lines and brings in fish for the company",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-4",
+  "name": "Korean river-rapids matchlock raftsman",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A boisterous Korean raftsman who rides the river rapids and fights with a long matchlock, laughing.",
+  "personality": "boisterous, fearless, hearty, reckless, loyal",
+  "expression": "wide open laugh, eyes bright and daring",
+  "face": "a Korean face with light tan skin, broad flat cheekbones, a strong blunt nose, a wide mouth with white teeth and a heavy clean-shaven jaw; fearless brown single-lidded eyes under bold black brows; black hair cropped close all over",
+  "body": "bara",
+  "bodyText": "massive sculpted build with a huge chest, hard defined abs, thick arms and powerful thighs, light tan skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with fitted breeches",
+  "clothes": "a bare chest and bare arms, a raspberry cotton neckerchief knotted at the throat, a wide ochre leather cartridge belt around the waist with nothing hanging from it, tight smoke-blue wool knee breeches, ochre cloth wraps around the calves and rope-soled sandals",
+  "palette": [
+   [
+    "belt ochre",
+    "#dd9a2c"
+   ],
+   [
+    "raspberry",
+    "#b0234f"
+   ],
+   [
+    "smoke blue",
+    "#6f8db0"
+   ]
+  ],
+  "kit": "a long-barrelled river matchlock with a curved pistol-like wooden butt, a raspberry cord bound around the stock and a coiled slow match",
+  "variant": "long river matchlock",
+  "work": "Survival: hunts game along the rivers and cures the hides",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "eastern",
+  "lowerGarment": "tight smoke-blue wool knee breeches"
+ }
+]

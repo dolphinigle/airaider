@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-1",
+  "name": "Wolfkin battle priestess",
+  "archetypeFamily": "onee-san",
+  "twist": "A comforting wolfkin battle priestess whose golden light wraps round the wounded like a warm blanket.",
+  "personality": "warm, patient, teasing, protective",
+  "expression": "a soft, knowing smile",
+  "face": "a mature, gentle adult face with light tan skin, long wavy blonde-brown hair past the shoulders tied back with a white ribbon, golden-brown wolf ears with pale inner fur, gentle gold eyes under long lashes, softly arched brows, a full lower lip",
+  "body": "voluptuous",
+  "bodyText": "tall and soft, a very full bust, a clear waist, wide hips, soft strong thighs, smooth light tan skin, a long fluffy golden-brown wolf tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "moulded vestment tunic with leggings",
+  "clothes": "a dawn-apricot vestment tunic moulded close from a round ivory collar to the hip, fastened down one side with small cloth-covered violet buttons, tight sleeves to the wrist, opaque ivory leggings fitted to the ankle, a long soft-violet satin stole embroidered with golden sun rays hanging from the shoulders to the knee, flat apricot leather ankle boots",
+  "palette": [
+   [
+    "dawn apricot",
+    "#fabe82"
+   ],
+   [
+    "soft violet",
+    "#967dc8"
+   ],
+   [
+    "ivory",
+    "#faf5eb"
+   ]
+  ],
+  "kit": "a slim silver staff with a plain open ring at its head, and mending golden light that folds like cloth",
+  "variant": "silver healing staff",
+  "work": "Doctor: changes dressings and nurses the wounded in the infirmary"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-2",
+  "name": "Wolfkin longsword paladin",
+  "archetypeFamily": "tsundere",
+  "twist": "A blushing, bad-tempered wolfkin paladin who shields her friends with light and scolds them for needing it.",
+  "personality": "proud, prickly, brave, secretly caring",
+  "expression": "an indignant frown with a hot blush",
+  "face": "a sharp, pretty adult face with fair skin and blushing cheeks, bright blonde hair in a high side tail with loose strands at the temples, upright blonde wolf ears, indignant violet eyes with a slight upward tilt, fine straight brows, a small pointed chin",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and firm thighs, fair skin, a bushy blonde wolf tail",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "armored",
+  "clothingSubtype": "sleeveless silver scale hauberk",
+  "clothes": "a sleeveless knee-length hauberk of small bright silver scales with a high standing collar, belted tight at the waist with a broad violet leather belt and split front and back over fitted white breeches, white quilted arming sleeves under silver scale gauntlets, a large violet silk ribbon tied in a bow at the back of the collar, white knee boots with rounded silver knee cops",
+  "palette": [
+   [
+    "paladin silver",
+    "#d5dae0"
+   ],
+   [
+    "violet",
+    "#7a52b8"
+   ],
+   [
+    "white",
+    "#fbfaf5"
+   ]
+  ],
+  "kit": "a radiant longsword with a winged silver guard and violet grip, and a curved barrier of white light",
+  "variant": "radiant longsword",
+  "work": "Smithing: hammers out dents and rivets armour plates in the armoury"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-3",
+  "name": "Wolfkin street preacher",
+  "archetypeFamily": "delinquent",
+  "twist": "A rough wolfkin street preacher who fights with a glowing iron cudgel and gives her earnings away.",
+  "personality": "tough, blunt, defiant, generous",
+  "expression": "a defiant, crooked grin",
+  "face": "a bold, strong-jawed adult face with dark tan skin, short choppy bleached-white hair with dark roots showing, dark brown wolf ears with gold hoops, defiant gold eyes, thick dark brows, a straight broad nose, a wide mouth with a small fang",
+  "body": "athletic",
+  "bodyText": "tall with toned, sporty muscle, firm shoulders, strong arms, a defined bare stomach and strong thighs, dark tan skin, a rough dark brown wolf tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped vestment with low trousers",
+  "clothes": "a white sleeveless vestment of heavy linen cropped just below the chest with a stiff open collar and frayed hem, a black chest binding beneath it, layered gold chains at the neck and one round the waist, low-slung loose black wool trousers tucked into scuffed black boots, black cloth wraps on both hands, arms and midriff bare",
+  "palette": [
+   [
+    "street white",
+    "#f3efe6"
+   ],
+   [
+    "black",
+    "#2a292d"
+   ],
+   [
+    "gold chain",
+    "#dba93a"
+   ]
+  ],
+  "kit": "a thick black iron cudgel with a cloth-wrapped grip, its ridged head glowing with golden holy light",
+  "variant": "glowing iron cudgel",
+  "work": "Cooking: boils big pots of soup and ladles out meals in the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-4",
+  "name": "Wolfkin chapel bell keeper",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A faithful wolfkin chapel bell keeper who works from dawn to dusk and drives back evil with a blessed broom.",
+  "personality": "diligent, sincere, modest, steadfast",
+  "expression": "a bright, determined smile",
+  "face": "a fresh, open adult face with light brown skin, brown hair parted in the middle and worn in two simple braids over the shoulders, soft brown wolf ears, bright sincere brown eyes, high cheekbones, a slim nose, rosy warmth on the cheeks",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist, a modest adult bust and light working muscle in the arms, light brown skin, a neatly brushed brown wolf tail",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "surplice over a long under-robe",
+  "clothes": "a loose candle-yellow linen surplice to the knee with a square yoke, very wide open sleeves and a band of drawn-thread embroidery at the hem, over a plain floor-length wisteria-blue wool under-robe with narrow sleeves, a long chapel-green bell-ringer's scarf hanging loose from the neck, a small brass handbell on a green cord at one side, soft brown leather shoes",
+  "palette": [
+   [
+    "wisteria blue",
+    "#6e78be"
+   ],
+   [
+    "chapel green",
+    "#3c7d4b"
+   ],
+   [
+    "candle yellow",
+    "#ffeb96"
+   ]
+  ],
+  "kit": "a sturdy birch broom with a smooth ash handle bound in yellow cord, its bristles shedding soft golden light",
+  "variant": "blessed broom",
+  "work": "Crafting: twists bell ropes and carves broom handles in the workshop"
+ }
+]

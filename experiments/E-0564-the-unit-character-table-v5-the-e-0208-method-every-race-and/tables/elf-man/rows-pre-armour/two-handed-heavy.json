@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-1",
+  "name": "Elf great-axe mercenary",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A bitter elf mercenary who scoffs at glory and swings his great axe for hopeless causes.",
+  "personality": "bitter, sharp-tongued, stubborn, secretly principled",
+  "expression": "a scornful half-sneer, one brow raised",
+  "face": "a lean, hard-edged adult elf face with fair skin, long pointed ears, hollow cheeks, a narrow crooked nose and a short black beard; long, greasy black hair falling in strands past the shoulders; one scornful green eye, the other scarred shut under an old healed cut",
+  "body": "hunk",
+  "bodyText": "broad-shouldered and hard-muscled with a narrow waist, fair skin, strong corded forearms",
+  "mark": "eye: one eye scarred shut",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "battered half-plate, one pauldron missing",
+  "clothes": "scarred verdigris-green half-plate with a dented breastplate and a single large pauldron, the other shoulder showing only lead-grey padded sleeve and loose straps, a ragged burnt-sienna cloth wrapped at the waist, lead-grey trousers, mismatched greaves and worn boots",
+  "palette": [
+   [
+    "verdigris",
+    "#3f8f7a"
+   ],
+   [
+    "burnt sienna",
+    "#a34a1f"
+   ],
+   [
+    "lead grey",
+    "#55565e"
+   ]
+  ],
+  "kit": "a heavy two-handed great axe with a broad leaf-shaped blade, nicked along the edge, and a dark leather-wrapped haft",
+  "variant": "leaf-bladed great axe",
+  "work": "Negotiation: bargains down merchants' prices for the company's supplies at the trading post"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-2",
+  "name": "Elf great-club herdsman",
+  "archetypeFamily": "gentle giant",
+  "twist": "A towering, soft-voiced elf who fights with a tree-sized club and shields small creatures.",
+  "personality": "gentle, patient, protective, soft-spoken",
+  "expression": "a small, warm, close-lipped smile",
+  "face": "a broad, kind adult elf face with fair, ruddy skin, long pointed ears, a strong square jaw, a wide straight nose and a short wheat-brown beard; wheat-brown hair in one thick braid over the shoulder; gentle brown eyes under heavy brows",
+  "body": "bara",
+  "bodyText": "towering and massively muscled, huge chest and shoulders, sculpted abs, thick arms and thighs, fair skin with a ruddy flush",
+  "mark": "",
+  "heightCm": 195,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sleeveless, side-laced open flanks",
+  "clothes": "a sleeveless rust-brown herdsman's tunic ending at the hip bones, open down both sides and loosely laced with pale leaf-green cord over bare flanks, bare arms, a plain leather belt with nothing hanging from it, snug dusk-blue wool trousers, soft brown hide boots",
+  "palette": [
+   [
+    "herdsman's rust",
+    "#a8502c"
+   ],
+   [
+    "pale leaf",
+    "#c3d48b"
+   ],
+   [
+    "dusk blue",
+    "#5a6f9a"
+   ]
+  ],
+  "kit": "an enormous two-handed great club cut from an oak trunk, bound with thick iron bands, bark still on the grip end",
+  "variant": "iron-bound great club",
+  "work": "Nature: clears stones and tree stumps from new fields at the farm",
+  "lowerGarment": "snug dusk-blue wool trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-3",
+  "name": "Elf arena strongman",
+  "archetypeFamily": "showman",
+  "twist": "A booming elf strongman who swings a huge spiked maul and plays to the cheering arena.",
+  "personality": "loud, proud, jovial, generous, fearless",
+  "expression": "a huge open-mouthed grin under his moustache, brows raised high, eyes bright and daring",
+  "face": "long pointed elf ears with heavy gold rings in the lobes, tanned skin, a big broad adult face with a strong hooked nose, wide cheekbones and a heavy square jaw, thick black brows, bright brown eyes with laugh lines, a thick black handlebar moustache curled at the tips, long glossy black hair pulled up into a high topknot bound with a royal-blue cord",
+  "body": "musclegut",
+  "bodyText": "huge and heavy with massive rounded shoulders, thick powerful arms, a deep broad chest and big muscles with a big round belly, smooth tanned skin",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested strongman with a short cape and wrestling trunks",
+  "clothes": "a short scarlet cape fastened at the collarbone with a round gold clasp and falling only to the shoulder blades, a fully bare chest and belly, high-waisted sun-yellow wrestling trunks with a broad royal-blue waistband and royal-blue side stripes, bare thick thighs, wide scarlet leather wrist cuffs studded in gold, laced royal-blue wrestling boots to mid-calf",
+  "palette": [
+   [
+    "scarlet",
+    "#d8263a"
+   ],
+   [
+    "sun yellow",
+    "#f6c936"
+   ],
+   [
+    "royal blue",
+    "#2343a8"
+   ]
+  ],
+  "kit": "a huge two-handed maul with a round iron head ringed by short blunt spikes, on a long haft wrapped in royal-blue leather",
+  "variant": "spiked maul",
+  "work": "Athletics: hauls and stacks heavy logs in the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-4",
+  "name": "Elf warhammer knight",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A stern elf knight who trains daily with his great warhammer and accepts no sloppy swing.",
+  "personality": "stern, disciplined, exacting, honourable",
+  "expression": "a level, severe stare, lips pressed thin",
+  "face": "a sharply handsome adult elf face with fair, even skin, long pointed ears, high cheekbones, a high-bridged nose and a clean-shaven, chiselled jaw; short dark brown hair strictly combed to one side; severe violet eyes under straight dark brows",
+  "body": "hunk",
+  "bodyText": "upright and powerfully built, square shoulders, a firm chest, a trim waist and strong legs, fair skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "immaculate enamelled full plate",
+  "clothes": "spotless ivory-enamelled full plate with fine black edging, matched round pauldrons and a fluted breastplate shaped to the chest, a neat regal-purple neckcloth at the gorget, a straight knee-length pleated skirt of black mail, polished ivory greaves and gauntlets, no helmet",
+  "palette": [
+   [
+    "ivory enamel",
+    "#f0e8d6"
+   ],
+   [
+    "black",
+    "#222126"
+   ],
+   [
+    "regal purple",
+    "#5b2f86"
+   ]
+  ],
+  "kit": "a great two-handed warhammer with a large square steel head, crisp black edges and a long purple-wrapped haft",
+  "variant": "square-headed great warhammer",
+  "work": "Leadership: drills the company's recruits in formation as drill trainer"
+ }
+]

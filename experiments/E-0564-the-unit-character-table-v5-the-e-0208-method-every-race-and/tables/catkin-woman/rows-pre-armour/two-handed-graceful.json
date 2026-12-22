@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-1",
+  "name": "Catkin flame-blade duellist",
+  "archetypeFamily": "femme fatale",
+  "twist": "A bewitching catkin who fights with a wavy greatsword and makes each duel feel like courtship.",
+  "personality": "seductive, confident, patient, dangerous",
+  "expression": "a slow, knowing half-smile under lowered lashes",
+  "face": "a mature, striking adult face with light brown skin, high cheekbones, a straight nose and full scarlet lips; long-lashed dark ruby eyes with slit pupils; black hair pinned in a low knot with a red comb, one loose curl at the cheek; sleek black cat ears with small bronze hoops",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, a dancer's firm legs, smooth light brown skin, a long sleek black cat tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "backless dancing gown with a side slit",
+  "clothes": "a flamenco-scarlet dancing gown with a fitted bodice, a halter neck and a fully bare back, its ruffled skirt lined in night blue and slit to mid-thigh on one side; a night-blue sash at the waist with a bronze clasp, bronze bangles, night-blue heeled dancing shoes",
+  "palette": [
+   [
+    "flamenco scarlet",
+    "#d11a2a"
+   ],
+   [
+    "night blue",
+    "#15204a"
+   ],
+   [
+    "bronze",
+    "#a9773b"
+   ]
+  ],
+  "kit": "a slender two-handed greatsword with a wavy flame-shaped blade, a curled bronze crossguard and a night-blue wrapped grip",
+  "variant": "flame-bladed greatsword",
+  "work": "Roguery: a courtier of the Salon who charms noble guests with dances and conversation"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-2",
+  "name": "Catkin temple-sweeper scimitar fighter",
+  "archetypeFamily": "dandere",
+  "twist": "A quiet catkin temple sweeper whose long scimitar moves as softly as her voice.",
+  "personality": "shy, gentle, observant, quietly brave",
+  "expression": "a shy, soft look with a faint blush and closed lips",
+  "face": "a gentle oval adult face with brown skin, a soft rounded nose, a small full mouth and fine straight brows; downturned lilac eyes with slit pupils; very long dusty-violet hair in a low tail tied with a moss-green ribbon, wispy strands at the temples; sand-coloured cat ears with pale tips",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle in the arms and shoulders, even brown skin, a slim sand-coloured cat tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "temple attendant's robe",
+  "clothes": "a long, loose temple attendant's robe in pale wisteria cotton, crossed at the front and falling to the ankles, its wide sleeves tied back to the elbow with deep moss cords; a broad ash-wood-brown cloth sash, a plain deep moss underskirt showing at the hem, simple wooden sandals; only the forearms and neck show",
+  "palette": [
+   [
+    "pale wisteria",
+    "#d6cdf2"
+   ],
+   [
+    "ash wood",
+    "#b8a68e"
+   ],
+   [
+    "deep moss",
+    "#37472b"
+   ]
+  ],
+  "kit": "a long two-handed scimitar with a broad, gently curved plain steel blade, a long ash-wood grip and a deep moss cord tied at the pommel",
+  "variant": "two-handed scimitar",
+  "work": "Tailoring: washes, presses and mends the company's robes and linens in the laundry"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-3",
+  "name": "Catkin noble zweihander duellist",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A splendid catkin noble who wields a silver zweihander and never allows a clumsy stroke.",
+  "personality": "proud, elegant, exacting, generous in victory",
+  "expression": "a haughty, pleased smile with a lifted chin",
+  "face": "a refined heart-shaped adult face with fair skin, rosy cheeks, a slim upturned nose, arched brows and glossy rose lips; bright sapphire eyes with slit pupils; long rose-blonde hair in heavy spiral curls falling past the shoulders, a sapphire ribbon at one side; long-haired white cat ears with silky tufts",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a defined waist, wide hips and soft strong thighs, firm shoulders from years of sword work, smooth fair skin, a thick plumed white cat tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "brocade sheath duelling dress with a split train",
+  "clothes": "a close-cut white brocade duelling dress, high-necked and long-sleeved, seamed tight from the shoulders to the upper thigh, with sapphire piping and silver hooks down the front; a split train lined in rose silk trails behind and leaves the front open over fitted white hose; a rose silk neck ruffle, sapphire gloves, white heeled boots",
+  "palette": [
+   [
+    "brocade white",
+    "#f5f1fa"
+   ],
+   [
+    "sapphire",
+    "#1d4fa0"
+   ],
+   [
+    "rose",
+    "#e58fa8"
+   ]
+  ],
+  "kit": "a slender silver zweihander with a long straight blade, engraved side rings on the guard and a sapphire-wrapped grip",
+  "variant": "straight silver zweihander",
+  "work": "Artistry: performs elegant sword dances for the company's guests and feasts"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-4",
+  "name": "Catkin moon-blade officer",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A theatrical catkin who sweeps a black moon-blade and recites her grand destiny to enemies.",
+  "personality": "dramatic, fearless, sincere, proud",
+  "expression": "a bold, fanged grin with blazing, certain eyes",
+  "face": "a sharp, handsome adult face with pale olive skin, a pointed chin, a strong narrow nose and dark angled brows; intense scarlet eyes with slit pupils and smoky black liner; long, straight black hair to the waist with a vivid red underlayer and a deep side parting; tall black cat ears, one with a silver crescent earring; a small fang showing at the lip",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a trim waist, round hips and strong thighs, toned sword arms, smooth pale olive skin, a long black cat tail",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "military",
+  "clothingSubtype": "cavalry officer's coat, half-draped",
+  "clothes": "a long eclipse-black officer's coat with a sunset-red lining, one arm in its sleeve and the other side draped loose from the shoulder by a moon-silver cord; a single silver epaulette, a fitted black waistcoat with silver buttons over a sunset-red shirt with one sleeve rolled to the elbow, snug black breeches, a silver-buckled belt and tall black riding boots",
+  "palette": [
+   [
+    "eclipse black",
+    "#18141f"
+   ],
+   [
+    "sunset red",
+    "#e0452f"
+   ],
+   [
+    "moon silver",
+    "#c6cbe0"
+   ]
+  ],
+  "kit": "a long two-handed sword with a black blade that curves into a crescent moon at the tip, a moon-silver edge and a red-wrapped grip",
+  "variant": "crescent-bladed longsword",
+  "work": "Lore: a scribe who copies old sagas and prophecies for the company's library"
+ }
+]

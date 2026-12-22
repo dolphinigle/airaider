@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-1",
+  "name": "Slavic blood-magic nurse",
+  "archetypeFamily": "airhead",
+  "twist": "A smiling, muddled Slavic nurse whose red glow mends soldiers even when she treats the wrong one.",
+  "personality": "sunny, kind, muddled, trusting",
+  "expression": "a wide, sweet smile with slightly lost eyes",
+  "face": "a Slavic face, a grown woman's soft oval with broad high cheekbones, fair rosy skin, a short rounded nose and full lips; sweet, heavy-lashed blue eyes under pale straight brows; fluffy pale-pink hair gathered in a loose side tail over one shoulder, with wispy strands at the temples",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, fair skin with a rosy flush at the shoulders and knees",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "healer's dress",
+  "clothes": "a tight white wool nurse's dress to the knee, buttoned down one side with heart-red piping and a red waist belt, short puffed sleeves, a pale sky-blue shoulder cape tied with a red ribbon, a folded white linen cap, white stockings and red laced ankle boots",
+  "palette": [
+   [
+    "nurse white",
+    "#fefaf7"
+   ],
+   [
+    "heart red",
+    "#e02440"
+   ],
+   [
+    "pale sky",
+    "#c2dff2"
+   ]
+  ],
+  "kit": "a soft round red glow of mending blood magic, with a small leather healer's pouch at the belt",
+  "variant": "mending red glow",
+  "work": "doctor: nurses the sick and washes patients in the infirmary",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-2",
+  "name": "Nordic blood-magic scholar",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A solitary Nordic scholar who studies red magic by candlelight and happily explains every circulation chart.",
+  "personality": "curious, solitary, absorbed, talkative about her subject",
+  "expression": "bright-eyed and eager, with a small excited smile",
+  "face": "a Nordic face, long and fine-boned with a straight high-bridged nose and a wide, expressive mouth, very pale skin with faint shadows under the eyes; keen red-brown eyes behind round brass-rimmed spectacles; untidy dark-blond hair falling in uneven waves to the waist, parted off-centre and tucked behind one ear",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, very pale skin, soft arms and slim, long-fingered hands",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "scholar's gown",
+  "clothes": "a long, loose faded-coral wool scholar's gown to the ankle with wide sleeves caught in dark ink-green cuffs, an open knee-length quilted overvest in ink green with lilac lining, a soft lilac linen collar, a slack cord belt and flat felt shoes",
+  "palette": [
+   [
+    "faded coral",
+    "#e08873"
+   ],
+   [
+    "ink green",
+    "#1d5145"
+   ],
+   [
+    "lilac paper",
+    "#ddd0ea"
+   ]
+  ],
+  "kit": "fine crimson threads of light that trace the paths of the pulse, with a rolled chart of painted veins and a heart",
+  "variant": "pulse-mapping threads",
+  "work": "alchemy: brews strengthening potions and salves in the alchemy workshop",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-3",
+  "name": "Slavic blood-magic duelling judge",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A crisp, fair Slavic duelling judge who enforces every rule with her blood magic.",
+  "personality": "strict, fair, composed, exacting",
+  "expression": "a level, searching stare with firmly closed lips",
+  "face": "a Slavic face, mature and sharply cut, with high wide cheekbones, a narrow straight nose and a firm square chin, pale cool-toned skin; sharp blue eyes under dark, strongly arched brows; short silver-blond curls combed neatly back from the forehead, ears bare with small silver studs; deep wine-red lips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a firm narrow waist, round hips and long toned thighs, pale cool-toned skin",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "high-cut leotard with stockings",
+  "clothes": "a high-cut judge's-wine leotard of heavy ribbed silk with a boned front, long sleeves and a standing collar, opaque black stockings with a band of bare thigh above, a short stiff starched-white cape squared at the shoulders, white buttoned gloves and black heeled knee boots",
+  "palette": [
+   [
+    "judge's wine",
+    "#7d1230"
+   ],
+   [
+    "stocking black",
+    "#1f1a1c"
+   ],
+   [
+    "starched white",
+    "#f2f0ee"
+   ]
+  ],
+  "kit": "straight, slender rods of crimson light, with a small silver judge's whistle on a black cord",
+  "variant": "crimson light rods",
+  "work": "leadership: drills recruits in formation and discipline as the drill trainer",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-4",
+  "name": "Nordic blood-magic enchantress",
+  "archetypeFamily": "femme fatale",
+  "twist": "A languid Nordic enchantress whose ruby light warms the heart just before it stops resisting.",
+  "personality": "languid, seductive, patient, dangerous",
+  "expression": "a slow half-smile under lowered lashes",
+  "face": "a Nordic face, a mature heart shape with high smooth cheekbones, a slim, slightly aquiline nose and full carmine lips, fair skin with a warm glow; languid, long-lashed red-violet eyes; very long pale blond hair in heavy, silky waves from a deep side part, the ends turning crimson",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a narrow waist, wide hips and soft strong thighs, a long smooth back, fair warm-toned skin",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open tailcoat over a low waistcoat with a bustled skirt",
+  "clothes": "a short carmine velvet tailcoat with gold-scaled lapels, worn deeply open over a low-cut waistcoat of overlapping dragon-gold scales that shows her cleavage, long close sleeves with deep-wine cuffs, a deep-wine silk skirt to the knee gathered into a full carmine bustle behind, sheer deep-wine stockings and heeled carmine ankle boots",
+  "palette": [
+   [
+    "carmine",
+    "#cc1034"
+   ],
+   [
+    "dragon gold",
+    "#c99c2c"
+   ],
+   [
+    "deep wine",
+    "#3a0d1f"
+   ]
+  ],
+  "kit": "a glowing ruby heart shape made of blood-magic light",
+  "variant": "ruby heart light",
+  "work": "roguery: charms noble guests as a courtier in the Salon",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "dragonkin"
+ }
+]

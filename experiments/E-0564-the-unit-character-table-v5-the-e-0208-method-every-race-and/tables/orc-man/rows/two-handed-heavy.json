@@ -15,7 +15,7 @@
   "mark": "",
   "heightCm": 196,
   "bulge": "none",
-  "clothingFamily": "armored",
+  "clothingFamily": "armored, heavy",
   "clothingSubtype": "matte full plate with bare upper arms",
   "clothes": "matte dark green plate armour with a flat-fronted breastplate and thick squared pauldrons edged in cold steel, bare upper arms between pauldrons and heavy steel-rimmed gauntlets, a muted purple waistcloth under a broad steel-buckled belt, dark green plate greaves over black padded trousers",
   "palette": [
@@ -52,17 +52,17 @@
   "mark": "fang or ear: left tusk broken to a jagged stub",
   "heightCm": 184,
   "bulge": "large",
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "chain-and-hide harness with fighting trunks",
-  "clothes": "a black hide harness joined by silver chains over a bare torso, a hot pink cloth band tied round one bare upper arm, short ripped black cotton fighting trunks with a hot pink waistband, bare thighs, spiked black iron shin guards over heavy black boots",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "studded leather, sleeveless hot pink wrecker's cuirass",
+  "clothes": "a sleeveless cuirass of thick hot pink leather set with rows of big silver pyramid studs, moulded to his chest and abs and ending at the waist, buckled shut down the front with four black straps, a short black leather collar with silver spikes, a silver chain across each bare shoulder, short ripped black cotton fighting trunks, a plain black belt with nothing hanging from it, bare thighs, spiked black iron shin guards over heavy black boots",
   "palette": [
-   [
-    "breaker black",
-    "#1d1a22"
-   ],
    [
     "hot pink",
     "#f0387f"
+   ],
+   [
+    "breaker black",
+    "#1d1a22"
    ],
    [
     "chain silver",
@@ -72,7 +72,7 @@
   "kit": "a two-handed maul with a blocky black iron head studded with thick silver spikes, its long haft wrapped in hot pink cord",
   "variant": "spiked iron maul",
   "work": "Athletics: splits logs and breaks up old timber in the Work Yard",
-  "lowerGarment": "short ripped black cotton fighting trunks with a hot pink waistband"
+  "lowerGarment": "short ripped black cotton fighting trunks"
  },
  {
   "kind": "merc",
@@ -128,9 +128,9 @@
   "mark": "",
   "heightCm": 193,
   "bulge": "none",
-  "clothingFamily": "armored",
-  "clothingSubtype": "rounded breastplate over a quilted tunic",
-  "clothes": "a smooth pale-blue breastplate rounded over his big belly, a knee-length quilted wheat-coloured tunic with elbow-length sleeves beneath it, a clover green neckerchief and cloth belt, oversized pale-blue steel gauntlets, loose clover green trousers tucked into sturdy brown farm boots",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "full plate, pale blue rounded plate",
+  "clothes": "smooth pale-blue enamelled full plate covering him from neck to foot, a rounded breastplate and a deep belly plate curving over his big belly, both edged with a raised wheat-gold rim, wide bowl-shaped shoulder plates, thick plated arms with oversized gauntlets, a short flared skirt of steel hoops over plated legs, a clover green neckerchief and cloth belt, broad round-toed plate boots",
   "palette": [
    [
     "pale blue",

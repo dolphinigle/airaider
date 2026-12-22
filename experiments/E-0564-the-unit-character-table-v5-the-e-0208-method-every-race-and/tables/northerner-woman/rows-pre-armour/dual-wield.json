@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-1",
+  "name": "Nordic twin-dagger court spy",
+  "archetypeFamily": "schemer",
+  "twist": "A soft-voiced Nordic spy who plans every meeting around two slim daggers and an open door.",
+  "personality": "observant, patient, discreet, calculating, polite",
+  "expression": "a faint, knowing smile with watchful eyes",
+  "face": "a Nordic face, a grown woman's fine long oval, fair cool-toned skin, high smooth cheekbones, a slim straight nose, thin arched ash-blond brows, observant grey eyes under long pale lashes, soft rose lips; pale blond hair parted at the side and gathered in a low bun inside a rose-gold net, one loose strand by the ear; small rose-gold drop earrings",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle along fair, smooth shoulders and a bare pale back",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "court gown with open back and slit",
+  "clothes": "a long midnight-plum velvet court gown with a fitted boned bodice and a straight neckline, the back open to the waist under thin rose-gold chains, long narrow sleeves ending in powder-blue lace cuffs, a straight skirt slit to mid-thigh over a powder-blue silk lining, a slim rose-gold belt with two flat dagger sheaths, dark velvet ankle boots",
+  "palette": [
+   [
+    "midnight plum",
+    "#2f1b3c"
+   ],
+   [
+    "powder blue",
+    "#b9d3ea"
+   ],
+   [
+    "rose gold",
+    "#d09a7e"
+   ]
+  ],
+  "kit": "a matched pair of slim stiletto daggers with needle-narrow steel blades and rose-gold hilts",
+  "variant": "paired stiletto daggers",
+  "work": "roguery: a courtier of the Salon who charms noble guests with quiet, attentive conversation",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-2",
+  "name": "Nordic seax-and-hatchet survivor",
+  "archetypeFamily": "tough survivor",
+  "twist": "A hardy Nordic who has survived long winters and worse raids with her seax and hatchet.",
+  "personality": "hardy, wary, resourceful, blunt, loyal",
+  "expression": "a level, guarded stare with a set jaw",
+  "face": "a Nordic face, a grown woman's strong square jaw and broad cheekbones, fair skin weathered and wind-reddened, dense freckles over a short straight nose, thick brown-red brows, wary deep-set green eyes, a wide firm mouth; rough brown-red hair hacked off unevenly at the jaw, pushed back from the brow on one side",
+  "body": "athletic",
+  "bodyText": "rangy, hard-working muscle, firm shoulders, defined arms, a flat toned stomach and strong thighs, fair freckled skin ruddy from the wind",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "armored",
+  "clothingSubtype": "bone and leather scavenged armour",
+  "clothes": "a sleeveless pine-bark leather cuirass patched with mismatched bone plates and laced at the sides, a thick grey-brown wolf pelt over the left shoulder only, the right arm bare above a bone-splinted bracer, a lichen-green wool scarf and waist wrap, fitted pine-bark hide trousers with one leather thigh plate, fur-wrapped boots tied with cord",
+  "palette": [
+   [
+    "bone",
+    "#e0d3b3"
+   ],
+   [
+    "pine bark",
+    "#4b3a2a"
+   ],
+   [
+    "lichen",
+    "#a3ac5e"
+   ]
+  ],
+  "kit": "a broad single-edged seax with a bone grip and a short iron hatchet with a cord-wrapped haft",
+  "variant": "seax and hatchet",
+  "work": "survival: a hunter and trapper who brings in game and cures the hides for the camp",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-3",
+  "name": "Slavic twin-sabre cavalry princess",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A majestic Slavic princess of the cavalry who fences with twin sabres and forgives no clumsiness.",
+  "personality": "proud, exacting, graceful, brave, commanding",
+  "expression": "a regal, lifted-chin look with a small superior smile",
+  "face": "a Slavic face, a grown woman's full, stately features, fair skin with a warm peach blush, broad high cheekbones, a straight high-bridged nose, strongly arched golden brows, large regal blue eyes, full crimson-tinted lips; thick golden hair braided into a high coronet around her head, with short curled wisps at the temples; gold stud earrings",
+  "body": "voluptuous",
+  "bodyText": "tall and statuesque, a very full bust, a firm waist, wide hips, soft strong rider's thighs, fair warm-toned skin",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "military",
+  "clothingSubtype": "cavalry parade uniform, fitted",
+  "clothes": "a waist-length fitted sky-blue cavalry jacket with a standing collar, rows of silver braid across the front and silver fringed epaulettes, the top buttons open on a small neckline, a broad navy silk sash knotted at the side, a full pleated navy riding skirt to mid-calf with a silver hem band, silver-grey gloves, polished black riding boots",
+  "palette": [
+   [
+    "sky blue",
+    "#8cc0e8"
+   ],
+   [
+    "silver braid",
+    "#cfd4da"
+   ],
+   [
+    "cavalry navy",
+    "#1d2550"
+   ]
+  ],
+  "kit": "a matched pair of long, gently curved guardless sabres with silvered eagle-beak pommels, and two navy leather scabbards",
+  "variant": "matched guardless sabres",
+  "work": "animal handling: a stable mistress who feeds, grooms and cares for the company's horses",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-4",
+  "name": "Slavic twin short-sword wanderer",
+  "archetypeFamily": "free spirit",
+  "twist": "A carefree Slavic wanderer who dances between opponents with two curved short swords and bare feet.",
+  "personality": "carefree, playful, warm, restless, fearless",
+  "expression": "an open, laughing smile with bright eyes",
+  "face": "a Slavic face, a grown woman's heart-shaped face with wide soft cheekbones, golden-tanned skin, a slightly upturned nose, loose coppery brows, tilted grey-green eyes crinkled with laughter, a wide full mouth with a deep dimple; long windblown copper curls falling past the shoulder blades, a thin coral scarf tied through them; gold hoop earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips and supple dancer's legs, golden-tanned skin on her shoulders, midriff and bare feet",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "midriff top over full-length bottoms",
+  "clothes": "a sunset-coral scarf top, lined and firmly wrapped, crossed over the front and tied behind the neck, bare shoulders and midriff, a low sand-gold belt hung with small jingling discs, a layered lagoon gauze skirt open at the front over opaque sand-gold ankle-length leggings, coral cloth wraps at the wrists, thin gold anklets on bare feet",
+  "palette": [
+   [
+    "sunset coral",
+    "#f5715a"
+   ],
+   [
+    "lagoon",
+    "#1aa3a0"
+   ],
+   [
+    "sand gold",
+    "#e9c777"
+   ]
+  ],
+  "kit": "two broad curved short swords with brass hilts and coral tassels",
+  "variant": "curved short swords",
+  "work": "artistry: a dancer who performs lively sword dances for the company and its guests",
+  "heritage": "slavic",
+  "skin": "tanned",
+  "dress": "southern"
+ }
+]

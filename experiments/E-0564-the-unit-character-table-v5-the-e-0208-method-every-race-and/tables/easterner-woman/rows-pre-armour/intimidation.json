@@ -1,0 +1,275 @@
+[
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-1",
+  "name": "Japanese velvet-voiced thrall mistress",
+  "archetypeFamily": "onee-san",
+  "twist": "A sweet-voiced Japanese thrall mistress who calls everyone dear and is obeyed immediately.",
+  "personality": "warm, teasing, composed, commanding",
+  "expression": "a sweet, indulgent smile with steady, knowing eyes",
+  "face": "a Japanese face with fair, smooth skin, a soft oval shape, a small straight nose, full scarlet-painted lips and a beauty spot under the left eye; gently drooping dark brown eyes with long lashes; black hair in a high rolled updo held by red lacquer pins, a few fine strands loose at the nape",
+  "body": "voluptuous",
+  "bodyText": "a mature, full figure with a very full bust, wide hips and soft strong thighs, fair smooth shoulders and arms",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder kimono with cleavage window",
+  "clothes": "a heavy black silk kimono worn open off both shoulders, its scarlet lining folded out along the neckline, over a fitted scarlet under-wrap that covers the chest; a wide pale pink sash with a scarlet cord, long hanging sleeves, a front opening to mid-thigh, white split-toed socks and black lacquered sandals",
+  "palette": [
+   [
+    "black",
+    "#141214"
+   ],
+   [
+    "scarlet",
+    "#d3122a"
+   ],
+   [
+    "pale pink",
+    "#f8d5dc"
+   ]
+  ],
+  "kit": "a folded scarlet fan with black ribs and an iron ring of thrall-house keys on a silk cord",
+  "variant": "fan and keys",
+  "work": "Intimidation: thrall mistress, keeping the thralls obedient and orderly in the thrall master's house",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-2",
+  "name": "Chinese thrall master",
+  "archetypeFamily": "femme fatale",
+  "twist": "An alluring Chinese thrall master who commands captives with a low voice and a coiled whip.",
+  "personality": "alluring, commanding, cool-headed, watchful",
+  "expression": "a slow, knowing smile under half-lowered eyes",
+  "face": "a Chinese face, adult and striking, fair skin with a warm undertone, a defined angular jaw, high sculpted cheekbones and a slim straight nose; narrow dark amber eyes under straight black brows, lips tinted dusky orchid; jet-black hair drawn into a long sleek high tail bound with an antique gold ring and falling to the waist, a small gold cuff on one ear",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, strong thighs, a flat hard stomach, fair warm-toned skin over a lean bare midriff and long strong legs",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bra top under an open coat",
+  "clothes": "a structured dusky orchid silk bra top with stiff boned cups, a high square edge and antique gold piping, under a long midnight teal brocade coat worn fully open from collar to calf, with long fitted sleeves, wide antique gold cuffs and a swirling gold cloud pattern along the hem; bare midriff, a short dusky orchid silk wrap skirt to mid-thigh over fitted midnight teal shorts, a narrow gold-buckled hip belt with nothing hanging from it and tall black heeled riding boots to the knee",
+  "palette": [
+   [
+    "midnight teal",
+    "#0f3b40"
+   ],
+   [
+    "antique gold",
+    "#c9a03f"
+   ],
+   [
+    "dusky orchid",
+    "#9c5b8f"
+   ]
+  ],
+  "kit": "a long braided black leather whip with an antique gold handle cap and a heavy chain of iron pen keys on a gold ring",
+  "variant": "braided whip",
+  "work": "Intimidation: thrall master who keeps the captives in the thrall pens in order and obedient",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-3",
+  "name": "Korean iron-rule prison warden",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A severe Korean warden who expects straight lines, clean cells and an answer at once.",
+  "personality": "severe, exact, disciplined, fair",
+  "expression": "a stern, level stare with closed lips",
+  "face": "a Korean face with pale fair skin, a long refined shape, a clean sharp jaw and a straight narrow nose; piercing single-lidded black eyes under straight dark brows, thin unpainted lips; black hair parted exactly in the centre and drawn into a smooth low tail",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light firm muscle, pale fair skin and a very upright back",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "military",
+  "clothingSubtype": "long fitted warden's coat",
+  "clothes": "an ankle-length prussian blue wool warden's coat, tailored to the waist, with a crossed front, white collar edge, white cuffs and brass knot fastenings; two black leather belts with brass buckles, straight white trousers showing at the split hem, tall polished black boots, white gloves and a black flat-brimmed felt officer's hat with a brass bead cord",
+  "palette": [
+   [
+    "prussian blue",
+    "#173f5f"
+   ],
+   [
+    "white",
+    "#f4f4f4"
+   ],
+   [
+    "brass",
+    "#b5892e"
+   ]
+  ],
+  "kit": "a short black lacquered baton with brass caps and a blue wrist cord",
+  "variant": "short baton",
+  "work": "Intimidation: prison warden, inspecting cells and holding captives to the rules",
+  "heritage": "korean",
+  "skin": "pale fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-4",
+  "name": "Chinese smug pit trainer",
+  "archetypeFamily": "brat",
+  "twist": "A smug Chinese pit trainer who mocks the big fighters and beats them anyway.",
+  "personality": "smug, sharp-tongued, quick, fearless",
+  "expression": "a lopsided smirk with one raised brow",
+  "face": "an adult Chinese face with light tan skin, defined cheekbones, a neat pointed chin and a short straight nose; taunting, narrow amber eyes with a flick of cherry liner, a wide smirking mouth; black hair in short high twin tails tied with cherry cords, blunt bangs across the brow",
+  "body": "slender",
+  "bodyText": "a lean, grown fighter's figure with long legs, a narrow waist, a lightly defined stomach and firm calves, light tan skin",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped jacket with short trunks",
+  "clothes": "a bright yellow silk fighting jacket cropped under the ribs, with a stand collar, short sleeves, black edging and cherry knot buttons closed over the chest; bare midriff, high-waisted black cotton trunks cut to the upper thigh and tied with a cherry cord, bare legs, black ankle wraps and flat black cloth shoes",
+  "palette": [
+   [
+    "bright yellow",
+    "#ffdf2e"
+   ],
+   [
+    "black",
+    "#202022"
+   ],
+   [
+    "cherry",
+    "#e62e5c"
+   ]
+  ],
+  "kit": "a long, thin bamboo switch with a cherry-red cloth grip",
+  "variant": "bamboo switch",
+  "work": "Intimidation: Training Pit trainer, goading and drilling new pit fighters",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-5",
+  "name": "Japanese silver-streaked gate guard",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A weary Japanese gate guard whose distant stare makes even drunk soldiers lower their voices.",
+  "personality": "weary, quiet, watchful, dependable",
+  "expression": "a distant, tired stare with a still mouth",
+  "face": "a handsome Japanese face in her late thirties with fair skin, strong cheekbones, a slightly aquiline nose and faint shadows under the eyes; tired, deep-set dark eyes, straight brows and pale lips; black hair heavily streaked with early silver, loose to the shoulders and parted at one side",
+  "body": "curvy",
+  "bodyText": "a mature hourglass figure with a full bust, a firm waist, round hips and a soldier's strong forearms, fair skin",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "armored",
+  "clothingSubtype": "worn samurai half-armour",
+  "clothes": "an old samurai cuirass of rust-brown iron plates laced with faded indigo cord, with matching laced thigh guards and a single shoulder plate on the left; beneath it a washed-out indigo kimono with sleeves tied back, the collar loose at the throat, pale straw-coloured trousers gathered into cloth shin wraps, iron-backed hand guards and straw sandals",
+  "palette": [
+   [
+    "faded indigo",
+    "#5a6687"
+   ],
+   [
+    "rusted iron",
+    "#7a4b36"
+   ],
+   [
+    "pale straw",
+    "#dcd0a8"
+   ]
+  ],
+  "kit": "a heavy iron-ribbed war fan with a plain pale straw face and a faded indigo tassel",
+  "variant": "iron war fan",
+  "work": "Intimidation: gate guard of the thrall house, turning back troublemakers and runaways",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-6",
+  "name": "Korean great-hearted jailer",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, gentle Korean jailer whose size keeps the peace while her voice keeps it kindly.",
+  "personality": "gentle, patient, protective, steady",
+  "expression": "a soft, reassuring smile",
+  "face": "a Korean face with fair, rosy skin, a broad round shape, full cheeks, a soft low-bridged nose and a generous mouth; large, soft brown eyes under thick gentle brows; dark brown hair in one thick loose braid over the shoulder, with wisps around the ears",
+  "body": "thick",
+  "bodyText": "a very tall, heavy-set and soft grown woman with a round belly, broad shoulders, big strong arms and broad hips and thighs, fair skin",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "jailer's robe with apron",
+  "clothes": "a long, roomy bear-brown wool jailer's robe, crossed at the front and belted with a broad hide strap, under a shaggy dark brown fur mantle fastened by a bone toggle; a thick cream wool apron with deep pockets, heather purple cuffs, collar and underskirt, and fur-topped hide boots",
+  "palette": [
+   [
+    "bear brown",
+    "#5d3d29"
+   ],
+   [
+    "heather purple",
+    "#9a7fa8"
+   ],
+   [
+    "cream wool",
+    "#eee2c9"
+   ]
+  ],
+  "kit": "a great iron ring of heavy cell keys and a squat iron lantern with a warm flame",
+  "variant": "key ring and lantern",
+  "work": "Intimidation: jailer, keeping the cells calm and the captives in line",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-7",
+  "name": "Korean hot-tempered pit guard",
+  "archetypeFamily": "tsundere",
+  "twist": "A glaring Korean pit guard who barks at her captives and secretly mends their shirts.",
+  "personality": "prickly, loud, proud, secretly caring",
+  "expression": "a fierce glare over a faint blush",
+  "face": "a Korean face with fair skin, a heart-shaped outline, wide cheekbones and a small upturned nose; flashing brown eyes with sharp outer corners, strong slanted brows, a tight frowning mouth and quickly reddening cheeks; dark red hair in a high side tail with choppy bangs swept to one side",
+  "body": "slender",
+  "bodyText": "a slim, wiry adult figure with toned bare arms, a narrow waist and long firm legs, fair skin",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "riveted hide sheath",
+  "clothes": "a sleeveless sand-coloured hide sheath, high-necked and knee-length, fitted close with iron-black lacing down both sides over a dark lining and rows of dark iron rivets along the seams; a moss-green hide belt with an iron ring, bare arms with one riveted wrist guard, moss-green lacquered iron knee guards, iron-black stockings with neatly sewn sand-coloured patches and heavy ankle boots",
+  "palette": [
+   [
+    "sand hide",
+    "#d1b07a"
+   ],
+   [
+    "iron black",
+    "#24252a"
+   ],
+   [
+    "moss green",
+    "#5f7a3a"
+   ]
+  ],
+  "kit": "a coil of thick knotted rope and an iron whistle on a moss-green hide cord",
+  "variant": "knotted rope, whistle",
+  "work": "Intimidation: Training Pit guard, keeping captive fighters in order between bouts",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "orcish"
+ }
+]

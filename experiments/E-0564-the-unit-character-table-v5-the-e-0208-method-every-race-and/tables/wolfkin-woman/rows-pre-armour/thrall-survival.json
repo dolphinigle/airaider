@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-1",
+  "name": "Wolfkin rabbit-snarer thrall",
+  "archetypeFamily": "trickster",
+  "twist": "A cheeky wolfkin rabbit snarer who jokes with her guards and always finds supper somewhere.",
+  "personality": "cheeky, quick-witted, resourceful, good-humoured",
+  "expression": "a lopsided grin, one brow raised",
+  "face": "an adult woman's face with freckled tan skin, a narrow foxy jaw, a pointed nose and a wide mouth with one small fang showing; mischievous green eyes; short fluffy fox-red hair with the sides flicked out; tall fox-red wolf ears with cream inner fur",
+  "body": "slender",
+  "bodyText": "tall and wiry, long legs, a narrow waist, light muscle; freckled tan skin on the shoulders and forearms; a fox-red wolf tail with a white tip",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a heather-brown sleeveless tunic pieced from wool scraps, snug to the body and laced in a zigzag down the front with fern-green cord, rabbit-grey fur cuffs on bare forearms, close heather-brown knee breeches with fern-green patches, bare calves and simple cloth foot wraps",
+  "palette": [
+   [
+    "heather brown",
+    "#8b6f67"
+   ],
+   [
+    "rabbit grey",
+    "#a7a198"
+   ],
+   [
+    "fern",
+    "#6f8757"
+   ]
+  ],
+  "kit": "a coiled loop of thin snare cord with a small wooden peg",
+  "variant": "snare cord",
+  "work": "Survival: snares rabbits and small game for the kitchen",
+  "disposition": "Cheerful survivor",
+  "before": "A rabbit snarer who supplied village inns",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A single thin cord is knotted round her left wrist.",
+  "jobPiece": "a loop of snare cord",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-2",
+  "name": "Wolfkin river-poacher thrall",
+  "archetypeFamily": "delinquent",
+  "twist": "A snarling wolfkin river poacher who takes whatever she wants and spits at every fence.",
+  "personality": "defiant, rowdy, fearless, stubborn",
+  "expression": "an angry glare with bared fangs",
+  "face": "a tough, handsome adult woman's face with bronze skin, a strong square jaw, a broad straight nose, thick dark brows and sharp fangs; fierce yellow eyes; a dark green mohawk crest running back into a long tail, the sides shaved close; black-green wolf ears laid back",
+  "body": "athletic",
+  "bodyText": "hard, sporty muscle, firm broad shoulders, defined abs and strong thighs; bronze skin; a scruffy black-green wolf tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a wide otter-brown hide strip wrapped firmly round the chest and knotted off-centre, ripped river-green cloth shorts slung low on a cord belt with a dull brass buckle, garters of braided fishing line round both thighs, midriff and legs bare, bare feet",
+  "palette": [
+   [
+    "otter brown",
+    "#6a4f3d"
+   ],
+   [
+    "river green",
+    "#55746a"
+   ],
+   [
+    "dull brass",
+    "#a58a4e"
+   ]
+  ],
+  "kit": "a short barbed fishing spear with a rough wooden shaft, no taller than her shoulder",
+  "variant": "barbed fishing spear",
+  "work": "Survival: spears river fish for the mess hall",
+  "disposition": "Defiant",
+  "before": "A river poacher who raided lords' fishing waters",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A rough wooden wrist stock locks both wrists a forearm's length apart in front of her, and a dark riveted iron collar sits round her neck with a short broken chain hanging from it.",
+  "jobPiece": "a barbed fishing spear",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-3",
+  "name": "Wolfkin mushroom-forager thrall",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A diligent wolfkin mushroom forager who searches every hillside from dawn and fills each basket carefully.",
+  "personality": "diligent, careful, earnest, patient, warm",
+  "expression": "an intent, eager look with a small hopeful smile",
+  "face": "a grown woman's broad, open face with golden-brown skin and a dusting of freckles across a wide, soft nose, high round cheekbones, a full mouth and a rounded chin; earnest leaf-green eyes under thick dark brows; thick near-black espresso-brown hair in two long braids looped up and tied together at the nape with twine; dark brown wolf ears with tan inner fur",
+  "body": "voluptuous",
+  "bodyText": "a full, strong figure with a very full bust, wide hips and soft strong thighs, golden-brown skin on the forearms and calves; a thick dark brown wolf tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long hooded smock of faded moss-dyed wool falling loose to the shin, the hood down behind her shoulders, its wide sleeves tied back above the elbow with damp-bark cord to bare her forearms, a rope belt of bark-brown twine at the waist, a chanterelle-yellow patch sewn on one hip, the hem frayed and mud-stained, bare ankles above plain bark-brown cloth foot wraps",
+  "palette": [
+   [
+    "faded moss",
+    "#6e7a58"
+   ],
+   [
+    "damp bark",
+    "#5e4b3c"
+   ],
+   [
+    "chanterelle",
+    "#c89a48"
+   ]
+  ],
+  "kit": "a flat woven basket heaped with golden chanterelle and brown forest mushrooms",
+  "variant": "mushroom basket",
+  "work": "Survival: gathers mushrooms and wild herbs for the camp kitchen",
+  "disposition": "Earnest worker",
+  "before": "A village mushroom forager who sold her baskets at market",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "a rough rope cuff tied snug round each bare wrist, the two left unjoined, the coarse cord pressing into her forearms",
+  "jobPiece": "flat woven mushroom basket",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-4",
+  "name": "Wolfkin army-scout thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A silent, broken wolfkin army scout who finds every trail and no longer asks where it leads.",
+  "personality": "silent, weary, obedient, observant",
+  "expression": "a distant, empty gaze, lips closed",
+  "face": "a beautiful, tired adult woman's face with sallow light-brown skin, shadows under the eyes, a long straight nose, a soft wide jaw and pale lips; hollow golden eyes; dull brown hair hanging loose and uneven to the chest; grey-brown wolf ears drooping sideways",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm marching legs; sallow light-brown skin, one arm bare; a limp grey-brown wolf tail",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted infantry scout's jacket",
+  "clothes": "a threadbare lichen-green scout's jacket buttoned to a standing collar and belted at the waist, darker patches where the insignia were cut off, the right sleeve missing to leave the arm bare, mud-brown thick wool leggings darned at the knees, faded grey cloth gaiters over battered marching boots",
+  "palette": [
+   [
+    "lichen green",
+    "#7c8765"
+   ],
+   [
+    "mud",
+    "#5f5142"
+   ],
+   [
+    "faded grey",
+    "#999a95"
+   ]
+  ],
+  "kit": "a small bundle of gathered firewood tied with twine",
+  "variant": "firewood bundle",
+  "work": "Survival: scouts the woods for herbs, game trails and dry kindling",
+  "disposition": "Broken will",
+  "before": "An army scout whose whole company was lost",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Coarse rope binds her wrists together in front with a short lead trailing from the knot, and a thin dark iron collar circles her neck.",
+  "jobPiece": "a bundle of gathered firewood",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-5",
+  "name": "Wolfkin pearl-diver thrall",
+  "archetypeFamily": "idol / diva",
+  "twist": "A celebrated wolfkin pearl diver who once drew harbour crowds and charms her guards as easily.",
+  "personality": "charming, confident, playful, proud of her skill",
+  "expression": "a dazzling, inviting smile",
+  "face": "a radiant adult woman's face with glowing tan skin, a heart-shaped outline, a small rounded nose, full lips and a beauty spot under one eye; bright teal eyes; long golden-bronze hair in a sleek rope braid to the waist; glossy bronze wolf ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, a swimmer's firm shoulders and legs; glowing tan skin on the bare upper arms; a splendid thick bronze wolf tail",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced sealskin diving suit under a net cape",
+  "clothes": "a faded white sealskin diving suit, close-fitting from a high collar to the calves, salt-scuffed and patched at the knees, laced down the front with pearl-pink cord over an opaque lining, upper arms bare above separate sealskin forearm wraps, a short torn green net cape tied round the hips and open at the front, bare feet",
+  "palette": [
+   [
+    "faded sealskin white",
+    "#dcd8cc"
+   ],
+   [
+    "net green",
+    "#5f8a80"
+   ],
+   [
+    "pearl pink",
+    "#d9b8b0"
+   ]
+  ],
+  "kit": "a string of fresh silver fish",
+  "variant": "string of fish",
+  "work": "Survival: dives for fish and shellfish for the kitchen",
+  "disposition": "Charmer",
+  "before": "A famous pearl diver who performed for harbour crowds",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a string of fresh fish",
+  "keepsake": "a single pink pearl on a cord round her neck"
+ }
+]

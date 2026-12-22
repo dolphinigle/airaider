@@ -1,0 +1,163 @@
+[
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-1",
+  "name": "Tribal storm-reader elementalist",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sardonic Tribal storm-reader who mocks people's fear of weather and tells farmers plainly when to plant.",
+  "personality": "sardonic, blunt, shrewd, secretly caring",
+  "expression": "a disdainful half-smile under raised brows",
+  "face": "a Tribal face, deep brown skin, a broad flat nose, a heavy brow ridge, full lips set in a wry curl, disdainful dark brown eyes, black short locs greying at the temples, a thick close beard flecked with grey",
+  "body": "musclegut",
+  "bodyText": "big heavy muscles and a round firm belly, broad deep brown chest and thick arms",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a sleeveless knee-length dark brown mud-cloth coat patterned in pale silver-grey, worn open over his bare chest and round belly, parched-yellow cloth trousers wrapped tight at the shins, bare feet",
+  "palette": [
+   [
+    "mud cloth",
+    "#4f3a2a"
+   ],
+   [
+    "rain silver",
+    "#a9bfcb"
+   ],
+   [
+    "parched yellow",
+    "#dbb65a"
+   ]
+  ],
+  "kit": "a carved hollow rain-stick staff that calls rain, dust and hot wind together",
+  "variant": "rain-stick weather calling",
+  "work": "Nature: reading the weather and setting the planting days in the farm's grain fields",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-2",
+  "name": "Island sea-and-sand giant mage",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, mild Island islander who raises sand, sea and wind gently like sleeping animals.",
+  "personality": "mild, patient, warm, soft-spoken",
+  "expression": "a calm, sleepy little smile",
+  "face": "an Island face, warm brown skin, a broad soft nose, round full cheeks, a wide gentle mouth, mild dark brown eyes under heavy lids, long thick black hair gathered in a loose low tail, clean-shaven",
+  "body": "musclegut",
+  "bodyText": "huge and heavy, massive shoulders and arms over a big round belly, smooth warm brown skin",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with trunks",
+  "clothes": "bare chest and round belly, snug pale shoal-green cotton trunks, a plain wet-basalt cord belt with nothing hanging from it, a heavy necklace of black stones and peach shells",
+  "palette": [
+   [
+    "shoal green",
+    "#8fd6b4"
+   ],
+   [
+    "wet basalt",
+    "#394046"
+   ],
+   [
+    "sunrise peach",
+    "#ffb58a"
+   ]
+  ],
+  "kit": "slow coils of sand, seawater and sea wind shaped like resting beasts",
+  "variant": "sleeping-beast elements",
+  "work": "Doctor: bathhouse attendant giving warm salt-water soaks and gentle massage",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern",
+  "lowerGarment": "snug pale shoal-green cotton trunks"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-3",
+  "name": "Mediterranean wind-tumbler mage",
+  "archetypeFamily": "genki",
+  "twist": "A bubbly Mediterranean wind dancer who juggles gusts, sparks and spray and laughs when soaked.",
+  "personality": "bubbly, tireless, playful, friendly",
+  "expression": "a wide open laugh, bright eyes",
+  "face": "a Mediterranean face, light olive skin, a straight high-bridged nose, dimpled cheeks, a wide grin, sparkling green eyes, flyaway light brown curls to the ears, a small gold ring in one ear",
+  "body": "hunk",
+  "bodyText": "tall and toned, springy acrobat's muscle, light olive arms and neck",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "tumbler's silks",
+  "clothes": "a fitted violet-and-citrus diamond-patterned silk tumbler's tunic with a high collar and short sleeves, close violet hose, a citrus sash hung with small bells at the waist, bare feet",
+  "palette": [
+   [
+    "tumbler violet",
+    "#a24be0"
+   ],
+   [
+    "citrus",
+    "#ffb400"
+   ],
+   [
+    "splash blue",
+    "#2cb5f0"
+   ]
+  ],
+  "kit": "a pair of belled tumbling hoops ringed with gusts, sparks and sea spray",
+  "variant": "belled hoop elements",
+  "work": "Artistry: tumbling and hoop-juggling shows for the camp",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-4",
+  "name": "Indian street elementalist",
+  "archetypeFamily": "bad boy",
+  "twist": "A cocky Indian street mage who throws fire, water and wind at once and grins at every rule.",
+  "personality": "cocky, reckless, charming, defiant",
+  "expression": "a bold, crooked grin",
+  "face": "an Indian face, warm brown skin, thick black hair shaved close at the sides with the long top tied back in a short knot, short black stubble, bold deep-set dark brown eyes under thick straight brows, a strong straight nose, a wide grinning mouth, a cleft chin",
+  "body": "bara",
+  "bodyText": "broad bara build, sculpted brown chest and hard abs, thick bare brown arms",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "sleeveless river-deep blue wool jerkin with a thick grey wolf-fur collar, unlaced to the navel over a bare brown chest and abs, bare arms, gale-white bone-bead cuffs on both wrists, a flame-orange cloth sash knotted at the hip, fitted dark blue wool trousers, soft brown hide boots",
+  "palette": [
+   [
+    "wild flame",
+    "#ef5a24"
+   ],
+   [
+    "gale white",
+    "#eef4f2"
+   ],
+   [
+    "river deep",
+    "#1d4f8f"
+   ]
+  ],
+  "kit": "bare fists bound with white bone-bead charm cords that call flame, water and wind together",
+  "variant": "triple-element fist spells",
+  "work": "Athletics: hauling water and chopping wood in the work yard",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "wolfkin"
+ }
+]

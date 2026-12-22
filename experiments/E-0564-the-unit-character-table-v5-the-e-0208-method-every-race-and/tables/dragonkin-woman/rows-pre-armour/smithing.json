@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-1",
+  "name": "Dragonkin arrowhead smith",
+  "archetypeFamily": "kuudere",
+  "twist": "A silent dragonkin who forges arrowheads by the thousand and lets no uneven point leave her anvil.",
+  "personality": "silent, exact, patient, cool-headed",
+  "expression": "calm and blank, eyes level, lips closed",
+  "face": "a narrow adult face with pale, cool skin, high cheekbones and a straight fine nose; pale orange eyes with slit pupils under thin straight brows; steel-blue hair drawn back smoothly into one long thin braid, a few straight strands at the temples; needle-straight black horns rising back from the brow; a small patch of dark steel scales at each temple",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle in the arms; pale skin with a few dark steel scales on the forearms; a long, thick dark steel scaled tail",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted cassock-dress",
+  "clothes": "a forge-black fireproof hide cassock cut close from its high collar to the ankle, fastened down one side with a row of silver buckles, split to the knee over black hose, with narrow long sleeves, ember-orange piping at collar and cuffs, thin black gloves and plain black ankle boots",
+  "palette": [
+   [
+    "forge black",
+    "#202022"
+   ],
+   [
+    "silver",
+    "#bfc5c9"
+   ],
+   [
+    "ember",
+    "#e2592a"
+   ]
+  ],
+  "kit": "a small arrowhead hammer, slim long-nosed tongs and a belt pouch of finished steel arrowheads",
+  "variant": "arrowhead hammer",
+  "work": "Smithing: forges arrowheads and bolt heads at the forge"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-2",
+  "name": "Dragonkin chain forger",
+  "archetypeFamily": "scary softie",
+  "twist": "A glaring dragonkin who forges heavy chains by day and tiny tin animals when nobody watches.",
+  "personality": "gruff, intimidating, tender-hearted, private",
+  "expression": "a heavy glare, jaw set, one fang showing",
+  "face": "a strong, handsome adult face with rough tan skin, a square jaw, a broad nose and full lips; glowering red eyes with slit pupils under thick black brows; wild black hair falling in uneven layers to the shoulders; big jagged dark horns sweeping out and up; dark green scales along the temples; one small fang over the lower lip",
+  "body": "voluptuous",
+  "bodyText": "tall and powerful, a very full bust, wide hips, soft strong thighs, thick forearms and broad shoulders; rough tan skin with dark green scales over the shoulders; a massive dark green scaled tail with blunt ridges",
+  "mark": "",
+  "heightCm": 183,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted work shirt with leather apron-skirt",
+  "clothes": "a bottle-green wool work shirt buttoned to the collar and pulled snug across the shoulders and arms, sleeves rolled above the elbow, tucked into a broad worn-leather apron-skirt that wraps to mid-calf, a wide belt with a tin buckle, one thick leather wrist guard and heavy tin-capped boots",
+  "palette": [
+   [
+    "bottle green",
+    "#21483a"
+   ],
+   [
+    "worn leather",
+    "#8f5f3c"
+   ],
+   [
+    "tin",
+    "#b9bdbb"
+   ]
+  ],
+  "kit": "a heavy chain hammer, a length of thick iron chain and a tiny tin bird tucked in her belt",
+  "variant": "chain hammer",
+  "work": "Smithing: forges and welds heavy chain at the forge"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-3",
+  "name": "Dragonkin coppersmith",
+  "archetypeFamily": "onee-san",
+  "twist": "A cosy, flirtatious dragonkin coppersmith who makes bathtubs and cauldrons and measures customers with a wink.",
+  "personality": "warm, flirtatious, relaxed, capable",
+  "expression": "a slow, knowing smile, one eye winking",
+  "face": "a soft oval adult face with golden brown skin, round cheekbones, a gently curved nose and a wide, smiling mouth; teal eyes with slit pupils and long lashes; long copper-red hair in a loose low tail, with wavy strands falling beside the face; gleaming copper horns curving back and slightly outward; a light scatter of patina-green scales at the temples",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips, soft strong thighs and toned upper arms; smooth golden brown skin, with patina-green scales across the backs of the shoulders; a long, smooth patina-green tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "backless halter dress",
+  "clothes": "a deep verdigris-green halter dress tied behind the neck, with a cleavage window, the whole back bare to the waist and a flowing skirt to mid-calf, under a short oxblood leather forge apron tied at the waist, with a warm apricot sash, one long oxblood leather glove and soft laced boots",
+  "palette": [
+   [
+    "deep verdigris",
+    "#1e6b5c"
+   ],
+   [
+    "oxblood leather",
+    "#5c1a1e"
+   ],
+   [
+    "warm apricot",
+    "#f0a868"
+   ]
+  ],
+  "kit": "a smooth-faced planishing hammer, a curved sheet of bright copper and a knotted measuring cord",
+  "variant": "planishing hammer",
+  "work": "Smithing: beats copper into bathtubs and cauldrons at the forge"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-4",
+  "name": "Dragonkin shield maker",
+  "archetypeFamily": "tsundere",
+  "twist": "A sharp-tongued dragonkin shield maker who calls every customer reckless and adds an extra rivet for them.",
+  "personality": "sharp-tongued, proud, caring, easily flustered",
+  "expression": "an annoyed scowl with a faint blush",
+  "face": "a heart-shaped adult face with fair skin that colours easily, defined cheekbones, a short straight nose and a firm, frowning mouth; stormy blue eyes with slit pupils under sharply angled brows; cherry-pink hair in a thick high tail with choppy bangs; smooth grey horns curving forward over the brow; small cobalt scales at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips and firm working arms; fair skin, with cobalt scales on the outer forearms; a strong cobalt scaled tail with a pointed tip",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "leather bib top with short skirt over shorts",
+  "clothes": "a cobalt-blue leather bib top edged in grey rivets, high at the neck and strapped across an otherwise bare back, the midriff and sides bare, over a short split cobalt work skirt with fitted grey shorts beneath, a rose-pink cloth belt, riveted grey leather cuffs and knee-high blue boots",
+  "palette": [
+   [
+    "cobalt",
+    "#2549a8"
+   ],
+   [
+    "rivet grey",
+    "#8d9196"
+   ],
+   [
+    "rose",
+    "#e88a98"
+   ]
+  ],
+  "kit": "a short riveting hammer, a round steel-rimmed shield and a belt pouch of rivets",
+  "variant": "riveting hammer",
+  "work": "Smithing: rims, rivets and repairs shields in the armoury"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-5",
+  "name": "Dragonkin parade-helmet armourer",
+  "archetypeFamily": "ambitious",
+  "twist": "A driven dragonkin who forges splendid parade helmets and means to become the royal armourer.",
+  "personality": "driven, confident, polished, hard-working",
+  "expression": "a determined half-smile, chin raised",
+  "face": "a clean-cut adult face with light tan skin, a pointed chin, a high-bridged nose and sharp cheekbones; determined gold eyes with slit pupils under neatly arched brows; dark blonde hair combed back into a sleek knot at the crown; proud upright bronze-brown horns with a slight backward curve; a neat row of green scales at each temple",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips and firm upright shoulders; light tan skin, with green scales on the shoulders and the backs of the forearms; a sleek green scaled tail with a low crest along the top",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted guild doublet",
+  "clothes": "a guild-green wool smith's doublet tailored close to the waist, with a short standing collar, rose-copper buttons and quilted shoulders, sleeves fastened tight at the wrist, a leather belt set with plain rose-copper guild badges, fitted deep violet trousers and polished brown knee boots",
+  "palette": [
+   [
+    "guild green",
+    "#1f9a55"
+   ],
+   [
+    "rose copper",
+    "#d98a6a"
+   ],
+   [
+    "deep violet",
+    "#4b3f8a"
+   ]
+  ],
+  "kit": "a light chasing hammer, a roll of fine steel punches and a gilded parade helmet with a low embossed crest",
+  "variant": "chasing hammer",
+  "work": "Smithing: shapes and embosses helmets in the armoury"
+ }
+]

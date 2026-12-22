@@ -1,0 +1,243 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-1",
+  "name": "Mediterranean bull-ring wrestler thrall",
+  "archetypeFamily": "golden himbo",
+  "twist": "A sunny, simple Mediterranean wrestler whose bull spirit charges happily beside him.",
+  "personality": "sunny, simple, trusting, obedient, warm",
+  "expression": "a wide easy grin, bright untroubled eyes",
+  "face": "a Mediterranean face: light olive skin, short bronze-tinted black curls, sunny brown eyes, a strong square jaw, a straight broad nose, a big open smile",
+  "body": "bara",
+  "bodyText": "massive sculpted bara build, broad light olive chest and shoulders, deep-cut abs, thick arms and thighs",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shoulder drape",
+  "clothes": "a faded white arena tunic pinned on one shoulder, half the chest bare, short skirt to mid-thigh, scuffed gilt belt, worn hide sandals",
+  "palette": [
+   [
+    "faded white",
+    "#e2ddd1"
+   ],
+   [
+    "gilt",
+    "#b9963f"
+   ],
+   [
+    "bull red",
+    "#8f3a33"
+   ]
+  ],
+  "kit": "a bronze bull-horn charm on a cord in one hand, a small glowing bull-red bull spirit the size of a calf beside him",
+  "variant": "bull spirit charm",
+  "work": "Spirit: wrestles for show in the arena",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Docile",
+  "before": "A village bull-ring wrestler at harvest festivals",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A pair of rough dark iron wrist cuffs, one on each thick wrist, biting into the flexed forearms, no chain.",
+  "jobPiece": "bronze bull-horn charm",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-2",
+  "name": "Desert tax-collector thrall",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold Desert former tax collector whose hawk spirit finds every hidden good.",
+  "personality": "cold, calculating, unmoved, resigned",
+  "expression": "a flat cold stare, mouth set hard",
+  "face": "a Desert face: warm brown skin, long black hair tied back at the nape, a short clipped black beard, cold dark eyes under straight heavy brows, a high hooked nose, sharp cheekbones",
+  "body": "bara",
+  "bodyText": "dense sculpted bara build, broad brown shoulders and chest, hard abs, thick forearms",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "wrapped tunic",
+  "clothes": "a dark umber cloth wrap tunic bound tight across the chest and waist, sleeveless, narrow ash-grey trousers tucked into cloth ankle wraps",
+  "palette": [
+   [
+    "dark umber",
+    "#3e322a"
+   ],
+   [
+    "ash",
+    "#8a8781"
+   ],
+   [
+    "dull gold",
+    "#b0914d"
+   ]
+  ],
+  "kit": "a hawk-feather brass rattle in one hand, a lean dull-gold hawk spirit with glowing eyes perched on the other forearm",
+  "variant": "hawk spirit rattle",
+  "work": "Spirit: fights for show in the arena",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Resigned",
+  "before": "A city tax collector who seized debtors' goods",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "heavy",
+  "restraint": "A hinged dark iron collar, its front smooth and plain all the way round, with a short rough chain running down from it to a dark iron cuff on each wrist, pulled taut across the broad chest.",
+  "jobPiece": "hawk-feather brass rattle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-3",
+  "name": "Island shell-gatherer thrall",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A tender Island shell gatherer whose little turtle spirit follows him into every bout.",
+  "personality": "tender, shy, devoted, gentle",
+  "expression": "a shy soft smile, a faint blush",
+  "face": "a Polynesian islander face: fair sun-kissed skin, soft wavy dark brown hair to the jaw, shy warm brown eyes, a broad soft nose, full lips, round gentle cheeks",
+  "body": "hunk",
+  "bodyText": "handsome toned hunk build, smooth fair sun-kissed chest, firm abs, strong shoulders",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "gauze back-shawl with bare chest",
+  "clothes": "a faded peach gauze shawl tied across both shoulders and falling down his back, bare chest and arms, worn sand-coloured knee breeches patched at one knee, bare feet",
+  "palette": [
+   [
+    "faded peach",
+    "#d8a589"
+   ],
+   [
+    "sand",
+    "#cbb892"
+   ],
+   [
+    "shell green",
+    "#7fa38a"
+   ]
+  ],
+  "kit": "a woven basket of shells, a little shell-green turtle spirit glowing softly beside his feet",
+  "variant": "turtle spirit",
+  "work": "Spirit: fights for show in the arena",
+  "heritage": "beach",
+  "skin": "fair",
+  "dress": "southern",
+  "disposition": "Devoted",
+  "before": "A shell gatherer on a quiet lagoon beach",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "basket of shells",
+  "keepsake": "a green sea-glass bead on a cord at his throat"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-4",
+  "name": "Tribal ox-spirit herdsman thrall",
+  "archetypeFamily": "nice guy",
+  "twist": "A friendly Tribal herdsman whose ox spirit guards the others and who is content to serve.",
+  "personality": "friendly, kind, steady, content, protective",
+  "expression": "a warm crinkle-eyed smile",
+  "face": "a Tribal face: deep brown skin, short tight black curls, a full rounded black beard, kind dark eyes, a broad nose, wide high cheekbones",
+  "body": "bear",
+  "bodyText": "big burly bear build, broad deep-brown chest and shoulders, thick arms, a solid round belly",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "rags: wound cloth trunks",
+  "clothes": "short ochre-stained cloth trunks wound tight at the hips and frayed at the legs, a worn strip of plain hide tied as an armband on one upper arm, bare chest, belly, legs and feet",
+  "palette": [
+   [
+    "plain hide",
+    "#8a6a4c"
+   ],
+   [
+    "ash",
+    "#8d8a84"
+   ],
+   [
+    "ochre",
+    "#b5894a"
+   ]
+  ],
+  "kit": "a carved ox-horn cup in one hand, a sturdy ochre-glowing ox spirit the size of a calf standing beside him",
+  "variant": "ox spirit",
+  "work": "Spirit: fights for show in the arena",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Content in slavery",
+  "before": "A cattle herder for his clan's grazing lands",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "very light",
+  "restraint": "A thin rawhide cord collar tied snug round his thick neck, its front smooth and plain all the way round.",
+  "jobPiece": "carved ox-horn cup",
+  "keepsake": "",
+  "lowerGarment": "short ochre-stained cloth trunks wound tight at the hips"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-5",
+  "name": "Indian headman's-bodyguard thrall",
+  "archetypeFamily": "blind loyalist",
+  "twist": "A steadfast Indian former bodyguard to a village headman, whose elephant spirit follows his master without doubt.",
+  "personality": "steadfast, obedient, solemn, unquestioning",
+  "expression": "a steady watchful gaze, calm closed mouth",
+  "face": "an Indian face: warm brown skin, short neat black hair, a thick black moustache, steady dark eyes under heavy brows, a strong aquiline nose, a pierced ear with a small gold hoop",
+  "body": "musclegut",
+  "bodyText": "powerful musclegut build, broad brown chest, thick arms, a big hard round belly",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest guard coat",
+  "clothes": "a faded jade sleeveless guard coat open over the bare chest and belly, a loose saffron sash knotted at the side, tight dark brown trousers, worn hide sandals",
+  "palette": [
+   [
+    "faded jade",
+    "#5e8a76"
+   ],
+   [
+    "sash saffron",
+    "#c49a4f"
+   ],
+   [
+    "dark brown",
+    "#4a3a2f"
+   ]
+  ],
+  "kit": "a carved elephant-head wooden staff, shoulder high, a small jade-glowing elephant spirit the size of a calf beside him",
+  "variant": "elephant spirit staff",
+  "work": "Spirit: fights for show in the arena",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Blind loyalty",
+  "before": "A bodyguard to a village headman",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "His wrists roped together with rough rope, and a rawhide cord collar tied round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "carved elephant-head staff",
+  "keepsake": ""
+ }
+]

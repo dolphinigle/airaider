@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-1",
+  "name": "Wolfkin dairymaid",
+  "archetypeFamily": "genki",
+  "twist": "A bright, tireless wolfkin dairymaid who milks the whole herd before breakfast and greets everyone loudly.",
+  "personality": "bright, loud, tireless, friendly",
+  "expression": "a big open-mouthed grin with raised brows and shining eyes",
+  "face": "a broad, sunny adult face with light peach skin, a heavy dusting of freckles across the nose and cheeks, a short button nose, a strong rounded chin and a wide mouth; bright blue eyes under straight light-brown brows; short fluffy brown curls bunched under a buttercup-yellow knotted bandana; piebald wolf ears, one brown and one white with a brown tip",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and strong farm-worked arms; light peach freckled skin on her shoulders and midriff; a fluffy brown wolf tail with a white underside and white tip",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "laced bib-front crop bodice with short skirt",
+  "clothes": "buttercup-yellow cotton bib-front bodice laced up the middle with barn-brown cord, square-cut over the bust and ending under the ribs, broad shoulder straps over bare shoulders and arms, a short fresh-sky-blue gathered skirt to the upper thigh over white cotton bloomers with a frilled edge, a small sky-blue kerchief knotted at the neck, barn-brown wooden-soled ankle boots; midriff and thighs bare",
+  "palette": [
+   [
+    "buttercup",
+    "#f5cf3e"
+   ],
+   [
+    "fresh sky",
+    "#7fbbe6"
+   ],
+   [
+    "barn brown",
+    "#7a4a2e"
+   ]
+  ],
+  "kit": "a banded wooden milking pail with a rope handle and a low three-legged milking stool",
+  "variant": "milking pail and stool",
+  "work": "Animal Handling: milks the dairy cows and goats each morning and carries the milk to the cold store"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-2",
+  "name": "Wolfkin war-goat keeper",
+  "archetypeFamily": "delinquent",
+  "twist": "A brash wolfkin who keeps the stubborn war goats and respects them for their bad tempers.",
+  "personality": "brash, stubborn, rowdy, loyal",
+  "expression": "a crooked smirk, narrowed challenging eyes",
+  "face": "an adult square-jawed face with tan skin, thick dark brows, a strong nose, full lips, narrowed orange eyes, messy maroon hair to the shoulders with a rough fringe pushed to one side, dark maroon wolf ears with small brass hoops",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs and sturdy working arms; warm tan skin; a thick, rough-furred dark maroon wolf tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide dungaree one-piece",
+  "clothes": "a close-fitting one-piece dungaree suit of rough black goat hide with a high laced bib and full-length legs, broad brass-studded braces over bare shoulders, a shaggy goat-white fur trim at the ankles, a grass-green cloth knotted at the belt and heavy black hobnailed boots",
+  "palette": [
+   [
+    "black hide",
+    "#2b2724"
+   ],
+   [
+    "goat white",
+    "#ece4d4"
+   ],
+   [
+    "grass",
+    "#5f9e3f"
+   ]
+  ],
+  "kit": "a stout wooden shepherd's hook and a strap of brass goat bells",
+  "variant": "hook and goat bells",
+  "work": "Animal Handling: herds, feeds and milks the war goats at the stockyard"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-3",
+  "name": "Wolfkin horse breaker",
+  "archetypeFamily": "sweetheart",
+  "twist": "A gentle, devoted wolfkin horse breaker who calms wild colts with soft words and a steady hand.",
+  "personality": "gentle, devoted, patient, steady, warm",
+  "expression": "a soft, open smile with calm, kind eyes",
+  "face": "a warm adult face with deep brown skin, high rounded cheekbones, a broad soft nose, full lips and a strong gentle jaw; clear green eyes under straight dark brows; copper-red hair in two tight braids falling past the shoulders, short loose strands at the temples; tall tawny wolf ears with cream inner fur",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, firm rider's thighs and strong arms; deep brown skin over the shoulders and arms, running-horse tribal markings in dark ink down both bare arms; a bushy tawny wolf tail",
+  "mark": "tattoo: running-horse tribal markings down both bare arms",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "side cutouts",
+  "clothes": "a sleeveless meadow-sage dyed hide riding tunic to mid-thigh with a high round neck, its front and back panels joined only by rose-clay criss-cross lacing down both sides from underarm to hem so her bare sides show, a rose-clay sash at the waist, fitted deep-chestnut suede riding breeches and tall deep-chestnut riding boots; shoulders, arms and sides bare",
+  "palette": [
+   [
+    "meadow sage",
+    "#8fa86a"
+   ],
+   [
+    "rose clay",
+    "#c97b84"
+   ],
+   [
+    "deep chestnut",
+    "#5a3324"
+   ]
+  ],
+  "kit": "a coiled braided lunge rope in rose-clay and chestnut cord and a soft rope halter with a brass ring",
+  "variant": "braided lunge rope",
+  "work": "Animal Handling: breaks and gentles the young horses in the stables"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-4",
+  "name": "Wolfkin hunting-hound mistress",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A demanding wolfkin kennel mistress who trains the hunting hounds with one clear whistle.",
+  "personality": "demanding, exact, proud, fair",
+  "expression": "a level stern look, one brow slightly raised",
+  "face": "an adult long, sharp-chinned face with brown skin, sculpted cheekbones, a narrow high-bridged nose, firm lips, stern green eyes under arched black brows, black hair drawn smoothly off the forehead into one long tight plait, tall upright brown wolf ears with white tips",
+  "body": "slender",
+  "bodyText": "tall and straight-backed, with long legs, a narrow waist and lean toned arms; even brown skin; a sleek brown-and-white wolf tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted houndmistress's waistcoat with riding skirt",
+  "clothes": "a sharply fitted hunt-scarlet waistcoat with two rows of horn buttons over a crisp white shirt with close sleeves, a high white neck stock, a long narrow dusk-blue riding skirt with a short back vent, biscuit leather gloves and polished biscuit-topped boots",
+  "palette": [
+   [
+    "hunt scarlet",
+    "#c82823"
+   ],
+   [
+    "dusk blue",
+    "#3a4a82"
+   ],
+   [
+    "biscuit",
+    "#d7b991"
+   ]
+  ],
+  "kit": "a carved bone whistle on a cord and a bundle of braided leather hound leashes",
+  "variant": "bone whistle and leashes",
+  "work": "Animal Handling: feeds and trains the hunting hounds at the kennels"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-5",
+  "name": "Wolfkin great-serpent keeper",
+  "archetypeFamily": "kuudere",
+  "twist": "A calm, wordless wolfkin who feeds the zoo's great serpents and has never once been bitten.",
+  "personality": "calm, silent, fearless, attentive",
+  "expression": "a cool blank look, steady unblinking eyes",
+  "face": "an adult smooth oval face with deep tan skin, a low soft nose, full closed lips, long-lashed yellow eyes with slit pupils, straight dark-green hair to the waist with a centre parting, sleek black wolf ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and smooth toned arms; deep tan skin across a bare back; a glossy black wolf tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare-backed robe with side slits",
+  "clothes": "a sleeveless viridian keeper's robe with a high closed neck, the back bare to the waist, ankle-length with side slits to mid-thigh, a broad sulphur-yellow sash, long dark-slate leather gauntlets to the elbow and dark-slate knee boots",
+  "palette": [
+   [
+    "viridian",
+    "#2d8c74"
+   ],
+   [
+    "sulphur",
+    "#e6dc6a"
+   ],
+   [
+    "dark slate",
+    "#2d3540"
+   ]
+  ],
+  "kit": "long iron feeding tongs and a slim wooden-handled snake hook",
+  "variant": "feeding tongs and snake hook",
+  "work": "Animal Handling: feeds and tends the great serpents at the zoo"
+ }
+]

@@ -1,0 +1,228 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-1",
+  "name": "Elf barley-reaper thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A quiet elf barley reaper who works from dawn to dusk and never bows his head.",
+  "personality": "quiet, steadfast, proud, patient",
+  "expression": "calm and level, jaw set, chin high",
+  "face": "a handsome adult elf face with sun-bronzed skin, long pointed ears, high cheekbones, a straight nose and a strong square jaw, steady grey eyes under straight dark brows, long straight black hair in a low tail",
+  "body": "hunk",
+  "bodyText": "tall, broad-shouldered hunk build, sun-bronzed skin, firm chest, hard forearms and strong thighs",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long barley-brown sack tunic falling straight to the knees, its long sleeves split open from shoulder to cuff so the muscled bronzed arms show, over loose ash-grey trousers bound below the knee with dark umber cloth strips, frayed hems, bare feet",
+  "palette": [
+   [
+    "barley brown",
+    "#a08458"
+   ],
+   [
+    "ash grey",
+    "#8a8780"
+   ],
+   [
+    "dark umber",
+    "#4e4034"
+   ]
+  ],
+  "kit": "a hand sickle with a curved iron blade and a worn wooden grip",
+  "variant": "hand sickle",
+  "work": "Nature: reaps the barley and binds the sheaves on the farm",
+  "disposition": "Enduring",
+  "before": "A barley reaper on a hill farm",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron bar holds his two wrist cuffs a forearm's length apart, a broad riveted iron collar sits on his neck, its front smooth and plain all the way round, and iron fetters joined by a short chain close round both bare ankles.",
+  "jobPiece": "a hand sickle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-2",
+  "name": "Elf palace-gardener thrall",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "An exacting elf palace gardener who trims every hedge perfectly and waits politely for the next order.",
+  "personality": "exacting, polite, orderly, attentive",
+  "expression": "composed and attentive, lips closed, one brow slightly raised",
+  "face": "an elegant adult elf face with fair skin, long slim pointed ears, sharp high cheekbones, a narrow nose and a fine clean-shaven jaw, pale green eyes, thin neat brows, short silver-blond hair side-parted and combed flat",
+  "body": "slender",
+  "bodyText": "slender, long-limbed build, fair smooth skin, light muscle, a narrow waist and an upright back",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a hip-length box-green linen tunic folded flat across the chest and tied snugly at the back with bone-coloured tape, close sleeves turned up in even cuffs, neat narrow slate trousers with small square bone patches, plain cloth shoes",
+  "palette": [
+   [
+    "box green",
+    "#6b7a55"
+   ],
+   [
+    "bone",
+    "#d2c8b0"
+   ],
+   [
+    "slate",
+    "#5e6468"
+   ]
+  ],
+  "kit": "a pair of long-bladed iron hedge shears with smooth wooden handles",
+  "variant": "hedge shears",
+  "work": "Nature: clips the hedges and tends the garden beds",
+  "disposition": "Perfectly trained",
+  "before": "A head gardener at an elven palace",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered iron collar sits close round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a pair of hedge shears",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-3",
+  "name": "Elf cabbage-farmer thrall",
+  "archetypeFamily": "golden himbo",
+  "twist": "A sunny, simple elf cabbage farmer who hauls the whole harvest and smiles at every order.",
+  "personality": "sunny, simple, obliging, strong",
+  "expression": "a wide, open, happy grin",
+  "face": "a broad, good-looking adult elf face with ruddy fair skin, freckles over the nose and cheeks, long pointed ears, a wide jaw, a blunt nose and a dimpled chin, warm brown eyes, thick russet brows, straight russet hair in a stubby tail",
+  "body": "bara",
+  "bodyText": "huge bara build, ruddy fair skin with freckled shoulders, a massive chest, sculpted abs, thick arms and heavy thighs",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "wrestling trunks, harvest festival",
+  "clothes": "short faded-marigold harvest-festival trunks, snug on the thighs, with worn straw-coloured stitching at the hems and an earth-brown patch on one side, a frayed straw-braid belt, chest, belly and legs bare, scuffed earth-brown sandals",
+  "palette": [
+   [
+    "faded marigold",
+    "#c99a45"
+   ],
+   [
+    "straw",
+    "#cdb98a"
+   ],
+   [
+    "earth brown",
+    "#6d5238"
+   ]
+  ],
+  "kit": "a slatted wooden crate full of round green cabbages",
+  "variant": "cabbage crate",
+  "work": "Nature: cuts and hauls the cabbage harvest on the farm",
+  "disposition": "Docile",
+  "before": "A cabbage farmer and village harvest-festival wrestler",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A single rough hemp cord is knotted round his left wrist.",
+  "jobPiece": "a crate of cabbages",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-4",
+  "name": "Elf potato-digger thrall",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A detached elf mercenary who now digs potatoes for his keep and calls it fair enough.",
+  "personality": "detached, practical, blunt, unsentimental",
+  "expression": "cool and unimpressed, eyes half narrowed, mouth flat",
+  "face": "a lean, hard, handsome adult elf face with olive-tan skin, long pointed ears, hollow cheeks, a sharp aquiline nose and a clean-cut jaw, cold amber eyes under low straight brows, cropped ash-brown hair with a shaved nape",
+  "body": "hunk",
+  "bodyText": "hard, athletic hunk build, olive-tan skin, a defined chest, flat ridged abs, roped shoulders and forearms",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless slate blue-grey shirt cut off at the waist and split down the front to its hem, showing the chest and abs, tight mud-brown breeches of rough wool, a plain rope belt with nothing hanging from it, worn mud-brown ankle boots",
+  "palette": [
+   [
+    "slate blue-grey",
+    "#6a7480"
+   ],
+   [
+    "mud brown",
+    "#5f4c3b"
+   ],
+   [
+    "tarnished silver",
+    "#a3a19a"
+   ]
+  ],
+  "kit": "a four-tined iron digging fork with a worn ash-wood handle",
+  "variant": "digging fork",
+  "work": "Nature: digs the potato rows and turns the soil on the farm",
+  "disposition": "Willing",
+  "before": "A mercenary who fought for the best pay",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles close round both wrists, joined by a short iron chain, and a broad collar of rough hide tied with cord sits round his neck.",
+  "jobPiece": "a digging fork",
+  "keepsake": "a tarnished silver coin on a neck cord",
+  "lowerGarment": "tight mud-brown breeches of rough wool"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-5",
+  "name": "Elf bean-farmer thrall",
+  "archetypeFamily": "nice guy",
+  "twist": "A friendly elf bean farmer who shares his water and is glad to help his master.",
+  "personality": "friendly, generous, loyal, easy-going",
+  "expression": "a warm, easy smile with soft eyes",
+  "face": "a friendly, attractive adult elf face with fair freckled skin, long pointed ears showing through the hair, a slim jaw, a slightly upturned nose and laugh lines at the mouth, bright hazel eyes, messy chestnut hair falling over the forehead",
+  "body": "lean",
+  "bodyText": "lean, wiry build, fair skin with freckled forearms, toned shoulders, a trim waist and long legs",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight shirt straining over the shoulders",
+  "clothes": "a faded sky-blue checked field shirt buttoned to the collarbone, tight over the shoulders and upper arms, sleeves rolled to the elbow, a leaf-green patch on one elbow, tucked into close-fitting tan trousers darned at both knees, scuffed low tan boots",
+  "palette": [
+   [
+    "faded sky blue",
+    "#8fa9b8"
+   ],
+   [
+    "tan",
+    "#b39a74"
+   ],
+   [
+    "leaf green",
+    "#6f8a4e"
+   ]
+  ],
+  "kit": "a round wicker basket heaped with green bean pods",
+  "variant": "bean basket",
+  "work": "Nature: plants, waters and picks the beans on the farm",
+  "disposition": "Devoted",
+  "before": "A bean farmer who sold at village markets",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a basket of beans",
+  "keepsake": ""
+ }
+]

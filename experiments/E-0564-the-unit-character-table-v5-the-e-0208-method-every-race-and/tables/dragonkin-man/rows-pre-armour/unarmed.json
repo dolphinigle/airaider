@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-1",
+  "name": "Dragonkin elbow-and-tail fighter",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent dragonkin who fights with elbows and tail and bows to each opponent afterwards.",
+  "personality": "silent, disciplined, respectful, steady",
+  "expression": "still and level, mouth closed",
+  "face": "an anthro dragon's face with matt grey-green scales, a paler throat, a blunt medium snout and a heavy square jaw; short thick horns angled straight back, a low ridge of brow scales, still silver eyes; no head hair: smooth scales over his crown between the horns",
+  "body": "bara",
+  "bodyText": "massive bara build with a broad scaled chest, sculpted abs, thick shoulders and a long heavy tail; matt grey-green scales, pale chest and belly, a long pale slash scar across the bare chest",
+  "mark": "body scar: long pale slash across the bare chest",
+  "heightCm": 191,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth",
+  "clothes": "bare scaled chest, a plain grey loincloth fitted close at the hips on a flat rope belt with nothing hanging from it, dark cherry cloth bands around both forearms and shins, pale rope wrapped over the fists and bare clawed feet",
+  "palette": [
+   [
+    "plain grey",
+    "#8e8e90"
+   ],
+   [
+    "rope",
+    "#cbb07b"
+   ],
+   [
+    "dark cherry",
+    "#5a1522"
+   ]
+  ],
+  "kit": "rope-wrapped fists and a heavy tail bound with one band of rope",
+  "variant": "elbows and tail",
+  "work": "athletics: chops and stacks firewood in the Work Yard",
+  "lowerGarment": "a plain grey loincloth fitted close at the hips"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-2",
+  "name": "Dragonkin open-palm prince",
+  "archetypeFamily": "aloof prince",
+  "twist": "A proud, distant dragonkin prince who fights with flowing open palms and rarely glances at his foes.",
+  "personality": "proud, distant, composed, graceful",
+  "expression": "a cool, half-lidded look down his snout",
+  "face": "an anthro dragon's face with burnished metallic gold scales and an ivory jaw and throat, a medium straight snout, a fine raised ridge along the brow, long branching horns of darker antique gold swept up and back, cool pale grey eyes with slit pupils; long white hair swept back from his crown between the horns and bound into one thick braid with pale gold rings",
+  "body": "hunk",
+  "bodyText": "tall hunk build, broad shoulders, defined pecs and abs, burnished gold scales all over, smooth ivory-scaled chest and belly, long tapering tail",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, high-collared sleeveless vest",
+  "clothes": "a high-collared sleeveless aquamarine silk vest with pale gold frog clasps fastened only at the collar, open down the bare scaled chest and abs, a narrow royal maroon silk sash at the waist, fitted royal maroon trousers bound at the shins with pale gold cloth wraps, pale gold silk bands at the wrists, bare clawed feet",
+  "palette": [
+   [
+    "aquamarine silk",
+    "#6fc6c0"
+   ],
+   [
+    "royal maroon",
+    "#6c1b2e"
+   ],
+   [
+    "pale gold",
+    "#e6cf8a"
+   ]
+  ],
+  "kit": "bare open palms, wrists bound in pale gold silk bands",
+  "variant": "open-palm strikes",
+  "work": "Artistry: performs a slow, flowing open-palm dance for the camp's evening crowd"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-3",
+  "name": "Dragonkin tavern brawler",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A rude, heavy dragonkin brawler who mocks fair play and always fights the biggest bully first.",
+  "personality": "rude, sarcastic, stubborn, secretly fair",
+  "expression": "a scornful half-sneer, one brow raised",
+  "face": "an anthro dragon's face with matt muddy-orange scales and a cream muzzle and throat; a short, wide, blunt snout, stubby rounded dark horns, thick brow ridges, small spines along the jaw, scornful green eyes; no head hair: rough scales over his crown",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, a thick neck, heavy forearms and a short, stout tail; matt muddy-orange scales, cream chest and belly",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the arms and belly",
+  "clothes": "a tight brick-red knit wool shirt stretched over the chest and round belly, sleeves rolled above the thick forearms, broad green leather braces, thick ale-brown wool trousers snug at the thighs, heavy green-laced boots, ale-coloured leather straps around the knuckles",
+  "palette": [
+   [
+    "brick knit",
+    "#9d3d33"
+   ],
+   [
+    "braces green",
+    "#3f6e4e"
+   ],
+   [
+    "ale",
+    "#d9a13d"
+   ]
+  ],
+  "kit": "fists bound in thick ale-coloured leather straps",
+  "variant": "strapped-fist brawling",
+  "work": "cooking: cuts meat and cooks big pots of stew for the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-4",
+  "name": "Dragonkin kick-fighter",
+  "archetypeFamily": "rival",
+  "twist": "A fiercely competitive dragonkin kick-boxer who counts every win against his old sparring partner.",
+  "personality": "competitive, intense, proud, hard-working",
+  "expression": "a burning stare with a tight, confident smirk",
+  "face": "an anthro dragon's face in glossy two-toned scales, jade over the cheeks and snout, black across the brow and crown, with a pale chin; a sleek, sharp snout, black forked horns swept back to keen points, narrow burning green eyes; no head hair: smooth black scales and a low jade crest over his crown",
+  "body": "hunk",
+  "bodyText": "athletic hunk build with a firm chest, defined abs, a narrow waist, long powerful legs and a whip-like tail; glossy jade scales with black over the shoulders and back, pale chest and belly",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-shouldered hide top with fitted leggings",
+  "clothes": "a skintight orange hide fighting top cut on a slant from the left shoulder to under the right arm, laced up the back, his right shoulder and both arms bare, skintight violet hide leggings to mid-calf with stitched orange knee pads, a flat violet waistband, sage cloth strips wound around the wrists, ankles and clawed feet",
+  "palette": [
+   [
+    "fighter violet",
+    "#5a3fc0"
+   ],
+   [
+    "fighter orange",
+    "#f59a1f"
+   ],
+   [
+    "sage tape",
+    "#a9b89a"
+   ]
+  ],
+  "kit": "fists and feet bound in sage cloth strips",
+  "variant": "high-kick fighting",
+  "work": "athletics: saws logs into lengths in the Work Yard"
+ }
+]

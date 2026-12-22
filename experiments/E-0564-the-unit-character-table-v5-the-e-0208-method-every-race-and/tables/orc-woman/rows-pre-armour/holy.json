@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-1",
+  "name": "Orc dawn bell-ringer",
+  "archetypeFamily": "genki",
+  "twist": "A joyful orc who rings golden light from a handbell and makes every morning feel blessed.",
+  "personality": "joyful, energetic, generous, talkative",
+  "expression": "a wide, open smile with bright eyes",
+  "face": "an adult orc woman's face with light leaf-green skin, long pointed ears, small neat white tusks, high cheekbones, a slim straight nose and a wide mouth; large golden eyes under thin apricot brows; long apricot hair in two high tails with loose strands at the temples",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle in the arms and back, smooth light leaf-green skin",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "short robe with a bare back",
+  "clothes": "a short bright-white bell-ringer's robe with broad apricot borders, high at the neck, wide elbow-length sleeves, the back open to the waist, a bell-gold cord belt, a mid-thigh hem over short white shorts, bare legs and flat gold-strapped sandals",
+  "palette": [
+   [
+    "apricot",
+    "#ffb07a"
+   ],
+   [
+    "bell gold",
+    "#f4c20d"
+   ],
+   [
+    "bright white",
+    "#ffffff"
+   ]
+  ],
+  "kit": "a large polished golden handbell with a white-wrapped wooden handle, rings of warm golden light spreading from it",
+  "variant": "light-ringing handbell",
+  "work": "Cooking: cooks the morning porridge and eggs in the kitchen and serves breakfast in the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-2",
+  "name": "Orc paladin princess",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A gracious, proud orc paladin princess who fights in gleaming white plate with a sun-bright sabre.",
+  "personality": "gracious, proud, refined, brave, a little haughty",
+  "expression": "poised, gracious smile, chin lifted",
+  "face": "a lovely adult orc woman's face with pale moss-green skin, a soft heart shape, a small straight nose, a faint cleft in the chin and full rose-tinted lips; small pearl-white tusks; large violet eyes with long dark lashes under softly arched honey brows; long pointed ears with small gold sunburst studs; honey-blonde hair in long ringlet curls falling past the shoulders, worn half up under a slim gold circlet",
+  "body": "voluptuous",
+  "bodyText": "a tall, very full-busted figure with wide hips, soft strong thighs and firm sword-arm shoulders, pale moss-green skin",
+  "mark": "",
+  "heightCm": 182,
+  "clothingFamily": "armored",
+  "clothingSubtype": "white-and-gold paladin plate with a long silk tabard skirt",
+  "clothes": "a polished white plate breastplate moulded to the figure and etched with a gold sunburst, its sweetheart top edge lined in dawn-rose silk with the collarbones bare; rounded white pauldrons and vambraces trimmed in gold, white gauntlets, a gold-plated fauld at the waist, a long sweeping dawn-rose silk tabard skirt falling to the ankle and slit at the front to mid-thigh, white plate greaves and gold-edged sabatons",
+  "palette": [
+   [
+    "paladin white",
+    "#f5f3ec"
+   ],
+   [
+    "radiant gold",
+    "#e0b13a"
+   ],
+   [
+    "dawn rose",
+    "#c8566e"
+   ]
+  ],
+  "kit": "a curved cavalry sabre with a gilded basket hilt, its blade shining with warm golden sunlight, in a white scabbard with gold fittings",
+  "variant": "cavalry sabre",
+  "work": "Roguery: hosts and charms the noble guests in the Salon as its courtier"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-3",
+  "name": "Orc paladin's squire",
+  "archetypeFamily": "hero worshipper",
+  "twist": "A devoted orc squire who models her shining sword, posture and prayers on a famous paladin.",
+  "personality": "devoted, eager, disciplined, honest",
+  "expression": "an earnest, admiring look with a small proud smile",
+  "face": "a fresh, fine-looking adult orc face with sage-green skin, pointed ears, short neat tusks, a softly rounded jaw, a small bump on the nose and full lips; clear blue eyes under straight blonde brows; golden-blonde hair drawn off the face into one neat knightly braid down the back",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, firm sword-trained arms, smooth sage-green skin",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted squire's dress uniform",
+  "clothes": "a pale-gold squire's tunic coat, double-breasted and buttoned to a stand-up collar, belted at the waist with a thigh-length hem, a short hopeful-blue cape over the left shoulder held by a gold cord, blue cuffs, fitted white breeches, brown leather gloves and tall polished boot-brown riding boots",
+  "palette": [
+   [
+    "squire gold",
+    "#e9d28a"
+   ],
+   [
+    "hopeful blue",
+    "#3d7bd9"
+   ],
+   [
+    "boot brown",
+    "#6e4a2f"
+   ]
+  ],
+  "kit": "a straight, polished arming sword with a plain gilt crossguard, its blade shining with clear pale-gold light, and a brown leather scabbard",
+  "variant": "shining arming sword",
+  "work": "Leadership: drills new recruits in marching and formation as a drill trainer"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-4",
+  "name": "Orc lightbearer abbess",
+  "archetypeFamily": "holy saint",
+  "twist": "A gentle orc abbess who forgives old enemies and lights the darkest field with her hands.",
+  "personality": "gentle, forgiving, wise, steadfast",
+  "expression": "a soft, serene smile with lowered lids",
+  "face": "a beautiful mature orc face with soft jade skin, long pointed ears, small smooth tusks, wide cheekbones, a broad gentle nose and full lips, with faint smile lines; heavy-lidded pale gold eyes; long, loose silver-white hair parted in the middle and falling in front of both shoulders",
+  "body": "voluptuous",
+  "bodyText": "tall and full-figured, a very full bust, wide hips, soft strong arms and thighs, smooth soft jade skin",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "flowing abbess's habit",
+  "clothes": "a floor-length abbey-grey habit in soft flowing wool with wide halo-white inner sleeves and a broad white collar, a quiet-violet cloth belt, a long white veil edged in gold, set far back on the head so the hair shows, and plain grey shoes",
+  "palette": [
+   [
+    "abbey grey",
+    "#9c9fa8"
+   ],
+   [
+    "halo white",
+    "#fffdf0"
+   ],
+   [
+    "quiet violet",
+    "#7a6a9e"
+   ]
+  ],
+  "kit": "no weapon; warm white-gold healing light glowing from her bare, open hands",
+  "variant": "bare-handed healing light",
+  "work": "Lore: copies and repairs old chronicles as a scribe in the library"
+ }
+]

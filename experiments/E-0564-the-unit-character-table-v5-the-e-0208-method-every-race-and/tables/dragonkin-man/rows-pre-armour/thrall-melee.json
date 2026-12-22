@@ -1,0 +1,230 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-1",
+  "name": "Dragonkin hill-chieftain thrall",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A thundering dragonkin hill chieftain who fights with a stone-headed maul and roars at the stands.",
+  "personality": "fierce, loud, proud, fearless",
+  "expression": "a threatening glower with bared fangs",
+  "face": "a broad adult dragon face with earthen-brown scales and a rust-coloured lower jaw, a blunt heavy snout, thick brow ridges, strong lower fangs, furious yellow eyes; vast dark horns curving out and up, with coarse shaggy fur around their bases; no head hair: rough scales over his crown between the horns",
+  "body": "bear",
+  "bodyText": "a massive, heavy bear build, thick arms and shoulders, a broad scaled chest and a big solid belly in rust, earthen-brown scales on the back and limbs, a thick heavy tail",
+  "mark": "",
+  "heightCm": 195,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with breeches, barbarian fur",
+  "clothes": "a mangy brown bearskin collar worn wide over the shoulders, chest and belly bare, tight cracked tan hide breeches patched at the knees, a broad brown belt studded with ivory teeth with nothing hanging from it, bare clawed feet",
+  "palette": [
+   [
+    "mangy brown",
+    "#65492f"
+   ],
+   [
+    "cracked hide",
+    "#8d6c4a"
+   ],
+   [
+    "tooth ivory",
+    "#cfc2a0"
+   ]
+  ],
+  "kit": "a huge maul with a rough stone head bound to a thick wooden haft",
+  "variant": "stone-headed maul",
+  "work": "Melee: a gladiator who fights for show in the arena and drills with heavy weapons",
+  "disposition": "Menacing",
+  "before": "A hill chieftain who led his clan to war",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron harness frames his bare chest and closes at a ring between his shoulder blades, an iron cuff sits on each wrist with a chain between them, and a spiked iron collar is locked round his neck.",
+  "jobPiece": "stone-headed maul",
+  "keepsake": "a carved boar-tusk bead on a short cord, tied into the bearskin collar",
+  "lowerGarment": "tight cracked tan hide breeches"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-2",
+  "name": "Dragonkin temple-guard thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A steadfast dragonkin temple guard who fights with a long war hammer and never gives ground.",
+  "personality": "steadfast, calm, disciplined, protective",
+  "expression": "a level, unshaken gaze with a firmly closed mouth",
+  "face": "a noble adult dragon face with dark teal scales and a bronze throat and lower jaw, a long straight snout, a strong square jaw, smooth brow ridges, unwavering gold eyes; tall ringed horns rising to narrow points like temple spires; no head hair: smooth scales over his crown between the horns",
+  "body": "bara",
+  "bodyText": "a towering bara build, huge shoulders, a deep scaled chest and sculpted abs in warm bronze, dark teal scales on the back and limbs, powerful thighs, a long thick tail",
+  "mark": "",
+  "heightCm": 198,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a layered dark-teal linen tunic with frayed short sleeves, bound snug to the chest and waist with a broad sand-coloured sash, close sand-coloured trousers mended at the knees, shins wrapped in brass-yellow cloth strips, bare clawed feet",
+  "palette": [
+   [
+    "dark teal",
+    "#3d5f61"
+   ],
+   [
+    "temple sand",
+    "#bfa97f"
+   ],
+   [
+    "dull brass",
+    "#98804a"
+   ]
+  ],
+  "kit": "a long-hafted war hammer with a square iron head and a plain back spike",
+  "variant": "long-hafted war hammer",
+  "work": "Melee: a gladiator who fights for show in the arena and drills in holding his ground",
+  "disposition": "Enduring",
+  "before": "A temple guard who watched the inner gate",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "An iron cuff sits on each ankle with a long chain between them, and a broad flat iron collar is closed round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "long-hafted war hammer",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-3",
+  "name": "Dragonkin arena-star thrall",
+  "archetypeFamily": "showman",
+  "twist": "A glamorous dragonkin arena star who spins his twin-bladed staff and bows to every seat.",
+  "personality": "glamorous, confident, theatrical, charming",
+  "expression": "a dazzling, proud smile with one brow raised",
+  "face": "a handsome adult dragon face with bright fuchsia scales edged in shining gold and a cream lower jaw, a sleek tapered snout, high cheek ridges, brilliant blue eyes; slim horns swept up and back with gold tips; long golden hair growing from his crown between the horns, tied in a high tail",
+  "body": "hunk",
+  "bodyText": "an athletic hunk build, broad shoulders, a full scaled chest and cut abs in smooth cream, a narrow waist, fuchsia-and-gold scales on the back and limbs, a long graceful tail",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, one-sleeved arena jacket",
+  "clothes": "a waist-length faded rose arena jacket with worn gold embroidery and a single long sleeve, the other arm bare, hanging open over a bare chest and abs, a wide scuffed gilded belt with nothing hanging from it, tight ivory breeches with frayed seams, worn rose ankle boots",
+  "palette": [
+   [
+    "faded rose",
+    "#bd6f78"
+   ],
+   [
+    "worn gold",
+    "#c2a052"
+   ],
+   [
+    "ivory",
+    "#d9cfb4"
+   ]
+  ],
+  "kit": "a staff with a slim curved steel blade at each end and a rose cloth grip",
+  "variant": "twin-bladed staff",
+  "work": "Melee: a gladiator who fights for show in the arena and drills his spinning staff forms",
+  "disposition": "Dramatic",
+  "before": "A celebrated gladiator who filled the great arenas",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A hinged iron collar with worn gilding is locked round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "twin-bladed staff",
+  "keepsake": "a dried laurel sprig pinned to the jacket's lapel",
+  "lowerGarment": "tight ivory breeches"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-4",
+  "name": "Dragonkin street-fighter thrall",
+  "archetypeFamily": "bad boy",
+  "twist": "A scarred, jeering dragonkin street fighter who swings his chained bracers and taunts the crowd.",
+  "personality": "defiant, mocking, reckless, tough",
+  "expression": "an angry glare over a mocking, fanged sneer",
+  "face": "a rugged adult dragon face with smoky indigo scales and a red lower jaw, a short blunt snout, a heavy jaw, glaring crimson eyes; a broad old burn, pale against the indigo, over one cheek and the side of the snout; thick horns angled back, one split by a deep crack; a messy dark-blue mohawk growing from his crown between the horns",
+  "body": "bara",
+  "bodyText": "a stocky, powerful bara build, massive shoulders and forearms, a thick scaled chest and hard sculpted abs in red, smoky indigo scales on the back and limbs, heavy thighs, a short strong tail",
+  "mark": "face scar: a broad old burn, pale against the indigo, over one cheek and the side of the snout",
+  "heightCm": 183,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "snug frayed brown breeches cut off at mid-thigh with a dirty blue patch on one hip, a thin blue cord knotted flat at the side with nothing hanging from it, feet wrapped in grimy cream bandages, chest, belly and legs bare",
+  "palette": [
+   [
+    "frayed brown",
+    "#6e503d"
+   ],
+   [
+    "bandage",
+    "#c6b998"
+   ],
+   [
+    "dirty blue",
+    "#52637a"
+   ]
+  ],
+  "kit": "the heavy iron chain between his thick bracers, used as a swinging weapon",
+  "variant": "chained iron bracers",
+  "work": "Melee: a gladiator who fights for show in the arena and drills with his fists and chain",
+  "disposition": "Defiant",
+  "before": "A street fighter who brawled for prize money",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A thick dark iron bracer is locked on each forearm with a heavy chain joining the two, and a riveted iron collar is closed round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "the swinging bracer chain",
+  "keepsake": "",
+  "lowerGarment": "snug frayed brown breeches cut off at mid-thigh"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-5",
+  "name": "Dragonkin greatsword-duellist thrall",
+  "archetypeFamily": "rival",
+  "twist": "A fiercely driven dragonkin greatsword duellist who trains all night to beat one old opponent.",
+  "personality": "driven, intense, proud, tireless",
+  "expression": "a burning, fixed stare with a tight, eager half-smile",
+  "face": "a sharp, handsome adult dragon face with polished silver scales and a scarlet throat and lower jaw, a narrow angular snout, sharp cheek ridges, slanted brows, intense magenta eyes; straight flat horns like sword blades, swept back; no head hair: smooth polished scales over his crown between the horns",
+  "body": "hunk",
+  "bodyText": "a hard, defined hunk build, square shoulders, a firm scaled chest and tight abs in scarlet, strong sword arms, polished silver scales on the back and limbs, a long whip-like tail",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sweat-stained white fencing shirt with the sleeves torn off, unlaced to the navel over a bare chest, steel-grey cloth wraps on both forearms, straight dark red trousers with ragged hems, bare clawed feet",
+  "palette": [
+   [
+    "stained white",
+    "#cbc3ae"
+   ],
+   [
+    "dark red",
+    "#74383a"
+   ],
+   [
+    "steel",
+    "#878d91"
+   ]
+  ],
+  "kit": "a long greatsword with a notched blade, a plain crossguard and a worn grey grip",
+  "variant": "notched greatsword",
+  "work": "Melee: a gladiator who fights for show in the arena and drills his greatsword cuts",
+  "disposition": "Obsessive",
+  "before": "A prize duellist from a city fencing school",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A plain band of rough hide is tied with cord round one wrist.",
+  "jobPiece": "notched greatsword",
+  "keepsake": "a torn strip of his opponent's green sash tied round the upper arm"
+ }
+]

@@ -1,0 +1,248 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-1",
+  "name": "Slavic soap-boiler thrall",
+  "archetypeFamily": "craftsman",
+  "twist": "A dependable Slavic soap boiler who takes real pride in every clean, even bar.",
+  "personality": "dependable, honest, hard-working, modest",
+  "expression": "a small, satisfied smile with steady eyes",
+  "face": "a Slavic face with fair, steam-flushed skin, a balding crown with short ash-brown hair at the sides, a big tidy ash-brown beard, honest brown-grey eyes, broad high cheekbones, a wide straight nose and thick level brows",
+  "body": "bear",
+  "bodyText": "a big, heavy bear build with a thick chest, round solid belly and strong forearms, fair steam-pinked skin under thick ash-brown chest and belly hair",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a lye-bleached lavender-grey linen shirt with its whole front torn away, baring the chest and belly, sleeves ripped off at the elbow, thick tallow-coloured wool trousers rolled to the shin, a lye-white cloth strip tied as a belt",
+  "palette": [
+   [
+    "lavender grey",
+    "#9b94a6"
+   ],
+   [
+    "lye white",
+    "#dad7ce"
+   ],
+   [
+    "tallow",
+    "#c4ae7f"
+   ]
+  ],
+  "kit": "a wooden tray of plain, even soap bars",
+  "variant": "soap tray",
+  "work": "Alchemy: boils, pours and cuts soap in the alchemy workshop",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "disposition": "Earnest worker",
+  "before": "A town soap boiler with his own small workshop",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "A plain, rough dark iron cuff sits on each thick wrist, the two cuffs not chained together.",
+  "jobPiece": "a wooden tray of soap bars",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-2",
+  "name": "Nordic masked perfumer thrall",
+  "archetypeFamily": "masked mystery",
+  "twist": "A silent masked Nordic perfumer who mixes strange scents and reveals nothing about himself.",
+  "personality": "silent, guarded, cold, precise",
+  "expression": "a cool, unreadable stare through the mask, lips closed",
+  "face": "a Nordic face with pale skin, long straight raven hair falling past the shoulders, pale lilac eyes behind a dull amethyst cloth half-mask over the brow and upper cheeks, a straight narrow nose, a clean-shaven strong jaw and well-cut lips",
+  "body": "bara",
+  "bodyText": "a tall, massive bara build with a huge chest, sculpted abs and thick arms, pale cool-toned skin on the hands and bare upper arms",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth with a laced hide corselet",
+  "clothes": "worn black-green cloth wrapped skintight from the waist up to the jaw, frayed at the bare shoulders, a scuffed pewter-grey hide corselet laced tight over the abs, close black-green breeches patched at the knees, a faded dull-amethyst cloth half-mask",
+  "palette": [
+   [
+    "black green",
+    "#2f4340"
+   ],
+   [
+    "worn pewter",
+    "#85898c"
+   ],
+   [
+    "dull amethyst",
+    "#6f5a82"
+   ]
+  ],
+  "kit": "a round-bellied glass perfume flask with a long neck",
+  "variant": "perfume flask",
+  "work": "Alchemy: blends scented oils and perfumes in the alchemy workshop",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "elven",
+  "bodyHair": "none",
+  "disposition": "Cold",
+  "before": "A perfumer who served noble houses under a mask",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A broad, rough dark iron collar sits round his neck, short chains run from it to an iron cuff on each wrist and hold both wrists up close to his collar, and iron fetters joined by a short chain close round his ankles.",
+  "jobPiece": "a long-necked glass perfume flask",
+  "keepsake": "a small amethyst glass vial on a cord at the belt"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-3",
+  "name": "Nordic potion-brewer thrall",
+  "archetypeFamily": "ancient sage",
+  "twist": "A wise old Nordic potion brewer who answers every question with patience and gentle humour.",
+  "personality": "wise, patient, gentle, good-humoured",
+  "expression": "a peaceful, knowing smile with a twinkle in the eyes",
+  "face": "a Nordic face with fair, finely wrinkled skin, long white hair flowing down the back, a waist-length white beard with one slim braid down its middle, twinkling blue eyes, bushy white brows, a long high-bridged nose and laugh lines",
+  "body": "mature",
+  "bodyText": "a tall, upright older man's build, still firm in the shoulders and arms, fair weathered skin with a light dusting of white chest hair",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "two frayed wool shawls, one heather and one pebble grey, layered round the shoulders over a long loose moss-green shift to the ankles, with wide hanging sleeves, a mended hem and a plain grey cord at the waist",
+  "palette": [
+   [
+    "heather",
+    "#84748a"
+   ],
+   [
+    "pebble grey",
+    "#9c9b94"
+   ],
+   [
+    "moss",
+    "#66704f"
+   ]
+  ],
+  "kit": "a small iron bowl of softly steaming green potion",
+  "variant": "potion bowl",
+  "work": "Alchemy: brews healing potions and tonics in the alchemy workshop",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "light",
+  "disposition": "Serene",
+  "before": "A village potion brewer whom everyone asked for advice",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a steaming potion bowl",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-4",
+  "name": "Slavic fireworks-maker thrall",
+  "archetypeFamily": "showman",
+  "twist": "A loud Slavic fireworks maker who loves bright colours and even brighter applause.",
+  "personality": "loud, theatrical, proud, warm-hearted",
+  "expression": "a wide, dazzling grin with one brow raised",
+  "face": "a Slavic face with fair skin, copper-red hair swept up tall from the brow, a curled copper-red moustache over a clean-shaven chin, flashing green eyes, high wide cheekbones, a bold straight nose and a dimpled chin",
+  "body": "bara",
+  "bodyText": "a towering bara build with a huge chest, sculpted abs and thick arms, fair skin flushed pink over the shoulders",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, short showman's jacket",
+  "clothes": "a waist-short cobalt satin jacket, singed at the cuffs and missing its buttons, hanging open over the bare chest and abs, with faded powder-red lapels, snug faded-gold trousers patched at one knee, a plain narrow belt with nothing hanging from it, scuffed low boots",
+  "palette": [
+   [
+    "singed cobalt",
+    "#3f5a94"
+   ],
+   [
+    "faded gold",
+    "#bd9a4d"
+   ],
+   [
+    "powder red",
+    "#9c4640"
+   ]
+  ],
+  "kit": "an unlit fireworks rocket of plain red and gold paper on a short stick",
+  "variant": "paper rocket",
+  "work": "Alchemy: mixes coloured powders and fills fireworks in the alchemy workshop",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "western",
+  "bodyHair": "none",
+  "disposition": "Dramatic",
+  "before": "A travelling fireworks maker who lit up royal festivals",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle closes round each thick wrist, the two joined by one long iron chain.",
+  "jobPiece": "an unlit paper rocket",
+  "keepsake": "",
+  "lowerGarment": "snug faded-gold trousers"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-5",
+  "name": "Slavic powder-smuggler thrall",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "An unfeeling Slavic smuggler who sold rare powders to the highest bidder and trusted nobody.",
+  "personality": "unfeeling, distrustful, practical, quiet",
+  "expression": "a flat, tired stare with a closed mouth",
+  "face": "a Slavic face with pale skin, straight chin-length brown hair parted off-centre, a short brown goatee, cold grey eyes under low straight brows, sharp high cheekbones, hollow cheeks and a slightly crooked nose",
+  "body": "hunk",
+  "bodyText": "a hard, well-cut hunk build with a firm chest, flat abs and corded forearms, pale skin showing in strips along both flanks",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short soot-red shirt with a loose draped cowl neck, laced tight down both flanks with sulphur-yellow cord so strips of skin show, frayed long sleeves pushed up the forearms, narrow scorch-brown trousers with singed hems, cloth-wrapped feet",
+  "palette": [
+   [
+    "soot red",
+    "#7a4238"
+   ],
+   [
+    "scorch brown",
+    "#4b3b33"
+   ],
+   [
+    "sulphur",
+    "#bfae5c"
+   ]
+  ],
+  "kit": "a fine round powder sieve and a small unmarked clay jar of yellow powder",
+  "variant": "powder sieve",
+  "work": "Alchemy: grinds and sifts powders for potions in the alchemy workshop",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "none",
+  "disposition": "Resigned",
+  "before": "A smuggler who sold rare powders across borders",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A thin rough-hide collar tied with cord sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a powder sieve with a small clay jar",
+  "keepsake": ""
+ }
+]

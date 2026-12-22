@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-1",
+  "name": "Elf wolf-companion border walker",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent elf border walker who travels with a grey wolf and needs no one else.",
+  "personality": "silent, steady, watchful, self-reliant",
+  "expression": "calm, level gaze, mouth closed",
+  "face": "fair, wind-touched skin, long pointed ears, dark brown hair worn long and loose past the shoulders, a short dark beard along a strong jaw, pale grey eyes under straight heavy brows, a long straight nose",
+  "body": "hunk",
+  "bodyText": "tall, broad-shouldered muscular build, fair skin, firm full chest and defined abs, strong forearms",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, fur mantle",
+  "clothes": "a thick wolf-grey fur mantle, knee-length and sleeveless, hanging open over a bare chest and abs, a plain frost-brown leather belt, fitted dark border-green wool trousers, frost-brown hide forearm wraps and tall soft boots",
+  "palette": [
+   [
+    "wolf grey",
+    "#7f858c"
+   ],
+   [
+    "border green",
+    "#31493a"
+   ],
+   [
+    "frost brown",
+    "#a08a78"
+   ]
+  ],
+  "kit": "a big old grey wolf with a white muzzle, and a plain hunting knife sheathed at the belt",
+  "variant": "old grey wolf",
+  "work": "Survival: hunts game and brings in meat and hides for the camp"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-2",
+  "name": "Elf leopard-companion clan hunter",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A thundering elf clansman who hunts beside a spotted leopard and eats from the same kill.",
+  "personality": "loud, fierce, hearty, fearless, generous",
+  "expression": "wide, fanged battle grin, eyes blazing",
+  "face": "warm brown skin, long pointed ears with small gold rings, bold indigo clan stripes tattooed across the cheeks and the bridge of a broad nose, long black hair braided up into a high crest and falling down the back, wild yellow eyes, thick brows, a heavy square jaw, clean-shaven",
+  "body": "bara",
+  "bodyText": "massive, heavily muscled build, brown skin, huge chest and sculpted abs, thick arms and thighs, bold indigo clan stripes tattooed across the chest",
+  "mark": "tattoo: indigo clan stripes over chest and face",
+  "heightCm": 194,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth, tribal hunter",
+  "clothes": "a snug leopard-gold breechclout of dark-spotted hide on a narrow dark leather belt with nothing hanging from it, bare tattooed chest and bare thighs, a necklace of big claws, indigo cloth bands around the upper arms, dark hide wraps around the ankles, bare feet",
+  "palette": [
+   [
+    "leopard gold",
+    "#dba23f"
+   ],
+   [
+    "paint indigo",
+    "#2e2a7a"
+   ],
+   [
+    "dark spot",
+    "#3a2a20"
+   ]
+  ],
+  "kit": "a powerful spotted leopard with a braided indigo cord collar",
+  "variant": "spotted leopard",
+  "work": "Cooking: butchers and roasts whole game for the mess hall",
+  "lowerGarment": "a snug leopard-gold breechclout of dark-spotted hide"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-3",
+  "name": "Elf gyrfalcon-companion noble falconer",
+  "archetypeFamily": "aloof prince",
+  "twist": "A haughty elf nobleman who trusts only his white hawk and finds people rather loud.",
+  "personality": "haughty, reserved, refined, exacting, loyal to his hawk",
+  "expression": "cool, distant look, chin slightly raised",
+  "face": "smooth deep brown skin, long slender pointed ears, sleek dark plum hair cut in a sharp line at the jaw, distant violet eyes with long lashes, thin arched brows, high cheekbones, a narrow high-bridged nose, clean-shaven",
+  "body": "slender",
+  "bodyText": "tall, slim, long-limbed build, deep brown skin, narrow waist, light elegant muscle",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "cavalry, short hawking jacket",
+  "clothes": "a short pale celadon cavalry jacket buttoned close to the waist, with a high cyclamen collar and cyclamen braid across the front, full walnut-brown riding trousers gathered into polished walnut knee boots, a narrow cyclamen waist sash, a long walnut leather falconer's gauntlet to the elbow on one arm and a thin celadon glove on the other hand",
+  "palette": [
+   [
+    "pale celadon",
+    "#b4cdb4"
+   ],
+   [
+    "cyclamen",
+    "#a01f6a"
+   ],
+   [
+    "walnut",
+    "#3f2c26"
+   ]
+  ],
+  "kit": "a white gyrfalcon with cyclamen leather leg straps",
+  "variant": "white gyrfalcon",
+  "work": "Animal Handling: feeds and tends the rare birds at the zoo"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-4",
+  "name": "Elf lynx-companion storybook ranger",
+  "archetypeFamily": "hero otaku",
+  "twist": "An enthusiastic elf who loves old hero tales and goes adventuring with his loyal lynx.",
+  "personality": "enthusiastic, warm, brave, talkative",
+  "expression": "bright, excited smile, eyes shining",
+  "face": "golden skin, long pointed ears, light brown hair in short upswept spikes, sparkling green eyes, thick expressive brows, a straight nose, a strong clean-shaven adult jaw, a dimple in one cheek",
+  "body": "hunk",
+  "bodyText": "athletic, muscular build, golden skin, broad chest, trim waist, strong thighs",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted ranger's tunic and tight leggings",
+  "clothes": "a bright storybook-blue ranger's tunic fitted close over the chest and arms and ending at the hip, gold-edged seams, a short blue shoulder cape held by a large gold star clasp, a wide lynx-tan belt, snug warm brown leggings, lynx-tan fingerless gloves and turned-down boots",
+  "palette": [
+   [
+    "storybook blue",
+    "#2d8ad4"
+   ],
+   [
+    "star gold",
+    "#ffd24a"
+   ],
+   [
+    "lynx tan",
+    "#c59a72"
+   ]
+  ],
+  "kit": "a sturdy tan lynx with tall black ear tufts and a small blue neckerchief, and a short ranger's sword at the belt",
+  "variant": "tufted-eared lynx",
+  "work": "Lore: copies and keeps the old hero tales in the library"
+ }
+]

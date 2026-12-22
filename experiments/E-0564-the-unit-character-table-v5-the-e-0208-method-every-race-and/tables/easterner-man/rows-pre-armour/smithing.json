@@ -1,0 +1,203 @@
+[
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-1",
+  "name": "Korean farm-tool smith",
+  "archetypeFamily": "gentle giant",
+  "twist": "A mild, massive Korean who forges farm tools and softens every blow near the sleeping cat.",
+  "personality": "mild, patient, kind, steady",
+  "expression": "a small, soft smile with calm eyes",
+  "face": "a Korean face with warm light tan skin, a broad square jaw, high wide cheekbones, a broad straight nose, thick soft brows and single-lidded mild brown eyes; a full, neatly kept black beard; black hair pulled back into a thick short tail",
+  "body": "bara",
+  "bodyText": "massive bara build, light tan skin, huge rounded shoulders and chest, sculpted abs, very thick arms and heavy thighs",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with trousers, one forge sleeve",
+  "clothes": "bare chest and belly, one thick quilted forge sleeve in pale stone with ember-orange stitching, held by a strap across the chest, low-slung fitted dark spruce-green wool work trousers, a plain pale stone rope belt with nothing hanging from it, heavy brown leather boots",
+  "palette": [
+   [
+    "dark spruce",
+    "#2d4a45"
+   ],
+   [
+    "ember",
+    "#f0742b"
+   ],
+   [
+    "pale stone",
+    "#d6d0c4"
+   ]
+  ],
+  "kit": "a broad-faced forging hammer and a set of new iron hoe blades",
+  "variant": "broad forging hammer",
+  "work": "Smithing: forges hoes, sickles and plough blades at the forge",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "eastern",
+  "lowerGarment": "low-slung fitted dark spruce-green wool work trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-2",
+  "name": "Chinese village armourer",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A fiery Chinese armourer who shouts over the furnace and arms every villager who asks.",
+  "personality": "fiery, brave, generous, loud",
+  "expression": "a wide, fierce grin with blazing eyes",
+  "face": "a Chinese face with light tan skin, a strong straight nose, sharp angled brows, high cheekbones, a firm pointed chin and wide blazing amber eyes; clean-shaven; spiky red-orange hair standing up and swept back from the forehead",
+  "body": "hunk",
+  "bodyText": "muscular hunk build, light tan skin, full firm chest, defined abs, strong corded forearms and a tight waist",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, studded hide vest",
+  "clothes": "a sleeveless furnace-red hide vest with rows of iron studs, worn wide open over a bare chest and abs, broad iron wristbands, a thick flame-yellow cloth sash under an iron-buckled belt, iron-grey heavy trousers scorched black at the hems, iron-capped boots",
+  "palette": [
+   [
+    "furnace red",
+    "#c9301c"
+   ],
+   [
+    "iron",
+    "#55585f"
+   ],
+   [
+    "flame yellow",
+    "#f6c53a"
+   ]
+  ],
+  "kit": "a matched pair of short-hafted forging hammers",
+  "variant": "twin forging hammers",
+  "work": "Smithing: makes and fits helmets and breastplates at the armoury",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-3",
+  "name": "Japanese razor smith",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A precise Japanese razor smith who tests each edge on a floating thread and rarely approves.",
+  "personality": "precise, strict, quiet, proud",
+  "expression": "a cool, critical look with one brow slightly raised",
+  "face": "a Japanese face with fair skin, a long slim oval shape, a narrow high-bridged nose, thin straight brows, a fine firm mouth and narrow silver-grey eyes; clean-shaven; sleek black hair, centre-parted and blunt-cut at the neck",
+  "body": "lean",
+  "bodyText": "lean, wiry build, fair skin, flat hard stomach, slim waist, finely cut arms and long deft hands",
+  "mark": "",
+  "heightCm": 173,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth with leggings",
+  "clothes": "a cold-white sleeveless cotton work top wrapped flat and tight around the chest and waist, separate white sleeves bound close to the forearms with steel-blue cord, a narrow steel-blue waist band, tight black leggings, black split-toed boots; the bare shoulders and every line of the torso show",
+  "palette": [
+   [
+    "cold white",
+    "#eceff0"
+   ],
+   [
+    "steel blue",
+    "#4a6b8a"
+   ],
+   [
+    "black",
+    "#22252b"
+   ]
+  ],
+  "kit": "a small fine-faced hammer, a folded steel razor and a set of whetstones",
+  "variant": "razor and whetstones",
+  "work": "Smithing: forges and hones razors, shears and fine blades at the forge",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-4",
+  "name": "Korean cannon-ball founder",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A weary Korean cannon-ball founder who has cast ten thousand and trusts in none of them.",
+  "personality": "weary, dry, blunt, dependable",
+  "expression": "a flat, tired stare with a faint crooked smile",
+  "face": "a Korean face with light tan skin, a heavy jaw under dark stubble, a wide blunt nose, flat low brows, full lips and tired, hooded black eyes with faint shadows beneath; messy black hair falling over a peach sweat cloth tied around the forehead",
+  "body": "bara",
+  "bodyText": "big, thick bara build, light tan skin, broad heavy chest, hard sculpted abs, wide back and powerful forearms",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "a shirt straining over the arms and chest",
+  "clothes": "a sooty-blue linen work shirt stretched tight over the chest and upper arms, buttoned nearly to the collar, sleeves rolled above the elbows, wide olive leather braces, thick olive leather breeches scorched at the knees, a furnace-peach sweat cloth, tall dark work boots",
+  "palette": [
+   [
+    "sooty blue",
+    "#3d5578"
+   ],
+   [
+    "furnace peach",
+    "#f2a27c"
+   ],
+   [
+    "olive leather",
+    "#6a5a24"
+   ]
+  ],
+  "kit": "a long-handled iron casting ladle and a pair of round two-part shot moulds",
+  "variant": "ladle and shot moulds",
+  "work": "Smithing: melts iron and casts cannon balls and musket shot at the forge",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-5",
+  "name": "Chinese outlaw blade maker",
+  "archetypeFamily": "bad boy",
+  "twist": "A swaggering Chinese blade maker who sells to outlaws and signs his work with a smirk.",
+  "personality": "cocky, rebellious, charming, skilled",
+  "expression": "a lopsided smirk with half-lowered eyes",
+  "face": "a Chinese face with fair skin, sharp high cheekbones, a slim straight nose, a clean-cut jaw, slanted dark brows and smirking gold eyes; clean-shaven; glossy black hair shaved close on one side and swept long over the other to the jaw",
+  "body": "hunk",
+  "bodyText": "athletic hunk build, fair skin, firm chest, cut abs and flank, round strong shoulders; a dark coiling dragon tattoo covers one bare shoulder and arm",
+  "mark": "tattoo: a coiling dragon over the bare shoulder and arm",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-sleeved jacket, bare side and chest",
+  "clothes": "a short dark-bronze jacket of overlapping scale-shaped leather plates with verdigris edging, one long fitted sleeve and the other side cut away to bare the tattooed arm, half the chest and the flank, a verdigris sash, tight night-purple trousers, bronze-buckled boots",
+  "palette": [
+   [
+    "verdigris",
+    "#4fa08b"
+   ],
+   [
+    "dark bronze",
+    "#7a5526"
+   ],
+   [
+    "night purple",
+    "#33244f"
+   ]
+  ],
+  "kit": "an unfinished curved sabre blade without a hilt and long forging tongs",
+  "variant": "sabre blank and tongs",
+  "work": "Smithing: forges and tempers sabre blades at the forge",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "dragonkin"
+ }
+]

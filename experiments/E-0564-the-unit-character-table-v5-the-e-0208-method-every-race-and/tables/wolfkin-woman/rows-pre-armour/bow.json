@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-1",
+  "name": "Wolfkin captain's-coat archer",
+  "archetypeFamily": "hero worshipper",
+  "twist": "An eager wolfkin archer who models her stance, coat and manners on the company's greatest captain.",
+  "personality": "eager, loyal, admiring, diligent",
+  "expression": "bright, admiring eyes and a proud, hopeful smile",
+  "face": "a soft heart-shaped adult face with light skin and a warm flush on the cheeks, large admiring green eyes, neat arched brows, a small straight nose and full lips; light brown hair combed smooth and tied in a low tail with a copper clasp, two loose strands at the temples; upright light brown wolf ears with cream inner fur",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, smooth light skin, a fluffy light brown wolf tail",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted officer's coat, infantry",
+  "clothes": "a blue-green double-breasted officer's coat with a nipped waist and knee-length tails, copper buttons and copper shoulder cords, long sleeves turned back in wide white cuffs, a white neckcloth, close white trousers, a copper-buckled belt and tall brown boots",
+  "palette": [
+   [
+    "sea teal",
+    "#1b7a7c"
+   ],
+   [
+    "white",
+    "#f6f7f3"
+   ],
+   [
+    "copper",
+    "#c27740"
+   ]
+  ],
+  "kit": "a polished officer's recurve bow with copper-capped tips and a teal leather quiver of white-feathered arrows",
+  "variant": "officer's recurve bow",
+  "work": "leadership: drills the new recruits in marching and archery as the company's drill trainer"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-2",
+  "name": "Wolfkin night-watch longbow hunter",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool wolfkin archer who can wait a whole night for one shot and never misses it.",
+  "personality": "cool, patient, precise, reserved",
+  "expression": "a level, unreadable gaze with closed lips",
+  "face": "a long, elegant adult face with ash-brown skin, high sharp cheekbones, narrow pale silver eyes under straight dark brows, a slim high-bridged nose and dark rose lips; long straight silver-blue hair parted in the middle and falling to the waist; tall, sleek black wolf ears",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle in the shoulders and arms, smooth ash-brown skin, a long sleek black wolf tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth body wraps",
+  "clothes": "matt black cloth wound close round the whole body from a high neck to the ankles, the right arm wrapped to the knuckles and the left arm and shoulder bare, a moulded black leather chest guard with moonlight-pale stitching, a deep blue sash tied flat at the waist and soft black split-toed boots",
+  "palette": [
+   [
+    "night black",
+    "#1e2028"
+   ],
+   [
+    "moonlight",
+    "#dfe5ee"
+   ],
+   [
+    "deep blue",
+    "#2b4b7a"
+   ]
+  ],
+  "kit": "a tall black yew longbow with a pale string and a slim deep blue back quiver of black arrows",
+  "variant": "black yew longbow",
+  "work": "survival: hunts deer and wildfowl by night and dresses the hides for the camp"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-3",
+  "name": "Wolfkin high-pasture horn-bow goatherd",
+  "archetypeFamily": "free spirit",
+  "twist": "A free-roaming wolfkin goatherd who guards the high pastures with her horn bow and an easy smile.",
+  "personality": "easy-going, independent, brave, friendly",
+  "expression": "a relaxed, lopsided smile and clear, steady eyes",
+  "face": "an open, square-jawed adult face with light tan skin and sun-warmed cheeks, clear hazel eyes with fine laughter lines, thick ash-brown brows, a broad straight nose and a wide mouth; short, windblown ash-blonde hair swept off the forehead; furry ash-brown wolf ears turned slightly outwards",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle with firm shoulders, a lean bare stomach and strong thighs, light tan skin, a thick ash-brown wolf tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped one-shouldered wrap with low open-hipped trousers",
+  "clothes": "a cropped goose-grey felt wrap fastened over one shoulder with a horn toggle, the other shoulder, arms and waist bare, loose suede-brown hide trousers slung low and cut open at the outer hips, held by a knotted sunset-magenta cord, a plain hide bracer and soft ankle boots",
+  "palette": [
+   [
+    "suede",
+    "#c89669"
+   ],
+   [
+    "goose grey",
+    "#828791"
+   ],
+   [
+    "sunset magenta",
+    "#d73c6e"
+   ]
+  ],
+  "kit": "a short, deeply curved goat-horn bow with a magenta-wrapped grip and a hide hip quiver of grey-feathered arrows",
+  "variant": "curved horn bow",
+  "work": "nature: mows the farm's hay meadows and sows clover for winter fodder"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-4",
+  "name": "Wolfkin brigandine wall archer",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A dutiful wolfkin wall archer who practises an hour longer than anyone and always volunteers first.",
+  "personality": "dutiful, determined, honest, tireless",
+  "expression": "a firm, determined look with a small, earnest smile",
+  "face": "a round-cheeked, strong-chinned adult face with tan skin, determined deep brown eyes, full reddish brows, a short rounded nose and generous lips; reddish-brown hair parted in the centre and plaited into two thick, neat braids that fall over the shoulders; broad reddish wolf ears with dark tips",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and strong, soft thighs, with sturdy archer's shoulders, tan skin and a bushy reddish wolf tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "armored",
+  "clothingSubtype": "brigandine over an arming skirt",
+  "clothes": "a rust-red brigandine with rows of dark iron studs, shaped at the waist and unbuckled at the collar to bare the throat and collarbones, short cornflower-blue padded sleeves, dark iron plated bracers, a knee-length quilted cornflower arming skirt, a broad dark belt, thick dark hose and iron-capped boots",
+  "palette": [
+   [
+    "brigandine rust",
+    "#a54b37"
+   ],
+   [
+    "cornflower",
+    "#6e96d7"
+   ],
+   [
+    "dark iron",
+    "#464b50"
+   ]
+  ],
+  "kit": "a sturdy, broad-limbed ash flatbow with a rust-red leather grip and a large belt quiver of blue-feathered arrows",
+  "variant": "ash flatbow",
+  "work": "crafting: saws and planes planks and twists strong rope in the workshop"
+ }
+]

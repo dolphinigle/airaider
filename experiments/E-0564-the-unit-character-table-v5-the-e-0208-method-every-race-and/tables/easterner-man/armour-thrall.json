@@ -1,0 +1,443 @@
+[
+ {
+  "id": "thrall-cooking-2",
+  "name": "Korean ship-soldier thrall",
+  "twist": "A detached Korean former marine who fought for whichever captain paid and now boils rice without complaint.",
+  "job": "Cooking (top skill of a thrall)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "shoulder armour over a padded jacket",
+   "clothes": "dented iron shoulder guards with rough rivets over a soot-grey padded jacket, salt-stained and split at the seams, its sleeves rolled above the elbows to bare his forearms, with a frayed cloth belt, loose patched brown trousers and worn straw sandals",
+   "palette": [
+    [
+     "soot grey",
+     "#5b5a5a"
+    ],
+    [
+     "dull iron",
+     "#8a8d90"
+    ],
+    [
+     "brown",
+     "#6a503b"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A rough dark iron cuff on each wrist, the two joined by a short iron chain, and a broad rough hide collar round his neck, its front smooth and plain all the way round."
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "boiled-leather cuirass, sleeveless turtle-shell plates, eastern dress",
+   "clothes": "a sleeveless ship soldier's cuirass of thick soot-grey boiled hide, built from large six-sided plates fitted edge to edge like a turtle's shell, hard and slightly domed over his muscular chest and abs and ending at the waist, a dull iron rivet at every corner, salt-stained and scuffed with one cracked plate at the ribs, buckled shut at both sides with worn brown hide straps, a low round neckline that leaves his neck clear, both arms bare, a frayed brown cloth belt, loose patched brown trousers and worn straw sandals",
+   "palette": [
+    [
+     "soot grey",
+     "#5b5a5a"
+    ],
+    [
+     "dull iron",
+     "#8a8d90"
+    ],
+    [
+     "brown",
+     "#6a503b"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A rough dark iron cuff on each wrist, the two joined by a short iron chain, and a broad rough hide collar round his neck, its front smooth and plain all the way round."
+  }
+ },
+ {
+  "id": "thrall-leadership-2",
+  "name": "Korean palace-captain thrall",
+  "twist": "A devoted Korean palace captain who leads the work crews and honours his master's every word.",
+  "job": "Leadership (top skill of a thrall)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "scale vest",
+   "clothes": "a scuffed sleeveless vest of green-lacquered scales with whole rows missing and dull brass edging, belted at the waist over a faded-grey cotton under-robe with a crossed collar and sleeves tied back at the elbows; loose grey trousers bound tight from knee to ankle, worn cloth shoes",
+   "palette": [
+    [
+     "lacquer green",
+     "#4f6e57"
+    ],
+    [
+     "faded grey",
+     "#9a9a96"
+    ],
+    [
+     "dull brass",
+     "#a88c50"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "He wears a wide rawhide cuff tied with cord on each wrist, the two cuffs not joined."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "scale vest",
+   "clothes": "a scuffed sleeveless vest of green-lacquered scales with whole rows missing and dull brass edging, belted at the waist over a faded-grey cotton under-robe with a crossed collar and sleeves tied back at the elbows; loose grey trousers bound tight from knee to ankle, worn cloth shoes",
+   "palette": [
+    [
+     "lacquer green",
+     "#4f6e57"
+    ],
+    [
+     "faded grey",
+     "#9a9a96"
+    ],
+    [
+     "dull brass",
+     "#a88c50"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "He wears a wide rawhide cuff tied with cord on each wrist, the two cuffs not joined."
+  }
+ },
+ {
+  "id": "thrall-smithing-4",
+  "name": "Chinese armour-smith thrall",
+  "twist": "An admiring Chinese armour smith who copies his old forge master in every stroke.",
+  "job": "Smithing (top skill of a thrall)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "half-plate, home-made shoulder armour over a tunic",
+   "clothes": "two dented, self-made iron shoulder plates of slightly different shapes, tied on with crossed rope straps over a scorched, faded teal tunic with a side-fastened collar and sleeves rolled to the elbow, with thick dark teal trousers tucked into scuffed cloth boots and a white cloth headband",
+   "palette": [
+    [
+     "scorched teal",
+     "#4b7272"
+    ],
+    [
+     "dull iron",
+     "#888b8e"
+    ],
+    [
+     "rope",
+     "#ab9264"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A flat collar of rough brown hide, its front smooth and plain all the way round."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "half-plate, home-made two-piece cuirass with a cloud-lobed shoulder collar, eastern dress",
+   "clothes": "a home-made iron half-plate with visible hammer marks, one smooth rounded chest plate and one broad belly plate riveted together at the ribs, shaped to his firm chest and trim waist and tied shut at both sides with thick rope, a wide iron shoulder collar cut in four big rounded cloud-shaped lobes lying flat over the shoulders and upper chest and leaving his neck clear, one lobe dented, worn over a scorched, faded teal tunic whose sleeves are rolled above the elbow to bare his strong forearms, thick dark teal trousers tucked into scuffed cloth boots, a white cloth headband",
+   "palette": [
+    [
+     "scorched teal",
+     "#4b7272"
+    ],
+    [
+     "dull iron",
+     "#888b8e"
+    ],
+    [
+     "rope",
+     "#ab9264"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A flat collar of rough brown hide, its front smooth and plain all the way round."
+  }
+ },
+ {
+  "id": "thrall-melee-5",
+  "name": "Korean shield-captain thrall",
+  "twist": "A faithful Korean shield captain who attacks, stops and kneels at his master's word alone.",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "brigandine",
+   "clothes": "a battered red-brown cloth-faced brigandine, belted at the waist and ending at the hip, with rows of iron studs and bare spots where some are missing; dented iron guards on both shoulders; a frayed grey undershirt with its sleeves pushed above the elbow; straight padded grey trousers with mended seams; scuffed hide boots",
+   "palette": [
+    [
+     "red-brown",
+     "#7d4a3c"
+    ],
+    [
+     "iron",
+     "#85888b"
+    ],
+    [
+     "padded grey",
+     "#a3a098"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "none"
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "brigandine",
+   "clothes": "a battered red-brown cloth-faced brigandine, belted at the waist and ending at the hip, with rows of iron studs and bare spots where some are missing; dented iron guards on both shoulders; a frayed grey undershirt with its sleeves pushed above the elbow; straight padded grey trousers with mended seams; scuffed hide boots",
+   "palette": [
+    [
+     "red-brown",
+     "#7d4a3c"
+    ],
+    [
+     "iron",
+     "#85888b"
+    ],
+    [
+     "padded grey",
+     "#a3a098"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "none"
+  }
+ },
+ {
+  "id": "thrall-ranged-4",
+  "name": "Japanese naval-gunner thrall",
+  "twist": "A weary Japanese naval gunner who outlived his sunken warship and aims his long musket with quiet patience.",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "samurai armour, broken lamellar",
+   "clothes": "a cracked black-lacquered lamellar chest armour laced with faded navy cord, its plates dulled by salt and some laces hanging loose; one square lamellar shoulder guard on the right, the left one missing; a scorched grey cloth shirt with sleeves burnt short at the forearms; straight dark grey trousers bound below the knee with navy cloth; straw sandals",
+   "palette": [
+    [
+     "lacquer black",
+     "#3b3a3f"
+    ],
+    [
+     "lacing navy",
+     "#47567a"
+    ],
+    [
+     "scorched grey",
+     "#97938b"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "An iron cuff on each wrist is joined to the other by a medium-length dark iron chain, and a broad iron collar sits round his neck, its front smooth and plain all the way round."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "samurai armour, broken lamellar",
+   "clothes": "a cracked black-lacquered lamellar chest armour laced with faded navy cord, its plates dulled by salt and some laces hanging loose; one square lamellar shoulder guard on the right, the left one missing; a scorched grey cloth shirt with sleeves burnt short at the forearms; straight dark grey trousers bound below the knee with navy cloth; straw sandals",
+   "palette": [
+    [
+     "lacquer black",
+     "#3b3a3f"
+    ],
+    [
+     "lacing navy",
+     "#47567a"
+    ],
+    [
+     "scorched grey",
+     "#97938b"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "An iron cuff on each wrist is joined to the other by a medium-length dark iron chain, and a broad iron collar sits round his neck, its front smooth and plain all the way round."
+  }
+ },
+ {
+  "id": "thrall-spirit-4",
+  "name": "Chinese temple sword-guard thrall",
+  "twist": "A strict Chinese temple sword guard who drills with his crane spirit exactly as ordered.",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "breastplate over long robe skirts",
+   "clothes": "a white-enamelled breastplate shaped to his broad chest, chipped at the edges to show dark iron; a grey under-robe with neatly mended sleeves bound tight at the wrists; straight faded-black split skirts to the ankles over black trousers; a flat black cloth belt; scuffed black cloth boots",
+   "palette": [
+    [
+     "enamel white",
+     "#d9d6cc"
+    ],
+    [
+     "faded black",
+     "#45444a"
+    ],
+    [
+     "crane red",
+     "#a94a42"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "none"
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, fallen temple guard's mirror plate, eastern dress",
+   "clothes": "battered white-enamelled full plate in the Chinese style, chipped along every edge to show dark iron, its broad chest plate set with two large round polished discs and buckled shut at both sides over a rounded belly plate, a wide curved shoulder plate edged in faded black on the left and the right one gone, plated upper arms and one long forearm guard, the other forearm bare below a neatly mended black sleeve, layered plates down both thighs tied with faded crane-red cords, dented knee and shin plates over close black trousers, scuffed black cloth boots with iron toe plates",
+   "palette": [
+    [
+     "enamel white",
+     "#d9d6cc"
+    ],
+    [
+     "faded black",
+     "#45444a"
+    ],
+    [
+     "crane red",
+     "#a94a42"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "none"
+  }
+ },
+ {
+  "id": "thrall-ranged-1",
+  "name": "Japanese river-pirate thrall",
+  "twist": "A sneering Japanese river pirate who fires his matchlock pistols and hates the cheering crowd.",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "revealing",
+   "clothingSubtype": "slashed cutouts, high-necked sleeveless tunic",
+   "clothes": "a faded navy sleeveless tunic with a high neck and a worn cream wave pattern along the hem, closed all the way up but cut by long slanting slashes across the chest and ribs that show the skin beneath, a rust hide pistol belt with two empty holsters at the hips, loose, stained cream trousers with ragged ends at mid-calf, bare shins and straw sandals",
+   "palette": [
+    [
+     "faded navy",
+     "#42526c"
+    ],
+    [
+     "cream",
+     "#d7cbab"
+    ],
+    [
+     "rust",
+     "#96583f"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A hinged iron collar of rough dark iron sits round his neck over the tunic's high neckband, an iron cuff on each wrist is chained up close to it by a short chain, and one plain iron ring is locked round his left ankle."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "mail, crossover mail jacket with one sleeve gone, eastern dress",
+   "clothes": "a hip-length jacket of small dark iron mail rings, rust-spotted and sewn onto faded navy cloth that shows through a few torn patches, crossed over at the front like a kimono and tied shut at the left side with three thick cords, lying tight over his big chest and abs with a small opening at the collar, a close mail sleeve to the left elbow and the right sleeve torn away to bare the whole arm, a rust hide pistol belt with two empty holsters at the hips, loose faded navy trousers with a worn pale wave pattern and ragged ends at mid-calf, bare shins and straw sandals",
+   "palette": [
+    [
+     "dark iron",
+     "#6b6c70"
+    ],
+    [
+     "faded navy",
+     "#42526c"
+    ],
+    [
+     "rust",
+     "#96583f"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A hinged iron collar of rough dark iron sits round his bare neck above the mail, an iron cuff on each wrist is chained up close to it by a short chain, and one plain iron ring is locked round his left ankle."
+  }
+ },
+ {
+  "id": "thrall-nature-3",
+  "name": "Korean highway-robber thrall",
+  "twist": "A bitter Korean highway robber who hoes the pepper rows and never hides his contempt.",
+  "job": "Nature (top skill of a thrall)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skimpy",
+   "clothingSubtype": "bare-chested with breeches",
+   "clothes": "torn faded-red headcloth knotted at the back of the head, bare chest and arms, tight scuffed-brown hide breeches worn pale at the knees, a cracked wide hide belt with a dull buckle, dust-coloured cloth wraps round the shins, split low boots",
+   "palette": [
+    [
+     "faded red",
+     "#a04a3e"
+    ],
+    [
+     "scuffed brown",
+     "#6b4f3c"
+    ],
+    [
+     "dust",
+     "#b8a68c"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A rough dark iron chain loops round each shoulder and through each armpit, framing his bare chest and crossing at an iron ring between his shoulder blades, and a heavy iron cuff sits on each wrist, the two cuffs unjoined."
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "studded leather, one-shouldered wrapped cuirass, eastern dress",
+   "clothes": "a torn faded-red headcloth knotted at the back of the head, a one-shouldered cuirass of thick scuffed-brown hide set with flat square iron studs in close upright rows, several studs missing, wrapped from the left shoulder across his chest and belly and buckled shut down the right side with three dull buckles, ending at the waist and leaving the right shoulder and both arms bare, tight faded-red breeches worn pale at the knees, dust-coloured cloth wraps round the shins, split low brown boots",
+   "palette": [
+    [
+     "scuffed brown",
+     "#6b4f3c"
+    ],
+    [
+     "faded red",
+     "#a04a3e"
+    ],
+    [
+     "dust",
+     "#b8a68c"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A rough dark iron chain loops round each shoulder and through each armpit over the hide armour, framing his chest and crossing at an iron ring between his shoulder blades, and a heavy iron cuff sits on each wrist, the two cuffs unjoined."
+  }
+ },
+ {
+  "id": "thrall-mining-2",
+  "name": "Korean granite cutter thrall",
+  "twist": "A gentle, towering Korean granite cutter who splits stone softly and helps every tired workmate.",
+  "job": "Mining (top skill of a thrall)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "non-revealing, body-hugging",
+   "clothingSubtype": "moulded hooded hide jerkin",
+   "clothes": "a worn granite-grey hide jerkin moulded to his chest and abs, with thick padded shoulders, a short hood lying down on the back and a scuffed hem at the hips, close full-length lichen-green wool sleeves thinning at the elbows, snug faded-black trousers with hide-patched knees, dusty black cloth boots",
+   "palette": [
+    [
+     "granite grey",
+     "#8b8c8e"
+    ],
+    [
+     "black",
+     "#3a3a3c"
+    ],
+    [
+     "lichen",
+     "#8f9a6a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A thin rope belt tied round his waist with one small blank wooden tag hanging at the side of his hip."
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "boiled-leather cuirass, square shoulder guards and panelled skirt, eastern dress",
+   "clothes": "a worn granite-grey cuirass of thick boiled hide, hard and smooth and moulded to his huge chest and abs, buckled shut at the left side, with a big square two-layered hide guard laced over each shoulder with lichen-green cord, one of them cracked at the corner, and a short skirt of stiff square hide panels to mid-thigh with one panel torn away at the hip, lichen-green wool sleeves frayed off at the elbows to bare his forearms, snug faded-black trousers with hide-patched knees, dusty black cloth boots",
+   "palette": [
+    [
+     "granite grey",
+     "#8b8c8e"
+    ],
+    [
+     "black",
+     "#3a3a3c"
+    ],
+    [
+     "lichen",
+     "#8f9a6a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A thin rope belt tied round his waist with one small blank wooden tag hanging at the side of his hip."
+  }
+ }
+]

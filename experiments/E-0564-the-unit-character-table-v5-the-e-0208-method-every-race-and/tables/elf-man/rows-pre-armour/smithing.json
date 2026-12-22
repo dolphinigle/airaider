@@ -1,0 +1,190 @@
+[
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-1",
+  "name": "Elf night bladesmith",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent elf bladesmith who hammers through the night and lets the finished steel speak.",
+  "personality": "silent, focused, proud, steady",
+  "expression": "calm, level stare, lips closed",
+  "face": "ash-grey skin, long pointed ears swept back, a long angular face with high sharp cheekbones, a straight narrow nose and a strong clean-shaven jaw, straight white brows, glowing blue eyes, white hair pulled back into one long thick braid down his back, tied with an ember-orange cord",
+  "body": "hunk",
+  "bodyText": "tall, broad-shouldered hunk build, defined chest and abs, hard corded forearms, smooth ash-grey skin",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with belly wrap and breeches",
+  "clothes": "a bare chest, shoulders and arms, a broad ash-grey linen wrap bound flat and tight around his midriff from the lower ribs to the navel, its edge stitched in ember-orange, long blue-steel leather forearm guards from wrist to elbow, fitted blue-steel wool breeches buckled below the knee with ember-orange cuffs, a plain ash-grey leather belt with nothing hanging from it, ash-grey cloth wraps on the shins, heavy dark ash-grey boots",
+  "palette": [
+   [
+    "forge ash",
+    "#8b8784"
+   ],
+   [
+    "blue steel",
+    "#4a6b8a"
+   ],
+   [
+    "ember",
+    "#e4572e"
+   ]
+  ],
+  "kit": "a long-handled forge hammer and an unfinished sword blade, its edge still glowing ember-orange",
+  "variant": "long-handled forge hammer",
+  "work": "Smithing: forges sword blades at the forge",
+  "lowerGarment": "fitted blue-steel wool breeches buckled below the knee with ember-orange cuffs"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-2",
+  "name": "Elf armour keeper",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A faithful elf who has kept his captain's armour bright for centuries and serves without complaint.",
+  "personality": "faithful, patient, modest, careful",
+  "expression": "quiet, attentive half-smile",
+  "face": "fair skin, long pointed ears, a handsome oval face with a smooth square chin, a slightly aquiline nose and soft straight brows, steady brown eyes, dark brown hair combed neatly back from a side parting and tied in a short tail at the nape",
+  "body": "hunk",
+  "bodyText": "trim, upright hunk build, full chest, square shoulders and a narrow waist, strong hands, fair skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "close leather coat with off-centre clasps",
+  "clothes": "a close wine-red leather smith's coat, hip-length with a short flared hem, fastened off-centre by a slanting row of polished brass clasps from the hip up to a high collar, long fitted sleeves with dove-grey suede cuffs to the elbow, dove-grey suede shoulder patches, slim dove-grey wool trousers, brass-buckled black shoes",
+  "palette": [
+   [
+    "wine red",
+    "#73283b"
+   ],
+   [
+    "dove grey",
+    "#bcbec2"
+   ],
+   [
+    "polished brass",
+    "#d2a748"
+   ]
+  ],
+  "kit": "a foot-driven polishing wheel, a soft burnishing cloth and a wooden armour stand holding a bright steel breastplate",
+  "variant": "armour polishing wheel",
+  "work": "Smithing: polishes and maintains the company's armour in the armoury"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-3",
+  "name": "Elf bellows apprentice",
+  "archetypeFamily": "earnest rookie",
+  "twist": "An earnest elf apprentice who pumps the bellows all day and studies every hammer stroke.",
+  "personality": "earnest, eager, hard-working, attentive",
+  "expression": "bright, determined smile",
+  "face": "golden tan skin with warm flushed cheeks, long pointed ears set a little outward, a young adult man's face with a firm jaw, a short straight nose, thick expressive green brows and a wide mouth, eager aqua eyes, short ruffled light green hair pushed up off the forehead",
+  "body": "hunk",
+  "bodyText": "compact, freshly muscled hunk build, firm chest, rounded shoulders and strong forearms, golden tan skin",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-piece back-buckled hide forge suit",
+  "clothes": "a one-piece butter-cream hide forge suit fitted close from a high neck to the ankles, perfectly smooth in front, broad bright-violet hide panels curving down both flanks and outer legs, short sleeves tight on the upper arms, closed down the whole back with a row of chestnut leather buckles, thick chestnut forge mitts to mid-forearm, chestnut ankle boots",
+  "palette": [
+   [
+    "butter hide",
+    "#f0dcb4"
+   ],
+   [
+    "bright violet",
+    "#7a48b8"
+   ],
+   [
+    "chestnut",
+    "#8a4a26"
+   ]
+  ],
+  "kit": "a large wooden hand bellows with chestnut leather folds and a small forging hammer",
+  "variant": "hand bellows",
+  "work": "Smithing: pumps the bellows and forges simple fittings at the forge"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-4",
+  "name": "Elf bronze shield maker",
+  "archetypeFamily": "genki",
+  "twist": "A laughing elf shield maker who beats bronze like a drum and cheers up the whole forge.",
+  "personality": "cheerful, loud, tireless, generous",
+  "expression": "wide open laugh, bright eyes",
+  "face": "sun-bronzed skin, long pointed ears with small bronze hoops, a broad square face with a heavy clean-shaven jaw, a wide nose, deep laugh lines and thick blond brows, bright blue eyes, a wild yellow-blond head of hair standing in big uneven spikes",
+  "body": "bara",
+  "bodyText": "massive bara build, huge chest, sculpted abs, boulder shoulders and thick bare thighs, sun-bronzed skin",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "harness strap over a bare torso",
+  "clothes": "bare chest and abs, one broad burnt-orange leather strap studded with bronze discs running from the left shoulder to the right hip, short tight burnt-orange wool breeches ending high on the thigh, a wide bronze-plated belt with nothing hanging from it, sky-blue cloth wraps on both forearms, sturdy bronze-capped brown boots with sky-blue socks folded over the top",
+  "palette": [
+   [
+    "burnt orange",
+    "#d9682a"
+   ],
+   [
+    "bronze",
+    "#a97a3d"
+   ],
+   [
+    "sky",
+    "#93cbe8"
+   ]
+  ],
+  "kit": "a round-faced planishing hammer and a large half-shaped bronze shield disc",
+  "variant": "planishing hammer",
+  "work": "Smithing: beats out and repairs bronze shields in the armoury",
+  "lowerGarment": "short tight burnt-orange wool breeches ending high on the thigh"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-5",
+  "name": "Elf kettle mender",
+  "archetypeFamily": "gentle giant",
+  "twist": "A large, gentle elf pot mender who fixes village kettles and hums softly at the anvil.",
+  "personality": "gentle, patient, kind, unhurried",
+  "expression": "soft, warm smile",
+  "face": "warm brown skin, long pointed ears half showing through his hair, a wide, full-cheeked face with a broad rounded nose and heavy soft brows, gentle honey eyes, long loose dark brown curls falling past his shoulders, a short full dark brown beard",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy chest, thick arms and wide back, warm brown skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest and belly, sleeveless",
+  "clothes": "sleeveless indigo linen work shirt, unlaced all the way down and hanging open at the sides, cut off at the waist, baring the chest and round belly, pale wheat lacing cords and a pale wheat kerchief around the neck, snug warm brown wool trousers sitting low under the belly, a pale wheat rope belt knotted at the side with nothing hanging from it, kettle-copper wrist cuffs, worn brown boots",
+  "palette": [
+   [
+    "indigo",
+    "#3a3f86"
+   ],
+   [
+    "kettle copper",
+    "#c9764a"
+   ],
+   [
+    "pale wheat",
+    "#ead7a6"
+   ]
+  ],
+  "kit": "a small tinker's hammer and a round dented copper kettle with a fresh riveted patch",
+  "variant": "tinker's hammer",
+  "work": "Smithing: mends kettles, pots and pans at the forge",
+  "lowerGarment": "snug warm brown wool trousers sitting low under the belly"
+ }
+]

@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-1",
+  "name": "Desert veil-weaver thrall",
+  "archetypeFamily": "femme fatale",
+  "twist": "A velvet-voiced Desert veil weaver who wins small favours with one slow smile.",
+  "personality": "alluring, patient, observant, smooth",
+  "expression": "a slow, knowing half-smile under heavy lids",
+  "face": "a Desert face: warm brown skin, long glossy black hair centre-parted and falling straight past the shoulders, kohl-lined almond amber eyes, a high-bridged nose, full dark lips, a small gold stud in one nostril",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, smooth warm brown arms and shoulders",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "sheath dress",
+  "clothes": "a faded indigo silk dress moulded from a draped cowl neck down to the knee, long sheer silver-grey gauze sleeves, a torn rose-dust gauze veil hanging from the shoulders down the back, bare brown calves and sandals",
+  "palette": [
+   [
+    "faded indigo",
+    "#3f4a73"
+   ],
+   [
+    "silver grey",
+    "#b7b8bc"
+   ],
+   [
+    "rose dust",
+    "#b98a8c"
+   ]
+  ],
+  "kit": "a bolt of sheer silver-grey gauze",
+  "variant": "sheer gauze bolt",
+  "work": "Tailoring: weaving fine veils and gauze at the loom room",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Charmer",
+  "before": "A veil weaver for a desert merchant's harem house",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A fine plain cord tied round her left wrist.",
+  "jobPiece": "a bolt of sheer gauze",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-2",
+  "name": "Island sail-stitcher thrall",
+  "archetypeFamily": "airhead",
+  "twist": "A happy Island sail stitcher who hums over the canvas and smiles at everyone.",
+  "personality": "cheerful, dreamy, warm, easily distracted",
+  "expression": "a wide sunny smile, eyes a little far away",
+  "face": "a Polynesian islander face: sun-tanned golden-brown skin, long sun-bleached light-brown waves with a white flower tucked behind one ear, round dreamy brown eyes, a broad soft nose, full cheeks and a dimple",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, tanned bare midriff, shoulders and legs",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a halter top cut from cream sailcloth scraps and laced at the front with sail cord, a short dull-blue canvas wrap skirt with a grommeted edge tied with rope over short shorts, midriff and legs bare, a washed-yellow rag knotted at one hip",
+  "palette": [
+   [
+    "sailcloth",
+    "#ddd2b8"
+   ],
+   [
+    "dull blue",
+    "#6a7f99"
+   ],
+   [
+    "washed yellow",
+    "#d3bf74"
+   ]
+  ],
+  "kit": "a leather sailmaker's palm on one hand and a long sail needle with waxed thread",
+  "variant": "sailmaker's palm and needle",
+  "work": "Tailoring: stitching and patching sails and canvas",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Cheerful survivor",
+  "before": "A sail stitcher in a busy island harbour",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "light",
+  "restraint": "A rough rawhide cord collar tied snug at her throat, its front smooth and plain all the way round.",
+  "jobPiece": "a sailmaker's palm and needle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-3",
+  "name": "Tribal loom-mistress thrall",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A strict Tribal loom mistress who weaves striped cloth perfectly and expects the same of everyone.",
+  "personality": "strict, exacting, hardworking, fair, proud",
+  "expression": "a stern, level stare, lips pressed firm",
+  "face": "a Tribal face: deep brown skin, black hair in a tall braided crown, stern dark eyes under straight brows, high sculpted cheekbones, a broad nose, a long elegant neck",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle, bare deep brown arms and one bare shoulder",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a narrow ochre-and-faded-indigo striped wrap dress of her own weaving, knotted over one shoulder and wound snug to the calf, a flat bone-white cloth girdle wound twice round the waist, arms bare",
+  "palette": [
+   [
+    "ochre",
+    "#a9803f"
+   ],
+   [
+    "faded indigo",
+    "#4c5876"
+   ],
+   [
+    "bone",
+    "#ddd3be"
+   ]
+  ],
+  "kit": "a polished wooden loom shuttle wound with striped thread",
+  "variant": "loom shuttle",
+  "work": "Tailoring: weaving striped cloth at the looms and overseeing the weavers",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Earnest worker",
+  "before": "The head weaver of her village's cloth hall",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "Her ankles chained together with a short dark iron chain between rough iron ankle cuffs, and a riveted iron collar round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a wooden loom shuttle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-4",
+  "name": "Indian zari-embroiderer thrall",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "An easy-going Indian zari embroiderer who stitches gold thread at her own slow pace and laughs off every hurry.",
+  "personality": "relaxed, unhurried, good-humoured, untroubled",
+  "expression": "a drowsy, contented smile, half-closed eyes",
+  "face": "an Indian face: warm tanned skin, long loose black hair slipping from a sagging bun, sleepy heavy-lidded brown eyes, a softly rounded nose, full lips, thick dark brows",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, a strip of tanned midriff and soft tanned arms",
+  "mark": "",
+  "heightCm": 160,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a washed-rose cotton blouse with short sleeves, tied in a knot below a deep V-neck that shows cleavage, a long gathered linen skirt with a frayed faded-saffron border, a strip of midriff bare",
+  "palette": [
+   [
+    "washed rose",
+    "#c68f8f"
+   ],
+   [
+    "linen",
+    "#dcd1b9"
+   ],
+   [
+    "faded saffron",
+    "#caa055"
+   ]
+  ],
+  "kit": "a round wooden embroidery hoop with half-finished gold-thread work",
+  "variant": "embroidery hoop",
+  "work": "Tailoring: gold-thread embroidery on cloth and trims",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Unruffled",
+  "before": "A zari embroiderer in a bazaar workshop",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "an embroidery hoop",
+  "keepsake": "a faded saffron thread anklet"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-5",
+  "name": "Mediterranean purple-dyer thrall",
+  "archetypeFamily": "yandere",
+  "twist": "A devoted Mediterranean purple dyer who works only to please her master and resents her other servants.",
+  "personality": "devoted, intense, jealous, diligent",
+  "expression": "a sweet, fixed smile with an intent, unblinking stare",
+  "face": "a Mediterranean face: light olive skin, long black ringlets falling past the shoulders, intent dark brown eyes under arched brows, a straight Grecian nose, a soft pointed chin",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, olive shoulders, forearms and hands stained purple with dye",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced corset gown",
+  "clothes": "a faded wine satin corset-bodice laced tight down both sides, square neckline, bare shoulders, a straight narrow ankle skirt with a dye-purple stained hem, tarnished gold piping on the bodice edge",
+  "palette": [
+   [
+    "faded wine",
+    "#6e3448"
+   ],
+   [
+    "dye purple",
+    "#6a4a7d"
+   ],
+   [
+    "tarnished gold",
+    "#a98d4e"
+   ]
+  ],
+  "kit": "a wooden dye stick wrapped with a purple-stained cloth",
+  "variant": "dye stick",
+  "work": "Tailoring: dyeing cloth purple at the dye vats",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "western",
+  "disposition": "Obsessive",
+  "before": "A purple dyer for a coastal merchant house",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A hinged iron collar, its front smooth and plain all the way round, with a left iron wrist cuff and a right iron wrist cuff each chained up close beneath it, and rough iron fetters on both ankles joined by a short chain.",
+  "jobPiece": "a dye-stained cloth on a stick",
+  "keepsake": ""
+ }
+]

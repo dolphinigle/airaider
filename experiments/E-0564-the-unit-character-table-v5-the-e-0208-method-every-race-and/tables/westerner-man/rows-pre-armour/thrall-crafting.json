@@ -1,0 +1,244 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-1",
+  "name": "European staircase-builder thrall",
+  "archetypeFamily": "craftsman",
+  "twist": "A proud European staircase builder who shapes every step by hand and respects honest timber.",
+  "personality": "proud, hardworking, honest, steady",
+  "expression": "a focused, quietly satisfied look with a small closed smile",
+  "face": "a handsome European face with fair skin, light chestnut hair swept to one side, a full short beard, a straight strong nose, warm brown-hazel eyes with light creases at the corners, a carpenter's pencil tucked behind one pierced ear",
+  "body": "bara",
+  "bodyText": "massive sculpted build, thick arms and forearms, broad heavy chest, hard defined abs, fair skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug quilted work jacket",
+  "clothes": "a snug, waist-length quilted work jacket in faded spruce blue-green, stitched in wide diamonds and pulled close over the chest and arms, closed with four carved wooden toggles, pale padding showing at the worn shoulder seams, its collar open on a sawdust-coloured shirt with a breast pocket, fitted oak-brown corduroy trousers mended at both knees, scuffed ankle boots",
+  "palette": [
+   [
+    "faded spruce",
+    "#527068"
+   ],
+   [
+    "oak",
+    "#93703f"
+   ],
+   [
+    "sawdust",
+    "#d6c08e"
+   ]
+  ],
+  "kit": "a wooden block plane with a worn steel blade",
+  "variant": "block plane",
+  "work": "Crafting: planes planks and builds stairs, steps and railings in the woodworking shop",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Earnest worker",
+  "before": "A master builder of staircases for town houses",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rawhide collar sits close round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a wooden block plane",
+  "keepsake": "a folding brass rule with plain notches, tucked in his shirt pocket"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-2",
+  "name": "European frame-carver thrall",
+  "archetypeFamily": "aesthete",
+  "twist": "A refined European frame carver who suffers through ugly days and still carves beautiful flowers.",
+  "personality": "refined, dramatic, sensitive, dedicated",
+  "expression": "a long-suffering, elegant look with lifted brows and parted lips",
+  "face": "a beautiful European face with fair, pale skin, dark gold hair in long loose waves past the shoulders, violet-grey eyes under long lashes, high fine cheekbones, a slender nose and a full lower lip, clean-shaven",
+  "body": "lean",
+  "bodyText": "lean, graceful build with neat light muscle, a narrow waist, long legs and fine strong hands, fair pale skin",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced velvet doublet and hose",
+  "clothes": "a dusty-mauve velvet doublet laced tight down the front from collarbone to hip, rubbed bare at the elbows, frayed cuffs, flaked-gold braid peeling along the seams, close cream hose with a darned knee, worn soft mauve shoes",
+  "palette": [
+   [
+    "dusty mauve",
+    "#8f6a80"
+   ],
+   [
+    "cream",
+    "#dccfb4"
+   ],
+   [
+    "flaked gold",
+    "#bd9d57"
+   ]
+  ],
+  "kit": "a fine carving gouge with a slim pearwood handle",
+  "variant": "carving gouge",
+  "work": "Crafting: carves flowers and leaves into picture frames and wooden panels in the woodworking shop",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Dramatic",
+  "before": "A carver of gilded picture frames for noble galleries",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A slim, dark iron collar circles his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a fine carving gouge",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-3",
+  "name": "Roman oar-maker thrall",
+  "archetypeFamily": "golden himbo",
+  "twist": "A cheerful, simple Roman oar maker who loves hard work and smiles at every order.",
+  "personality": "cheerful, simple, obedient, hardworking",
+  "expression": "a wide, sunny, dimpled grin",
+  "face": "a handsome Roman face with fair skin and a golden glow, thick sun-gold curls, light blue eyes, a straight classical nose, a broad square jaw, deep dimples, clean-shaven",
+  "body": "hunk",
+  "bodyText": "tall, muscular build with wide rower's shoulders, a full chest, tight abs and strong thighs, fair skin with a golden glow",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "bare chest and bare legs, tight sea-washed blue short trousers with a frayed hem and one ash-wood-pale patch on the thigh, a rope-tan cloth waistband knotted flat at the hip with nothing hanging from it, bare feet",
+  "palette": [
+   [
+    "sea-washed blue",
+    "#6c8da0"
+   ],
+   [
+    "rope tan",
+    "#b89c6e"
+   ],
+   [
+    "ash wood",
+    "#d3c19a"
+   ]
+  ],
+  "kit": "a half-carved ash-wood oar with a rough blade, no taller than his shoulder",
+  "variant": "half-carved oar",
+  "work": "Crafting: shapes oars, poles and planks in the woodworking shop",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Docile",
+  "before": "An oar maker in a galley shipyard",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a half-carved oar",
+  "keepsake": "",
+  "lowerGarment": "tight sea-washed blue short trousers"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-4",
+  "name": "European forest-clansman thrall",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A wild European forest clansman who carves axe handles and snarls at whoever steps too close.",
+  "personality": "wild, menacing, proud, stubborn",
+  "expression": "a low, threatening snarl under lowered brows",
+  "face": "a rugged, handsome European face with fair, ruddy skin, flame-brown hair in a topknot over loose lengths, a long thick beard in one heavy braid, pale green eyes, heavy brows, a broad nose and wide cheekbones",
+  "body": "bear",
+  "bodyText": "huge, heavy build with thick arms, a deep chest and a big solid belly, fair ruddy skin, woad-blue spiral tattoos over one shoulder and down that side of the chest",
+  "mark": "tattoo: woad-blue spirals over one shoulder and chest",
+  "heightCm": 189,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a shaggy bark-brown blanket vest without ties, hanging wide open over the bare chest and belly, woad-blue stitching round the armholes, tight lichen-grey hide trousers torn at one knee, a plain cord belt with nothing hanging from it, rag-bound feet",
+  "palette": [
+   [
+    "bark brown",
+    "#5e4632"
+   ],
+   [
+    "woad blue",
+    "#3f5c78"
+   ],
+   [
+    "lichen",
+    "#9a9b78"
+   ]
+  ],
+  "kit": "an unfinished ash axe haft, roughly carved, with no axe head",
+  "variant": "unfinished axe haft",
+  "work": "Crafting: carves axe hafts, tool handles and wooden pegs in the woodworking shop",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Menacing",
+  "before": "A forest clansman who carved his clan's axe handles",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A rough rawhide harness joined by dark iron rings crosses his bare chest and frames his heavy shoulders, a thick iron cuff bites into each wrist, and a weighted iron collar sits low on his neck.",
+  "jobPiece": "an unfinished axe haft",
+  "keepsake": "",
+  "lowerGarment": "tight lichen-grey hide trousers"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-5",
+  "name": "European pipe-carver thrall",
+  "archetypeFamily": "cool guy",
+  "twist": "A relaxed European pipe carver who works at his own rhythm and never raises his voice.",
+  "personality": "relaxed, calm, confident, quiet",
+  "expression": "a cool half-lidded gaze with a faint one-sided smile",
+  "face": "a handsome European face with fair skin, straight black hair falling to the shoulders, half-lidded grey eyes, light stubble along a long firm jaw, straight dark brows and a narrow high-bridged nose",
+  "body": "bara",
+  "bodyText": "big, powerful build with a thick sculpted chest, hard cut abs, wide shoulders and heavy arms, fair skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutouts, lattice-laced open sides",
+  "clothes": "a worn faded-forest wool waistcoat closed to a round neck, with a small breast pocket, its two sides cut away from armpit to hip and held together only by wide lattices of smoke-grey lacing over the bare ribs and waist, arms bare, slim tobacco-brown trousers rubbed pale at the knees, old low brown boots",
+  "palette": [
+   [
+    "faded forest",
+    "#4c634a"
+   ],
+   [
+    "tobacco",
+    "#7d5a3a"
+   ],
+   [
+    "smoke grey",
+    "#a8a59c"
+   ]
+  ],
+  "kit": "a small whittling knife with a short blade and a plain wooden handle",
+  "variant": "whittling knife",
+  "work": "Crafting: whittles pipes, spoons, cups and bowls in the woodworking shop",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Unruffled",
+  "before": "A pipe carver with a small market-town shop",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A dark iron cuff sits on each wrist, joined by a slack chain that hangs across the front of his waistcoat, and a flat iron collar circles his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a small whittling knife",
+  "keepsake": "a small briar pipe, unlit, tucked in his waistcoat pocket"
+ }
+]

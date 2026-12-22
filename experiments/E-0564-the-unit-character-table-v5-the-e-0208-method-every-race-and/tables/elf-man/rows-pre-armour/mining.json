@@ -1,0 +1,188 @@
+[
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-1",
+  "name": "Elf tunnel-rescue digger",
+  "archetypeFamily": "penitent",
+  "twist": "A remorseful elf who once buried a rival's tunnel and now digs trapped miners free.",
+  "personality": "remorseful, selfless, quiet, tireless",
+  "expression": "sorrowful, steady gaze with a slightly lowered brow",
+  "face": "ash-grey skin, long pointed ears, dark grey hair in a rough uneven crop, short dark stubble along a square jaw, sorrowful violet eyes under heavy straight brows, hollow cheeks and a straight narrow nose",
+  "body": "hunk",
+  "bodyText": "broad-shouldered muscular build with a firm chest, defined abs and strong forearms, ash-grey skin dulled with pale rock dust",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with ragged cut-off trousers",
+  "clothes": "bare dusty chest, a heavy dull-ochre rope wound three times around the waist as a belt, torn ash-grey canvas trousers cut off ragged at the knee, dried-wine cloth wraps on both forearms, bare calves and worn dark wine leather ankle boots",
+  "palette": [
+   [
+    "ash grey",
+    "#77746f"
+   ],
+   [
+    "dull ochre",
+    "#b98a3c"
+   ],
+   [
+    "dried wine",
+    "#5e2630"
+   ]
+  ],
+  "kit": "a short-handled iron pick and a thick coil of ochre rescue rope",
+  "variant": "short rescue pick",
+  "work": "Mining: clears fallen rock and reopens blocked ore tunnels in the mine"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-2",
+  "name": "Elf master marble cutter",
+  "archetypeFamily": "craftsman",
+  "twist": "A proud elf marble cutter who reads each stone carefully and splits it with one clean blow.",
+  "personality": "proud, exacting, patient, dignified",
+  "expression": "a composed, appraising look with a faint satisfied smile",
+  "face": "fair skin with fine lines at the eyes, long pointed ears, white-blond hair combed back and tied at the nape, a trimmed white-blond moustache and short pointed beard, clear grey eyes, a long aquiline nose and high cheekbones",
+  "body": "mature",
+  "bodyText": "a fit older man's build, solid chest, thick working shoulders and strong wrists, a trim waist, fair skin",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted doublet with leather sleeves",
+  "clothes": "rose-marble linen doublet buttoned close over the chest and waist, thick moss-green leather sleeves laced on at the shoulders and tight over the arms, a moss-green neckcloth, snug violet-grey breeches, violet-grey leather boots to the knee",
+  "palette": [
+   [
+    "rose marble",
+    "#e3b9b4"
+   ],
+   [
+    "veined violet",
+    "#6f6a92"
+   ],
+   [
+    "moss vein",
+    "#8fa05c"
+   ]
+  ],
+  "kit": "a round-headed stone mallet and a set of iron splitting wedges",
+  "variant": "mallet and wedges",
+  "work": "Mining: splits and squares marble blocks in the quarry"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-3",
+  "name": "Elf mine engineer",
+  "archetypeFamily": "genius scientist",
+  "twist": "A brilliant elf mine engineer who designs pumps and tunnel props and tests each one himself.",
+  "personality": "brilliant, focused, bold, restless",
+  "expression": "a quick, confident half-smile with sharp, measuring eyes",
+  "face": "long pointed elf ears, light golden skin, a clean-cut handsome adult face with a straight nose, high angular cheekbones and a firm clean-shaven chin, sharp bright green eyes under thin straight brows, short dark auburn hair swept up off the forehead with a pair of round brass goggles pushed up into it",
+  "body": "hunk",
+  "bodyText": "tall and well-built with broad shoulders, a firm muscular chest, defined abs and strong arms, light golden skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "tool harness over a bare torso",
+  "clothes": "a deep-plum leather tool harness crossing his bare chest and back, fastened at the breastbone by a large round bright brass buckle, small brass-riveted loops for tools along the straps, pale ice-blue cloth wraps around both forearms, fitted deep-plum wool breeches tucked into tall dark plum laced work boots",
+  "palette": [
+   [
+    "deep plum",
+    "#4a2238"
+   ],
+   [
+    "bright brass",
+    "#e0c040"
+   ],
+   [
+    "pale ice blue",
+    "#b8dcef"
+   ]
+  ],
+  "kit": "a brass survey compass with a hinged lid and a long iron pump wrench with a deep-plum leather-wrapped grip",
+  "variant": "survey compass and pump wrench",
+  "work": "Mining: designs and builds the mine's water pumps and timber tunnel props"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-4",
+  "name": "Elf gem miner",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold elf gem miner who digs for whoever pays best and keeps his eyes on the stones.",
+  "personality": "cold, calculating, patient, self-serving",
+  "expression": "a flat, unsmiling look with cool, appraising eyes",
+  "face": "long pointed elf ears, fair skin with freckles across the nose and cheeks, a broad heavy adult face with a wide jaw, a straight blunt nose and a heavy brow, cold pale blue eyes under thick low brows, thick sandy-brown hair pulled back and tied at the nape, a short neat sandy-brown beard",
+  "body": "bear",
+  "bodyText": "big and heavy with broad thick shoulders, thick arms, a wide chest and a solid round belly over strong muscle, fair freckled skin",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open vest over a bare chest and belly",
+  "clothes": "a sleeveless slate-indigo leather vest hanging open over his bare chest and belly, its edges stitched in quartz-white thread, a broad dark indigo belt set with rows of small white quartz studs, loose ochre-dust canvas work trousers, heavy indigo-brown leather boots to mid-calf",
+  "palette": [
+   [
+    "slate indigo",
+    "#39406a"
+   ],
+   [
+    "quartz white",
+    "#e6e8ea"
+   ],
+   [
+    "ochre dust",
+    "#b8893a"
+   ]
+  ],
+  "kit": "a short steel gem pick with a narrow point and a small hooded brass lantern",
+  "variant": "gem pick",
+  "work": "Mining: digs out gemstones and sorts them by quality at the mine"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-5",
+  "name": "Elf cave-in tunneller",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A fiery elf tunneller who runs toward every cave-in and digs until everyone is safe.",
+  "personality": "fiery, brave, loud, loyal, stubborn",
+  "expression": "a bold, determined grin with blazing eyes",
+  "face": "warm tanned skin, long pointed ears, spiky crimson hair pushed up by a stone-coloured cloth headband, bright orange eyes, thick crimson brows, a short straight nose, a strong clean-shaven jaw and a wide mouth",
+  "body": "hunk",
+  "bodyText": "compact, powerful build with a full chest, hard abs, rounded shoulders and strong thighs, warm tanned skin",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "belly window, cropped padded jacket",
+  "clothes": "a cropped signal-red padded miner's jacket ending at the ribs, buckled straight across the chest with two broad stone-coloured straps, thick stone-coloured shoulder pads, a low stand collar open at the throat, long sleeves with stone cuffs, the whole midriff and hard abs bare, a plain navy leather belt with nothing hanging from it, tight dark navy wool trousers, red-laced navy work boots",
+  "palette": [
+   [
+    "signal red",
+    "#d2352b"
+   ],
+   [
+    "stone",
+    "#a69c8c"
+   ],
+   [
+    "dark navy",
+    "#20304f"
+   ]
+  ],
+  "kit": "a heavy double-headed iron mattock with a red-wrapped grip",
+  "variant": "double-headed mattock",
+  "work": "Mining: drives new tunnels through rock and sets the timber props",
+  "lowerGarment": "tight dark navy wool trousers"
+ }
+]

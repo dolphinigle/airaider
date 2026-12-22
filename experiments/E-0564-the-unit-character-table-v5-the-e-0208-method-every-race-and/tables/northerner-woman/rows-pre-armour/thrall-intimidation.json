@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-1",
+  "name": "Nordic whaling-mate thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "A scowling Nordic whaling mate who frightens every newcomer and quietly feeds and shields the sick captives.",
+  "personality": "gruff, fierce, protective, secretly kind",
+  "expression": "a hard scowl with a threatening glare",
+  "face": "a Nordic adult woman's face, weathered fair skin, high broad cheekbones, a strong straight nose and a firm jaw; a long healed slash scar from the brow across the cheek to the jaw; glaring ice-blue eyes under heavy pale-red brows; pale red long hair roped into thick sea braids",
+  "body": "athletic",
+  "bodyText": "toned, hard-working muscle, firm broad shoulders, defined arms, a flat strong stomach and strong thighs; weathered fair skin on the arms and shoulders",
+  "mark": "face scar: a long healed slash from the brow across the cheek to the jaw",
+  "heightCm": 177,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug sleeveless tar-black canvas vest closed up the front with sailcloth ties, its straps knotted across the back, arms and shoulders bare; close-fitting dull sea-blue seaman's breeches, frayed below the knee and patched with sailcloth; strips of sailcloth wrapped round the feet and ankles",
+  "palette": [
+   [
+    "tar black",
+    "#37373A"
+   ],
+   [
+    "sailcloth",
+    "#C0B59C"
+   ],
+   [
+    "dull sea blue",
+    "#4E6B7E"
+   ]
+  ],
+  "kit": "a heavy tarred rope's end with a thick knot",
+  "variant": "knotted rope's end",
+  "work": "Intimidation: keeps order among new captives for the thrall master",
+  "heritage": "nordic",
+  "skin": "fair, weathered",
+  "dress": "northern",
+  "disposition": "Menacing",
+  "before": "The first mate of a northern whaling ship",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit, crossing at an iron ring between her shoulder blades, and a broad iron collar with short blunt spikes sits round her neck.",
+  "jobPiece": "a heavy knotted rope's end",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-2",
+  "name": "Slavic questioner thrall",
+  "archetypeFamily": "femme fatale",
+  "twist": "A silken Slavic questioner whose quiet voice is feared more than any shouting guard.",
+  "personality": "composed, seductive, perceptive, patient",
+  "expression": "a faint, knowing smile under half-closed eyes",
+  "face": "a Slavic adult woman's face, snow-pale skin, high wide cheekbones, a slim nose and a full dark-rose mouth; half-closed grey eyes with long black lashes and fine arched brows; jet-black hair in a smooth low chignon, one loose lock falling beside the cheek; small garnet ear studs",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a clear waist, wide hips and soft strong thighs; smooth snow-pale skin on the hands and throat",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "tight coat-dress",
+  "clothes": "a long-sleeved, ankle-length coat-dress of faded midnight velvet, skintight from shoulder to knee, hooked down the front to a low standing collar; the velvet cracked and rubbed pale at the elbows and seams, edged in worn dull-garnet piping; a narrow kick slit at the hem showing pale-ash stockings and scuffed black ankle boots",
+  "palette": [
+   [
+    "faded midnight",
+    "#30344F"
+   ],
+   [
+    "pale ash",
+    "#B9B4AE"
+   ],
+   [
+    "dull garnet",
+    "#7C3440"
+   ]
+  ],
+  "kit": "a small iron candle lantern, unlit",
+  "variant": "candle lantern",
+  "work": "Intimidation: questions new captives for the thrall master",
+  "heritage": "slavic",
+  "skin": "fair, snow-pale",
+  "dress": "western",
+  "disposition": "Unruffled",
+  "before": "A questioner at a grand duke's court",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A slender dark iron collar sits round her neck over the dress collar, its front smooth and plain all the way round.",
+  "jobPiece": "an unlit iron candle lantern",
+  "keepsake": "a pair of small garnet ear studs"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-3",
+  "name": "Nordic reindeer-rustler thrall",
+  "archetypeFamily": "delinquent",
+  "twist": "A rowdy Nordic reindeer rustler who sneers at overseers and teaches captives to stand tall.",
+  "personality": "rowdy, defiant, bold, loyal to her own",
+  "expression": "an angry, mocking sneer with a crooked grin",
+  "face": "a Nordic adult woman's face, ruddy fair skin thick with freckles, broad cheekbones, a short straight nose and a wide crooked grin; bold blue eyes under thick fair brows; bleached white-blond hair, one side shaved close and the rest in a long sweep over the other side",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips and firm legs; ruddy fair skin with freckles over the shoulders, chest and bare midriff",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a ragged reindeer-brown fur bandeau tied firmly at the back, shoulders and midriff bare; a short, uneven reindeer-hide skirt with a fringed hem, belted with a strip of faded cobalt cloth over close snow-grey wool shorts; thighs bare, shins wrapped in snow-grey wool and cobalt cord above rough hide shoes",
+  "palette": [
+   [
+    "reindeer brown",
+    "#7B6550"
+   ],
+   [
+    "snow grey",
+    "#C9C6BE"
+   ],
+   [
+    "faded cobalt",
+    "#41608C"
+   ]
+  ],
+  "kit": "a plain ash-wood quarterstaff, shoulder-high",
+  "variant": "wooden quarterstaff",
+  "work": "Intimidation: trains captives to hold their ground in the Training Pit",
+  "heritage": "nordic",
+  "skin": "fair, ruddy and freckled",
+  "dress": "northern",
+  "disposition": "Defiant",
+  "before": "A reindeer rustler who raided rich herds",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "middle",
+  "restraint": "Rough iron manacles joined by a chain hold her wrists, and a hinged iron collar sits round her neck with a short broken chain hanging from its front.",
+  "jobPiece": "a shoulder-high wooden quarterstaff",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-4",
+  "name": "Slavic fairground-strongwoman thrall",
+  "archetypeFamily": "airhead",
+  "twist": "A smiling Slavic fairground strongwoman who bends iron bars happily and frightens captives without meaning to.",
+  "personality": "cheerful, gentle, trusting, a little slow to notice",
+  "expression": "a wide, sunny, untroubled smile",
+  "face": "a Slavic adult woman's face, fair glowing skin, wide rounded cheekbones, a slightly upturned nose and full smiling lips; cheerful sky-blue eyes under soft fair brows; thick buttery-blond hair in a big loose topknot with strands falling round the neck",
+  "body": "voluptuous",
+  "bodyText": "tall and powerful, a very full bust, wide hips, thick strong thighs, big rounded shoulders and strong arms under soft curves; fair glowing skin on the bare arms, midriff and legs",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "two-piece",
+  "clothes": "a sturdy sleeveless cropped top in faded circus-red and old-cream stripes, wide-strapped and laced up the front, showing the midriff; matching short striped trunks, darned at the seams, under a broad cracked brown hide strongwoman's belt with a dull iron buckle; bare thighs and cracked brown knee boots",
+  "palette": [
+   [
+    "faded circus red",
+    "#B04C44"
+   ],
+   [
+    "old cream",
+    "#DED0B2"
+   ],
+   [
+    "belt brown",
+    "#6A4C38"
+   ]
+  ],
+  "kit": "a thick iron bar bent into a curve",
+  "variant": "bent iron bar",
+  "work": "Intimidation: overawes new captives for the thrall master with her strength",
+  "heritage": "slavic",
+  "skin": "fair, glowing",
+  "dress": "western",
+  "disposition": "Docile",
+  "before": "A strongwoman in a travelling fair",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin, loose rough-hide collar tied with cord rests low round her neck.",
+  "jobPiece": "a bent iron bar",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-5",
+  "name": "Nordic tribunal-officer thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A frost-cold Nordic tribunal officer who states each rule once and never raises her voice.",
+  "personality": "cold, exact, controlled, fair",
+  "expression": "a still, emotionless face with a piercing stare",
+  "face": "a Nordic adult woman's face, pale marble skin, high sharp cheekbones, a long straight nose and thin even lips; piercing pale blue eyes under straight silver brows; silver-white hair in a severe, perfectly straight shoulder-length cut with a centre parting",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle and an upright back; pale marble skin on the hands and neck",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted officer's tunic",
+  "clothes": "a threadbare faded-black wool tribunal tunic, fitted at the waist, with a high collar, chalk-white facings and two rows of tarnished buttons, some missing; a steel-blue cloth sash round the waist; a long faded-black pleated skirt, darned near the hem, over scuffed black boots",
+  "palette": [
+   [
+    "faded black",
+    "#35363B"
+   ],
+   [
+    "chalk white",
+    "#D9D6CF"
+   ],
+   [
+    "steel blue",
+    "#61738A"
+   ]
+  ],
+  "kit": "a short dark wooden officer's baton with a plain steel cap",
+  "variant": "officer's baton",
+  "work": "Intimidation: drills new captives in the household rules for the thrall master",
+  "heritage": "nordic",
+  "skin": "fair, marble-pale",
+  "dress": "northern",
+  "disposition": "Cold",
+  "before": "An officer of a northern military tribunal",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a short wooden baton",
+  "keepsake": ""
+ }
+]

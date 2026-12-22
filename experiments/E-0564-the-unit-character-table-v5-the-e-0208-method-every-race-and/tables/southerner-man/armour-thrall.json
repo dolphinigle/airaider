@@ -1,0 +1,296 @@
+[
+ {
+  "id": "thrall-athletics-2",
+  "name": "Tribal water-carrier thrall",
+  "twist": "A silent Tribal water carrier who walks the long path all day without a word.",
+  "job": "Athletics (top skill of a thrall)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "hide chest plates over bare skin",
+   "clothes": "cracked old hide chest plates hung on one strap over a bare brown shoulder, a faded ochre waistcloth wrapped to the knee, bone-white cloth bound round both shins",
+   "palette": [
+    [
+     "faded ochre",
+     "#b0874a"
+    ],
+    [
+     "cracked hide",
+     "#6b4a33"
+    ],
+    [
+     "bone white",
+     "#e0d6c0"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A single plaited grass cord is tied round his left wrist."
+  },
+  "after": {
+   "clothingFamily": "revealing",
+   "clothingSubtype": "hide chest plates over bare skin",
+   "clothes": "cracked old hide chest plates hung on one strap over a bare brown shoulder, a faded ochre waistcloth wrapped to the knee, bone-white cloth bound round both shins",
+   "palette": [
+    [
+     "faded ochre",
+     "#b0874a"
+    ],
+    [
+     "cracked hide",
+     "#6b4a33"
+    ],
+    [
+     "bone white",
+     "#e0d6c0"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A single plaited grass cord is tied round his left wrist."
+  }
+ },
+ {
+  "id": "thrall-negotiation-3",
+  "name": "Desert market-broker thrall",
+  "twist": "A cold Desert market broker who priced lives for coin and shrugs at his own price.",
+  "job": "Negotiation (top skill of a thrall)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "sleeveless lamellar",
+   "clothes": "short sleeveless dull-bronze lamellar cuirass ending at the ribs, many plates dented and laced with faded black cord, bare arms, fitted dark charcoal trousers, plain black cloth belt with nothing hanging from it, worn sand-coloured boots",
+   "palette": [
+    [
+     "dull bronze",
+     "#8f6f3e"
+    ],
+    [
+     "faded black",
+     "#2e2c2b"
+    ],
+    [
+     "sand",
+     "#c5ae86"
+    ]
+   ],
+   "lowerGarment": "fitted dark charcoal trousers",
+   "restraint": "A rough dark iron chain winds several times round his chest and upper arms, pinning his arms to his sides, and a heavy iron collar rings his neck."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "half-plate, sleeveless desert four-plate cuirass with an eight-sided front over mail, southern dress",
+   "clothes": "a worn desert four-plate cuirass, one tall eight-sided dull-bronze plate covering his chest and hard flat stomach down to the waist, scratched and dented inside a plain raised rim, joined by short hide straps to a smaller plate under each arm and one on the back and buckled shut at both sides, over a close sleeveless vest of faded-black mail that ends at the waist, sand-coloured padding rolled at the neck and armholes, bare arms, fitted dark charcoal trousers, a plain black cloth belt with nothing hanging from it, worn sand-coloured boots",
+   "palette": [
+    [
+     "dull bronze",
+     "#8f6f3e"
+    ],
+    [
+     "faded black",
+     "#2e2c2b"
+    ],
+    [
+     "sand",
+     "#c5ae86"
+    ]
+   ],
+   "lowerGarment": "fitted dark charcoal trousers",
+   "restraint": "A rough dark iron chain winds several times round his chest and upper arms, pinning his arms to his sides, and a heavy iron collar rings his neck."
+  }
+ },
+ {
+  "id": "thrall-melee-2",
+  "name": "Mediterranean trident fighter thrall",
+  "twist": "A cocky Mediterranean trident fighter who grins at the stands and spits at the master's box.",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "one-shouldered armour",
+   "clothes": "a dented bronze shoulder guard and arm plate on his right side strapped across a bare chest with a cracked hide strap, a faded red pleated arena kilt to mid-thigh on a scuffed hide belt, bare left arm, hide sandals",
+   "palette": [
+    [
+     "dented bronze",
+     "#94733f"
+    ],
+    [
+     "faded red",
+     "#9b3e38"
+    ],
+    [
+     "worn white",
+     "#ddd7ca"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A broad flat rough dark iron collar sits close round his neck, its front smooth and plain all the way round."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "half-plate, sleeveless bronze arena cuirass with a raised octopus and one quilted sleeve, southern dress",
+   "clothes": "a battered sleeveless bronze arena cuirass, one hard breastplate and belly plate moulded to his broad chest and deep-cut abs and ending at the waist, a great octopus in raised relief spreading its curling arms across the whole front, dented and worn smooth at the edges and buckled shut at both sides with cracked hide straps, a thick worn-white quilted sleeve tied down his right arm to the wrist, his left arm bare, a faded red pleated arena kilt to mid-thigh on a scuffed hide belt, hide sandals",
+   "palette": [
+    [
+     "dented bronze",
+     "#94733f"
+    ],
+    [
+     "faded red",
+     "#9b3e38"
+    ],
+    [
+     "worn white",
+     "#ddd7ca"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A broad flat rough dark iron collar sits close round his neck, its front smooth and plain all the way round."
+  }
+ },
+ {
+  "id": "thrall-ranged-3",
+  "name": "Indian palace-archer thrall",
+  "twist": "An obedient Indian palace archer who looses arrows only at his master's word.",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "quilted coat with plates",
+   "clothes": "a dented quilted cream archer's coat set with dull steel plates over the chest and upper arms, cut to the thigh, tied with a faded orange sash, and loose cream trousers",
+   "palette": [
+    [
+     "dented steel",
+     "#7c7f84"
+    ],
+    [
+     "faded orange",
+     "#c27a40"
+    ],
+    [
+     "quilted cream",
+     "#d8ceb6"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "His wrists are bound together in front with coarse rope, the coils biting into his thick forearms."
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "quilted coat with plates",
+   "clothes": "a dented quilted cream archer's coat set with dull steel plates over the chest and upper arms, cut to the thigh, tied with a faded orange sash, and loose cream trousers",
+   "palette": [
+    [
+     "dented steel",
+     "#7c7f84"
+    ],
+    [
+     "faded orange",
+     "#c27a40"
+    ],
+    [
+     "quilted cream",
+     "#d8ceb6"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "His wrists are bound together in front with coarse rope, the coils biting into his thick forearms."
+  }
+ },
+ {
+  "id": "thrall-smithing-2",
+  "name": "Desert pattern-steel smith thrall",
+  "twist": "A hardy Desert pattern-steel smith who welcomes the hottest shifts and loves tired arms.",
+  "job": "Smithing (top skill of a thrall)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skimpy",
+   "clothingSubtype": "bare-chested with trousers, one shoulder guard",
+   "clothes": "a cracked dark hide shoulder guard strapped over his left shoulder, a bare brown chest, tight scorched black wool breeches to the calf, a plain hide belt with nothing hanging from it",
+   "palette": [
+    [
+     "cracked hide",
+     "#6e4f36"
+    ],
+    [
+     "scorched black",
+     "#2c2a29"
+    ],
+    [
+     "ember orange",
+     "#c16a35"
+    ]
+   ],
+   "lowerGarment": "tight scorched black wool breeches to the calf",
+   "restraint": "A riveted dark iron collar with a long rough chain running from its back down to the forge, a rough iron cuff on his left wrist and another on his right wrist, the cuffs biting into his flexed arms."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, battered swirl-patterned steel plate with bare forearms, southern dress",
+   "clothes": "battered old full plate of his own pattern steel, dark grey and rippled all over with pale watery swirls, a breastplate and two belly plates moulded to his huge chest and abs and buckled shut at both sides, every plate edged in worn ember-orange copper, one round shoulder plate on the right and the left one gone, dented upper arm plates and round elbow guards, the forearm plates and gauntlets long gone so his thick forearms are bare, dented thigh plates, pointed knee guards, shin plates and plated boots strapped over tight scorched black wool breeches, a plain hide belt with nothing hanging from it",
+   "palette": [
+    [
+     "pattern steel",
+     "#7b7e82"
+    ],
+    [
+     "scorched black",
+     "#2c2a29"
+    ],
+    [
+     "ember orange",
+     "#c16a35"
+    ]
+   ],
+   "lowerGarment": "tight scorched black wool breeches",
+   "restraint": "A riveted dark iron collar with a long rough chain running from its back down to the forge, a rough iron cuff on his left wrist and another on his right wrist, the cuffs biting into his flexed arms."
+  }
+ },
+ {
+  "id": "thrall-spirit-5",
+  "name": "Indian headman's-bodyguard thrall",
+  "twist": "A steadfast Indian former bodyguard to a village headman, whose elephant spirit follows his master without doubt.",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "revealing",
+   "clothingSubtype": "open chest guard coat",
+   "clothes": "a faded jade sleeveless guard coat open over the bare chest and belly, a loose saffron sash knotted at the side, tight dark brown trousers, worn hide sandals",
+   "palette": [
+    [
+     "faded jade",
+     "#5e8a76"
+    ],
+    [
+     "sash saffron",
+     "#c49a4f"
+    ],
+    [
+     "dark brown",
+     "#4a3a2f"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "His wrists roped together with rough rope, and a rawhide cord collar tied round his neck, its front smooth and plain all the way round."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "mail, sleeveless hip-length shirt with elephant-ear shoulder flaps, southern dress",
+   "clothes": "an old bodyguard's sleeveless shirt of heavy elephant-grey iron mail, rust-spotted and torn at the hem, stretched tight over his big chest and whole round belly and ending at the hips, buckled shut down the front with four wide faded jade straps, a low round neckline, two broad rounded mail flaps shaped like elephant ears lying over the shoulders above bare thick arms, a loose saffron sash knotted at the side, tight faded jade trousers, worn hide sandals",
+   "palette": [
+    [
+     "elephant-grey iron",
+     "#74767a"
+    ],
+    [
+     "faded jade",
+     "#5e8a76"
+    ],
+    [
+     "sash saffron",
+     "#c49a4f"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "His wrists roped together with rough rope, and a rawhide cord collar tied round his neck, its front smooth and plain all the way round."
+  }
+ }
+]

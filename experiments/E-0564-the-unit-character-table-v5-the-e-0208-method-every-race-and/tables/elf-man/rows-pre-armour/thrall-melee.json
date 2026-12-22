@@ -1,0 +1,228 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-1",
+  "name": "Elf pit-brawler thrall",
+  "archetypeFamily": "bad boy",
+  "twist": "A swaggering elf pit brawler who swings a chained iron ball and dares the crowd to boo.",
+  "personality": "cocky, defiant, rowdy, fearless",
+  "expression": "a mocking sneer under an angry glare",
+  "face": "fair skin, long pointed ears, the left one pierced with a small iron ring; shaggy dark-blue hair roughly tied back with loose strands at the temples; mocking red eyes under thick dark brows; a broad square jaw with dark stubble, a strong straight nose",
+  "body": "bara",
+  "bodyText": "massive bara build, huge chest and shoulders, sculpted abs, thick arms and thighs, fair skin",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short ragged dirty-mustard loin wrap fitted snugly round the hips, held by a knotted sand-coloured cloth belt with nothing hanging from it; dull red cloth strips wrapped round both fists; bare chest, bare legs and bare feet",
+  "palette": [
+   [
+    "dirty mustard",
+    "#b08a3c"
+   ],
+   [
+    "fight-pit sand",
+    "#b99c6c"
+   ],
+   [
+    "dull red",
+    "#99453f"
+   ]
+  ],
+  "kit": "a heavy ball-mace: a pitted iron ball on a short chain from a thick wooden handle",
+  "variant": "chained ball-mace",
+  "work": "Melee: gladiator drills and show fights in the arena",
+  "disposition": "Defiant",
+  "before": "A pit brawler who fought for bets",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A rough hide harness with dark iron rings straps tight over his shoulders and under his swelling chest, a riveted iron collar sits round his neck, its front smooth and plain all the way round, and an iron cuff on his left ankle is chained to a heavy iron ball.",
+  "jobPiece": "chained iron ball-mace",
+  "keepsake": "",
+  "lowerGarment": "a short ragged dirty-mustard loin wrap fitted snugly round the hips"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-2",
+  "name": "Elf parade-captain thrall",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A severe elf, once a parade guard captain, who demands perfect footwork from himself and every opponent.",
+  "personality": "strict, disciplined, hard-working, proud, fair",
+  "expression": "a stern, level look with a slight frown",
+  "face": "fair skin, long pointed ears held close to the head; short neat auburn hair combed back from a high forehead; a closely trimmed auburn beard with clean edges; stern blue eyes under straight brows, high cheekbones, a narrow high-bridged nose",
+  "body": "hunk",
+  "bodyText": "tall hunk build with square shoulders, a firm full chest, a trim waist and strong legs, fair skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "mail",
+  "clothes": "a dented blue-black mail shirt to the hips, belted close at the waist, with a scratched worn-steel gorget plate over the throat and collarbones; darned grey-violet quilted arming sleeves; straight blue-black trousers tucked into scuffed, carefully brushed boots; fully covered, the broad chest filling out the mail",
+  "palette": [
+   [
+    "blue-black",
+    "#39414f"
+   ],
+   [
+    "grey violet",
+    "#706a82"
+   ],
+   [
+    "worn steel",
+    "#7d848a"
+   ]
+  ],
+  "kit": "a plain, straight longsword with a worn steel crossguard and a grey-violet cloth-wrapped grip",
+  "variant": "longsword",
+  "work": "Melee: gladiator drills and show fights in the arena",
+  "disposition": "Earnest worker",
+  "before": "A captain of a royal parade guard",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "longsword",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-3",
+  "name": "Elf marsh champion thrall",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A fierce elf marsh-clan champion who fights with a bearded war axe and lunges at every guard.",
+  "personality": "fierce, proud, wild, quick to rage",
+  "expression": "a bared-teeth snarl, brows drawn down hard, green eyes blazing",
+  "face": "a fierce, handsome adult elf face with deep sun-bronzed skin, long pointed ears, a high hawkish nose, sharp angular cheekbones and a lean jaw under a short rough dark red beard, fierce green eyes under heavy slanted brows, dark red hair shaved close at the sides with the top grown long and twisted into one thick rope braid down his back",
+  "body": "bara",
+  "bodyText": "massive sculpted bara build, deep sun-bronzed skin, a broad heavy chest and sharply cut abs, thick roped arms and powerful thighs, bold dark green tribal swirl tattoos across his chest and shoulders",
+  "mark": "tattoo: bold dark green tribal swirls across his chest and shoulders",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short ragged smoked-hide breechclout tied at the hips with a twisted dull woad-blue cord, frayed strips of woad-blue cloth wound round both forearms, bare feet; chest, abs and thighs bare",
+  "palette": [
+   [
+    "smoked hide",
+    "#6b4c38"
+   ],
+   [
+    "dull woad",
+    "#5a6a86"
+   ],
+   [
+    "old bone",
+    "#c9b995"
+   ]
+  ],
+  "kit": "a bearded war axe with a long hooked iron head and a dark ash haft wrapped in woad cord",
+  "variant": "bearded axe",
+  "work": "Melee: fights gladiator bouts with his war axe for the arena crowd",
+  "disposition": "Violent",
+  "before": "A marsh-clan champion taken in a border raid",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "One rough dark iron chain runs over his left shoulder and under his right arm, pulled taut across his bare chest, a broad riveted iron collar round his neck trails a short broken chain, and rough dark iron fetters on both ankles are joined by a short chain.",
+  "jobPiece": "a bearded war axe",
+  "keepsake": "a necklace of carved old bone beads"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-4",
+  "name": "Elf butcher thrall",
+  "archetypeFamily": "berserker",
+  "twist": "A soft-voiced elf butcher whose great cleaver becomes unstoppable once fury takes him.",
+  "personality": "quiet, brooding, intense, ferocious in battle",
+  "expression": "a wide, unblinking stare with a tight jaw",
+  "face": "pale skin, ruddy across the cheeks and nose, long pointed ears; brown hair tied back and coming loose in strands round the face; a dense, full brown beard; wide pale-blue eyes under heavy low brows, a broad straight nose, strong cheekbones",
+  "body": "bara",
+  "bodyText": "towering bara build, very thick neck and shoulders, a heavy muscled chest, hard sculpted abs and huge forearms, pale ruddy skin",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a raw-red sleeveless sackcloth tunic, hip length, lashed tight across the ribs with rough rope so it strains over the chest; thick block-grey trousers torn at the knees; dark-hide foot wraps tied with cord; bare shoulders and arms",
+  "palette": [
+   [
+    "raw red",
+    "#8c4440"
+   ],
+   [
+    "block grey",
+    "#8a8681"
+   ],
+   [
+    "dark hide",
+    "#51392e"
+   ]
+  ],
+  "kit": "a huge two-handed butcher's cleaver with a broad, notched iron blade and a long dark wooden handle",
+  "variant": "great cleaver",
+  "work": "Melee: gladiator drills and show fights in the arena",
+  "disposition": "Menacing",
+  "before": "A town butcher with his own shop",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "Rough iron manacles grip both thick wrists, joined by a long slack chain, and a heavy weighted iron collar rests on his collarbones, its front smooth and plain all the way round.",
+  "jobPiece": "great cleaver",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-5",
+  "name": "Elf noble-duellist thrall",
+  "archetypeFamily": "gentleman",
+  "twist": "A gracious elf duellist of noble birth who bows first and fights with a slender rapier.",
+  "personality": "courteous, dignified, kind, composed, brave",
+  "expression": "a warm, composed half-smile",
+  "face": "smooth brown skin with faint laugh lines, long pointed ears; short dark curls greying at the temples; a neat full dark beard touched with grey at the chin; kind blue-violet eyes, high elegant cheekbones, a long straight nose",
+  "body": "mature",
+  "bodyText": "fit, mature build with broad shoulders, a firm chest and a solid waist, warm brown skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a faded periwinkle court doublet with worn embroidery and missing buttons, hanging unbuttoned over a bare chest and stomach; limp lace-cream cuffs at the wrists; fitted charcoal breeches, darned at one knee, with charcoal stockings and scuffed buckled shoes",
+  "palette": [
+   [
+    "faded periwinkle",
+    "#808ab0"
+   ],
+   [
+    "lace cream",
+    "#ded5bf"
+   ],
+   [
+    "charcoal",
+    "#46464d"
+   ]
+  ],
+  "kit": "a slender rapier with a swept steel hilt, its polish worn dull",
+  "variant": "rapier",
+  "work": "Melee: gladiator drills and show fights in the arena",
+  "disposition": "Captured noble",
+  "before": "A count famed for his honourable duels",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A thin hammered iron collar circles his neck with a short chain hanging loose from it down his bare chest, and a single iron cuff is locked round his left wrist.",
+  "jobPiece": "rapier",
+  "keepsake": "a lace-cream handkerchief tucked into the doublet's breast pocket"
+ }
+]

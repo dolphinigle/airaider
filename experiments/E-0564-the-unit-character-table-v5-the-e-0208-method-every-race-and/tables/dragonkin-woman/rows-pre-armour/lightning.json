@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-1",
+  "name": "Dragonkin lightning-whip mistress",
+  "archetypeFamily": "lusty",
+  "twist": "A flushed, lusty dragonkin sadist who cracks a whip of lightning and relishes every trembling surrender.",
+  "personality": "lustful, cruel, bold, playful, commanding",
+  "expression": "deeply flushed, parted lips, a hungry half-lidded smile",
+  "face": "a striking adult face with fair skin flushed hot across the cheeks and nose, high cheekbones, a pointed chin and full dark-violet lips; hungry magenta eyes with slit pupils under thin arched brows; long glossy purple hair falling loose in heavy waves from a deep side parting; wicked black horns that rise from the temples and hook sharply forward at the tips; a few violet scales at the temples",
+  "body": "voluptuous",
+  "bodyText": "tall and voluptuous, a very full bust, a drawn-in waist, wide hips and soft strong thighs; fair skin flushed pink at the shoulders and chest, a scatter of violet scales on the shoulders, a thick violet-scaled tail",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "strapless corset-laced leather gown",
+  "clothes": "a strapless black leather gown with a boned corset bodice and storm-violet side panels, moulded close down to the calf, cross-laced openings along both outer thighs showing strips of bare skin; elbow-length electric-blue leather gloves, a narrow black choker, high-heeled black ankle boots; bare shoulders and upper back",
+  "palette": [
+   [
+    "storm violet",
+    "#4c1d95"
+   ],
+   [
+    "electric blue",
+    "#36b7ff"
+   ],
+   [
+    "black leather",
+    "#16141a"
+   ]
+  ],
+  "kit": "a black braided whip handle with a long lash of crackling electric-blue lightning",
+  "variant": "lightning whip",
+  "work": "Intimidation: thrall master, breaks in stubborn captives and drills them in obedience"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-2",
+  "name": "Dragonkin spark-signal keeper",
+  "archetypeFamily": "dandere",
+  "twist": "A timid dragonkin signal keeper whose small sparks travel miles and say what she cannot.",
+  "personality": "shy, gentle, attentive, dependable",
+  "expression": "a bashful sideways glance, faint blush, a small closed smile",
+  "face": "a soft oval adult face with light tan skin, a straight narrow nose, softly full lips and a light blush; bashful light blue eyes with slit pupils and long pale lashes; fluffy pale-yellow hair to the shoulders, full at the sides, with a loose wispy fringe; small slate-grey horns curving back close to the head, each wound with a neat coil of bright copper wire; a few pale grey scales at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips; light tan skin with small pale grey scales along the forearms, a thick smooth grey-scaled tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "signal keeper's fitted tunic and skirt",
+  "clothes": "a pale-yellow wool signal keeper's tunic cut close through the waist and sleeves, a double row of copper buttons, a low standing collar and spark-blue piping; a signal-grey pleated skirt to the knee, a slim grey leather belt with a key loop, opaque spark-blue stockings and laced grey ankle boots; covered from neck to toe, the fit showing her figure",
+  "palette": [
+   [
+    "pale yellow",
+    "#f6ea9c"
+   ],
+   [
+    "signal grey",
+    "#6c7683"
+   ],
+   [
+    "spark blue",
+    "#7fb8f2"
+   ]
+  ],
+  "kit": "a large copper key on a cord, with tiny blue sparks darting from its teeth",
+  "variant": "copper signal key",
+  "work": "Crafting: twists strong rope and cord in the workshop and turns wooden spools to wind it on"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-3",
+  "name": "Dragonkin silver-ring enchantress",
+  "archetypeFamily": "femme fatale",
+  "twist": "An alluring dragonkin whose silver rings spark softly when she takes an enemy's hand.",
+  "personality": "alluring, poised, calculating, patient",
+  "expression": "a cool, knowing smile, one brow slightly raised",
+  "face": "an elegant, long adult face with rich brown skin, sculpted cheekbones, a slim straight nose and full plum-tinted lips; luminous orchid eyes with slit pupils, long and upturned, lined in black; sleek black hair streaked with silver, combed back from the brow and falling smooth to the middle of the back; slender horns swept straight back, bright as polished mirrors; a small crescent of black scales at each temple",
+  "body": "voluptuous",
+  "bodyText": "a statuesque, voluptuous figure, a very full bust, a slim waist, wide hips and long full thighs; smooth brown skin on bare arms and back, a fine line of black scales along the shoulders, a long glossy black-scaled tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-back halter evening gown",
+  "clothes": "a floor-length halter evening gown of heavy silver satin shading to storm black at the hem, a structured bodice fastened by a silver neck band, a bare back down to the waist and one side slit to mid-thigh; an orchid silk sash wrapped at the waist, long silver drop earrings, silver rings on every finger and black heeled sandals",
+  "palette": [
+   [
+    "silver",
+    "#c9ccd3"
+   ],
+   [
+    "storm black",
+    "#1b1d26"
+   ],
+   [
+    "orchid",
+    "#b44bc0"
+   ]
+  ],
+  "kit": "a set of polished silver rings with fine orchid lightning arcing between them",
+  "variant": "lightning rings",
+  "work": "Roguery: courtier of the Salon, charms noble guests with conversation, dancing and flattery"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-4",
+  "name": "Dragonkin storm penitent",
+  "archetypeFamily": "penitent",
+  "twist": "A remorseful dragonkin who once burned a town with her storm and now draws lightning upon herself.",
+  "personality": "remorseful, humble, selfless, quiet, determined",
+  "expression": "a sorrowful, steady gaze, lips softly closed",
+  "face": "a fine-boned, gaunt-cheeked adult face with pale skin, a long straight nose, a wide pale mouth and straight grey brows; sorrowful deep blue eyes with slit pupils and faint shadows beneath them; long rain-grey hair, centre parted and plainly tied at the nape with a cord, two loose strands beside the face; two long upright horns that bend gently back, one scorched charcoal-black, the other pale lilac-white; a few lilac-grey scales at the temples",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle; pale skin with lilac-grey scales over the forearms, a long lilac-grey scaled tail",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "pilgrim's shift",
+  "clothes": "a long, loose pilgrim's shift of thick rain-washed indigo wool falling straight to the ankle, with wide elbow-length sleeves and a pale-lilac linen underdress showing at the neck, forearms and hem; a broad hammered copper collar lying flat over the shoulders, a knotted pale rope belt and plain copper-buckled sandals; only hands, face and feet bare",
+  "palette": [
+   [
+    "rain-washed indigo",
+    "#46508c"
+   ],
+   [
+    "copper",
+    "#b5713f"
+   ],
+   [
+    "pale lilac",
+    "#e3d8ef"
+   ]
+  ],
+  "kit": "a shoulder-high copper staff with a forked tip, pale lightning running down its length",
+  "variant": "copper lightning staff",
+  "work": "Nature: digs, sows and waters the farm's vegetable fields"
+ }
+]

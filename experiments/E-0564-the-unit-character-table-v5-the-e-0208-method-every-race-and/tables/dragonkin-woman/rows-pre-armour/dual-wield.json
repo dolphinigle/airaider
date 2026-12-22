@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-1",
+  "name": "Dragonkin cutlass deckhand",
+  "archetypeFamily": "tomboy",
+  "twist": "A lanky, easy-going dragonkin deckhand who fights with two cutlasses and treats the whole crew like family.",
+  "personality": "easy-going, loyal, frank, brave, sociable",
+  "expression": "a relaxed, lopsided grin",
+  "face": "sun-browned skin with a warm flush over the nose, a long adult face with a strong straight nose and a wide mouth, short curly dark blue hair tousled over the brow, grey-green eyes with slit pupils, thick dark blue eyebrows, small smooth navy horns swept back from the temples, a few navy scales at the temples",
+  "body": "slender",
+  "bodyText": "tall and lanky, long legs and long arms, a narrow waist, light rope-hauler's muscle, sun-browned skin, navy scales on the outer forearms, a long thick navy-scaled tail",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug sailor's jersey with fitted trousers",
+  "clothes": "a snug sailor-red knitted jersey with thin rope-coloured stripes, a wide boat neck and sleeves pushed up to the elbow, tucked into high-waisted navy wool trousers fitted to the calf, a wide rope-coloured canvas belt with a plain iron buckle, a small navy neckerchief, flat navy deck boots",
+  "palette": [
+   [
+    "sailor red",
+    "#d4423f"
+   ],
+   [
+    "navy",
+    "#1d2b4f"
+   ],
+   [
+    "rope",
+    "#cfb88c"
+   ]
+  ],
+  "kit": "a pair of broad, curved ship's cutlasses with plain iron bowl guards and rope-wrapped grips",
+  "variant": "paired cutlasses",
+  "work": "Survival: catches fish with net and line and guts the catch for the kitchen"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-2",
+  "name": "Dragonkin sai peacekeeper",
+  "archetypeFamily": "sweetheart",
+  "twist": "A gentle dragonkin who catches blades on twin iron sai and tries to send everyone home alive.",
+  "personality": "gentle, caring, patient, steadfast",
+  "expression": "a soft, reassuring smile",
+  "face": "light ivory skin with a faint rose blush, an adult oval face with soft cheeks, a small straight nose and full lips, long soft black hair tied low with a wide pink ribbon, a few loose strands by the cheeks, warm brown eyes under gentle straight brows, slender rose-tinted ivory horns curving up and back, a few pale rose scales at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth light ivory shoulders with a scatter of rose scales, firm forearms, a thick rose-scaled tail with a paler underside",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-the-shoulder wrap tunic over leggings",
+  "clothes": "a plum-blossom pink cotton wrap tunic crossed low at the front and worn off both shoulders, wide elbow-length sleeves edged in white, a broad pine-green sash tied flat at the waist, a split hem to mid-thigh over opaque white leggings, pine-green cloth forearm guards and soft pine-green ankle boots",
+  "palette": [
+   [
+    "plum blossom",
+    "#ee8fae"
+   ],
+   [
+    "white",
+    "#fcf6f3"
+   ],
+   [
+    "pine",
+    "#3e6652"
+   ]
+  ],
+  "kit": "a pair of blunt three-pronged iron sai with pine-green corded grips",
+  "variant": "paired iron sai",
+  "work": "Cooking: simmers rice porridge and broth in the kitchen and serves it in the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-3",
+  "name": "Dragonkin twin-sword sergeant",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grim dragonkin sergeant who carries her own sword and that of a comrade who never came back.",
+  "personality": "grim, dutiful, watchful, protective, sparing with words",
+  "expression": "a hard, tired stare with a set jaw",
+  "face": "tan skin, a lean mature face with a square jaw, high cheekbones, a strong aquiline nose and faint lines under the eyes, black hair streaked with grey pulled into a rough tail, one dark brown eye and one eye clouded milky white, heavy dark olive horns swept back with chipped ridges and blunted tips, dull olive scales along the temples",
+  "body": "athletic",
+  "bodyText": "hard, toned soldier's muscle, broad firm shoulders, strong arms and thighs, a flat stomach, tan skin, dull olive scales over the shoulders, a heavy ridged olive tail",
+  "mark": "eye: one eye clouded milky white",
+  "heightCm": 177,
+  "clothingFamily": "armored",
+  "clothingSubtype": "brigandine with plated sleeves",
+  "clothes": "a scratched dark-olive brigandine with rows of steel rivets, fitted at the waist and buckled up to a short collar, scratched steel plate sleeves and gauntlets, a torn faded-maroon wool battle skirt split at the sides over dark olive hose, two worn sword belts, steel knee plates and heavy boots",
+  "palette": [
+   [
+    "dark olive",
+    "#4d5136"
+   ],
+   [
+    "scratched steel",
+    "#9a9c98"
+   ],
+   [
+    "faded maroon",
+    "#7b343a"
+   ]
+  ],
+  "kit": "two mismatched arming swords, one with a plain straight crossguard and olive grip, the other slightly longer with a down-curved guard and worn maroon grip",
+  "variant": "mismatched arming swords",
+  "work": "Leadership: drill trainer who teaches recruits to hold formation and follow orders"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-4",
+  "name": "Dragonkin crescent-knife temptress",
+  "archetypeFamily": "lusty",
+  "twist": "A bold, flushed dragonkin who fights with crescent knives and flirts with whoever is still standing.",
+  "personality": "lusty, bold, merry, shameless, confident",
+  "expression": "flushed cheeks, a heavy-lidded gaze and a hungry, parted-lip smile",
+  "face": "bronze skin with a deep flush across the cheeks and nose, an adult heart-shaped face with a broad soft nose, full rose-painted lips and one small fang showing, long emerald hair falling to one side with the other side shaved close, sultry amber eyes with slit pupils and dark lashes, thick curled jade-green horns with gold rings, glossy jade scales at the temples",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, a soft waist over firm muscle, flushed bronze skin, glossy jade scales on the shoulders and outer hips, a thick jade tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "beaded halter top with low open-sided trousers",
+  "clothes": "a dark leather halter top laced firmly at the front and edged with rows of hot-jade beads, bare midriff and back, a flushed-rose silk sash knotted low at one side, low dark leather trousers with a solid front and seat, open down the outer legs under crossed jade lacing, beaded jade armlets and dark ankle boots",
+  "palette": [
+   [
+    "hot jade",
+    "#14a37a"
+   ],
+   [
+    "dark leather",
+    "#402820"
+   ],
+   [
+    "flushed rose",
+    "#e2607b"
+   ]
+  ],
+  "kit": "a pair of crescent-moon knives with curved steel blades and rose-wrapped handgrips",
+  "variant": "paired crescent knives",
+  "work": "Roguery: Salon courtier who charms guests with bold flattery and keeps them company over wine"
+ }
+]

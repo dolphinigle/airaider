@@ -1,0 +1,152 @@
+[
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-1",
+  "name": "Orc greatsword captain",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent orc captain who lifts his stone-cleaving greatsword only when no other way remains.",
+  "personality": "silent, steady, restrained, dutiful",
+  "expression": "calm, level stare, closed mouth",
+  "face": "dark pine-green skin, a long square-jawed face with a straight heavy nose and strong cheekbones, black hair in a high topknot with shaved sides, straight black brows, steady amber eyes, medium tusks capped in plain steel, clean-shaven",
+  "body": "bara",
+  "bodyText": "massive, broad-shouldered build with a deep chest, sculpted abs and thick bare upper arms, smooth dark pine-green skin",
+  "mark": "",
+  "heightCm": 196,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "matte full plate with bare upper arms",
+  "clothes": "matte dark green plate armour with a flat-fronted breastplate and thick squared pauldrons edged in cold steel, bare upper arms between pauldrons and heavy steel-rimmed gauntlets, a muted purple waistcloth under a broad steel-buckled belt, dark green plate greaves over black padded trousers",
+  "palette": [
+   [
+    "matte green",
+    "#2f4a3a"
+   ],
+   [
+    "cold steel",
+    "#9aa5ad"
+   ],
+   [
+    "muted purple",
+    "#7a4f8f"
+   ]
+  ],
+  "kit": "a huge stone-cleaving greatsword with a thick, straight cold-steel blade, a squared crossguard and a purple-wrapped grip",
+  "variant": "stone-cleaving greatsword",
+  "work": "Mining: splits and hauls out heavy building stone at the quarry"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-2",
+  "name": "Orc spiked-maul wrecker",
+  "archetypeFamily": "bad boy",
+  "twist": "A cocky orc who swings a spiked maul and grins widest when everything starts breaking.",
+  "personality": "cocky, rowdy, reckless, playful",
+  "expression": "wide, crooked, daring grin",
+  "face": "moss-green skin, a lean handsome face with a sharp jaw, a pierced brow and a slightly crooked nose, black mohawk with hot pink tips and shaved sides, sharp yellow eyes, a long right tusk and a left tusk broken off to a jagged stub, small silver rings in his pointed ears",
+  "body": "hunk",
+  "bodyText": "athletic, hard-muscled build with a defined chest, cut abs and strong thighs, bare moss-green skin",
+  "mark": "fang or ear: left tusk broken to a jagged stub",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "chain-and-hide harness with fighting trunks",
+  "clothes": "a black hide harness joined by silver chains over a bare torso, a hot pink cloth band tied round one bare upper arm, short ripped black cotton fighting trunks with a hot pink waistband, bare thighs, spiked black iron shin guards over heavy black boots",
+  "palette": [
+   [
+    "breaker black",
+    "#1d1a22"
+   ],
+   [
+    "hot pink",
+    "#f0387f"
+   ],
+   [
+    "chain silver",
+    "#a9b0b8"
+   ]
+  ],
+  "kit": "a two-handed maul with a blocky black iron head studded with thick silver spikes, its long haft wrapped in hot pink cord",
+  "variant": "spiked iron maul",
+  "work": "Athletics: splits logs and breaks up old timber in the Work Yard",
+  "lowerGarment": "short ripped black cotton fighting trunks with a hot pink waistband"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-3",
+  "name": "Orc double-axe challenger",
+  "archetypeFamily": "rival",
+  "twist": "A fierce orc who trains with a giant double axe to beat the arena champion.",
+  "personality": "fierce, competitive, disciplined, proud",
+  "expression": "burning glare, confident half-smirk",
+  "face": "olive-green skin, a fierce angular face with high cheekbones, a narrow hooked nose and a strong cleft chin, one long dark red braid growing from the crown of an otherwise shaved head, slanted dark red brows, blazing orange eyes, short sharp tusks with thin bronze rings",
+  "body": "hunk",
+  "bodyText": "tall, trained fighter's build with wide shoulders, a firm bare chest, tight abs and a narrow waist, warm olive-green skin",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with one shoulder guard",
+  "clothes": "a bare chest crossed by one slim brown strap holding a bronze-scaled guard on the right shoulder, chalk white wraps on both forearms, tight wool breeches split down the middle in challenge red and chalk white, a plain bronze-buckled belt with nothing hanging from it, tall red laced boots",
+  "palette": [
+   [
+    "challenge red",
+    "#d62828"
+   ],
+   [
+    "chalk white",
+    "#f4f1ea"
+   ],
+   [
+    "bronze",
+    "#a8752f"
+   ]
+  ],
+  "kit": "a giant double-bladed axe with two broad crescent bronze-edged blades and a long red-lacquered haft",
+  "variant": "giant double-bladed axe",
+  "work": "Intimidation: trains fighters hard in the Training Pit",
+  "lowerGarment": "tight wool breeches split down the middle in challenge red and chalk white"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-4",
+  "name": "Orc warhammer farmer",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A gentle orc farmer who carries a huge warhammer and worries about hurting his enemies.",
+  "personality": "gentle, kind, worried, brave",
+  "expression": "shy, concerned smile, light blush",
+  "face": "light jade-green skin with a warm blush, a broad, open adult face with round cheeks, a soft wide nose and a sturdy jaw, soft blond curls falling over his forehead and ears, thick blond brows, big clear blue eyes, short blunt ivory tusks",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy farmer's shoulders and thick forearms, light jade-green skin",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "rounded breastplate over a quilted tunic",
+  "clothes": "a smooth pale-blue breastplate rounded over his big belly, a knee-length quilted wheat-coloured tunic with elbow-length sleeves beneath it, a clover green neckerchief and cloth belt, oversized pale-blue steel gauntlets, loose clover green trousers tucked into sturdy brown farm boots",
+  "palette": [
+   [
+    "pale blue",
+    "#9cc3e0"
+   ],
+   [
+    "wheat",
+    "#e9cf8b"
+   ],
+   [
+    "clover green",
+    "#58954a"
+   ]
+  ],
+  "kit": "a huge two-handed warhammer with a broad, flat-faced steel head and a thick pale ash-wood haft bound in clover green cloth",
+  "variant": "broad-headed warhammer",
+  "work": "Nature: ploughs, sows and harvests the wheat on the farm"
+ }
+]

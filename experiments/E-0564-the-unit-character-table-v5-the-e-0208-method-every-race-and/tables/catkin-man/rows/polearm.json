@@ -15,9 +15,9 @@
   "mark": "",
   "heightCm": 192,
   "bulge": "none",
-  "clothingFamily": "armored",
-  "clothingSubtype": "half-plate over quilted padding",
-  "clothes": "smooth rounded olive-green breastplate and big domed shoulder plates over a thick warm-cream quilted coat to mid-thigh, a broad olive gorget, a chunky dusty-coral knitted scarf tucked around the neck, cream quilted trousers, rounded olive knee plates and sturdy brown boots; fully covered, wide and soft in outline",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "full plate, gate guard's round olive plate with bell-shaped hip plates",
+  "clothes": "smooth olive-green enamelled full plate covering him from neck to foot, a great rounded breastplate and three deep belly plates curving over his broad chest and belly, big domed shoulder plates, thick round arm plates with mitten gauntlets, wide bell-shaped hip plates, rounded thigh and knee plates and broad plated boots, warm-cream quilting puffing out at every joint, a chunky dusty-coral knitted scarf tucked around the neck, head bare",
   "palette": [
    [
     "olive green",
@@ -90,7 +90,7 @@
   "mark": "",
   "heightCm": 195,
   "bulge": "none",
-  "clothingFamily": "armored",
+  "clothingFamily": "armored, heavy",
   "clothingSubtype": "sleeveless scale cuirass with cloak",
   "clothes": "sleeveless gilded scale cuirass shaped to the huge chest and abs, a long sea-green cloak pinned at both shoulders with round gilt clasps, a wide belt with a gilt lion-face buckle, a knee-length garnet war-kilt under gilt-studded leather strips, gilded bracers and greaves, strapped sandals; the powerful upper arms and thighs bare",
   "palette": [
@@ -127,9 +127,9 @@
   "mark": "",
   "heightCm": 175,
   "bulge": "large",
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "bare-chested with breeches",
-  "clothes": "a torn, frayed straw-coloured cloth knotted around the shoulders and ending above the chest, the chest, abs and back bare, tight dusky-violet wool breeches sitting low on the hips and ending below the knee, a plain narrow rust leather belt with nothing hanging from it, rust cloth wraps from wrist to mid-forearm, bare calves and worn brown ankle boots",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "padded arming jack, sleeveless farm militia jack of patched sackcloth",
+  "clothes": "a thick sleeveless padded militia jack of straw-coloured sackcloth, roughly quilted in big uneven squares with dusky-violet thread and mended with two rust patches, snug over his chest and abs and ending at the waist, belted shut across the front with three wide rust leather straps, a frayed padded collar, bare arms with rust cloth wraps from wrist to mid-forearm; tight dusky-violet wool breeches sitting low on the hips and ending below the knee, a plain narrow rust leather belt with nothing hanging from it, bare calves and worn brown ankle boots",
   "palette": [
    [
     "straw",
@@ -147,6 +147,6 @@
   "kit": "a long war scythe, its curved farm blade reforged to stand straight up from a worn wooden shaft, with rust cloth bound around the grip",
   "variant": "straightened war scythe",
   "work": "nature: mows hay and brings in the grain at the farm",
-  "lowerGarment": "tight dusky-violet wool breeches"
+  "lowerGarment": "tight dusky-violet wool breeches sitting low on the hips and ending below the knee"
  }
 ]

@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-1",
+  "name": "Desert tannur baker",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A quiet Desert army cook who bakes flatbread in the clay oven and finds peace in feeding everyone.",
+  "personality": "quiet, watchful, kind, steady",
+  "expression": "soft, faraway half-smile",
+  "face": "a Desert face, warm tanned skin, dark curls in two round puffs, hazel eyes under heavy straight brows, a strong straight nose, full lips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, warm tanned shoulders and bare midriff",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "halter with short skirt over shorts",
+  "clothes": "pomegranate-red halter top embroidered in saffron thread and tied behind the neck, bare midriff, low saffron sash skirt split at the front over fitted mint cotton shorts, soft leather sandals",
+  "palette": [
+   [
+    "pomegranate",
+    "#b3283b"
+   ],
+   [
+    "saffron",
+    "#f5b82e"
+   ],
+   [
+    "mint",
+    "#9fd8b5"
+   ]
+  ],
+  "kit": "a round padded tannur baking cushion and a long iron bread hook, a wooden dough bowl",
+  "variant": "tannur cushion and hook",
+  "work": "Cooking: bakes the mess hall's flatbread in the kitchen's clay tannur oven",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-2",
+  "name": "Island earth-oven cook",
+  "archetypeFamily": "genki",
+  "twist": "A bright, tireless Island earth-oven cook who digs out roast pork and yams with a cheer.",
+  "personality": "cheerful, tireless, loud, generous",
+  "expression": "a big laughing grin, cheeks lifted",
+  "face": "a Polynesian islander face, warm sun-tanned skin, a strong square jaw softened by deep dimples, wide-set bright brown eyes under thick straight brows, a short wide nose, full lips; sun-streaked dark brown hair piled into a high messy bun pinned with a carved wooden stick, loose strands at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; sun-tanned bare arms, shoulders and midriff",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "band top under an open sleeveless jacket",
+  "clothes": "open sleeveless ember-red canvas cook's jacket with rolled armholes worn loose over a snug leaf-green band top, bare midriff, low-slung coconut-brown wrap shorts tied at one hip with a knotted cord, bare legs, woven sandals",
+  "palette": [
+   [
+    "banana leaf",
+    "#4f9a3b"
+   ],
+   [
+    "ember red",
+    "#c8412c"
+   ],
+   [
+    "coconut husk",
+    "#8b6b45"
+   ]
+  ],
+  "kit": "long wooden fire tongs and a stack of banana-leaf food bundles tied with twine",
+  "variant": "earth-oven tongs and leaf bundles",
+  "work": "Cooking: roasts pork and yams in the mess hall's earth oven",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-3",
+  "name": "Tribal stew-pot cook",
+  "archetypeFamily": "sweetheart",
+  "twist": "A gentle Tribal cook who stews roots and game in a great pot and serves everyone first.",
+  "personality": "gentle, devoted, patient, quietly firm",
+  "expression": "warm, round-cheeked smile",
+  "face": "a Tribal face, deep brown skin, short coiled hair under a bright sunflower headwrap, brown eyes, full soft cheeks, a broad nose, a wide sweet smile",
+  "body": "thick",
+  "bodyText": "heavy-set and soft, a round belly, broad hips and thighs, deep brown arms",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "wrapped gown",
+  "clothes": "wide earth-brown cloth gown wrapped from chest to ankle and knotted at the shoulder, sky-blue patterned border along the hem, sunflower-yellow headwrap tied high",
+  "palette": [
+   [
+    "earth brown",
+    "#6b4226"
+   ],
+   [
+    "sunflower",
+    "#f2c12e"
+   ],
+   [
+    "sky",
+    "#8ec5e8"
+   ]
+  ],
+  "kit": "a big three-legged iron stew pot and a carved wooden stirring paddle",
+  "variant": "three-legged pot",
+  "work": "Cooking: stews roots and game for the mess hall in the kitchen",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-4",
+  "name": "Indian kitchen mistress",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A strict Indian kitchen mistress who runs the mess curries by the clock and accepts no slop.",
+  "personality": "strict, exacting, punctual, proud",
+  "expression": "cool, appraising stare, one brow raised",
+  "face": "an Indian face, fair wheat-toned skin, sleek black hair in a tight bun, dark almond eyes lined with kohl, high arched brows, a fine straight nose with a small gold stud",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, fair wheat-toned hands and throat",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted cook's coat",
+  "clothes": "crisp white cook's kurta-coat cut close to the waist, high collar and side buttons piped in chilli red, knee-length side slits over slim black churidar trousers, black leather slippers",
+  "palette": [
+   [
+    "white",
+    "#f7f7f7"
+   ],
+   [
+    "chilli red",
+    "#c0262d"
+   ],
+   [
+    "black",
+    "#1c1c1c"
+   ]
+  ],
+  "kit": "a round brass masala box and a long curved chef's knife",
+  "variant": "masala box and knife",
+  "work": "Cooking: runs the kitchen and the mess hall's curries",
+  "heritage": "indian",
+  "skin": "fair",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-5",
+  "name": "Mediterranean pastry cook",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A haughty Mediterranean pastry cook who bakes honey cakes fit for a doge and expects applause.",
+  "personality": "proud, refined, demanding, secretly pleased by praise",
+  "expression": "a cool, satisfied half-smile, chin raised",
+  "face": "a Mediterranean face, light olive skin, heavy-lidded almond amber-brown eyes, strong dark winged brows, a straight elegant nose, full rose lips with a small beauty mark above the corner; glossy chestnut curls pinned high in an elaborate updo with a honey-gold ribbon",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs; light olive throat and hands",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted gown with apron",
+  "clothes": "fitted apricot silk gown with a square neckline and tight long sleeves cut close to the arm, the bodice seamed snug to the waist and the skirt falling to the ankle, a cocoa-brown linen apron edged in cocoa lace tied with a honey-gold bow at the back, soft cocoa leather slippers",
+  "palette": [
+   [
+    "apricot",
+    "#f2a56b"
+   ],
+   [
+    "cocoa",
+    "#4e3027"
+   ],
+   [
+    "honey",
+    "#e6b84a"
+   ]
+  ],
+  "kit": "a fluted copper pastry mould and a cloth piping cone",
+  "variant": "pastry mould and piping cone",
+  "work": "Cooking: bakes honey cakes and pastries for the mess hall",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "western"
+ }
+]

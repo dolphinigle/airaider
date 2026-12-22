@@ -1,0 +1,2060 @@
+[
+ {
+  "id": "leadership-1",
+  "name": "Elf veteran drill master",
+  "twist": "A seasoned elf drill master who shouts all morning and is quietly proud of every recruit.",
+  "job": "Leadership (work skill)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "breastplate over mail, with a war skirt",
+   "clothes": "a worn old-bronze breastplate with dulled leaf embossing over a weathered white padded shirt, plain mail sleeves to the elbow, a wide russet belt, a scuffed russet leather war skirt of broad strips to mid-thigh over short dark breeches, bare knees, bronze greaves over sturdy russet boots",
+   "palette": [
+    [
+     "old bronze",
+     "#9b6f35"
+    ],
+    [
+     "russet",
+     "#8a3e26"
+    ],
+    [
+     "weathered white",
+     "#dcd6c8"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "breastplate over mail, with a war skirt",
+   "clothes": "a worn old-bronze breastplate with dulled leaf embossing over a weathered white padded shirt, plain mail sleeves to the elbow, a wide russet belt, a scuffed russet leather war skirt of broad strips to mid-thigh over short dark breeches, bare knees, bronze greaves over sturdy russet boots",
+   "palette": [
+    [
+     "old bronze",
+     "#9b6f35"
+    ],
+    [
+     "russet",
+     "#8a3e26"
+    ],
+    [
+     "weathered white",
+     "#dcd6c8"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "survival-1",
+  "name": "Elf lost-patrol ranger",
+  "twist": "A wary elf ranger who lost his patrol in these woods and now guides others through.",
+  "job": "Survival (work skill)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "leather armour with one mail shoulder",
+   "clothes": "battered leaf-green leather plates fitted over the chest and thighs, a rain-grey mail guard on the left shoulder only, a frayed rain-grey hood with a short ragged cape, old brown leather bracers and belt, close dark grey trousers and worn brown knee boots",
+   "palette": [
+    [
+     "faded leaf",
+     "#6c7f4e"
+    ],
+    [
+     "rain grey",
+     "#8b9298"
+    ],
+    [
+     "old leather",
+     "#6a4a30"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "leather armour with one mail shoulder",
+   "clothes": "battered leaf-green leather plates fitted over the chest and thighs, a rain-grey mail guard on the left shoulder only, a frayed rain-grey hood with a short ragged cape, old brown leather bracers and belt, close dark grey trousers and worn brown knee boots",
+   "palette": [
+    [
+     "faded leaf",
+     "#6c7f4e"
+    ],
+    [
+     "rain grey",
+     "#8b9298"
+    ],
+    [
+     "old leather",
+     "#6a4a30"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "survival-5",
+  "name": "Elf fur trapper",
+  "twist": "A scarred, glaring elf trapper who growls at hunters and quietly nurses orphaned fox cubs.",
+  "job": "Survival (work skill)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "sleeveless studded leather armour with fur trim",
+   "clothes": "a sleeveless storm-slate leather cuirass set with rows of small iron studs and buckled tight down one side, a thick lynx-gold fur trim around the collar and over both shoulders, lichen-green stitching along the edges, bare arms with laced rawhide bracers from wrist to elbow, a studded storm-slate leather fauld over fitted dark slate leather trousers, lichen-green cord garters under the knee, soft fur-topped dark slate boots",
+   "palette": [
+    [
+     "storm slate",
+     "#3a3a5c"
+    ],
+    [
+     "lynx gold",
+     "#c99a4a"
+    ],
+    [
+     "lichen green",
+     "#8aa060"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "sleeveless studded leather armour with fur trim",
+   "clothes": "a sleeveless storm-slate leather cuirass set with rows of small iron studs and buckled tight down one side, a thick lynx-gold fur trim around the collar and over both shoulders, lichen-green stitching along the edges, bare arms with laced rawhide bracers from wrist to elbow, a studded storm-slate leather fauld over fitted dark slate leather trousers, lichen-green cord garters under the knee, soft fur-topped dark slate boots",
+   "palette": [
+    [
+     "storm slate",
+     "#3a3a5c"
+    ],
+    [
+     "lynx gold",
+     "#c99a4a"
+    ],
+    [
+     "lichen green",
+     "#8aa060"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "two-handed-heavy-4",
+  "name": "Elf warhammer knight",
+  "twist": "A stern elf knight who trains daily with his great warhammer and accepts no sloppy swing.",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "immaculate enamelled full plate",
+   "clothes": "spotless ivory-enamelled full plate with fine black edging, matched round pauldrons and a fluted breastplate shaped to the chest, a neat regal-purple neckcloth at the gorget, a straight knee-length pleated skirt of black mail, polished ivory greaves and gauntlets, no helmet",
+   "palette": [
+    [
+     "ivory enamel",
+     "#f0e8d6"
+    ],
+    [
+     "black",
+     "#222126"
+    ],
+    [
+     "regal purple",
+     "#5b2f86"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "immaculate enamelled full plate",
+   "clothes": "spotless ivory-enamelled full plate with fine black edging, matched round pauldrons and a fluted breastplate shaped to the chest, a neat regal-purple neckcloth at the gorget, a straight knee-length pleated skirt of black mail, polished ivory greaves and gauntlets, no helmet",
+   "palette": [
+    [
+     "ivory enamel",
+     "#f0e8d6"
+    ],
+    [
+     "black",
+     "#222126"
+    ],
+    [
+     "regal purple",
+     "#5b2f86"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "two-handed-graceful-4",
+  "name": "Elf flamberge lord",
+  "twist": "A cruel, elegant elf lord who duels with a flame-bladed sword and savours his opponents' fear.",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "slim black full plate with a high collar",
+   "clothes": "slim close-fitted black lacquered plate armour shaped to a narrow waist, every plate edged in deep crimson enamel with fine ember-gold filigree along the seams, a tall flared gorget collar rising to the jaw, pointed layered pauldrons, long articulated black gauntlets, short crimson-lined tassets over fitted black breeches, tall black plated greaves",
+   "palette": [
+    [
+     "black lacquer",
+     "#1a181d"
+    ],
+    [
+     "deep crimson",
+     "#7d1428"
+    ],
+    [
+     "ember gold",
+     "#d9962a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "slim black full plate with a high collar",
+   "clothes": "slim close-fitted black lacquered plate armour shaped to a narrow waist, every plate edged in deep crimson enamel with fine ember-gold filigree along the seams, a tall flared gorget collar rising to the jaw, pointed layered pauldrons, long articulated black gauntlets, short crimson-lined tassets over fitted black breeches, tall black plated greaves",
+   "palette": [
+    [
+     "black lacquer",
+     "#1a181d"
+    ],
+    [
+     "deep crimson",
+     "#7d1428"
+    ],
+    [
+     "ember gold",
+     "#d9962a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "polearm-2",
+  "name": "Elf mountain-pass spear warden",
+  "twist": "A grave, weathered elf who guards a mountain pass with his spear and wastes no words.",
+  "job": "Polearm (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "enamelled scale hauberk with fur mantle",
+   "clothes": "a knee-length hauberk of overlapping blue enamelled scales with silver edges, belted at the waist in black leather, a thick black fur mantle over both shoulders held by a silver crescent clasp, black padded sleeves under silver forearm guards, black wool trousers, heavy black fur-topped boots; fully covered, head bare",
+   "palette": [
+    [
+     "enamel blue",
+     "#1f4b8f"
+    ],
+    [
+     "crescent silver",
+     "#cfd6dd"
+    ],
+    [
+     "midnight black",
+     "#1a1c26"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "enamelled scale hauberk with fur mantle",
+   "clothes": "a knee-length hauberk of overlapping blue enamelled scales with silver edges, belted at the waist in black leather, a thick black fur mantle over both shoulders held by a silver crescent clasp, black padded sleeves under silver forearm guards, black wool trousers, heavy black fur-topped boots; fully covered, head bare",
+   "palette": [
+    [
+     "enamel blue",
+     "#1f4b8f"
+    ],
+    [
+     "crescent silver",
+     "#cfd6dd"
+    ],
+    [
+     "midnight black",
+     "#1a1c26"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "weapon-and-shield-1",
+  "name": "Elf royal shield guard",
+  "twist": "A faithful elf royal guard who has held the same shield beside his queen for centuries.",
+  "job": "Weapon and shield (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "full plate, royal leaf plate",
+   "clothes": "fitted full plate of overlapping amethyst-enamelled leaves edged in sunlit gold, a tall gold-rimmed gorget, layered leaf pauldrons and slim plated legs; an open-faced amethyst half-helm with small swept-back gold wings; a short pale blue cape to the waist; only the face and hair show",
+   "palette": [
+    [
+     "amethyst",
+     "#6a4aa0"
+    ],
+    [
+     "sunlit gold",
+     "#e8c25a"
+    ],
+    [
+     "cape blue",
+     "#cfe3f2"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, royal leaf plate",
+   "clothes": "fitted full plate of overlapping amethyst-enamelled leaves edged in sunlit gold, a tall gold-rimmed gorget, layered leaf pauldrons and slim plated legs; an open-faced amethyst half-helm with small swept-back gold wings; a short pale blue cape to the waist; only the face and hair show",
+   "palette": [
+    [
+     "amethyst",
+     "#6a4aa0"
+    ],
+    [
+     "sunlit gold",
+     "#e8c25a"
+    ],
+    [
+     "cape blue",
+     "#cfe3f2"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "dual-wield-4",
+  "name": "Elf twin-sabre trainee",
+  "twist": "A keen elf trainee who swings two short sabres clumsily now and better every week.",
+  "job": "Dual wield (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "light leather cuirass",
+   "clothes": "light chestnut-leather cuirass with brass-yellow edging and brass studs, buckled snugly at the sides over a brass-yellow padded shirt with puffed quilted sleeves, a single chestnut-and-brass guard strapped on one forearm, fitted sky-white breeches, short chestnut boots with folded cuffs",
+   "palette": [
+    [
+     "brass yellow",
+     "#e0b73c"
+    ],
+    [
+     "chestnut leather",
+     "#7e4527"
+    ],
+    [
+     "sky white",
+     "#e8f1f6"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "light leather cuirass",
+   "clothes": "light chestnut-leather cuirass with brass-yellow edging and brass studs, buckled snugly at the sides over a brass-yellow padded shirt with puffed quilted sleeves, a single chestnut-and-brass guard strapped on one forearm, fitted sky-white breeches, short chestnut boots with folded cuffs",
+   "palette": [
+    [
+     "brass yellow",
+     "#e0b73c"
+    ],
+    [
+     "chestnut leather",
+     "#7e4527"
+    ],
+    [
+     "sky white",
+     "#e8f1f6"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "single-weapon-4",
+  "name": "Elf longsword blademaster",
+  "twist": "A demanding elf blademaster who corrects his students' grips and polishes his own form nightly.",
+  "job": "Single weapon (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "lamellar vest",
+   "clothes": "slim sleeveless lapis-blue lamellar vest laced in copper red and fitted close to the chest and waist, crisp pale celadon linen sleeves bound at the wrists, flat copper-red waist sash, formal wide split trousers in deep lapis with sharp pleats, plain black cloth boots",
+   "palette": [
+    [
+     "lapis",
+     "#24459a"
+    ],
+    [
+     "pale celadon",
+     "#c2dcc4"
+    ],
+    [
+     "copper red",
+     "#b5482e"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "lamellar vest",
+   "clothes": "slim sleeveless lapis-blue lamellar vest laced in copper red and fitted close to the chest and waist, crisp pale celadon linen sleeves bound at the wrists, flat copper-red waist sash, formal wide split trousers in deep lapis with sharp pleats, plain black cloth boots",
+   "palette": [
+    [
+     "lapis",
+     "#24459a"
+    ],
+    [
+     "pale celadon",
+     "#c2dcc4"
+    ],
+    [
+     "copper red",
+     "#b5482e"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "melee-unorthodox-4",
+  "name": "Elf grain-flail berserker",
+  "twist": "A placid elf thresher who loses himself in fury once his grain flail starts to whirl.",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "iron-banded hide coat with one horned pauldron",
+   "clothes": "thigh-length cornflower-blue hide coat belted at the waist, rough dark iron bands riveted around the chest and ribs, one large iron shoulder plate with a short curved horn, the other shoulder plain hide, a wheat-gold woven sash, thick husk-brown trousers, iron-strapped forearm guards and heavy brown field boots",
+   "palette": [
+    [
+     "cornflower",
+     "#5a7fd0"
+    ],
+    [
+     "wheat gold",
+     "#d9b050"
+    ],
+    [
+     "husk brown",
+     "#6b5a52"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "iron-banded hide coat with one horned pauldron",
+   "clothes": "thigh-length cornflower-blue hide coat belted at the waist, rough dark iron bands riveted around the chest and ribs, one large iron shoulder plate with a short curved horn, the other shoulder plain hide, a wheat-gold woven sash, thick husk-brown trousers, iron-strapped forearm guards and heavy brown field boots",
+   "palette": [
+    [
+     "cornflower",
+     "#5a7fd0"
+    ],
+    [
+     "wheat gold",
+     "#d9b050"
+    ],
+    [
+     "husk brown",
+     "#6b5a52"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "bow-2",
+  "name": "Elf one-eyed war-bow marksman",
+  "twist": "A one-eyed elf marksman who still aims true and still counts the archers he lost.",
+  "job": "Bow (Ranged fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "leaf-plated cuirass with a half-cloak",
+   "clothes": "dark bronze cuirass of overlapping leaf plates shaped to the chest, worn teal half-cloak over one shoulder, fog-grey padded shirt with sleeves to the elbow, strapped bronze-brown leather bracers, fitted grey trousers, tall scuffed boots",
+   "palette": [
+    [
+     "dark bronze",
+     "#6e5228"
+    ],
+    [
+     "worn teal",
+     "#3c7474"
+    ],
+    [
+     "fog",
+     "#c4c9c6"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "leaf-plated cuirass with a half-cloak",
+   "clothes": "dark bronze cuirass of overlapping leaf plates shaped to the chest, worn teal half-cloak over one shoulder, fog-grey padded shirt with sleeves to the elbow, strapped bronze-brown leather bracers, fitted grey trousers, tall scuffed boots",
+   "palette": [
+    [
+     "dark bronze",
+     "#6e5228"
+    ],
+    [
+     "worn teal",
+     "#3c7474"
+    ],
+    [
+     "fog",
+     "#c4c9c6"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "crossbow-1",
+  "name": "Elf noble crossbow hunter",
+  "twist": "A courteous elf crossbow hunter who bows to every rival and turns frightening when insulted.",
+  "job": "Crossbow (Ranged fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "polished cuirass over a riding coat",
+   "clothes": "a mirror-polished steel cuirass shaped to the chest and buckled at the sides, worn over a hunter-teal wool riding coat with a high standing collar, long close sleeves and long split skirts falling to the knee, a short mulberry velvet cape clasped over the left shoulder with a round steel brooch, a single polished steel couter at each elbow, brown leather hunting gloves, fitted dark teal breeches and tall polished brown riding boots",
+   "palette": [
+    [
+     "polished steel",
+     "#b8c0c8"
+    ],
+    [
+     "hunter teal",
+     "#1f5f5a"
+    ],
+    [
+     "mulberry",
+     "#6e2a55"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "polished cuirass over a riding coat",
+   "clothes": "a mirror-polished steel cuirass shaped to the chest and buckled at the sides, worn over a hunter-teal wool riding coat with a high standing collar, long close sleeves and long split skirts falling to the knee, a short mulberry velvet cape clasped over the left shoulder with a round steel brooch, a single polished steel couter at each elbow, brown leather hunting gloves, fitted dark teal breeches and tall polished brown riding boots",
+   "palette": [
+    [
+     "polished steel",
+     "#b8c0c8"
+    ],
+    [
+     "hunter teal",
+     "#1f5f5a"
+    ],
+    [
+     "mulberry",
+     "#6e2a55"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "throwing-2",
+  "name": "Elf champion-styled javelin thrower",
+  "twist": "A starry-eyed elf who copies a famous spear champion down to his scarf and his throw.",
+  "job": "Throwing (Ranged fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "gilt shoulder plates over a sleeveless arming vest",
+   "clothes": "large gilt champion's shoulder plates strapped over a fitted white sleeveless arming vest, a gilt-buckled cherry belt, close white breeches with gilt knee guards, cherry leather boots, a long white-and-cherry striped scarf trailing behind to the thigh, muscular arms bare",
+   "palette": [
+    [
+     "champion gilt",
+     "#d9a520"
+    ],
+    [
+     "cherry",
+     "#d1294b"
+    ],
+    [
+     "training white",
+     "#f4f2ea"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "padded leather thrower's coat, one-sleeved and side-buckled, stitched in spearheads",
+   "clothes": "a training-white padded leather thrower's coat to mid-thigh, thick and smooth, stitched all over in tall spearhead shapes with cherry thread and fitted close over his firm chest and tight waist, buckled shut from collar to hip down the left side with a row of round gilt buckles, a broad cherry leather border along the collar, side and flared hem, one long padded white sleeve with a gilt elbow guard on the left arm, the right throwing arm bare from the shoulder with a cherry leather wrist guard, a cherry belt, close white breeches, cherry leather boots with gilt cuffs, a long white-and-cherry striped scarf round the neck with its ends down his back",
+   "palette": [
+    [
+     "champion gilt",
+     "#d9a520"
+    ],
+    [
+     "cherry",
+     "#d1294b"
+    ],
+    [
+     "training white",
+     "#f4f2ea"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "fire-1",
+  "name": "Elf burning-armour fire mage",
+  "twist": "A menacing elf in burning armour who uses his flames to warm frozen travellers.",
+  "job": "Fire (Magic fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "full plate, scorched black with glowing vents",
+   "clothes": "heavy scorched-iron plate shaped to a broad chest, narrow vents glowing orange along the ribs and shoulders, a high spiked iron collar open at the throat, dull garnet cloth tassets over dark iron leg plates, heavy iron boots",
+   "palette": [
+    [
+     "scorched iron",
+     "#38322f"
+    ],
+    [
+     "vent glow",
+     "#ff7a1f"
+    ],
+    [
+     "dull garnet",
+     "#7a2430"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, scorched black with glowing vents",
+   "clothes": "heavy scorched-iron plate shaped to a broad chest, narrow vents glowing orange along the ribs and shoulders, a high spiked iron collar open at the throat, dull garnet cloth tassets over dark iron leg plates, heavy iron boots",
+   "palette": [
+    [
+     "scorched iron",
+     "#38322f"
+    ],
+    [
+     "vent glow",
+     "#ff7a1f"
+    ],
+    [
+     "dull garnet",
+     "#7a2430"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "frost-1",
+  "name": "Elf glacier king",
+  "twist": "A distant elf king of a frozen valley who commands glaciers and expects silence.",
+  "job": "Frost (Magic fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "crystal plate over mail",
+   "clothes": "clear ice-crystal breastplate, faceted shoulder plates and greaves over a close white mail shirt and white mail leggings, a tall glacial-blue collar framing the jaw, and a long pale violet cape with a frosted hem; only the face and hands show",
+   "palette": [
+    [
+     "crystal",
+     "#dff0f7"
+    ],
+    [
+     "glacial blue",
+     "#5aa7d6"
+    ],
+    [
+     "pale violet",
+     "#b9b0dc"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "crystal plate over mail",
+   "clothes": "clear ice-crystal breastplate, faceted shoulder plates and greaves over a close white mail shirt and white mail leggings, a tall glacial-blue collar framing the jaw, and a long pale violet cape with a frosted hem; only the face and hands show",
+   "palette": [
+    [
+     "crystal",
+     "#dff0f7"
+    ],
+    [
+     "glacial blue",
+     "#5aa7d6"
+    ],
+    [
+     "pale violet",
+     "#b9b0dc"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "lightning-3",
+  "name": "Elf lightning-tower guardian",
+  "twist": "A silent elf tower guardian who takes each lightning strike on his own armour.",
+  "job": "Lightning (Magic fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "ribbed full plate",
+   "clothes": "heavy olive-bronze full plate with raised live-copper ribs curving over the chest and thighs, broad rounded shoulder plates each set with three short copper spines, a low open gorget showing his brown neck, oversized copper-knuckled gauntlets, thick greaves, thin spark-cyan light glowing along the seams, no helmet",
+   "palette": [
+    [
+     "olive bronze",
+     "#6a6a2c"
+    ],
+    [
+     "live copper",
+     "#d27a45"
+    ],
+    [
+     "spark cyan",
+     "#7fe6ff"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "ribbed full plate",
+   "clothes": "heavy olive-bronze full plate with raised live-copper ribs curving over the chest and thighs, broad rounded shoulder plates each set with three short copper spines, a low open gorget showing his brown neck, oversized copper-knuckled gauntlets, thick greaves, thin spark-cyan light glowing along the seams, no helmet",
+   "palette": [
+    [
+     "olive bronze",
+     "#6a6a2c"
+    ],
+    [
+     "live copper",
+     "#d27a45"
+    ],
+    [
+     "spark cyan",
+     "#7fe6ff"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "dark-2",
+  "name": "Elf soul-chain necromancer",
+  "twist": "A cold, practical elf necromancer who binds the fallen with soul chains to hold the line, wasting no pity.",
+  "job": "Dark (Magic fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "sleeveless knee-length lamellar coat",
+   "clothes": "a sleeveless knee-length coat of small black lacquered lamellar plates laced in rows with soul-violet cord, a stiff high collar closed to the throat, fitted close over the chest and split from the waist down the front and back, bare muscular arms with broad tarnished silver bracers from wrist to elbow, a soul-violet silk sash wound twice around the waist and knotted at the left hip, fitted black wool breeches and tall black riding boots",
+   "palette": [
+    [
+     "lamellar black",
+     "#1d1b22"
+    ],
+    [
+     "soul violet",
+     "#8b5fd0"
+    ],
+    [
+     "tarnished silver",
+     "#8d9196"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "sleeveless knee-length lamellar coat",
+   "clothes": "a sleeveless knee-length coat of small black lacquered lamellar plates laced in rows with soul-violet cord, a stiff high collar closed to the throat, fitted close over the chest and split from the waist down the front and back, bare muscular arms with broad tarnished silver bracers from wrist to elbow, a soul-violet silk sash wound twice around the waist and knotted at the left hip, fitted black wool breeches and tall black riding boots",
+   "palette": [
+    [
+     "lamellar black",
+     "#1d1b22"
+    ],
+    [
+     "soul violet",
+     "#8b5fd0"
+    ],
+    [
+     "tarnished silver",
+     "#8d9196"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "dark-4",
+  "name": "Elf shadow-shield knight",
+  "twist": "A devoted elf knight whose shadow rises to take every blow meant for his lady.",
+  "job": "Dark (Magic fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "full plate with a surcoat",
+   "clothes": "smooth, unadorned shadow-grey full plate fitted close to the body, a raised pale pink rose crest on the breastplate, rounded shoulder plates edged in pale pink, and a long twilight-blue surcoat belted at the waist and open down the front, its hem fading into wisps of shadow; no helmet",
+   "palette": [
+    [
+     "shadow grey",
+     "#43444d"
+    ],
+    [
+     "pale rose",
+     "#f0c3cf"
+    ],
+    [
+     "twilight blue",
+     "#5d7fb8"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate with a surcoat",
+   "clothes": "smooth, unadorned shadow-grey full plate fitted close to the body, a raised pale pink rose crest on the breastplate, rounded shoulder plates edged in pale pink, and a long twilight-blue surcoat belted at the waist and open down the front, its hem fading into wisps of shadow; no helmet",
+   "palette": [
+    [
+     "shadow grey",
+     "#43444d"
+    ],
+    [
+     "pale rose",
+     "#f0c3cf"
+    ],
+    [
+     "twilight blue",
+     "#5d7fb8"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "holy-2",
+  "name": "Elf dawn-sword commander",
+  "twist": "A radiant elf commander who lifts his shining sword and carries frightened soldiers forward.",
+  "job": "Holy (Spirit fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "full plate, enamelled, with a long cape",
+   "clothes": "polished silver full plate with dawn-pink enamel on the breastplate, shoulder plates and knees, the breastplate shaped to his chest, a sunrise crest in raised silver, an open-faced silver helm with low swept wings, a long ivory cape with a pink hem",
+   "palette": [
+    [
+     "dawn pink",
+     "#f3b9a8"
+    ],
+    [
+     "bright steel",
+     "#cdd5dc"
+    ],
+    [
+     "ivory",
+     "#f7f1e0"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, enamelled, with a long cape",
+   "clothes": "polished silver full plate with dawn-pink enamel on the breastplate, shoulder plates and knees, the breastplate shaped to his chest, a sunrise crest in raised silver, an open-faced silver helm with low swept wings, a long ivory cape with a pink hem",
+   "palette": [
+    [
+     "dawn pink",
+     "#f3b9a8"
+    ],
+    [
+     "bright steel",
+     "#cdd5dc"
+    ],
+    [
+     "ivory",
+     "#f7f1e0"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "blood-2",
+  "name": "Elf blood mage mentor",
+  "twist": "A seasoned elf blood mage who drills young casters the hard way and quietly praises their progress.",
+  "job": "Blood (Magic fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "sleeveless scale hauberk",
+   "clothes": "a sleeveless black scale hauberk fitted close over the chest and ending at mid-thigh, split at both sides, every edge bound in garnet-red leather, a broad dusk-mauve silk sash wound twice around the waist and knotted at the hip, bare grey arms with laced bone-white leather bracers from wrist to elbow, fitted black wool breeches, tall black boots with garnet-red stitching",
+   "palette": [
+    [
+     "dusk mauve",
+     "#8a6a8e"
+    ],
+    [
+     "garnet",
+     "#8c1c2e"
+    ],
+    [
+     "bone",
+     "#e8dfcc"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "sleeveless scale hauberk",
+   "clothes": "a sleeveless black scale hauberk fitted close over the chest and ending at mid-thigh, split at both sides, every edge bound in garnet-red leather, a broad dusk-mauve silk sash wound twice around the waist and knotted at the hip, bare grey arms with laced bone-white leather bracers from wrist to elbow, fitted black wool breeches, tall black boots with garnet-red stitching",
+   "palette": [
+    [
+     "dusk mauve",
+     "#8a6a8e"
+    ],
+    [
+     "garnet",
+     "#8c1c2e"
+    ],
+    [
+     "bone",
+     "#e8dfcc"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "blood-4",
+  "name": "Elf crimson-sword blade for hire",
+  "twist": "A scarred elf blade for hire who hardens crimson magic into swords and bills by the hour.",
+  "job": "Blood (Magic fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "breastplate over bare skin, sleeveless",
+   "clothes": "dark bronze-green breastplate moulded to the chest and worn over bare skin, thin glowing crimson lines running through the metal, arms and shoulders bare, bronze-green plated war belt over an ash-lilac waist wrap, fitted dark green trousers, plated shin guards and heavy boots",
+   "palette": [
+    [
+     "bronze green",
+     "#2c4a44"
+    ],
+    [
+     "vein crimson",
+     "#d01f3a"
+    ],
+    [
+     "ash lilac",
+     "#b9aec6"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "breastplate over bare skin, sleeveless",
+   "clothes": "dark bronze-green breastplate moulded to the chest and worn over bare skin, thin glowing crimson lines running through the metal, arms and shoulders bare, bronze-green plated war belt over an ash-lilac waist wrap, fitted dark green trousers, plated shin guards and heavy boots",
+   "palette": [
+    [
+     "bronze green",
+     "#2c4a44"
+    ],
+    [
+     "vein crimson",
+     "#d01f3a"
+    ],
+    [
+     "ash lilac",
+     "#b9aec6"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "fae-4",
+  "name": "Elf thorn-queen's champion",
+  "twist": "An obedient elf champion whose thorn queen's every word is law, however strange it sounds.",
+  "job": "Fae (Spirit fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "full plate of living bark",
+   "clothes": "fitted full plate of smooth white bark with thorny rose stems grown across the breastplate and deep pink roses on the rounded shoulder plates, a gorget of living green briar around the neck, leaf-shaped briar-green tassets over white bark leg plates, close dark green padding at the joints, white bark gauntlets and boots",
+   "palette": [
+    [
+     "white bark",
+     "#e7e1d0"
+    ],
+    [
+     "briar green",
+     "#2c5b2f"
+    ],
+    [
+     "thorn rose",
+     "#c33b5f"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate of living bark",
+   "clothes": "fitted full plate of smooth white bark with thorny rose stems grown across the breastplate and deep pink roses on the rounded shoulder plates, a gorget of living green briar around the neck, leaf-shaped briar-green tassets over white bark leg plates, close dark green padding at the joints, white bark gauntlets and boots",
+   "palette": [
+    [
+     "white bark",
+     "#e7e1d0"
+    ],
+    [
+     "briar green",
+     "#2c5b2f"
+    ],
+    [
+     "thorn rose",
+     "#c33b5f"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "spirit-unorthodox-1",
+  "name": "Elf soul-crystal warden",
+  "twist": "A solemn elf warden who wears his ancestors' crystal-bound souls and lets them guide his hand.",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "ancient crystal-set full plate",
+   "clothes": "ancient pale tomb-green full plate with softly worn edges, violet crystals set in the breastplate, pauldrons and gauntlets, a high gorget, a long burial-grey mantle clasped at both shoulders and falling to the heels, a plain grey metal crown band; only the face shows",
+   "palette": [
+    [
+     "tomb green",
+     "#8fb5a0"
+    ],
+    [
+     "crystal violet",
+     "#a88be0"
+    ],
+    [
+     "burial grey",
+     "#5b5d66"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "ancient crystal-set full plate",
+   "clothes": "ancient pale tomb-green full plate with softly worn edges, violet crystals set in the breastplate, pauldrons and gauntlets, a high gorget, a long burial-grey mantle clasped at both shoulders and falling to the heels, a plain grey metal crown band; only the face shows",
+   "palette": [
+    [
+     "tomb green",
+     "#8fb5a0"
+    ],
+    [
+     "crystal violet",
+     "#a88be0"
+    ],
+    [
+     "burial grey",
+     "#5b5d66"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "holy-3",
+  "name": "Elf last-light crusader",
+  "twist": "An old elf crusader who outlived his cause and keeps his small light for the dying.",
+  "job": "Holy (Spirit fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "non-revealing, plain",
+   "clothingSubtype": "hooded cloak over a long robe",
+   "clothes": "long faded madder-red crusader's cloak with a lowered hood and a worn, pale sun emblem on the shoulder, over a loose ankle-length grey-green robe with neat patches at the elbows and hem, a plain pale cord at the waist, old brown leather boots",
+   "palette": [
+    [
+     "faded madder",
+     "#b98078"
+    ],
+    [
+     "pale dawn",
+     "#f2e6b8"
+    ],
+    [
+     "old grey-green",
+     "#4f6b6a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "mail, old crusader's calf-length pale-gold hauberk with a cloth sun yoke",
+   "clothes": "a calf-length hauberk of pale-gold mail worn almost white with age, close over his chest and belly and split at the front from the thigh down, its wide sleeves ending at the elbow over grey-green padded sleeves, a broad faded madder-red cloth yoke with a worn pale sun emblem sewn across the shoulders and upper chest, a plain old leather belt, a long faded madder-red cloak with its hood lying down on his back, old brown leather boots",
+   "palette": [
+    [
+     "faded madder",
+     "#b98078"
+    ],
+    [
+     "pale dawn mail",
+     "#f2e6b8"
+    ],
+    [
+     "old grey-green",
+     "#4f6b6a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "intimidation-8",
+  "name": "Elf runaway hunter",
+  "twist": "A cold elf bounty hunter who brings back runaways for coin and forgets every face.",
+  "job": "Intimidation (work skill)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "non-revealing, plain",
+   "clothingSubtype": "long hunter's cloak",
+   "clothes": "a long slate-blue wool hunter's cloak hanging loose to the calves, a thick dull-maroon scarf layered around the neck and shoulders, a loose slate-blue tunic with a sulphur-yellow cord belt, plain maroon-brown trousers and heavy undecorated boots",
+   "palette": [
+    [
+     "slate blue",
+     "#3c5570"
+    ],
+    [
+     "sulphur",
+     "#d8cf5a"
+    ],
+    [
+     "dull maroon",
+     "#7a3440"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "hooded ranger leathers, calf-length manhunter's coat with a stacked shoulder cape",
+   "clothes": "a calf-length manhunter's armour coat of stiff slate-blue leather, two long hard panels fitted over his lean chest and belly and buckled shut from throat to hip with dull-maroon straps, sulphur-yellow stitching along every seam, a short shoulder cape of three stacked leather layers with a deep hood lying down on his back, long sleeves under hard leather forearm guards, the skirts split at front and back over plain maroon-brown trousers, heavy undecorated boots",
+   "palette": [
+    [
+     "slate blue",
+     "#3c5570"
+    ],
+    [
+     "sulphur",
+     "#d8cf5a"
+    ],
+    [
+     "dull maroon",
+     "#7a3440"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "smithing-2",
+  "name": "Elf armour keeper",
+  "twist": "A faithful elf who has kept his captain's armour bright for centuries and serves without complaint.",
+  "job": "Smithing (work skill)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "non-revealing, body-hugging",
+   "clothingSubtype": "close leather coat with off-centre clasps",
+   "clothes": "a close wine-red leather smith's coat, hip-length with a short flared hem, fastened off-centre by a slanting row of polished brass clasps from the hip up to a high collar, long fitted sleeves with dove-grey suede cuffs to the elbow, dove-grey suede shoulder patches, slim dove-grey wool trousers, brass-buckled black shoes",
+   "palette": [
+    [
+     "wine red",
+     "#73283b"
+    ],
+    [
+     "dove grey",
+     "#bcbec2"
+    ],
+    [
+     "polished brass",
+     "#d2a748"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, spotless old house plate with fan-shaped elbow and knee guards",
+   "clothes": "spotless dove-grey steel full plate covering him from neck to foot, burnished to a soft satin shine, a smooth breastplate and three belly plates shaped to his broad chest and trim waist and buckled shut at the sides with wine-red leather straps, every plate edged in polished brass, large fan-shaped brass-ribbed guards at the elbows and knees, plain rounded shoulder plates, a short pleated wine-red wool skirt below the belly plates, plated legs and shoes, no helmet",
+   "palette": [
+    [
+     "wine red",
+     "#73283b"
+    ],
+    [
+     "dove-grey steel",
+     "#bcbec2"
+    ],
+    [
+     "polished brass",
+     "#d2a748"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "polearm-1",
+  "name": "Elf sarcastic line pikeman",
+  "twist": "A sarcastic elf pikeman who curses every order and is always last to retreat.",
+  "job": "Polearm (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "non-revealing, body-hugging",
+   "clothingSubtype": "fitted quilted arming coat",
+   "clothes": "a faded cobalt quilted arming coat with dull tangerine patches at the elbows and ribs, laced tight over the chest and nipped in at the waist by a plain brown belt, an ash pink neckcloth, close-fitting hose striped in ash pink and dull tangerine, worn brown ankle boots; covered to the throat, with the chest, arms and thighs showing through the fit",
+   "palette": [
+    [
+     "faded cobalt",
+     "#5672bd"
+    ],
+    [
+     "dull tangerine",
+     "#d8843c"
+    ],
+    [
+     "ash pink",
+     "#d8c3c4"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "padded arming jack, pikeman's, basket-weave quilting with puffed upper sleeves",
+   "clothes": "a faded cobalt padded arming jack quilted in a thick basket-weave pattern, stuffed hard over his chest and belly and pulled in at the waist, buckled shut down the front with six short brown straps, a stiff padded collar, big puffed upper sleeves slashed to show dull tangerine, tight padded forearms, a short skirt of square padded tabs at the hips, two dull tangerine patches at the ribs, close-fitting hose striped in ash pink and dull tangerine, worn brown ankle boots",
+   "palette": [
+    [
+     "faded cobalt",
+     "#5672bd"
+    ],
+    [
+     "dull tangerine",
+     "#d8843c"
+    ],
+    [
+     "ash pink",
+     "#d8c3c4"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "weapon-and-shield-3",
+  "name": "Elf round-shield protector",
+  "twist": "A big, patient elf who blocks blow after blow and asks his enemies to go home.",
+  "job": "Weapon and shield (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "non-revealing, body-hugging",
+   "clothingSubtype": "padded coat straining over the belly",
+   "clothes": "a thick heather-mauve quilted coat to mid-thigh, buttoned tight and straining over the chest and round belly, with a butter-yellow collar and cuffs; a wide oak-brown leather shield strap across the chest and a broad belt under the belly; snug oak-brown wool trousers and heavy round-toed boots",
+   "palette": [
+    [
+     "heather mauve",
+     "#9a7aa0"
+    ],
+    [
+     "butter",
+     "#f0dc8a"
+    ],
+    [
+     "oak",
+     "#8a6238"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "padded gambeson, elbow-sleeved, quilted in rings like a round shield",
+   "clothes": "a very thick heather-mauve padded gambeson to mid-thigh, quilted in wide rings that spread out from the middle of his round belly like the face of a round shield, stretched snug over his big chest and buckled shut down one side with oak-brown leather straps, fat butter-yellow padded rolls at the collar and at the elbow-length sleeves, bare thick forearms with oak-brown leather bracers, a broad oak-brown belt under the belly, snug oak-brown wool trousers and heavy round-toed boots",
+   "palette": [
+    [
+     "heather mauve",
+     "#9a7aa0"
+    ],
+    [
+     "butter",
+     "#f0dc8a"
+    ],
+    [
+     "oak",
+     "#8a6238"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "two-handed-graceful-3",
+  "name": "Elf estoc duellist-for-hire",
+  "twist": "A cold elf duellist for hire who kills elegantly, takes his fee and never looks back.",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skintight",
+   "clothingSubtype": "laced hide coat",
+   "clothes": "a bleached-white hide coat cut skintight from its high stiff collar to the hips, laced down the front with arterial-red cord, with two long split tails lined in red; long tight black gloves reaching the upper arms; close-fitting white hide breeches and slim black knee boots",
+   "palette": [
+    [
+     "bleached white",
+     "#f3f3f1"
+    ],
+    [
+     "black glove",
+     "#1c1c20"
+    ],
+    [
+     "arterial red",
+     "#c01f2e"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "boiled-leather duelling armour, bleached white, long-sleeved with a slanting front",
+   "clothes": "slim duelling armour of bleached-white boiled leather, hard and smooth and moulded to his lean chest, abs and narrow waist, its front panel folded across from the right shoulder to the left hip and fastened along the slant with a row of small arterial-red buckles, a high stiff collar, small layered leather shoulder guards, long close leather sleeves, two long split tails lined in red at the back, black gloves to the elbow, close-fitting white hide breeches and slim black knee boots",
+   "palette": [
+    [
+     "bleached white",
+     "#f3f3f1"
+    ],
+    [
+     "black glove",
+     "#1c1c20"
+    ],
+    [
+     "arterial red",
+     "#c01f2e"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "bow-4",
+  "name": "Elf treetop sniper",
+  "twist": "A motionless elf sniper who waits in the trees for days and needs only one arrow.",
+  "job": "Bow (Ranged fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skintight",
+   "clothingSubtype": "laced hide with bare shoulders",
+   "clothes": "close-fitting sleeveless shadow-green hide jerkin laced up the front with cold mint cord, shoulders and upper arms bare, shadow-green scarf over the lower face, long dull brown archer's gloves, matching tight green hide leggings, dull brown leaf-cut gaiters over soft shoes",
+   "palette": [
+    [
+     "shadow green",
+     "#1d3b30"
+    ],
+    [
+     "cold mint",
+     "#b5dccb"
+    ],
+    [
+     "dull brown",
+     "#6a5441"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "hooded ranger leathers, sleeveless, ridged like tree bark",
+   "clothes": "a sleeveless shadow-green leather ranger's armour, its thick hide tooled in rough upright ridges like tree bark, fitted hard over his chest, abs and waist and ending at the hips in an uneven edge, laced shut from collar to hem with cold-mint cord under three dull-brown buckled straps, a pointed shadow-green hood lying down on his back, bare shoulders and upper arms, long dull-brown archer's gloves with hard leather forearm plates, tight green hide leggings with bark-ridged thigh guards, soft dull-brown boots",
+   "palette": [
+    [
+     "shadow green",
+     "#1d3b30"
+    ],
+    [
+     "cold mint",
+     "#b5dccb"
+    ],
+    [
+     "dull brown",
+     "#6a5441"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "weapon-and-shield-4",
+  "name": "Elf spiked-buckler brawler",
+  "twist": "A brawling elf who fights dirty with a spiked buckler and grins when he is outnumbered.",
+  "job": "Weapon and shield (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skimpy",
+   "clothingSubtype": "shoulder harness over a bare torso with trunks",
+   "clothes": "a single black leather shoulder strap set with iron spikes, buckled diagonally across a bare chest; fitted black wool trunks with iron studs along the side seams, cut high on the thigh, under a toxic-green belt with nothing hanging from it; black leather wraps on both forearms; tall black boots with rows of iron buckles; bare abs and thighs",
+   "palette": [
+    [
+     "spike black",
+     "#25222a"
+    ],
+    [
+     "toxic green",
+     "#8fd02f"
+    ],
+    [
+     "plain iron",
+     "#7d8287"
+    ]
+   ],
+   "lowerGarment": "fitted black wool trunks with iron studs along the side seams",
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "boiled-leather brawler's jerkin, short-sleeved, with a jagged bear-trap front",
+   "clothes": "a toxic-green boiled-leather jerkin, hard and scuffed and moulded to his huge chest and abs, its two front halves locking shut down the middle in a row of big jagged teeth like a closed bear trap, every tooth rimmed in plain iron, ending at the waist, a stiff black leather collar open at the throat, short black leather sleeves with jagged edges tight on his upper arms, bare forearms with plain iron wrist guards, fitted spike-black wool breeches, a black leather belt with an iron buckle and nothing hanging from it, knee-high black leather boots with iron toe caps",
+   "palette": [
+    [
+     "spike black",
+     "#25222a"
+    ],
+    [
+     "toxic green",
+     "#8fd02f"
+    ],
+    [
+     "plain iron",
+     "#7d8287"
+    ]
+   ],
+   "lowerGarment": "fitted spike-black wool breeches",
+   "restraint": null
+  }
+ },
+ {
+  "id": "two-handed-heavy-3",
+  "name": "Elf arena strongman",
+  "twist": "A booming elf strongman who swings a huge spiked maul and plays to the cheering arena.",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skimpy",
+   "clothingSubtype": "bare-chested strongman with a short cape and wrestling trunks",
+   "clothes": "a short scarlet cape fastened at the collarbone with a round gold clasp and falling only to the shoulder blades, a fully bare chest and belly, high-waisted sun-yellow wrestling trunks with a broad royal-blue waistband and royal-blue side stripes, bare thick thighs, wide scarlet leather wrist cuffs studded in gold, laced royal-blue wrestling boots to mid-calf",
+   "palette": [
+    [
+     "scarlet",
+     "#d8263a"
+    ],
+    [
+     "sun yellow",
+     "#f6c936"
+    ],
+    [
+     "royal blue",
+     "#2343a8"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "boiled-leather arena cuirass, sleeveless, with a great yellow star and a short cape",
+   "clothes": "a sleeveless scarlet boiled-leather arena cuirass, thick and glossy, rounded over his heavy chest and whole round belly and ending at the waist, one great sun-yellow leather star riveted across the front from chest to belly with big gold studs, buckled shut at both sides with royal-blue straps, a short royal-blue cape falling only to the shoulder blades, bare thick arms with wide gold-studded scarlet wrist guards, high-waisted sun-yellow wrestling trunks with royal-blue side stripes, bare thick thighs, laced royal-blue wrestling boots to mid-calf",
+   "palette": [
+    [
+     "scarlet",
+     "#d8263a"
+    ],
+    [
+     "sun yellow",
+     "#f6c936"
+    ],
+    [
+     "royal blue",
+     "#2343a8"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "smithing-4",
+  "name": "Elf bronze shield maker",
+  "twist": "A laughing elf shield maker who beats bronze like a drum and cheers up the whole forge.",
+  "job": "Smithing (work skill)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skimpy",
+   "clothingSubtype": "harness strap over a bare torso",
+   "clothes": "bare chest and abs, one broad burnt-orange leather strap studded with bronze discs running from the left shoulder to the right hip, short tight burnt-orange wool breeches ending high on the thigh, a wide bronze-plated belt with nothing hanging from it, sky-blue cloth wraps on both forearms, sturdy bronze-capped brown boots with sky-blue socks folded over the top",
+   "palette": [
+    [
+     "burnt orange",
+     "#d9682a"
+    ],
+    [
+     "bronze",
+     "#a97a3d"
+    ],
+    [
+     "sky",
+     "#93cbe8"
+    ]
+   ],
+   "lowerGarment": "short tight burnt-orange wool breeches ending high on the thigh",
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "scale, sleeveless waist-length shirt of large round bronze discs",
+   "clothes": "a sleeveless scale shirt of large round bronze discs he beat himself, each domed like a tiny shield and overlapping the next in level rows, tight over his huge chest and abs and ending at the waist, buckled shut at the left side with three straps, the collar, arm holes and hem bound in burnt-orange leather, bare thick arms with sky-blue cloth wraps on both forearms, short tight burnt-orange wool breeches ending high on the thigh, a wide bronze-plated belt with nothing hanging from it, bare thighs, sturdy bronze-capped brown boots with sky-blue socks folded over the top",
+   "palette": [
+    [
+     "burnt orange",
+     "#d9682a"
+    ],
+    [
+     "bronze",
+     "#a97a3d"
+    ],
+    [
+     "sky",
+     "#93cbe8"
+    ]
+   ],
+   "lowerGarment": "short tight burnt-orange wool breeches ending high on the thigh",
+   "restraint": null
+  }
+ },
+ {
+  "id": "dual-wield-3",
+  "name": "Elf two-longsword veteran",
+  "twist": "A weary elf who carries his own sword and his lost brother's into every battle.",
+  "job": "Dual wield (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "revealing",
+   "clothingSubtype": "one-sided cutaway gambeson",
+   "clothes": "faded campaign-blue quilted gambeson with one long sleeve, cut away down the other side to bare the whole shoulder, half the chest and the muscled flank, worn brass buckles along the cut edge, two brown leather sword belts with worn brass fittings crossed at the hips, fitted cloud-grey wool trousers, scuffed brown riding boots",
+   "palette": [
+    [
+     "campaign blue",
+     "#47618a"
+    ],
+    [
+     "worn brass",
+     "#a8894c"
+    ],
+    [
+     "cloud grey",
+     "#c5c8c9"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "mail, two-metal hauberk joined down the middle, half steel and half brass",
+   "clothes": "a mid-thigh mail hauberk joined from two old shirts, the left half cloud-grey steel rings and the right half worn brass rings, the two riveted together in a straight line down the middle, close over his broad chest and abs, long mail sleeves to the wrist, a thick campaign-blue padded collar standing at the neck and a campaign-blue padded hem showing below the mail, two brown leather sword belts crossed at the hips, fitted campaign-blue wool trousers with plain steel knee guards, scuffed brown riding boots",
+   "palette": [
+    [
+     "campaign blue",
+     "#47618a"
+    ],
+    [
+     "worn brass",
+     "#a8894c"
+    ],
+    [
+     "cloud-grey steel",
+     "#c5c8c9"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "draconic-1",
+  "name": "Elf dragon-warden cynic",
+  "twist": "A sour elf who calls dragons greedy old lizards and protects them from hunters anyway.",
+  "job": "Draconic (Spirit fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "revealing",
+   "clothingSubtype": "backless halter with bare flanks",
+   "clothes": "a singed copper-red dragon-hide half-cape over one shoulder, a smoke-blue high-collared halter top with no back and open sides that bare his flanks, a broad dragon-brass belt, fitted dark brown trousers and worn copper-brown boots",
+   "palette": [
+    [
+     "singed copper",
+     "#9a3f22"
+    ],
+    [
+     "smoke blue",
+     "#6fa6c4"
+    ],
+    [
+     "dragon brass",
+     "#d8b04a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, fire-tinted dragon warden's plate with folded-wing shoulders",
+   "clothes": "smoke-blue full plate covering him from neck to foot, its steel tinted by dragon fire and shading to singed copper along every edge, a breastplate with one sharp ridge down the middle and three pointed belly plates fitted to his chest and waist and buckled shut at the sides, tall shoulder plates shaped like folded dragon wings with thin copper ribs, clawed gauntlets, a broad dragon-brass belt, pointed knee guards and plated boots, no helmet",
+   "palette": [
+    [
+     "singed copper",
+     "#9a3f22"
+    ],
+    [
+     "smoke-blue steel",
+     "#6fa6c4"
+    ],
+    [
+     "dragon brass",
+     "#d8b04a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "alchemy-1",
+  "name": "Elf explosive-salts inventor",
+  "twist": "A reckless elf inventor who mixes explosive salts and grins through every cloud of smoke.",
+  "job": "Alchemy (work skill)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "revealing",
+   "clothingSubtype": "open chest, one-sleeved coat",
+   "clothes": "a waist-length sulphur-orange coat with singed edges and only one long sleeve, the other arm bare to the shoulder, held by a single strap across his bare chest and open down to the stomach, a wide scorched-black tool belt with violet pouches, tight scorched-black trousers with smoke-violet knee patches and black ankle boots",
+   "palette": [
+    [
+     "sulphur orange",
+     "#f0962e"
+    ],
+    [
+     "violet smoke",
+     "#8a6fb0"
+    ],
+    [
+     "scorched black",
+     "#2d2724"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "boiled-leather blast armour, one hooped armoured arm and one bare",
+   "clothes": "a singed sulphur-orange boiled-leather blast cuirass, one thick smooth front curving over his lean chest and stomach and pitted with small black burns, buckled shut down the right side with violet straps and ending at the hips, a high flared leather collar standing clear of the jaw, the left arm covered from shoulder to wrist in overlapping orange leather hoops with a heavy black glove, the right arm bare to the shoulder, a wide scorched-black tool belt with violet pouches, tight scorched-black trousers with smoke-violet knee patches and black ankle boots",
+   "palette": [
+    [
+     "sulphur orange",
+     "#f0962e"
+    ],
+    [
+     "violet smoke",
+     "#8a6fb0"
+    ],
+    [
+     "scorched black",
+     "#2d2724"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "mining-5",
+  "name": "Elf cave-in tunneller",
+  "twist": "A fiery elf tunneller who runs toward every cave-in and digs until everyone is safe.",
+  "job": "Mining (work skill)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "revealing",
+   "clothingSubtype": "belly window, cropped padded jacket",
+   "clothes": "a cropped signal-red padded miner's jacket ending at the ribs, buckled straight across the chest with two broad stone-coloured straps, thick stone-coloured shoulder pads, a low stand collar open at the throat, long sleeves with stone cuffs, the whole midriff and hard abs bare, a plain navy leather belt with nothing hanging from it, tight dark navy wool trousers, red-laced navy work boots",
+   "palette": [
+    [
+     "signal red",
+     "#d2352b"
+    ],
+    [
+     "stone",
+     "#a69c8c"
+    ],
+    [
+     "dark navy",
+     "#20304f"
+    ]
+   ],
+   "lowerGarment": "tight dark navy wool trousers",
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "boiled-leather tunneller's cuirass, sleeveless, with raised bars like tunnel props",
+   "clothes": "a sleeveless signal-red boiled-leather tunneller's cuirass, hard and scuffed and moulded to his chest and abs, ending at the waist, crossed by thick raised stone-coloured leather bars, two upright and two level, like the timber props of a tunnel, buckled shut at both sides, broad square stone-coloured shoulder guards, a short collar open at the throat, bare muscular arms with stone-coloured leather forearm guards, a plain navy leather belt with nothing hanging from it, tight dark navy wool trousers, red-laced navy work boots",
+   "palette": [
+    [
+     "signal red",
+     "#d2352b"
+    ],
+    [
+     "stone",
+     "#a69c8c"
+    ],
+    [
+     "dark navy",
+     "#20304f"
+    ]
+   ],
+   "lowerGarment": "tight dark navy wool trousers",
+   "restraint": null
+  }
+ },
+ {
+  "id": "crossbow-4",
+  "name": "Elf crossbow-line sergeant",
+  "twist": "A disciplined elf sergeant who loads, aims and commands without ever changing his expression.",
+  "job": "Crossbow (Ranged fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "military",
+   "clothingSubtype": "infantry, fitted buttoned coat",
+   "clothes": "a fitted vivid violet infantry coat buttoned to a high stiff collar with two rows of brass buttons, cut close at the waist with short split tails, crisp white cross-belts over the chest, brass shoulder bars, one brass-plated leather shooting glove to the elbow, close white breeches and tall polished black boots",
+   "palette": [
+    [
+     "regiment violet",
+     "#7a1fb8"
+    ],
+    [
+     "belt white",
+     "#eeece2"
+    ],
+    [
+     "signal brass",
+     "#d0a03c"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "brigandine, infantry sergeant's, double-breasted with plated arms and legs",
+   "clothes": "a fitted hip-length brigandine of vivid violet cloth over steel plates, cut like a sergeant's coat with a double-breasted front, two straight rows of large brass rivets down the chest and belly and small brass rivets all over, buckled shut at the side and drawn in at the waist, a high stiff steel collar, crisp white cross-belts over the chest, brass-edged steel plates covering the arms from shoulder to wrist, plain steel gauntlets, close white breeches under steel thigh and knee plates, tall polished black boots",
+   "palette": [
+    [
+     "regiment violet",
+     "#7a1fb8"
+    ],
+    [
+     "belt white",
+     "#eeece2"
+    ],
+    [
+     "signal brass",
+     "#d0a03c"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "two-handed-heavy-1",
+  "name": "Elf great-axe mercenary",
+  "twist": "A bitter elf mercenary who scoffs at glory and swings his great axe for hopeless causes.",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "battered half-plate, one pauldron missing",
+   "clothes": "scarred verdigris-green half-plate with a dented breastplate and a single large pauldron, the other shoulder showing only lead-grey padded sleeve and loose straps, a ragged burnt-sienna cloth wrapped at the waist, lead-grey trousers, mismatched greaves and worn boots",
+   "palette": [
+    [
+     "verdigris",
+     "#3f8f7a"
+    ],
+    [
+     "burnt sienna",
+     "#a34a1f"
+    ],
+    [
+     "lead grey",
+     "#55565e"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "coat of plates, sellsword's knee-length leather coat with large outside plates and mail sleeves",
+   "clothes": "a heavy old coat of plates, a knee-length sleeveless coat of thick burnt-sienna leather with large rectangular lead-grey steel plates riveted to the outside in three level rows over his chest and belly, each plate held by big round verdigris-green copper rivets, buckled shut at both sides and drawn in at his narrow waist by a wide plain belt, its leather skirt split at the front and worn ragged along the hem, long lead-grey mail sleeves to the wrist, heavy verdigris copper forearm guards, dark lead-grey wool trousers, plain steel knee plates and scuffed burnt-sienna leather boots, no helmet",
+   "palette": [
+    [
+     "verdigris",
+     "#3f8f7a"
+    ],
+    [
+     "burnt sienna",
+     "#a34a1f"
+    ],
+    [
+     "lead grey",
+     "#55565e"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "weapon-and-shield-2",
+  "name": "Elf shield-line captain",
+  "twist": "A natural elf captain who steps into the gap first and gathers everyone behind his shield.",
+  "job": "Weapon and shield (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "breastplate over sleeveless mail",
+   "clothes": "a weathered copper breastplate strapped over a thigh-length sleeveless shirt of dark mail, muscular arms bare down to short copper bracers; a sun-red scarf wrapped loosely around the neck; dark fitted trousers with strapped copper greaves over sturdy leather boots",
+   "palette": [
+    [
+     "copper",
+     "#b9673c"
+    ],
+    [
+     "sun red",
+     "#d9482b"
+    ],
+    [
+     "dark mail",
+     "#474c54"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "mail, short-sleeved captain's hauberk with a sun of copper rings",
+   "clothes": "a knee-length hauberk of dark steel mail, tight over his broad chest and abs and split at both sides, a great sun with long rays woven into the chest and belly in bright copper rings, short mail sleeves ending above the elbow to show his muscular arms, long copper forearm guards, a sun-red scarf wrapped loosely around the neck, a wide brown leather belt drawing the mail in at the waist, dark fitted trousers under copper knee guards and greaves, sturdy leather boots",
+   "palette": [
+    [
+     "copper",
+     "#b9673c"
+    ],
+    [
+     "sun red",
+     "#d9482b"
+    ],
+    [
+     "dark mail",
+     "#474c54"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "polearm-4",
+  "name": "Elf kind-hearted glaive guardian",
+  "twist": "A kind, strong elf who carries a heavy glaive and hopes each fight ends in talking.",
+  "job": "Polearm (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "rounded pauldrons over an open-sided padded tunic",
+   "clothes": "large rounded rose-gold shoulder plates joined by a rose-gold collar plate, over a soft white padded sleeveless tunic open down both sides to bare the ribs and flanks, a wide meadow green sash at the waist, matching rose-gold forearm guards, fitted soft white trousers, tan leather boots with rose-gold knee plates; thick upper arms bare",
+   "palette": [
+    [
+     "rose gold",
+     "#e6a58e"
+    ],
+    [
+     "soft white",
+     "#f8f5ea"
+    ],
+    [
+     "meadow green",
+     "#79b55c"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, smooth rounded guardian's plate in meadow green",
+   "clothes": "bright meadow-green enamelled full plate covering him from neck to foot, every piece smooth and rounded like a river stone, a deep breastplate and three curved belly plates over his huge chest and strong waist, all bordered in broad rose-gold bands and buckled shut at the sides, big round shoulder plates, thick plated arms with round rose-gold elbow guards, a soft white padded collar showing at the neck, a soft white cloth sash tied flat at the waist, round knee guards and broad plated boots, no helmet",
+   "palette": [
+    [
+     "rose gold",
+     "#e6a58e"
+    ],
+    [
+     "soft white",
+     "#f8f5ea"
+    ],
+    [
+     "meadow green",
+     "#79b55c"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "spirit-unorthodox-4",
+  "name": "Elf spirit puppeteer",
+  "twist": "A sneering elf puppeteer whose small spirit marionettes fight for him while he mocks the crowd.",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "sleeveless enamelled half-plate with a short cape",
+   "clothes": "sleeveless blackened steel half-plate with a fitted breastplate and tassets, its edges inlaid with bitter-teal enamel in curling thread patterns, a short rust-rose cape hanging from the back of the collar to the shoulder blades, both arms bare from the shoulder with blackened steel vambraces at the forearms, fitted smoke-black breeches and tall black riding boots with teal-enamelled knee cops",
+   "palette": [
+    [
+     "bitter teal",
+     "#1f6b6e"
+    ],
+    [
+     "rust rose",
+     "#b85a5e"
+    ],
+    [
+     "smoke black",
+     "#232226"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, puppeteer's plate with ball joints like a marionette",
+   "clothes": "bitter-teal enamelled full plate covering him from neck to foot and built like a marionette, with large round smoke-black steel balls at the shoulders, elbows and knees, a smooth breastplate and two belly plates fitted to his chest and narrow waist and buckled shut at the sides, thin curling thread patterns inlaid in black across the front, slim plated arms with fine-fingered black gauntlets, a short rust-rose cape hanging from the back of the collar to the shoulder blades, slim plated legs and pointed plated shoes, no helmet",
+   "palette": [
+    [
+     "bitter teal",
+     "#1f6b6e"
+    ],
+    [
+     "rust rose",
+     "#b85a5e"
+    ],
+    [
+     "smoke black",
+     "#232226"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ }
+]

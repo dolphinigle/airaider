@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-1",
+  "name": "Roman pantomime-star thrall",
+  "archetypeFamily": "idol / diva",
+  "twist": "A dazzling Roman pantomime star who plays every goddess and treats the yard as her theatre.",
+  "personality": "dramatic, proud, radiant, generous to her audience",
+  "expression": "a grand, glowing smile with her chin lifted",
+  "face": "a Roman face with luminous ivory skin, a grand high-bridged profile, strong dark arched brows and full lips; long black spiral curls pinned high at one side and spilling past the shoulder; green-gold hazel eyes lined in dark kohl; a mature, striking adult face",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, strong dancer's calves, luminous ivory shoulders and arms",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shouldered stage drape with a waist cutout",
+  "clothes": "a faded peacock-blue stage drape pinned at one shoulder with the other bare, an opening at the waist edged in old-gold beadwork with several beads missing, long split folds to the ankle showing one leg to mid-thigh, a worn ivory underskirt and flat laced sandals",
+  "palette": [
+   [
+    "faded peacock",
+    "#3c7c83"
+   ],
+   [
+    "old gold",
+    "#b7924a"
+   ],
+   [
+    "ivory",
+    "#e5dbc5"
+   ]
+  ],
+  "kit": "a wide folding fan painted with a blue-green peacock-feather pattern, its edges worn",
+  "variant": "painted stage fan",
+  "work": "Artistry: performs silent dance-dramas for the household and its guests",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Dramatic",
+  "before": "A pantomime star of a great Roman theatre",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered iron collar with a dull bronze tone sits close round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a painted folding fan",
+  "keepsake": "a small gilded laurel-leaf hair comb"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-2",
+  "name": "European travelling-dulcimer-player thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "A wistful European travelling dulcimer player whose songs always drift back to the open road.",
+  "personality": "wistful, gentle, dreamy, restless",
+  "expression": "a soft, faraway look with a faint sad smile",
+  "face": "a European face with light, lightly freckled skin, high soft cheekbones, a slim straight nose and a wide gentle mouth; long caramel hair full of thin braids, loose to the waist; dreamy blue-green eyes; a young woman's adult face",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, light skin with freckles over the shoulders and collarbones",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless patchwork waistcoat in road-dust tan and faded leaf green, its deep neck hanging open over a snug dull-sky-blue cloth band, a frayed cord belt, a long ragged tan skirt with a torn uneven hem, bare feet",
+  "palette": [
+   [
+    "road dust",
+    "#a99373"
+   ],
+   [
+    "faded leaf",
+    "#71805b"
+   ],
+   [
+    "dull sky",
+    "#7895a5"
+   ]
+  ],
+  "kit": "a small flat hammered dulcimer of worn honey-coloured wood with two light wooden beaters",
+  "variant": "hammered dulcimer",
+  "work": "Artistry: plays quiet travelling songs for the evening meal",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Longing",
+  "before": "A wandering dulcimer player at country fairs",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "A rawhide collar is tied round her neck, and an iron cuff on her left ankle is joined by a short chain to a small rough iron ball.",
+  "jobPiece": "a small hammered dulcimer",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-3",
+  "name": "European court-viol-player thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A composed European viol player who performs without a fault and never smiles at applause.",
+  "personality": "cold, composed, exact, proud, private",
+  "expression": "a cool, level gaze with closed, unsmiling lips",
+  "face": "a European face with smooth porcelain skin, a long refined oval shape, thin straight brows, a narrow nose and a small beauty spot under the left eye; black hair in a sleek low chignon without a loose strand; silver-grey eyes; an elegant, grown woman's face",
+  "body": "slender",
+  "bodyText": "tall and willowy with a long neck, a narrow waist and long legs, lightly toned porcelain arms",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "sheath gown",
+  "clothes": "a faded smoke-violet concert sheath gown fitted close from shoulder to ankle, sleeveless with bare arms, a high collar of sheer black layers over an opaque bodice, dull silver thread fraying along the seams, a narrow mended hem and scuffed black slippers",
+  "palette": [
+   [
+    "smoke violet",
+    "#72677f"
+   ],
+   [
+    "black",
+    "#302d35"
+   ],
+   [
+    "dull silver",
+    "#b3b4b5"
+   ]
+  ],
+  "kit": "a dark-varnished six-stringed viol with a carved scroll, and its slender bow",
+  "variant": "six-stringed viol",
+  "work": "Artistry: plays formal chamber music for the household's guests",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Cold",
+  "before": "First viol player in a duke's court ensemble",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A single plain cord is knotted round her right wrist.",
+  "jobPiece": "a viol and its bow",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-4",
+  "name": "Roman cymbal-dancer thrall",
+  "archetypeFamily": "lusty",
+  "twist": "A flushed, hearty Roman cymbal dancer who flirts with the front row and loves every encore.",
+  "personality": "flirtatious, hearty, confident, frank, merry",
+  "expression": "deeply flushed, heavy-lidded, with a wide inviting smile",
+  "face": "a Roman face with warm cream skin and a constant deep blush across the cheeks and nose, a strong curved nose, full parted lips and rounded cheekbones; tumbling dark cherry-brown waves held back by a twisted red cloth; heavy-lidded hazel eyes; a ripe, confident adult face",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, warm cream skin flushed pink at the shoulders",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "two-piece dance costume",
+  "clothes": "a faded ruby breast wrap tied firmly at the back with worn gold tassels along its lower edge, a bare midriff, a low short ruby dance skirt with a tarnished gold border over opaque rose-cream trunks, bare legs and soft flat slippers",
+  "palette": [
+   [
+    "faded ruby",
+    "#a33f4c"
+   ],
+   [
+    "worn gold",
+    "#c29c50"
+   ],
+   [
+    "rose cream",
+    "#e3bea8"
+   ]
+  ],
+  "kit": "two pairs of small brass finger cymbals on red cord loops",
+  "variant": "brass finger cymbals",
+  "work": "Artistry: dances to her own cymbals at feasts and evening shows",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "southern",
+  "disposition": "Charmer",
+  "before": "A cymbal dancer at Roman harvest feasts",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "brass finger cymbals",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-5",
+  "name": "European comic-actress thrall",
+  "archetypeFamily": "joker",
+  "twist": "A jolly European comic actress who keeps the captives laughing through even the longest evening.",
+  "personality": "jolly, quick-witted, warm, hardy",
+  "expression": "a broad, lopsided grin with one eyebrow raised",
+  "face": "a European face with fair skin, a freckled upturned nose, a wide elastic smile, lively ginger brows and laugh lines at the eyes; short bouncy ginger curls round the ears; twinkling blue eyes; a cheerful grown woman's face",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and sturdy legs, fair skin freckled on the forearms",
+  "mark": "",
+  "heightCm": 160,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug hip-length jacket made from old curtain-red cloth and pinned close at the waist, its sleeves ragged at the elbow, an oversized floppy mustard bow at the collar, tight faded grey-green and mustard striped hose with a darned knee, worn cloth shoes",
+  "palette": [
+   [
+    "curtain red",
+    "#984f49"
+   ],
+   [
+    "mustard",
+    "#b7914b"
+   ],
+   [
+    "faded grey-green",
+    "#7c8a78"
+   ]
+  ],
+  "kit": "a pair of long wooden spoons, worn smooth, clapped together for rhythm and jokes",
+  "variant": "wooden clapping spoons",
+  "work": "Artistry: plays short comic scenes and songs for the evening crowd",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Cheerful survivor",
+  "before": "A comic actress in a travelling theatre company",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A plain wooden cuff closes round each wrist, the two not joined to each other.",
+  "jobPiece": "a pair of wooden spoons",
+  "keepsake": ""
+ }
+]

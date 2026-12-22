@@ -112,17 +112,17 @@
   "mark": "",
   "heightCm": 183,
   "bulge": "none",
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "bare-chested with breeches",
-  "clothes": "torn faded-red headcloth knotted at the back of the head, bare chest and arms, tight scuffed-brown hide breeches worn pale at the knees, a cracked wide hide belt with a dull buckle, dust-coloured cloth wraps round the shins, split low boots",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "studded leather, one-shouldered wrapped cuirass, eastern dress",
+  "clothes": "a torn faded-red headcloth knotted at the back of the head, a one-shouldered cuirass of thick scuffed-brown hide set with flat square iron studs in close upright rows, several studs missing, wrapped from the left shoulder across his chest and belly and buckled shut down the right side with three dull buckles, ending at the waist and leaving the right shoulder and both arms bare, tight faded-red breeches worn pale at the knees, dust-coloured cloth wraps round the shins, split low brown boots",
   "palette": [
-   [
-    "faded red",
-    "#a04a3e"
-   ],
    [
     "scuffed brown",
     "#6b4f3c"
+   ],
+   [
+    "faded red",
+    "#a04a3e"
    ],
    [
     "dust",
@@ -140,7 +140,7 @@
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "heavy",
-  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit, framing his bare chest and crossing at an iron ring between his shoulder blades, and a heavy iron cuff sits on each wrist, the two cuffs unjoined.",
+  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit over the hide armour, framing his chest and crossing at an iron ring between his shoulder blades, and a heavy iron cuff sits on each wrist, the two cuffs unjoined.",
   "jobPiece": "a short field hoe",
   "keepsake": ""
  },

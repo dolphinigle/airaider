@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-1",
+  "name": "European mineral-water chemist thrall",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A reclusive European mineral-water chemist who whispers to strangers and brightens over every fizzing bottle.",
+  "personality": "shy, bookish, curious, gentle",
+  "expression": "a shy blush, eyes lowered, the start of a smile",
+  "face": "a European face, an adult woman with indoor-pale fair skin, a soft oval jaw, a small straight nose and full lips; bright grey eyes behind round wire spectacles; long tangled dark blonde hair gathered in a lopsided wooden clip, loose strands over her cheeks",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; pale fair skin, soft forearms",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "",
+  "clothingSubtype": "oversized work smock",
+  "clothes": "a huge grey-blue sackcloth work smock hanging loose to mid-calf, its crooked collar buttoned one hole wrong, the wide sleeves bunched at her elbows, pale bleached splashes down the front, rust-brown patches on the pockets, plain cloth shoes; only her forearms and ankles show",
+  "palette": [
+   [
+    "grey blue",
+    "#7b8c9b"
+   ],
+   [
+    "bleached stain",
+    "#d9d3bf"
+   ],
+   [
+    "rust",
+    "#9b664b"
+   ]
+  ],
+  "kit": "a corked clear glass bottle of fizzing mineral water, without a label",
+  "variant": "corked bottle",
+  "work": "Alchemy: bottles fizzing mineral waters and mixes bath salts in the alchemy workshop",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Shy",
+  "before": "A chemist who made mineral waters for a spa",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A single thin cord is tied round her left wrist.",
+  "jobPiece": "a corked bottle of fizzing water",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-2",
+  "name": "Roman antidote-brewer thrall",
+  "archetypeFamily": "schemer",
+  "twist": "A patient Roman antidote brewer who serves politely and remembers every secret spoken near her bench.",
+  "personality": "patient, polite, observant, calculating",
+  "expression": "a small courteous smile under watchful eyes",
+  "face": "a Roman face, a mature adult beauty with cool ivory skin, a thin elegant high-bridged nose, high cheekbones and a fine pointed chin; watchful green eyes under slim dark brows; black hair in a smooth coil at the back of her head, one long straight lock falling past her cheek",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle; cool ivory skin, slim shoulders and a long neck",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "silk sheath gown",
+  "clothes": "a faded viper-green silk sheath gown fitted from shoulder to knee and narrow to the ankle, a finely pleated high throat, long close sleeves frayed at the cuffs, worn pale-gold piping along the seams, a dark bronze cloth band at the waist, small mends down one side; covered to the throat, the whole line of her figure showing",
+  "palette": [
+   [
+    "viper green",
+    "#64794a"
+   ],
+   [
+    "dark bronze",
+    "#665034"
+   ],
+   [
+    "pale gold",
+    "#d0b979"
+   ]
+  ],
+  "kit": "a small dark bronze mortar with its pestle",
+  "variant": "mortar and pestle",
+  "work": "Alchemy: grinds herbs and minerals for antidotes and potions in the alchemy workshop",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Schemer",
+  "before": "An antidote brewer to a suspicious noble house",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "An iron manacle closes over the sleeve on each wrist, the two joined by a short dark iron chain, and a thin hinged iron collar sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a bronze mortar and pestle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-3",
+  "name": "European tincture-weigher thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "An expressionless European tincture weigher who follows each recipe exactly and never spills a drop.",
+  "personality": "precise, obedient, quiet, composed",
+  "expression": "a calm, blank face with level eyes",
+  "face": "a European face, an adult woman with clear porcelain skin, smooth still features, a straight narrow nose, a softly squared jaw and pale closed lips; pale blue eyes under straight brows; silver-brown hair, perfectly straight to the shoulder blades, parted at the side and tucked behind both ears",
+  "body": "slender",
+  "bodyText": "a slim, upright figure with long legs, a narrow waist and light muscle; porcelain skin, slender neck and fine hands",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "apron-front tunic",
+  "clothes": "a bleached ash linen tunic-sheath cut close and straight to below the knee, a flat square slate-violet apron panel sewn to the front, flat cloth ties drawn snug at both hips, close sleeves ending above the wrists, faint green tincture stains along the frayed hem, plain grey stockings and cloth shoes; covered, with her slim outline showing",
+  "palette": [
+   [
+    "bleached ash",
+    "#c5c1b5"
+   ],
+   [
+    "slate violet",
+    "#656275"
+   ],
+   [
+    "faint green",
+    "#90a08c"
+   ]
+  ],
+  "kit": "a small pair of brass hand scales with two round pans",
+  "variant": "brass hand scales",
+  "work": "Alchemy: weighs and measures tinctures for salves and potions in the alchemy workshop",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Perfectly trained",
+  "before": "A tincture weigher in a large city apothecary",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A thin rough iron cuff sits round each bare wrist, the two cuffs separate with no chain between them.",
+  "jobPiece": "small brass hand scales",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-4",
+  "name": "European rosewater-maker thrall",
+  "archetypeFamily": "airhead",
+  "twist": "A happy European rosewater maker who smiles at every bubble and forgets which bottle comes next.",
+  "personality": "cheerful, dreamy, forgetful, affectionate",
+  "expression": "a wide, sunny smile with dreamy eyes",
+  "face": "a European face, an adult woman with creamy fair skin and pink cheeks, high rounded cheekbones, a softly upturned nose and a full smiling mouth; large dreamy green eyes; voluminous rose-gold waves to the middle of her back, held off her face by a wide cream ribbon",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs; creamy fair skin with a warm pink flush",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "perfume seller's dress",
+  "clothes": "a faded petal-pink perfume seller's dress with a full skirt to mid-calf, a big soft cream bow at the collar, short puffed sleeves with one seam mended, a long cream apron stained rosehip red and tied behind in a wide bow, scuffed rosehip-red ankle boots; modestly covered, her forearms bare",
+  "palette": [
+   [
+    "petal pink",
+    "#d9a3a5"
+   ],
+   [
+    "cream",
+    "#ecdfc8"
+   ],
+   [
+    "rosehip",
+    "#a94f55"
+   ]
+  ],
+  "kit": "a round-bellied copper rosewater jug with a slim spout",
+  "variant": "copper rosewater jug",
+  "work": "Alchemy: distils rosewater and scents soaps and oils in the alchemy workshop",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Cheerful survivor",
+  "before": "A rosewater maker in a busy perfume shop",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a copper rosewater jug",
+  "keepsake": "a small empty glass perfume bottle on a rosehip-red ribbon round her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-5",
+  "name": "Roman hair-dye-maker thrall",
+  "archetypeFamily": "tsundere",
+  "twist": "A hot-tempered Roman hair-dye maker who insults every customer and gives them the perfect shade.",
+  "personality": "hot-tempered, proud, sharp-tongued, secretly caring",
+  "expression": "an angry glare and a scornful frown, her ears blushing",
+  "face": "a Roman face, an adult woman with warm ivory skin, sharp black brows, a strong straight nose, a defined jaw and a short full mouth; angry hazel eyes and ears flushed red; thick wavy black hair in a high side ponytail falling over one shoulder, its lower third dyed henna red",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm forearms; warm ivory skin, fingertips stained henna red",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted dyer's jacket",
+  "clothes": "a faded violet dye-house jacket cut tight to the waist with broad crossed lapels and two rows of cloth buttons, the sleeves shoved up above the elbows, a stained white blouse collar beneath, a narrow stained-white skirt to below the knee splashed with henna and violet dye, scuffed dark ankle boots; covered and close-fitting, her forearms bare",
+  "palette": [
+   [
+    "faded violet",
+    "#78609a"
+   ],
+   [
+    "henna",
+    "#a8573c"
+   ],
+   [
+    "stained white",
+    "#ddd5c2"
+   ]
+  ],
+  "kit": "a small clay pot of henna-red dye with a flat wooden brush standing in it",
+  "variant": "dye pot and brush",
+  "work": "Alchemy: mixes hair dyes, cloth dyes and colour pastes in the alchemy workshop",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Defiant",
+  "before": "A hair-dye maker with a fashionable city shop",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A short straight bar of rough dark iron holds her wrists apart in front of her with an iron cuff at each end, a broad riveted iron collar sits round her neck, its front smooth and plain all the way round, and a thick rope is knotted tight round her waist.",
+  "jobPiece": "a small dye pot with its brush",
+  "keepsake": ""
+ }
+]

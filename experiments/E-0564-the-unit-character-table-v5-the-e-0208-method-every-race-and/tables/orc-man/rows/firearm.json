@@ -15,17 +15,17 @@
   "mark": "",
   "heightCm": 197,
   "bulge": "none",
-  "clothingFamily": "military",
-  "clothingSubtype": "fitted grenadier coat",
-  "clothes": "dark mulberry wool grenadier coat buttoned to the collar and straining across the chest, straw-yellow cross-belts with a powder pouch, mint-green knitted wool cuffs, dark mulberry breeches, tall straw-yellow boots",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "buff-leather coat, grenadier's, with hardened shoulder plates",
+  "clothes": "a heavy straw-yellow buff-leather grenadier's coat, stiff and thick, straining over his huge chest and fastened shut from throat to waist with iron hooks and two wide straps, its split skirts reaching the knee, layered hardened-leather plates on both shoulders, dark mulberry wool sleeves with mint-green knitted cuffs, a dark mulberry leather cross-belt with a powder pouch, dark mulberry breeches, tall straw-yellow boots",
   "palette": [
+   [
+    "buff straw",
+    "#e6c878"
+   ],
    [
     "grenadier mulberry",
     "#5a2048"
-   ],
-   [
-    "belt straw",
-    "#e6c878"
    ],
    [
     "wool mint",

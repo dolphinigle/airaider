@@ -1,0 +1,248 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-1",
+  "name": "Slavic court-astronomer thrall",
+  "archetypeFamily": "genius scientist",
+  "twist": "A brilliant Slavic astronomer who charts the stars and explains them to anyone who listens.",
+  "personality": "brilliant, curious, talkative, diligent",
+  "expression": "bright, absorbed eyes and an eager half-smile",
+  "face": "a Slavic face with pale skin, high wide cheekbones, a straight narrow nose and strong dark brows; tousled blue-black hair falling over the forehead, light stubble on a clean jaw; bright grey-violet eyes with faint tired shadows under them",
+  "body": "hunk",
+  "bodyText": "tall, well-cut hunk build with square shoulders, a firm chest and a trim waist, pale skin on the neck, chest and forearms",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "loose scholar's robe",
+  "clothes": "a loose ankle-length midnight-blue wool gown embroidered with small old-gold stars, many threads pulled loose, wide frayed sleeves falling back from the forearms, faded parchment lining showing at the open collar, a plain parchment linen shirt beneath, scuffed soft shoes",
+  "palette": [
+   [
+    "faded night blue",
+    "#414a70"
+   ],
+   [
+    "old gold",
+    "#a98f55"
+   ],
+   [
+    "parchment",
+    "#d8cba8"
+   ]
+  ],
+  "kit": "a brass astrolabe with plain unmarked rings",
+  "variant": "brass astrolabe",
+  "work": "Lore: scribe, drawing star charts and copying almanacs for the library",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "none",
+  "disposition": "Earnest worker",
+  "before": "A court astronomer who charted the northern stars",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thin, rough dark iron cuff sits on each wrist, the two cuffs separate with no chain between them.",
+  "jobPiece": "a brass astrolabe held in one hand",
+  "keepsake": "a cracked brass lens on a cord round the neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-2",
+  "name": "Nordic court-historian thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sarcastic Nordic court historian who mocks every king and faithfully records the common folk.",
+  "personality": "sarcastic, sharp, weary, honest",
+  "expression": "one raised brow and a dry, mocking smirk",
+  "face": "a Nordic face with fair ruddy skin, a broad forehead, a strong hooked nose and deep smile lines; receding copper-grey hair brushed back, a pointed waxed moustache and a pointed goatee; mocking blue eyes under heavy brows",
+  "body": "musclegut",
+  "bodyText": "thick musclegut build, big shoulders and heavy arms with a big round belly, fair ruddy skin on the neck, forearms and calves",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "scholar's shift and shawl",
+  "clothes": "a shapeless ink-brown sackcloth shift to mid-calf, blotted with dark ink down the chest and cuffs, sagging sleeves pushed to the elbow, a long dull-sage shawl with a ragged parchment-coloured fringe wound once round the shoulders and trailing down the back, simple rope sandals",
+  "palette": [
+   [
+    "ink brown",
+    "#5b4a41"
+   ],
+   [
+    "dull sage",
+    "#87906f"
+   ],
+   [
+    "parchment",
+    "#cfc09a"
+   ]
+  ],
+  "kit": "a very thick old history book with a plain blank cover",
+  "variant": "thick history book",
+  "work": "Lore: scribe, writing the company chronicle in the library",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "western",
+  "bodyHair": "none",
+  "disposition": "Resigned",
+  "before": "A court historian who wrote unflattering truths about kings",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "A dark iron fetter closes round each ankle, the two joined by a short chain, and a broad rawhide collar sits round the neck, its front smooth and plain all the way round.",
+  "jobPiece": "a thick history book under one arm",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-3",
+  "name": "Nordic monastery-librarian thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool Nordic librarian who speaks little and remembers where every single book belongs.",
+  "personality": "cool, quiet, exact, observant",
+  "expression": "a level, unreadable gaze with closed lips",
+  "face": "an elegant adult Nordic face with snow-pale skin, sharp high cheekbones, a long straight nose and a fine firm jaw, clean-shaven; straight silver-white hair to the shoulder blades, parted in the centre; ice-grey eyes under pale lashes",
+  "body": "slender",
+  "bodyText": "tall slender build with long limbs, straight shoulders, a narrow waist and light lean muscle, snow-pale skin on the neck and hands",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "high-necked fitted tunic",
+  "clothes": "a narrow frost-grey linen tunic to the hip, its high neck mended with neat darning, the waist taken in close with rows of plain stitching, long sleeves tied at the cuffs with dull-lavender ribbon scraps, slim patched slate trousers, flat grey cloth shoes",
+  "palette": [
+   [
+    "frost grey",
+    "#a8afb5"
+   ],
+   [
+    "slate",
+    "#555d68"
+   ],
+   [
+    "dull lavender",
+    "#8a809c"
+   ]
+  ],
+  "kit": "a stack of four old books with plain blank spines",
+  "variant": "stack of books",
+  "work": "Lore: curator, sorting and shelving the library's books",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "western",
+  "bodyHair": "none",
+  "disposition": "Cold",
+  "before": "A librarian who kept a great monastery library",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A single thin cord collar is tied snugly round the high linen neck of his tunic.",
+  "jobPiece": "a stack of books on one arm",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-4",
+  "name": "Slavic regimental-chronicler thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A sombre Slavic regimental chronicler who writes down the names of every comrade he lost.",
+  "personality": "sombre, loyal, enduring, gentle",
+  "expression": "a steady, sorrowful look with a set jaw",
+  "face": "a rugged Slavic face with fair skin, broad cheekbones, a heavy straight nose and a furrowed brow; short dark-blond hair greying at the temples, a full dark-blond beard; shadowed, deep-set grey eyes",
+  "body": "bara",
+  "bodyText": "massive bara build with a deep chest, thick arms and sculpted abs, fair skin with a light dusting of dark-blond hair over the chest and a trail down the abs",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "side-split field tunic",
+  "clothes": "a dull-khaki canvas field tunic to the hip with a plain round neck and one big chest pocket, split down the whole left side from armpit to hem and held by three loosely knotted faded-red cloth strips, baring the ribs, flank and edge of the abs, the left sleeve missing and the right one frayed at the elbow, loose gunpowder-grey trousers with frayed knees, worn low boots",
+  "palette": [
+   [
+    "dull khaki",
+    "#8c7f58"
+   ],
+   [
+    "gunpowder",
+    "#49494c"
+   ],
+   [
+    "faded red",
+    "#8f4a44"
+   ]
+  ],
+  "kit": "a plain blank-covered ledger and a grey goose quill",
+  "variant": "ledger and quill",
+  "work": "Lore: scribe, keeping the company's muster rolls and records",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "light",
+  "disposition": "Enduring",
+  "before": "A soldier who kept his regiment's chronicle",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle grips each thick wrist, the two joined by a long chain, and a riveted iron collar sits above the neck of his tunic, its front smooth and plain all the way round.",
+  "jobPiece": "a ledger in one hand with the quill tucked in it",
+  "keepsake": "a tarnished plain regimental button on a cord round the neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-5",
+  "name": "Nordic mead-hall barkeep thrall",
+  "archetypeFamily": "cool guy",
+  "twist": "A relaxed Nordic barkeep who pours strong mead and never loses his calm.",
+  "personality": "relaxed, confident, easygoing, steady",
+  "expression": "a lazy, half-lidded look and a slight crooked smile",
+  "face": "a handsome Nordic face with fair skin, a strong square jaw, a straight nose with a slight bump and broad cheekbones; ash-blond hair in a loose topknot with a few strands falling free, a short ash-blond beard; half-lidded teal eyes",
+  "body": "bara",
+  "bodyText": "powerful bara build with a huge chest, thick veined forearms and sculpted abs, fair skin with a light dusting of ash-blond hair on the chest and forearms",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the chest and arms",
+  "clothes": "a faded-black linen shirt strained tight across the chest and upper arms, pewter buttons pulling at the front, sleeves rolled to the elbow, elbows patched, the hem tucked in, tight mead-brown wool trousers worn pale at the knees, a plain narrow belt with nothing hanging from it, scuffed boots",
+  "palette": [
+   [
+    "faded black",
+    "#403e43"
+   ],
+   [
+    "mead brown",
+    "#8a5f35"
+   ],
+   [
+    "pewter",
+    "#9a9c9d"
+   ]
+  ],
+  "kit": "a big stoneware mead jug and two pewter mugs",
+  "variant": "mead jug, mugs",
+  "work": "Lore: barkeep, pouring mead and trading news in the tavern",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "light",
+  "disposition": "Unruffled",
+  "before": "A barkeep who ran a busy harbour mead hall",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a mead jug in one hand",
+  "keepsake": "",
+  "lowerGarment": "tight mead-brown wool trousers"
+ }
+]

@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-1",
+  "name": "Dragonkin ship's oar shaper",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A patient, quiet dragonkin who shapes long ship's oars and tests each one against her own strength.",
+  "personality": "patient, quiet, steady, strong-willed",
+  "expression": "calm, level gaze, lips closed",
+  "face": "tanned skin, a strong adult face with a square jaw, straight nose and thick dark brows; steel-grey eyes with slit pupils; dark blue hair in one thick rope braid; ridged grey horns swept low behind the ears; a few green-grey scales at the temples",
+  "body": "athletic",
+  "bodyText": "tall and toned, firm round shoulders, defined arms and back, flat muscled stomach, strong thighs; tanned skin with green-grey scales on the shoulders, a thick green-grey scaled tail",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-sided tabard with a bare back",
+  "clothes": "tide-green heavy linen work tabard, open down both sides and bare across the back, over a wrapped pine-yellow linen chest band; wide heather-grey hide belt, long straight heather-grey wool trousers, plain hide boots; bare arms and flanks",
+  "palette": [
+   [
+    "tide green",
+    "#3f7d6a"
+   ],
+   [
+    "pine yellow",
+    "#e6c67a"
+   ],
+   [
+    "heather grey",
+    "#8a7f96"
+   ]
+  ],
+  "kit": "a two-handled spokeshave and an unfinished pale pine oar, shoulder high",
+  "variant": "spokeshave and oar",
+  "work": "Crafting: shapes oars and long poles in the woodworking shop"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-2",
+  "name": "Dragonkin cradle and rocking-horse carver",
+  "archetypeFamily": "sweetheart",
+  "twist": "A loving dragonkin who carves rocking horses and cradles for every new family in camp.",
+  "personality": "loving, gentle, generous, devoted",
+  "expression": "soft, warm smile with bright eyes",
+  "face": "light brown skin, a soft oval adult face with full cheeks, a rounded nose and a wide gentle mouth; hazel eyes under long lashes; caramel hair in a loose bun with stray curls at the neck; little curved tan horns; a light dusting of sky-blue scales at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, clear waist and round hips, soft arms with capable hands; light brown skin, a few sky-blue scales on the forearms, a thick smooth sky-blue tail",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "toymaker's smock dress",
+  "clothes": "roomy sky-blue cotton toymaker's smock to mid-calf, sleeves rolled to the elbow, big patched pockets in toy red and maple, a wide maple leather belt, a toy-red neckerchief, cream stockings and round-toed maple leather shoes",
+  "palette": [
+   [
+    "sky blue",
+    "#8fc1e8"
+   ],
+   [
+    "toy red",
+    "#d8483f"
+   ],
+   [
+    "maple",
+    "#d9a566"
+   ]
+  ],
+  "kit": "a short carving knife and a small maple rocking horse with a red-painted saddle",
+  "variant": "carving knife",
+  "work": "Crafting: carves cradles and wooden horses in the woodworking shop"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-3",
+  "name": "Dragonkin pipe organ builder",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A solemnly dramatic dragonkin who builds pipe organs and swears they will sing at the world's end.",
+  "personality": "dramatic, solemn, proud, exacting, sincere",
+  "expression": "grave, intense stare with a faint, knowing smile",
+  "face": "porcelain skin, a long elegant adult face with high cheekbones, a narrow nose and dark wine lips; mismatched eyes, one red and one gold; long straight black hair with a white front streak; tall black horns hooked backward; small violet-black scales along the temples",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, long fine fingers; porcelain skin with violet-black scales on the forearms, a long sleek violet-black tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted guild frock coat",
+  "clothes": "midnight wool guild frock coat cut close through the waist and flared to the knee, a double row of silver buttons shaped like little organ pipes, wine satin lapels and cuffs, a high white cravat, narrow midnight knee breeches, wine stockings and silver-buckled black shoes",
+  "palette": [
+   [
+    "midnight",
+    "#1e1f45"
+   ],
+   [
+    "pipe silver",
+    "#c3c8d1"
+   ],
+   [
+    "wine",
+    "#7a2036"
+   ]
+  ],
+  "kit": "slim brass voicing tools in a leather roll and a strapped bundle of short silver organ pipes",
+  "variant": "organ voicing tools",
+  "work": "Crafting: builds organ pipes, wind chests and wooden cases in the woodworking shop"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-4",
+  "name": "Dragonkin fence builder",
+  "archetypeFamily": "tomboy",
+  "twist": "A relaxed dragonkin fence builder who hammers posts with the lads and shares her water jug.",
+  "personality": "relaxed, friendly, frank, hardy",
+  "expression": "easy, lopsided grin",
+  "face": "freckled tan skin, a broad, open adult face with a firm chin, a slightly upturned nose and thick copper brows; friendly green eyes; messy copper hair cut to the jaw; short sturdy olive-brown horns; a small fang showing in her grin",
+  "body": "curvy",
+  "bodyText": "a sturdy hourglass figure, full bust, firm waist, round hips and strong thighs, work-hardened arms; freckled tan skin with olive scales over the shoulders, a thick blunt olive tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "knotted sleeveless shirt with knee shorts",
+  "clothes": "grass-green sleeveless cotton shirt buttoned in front and knotted high over a bare midriff, loose canvas knee shorts on a dark blue rope-stitched belt, a dark blue kerchief at the neck, canvas work gloves, bare calves and scuffed hide ankle boots",
+  "palette": [
+   [
+    "grass green",
+    "#69a744"
+   ],
+   [
+    "canvas",
+    "#cdb58a"
+   ],
+   [
+    "dark blue",
+    "#34506f"
+   ]
+  ],
+  "kit": "a big round-headed wooden post mallet and a belt pouch of wooden pegs",
+  "variant": "post mallet",
+  "work": "Crafting: splits rails and builds fences and gates for the camp"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-5",
+  "name": "Dragonkin sandalwood fan carver",
+  "archetypeFamily": "femme fatale",
+  "twist": "A sultry dragonkin fan carver whose slow smile sells more sandalwood than any market stall.",
+  "personality": "sultry, confident, patient, shrewd",
+  "expression": "slow, half-lidded smile",
+  "face": "golden-fair skin, a heart-shaped adult face with arched brows, a fine straight nose, full rose-red lips and a small beauty spot below one eye; smoky amber eyes with slit pupils; long glossy black hair swept over one shoulder; polished black crescent horns; tiny rosewood scales at the temples",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, narrow waist, wide hips and soft strong thighs, smooth rounded shoulders; golden-fair skin with a scatter of rosewood scales between the shoulder blades, a long glossy rosewood tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "high-necked silk column dress",
+  "clothes": "ankle-length rosewood silk column dress, close to every line, with a high closed neck, long narrow sleeves and a keyhole back baring the shoulder blades; sandalwood-coloured lattice embroidery down one side, a short walking slit at the calf, a slim black lacquered belt and black lacquered heeled sandals",
+  "palette": [
+   [
+    "rosewood",
+    "#a8555a"
+   ],
+   [
+    "sandalwood",
+    "#d7b48c"
+   ],
+   [
+    "black lacquer",
+    "#221a1c"
+   ]
+  ],
+  "kit": "a fine fretwork knife and a folding sandalwood fan pierced with a lattice of flowers",
+  "variant": "fretwork knife",
+  "work": "Crafting: carves sandalwood fans, combs and small boxes in the woodworking shop"
+ }
+]

@@ -1,0 +1,244 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-1",
+  "name": "Island poi-spinning showman thrall",
+  "archetypeFamily": "showman",
+  "twist": "A flamboyant Island poi spinner who whirls his painted cords and plays to every crowd with a big grin.",
+  "personality": "flamboyant, warm, attention-loving, tireless",
+  "expression": "a wide theatrical grin, eyebrows raised",
+  "face": "a Polynesian islander face, golden-tanned skin, long black hair gathered in a high knot, bright brown eyes, broad soft nose, high wide cheekbones, a strong smiling jaw",
+  "body": "hunk",
+  "bodyText": "tall handsome hunk build, broad golden-tanned chest and shoulders, firm abs, long strong legs",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "performer's trunks, bare chest",
+  "clothes": "faded crimson tumbler's trunks fitted close on the hips, a plain cord belt with nothing hanging from it, torn white shell anklets, bare chest and legs",
+  "palette": [
+   [
+    "faded crimson",
+    "#a23a3a"
+   ],
+   [
+    "shell white",
+    "#e8e2d4"
+   ],
+   [
+    "gold",
+    "#c49a3e"
+   ]
+  ],
+  "kit": "a pair of painted poi balls on braided gold-and-crimson cords",
+  "variant": "painted poi cords",
+  "work": "Artistry: poi spinning and dance performances for the household",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Dramatic",
+  "before": "A beach festival dancer who spun poi for crowds",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "His wrists are roped together with rough cord biting into his forearms, and a plain twisted rope collar sits round his thick neck.",
+  "jobPiece": "painted poi balls on braided cords",
+  "keepsake": "",
+  "lowerGarment": "faded crimson tumbler's trunks fitted close on the hips"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-2",
+  "name": "Tribal war-drummer thrall",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A thunderous Tribal war drummer who pounds the skins and glares at every master.",
+  "personality": "fierce, proud, untamed, loud",
+  "expression": "a hard glare, lip curled in a snarl",
+  "face": "a tribal savanna face, deep warm brown skin, a mohawk of twisted locs, fierce dark eyes under heavy brows, a broad nose, a square bearded jaw, white tribal lines painted across the cheekbones",
+  "body": "bara",
+  "bodyText": "massive bara build, sculpted deep brown chest and abs, huge arms, white tribal lines tattooed across the chest",
+  "mark": "tattoo: white tribal lines across chest and cheekbones",
+  "heightCm": 189,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short plain hide breechclout fitted close, fringed only at the sides, a cord belt with nothing hanging from it, bare chest and thighs",
+  "palette": [
+   [
+    "raw hide",
+    "#7a5a3e"
+   ],
+   [
+    "bone",
+    "#dcd2bb"
+   ],
+   [
+    "dull ochre",
+    "#a9824a"
+   ]
+  ],
+  "kit": "a tall hide-headed hand drum with ochre-painted wooden sides",
+  "variant": "tall hand drum",
+  "work": "Artistry: war drumming for the household's gatherings",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Menacing",
+  "before": "A war drummer who led his clan's raids",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A thick rope is wound round his bare chest in tight coils with the muscle swelling between them, and his wrists are roped together in front.",
+  "jobPiece": "tall hand drum",
+  "keepsake": "",
+  "lowerGarment": "a short plain hide breechclout fitted close, fringed only at the sides"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-3",
+  "name": "Indian classical-singer thrall",
+  "archetypeFamily": "aesthete",
+  "twist": "A refined Indian classical singer who sings only for his master's household and lives for beautiful music.",
+  "personality": "refined, devoted, sensitive, graceful",
+  "expression": "a soft adoring smile, eyes half-lowered",
+  "face": "an Indian face, fair skin, a long glossy black braid, kohl-lined dark eyes with long lashes, a fine straight nose, gentle arched brows, a smooth narrow jaw",
+  "body": "slender",
+  "bodyText": "tall slender build, fair light-brown skin, long fine arms and a narrow waist",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted silk coat",
+  "clothes": "a knee-length faded-teal silk angarkha cut close to the chest and waist and tied at the side, frayed at the hem, with snagged narrow old-ivory trousers and bare feet",
+  "palette": [
+   [
+    "faded teal",
+    "#4f8382"
+   ],
+   [
+    "old ivory",
+    "#e2d8c0"
+   ],
+   [
+    "silver",
+    "#b3b3ae"
+   ]
+  ],
+  "kit": "a long-necked wooden lute with a round gourd body",
+  "variant": "long-necked lute",
+  "work": "Artistry: classical singing for the master's household",
+  "heritage": "indian",
+  "skin": "fair",
+  "dress": "southern",
+  "disposition": "Devoted",
+  "before": "A court singer to a minor raja",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "Rough dark iron ankle irons sit round both ankles, with no chain between them.",
+  "jobPiece": "long-necked lute",
+  "keepsake": "small silver ankle bell"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-4",
+  "name": "Mediterranean castanet-dancer thrall",
+  "archetypeFamily": "lecher",
+  "twist": "A flirtatious Mediterranean castanet dancer who winks at every watcher as he dances.",
+  "personality": "flirtatious, bold, playful, charming",
+  "expression": "a slow wink and a crooked smile",
+  "face": "a Mediterranean face, light olive skin, tousled dark curls, heavy-lidded brown eyes, a strong straight nose, dark stubble on a square jaw, a gold ring in one ear",
+  "body": "hunk",
+  "bodyText": "handsome hunk build, smooth light olive chest and abs, strong shoulders and lean hips",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short dull-cream linen vest hanging open over a bare chest with no shirt, a wine-red cloth sash knotted at the hip, snug patched brown trousers",
+  "palette": [
+   [
+    "dull cream",
+    "#d8cfb6"
+   ],
+   [
+    "patched brown",
+    "#6a5443"
+   ],
+   [
+    "wine",
+    "#7c3442"
+   ]
+  ],
+  "kit": "a pair of dark wooden castanets",
+  "variant": "wooden castanets",
+  "work": "Artistry: castanet dancing for the household's evenings",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Charmer",
+  "before": "A harbour-tavern dancer who charmed every sailor",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A thin red cord is tied round one wrist.",
+  "jobPiece": "wooden castanets",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-5",
+  "name": "Desert storyteller thrall",
+  "archetypeFamily": "ancient sage",
+  "twist": "A serene old Desert storyteller who chants long poems and calms the whole restless yard.",
+  "personality": "serene, wise, patient, kind",
+  "expression": "a calm gentle smile",
+  "face": "a desert nomad face, weathered tanned skin, long white hair tied back, a full white beard, kind deep-set dark eyes with smile lines, a high-bridged nose",
+  "body": "mature",
+  "bodyText": "tall mature build, broad weathered tanned shoulders, still strong lean arms",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long robe",
+  "clothes": "a long faded-saffron storyteller's robe falling to the ankles over a loose sand under-tunic, a frayed dusk-blue sash, worn sandals",
+  "palette": [
+   [
+    "faded saffron",
+    "#c79a4e"
+   ],
+   [
+    "sand",
+    "#c8b38e"
+   ],
+   [
+    "dusk blue",
+    "#4d5878"
+   ]
+  ],
+  "kit": "a small round frame drum with a hide head",
+  "variant": "frame drum",
+  "work": "Artistry: chanting long poems and stories for the household",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Serene",
+  "before": "A caravan storyteller who chanted at every oasis",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "small frame drum",
+  "keepsake": ""
+ }
+]

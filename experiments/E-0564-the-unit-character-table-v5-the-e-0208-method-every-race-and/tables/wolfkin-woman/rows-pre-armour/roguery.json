@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-1",
+  "name": "Wolfkin silent courtesan",
+  "archetypeFamily": "femme fatale",
+  "twist": "A magnetic wolfkin courtesan who says very little and makes every guest eager to fill the silence.",
+  "personality": "poised, seductive, observant, patient",
+  "expression": "a slow, closed-lip half smile under lowered lashes",
+  "face": "an adult face with smooth ivory skin, black hair in a glossy finger-waved bob ending at the jaw, sleek black wolf ears, long scarlet eyes with heavy black lashes, thin arched brows, sharp cheekbones, full scarlet lips",
+  "body": "slender",
+  "bodyText": "tall and willowy, ivory skin, a long neck, elegant shoulders, a narrow waist, long legs with light muscle, a sleek black wolf tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-shouldered satin column gown",
+  "clothes": "a floor-length jet-black satin column gown cut close from chest to ankle, one shoulder and arm bare, a thin scarlet edge along the slanted neckline, a scarlet-lined split at the back hem, long smoke-silver satin gloves, silver drop earrings, black heeled shoes",
+  "palette": [
+   [
+    "jet",
+    "#17151a"
+   ],
+   [
+    "scarlet",
+    "#d11f33"
+   ],
+   [
+    "smoke silver",
+    "#b4b4bb"
+   ]
+  ],
+  "kit": "a folding black lace fan with silver ribs and a tall glass of red wine",
+  "variant": "lace fan",
+  "work": "Roguery: courtesan of the Salon, drawing guests into conversation and keeping their company through the evening"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-2",
+  "name": "Wolfkin sweet-natured Salon beauty",
+  "archetypeFamily": "airhead",
+  "twist": "A blissful wolfkin beauty who forgets every name in the Salon and adores everyone in it.",
+  "personality": "affectionate, carefree, forgetful, trusting",
+  "expression": "a wide, delighted smile with bright, dreamy eyes",
+  "face": "an adult face with warm golden skin, huge fluffy platinum-blonde hair falling in a soft cloud past the shoulders, fluffy white-blonde wolf ears, large sparkling aqua eyes, soft rounded cheeks with a rosy glow, a small beauty spot under the left eye, full glossy peach lips",
+  "body": "voluptuous",
+  "bodyText": "a lush adult figure with warm golden skin, a very full bust, a soft waist, wide hips, soft strong thighs, a big fluffy white-blonde wolf tail",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "silk two-piece under an open sheer robe",
+  "clothes": "a peach silk bandeau with a firm ivory band and a rose ribbon knot, matching opaque peach silk shorts under a short ruffled rose hip drape, bare midriff and legs, a sheer ivory robe open and slipping off both shoulders, a rose ribbon choker, flat ivory silk slippers",
+  "palette": [
+   [
+    "peach",
+    "#fbbf9b"
+   ],
+   [
+    "rose",
+    "#ea7f9a"
+   ],
+   [
+    "ivory",
+    "#fdf5ea"
+   ]
+  ],
+  "kit": "a wide glass bowl of sugared grapes",
+  "variant": "sugared grapes",
+  "work": "Roguery: pleasure hostess of the Salon, welcoming guests with sweets, warmth and cheerful company"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-3",
+  "name": "Wolfkin regal ballroom courtesan",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A regal wolfkin who receives the Salon's guests like subjects and rewards perfect manners with a dance.",
+  "personality": "proud, gracious, exacting, confident",
+  "expression": "a lifted chin and a small, approving smile",
+  "face": "an adult face with fair skin, golden hair in an elaborate braided updo with two loose curls at the temples, neat golden wolf ears, clear sapphire eyes, a straight, fine nose, high, curved brows, rose-pink lips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with fair skin, a full bust, a clear waist, round hips, straight proud shoulders, a well-brushed golden wolf tail",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder ball gown with an open-front skirt",
+  "clothes": "a royal-blue silk ball gown with a structured gold-embroidered bodice and bare shoulders, a jewelled gold waist belt, a full blue overskirt open at the front over a ruffled white knee-length underskirt, white stockings, short white gloves, a sapphire necklace, gold heeled shoes",
+  "palette": [
+   [
+    "royal blue",
+    "#2740a8"
+   ],
+   [
+    "gold",
+    "#e2b84a"
+   ],
+   [
+    "white",
+    "#faf7f0"
+   ]
+  ],
+  "kit": "a jewelled gold folding fan and a small blank dance card on a blue ribbon",
+  "variant": "jewelled fan",
+  "work": "Roguery: courtly companion of the Salon, receiving noble guests and leading the chosen ones in the dance"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-4",
+  "name": "Wolfkin Salon dance partner",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool, poised wolfkin dance partner who leads every Salon guest flawlessly and rarely shows a smile.",
+  "personality": "cool, poised, precise, attentive",
+  "expression": "a calm, level gaze with the faintest closed-lipped smile",
+  "face": "a long, sculpted adult face with pale cool skin, a strong straight nose, a defined jaw and sharp angled cheekbones; pale violet eyes under straight silver brows, thin composed lips; short silver hair swept straight back from the brow, with one long smooth tail falling from the nape to the shoulder blades; tall, sleek silver wolf ears with pale grey inner fur",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist, square shoulders and light muscle; pale cool skin; a long, smooth silver wolf tail",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "dance-master's tailcoat",
+  "clothes": "a midnight-green wool tailcoat cut close to the waist with a short squared front and long split tails, narrow peaked lapels faced in pearl grey, a fitted pearl-grey silk waistcoat buttoned high, a coral-rose silk cravat tied flat at the throat, slim straight midnight-green trousers to the ankle, pearl-grey gloves and polished black heeled dance shoes",
+  "palette": [
+   [
+    "midnight green",
+    "#1d3d3a"
+   ],
+   [
+    "pearl grey",
+    "#c9c6c0"
+   ],
+   [
+    "coral rose",
+    "#e48a86"
+   ]
+  ],
+  "kit": "a slim black dance cane with a carved ivory handle and a silver tip",
+  "variant": "ivory-handled dance cane",
+  "work": "Roguery: partners the Salon's guests in courtly dances and leads them through each step"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-5",
+  "name": "Wolfkin Salon singer",
+  "archetypeFamily": "idol / diva",
+  "twist": "A celebrated wolfkin Salon singer who performs by candlelight and charms every guest with her voice.",
+  "personality": "radiant, warm, confident, gracious",
+  "expression": "a warm, knowing smile with bright eyes",
+  "face": "a round, radiant adult face with rich brown skin, full soft cheeks, a broad gently rounded nose and wide full lips tinted rose; warm honey eyes with long dark lashes under softly arched brows; full, glossy dark curls swept to one side and falling thick over one shoulder; plush dark brown wolf ears with small rose-gold ear studs",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs; rich brown skin; a full, glossy dark brown wolf tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "velvet singer's bodice and pencil skirt",
+  "clothes": "a plum velvet bodice cut close from a wide square neckline to the hips, long fitted sleeves ending in points over the hands, laced up the back with rose-gold cord, a matching tight plum velvet skirt to the knee with a short back vent, a rose-gold chain belt, opaque candle-cream stockings and rose-gold heeled shoes; collarbones and shoulders' edge show",
+  "palette": [
+   [
+    "plum velvet",
+    "#5a2448"
+   ],
+   [
+    "rose gold",
+    "#d99b7d"
+   ],
+   [
+    "candle cream",
+    "#f6e8c8"
+   ]
+  ],
+  "kit": "a small songbook with a plain gilded cover and a rose-gold ribbon marker",
+  "variant": "gilded songbook",
+  "work": "Roguery: sings for the Salon's guests and charms them with song and conversation"
+ }
+]

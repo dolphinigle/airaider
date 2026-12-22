@@ -1,0 +1,227 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-1",
+  "name": "Elf fever-surgeon thrall",
+  "archetypeFamily": "masked mystery",
+  "twist": "A cold, masked elf surgeon who cures dangerous fevers and lets nobody learn who he was.",
+  "personality": "cold, precise, secretive, fearless",
+  "expression": "cool, level stare above the mask, brows still",
+  "face": "fine-boned adult elf face, pale cool skin, long straight pointed ears, long straight ash-blond hair tied behind with two loose strands at the temples, piercing silver eyes under thin straight brows, high sharp cheekbones, a narrow straight nose bridge, a plain ash-white cloth half-mask over nose and mouth",
+  "body": "slender",
+  "bodyText": "tall slender build, long limbs, narrow waist, light lean muscle, pale smooth skin, long elegant hands",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "straight ash-white linen surgeon's gown to the ankles, frayed at the hem and closed to the throat, long sleeves tied tight at the forearms with faint-blue tapes, faint-blue patches at the elbows, plain ash-white cloth half-mask, bare feet",
+  "palette": [
+   [
+    "ash white",
+    "#cac6bc"
+   ],
+   [
+    "faint blue",
+    "#8799a6"
+   ],
+   [
+    "iron black",
+    "#3f4045"
+   ]
+  ],
+  "kit": "a faint-blue cloth roll of plain steel surgical tools, small knives, probes and forceps in stitched loops",
+  "variant": "surgical tool roll",
+  "work": "Doctor: treats dangerous fevers and performs surgery in the infirmary",
+  "disposition": "Cold",
+  "before": "A masked surgeon who cured fever-stricken towns",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain is wound three times round his chest and upper arms, pinning the upper arms to his sides and leaving the forearms free, with a broad flat iron collar, its front smooth and plain all the way round, and iron fetters joined by a short chain on his ankles.",
+  "jobPiece": "roll of surgical tools",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-2",
+  "name": "Elf tooth-puller thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A rude elf tooth puller who calls every patient a fool and never charges the poor.",
+  "personality": "rude, blunt, weary, secretly generous",
+  "expression": "unimpressed flat look, one brow raised, mouth pulled to one side",
+  "face": "rugged adult elf face, warm tanned skin, long pointed ears, the left one nicked at the edge, short rough black hair standing up in front, heavy black stubble over a square jaw, unimpressed teal eyes with heavy lids, thick black brows, a strong slightly crooked nose",
+  "body": "hunk",
+  "bodyText": "broad-shouldered muscular build, full chest, thick forearms, firm flat stomach, warm tanned skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight back-buttoned coat-apron",
+  "clothes": "a shrunken faded-maroon barber's coat-apron to mid-thigh, perfectly smooth and tight across the chest, its wide round neck cut below the collarbones, buttoned all the way down the back with scuffed brass buttons, long sleeves too short and straining at the forearms, one large barber-grey patch pocket at the hip, snug barber-grey trousers worn thin at the knees, low cracked boots",
+  "palette": [
+   [
+    "faded maroon",
+    "#844a4a"
+   ],
+   [
+    "barber grey",
+    "#9a9996"
+   ],
+   [
+    "brass",
+    "#a98c50"
+   ]
+  ],
+  "kit": "a pair of long-handled iron tooth pliers with worn brass grips",
+  "variant": "tooth pliers",
+  "work": "Doctor: pulls bad teeth and lances boils in the infirmary",
+  "disposition": "Resigned",
+  "before": "A market barber who pulled teeth for the poor",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough iron manacles on both wrists are joined by a short chain, and a wide rough hide collar tied with cord sits round his neck.",
+  "jobPiece": "tooth pliers",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-3",
+  "name": "Elf bath-nurse thrall",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A bashful elf bath nurse who whispers to his patients and washes every wound gently.",
+  "personality": "bashful, gentle, attentive, soft-spoken",
+  "expression": "shy small smile, blushing cheeks, eyes glancing aside",
+  "face": "soft, handsome young adult elf face, fair skin with a rosy blush over cheeks and ear tips, long pointed ears dipping slightly outward, chin-length powder-blue hair, damp at the ends, falling over his right eye, soft violet eyes with long pale lashes, a slim straight nose, full lips, a smooth defined jaw",
+  "body": "slender",
+  "bodyText": "slender adult build, graceful shoulders, trim waist, light toned muscle, fair skin flushed pink from steam",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "steam-softened pale-green linen wrap tunic to the hips, crossed low at the collarbones and drawn snug to the waist with side ties, elbow-length sleeves, a towel-white cloth tucked at the waist, close wet-brown calf-length trousers with a frayed hem, bare feet",
+  "palette": [
+   [
+    "pale green",
+    "#a5b698"
+   ],
+   [
+    "towel white",
+    "#dad5c5"
+   ],
+   [
+    "wet brown",
+    "#776251"
+   ]
+  ],
+  "kit": "a small wooden basin of warm water and a large natural sponge",
+  "variant": "basin and sponge",
+  "work": "Doctor: bathes patients and cleans their wounds in the bathhouse",
+  "disposition": "Shy",
+  "before": "A nurse at a quiet hot-spring bathhouse",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A thin soft hide collar is tied round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "basin and sponge",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-4",
+  "name": "Elf eye-doctor thrall",
+  "archetypeFamily": "genius scientist",
+  "twist": "A curious elf eye doctor who grinds lenses all night and is thrilled by every patient.",
+  "personality": "curious, brilliant, eager, untidy",
+  "expression": "bright wide-eyed excitement, open eager grin",
+  "face": "lively adult elf face, light brown skin, long pointed ears poking out through the hair, bushy dark-brown curls piled up and held by a wooden pencil, excited hazel eyes behind round brass-rimmed spectacles, expressive dark brows, a long fine nose, a wide mouth, a lean clean-shaven jaw",
+  "body": "lean",
+  "bodyText": "lean wiry build, light brown skin, defined collarbones, slim toned arms, quick long-fingered hands",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "loose scholar's gown",
+  "clothes": "baggy faded-aubergine lecturer's gown to the calves, worn open over a loose chalk-coloured shirt with a slack collar, wide sleeves dusted with chalk, lens-green patches at the elbows, crooked dark-aubergine trousers, scuffed hide slippers",
+  "palette": [
+   [
+    "faded aubergine",
+    "#64506c"
+   ],
+   [
+    "chalk",
+    "#d5d0c2"
+   ],
+   [
+    "lens green",
+    "#7fa092"
+   ]
+  ],
+  "kit": "a shallow wooden tray of round polished glass lenses, clear and pale green",
+  "variant": "lens tray",
+  "work": "Doctor: examines eyes and fits ground lenses for patients in the infirmary",
+  "disposition": "Earnest worker",
+  "before": "An eye doctor who lectured at a lens-grinders' guild",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "tray of glass lenses",
+  "keepsake": "round brass-rimmed spectacles"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-5",
+  "name": "Elf field-surgeon thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A hollow-eyed elf field surgeon who keeps working quietly and remembers everyone he could not save.",
+  "personality": "quiet, haunted, steady, compassionate",
+  "expression": "tired, distant gaze, mouth set, quietly kind",
+  "face": "handsome, careworn adult elf face, pale skin, long pointed ears, shaggy dark-grey hair to the jaw falling in uneven locks, a short dark-grey beard, shadowed blue-grey eyes with dark hollows beneath, heavy straight brows, a long straight nose, lean cheeks",
+  "body": "hunk",
+  "bodyText": "strong broad-shouldered build, firm chest, defined abs, solid bare arms, pale skin",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "bandage-beige sleeveless linen tunic torn down the front to the waist, showing the bare chest and abs, a waist cloth with old brown stains wound over it, rough storm-grey trousers with one torn knee, strips of beige cloth wrapped round the feet",
+  "palette": [
+   [
+    "bandage beige",
+    "#cbb993"
+   ],
+   [
+    "storm grey",
+    "#6a6f76"
+   ],
+   [
+    "old stain brown",
+    "#7d5546"
+   ]
+  ],
+  "kit": "an armful of clean rolled linen bandages",
+  "variant": "rolled bandages",
+  "work": "Doctor: dresses wounds and sets broken bones in the infirmary",
+  "disposition": "Enduring",
+  "before": "A field surgeon who served through a lost war",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "A single rough dark iron cuff is locked round his left ankle, with no chain.",
+  "jobPiece": "rolled bandages",
+  "keepsake": ""
+ }
+]

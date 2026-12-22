@@ -1,0 +1,164 @@
+[
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-1",
+  "name": "Roman javelin skirmisher",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A calm Roman skirmisher whose heavy javelin never misses and who never mentions it.",
+  "personality": "calm, modest, disciplined, watchful",
+  "expression": "level, quiet gaze, lips closed",
+  "face": "a Roman face with fair skin, a high-bridged straight nose, a strong square jaw, clean-shaven, straight dark brows over steady grey eyes, dark brown hair in a short crop",
+  "body": "hunk",
+  "bodyText": "broad shoulders, defined chest and flat hard abs, a trim waist, strong throwing arms and runner's legs, fair skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "light scale vest",
+  "clothes": "a fitted sleeveless vest of small silver scales over a plain skirmish-green short-sleeved tunic ending above the knee, a wolf-brown wool cloak pinned at one shoulder, a plain brown leather belt, laced leather sandals, bare forearms and strong bare legs",
+  "palette": [
+   [
+    "skirmish green",
+    "#3e7a5c"
+   ],
+   [
+    "scale silver",
+    "#a3acb1"
+   ],
+   [
+    "cloak brown",
+    "#7b5a3d"
+   ]
+  ],
+  "kit": "three heavy pilum javelins with long iron shanks and wooden shafts",
+  "variant": "pilum javelins",
+  "work": "Survival: hunts deer and boar for the hunting lodge and brings back the hides",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-2",
+  "name": "European hatchet-throwing shepherd",
+  "archetypeFamily": "berserker",
+  "twist": "A placid European shepherd who hurls his hatchets in a screaming rage when wolves come near.",
+  "personality": "placid, protective, slow to speak, ferocious when roused",
+  "expression": "mild, sleepy half-smile",
+  "face": "a European face with fair skin, a broad straight nose, heavy brows and gentle deep-set green eyes, three healed wolf-claw marks raking across one cheek and the nose, tangled light brown shoulder-length hair and a short rough beard",
+  "body": "bara",
+  "bodyText": "huge rounded shoulders and arms, a massive chest, sculpted abs and thick thighs, fair skin",
+  "mark": "face scar: three healed wolf-claw marks across the cheek and nose",
+  "heightCm": 187,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with breeches",
+  "clothes": "a short undyed white fleece cape over the shoulders only, a bare chest and bare abs, heather-mauve wool wraps around both forearms, tight slate-grey hide breeches, a carved bone belt with nothing hanging from it, fleece-topped hide boots",
+  "palette": [
+   [
+    "fleece white",
+    "#efe9dc"
+   ],
+   [
+    "heather mauve",
+    "#8e6a8a"
+   ],
+   [
+    "slate hide",
+    "#46505a"
+   ]
+  ],
+  "kit": "a brace of small wooden-handled throwing hatchets with plain iron heads",
+  "variant": "small hatchets",
+  "work": "Animal Handling: shears, feeds and tends the sheep in the livestock barn",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "wolfkin",
+  "lowerGarment": "tight slate-grey hide breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-3",
+  "name": "European wrecking-ball warlord",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A boisterous European warlord who throws iron wrecking balls and invites survivors to supper.",
+  "personality": "boisterous, generous, fearless, hearty",
+  "expression": "a huge, roaring grin",
+  "face": "a European face with ruddy fair skin, a wide blunt nose, full cheeks, thick auburn brows and bright hazel eyes, a huge swept-back auburn mane and a long auburn beard in two thick braids with iron rings",
+  "body": "bear",
+  "bodyText": "a vast heavy frame, thick arms and barrel chest, a big solid round belly, tree-trunk thighs, ruddy fair skin",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "large",
+  "clothingFamily": "armored",
+  "clothingSubtype": "barbarian fur and chain",
+  "clothes": "massive dark fur pauldrons set with black iron spikes, two heavy black chains crossed over a bare chest and bare round belly, war-purple padded cloth sleeves under black iron bracers, tight tan hide breeches, a wide black iron-plated belt with nothing hanging from it, heavy fur-trimmed boots",
+  "palette": [
+   [
+    "boar tan",
+    "#b98650"
+   ],
+   [
+    "black chain",
+    "#2d3034"
+   ],
+   [
+    "war purple",
+    "#663a7a"
+   ]
+  ],
+  "kit": "a pair of head-sized black iron balls, each on a short thick chain with an iron grip ring",
+  "variant": "chained iron balls",
+  "work": "Cooking: roasts whole joints and ladles out supper in the mess hall",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "orcish",
+  "lowerGarment": "tight tan hide breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-4",
+  "name": "Roman discus champion",
+  "archetypeFamily": "genki",
+  "twist": "A joyful Roman discus champion who leaps, throws and cheers for both sides of the match.",
+  "personality": "joyful, energetic, sporting, friendly",
+  "expression": "a wide, beaming open smile",
+  "face": "a handsome adult Roman face with fair, sun-flushed skin, a straight classical nose, a firm cleft chin, clean-shaven, laugh lines beside bright blue eyes, short fluffy dark gold curls",
+  "body": "hunk",
+  "bodyText": "an athlete's build with round shoulders, a firm full chest, crisp abs and springy strong legs, fair skin flushed by the sun",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sleeveless, open chest",
+  "clothes": "a light sleeveless lemon-yellow beach tunic, hip-length and hanging fully open over a bare chest and abs, its edges trimmed in hibiscus pink, loose white wrap trousers tied with a wide lagoon-blue sash, hibiscus-pink cloth wristbands, flat tan sandals",
+  "palette": [
+   [
+    "beach lemon",
+    "#fbe25e"
+   ],
+   [
+    "lagoon",
+    "#23a6b4"
+   ],
+   [
+    "hibiscus",
+    "#ee4f6b"
+   ]
+  ],
+  "kit": "a weighted polished bronze discus with a plain raised rim, and a spare discus in a round leather belt pouch",
+  "variant": "bronze discus",
+  "work": "Athletics: hauls water and stacks split logs in the Work Yard",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "southern"
+ }
+]

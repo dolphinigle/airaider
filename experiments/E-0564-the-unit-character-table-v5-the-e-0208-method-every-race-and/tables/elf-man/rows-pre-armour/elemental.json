@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-1",
+  "name": "Elf seasons god",
+  "archetypeFamily": "divine entity",
+  "twist": "A proud elf seasons god in mortal form who calls sun, frost, rain and wind together.",
+  "personality": "proud, serene, commanding, generous",
+  "expression": "a calm, lofty half-smile with a lifted chin and glowing eyes",
+  "face": "long pointed elf ears, sun-bronzed golden skin, a noble oval adult face with high sculpted cheekbones, a long straight nose, full lips and fine arched brows, glowing pale gold eyes, long wavy dark-gold hair falling to the waist under a thin gold circlet, clean-shaven",
+  "body": "hunk",
+  "bodyText": "tall and handsomely muscular with broad shoulders, defined pecs and abs, a narrow waist and long strong legs, sun-bronzed golden skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "pleated kilt and jewelled collar on a bare torso",
+  "clothes": "a short pleated spring-forest linen kilt ending at mid-thigh, its hem edged in a thin sun-yellow band, a sky-lilac silk sash wound at the hips with long ends falling at one side, a broad sun-yellow jewelled collar resting across the shoulders and upper chest, bare torso and arms, thin gold armbands on both upper arms, gold-laced forest-green leather sandals to the calf",
+  "palette": [
+   [
+    "spring forest",
+    "#1f5a32"
+   ],
+   [
+    "sun yellow",
+    "#f5d040"
+   ],
+   [
+    "sky lilac",
+    "#b89ae8"
+   ]
+  ],
+  "kit": "four small glowing orbs around him, one each of sunlight, frost, rain and wind",
+  "variant": "four season orbs",
+  "work": "Nature: prunes and tends the fruit trees in the garden orchard"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-2",
+  "name": "Elf mud-and-stone mage",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A scornful elf who calls the elements fools and uses them to rebuild burned villages.",
+  "personality": "scornful, blunt, stubborn, secretly kind",
+  "expression": "a sour, one-sided sneer under a lowered brow",
+  "face": "a rugged, handsome elf face with tanned skin, long pointed ears, a strong square jaw, a slightly hooked nose and heavy straight brows; scornful teal eyes; dark brown hair, long, straight and dusty, pushed back behind the ears, with dark stubble",
+  "body": "hunk",
+  "bodyText": "muscular worker's build with a broad tanned chest, defined abs and thick forearms, dusted with dry clay",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a waist wrap",
+  "clothes": "a bare chest, a wide belt of overlapping basalt-grey stone plates over a knee-length river-clay brown waist wrap, rough cloth arm wraps caked in clay from wrist to elbow, a teal cord knotted around one upper arm, heavy dark grey hide boots",
+  "palette": [
+   [
+    "river clay",
+    "#a86b4a"
+   ],
+   [
+    "basalt",
+    "#3c3e42"
+   ],
+   [
+    "hot spring teal",
+    "#52b3a6"
+   ]
+  ],
+  "kit": "rolling wet clay, floating basalt blocks and jets of teal-tinted steam",
+  "variant": "mud, steam, stone",
+  "work": "Crafting: saws and fits planks and beams in the workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-3",
+  "name": "Elf gust-riding storm mage",
+  "archetypeFamily": "genki",
+  "twist": "A bubbly elf who rides gusts, splashes through rain and turns every storm into a game.",
+  "personality": "bubbly, energetic, friendly, fearless",
+  "expression": "a huge open grin with bright, excited eyes",
+  "face": "a bright, good-looking adult elf face with golden tan skin, long pointed ears, a broad jaw, a short straight nose and dimples; sunny yellow eyes under thick sky-blue brows; short sky-blue hair blown up and to one side, clean-shaven",
+  "body": "bara",
+  "bodyText": "huge, powerful build with massive golden-tan pecs, sculpted abs, very broad shoulders and thick arms",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, cropped jacket",
+  "clothes": "a short cloud-white cotton jacket ending at the ribs, worn wide open over a bare chest and midriff, its hem and wide elbow-length sleeves edged in rainbow bands led by bright pink, airy clear-blue trousers gathered at the calf, a pink cord belt, soft white ankle boots",
+  "palette": [
+   [
+    "cloud white",
+    "#fafafa"
+   ],
+   [
+    "rainbow pink",
+    "#f76fa5"
+   ],
+   [
+    "clear blue",
+    "#4db4f0"
+   ]
+  ],
+  "kit": "swirling gusts, bright raindrops and small playful sparks",
+  "variant": "gust, rain, sparks",
+  "work": "Athletics: hauls water and stacks logs in the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-4",
+  "name": "Elf village rainmaker",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A diligent elf rainmaker from a small village who is learning to balance all four elements.",
+  "personality": "diligent, humble, hopeful, determined",
+  "expression": "a focused, hopeful look with a small determined smile",
+  "face": "a fresh, handsome young adult elf face with tanned skin, long pointed ears, a firm chin, a softly rounded nose and full straight brows; hopeful hazel eyes; sandy hair in a short tail at the nape with loose strands framing the face, clean-shaven",
+  "body": "hunk",
+  "bodyText": "fit, muscular farm-raised build with tanned skin, a solid chest, strong shoulders and sturdy thighs",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted knit vest and tight leggings",
+  "clothes": "a snug hip-length grey wool poncho-vest with woven coral and teal bands across the chest and a short fringed hem, belted close at the waist with a teal sash, a close-fitting pale grey shirt with long sleeves tight over the arms, fitted darker grey leggings, laced brown ankle boots",
+  "palette": [
+   [
+    "novice grey",
+    "#9aa0a8"
+   ],
+   [
+    "flame coral",
+    "#ef6b4a"
+   ],
+   [
+    "leafy teal",
+    "#3b9c83"
+   ]
+  ],
+  "kit": "a small raincloud, a curl of breeze, a little flame and a few floating stones",
+  "variant": "raincloud and four elements",
+  "work": "Nature: waters and tends the vegetable beds on the farm"
+ }
+]

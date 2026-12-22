@@ -1,0 +1,189 @@
+[
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-1",
+  "name": "Dragonkin stump-clearing berserker",
+  "archetypeFamily": "berserker",
+  "twist": "A quiet dragonkin who grubs out stumps for new fields and rages when wolves threaten the herd.",
+  "personality": "quiet, hard-working, protective, fierce when roused",
+  "expression": "a still, brooding stare with a hint of bared fang",
+  "face": "matt brick-red scales with a sand-coloured jaw and throat, a broad heavy snout, thick black horns curving forward like a bull's, a low ridged brow, deep-set amber eyes, strong fangs; no head hair: smooth scales over his crown between the horns",
+  "body": "bara",
+  "bodyText": "towering bara build, huge shoulders and arms, sculpted abs, matt brick-red scales all over, broad sand-scaled chest and belly, thick heavy tail",
+  "mark": "",
+  "heightCm": 196,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth, bare-chested",
+  "clothes": "a wide old-bronze collar over a bare scaled chest, a short rust hide loincloth on a plain flax rope belt with nothing hanging from it, flax rope bound round both forearms, bare thighs and clawed feet",
+  "palette": [
+   [
+    "rust",
+    "#a8472a"
+   ],
+   [
+    "old bronze",
+    "#8c6f3a"
+   ],
+   [
+    "flax",
+    "#d9c9a0"
+   ]
+  ],
+  "kit": "a heavy iron mattock with a thick ash handle",
+  "variant": "iron mattock",
+  "work": "Nature: grubs out stumps and breaks new ground for the farm's fields",
+  "lowerGarment": "a short rust hide loincloth"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-2",
+  "name": "Dragonkin cranberry-bog keeper",
+  "archetypeFamily": "cool guy",
+  "twist": "A calm dragonkin who floods and drains the cranberry bogs and never raises his voice.",
+  "personality": "calm, confident, quiet, dependable",
+  "expression": "relaxed half-lidded eyes and a faint one-sided smile",
+  "face": "glossy teal scales with a pale mint muzzle and throat, a long sleek snout, slim grey horns swept straight back, sharp cheek ridges, narrow silver eyes; long straight black hair growing from his crown between the horns, tied low at the nape",
+  "body": "hunk",
+  "bodyText": "tall athletic hunk build, broad shoulders, defined arms, narrow waist, glossy teal scales, pale mint chest and belly, long smooth tail",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide waders",
+  "clothes": "close-fitting waxed slate hide waders laced up the front to mid-chest with fog-grey cord, wide slate shoulder straps, bare scaled shoulders and arms, a cranberry-red scarf knotted at the neck, snug waxed slate boots",
+  "palette": [
+   [
+    "slate",
+    "#4b5a66"
+   ],
+   [
+    "cranberry",
+    "#a3213f"
+   ],
+   [
+    "fog",
+    "#cfd6d8"
+   ]
+  ],
+  "kit": "a long wooden cranberry rake with a wide toothed head",
+  "variant": "cranberry rake",
+  "work": "Nature: floods, drains and harvests the farm's cranberry bogs"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-3",
+  "name": "Dragonkin rose-garden charmer",
+  "archetypeFamily": "lecher",
+  "twist": "A charming dragonkin flower grower who gives every passer-by a rose and a long, warm look.",
+  "personality": "charming, warm, flirtatious, generous, unhurried",
+  "expression": "a slow, warm smile with a lingering sidelong look",
+  "face": "deep bronze scales with a gold lower jaw and throat, a tapered medium snout, a wide easy smile with a glint of fang, a strong ridged brow, small gold flecks of scale across the cheeks, thick ridged ram horns curling in a full spiral behind his ears, warm amber eyes; wavy dark-auburn hair growing out of his crown fur-line of scales and swept back between the horns to the nape",
+  "body": "bara",
+  "bodyText": "massive bara build, broad heavy shoulders, thick arms, sculpted abs, deep bronze scales all over, a broad gold-scaled chest and belly, a thick bronze tail",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, cropped vest",
+  "clothes": "a cropped sleeveless rose-red gardener's vest buttoned once over the abs and open over the bare gold-scaled chest, fitted deep umber wool trousers on a plain umber leather belt with nothing hanging from it, sage-green suede gardening gloves, sturdy umber leather boots",
+  "palette": [
+   [
+    "rose red",
+    "#c22f4f"
+   ],
+   [
+    "sage",
+    "#a3b89c"
+   ],
+   [
+    "deep umber",
+    "#4a2e24"
+   ]
+  ],
+  "kit": "a long-handled iron flower-bed hoe and a pair of iron garden shears, with a fresh-cut red rose",
+  "variant": "flower hoe and shears",
+  "work": "Nature: grows, prunes and cuts roses and tends the flower beds in the garden",
+  "lowerGarment": "fitted deep umber wool trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-4",
+  "name": "Silver dragonkin fig-grove sage",
+  "archetypeFamily": "ancient sage",
+  "twist": "A wise, silver dragonkin who tends an ancient fig grove and answers every question with patience.",
+  "personality": "wise, patient, kind, unhurried",
+  "expression": "a serene, knowing look with a slight smile",
+  "face": "pale silver scales with a white muzzle and throat, a long noble snout, long ridged horns swept far back, high cheekbones, fine lines of small scales round pale gold eyes, two slender whiskers; a long white mane growing from his crown between the horns, loosely tied behind",
+  "body": "mature",
+  "bodyText": "handsome mature build, still broad-shouldered and firm, pale silver scales with a soft sheen, white-scaled chest and belly, long ridged tail",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long draped mantle",
+  "clothes": "a long fig-violet wool mantle draped over both shoulders and fastened with verdigris-green bronze clasps, a loose high-necked linen tunic beneath, a verdigris cloth sash, loose linen trousers, simple sandals",
+  "palette": [
+   [
+    "fig violet",
+    "#54406e"
+   ],
+   [
+    "verdigris",
+    "#5fa08c"
+   ],
+   [
+    "linen",
+    "#e8dfc8"
+   ]
+  ],
+  "kit": "a curved pruning sickle with a worn olive-wood handle",
+  "variant": "pruning sickle",
+  "work": "Nature: prunes and tends the garden's old fig trees"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-5",
+  "name": "Dragonkin strawberry grower",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A gentle, trusting dragonkin who grows strawberries and greets every visitor with a shy smile.",
+  "personality": "gentle, trusting, shy, caring",
+  "expression": "a shy, sweet smile with a light blush",
+  "face": "soft pink scales with a white muzzle and throat, a short rounded snout, small rounded cream horns, soft fan-shaped ear frills, a strong adult jaw, warm round brown eyes; no head hair: smooth scales over his crown between the horns",
+  "body": "hunk",
+  "bodyText": "well-built hunk with a full chest, strong arms and firm thighs, soft pink scales, white-scaled chest and belly, smooth tapering tail",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug knit vest over a fitted shirt",
+  "clothes": "a snug strawberry-red knitted wool vest stretched over the chest, a fitted blossom-pink linen shirt with the sleeves rolled above the elbows, fitted berry-leaf-green breeches, blossom-pink stockings, brown garden shoes",
+  "palette": [
+   [
+    "strawberry",
+    "#e8476a"
+   ],
+   [
+    "blossom pink",
+    "#f7c9d6"
+   ],
+   [
+    "berry leaf",
+    "#2f8f6b"
+   ]
+  ],
+  "kit": "a long-spouted copper watering can and a shallow wooden tray of strawberries",
+  "variant": "watering can",
+  "work": "Nature: waters, weeds and picks the garden's strawberry beds"
+ }
+]

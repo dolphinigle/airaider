@@ -1,0 +1,166 @@
+[
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-1",
+  "name": "Slavic shadow-fist berserker",
+  "archetypeFamily": "berserker",
+  "twist": "A quiet Slavic who wraps his fists in living shadow and falls into a roaring frenzy in battle.",
+  "personality": "quiet, watchful, steady, fierce in battle",
+  "expression": "a calm, brooding stare with a banked fire behind it",
+  "face": "a Slavic face with ruddy fair skin, wide flat cheekbones, a broad straight nose and a heavy square jaw, low thick brows over deep-set green eyes, dark copper hair in a rough shoulder-length mane, a thick short dark copper beard",
+  "body": "bara",
+  "bodyText": "huge sculpted chest, thick bare arms and hard abs, ruddy fair skin under thick dark copper chest and arm hair, a pale healed claw scar raked down the left shoulder and upper arm",
+  "mark": "body scar: a pale claw scar raked down the bare left shoulder and upper arm",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "sleeveless scale with barbarian fur",
+  "clothes": "a sleeveless bog-iron scale vest to the hips, laced at the sides and fitted over the chest, under a shaggy dark bearskin mantle around the shoulders clasped with a wolfsbane-gold disc, thick bare arms, nightshade-purple cloth wraps on the forearms, fitted dark nightshade wool trousers, a wide iron-studded belt, tall dark leather boots trimmed with bearskin",
+  "palette": [
+   [
+    "bog iron",
+    "#4a4640"
+   ],
+   [
+    "nightshade",
+    "#4b2a6e"
+   ],
+   [
+    "wolfsbane gold",
+    "#c9a227"
+   ]
+  ],
+  "kit": "claws of living shadow wreathed over both fists, violet-black with faint gold sparks",
+  "variant": "shadow claws over the fists",
+  "work": "Athletics: chops and stacks firewood in the Work Yard",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "standard"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-2",
+  "name": "Nordic shadow-whisperer court adviser",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A pleasant Nordic adviser to a great lord whose shadows listen behind every door.",
+  "personality": "pleasant, patient, observant, calculating",
+  "expression": "soft, knowing smile, eyes slightly narrowed",
+  "face": "a Nordic face, pale smooth skin, a long narrow nose, high fine cheekbones, a slim pointed chin with a thin ash-blond goatee, smiling pale green eyes, sleek ash-blond hair combed back to the nape",
+  "body": "hunk",
+  "bodyText": "tall, well-built body, firm chest, trim waist, strong shoulders, pale smooth skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "gothic court gown",
+  "clothes": "floor-length gothic-black velvet men's court gown with straight square shoulders, buttoned from throat to waist, wide trailing sleeves turned back to show emerald silk lining, a tall folded old-ivory collar, a narrow emerald belt, pointed black shoes; only his face and hands show",
+  "palette": [
+   [
+    "gothic black",
+    "#22252a"
+   ],
+   [
+    "emerald",
+    "#0f9a5a"
+   ],
+   [
+    "old ivory",
+    "#e9dfc8"
+   ]
+  ],
+  "kit": "thin curling ribbons of living shadow, edged in faint emerald light, that listen and whisper to him",
+  "variant": "listening shadows",
+  "work": "Negotiation: brokers contracts and prices at the trading house",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "western",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-3",
+  "name": "Slavic black-flame curse-breaker",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A bitter Slavic curse-breaker who despises everyone's foolishness and takes their curses onto himself.",
+  "personality": "bitter, scornful, sharp-tongued, self-sacrificing",
+  "expression": "scornful sneer, one brow raised",
+  "face": "a Slavic face, pale skin, a wide strong nose, heavy black brows, deep-set scornful grey eyes, broad cheekbones, thick greying black hair swept back from his forehead, a thick black beard streaked grey at the chin",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy arms and chest, pale skin under thick greying black chest and belly hair",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open ritual robe",
+  "clothes": "heavy eclipse-purple robe with wide bronze-trimmed edges, hanging open over his bare hairy chest and round belly, sleeves cut off at the elbow, a broad ritual-bronze collar of overlapping scale plates, bronze forearm cuffs, a bruise-blue waist sash, loose dark purple trousers, bronze-toed sandals",
+  "palette": [
+   [
+    "eclipse purple",
+    "#3a1c47"
+   ],
+   [
+    "ritual bronze",
+    "#b27c34"
+   ],
+   [
+    "bruise blue",
+    "#556a9a"
+   ]
+  ],
+  "kit": "a shallow bronze ritual bowl of black flames with bruise-blue edges",
+  "variant": "black ritual flames",
+  "work": "Alchemy: boils cleansing salves and bitter potions in the alchemy workshop",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "dragonkin",
+  "bodyHair": "standard"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-4",
+  "name": "Nordic shadow-followed knight",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A sleepless Nordic knight whose fallen comrades still follow him as quiet shadows.",
+  "personality": "weary, loyal, quiet, dutiful",
+  "expression": "tired, distant gaze, faintly sad mouth",
+  "face": "a Nordic face, pale skin, hollow cheeks under high cheekbones, a high-bridged nose, a strong jaw with rough ash stubble, shadowed grey eyes, the left eyelid scarred and half-closed, long unkempt ash-blond hair falling past his shoulders",
+  "body": "hunk",
+  "bodyText": "battle-hardened muscular body, broad shoulders, defined chest and abs, pale skin with a light dusting of ash-blond chest hair",
+  "mark": "eye: left eyelid scarred and half-closed",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "ragged rusted mail",
+  "clothes": "knee-length dark mail hauberk rusted red-brown at the hem and sleeves, one dented steel shoulder plate with a snapped-off metal crest, a night-teal padded tunic showing at the collar and cuffs, a wide worn belt, dark teal trousers, scuffed leather boots, a tattered shroud-grey cloak with a torn hem; head bare",
+  "palette": [
+   [
+    "grave rust",
+    "#74402f"
+   ],
+   [
+    "shroud grey",
+    "#a9aaa6"
+   ],
+   [
+    "night teal",
+    "#14383f"
+   ]
+  ],
+  "kit": "a notched old knight's longsword, with a long formless shadow of night-teal mist trailing from his cloak",
+  "variant": "trailing shadow mist",
+  "work": "Mining: digs coal on the night shift at the mine",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "light"
+ }
+]

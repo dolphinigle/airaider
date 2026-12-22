@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-1",
+  "name": "Catkin false-countess thrall",
+  "archetypeFamily": "femme fatale",
+  "twist": "A bewitching catkin false countess who once charmed jewels from nobles and now charms the Salon.",
+  "personality": "seductive, poised, confident, calculating",
+  "expression": "a slow, knowing smile under half-lowered lids",
+  "face": "fair skin, an elegant adult face with high cheekbones, a small beauty spot beneath the left eye and full dark-rose lips; deep blue-black hair in sculpted waves swept to one side; blue-grey Russian-blue cat ears; heavy-lidded sapphire eyes with slit pupils",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a drawn-in waist, wide hips and soft strong thighs; smooth fair skin on the shoulders and back; a sleek blue-grey cat tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open dressing coat over a laced bodice and petticoat",
+  "clothes": "a shabby floor-length dressing coat of faded sapphire satin with wide quilted champagne lapels and loose cuffs, hanging open and slipping off one shoulder, over a smoke-black waistcoat-bodice with a low V neckline, laced firmly down the front with champagne cord; a knee-length champagne petticoat in three worn, mended ruffles; bare lower legs and scuffed black heeled slippers",
+  "palette": [
+   [
+    "faded sapphire",
+    "#35528c"
+   ],
+   [
+    "smoke black",
+    "#2d2b33"
+   ],
+   [
+    "champagne",
+    "#dbc59b"
+   ]
+  ],
+  "kit": "a folded fan of smoke-black feathers with a champagne-coloured handle",
+  "variant": "feather fan",
+  "work": "Roguery: courtier of the Salon, charming its wealthiest guests with flattery and conversation",
+  "disposition": "Charmer",
+  "before": "A false countess who charmed jewels from rich nobles",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A slim, dark iron collar sits close round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a folded feather fan",
+  "keepsake": "a paste sapphire ring on one finger"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-2",
+  "name": "Catkin teahouse-hostess thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A serene catkin teahouse hostess who puts every guest at ease and is never in a hurry.",
+  "personality": "serene, warm, attentive, patient",
+  "expression": "a soft, welcoming smile with relaxed eyes",
+  "face": "light golden skin, a smooth oval adult face with softly arched brows, a straight, slim nose and a gentle mouth; dark chestnut hair in a low bun with two long front locks framing the cheeks; cream cat ears with dark brown points; kind, warm brown eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; light golden skin on graceful bare arms; a slender cream cat tail darkening to brown at the tip",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "silk sheath dress",
+  "clothes": "a faded celadon silk tea dress cut close from its low stand collar to the knee, fastened down one side with worn cream-gold knots, with small cap sleeves, a softly flared ankle-length hem patched in warm taupe, and flat taupe cloth slippers",
+  "palette": [
+   [
+    "celadon",
+    "#9dba9f"
+   ],
+   [
+    "warm taupe",
+    "#8c7768"
+   ],
+   [
+    "cream gold",
+    "#ddc891"
+   ]
+  ],
+  "kit": "a round cream porcelain teapot with a simple painted green leaf",
+  "variant": "porcelain teapot",
+  "work": "Roguery: courtier of the Salon, receiving guests and putting them at ease over tea",
+  "disposition": "Unruffled",
+  "before": "The hostess of a well-loved riverside teahouse",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a porcelain teapot",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-3",
+  "name": "Catkin riverboat-gambler thrall",
+  "archetypeFamily": "tomboy",
+  "twist": "An easy-going catkin riverboat gambler who jokes with every guest and loses like a good sport.",
+  "personality": "easy-going, playful, friendly, fair-minded",
+  "expression": "an easy, lopsided grin",
+  "face": "tan skin, a lively adult face with a firm jaw, a straight nose, thick sandy brows and a wide mouth with one small fang showing; short sandy-blonde hair swept back from the forehead; golden-brown Bengal cat ears with dark spots; laughing hazel eyes",
+  "body": "slender",
+  "bodyText": "tall and lean with long legs, a narrow waist and light muscle; tan skin on the bare arms, midriff and thighs; a long golden-brown cat tail with dark Bengal spots",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped vest with shorts",
+  "clothes": "a faded green brocade card-room vest buttoned snugly and cropped at the ribs, with a worn shirt-cream collar, faded ruby garters round the bare upper arms, cream short trousers rolled high on the thigh under a narrow ruby cloth belt, midriff and legs bare, scuffed low brown shoes",
+  "palette": [
+   [
+    "brocade green",
+    "#4c6b4b"
+   ],
+   [
+    "faded ruby",
+    "#a6444b"
+   ],
+   [
+    "shirt cream",
+    "#e6dcc5"
+   ]
+  ],
+  "kit": "a small hand of worn playing cards with simple painted suit pictures",
+  "variant": "playing cards",
+  "work": "Roguery: courtier of the Salon, entertaining guests at the card table with friendly games and jokes",
+  "disposition": "Cheerful survivor",
+  "before": "A card player on the big river passenger boats",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A plain cuff of rough hide tied with cord sits round each ankle, the two cuffs not joined.",
+  "jobPiece": "a hand of playing cards",
+  "keepsake": "a pair of ivory dice on a cord round her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-4",
+  "name": "Catkin fortune-teller thrall",
+  "archetypeFamily": "trickster",
+  "twist": "A clever catkin false fortune-teller who reads each guest's wishes from their face and promises them gladly.",
+  "personality": "clever, observant, persuasive, mischievous",
+  "expression": "a sly, closed-lipped smile and a sidelong look",
+  "face": "olive skin, a narrow adult face with a pointed chin, a fine high-bridged nose, sharply angled dark brows and dark-lined eyes; long black curls spilling from under a knotted dull-copper headscarf; marbled brown cat ears standing clear of the scarf; sly lime-green eyes with slit pupils",
+  "body": "slender",
+  "bodyText": "a slim, supple build with a narrow waist, fine collarbones and light muscle; olive skin on the throat and upper chest; a marbled brown cat tail",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a patched grey-lilac knee-length caftan of thin sackcloth, hanging open low at the neck over a firmly wrapped shadow-brown breast band, with wide frayed sleeves, a fringed dull-copper scarf knotted round the hips, loose shadow-brown trousers gathered at the ankle, and bare feet",
+  "palette": [
+   [
+    "grey lilac",
+    "#978fa4"
+   ],
+   [
+    "dull copper",
+    "#a66e4a"
+   ],
+   [
+    "shadow brown",
+    "#51463f"
+   ]
+  ],
+  "kit": "a clear glass fortune-telling ball, small enough to hold in one hand",
+  "variant": "glass ball",
+  "work": "Roguery: courtier of the Salon, delighting guests with flattering fortunes and promises",
+  "disposition": "Schemer",
+  "before": "A false fortune-teller who worked the market fairs",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "A rough, dark iron cuff on each wrist is joined to the other by a short chain, and a plain rawhide collar is tied round her neck with cord.",
+  "jobPiece": "a clear glass ball",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-5",
+  "name": "Catkin paid-companion thrall",
+  "archetypeFamily": "sweetheart",
+  "twist": "A tender catkin companion who chose the household gladly and listens kindly to every lonely guest.",
+  "personality": "tender, sincere, attentive, devoted",
+  "expression": "a tender smile with a faint blush",
+  "face": "soft peach skin, a heart-shaped adult face with full cheeks, light freckles, a softly rounded nose and rosy lips; long light auburn hair worn loose with a slim braided half-crown; fluffy white cat ears with grey tips; tender blue-grey eyes",
+  "body": "curvy",
+  "bodyText": "a soft hourglass figure with a full bust, a clear waist and round hips; peach skin with light freckles on the shoulders; a fluffy white cat tail with a grey tip",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a washed-pink linen shift with a wide neckline and short sleeves, its bodice gathered snugly by a faded dove-blue ribbon tied at the high waist, a soft calf-length skirt patched in oat linen with a neatly darned hem, and simple oat cloth shoes",
+  "palette": [
+   [
+    "washed pink",
+    "#d3a8a3"
+   ],
+   [
+    "oat",
+    "#d2c3a1"
+   ],
+   [
+    "dove blue",
+    "#94a5b5"
+   ]
+  ],
+  "kit": "a small lap harp of pale, worn wood",
+  "variant": "lap harp",
+  "work": "Roguery: courtier of the Salon, keeping lonely guests company with gentle talk and soft music",
+  "disposition": "Willing",
+  "before": "A paid companion to lonely people in country houses",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a small lap harp",
+  "keepsake": ""
+ }
+]

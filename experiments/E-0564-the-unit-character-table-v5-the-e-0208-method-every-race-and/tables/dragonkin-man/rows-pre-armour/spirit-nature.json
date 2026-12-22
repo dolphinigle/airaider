@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-1",
+  "name": "Dragonkin lake-lord carp shaman",
+  "archetypeFamily": "aloof prince",
+  "twist": "A distant dragonkin lord of a mountain lake whose carp spirit speaks for him at court.",
+  "personality": "distant, proud, graceful, quietly dutiful",
+  "expression": "cool, remote gaze with a lifted chin",
+  "face": "a refined dragon face with a long, slim snout, glossy pearl-blue scales and a white throat, two long trailing white whiskers, long river-dragon horns sweeping back with small smooth branches, fin-shaped ears, narrow silver eyes under fine brow ridges, a long flowing aqua mane growing from his crown between the horns and falling past his shoulders",
+  "body": "hunk",
+  "bodyText": "tall, smooth-muscled scaled build with broad shoulders and a trim waist, glossy pearl-blue scales, a smooth white chest and belly, a long tail with an aqua fin tip",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "layered court robes",
+  "clothes": "a loose lake-blue silk outer robe with wide sleeves and a soft wave pattern over two white under-robes crossed high at the neck, silver fin-shaped clasps at the collar and shoulders, a broad white sash with a silver edge, floor-length hems, only his head, hands and tail showing",
+  "palette": [
+   [
+    "lake blue",
+    "#4c8fbd"
+   ],
+   [
+    "robe white",
+    "#f5f9fb"
+   ],
+   [
+    "fin silver",
+    "#aab6bd"
+   ]
+  ],
+  "kit": "a glowing blue-white carp spirit as long as his arm, with trailing veil fins, and a small silver water bowl",
+  "variant": "carp spirit",
+  "work": "lore: scribe who keeps the company's treaties and court records in the library"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-2",
+  "name": "Dragonkin gravedigger crow shaman",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A gruff dragonkin gravedigger who mocks generals while his crow spirit warns common soldiers of ambush.",
+  "personality": "gruff, scornful, blunt, protective of common soldiers",
+  "expression": "irritable scowl with one corner of the mouth curled",
+  "face": "a rugged dragon face with a broad, blunt snout and a heavy square jaw, matt raven-grey scales with a tan chin and throat, rough bark-brown horns shaped like branches with snapped-off ends, short spines along the jaw, deep-set burning orange eyes under a thick brow, no head hair: rough matt scales over his crown between the horns",
+  "body": "bara",
+  "bodyText": "massive, wide-shouldered scaled build with thick arms, a heavy chest and sculpted abs, matt raven-grey scales, a tan chest and belly, a thick blunt tail",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-sided tunic",
+  "clothes": "a sleeveless raven-grey wool tunic patched with darker grey squares, its sides open from armpit to hip and loosely tied with cord so the bare flanks and ribs show, a thorn-brown belt of braided briar, loose moss-green trousers tucked into muddy brown boots",
+  "palette": [
+   [
+    "raven grey",
+    "#43454f"
+   ],
+   [
+    "thorn brown",
+    "#7a5a40"
+   ],
+   [
+    "trouser moss",
+    "#7c8c45"
+   ]
+  ],
+  "kit": "a smoky black crow spirit with pale glowing eyes, and a short worn gravedigger's spade",
+  "variant": "crow spirit",
+  "work": "survival: gathers wild herbs and roots and cures hides for the hunters' lodge"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-3",
+  "name": "Dragonkin peacock spirit dancer",
+  "archetypeFamily": "showman",
+  "twist": "A splendid dragonkin who dances with his peacock spirit and fills the glade with colour.",
+  "personality": "flamboyant, confident, generous, charming",
+  "expression": "proud, dazzling smile with bright eyes",
+  "face": "a handsome dragon face with a sleek, tapered snout, iridescent peacock-green scales that shift to blue on the cheeks, a gold chin and throat, a low fanned crest of feather-shaped blue and gold frills along the crown, slim backswept golden horns at each side, proud bright blue eyes lined in dark teal, no head hair: only the crest over smooth scales",
+  "body": "hunk",
+  "bodyText": "athletic, sculpted scaled build with a full chest, a narrow waist and strong dancer's thighs, iridescent peacock-green scales, a polished gold chest and belly, a long supple tail with blue and gold eye-shaped spots near the tip",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "feather collar and trunks",
+  "clothes": "a wide collar of teal and blue peacock feathers lying flat over the shoulders, a bare scaled chest and belly, slim gold bands on the upper arms, snug peacock-teal cotton trunks with gold side seams, a narrow gold belt with nothing hanging from it, bare thighs, plume-blue ankle wraps and bare feet",
+  "lowerGarment": "snug peacock-teal cotton trunks with gold side seams",
+  "palette": [
+   [
+    "peacock teal",
+    "#008f95"
+   ],
+   [
+    "plume blue",
+    "#2546c4"
+   ],
+   [
+    "plume gold",
+    "#d9b23d"
+   ]
+  ],
+  "kit": "a glowing teal and gold peacock spirit of natural size with a long shimmering train",
+  "variant": "peacock spirit",
+  "work": "roguery: Salon courtier who charms guests with compliments and dances with them"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-4",
+  "name": "Dragonkin wasp shaman for hire",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold dragonkin shaman who hires out his wasp spirit and leaves when the purse is empty.",
+  "personality": "cold, businesslike, patient, merciless",
+  "expression": "flat, unblinking stare with a closed mouth",
+  "face": "a hard, angular dragon face with a short wedge-shaped snout, glossy black scales crossed by sharp amber bands over the cheeks and brow, a black throat, two very thin black horns curving up and back like antennae, high sharp cheek ridges, flat black eyes with thin gold irises, no head hair: smooth banded scales over his crown",
+  "body": "bara",
+  "bodyText": "towering, powerful scaled build with huge shoulders, thick arms and a hard sculpted middle, glossy black scales banded in amber, a dark smoke-black chest and belly, a heavy ringed tail ending in a smooth point",
+  "mark": "",
+  "heightCm": 197,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "chitin plate armour",
+  "clothes": "a fitted breastplate of overlapping amber-and-black chitin plates, rounded chitin pauldrons, close venom-violet wool sleeves under black chitin forearm guards, a wide belt of dark amber resin discs, black chitin thigh guards over dark wool trousers, tall black hide boots",
+  "palette": [
+   [
+    "chitin amber",
+    "#d99a1c"
+   ],
+   [
+    "chitin black",
+    "#1d1a16"
+   ],
+   [
+    "venom violet",
+    "#8a5fd0"
+   ]
+  ],
+  "kit": "a hound-sized wasp spirit glowing amber with violet-tinted wings, and a plain leather fee purse",
+  "variant": "giant wasp spirit",
+  "work": "intimidation: thrall master's enforcer who keeps the thralls' quarters in order"
+ }
+]

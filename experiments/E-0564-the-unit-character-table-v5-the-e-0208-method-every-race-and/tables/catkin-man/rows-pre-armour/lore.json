@@ -1,0 +1,187 @@
+[
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-1",
+  "name": "Catkin scowling librarian",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sour catkin librarian who calls everyone ignorant and patiently teaches them to read.",
+  "personality": "sour, blunt, learned, patient, secretly kind",
+  "expression": "a sour frown with one brow raised",
+  "face": "a grey longhaired cat's face with fluffy smoke-grey fur, a paler silver muzzle, a short broad nose and full cheek ruffs; untidy dark grey hair sticking up between his ears; sharp yellow eyes under heavy brows",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, big muscles with a big round belly, thick arms and heavy shoulders; fluffy smoke-grey fur with a paler silver furry chest and belly, a long bushy tail",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "collar-buttoned shirt parting over the belly, hooded capelet",
+  "clothes": "a sleeveless vellum-cream linen shirt buttoned only at the collar and parting below it over his bare furry chest and round belly, a short ink-blue wool shoulder capelet with a small moss-green hood lying back, ink-blue cloth sleeve guards on both forearms tied with cream cord, loose moss-green trousers, round brass reading lenses on a cord around his neck, flat ink-blue felt slippers",
+  "palette": [
+   [
+    "ink blue",
+    "#26406e"
+   ],
+   [
+    "vellum",
+    "#efe2bd"
+   ],
+   [
+    "moss",
+    "#77803f"
+   ]
+  ],
+  "kit": "a large brass-handled reading lens and a strapped stack of worn leather-bound books with plain covers",
+  "variant": "reading lens, books",
+  "work": "Lore: runs the library, lends out the books and teaches soldiers to read"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-2",
+  "name": "Catkin relic antiquary",
+  "archetypeFamily": "sly rogue",
+  "twist": "A sly catkin antiquary who finds lost relics and tells wonderful stories about their prices.",
+  "personality": "sly, charming, curious, quick-witted",
+  "expression": "a sly half-smile with one brow lifted",
+  "face": "a cheetah's face with light gold fur, small black spots, crisp black tear lines from eyes to mouth and a cream muzzle; a slim jaw and small rounded ears; dark brown hair with long bangs falling over one eye; clever green eyes",
+  "body": "lean",
+  "bodyText": "lean furry build, long-legged and narrow-waisted with tight wiry muscle; light gold fur with small black spots, a cream chest and belly, a long tail ringed black at the tip",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "tight leathers, laced jerkin",
+  "clothes": "a sleeveless copper-brown leather jerkin laced tightly down the front and moulded to his narrow waist, over a close ivory shirt with fitted sleeves; skin-close dusk-blue hose; tall copper-brown boots with many small buckles; a slim ivory neck scarf",
+  "palette": [
+   [
+    "copper",
+    "#b5683a"
+   ],
+   [
+    "dusk blue",
+    "#55668c"
+   ],
+   [
+    "ivory",
+    "#f3ead7"
+   ]
+  ],
+  "kit": "a small brass-cornered relic box holding an old gold idol, and a soft dusting brush",
+  "variant": "relic box, brush",
+  "work": "Lore: finds, cleans and appraises old relics for the museum"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-3",
+  "name": "Catkin museum keeper",
+  "archetypeFamily": "daddy",
+  "twist": "A warm catkin museum keeper who guides every visitor and answers each question with care.",
+  "personality": "warm, fatherly, attentive, steady",
+  "expression": "a warm, reassuring smile",
+  "face": "a tabby cat's face with dark brown fur, bold black forehead stripes, a broad cream muzzle and a strong square jaw; short brown hair combed neatly to one side; kind amber eyes with smile creases",
+  "body": "bear",
+  "bodyText": "bear furry build, broad and heavy with a thick chest, a solid belly and strong round arms; dark brown tabby fur with black bars, a cream chest and belly, a thick striped tail",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "curator's coat",
+  "clothes": "a long museum-green curator's coat with a broad collar and two rows of brass buttons, closed over his wide chest and reaching the knee; a full terracotta-pink cravat; roomy ink-violet trousers; polished dark shoes",
+  "palette": [
+   [
+    "museum green",
+    "#5a8a4a"
+   ],
+   [
+    "terracotta pink",
+    "#e0917a"
+   ],
+   [
+    "ink violet",
+    "#3b2f66"
+   ]
+  ],
+  "kit": "a slim wooden pointer cane with a brass tip, and a small bundle of blank display cards on ribbons",
+  "variant": "pointer cane, cards",
+  "work": "Lore: curator of the museum, arranges the displays and guides the visitors"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-4",
+  "name": "Catkin chronicle guardian",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A faithful catkin who guards his late master's chronicles and continues them every evening.",
+  "personality": "faithful, solemn, disciplined, gentle",
+  "expression": "solemn and composed, with a soft gaze",
+  "face": "a black cat's face with glossy jet fur, a slightly lighter charcoal muzzle, a straight nose, high cheekbones and tall clean ears; short sleek fur over his crown, no head hair; solemn green eyes",
+  "body": "bara",
+  "bodyText": "bara furry build, huge shoulders, a massive chest, sculpted abs and a trim waist; glossy black fur with a charcoal chest, a long sleek tail",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted high-collar tunic",
+  "clothes": "a close onyx-black high-collared tunic stretched over his broad chest and arms, fastened down one side with moon-silver cord; a flat burgundy-rose waist sash; narrow silver-grey trousers; plain black ankle boots",
+  "palette": [
+   [
+    "onyx",
+    "#2a2730"
+   ],
+   [
+    "moon silver",
+    "#d5d9e3"
+   ],
+   [
+    "burgundy rose",
+    "#95394f"
+   ]
+  ],
+  "kit": "a thick chronicle book bound in burgundy leather with silver clasps and a plain cover, and a slim silver quill case",
+  "variant": "chronicle, quill case",
+  "work": "Lore: scribe who keeps and continues the company's chronicles"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-5",
+  "name": "Catkin forbidden-book keeper",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A reluctant catkin who only wanted quiet archives and now keeps dangerous books safely locked.",
+  "personality": "reluctant, careful, modest, dependable",
+  "expression": "a worried look with a small, brave smile",
+  "face": "a puma's face with warm tan fur, a white muzzle edged in dark brown, a long straight nose and small rounded ears; long brown hair loosely tied at the nape, loose strands at his cheeks; worried hazel eyes under drawn brows",
+  "body": "hunk",
+  "bodyText": "hunk furry build, athletic and well-muscled with square shoulders, a firm chest and strong forearms; warm tan fur with a cream-white chest and belly, a long dark-tipped tail",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "loose archive robe",
+  "clothes": "a loose ankle-length russet archive robe with wide sleeves turned back at the wrist, closed at the neck and belted with deep-navy cloth; a chunky pale-sage knitted shawl around his shoulders; deep-navy under-trousers and soft felt shoes",
+  "palette": [
+   [
+    "russet",
+    "#a5532f"
+   ],
+   [
+    "pale sage",
+    "#c2d0ad"
+   ],
+   [
+    "deep navy",
+    "#202c48"
+   ]
+  ],
+  "kit": "a heavy navy-bound grimoire wrapped in iron chain and a padlock, and a brass candle holder with a lit candle",
+  "variant": "chained grimoire, candle",
+  "work": "Lore: archivist who catalogues the dangerous books and keeps them locked away"
+ }
+]

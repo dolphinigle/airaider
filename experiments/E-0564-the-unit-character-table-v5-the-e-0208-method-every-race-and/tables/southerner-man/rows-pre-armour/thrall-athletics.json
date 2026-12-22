@@ -1,0 +1,246 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-1",
+  "name": "Island canoe-hauler thrall",
+  "archetypeFamily": "golden himbo",
+  "twist": "A sunny Island canoe hauler who loves the heaviest loads and grins through the sweat.",
+  "personality": "sunny, simple, hardy, tireless, good-natured",
+  "expression": "a wide, bright grin, eyes shining",
+  "face": "a Polynesian islander face, warm tanned skin, spiky black hair with sun-bleached tips, bright brown eyes, a broad soft nose, a strong square jaw, full smiling lips",
+  "body": "bara",
+  "bodyText": "a huge sculpted bara build, broad tanned chest, deep-cut abs, thick sun-browned arms and thighs",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "loincloth",
+  "clothes": "short faded-blue cotton loincloth knotted at one hip, a sackcloth band at the waist with nothing hanging from it, bare chest, bare legs, a hibiscus-red cord anklet",
+  "palette": [
+   [
+    "faded blue",
+    "#5f7896"
+   ],
+   [
+    "sackcloth",
+    "#b9a888"
+   ],
+   [
+    "coral",
+    "#d67b5f"
+   ]
+  ],
+  "kit": "a heavy split log of pale wood",
+  "variant": "split log",
+  "work": "Athletics: hauling and stacking split logs in the Work Yard",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Masochistic",
+  "before": "A canoe hauler dragging outriggers up island beaches",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "light",
+  "restraint": "A thick riveted iron collar sits snug round his broad neck, rough and dark, its front smooth and plain all the way round.",
+  "jobPiece": "a split log under one arm",
+  "keepsake": "hibiscus-red cord anklet",
+  "lowerGarment": "short faded-blue cotton loincloth knotted at one hip"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-2",
+  "name": "Tribal water-carrier thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Tribal water carrier who walks the long path all day without a word.",
+  "personality": "silent, steady, enduring, patient",
+  "expression": "calm and unreadable, a level steady gaze",
+  "face": "a tribal face, deep brown skin, tight close-cropped black hair, steady dark eyes, high broad cheekbones, a wide flat nose, a heavy calm brow",
+  "body": "bara",
+  "bodyText": "a massive sculpted bara build, deep brown shoulders and back, hard-cut abs, thick corded forearms",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "hide chest plates over bare skin",
+  "clothes": "cracked old hide chest plates hung on one strap over a bare brown shoulder, a faded ochre waistcloth wrapped to the knee, bone-white cloth bound round both shins",
+  "palette": [
+   [
+    "faded ochre",
+    "#b0874a"
+   ],
+   [
+    "cracked hide",
+    "#6b4a33"
+   ],
+   [
+    "bone white",
+    "#e0d6c0"
+   ]
+  ],
+  "kit": "a large round clay water jar",
+  "variant": "clay water jar",
+  "work": "Athletics: carrying water to the Work Yard",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Enduring",
+  "before": "A village guard who carried water between wars",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A single plaited grass cord is tied round his left wrist.",
+  "jobPiece": "a large clay water jar",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-3",
+  "name": "Indian water-hauler thrall",
+  "archetypeFamily": "foodie",
+  "twist": "A jolly Indian water hauler who carries bucket after bucket all day and stays happy while meals come.",
+  "personality": "jolly, easygoing, hearty, content, hungry",
+  "expression": "a broad, easy grin, eyes crinkled with good humour",
+  "face": "an Indian face, warm brown skin, thick black hair gathered in a low topknot, a full curled black moustache, warm dark brown eyes under thick brows, round full cheeks, a broad rounded nose, a strong jaw",
+  "body": "musclegut",
+  "bodyText": "a big, strong build, heavy arms and broad shoulders, a broad warm brown chest over a big round firm belly, thick sturdy legs",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless dull madder cotton vest torn open over his broad chest and round bare belly, a short dusty-cotton dhoti knotted at the hips, bare legs, bare feet",
+  "palette": [
+   [
+    "dull madder",
+    "#8a4a3e"
+   ],
+   [
+    "dusty cotton",
+    "#c8bca0"
+   ],
+   [
+    "brass",
+    "#a8873f"
+   ]
+  ],
+  "kit": "two wooden water buckets on rope handles",
+  "variant": "twin water buckets",
+  "work": "Athletics: hauling water from the well for the Work Yard",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Content in slavery",
+  "before": "A water carrier for a busy roadside inn",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "Rough cord binds his thick wrists together, biting into the heavy forearms that hold the bucket ropes, and a rawhide cord collar sits snug round his strong neck, knotted at the nape.",
+  "jobPiece": "two wooden water buckets on rope handles",
+  "keepsake": "a small brass bullock bell on a cord",
+  "lowerGarment": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-4",
+  "name": "Mediterranean discus-thrower thrall",
+  "archetypeFamily": "rival",
+  "twist": "A proud Mediterranean discus thrower who saws timber fastest and must beat every man.",
+  "personality": "proud, competitive, defiant, driven",
+  "expression": "a hard challenging glare, jaw set",
+  "face": "a Mediterranean face, light olive skin, short tight black curls, sharp green eyes, a straight high-bridged nose, a cleft chin, strong arched brows",
+  "body": "bara",
+  "bodyText": "a powerful sculpted bara build, broad olive chest, chiselled abs, heavy athlete's shoulders and thighs",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "one-shoulder chest wrap with cut-off breeches",
+  "clothes": "a torn old-white athlete's chest wrap knotted on the left shoulder and ending above the ribs, the right side of his chest bare, snug cracked-hide-brown breeches cut off above the knee, a plain belt with nothing hanging from it, bare feet, a laurel-green ribbon round one wrist",
+  "palette": [
+   [
+    "old white",
+    "#e6e0d2"
+   ],
+   [
+    "cracked hide",
+    "#7a5a3c"
+   ],
+   [
+    "laurel green",
+    "#6f8a4a"
+   ]
+  ],
+  "kit": "a long two-man timber saw with worn wooden handles",
+  "variant": "two-man saw",
+  "work": "Athletics: sawing timber in the Work Yard",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Defiant",
+  "before": "A champion discus thrower at the coastal games",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A hinged dark iron collar locks round his neck, a rough chain runs from it down to an iron cuff on his left wrist and another on his right wrist, and iron fetters close round each ankle.",
+  "jobPiece": "a two-man timber saw",
+  "keepsake": "laurel-green ribbon round one wrist",
+  "lowerGarment": "snug cracked-hide-brown breeches cut off above the knee"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-5",
+  "name": "Desert caravan-raider thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A blunt Desert ex-caravan raider who saws timber fast, wastes no effort and asks for nothing.",
+  "personality": "blunt, cold, efficient, self-reliant",
+  "expression": "a flat, cold stare, mouth set in a hard line",
+  "face": "a Desert face, fair sun-touched skin, jet-black hair short at the sides with a long top swept back, pale hazel eyes under straight black brows, a hawkish nose, high narrow cheekbones, a clean-shaven lean jaw, a long pale scar slashing from brow to jaw across his left cheek",
+  "body": "hunk",
+  "bodyText": "a tall, well-muscled build, broad shoulders, a fair sun-touched chest and arms, defined abs, a narrow waist",
+  "mark": "face scar: a long pale slash from brow to jaw across the left cheek",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a faded indigo raider's robe with the sleeves torn off, hanging open to the belly over his bare chest and abs, a frayed rust-red sash at the waist, loose scuffed dune-sand trousers tucked into worn wrapped boots",
+  "palette": [
+   [
+    "faded indigo",
+    "#3e4a72"
+   ],
+   [
+    "dune sand",
+    "#c4ab82"
+   ],
+   [
+    "rust red",
+    "#8e4632"
+   ]
+  ],
+  "kit": "a long wooden bow saw with an iron blade",
+  "variant": "long bow saw",
+  "work": "Athletics: sawing logs into planks and firewood in the Work Yard",
+  "heritage": "desert",
+  "skin": "fair",
+  "dress": "southern",
+  "disposition": "Cold",
+  "before": "A desert raider who ambushed caravans on salt roads",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "long bow saw",
+  "keepsake": "",
+  "lowerGarment": ""
+ }
+]

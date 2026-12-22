@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-1",
+  "name": "Japanese prison-mistress thrall",
+  "archetypeFamily": "sadist",
+  "twist": "A cruel Japanese prison mistress who enjoys a trembling voice and strikes without any warning.",
+  "personality": "cruel, sudden, proud, controlled, sharp-eyed",
+  "expression": "a thin, pleased smile under cold, narrowed eyes",
+  "face": "a Japanese face of a grown woman, pale skin, a long oval shape with high cheekbones, a slim straight nose and a pointed chin; narrow single-lidded yellow eyes under thin arched brows, dark red lips; straight blood-red hair cut in sharp steps from the cheeks down to the waist",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle in the arms, pale skin on bare shoulders and thighs",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide bodice-dress",
+  "clothes": "a cracked black hide bodice-dress, sleeveless and skin-close, laced in a spiral from chest to hip with bone-coloured cord, its short hem edged in bruised purple cloth and ending at mid-thigh; one long worn black glove to the upper arm, the other arm bare; tall scuffed black boots to the knee",
+  "palette": [
+   [
+    "worn black",
+    "#343036"
+   ],
+   [
+    "bruised purple",
+    "#664763"
+   ],
+   [
+    "bone",
+    "#d2c4ab"
+   ]
+  ],
+  "kit": "a slim, whippy rattan cane with a cord-wrapped grip",
+  "variant": "rattan cane",
+  "work": "Intimidation: breaks in unruly new thralls for the thrall master",
+  "heritage": "japanese",
+  "skin": "pale",
+  "dress": "western",
+  "disposition": "Violent",
+  "before": "A prison mistress who ruled a castle dungeon",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough rawhide harness with dark iron rings crosses her shoulders and ribs and frames her narrow torso, with a separate heavy iron cuff on each wrist and a plain iron collar round her neck.",
+  "jobPiece": "a rattan cane",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-2",
+  "name": "Korean tavern-guard thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "A scowling Korean tavern guard who frightens new captives and is gentle with anything small.",
+  "personality": "gruff, watchful, protective, soft-hearted",
+  "expression": "a heavy scowl with a low, warning stare",
+  "face": "a Korean face of a grown woman, tanned skin, broad cheekbones, a strong square jaw and a straight, low-bridged nose; stern amber eyes under thick straight brows, full unsmiling lips; three healed pale claw marks slant from her right brow across the cheek to the jaw, the eye unharmed; dark brown hair in a shaggy wolf cut, choppy round the face and longer at the nape",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm round shoulders, strong bare arms and thighs, a flat hard waist, tanned skin",
+  "mark": "face scar: three claw marks slanting from brow to jaw, healed pale",
+  "heightCm": 167,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a soot-brown patched jerkin tied snugly with cords over a close dull cream shirt, both with the sleeves torn away to bare her muscled arms; a faded maroon cloth belt wound tight at the waist; heavy soot-brown trousers with maroon knee patches, tucked into worn ankle boots",
+  "palette": [
+   [
+    "soot brown",
+    "#51453e"
+   ],
+   [
+    "faded maroon",
+    "#7d4246"
+   ],
+   [
+    "dull cream",
+    "#cfc1a2"
+   ]
+  ],
+  "kit": "a knotted wooden club, thick at the head, its grip bound in cloth",
+  "variant": "knotted club",
+  "work": "Intimidation: keeps new captives in line for the thrall master",
+  "heritage": "korean",
+  "skin": "tanned",
+  "dress": "eastern",
+  "disposition": "Menacing",
+  "before": "A tavern guard who threw out the worst drunks",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "A heavy rough iron manacle sits on each wrist, the two joined by a thick dark chain between her strong forearms, with a riveted iron collar round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a knotted wooden club",
+  "keepsake": "a tiny knitted cream rabbit on a string at her belt"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-3",
+  "name": "Chinese mountain-bandit thrall",
+  "archetypeFamily": "delinquent",
+  "twist": "A loud Chinese mountain bandit who stares down guards and teaches captives to hold their ground.",
+  "personality": "loud, stubborn, fearless, rowdy, loyal to her own",
+  "expression": "a mocking, toothy sneer and a hard glare",
+  "face": "a Chinese face of a grown woman, sun-tanned skin, a wide heart shape with strong cheekbones, a short broad nose and a wide mouth; sharp, upswept orange eyes under thick slanted brows; wild dark green hair to the shoulders, thick and uncombed, with rough strands falling over the brow",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear firm waist, round hips and sturdy legs, sun-tanned skin on bare arms, midriff and thighs",
+  "mark": "",
+  "heightCm": 160,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a torn wrap top of faded ochre cloth with bark-brown tiger stripes, wound firmly across the chest and knotted behind, the shoulders and midriff bare; a ragged short ochre skirt with a jagged hem, tied at one hip over close bark-brown shorts; ash-grey cloth strips round the shins and straw sandals",
+  "palette": [
+   [
+    "faded tiger ochre",
+    "#b0813f"
+   ],
+   [
+    "bark brown",
+    "#5a4232"
+   ],
+   [
+    "ash",
+    "#9d978b"
+   ]
+  ],
+  "kit": "a stout shoulder-high wooden staff with dark iron caps on both ends",
+  "variant": "iron-shod staff",
+  "work": "Intimidation: toughens captives as a trainer in the Training Pit",
+  "heritage": "chinese",
+  "skin": "sun-tanned",
+  "dress": "eastern",
+  "disposition": "Defiant",
+  "before": "A mountain bandit who held a toll pass",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A thick dark iron chain is wound several times round her torso above the bare waist, pinning both upper arms to her sides and leaving the forearms free, with an iron collar round her neck from which a short broken chain hangs.",
+  "jobPiece": "an iron-shod staff",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-4",
+  "name": "Korean executioner thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A silent Korean executioner whose empty gaze settles most arguments before she takes a step.",
+  "personality": "silent, cold, patient, exact",
+  "expression": "a still, blank face with an empty, level gaze",
+  "face": "a Korean face of a grown woman, very pale skin, a smooth long oval with soft high cheekbones, a fine straight nose and pale closed lips; heavy-lidded, single-lidded ice-grey eyes under faint straight white brows; white hair parted in the centre and drawn into one long thick plait that reaches the hips",
+  "body": "curvy",
+  "bodyText": "a tall hourglass figure, a full bust, a clear waist, round hips, smooth shoulders, very pale skin at the neck and collarbones",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long robe of faded black-dyed hemp falling straight to the ankles, with a wide square neck that bares the collarbones and straight hanging sleeves to the knuckles; undyed hemp patches at the elbows and hem, a narrow dark blood-red cloth cord tied at the waist, the lower edge frayed over bare feet",
+  "palette": [
+   [
+    "faded black",
+    "#45434a"
+   ],
+   [
+    "hemp",
+    "#b8a684"
+   ],
+   [
+    "dark blood",
+    "#703a3a"
+   ]
+  ],
+  "kit": "a large iron ring of heavy old cell keys",
+  "variant": "cell key ring",
+  "work": "Intimidation: walks the cells and quiets captives for the thrall master",
+  "heritage": "korean",
+  "skin": "very pale",
+  "dress": "eastern",
+  "disposition": "Cold",
+  "before": "An executioner who served a provincial court",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A single thin hammered ring of dark iron lies round her neck as a collar, its front smooth and plain all the way round.",
+  "jobPiece": "a ring of heavy cell keys",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-5",
+  "name": "Chinese magistrate's-questioner thrall",
+  "archetypeFamily": "mysterious",
+  "twist": "An unreadable Chinese magistrate's questioner who waits calmly until people tell her everything.",
+  "personality": "calm, patient, secretive, perceptive",
+  "expression": "a faint closed-lip smile that gives nothing away",
+  "face": "a Chinese face of a grown woman, fair skin, a slim face with a tapered jaw, a high-bridged narrow nose and softly curved lips; long almond-shaped deep purple eyes under fine dark brows, the left one hidden by her hair; sleek midnight-blue hair swept over that eye and falling loose to the chest",
+  "body": "slender",
+  "bodyText": "slim and upright, a long neck, narrow shoulders, a slight waist and long legs, light muscle, fair skin on the hands and throat",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted high-collared robe",
+  "clothes": "a faded violet magistrate's robe cut close to the body from throat to ankle, with a high stiff collar, long narrow sleeves and a row of dull brass buttons down the right side; ink-blue patches at the elbows, worn ink-blue piping at the edges, a short walking slit over ink-blue trousers, flat cloth shoes",
+  "palette": [
+   [
+    "faded violet",
+    "#64577c"
+   ],
+   [
+    "ink",
+    "#37384a"
+   ],
+   [
+    "dull brass",
+    "#a58a52"
+   ]
+  ],
+  "kit": "a small sand hourglass in a dull brass frame",
+  "variant": "sand hourglass",
+  "work": "Intimidation: questions new captives for the thrall master until they talk",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Unruffled",
+  "before": "A magistrate's questioner who drew out confessions",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a small sand hourglass",
+  "keepsake": ""
+ }
+]

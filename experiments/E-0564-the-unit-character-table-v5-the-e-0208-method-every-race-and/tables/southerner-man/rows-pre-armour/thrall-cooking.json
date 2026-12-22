@@ -1,0 +1,243 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-1",
+  "name": "Tribal feast-pit cook thrall",
+  "archetypeFamily": "foodie",
+  "twist": "A jolly Tribal feast cook who roasts plantains and happily tastes every pot.",
+  "personality": "jolly, generous, hearty, easygoing",
+  "expression": "a wide, happy grin with crinkled eyes",
+  "face": "a Tribal face, warm brown skin, full round cheeks, a broad soft nose, a wide generous mouth, warm dark eyes under thick brows, short twisted locs",
+  "body": "chubby",
+  "bodyText": "a big soft belly, full cheeks, broad soft brown chest and arms with little visible muscle",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "open vest",
+  "clothes": "a wide sleeveless banana-fibre vest hanging open over his round bare belly, short tight brown wrap breeches, a plain cord belt with nothing hanging from it",
+  "palette": [
+   [
+    "banana fibre",
+    "#b59f6b"
+   ],
+   [
+    "smoke brown",
+    "#5e4a3a"
+   ],
+   [
+    "seed red",
+    "#a8392f"
+   ]
+  ],
+  "kit": "a big wooden stirring paddle",
+  "variant": "stirring paddle",
+  "work": "Cooking: roasting plantains and stews for the mess hall",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Cheerful survivor",
+  "before": "Cooked the feast pits at village harvest festivals",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A thin rawhide cord collar sits loosely round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "big wooden stirring paddle",
+  "keepsake": "a red seed-bead bracelet",
+  "lowerGarment": "short tight brown wrap breeches"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-2",
+  "name": "Indian milk-sweet maker thrall",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A shy Indian sweet maker who folds milk sweets carefully and blushes at every word of praise.",
+  "personality": "shy, gentle, careful, kind-hearted",
+  "expression": "a soft blush, eyes lowered, a small hopeful smile",
+  "face": "an Indian face, fair light-gold skin, soft wavy black hair to the jaw, long-lashed dark almond eyes, fine arched brows, a delicate straight nose",
+  "body": "slender",
+  "bodyText": "a tall, slim, smooth build, light-gold chest and long arms",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a faded rose silk sleeveless cook's vest worn open over his bare chest, flour-dusted loose cream cotton trousers, a pistachio-green waist cord",
+  "palette": [
+   [
+    "faded rose",
+    "#c48a8e"
+   ],
+   [
+    "flour white",
+    "#ece6da"
+   ],
+   [
+    "pistachio",
+    "#a7b77f"
+   ]
+  ],
+  "kit": "a round brass tray of milk sweets",
+  "variant": "brass sweet tray",
+  "work": "Cooking: making sweets and desserts in the kitchen",
+  "heritage": "indian",
+  "skin": "fair",
+  "dress": "southern",
+  "disposition": "Shy",
+  "before": "Made milk sweets at a busy market sweetshop",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "round brass tray of milk sweets",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-3",
+  "name": "Mediterranean galley-cook thrall",
+  "archetypeFamily": "sadistic villain",
+  "twist": "A cruel Mediterranean galley cook who smiles coldly and enjoys frightening his helpers.",
+  "personality": "cruel, controlled, patient, menacing",
+  "expression": "a thin cold smile that never reaches his eyes",
+  "face": "a Mediterranean face, light olive skin, slicked-back black hair, a thin black moustache, cold pale grey eyes, a sharp high-bridged nose, hollow cheeks, a long healed slash scar across the left cheek",
+  "body": "bara",
+  "bodyText": "a broad sculpted build with hard abs, thick olive forearms and neck",
+  "mark": "face scar: a long healed slash across the left cheek",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "long smock",
+  "clothes": "a long squid-ink galley smock to the shins, sleeves torn short above the elbow, a stained grey canvas apron tied over it",
+  "palette": [
+   [
+    "squid ink",
+    "#2f3036"
+   ],
+   [
+    "stain grey",
+    "#77736a"
+   ],
+   [
+    "faded blood red",
+    "#7c2f2f"
+   ]
+  ],
+  "kit": "a long filleting knife",
+  "variant": "filleting knife",
+  "work": "Cooking: gutting fish and cooking the mess hall's stew",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Menacing",
+  "before": "Ruled a pirate galley's kitchen with a knife",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain crosses from over his right shoulder to under his left arm, taut across his broad chest, with a riveted iron collar round his thick neck and iron fetters joined by a short chain at his ankles.",
+  "jobPiece": "long filleting knife",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-4",
+  "name": "Desert caravan-cook thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A blunt Desert caravan cook who feeds forty mouths quickly and wastes nothing.",
+  "personality": "blunt, efficient, cold, unsentimental",
+  "expression": "a flat, steady stare, mouth set hard",
+  "face": "a Desert face, sun-tanned skin, a shaved head, a short black beard, sharp brown eyes under heavy straight brows, a strong hooked nose, a square jaw",
+  "body": "bara",
+  "bodyText": "a broad sculpted build with hard abs, sun-tanned chest and heavy arms",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with breeches",
+  "clothes": "a torn faded-sand caravan sash wound diagonally over one shoulder across his bare chest, tight scuffed charcoal breeches, a rust cloth wrap round the waist",
+  "palette": [
+   [
+    "faded sand",
+    "#c9b089"
+   ],
+   [
+    "scuffed charcoal",
+    "#3e3b39"
+   ],
+   [
+    "rust",
+    "#9a5233"
+   ]
+  ],
+  "kit": "a round iron flatbread griddle",
+  "variant": "flatbread griddle",
+  "work": "Cooking: baking flatbread for the mess hall",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Cold",
+  "before": "Fed a desert caravan of forty on the march",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A pair of rough dark iron cuffs grips his thick wrists, with no chain between them.",
+  "jobPiece": "round iron flatbread griddle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-5",
+  "name": "Island fish-griller thrall",
+  "archetypeFamily": "hero worshipper",
+  "twist": "An admiring Island fish griller who copies his old island chief in every word and gesture.",
+  "personality": "admiring, eager, loyal, warm",
+  "expression": "a bright eager smile, eyes shining",
+  "face": "a Polynesian islander face, warm brown skin, shoulder-length wavy black hair under a woven palm headband, bright brown eyes, broad high cheekbones, a broad soft nose, a wide smile",
+  "body": "hunk",
+  "bodyText": "a tall, broad-shouldered, toned build, smooth brown arms and neck",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "rags: palm-cloth poncho",
+  "clothes": "a smoke-stained palm-cloth poncho with a plain head opening, falling to the hips, over loose knee-length bone-coloured trousers, bare feet",
+  "palette": [
+   [
+    "palm cloth",
+    "#a49270"
+   ],
+   [
+    "smoke grey",
+    "#6e6a63"
+   ],
+   [
+    "bone",
+    "#ddd3bd"
+   ]
+  ],
+  "kit": "a long wooden skewer of grilled fish",
+  "variant": "fish skewer",
+  "work": "Cooking: grilling fish for the mess hall",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Devoted",
+  "before": "Grilled fish for his island chief's household",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "His wrists are joined by a short rough iron chain, and a rawhide collar round his neck has a short iron chain hanging from it.",
+  "jobPiece": "long wooden skewer of grilled fish",
+  "keepsake": "a carved bone fish-hook pendant"
+ }
+]

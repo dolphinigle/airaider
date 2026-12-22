@@ -208,10 +208,14 @@
   "mark": "",
   "heightCm": 178,
   "bulge": "none",
-  "clothingFamily": "revealing",
-  "clothingSubtype": "open chest guard coat",
-  "clothes": "a faded jade sleeveless guard coat open over the bare chest and belly, a loose saffron sash knotted at the side, tight dark brown trousers, worn hide sandals",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "mail, sleeveless hip-length shirt with elephant-ear shoulder flaps, southern dress",
+  "clothes": "an old bodyguard's sleeveless shirt of heavy elephant-grey iron mail, rust-spotted and torn at the hem, stretched tight over his big chest and whole round belly and ending at the hips, buckled shut down the front with four wide faded jade straps, a low round neckline, two broad rounded mail flaps shaped like elephant ears lying over the shoulders above bare thick arms, a loose saffron sash knotted at the side, tight faded jade trousers, worn hide sandals",
   "palette": [
+   [
+    "elephant-grey iron",
+    "#74767a"
+   ],
    [
     "faded jade",
     "#5e8a76"
@@ -219,10 +223,6 @@
    [
     "sash saffron",
     "#c49a4f"
-   ],
-   [
-    "dark brown",
-    "#4a3a2f"
    ]
   ],
   "kit": "a carved elephant-head wooden staff, shoulder high, a small jade-glowing elephant spirit the size of a calf beside him",

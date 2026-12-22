@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-1",
+  "name": "European corsair captain",
+  "archetypeFamily": "delinquent",
+  "twist": "A roaring European corsair captain who fires two flintlocks and shares every prize equally.",
+  "personality": "loud, fearless, rowdy, generous, fair",
+  "expression": "a wide, daring grin with a raised brow",
+  "face": "a European face with fair, wind-flushed skin, a strong jaw, a straight broad-bridged nose and full lips; one bold green eye under a thick arched brow, a black leather patch over her lost right eye; dark auburn hair in long wild waves to the middle of her back; small iron hoop earrings",
+  "body": "voluptuous",
+  "bodyText": "a tall, very full-figured adult woman, a very full bust, wide hips, soft strong thighs, firm rounded arms, fair skin flushed at the shoulders",
+  "mark": "eye: a black patch over her lost right eye",
+  "heightCm": 177,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "ragged open sea coat",
+  "clothes": "a ragged corsair-red sea coat with torn-off sleeves and a frayed knee-length hem, worn open over a bottle-green leather bodice laced down the front with a deep neckline, bare arms, one rough iron shoulder plate, a wide iron-studded belt, fitted dark green hide breeches, heavy folded boots and a battered red tricorne edged in parchment gold",
+  "palette": [
+   [
+    "corsair red",
+    "#b5281f"
+   ],
+   [
+    "bottle green",
+    "#17493a"
+   ],
+   [
+    "parchment gold",
+    "#e2c66e"
+   ]
+  ],
+  "kit": "two heavy flintlock pistols with iron-capped butts, and a powder horn on her belt",
+  "variant": "twin heavy flintlocks",
+  "work": "negotiation: trader who sells captured cargo and bargains loudly for the company's fair price",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-2",
+  "name": "European silver-bullet wolf-hunter",
+  "archetypeFamily": "kuudere",
+  "twist": "A quiet European wolf-hunter who loads silver bullets and watches the dark without blinking.",
+  "personality": "quiet, watchful, patient, cool, dependable",
+  "expression": "a still, level gaze with closed lips",
+  "face": "a European face with pale, cool-toned skin, a long oval shape, high smooth cheekbones, a narrow straight nose and thin soft lips; pale grey eyes with dark lashes under straight brows; dark brown hair in a long straight low tail, a few fine strands loose at the temples beneath a fur cap",
+  "body": "slender",
+  "bodyText": "a tall, willowy adult woman, long legs, a narrow waist, light muscle in the shoulders and arms, smooth pale skin",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted shooting coat-dress",
+  "clothes": "a snow-grey wool shooting coat-dress buttoned to a high collar and cut close from shoulder to hip, silver-blue piping, a pine-black belt at the narrow waist, a short skirt split at the sides to mid-thigh over dark shorts, thick snow-grey fur cuffs, close pine-black thigh-high gaiters over flat boots, black shooting gloves and a low pine-black fur cap",
+  "palette": [
+   [
+    "snow grey",
+    "#d3d6d8"
+   ],
+   [
+    "pine black",
+    "#1e2d29"
+   ],
+   [
+    "silver blue",
+    "#8fa9c4"
+   ]
+  ],
+  "kit": "a long flintlock hunting rifle with silver mounts and a dark walnut stock, and a small belt pouch of silver bullets",
+  "variant": "silver-mounted hunting rifle",
+  "work": "alchemy: makes lamp oil, leather oil and frost salve in the alchemy workshop",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-3",
+  "name": "European dragoon duelling officer",
+  "archetypeFamily": "brat",
+  "twist": "A conceited European duelling officer who shoots the buttons off coats and waits for compliments.",
+  "personality": "conceited, spoiled, sharp-tongued, playful, skilled",
+  "expression": "a smug half-smile with one brow raised",
+  "face": "a European face with peachy fair skin, a heart-shaped adult face, defined cheekbones, a slim slightly upturned nose and glossy rose lips; smug blue eyes with long lashes; wheat-gold hair parted at the side, with two thick drill curls falling over her shoulders, each tied with a boot-red ribbon",
+  "body": "curvy",
+  "bodyText": "an adult hourglass figure, a full bust, a clear waist, round hips, shapely thighs, smooth peachy fair skin",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "military",
+  "clothingSubtype": "cropped cavalry jacket with skirt",
+  "clothes": "a cropped, sharply fitted dragoon-lilac cavalry jacket with parade-yellow lapels and cuffs, rows of gold braid and small epaulettes, closed over a white neckcloth, a narrow strip of bare waist, a high-waisted pale yellow pleated skirt to mid-thigh over fitted white riding breeches, white gloves and polished boot-red knee boots",
+  "palette": [
+   [
+    "dragoon lilac",
+    "#c58be0"
+   ],
+   [
+    "parade yellow",
+    "#f9ec9a"
+   ],
+   [
+    "boot red",
+    "#a02c3e"
+   ]
+  ],
+  "kit": "a single long-barrelled flintlock duelling pistol with scrollwork engraving and a pale wood grip, and a slim lilac cartridge case on her belt",
+  "variant": "engraved duelling pistol",
+  "work": "artistry: plays lively violin pieces for the evening audience on the performance stage",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-4",
+  "name": "Roman line grenadier",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A disciplined Roman grenadier who stands in the smoke, reloads calmly and fires again.",
+  "personality": "disciplined, calm, steadfast, modest, reliable",
+  "expression": "a composed, serious look straight ahead",
+  "face": "a Roman face with fair skin, a high-bridged aquiline nose, a firm square chin, strong dark brows and a full, unsmiling mouth; unmoved dark brown eyes; black hair combed back smoothly, its single plain braid looped up and pinned at the nape",
+  "body": "curvy",
+  "bodyText": "a sturdy adult hourglass figure, a full bust, a clear waist, round hips, firm shoulders and strong legs, fair skin",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted infantry long coat",
+  "clothes": "a dark red grenadier coat buttoned to a tall stiff collar, shaped at the waist, with knee-length tails turned back in white, two broad white straps crossed over the front, plain powder-grey shoulder wings, close powder-grey breeches, long white buttoned gaiters above the knee, black shoes and a soft powder-grey forage cap",
+  "palette": [
+   [
+    "grenadier red",
+    "#86232b"
+   ],
+   [
+    "strap white",
+    "#efebe0"
+   ],
+   [
+    "powder grey",
+    "#74777d"
+   ]
+  ],
+  "kit": "a long military flintlock musket with a fixed bayonet and a dark wooden stock, and a black leather cartridge box on a white strap",
+  "variant": "long bayonet musket",
+  "work": "smithing: forges musket barrels, hinges and iron fittings at the company forge",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ }
+]

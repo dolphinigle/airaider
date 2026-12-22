@@ -1,0 +1,244 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-1",
+  "name": "Japanese mountain-raider thrall",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A savage Japanese mountain-clan raider who fights in the arena with a studded iron war club.",
+  "personality": "savage, fierce, proud, hot-tempered",
+  "expression": "a bared-teeth snarl with a fierce, burning glare",
+  "face": "a Japanese face with sun-browned skin, a long hard jaw with dark stubble, a strong hooked nose and high, hard cheekbones; fierce dark amber-brown eyes under heavy black brows; wild shoulder-length black hair dragged back into a rough tail, loose strands at the temples; three healed claw marks raking down the left cheek",
+  "body": "bara",
+  "bodyText": "sculpted abs, a huge chest and broad shoulders, thick arms and powerful legs, sun-browned skin on the bare chest, back and thighs",
+  "mark": "face scar: three healed claw marks raking down the left cheek",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "torn snug rust-brown hemp shorts ending high on the thigh with ragged hems, held by a thick tan rope belt with nothing hanging from it, bare chest, bare arms, bare legs and bare feet",
+  "lowerGarment": "torn snug rust-brown hemp shorts",
+  "palette": [
+   [
+    "faded rust",
+    "#8c5238"
+   ],
+   [
+    "rope tan",
+    "#a88f62"
+   ],
+   [
+    "tusk ivory",
+    "#d8ccb0"
+   ]
+  ],
+  "kit": "a heavy studded iron war club with a long octagonal head and a rope-wrapped grip",
+  "variant": "studded iron war club",
+  "work": "Melee: fights in arena bouts for show as a gladiator",
+  "heritage": "japanese",
+  "skin": "tanned",
+  "dress": "eastern",
+  "disposition": "Violent",
+  "before": "A mountain-clan raider who robbed lowland rice convoys",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A heavy wooden neck-and-wrist stock of rough planks locks round his thick neck and both wrists, its edges pressing on his bare shoulders, and rough dark iron fetters close round both ankles, joined by a short chain.",
+  "jobPiece": "a studded iron war club",
+  "keepsake": "a yellowed boar tusk on a hide thong"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-2",
+  "name": "Korean glaive-fighter thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A calm Korean glaive fighter who keeps his long blade steady and never wastes a step.",
+  "personality": "calm, patient, disciplined, quiet",
+  "expression": "a level, quiet look with closed lips",
+  "face": "a Korean face with fair skin, a long oval shape, smooth high cheekbones, a slim straight nose and a clean jaw; single-lidded steel-grey eyes under straight dark brows; long dark teal hair in a high tight tail, a few strands loose at the temples",
+  "body": "hunk",
+  "bodyText": "tall, long-legged muscular build with square shoulders, a firm chest and fair, corded arms",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "strapped fighting tunic",
+  "clothes": "a sleeveless dark grey-blue fighting tunic with a crossover neck and frayed hem, bound snug to his chest and waist by crossed tan cloth straps; dull white cloth wraps from wrist to elbow; close grey-blue trousers with patched knees, bound at the ankles; straw sandals",
+  "palette": [
+   [
+    "grey-blue",
+    "#4e5c6c"
+   ],
+   [
+    "strap tan",
+    "#a7926f"
+   ],
+   [
+    "dull white",
+    "#cbc6b9"
+   ]
+  ],
+  "kit": "a long glaive with a broad crescent-moon blade and a plain dark wooden shaft",
+  "variant": "moon-bladed glaive",
+  "work": "Melee: gladiator, drills long-weapon forms and fights for show in the arena",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Enduring",
+  "before": "A fortress soldier who held the north gate",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A thin rough hide collar tied close around his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a moon-bladed glaive",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-3",
+  "name": "Japanese pit-fighter thrall",
+  "archetypeFamily": "berserker",
+  "twist": "A dangerous Japanese pit fighter whose weighted iron chain scatters everyone once anger takes him.",
+  "personality": "fierce, brooding, short-tempered, fearless",
+  "expression": "a wide-eyed, threatening stare with a curled lip",
+  "face": "a Japanese face with tanned skin, a heavy square jaw, a broad straight nose and sharp cheekbones; wide blood-red eyes under thick dark brows; short shaggy ash-white hair falling over his forehead; an old healed burn across his left cheek and jaw",
+  "body": "bara",
+  "bodyText": "massive, heavily muscled build with a huge tanned chest, sculpted abs, thick arms and powerful bare thighs",
+  "mark": "face scar: an old healed burn across the left cheek and jaw",
+  "heightCm": 181,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "fundoshi",
+  "clothes": "a fitted black-dyed cotton fundoshi with a thick twisted rope waist with nothing hanging from it; grey bandages wound around both shins; chest, belly, thighs and feet bare",
+  "palette": [
+   [
+    "dyed black",
+    "#343236"
+   ],
+   [
+    "rope",
+    "#a98f61"
+   ],
+   [
+    "bandage grey",
+    "#b5afa3"
+   ]
+  ],
+  "kit": "a long iron fighting chain with a heavy octagonal iron weight at each end",
+  "variant": "weighted fighting chain",
+  "work": "Melee: gladiator, drills with heavy chain swings and fights for show in the arena",
+  "heritage": "japanese",
+  "skin": "tanned",
+  "dress": "eastern",
+  "disposition": "Menacing",
+  "before": "An undefeated fighter in illegal harbour pits",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A rough hide harness with dark iron rings strapped over both shoulders and tight under his chest muscles, a rough iron collar with short blunt spikes, and a thick iron cuff on each wrist, not joined.",
+  "jobPiece": "a long weighted fighting chain",
+  "keepsake": "",
+  "lowerGarment": "a fitted black-dyed cotton fundoshi"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-4",
+  "name": "Chinese staff-fighter thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A gentle Chinese giant who wields an iron-banded staff and helps his beaten opponents stand.",
+  "personality": "gentle, patient, kind, humble",
+  "expression": "a soft, slightly shy smile",
+  "face": "a Chinese face with light skin, a broad round shape, full cheeks, a wide soft nose and a strong chin; mild round brown eyes under short thick brows; shaved head with one thin black braid at the back; small plain rings in both ears",
+  "body": "musclegut",
+  "bodyText": "towering build with big muscles and a big round belly, a heavy light-skinned chest, thick shoulders and massive arms",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with breeches",
+  "clothes": "a broad cracked brown hide girdle buckled beneath his bare round belly; faded-jade cotton breeches, snug at the thigh and patched at the seat, gathered below the knee; one scuffed cream quilted pad tied over his left shoulder with cord; bare chest, worn rope-soled shoes",
+  "palette": [
+   [
+    "faded jade",
+    "#6f9580"
+   ],
+   [
+    "girdle brown",
+    "#7a583e"
+   ],
+   [
+    "padding cream",
+    "#d2c6a6"
+   ]
+  ],
+  "kit": "a thick hardwood fighting staff, shoulder-high, with dark iron bands at both ends",
+  "variant": "iron-banded staff",
+  "work": "Melee: gladiator, drills staff blocks and sweeps and fights for show in the arena",
+  "heritage": "chinese",
+  "skin": "light",
+  "dress": "eastern",
+  "disposition": "Docile",
+  "before": "A travelling fairground wrestler everyone liked",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A wide, heavy band of rough dark iron on each wrist, the two cuffs separate with no chain between them.",
+  "jobPiece": "an iron-banded staff",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-5",
+  "name": "Korean shield-captain thrall",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A faithful Korean shield captain who attacks, stops and kneels at his master's word alone.",
+  "personality": "faithful, obedient, serious, steadfast",
+  "expression": "a fixed, attentive look with a set jaw",
+  "face": "a Korean face with light tan skin, a square shape, broad flat cheekbones and a firm short nose; fixed dark eyes with single lids under low straight brows; neat black hair tied in a short knot on the crown; a trimmed black chin beard",
+  "body": "hunk",
+  "bodyText": "compact, solid muscular build with a deep light tan chest, thick neck, strong shoulders and sturdy legs",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "brigandine",
+  "clothes": "a battered red-brown cloth-faced brigandine, belted at the waist and ending at the hip, with rows of iron studs and bare spots where some are missing; dented iron guards on both shoulders; a frayed grey undershirt with its sleeves pushed above the elbow; straight padded grey trousers with mended seams; scuffed hide boots",
+  "palette": [
+   [
+    "red-brown",
+    "#7d4a3c"
+   ],
+   [
+    "iron",
+    "#85888b"
+   ],
+   [
+    "padded grey",
+    "#a3a098"
+   ]
+  ],
+  "kit": "a round iron shield with a plain dented face and a short flanged iron mace",
+  "variant": "mace and shield",
+  "work": "Melee: gladiator, drills shield work on command and fights for show in the arena",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Blind loyalty",
+  "before": "A shield captain in a fallen lord's guard",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a round iron shield and mace",
+  "keepsake": ""
+ }
+]

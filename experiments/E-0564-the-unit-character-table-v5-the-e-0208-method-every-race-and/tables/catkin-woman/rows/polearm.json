@@ -14,7 +14,7 @@
   "bodyText": "tall and willowy, long legs, a narrow waist, light firm muscle, porcelain skin; a long sleek silver-shaded cat tail",
   "mark": "",
   "heightCm": 175,
-  "clothingFamily": "armored",
+  "clothingFamily": "armored, heavy",
   "clothingSubtype": "half-plate over a surcoat",
   "clothes": "slim fluted bright-silver breastplate, small layered pauldrons and slender plated forearms with pale gold edging, worn over a sleeveless storm-blue wool surcoat that falls to the shins and splits at the sides to mid-thigh, a narrow pale gold belt, storm-blue hose, silver greaves and pointed steel shoes, no helmet",
   "palette": [
@@ -122,17 +122,17 @@
   "bodyText": "tall, with a very full bust, wide hips, soft strong thighs and a straight back, olive skin; a smooth seal-brown cat tail",
   "mark": "",
   "heightCm": 178,
-  "clothingFamily": "uniform, body-hugging",
-  "clothingSubtype": "palace guard's fitted tabard coat",
-  "clothes": "palace-blue wool tabard coat cut tight to the body, buttoned to a high gold-edged collar, with broad gold panels down the front, close long sleeves with gold cuffs and a short split skirt to the upper thigh, tight hose with one leg palace blue and one leg gold, a wide plum-brown belt with a plain gold buckle, plum-brown gloves and polished knee boots",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "full plate: gilded palace parade plate with blue enamel stripes",
+  "clothes": "a full suit of gilded steel palace plate, polished bright and striped with upright bands of palace-blue enamel: a closed breastplate shaped to her full bust and buckled at both sides, jointed belly plates drawn in to the waist, a high steel collar, squared shoulder plates, full arm plates and gauntlets, short square hip plates over a pleated palace-blue wool skirt to the upper thigh, a wide plum-brown leather belt with a plain gold buckle, full thigh and shin plates over plum-brown hose and gilded steel shoes",
   "palette": [
-   [
-    "palace blue",
-    "#2b3fa8"
-   ],
    [
     "trim gold",
     "#dcb33c"
+   ],
+   [
+    "palace blue",
+    "#2b3fa8"
    ],
    [
     "plum brown",

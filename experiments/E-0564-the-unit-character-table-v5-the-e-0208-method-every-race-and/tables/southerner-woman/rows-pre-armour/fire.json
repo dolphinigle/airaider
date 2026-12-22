@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-1",
+  "name": "Tribal fire-spirit dancer",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A passionate Tribal fire dancer who whirls small fire spirits around her and fights hardest when her people sing.",
+  "personality": "passionate, loud, brave, warm-hearted",
+  "expression": "a fierce, open-mouthed grin",
+  "face": "a Tribal face, deep brown skin, a tall round puff of dark coils, bright amber eyes, high cheekbones, a broad soft nose, full lips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; smooth deep brown shoulders, belly and legs",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with short skirt",
+  "clothes": "sunset-magenta band top with a flame-cut hem, bare midriff, short amber split skirt over smoke-grey shorts, magenta bead anklets, bare feet",
+  "palette": [
+   [
+    "sunset magenta",
+    "#c2306a"
+   ],
+   [
+    "amber",
+    "#f0a020"
+   ],
+   [
+    "smoke grey",
+    "#6a6a6a"
+   ]
+  ],
+  "kit": "a ring of small living fire spirits circling her hands",
+  "variant": "fire spirits",
+  "work": "Artistry: performs fire dances for the camp",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-2",
+  "name": "Indian hearth-lamp keeper",
+  "archetypeFamily": "holy saint",
+  "twist": "A gracious Indian lamp-keeper whose quiet flame lights the way home for the wounded.",
+  "personality": "gracious, gentle, serene, generous",
+  "expression": "a soft, kind smile",
+  "face": "an Indian face, warm tanned skin, long black hair in a thick braid woven with jasmine, dark almond eyes, gently arched brows, a soft round face, a small gold nose stud",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs; warm tanned midriff, arms and back",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "low square-neck gown with cape sleeves",
+  "clothes": "a deep-orange silk gown with a fitted bodice and a deep square neckline, a full ankle-length skirt of layered pleats, short sheer lotus-pink cape sleeves falling from the shoulders, a wide olive-gold brocade waistband, gold bangles",
+  "palette": [
+   [
+    "lotus pink",
+    "#f0a0b8"
+   ],
+   [
+    "deep orange",
+    "#d9601a"
+   ],
+   [
+    "olive gold",
+    "#a89338"
+   ]
+  ],
+  "kit": "a brass standing lamp with five burning wicks",
+  "variant": "brass five-wick lamp",
+  "work": "Cooking: tends the hearth and cooks rice and lentils in the mess hall",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-3",
+  "name": "Mediterranean siege fire-mage officer",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A cold Mediterranean siege mage who burns gates and walls down on schedule and calls honour a luxury.",
+  "personality": "cold, calculating, disciplined, blunt",
+  "expression": "a level, unimpressed stare",
+  "face": "a Mediterranean face, light olive skin, a sleek black chin-length bob, cool grey eyes, a straight high-bridged nose, dark straight brows, a sharp jaw",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle; light olive neck and hands",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted officer coat",
+  "clothes": "charcoal officer's coat fitted and buttoned to the waist, flame-orange lining at the turned-back cuffs and long split skirts, steel-blue high collar and sash, slim black breeches, black knee boots",
+  "palette": [
+   [
+    "charcoal",
+    "#2b2b2b"
+   ],
+   [
+    "ember orange",
+    "#e8641e"
+   ],
+   [
+    "steel blue",
+    "#5a7a9a"
+   ]
+  ],
+  "kit": "tight orange flame rising from her bare palms",
+  "variant": "palm flame",
+  "work": "Intimidation: thrall master, keeping the captives in order",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-4",
+  "name": "Desert fire-breathing performer",
+  "archetypeFamily": "genki",
+  "twist": "A cheerful Desert fire-eater who breathes great plumes of flame and grins at every gasp from the crowd.",
+  "personality": "cheerful, energetic, bold, friendly",
+  "expression": "a wide, bright grin",
+  "face": "a Desert face, rich brown skin, long black hair tied in a high tail, warm amber eyes, thick dark brows, a strong straight nose, a broad smile",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, strong thighs; brown toned belly and arms",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "deep-armhole short tunic-dress",
+  "clothes": "a short sleeveless ember-orange linen tunic-dress to mid-thigh, cut deep at the armholes to bare her sides, belted low with a chain of turquoise-enamelled bronze discs, sand-coloured sandals laced to the knee",
+  "palette": [
+   [
+    "ember",
+    "#e5601f"
+   ],
+   [
+    "turquoise",
+    "#22a6a6"
+   ],
+   [
+    "sand",
+    "#dbc390"
+   ]
+  ],
+  "kit": "two lit torches and a flask of lamp oil, breath of fire",
+  "variant": "fire breath",
+  "work": "Artistry: performs fire-eating shows for the camp",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern"
+ }
+]

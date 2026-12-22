@@ -1,0 +1,228 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-1",
+  "name": "Elf crane-wheel walker thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, patient elf who once walked a harbour crane wheel and is glad to help.",
+  "personality": "patient, kind, helpful, steady",
+  "expression": "a soft, warm smile with relaxed brows",
+  "face": "a broad, handsome adult elf face with fair, ruddy skin, long pointed ears, short thick copper hair, a full short copper beard, soft brown eyes, a strong straight nose and wide cheekbones",
+  "body": "bara",
+  "bodyText": "a huge, thickly muscled build with massive shoulders, a heavy chest, sculpted abs and very strong thighs, fair skin flushed ruddy over the shoulders",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth with a lifting belt",
+  "clothes": "a short faded harbour-blue canvas loin wrap, snug around the hips with frayed chalk-white seams, under a broad cracked tan hide lifting belt with nothing hanging from it, chest, belly and thighs bare, worn rope sandals",
+  "palette": [
+   [
+    "harbour blue",
+    "#6f879c"
+   ],
+   [
+    "worn hide tan",
+    "#a27c54"
+   ],
+   [
+    "chalk",
+    "#d9d4c6"
+   ]
+  ],
+  "kit": "a large wooden water pail with iron hoops and a thick rope handle",
+  "variant": "water pail",
+  "work": "Athletics: hauls water for the Work Yard",
+  "disposition": "Willing",
+  "before": "A crane-wheel walker at a busy harbour",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "He wears a wide rawhide cuff laced with cord on each thick wrist, with no chain between them.",
+  "jobPiece": "a large wooden water pail",
+  "keepsake": "",
+  "lowerGarment": "a short faded harbour-blue canvas loin wrap"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-2",
+  "name": "Elf siege-engineer thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grim elf siege engineer who hauls logs steadily and still dreams of burning walls.",
+  "personality": "grim, steady, quiet, enduring",
+  "expression": "a tired, level stare with a closed mouth",
+  "face": "a lean, handsome adult elf face with pale skin, long pointed ears, shoulder-length iron-grey hair half tied back, tired blue eyes with faint shadows beneath them, hollow cheeks, a long straight nose and a firm clean-shaven jaw",
+  "body": "hunk",
+  "bodyText": "a tall, hard-muscled build with broad shoulders, a firm chest and strong corded forearms, pale skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a heavy charcoal blanket-wool tunic to the knees with a scorched brown hem, a high wrapped neck and long sleeves pushed up to the elbows, over baggy scorched-brown trousers with patched knees, worn cloth foot wraps",
+  "palette": [
+   [
+    "charcoal",
+    "#4b4a4c"
+   ],
+   [
+    "scorched brown",
+    "#6a4d3c"
+   ],
+   [
+    "dull red",
+    "#8c4a40"
+   ]
+  ],
+  "kit": "a thick coil of rough hauling rope",
+  "variant": "hauling rope",
+  "work": "Athletics: hauls and stacks logs in the Work Yard",
+  "disposition": "Enduring",
+  "before": "A siege engineer who brought down city walls",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "His wrists are bound with rough rope, a long slack length between them, and a hinged iron collar sits over the wrapped neck of his tunic, its front smooth and plain all the way round.",
+  "jobPiece": "a coil of hauling rope",
+  "keepsake": "a dull red wool thread tied round one finger"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-3",
+  "name": "Elf dock-smuggler thrall",
+  "archetypeFamily": "bad boy",
+  "twist": "A cocky elf dock smuggler who splits firewood slowly and grins at every angry guard.",
+  "personality": "cocky, rebellious, bold, mocking",
+  "expression": "a crooked, mocking grin under an angry glare",
+  "face": "a sharp, roguishly handsome adult elf face with tanned skin, long pointed ears, one of them pierced with a small brass hoop, a wine-red undercut swept over one side, narrow gold eyes, slanted brows, high cheekbones and a clean-cut jaw",
+  "body": "hunk",
+  "bodyText": "a muscular, athletic build with a full chest, defined abs, a trim waist and powerful bare arms, tanned skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sailcloth halter top, bare back and flanks",
+  "clothes": "a halter top cut from old faded-teal sailcloth, tied at the nape with tarred cord, its patched front panel narrowing over the chest and pierced with tarnished brass sail rings along both edges, the back, shoulders and flanks fully bare, the frayed hem tucked into tight tar-black trousers scuffed grey at the knees, scuffed low boots",
+  "palette": [
+   [
+    "faded teal",
+    "#4f7f80"
+   ],
+   [
+    "tar black",
+    "#37353a"
+   ],
+   [
+    "brass",
+    "#a98a4c"
+   ]
+  ],
+  "kit": "a long-handled splitting axe with a worn wooden haft",
+  "variant": "splitting axe",
+  "work": "Athletics: splits firewood in the Work Yard",
+  "disposition": "Defiant",
+  "before": "A dock smuggler who slipped cargo past harbour guards",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops round each bare shoulder and through each armpit, pulled tight over the sailcloth against his chest muscles and crossing at a ring between his bare shoulder blades, with a short-spiked iron collar round his neck and an iron manacle on each wrist joined by a long chain.",
+  "jobPiece": "a splitting axe",
+  "keepsake": "a small brass hoop in one ear"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-4",
+  "name": "Elf well-digger thrall",
+  "archetypeFamily": "genki",
+  "twist": "A loud, cheerful elf well digger who cranks the windlass all day and encourages slower workers.",
+  "personality": "cheerful, loud, tireless, encouraging",
+  "expression": "a wide, open grin with bright eyes",
+  "face": "a lively, handsome adult elf face with fair skin, freckles thick across the nose and cheeks, long pointed ears, brick-red hair tied in a high knot with loose strands at the temples, bright grey-blue eyes, thick expressive brows and a wide mouth",
+  "body": "lean",
+  "bodyText": "a lean, wiry build with ropy arms, a flat chest with clear muscle, tight abs and long strong legs, fair skin freckled over the shoulders",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short faded-rust loincloth wrap with a frayed edge and one moss-green patch, knotted at the hip, linen cloth bindings round both shins, bare chest, belly, thighs and feet",
+  "palette": [
+   [
+    "faded rust",
+    "#a8623f"
+   ],
+   [
+    "linen",
+    "#cbbd9f"
+   ],
+   [
+    "moss",
+    "#74794f"
+   ]
+  ],
+  "kit": "a wooden well bucket with a short length of rope tied to its handle",
+  "variant": "well bucket",
+  "work": "Athletics: cranks the well windlass and draws water for the Work Yard",
+  "disposition": "Cheerful survivor",
+  "before": "A well digger who worked from village to village",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "very light",
+  "restraint": "He wears only a thin rope belt round his bare waist, with a small blank wooden tag hanging at one side.",
+  "jobPiece": "a roped well bucket",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-5",
+  "name": "Elf shipyard-hand thrall",
+  "archetypeFamily": "earnest rookie",
+  "twist": "An earnest elf shipyard hand who stacks timber carefully and asks how to improve.",
+  "personality": "earnest, careful, eager, polite",
+  "expression": "an attentive look with a small, hopeful smile",
+  "face": "an open, handsome young adult elf face with fair skin, long pointed ears, short tousled honey-blond hair, clear green eyes, straight fair brows, a neat straight nose and a firm square chin",
+  "body": "hunk",
+  "bodyText": "a fit, well-muscled build with square shoulders, a firm chest, strong bare arms and sturdy calves, fair skin",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless oat-coloured linen tunic bound close to the body by dull-blue cloth strips crossed over the chest and wrapped round the waist, arms bare, close pine-brown knee breeches with neat square patches, bare calves and simple cloth shoes",
+  "palette": [
+   [
+    "oat",
+    "#c2ae8a"
+   ],
+   [
+    "dull blue",
+    "#5d738c"
+   ],
+   [
+    "pine brown",
+    "#715a41"
+   ]
+  ],
+  "kit": "a wooden-framed bow saw with a long toothed blade",
+  "variant": "bow saw",
+  "work": "Athletics: saws and stacks timber in the Work Yard",
+  "disposition": "Earnest worker",
+  "before": "A new shipyard hand who shaped hull planks",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a bow saw",
+  "keepsake": ""
+ }
+]

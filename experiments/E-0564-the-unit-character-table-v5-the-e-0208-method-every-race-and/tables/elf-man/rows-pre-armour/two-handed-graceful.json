@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-1",
+  "name": "Elf greatblade aesthete",
+  "archetypeFamily": "aesthete",
+  "twist": "A refined elf swordsman who lives for beauty and fights each duel like a slow dance.",
+  "personality": "refined, dreamy, gracious, exacting about beauty",
+  "expression": "a soft, admiring half-smile under lowered lashes",
+  "face": "fair, smooth skin with a cool rosy tint; long pointed ears with small pearl drops; pearl-white hair, long, loose and flowing past the waist; rose-violet eyes with long pale lashes; a fine straight nose, high cheekbones and a full lower lip; an ageless adult face",
+  "body": "slender",
+  "bodyText": "tall and willowy, fair skin, long graceful limbs, a narrow waist, light muscle over a smooth chest and flat stomach",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, flowing silk robe",
+  "clothes": "a floor-length pale rose silk robe with wide drifting sleeves, open in front from collar to hem over his bare chest and stomach, held loosely at the waist by looped pearl cords; fitted high-waisted pearl-white trousers; a sea-jade silk lining and sea-jade slippers",
+  "palette": [
+   [
+    "pale rose",
+    "#f3cfd2"
+   ],
+   [
+    "pearl",
+    "#f6f1e8"
+   ],
+   [
+    "sea jade",
+    "#5fa79a"
+   ]
+  ],
+  "kit": "a slim curved elven greatblade with a long pearl-inlaid grip and a sea-jade silk tassel",
+  "variant": "curved elven greatblade",
+  "work": "Artistry: plays the harp and dances slow court dances for the evening audience"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-2",
+  "name": "Elf moon-glaive wanderer",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent elf wanderer whose long glaive has guarded one mountain road for a hundred years.",
+  "personality": "silent, steadfast, watchful, patient",
+  "expression": "calm and level, lips closed, a steady gaze",
+  "face": "tanned, wind-weathered skin; long pointed ears; dark brown hair tied in a thick high tail with a few loose strands at the temples; calm grey eyes under straight heavy brows; a strong jaw with light stubble, a long straight nose and hollow cheeks; a rugged, handsome adult face",
+  "body": "hunk",
+  "bodyText": "tall and broad-shouldered, tanned skin, a firm full chest, defined abs, strong forearms and long powerful legs",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long travelling cloak",
+  "clothes": "a long, heavy, weathered dusty-plum wool travelling cloak with a frayed hem, draped over broad shoulders and closed across the chest; a high pale-straw wrap collar up to the chin; a loose deep-teal long-sleeved tunic with a wide cloth belt; wide deep-teal trousers gathered into worn leather boots",
+  "palette": [
+   [
+    "dusty plum",
+    "#7d5468"
+   ],
+   [
+    "pale straw",
+    "#e2cf92"
+   ],
+   [
+    "deep teal",
+    "#244f58"
+   ]
+  ],
+  "kit": "a long-hafted moon glaive with a broad crescent-curved blade and a worn teal-wrapped shaft",
+  "variant": "long-hafted moon glaive",
+  "work": "Survival: gathers mountain herbs and hunts game for the company's stores"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-3",
+  "name": "Elf estoc duellist-for-hire",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold elf duellist for hire who kills elegantly, takes his fee and never looks back.",
+  "personality": "cold, precise, elegant, detached, mercenary",
+  "expression": "blank and bored, with a cool downward look",
+  "face": "fair, almost colourless skin; long, sharp pointed ears; ash-white hair cut short at the back with long straight side locks framing the jaw; empty red eyes, narrow and heavy-lidded; thin pale brows, a sharp chin and a thin, unsmiling mouth; a cold, beautiful adult face",
+  "body": "lean",
+  "bodyText": "lean and wiry, fair skin, a tight narrow waist, sharply cut abs, sinewy arms and long legs",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide coat",
+  "clothes": "a bleached-white hide coat cut skintight from its high stiff collar to the hips, laced down the front with arterial-red cord, with two long split tails lined in red; long tight black gloves reaching the upper arms; close-fitting white hide breeches and slim black knee boots",
+  "palette": [
+   [
+    "bleached white",
+    "#f3f3f1"
+   ],
+   [
+    "black glove",
+    "#1c1c20"
+   ],
+   [
+    "arterial red",
+    "#c01f2e"
+   ]
+  ],
+  "kit": "a narrow two-handed estoc with a long needle-pointed steel blade, plain black grip and straight crossguard",
+  "variant": "two-handed estoc",
+  "work": "Roguery: a cool, sought-after courtier who keeps wealthy guests company at the Salon"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-4",
+  "name": "Elf flamberge lord",
+  "archetypeFamily": "sadistic villain",
+  "twist": "A cruel, elegant elf lord who duels with a flame-bladed sword and savours his opponents' fear.",
+  "personality": "cruel, elegant, patient, arrogant",
+  "expression": "a thin, cold smile with half-lidded, amused eyes",
+  "face": "long pointed elf ears, pale porcelain skin, a narrow, sharply sculpted adult face with high cutting cheekbones, a thin aquiline nose and thin curved lips, finely arched black brows over narrow violet eyes, sleek blue-black hair cut in a straight blunt line at the chin with a sharp side part",
+  "body": "slender",
+  "bodyText": "tall and slim with long limbs, narrow hips and a light, wiry frame, pale porcelain skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "slim black full plate with a high collar",
+  "clothes": "slim close-fitted black lacquered plate armour shaped to a narrow waist, every plate edged in deep crimson enamel with fine ember-gold filigree along the seams, a tall flared gorget collar rising to the jaw, pointed layered pauldrons, long articulated black gauntlets, short crimson-lined tassets over fitted black breeches, tall black plated greaves",
+  "palette": [
+   [
+    "black lacquer",
+    "#1a181d"
+   ],
+   [
+    "deep crimson",
+    "#7d1428"
+   ],
+   [
+    "ember gold",
+    "#d9962a"
+   ]
+  ],
+  "kit": "a long wavy-bladed flamberge with an ember-gold crossguard and a crimson-wrapped grip",
+  "variant": "flamberge",
+  "work": "Intimidation: thrall master, keeps the camp's thralls in line"
+ }
+]

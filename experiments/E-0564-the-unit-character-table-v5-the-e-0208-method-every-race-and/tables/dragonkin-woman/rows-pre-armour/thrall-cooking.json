@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-1",
+  "name": "Dragonkin monastery-cook thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A steady, silent dragonkin monastery cook who stirs the porridge before dawn and never complains.",
+  "personality": "steady, silent, patient, dependable",
+  "expression": "calm, level gaze, lips closed, quietly tired",
+  "face": "a composed adult face with deep tan skin, high cheekbones, a straight nose and full closed lips; dark amber eyes with slit pupils under straight brows; dark teal hair in a low coiled bun with a few loose strands at the temples; ridged charcoal horns swept back from the brow; a few small teal scales at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm forearms from kitchen work; deep tan skin, small teal scales on the shoulders, a thick teal-scaled tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a barley-brown sackcloth wrap bodice crossed high and bound snug to the waist, its elbow-length sleeves tied close with cord, a straight smoke-grey shin-length skirt with a frayed hem, an oat-white kitchen cloth knotted at one side of the waist, flat rope sandals; forearms and shins bare",
+  "palette": [
+   [
+    "barley brown",
+    "#a68b62"
+   ],
+   [
+    "smoke grey",
+    "#77746f"
+   ],
+   [
+    "oat white",
+    "#d6ccb5"
+   ]
+  ],
+  "kit": "a long wooden porridge paddle, its broad blade worn smooth",
+  "variant": "porridge paddle",
+  "work": "Cooking: boils the morning porridge and grain pots for the mess hall",
+  "disposition": "Enduring",
+  "before": "A monastery cook who fed pilgrims every morning",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "Rough rope is tied round her left wrist and round her right wrist with a slack length between them, and a broad flat dark iron collar sits at her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a long wooden porridge paddle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-2",
+  "name": "Dragonkin custard-maker thrall",
+  "archetypeFamily": "dandere",
+  "twist": "A bashful dragonkin custard maker who speaks in whispers and gives everybody the bigger portion.",
+  "personality": "bashful, soft-spoken, generous, careful",
+  "expression": "a small shy smile, a faint blush, eyes glancing aside",
+  "face": "a delicate adult face with milky fair skin, a long oval shape, fine cheekbones and a slim nose; shy lilac eyes with slit pupils and long pale lashes; pale lemon hair sweeping down over one eye and cut short at the nape; tiny tightly curled white horns above the ears; a few cream scales at the visible temple",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist, a slim neck and light muscle; milky fair skin, a sprinkle of cream scales on the forearms, a smooth cream-scaled tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "confectioner's smock-coat with checked trousers",
+  "clothes": "a loose, faded vanilla cotton confectioner's smock-coat to the hip, double-breasted with cloth-covered buttons, its sleeves folded back below the elbow and old caramel stains down the front; a plain washed-blue neckcloth, wide washed-blue and vanilla checked trousers mended with one square patch, and scuffed caramel-brown clogs; only the neck and forearms show",
+  "palette": [
+   [
+    "faded vanilla",
+    "#e0d09f"
+   ],
+   [
+    "washed blue",
+    "#8ba0b2"
+   ],
+   [
+    "caramel stain",
+    "#a4774c"
+   ]
+  ],
+  "kit": "a small wooden tray of clay custard cups with browned sugar tops",
+  "variant": "custard tray",
+  "work": "Cooking: makes the custards and milk puddings and serves them in the mess hall",
+  "disposition": "Shy",
+  "before": "A dessert maid who made custards for a manor",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thin dark iron cuff sits round her left wrist and a matching thin iron cuff round her right wrist, with no chain between them.",
+  "jobPiece": "a small wooden tray of custard cups",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-3",
+  "name": "Dragonkin village stew-cook thrall",
+  "archetypeFamily": "sweetheart",
+  "twist": "A loving dragonkin village stew cook who feeds her household as tenderly as her own family.",
+  "personality": "loving, gentle, loyal, attentive",
+  "expression": "a warm open smile, soft eyes full of affection",
+  "face": "a soft, rounded adult face with warm brown skin, full cheeks, a broad gentle nose and generous lips; large honey eyes with slit pupils; cocoa-brown curls tied up in a soft cloud with loose ringlets at the neck; rounded amber horns curling beside the ears like a ram's; a few copper scales high on the cheekbones",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs and rounded arms; warm brown skin, copper scales across the tops of the shoulders, a thick copper-scaled tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a roomy pinafore cut from a carrot-washed wool blanket, its wide straps patched in sage grey and tied behind in a big cloth bow, over a long linen-cream shift with a gathered neck, loose elbow sleeves and a frayed ankle hem, soft sage-grey cloth shoes; covered from the collarbones to the ankles",
+  "palette": [
+   [
+    "washed carrot",
+    "#bd8258"
+   ],
+   [
+    "linen cream",
+    "#d8caae"
+   ],
+   [
+    "sage grey",
+    "#8a917c"
+   ]
+  ],
+  "kit": "a round lidded clay stewpot with two handles",
+  "variant": "clay stewpot",
+  "work": "Cooking: simmers the household's stews and fills every bowl in the mess hall",
+  "disposition": "Devoted",
+  "before": "A village cook who fed the harvest workers",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a round lidded clay stewpot",
+  "keepsake": "a small sage-grey pot holder embroidered with a leaf sprig, hanging from her pinafore strap"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-4",
+  "name": "Dragonkin banquet sauce-cook thrall",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "An exacting dragonkin banquet sauce cook who tastes everything twice and works longer than her helpers.",
+  "personality": "exacting, hard-working, proud, fair",
+  "expression": "a sharp, appraising look, one brow slightly raised, firm mouth",
+  "face": "an elegant, angular adult face with light olive skin, a narrow high-bridged nose, a defined jaw and thin arched brows; cool steel-blue eyes with slit pupils; burgundy hair pinned in a severe French twist without a loose strand; straight narrow silver horns raked back; a neat row of small burgundy scales at each temple",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a tightly drawn waist, round hips and long firm legs; light olive skin, fine burgundy scales along the outer forearms, a sleek burgundy-scaled tail",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "banquet cook's tunic",
+  "clothes": "a once-white banquet cook's tunic yellowed with age, cut close to the waist, with a stand collar open at the throat, a diagonal row of pewter buttons and tight sleeves turned back at the wrist, tight wine-stained burgundy breeches, a short pewter-grey waist cloth folded at one side, worn low boots; covered, with the figure clear in the fit",
+  "palette": [
+   [
+    "yellowed white",
+    "#ddd5c2"
+   ],
+   [
+    "wine stain",
+    "#7c4350"
+   ],
+   [
+    "pewter grey",
+    "#85868a"
+   ]
+  ],
+  "kit": "a long-handled copper saucepan with a dark glossy sauce",
+  "variant": "copper saucepan",
+  "work": "Cooking: reduces the sauces and checks every dish before it leaves the kitchen",
+  "disposition": "Earnest worker",
+  "before": "A sauce cook for a duke's banquets",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rough hide collar tied with cord sits close round her neck, its front smooth and plain.",
+  "jobPiece": "a long-handled copper saucepan",
+  "keepsake": "a small silver tasting spoon tucked into her tunic's breast pocket"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-5",
+  "name": "Dragonkin roasting-pit cook thrall",
+  "archetypeFamily": "lusty",
+  "twist": "A flushed, hearty dragonkin roasting-pit cook who flirts over the fire and enjoys every appetite.",
+  "personality": "bold, flirtatious, hearty, merry",
+  "expression": "flushed cheeks, a hooded, inviting gaze and a slow open grin",
+  "face": "a striking, sultry adult face with glowing russet-brown skin and a deep flush across the cheeks, a strong curved nose, wide full lips and one small fang showing; hooded golden eyes with slit pupils and thick lashes; a loose wine-red mane with a heavy side part falling past the shoulders; thick black horns rising in a lyre shape; a few crimson scales at the temples",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs and sturdy shoulders; russet-brown skin with a warm sheen, crimson scales over the shoulders and upper arms, a heavy crimson-scaled tail",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a smoke-dark brown sleeveless linen shirt with ragged armholes, unlaced deep to show cleavage, a wide scorched hide cooking belt with a smudged ash-cream wiping cloth through it, a long faded-cherry skirt tucked up on one side to mid-thigh over an ash-cream underskirt with a singed hem, worn low boots; shoulders, arms and one leg bare",
+  "palette": [
+   [
+    "smoked brown",
+    "#755343"
+   ],
+   [
+    "faded cherry",
+    "#a5525a"
+   ],
+   [
+    "ash cream",
+    "#cdbfa6"
+   ]
+  ],
+  "kit": "a long two-pronged iron roasting fork with a browned joint of meat",
+  "variant": "roasting fork",
+  "work": "Cooking: turns and carves the spit roasts for the mess hall",
+  "disposition": "Charmer",
+  "before": "A pit cook who roasted oxen at fairs",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle sits round her left wrist and another round her right wrist, joined by a short chain, and a hinged iron collar closes round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a long two-pronged roasting fork with a joint of meat",
+  "keepsake": ""
+ }
+]

@@ -1,0 +1,230 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-1",
+  "name": "Orc hall-steward thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, soft-spoken orc hall steward who sets out the household's day gently and obeys every order.",
+  "personality": "gentle, soft-spoken, obedient, patient, orderly",
+  "expression": "a small, mild smile, eyes lowered and calm",
+  "face": "a broad, long-jawed adult orc face with soft moss-green skin, high rounded cheekbones, a straight broad nose and a deep cleft chin, clean-shaven; small blunt tusks; long dark brown hair drawn back from a high forehead into one thick loose braid down his back; gentle amber eyes under low, softly arched brows",
+  "body": "bara",
+  "bodyText": "huge sculpted muscle with a broad chest, sculpted abs and thick arms, soft moss-green skin",
+  "mark": "",
+  "heightCm": 197,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a wide undyed linen hall tunic falling to the knee with a round plain neck, sleeves rolled above the elbow to show thick forearms, drawn in at the waist by a soft hearth-brown rope belt, loose dull-moss linen trousers beneath and bare feet",
+  "palette": [
+   [
+    "undyed linen",
+    "#cdc2a8"
+   ],
+   [
+    "hearth brown",
+    "#6a5040"
+   ],
+   [
+    "dull moss",
+    "#737a5c"
+   ]
+  ],
+  "kit": "a slate tablet marked with tally strokes and a stub of white chalk",
+  "variant": "slate tally tablet",
+  "work": "Leadership: steward who plans the household's chores and hands out the day's tasks",
+  "disposition": "Docile",
+  "before": "A chieftain's hall steward who kept the feast days",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A single loose loop of rough hemp rope hangs round his thick neck, knotted at the back.",
+  "jobPiece": "a slate tally tablet",
+  "keepsake": "",
+  "lowerGarment": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-2",
+  "name": "Orc drill-sergeant thrall",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned orc sergeant who drills the household guard firmly and is content with his place.",
+  "personality": "seasoned, firm, steady, contented",
+  "expression": "a stern, satisfied look with a slight smile under the moustache",
+  "face": "a rugged, handsome older orc face with leathery moss-grey skin, a square jaw, two medium tusks with the right one worn blunt, white hair in a flat crop, a big white moustache, a shaven chin, deep crow's feet and stern blue eyes",
+  "body": "mature",
+  "bodyText": "a fit older man's build, firm broad chest, straight back, solid waist, strong weathered arms, leathery moss-grey skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "infantry, fitted sergeant's jacket",
+  "clothes": "a faded brick-red infantry sergeant's jacket fitted at the chest and waist, with a standing collar, mended cuffs, dull brass buttons and two of them missing, straight campaign-grey trousers with darned knees, old scuffed black boots",
+  "palette": [
+   [
+    "faded brick",
+    "#9a5647"
+   ],
+   [
+    "campaign grey",
+    "#7d7f80"
+   ],
+   [
+    "dull brass",
+    "#a68b52"
+   ]
+  ],
+  "kit": "a short, smooth wooden drill baton with a dull brass cap",
+  "variant": "wooden drill baton",
+  "work": "Leadership: drill trainer of the household guard",
+  "disposition": "Content in slavery",
+  "before": "An infantry sergeant who trained new recruits for decades",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a short, smooth wooden drill baton with a dull brass cap",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-3",
+  "name": "Orc town-mayor thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sharp-tongued orc mayor who calls every lord a fool and runs the stores honestly.",
+  "personality": "sharp-tongued, cynical, honest, weary",
+  "expression": "a dry, unimpressed look with one brow raised",
+  "face": "a lean, striking orc face with cool olive skin, high cheekbones, a long straight nose, long narrow tusks, dark swept-back hair with silver streaks at the temples, a neat pointed beard, thin arched brows and cynical yellow-green eyes",
+  "body": "hunk",
+  "bodyText": "a tall-looking, well-cut muscular build, square shoulders, flat stomach, strong long-fingered hands, cool olive skin",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long gown of office",
+  "clothes": "a threadbare black-green wool mayor's gown falling loose to the calves, with a frayed wide tan collar, hanging sleeves worn thin at the elbows and tarnished silver clasps, over a plain tan shirt and loose tan trousers, cracked black shoes",
+  "palette": [
+   [
+    "black green",
+    "#37453c"
+   ],
+   [
+    "frayed tan",
+    "#ae9470"
+   ],
+   [
+    "tarnished silver",
+    "#8f9297"
+   ]
+  ],
+  "kit": "a large iron ring of storeroom keys",
+  "variant": "storeroom key ring",
+  "work": "Leadership: steward of the storerooms who hands out the supplies",
+  "disposition": "Resigned",
+  "before": "A town mayor who refused a lord's unjust tax",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron manacle on each wrist, joined by a short chain, and a hinged iron collar round the neck with a short length of chain hanging loose from its front.",
+  "jobPiece": "a large iron ring of storeroom keys",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-4",
+  "name": "Orc estate-steward thrall",
+  "archetypeFamily": "sadistic villain",
+  "twist": "A cruel, silky-voiced orc estate steward who enjoys watching the servants hurry at his word.",
+  "personality": "cruel, silky, proud, watchful, cold",
+  "expression": "a slow, thin-lipped smile with narrowed, mocking eyes",
+  "face": "a lean, sharp adult orc face with dark slate-green skin, hollow cheeks, a narrow hooked nose and a pointed clean-shaven chin; long elegant tusks, the left one capped in gold; glossy black hair slicked straight back to the nape; narrow pale yellow eyes under thin, sharply arched brows",
+  "body": "hunk",
+  "bodyText": "tall, broad-shouldered and well muscled, a firm chest and defined abs, dark slate-green skin",
+  "mark": "fang: his left tusk capped in gold",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a scuffed wine-black velvet frock coat worn open over a bare chest and abs, its faded ivory silk lining frayed at the cuffs and tails and two tarnished gold buttons missing, slim faded-ivory breeches gone grey at the knees, worn black hide riding boots",
+  "palette": [
+   [
+    "wine black",
+    "#3e2a31"
+   ],
+   [
+    "faded ivory",
+    "#d6ccb5"
+   ],
+   [
+    "signet gold",
+    "#b8994f"
+   ]
+  ],
+  "kit": "a black steward's cane with a silver knob",
+  "variant": "steward's cane",
+  "work": "Leadership: steward who runs the estate's servants and sets the household's work",
+  "disposition": "Menacing",
+  "before": "A lord's estate steward who ruled the servants harshly",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles close round both wrists, joined by a short chain, and a broad rawhide collar sits snug round his neck, tied at the nape with cord.",
+  "jobPiece": "a black steward's cane",
+  "keepsake": "a gold signet ring on his little finger",
+  "lowerGarment": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-5",
+  "name": "Orc pirate-captain thrall",
+  "archetypeFamily": "cool guy",
+  "twist": "A relaxed orc pirate captain who gives quiet orders and never lets his chains bother him.",
+  "personality": "relaxed, confident, quiet, unshakable",
+  "expression": "a calm, lazy half-smile with half-lowered eyes",
+  "face": "a handsome, strong-boned orc face with sea-green skin, a clean-cut jaw with light stubble, medium curved tusks with a gold ring on the left one, long black locs tied loosely back, gold-pierced ears and calm grey eyes",
+  "body": "bara",
+  "bodyText": "a big, sculpted build, full heavy chest, sharply cut abs, powerful bare arms, narrow hips, smooth sea-green skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a straight panel of storm-blue sailcloth with a hole cut for the head, hanging over chest and back and ending raggedly at the waist, roped once round the ribs, both sides fully open over his bare flanks, the edges of his chest and his bare arms, pale weathered-sail patches with thick sailor's stitching, fitted dark-brown trousers with frayed cuffs, bare feet",
+  "palette": [
+   [
+    "storm blue",
+    "#4c6178"
+   ],
+   [
+    "dark brown",
+    "#493a31"
+   ],
+   [
+    "weathered sail",
+    "#c5b899"
+   ]
+  ],
+  "kit": "a rolled parchment duty chart with small ink pictures of brooms, buckets and loaves",
+  "variant": "rolled duty chart",
+  "work": "Leadership: steward who sets the work crews their daily duties",
+  "disposition": "Unruffled",
+  "before": "A pirate captain with a loyal crew",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "One rough iron chain runs taut over the sailcloth from the right shoulder, across the chest and under the left arm, with a broad flat iron collar, its front smooth and plain all the way round, and a thick iron cuff on each wrist, the cuffs not joined.",
+  "jobPiece": "a rolled parchment duty chart with small ink pictures of brooms, buckets and loaves",
+  "keepsake": "",
+  "lowerGarment": "fitted dark-brown trousers with frayed cuffs"
+ }
+]

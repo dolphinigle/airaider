@@ -14,7 +14,7 @@
   "bodyText": "toned, sporty muscle, firm square shoulders, strong arms and thighs, fair skin lightly flushed at the shoulders",
   "mark": "",
   "heightCm": 178,
-  "clothingFamily": "armored",
+  "clothingFamily": "armored, heavy",
   "clothingSubtype": "brigandine",
   "clothes": "a battered sleeveless brigandine of faded wine-red cloth with rows of dull iron rivets, fitted at the waist, over a patched undyed wool shirt with sleeves cut at the elbow; an undyed wool skirt split at the front for striding over close wine-red leggings, one dull iron knee guard, scuffed flat boots",
   "palette": [
@@ -155,16 +155,16 @@
   "bodyText": "a very full bust, a narrow waist, wide hips, soft strong thighs, smooth peach-fair skin",
   "mark": "",
   "heightCm": 173,
-  "clothingFamily": "revealing",
-  "clothingSubtype": "cutouts",
-  "clothes": "a faded magenta duelling doublet with a high collar, a keyhole opening showing cleavage, and open sides laced with pewter cord over bare skin; puffed shoulders with worn seams, a torn short magenta cape hanging from one shoulder, tight pewter-grey hose darned at one knee, scuffed pewter-grey knee boots",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "mail: short hauberk with a fitted surcoat, western dress",
+  "clothes": "a tarnished pewter-grey mail hauberk with a high mail collar and sleeves to the elbow, drawn in at the waist by a wide pewter-buckled belt and ending in a ragged hem of torn links at mid-thigh; over it a sleeveless faded magenta surcoat fitted to her bust, edged in pale lemon and ripped off short at the hips; bare thighs above scuffed pewter-grey boots that rise over the knee, with a dented steel guard on each knee",
   "palette": [
    [
     "faded magenta",
     "#A34A74"
    ],
    [
-    "pewter",
+    "tarnished pewter",
     "#8C8F94"
    ],
    [
@@ -183,7 +183,7 @@
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "light",
-  "restraint": "A slim, dark iron collar closes round her neck over the doublet's high collar, its front smooth and plain all the way round.",
+  "restraint": "A slim, dark iron collar closes round her neck over the hauberk's high mail collar, its front smooth and plain all the way round.",
   "jobPiece": "rapier",
   "keepsake": "a single lemon-yellow duelling glove, worn on her left hand"
  },

@@ -1,0 +1,243 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-1",
+  "name": "Japanese sake-host thrall",
+  "archetypeFamily": "lecher",
+  "twist": "A bold Japanese sake host who flirts with every Salon guest and openly enjoys himself.",
+  "personality": "bold, flirtatious, warm, shameless",
+  "expression": "a flushed, hungry half-smile with lowered eyes",
+  "face": "a Japanese face with light tan skin and flushed cheeks, a strong straight nose, full lips and a firm jaw with light stubble; loose wavy dark brown hair to the shoulders; hungry honey-coloured eyes under thick brows; one pierced ear with a small plain ring",
+  "body": "hunk",
+  "bodyText": "tall muscular build, broad light tan chest, defined abs, strong rounded shoulders and arms",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a washed-rose cotton robe top with frayed edges, slipped off both shoulders to the elbows and cropped at the waist, leaving the chest and abs bare; a narrow sake-white cloth belt with nothing hanging from it; snug warm-grey cotton trousers with a patched knee; straw sandals",
+  "palette": [
+   [
+    "washed rose",
+    "#bb8587"
+   ],
+   [
+    "warm grey",
+    "#8b8583"
+   ],
+   [
+    "sake white",
+    "#e0dacb"
+   ]
+  ],
+  "kit": "a round white ceramic sake flask and a small matching cup",
+  "variant": "sake flask",
+  "work": "Roguery: courtier in the Salon, pouring sake and flirting with the guests",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Charmer",
+  "before": "The host of a popular riverside sake house",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron collar, its front smooth and plain, with a chain running from each side of it down to an iron cuff on each wrist, the two chains framing his bare chest.",
+  "jobPiece": "sake flask and cup",
+  "keepsake": "",
+  "lowerGarment": "snug warm-grey cotton trousers"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-2",
+  "name": "Chinese fallen-prince thrall",
+  "archetypeFamily": "aloof prince",
+  "twist": "A distant Chinese prince who pours tea for Salon guests as though granting them an audience.",
+  "personality": "aloof, proud, graceful, composed",
+  "expression": "a cool, level look down his nose, lips closed",
+  "face": "a Chinese face with porcelain-fair skin, a long oval shape, a high slim nose, fine high cheekbones and thin straight brows; long platinum-white hair to the hips, the top drawn up under a small broken gold crown clasp; cool golden eyes with long dark lashes",
+  "body": "lean",
+  "bodyText": "tall lean build, porcelain-fair skin, long neck, straight shoulders, light defined muscle, elegant hands",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "trailing court robe",
+  "clothes": "a floor-length faded-violet silk court robe with very wide sleeves and a torn trailing hem of worn pale-gold cloud embroidery, closed over a high white inner collar; a broad faded-violet sash with loose threads; scuffed white cloth shoes",
+  "palette": [
+   [
+    "faded violet",
+    "#75688f"
+   ],
+   [
+    "white",
+    "#e2dccf"
+   ],
+   [
+    "pale gold",
+    "#c0a565"
+   ]
+  ],
+  "kit": "a plain white porcelain teapot with a curved spout",
+  "variant": "porcelain teapot",
+  "work": "Roguery: courtier in the Salon, serving tea and receiving the guests with court manners",
+  "heritage": "chinese",
+  "skin": "porcelain-fair",
+  "dress": "eastern",
+  "disposition": "Captured noble",
+  "before": "A prince of a conquered royal house",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "porcelain teapot",
+  "keepsake": "a plain gold royal ring on a thin cord round his neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-3",
+  "name": "Korean matchmaker thrall",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A silky Korean former matchmaker who seats Salon guests together and arranges each pairing to his own advantage.",
+  "personality": "charming, calculating, patient, soft-spoken",
+  "expression": "a pleasant closed-lip smile, eyes half closed",
+  "face": "a Korean face with fair skin, a soft pointed chin, a neat narrow nose, a small mole under one eye and gently curved lips; smooth rose-brown hair gathered in a loose side tail over one shoulder, a few strands by the cheek; half-closed, single-lidded plum eyes",
+  "body": "slender",
+  "bodyText": "slender adult build, fair skin, narrow waist, long legs, slim toned arms",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "close-hooked silk jacket with fitted trousers",
+  "clothes": "a faded celadon silk jacket cut close to the body and hooked from the waist to a high throat, with ink-plum piping, snagged threads and rubbed elbows; tight narrow sleeves to the wrists; slim white trousers fitted to the ankles, yellowed at the seams; worn ink-plum cloth slippers",
+  "palette": [
+   [
+    "celadon",
+    "#9bb5a0"
+   ],
+   [
+    "white",
+    "#e4e0d4"
+   ],
+   [
+    "ink plum",
+    "#5a4560"
+   ]
+  ],
+  "kit": "a pair of small carved wooden wedding ducks",
+  "variant": "wedding ducks",
+  "work": "Roguery: courtier in the Salon, introducing guests and arranging who sits together",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Schemer",
+  "before": "A matchmaker for wealthy city families",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin hemp cord tied round one wrist.",
+  "jobPiece": "pair of carved wooden ducks",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-4",
+  "name": "Japanese shore-fisherman thrall",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A bashful Japanese fisherman who sets out cushions for Salon guests and tries hard at conversation.",
+  "personality": "shy, earnest, kind, hardworking",
+  "expression": "a shy, blushing smile with the eyes glancing aside",
+  "face": "a Japanese face with sun-tanned skin and pink cheeks, a short straight nose, a broad honest jaw and thick soft brows; short cropped black hair with a cowlick standing up at the crown; bashful sea-blue eyes",
+  "body": "hunk",
+  "bodyText": "solid muscular adult build, sun-tanned skin, broad shoulders and back, thick forearms, strong working hands",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose sea-washed blue-grey hemp wrap robe to the calves, closed high at the neck, its wide elbow-length sleeves darned with pale thread and its hem frayed; a soft rope belt knotted at one side; bare ankles and flat straw sandals",
+  "palette": [
+   [
+    "sea grey-blue",
+    "#7b8c9a"
+   ],
+   [
+    "rope",
+    "#b09a70"
+   ],
+   [
+    "coral",
+    "#c0796a"
+   ]
+  ],
+  "kit": "a round padded silk floor cushion",
+  "variant": "silk cushion",
+  "work": "Roguery: courtier in the Salon, seating the guests and keeping them company",
+  "heritage": "japanese",
+  "skin": "sun-tanned",
+  "dress": "eastern",
+  "disposition": "Shy",
+  "before": "A fisherman from a small island village",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "Rope tied round each wrist with a slack length between them, and a rawhide cord collar round his neck.",
+  "jobPiece": "round silk cushion",
+  "keepsake": "a bracelet of small coral beads"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-5",
+  "name": "Chinese banquet-steward thrall",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A faultless Chinese banquet steward who remembers every Salon guest's favourite dish and seat.",
+  "personality": "attentive, disciplined, loyal, courteous",
+  "expression": "a calm, attentive look with a faint polite smile",
+  "face": "a Chinese face with light skin, a broad clean-shaven jaw, a wide straight nose, strong cheekbones and level black brows; black hair slicked straight back from a high forehead; attentive dark eyes",
+  "body": "bara",
+  "bodyText": "massive muscular build, light skin, huge chest and shoulders, sculpted abs, thick neck and arms",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "banquet steward's coat",
+  "clothes": "a long straight-cut faded-maroon steward's coat to the knees, fastened down the front with a row of black knotted cloth buttons, its low standing collar leaving the neck clear, the shoulders rubbed pale and one elbow neatly patched; folded white cuffs, slightly yellowed; straight black trousers and worn black cloth shoes",
+  "palette": [
+   [
+    "faded maroon",
+    "#7c474b"
+   ],
+   [
+    "white",
+    "#dfdacd"
+   ],
+   [
+    "black",
+    "#38363a"
+   ]
+  ],
+  "kit": "a round lacquered serving tray with a domed cover",
+  "variant": "covered tray",
+  "work": "Roguery: courtier in the Salon, seating the guests and serving each one's favourite dish",
+  "heritage": "chinese",
+  "skin": "light",
+  "dress": "eastern",
+  "disposition": "Perfectly trained",
+  "before": "The banquet steward of a governor's mansion",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A broad flat iron collar, rough and dark, its front smooth and plain all the way round.",
+  "jobPiece": "covered serving tray",
+  "keepsake": ""
+ }
+]

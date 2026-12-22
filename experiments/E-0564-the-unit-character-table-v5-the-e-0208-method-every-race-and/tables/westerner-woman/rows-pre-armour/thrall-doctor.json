@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-1",
+  "name": "Roman steam-bath healer thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A gentle Roman steam-bath healer who eases sore backs and teases patients into resting longer.",
+  "personality": "warm, unhurried, teasing, capable",
+  "expression": "a relaxed, knowing smile with soft half-lowered eyes",
+  "face": "a Roman face with dewy ivory skin, a high-bridged straight nose, full lips and softly rounded cheeks; warm hazel eyes under dark curved brows; dark brown hair in a damp, loose topknot with curling tendrils at the temples and nape",
+  "body": "voluptuous",
+  "bodyText": "a tall, grown woman's figure with a very full bust, wide hips and soft strong thighs, dewy ivory shoulders and back, firm masseuse's forearms",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "draped gown with a bare back",
+  "clothes": "a faded jade linen bath-healer's gown, sleeveless, its front crossed low over a steam-white cloth band, the back bare to the waist, a wide copper-brown sash, the worn skirt tucked up at one side to mid-thigh, flat cord sandals",
+  "palette": [
+   [
+    "faded jade",
+    "#78a08a"
+   ],
+   [
+    "steam white",
+    "#dfdfd3"
+   ],
+   [
+    "copper",
+    "#a96f49"
+   ]
+  ],
+  "kit": "a round-bellied copper jar of warm massage oil",
+  "variant": "warm oil jar",
+  "work": "Doctor: eases sore backs and stiff joints with warm oil in the bathhouse",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Unruffled",
+  "before": "A healer at a busy Roman steam bath",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rawhide cord collar sits loosely round her neck, its front plain.",
+  "jobPiece": "a copper jar of warm oil",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-2",
+  "name": "European bandage-maker thrall",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A clumsy European bandage maker who drops her rolls, apologises brightly and wraps every wound well.",
+  "personality": "cheerful, clumsy, caring, apologetic",
+  "expression": "a bright, flustered smile with raised brows and pink cheeks",
+  "face": "a European face, grown and friendly, with rosy fair skin, freckles over round cheeks, a short soft nose and a wide mouth; anxious bright blue eyes; a messy apricot-brown bob with flicked-out ends and a faded coral ribbon slipping down one side",
+  "body": "curvy",
+  "bodyText": "an adult hourglass figure with a full bust, a clear waist and round hips, rosy fair arms with freckled shoulders",
+  "mark": "",
+  "heightCm": 160,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug bandage-white bodice pieced from linen patches, closed down the front with crooked faded-coral ties, short frayed sleeves, a gathered dull blue-grey skirt to the knee with one coral patch, cloth-wrapped shins and flat worn shoes",
+  "palette": [
+   [
+    "linen white",
+    "#dcd7c6"
+   ],
+   [
+    "faded coral",
+    "#c68576"
+   ],
+   [
+    "dull blue-grey",
+    "#7d8d98"
+   ]
+  ],
+  "kit": "an armful of clean rolled linen bandages, one roll coming loose",
+  "variant": "bandage rolls",
+  "work": "Doctor: cuts, rolls and wraps bandages for the infirmary",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Cheerful survivor",
+  "before": "A bandage maker for a town hospital",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "an armful of bandage rolls",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-3",
+  "name": "European army sawbones thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A blunt European army sawbones who sorts the wounded quickly and wastes no words on anyone.",
+  "personality": "blunt, cold, decisive, skilled",
+  "expression": "a level, unsmiling stare",
+  "face": "a European face with fair skin, broad cheekbones, a straight nose, a firm jaw and a straight unsmiling mouth; level hazel eyes under flat brows; dark blonde hair scraped back from a high forehead into one tight plait",
+  "body": "slender",
+  "bodyText": "tall and lean, with long legs, a narrow waist and light hard muscle, fair forearms and steady long-fingered hands",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "wraparound surgeon's apron over shirt and breeches",
+  "clothes": "a faded dark-teal canvas surgeon's apron with a high square bib, wrapped close right round the body to the knee and hooked at one hip with two dull brass clasps, its wide straps crossed over the back, over a tight salt-grey linen shirt with the collar open and sleeves rolled above the elbow, slim dark-teal breeches worn pale at the knee, grey stockings and scuffed flat buckled shoes",
+  "palette": [
+   [
+    "dark teal",
+    "#3e6268"
+   ],
+   [
+    "salt grey",
+    "#999e9b"
+   ],
+   [
+    "dull brass",
+    "#a68a52"
+   ]
+  ],
+  "kit": "a canvas roll of surgeon's tools: a small bone saw, forceps and steel probes in stitched pockets",
+  "variant": "surgeon's tool roll",
+  "work": "Doctor: sorts the wounded and sets bones in the infirmary",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Cold",
+  "before": "An army surgeon captured with her field hospital",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron manacle closes round each wrist, the two joined by a chain long enough to work with, and a flat dark iron collar sits round her neck.",
+  "jobPiece": "a canvas roll of surgeon's tools",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-4",
+  "name": "European court nurse thrall",
+  "archetypeFamily": "brainwashed",
+  "twist": "A placid European court nurse who repeats the same kind words and never questions an instruction.",
+  "personality": "placid, obedient, gentle, distant",
+  "expression": "a fixed soft smile with calm, glassy eyes",
+  "face": "a European face with flawless fair skin, a balanced oval shape, a small straight nose and soft pink lips; glassy blue eyes with long pale lashes; flaxen-gold hair parted at the centre and turned into a perfect low roll at the nape",
+  "body": "curvy",
+  "bodyText": "a poised adult hourglass figure with a full bust, a clear waist and round hips, fair neck and neat fair hands",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "court nurse's gown",
+  "clothes": "a faded primrose cotton nurse's gown with a pintucked front, a small round neckline, long full sleeves ending in starch-white cuffs, a wide ankle-length skirt with carefully darned seams, a long spotless white bib apron tied in a soft-grey bow at the back, plain grey shoes",
+  "palette": [
+   [
+    "faded primrose",
+    "#ddc985"
+   ],
+   [
+    "starch white",
+    "#e7e3d6"
+   ],
+   [
+    "soft grey",
+    "#9a9b98"
+   ]
+  ],
+  "kit": "a shallow pewter basin of clean water with a folded white cloth over its rim",
+  "variant": "basin and cloth",
+  "work": "Doctor: washes and tends bedridden patients in the infirmary",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Brainwashed",
+  "before": "A nurse to a noble court's sick",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thin dark iron collar sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a pewter basin and folded cloth",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-5",
+  "name": "European village midwife thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A steady European village midwife who has seen hard nights and never leaves a patient alone.",
+  "personality": "steady, quiet, brave, dependable",
+  "expression": "a calm, grave look with a closed, gentle mouth",
+  "face": "a European face with fair skin, a long calm shape, a fine long nose, hollowed cheeks and faint lines beside the mouth; deep grey eyes under straight brows; auburn-brown hair wrapped in a plain linen cloth, a thick braid showing below it over one shoulder",
+  "body": "slender",
+  "bodyText": "tall and willowy, with long legs, a narrow waist and light muscle, fair forearms made wiry by work",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a straight heather-grey wool gown to the ankles, high round neck, much mended at the hem, the sleeves bound above the elbow with dark moss cloth strips, a plain linen waist apron knotted at the front, bare feet",
+  "palette": [
+   [
+    "heather grey",
+    "#857b86"
+   ],
+   [
+    "plain linen",
+    "#cfc3aa"
+   ],
+   [
+    "dark moss",
+    "#58624d"
+   ]
+  ],
+  "kit": "a folded stack of clean linen",
+  "variant": "clean linen stack",
+  "work": "Doctor: delivers babies and keeps night watch over the sick in the infirmary",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Enduring",
+  "before": "A midwife who served three mountain villages",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "Rope is tied round each ankle with a short length between them, and a broad rawhide collar sits round her neck.",
+  "jobPiece": "a folded stack of clean linen",
+  "keepsake": "a small worn herb pouch of dark moss-green cloth, hung from her apron string"
+ }
+]

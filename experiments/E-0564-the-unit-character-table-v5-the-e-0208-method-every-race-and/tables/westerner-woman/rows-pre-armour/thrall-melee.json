@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-1",
+  "name": "European city-guard thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A steadfast European city guard who holds her halberd level and endures every bout with dignity.",
+  "personality": "steadfast, calm, dutiful, dignified",
+  "expression": "a level, steady look, mouth firmly closed",
+  "face": "a European face, fair skin with a little colour on the cheeks, a square calm jaw, a straight nose, level brows, steady blue eyes, dark gold hair in a short low braid with a few loose strands at the temples",
+  "body": "curvy",
+  "bodyText": "a tall hourglass figure with a full bust, a clear waist and round hips, firm shoulders, fair skin",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "armored",
+  "clothingSubtype": "half-plate over slashed sleeves",
+  "clothes": "battered worn-steel half-plate with large rounded shoulder plates and a dented, waisted breastplate, faded teal slashed sleeves showing pale lining, scuffed tassets with one plate missing, fitted grey hose and dark brown ankle boots",
+  "palette": [
+   [
+    "worn steel",
+    "#8d949a"
+   ],
+   [
+    "faded teal",
+    "#4e7c7d"
+   ],
+   [
+    "dark brown",
+    "#544438"
+   ]
+  ],
+  "kit": "a plain halberd with a nicked broad blade and a dark ash shaft",
+  "variant": "halberd",
+  "work": "Melee: gladiator drills, fighting for show in the arena",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Enduring",
+  "before": "A city guard who held the east gate",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff on each wrist, the two joined by a long iron chain, and a broad flat iron collar round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "halberd",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-2",
+  "name": "European pit-champion thrall",
+  "archetypeFamily": "berserker",
+  "twist": "A fearsome European pit champion who fights with two hatchets and lives only for the gate.",
+  "personality": "savage, fearless, restless, proud",
+  "expression": "a wide, threatening grin with bared teeth and burning eyes",
+  "face": "a European face, fair skin, high broad cheekbones, a strong jaw, full lips, thick dark brows, wild burning amber-hazel eyes, three broad healed claw marks from brow to cheek across the left side, both eyes whole, a long tangled crimson-brown mane falling past the shoulders",
+  "body": "voluptuous",
+  "bodyText": "a tall, powerful and voluptuous build, a very full bust, wide hips, strong soft thighs, heavy shoulders and arms, fair skin",
+  "mark": "face scar: three broad healed claw marks from brow to cheek",
+  "heightCm": 178,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a ripped boar-brown hide breast wrap with a bristly torn edge, a thick rope girdle set with dull studs, a jagged short hide skirt over dried-red cloth shorts, bone-coloured cloth wound round the shins, midriff, arms and thighs bare",
+  "palette": [
+   [
+    "boar brown",
+    "#5c4536"
+   ],
+   [
+    "dried red",
+    "#7e3c36"
+   ],
+   [
+    "bone",
+    "#cbbd9f"
+   ]
+  ],
+  "kit": "a pair of short, heavy bearded hatchets with cord-wrapped handles",
+  "variant": "paired hatchets",
+  "work": "Melee: gladiator drills, fighting for show in the arena",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Menacing",
+  "before": "An undefeated champion of the illegal fighting pits",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A rough iron chain loops round each shoulder and through each armpit to an iron ring between her shoulder blades, pulled taut against her muscles, with a thick iron on each wrist, not joined, and a heavy weighted iron collar round her neck.",
+  "jobPiece": "pair of hatchets",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-3",
+  "name": "Roman club-fighter thrall",
+  "archetypeFamily": "genki",
+  "twist": "A bright Roman club fighter who waves to the stands and congratulates whoever beats her.",
+  "personality": "cheerful, energetic, friendly, good-humoured",
+  "expression": "a broad, dimpled, open-mouthed smile",
+  "face": "a Roman face, rosy ivory skin, a straight high-bridged nose, deep dimples, a wide smiling mouth, laughing hazel eyes under soft dark brows, short dark brown curls springing out over a twisted yellow cloth band",
+  "body": "curvy",
+  "bodyText": "a compact hourglass figure with a full bust, a clear waist, round hips and sturdy thighs, light muscle on the arms and belly, rosy ivory skin",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "two-piece arena bandeau and battle trunks",
+  "clothes": "a faded grass-green arena bandeau with a thick stitched edge, one puffed padded green sleeve tied on the weapon arm, short matching battle trunks edged in faded yellow with a patched seat, a tan hide belt and scuffed strapped sandals, midriff and legs bare",
+  "palette": [
+   [
+    "grass green",
+    "#729257"
+   ],
+   [
+    "faded yellow",
+    "#d3b561"
+   ],
+   [
+    "hide tan",
+    "#9d7650"
+   ]
+  ],
+  "kit": "a short knotted wooden club and a small round tan hide buckler with a dented iron boss",
+  "variant": "club and buckler",
+  "work": "Melee: gladiator drills, fighting for show in the arena",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Cheerful survivor",
+  "before": "A prize club fighter at country fairs",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin knotted hemp cord round her left ankle.",
+  "jobPiece": "knotted club and buckler",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-4",
+  "name": "European rapier-star thrall",
+  "archetypeFamily": "idol / diva",
+  "twist": "A glittering European rapier star who bows to every balcony and expects flowers after each victory.",
+  "personality": "theatrical, charming, vain, brave",
+  "expression": "a radiant stage smile with the chin lifted",
+  "face": "a European face, luminous fair skin, an elegant oval shape, a slim nose, a beauty spot on the left cheek, long lashes, rose-tinted lips, radiant violet-blue eyes, honey-gold hair in a high flowing tail with two long curled strands framing the face",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist, graceful arms and light muscle, luminous fair skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "armored",
+  "clothingSubtype": "enamelled breastplate with one shoulder wing",
+  "clothes": "a chipped pearl-enamelled breastplate with worn rose-gold edging, a single small rose-gold shoulder guard shaped like a folded wing, the other shoulder bare, a torn sky-blue silk skirt draped over one hip above fitted pearl-white short breeches, mended white stockings and scuffed heeled boots",
+  "palette": [
+   [
+    "pearl",
+    "#ddd7ce"
+   ],
+   [
+    "rose gold",
+    "#bd826f"
+   ],
+   [
+    "sky silk",
+    "#86a9bd"
+   ]
+  ],
+  "kit": "a slim rapier with a swept rose-gold hilt, its gilding rubbed thin",
+  "variant": "swept-hilt rapier",
+  "work": "Melee: gladiator drills, fighting for show in the arena",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Dramatic",
+  "before": "A celebrated stage duellist with her own theatre",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "rapier",
+  "keepsake": "a small rose-gold silk rose from an admirer, pinned at the hip"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-5",
+  "name": "European longsword-duellist thrall",
+  "archetypeFamily": "rival",
+  "twist": "A competitive European longsword fighter who refuses every order and still means to beat everyone.",
+  "personality": "competitive, stubborn, proud, hot-tempered",
+  "expression": "a hard, challenging glare with a mocking half-sneer",
+  "face": "a European face, fair skin flushed with effort, a keen narrow shape, sharp cheekbones, a pointed chin, straight low brows, challenging grey eyes, copper-red hair in a sharp angled bob, longer at the front than at the nape",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, defined arms, a flat hard belly and strong thighs, fair skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sweat-darkened dull blue quilted vest, sleeveless and laced close with frayed cord, a grey linen hip cloth crossed and knotted at one side, tight scuffed dark rust hose with a torn knee, grey linen strips bound round one forearm, the other arm bare, flat worn shoes",
+  "palette": [
+   [
+    "dull blue",
+    "#4e6481"
+   ],
+   [
+    "grey linen",
+    "#a5a096"
+   ],
+   [
+    "dark rust",
+    "#824836"
+   ]
+  ],
+  "kit": "a plain longsword with a straight crossguard and a cloth-wrapped two-hand grip",
+  "variant": "longsword",
+  "work": "Melee: gladiator drills, fighting for show in the arena",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Defiant",
+  "before": "A fencing-hall duellist who challenged every master",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A hinged collar of rough dark iron round her neck, with no chain.",
+  "jobPiece": "longsword",
+  "keepsake": ""
+ }
+]

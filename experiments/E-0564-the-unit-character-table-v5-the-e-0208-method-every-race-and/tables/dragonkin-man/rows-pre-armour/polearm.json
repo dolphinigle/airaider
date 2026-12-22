@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-1",
+  "name": "Dragonkin gate halberdier",
+  "archetypeFamily": "tsundere",
+  "twist": "A prickly dragonkin halberdier who scowls at every compliment yet always stands first at the gate.",
+  "personality": "prickly, proud, dutiful, secretly kind",
+  "expression": "a stubborn scowl with a faint flush across the snout",
+  "face": "smooth dark blue scales with a silver jaw and throat, a strong medium-length squared snout, short neat swept-back silver-tipped horns, a firm straight brow ridge, stormy grey eyes under lowered brows, a tight set mouth with one fang peeking out; no head hair: smooth dark blue scales over his crown between the horns",
+  "body": "bara",
+  "bodyText": "broad bara build, wide heavy shoulders and thick arms, sculpted abs, smooth dark blue scales all over, a broad silver-scaled chest and belly, a thick dark blue tail",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted infantry livery",
+  "clothes": "a fitted waist-length livery doublet split down the middle in saffron and black, buttoned to the throat and pulled tight over his broad chest and arms, puffed and slashed upper sleeves showing black under saffron, a polished silver steel gorget at the neck, a black leather sword belt, fitted black wool breeches, tall black boots, a low flat black cap with a short saffron plume",
+  "palette": [
+   [
+    "livery saffron",
+    "#e8b22c"
+   ],
+   [
+    "livery black",
+    "#1b1b22"
+   ],
+   [
+    "gorget silver",
+    "#c4c9cf"
+   ]
+  ],
+  "kit": "a broad-bladed steel halberd with a back spike and a black ash shaft bound in saffron cord",
+  "variant": "broad-bladed halberd",
+  "work": "Crafting: saws and planes oak planks for the camp's gates and fences"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-2",
+  "name": "Dragonkin shepherd pikeman",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A modest dragonkin shepherd who picked up a pike for his village and wishes he could stop.",
+  "personality": "modest, dutiful, kind, uneasy",
+  "expression": "small, uncertain smile with worried brows",
+  "face": "handsome adult anthro dragon head with matt heather-grey scales, a white muzzle underside and throat, a medium-length rounded snout, small ridged cream horns curling inward above the brow, soft brow ridges, uneasy hazel eyes; no head hair: smooth scales over his crown between the horns",
+  "body": "hunk",
+  "bodyText": "fit hunk build, firm chest, flat muscled stomach, strong herdsman's shoulders and long legs, matt heather-grey scales all over with a white belly, a smooth tapering tail",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted fleece-collared jerkin",
+  "clothes": "a tight heather-purple wool jerkin with a thick cream fleece collar, toggled down the side and stretched over his chest, close long sleeves with fleece cuffs, a wide woven straw-yellow belt, fitted teal wool hose, soft brown ankle boots",
+  "palette": [
+   [
+    "heather",
+    "#8f7aa8"
+   ],
+   [
+    "straw yellow",
+    "#e8c85a"
+   ],
+   [
+    "hose teal",
+    "#2f6a62"
+   ]
+  ],
+  "kit": "a plain long ash pike with a narrow steel point and a worn leather grip",
+  "variant": "long ash pike",
+  "work": "Crafting: carves wooden bowls, spoons and tool handles in the workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-3",
+  "name": "Dragonkin war-fork bruiser",
+  "archetypeFamily": "scary softie",
+  "twist": "A scarred, glaring dragonkin with a huge war fork who picks wildflowers on every march.",
+  "personality": "gruff, intimidating, tender-hearted, loyal",
+  "expression": "fierce glare, fangs just showing",
+  "face": "rugged adult anthro dragon head with matt black-brown scales, a dull red throat, a short broad snout crossed by three pale claw marks, jagged uneven horns, the left one tall and hooked and the right one shorter and forked, a heavy scowling brow, large lower fangs, glaring red eyes; no head hair: rough scales and short spines over his crown",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, very wide shoulders, thick arms and heavy thighs, matt black-brown scales all over with a dull red belly, a thick tail with short spines",
+  "mark": "face scar: three pale claw marks across the snout",
+  "heightCm": 196,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "studded belly plate with spiked shoulders",
+  "clothes": "a rounded black iron belly plate set with rows of studs and strapped over a black padded vest, large gun-grey shoulder plates with short spikes, bare scaled upper arms, studded gun-grey gauntlets, a soft faded rose scarf wrapped thickly round the neck, heavy dark grey trousers tucked into iron-capped black boots",
+  "palette": [
+   [
+    "stud black",
+    "#27262b"
+   ],
+   [
+    "faded rose",
+    "#cf8793"
+   ],
+   [
+    "gun grey",
+    "#6c737b"
+   ]
+  ],
+  "kit": "a huge military war fork with two long straight steel tines and an iron-banded black shaft",
+  "variant": "military war fork",
+  "work": "Nature: tends the flower beds and herb rows in the garden"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-4",
+  "name": "Dragonkin arena trident lancer",
+  "archetypeFamily": "showman",
+  "twist": "A dashing dragonkin arena lancer who twirls his long trident and salutes the cheapest seats first.",
+  "personality": "dashing, confident, generous, playful",
+  "expression": "bright, roguish grin with one brow raised",
+  "face": "handsome adult anthro dragon head with glossy sea-green scales, a peach muzzle underside and throat, a sleek narrow snout, swept-back horns shaped like sharp fins, webbed fin ears, flashing gold eyes; a tall-cut blue mohawk crest of hair growing from his crown down to his nape",
+  "body": "hunk",
+  "bodyText": "athletic hunk build, broad bare scaled chest, defined abs, narrow waist, powerful thighs, glossy sea-green scales all over with a peach chest and belly, a long finned tail",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "arena trunks with a short cape and greaves",
+  "clothes": "bare scaled chest, belly and arms, a short sunset-orange silk cape clasped at the throat with a round bronze medallion and falling behind to the waist, wide polished bronze wrist cuffs, snug sea-green scale-patterned cloth trunks on a narrow bronze belt with nothing hanging from it, bare thighs, tall polished bronze greaves over both shins tied with sunset-orange cord, bare clawed feet",
+  "palette": [
+   [
+    "arena sea-green",
+    "#21a08a"
+   ],
+   [
+    "arm bronze",
+    "#b98642"
+   ],
+   [
+    "sunset",
+    "#ff9a76"
+   ]
+  ],
+  "kit": "a long gilded arena trident with three slender barbed prongs and a sunset-orange grip wrap",
+  "variant": "gilded arena trident",
+  "work": "Artistry: performs staff-spinning dances and juggling tricks for the tavern crowd",
+  "lowerGarment": "snug sea-green scale-patterned cloth trunks"
+ }
+]

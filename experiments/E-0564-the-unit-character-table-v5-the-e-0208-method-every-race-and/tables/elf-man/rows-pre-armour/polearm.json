@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-1",
+  "name": "Elf sarcastic line pikeman",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sarcastic elf pikeman who curses every order and is always last to retreat.",
+  "personality": "sarcastic, stubborn, irreverent, brave, secretly loyal",
+  "expression": "a crooked, mocking half-smile with one brow raised",
+  "face": "a handsome adult elf face with tanned skin, long pointed ears, messy chin-length dirty blond hair falling across his brow, mocking blue eyes under straight thick brows, a long straight nose, a strong jaw with rough blond stubble",
+  "body": "hunk",
+  "bodyText": "broad-shouldered, well-muscled build with a firm chest, flat hard stomach and narrow waist, tanned skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted quilted arming coat",
+  "clothes": "a faded cobalt quilted arming coat with dull tangerine patches at the elbows and ribs, laced tight over the chest and nipped in at the waist by a plain brown belt, an ash pink neckcloth, close-fitting hose striped in ash pink and dull tangerine, worn brown ankle boots; covered to the throat, with the chest, arms and thighs showing through the fit",
+  "palette": [
+   [
+    "faded cobalt",
+    "#5672bd"
+   ],
+   [
+    "dull tangerine",
+    "#d8843c"
+   ],
+   [
+    "ash pink",
+    "#d8c3c4"
+   ]
+  ],
+  "kit": "a long plain ash pike with a narrow steel head",
+  "variant": "ash pike",
+  "work": "Cooking: chops vegetables and serves out supper in the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-2",
+  "name": "Elf mountain-pass spear warden",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A grave, weathered elf who guards a mountain pass with his spear and wastes no words.",
+  "personality": "grave, steadfast, watchful, silent, dutiful",
+  "expression": "a calm, level stare with a closed, unsmiling mouth",
+  "face": "a rugged adult elf face with fair, wind-weathered skin, long pointed ears, black hair cropped short, a short dense black beard, steady pale grey eyes set deep under heavy brows, high hard cheekbones, a strong hooked nose and faint lines at the eyes",
+  "body": "hunk",
+  "bodyText": "tall, hard-muscled build with wide square shoulders, a deep chest and strong forearms, fair weathered skin",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "enamelled scale hauberk with fur mantle",
+  "clothes": "a knee-length hauberk of overlapping blue enamelled scales with silver edges, belted at the waist in black leather, a thick black fur mantle over both shoulders held by a silver crescent clasp, black padded sleeves under silver forearm guards, black wool trousers, heavy black fur-topped boots; fully covered, head bare",
+  "palette": [
+   [
+    "enamel blue",
+    "#1f4b8f"
+   ],
+   [
+    "crescent silver",
+    "#cfd6dd"
+   ],
+   [
+    "midnight black",
+    "#1a1c26"
+   ]
+  ],
+  "kit": "a tall spear with a long leaf-shaped blade and two silver crescent wings below it, on a black shaft",
+  "variant": "winged crescent spear",
+  "work": "Intimidation: drills new fighters in discipline as a trainer in the Training Pit"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-3",
+  "name": "Elf rival partisan lancer",
+  "archetypeFamily": "rival",
+  "twist": "A proud, competitive elf lancer who practises until dark to outdo his celebrated older brother.",
+  "personality": "proud, competitive, driven, hot-tempered, hard-working",
+  "expression": "a fierce, challenging stare with a confident smirk",
+  "face": "a sharp, striking young adult elf face with fair skin, long pointed ears swept back, teal-black hair in a high spiky tail with jagged strands framing the face, intense red eyes with a keen upward slant, slim angled brows, a narrow nose and a clean-cut, beardless jaw",
+  "body": "lean",
+  "bodyText": "lean, wiry build with defined shoulders, tight abs, a slim waist and long strong legs, fair skin",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced two-colour hide fighting suit",
+  "clothes": "a skintight sleeveless suit of soft hide split down the middle, rival red on one side and deep teal on the other, laced up the front with pale cream cord to a high collar, both shoulders and upper arms bare, pale cream wrapped forearms, slim teal-edged steel plates strapped over the shins, flat red hide boots",
+  "palette": [
+   [
+    "rival red",
+    "#d8413a"
+   ],
+   [
+    "deep teal",
+    "#0e5d66"
+   ],
+   [
+    "pale cream",
+    "#f7ecd2"
+   ]
+  ],
+  "kit": "a slim partisan with a narrow, small-winged steel blade and a red tassel below the head",
+  "variant": "tasselled partisan",
+  "work": "Athletics: splits and stacks firewood in the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-4",
+  "name": "Elf kind-hearted glaive guardian",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A kind, strong elf who carries a heavy glaive and hopes each fight ends in talking.",
+  "personality": "kind, gentle, hopeful, trusting, protective",
+  "expression": "a warm, open smile with soft, hopeful eyes",
+  "face": "an open, handsome adult elf face with golden skin, long pointed ears, short soft light brown curls, wide sky-blue eyes under gently sloping brows, a broad straight nose, full lips, a square clean-shaven jaw and a dimple in the chin",
+  "body": "bara",
+  "bodyText": "massive, heavily muscled build with huge shoulders, a thick chest, sculpted abs and powerful thighs, smooth golden skin",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "rounded pauldrons over an open-sided padded tunic",
+  "clothes": "large rounded rose-gold shoulder plates joined by a rose-gold collar plate, over a soft white padded sleeveless tunic open down both sides to bare the ribs and flanks, a wide meadow green sash at the waist, matching rose-gold forearm guards, fitted soft white trousers, tan leather boots with rose-gold knee plates; thick upper arms bare",
+  "palette": [
+   [
+    "rose gold",
+    "#e6a58e"
+   ],
+   [
+    "soft white",
+    "#f8f5ea"
+   ],
+   [
+    "meadow green",
+    "#79b55c"
+   ]
+  ],
+  "kit": "a heavy glaive with a broad curved single-edged blade on a thick pale wood shaft bound in green cord",
+  "variant": "broad-bladed glaive",
+  "work": "Animal Handling: milks the goats and shears the sheep in the livestock barn"
+ }
+]

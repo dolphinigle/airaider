@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-1",
+  "name": "Dragonkin paper-screen maker thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A perfectly schooled dragonkin paper-screen maker who glues each frame silently and waits for instructions.",
+  "personality": "silent, precise, obedient, composed",
+  "expression": "cool and attentive, lips closed, eyes level",
+  "face": "a calm adult face with porcelain skin, high cheekbones, a slim straight nose and narrow ice-blue eyes with slit pupils; straight black hair to the hips with a square-cut fringe; fine upright antler-like ivory horns; a few navy scales at the temples",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, porcelain skin with small navy scales on the forearms, a thick navy scaled tail",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "close-wrapped work jacket with bound hose",
+  "clothes": "a faded ink-blue cotton work jacket wrapped close across the body and tied flat at one side, ending at the hip, its crossed neck edged in paper cream, the sleeves bound tight above the elbow with dull-cedar cord to leave the forearms bare; close ink-blue hose wound from knee to ankle with paper-cream cloth strips, neat darning at one knee, flat split-toed cloth shoes",
+  "palette": [
+   [
+    "faded ink blue",
+    "#56647f"
+   ],
+   [
+    "paper cream",
+    "#ddd5bd"
+   ],
+   [
+    "dull cedar",
+    "#95694e"
+   ]
+  ],
+  "kit": "a small wooden lattice panel, half covered in plain cream paper",
+  "variant": "paper-screen lattice",
+  "work": "Crafting: builds and papers wooden folding screens in the workshop",
+  "disposition": "Perfectly trained",
+  "before": "A screen maker raised in a strict palace workshop",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "She wears one rough dark iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a small wooden lattice panel",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-2",
+  "name": "Dragonkin sledge-maker thrall",
+  "archetypeFamily": "genki",
+  "twist": "A lively dragonkin sledge maker who tests every runner herself and gets the whole workshop laughing.",
+  "personality": "lively, cheerful, bold, friendly",
+  "expression": "a wide open grin, eyes sparkling",
+  "face": "a bright adult face with rosy fair skin, full cheekbones, a short upturned nose, a wide mouth with one small fang and sparkling pink eyes; mint-green hair in two puffy buns with loose wisps at the neck; short forked cream horns; a few mint scales at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips and strong thighs, rosy fair skin with mint scales on the shoulders, a thick mint scaled tail",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "chest wrap with braces and carpenter's trousers",
+  "clothes": "a thick faded-berry wool chest wrap pinned firmly at one side, bare shoulders and midriff, under crossed worn-cream braces that hold up loose, low-slung pine-grey carpenter's trousers with a hammer loop, one berry knee patch and the legs rolled to the calf; thick worn-cream socks slouched over battered ankle boots",
+  "palette": [
+   [
+    "faded berry",
+    "#a4546c"
+   ],
+   [
+    "pine grey",
+    "#6e7f72"
+   ],
+   [
+    "worn cream",
+    "#dbcfb6"
+   ]
+  ],
+  "kit": "a wooden wood plane with a worn handle",
+  "variant": "wood plane",
+  "work": "Crafting: planes runners and builds sledges in the workshop",
+  "disposition": "Cheerful survivor",
+  "before": "A sledge builder from a snowbound mountain village",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a wooden wood plane",
+  "keepsake": "one red wool mitten on a string round her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-3",
+  "name": "Dragonkin bed-maker thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A calm, teasing dragonkin bed maker who steadies the workshop and tells tired helpers to sit down.",
+  "personality": "calm, teasing, warm, dependable",
+  "expression": "a slow knowing smile, relaxed eyes",
+  "face": "a handsome mature-featured adult face with bronze skin, a strong soft jaw, full lips, thick arched brows and warm green eyes with slit pupils; caramel hair in a loose thick braid over one shoulder; wide crescent-shaped brown horns; a few bronze scales at the temples",
+  "body": "voluptuous",
+  "bodyText": "tall, a very full bust, wide hips, soft strong thighs, firm working arms, bronze skin with darker bronze scales on the shoulders, a heavy bronze scaled tail",
+  "mark": "",
+  "heightCm": 182,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a walnut-dyed sackcloth surcoat, sleeveless with a deep open neck showing cleavage, its open sides tied with dull-sage tapes over a flax under-band, bare arms, a full flax shift skirt to the ankle with a frayed, patched hem, bare feet",
+  "palette": [
+   [
+    "walnut dye",
+    "#7b5d45"
+   ],
+   [
+    "dull sage",
+    "#93997d"
+   ],
+   [
+    "flax",
+    "#cfbf99"
+   ]
+  ],
+  "kit": "a turned wooden bedpost as long as her arm, with a round carved knob",
+  "variant": "turned bedpost",
+  "work": "Crafting: turns posts and joins bed frames in the workshop",
+  "disposition": "Unruffled",
+  "before": "A furniture maker who ran a busy town workshop",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "She wears one riveted iron band collar, its front smooth and plain all the way round.",
+  "jobPiece": "a turned wooden bedpost",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-4",
+  "name": "Dragonkin globe-maker thrall",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A shut-in dragonkin globe maker who adores distant coastlines and blushes when anyone asks about them.",
+  "personality": "shy, curious, absorbed, gentle",
+  "expression": "a shy half-smile, cheeks blushing, eyes glancing aside",
+  "face": "a soft adult face with light brown skin, a rounded nose, straight dark brows, full lower lip and big round yellow eyes; messy indigo hair in a falling half bun with a pencil through it, strands over her cheeks; small crooked sand-coloured horns; a few speckled blue scales at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, soft arms, light brown skin with speckled blue scales on the forearms, a thick speckled blue tail",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a baggy blue-grey sacking gown with a wide round neck, falling loose to the shin, a patched parchment-coloured mapmaker's bib with two deep pockets, big turned-up sleeves spotted with faded ochre paint, worn cloth slippers",
+  "palette": [
+   [
+    "blue-grey",
+    "#7c8894"
+   ],
+   [
+    "parchment",
+    "#d2c19a"
+   ],
+   [
+    "faded ochre",
+    "#b08a4e"
+   ]
+  ],
+  "kit": "a half-painted wooden globe the size of a melon, plain coastlines in blue and ochre with no writing",
+  "variant": "painted wooden globe",
+  "work": "Crafting: turns wooden globes and paints their coastlines in the workshop",
+  "disposition": "Shy",
+  "before": "A globe maker for a harbour map shop",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "She wears a thin cord tied round her left wrist.",
+  "jobPiece": "a half-painted wooden globe",
+  "keepsake": "a small brass drawing compass tucked in her bib pocket"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-5",
+  "name": "Dragonkin canoe-builder thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "A wistful dragonkin canoe builder who shapes each hull carefully and dreams of following the river.",
+  "personality": "wistful, gentle, independent, patient",
+  "expression": "a faint wistful smile, a faraway look",
+  "face": "a fine-boned adult face with sun-freckled tan skin, wide cheekbones, a long straight nose, a soft wide mouth and clear green eyes; sea-green waves to the waist with a few thin plaits; long wavy driftwood-coloured horns sweeping back; a few turquoise scales at the temples",
+  "body": "slender",
+  "bodyText": "tall and lithe, long legs, a narrow waist, lightly muscled back and arms, sun-freckled tan skin with turquoise scales on the shoulders, a long thick turquoise tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-back wrap dress",
+  "clothes": "a river-faded turquoise cotton wrap dress, one shoulder bare and the other tied in a knot, the back open to the waist, a driftwood-coloured woven sash, the hem torn in an uneven slant over one knee with a dull-coral lining showing, bare feet",
+  "palette": [
+   [
+    "faded turquoise",
+    "#6fa09c"
+   ],
+   [
+    "driftwood",
+    "#a59680"
+   ],
+   [
+    "dull coral",
+    "#c0806c"
+   ]
+  ],
+  "kit": "a carved wooden canoe paddle, chest high, with a smooth leaf-shaped blade",
+  "variant": "canoe paddle",
+  "work": "Crafting: shapes canoe hulls and carves paddles in the workshop",
+  "disposition": "Longing",
+  "before": "A canoe builder who travelled between river villages",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "She wears a rough iron cuff on each ankle, the two joined by a short dark chain, and a rope tied round both wrists with slack between them.",
+  "jobPiece": "a carved wooden canoe paddle",
+  "keepsake": "a small coral-pink river-shell earring in one ear"
+ }
+]

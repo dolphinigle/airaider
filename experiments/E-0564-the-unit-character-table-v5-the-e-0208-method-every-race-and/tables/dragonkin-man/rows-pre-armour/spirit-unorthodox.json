@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-1",
+  "name": "Dragonkin soul-bearer",
+  "archetypeFamily": "gentle giant",
+  "twist": "A great, quiet dragonkin who carries the spirits of fallen soldiers gently to their rest.",
+  "personality": "quiet, tender, patient, protective",
+  "expression": "soft, lowered gaze with a faint, kind smile",
+  "face": "dragon head with matt dusk-blue scales, a paler blue broad muzzle and throat, broad horns curving up like a crescent moon, no head hair: smooth scales over his crown, tender pale green eyes under a heavy calm brow, strong square jaw",
+  "body": "bara",
+  "bodyText": "towering bara build with a huge scaled chest, sculpted abs and massive shoulders, matt dusk-blue scales, pale mint chest and belly scales with a soft inner glow, long thick tail",
+  "mark": "",
+  "heightCm": 198,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with trousers",
+  "clothes": "long strips of white gauze wound round his left arm and shoulder with one loose trailing end, bare scaled chest and abs, loose dusk-blue half-trousers gathered below the knee on a folded white gauze waistband, bare clawed feet",
+  "palette": [
+   [
+    "gauze white",
+    "#f6f6f9"
+   ],
+   [
+    "trouser dusk",
+    "#57659c"
+   ],
+   [
+    "soul glow",
+    "#bff0e0"
+   ]
+  ],
+  "kit": "a handful of small glowing pale-mint spirit lights, the souls of fallen soldiers, drifting close to his gauze-wrapped arm",
+  "variant": "soldier soul lights",
+  "work": "animal handling: feeds and grooms the company's old draught horses in the stable"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-2",
+  "name": "Dragonkin ghost-scolding sexton",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A grumbling dragonkin who scolds ghosts for lingering and quietly finishes every task they left behind.",
+  "personality": "grumpy, blunt, dutiful, secretly kind",
+  "expression": "tired scowl with one brow ridge raised",
+  "face": "dragon head with matt earth-green scales, a tan blunt muzzle and chin, short thick horns chipped at the edges with moss in the grooves, no head hair: rough scales over his crown, grumpy blue eyes under jutting brow ridges, a short fringe of chin spines like a beard",
+  "body": "bear",
+  "bodyText": "big, heavy bear build with a broad scaled chest, thick arms and a solid round belly, matt earth-green scales, tan chest and belly scales, stout heavy tail",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "old knee-length sexton's coat in faded green wool with a wide turned-up collar and patched elbows, hanging open over his bare scaled chest and round belly, sleeves pushed to the forearms, dark soil-brown trousers on a broad leather belt, heavy muddy boots",
+  "palette": [
+   [
+    "sexton green",
+    "#3f5b48"
+   ],
+   [
+    "grave soil",
+    "#4f4038"
+   ],
+   [
+    "ghost blue",
+    "#a8d4e0"
+   ]
+  ],
+  "kit": "a small iron handbell and three little pale-blue household ghosts, round wisps with sheepish faces",
+  "variant": "household ghosts",
+  "work": "nature: digs, plants and weeds the vegetable beds in the farm garden"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-3",
+  "name": "Dragonkin echo scholar",
+  "archetypeFamily": "genius scientist",
+  "twist": "A brilliant, sleepless dragonkin who traps echoes of the dead in glass coils and questions them politely.",
+  "personality": "brilliant, curious, restless, polite",
+  "expression": "wide-awake, fascinated stare with a crooked smile",
+  "face": "dragon head with glossy pale grey-green scales, a white narrow muzzle and throat, wiry thin horns sweeping back in a slight wave, a wild shock of chin-length pale cream hair growing out of his crown and falling between the horns, feverish bright green eyes with dark-scaled rims, high sharp cheek ridges",
+  "body": "lean",
+  "bodyText": "lean, wiry build with a narrow waist, defined arms and a flat firm stomach, glossy pale grey-green scales, white chest and belly scales, long slim whip-like tail",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted waistcoat and shirt",
+  "clothes": "narrow smoke-blue wool waistcoat buttoned close to his waist, fitted white linen shirt with the sleeves rolled above the elbows and the collar undone, slim smoke-blue trousers, leather belt hung with small green glass coils, buckled ankle boots",
+  "palette": [
+   [
+    "smoke blue",
+    "#5d7288"
+   ],
+   [
+    "coil green",
+    "#63d9a0"
+   ],
+   [
+    "shirt white",
+    "#f6f4ef"
+   ]
+  ],
+  "kit": "a hand-sized spiral coil of blown glass in a brass frame, with a green spirit echo glowing inside",
+  "variant": "spirit-catching glass coil",
+  "work": "alchemy: distils lamp oils and sleeping draughts in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-4",
+  "name": "Dragonkin spirit-doll carver",
+  "archetypeFamily": "craftsman",
+  "twist": "A patient dragonkin doll carver whose wooden figures give wandering spirits a good home.",
+  "personality": "patient, steady, warm, proud of his craft",
+  "expression": "calm, absorbed look with a small contented smile",
+  "face": "dragon head with matt pine-brown scales, a cream rounded muzzle and chin, smooth thick horns swept back and carved with simple spiral grooves, no head hair: smooth scales over his crown, patient teal eyes, a broad nose and laugh lines at the eyes",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, powerful carver's shoulders and forearms, matt pine-brown scales, cream chest and belly scales, thick tail with a blunt tip",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a short apron",
+  "clothes": "short apron of overlapping pine-wood shingles slung low on his hips under his bare round belly, close-fitting teal work shorts beneath it, bare scaled chest, wide bracers of carved red wooden beads on both forearms, plain rope sandals",
+  "palette": [
+   [
+    "carver pine",
+    "#d5a76a"
+   ],
+   [
+    "bead red",
+    "#bf3b3b"
+   ],
+   [
+    "spirit teal",
+    "#2aa198"
+   ]
+  ],
+  "kit": "three palm-sized carved wooden animal dolls lit from within by teal spirit light, and a short whittling knife",
+  "variant": "carved spirit dolls",
+  "work": "crafting: carves bowls, spoons and tool handles in the woodworking shop"
+ }
+]

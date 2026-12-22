@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-1",
+  "name": "Korean court-flutist thrall",
+  "archetypeFamily": "sweetheart",
+  "twist": "A tender Korean bamboo flute player whose soft songs always turn back toward her home.",
+  "personality": "tender, wistful, gentle, faithful",
+  "expression": "a soft, faraway smile with longing eyes",
+  "face": "a Korean woman's adult face with fair skin, a smooth oval shape, single-lidded light brown eyes, straight soft brows, a small straight nose and full rose-pink lips; long straight black hair falling loose past her shoulders, with one thin braid at the side tied with a dull blue ribbon",
+  "body": "slender",
+  "bodyText": "tall and willowy, fair skin, long neck, narrow waist, long legs, light muscle",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "court musician's robe",
+  "clothes": "a long faded rose court musician's robe, high-waisted and falling straight to the ankles, with a crossed rice-white collar, wide sleeves mended in paler rose thread, a narrow dull blue chest tie and worn white cloth socks; only her neck and hands show",
+  "palette": [
+   [
+    "faded rose",
+    "#c08f8f"
+   ],
+   [
+    "rice white",
+    "#e7dfcd"
+   ],
+   [
+    "dull blue",
+    "#64779a"
+   ]
+  ],
+  "kit": "a long bamboo flute with dark finger holes",
+  "variant": "bamboo flute",
+  "work": "Artistry: plays slow flute music for the evening audience at the performance hall",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Longing",
+  "before": "A flute player in a royal court orchestra",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin hemp cord collar is knotted loosely round her neck, with nothing hanging from it.",
+  "jobPiece": "a long bamboo flute",
+  "keepsake": "a folded paper fan painted with dull blue hills, tucked into her chest tie"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-2",
+  "name": "Japanese travelling-musician thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "A carefree Japanese travelling shamisen player who finds an audience and a friend in every yard.",
+  "personality": "carefree, friendly, warm, adaptable",
+  "expression": "a wide, easy grin with bright eyes",
+  "face": "a Japanese woman's adult face with golden tan skin, a soft heart shape with a firm chin, bright green almond eyes, lightly arched auburn brows, a short rounded nose and a wide, smiling mouth; thick auburn hair in a loose low side tail over one shoulder, with wisps slipping free at her temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, golden tan skin, full bust, clear waist, round hips, firm walker's legs",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a road-dust tan travel tunic with frayed half sleeves, falling open at the collar over a faded moss chest wrap, belted with a washed red cloth strip above a short frayed moss skirt over tan undershorts, and worn straw sandals; her collarbones, cleavage and legs show",
+  "palette": [
+   [
+    "road-dust tan",
+    "#b39b78"
+   ],
+   [
+    "faded moss",
+    "#7b8459"
+   ],
+   [
+    "washed red",
+    "#a4564a"
+   ]
+  ],
+  "kit": "a worn shamisen with a square body and long neck, with a broad wooden plectrum",
+  "variant": "worn shamisen",
+  "work": "Artistry: plays lively shamisen songs for the crowd at the performance hall",
+  "heritage": "japanese",
+  "skin": "golden tan",
+  "dress": "eastern",
+  "disposition": "Cheerful survivor",
+  "before": "A shamisen player who walked between market towns",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a worn shamisen",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-3",
+  "name": "Chinese stage-magician thrall",
+  "archetypeFamily": "trickster",
+  "twist": "A quick-fingered Chinese stage magician who amuses the whole yard and studies every lock nearby.",
+  "personality": "clever, playful, watchful, patient",
+  "expression": "a sly half-smile with one brow raised",
+  "face": "a Chinese woman's adult face with fair skin, high sharp cheekbones, a pointed chin, narrow upturned golden eyes, thin angled brows, a slim straight nose and a thin curving mouth; black hair in an uneven bob, jaw-length on one side and longer on the other, its ends tipped teal",
+  "body": "slender",
+  "bodyText": "lean and long-limbed, fair skin, narrow waist, slim hips, light muscle, long nimble fingers",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted doublet and breeches",
+  "clothes": "a faded black silk doublet with peacock teal side panels, cut close from its high collar to the hip, with a row of tarnished silver buttons and scuffed cuffs, tight faded black trousers with teal patches at the knees, and flat worn cloth boots; fully covered, every line of her figure showing",
+  "palette": [
+   [
+    "faded black",
+    "#3d3b42"
+   ],
+   [
+    "peacock teal",
+    "#3e7a7c"
+   ],
+   [
+    "tarnished silver",
+    "#a3a3a0"
+   ]
+  ],
+  "kit": "three large linked brass rings",
+  "variant": "linked brass rings",
+  "work": "Artistry: performs sleight-of-hand and ring tricks for the crowd at the performance hall",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Schemer",
+  "before": "A stage magician in a touring theatre",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A plain rough iron cuff sits on each wrist, the two cuffs unjoined, with no chain.",
+  "jobPiece": "three linked brass rings",
+  "keepsake": "a tarnished silver trick coin with blank faces"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-4",
+  "name": "Japanese mask-dancer thrall",
+  "archetypeFamily": "femme fatale",
+  "twist": "An alluring Japanese mask dancer who holds a room still and makes each guest feel chosen.",
+  "personality": "alluring, poised, attentive, confident",
+  "expression": "a slow, knowing smile under lowered lashes",
+  "face": "a Japanese woman's mature adult face with pale skin, a long elegant oval shape, heavy-lidded crimson-brown eyes with long lashes, fine dark brows, a high-bridged nose and full deep-red lips; sleek wine-red hair falling straight to her hips from a centre parting",
+  "body": "voluptuous",
+  "bodyText": "tall and voluptuous, pale smooth shoulders and back, a very full bust, wide hips, soft strong thighs",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder kimono with a bare back and front slit",
+  "clothes": "a faded vermilion dancing kimono worn below the shoulders and low at the back, held by a structured smoke-black bodice band and a wide black sash, with long scuffed sleeves lined in ivory and a floor-length skirt split at the front to mid-thigh, its hem frayed; her shoulders, upper back, cleavage and one leg show",
+  "palette": [
+   [
+    "faded vermilion",
+    "#b44f3c"
+   ],
+   [
+    "smoke black",
+    "#3c3437"
+   ],
+   [
+    "ivory",
+    "#e3d7c0"
+   ]
+  ],
+  "kit": "a white fox dancing mask with thin red markings",
+  "variant": "fox dancing mask",
+  "work": "Artistry: performs slow masked dances for guests at the performance hall",
+  "heritage": "japanese",
+  "skin": "pale",
+  "dress": "eastern",
+  "disposition": "Charmer",
+  "before": "The leading mask dancer of a city theatre",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A slim dark iron manacle on each wrist, joined by one long slack chain, and a thin hammered iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a white fox dancing mask",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-5",
+  "name": "Chinese war-drummer thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A weathered Chinese war drummer who plays slow work songs and keeps her memories to herself.",
+  "personality": "quiet, steady, weary, dependable",
+  "expression": "a tired, level gaze with closed lips",
+  "face": "a Chinese woman's mature adult face with light tan, sun-weathered skin, broad cheekbones, a strong square jaw, tired brown eyes with faint lines at the corners, thick straight brows, a broad low-bridged nose and full, set lips; dark brown hair streaked with grey, in a loose braid down her back with strands falling by her cheeks",
+  "body": "curvy",
+  "bodyText": "a sturdy hourglass figure, light tan skin, full bust, clear waist, round hips, firm drummer's shoulders and forearms",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a dark olive soldier's shift with its sleeves cut away, bound snugly from waist to ribs with bandage-linen strips, its frayed hem ending above the knee over short olive breeches, with a dried-red patch at one hip and linen foot wraps; her arms, shoulders and lower legs show",
+  "palette": [
+   [
+    "dark olive",
+    "#5c5d42"
+   ],
+   [
+    "bandage linen",
+    "#cbbd9f"
+   ],
+   [
+    "dried red",
+    "#7d453c"
+   ]
+  ],
+  "kit": "a pair of heavy wooden drumsticks with rounded ends",
+  "variant": "heavy drumsticks",
+  "work": "Artistry: drums slow work songs and dance rhythms at the performance hall",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Enduring",
+  "before": "A war drummer who marched with the infantry",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron fetter on each ankle, joined by a short dark chain, and a broad rough-hide collar tied with cord, its front smooth and plain all the way round.",
+  "jobPiece": "a pair of heavy drumsticks",
+  "keepsake": "a frayed dried-red drumstick cord tied round one wrist"
+ }
+]

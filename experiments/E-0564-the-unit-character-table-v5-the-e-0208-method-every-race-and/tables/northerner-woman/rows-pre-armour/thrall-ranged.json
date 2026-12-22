@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-1",
+  "name": "Slavic palace-musketeer thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A flawless Slavic palace musketeer who fires exactly on command and returns to perfect stillness.",
+  "personality": "composed, precise, obedient, quiet",
+  "expression": "still and cool, level gaze, lips closed",
+  "face": "a Slavic face with fair, even skin, high wide cheekbones, a straight slim nose and a smooth narrow jaw; dark blond hair combed into a smooth low tail tied with a black ribbon; cool green eyes under straight brows",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, fair even skin on the neck and hands",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted cavalry dolman",
+  "clothes": "a faded emerald guard's dolman buttoned to the throat and cut close to the waist, rows of dulled gold cords across the front with a few frayed ends, tight worn-white breeches patched at one knee, scuffed tall black boots",
+  "palette": [
+   [
+    "faded emerald",
+    "#2F6B52"
+   ],
+   [
+    "dulled gold",
+    "#AE9350"
+   ],
+   [
+    "worn white",
+    "#DAD6CA"
+   ]
+  ],
+  "kit": "a long flintlock musket with a dark walnut stock and worn brass fittings",
+  "variant": "long musket",
+  "work": "Ranged: gladiator drills, volley shooting and reloading on command for the arena",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Perfectly trained",
+  "before": "A musketeer of a fallen palace guard",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A broad flat collar of rough dark iron sits over the neck of her jacket, its front smooth and plain all the way round.",
+  "jobPiece": "her long flintlock musket",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-2",
+  "name": "Nordic sling-staff fighter thrall",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A fiery Nordic sling-staff fighter who hurls stones and shouts her challenge to the stands.",
+  "personality": "fierce, proud, loud, stubborn, brave",
+  "expression": "a hot glare with bared teeth, brows drawn hard together",
+  "face": "a Nordic face with flushed fair skin and dense freckles over the nose and cheeks, broad cheekbones, a short strong nose and a firm chin; bright scarlet-copper hair in a spiky shoulder-length mane; burning blue eyes under thick copper brows",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, firm throwing arms, flushed fair skin with freckled shoulders, arms and thighs",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a ripped tunic of dull flame-orange wool torn open to the sternum over a stone-grey cloth chest band, one long ragged sleeve and one bare arm, a dark brown cloth belt, a short frayed skirt split to mid-thigh over dark brown shorts, grey foot wraps",
+  "palette": [
+   [
+    "dull flame",
+    "#BC6238"
+   ],
+   [
+    "stone grey",
+    "#8A8780"
+   ],
+   [
+    "dark brown",
+    "#4B3A30"
+   ]
+  ],
+  "kit": "a sling-staff of pale ash wood with a cord sling at its tip, shoulder-high, and a belt pouch of round stones",
+  "variant": "sling-staff",
+  "work": "Ranged: gladiator drills, hurling stones at shields and targets for the arena",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Defiant",
+  "before": "A hill-fort defender who refused to surrender",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "One rough dark iron chain runs taut over her left shoulder, across her chest and under her right arm to close at the back, with a riveted iron collar round her neck and an iron cuff on each wrist, a short broken chain hanging from the right cuff.",
+  "jobPiece": "her sling-staff and stone pouch",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-3",
+  "name": "Slavic throwing-stick fighter thrall",
+  "archetypeFamily": "airhead",
+  "twist": "A sunny Slavic throwing-stick fighter who waves to the stands and delights in every lucky hit.",
+  "personality": "sunny, carefree, friendly, easily delighted",
+  "expression": "a wide bright smile, eyes open and shining",
+  "face": "a Slavic face with fair, sun-warmed skin, softly rounded cheekbones, a small upturned nose and full smiling lips; pale peach-blond hair, long and straight, held back by a flower-print cloth headband; wide blue-green eyes with light lashes",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, fair sun-warmed skin on the bare shoulders, midriff and legs",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with a short skirt",
+  "clothes": "a faded turquoise sleeveless vest top knotted at the front above a bare midriff, a short peach skirt with a scalloped hem over snug turquoise shorts, faded and mended at the seams, driftwood-brown wrist wraps with small tassels, worn flat sandals",
+  "palette": [
+   [
+    "faded turquoise",
+    "#5DA3A0"
+   ],
+   [
+    "peach",
+    "#DBAA88"
+   ],
+   [
+    "driftwood brown",
+    "#80674F"
+   ]
+  ],
+  "kit": "a broad curved wooden throwing stick with plain painted bands",
+  "variant": "curved throwing stick",
+  "work": "Ranged: gladiator drills, throwing at moving targets for the arena",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "southern",
+  "disposition": "Cheerful survivor",
+  "before": "A fowler who hunted ducks along the river",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin anklet of braided rawhide is tied round her left ankle.",
+  "jobPiece": "her curved throwing stick",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-4",
+  "name": "Nordic arena-crossbow fighter thrall",
+  "archetypeFamily": "hero worshipper",
+  "twist": "An eager Nordic crossbow fighter who follows the arena champion's example and obeys her without doubt.",
+  "personality": "eager, loyal, admiring, hard-working",
+  "expression": "bright and attentive, a keen, hopeful smile",
+  "face": "a Nordic face with fair skin, a strong clean jaw, high cheekbones, a straight nose and a light flush of eagerness; light ash hair in a short bob with one narrow braid beside the left cheek; shining blue eyes under pale arched brows",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, defined arms and strong thighs, fair skin on the bare right arm",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "armored",
+  "clothingSubtype": "breastplate with one pauldron",
+  "clothes": "a dented copper-toned breastplate over a sleeveless oat linen undershirt, a single matching pauldron strapped on the left shoulder, faded purple padded shorts to mid-thigh, darned faded purple hose, battered brown ankle boots",
+  "palette": [
+   [
+    "dull copper",
+    "#A06746"
+   ],
+   [
+    "faded purple",
+    "#665080"
+   ],
+   [
+    "oat",
+    "#CDBF9E"
+   ]
+  ],
+  "kit": "a wooden repeating crossbow with a long cocking lever and a box of short bolts on top",
+  "variant": "repeating-lever crossbow",
+  "work": "Ranged: gladiator drills, rapid shooting and reloading for the arena",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Blind loyalty",
+  "before": "A town crossbow guard who admired famous gladiators",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff closes round each wrist, the two joined by one long chain with plenty of slack, and a flat rough hide collar sits round her neck.",
+  "jobPiece": "her repeating crossbow",
+  "keepsake": "the champion's faded purple ribbon favour, tied round her bare right upper arm"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-5",
+  "name": "Slavic hand-cannon fighter thrall",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A grand Slavic hand-cannon fighter who declares that thunder itself answers to her name.",
+  "personality": "theatrical, proud, bold, sincere",
+  "expression": "an imperious stare with a grand, knowing half-smile",
+  "face": "a Slavic face with pale skin, high sharp cheekbones, a long elegant nose and a pointed chin; long white-silver hair, its ends dipped dark as soot; one blue eye and one green eye under dramatic dark brows",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, pale skin on the face and hands",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long scorched navy cloak-coat pieced from old blankets, closed down the front and falling to the ankles, a jagged layered mantle over the shoulders, gunpowder-grey cloth strips wound round its high collar, dull brass-yellow cord ties, grey trousers and worn black boots at the hem",
+  "palette": [
+   [
+    "scorched navy",
+    "#343E58"
+   ],
+   [
+    "gunpowder grey",
+    "#716F70"
+   ],
+   [
+    "dull brass yellow",
+    "#AD9142"
+   ]
+  ],
+  "kit": "a short, wide-mouthed brass hand cannon with a dark wooden grip and a small powder horn",
+  "variant": "brass hand cannon",
+  "work": "Ranged: gladiator drills, loading and firing the hand cannon for the arena",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Dramatic",
+  "before": "A fortress gunner who fired the great cannons",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "her brass hand cannon",
+  "keepsake": ""
+ }
+]

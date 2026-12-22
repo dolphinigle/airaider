@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-1",
+  "name": "Catkin wall-sentry arbalester",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent catkin wall sentry who loads, waits and has never missed a night watch.",
+  "personality": "silent, patient, dutiful, steadfast",
+  "expression": "calm, level stare, mouth closed",
+  "face": "a broad lynx face with steel-grey fur, a pale silver muzzle and a thick white-tipped cheek ruff; long black ear tufts, dark lines from the eye corners, a wide charcoal nose, heavy brows and watchful orange eyes; short sleek fur over his crown, no head hair",
+  "body": "bear",
+  "bodyText": "big bear furry build, thick heavy chest and solid round belly, massive shoulders and forearms, steel-grey fur with a pale silver furry chest and faint darker flecks on the arms, short bobbed black-tipped tail",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "lamellar",
+  "clothes": "thick lacquer-red lamellar cuirass laced in pale-sky cord over his broad chest and belly, heavy square lacquer-red shoulder boards, plain tower-blue quilted skirt guard to the knee, dark padded sleeves, lamellar forearm guards and sturdy dark boots, head bare",
+  "palette": [
+   [
+    "lacquer red",
+    "#9c1f2e"
+   ],
+   [
+    "pale sky",
+    "#a8dcf4"
+   ],
+   [
+    "tower blue",
+    "#1c2f52"
+   ]
+  ],
+  "kit": "a big windlass crossbow with a cranked winding handle, a tall plain dark-blue standing shield and a hip quiver of thick bolts",
+  "variant": "windlass with standing shield",
+  "work": "mining: cuts and loads stone blocks at the quarry"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-2",
+  "name": "Catkin arbalest contract hunter",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold catkin contract hunter who names his price once and leaves without goodbyes.",
+  "personality": "cold, professional, blunt, solitary",
+  "expression": "cold, narrowed look, lips flat",
+  "face": "a lean, handsome puma face with dry tan fur, a creamy white muzzle edged in dark brown, a long straight nose and a sharp jaw; long dark brown hair falling loose past his shoulders, rounded ears, narrowed green eyes, the left one half-closed by an old healed scar running from brow to cheek",
+  "body": "hunk",
+  "bodyText": "tall hunk furry build, wide shoulders, firm chest and narrow waist, long strong legs, dry tan fur with a creamy white furry chest, long dark-tipped tail",
+  "mark": "eye: the left eye half-closed by an old healed scar from brow to cheek",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long duster cloak",
+  "clothes": "long loose sand-grey duster cloak falling to the ankles with a split shoulder cape, low wide-brimmed sand-grey hat with openings for his ears, deep dark-wine scarf wrapped high around the neck, plain gun-blue tunic and loose trousers, dark gloves and worn riding boots",
+  "palette": [
+   [
+    "sand grey",
+    "#a8a08c"
+   ],
+   [
+    "dark wine",
+    "#4a1726"
+   ],
+   [
+    "gun blue",
+    "#42586e"
+   ]
+  ],
+  "kit": "a heavy black arbalest with a thick steel bow, a belt hook for drawing it and a flat leather case of black bolts",
+  "variant": "heavy black arbalest",
+  "work": "animal handling: breaks in and feeds the stable's difficult horses"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-3",
+  "name": "Catkin crossbow recruit",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A hard-working catkin recruit who polishes his crossbow daily and counts each hit proudly.",
+  "personality": "hard-working, eager, honest, proud",
+  "expression": "bright, proud smile, chin up",
+  "face": "a strong, fresh adult tabby face with sandy brown fur, darker brown stripes on the brow and cheeks, a cream muzzle and chin, a square jaw and a brick-pink nose; a spiked dark brown head tuft growing out of his crown fur, upright ears and wide, proud yellow eyes",
+  "body": "bara",
+  "bodyText": "powerful bara furry build, huge chest, sculpted abs, thick arms and thighs, sandy brown fur with dark tabby bars on the arms and a cream furry chest, striped tail",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted quilted jacket",
+  "clothes": "tight turquoise quilted jacket buttoned to a short stand collar, stretched over his big chest and upper arms and cut off at the waist, wide recruit-orange bolt-belt, fitted spruce-grey trousers, recruit-orange cuffs and neatly polished brown ankle boots",
+  "palette": [
+   [
+    "turquoise",
+    "#25b8c8"
+   ],
+   [
+    "recruit orange",
+    "#f08a2a"
+   ],
+   [
+    "spruce grey",
+    "#4d5f5a"
+   ]
+  ],
+  "kit": "a light, brightly polished wooden crossbow with an iron foot stirrup, short bolts with turquoise feathers and a polishing cloth",
+  "variant": "light stirrup crossbow",
+  "work": "athletics: saws and stacks logs in the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-4",
+  "name": "Catkin repeating-crossbow merrymaker",
+  "archetypeFamily": "genki",
+  "twist": "A jolly, bouncing catkin who fires whistling bolts and cheers loudest for his friends.",
+  "personality": "jolly, loud, energetic, loyal",
+  "expression": "wide open-mouthed laugh, eyes bright",
+  "face": "a round, cheerful ginger cat face with bright orange fur, soft darker stripes on the forehead, a cream muzzle and full cream cheeks; a wild mop of deep ginger curls growing out of his crown fur between wide ears, a pink nose, thick lively brows and laughing green eyes",
+  "body": "musclegut",
+  "bodyText": "stocky musclegut furry build, big muscles with a big round belly, thick arms and sturdy thighs, bright ginger fur with a cream furry chest and belly, fluffy ringed tail",
+  "mark": "",
+  "heightCm": 173,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "mesh panels",
+  "clothes": "sleeveless lime-zest top of wide-knotted cord mesh showing his cream chest and round belly through the gaps, snug navy wool trousers, plain navy belt with nothing hanging from it, sunset-pink and navy striped arm bands, short soft navy boots with pink cuffs",
+  "palette": [
+   [
+    "lime zest",
+    "#bfe03c"
+   ],
+   [
+    "navy",
+    "#1f3564"
+   ],
+   [
+    "sunset pink",
+    "#ff8f8a"
+   ]
+  ],
+  "kit": "a wooden repeating crossbow with a top-mounted bolt box and lever, loaded with pink-feathered whistling bolts",
+  "variant": "repeating crossbow",
+  "work": "animal handling: milks the goats and feeds the hens in the barn",
+  "lowerGarment": "snug navy wool trousers"
+ }
+]

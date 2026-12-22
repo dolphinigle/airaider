@@ -1,0 +1,230 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-1",
+  "name": "Orc tomb-gate guard thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A resolute orc tomb-gate guard whose stone-lion spirit protects whoever his master names.",
+  "personality": "resolute, silent, loyal, steady",
+  "expression": "level, unmoving stare, firm closed mouth",
+  "face": "a strong, square adult orc face with stone-grey green skin, solid squared tusks, a straight broad nose and a clean heavy jaw; long black hair bound in a straight column down his back; straight black brows over unmoving bronze eyes",
+  "body": "bara",
+  "bodyText": "towering bara build, huge square shoulders, thick chest and sculpted abs, heavy arms, smooth stone-grey green skin",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "a padded shirt straining over the arms and chest",
+  "clothes": "faded granite-blue padded guard tunic stretched tight over the chest and arms, high collar, tight sleeves with patched sandstone elbows, scuffed aged-bronze buckles down one side, fitted sandstone trousers, battered hide greaves, worn boots",
+  "palette": [
+   [
+    "granite blue",
+    "#5f6d7d"
+   ],
+   [
+    "sandstone",
+    "#b89d78"
+   ],
+   [
+    "aged bronze",
+    "#86704a"
+   ]
+  ],
+  "kit": "a fist-sized carved stone-lion seal, with a grey stone-lion spirit the size of a large dog at his side",
+  "variant": "stone-lion seal",
+  "work": "Spirit: gladiator drills, training his stone-lion spirit to guard and block for the arena",
+  "disposition": "Blind loyalty",
+  "before": "A guard at the gate of an old royal tomb",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "carved stone-lion seal",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-2",
+  "name": "Orc beekeeper thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A soft-hearted orc beekeeper whose golden bee spirits hum around him and calm every bout.",
+  "personality": "gentle, patient, soft-hearted, obedient",
+  "expression": "soft, sleepy smile with warm eyes",
+  "face": "a broad, kind adult orc face with warm pear-green skin, soft short tusks, a wide rounded nose and full cheeks; fuzzy light-brown hair and a thick fuzzy light-brown beard; sweet honey-brown eyes with smile lines",
+  "body": "bear",
+  "bodyText": "big, heavy bear build, wide soft chest and solid belly, thick strong arms, warm pear-green skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "round, roomy honey-grey sacking tunic to the shins with a wide neckline and wide elbow-length sleeves, big pollen-yellow patches at the hem and one shoulder, a braided straw-brown belt, bare feet",
+  "palette": [
+   [
+    "honey grey",
+    "#b0a07c"
+   ],
+   [
+    "pollen yellow",
+    "#cfa944"
+   ],
+   [
+    "straw brown",
+    "#846745"
+   ]
+  ],
+  "kit": "a small woven straw hive lantern glowing gold, with a few golden bee spirits humming around it",
+  "variant": "woven hive lantern",
+  "work": "Spirit: gladiator drills, guiding his bee spirits to surround and slow a sparring partner",
+  "disposition": "Docile",
+  "before": "A beekeeper with hives beside a village orchard",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A pair of rawhide cuffs tied with cord, one on each wrist and not joined.",
+  "jobPiece": "small woven hive lantern",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-3",
+  "name": "Orc war-shaman thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A hollow, quiet orc war shaman whose grey raven spirit still follows him through every bout.",
+  "personality": "hollow, quiet, obedient, numb",
+  "expression": "an empty, far-off stare, mouth slack and still",
+  "face": "a broad, heavy-boned adult orc face with dusky slate-green skin, a thick low brow, a wide flat-bridged nose and a blunt square jaw under rough black stubble; chipped, uneven tusks; ragged black hair falling over the brow to the eyes; the left eye scarred shut by an old slash, the right eye dull dark brown",
+  "body": "bara",
+  "bodyText": "sculpted heavy muscle, a broad deep chest, hard abs and thick arms, dusky slate-green skin",
+  "mark": "eye: left eye scarred shut by an old slash",
+  "heightCm": 192,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "side-open tabard over bare flanks",
+  "clothes": "a scuffed, faded ash-blue wool shaman's tabard cut short at the waist, hanging front and back and open down both sides to bare his flanks and ribs, patched at one shoulder, frayed raven-black stitching at the hem, fitted dull-brown wool breeches worn thin at the knees, a plain raven-black cord belt with nothing hanging from it, bare feet",
+  "palette": [
+   [
+    "faded ash blue",
+    "#6f7f8e"
+   ],
+   [
+    "dull brown",
+    "#5b4a3d"
+   ],
+   [
+    "raven black",
+    "#2a2a2f"
+   ]
+  ],
+  "kit": "a small fan of black raven feathers bound with cord, with a grey raven spirit of soft smoke-grey light",
+  "variant": "feather fan and raven spirit",
+  "work": "Spirit: fights for show in the arena as a gladiator, his raven spirit at his side",
+  "disposition": "Broken will",
+  "before": "A war shaman who read omens for a warband",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "rough dark iron manacles on both thick wrists, joined by a long slack chain hanging in a low loop, no collar",
+  "jobPiece": "a small fan of black raven feathers",
+  "keepsake": "a single black raven feather on a cord at his neck",
+  "lowerGarment": "fitted dull-brown wool breeches worn thin at the knees"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-4",
+  "name": "Orc fox-shaman thrall",
+  "archetypeFamily": "earnest rookie",
+  "twist": "An eager young adult orc shaman whose small fox spirit fights beside him in the arena.",
+  "personality": "eager, hopeful, hard-working, quick",
+  "expression": "eyes wide and keen, a hopeful half-smile",
+  "face": "a narrow, angular young adult orc face with bright leaf-green skin, a long straight nose, sharp cheekbones and a smooth pointed chin, a scatter of darker green freckles over the nose; short new tusks; spiky black hair standing up from the crown, a russet fox-fur tuft tied into one side; wide eager amber eyes",
+  "body": "hunk",
+  "bodyText": "broad shoulders, a firm muscled chest and a narrow waist, long strong limbs, bright leaf-green skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug sleeveless moss-grey linen tunic wrapped across the chest and belted at the waist with braided pale grass cord, its frayed hem at mid-thigh, close moss-grey cloth wraps bound round the calves and shins, bare feet; his shoulders and arms show",
+  "palette": [
+   [
+    "moss grey",
+    "#7d8270"
+   ],
+   [
+    "grass cord",
+    "#b5a27a"
+   ],
+   [
+    "fox russet",
+    "#a0613e"
+   ]
+  ],
+  "kit": "a painted wooden spirit drum with a short drumstick, with a small russet fox spirit of glowing amber light",
+  "variant": "spirit drum and fox spirit",
+  "work": "Spirit: fights for show in the arena as a gladiator, his fox spirit beside him",
+  "disposition": "Earnest worker",
+  "before": "A village drummer apprenticed to a fox shaman",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "a thin cord collar round his neck strung with one blank wooden bead",
+  "jobPiece": "a painted wooden spirit drum",
+  "keepsake": "a russet fox-fur tuft tied in his hair",
+  "lowerGarment": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-5",
+  "name": "Orc volcano-priest thrall",
+  "archetypeFamily": "zealot",
+  "twist": "A burning-hearted orc volcano priest whose ember hawk spirit carries his unshaken prayers.",
+  "personality": "fervent, unbending, proud, enduring",
+  "expression": "burning, intense gaze with a set jaw",
+  "face": "a sharp, striking adult orc face with volcanic dark-olive skin, ash-whitened tusks, a strong straight nose and hard cheekbones; a smooth bald head and a narrow black chin braid; angled black brows over glowing ember-orange eyes",
+  "body": "hunk",
+  "bodyText": "athletic hunk build, broad bare chest, carved abs, strong thighs, volcanic dark-olive skin with a sheen of sweat",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "fitted ash-white linen loincloth knotted at the hips, with singed ember-orange edges, a soot-dark cord belt with nothing hanging from it, bare chest, bare legs and bare feet",
+  "lowerGarment": "fitted ash-white linen loincloth knotted at the hips",
+  "palette": [
+   [
+    "ash white",
+    "#cfc8bb"
+   ],
+   [
+    "soot",
+    "#3d3735"
+   ],
+   [
+    "ember orange",
+    "#c2693a"
+   ]
+  ],
+  "kit": "a small smoking clay censer on a short cord, with an ember hawk spirit of glowing orange fire above it",
+  "variant": "smoking clay censer",
+  "work": "Spirit: gladiator drills, sending his ember hawk spirit to dive at practice targets",
+  "disposition": "Enduring",
+  "before": "A priest who kept the fire shrine of a volcano",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A thick wooden wrist stock holds both wrists in front of his bare chest, his forearms flexed against it, and a broad flat iron collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "smoking clay censer",
+  "keepsake": ""
+ }
+]

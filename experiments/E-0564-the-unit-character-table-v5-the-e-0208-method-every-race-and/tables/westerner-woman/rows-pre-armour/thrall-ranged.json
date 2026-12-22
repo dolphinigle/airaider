@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-1",
+  "name": "European pit-archer thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A distant European pit archer who waits without a word and always hits where she aims.",
+  "personality": "cold, silent, patient, precise",
+  "expression": "blank and level, lips closed, a cool steady stare",
+  "face": "a European face with smooth porcelain skin, a slim oval shape, a straight narrow nose and thin, finely drawn brows; narrow, quiet silver-blue eyes; long dark brown hair in a smooth low tail, a long fringe falling over one eye",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle in the shoulders and arms, porcelain-fair skin on the bare midriff and back",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a cold-grey cloth top of two broad strips crossed over the chest and knotted behind the neck, midriff and one arm bare, the other arm wound in a pale sage cloth wrap from knuckles to shoulder; a short ragged faded-black skirt split at both sides over close knee-length grey breeches, calves bare, flat cloth shoes",
+  "palette": [
+   [
+    "cold grey",
+    "#868c90"
+   ],
+   [
+    "faded black",
+    "#45464a"
+   ],
+   [
+    "pale sage",
+    "#a6ae98"
+   ]
+  ],
+  "kit": "a plain dark-wood recurve bow with a grey cloth grip, and a slim hide quiver of grey-fletched arrows at the hip",
+  "variant": "recurve bow",
+  "work": "Ranged: archery bouts and target drills",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Cold",
+  "before": "A pit archer who won her matches in silence",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron fetter sits on each ankle, the two joined by a short iron chain, and a thin hammered iron collar rings her neck, its front smooth and plain all the way round.",
+  "jobPiece": "recurve bow",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-2",
+  "name": "European ship's-marine thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grave European ship's marine who lost her crew in a sea battle and still keeps watch.",
+  "personality": "grave, watchful, enduring, loyal",
+  "expression": "tired and steady, a distant look, mouth set firm",
+  "face": "a European face with pale, sea-weathered skin, a strong straight nose, a broad jaw and a full, unsmiling mouth; deep-set, haunted grey eyes with tired shadows beneath; thick salt-faded auburn hair in a loose half-knot, the rest falling rough to her shoulders",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm working arms, pale skin reddened by wind at the throat and hands",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "military",
+  "clothingSubtype": "naval",
+  "clothes": "a patched bronze-brown short naval jacket ending at the waist, faded blue turned-back collar and cuffs, two buttons missing, worn open at the throat over a faded blue shirt; loose sailcloth-white trousers with mended knees, held by a broad worn hide belt, the hems tucked into scuffed low boots",
+  "palette": [
+   [
+    "bronze brown",
+    "#77603f"
+   ],
+   [
+    "sailcloth white",
+    "#cfc8b6"
+   ],
+   [
+    "faded blue",
+    "#596d80"
+   ]
+  ],
+  "kit": "a long flintlock sea musket with a salt-worn walnut stock and brass fittings, and a small powder horn on the belt",
+  "variant": "flintlock musket",
+  "work": "Ranged: musket bouts and loading drills",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Enduring",
+  "before": "A ship's marine, last survivor of her crew",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron manacle closes on each wrist, the two joined by a long dark iron chain, and a broad rawhide collar tied with cord sits round her neck.",
+  "jobPiece": "flintlock musket",
+  "keepsake": "a tarnished brass anchor button from her old crew, worn on a cord round her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-3",
+  "name": "Roman crossbow-tinkerer thrall",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A shut-in Roman crossbow tinkerer who mutters about her bolts and would rather be at her workbench.",
+  "personality": "shy, absorbed, clever, fussy, quietly proud",
+  "expression": "a shy sidelong glance, lips half-moving in a soft mutter",
+  "face": "a Roman face, an adult woman with indoor-pale fair skin, a long narrow face, a high-bridged Roman nose, straight dark brows and a small serious mouth; large hazel eyes under heavy lids; messy dark chestnut hair in a loose sagging bun stuck through with three wooden pins, wisps falling round her ears and neck",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle; pale fair skin on her bare forearms and slender wrists",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "artificer's work gown under a bib apron",
+  "clothes": "a faded loden-green artificer's work gown falling loose to the ankle, buttoned to a high collar, its long sleeves rolled to the elbow to show chalk-blue lining, the hem frayed and oil-spotted, under a scorched dark hide bib apron tied at the back with loops of small tools down the front, worn flat cloth shoes; only her forearms and ankles show",
+  "palette": [
+   [
+    "faded loden",
+    "#6a7258"
+   ],
+   [
+    "scorched hide",
+    "#6c4f3b"
+   ],
+   [
+    "chalk blue",
+    "#8aa0ad"
+   ]
+  ],
+  "kit": "a home-built repeating crossbow of patched walnut with a wooden bolt box on top and a brass crank lever",
+  "variant": "box-fed repeating crossbow",
+  "work": "Ranged: shoots for show in the arena with her repeating crossbow",
+  "heritage": "roman",
+  "skin": "pale fair",
+  "dress": "western",
+  "disposition": "Shy",
+  "before": "Apprentice who built crossbows for a legion armoury",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a repeating crossbow",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-4",
+  "name": "European crossbow-heiress thrall",
+  "archetypeFamily": "brat",
+  "twist": "A conceited European crossbow heiress who winks at the stands and never admits a lucky shot.",
+  "personality": "conceited, teasing, charming, spoiled, confident",
+  "expression": "a smug half-smile, one brow raised, eyes teasing",
+  "face": "a European face with clear cream skin, a dainty raised nose, high slim cheekbones and a smirking rosy mouth, a grown woman's polished beauty; teasing green eyes with long lashes; glossy caramel-gold hair swept to one side in a long curled tail",
+  "body": "slender",
+  "bodyText": "slim and elegant, long legs, a narrow waist, lightly toned arms, smooth cream skin at the shoulders and thighs",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "armored",
+  "clothingSubtype": "armour over clothes, hunting cuirass",
+  "clothes": "a fitted, tarnished silver hunting cuirass etched with ivy leaves, dented at one side, over a faded pink satin blouse with full sleeves torn open along the arms; a short skirt of overlapping silver tassets above worn hunter-green shorts, a strip of bare thigh, then patched hunter-green stockings and scuffed ankle boots",
+  "palette": [
+   [
+    "tarnished silver",
+    "#a3a6a8"
+   ],
+   [
+    "faded pink",
+    "#cb919b"
+   ],
+   [
+    "hunter green",
+    "#4c6650"
+   ]
+  ],
+  "kit": "an ornate light crossbow of pale walnut inlaid with silver ivy leaves, and a slim case of pink-fletched bolts at the belt",
+  "variant": "light crossbow",
+  "work": "Ranged: crossbow bouts and show-shooting drills",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Charmer",
+  "before": "The spoiled heiress of a famous crossbow maker",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A slim, dark iron cuff closes on each wrist, the two separate with no chain between them.",
+  "jobPiece": "ornate light crossbow",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-5",
+  "name": "Roman javelin-thrower thrall",
+  "archetypeFamily": "lusty",
+  "twist": "A flushed, laughing Roman javelin thrower who flirts with rivals and crowd before every throw.",
+  "personality": "flirtatious, merry, bold, warm, resilient",
+  "expression": "deeply flushed, a wide open laugh, an inviting gaze",
+  "face": "a Roman face with warm cream skin and a constant deep blush over the cheeks and nose, a proud aquiline nose, full parted lips and strong dark brows; hungry, bright hazel eyes; long loose black waves held off one temple by a low gold clasp",
+  "body": "voluptuous",
+  "bodyText": "tall and lush, a very full bust, wide hips, soft strong thighs, powerful throwing shoulders, warm cream skin flushed pink at the collarbones",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a wine-stained linen half-tunic ending at the ribs, pinned at one shoulder and fallen open over a firmly wrapped warm-linen chest band, showing cleavage and a bare midriff; a twisted dusky-orange cloth sash over a long ragged wine-coloured skirt slit to mid-thigh on one side, bare feet in flat rope sandals",
+  "palette": [
+   [
+    "wine stain",
+    "#87505a"
+   ],
+   [
+    "warm linen",
+    "#d6c2a0"
+   ],
+   [
+    "dusky orange",
+    "#b87549"
+   ]
+  ],
+  "kit": "two light ash-wood javelins with narrow iron heads and dusky-orange cord grips",
+  "variant": "paired javelins",
+  "work": "Ranged: javelin bouts and throwing drills",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Cheerful survivor",
+  "before": "A champion javelin thrower at vineyard harvest games",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "two javelins",
+  "keepsake": ""
+ }
+]

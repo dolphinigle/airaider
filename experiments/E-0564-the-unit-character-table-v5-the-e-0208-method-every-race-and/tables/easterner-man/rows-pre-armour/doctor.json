@@ -1,0 +1,204 @@
+[
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-1",
+  "name": "Chinese pulse-reading sage",
+  "archetypeFamily": "ancient sage",
+  "twist": "A patient old Chinese who reads a pulse in silence and always knows what is wrong.",
+  "personality": "patient, wise, quiet, kind",
+  "expression": "calm, knowing half-smile",
+  "face": "a Chinese face, handsome in old age, fair skin with fine lines at the eyes, high cheekbones, a long straight nose, long white brows, clear grey-brown single-lidded eyes, white hair in a high bun held by a plain wooden pin, a flowing white beard to the collarbones",
+  "body": "mature",
+  "bodyText": "a tall, upright older build, still firm and lean-muscled, fair chest and forearms, broad square shoulders, long elegant hands",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest robe",
+  "clothes": "a pale herb-green linen robe loosely crossed and open to the waist over his bare chest, wide sleeves lined in parchment cream, a broad ink-brown cloth sash, loose parchment trousers and ink-brown cloth shoes",
+  "palette": [
+   [
+    "herb green",
+    "#9dbd8b"
+   ],
+   [
+    "parchment",
+    "#efe3c3"
+   ],
+   [
+    "ink brown",
+    "#4a3a34"
+   ]
+  ],
+  "kit": "a small padded pulse cushion and a portable wooden herb chest with little plain drawers",
+  "variant": "pulse cushion",
+  "work": "Doctor: reads pulses and prescribes herbs for the sick in the infirmary",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-2",
+  "name": "Japanese bathhouse masseur",
+  "archetypeFamily": "lecher",
+  "twist": "A flirtatious Japanese bathhouse masseur who truly eases pain and admires every back he touches.",
+  "personality": "flirtatious, shameless, skilled, warm",
+  "expression": "flushed, hungry smile with heavy-lidded eyes",
+  "face": "a Japanese face, light tan skin flushed across the cheeks, heavy-lidded warm brown eyes, thick straight brows, a strong nose, full lips, a clean-shaven square jaw, damp black hair slicked back with a few wet strands loose at the temple",
+  "body": "hunk",
+  "bodyText": "a broad, muscular build, light tan skin with an oiled sheen, full chest, defined abs, strong forearms and big hands, thick thighs",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth",
+  "clothes": "a rolled white towel cloth round the neck, bare chest and bare legs, a tight steam-blue cotton loincloth on a twisted peach-pink waist cord with nothing hanging from it, peach-pink cloth wraps at the wrists, straw sandals",
+  "palette": [
+   [
+    "steam blue",
+    "#7fb2d6"
+   ],
+   [
+    "towel white",
+    "#f7f4ec"
+   ],
+   [
+    "peach skin pink",
+    "#ef9d8a"
+   ]
+  ],
+  "kit": "a ceramic bottle of massage oil and a small wooden tub of smooth hot stones",
+  "variant": "oil and hot stones",
+  "work": "Doctor: massages sore and stiff bathers in the bathhouse",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "lowerGarment": "a tight steam-blue cotton loincloth"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-3",
+  "name": "Korean infirmary physician",
+  "archetypeFamily": "kuudere",
+  "twist": "An expressionless Korean physician whose care shows only in how often he checks on patients.",
+  "personality": "cool, precise, reserved, quietly caring",
+  "expression": "blank and composed, steady gaze",
+  "face": "a Korean face, fair clear skin, a slim oval face with a fine pointed chin, a straight narrow nose, still ice-blue single-lidded eyes with pale lashes, straight thin brows, short platinum-white hair with a straight fringe",
+  "body": "slender",
+  "bodyText": "a tall, slim build with a narrow waist and long legs, light lean muscle, fair neck and fair slender wrists",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "healer's coat",
+  "clothes": "a slim pale-grey high-collared healer's coat to mid-thigh, fitted close at chest and waist, closed by a slanting row of silver leaf clasps, glacier-teal cuffs and lining, narrow silver-violet trousers, soft grey ankle boots",
+  "palette": [
+   [
+    "pale grey",
+    "#d5d9db"
+   ],
+   [
+    "glacier teal",
+    "#4c9ba0"
+   ],
+   [
+    "silver violet",
+    "#8d8ab0"
+   ]
+  ],
+  "kit": "a slim hard leather medicine case with a silver leaf latch and a pair of thin pale gloves",
+  "variant": "medicine case",
+  "work": "Doctor: makes the ward rounds and gives medicine in the infirmary",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-4",
+  "name": "Chinese bonesetter",
+  "archetypeFamily": "nice guy",
+  "twist": "A friendly Chinese bonesetter who chats through every treatment until the pain is forgotten.",
+  "personality": "friendly, talkative, easy-going, reassuring",
+  "expression": "wide, easy smile",
+  "face": "a Chinese face, light tan skin, a broad friendly face with round cheekbones, a wide straight nose, smiling brown eyes with creases at the corners, thick brows, short black curls, a trimmed black beard along a heavy jaw",
+  "body": "bara",
+  "bodyText": "a massive muscular build, light tan skin, huge rounded shoulders and arms, a heavy chest, sculpted abs, thick strong thighs",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-the-shoulder gauze pullover",
+  "clothes": "a loose hibiscus-pink gauze pullover with a very wide gathered neck fallen off both shoulders, baring his collarbones and upper chest, full elbow-length sleeves with palm-green leaf embroidery at the edges, the hem tucked flat into a plain palm-green waistband with nothing hanging from it, fitted sea-navy cotton breeches to the knee, bare calves, leather sandals",
+  "palette": [
+   [
+    "hibiscus pink",
+    "#f07aa8"
+   ],
+   [
+    "palm green",
+    "#5fb04e"
+   ],
+   [
+    "sea navy",
+    "#1f4a86"
+   ]
+  ],
+  "kit": "a bundle of bamboo splints with linen ties and a round stoppered liniment jar",
+  "variant": "bamboo splints",
+  "work": "Doctor: sets broken bones and dislocated joints in the infirmary",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "southern",
+  "lowerGarment": "fitted sea-navy cotton breeches to the knee"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-5",
+  "name": "Japanese sickroom attendant",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A faithful Japanese sickroom attendant who keeps watch every night beside his master's old soldiers.",
+  "personality": "faithful, attentive, humble, steady",
+  "expression": "quiet, devoted, gently serious",
+  "face": "a Japanese face, fair skin, a firm clean-shaven jaw, a high-bridged nose, devoted dark brown eyes under level black brows, a soft closed mouth, black hair combed smooth into a small neat topknot",
+  "body": "hunk",
+  "bodyText": "a strong, well-built figure with broad shoulders and a solid chest under the cloth, fair neck, fair muscular forearms",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "kimono and hakama",
+  "clothes": "a layered tea-brown cotton attendant's kimono closed high over a plain white under-collar, sleeves tied back with a white cord, loose willow-green hakama, white split-toed socks and straw sandals",
+  "palette": [
+   [
+    "tea brown",
+    "#7a5c41"
+   ],
+   [
+    "collar white",
+    "#f3efe6"
+   ],
+   [
+    "willow",
+    "#a7b46a"
+   ]
+  ],
+  "kit": "a wooden water basin, folded white cloths and a small paper-shaded night lamp with a blank shade",
+  "variant": "basin and lamp",
+  "work": "Doctor: nurses bedridden patients through the night in the infirmary",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ }
+]

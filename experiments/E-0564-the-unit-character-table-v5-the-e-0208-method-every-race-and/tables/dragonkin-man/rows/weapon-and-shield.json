@@ -15,7 +15,7 @@
   "mark": "",
   "heightCm": 195,
   "bulge": "none",
-  "clothingFamily": "armored",
+  "clothingFamily": "armored, heavy",
   "clothingSubtype": "full plate, black and gold royal guard",
   "clothes": "smooth, close-fitted full plate in polished black with broad gold breastplate panels and gold edging, a high closed gold collar, rounded black pauldrons, black gauntlets and greaves, a deep crimson sash tied round the base of his tail, head bare",
   "palette": [
@@ -89,7 +89,7 @@
   "mark": "",
   "heightCm": 184,
   "bulge": "none",
-  "clothingFamily": "armored",
+  "clothingFamily": "armored, heavy",
   "clothingSubtype": "polished lamellar",
   "clothes": "a waist-fitted cuirass of polished white-steel lamellar laced in neat rows of amber cord, squared white-steel pauldrons, close dark blue sleeves under steel forearm guards, short lamellar thigh guards over fitted dark blue trousers, white-steel greaves",
   "palette": [
@@ -126,10 +126,14 @@
   "mark": "",
   "heightCm": 191,
   "bulge": "large",
-  "clothingFamily": "revealing",
-  "clothingSubtype": "cropped sleeveless gambeson, belly bare",
-  "clothes": "a thick quilted mustard gambeson without sleeves, buckled shut up the front to a high padded slate-green collar and cropped straight under the chest, his big round belly and heavy arms bare, worn slate-green quilted guards on both forearms, tight brown wool trousers with slate-green knee patches, a plain leather belt with nothing hanging from it, scuffed brown boots",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "padded arming jack, sleeveless, cross-stitched in triangles",
+  "clothes": "a thick sleeveless slate-green padded arming jack cross-stitched all over in large triangles with heavy mustard cord, mended with two mustard patches, stretched over his chest and big round belly and ending at the waist, buckled shut down the front with worn brown straps to a high padded collar, his heavy arms bare, mustard quilted guards on both forearms, tight brown wool trousers, a plain leather belt with nothing hanging from it, scuffed brown boots",
   "palette": [
+   [
+    "slate green",
+    "#52665f"
+   ],
    [
     "gambeson mustard",
     "#b8912f"
@@ -137,15 +141,11 @@
    [
     "patch brown",
     "#6a4a35"
-   ],
-   [
-    "slate green",
-    "#52665f"
    ]
   ],
   "kit": "a dented steel heater shield with flaking slate-green paint, and a short-hafted iron war hammer",
   "variant": "heater shield, war hammer",
   "work": "Negotiation: trader who haggles down the price of the company's grain and supplies at the trading post",
-  "lowerGarment": "tight brown wool trousers with slate-green knee patches"
+  "lowerGarment": "tight brown wool trousers"
  }
 ]

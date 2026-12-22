@@ -1,0 +1,228 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-1",
+  "name": "Orc border-scout thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A lonely orc border scout who reads every trail and longs for the plains he guarded.",
+  "personality": "lonely, watchful, quiet, loyal",
+  "expression": "a wistful, faraway look with a faint sad smile",
+  "face": "a handsome, weathered adult orc face with dusty olive-brown skin, medium scuffed tusks, a strong straight nose and high cheekbones; long windblown brown hair, a short brown beard, distant gold-brown eyes under level brows",
+  "body": "hunk",
+  "bodyText": "tall, long-legged muscular build with broad shoulders, a firm chest and a trim waist, dusty olive-brown skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long hooded scout's cloak",
+  "clothes": "a long weather-bleached umber wool scout's cloak with a frayed hem and its hood down, over a loose grey-green tunic belted with faded prairie-gold cloth, loose umber trousers and worn soft hide boots; only his face, neck and hands show",
+  "palette": [
+   [
+    "bleached umber",
+    "#84705a"
+   ],
+   [
+    "grey green",
+    "#6f7a68"
+   ],
+   [
+    "prairie gold",
+    "#bd9b55"
+   ]
+  ],
+  "kit": "a roomy woven herb-gathering bag filled with fresh green sprigs",
+  "variant": "herb-gathering bag",
+  "work": "Survival: gathers wild healing herbs for the stores",
+  "disposition": "Longing",
+  "before": "A border scout who guarded the open plains",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a woven herb-gathering bag",
+  "keepsake": "a small braid of dried golden plains grass tied to his belt"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-2",
+  "name": "Orc salt-marsh fisher thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A calm orc salt-marsh fisher who casts his nets quietly and accepts each day's catch.",
+  "personality": "calm, patient, silent, steady",
+  "expression": "a tranquil, level gaze with relaxed closed lips",
+  "face": "a calm, strong-boned adult orc face with salt-pale teal-green skin, smooth curved tusks, a broad flat-bridged nose and a square clean-shaven jaw; a shaved scalp with one long black topknot, tranquil sea-green eyes",
+  "body": "bara",
+  "bodyText": "massive sculpted build with a huge chest, hard abs, heavy rounded shoulders and thick forearms, salt-pale teal-green skin",
+  "mark": "",
+  "heightCm": 195,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sea-grey sleeveless sackcloth tunic bound snug to his chest and waist with crossed tan net cord, tight deep-mud-brown trousers ending at the knee with frayed hems; bare arms, bare calves and bare feet",
+  "palette": [
+   [
+    "sea grey",
+    "#7b8b8d"
+   ],
+   [
+    "net cord",
+    "#b6a27a"
+   ],
+   [
+    "deep mud",
+    "#51463c"
+   ]
+  ],
+  "kit": "a round knotted casting net with small stone weights",
+  "variant": "casting net",
+  "work": "Survival: nets fish and eels for the kitchen",
+  "disposition": "Serene",
+  "before": "A salt-marsh fisher who fed his small village",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A plain broad rawhide collar sits close round his neck with one small iron ring at the front and no chain.",
+  "jobPiece": "a knotted casting net",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-3",
+  "name": "Orc wild-honey hunter thrall",
+  "archetypeFamily": "daddy",
+  "twist": "A jovial orc wild-honey hunter who teaches young gatherers and laughs off every hard day.",
+  "personality": "jovial, fatherly, patient, generous",
+  "expression": "a broad, warm grin with crinkled eyes",
+  "face": "a ruggedly handsome, broad adult orc face with sunny yellow-olive skin, big rounded tusks, full cheeks, a wide nose and laugh lines; greying chestnut curls, a bushy chestnut beard streaked with grey, merry brown eyes",
+  "body": "bear",
+  "bodyText": "big, heavy-set build with a thick chest, a solid round belly and strong heavy arms, sunny yellow-olive skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open vest, belly window",
+  "clothes": "a scuffed honey-brown hide vest hanging open over his bare chest and round belly, loose cream linen sleeves rolled to the elbow and stitched to its armholes, sturdy patched forest-green trousers and worn brown ankle boots",
+  "palette": [
+   [
+    "honey brown",
+    "#a37638"
+   ],
+   [
+    "rolled cream",
+    "#dacda9"
+   ],
+   [
+    "forest green",
+    "#4c6145"
+   ]
+  ],
+  "kit": "a smoking bark torch and a small clay honey pot with a dripping rim",
+  "variant": "torch and honey pot",
+  "work": "Survival: gathers wild honey and teaches the new gatherers",
+  "disposition": "Cheerful survivor",
+  "before": "A wild-honey hunter who trained his village's gatherers",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rope bracelet is knotted round his left wrist.",
+  "jobPiece": "a smoking bark torch and a small honey pot",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-4",
+  "name": "Orc whale-hunter thrall",
+  "archetypeFamily": "penitent",
+  "twist": "A remorseful orc whale hunter who welcomes heavy work and gathers healing herbs for strangers.",
+  "personality": "remorseful, humble, hardy toiler, kind",
+  "expression": "sorrowful eyes with a small, grateful smile",
+  "face": "a solemn, rugged adult orc face with sea-weathered slate skin, worn narrow tusks, a heavy brow, hollow cheeks and a long straight nose; a plain shaved head, a thick grey-brown beard, sorrowful dark-blue eyes",
+  "body": "bara",
+  "bodyText": "towering sculpted build with a deep broad chest, hard abs, a wide back and powerful thighs, sea-weathered slate skin",
+  "mark": "",
+  "heightCm": 198,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a coarse grey sackcloth loincloth with ragged edges, held by a thick knotted tan rope belt, and faded cold-blue cloth strips bound round his feet and ankles; his chest, arms and thighs are bare",
+  "palette": [
+   [
+    "coarse grey",
+    "#8c877d"
+   ],
+   [
+    "rope",
+    "#a98f69"
+   ],
+   [
+    "cold blue",
+    "#566a7c"
+   ]
+  ],
+  "kit": "a heavy tied bundle of healing herbs and thick earthy roots",
+  "variant": "herb and root bundle",
+  "work": "Survival: digs roots and gathers healing herbs for the infirmary",
+  "disposition": "Masochistic",
+  "before": "A whale hunter who came to regret the killing",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "middle",
+  "restraint": "His wrists are roped together with a short length of slack between them, and a rough dark iron collar round his neck has a short chain hanging from it down his bare chest.",
+  "jobPiece": "a heavy bundle of herbs and roots",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-5",
+  "name": "Orc wolf-pelt poacher thrall",
+  "archetypeFamily": "bad boy",
+  "twist": "A vicious orc wolf-pelt poacher who fights every keeper and snarls at any command.",
+  "personality": "vicious, proud, reckless, untamed",
+  "expression": "a hostile glare and a bared-teeth snarl",
+  "face": "a fierce, roughly handsome adult orc face with dark swamp-green skin, savage uneven tusks, a broad nose, sharp angry brows and a heavy clean-shaven jaw; a greasy black mohawk braided down his back, pierced ears with iron rings, hostile acid-yellow eyes",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, a thick chest, bull neck and huge arms, dark swamp-green skin",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with breeches, pelt collar",
+  "clothes": "a ragged white-grey wolf-pelt collar over his shoulders, his chest and big belly bare, tight torn black-green wool breeches with a plain belt with nothing hanging from it, and battered dried-blood-brown hide boots strapped to the knee",
+  "palette": [
+   [
+    "pelt grey",
+    "#a7a49c"
+   ],
+   [
+    "black green",
+    "#2f3d34"
+   ],
+   [
+    "dried-blood brown",
+    "#6a3a31"
+   ]
+  ],
+  "kit": "a heavy iron snare trap with toothed jaws",
+  "variant": "iron snare trap",
+  "work": "Survival: traps game and brings in the hides",
+  "disposition": "Violent",
+  "before": "A poacher who sold stolen wolf pelts",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A heavy dark iron cross-chain runs over his left shoulder and under his right arm, taut across his bare chest, with rough iron manacles on both wrists joined by a short chain and an unfastened iron bit gag hanging at his neck.",
+  "jobPiece": "an iron snare trap",
+  "keepsake": "",
+  "lowerGarment": "tight torn black-green wool breeches"
+ }
+]

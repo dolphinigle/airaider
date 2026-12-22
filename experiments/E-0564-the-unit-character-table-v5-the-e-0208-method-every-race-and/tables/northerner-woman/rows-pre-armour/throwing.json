@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-1",
+  "name": "Nordic hammer-throwing joker",
+  "archetypeFamily": "joker",
+  "twist": "A joking Nordic who throws short hammers and keeps her whole squad laughing through hard marches.",
+  "personality": "funny, warm, quick-witted, tireless, loyal",
+  "expression": "a wide, crooked grin with laughing eyes",
+  "face": "a Nordic woman's face with fair, freckled skin, broad high cheekbones, a slightly upturned nose and a wide, mobile mouth; puffy orange curls to the shoulder; crinkling blue eyes with laugh lines and thick copper brows",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; firm throwing arms; fair skin with freckles over the shoulders and forearms",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight doublet and breeches",
+  "clothes": "a tight wool doublet chequered in green and mustard cream, buttoned to a small open collar and ending at the top of the thigh, sleeves pushed to the elbow; a wide plum leather belt with hammer loops; snug plum knee breeches; mismatched wool stockings, one green and one mustard cream; sturdy plum ankle boots",
+  "palette": [
+   [
+    "chequer green",
+    "#4ca64c"
+   ],
+   [
+    "plum jam",
+    "#74244f"
+   ],
+   [
+    "mustard cream",
+    "#f0d992"
+   ]
+  ],
+  "kit": "a set of six short iron throwing hammers with ash-wood handles, carried in belt loops",
+  "variant": "short throwing hammers",
+  "work": "cooking: cooks the big stews in the kitchen and serves them out in the mess hall",
+  "heritage": "nordic",
+  "skin": "fair, freckled",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-2",
+  "name": "Nordic silver-leaf javelin thrower",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A patient Nordic javelin thrower who counts the distance silently and throws only when certain.",
+  "personality": "patient, quiet, precise, steadfast",
+  "expression": "calm and level, lips closed, eyes measuring",
+  "face": "a Nordic woman's face with pale, clear skin, a long oval shape, a straight high-bridged nose, high cheekbones and a composed mouth; long straight ash-silver hair drawn into a low tail, with two loose strands at the temples; thoughtful deep-set blue eyes under straight pale brows",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle; lean, defined shoulders and upper arms; pale, cool-toned skin",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "armored",
+  "clothingSubtype": "leaf breastplate over clothes",
+  "clothes": "a slim silver breastplate shaped from overlapping engraved leaves over a fitted deep violet sleeveless tunic with a high collar; bare upper arms; slender silver-leaf arm guards from wrist to elbow; a long, flowing amber skirt divided at the front over close violet leggings; a narrow silver belt; soft violet knee boots with silver-leaf greaves",
+  "palette": [
+   [
+    "leaf silver",
+    "#b4c2bc"
+   ],
+   [
+    "amber leaf",
+    "#d98a1f"
+   ],
+   [
+    "deep violet",
+    "#4a2f74"
+   ]
+  ],
+  "kit": "a violet leather hip quiver of slim ash-wood javelins with leaf-shaped steel heads",
+  "variant": "slim leaf-headed javelins",
+  "work": "crafting: shapes and straightens ash poles, tool handles and cart shafts in the woodworking shop",
+  "heritage": "nordic",
+  "skin": "pale",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-3",
+  "name": "Slavic golden-dart gambler",
+  "archetypeFamily": "brat",
+  "twist": "A pampered Slavic gambler who throws golden darts for wagers and crows over every win.",
+  "personality": "smug, spoiled, sharp-tongued, competitive, playful",
+  "expression": "a smug half-smile with one raised brow",
+  "face": "a Slavic woman's face with light gold-tanned skin, wide sculpted cheekbones, a fine straight nose, a defined jaw and full coral-painted lips; glossy blond hair swept off the forehead into one long, thick braid pinned with violet and coral gems; smug, long-lashed blue eyes with violet-shaded lids",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a drawn-in waist, wide hips and soft strong thighs; smooth, rounded bare shoulders; light gold-tanned skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "halter sheath dress",
+  "clothes": "a close-cut saffron silk sheath dress with a high jewelled halter neck, bare shoulders and bare arms, lined and seamed to hold its shape, ankle length with one slit to mid-thigh; cobalt violet embroidery and small coral beads along the neck and hem; a broad gold link belt with a violet silk dart case; stacked gold bangles; coral pink heeled sandals",
+  "palette": [
+   [
+    "saffron silk",
+    "#f2a516"
+   ],
+   [
+    "cobalt violet",
+    "#4c38c2"
+   ],
+   [
+    "coral pink",
+    "#ff9a8a"
+   ]
+  ],
+  "kit": "a set of slim steel throwing darts with gold flights, kept in a violet silk belt case",
+  "variant": "gold-flighted darts",
+  "work": "roguery: charms noble guests at the Salon's card tables as a courtier and hostess",
+  "heritage": "slavic",
+  "skin": "light gold tan",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-4",
+  "name": "Slavic hidden-spike court secretary",
+  "archetypeFamily": "schemer",
+  "twist": "A discreet Slavic secretary who keeps weighted spikes in her sleeves and favours in her ledger.",
+  "personality": "discreet, observant, polite, calculating",
+  "expression": "a faint, polite smile that gives nothing away",
+  "face": "a Slavic woman's face with fair, even skin, high flat cheekbones, a narrow straight nose, a softly squared jaw and thin, shapely lips tinted dull rose; smooth black hair cut straight at the shoulder, parted at the side and tucked behind one ear with a small blue enamel pin; unreadable, slightly hooded grey eyes under fine black brows",
+  "body": "curvy",
+  "bodyText": "a neat hourglass figure with a full bust, a clear waist and round hips; toned forearms and long, deft hands; fair, even skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted court clerk's robe",
+  "clothes": "a tea-brown court clerk's robe of heavy matt silk, crossed at the front and tailored close through the body, ankle length with a side slit to the knee; a celadon inner collar and wide, deep celadon-lined cuffs; a broad court-blue sash belted tight, with a plain knotted cord; close tea-brown trousers beneath; flat court-blue cloth shoes",
+  "palette": [
+   [
+    "tea brown",
+    "#7c5c3a"
+   ],
+   [
+    "celadon",
+    "#b9e0c6"
+   ],
+   [
+    "court blue",
+    "#2b56b0"
+   ]
+  ],
+  "kit": "a dozen weighted steel throwing spikes in hidden sleeve sheaths, and a slim closed ledger with a plain blue cover",
+  "variant": "weighted sleeve spikes",
+  "work": "lore: works as a scribe in the archive, copying letters and keeping the company's records",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "eastern"
+ }
+]

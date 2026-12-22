@@ -1,0 +1,189 @@
+[
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-1",
+  "name": "Dragonkin festival-dancer courtier",
+  "archetypeFamily": "showman",
+  "twist": "A dazzling dragonkin courtier who enters every Salon evening like a festival and dances with all.",
+  "personality": "dazzling, confident, generous, playful",
+  "expression": "a broad, inviting grin with bright eyes",
+  "face": "glossy ruby-red scales with a gold lower jaw and throat, a strong medium-long snout, gilded horns twisting in tight spirals up and back from the brow, a row of small gold spines along each cheek, dancing gold eyes with slit pupils under bold brow ridges; no head hair: smooth ruby scales over his crown between the horns",
+  "body": "bara",
+  "bodyText": "massive bara build covered in glossy ruby scales, huge shoulders, a heavy gold-scaled chest and sculpted gold abs, thick thighs, a long supple ruby tail with a gold underside",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "body-chain harness with a loincloth",
+  "clothes": "fine gold body chains set with rubies crossing his bare scaled chest and ending at the ribs, a short snug gold-scaled loincloth on a narrow night-teal hip belt with nothing hanging from it, wide night-teal silk cuffs on both wrists, gold anklets, bare clawed feet",
+  "palette": [
+   [
+    "ruby",
+    "#b3123f"
+   ],
+   [
+    "festival gold",
+    "#f0bd3d"
+   ],
+   [
+    "night teal",
+    "#12434a"
+   ]
+  ],
+  "kit": "a pair of long silk dancing ribbons in night teal and gold on short gilded handles",
+  "variant": "silk dancing ribbons",
+  "work": "Roguery: courtier at the Salon, opening the evening's dancing and partnering the guests",
+  "lowerGarment": "a short snug gold-scaled loincloth"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-2",
+  "name": "Dragonkin novice Salon companion",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A nervous but sincere dragonkin companion who practises his compliments and means every one of them.",
+  "personality": "sincere, nervous, kind, hard-working",
+  "expression": "a shy, hopeful smile with a faint blush",
+  "face": "soft matt blue-grey scales with a cream lower jaw and throat, a short broad snout with a rounded nose, a faint rosy flush across the cheeks, short tidy horns sloping back, small soft ear frills, wide shy honey-coloured eyes; thick warm-brown hair growing from his crown between the horns, neatly combed to one side",
+  "body": "bear",
+  "bodyText": "big, thickset bear build covered in soft blue-grey scales, heavy rounded shoulders, a broad cream-scaled chest and a solid soft belly, thick arms, a stout blue-grey tail",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted velvet jacket snug over the belly",
+  "clothes": "a snug periwinkle velvet jacket buttoned close over his broad chest and belly, a lace-white shirt with frills at the throat and wrists, soft warm-grey trousers fitted to his thick thighs, polished grey ankle boots",
+  "palette": [
+   [
+    "periwinkle",
+    "#8190d8"
+   ],
+   [
+    "lace white",
+    "#faf6f0"
+   ],
+   [
+    "warm grey",
+    "#8f8781"
+   ]
+  ],
+  "kit": "a small bouquet of white and blue flowers tied with ribbon, and a small blank dance card on a cord",
+  "variant": "bouquet and dance card",
+  "work": "Roguery: companion at the Salon, welcoming shy guests with flowers, compliments and a first dance"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-3",
+  "name": "Dragonkin golden-hearted wine courtier",
+  "archetypeFamily": "golden himbo",
+  "twist": "A cheerful, simple dragonkin whose honest praise and broad chest make every Salon guest feel lucky.",
+  "personality": "cheerful, honest, simple, affectionate",
+  "expression": "a wide, sunny, open smile",
+  "face": "bright amber scales with a cream lower jaw and throat, a blunt square snout with a strong jaw, big smooth honey-brown horns sweeping up and outward, a small smooth ridge down the nose, happy round sky-blue eyes; no head hair: sleek amber scales over his crown",
+  "body": "bara",
+  "bodyText": "towering bara build covered in bright amber scales, an enormous cream-scaled chest, deeply sculpted cream abs, bulky arms and shoulders, a thick amber tail",
+  "mark": "",
+  "heightCm": 197,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "draped halter top, bare back and midriff",
+  "clothes": "a coral silk halter top gathered on a smooth honey-gold neck ring, falling in low, soft folds that bare the middle of his chest and ending above the abs, his back, shoulders and midriff bare, honey leather armbands, tight pale-sky cotton trousers on a plain honey-coloured belt with nothing hanging from it, soft honey leather shoes",
+  "palette": [
+   [
+    "silk coral",
+    "#ff7d6b"
+   ],
+   [
+    "pale sky",
+    "#a9dcf5"
+   ],
+   [
+    "honey",
+    "#e3a03a"
+   ]
+  ],
+  "kit": "a chilled wine jug and a pair of plain silver cups",
+  "variant": "wine jug and cups",
+  "work": "Roguery: courtier at the Salon, pouring wine and cheering the guests with honest praise",
+  "lowerGarment": "tight pale-sky cotton trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-4",
+  "name": "Dragonkin Salon tease courtier",
+  "archetypeFamily": "sadistic villain",
+  "twist": "A cruel, handsome dragonkin courtier who teases Salon guests with sweet words and enjoys every blush.",
+  "personality": "cruel, charming, patient, teasing, self-assured",
+  "expression": "a slow, knowing smile with half-lowered eyes",
+  "face": "a handsome adult dragon face with satin dark violet scales and a soft lilac lower jaw and throat, a sleek tapered snout with a fine pointed chin, smooth high cheek ridges, sharp pewter-grey horns swept straight back from the brow, narrow gold eyes with slit pupils; sleek silver hair growing from his crown and falling in straight bangs over his left eye, cut short behind",
+  "body": "hunk",
+  "bodyText": "tall hunk build, broad shoulders, firm chest, narrow waist, satin dark violet scales all over, lilac-scaled throat and chest, long slim tail",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced velvet doublet, slim hose",
+  "clothes": "an ink-black velvet doublet laced tight up both sides with orchid-pink cord and moulded to his chest and waist, its high collar left open in a deep V that bares the lilac scales of his throat and upper chest, close-fitting sleeves slashed at the shoulders to show orchid-pink silk, slim ink-black hose, gold-buckled black ankle boots open at the clawed toes",
+  "palette": [
+   [
+    "ink velvet",
+    "#15131c"
+   ],
+   [
+    "rakish orchid",
+    "#e07fb8"
+   ],
+   [
+    "dusty gold",
+    "#c9a24a"
+   ]
+  ],
+  "kit": "a folded black silk hand fan with dusty gold ribs and a crystal wine glass of dark red wine",
+  "variant": "silk hand fan",
+  "work": "Roguery: entertains guests at the Salon as a charming courtier, with flattery and conversation"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-5",
+  "name": "Dragonkin Salon wine host",
+  "archetypeFamily": "daddy",
+  "twist": "A warm, easy-going dragonkin host who pours the wine and makes every Salon guest feel at home.",
+  "personality": "warm, easy-going, generous, attentive, fatherly",
+  "expression": "a broad, welcoming smile with crinkled eyes",
+  "face": "a warm, handsome adult dragon face with glossy metallic bronze scales and a cream lower jaw and throat, a short rounded snout, full soft cheeks with small fan-shaped cheek frills, smooth heavy brows, dark chocolate ram horns curled in a full spiral beside each ear, kind amber eyes with laugh creases; no head hair: smooth bronze scales over his crown between the horns",
+  "body": "musclegut",
+  "bodyText": "big musclegut build, thick arms and broad chest over a big round belly, glossy metallic bronze scales all over, cream-scaled chest and belly, thick heavy tail",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "host's waistcoat and tailcoat",
+  "clothes": "a dusty-rose brocade waistcoat buttoned snug and straining over his chest and round belly, a fitted chocolate wool tailcoat with satin lapels cut tight across the shoulders and thick arms, a sky-blue silk cravat at the throat, white shirt cuffs at the wrists, close chocolate trousers and polished brown buckle shoes",
+  "palette": [
+   [
+    "host rose",
+    "#c9848a"
+   ],
+   [
+    "chocolate",
+    "#4a2c24"
+   ],
+   [
+    "sky silk",
+    "#9cc4e4"
+   ]
+  ],
+  "kit": "a cut-crystal wine decanter of pale gold wine and a pair of crystal goblets",
+  "variant": "crystal decanter",
+  "work": "Roguery: hosts the Salon evenings, pouring wine and putting every guest at ease"
+ }
+]

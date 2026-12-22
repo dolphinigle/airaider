@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-1",
+  "name": "Wolfkin feathered-hat maker",
+  "archetypeFamily": "brat",
+  "twist": "A smug wolfkin hatmaker who sews splendid feathered hats and declares the best one is always hers.",
+  "personality": "smug, vain, sharp-tongued, talented, playful",
+  "expression": "a smug, teasing half-smile with one raised brow",
+  "face": "a grown woman's heart-shaped face with light skin, high cheekbones and a small pointed chin; long-lashed magenta eyes, glossy pink lips and a beauty spot under one eye; pale pink-blonde hair in two long, curled twin tails falling to the waist; upright cream wolf ears",
+  "body": "curvy",
+  "bodyText": "an adult hourglass figure with a full bust, a clear waist and round hips; smooth light skin; a fluffy cream wolf tail",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "corset dress",
+  "clothes": "a candy-pink satin corset dress with white front lacing, cut snug to the knee, an off-shoulder neckline, close long sleeves ending in white frilled cuffs, a royal purple ribbon choker, white stockings and purple heeled ankle boots, a small tilted purple hat with short white feathers set between her ears",
+  "palette": [
+   [
+    "candy pink",
+    "#f08bb0"
+   ],
+   [
+    "white",
+    "#fbf6f4"
+   ],
+   [
+    "royal purple",
+    "#5c3592"
+   ]
+  ],
+  "kit": "a wooden hat block with a half-trimmed purple hat, a bundle of white and pink feathers and a curved needle",
+  "variant": "hat block",
+  "work": "Tailoring: shapes, sews and trims feathered hats in the tailor's workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-2",
+  "name": "Wolfkin master shoemaker",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool, exact wolfkin shoemaker who stitches silently and knows every soldier's size at a glance.",
+  "personality": "cool, exact, quiet, observant, reliable",
+  "expression": "a calm, level gaze with closed, unsmiling lips",
+  "face": "a long, elegant adult face with pale skin, a straight narrow nose and a fine jaw; narrow silver eyes under straight dark brows, thin pale-rose lips; midnight-blue hair pulled into a sleek, straight high tail with no fringe; tall blue-black wolf ears",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle in the forearms; smooth pale skin; a sleek blue-black wolf tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "cordwainer's waistcoat-dress",
+  "clothes": "a cordwainer's ink-blue wool waistcoat-dress, buttoned close from a V neckline to the waist with a straight skirt to mid-calf, over a crisp white high-collared shirt with fitted sleeves and tan leather sleeve garters, a narrow tan leather apron, dark stockings and finely stitched tan laced boots",
+  "palette": [
+   [
+    "ink blue",
+    "#22304f"
+   ],
+   [
+    "tan leather",
+    "#b07a48"
+   ],
+   [
+    "white",
+    "#f2f1ec"
+   ]
+  ],
+  "kit": "a steel awl, a wooden shoe last with a half-stitched leather boot and a reel of waxed thread",
+  "variant": "awl and last",
+  "work": "Tailoring: cuts, stitches and resoles the company's boots and shoes in the tailor's workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-3",
+  "name": "Wolfkin shirt-mending seamstress",
+  "archetypeFamily": "sweetheart",
+  "twist": "A tender wolfkin who mends torn shirts by the basketful and returns every one warm and folded.",
+  "personality": "tender, patient, devoted, generous, steady",
+  "expression": "a soft, warm smile with gentle eyes",
+  "face": "a soft oval adult face with fair peachy skin, rosy cheeks and a rounded nose; large, slightly downturned soft brown eyes and full natural lips; light chestnut hair in a thick crown braid with loose wisps at the temples; chestnut wolf ears tipped gently outward",
+  "body": "voluptuous",
+  "bodyText": "a mature, generous figure with a very full bust, wide hips and soft strong thighs; smooth fair peachy skin; a thick, brushed chestnut wolf tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "seamstress's dress with pinafore",
+  "clothes": "a dusty-rose wool seamstress's dress with a modest round neckline, long softly gathered sleeves and a full ankle-length skirt, under a clean white pinafore with broad shoulder straps and a large bow behind, a dove-grey pincushion cuff on one wrist, grey stockings and soft grey leather shoes",
+  "palette": [
+   [
+    "dusty rose",
+    "#c98f93"
+   ],
+   [
+    "white",
+    "#faf5ee"
+   ],
+   [
+    "dove grey",
+    "#a6a3a6"
+   ]
+  ],
+  "kit": "a wicker mending basket of neatly folded linen shirts, a needle and a spool of white thread",
+  "variant": "mending basket",
+  "work": "Tailoring: mends, presses and folds the company's shirts in the laundry and sewing room"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-4",
+  "name": "Wolfkin wool dyer",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "An anxious but gifted wolfkin wool dyer who often splashes herself and always gets the colour right.",
+  "personality": "anxious, gifted, clumsy, sincere, careful",
+  "expression": "a flustered, hopeful smile with raised brows",
+  "face": "a slim adult face with light tan skin, defined cheekbones and a slightly upturned nose; wide orange-gold eyes, expressive brown brows and a faint blush; wavy teal-dyed hair to the collar, parted at the side, with brown showing at the roots; soft brown wolf ears, one folded sideways",
+  "body": "slender",
+  "bodyText": "a slim, long-limbed adult build with a narrow waist, a gentle bust and lightly toned arms; smooth light tan skin, fingertips tinted blue with dye; a fluffy brown wolf tail",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted jersey dress",
+  "clothes": "a close-fitting madder-red wool jersey dress to just above the knee, with a wide boat neckline and sleeves rolled to the elbow, spotted with woad-blue and pink dye splashes, a thin woad-blue cord belt, thick blue-and-pink striped wool hose and brown wooden-soled clogs",
+  "palette": [
+   [
+    "madder red",
+    "#e14b41"
+   ],
+   [
+    "woad blue",
+    "#506ec8"
+   ],
+   [
+    "dye pink",
+    "#f5a5c8"
+   ]
+  ],
+  "kit": "a long wooden dye vat paddle with a blue-stained end and several skeins of red, blue and pink wool",
+  "variant": "dye vat paddle",
+  "work": "Tailoring: mixes the dyes and colours the wool and cloth in the dye room beside the looms"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-5",
+  "name": "Wolfkin silk-shawl designer",
+  "archetypeFamily": "gyaru",
+  "twist": "A glamorous, talkative wolfkin who designs bright shawls and knows exactly who is wearing what.",
+  "personality": "glamorous, talkative, confident, friendly, stylish",
+  "expression": "a bright, knowing grin with sparkling eyes",
+  "face": "a striking adult face with deep tan skin, high round cheekbones and a broad, bright smile; almond-shaped aqua eyes lined in dark kohl with gold eyeshadow, full fuchsia-tinted lips; long sun-bleached blonde waves swept to one side; blonde wolf ears with gold hoops",
+  "body": "curvy",
+  "bodyText": "a confident adult hourglass figure with a full bust, a clear waist and round hips; smooth deep tan skin across her shoulders and back; a long, very fluffy blonde wolf tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "backless dress",
+  "clothes": "a turquoise silk shawl-dress wrapped into a lined, secure halter front that leaves her shoulders and whole back bare, knotted at one hip above a calf-length skirt with a slit to mid-thigh, long fuchsia fringe along the hem, a fuchsia sash, stacked gold bracelets on both wrists and gold strapped sandals",
+  "palette": [
+   [
+    "turquoise",
+    "#22b3b4"
+   ],
+   [
+    "fuchsia",
+    "#d7308a"
+   ],
+   [
+    "gold",
+    "#e8bd4a"
+   ]
+  ],
+  "kit": "a polished wooden hand loom shuttle wound with gold thread and two folded silk shawls in fuchsia and turquoise",
+  "variant": "hand loom shuttle",
+  "work": "Tailoring: designs and weaves patterned silk shawls at the loom"
+ }
+]

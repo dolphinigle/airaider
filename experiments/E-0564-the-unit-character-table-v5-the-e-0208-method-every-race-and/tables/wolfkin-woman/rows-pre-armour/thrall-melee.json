@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-1",
+  "name": "Wolfkin arena gladiator thrall",
+  "archetypeFamily": "ambitious",
+  "twist": "A hungry, driven wolfkin gladiator who means to win her freedom and a name with her trident.",
+  "personality": "driven, calculating, proud, patient",
+  "expression": "a cool, calculating half-smile with narrowed eyes",
+  "face": "a grown woman's sharp, striking face with deep brown skin, high cheekbones, a narrow straight nose, a firm chin and full lips; keen amber eyes under straight black brows; black hair braided tight into a high crown; black wolf ears pricked forward",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and lean, light muscle along the arms and thighs, deep brown skin; a black wolf tail",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "two-piece with a shoulder guard",
+  "clothes": "a worn two-piece of faded sea-teal hide: a firm bandeau top set with dull bronze studs, and a short skirt of studded hide strips over fitted teal shorts, both scuffed and patched; a dented bronze guard on her right shoulder; midriff, arms and thighs bare above hide sandals laced to the knee",
+  "palette": [
+   [
+    "worn bronze",
+    "#a07a4a"
+   ],
+   [
+    "faded sea teal",
+    "#4f7f80"
+   ],
+   [
+    "faded laurel",
+    "#7d8a5a"
+   ]
+  ],
+  "kit": "a long iron three-pronged trident with a bronze-banded shaft",
+  "variant": "trident",
+  "work": "Melee: fights exhibition bouts in the arena",
+  "disposition": "Schemer",
+  "before": "A harbour net-mender sold to a gladiator school",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "a thin hammered iron ring collar close round her throat, its front smooth and plain all the way round",
+  "jobPiece": "three-pronged trident",
+  "keepsake": "a faded laurel-green victory ribbon tied round her upper arm"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-2",
+  "name": "Wolfkin pit-fighter thrall",
+  "archetypeFamily": "berserker",
+  "twist": "A quiet, gentle wolfkin pit fighter who turns into a howling storm once the arena gates open.",
+  "personality": "quiet, gentle, soft-spoken, ferocious in a fight",
+  "expression": "a calm, hooded stare with a hint of bared fang",
+  "face": "a grown woman's soft, heart-shaped face with light bronze skin, a small straight nose, a gentle full mouth and three healed claw marks across her left cheek; pale gold eyes under heavy lids; long storm-grey hair shaved short on the right side and falling thick over her left shoulder; grey wolf ears with darker tips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and strong arms, light bronze skin; a thick grey wolf tail",
+  "mark": "face scar: three healed claw marks across her left cheek",
+  "heightCm": 170,
+  "clothingFamily": "armored",
+  "clothingSubtype": "sleeveless scale vest with fur mantle",
+  "clothes": "a battered sleeveless vest of rusted iron scales to the hips, dented and missing scales, laced at the sides over a grey wool undershirt; a torn grey wolf-fur mantle over one shoulder; faded war-red wool breeches fitted to the knee, grey hide wraps to the calf; arms bare",
+  "palette": [
+   [
+    "rusted iron",
+    "#7a6a5e"
+   ],
+   [
+    "worn fur grey",
+    "#9d968c"
+   ],
+   [
+    "faded war red",
+    "#9a4038"
+   ]
+  ],
+  "kit": "a long-hafted bearded axe with a notched iron head",
+  "variant": "bearded axe",
+  "work": "Melee: fights crowd bouts in the arena",
+  "disposition": "Violent",
+  "before": "A highland shepherd who guarded flocks from raiders",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "rough dark iron manacles on both wrists joined by a short chain, and a hinged iron collar with a broken length of chain hanging from its front",
+  "jobPiece": "long-hafted bearded axe",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-3",
+  "name": "Wolfkin mutineer ship's-mate thrall",
+  "archetypeFamily": "born leader",
+  "twist": "A loud, laughing wolfkin ship's mate who led a mutiny and still stands up for her crew.",
+  "personality": "bold, loud, loyal, stubborn, warm",
+  "expression": "a broad, mocking laugh with a fierce glare behind it",
+  "face": "a bold, open adult face with warm brown skin, a strong jaw, a broad nose and a wide laughing mouth with small sharp fangs; short, thick dark brown curls falling over the forehead; dark brown wolf ears pricked forward; bright hazel eyes under heavy brows",
+  "body": "athletic",
+  "bodyText": "a tall, sporty build with broad firm shoulders, muscled arms, a hard flat stomach and strong thighs; smooth warm brown skin; a proud, bushy dark brown wolf tail",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a torn sleeveless banner-blue wool tunic, ragged at the armholes and bound snugly to her waist with several turns of tarred ship's rope, patched tar-brown sailor's breeches close at the thigh and ending at the calf, bare feet; arms, shoulders and calves bare",
+  "palette": [
+   [
+    "banner blue",
+    "#49688c"
+   ],
+   [
+    "tar brown",
+    "#4f4138"
+   ],
+   [
+    "old brass",
+    "#b8924a"
+   ]
+  ],
+  "kit": "a stout boarding pike no taller than her shoulder, with a narrow iron spike and a tar-brown shaft",
+  "variant": "short boarding pike",
+  "work": "Melee: gladiator, drills pike thrusts and team bouts for the arena",
+  "disposition": "Defiant",
+  "before": "A ship's mate who led a mutiny for her crew",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "heavy",
+  "restraint": "A rough iron chain loops round each shoulder and through each armpit, pulled tight to a ring between her shoulder blades, with an iron manacle on each wrist joined by a short chain and a riveted iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a short boarding pike",
+  "keepsake": "an old brass mate's whistle on a cord"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-4",
+  "name": "Wolfkin miller thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A reluctant wolfkin miller who hates the arena and fights only to protect smaller captives.",
+  "personality": "gentle, weary, dutiful, quietly brave",
+  "expression": "a worried, tired look, brows drawn together, lips pressed",
+  "face": "a soft, oval adult face with light tan skin, a straight narrow nose, a gentle mouth and faint tired shadows under the eyes; soft light brown hair in a plain shoulder-length cut, tucked behind one shoulder; light brown wolf ears tilted back; large blue-grey eyes",
+  "body": "slender",
+  "bodyText": "a slim, willowy adult figure with long legs, a narrow waist, light muscle and wiry forearms from lifting grain; smooth light tan skin; a slim light brown wolf tail held low",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose flour-pale linen farm smock to the knee with a plain round neck, full sleeves tied at the wrists with barley-coloured tape, a patched elbow and a frayed hem, over loose dusty-blue trousers with faded barley stripes, worn cloth shoes; only her neck, hands and ankles bare",
+  "palette": [
+   [
+    "flour pale",
+    "#d4cab2"
+   ],
+   [
+    "dusty blue",
+    "#7d90a5"
+   ],
+   [
+    "barley",
+    "#b89b62"
+   ]
+  ],
+  "kit": "a plain oak quarterstaff, shoulder high, worn smooth at the grips",
+  "variant": "oak quarterstaff",
+  "work": "Melee: gladiator, drills staff blocks and sweeps for the arena",
+  "disposition": "Resigned",
+  "before": "A village miller taken while defending her neighbours",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron fetter is locked round each ankle, the two joined by a short dark chain that allows a fighting stride.",
+  "jobPiece": "a plain oak quarterstaff",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-5",
+  "name": "Wolfkin mace-fighter thrall",
+  "archetypeFamily": "lusty",
+  "twist": "A flushed, hearty wolfkin mace fighter who signed on gladly and flirts through every bout.",
+  "personality": "lusty, hearty, frank, fearless",
+  "expression": "cheeks deeply flushed, heavy-lidded eyes, a hungry, delighted grin",
+  "face": "a ripe, sultry adult face with golden skin flushed across the cheeks and nose, a rounded jaw, a short strong nose and full parted lips showing one small fang; wild black curls to mid-back; thick-furred black wolf ears; smoky pink-brown eyes, heavy-lidded",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft strong waist, wide hips and thick powerful thighs; golden skin with a warm flush at the neck and shoulders, solid upper arms; a heavy, swaying black wolf tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a ripped sleeveless jerkin of wine-dark wool hanging wide open over a tight black cloth chest band, a broad tawny cloth belt set with dull studs, black wool trousers slashed at the thighs and tucked into tawny cloth leg wraps, worn flat shoes; cleavage, midriff and arms bare, skin showing through the slashes",
+  "palette": [
+   [
+    "wine dark",
+    "#75394a"
+   ],
+   [
+    "tawny",
+    "#b48556"
+   ],
+   [
+    "black",
+    "#3a3534"
+   ]
+  ],
+  "kit": "a heavy flanged iron mace with a tawny cord-wrapped grip",
+  "variant": "flanged iron mace",
+  "work": "Melee: gladiator, drills mace swings and sparring bouts for the arena",
+  "disposition": "Willing",
+  "before": "A caravan guard who signed herself over for arena life",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a flanged iron mace",
+  "keepsake": ""
+ }
+]

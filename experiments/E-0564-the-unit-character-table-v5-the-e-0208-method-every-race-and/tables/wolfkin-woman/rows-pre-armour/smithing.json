@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-1",
+  "name": "Wolfkin plough smith",
+  "archetypeFamily": "tomboy",
+  "twist": "A breezy wolfkin plough smith who works in her shirt-tails and arm-wrestles every customer for fun.",
+  "personality": "breezy, friendly, competitive, frank",
+  "expression": "a wide, easy grin",
+  "face": "an adult face with sunburnt tan skin, redder over the nose and cheeks; short sandy hair swept to one side, the other side shaved close; upright sandy wolf ears; cheerful blue eyes, thick straight brows, a strong jaw and a broad smile",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, strong arms, a flat hard stomach and strong thighs; sunburnt tan skin; a bushy sandy wolf tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with short shorts",
+  "clothes": "a sleeveless workman-blue cotton shirt with its tails knotted high over a bare midriff, snug soot-black leather forge shorts on a wide black belt, one elbow-long straw-yellow hide gauntlet, bare legs, heavy soot-black ankle boots with rolled straw wool socks",
+  "palette": [
+   [
+    "workman blue",
+    "#3d74b5"
+   ],
+   [
+    "soot",
+    "#2f2c2c"
+   ],
+   [
+    "straw",
+    "#e7cf86"
+   ]
+  ],
+  "kit": "a heavy square-headed forge hammer and long iron tongs",
+  "variant": "heavy forge hammer",
+  "work": "Smithing: forges and mends ploughshares and farm tools at the forge"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-2",
+  "name": "Wolfkin master weaponsmith",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned wolfkin weaponsmith who teaches her apprentices the hard way and proudly hangs up their first blades.",
+  "personality": "experienced, blunt, patient, proud of her people",
+  "expression": "a knowing half-smile, one brow raised",
+  "face": "a handsome mature face with ruddy tan skin and fine laugh lines; dark red hair greying at the temples, in one heavy braid; grey-red wolf ears; keen amber eyes, arched brows, high cheekbones and a firm, full mouth",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, with a smith's firm forearms and shoulders; ruddy tan skin; a thick grey-red wolf tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted knit shirt with thick trousers",
+  "clothes": "a close-fitting burgundy ribbed wool work shirt with a buttoned neck and sleeves pushed to the elbow, a broad leather-brown tool belt with loops and pouches, thick ash-grey wool trousers tucked into sturdy leather-brown knee boots",
+  "palette": [
+   [
+    "burgundy",
+    "#7a2432"
+   ],
+   [
+    "ash",
+    "#bdb8b0"
+   ],
+   [
+    "leather brown",
+    "#7a5233"
+   ]
+  ],
+  "kit": "a well-worn cross-peen hammer, with a small horned anvil",
+  "variant": "cross-peen hammer",
+  "work": "Smithing: forges swords and spearheads for the armoury and teaches the apprentices"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-3",
+  "name": "Wolfkin clockwork gear smith",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool, precise wolfkin who forges clockwork gears and judges her work without raising an eyebrow.",
+  "personality": "cool, precise, quiet, exacting",
+  "expression": "calm and unreadable, with a level gaze",
+  "face": "a cool adult face with light, even skin; teal-black hair in a sharp asymmetric bob, long to the collarbone on one side and cut to the ear on the other; slim dark grey wolf ears; pale gold narrow eyes, thin straight brows, a fine straight nose and a small closed mouth",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle along the bare arms; light skin; a sleek dark grey wolf tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-piece forge hide",
+  "clothes": "a sleeveless one-piece of matt gunmetal-blue forge hide, fitted from its pale cream standing collar down long narrow legs, a row of brass buckles running diagonally across the chest to the waist, bare arms, pale cream cloth wrist wraps, flat gunmetal-blue hide boots with brass buckles",
+  "palette": [
+   [
+    "gunmetal blue",
+    "#42505e"
+   ],
+   [
+    "brass",
+    "#c89d45"
+   ],
+   [
+    "pale cream",
+    "#f1ecd9"
+   ]
+  ],
+  "kit": "a roll of fine steel files and a set of small gear moulds, with a finished brass gear",
+  "variant": "fine gear files",
+  "work": "Smithing: casts and files brass gears for clocks, locks and crossbow winches at the forge"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-4",
+  "name": "Wolfkin lantern maker",
+  "archetypeFamily": "sweetheart",
+  "twist": "A gentle wolfkin lantern maker who believes every soldier should have a light to come home to.",
+  "personality": "gentle, hopeful, devoted, steady",
+  "expression": "a soft, welcoming smile",
+  "face": "a gentle adult face with warm light brown skin; dark caramel hair in a low bun tied with a cornflower-blue ribbon, loose wavy strands at the cheeks; soft caramel wolf ears; large cornflower-blue eyes, a rounded nose, full lips and a dimple in one cheek",
+  "body": "curvy",
+  "bodyText": "a soft hourglass figure, a full bust, a clear waist and round hips, with capable hands; light brown skin; a fluffy caramel wolf tail",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "lantern maker's bib overalls",
+  "clothes": "roomy tan suede-brown canvas bib overalls with two tin-buckled shoulder straps, a big chest pocket for rivets, scorch-marked knee patches and loose legs turned up at the ankle, over a billowing pale yellow work shirt with thin cornflower-blue stripes and full sleeves buttoned at the wrist, a cornflower-blue neckerchief, tan suede lace-up boots",
+  "palette": [
+   [
+    "pale yellow",
+    "#f6dd86"
+   ],
+   [
+    "suede",
+    "#a9794f"
+   ],
+   [
+    "cornflower",
+    "#6f93d6"
+   ]
+  ],
+  "kit": "a pair of tin snips and two half-made tin lanterns with pierced star patterns",
+  "variant": "tin snips",
+  "work": "Smithing: cuts, folds and rivets tin lanterns for the company at the forge"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-5",
+  "name": "Wolfkin pewter caster",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A relaxed wolfkin who casts pewter spoons and cups and sees no reason to rush cooling metal.",
+  "personality": "relaxed, good-natured, patient, unbothered",
+  "expression": "a drowsy, contented smile with half-closed eyes",
+  "face": "a languid adult face with warm tanned skin; long dark-blonde waves, loosely tied at the nape and slipping free over one shoulder; blonde-grey wolf ears tilted outward; drowsy teal eyes with heavy lids, soft low brows, a wide mouth and a full lower lip",
+  "body": "voluptuous",
+  "bodyText": "tall, with a very full bust, wide hips, soft strong thighs and a smooth bare back; tanned skin; a long, shaggy blonde-grey wolf tail",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare-backed wrap top with full-length trousers",
+  "clothes": "a loose sleeveless pewter-grey linen wrap top crossed over the front and tied at the nape, open down the whole back, an apricot cloth sash at the waist, baggy dusty-teal cotton trousers rolled to mid-calf, apricot ankle cords, flat grey leather clogs",
+  "palette": [
+   [
+    "pewter",
+    "#9fa3a5"
+   ],
+   [
+    "dusty teal",
+    "#4f8a8b"
+   ],
+   [
+    "apricot",
+    "#f3b27a"
+   ]
+  ],
+  "kit": "a long-handled casting ladle and hinged spoon moulds, with a few finished pewter cups",
+  "variant": "casting ladle",
+  "work": "Smithing: melts and casts pewter spoons, cups and plates for the mess hall"
+ }
+]

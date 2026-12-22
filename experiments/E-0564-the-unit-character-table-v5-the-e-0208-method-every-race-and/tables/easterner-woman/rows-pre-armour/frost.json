@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-1",
+  "name": "Japanese snow mage",
+  "archetypeFamily": "kuudere",
+  "twist": "An icy Japanese snow mage who speaks softly while the whole battlefield turns white.",
+  "personality": "calm, reserved, soft-spoken, precise",
+  "expression": "cool, level gaze with closed, relaxed lips",
+  "face": "a Japanese face with very fair, cool-toned skin, a slender oval shape, a small straight nose and fine straight brows; long single-lidded ice-blue eyes with white lashes, pale rose lips; white hair, perfectly straight and falling to the knees, parted in the centre with no bangs",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle; very fair, smooth shoulders and a long neck",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder kimono with front slit",
+  "clothes": "a long snow-white silk kimono worn loose at both shoulders, baring the shoulders and collarbones, its neckline held by a fitted ink-blue under-bodice; wide sleeves fading to glacier blue at the hems, a broad pale blue sash tied with an ink-blue cord, a trailing hem with a front slit to mid-thigh, white split-toed socks and lacquered sandals",
+  "palette": [
+   [
+    "snow white",
+    "#fbfdff"
+   ],
+   [
+    "glacier",
+    "#9fdcf0"
+   ],
+   [
+    "ink blue",
+    "#22365e"
+   ]
+  ],
+  "kit": "falling snow and low frozen mist that gather around her, with a clear ice-crystal charm hanging from her sash cord",
+  "variant": "snowfall and mist",
+  "work": "lore: scribe, copying worn scrolls and records in a clear, even hand for the library",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-2",
+  "name": "Korean frost-flower maid",
+  "archetypeFamily": "yandere",
+  "twist": "A devoted Korean maid who freezes flowers for her beloved and anyone who comes too close.",
+  "personality": "devoted, possessive, attentive, sweet-mannered, jealous",
+  "expression": "a tender smile with a fixed, unblinking stare",
+  "face": "a Korean face with pale fair skin, a soft heart shape, smooth high cheeks, a small rounded nose and gently sloping brows; wide, fixed pale gold eyes, a light blush and full rose-tinted lips; ash-blue hair in a neat braid looped at the nape and tied with a white ribbon, wispy bangs over the forehead",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; pale fair skin, soft arms and graceful hands",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "maid's hanbok",
+  "clothes": "a maid's hanbok with a short black jacket, frost-lilac collar and cuffs, and a blood-rose chest ribbon tied in one long bow; a full, high-waisted black skirt to the ankles under a crisp white frill-edged apron, with a frost-lilac petticoat showing at the hem, white stockings and black cloth shoes; only the hands and neck bare",
+  "palette": [
+   [
+    "frost lilac",
+    "#cfd0f5"
+   ],
+   [
+    "maid black",
+    "#23202b"
+   ],
+   [
+    "blood rose",
+    "#c4274e"
+   ]
+  ],
+  "kit": "a bouquet of red roses frozen in clear ice, with thorny vines of ice growing from its stems",
+  "variant": "frozen flowers, ice thorns",
+  "work": "cooking: kitchen and mess hall maid, making chilled fruit jellies and cold noodles and serving the tables",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-3",
+  "name": "Chinese ice hussar",
+  "archetypeFamily": "brat",
+  "twist": "A conceited Chinese ice mage who freezes boots to the ground and giggles at the result.",
+  "personality": "smug, spoiled, quick-witted, competitive, playful",
+  "expression": "a smug, lopsided smirk with one brow raised",
+  "face": "a Chinese face, clearly a grown woman's, with fair skin, high cheekbones, a pointed chin and a slim, slightly upturned nose; upswept smug blue eyes under thin arched brows, glossy coral lips; pale blue hair in two long curled tails tied low behind the ears, with side-swept bangs",
+  "body": "slender",
+  "bodyText": "lean and long-legged, a narrow waist, light muscle in the thighs and calves; fair skin with a cool rosy tint",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted hussar cavalry jacket",
+  "clothes": "a short white hussar jacket with a faint aqua sheen, buttoned close to the throat, rows of hussar-blue braid across the front and thick silver fur at the collar, cuffs and hem; a pleated hussar-blue skirt to mid-thigh over opaque pale aqua leggings, a silver-buckled belt, white gloves and high blue riding boots with fur tops",
+  "palette": [
+   [
+    "pale aqua",
+    "#c5f1f2"
+   ],
+   [
+    "hussar blue",
+    "#2a5fd0"
+   ],
+   [
+    "silver fur",
+    "#b9bcc6"
+   ]
+  ],
+  "kit": "hard, spiked snowballs formed by magic and slick patches of ice that lock boots to the ground, with a fur-trimmed belt pouch",
+  "variant": "ice patches, snowballs",
+  "work": "athletics: Work Yard labourer, hauling water and sledging sawn logs to the stacks",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-4",
+  "name": "Chinese ice-kiss enchantress",
+  "archetypeFamily": "femme fatale",
+  "twist": "A bewitching Chinese enchantress whose smile is warm and whose kiss turns the air to ice.",
+  "personality": "seductive, confident, patient, charming, dangerous",
+  "expression": "a warm, inviting smile with half-lowered eyes",
+  "face": "a Chinese face with fair, luminous skin, a full oval shape, wide smooth cheekbones and a softly rounded nose; long, half-lidded pale violet eyes with dark lashes, full plum-tinted lips with a glint of frost; midnight-blue hair in long, deep waves swept to one side, baring one ear with a crystal drop earring",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, a defined waist; fair skin, a smooth bare back and rounded shoulders",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "velvet leotard with a trailing overskirt",
+  "clothes": "an ice-blue velvet leotard, fully lined and fitted to every line, with a closed neckline from shoulder to shoulder, long tight sleeves, a high-cut leg and the back open to the waist; a low belt of linked crystal-white leaves holding a night-purple silk overskirt, fully open at the front and trailing behind to the floor, opaque night-purple thigh-high stockings topped with crystal leaves and silver heeled slippers",
+  "palette": [
+   [
+    "ice velvet",
+    "#6fb7dd"
+   ],
+   [
+    "crystal white",
+    "#eef6ff"
+   ],
+   [
+    "night purple",
+    "#37205c"
+   ]
+  ],
+  "kit": "a curling plume of freezing breath that hardens into slender, clear ice lances",
+  "variant": "freezing breath, ice lances",
+  "work": "roguery: Salon courtier, charming guests with conversation and court flattery",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "elven"
+ }
+]

@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-1",
+  "name": "Orc tea-house courtesan",
+  "archetypeFamily": "sweetheart",
+  "twist": "A gentle orc courtesan who listens to lonely guests and sends them home lighter at heart.",
+  "personality": "gentle, attentive, patient, kind, quietly strong",
+  "expression": "a soft, listening smile with warm eyes",
+  "face": "soft sage-green skin, a round adult face with full cheeks, a small broad nose and full rosy lips, two small neat white tusks, long pointed ears with pearl drop earrings, gentle brown eyes under soft straight brows, long light-brown waves past the shoulder blades with small white and blush flowers tucked in at one side",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, smooth soft sage skin, strong rounded shoulders",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder wrap gown",
+  "clothes": "a blush silk wrap gown worn off both shoulders over a fitted ivory under-bodice, soft draped elbow-length sleeves, a broad sage sash tied in a flat bow at the back, a long overlapping skirt opening to the knee, flat ivory silk slippers; bare neck, shoulders and forearms",
+  "palette": [
+   [
+    "blush",
+    "#f3c1bd"
+   ],
+   [
+    "warm ivory",
+    "#fbf1df"
+   ],
+   [
+    "sage",
+    "#9cb48a"
+   ]
+  ],
+  "kit": "a small ivory porcelain tea set on a round wooden tray and a plain blush folding fan",
+  "variant": "tea set",
+  "work": "Roguery: Salon courtesan who pours tea and keeps lonely guests company"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-2",
+  "name": "Orc tailcoat hostess",
+  "archetypeFamily": "tsundere",
+  "twist": "A proud orc hostess who claims she hates flattery and turns pink at every compliment.",
+  "personality": "proud, prickly, diligent, easily flustered, secretly caring",
+  "expression": "a stern little frown with a pink blush across the cheeks",
+  "face": "jade-green skin with a pink blush over the cheekbones, a sharp-chinned adult face with a straight nose and firm lips, short sharp white tusks, pointed ears with one small silver stud each, bright green eyes under thin arched brows, a glossy cherry-red chin-length bob with one side tucked behind the ear",
+  "body": "curvy",
+  "bodyText": "a firm hourglass figure with a full bust, a narrow waist and round hips, toned arms, smooth jade-green skin",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "host's tailcoat",
+  "clothes": "a black tailcoat cut close to the waist with silver buttons, a buttoned cherry satin waistcoat over a crisp white high-collared shirt, a cherry silk cravat, slim black trousers, white gloves and polished black heeled ankle boots; fully covered, every line sharply tailored",
+  "palette": [
+   [
+    "satin black",
+    "#201e26"
+   ],
+   [
+    "cherry",
+    "#d62a4d"
+   ],
+   [
+    "cool white",
+    "#f1f3f6"
+   ]
+  ],
+  "kit": "a round polished silver serving tray with two crystal wine glasses",
+  "variant": "silver serving tray",
+  "work": "Roguery: Salon hostess who greets, seats and charms the evening's guests"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-3",
+  "name": "Orc slow-dance enchantress",
+  "archetypeFamily": "femme fatale",
+  "twist": "A magnetic orc beauty who dances one slow dance and owns the guest's attention all night.",
+  "personality": "magnetic, confident, unhurried, sensual, calculating",
+  "expression": "a heavy-lidded gaze with a slow, knowing half-smile",
+  "face": "deep olive-green skin, a striking adult face with high wide cheekbones, a strong curved nose and full dark-bronze lips, small polished tusks, long pointed ears with hanging bronze earrings, copper eyes lined in smoky black, thick glossy black curls pinned back on one side and falling over the other shoulder",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a defined waist, wide hips and soft strong thighs, smooth deep olive skin over broad shoulders",
+  "mark": "",
+  "heightCm": 183,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "strapless mermaid gown",
+  "clothes": "a strapless burnished-bronze satin mermaid gown with a boned bodice, fitted smoothly to the knee and flaring into a floor-length hem lined in pale apricot, a smoke-black velvet choker, wide black velvet cuffs at the wrists and bronze heeled shoes; bare shoulders, collarbones and arms",
+  "palette": [
+   [
+    "burnished bronze",
+    "#a8692f"
+   ],
+   [
+    "smoke black",
+    "#2a2523"
+   ],
+   [
+    "pale apricot",
+    "#f5c79a"
+   ]
+  ],
+  "kit": "a long smoke-black feather fan with bronze ribs",
+  "variant": "long feather fan",
+  "work": "Roguery: Salon courtesan who partners honoured guests and holds their attention"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-4",
+  "name": "Orc poetry courtier",
+  "archetypeFamily": "aesthete",
+  "twist": "A refined orc courtier who recites poetry and cannot bear an ugly cup or careless word.",
+  "personality": "refined, exacting, eloquent, sensitive, proud",
+  "expression": "a cool, appraising look with one brow slightly raised",
+  "face": "pale jade skin, a long oval adult face with a slim high-bridged nose, fine cheekbones and thin, well-shaped lips tinted mauve, slender small tusks with thin rose-gold rings, long pointed ears, iris-violet eyes with long lashes, long lavender hair gathered in a loose twist down the back and held by a rose-gold hairpin",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, a long graceful neck and back, smooth pale jade skin",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "low-backed layered gown",
+  "clothes": "a floor-length gown of layered celadon silk with a high, smoothly crossed front and a low open back, long trailing sleeves split from the shoulder and lined in iris, a narrow iris waistband with a rose-gold clasp, flat celadon slippers; the back and upper arms bare",
+  "palette": [
+   [
+    "celadon",
+    "#a9d1b2"
+   ],
+   [
+    "iris",
+    "#6d63c0"
+   ],
+   [
+    "rose gold",
+    "#d99b83"
+   ]
+  ],
+  "kit": "a rolled poetry scroll on rose-gold rods and a shallow celadon-glazed wine bowl",
+  "variant": "poetry scroll",
+  "work": "Roguery: Salon courtier who entertains noble guests with verse and refined conversation"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-5",
+  "name": "Orc fashion-loving socialite",
+  "archetypeFamily": "gyaru",
+  "twist": "A glittering, talkative orc who brings the latest fashions and gossip into every Salon evening.",
+  "personality": "chatty, stylish, generous, bold, nosy",
+  "expression": "a wide, sparkling grin with bright, eager eyes",
+  "face": "golden-olive green skin, a lively heart-shaped adult face with a short upturned nose and glossy pink lips, small tusks with bright gold caps, pointed ears stacked with gold hoops, turquoise eyes with long curled lashes and shimmering pink eyelids, very big honey-blonde curls falling around the shoulders",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle with a firm flat stomach, strong shoulders and strong thighs, glowing golden-olive skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "backless halter mini dress",
+  "clothes": "a tiny halter party dress in hot-pink satin, softly draped in front from a jewelled gold neck ring to a flared hem at the upper thigh, the whole back bare and crossed by five fine swinging gold chains, a turquoise satin lining flashing at the hem over matching turquoise shorts, stacked gold bangles and strappy gold sandals; shoulders, back and legs bare",
+  "palette": [
+   [
+    "hot pink",
+    "#ff4f9a"
+   ],
+   [
+    "turquoise",
+    "#21c4bd"
+   ],
+   [
+    "bright gold",
+    "#f5c518"
+   ]
+  ],
+  "kit": "a small gold jewel box spilling with necklaces and a round gilt hand mirror",
+  "variant": "jewel box",
+  "work": "Roguery: Salon companion who charms guests with fashion, gossip and lively talk"
+ }
+]

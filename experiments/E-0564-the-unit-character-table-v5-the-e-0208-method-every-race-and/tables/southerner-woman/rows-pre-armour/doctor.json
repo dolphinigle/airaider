@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-1",
+  "name": "Desert bathhouse masseuse",
+  "archetypeFamily": "lusty",
+  "twist": "A frank, merry Desert bath masseuse, always flushed, who kneads sore soldiers and enjoys the view.",
+  "personality": "bold, merry, frank, generous, playful",
+  "expression": "flushed cheeks, a wide delighted smile",
+  "face": "a Desert face, warm tanned skin, long dark-brown waves piled up loosely with strands falling at the temples, warm brown kohl-lined eyes, arched brows, full lips, high flushed cheekbones",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, warm tanned shoulders and arms",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bath wrap with bare shoulders",
+  "clothes": "a damp peony-pink linen bath wrap folded snug from bust to knee and tied with a wide saffron sash, shoulders and arms bare, a deep-teal cloth knotted in her hair, brass anklets",
+  "palette": [
+   [
+    "peony",
+    "#e47ba6"
+   ],
+   [
+    "saffron",
+    "#f0b03c"
+   ],
+   [
+    "deep teal",
+    "#1f6f73"
+   ]
+  ],
+  "kit": "a brass bath ewer and a stoppered flask of warm massage oil",
+  "variant": "massage oils",
+  "work": "Doctor: massages and bathes sore soldiers in the bathhouse",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-2",
+  "name": "Island leaf-bandage nurse",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A cheerful Island nurse who wraps wounds in leaf bandages and hums while she works.",
+  "personality": "cheerful, diligent, kind, tireless",
+  "expression": "a bright open smile, eyes crinkled",
+  "face": "a Polynesian islander face, warm brown skin, a springy black curly bob under a knotted hibiscus-red headscarf, dark round eyes, a broad soft nose, full cheeks, dimples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth brown arms",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "island nurse's dress",
+  "clothes": "a long sky-blue cotton wrap dress with short puffed sleeves, a broad white bib apron tied at the back, a hibiscus-red headscarf, woven sandals",
+  "palette": [
+   [
+    "sky blue",
+    "#87bfe0"
+   ],
+   [
+    "white",
+    "#fafafa"
+   ],
+   [
+    "hibiscus",
+    "#d9455f"
+   ]
+  ],
+  "kit": "a roll of banana-leaf bandages and a coconut-shell salve jar",
+  "variant": "leaf bandages",
+  "work": "Doctor: dresses wounds and tends patients in the infirmary",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-3",
+  "name": "Tribal wound healer",
+  "archetypeFamily": "sweetheart",
+  "twist": "A gentle Tribal wound healer who stitches deep cuts with thorn needles and soothes every patient kindly.",
+  "personality": "gentle, patient, devoted, soft-spoken, steady",
+  "expression": "a soft warm smile, kind lowered eyes",
+  "face": "a Tribal face, deep brown skin, long thick braids wound up into a high crown ringed with copper cuffs, dark brown eyes under soft straight brows, a broad soft nose, full lips, high rounded cheekbones, small copper hoop earrings",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs; deep brown bare shoulders, arms and calves",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide wrap dress",
+  "clothes": "copper-brown soft hide wrap dress fitted close from bust to just below the knee, laced up the back with deep wine cord, shoulders and arms bare, a collar of bone beads and pale sage glass beads at the throat, wine cord anklets, bare feet",
+  "palette": [
+   [
+    "copper",
+    "#9a5530"
+   ],
+   [
+    "pale sage",
+    "#b8d4b4"
+   ],
+   [
+    "deep wine",
+    "#5a1e33"
+   ]
+  ],
+  "kit": "a bone case of long thorn needles with sinew thread and a stoppered gourd of green herb wash",
+  "variant": "thorn needles and herb gourd",
+  "work": "Doctor: stitches and washes wounds in the infirmary",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-4",
+  "name": "Indian clumsy physician",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A clumsy but gifted Indian physician who drops her tools and never misses a stitch.",
+  "personality": "anxious, gifted, earnest, gentle",
+  "expression": "a flustered blush, wide worried eyes",
+  "face": "an Indian face, fair wheat skin, long black hair in a slipping bun with loose strands, large brown doe eyes, thick dark brows, a small nose stud, soft rounded cheeks",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, fair hands and forearms",
+  "mark": "",
+  "heightCm": 160,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted mandarin-collar physician's jacket",
+  "clothes": "a fitted lavender silk physician's jacket with a forest-green mandarin collar and copper frog buttons, cut close to the waist with a short flared peplum, slim forest-green trousers, soft cloth shoes",
+  "palette": [
+   [
+    "lavender",
+    "#b9a7d6"
+   ],
+   [
+    "forest green",
+    "#2f5d3a"
+   ],
+   [
+    "copper",
+    "#b87333"
+   ]
+  ],
+  "kit": "a copper instrument case of suture needles and silk thread",
+  "variant": "suture needles",
+  "work": "Doctor: stitches wounds in the infirmary",
+  "heritage": "indian",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-5",
+  "name": "Mediterranean barber-surgeon",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A reluctant Mediterranean barber-surgeon who never wanted the infirmary yet steadies every hand when it counts.",
+  "personality": "reluctant, dry, capable, calm under pressure, quietly kind",
+  "expression": "a weary half-frown, steady grey eyes",
+  "face": "a Mediterranean face, light olive skin, short dark-brown curls cropped close at the nape and tousled on top, clear grey eyes under straight dark brows, a high-bridged nose, a firm square jaw, a small beauty mark under one eye",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, strong thighs; light olive forearms bare under tied-back sleeves",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "loose robe with short hooded cape",
+  "clothes": "loose ankle-length dove-grey linen robe with wide sleeves tied back above the elbows by lemon-yellow cords, a short hooded plum wool cape over the shoulders closed with a plain brass clasp, a plain lemon-yellow sash at the waist, soft grey leather boots",
+  "palette": [
+   [
+    "dove grey",
+    "#bcb8b1"
+   ],
+   [
+    "plum wine",
+    "#5e2a46"
+   ],
+   [
+    "lemon peel",
+    "#e9d55a"
+   ]
+  ],
+  "kit": "a rolled leather surgeon's kit of steel lancets and a small iron bone saw",
+  "variant": "surgeon's roll and bone saw",
+  "work": "Doctor: sets bones and treats the wounded in the infirmary",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
+ }
+]

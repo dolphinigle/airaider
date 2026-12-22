@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-1",
+  "name": "Japanese red-thread blood mage",
+  "archetypeFamily": "yandere",
+  "twist": "A lovesick Japanese blood mage who believes one red thread joins her to her beloved.",
+  "personality": "devoted, tender, jealous, intense",
+  "expression": "a soft, adoring smile with wide, unblinking eyes and a faint blush",
+  "face": "a Japanese face, adult and delicate, with pale fair skin, a slim oval shape, a small straight nose, wide rose-red eyes under long lashes and softly tinted lips; black hair in a long hime cut, blunt bangs and cheek-length sidelocks tied with red cords",
+  "body": "slender",
+  "bodyText": "tall-looking and willowy, long legs, a narrow waist, light muscle, pale fair shoulders and back",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "kimono with a keyhole front and bare back",
+  "clothes": "a deep red sleeveless kimono-dress with a small keyhole below the collar, its open back laced with red cord, a dusty mauve sash at the waist, a knee-length hem, long detached white sleeves tied at the upper arms, white split-toed socks and red-corded sandals",
+  "palette": [
+   [
+    "pale white",
+    "#f9f1f1"
+   ],
+   [
+    "thread red",
+    "#d1081f"
+   ],
+   [
+    "dusty mauve",
+    "#a1798f"
+   ]
+  ],
+  "kit": "a dark wooden thread spool unwinding long, glowing red threads of blood magic",
+  "variant": "glowing red threads",
+  "work": "tailoring: sews and mends the company's clothes with fine, nearly invisible seams",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-2",
+  "name": "Chinese court blood mage",
+  "archetypeFamily": "schemer",
+  "twist": "A courtly Chinese blood mage who holds a drop of every rival and a plan for each.",
+  "personality": "calculating, gracious, patient, ambitious",
+  "expression": "a small, knowing smile with one brow slightly raised",
+  "face": "a Chinese face, mature and elegant, with fair skin, high smooth cheekbones, a refined narrow nose, long upswept red-brown eyes lined in dark red and full crimson lips; black hair in a winged updo held by dull bronze pins",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth fair shoulders and arms",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "scaled bodice with a narrow floor skirt",
+  "clothes": "a close-moulded blood-crimson bodice of small overlapping dragon scales with a high dull-gold collar and bare shoulders, jade-grey silk forearm wraps, a scale-patterned gold belt and a narrow crimson floor-length skirt edged in gold, cut close to the knee",
+  "palette": [
+   [
+    "blood crimson",
+    "#8f0f1c"
+   ],
+   [
+    "jade grey",
+    "#8fa89a"
+   ],
+   [
+    "dull gold",
+    "#c4a24c"
+   ]
+  ],
+  "kit": "a three-legged old bronze cup circled by glowing crimson droplets",
+  "variant": "crimson droplets and cup",
+  "work": "negotiation: brokers the company's contracts and trade deals with noble houses",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-3",
+  "name": "Korean blood duellist",
+  "archetypeFamily": "rival",
+  "twist": "A competitive Korean blood duellist who sharpens her crimson magic to outshine one old rival.",
+  "personality": "competitive, proud, disciplined, sharp-tongued",
+  "expression": "a cool, confident half-smile with one sharp brow raised",
+  "face": "a Korean face, adult and striking, porcelain-fair skin, a soft heart-shaped face with high rounded cheekbones, single-lidded dark brown eyes with a cool upward tilt under sharp, dark straight brows, a small refined nose and full lips painted scarlet; glossy black hair swept back from the forehead with no fringe into a sleek, very high ponytail falling past the shoulder blades, bound with a cold silver ring",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, porcelain-fair smooth skin, bare collarbone and shoulders pale as cream",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open duelling jacket over a low laced bodice, slit skirt",
+  "clothes": "a cropped garnet wool duelling jacket with a high stand collar, fitted long sleeves and pale-gold buttons, worn open and ending above the waist; a firmly boned jet-black bodice beneath, laced up the front with pale-gold cord and cut square and low to bare the collarbone; a fitted knee-length jet-black skirt slit to mid-thigh on one side, sheer dark stockings and tall black heeled riding boots with pale-gold buckles",
+  "palette": [
+   [
+    "garnet",
+    "#a3173d"
+   ],
+   [
+    "jet black",
+    "#141218"
+   ],
+   [
+    "pale gold",
+    "#e6cf8a"
+   ]
+  ],
+  "kit": "a slender duelling blade of glowing crimson blood light rising off an open palm, and a pale-gold duelling gauntlet on the other hand",
+  "variant": "blood-light duelling blade",
+  "work": "Leadership: drill trainer who sets the new recruits their duelling and marching drill on the parade ground",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-4",
+  "name": "Japanese travelling midwife blood healer",
+  "archetypeFamily": "sweetheart",
+  "twist": "A steady, reassuring Japanese midwife who travels with the company and keeps failing hearts beating.",
+  "personality": "steady, reassuring, kind, brave",
+  "expression": "a warm, calm smile with attentive eyes",
+  "face": "a Japanese face, mature and open, with fair skin, soft full cheeks, a small rounded nose, gentle double-lidded calm brown eyes, straight soft brows and natural rose lips; black hair in a thick plait coiled at the back of her head, with a few short strands at the temples",
+  "body": "curvy",
+  "bodyText": "a soft hourglass figure, a full bust, a clear waist, round hips, fair skin and capable hands",
+  "mark": "",
+  "heightCm": 160,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "midwife's buttoned dress with short cape",
+  "clothes": "a fitted russet wool dress buttoned from neck to waist, with a crisp white collar and turned-back white cuffs, a slim brown belt, a smooth calf-length skirt, a short soft-navy travelling cape fastened at the throat, dark stockings and laced brown ankle boots",
+  "palette": [
+   [
+    "russet",
+    "#a8502e"
+   ],
+   [
+    "collar white",
+    "#fdfdfb"
+   ],
+   [
+    "soft navy",
+    "#3a4a78"
+   ]
+  ],
+  "kit": "a warm, pulsing orb of healing crimson light and a worn leather midwife's satchel with a wooden listening horn",
+  "variant": "healing crimson pulse",
+  "work": "doctor: delivers babies and tends weak and feverish patients in the infirmary",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "western"
+ }
+]

@@ -1,0 +1,202 @@
+[
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-1",
+  "name": "Desert carpet trader",
+  "archetypeFamily": "sly rogue",
+  "twist": "A quick-witted Desert carpet trader who smiles, pours tea and always sells you the bigger one.",
+  "personality": "quick-witted, charming, persuasive, playful",
+  "expression": "a laughing, knowing smile",
+  "face": "a Desert face with tanned skin, a high-bridged nose, sharp cheekbones and dark arched brows; black chin-length curled hair; a thin neat beard along the jaw; laughing amber eyes; small gold hoops in both ears",
+  "body": "hunk",
+  "bodyText": "a broad, firm tanned chest and flat stomach, strong tanned arms",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-necked sherwani",
+  "clothes": "a fitted carpet-crimson brocade sherwani coat to the knee, buttoned only from the waist down and open above over his bare chest, narrow saffron-cream gathered trousers, ink-teal pointed slippers",
+  "palette": [
+   [
+    "carpet crimson",
+    "#a81e36"
+   ],
+   [
+    "saffron cream",
+    "#f6dd9f"
+   ],
+   [
+    "ink teal",
+    "#0e4a54"
+   ]
+  ],
+  "kit": "a tightly rolled patterned carpet and a small brass tray of tea glasses",
+  "variant": "carpets and tea",
+  "work": "Negotiation: trader at the trading post",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-2",
+  "name": "Indian sweets merchant",
+  "archetypeFamily": "foodie",
+  "twist": "A jolly Indian sweets merchant who closes every bargain over a shared feast and tastes all he sells.",
+  "personality": "jolly, generous, hospitable, shrewd",
+  "expression": "a wide, merry grin with crinkled eyes",
+  "face": "an Indian face, warm tanned skin, neatly oiled black hair combed back from the brow, a round curled black moustache, merry dark brown eyes under thick arched brows, full rounded cheeks, a broad straight nose, a soft double chin under a strong jaw",
+  "body": "musclegut",
+  "bodyText": "big musclegut build, broad tanned shoulders and heavy arms over a big round belly",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight kurta straining over the belly",
+  "clothes": "a tight jalebi-orange brocade kurta to mid-thigh, buttoned up the chest with small silver-leaf buttons and pulled snug over the heavy arms and round belly, a rose-syrup silk border at the collar and cuffs, slim rose-syrup trousers gathered at the ankle, silver-leaf embroidered pointed slippers",
+  "palette": [
+   [
+    "jalebi orange",
+    "#ef8f2a"
+   ],
+   [
+    "silver leaf",
+    "#c9ccd1"
+   ],
+   [
+    "rose syrup",
+    "#c2305f"
+   ]
+  ],
+  "kit": "a round brass tray heaped with sweets and a cloth-bound ledger with a plain cover",
+  "variant": "sweets tray",
+  "work": "Negotiation: trading goods and closing deals at the market stall",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-3",
+  "name": "Mediterranean wine broker",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A precise Mediterranean wine broker who checks every seal and clause and accepts no sloppy bargain.",
+  "personality": "precise, exacting, dignified, honest",
+  "expression": "a cool, appraising look with one brow raised",
+  "face": "a Mediterranean face, weathered olive skin, silver hair swept straight back from a high forehead, a neat clipped grey beard, cool grey eyes, a long aquiline nose, deep lines at the eyes, a thin firm mouth",
+  "body": "mature",
+  "bodyText": "tall mature build, straight-backed and lean, olive hands with long fingers",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long buttoned broker's coat",
+  "clothes": "a long bottle-green wool broker's coat to the shins, buttoned from collar to waist with flat brass buttons, a high turned-down collar, a plum silk waistcoat showing at the throat, a neatly tied snow-white cravat, dark trousers, polished black buckled shoes",
+  "palette": [
+   [
+    "bottle green",
+    "#1e4a38"
+   ],
+   [
+    "snow white",
+    "#f8f6f0"
+   ],
+   [
+    "plum",
+    "#7a2c5c"
+   ]
+  ],
+  "kit": "rolled contracts with plain red wax seals and a shallow silver wine-tasting cup on a chain",
+  "variant": "tasting cup",
+  "work": "Negotiation: brokering wine contracts for the company's trade house",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-4",
+  "name": "Tribal salt trader",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Tribal salt trader who lays down his price in shells and waits without moving.",
+  "personality": "silent, patient, steady, immovable",
+  "expression": "unblinking and calm",
+  "face": "a Tribal face with deep brown skin, a broad soft nose, a heavy brow and a strong square jaw; black hair in a close crop with razor-cut lines over the temples; clean-shaven; unblinking dark brown eyes",
+  "body": "bara",
+  "bodyText": "a massive deep brown chest, sculpted abs and thick, heavy arms",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a skirt",
+  "clothes": "a broad band of strung shell-pink cowries crossing the bare chest, bare belly, a knee-length tide-turquoise and burnt-clay striped waistcloth wrapped at the hips, cowrie anklets",
+  "palette": [
+   [
+    "tide turquoise",
+    "#2fa7a0"
+   ],
+   [
+    "burnt clay",
+    "#8e3b1f"
+   ],
+   [
+    "shell pink",
+    "#f3c6b5"
+   ]
+  ],
+  "kit": "long strings of cowrie shells and two bound bars of grey rock salt",
+  "variant": "shells and salt",
+  "work": "Negotiation: salt trader at the trading post",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-5",
+  "name": "Island cargo auctioneer",
+  "archetypeFamily": "showman",
+  "twist": "A booming Island auctioneer who sells whole cargoes with a song, a wink and a grand bow.",
+  "personality": "booming, charming, bold, quick-witted, generous",
+  "expression": "a wide laughing grin with a wink",
+  "face": "a Polynesian islander face, golden-tanned skin, thick wavy black hair cut short at the sides and swept up and back from the brow, a neat black moustache and short chin beard, laughing dark brown eyes under heavy expressive brows, a strong hooked nose, high wide cheekbones, deep dimples",
+  "body": "hunk",
+  "bodyText": "tall hunk build, broad golden-tanned chest and shoulders, firm abs, strong arms",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cord harness over a bare torso with fitted breeches",
+  "clothes": "bare chest under a braided palm-bark cord harness crossing the chest and back with conch-peach shell rings at the joins, fitted lagoon-violet cotton breeches to below the knee, a wide palm-bark woven sash tied at the hip, conch-peach shell cuffs on both wrists, bare feet",
+  "palette": [
+   [
+    "lagoon violet",
+    "#6a4fb5"
+   ],
+   [
+    "conch peach",
+    "#f6c59a"
+   ],
+   [
+    "palm bark",
+    "#5b3a26"
+   ]
+  ],
+  "kit": "a polished spiral conch horn and a carved wooden auction mallet",
+  "variant": "auction mallet",
+  "work": "Negotiation: auctioning ship cargoes to traders at the market hall",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern"
+ }
+]

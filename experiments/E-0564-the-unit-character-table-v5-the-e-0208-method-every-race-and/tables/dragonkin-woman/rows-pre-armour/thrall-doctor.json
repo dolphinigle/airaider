@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-1",
+  "name": "Dragonkin convalescent-nurse thrall",
+  "archetypeFamily": "sweetheart",
+  "twist": "A tender dragonkin convalescent nurse who feeds weak patients herself and truly loves her household.",
+  "personality": "tender, devoted, patient, warm-hearted",
+  "expression": "a soft, loving smile with warm, attentive eyes",
+  "face": "a gentle adult face with fair peach skin, soft full cheeks, a small straight nose and full lips; tender blue eyes with slit pupils; long wheat-blonde hair in a loose braid tied with a sage ribbon, a few strands free at the cheeks; smooth small honey-coloured horns curving back from the hairline; a few apricot scales at the temples",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs; fair peach skin, a few apricot scales on the shoulders, a thick smooth apricot tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a washed-apricot linen pinafore gown pieced from old bed linen, its square-necked bodice fitted and drawn in at the waist with a dull sage ribbon, short clean-linen cap sleeves, a soft bell skirt to mid-calf with patched panels and a frayed hem, flat cloth shoes",
+  "palette": [
+   [
+    "washed apricot",
+    "#d3a582"
+   ],
+   [
+    "clean linen",
+    "#ddd6c6"
+   ],
+   [
+    "dull sage",
+    "#8f9b84"
+   ]
+  ],
+  "kit": "a wide clay bowl of broth with a wooden spoon",
+  "variant": "broth bowl",
+  "work": "Doctor: feeds and nurses recovering patients in the infirmary",
+  "disposition": "Devoted",
+  "before": "A nurse at a convalescent home for weak patients",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a clay bowl of broth",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-2",
+  "name": "Dragonkin needle-healer thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A precise dragonkin needle healer whose fingers find every pain and whose face reveals nothing.",
+  "personality": "precise, cold, silent, observant",
+  "expression": "a cool, level stare with closed lips",
+  "face": "a fine-boned adult face with moon-pale skin, high sharp cheekbones, a slim straight nose and thin pale lips; narrow lavender eyes under straight brows; silver-blue hair pulled into a tight bun held by two crossed wooden sticks, the forehead bare; thin straight glassy horns raked back; tiny ice-blue scales along the temples",
+  "body": "slender",
+  "bodyText": "tall and willowy, with long legs, a narrow waist and light muscle; moon-pale skin, a few ice-blue scales on the forearms, long steady fingers, a sleek ice-blue tail",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted healer's tunic with trousers",
+  "clothes": "a faded steel-blue healer's long tunic cut close from shoulder to hip, closed down one side with knotted pale-bamboo cloth fastenings, a low standing neckline, split sides to the hip, narrow worn-white sleeves with scuffed cuffs, slim worn-white trousers patched at one knee and flat cloth slippers",
+  "palette": [
+   [
+    "faded steel blue",
+    "#6c869c"
+   ],
+   [
+    "worn white",
+    "#d8d5cb"
+   ],
+   [
+    "pale bamboo",
+    "#bbaa78"
+   ]
+  ],
+  "kit": "a small lacquered wooden tray of fine silver healing needles",
+  "variant": "needle tray",
+  "work": "Doctor: eases pain and stiff joints with fine needles in the infirmary",
+  "disposition": "Cold",
+  "before": "A needle healer who treated pain in a city clinic",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff round each ankle, the two joined by a short iron chain, and a flat rawhide collar round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a small wooden tray of fine needles",
+  "keepsake": "a rolled silk needle case in pale bamboo yellow, tucked into her side fastening"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-3",
+  "name": "Dragonkin incense-healer thrall",
+  "archetypeFamily": "mysterious",
+  "twist": "A tranquil dragonkin incense healer who brings gentle sleep and explains her methods to nobody.",
+  "personality": "tranquil, secretive, gentle, unhurried",
+  "expression": "a faint, private smile under heavy lids",
+  "face": "a calm oval adult face with dusky grey-brown skin, broad smooth cheekbones, a softly rounded nose and full dark-rose lips; heavy-lidded opal eyes shifting between pale green and milky blue; deep green hair in many thin plaits threaded with dim amber beads, falling past the shoulders; horns coiled in slender grey-green spirals like curling incense smoke; smoke-green scales at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; dusky grey-brown skin, smoke-green scales over the shoulders, a long smoke-green tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a smoke-green robe of layered old shawls with fringed, uneven edges, loosely folded at the neck to show the collarbones, wide bell sleeves lined in ash-rose cloth, a soft dim-amber cord at the waist, an ankle-length hem and bare feet",
+  "palette": [
+   [
+    "smoke green",
+    "#74857a"
+   ],
+   [
+    "ash rose",
+    "#a98f8b"
+   ],
+   [
+    "dim amber",
+    "#a87f4b"
+   ]
+  ],
+  "kit": "a pierced brass incense burner hanging from three short chains, a thin curl of pale smoke rising from it",
+  "variant": "hanging incense burner",
+  "work": "Doctor: burns calming herbs that bring restless infirmary patients to sleep",
+  "disposition": "Serene",
+  "before": "An incense healer who kept a quiet sleeping house",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered collar of rough dark iron round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a small hanging brass incense burner",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-4",
+  "name": "Dragonkin hospital-attendant thrall",
+  "archetypeFamily": "brainwashed",
+  "twist": "A placid dragonkin hospital attendant who smiles softly and repeats each instruction before obeying it.",
+  "personality": "placid, obedient, mild, tidy",
+  "expression": "a soft, even smile with a distant, unfocused gaze",
+  "face": "a smooth, symmetrical adult face with translucent fair skin, long soft cheeks, a narrow nose and pale pink lips; wide-set, unfocused sea-green eyes with pale lashes; pale aqua hair in a perfectly even shoulder-length cut parted in the centre; two smooth matching white horns rising in the same gentle curve; a neat row of pale aqua scales at each temple",
+  "body": "slender",
+  "bodyText": "a slim adult figure with a narrow waist, gentle curves and long legs; translucent fair skin, small pale aqua scales on both forearms, a smooth pale aqua tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "hospital tunic and trousers with a shoulder cape",
+  "clothes": "a faded pale-aqua hospital tunic, straight and loose to the hip, tied down the left side with three identical soft-grey bows, under a short round plain-white shoulder cape with a low open neck; wide matching pale-aqua trousers with neatly darned hems, plain elbow-length sleeves worn thin at the edges and soft grey slippers",
+  "palette": [
+   [
+    "pale aqua",
+    "#a5c1bd"
+   ],
+   [
+    "plain white",
+    "#dfdcd2"
+   ],
+   [
+    "soft grey",
+    "#9b9d9e"
+   ]
+  ],
+  "kit": "a neat stack of folded white towels",
+  "variant": "folded towels",
+  "work": "Doctor: washes patients and changes their linen in the infirmary",
+  "disposition": "Brainwashed",
+  "before": "An attendant on a large hospital's quiet ward",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin collar of smooth pale hide round her neck, its front plain all the way round.",
+  "jobPiece": "a stack of folded white towels",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-5",
+  "name": "Dragonkin field-surgeon thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A calm, steady dragonkin field surgeon who sets broken bones without flinching and stays with the badly hurt.",
+  "personality": "calm, steady, patient, quietly enduring",
+  "expression": "a level, unhurried gaze with her jaw set and lips softly closed",
+  "face": "an adult dragonkin woman's oval face with warm sand-brown skin, a long straight nose, wide-set steady brown eyes with slit pupils under soft dark brows, a full lower lip and a small cleft in the chin; dark chestnut hair cropped to the jaw and tucked neatly behind the ears; thick short bronze horns curving down beside the temples; a few glossy bronze scales at the hairline",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, strong capable hands; warm sand-brown skin, bright bronze scales running down both forearms, a thick bronze-scaled tail",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long faded slate sackcloth surgeon's smock falling to the shin, closed high at the throat with a bone-linen drawstring, its sleeves rolled above the elbow and stained iodine-brown at the cuffs, a bone-linen cloth belt tied snug at the waist to show her figure, a frayed hem and worn flat cloth shoes; forearms bare",
+  "palette": [
+   [
+    "faded slate",
+    "#6e7a82"
+   ],
+   [
+    "bone linen",
+    "#d5ccb8"
+   ],
+   [
+    "dull iodine",
+    "#a8753f"
+   ]
+  ],
+  "kit": "a wooden splint and a roll of linen bandage",
+  "variant": "wooden splint and linen bandage",
+  "work": "Doctor: sets broken bones and dresses wounds in the infirmary",
+  "disposition": "Enduring",
+  "before": "A field surgeon who followed a mercenary army",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "Rough rope binds both her wrists, a slack length hanging between them, and a thick iron band collar sits round her neck with a short broken chain hanging from it.",
+  "jobPiece": "a wooden splint and a roll of linen bandage",
+  "keepsake": ""
+ }
+]

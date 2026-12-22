@@ -1,0 +1,203 @@
+[
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-1",
+  "name": "Chinese boar keeper",
+  "archetypeFamily": "scary softie",
+  "twist": "A frightening Chinese boar keeper who growls at visitors and sings to his piglets.",
+  "personality": "gruff, protective, tender, stubborn",
+  "expression": "a heavy-browed glare, jaw set",
+  "face": "a Chinese face with light tan skin, a broad flat-bridged nose, heavy cheekbones and thick slanting black brows; glaring dark brown single-lidded eyes; black hair pulled back in one thick braid, a heavy black beard braided at the chin with a bone bead",
+  "body": "musclegut",
+  "bodyText": "huge shoulders and thick arms, big muscles with a big round belly, light tan skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "laced vest straining over the belly",
+  "clothes": "tight boar-brown hide vest trimmed with dark bristly fur, laced with purple cord over the round belly and ending at the waist, bone buttons at the collar, close turnip-purple wool sleeves straining over the arms, plain hide belt with nothing hanging from it, fitted oat-gold wool breeches, fur-topped brown boots",
+  "palette": [
+   [
+    "boar brown",
+    "#54382a"
+   ],
+   [
+    "turnip purple",
+    "#9a4a96"
+   ],
+   [
+    "oat gold",
+    "#e0b860"
+   ]
+  ],
+  "kit": "a small wooden feed trough and a stiff bristle brush",
+  "variant": "boar trough and brush",
+  "work": "Animal Handling: feeds, brushes and beds down the boars and piglets in the livestock pens",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "wolfkin",
+  "lowerGarment": "fitted oat-gold wool breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-2",
+  "name": "Korean crane keeper",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A quiet Korean crane keeper who stands among his birds for hours without moving.",
+  "personality": "silent, patient, steady, dignified",
+  "expression": "level and unreadable, lips closed",
+  "face": "a Korean face with fair, clear skin, a long straight nose, high smooth cheekbones and a clean-shaven firm jaw; level black single-lidded eyes under straight brows; black hair drawn up into a neat topknot beneath a wide black hat",
+  "body": "hunk",
+  "bodyText": "tall and upright, broad shoulders, firm chest and defined abs, fair skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long scholar's coat",
+  "clothes": "long loose crane-white scholar's coat to the shins with broad ink-black bands at the hem, collar and wide sleeve ends, a thin crown-red cord tied high at the chest, full white trousers bound at the ankle, black cloth shoes, a wide-brimmed low-crowned black horsehair hat with a red chin cord",
+  "palette": [
+   [
+    "crane white",
+    "#f2f2ef"
+   ],
+   [
+    "ink black",
+    "#202124"
+   ],
+   [
+    "crown red",
+    "#d23b34"
+   ]
+  ],
+  "kit": "a black lacquered grain bowl and a slim reed staff, shoulder-high",
+  "variant": "crane bowl and reed",
+  "work": "Animal Handling: feeds and tends the cranes and other tall birds at the zoo",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-3",
+  "name": "Japanese shore goose herder",
+  "archetypeFamily": "free spirit",
+  "twist": "A carefree Japanese goose herder who wanders from shore to shore with his flock and the seasons.",
+  "personality": "carefree, easy-going, curious, warm",
+  "expression": "a loose, sunny half-smile",
+  "face": "a Japanese face with light tan skin flushed by the sun across the nose, a slim straight nose, a narrow jaw and a wide easy mouth; sea-green almond eyes with relaxed lids; long wavy brown hair lightened by the sun at the ends, falling past the shoulders",
+  "body": "lean",
+  "bodyText": "lean and long-limbed, a swimmer's shoulders, a narrow waist and tight light abs, light tan chest and legs",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "short island hip wrap",
+  "clothes": "short lagoon-blue cotton wrap printed with large hibiscus-red flowers, tied low on the hips and ending at mid-thigh, a plaited coral-sand reed-cord belt, a matching reed cord round one ankle, bare chest, bare legs and bare feet",
+  "palette": [
+   [
+    "lagoon",
+    "#2fb5c7"
+   ],
+   [
+    "coral sand",
+    "#f3cfae"
+   ],
+   [
+    "hibiscus",
+    "#e8434f"
+   ]
+  ],
+  "kit": "a long thin herding switch and a small woven grain bag",
+  "variant": "switch and grain bag",
+  "work": "Animal Handling: herds, feeds and pens the company's geese",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-4",
+  "name": "Chinese mule driver",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sour Chinese mule driver who curses his team all day and never overloads one.",
+  "personality": "sour, sharp-tongued, fair, hard-working",
+  "expression": "unimpressed, one brow raised, mouth pulled down",
+  "face": "a Chinese face with light tan, weathered skin, a strong high-bridged nose, hollow cheeks and a square stubbled jaw; unimpressed brown eyes with heavy lids; scruffy black hair tied in a short tail, loose strands at the temples",
+  "body": "hunk",
+  "bodyText": "hard working muscle, a deep chest, roped forearms and cut abs, light tan skin",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "sleeveless road-dust linen undershirt hanging fully open over a bare chest and abs, a faded-violet padded jacket tied round the waist with its sleeves knotted behind, loose dark-olive work trousers pale with dust at the knees, wrapped shins, scuffed cloth boots",
+  "palette": [
+   [
+    "road dust",
+    "#b79c78"
+   ],
+   [
+    "faded violet",
+    "#7d6a93"
+   ],
+   [
+    "dark olive",
+    "#4d4c2b"
+   ]
+  ],
+  "kit": "a worn leather mule bridle and a full feed sack",
+  "variant": "bridle and feed sack",
+  "work": "Animal Handling: feeds, waters and harnesses the pack mules at the stable",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-5",
+  "name": "Korean novice stable hand",
+  "archetypeFamily": "earnest rookie",
+  "twist": "An earnest Korean stable hand who learns each horse's habits and apologises when they bite.",
+  "personality": "earnest, polite, careful, determined",
+  "expression": "attentive and hopeful, a small nervous smile",
+  "face": "a Korean young adult man's face with fair skin and a light flush on the cheeks, a soft rounded nose, full lips and a clean, strong jaw; earnest dark brown eyes with smooth lids under thick straight brows; short ruffled reddish-brown hair",
+  "body": "hunk",
+  "bodyText": "sturdy and athletic, square shoulders, a full firm chest and strong thighs, fair skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "stable livery",
+  "clothes": "roomy livery-blue crossover stable jacket with an oat-coloured collar band, sleeves tied snug at the wrists with oat cords, a broad white cloth sash at the waist, full livery-blue trousers gathered into knee-high chestnut leather riding boots",
+  "palette": [
+   [
+    "livery blue",
+    "#3a6ea8"
+   ],
+   [
+    "oat",
+    "#e0c88e"
+   ],
+   [
+    "chestnut horse",
+    "#93502f"
+   ]
+  ],
+  "kit": "a round curry comb and a wooden water pail",
+  "variant": "curry comb and pail",
+  "work": "Animal Handling: grooms, waters and mucks out the horses in the company stable",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern"
+ }
+]

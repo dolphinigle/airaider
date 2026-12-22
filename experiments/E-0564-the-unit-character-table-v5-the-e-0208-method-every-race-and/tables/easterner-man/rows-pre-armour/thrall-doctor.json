@@ -1,0 +1,244 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-1",
+  "name": "Chinese village-healer thrall",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A fiery Chinese village healer who shouts down despair and keeps every patient fighting to live.",
+  "personality": "fiery, stubborn, fiercely caring, loud, unbowed",
+  "expression": "a hard, angry glare with clenched jaw and flared nostrils",
+  "face": "a Chinese face with light tan skin, a strong square jaw with a faint cleft, a broad straight nose, wide flat cheekbones and full firm lips; black hair in a short spiky crop pushed back under a frayed madder cloth strip tied round the forehead; burning dark brown eyes under thick straight black brows; clean-shaven",
+  "body": "bara",
+  "bodyText": "a heavy sculpted bara build, a broad deep chest, sculpted abs, thick arms and shoulders, light tan skin on the bare chest, abs and arms",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless faded-madder hemp jacket with one front panel torn away, the other hanging loose at his side, his chest and abs bare, frayed raw armholes over bare shoulders, loose linen-grey trousers rolled to mid-calf and patched at both knees, tied with a plain cord at the waist, worn straw sandals",
+  "lowerGarment": "",
+  "palette": [
+   [
+    "faded madder",
+    "#9a5848"
+   ],
+   [
+    "linen grey",
+    "#b9b2a0"
+   ],
+   [
+    "old brass",
+    "#b08f4c"
+   ]
+  ],
+  "kit": "a bundle of clean white bandage rolls tied with linen cord",
+  "variant": "bandage roll bundle",
+  "work": "Doctor: binds wounds, sets dressings and nurses the sick in the infirmary",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Defiant",
+  "before": "A village healer who never gave up a patient",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "A riveted collar of rough dark iron sits tight round his thick neck, its front smooth and plain all the way round, and his wrists are bound with coarse hemp rope biting into his forearms, a slack length between them.",
+  "jobPiece": "a bundle of clean white bandage rolls",
+  "keepsake": "a small old-brass needle case on a cord round his neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-2",
+  "name": "Korean bathhouse-scrubber thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "A fierce-looking Korean bathhouse scrubber who growls at patients and washes them very gently.",
+  "personality": "gruff, intimidating, careful, gentle, hardworking",
+  "expression": "a heavy glower with a low growl",
+  "face": "a Korean face with light tan skin, high wide cheekbones, a heavy square jaw, a broken-bridged nose, a black buzz cut, thick heavy brows and glowering, single-lidded black eyes",
+  "body": "bara",
+  "bodyText": "a towering, massive build with a huge chest, sculpted abs, thick arms and powerful thighs, light tan skin flushed and damp from steam",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with trousers",
+  "clothes": "bare chest, arms and abs, tight steam-faded blue short trousers with frayed cuffs at mid-thigh and a flat drawstring waist with nothing hanging from it, rough tan scrubbing mitts, worn dark wooden sandals",
+  "palette": [
+   [
+    "steam blue",
+    "#7795a5"
+   ],
+   [
+    "mitt tan",
+    "#b79f7a"
+   ],
+   [
+    "dark wood",
+    "#5d483a"
+   ]
+  ],
+  "kit": "a round wooden washtub of steaming hot water",
+  "variant": "steaming washtub",
+  "work": "Doctor: washes and scrubs the sick and wounded in the bathhouse",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Menacing",
+  "before": "A body scrubber at a harbour bathhouse",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "One rough iron chain runs over his left shoulder and under his right arm, taut across his bare chest and back, with a riveted iron collar round his neck and a separate iron cuff on each wrist.",
+  "jobPiece": "a steaming wooden tub",
+  "keepsake": "",
+  "lowerGarment": "tight steam-faded blue short trousers"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-3",
+  "name": "Japanese ward-helper thrall",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A tender Japanese ward helper who feeds the weakest patients and trusts his master completely.",
+  "personality": "tender, trusting, patient, devoted",
+  "expression": "a soft, open smile with warm eyes",
+  "face": "a Japanese man's adult face with fair skin, a straight slim nose, a firm, gently squared jaw, soft peach-blond hair curling at the ears, light straight brows and trusting light brown eyes",
+  "body": "hunk",
+  "bodyText": "a well-built, muscular frame with broad shoulders, a firm chest and strong forearms, fair skin with a warm tint",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose rice-white linen shift to the shins, thin and patched at the shoulder, its wide sleeves pinned up above the elbows with small wooden pins, a faded blue apron tied behind his back, a peach-coloured patch at the hem, straw sandals",
+  "palette": [
+   [
+    "rice white",
+    "#d8d3c4"
+   ],
+   [
+    "faded blue",
+    "#7188a0"
+   ],
+   [
+    "peach",
+    "#d0a088"
+   ]
+  ],
+  "kit": "a bowl of warm broth and a wooden spoon",
+  "variant": "broth bowl",
+  "work": "Doctor: feeds and nurses the weakest patients in the infirmary",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Devoted",
+  "before": "A helper in a seaside sickhouse",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "He wears a thin rawhide cord collar and a separate cloth-padded rawhide cuff on each wrist, the cuffs not joined.",
+  "jobPiece": "a bowl of broth and a wooden spoon",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-4",
+  "name": "Chinese pulse-scholar thrall",
+  "archetypeFamily": "genius scientist",
+  "twist": "A brilliant Chinese pulse scholar who compares every remedy and works late for better cures.",
+  "personality": "brilliant, curious, tireless, absent-minded, sincere",
+  "expression": "a bright, absorbed look with a quick half-smile",
+  "face": "a Chinese face with fair skin, an elegant narrow jaw, a high-bridged nose, fine arched brows, long dark hair escaping a loose bun in strands down to his chest, round wire spectacles and quick black eyes with faint shadows beneath",
+  "body": "slender",
+  "bodyText": "a tall, slim build with light muscle, narrow waist and long-fingered hands, fair skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "robes",
+  "clothes": "a long faded-indigo lecture gown falling straight to the ankles, its overfull sleeves frayed and stained with herb yellow, a worn cloth sash, a soft black scholar's cap sitting crooked over the bun, scuffed black cloth shoes",
+  "palette": [
+   [
+    "faded indigo",
+    "#52608a"
+   ],
+   [
+    "cap black",
+    "#37373c"
+   ],
+   [
+    "herb yellow",
+    "#bda34f"
+   ]
+  ],
+  "kit": "a small wooden medicine chest with many tiny plain drawers",
+  "variant": "medicine chest",
+  "work": "Doctor: reads pulses and tests remedies for the infirmary's patients",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Earnest worker",
+  "before": "A pulse scholar at an imperial medical hall",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a small medicine chest",
+  "keepsake": "a yellow silk bookmark"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-5",
+  "name": "Korean battlefield-stitcher thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A cool-headed Korean battlefield stitcher who works fast, speaks little and wastes no bandage.",
+  "personality": "cool-headed, efficient, blunt, unsentimental",
+  "expression": "a cold, level stare with a closed mouth",
+  "face": "a Korean face with light skin, sharp high cheekbones, a straight nose, a lean hard jaw, short silver-blond hair swept back on top with shaved sides, dark straight brows and hard, single-lidded dark grey eyes",
+  "body": "hunk",
+  "bodyText": "a trim, hard-muscled soldier's build with defined bare arms, square shoulders and a narrow waist, light skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a vinegar-washed grey tunic fitted close to the chest and waist, its sleeves cut off at the shoulder with raw edges, two pale cloth-tape belts crossed over the hips, tight patched grey trousers, dull dried-red cloth wraps round the shins, worn flat boots",
+  "palette": [
+   [
+    "vinegar grey",
+    "#9b9c93"
+   ],
+   [
+    "tape",
+    "#cfc8b4"
+   ],
+   [
+    "dried red",
+    "#7b4441"
+   ]
+  ],
+  "kit": "a curved stitching needle threaded from a small wooden spool",
+  "variant": "curved needle",
+  "work": "Doctor: stitches and dresses deep wounds in the infirmary",
+  "heritage": "korean",
+  "skin": "light",
+  "dress": "eastern",
+  "disposition": "Cold",
+  "before": "An army stitcher captured with his regiment",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "He wears a rough iron cuff on each wrist, the two joined by a medium-length dark chain, and a flat rough-hide collar, its front smooth and plain all the way round.",
+  "jobPiece": "a curved needle and thread",
+  "keepsake": ""
+ }
+]

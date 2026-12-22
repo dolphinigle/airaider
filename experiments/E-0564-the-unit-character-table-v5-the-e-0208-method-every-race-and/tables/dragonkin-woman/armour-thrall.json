@@ -1,0 +1,247 @@
+[
+ {
+  "id": "thrall-intimidation-3",
+  "name": "Dragonkin throne-guard thrall",
+  "twist": "An immovable dragonkin throne guard who trains captives exactly as her master commands.",
+  "job": "Intimidation (top skill of a thrall)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "lacquered lamellar half-armour",
+   "clothes": "scuffed, faded vermilion lacquered half-armour with a laced lamellar cuirass and square shoulder plates, a horned beast-face belt plate in old gold, a faded black knee-length under-robe with tight wrapped forearms, split at the sides over close black trousers, and chipped vermilion shin guards",
+   "palette": [
+    [
+     "faded vermilion",
+     "#a64d3d"
+    ],
+    [
+     "worn black",
+     "#3f3d3e"
+    ],
+    [
+     "old gold",
+     "#a38a50"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "none"
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "lacquered lamellar half-armour",
+   "clothes": "scuffed, faded vermilion lacquered half-armour with a laced lamellar cuirass and square shoulder plates, a horned beast-face belt plate in old gold, a faded black knee-length under-robe with tight wrapped forearms, split at the sides over close black trousers, and chipped vermilion shin guards",
+   "palette": [
+    [
+     "faded vermilion",
+     "#a64d3d"
+    ],
+    [
+     "worn black",
+     "#3f3d3e"
+    ],
+    [
+     "old gold",
+     "#a38a50"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "none"
+  }
+ },
+ {
+  "id": "thrall-melee-2",
+  "name": "Dragonkin baron's-daughter thrall",
+  "twist": "A proud dragonkin baron's daughter who fights the arena with her family warhammer and bows to no one.",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "mail hauberk under heraldic surcoat",
+   "clothes": "a scuffed knee-length dull steel mail hauberk with short sleeves under a torn faded-azure heraldic surcoat split at both sides, a faded tarnished-gold dragon device on the chest and a frayed gold-embroidered border, a dented steel gorget, a wide scuffed hide belt with nothing hanging from it, dull steel greaves over worn hide boots; forearms bare",
+   "palette": [
+    [
+     "dull steel",
+     "#8c8f93"
+    ],
+    [
+     "faded heraldic azure",
+     "#5b6f95"
+    ],
+    [
+     "tarnished gold",
+     "#a68d4f"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A rough dark iron cuff sits round each wrist, one on each, with no chain between them."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "mail hauberk under heraldic surcoat",
+   "clothes": "a scuffed knee-length dull steel mail hauberk with short sleeves under a torn faded-azure heraldic surcoat split at both sides, a faded tarnished-gold dragon device on the chest and a frayed gold-embroidered border, a dented steel gorget, a wide scuffed hide belt with nothing hanging from it, dull steel greaves over worn hide boots; forearms bare",
+   "palette": [
+    [
+     "dull steel",
+     "#8c8f93"
+    ],
+    [
+     "faded heraldic azure",
+     "#5b6f95"
+    ],
+    [
+     "tarnished gold",
+     "#a68d4f"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A rough dark iron cuff sits round each wrist, one on each, with no chain between them."
+  }
+ },
+ {
+  "id": "thrall-melee-5",
+  "name": "Dragonkin mace-instructor thrall",
+  "twist": "A patient, smiling dragonkin mace fighter who coaches her opponents kindly while wearing them down.",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "breastplate and hip plates over a long skirt",
+   "clothes": "a dented rose-bronze breastplate over a sleeveless worn-cream linen shirt, short scalloped rose-bronze hip plates on a patched hide belt, a faded grey-violet long full skirt with a mended hem, scuffed brown ankle boots, upper arms bare",
+   "palette": [
+    [
+     "rose bronze",
+     "#a87866"
+    ],
+    [
+     "grey violet",
+     "#847a90"
+    ],
+    [
+     "worn cream",
+     "#d3c7b0"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A single thin rope cord is tied round her left wrist."
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate: a fallen knight's battered scallop-edged plate",
+   "clothes": "a fallen knight's full plate in chipped grey-violet enamel, every plate cut with a scalloped rose-bronze edge: a dented, closed breastplate shaped to her full bust and buckled at both sides, overlapping scalloped belly plates, a short flared skirt of steel plates over a patched worn-cream padded underskirt, full steel leg plates with fan-shaped knees and pointed steel shoes; a large shell-ridged plate on the right shoulder and full plate down that arm to the gauntlet, the left shoulder plate, forearm plate and gauntlet gone, leaving a frayed worn-cream padded sleeve to the elbow and the left forearm bare; neck bare",
+   "palette": [
+    [
+     "grey violet",
+     "#847a90"
+    ],
+    [
+     "rose bronze",
+     "#a87866"
+    ],
+    [
+     "worn cream",
+     "#d3c7b0"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A single thin rope cord is tied round her left wrist."
+  }
+ },
+ {
+  "id": "thrall-magic-1",
+  "name": "Dragonkin mirror-mage thrall",
+  "twist": "A sultry dragonkin mirror mage who blinds arena rivals with reflected light and smiles through every bout.",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "revealing",
+   "clothingSubtype": "one-shoulder gown with side cutouts",
+   "clothes": "a faded smoke-rose satin gown draped over one shoulder from a bronze-ringed clasp, the other shoulder bare, a structured bodice with an open cutout at each side of the waist, the skirt to the ankle with a dark-teal-lined slit to mid-thigh, the satin creased and water-spotted, the hem frayed, scuffed tarnished-brass sandals",
+   "palette": [
+    [
+     "faded smoke rose",
+     "#b48a8e"
+    ],
+    [
+     "dark teal",
+     "#3f5f62"
+    ],
+    [
+     "tarnished brass",
+     "#a28750"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A rough dark iron manacle sits on her left wrist and another on her right, joined by a long slack chain, and a thin riveted iron collar rings her throat with a short chain hanging from its side."
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "studded leather: arena armour set with polished brass discs",
+   "clothes": "a thick, scuffed dark-teal hide cuirass covered from chest to hip in rows of round, flat tarnished-brass discs polished like small mirrors, several missing and leaving pale rings in the hide, shaped to her full bust and waist and buckled shut down the right side with four brass buckles, a small cleavage opening at the neck; one layered disc-studded hide guard on the left shoulder, the other shoulder and both arms bare; a short skirt of wide disc-tipped hide strips over a creased, faded smoke-rose satin underskirt torn off at mid-thigh, bare thighs, and tall cracked dark-teal hide boots with a dented brass plate at each knee",
+   "palette": [
+    [
+     "dark teal",
+     "#3f5f62"
+    ],
+    [
+     "tarnished brass",
+     "#a28750"
+    ],
+    [
+     "faded smoke rose",
+     "#b48a8e"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A rough dark iron manacle sits on her left wrist and another on her right, joined by a long slack chain, and a thin riveted iron collar rings her throat with a short chain hanging from its side."
+  }
+ },
+ {
+  "id": "thrall-ranged-4",
+  "name": "Dragonkin crossbow-mistress thrall",
+  "twist": "A stern dragonkin crossbow mistress who drills longest of all and expects the same from everyone.",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skintight",
+   "clothingSubtype": "tight hide coat-dress",
+   "clothes": "a faded aubergine hide shooting habit fitted close from its high open collar to the knee, with squared padded shoulders, long tight sleeves scuffed pale at the elbows, three sand-coloured straps buckled in worn steel round the waist and a narrow skirt split to mid-thigh; pale sand hose with a mended seam, tall aubergine hide boots worn at the toes",
+   "palette": [
+    [
+     "faded aubergine",
+     "#5c4460"
+    ],
+    [
+     "worn steel",
+     "#8d9196"
+    ],
+    [
+     "pale sand",
+     "#cbb993"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A riveted band of rough dark iron sits round her neck as a collar, its front smooth and plain all the way round, with no chain."
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "padded arming jack: chevron-quilted shooter's jack with one steel arm guard",
+   "clothes": "a thick, faded aubergine padded arming jack stitched from chest to hip in deep pointed chevrons with pale-sand thread, shaped to her full bust and waist and buckled shut down the front with six worn-steel buckles, a low square neck edged in scuffed aubergine hide, squared padded shoulders and long quilted sleeves rubbed pale at the elbows, a tear at the ribs showing the pale wadding; a dented worn-steel guard strapped along the left forearm, a short padded skirt split at both sides to the upper thigh, pale-sand hose with a mended seam and tall aubergine hide boots worn at the toes",
+   "palette": [
+    [
+     "faded aubergine",
+     "#5c4460"
+    ],
+    [
+     "worn steel",
+     "#8d9196"
+    ],
+    [
+     "pale sand",
+     "#cbb993"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": "A riveted band of rough dark iron sits round her neck as a collar, its front smooth and plain all the way round, with no chain."
+  }
+ }
+]

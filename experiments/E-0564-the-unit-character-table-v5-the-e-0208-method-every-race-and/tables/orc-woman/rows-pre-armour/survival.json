@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-1",
+  "name": "Orc snow-country trapper",
+  "archetypeFamily": "kuudere",
+  "twist": "A wordless orc trapper who reads the snow like a letter and returns with full sledges.",
+  "personality": "silent, observant, patient, self-reliant",
+  "expression": "cool and level, lips closed, eyes steady",
+  "face": "a handsome adult orc face with pale grey-green skin, a smooth oval shape, high cheekbones and a straight nose; small neat white tusks; long pointed ears; pale lilac eyes under straight silver brows; silver hair parted in the centre and worn in two long thick braids",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm thighs, smooth pale grey-green skin",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted winter furs, laced waist",
+  "clothes": "a hip-length snow-white fur parka cut close to the body, its waist drawn in by a wide sealskin-blue lacing, a thick white fur hood lying back on the shoulders, amber toggles down the front, tight dark blue sealskin leggings, white fur-topped boots and dark hide mittens; only the face and braids are bare",
+  "palette": [
+   [
+    "snow",
+    "#eef3f7"
+   ],
+   [
+    "sealskin blue",
+    "#2a3550"
+   ],
+   [
+    "polar amber",
+    "#d98a3d"
+   ]
+  ],
+  "kit": "a pair of iron jaw traps on a short chain and a small wooden hand sledge loaded with rolled pelts",
+  "variant": "iron traps, sledge",
+  "work": "Survival: traps fur animals in the snow and brings the pelts and meat back to camp"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-2",
+  "name": "Orc slow-river fisher",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A relaxed orc who fishes the slow river and believes supper will come when it is ready.",
+  "personality": "relaxed, patient, good-natured, unhurried",
+  "expression": "a drowsy, contented half-smile, eyelids low",
+  "face": "a soft, pretty adult orc face with warm moss green skin, full cheeks, a broad soft nose and full lips; short rounded tusks; pointed ears with small driftwood rings; drowsy, heavy-lidded brown eyes; long messy seaweed-green waves falling over one side of the brow",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, warm moss green skin on the bare shoulder and legs",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-the-shoulder shirt with short breeches",
+  "clothes": "an oversized river-green linen fisher's shirt slipping off one shoulder over a faded orange cloth chest band, its front tucked loosely into short driftwood-brown breeches tied with an orange cord, sleeves pushed to the elbows, plain rope sandals; one shoulder, the collarbones and the legs from mid-thigh are bare",
+  "palette": [
+   [
+    "river green",
+    "#5f8d7a"
+   ],
+   [
+    "faded orange",
+    "#e6a06a"
+   ],
+   [
+    "driftwood",
+    "#9c8b78"
+   ]
+  ],
+  "kit": "a long cane fishing rod with a cork float and a lidded wicker creel of river fish",
+  "variant": "rod and creel",
+  "work": "Survival: fishes the river and fills the creel for the camp's supper"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-3",
+  "name": "Orc noble stag huntress",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A noble orc huntress who stalks only the greatest stags and dresses splendidly to do it.",
+  "personality": "proud, refined, brave, exacting",
+  "expression": "a haughty, assured smile, chin high",
+  "face": "an elegant adult orc face with deep jade skin, a long narrow shape, a fine high-bridged nose and sharply arched brows; slim polished tusks; long pointed ears with small gold drops; bright golden eyes with dark lashes; glossy burgundy hair swept off the brow into one long elegant plait",
+  "body": "slender",
+  "bodyText": "tall and willowy, with long legs, a narrow waist, light muscle and a graceful neck, smooth deep jade skin",
+  "mark": "",
+  "heightCm": 186,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted velvet hunting suit",
+  "clothes": "a claret velvet hunting coat cut close from collar to waist with short tails behind, a double row of champagne silk buttons and a champagne lace cravat, narrow hunter-green velvet breeches, tall claret leather riding boots, fitted green gloves and a low-brimmed claret hat with one short champagne plume curling backwards; every line of the figure shows under full cover",
+  "palette": [
+   [
+    "claret",
+    "#8c1d3f"
+   ],
+   [
+    "hunter green",
+    "#2d5a2c"
+   ],
+   [
+    "pale champagne",
+    "#f2e2bd"
+   ]
+  ],
+  "kit": "a boar spear with a broad leaf blade, a crossbar and silver mounts on a dark wooden shaft, and a small silver hunting horn at the belt",
+  "variant": "silver-mounted boar spear",
+  "work": "Survival: hunts stags and boar to supply the camp with venison and hides"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-4",
+  "name": "Orc dry-country gatherer",
+  "archetypeFamily": "tough survivor",
+  "twist": "A tough orc gatherer who can find water, roots and shelter where others find only rock.",
+  "personality": "tough, resourceful, wary, dependable",
+  "expression": "a hard, alert look, jaw set, eyes slightly narrowed",
+  "face": "a strong, striking adult orc face with sun-browned olive skin, a square jaw, broad cheekbones and a wide flat-bridged nose; sturdy ivory tusks; pointed ears with plain bone studs; narrow pale green eyes under thick brows; long dusty blonde dreadlocks tied back with a strip of teal hide",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle with firm shoulders, a flat defined stomach and strong thighs, sun-browned olive skin",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "hide band top with loin skirt",
+  "clothes": "a wide band top of rough teal lizard hide laced at the back, a short loin skirt of overlapping ochre and baked-earth hide strips over close brown hide shorts, a broad plaited belt with root pouches, a teal lizard-hide wrap on one forearm and flat hide sandals laced to the knee; shoulders, stomach and thighs are bare",
+  "palette": [
+   [
+    "desert ochre",
+    "#c98f3b"
+   ],
+   [
+    "lizard teal",
+    "#2f7a78"
+   ],
+   [
+    "baked earth",
+    "#7c3f2a"
+   ]
+  ],
+  "kit": "a stout digging stick with a fire-hardened point and two corded water gourds at the belt",
+  "variant": "digging stick, gourds",
+  "work": "Survival: finds water and digs up edible roots and wild herbs for the camp"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-5",
+  "name": "Orc tideland shell gatherer",
+  "archetypeFamily": "joker",
+  "twist": "A joking orc shell gatherer who keeps the cold, muddy mornings full of laughter.",
+  "personality": "funny, warm, quick-witted, hardy",
+  "expression": "a wide, laughing grin, eyes crinkled",
+  "face": "a lively adult orc face with bright sea green skin, a heart shape, a short upturned nose, darker green freckles and deep dimples; small tusks showing in a wide grin; pointed ears with little shell earrings; laughing brown eyes; curly coral-orange hair cut to the chin",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, sturdy calves, bright sea green skin with darker freckles over the shoulders and back",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-sided tunic with bare back",
+  "clothes": "a sleeveless hip-length tunic of heavy cotton in broad sea-blue and shell-pink stripes, high at the neck, bare across the back and open down both sides where blue cords tie it at the waist, loose wet-sand canvas trousers rolled to the knee, a rope belt and bare feet; arms, back, sides and calves show",
+  "palette": [
+   [
+    "sea stripe blue",
+    "#3f86c6"
+   ],
+   [
+    "shell pink",
+    "#f9cdb8"
+   ],
+   [
+    "wet sand",
+    "#b09a73"
+   ]
+  ],
+  "kit": "a short-handled iron clam rake and a knotted net bag full of clams and mussels",
+  "variant": "clam rake, net bag",
+  "work": "Survival: rakes clams and mussels from the tidal flats for the camp kitchen"
+ }
+]

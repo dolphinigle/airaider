@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-1",
+  "name": "Dragonkin needle-flame mage",
+  "archetypeFamily": "kuudere",
+  "twist": "A silent dragonkin who shapes flame into a single smokeless needle and never needs a second.",
+  "personality": "silent, precise, patient, cool-headed",
+  "expression": "cool, level stare, lips closed",
+  "face": "porcelain skin, a narrow adult face with high cheekbones, a fine straight nose and thin pale lips; ash-white hair in a precise jaw-length bob with a straight fringe; cold red eyes with slit pupils under straight white brows; slim horns swept straight back, their tips glowing like embers; a few pale lilac scales at the temples",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle; porcelain skin with a scatter of pale lilac scales on the shoulders; a thick pale lilac scaled tail",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "high-necked sheath dress",
+  "clothes": "a smoke-lilac matt wool-silk sheath dress, high-necked and long-sleeved, fitted unbroken from throat to mid-calf, with a thin ember-red seam down each side, dark teal leather gloves to the elbow and dark teal ankle boots",
+  "palette": [
+   [
+    "smoke lilac",
+    "#b7aed2"
+   ],
+   [
+    "ember red",
+    "#d2401e"
+   ],
+   [
+    "dark teal",
+    "#123f46"
+   ]
+  ],
+  "kit": "a single long, thin needle of smokeless red-white fire",
+  "variant": "smokeless fire needle",
+  "work": "Tailoring: sews fine seams and buttonholes at the tailor's workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-2",
+  "name": "Dragonkin lava-pouring mage",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge-hearted dragonkin who pours slow molten stone between armies until both sides go home.",
+  "personality": "gentle, patient, generous, immovable",
+  "expression": "warm, calm smile, soft eyes",
+  "face": "dark brown skin, a broad, handsome adult face with full cheeks, a wide soft nose and full lips; an enormous cloud of dark red curls; kind ember-orange eyes with slit pupils and heavy lashes; great rough basalt-grey horns curving out and up through the curls; small lava-brown scales along the cheekbones",
+  "body": "voluptuous",
+  "bodyText": "very tall and big-framed, a very full bust, wide hips, soft strong thighs and strong round arms; dark brown skin with lava-brown scales over the shoulders and forearms; a heavy lava-brown scaled tail",
+  "mark": "",
+  "heightCm": 185,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder shawl gown",
+  "clothes": "a lava-brown heavy woven gown with a wide shawl collar folded low off both bare shoulders, broad elbow-length sleeves lined in molten orange, a wide soft-stone hide belt at the waist, a full ankle-length skirt and flat hide boots",
+  "palette": [
+   [
+    "lava brown",
+    "#5a2c20"
+   ],
+   [
+    "molten orange",
+    "#ff7a1a"
+   ],
+   [
+    "soft stone",
+    "#b8aa9c"
+   ]
+  ],
+  "kit": "a slow, thick stream of glowing lava with a dark cooling crust",
+  "variant": "slow flowing lava",
+  "work": "Mining: breaks and hauls building stone at the quarry"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-3",
+  "name": "Dragonkin pink-flame show-off",
+  "archetypeFamily": "brat",
+  "twist": "A cocky dragonkin who throws sparkling pink fire and demands that somebody tell her how pretty it is.",
+  "personality": "cocky, vain, sharp-tongued, playful",
+  "expression": "smug grin, one brow raised, a small fang showing",
+  "face": "fair skin, a heart-shaped adult face with defined cheekbones, a pointed chin, a small upturned nose and glossy rose lips; hot-pink hair in two short puffy tails with loose side-swept bangs; gleaming gold eyes with slit pupils and long winged lashes; short glossy cream horns curling upward to pink tips; a few plum scales at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips and shapely legs; fair skin with a few plum scales on the shoulders; a glossy plum scaled tail",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop jacket with short skirt over shorts",
+  "clothes": "a sparkler-pink cropped jacket with short puffed sleeves and icing-white frills, hooked shut over the bust, bare midriff, a short tiered icing-white ruffled skirt open at the front over fitted ember-plum shorts, and plum heeled ankle boots with pink ribbon laces",
+  "palette": [
+   [
+    "sparkler pink",
+    "#ff5c9a"
+   ],
+   [
+    "icing white",
+    "#fff5f5"
+   ],
+   [
+    "ember plum",
+    "#6c1f45"
+   ]
+  ],
+  "kit": "a sparkling shower of bright pink fire",
+  "variant": "pink spark shower",
+  "work": "Cooking: browns sugar crusts and bakes sweet pastries in the kitchen"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-4",
+  "name": "Dragonkin ember-wall guardian",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A steadfast dragonkin gate guardian who turns her own embers into a wall nobody has crossed.",
+  "personality": "steadfast, quiet, disciplined, protective",
+  "expression": "steady, unblinking gaze, firm mouth",
+  "face": "bronze skin, a strong square-jawed adult face with a high-bridged nose, thick straight brows and a full, firm mouth; long straight dark brown hair parted in the centre, its ends glowing ember orange; steady orange eyes with slit pupils; thick scorched-black horns sweeping back and down behind the ears; dull bronze scales along the jaw",
+  "body": "curvy",
+  "bodyText": "a firm hourglass figure, a full bust, a clear waist, round hips, solid shoulders and strong thighs; bronze skin with dull bronze scales on the upper arms; a thick bronze scaled tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "armored",
+  "clothingSubtype": "bronze cuirass with war skirt",
+  "clothes": "a charred-bronze plate cuirass shaped to the waist with ember-orange light glowing in its seams, matching round shoulder plates and forearm guards over bare upper arms, and a heavy ash-white wool war skirt to the ankle hung with bronze hip plates, over bronze-capped boots",
+  "palette": [
+   [
+    "charred bronze",
+    "#6f4a2a"
+   ],
+   [
+    "ember glow",
+    "#f2612c"
+   ],
+   [
+    "ash white",
+    "#e2dfe0"
+   ]
+  ],
+  "kit": "a broad shield of burning embers",
+  "variant": "burning ember shield",
+  "work": "Smithing: tends the furnace and forges hinges and gate bars at the forge"
+ }
+]

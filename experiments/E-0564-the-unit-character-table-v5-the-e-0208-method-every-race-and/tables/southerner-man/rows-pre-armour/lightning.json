@@ -1,0 +1,163 @@
+[
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-1",
+  "name": "Tribal lightning spear warrior",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A fiery Tribal spear warrior who calls lightning to his spear tip and charges first into every fight.",
+  "personality": "fiery, brave, loyal, impatient",
+  "expression": "a wide, fierce grin",
+  "face": "a Tribal face, warm brown skin, high wide cheekbones, a broad straight nose, full lips, bright fierce dark eyes under strong straight brows, long black locs gathered up high on the crown and bound with silver rings",
+  "body": "hunk",
+  "bodyText": "hunk build, broad brown shoulders and chest, a hard defined stomach, strong brown thighs",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth",
+  "clothes": "bare chest, a short savanna-rust hide breechclout on a braided rust hide cord, a collar of spark-cyan glass beads at the throat, night-violet cords wound round both upper arms and both ankles, bare feet",
+  "palette": [
+   [
+    "spark cyan",
+    "#3fd6f0"
+   ],
+   [
+    "savanna rust",
+    "#a9512f"
+   ],
+   [
+    "night violet",
+    "#2d2048"
+   ]
+  ],
+  "kit": "a long ash-wood war spear with a broad leaf-shaped iron head crackling with cyan lightning",
+  "variant": "lightning war spear",
+  "work": "Smithing: forging spearheads and arrowheads at the forge",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-2",
+  "name": "Desert lightning-whip storm caller",
+  "archetypeFamily": "scary softie",
+  "twist": "A gruff Desert storm caller with a whip of lightning who quietly fears hurting people.",
+  "personality": "gruff, gentle, careful, shy, protective",
+  "expression": "a heavy scowl with worried eyes",
+  "face": "a Desert face with warm brown skin, a strong hooked nose, thick dark brows and deep-set eyes; wild short black hair; a dense black beard; bright amber eyes under a permanent scowl",
+  "body": "bara",
+  "bodyText": "massive sculpted bara build, broad brown chest and thick arms, hard defined abs showing at the sides",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sleeveless robe with side cutouts",
+  "clothes": "a sleeveless waist-length dusty-blue desert robe with wide side cutouts baring his flanks, a broad dust-brown sash tied flat with nothing hanging, tight dark blue fitted trousers, soft boots",
+  "palette": [
+   [
+    "dry storm",
+    "#5a6fa0"
+   ],
+   [
+    "dust brown",
+    "#93714c"
+   ],
+   [
+    "spark white",
+    "#f2f7ff"
+   ]
+  ],
+  "kit": "a long crackling whip of white dry-storm lightning from a leather grip",
+  "variant": "lightning whip",
+  "work": "Animal Handling: feeds and grooms the camels and goats in the stable",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern",
+  "lowerGarment": "tight dark blue fitted trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-3",
+  "name": "Island navy deserter",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sneering Island navy deserter who scoffs at every cause yet calls lightning down for his crew.",
+  "personality": "sneering, cynical, sharp-tongued, quietly loyal",
+  "expression": "a crooked, mocking sneer",
+  "face": "a Polynesian islander face, sun-tanned skin, messy sun-bleached brown hair to the shoulders, rough stubble, narrowed grey-green eyes, a broad soft nose, sharp cheekbones, a thin wry mouth",
+  "body": "lean",
+  "bodyText": "lean build, a wiry tanned chest and flat stomach, long ropy tanned arms",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "naval officer's coat open over the chest",
+  "clothes": "a salt-stained squall-navy naval officer's coat to the knee with tarnished brass buttons and frayed lightning-lilac piping on the cuffs and lapels, worn open over his bare chest with no shirt, a loose lightning-lilac neckerchief, fitted dark navy breeches, scuffed black boots to the calf",
+  "palette": [
+   [
+    "squall navy",
+    "#1e2b4a"
+   ],
+   [
+    "tarnished brass",
+    "#b8953f"
+   ],
+   [
+    "lightning lilac",
+    "#c9b8f2"
+   ]
+  ],
+  "kit": "a brass-hilted boarding cutlass with pale lilac storm lightning running along the blade",
+  "variant": "lightning cutlass",
+  "work": "Survival: netting, gutting and smoking fish for the camp",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-4",
+  "name": "Mediterranean storm-heir needle-bolt mage",
+  "archetypeFamily": "aloof prince",
+  "twist": "A haughty Mediterranean storm heir who strikes with one finger and leaves before the thunder.",
+  "personality": "haughty, cool, elegant, distant, precise",
+  "expression": "a cool half-lidded look of disdain",
+  "face": "a Mediterranean face with light olive skin, a straight fine nose, sharp cheekbones and a narrow jaw; long swept silver-dyed hair; haughty violet eyes; pierced ears with small silver rings",
+  "body": "hunk",
+  "bodyText": "sleek hunk build, light olive shoulder and chest, toned arms",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shoulder robe",
+  "clothes": "a flowing platinum-white elven robe embroidered with silver leaves, baring one shoulder and half the chest, a dark cypress-green belt, loose pale trousers, slim silver sandals",
+  "palette": [
+   [
+    "thunder violet",
+    "#7c6bd0"
+   ],
+   [
+    "leaf platinum",
+    "#dfe3e0"
+   ],
+   [
+    "dark cypress",
+    "#22403a"
+   ]
+  ],
+  "kit": "a single needle-thin violet lightning bolt from one raised fingertip",
+  "variant": "needle bolt",
+  "work": "Artistry: plays the lyre for the company's evening hall",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "elven"
+ }
+]

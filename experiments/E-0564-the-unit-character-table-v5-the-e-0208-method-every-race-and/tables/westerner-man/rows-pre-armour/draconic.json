@@ -1,0 +1,162 @@
+[
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-1",
+  "name": "Roman dragon-god judge",
+  "archetypeFamily": "divine entity",
+  "twist": "A stern, ancient dragon judge in Roman form who speaks slowly and honours courage above all.",
+  "personality": "stern, ancient, fair-minded, proud, patient",
+  "expression": "a level, heavy-lidded gaze, mouth firm and unsmiling",
+  "face": "a Roman face with fair skin that has a faint gold sheen, a strong high-bridged nose, a broad square jaw, clean-shaven, full stern lips, straight heavy black brows, slit-pupilled golden-green eyes, straight glossy black hair falling to the waist",
+  "body": "bara",
+  "bodyText": "towering, massively muscled build, huge sculpted chest and sharp abs, thick shoulders and arms, fair skin with a soft gold sheen",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, divine regalia",
+  "clothes": "a high-collared mantle of overlapping bronze dragon scales lined in molten rose, open over a fully bare chest and abs, a low bronze diadem with two short swept-back horns, a broad bronze belt, a long opaque god-gold silk waist-drape falling to the ankles, bronze-strapped sandals",
+  "palette": [
+   [
+    "dragon bronze",
+    "#a9702f"
+   ],
+   [
+    "god gold",
+    "#f6d36a"
+   ],
+   [
+    "molten rose",
+    "#d5566a"
+   ]
+  ],
+  "kit": "bronze-coloured dragon fire and a pair of spectral bronze dragon wings",
+  "variant": "bronze dragon fire",
+  "work": "Roguery: the Salon's most honoured courtier, who receives noble guests and charms them with grave, courtly attention",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-2",
+  "name": "European river-dragon pilot",
+  "archetypeFamily": "cool guy",
+  "twist": "An easy-going European river pilot who fights beside his slender river dragon and never hurries.",
+  "personality": "easy-going, confident, unhurried, dependable",
+  "expression": "a relaxed half-smile, eyes calm and slightly narrowed",
+  "face": "a European face with fair, sun-flushed skin, a straight nose, high cheekbones, a lean strong jaw under light chestnut stubble, relaxed grey eyes, short tousled chestnut hair with sun-lightened ends",
+  "body": "hunk",
+  "bodyText": "tall, athletic muscular build, firm chest, defined abs, strong rower's shoulders and bare arms, fair skin sun-flushed on the arms and neck",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "close-cut sleeveless brocade tunic",
+  "clothes": "a sleeveless river-green brocade tunic with a low stand collar, cut close to the chest and waist and fastened down one side with knotted cord clasps, hip-length with short side slits, bare muscular arms, koi-coral lacquered forearm guards, a narrow coral cord belt, close ink-violet breeches, soft dark violet boots",
+  "palette": [
+   [
+    "river green",
+    "#3aa17a"
+   ],
+   [
+    "koi coral",
+    "#f2735a"
+   ],
+   [
+    "ink violet",
+    "#35284f"
+   ]
+  ],
+  "kit": "a slim, long-whiskered river dragon spirit of clear green water with coral fins, no longer than a man is tall",
+  "variant": "river dragon spirit",
+  "work": "Negotiation: trader who settles cargo prices and river tolls at the trading house",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-3",
+  "name": "European red-dragon keeper",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A grumbling European who complains about his lazy dragon spirit and would die to protect it.",
+  "personality": "grumbling, sarcastic, stubborn, protective, warm underneath",
+  "expression": "a sour sideways scowl with one brow raised, eyes fond",
+  "face": "a European face with ruddy fair skin, a broad, slightly crooked nose, round ruddy cheeks, thick auburn brows, sharp green eyes with tired creases, short scruffy auburn hair sticking up at the crown, a full untidy auburn beard",
+  "body": "bear",
+  "bodyText": "big, heavy-set build, broad thick chest, a large solid round belly, heavy shoulders and strong thick arms, ruddy fair skin",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "patched scale breastplate over padded cloth",
+  "clothes": "a rounded breastplate of red dragon scales curved over the big belly, patched with mismatched darker red plates and held by thick leather side straps, a padded grey gambeson with quilted sleeves pushed to the elbows, a hoard-yellow wool neckerchief, a wide brown belt, thick grey wool trousers, scuffed heavy boots",
+  "palette": [
+   [
+    "patched scale red",
+    "#b8402c"
+   ],
+   [
+    "padding grey",
+    "#8e9094"
+   ],
+   [
+    "hoard yellow",
+    "#e6c550"
+   ]
+  ],
+  "kit": "a fat, short-legged red dragon spirit the size of a large dog, breathing thick smoke and small flames",
+  "variant": "fat red dragon spirit",
+  "work": "Lore: barkeep who pours the ale and tells old dragon tales to the guests",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-4",
+  "name": "European dragonfire mercenary",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold European dragon slayer who rents out the fire he took and trusts no one.",
+  "personality": "cold, mercenary, distrustful, precise",
+  "expression": "a flat, icy stare, lips pressed in a faint sneer",
+  "face": "a European face with pale skin, a narrow straight nose, sharp cheekbones, a hard clean-shaven jaw, low dark brows, cold grey eyes, a short jagged crop of dark brown hair, an old smooth healed burn scar covering his left cheek and jaw",
+  "body": "hunk",
+  "bodyText": "tall, hard-muscled build, broad shoulders, a firm chest and tight waist, long strong legs, pale skin",
+  "mark": "face scar: old healed burn over the left cheek and jaw",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "dragonbone half-plate",
+  "clothes": "fitted half-plate of polished black dragonbone with ivory rib-shaped ridges across the chest, one large pauldron on the right shoulder with three short ivory horns, a black hide sleeve on the other arm, clawed black gauntlets, a belt with an acid-green enamelled buckle, a long black dragon-scale skirt split at the sides over close black trousers, armoured boots",
+  "palette": [
+   [
+    "dragonbone black",
+    "#272529"
+   ],
+   [
+    "bone ivory",
+    "#e3d9c2"
+   ],
+   [
+    "acid green",
+    "#93c22b"
+   ]
+  ],
+  "kit": "a large hollow dragon horn capped in black iron, pouring out stolen acid-green dragonfire",
+  "variant": "dragonfire horn",
+  "work": "Intimidation: trainer at the Training Pit, who hardens fighters and keeps order with a look",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "dragonkin"
+ }
+]

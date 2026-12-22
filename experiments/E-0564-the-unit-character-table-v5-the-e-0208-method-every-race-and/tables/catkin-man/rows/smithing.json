@@ -52,9 +52,9 @@
   "mark": "face scar: a wide healed burn across the right cheek",
   "heightCm": 193,
   "bulge": "large",
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "shorts and half-chaps with a chained shoulder cap",
-  "clothes": "snug molten-red wool shorts ending high on the thigh, with scorched-grey hide half-chaps buckled round the lower thighs and shins in brass, a plain scorched-grey belt with nothing hanging from it, one thick scorched-grey leather cap on the left shoulder held by two iron chains that run slantwise over his bare chest to a brass ring at the ribs, bare arms and abs, heavy dark boots",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "mail, sleeveless waist-length vest of thick chain links with slanting red stripes",
+  "clothes": "a sleeveless mail vest of thick scorched-grey chain links he forged himself, tight over his huge chest and abs and ending at the waist, broad slanting stripes of molten-red enamelled links across the front, closed at both sides with heavy brass buckles, one thick scorched-grey leather cap on the left shoulder, bare arms; snug molten-red wool shorts ending high on the thigh, a plain scorched-grey belt with nothing hanging from it, scorched-grey hide half-chaps buckled in brass round the lower thighs and shins, heavy dark boots",
   "palette": [
    [
     "scorched grey",
@@ -72,7 +72,7 @@
   "kit": "a matched pair of short, heavy forge hammers with brass-banded hafts",
   "variant": "twin forge hammers",
   "work": "Smithing: forges and welds heavy chain at the forge",
-  "lowerGarment": "snug molten-red wool shorts"
+  "lowerGarment": "snug molten-red wool shorts ending high on the thigh"
  },
  {
   "kind": "merc",
@@ -165,9 +165,9 @@
   "mark": "",
   "heightCm": 173,
   "bulge": "none",
-  "clothingFamily": "armored",
-  "clothingSubtype": "mismatched half-plate",
-  "clothes": "mismatched half-plate over a padded burnt-plum tunic: a blued-steel breastplate, one large polished-brass shoulder guard and one small blued-steel one, a brass gauntlet on one hand and a bare hand on the other, a narrow brass visor lifted on a brow band that leaves the hair and ears free, fitted burnt-plum trousers, one brass and one blued-steel greave",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "full plate, inventor's mismatched plate in two metals",
+  "clothes": "full plate from neck to foot built from mismatched test pieces, a blued-steel breastplate and polished-brass belly plates fitted to his chest and waist and buckled shut at the sides, one large round brass shoulder plate and one small pointed blued-steel one, one arm plated in brass and the other in blued steel, a brass gauntlet on one hand and the other hand bare, thigh plates and greaves in swapped metals, plated boots, burnt-plum padding showing at every joint, head bare",
   "palette": [
    [
     "blued steel",

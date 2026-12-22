@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-1",
+  "name": "Roman writing-tablet maker thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A flawless Roman writing-tablet maker who planes each board silently and follows every instruction exactly.",
+  "personality": "precise, silent, obedient, composed",
+  "expression": "cool and blank, eyes level, lips lightly closed",
+  "face": "a Roman face with cool ivory skin, a straight high-bridged nose, smooth high cheekbones and a small, still mouth; sleek black chin-length bob with an exact straight fringe; pale blue eyes under fine level brows; a composed adult woman",
+  "body": "slender",
+  "bodyText": "tall and willowy, cool ivory skin, long neck, narrow waist, long legs, light muscle in the forearms",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted scriptorium uniform",
+  "clothes": "a faded slate scriptorium jacket cut close to the body, closed down one side with small dark walnut-brown clasps, its low collar open at the throat; beeswax-yellow cloth sleeve guards tied from wrist to elbow; a straight narrow slate skirt to mid-calf, shiny with wear and neatly darned at the hem; flat worn dark brown shoes",
+  "palette": [
+   [
+    "faded slate",
+    "#66717b"
+   ],
+   [
+    "beeswax",
+    "#cdb170"
+   ],
+   [
+    "dark walnut",
+    "#594435"
+   ]
+  ],
+  "kit": "a small wooden block plane and a smooth blank writing-tablet board",
+  "variant": "small wood plane",
+  "work": "Crafting: planes and frames wooden writing tablets in the workshop",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Perfectly trained",
+  "before": "A writing-tablet maker for a great scriptorium",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rawhide cord collar sits close round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a small wood plane",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-2",
+  "name": "European clog-maker thrall",
+  "archetypeFamily": "genki",
+  "twist": "A lively European clog maker who taps out dances while testing every pair she finishes.",
+  "personality": "lively, cheerful, tireless, friendly",
+  "expression": "a wide open smile, bright eyes, brows lifted",
+  "face": "a European face with rosy fair skin, freckles over the nose and cheeks, a softly rounded jaw, a broad smile and fine laugh lines; copper-brown hair in two thick braids looped up at the ears, loose wisps at the temples; lively green eyes; a sunny adult woman",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, rosy fair skin, freckled shoulders, strong dancer's calves",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a faded blue-checked cloth wrap crossed over the bust and knotted behind the back, shoulders and midriff bare; a short flared skirt of ragged wood-shaving-tan sackcloth with a torn hem and clay-red patches, over short tan cloth shorts; legs bare above a pair of plain, scuffed wooden clogs",
+  "palette": [
+   [
+    "faded check blue",
+    "#718ba3"
+   ],
+   [
+    "wood shaving",
+    "#d2b582"
+   ],
+   [
+    "clay red",
+    "#a0604a"
+   ]
+  ],
+  "kit": "a short hooked carving knife and a half-finished wooden clog",
+  "variant": "hooked clog knife",
+  "work": "Crafting: carves and hollows wooden clogs for the household",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Cheerful survivor",
+  "before": "A village clog maker who danced at fairs",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a carving knife and a wooden clog",
+  "keepsake": "a tiny clay-red painted wooden clog charm on a cord round her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-3",
+  "name": "European rope-walk spinner thrall",
+  "archetypeFamily": "tough survivor",
+  "twist": "A hardy European rope-walk spinner who loves the longest, hardest twisting shifts and gladly asks for more.",
+  "personality": "hardy, tireless, cheerful under strain, stubborn, plain-spoken",
+  "expression": "a satisfied, breathless grin, eyes bright with effort",
+  "face": "a European face, grown and handsome, with ruddy fair skin and a scatter of freckles across the nose and cheekbones, broad high cheekbones, a strong straight nose, a wide full mouth and a small cleft in the chin; thick chestnut hair pulled up in a high tail tied with hemp twine, a few loose strands at the temples; warm hazel eyes under dark, well-drawn brows",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, with firm strong arms from the rope work; ruddy fair freckled skin on her bare shoulders, arms and upper chest",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless undyed hemp smock reaching mid-thigh, its front unlaced low over a coarse tar-black linen chest band, cinched at the waist with a faded teal cloth strip knotted at the side, the hem frayed and stiff with tar, over close-fitting tar-black linen leggings cut off below the knee and plain hemp-soled wrap shoes; shoulders, arms and cleavage show",
+  "palette": [
+   [
+    "hemp",
+    "#b5a27c"
+   ],
+   [
+    "tar black",
+    "#3d3a36"
+   ],
+   [
+    "faded teal",
+    "#5e7f7a"
+   ]
+  ],
+  "kit": "a coil of new hemp rope",
+  "variant": "coiled hemp rope",
+  "work": "Crafting: spins and twists hemp into rope on the rope walk",
+  "heritage": "european",
+  "skin": "ruddy fair, freckled",
+  "dress": "western",
+  "disposition": "Masochistic",
+  "before": "A spinner on a harbour town's rope walk",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "A riveted band collar of rough dark iron sits snug round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a coil of hemp rope",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-4",
+  "name": "European dice-carver thrall",
+  "archetypeFamily": "trickster",
+  "twist": "A grinning European dice carver who makes honest game pieces now and watches every locked door.",
+  "personality": "sly, playful, observant, patient",
+  "expression": "a crooked, knowing grin, eyes glancing sideways",
+  "face": "a European face with light skin, a pointed chin, high angled brows, a slim nose and a beauty spot beside a wide, grinning mouth; tousled caramel hair swept over to one shoulder, the other side tucked behind her ear; sly hazel eyes; a sharp-witted adult woman",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a nipped waist and round hips, light smooth skin, slim quick hands",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted jacket-bodice and breeches",
+  "clothes": "a faded emerald gaming-house jacket-bodice with diamond-stitched panels, moulded from bust to hip and hooked up the front to a square neckline, its tight sleeves ending at the elbow with frayed old-ivory piping; close black cloth breeches rubbed pale at the knees; scuffed black low boots",
+  "palette": [
+   [
+    "faded emerald",
+    "#4d7a64"
+   ],
+   [
+    "black",
+    "#2f2e31"
+   ],
+   [
+    "old ivory",
+    "#dccfae"
+   ]
+  ],
+  "kit": "a fine wood-handled chisel and a few small carved wooden game pieces",
+  "variant": "fine carving chisel",
+  "work": "Crafting: carves wooden game pieces, draughts and dice for the tavern tables",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Schemer",
+  "before": "A carver of loaded dice for gaming houses",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Her wrists are tied in front with rough rope, a short length of slack between them, and a riveted iron collar sits round her neck with a short broken chain hanging from its front.",
+  "jobPiece": "a fine chisel",
+  "keepsake": "a carved old-ivory die tied to her waist on a thin cord"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-5",
+  "name": "Roman plank-sawyer thrall",
+  "archetypeFamily": "tomboy",
+  "twist": "A sporty Roman plank sawyer who works at her own speed and laughs at every threat.",
+  "personality": "easy-going, stubborn, bold, competitive",
+  "expression": "a mocking, lopsided grin, chin up, eyes hard",
+  "face": "a Roman face with fair skin flushed from work, a strong high-bridged nose, a square jaw, thick straight brows and a wide mouth; short tousled dark brown hair pushed up by a sawdust-tan cloth headband; bright grey eyes; a handsome, tough adult woman",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, fair skin with a sheen of sweat, firm broad shoulders, defined arms, a flat hard stomach and strong thighs",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped vest with short trunks",
+  "clothes": "a faded green sleeveless chariot-yard vest cut off at the ribs, laced shut at the front with sawdust-tan cord and frayed along the hem, arms and stomach bare; short snug green cloth trunks patched with brown hide at the hips and seat, thighs bare; scuffed brown hide ankle boots",
+  "palette": [
+   [
+    "racing green",
+    "#55765a"
+   ],
+   [
+    "sawdust",
+    "#cfae78"
+   ],
+   [
+    "hide brown",
+    "#71523b"
+   ]
+  ],
+  "kit": "a long two-handled plank saw with a toothed iron blade and worn wooden grips",
+  "variant": "two-handled plank saw",
+  "work": "Crafting: saws logs into planks and beams for the workshop",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Defiant",
+  "before": "A sawyer who built chariots for the races",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A thick, rough iron bracer covers each forearm from wrist to mid-forearm, the two joined by a heavy chain that pulls taut between her flexed arms, and a broad flat iron collar sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a two-handled plank saw",
+  "keepsake": ""
+ }
+]

@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-1",
+  "name": "Mediterranean trident admiral",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A theatrical Mediterranean admiral who raises a gilded trident and swears the sea itself obeys her command.",
+  "personality": "grandiose, dramatic, fearless, warm-hearted",
+  "expression": "a proud, knowing smirk",
+  "face": "a Mediterranean face, light olive skin, glossy dark curls to the shoulders crowned with a thin gold laurel, bright green eyes, strong arched brows, a straight nose, full lips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, light olive skin on her throat and hands",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "military",
+  "clothingSubtype": "naval waistcoat with one-shoulder sea-cape",
+  "clothes": "a fitted deep blue double-breasted naval waistcoat with gold buttons and a gold-braided stand collar over a white lawn shirt with full gathered sleeves, a short deep blue sea-cape thrown over the left shoulder only and clasped with a gold anchor brooch, gold aiguillette cords looped from the right shoulder, a crimson sash knotted at the hip, close white knee breeches, black sea boots folded down below the knee",
+  "palette": [
+   [
+    "deep blue",
+    "#1b2f60"
+   ],
+   [
+    "gold",
+    "#cfa33b"
+   ],
+   [
+    "crimson",
+    "#a31f2b"
+   ]
+  ],
+  "kit": "a gilded three-pronged trident with a crimson tassel",
+  "variant": "gilded trident",
+  "work": "leadership: recruiter who signs on new mercenaries at the gate",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-2",
+  "name": "Desert lamellar outrider",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool Desert caravan outrider who keeps watch with a long spear and speaks only when it matters.",
+  "personality": "calm, reserved, watchful, quietly loyal",
+  "expression": "a level, unreadable gaze",
+  "face": "a Desert face, warm brown skin, black hair in a long low braid, cool grey eyes under straight dark brows, a high-bridged nose, sharp cheekbones",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, strong thighs, warm brown arms",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "armored",
+  "clothingSubtype": "char-aina mirror plates over mail",
+  "clothes": "a polished steel char-aina of four square mirror plates laced together with indigo cord over a hip-length long-sleeved steel mail shirt, a steel mail hood worn down around the neck, a quilted sand-coloured gambeson skirt falling straight to the knee, fitted indigo trousers, soft sand leather riding boots",
+  "palette": [
+   [
+    "sand",
+    "#d3bb87"
+   ],
+   [
+    "steel",
+    "#848b93"
+   ],
+   [
+    "indigo",
+    "#283a7a"
+   ]
+  ],
+  "kit": "a long steel-tipped cavalry spear with an indigo horsetail tassel",
+  "variant": "tasselled cavalry spear",
+  "work": "leadership: drill trainer who sets the guard watches",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-3",
+  "name": "Island club-spear fighter",
+  "archetypeFamily": "tomboy",
+  "twist": "A laughing Island fighter who swings a hardwood club-spear and is one of the lads in every brawl.",
+  "personality": "easy-going, bold, sporty, generous",
+  "expression": "a wide, toothy grin",
+  "face": "a Polynesian islander face, sun-tanned skin, wavy dark brown hair piled in a messy bun, hazel eyes, a broad soft nose, high wide cheekbones, thick brows",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, a firm sun-tanned belly and arms",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "chest wrap and trunks",
+  "clothes": "sun-yellow tapa-print chest wrap tied at the back, bare midriff, short navy sailcloth trunks with a white rope belt, white cord anklets, bare feet",
+  "palette": [
+   [
+    "sunshine",
+    "#f5d04a"
+   ],
+   [
+    "navy",
+    "#1d2e4f"
+   ],
+   [
+    "white",
+    "#fafafa"
+   ]
+  ],
+  "kit": "a long hardwood club-spear with a flat bladed head and a pointed butt",
+  "variant": "hardwood club-spear",
+  "work": "crafting: splits and planes planks for the boatsheds",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-4",
+  "name": "Tribal herd-guard spearwoman",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A gentle Tribal herd guardian who walks with a long stabbing spear and tends every hurt traveller she meets.",
+  "personality": "gentle, devoted, patient, brave",
+  "expression": "a soft, kind smile",
+  "face": "a Tribal face, deep brown skin, a puffy cloud of curls held by a beaded rose headband, warm amber eyes, a broad soft nose, full round cheeks, long lashes",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, deep brown skin on her bare shoulder and arms",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shoulder wrap dress with open side",
+  "clothes": "rose wrap dress tied over one shoulder, a small feather fringe at the neckline, open from hip to mid-thigh on one side, pale gold beaded waist cord, earth-brown leather sandals",
+  "palette": [
+   [
+    "rose",
+    "#e07a9a"
+   ],
+   [
+    "earth brown",
+    "#6b4426"
+   ],
+   [
+    "pale gold",
+    "#e8d48a"
+   ]
+  ],
+  "kit": "a long broad-bladed stabbing spear and an oval cowhide shield",
+  "variant": "broad stabbing spear",
+  "work": "doctor: dresses wounds in the infirmary",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern"
+ }
+]

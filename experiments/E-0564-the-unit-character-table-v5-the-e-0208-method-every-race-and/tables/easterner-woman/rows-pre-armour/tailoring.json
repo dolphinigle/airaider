@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-1",
+  "name": "Japanese silk embroiderer",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool Japanese embroiderer whose perfect stitches say far more than she ever does.",
+  "personality": "cool, precise, quiet, privately tender",
+  "expression": "calm and unreadable, lips closed, eyes lowered a little",
+  "face": "a Japanese face, an elegant adult woman with fair, cool-toned skin, a long oval face, a slim straight nose, single-lidded violet-grey eyes with dark lashes and a small pale mouth; silver-dyed hair, perfectly straight to the waist, with blunt bangs at the brow",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, fair skin on her neck and one bare arm, long fine fingers",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "high-necked silk sheath with one embroidered sleeve",
+  "clothes": "a narrow black silk sheath dress, high-necked and ankle length, cut close from throat to hem with a short walking slit at the calf; the left arm bare to the shoulder, the right in a long fitted silver-lilac sleeve covered in pale gold embroidered cranes; a thin pale gold waist cord and flat black silk shoes",
+  "palette": [
+   [
+    "silver lilac",
+    "#c9bfe0"
+   ],
+   [
+    "black",
+    "#17161c"
+   ],
+   [
+    "pale gold",
+    "#e0c67a"
+   ]
+  ],
+  "kit": "a round wooden embroidery hoop holding lilac silk with a half-finished gold crane, and a slim needle case of fine needles and gold thread",
+  "variant": "embroidery hoop",
+  "work": "Tailoring: embroiders silk robes, collars and banners in the tailor's workshop",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-2",
+  "name": "Chinese court dressmaker",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A proud Chinese dressmaker who dresses only the finest clients and considers herself the finest.",
+  "personality": "proud, elegant, exacting, generous to those she approves of",
+  "expression": "a haughty, satisfied smile with one eyebrow raised",
+  "face": "a Chinese face, a striking adult beauty with fair, warm-toned skin, high rounded cheekbones, a small straight nose, upswept dark green eyes under fine arched brows and full plum-painted lips; black hair in long glossy ringlets, swept up on one side with a gold comb set with emeralds",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth fair shoulders and back",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder corset gown with an open back",
+  "clothes": "a royal purple off-shoulder gown with deep champagne ruffles round the neckline and elbows, a structured champagne corset waist laced with emerald ribbon, the back open to the waist, and a full floor-length skirt in tiered purple ruffles; an emerald velvet choker and purple heeled shoes",
+  "palette": [
+   [
+    "royal purple",
+    "#5e2a8c"
+   ],
+   [
+    "champagne",
+    "#f2dcb3"
+   ],
+   [
+    "emerald",
+    "#129166"
+   ]
+  ],
+  "kit": "long gilded dressmaking shears on an emerald ribbon, and a small headless tabletop dress form draped in champagne silk",
+  "variant": "shears and dress form",
+  "work": "Tailoring: designs, cuts and fits court gowns in the tailor's workshop",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-3",
+  "name": "Korean patchwork quilter",
+  "archetypeFamily": "dandere",
+  "twist": "A quiet Korean quilter who pieces warm blankets and speaks mostly through small gifts.",
+  "personality": "shy, thoughtful, patient, generous",
+  "expression": "a small shy smile with a faint blush",
+  "face": "a Korean face, a gentle-looking adult woman with fair skin and a light blush, a soft heart-shaped face, a low-bridged rounded nose, straight soft brows and large warm brown eyes; dark chestnut hair parted in the middle into two loose low braids over the collarbones, with fine strands slipping free",
+  "body": "slender",
+  "bodyText": "slim and long-limbed, a narrow waist, gently rounded shoulders, light muscle, fair skin, nimble hands",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted quilted pinafore gown",
+  "clothes": "a long powder-blue pinafore gown in diamond quilting, fitted through the chest and waist and falling in a gentle flare to the ankle, tied behind with a wide slate ribbon, with a patchwork band of blue, apricot and slate at the hem; a close ribbed apricot underblouse with a high neck and long snug sleeves; slate felt ankle boots",
+  "palette": [
+   [
+    "powder blue",
+    "#bcd2ee"
+   ],
+   [
+    "apricot",
+    "#f5b36b"
+   ],
+   [
+    "slate",
+    "#556070"
+   ]
+  ],
+  "kit": "a folded patchwork quilt, a brass thimble on one finger, and a ribbon-tied bundle of cloth squares with a quilting needle and thread",
+  "variant": "quilt and thimble",
+  "work": "Tailoring: pieces and stitches warm blankets and padded linings in the tailor's workshop",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-4",
+  "name": "Japanese silk laundress",
+  "archetypeFamily": "airhead",
+  "twist": "A dreamy, smiling Japanese laundress who hangs up silks and forgets which sheet is whose.",
+  "personality": "dreamy, sunny, forgetful, kind",
+  "expression": "a soft, open smile with a faraway look",
+  "face": "a Japanese face, a lovely adult woman with fair, rosy skin, a round-cheeked oval face, a small soft nose, light brown eyes with gently drooping outer corners and full pink lips; honey-blonde hair in thick fluffy waves to the middle of her back, loosely held off one ear by a silver leaf clip",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, rounded bare shoulders and arms, fair rosy skin",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-sided leaf-hemmed dress over an opaque slip",
+  "clothes": "an airy mint dress with a gathered neckline held by two silver leaf clasps, shoulders and arms bare, the sides open from underarm to hip and loosely tied with lemon ribbons, the skirt cut into overlapping leaf-shaped points at the knee; beneath it a fitted opaque white linen slip to mid-thigh; a lemon sash and flat white laced sandals",
+  "palette": [
+   [
+    "mint",
+    "#a8ecd2"
+   ],
+   [
+    "white",
+    "#ffffff"
+   ],
+   [
+    "lemon",
+    "#f7ea6b"
+   ]
+  ],
+  "kit": "a round wooden washing tub heaped with wet white and lemon silks, with a coil of clothes line and a string of wooden pegs",
+  "variant": "washing tub",
+  "work": "Tailoring: washes, rinses and hangs the company's silks and linens in the laundry",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-5",
+  "name": "Korean court silk weaver",
+  "archetypeFamily": "schemer",
+  "twist": "A smiling Korean silk weaver who hears every noble's secrets while taking their measurements.",
+  "personality": "charming, observant, discreet, calculating",
+  "expression": "a polite, knowing smile with narrowed eyes",
+  "face": "a Korean face, a polished adult woman with fair, clear skin, wide smooth cheekbones tapering to a neat chin, a straight narrow nose, long narrow single-lidded brown eyes and magenta-tinted lips; black hair braided and coiled into a glossy chignon at the nape, fixed with a long old-gold pin",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, upright shoulders, fair skin at the throat and hands",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted court seamstress uniform",
+  "clothes": "a peacock-blue silk court jacket with a crossed collar edged in old gold, fitted closely to the waist with narrow wrist-length sleeves; a narrow ankle-length magenta wrapped skirt; a wide old-gold measuring sash with small loops for bobbins and pins; peacock-blue silk slippers",
+  "palette": [
+   [
+    "peacock blue",
+    "#0f5f87"
+   ],
+   [
+    "magenta",
+    "#c02a83"
+   ],
+   [
+    "old gold",
+    "#b79339"
+   ]
+  ],
+  "kit": "a polished boat-shaped loom shuttle wound with magenta silk, and a long gold measuring cord marked with plain knots",
+  "variant": "loom shuttle",
+  "work": "Tailoring: weaves silk on the loom and takes clients' measurements in the tailor's workshop",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern"
+ }
+]

@@ -1,0 +1,203 @@
+[
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-1",
+  "name": "European spit-roast cook",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A fiery European spit cook who shouts over the flames and defends every kitchen hand.",
+  "personality": "fiery, brave, loud, protective",
+  "expression": "a fierce, open grin with bright eyes",
+  "face": "a handsome European face with fair skin flushed warm over the cheekbones, a straight nose, a strong square jaw, thick auburn brows, vivid green eyes, spiky auburn hair swept up off the forehead, clean-shaven",
+  "body": "hunk",
+  "bodyText": "tall, athletic hunk build with broad shoulders, a firm full chest, a narrow waist and strong forearms, fair skin flushed at the neck and arms",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug wrap shirt and tight trousers",
+  "clothes": "a snug hot-pink cotton wrap shirt crossed high over the chest and pulled tight across the shoulders, sleeves rolled above the elbows, a wide mango sash knotted at the hip, fitted palm-green trousers, brown leather sandals",
+  "palette": [
+   [
+    "hot pink",
+    "#d93b78"
+   ],
+   [
+    "mango",
+    "#f7a53b"
+   ],
+   [
+    "palm green",
+    "#1f6b4a"
+   ]
+  ],
+  "kit": "a long iron roasting spit and a basting brush with a wooden handle",
+  "variant": "roasting spit",
+  "work": "Cooking: roasts whole joints on the spit for the mess hall",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-2",
+  "name": "European master pie maker",
+  "archetypeFamily": "craftsman",
+  "twist": "A proud European pie maker who crimps every crust by hand and refuses all shortcuts.",
+  "personality": "proud, skilled, stubborn, hearty",
+  "expression": "a proud, satisfied half-smile with one brow raised",
+  "face": "a ruggedly handsome European face with fair skin and rosy cheeks, a broad straight nose, a wide firm chin, warm hazel eyes with light laugh lines, short wavy chestnut hair brushed back, a thick chestnut moustache curled at the tips",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy shoulders and thick baker's forearms, fair rosy skin",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "baker's smock",
+  "clothes": "a roomy crust-gold linen baker's smock with full sleeves cuffed at the elbows, a plum neckerchief tied at the throat, a long mint apron wrapped over the round belly, loose plum trousers, sturdy brown leather shoes",
+  "palette": [
+   [
+    "crust gold",
+    "#d9a066"
+   ],
+   [
+    "plum jam",
+    "#6b2f5c"
+   ],
+   [
+    "mint",
+    "#bfe3cf"
+   ]
+  ],
+  "kit": "a broad wooden pie peel and a heavy rolling pin",
+  "variant": "pie peel",
+  "work": "Cooking: makes and bakes meat and fruit pies in the kitchen",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-3",
+  "name": "Roman dumpling cook",
+  "archetypeFamily": "foodie",
+  "twist": "A jolly Roman who stuffs dumplings from dawn to dusk and samples every batch with joy.",
+  "personality": "jolly, generous, easy-going, warm",
+  "expression": "a beaming smile with happy, half-closed eyes",
+  "face": "a charming adult Roman face with fair skin, full rosy cheeks, a rounded Roman nose, a soft strong chin, thick dark brows, bright hazel eyes, loose short dark brown curls, clean-shaven",
+  "body": "chubby",
+  "bodyText": "a big soft belly, round shoulders, plump arms and thick thighs, little visible muscle, fair rosy skin",
+  "mark": "",
+  "heightCm": 170,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "waistcoat and shirt straining over the belly",
+  "clothes": "a basil-green wool waistcoat with brass buttons pulled snug over the soft belly, a tomato-red linen shirt with an open collar and sleeves rolled over plump forearms, fitted dough-cream trousers, soft brown ankle boots",
+  "palette": [
+   [
+    "basil",
+    "#3f8a4a"
+   ],
+   [
+    "tomato",
+    "#d8432f"
+   ],
+   [
+    "dough",
+    "#f3e3c3"
+   ]
+  ],
+  "kit": "a round brass dumpling pot with a lid and a long slotted spoon",
+  "variant": "dumpling pot",
+  "work": "Cooking: fills and boils dumplings for the mess hall",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-4",
+  "name": "Roman brick-oven bread master",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Roman bread master who tends the great brick ovens and feeds the whole legion.",
+  "personality": "silent, steady, disciplined, dependable",
+  "expression": "a calm, level stare with a closed mouth",
+  "face": "a strikingly handsome Roman face with fair skin, a high-bridged Roman nose, a heavy square jaw under thick black stubble, straight black brows, deep-set grey eyes, black hair in a close crop",
+  "body": "bara",
+  "bodyText": "massive bara build with a huge chest, sculpted abs, boulder shoulders and thick arms, fair skin over the bare half of the chest",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shouldered shirt, open chest",
+  "clothes": "a one-shouldered bronze-red linen work shirt with an old-gold scale-patterned hem band, leaving one shoulder and half the chest bare, tucked into snug ember-black wool breeches, a plain old-gold buckled belt with nothing hanging from it, a scale-patterned bronze wrist guard, dark leather boots",
+  "palette": [
+   [
+    "bronze red",
+    "#9c4a2f"
+   ],
+   [
+    "old gold",
+    "#b8923c"
+   ],
+   [
+    "ember black",
+    "#2f2624"
+   ]
+  ],
+  "kit": "a long iron oven rake with a wooden grip",
+  "variant": "oven rake",
+  "work": "Cooking: fires the brick ovens and bakes the daily bread for the mess hall",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "dragonkin",
+  "lowerGarment": "snug ember-black wool breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-5",
+  "name": "European waffle cook",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A gentle European waffle cook who serves everyone with a shy smile and extra cream.",
+  "personality": "gentle, shy, kind, generous",
+  "expression": "a shy, warm smile with a faint blush",
+  "face": "a handsome young adult European face with fair freckled skin, a slim straight nose, a clean-cut jaw, full lips, soft blue eyes, strawberry-brown hair in soft curls falling over the brow, clean-shaven",
+  "body": "hunk",
+  "bodyText": "fit hunk build with wide shoulders, a firm chest, a trim waist and toned arms, fair skin with freckles over the shoulders",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted cook's jacket",
+  "clothes": "a powder-blue cotton cook's jacket cut close over the chest and waist with two rows of pearl buttons, a low stand collar and butter-yellow cuffs, a small rose-pink waist apron with a bow at the back, slim butter-cream trousers, polished brown shoes",
+  "palette": [
+   [
+    "powder blue",
+    "#a9cbe8"
+   ],
+   [
+    "rose pink",
+    "#f2b4c0"
+   ],
+   [
+    "butter",
+    "#f7e7a6"
+   ]
+  ],
+  "kit": "a pair of long-handled iron waffle irons with a honeycomb pattern",
+  "variant": "waffle irons",
+  "work": "Cooking: bakes waffles and sweet breakfasts for the mess hall",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ }
+]

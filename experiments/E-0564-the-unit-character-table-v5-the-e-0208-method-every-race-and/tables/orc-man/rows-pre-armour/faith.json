@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-1",
+  "name": "Orc oath-bound temple knight",
+  "archetypeFamily": "blind loyalist",
+  "twist": "An obedient orc temple knight for whom the high priest's word is the only truth.",
+  "personality": "obedient, devout, disciplined, unquestioning",
+  "expression": "calm, unblinking stare, closed mouth",
+  "face": "smooth sage-green skin, a handsome, symmetrical adult face with a square clean-shaven jaw, straight nose and level black brows, two small, even, polished tusks, long pointed ears, black hair in a short, even temple cut with a straight hairline, wide unblinking brown eyes",
+  "body": "hunk",
+  "bodyText": "tall, well-proportioned muscular build, broad chest, defined abs, narrow waist, smooth sage-green skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "full plate, smooth temple knight",
+  "clothes": "smooth, undecorated white-bronze full plate shaped close to a broad chest and narrow waist, a high closed collar up to the jaw, rounded plain pauldrons, iron-blue padded cloth at the elbows and knees, a wide vow-purple sash knotted at the back with its long ends hanging behind, head bare",
+  "palette": [
+   [
+    "white bronze",
+    "#d8ccb0"
+   ],
+   [
+    "vow purple",
+    "#5b2a86"
+   ],
+   [
+    "iron blue",
+    "#46586b"
+   ]
+  ],
+  "kit": "a straight longsword with a plain white-bronze hilt and a purple vow cord tied around the grip, and the oath-prayer he fights by",
+  "variant": "oath-bound longsword",
+  "work": "intimidation: thrall master's guard, keeping order among the thralls"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-2",
+  "name": "Orc prayer novice",
+  "archetypeFamily": "earnest rookie",
+  "twist": "An honest orc novice who memorises each prayer slowly and means every single word.",
+  "personality": "honest, earnest, humble, persistent",
+  "expression": "hopeful, attentive look with a small shy smile",
+  "face": "light moss-green skin with a warm flush over the cheeks, an open, handsome young adult face with a strong wide jaw, broad short nose and thick soft brows, short blunt tusks, slightly drooping pointed ears, brown hair in a short bowl crop with a straight fringe, big earnest hazel eyes",
+  "body": "bara",
+  "bodyText": "very broad, heavily muscled build, thick pecs and arms, sculpted abs, strong thighs, light moss-green skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted novice's tunic, tight over the muscles",
+  "clothes": "a close periwinkle wool novice's tunic to the upper thigh, pulled tight over the chest and upper arms, a wide flat butter-yellow collar, sleeves pushed up to the elbows, a twig-brown rope belt with a simple knot, snug brown hose and plain brown ankle shoes",
+  "palette": [
+   [
+    "novice periwinkle",
+    "#8f84cc"
+   ],
+   [
+    "collar butter",
+    "#f6e29a"
+   ],
+   [
+    "twig brown",
+    "#7c5a3e"
+   ]
+  ],
+  "kit": "a small waist-high prayer staff of pale carved wood with a plain ring at its head and a butter-yellow ribbon",
+  "variant": "wooden prayer staff",
+  "work": "cooking: kitchen hand, stirring porridge and serving bowls in the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-3",
+  "name": "Orc shrine-bell monk",
+  "archetypeFamily": "gentle giant",
+  "twist": "A giant, gentle orc monk who carries the shrine bell and prays for both armies.",
+  "personality": "gentle, peaceful, patient, compassionate",
+  "expression": "serene, kind half-smile with relaxed eyes",
+  "face": "deep olive-green skin, a wide, ruggedly handsome adult face with heavy cheekbones, a broad flat nose and laugh lines, large curved ivory tusks each capped with a bronze ring, a smooth shaved head, a long full black beard combed straight down to the chest, peaceful brown eyes under thick black brows",
+  "body": "musclegut",
+  "bodyText": "gigantic build, big muscles with a big round belly, massive shoulders and forearms, thick legs, olive-green skin",
+  "mark": "",
+  "heightCm": 199,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "draped monk's robe",
+  "clothes": "a heavy slate-blue monk's robe draped in wide folds over both shoulders and the big belly, reaching the ankles, loose wide sleeves, a bright orange under-robe showing at the neck, cuffs and hem, a broad bronze-brown cloth belt, bare feet",
+  "palette": [
+   [
+    "monk slate",
+    "#56708c"
+   ],
+   [
+    "under-layer orange",
+    "#ef8d3b"
+   ],
+   [
+    "bell bronze",
+    "#7e6234"
+   ]
+  ],
+  "kit": "a barrel-sized plain bronze shrine bell on a thick rope loop, with a short padded wooden striker",
+  "variant": "bronze prayer bell",
+  "work": "crafting: woodworker, carving bowls, spoons and buckets in the workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-4",
+  "name": "Orc relic bearer",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A scornful orc relic bearer who calls his bishops thieves and keeps his own vows.",
+  "personality": "scornful, blunt, principled, stubborn",
+  "expression": "contemptuous sideways look, one corner of the mouth curled",
+  "face": "cool slate-green skin, a lean-cheeked, roguishly handsome adult face with a strong hooked nose, sharp cheekbones and one raised brow, medium tusks, the left one tipped with silver, dark brown hair falling loose and uncombed to the shoulders, rough dark stubble, narrowed contemptuous amber eyes",
+  "body": "bara",
+  "bodyText": "big, powerful build, huge shoulders and pecs, sculpted abs, tight waist, thick arms, slate-green skin",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "close-cut cassock",
+  "clothes": "an ankle-length deep crimson wool cassock cut skintight over the chest, arms and waist, a single row of small gold buttons from throat to hem, a short stand collar with the top button undone, a narrow ivory stole around the neck, broad engraved antique-gold cuffs, black boots",
+  "palette": [
+   [
+    "cassock crimson",
+    "#7a1428"
+   ],
+   [
+    "stole ivory",
+    "#efe6d0"
+   ],
+   [
+    "relic gold",
+    "#b8913a"
+   ]
+  ],
+  "kit": "a battered, dented antique-gold relic box the size of a loaf, with a heavy clasp and a short carrying chain",
+  "variant": "silver relic box",
+  "work": "lore: scribe, copying old records in the library"
+ }
+]

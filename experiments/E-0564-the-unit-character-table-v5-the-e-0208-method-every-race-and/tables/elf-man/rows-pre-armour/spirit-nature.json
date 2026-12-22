@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-1",
+  "name": "Elf river druid",
+  "archetypeFamily": "ancient sage",
+  "twist": "An ageless elf druid who walks with a silver salmon spirit and teaches the rivers' old ways.",
+  "personality": "serene, wise, patient, quietly amused",
+  "expression": "a faint knowing smile with calm, half-lowered eyes",
+  "face": "long pointed elf ears, pale ash-grey skin with a cool silvery sheen, an ageless, fine-boned adult face with high sharp cheekbones, a long narrow nose and a calm thin mouth, misty pale blue eyes under fine white brows, very long white hair with a faint blue-grey tint worn in one loose, thick braid wrapped with a thin reed-gold cord and falling forward over the chest to the waist, a few long loose strands framing the face",
+  "body": "slender",
+  "bodyText": "tall and slim with long limbs, narrow shoulders and a light, graceful frame, pale ash-grey skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "high-collared layered river robe with a long stole",
+  "clothes": "a long river-slate linen under-robe with a high standing collar and narrow sleeves to the wrists, under a looser sleeveless slate-blue over-robe split at the front and sides from the hip and falling to the ankles in long straight panels, a long salmon-pink wool stole laid around the neck and hanging down both sides to the knees with plain reed-gold fringed ends, a flat belt of woven reed-gold rushes knotted at the waist, soft grey cloth wraps on the feet; only the face and hands show",
+  "palette": [
+   [
+    "river slate",
+    "#5f7485"
+   ],
+   [
+    "salmon pink",
+    "#ef8f7a"
+   ],
+   [
+    "reed gold",
+    "#c9b35e"
+   ]
+  ],
+  "kit": "a softly glowing silver salmon spirit with shimmering scales and a small carved driftwood water bowl",
+  "variant": "salmon spirit",
+  "work": "Survival: catches and smokes river fish for the camp kitchen"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-2",
+  "name": "Elf owl-masked crossroads guardian",
+  "archetypeFamily": "masked mystery",
+  "twist": "A silent figure in a wooden mask who walks with an owl spirit and guards the crossroads.",
+  "personality": "silent, watchful, mysterious, patient",
+  "expression": "calm closed lips below the mask, a steady unblinking gaze",
+  "face": "a carved pale wooden owl mask over the upper face, with a short beak and fawn-brown feather carving around the eyes; round gold eyes shining through it; below it fair skin, a fine narrow jaw and beautiful closed lips; long pointed ears coming out through slits in the hood; long, straight dark ash hair falling from under the hood over the chest",
+  "body": "slender",
+  "bodyText": "tall and slender, narrow waist, light lean muscle, long elegant hands, fair skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "hooded robe",
+  "clothes": "a long hooded dark teal cloak layered all over in cloth feathers with fawn-brown tips, worn over a loose moonlight-grey robe to the ankles with wide sleeves and a plain fawn cord belt, soft grey boots, only the hands, mouth and jaw bare",
+  "palette": [
+   [
+    "owl teal",
+    "#234b52"
+   ],
+   [
+    "feather fawn",
+    "#c9b08c"
+   ],
+   [
+    "moonlight",
+    "#e4e9ee"
+   ]
+  ],
+  "kit": "a softly glowing white owl spirit and a small wooden wayfarer's lantern",
+  "variant": "white owl spirit",
+  "work": "Lore: curates the old road maps and waystone rubbings in the library"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-3",
+  "name": "Elf fawn-spirit druid",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A soft-hearted elf druid whose fawn spirit follows him and calms every angry beast.",
+  "personality": "gentle, trusting, tender, patient",
+  "expression": "a soft, open smile with warm eyes",
+  "face": "a warm, handsome young adult elf face with golden skin, freckles across the nose and cheeks, long pointed ears, a softly rounded jaw, a straight nose and full lips; large, gentle doe-brown eyes under soft straight brows; light brown hair in loose waves to the shoulders, tucked behind one ear",
+  "body": "hunk",
+  "bodyText": "well-built and smooth-lined, a broad firm chest, strong rounded shoulders and toned abs, golden skin with freckles over the shoulders",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "toga drape",
+  "clothes": "a pale leaf-green linen drape pinned over one shoulder with a wooden clasp, leaving the other shoulder, one arm and half the chest bare, gathered at the waist by a fawn leather belt of stitched leaf shapes, over loose dew-white linen trousers tied at the ankles, simple fawn leather sandals",
+  "palette": [
+   [
+    "young leaf",
+    "#bfe08a"
+   ],
+   [
+    "fawn",
+    "#cf9e6c"
+   ],
+   [
+    "dew white",
+    "#f5faf2"
+   ]
+  ],
+  "kit": "a small, softly glowing spotted fawn spirit and a short flowering hazel rod",
+  "variant": "spotted fawn spirit",
+  "work": "Animal Handling: bottle-feeds the lambs and calms nervous livestock in the barn"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-4",
+  "name": "Elf fox-spirit hedge-shaman",
+  "archetypeFamily": "sly rogue",
+  "twist": "A grinning elf hedge-shaman who plays tricks alongside the fox spirit he never quite trusts.",
+  "personality": "sly, playful, quick-witted, wary, charming",
+  "expression": "a crooked grin with narrowed eyes and one raised brow",
+  "face": "a sharp, good-looking elf face with tanned skin, long pointed ears, a pointed chin, a slim slightly upturned nose and lean cheeks; narrow, sly yellow eyes under slanted brows; shaggy orange-brown hair to the nape with uneven bangs and one thin braid beside the cheek",
+  "body": "lean",
+  "bodyText": "lean and wiry, a slim waist, tight light muscle and quick long legs, tanned skin",
+  "mark": "",
+  "heightCm": 172,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted hunting coat with tight trousers",
+  "clothes": "a slim russet-orange wool hunting coat buttoned close over the chest and waist, hip-length with white fur cuffs, a patched hedge-green scarf wound at the neck, snug dark green trousers tucked into soft brown ankle boots, a narrow belt with small herb pouches",
+  "palette": [
+   [
+    "fox orange",
+    "#dc6a22"
+   ],
+   [
+    "hedge green",
+    "#4d7040"
+   ],
+   [
+    "tail-tip white",
+    "#f8f3e7"
+   ]
+  ],
+  "kit": "a bright red fox spirit with a white-tipped tail and a short crooked hawthorn wand",
+  "variant": "red fox spirit",
+  "work": "Roguery: entertains the Salon's guests with flattery, gossip and playful court charm"
+ }
+]

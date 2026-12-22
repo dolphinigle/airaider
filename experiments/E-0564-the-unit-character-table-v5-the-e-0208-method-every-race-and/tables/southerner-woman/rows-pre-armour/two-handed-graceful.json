@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-1",
+  "name": "Desert long-scimitar veteran",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grave Desert swordswoman who sweeps a long scimitar beautifully and still dreams of a lost war.",
+  "personality": "grave, quiet, watchful, steady, kind underneath",
+  "expression": "a distant, sombre half-gaze",
+  "face": "a Desert face, warm tanned skin, long straight black hair falling to the waist, cool grey eyes under straight heavy brows, a high-bridged nose, sharp high cheekbones",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, tanned shoulders and lean bare sides",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "filigree breast piece with a silk-tail hip belt",
+  "clothes": "a silver leaf-filigree breast piece over a dusk-violet silk band, bare midriff and shoulders, a low dark-teal belt hung front and back with long flowing sand silk tails to the ankle over fitted dusk-violet shorts, a silver leaf armlet, soft sand boots",
+  "palette": [
+   [
+    "dusk violet",
+    "#5a4d7a"
+   ],
+   [
+    "sand",
+    "#d8c39a"
+   ],
+   [
+    "dark teal",
+    "#23545c"
+   ]
+  ],
+  "kit": "long two-handed scimitar with a deep curve and a sand-wrapped grip",
+  "variant": "long curved scimitar",
+  "work": "athletics: Work Yard labour, hauling water and stacking logs",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-2",
+  "name": "Island glaive swordswoman",
+  "archetypeFamily": "yandere",
+  "twist": "A devoted Island swordswoman who sweeps a long glaive for the one she loves and watches every rival.",
+  "personality": "devoted, gentle, intense, jealous, watchful",
+  "expression": "a sweet soft smile with a fixed, too-intent gaze",
+  "face": "a Polynesian islander face, fair skin with a warm undertone, wide high cheekbones, a soft rounded nose, full rosy lips, large dark doe eyes under straight brows, long straight glossy black hair falling to the waist with heavy blunt bangs, a small pearl stud in each ear",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; fair warm-toned bare midriff and lower legs",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cropped jeogori over bare midriff with slit skirt",
+  "clothes": "a cropped orchid-lilac silk jeogori with long sleeves, tied at the bust with a long seafoam ribbon bow over a fitted seafoam silk band, bare midriff, a long pleated deep-wine chima skirt from the hips, slit to mid-thigh over fitted wine shorts, seafoam cuffs, soft wine slippers",
+  "palette": [
+   [
+    "orchid lilac",
+    "#c49bd6"
+   ],
+   [
+    "deep wine",
+    "#5c1a33"
+   ],
+   [
+    "seafoam",
+    "#9bd8c2"
+   ]
+  ],
+  "kit": "a long glaive with a curved single-edged blade, a lacquered wine shaft and long seafoam ribbon tassels below the blade",
+  "variant": "ribbon-tasselled glaive",
+  "work": "Tailoring: sews and mends clothes and silks at the loom house",
+  "heritage": "beach",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-3",
+  "name": "Tribal takoba swordswoman",
+  "archetypeFamily": "femme fatale",
+  "twist": "A sultry Tribal swordswoman who sweeps a long two-handed blade in slow, beautiful arcs and smiles at her foes.",
+  "personality": "sultry, patient, confident, dangerous",
+  "expression": "a slow curving half-smile, heavy-lidded eyes",
+  "face": "a Tribal face, deep brown skin, a strong defined jaw, a long straight nose, a wide mouth with full dark lips, wide-set pale amber eyes under heavy lids, chin-length black twists framing the face",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; deep brown bare shoulders and arms",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "strapped body-wrap with pelt mantle",
+  "clothes": "an ash-white cloth body-wrap wound snug from bust to hip and bound crosswise with black leather straps, bare shoulders and arms, a short grey wolf-pelt mantle over one shoulder, tight black leggings, black cloth-wrapped ankle boots",
+  "palette": [
+   [
+    "ash white",
+    "#e3ded4"
+   ],
+   [
+    "charcoal black",
+    "#1c1c20"
+   ],
+   [
+    "glacier teal",
+    "#6fb4b9"
+   ]
+  ],
+  "kit": "a long straight two-handed takoba blade with a cross hilt and a glacier-teal wrapped grip",
+  "variant": "two-handed takoba",
+  "work": "Survival: hunts game and scrapes and cures hides for the camp",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-4",
+  "name": "Indian khanda duellist",
+  "archetypeFamily": "brat",
+  "twist": "A haughty Indian duellist who wields a long khanda and announces how easily she wins.",
+  "personality": "haughty, sharp-tongued, spoiled, confident, competitive",
+  "expression": "chin up, a smug little smirk",
+  "face": "an Indian face, fair wheat-toned skin, long black hair in a high braid bound with gold thread, dark kohl-lined eyes, finely arched brows, a fine straight nose, a small smug mouth",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, fair slim arms and neck",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted silk court dress",
+  "clothes": "peacock-blue silk angarkha-dress cut close to the waist and tied with gold cords at the side, a gold border at the knee-length hem, magenta churidar trousers gathered tight at the ankles, gold slippers",
+  "palette": [
+   [
+    "peacock",
+    "#136c8a"
+   ],
+   [
+    "gold",
+    "#d8a830"
+   ],
+   [
+    "magenta",
+    "#c22a77"
+   ]
+  ],
+  "kit": "long two-handed khanda with a broad straight blade widening at the tip and a gilded basket hilt",
+  "variant": "gilded long khanda",
+  "work": "roguery: the Salon's courtier, a sharp-tongued court wit",
+  "heritage": "indian",
+  "skin": "fair",
+  "dress": "southern"
+ }
+]

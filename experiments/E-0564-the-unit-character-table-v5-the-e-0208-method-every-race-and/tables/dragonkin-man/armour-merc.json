@@ -1,0 +1,2060 @@
+[
+ {
+  "id": "mining-3",
+  "name": "Dragonkin vault-mine guardian",
+  "twist": "A devoted dragonkin who guards the company's deep vault mine and has never left his post unasked.",
+  "job": "Mining (work skill)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "breastplate over quilted sleeves",
+   "clothes": "burnished copper chest plate shaped to the chest, high royal-purple quilted collar and fitted quilted sleeves, copper-plated thigh guards over close pale-grey trousers, copper bands around the tail, pale-grey leather gloves and sturdy boots",
+   "palette": [
+    [
+     "burnished copper",
+     "#b5623a"
+    ],
+    [
+     "royal purple",
+     "#5a2f7a"
+    ],
+    [
+     "pale grey",
+     "#c9cdcc"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "mail, knee-length copper hauberk with square-plated hems",
+   "clothes": "a knee-length hauberk of burnished copper mail, close over his chest and drawn in at the waist by a wide pale-grey leather belt, its elbow-length sleeves and split hem finished with a row of square copper plates, a high royal-purple quilted collar and fitted purple quilted sleeves beneath, copper bands around the tail, close pale-grey trousers, pale-grey leather gloves and sturdy copper-toed boots",
+   "palette": [
+    [
+     "burnished copper",
+     "#b5623a"
+    ],
+    [
+     "royal purple",
+     "#5a2f7a"
+    ],
+    [
+     "pale grey",
+     "#c9cdcc"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "leadership-2",
+  "name": "Dragonkin standard-bearing recruiter",
+  "twist": "A bold dragonkin recruiter who marches into every town square, and young men fall in behind him.",
+  "job": "Leadership (work skill)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "half-plate, one-shoulder cape",
+   "clothes": "a polished steel half-plate breastplate with bright brass trim and brass-edged pauldrons, worn over a muster-white quilted arming doublet with short puffed sleeves that leave his thick green forearms bare, a short royal-purple half-cape pinned at the left shoulder only, steel tassets over fitted banner-green breeches, brass-buckled steel greaves over tall dark boots",
+   "palette": [
+    [
+     "banner green",
+     "#2e8b57"
+    ],
+    [
+     "muster white",
+     "#f5f5f0"
+    ],
+    [
+     "royal purple",
+     "#4a2060"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "half-plate, one-shoulder cape",
+   "clothes": "a polished steel half-plate breastplate with bright brass trim and brass-edged pauldrons, worn over a muster-white quilted arming doublet with short puffed sleeves that leave his thick green forearms bare, a short royal-purple half-cape pinned at the left shoulder only, steel tassets over fitted banner-green breeches, brass-buckled steel greaves over tall dark boots",
+   "palette": [
+    [
+     "banner green",
+     "#2e8b57"
+    ],
+    [
+     "muster white",
+     "#f5f5f0"
+    ],
+    [
+     "royal purple",
+     "#4a2060"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "intimidation-6",
+  "name": "Dragonkin veteran drill guard",
+  "twist": "A seasoned old dragonkin who breaks in guards the hard way and hides how proud he is.",
+  "job": "Intimidation (work skill)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "leather brigandine with one pauldron",
+   "clothes": "a fitted worn-brown leather brigandine with rows of dull iron rivets, a single plain iron plate on the right shoulder, faded green quilted sleeves pushed to the elbow, brown leather bracers, faded green trousers and old iron-buckled boots",
+   "palette": [
+    [
+     "worn leather",
+     "#5a4030"
+    ],
+    [
+     "faded green",
+     "#7d9270"
+    ],
+    [
+     "iron",
+     "#747a80"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "leather brigandine with one pauldron",
+   "clothes": "a fitted worn-brown leather brigandine with rows of dull iron rivets, a single plain iron plate on the right shoulder, faded green quilted sleeves pushed to the elbow, brown leather bracers, faded green trousers and old iron-buckled boots",
+   "palette": [
+    [
+     "worn leather",
+     "#5a4030"
+    ],
+    [
+     "faded green",
+     "#7d9270"
+    ],
+    [
+     "iron",
+     "#747a80"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "smithing-3",
+  "name": "Dragonkin ploughshare blacksmith",
+  "twist": "A sombre dragonkin who remakes broken swords into plough blades and sleeps better for it.",
+  "job": "Smithing (work skill)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "old half-cuirass with one mail sleeve and a kilt",
+   "clothes": "an old scorched-steel half-cuirass strapped across his chest with dried-clay leather straps, one long scorched mail sleeve on the right arm, the left arm bare, a strip of rust belly scales showing above a wide dried-clay leather belt, a heavy knee-length night-violet forge kilt, worn steel-capped boots",
+   "palette": [
+    [
+     "scorched steel",
+     "#5d6169"
+    ],
+    [
+     "dried clay",
+     "#a2745a"
+    ],
+    [
+     "night violet",
+     "#352b48"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "plate cuirass, sleeveless, forged from overlapping plough blades",
+   "clothes": "a sleeveless cuirass he forged from old plough blades, broad curved scorched-steel plates shaped like ploughshares with their points turned down, overlapping in three tiers over his deep chest and hard abs and riveted together, buckled shut at both sides with dried-clay leather straps and ending at the waist, night-violet padding rolled at the collar and armholes, both thick arms bare above dried-clay leather forge gloves, a wide dried-clay leather belt, a heavy knee-length night-violet wool forge kilt, worn steel-capped boots",
+   "palette": [
+    [
+     "scorched steel",
+     "#5d6169"
+    ],
+    [
+     "dried clay",
+     "#a2745a"
+    ],
+    [
+     "night violet",
+     "#352b48"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "animal-handling-5",
+  "name": "Dragonkin fighting-bear handler",
+  "twist": "A soft-spoken dragonkin who handles the fighting bears and is more feared than any of them.",
+  "job": "Animal Handling (work skill)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "leather armour, beast handler",
+   "clothes": "thick raw-umber leather plates scored by bear claws over his chest and belly, blue-steel chains linking the heavy shoulder guards, bare upper arms, oversized umber leather gauntlets with warning-yellow straps, padded umber hide trousers and iron-toed boots",
+   "palette": [
+    [
+     "raw umber",
+     "#5f4632"
+    ],
+    [
+     "chain blue-steel",
+     "#4f86b8"
+    ],
+    [
+     "warning yellow",
+     "#f2c230"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "leather armour, beast handler",
+   "clothes": "thick raw-umber leather plates scored by bear claws over his chest and belly, blue-steel chains linking the heavy shoulder guards, bare upper arms, oversized umber leather gauntlets with warning-yellow straps, padded umber hide trousers and iron-toed boots",
+   "palette": [
+    [
+     "raw umber",
+     "#5f4632"
+    ],
+    [
+     "chain blue-steel",
+     "#4f86b8"
+    ],
+    [
+     "warning yellow",
+     "#f2c230"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "survival-2",
+  "name": "Dragonkin marsh-trail guide",
+  "twist": "A sharp-tongued dragonkin guide who scorns careless travellers and always goes back for them.",
+  "job": "Survival (work skill)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "sleeveless scale jerkin with a single pauldron and a ragged cape",
+   "clothes": "sleeveless marsh-teal scale-armour jerkin belted tight at the waist, one large rust-orange pauldron on the left shoulder, bare scaled upper arms, marsh-teal leather bracers, ragged dusk-mauve cape torn along the hem, dusk-mauve trousers tucked into tall rust-brown wading boots",
+   "palette": [
+    [
+     "marsh teal",
+     "#3f7a74"
+    ],
+    [
+     "rust lichen",
+     "#c9782f"
+    ],
+    [
+     "dusk mauve",
+     "#8a7390"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "sleeveless scale jerkin with a single pauldron and a ragged cape",
+   "clothes": "sleeveless marsh-teal scale-armour jerkin belted tight at the waist, one large rust-orange pauldron on the left shoulder, bare scaled upper arms, marsh-teal leather bracers, ragged dusk-mauve cape torn along the hem, dusk-mauve trousers tucked into tall rust-brown wading boots",
+   "palette": [
+    [
+     "marsh teal",
+     "#3f7a74"
+    ],
+    [
+     "rust lichen",
+     "#c9782f"
+    ],
+    [
+     "dusk mauve",
+     "#8a7390"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "two-handed-heavy-3",
+  "name": "Dragonkin siege-pick breacher",
+  "twist": "A hard, practical dragonkin who breaks gates with a great pick and never wastes a swing.",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "plain blackened plate",
+   "clothes": "plain, close-fitting blackened plate without ornament: a smooth breastplate, compact rounded shoulder plates and full arm guards over sand-coloured quilted padding that shows at the neck, elbows and waist, fitted sand padded trousers, oversized blackened knee guards, flat iron-shod boots, and a single signal-blue cloth band tied round the left upper arm",
+   "palette": [
+    [
+     "blackened plate",
+     "#2d2f33"
+    ],
+    [
+     "padding sand",
+     "#cdb98f"
+    ],
+    [
+     "signal blue",
+     "#2f6fd0"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "plain blackened plate",
+   "clothes": "plain, close-fitting blackened plate without ornament: a smooth breastplate, compact rounded shoulder plates and full arm guards over sand-coloured quilted padding that shows at the neck, elbows and waist, fitted sand padded trousers, oversized blackened knee guards, flat iron-shod boots, and a single signal-blue cloth band tied round the left upper arm",
+   "palette": [
+    [
+     "blackened plate",
+     "#2d2f33"
+    ],
+    [
+     "padding sand",
+     "#cdb98f"
+    ],
+    [
+     "signal blue",
+     "#2f6fd0"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "two-handed-graceful-1",
+  "name": "Dragonkin zweihander knight",
+  "twist": "A courteous dragonkin knight who duels with a zweihander and turns frightening only when angered.",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "full plate, fluted, under a surcoat",
+   "clothes": "polished fluted steel plate with a ridged breastplate, rounded pauldrons, articulated gauntlets and greaves, worn under a sleeveless deep teal-blue velvet surcoat open at the sides and edged in pale gold braid, a slim dark chestnut leather sword belt at the waist, chestnut-lined steel sabatons",
+   "palette": [
+    [
+     "deep teal-blue",
+     "#0f5f8a"
+    ],
+    [
+     "pale gold",
+     "#f0d98a"
+    ],
+    [
+     "dark chestnut",
+     "#3a2218"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, fluted, under a surcoat",
+   "clothes": "polished fluted steel plate with a ridged breastplate, rounded pauldrons, articulated gauntlets and greaves, worn under a sleeveless deep teal-blue velvet surcoat open at the sides and edged in pale gold braid, a slim dark chestnut leather sword belt at the waist, chestnut-lined steel sabatons",
+   "palette": [
+    [
+     "deep teal-blue",
+     "#0f5f8a"
+    ],
+    [
+     "pale gold",
+     "#f0d98a"
+    ],
+    [
+     "dark chestnut",
+     "#3a2218"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "two-handed-graceful-2",
+  "name": "Dragonkin glaive banner-knight",
+  "twist": "A devoted dragonkin knight who wields a long glaive with grace and never leaves his lord's banner.",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "mail hauberk with tabard",
+   "clothes": "a knee-length hauberk of fine silver mail with elbow-length sleeves and a mail coif folded down round the neck, a sleeveless oxblood tabard to the knee edged in cobalt blue and marked with one plain cobalt stripe down the chest, split front and back below a narrow cobalt cloth belt, polished steel vambraces over bare scaled forearms, dark oxblood leather boots to the knee",
+   "palette": [
+    [
+     "mail silver",
+     "#b9c0c7"
+    ],
+    [
+     "tabard oxblood",
+     "#6e1a2a"
+    ],
+    [
+     "banner blue",
+     "#2f5fb5"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "mail hauberk with tabard",
+   "clothes": "a knee-length hauberk of fine silver mail with elbow-length sleeves and a mail coif folded down round the neck, a sleeveless oxblood tabard to the knee edged in cobalt blue and marked with one plain cobalt stripe down the chest, split front and back below a narrow cobalt cloth belt, polished steel vambraces over bare scaled forearms, dark oxblood leather boots to the knee",
+   "palette": [
+    [
+     "mail silver",
+     "#b9c0c7"
+    ],
+    [
+     "tabard oxblood",
+     "#6e1a2a"
+    ],
+    [
+     "banner blue",
+     "#2f5fb5"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "polearm-3",
+  "name": "Dragonkin war-fork bruiser",
+  "twist": "A scarred, glaring dragonkin with a huge war fork who picks wildflowers on every march.",
+  "job": "Polearm (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "studded belly plate with spiked shoulders",
+   "clothes": "a rounded black iron belly plate set with rows of studs and strapped over a black padded vest, large gun-grey shoulder plates with short spikes, bare scaled upper arms, studded gun-grey gauntlets, a soft faded rose scarf wrapped thickly round the neck, heavy dark grey trousers tucked into iron-capped black boots",
+   "palette": [
+    [
+     "stud black",
+     "#27262b"
+    ],
+    [
+     "faded rose",
+     "#cf8793"
+    ],
+    [
+     "gun grey",
+     "#6c737b"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "studded belly plate with spiked shoulders",
+   "clothes": "a rounded black iron belly plate set with rows of studs and strapped over a black padded vest, large gun-grey shoulder plates with short spikes, bare scaled upper arms, studded gun-grey gauntlets, a soft faded rose scarf wrapped thickly round the neck, heavy dark grey trousers tucked into iron-capped black boots",
+   "palette": [
+    [
+     "stud black",
+     "#27262b"
+    ],
+    [
+     "faded rose",
+     "#cf8793"
+    ],
+    [
+     "gun grey",
+     "#6c737b"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "weapon-and-shield-1",
+  "name": "Dragonkin queen's shield guard",
+  "twist": "An obedient dragonkin guard whose shield follows his queen's word without question or pause.",
+  "job": "Weapon and shield (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "full plate, black and gold royal guard",
+   "clothes": "smooth, close-fitted full plate in polished black with broad gold breastplate panels and gold edging, a high closed gold collar, rounded black pauldrons, black gauntlets and greaves, a deep crimson sash tied round the base of his tail, head bare",
+   "palette": [
+    [
+     "queen's gold",
+     "#cfa02e"
+    ],
+    [
+     "obedience black",
+     "#141416"
+    ],
+    [
+     "deep crimson",
+     "#8f0f24"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, black and gold royal guard",
+   "clothes": "smooth, close-fitted full plate in polished black with broad gold breastplate panels and gold edging, a high closed gold collar, rounded black pauldrons, black gauntlets and greaves, a deep crimson sash tied round the base of his tail, head bare",
+   "palette": [
+    [
+     "queen's gold",
+     "#cfa02e"
+    ],
+    [
+     "obedience black",
+     "#141416"
+    ],
+    [
+     "deep crimson",
+     "#8f0f24"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "weapon-and-shield-3",
+  "name": "Dragonkin shield-drill instructor",
+  "twist": "A severe dragonkin shield instructor who inspects each strap and corrects every stance by a finger's width.",
+  "job": "Weapon and shield (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "polished lamellar",
+   "clothes": "a waist-fitted cuirass of polished white-steel lamellar laced in neat rows of amber cord, squared white-steel pauldrons, close dark blue sleeves under steel forearm guards, short lamellar thigh guards over fitted dark blue trousers, white-steel greaves",
+   "palette": [
+    [
+     "white steel",
+     "#d5dce1"
+    ],
+    [
+     "sleeve blue",
+     "#26407d"
+    ],
+    [
+     "amber cord",
+     "#d98a1f"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "polished lamellar",
+   "clothes": "a waist-fitted cuirass of polished white-steel lamellar laced in neat rows of amber cord, squared white-steel pauldrons, close dark blue sleeves under steel forearm guards, short lamellar thigh guards over fitted dark blue trousers, white-steel greaves",
+   "palette": [
+    [
+     "white steel",
+     "#d5dce1"
+    ],
+    [
+     "sleeve blue",
+     "#26407d"
+    ],
+    [
+     "amber cord",
+     "#d98a1f"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "dual-wield-3",
+  "name": "Dragonkin twin-sickle sellsword",
+  "twist": "A cold dragonkin for hire who fights with twin sickles and asks only about the fee.",
+  "job": "Dual wield (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "brigandine",
+   "clothes": "a close-fitted, sleeveless dark violet brigandine with rows of small coin-yellow rivets, a high collar and a short split skirt of plates to mid-thigh, polished steel plates over both forearms, bare purple-scaled upper arms, a slim black cloth hood, narrow black trousers and steel-capped black boots",
+   "palette": [
+    [
+     "brigandine violet",
+     "#3b2a55"
+    ],
+    [
+     "forearm steel",
+     "#9ba4ab"
+    ],
+    [
+     "coin yellow",
+     "#c9b037"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "brigandine",
+   "clothes": "a close-fitted, sleeveless dark violet brigandine with rows of small coin-yellow rivets, a high collar and a short split skirt of plates to mid-thigh, polished steel plates over both forearms, bare purple-scaled upper arms, a slim black cloth hood, narrow black trousers and steel-capped black boots",
+   "palette": [
+    [
+     "brigandine violet",
+     "#3b2a55"
+    ],
+    [
+     "forearm steel",
+     "#9ba4ab"
+    ],
+    [
+     "coin yellow",
+     "#c9b037"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "single-weapon-2",
+  "name": "Dragonkin broadsword knight of a fallen order",
+  "twist": "A scarred dragonkin, last of a shattered order, who still carries its broad sword with honour.",
+  "job": "Single weapon (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "worn knightly plate with a half-cape",
+   "clothes": "a cracked order-grey breastplate moulded to his broad chest, dented grey shoulder plates and thigh guards held by rust-red leather straps, a frayed ultramarine half-cape hanging behind the left shoulder, dark grey padded trousers and plated boots; thick scaled forearms bare from the elbow",
+   "palette": [
+    [
+     "order grey",
+     "#7c8288"
+    ],
+    [
+     "frayed ultramarine",
+     "#2f4fb5"
+    ],
+    [
+     "strap rust",
+     "#c2602f"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "mail, worn knight's shirt with level steel bands and a half-cape",
+   "clothes": "a worn order-grey steel mail shirt to mid-thigh, tight over his broad chest and abs, with four wide level steel bands set into the rings across the chest and belly and buckled shut at the side with rust-red leather straps, short mail sleeves ending above the elbow, a dented steel neck guard, a frayed ultramarine half-cape hanging behind the left shoulder, dark grey padded trousers and plated boots; thick scaled forearms bare",
+   "palette": [
+    [
+     "order grey",
+     "#7c8288"
+    ],
+    [
+     "frayed ultramarine",
+     "#2f4fb5"
+    ],
+    [
+     "strap rust",
+     "#c2602f"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "bow-2",
+  "name": "Dragonkin hall-guard archer",
+  "twist": "A dutiful dragonkin archer who stands above his lord's hall and answers every call by name.",
+  "job": "Bow (Ranged fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "scale cuirass with one long shoulder plate",
+   "clothes": "a fitted red-bronze scale cuirass over a hall-blue padded coat with close, full-length sleeves, one long layered bronze plate covering the left shoulder to the elbow, white-edged blue cloth panels at the hips, bronze bracers, dark blue trousers and bronze-capped boots",
+   "palette": [
+    [
+     "red bronze",
+     "#a2522f"
+    ],
+    [
+     "hall blue",
+     "#1d3a6b"
+    ],
+    [
+     "fletch white",
+     "#efece4"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "scale cuirass with one long shoulder plate",
+   "clothes": "a fitted red-bronze scale cuirass over a hall-blue padded coat with close, full-length sleeves, one long layered bronze plate covering the left shoulder to the elbow, white-edged blue cloth panels at the hips, bronze bracers, dark blue trousers and bronze-capped boots",
+   "palette": [
+    [
+     "red bronze",
+     "#a2522f"
+    ],
+    [
+     "hall blue",
+     "#1d3a6b"
+    ],
+    [
+     "fletch white",
+     "#efece4"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "crossbow-4",
+  "name": "Dragonkin tower guard arbalester",
+  "twist": "A silent dragonkin tower guard who loads his great crossbow by hand and waits for dawn.",
+  "job": "Crossbow (Ranged fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "sleeveless scale coat",
+   "clothes": "a heavy sleeveless knee-length coat of deep-blue steel scales split at the sides for movement, a wide plain pale-iron collar guarding the throat, a broad dawn-orange cloth sash round the waist, pale-iron forearm guards, dark blue trousers and iron-capped boots, his huge upper arms bare",
+   "palette": [
+    [
+     "scale deep blue",
+     "#123a5c"
+    ],
+    [
+     "collar pale iron",
+     "#a3abb0"
+    ],
+    [
+     "dawn orange",
+     "#f0925a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "sleeveless scale coat",
+   "clothes": "a heavy sleeveless knee-length coat of deep-blue steel scales split at the sides for movement, a wide plain pale-iron collar guarding the throat, a broad dawn-orange cloth sash round the waist, pale-iron forearm guards, dark blue trousers and iron-capped boots, his huge upper arms bare",
+   "palette": [
+    [
+     "scale deep blue",
+     "#123a5c"
+    ],
+    [
+     "collar pale iron",
+     "#a3abb0"
+    ],
+    [
+     "dawn orange",
+     "#f0925a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "throwing-1",
+  "name": "Dragonkin shield-throwing vanguard",
+  "twist": "A starry-eyed dragonkin who throws a returning shield just like the captain he admires.",
+  "job": "Throwing (Ranged fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "breastplate with short cape",
+   "clothes": "a fitted bright blue steel breastplate with silver edges and a plain silver wing crest on the chest, silver shoulder guards, a short red cape to the waist, bare scaled upper arms, blue forearm guards, close-fitting blue trousers and silver-plated knee boots",
+   "palette": [
+    [
+     "captain blue",
+     "#2a6be0"
+    ],
+    [
+     "crest silver",
+     "#cdd5dc"
+    ],
+    [
+     "cape red",
+     "#d6303a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, bright blue captain's plate with round shoulder discs",
+   "clothes": "bright blue enamelled full plate covering him from neck to foot, a smooth breastplate shaped to his chest with a plain silver wing crest, three silver-edged belly plates narrowing to the waist, round shoulder plates ringed in blue and silver like small shields, full blue arm plates and silver gauntlets, blue thigh plates and silver greaves, a short red cape to the waist",
+   "palette": [
+    [
+     "captain blue",
+     "#2a6be0"
+    ],
+    [
+     "crest silver",
+     "#cdd5dc"
+    ],
+    [
+     "cape red",
+     "#d6303a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "fire-4",
+  "name": "Dragonkin signal-flame commander",
+  "twist": "A bold dragonkin commander whose signal flames gather scattered soldiers and lead them home.",
+  "job": "Fire (Magic fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "lacquered breastplate with plate arms",
+   "clothes": "sunrise-orange lacquered breastplate shaped to the chest with a raised flame crest, full blue-steel plate arms and gauntlets, a short plum cape with an orange flame-cut hem fastened at both shoulders, fitted blue-grey padded trousers, blue-steel greaves over plum boots",
+   "palette": [
+    [
+     "sunrise",
+     "#f7893b"
+    ],
+    [
+     "blue steel",
+     "#4d6478"
+    ],
+    [
+     "cape plum",
+     "#5a2145"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, lacquered commander's plate with flame-tongue shoulders",
+   "clothes": "sunrise-orange lacquered full plate covering him from neck to foot, a breastplate and belly plates fitted to his chest and narrow waist with a raised flame crest, layered shoulder plates cut like tongues of flame, blue-steel plates at the elbows, knees and hips, blue-steel gauntlets, orange thigh plates and greaves, a short plum cape with a flame-cut hem fastened at both shoulders",
+   "palette": [
+    [
+     "sunrise",
+     "#f7893b"
+    ],
+    [
+     "blue steel",
+     "#4d6478"
+    ],
+    [
+     "cape plum",
+     "#5a2145"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "frost-4",
+  "name": "Dragonkin frost-ward guardian",
+  "twist": "A huge, soft-spoken dragonkin who coats his comrades in frost armour and takes every blow for them.",
+  "job": "Frost (Magic fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "scale coat over gambeson",
+   "clothes": "a thick knee-length coat of overlapping pale rime-blue steel scales rimed with white frost at the edges, short-sleeved and closed down the front over his round belly, worn over a quilted mulberry gambeson that shows at the high collar, the forearms and the hem, a wide hoarfrost-white leather belt with a plain round buckle, fitted mulberry wool trousers, hoarfrost-white fur-topped boots",
+   "palette": [
+    [
+     "rime blue",
+     "#8fbcd4"
+    ],
+    [
+     "mulberry",
+     "#6b2d4f"
+    ],
+    [
+     "hoarfrost",
+     "#e8eef2"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "scale coat over gambeson",
+   "clothes": "a thick knee-length coat of overlapping pale rime-blue steel scales rimed with white frost at the edges, short-sleeved and closed down the front over his round belly, worn over a quilted mulberry gambeson that shows at the high collar, the forearms and the hem, a wide hoarfrost-white leather belt with a plain round buckle, fitted mulberry wool trousers, hoarfrost-white fur-topped boots",
+   "palette": [
+    [
+     "rime blue",
+     "#8fbcd4"
+    ],
+    [
+     "mulberry",
+     "#6b2d4f"
+    ],
+    [
+     "hoarfrost",
+     "#e8eef2"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "lightning-2",
+  "name": "Dragonkin storm-warding knight",
+  "twist": "A devoted dragonkin guard who turns every storm away from his lady's tower with his body.",
+  "job": "Lightning (Magic fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "full plate, rounded tower-guard harness",
+   "clothes": "smooth rounded lilac-steel full plate fitted close to his chest and waist, broad shoulder plates lined with copper, copper bands at the elbows and knees, a tower-grey padded coat showing at the joints, a short tower-grey cape to the waist, his scaled hands bare",
+   "palette": [
+    [
+     "lilac steel",
+     "#a49bc9"
+    ],
+    [
+     "copper lining",
+     "#bd6a3c"
+    ],
+    [
+     "tower grey",
+     "#565a68"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, rounded tower-guard harness",
+   "clothes": "smooth rounded lilac-steel full plate fitted close to his chest and waist, broad shoulder plates lined with copper, copper bands at the elbows and knees, a tower-grey padded coat showing at the joints, a short tower-grey cape to the waist, his scaled hands bare",
+   "palette": [
+    [
+     "lilac steel",
+     "#a49bc9"
+    ],
+    [
+     "copper lining",
+     "#bd6a3c"
+    ],
+    [
+     "tower grey",
+     "#565a68"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "blood-3",
+  "name": "Dragonkin crimson-blade executioner",
+  "twist": "A grave dragonkin executioner who raises a crimson blade of light and takes no pleasure in it.",
+  "job": "Blood (Magic fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "dark plate over verdigris mail",
+   "clothes": "dark garnet plate breastplate moulded over a broad chest, large plain rounded pauldrons, a midnight-blue mail shirt showing at the upper arms and hips, bare scaled forearms, a plain wide burnt-orange leather belt, garnet thigh plates and greaves over dark trousers",
+   "palette": [
+    [
+     "garnet plate",
+     "#7a1230"
+    ],
+    [
+     "mail midnight",
+     "#2b3f66"
+    ],
+    [
+     "belt burnt orange",
+     "#c8702a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "dark plate over verdigris mail",
+   "clothes": "dark garnet plate breastplate moulded over a broad chest, large plain rounded pauldrons, a midnight-blue mail shirt showing at the upper arms and hips, bare scaled forearms, a plain wide burnt-orange leather belt, garnet thigh plates and greaves over dark trousers",
+   "palette": [
+    [
+     "garnet plate",
+     "#7a1230"
+    ],
+    [
+     "mail midnight",
+     "#2b3f66"
+    ],
+    [
+     "belt burnt orange",
+     "#c8702a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "fae-2",
+  "name": "Dragonkin moonflower knight",
+  "twist": "A noble dragonkin knight of the fairy queen who keeps his oath in every season.",
+  "job": "Fae (Spirit fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "half-plate, petal-shaped fairy knight armour",
+   "clothes": "a fitted moonflower-white breastplate shaped in overlapping petals, layered violet leaf-shaped pauldrons, close dew-silver mail sleeves, a slim violet sword belt, white petal-edged thigh guards over fitted silver-grey breeches, white greaves with violet leaf knees",
+   "palette": [
+    [
+     "moonflower",
+     "#f1eefc"
+    ],
+    [
+     "leaf violet",
+     "#7d57c2"
+    ],
+    [
+     "dew silver",
+     "#b8c6cc"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "half-plate, petal-shaped fairy knight armour",
+   "clothes": "a fitted moonflower-white breastplate shaped in overlapping petals, layered violet leaf-shaped pauldrons, close dew-silver mail sleeves, a slim violet sword belt, white petal-edged thigh guards over fitted silver-grey breeches, white greaves with violet leaf knees",
+   "palette": [
+    [
+     "moonflower",
+     "#f1eefc"
+    ],
+    [
+     "leaf violet",
+     "#7d57c2"
+    ],
+    [
+     "dew silver",
+     "#b8c6cc"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "holy-1",
+  "name": "Dragonkin light-dome guardian",
+  "twist": "A solemn dragonkin whose quiet light shields the dying and never once wavers.",
+  "job": "Holy (Spirit fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "full plate, mantled",
+   "clothes": "smooth pale bronze full plate with a broad rounded breastplate moulded to his chest, a sun-carved gorget, a long white wool mantle falling from both shoulders to the calves, dusk-violet padding showing at the elbows and knees, a dusk-violet belt, bare-headed",
+   "palette": [
+    [
+     "pale bronze",
+     "#c9a876"
+    ],
+    [
+     "mantle white",
+     "#fbfaf5"
+    ],
+    [
+     "dusk violet",
+     "#54507f"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, mantled",
+   "clothes": "smooth pale bronze full plate with a broad rounded breastplate moulded to his chest, a sun-carved gorget, a long white wool mantle falling from both shoulders to the calves, dusk-violet padding showing at the elbows and knees, a dusk-violet belt, bare-headed",
+   "palette": [
+    [
+     "pale bronze",
+     "#c9a876"
+    ],
+    [
+     "mantle white",
+     "#fbfaf5"
+    ],
+    [
+     "dusk violet",
+     "#54507f"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "spirit-nature-4",
+  "name": "Dragonkin wasp shaman for hire",
+  "twist": "A cold dragonkin shaman who hires out his wasp spirit and leaves when the purse is empty.",
+  "job": "Nature (Spirit fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "chitin plate armour",
+   "clothes": "a fitted breastplate of overlapping amber-and-black chitin plates, rounded chitin pauldrons, close venom-violet wool sleeves under black chitin forearm guards, a wide belt of dark amber resin discs, black chitin thigh guards over dark wool trousers, tall black hide boots",
+   "palette": [
+    [
+     "chitin amber",
+     "#d99a1c"
+    ],
+    [
+     "chitin black",
+     "#1d1a16"
+    ],
+    [
+     "venom violet",
+     "#8a5fd0"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "chitin plate armour",
+   "clothes": "a fitted breastplate of overlapping amber-and-black chitin plates, rounded chitin pauldrons, close venom-violet wool sleeves under black chitin forearm guards, a wide belt of dark amber resin discs, black chitin thigh guards over dark wool trousers, tall black hide boots",
+   "palette": [
+    [
+     "chitin amber",
+     "#d99a1c"
+    ],
+    [
+     "chitin black",
+     "#1d1a16"
+    ],
+    [
+     "venom violet",
+     "#8a5fd0"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "faith-2",
+  "name": "Dragonkin mourning crusader",
+  "twist": "A weary dragonkin crusader who carries the names of the fallen and prays for each at dusk.",
+  "job": "Faith (Spirit fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "full plate with mourning cloak",
+   "clothes": "dulled gold full plate with a smooth, unmarked breastplate moulded to his broad chest, large rounded pauldrons, a long indigo mourning cloak pinned at both shoulders and falling behind him, dark indigo padding at the joints, plain pale mint vow ribbons knotted round both upper arms; his head and tail are bare",
+   "palette": [
+    [
+     "dulled gold",
+     "#a48a4b"
+    ],
+    [
+     "mourning indigo",
+     "#3c3a78"
+    ],
+    [
+     "ribbon mint",
+     "#cfe8d8"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate with mourning cloak",
+   "clothes": "dulled gold full plate with a smooth, unmarked breastplate moulded to his broad chest, large rounded pauldrons, a long indigo mourning cloak pinned at both shoulders and falling behind him, dark indigo padding at the joints, plain pale mint vow ribbons knotted round both upper arms; his head and tail are bare",
+   "palette": [
+    [
+     "dulled gold",
+     "#a48a4b"
+    ],
+    [
+     "mourning indigo",
+     "#3c3a78"
+    ],
+    [
+     "ribbon mint",
+     "#cfe8d8"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "draconic-3",
+  "name": "Dragonkin fire-dragon squire",
+  "twist": "A hopeful, sturdy dragonkin squire who shares his heart with a small, stubborn fire dragon spirit.",
+  "job": "Draconic (Spirit fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "belly plate with a single scale pauldron",
+   "clothes": "a shiny new copper breastplate rounded over the belly, fitted berry-violet quilted sleeves and matching quilted breeches, one oversized spring-green dragon-scale pauldron on the left shoulder, brown leather side straps, copper knee guards and sturdy brown boots",
+   "palette": [
+    [
+     "new copper",
+     "#d4814e"
+    ],
+    [
+     "quilt berry-violet",
+     "#8a2f7a"
+    ],
+    [
+     "scale spring-green",
+     "#a8d86a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "belly plate with a single scale pauldron",
+   "clothes": "a shiny new copper breastplate rounded over the belly, fitted berry-violet quilted sleeves and matching quilted breeches, one oversized spring-green dragon-scale pauldron on the left shoulder, brown leather side straps, copper knee guards and sturdy brown boots",
+   "palette": [
+    [
+     "new copper",
+     "#d4814e"
+    ],
+    [
+     "quilt berry-violet",
+     "#8a2f7a"
+    ],
+    [
+     "scale spring-green",
+     "#a8d86a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "animal-companion-3",
+  "name": "Dragonkin hyena bounty hunter",
+  "twist": "A merciless dragonkin bounty hunter whose grey hyena has never lost a trail or a fee.",
+  "job": "Animal companion (Spirit fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "leather armour with bone plates",
+   "clothes": "sleeveless cuirass of bleached leather with rib-like rows of pale bone plates laced over the chest and belly, dark red cloth wraps around the neck and bare upper arms, spiked iron bracers, a short split skirt of bleached leather strips over dark red trousers, iron-toed boots; the thick scaled shoulders and arms show",
+   "palette": [
+    [
+     "bleached leather",
+     "#cbbb9d"
+    ],
+    [
+     "wrap red",
+     "#74202a"
+    ],
+    [
+     "spike iron",
+     "#4b4f55"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "leather armour with bone plates",
+   "clothes": "sleeveless cuirass of bleached leather with rib-like rows of pale bone plates laced over the chest and belly, dark red cloth wraps around the neck and bare upper arms, spiked iron bracers, a short split skirt of bleached leather strips over dark red trousers, iron-toed boots; the thick scaled shoulders and arms show",
+   "palette": [
+    [
+     "bleached leather",
+     "#cbbb9d"
+    ],
+    [
+     "wrap red",
+     "#74202a"
+    ],
+    [
+     "spike iron",
+     "#4b4f55"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "draconic-1",
+  "name": "Dragonkin first-dragon zealot",
+  "twist": "A fervent dragonkin who believes the first dragon sleeps in his blood and fights to wake it.",
+  "job": "Draconic (Spirit fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skimpy",
+   "clothingSubtype": "bare-chested with a long waistcloth",
+   "clothes": "a broad collar of bone-white dragon bones lying over the shoulders, the marked chest and abs fully bare, a deep red ritual waistcloth hanging to the shins from a wide brass belt, plain brass cuffs at the wrists and ankles, bare clawed feet",
+   "palette": [
+    [
+     "ritual red",
+     "#97161c"
+    ],
+    [
+     "dragon bone",
+     "#e9e0c5"
+    ],
+    [
+     "ritual brass",
+     "#b88a2e"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, bone-white dragon-rib plate",
+   "clothes": "bone-white enamelled full plate covering him from neck to foot, its breastplate and belly plates raised in thick curved ridges like a dragon's ribs with ritual red enamel between them, broad shoulder plates with jagged brass edges, full arm plates ending in brass-clawed gauntlets, ridged thigh plates and greaves, plated boots open at the clawed toes, a wide brass belt",
+   "palette": [
+    [
+     "dragon bone",
+     "#e9e0c5"
+    ],
+    [
+     "ritual red",
+     "#97161c"
+    ],
+    [
+     "ritual brass",
+     "#b88a2e"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "dark-2",
+  "name": "Dragonkin black-fire night sentinel",
+  "twist": "A dreaded dragonkin night sentinel who wields cold black fire and speaks kindly to frightened recruits.",
+  "job": "Dark (Magic fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "revealing",
+   "clothingSubtype": "one-shouldered open-sided robe",
+   "clothes": "a heavy midnight-blue half-robe with one long wide sleeve, cut away to bare the other shoulder, half his scaled chest and one flank, held by a broad spike-grey belt with blunt iron spikes, over gloom-green trousers tucked into dark iron-toed boots",
+   "palette": [
+    [
+     "sentinel midnight",
+     "#1c2140"
+    ],
+    [
+     "spike grey",
+     "#7a7d88"
+    ],
+    [
+     "gloom green",
+     "#234a3e"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, night watch plate with battlement shoulders",
+   "clothes": "matt midnight-blue full plate, a thick flat-fronted breastplate over his huge chest and broad belly plates buckled shut at both sides, wide square shoulder plates with upper edges notched like a tower's battlements, a single row of blunt grey iron spikes along each forearm plate, heavy thigh plates and greaves, gloom-green padding showing at the neck, elbows and knees, his clawed hands bare",
+   "palette": [
+    [
+     "sentinel midnight",
+     "#1c2140"
+    ],
+    [
+     "spike grey",
+     "#7a7d88"
+    ],
+    [
+     "gloom green",
+     "#234a3e"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "two-handed-heavy-2",
+  "name": "Dragonkin tree-trunk maul guardian",
+  "twist": "A warm, fatherly dragonkin who swings a tree-trunk maul and makes sure nobody stands alone.",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "revealing",
+   "clothingSubtype": "open chest, fur-lined coat",
+   "clothes": "a heavy mustard wool coat lined and collared with cloud-grey fur, worn wide open and swept back from a bare scaled chest and round cream belly, sleeves pushed up over thick forearms, a plain brown belt with nothing hanging from it, tight dark-berry wool breeches, and sturdy grey fur-topped boots",
+   "palette": [
+    [
+     "coat mustard",
+     "#d9a92e"
+    ],
+    [
+     "fur cloud-grey",
+     "#b9c4d0"
+    ],
+    [
+     "dark berry",
+     "#6a1f3f"
+    ]
+   ],
+   "lowerGarment": "tight dark-berry wool breeches",
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "mail, waist-length shirt with a round belly plate",
+   "clothes": "a heavy cloud-grey steel mail shirt stretched over his chest and round belly and ending at the waist, one great round polished steel plate buckled over the belly with wide mustard leather straps, short wide mail sleeves baring his thick arms, a padded mustard wool collar edged with cloud-grey fur, a plain brown belt with nothing hanging from it, tight dark-berry wool breeches, and sturdy grey fur-topped boots",
+   "palette": [
+    [
+     "mail cloud-grey",
+     "#b9c4d0"
+    ],
+    [
+     "strap mustard",
+     "#d9a92e"
+    ],
+    [
+     "dark berry",
+     "#6a1f3f"
+    ]
+   ],
+   "lowerGarment": "tight dark-berry wool breeches",
+   "restraint": null
+  }
+ },
+ {
+  "id": "holy-3",
+  "name": "Dragonkin penitent paladin",
+  "twist": "A remorseful dragonkin paladin who shields the weak with warm radiant light and never forgives himself.",
+  "job": "Holy (Spirit fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "non-revealing, body-hugging",
+   "clothingSubtype": "laced fitted tunic",
+   "clothes": "a sleeveless undyed oat linen tunic laced tight up both sides, straining over his chest and arms and falling to mid-thigh, a plain sorrow-green rope belt knotted at the hip, close-fitting sorrow-green wool breeches tucked into soft oat leather boots, candle-gold cloth wraps bound round both forearms",
+   "palette": [
+    [
+     "undyed oat",
+     "#d8ccb0"
+    ],
+    [
+     "sorrow green",
+     "#3f5f52"
+    ],
+    [
+     "candle gold",
+     "#e8b84a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, penitent's plate shaped like a monk's robe with a hooped steel skirt",
+   "clothes": "matt sorrow-green full plate covering him from neck to foot and shaped like a monk's robe, a smooth plain breastplate moulded to his broad chest and abs and buckled shut at both sides, a wide bell-shaped skirt of level steel hoops falling from the waist to the knees, a thick knotted rope belt sculpted in candle-gold metal around the middle, a broad round steel shoulder cape like a monk's cowl lying below his bare throat, full arm plates with one gauntlet on the right hand and the left hand bare, undyed oat quilted padding showing at the neck and elbows, plain green greaves and blunt plated boots",
+   "palette": [
+    [
+     "sorrow green",
+     "#3f5f52"
+    ],
+    [
+     "undyed oat",
+     "#d8ccb0"
+    ],
+    [
+     "candle gold",
+     "#e8b84a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "polearm-1",
+  "name": "Dragonkin gate halberdier",
+  "twist": "A prickly dragonkin halberdier who scowls at every compliment yet always stands first at the gate.",
+  "job": "Polearm (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "military",
+   "clothingSubtype": "fitted infantry livery",
+   "clothes": "a fitted waist-length livery doublet split down the middle in saffron and black, buttoned to the throat and pulled tight over his broad chest and arms, puffed and slashed upper sleeves showing black under saffron, a polished silver steel gorget at the neck, a black leather sword belt, fitted black wool breeches, tall black boots, a low flat black cap with a short saffron plume",
+   "palette": [
+    [
+     "livery saffron",
+     "#e8b22c"
+    ],
+    [
+     "livery black",
+     "#1b1b22"
+    ],
+    [
+     "gorget silver",
+     "#c4c9cf"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "brigandine, two-coloured gate guard's with plated legs",
+   "clothes": "a hip-length brigandine split down the middle in saffron and black, set with close rows of silver rivets and pulled tight over his broad chest and abs by a line of front buckles, puffed and slashed upper sleeves showing black under saffron, a polished silver steel gorget, silver steel forearm guards, a black leather sword belt, silver thigh plates and greaves over fitted black wool breeches, tall black boots, a low flat black cap with a short saffron plume",
+   "palette": [
+    [
+     "livery saffron",
+     "#e8b22c"
+    ],
+    [
+     "livery black",
+     "#1b1b22"
+    ],
+    [
+     "gorget silver",
+     "#c4c9cf"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "dual-wield-1",
+  "name": "Dragonkin twin-axe charger",
+  "twist": "A fiery, loud dragonkin who charges in with twin hand axes and always shouts for his friends.",
+  "job": "Dual wield (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skimpy",
+   "clothingSubtype": "bare-chested with crossed sashes and short breeches",
+   "clothes": "two blaze-red cloth sashes crossed over his bare scaled chest and knotted behind his back, hot-amber leather bracers on both forearms, short fitted matt charcoal-brown leather breeches to mid-thigh on a plain hot-amber belt with nothing hanging from it, charcoal-brown leather wraps round his shins and clawed feet",
+   "palette": [
+    [
+     "blaze red",
+     "#d8261f"
+    ],
+    [
+     "hot amber",
+     "#f5a623"
+    ],
+    [
+     "charcoal brown",
+     "#3a2a22"
+    ]
+   ],
+   "lowerGarment": "short fitted matt charcoal-brown leather breeches",
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "boiled-leather cuirass, sleeveless, crossed chest bands",
+   "clothes": "a sleeveless hot-amber boiled-leather cuirass moulded to his chest and abs and ending at the waist, two very broad blaze-red hardened-leather bands riveted across it in a great X, buckled shut at both sides, bare arms, blaze-red leather bracers on both forearms, short fitted matt charcoal-brown leather breeches to mid-thigh on a plain hot-amber belt with nothing hanging from it, charcoal-brown leather wraps round his shins and clawed feet",
+   "palette": [
+    [
+     "hot amber",
+     "#f5a623"
+    ],
+    [
+     "blaze red",
+     "#d8261f"
+    ],
+    [
+     "charcoal brown",
+     "#3a2a22"
+    ]
+   ],
+   "lowerGarment": "short fitted matt charcoal-brown leather breeches",
+   "restraint": null
+  }
+ },
+ {
+  "id": "crossbow-2",
+  "name": "Dragonkin double-crossbow outlaw",
+  "twist": "A cheeky dragonkin outlaw who fires two bolts at once and laughs at wanted posters.",
+  "job": "Crossbow (Ranged fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skimpy",
+   "clothingSubtype": "harness over a bare torso",
+   "clothes": "two brown leather bolt belts crossed over his bare scaled chest, a loose teal bandit scarf round the neck, snug ripped crimson wool trunks with frayed leg hems, a plain brown belt with nothing hanging from it, brown thigh-high leather boots with turned-down teal linings, his abs, arms and upper thighs bare",
+   "palette": [
+    [
+     "outlaw crimson",
+     "#a5172b"
+    ],
+    [
+     "bolt leather",
+     "#8b5e34"
+    ],
+    [
+     "bandit teal",
+     "#1f8f97"
+    ]
+   ],
+   "lowerGarment": "snug ripped crimson wool trunks with frayed leg hems",
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "studded leather, sleeveless outlaw's jerkin with bolt loops",
+   "clothes": "a sleeveless crimson leather jerkin set with steel studs in small rings, tight over his huge chest and abs and ending at the waist with a ragged edge, buckled shut down the left side, a double row of brown leather bolt loops stitched level across the chest, a loose teal bandit scarf round the neck, snug ripped teal wool trunks with frayed leg hems, a plain brown belt with nothing hanging from it, brown thigh-high leather boots with turned-down tops, his arms and upper thighs bare",
+   "palette": [
+    [
+     "outlaw crimson",
+     "#a5172b"
+    ],
+    [
+     "bolt leather",
+     "#8b5e34"
+    ],
+    [
+     "bandit teal",
+     "#1f8f97"
+    ]
+   ],
+   "lowerGarment": "snug ripped teal wool trunks with frayed leg hems",
+   "restraint": null
+  }
+ },
+ {
+  "id": "alchemy-2",
+  "name": "Dragonkin lamp-oil seller",
+  "twist": "A cold dragonkin, once a siege-camp oil boiler, who sells lamp oil to either army.",
+  "job": "Alchemy (work skill)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skintight",
+   "clothingSubtype": "one-piece work hide with waist corset",
+   "clothes": "a one-piece waxed-grey work hide fitted close from shoulders to ankles, with long tight sleeves and a low square neckline showing his buff scaled collar and upper chest, a broad violet hide corset laced at the front round his waist, short violet gloves, tall night-blue boots",
+   "palette": [
+    [
+     "waxed grey",
+     "#8b8f84"
+    ],
+    [
+     "glove violet",
+     "#6a2c91"
+    ],
+    [
+     "night",
+     "#191d2b"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "boiled-leather siege armour, long-sleeved with ringed arms",
+   "clothes": "waxed-grey boiled-leather siege armour with a smooth hard front fitted to his chest and waist from collar to mid-thigh, fastened off-centre with five broad violet buckled straps, long sleeves built of overlapping leather rings from shoulder to wrist, a short stiff collar, short violet leather gloves, close night-blue wool trousers and tall night-blue boots",
+   "palette": [
+    [
+     "waxed grey",
+     "#8b8f84"
+    ],
+    [
+     "glove violet",
+     "#6a2c91"
+    ],
+    [
+     "night",
+     "#191d2b"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "fae-3",
+  "name": "Dragonkin glamour trickster",
+  "twist": "A charming dragonkin who borrows fairy faces, pays in songs and slips out before the reckoning.",
+  "job": "Fae (Spirit fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skintight",
+   "clothingSubtype": "laced hide suit with a short cape",
+   "clothes": "a skintight beetle-green laced hide suit with a high collar, acorn-brown lacing down the front and along the outer thighs, every line of his chest and legs showing, a short sheer gossamer-pink cape pinned at both shoulders, a narrow acorn-brown belt with a small pouch at the side, pointed acorn-brown ankle boots",
+   "palette": [
+    [
+     "beetle green",
+     "#0f7a4f"
+    ],
+    [
+     "gossamer pink",
+     "#f4c6df"
+    ],
+    [
+     "acorn",
+     "#8c6239"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "boiled-leather armour, polished beetle-shell halves",
+   "clothes": "polished beetle-green boiled-leather armour with two smooth rounded chest halves that meet down the middle like a beetle's wing cases, closed with acorn-brown buckles, narrow ridged acorn-brown leather plates fitted over his abs to the hips, small domed green shoulder plates, long green leather forearm guards over bare scaled arms, a short sheer gossamer-pink cape pinned at both shoulders, a narrow belt with a small pouch at the side, close acorn-brown trousers and pointed green ankle boots",
+   "palette": [
+    [
+     "beetle green",
+     "#0f7a4f"
+    ],
+    [
+     "gossamer pink",
+     "#f4c6df"
+    ],
+    [
+     "acorn",
+     "#8c6239"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "weapon-and-shield-4",
+  "name": "Dragonkin dented-shield veteran",
+  "twist": "A tired dragonkin who has outlived four captains and still lifts his dented shield each morning.",
+  "job": "Weapon and shield (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "revealing",
+   "clothingSubtype": "cropped sleeveless gambeson, belly bare",
+   "clothes": "a thick quilted mustard gambeson without sleeves, buckled shut up the front to a high padded slate-green collar and cropped straight under the chest, his big round belly and heavy arms bare, worn slate-green quilted guards on both forearms, tight brown wool trousers with slate-green knee patches, a plain leather belt with nothing hanging from it, scuffed brown boots",
+   "palette": [
+    [
+     "gambeson mustard",
+     "#b8912f"
+    ],
+    [
+     "patch brown",
+     "#6a4a35"
+    ],
+    [
+     "slate green",
+     "#52665f"
+    ]
+   ],
+   "lowerGarment": "tight brown wool trousers with slate-green knee patches",
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "padded arming jack, sleeveless, cross-stitched in triangles",
+   "clothes": "a thick sleeveless slate-green padded arming jack cross-stitched all over in large triangles with heavy mustard cord, mended with two mustard patches, stretched over his chest and big round belly and ending at the waist, buckled shut down the front with worn brown straps to a high padded collar, his heavy arms bare, mustard quilted guards on both forearms, tight brown wool trousers, a plain leather belt with nothing hanging from it, scuffed brown boots",
+   "palette": [
+    [
+     "slate green",
+     "#52665f"
+    ],
+    [
+     "gambeson mustard",
+     "#b8912f"
+    ],
+    [
+     "patch brown",
+     "#6a4a35"
+    ]
+   ],
+   "lowerGarment": "tight brown wool trousers",
+   "restraint": null
+  }
+ },
+ {
+  "id": "melee-natural-or-beast-2",
+  "name": "Dragonkin freed war-beast",
+  "twist": "A grim dragonkin who was once a warlord's chained war-beast and now fights freely with his fangs.",
+  "job": "Natural weapons (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "revealing",
+   "clothingSubtype": "open chest, ragged tunic",
+   "clothes": "a frayed faded brick-red linen tunic ripped open from neck to waist over his bare scaled chest, its sleeves torn off at the shoulder, a broken iron collar with one snapped link, a wide iron-buckled hide belt, sturdy weathered teal trousers tucked into brick-red cloth shin wraps, bare clawed feet",
+   "palette": [
+    [
+     "weathered teal",
+     "#2f6f6a"
+    ],
+    [
+     "faded brick",
+     "#b5523e"
+    ],
+    [
+     "collar iron",
+     "#5e6266"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "boiled-leather plates linked with iron rings, sleeveless",
+   "clothes": "a sleeveless armour of four great faded brick-red boiled-leather plates, two over his huge chest and two over his abs, linked edge to edge with thick iron rings and buckled shut at both sides, scratched and frayed along the edges, a broken iron collar with one snapped link, bare arms with wide iron-riveted leather wristbands, a wide iron-buckled hide belt, sturdy weathered teal trousers tucked into brick-red cloth shin wraps, bare clawed feet",
+   "palette": [
+    [
+     "faded brick",
+     "#b5523e"
+    ],
+    [
+     "weathered teal",
+     "#2f6f6a"
+    ],
+    [
+     "collar iron",
+     "#5e6266"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "bow-4",
+  "name": "Dragonkin easygoing horn archer",
+  "twist": "A lazy, easygoing dragonkin archer who shoots a light horn bow and rarely bothers to stand up.",
+  "job": "Bow (Ranged fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "non-revealing, plain",
+   "clothingSubtype": "hooded hunting coat",
+   "clothes": "a long dusty-rose wool hunting coat reaching to the calves, its deep hood pushed back off the head, wide loose sleeves rolled to the forearm, the front loosely wrapped and tied with a broad honey-mustard cloth sash at the waist; loose deep-teal wool breeches gathered at the ankle; a honey-mustard hide arm guard on the left forearm; soft teal hide boots",
+   "palette": [
+    [
+     "dusty rose",
+     "#c07f8a"
+    ],
+    [
+     "honey mustard",
+     "#cf9e2c"
+    ],
+    [
+     "deep teal",
+     "#1e4d52"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "hooded ranger leathers, sleeveless, side-laced",
+   "clothes": "a sleeveless honey-mustard leather ranger's armour of long curved panels, moulded to his chest and waist and flaring to mid-thigh, buckled shut down the front with four wide deep-teal straps and laced along both sides with teal cord, a soft dusty-rose wool hood and short mantle lying down on his shoulders, loose dusty-rose linen sleeves rolled to the forearm, a deep-teal hide arm guard on the left forearm, loose deep-teal wool breeches gathered at the ankle, soft teal hide boots",
+   "palette": [
+    [
+     "honey mustard",
+     "#cf9e2c"
+    ],
+    [
+     "dusty rose",
+     "#c07f8a"
+    ],
+    [
+     "deep teal",
+     "#1e4d52"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "ranged-unorthodox-3",
+  "name": "Dragonkin sandbag-throwing gentle giant",
+  "twist": "A heavy, gentle dragonkin who launches sandbags from a long throwing spoon and hurts nobody badly.",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "non-revealing, plain",
+   "clothingSubtype": "loose hooded smock with baggy trousers",
+   "clothes": "a roomy honey-brown heavy cotton smock pulled on overhead and hanging loose to the hips, a big soft hood lined in violet lying down his back, one wide violet pouch pocket across the belly, full sleeves gathered at the wrists, very baggy sack-coloured trousers tucked into honey-brown cloth gaiters, plain straw sandals",
+   "palette": [
+    [
+     "honey brown",
+     "#b87a3a"
+    ],
+    [
+     "sash violet",
+     "#8368b8"
+    ],
+    [
+     "sack",
+     "#ddd0b5"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "padded gambeson, knee-length, button-tufted",
+   "clothes": "a very thick soft-violet padded gambeson to the knee, stuffed in big puffed squares and tufted at every corner with a honey-brown leather button, rounded over his heavy chest and big belly, buckled shut down the front with wide honey-brown leather straps, a fat rolled collar, full padded sleeves to the wrist, a broad honey-brown belt, baggy sack-coloured trousers tucked into honey-brown leather gaiters, sturdy brown shoes",
+   "palette": [
+    [
+     "padded violet",
+     "#8368b8"
+    ],
+    [
+     "honey brown",
+     "#b87a3a"
+    ],
+    [
+     "sack",
+     "#ddd0b5"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "survival-1",
+  "name": "Dragonkin wild-boar forager",
+  "twist": "A happy dragonkin forager who hunts wild boar and knows the best cooking fire in every forest.",
+  "job": "Survival (work skill)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "non-revealing, body-hugging",
+   "clothingSubtype": "laced hide shirt straining over the belly",
+   "clothes": "tight chestnut hide shirt laced up the front and stretched over his round belly, sleeves pushed up to the elbows, rosehip-red neckerchief, plain chestnut belt with nothing hanging from it, snug olive-drab wool trousers, sturdy chestnut ankle boots",
+   "palette": [
+    [
+     "hide chestnut",
+     "#8f5530"
+    ],
+    [
+     "olive drab",
+     "#67692f"
+    ],
+    [
+     "rosehip",
+     "#dd4f3b"
+    ]
+   ],
+   "lowerGarment": "snug olive-drab wool trousers",
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "boiled-leather boar hunter's armour, one great front plate",
+   "clothes": "a short-sleeved olive-drab leather hunting jerkin under one great smooth chestnut boiled-leather plate that curves from his collarbones down over his chest and round belly to the waist, held tight by three rosehip-red straps buckled at each side, thick chestnut leather forearm guards, a rosehip-red neckerchief, a plain chestnut belt with nothing hanging from it, snug olive-drab wool trousers, sturdy chestnut ankle boots",
+   "palette": [
+    [
+     "hide chestnut",
+     "#8f5530"
+    ],
+    [
+     "olive drab",
+     "#67692f"
+    ],
+    [
+     "rosehip",
+     "#dd4f3b"
+    ]
+   ],
+   "lowerGarment": "snug olive-drab wool trousers",
+   "restraint": null
+  }
+ },
+ {
+  "id": "melee-unorthodox-2",
+  "name": "Dragonkin tavern-sign bruiser",
+  "twist": "A sour dragonkin who fights with a tavern sign on a pole and never drinks with heroes.",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "non-revealing, body-hugging",
+   "clothingSubtype": "shirt straining over the arms",
+   "clothes": "a close bottle-brown hide vest buttoned up the front and moulded to his chest, over a tight brick-pink wool shirt with long sleeves straining over his arms, fitted mustard hose, a broad dark brown belt with an iron buckle, heavy brown knee boots; covered from neck to toe, the build showing through",
+   "palette": [
+    [
+     "bottle brown",
+     "#5d3b1e"
+    ],
+    [
+     "brick pink",
+     "#d97a62"
+    ],
+    [
+     "hose mustard",
+     "#c2a02f"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "boiled-leather cuirass, upright staves bound with iron hoops",
+   "clothes": "a sleeveless bottle-brown cuirass of thick upright boiled-leather staves fitted edge to edge round his big chest and abs, bound like a barrel with three broad riveted iron hoops and buckled shut at the side, a tight brick-pink wool shirt with long sleeves straining over his arms, bottle-brown leather forearm guards, a broad dark brown belt with an iron buckle, fitted mustard hose, heavy brown knee boots",
+   "palette": [
+    [
+     "bottle brown",
+     "#5d3b1e"
+    ],
+    [
+     "brick pink",
+     "#d97a62"
+    ],
+    [
+     "hose mustard",
+     "#c2a02f"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ }
+]

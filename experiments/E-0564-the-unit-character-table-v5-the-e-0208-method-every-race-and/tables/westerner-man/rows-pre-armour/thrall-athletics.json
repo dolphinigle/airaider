@@ -1,0 +1,244 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-1",
+  "name": "Roman road-paver thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Roman road paver who sets heavy stones all day and never asks for rest.",
+  "personality": "silent, steady, tireless, dignified",
+  "expression": "a calm, level stare, lips closed",
+  "face": "a Roman face with fair, sun-reddened skin, cropped black hair with a straight fringe, steady grey eyes under low straight brows, a high-bridged nose, a clean-shaven square jaw",
+  "body": "bara",
+  "bodyText": "huge bara build, massive chest and shoulders, sculpted abs, thick forearms and thighs, fair skin reddened by the sun over the shoulders",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "loincloth with belly band",
+  "clothes": "a snug dust-grey linen loincloth, a wide dull-ochre cloth belly band wound flat round the waist with nothing hanging from it, frayed slate-grey cloth wraps round both shins, chest, arms and thighs bare, bare feet",
+  "palette": [
+   [
+    "road dust",
+    "#9a9183"
+   ],
+   [
+    "dull ochre",
+    "#a07f46"
+   ],
+   [
+    "slate",
+    "#5b6068"
+   ]
+  ],
+  "kit": "a heavy square paving stone",
+  "variant": "paving stone",
+  "work": "Athletics: hauls and stacks heavy stone blocks in the Work Yard",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Enduring",
+  "before": "A road paver on the old Roman highways",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff on each wrist with a short taut chain between them, and a plain iron ring locked round each ankle with no chain.",
+  "jobPiece": "a square paving stone",
+  "keepsake": "",
+  "lowerGarment": "a snug dust-grey linen loincloth"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-2",
+  "name": "European farmhand thrall",
+  "archetypeFamily": "earnest rookie",
+  "twist": "An eager European farmhand who welcomes the hardest chores and feels proud of tired arms.",
+  "personality": "eager, hardy, honest, proud of his work",
+  "expression": "a bright, determined grin, cheeks flushed from work",
+  "face": "a European young adult man's face with fair skin, freckles over the cheeks and a snub nose, a tousled copper-brown crop, wide-set bright blue eyes, a firm clean-shaven chin",
+  "body": "hunk",
+  "bodyText": "athletic hunk build, firm chest, round strong shoulders, well-muscled arms, a trim waist, fair skin with freckled shoulders and forearms",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "belted sleeveless tunic",
+  "clothes": "a sleeveless dull pea-green sackcloth tunic tied tight at the waist with a bone-coloured cloth strip, its short hem ending at the hips, close clay-brown knee breeches with bone-coloured patches, arms and calves bare, worn low clay-brown shoes",
+  "palette": [
+   [
+    "dull pea green",
+    "#8b9160"
+   ],
+   [
+    "clay",
+    "#95674a"
+   ],
+   [
+    "bone",
+    "#d3c7ab"
+   ]
+  ],
+  "kit": "a wooden carrying yoke with two full water pails",
+  "variant": "water yoke",
+  "work": "Athletics: hauls water from the well to the troughs and barrels of the Work Yard",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Masochistic",
+  "before": "A hired farmhand on a hillside dairy farm",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A wide cuff of rough hide tied with cord round each wrist, with no chain between them.",
+  "jobPiece": "a yoke with two water pails",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-3",
+  "name": "European harbour-foreman thrall",
+  "archetypeFamily": "born leader",
+  "twist": "A bold European harbour foreman who led the dockers' revolt and still speaks for everyone.",
+  "personality": "bold, outspoken, loyal to his men, stubborn",
+  "expression": "an angry, unbending glare, chin raised",
+  "face": "a European face with fair, wind-tanned skin, thick dark gold hair swept back from a broad forehead, a full square-cut dark gold beard, piercing steel-blue eyes, strong cheekbones and a straight nose",
+  "body": "bara",
+  "bodyText": "towering bara build, enormous shoulders and upper arms, a deep heavy chest, sculpted abs, fair skin wind-tanned on the neck and forearms",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "strained work shirt and tight trousers",
+  "clothes": "a battered sailcloth-cream docker's shirt with faded red stripes, strained tight over chest and arms, its sleeves split open along the biceps, its hem tucked in, tight tar-brown canvas trousers stained and patched at the knees, a plain rope belt with nothing hanging from it, scuffed dark hide boots",
+  "palette": [
+   [
+    "faded red",
+    "#a5483f"
+   ],
+   [
+    "tar brown",
+    "#3f342e"
+   ],
+   [
+    "sailcloth",
+    "#cfc3a6"
+   ]
+  ],
+  "kit": "an iron cargo hook with a wooden crossbar grip",
+  "variant": "cargo hook",
+  "work": "Athletics: drags, lifts and stacks the great logs in the Work Yard",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Defiant",
+  "before": "A harbour foreman who led the dockers' revolt",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A broad dark iron collar with one chain running down to a manacle on the left wrist and another to a manacle on the right wrist, both pulled taut across his chest, and an iron fetter on each ankle joined by a short chain.",
+  "jobPiece": "a cargo hook",
+  "keepsake": "a red dockers' armband",
+  "lowerGarment": "tight tar-brown canvas trousers"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-4",
+  "name": "Roman foot-racer thrall",
+  "archetypeFamily": "genki",
+  "twist": "A lively Roman foot racer who runs water to every worker with endless good cheer.",
+  "personality": "lively, cheerful, friendly, tireless",
+  "expression": "a wide, sunny open-mouthed smile",
+  "face": "a Roman young adult man's face with fair, flushed skin, short golden-brown curls held back by a faded sky-blue cloth headband, bright green eyes, a slim straight nose, a defined clean-shaven jaw",
+  "body": "lean",
+  "bodyText": "lean runner's build, a flat toned stomach, light sharp muscle, long strong thighs and calves, fair skin with a warm flush",
+  "mark": "",
+  "heightCm": 173,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "athlete's loincloth",
+  "clothes": "a faded sky-blue racing loincloth with short side-slit panels and a frayed dull-gold hem, a narrow brown hide belt, worn sandal-brown sandals strapped up the calves, chest, stomach and thighs bare",
+  "palette": [
+   [
+    "faded sky",
+    "#7fa3b8"
+   ],
+   [
+    "dull gold",
+    "#b5954d"
+   ],
+   [
+    "sandal brown",
+    "#7a5638"
+   ]
+  ],
+  "kit": "two slim clay water jars joined by a carrying cord",
+  "variant": "water jars",
+  "work": "Athletics: runs fresh water to every worker in the Work Yard",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Cheerful survivor",
+  "before": "A foot racer at the Roman stadium games",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin plain cord knotted round his left ankle.",
+  "jobPiece": "two slim water jars on a cord",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-5",
+  "name": "European bell-ringer thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A gruff European bell ringer who grumbles at every order and takes the heaviest ropes himself.",
+  "personality": "gruff, sarcastic, dependable, secretly kind",
+  "expression": "a tired, sceptical frown, one brow raised",
+  "face": "a European face with fair, ruddy skin, shaggy black hair streaked with grey falling to the jaw, a heavy black-grey beard, deep-set brown-green eyes under thick brows, a broad strong nose",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, a thick neck, sloping powerful shoulders, heavy forearms, broad hands, fair ruddy skin",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "cowled blanket tunic",
+  "clothes": "a thick bronze-brown blanket tunic falling to the knee, with a deep slumped cowl collar and wide sleeves pushed up to the elbows, dusty-cream patches at the hem, a dusty-cream cloth belt tied under the round belly, baggy soot-grey trousers, cloth-wrapped feet",
+  "palette": [
+   [
+    "bronze brown",
+    "#7d6440"
+   ],
+   [
+    "soot",
+    "#4a4642"
+   ],
+   [
+    "dusty cream",
+    "#c5b899"
+   ]
+  ],
+  "kit": "a coil of thick hemp hauling rope",
+  "variant": "hauling rope",
+  "work": "Athletics: hoists and drags timber by rope in the Work Yard",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Resigned",
+  "before": "The bell ringer of a great stone belfry",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "Coarse rope bound round both wrists with a short slack length between them and a short loose lead hanging from the knot, and a knotted rawhide cord collar round his neck.",
+  "jobPiece": "a coil of thick hauling rope",
+  "keepsake": ""
+ }
+]

@@ -1,0 +1,168 @@
+[
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-1",
+  "name": "European aurochs clan champion",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A loud European clan champion who becomes a great aurochs bull and charges with joyful fury.",
+  "personality": "loud, fearless, joyful, generous",
+  "expression": "a huge open grin, eyes bright with excitement",
+  "face": "a European face with fair, wind-flushed skin, a strong straight nose, a broad square jaw and heavy brows; bright green eyes; a long wild auburn mane swept back from the forehead and a thick auburn beard in two short braids",
+  "body": "bara",
+  "bodyText": "huge, heavily muscled build with a massive chest, sculpted abs and thick arms and thighs; fair skin with blue tribal spirals over the chest and right arm",
+  "mark": "tattoo: blue tribal spirals over the chest and right arm",
+  "heightCm": 189,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth",
+  "clothes": "bare painted chest, a snug bull-brown hide loincloth under a broad leather belt studded with horn-cream fangs with nothing hanging from it, shaggy brown fur calf wraps tied with blue cord, plain hide wristbands, bare thighs",
+  "palette": [
+   [
+    "bull brown",
+    "#5a3420"
+   ],
+   [
+    "war blue",
+    "#2d5fa8"
+   ],
+   [
+    "horn cream",
+    "#e8d9b0"
+   ]
+  ],
+  "kit": "bare fists; a great horned aurochs bull beast form",
+  "variant": "aurochs bull form",
+  "work": "survival: hunts big game for the larder and cures the hides at the hunting lodge",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "wolfkin",
+  "transform": "a towering, powerfully muscled aurochs bull-man with short glossy dark brown hide, a pale muzzle, long forward-curving cream horns, an auburn mane, the same blue spirals glowing on his chest and blazing green eyes, his loincloth, fang belt and calf wraps stretched to fit",
+  "lowerGarment": "a snug bull-brown hide loincloth"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-2",
+  "name": "European crocodile-beast hireling",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A smirking European hireling who becomes a great armoured crocodile beast for the agreed price.",
+  "personality": "cold, greedy, sly, unflappable",
+  "expression": "lazy crooked smirk showing a gold tooth",
+  "face": "a European face with fair, weathered skin, a hooked high-bridged nose, a wide mouth set in a crooked smirk, a heavy square jaw under dark stubble and one gold canine tooth; black hair slicked straight back from a sharp widow's peak; sly, narrowed grey eyes under thick black brows",
+  "body": "bara",
+  "bodyText": "massive sculpted muscle, a deep chest and hard ridged abs, fair weathered skin browned on the thick bare arms and shoulders, heavy powerful thighs",
+  "mark": "fang: one gold canine tooth",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "leather armour, sleeveless",
+  "clothes": "a battered, sun-faded gator-olive leather cuirass moulded to the chest and buckled at the sides, leaving the thick arms bare, a wide brass-gold cloth sash wound round the waist with its fringed ends hanging at the hip, overlapping slate-navy-lacquered scale-plated tassets over loose slate-navy linen trousers bound at the calves with brass-gold wraps, open hide sandals",
+  "palette": [
+   [
+    "gator olive",
+    "#6b7a2e"
+   ],
+   [
+    "brass gold",
+    "#c9a04a"
+   ],
+   [
+    "slate navy",
+    "#2e3f5e"
+   ]
+  ],
+  "kit": "a heavy broad-bladed cleaver-sword with a bone-wrapped grip",
+  "variant": "cleaver-sword",
+  "work": "Survival: hunts river game and cures the hides for the camp",
+  "transform": "a great armoured crocodile beast, massive and upright, thick dark olive-black scale plates with a pale bone belly, a long toothy snout, a heavy ridged tail, broad clawed hands and slit grey-gold eyes",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-3",
+  "name": "European elixir physician",
+  "archetypeFamily": "genius scientist",
+  "twist": "A reckless European physician who tested his own elixir and gladly becomes a sabre-tooth cat beast.",
+  "personality": "brilliant, reckless, eager, curious",
+  "expression": "bright, eager grin",
+  "face": "a European face with fair skin and a light dusting of freckles across the nose, a fine straight nose, a sharp clean-shaven jaw and a wide eager grin; messy auburn hair falling loose to the jaw, with round brass-rimmed spectacles pushed up into it; bright green eyes under quick, arched auburn brows",
+  "body": "hunk",
+  "bodyText": "broad-shouldered and well built, a defined chest and abs, fair lightly freckled skin, strong bare forearms",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "physician's coat",
+  "clothes": "a long, loose slate-grey physician's coat falling to the calves, stained at the hem and cuffs, its sleeves rolled above the elbows and rows of leather vial loops stitched across both breasts holding stoppered amber vials, worn open over a buttoned ink-teal waistcoat and a cream linen shirt, straight dark grey trousers and scuffed brown lace-up boots",
+  "palette": [
+   [
+    "ink teal",
+    "#1f5b66"
+   ],
+   [
+    "vial amber",
+    "#e0a32e"
+   ],
+   [
+    "coat grey",
+    "#7c7f86"
+   ]
+  ],
+  "kit": "a leather case of glowing amber elixir vials and a short bone-handled scalpel",
+  "variant": "elixir vials",
+  "work": "Alchemy: brews salves and healing potions in the alchemy workshop",
+  "transform": "a lithe, broad-chested sabre-tooth cat beast with tawny-amber fur and faint dark stripes, two long curved sabre fangs, heavy clawed forepaws, a short tail and glowing green eyes",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-4",
+  "name": "European wolverine-form tinker",
+  "archetypeFamily": "berserker",
+  "twist": "A soft-voiced European tinker who becomes a raging wolverine beast that no shield can stop.",
+  "personality": "soft-spoken, polite, tense, ferocious when roused",
+  "expression": "a quiet, guarded look with an intense stare",
+  "face": "a European face with fair skin, a narrow straight nose, hollow cheeks, a sharp jaw and straight dark brows; deep-set hazel eyes with faint shadows beneath; short, jagged black hair falling unevenly over the forehead, clean-shaven",
+  "body": "hunk",
+  "bodyText": "compact, hard-muscled build with broad shoulders, a firm chest, corded arms and powerful thighs; fair skin",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "breastplate over bare skin",
+  "clothes": "a riveted scrap-iron chest plate patched from dark mismatched pieces and worn over bare skin, loose umber hide straps buckled across the back and bare upper arms, a short armoured skirt of iron-plated umber leather over dark hide shorts, a hazard-red cloth knotted round the neck, heavy iron-toed boots",
+  "palette": [
+   [
+    "scrap iron",
+    "#6a625c"
+   ],
+   [
+    "wolverine umber",
+    "#42291c"
+   ],
+   [
+    "hazard red",
+    "#c2331f"
+   ]
+  ],
+  "kit": "bare fists in umber hide hand wraps; a raging wolverine beast form with hooked claws",
+  "variant": "wolverine form",
+  "work": "mining: breaks and sorts iron ore at the mine",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "orcish",
+  "transform": "a thickset, muscular wolverine-man with shaggy dark umber fur, a pale golden stripe along each flank, a dark muzzle with bared fangs, long hooked claws and burning amber-hazel eyes, his scrap-iron plate held on by the loosened hide straps and his armoured skirt stretched to fit",
+  "lowerGarment": ""
+ }
+]

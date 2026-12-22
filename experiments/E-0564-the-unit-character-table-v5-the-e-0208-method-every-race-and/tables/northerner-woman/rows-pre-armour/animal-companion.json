@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-1",
+  "name": "Nordic white-wolf pack leader",
+  "archetypeFamily": "born leader",
+  "twist": "A confident Nordic pack leader who fights beside a great white wolf and leaves nobody behind.",
+  "personality": "confident, protective, decisive, warm",
+  "expression": "a steady, assured half-smile",
+  "face": "a Nordic face, grown and striking, with fair skin, high broad cheekbones, a straight strong nose and a firm chin; commanding bright blue eyes under level ash brows; long silver-blond hair swept back from the brow, loose behind, with two slim beaded braids in front of the ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm shoulders and strong thighs, fair skin with a cool rosy tint",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "armored",
+  "clothingSubtype": "leather armour with fur mantle",
+  "clothes": "a fitted brown leather cuirass edged with carved bone plates, over a deep blue wool tunic with sleeves to the elbow, a thick white wolf-fur mantle over both shoulders, a split blue battle skirt to mid-thigh over brown leather leggings, bone-buckled belt, leather bracers and knee-high boots with bone-trimmed plates",
+  "palette": [
+   [
+    "white wolf",
+    "#f2f0ec"
+   ],
+   [
+    "leader's blue",
+    "#1e4f8f"
+   ],
+   [
+    "leather",
+    "#85572f"
+   ]
+  ],
+  "kit": "a great white wolf with a blue leather collar, and a short broad-bladed spear with a blue-wrapped shaft",
+  "variant": "great white wolf",
+  "work": "leadership: drill trainer who teaches recruits to move and fight as one squad",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-2",
+  "name": "Slavic borzoi naval officer",
+  "archetypeFamily": "brat",
+  "twist": "A spoiled Slavic naval officer who adores her silver borzoi and expects the best cabin for both.",
+  "personality": "spoiled, smug, sharp-tongued, proud, affectionate to her hound",
+  "expression": "a smug little smile with one raised eyebrow",
+  "face": "a Slavic face, adult and elegant, with porcelain-fair skin, high wide cheekbones, a slim, slightly upturned nose and a pointed chin; spoiled light blue eyes with long pale lashes and finely arched brows; platinum curls tied at the nape with a red ribbon, a few curls loose at the temples",
+  "body": "slender",
+  "bodyText": "tall and willowy, with long legs, a narrow waist and light muscle, smooth porcelain-fair skin",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "military",
+  "clothingSubtype": "naval, fitted tailcoat",
+  "clothes": "a long sky-blue naval tailcoat with silver buttons, silver-braided cuffs and small epaulettes, cut sharp at the waist, over a silver-and-white striped waistcoat and a white cravat, a slim red sash, close white knee breeches, white stockings, black shoes with silver buckles and a low sky-blue bicorne with a red cockade",
+  "palette": [
+   [
+    "officer sky",
+    "#9fd0f5"
+   ],
+   [
+    "borzoi silver",
+    "#dcdcdf"
+   ],
+   [
+    "medal red",
+    "#cf2a4a"
+   ]
+  ],
+  "kit": "a tall silver borzoi with a red velvet collar, and a light naval sabre with a silver guard",
+  "variant": "silver borzoi",
+  "work": "animal handling: brushes, feeds and grooms the company's hounds and horses",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-3",
+  "name": "Slavic raven secret-seeker",
+  "archetypeFamily": "mysterious",
+  "twist": "A shadowy Slavic whose old raven finds lost things and tells her where secrets are buried.",
+  "personality": "secretive, patient, observant, quietly amused",
+  "expression": "a knowing, closed-lipped smile under lowered lids",
+  "face": "a Slavic face, mature and beautiful, with pale cool skin, wide sculpted cheekbones, a long high-bridged nose and full mushroom-pink lips; knowing deep-set grey eyes with dark lashes and straight black brows; long blue-black hair parted in the centre, falling in heavy waves from under a loose shawl",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a drawn-in waist, wide hips and soft strong thighs, smooth pale skin",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "moulded wool sheath gown",
+  "clothes": "a floor-length blue-black wool gown moulded close from throat to knee and flaring slightly at the hem, fastened down one side with small bone clasps, glossy black feathers edging the neckline and the long tight sleeves, a narrow lichen-gold cord belt, a loose mushroom-pink fringed shawl over the hair and shoulders, and black ankle boots",
+  "palette": [
+   [
+    "raven blue-black",
+    "#1a2033"
+   ],
+   [
+    "mushroom pink",
+    "#cfa39b"
+   ],
+   [
+    "lichen gold",
+    "#a8a03a"
+   ]
+  ],
+  "kit": "a large clever old raven with a few silver-grey feathers at its throat and a lichen-gold cord on one leg, and a small bone-handled knife at the belt",
+  "variant": "old raven",
+  "work": "alchemy: brews sleeping potions and healing salves at the alchemist's bench",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-4",
+  "name": "Nordic golden-eagle cliff climber",
+  "archetypeFamily": "free spirit",
+  "twist": "A roaming Nordic who climbs lonely cliffs with her golden eagle and follows every warm wind.",
+  "personality": "independent, adventurous, easy-going, fearless",
+  "expression": "a relaxed, open smile with a faraway look",
+  "face": "a Nordic face, adult and fresh, with wind-tanned skin, dense freckles across a short straight nose, broad cheekbones and a wide mouth; far-gazing clear blue eyes with pale copper lashes; loose, wind-tossed light-copper hair past the shoulders with two brown-gold eagle feathers tied in behind one ear",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, with firm shoulders, strong climber's arms, a defined bare midriff and strong thighs, wind-tanned skin with freckled shoulders",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "midriff top over full-length trousers",
+  "clothes": "a sleeveless eagle-gold hide top laced up the front and ending above a bare waist, a short sky-blue wool cloak with a long fringe pinned at one shoulder, low-belted cliff-grey hide trousers with laced outer seams, a woven blue-and-gold belt with a coiled climbing rope, one long leather falconer's glove and soft grey fur-topped climbing boots",
+  "palette": [
+   [
+    "eagle gold",
+    "#c78a35"
+   ],
+   [
+    "cliff grey",
+    "#8e9aa0"
+   ],
+   [
+    "summer sky",
+    "#55b4f0"
+   ]
+  ],
+  "kit": "a golden eagle with sky-blue leather leg straps, and a light iron climbing axe with a wooden haft",
+  "variant": "golden eagle",
+  "work": "survival: hunts mountain game and gathers cliff herbs for the camp",
+  "heritage": "nordic",
+  "skin": "tanned",
+  "dress": "wolfkin"
+ }
+]

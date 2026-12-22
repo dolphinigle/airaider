@@ -1,0 +1,229 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-1",
+  "name": "Catkin star-chart keeper thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool, distant catkin royal star-chart keeper who answers every question with short, exact facts.",
+  "personality": "cool, precise, reserved, quietly proud",
+  "expression": "a flat, level gaze under half-lowered lids, mouth set and unimpressed",
+  "face": "a narrow adult snow leopard face, smoky-white fur with bold charcoal rosettes across the brow and cheeks, a pale grey muzzle, a long straight nose ending in a dark slate nose leather, sharp high cheekbones, heavy-lidded pale ice-blue eyes, thin dark brows, small rounded ears; shoulder-length straight ash-grey hair growing out of his crown fur with one darker streak at the temple, combed back between his ears and tied in a short low tail at the nape",
+  "body": "lean",
+  "bodyText": "long lean furry build, narrow waist and wiry shoulders, smoky-white fur with charcoal rosettes down the arms and flanks, a pale cream chest, a long thick ringed tail",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted scholar's suit",
+  "clothes": "a faded slate-blue wool scholar's suit cut close from a high standing collar to the ankles, fastened down the right side with a row of small tarnished silver buttons, the sleeves fitted tight with threadbare patches at the elbows, dusk-grey cuffs and collar band frayed at the edges, narrow dusk-grey cloth slippers worn thin at the toes",
+  "palette": [
+   [
+    "faded slate blue",
+    "#5e6f86"
+   ],
+   [
+    "tarnished silver",
+    "#9c9a94"
+   ],
+   [
+    "dusk grey",
+    "#4a4a52"
+   ]
+  ],
+  "kit": "a dented brass astrolabe with a worn engraved star plate",
+  "variant": "brass astrolabe",
+  "work": "Lore: copies, files and keeps the star charts in the archive as its curator",
+  "disposition": "Cold",
+  "before": "Keeper of star charts in a royal observatory",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a dented brass astrolabe",
+  "keepsake": "",
+  "lowerGarment": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-2",
+  "name": "Catkin map-painter thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A bashful, towering catkin map painter who hides behind his charts and whispers his answers.",
+  "personality": "shy, gentle, careful, kind",
+  "expression": "a bashful small smile, blushing, eyes glancing aside",
+  "face": "a broad, handsome adult tabby face, warm brown fur with dark brown stripes on the brow and cheeks, a cream muzzle, a strong square jaw, thick brown bangs growing out of his crown fur and falling over one eye, one soft green eye showing, large rounded ears tilted back, a warm blush across the cheeks",
+  "body": "bara",
+  "bodyText": "towering bara furry build, huge shoulders and heavy pecs, sculpted abs, thick arms, warm brown fur with dark tabby stripes, cream chest and belly, a thick ringed tail",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a soft parchment-grey knitted tunic drawn close over his heavy chest and arms, with loose threads at the neck and a frayed hip-length hem stained ink blue, snug soft-brown leggings darned at the knees, and parchment-grey cloth finger wraps spotted with ink",
+  "palette": [
+   [
+    "parchment grey",
+    "#b5ac98"
+   ],
+   [
+    "ink blue",
+    "#3f5270"
+   ],
+   [
+    "soft brown",
+    "#77604b"
+   ]
+  ],
+  "kit": "an unfinished picture map of painted mountains, rivers and trees on curling parchment",
+  "variant": "picture map",
+  "work": "Lore: scribe who paints and copies maps in the library",
+  "disposition": "Shy",
+  "before": "A map painter for a mountain survey",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A soft hide cord is tied loosely round his left wrist.",
+  "jobPiece": "an unfinished picture map",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-3",
+  "name": "Catkin rebel-poet thrall",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A fiery catkin rebel poet who writes forbidden verses and glares down every censor.",
+  "personality": "fiery, proud, defiant, passionate, loyal",
+  "expression": "a fierce glare with bared fangs",
+  "face": "a bold, handsome adult lion face, tawny fur, a cream muzzle and chin, a broad dark nose, a heavy brow, a strong square jaw, strong white fangs, burning gold eyes under thick dark brows; a thick dark-brown mane growing out of his crown fur and falling past his shoulders, rounded ears standing clear of it",
+  "body": "bara",
+  "bodyText": "huge bara furry build, broad shoulders, thick arms, a broad cream furry chest and sculpted abs, tawny fur down the arms and flanks, a long tail with a dark-brown tuft",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a torn ink-black poet's shirt with full sleeves, ripped open to the waist over his bare cream furry chest and abs, its frayed tails tucked in at the sides; fitted faded-ochre breeches, patched at one knee, on a worn black belt with nothing hanging from it; scuffed black boots",
+  "palette": [
+   [
+    "ink black",
+    "#3a383d"
+   ],
+   [
+    "faded ochre",
+    "#a8864e"
+   ],
+   [
+    "rebel red",
+    "#9a4440"
+   ]
+  ],
+  "kit": "a long black goose-quill pen",
+  "variant": "goose-quill pen",
+  "work": "Lore: scribe, writes out the camp's letters and records",
+  "disposition": "Defiant",
+  "before": "A city poet jailed for forbidden verses",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "An iron-banded wooden neck-and-wrist stock locks round his neck and both wrists before his straining chest, and a rough dark iron fetter on each ankle is joined to the other by a short chain.",
+  "jobPiece": "a long black goose-quill pen",
+  "keepsake": "a faded red ribbon tied round one forearm",
+  "lowerGarment": "fitted faded-ochre breeches"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-4",
+  "name": "Catkin saga-copyist thrall",
+  "archetypeFamily": "hero otaku",
+  "twist": "An excitable catkin saga copyist who knows every hero by heart and acts out their battles.",
+  "personality": "excitable, dramatic, devoted, imaginative",
+  "expression": "a thrilled open grin with shining wide eyes",
+  "face": "a lively, handsome adult cheetah face, light gold fur with small black spots, bold black tear lines from the eyes to the white muzzle, fluffy yellow-blond hair growing out of his crown fur and swept up off the brow, small round ears, wide orange eyes, expressive brows",
+  "body": "hunk",
+  "bodyText": "athletic hunk furry build, firm chest, trim waist and long runner's legs, light gold fur with black spots, white chest and belly, a long spotted tail with a ringed tip",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a calf-length dusty-blue smock-tunic with a frayed hem and linen-coloured patches at the elbows, bound at the waist with a strip of linen, and a worn blanket-red wool blanket knotted at one shoulder like a hero's cape",
+  "palette": [
+   [
+    "dusty blue",
+    "#677d92"
+   ],
+   [
+    "blanket red",
+    "#95493f"
+   ],
+   [
+    "linen",
+    "#c9bd9e"
+   ]
+  ],
+  "kit": "a thick illustrated saga book open to a painted picture of a knight and a dragon",
+  "variant": "illustrated saga book",
+  "work": "Lore: scribe who copies the hero sagas and their pictures in the library",
+  "disposition": "Dramatic",
+  "before": "A saga copyist in a book-loving baron's hall",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "His wrists are tied with rope, a long slack length running between them, and he wears a thin hammered iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "an illustrated saga book",
+  "keepsake": "a small wooden hero's star painted blanket red, pinned at the cape's knot"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-5",
+  "name": "Catkin court-clerk thrall",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "An exacting catkin court clerk who files every document perfectly and corrects everyone's mistakes.",
+  "personality": "exacting, diligent, proud, orderly",
+  "expression": "a stern, focused look with one brow raised",
+  "face": "a sharp, handsome adult cat face, short dense slate-grey fur all over with a paler grey muzzle, high cheekbones and a firm chin, short sleek fur over his crown and no head hair, upright pointed ears, strict yellow eyes, straight dark brows, neat whiskers",
+  "body": "hunk",
+  "bodyText": "upright hunk furry build, square shoulders, firm chest and narrow waist, short plush slate-grey fur, paler grey chest, a slim smooth tail",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "a clerk's fitted frock jacket",
+  "clothes": "a fitted black-brown clerk's frock jacket cut close to the shoulders and waist, its elbows worn shiny and its cuffs neatly mended, over a tightly buttoned clerk-grey vest and a faded sealing-wax-red neckcloth, with narrow black-brown trousers ending above the ankles and worn flat black-brown shoes",
+  "palette": [
+   [
+    "black-brown",
+    "#43382f"
+   ],
+   [
+    "clerk grey",
+    "#8b8a85"
+   ],
+   [
+    "sealing-wax red",
+    "#8e3b36"
+   ]
+  ],
+  "kit": "a thick closed ledger with a plain blank cover, and a grey goose quill",
+  "variant": "ledger and quill",
+  "work": "Lore: scribe who keeps and corrects the records in the library",
+  "disposition": "Earnest worker",
+  "before": "A senior clerk in a royal law court",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "He wears a rough iron cuff on each ankle, joined by a short chain, and a narrow hinged iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a ledger and quill",
+  "keepsake": ""
+ }
+]

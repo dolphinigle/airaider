@@ -1,0 +1,242 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-1",
+  "name": "Mediterranean merchant-prince lace-mender thrall",
+  "archetypeFamily": "gentleman",
+  "twist": "A courteous Mediterranean merchant prince who mends lace and keeps his flawless manners.",
+  "personality": "courteous, proud, composed, gracious, patient",
+  "expression": "calm dignified half-smile, chin held level",
+  "face": "a Mediterranean face, light olive skin, swept-back wavy black hair, a neatly trimmed black beard, warm hazel eyes under straight dark brows, a high-bridged nose, a strong refined jaw",
+  "body": "hunk",
+  "bodyText": "tall, broad-shouldered and well-built, light olive chest and forearms showing at the coat's open collar",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long house coat",
+  "clothes": "a long faded-navy silk house coat to the shins, frayed shawl lapels, worn gold-thread trim, loosely sashed at the waist and open at the throat, over loose worn-cream linen trousers and scuffed house slippers",
+  "palette": [
+   [
+    "faded navy",
+    "#3d4a66"
+   ],
+   [
+    "worn cream",
+    "#dcd2b8"
+   ],
+   [
+    "gold thread",
+    "#b9973f"
+   ]
+  ],
+  "kit": "a round lace pillow stuck with pins and hung with wooden bobbins",
+  "variant": "bobbin lace pillow",
+  "work": "Tailoring: mending and making fine lace in the sewing room",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Captured noble",
+  "before": "A merchant prince who traded silk and lace",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered dark iron collar sits close round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "lace pillow with wooden bobbins",
+  "keepsake": "a gold-thread handkerchief tucked in the coat's breast"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-2",
+  "name": "Desert indigo-dyer thrall",
+  "archetypeFamily": "masked mystery",
+  "twist": "A silent veiled Desert indigo dyer who works the vats and reveals nothing about himself.",
+  "personality": "silent, guarded, watchful, cool, self-contained",
+  "expression": "still, unreadable dark eyes above the cloth",
+  "face": "a Desert face, fair skin, a plain indigo-stained cloth mask over his nose and mouth, long black hair tied back at the nape, dark almond eyes lined by heavy black lashes, sharp straight brows, a narrow high-bridged nose under the cloth",
+  "body": "lean",
+  "bodyText": "lean and wiry, long fair arms stained blue to the elbows from the vats",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an indigo-stained wrap tunic bound close to the body with a cord, crossed at the chest, sleeves cut to the elbow, narrow ash-grey trousers wrapped at the ankles, a plain undyed cloth mask over nose and mouth",
+  "palette": [
+   [
+    "stained indigo",
+    "#34406a"
+   ],
+   [
+    "ash",
+    "#8a8680"
+   ],
+   [
+    "undyed",
+    "#cbbf9f"
+   ]
+  ],
+  "kit": "a skein of freshly dyed indigo yarn, dark and wet",
+  "variant": "dye-vat skein",
+  "work": "Tailoring: dyeing yarn and cloth at the vats",
+  "heritage": "desert",
+  "skin": "fair",
+  "dress": "southern",
+  "disposition": "Cold",
+  "before": "A caravan indigo dyer who kept to himself",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "His wrists are bound together with rough rope, and a coarse rope collar is knotted at the back of his neck.",
+  "jobPiece": "skein of dyed indigo yarn",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-3",
+  "name": "Island net-mender thrall",
+  "archetypeFamily": "joker",
+  "twist": "A round, merry Island net mender who jokes all day and keeps the room laughing.",
+  "personality": "merry, warm, talkative, quick-witted, easygoing",
+  "expression": "wide laughing grin, crinkled eyes",
+  "face": "a Polynesian islander face, warm brown skin, short black curls, round full cheeks, laughing brown eyes, a broad soft nose, a wide generous mouth, a small ring in one ear",
+  "body": "musclegut",
+  "bodyText": "big and strong with a round full belly, thick arms and a broad warm-brown chest",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with shorts and braces",
+  "clothes": "faded sunflower-print knee shorts patched at one hip, frayed washed-blue braces stretched over a bare chest and belly, a coral cloth band knotted round one wrist, bare feet",
+  "palette": [
+   [
+    "faded sunflower",
+    "#d4b354"
+   ],
+   [
+    "washed blue",
+    "#6f8aa6"
+   ],
+   [
+    "coral",
+    "#d07c62"
+   ]
+  ],
+  "kit": "a bundle of fishing net and a wooden netting needle",
+  "variant": "net needle",
+  "work": "Tailoring: mending nets and coarse cloth with the needle",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Cheerful survivor",
+  "before": "A harbour net mender who joked with fishermen",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "fishing net and wooden netting needle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-4",
+  "name": "Tribal laundryman thrall",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A strict Tribal laundryman who scrubs every robe spotless and rewashes anything with a stain.",
+  "personality": "exacting, stern, hardworking, proud",
+  "expression": "a stern, narrowed look of inspection, mouth set firm",
+  "face": "a Tribal face, tanned brown skin, close-cropped black hair with a sharp squared hairline, clean-shaven, stern narrow dark eyes under straight heavy brows, a broad flat nose, a strong jutting chin",
+  "body": "bara",
+  "bodyText": "a huge, heavily sculpted build, a broad tanned brown chest and hard ridged abs showing through the open vest, thick corded forearms",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a wet-darkened sleeveless brown hide vest hanging open over the bare chest and belly, a knee-length washed-grey cloth wrap tied at the hip with a faded blue cord, bare arms, bare feet",
+  "palette": [
+   [
+    "wet hide",
+    "#5e4a3a"
+   ],
+   [
+    "washed grey",
+    "#9a978f"
+   ],
+   [
+    "faded blue",
+    "#5a6f8a"
+   ]
+  ],
+  "kit": "a flat wooden washing paddle, pale and worn smooth",
+  "variant": "wooden washing paddle",
+  "work": "Tailoring: scrubbing, beating and wringing laundry at the wash tubs",
+  "heritage": "tribal",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Earnest worker",
+  "before": "A robe washer for a tribal chief's household",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A thin rawhide cord collar is tied snug round his thick neck, its front smooth and plain all the way round, with no chain.",
+  "jobPiece": "flat wooden washing paddle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-5",
+  "name": "Indian loom-weaver thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Indian loom weaver who works the great loom from dawn and never complains.",
+  "personality": "silent, patient, steady, tireless",
+  "expression": "calm and unreadable, eyes steady and lowered",
+  "face": "an Indian face, warm brown skin, long black hair in a low braid down his back, a short neat black beard, calm dark eyes under level brows, a high-bridged nose, firm cheekbones",
+  "body": "hunk",
+  "bodyText": "a tall, well-muscled build, a firm brown chest showing through the open slit, strong shoulders and lean brown forearms",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sleeveless, fastened at the throat and open below",
+  "clothes": "a sleeveless faded indigo cotton vest-coat with a high band collar, buttoned only at the throat and parting below in a long inverted V that bares his chest and stomach to the navel, its hip-length hem flaring out with a frayed dull rose woven border, a thin dull rose cord tied at the waist, close-fitted worn bone-white churidar trousers wrinkled in soft folds at the ankles, bare arms, bare feet",
+  "palette": [
+   [
+    "faded indigo",
+    "#3d4b73"
+   ],
+   [
+    "dull rose",
+    "#a87072"
+   ],
+   [
+    "bone",
+    "#ddd2b8"
+   ]
+  ],
+  "kit": "a long wooden fly shuttle with iron-capped tips, wound with indigo thread",
+  "variant": "iron-tipped fly shuttle",
+  "work": "Tailoring: weaving long bolts of cloth at the great loom",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Enduring",
+  "before": "A master weaver in a palace silk house",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "His wrists are bound together with rough cord, the coils biting into his strong forearms, and a rawhide cord collar is knotted at the nape of his neck.",
+  "jobPiece": "iron-tipped wooden fly shuttle",
+  "keepsake": "a carved bone spindle whorl on a cord"
+ }
+]

@@ -1,0 +1,228 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-1",
+  "name": "Elf moonlight-prince thrall",
+  "archetypeFamily": "aloof prince",
+  "twist": "A remote elf moonlight prince who blinds his enemies with silver beams and speaks to no one.",
+  "personality": "distant, proud, silent, controlled",
+  "expression": "cool and unreadable, chin level, eyes looking past everyone",
+  "face": "moon-pale skin, long pointed ears, a fine-boned adult face with high cheekbones, a straight narrow nose and thin, still lips; white-blue eyes under pale straight brows; very long straight silver hair falling past his hips, parted in the centre",
+  "body": "slender",
+  "bodyText": "tall and willowy with long limbs, straight shoulders, a narrow waist and light, defined muscle under moon-pale skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "star robe",
+  "clothes": "a trailing faded-midnight robe with small worn silver stars, a high loose collar, long wide sleeves and a torn moon-silver hem, over a threadbare pale-lilac under-robe that shows at the neck and cuffs; worn soft cloth shoes",
+  "palette": [
+   [
+    "faded midnight",
+    "#3d4568"
+   ],
+   [
+    "moon silver",
+    "#b4bac2"
+   ],
+   [
+    "pale lilac",
+    "#aba3bd"
+   ]
+  ],
+  "kit": "a short silver wand topped with a crescent moon, giving off a pale beam of moonlight",
+  "variant": "crescent wand",
+  "work": "Magic: fights for show in the arena with moonlight magic and drills his beams with the other gladiators",
+  "disposition": "Cold",
+  "before": "A prince of a secluded moonlit elf court",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit over the robe, crossing at an iron ring between his shoulder blades, with a riveted iron collar round his neck, its front smooth and plain all the way round, and an iron manacle on each wrist joined by a short chain.",
+  "jobPiece": "crescent-topped short wand",
+  "keepsake": "a small silver crescent clasp pinned at the robe's collar"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-2",
+  "name": "Elf fountain-mage thrall",
+  "archetypeFamily": "showman",
+  "twist": "A glamorous elf water mage who makes the arena fountains dance and bows after every wave.",
+  "personality": "glamorous, theatrical, warm, vain",
+  "expression": "a brilliant stage smile with one brow raised",
+  "face": "smooth bronzed skin, long pointed ears with small pearl studs, a strong jaw, full lips and a straight nose; bright coral eyes with dark lashes; wavy sea-blue hair swept to one side and falling to his jaw",
+  "body": "hunk",
+  "bodyText": "broad shoulders, a full firm chest, cut abs and a trim waist, all in smooth bronzed skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, stage jacket",
+  "clothes": "a faded aqua stage jacket with limp ruffles down both edges and at the cuffs, plunging open to the waist over his bare chest and abs, a frayed coral sash knotted at the side, fitted pearl-grey trousers with water-stained knees and scuffed low boots",
+  "palette": [
+   [
+    "faded aqua",
+    "#6fa9ae"
+   ],
+   [
+    "pearl grey",
+    "#bfc0bb"
+   ],
+   [
+    "coral",
+    "#c9796a"
+   ]
+  ],
+  "kit": "a clear glass orb filled with swirling water, thin ribbons of water curling around it",
+  "variant": "water orb",
+  "work": "Magic: fights for show in the arena with water magic and drills his waves with the other gladiators",
+  "disposition": "Dramatic",
+  "before": "A water mage who ran a city's fountain shows",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A slim, rough dark iron cuff sits round each wrist, with no chain between them.",
+  "jobPiece": "glass water orb",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-3",
+  "name": "Elf volcano raider thrall",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A fierce elf volcano-clan raider who hurls roaring fire in the arena and glares at every master.",
+  "personality": "fierce, proud, hot-tempered, untamed",
+  "expression": "a low burning glare, heavy brows drawn down, lips pulled back off clenched teeth",
+  "face": "a broad, rugged, handsome adult elf face with ruddy copper-bronze skin, long pointed ears, a heavy brow, a wide flat-bridged nose and full cheeks over a thick jaw, deep molten-orange eyes, long coal-black hair worn as a loose swept-back mane with ember-orange tips, a close-cropped black beard",
+  "body": "musclegut",
+  "bodyText": "massive musclegut build, ruddy copper-bronze skin, huge rounded shoulders and thick arms, a broad heavy chest over a big hard round belly, tree-trunk legs",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long sleeveless soot-black homespun tunic to the knees, stretched tight over his chest and round belly, its armholes torn wide to bare his heavy arms, rough scraps of singed grey fur stitched round the collar, a thick twisted cinder-orange rope belt at the waist, bare shins, feet wrapped in ash-grey cloth strips",
+  "palette": [
+   [
+    "soot black",
+    "#3e3a38"
+   ],
+   [
+    "dull cinder orange",
+    "#a85a36"
+   ],
+   [
+    "ash grey",
+    "#8f8a82"
+   ]
+  ],
+  "kit": "a short staff of dark ironwood capped with a rough black basalt head, small flames licking around the stone",
+  "variant": "basalt fire staff",
+  "work": "Magic: fights fire-mage bouts for show in the arena",
+  "disposition": "Menacing",
+  "before": "A volcano-clan raider who burned frontier forts",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A thin collar of rough rawhide cord sits snug round his thick neck, its front smooth and plain all the way round.",
+  "jobPiece": "a basalt fire staff",
+  "keepsake": "",
+  "lowerGarment": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-4",
+  "name": "Elf mirror-mage thrall",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A charming, talkative elf mirror mage who flatters his rivals and turns their own spells against them.",
+  "personality": "charming, talkative, clever, calculating",
+  "expression": "an open, friendly smile with watchful eyes",
+  "face": "dusky brown skin, long pointed ears, a smooth oval adult face with a slim nose, high cheekbones and a wide, mobile mouth; large bright gold eyes under arched brows; short wavy dark-burgundy hair brushed loosely off his forehead",
+  "body": "slender",
+  "bodyText": "slim and supple with graceful shoulders, a lightly muscled chest, a flat stomach and a narrow waist in dusky brown skin",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless smoky-green robe top with ragged armholes, loosely crossed and slipping open over his bare chest and one shoulder, tied low at the waist with a frayed antique-rose cloth strip, and slim mirror-grey trousers torn at the ankles",
+  "palette": [
+   [
+    "smoky green",
+    "#5f756c"
+   ],
+   [
+    "mirror grey",
+    "#adb3b5"
+   ],
+   [
+    "antique rose",
+    "#a8757b"
+   ]
+  ],
+  "kit": "a round silver hand mirror with a plain frame, its glass glowing with soft white light",
+  "variant": "hand mirror",
+  "work": "Magic: fights for show in the arena with mirror magic and drills turning spells back with the other gladiators",
+  "disposition": "Schemer",
+  "before": "A court mage who advised two rival dukes",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "round hand mirror",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-5",
+  "name": "Elf lightning battle-mage thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A shaken elf battle-mage who commands lightning well and flinches at his own thunder.",
+  "personality": "tense, dutiful, gloomy, kind",
+  "expression": "haunted and strained, brows drawn together, jaw tight",
+  "face": "light tan skin, long pointed ears, a rugged clean-shaven face with a square jaw, a broad straight nose and tired lines under the eyes; pale yellow, haunted eyes; short dark-brown hair with one lightning-white forelock falling over his brow",
+  "body": "hunk",
+  "bodyText": "a soldier's build with wide shoulders, a thick firm chest, strong arms and a hard, flat stomach in light tan skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted war-mage's long coat",
+  "clothes": "a scorched faded-blue war-mage's long coat buttoned close over the chest, with a turned-down collar, dull-yellow piping, torn threads where the insignia were and burnt-brown cuffs, over patched grey breeches and cracked burnt-brown hide boots",
+  "palette": [
+   [
+    "scorched blue",
+    "#56698a"
+   ],
+   [
+    "burnt brown",
+    "#5e4a40"
+   ],
+   [
+    "dull yellow",
+    "#bda55c"
+   ]
+  ],
+  "kit": "a forearm-long copper lightning rod with a dark wooden grip, small yellow sparks jumping at its tip",
+  "variant": "lightning rod",
+  "work": "Magic: fights for show in the arena with lightning magic and drills his strikes with the other gladiators",
+  "disposition": "Resigned",
+  "before": "A battle-mage whose regiment was lost in war",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A hinged, rough dark iron collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "copper lightning rod",
+  "keepsake": "a burnt dull-yellow regimental ribbon pinned to the coat's chest"
+ }
+]

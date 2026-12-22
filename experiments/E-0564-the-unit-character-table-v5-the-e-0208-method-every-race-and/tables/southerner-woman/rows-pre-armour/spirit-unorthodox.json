@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-1",
+  "name": "Mediterranean mirror-spirit glassblower",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A clumsy Mediterranean glassmaker whose spirit in a hand mirror steadies her shaky hands.",
+  "personality": "nervous, kind, skilled, apologetic, hopeful",
+  "expression": "a flustered, hopeful little smile with raised brows",
+  "face": "a Mediterranean face: warm light olive skin, a softly rounded face with full cheeks, a straight nose with a slight bump at the bridge, thick dark brows, wide hazel eyes with long lashes, dark shoulder-length curls tied back with a coral ribbon, a few loose curls falling forward",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; light olive arms and shoulders",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "glassworker's work dress",
+  "clothes": "short-sleeved periwinkle linen work dress falling to mid-calf with rolled cuffs, a thick quilted coral leather glassblower's apron tied high over it, butter-yellow kerchief knotted at the neck, sturdy brown ankle boots",
+  "palette": [
+   [
+    "periwinkle",
+    "#8a8ae0"
+   ],
+   [
+    "coral",
+    "#f08a6a"
+   ],
+   [
+    "butter",
+    "#f2e2a0"
+   ]
+  ],
+  "kit": "a round brass hand mirror glowing with soft periwinkle spirit light, a long iron glassblowing pipe at her belt",
+  "variant": "mirror spirit",
+  "work": "Crafting: blows glass bottles, cups and lamp chimneys for the camp in the workshop",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-2",
+  "name": "Desert shadow-play puppeteer",
+  "archetypeFamily": "schemer",
+  "twist": "A soft-spoken Desert shadow-play performer whose spirit-bound puppets gather secrets she trades smiling.",
+  "personality": "soft-spoken, clever, patient, charming, calculating",
+  "expression": "a small knowing smile, lowered lids",
+  "face": "a Desert face: fair skin with a faint warm tone, a long oval face, a fine high-bridged nose, sharp arched brows, almond-shaped grey eyes lined in kohl, small full lips, long straight black hair falling to her waist under a sheer mist-blue veil",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle; fair slim neck and wrists",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted cross-collared wuxia robe",
+  "clothes": "a plum silk cross-collared wuxia robe wrapped snug from collar to ankle with a narrow skirt and long close sleeves, bound tight at the waist by a wide brass-coloured cloth belt, slim mist-blue trousers beneath, soft plum gloves, embroidered cloth shoes, a sheer mist-blue veil over her hair",
+  "palette": [
+   [
+    "brass",
+    "#c09a3a"
+   ],
+   [
+    "plum",
+    "#6a2a5a"
+   ],
+   [
+    "mist blue",
+    "#a8c0d8"
+   ]
+  ],
+  "kit": "a fan of small painted leather shadow puppets on thin rods, each glowing faintly with a bound spirit",
+  "variant": "shadow puppets",
+  "work": "Artistry: performs shadow plays behind a lit screen for the company",
+  "heritage": "desert",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-3",
+  "name": "Island ancestor-spirit drummer",
+  "archetypeFamily": "genki",
+  "twist": "A bright, tireless Island drummer whose ancestor spirits leap and dance to every beat.",
+  "personality": "bright, loud, tireless, friendly, proud",
+  "expression": "a wide open-mouthed grin, sparkling eyes",
+  "face": "a Polynesian islander face: warm brown skin, a round face with high wide cheekbones, a broad soft nose, full smiling lips, big dark brown eyes, a huge mane of loose black curls to the mid-back with a red hibiscus tucked behind one ear",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs; broad sun-warm brown shoulders and bare belly",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bandeau with a feather cape",
+  "clothes": "short orange feathered shoulder cape tied at the collarbone, a royal purple woven bandeau, a short pleated lime-and-purple skirt over fitted shorts, shell anklets, bare feet",
+  "palette": [
+   [
+    "orange",
+    "#f07a2a"
+   ],
+   [
+    "royal purple",
+    "#5a2a8a"
+   ],
+   [
+    "lime",
+    "#b8d84a"
+   ]
+  ],
+  "kit": "a waist-slung goatskin drum carved with ancestor patterns, small dancing spirits of lime light around it",
+  "variant": "ancestor drum",
+  "work": "Artistry: drums and leads the dances at the company's feasts",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-4",
+  "name": "Tribal ancestor-bone diviner",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grave Tribal bone reader who keeps her ancestors' spirits close to guard the living.",
+  "personality": "grave, watchful, protective, quiet, wise",
+  "expression": "a steady, sorrowful gaze, lips pressed calm",
+  "face": "a Tribal face: deep warm brown skin, a strong square jaw, broad high cheekbones, a wide flat nose, full lips, heavy-lidded amber eyes, long thick locs threaded with grey and wound with ochre cord, falling past her shoulders",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; deep brown arms and throat",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "loose fur robe, fur side out, with a fur-lined hood",
+  "clothes": "a long loose oxblood-dyed wolf-fur robe worn fur side out, falling to the ankles with wide sleeves, closed at the throat with carved bone toggles, a heavy ochre hide hood lined with fur, a long bib of pale teal-grey beads and carved bone strung over the chest, soft fur-lined hide boots",
+  "palette": [
+   [
+    "ochre",
+    "#c08a3a"
+   ],
+   [
+    "oxblood red",
+    "#7a1a1a"
+   ],
+   [
+    "pale teal-grey",
+    "#9fbab5"
+   ]
+  ],
+  "kit": "a beaded divining gourd full of ancestor knucklebones, pale teal spirit light rising from its mouth",
+  "variant": "divining bones",
+  "work": "Lore: curator of the company's relics and old records",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "wolfkin"
+ }
+]

@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-1",
+  "name": "European tin-mine convict thrall",
+  "archetypeFamily": "delinquent",
+  "twist": "A savage European tin-mine convict who swings her pick hard and spits at every overseer.",
+  "personality": "savage, fearless, hot-tempered, stubborn",
+  "expression": "a wild glare and a snarl that bares her gold fang",
+  "face": "a European face, a handsome grown woman with fair skin under grey tin dust, choppy dirty-gold hair to the jaw swept back from her brow, fierce hazel eyes, thick straight brows, a strong square jaw, a short straight nose and one gold upper fang",
+  "body": "athletic",
+  "bodyText": "tall and hard-trained, firm broad shoulders, toned fair arms dusted with grey, a flat muscled stomach, strong thighs",
+  "mark": "fang or ear: one gold upper fang",
+  "heightCm": 175,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a ripped tin-grey work shirt with the sleeves torn off, hanging open over tight mud-brown cloth chest bindings, her stomach bare, heavy mud-brown trousers rolled to the knee with faded rust patches, rough ankle boots",
+  "palette": [
+   [
+    "tin grey",
+    "#777b7c"
+   ],
+   [
+    "mud brown",
+    "#5b4636"
+   ],
+   [
+    "faded rust",
+    "#985942"
+   ]
+  ],
+  "kit": "a heavy iron miner's pick with a worn ash-wood haft",
+  "variant": "heavy iron pick",
+  "work": "Mining: breaks tin ore from the rock face in the mine",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Violent",
+  "before": "A convict sentenced to the tin mines",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain is wound several times round her torso and upper arms, pressing into the muscle and leaving her forearms free, with a spiked iron collar round her neck and iron fetters on both ankles joined by a short chain.",
+  "jobPiece": "a heavy iron pick",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-2",
+  "name": "Roman chalk-digger thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A patient Roman chalk digger who settles every quarrel and gives newcomers the safest places.",
+  "personality": "patient, warm, fair-minded, gently teasing",
+  "expression": "a calm, knowing half-smile",
+  "face": "a Roman face, a beautiful mature woman with creamy fair skin, thick dark brown hair in a long low braid with loose strands at the temples, warm grey eyes, a high-bridged straight nose, soft arched brows and full lips",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and strong soft thighs, creamy fair shoulders and arms with a light dusting of chalk",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a chalk-pale cloth bodice wrapped snugly round her and knotted on both shoulders, bare upper arms, a long stone-grey skirt held close by a wide faded olive cloth belt, forearms bound in pale linen strips, flat rope sandals",
+  "palette": [
+   [
+    "chalk",
+    "#ddd8c9"
+   ],
+   [
+    "stone grey",
+    "#918b80"
+   ],
+   [
+    "faded olive",
+    "#7b7b57"
+   ]
+  ],
+  "kit": "a deep woven willow basket filled with lumps of white chalk",
+  "variant": "woven chalk basket",
+  "work": "Mining: digs and sorts chalk and building stone at the quarry",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Unruffled",
+  "before": "A chalk digger who looked after her quarry crew",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "She wears a plain dark iron cuff on each wrist, the two cuffs separate with no chain between them.",
+  "jobPiece": "a woven basket of chalk",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-3",
+  "name": "European coal-hewer thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "A glaring European coal hewer who scares the overseers and is always gentle with the pit ponies.",
+  "personality": "fierce, intimidating, gruff, secretly gentle",
+  "expression": "a hard, narrow-eyed glare with her jaw set",
+  "face": "a European face, a grown, handsome woman with fair skin smudged with coal dust, a long lean face with hollow cheeks and a narrow chin, a strong hooked nose, heavy dark brows drawn low and a wide, set mouth; black hair in a rough jaw-length shag swept back off her brow, no fringe; dark green eyes",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, strong forearms and strong thighs; fair skin streaked with coal dust on her bare forearms and shins",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long soot-black sackcloth smock to the shin with full sleeves pushed up to the elbow, belted at the waist with a dull rust rope, slit at one side to the knee, ash-grey cloth wrappings round the shins and rough wooden clogs; dusty forearms and shins show",
+  "palette": [
+   [
+    "coal soot",
+    "#3a3735"
+   ],
+   [
+    "dull rust",
+    "#8c5a44"
+   ],
+   [
+    "ash grey",
+    "#a39d93"
+   ]
+  ],
+  "kit": "a wide iron coal shovel with a worn ash-wood haft",
+  "variant": "wide iron coal shovel",
+  "work": "Mining: hews and shovels coal in the pit",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Menacing",
+  "before": "Coal hewer in a deep pit, feared by overseers",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles close round each wrist, joined by a short chain between her strong forearms, and a broad flat collar of rough hide sits snug round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a coal shovel",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-4",
+  "name": "European rock-crystal digger thrall",
+  "archetypeFamily": "airhead",
+  "twist": "A merry European rock-crystal digger who finds every stone lovely and wanders down the wrong tunnel.",
+  "personality": "merry, dreamy, trusting, easily distracted",
+  "expression": "a wide, delighted smile and bright eyes",
+  "face": "a European face, a pretty grown woman with peach-fair skin, fluffy golden hair in short twin tails with loose wisps at the cheeks, large sky-blue eyes, a softly rounded nose, defined cheekbones, full smiling lips and a small gap between her front teeth",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, peach-fair shoulders and bare firm thighs, toned arms from digging",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped corselet with short breeches",
+  "clothes": "a faded aqua canvas pit corselet laced up the front with quartz-white cord, cropped above the navel, bare shoulders and midriff, short cuffed canvas-tan breeches with scuffed seams, dusty padded knee guards, rolled white socks and battered tan work boots",
+  "palette": [
+   [
+    "faded aqua",
+    "#78aaa5"
+   ],
+   [
+    "quartz",
+    "#dcdedb"
+   ],
+   [
+    "canvas tan",
+    "#b39468"
+   ]
+  ],
+  "kit": "a small steel crystal hammer with a pointed back and a short wooden handle",
+  "variant": "small crystal hammer",
+  "work": "Mining: chips rock crystal and gems out of the mine walls",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Cheerful survivor",
+  "before": "A rock-crystal digger in the mountain caves",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a small crystal hammer",
+  "keepsake": "a rough clear crystal on a cord round her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-5",
+  "name": "Roman salt-mine sergeant thrall",
+  "archetypeFamily": "blind loyalist",
+  "twist": "A dutiful Roman salt-mine sergeant who obeys her overseer's every word and keeps the line moving.",
+  "personality": "dutiful, obedient, orderly, earnest",
+  "expression": "a steady, eager-to-please look, chin up, awaiting orders",
+  "face": "a Roman face, a grown woman with fair skin, a soft rounded adult face with full cheeks, a short straight nose, a small dimpled chin and neat level brows; honey-brown hair in a neat crown braid pinned round her head; earnest wide blue eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips; fair skin on her bare arms and ankles",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long salt-white wool tunic dress to the ankle with short sleeves and a modest boat neck, crusted with dry salt at the hem, a dull indigo cloth girdle crossed over the bodice and wound twice round the waist, and plain rope-tan sandals; bare arms below the short sleeves",
+  "palette": [
+   [
+    "salt white",
+    "#ddd9cc"
+   ],
+   [
+    "dull indigo",
+    "#4e5670"
+   ],
+   [
+    "rope tan",
+    "#a88c62"
+   ]
+  ],
+  "kit": "a long-toothed wooden salt rake",
+  "variant": "long-toothed wooden salt rake",
+  "work": "Mining: rakes and stacks rock salt and keeps the gang's line moving",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Blind loyalty",
+  "before": "Sergeant of a salt-mine work gang",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A thin rawhide cord collar is tied snug round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a salt rake",
+  "keepsake": ""
+ }
+]

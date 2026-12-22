@@ -1,0 +1,688 @@
+[
+ {
+  "id": "intimidation-2",
+  "name": "Island pit trainer",
+  "twist": "A scarred, glaring Island pit trainer who bellows at fighters and melts over the camp's kittens.",
+  "job": "Intimidation (work skill)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "riveted leather corselet with a chain-mail mantle",
+   "clothes": "a battered weathered-brown boiled leather corselet bound with riveted steel bands, a steel chain-mail mantle over both shoulders hung with iron rings and trophy buckles, bare forearms, a heavy sea-green leather strap kilt to the knee over fitted breeches, iron-shod boots",
+   "palette": [
+    [
+     "weathered brown",
+     "#6e5236"
+    ],
+    [
+     "steel",
+     "#8a9098"
+    ],
+    [
+     "sea green",
+     "#2f7f6f"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "riveted leather corselet with a chain-mail mantle",
+   "clothes": "a battered weathered-brown boiled leather corselet bound with riveted steel bands, a steel chain-mail mantle over both shoulders hung with iron rings and trophy buckles, bare forearms, a heavy sea-green leather strap kilt to the knee over fitted breeches, iron-shod boots",
+   "palette": [
+    [
+     "weathered brown",
+     "#6e5236"
+    ],
+    [
+     "steel",
+     "#8a9098"
+    ],
+    [
+     "sea green",
+     "#2f7f6f"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "smithing-5",
+  "name": "Mediterranean bronze armourer",
+  "twist": "A proud Mediterranean armourer who forges bronze cuirasses and means to own the finest workshop in the city.",
+  "job": "Smithing (work skill)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "knee-length scale coat",
+   "clothes": "a short-sleeved knee-length coat of overlapping polished-bronze dragon scales, split front and back for the stride and cinched with a wide oxblood sash, fitted cerulean linen leggings, bronze-plated work gauntlets, low bronze-capped boots",
+   "palette": [
+    [
+     "polished bronze",
+     "#b8862e"
+    ],
+    [
+     "cerulean",
+     "#2f86c8"
+    ],
+    [
+     "oxblood",
+     "#5e1a22"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "knee-length scale coat",
+   "clothes": "a short-sleeved knee-length coat of overlapping polished-bronze dragon scales, split front and back for the stride and cinched with a wide oxblood sash, fitted cerulean linen leggings, bronze-plated work gauntlets, low bronze-capped boots",
+   "palette": [
+    [
+     "polished bronze",
+     "#b8862e"
+    ],
+    [
+     "cerulean",
+     "#2f86c8"
+    ],
+    [
+     "oxblood",
+     "#5e1a22"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "polearm-2",
+  "name": "Desert lamellar outrider",
+  "twist": "A cool Desert caravan outrider who keeps watch with a long spear and speaks only when it matters.",
+  "job": "Polearm (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "char-aina mirror plates over mail",
+   "clothes": "a polished steel char-aina of four square mirror plates laced together with indigo cord over a hip-length long-sleeved steel mail shirt, a steel mail hood worn down around the neck, a quilted sand-coloured gambeson skirt falling straight to the knee, fitted indigo trousers, soft sand leather riding boots",
+   "palette": [
+    [
+     "sand",
+     "#d3bb87"
+    ],
+    [
+     "steel",
+     "#848b93"
+    ],
+    [
+     "indigo",
+     "#283a7a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "char-aina mirror plates over mail",
+   "clothes": "a polished steel char-aina of four square mirror plates laced together with indigo cord over a hip-length long-sleeved steel mail shirt, a steel mail hood worn down around the neck, a quilted sand-coloured gambeson skirt falling straight to the knee, fitted indigo trousers, soft sand leather riding boots",
+   "palette": [
+    [
+     "sand",
+     "#d3bb87"
+    ],
+    [
+     "steel",
+     "#848b93"
+    ],
+    [
+     "indigo",
+     "#283a7a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "weapon-and-shield-1",
+  "name": "Indian palace-guard shieldmaiden",
+  "twist": "A dependable Indian palace guard who polishes her round shield and never misses a watch.",
+  "job": "Weapon and shield (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "Norse mail byrnie",
+   "clothes": "a knee-length short-sleeved steel ring mail byrnie over a maroon wool tunic, belted with a wide saffron-woven tablet belt, a rounded steel shoulder piece on the shield side, maroon wool leg wraps with steel shin plates, a short maroon cloak pinned at one shoulder with a brass brooch",
+   "palette": [
+    [
+     "steel",
+     "#8a9098"
+    ],
+    [
+     "saffron",
+     "#e8a02a"
+    ],
+    [
+     "maroon",
+     "#6d1f2a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "Norse mail byrnie",
+   "clothes": "a knee-length short-sleeved steel ring mail byrnie over a maroon wool tunic, belted with a wide saffron-woven tablet belt, a rounded steel shoulder piece on the shield side, maroon wool leg wraps with steel shin plates, a short maroon cloak pinned at one shoulder with a brass brooch",
+   "palette": [
+    [
+     "steel",
+     "#8a9098"
+    ],
+    [
+     "saffron",
+     "#e8a02a"
+    ],
+    [
+     "maroon",
+     "#6d1f2a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "weapon-and-shield-3",
+  "name": "Desert caravan shieldmaiden",
+  "twist": "A capable Desert caravan guard who stumbles over her own feet but never lets a blow past her shield.",
+  "job": "Weapon and shield (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "scale coat over loose trousers",
+   "clothes": "knee-length short-sleeved scale coat of enamelled ink-black scales edged in saffron gold, split front and back for riding, cinched at the waist with a saffron sash, loose coral-pink cotton trousers tucked into soft black leather boots, black leather bracers",
+   "palette": [
+    [
+     "saffron gold",
+     "#e4a72a"
+    ],
+    [
+     "ink black",
+     "#1d1d24"
+    ],
+    [
+     "coral pink",
+     "#f08a8a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "scale coat over loose trousers",
+   "clothes": "knee-length short-sleeved scale coat of enamelled ink-black scales edged in saffron gold, split front and back for riding, cinched at the waist with a saffron sash, loose coral-pink cotton trousers tucked into soft black leather boots, black leather bracers",
+   "palette": [
+    [
+     "saffron gold",
+     "#e4a72a"
+    ],
+    [
+     "ink black",
+     "#1d1d24"
+    ],
+    [
+     "coral pink",
+     "#f08a8a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "lightning-3",
+  "name": "Tribal thunder-fisted storm caller",
+  "twist": "A sharp Tribal storm caller who wraps her fists in thunder and denies caring for her squad.",
+  "job": "Lightning (Magic fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "studded brigandine with a dragon-ruff gorget",
+   "clothes": "a sleeveless high-necked black leather brigandine studded with copper rivets in a dragon-scale pattern, a crested copper gorget shaped like a dragon's neck ruff, a short war skirt of copper-tipped black tassets, a yellow silk sash, copper vambraces and greaves, bare arms and thighs",
+   "palette": [
+    [
+     "copper",
+     "#b87334"
+    ],
+    [
+     "black",
+     "#1a1a1a"
+    ],
+    [
+     "yellow",
+     "#f0cd2c"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "studded brigandine with a dragon-ruff gorget",
+   "clothes": "a sleeveless high-necked black leather brigandine studded with copper rivets in a dragon-scale pattern, a crested copper gorget shaped like a dragon's neck ruff, a short war skirt of copper-tipped black tassets, a yellow silk sash, copper vambraces and greaves, bare arms and thighs",
+   "palette": [
+    [
+     "copper",
+     "#b87334"
+    ],
+    [
+     "black",
+     "#1a1a1a"
+    ],
+    [
+     "yellow",
+     "#f0cd2c"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "holy-1",
+  "name": "Mediterranean sunlit-shield paladin",
+  "twist": "A radiant, steady Mediterranean paladin who shields the weak behind her sunlit plate and great shield.",
+  "job": "Holy (Spirit fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "full plate, white-and-gold paladin",
+   "clothes": "ivory-enamelled full plate edged in thin gold, rose-enamelled rounded pauldrons, a sapphire surcoat split at the front over armoured sapphire tassets to the knee, plated boots",
+   "palette": [
+    [
+     "ivory white",
+     "#f6f1e4"
+    ],
+    [
+     "sapphire",
+     "#2a4aa8"
+    ],
+    [
+     "rose",
+     "#d88a9a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, white-and-gold paladin",
+   "clothes": "ivory-enamelled full plate edged in thin gold, rose-enamelled rounded pauldrons, a sapphire surcoat split at the front over armoured sapphire tassets to the knee, plated boots",
+   "palette": [
+    [
+     "ivory white",
+     "#f6f1e4"
+    ],
+    [
+     "sapphire",
+     "#2a4aa8"
+    ],
+    [
+     "rose",
+     "#d88a9a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "holy-4",
+  "name": "Tribal war-club crusader",
+  "twist": "A loud, fiery Tribal crusader who charges into battle with a shining war club.",
+  "job": "Holy (Spirit fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "spiked bronze-banded war corslet with a high gorget",
+   "clothes": "a massive iron war corslet banded in bronze with a high bronze gorget, wide bronze pauldrons spiked along the rims, bare upper arms with heavy bronze vambraces, a sky-blue warcloth hanging front and back between bronze thigh plates over fitted grass-green breeches, iron-banded boots",
+   "palette": [
+    [
+     "bronze",
+     "#a8722e"
+    ],
+    [
+     "sky blue",
+     "#7ab8e8"
+    ],
+    [
+     "grass green",
+     "#4a8a2a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "spiked bronze-banded war corslet with a high gorget",
+   "clothes": "a massive iron war corslet banded in bronze with a high bronze gorget, wide bronze pauldrons spiked along the rims, bare upper arms with heavy bronze vambraces, a sky-blue warcloth hanging front and back between bronze thigh plates over fitted grass-green breeches, iron-banded boots",
+   "palette": [
+    [
+     "bronze",
+     "#a8722e"
+    ],
+    [
+     "sky blue",
+     "#7ab8e8"
+    ],
+    [
+     "grass green",
+     "#4a8a2a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "two-handed-heavy-4",
+  "name": "Indian gada-wielding rani",
+  "twist": "A proud Indian rani who wields a gilded mace and expects the enemy to make room.",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "dragon-head breastplate with wing pauldrons and scale tassets",
+   "clothes": "a rose-gold breastplate embossed with a coiled dragon's head, small gilded pauldrons shaped like folded wings, over a long-sleeved ruby silk underdress, gilded scale tassets in rows over the hips, the ruby skirt falling to the ankle and slit to mid-thigh, a midnight-black scale-embroidered sash, gold-trimmed boots",
+   "palette": [
+    [
+     "ruby",
+     "#b0182e"
+    ],
+    [
+     "rose gold",
+     "#d6a07e"
+    ],
+    [
+     "midnight black",
+     "#181a2a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate: rose-gold war-queen's plate with wing pauldrons and a tiered plate skirt, dragonkin dress",
+   "clothes": "a full suit of polished rose-gold steel plate, its closed breastplate shaped to her full bust with a small cleavage opening at the neck and engraved with one great coiled dragon, jointed belly plates buckled shut at both sides, broad pauldrons shaped like folded dragon wings, full plate arms and gauntlets, a flared knee-length skirt of three tiers of scale-edged plates split at the front over plate thigh guards, greaves and pointed plate boots, midnight-black leather straps and joints, a long ruby silk cape",
+   "palette": [
+    [
+     "ruby",
+     "#b0182e"
+    ],
+    [
+     "rose gold",
+     "#d6a07e"
+    ],
+    [
+     "midnight black",
+     "#181a2a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "single-weapon-2",
+  "name": "Tribal leaf-blade veteran",
+  "twist": "A solemn Tribal swordswoman who carries a broad leaf blade and asks for nothing.",
+  "job": "Single weapon (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "iron breastplate with a spiked trophy pauldron",
+   "clothes": "a heavy graphite-black hammered iron breastplate with a rough tusk-shaped boss, one huge spiked iron pauldron hung with trophy teeth on a chain, the other arm bare, a knee-length skirt of riveted iron strips over fitted ochre leather breeches, ochre cloth bindings from ankle to knee, a pale green sash knotted at the hip",
+   "palette": [
+    [
+     "graphite",
+     "#4a4a50"
+    ],
+    [
+     "ochre",
+     "#c98b2f"
+    ],
+    [
+     "pale green",
+     "#b7d3a8"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "mail: one-sleeved heavy mail with a slanted hem and an iron-plated girdle, orcish dress",
+   "clothes": "a hauberk of thick graphite-black iron ring mail, close over the chest and belly from a high riveted collar, one arm in a full mail sleeve under a plain round iron shoulder plate, the other arm bare to the shoulder, the hem cut on a long slant from one hip down to the opposite knee, a broad ochre leather girdle set with square iron plates buckled tight around her waist, fitted ochre leather breeches, a pale green sash knotted at the hip, tall iron-shinned boots",
+   "palette": [
+    [
+     "graphite",
+     "#4a4a50"
+    ],
+    [
+     "ochre",
+     "#c98b2f"
+    ],
+    [
+     "pale green",
+     "#b7d3a8"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "two-handed-heavy-2",
+  "name": "Island flail sellsword",
+  "twist": "A flushed, bawdy Island sellsword who swings a spiked flail and loves a loud brawl and a handsome foe.",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skintight",
+   "clothingSubtype": "wrapped cloth bodice-suit",
+   "clothes": "black tapa cloth printed with bone-cream geometric bands, wrapped tight from bust to ankle as one fitted bodice-suit, laced open down both sides with cream cord to show tanned skin from ribs to hip, bare shoulders and arms, a wide belt of reef-jade shell discs at the waist, bare feet with cream ankle wraps",
+   "palette": [
+    [
+     "tapa black",
+     "#201c1a"
+    ],
+    [
+     "reef jade",
+     "#2f9e7a"
+    ],
+    [
+     "bone cream",
+     "#efe4cc"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "studded leather: strapless sellsword's armour with zigzag studs and a short armour skirt, southern dress",
+   "clothes": "a strapless reef-jade thick leather cuirass set across the chest and belly with bold zigzag bands of round black iron studs, cut straight across the bust with a small cleavage opening, shaped to her waist and buckled shut down both sides with black straps, bare shoulders, studded black leather bracers to the elbow, a short skirt of overlapping studded jade leather plates over fitted black shorts, bare thighs above bone-cream stockings, tall black leather boots",
+   "palette": [
+    [
+     "iron black",
+     "#201c1a"
+    ],
+    [
+     "reef jade",
+     "#2f9e7a"
+    ],
+    [
+     "bone cream",
+     "#efe4cc"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "weapon-and-shield-2",
+  "name": "Mediterranean shield-sister",
+  "twist": "A warm, teasing Mediterranean shield-sister who guards the whole line with a boarding axe and oval shield.",
+  "job": "Weapon and shield (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skimpy",
+   "clothingSubtype": "strap harness over a breast band",
+   "clothes": "fitted aegean-blue linen breast band laced firmly at the back, a pomegranate leather strap harness crossing over it and around the ribs, studded with bright brass, bare midriff and shoulders, short pleated pomegranate leather war skirt over fitted aegean-blue linen shorts, brass-studded leather bracer on the axe arm, pomegranate leather greaves, laced sandals",
+   "palette": [
+    [
+     "pomegranate",
+     "#8e1f2c"
+    ],
+    [
+     "bright brass",
+     "#d9b23c"
+    ],
+    [
+     "aegean blue",
+     "#3f8fc8"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "boiled-leather cuirass: Greek marine's yoked cuirass with a leather strip skirt, southern dress",
+   "clothes": "a smooth pomegranate-red boiled-leather cuirass in the old Greek cut, hard over the chest and belly and shaped to her bust and waist, two broad leather shoulder yokes pulled down over the front and fastened to bright brass studs on the chest, buckled shut down the left side, a brass-edged round hem above a short skirt of hanging pomegranate leather strips over fitted aegean-blue linen shorts, bare arms and thighs, a brass-studded bracer on the axe arm, tall pomegranate leather greaves, laced sandals",
+   "palette": [
+    [
+     "pomegranate",
+     "#8e1f2c"
+    ],
+    [
+     "bright brass",
+     "#d9b23c"
+    ],
+    [
+     "aegean blue",
+     "#3f8fc8"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "polearm-4",
+  "name": "Tribal herd-guard spearwoman",
+  "twist": "A gentle Tribal herd guardian who walks with a long stabbing spear and tends every hurt traveller she meets.",
+  "job": "Polearm (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "revealing",
+   "clothingSubtype": "one-shoulder wrap dress with open side",
+   "clothes": "rose wrap dress tied over one shoulder, a small feather fringe at the neckline, open from hip to mid-thigh on one side, pale gold beaded waist cord, earth-brown leather sandals",
+   "palette": [
+    [
+     "rose",
+     "#e07a9a"
+    ],
+    [
+     "earth brown",
+     "#6b4426"
+    ],
+    [
+     "pale gold",
+     "#e8d48a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "padded gambeson: savanna rider's patchwork-quilted cotton armour, southern dress",
+   "clothes": "a thick sleeveless padded cotton gambeson quilted in a patchwork of large rose and pale gold triangles, firm over the chest and belly, shaped to her full bust and waist and buckled shut up the front with five earth-brown leather straps to a low padded collar, wide padded shoulder caps, bare arms, the quilted skirt flaring to the knee and split at both sides over bare brown thighs, a broad earth-brown leather belt, tall earth-brown leather boots",
+   "palette": [
+    [
+     "rose",
+     "#e07a9a"
+    ],
+    [
+     "earth brown",
+     "#6b4426"
+    ],
+    [
+     "pale gold",
+     "#e8d48a"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ },
+ {
+  "id": "animal-companion-4",
+  "name": "Indian forest-ranger captain",
+  "twist": "A strict Indian forest-ranger captain who patrols beside her tiger and demands discipline.",
+  "job": "Animal companion (Spirit fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "revealing",
+   "clothingSubtype": "open-front top",
+   "clothes": "a sleeveless tiger-orange hunting angarkha cut short and open over a deep green breast band, a cream sash at the waist, fitted deep green trousers tucked into soft cream boots",
+   "palette": [
+    [
+     "tiger orange",
+     "#e2842a"
+    ],
+    [
+     "deep green",
+     "#1f4a2a"
+    ],
+    [
+     "cream",
+     "#f4ead2"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "hooded ranger leathers: tiger-striped side-buckled ranger captain's armour, southern dress",
+   "clothes": "a tiger-orange thick leather ranger's cuirass marked across the chest and belly with slanting deep green tiger stripes, cut like an angarkha with the front crossing over to the right side and buckled shut there from collarbone to hip, shaped to her bust and waist, a deep green leather hood lowered on a short shoulder cape, long striped leather bracers, stiff leather hip guards over fitted deep green trousers, a cream sash at the waist, soft cream boots to the knee",
+   "palette": [
+    [
+     "tiger orange",
+     "#e2842a"
+    ],
+    [
+     "deep green",
+     "#1f4a2a"
+    ],
+    [
+     "cream",
+     "#f4ead2"
+    ]
+   ],
+   "lowerGarment": null,
+   "restraint": null
+  }
+ }
+]

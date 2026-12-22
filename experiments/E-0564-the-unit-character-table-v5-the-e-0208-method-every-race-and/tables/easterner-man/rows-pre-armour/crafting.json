@@ -1,0 +1,203 @@
+[
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-1",
+  "name": "Korean sled carver",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, soft-spoken Korean who carves sleds and cradles and sands them until nothing scratches.",
+  "personality": "gentle, patient, quiet, careful, protective",
+  "expression": "a soft, shy smile with lowered eyes",
+  "face": "a Korean face with light tan skin, a broad strong jaw, high flat cheekbones, a straight low-bridged nose, gentle dark brown single-lidded eyes under thick straight brows, clean-shaven; long black hair in one thick braid over the shoulder, tied with a russet cord",
+  "body": "bara",
+  "bodyText": "a huge bara build, massive light tan chest and shoulders, sculpted abs, thick arms, big careful hands",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a hide kilt",
+  "clothes": "a thick snow-white fur collar over both shoulders, chest and abs bare, a wide russet leather belt set with carved bone plates, a heavy knee-length pine-green hide kilt with russet stitching, russet leather wrist wraps, fur-topped hide boots",
+  "palette": [
+   [
+    "snow fur",
+    "#e9e6df"
+   ],
+   [
+    "pine",
+    "#2f5a43"
+   ],
+   [
+    "russet",
+    "#a4502c"
+   ]
+  ],
+  "kit": "a two-handled drawknife and a pair of curved wooden sled runners",
+  "variant": "drawknife and runners",
+  "work": "Crafting: carves sleds, cradles and other woodenware in the workshop",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-2",
+  "name": "Japanese barrel maker",
+  "archetypeFamily": "craftsman",
+  "twist": "A stubborn Japanese barrel maker who uses no nails and is proud of every tight seam.",
+  "personality": "stubborn, proud, hard-working, honest",
+  "expression": "a firm, satisfied half-smile with raised chin",
+  "face": "a Japanese face with light tan skin, a wide square face, full cheeks, a short broad nose, heavy slanted brows over steady brown eyes, a neat black goatee; black bristly short hair standing up from the forehead",
+  "body": "musclegut",
+  "bodyText": "a stocky musclegut build, big muscles with a big round belly, light tan skin, thick forearms, heavy shoulders and thighs",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "work shirt straining over the belly",
+  "clothes": "a tight persimmon cotton work shirt with a crossed collar straining over his chest and round belly, sleeves rolled above the elbows, a broad pale plum cloth waist wrap tucked flat with nothing hanging from it, fitted moss-green cotton trousers, pale plum shin wraps, split-toed work boots",
+  "palette": [
+   [
+    "persimmon",
+    "#d8682e"
+   ],
+   [
+    "moss",
+    "#56682c"
+   ],
+   [
+    "pale plum",
+    "#d8b8d0"
+   ]
+  ],
+  "kit": "a stout wooden mallet and a bundle of split-bamboo barrel hoops",
+  "variant": "mallet and bamboo hoops",
+  "work": "Crafting: makes barrels, tubs and buckets in the workshop",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "lowerGarment": "fitted moss-green cotton trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-3",
+  "name": "Chinese umbrella maker sage",
+  "archetypeFamily": "ancient sage",
+  "twist": "A merry old Chinese who makes paper umbrellas and offers good advice with each one.",
+  "personality": "merry, wise, kind, talkative",
+  "expression": "a bright, knowing smile with crinkled eyes",
+  "face": "a Chinese face with fair skin, a long handsome older face, high fine cheekbones, a slim straight nose, laugh lines around bright brown eyes, long white brows, a thin white beard to the collarbone; long white hair worn half up in a small knot with a plain wooden pin",
+  "body": "mature",
+  "bodyText": "a trim, upright mature build, fair skin, firm lean muscle in the chest and forearms, broad shoulders, long nimble fingers",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "layered robe with a work apron",
+  "clothes": "a loose ankle-length mist-blue outer robe over a persimmon-red inner robe that shows at the collar and hem, wide sleeves tied back with persimmon-red cords to bare the forearms, a long oil-paper-gold waxed apron tied at the waist, soft cloth shoes",
+  "palette": [
+   [
+    "oil-paper gold",
+    "#d9a441"
+   ],
+   [
+    "persimmon red",
+    "#c14a2a"
+   ],
+   [
+    "mist blue",
+    "#a8bfd0"
+   ]
+  ],
+  "kit": "a bundle of slender bamboo umbrella ribs and a wide flat paste brush",
+  "variant": "umbrella ribs and brush",
+  "work": "Crafting: makes bamboo and oil-paper umbrellas in the workshop",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-4",
+  "name": "Korean zither maker",
+  "archetypeFamily": "genki",
+  "twist": "A lively Korean who carves zithers and drums and tests each one with a happy song.",
+  "personality": "lively, cheerful, friendly, tireless",
+  "expression": "a wide, open grin with sparkling eyes",
+  "face": "a Korean face with fair skin, a grown man's smooth oval face with a clean firm jaw, a straight narrow nose, soft full lips, bright hazel eyes with a slight upward tilt, clean-shaven; fluffy short black hair with mint-green tips",
+  "body": "hunk",
+  "bodyText": "an athletic hunk build, fair skin, a firm full chest, defined abs, a narrow waist, strong quick arms",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced suede vest and hose",
+  "clothes": "a skintight spring-green suede vest laced up the front with silver cord and stitched with leaf shapes, close silver-birch linen sleeves to the wrist, a slim violet belt with a silver leaf buckle, slim violet hose, soft pointed ankle boots in silver-birch suede",
+  "palette": [
+   [
+    "spring green",
+    "#7fc255"
+   ],
+   [
+    "silver birch",
+    "#d9dcd2"
+   ],
+   [
+    "violet",
+    "#7a56a8"
+   ]
+  ],
+  "kit": "a curved carving gouge and a half-made wooden zither without strings",
+  "variant": "gouge and zither",
+  "work": "Crafting: carves zithers, drum shells and other wooden instruments in the workshop",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-5",
+  "name": "Chinese bridge builder",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A scornful Chinese bridge builder who mocks every official and builds twice as strong for villagers.",
+  "personality": "scornful, blunt, clever, secretly generous",
+  "expression": "a crooked, mocking smirk with one raised brow",
+  "face": "a Chinese face with light tan skin, a lean angular face, sharp cheekbones, a high straight nose, narrow grey eyes under low dark brows, light stubble along the jaw; a layered dark brown wolf cut, long at the nape, with loose strands over the forehead",
+  "body": "hunk",
+  "bodyText": "a tall hunk build, light tan skin, a hard defined chest and abs, wide shoulders, roped forearms",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, sleeveless coat",
+  "clothes": "a knee-length sleeveless sheepskin coat with a shaggy fleece edge, worn open over a bare chest and abs, a wide oxblood leather belt with riveted iron plates, straight smoke-blue wool trousers, oxblood leather bracers, heavy laced boots",
+  "palette": [
+   [
+    "sheepskin",
+    "#d8c4a0"
+   ],
+   [
+    "smoke blue",
+    "#56708a"
+   ],
+   [
+    "oxblood",
+    "#6f1f25"
+   ]
+  ],
+  "kit": "a long-handled adze and a roped bundle of short oak planks",
+  "variant": "adze and planks",
+  "work": "Crafting: hews planks and beams for bridges in the workshop",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "northern"
+ }
+]

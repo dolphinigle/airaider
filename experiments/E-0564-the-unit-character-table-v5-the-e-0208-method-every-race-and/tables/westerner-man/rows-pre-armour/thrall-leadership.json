@@ -1,0 +1,242 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-1",
+  "name": "Roman mercenary-captain thrall",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold Roman mercenary captain who directs the work crews as he once directed hired men.",
+  "personality": "cold, practical, commanding, resigned",
+  "expression": "a flat, hard stare with the mouth set",
+  "face": "a Roman face with fair skin, a high-bridged straight nose, a strong square jaw under light dark stubble, a hard straight mouth, short dark brown hair swept forward over the forehead, pale grey eyes under low straight brows",
+  "body": "hunk",
+  "bodyText": "broad shoulders, a narrow waist, defined muscular arms and strong thighs, fair skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "muscle cuirass over a short tunic",
+  "clothes": "a scratched black-bronze muscle cuirass moulded to the chest and abs, several shoulder straps missing, over a frayed worn-grey sleeveless tunic ending at mid-thigh, a faded rust-red cloth sash at the waist, scuffed hide sandals laced up the calves, arms and lower thighs bare",
+  "palette": [
+   [
+    "black bronze",
+    "#4f4538"
+   ],
+   [
+    "worn grey",
+    "#8b8985"
+   ],
+   [
+    "rust",
+    "#8b4d31"
+   ]
+  ],
+  "kit": "a rolled parchment work roster marked only with ink tally strokes",
+  "variant": "rolled work roster",
+  "work": "Leadership: steward of the work crews, assigning each man his labour for the day",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Resigned",
+  "before": "A mercenary captain who sold his company's swords",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff on each wrist, the two joined by a short iron chain, and a riveted iron collar with one small ring at the front.",
+  "jobPiece": "a rolled work roster",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-2",
+  "name": "European canal-gang boss thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "A bellowing European canal-gang boss who terrifies his crew and secretly carries their heaviest loads.",
+  "personality": "loud, intimidating, protective, stubborn, soft-hearted",
+  "expression": "a fierce scowl with bared teeth",
+  "face": "a European face with fair, ruddy skin, a broad heavy-browed forehead, a wide blunt nose, full weathered cheeks, dark copper hair pulled into a short tail, a huge dark copper beard forked into two thick points, fierce hazel eyes",
+  "body": "bear",
+  "bodyText": "a huge thick build with massive shoulders, heavy arms, a broad chest and a big solid round belly, fair skin ruddy at the shoulders",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a mud-brown sleeveless greatshirt of coarse sackcloth torn open from neck to hem, chest and round belly bare, thick canal-grey wool trousers with brick-red patches on the knees, held up by a brick-red cloth belt, rag-wrapped feet",
+  "palette": [
+   [
+    "mud brown",
+    "#65503c"
+   ],
+   [
+    "canal grey",
+    "#7e8a8a"
+   ],
+   [
+    "brick",
+    "#95503c"
+   ]
+  ],
+  "kit": "a chest-high wooden surveyor's staff with plain painted bands",
+  "variant": "surveyor's staff",
+  "work": "Leadership: foreman of the digging crews, setting out the ditches and sharing the loads",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Menacing",
+  "before": "A canal-gang boss who ran a hundred diggers",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A harness of dark iron straps crosses his bare chest and frames his heavy shoulders above the belly, a thick iron manacle on each wrist is joined to the other by a chain, and an iron fetter on each ankle is joined by a second chain.",
+  "jobPiece": "a surveyor's staff",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-3",
+  "name": "European palace-steward thrall",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A faultless European palace steward who runs the whole household on time without being asked.",
+  "personality": "exacting, punctual, composed, dutiful",
+  "expression": "a composed, attentive look with one brow slightly raised",
+  "face": "a handsome older European face with fair skin, fine lines beside the eyes, a long narrow nose, high cheekbones, a clean-shaven chin, thick steel-grey hair combed into a neat side parting, trimmed steel-grey side whiskers, exacting blue eyes",
+  "body": "mature",
+  "bodyText": "a tall, upright older man's build, trim and firm with square shoulders and a flat waist, fair skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "steward's coat",
+  "clothes": "a long faded midnight-blue steward's coat to the knee, brushed clean and buttoned straight, its cuffs thin and neatly darned, over a linen-white shirt with a worn folded neckcloth, straight silver-grey trousers, old polished black shoes",
+  "palette": [
+   [
+    "faded midnight",
+    "#3a4560"
+   ],
+   [
+    "silver grey",
+    "#a3a4a6"
+   ],
+   [
+    "linen white",
+    "#ded8ca"
+   ]
+  ],
+  "kit": "a large iron ring of household keys",
+  "variant": "household key ring",
+  "work": "Leadership: steward of the household, running the servants, stores and daily timetable",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Perfectly trained",
+  "before": "The head steward of a duke's palace",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a ring of household keys",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-4",
+  "name": "European regimental-officer thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A distant European regimental officer who gives short, clear orders and never shows what he feels.",
+  "personality": "distant, disciplined, terse, controlled",
+  "expression": "a blank, icy calm with level eyes",
+  "face": "a European face with very pale fair skin, a smooth clean-shaven jaw, a slim straight nose, sharp cheekbones, thin level brows, smooth ash-brown hair drawn back and tied at the nape, expressionless ice-grey eyes",
+  "body": "hunk",
+  "bodyText": "an athletic, upright build with square shoulders, a firm chest, a tight waist and long muscular legs, very pale fair skin",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted infantry officer's jacket",
+  "clothes": "a fitted frost-green officer's jacket with a high stiff collar, tarnished silver buttons and braid, one epaulette missing, one shoulder seam torn open to bare skin, close dirty-white breeches worn thin at the knees, scuffed black riding boots",
+  "palette": [
+   [
+    "frost green",
+    "#7a958b"
+   ],
+   [
+    "dirty white",
+    "#d3cdbf"
+   ],
+   [
+    "tarnished silver",
+    "#8f9294"
+   ]
+  ],
+  "kit": "a thick duty book with a plain cloth cover and a pencil tied to its spine",
+  "variant": "duty book",
+  "work": "Leadership: drill trainer, instructing the household guard and setting the watches",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Cold",
+  "before": "A regimental officer captured with his whole battalion",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A heavy, rough dark iron cuff closes round each wrist over the jacket sleeves, with no chain between them.",
+  "jobPiece": "a duty book",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-5",
+  "name": "European castle-works overseer thrall",
+  "archetypeFamily": "penitent",
+  "twist": "A remorseful European castle-works overseer who now leads his crews fairly and takes the hardest tasks himself.",
+  "personality": "remorseful, fair, hard-working, humble",
+  "expression": "a sorrowful, earnest look with the brows drawn together",
+  "face": "a European face with fair skin, a broad strong jaw, a slightly crooked heavy nose, deep-set sorrowful green eyes, a furrowed brow, plain cropped brown hair, a short brown beard with grey streaks at the chin",
+  "body": "bara",
+  "bodyText": "a massive sculpted build with a deep chest, hard abs, very broad shoulders and thick forearms, fair skin",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a rough ash-brown hooded sackcloth robe to the knee, the hood down, wide sleeves rolled to the elbows over thick forearms, a bone-coloured cord belt, loose dull-indigo trousers with bone linen patches, simple rope-soled shoes",
+  "palette": [
+   [
+    "ash brown",
+    "#83725f"
+   ],
+   [
+    "dull indigo",
+    "#4e5670"
+   ],
+   [
+    "bone",
+    "#cabfa6"
+   ]
+  ],
+  "kit": "a wooden bucket holding a mallet, a trowel and a plumb line",
+  "variant": "bucket of building tools",
+  "work": "Leadership: overseer of the building crews, dividing the tasks fairly and checking the work",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Earnest worker",
+  "before": "An overseer who drove castle builders too hard",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A single thin rawhide cord is tied round his neck, with nothing hanging from it.",
+  "jobPiece": "a wooden bucket of tools",
+  "keepsake": ""
+ }
+]

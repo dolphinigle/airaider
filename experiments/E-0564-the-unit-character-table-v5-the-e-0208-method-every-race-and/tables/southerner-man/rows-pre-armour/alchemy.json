@@ -1,0 +1,203 @@
+[
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-1",
+  "name": "Mediterranean olive-soap maker",
+  "archetypeFamily": "craftsman",
+  "twist": "A stubborn Mediterranean soap maker who boils olive oil slowly and trusts his family's old vats.",
+  "personality": "stubborn, proud, patient, house-proud, warm underneath",
+  "expression": "a proud, knowing half-smile under the moustache",
+  "face": "a Mediterranean face with sun-warmed olive skin, greying black hair in short tight curls, a thick dark moustache, proud warm brown eyes under heavy brows, a strong Roman nose and laugh lines at the eyes",
+  "body": "musclegut",
+  "bodyText": "big strong olive-skinned arms and shoulders over a broad chest and a big round belly",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "sleeveless soap-green linen shirt hanging open over the broad chest and round belly, sturdy fitted vat-black cotton trousers on a plain linen-white belt with nothing hanging from it, simple leather sandals",
+  "lowerGarment": "sturdy fitted vat-black cotton trousers",
+  "palette": [
+   [
+    "soap green",
+    "#a9bf6b"
+   ],
+   [
+    "vat black",
+    "#2f2d2a"
+   ],
+   [
+    "linen",
+    "#ede4d0"
+   ]
+  ],
+  "kit": "long wooden stirring paddle and a stack of stamped green olive soap blocks",
+  "variant": "olive-oil soap",
+  "work": "Alchemy: boils olive oil into soap in the alchemy workshop's vats",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-2",
+  "name": "Indian spice-oil seller",
+  "archetypeFamily": "sly rogue",
+  "twist": "A merry Indian spice-oil seller who bets on everything and grins whether he wins or loses.",
+  "personality": "merry, quick-witted, sly, reckless, charming",
+  "expression": "a crooked grin and a wink",
+  "face": "an Indian face with warm tanned skin, black hair shaved at the sides with a short tied top, a clean jaw, winking amber eyes with thick lashes, a straight strong nose, high cheekbones and small gold rings in both ears",
+  "body": "hunk",
+  "bodyText": "a lean-muscled tanned torso with defined abs and smooth golden-tan arms",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "belly window",
+  "clothes": "short cinnamon-and-fuchsia striped silk jacket with flared sleeves ending above the ribs, bare midriff, pistachio silk sash hung with small brass bells, full pistachio silk trousers gathered at the ankles, curled-toe slippers",
+  "palette": [
+   [
+    "cinnamon",
+    "#a4562a"
+   ],
+   [
+    "fuchsia",
+    "#e0218a"
+   ],
+   [
+    "pistachio",
+    "#bcd68a"
+   ]
+  ],
+  "kit": "a brass tray of small stoppered spice-oil bottles",
+  "variant": "spice-oil bottles",
+  "work": "Alchemy: presses and blends spice oils and scented hair oils in the workshop",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-3",
+  "name": "Tribal poison brewer",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A patient, wry Tribal poison brewer who watches his pot calmly and teases nervous helpers.",
+  "personality": "patient, calm, wry, watchful, steady",
+  "expression": "a still face with one dry, amused eyebrow",
+  "face": "a Tribal face with deep brown skin, straight black hair in a bowl cut with a shaved nape, watchful black eyes under a strong brow, a broad nose, full lips and a firm square jaw",
+  "body": "bara",
+  "bodyText": "a massive deep-brown chest, sculpted abs and thick powerful arms",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a skirt",
+  "clothes": "knee-length knotted bark-fibre apron-kilt dyed jungle black with frog-orange cord ties, a bandolier of small poison-blue painted gourds across the bare chest, woven orange ankle bands, barefoot",
+  "palette": [
+   [
+    "poison frog blue",
+    "#1466d8"
+   ],
+   [
+    "frog orange",
+    "#ff9410"
+   ],
+   [
+    "jungle black",
+    "#16211a"
+   ]
+  ],
+  "kit": "a round clay brewing pot and a bundle of bark strips",
+  "variant": "clay poison pot",
+  "work": "Alchemy: brews pest poisons and antidote draughts in the alchemy workshop",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-4",
+  "name": "Island aloe-balm brewer",
+  "archetypeFamily": "gentle giant",
+  "twist": "A big, unhurried Island balm brewer who soothes sunburnt sailors and field hands with care.",
+  "personality": "gentle, unhurried, caring, soft-spoken, dependable",
+  "expression": "a soft, tender smile",
+  "face": "a Polynesian islander face with warm tanned skin, a loose curly mop of dark brown hair, a short soft beard, tender brown eyes, a broad soft nose, full cheeks and a wide kind mouth",
+  "body": "bara",
+  "bodyText": "a huge tanned chest and shoulders, sculpted abs and heavy gentle arms",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the arms",
+  "clothes": "snug short-sleeved aloe-green cotton wrap shirt crossed and tied at the side, straining over the chest and arms, sunburn-rose woven sash at the waist, fitted sand-white knee-length trousers, bare feet",
+  "palette": [
+   [
+    "aloe",
+    "#7ccfa0"
+   ],
+   [
+    "sunburn rose",
+    "#ef8f84"
+   ],
+   [
+    "sand white",
+    "#f8efdc"
+   ]
+  ],
+  "kit": "a wide clay balm pot and a bundle of cut aloe leaves",
+  "variant": "aloe balm",
+  "work": "Alchemy: brews aloe balms and soothing salves in the workshop",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-5",
+  "name": "Desert fire-oil brewer",
+  "archetypeFamily": "bad boy",
+  "twist": "A reckless Desert fire-oil brewer who sells forbidden flames and laughs at every warning.",
+  "personality": "reckless, daring, cocky, rebellious, quick to laugh",
+  "expression": "a wolfish, reckless grin",
+  "face": "a Desert face with sun-tanned skin, black hair in an undercut with a slicked-back top, rough dark scruff along the jaw, daring yellow-brown eyes under sharp brows, a high-bridged hooked nose, hollow cheeks and a single gold ring in one ear",
+  "body": "hunk",
+  "bodyText": "broad tanned shoulders and hard muscled arms, a firm sun-browned chest",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide",
+  "clothes": "scale-embossed burnt-plum hide vest laced tight over the chest with bare arms, close naphtha-orange hide trousers, long burnt-plum hide gauntlets to the elbow stitched in flame blue, a dark knotted waist sash",
+  "palette": [
+   [
+    "burnt plum",
+    "#4d2036"
+   ],
+   [
+    "naphtha orange",
+    "#f0631a"
+   ],
+   [
+    "flame blue",
+    "#5aa0e8"
+   ]
+  ],
+  "kit": "a pair of sealed clay fire-oil jars with wax-stoppered necks",
+  "variant": "fire-oil jars",
+  "work": "Alchemy: boils lamp oil and fire oil in the alchemy workshop",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "dragonkin"
+ }
+]

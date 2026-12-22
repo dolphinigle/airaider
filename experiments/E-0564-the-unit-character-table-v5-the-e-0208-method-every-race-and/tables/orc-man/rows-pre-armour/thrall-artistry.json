@@ -1,0 +1,228 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-1",
+  "name": "Orc mountain-horn player thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A massive, soft-voiced orc horn player whose slow mountain tunes always turn toward home.",
+  "personality": "gentle, quiet, homesick, patient",
+  "expression": "a soft, faraway look with a small sad smile",
+  "face": "a broad, handsome adult orc face with muted spruce-green skin, long gently curved tusks, a wide flat nose, a strong rounded jaw shaved clean, heavy soft brows, pointed ears, sad blue-grey eyes, and long light-brown hair in one loose braid with strands slipping free at the temples",
+  "body": "musclegut",
+  "bodyText": "huge muscles with a big round belly, very wide shoulders, thick forearms and large careful hands, muted spruce-green skin",
+  "mark": "",
+  "heightCm": 198,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long fog-grey wool tunic falling to the knees, with wide frayed elbow-length sleeves and a round neck, drawn in over the belly by a braided undyed rope belt, with thick felt-brown leg wraps bound from knee to ankle; only his forearms and neck show",
+  "palette": [
+   [
+    "fog grey",
+    "#9a9d9c"
+   ],
+   [
+    "felt brown",
+    "#74604d"
+   ],
+   [
+    "mountain blue",
+    "#5f7c9c"
+   ]
+  ],
+  "kit": "a long curved wooden mountain horn bound with strips of pale bark",
+  "variant": "curved mountain horn",
+  "work": "Artistry: plays slow horn music for the household's evening performances",
+  "disposition": "Longing",
+  "before": "A mountain herdsman who played the horn at valley feasts",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A broad rough-hide collar with one small iron ring at the front sits round his neck, with no chain.",
+  "jobPiece": "a long curved wooden horn",
+  "keepsake": "a mountain-blue woollen tassel from his valley, tied to the end of his braid"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-2",
+  "name": "Orc fire-dancer thrall",
+  "archetypeFamily": "showman",
+  "twist": "A booming orc fire dancer who spins his burning staff and lives for the crowd's roar.",
+  "personality": "loud, dramatic, proud, fearless",
+  "expression": "a huge, dazzling grin with blazing eyes and raised brows",
+  "face": "a bold, striking adult orc face with glossy bronze-green skin, long tusks, one of them broken and capped in bright gold, high cheekbones, a strong square chin, thick arched brows, golden eyes, pointed ears pierced with small brass hoops, and a high black ponytail with red-dyed ends",
+  "body": "bara",
+  "bodyText": "massive sculpted chest, sharply cut abs, round heavy shoulders, thick arms and powerful thighs, glossy bronze-green skin shining with oil",
+  "mark": "fang or ear: one broken tusk capped in bright gold",
+  "heightCm": 189,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with trousers, fire dancer",
+  "clothes": "bare oiled chest and belly, tight faded-vermilion satin breeches ending below the knee with smoke-black scorched hems and a flat plain waistband with nothing hanging from it, tarnished brass rings round both upper arms, scuffed smoke-black strapped sandals",
+  "palette": [
+   [
+    "faded vermilion",
+    "#b9503c"
+   ],
+   [
+    "tarnished brass",
+    "#a3854a"
+   ],
+   [
+    "smoke black",
+    "#37322f"
+   ]
+  ],
+  "kit": "a short fire staff with a burning wick at each end",
+  "variant": "short fire staff",
+  "work": "Artistry: performs fire dances and staff tricks for the household and its guests",
+  "disposition": "Dramatic",
+  "before": "A fire dancer who headlined a travelling festival troupe",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff on each wrist, the two joined by a long chain, and a thin hammered iron collar round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a short fire staff",
+  "keepsake": "",
+  "lowerGarment": "tight faded-vermilion satin breeches"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-3",
+  "name": "Orc street-juggler thrall",
+  "archetypeFamily": "joker",
+  "twist": "A jolly orc street juggler who jokes through hard days and gets tired thralls laughing.",
+  "personality": "jolly, playful, kind, quick-witted",
+  "expression": "a wide, gap-toothed laugh with crinkled eyes",
+  "face": "a warm, ruggedly handsome adult orc face with olive-yellow skin, short tusks set wide apart, full cheeks, a big rounded nose, laugh lines, twinkling brown eyes, pointed ears, frizzy auburn hair standing out on all sides and a thick round auburn beard",
+  "body": "bear",
+  "bodyText": "broad and burly with a thick chest, a heavy soft belly, meaty shoulders and stout arms, olive-yellow skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "baggy sackcloth bib-fronted trousers pieced from big faded-red, faded-green and sack-tan patches with coarse stitching, the narrow bib held by one wide shoulder strap while the other has fallen loose down his back, the sides and back open over his bare chest, flanks and arms, legs rolled to the shin, bare feet",
+  "palette": [
+   [
+    "faded red",
+    "#a8574d"
+   ],
+   [
+    "faded green",
+    "#6c8560"
+   ],
+   [
+    "sack tan",
+    "#bda67e"
+   ]
+  ],
+  "kit": "a set of three plain unpainted wooden juggling balls",
+  "variant": "wooden juggling balls",
+  "work": "Artistry: juggles and does comic tricks at the household's shows",
+  "disposition": "Cheerful survivor",
+  "before": "A street juggler who worked the market fairs",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A thin rope is knotted round his waist over the patchwork, with one small blank wooden tag at the hip.",
+  "jobPiece": "a set of wooden juggling balls",
+  "keepsake": "one old red wooden juggling ball with worn paint, showing from the pocket on his trouser bib"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-4",
+  "name": "Orc puppet-player thrall",
+  "archetypeFamily": "hero otaku",
+  "twist": "An excited orc puppet player who performs the old hero tales and can think of nothing else.",
+  "personality": "excitable, devoted, imaginative, talkative",
+  "expression": "shining wide eyes and an eager, breathless grin",
+  "face": "a lively, good-looking adult orc face with fresh sea-green skin, neat medium tusks, a firm square jaw, a straight nose, expressive thin brows, shining orange eyes, pointed ears, and choppy teal hair to the ears with one stubborn cowlick standing up at the crown",
+  "body": "hunk",
+  "bodyText": "trim and well-muscled, with a firm chest, a narrow waist, defined arms and nimble hands, fresh sea-green skin",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a close faded-navy tunic with short frayed sleeves, hand-sewn with scattered scrap-cream cloth stars, held snug to the chest and waist by a rope crossbelt, over slim dull-brown trousers with a darned knee and scrap-cream foot wraps; his arms show",
+  "palette": [
+   [
+    "faded navy",
+    "#49587a"
+   ],
+   [
+    "scrap cream",
+    "#d6c8a5"
+   ],
+   [
+    "dull brown",
+    "#69503f"
+   ]
+  ],
+  "kit": "a small wooden knight hand puppet with a cloth body and a painted shield",
+  "variant": "knight hand puppet",
+  "work": "Artistry: performs hero tales as puppet shows for the household",
+  "disposition": "Obsessive",
+  "before": "A puppet player with a small travelling cart theatre",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a small wooden knight hand puppet",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-5",
+  "name": "Orc harpist-prince thrall",
+  "archetypeFamily": "aloof prince",
+  "twist": "A haughty orc prince who plays the royal bow-harp flawlessly and looks at no one.",
+  "personality": "haughty, reserved, disciplined, proud",
+  "expression": "a cold, lofty stare with the chin raised and the lips closed",
+  "face": "a refined, beautiful adult orc face with smooth deep-teal green skin, slim tusks each ringed in antique gold, sharp high cheekbones, a long straight nose, a clean narrow jaw, fine slanted white brows, icy violet eyes, long pointed ears, and straight white hair falling to the hip from a centre parting",
+  "body": "hunk",
+  "bodyText": "tall and elegantly muscled, with a sculpted chest, clean-cut abs, a long waist and strong slender-fingered hands, smooth deep-teal green skin",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, royal court mantle",
+  "clothes": "a torn dirtied-ivory silk court mantle pinned at one side with a tarnished antique-gold clasp, leaving his chest, belly and one shoulder bare, its long hem ripped and stained, over fitted faded-emerald trousers with frayed antique-gold piping and worn soft ivory shoes",
+  "palette": [
+   [
+    "dirtied ivory",
+    "#d8cdb3"
+   ],
+   [
+    "faded emerald",
+    "#3f7560"
+   ],
+   [
+    "antique gold",
+    "#ab8c4b"
+   ]
+  ],
+  "kit": "a small curved bow-harp of dark polished wood with worn gold inlay",
+  "variant": "curved bow-harp",
+  "work": "Artistry: plays royal harp music for the household's guests",
+  "disposition": "Captured noble",
+  "before": "A crown prince trained in the royal harp",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A broad flat collar of rough dark iron circles his neck, and an iron cuff on each wrist is held up close to it by a short taut chain across his bare chest.",
+  "jobPiece": "a small curved bow-harp",
+  "keepsake": "a gold signet ring with a plain worn face, on his right hand"
+ }
+]

@@ -304,12 +304,18 @@ def hairs():
     """a women's table: who is cropped to the scalp, shaved at the sides or has a mohawk (pts 1776, 1778: the one hair rule)"""
     d = {i: x for k in ('merc', 'thrall') for i, x in drafts(k).items()}; H = {i: hair(x) for i, x in d.items()}; c = [i for i, h in H.items() if h[0] == HAIR[0][0]]
     print(f'cropped, shaved or mohawk: {len(c)} of {len(H)} (about {round(3 * len(H) / 100)} at most):', *c); print('hair cuts, for information:', ', '.join(f'{k} {v}' for k, v in Counter(h[0] for h in H.values()).most_common()))
+def guide(kind, n):
+    """the clothing guide for n looks; after the armour pass (pt 1928) armour is raised by the race's factor, two thirds heavy, and the rest shrink in proportion"""
+    w = {k: v for k, v in Q[T]['clothing'].items() if v}
+    if not os.path.exists(f'{D}/armour-{kind}.json'): return counts(w, n)
+    f = {('man', 'merc'): 1.54, ('woman', 'merc'): 1.41, ('man', 'thrall'): 1.55, ('woman', 'thrall'): 1.52}[GEN, kind]; a = round(counts(w, n).get('armored', 0) * f); h = round(a * 2 / 3)
+    return {'armored, heavy': h, 'armored, light': a - h} | counts({k: v for k, v in w.items() if k != 'armored'}, n - a)
 def check():
     out = {}
     for kind in ('merc', 'thrall'):
         R = rows(kind); n = len(R); d = drafts(kind); q = Q[T]; tab = lambda f, want: print(f'{kind} {f}:', ', '.join(f'{k} {c[k]} ({want.get(k, 0)})' for k in dict.fromkeys(list(want) + list(c))))
         if not R: continue
-        c = Counter(x['body'] for x in R); tab('body', counts(q['body'], n)); c = Counter(x['clothingFamily'] or 'rags' for x in R); tab('clothing', counts({k: v for k, v in q['clothing'].items() if v}, sum(1 for x in R if x['clothingFamily'])))
+        c = Counter(x['body'] for x in R); tab('body', counts(q['body'], n)); c = Counter(x['clothingFamily'] or 'rags' for x in R); tab('clothing', guide(kind, sum(1 for x in R if x['clothingFamily'])))
         c = Counter(x['archetypeFamily'] for x in R); tab('family', {x['family']: round(x['proposed'] * n / 100) for x in MIX['archetypes'][GEN]['families']}); print(kind, 'marks', dict(Counter(x['mark'].split(':')[0] for x in R if x.get('mark')))); print(kind, 'bulge', dict(Counter(x.get('bulge') for x in R)))
         if kind == 'thrall':
             c = Counter(x['disposition'] for x in R); tab('disposition', {x['name']: round(x['share'] * n / 100) for x in MIX['thralls'][GEN]['dispositions']}); print('weights', dict(Counter(x['restraintWeight'] for x in R)), '| clothes', dict(Counter(x['clothesKind'] for x in R)), '| cuts', dict(Counter(x['ragsCut'] for x in R if x['clothesKind'] == 'rags')), '| keepsakes', sum(bool(x.get('keepsake')) for x in R))

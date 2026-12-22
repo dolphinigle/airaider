@@ -1,0 +1,227 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-1",
+  "name": "Catkin bull-tribe warrior thrall",
+  "archetypeFamily": "berserker",
+  "twist": "A brooding catkin bull-tribe warrior whose spirit turns him into a storm of rage.",
+  "personality": "brooding, fierce, proud, short-tempered",
+  "expression": "a dark, lowered glare with bared fangs",
+  "face": "a broad brown-gold leopard face with dark rosettes, a paler gold muzzle, a heavy brow and strong jaw, burning amber eyes, thick black hair pulled back between clear round ears into one long war braid",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, big muscles with a big round belly, huge shoulders and thick arms, brown-gold fur with dark rosettes, pale cream furry chest and belly",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "cowhair loincloth",
+  "clothes": "a ragged dark brown cowhair loincloth on a braided horn-cream cord belt, clay-red painted bead anklets, bare feet, chest, belly and thighs bare",
+  "palette": [
+   [
+    "dark cowhair",
+    "#4a3a30"
+   ],
+   [
+    "clay red",
+    "#9c5c44"
+   ],
+   [
+    "horn cream",
+    "#cdbd98"
+   ]
+  ],
+  "kit": "a large carved bull horn banded in clay red, with a small glowing amber bull spirit",
+  "variant": "bull-horn spirit caller",
+  "work": "Spirit: gladiator drills, calling the bull spirit to charge in arena bouts",
+  "disposition": "Menacing",
+  "before": "A bull-tribe warrior who led the first charge",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain is wound three times round his chest and upper arms, biting into the muscle above his belly, with an iron cuff on each wrist, a riveted iron collar with a plain smooth front, and old rope burns on his forearms.",
+  "jobPiece": "a carved bull horn",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-2",
+  "name": "Catkin shrine-guard thrall",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A faithful catkin shrine guard who fights beside a stone-dog spirit and honours his oath.",
+  "personality": "faithful, diligent, honest, brave",
+  "expression": "an earnest, steady look with a small smile",
+  "face": "a handsome light tan lion face with a clean white muzzle, a straight broad nose, a firm chin, earnest gold eyes under level brows, a straight cream mane tied in a high tail with the rounded ears clear",
+  "body": "hunk",
+  "bodyText": "hunk furry build, broad shoulders, firm chest and a trim waist, short light tan fur with a white furry chest, strong bare arms and thighs",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "samurai armour, sleeveless and battered",
+  "clothes": "a chipped red-lacquer chest plate fitted close to the torso, frayed white cords at the shoulders, a short temple-grey armoured skirt with two missing plates, scuffed grey shin wraps and straw sandals, arms and lower thighs bare",
+  "palette": [
+   [
+    "chipped red lacquer",
+    "#93423a"
+   ],
+   [
+    "frayed white",
+    "#d6cfbe"
+   ],
+   [
+    "temple grey",
+    "#74757a"
+   ]
+  ],
+  "kit": "a shoulder-high guard's spear with a plain steel leaf blade, with a knee-high curly-maned stone-dog spirit",
+  "variant": "guard's spear and stone-dog spirit",
+  "work": "Spirit: gladiator drills, fighting in step with the stone-dog spirit in arena bouts",
+  "disposition": "Earnest worker",
+  "before": "A shrine guard who watched the mountain gate",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "He wears a pair of plain dark iron cuffs, one on each wrist, with no chain between them.",
+  "jobPiece": "a short guard's spear",
+  "keepsake": "a small folded white paper charm on a white cord"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-3",
+  "name": "Catkin night-watchman thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "A grim-faced catkin night watchman who shares every meal with his small owl spirit.",
+  "personality": "gentle, quiet, obedient, kind",
+  "expression": "a grim, heavy frown with soft eyes",
+  "face": "a wide, heavy black house cat face with a blunt muzzle, a dark charcoal-brown chin, long white whiskers, a deep stern brow, huge round gold eyes, a nicked left ear, short sleek fur over his crown, no head hair",
+  "body": "bear",
+  "bodyText": "bear furry build, massive and heavy-set, thick arms, a broad soft chest and a big round belly, plush black fur with a lighter charcoal-brown furry chest",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "open night robe",
+  "clothes": "a sagging dusk-purple cloth night robe with frayed edges, slipping off one shoulder and hanging open over the bare chest and belly, loose grey trousers wrapped with cloth strips from knee to ankle, an owl-brown rope belt",
+  "palette": [
+   [
+    "dusk purple",
+    "#62556f"
+   ],
+   [
+    "wrapped grey",
+    "#8f8c88"
+   ],
+   [
+    "owl brown",
+    "#8b6c4d"
+   ]
+  ],
+  "kit": "a stout shoulder-high watchman's staff with iron rings at the top, with a small round glowing brown owl spirit",
+  "variant": "watchman's staff and owl spirit",
+  "work": "Spirit: gladiator drills, guarding with the staff while the owl spirit swoops in arena bouts",
+  "disposition": "Docile",
+  "before": "A night watchman who guarded a sleepy market town",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A soft undyed cord is tied loosely round his left wrist.",
+  "jobPiece": "a ringed watchman's staff",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-4",
+  "name": "Catkin pearl-diver thrall",
+  "archetypeFamily": "golden himbo",
+  "twist": "A sunny, simple catkin pearl diver who blocks with his turtle spirit and loves hard training.",
+  "personality": "sunny, simple, hardy, good-natured",
+  "expression": "a wide, bright grin, proud of hard work",
+  "face": "a cheerful sun-bleached ginger cat face with faint pale orange stripes, a cream muzzle, full cheeks, a square jaw, a pink nose, bright aqua eyes, short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "bara furry build, a huge chest, sculpted abs, wide swimmer's shoulders and powerful thighs, short sun-bleached ginger fur with a cream furry chest and stomach",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "island hip wrap, bare-chested",
+  "clothes": "a short faded coral cotton wrap knotted at one hip with a salt-frayed hem, a lagoon-green net-cord belt, rope armbands trimmed with cream shells, bare feet, chest, abs and legs bare",
+  "palette": [
+   [
+    "faded coral",
+    "#b7655f"
+   ],
+   [
+    "lagoon green",
+    "#659a8a"
+   ],
+   [
+    "shell cream",
+    "#d8cba8"
+   ]
+  ],
+  "kit": "a round turtle-shell shield with a rope grip, with a small glowing green sea-turtle spirit",
+  "variant": "turtle-shell spirit shield",
+  "work": "Spirit: gladiator drills, holding the line with the turtle spirit's shield in arena bouts",
+  "disposition": "Masochistic",
+  "before": "A pearl diver who worked the deep reefs",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough rope binds each wrist with a forearm's length of slack between them, and he wears a broad flat iron collar, scratched by shells, its front smooth and plain all the way round.",
+  "jobPiece": "a round turtle-shell shield",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-5",
+  "name": "Catkin spirit-medium thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sarcastic catkin medium who complains about his ancestors' ghosts and faithfully serves them.",
+  "personality": "sarcastic, devoted, weary, dependable",
+  "expression": "a dry half-smile with one raised brow",
+  "face": "a rugged tortoiseshell cat face in black and orange brindle, one cheek mostly orange and the other mostly black, a dark muzzle with an orange chin, high cheekbones, wry green eyes, rough dark orange hair tied half back behind clear ears",
+  "body": "bara",
+  "bodyText": "bara furry build, a thick chest, sculpted abs and heavy shoulders that fill out the cloth, black and orange brindled fur with a lighter orange furry chest, large strong hands",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "layered mantle over a long shift",
+  "clothes": "a layered funeral-grey cloth mantle with uneven ash-marked edges draped over broad shoulders, a long dark brown sackcloth shift to the ankles, a faded ghost-teal cloth girdle, plain foot wraps, only the hands and throat showing",
+  "palette": [
+   [
+    "funeral grey",
+    "#6b6a70"
+   ],
+   [
+    "dark shift brown",
+    "#4b4039"
+   ],
+   [
+    "ghost teal",
+    "#6f9c97"
+   ]
+  ],
+  "kit": "a round bronze incense burner with a loop handle, with a small wispy teal cat spirit curling from its smoke",
+  "variant": "incense burner and cat spirit",
+  "work": "Spirit: gladiator drills, sending the smoke-cat spirit against rivals in arena bouts",
+  "disposition": "Devoted",
+  "before": "A village medium who spoke for dead relatives",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a bronze incense burner",
+  "keepsake": "a string of small carved wooden ancestor faces"
+ }
+]

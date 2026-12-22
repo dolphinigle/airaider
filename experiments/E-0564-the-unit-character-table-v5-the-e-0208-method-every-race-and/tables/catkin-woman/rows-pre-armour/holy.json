@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-1",
+  "name": "Catkin wandering pilgrim",
+  "archetypeFamily": "free spirit",
+  "twist": "A carefree catkin pilgrim who wanders from shrine to shrine and heals with warm holy light.",
+  "personality": "carefree, cheerful, curious, kind",
+  "expression": "an easy, bright grin with sparkling eyes and dimpled cheeks",
+  "face": "a round, sunny adult face with light tan skin, a light dusting of freckles over the cheeks, a small snub nose, dimples and a wide, full-lipped smile; bright blue eyes with slit pupils under soft honey-coloured brows; a short, bouncy honey-blonde bob with a choppy fringe and ends that flip outward; rounded golden cat ears with rose-pink inner fur",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, smooth light tan skin, a long golden cat tail with a fluffy tip",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "pilgrim's habit",
+  "clothes": "a loose ankle-length road-sage wool pilgrim's habit with wide sleeves turned back at the wrist and a deep hood lying open on the shoulders, tied at the waist by a broad sunbeam-yellow sash knotted at one hip with long fringed ends, warm rose cord stitched along the hood edge and hem, a small rose-coloured cloth scrip on a cross strap and sturdy brown leather sandals",
+  "palette": [
+   [
+    "road sage",
+    "#8c9a6e"
+   ],
+   [
+    "sunbeam",
+    "#ffd54a"
+   ],
+   [
+    "warm rose",
+    "#e86f7a"
+   ]
+  ],
+  "kit": "a shoulder-high knobbed pilgrim's staff of pale ash wood with a small bronze bell hung from its crook, the bell glowing with warm golden holy light",
+  "variant": "pilgrim's bell staff",
+  "work": "Survival: gathers wild herbs and roots for the camp's stores"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-2",
+  "name": "Catkin dawn priestess",
+  "archetypeFamily": "holy saint",
+  "twist": "A radiant catkin priestess who forgives everyone and fills dark places with golden morning light.",
+  "personality": "forgiving, serene, warm, dignified",
+  "expression": "a calm, radiant smile with softly lowered lashes",
+  "face": "a mature adult catkin woman's face with golden-tan skin, a long graceful shape, high cheekbones, a straight fine nose and a generous mouth; almond-shaped golden eyes with slit pupils and long pale lashes; shining golden-blonde hair, centre-parted and falling straight and heavy to her hips; tall golden cat ears with pale cream tips",
+  "body": "voluptuous",
+  "bodyText": "a tall, stately figure with a very full bust, wide hips and soft strong thighs; glowing golden-tan skin over smooth round shoulders and arms; a long, sleek golden tail",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder draped gown with a cleavage window and side slit",
+  "clothes": "a floor-length dawn-white draped gown with a structured gold-embroidered bodice, bare shoulders and a small cleavage window, long open sleeves hanging from gold bands on the upper arms and lined in sky rose, a wide morning-gold girdle, a pleated skirt slit on one side to mid-thigh, a slim gold sunray circlet and flat gold sandals",
+  "palette": [
+   [
+    "dawn white",
+    "#fffaf0"
+   ],
+   [
+    "morning gold",
+    "#f6c95a"
+   ],
+   [
+    "sky rose",
+    "#f3b6b6"
+   ]
+  ],
+  "kit": "a shoulder-high golden staff topped with a small rising-sun disc that glows with morning light",
+  "variant": "golden sun staff",
+  "work": "Leadership: serves as steward, settling disputes and sharing out the company's duties"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-3",
+  "name": "Catkin templar instructor",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A stern catkin templar instructor who drills her squires hard and smites the undead with a radiant spear.",
+  "personality": "stern, exacting, dutiful, fair",
+  "expression": "a level, unsmiling stare with firmly pressed lips",
+  "face": "a long oval adult face with pale fair skin, a strong straight brow, a long straight nose, a firm square chin and thin, pale lips; cool pale violet eyes with slit pupils under fine silver brows; silver-white hair braided tightly into a smooth crown braid around the head; large pure white cat ears with long soft tufts of fur inside",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle, pale fair skin, a long, plush pure white cat tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "armored",
+  "clothingSubtype": "white half-plate over gambeson",
+  "clothes": "moon-steel white half-plate with a fitted breastplate, rounded pauldrons, layered tassets and knee-high greaves, all edged in rose gold, worn over a high-necked templar-crimson quilted gambeson that shows at the throat, along the full sleeves and in a short skirt to mid-thigh, tight crimson hose, moon-steel white gauntlets and rose-gold-buckled white sabatons",
+  "palette": [
+   [
+    "moon steel",
+    "#e4e8ee"
+   ],
+   [
+    "templar crimson",
+    "#a8182c"
+   ],
+   [
+    "rose gold",
+    "#e0a888"
+   ]
+  ],
+  "kit": "a winged spear with a broad leaf-shaped blade and two rose-gold side lugs, the blade blazing with white radiant light, on a crimson-wrapped ash shaft",
+  "variant": "winged spear",
+  "work": "Leadership: recruiter, sizes up and enlists new recruits at the camp gate"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-4",
+  "name": "Catkin silver-sword exorcist",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A grim, dutiful catkin exorcist who walks into haunted mines with a blazing silver sword.",
+  "personality": "grim, dutiful, fearless, reserved",
+  "expression": "a level, unblinking stare, mouth set and stern",
+  "face": "an adult catkin woman's face with deep brown skin, a strong angular shape, sharp high cheekbones, a broad straight nose and full, firmly closed lips; narrow pale gold eyes with slit pupils under straight dark brows; silver-grey hair drawn back smoothly from a high forehead into one long braid to the waist; dark grey cat ears",
+  "body": "curvy",
+  "bodyText": "a firm hourglass figure with a full bust, a clear waist, round hips and strong thighs; smooth deep brown skin, firm shoulders and arms; a long, sleek dark grey tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted coat-dress with tight breeches",
+  "clothes": "an ankle-length exorcist-blue wool coat-dress cut tight from its high collar to the thigh and closed with a straight row of holy-silver clasps, long narrow sleeves with silver cuffs, the skirt split at the front from mid-thigh over tight dark blue breeches, a slim silver-buckled sword belt, a narrow blaze-gold lining, dark blue gloves and tall close-laced black boots; covered from throat to toe",
+  "palette": [
+   [
+    "exorcist blue",
+    "#23395d"
+   ],
+   [
+    "holy silver",
+    "#dde5ea"
+   ],
+   [
+    "blaze gold",
+    "#ffd166"
+   ]
+  ],
+  "kit": "a straight silver longsword with a plain cross-guard, its blade wreathed in blazing gold light, and a dark blue scabbard at the belt",
+  "variant": "blazing silver longsword",
+  "work": "Mining: cuts silver ore from the deep seams and shores up the tunnels"
+ }
+]

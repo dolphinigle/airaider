@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-1",
+  "name": "Orc dice-hostess thrall",
+  "archetypeFamily": "genki",
+  "twist": "A bubbly orc dice hostess who makes losing fun and fills the Salon with laughter.",
+  "personality": "bubbly, warm, playful, tireless",
+  "expression": "a wide, laughing grin with bright eyes",
+  "face": "an adult orc woman's heart-shaped face, spring-green skin, bright yellow hair in bouncy shoulder-length curls, sparkling orange eyes, small neat white tusks, a short rounded nose, full cheeks with deep dimples, long pointed green ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, smooth spring-green skin, strong shapely legs",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with shorts",
+  "clothes": "a faded scarlet-and-ivory bodice cropped at the ribs and closed with three big limp bows, short ruffled scarlet bloomers with dusty-gold trim, scarlet-and-ivory striped stockings darned at the knees, scuffed low buckled shoes; midriff, shoulders and upper thighs bare",
+  "palette": [
+   [
+    "faded scarlet",
+    "#b84a45"
+   ],
+   [
+    "ivory",
+    "#e3dac6"
+   ],
+   [
+    "dusty gold",
+    "#bd9c50"
+   ]
+  ],
+  "kit": "a worn wooden dice cup with a brass rim",
+  "variant": "dice cup",
+  "work": "Roguery: Salon courtier, hosting friendly dice games for the guests",
+  "disposition": "Cheerful survivor",
+  "before": "A dice hostess at a busy harbour gaming house",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin cord bracelet with a small blank wooden tag is tied round her left wrist.",
+  "jobPiece": "a worn wooden dice cup",
+  "keepsake": "a pair of ivory-coloured bone dice on a cord round her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-2",
+  "name": "Orc lounge-hostess thrall",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A languid orc lounge hostess whose slow smile makes the busiest guests forget their hurry.",
+  "personality": "languid, unhurried, good-humoured, sensual",
+  "expression": "a slow, sleepy smile under heavy eyelids",
+  "face": "an adult orc woman's soft oval face, creamy sage skin, smoky lilac hair in very long drowsy waves falling to her hips, half-closed teal eyes with long lashes, full lips, small blunt tusks, a broad gentle nose, long drooping pointed ears",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, smooth creamy sage skin, round bare shoulders",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "gown with a low neckline and side slit",
+  "clothes": "a faded lilac silk lounging gown slipping off both shoulders, its low crossed front lined in champagne cloth, loosely tied at the waist with a frayed smoky-teal sash, wide sleeves worn thin at the elbows, a side split to mid-thigh, flat teal slippers; shoulders, cleavage and one leg show",
+  "palette": [
+   [
+    "faded lilac",
+    "#a592b5"
+   ],
+   [
+    "champagne",
+    "#d8c5a0"
+   ],
+   [
+    "smoky teal",
+    "#55706f"
+   ]
+  ],
+  "kit": "a plump champagne silk cushion with teal tassels",
+  "variant": "silk cushion",
+  "work": "Roguery: Salon courtier, settling guests in comfort and charming them into staying",
+  "disposition": "Unruffled",
+  "before": "A hostess in a rich spa town's lounge",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a tasselled silk cushion",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-3",
+  "name": "Orc shadow-theatre actress thrall",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A grand, courteous orc shadow-theatre actress who welcomes Salon guests as an immortal countess of night.",
+  "personality": "grand, courteous, theatrical, sincere",
+  "expression": "a lofty, mysterious smile with one brow raised",
+  "face": "an adult orc woman's long, elegant face, pale violet-green skin, white hair with black tips in dramatic long curls, crimson eyes rimmed with dark shadow, high sharp cheekbones, a narrow straight nose, dark-painted lips, slender pointed tusks, long pointed ears",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, smooth pale violet-green skin, long graceful hands",
+  "mark": "",
+  "heightCm": 185,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a floor-length midnight-blue gown pieced from mismatched scraps, with a plain high neck, moon-grey patches scattered down the skirt, sweeping bell sleeves with ragged moon-grey linings and a frayed tarnished-gold cord at the waist; only her face and hands show",
+  "palette": [
+   [
+    "midnight blue",
+    "#30365a"
+   ],
+   [
+    "moon grey",
+    "#b3b1b4"
+   ],
+   [
+    "tarnished gold",
+    "#a48a4f"
+   ]
+  ],
+  "kit": "a black lace half-mask on a thin wooden handle",
+  "variant": "lace half-mask",
+  "work": "Roguery: Salon courtier, receiving guests in character and entertaining them with grand conversation",
+  "disposition": "Dramatic",
+  "before": "The leading lady of a travelling shadow theatre",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle on each wrist is joined to the other by a long slack chain, and a thin hammered iron collar, its front smooth and plain all the way round, sits over her high neckline.",
+  "jobPiece": "a black lace half-mask",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-4",
+  "name": "Orc card-dealer thrall",
+  "archetypeFamily": "brat",
+  "twist": "A spoiled, sharp-tongued orc card-table hostess who teases Salon guests until they lose happily.",
+  "personality": "smug, teasing, spoiled, quick-witted, charming",
+  "expression": "a sly, smug half-smile with one brow raised",
+  "face": "a sharp, pretty adult orc face with dusky slate-green skin, a pointed chin, high cheekbones, a small straight nose, glossy dark-rose lips with a beauty mark at one corner of the mouth, small neat white tusks, long pointed ears, narrow sly amber eyes under thin arched dark brows, and short tousled silver-grey curls cropped at the nape with a long glossy sweep falling over one eye",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, soft smooth shoulders and shapely legs, dusky slate-green skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a faded raspberry silk corset dress cut down from an old gown, strapless and boned, laced up the back with smoke-lavender cord and re-sewn snug to the hips, ending above the knee in a ragged hem, a strip of smoke-lavender silk knotted at one hip, bare feet wrapped in lavender rag strips; shoulders, arms and lower legs bare",
+  "palette": [
+   [
+    "faded raspberry",
+    "#a8506a"
+   ],
+   [
+    "smoke lavender",
+    "#8e86a0"
+   ],
+   [
+    "gilt",
+    "#b39246"
+   ]
+  ],
+  "kit": "a fan of plain-backed playing cards",
+  "variant": "playing cards",
+  "work": "Roguery: hosting the card table in the Salon and charming the guests",
+  "disposition": "Charmer",
+  "before": "A pampered dealer at a riverboat gaming house",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle closes on each wrist, the two joined by a fine iron chain hanging slack between them, and a thin rawhide cord collar sits at her throat, its front smooth and plain all the way round.",
+  "jobPiece": "a fan of plain-backed playing cards",
+  "keepsake": "a small gilded hair comb"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-5",
+  "name": "Orc marriage-broker thrall",
+  "archetypeFamily": "schemer",
+  "twist": "A polished orc marriage broker who charms great families and quietly arranges their futures.",
+  "personality": "polished, charming, calculating, patient",
+  "expression": "a small, knowing smile with a measuring look",
+  "face": "a mature, handsome adult orc woman's face with a strong jaw, luminous olive skin, chestnut hair in an elegant loose updo with a few curls at the neck, cunning hazel eyes, a proud arched nose, full rose-painted lips, polished medium tusks, small gold earrings in long pointed ears",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a firm waist, wide hips and soft strong thighs, luminous olive skin, smooth bare shoulders",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "boned leotard with stockings and a trailing overskirt",
+  "clothes": "a boned leotard of faded peacock-green taffeta with a straight off-the-shoulder neckline and rubbed dark-gold piping along its seams, opaque antique-rose stockings darned at one knee, a worn taffeta overskirt gathered at the back of the waist, open across the whole front and trailing to the floor behind with a frayed rose lining, scuffed green heeled shoes; shoulders and collarbones show",
+  "palette": [
+   [
+    "peacock green",
+    "#3f7569"
+   ],
+   [
+    "antique rose",
+    "#b07c78"
+   ],
+   [
+    "dark gold",
+    "#a1803f"
+   ]
+  ],
+  "kit": "a small brass tray of crystal glasses",
+  "variant": "tray of glasses",
+  "work": "Roguery: Salon courtier, charming important guests and making useful introductions",
+  "disposition": "Schemer",
+  "before": "A marriage broker to the great orc families",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A slim, rough dark iron cuff sits on each bare wrist, the two not joined.",
+  "jobPiece": "a small brass tray of crystal glasses",
+  "keepsake": ""
+ }
+]

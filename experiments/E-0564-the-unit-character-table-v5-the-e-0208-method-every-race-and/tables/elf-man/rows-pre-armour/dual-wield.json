@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-1",
+  "name": "Elf long-knife scout",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A practical elf scout who ends fights fast with two plain long knives and no speeches.",
+  "personality": "practical, blunt, alert, unsentimental",
+  "expression": "a level, measuring stare, mouth set",
+  "face": "an adult elf face with warm brown skin, long pointed ears, dark brown hair in tight short braids close to the head and ending at the nape, narrow green eyes, straight heavy brows, sharp cheekbones, a lean clean-shaven jaw",
+  "body": "lean",
+  "bodyText": "lean, wiry build with a narrow waist, corded forearms and long runner's legs, smooth brown skin",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped-cloth top with knife harness and hide breeches",
+  "clothes": "a sleek high-necked leaf-mould green top of cloth wrapped flat and tight around the torso and arms, a close drab-tan leather knife harness crossed over the chest with a sheath under each arm, a short dark pine hood lying down on the shoulders, skin-close dark pine hide breeches ringed with drab-tan straps at the thighs, soft tan boots wrapped to mid-calf",
+  "palette": [
+   [
+    "leaf mould",
+    "#5a5a38"
+   ],
+   [
+    "drab tan",
+    "#a98f67"
+   ],
+   [
+    "dark pine",
+    "#23382e"
+   ]
+  ],
+  "kit": "a pair of plain long hunting knives with straight single-edged blades and tan cord-wrapped grips",
+  "variant": "long hunting knives",
+  "work": "Survival: hunts game and dresses the hides for the camp"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-2",
+  "name": "Elf twin-sword courtier",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A gracious, smiling elf who bows politely and hides a second sword behind the first.",
+  "personality": "gracious, patient, calculating, charming",
+  "expression": "a soft polite smile, eyes narrowed and knowing",
+  "face": "an elegant adult elf face with fair porcelain skin, long slender pointed ears, very long straight black hair falling to the thighs, the top half gathered up with a plain gold pin, narrowed apricot eyes with dark lashes, thin arched brows, a fine straight nose, a smooth narrow chin",
+  "body": "slender",
+  "bodyText": "tall, slender build with a long neck, graceful shoulders, light muscle and long fine hands, smooth fair skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "layered court robes",
+  "clothes": "floor-length lacquer-black court robe with very wide sleeves lined in apricot silk, a crossed high collar showing thin apricot and celadon under-layers, a broad stiff celadon sash at the waist, three stepped hems in black, apricot and celadon, black cloth shoes",
+  "palette": [
+   [
+    "lacquer night",
+    "#23202b"
+   ],
+   [
+    "apricot",
+    "#f1ab6e"
+   ],
+   [
+    "celadon",
+    "#b3d1bb"
+   ]
+  ],
+  "kit": "a matched pair of slim, gently curved elven swords, one long and one short, with black lacquered scabbards and apricot silk grips",
+  "variant": "long and short sword",
+  "work": "Negotiation: brokers supply contracts and trade terms for the company"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-3",
+  "name": "Elf two-longsword veteran",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A weary elf who carries his own sword and his lost brother's into every battle.",
+  "personality": "weary, loyal, gentle, steadfast",
+  "expression": "a tired, distant look with a faint sad softness",
+  "face": "a ruggedly handsome adult elf face with fair skin, long pointed ears, ash-blond hair worn long and loose past the shoulders, sad blue eyes with faint shadows beneath, low straight brows, a strong nose, ash-blond stubble over a square jaw",
+  "body": "hunk",
+  "bodyText": "tall, muscular hunk build with broad shoulders, a full firm chest, defined abs and thick sword arms, fair skin",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-sided cutaway gambeson",
+  "clothes": "faded campaign-blue quilted gambeson with one long sleeve, cut away down the other side to bare the whole shoulder, half the chest and the muscled flank, worn brass buckles along the cut edge, two brown leather sword belts with worn brass fittings crossed at the hips, fitted cloud-grey wool trousers, scuffed brown riding boots",
+  "palette": [
+   [
+    "campaign blue",
+    "#47618a"
+   ],
+   [
+    "worn brass",
+    "#a8894c"
+   ],
+   [
+    "cloud grey",
+    "#c5c8c9"
+   ]
+  ],
+  "kit": "two mismatched longswords, one with a plain straight steel crossguard, the other with a worn brass leaf-shaped guard and a blue leather grip",
+  "variant": "mismatched longswords",
+  "work": "Crafting: shapes axe handles, buckets and planks in the woodshop"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-4",
+  "name": "Elf twin-sabre trainee",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A keen elf trainee who swings two short sabres clumsily now and better every week.",
+  "personality": "keen, honest, stubborn, good-natured",
+  "expression": "a bright, determined look with a small eager smile",
+  "face": "a fresh, handsome young adult elf face with golden skin, long pointed ears, light orange hair cut short and fluffy, round-cornered determined green eyes, thick orange brows, a straight short nose, a firm clean-shaven jaw and a wide mouth",
+  "body": "hunk",
+  "bodyText": "compact, muscular hunk build with square shoulders, a solid chest, strong arms and sturdy thighs, golden skin",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "light leather cuirass",
+  "clothes": "light chestnut-leather cuirass with brass-yellow edging and brass studs, buckled snugly at the sides over a brass-yellow padded shirt with puffed quilted sleeves, a single chestnut-and-brass guard strapped on one forearm, fitted sky-white breeches, short chestnut boots with folded cuffs",
+  "palette": [
+   [
+    "brass yellow",
+    "#e0b73c"
+   ],
+   [
+    "chestnut leather",
+    "#7e4527"
+   ],
+   [
+    "sky white",
+    "#e8f1f6"
+   ]
+  ],
+  "kit": "two short, broad practice sabres with blunted steel blades and plain brass knuckle guards",
+  "variant": "short practice sabres",
+  "work": "Mining: breaks ore and loads the carts at the company mine"
+ }
+]

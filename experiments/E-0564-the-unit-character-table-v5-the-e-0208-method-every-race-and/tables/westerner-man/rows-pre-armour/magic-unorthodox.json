@@ -1,0 +1,162 @@
+[
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-1",
+  "name": "European battle chocolatier",
+  "archetypeFamily": "foodie",
+  "twist": "A merry European chocolatier whose enchanted sweets explode, shield or heal, and always taste wonderful.",
+  "personality": "merry, generous, warm, proud of his sweets",
+  "expression": "a broad, delighted smile with bright eyes",
+  "face": "a handsome European face, fair rosy skin, light brown round curls falling over the forehead, a small neatly curled moustache, bright blue eyes, a rounded nose, full cheeks over a strong wide jaw, deep smile lines",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick arms and heavy shoulders, fair rosy skin",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "confectioner's coat",
+  "clothes": "a wide knee-length cocoa-brown confectioner's coat with two rows of raspberry buttons, loose over his round belly, layered cream ruffles at the throat and cuffs, a soft puffed cream cap with a raspberry band, loose cocoa-brown trousers, cream stockings and brown buckled shoes",
+  "palette": [
+   [
+    "chocolate",
+    "#5b3524"
+   ],
+   [
+    "ruffle cream",
+    "#fbeed6"
+   ],
+   [
+    "raspberry",
+    "#d93a68"
+   ]
+  ],
+  "kit": "an open sweet box of glowing enchanted bonbons that burst into raspberry sparks, with silver sweet tongs",
+  "variant": "exploding bonbons",
+  "work": "Cooking: makes the puddings, cakes and sweets in the kitchen for the mess hall",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-2",
+  "name": "Roman mosaic mage",
+  "archetypeFamily": "craftsman",
+  "twist": "A patient Roman mosaic maker whose floating coloured tiles lock together into walls and beasts.",
+  "personality": "patient, steady, exacting, quietly proud",
+  "expression": "a calm, focused look with a faint satisfied smile",
+  "face": "a handsome Roman face, fair skin, short dark brown curls, a neat short beard along a square jaw, steady hazel eyes under thick straight brows, a high-bridged Roman nose",
+  "body": "bara",
+  "bodyText": "huge sculpted build, broad chest and sculpted abs, very thick forearms, fair skin on the arms and neck",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted work tunic straining over the chest and arms",
+  "clothes": "a fitted tile-green work tunic stretched over his chest and upper arms, sleeves pushed up to bare his forearms, a gold mosaic-patterned border at the collar and hem, a wide brown belt with a gold-studded tile pouch at the hip, close glass-purple trousers and soft brown leather ankle boots",
+  "palette": [
+   [
+    "tile green",
+    "#1f9e6e"
+   ],
+   [
+    "tessera gold",
+    "#dba93a"
+   ],
+   [
+    "glass purple",
+    "#6b2f8f"
+   ]
+  ],
+  "kit": "a stream of small floating glass and gold mosaic tiles that lock together into a shield wall or a lion, with a mosaic hammer",
+  "variant": "floating mosaic tiles",
+  "work": "Tailoring: weaves patterned rugs and blankets at the loom in the tailor's workshop",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-3",
+  "name": "European stage illusionist",
+  "archetypeFamily": "sly rogue",
+  "twist": "A nimble European illusionist who pulls fire, doves and keys from his sleeves and winks.",
+  "personality": "sly, nimble, charming, confident",
+  "expression": "a playful wink and a crooked smile",
+  "face": "a handsome European face, fair skin, slick black waves combed back with one lock loose at the temple, a thin black moustache, lively green eyes, one arched brow, high cheekbones, a narrow straight nose and a cleft chin",
+  "body": "hunk",
+  "bodyText": "athletic muscular build, broad shoulders, firm chest, trim waist, fair skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "costume",
+  "clothingSubtype": "stage magician",
+  "clothes": "a sharply cut conjurer's tailcoat in deep navy, scattered with embroidered yellow stars and lined in yellow silk, over a fitted scarlet waistcoat and white shirt with a navy silk cravat, slim navy trousers, white gloves, polished black shoes and a low-crowned navy top hat with a scarlet band",
+  "palette": [
+   [
+    "conjurer navy",
+    "#1b2160"
+   ],
+   [
+    "star yellow",
+    "#fadf72"
+   ],
+   [
+    "waistcoat scarlet",
+    "#d92b2b"
+   ]
+  ],
+  "kit": "a long chain of enchanted knotted silks in scarlet and yellow, tipped with small flames, with two white doves",
+  "variant": "conjurer's silks, doves",
+  "work": "Negotiation: sells silks and curios at the trading post and wins good prices from merchants",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-4",
+  "name": "European chess mage",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A pleasant European chess master whose living chessmen follow plans he made long ago.",
+  "personality": "pleasant, calculating, patient, secretive",
+  "expression": "a mild, knowing smile with half-lowered eyes",
+  "face": "a refined European face, fair skin, long straight ash-brown hair half pinned up with a plain rosewood hairpin and falling past the shoulders, narrow grey eyes, fine arched brows, a long slim nose, a clean-shaven pointed chin",
+  "body": "lean",
+  "bodyText": "lean, toned build, long limbs, defined collarbones and slim strong hands, fair skin",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "panelled scholar's robe",
+  "clothes": "a long loose hanfu-style scholar's robe in alternating boxwood-yellow and dark rosewood-red panels, wide sleeves with a chequered border, crossed collar closed high over a white under-robe, a broad celadon silk belt with a celadon cord, and flat black cloth boots",
+  "palette": [
+   [
+    "boxwood",
+    "#e0bd72"
+   ],
+   [
+    "rosewood",
+    "#7d3030"
+   ],
+   [
+    "celadon",
+    "#a8cdb9"
+   ]
+  ],
+  "kit": "a folding wooden chessboard and a small troop of knee-high living chessmen in carved boxwood and rosewood, led by a horse-headed knight",
+  "variant": "living chessmen",
+  "work": "Roguery: a courtier in the Salon who charms guests with games and clever conversation",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "eastern"
+ }
+]
