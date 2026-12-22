@@ -5,6 +5,7 @@
   rewrite       write again for the men whose head changed
   trex          the other dinosaurs become dragons again
   horns, lines  every odd pair of horns made natural, then the lines written again
+  snouts, snoutlines merc|thrall   only the hooked snouts and the fossil digger's change, varied
   save          into the table's rows and E-0620's batches
   count         the shares, from the plan"""
 import collections, concurrent.futures as cf, glob, json, os, re, sys
@@ -17,7 +18,7 @@ GUIDE = '''A guide, close to it rather than exact, out of every 100 men:
 - Horns: one matched pair of a natural shape in ONE clean curve, never weird: swept back (about half, from short to very long), ram curls, ibex or gazelle horns rising and arching back, bull horns curving out and up, a few stag antlers, a few with one tip snapped. They differ by thickness, length, ridges, polish, colour and tips.
 - Crown: about half bare and smooth. The others: a row of spines, a tall sail, overlapping bony plates, a knobbly ridge, a soft feathery crest (two or three). A man marked HAIR keeps his hair, and nothing else goes on his crown.
 - Sides of the head: about 75 bare and smooth, with no ears at all. About 10 small pointed scaled ears, about 10 spikes or a bony guard on the cheeks, at most 5 fins or frills, only for a man of water, wind or soft manners.
-- Snout: short and broad, long and narrow, wedge-shaped like a viper's, heavy and square like a crocodile's, hooked at the tip like a hawk's beak, straight and noble like a horse's. None for more than 30.
+- Snout: varied, as given: square like a crocodile's, broad and rounded like a lizard's, short and blunt, long and straight, narrow. Never hooked, never a beak.
 - Jaw: about half plain. The others: a beard of short spines, long trailing whiskers, two lower fangs that show over the lip, a jagged jawline, a heavy chin.
 - Scales: about a third have a pattern in the colours he already has: bands, spots, stripes, a dark mask round the eyes, a pale blaze down the snout, plates like armour, a crackle like dry earth.'''
 def plan(k):
@@ -141,6 +142,32 @@ Reply with one JSON object per man who changes, each on one line: {{"id", "horns
 def lines():
     global ONLY
     for k in A[2:] or ('merc', 'thrall'): ONLY = set(json.load(open(f'{H}/raw/horns-changed-{k}.json'))); write(k, 'horns')
+BEAK = r"hook|beak|hawk|eagle|raptor|falcon"
+def snouts():
+    """the designer, 2026-12-23: "tonic brewer snout looks like beak, beak is bacd", "fossil digger snout is very weird too", "vary the snout to some extent", "the other snouts are fine too, im pointing the ones that are not fine": only the hooked snouts and the fossil digger's change"""
+    def one(k):
+        Z = json.load(open(f'{H}/plan-{k}.json')); D = [z for z in Z if z['horns'] != 'no horns']
+        bad = [z['id'] for z in D if z['id'] not in KEEP and (re.search(BEAK, z['snout'], re.I) or z['id'] == 'thrall-lore-1')]
+        s = f'''You are the character designer of {P.WORLD}. Below are the snouts of {len(D)} grown dragonkin men, handsome anthro dragons, with their builds. Most are good and stay. The men marked CHANGE have a hooked snout, which is drawn as a bird's beak, or one that came out odd.
+Give each of them a new snout that suits him and his build, and keep them varied, no kind on more than a quarter of them: massive and square like a crocodile's; broad and rounded like a big lizard's; short, broad and blunt; long, straight and strong; deep and heavy-jawed; medium and smooth; slim and straight on a lighter man. Keep what is good in his old one (long, short, heavy, slim) and drop the hook. Never hooked, beaked, or like a bird's.
+Reply with one JSON object per man marked CHANGE, in this order, each on one line: {{"id", "snout": 3 to 7 words}}.'''
+        m = '\n'.join(f"{z['id']} | {R[z['id']]['name']} | {R[z['id']]['body']} | {z['snout']}{' | CHANGE' if z['id'] in bad else ''}" for z in D)
+        def go():
+            r = [json.loads(q.rstrip(',')) for q in re.findall(r'^\s*(\{.*\},?)\s*$', P.ask(s, m, effort='medium', writes=False)[0], re.M)]; n = {x['id']: x['snout'] for x in r}
+            assert set(bad) == set(n), (len(bad), len(n)); w_ = [h for h in n.values() if re.search(BEAK, h, re.I)]; assert not w_, w_[:5]; return n
+        n = P.tries(go, f'snouts {k} {len(bad)}')
+        for z in Z:
+            if z['id'] in n: z['snout'] = n[z['id']]
+        json.dump(Z, open(f'{H}/plan-{k}.json', 'w'), indent=0, ensure_ascii=False); E_ = json.load(open(f'{H}/extras-{k}.json'))
+        for x in E_:
+            if x['id'] in n and x['head']: x['head']['snout'] = n[x['id']]
+        json.dump(E_, open(f'{H}/extras-{k}.json', 'w'), indent=0, ensure_ascii=False); c = f'{H}/raw/snouts-changed-{k}.json'; json.dump(sorted(set(n) | set(json.load(open(c)) if os.path.exists(c) else [])), open(c, 'w'))
+        print(k, 'changed', len(n), 'of', len(D), '|', sum(bool(re.search('square|croc|heavy|massive|deep', z['snout'])) for z in D), 'heavy now |', ' / '.join(n.values()), flush=True)
+        json.dump([dict(id=z['id'], face=R[z['id']]['face'], look=L[k][z['id']]['look'].split('; wings: ')[0], faces=L[k][z['id']]['faces']) for z in Z], open(f'{H}/written-{k}.json', 'w'), indent=0, ensure_ascii=False)
+    one(A[2])
+def snoutlines():
+    global ONLY
+    k = A[2]; ONLY = set(json.load(open(f'{H}/raw/snouts-changed-{k}.json'))); write(k, 'beak')
 def rewrite():
     global ONLY
     for k in ('merc', 'thrall'):

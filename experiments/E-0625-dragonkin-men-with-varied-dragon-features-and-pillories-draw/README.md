@@ -37,4 +37,6 @@ Page: claude.ai/artifact/EJSAbCG9azD3oMp97vBnQM, tab "Dragonkin men".
 
 **Then** ("the wall gun artilleryman has very weird horns, good otherwise", "in general dont make them have weird horns", "like the tonic brewer horns is also weird"): `heads.py horns|lines` gave 198 of 299 dragon men one natural matched pair (swept back, ram, ibex, bull, antlers, one snapped); `check.py` finds no odd pair left. Three drawn (`pilot-3.json`), horns as asked, two arms each. The artilleryman was refused by the image filter ("violence") and is held; the same pose had drawn before.
 
-Waiting for the designer's look at the three.
+The three are good ("esp. the iron buyer. that snout is what works"). **Then the snouts:** the brewer's was a beak (his text said "hawk-hooked") and the fossil digger's face was a man's (no prompt said the muzzle juts out). A first pass that would have changed 120 and more was stopped and undone ("the other snouts are fine too"). `heads.py snouts|snoutlines` changed 38; only the frost officer, who is liked, keeps a hooked one. `lips.py`: the six T-rex men, no teeth over a closed mouth. Six drawn (`pilot-4.json`). Checks by Haiku: `see.py head` saw teeth over closed lips in every read of the old T-rex and in none of the new three; it does **not** see a beak or a man-like face (tested on the two bad pictures), so `pair.py` compares old with new: the fossil digger's old face the more human in 6 of 6, the brewer's old snout the more beak-like in 4 of 6.
+
+Waiting for the designer's look at the six.

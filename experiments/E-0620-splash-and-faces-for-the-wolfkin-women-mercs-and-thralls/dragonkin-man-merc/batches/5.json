@@ -29,7 +29,7 @@
   "place": "At sunny noon, in a narrow plaster alley with washing lines and flower pots.",
   "out": "a sleeveless crimson leather jerkin with steel studs, buckled shut, brown bolt loops across the chest, a loose teal scarf, ripped teal wool trunks, plain brown belt, brown thigh-high leather boots",
   "kit": "a stocky crossbow with two stacked steel bows",
-  "look": "dark swept-back horns, left one gold-cuffed, smooth head with no ears, short hooked snout, one fang, brick-red scales, charcoal jaw, crimson mohawk, yellow eyes; wings: broad brick-red leathery bat wings spread boldly wide behind him",
+  "look": "dark swept-back horns, left one gold-cuffed, smooth head with no ears, short blunt snout, one fang, brick-red scales, charcoal jaw, crimson mohawk, yellow eyes; wings: broad brick-red leathery bat wings spread boldly wide behind him",
   "faces": [
    "posing like his poster, mock scowl",
    "snorting, cheeks bursting, eyes watering",
@@ -181,7 +181,7 @@
   "place": "In a grey, windy dawn, in a hillside graveyard with crooked wooden markers.",
   "out": "a sleeveless raven-grey wool tunic patched with darker grey, open sides loosely tied with cord, a thorn-brown braided briar belt, loose moss-green trousers, muddy brown boots",
   "kit": "a smoky black crow spirit, a short worn spade",
-  "look": "rough strong bark-brown stag antlers, evenly matched, broad crow-like hooked beak, short jaw spines, smooth head with no ears, matt raven-grey scales, tan throat, no hair, burning orange eyes",
+  "look": "rough strong bark-brown stag antlers, evenly matched, short jaw spines, smooth head with no ears, broad rounded lizard-like snout, matt raven-grey scales, tan throat, no hair, burning orange eyes",
   "faces": [
    "chewing his cheek, one eye skyward",
    "a croaking laugh, tongue out sideways",
@@ -219,7 +219,7 @@
   "place": "At a blazing red sunset, in a shallow river ford littered with broken shields.",
   "out": "a shaggy brown boar-hide pelt over one shoulder, a hide strap across his bare scaled chest, hide wrist wraps, a tusk-studded hide belt, short war-purple wool loincloth, shaggy brown shin wraps",
   "kit": "a huge double-headed grey stone axe with a wooden haft",
-  "look": "massive rough bison horns curving out and up, bared lower fangs, smooth head with no ears, thick hook-tipped snout, dark orange scales, tan cheek stripes, long red braided mane, green eyes",
+  "look": "massive rough bison horns curving out and up, bared lower fangs, smooth head with no ears, square crocodile-like snout, dark orange scales, tan cheek stripes, long red braided mane, green eyes",
   "faces": [
    "wild eyes, lopsided fanged grin",
    "howling at the sky, eyes shut",
@@ -238,7 +238,7 @@
   "place": "On a dim, foggy morning, in a brick alchemy cellar with herb bundles and kettles.",
   "out": "a stained teal sleeveless smock with a high buttoned throat, a keyhole baring his scaled chest, acid-yellow stitching, a black-brown leather belt, straight black-brown trousers, sturdy ankle boots",
   "kit": "a long-necked glass retort of bright yellow tonic",
-  "look": "strong dark teal horns smoothly swept back, short teal crown spines, smooth head with no ears, narrow hawk-hooked snout, dark teal scales, jagged yellow jaw, no hair, acid-yellow eyes",
+  "look": "strong dark teal horns smoothly swept back, short teal crown spines, smooth head with no ears, deep, blunt, square snout, dark teal scales, jagged yellow jaw, no hair, acid-yellow eyes",
   "faces": [
    "a curled, scornful lip",
    "a reluctant, hidden smile",
@@ -253,16 +253,16 @@
   "shape": "lie",
   "low": true,
   "eyes": "viewer",
-  "pose": "He lies back against an enormous sleeping bear, one arm over its muzzle, his still, heavy stare on the viewer, fangs just showing.",
+  "pose": "He lies back against an enormous sleeping bear, one arm over its muzzle, his still, heavy stare on the viewer, mouth closed.",
   "place": "In warm late-afternoon light, in a straw-strewn stone bear den with iron bars.",
   "out": "thick raw-umber leather plates, closed armour shut over chest and belly, heavy shoulder guards linked by blue-steel chains, umber gauntlets with yellow straps, padded umber hide trousers, iron-toed boots",
   "kit": "a sleeping brown bear, a blue-steel chain lead",
-  "look": "tyrannosaurus rex head with a massive deep snout and big teeth, no horns, smooth head with no ears, dark brown scales, red-tan lower jaw, no hair, small red eyes",
+  "look": "tyrannosaurus rex head with a massive deep snout, firm scaly lips that cover his teeth when his mouth is closed, no horns, smooth head with no ears, dark brown scales, red-tan lower jaw, no hair, small red eyes",
   "faces": [
    "lips pushed out, chuffing like bears",
-   "eyes half shut, slowly licking lips",
-   "whispering, lips barely clearing long fangs",
-   "head low, sniffing, upper lip curled"
+   "eyes half shut, small closed-mouth smile",
+   "growling, jaws open, brows low",
+   "head low, sniffing, eyes wide"
   ]
  },
  {
@@ -295,7 +295,7 @@
   "place": "At a bright festival noon, at an open carving stall under striped awnings.",
   "out": "a short vermilion carver's coat with wide elbow sleeves and ink-blue lining, open over his bare scaled chest, a gold waist cord, full-length ink-blue trousers with gold stripes, soft vermilion shoes",
   "kit": "curved wood chisels and a half-painted wooden festival mask",
-  "look": "tall curved horns with gold rings, three gold-tipped cheek spikes, long hawk-hooked snout, glossy scarlet scales, golden mask pattern round gold eyes lined dark blue, golden jaw, no hair",
+  "look": "tall curved horns with gold rings, three gold-tipped cheek spikes, long bold straight snout, glossy scarlet scales, golden mask pattern round gold eyes lined dark blue, golden jaw, no hair",
   "faces": [
    "grand sidelong glance, lips pursed",
    "bowing low, grinning up through lashes",
@@ -390,7 +390,7 @@
   "place": "Long after midnight, in a small oak-panelled parlour beside a low, dying fire.",
   "out": "a dusty-rose brocade waistcoat buttoned snug over chest and belly, a fitted chocolate wool tailcoat with satin lapels, long sleeves, white cuffs, a sky-blue silk cravat, close chocolate trousers, polished brown buckle shoes",
   "kit": "a crystal decanter of golden wine, two crystal goblets",
-  "look": "dark chocolate ram horns in full spirals, short cream chin spines, smooth head with no ears, plump softly hooked snout, glossy metallic bronze scales, cream throat, no hair, kind amber eyes",
+  "look": "dark chocolate ram horns in full spirals, short cream chin spines, smooth head with no ears, short plump blunt snout, glossy metallic bronze scales, cream throat, no hair, kind amber eyes",
   "faces": [
    "head tipped back, eyes warmly half-shut",
    "cheeks wine-pink, humming through closed lips",

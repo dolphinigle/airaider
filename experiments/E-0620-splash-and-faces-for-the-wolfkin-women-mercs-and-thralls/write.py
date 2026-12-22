@@ -111,6 +111,7 @@ def prompts(ids):
         if T == 'dragonkin-man':  # a dinosaur-headed man is introduced as that dinosaur: called "an anthro dragon" he was drawn a plain lizard (E-0625)
             d = re.search(r'tyrannosaurus(?: rex)?|(?:veloci)?raptor|allosaurus|giganotosaurus|carnotaurus|spinosaurus', L[i]['look'], re.I)
             if d: n = {'tyrannosaurus': 'tyrannosaurus rex', 'raptor': 'velociraptor'}.get(d.group(0).lower(), d.group(0).lower()); assert p.count('a fully scaled anthro dragon') == 2; p = p.replace('a fully scaled anthro dragon', f"a fully scaled anthro {n}, a dinosaur man", 1).replace('a fully scaled anthro dragon', f'a fully scaled anthro {n}').replace('a thick dragon tail', 'a thick dinosaur tail')
+            a = 'the skin never shows.'; assert p.count(a) == 1, i; p = p.replace(a, a + " His head is a beast's head: a full, heavy muzzle juts out well in front of his eyes.")  # one was drawn with a man's flat face (the designer, 2026-12-23, E-0625)
         open(f'{O}/prompts/{i}.txt', 'w').write(p)
 def noears(s): return ', '.join(c for c in s.rstrip('.').split(', ') if not re.search(r'\bears\b', c)) if RACE == 'elf' else s
 def ears():

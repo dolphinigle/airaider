@@ -1,8 +1,8 @@
 [
 {
 "id": "alchemy-1",
-"face": "a handsome adult dragonkin face with dark teal scales and a lean, hard, jagged yellow lower jaw and throat, a narrow snout hooked like a hawk's beak with bared curved teeth, heavy brow ridges, strong dark teal horns, smoothly swept back, a row of short dark teal spines, smooth sides to his head, no ears, narrow acid-yellow eyes; no head hair, smooth scales over his crown",
-"look": "strong dark teal horns smoothly swept back, short teal crown spines, smooth head with no ears, narrow hawk-hooked snout, dark teal scales, jagged yellow jaw, no hair, acid-yellow eyes",
+"face": "a handsome adult dragonkin face with dark teal scales and a lean, hard, jagged yellow lower jaw and throat, a deep, blunt, square snout, heavy brow ridges, strong dark teal horns, smoothly swept back, a row of short dark teal spines, smooth sides to his head, no ears, narrow acid-yellow eyes; no head hair, smooth scales over his crown",
+"look": "strong dark teal horns smoothly swept back, short teal crown spines, smooth head with no ears, deep, blunt, square snout, dark teal scales, jagged yellow jaw, no hair, acid-yellow eyes",
 "faces": [
 "a curled, scornful lip",
 "a reluctant, hidden smile",
@@ -56,8 +56,8 @@
 },
 {
 "id": "animal-companion-1",
-"face": "a handsome adult dragonkin with matt drab-green scales striped darker, a lighter tan jaw and throat, a lean snout hooked like a hawk's beak with fine curved teeth, a narrow, firm jaw, low flat brow ridges, long matt dark horns swept back to pale tips, smooth sides to his head, no ears, narrow grey eyes; no head hair: a short, dark, soft feathery crest over his crown",
-"look": "long dark horns swept back, pale tips, short dark feathery crest, smooth head with no ears, lean hawk-hooked snout, drab-green scales with darker stripes, tan jaw, no hair, grey eyes",
+"face": "a handsome adult dragonkin with matt drab-green scales striped darker, a lighter tan jaw and throat, a lean, slim, straight snout with fine curved teeth, a narrow, firm jaw, low flat brow ridges, long matt dark horns swept back to pale tips, smooth sides to his head, no ears, narrow grey eyes; no head hair: a short, dark, soft feathery crest over his crown",
+"look": "long dark horns swept back, pale tips, short dark feathery crest, smooth head with no ears, lean straight snout, drab-green scales with darker stripes, tan jaw, no hair, grey eyes",
 "faces": [
 "a level, measuring stare",
 "one mouth corner barely lifted",
@@ -144,13 +144,13 @@
 },
 {
 "id": "animal-handling-5",
-"face": "an imposing tyrannosaurus rex-headed dragonkin face with rough dark brown scales, a huge, heavy, square red-tan lower jaw and throat, a massive, deep snout with big teeth just showing, a deep brow, no horns, smooth sides to his head, no ears, and small red eyes; no head hair: a low ridge of thick knobbly scales over his crown",
-"look": "tyrannosaurus rex head with a massive deep snout and big teeth, no horns, smooth head with no ears, dark brown scales, red-tan lower jaw, no hair, small red eyes",
+"face": "an imposing tyrannosaurus rex-headed dragonkin face with rough dark brown scales, a huge, heavy, square red-tan lower jaw and throat, a massive, deep snout, firm scaly lips that cover his teeth when his mouth is closed, a deep brow, no horns, smooth sides to his head, no ears, and small red eyes; no head hair: a low ridge of thick knobbly scales over his crown",
+"look": "tyrannosaurus rex head with a massive deep snout, firm scaly lips that cover his teeth when his mouth is closed, no horns, smooth head with no ears, dark brown scales, red-tan lower jaw, no hair, small red eyes",
 "faces": [
 "lips pushed out, chuffing like bears",
-"eyes half shut, slowly licking lips",
-"whispering, lips barely clearing long fangs",
-"head low, sniffing, upper lip curled"
+"eyes half shut, small closed-mouth smile",
+"growling, jaws open, brows low",
+"head low, sniffing, eyes wide"
 ]
 },
 {
@@ -167,7 +167,7 @@
 {
 "id": "artistry-2",
 "face": "a fine-boned adult anthro dragon face with glossy pearl-white scales and a soft gold throat, a long, slender, narrow snout, long fine gazelle horns the colour of old ivory, arching back, smooth sides to his head, no ears, a waist-long pale green mane flowing from his crown and between the horns, narrow cool jade eyes with long lashes",
-"look": "long swept-back old-ivory gazelle horns, smooth head with no ears, slender snout, pearl-white scales, gold throat, long pale-green mane, jade eyes; wings: long slender pearl-white wings folded, trailing softly behind him",
+"look": "long swept-back old-ivory gazelle horns, smooth head with no ears, slender snout, pearl-white scales, gold throat, long pale-green mane, jade eyes",
 "faces": [
 "a cool, lowered gaze",
 "a wistful, fleeting smile",
@@ -188,19 +188,19 @@
 },
 {
 "id": "artistry-4",
-"face": "a fearsome, ruggedly handsome adult tyrannosaurus rex-headed dragonkin face with jet-black matt scales and a blood-red throat, a massive square snout with huge bared teeth, an immense jaw with two lower fangs showing, no horns, heavy brows, smooth sides to his head, no ears, no head hair: a low ridge of jagged black scales over his crown, glowing red eyes",
-"look": "tyrannosaurus rex head with a massive square snout, huge bared teeth, no horns, smooth head with no ears, jet-black matt scales, blood-red throat, no hair, glowing red eyes",
+"face": "a fearsome, ruggedly handsome adult tyrannosaurus rex-headed dragonkin face with jet-black matt scales and a blood-red throat, a massive square snout, firm scaly lips that cover his teeth when his mouth is closed, an immense jaw, no horns, heavy brows, smooth sides to his head, no ears, no head hair: a low ridge of jagged black scales over his crown, glowing red eyes",
+"look": "tyrannosaurus rex head with a massive square snout, firm scaly lips that cover his teeth when his mouth is closed, no horns, smooth head with no ears, jet-black matt scales, blood-red throat, no hair, glowing red eyes",
 "faces": [
 "scowling, lips rounded in soft hum",
 "eyes closed, crooning, brows melting",
-"silent hushing snarl, fangs behind lips",
+"silent hushing glare, lips pressed shut",
 "voice cracked, mouth snapped shut, blushing"
 ]
 },
 {
 "id": "artistry-5",
-"face": "a roguishly handsome adult anthro dragon face with glossy violet scales, a dark plum-black lower jaw and plum-black flame licks on the cheeks, a lean snout with a slightly hooked tip, swept-back dark horns set with steel studs, smooth sides to his head, no ears, purple hair shaved close at the sides and falling long to one side of his crown, mocking yellow eyes with slit pupils",
-"look": "swept-back dark horns with steel studs, plum-black lower jaw and cheek flames, smooth head with no ears, lean slightly hooked snout, glossy violet scales, long purple side-swept hair, yellow slit-pupilled eyes",
+"face": "a roguishly handsome adult anthro dragon face with glossy violet scales, a dark plum-black lower jaw and plum-black flame licks on the cheeks, a lean, smooth, medium snout, swept-back dark horns set with steel studs, smooth sides to his head, no ears, purple hair shaved close at the sides and falling long to one side of his crown, mocking yellow eyes with slit pupils",
+"look": "swept-back dark horns with steel studs, plum-black lower jaw and cheek flames, smooth head with no ears, lean smooth snout, glossy violet scales, long purple side-swept hair, yellow slit-pupilled eyes",
 "faces": [
 "a crooked, one-fanged sneer",
 "a wild grin, tongue out",
@@ -222,7 +222,7 @@
 {
 "id": "athletics-2",
 "face": "a lean, sharp viper-like wedge of a dragon snout in glossy black scales with an ash-grey lower jaw and throat, ash-grey stripes across the cheeks, thick red horns swept back from rough ridged bases, a spiky red mohawk crest of hair running between them, smooth sides to his head, no ears, angular brow ridges, narrow bright yellow eyes",
-"look": "thick red swept-back horns, smooth head with no ears, ash-grey cheek stripes, viper-like snout, black scales, spiky red mohawk, yellow eyes; wings: jagged glossy black bat wings spread wide behind him",
+"look": "thick red swept-back horns, smooth head with no ears, ash-grey cheek stripes, viper-like snout, black scales, spiky red mohawk, yellow eyes",
 "faces": [
 "a narrow-eyed, daring look",
 "a crooked, fanged smirk",
@@ -321,7 +321,7 @@
 {
 "id": "bow-2",
 "face": "a strong, square-jawed adult dragon's face with a broad, straight, noble snout, matt red-bronze scales and a sand-coloured muzzle underside and throat; thick bronze-brown ram horns, each in one ridged curl; smooth sides to his head, no ears; a low ridge of brow scales; no head hair: overlapping bony plates like a helmet over his crown between the horns; alert clear blue eyes",
-"look": "curled bronze-brown ram horns, bony-plated crown, smooth head with no ears, broad snout, red-bronze scales, sand throat, no hair, blue eyes; wings: sturdy red-bronze leathery wings folded tight behind his shoulders",
+"look": "curled bronze-brown ram horns, bony-plated crown, smooth head with no ears, broad snout, red-bronze scales, sand throat, no hair, blue eyes",
 "faces": [
 "attentive, chin level, mouth firm",
 "a courteous, warm small smile",
@@ -342,8 +342,8 @@
 },
 {
 "id": "bow-4",
-"face": "a handsome adult dragon's face with a long snout and a drooping hooked tip, glossy sandy-gold scales and a cream lower jaw and throat, short smooth brown horns gently swept back, smooth sides to his head, no ears, a relaxed jaw with one small fang showing at the corner; untidy honey-brown hair growing from his crown and gathered in a loose low tail behind the horns, a few strands falling across his brow; heavy-lidded warm amber eyes with slit pupils",
-"look": "short smooth brown horns gently swept back, smooth head with no ears, long snout with drooping hooked tip, sandy-gold scales, cream jaw, untidy honey-brown hair in low tail, heavy-lidded amber eyes",
+"face": "a handsome adult dragon's face with a long, straight snout of an easy breadth, glossy sandy-gold scales and a cream lower jaw and throat, short smooth brown horns gently swept back, smooth sides to his head, no ears, a relaxed jaw with one small fang showing at the corner; untidy honey-brown hair growing from his crown and gathered in a loose low tail behind the horns, a few strands falling across his brow; heavy-lidded warm amber eyes with slit pupils",
+"look": "short smooth brown horns gently swept back, smooth head with no ears, long straight broad snout, sandy-gold scales, cream jaw, untidy honey-brown hair in low tail, heavy-lidded amber eyes",
 "faces": [
 "a drowsy, heavy-lidded look",
 "a lopsided, one-fanged half-smile",
@@ -397,8 +397,8 @@
 },
 {
 "id": "cooking-5",
-"face": "a tyrannosaurus rex-headed dragonkin face with smooth polished navy scales and a pearl lower jaw and throat; a broad, noble snout with big clean teeth, full cheeks over a strong jaw, level, dignified brows; no horns, smooth sides to his head, no ears; no head hair: smooth scales over his crown; calm grey eyes",
-"look": "tyrannosaurus rex head with a broad noble snout, big clean teeth, no horns, smooth head with no ears, smooth navy scales, pearl lower jaw and throat, no hair, calm grey eyes",
+"face": "a tyrannosaurus rex-headed dragonkin face with smooth polished navy scales and a pearl lower jaw and throat; a broad, noble snout, firm scaly lips that cover his teeth when his mouth is closed, full cheeks over a strong jaw, level, dignified brows; no horns, smooth sides to his head, no ears; no head hair: smooth scales over his crown; calm grey eyes",
+"look": "tyrannosaurus rex head with a broad noble snout, firm scaly lips that cover his teeth when his mouth is closed, no horns, smooth head with no ears, smooth navy scales, pearl lower jaw and throat, no hair, calm grey eyes",
 "faces": [
 "a composed, attentive look",
 "a gracious, warm-cheeked smile",
@@ -430,8 +430,8 @@
 },
 {
 "id": "crafting-3",
-"face": "glossy scarlet scales with a golden jaw and throat, a long snout with a dramatic hawk-like hook, three gold-tipped cheek spikes, a golden mask pattern round bright gold eyes lined in dark blue paint, tall curved horns ringed with gold bands, no head hair: gleaming smooth scarlet scales over his crown",
-"look": "tall curved horns with gold rings, three gold-tipped cheek spikes, long hawk-hooked snout, glossy scarlet scales, golden mask pattern round gold eyes lined dark blue, golden jaw, no hair",
+"face": "glossy scarlet scales with a golden jaw and throat, a long, bold, dramatically straight snout, three gold-tipped cheek spikes, a golden mask pattern round bright gold eyes lined in dark blue paint, tall curved horns ringed with gold bands, no head hair: gleaming smooth scarlet scales over his crown",
+"look": "tall curved horns with gold rings, three gold-tipped cheek spikes, long bold straight snout, glossy scarlet scales, golden mask pattern round gold eyes lined dark blue, golden jaw, no hair",
 "faces": [
 "grand sidelong glance, lips pursed",
 "bowing low, grinning up through lashes",
@@ -453,7 +453,7 @@
 {
 "id": "crafting-5",
 "face": "glossy indigo scales with a lilac jaw and throat, a narrow, refined, viper-like wedge of a snout, fine angular brow ridges, cool violet eyes, thin ringed antelope horns, rising and arching back, smooth sides to his head, no ears, silver hair growing from his crown and slicked straight back between the horns",
-"look": "thin back-arching ringed antelope horns, smooth head with no ears, viper-like snout, indigo scales, lilac throat, silver hair, violet eyes; wings: small neat indigo leathery wings folded close against his back",
+"look": "thin back-arching ringed antelope horns, smooth head with no ears, viper-like snout, indigo scales, lilac throat, silver hair, violet eyes",
 "faces": [
 "a cool, appraising stare",
 "a tiny, grudging nod of approval",
@@ -474,8 +474,8 @@
 },
 {
 "id": "crossbow-2",
-"face": "an adult anthro dragon face with glossy brick-red scales and a charcoal lower jaw, a short, strong snout with a hooked tip and one fang showing in his grin, dark horns swept back with a wide gold cuff on the left one, smooth sides to his head, no ears, a messy crimson mohawk falling to one side, daring yellow eyes with slit pupils",
-"look": "dark swept-back horns, left one gold-cuffed, smooth head with no ears, short hooked snout, one fang, brick-red scales, charcoal jaw, crimson mohawk, yellow eyes; wings: broad brick-red bat wings spread wide",
+"face": "an adult anthro dragon face with glossy brick-red scales and a charcoal lower jaw, a short, broad, blunt, strong snout with one fang showing in his grin, dark horns swept back with a wide gold cuff on the left one, smooth sides to his head, no ears, a messy crimson mohawk falling to one side, daring yellow eyes with slit pupils",
+"look": "dark swept-back horns, left one gold-cuffed, smooth head with no ears, short blunt snout, one fang, brick-red scales, charcoal jaw, crimson mohawk, yellow eyes; wings: broad brick-red bat wings spread wide",
 "faces": [
 "posing like his poster, mock scowl",
 "snorting, cheeks bursting, eyes watering",
@@ -529,8 +529,8 @@
 },
 {
 "id": "dark-3",
-"face": "a striking adult dragon face with a long, strong snout with a hooked tip, glossy black scales, an ochre chin and throat, a narrow beard of ochre spines, high sharp cheek ridges, two great black ram horns, each in one polished curl, smooth sides to his head, no ears, no head hair, smooth scales over his crown, and burning pale eyes",
-"look": "curled black ram horns, ochre spine-beard, smooth head with no ears, hook-tipped snout, black scales, no hair, pale eyes; wings: vast night-black bat wings with ochre veins, spread wide behind him",
+"face": "a striking adult dragon face with a long, straight, strong, stern snout, glossy black scales, an ochre chin and throat, a narrow beard of ochre spines, high sharp cheek ridges, two great black ram horns, each in one polished curl, smooth sides to his head, no ears, no head hair, smooth scales over his crown, and burning pale eyes",
+"look": "curled black ram horns, ochre spine-beard, smooth head with no ears, long straight snout, black scales, no hair, pale eyes; wings: vast night-black bat wings with ochre veins, spread wide",
 "faces": [
 "eyes closed, smiling into the dark",
 "head back, laughing at the sky",
@@ -551,8 +551,8 @@
 },
 {
 "id": "doctor-1",
-"face": "a dragonkin with matt black-violet scales, a plum throat and heavy plum lower jaw, a long, heavy, fearsome snout hooked at the tip, two lower fangs over the lip, great black-violet horns, rising tall and curving back, smooth sides to his head, no ears, a deep ridged brow, piercing orange eyes; no head hair: a ridge of black-violet spines from brow to nape",
-"look": "great tall black-violet horns curving back, spines from brow to nape, long heavy hooked snout, two lower fangs, smooth head with no ears, black-violet scales, plum jaw, no hair, orange eyes",
+"face": "a dragonkin with matt black-violet scales, a plum throat and heavy plum lower jaw, a long, massive, fearsome snout, square like a crocodile's, two lower fangs over the lip, great black-violet horns, rising tall and curving back, smooth sides to his head, no ears, a deep ridged brow, piercing orange eyes; no head hair: a ridge of black-violet spines from brow to nape",
+"look": "tall black-violet horns curving back, spines from brow to nape, massive square crocodile-like snout, two lower fangs, smooth head with no ears, black-violet scales, plum jaw, no hair, orange eyes",
 "faces": [
 "cheeks round, breathing steam, brows knotted",
 "scowling harder, nostrils flared, chin wobbling",
@@ -585,7 +585,7 @@
 {
 "id": "doctor-4",
 "face": "matt graphite scales with a pale grey jaw and throat, a long, straight, narrow snout, high flat cheek ridges, thin polished horns in a clean backward sweep, smooth sides to his head, no ears, focused teal eyes; no head hair: smooth scales over his crown",
-"look": "thin polished swept-back horns, smooth head with no ears, long straight narrow snout, matt graphite scales, pale grey jaw, no hair, teal eyes; wings: small neat graphite leathery wings folded flat",
+"look": "thin polished swept-back horns, smooth head with no ears, long straight narrow snout, matt graphite scales, pale grey jaw, no hair, teal eyes",
 "faces": [
 "a steady, unblinking focus",
 "a brief, approving nod",
@@ -606,8 +606,8 @@
 },
 {
 "id": "draconic-1",
-"face": "an anthro dragon's face with matt blood-red scales and a paler bone-coloured jaw and throat, a long strong snout with a hooked tip, a heavy brow ridge, sharp cheek spines, towering horns swept up and back and carved with plain ritual grooves, no head hair: smooth scales over his crown between the horns, ecstatic bright gold eyes",
-"look": "towering swept-back horns carved with plain grooves, sharp cheek spines, long strong snout with hooked tip, matt blood-red scales, bone-coloured jaw and throat, no hair, bright gold eyes",
+"face": "an anthro dragon's face with matt blood-red scales and a paler bone-coloured jaw and throat, a long, strong, square-ended, crocodile-like snout, a heavy brow ridge, sharp cheek spines, towering horns swept up and back and carved with plain ritual grooves, no head hair: smooth scales over his crown between the horns, ecstatic bright gold eyes",
+"look": "towering swept-back horns carved with plain grooves, sharp cheek spines, long square-ended snout, matt blood-red scales, bone-coloured jaw, no hair, gold eyes; wings: huge blood-red leathery bat wings spread wide",
 "faces": [
 "a burning, unblinking gaze",
 "an ecstatic, bare-fanged smile",
@@ -705,8 +705,8 @@
 },
 {
 "id": "elemental-2",
-"face": "a rugged adult dragonkin face with matt mud-brown scales crackled darker like dry earth, a thick blue-grey lower jaw and throat with a beard of short blunt spines, a long, heavy snout with a hooked tip and jagged teeth, a deep crease between thick brow ridges, craggy brown ram horns in one thick curl each, a row of blunt brown spines, smooth sides to his head, no ears, no head hair: rough scales over his crown, annoyed clear blue eyes",
-"look": "craggy brown ram horns, one thick curl each, beard of short blunt spines, long hooked snout, smooth head with no ears, cracked mud-brown scales, blue-grey jaw, no hair, clear blue eyes",
+"face": "a rugged adult dragonkin face with matt mud-brown scales crackled darker like dry earth, a thick blue-grey lower jaw and throat with a beard of short blunt spines, a long, deep, heavy-jawed snout with jagged teeth, a deep crease between thick brow ridges, craggy brown ram horns in one thick curl each, a row of blunt brown spines, smooth sides to his head, no ears, no head hair: rough scales over his crown, annoyed clear blue eyes",
+"look": "craggy brown ram horns, one thick curl each, beard of short blunt spines, long deep snout, smooth head with no ears, cracked mud-brown scales, blue-grey jaw, no hair, clear blue eyes",
 "faces": [
 "snout up, muttering, eyes rolled skyward",
 "face turned away, secretly smiling",
@@ -815,8 +815,8 @@
 },
 {
 "id": "faith-4",
-"face": "a sleek, handsome adult anthro dragon's face with matt ink-blue scales, a pale grey-blue lower jaw and throat, a long elegant snout with a hooked tip, two long trailing whiskers, sharp cheek ridges, smooth charcoal horns sweeping low behind his head, smooth sides to his head, no ears, half-closed mauve eyes; no head hair: smooth scales over his crown",
-"look": "smooth charcoal horns sweeping low behind the head, two long trailing whiskers, smooth head with no ears, long elegant hook-tipped snout, matt ink-blue scales, pale grey-blue throat, no hair, mauve eyes",
+"face": "a sleek, handsome adult anthro dragon's face with matt ink-blue scales, a pale grey-blue lower jaw and throat, a long, straight, strong and elegant snout, two long trailing whiskers, sharp cheek ridges, smooth charcoal horns sweeping low behind his head, smooth sides to his head, no ears, half-closed mauve eyes; no head hair: smooth scales over his crown",
+"look": "smooth charcoal horns sweeping low behind the head, two long trailing whiskers, smooth head with no ears, long elegant straight snout, matt ink-blue scales, pale grey-blue throat, no hair, mauve eyes",
 "faces": [
 "half-closed eyes, perfectly at ease",
 "a faint, knowing smile",
@@ -860,7 +860,7 @@
 {
 "id": "fire-4",
 "face": "a noble, open adult dragon face with glossy sunrise-orange scales and a pale gold muzzle and throat; a straight, strong, noble snout; smooth sides to his head, no ears; tall ridged ibex horns arching back to yellow tips; no head hair: a low row of small gold spines over his crown; clear, confident blue eyes",
-"look": "arching yellow-tipped ibex horns, gold crown spines, smooth head with no ears, straight snout, sunrise-orange scales, no hair, blue eyes; wings: great sunrise-orange leathery wings spread wide, glowing in the firelight",
+"look": "arching yellow-tipped ibex horns, gold crown spines, smooth head with no ears, straight snout, sunrise-orange scales, no hair, blue eyes",
 "faces": [
 "a clear, confident look",
 "a bright, one-fanged smile",
@@ -948,7 +948,7 @@
 {
 "id": "frost-4",
 "face": "a broad, square adult dragon face with matt silver-white scales in large armour plates edged in ice-blue and a pale ice-blue lower jaw and throat, a short, wide, blunt wedge of a snout, a heavy rounded brow, frost-white lashes, broad pale stone-like horns, heavily swept back, smooth sides to his head, no ears, soft clear blue eyes; no head hair: a low row of small frost-tipped spines over his crown",
-"look": "broad stone-pale swept-back horns, ice-blue-edged silver-white armour-plates, frost-tipped crown-spines, smooth head with no ears, wide snout, no hair, blue eyes; wings: thick silver-white leathery wings rimmed with frost, folded behind him",
+"look": "broad stone-pale swept-back horns, ice-blue-edged silver-white armour-plates, frost-tipped crown-spines, smooth head with no ears, wide snout, no hair, blue eyes",
 "faces": [
 "a soft, lowered gaze",
 "a shy, round-cheeked half-smile",
@@ -959,7 +959,7 @@
 {
 "id": "holy-1",
 "face": "a strong dragon face with matt white-gold scales, a cream lower jaw and throat, a broad, blunt, square snout, a heavy straight brow, thick ivory ram horns with one smooth curl each, smooth sides to his head, no ears, no head hair: smooth scales over his crown, serene gold eyes",
-"look": "thick ivory ram horns, one curl each, smooth head with no ears, broad square snout, white-gold scales, cream jaw, no hair, gold eyes; wings: vast white-gold feathered, spread under golden dome",
+"look": "thick ivory ram horns, one curl each, smooth head with no ears, broad square snout, white-gold scales, cream jaw, no hair, gold eyes",
 "faces": [
 "a grave, closed-mouth calm",
 "a faint softening round the eyes",
@@ -1003,7 +1003,7 @@
 {
 "id": "intimidation-1",
 "face": "glossy plum-black scales with a warm gold jaw and throat, a handsome, long, tapered snout with fine cheek ridges, two slim polished horns, long and swept back, smooth sides to his head, no ears, long-lashed gold eyes, a neat row of small spines under the chin; slicked-back silver hair growing from his crown and combed smoothly back between the horns",
-"look": "two slim swept-back horns, smooth head with no ears, long snout, plum-black scales, gold jaw, silver hair, gold eyes; wings: broad plum-black bat wings with gold membranes, spread wide to impress",
+"look": "two slim swept-back horns, smooth head with no ears, long snout, plum-black scales, gold jaw, silver hair, gold eyes",
 "faces": [
 "three-quarter pose, cheeks sucked in",
 "kissing the air, chin lifted",
@@ -1057,8 +1057,8 @@
 },
 {
 "id": "intimidation-6",
-"face": "weathered grey-green scales with an ash-grey muzzle and throat, a rugged handsome older face, a weathered snout hooked like a hawk's, deep lines around it, heavy scuffed horns swept back, a short grey crop between them, smooth sides to his head, no ears, one stern brown eye, the left eyelid half-closed under an old healed cut",
-"look": "heavy scuffed swept-back horns, smooth head with no ears, hooked hawk-like snout, grey-green scales, ash-grey muzzle, short grey crop, one stern brown eye, left eyelid half-closed under an old healed cut",
+"face": "weathered grey-green scales with an ash-grey muzzle and throat, a rugged handsome older face, a weathered, deep, heavy-jawed snout, deep lines around it, heavy scuffed horns swept back, a short grey crop between them, smooth sides to his head, no ears, one stern brown eye, the left eyelid half-closed under an old healed cut",
+"look": "heavy scuffed swept-back horns, smooth head with no ears, deep heavy-jawed snout, grey-green scales, ash-grey muzzle, short grey crop, one stern brown eye, left eyelid half-closed under an old healed cut",
 "faces": [
 "a stern, one-eyed squint",
 "a proud twitch, quickly hidden",
@@ -1102,7 +1102,7 @@
 {
 "id": "leadership-2",
 "face": "a strong, handsome dragon face with deep green scales and a cream muzzle and throat, a wide, square, strong snout, heavy brow ridges, two thick dark ridged horns, proudly swept back, smooth sides to his head, no ears, a full dark-brown mane growing from his crown and gathered behind the horns into one heavy braid, bright gold eyes, a white-fanged smile",
-"look": "thick dark ridged swept-back horns, smooth head with no ears, square snout, cream-throated deep-green scales, braided dark-brown mane, gold eyes; wings: mighty deep green leathery wings spread wide behind his shoulders",
+"look": "thick dark ridged swept-back horns, smooth head with no ears, square snout, cream-throated deep-green scales, braided dark-brown mane, gold eyes",
 "faces": [
 "singing a march, one brow beckoning",
 "laughing over his shoulder, snout sunlit",
@@ -1123,8 +1123,8 @@
 },
 {
 "id": "leadership-4",
-"face": "sharp, severe, handsome dragon face with dark emerald scales and a silver muzzle underside and throat, a narrow, pointed snout with a hooked tip, angular cheek ridges, long dark horns with a keen keeled edge, swept back, smooth sides to his head, no ears, slicked-back glossy black hair growing from his crown between the horns, stern green eyes under straight brows",
-"look": "long sharp-edged dark horns swept back, smooth head with no ears, narrow pointed snout with hooked tip, dark emerald scales, silver throat, slicked-back glossy black hair, stern green eyes",
+"face": "sharp, severe, handsome dragon face with dark emerald scales and a silver muzzle underside and throat, a slim, straight, precisely narrow snout, angular cheek ridges, long dark horns with a keen keeled edge, swept back, smooth sides to his head, no ears, slicked-back glossy black hair growing from his crown between the horns, stern green eyes under straight brows",
+"look": "long sharp-edged dark horns swept back, smooth head with no ears, slim straight narrow snout, dark emerald scales, silver throat, slicked-back glossy black hair, stern green eyes",
 "faces": [
 "one eye shut, counting seconds",
 "both eyes shut, savouring punctuality",
@@ -1146,7 +1146,7 @@
 {
 "id": "lightning-1",
 "face": "a handsome adult anthro dragon head with glossy violet scales, a golden lower jaw and throat, a long, strong, noble snout, a low row of gold spines down the crown, huge dark bull horns curving up to bright copper tips, smooth sides to his head, no ears, crackling gold eyes; no head hair: smooth violet scales over his crown",
-"look": "huge dark copper-tipped bull horns, gold-spined crown, smooth head with no ears, long snout, violet scales, no hair, gold eyes; wings: enormous violet bat wings, golden membranes, spread wide behind him",
+"look": "huge dark copper-tipped bull horns, gold-spined crown, smooth head with no ears, long snout, violet scales, no hair, gold eyes",
 "faces": [
 "chin tilted up, awaiting applause",
 "spines smoking upright, teeth lit blue",
@@ -1223,7 +1223,7 @@
 {
 "id": "lore-4",
 "face": "a regal, ageless dragon face with radiant gold scales and a white throat, a long, straight, noble snout, sharp golden cheek crests, glowing gold eyes lined in lapis blue, great pale gold horns, long and swept back, a long flowing flame-orange mane from his crown to the middle of his back",
-"look": "long swept-back pale gold horns, golden cheek crests, long straight snout, radiant gold scales, white throat, flame-orange mane, gold eyes; wings: immense radiant gold leathery wings spread like sunrise behind him",
+"look": "long swept-back pale gold horns, golden cheek crests, long straight snout, radiant gold scales, white throat, flame-orange mane, gold eyes",
 "faces": [
 "a lofty, down-the-snout gaze",
 "an indulgent, all-knowing half-smile",
@@ -1233,8 +1233,8 @@
 },
 {
 "id": "lore-5",
-"face": "an elegant dragon face with glossy orchid-purple scales, pearl-white orchid veining on the cheeks and a pearl-white muzzle underside, a slim snout with a delicate hooked tip, fine high cheek ridges, long-lashed soft violet eyes, graceful dark antelope horns arching back to silver tips, smooth sides to his head, no ears, no head hair: sleek polished scales over his crown",
-"look": "graceful dark antelope horns arching back, silver tips, pearl-white orchid veining on cheeks, smooth head with no ears, slim hook-tipped snout, glossy orchid-purple scales, pearl-white throat, no hair, long-lashed violet eyes",
+"face": "an elegant dragon face with glossy orchid-purple scales, pearl-white orchid veining on the cheeks and a pearl-white muzzle underside, a slim, straight, delicately smooth snout, fine high cheek ridges, long-lashed soft violet eyes, graceful dark antelope horns arching back to silver tips, smooth sides to his head, no ears, no head hair: sleek polished scales over his crown",
+"look": "graceful dark antelope horns arching back, silver tips, pearl-white orchid veining on cheeks, smooth head with no ears, slim straight snout, glossy orchid-purple scales, pearl-white throat, no hair, long-lashed violet eyes",
 "faces": [
 "a relaxed, long-lashed gaze",
 "a soft, enchanted smile",
@@ -1289,7 +1289,7 @@
 {
 "id": "melee-natural-or-beast-1",
 "face": "a handsome dragon head with a long, narrow, elegant snout, glossy black scales, thin scarlet stripes on the cheeks and a scarlet throat; thin sharp dark horns, long and swept back; smooth sides to his head, no ears; high sharp cheek ridges; slit scarlet eyes under fine brow ridges; long straight black hair growing from between the horns and falling smoothly behind his shoulders",
-"look": "long thin dark swept-back horns, scarlet cheek stripes, smooth head with no ears, long narrow snout, black scales, long black hair, scarlet eyes; wings: black leathery wings with scarlet membranes, folded",
+"look": "long thin dark swept-back horns, scarlet cheek stripes, smooth head with no ears, long narrow snout, black scales, long black hair, scarlet eyes",
 "faces": [
 "a bored, heavy-lidded stare",
 "a purring, one-fanged smile",
@@ -1310,8 +1310,8 @@
 },
 {
 "id": "melee-natural-or-beast-3",
-"face": "a noble dragon head with a strong snout with a hooked tip and iridescent scales turning from orange to violet; a golden jaw and throat; two huge horns swept back behind the crown, violet at the base and orange at the tips; smooth sides to his head, no ears; glittering violet eyes; no head hair: smooth shining scales over his crown",
-"look": "two huge swept-back violet horns with orange tips, smooth head with no ears, strong snout with hooked tip, iridescent orange-to-violet scales, golden jaw and throat, no hair, violet eyes",
+"face": "a noble dragon head with a medium, smooth, strong snout and iridescent scales turning from orange to violet; a golden jaw and throat; two huge horns swept back behind the crown, violet at the base and orange at the tips; smooth sides to his head, no ears; glittering violet eyes; no head hair: smooth shining scales over his crown",
+"look": "two huge swept-back violet horns with orange tips, smooth head with no ears, strong smooth snout, iridescent orange-to-violet scales, golden jaw and throat, no hair, violet eyes",
 "faces": [
 "chin high, lazy lids, slight smile",
 "cheeks round, blowing a flame ribbon",
@@ -1388,7 +1388,7 @@
 {
 "id": "mining-2",
 "face": "a broad, open adult dragon face with a strong square jaw, a heavy square chin and a blunt, square, strong snout, shiny gold scales, a cream muzzle and throat, thick stone-like bull horns curving out and up, smooth sides to his head, no ears, no head hair: smooth gold scales over his crown, cheerful blue eyes",
-"look": "thick stone-like bull horns curving up, smooth head with no ears, blunt square snout, gold scales, no hair, blue eyes; wings: short sturdy gold leathery wings flared wide as he spins",
+"look": "thick stone-like bull horns curving up, smooth head with no ears, blunt square snout, gold scales, no hair, blue eyes",
 "faces": [
 "simple sunny smile, eyes wide open",
 "chipped fang shown off, nose wrinkled",
@@ -1398,8 +1398,8 @@
 },
 {
 "id": "mining-3",
-"face": "a noble adult tyrannosaurus rex-headed dragonkin face with a straight, powerful snout, big even teeth and clean cheek ridges, matt iron-grey scales, a firm, deep silver jaw and throat, no horns, smooth sides to his head, no ears, no head hair: a low ridge of iron-like scales over his crown, loyal amber eyes",
-"look": "tyrannosaurus rex head with a straight powerful snout, big even teeth, no horns, smooth head with no ears, matt iron-grey scales, silver jaw and throat, no hair, loyal amber eyes",
+"face": "a noble adult tyrannosaurus rex-headed dragonkin face with a straight, powerful snout, firm scaly lips that cover his teeth when his mouth is closed, clean cheek ridges, matt iron-grey scales, a firm, deep silver jaw and throat, no horns, smooth sides to his head, no ears, no head hair: a low ridge of iron-like scales over his crown, loyal amber eyes",
+"look": "tyrannosaurus rex head with a straight powerful snout, firm scaly lips that cover his teeth when his mouth is closed, no horns, smooth head with no ears, matt iron-grey scales, silver jaw and throat, no hair, loyal amber eyes",
 "faces": [
 "a calm, attentive gaze",
 "a modest, bowed-head smile",
@@ -1409,8 +1409,8 @@
 },
 {
 "id": "mining-4",
-"face": "a rugged adult dragon face with a heavy brow, a heavy snout with a hooked tip, hollow cheeks and a thick jaw, dull umber scales with a grey stone-like crackle, a grey muzzle and throat, large ridged horns with one cracked and bound with iron wire, smooth sides to his head, no ears, no head hair: a rough knobbly ridge over his crown, hollow pale eyes",
-"look": "large ridged horns, one cracked and bound with iron wire, rough knobbly crown ridge, smooth head with no ears, heavy hook-tipped snout, crackled umber scales, grey muzzle, no hair, pale eyes",
+"face": "a rugged adult dragon face with a heavy brow, a deep, heavy-jawed snout, hollow cheeks and a thick jaw, dull umber scales with a grey stone-like crackle, a grey muzzle and throat, large ridged horns with one cracked and bound with iron wire, smooth sides to his head, no ears, no head hair: a rough knobbly ridge over his crown, hollow pale eyes",
+"look": "large ridged horns, one cracked and bound with iron wire, rough knobbly crown ridge, smooth head with no ears, deep heavy-jawed snout, crackled umber scales, grey muzzle, no hair, pale eyes",
 "faces": [
 "eyes rolled to ceiling, head still",
 "eyes closed, breathing deep fresh air",
@@ -1453,8 +1453,8 @@
 },
 {
 "id": "nature-3",
-"face": "deep bronze scales with a gold lower jaw and throat, a tapered, slightly hooked medium snout, a wide easy smile with a glint of fang, a strong ridged brow, small gold flecks of scale across the cheeks, thick ridged ram horns curling in a full spiral, smooth sides to his head, no ears, warm amber eyes; wavy dark-auburn hair growing out of his crown and swept back between the horns to the nape",
-"look": "thick ridged ram horns in a full spiral, smooth head with no ears, gold cheek flecks, tapered slightly hooked snout, deep bronze scales, gold throat, wavy dark-auburn hair, amber eyes",
+"face": "deep bronze scales with a gold lower jaw and throat, a smooth, gently tapered medium snout, a wide easy smile with a glint of fang, a strong ridged brow, small gold flecks of scale across the cheeks, thick ridged ram horns curling in a full spiral, smooth sides to his head, no ears, warm amber eyes; wavy dark-auburn hair growing out of his crown and swept back between the horns to the nape",
+"look": "thick ridged ram horns in a full spiral, smooth head with no ears, gold cheek flecks, smooth gently tapered snout, deep bronze scales, gold throat, wavy dark-auburn hair, amber eyes",
 "faces": [
 "a lingering, sidelong look",
 "a slow, fang-glint smile",
@@ -1487,7 +1487,7 @@
 {
 "id": "negotiation-1",
 "face": "iridescent black scales with a blue-violet sheen, a pearl-pale lower jaw and throat, a long narrow snout, a smooth bronze half-mask over the brow and upper snout, luminous white eyes behind it, slender black antelope horns, ringed and arching back, smooth sides to his head, no ears; no head hair: smooth scales over his crown between the horns",
-"look": "ringed black antelope horns arching back, bronze half-mask over long narrow snout, smooth head with no ears, iridescent black scales, pearl-pale jaw, no hair, white eyes; wings: black leathery, folded cloak-like",
+"look": "ringed black antelope horns arching back, bronze half-mask over long narrow snout, smooth head with no ears, iridescent black scales, pearl-pale jaw, no hair, white eyes",
 "faces": [
 "a faint, unreadable smile",
 "mask tilted, lips curving",
@@ -1575,7 +1575,7 @@
 {
 "id": "polearm-4",
 "face": "handsome adult anthro dragon head with glossy sea-green scales, a peach muzzle underside and throat, a sleek, narrow, viper-like wedge of a snout, thick smooth sea-grey horns swept back, webbed fin ears, flashing gold eyes; a tall-cut blue mohawk crest of hair growing from his crown down to his nape",
-"look": "thick smooth sea-grey swept-back horns, webbed fin ears, tall blue mohawk, narrow viper-like snout, glossy sea-green scales, peach throat, gold eyes; wings: long narrow sea-green gliding wings spread wide mid-vault",
+"look": "thick smooth sea-grey swept-back horns, webbed fin ears, tall blue mohawk, narrow viper-like snout, glossy sea-green scales, peach throat, gold eyes",
 "faces": [
 "one brow up, playful smirk",
 "a dazzling, roguish grin",
@@ -1630,7 +1630,7 @@
 {
 "id": "roguery-1",
 "face": "glossy ruby-red scales with a gold lower jaw and throat, a strong, noble, medium-long snout, gilded ram horns with one polished curl each, a row of small gold spines along each cheek, dancing gold eyes with slit pupils under bold brow ridges; no head hair: smooth ruby scales over his crown between the horns",
-"look": "gilded ram horns, one polished curl each, small gold cheek spines, medium-long noble snout, ruby-red scales, gold jaw, no hair, gold eyes; wings: dazzling ruby-red wings with golden membranes, spread wide",
+"look": "gilded ram horns, one polished curl each, small gold cheek spines, medium-long noble snout, ruby-red scales, gold jaw, no hair, gold eyes",
 "faces": [
 "looking over his shoulder, brows dancing",
 "head thrown back, singing out loud",
@@ -1673,8 +1673,8 @@
 },
 {
 "id": "roguery-5",
-"face": "a warm, handsome adult dragon face with glossy metallic bronze scales and a cream lower jaw and throat, a short, plump, softly hooked snout, full soft cheeks, short cream chin spines, smooth heavy brows, dark chocolate ram horns curled in a full spiral, smooth sides to his head, no ears, kind amber eyes with laugh creases; no head hair: smooth bronze scales over his crown between the horns",
-"look": "dark chocolate ram horns in full spirals, short cream chin spines, smooth head with no ears, plump softly hooked snout, glossy metallic bronze scales, cream throat, no hair, kind amber eyes",
+"face": "a warm, handsome adult dragon face with glossy metallic bronze scales and a cream lower jaw and throat, a short, plump, broad, blunt snout, full soft cheeks, short cream chin spines, smooth heavy brows, dark chocolate ram horns curled in a full spiral, smooth sides to his head, no ears, kind amber eyes with laugh creases; no head hair: smooth bronze scales over his crown between the horns",
+"look": "dark chocolate ram horns in full spirals, short cream chin spines, smooth head with no ears, short plump blunt snout, glossy metallic bronze scales, cream throat, no hair, kind amber eyes",
 "faces": [
 "head tipped back, eyes warmly half-shut",
 "cheeks wine-pink, humming through closed lips",
@@ -1684,8 +1684,8 @@
 },
 {
 "id": "single-weapon-1",
-"face": "a handsome adult dragon face with glossy crimson scales, a cream lower jaw and throat, a long, sharp snout hooked like a hawk's beak, high angular cheek ridges, keen gold eyes with slit pupils under straight brow ridges, tall dark ibex horns rising and arching back, smooth sides to his head, no ears; no head hair: smooth crimson scales over his crown between the horns",
-"look": "tall dark ibex horns rising and arching back, smooth head with no ears, long sharp hawk-like hooked snout, glossy crimson scales, cream jaw and throat, no hair, keen gold slit eyes",
+"face": "a handsome adult dragon face with glossy crimson scales, a cream lower jaw and throat, a long, straight, strong, sharp-lined snout, high angular cheek ridges, keen gold eyes with slit pupils under straight brow ridges, tall dark ibex horns rising and arching back, smooth sides to his head, no ears; no head hair: smooth crimson scales over his crown between the horns",
+"look": "tall dark ibex horns rising and arching back, smooth head with no ears, long straight sharp-lined snout, glossy crimson scales, cream jaw and throat, no hair, keen gold slit eyes",
 "faces": [
 "chin high, coolly calculating",
 "a keen, winning half-smile",
@@ -1751,7 +1751,7 @@
 {
 "id": "smithing-3",
 "face": "a rugged adult dragonkin face with matt soot-grey scales, rust-coloured streaks down the cheeks, a long, heavy, crocodile-like snout with a rust-coloured throat, long charcoal horns swept back, the right one snapped short, smooth sides to his head, no ears, low brow ridges, short blunt jaw spines, distant grey eyes; no head hair: smooth scales over his crown",
-"look": "swept-back charcoal horns, right snapped short, smooth head with no ears, crocodile-like snout, soot-grey scales, rust-streaked cheeks, no hair, grey eyes; wings: tattered old soot-grey leathery wings folded wearily behind him",
+"look": "swept-back charcoal horns, right snapped short, smooth head with no ears, crocodile-like snout, soot-grey scales, rust-streaked cheeks, no hair, grey eyes",
 "faces": [
 "sooty lids lowered, lips softly closed",
 "dozing upright, mouth ajar, brow smooth",
@@ -1784,7 +1784,7 @@
 {
 "id": "spirit-nature-1",
 "face": "a refined dragon face with a long, slim, narrow snout, glossy pearl-blue scales and a white throat, two long trailing white whiskers, long smooth stag antlers, rising and sweeping back, fin-shaped ears, narrow silver eyes under fine brow ridges, a long flowing aqua mane growing from his crown between the antlers and falling past his shoulders",
-"look": "long swept-back stag antlers, fin-shaped ears, long white whiskers, slim snout, pearl-blue scales, white throat, flowing aqua mane, silver eyes; wings: translucent pearl-blue finned wings folded in soft pleats behind him",
+"look": "long swept-back stag antlers, fin-shaped ears, long white whiskers, slim snout, pearl-blue scales, white throat, flowing aqua mane, silver eyes",
 "faces": [
 "eyes aside, lips closed, chin lifted",
 "sealed lips curving, eyes lowered",
@@ -1794,8 +1794,8 @@
 },
 {
 "id": "spirit-nature-2",
-"face": "a rugged dragon face with a broad, crow-like hooked beak and a heavy square jaw, matt raven-grey scales with a tan chin and throat, bark-brown stag antlers, rough, strong and evenly matched, smooth sides to his head, no ears, short spines along the jaw, deep-set burning orange eyes under a thick brow, no head hair: smooth matt scales over his crown between the antlers",
-"look": "rough strong bark-brown stag antlers, evenly matched, broad crow-like hooked beak, short jaw spines, smooth head with no ears, matt raven-grey scales, tan throat, no hair, burning orange eyes",
+"face": "a rugged dragon face with a broad snout, rounded like a big lizard's, and a heavy square jaw, matt raven-grey scales with a tan chin and throat, bark-brown stag antlers, rough, strong and evenly matched, smooth sides to his head, no ears, short spines along the jaw, deep-set burning orange eyes under a thick brow, no head hair: smooth matt scales over his crown between the antlers",
+"look": "rough strong bark-brown stag antlers, evenly matched, short jaw spines, smooth head with no ears, broad rounded lizard-like snout, matt raven-grey scales, tan throat, no hair, burning orange eyes",
 "faces": [
 "chewing his cheek, one eye skyward",
 "a croaking laugh, tongue out sideways",
@@ -1860,8 +1860,8 @@
 },
 {
 "id": "spirit-unorthodox-4",
-"face": "dragon head with matt pine-brown scales, a rounded, broad, softly hooked snout with a cream muzzle and chin, smooth thick horns carved with simple spiral grooves, small rounded scaled ears, no head hair: smooth scales over his crown, patient teal eyes and laugh lines at the eyes",
-"look": "thick smooth horns carved with spiral grooves, small rounded scaled ears, broad rounded softly hooked snout, matt pine-brown scales, cream muzzle, chin and belly, no hair, teal eyes, laugh lines",
+"face": "dragon head with matt pine-brown scales, a broad, softly rounded, big-lizard-like snout with a cream muzzle and chin, smooth thick horns carved with simple spiral grooves, small rounded scaled ears, no head hair: smooth scales over his crown, patient teal eyes and laugh lines at the eyes",
+"look": "thick smooth horns carved with spiral grooves, small rounded scaled ears, broad rounded lizard-like snout, matt pine-brown scales, cream muzzle, chin and belly, no hair, teal eyes, laugh lines",
 "faces": [
 "a steady, absorbed look",
 "a crinkled, fatherly smile",
@@ -1893,8 +1893,8 @@
 },
 {
 "id": "survival-3",
-"face": "a handsome adult dragon's face with glossy rust-red scales, a pale sand lower jaw and throat, a narrow snout hooked like a hawk's, sharp cheek ridges, sleek black horns in one smooth backward sweep, smooth sides to his head, no ears, tousled black hair growing from his crown between the horns and falling loosely over his brow, daring orange eyes",
-"look": "sleek swept-back black horns, smooth head with no ears, narrow hawk-hooked snout, glossy rust-red scales, tousled black hair, orange eyes; wings: long narrow rust-red gliding wings spread against the cliff wind",
+"face": "a handsome adult dragon's face with glossy rust-red scales, a pale sand lower jaw and throat, a narrow, slim, cleanly straight snout, sharp cheek ridges, sleek black horns in one smooth backward sweep, smooth sides to his head, no ears, tousled black hair growing from his crown between the horns and falling loosely over his brow, daring orange eyes",
+"look": "sleek swept-back black horns, smooth head with no ears, narrow straight snout, glossy rust-red scales, tousled black hair, orange eyes; wings: long narrow rust-red gliding wings spread against the cliff wind",
 "faces": [
 "looking down, cocky sideways smirk",
 "huge daring grin, one brow up",
@@ -1959,8 +1959,8 @@
 },
 {
 "id": "tailoring-4",
-"face": "dusty purple scales with a grey muzzle and throat, a heavy, hooked, hawk-like snout, deep creases beside the mouth, thick backswept horns, the left one snapped short, smooth sides to his head, no ears, a row of short spines along the jaw, narrowed orange eyes; no head hair: smooth scales over his crown between the horns",
-"look": "thick backswept horns, left one snapped short, short jaw spines, smooth head with no ears, heavy hooked hawk-like snout, dusty purple scales, grey throat, no hair, narrowed orange eyes",
+"face": "dusty purple scales with a grey muzzle and throat, a deep, full, heavy-jawed snout, deep creases beside the mouth, thick backswept horns, the left one snapped short, smooth sides to his head, no ears, a row of short spines along the jaw, narrowed orange eyes; no head hair: smooth scales over his crown between the horns",
+"look": "thick backswept horns, left one snapped short, short jaw spines, smooth head with no ears, deep heavy-jawed snout, dusty purple scales, grey throat, no hair, narrowed orange eyes",
 "faces": [
 "lips pursed, one brow cocked",
 "smirking down, pretending not to care",
@@ -1993,7 +1993,7 @@
 {
 "id": "throwing-2",
 "face": "a rugged, handsome dragon face with wet-glossy navy scales, a pale grey lower jaw, a long, heavy, crocodile-like snout, a square jaw and small fins behind the cheeks; long smooth ivory-grey horns, swept back; no head hair: sleek navy scales over his crown; calm sea-green eyes, deep-set under a heavy brow",
-"look": "long ivory-grey swept-back horns, small cheek fins, heavy crocodile-like snout, wet-glossy navy scales, pale-grey jaw, no hair, sea-green eyes; wings: long narrow navy gliding wings stretched wide against the sea wind",
+"look": "long ivory-grey swept-back horns, small cheek fins, heavy crocodile-like snout, wet-glossy navy scales, pale-grey jaw, no hair, sea-green eyes",
 "faces": [
 "still as deep water",
 "eyes softening, mouth still closed",
@@ -2036,12 +2036,12 @@
 },
 {
 "id": "two-handed-graceful-2",
-"face": "a lean, handsome adult dragon face with matt deep steel-blue scales, a dark slate blaze along the snout and a pale ash-grey jaw and throat, a long tapered snout with a hooked tip, high sharp cheek ridges, smooth sides to his head, no ears, long dark ibex horns, finely ridged, arching back, steady grey eyes with slit pupils; long black hair growing from his crown between the horns and worn in a single thick braid down his back",
-"look": "long dark ridged ibex horns arching back, smooth head with no ears, long hook-tipped snout with dark slate blaze, matt steel-blue scales, ash-grey jaw, long black braided hair, steady grey eyes",
+"face": "a lean, handsome adult dragon face with matt deep steel-blue scales, a dark slate blaze along the snout and a pale ash-grey jaw and throat, a long, straight, strong, lightly tapered snout, high sharp cheek ridges, smooth sides to his head, no ears, long dark ibex horns, finely ridged, arching back, steady grey eyes with slit pupils; long black hair growing from his crown between the horns and worn in a single thick braid down his back",
+"look": "long dark ridged ibex horns arching back, smooth head with no ears, long straight snout with dark slate blaze, matt steel-blue scales, ash-grey jaw, long black braided hair, steady grey eyes",
 "faces": [
 "a level, dutiful gaze",
 "a faint, proud smile",
-"a cold, hook-snouted glare",
+"a cold, narrow-eyed glare",
 "brows up, composure slipping"
 ]
 },
@@ -2102,8 +2102,8 @@
 },
 {
 "id": "two-handed-heavy-4",
-"face": "a fierce adult dragon face with glossy dark orange scales, tan war-paint-like stripes on the cheeks, a tan muzzle underside and throat, a thick powerful snout with a hooked tip and bared lower fangs, massive rough bison horns curving out and up, smooth sides to his head, no ears, wild green eyes and a long bright red mane of hair growing from his crown between the horns, tied into thick braids with tusk beads",
-"look": "massive rough bison horns curving out and up, bared lower fangs, smooth head with no ears, thick hook-tipped snout, dark orange scales, tan cheek stripes, long red braided mane, green eyes",
+"face": "a fierce adult dragon face with glossy dark orange scales, tan war-paint-like stripes on the cheeks, a tan muzzle underside and throat, a thick, massive snout, square like a crocodile's, with bared lower fangs, massive rough bison horns curving out and up, smooth sides to his head, no ears, wild green eyes and a long bright red mane of hair growing from his crown between the horns, tied into thick braids with tusk beads",
+"look": "massive rough bison horns curving out and up, bared lower fangs, smooth head with no ears, square crocodile-like snout, dark orange scales, tan cheek stripes, long red braided mane, green eyes",
 "faces": [
 "wild eyes, lopsided fanged grin",
 "howling at the sky, eyes shut",
@@ -2179,8 +2179,8 @@
 },
 {
 "id": "weapon-and-shield-3",
-"face": "a sharp, handsome dragon face with a narrow, straight snout with a hooked tip and high cheek ridges, glossy silver-blue scales, a white chin and throat, slim smooth dark-blue horns, evenly swept back, smooth sides to his head, no ears, long black hair growing from his crown between the horns and pulled into a tight, high ponytail, critical silver eyes",
-"look": "slim smooth dark-blue horns, evenly swept back, smooth head with no ears, narrow straight hook-tipped snout, glossy silver-blue scales, white throat, long black hair in high ponytail, silver eyes",
+"face": "a sharp, handsome dragon face with a slim, straight, firm-lined snout and high cheek ridges, glossy silver-blue scales, a white chin and throat, slim smooth dark-blue horns, evenly swept back, smooth sides to his head, no ears, long black hair growing from his crown between the horns and pulled into a tight, high ponytail, critical silver eyes",
+"look": "slim smooth dark-blue horns, evenly swept back, smooth head with no ears, slim straight firm-lined snout, glossy silver-blue scales, white throat, long black hair in high ponytail, silver eyes",
 "faces": [
 "head tilted a hair, one eye shut",
 "eyes shut, nostrils wide, deeply soothed",

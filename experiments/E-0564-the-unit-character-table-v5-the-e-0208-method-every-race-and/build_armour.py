@@ -125,8 +125,8 @@ for q in X21.RACES:
                 data['races'].append(o | dict(race=q, gen=g, th=K == 'thrall', pic=webp(f, f'r-{t}-{i}') if f else '', prompt=open(pr).read() if pr else ''))
 # the dragonkin men with their own heads (E-0625), two winged women, and the four pictures drawn again
 S25 = glob.glob(H + '/../E-0625-*')[0]; data['drag'] = []; E25 = {(k, x['id']): x for k in ('merc', 'thrall') for x in json.load(open(f'{S25}/extras-{k}.json'))}
-N25 = json.load(open(S25 + '/pilot-3.json')); O25 = []
-for z in json.load(open(S25 + '/pilot-2.json')) + json.load(open(S25 + '/pilot.json')):
+N25 = json.load(open(S25 + '/pilot-4.json')); O25 = []
+for z in json.load(open(S25 + '/pilot-3.json')) + json.load(open(S25 + '/pilot-2.json')) + json.load(open(S25 + '/pilot.json')):
     if z not in N25 + O25 and z[2] != 'firearm-2': O25.append(z)  # the artilleryman's new picture was refused by the image filter: held
 for t, K, i in N25 + O25:
     r, l = X21.rows(t)[i], X21.lines(t, K)[i]; k = f'{S25}/raw/pilot/keyed/{t}-{i}.png'; e_ = E25.get((K, i), {}) if t == 'dragonkin-man' else {}
