@@ -85,7 +85,7 @@ The designer: "just draft the list of alle vents from scratch again, and make th
 
 ## Resume here (2026-12-22)
 
-**THE PILOT OF 100 OVER ALL 31 CATEGORIES IS WRITTEN (2026-12-22, point 2016), WAITING for the designer's look; the full writing starts only after their yes.** On the page "All the events", its first section.
+**THE PILOT OF 100 OVER ALL 31 CATEGORIES IS WRITTEN; the designer: "the rest are fine though", all but "Their Captain Ran Off", replaced (2026-12-22, points 2016, 2019). WAITING: their go for the full writing.** On the page "All the events", its first section.
 - **Scripts:** `pilot_deal.py` (the deal) -> `pilot_all.py` (98 seeds, four mixed tables side by side, Opus medium with the guide, two ideas a seed, 2 min 42 s) -> `table/p100/all-raw.jsonl` (196) -> `pilot_all_pick.py` (the one kept, my edits, all code checks, the count against the deal) -> `table/p100/all.jsonl`. `pilot_all_read.py` = four fresh readers and a twins reader side by side (25 s). Pictures `pilot_all_art.py` (`ta-1..6`, picked at random).
 - **The two fame events** come from the 342 already written (`table/tiers/full.jsonl`), so the pilot wrote 98.
 - **Result after three fix passes:** 31 of 31 categories as dealt, 0 code faults; clear 4 or 5 of 5 on all 100, sense 4 or 5 on 94, fun 4 or 5 on 77. The twins reader still names four loose pairs (two Inn openings, two ancient cities, two papers that let us hire a people, two honours for legends), kept as different moments.
@@ -95,6 +95,9 @@ The designer: "just draft the list of alle vents from scratch again, and make th
   - About one concept in eight showed only things (a crutch, two dice), leaving the people to the sprites: say in the prompt that the picture shows the people of the story.
   - Titles alone do not stop a writer from telling a moment again: give the twins reader the texts, always.
   - The writer invented one building (a Quarry): give it the list of buildings too, and check.
+  - **My own read of all 100, sameness between them (no single card shows it):** "somebody comes by, we help or host, they pay" is 7 of the 47 drawn ones and big ones (16, 20, 24, 27, 28, 29, 50); six of the seven Terror ones work because the other thralls see it (3, 22, 26, 39, 43, 56); 27 of 100 stand at night or dawn. So each table of the full run gets at most one passer-by who pays and one "the others saw it", code counts night and dawn words, and each table is told which effects are still unused (only one gives XP, none an item or a lootbox).
+  - **The story happens to us, on stage** ("Their Captain Ran Off" did not): the reason somebody joins or pays is something the player sees in the card, never a thing said about us that the game has not shown.
+  - The effect is as small as the star: "Two Spies in One Tree" is 1★ and costs the whole company work.
   - Name the game's own facts in the seed (what the step of a building is called, what the faction's paper does); every weak card came from a thin seed.
 
 **After the designer's yes: the full writing,** kind by kind by `plan.py` and `small.py`, the same scripts with more seeds, then the versions (4 each for the drawn ones). No bulk pictures until the designer has seen the texts.
