@@ -2,10 +2,10 @@
 id: E-0614
 title: Splash and faces for the 201 wolfkin men mercs, the pilot table
 date: 2026-12-22
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Does the agreed merc splash method (E-0613) hold over a whole table of 201, with no two pictures alike and the mix kept?
-verdict:                  # one line, filled in when done: the answer
+verdict: Yes. 201 written to 52/39/9, 191 facing the viewer, 23 lookalike rewrites; the designer: "looks good" after the portrait cutout wording and two outfits were fixed.
 decisions: [D-1103]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -55,4 +55,4 @@ Page: the "Wolfkin splash" tab of claude.ai/artifact/EJSAbCG9azD3oMp97vBnQM (E-0
 
 Prompts as sent: `prompts-1/` (the first 20), `prompts-2/` (the 9 redraws, `raw/picsb/`), `prompts/` (as they would go now).
 
-Waiting for the designer's look; no other table before it.
+**The designer: "looks good. next pilot the thralls" (pt 1992).** Next: E-0618.
