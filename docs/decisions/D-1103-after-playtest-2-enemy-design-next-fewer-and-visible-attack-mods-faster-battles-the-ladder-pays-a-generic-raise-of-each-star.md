@@ -3705,3 +3705,11 @@ Built: in `loot()`, when the pull is a box's contents (`inBox`), a relic Unknown
 - **A threat's card looks the same as every quest's,** with no "If nobody goes" row.
 - **The unit selector sorts from a single sort button,** a click opening the choice of what to sort by. The other icons are its filters.
 - **The quest tabs on the assignment screen stay full size.** More than six scroll to the right, which is rare.
+
+2017. **Screen concepts, round 7: the merc comment always ends the lead story, adverts in the paper's own drawing in soft brown, a pin on every quest card, each check's outcome as an icon, no row labels (2026-12-22; E-0615 round 6).** The designer, verbatim: "the first paper is wrong, the bottom is always merc commenting. ads should use the paper drawn pictures like left and right. ad text should also be brown and less pronounced. quest selection: paper looks cuter now, but i like the pin at the top from before. the checks should have indicator / icons / something so player at a glance can see what those checks do. each check onlyd oes one thing so it should be doable. eg., a recruit, healing, injury,e tc. rest looks ok now" / "i think the quest selection can drop many of the texts" / "e.g., the \"route\", \"win\", etc" / "theyre useless right". So:
+- **The lead story always ends with a merc's comment,** even in a quiet week.
+- **Every advert is drawn in the paper's own engraving style,** like the filler in the side columns, its text in a soft brown that stands back.
+- **The quest cards keep round 6's papers,** and each gets back the pin at its top from the earlier round.
+- **Each check on a card's route shows, as an icon, the one thing it does.** v5's checks each do one thing (`hazardText` and `checkStakeText` in quest/board.ts): a gate (a fail ends the quest), a wound (a fail injures the merc who tries), an injury (a fail costs everyone HP), healing (a pass heals the squad), strengthen and weaken (the next fight), or a prize (gold or loot, a recruit among them).
+- **The cards drop their row labels** ("Route", "Win", "Weak" and the like). The icons carry those facts.
+- **The rest of round 6 is accepted:** the company-week paper and the assignment screen.
