@@ -1,0 +1,361 @@
+R1 mud
+R2 metal
+R3 mud
+R4 metal
+R5 gravel
+R6 metal
+R7 stone
+R8 wood
+R9 metal
+R10 mud
+R11 stone
+R12 dirt
+R13 gravel
+R14 stone
+R15 dirt
+R16 dirt
+R17 gravel
+R18 stone
+R19 dirt
+R20 stone
+R21 dirt
+R22 stone
+R23 dirt
+R24 dirt
+R25 metal
+R26 stone
+R27 wood
+R28 metal
+R29 metal
+R30 metal
+R31 metal
+R32 stone
+R33 stone
+R34 metal
+R35 metal
+R36 gravel
+R37 wood
+R38 mud
+R39 wood
+R40 grass
+R41 grass
+R42 stone
+R43 water
+R44 stone
+R45 stone
+R46 stone
+R47 gravel
+R48 stone
+R49 sand
+R50 sand
+R51 sand
+R52 sand
+R53 sand
+R54 stone
+R55 stone
+R56 wood
+R57 sand
+R58 sand
+R59 sand
+R60 cloth
+R61 gravel
+R62 stone
+R63 stone
+R64 gravel
+R65 stone
+R66 stone
+R67 stone
+R68 stone
+R69 stone
+R70 stone
+R71 stone
+R72 stone
+R73 stone
+R74 stone
+R75 wood
+R76 stone
+R77 wood
+R78 wood
+R79 stone
+R80 wood
+R81 stone
+R82 wood
+R83 stone
+R84 stone
+R85 gravel
+R86 stone
+R87 stone
+R88 cloth
+R89 wood
+R90 stone
+R91 stone
+R92 cloth
+R93 grass
+R94 wood
+R95 wood
+R96 stone
+R97 stone
+R98 dirt
+R99 gravel
+R100 dirt
+R101 stone
+R102 stone
+R103 stone
+R104 stone
+R105 water
+R106 stone
+R107 stone
+R108 dirt
+R109 stone
+R110 other:hide
+R111 stone
+R112 wood
+R113 stone
+R114 metal
+R115 stone
+R116 dirt
+R117 dirt
+R118 sand
+R119 cloth
+R120 dirt
+R121 stone
+A1 dig metal
+A2 pour water
+A3 pour water
+A4 music metal
+A5 shoot wood
+A6 shoot plant
+A7 dig metal
+A8 cut cloth
+A9 threaten person
+A10 chop wood
+A11 talk person
+A12 dig wood
+A13 pick machine
+A14 pour stone
+A15 magic magic
+A16 talk man
+A17 heave stone
+A18 threaten person
+A19 heave stone
+A20 tend animal
+A21 hammer metal
+A22 heave person
+A23 tend cloth
+A24 pour pot
+A25 magic stone
+A26 chisel bone
+A27 magic person
+A28 pick metal
+A29 cut plant
+A30 sneak stone
+A31 threaten person
+A32 pick metal
+A33 pry metal
+A34 pray magic
+A35 dig cloth
+A36 chisel stone
+A37 pray metal
+A38 read bone
+A39 threaten animal
+A40 threaten person
+A41 tend person
+A42 hammer metal
+A43 threaten person
+A44 talk person
+A45 pick wood
+A46 magic animal
+A47 hammer metal
+A48 sneak person
+A49 sneak fire
+A50 sneak metal
+A51 talk person
+A52 tend animal
+A53 pour stone
+A54 strike wood
+A55 talk person
+A56 magic bone
+A57 shoot wood
+A58 pray magic
+A59 burn metal
+A60 music person
+A61 pry wood
+A62 cut cloth
+A63 heave stone
+A64 shoot wood
+A65 pour water
+A66 talk person
+A67 pry wood
+A68 heave wood
+A69 chisel stone
+A70 sneak plant
+A71 strike wood
+A72 talk magic
+A73 music person
+A74 magic wood
+A75 pick machine
+A76 dig wood
+A77 talk person
+A78 sneak cloth
+A79 pour water
+A80 talk person
+A81 other:sniff metal
+A82 heave wood
+A83 strike person
+A84 pray magic
+A85 read stone
+A86 talk person
+A87 heave wood
+A88 tend person
+A89 burn animal
+A90 dig wood
+A91 strike person
+A92 tend person
+A93 dig plant
+A94 sneak cloth
+A95 cut cloth
+A96 pick metal
+A97 heave metal
+A98 pour water
+A99 dig paper
+A100 heave wood
+A101 cut cloth
+A102 talk woman
+A103 pray metal
+A104 talk person
+A105 pry wood
+A106 talk person
+A107 pry wood
+A108 pour water
+A109 pray stone
+A110 cut plant
+A111 talk person
+A112 magic magic
+A113 pray wood
+A114 sneak cloth
+A115 read paper
+A116 read wood
+A117 pour plant
+A118 chisel stone
+A119 pour water
+A120 threaten animal
+F1 bite
+F2 spell
+F3 fists
+F4 spell
+F5 slam
+F6 throw
+F7 spell
+F8 bow
+F9 spear
+F10 knife
+F11 song
+F12 blunt
+F13 flask
+F14 blunt
+F15 throw
+F16 song
+F17 blade
+F18 spell
+F19 blunt
+F20 spell
+F21 bite
+F22 throw
+F23 spell
+F24 bow
+F25 claws
+F26 knife
+F27 spell
+F28 slam
+F29 flask
+F30 blunt
+F31 bow
+F32 song
+F33 blade
+F34 spell
+F35 fists
+F36 spell
+F37 claws
+F38 throw
+F39 spell
+F40 gun
+F41 blade
+F42 blade
+F43 spell
+F44 blade
+F45 flask
+F46 blunt
+F47 bow
+F48 spell
+F49 blade
+F50 spell
+F51 axe
+F52 spell
+F53 bite
+F54 throw
+F55 spell
+F56 crossbow
+F57 fists
+F58 blade
+F59 spell
+F60 blade
+F61 flask
+F62 axe
+F63 throw
+F64 song
+F65 blade
+F66 spell
+F67 slam
+F68 spell
+F69 claws
+F70 throw
+F71 spell
+F72 crossbow
+F73 fists
+F74 blade
+F75 spell
+F76 blunt
+F77 flask
+F78 axe
+F79 throw
+F80 song
+M1 blade
+M2 blade
+M3 crossbow
+M4 claws
+M5 bite
+M6 spell
+M7 axe
+M8 spell
+M9 throw
+M10 spell
+M11 blade
+M12 spell
+M13 blunt
+M14 bow
+M15 spell
+M16 blade
+M17 spell
+M18 blade
+M19 spell
+M20 whip
+M21 blade
+M22 throw
+M23 crossbow
+M24 fists
+M25 slam
+M26 blade
+M27 fists
+M28 slam
+M29 spear
+M30 spell
+M31 blade
+M32 spell
+M33 whip
+M34 bow
+M35 throw
+M36 blunt
+M37 blade
+M38 blade
+M39 spell
+M40 spell
