@@ -324,6 +324,7 @@ The step-by-step way the event list, its picture concepts, its texts and its pic
 - **One event is one cause and one effect.** Its four variations are four different incidents with that cause and effect. Another prop is not another incident: a taken bread, a taken blanket and taken boots are one incident. The writer names each variation's incident first.
 - **The idea first** (point 1933): the writer thinks of a moment worth seeing between these people, then reads off its star, side, triggers, effects and, last, its atmosphere. Nothing is dealt; the mix below is a guide.
 - **The feel is a classic fantasy RPG** (point 1936).
+- **Few jokes, and never a punchline** (the designer: "you want to minimize jokes like that. ai doesnt tell good jokes"). Most events are told straight. When one is funny, the situation itself is (a thrall asleep in the warm cauldron), told plainly: no twist line at the end, no gag, no witty title. The title says what happened, never a side detail, and a detail that does not matter to the story is left out (a merc who "went for nails" and came home with friends made the player look for a meaning in the nails). (Point 1938.)
 - **Ideas are planned from seeds, a whole table at a time** (point 1936): a seed says where to look ("a patient merc", "a kind merc and a cruel merc") and nothing more; one writer sees the whole table of a group, so no moment repeats; a seed that only gives something bent gets fewer events. Personalities: one to three events each, ideally two of them 1★; then the opposite pairs; then two different personalities. The designer reads the ideas before the cards are written.
 - **A 1★ event is a slice of life, and slice of life means low stakes, not warm** (points 1723, 1724, 1782, 1933): an everyday thing of the fort with nothing at stake and nothing to solve, in any mood. Two friends watch the sunset from the wall; a cruel merc watches a fearful thrall scrub the floor all evening without a word. Thralls' ordinary days are mostly hard, a kindness about one in five (points 1666, 1727). About two in three are a little everyday story, one in three a moment with no story. No closing moral; never a fight, a theft, a rescue, an escape or a scare from outside. The designer: "slice of life means LOW STAKES / it doesnt mean always warm etc"; "eh little story is kinda better"; "just some should just be "no story" story".
 - **The effect's size follows from the story.** What happened must plainly bring or cost that much, that week: a week of lost sleep halves a week's work; one roll in the snow does not.
@@ -370,22 +371,22 @@ The 24 atmospheres and the aims are Claude's. They live in E-0553 `mix.py`.
 
 | Family | Atmosphere | What it feels like | 1★ | 2★ | 3★ | 4★ | 5★ | Events | Drawn from | 2-5★ kept / aim |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Warm | Cosy | homely comfort: food, warmth, rest, company | 12% | 5% | 2% | 2% | 0% | 306 | Homespun, Feel-good | 34 / 66 |
-| Warm | Tender | kindness that touches you | 6% | 5% | 4% | 4% | 3% | 208 | Heartwarming, Moving | 43 / 88 |
+| Warm | Cosy | homely comfort: food, warmth, rest, company | 14% | 5% | 2% | 2% | 0% | 346 | Homespun, Feel-good | 34 / 66 |
+| Warm | Tender | kindness that touches you | 7% | 5% | 4% | 4% | 3% | 228 | Heartwarming, Moving | 43 / 88 |
 | Warm | Cute | sweet and adorable | 6% | 4% | 2% | 1% | 0% | 173 | Sweet | 5 / 53 |
-| Warm | Hopeful | things are looking up; relief | 4% | 4% | 4% | 4% | 4% | 160 | Hopeful, Upbeat; relief | 46 / 80 |
-| Fun | Funny | laugh out loud: mishaps, silliness | 12% | 11% | 6% | 3% | 2% | 393 | Funny, Silly; awkwardness | 141 / 153 |
-| Fun | Wry | dry wit, irony, a smirk | 6% | 10% | 9% | 4% | 2% | 281 | Sardonic, Darkly humorous | 151 / 161 |
+| Warm | Hopeful | things are looking up; relief | 5% | 4% | 4% | 4% | 4% | 180 | Hopeful, Upbeat; relief | 46 / 80 |
+| Fun | Funny | laugh out loud: mishaps, silliness | 7% | 11% | 6% | 3% | 2% | 293 | Funny, Silly; awkwardness | 141 / 153 |
+| Fun | Wry | dry wit, irony, a smirk | 3% | 10% | 9% | 4% | 2% | 221 | Sardonic, Darkly humorous | 151 / 161 |
 | Fun | Rowdy | loud high spirits: songs, contests, feasts | 7% | 5% | 4% | 4% | 2% | 226 | Noisy; joy; ours (rowdy) | 38 / 86 |
-| Fun | Whimsical | odd, playful, charming | 5% | 4% | 3% | 2% | 1% | 163 | Whimsical, Offbeat | 29 / 63 |
+| Fun | Whimsical | odd, playful, charming | 4% | 4% | 3% | 2% | 1% | 143 | Whimsical, Offbeat | 29 / 63 |
 | Quiet | Calm | peaceful, unhurried | 7% | 3% | 1% | 1% | 1% | 180 | Quiet; calmness | 24 / 40 |
 | Quiet | Nostalgic | memories, home, the past | 4% | 2% | 2% | 1% | 1% | 115 | Nostalgic, Reflective | 16 / 35 |
-| Quiet | Beautiful | a sight that stops you: sky, snow, light | 6% | 3% | 3% | 3% | 3% | 180 | Atmospheric; aesthetic appreciation | 2 / 60 |
+| Quiet | Beautiful | a sight that stops you: sky, snow, light | 8% | 3% | 3% | 3% | 3% | 220 | Atmospheric; aesthetic appreciation | 2 / 60 |
 | Heat | Romantic | love and courting | 4% | 4% | 4% | 3% | 3% | 155 | Romantic | 10 / 75 |
 | Heat | Hot | sexy, flirty, charged; safe for work | 4% | 5% | 5% | 4% | 4% | 175 | Steamy, Mildly sensuous (kept safe for work) | 9 / 95 |
 | Heat | Juicy | gossip, scandal, jealousy, drama | 2% | 4% | 4% | 3% | 2% | 113 | Gossipy, High-drama | 42 / 73 |
-| Glory | Cool | badass: skill, style, swagger | 3% | 7% | 9% | 11% | 12% | 232 | ours (cool); admiration | 103 / 172 |
-| Glory | Proud | good work rewarded, honour earned | 3% | 6% | 6% | 8% | 8% | 190 | ours (proud); satisfaction | 81 / 130 |
+| Glory | Cool | badass: skill, style, swagger | 5% | 7% | 9% | 11% | 12% | 272 | ours (cool); admiration | 103 / 172 |
+| Glory | Proud | good work rewarded, honour earned | 4% | 6% | 6% | 8% | 8% | 210 | ours (proud); satisfaction | 81 / 130 |
 | Glory | Epic | huge, larger than life, awe | 0% | 1% | 5% | 11% | 17% | 102 | Dramatic; awe | 19 / 102 |
 | Danger | Tense | suspense: will it go wrong? | 0% | 4% | 6% | 6% | 7% | 102 | Suspenseful; anxiety | 53 / 102 |
 | Danger | Fierce | fights, rage, raw action | 0% | 4% | 6% | 7% | 7% | 105 | ours (fierce); anger, excitement | 32 / 105 |

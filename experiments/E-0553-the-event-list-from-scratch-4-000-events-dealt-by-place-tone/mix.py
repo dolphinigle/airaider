@@ -2,7 +2,7 @@
 EVENTS = [2000, 1000, 500, 300, 200]
 MIX = {
  'cosy': ('Warm', 'homely comfort: food, warmth, rest, company', [14, 5, 2, 2, 0]),
- 'tender': ('Warm', 'kindness that touches you', [6, 5, 4, 4, 3]),
+ 'tender': ('Warm', 'kindness that touches you', [7, 5, 4, 4, 3]),
  'cute': ('Warm', 'sweet and adorable', [6, 4, 2, 1, 0]),
  'hopeful': ('Warm', 'things are looking up; relief', [5, 4, 4, 4, 4]),
  'funny': ('Fun', 'laugh out loud: mishaps, silliness', [7, 11, 6, 3, 2]),
