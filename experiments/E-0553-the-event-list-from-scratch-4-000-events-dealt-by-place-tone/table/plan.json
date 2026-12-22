@@ -389,6 +389,40 @@
   },
   {
    "cat": "Anybody, any week",
+   "what": "An item: a healing potion, or one that teaches or improves a skill",
+   "names": null,
+   "unit": "",
+   "count": 1,
+   "each": 60,
+   "stars": [
+    28,
+    9,
+    12,
+    6,
+    5
+   ],
+   "note": "",
+   "total": 60
+  },
+  {
+   "cat": "Anybody, any week",
+   "what": "A lootbox or an unknown relic",
+   "names": null,
+   "unit": "",
+   "count": 1,
+   "each": 56,
+   "stars": [
+    26,
+    7,
+    11,
+    7,
+    5
+   ],
+   "note": "",
+   "total": 56
+  },
+  {
+   "cat": "Anybody, any week",
    "what": "Goods lost",
    "names": null,
    "unit": "",
@@ -457,23 +491,6 @@
   },
   {
    "cat": "Anybody, any week",
-   "what": "A potion, a relic or a treasure",
-   "names": null,
-   "unit": "",
-   "count": 1,
-   "each": 40,
-   "stars": [
-    0,
-    12,
-    12,
-    9,
-    7
-   ],
-   "note": "",
-   "total": 40
-  },
-  {
-   "cat": "Anybody, any week",
    "what": "Gold lost",
    "names": null,
    "unit": "",
@@ -525,6 +542,23 @@
   },
   {
    "cat": "One unit's own nature",
+   "what": "Two traits together",
+   "names": null,
+   "unit": "mixes",
+   "count": 200,
+   "each": 1,
+   "stars": [
+    100,
+    50,
+    28,
+    14,
+    8
+   ],
+   "note": "One unit that is both, where the two make a story: a proud knight, a clumsy cook, a greedy priest, a craven soldier, a lazy orc. Any two of personality, background, body, temper and people.",
+   "total": 200
+  },
+  {
+   "cat": "One unit's own nature",
    "what": "What they were before",
    "names": [
     "Soldier",
@@ -568,16 +602,16 @@
    ],
    "unit": "backgrounds",
    "count": 38,
-   "each": 5,
+   "each": 3,
    "stars": [
-    114,
-    38,
-    30,
-    6,
-    2
+    60,
+    34,
+    16,
+    3,
+    1
    ],
    "note": "",
-   "total": 190
+   "total": 114
   },
   {
    "cat": "One unit's own nature",

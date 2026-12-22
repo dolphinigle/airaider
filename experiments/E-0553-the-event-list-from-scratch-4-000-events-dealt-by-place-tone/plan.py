@@ -30,10 +30,11 @@ row(C, 'On the road', 'setting out, the campfire, a night at an inn, people they
 row(C, 'How it went', 'won, lost, somebody went down, somebody shone', 'outcomes', 10, (12, 12, 12, 4, 0))
 row(C, 'The weather there', 'clear, rain, storm, snowfall, fog, sandstorm, ashfall, gloom, dust, smoke, cold snap', 'weathers', 2, (11, 11, 0, 0, 0), 'Each gets one 1★ and one 2★.')
 C = 'Anybody, any week'
-for what, *s in [('Nothing but the mood: a small moment, a lovely view', 130, 0, 0, 0, 0), ('Goods found or given', 40, 16, 10, 4, 0), ('Goods lost', 30, 12, 8, 0, 0), ('Work goes better or worse', 20, 16, 4, 0, 0), ('Gold gained', 12, 14, 8, 4, 2), ('Somebody comes to us', 0, 12, 12, 10, 6),
-                 ('A potion, a relic or a treasure', 0, 12, 12, 9, 7), ('Gold lost', 10, 10, 6, 3, 1), ('A need gets easier or harder', 18, 8, 4, 0, 0), ('The quest gets better or harder', 10, 10, 6, 4, 0)]: row(C, what, 1, '', sum(s), s)
+for what, *s in [('Nothing but the mood: a small moment, a lovely view', 130, 0, 0, 0, 0), ('Goods found or given', 40, 16, 10, 4, 0), ('An item: a healing potion, or one that teaches or improves a skill', 28, 9, 12, 6, 5), ('A lootbox or an unknown relic', 26, 7, 11, 7, 5), ('Goods lost', 30, 12, 8, 0, 0), ('Work goes better or worse', 20, 16, 4, 0, 0), ('Gold gained', 12, 14, 8, 4, 2), ('Somebody comes to us', 0, 12, 12, 10, 6),
+                 ('Gold lost', 10, 10, 6, 3, 1), ('A need gets easier or harder', 18, 8, 4, 0, 0), ('The quest gets better or harder', 10, 10, 6, 4, 0)]: row(C, what, 1, '', sum(s), s)
 C = "One unit's own nature"
-row(C, 'What they were before', BACK, 'backgrounds', 5, (114, 38, 30, 6, 2))
+row(C, 'Two traits together', 200, 'mixes', 1, (100, 50, 28, 14, 8), 'One unit that is both, where the two make a story: a proud knight, a clumsy cook, a greedy priest, a craven soldier, a lazy orc. Any two of personality, background, body, temper and people.')
+row(C, 'What they were before', BACK, 'backgrounds', 3, (60, 34, 16, 3, 1))
 row(C, 'Personality', PERS, 'personalities', 3, (48, 16, 8, 0, 0), 'Each gets two small ones (1★), one good and one bad, and one bigger.')
 row(C, 'Where they are in life', 'new to the company, a year with us, the only one of their people, just levelled up, first kill, a master of their skill, in high spirits, in low spirits, away on a loan, in a lesson, no work this week, a 5★ unit', 'situations', 5, (24, 24, 8, 4, 0))
 row(C, 'Body and looks', 'strong, weak, tough, frail, nimble, clumsy, clever, dim, handsome or beautiful, ugly, tall, short, sharp-eyed, scarred', 'traits', 4, (28, 21, 7, 0, 0))
@@ -92,7 +93,7 @@ tot1 = [sum(r['stars'][i] for r in P1) for i in range(5)]; n1, n2 = sum(tot1), s
 CATS = list(dict.fromkeys(r['cat'] for r in P1)); print(tot1, n1, n2, n1 + n2, 'texts', n1 * 4, t2)
 for c in CATS: print(f'{sum(r["total"] for r in P1 if r["cat"] == c):5} {c}', [sum(r['stars'][i] for r in P1 if r['cat'] == c) for i in range(5)])
 if __name__ == '__main__':
-    assert tot1 == [2500, 1250, 625, 375, 250], tot1
+    assert tot1 == [2600, 1300, 650, 390, 260], tot1
     json.dump(dict(random=P1, fixed=P2), open('table/plan.json', 'w'), ensure_ascii=False, indent=1)
     ST = lambda v: ' '.join(f'<span>{i}★ {n:,}</span>' for i, n in enumerate(v, 1) if n)
     def what(r): return f'<b>{h(r["what"])}</b>' + (f'<small>{h(r["note"])}</small>' if r['note'] else '') + (f'<small class=n>{h(", ".join(r["names"]))}</small>' if r['names'] else '')
@@ -106,6 +107,8 @@ if __name__ == '__main__':
         o += f'<tr class=sum><td>Together</td><td>{" + ".join(str(r["total"]) for r in P) if len(P) > 1 else ""}</td><td class=t>{W[c]}</td><td class=s>{ST([sum(r["stars"][k] for r in P) for k in range(5)])}</td></tr></tbody></table></section>'
     o += f'<section id={key(len(CATS))}><h2>{F} <em>{n2}</em></h2><p>These never come from the weekly draw. Each one comes when its moment comes.</p><table class=stack><thead><tr><th>What it is about<th>The math<th>Events<th>When it comes</thead><tbody>' + ''.join(f'<tr><td>{what(r)}</td><td>{math(r)}</td><td class=t>{r["total"]}</td><td>{h(r["when"])}</td></tr>' for r in P2)
     o += f'<tr class=sum><td>Together</td><td>{" + ".join(str(r["total"]) for r in P2)}</td><td class=t>{n2}</td><td></td></tr></tbody></table></section>'
+    cell = lambda v: ''.join(f'<td class=t>{x:,}</td>' if x else '<td class=t>0</td>' for x in v)
+    stars = '<section id=stars><h2>By stars, drawn events only <em>' + f'{n1:,}' + '</em></h2><table class=grid><thead><tr><th>Category' + ''.join(f'<th>{i}★' for i in range(1, 6)) + '<th>All</thead><tbody>' + ''.join(f'<tr><td>{h(c)}</td>' + cell([sum(r['stars'][k] for r in P1 if r['cat'] == c) for k in range(5)] + [W[c]]) + '</tr>' for c in CATS) + '<tr class=sum><td>Together</td>' + cell(tot1 + [n1]) + '</tr></tbody></table></section>'
     page = f"""<!DOCTYPE html><html lang=en><head><meta charset=utf-8><title>All the events</title><meta name="claude:search" content="The full list of event kinds for a fantasy mercenary-company game, with how many events each kind gets and the sums behind every number. A bar for each kind on top, then one table a kind."><meta name=viewport content="width=device-width">
 <link rel=stylesheet href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&family=Sofia+Sans+Condensed:wght@800&display=swap"><style>
 :root{{color-scheme:light dark;--bg:light-dark(#fff,#120d0b);--ink:light-dark(#111,#f6efec);--dim:light-dark(#5c5552,#b5a9a4);--line:light-dark(#ddd6d3,#3a2f2b);--hot:#ff4a1c;--soft:light-dark(#fff0eb,#2a1610)}}
@@ -113,10 +116,11 @@ if __name__ == '__main__':
 *{{box-sizing:border-box;min-width:0}}body{{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 'Instrument Sans',system-ui,sans-serif;overflow-x:clip}}main{{max-width:1160px;margin:auto;padding:36px 20px 80px}}
 h1,h2,.bars b,.t{{font-family:'Sofia Sans Condensed',Impact,'Arial Narrow',sans-serif;font-weight:800;line-height:1.05}}h1{{font-size:clamp(38px,6vw,52px);margin:0 0 10px}}h2{{font-size:34px;margin:56px 0 10px;display:flex;justify-content:space-between;gap:16px;border-bottom:3px solid var(--ink);padding-bottom:8px}}h2 em{{font-style:normal;color:var(--hot)}}
 p{{max-width:68ch;margin:0 0 14px}}.bars{{margin:26px 0 0}}.bars a{{display:grid;grid-template-columns:230px minmax(0,1fr) 52px;gap:12px;align-items:center;color:inherit;text-decoration:none;padding:3px 0}}.bars a:hover span,.bars a:focus-visible span{{text-decoration:underline}}.bars i{{height:26px;background:var(--hot)}}.bars b{{font-size:22px;text-align:right}}
-table{{width:100%;border-collapse:collapse}}th{{text-align:left;font-size:14px;color:var(--dim);font-weight:600;padding:6px 14px 6px 0}}td{{border-top:1px solid var(--line);padding:11px 14px 11px 0;vertical-align:top}}td:nth-child(1){{width:50%}}td:nth-child(2){{width:21%}}small{{display:block;font-size:14px;margin-top:2px}}small.n{{color:var(--dim)}}.t{{font-size:22px}}.s span{{white-space:nowrap;margin-right:8px;font-size:15px}}.sum td{{background:var(--soft);border-top:2px solid var(--ink);font-weight:600}}.sum td:first-child{{padding-left:10px}}
-@media(max-width:600px){{.bars a{{grid-template-columns:minmax(0,1fr) 48px}}.bars i{{grid-row:2;height:14px}}.bars b{{grid-row:2;font-size:18px}}.bars span{{grid-column:1/-1}}td:nth-child(n){{width:auto}}table{{font-size:15px}}.stack thead{{display:none}}.stack tr{{display:block;padding:10px 0;border-top:1px solid var(--line)}}.stack td{{display:block;border:0;padding:2px 0}}.t::after{{content:' events'}}.sum td{{padding-left:10px}}}}
+table{{width:100%;border-collapse:collapse}}th{{text-align:left;font-size:14px;color:var(--dim);font-weight:600;padding:6px 14px 6px 0}}td{{border-top:1px solid var(--line);padding:11px 14px 11px 0;vertical-align:top}}td:nth-child(1){{width:50%}}td:nth-child(2){{width:21%}}.grid td:nth-child(1){{width:auto}}.grid td:nth-child(2){{width:auto}}.grid td{{padding:6px 10px 6px 0}}.grid th:nth-child(n+2),.grid .t{{text-align:right}}.grid .t{{font-size:19px}}small{{display:block;font-size:14px;margin-top:2px}}small.n{{color:var(--dim)}}.t{{font-size:22px}}.s span{{white-space:nowrap;margin-right:8px;font-size:15px}}.sum td{{background:var(--soft);border-top:2px solid var(--ink);font-weight:600}}.sum td:first-child{{padding-left:10px}}
+@media(max-width:600px){{.bars a{{grid-template-columns:minmax(0,1fr) 48px}}.bars i{{grid-row:2;height:14px}}.bars b{{grid-row:2;font-size:18px}}.bars span{{grid-column:1/-1}}td:nth-child(n){{width:auto}}table{{font-size:15px}}.stack thead{{display:none}}.stack tr{{display:block;padding:10px 0;border-top:1px solid var(--line)}}.stack td{{display:block;border:0;padding:2px 0}}.stack .t::after{{content:' events'}}.grid .t{{font-size:15px}}.grid td{{padding-right:6px}}.sum td{{padding-left:10px}}}}
 </style></head><body><main><h1>All the events: {n1 + n2:,}</h1>
 <p>{n1:,} are drawn by chance, at most one a week. The other {n2} come when something happens, such as a wedding or a war.</p>
-<p>The {n1:,} by size: {", ".join(f"{t:,} at {i}★" for i, t in enumerate(tot1, 1))}. About 60% are good and 40% bad. Each has four versions, so the people in it can be men, women or both. A unit is a merc or a thrall.</p>
-<nav class=bars>{bars}</nav>{o}</main></body></html>"""
+<p>Of the {n1:,}, about 60% are good and 40% bad. Each has four versions, so the people in it can be men, women or both. A unit is a merc or a thrall.</p>
+<p>A number such as 9 for each building means the building is always part of it. One or two of the 9 need only the building. The rest can also need something more, such as a second building or a lazy worker.</p>
+<nav class=bars>{bars}</nav>{stars}{o}</main></body></html>"""
     open(sys.argv[1], 'w').write(page)
