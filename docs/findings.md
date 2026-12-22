@@ -334,7 +334,7 @@ Rules:
 
 - **Gacha games present a unit in a held pose and keep movement for the showpiece art.** Of all 1,088 units of three games, standard art is caught in big movement in 2 to 10% of pictures, Live A Hero's evolved art in 77% and FGO's final art in 27%; about three in four look at the viewer. (E-0611)
 - **A splash writer has to be told where the face looks and that a worker does the trade itself; unsaid, workers look at their work, and big movement drifts to fighters and leaps.** (E-0613)
-- **A cross-like detail is fixed by swapping the object, not by reshaping it** (E-0612): an edit asking a sword's crossguard to become a round disc guard left the guard in place (F1b, F2b); an edit swapping the sword for a hand axe (a T shape) took at once, and the later draw gave her the axe from the start. Tongs that read as an X became straight pokers the same way.
+- **A cross-like detail is fixed by swapping the object, not by reshaping it** (E-0612): an edit asking a sword's crossguard to become a round disc guard left the guard in place (F1b, F2b); an edit swapping the sword for a hand axe (a T shape) took at once, and the later draw gave her the axe from the start. Tongs that read as an X became straight pokers the same way. Again in E-0615: two banner poles with crossbars survived a pixel patch (copying the sky over the bar left a faint bar and a smear); an edit turning them into pennant poles, blended back in a small feathered box, came out clean. Pixel patching does work for a lone glint or a stray letter on a plain ground.
 
 ## Doesn't work
 

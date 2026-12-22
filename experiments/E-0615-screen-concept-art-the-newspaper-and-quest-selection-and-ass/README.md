@@ -25,7 +25,11 @@ Round 1, `make-r1.py` writes `prompts/{N1,Q1,Q2}.txt`; `draw.sh <id> [refs]` (fr
 
 ## Result
 
-The numbers and the key observations. Paste the best samples here, or keep them in `samples/`. Bulk output stays in `raw/` (gitignored).
+Round 1 (2026-12-22): the readers' 44 fixes (`fix-r1.py`: cross-proofing (plank gate, rayless sun disc, rounded headstones, the knight's spear, a tent for the rest node, a crown for the chalice, a healer for the priestess), adult wording for the small figures, the text rule "in this description", the lead picture as a 5:2 banner, pins in the open band, five route nodes) went in before drawing. All three drew first try (about 2 minutes each). Samples: `samples/N1c.jpg` (the paper), `samples/Q1b.jpg` (the board), `samples/Q2.jpg` (the briefing).
+- **Haiku reads:** every quoted label spelled right on all three, no garbled text; the grey strokes stand in for the rest. Everyone adult. Layout as asked: the paper's twelve calendar tiles, the lead picture across the left column, This Week and Coming Up on the right; the board's four posters (Medium glowing, its route lit to pin 2, a leader line to each pin); the briefing's two mercs and the empty dashed seat, the Power bar 190 toward 240, the five-stop route and the chest, seven tray cards with the catfolk's lifted toward the seat.
+- **Fixed after drawing:** the paper's two banner poles by the gate had crossbars (a + each): a pixel patch left a faint bar, so an edit (`prompts/N1p.txt`) made them pennant poles, blended back with `softbox.py` (N1c), clean on a zoomed read. On the board a tiny four-point glint on the Easy ribbon and a stray letter "T" on the Hard poster's faction tab were painted out with `patch.py` (Q1b).
+- **Off from the prompt:** the briefing's skeleton knight is a third skeleton with a spear, barely taller and not glowing; the orc holds a club, not an axe; the healer's head covering reads as a shawl (not a nun's veil).
+- On the Quest concept art page as the tab "Screens, round 1" (https://claude.ai/artifact/5Wi1xdTFkGcrPEXomZgMrp), for the designer's look.
 
 ## Verdict
 
