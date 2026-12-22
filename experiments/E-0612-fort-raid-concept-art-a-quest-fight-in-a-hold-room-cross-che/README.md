@@ -2,10 +2,10 @@
 id: E-0612
 title: Fort raid concept art: a quest fight in a hold room, cross-checked with the fort concept
 date: 2026-12-22
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: How does a raid fight look in a hold room, staged by the quest rules and true to the accepted fort concept?
-verdict:                  # one line, filled in when done: the answer
+verdict: works: the raid in the Smithy, only the room's own layers shown, accepted (pt 1977); docs/img/concept-art/quest/fort/fort-raid-smithy.jpg
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -57,8 +57,8 @@ On the page as tab "A fight at the fort, round 2", after the room reference.
 
 ## Verdict
 
-Waiting on the designer: does the room-only fight read, and the size.
+**Accepted (pt 1977):** "yes it looks fine. save and record it. then rdy for /compact, quest is done." G1 is the fight at the fort, saved as `docs/img/concept-art/quest/fort/fort-raid-smithy.jpg` and listed in concept-art.md section 4. The staging is now a rule: a fight in a hold room shows only the room image and the room foreground, the fighters on the room's floor (pt 1974; scene-art.md "Combat", presentation.md "Quest staging"). The size as drawn, about a third of the frame, stands. With it, the quest concept art is done.
 
 ## Next
 
-Optional. The follow-up it suggests.
+The concept art that remains, the interface after all of it (pt 1961): a merc moment, thralls at home, the reveals, more Hold rooms and the T1-T2 piece sheets (concept-art.md section 6).
