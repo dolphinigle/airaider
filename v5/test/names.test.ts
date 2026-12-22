@@ -213,10 +213,10 @@ describe('rare personal epithets', () => {
     expect(epithetWeek(s)).toBeDefined();
     expect(earnedEpithets(m).map(t => t.id)).toEqual(['star-Cooking', 'star-Doctor']);
     remember(s, { kind: 'quest_won', people: [{ id: veteran.id, role: 'who' }], about: { difficulty: 'hard' } });
-    s.week = veteran.joined + 10 * P.calendar.yearWeeks - 1;
+    s.week = veteran.joined + P.epithets.serviceYears * P.calendar.yearWeeks - 1;
     expect(epithetWeek(s)).toBeUndefined();
     s.week++;
-    expect(epithetWeek(s)?.line).toContain('served 10 years');
+    expect(epithetWeek(s)?.line).toContain('served 20 years');
     expect(displayedEpithet(veteran)?.id).toBe('service');
   });
 

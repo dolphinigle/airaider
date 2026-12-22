@@ -85,10 +85,10 @@ The designer: "just draft the list of alle vents from scratch again, and make th
 
 ## Resume here (2026-12-22)
 
-**The small news (point 2002): PROPOSED in numbers on the page "All the events", waiting for the designer's check.** `small.py` (read by `plan.py`) holds the list: 872 events, 1,671 tellings, seven groups, each row its things x events each, tellings, where v5 says it today (paper, week report, not shown) and ideas for it. A line in the paper, a click opens the card; no extra reward (Claude's proposal), beside the week's event.
-- **Moved here from the set-off list:** ties between two units (64, now 78: friends and rivals get 8, the rest 5 or 3), news from home (10), a year with us (4), spring and the new year (20), the debt settled (9). The whole is 5,200 drawn + 843 big + 872 small = 6,915 events, 24,034 tellings.
-- **Claude's own proposals, not yet ruled on:** 2 tellings (a man, a woman) for most, 1 for a building's step, a first good and most faction news, 4 for ties; the first win over each enemy and beating the raiders (no line in v5); what stays a plain line (`PLAIN`). A captive taken or sold stays plain, by the ruling that the escape is the only event about captives.
-- **Next:** the designer's changes, then two samples a group with pictures, concepts and sprites, then the writing.
+**The small news (points 2002, 2005): the designer ruled on every row ("looks good, anything else?").** `small.py` (read by `plan.py`) holds the list: 850 events, 1,265 pictures, seven groups; each row its things x variations each, pictures a variation (2 where one unit is named, 4 where two are, else 1), rarity and ideas. No effect, no reward: a line in the paper, the rarest on top, a click opens the card. The whole is 5,200 drawn + 867 big + 850 small = 6,917 events, 23,535 pictures.
+- **Waiting for the designer:** the side quests (a captive sold, a loan of a merc or thrall fulfilled, goods delivered; "ill explain"); Claude's two additions (`MAYBE`: the five other needs, our fame falling a step).
+- **Next:** two samples a group with pictures, concepts and sprites, then the writing.
+- **To build in v5:** the end of a conflict or alliance as a queued event with the favour its quests gained or lost (a tally to add); the first fall under −10 a queued event a faction, later ones small news; a post for favour back over 10; a post for the raid beaten, the first win over each enemy; a wound a small-news post by its star (under 2★ uses 2★'s); drop the `solo` news from home, the year with us, and the skill-star notice; the merc-joined pick random between background and people; every small post a rarity.
 - **To build:** the paper's news and notice lines (`events/paper.ts`) carry a picture and open the card on a click.
 - Page: artifact 6smLwY6SNGm6TH3nc6aTW3, slug 2f9435aa-ba87-4207-bbb6-c1ece060b7d4, built by `python3 plan.py <scratchpad>/allev/index.html`.
 

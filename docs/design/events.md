@@ -304,6 +304,10 @@ The step-by-step way the event list, its picture concepts, its texts and its pic
 - **The first list's work folder:** `experiments/E-0516-event-concepts-the-full-list-2-000-by-family-with-variations/` (on GitHub: https://github.com/dolphinigle/airaider/tree/main/experiments/E-0516-event-concepts-the-full-list-2-000-by-family-with-variations)
 - **The rulings, in order:** D-1103 points 1481-1506 (the first list), 1640-1696 (the new list) (the decision log's running list); D-1261, D-1262.
 
+### The small news (points 2002, 2005)
+
+What surely follows from what the player did or the week brought: a building stands, two units fall in love, somebody comes home hurt. **A small line in the newspaper; a click opens its picture and text. No effect and no reward** ("its just for newspaper"), and never in the week's event slot. **Each has a rarity, and the paper puts the rarest on top.** All variations of a kind are seen before one comes twice. A thing gets variations by how often the player meets it; a rare one gets one. The rows, their numbers and rarities: `small.py` in E-0553. A wound's text never names the body part (one set a star tier, from 2★). The side quests' own small news is still to be designed.
+
 ### How events are made now (E-0553)
 
 **The pipeline from point 1750 on (the designer: "you should start with event concepts ONLY. once we have that table fixed THEN..."; replaces the one-pass deal-and-write below).** Each phase reads only the phase before it, and each runs: a pilot of the real script, my own read and statistics, the designer's OK, then the bulk (point 1742).

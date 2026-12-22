@@ -359,16 +359,33 @@
    "names": null,
    "unit": "",
    "count": 1,
-   "each": 130,
+   "each": 120,
    "stars": [
-    130,
+    120,
     0,
     0,
     0,
     0
    ],
    "note": "",
-   "total": 130
+   "total": 120
+  },
+  {
+   "cat": "Anybody, any week",
+   "what": "News from home",
+   "names": null,
+   "unit": "",
+   "count": 1,
+   "each": 10,
+   "stars": [
+    10,
+    0,
+    0,
+    0,
+    0
+   ],
+   "note": "",
+   "total": 10
   },
   {
    "cat": "Anybody, any week",
@@ -1379,46 +1396,6 @@
    "done": ""
   },
   {
-   "what": "Winter comes: one for each land",
-   "names": [
-    "plains",
-    "forest",
-    "jungle",
-    "riverlands",
-    "savanna",
-    "hills",
-    "mountains",
-    "waterside",
-    "marsh",
-    "taiga",
-    "tundra",
-    "desert",
-    "volcanic"
-   ],
-   "unit": "lands",
-   "count": 13,
-   "each": 1,
-   "total": 13,
-   "texts": 52,
-   "versions": 4,
-   "when": "Every year",
-   "note": "",
-   "done": ""
-  },
-  {
-   "what": "Winter comes: anywhere",
-   "names": null,
-   "unit": "stories",
-   "count": 17,
-   "each": 1,
-   "total": 17,
-   "texts": 68,
-   "versions": 4,
-   "when": "Every year",
-   "note": "With the 13 above, 30 in all.",
-   "done": ""
-  },
-  {
    "what": "A building opens",
    "names": [
     "Inn",
@@ -1497,7 +1474,7 @@
    "done": ""
   },
   {
-   "what": "We owe a faction",
+   "what": "A conflict or an alliance ends",
    "names": [
     "Northern Jarldom",
     "Western Kingdom",
@@ -1511,12 +1488,58 @@
    ],
    "unit": "factions",
    "count": 9,
-   "each": 2,
-   "total": 18,
-   "texts": 72,
+   "each": 6,
+   "total": 54,
+   "texts": 54,
+   "versions": 1,
+   "when": "The week after it ends",
+   "note": "One for each of the 6 kinds. In a conflict we see the side that won. It has no effect: it says that it is over, and how much favour we gained or lost from its quests.",
+   "done": ""
+  },
+  {
+   "what": "A faction may start raiding us",
+   "names": [
+    "Northern Jarldom",
+    "Western Kingdom",
+    "Eastern Empire",
+    "Southern Isles",
+    "Wolfkin Tribes",
+    "Catfolk Bazaar",
+    "Elven Woods",
+    "Dragon Throne",
+    "Orc Horde"
+   ],
+   "unit": "factions",
+   "count": 9,
+   "each": 1,
+   "total": 9,
+   "texts": 9,
+   "versions": 1,
+   "when": "Favour falls under −10 for the first time",
+   "note": "One for each faction. Any later time is small news.",
+   "done": ""
+  },
+  {
+   "what": "A faction comes to collect",
+   "names": [
+    "Northern Jarldom",
+    "Western Kingdom",
+    "Eastern Empire",
+    "Southern Isles",
+    "Wolfkin Tribes",
+    "Catfolk Bazaar",
+    "Elven Woods",
+    "Dragon Throne",
+    "Orc Horde"
+   ],
+   "unit": "factions",
+   "count": 9,
+   "each": 1,
+   "total": 9,
+   "texts": 36,
    "versions": 4,
-   "when": "Favour falls too low",
-   "note": "We fall into debt, and the collectors come. That it is settled is small news.",
+   "when": "While favour is under −10",
+   "note": "Their men come for the debt.",
    "done": ""
   },
   {
@@ -1588,14 +1611,14 @@
    "count": 45,
    "each": 1,
    "total": 45,
-   "versions": 2,
-   "texts": 90,
-   "v5": "week report",
+   "versions": 1,
+   "texts": 45,
+   "star": "3★",
    "ideas": [
     "Smithy: the smith lights the forge for the first time, and half the company is already waiting with blunt swords.",
     "Bathhouse: nobody has had a hot bath since they joined us. The queue goes all the way round the yard."
    ],
-   "note": "The Inn, Warehouse, Prison and Embassy are not here: they have their bigger opening events. Four more stand from the start."
+   "note": "The Inn, Warehouse, Prison and Embassy have their bigger opening events. Four more stand from the start."
   },
   {
    "cat": "The fort grows",
@@ -1661,12 +1684,12 @@
    "total": 159,
    "versions": 1,
    "texts": 159,
-   "v5": "week report",
+   "star": "1★, 2★, 3★ by the step",
    "ideas": [
     "Infirmary to Surgery: the healer has a proper table now, with straps on it. Nobody wants to be the first on it.",
     "Farm to Orchard Farm: the whole company goes out to plant the first apple trees."
    ],
-   "note": "v5 already has a name for every step: Tavern, Taproom, Alehouse, Grand Inn Bar."
+   "note": ""
   },
   {
    "cat": "The fort grows",
@@ -1778,11 +1801,11 @@
    ],
    "unit": "goods",
    "count": 103,
-   "each": 1,
-   "total": 103,
+   "each": 2,
+   "total": 206,
    "versions": 1,
-   "texts": 103,
-   "v5": "week report",
+   "texts": 206,
+   "star": "the good's tier, 1★ to 4★",
    "ideas": [
     "Cheese: the first wheel is cut open at supper, and everybody gets a slice.",
     "Armour: the first breastplate goes round the hall, and everyone wants to try it on."
@@ -1802,7 +1825,7 @@
    "total": 16,
    "versions": 4,
    "texts": 64,
-   "v5": "paper",
+   "star": "2★",
    "ideas": [
     "Friends: {A} and {B} came off the night watch together, and were still sitting at the gate talking when the sun came up.",
     "Rivals: {A} and {B} both want to lead the squad. Now they race each other to every job in the fort."
@@ -1830,7 +1853,7 @@
    "total": 50,
    "versions": 4,
    "texts": 200,
-   "v5": "paper",
+   "star": "1★ for trouble, up to 5★ for the wedding",
    "ideas": [
     "Falling in love: {A} and {B} walked into the Mess Hall hand in hand, and the whole table went quiet.",
     "Making peace: {A} carried {B} home from the quest on his back. They have not argued since."
@@ -1852,11 +1875,11 @@
    "total": 12,
    "versions": 4,
    "texts": 48,
-   "v5": "paper",
+   "star": "2★ to 4★",
    "ideas": [
     "Lost family found: {A} and {B} find out at supper that they have the same grandmother."
    ],
-   "note": "These three rows replace the 64 on the older list. A tie that happens more often gets more events."
+   "note": ""
   },
   {
    "cat": "People come and go",
@@ -1907,12 +1930,12 @@
    "total": 38,
    "versions": 2,
    "texts": 76,
-   "v5": "paper",
+   "star": "the unit's own",
    "ideas": [
     "Farmer: {A} arrives with a hen under each arm, and asks where the fields are.",
     "Knight: {A} rides in on a warhorse in full armour, and asks who will be looking after the horse."
    ],
-   "note": ""
+   "note": "The game picks at random between this row and the next."
   },
   {
    "cat": "People come and go",
@@ -1934,7 +1957,7 @@
    "total": 18,
    "versions": 2,
    "texts": 36,
-   "v5": "paper",
+   "star": "the unit's own",
    "ideas": [
     "Orc: the bed is far too short for {A}. The first night, {A} sleeps on the floor and is perfectly happy.",
     "Wolfkin: {A} goes round the hall and sniffs everybody once, to know us all in the dark."
@@ -1951,7 +1974,7 @@
    "total": 6,
    "versions": 2,
    "texts": 12,
-   "v5": "week report",
+   "star": "4★, 5★",
    "ideas": [
     "{A} beats our three best in the yard one after another, and only then asks about the pay."
    ],
@@ -1967,11 +1990,11 @@
    "total": 8,
    "versions": 2,
    "texts": 16,
-   "v5": "paper",
+   "star": "the unit's own",
    "ideas": [
     "The guard takes off the chains and hands {A} a sword. Everybody at supper keeps an eye on that sword."
    ],
-   "note": "About the new merc, not the captive."
+   "note": ""
   },
   {
    "cat": "People come and go",
@@ -2014,48 +2037,47 @@
    "total": 30,
    "versions": 2,
    "texts": 60,
-   "v5": "paper",
+   "star": "the unit's own",
    "ideas": [
     "Defiant: it takes four guards to close the collar on {A}, and {A} fights them to the very end.",
     "Cheerful survivor: {A} gets the collar, looks round the quarters, and asks which blanket is free."
    ],
-   "note": "The first day as a thrall, not the capture."
-  },
-  {
-   "cat": "People come and go",
-   "what": "A merc leaves",
-   "names": [
-    "too long without food",
-    "too long without drink",
-    "sent away by us"
-   ],
-   "unit": "reasons",
-   "count": 3,
-   "each": 4,
-   "total": 12,
-   "versions": 2,
-   "texts": 24,
-   "v5": "paper",
-   "ideas": [
-    "Without food: {A} has gone hungry for weeks. This morning {A} packed, and walked out through the gate."
-   ],
    "note": ""
   },
   {
    "cat": "People come and go",
-   "what": "A thrall is sold",
+   "what": "We send a merc away",
    "names": null,
    "unit": "",
    "count": 1,
-   "each": 6,
-   "total": 6,
+   "each": 4,
+   "total": 4,
    "versions": 2,
-   "texts": 12,
-   "v5": "week report",
+   "texts": 8,
+   "star": "the unit's own",
    "ideas": [
-    "{A} climbs into the trader's wagon. The other thralls stop working and watch it go."
+    "{A} goes down the whole table shaking hands, and takes the longest with the cook."
    ],
    "note": ""
+  },
+  {
+   "cat": "People come and go",
+   "what": "A merc walks out",
+   "names": [
+    "no food",
+    "no drink"
+   ],
+   "unit": "reasons",
+   "count": 2,
+   "each": 1,
+   "total": 2,
+   "versions": 2,
+   "texts": 4,
+   "star": "the unit's own",
+   "ideas": [
+    "No food: {A} has gone hungry for weeks. This morning {A} packed, and walked out through the gate."
+   ],
+   "note": "Rare, so one is enough."
   },
   {
    "cat": "People come and go",
@@ -2070,71 +2092,16 @@
    "total": 8,
    "versions": 2,
    "texts": 16,
-   "v5": "paper",
+   "star": "the unit's own",
    "ideas": [
     "Brought back: they found {A} asleep in a barn, two villages away.",
     "Got away: the dogs lost the trail at the river. {A} is gone for good."
    ],
-   "note": "It follows the escape event."
-  },
-  {
-   "cat": "People come and go",
-   "what": "A merc comes back from a loan",
-   "names": null,
-   "unit": "",
-   "count": 1,
-   "each": 8,
-   "total": 8,
-   "versions": 2,
-   "texts": 16,
-   "v5": "week report",
-   "ideas": [
-    "{A} comes home from the loan with a smoked ham, a present from the people there."
-   ],
    "note": ""
   },
   {
    "cat": "One unit",
-   "what": "A skill gains a star",
-   "names": [
-    "Melee",
-    "Ranged",
-    "Magic",
-    "Spirit",
-    "Nature",
-    "Athletics",
-    "Cooking",
-    "Crafting",
-    "Tailoring",
-    "Mining",
-    "Artistry",
-    "Negotiation",
-    "Leadership",
-    "Intimidation",
-    "Lore",
-    "Smithing",
-    "Roguery",
-    "Animal Handling",
-    "Doctor",
-    "Alchemy",
-    "Survival"
-   ],
-   "unit": "skills",
-   "count": 21,
-   "each": 3,
-   "total": 63,
-   "versions": 2,
-   "texts": 126,
-   "v5": "paper",
-   "ideas": [
-    "Cooking: {A} made the stew today, and for once nobody left any in the bowl.",
-    "Smithing: {A} tests a new blade on an old one, and cuts it in two."
-   ],
-   "note": ""
-  },
-  {
-   "cat": "One unit",
-   "what": "A skill is mastered (level 20)",
+   "what": "A nickname for mastering a skill (level 20)",
    "names": [
     "Melee",
     "Ranged",
@@ -2164,34 +2131,87 @@
    "total": 21,
    "versions": 2,
    "texts": 42,
-   "v5": "the Chronicle",
+   "star": "5★",
    "ideas": [
-    "Doctor: healers from three towns have come to stand behind {A} and watch."
+    "Doctor: healers from three towns have come to stand behind {A} and watch. The nickname came from them."
    ],
-   "note": "v5 gives the unit a nickname for this. The card can show it."
+   "note": ""
+  },
+  {
+   "cat": "One unit",
+   "what": "A nickname for a 5★ skill",
+   "names": [
+    "Melee",
+    "Ranged",
+    "Magic",
+    "Spirit",
+    "Nature",
+    "Athletics",
+    "Cooking",
+    "Crafting",
+    "Tailoring",
+    "Mining",
+    "Artistry",
+    "Negotiation",
+    "Leadership",
+    "Intimidation",
+    "Lore",
+    "Smithing",
+    "Roguery",
+    "Animal Handling",
+    "Doctor",
+    "Alchemy",
+    "Survival"
+   ],
+   "unit": "skills",
+   "count": 21,
+   "each": 1,
+   "total": 21,
+   "versions": 2,
+   "texts": 42,
+   "star": "4★",
+   "ideas": [
+    "Melee: {A} beat the whole yard this morning, one after another. By supper everybody was using the new name."
+   ],
+   "note": ""
+  },
+  {
+   "cat": "One unit",
+   "what": "A nickname for 20 years with us",
+   "names": null,
+   "unit": "",
+   "count": 1,
+   "each": 3,
+   "total": 3,
+   "versions": 2,
+   "texts": 6,
+   "star": "5★",
+   "ideas": [
+    "The newest recruits ask {A} what the fort looked like in the beginning, and {A} is the only one who knows."
+   ],
+   "note": "It was 10 years."
   },
   {
    "cat": "One unit",
    "what": "Somebody comes home hurt",
    "names": [
-    "arm",
-    "leg",
-    "head",
-    "face",
-    "chest"
+    "2★",
+    "3★",
+    "4★",
+    "5★"
    ],
-   "unit": "wounds",
-   "count": 5,
-   "each": 6,
-   "total": 30,
+   "unit": "wound tiers",
+   "count": 4,
+   "each": 3,
+   "total": 12,
    "versions": 2,
-   "texts": 60,
-   "v5": "week report",
+   "texts": 24,
+   "star": "the wound's own",
    "ideas": [
-    "Leg, light: {A} comes home hopping, with an arm around a friend.",
-    "Arm, terrible: the healer works on {A}'s arm all night, while two friends hold the lamps."
+    "2★: {A} comes home leaning on a friend, and says it is nothing.",
+    "5★: the healer works on {A} all night, while two friends hold the lamps."
    ],
-   "note": "Two light, two bad and two terrible for each."
+   "note": "A wound under 2★ uses the 2★ ones. The text never says which part of the body, so it fits every wound."
   },
   {
    "cat": "One unit",
@@ -2209,72 +2229,30 @@
    "total": 10,
    "versions": 2,
    "texts": 20,
-   "v5": "week report",
+   "star": "1★",
    "ideas": [
     "Leg: {A} throws the crutch on the fire, and runs once round the yard."
    ],
    "note": ""
   },
   {
-   "cat": "One unit",
-   "what": "News from home",
-   "names": [
-    "a good letter",
-    "a bad letter",
-    "homesick",
-    "an old comrade",
-    "worried for home"
-   ],
-   "unit": "kinds",
-   "count": 5,
-   "each": 2,
-   "total": 10,
-   "versions": 4,
-   "texts": 40,
-   "v5": "paper",
-   "ideas": [
-    "A bad letter: see \"The Flood Took the House\" below."
-   ],
-   "note": "Moved here from the older list, not changed."
-  },
-  {
-   "cat": "One unit",
-   "what": "Years with us",
-   "names": [
-    "one year or more",
-    "ten years"
-   ],
-   "unit": "times",
-   "count": 2,
-   "each": 4,
-   "total": 8,
-   "versions": 4,
-   "texts": 32,
-   "v5": "paper",
-   "ideas": [
-    "One year: the cook remembers the day {A} joined, and saves {A} the best piece of the roast.",
-    "Ten years: the newest recruits ask {A} what the fort looked like in the beginning."
-   ],
-   "note": "The one-year events are moved here from the older list. The ten-year ones are new."
-  },
-  {
    "cat": "Quests and raids",
-   "what": "Our first win, and the first at each difficulty",
+   "what": "The first win at each difficulty",
    "names": [
-    "the very first",
+    "easy",
     "medium",
     "hard",
     "nightmare"
    ],
-   "unit": "firsts",
+   "unit": "difficulties",
    "count": 4,
-   "each": 1,
-   "total": 4,
-   "versions": 2,
+   "each": 2,
+   "total": 8,
+   "versions": 1,
    "texts": 8,
-   "v5": "the Chronicle",
+   "star": "2★, 3★, 4★, 5★",
    "ideas": [
-    "The very first: nobody goes to bed. The squad has to tell the whole quest twice."
+    "Easy: nobody goes to bed. The squad has to tell the whole quest twice."
    ],
    "note": ""
   },
@@ -2313,18 +2291,18 @@
    "count": 26,
    "each": 1,
    "total": 26,
-   "versions": 2,
-   "texts": 52,
-   "v5": "not shown",
+   "versions": 1,
+   "texts": 26,
+   "star": "3★",
    "ideas": [
     "Dragons: it takes six of us to carry the skull home. It hangs over the gate now.",
     "Slimes: the squad comes home barefoot. The slime ate their boots."
    ],
-   "note": "My own idea: v5 has no line for it. The player sees each once."
+   "note": ""
   },
   {
    "cat": "Quests and raids",
-   "what": "The squad brings home something rare",
+   "what": "The squad brings home something rare (4★ and 5★ only)",
    "names": [
     "a relic",
     "an item",
@@ -2335,9 +2313,9 @@
    "count": 4,
    "each": 4,
    "total": 16,
-   "versions": 2,
-   "texts": 32,
-   "v5": "week report",
+   "versions": 1,
+   "texts": 16,
+   "star": "the find's own",
    "ideas": [
     "A relic: the squad puts a wet, heavy bundle on the table, and nobody wants to be the one to open it."
    ],
@@ -2357,13 +2335,13 @@
    "count": 5,
    "each": 1,
    "total": 5,
-   "versions": 2,
-   "texts": 10,
-   "v5": "paper",
+   "versions": 1,
+   "texts": 5,
+   "star": "3★",
    "ideas": [
     "Bandits: our scouts lie on the ridge and count their fires. It is the last night to stop them."
    ],
-   "note": "The warning in the last week. It is shown out in the country, not at our gate."
+   "note": ""
   },
   {
    "cat": "Quests and raids",
@@ -2379,56 +2357,13 @@
    "count": 5,
    "each": 3,
    "total": 15,
-   "versions": 2,
-   "texts": 30,
-   "v5": "not shown",
+   "versions": 1,
+   "texts": 15,
+   "star": "3★",
    "ideas": [
     "Rogue soldiers: the squad rides home on the soldiers' own horses, with their banner on the saddle."
    ],
-   "note": "My own idea: today only a raid we lose gets an event."
-  },
-  {
-   "cat": "Quests and raids",
-   "what": "A request is delivered",
-   "names": null,
-   "unit": "",
-   "count": 1,
-   "each": 8,
-   "total": 8,
-   "versions": 2,
-   "texts": 16,
-   "v5": "week report",
-   "ideas": [
-    "The buyer opens every crate and counts everything twice, finds nothing wrong, and pays."
-   ],
    "note": ""
-  },
-  {
-   "cat": "The factions",
-   "what": "A conflict or an alliance ends",
-   "names": [
-    "Northern Jarldom",
-    "Western Kingdom",
-    "Eastern Empire",
-    "Southern Isles",
-    "Wolfkin Tribes",
-    "Catfolk Bazaar",
-    "Elven Woods",
-    "Dragon Throne",
-    "Orc Horde"
-   ],
-   "unit": "factions",
-   "count": 9,
-   "each": 6,
-   "total": 54,
-   "versions": 1,
-   "texts": 54,
-   "v5": "paper",
-   "ideas": [
-    "Orc Horde wins its war: the drums go on all night, and the warriors march home under the banners they took.",
-    "Eastern Empire's trade alliance ends: the customs men are back on the bridge, and open every cart."
-   ],
-   "note": "One for each of the 6 kinds. In a conflict it is the winner that we see. The older list only had how they start."
   },
   {
    "cat": "The factions",
@@ -2450,15 +2385,15 @@
    "total": 27,
    "versions": 1,
    "texts": 27,
-   "v5": "paper",
+   "star": "the gift's own",
    "ideas": [
     "Catfolk Bazaar: a caravan stops at our gate just long enough for a recruit to jump down."
    ],
-   "note": "The first gifts are in the older list. These are the ones that keep coming."
+   "note": ""
   },
   {
    "cat": "The factions",
-   "what": "They stop giving us work",
+   "what": "Favour falls under 10: no more work from them",
    "names": [
     "Northern Jarldom",
     "Western Kingdom",
@@ -2474,9 +2409,9 @@
    "count": 9,
    "each": 1,
    "total": 9,
-   "versions": 2,
-   "texts": 18,
-   "v5": "paper",
+   "versions": 1,
+   "texts": 9,
+   "star": "2★",
    "ideas": [
     "Northern Jarldom: the rider who always brings us their work goes past our gate without stopping."
    ],
@@ -2484,7 +2419,7 @@
   },
   {
    "cat": "The factions",
-   "what": "Our debt is settled",
+   "what": "Favour is back over 10: they give us work again",
    "names": [
     "Northern Jarldom",
     "Western Kingdom",
@@ -2500,32 +2435,101 @@
    "count": 9,
    "each": 1,
    "total": 9,
-   "versions": 4,
-   "texts": 36,
-   "v5": "paper",
+   "versions": 1,
+   "texts": 9,
+   "star": "2★",
+   "ideas": [
+    "Northern Jarldom: the rider stops at our gate again, and stays for a beer."
+   ],
+   "note": "New. The very first time over 10 has its own bigger event."
+  },
+  {
+   "cat": "The factions",
+   "what": "Favour falls under −10 again: they may raid us",
+   "names": [
+    "Northern Jarldom",
+    "Western Kingdom",
+    "Eastern Empire",
+    "Southern Isles",
+    "Wolfkin Tribes",
+    "Catfolk Bazaar",
+    "Elven Woods",
+    "Dragon Throne",
+    "Orc Horde"
+   ],
+   "unit": "factions",
+   "count": 9,
+   "each": 1,
+   "total": 9,
+   "versions": 1,
+   "texts": 9,
+   "star": "4★",
+   "ideas": [
+    "Orc Horde: their warriors have painted our mark on a shield, and are using it to practise."
+   ],
+   "note": "New. The first time is a bigger event, one for each faction."
+  },
+  {
+   "cat": "The factions",
+   "what": "Favour is back over −10: the debt is settled",
+   "names": [
+    "Northern Jarldom",
+    "Western Kingdom",
+    "Eastern Empire",
+    "Southern Isles",
+    "Wolfkin Tribes",
+    "Catfolk Bazaar",
+    "Elven Woods",
+    "Dragon Throne",
+    "Orc Horde"
+   ],
+   "unit": "factions",
+   "count": 9,
+   "each": 1,
+   "total": 9,
+   "versions": 1,
+   "texts": 9,
+   "star": "3★",
    "ideas": [
     "Dragon Throne: a priest strikes our name out of the great book of debts, and bows to us for the first time."
    ],
-   "note": "Moved here from the older list, not changed."
+   "note": ""
   },
   {
    "cat": "The year and the stores",
-   "what": "Spring returns, and the new year",
+   "what": "Winter arrives, spring arrives",
    "names": [
-    "spring returns",
-    "the new year"
+    "winter",
+    "spring"
    ],
-   "unit": "days",
+   "unit": "seasons",
    "count": 2,
    "each": 10,
    "total": 20,
-   "versions": 4,
-   "texts": 80,
-   "v5": "paper",
+   "versions": 1,
+   "texts": 20,
+   "star": "3★ winter, 2★ spring",
    "ideas": [
+    "Winter: see \"Moths in the Winter Coats\" below.",
     "Spring: see \"The Hens Lay Again\" below."
    ],
-   "note": "Moved here from the older list, not changed. Winter stays a bigger event, because it stops the food."
+   "note": "The same number for both."
+  },
+  {
+   "cat": "The year and the stores",
+   "what": "The new year",
+   "names": null,
+   "unit": "",
+   "count": 1,
+   "each": 10,
+   "total": 10,
+   "versions": 1,
+   "texts": 10,
+   "star": "2★",
+   "ideas": [
+    "See \"Up Early This Year\" below."
+   ],
+   "note": ""
   },
   {
    "cat": "The year and the stores",
@@ -2538,9 +2542,9 @@
    "count": 2,
    "each": 5,
    "total": 10,
-   "versions": 4,
-   "texts": 40,
-   "v5": "week report",
+   "versions": 1,
+   "texts": 10,
+   "star": "1★",
    "ideas": [
     "Autumn: the first cold morning. The blankets come out of the chests, and everyone wants the bed by the fire."
    ],
@@ -2557,9 +2561,9 @@
    "count": 2,
    "each": 4,
    "total": 8,
-   "versions": 2,
-   "texts": 16,
-   "v5": "week report",
+   "versions": 1,
+   "texts": 8,
+   "star": "3★",
    "ideas": [
     "Food: the cook boils the same bones for the third day, and nobody asks what is for supper."
    ],

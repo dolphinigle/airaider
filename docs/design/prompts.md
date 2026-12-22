@@ -275,7 +275,7 @@ Every AI-written field the player sees, by call. **E-0478 wrote the pools propos
 | paper comments | same two | `commentLine`, ~16 fixed | ❌ | pool per event effect (~20) |
 | story (the week's tiny story, D-1103 point 1461) | no AI since point 1889 | `week/story.ts` STOCK, 6 good + 6 bad, `{name}` `{building}`, the only text | 🟡 | a pool per building × good/bad (~50 each) if the stock lines grow stale |
 | event news (the list event's title and line, D-1103 point 1564; its own call `ai/prompts/event.ts` since point 1889, with its headline's comment) | the event's own news line, dealt (the AI tells it again) | `pools/event-news.json`, 3-4 an event (E-0527), dealt by `fire.ts` newsLine | ✅ (E-0527: all 2,157 events, four each) | |
-| epithet (its own call `ai/prompts/epithet.ts` since point 1889) | none | `pools/epithets.json`, by the deed (21 skills and ten years' service), dealt at the award (D-1103 point 1284) | 🟡 (building, E-0478) | deal one from the deed's pool as the AI's example too |
+| epithet (its own call `ai/prompts/epithet.ts` since point 1889) | none | `pools/epithets.json`, by the deed (21 skills and twenty years' service), dealt at the award (D-1103 point 1284) | 🟡 (building, E-0478) | deal one from the deed's pool as the AI's example too |
 
 ### moment, abilities, relic, theme
 
@@ -312,7 +312,7 @@ Not AI fields, already offline: quest card titles and hooks (`quest-cards.json`,
 
 1. Finish E-0477 (everyday remarks, per archetype): merge (the review's drops for the 91 it read, the code filters for all), top-up, lab, wire.
 2. **E-0478: the pilot**, one key of every pool, read for quality and cringe, prompts fixed for each class of fault (section 3 step 5), then **the bulk**, every key of the 17 pools:
-   - **short items, 1000 a key:** foe names (36 foe types), weapons (29 fighting styles), move names (29 moves, about 1000 written, the first 100 a manner kept), epithets (21 skills and ten years' service), trades (28 backgrounds), quarters uses (56 goods), relic names (34 relic kinds);
+   - **short items, 1000 a key:** foe names (36 foe types), weapons (29 fighting styles), move names (29 moves, about 1000 written, the first 100 a manner kept), epithets (21 skills and twenty years' service), trades (28 backgrounds), quarters uses (56 goods), relic names (34 relic kinds);
    - **everyday, 100 a key:** boss names (36 foe types, on the boss words), check lines (17 skills × sure, unsure, pass, fail), place lines (10 location types × start, win, retreat), paper comments (16 news kinds, with `{building}` and `{region}`), moments (good or bad × around the fort, at a building, on a quest, with `{a}` `{b}` `{at}`), relic lines (34 relic kinds);
    - **long examples, 100 a key:** bios (28 backgrounds), thrall looks (18 race × gender tables), expressions (20 temperaments), work poses (17 trades).
 3. Wire each pool into its prompt (one dealt example) and into the AI-off text, measure (section 5), show the designer.

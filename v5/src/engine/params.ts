@@ -864,7 +864,7 @@ export const P = {
     minWeeks: 8,             // none in a unit's first eight weeks with the company
     levels: [20],            // the first trained skill to reach each level; D-1103 point 1450 (the designer: "epithet: should gain an epithet after reaching level 20 not 10 instead", "reaching skill level 20*"): was [10, 20]
     stars: 5,                // once for each distinct skill
-    serviceYears: 10,
+    serviceYears: 20,        // D-1103 point 2005 (the designer: "change the years epithet to 20 years"): was 10
     titleChars: 36,
   },
   memories: {

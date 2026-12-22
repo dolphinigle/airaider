@@ -111,12 +111,12 @@ const moveNames: PoolSpec = {
   words: [1, 4], chars: 30, tags: () => MANNERS, explained: true, check: (x: string) => TITLE(x),
 };
 
-/** what an epithet is earned for (engine/names/epithets.ts milestones): a skill mastered or held at 5★, or ten years' service */
+/** what an epithet is earned for (engine/names/epithets.ts milestones): a skill mastered or held at 5★, or twenty years' service */
 const SKILLS = ['Melee', 'Ranged', 'Magic', 'Spirit', 'Nature', 'Athletics', 'Cooking', 'Crafting', 'Tailoring', 'Mining', 'Artistry', 'Negotiation', 'Leadership', 'Intimidation', 'Lore', 'Smithing', 'Roguery', 'Animal Handling', 'Doctor', 'Alchemy', 'Survival'];
 const epithets: PoolSpec = {
   name: 'epithets', kind: 'short', out: `${OUT}/epithets.json`, size: 300, over: 3.7, // written ~1100, the first 300 kept (E-0478 bulk: past a few hundred a deed's list pads out with synonyms, "Sly, Cunning, Crafty, Wily"); keeping more is a re-merge
   keys: () => [...SKILLS.map(k => ({ key: k, brief: `The deed: became one of the best in the company at ${SKILL_TASKS[k] ?? (k === 'Melee' ? 'fighting hand to hand' : k === 'Ranged' ? 'shooting and throwing: bows, crossbows, knives, firearms' : k === 'Magic' ? 'battle magic: fire, frost, lightning and dark spells' : 'spirit power: holy, nature, fae and animal spirits')}.` })),
-    { key: 'service', brief: 'The deed: served the company for ten years.' }],
+    { key: 'service', brief: 'The deed: served the company for twenty years.' }],
   system: [SHIP, 'Write nicknames a mercenary company gives one of its own for the deed given, said after the first name ("Bryn the Anvil", "Ada Two-Pots"): one to three words in Title Case, often starting with "the". The way soldiers really nickname each other: blunt, earthy, sometimes wry or teasing, sometimes a plain description, drawn from a deed, a habit, a look, a mishap or the tools of that skill. Each makes sense on its own, without its story, to a player who knows only the deed: "Two-Pots" on a cook, "Iron Knuckles" on a brawler. No bare object or animal that needs the story to make sense, no game words (skill names, levels). Never grand, mystical or edgy; no personal names; no invented words; no apostrophes except in a common word.', 'After each nickname write a bar and, in a few words, the story behind it, as "Two-Pots | carried two cook pots into a fight". The game keeps only the nickname; the story is there so every nickname has one.', SET].join('\n\n'),
   user: (k, n) => `${k.brief}\n\n${lines(n, 'nicknames for this deed, each with its story')}`,
   words: [1, 3], chars: 24, explained: true, check: (x: string) => TITLE(x),

@@ -1,7 +1,7 @@
 // Milestones belong to the unit. The AI supplies only the nickname, and the player chooses which one to wear. D-1103 point 1284 (the
 // designer: "epithet should not be changeable but instead a merc has a LIST of obtained epiteht they can switch between" / "by default
 // they use their first epithet, if any"): no rename; an award takes a word from the epithet pool by the deed it was earned for at once (the
-// offline game's word; keyed by the deed: the skill or ten years' service), and the week's report call names it once in its place.
+// offline game's word; keyed by the deed: the skill or twenty years' service), and the week's report call names it once in its place.
 import { remember, memoryText } from '../chronicle';
 import POOL from '../data/pools/epithets.json';
 import { P } from '../params';
@@ -73,7 +73,7 @@ function milestones(m: Merc, week: number, owned: EarnedEpithet[]): Milestone[] 
     if (v && v.star >= P.epithets.stars) found.push({ id: `star-${skill}`, why: `has ${P.epithets.stars}★ ${skill}`, feat: `has a legendary gift for ${skill}`, rarity: 6 });
   }
   if (week - m.joined >= P.epithets.serviceYears * P.calendar.yearWeeks) {
-    found.push({ id: 'service', why: `served ${P.epithets.serviceYears} years with the company`, feat: 'served the company for a decade', rarity: 8 });
+    found.push({ id: 'service', why: `served ${P.epithets.serviceYears} years with the company`, feat: 'served the company for twenty years', rarity: 8 });
   }
   return found;
 }
