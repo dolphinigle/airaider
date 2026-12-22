@@ -1,0 +1,170 @@
+{
+ "poses": [
+  {
+   "id": "thrall-intimidation-3",
+   "like": [
+    "thrall-magic-1"
+   ],
+   "why": "Both slip their own bread through cell bars to a captive"
+  },
+  {
+   "id": "thrall-cooking-3",
+   "like": [
+    "thrall-crafting-4"
+   ],
+   "why": "Both sit idle with half-peeled fruit, smirking at the viewer"
+  },
+  {
+   "id": "thrall-intimidation-1",
+   "like": [
+    "thrall-negotiation-5"
+   ],
+   "why": "Both thrust a short stick at a man from bound hands"
+  }
+ ],
+ "mercs": [
+  {
+   "id": "thrall-lore-1",
+   "like": [
+    "merc:animal-companion-3"
+   ],
+   "why": "Seated, hands working cord, soft smile lifted to the viewer"
+  },
+  {
+   "id": "thrall-magic-2",
+   "like": [
+    "merc:lore-3"
+   ],
+   "why": "Laughing gourd sweep throwing one long arc of liquid"
+  },
+  {
+   "id": "thrall-lore-3",
+   "like": [
+    "merc:cooking-2"
+   ],
+   "why": "Long stream poured from high up, half-mocking look at viewer"
+  },
+  {
+   "id": "thrall-crafting-4",
+   "like": [
+    "merc:spirit-nature-2",
+    "merc:nature-5"
+   ],
+   "why": "Lounging back with fruit in hand, lazy knowing smile"
+  },
+  {
+   "id": "thrall-melee-4",
+   "like": [
+    "merc:polearm-1"
+   ],
+   "why": "Attacker's weapon caught mid-blow in the weapon's teeth or prongs"
+  },
+  {
+   "id": "thrall-spirit-4",
+   "like": [
+    "merc:firearm-1"
+   ],
+   "why": "Groaning man slung over one shoulder, other hand busy"
+  },
+  {
+   "id": "thrall-animal-handling-5",
+   "like": [
+    "merc:weapon-and-shield-1"
+   ],
+   "why": "Deep sweeping showman's bow, arm flourished, smiling up at viewer"
+  },
+  {
+   "id": "thrall-athletics-5",
+   "like": [
+    "merc:nature-4"
+   ],
+   "why": "Caught mid-stroke sawing through heavy wood, eyes on viewer"
+  }
+ ],
+ "faces": [
+  {
+   "id": "thrall-intimidation-1",
+   "like": [
+    "thrall-alchemy-2"
+   ],
+   "why": "Heavy lids, still mouth, one corner lifting, glare, lids rising"
+  },
+  {
+   "id": "thrall-athletics-3",
+   "like": [
+    "thrall-cooking-1"
+   ],
+   "why": "Round-cheeked smile, eyes-shut belly laugh, comic huff, round-faced surprise"
+  },
+  {
+   "id": "thrall-intimidation-3",
+   "like": [
+    "thrall-animal-handling-2"
+   ],
+   "why": "Lowered eyes, shy smile into beard, hurt frown, round eyes"
+  },
+  {
+   "id": "thrall-ranged-1",
+   "like": [
+    "thrall-animal-handling-2"
+   ],
+   "why": "Lowered eyes, bashful smile, hurt frown, meek startle"
+  },
+  {
+   "id": "thrall-smithing-5",
+   "like": [
+    "thrall-melee-2"
+   ],
+   "why": "Insolent sneer, nasty grin, blazing bared teeth, sneer dropping"
+  },
+  {
+   "id": "thrall-tailoring-5",
+   "like": [
+    "thrall-survival-1"
+   ],
+   "why": "Lowered gaze, slight softening, silent heavy look, eyes lifting"
+  },
+  {
+   "id": "thrall-nature-3",
+   "like": [
+    "thrall-melee-1"
+   ],
+   "why": "Silent stillness, brief smile, straining roar, frozen flared nostrils"
+  },
+  {
+   "id": "thrall-alchemy-5",
+   "like": [
+    "thrall-lore-5"
+   ],
+   "why": "Same fixed placid smile held through all four faces"
+  },
+  {
+   "id": "thrall-melee-4",
+   "like": [
+    "thrall-leadership-1"
+   ],
+   "why": "Lidded down-the-nose look, sparing smile, cold contempt, lips parting"
+  },
+  {
+   "id": "thrall-leadership-4",
+   "like": [
+    "thrall-crafting-2"
+   ],
+   "why": "Level chin, restrained warmth, cold stare, surprise with posture held"
+  },
+  {
+   "id": "thrall-spirit-2",
+   "like": [
+    "thrall-cooking-4"
+   ],
+   "why": "Flat stare, hard mouth, minimal approval, icy eyes, slight break"
+  }
+ ],
+ "sense": [
+  {
+   "id": "thrall-nature-3",
+   "like": [],
+   "why": "Short chain between ankle fetters prevents the wide stride of a lunge"
+  }
+ ]
+}

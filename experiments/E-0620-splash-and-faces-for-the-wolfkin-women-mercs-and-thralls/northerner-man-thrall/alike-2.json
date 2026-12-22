@@ -1,0 +1,131 @@
+{
+ "poses": [],
+ "mercs": [
+  {
+   "id": "thrall-cooking-4",
+   "like": [
+    "merc:single-weapon-1"
+   ],
+   "why": "Same downward heavy cleaver chop splitting wood, cold stare at viewer"
+  }
+ ],
+ "faces": [
+  {
+   "id": "thrall-ranged-1",
+   "like": [
+    "thrall-cooking-1"
+   ],
+   "why": "Composed, tiny smile, hardened eyes, single blink; cooking-1 is crisper"
+  },
+  {
+   "id": "thrall-lore-3",
+   "like": [
+    "thrall-cooking-1"
+   ],
+   "why": "Level closed lips, faint softening, icy eyes, one slow blink"
+  },
+  {
+   "id": "thrall-doctor-2",
+   "like": [
+    "thrall-cooking-1"
+   ],
+   "why": "Level stare, barely a smile, icy eyes, slightly lifted brows"
+  },
+  {
+   "id": "thrall-mining-4",
+   "like": [
+    "thrall-crafting-1"
+   ],
+   "why": "Soft smile, rosy beam, worried pressed lips, round-eyed little gasp"
+  },
+  {
+   "id": "thrall-leadership-3",
+   "like": [
+    "thrall-crafting-1"
+   ],
+   "why": "Mild smile, bashful joy, troubled frown, softly opened mouth"
+  },
+  {
+   "id": "thrall-mining-1",
+   "like": [
+    "thrall-melee-1"
+   ],
+   "why": "Level gaze, warming eyes, clenched jaw, widened eyes; melee-1 more distinctive"
+  },
+  {
+   "id": "thrall-smithing-1",
+   "like": [
+    "thrall-melee-1"
+   ],
+   "why": "Calm and firm, eyes warm, slow glare, brows raised"
+  },
+  {
+   "id": "thrall-mining-5",
+   "like": [
+    "thrall-crafting-5"
+   ],
+   "why": "Bored flatness, barely amused, dead hard eyes, eyes flick wide"
+  },
+  {
+   "id": "thrall-animal-handling-5",
+   "like": [
+    "thrall-roguery-1"
+   ],
+   "why": "Sly half-smile, foxy grin, cold-eyed smile, frozen smirk"
+  },
+  {
+   "id": "thrall-melee-4",
+   "like": [
+    "thrall-negotiation-1"
+   ],
+   "why": "Raised chin, victorious sneer, full shout, shock turning to fury"
+  },
+  {
+   "id": "thrall-negotiation-4",
+   "like": [
+    "thrall-crafting-4"
+   ],
+   "why": "Friendly smile, belly laugh, mock huff, laughing open-mouthed surprise"
+  },
+  {
+   "id": "thrall-ranged-5",
+   "like": [
+    "thrall-leadership-2"
+   ],
+   "why": "Earnest look, shining pride, stern bearded glare, stricken face"
+  },
+  {
+   "id": "thrall-animal-handling-3",
+   "like": [
+    "thrall-survival-5"
+   ],
+   "why": "Warm smile, glowing beam, firm hurt frown, open-mouthed wonder"
+  },
+  {
+   "id": "thrall-tailoring-5",
+   "like": [
+    "thrall-athletics-1"
+   ],
+   "why": "Sunny look, rosy laughter, clumsy pout, blinking open mouth"
+  },
+  {
+   "id": "thrall-lore-4",
+   "like": [
+    "thrall-animal-handling-4"
+   ],
+   "why": "Sad steady eyes, sad smile, hard silent stare, haunted eyes"
+  }
+ ],
+ "sense": [
+  {
+   "id": "thrall-negotiation-4",
+   "like": [],
+   "why": "Holds the cheese wheel while chasing that same wheel, arms outstretched."
+  },
+  {
+   "id": "thrall-leadership-5",
+   "like": [],
+   "why": "Collar-chained wrists stop the forward thrust; short ankle chain prevents straddling."
+  }
+ ]
+}

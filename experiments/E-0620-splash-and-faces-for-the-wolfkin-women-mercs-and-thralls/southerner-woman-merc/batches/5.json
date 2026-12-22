@@ -1,0 +1,420 @@
+[
+ {
+  "id": "blood-1",
+  "plan": "Crimson gauntlet punching straight through an iron-bound shield",
+  "kind": "movement",
+  "shape": "thrust",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She punches a glowing crimson gauntlet straight through a splintering shield, half-smiling, her face turned to the viewer, eyes on the viewer",
+  "place": "On an overcast morning, on a stone bridge scattered with broken shields.",
+  "out": "a rust-red cloth bodice wrapped tight from bust to hips and laced shut, fitted teal cloth bindings covering both legs to the ankle, a pale lilac cord belt, bare shoulders, bare feet",
+  "kit": "heavy, rough gauntlets of hardened crimson light to the elbows",
+  "look": "deep warm brown skin, amber eyes, straight dark brows, long black locs wound into a heavy crown at the nape, firm square jaw",
+  "faces": [
+   "chin down, brows up, still standing",
+   "short snort, eyes creased, lips shut",
+   "red glow underneath, lower teeth showing",
+   "looking down at herself, brows puzzled"
+  ]
+ },
+ {
+  "id": "crossbow-2",
+  "plan": "Swinging out from the lookout post, shouting a laughing warning",
+  "kind": "attitude",
+  "shape": "lean",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She leans far out from the lookout post by one arm, crossbow raised, shouting with a laugh, eyes on the viewer",
+  "place": "On a bright, windy noon, on a timber lookout tower above green hills.",
+  "out": "an orange beaded halter top tied at the neck, a short cobalt fringed hide skirt over fitted shorts, beaded orange arm cuffs and ankle bands, bare midriff, sandals",
+  "kit": "a light crossbow with beaded strap, and a bolt pouch",
+  "look": "warm medium-brown skin, puffy dark curls held back by a lime-green beaded headband, big amber eyes, round full cheeks",
+  "faces": [
+   "neck craned, eyes scanning, half grinning",
+   "whistling, cheeks round, brows dancing",
+   "yelling sideways, one brow down",
+   "mouth clapped shut, eyes bulging"
+  ]
+ },
+ {
+  "id": "draconic-3",
+  "plan": "Seated on her dragon's coils, reading an unrolled star chart",
+  "kind": "quiet",
+  "shape": "sit",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "She sits on her dragon's coils with a star chart unrolled across her lap, glancing up calmly, eyes on the viewer",
+  "place": "On a clear, starry night, on a palace roof observatory with bronze star instruments.",
+  "out": "a deep rose over-robe with wide trailing sleeves worn off both shoulders, a fitted emerald and gold breast wrap, a long pleated emerald skirt, a pale-gold silk sash, a gold collar",
+  "kit": "a long emerald dragon spirit glinting with stars, and scrolls",
+  "look": "fair wheat-toned skin, long black hair in a heavy jewelled braid, dark almond eyes lined with kohl, a small gold nose stud",
+  "faces": [
+   "face tipped skyward, lids low",
+   "looking down fondly, one cheek lifted",
+   "chin lowered, cold stare, brows level",
+   "frowning upward, lips pursed, star misplaced"
+  ]
+ },
+ {
+  "id": "elemental-4",
+  "plan": "Sweeping a glowing ribbon of healing seawater from the pool",
+  "kind": "movement",
+  "shape": "cast",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She sweeps her driftwood staff, drawing a great curling ribbon of seawater from the pool, smiling softly, eyes on the viewer",
+  "place": "In soft early morning light, in a sea cave with warm salt pools.",
+  "out": "a long flowing sea-green robe closed to the collarbone and falling to the ankles, a short white hooded capelet, long white bell sleeves, a sand-coloured cord belt, soft sand slippers",
+  "kit": "a driftwood staff and a pale spiral conch",
+  "look": "warm brown skin, long dark curls crowned with white frangipani, gentle dark eyes, wide rounded cheekbones, full lips",
+  "faces": [
+   "eyes closed, face to the breeze",
+   "salt-sprayed, giggling, nose crinkled",
+   "calm lips, eyes dark as storm",
+   "wind-blown hair across face, blinking"
+  ]
+ },
+ {
+  "id": "fire-1",
+  "plan": "Leaping through a blazing hoop of fire spirits",
+  "kind": "movement",
+  "shape": "leap",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She leaps through a great hoop of linked fire spirits, arms flung wide, with a fierce open-mouthed grin, her eyes on the viewer.",
+  "place": "In deep blue twilight, on a dry riverbed beneath tall red cliffs.",
+  "out": "a sunset-magenta band top with a flame-cut hem closed over the chest, bare midriff, a short amber split skirt over smoke-grey shorts, magenta bead anklets, bare feet",
+  "kit": "a ring of small living fire spirits",
+  "look": "Tribal woman, deep brown skin, bright amber eyes, high cheekbones, broad soft nose, full lips, a tall round puff of dark coils",
+  "faces": [
+   "blazing eyes, eager grin",
+   "roaring laugh, head thrown back",
+   "bared teeth, fiery glare",
+   "jaw dropped, amber eyes huge"
+  ]
+ },
+ {
+  "id": "frost-2",
+  "plan": "One raised palm commands halt as ice spikes rise",
+  "kind": "attitude",
+  "shape": "power stance",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She stands tall behind her planted staff, one palm raised to command a halt, ice spikes rising, her stern eyes on the viewer",
+  "place": "In pale winter sun and light snow, in a high mountain pass with stone cairns.",
+  "out": "a heavy pale glacier-blue fur mantle, a fitted one-shoulder midnight-indigo dress beaded in silver and crimson, a wide crimson beaded belt, silver cuffs, soft glacier-blue fur boots",
+  "kit": "a tall carved bone staff hung with silver beads",
+  "look": "deep brown skin, long dark locs threaded with silver beads falling past her shoulders, striking pale grey eyes, strong straight brows",
+  "faces": [
+   "one brow up, waiting for silence",
+   "stern mouth, rosy cheeks betraying her",
+   "eyes closed, slow breath of frost",
+   "mouth open, order forgotten"
+  ]
+ },
+ {
+  "id": "lightning-3",
+  "plan": "Shoving bandages at you, blushing, refusing to look",
+  "kind": "attitude",
+  "shape": "power stance",
+  "low": false,
+  "eyes": "away",
+  "pose": "She holds out a roll of bandages at arm's length, her other fist crackling, scowling and blushing, her face turned aside",
+  "place": "After rain, under a clearing evening sky, beside a muddy log palisade.",
+  "out": "a sleeveless high-necked black leather brigandine with copper rivets, closed armour shut over chest and belly, a crested copper gorget, a short skirt of black tassets, a yellow silk sash, copper vambraces and greaves",
+  "kit": "fists wrapped in braided copper wire, crackling with lightning",
+  "look": "deep brown skin, tight black cornrows running to the nape, amber eyes, sharp brows, high round cheekbones, a faint blush",
+  "faces": [
+   "sideways scowl, faint blush",
+   "smile bitten back, cheeks hot",
+   "snarling shout, brows crashing down",
+   "flustered stare, whole face blushing"
+  ]
+ },
+ {
+  "id": "melee-natural-or-beast-4",
+  "plan": "Prowling through moonlit grass, her giant hyena form in step",
+  "kind": "attitude",
+  "shape": "walk",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She prowls through tall grass, her huge spotted hyena form pacing behind her, smiling faintly, her face and eyes on the viewer",
+  "place": "Under a full moon, in tall dry grass beside an old stone waterhole.",
+  "out": "an ankle-length russet hide gown fitted close from bust to calves, tawny lacing up both sides, a high bead collar in lavender-grey and tawny, braided cord bands on bare arms",
+  "kit": "a bone-beaded hunting cord at her hip",
+  "look": "warm brown skin, thick dark locs falling to the waist with bronze rings and clay beads, deep-set amber eyes, straight brows",
+  "faces": [
+   "head hung low, eyes rolled up",
+   "nose lifted, sniffing, lips sealed contentedly",
+   "giggling open-mouthed, eyes stone cold",
+   "giggle cut off, lips hooting round"
+  ]
+ },
+ {
+  "id": "ranged-unorthodox-1",
+  "plan": "Three steel-capped clubs spinning high as she winks",
+  "kind": "movement",
+  "shape": "throw",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She flings her juggling clubs into a spinning arc mid-dance, braid flying, winking with a bright smile, eyes on the viewer",
+  "place": "On a mild evening, on a painted wagon stage hung with oil lamps.",
+  "out": "a magenta silk wrap top crossed over the bust and knotted behind the neck, a sky-blue silk hanging panel over short magenta shorts, a gold-belled hip chain, gold-belled cuffs and anklets, bare midriff",
+  "kit": "three sky-blue and gold juggling clubs with steel caps",
+  "look": "warm tanned skin, long thick black braid strung with small brass bells, dark almond eyes lined in kohl, a tiny gold nose stud",
+  "faces": [
+   "bright stage smile, teasing wink",
+   "dazzling beam, chin on shoulder",
+   "sweet smile, dangerous eyes",
+   "dramatic gasp, lashes wide"
+  ]
+ },
+ {
+  "id": "spirit-nature-2",
+  "plan": "Clapping like a seal beside her clapping seal",
+  "kind": "attitude",
+  "shape": "kneel or crouch",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "She kneels beside her glowing seal, clapping just as it claps its flippers, laughing open-mouthed, both of them looking at the viewer.",
+  "place": "On a sparkling, salty morning, in a pebble cove with upturned rowing boats.",
+  "out": "a short sleeveless deep-sea-blue hooded cloak tied at the collarbone, a lemon-yellow strapless sailcloth bodice knotted at the front, bare midriff, a short seal-grey netted skirt over fitted grey shorts, bare feet",
+  "kit": "a sleek sea-foam monk seal spirit, a small hand net",
+  "look": "Mediterranean woman, light olive skin, freckles across a high-bridged nose, bright hazel eyes, strong dark brows, long loose dark-brown waves stiff with sea salt",
+  "faces": [
+   "bright eyes, bursting to laugh",
+   "wide laugh, freckled nose scrunched",
+   "puffed cheeks, stormy brows",
+   "delighted gasp, brows sky-high"
+  ]
+ },
+ {
+  "id": "throwing-3",
+  "plan": "Hurling a heavy club to protect the cattle",
+  "kind": "movement",
+  "shape": "throw",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She hurls a heavy knobbed club with her whole body, cattle massed behind her, her narrowed, steady eyes on the viewer",
+  "place": "At dusty orange sunset, by a thorn-branch cattle pen on the plain.",
+  "out": "a sienna hide halter of bone-ringed straps over a sky-blue beaded breast panel, a short skirt of fringed pale-olive hide strips over short shorts, a wide fur-trimmed belt, beaded calf wraps, bare midriff",
+  "kit": "a belt of heavy knobbed hardwood throwing clubs",
+  "look": "deep brown skin, tight black cornrows running back to a short knot at the nape, deep-set amber eyes, strong square jaw",
+  "faces": [
+   "chin on chest, eyes up, watching",
+   "silent laugh, shoulders up, teeth white",
+   "lion's stare returned, teeth clenched",
+   "head whipped round, brows split high"
+  ]
+ },
+ {
+  "id": "two-handed-heavy-4",
+  "plan": "Enemies leap into the moat to make her room",
+  "kind": "attitude",
+  "shape": "walk",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She strolls down the drawbridge, gada on her shoulder, as enemy soldiers leap into the moat, smiling coolly, eyes on the viewer.",
+  "place": "In bright late-morning sun, on the wide timber drawbridge of a moated stone castle.",
+  "out": "polished rose-gold plate, closed armour shut over chest and belly, a coiled dragon engraved on the breastplate, dragon-wing pauldrons, full plate arms, a knee-length tiered plate skirt, plate greaves and boots, a long ruby silk cape",
+  "kit": "a great gilded gada with a heavy ribbed head",
+  "look": "fair warm skin, a high-bridged nose, large dark kohl-lined almond eyes, long black hair in a thick jewelled braid, a gold forehead chain, gold drop earrings",
+  "faces": [
+   "chin high, coolly satisfied",
+   "a gracious, queenly smile",
+   "an icy stare down her nose",
+   "arched brows, deeply affronted"
+  ]
+ },
+ {
+  "id": "alchemy-1",
+  "plan": "Letting one golden drop of attar fall on her wrist",
+  "kind": "quiet",
+  "shape": "work with the hands",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She lets a single golden drop fall from a tiny vial onto her wrist, smiling knowingly, her lowered eyes on the viewer",
+  "place": "In late afternoon light, in a perfume workshop of copper stills and rose petals.",
+  "out": "a long plum velvet surcoat laced closed from hip to collarbone, a flowing amber silk underdress falling to the ankles, long amber sleeves with gold leaf cuffs, a gold chain girdle, gold-embroidered slippers",
+  "kit": "a carved sandalwood box of tiny gold-capped glass vials",
+  "look": "fair ivory skin, long straight black hair to the hips woven with fine gold chains, amber almond eyes lined in kohl, dark-rose lips",
+  "faces": [
+   "knowing half-smile, lowered lids",
+   "eyes shut, savouring smile",
+   "smile gone, cold amber stare",
+   "one arched brow, breath held"
+  ]
+ },
+ {
+  "id": "animal-handling-5",
+  "plan": "Launching her prize pigeon skyward amid a burst of wings",
+  "kind": "movement",
+  "shape": "overhead",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She launches a white pigeon skyward with both arms, wings bursting all around her, smiling smugly, her face and eyes on the viewer",
+  "place": "On a fresh, clear morning, on the balcony of a round stone pigeon tower.",
+  "out": "a buff silk blouse with long sleeves and a high ruffled collar, a sleeveless plum-brown leather bodice laced closed, a dusty-teal throat ribbon, a full buff riding skirt, tall brown boots, buff gloves",
+  "kit": "a white carrier pigeon and a small wicker carrier",
+  "look": "light olive skin, dark glossy hair in a neat braid coiled at the nape, green eyes with long lashes, a beauty mark under one eye",
+  "faces": [
+   "chin raised, superior half-smile",
+   "doting smile, quickly hidden",
+   "haughty glare, nostrils pinched",
+   "scandalised stare, lips a small o"
+  ]
+ },
+ {
+  "id": "athletics-4",
+  "plan": "Yawning through a perfectly straight pit-saw cut",
+  "kind": "movement",
+  "shape": "haul or carry",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She hauls the long pit saw up through a huge log, sawdust pouring, yawning hugely, her sleepy eyes on the viewer.",
+  "place": "On a hazy, golden late morning, on timber trestles above a deep saw pit.",
+  "out": "a loose peacock-blue cotton kurta slipping off one bare shoulder with sleeves pushed up, cream draped dhoti trousers, a marigold sash knotted at the waist, bare feet with an anklet",
+  "kit": "a long two-person pit saw with wooden end handles",
+  "look": "Indian woman, fair skin, soft oval face, heavy-lidded brown eyes, small beauty spot by the lips, long wavy black hair in a loose slipping bun",
+  "faces": [
+   "drowsy, heavy-lidded half-smile",
+   "sleepy grin, eyes nearly shut",
+   "one eye open, flat pout",
+   "suddenly wide awake, mouth open"
+  ]
+ },
+ {
+  "id": "crafting-3",
+  "plan": "Mallet striking, wood chips bursting from a huge drum shell",
+  "kind": "movement",
+  "shape": "work with the hands",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She pounds her curved knife into a great hollow log, wood chips bursting out, frowning up sceptically, eyes on the viewer",
+  "place": "In slanting mid-morning sun, in a thatched open-sided workshop full of unfinished drums.",
+  "out": "a snug moss-green heavy-knit wool tunic closed to the neck with bone toggles, iron rings at its hem, a long cinnamon wool wrap skirt falling to the ankles, cream wool forearm wraps",
+  "kit": "a curved drum-hollowing knife and a short wooden mallet",
+  "look": "warm tanned skin, thick grey-streaked black locs tied back in a heavy bundle, dark deep-set eyes, faint laugh lines, strong square jaw",
+  "faces": [
+   "skeptical frown, one brow raised",
+   "grudging smirk, laugh lines showing",
+   "thunderous scowl, lips curled",
+   "frown fallen open, brows up"
+  ]
+ },
+ {
+  "id": "intimidation-2",
+  "plan": "Glaring fiercely while kittens climb all over her",
+  "kind": "attitude",
+  "shape": "sit",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "She sits cross-legged with kittens climbing over her shoulders and lap, sparring sticks beside her, glaring hard, blushing, her eye on the viewer",
+  "place": "In a warm late afternoon, in a hay barn with dusty sunbeams.",
+  "out": "a weathered-brown boiled leather corselet with steel bands, closed armour shut over chest and belly, a chain-mail mantle over both shoulders, a knee-length sea-green leather strap kilt over fitted breeches, iron-shod boots",
+  "kit": "two cord-bound rattan sparring sticks and several small kittens",
+  "look": "deep brown skin, cropped tight black curls, one dark brown eye, the left eye scarred shut by a pale claw scar from brow to cheek",
+  "faces": [
+   "one eye glaring, lips secretly cooing",
+   "kitten on head, eye upturned, beaming",
+   "whisper-shouting, veins up, kitten asleep",
+   "collar meowing, lips whistling, eye averted"
+  ]
+ },
+ {
+  "id": "leadership-3",
+  "plan": "Whirling staff sweep upending a startled recruit",
+  "kind": "movement",
+  "shape": "turn",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She whirls round with a low staff sweep, tumbling a recruit behind her, almost smiling, her face and knowing eyes on the viewer",
+  "place": "On a crisp autumn morning, in a walled drill yard with straw dummies.",
+  "out": "a sky-blue beaded hide corset bodice covering her bust and belly, tight bark-brown hide breeches to the calf, a short fringed bark-brown hide cape, a lime-yellow beaded collar, plain leather sandals",
+  "kit": "a tall hardwood staff carved with ring patterns",
+  "look": "deep brown skin, tight black cornrows to the nape threaded with grey, amber eyes, high wide cheekbones, faint laugh lines",
+  "faces": [
+   "one eye closed, lips clicking tongue",
+   "looking away, blinking back proud tears",
+   "terrible calm smile, brows raised high",
+   "beaten by recruit, chin pulled in"
+  ]
+ },
+ {
+  "id": "mining-2",
+  "plan": "Underwater, wrenching red coral loose in a burst of bubbles",
+  "kind": "movement",
+  "shape": "haul or carry",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She wrenches a big branch of red coral loose underwater, hair and bubbles swirling, grinning wide, her face and eyes on the viewer",
+  "place": "In shafts of midday sun, under clear blue sea beside a sunken stone statue.",
+  "out": "a coral-red knotted cloth top tied at the sternum and trimmed with small white shells, matching short bottoms, an aqua cord net wrap knotted low on the hips, bare midriff, bare feet",
+  "kit": "a short iron pry knife and an aqua net bag",
+  "look": "sun-tanned skin, long dark brown waves flowing past her shoulders, bright blue-grey eyes, full round cheeks, a wide mouth",
+  "faces": [
+   "easy grin, sun-squinted eyes",
+   "whooping laugh, cheeks bunched",
+   "crooked scowl, half amused",
+   "cheeks puffed, eyes popping"
+  ]
+ },
+ {
+  "id": "negotiation-1",
+  "plan": "Leaning over the spice table, palm out for payment",
+  "kind": "attitude",
+  "shape": "lean",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She leans across her spice table, abacus in one hand, the other palm held out for payment, smiling faintly, eyes on the viewer",
+  "place": "In dry mid-morning heat, under the arches of a brick caravan inn courtyard.",
+  "out": "a knee-length burgundy coat with long sleeves, buttoned closed to the neck, a wide pistachio silk sash, slim dark trousers, soft ankle boots, a sheer ash-pink headscarf trailing over one shoulder",
+  "kit": "a brass-beaded wooden abacus and a heavy leather coin pouch",
+  "look": "warm brown skin, long loose black hair beneath a sheer ash-pink headscarf, heavy-lidded dark eyes lined in kohl, strong straight nose",
+  "faces": [
+   "appraising stare, faint smile",
+   "slow smile of clear profit",
+   "flat eyes, mouth like stone",
+   "one brow twitching upward"
+  ]
+ },
+ {
+  "id": "roguery-5",
+  "plan": "Scolding you while offering her hand to dance",
+  "kind": "attitude",
+  "shape": "lean",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She leans in, scolding you with her folded fan while grudgingly holding out her other hand to dance, frowning, blushing, eyes on the viewer.",
+  "place": "On a festive winter evening, in a chandelier-lit ballroom with tall frosted windows.",
+  "out": "a butter-yellow satin corset gown fitted close from square neckline to knee, black back lacing, bare shoulders, black lace cuffs, powder-blue ribbon choker, sheer black stockings, black buckled heels",
+  "kit": "a folding black lace fan on ivory sticks",
+  "look": "light olive skin, dark auburn ringlets pinned at the sides with powder-blue ribbons and falling behind, flashing green eyes, sharp arched brows, small pointed chin",
+  "faces": [
+   "lips pursed mid-tut, eyes rolling",
+   "dancing, eyes shut, scowl forgotten",
+   "chin tucked, scolding, brows bouncing",
+   "toe stepped on, lips bitten, eyes watering"
+  ]
+ },
+ {
+  "id": "survival-4",
+  "plan": "Kneeling in ferns, shyly peeking over gathered leaves",
+  "kind": "attitude",
+  "shape": "kneel or crouch",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "She kneels among ferns hugging a bunch of healing leaves up to her chin, blushing and smiling softly, her shy eyes on the viewer",
+  "place": "In misty, green morning light, by a mossy ruined wall deep in the jungle.",
+  "out": "a close-fitting jungle-green surcoat closed to the neck and falling to the knee, long narrow sleeves, marigold vine embroidery, laced sides, fitted white linen breeches, soft green knee boots",
+  "kit": "a woven bamboo herb basket and a small curved sickle",
+  "look": "tanned golden-brown skin, a long thick black braid over one shoulder, soft brown almond eyes, a rounded face, a tiny gold nose stud",
+  "faces": [
+   "peering up through her lashes",
+   "nose in leaves, cheeks lifted",
+   "small firm mouth, pink nose",
+   "shoulders up, eyes squeezed shut"
+  ]
+ }
+]

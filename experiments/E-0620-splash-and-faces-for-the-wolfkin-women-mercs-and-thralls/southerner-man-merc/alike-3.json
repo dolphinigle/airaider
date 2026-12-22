@@ -1,0 +1,260 @@
+{
+ "poses": [
+  {
+   "id": "melee-unorthodox-4",
+   "like": [
+    "two-handed-graceful-4"
+   ],
+   "why": "Whirling spin, long blade circling the body, wild grin at viewer"
+  },
+  {
+   "id": "smithing-3",
+   "like": [
+    "smithing-5"
+   ],
+   "why": "Hammer striking glowing metal, sparks bursting, smiling at viewer"
+  },
+  {
+   "id": "two-handed-heavy-4",
+   "like": [
+    "polearm-3"
+   ],
+   "why": "Wide level sweep of long-hafted blade, stern unmoved face"
+  },
+  {
+   "id": "bow-4",
+   "like": [
+    "bow-1"
+   ],
+   "why": "Standing archer shooting past us, still face turned to viewer"
+  },
+  {
+   "id": "magic-unorthodox-3",
+   "like": [
+    "magic-unorthodox-1"
+   ],
+   "why": "Showman sweeps arms wide, conjured beasts burst out around him"
+  },
+  {
+   "id": "fire-4",
+   "like": [
+    "cooking-3"
+   ],
+   "why": "Chin on hand at bar or table, same knowing smile"
+  },
+  {
+   "id": "frost-1",
+   "like": [
+    "nature-5"
+   ],
+   "why": "Lazy sprawl on a heap, one hand up holding something round"
+  },
+  {
+   "id": "unarmed-1",
+   "like": [
+    "firearm-1"
+   ],
+   "why": "Limp sailor slung over one shoulder, sour scowl, by the sea"
+  }
+ ],
+ "faces": [
+  {
+   "id": "leadership-2",
+   "like": [
+    "two-handed-heavy-1"
+   ],
+   "why": "Proud look, head-back laugh, bellowing shout, loud open-mouthed surprise"
+  },
+  {
+   "id": "two-handed-heavy-3",
+   "like": [
+    "two-handed-heavy-1"
+   ],
+   "why": "Fierce grin, head-back booming laugh, war shout, jaw-dropped surprise"
+  },
+  {
+   "id": "cooking-5",
+   "like": [
+    "lightning-1"
+   ],
+   "why": "Simmering stare, fierce grin, full shout, wild gape"
+  },
+  {
+   "id": "smithing-2",
+   "like": [
+    "throwing-2"
+   ],
+   "why": "Heavy-lidded calm, gentle closed-mouth smile, blazing eyes, slow lids"
+  },
+  {
+   "id": "alchemy-5",
+   "like": [
+    "melee-natural-or-beast-4"
+   ],
+   "why": "Cocky leer, toothy grin, snarling sneer, shock turned to glee"
+  },
+  {
+   "id": "fire-3",
+   "like": [
+    "survival-2"
+   ],
+   "why": "Soft half-smile, crinkled beam, heavy sad frown, widened eyes"
+  },
+  {
+   "id": "alchemy-4",
+   "like": [
+    "elemental-2"
+   ],
+   "why": "Sleepy calm, soft smile, quiet disappointed frown, mild surprise"
+  },
+  {
+   "id": "intimidation-6",
+   "like": [
+    "blood-4"
+   ],
+   "why": "Worried half-smile, warm beam, unhappy frown, wide-eyed flinch"
+  },
+  {
+   "id": "nature-1",
+   "like": [
+    "elemental-3"
+   ],
+   "why": "Bright smile, wide open grin, puffed-cheek pout, round mouth"
+  },
+  {
+   "id": "melee-unorthodox-2",
+   "like": [
+    "lore-3"
+   ],
+   "why": "Friendly smile, big cheery laugh, let-down frown, open-mouthed amazement"
+  },
+  {
+   "id": "lore-1",
+   "like": [
+    "draconic-4"
+   ],
+   "why": "Starry-eyed smile, huge beam, hot indignant scowl, thrilled gasp"
+  },
+  {
+   "id": "firearm-1",
+   "like": [
+    "animal-companion-1"
+   ],
+   "why": "Sour scowl, grudging smile, spitting rage, eyes popping open"
+  },
+  {
+   "id": "athletics-4",
+   "like": [
+    "elemental-1"
+   ],
+   "why": "Raised-brow disdain, grudging smirk, scornful glare, doubtful squint"
+  },
+  {
+   "id": "animal-handling-4",
+   "like": [
+    "melee-natural-or-beast-1"
+   ],
+   "why": "Unimpressed stare, one-sided smile, slow cold glare, barely reacts"
+  },
+  {
+   "id": "bow-1",
+   "like": [
+    "lightning-4"
+   ],
+   "why": "Half-lidded hauteur, slight lip movement, icy chin-up stare, brief surprise"
+  },
+  {
+   "id": "blood-3",
+   "like": [
+    "lightning-2"
+   ],
+   "why": "Gruff scowl, beard-hidden smile, thunderous bared teeth, scowl collapsing"
+  },
+  {
+   "id": "two-handed-heavy-2",
+   "like": [
+    "faith-2"
+   ],
+   "why": "Soft-edged glower, tender grin, huge bellow, wet wobbling shock"
+  },
+  {
+   "id": "artistry-4",
+   "like": [
+    "nature-3"
+   ],
+   "why": "Cool critical stare, rare curt approval, thinned lips, stiff recoil"
+  },
+  {
+   "id": "two-handed-graceful-1",
+   "like": [
+    "lore-5"
+   ],
+   "why": "Weary gaze, sad smile, silent glare, breath-held haunted look"
+  },
+  {
+   "id": "weapon-and-shield-2",
+   "like": [
+    "negotiation-4"
+   ],
+   "why": "Unreadable calm, barely moved mouth, silent hard stare, tiny surprise"
+  },
+  {
+   "id": "ranged-unorthodox-1",
+   "like": [
+    "negotiation-4"
+   ],
+   "why": "Patient calm, barely curved mouth, stony silence, single blink"
+  },
+  {
+   "id": "spirit-nature-4",
+   "like": [
+    "athletics-2"
+   ],
+   "why": "Heavy-lidded ease, slow lazy smile, calm flat stare, lids lifting"
+  },
+  {
+   "id": "alchemy-2",
+   "like": [
+    "single-weapon-4"
+   ],
+   "why": "Sly look, crooked grin, tight cold smile, caught-out wince"
+  }
+ ],
+ "sense": [
+  {
+   "id": "survival-1",
+   "like": [],
+   "why": "Both hands lift the giant fish; none left for spear and bag."
+  },
+  {
+   "id": "bow-3",
+   "like": [],
+   "why": "Short loose hide wrap could not cover him at full sprint."
+  },
+  {
+   "id": "nature-4",
+   "like": [],
+   "why": "Basket on hip, lemon offered, pruning saw: three things, two hands."
+  },
+  {
+   "id": "lightning-1",
+   "like": [],
+   "why": "Short breechclout flaps would fly up in a mid-air leap."
+  },
+  {
+   "id": "throwing-1",
+   "like": [],
+   "why": "Short side-knotted waistcloth would swing open in a full-body whirl."
+  },
+  {
+   "id": "two-handed-heavy-2",
+   "like": [],
+   "why": "Heavy plate gauntlets contradict gently milking a small goat."
+  },
+  {
+   "id": "dark-2",
+   "like": [],
+   "why": "Loose hide loincloth on a cord would fly up leaping down."
+  }
+ ]
+}

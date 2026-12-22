@@ -1,0 +1,101 @@
+{
+ "poses": [
+  {
+   "id": "thrall-animal-handling-2",
+   "like": [
+    "thrall-survival-4"
+   ],
+   "why": "Both lie back at night, baby animal asleep on them, warning viewer."
+  }
+ ],
+ "mercs": [
+  {
+   "id": "thrall-negotiation-2",
+   "like": [
+    "merc:intimidation-7",
+    "merc:dark-1"
+   ],
+   "why": "Immovable sit, long iron tool across lap, same hard stare"
+  },
+  {
+   "id": "thrall-ranged-3",
+   "like": [
+    "merc:survival-3",
+    "merc:animal-companion-2"
+   ],
+   "why": "Whirling a corded weight in a circle, same dazzling showman's joy"
+  },
+  {
+   "id": "thrall-leadership-5",
+   "like": [
+    "merc:intimidation-2"
+   ],
+   "why": "Barring the way with a long stick, same stern guard"
+  }
+ ],
+ "faces": [
+  {
+   "id": "thrall-negotiation-4",
+   "like": [
+    "thrall-negotiation-2"
+   ],
+   "why": "Sealed stare, one lifted corner, hardening eyes, single slow blink"
+  },
+  {
+   "id": "thrall-alchemy-4",
+   "like": [
+    "thrall-spirit-2"
+   ],
+   "why": "Level calm, small smile, firm jaw, ears up with breath held"
+  },
+  {
+   "id": "thrall-smithing-1",
+   "like": [
+    "thrall-tailoring-3"
+   ],
+   "why": "Composed, slight nod, flared nostrils, one caught breath"
+  },
+  {
+   "id": "thrall-alchemy-2",
+   "like": [
+    "thrall-animal-handling-1"
+   ],
+   "why": "Soft eyes, full-cheeked smile, small pout, ears-up surprise"
+  },
+  {
+   "id": "thrall-nature-4",
+   "like": [
+    "thrall-magic-1"
+   ],
+   "why": "Still calm, softening eyes, long look, slow blink with ears lifting"
+  },
+  {
+   "id": "thrall-crafting-5",
+   "like": [
+    "thrall-roguery-4"
+   ],
+   "why": "Flat look, dry smirk, sidelong distrust, briefly widened eyes"
+  },
+  {
+   "id": "thrall-nature-2",
+   "like": [
+    "thrall-mining-5"
+   ],
+   "why": "Sidelong scorn, sour sneer, bared teeth, sneer lost to surprise"
+  },
+  {
+   "id": "thrall-doctor-3",
+   "like": [
+    "thrall-survival-5"
+   ],
+   "why": "Composed, neat restrained smile, pressed lips, wide eyes with ears moving"
+  }
+ ],
+ "sense": [
+  {
+   "id": "thrall-nature-1",
+   "like": [],
+   "why": "Both arms hug the tree, so he cannot hold the basket."
+  }
+ ]
+}

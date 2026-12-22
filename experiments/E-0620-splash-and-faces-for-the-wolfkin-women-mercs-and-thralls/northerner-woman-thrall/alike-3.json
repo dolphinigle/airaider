@@ -1,0 +1,149 @@
+{
+ "poses": [
+  {
+   "id": "thrall-negotiation-4",
+   "like": [
+    "thrall-mining-5"
+   ],
+   "why": "Both whirl round showing off a shallow wooden tray of gems."
+  },
+  {
+   "id": "thrall-roguery-1",
+   "like": [
+    "thrall-animal-handling-3"
+   ],
+   "why": "Both tiptoe past sleepers and a snoring guard, hugging their load."
+  },
+  {
+   "id": "thrall-melee-2",
+   "like": [
+    "thrall-nature-5"
+   ],
+   "why": "Both swing a long-hafted tool sideways, straw flying, fierce at viewer."
+  }
+ ],
+ "mercs": [
+  {
+   "id": "thrall-magic-1",
+   "like": [
+    "merc:lightning-1"
+   ],
+   "why": "Same wide sweep trailing a blazing ribbon of light"
+  },
+  {
+   "id": "thrall-melee-2",
+   "like": [
+    "merc:two-handed-heavy-3"
+   ],
+   "why": "Same wide two-handed sweep of a long blade, angry face"
+  },
+  {
+   "id": "thrall-intimidation-2",
+   "like": [
+    "merc:intimidation-6"
+   ],
+   "why": "Leaning in a night prison, small iron thing dangling, faint smile"
+  },
+  {
+   "id": "thrall-smithing-3",
+   "like": [
+    "merc:polearm-4"
+   ],
+   "why": "Sitting at rest, big hammer against shoulder, lazy half-smile"
+  },
+  {
+   "id": "thrall-ranged-3",
+   "like": [
+    "merc:throwing-1"
+   ],
+   "why": "Same laughing full-body hurl of a short hand-thrown weapon"
+  },
+  {
+   "id": "thrall-spirit-5",
+   "like": [
+    "merc:animal-companion-2"
+   ],
+   "why": "Lounging back against her animal companion, smug knowing smile"
+  },
+  {
+   "id": "thrall-roguery-2",
+   "like": [
+    "merc:throwing-3"
+   ],
+   "why": "Sitting by her winnings, fanned gaming pieces in hand, sly smirk"
+  }
+ ],
+ "faces": [
+  {
+   "id": "thrall-roguery-1",
+   "like": [
+    "thrall-melee-3"
+   ],
+   "why": "Bright smile, big laugh, puffed-cheek pout, round-eyed gasp; keep melee-3"
+  },
+  {
+   "id": "thrall-intimidation-4",
+   "like": [
+    "thrall-melee-3"
+   ],
+   "why": "Easy smile, huge beam, pout, round mouth; keep melee-3"
+  },
+  {
+   "id": "thrall-roguery-2",
+   "like": [
+    "thrall-survival-4"
+   ],
+   "why": "Side glance, sly grin, thin smile, darting eyes; keep survival-4"
+  },
+  {
+   "id": "thrall-tailoring-2",
+   "like": [
+    "thrall-smithing-5"
+   ],
+   "why": "Level stare, eyes barely warm, harden, then lose count; keep smithing-5"
+  },
+  {
+   "id": "thrall-crafting-4",
+   "like": [
+    "thrall-smithing-5"
+   ],
+   "why": "Blank stare that only softens, hardens, then stalls; keep smithing-5"
+  },
+  {
+   "id": "thrall-magic-5",
+   "like": [
+    "thrall-spirit-1"
+   ],
+   "why": "Peaceful look, tender smile, sorrowful frown, softly parted lips; keep spirit-1"
+  },
+  {
+   "id": "thrall-lore-1",
+   "like": [
+    "thrall-animal-handling-3"
+   ],
+   "why": "Unsure smile, shy glow, trembling frown, shoulders-up squeak; keep animal-handling-3"
+  },
+  {
+   "id": "thrall-intimidation-2",
+   "like": [
+    "thrall-tailoring-1"
+   ],
+   "why": "Heavy lids, slow smile, cold stare, parted lips; keep tailoring-1"
+  },
+  {
+   "id": "thrall-melee-4",
+   "like": [
+    "thrall-negotiation-4"
+   ],
+   "why": "Raised brow, smug lowered lids, icy smile, dropped pose; keep negotiation-4"
+  },
+  {
+   "id": "thrall-melee-2",
+   "like": [
+    "thrall-animal-handling-2"
+   ],
+   "why": "Glare, toothy savage grin, wild snarl, startled beast; keep animal-handling-2"
+  }
+ ],
+ "sense": []
+}

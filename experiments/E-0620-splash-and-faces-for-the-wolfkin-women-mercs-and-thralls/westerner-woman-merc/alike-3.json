@@ -1,0 +1,76 @@
+{
+ "poses": [],
+ "faces": [
+  {
+   "id": "polearm-1",
+   "like": [
+    "unarmed-3"
+   ],
+   "why": "Still watchfulness, barely-there smile, unmoving stare, one slow surprised blink"
+  },
+  {
+   "id": "draconic-1",
+   "like": [
+    "unarmed-3"
+   ],
+   "why": "Level closed mouth, small smile, lowered-brow stare, contained surprise"
+  },
+  {
+   "id": "smithing-3",
+   "like": [
+    "weapon-and-shield-1"
+   ],
+   "why": "Level stillness, approving nod, hard glare, tightly held shock"
+  },
+  {
+   "id": "throwing-2",
+   "like": [
+    "weapon-and-shield-3"
+   ],
+   "why": "Lifted chin, superior smile, icy glare, offended gasp"
+  },
+  {
+   "id": "fire-4",
+   "like": [
+    "single-weapon-2"
+   ],
+   "why": "Half-lidded warmth, teasing smile, sweet-smiling anger, amused raised brows"
+  },
+  {
+   "id": "frost-2",
+   "like": [
+    "single-weapon-2"
+   ],
+   "why": "Drowsy warmth, teasing smile, chilly smiling anger, lifted brows"
+  },
+  {
+   "id": "blood-1",
+   "like": [
+    "doctor-4"
+   ],
+   "why": "Knowing calm, slow wicked smile, icy dead-eyed smile, arched brow"
+  },
+  {
+   "id": "holy-1",
+   "like": [
+    "doctor-3"
+   ],
+   "why": "Tender attention, soft rosy smile, gentle reproach, breathless worried brows"
+  },
+  {
+   "id": "magic-unorthodox-2",
+   "like": [
+    "animal-handling-1"
+   ],
+   "why": "Star's poise, dazzling stage smile, grand glare, theatrical open mouth"
+  },
+  {
+   "id": "melee-natural-or-beast-3",
+   "like": [
+    "spirit-nature-3"
+   ],
+   "why": "Unreadable calm, faint lip curve, still animal stare, widened eyes"
+  }
+ ],
+ "sense": []
+}

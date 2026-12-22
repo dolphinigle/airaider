@@ -1,0 +1,99 @@
+{
+ "poses": [],
+ "mercs": [
+  {
+   "id": "thrall-melee-3",
+   "like": [
+    "merc:weapon-and-shield-2"
+   ],
+   "why": "Braced shield caught at impact, debris bursting, hard eyes on viewer"
+  },
+  {
+   "id": "thrall-intimidation-4",
+   "like": [
+    "merc:animal-handling-4"
+   ],
+   "why": "Lying in straw at night, hand-feeding a tiny animal"
+  }
+ ],
+ "faces": [
+  {
+   "id": "thrall-cooking-3",
+   "like": [
+    "thrall-animal-handling-5"
+   ],
+   "why": "Both: worried look, shy smile, trembling wet frown, flat-eared round eyes"
+  },
+  {
+   "id": "thrall-magic-4",
+   "like": [
+    "thrall-leadership-1"
+   ],
+   "why": "Both: smouldering glare, one-tusk sneer, blazing rage, glare briefly breaking"
+  },
+  {
+   "id": "thrall-tailoring-1",
+   "like": [
+    "thrall-negotiation-3"
+   ],
+   "why": "Both: judging brow, approving nod, razor-thin glare, lips coming open"
+  },
+  {
+   "id": "thrall-animal-handling-2",
+   "like": [
+    "thrall-melee-4"
+   ],
+   "why": "Both: drifting dreamy smile, eyes-shut joy, soft pout, blank open mouth"
+  },
+  {
+   "id": "thrall-spirit-5",
+   "like": [
+    "thrall-tailoring-3"
+   ],
+   "why": "Both: tender smile, glowing joy, brave hurt frown, hand-to-heart gasp"
+  },
+  {
+   "id": "thrall-lore-3",
+   "like": [
+    "thrall-alchemy-2"
+   ],
+   "why": "Both: sideways glance, blushing delight, puffed cheeks, bashful startle"
+  },
+  {
+   "id": "thrall-survival-5",
+   "like": [
+    "thrall-ranged-4"
+   ],
+   "why": "Both: faraway gaze, misty soft smile, reluctant frown, deer-like alertness"
+  },
+  {
+   "id": "thrall-magic-1",
+   "like": [
+    "thrall-roguery-3"
+   ],
+   "why": "Both: lofty smile, radiant beam, grand glare, wide-eyed theatrical gasp"
+  },
+  {
+   "id": "thrall-lore-1",
+   "like": [
+    "thrall-cooking-4"
+   ],
+   "why": "Both: knowing smile, low chuckle, motherly reproof, mild unhurried surprise"
+  },
+  {
+   "id": "thrall-artistry-3",
+   "like": [
+    "thrall-tailoring-5"
+   ],
+   "why": "Both: level cold stare, eyelid-only approval, slitted eyes, barely visible shock"
+  },
+  {
+   "id": "thrall-mining-1",
+   "like": [
+    "thrall-smithing-1"
+   ],
+   "why": "Both: calm closed mouth, faint smile, silent hard stare, quiet surprise"
+  }
+ ],
+ "sense": []
+}

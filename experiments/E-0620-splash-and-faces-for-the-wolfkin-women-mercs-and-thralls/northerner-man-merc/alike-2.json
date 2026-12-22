@@ -1,0 +1,304 @@
+{
+ "poses": [
+  {
+   "id": "survival-3",
+   "like": [
+    "polearm-1"
+   ],
+   "why": "Spear in a huge river fish, water exploding, calm eyes"
+  },
+  {
+   "id": "smithing-5",
+   "like": [
+    "draconic-1"
+   ],
+   "why": "Forge hammer crashing down on hot metalwork amid sparks and flame"
+  },
+  {
+   "id": "athletics-1",
+   "like": [
+    "crafting-2"
+   ],
+   "why": "Heavy maul smashed down on upright timber, splinters flying, unreadable stare"
+  },
+  {
+   "id": "frost-1",
+   "like": [
+    "blood-3"
+   ],
+   "why": "Both hands brace a see-through magic barrier against crashing timber"
+  },
+  {
+   "id": "intimidation-2",
+   "like": [
+    "intimidation-8"
+   ],
+   "why": "Planted stance, wooden club on shoulder, other hand raised, smiling"
+  },
+  {
+   "id": "firearm-2",
+   "like": [
+    "holy-1"
+   ],
+   "why": "Rigid, proud salute with long weapon upright before the chest"
+  },
+  {
+   "id": "melee-natural-or-beast-2",
+   "like": [
+    "single-weapon-2"
+   ],
+   "why": "Arms folded, frowning and blushing, eyes turned away"
+  },
+  {
+   "id": "negotiation-4",
+   "like": [
+    "ranged-unorthodox-1"
+   ],
+   "why": "Sits cross-legged, holding out a small pictured tablet or card"
+  },
+  {
+   "id": "melee-unorthodox-4",
+   "like": [
+    "faith-4"
+   ],
+   "why": "Bronze weight whirled round on a chain in a wide arc"
+  },
+  {
+   "id": "two-handed-graceful-2",
+   "like": [
+    "two-handed-graceful-1"
+   ],
+   "why": "One flowing sweep of a long curved two-hand blade, coolly calm"
+  },
+  {
+   "id": "firearm-3",
+   "like": [
+    "firearm-4"
+   ],
+   "why": "Gun caught at the shot, flame and smoke, grim face"
+  },
+  {
+   "id": "mining-3",
+   "like": [
+    "holy-4"
+   ],
+   "why": "Walks with load on one shoulder, light held out, smiling"
+  }
+ ],
+ "faces": [
+  {
+   "id": "smithing-5",
+   "like": [
+    "dark-4"
+   ],
+   "why": "Same sleepless gaze, mournful smile, hollow glare, haunted freeze"
+  },
+  {
+   "id": "nature-3",
+   "like": [
+    "dark-4"
+   ],
+   "why": "Same faraway gaze, weary smile, grim stare, haunted shock"
+  },
+  {
+   "id": "cooking-2",
+   "like": [
+    "animal-companion-1"
+   ],
+   "why": "Same soft calm, gentle smile, slow heavy-browed frown, mild surprise"
+  },
+  {
+   "id": "intimidation-2",
+   "like": [
+    "unarmed-2"
+   ],
+   "why": "Same calm look, small kind smile, disappointed frown, soft concern"
+  },
+  {
+   "id": "throwing-3",
+   "like": [
+    "smithing-2"
+   ],
+   "why": "Same lowered look, shy smile, sad frown, flinching shock"
+  },
+  {
+   "id": "animal-companion-3",
+   "like": [
+    "holy-4"
+   ],
+   "why": "Same eager look, bright smile, puffed-cheek frown, round-eyed startle"
+  },
+  {
+   "id": "nature-2",
+   "like": [
+    "mining-3"
+   ],
+   "why": "Same friendly look, warm smile, let-down frown, blinking surprise"
+  },
+  {
+   "id": "athletics-2",
+   "like": [
+    "weapon-and-shield-2"
+   ],
+   "why": "Same rowdy grin, huge mirth, full roar, jaw-dropped glee"
+  },
+  {
+   "id": "dark-3",
+   "like": [
+    "bow-4"
+   ],
+   "why": "Same scornful look, crooked smirk, curled lip, sneer lost"
+  },
+  {
+   "id": "firearm-4",
+   "like": [
+    "smithing-3"
+   ],
+   "why": "Same sour scowl, grudging amusement, red-faced bellow, jolted grump"
+  },
+  {
+   "id": "crafting-4",
+   "like": [
+    "two-handed-graceful-4"
+   ],
+   "why": "Same cool appraisal, tiny nod, tight-lipped glare, appalled look"
+  },
+  {
+   "id": "alchemy-1",
+   "like": [
+    "lore-2"
+   ],
+   "why": "Same cool appraisal, thin satisfied smile, icy glare, cracked composure"
+  },
+  {
+   "id": "single-weapon-1",
+   "like": [
+    "cooking-5"
+   ],
+   "why": "Same flat stare, dry twitch, hard jaw, suspicious squint"
+  },
+  {
+   "id": "leadership-4",
+   "like": [
+    "crossbow-1"
+   ],
+   "why": "Same measuring stare, curt approval, icy glare, recalculating squint"
+  },
+  {
+   "id": "dark-2",
+   "like": [
+    "fae-3"
+   ],
+   "why": "Same pleasant smile, quiet delight, cold-eyed smile, smile slipping"
+  },
+  {
+   "id": "intimidation-5",
+   "like": [
+    "fae-3"
+   ],
+   "why": "Same polite smile, creased pleasure, dead-eyed smile, mask faltering"
+  },
+  {
+   "id": "intimidation-1",
+   "like": [
+    "fae-3"
+   ],
+   "why": "Same gentle smile, slow pleasure, frozen-eyed smile, smile fading"
+  },
+  {
+   "id": "animal-companion-2",
+   "like": [
+    "tailoring-4"
+   ],
+   "why": "Same attentive poise, composed smile, cold courtesy, discreet surprise"
+  },
+  {
+   "id": "roguery-2",
+   "like": [
+    "artistry-1"
+   ],
+   "why": "Same posed allure, dazzling smile, proud pout, dramatic gasp"
+  },
+  {
+   "id": "doctor-5",
+   "like": [
+    "tailoring-1"
+   ],
+   "why": "Same bashful look, pink-cheeked smile, tearful wobble, scarlet blush"
+  },
+  {
+   "id": "roguery-4",
+   "like": [
+    "dual-wield-2"
+   ],
+   "why": "Same sly smirk, rich mirth, dangerous smile, brows-up stall"
+  },
+  {
+   "id": "intimidation-7",
+   "like": [
+    "fire-4"
+   ],
+   "why": "Same droopy stare, dry one-sided amusement, flat scowl, eyes opening"
+  },
+  {
+   "id": "roguery-3",
+   "like": [
+    "two-handed-graceful-1"
+   ],
+   "why": "Same distant gaze, faintest smile, icy stare, brief composure slip"
+  },
+  {
+   "id": "single-weapon-3",
+   "like": [
+    "polearm-1"
+   ],
+   "why": "Same still stare, eyes-only softening, stony anger, minimal surprise"
+  },
+  {
+   "id": "crafting-2",
+   "like": [
+    "lore-3"
+   ],
+   "why": "Same wordless stare, slight softening, cold glare, frozen shock"
+  },
+  {
+   "id": "dual-wield-4",
+   "like": [
+    "bow-1"
+   ],
+   "why": "Same calm level gaze, slow smile, narrowed look, quiet surprise"
+  }
+ ],
+ "sense": [
+  {
+   "id": "cooking-4",
+   "like": [],
+   "why": "Slamming dough needs both hands, but he also holds pin and peel."
+  },
+  {
+   "id": "alchemy-3",
+   "like": [],
+   "why": "A bottle in each hand leaves no hand to pull corks."
+  },
+  {
+   "id": "weapon-and-shield-4",
+   "like": [],
+   "why": "Rigid steel hoop skirt would jam or tip up sitting on a bunk."
+  },
+  {
+   "id": "survival-1",
+   "like": [],
+   "why": "Short loincloth on a cord cannot reliably cover him lying stretched out."
+  },
+  {
+   "id": "animal-handling-5",
+   "like": [],
+   "why": "Short knotted loincloth would fall open in a sprawled, leaning-back pose."
+  },
+  {
+   "id": "spirit-nature-1",
+   "like": [],
+   "why": "Low-slung bark loincloth would not cover him sprawled on one elbow."
+  }
+ ]
+}

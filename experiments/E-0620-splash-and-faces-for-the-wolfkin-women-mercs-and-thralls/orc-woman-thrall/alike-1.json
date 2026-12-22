@@ -1,0 +1,256 @@
+{
+ "poses": [
+  {
+   "id": "thrall-melee-1",
+   "like": [
+    "thrall-intimidation-2"
+   ],
+   "why": "Both lunge at viewer, chain snapping taut behind, roaring in sandy pit"
+  },
+  {
+   "id": "thrall-animal-handling-2",
+   "like": [
+    "thrall-animal-handling-3"
+   ],
+   "why": "Both laugh, holding food dish high while small animals climb them"
+  },
+  {
+   "id": "thrall-athletics-3",
+   "like": [
+    "thrall-ranged-5"
+   ],
+   "why": "Both trudge under huge back-load, leaning on long weapon as staff"
+  },
+  {
+   "id": "thrall-survival-5",
+   "like": [
+    "thrall-ranged-4"
+   ],
+   "why": "Both lean at high barred window, wistfully watching far hills"
+  },
+  {
+   "id": "thrall-smithing-1",
+   "like": [
+    "thrall-crafting-2"
+   ],
+   "why": "Both raise heavy hammer overhead, chained, about to strike workshop piece"
+  }
+ ],
+ "mercs": [
+  {
+   "id": "thrall-melee-2",
+   "like": [
+    "merc:survival-3"
+   ],
+   "why": "High leap, long spear drawn back, proud smile at viewer"
+  },
+  {
+   "id": "thrall-artistry-5",
+   "like": [
+    "merc:roguery-3"
+   ],
+   "why": "Sweeping elegant dance with large fan in a marble hall"
+  },
+  {
+   "id": "thrall-ranged-3",
+   "like": [
+    "merc:crossbow-2"
+   ],
+   "why": "Fires big crossbow sideways mid-motion, wildly joyful at viewer"
+  },
+  {
+   "id": "thrall-cooking-3",
+   "like": [
+    "merc:throwing-3"
+   ],
+   "why": "Stumbles forward hugging a load, piece flying loose, panicked face"
+  },
+  {
+   "id": "thrall-melee-4",
+   "like": [
+    "merc:polearm-3"
+   ],
+   "why": "Huge merry sideways sweep of a big club, beaming"
+  },
+  {
+   "id": "thrall-survival-3",
+   "like": [
+    "merc:dark-4"
+   ],
+   "why": "Leans back hauling a toothed beast by a line, laughing"
+  },
+  {
+   "id": "thrall-ranged-5",
+   "like": [
+    "merc:mining-3"
+   ],
+   "why": "Carries an exhausted man out through a gateway, gentle steady gaze"
+  },
+  {
+   "id": "thrall-negotiation-3",
+   "like": [
+    "merc:negotiation-1"
+   ],
+   "why": "Holds up small brass balance with loaded pans, facing viewer"
+  }
+ ],
+ "faces": [
+  {
+   "id": "thrall-negotiation-4",
+   "like": [
+    "thrall-artistry-2"
+   ],
+   "why": "Smug look, purring smile, icy smile, scandalised open mouth"
+  },
+  {
+   "id": "thrall-leadership-2",
+   "like": [
+    "thrall-lore-1"
+   ],
+   "why": "Soft knowing look, low chuckle, motherly frown, amused raised brows"
+  },
+  {
+   "id": "thrall-animal-handling-3",
+   "like": [
+    "thrall-lore-1"
+   ],
+   "why": "Cosy half-smile, creased eyes, motherly disappointment, brows-up soft gasp"
+  },
+  {
+   "id": "thrall-leadership-3",
+   "like": [
+    "thrall-roguery-5"
+   ],
+   "why": "Polite smile, deeper smile, cold-eyed smile, quick recalculating slip"
+  },
+  {
+   "id": "thrall-doctor-5",
+   "like": [
+    "thrall-tailoring-2"
+   ],
+   "why": "Glazed smile, wider empty smile, fixed smile, frozen slow blink"
+  },
+  {
+   "id": "thrall-doctor-3",
+   "like": [
+    "thrall-spirit-2"
+   ],
+   "why": "Soft calm eyes, peaceful smile, sorrowful gaze, gentle widening"
+  },
+  {
+   "id": "thrall-doctor-4",
+   "like": [
+    "thrall-crafting-1"
+   ],
+   "why": "Measuring stare, one mouth corner, narrowed eyes, slight brow lift"
+  },
+  {
+   "id": "thrall-nature-1",
+   "like": [
+    "thrall-artistry-3"
+   ],
+   "why": "Blank stare, eyes-only softening, cold look, single blink"
+  },
+  {
+   "id": "thrall-intimidation-2",
+   "like": [
+    "thrall-magic-4"
+   ],
+   "why": "Smouldering glare, tusky sneer, fiery roar, fury suddenly checked"
+  },
+  {
+   "id": "thrall-smithing-3",
+   "like": [
+    "thrall-magic-4"
+   ],
+   "why": "Hard glare, mocking sneer, blazing eyes, defiance cracking"
+  },
+  {
+   "id": "thrall-artistry-5",
+   "like": [
+    "thrall-cooking-2"
+   ],
+   "why": "Regal chin, gracious softening, down-nose stare, composure slipping"
+  },
+  {
+   "id": "thrall-spirit-1",
+   "like": [
+    "thrall-cooking-2"
+   ],
+   "why": "Raised chin, guarded graciousness, lofty contempt, dignity slipping"
+  },
+  {
+   "id": "thrall-artistry-4",
+   "like": [
+    "thrall-nature-3"
+   ],
+   "why": "Bashful look, hidden smile, small hurt pout, deep blush"
+  },
+  {
+   "id": "thrall-alchemy-5",
+   "like": [
+    "thrall-athletics-4"
+   ],
+   "why": "Sidelong scowl, averted blush, angry scowl, blushing to the ears"
+  },
+  {
+   "id": "thrall-melee-2",
+   "like": [
+    "thrall-magic-1"
+   ],
+   "why": "Star's raised chin, dazzling smile, grand scowl, huge-eyed stage gasp"
+  },
+  {
+   "id": "thrall-magic-5",
+   "like": [
+    "thrall-mining-4"
+   ],
+   "why": "Crooked grin, foxy glee, sharp-eyed smile, smile slipping when caught"
+  },
+  {
+   "id": "thrall-crafting-5",
+   "like": [
+    "thrall-roguery-1"
+   ],
+   "why": "Playful grin, big laugh, mock pout, delighted gasp"
+  },
+  {
+   "id": "thrall-cooking-5",
+   "like": [
+    "thrall-animal-handling-1"
+   ],
+   "why": "Empty stare, barely softened, dull set jaw, blank parted-lip blink"
+  },
+  {
+   "id": "thrall-melee-1",
+   "like": [
+    "thrall-spirit-4"
+   ],
+   "why": "Twitching lips, toothy grin, wild bared teeth, shrunken pupils"
+  },
+  {
+   "id": "thrall-mining-5",
+   "like": [
+    "thrall-doctor-1"
+   ],
+   "why": "Level composure, tiny satisfaction, icy gaze, one minimal flicker"
+  }
+ ],
+ "sense": [
+  {
+   "id": "thrall-cooking-1",
+   "like": [],
+   "why": "Short wrap skirt could not cover her in a low crouch."
+  },
+  {
+   "id": "thrall-doctor-2",
+   "like": [],
+   "why": "Short wrap hem would fly up in a fast spin."
+  },
+  {
+   "id": "thrall-athletics-4",
+   "like": [],
+   "why": "Short ankle chain does not allow storming up steep steps."
+  }
+ ]
+}

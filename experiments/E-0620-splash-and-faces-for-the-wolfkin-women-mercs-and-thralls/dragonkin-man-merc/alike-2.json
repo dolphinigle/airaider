@@ -1,0 +1,283 @@
+{
+ "poses": [
+  {
+   "id": "two-handed-graceful-1",
+   "like": [
+    "two-handed-graceful-2",
+    "single-weapon-1"
+   ],
+   "why": "Same deep forward lunge, long blade driven out, assured half-smile"
+  },
+  {
+   "id": "roguery-5",
+   "like": [
+    "crossbow-3"
+   ],
+   "why": "Both sit patting the empty seat beside them in invitation"
+  },
+  {
+   "id": "negotiation-5",
+   "like": [
+    "smithing-2"
+   ],
+   "why": "Both stroll, wares on shoulder, holding one out with a smile"
+  },
+  {
+   "id": "crafting-4",
+   "like": [
+    "crafting-1",
+    "smithing-4"
+   ],
+   "why": "All sit astride their work, tool biting, shavings or dust flying"
+  },
+  {
+   "id": "holy-1",
+   "like": [
+    "frost-4"
+   ],
+   "why": "Both stop a mountain fall with glowing shield in snowy pass"
+  },
+  {
+   "id": "holy-4",
+   "like": [
+    "holy-2"
+   ],
+   "why": "Both offer an open hand warmly, surrounded by golden holy light"
+  },
+  {
+   "id": "nature-4",
+   "like": [
+    "alchemy-3",
+    "mining-5"
+   ],
+   "why": "All recline at length, holding out a treat to the viewer"
+  },
+  {
+   "id": "throwing-4",
+   "like": [
+    "ranged-unorthodox-3"
+   ],
+   "why": "Both hurl a heavy lump, round belly swinging, smiling good-naturedly"
+  },
+  {
+   "id": "animal-companion-2",
+   "like": [
+    "animal-handling-4"
+   ],
+   "why": "Both lie along a big animal's back, smiling contentedly"
+  }
+ ],
+ "faces": [
+  {
+   "id": "mining-2",
+   "like": [
+    "roguery-3"
+   ],
+   "why": "Same empty-headed cheer, sunny beam, puzzled pout, round-mouthed gape"
+  },
+  {
+   "id": "athletics-4",
+   "like": [
+    "bow-4"
+   ],
+   "why": "Same drowsy lids, lazy amusement, sleepy pout, one eye popped"
+  },
+  {
+   "id": "weapon-and-shield-3",
+   "like": [
+    "crossbow-1"
+   ],
+   "why": "Same measuring stare, tiny nod, icy glare, small controlled shock"
+  },
+  {
+   "id": "crafting-5",
+   "like": [
+    "crossbow-1"
+   ],
+   "why": "Same thin-lipped stare, approving nod, icy glare, stiff shock"
+  },
+  {
+   "id": "unarmed-1",
+   "like": [
+    "elemental-1"
+   ],
+   "why": "Same level gaze, minimal warmth, lowered brow, one slow blink"
+  },
+  {
+   "id": "crossbow-4",
+   "like": [
+    "elemental-1"
+   ],
+   "why": "Same still gaze, slight softening, lowered brow, one slow blink"
+  },
+  {
+   "id": "dual-wield-2",
+   "like": [
+    "faith-1"
+   ],
+   "why": "Same mild calm, round-cheeked smile, heavy disappointed frown, soft surprise"
+  },
+  {
+   "id": "frost-3",
+   "like": [
+    "animal-companion-2"
+   ],
+   "why": "Same trusting gaze, full-cheeked smile, trembling pout, innocent surprise"
+  },
+  {
+   "id": "intimidation-8",
+   "like": [
+    "animal-companion-2"
+   ],
+   "why": "Same soft look, glowing smile, quivering hurt, small worried shock"
+  },
+  {
+   "id": "doctor-3",
+   "like": [
+    "artistry-3"
+   ],
+   "why": "Same cheery grin, tongue-out laugh, blown-out cheeks, loud gape"
+  },
+  {
+   "id": "tailoring-3",
+   "like": [
+    "artistry-3"
+   ],
+   "why": "Same bubbly look, huge laugh, puffed-cheek pout, big gasp"
+  },
+  {
+   "id": "bow-3",
+   "like": [
+    "artistry-3"
+   ],
+   "why": "Same perky look, huge grin, puffed-cheek scowl, dropped jaw"
+  },
+  {
+   "id": "crafting-4",
+   "like": [
+    "animal-handling-1"
+   ],
+   "why": "Same easy smile, open laugh, let-down frown, mild surprise"
+  },
+  {
+   "id": "smithing-2",
+   "like": [
+    "animal-handling-1"
+   ],
+   "why": "Same open smile, hearty joy, let-down frown, open-mouthed surprise"
+  },
+  {
+   "id": "faith-3",
+   "like": [
+    "lore-2"
+   ],
+   "why": "Same bright attention, nervous smile, puffed-cheek frown, ear-fin alarm"
+  },
+  {
+   "id": "crafting-3",
+   "like": [
+    "alchemy-4"
+   ],
+   "why": "Same grand smile, dazzling grin, wounded glare, theatrical gape"
+  },
+  {
+   "id": "leadership-3",
+   "like": [
+    "elemental-4"
+   ],
+   "why": "Same pleasant smile, silky satisfaction, hard-eyed smile, slipping composure"
+  },
+  {
+   "id": "melee-unorthodox-3",
+   "like": [
+    "intimidation-7"
+   ],
+   "why": "Same closed-eyed smile, soft chuckle, smiling anger with eyes opening"
+  },
+  {
+   "id": "tailoring-2",
+   "like": [
+    "alchemy-3"
+   ],
+   "why": "Same crooked smile, shameless grin, tight fake smile, caught-out shock"
+  },
+  {
+   "id": "crossbow-2",
+   "like": [
+    "artistry-5"
+   ],
+   "why": "Same one-fanged look, tongue-out grin, bared fangs, lost cool"
+  },
+  {
+   "id": "ranged-unorthodox-4",
+   "like": [
+    "animal-handling-2"
+   ],
+   "why": "Same rough smirk, roaring fanged laugh, beastly glare, delighted gape"
+  },
+  {
+   "id": "melee-unorthodox-2",
+   "like": [
+    "smithing-4"
+   ],
+   "why": "Same sour scowl, one-sided smirk, jutting jaw, scowl knocked loose"
+  },
+  {
+   "id": "elemental-2",
+   "like": [
+    "smithing-4"
+   ],
+   "why": "Same sour scowl, grudging one-sided grin, fierce scowl, raised brows"
+  },
+  {
+   "id": "mining-4",
+   "like": [
+    "faith-2"
+   ],
+   "why": "Same tired stare, weary smile, grim clenched jaw, haunted freeze"
+  },
+  {
+   "id": "bow-1",
+   "like": [
+    "nature-2"
+   ],
+   "why": "Same half-lidded calm, faint half-smile, cool stare, barely-there surprise"
+  },
+  {
+   "id": "unarmed-2",
+   "like": [
+    "fire-1"
+   ],
+   "why": "Same down-the-snout look, faint regal smile, slit-eyed disdain, brief lapse"
+  },
+  {
+   "id": "fae-2",
+   "like": [
+    "lightning-2"
+   ],
+   "why": "Same devoted gaze, tender smile, restrained noble frown, widened eyes"
+  },
+  {
+   "id": "crossbow-3",
+   "like": [
+    "polearm-3"
+   ],
+   "why": "Same heavy scowl, crooked reluctant smile, snorting anger, scowl gone"
+  },
+  {
+   "id": "two-handed-heavy-1",
+   "like": [
+    "animal-handling-5"
+   ],
+   "why": "Same silent stare, slow smile, burning-eyed fury, frozen shock"
+  },
+  {
+   "id": "cooking-2",
+   "like": [
+    "blood-2"
+   ],
+   "why": "Same cool gaze, barely-there smile, narrow icy stare, contained shock"
+  }
+ ],
+ "sense": []
+}

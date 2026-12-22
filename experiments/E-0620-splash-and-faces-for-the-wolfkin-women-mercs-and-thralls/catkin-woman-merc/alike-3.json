@@ -1,0 +1,149 @@
+{
+ "poses": [
+  {
+   "id": "bow-4",
+   "like": [
+    "crossbow-4"
+   ],
+   "why": "Both lounge back smiling, bow-type weapon laid across the lap"
+  },
+  {
+   "id": "polearm-2",
+   "like": [
+    "draconic-2"
+   ],
+   "why": "Both rush forward behind a driven spear, open-mouthed and exhilarated"
+  },
+  {
+   "id": "unarmed-2",
+   "like": [
+    "draconic-1"
+   ],
+   "why": "Both land an effortless, empty-handed high kick that smashes its target"
+  }
+ ],
+ "faces": [
+  {
+   "id": "intimidation-3",
+   "like": [
+    "firearm-2"
+   ],
+   "why": "Flat stare, slightly warmer eyes, narrowed eyes, startled blink"
+  },
+  {
+   "id": "dark-1",
+   "like": [
+    "single-weapon-2"
+   ],
+   "why": "Cool calm, faint warm-eyed smile, icy stillness, slight eye reaction"
+  },
+  {
+   "id": "unarmed-3",
+   "like": [
+    "animal-handling-3"
+   ],
+   "why": "Level calm, warm-eyed nod, set jaw, restrained surprise"
+  },
+  {
+   "id": "blood-1",
+   "like": [
+    "fae-3"
+   ],
+   "why": "Half-lidded secrecy, closed-lip smile, slow burning stare, quiet surprise"
+  },
+  {
+   "id": "intimidation-1",
+   "like": [
+    "melee-natural-or-beast-3"
+   ],
+   "why": "Velvety calm, slow smile, quiet menace, lids lifting"
+  },
+  {
+   "id": "faith-4",
+   "like": [
+    "negotiation-2",
+    "alchemy-3"
+   ],
+   "why": "Calculating look, knowing smile, sweet smile with hard eyes, smile failing"
+  },
+  {
+   "id": "alchemy-3",
+   "like": [
+    "negotiation-2",
+    "faith-4"
+   ],
+   "why": "Weighing look, slow smile, smiling venom, smile lost"
+  },
+  {
+   "id": "artistry-2",
+   "like": [
+    "leadership-3"
+   ],
+   "why": "Queenly cool, gracious smile, icy look down, poise slipping"
+  },
+  {
+   "id": "spirit-nature-4",
+   "like": [
+    "melee-unorthodox-4"
+   ],
+   "why": "Sly look, crooked grin, narrowed eyes with tight smile, caught out"
+  },
+  {
+   "id": "melee-natural-or-beast-4",
+   "like": [
+    "fire-4"
+   ],
+   "why": "Dreamy gaze, delighted parted-lip smile, small pouty frown, tiny gasp"
+  },
+  {
+   "id": "crafting-2",
+   "like": [
+    "elemental-1"
+   ],
+   "why": "Tender gaze, warm smile, disappointed frown, soft parted-lip surprise"
+  },
+  {
+   "id": "mining-2",
+   "like": [
+    "bow-3"
+   ],
+   "why": "Shy peek, tiny glowing smile, wobbly pout, flustered ears"
+  },
+  {
+   "id": "leadership-2",
+   "like": [
+    "blood-4"
+   ],
+   "why": "Perky look, huge grin, bunched-brow pout, ears or curls up"
+  },
+  {
+   "id": "elemental-2",
+   "like": [
+    "doctor-4"
+   ],
+   "why": "Worried face, teary relief, shaky upset, panicked fright"
+  },
+  {
+   "id": "intimidation-5",
+   "like": [
+    "athletics-3"
+   ],
+   "why": "Hard stare, small grudging smile, clenched blazing glare, alert surprise"
+  },
+  {
+   "id": "negotiation-4",
+   "like": [
+    "animal-handling-1"
+   ],
+   "why": "Steady attention, full warm smile, firm honest frown, mild surprise"
+  },
+  {
+   "id": "intimidation-7",
+   "like": [
+    "survival-2"
+   ],
+   "why": "Chin-out defiance, crooked cocky grin, toothy snarl, bravado failing"
+  }
+ ],
+ "sense": []
+}

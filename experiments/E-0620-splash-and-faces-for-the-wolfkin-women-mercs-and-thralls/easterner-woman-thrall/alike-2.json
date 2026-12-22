@@ -1,0 +1,146 @@
+{
+ "poses": [
+  {
+   "id": "thrall-tailoring-4",
+   "like": [
+    "thrall-tailoring-1"
+   ],
+   "why": "Both stitch a giant man's worn garment; keep tailoring-1, rewrite tailoring-4"
+  }
+ ],
+ "mercs": [
+  {
+   "id": "thrall-doctor-3",
+   "like": [
+    "merc:doctor-1"
+   ],
+   "why": "Seated at sickbed, tending patient with warm bowl, same tender smile"
+  },
+  {
+   "id": "thrall-magic-1",
+   "like": [
+    "merc:magic-unorthodox-3"
+   ],
+   "why": "Lifts a censer as its trail becomes a conjured animal"
+  },
+  {
+   "id": "thrall-mining-1",
+   "like": [
+    "merc:athletics-3"
+   ],
+   "why": "Long-handled hammer heaved high overhead in both hands, same instant"
+  },
+  {
+   "id": "thrall-melee-3",
+   "like": [
+    "merc:two-handed-heavy-1"
+   ],
+   "why": "Giant's crashing weapon stopped dead on a raised iron bar"
+  }
+ ],
+ "faces": [
+  {
+   "id": "thrall-melee-1",
+   "like": [
+    "thrall-survival-4",
+    "thrall-animal-handling-3"
+   ],
+   "why": "Level gaze, small smile, set-jaw stare, barely startled composure"
+  },
+  {
+   "id": "thrall-animal-handling-5",
+   "like": [
+    "thrall-roguery-2",
+    "thrall-alchemy-3"
+   ],
+   "why": "Sly half-smile, slow pleasure, smile with cold eyes, parted lips"
+  },
+  {
+   "id": "thrall-magic-2",
+   "like": [
+    "thrall-roguery-1"
+   ],
+   "why": "Lofty raised chin, proud smile, curled lip, grand gasp"
+  },
+  {
+   "id": "thrall-nature-5",
+   "like": [
+    "thrall-lore-2"
+   ],
+   "why": "Bashful look, blushing smile, hurt eyes, small parted-lip gasp"
+  },
+  {
+   "id": "thrall-crafting-1",
+   "like": [
+    "thrall-negotiation-4"
+   ],
+   "why": "Warm attentive eyes, rosy smile, hurt tight lips, worried breath"
+  },
+  {
+   "id": "thrall-artistry-2",
+   "like": [
+    "thrall-animal-handling-1"
+   ],
+   "why": "Bright-eyed grin, big open laugh, playful pout, round mouth"
+  },
+  {
+   "id": "thrall-mining-5",
+   "like": [
+    "thrall-athletics-1"
+   ],
+   "why": "Hard glare, lopsided sneer, clenched teeth, scowl jolted wide"
+  },
+  {
+   "id": "thrall-nature-3",
+   "like": [
+    "thrall-spirit-3"
+   ],
+   "why": "Dull gaze, almost-smile, weary set jaw, faint parted-lip surprise"
+  },
+  {
+   "id": "thrall-magic-5",
+   "like": [
+    "thrall-tailoring-4"
+   ],
+   "why": "Worried brows, teary smile, trembling upset, shoulders-up fright"
+  },
+  {
+   "id": "thrall-leadership-4",
+   "like": [
+    "thrall-ranged-3"
+   ],
+   "why": "Flat stare, unsmiling approval, colder stare, lids merely lifting"
+  },
+  {
+   "id": "thrall-intimidation-4",
+   "like": [
+    "thrall-smithing-3"
+   ],
+   "why": "Blank face, slight softening, heavier stare, tiny upward flicker"
+  },
+  {
+   "id": "thrall-tailoring-1",
+   "like": [
+    "thrall-leadership-2"
+   ],
+   "why": "Knowing smile, crinkled warmth, smile gone cool, amused raised brows"
+  }
+ ],
+ "sense": [
+  {
+   "id": "thrall-negotiation-1",
+   "like": [],
+   "why": "Straight knee-length shift cannot cover her sitting cross-legged."
+  },
+  {
+   "id": "thrall-mining-4",
+   "like": [],
+   "why": "Closely roped wrists cannot steady two baskets and hold lamp out."
+  },
+  {
+   "id": "thrall-roguery-5",
+   "like": [],
+   "why": "Beads cannot be threaded onto a chain fixed at both ends."
+  }
+ ]
+}

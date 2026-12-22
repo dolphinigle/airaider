@@ -1,0 +1,181 @@
+{
+ "poses": [
+  {
+   "id": "alchemy-5",
+   "like": [
+    "alchemy-2"
+   ],
+   "why": "Both lean in, glass dropper raised, one drop about to fall"
+  },
+  {
+   "id": "two-handed-graceful-2",
+   "like": [
+    "two-handed-graceful-3"
+   ],
+   "why": "Both arch deeply backward, long blade sweeping round them, smiling blissfully"
+  },
+  {
+   "id": "elemental-2",
+   "like": [
+    "elemental-1"
+   ],
+   "why": "Both stand balancing floating elements above one raised palm"
+  },
+  {
+   "id": "roguery-4",
+   "like": [
+    "intimidation-3"
+   ],
+   "why": "Both hold a falling man low in one arm, stick in other"
+  }
+ ],
+ "faces": [
+  {
+   "id": "roguery-4",
+   "like": [
+    "bow-2"
+   ],
+   "why": "Level gaze, closed-lip softening, icy stare, identical slow blink"
+  },
+  {
+   "id": "intimidation-7",
+   "like": [
+    "unarmed-1"
+   ],
+   "why": "Cool appraisal, curt nod, flat stare, slightly raised brows"
+  },
+  {
+   "id": "draconic-3",
+   "like": [
+    "firearm-4",
+    "polearm-4"
+   ],
+   "why": "Cold stare, one lip corner, narrowed eyes, barely visible shock"
+  },
+  {
+   "id": "holy-3",
+   "like": [
+    "dual-wield-1"
+   ],
+   "why": "Chin-out sneer, fanged grin, thick-browed snarl, scowling shock"
+  },
+  {
+   "id": "blood-4",
+   "like": [
+    "lightning-1"
+   ],
+   "why": "Cocky smirk, huge fanged grin, blazing snarl, fierce surprise"
+  },
+  {
+   "id": "roguery-1",
+   "like": [
+    "blood-3"
+   ],
+   "why": "Lowered lashes, slow smile, unsmiling red stare, lashes lifted"
+  },
+  {
+   "id": "two-handed-graceful-3",
+   "like": [
+    "fire-2"
+   ],
+   "why": "Poised look, stage smile, fierce glower, painted O mouth"
+  },
+  {
+   "id": "animal-handling-1",
+   "like": [
+    "crossbow-4"
+   ],
+   "why": "Bright grin, huge open laugh, loud scowl, dropped jaw"
+  },
+  {
+   "id": "magic-unorthodox-4",
+   "like": [
+    "alchemy-3"
+   ],
+   "why": "Dimpled eagerness, beaming grin, bristling pout, delighted shock"
+  },
+  {
+   "id": "roguery-2",
+   "like": [
+    "athletics-3"
+   ],
+   "why": "Dreamy smile, beaming, puffy pout, blank round blink"
+  },
+  {
+   "id": "cooking-2",
+   "like": [
+    "dual-wield-4"
+   ],
+   "why": "Shy peek, tiny smile, trembling frown, deep blush"
+  },
+  {
+   "id": "dark-3",
+   "like": [
+    "bow-4"
+   ],
+   "why": "Attentive look, small earnest smile, set jaw, plain surprise"
+  },
+  {
+   "id": "mining-1",
+   "like": [
+    "leadership-3"
+   ],
+   "why": "Patient calm, crinkled eyes, silent heavy look, listening ears"
+  },
+  {
+   "id": "ranged-unorthodox-3",
+   "like": [
+    "throwing-2"
+   ],
+   "why": "Crooked grin, tongue out, thinned smile, bluff caught out"
+  },
+  {
+   "id": "lightning-4",
+   "like": [
+    "fae-4"
+   ],
+   "why": "Courteous calm, sly smile, hardened politeness, tiny slip"
+  },
+  {
+   "id": "survival-4",
+   "like": [
+    "athletics-2",
+    "cooking-5"
+   ],
+   "why": "Relaxed, lazy smile, unimpressed look, sleepy eyes opening"
+  },
+  {
+   "id": "single-weapon-2",
+   "like": [
+    "draconic-2"
+   ],
+   "why": "Flushed heavy lids, hungry grin, bared teeth, scarlet gasp"
+  },
+  {
+   "id": "weapon-and-shield-1",
+   "like": [
+    "intimidation-3"
+   ],
+   "why": "Soft calm, warm smile, heavy frown, gentle concerned surprise"
+  },
+  {
+   "id": "unarmed-3",
+   "like": [
+    "frost-2"
+   ],
+   "why": "Tender look, rosy smile, firm sad frown, worried eyes"
+  }
+ ],
+ "sense": [
+  {
+   "id": "two-handed-graceful-2",
+   "like": [],
+   "why": "Mid-thigh sheath rides up in deep backbend; sheer overdress hides nothing."
+  },
+  {
+   "id": "alchemy-2",
+   "like": [],
+   "why": "Pinching nose, using dropper and holding flask needs three hands."
+  }
+ ]
+}

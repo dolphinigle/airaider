@@ -1,0 +1,127 @@
+{
+ "poses": [
+  {
+   "id": "thrall-leadership-5",
+   "like": [
+    "thrall-athletics-5"
+   ],
+   "why": "Sits awake, tool on lap, exhausted thralls asleep on her shoulder"
+  },
+  {
+   "id": "thrall-negotiation-5",
+   "like": [
+    "thrall-cooking-3"
+   ],
+   "why": "Sits queenlike on upturned tub, smugly watching a beaten guard comply"
+  },
+  {
+   "id": "thrall-melee-4",
+   "like": [
+    "thrall-cooking-5"
+   ],
+   "why": "Holds long tool crosswise as barrier, shielding frightened person behind her"
+  }
+ ],
+ "mercs": [
+  {
+   "id": "thrall-intimidation-2",
+   "like": [
+    "merc:intimidation-4"
+   ],
+   "why": "Effortless, bored wooden-sword parry of a trainee's blade in a pit"
+  },
+  {
+   "id": "thrall-mining-5",
+   "like": [
+    "merc:mining-4"
+   ],
+   "why": "Grinning miner flings glittering finds from a round sieve or pan"
+  }
+ ],
+ "faces": [
+  {
+   "id": "thrall-artistry-1",
+   "like": [
+    "thrall-magic-2"
+   ],
+   "why": "Same regal brow, dazzling grin, flared-nostril glare, grand gasp"
+  },
+  {
+   "id": "thrall-ranged-2",
+   "like": [
+    "thrall-nature-1"
+   ],
+   "why": "Same sunny smile, open grin, playful grimace, identical whooping shock"
+  },
+  {
+   "id": "thrall-animal-handling-4",
+   "like": [
+    "thrall-alchemy-1"
+   ],
+   "why": "Same lowered eyes, pink-cheeked smile, mild frown, round-eyed shock"
+  },
+  {
+   "id": "thrall-leadership-2",
+   "like": [
+    "thrall-roguery-2"
+   ],
+   "why": "Same averted gaze, hesitant smile, hurt pout, burning blush"
+  },
+  {
+   "id": "thrall-athletics-3",
+   "like": [
+    "thrall-doctor-1"
+   ],
+   "why": "Same cool gaze, barely-there warmth, frozen stare, one slow blink"
+  },
+  {
+   "id": "thrall-mining-2",
+   "like": [
+    "thrall-roguery-3"
+   ],
+   "why": "Same distant gaze, secretive glint, cold scrutiny, caught breath"
+  },
+  {
+   "id": "thrall-spirit-5",
+   "like": [
+    "thrall-intimidation-1"
+   ],
+   "why": "Same half-lidded smile, deepening smile, smiling narrowed eyes, tiny shock"
+  },
+  {
+   "id": "thrall-artistry-3",
+   "like": [
+    "thrall-mining-4"
+   ],
+   "why": "Same steady gaze, small warm smile, lowered brows, upward-snapping eyes"
+  },
+  {
+   "id": "thrall-spirit-3",
+   "like": [
+    "thrall-animal-handling-2"
+   ],
+   "why": "Same dreamy gaze, soft delight, tiny puzzled frown, wide-eyed wonder"
+  },
+  {
+   "id": "thrall-artistry-4",
+   "like": [
+    "thrall-alchemy-3"
+   ],
+   "why": "Same unblinking stare, fixated smile, burning fury, shrunken trembling pupils"
+  },
+  {
+   "id": "thrall-cooking-2",
+   "like": [
+    "thrall-smithing-1"
+   ],
+   "why": "Same hard stare, one-sided sneer, bared-teeth fury, shot-up brows"
+  }
+ ],
+ "sense": [
+  {
+   "id": "thrall-crafting-1",
+   "like": [],
+   "why": "Wrists chained close to collar leave no room to crank a brace"
+  }
+ ]
+}

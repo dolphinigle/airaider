@@ -1,0 +1,85 @@
+{
+ "poses": [],
+ "mercs": [
+  {
+   "id": "thrall-smithing-1",
+   "like": [
+    "merc:smithing-5"
+   ],
+   "why": "Both hammer a metal vessel-shaped piece as bright flecks fly"
+  },
+  {
+   "id": "thrall-spirit-1",
+   "like": [
+    "merc:tailoring-4"
+   ],
+   "why": "Both sit quietly drawing thread through cloth, smiling softly"
+  },
+  {
+   "id": "thrall-athletics-2",
+   "like": [
+    "merc:nature-5"
+   ],
+   "why": "Both drag a heavy load behind by a line over the shoulder"
+  },
+  {
+   "id": "thrall-negotiation-2",
+   "like": [
+    "merc:magic-unorthodox-1"
+   ],
+   "why": "Both sit at ease with teacup and teapot, coolly half-smiling"
+  },
+  {
+   "id": "thrall-tailoring-5",
+   "like": [
+    "merc:tailoring-2"
+   ],
+   "why": "Both fling out a huge billowing cloth, gently happy"
+  }
+ ],
+ "faces": [
+  {
+   "id": "thrall-artistry-1",
+   "like": [
+    "thrall-nature-1"
+   ],
+   "why": "Lifted chin, dazzling smile, theatrical glare, grand open-mouthed shock"
+  },
+  {
+   "id": "thrall-spirit-4",
+   "like": [
+    "thrall-intimidation-2"
+   ],
+   "why": "Hard-jawed stare, one-fang sneer, roar, clenched wide-eyed shock"
+  },
+  {
+   "id": "thrall-ranged-5",
+   "like": [
+    "thrall-lore-1"
+   ],
+   "why": "Shy glance, blushing small smile, flustered frown, scarlet speechless shock"
+  },
+  {
+   "id": "thrall-artistry-2",
+   "like": [
+    "thrall-melee-2"
+   ],
+   "why": "Down-the-nose look, tiny approving smile, icy glare, affronted shock"
+  },
+  {
+   "id": "thrall-mining-2",
+   "like": [
+    "thrall-animal-handling-3"
+   ],
+   "why": "Calm closed lips, eye-only warmth, silent stare, held breath"
+  },
+  {
+   "id": "thrall-tailoring-2",
+   "like": [
+    "thrall-nature-3"
+   ],
+   "why": "Drowsy smile, sleepy beam, sleepy pout, eyes finally wide"
+  }
+ ],
+ "sense": []
+}

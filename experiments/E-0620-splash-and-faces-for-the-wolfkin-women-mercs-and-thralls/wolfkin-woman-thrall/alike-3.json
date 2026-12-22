@@ -1,0 +1,95 @@
+{
+ "poses": [
+  {
+   "id": "thrall-alchemy-1",
+   "like": [
+    "thrall-alchemy-4"
+   ],
+   "why": "Keep id; both work long-handled tool in vat, smiling down at suds"
+  },
+  {
+   "id": "thrall-intimidation-3",
+   "like": [
+    "thrall-cooking-5"
+   ],
+   "why": "Keep id; both bar the way, long tool crosswise, stern stare"
+  },
+  {
+   "id": "thrall-roguery-2",
+   "like": [
+    "thrall-lore-3"
+   ],
+   "why": "Keep id; both lean, pouring their drink into captives' vessels"
+  }
+ ],
+ "mercs": [],
+ "faces": [
+  {
+   "id": "thrall-negotiation-5",
+   "like": [
+    "thrall-tailoring-1",
+    "thrall-intimidation-1"
+   ],
+   "why": "Polite smile, cold smile, sweet-but-icy anger, frozen smile when shocked"
+  },
+  {
+   "id": "thrall-smithing-3",
+   "like": [
+    "thrall-crafting-2"
+   ],
+   "why": "Steady look, mouth corners ease, hard stare, brows lift"
+  },
+  {
+   "id": "thrall-roguery-5",
+   "like": [
+    "thrall-leadership-5"
+   ],
+   "why": "Soft smile, glowing cheeks, gentle scolding, soft oh with raised brows"
+  },
+  {
+   "id": "thrall-melee-4",
+   "like": [
+    "thrall-mining-1"
+   ],
+   "why": "Worried lips, relieved smile, sad brave frown, wide eyes, flat ears"
+  },
+  {
+   "id": "thrall-doctor-4",
+   "like": [
+    "thrall-survival-3"
+   ],
+   "why": "Focused eyes, modest dimpled or freckled smile, earnest frown, sharp gasp"
+  },
+  {
+   "id": "thrall-alchemy-5",
+   "like": [
+    "thrall-smithing-1"
+   ],
+   "why": "Hard glare, fanged sneer, bared teeth, startled break in defiance"
+  },
+  {
+   "id": "thrall-animal-handling-5",
+   "like": [
+    "thrall-doctor-1",
+    "thrall-leadership-3"
+   ],
+   "why": "Cool straight-mouthed stare, minimal approval, colder stare, tiny controlled shock"
+  },
+  {
+   "id": "thrall-crafting-1",
+   "like": [
+    "thrall-animal-handling-3",
+    "thrall-smithing-4"
+   ],
+   "why": "Sulky scowl, reluctant smile, red or fanged fury, scowl slipping"
+  },
+  {
+   "id": "thrall-tailoring-4",
+   "like": [
+    "thrall-lore-1"
+   ],
+   "why": "Bright eyes, fanged grin, puffed-cheek scowl, open comic dismay"
+  }
+ ],
+ "sense": []
+}

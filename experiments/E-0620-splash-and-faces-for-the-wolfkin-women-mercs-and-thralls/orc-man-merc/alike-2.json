@@ -1,0 +1,388 @@
+{
+ "poses": [
+  {
+   "id": "two-handed-heavy-1",
+   "like": [
+    "two-handed-heavy-2",
+    "holy-2",
+    "tailoring-5"
+   ],
+   "why": "Heavy two-handed weapon or beater crashing down from overhead, target bursting"
+  },
+  {
+   "id": "single-weapon-4",
+   "like": [
+    "dual-wield-4"
+   ],
+   "why": "Sideways sweep smashing through a wooden barricade, smiling at viewer"
+  },
+  {
+   "id": "two-handed-graceful-3",
+   "like": [
+    "two-handed-graceful-4"
+   ],
+   "why": "Long blade in flowing flat sweep, soft smile, blowing leaves or blossom"
+  },
+  {
+   "id": "bow-4",
+   "like": [
+    "bow-3"
+   ],
+   "why": "Loosing an arrow, face turned to viewer with a mocking smirk"
+  },
+  {
+   "id": "polearm-1",
+   "like": [
+    "throwing-1"
+   ],
+   "why": "Polearm raised straight up, chest out, proud smile, early sun"
+  },
+  {
+   "id": "polearm-3",
+   "like": [
+    "leadership-3"
+   ],
+   "why": "Immovable stance, long shaft planted, other hand held out, grave stare"
+  },
+  {
+   "id": "weapon-and-shield-3",
+   "like": [
+    "weapon-and-shield-2"
+   ],
+   "why": "Shield heaved into a huge crashing object, debris bursting around him"
+  },
+  {
+   "id": "single-weapon-2",
+   "like": [
+    "roguery-3"
+   ],
+   "why": "Reclining on heaped cushions, carved screens, narrowed eyes, lazy smile"
+  },
+  {
+   "id": "fae-1",
+   "like": [
+    "holy-1"
+   ],
+   "why": "Lounging sideways on a throne, small glowing thing in hand, smirking"
+  },
+  {
+   "id": "melee-unorthodox-3",
+   "like": [
+    "faith-4",
+    "ranged-unorthodox-1"
+   ],
+   "why": "Whirling a heavy object round himself on a chain or rope"
+  },
+  {
+   "id": "survival-3",
+   "like": [
+    "fae-3"
+   ],
+   "why": "Offers one thing, hides another behind his back, sly smile"
+  },
+  {
+   "id": "blood-2",
+   "like": [
+    "frost-1"
+   ],
+   "why": "Both arms sweep up, raising a towering magic barrier, calm face"
+  },
+  {
+   "id": "ranged-unorthodox-3",
+   "like": [
+    "dark-2"
+   ],
+   "why": "Low underarm bowl of a round iron object along the ground"
+  },
+  {
+   "id": "negotiation-2",
+   "like": [
+    "cooking-4"
+   ],
+   "why": "Holds out a dripping taste on a long wooden tool, smiling"
+  }
+ ],
+ "faces": [
+  {
+   "id": "athletics-3",
+   "like": [
+    "dark-3"
+   ],
+   "why": "Tired look, one lifted mouth corner, slow scowl, lids pulled wide"
+  },
+  {
+   "id": "crossbow-1",
+   "like": [
+    "dark-3"
+   ],
+   "why": "Half-lidded boredom, grudging twitch, slow scowl, eyelid finally lifting"
+  },
+  {
+   "id": "crafting-1",
+   "like": [
+    "two-handed-heavy-1"
+   ],
+   "why": "Level stare, warming eyes, lowered brows, lips just parted"
+  },
+  {
+   "id": "ranged-unorthodox-2",
+   "like": [
+    "two-handed-heavy-1"
+   ],
+   "why": "Level gaze, quiet softening, hard stare, brows barely lifted"
+  },
+  {
+   "id": "roguery-5",
+   "like": [
+    "nature-2"
+   ],
+   "why": "Calm gaze, warmth in eyes only, silent anger, slow blink"
+  },
+  {
+   "id": "draconic-4",
+   "like": [
+    "frost-1"
+   ],
+   "why": "Still stare, slight softening, silent fury, only eyes widen"
+  },
+  {
+   "id": "spirit-nature-1",
+   "like": [
+    "frost-1"
+   ],
+   "why": "Still stare, slight softening, hard-set anger, pale eyes wide"
+  },
+  {
+   "id": "smithing-3",
+   "like": [
+    "firearm-1"
+   ],
+   "why": "Scowl, tender slip, thunderous tusk-baring glower, flustered"
+  },
+  {
+   "id": "negotiation-5",
+   "like": [
+    "doctor-5"
+   ],
+   "why": "Fatherly smile, belly laugh, let-down father frown, brows leaping"
+  },
+  {
+   "id": "smithing-4",
+   "like": [
+    "firearm-2"
+   ],
+   "why": "Empty-headed smile, huge beam, puffed cheeks, thrilled open mouth"
+  },
+  {
+   "id": "crossbow-4",
+   "like": [
+    "holy-4"
+   ],
+   "why": "Still lips, faint smile, mask glow brightening, lips parted"
+  },
+  {
+   "id": "two-handed-heavy-3",
+   "like": [
+    "bow-3"
+   ],
+   "why": "Rival's stare, winning smirk, clenched burning glare, disbelief"
+  },
+  {
+   "id": "elemental-1",
+   "like": [
+    "draconic-1"
+   ],
+   "why": "Lordly calm, basking pleasure, blazing eyes, affronted open mouth"
+  },
+  {
+   "id": "lore-1",
+   "like": [
+    "spirit-nature-3"
+   ],
+   "why": "Faraway tired eyes, faint sad smile, hollow anger, haunted shock"
+  },
+  {
+   "id": "cooking-3",
+   "like": [
+    "survival-4"
+   ],
+   "why": "Tired half-smile, soft smile, weary frown, mild blinking surprise"
+  },
+  {
+   "id": "fire-2",
+   "like": [
+    "polearm-3"
+   ],
+   "why": "Empty stare, brief business smile, cold glare, barely surprised"
+  },
+  {
+   "id": "negotiation-3",
+   "like": [
+    "polearm-2"
+   ],
+   "why": "Cool gaze, slow smile, cold look, one brow lifting"
+  },
+  {
+   "id": "smithing-5",
+   "like": [
+    "polearm-2"
+   ],
+   "why": "Cool gaze, faint crooked smile, icy look, minimal surprise"
+  },
+  {
+   "id": "tailoring-4",
+   "like": [
+    "doctor-4"
+   ],
+   "why": "Cold inspecting stare, grudging approval, icy glare, prim shock"
+  },
+  {
+   "id": "intimidation-2",
+   "like": [
+    "weapon-and-shield-1"
+   ],
+   "why": "Stern look, small approving nod, icy glare, composure broken"
+  },
+  {
+   "id": "lore-4",
+   "like": [
+    "fae-2"
+   ],
+   "why": "Half-lidded disdain, faint proud smile, haughty glare, arched brow"
+  },
+  {
+   "id": "ranged-unorthodox-3",
+   "like": [
+    "mining-4"
+   ],
+   "why": "Ready grin, whooping joy, puffed-cheek anger, comic wide-open shock"
+  },
+  {
+   "id": "lore-5",
+   "like": [
+    "mining-4"
+   ],
+   "why": "Bright look, huge grin, puffed-cheek scowl, huge-eyed shock"
+  },
+  {
+   "id": "smithing-2",
+   "like": [
+    "cooking-5"
+   ],
+   "why": "Cocky look, daring smirk, fierce snarl, smirk lost"
+  },
+  {
+   "id": "two-handed-heavy-2",
+   "like": [
+    "spirit-nature-4"
+   ],
+   "why": "Cocky look, wide grin, sneering glare, startled delight"
+  },
+  {
+   "id": "alchemy-2",
+   "like": [
+    "bow-4"
+   ],
+   "why": "Sour sneer, grudging smile, tusky contempt, sneer slipping"
+  },
+  {
+   "id": "fae-1",
+   "like": [
+    "bow-4"
+   ],
+   "why": "Crooked sneer, smirk, curled-lip snarl, sneer dropped"
+  },
+  {
+   "id": "animal-companion-4",
+   "like": [
+    "single-weapon-2"
+   ],
+   "why": "Pleasant smile, broad grin, smile with cold eyes, smile slipping"
+  },
+  {
+   "id": "single-weapon-1",
+   "like": [
+    "survival-5"
+   ],
+   "why": "Steady watchfulness, modest warm smile, warning stare, held breath"
+  },
+  {
+   "id": "draconic-2",
+   "like": [
+    "single-weapon-4"
+   ],
+   "why": "Broad grin, huge laugh, full roar, mouth hanging open"
+  },
+  {
+   "id": "lightning-1",
+   "like": [
+    "single-weapon-4"
+   ],
+   "why": "Wild grin, roaring laugh, teeth-bared fury, mouth agape"
+  },
+  {
+   "id": "lightning-2",
+   "like": [
+    "single-weapon-3"
+   ],
+   "why": "Stage look, dazzling grin, flashing showman's roar, star-struck gape"
+  },
+  {
+   "id": "melee-unorthodox-1",
+   "like": [
+    "athletics-2"
+   ],
+   "why": "Open gentle look, pink-cheeked smile, wobbly pout, big round eyes"
+  },
+  {
+   "id": "tailoring-1",
+   "like": [
+    "magic-unorthodox-4"
+   ],
+   "why": "Soft smile, dimpled joy, quiet frown, round-eyed small mouth"
+  },
+  {
+   "id": "mining-5",
+   "like": [
+    "faith-3"
+   ],
+   "why": "Calm gaze, soft smile, sorrowful frown, tender wide eyes"
+  },
+  {
+   "id": "animal-handling-2",
+   "like": [
+    "faith-3"
+   ],
+   "why": "Placid gaze, soft round-cheeked smile, slow frown, mild surprise"
+  },
+  {
+   "id": "smithing-1",
+   "like": [
+    "nature-4"
+   ],
+   "why": "Appraising look, gruff smile, bristling scowl, open astonishment"
+  }
+ ],
+ "sense": [
+  {
+   "id": "holy-4",
+   "like": [],
+   "why": "Smile is hidden beneath a mask, which the clothes never mention"
+  },
+  {
+   "id": "doctor-3",
+   "like": [],
+   "why": "Both hands knead the back, yet he holds jug and bowl"
+  },
+  {
+   "id": "survival-3",
+   "like": [],
+   "why": "Two hands for two mushrooms, a basket and a knife"
+  },
+  {
+   "id": "two-handed-graceful-2",
+   "like": [],
+   "why": "Huge zweihander too long to draw over shoulder one-handed while yawning"
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "poses": [
+  {
+   "id": "thrall-mining-2",
+   "like": [
+    "thrall-smithing-3"
+   ],
+   "why": "Long tool on shoulder, tiny bright thing in held-out palm, beaming"
+  },
+  {
+   "id": "thrall-survival-3",
+   "like": [
+    "thrall-ranged-2"
+   ],
+   "why": "Leaning back with weapon, snacking, same bored stare at viewer"
+  },
+  {
+   "id": "thrall-alchemy-2",
+   "like": [
+    "thrall-nature-5"
+   ],
+   "why": "Leaning out to offer a dripping wooden spoon or ladle, smiling warmly"
+  },
+  {
+   "id": "thrall-athletics-5",
+   "like": [
+    "thrall-mining-1"
+   ],
+   "why": "Hauling a huge building load on the shoulders, gentle eyes on viewer"
+  }
+ ],
+ "mercs": [
+  {
+   "id": "thrall-athletics-2",
+   "like": [
+    "merc:athletics-4"
+   ],
+   "why": "Both strain forward, dragging a huge load by ropes."
+  },
+  {
+   "id": "thrall-athletics-4",
+   "like": [
+    "merc:artistry-4"
+   ],
+   "why": "Both pound a drum wildly, bellowing a song at the viewer."
+  }
+ ],
+ "faces": [
+  {
+   "id": "thrall-mining-1",
+   "like": [
+    "thrall-athletics-2"
+   ],
+   "why": "level closed-mouth gaze, faint tired smile, hard jaw, held breath"
+  },
+  {
+   "id": "thrall-roguery-2",
+   "like": [
+    "thrall-spirit-3"
+   ],
+   "why": "knowing smile, smooth pleasure, cold-eyed smile, then smile lost"
+  },
+  {
+   "id": "thrall-magic-2",
+   "like": [
+    "thrall-intimidation-1"
+   ],
+   "why": "cocked-brow smirk, big showy joy, flared nostrils, theatrical gasp"
+  },
+  {
+   "id": "thrall-roguery-1",
+   "like": [
+    "thrall-artistry-5"
+   ],
+   "why": "half-smile under lowered lashes, glowing delight, pout, showy gasp"
+  },
+  {
+   "id": "thrall-melee-1",
+   "like": [
+    "thrall-spirit-1"
+   ],
+   "why": "sneer, nasty grin, bared-teeth anger, sneer dropping in surprise"
+  },
+  {
+   "id": "thrall-crafting-3",
+   "like": [
+    "thrall-smithing-3"
+   ],
+   "why": "dimpled smile, huge laugh, childish pout, round-eyed open mouth"
+  },
+  {
+   "id": "thrall-athletics-1",
+   "like": [
+    "thrall-alchemy-3"
+   ],
+   "why": "mild smile, warm contentment, sad not angry, blinking open mouth"
+  },
+  {
+   "id": "thrall-alchemy-4",
+   "like": [
+    "thrall-nature-4"
+   ],
+   "why": "flat stare, one lifted mouth corner, icy eyes, barely shocked"
+  },
+  {
+   "id": "thrall-leadership-5",
+   "like": [
+    "thrall-doctor-2"
+   ],
+   "why": "wry crooked mouth, grudging smile, withering scorn, eyes opening up"
+  }
+ ],
+ "sense": [
+  {
+   "id": "thrall-melee-3",
+   "like": [],
+   "why": "Short ankle chain does not allow a deep forward lunge."
+  }
+ ]
+}

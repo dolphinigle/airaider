@@ -1,0 +1,128 @@
+{
+ "poses": [
+  {
+   "id": "thrall-mining-3",
+   "like": [
+    "thrall-artistry-2"
+   ],
+   "why": "Same sideways swing of a long hammer, faint smile, eyes on target"
+  },
+  {
+   "id": "thrall-athletics-2",
+   "like": [
+    "thrall-magic-1"
+   ],
+   "why": "Same roaring forward strain against taut chains; only the lightning differs"
+  }
+ ],
+ "mercs": [
+  {
+   "id": "thrall-melee-4",
+   "like": [
+    "merc:single-weapon-3"
+   ],
+   "why": "Both swing through a timber hall from overhead, laughing or jeering at viewer"
+  }
+ ],
+ "faces": [
+  {
+   "id": "thrall-crafting-1",
+   "like": [
+    "thrall-alchemy-2"
+   ],
+   "why": "Sleepy mildness, slow drowsy smile, soft lowered frown, mild surprise"
+  },
+  {
+   "id": "thrall-survival-5",
+   "like": [
+    "thrall-doctor-3"
+   ],
+   "why": "Icy stare, barely softened mouth, rigid spines, near-still shock"
+  },
+  {
+   "id": "thrall-nature-5",
+   "like": [
+    "thrall-artistry-2"
+   ],
+   "why": "Mild softness, shy smile, pressed lips with troubled brow, small startle"
+  },
+  {
+   "id": "thrall-negotiation-2",
+   "like": [
+    "thrall-negotiation-1"
+   ],
+   "why": "Courteous smile that stays while eyes chill, then one blink"
+  },
+  {
+   "id": "thrall-animal-handling-1",
+   "like": [
+    "thrall-magic-5"
+   ],
+   "why": "Warm fatherly steadiness, kind smile, heavy-browed snort, lifted eyes"
+  },
+  {
+   "id": "thrall-leadership-5",
+   "like": [
+    "thrall-athletics-3"
+   ],
+   "why": "Respectful smile, warm glow, firm quiet frown, snout moving in surprise"
+  },
+  {
+   "id": "thrall-doctor-5",
+   "like": [
+    "thrall-leadership-1"
+   ],
+   "why": "Level blank calm, softened eyes, cold stare, barely ruffled shock"
+  },
+  {
+   "id": "thrall-tailoring-1",
+   "like": [
+    "thrall-cooking-5"
+   ],
+   "why": "One-fang scowl, gruff smirk, both fangs bared, caught-out blush"
+  },
+  {
+   "id": "thrall-artistry-1",
+   "like": [
+    "thrall-leadership-4"
+   ],
+   "why": "Poised stage smile, big beam, grand glare, theatrical gasp"
+  },
+  {
+   "id": "thrall-smithing-1",
+   "like": [
+    "thrall-crafting-2"
+   ],
+   "why": "Steady focus, satisfied chin-up pride, set jaw, head jerked back"
+  },
+  {
+   "id": "thrall-intimidation-4",
+   "like": [
+    "thrall-ranged-3"
+   ],
+   "why": "Lazy half-smile, slow grin, smile gone, both eyes finally open"
+  },
+  {
+   "id": "thrall-athletics-2",
+   "like": [
+    "thrall-intimidation-2"
+   ],
+   "why": "Wild fanged glare, savage grin, full roar, startled fury"
+  },
+  {
+   "id": "thrall-ranged-1",
+   "like": [
+    "thrall-crafting-5"
+   ],
+   "why": "Heavy-eyed weariness, one-corner smile, wrinkled snout, brows or lids lifting"
+  },
+  {
+   "id": "thrall-animal-handling-2",
+   "like": [
+    "thrall-athletics-1"
+   ],
+   "why": "Open bright-eyed trust, huge joy, little pout, round-eyed surprise"
+  }
+ ],
+ "sense": []
+}

@@ -1,0 +1,88 @@
+{
+ "poses": [
+  {
+   "id": "thrall-ranged-3",
+   "like": [
+    "thrall-tailoring-1",
+    "thrall-leadership-2"
+   ],
+   "why": "Rigid parade attention, tool held like a drill weapon, proud viewer stare"
+  },
+  {
+   "id": "thrall-melee-4",
+   "like": [
+    "thrall-crafting-5"
+   ],
+   "why": "Both brace behind a shield, calmly taking a fellow thrall's force"
+  }
+ ],
+ "mercs": [
+  {
+   "id": "thrall-mining-1",
+   "like": [
+    "merc:single-weapon-1"
+   ],
+   "why": "Both bar a passage with long iron held level, eyes on viewer"
+  },
+  {
+   "id": "thrall-survival-2",
+   "like": [
+    "merc:survival-5"
+   ],
+   "why": "Both stand deep in water, calmly hefting a full, dripping net"
+  }
+ ],
+ "faces": [
+  {
+   "id": "thrall-intimidation-2",
+   "like": [
+    "thrall-cooking-5"
+   ],
+   "why": "Flat stare, mouth-corner twitch, stony anger, barely any shock"
+  },
+  {
+   "id": "thrall-smithing-2",
+   "like": [
+    "thrall-mining-5",
+    "thrall-ranged-3"
+   ],
+   "why": "Level gaze, slight easing, thin hard stare, single blink"
+  },
+  {
+   "id": "thrall-ranged-2",
+   "like": [
+    "thrall-doctor-4"
+   ],
+   "why": "Cold stare, pleased narrowing, hardened face, eyes widening"
+  },
+  {
+   "id": "thrall-alchemy-2",
+   "like": [
+    "thrall-melee-4"
+   ],
+   "why": "Steady gaze, quiet warmth, locked jaw, brown eyes widening"
+  },
+  {
+   "id": "thrall-cooking-3",
+   "like": [
+    "thrall-spirit-2"
+   ],
+   "why": "Drowsy smile, glowing cheeks, sad frown, soft surprise"
+  },
+  {
+   "id": "thrall-smithing-5",
+   "like": [
+    "thrall-lore-5"
+   ],
+   "why": "Half-lowered eyes, soft smile, grave steady gaze, gentle surprise"
+  },
+  {
+   "id": "thrall-mining-3",
+   "like": [
+    "thrall-intimidation-1"
+   ],
+   "why": "Chin-out glare, proud sneer, full roar, clenched wide stare"
+  }
+ ],
+ "sense": []
+}

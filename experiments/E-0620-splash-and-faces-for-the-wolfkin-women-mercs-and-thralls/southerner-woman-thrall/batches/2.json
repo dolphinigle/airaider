@@ -1,0 +1,422 @@
+[
+ {
+  "id": "thrall-alchemy-2",
+  "plan": "Chained presser about to smash the overseer's oil jar",
+  "kind": "movement",
+  "shape": "overhead",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She heaves the oil jar high overhead to smash it, her chain pulled taut, sneering, face and eyes on the viewer.",
+  "place": "At night, in a locked stone oil-press workshop lit by lamps.",
+  "out": "an oil-stained dull-blue cloth band top knotted tight across the chest, ragged sand canvas short trousers on a rope belt, bare feet",
+  "res": "a broad flat smooth iron collar, and a rough iron chain from left shoulder to right underarm, fixed to a wall ring",
+  "kit": "a heavy round clay oil jar with rope handle",
+  "look": "Polynesian, golden-brown skin, long thick mane of loose black waves past her shoulders, heavy dark brows, scornful dark eyes, broad soft nose",
+  "faces": [
+   "tongue poking cheek, eyes rolled aside",
+   "oily-cheeked guffaw, tongue stuck out",
+   "mocking overseer's face, lips pulled down",
+   "brows vanished upward, lips sucked in"
+  ]
+ },
+ {
+  "id": "thrall-animal-handling-2",
+  "plan": "Flamingo keeper lying in straw under her birds",
+  "kind": "quiet",
+  "shape": "lie",
+  "low": true,
+  "eyes": "away",
+  "pose": "She lies in the straw among her dozing flamingos, feeding one a shrimp, smiling dreamily, her eyes on the bird.",
+  "place": "On a warm afternoon, in a barred zoo pen with a shallow pool.",
+  "out": "a faded pink crocheted halter top tied at neck and back, a long faded lagoon-blue sarong knotted at the hips over cream shorts, barefoot",
+  "res": "a thin loose rawhide collar, smooth and plain, round her neck",
+  "kit": "a wooden pail of pink shrimp",
+  "look": "Polynesian, fair sun-pinked skin, honey-brown waves in two low loose pigtails, warm brown half-lidded eyes, round soft cheeks, broad soft nose",
+  "faces": [
+   "head tipped far sideways, vacant eyes",
+   "neck stretched, lips honking happily",
+   "chin tucked, glaring up crossly",
+   "flamingo-pink face, mouth a tiny beak"
+  ]
+ },
+ {
+  "id": "thrall-artistry-2",
+  "plan": "Drummer dancing backward before the hauling chain gang",
+  "kind": "movement",
+  "shape": "walk",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She dances backward ahead of a grinning chain gang, beating her drum, laughing, her face and eyes turned to the viewer.",
+  "place": "In the bright morning, in a dusty stone-hauling lane between timber palisades.",
+  "out": "a knotted brown bark-cloth bodice tied under the bust, a washed-red waist band, a short belted bark-cloth wrap skirt over bone linen shorts, barefoot",
+  "res": "a plain rough cord tied once round her left ankle",
+  "kit": "a small goatskin hand drum, carved wooden shell",
+  "look": "Polynesian, sun-tanned skin, curly brown hair in two high bouncing puffs, bright brown eyes, freckled round cheeks, wide mouth",
+  "faces": [
+   "humming, brows bobbing",
+   "huge open grin, eyes crinkled",
+   "pursed lips, freckled nose scrunched",
+   "jaw dropped, brows sky-high"
+  ]
+ },
+ {
+  "id": "thrall-athletics-2",
+  "plan": "Flinging cool water over the dusty, cheering stone-breakers",
+  "kind": "movement",
+  "shape": "throw",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She flings a great arc of water from her bucket over dusty chained captives, cheering, her face and eyes turned to the viewer.",
+  "place": "At blazing noon, in a walled stone-breaking yard with heaps of rubble.",
+  "out": "a battered faded coral rower's halter tied at the front, short frayed sun-cream canvas shorts, a washed-out teal sash knotted at one hip, bare midriff, bare feet",
+  "res": "a thin loose rawhide collar at her throat, its front smooth and plain",
+  "kit": "a wooden water bucket with a rope handle",
+  "look": "Polynesian islander, sun-tanned skin, honey-brown waves in a high bouncing tail, bright brown eyes, round full cheeks, broad soft nose, wide easy smile",
+  "faces": [
+   "bright eyes, ready grin",
+   "huge open-mouthed cheering laugh",
+   "puffed cheeks, stubborn pout",
+   "round eyes, delighted gasp"
+  ]
+ },
+ {
+  "id": "thrall-cooking-2",
+  "plan": "Laughing cook filling the captives' held-out bowls",
+  "kind": "movement",
+  "shape": "lean",
+  "low": false,
+  "eyes": "away",
+  "pose": "She leans across the steaming cauldron, tipping a brimming ladle into a cuffed captive's bowl, laughing, her eyes on the captive.",
+  "place": "On a winter evening, in the thralls' low timber mess hall.",
+  "out": "a sackcloth bandeau top knotted in a big floppy front bow, rolled faded-blue short trousers, a washed-red cloth tied at one hip",
+  "res": "a thin rough cord tied round her left wrist",
+  "kit": "a deep wooden ladle full of fish stew",
+  "look": "Polynesian, rich brown skin, big black curls tied up high with a washed-red cloth band, laughing brown eyes, round cheeks, wide mouth",
+  "faces": [
+   "smirk holding back a joke",
+   "head back, belly laugh",
+   "mock scowl, lips pushed out",
+   "snort stopped, eyes bulging"
+  ]
+ },
+ {
+  "id": "thrall-crafting-2",
+  "plan": "Weaver flinging a new mat over barracks straw",
+  "kind": "movement",
+  "shape": "cast",
+  "low": false,
+  "eyes": "away",
+  "pose": "She flings her new woven mat open across the straw as a friend's bed, smiling warmly, her eyes on the mat.",
+  "place": "In early evening, in the thralls' barracks with straw beds and barred windows.",
+  "out": "an ankle-length pale straw palm-fibre tube dress covering her chest to her ankles, knotted over one shoulder, a dull green braided sash, frayed hem",
+  "res": "a plain rope belt round her waist with a small blank wooden tag at the hip",
+  "kit": "a woven palm mat with a diamond weave",
+  "look": "Polynesian, tanned golden skin, shoulder-length springy brown curls tucked behind one ear, soft round brown eyes, full cheeks, dried white flower bracelet",
+  "faces": [
+   "reed between lips, counting heads fondly",
+   "eyes squeezed shut, scrunched happy nose",
+   "red cheeks, brows knotted, lips clamped",
+   "reed dropped, lips wobbling, brows steepled"
+  ]
+ },
+ {
+  "id": "thrall-doctor-2",
+  "plan": "Healer at flawless attention for infirmary inspection",
+  "kind": "attitude",
+  "shape": "power stance",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She stands perfectly straight for inspection beside a bandaged, chained captive, her bowl held level, calm, face and eyes on the viewer.",
+  "place": "In pale morning light, in a whitewashed infirmary with an iron-barred door.",
+  "out": "a long undyed bark-cloth shift, closed to the neck, elbow sleeves, falling straight to the ankles, a frayed faded kelp-green sash, bare feet",
+  "res": "a thin plaited fibre cord tied round one ankle",
+  "kit": "a coconut-shell bowl of green leaf poultice",
+  "look": "Polynesian, sun-tanned skin, glossy black hair with blunt bangs, waist-length and bound straight down her back, calm grey-brown eyes, high cheekbones",
+  "faces": [
+   "eyes down, lips reciting steps",
+   "stiff correct smile, eyes checking sideways",
+   "one brow up, lips sucked in",
+   "eyes rolled up, mouth stuck mid-word"
+  ]
+ },
+ {
+  "id": "thrall-intimidation-2",
+  "plan": "Shoulder charge snaps the great training post",
+  "kind": "movement",
+  "shape": "thrust",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She charges shoulder-first straight through a thick training post, splinters exploding, teeth bared in sudden rage, her face and burning eyes on the viewer.",
+  "place": "Under a red evening sky, in a deep sunken training pit, recruits scrambling up the ladders.",
+  "out": "a torn, faded shark-grey band top covering the bust, knotted at the back, bare midriff, ragged short trousers on a washed-red cord, worn sand-coloured cloth wraps bound round both fists",
+  "res": "a rough dark iron chain wound twice round her torso, pinning her upper arms to her sides, and a smooth hinged iron collar",
+  "kit": "a thick timber training post, snapping in two",
+  "look": "sun-tanned skin, thick long black hair in one heavy braid, hooded dark brown eyes, high wide cheekbones, a broad soft nose, a full mouth",
+  "faces": [
+   "flat calm stare, jaw set",
+   "slow closed-mouth smile, hooded eyes",
+   "bared teeth, blazing wild eyes",
+   "sudden stillness, nostrils flared"
+  ]
+ },
+ {
+  "id": "thrall-leadership-2",
+  "plan": "Captaining a hay cart rowed with brooms",
+  "kind": "attitude",
+  "shape": "power stance",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She stands captaining a parked hay cart, roped hands pointing onward while laughing captives row with brooms, grinning defiantly, eyes on the viewer.",
+  "place": "At windy midday, in a walled stable yard, scowling guards at the gate.",
+  "out": "a salt-faded navy sleeveless vest unlaced over a sand cloth chest band, knee-length sand trousers rolled and frayed, a rope belt with a knotted dull-red rag",
+  "res": "rough hemp rope coiled round both wrists, binding them together, a short slack end hanging",
+  "kit": "a coil of tarred rope over one shoulder",
+  "look": "sun-tanned skin, freckled cheeks, chin-length windswept wavy brown hair, grinning brown eyes, broad soft nose, a gold eyetooth flashing in her grin",
+  "faces": [
+   "crooked grin, lazy eyes",
+   "gold-toothed sneer, chin out",
+   "grin turned to bared teeth",
+   "whistling lips, eyebrows flying up"
+  ]
+ },
+ {
+  "id": "thrall-lore-2",
+  "plan": "Bedtime sea legend for the locked-in captives",
+  "kind": "quiet",
+  "shape": "sit",
+  "low": true,
+  "eyes": "away",
+  "pose": "She sits in the straw reading aloud to captives huddled close around her, smiling fondly, her eyes lowered to the book.",
+  "place": "Late at night, in a shared stone cell lit by one candle.",
+  "out": "a faded hibiscus-red wrap dress knotted above the bust, covering chest to knees, patched with sea-blue cloth, a cream sash at the waist",
+  "res": "a thin braided cord bracelet tied round her left wrist",
+  "kit": "an open palm-leaf book of sea legends",
+  "look": "Polynesian, fair sun-warmed skin, long curly black hair in a loose cloud, pink hibiscus behind one ear, kind brown eyes, round soft cheeks",
+  "faces": [
+   "fond smile, listening tilt",
+   "bright eyes, whispering smile",
+   "stern frown, kind eyes gone hard",
+   "storyteller's hushed gasp"
+  ]
+ },
+ {
+  "id": "thrall-magic-2",
+  "plan": "Cannonballing into the gladiators' washing trough, soaking the guards",
+  "kind": "movement",
+  "shape": "leap",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She leaps knees tucked into the washing trough, sea water bursting over two cringing guards, laughing, her face and eyes on the viewer.",
+  "place": "In late afternoon sun, in the gladiators' walled washing yard with a huge stone trough and barred gate.",
+  "out": "a worn shell-white wrap bodice patched with faded lagoon-blue scraps, knotted snug at the front, a short frayed coral-pink tied skirt over plain dull shorts",
+  "res": "a thin twisted cord collar sitting loose around her neck",
+  "kit": "a carved coral wand trailing a ribbon of living sea water",
+  "look": "sun-tanned skin, a Polynesian face with round full cheeks and a broad soft nose, a big loose mass of long brown curls, bright brown eyes",
+  "faces": [
+   "bright-eyed, lips holding back giggles",
+   "huge open laugh, eyes crinkled shut",
+   "cheeks puffed, brows bunched, pouting",
+   "round eyes, delighted dropped jaw"
+  ]
+ },
+ {
+  "id": "thrall-melee-2",
+  "plan": "Net fighter soaking up cheers over netted foe",
+  "kind": "attitude",
+  "shape": "power stance",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She stands over a big netted gladiator, arms thrown wide to the roaring crowd, laughing, her face and eyes on the viewer.",
+  "place": "At golden sunset, in a wooden fighting ring hung with plain banners.",
+  "out": "a faded sea-green band top tied firm under the bust, a short sea-green wrap skirt over sand shorts, a scuffed bronze left shoulder guard",
+  "res": "rough dark iron cuffs, one on each wrist, with no chain",
+  "kit": "a short three-pronged trident and a weighted net",
+  "look": "Polynesian, sun-tanned skin, long loose brown waves streaked gold by the sun, laughing brown eyes, round cheeks, white shark-tooth pendant",
+  "faces": [
+   "breezy smile, wandering eyes",
+   "laughing, tongue between teeth",
+   "fierce grin, eyes locked",
+   "delighted gasp, brows leaping"
+  ]
+ },
+ {
+  "id": "thrall-mining-2",
+  "plan": "Gossiping sorter tossing glittering shells in her sieve",
+  "kind": "movement",
+  "shape": "work with the hands",
+  "low": false,
+  "eyes": "away",
+  "pose": "She tosses glittering shells and gems up from her sieve while gossiping over her shoulder, grinning, her eyes on a chained workmate.",
+  "place": "In slanting afternoon light, in a locked sorting shed beside gravel heaps.",
+  "out": "a faded coral cotton blouse worn off both shoulders and gathered under the bust, a short lagoon-blue wrap skirt over close shorts",
+  "res": "a plain cord bracelet with a blank wooden tag round one wrist",
+  "kit": "a round woven sieve of shells and gems",
+  "look": "Polynesian, golden tanned skin, long brown hair with sun-blonde streaks in a high side ponytail, sparkling hazel eyes, shell earrings, gilt bangles",
+  "faces": [
+   "mouth mid-chatter, eyes darting sideways",
+   "glitter-dusted squeal, eyes squeezed to crescents",
+   "lips zipped tight, glittery lids lowered",
+   "speechless for once, lashes stuck together"
+  ]
+ },
+ {
+  "id": "thrall-nature-2",
+  "plan": "Grower at the farm wall, gazing out to sea",
+  "kind": "quiet",
+  "shape": "lean",
+  "low": false,
+  "eyes": "away",
+  "pose": "She leans on her digging stick at a barred gate, wistful, lips parted, her face in profile, eyes on the distant sea.",
+  "place": "At misty dawn, by the high stone wall of a breadfruit farm.",
+  "out": "a faded sea-green sleeveless vest laced closed at the front with twine, short sun-bleached cream trousers on a twine belt, bare feet",
+  "res": "a plain cord tied round one wrist",
+  "kit": "a long wooden digging stick",
+  "look": "Polynesian, sun-tanned skin, long loose straight-falling sun-streaked brown hair, hazel eyes, broad soft nose, full cheeks, pink cone shell at her throat",
+  "faces": [
+   "face turned seaward, eyes glancing back",
+   "eyes shut, nose lifted, smelling salt",
+   "stormy sidelong glare, lower lip bitten",
+   "neck craned, squinting hard, mouth open"
+  ]
+ },
+ {
+  "id": "thrall-negotiation-2",
+  "plan": "Honest trader counting fish before a greedy guard",
+  "kind": "attitude",
+  "shape": "work with the hands",
+  "low": false,
+  "eyes": "away",
+  "pose": "She stretches out her string of dried fish, counting carefully before an impatient guard, earnest and determined, her eyes on the fish.",
+  "place": "At sundown, behind the iron-barred counter of a timber trading post.",
+  "out": "a calf-length sun-faded blue shift dress, high boat neck, buttoned closed with shell buttons, sleeves rolled to the elbow, a knotted sand-coloured sash",
+  "res": "a thin plain cord tied round her neck as a collar",
+  "kit": "a long string of dried fish",
+  "look": "Polynesian, sun-tanned skin, long wavy black hair loose down her back, earnest brown eyes, full brows, broad high cheekbones, soft rounded nose",
+  "faces": [
+   "attentive, small firm smile",
+   "relieved smile, tired warm eyes",
+   "steady frown, honest stare",
+   "recounting, brows shot up"
+  ]
+ },
+ {
+  "id": "thrall-ranged-2",
+  "plan": "Spearing the trainers' roast fish through the bars",
+  "kind": "attitude",
+  "shape": "draw or aim",
+  "low": true,
+  "eyes": "away",
+  "pose": "She kneels reaching her long spear out through the bars, lifting a roast fish off the trainers' table, pouting, eyes on the prize.",
+  "place": "In the evening, in a gladiators' holding cell beside the trainers' lamplit dining room.",
+  "out": "a bodice of old brown fishing net wound snug over a sea-blue cloth band, a short belted skirt of frayed sea-blue cloth, shell-white calf cords, bare feet",
+  "res": "a plain twisted cord tied round her left wrist",
+  "kit": "a long barbed fishing spear with a roast fish",
+  "look": "sun-tanned golden-brown skin, long wavy brown hair with sun-lightened streaks in a loose thick braid, sulky brown eyes, strong straight brows, broad soft nose",
+  "faces": [
+   "pouting scowl, narrowed eyes",
+   "smug pout, trying not to smile",
+   "cheeks hot, lower lip jutting",
+   "pout dropped open, eyes round"
+  ]
+ },
+ {
+  "id": "thrall-roguery-2",
+  "plan": "Strutting down the masters' supper table, singing",
+  "kind": "movement",
+  "shape": "walk",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She struts down the middle of the masters' supper table, strumming her lute and singing grandly, her dazzling face and eyes on the viewer.",
+  "place": "On a midsummer evening, in a vine-hung stone courtyard, masters snatching up goblets, guards at the locked gate.",
+  "out": "a faded washed-ruby sarong wound tight round the bust as a strapless top, a long ruby wrap skirt knotted high at one hip, a cream cloth strip round the waist, frayed edges",
+  "res": "a plain cord tied round one wrist",
+  "kit": "a small four-string wooden lute",
+  "look": "sun-tanned skin, very long wavy black hair past the hips, a dried green-and-cream flower pin above one ear, bright wide brown eyes, high rounded cheekbones",
+  "faces": [
+   "best profile turned, one eye checking",
+   "singing wide, brows dancing, cheeks flushed",
+   "smile dropped, flashing eyes, brow arched",
+   "plain bare face, forgetting to pose"
+  ]
+ },
+ {
+  "id": "thrall-smithing-2",
+  "plan": "Lazily catching a flying hot horseshoe in tongs",
+  "kind": "movement",
+  "shape": "thrust",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She snaps a flying red-hot horseshoe from the air with her tongs behind a stumbling grown helper, smiling lazily, eyes on the viewer.",
+  "place": "On a breezy morning, at an open field smithy among the marching company's barred thrall wagons.",
+  "out": "a worn sleeveless smoke-grey sailcloth shirt, open at the neck and knotted under the bust above a strip of belly, a faded hide-brown wrapped sarong skirt to mid-calf, frayed and tied at one hip",
+  "res": "",
+  "kit": "long iron forge tongs gripping a glowing horseshoe",
+  "look": "Polynesian islander, golden-brown skin, long wavy brown hair in a loose, high falling tail, warm brown eyes, broad soft nose, wide full lips, one coral bead earring",
+  "faces": [
+   "soft eyes, lazy half-smile",
+   "crinkled eyes, low warm chuckle",
+   "flat look, slow head tilt",
+   "both brows up, amused mouth"
+  ]
+ },
+ {
+  "id": "thrall-spirit-2",
+  "plan": "Shaman rising again, frigatebird spreading behind her",
+  "kind": "movement",
+  "shape": "kneel or crouch",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "She pushes up from one knee in the sand, rattle raised, her frigatebird spirit rising behind, steady face and eyes on the viewer.",
+  "place": "In a windy storm, in an old stone arena before an iron portcullis.",
+  "out": "a faded storm-grey bark-cloth halter top tied at the neck, a short sea-blue fringed bark-cloth kilt over shorts, a shell-cream waist cord",
+  "res": "a plain rough cord tied round her left wrist",
+  "kit": "a feather-bound shell rattle; dark frigatebird spirit, glowing red throat",
+  "look": "Polynesian, warm brown skin, long thick black waves blown back off her face, steady brown eyes, strong jaw, high wide cheekbones",
+  "faces": [
+   "one eye skyward, weathered cheek creased",
+   "chipped-tooth grin, chin jutting up",
+   "weathered brows lowered, jaw stubbornly locked",
+   "wind knocked out, cheeks hollow, grinning"
+  ]
+ },
+ {
+  "id": "thrall-survival-2",
+  "plan": "Sneaking an egg up to a punished captive",
+  "kind": "attitude",
+  "shape": "overhead",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She stretches up to slip an egg to a hand through a barred window, grinning, her face and eyes turned to the viewer.",
+  "place": "On a clear early morning, beneath the punishment cell's mossy stone wall.",
+  "out": "a faded mango bark-cloth tube top fitted round the bust, a short frayed reef-green wrap kilt over plain fitted shorts, a twine belt, bare feet",
+  "res": "",
+  "kit": "a woven palm-leaf basket of speckled seabird eggs",
+  "look": "Polynesian, golden-brown skin, thick sun-streaked dark brown waves in a high messy bun, warm hazel-brown eyes, scarlet tropicbird feather in her hair",
+  "faces": [
+   "sunny grin, mischievous eyes",
+   "beaming, nose crinkled",
+   "hands-off glare, lips tight",
+   "caught wince, toothy grimace"
+  ]
+ },
+ {
+  "id": "thrall-tailoring-2",
+  "plan": "Dreamy stitcher has sewn herself to the sail",
+  "kind": "attitude",
+  "shape": "sit",
+  "low": true,
+  "eyes": "away",
+  "pose": "She sits in heaped canvas, giggling as she finds her yellow hip rag stitched to the sail, her eyes on the seam.",
+  "place": "On a rainy afternoon, in a locked sail loft with small barred windows.",
+  "out": "a halter top of cream sailcloth scraps laced closed at the front, a short dull-blue canvas wrap skirt over shorts, a washed-yellow hip rag",
+  "res": "a snug rough rawhide cord collar, smooth and plain, at her throat",
+  "kit": "a leather sailmaker's palm, long needle, waxed thread",
+  "look": "Polynesian, golden-brown skin, long loose sun-bleached light-brown waves, a white flower behind one ear, round dreamy brown eyes, dimpled full cheeks",
+  "faces": [
+   "humming, eyes drifting upward",
+   "dimpled smile, sheepish blush",
+   "cross little scowl, dimple gone",
+   "blinking awake, mouth ajar"
+  ]
+ }
+]

@@ -1,0 +1,128 @@
+{
+ "poses": [
+  {
+   "id": "thrall-animal-handling-3",
+   "like": [
+    "thrall-spirit-2"
+   ],
+   "why": "Hawk on a raised forearm; falconry suits the animal handler best."
+  },
+  {
+   "id": "thrall-survival-4",
+   "like": [
+    "thrall-nature-4"
+   ],
+   "why": "Both hug a woven basket in knee-deep water, facing the viewer."
+  },
+  {
+   "id": "thrall-melee-1",
+   "like": [
+    "thrall-melee-4"
+   ],
+   "why": "Same sideways heavy-club swing in an arena before a crowd."
+  }
+ ],
+ "mercs": [
+  {
+   "id": "thrall-artistry-2",
+   "like": [
+    "merc:artistry-1"
+   ],
+   "why": "Both pound big drums with two-handed downward blows at torchlit feasts"
+  },
+  {
+   "id": "thrall-tailoring-1",
+   "like": [
+    "merc:tailoring-1"
+   ],
+   "why": "Both hold fine textile work up to light, half-smiling at viewer"
+  },
+  {
+   "id": "thrall-spirit-4",
+   "like": [
+    "merc:spirit-nature-3"
+   ],
+   "why": "Both strain in playful strength contest with glowing calf-sized beast spirit"
+  }
+ ],
+ "faces": [
+  {
+   "id": "thrall-cooking-4",
+   "like": [
+    "thrall-athletics-5"
+   ],
+   "why": "Same flat stare, short nod, icy glare, barely-there surprise"
+  },
+  {
+   "id": "thrall-cooking-3",
+   "like": [
+    "thrall-intimidation-2"
+   ],
+   "why": "Same cold smile, slow relish, unblinking stare, brief break"
+  },
+  {
+   "id": "thrall-tailoring-1",
+   "like": [
+    "thrall-leadership-1"
+   ],
+   "why": "Same noble poise, gracious smile, icy contempt, slipping composure"
+  },
+  {
+   "id": "thrall-crafting-3",
+   "like": [
+    "thrall-alchemy-2"
+   ],
+   "why": "Same drooping lids, faint amusement, flat glare, one lid lifting"
+  },
+  {
+   "id": "thrall-melee-3",
+   "like": [
+    "thrall-alchemy-2"
+   ],
+   "why": "Same half-lidded weariness, grudging amusement, cold look, lids opening"
+  },
+  {
+   "id": "thrall-roguery-4",
+   "like": [
+    "thrall-survival-5"
+   ],
+   "why": "Same half-lidded faint smile, easy smirk, cool stare, slight surprise"
+  },
+  {
+   "id": "thrall-lore-3",
+   "like": [
+    "thrall-melee-2"
+   ],
+   "why": "Same chin-out smirk, gloating sneer, bared-teeth snarl, affronted shock"
+  },
+  {
+   "id": "thrall-negotiation-4",
+   "like": [
+    "thrall-spirit-4"
+   ],
+   "why": "Same warm smile, belly laugh, mild frown, open-mouthed surprise"
+  },
+  {
+   "id": "thrall-smithing-4",
+   "like": [
+    "thrall-lore-1"
+   ],
+   "why": "Same peaceful calm, closed-eye smile, steady grave gaze, hushed surprise"
+  },
+  {
+   "id": "thrall-magic-5",
+   "like": [
+    "thrall-crafting-1"
+   ],
+   "why": "Same exacting look, small warm-eyed nod, stern brows, lost composure"
+  },
+  {
+   "id": "thrall-negotiation-2",
+   "like": [
+    "thrall-crafting-4"
+   ],
+   "why": "Same calculating half-smile, satisfied grin, hardening look, faltering smile"
+  }
+ ],
+ "sense": []
+}

@@ -1,0 +1,162 @@
+{
+ "poses": [
+  {
+   "id": "thrall-cooking-1",
+   "like": [
+    "thrall-roguery-3"
+   ],
+   "why": "Both sit hugging a pot, softly smiling at viewer; porridge suits cook"
+  },
+  {
+   "id": "thrall-spirit-5",
+   "like": [
+    "thrall-spirit-4"
+   ],
+   "why": "Both raise a ritual object as a glowing animal spirit bursts out"
+  }
+ ],
+ "mercs": [
+  {
+   "id": "thrall-magic-1",
+   "like": [
+    "merc:magic-unorthodox-4"
+   ],
+   "why": "Smiling whirl, magic tool sweeping a huge shimmering curl around him"
+  },
+  {
+   "id": "thrall-cooking-2",
+   "like": [
+    "merc:single-weapon-2"
+   ],
+   "why": "Holds out long flat tool, one steaming treat on it, smiling"
+  },
+  {
+   "id": "thrall-intimidation-5",
+   "like": [
+    "merc:two-handed-graceful-2"
+   ],
+   "why": "Lies stretched out, long weapon alongside, level eyes on the viewer"
+  },
+  {
+   "id": "thrall-cooking-4",
+   "like": [
+    "merc:cooking-2"
+   ],
+   "why": "Coolly judges one morsel raised on a carving knife beside the dish"
+  }
+ ],
+ "faces": [
+  {
+   "id": "thrall-mining-5",
+   "like": [
+    "thrall-athletics-1"
+   ],
+   "why": "Level shut-mouthed look, eyes-only smile, cold stare, single blink"
+  },
+  {
+   "id": "thrall-survival-2",
+   "like": [
+    "thrall-athletics-1"
+   ],
+   "why": "Level gaze, quiet eye-smile, cold long look, same slow blink"
+  },
+  {
+   "id": "thrall-alchemy-5",
+   "like": [
+    "thrall-magic-4"
+   ],
+   "why": "Glazed smile, over-wide smile, blank displeasure, smile frozen in shock"
+  },
+  {
+   "id": "thrall-survival-3",
+   "like": [
+    "thrall-nature-2"
+   ],
+   "why": "Merry face, belly laugh, mock-stern bluster, whooping mouth with flying curls"
+  },
+  {
+   "id": "thrall-crafting-5",
+   "like": [
+    "thrall-melee-4"
+   ],
+   "why": "Steady gaze, proud smile, lowered brows, parted lips with worried eyes"
+  },
+  {
+   "id": "thrall-athletics-4",
+   "like": [
+    "thrall-animal-handling-3"
+   ],
+   "why": "Easy smile, full cheeks, hurt frown, soft open mouth"
+  },
+  {
+   "id": "thrall-cooking-1",
+   "like": [
+    "thrall-animal-handling-3"
+   ],
+   "why": "Mild closed mouth, round cheeks, hurt look, softly parted lips"
+  },
+  {
+   "id": "thrall-leadership-1",
+   "like": [
+    "thrall-lore-5"
+   ],
+   "why": "Mild lowered eyes, rounded cheeks, sorrowful look, soft 'oh'"
+  },
+  {
+   "id": "thrall-spirit-2",
+   "like": [
+    "thrall-smithing-1"
+   ],
+   "why": "Drowsy calm, bunched cheeks, soft frown, sleepy eyes finally opening"
+  },
+  {
+   "id": "thrall-athletics-2",
+   "like": [
+    "thrall-mining-2"
+   ],
+   "why": "Attentive parted lips, open smile, earnest frown, blushing wide-eyed surprise"
+  },
+  {
+   "id": "thrall-artistry-4",
+   "like": [
+    "thrall-nature-5"
+   ],
+   "why": "Bright intent eyes, breathless delight, scowl, huge eyes with open mouth"
+  },
+  {
+   "id": "thrall-melee-2",
+   "like": [
+    "thrall-artistry-2"
+   ],
+   "why": "Showy smirk, dazzling smile, flared nostrils, theatrical gasp with flying brows"
+  },
+  {
+   "id": "thrall-lore-2",
+   "like": [
+    "thrall-negotiation-1"
+   ],
+   "why": "Measuring smile, silky pleasure, fixed smile with cold eyes, slight slip"
+  },
+  {
+   "id": "thrall-survival-1",
+   "like": [
+    "thrall-artistry-1"
+   ],
+   "why": "Faraway eyes, sad smile, gaze withdrawn, sudden wide-eyed catch"
+  },
+  {
+   "id": "thrall-leadership-3",
+   "like": [
+    "thrall-nature-1"
+   ],
+   "why": "One brow up, grudging smirk, hard look, both brows up"
+  }
+ ],
+ "sense": [
+  {
+   "id": "thrall-alchemy-2",
+   "like": [],
+   "why": "Manacles sit over cloth wraps, so salve cannot reach the skin."
+  }
+ ]
+}

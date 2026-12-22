@@ -1,0 +1,462 @@
+[
+ {
+  "id": "animal-companion-2",
+  "plan": "Cleaver splits the roast, leopard snatches its share",
+  "kind": "movement",
+  "shape": "overhead",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He slams a huge cleaver through a roast rib rack, roaring with laughter, his leopard snatching a flying rib, eyes on the viewer.",
+  "place": "On a clear summer night, at a roasting pit among tall clan standing stones.",
+  "out": "a snug leopard-gold breechclout of dark-spotted hide on a narrow dark belt, a big-claw necklace, indigo cloth armbands, dark hide ankle wraps, bare feet",
+  "kit": "a powerful spotted leopard with a braided indigo cord collar",
+  "look": "warm brown skin, long black hair braided into a high crest and falling behind, wild yellow eyes, indigo clan stripes across face and chest",
+  "ears": "pointed ears with small gold rings",
+  "faces": [
+   "a bold, hungry half-grin",
+   "a roaring, fanged belly laugh",
+   "a leopard's snarl, nose wrinkled",
+   "yellow eyes huge, jaw dropped mid-roar"
+  ]
+ },
+ {
+  "id": "bow-3",
+  "plan": "fatherly teacher showing a perfect full draw",
+  "kind": "attitude",
+  "shape": "draw or aim",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He holds his great flatbow at full draw to show how it is done, smiling warmly, face turned and eyes on the viewer",
+  "place": "On a bright morning, at a grassy archery range with straw targets.",
+  "out": "a snug tawny wool sweater with an oat rolled collar and pushed-up cuffs, a brown leather chest guard, fitted hunter-green trousers, broad belt, laced boots",
+  "kit": "a thick flatbow and a big tied bundle of arrows",
+  "look": "sun-bronzed skin, short light brown hair greying at the sides, full light brown beard, kind hazel eyes with smile lines",
+  "ears": "pointed ears",
+  "faces": [
+   "a patient, crinkle-eyed smile",
+   "a proud, beaming father's grin",
+   "a disappointed, heavy-browed frown",
+   "raised brows, a puffed breath"
+  ]
+ },
+ {
+  "id": "dark-4",
+  "plan": "shadow shield shattering arrows on the palace stairs",
+  "kind": "movement",
+  "shape": "brace or block",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He throws his whole weight behind his shadow shield as arrows shatter against it, his calm face and eyes turned to the viewer",
+  "place": "At midnight, on a wide marble staircase in a candlelit palace.",
+  "out": "closed shadow-grey full plate shut over chest and belly, a pale pink rose crest, pink-edged shoulder plates, a long open twilight-blue surcoat fading into shadow",
+  "kit": "a plain longsword and a tall kite shield of shadow",
+  "look": "fair skin, long dark brown hair tied low with a white ribbon, loose strands at the temples, solemn deep blue eyes, clean-shaven",
+  "ears": "pointed ears",
+  "faces": [
+   "a solemn, soft-mouthed gaze",
+   "a small, bashful, lowered smile",
+   "a cold, silent glare",
+   "stricken eyes, parted lips"
+  ]
+ },
+ {
+  "id": "elemental-1",
+  "plan": "god whirling four seasons around himself",
+  "kind": "movement",
+  "shape": "cast",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He sweeps both arms wide, whipping sunlight, frost, rain and wind into one great ring around him, his proud face and eyes on the viewer",
+  "place": "At sunrise, under a half-stormy sky, in an old walled orchard.",
+  "out": "a short pleated forest-green linen kilt with a sun-yellow hem, a lilac silk hip sash, a broad jewelled yellow collar, gold armbands, laced green sandals",
+  "kit": "four small glowing orbs of sunlight, frost, rain and wind",
+  "look": "golden sun-bronzed skin, long wavy dark-gold hair to the waist under a thin gold circlet, glowing pale gold eyes, clean-shaven",
+  "ears": "pointed ear tips peeking out of the hair",
+  "faces": [
+   "a lofty, serene half-smile",
+   "a radiant, sunlit smile",
+   "a frosty, flaring-eyed scowl",
+   "an affronted, high-browed stare"
+  ]
+ },
+ {
+  "id": "faith-2",
+  "plan": "hermit opening his little shrine to a traveller",
+  "kind": "attitude",
+  "shape": "sit",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "He sits with the little shrine on his lap, opening its glowing doors to the viewer with a broad smile, eyes on the viewer",
+  "place": "On a misty autumn afternoon, on mossy stone steps beside a forest road.",
+  "out": "a loose undyed grey wool robe closed to the neck, falling to the ankles, long wide sleeves, a moss-green hooded mantle, an amber cord girdle, brown sandals",
+  "kit": "a small carved wooden shrine holding a glowing stone relic",
+  "look": "weathered fair skin with freckles and ruddy cheeks, short-cropped dark chocolate-brown hair, short thick dark brown beard, soft hazel eyes",
+  "ears": "pointed ears",
+  "faces": [
+   "a kindly, welcoming gaze",
+   "round cheeks, eyes squeezed merry",
+   "stern fatherly frown, brows drawn low",
+   "a round-mouthed, blinking wonder"
+  ]
+ },
+ {
+  "id": "firearm-3",
+  "plan": "old gunner awake, listening for distant cannon",
+  "kind": "quiet",
+  "shape": "sit",
+  "low": true,
+  "eyes": "away",
+  "pose": "He sits on a great coil of rope with his blunderbuss across his knees, listening grimly, his tired eyes on the dark horizon",
+  "place": "Deep in the night, in thin fog, on an old timber harbour pier.",
+  "out": "a short wine-dark naval jacket with pale gold collar and cuffs, open over his bare chest, sail-white breeches, black belt, white stockings, buckled black shoes",
+  "kit": "a brass bell-mouthed blunderbuss and a horn powder flask",
+  "look": "tanned weather-worn skin, tousled short salt-white hair, light white stubble, tired dark grey eyes, a long burn scar across the chest",
+  "ears": "pointed ears",
+  "faces": [
+   "one eye creased against sea glare",
+   "eyes shut, salt breeze loosening mouth",
+   "teeth clamped, breath hissing through nose",
+   "flinching, shoulders up, eyes squeezed tight"
+  ]
+ },
+ {
+  "id": "holy-4",
+  "plan": "Huge healer sweeps golden light over the wounded",
+  "kind": "movement",
+  "shape": "cast",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He sweeps one glowing palm wide, golden light rolling over the wounded, his sun staff in the other hand, smiling softly, tender eyes on the viewer.",
+  "place": "At rosy dawn, in a roofless stone chapel filled with straw sickbeds.",
+  "out": "a short sea-glass mint silk stole edged in gold over his bare chest, deep indigo forearm wraps with gold thread, fitted cream linen trousers, a plain indigo cloth belt, laced cream leather sandals",
+  "kit": "a shoulder-high pale wooden staff topped with a gold sun disc",
+  "look": "warm golden-tan skin, thick wavy honey-blond hair in a loose low tail, a short trimmed honey-blond beard, soft green eyes, a dimpled chin",
+  "ears": "pointed ears",
+  "faces": [
+   "lips shaped for \"hush\", lids low",
+   "whole face lit, nose crinkled",
+   "level brows, wet eyes, firm mouth",
+   "lips sucked in, brows peaked, pale"
+  ]
+ },
+ {
+  "id": "melee-natural-or-beast-1",
+  "plan": "Laughing chieftain wrestles his own giant lion spirit",
+  "kind": "movement",
+  "shape": "brace or block",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He wrestles his own huge maned lion spirit, shoving back its giant paws with his bare hands, grinning fiercely, his eyes on the viewer.",
+  "place": "Under a blazing midday sun, in a dusty red canyon beside timber mine carts.",
+  "out": "a broad purple-dyed hide loincloth wrapped fully round the hips and hanging to mid-thigh, a wide rust-brown belt set with big fangs, gold upper-arm bands, rust-brown suede sandals laced to the knee, bare chest",
+  "kit": "bare fists and a huge golden lion spirit",
+  "look": "sun-bronzed skin, a huge, thick, fiery orange mane of hair falling past the shoulders, heavy orange brows, bright gold eyes, a broad clean-shaven jaw",
+  "ears": "pointed ear tips peeking out of the hair",
+  "faces": [
+   "a proud, toothy smirk",
+   "a huge, roaring laugh",
+   "a snarl with all teeth bared",
+   "gold eyes round, jaw dropped"
+  ]
+ },
+ {
+  "id": "polearm-2",
+  "plan": "Silent warden hauls a traveller up the cliff",
+  "kind": "movement",
+  "shape": "haul or carry",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He leans back hard, hauling a dangling traveller over the cliff edge by his spear's shaft, his stern face turned to the viewer, eyes on the viewer.",
+  "place": "At icy noon, in blowing snow, on a narrow mountain pass by a stone watch hut.",
+  "out": "a knee-length closed hauberk of blue enamelled scales edged in silver, a black leather belt, a thick black fur mantle with a silver crescent clasp, black padded sleeves, silver forearm guards, black trousers, fur-topped boots",
+  "kit": "a tall black-shafted spear with two silver crescent wings",
+  "look": "fair, wind-weathered skin, black hair cropped short, a short dense black beard, deep-set pale grey eyes under heavy brows, a strong hooked nose",
+  "ears": "pointed ears",
+  "faces": [
+   "eyes slitted against wind, lips sealed",
+   "frosty lashes, smile only in creases",
+   "steaming nostrils, brows one hard line",
+   "ears bolt upright, lips still sealed"
+  ]
+ },
+ {
+  "id": "single-weapon-3",
+  "plan": "drifter lounging in hay while a goat nibbles him",
+  "kind": "attitude",
+  "shape": "lie",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "He lies back in the hay with one hand on his sheathed sword, a goat nibbling his poncho, smiling faintly, eyes on the viewer",
+  "place": "On a lazy golden afternoon, in an open timber stable.",
+  "out": "a loose cactus-green wool poncho closed to the neck with coral stripes, a wide straw hat with a violet band, long loose dusk-violet trousers, brown sandals",
+  "kit": "a long curved sword in a dark wooden scabbard",
+  "look": "warm brown skin, shaggy white hair to the neck falling over the brow, pale stubble, cool teal eyes",
+  "ears": "pointed ear tips peeking out of the hair",
+  "faces": [
+   "grass stem in lips, gaze drifting",
+   "silent snicker, nose wrinkled",
+   "brows raised, mouth flat, stem still",
+   "grass stem drooping, brows uneven"
+  ]
+ },
+ {
+  "id": "spirit-unorthodox-4",
+  "plan": "puppeteer spinning, marionettes flying out on strings",
+  "kind": "movement",
+  "shape": "turn",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He spins sharply on his little stage, sending three glowing marionettes flying around him on their strings, sneering, his eyes on the viewer",
+  "place": "In the evening, by lantern light, on a wooden puppet stage with red curtains.",
+  "out": "closed bitter-teal full plate shut over chest and belly, jointed like a marionette with round black steel balls, black gauntlets, a short rust-rose cape, pointed plated shoes",
+  "kit": "three small ghostly marionettes on a black wooden control bar",
+  "look": "smooth brown skin, long sleek dark violet hair in a tight high tail, glittering gold eyes, thin arched brows, clean-shaven",
+  "ears": "pointed ears with small gold cuffs",
+  "faces": [
+   "a lopsided, half-lidded sneer",
+   "a gleeful, mocking smirk",
+   "a curled lip, slitted eyes",
+   "an insulted, dropped jaw"
+  ]
+ },
+ {
+  "id": "two-handed-heavy-1",
+  "plan": "bitter mercenary scorning one poor coin",
+  "kind": "attitude",
+  "shape": "lean",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He leans on his upright great axe and holds up one small coin with a scornful sneer, his good eye on the viewer",
+  "place": "On a drizzly morning, under the awning of a crowded timber trading post.",
+  "out": "a closed knee-length burnt-sienna leather coat with riveted grey steel plates shut over chest and belly, mail sleeves, copper forearm guards, grey trousers, knee plates, leather boots",
+  "kit": "a heavy great axe with a nicked, leaf-shaped blade",
+  "look": "fair skin, long greasy black hair in strands past the shoulders, short black beard, one green eye, the other scarred shut",
+  "ears": "pointed ear tips peeking out of the hair",
+  "faces": [
+   "mouth pulled sideways, chewing his cheek",
+   "wheezing laugh, nose wrinkled, yellow teeth",
+   "bored eyes, jaw slowly grinding",
+   "brows up, swallowing hard, lips tight"
+  ]
+ },
+ {
+  "id": "weapon-and-shield-2",
+  "plan": "captain striding into the breach, calling us behind him",
+  "kind": "attitude",
+  "shape": "walk",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He strides into the gap behind his red shield, looking back with a sure half-smile, his face and eyes calling the viewer to follow",
+  "place": "At smoky sunset, in the broken gap of a stone castle wall.",
+  "out": "closed dark steel mail to the knee, shut over chest and belly with a copper sun, a sun-red scarf, copper forearm guards and greaves, dark trousers, boots",
+  "kit": "a long-tipped broadsword and a sun-red kite shield",
+  "look": "sun-bronzed skin, short wavy dark brown hair pushed back, short well-kept dark beard, confident amber eyes under thick brows",
+  "ears": "pointed ears",
+  "faces": [
+   "a sure, steady half-smile",
+   "an open, comradely laugh",
+   "a commanding, mid-shout glare",
+   "quick, wide, searching eyes"
+  ]
+ },
+ {
+  "id": "animal-handling-2",
+  "plan": "deadpan pig keeper flinging feed over his herd",
+  "kind": "movement",
+  "shape": "throw",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He flings a whole bucket of turnips and apples over his charging pigs, his face utterly bored, eyes flat on the viewer",
+  "place": "On a cloudy spring morning, in a muddy farmyard with a stone pigsty.",
+  "out": "loose mud-brown canvas overalls on bare skin, one dull-lime strap hanging loose, a faded-pink knee patch, a faded-pink neckerchief, heavy muddy brown farm boots",
+  "kit": "a hazelwood herding stick and a wooden feed bucket",
+  "look": "fair skin, thick unkempt dull brown hair falling to the neck and across the forehead, brown stubble, bored hazel eyes",
+  "ears": "pointed ear tips peeking out of the hair",
+  "faces": [
+   "a flat, heavy-lidded stare",
+   "one mouth corner, slightly up",
+   "a long, slow, withering look",
+   "the same stare, brows up"
+  ]
+ },
+ {
+  "id": "athletics-1",
+  "plan": "brooding giant maul crashing down on a stake",
+  "kind": "movement",
+  "shape": "overhead",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He swings his huge maul down from overhead onto a palisade stake, splinters flying, mouth shut, his burning eyes on the viewer",
+  "place": "At dusk, in heavy rain, beside a half-built log palisade.",
+  "out": "a wide black leather waist belt with a heavy iron buckle, tight ox-blood red wool breeches to the knee, sand linen wrist wraps, iron-capped boots, bare chest",
+  "kit": "a huge iron-banded wooden maul and sharpened stakes",
+  "look": "fair skin, long loose black hair with a rough fringe, pale red eyes, clean-shaven, a long jagged scar across the chest",
+  "ears": "pointed ear tips peeking out of the hair",
+  "faces": [
+   "a brooding, under-the-fringe stare",
+   "a brief, surprised-at-himself smile",
+   "blazing red eyes, gritted teeth",
+   "a sudden, breath-held stillness"
+  ]
+ },
+ {
+  "id": "cooking-5",
+  "plan": "big cheesemaker heaving dripping curds from the vat",
+  "kind": "movement",
+  "shape": "haul or carry",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He heaves a huge cloth bundle of fresh curds out of a steaming vat, whey streaming down, smiling shyly with eyes on the viewer",
+  "place": "In the early morning, in a whitewashed dairy with shelves of cheese wheels.",
+  "out": "a loose pale rose smock-shirt unlaced to the belly with rolled sleeves, bottle-green cloth braces and roomy trousers, a cheese-gold neck kerchief, wooden clogs",
+  "kit": "a small wooden cheese press and a long curd paddle",
+  "look": "golden skin with round rosy cheeks, shaggy brown hair to the shoulder, full short brown beard, soft brown eyes",
+  "ears": "pointed ear tips peeking out of the hair",
+  "faces": [
+   "eyes shut, sniffing, faint smile",
+   "blushing mid-chew, one cheek full",
+   "sidelong hard look, nostrils flared, lips shut",
+   "mouth full, frozen, one brow up"
+  ]
+ },
+ {
+  "id": "doctor-4",
+  "plan": "ancient healer stirring herbs into a steaming cup",
+  "kind": "quiet",
+  "shape": "work with the hands",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He sprinkles crushed green herbs from his mortar into a steaming clay cup, looking up with a knowing half-smile, eyes on the viewer",
+  "place": "On a snowy evening, in a warm herb room hung with drying plants.",
+  "out": "a two-layered undyed flax robe closed to the neck, falling to the floor, long wide sleeves, a moss-green wool stole, wooden leaf clasp, brown cord belt",
+  "kit": "a dark wooden mortar and pestle, a steaming clay cup",
+  "look": "fair finely lined skin, long white hair half tied back, a long soft white beard to the chest, wise green eyes",
+  "ears": "pointed ears",
+  "faces": [
+   "inspecting you, lips pursed in beard",
+   "gap-toothed grin, eyes lost in wrinkles",
+   "tongue clucking, one white brow hooked",
+   "brows lifted off eyes, lips \"hm!\""
+  ]
+ },
+ {
+  "id": "intimidation-8",
+  "plan": "cold bounty hunter dangling open manacles",
+  "kind": "attitude",
+  "shape": "power stance",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He stands squarely in the way, catch-pole on his shoulder, dangling open manacles toward the viewer with a bored, icy stare at the viewer",
+  "place": "At blue twilight, in cold mist, on a stone bridge over a marsh.",
+  "out": "a closed calf-length slate-blue leather armour coat buckled shut over chest and belly with maroon straps, yellow stitching, a layered shoulder cape, forearm guards, maroon-brown trousers, boots",
+  "kit": "a tall catch-pole with a rope loop, iron manacles",
+  "look": "brown skin, long black hair swept to one side, the other side shaved, pale green eyes, one half-closed under an old cut",
+  "ears": "pointed ears",
+  "faces": [
+   "an icy, half-lidded stare",
+   "a thin, coin-counting smirk",
+   "a still, bloodless glower",
+   "one eye slightly wider"
+  ]
+ },
+ {
+  "id": "lore-4",
+  "plan": "mild scribe swinging his iron-cornered ledger in fury",
+  "kind": "movement",
+  "shape": "side swing",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He swings his great iron-cornered ledger sideways like a war hammer, loose blank pages whirling, teeth bared, his blazing eyes on the viewer",
+  "place": "Late at night, by candlelight, between tall oak shelves in a stone library.",
+  "out": "a roomy knee-length maroon coat closed to the neck with graphite buttons, long sleeves under tied linen sleeve covers, plain graphite trousers, polished graphite shoes",
+  "kit": "a great iron-cornered blank ledger and a grey quill",
+  "look": "fair skin, long dark red hair tied loosely low with strands over the temples, heavy dark brows, rust-red eyes, clean-shaven",
+  "ears": "pointed ears",
+  "faces": [
+   "a tidy, straight-mouthed calm",
+   "a small, satisfied, private smile",
+   "a twitching eye, savage teeth",
+   "a stiff, scandalised stare"
+  ]
+ },
+ {
+  "id": "nature-3",
+  "plan": "eager novice cutting grapes, catching them mid-fall",
+  "kind": "movement",
+  "shape": "work with the hands",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He slices a heavy bunch from the high vine and catches it in his basket, grapes bouncing, beaming with eyes on the viewer",
+  "place": "On a sunny early autumn day, in a hillside vineyard with stone terraces.",
+  "out": "a skin-close sky-blue silk shirt with long tight sleeves and a small open collar, a wide vine-brown leather waist-cincher, close wine-pink hose, low brown shoes",
+  "kit": "a short hooked vine knife and a basket of grapes",
+  "look": "fair skin with freckles across nose and cheeks, short tousled copper hair falling over the brow, clear green eyes, clean-shaven",
+  "ears": "pointed ears, flushed at the tips",
+  "faces": [
+   "bright, attentive, listening eyes",
+   "a sunny, freckle-scrunching grin",
+   "a stubborn, red-cheeked frown",
+   "ears scarlet, mouth wide open"
+  ]
+ },
+ {
+  "id": "roguery-2",
+  "plan": "warm host inviting us to tea and cards",
+  "kind": "attitude",
+  "shape": "sit",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "He sits beside his tea tray and holds out a fan of painted cards for the viewer to pick, dimples showing, eyes on the viewer",
+  "place": "On a rainy evening, in a cosy plaster-walled salon with cushions and oil lamps.",
+  "out": "a long lavender wrap coat closed to the neck, falling to the shins, long bell sleeves, a wide honey-gold sash, loose charcoal-plum trousers, soft plum ankle boots",
+  "kit": "a round tea tray with teapot, cups, and flower-painted cards",
+  "look": "fair rosy skin with deep dimples, soft wavy light brown hair to the jaw tucked behind one ear, warm grey eyes, clean-shaven",
+  "ears": "pointed ears",
+  "faces": [
+   "a soft, attentive head tilt",
+   "both dimples, crinkled eyes",
+   "kind eyes turned hard, unsmiling mouth",
+   "a laughing, blushing gasp"
+  ]
+ },
+ {
+  "id": "survival-1",
+  "plan": "wary ranger crouched over tracks, halting us",
+  "kind": "attitude",
+  "shape": "kneel or crouch",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "He crouches over fresh tracks, one hand raised to halt the viewer, lips closed, his watchful face and eyes on the viewer",
+  "place": "At pale daybreak, in low mist, on a leaf-covered path between old oaks.",
+  "out": "closed leaf-green leather plates shut over chest and belly, a grey mail shoulder guard, a frayed grey hood and short cape, leather bracers, dark grey trousers, brown boots",
+  "kit": "a notched wooden tracking staff and coiled cord snares",
+  "look": "fair skin, long dark ash hair with one rough braid at the side, stubbled jaw, hollow cheeks, distant grey eyes",
+  "ears": "pointed ear tips peeking out of the hair",
+  "faces": [
+   "a wary, listening look",
+   "a tired, relieved softening",
+   "a protective, warning glare",
+   "haunted eyes, drained cheeks"
+  ]
+ },
+ {
+  "id": "tailoring-5",
+  "plan": "sailmaker yanking red twine through a windblown sail",
+  "kind": "movement",
+  "shape": "work with the hands",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He yanks a long red stitch tight through a torn, billowing sail, arm flung wide, with a tired half-smile and eyes on the viewer",
+  "place": "On a windy, bright midday, in a boatyard above a pebble beach.",
+  "out": "a sleeveless cream canvas tunic open down both sides with red cross-stitching, a thick rope belt, loose harbour-teal breeches rolled to the knee, rope-soled sandals",
+  "kit": "a long sail needle with red twine, a palm guard",
+  "look": "tanned weathered skin, mouse-brown hair in a loose low tail with strands blown free, grey-blue eyes, clean-shaven",
+  "ears": "pointed ears, sun-reddened at the tips",
+  "faces": [
+   "a tired, steady-eyed look",
+   "a modest, sideways smile",
+   "a stubborn, set-jawed scowl",
+   "a wincing, oh-no grimace"
+  ]
+ }
+]

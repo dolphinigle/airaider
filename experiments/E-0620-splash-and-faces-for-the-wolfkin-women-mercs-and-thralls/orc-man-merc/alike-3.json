@@ -1,0 +1,217 @@
+{
+ "poses": [
+  {
+   "id": "two-handed-graceful-3",
+   "like": [
+    "polearm-2"
+   ],
+   "why": "Bladed polearm across shoulders, arms draped over; hung bandages need it."
+  },
+  {
+   "id": "single-weapon-2",
+   "like": [
+    "intimidation-3"
+   ],
+   "why": "Hand-on-heart bow, weapon behind back, narrowed smile; suits envoy best."
+  },
+  {
+   "id": "nature-1",
+   "like": [
+    "cooking-1"
+   ],
+   "why": "Heaving loaded long fork up from ground, debris flying, big grin."
+  },
+  {
+   "id": "ranged-unorthodox-1",
+   "like": [
+    "faith-4"
+   ],
+   "why": "Whirling a tethered weight round, sneering; hive-thrower needs the whirl."
+  },
+  {
+   "id": "tailoring-5",
+   "like": [
+    "two-handed-heavy-2"
+   ],
+   "why": "Long-handled hammer shape smashing down, burst, grin; laundry beating needs it."
+  }
+ ],
+ "faces": [
+  {
+   "id": "two-handed-heavy-1",
+   "like": [
+    "nature-2",
+    "frost-1"
+   ],
+   "why": "Level calm, eyes-only smile, hard set face, slow blink"
+  },
+  {
+   "id": "artistry-3",
+   "like": [
+    "frost-1"
+   ],
+   "why": "Still calm, smile only in eyes, shuttered anger, widened eyes"
+  },
+  {
+   "id": "melee-unorthodox-3",
+   "like": [
+    "animal-companion-1"
+   ],
+   "why": "Flat stare, cold satisfied lids, locked face, barely visible shock"
+  },
+  {
+   "id": "two-handed-graceful-2",
+   "like": [
+    "dark-3"
+   ],
+   "why": "Heavy-lidded frown, one-sided amusement, weary glower, tired eyes opening"
+  },
+  {
+   "id": "doctor-4",
+   "like": [
+    "weapon-and-shield-1"
+   ],
+   "why": "Stern stare, grudging approval, icy pinched-nostril glare, prim surprise"
+  },
+  {
+   "id": "blood-2",
+   "like": [
+    "crossbow-2"
+   ],
+   "why": "Calm fatherly look, proud warmth, stern scowl, worried alarm"
+  },
+  {
+   "id": "two-handed-graceful-3",
+   "like": [
+    "faith-3"
+   ],
+   "why": "Soft calm, cheek-lifting smile, sorrowful frown, wide pitying eyes"
+  },
+  {
+   "id": "intimidation-5",
+   "like": [
+    "frost-3"
+   ],
+   "why": "Friendly smile, rosy-cheeked laugh, mild frown, puffed-cheek surprise"
+  },
+  {
+   "id": "melee-natural-or-beast-1",
+   "like": [
+    "intimidation-7"
+   ],
+   "why": "Grim tired stare, weary softening, snarl, haunted look"
+  },
+  {
+   "id": "spirit-nature-3",
+   "like": [
+    "weapon-and-shield-2"
+   ],
+   "why": "Sad gaze, faint sorrowful smile, pained frown, stricken eyes"
+  },
+  {
+   "id": "nature-5",
+   "like": [
+    "holy-3"
+   ],
+   "why": "Tender look, soft smile, trembling hurt, wet-eyed gasp"
+  },
+  {
+   "id": "two-handed-heavy-4",
+   "like": [
+    "unarmed-4"
+   ],
+   "why": "Worried gentle look, bashful smile, pained reluctant frown, distressed shock"
+  },
+  {
+   "id": "firearm-1",
+   "like": [
+    "mining-1",
+    "animal-handling-4"
+   ],
+   "why": "Grumpy scowl, blushing hidden smile, fierce snarl, flustered blush"
+  },
+  {
+   "id": "animal-handling-4",
+   "like": [
+    "mining-1",
+    "firearm-1"
+   ],
+   "why": "Sour look, suppressed smile, snarl, flustered blushing stare"
+  },
+  {
+   "id": "holy-1",
+   "like": [
+    "cooking-5"
+   ],
+   "why": "Cocky look, crooked amusement, blazing eyes, smirk slipping"
+  },
+  {
+   "id": "crossbow-3",
+   "like": [
+    "elemental-2"
+   ],
+   "why": "Sly smirk, gleeful mischief, hot scowl, caught in the act"
+  },
+  {
+   "id": "roguery-3",
+   "like": [
+    "alchemy-3"
+   ],
+   "why": "Heavy-lidded vanity, lazy smirk, haughty pout, scandalised horror"
+  },
+  {
+   "id": "single-weapon-2",
+   "like": [
+    "fae-3"
+   ],
+   "why": "Knowing smile, hearty delight, icy-eyed smile, smile falling away"
+  },
+  {
+   "id": "two-handed-graceful-1",
+   "like": [
+    "fae-2"
+   ],
+   "why": "Cool disdain, brief faint warmth, regal anger, cracked composure"
+  },
+  {
+   "id": "single-weapon-4",
+   "like": [
+    "animal-handling-1"
+   ],
+   "why": "Open grin, head-back laugh, restless glare, delighted gape"
+  },
+  {
+   "id": "mining-4",
+   "like": [
+    "firearm-2"
+   ],
+   "why": "Cheery grin, huge laugh, puffed bristling anger, wide-eyed surprise"
+  },
+  {
+   "id": "survival-5",
+   "like": [
+    "fire-4"
+   ],
+   "why": "Steady gaze, warm smile, set face, breath-held wide eyes"
+  },
+  {
+   "id": "magic-unorthodox-2",
+   "like": [
+    "nature-4"
+   ],
+   "why": "Sour squint, beard-hidden smile, bristling glower, eye popping wide"
+  }
+ ],
+ "sense": [
+  {
+   "id": "single-weapon-4",
+   "like": [],
+   "why": "Knee-length skirt without trousers could not cover him while sledding downhill."
+  },
+  {
+   "id": "roguery-3",
+   "like": [],
+   "why": "Short loincloth could not reliably cover him sprawled on his side."
+  }
+ ]
+}

@@ -1,0 +1,270 @@
+{
+ "poses": [
+  {
+   "id": "thrall-athletics-2",
+   "like": [
+    "thrall-nature-1"
+   ],
+   "why": "Both tip a full bucket over their own head at a well"
+  },
+  {
+   "id": "thrall-melee-3",
+   "like": [
+    "thrall-smithing-2"
+   ],
+   "why": "Both lunge at viewer, chain snapping taut, weapon ready, menacing smile"
+  },
+  {
+   "id": "thrall-lore-3",
+   "like": [
+    "thrall-mining-4"
+   ],
+   "why": "Both lean far out from a tall ladder, eyes on viewer"
+  },
+  {
+   "id": "thrall-spirit-2",
+   "like": [
+    "thrall-spirit-1"
+   ],
+   "why": "Both walk out under raised arena gate with spirits, misty morning"
+  },
+  {
+   "id": "thrall-mining-1",
+   "like": [
+    "thrall-leadership-3"
+   ],
+   "why": "Both strain forward against a chest harness, dragging a heavy load"
+  }
+ ],
+ "mercs": [
+  {
+   "id": "thrall-ranged-1",
+   "like": [
+    "merc:bow-1"
+   ],
+   "why": "Motionless longbow full draw, calm face, unbothered by distraction around him"
+  },
+  {
+   "id": "thrall-athletics-3",
+   "like": [
+    "merc:athletics-5"
+   ],
+   "why": "Strongman holding a huge round stone overhead, showing off to viewer"
+  },
+  {
+   "id": "thrall-cooking-3",
+   "like": [
+    "merc:cooking-3"
+   ],
+   "why": "Cook flinging food high into the air from his pan or strainer"
+  },
+  {
+   "id": "thrall-cooking-4",
+   "like": [
+    "merc:intimidation-3"
+   ],
+   "why": "Cold-eyed man dragging a massive block behind him by chain"
+  },
+  {
+   "id": "thrall-doctor-4",
+   "like": [
+    "merc:draconic-4"
+   ],
+   "why": "Sits doing tiny, tender handwork on a small creature in his lap"
+  },
+  {
+   "id": "thrall-tailoring-4",
+   "like": [
+    "merc:tailoring-3"
+   ],
+   "why": "Sits outdoors on wreckage or cart, quietly stitching a garment, half-smiling"
+  },
+  {
+   "id": "thrall-spirit-4",
+   "like": [
+    "merc:animal-companion-1"
+   ],
+   "why": "Lies on his back, animal companion sprawled on him, smiling at viewer"
+  },
+  {
+   "id": "thrall-crafting-2",
+   "like": [
+    "merc:negotiation-4"
+   ],
+   "why": "Hauls a stubborn load by a taut rope on a road"
+  },
+  {
+   "id": "thrall-negotiation-3",
+   "like": [
+    "merc:lightning-2"
+   ],
+   "why": "Seated like a lordly host on humble goods, extending a drink"
+  },
+  {
+   "id": "thrall-melee-2",
+   "like": [
+    "merc:two-handed-heavy-1"
+   ],
+   "why": "Huge flat sweep of heavy weapon, teeth bared, fierce glare at viewer"
+  },
+  {
+   "id": "thrall-roguery-5",
+   "like": [
+    "merc:roguery-5"
+   ],
+   "why": "Charming mid-whirl, robe or cape sweeping, prop held out, welcoming smile"
+  }
+ ],
+ "faces": [
+  {
+   "id": "thrall-survival-3",
+   "like": [
+    "thrall-animal-handling-1"
+   ],
+   "why": "Predator stare, slow wolfish grin, wrinkled-nose snarl, flared nostrils"
+  },
+  {
+   "id": "thrall-melee-2",
+   "like": [
+    "thrall-intimidation-1"
+   ],
+   "why": "Glower, head-back savage laugh, full roar, snarl halted with wide eyes"
+  },
+  {
+   "id": "thrall-spirit-3",
+   "like": [
+    "thrall-roguery-1"
+   ],
+   "why": "Narrowed sly smile, smirk, false sweet smile, frozen with darting eyes"
+  },
+  {
+   "id": "thrall-lore-5",
+   "like": [
+    "thrall-spirit-4"
+   ],
+   "why": "Half-lidded smile, slow amusement, cool eyes, one eye opening wide"
+  },
+  {
+   "id": "thrall-intimidation-5",
+   "like": [
+    "thrall-doctor-2"
+   ],
+   "why": "Level stare, slight approval, icy eyes with locked jaw, brows barely lifting"
+  },
+  {
+   "id": "thrall-alchemy-5",
+   "like": [
+    "thrall-lore-3"
+   ],
+   "why": "Flat closed mouth, one corner lifts, cold narrowed eyes, lips part"
+  },
+  {
+   "id": "thrall-roguery-4",
+   "like": [
+    "thrall-cooking-1"
+   ],
+   "why": "Composed level look, small smile with dipped chin, hard eyes, slow blink"
+  },
+  {
+   "id": "thrall-smithing-3",
+   "like": [
+    "thrall-crafting-2"
+   ],
+   "why": "Warm smile, dimpled beam, hurt frown with dimples gone, startled concern"
+  },
+  {
+   "id": "thrall-cooking-3",
+   "like": [
+    "thrall-crafting-4"
+   ],
+   "why": "Bright smile, huge laugh, puffed-cheek comic frown, giggle escaping"
+  },
+  {
+   "id": "thrall-nature-4",
+   "like": [
+    "thrall-roguery-3"
+   ],
+   "why": "Shy blush, bashful smile, trembling frown, scarlet ducking shock"
+  },
+  {
+   "id": "thrall-cooking-5",
+   "like": [
+    "thrall-leadership-4"
+   ],
+   "why": "One brow raised, small approving nod, pinched lips, both brows up"
+  },
+  {
+   "id": "thrall-spirit-5",
+   "like": [
+    "thrall-magic-1"
+   ],
+   "why": "Vacant look, over-bright empty smile, smile stays when angry, then slips"
+  },
+  {
+   "id": "thrall-smithing-4",
+   "like": [
+    "thrall-leadership-2"
+   ],
+   "why": "Solemn gaze, shining pride, righteous frown, stricken shame at failing"
+  },
+  {
+   "id": "thrall-artistry-2",
+   "like": [
+    "thrall-melee-4"
+   ],
+   "why": "High chin, sneer under moustache, brows crashing down, eyes flaring"
+  },
+  {
+   "id": "thrall-animal-handling-2",
+   "like": [
+    "thrall-crafting-1"
+   ],
+   "why": "Lowered eyes, soft smile, rosy cheeks, troubled brows, small round gasp"
+  },
+  {
+   "id": "thrall-leadership-1",
+   "like": [
+    "thrall-magic-4"
+   ],
+   "why": "Raised chin, barely-there smile, glacial glare, parted lips losing composure"
+  },
+  {
+   "id": "thrall-tailoring-2",
+   "like": [
+    "thrall-survival-1"
+   ],
+   "why": "Sour squint, grudging amusement, scrunched scowl, squint popping open"
+  },
+  {
+   "id": "thrall-spirit-2",
+   "like": [
+    "thrall-doctor-1"
+   ],
+   "why": "Faint serene smile, peaceful joy, grave gaze, held breath"
+  },
+  {
+   "id": "thrall-ranged-2",
+   "like": [
+    "thrall-alchemy-4"
+   ],
+   "why": "Cocked-brow smirk, dazzling grin, grand scowl, theatrical wide-eyed gasp"
+  }
+ ],
+ "sense": [
+  {
+   "id": "thrall-melee-2",
+   "like": [],
+   "why": "Chain binds upper arms to chest, so he cannot swing wide."
+  },
+  {
+   "id": "thrall-lore-3",
+   "like": [],
+   "why": "Leans far off ladder, both hands on books, nothing holding on."
+  },
+  {
+   "id": "thrall-leadership-5",
+   "like": [],
+   "why": "Pipe, rope end and gripping the bars need three hands."
+  }
+ ]
+}

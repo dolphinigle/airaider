@@ -1,0 +1,121 @@
+{
+ "poses": [
+  {
+   "id": "thrall-intimidation-1",
+   "like": [
+    "thrall-mining-3"
+   ],
+   "why": "Both calmly bar a dark opening, something held taut or crosswise"
+  },
+  {
+   "id": "thrall-lore-1",
+   "like": [
+    "thrall-leadership-3"
+   ],
+   "why": "Both lean on cell bars with written records, smiling knowingly, guard nearby"
+  }
+ ],
+ "mercs": [
+  {
+   "id": "thrall-roguery-5",
+   "like": [
+    "merc:roguery-2"
+   ],
+   "why": "Drinks tray held high in a grand house, other hand hiding something"
+  },
+  {
+   "id": "thrall-magic-1",
+   "like": [
+    "merc:holy-1"
+   ],
+   "why": "Instrument sounded high overhead, magic light bursting out, same dazzling joy"
+  },
+  {
+   "id": "thrall-mining-5",
+   "like": [
+    "merc:crafting-1"
+   ],
+   "why": "Sideways mallet swing caught driving a chisel or peg home"
+  },
+  {
+   "id": "thrall-tailoring-1",
+   "like": [
+    "merc:intimidation-1"
+   ],
+   "why": "Whirling round, long lash snapping through air, same cold stern stare"
+  }
+ ],
+ "faces": [
+  {
+   "id": "thrall-mining-4",
+   "like": [
+    "thrall-roguery-5"
+   ],
+   "why": "Sly smile, one-eyed grin, sharp-eyed smile, slipping composure; keep roguery-5"
+  },
+  {
+   "id": "thrall-athletics-2",
+   "like": [
+    "thrall-melee-3"
+   ],
+   "why": "Level gaze, faint smile, square jaw, lifted brows; keep melee-3"
+  },
+  {
+   "id": "thrall-ranged-1",
+   "like": [
+    "thrall-animal-handling-4"
+   ],
+   "why": "Still stare, eye-only warmth, icy stare, held breath; keep animal-handling-4"
+  },
+  {
+   "id": "thrall-doctor-2",
+   "like": [
+    "thrall-melee-4"
+   ],
+   "why": "Vague smile, beaming, muddled frown, blinking open mouth; keep melee-4"
+  },
+  {
+   "id": "thrall-cooking-1",
+   "like": [
+    "thrall-leadership-4"
+   ],
+   "why": "About to talk, huge grin, scolding, dropped jaw; keep leadership-4"
+  },
+  {
+   "id": "thrall-alchemy-2",
+   "like": [
+    "thrall-nature-3"
+   ],
+   "why": "Averted eyes, blushing smile, wet-eyed hurt, round eyes; keep nature-3"
+  },
+  {
+   "id": "thrall-smithing-5",
+   "like": [
+    "thrall-ranged-4"
+   ],
+   "why": "Sad mouth, soft smile, reluctant anger, caught breath; keep ranged-4"
+  },
+  {
+   "id": "thrall-athletics-3",
+   "like": [
+    "thrall-athletics-5"
+   ],
+   "why": "Wry calm, creased eyes, dry frown, one brow up; keep athletics-5"
+  },
+  {
+   "id": "thrall-roguery-2",
+   "like": [
+    "thrall-cooking-4"
+   ],
+   "why": "Heavy lids, slow warmth, one look, softly parted lips; keep cooking-4"
+  },
+  {
+   "id": "thrall-crafting-1",
+   "like": [
+    "thrall-intimidation-1"
+   ],
+   "why": "Flat stare, slight smirk, freezing eyes, raised brows; keep intimidation-1"
+  }
+ ],
+ "sense": []
+}

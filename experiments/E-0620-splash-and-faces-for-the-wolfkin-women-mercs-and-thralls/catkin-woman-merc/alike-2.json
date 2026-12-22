@@ -1,0 +1,286 @@
+{
+ "poses": [
+  {
+   "id": "leadership-3",
+   "like": [
+    "intimidation-2"
+   ],
+   "why": "Standing calmly, one hand raised, key ring low, cool half-smile"
+  },
+  {
+   "id": "magic-unorthodox-4",
+   "like": [
+    "bow-4"
+   ],
+   "why": "Sprawled back on a heap of sleepers, sleepy smile, warm afternoon"
+  },
+  {
+   "id": "melee-natural-or-beast-4",
+   "like": [
+    "two-handed-heavy-3"
+   ],
+   "why": "Dreamy sideways smash with a butterfly, sunny spring morning"
+  },
+  {
+   "id": "smithing-2",
+   "like": [
+    "smithing-1"
+   ],
+   "why": "Forge hammer striking glowing metal, sparks showering, smiling at viewer"
+  },
+  {
+   "id": "negotiation-2",
+   "like": [
+    "smithing-4"
+   ],
+   "why": "Leaning across wares, holding up small gleaming trade tool, knowing smile"
+  }
+ ],
+ "faces": [
+  {
+   "id": "magic-unorthodox-2",
+   "like": [
+    "firearm-2"
+   ],
+   "why": "Flat stare, tiny softening, narrowed eyes, slow startled blink"
+  },
+  {
+   "id": "nature-5",
+   "like": [
+    "single-weapon-2"
+   ],
+   "why": "Still gaze, faint warmth, colder flat stare, ear twitch"
+  },
+  {
+   "id": "melee-unorthodox-1",
+   "like": [
+    "single-weapon-2"
+   ],
+   "why": "Level stare, barely warmed, colder stare, small blink with ears"
+  },
+  {
+   "id": "crossbow-1",
+   "like": [
+    "two-handed-heavy-2"
+   ],
+   "why": "Level gaze, slow closed smile, lowered lids, one slow blink"
+  },
+  {
+   "id": "blood-2",
+   "like": [
+    "frost-1"
+   ],
+   "why": "Calm gaze, softened eyes, lowered brows, parted lips"
+  },
+  {
+   "id": "leadership-5",
+   "like": [
+    "holy-4"
+   ],
+   "why": "Stern stare, one approving nod, narrowed glare, lips barely parted"
+  },
+  {
+   "id": "intimidation-2",
+   "like": [
+    "blood-3"
+   ],
+   "why": "Tired gaze, small sad smile, quiet stare, haunted eyes"
+  },
+  {
+   "id": "bow-1",
+   "like": [
+    "animal-companion-2"
+   ],
+   "why": "Tired watch, slight softening, ears flat, frozen wide stare"
+  },
+  {
+   "id": "ranged-unorthodox-2",
+   "like": [
+    "weapon-and-shield-1"
+   ],
+   "why": "Knowing amusement, warm teasing, sweet dangerous smile, raised-brow gasp"
+  },
+  {
+   "id": "tailoring-3",
+   "like": [
+    "two-handed-heavy-1"
+   ],
+   "why": "One raised brow, cosy laugh, scolding scowl, fussing gasp"
+  },
+  {
+   "id": "faith-1",
+   "like": [
+    "elemental-1"
+   ],
+   "why": "Calm kind eyes, warm smile, sad frown, raised brows"
+  },
+  {
+   "id": "crafting-1",
+   "like": [
+    "crafting-2"
+   ],
+   "why": "Soft eyes, tender smile, quiet disappointed frown, small gasp"
+  },
+  {
+   "id": "tailoring-5",
+   "like": [
+    "intimidation-1"
+   ],
+   "why": "Sultry calm, slow smile, smouldering glare, wide eyes, caught breath"
+  },
+  {
+   "id": "crossbow-2",
+   "like": [
+    "faith-4"
+   ],
+   "why": "Composed mask, knowing smile, hard-eyed smile, smile slipping"
+  },
+  {
+   "id": "smithing-3",
+   "like": [
+    "two-handed-graceful-4"
+   ],
+   "why": "Brooding stare, triumphant grin, theatrical snarl, grand pose failing"
+  },
+  {
+   "id": "magic-unorthodox-1",
+   "like": [
+    "fire-4"
+   ],
+   "why": "Dreamy eyes, rosy delight, wobbly pout, blank blink"
+  },
+  {
+   "id": "two-handed-heavy-3",
+   "like": [
+    "fire-4"
+   ],
+   "why": "Dreamy gaze, beaming smile, wobbly pout, open-mouthed blink"
+  },
+  {
+   "id": "unarmed-2",
+   "like": [
+    "athletics-2"
+   ],
+   "why": "Smug look, fang-tipped smirk, nosy sneer, smugness lost, pink cheeks"
+  },
+  {
+   "id": "mining-5",
+   "like": [
+    "elemental-4"
+   ],
+   "why": "Raised chin, superior half-smile, withering glare, stiff affronted shock"
+  },
+  {
+   "id": "throwing-3",
+   "like": [
+    "two-handed-graceful-2"
+   ],
+   "why": "Quiet gaze, small shy smile, steady frown, spreading blush"
+  },
+  {
+   "id": "lore-5",
+   "like": [
+    "doctor-4"
+   ],
+   "why": "Bitten lip, shaky smile, flustered scolding, ears flattened"
+  },
+  {
+   "id": "animal-companion-1",
+   "like": [
+    "blood-4"
+   ],
+   "why": "Bright eyes, huge fanged grin, puffed cheeks, ears shot up"
+  },
+  {
+   "id": "spirit-nature-1",
+   "like": [
+    "blood-4"
+   ],
+   "why": "Eager look, wide fanged grin, puffed cheeks, ears straight up"
+  },
+  {
+   "id": "holy-1",
+   "like": [
+    "alchemy-1"
+   ],
+   "why": "Curious bright look, big merriment, scrunched nose, eager gasp"
+  },
+  {
+   "id": "tailoring-4",
+   "like": [
+    "artistry-5"
+   ],
+   "why": "Blushing scowl, reluctant blushing smile, flushed bared fangs, crimson shock"
+  },
+  {
+   "id": "roguery-1",
+   "like": [
+    "artistry-5"
+   ],
+   "why": "Prideful blush, rosy smile, pink-cheeked glare, deep blushing shock"
+  },
+  {
+   "id": "lightning-2",
+   "like": [
+    "negotiation-4"
+   ],
+   "why": "Attentive look, warm smile, firm concerned frown, wide-eyed surprise"
+  },
+  {
+   "id": "draconic-3",
+   "like": [
+    "smithing-5"
+   ],
+   "why": "Cold appraisal, short smirk, narrowed contempt, both brows up"
+  },
+  {
+   "id": "two-handed-heavy-4",
+   "like": [
+    "spirit-nature-3"
+   ],
+   "why": "Wary sidelong look, crooked grin, bared teeth, sharp-eyed alarm"
+  },
+  {
+   "id": "melee-unorthodox-2",
+   "like": [
+    "fae-1"
+   ],
+   "why": "Poised stage smile, radiant beam, flashing glare, wide-eyed drama"
+  },
+  {
+   "id": "nature-4",
+   "like": [
+    "fire-2"
+   ],
+   "why": "Flushed lazy look, hungry grin, hot glare, delighted gasp"
+  },
+  {
+   "id": "fae-2",
+   "like": [
+    "faith-2"
+   ],
+   "why": "Peering over spectacles, shining delight, wobbly pout, spectacles slipping"
+  },
+  {
+   "id": "magic-unorthodox-4",
+   "like": [
+    "bow-4"
+   ],
+   "why": "Drowsy look, melting smile, sleepy scowl, eyes finally open"
+  },
+  {
+   "id": "polearm-3",
+   "like": [
+    "artistry-3"
+   ],
+   "why": "Loose half-smile, head-back warmth, cool glare, alert surprise"
+  }
+ ],
+ "sense": [
+  {
+   "id": "spirit-nature-4",
+   "like": [],
+   "why": "Both hands shown empty, yet she is listed holding an acorn rattle."
+  }
+ ]
+}

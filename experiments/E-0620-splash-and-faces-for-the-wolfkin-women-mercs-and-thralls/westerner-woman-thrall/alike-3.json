@@ -1,0 +1,104 @@
+{
+ "poses": [
+  {
+   "id": "thrall-intimidation-3",
+   "like": [
+    "thrall-doctor-3"
+   ],
+   "why": "Both calmly bar an arena doorway with a level line, gladiators behind."
+  }
+ ],
+ "mercs": [
+  {
+   "id": "thrall-melee-1",
+   "like": [
+    "merc:holy-4"
+   ],
+   "why": "On one knee, leaning on upright long weapon, weary, grave, steady gaze"
+  }
+ ],
+ "faces": [
+  {
+   "id": "thrall-alchemy-1",
+   "like": [
+    "thrall-spirit-3"
+   ],
+   "why": "Shy peek, pink-cheeked smile, wobbly frown, round eyes behind slipping spectacles"
+  },
+  {
+   "id": "thrall-roguery-5",
+   "like": [
+    "thrall-crafting-4"
+   ],
+   "why": "Crooked smile, winking grin, smile with cold eyes, frozen grin"
+  },
+  {
+   "id": "thrall-doctor-3",
+   "like": [
+    "thrall-smithing-5"
+   ],
+   "why": "Flat stare, one lifted mouth corner, hard glare, barely moved shock"
+  },
+  {
+   "id": "thrall-nature-2",
+   "like": [
+    "thrall-artistry-3"
+   ],
+   "why": "Cool still gaze, faint softening, frosty look, slightly lifted brows"
+  },
+  {
+   "id": "thrall-nature-3",
+   "like": [
+    "thrall-melee-1"
+   ],
+   "why": "Steady set face, warm tired eyes, level brows, slow breath"
+  },
+  {
+   "id": "thrall-doctor-5",
+   "like": [
+    "thrall-melee-1"
+   ],
+   "why": "Grave closed mouth, tired eyes softening, quiet sternness, steady wide eyes"
+  },
+  {
+   "id": "thrall-athletics-4",
+   "like": [
+    "thrall-mining-4"
+   ],
+   "why": "Wondering eyes, huge grin, scrunched-nose pout, cheerful open-mouthed surprise"
+  },
+  {
+   "id": "thrall-lore-2",
+   "like": [
+    "thrall-melee-4"
+   ],
+   "why": "Lofty pose, triumphant smile, stormy stage brows, grand wide-eyed gasp"
+  },
+  {
+   "id": "thrall-leadership-2",
+   "like": [
+    "thrall-tailoring-1"
+   ],
+   "why": "Stern disapproval, approving nod, icy flared nostrils, stiff affronted surprise"
+  },
+  {
+   "id": "thrall-smithing-2",
+   "like": [
+    "thrall-negotiation-1"
+   ],
+   "why": "Warm smile, easy laugh, smile dropped to stare, amused raised brows"
+  }
+ ],
+ "sense": [
+  {
+   "id": "thrall-doctor-3",
+   "like": [],
+   "why": "Arms spread to stretch chain across doorway cannot clamp roll under arm"
+  },
+  {
+   "id": "thrall-lore-3",
+   "like": [],
+   "why": "Two hands must hold page, fix peg and hold quill"
+  }
+ ]
+}

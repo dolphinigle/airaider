@@ -1,0 +1,422 @@
+[
+ {
+  "id": "thrall-alchemy-5",
+  "plan": "Turning the thralls' grey wash water into rainbow foam",
+  "kind": "movement",
+  "shape": "throw",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She flings a whole tray of coloured salts into the foaming wash trough, laughing open-mouthed, her face and eyes on the viewer.",
+  "place": "In the evening, in the thralls' steamy stone wash house, tired dusty labourers queuing behind her.",
+  "out": "a sleeveless salt-blue ragged smock hanging open over a broad washed-pink cloth chest band, bare midriff, wide oat sackcloth trousers rolled to mid-calf, bare feet",
+  "res": "",
+  "kit": "a shallow wooden tray spilling pink, blue and cream salts",
+  "look": "rosy brown skin, dimples, pale turquoise hair in a big fluffy updo with loose curls, aquamarine eyes, rounded cream horns, pastel blue temple scales",
+  "faces": [
+   "humming, eyes wandering off",
+   "huge dimpled open-mouthed laugh",
+   "puffed cheeks, brows pulled down crossly",
+   "round mouth, delighted wide eyes"
+  ]
+ },
+ {
+  "id": "thrall-animal-handling-5",
+  "plan": "Falling backward into the day's mountain of wool",
+  "kind": "movement",
+  "shape": "lie",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "She flops backward into a huge heap of shorn wool, arms flung wide, smiling dreamily, her face and eyes on the viewer.",
+  "place": "On a warm afternoon, in a timber shearing shed, curious alpacas and a guard at the barred door.",
+  "out": "a sleeveless wrap-vest of chunky cream knit crossed over her chest, a wide raspberry and cocoa woven belt with a raspberry tassel, a patched cocoa wool skirt to mid-calf, cream felt slippers",
+  "res": "",
+  "kit": "a big soft bundle of cream wool bursting open",
+  "look": "warm ochre skin, round cheeks, fluffy cream-white hair like a cloud to the shoulders, pink-brown eyes, curled cocoa-brown horns, cream temple scales",
+  "faces": [
+   "sleepy eyes, soft daydreaming mouth",
+   "blissful squint, cheeks pushed up",
+   "tiny pout, soft brows scrunched angrily",
+   "slow blink, lips parted"
+  ]
+ },
+ {
+  "id": "thrall-artistry-5",
+  "plan": "Burning through her wrist rope between two dances",
+  "kind": "attitude",
+  "shape": "work with the hands",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She holds the rope between her wrists over the candle flame until it smokes, half-smiling, her face and eyes on the viewer.",
+  "place": "Late in the evening, in a dark servants' passage behind a feast hall curtain, a guard dozing nearby.",
+  "out": "a short faded-garnet corset with crossed straps and worn brass buckles closed over her chest, bare midriff, an opaque smoke-black wrap skirt to the ankle, side split, frayed garnet border",
+  "res": "a flat rough-hide collar, and a rope tie round each wrist joined by a long slack rope",
+  "kit": "a lit candle in a brass dish on a stool",
+  "look": "deep bronze skin, sharp cheekbones, long glossy raven waves over one shoulder, smoky violet eyes, tall black horns curving inward, garnet scales beside the eyes",
+  "faces": [
+   "chin low, candlelit eyes, unblinking",
+   "eyes closed, lips humming low",
+   "lips pressed thin, candlelit eyes smouldering",
+   "brows up, smile forgotten halfway"
+  ]
+ },
+ {
+  "id": "thrall-athletics-5",
+  "plan": "Turning the great gate windlass while others ride",
+  "kind": "movement",
+  "shape": "thrust",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She pushes the huge gate windlass round alone while two weary thralls ride its beams, smiling mildly, her eyes on the viewer.",
+  "place": "On a frosty morning, in a stone gatehouse, thick chains lifting the hold's iron gate.",
+  "out": "a faded canal-blue dress with a broad flat collar, closed by brown toggles, sleeves pushed to the elbows, full skirt to mid-calf, a stained oat apron, worn brown boots",
+  "res": "",
+  "kit": "a thick timber windlass beam against her chest",
+  "look": "freckled fair skin, full cheeks, chestnut hair in a thick crown braid, soft brown eyes, broad blunt brown horns, small teal scales beside the eyes",
+  "faces": [
+   "mild eyes, waiting to help",
+   "bashful smile, freckled cheeks rounding",
+   "serious frown, chin firm, steady stare",
+   "soft gasp, brows tilted up"
+  ]
+ },
+ {
+  "id": "thrall-cooking-5",
+  "plan": "First bite of the masters' roast is hers",
+  "kind": "attitude",
+  "shape": "power stance",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She tears a big bite straight from the masters' roast on her fork, cheeks flushed, eyes laughing at the viewer.",
+  "place": "At nightfall, beside a blazing roasting pit in the hold's walled yard, hungry guards holding empty plates.",
+  "out": "a smoke-brown sleeveless linen shirt with a deep laced neck, a wide scorched hide belt, a long faded-cherry skirt tucked up at one side over an ash-cream underskirt, worn low boots",
+  "res": "a hinged iron collar, and rough dark iron manacles on both wrists joined by a short chain",
+  "kit": "a long two-pronged fork with a browned joint",
+  "look": "glowing russet-brown skin, long loose wine-red mane with a heavy side part, hooded golden eyes, thick black lyre-shaped horns, one small fang, crimson temple scales",
+  "faces": [
+   "hooded eyes, tongue in cheek",
+   "hearty laugh, fang and flush",
+   "bared fang, nostrils flared wide",
+   "bark of surprise, brows high"
+  ]
+ },
+ {
+  "id": "thrall-crafting-5",
+  "plan": "Paddling an unfinished canoe that goes nowhere",
+  "kind": "quiet",
+  "shape": "sit",
+  "low": true,
+  "eyes": "away",
+  "pose": "She sits in an unfinished canoe on trestles, dipping her paddle into drifting shavings, smiling faintly, her eyes on the barred window.",
+  "place": "At misty daybreak, in a locked boat workshop, a river shining beyond the barred window.",
+  "out": "a river-faded turquoise cotton wrap dress closed over her chest, one shoulder bare, a driftwood-brown woven sash, an uneven torn hem at the knee with dull-coral lining, bare feet",
+  "res": "a rough iron cuff on each ankle joined by a short chain, and slack rope between both wrists",
+  "kit": "a carved wooden canoe paddle with a leaf-shaped blade",
+  "look": "sun-freckled tan skin, sea-green waves to the waist with thin plaits, clear green eyes, long wavy driftwood horns, turquoise temple scales, coral-pink shell earring",
+  "faces": [
+   "gaze far past everyone",
+   "faint smile, eyes still distant",
+   "lips pressed, distant eyes turned steely",
+   "sudden hopeful look, breath held"
+  ]
+ },
+ {
+  "id": "thrall-doctor-5",
+  "plan": "The whole march waits until this leg is set",
+  "kind": "attitude",
+  "shape": "kneel or crouch",
+  "low": true,
+  "eyes": "away",
+  "pose": "She kneels tying a splint to a chained porter's leg, jaw set, her head raised and her level eyes on the impatient guard.",
+  "place": "On a sleety afternoon, on a muddy mountain road, beside a halted line of roped baggage thralls.",
+  "out": "a long faded slate sackcloth smock closed high at the throat and falling to the shin, stained sleeves rolled above the elbow, a bone-linen cloth belt, worn flat cloth shoes",
+  "res": "a thick iron collar with a short broken chain hanging from it, and rope binding both wrists with slack between",
+  "kit": "a wooden splint and a roll of linen bandage",
+  "look": "warm sand-brown skin, cleft chin, dark chestnut hair cropped to the jaw and tucked behind the ears, steady brown eyes, short thick down-curved bronze horns",
+  "faces": [
+   "head bent close, brows gently knit",
+   "long exhale, eyes closed, faint smile",
+   "one brow lowered, scolding sidelong look",
+   "lips counting, eyes suddenly wide"
+  ]
+ },
+ {
+  "id": "thrall-intimidation-5",
+  "plan": "Curfew applies to her too: locking herself in",
+  "kind": "attitude",
+  "shape": "haul or carry",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She pulls the barred door of her own cell shut on herself, perfectly upright, her flat stare on the viewer between the bars.",
+  "place": "At curfew, in a tidy stone cell with wide-set bars, a puzzled jailer outside with a lantern.",
+  "out": "a faded oxblood wool doublet buttoned to a short standing collar, long narrow sleeves, patched elbows, a worn-tan hide belt, darned gunflint-grey hose, scuffed tan ankle boots",
+  "res": "a single rough cord tied round her left wrist",
+  "kit": "a large iron ring of spare shackles over one arm",
+  "look": "beige skin, pointed chin, sand-blonde hair slicked back into a hard low knot, flat green eyes, short blunt downswept bone-coloured horns, oxblood temple scales",
+  "faces": [
+   "eyes lowered, reading out rules",
+   "eyes shut briefly, brow smooth",
+   "head tilted, icy stare, thin mouth",
+   "brow creased, rereading the rule"
+  ]
+ },
+ {
+  "id": "thrall-leadership-5",
+  "plan": "A loaf from her sleeve buys another loyal friend",
+  "kind": "attitude",
+  "shape": "walk",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She glides past a kneeling scullion, slipping him bread from her sleeve behind her ledger, softly smiling, her eyes on the viewer.",
+  "place": "On ration day, at early morning, in a vaulted stone granary where guards count sacks and thralls queue.",
+  "out": "layered floor-length robes of dull mulberry sackcloth over an ash-mauve under-robe, folded closed over the chest, wide frayed long sleeves, a broad muted-bronze sash, a patched trailing hem",
+  "res": "a wide rough-hide cuff tied with cord on each wrist, half hidden by the sleeves",
+  "kit": "a plain cloth-bound ledger and a small loaf",
+  "look": "dusky rose-brown skin, soft full cheeks, long wine-black hair in a low tail with a mauve ribbon, narrow golden eyes, tall S-curved plum horns",
+  "faces": [
+   "half-lowered eyes, quietly counting",
+   "closed-lipped smile, lashes dropping",
+   "smile thinning, chin lifted, eyes freezing",
+   "smile freezes, eyes dart sideways"
+  ]
+ },
+ {
+  "id": "thrall-lore-5",
+  "plan": "Reading in bed; the bed is a sarcophagus",
+  "kind": "quiet",
+  "shape": "lie",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "She lies in an open stone coffin lined with straw, a tomb rubbing across her lap, her expressionless eyes on the viewer.",
+  "place": "At night, by oil lamp, in the museum's locked relic cellar, among stone statues and iron grilles.",
+  "out": "a pale stone-grey linen wrap robe crossed closed to the base of the neck, falling to the ankles, long sleeves bound with desert-rose strips, a frayed dusk-blue sash, rope sandals",
+  "res": "a single rough dark iron cuff locked round her right ankle",
+  "kit": "a large charcoal rubbing of carved beasts",
+  "look": "dark brown skin, high cheekbones, sleek black jaw-length hair with gold-bound tips, pale turquoise slit-pupilled eyes, flat backswept sandstone horns, sandstone temple scales",
+  "faces": [
+   "eyes tracing lines, head tipped sideways",
+   "blank face, faintly pink ears",
+   "eyes closed, face like carved stone",
+   "eyes slide slowly behind her"
+  ]
+ },
+ {
+  "id": "thrall-magic-5",
+  "plan": "Her poison serpent backs the trainers to the wall",
+  "kind": "movement",
+  "shape": "cast",
+  "low": false,
+  "eyes": "away",
+  "pose": "She sweeps one arm wide, a great serpent of green mist rushing round her, coldly smiling, her narrow eyes on two retreating trainers.",
+  "place": "On a dim, foggy morning, in a deep stone drill pit under an iron grating.",
+  "out": "a sleeveless dark-moss sackcloth vest-robe, ragged hood down, open over tight dark purple chest wraps, a sickly-green cloth belt, a moss ankle-length skirt slit at one side, purple foot wraps",
+  "res": "one heavy, rough dark iron cuff locked round her right ankle",
+  "kit": "a thick coil of glowing green poison mist",
+  "look": "greyish tan skin, hollow cheeks, severe black-green shoulder-length hair parted in the centre, acid-green slit-pupilled eyes, thorn-edged downswept dark horns, moss-green jaw scales",
+  "faces": [
+   "narrow stare, counting your breaths",
+   "thin cold smile, eyes still",
+   "lids lower, lips whiten",
+   "pupils snap thin, head draws back"
+  ]
+ },
+ {
+  "id": "thrall-melee-5",
+  "plan": "Mace stopped a hair from her opponent's helmet",
+  "kind": "movement",
+  "shape": "side swing",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She halts a full mace swing just beside her cowering opponent's helmet, smiling warmly, her face turned to the viewer, eyes on the viewer.",
+  "place": "In light rain, late in the afternoon, on a puddled arena floor, chained gladiators watching through a gate.",
+  "out": "closed grey-violet plate armour shut over chest and belly, scalloped rose-bronze edges, a short steel plate skirt over a worn-cream padded underskirt, steel leg plates, right arm armoured, left sleeve frayed cream",
+  "res": "a single thin rope cord tied round her left wrist",
+  "kit": "a one-handed steel mace with six blunt flanges",
+  "look": "smooth dark brown skin, full cheeks, long soft lilac-grey hair in a low loose tie, warm violet eyes, big bronze ram horns, rose-bronze temple scales",
+  "faces": [
+   "encouraging nod, brows gently raised",
+   "proud beam, chin tucked, eyes shining",
+   "tutting lips, head slowly shaking",
+   "blinking, smile knocked crooked"
+  ]
+ },
+ {
+  "id": "thrall-mining-5",
+  "plan": "Yanking the guard clear of the splitting beam",
+  "kind": "movement",
+  "shape": "haul or carry",
+  "low": false,
+  "eyes": "away",
+  "pose": "She yanks a big guard backward by his belt as a roof beam splits, biting her lip, her terrified eyes on the beam.",
+  "place": "Deep underground, in a lantern-lit coal tunnel, dust falling and chained miners scrambling back.",
+  "out": "an oversized canvas-brown tunic-coat to mid-calf, buttoned crookedly to the collar, long frayed sleeves, lamp-yellow patches, a rope belt, dull green-grey leggings, soft worn cloth shoes",
+  "res": "a thin, smooth hammered iron collar",
+  "kit": "a slim wooden tapping stick with an iron tip",
+  "look": "pale beige skin smudged with coal, frizzy hazel hair in a lopsided bun, wide teal eyes, short uneven olive-green horns, muted green temple scales",
+  "faces": [
+   "bitten lip, eyes checking ceilings",
+   "shaky relieved smile, shoulders dropping",
+   "scolding brows, lips clamped tight",
+   "huge eyes, hand-smothered squeak"
+  ]
+ },
+ {
+  "id": "thrall-nature-5",
+  "plan": "Braiding onions into a rope like her plait",
+  "kind": "quiet",
+  "shape": "work with the hands",
+  "low": true,
+  "eyes": "away",
+  "pose": "She sits braiding a long rope of onions across her lap, one tear on her calm cheek, her eyes lowered to her work.",
+  "place": "On an autumn evening, in a timber onion-drying loft with a barred hatch, other hobbled thralls asleep on sacks.",
+  "out": "an onion-brown sackcloth sleeveless shift with a plain round neck, wound from ribs to hips with ash-linen rope, a narrow calf-length skirt split at one side, dark brown foot wraps",
+  "res": "a broad flat rough-hide collar, and rope round each ankle joined by a short rope hobble",
+  "kit": "a long braided rope of golden onions",
+  "look": "olive skin, lean hollowed cheeks, ash-brown hair in one thin waist-long plait, deep-set hazel eyes, thick brows, grey horns curving behind the ears",
+  "faces": [
+   "lowered eyes, calm heavy mouth",
+   "brief smile, quickly put away",
+   "heavy brows lowered, mouth grimly set",
+   "head lifts, disbelieving wet eyes"
+  ]
+ },
+ {
+  "id": "thrall-negotiation-5",
+  "plan": "Slipping a free book into the captives' wagon",
+  "kind": "quiet",
+  "shape": "overhead",
+  "low": false,
+  "eyes": "away",
+  "pose": "She stretches up to slip a book between the bars of a captives' wagon, blushing with a hesitant smile, her eyes shyly lowered.",
+  "place": "On a snowy dusk, beside a barred timber wagon at the market, a guard warming his hands behind.",
+  "out": "a roomy tea-brown wool wrap gown with a broad page-cream shawl collar folded high and closed, wide sleeves to the knuckles, falling to the ankles, a plum sash, patched felt slippers",
+  "res": "a rawhide cord collar knotted at the side, and a single plain iron cuff on her left ankle",
+  "kit": "a string-tied bundle of old plain-covered books",
+  "look": "light brown skin, faint blush, long straight dark plum hair veiling half her face, one visible pink eye, mauve-brown horns curling behind the ears",
+  "faces": [
+   "one eye peeping through hair",
+   "deep blush, smile hidden downward",
+   "one eye glaring through hair, frowning",
+   "hair swings, both eyes showing"
+  ]
+ },
+ {
+  "id": "thrall-ranged-5",
+  "plan": "So sorry for pinning you to the wall",
+  "kind": "movement",
+  "shape": "lean",
+  "low": false,
+  "eyes": "away",
+  "pose": "She bows hastily in apology, hugging her strange bow, blushing hard, her eyes lowered before an opponent pinned to the wall by his sleeves.",
+  "place": "On a breezy spring morning, by the arena's plank wall, the crowd laughing above and guards at the gate.",
+  "out": "a snug sleeveless grey linen shift to mid-thigh over fitted grey shorts, a sawdust-tan sackcloth vest closed by crossed pine-green straps, green calf bindings, flat worn hide shoes",
+  "res": "a thin rough-hide collar tied loosely with cord",
+  "kit": "a tall pale bow with many wooden pulley wheels",
+  "look": "pale beige skin, light blush, caramel hair in a messy side braid with a loose fringe, large brown eyes, slim notched tan horns, pine-green temple scales",
+  "faces": [
+   "one eye shut, aiming, tongue tip out",
+   "chin ducked, proud grin bitten back",
+   "brows cross, mouth already saying sorry",
+   "wincing, one eye open, teeth gritted"
+  ]
+ },
+ {
+  "id": "thrall-roguery-5",
+  "plan": "Backbend dance, the guest's watch swinging from her teeth",
+  "kind": "movement",
+  "shape": "lean",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She bends far backward mid-dance, roped hands flung overhead, a gold watch swinging from her grinning teeth, winking, eyes on the viewer.",
+  "place": "On a rainy afternoon, in a wood-panelled salon, a guard holding her rope among laughing card players.",
+  "out": "a worn dull emerald cloth top wrapped snugly across the chest, tight faded-orange shorts, a ragged emerald hip cloth hemmed with worn gold coins, faded orange ankle wraps, bare feet",
+  "res": "rope tied round each wrist, joined by a short slack length with a long rope lead, and a plain rough hide collar",
+  "kit": "a guest's round gold pocket watch on a short chain",
+  "look": "rich tan skin, bouncy emerald-black jaw-length curls, bright hazel slit-pupilled eyes, small golden spiral horns, emerald temple scales, one dimple, gold hoop earrings",
+  "faces": [
+   "lopsided smile, one dimple",
+   "wink and wide bright grin",
+   "dimple gone, lips pursed, eyes sharp",
+   "round eyes, caught-out giggle"
+  ]
+ },
+ {
+  "id": "thrall-smithing-5",
+  "plan": "Catching the guard's spear in her tongs",
+  "kind": "movement",
+  "shape": "brace or block",
+  "low": false,
+  "eyes": "away",
+  "pose": "She clamps a guard's spear in her tongs and wrenches it aside, chain pulled taut, snarling, her wild eyes on him.",
+  "place": "On a stormy evening, in a cramped brick forge, sparks flying past racks of half-made kitchen knives.",
+  "out": "a tight cinder-black undershirt covering her chest, one long scorched sleeve and one bare arm, burnt-plum hide knee breeches laced up to the ribs, torn black stockings, battered low boots",
+  "res": "a hinged iron collar, and an iron cuff on each wrist fastened to a heavy chain running to the forge",
+  "kit": "a pair of long iron smith's tongs",
+  "look": "pale tan skin, purple hair shaved on one side and chin-length on the other, wild yellow eyes, iron-ringed hooked dark horns, one gold upper fang",
+  "faces": [
+   "restless eyes, jaw grinding",
+   "crooked sneer, gold fang glinting",
+   "full snarl, horns thrust forward",
+   "teeth clenched, eyes blazing wide"
+  ]
+ },
+ {
+  "id": "thrall-spirit-5",
+  "plan": "Faking a grand defeat while her sprites sneak",
+  "kind": "attitude",
+  "shape": "lie",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "She lies on the sand in a theatrical fake faint, roped wrists draped across her forehead, smirking slyly, her eyes on the viewer.",
+  "place": "In the bright afternoon, in a sandy arena, her bowing opponent unaware of golden sprites tying his bootlaces.",
+  "out": "a worn sleeveless bodice of dull pink petal-shaped scraps with a pointed moss-green collar and pale gold back ties, a short tulip skirt of pink scraps over patched moss-green hose, thin cloth slippers",
+  "res": "rough rope wound round each wrist with a slack length between them, and a thin hammered iron collar",
+  "kit": "a slim blossoming branch wand, a few tiny golden sprites",
+  "look": "creamy freckled skin, pale spring-green hair in one long curled side tail with a gold dragonfly hairpin, narrow magenta slit-pupilled eyes, dainty vine-tendril horns, petal-pink temple scales",
+  "faces": [
+   "one brow raised, bored smirk",
+   "narrowed eyes, smug curling smile",
+   "spoiled pout, icy side glance",
+   "smirk dropped, freckled nose wrinkled"
+  ]
+ },
+ {
+  "id": "thrall-survival-5",
+  "plan": "Diving after dinner between the guards' legs",
+  "kind": "movement",
+  "shape": "leap",
+  "low": false,
+  "eyes": "away",
+  "pose": "She dives through the air, trap outstretched over a fleeing quail as guards tumble aside, grinning crookedly, her eyes on the bird.",
+  "place": "On a crisp autumn morning, in the hold's walled kitchen yard, collared scullions cheering from the doorway.",
+  "out": "a scuffed speckled-tan hide halter vest high at the neck, bare midriff, a short faded-teal buckled skirt over berry-brown shorts, one tall teal gaiter, one short brown one, scuffed ankle boots",
+  "res": "",
+  "kit": "a small domed wicker bird trap",
+  "look": "cinnamon skin, heart-shaped face, teal hair in a jagged pixie cut with one long lock, amber eyes, split-tipped tan horns, small fang, quail-feather earring",
+  "faces": [
+   "cocked head, plotting little smirk",
+   "crooked fang grin, raised eyebrow",
+   "squinting eye, fang over lip",
+   "jaw drops, laugh coming"
+  ]
+ },
+ {
+  "id": "thrall-tailoring-5",
+  "plan": "Sewing as she walks, sheets balanced on her head",
+  "kind": "movement",
+  "shape": "walk",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She walks along sewing a pillowcase, a tall stack of folded sheets balanced on her head, smiling warmly, eyes on the viewer.",
+  "place": "In early golden light, in a whitewashed stone servants' corridor, chained labourers with buckets stepping aside for her.",
+  "out": "a worn soft-white linen blouse with a small collar and full long sleeves, a roomy faded-periwinkle sewing waistcoat buttoned to the hip, wide periwinkle culottes falling to the ankles, worn straw-coloured cloth shoes",
+  "res": "a ribbon-narrow rawhide collar sitting loosely round her neck, its front smooth and plain",
+  "kit": "folded soft-white sheets, a pillowcase, needle and thread",
+  "look": "honey-tan skin, light brown hair to the shoulder blades, half tied back with a faded blue ribbon bow, warm brown eyes, tan horns curling behind the ears, periwinkle temple scales",
+  "faces": [
+   "kind eyes, soft open smile",
+   "beaming, cheeks round and rosy",
+   "gentle frown, lips pressed firmly",
+   "brown eyes round, small worried mouth"
+  ]
+ }
+]

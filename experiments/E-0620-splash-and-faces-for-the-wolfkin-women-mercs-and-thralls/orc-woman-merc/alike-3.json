@@ -1,0 +1,217 @@
+{
+ "poses": [
+  {
+   "id": "smithing-1",
+   "like": [
+    "smithing-2"
+   ],
+   "why": "Both hammer glowing steel, sparks flying, smiling; twin hammers own the strike"
+  }
+ ],
+ "faces": [
+  {
+   "id": "animal-companion-3",
+   "like": [
+    "spirit-unorthodox-3"
+   ],
+   "why": "Heavy-lidded study, slow knowing smile, sweet-cold smile, then smile lost"
+  },
+  {
+   "id": "single-weapon-3",
+   "like": [
+    "polearm-2"
+   ],
+   "why": "Warm composed look, indulgent smile, sweet smile with cold eyes, delicate surprise"
+  },
+  {
+   "id": "intimidation-5",
+   "like": [
+    "polearm-2"
+   ],
+   "why": "Fond look, teasing smile, sweet smile with cold eyes, soft gasp"
+  },
+  {
+   "id": "fae-2",
+   "like": [
+    "roguery-3"
+   ],
+   "why": "Slow sultry gaze, lazy half-smile, proud cold look, subtle widening"
+  },
+  {
+   "id": "ranged-unorthodox-1",
+   "like": [
+    "elemental-2"
+   ],
+   "why": "Poised stage look, dazzling beam, flashing eyes, grand theatrical gasp"
+  },
+  {
+   "id": "nature-2",
+   "like": [
+    "fire-3"
+   ],
+   "why": "Eager grin, huge cheer, scrunched-up temper, popping-eyed whoop"
+  },
+  {
+   "id": "doctor-4",
+   "like": [
+    "fire-3"
+   ],
+   "why": "Eager look, huge open grin, puffed-up scowl, loud surprise"
+  },
+  {
+   "id": "dual-wield-1",
+   "like": [
+    "fire-4"
+   ],
+   "why": "Cocky grin, huge toothy delight, tusk-baring snarl, dropped jaw"
+  },
+  {
+   "id": "crossbow-2",
+   "like": [
+    "lore-3"
+   ],
+   "why": "Easy grin, roaring laugh, jutting jaw, loud brow-raised surprise"
+  },
+  {
+   "id": "lightning-3",
+   "like": [
+    "melee-natural-or-beast-3"
+   ],
+   "why": "Smug one-browed smirk, gloating grin, spoiled temper, offended open mouth"
+  },
+  {
+   "id": "leadership-4",
+   "like": [
+    "crafting-5"
+   ],
+   "why": "Raised chin, superior little smile, haughty disdain, scandalised shock"
+  },
+  {
+   "id": "alchemy-4",
+   "like": [
+    "blood-1"
+   ],
+   "why": "High-chinned amusement, queenly smile, icy disdain, parted-lipped affront"
+  },
+  {
+   "id": "athletics-2",
+   "like": [
+    "cooking-2"
+   ],
+   "why": "Unreadable stare, softened eyes, slight narrowing, barely visible surprise"
+  },
+  {
+   "id": "unarmed-2",
+   "like": [
+    "cooking-2"
+   ],
+   "why": "Blank gaze, only eyes soften, icy stare, barely visible surprise"
+  },
+  {
+   "id": "ranged-unorthodox-3",
+   "like": [
+    "cooking-2"
+   ],
+   "why": "Still stare, tiniest warmth, narrowed icy eyes, one slow blink"
+  },
+  {
+   "id": "two-handed-graceful-1",
+   "like": [
+    "dual-wield-4"
+   ],
+   "why": "Level look, restrained warm smile, stern brow, only eyes widen"
+  },
+  {
+   "id": "intimidation-2",
+   "like": [
+    "dual-wield-4"
+   ],
+   "why": "Level stare, approving nod, lowered brows, only eyes widen"
+  },
+  {
+   "id": "crossbow-1",
+   "like": [
+    "polearm-1"
+   ],
+   "why": "Tired gaze, faint weary smile, hollow-eyed glare, sudden alarm"
+  },
+  {
+   "id": "animal-handling-4",
+   "like": [
+    "spirit-nature-4"
+   ],
+   "why": "Motherly gaze, soft smile, gentle disappointed frown, hushed gasp"
+  },
+  {
+   "id": "holy-4",
+   "like": [
+    "spirit-nature-4"
+   ],
+   "why": "Serene gaze, tender smile, sorrowful frown, soft gasp"
+  },
+  {
+   "id": "mining-2",
+   "like": [
+    "roguery-1"
+   ],
+   "why": "Soft look, dimpled warm smile, quiet hurt, gently parted lips"
+  },
+  {
+   "id": "tailoring-1",
+   "like": [
+    "dark-3"
+   ],
+   "why": "Shy hush, tiny smile, hurt frown, deeply flushed surprise"
+  },
+  {
+   "id": "crossbow-4",
+   "like": [
+    "animal-companion-2"
+   ],
+   "why": "Sly sidelong look, tusky grin, narrowed eyes, caught-out raised brows"
+  },
+  {
+   "id": "mining-1",
+   "like": [
+    "bow-1"
+   ],
+   "why": "Cool appraisal, curt smirk, stony cold glare, sharpened eyes"
+  },
+  {
+   "id": "leadership-2",
+   "like": [
+    "bow-1"
+   ],
+   "why": "Measuring stare, dry slight smile, cold tight anger, sharpened eyes"
+  },
+  {
+   "id": "firearm-1",
+   "like": [
+    "artistry-5"
+   ],
+   "why": "Flushed throughout: inviting look, belly laugh, hot temper, thrilled surprise"
+  },
+  {
+   "id": "tailoring-3",
+   "like": [
+    "magic-unorthodox-4"
+   ],
+   "why": "Knowing half-smile, winking smile, flat unimpressed look, delighted gasp"
+  },
+  {
+   "id": "crafting-4",
+   "like": [
+    "animal-companion-1"
+   ],
+   "why": "Faraway sunny look, wide beam, crumpled frown, big round eyes"
+  },
+  {
+   "id": "artistry-4",
+   "like": [
+    "animal-companion-1"
+   ],
+   "why": "Dreamy faraway smile, airy delight, puzzled pout, blinking open-mouthed surprise"
+  }
+ ],
+ "sense": []
+}

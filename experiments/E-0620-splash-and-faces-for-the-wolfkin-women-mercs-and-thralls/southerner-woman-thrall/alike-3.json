@@ -1,0 +1,57 @@
+{
+ "poses": [],
+ "mercs": [
+  {
+   "id": "thrall-magic-2",
+   "like": [
+    "merc:dark-2"
+   ],
+   "why": "Upward cast hoists a struggling big fighter, amused eyes on viewer"
+  },
+  {
+   "id": "thrall-negotiation-3",
+   "like": [
+    "merc:intimidation-1"
+   ],
+   "why": "Leans back on barred door, small prize in hand, laughing at viewer"
+  }
+ ],
+ "faces": [
+  {
+   "id": "thrall-magic-4",
+   "like": [
+    "thrall-animal-handling-1"
+   ],
+   "why": "Same faraway gaze, wistful shining smile, proud glare, caught breath"
+  },
+  {
+   "id": "thrall-smithing-4",
+   "like": [
+    "thrall-artistry-3"
+   ],
+   "why": "Same faint blush, hidden smile, small downcast upset, burning wide-eyed freeze"
+  },
+  {
+   "id": "thrall-intimidation-1",
+   "like": [
+    "thrall-intimidation-5"
+   ],
+   "why": "Same heavy-lidded slow smile, widening menace, icy calm, parted lips"
+  },
+  {
+   "id": "thrall-mining-3",
+   "like": [
+    "thrall-intimidation-2"
+   ],
+   "why": "Same hard still stare, slow smile, burning snarl, sudden freeze"
+  },
+  {
+   "id": "thrall-nature-5",
+   "like": [
+    "thrall-smithing-3"
+   ],
+   "why": "Same scowl, kindness leaking through, fierce glare, caught-out softness"
+  }
+ ],
+ "sense": []
+}

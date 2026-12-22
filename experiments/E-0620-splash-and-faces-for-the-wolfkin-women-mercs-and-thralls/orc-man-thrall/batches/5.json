@@ -1,0 +1,422 @@
+[
+ {
+  "id": "thrall-alchemy-5",
+  "plan": "Carrying an absurdly tall, swaying soap tower, smiling serenely",
+  "kind": "movement",
+  "shape": "haul or carry",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He carries a swaying tower of soap bars far taller than himself, smiling blankly past it, face and eyes on the viewer.",
+  "place": "In the early morning, in a barred soap cellar with steaming vats and wall rings.",
+  "out": "a faded sky-blue servant's tunic, hip-length, long-sleeved, buttoned to the neck with one button missing, worn-white cuffs, slim cool-grey trousers, scuffed grey shoes",
+  "res": "",
+  "kit": "a towering stack of plain cream soap bars",
+  "look": "smooth pale-green skin, light-grey hair cut straight at brow and ears, vacant pale-turquoise eyes, perfectly matched short tusks, clean-shaven",
+  "faces": [
+   "empty smile, gaze past your ear",
+   "head bowed, smiling at clean hands",
+   "smile flattened, brows down, stare fixed",
+   "smile forgotten, face lost and searching"
+  ]
+ },
+ {
+  "id": "thrall-animal-handling-5",
+  "plan": "Enthroned on a feed trough among adoring caged beasts",
+  "kind": "attitude",
+  "shape": "sit",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "He sits on an upturned feed trough like a throne, chained hands resting on a bowing griffin's head, eyes coldly on the viewer.",
+  "place": "Under a full moon, inside a great iron zoo cage strewn with hay.",
+  "out": "a tattered deep-green feathered mantle, broad-shouldered and ragged at the calves, open over his bare chest and abs, a low tarnished bronze-plate belt, scuffed tan deerskin trousers, bare feet",
+  "res": "a broad flat plain iron collar, and rough iron cuffs on both wrists joined by a short chain",
+  "kit": "a curved horn beast-call whistle hanging from his hand",
+  "look": "luminous malachite-green skin, floor-length moss-black hair woven with dark green feathers, glowing white-gold eyes, tall tusks ringed in bronze",
+  "faces": [
+   "imperious look down nose",
+   "slow nod, godly half-smile",
+   "eyes blazing, tusks lifted",
+   "chin drops, glowing eyes flare"
+  ]
+ },
+ {
+  "id": "thrall-artistry-5",
+  "plan": "Playing flawlessly with his back to the masters",
+  "kind": "attitude",
+  "shape": "turn",
+  "low": false,
+  "eyes": "away",
+  "pose": "He plays the harp held high at his chest, back turned on the offended masters, face toward us, eyes haughtily lowered.",
+  "place": "On a warm evening, on a lantern-lit garden terrace, richly dressed masters seated behind.",
+  "out": "a torn dirtied-ivory silk mantle pinned at one side with a tarnished gold clasp, chest, belly and one shoulder bare, faded-emerald trousers with frayed gold piping, worn ivory shoes",
+  "res": "a broad flat dark iron collar, iron cuffs on both wrists held close to it by a short taut chain",
+  "kit": "a small dark wooden bow-harp with gold inlay",
+  "look": "deep-teal green skin, straight white hip-length hair with a centre parting, icy violet eyes, slanted white brows, slim tusks ringed in antique gold",
+  "faces": [
+   "chin raised, lips closed",
+   "eyes shut, lips barely curved",
+   "icy stare, nostrils thin",
+   "white brows leap, lips part"
+  ]
+ },
+ {
+  "id": "thrall-athletics-5",
+  "plan": "Enormous yawn and stretch while the overseer rages",
+  "kind": "movement",
+  "shape": "overhead",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He stretches both arms high overhead, bow saw dangling from one hand, yawning through a lazy smile, sleepy eyes on the viewer.",
+  "place": "On a sunny morning, in a riverside sawmill shed, a red-faced overseer shouting behind.",
+  "out": "a faded-coral sleeveless knitted top with a deep scooped neck, cut short above his big bare belly, dull-teal edging and cloth belt, snug sun-bleached tan trousers, bare feet",
+  "res": "a single rough iron cuff on each wrist, not joined, with no chain",
+  "kit": "a wooden-framed bow saw with a long blade",
+  "look": "pale olive-green skin, long loose sandy-blond dreadlocks past the shoulders, half-lidded turquoise eyes, medium tusks with one slightly shorter, clean-shaven round jaw",
+  "faces": [
+   "half-lidded, slow lazy smile",
+   "sleepy chuckle, cheeks round",
+   "lazy smile gone, level hard stare",
+   "both eyes finally wide open"
+  ]
+ },
+ {
+  "id": "thrall-cooking-5",
+  "plan": "Trudging behind the baggage wagon with the evening stew",
+  "kind": "movement",
+  "shape": "walk",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He trudges behind the wagon with both roped hands carrying the steaming stew pot, face set, flat eyes on the viewer.",
+  "place": "At red dusk, on a dusty road, in a roped line of thralls behind baggage wagons.",
+  "out": "a sleeveless closed cuirass of cracked dust-red boiled hide, shut over chest and belly, one curved left shoulder flap, bare arms, patched scuffed-grey breeches, sand-coloured cloth belt, battered sand-brown boots",
+  "res": "thick rope round each wrist with a short slack length between them, and a rough hide collar tied with cord",
+  "kit": "a steaming black iron stew pot with hoop handle",
+  "look": "grey-olive skin, dark hair shaved at the sides and tied in a short tail, flat pale-yellow eyes, dark stubble, iron ring on right tusk",
+  "faces": [
+   "flat stare, set mouth",
+   "one mouth corner twitches",
+   "eyes narrow, jaw grinds once",
+   "stare holds, brows barely rise"
+  ]
+ },
+ {
+  "id": "thrall-crafting-5",
+  "plan": "Proving his new shield under a fellow thrall's hammer",
+  "kind": "movement",
+  "shape": "brace or block",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He braces behind his new shield board as a chained fellow thrall's hammer slams into it, smiling warmly, eyes on the viewer.",
+  "place": "In afternoon light, in a barred joiner's workshop stacked with planks and unfinished chests.",
+  "out": "battered closed plate armour of thick dark iron, shut over chest and belly, a worn clan-blue slanted stripe, left shoulder plate missing over russet padding, right hand bare, blue cloth on one arm",
+  "res": "",
+  "kit": "a round unpainted wooden shield board",
+  "look": "deep forest-green skin, tight black warrior braids to the shoulders, steady blue eyes, thick level brows, straight strong ivory tusks, clean-shaven",
+  "faces": [
+   "chin up, honest eyes, faint smile",
+   "biting back a grin, nose reddening",
+   "peering over a shield rim, brows low",
+   "eyes shut tight, braced, tusks clamped"
+  ]
+ },
+ {
+  "id": "thrall-doctor-5",
+  "plan": "The night nurse wakes, tucked in by his patients",
+  "kind": "quiet",
+  "shape": "sit",
+  "low": true,
+  "eyes": "away",
+  "pose": "He sits on the floor against a sickbed, freshly wrapped in a blanket by his grinning patients, blushing, eyes glancing shyly aside.",
+  "place": "In the small hours, in a plain infirmary, bandaged thralls in shackles on straw beds.",
+  "out": "a washed-butter cotton wrap shirt crossed closed over the chest, short frayed sleeves, a soft-rose shoulder patch, mended-grey trousers ending above the ankles, bare feet",
+  "res": "one thin plain cord tied round his bare left ankle",
+  "kit": "a thick wool blanket round his shoulders",
+  "look": "soft celery-green skin with rosy cheeks and nose, light-brown hair in a short fluffy tail, timid rose-brown eyes with long lashes, small neat tusks",
+  "faces": [
+   "bashful smile, eyes aside",
+   "beaming blush, lashes lowered",
+   "brave frown, eyes firm, lips tight",
+   "crimson cheeks, lip bitten"
+  ]
+ },
+ {
+  "id": "thrall-intimidation-5",
+  "plan": "His staff is the handrail through the flooded ford",
+  "kind": "attitude",
+  "shape": "brace or block",
+  "low": false,
+  "eyes": "away",
+  "pose": "He stands firm in the rushing water, holding his staff out as a rail for crossing captives, mouth set, watchful eyes on them.",
+  "place": "On a windy grey afternoon, in a shallow river ford, roped thralls crossing with the company's baggage.",
+  "out": "a long sleeveless faded-mustard blanket-cloth surcoat, frayed and falling to the shins, a bark-brown sash, a worn long-sleeved brown wool shirt with a dull blue cord round one sleeve, loose brown trousers, wrapped hide shoes",
+  "res": "a narrow braided rawhide band tied round his right wrist",
+  "kit": "a short oak quarterstaff",
+  "look": "grey-green weathered skin, short neat chestnut-brown hair, close-trimmed chestnut beard, steady dark green eyes, medium straight tusks, pointed ears",
+  "faces": [
+   "firm mouth, steady watchful eyes",
+   "gruff half-smile inside the beard",
+   "lowered brow, jaw like stone",
+   "beard dropping, eyes darting protectively"
+  ]
+ },
+ {
+  "id": "thrall-leadership-5",
+  "plan": "Legs locked in the stocks, still running everything",
+  "kind": "attitude",
+  "shape": "sit",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "He sits back at ease with both ankles locked in timber stocks, holding up the open duty chart, lazy half-smile, eyes on the viewer.",
+  "place": "In grey drizzle, at the punishment stocks in a cobbled yard, thrall crews awaiting orders.",
+  "out": "a ragged waist-length panel of patched storm-blue sailcloth over chest and back, roped at the ribs, open at both bare flanks, bare arms, fitted dark-brown trousers with frayed cuffs, bare feet",
+  "res": "a broad flat iron collar, an iron chain slanting from right shoulder under left arm, thick unjoined iron wrist cuffs",
+  "kit": "a parchment duty chart with small ink pictures",
+  "look": "sea-green skin, long black locs tied loosely back, calm grey eyes, light stubble, gold-pierced ears, medium curved tusks, gold ring on the left",
+  "faces": [
+   "head tipped back, dozing smile",
+   "silent laugh, shoulders up, nose wrinkled",
+   "eyes fully open, steely, smile gone",
+   "slow impressed pout, brows lifted"
+  ]
+ },
+ {
+  "id": "thrall-lore-5",
+  "plan": "Pinpricked chart fills the dark sleeping cellar with stars",
+  "kind": "quiet",
+  "shape": "overhead",
+  "low": false,
+  "eyes": "away",
+  "pose": "He holds the pinpricked sky chart open above a lantern, scattering starlight over the ceiling, smiling peacefully, eyes raised to the stars.",
+  "place": "Late at night, in a windowless thralls' sleeping cellar, chained captives gazing up in wonder.",
+  "out": "a long loose dull midnight-blue wool robe falling to the ankles, closed to the neck, wide long sleeves, grey wool patches, plain rope belt, a small brass star disc, worn rope sandals",
+  "res": "",
+  "kit": "a parchment sky chart painted with small stars",
+  "look": "aged sage-green skin, thick white hair in a loose low knot at the nape, calm pale blue eyes, full soft cheeks, worn short tusks, clean-shaven",
+  "faces": [
+   "peaceful smile, eyes half-lowered",
+   "round cheeks lift, eyes twinkle",
+   "smile gone, grave stare, brows lowered",
+   "soft 'oh', white brows high"
+  ]
+ },
+ {
+  "id": "thrall-magic-5",
+  "plan": "Climbing the arena bars to challenge the masters' box",
+  "kind": "movement",
+  "shape": "overhead",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He clings high on the arena's iron bars, one flaming fist raised overhead, shouting his challenge with a fierce grin, eyes on the viewer.",
+  "place": "On a red evening, on the barred fence below an arena's rich seats, captives cheering.",
+  "out": "a battered scorched-scarlet quilted sleeveless top with a closed high neck, a ragged hole burnt through its front baring chest and upper abs, tight faded-charcoal wool breeches, a plain cloth belt, worn ankle boots",
+  "res": "a broad flat iron collar, and a rough iron cuff on each wrist with a short snapped chain hanging from it",
+  "kit": "heavy iron knuckle guards wrapped in gold-orange flame",
+  "look": "vivid kelly-green skin, upswept flame-red hair, thick slanted red brows, burning gold-orange eyes, sharp upright tusks, long pointed ears, clean-shaven",
+  "faces": [
+   "hot stare, red brows slanted",
+   "daring sneer, one fang flashing",
+   "shouting, eyes like embers",
+   "ears flick back, eyes flare"
+  ]
+ },
+ {
+  "id": "thrall-melee-5",
+  "plan": "Parrying behind his back without bothering to look",
+  "kind": "movement",
+  "shape": "brace or block",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He parries an axe blow behind his back without even turning, giving a mocking half-smile, his fierce golden eyes on the viewer.",
+  "place": "At night, in a torch-ringed sand circle in a castle courtyard, guards betting.",
+  "out": "a battered faded-black quilted arming jack buckled shut over chest and abs, elbow sleeves, a small brass badge, fitted faded-black wool trunks, bare thighs, dull-yellow cloth wraps from ankle to knee, flat black shoes",
+  "res": "a flat iron collar, and a rough dark iron cuff on each wrist with a short snapped chain hanging from it",
+  "kit": "a two-handed longsword with a plain steel crossguard",
+  "look": "sharp emerald-jade skin, short black hair with a yellow-dyed fringe brushed to one side, slanted black brows, fierce golden eyes, upright pointed tusks, clean-shaven",
+  "faces": [
+   "appraising gaze down narrow nose",
+   "mocking half-smile, one brow cocked",
+   "golden glare, lips drawn thin",
+   "smirk freezes, fringe falls loose"
+  ]
+ },
+ {
+  "id": "thrall-mining-5",
+  "plan": "Crouched calm and bored while the quarry explodes",
+  "kind": "attitude",
+  "shape": "kneel or crouch",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "He crouches against a boulder with the chisel across his knees as rock explodes behind him, unmoved, cold eyes on the viewer.",
+  "place": "On an overcast noon, in a deep stone quarry, shackled diggers covering their ears.",
+  "out": "a worn powder-grey wool one-piece undersuit, skin-close, long sleeves, closed from neck to ankles, sulphur-yellow shoulder buttons, black-brown hide elbow and knee patches, narrow belt, scuffed black-brown ankle boots",
+  "res": "a thin plain rough-hide collar round the bare neck",
+  "kit": "a long iron rock chisel and small hammer",
+  "look": "grey-slate skin, close-cropped steel-grey hair, cold pale-blue eyes, thin dark brows, high hard cheekbones, blunt filed tusks, clean-shaven",
+  "faces": [
+   "one eye narrowed, counting under breath",
+   "fingers in ears, faintly smug",
+   "both eyes narrowed, mouth clamped hard",
+   "singed brows raised, lips still counting"
+  ]
+ },
+ {
+  "id": "thrall-nature-5",
+  "plan": "Flat on his belly, enchanted by one new sprout",
+  "kind": "quiet",
+  "shape": "lie",
+  "low": true,
+  "eyes": "away",
+  "pose": "He lies on his belly on the cell floor, studying one tiny sprout through his magnifier, fascinated, wide eyes on the leaf.",
+  "place": "In a beam of dawn sun, in a whitewashed cell crowded with clay seedling pots.",
+  "out": "a faded lettuce-green cotton work shirt with brass buttons, closed to the collarbone, soil-stained sleeves rolled to the elbow, snug umber trousers darned at both knees, scuffed umber hide shoes",
+  "res": "a thin cord tied round one wrist with a small blank wooden tag",
+  "kit": "a brass folding magnifier and a potted sprout",
+  "look": "light sage-green skin, untidy dark-violet hair pushed back from a high forehead, bright green eyes, high cheekbones, neat short tusks, clean-shaven",
+  "faces": [
+   "intent eyes, small smile",
+   "delighted gasp, eyes sparkling",
+   "scowl, distracted sideways glare",
+   "eyes enormous, mouth forgotten open"
+  ]
+ },
+ {
+  "id": "thrall-negotiation-5",
+  "plan": "Blessing the smelly bunk loft with his master's perfume",
+  "kind": "movement",
+  "shape": "throw",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He flings a glittering arc of perfume over his sneezing fellow thralls like a grand blessing, smiling radiantly, eyes on the viewer.",
+  "place": "In the evening, in a stable loft where collared thralls sleep among muddy boots.",
+  "out": "a faded rose bedsheet wrapped close round chest and waist, pleated over one shoulder, frayed at the hip, bare arms, twisted cloth belt with a silver hand mirror, dirtied-cream trousers, cream slippers",
+  "res": "a broad flat plain collar of rough dark iron locked round his neck, with no chain",
+  "kit": "an open cut-glass bottle of pale pink perfume",
+  "look": "flawless pale jade skin, long glossy rose-gold hair brushed to one side, long-lashed pink-brown eyes, groomed brows, slender white tusks, clean-shaven",
+  "faces": [
+   "radiant smile, chin lifted",
+   "dazzling laugh, lashes fluttering",
+   "nose in air, furious flashing eyes",
+   "scandalised gasp, brows sky-high"
+  ]
+ },
+ {
+  "id": "thrall-ranged-5",
+  "plan": "Dragging back the whole target, harpoon still in it",
+  "kind": "movement",
+  "shape": "walk",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He stalks forward dragging a huge split timber target by the harpoon's rope, chains taut across his chest, glaring, his eyes on the viewer.",
+  "place": "In heavy rain, in a muddy gladiator range behind a high spiked wall.",
+  "out": "a pitted black-iron chest plate on thick rope straps, shut over a tarred-brown shirt with tight battered sleeves, heavy faded sea-green canvas trousers with worn knees, cracked tarred-brown boots",
+  "res": "a thick iron chain wound round his chest and upper arms, an iron cuff on each wrist, a broad flat iron collar",
+  "kit": "a heavy wooden harpoon launcher and a taut rope",
+  "look": "dark bottle-slate skin, black hair buzzed short, heavy square-cut black beard, pale-amber eyes under a heavy brow ridge, blunt-filed heavy tusks, flat wide nose",
+  "faces": [
+   "heavy brow low, dead-calm glare",
+   "short grunt, beard barely shifting",
+   "blunt tusks jut, neck swells",
+   "brow ridge lifts, pale eyes fixed"
+  ]
+ },
+ {
+  "id": "thrall-roguery-5",
+  "plan": "After closing, flipping sugared dates to the scullery thralls",
+  "kind": "attitude",
+  "shape": "lean",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He leans against the scullery doorway, tossing a sugared date to a laughing collared dishwasher, smiling with crinkled eyes on the viewer.",
+  "place": "Late at night, on the thralls' back stairs behind the salon, beside piled dirty dishes.",
+  "out": "a faded honey brocade waistcoat with worn silver buttons, open over his bare chest, bare arms, a tiny silver locket, slim dusk-plum wool trousers with frayed hems, soft scuffed plum shoes",
+  "res": "a narrow plain plaited rawhide collar close round his thick neck",
+  "kit": "a small glazed clay bowl of sugared dates",
+  "look": "olive-green skin, silver-grey hair short at the sides and swept back, neat short silver beard, kind crinkled brown eyes, short blunt worn tusks",
+  "faces": [
+   "head tilted to listen, brows soft",
+   "wheezing laugh, wiping one eye",
+   "brows level and low, mouth firm",
+   "low whistle, eyes wide and amused"
+  ]
+ },
+ {
+  "id": "thrall-smithing-5",
+  "plan": "Glowing steel becomes a hearth for frozen fellow thralls",
+  "kind": "quiet",
+  "shape": "thrust",
+  "low": false,
+  "eyes": "away",
+  "pose": "He holds out the glowing billet in his tongs for shivering thralls to warm their hands, smiling faintly, eyes lowered on them.",
+  "place": "On a freezing snowy night, in a timber lean-to forge beside the open thrall pens.",
+  "out": "a heavy scorched canvas tunic falling to the knee, closed to the neck, sleeves rolled to the elbow, dark brown hide forge apron, loose frayed canvas trousers, ember-rust cloth wrist wraps",
+  "res": "a small blank iron tag on a thin hemp cord round his neck",
+  "kit": "a glowing folded steel billet in long iron tongs",
+  "look": "aged grey-green skin, white hair in a tight topknot, long braided white beard, deep calm green eyes, long yellowed tusks, faded clan tattoos on forearms",
+  "faces": [
+   "dozing upright, beard on chest",
+   "toothless giggle, tongue between worn tusks",
+   "awake, stern gaze under heavy brows",
+   "brows vanish upward, delighted childlike grin"
+  ]
+ },
+ {
+  "id": "thrall-spirit-5",
+  "plan": "Walking the glowing coals, ember hawk gliding behind him",
+  "kind": "attitude",
+  "shape": "walk",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He walks unshaken across glowing coals, censer hanging from his locked hands, ember hawk gliding behind, jaw set, burning eyes on the viewer.",
+  "place": "At nightfall, in a walled gladiator yard with a long fire pit, chained fighters staring.",
+  "out": "a fitted, worn ash-white linen loincloth knotted at the hips, its edges singed ember-orange, a plain soot-dark cord belt, bare chest, bare legs and bare feet",
+  "res": "a thick wooden wrist stock holding both wrists before his chest, and a broad flat iron collar, its front smooth and plain",
+  "kit": "a small smoking clay censer on a short cord",
+  "look": "volcanic dark-olive skin, smooth bald head, narrow black chin braid, angled black brows, glowing ember-orange eyes, ash-whitened tusks",
+  "faces": [
+   "burning stare, jaw set",
+   "fierce proud smile, eyes blazing",
+   "bared ashen tusks, brows plunging",
+   "flared nostrils, ember eyes wide"
+  ]
+ },
+ {
+  "id": "thrall-survival-5",
+  "plan": "Leaping at his keepers until the chain snaps taut",
+  "kind": "movement",
+  "shape": "leap",
+  "low": false,
+  "eyes": "away",
+  "pose": "He leaps at his fleeing keepers with the snare trap raised, his chest chain yanked taut from a post, snarling, eyes on them.",
+  "place": "On a frosty morning, in a timber skinning shed hung with stretched hides.",
+  "out": "a ragged white-grey wolf-pelt collar over his shoulders, bare chest and big bare belly, tight torn black-green wool breeches, a plain belt, battered dried-blood-brown hide boots strapped to the knee",
+  "res": "a heavy iron cross-chain over the chest, iron manacles joined by a short chain, an unfastened bit gag at his neck",
+  "kit": "a heavy iron snare trap with toothed jaws",
+  "look": "dark swamp-green skin, a greasy black mohawk braided down his back, hostile acid-yellow eyes, savage uneven tusks, iron-ringed ears, clean-shaven heavy jaw",
+  "faces": [
+   "sideways glare, upper lip twitching",
+   "wolfish panting grin, nose crinkled",
+   "head low, biting at the air",
+   "ears flat, teeth hidden, eyes round"
+  ]
+ },
+ {
+  "id": "thrall-tailoring-5",
+  "plan": "Scrubbing the master's best shirt to shreds",
+  "kind": "movement",
+  "shape": "work with the hands",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He scrubs the master's fine shirt so savagely that it rips on the washboard, suds flying, lip curled, eyes on the viewer.",
+  "place": "On a windy afternoon, on a guarded riverside washing deck among flapping white shirts.",
+  "out": "tight dull-indigo cut-off breeches frayed at mid-thigh with a washed-red hip patch, a flat wet-grey cloth waistband, wet-grey rag shin wraps, bare wet chest, belly and arms, bare feet",
+  "res": "a dark iron chain looped round both shoulders to a back ring, iron wrist manacles, a riveted plain iron collar",
+  "kit": "a ridged wooden washboard and a torn white shirt",
+  "look": "dark jade skin with a wet sheen, bleached-white undercut falling wet over one brow, red-brown eyes, heavy dark brows, long curved tusks, iron-ringed ears",
+  "faces": [
+   "sullen glare, curled lip",
+   "spiteful smirk under wet hair",
+   "spitting fury, brows knotted",
+   "scowl drops, eyes bare"
+  ]
+ }
+]

@@ -1,0 +1,146 @@
+{
+ "poses": [
+  {
+   "id": "thrall-smithing-3",
+   "like": [
+    "thrall-athletics-4"
+   ],
+   "why": "Laughing man tipping water bucket, splash flying; bucket suits athletics better"
+  },
+  {
+   "id": "thrall-athletics-2",
+   "like": [
+    "thrall-crafting-4"
+   ],
+   "why": "Crouched intently over tiny wooden machine in cell; machine suits crafting"
+  }
+ ],
+ "mercs": [
+  {
+   "id": "thrall-alchemy-2",
+   "like": [
+    "merc:roguery-4"
+   ],
+   "why": "Pours a long red ribbon from glass vessel, grinning at viewer"
+  },
+  {
+   "id": "thrall-magic-2",
+   "like": [
+    "merc:draconic-4"
+   ],
+   "why": "Whirling showman, long ribbon shape spiralling round him, orb, dazzling smile"
+  },
+  {
+   "id": "thrall-athletics-4",
+   "like": [
+    "merc:animal-handling-2"
+   ],
+   "why": "Flings whole bucket's contents in an arc, face to viewer"
+  },
+  {
+   "id": "thrall-doctor-4",
+   "like": [
+    "merc:blood-3"
+   ],
+   "why": "Leans in close, curious eye peering through round lens at viewer"
+  },
+  {
+   "id": "thrall-nature-4",
+   "like": [
+    "merc:athletics-2"
+   ],
+   "why": "Heaves up big load of wet earth, cool face to viewer"
+  }
+ ],
+ "faces": [
+  {
+   "id": "thrall-negotiation-2",
+   "like": [
+    "thrall-melee-1"
+   ],
+   "why": "Same insolent sneer, gloating grin, toothy glare, slipping sneer"
+  },
+  {
+   "id": "thrall-spirit-5",
+   "like": [
+    "thrall-intimidation-5"
+   ],
+   "why": "Same soldierly stare, lifted chin, dropped brows, stricken eyes"
+  },
+  {
+   "id": "thrall-nature-3",
+   "like": [
+    "thrall-smithing-3"
+   ],
+   "why": "Same sunny smile, big laugh, puzzled pout, open-mouthed wonder"
+  },
+  {
+   "id": "thrall-crafting-1",
+   "like": [
+    "thrall-alchemy-3"
+   ],
+   "why": "Same lowered eyes, mild smile, sad frown, slow blink"
+  },
+  {
+   "id": "thrall-magic-4",
+   "like": [
+    "thrall-cooking-4"
+   ],
+   "why": "Same sly smile, showy grin, cold-eyed smile, calculating gasp"
+  },
+  {
+   "id": "thrall-animal-handling-4",
+   "like": [
+    "thrall-leadership-3"
+   ],
+   "why": "Same easy smile, crinkled beam, disappointed frown, mild surprise"
+  },
+  {
+   "id": "thrall-magic-1",
+   "like": [
+    "thrall-crafting-5"
+   ],
+   "why": "Same still face, softened eyes, cool stare, parted lips"
+  },
+  {
+   "id": "thrall-alchemy-5",
+   "like": [
+    "thrall-doctor-2"
+   ],
+   "why": "Same crooked mouth, dry amusement, curled sneer, suddenly alert eyes"
+  },
+  {
+   "id": "thrall-survival-4",
+   "like": [
+    "thrall-alchemy-4"
+   ],
+   "why": "Same shut lips, barely-there warmth, slitted eyes, minimal surprise"
+  },
+  {
+   "id": "thrall-nature-1",
+   "like": [
+    "thrall-roguery-5"
+   ],
+   "why": "Same grave calm, eyes-only warmth, stony anger, tiny flicker"
+  },
+  {
+   "id": "thrall-artistry-1",
+   "like": [
+    "thrall-mining-4"
+   ],
+   "why": "Same faraway half-smile, damp-eyed joy, hopeful lips; anger differs slightly"
+  }
+ ],
+ "sense": [
+  {
+   "id": "thrall-athletics-1",
+   "like": [],
+   "why": "Full pail on shoulder has no purpose while walking inside a treadwheel."
+  },
+  {
+   "id": "thrall-survival-4",
+   "like": [],
+   "why": "Snapping a root takes both hands, leaving none for the held bundle."
+  }
+ ]
+}

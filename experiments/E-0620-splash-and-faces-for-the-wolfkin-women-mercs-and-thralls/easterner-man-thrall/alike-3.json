@@ -1,0 +1,128 @@
+{
+ "poses": [
+  {
+   "id": "thrall-lore-3",
+   "like": [
+    "thrall-nature-1"
+   ],
+   "why": "Both stretch up to a high barred window, raising one small treasure"
+  },
+  {
+   "id": "thrall-animal-handling-5",
+   "like": [
+    "thrall-animal-handling-2"
+   ],
+   "why": "Both lie back in straw, gazing tenderly at an animal above"
+  }
+ ],
+ "mercs": [
+  {
+   "id": "thrall-melee-3",
+   "like": [
+    "merc:single-weapon-1"
+   ],
+   "why": "Same instant: falling axe stopped on a weapon held taut across"
+  },
+  {
+   "id": "thrall-artistry-2",
+   "like": [
+    "merc:melee-unorthodox-1"
+   ],
+   "why": "High show leap with a long flowing line ringing his body"
+  },
+  {
+   "id": "thrall-doctor-3",
+   "like": [
+    "merc:cooking-2"
+   ],
+   "why": "Leans over, holding out one bite of food, warm eyes"
+  }
+ ],
+ "faces": [
+  {
+   "id": "thrall-ranged-2",
+   "like": [
+    "thrall-animal-handling-4"
+   ],
+   "why": "Ready grin, huge laugh, puffed-cheek scowl, dropped jaw"
+  },
+  {
+   "id": "thrall-negotiation-1",
+   "like": [
+    "thrall-animal-handling-4"
+   ],
+   "why": "Merry eyes, huge laugh, puffed-cheek frown, round open mouth"
+  },
+  {
+   "id": "thrall-athletics-5",
+   "like": [
+    "thrall-spirit-2"
+   ],
+   "why": "Easy smile, sunny laugh, mild frown, startled laugh"
+  },
+  {
+   "id": "thrall-melee-1",
+   "like": [
+    "thrall-magic-1"
+   ],
+   "why": "Savage stare, toothy wild grin, roaring snarl, frozen bared teeth"
+  },
+  {
+   "id": "thrall-athletics-4",
+   "like": [
+    "thrall-doctor-1"
+   ],
+   "why": "Hard glare, proud sneer, flared-nostril rage, glare blown wide"
+  },
+  {
+   "id": "thrall-lore-5",
+   "like": [
+    "thrall-tailoring-3"
+   ],
+   "why": "Nervous look, timid smile, trembling lip, wide-eyed fright"
+  },
+  {
+   "id": "thrall-alchemy-3",
+   "like": [
+    "thrall-nature-5"
+   ],
+   "why": "Faint smile, closed-eyed joy, smile gone, brows lifted"
+  },
+  {
+   "id": "thrall-leadership-4",
+   "like": [
+    "thrall-spirit-4"
+   ],
+   "why": "Level stare, restrained pride, locked jaw, startled but rigid"
+  },
+  {
+   "id": "thrall-intimidation-4",
+   "like": [
+    "thrall-doctor-5"
+   ],
+   "why": "Blank stare, barely-there smile, cold stare, almost no shock"
+  },
+  {
+   "id": "thrall-doctor-2",
+   "like": [
+    "thrall-spirit-3"
+   ],
+   "why": "Heavy scowl, soft-eyed scowl, bristling growl, scowl vanishing"
+  },
+  {
+   "id": "thrall-melee-4",
+   "like": [
+    "thrall-cooking-5"
+   ],
+   "why": "Soft smile, bashful beam, worried frown, round apologetic eyes"
+  },
+  {
+   "id": "thrall-smithing-4",
+   "like": [
+    "thrall-ranged-3"
+   ],
+   "why": "Eager smile, adoring beam, stubborn frown, open-mouthed awe"
+  }
+ ],
+ "sense": []
+}

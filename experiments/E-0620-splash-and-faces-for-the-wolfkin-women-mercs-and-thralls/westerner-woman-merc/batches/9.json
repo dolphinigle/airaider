@@ -1,0 +1,420 @@
+[
+ {
+  "id": "bow-1",
+  "plan": "firing a warning shot from an apple bough",
+  "kind": "movement",
+  "shape": "draw or aim",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "She kneels on a thick bough, loosing a warning arrow past us, her worried, caring face turned to the viewer, eyes on the viewer.",
+  "place": "In late afternoon sun, in an old farm orchard heavy with red apples.",
+  "out": "a closed spring-green leather cuirass tooled with leaf veins, open birch-white suede hood, long birch bracers, bluebell belt, green leather-leaf skirt over white shorts, tall birch suede boots over the knee",
+  "kit": "a pale wood recurve bow and blue-feathered arrows at her hip",
+  "look": "fair freckled skin, long honey-brown hair half gathered in a loose braid, the rest down her back, large gentle green eyes, rosy lips",
+  "faces": [
+   "a soft, slightly worried smile",
+   "a relieved, tender beam",
+   "a trembling, brave frown",
+   "hand-to-heart, wide wet eyes"
+  ]
+ },
+ {
+  "id": "dark-2",
+  "plan": "gliding through her empty castle, shadows carrying her train",
+  "kind": "attitude",
+  "shape": "walk",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She glides forward with her candlestick held out, small shadow servants carrying her robe's hem, chin raised, her cool gracious eyes on the viewer.",
+  "place": "On a winter midnight, in a dusty, deserted castle great hall with broken windows.",
+  "out": "a long midnight-blue velvet robe with silver embroidery, slipping off both shoulders, tied with silver cord over an opaque black-rose satin slip dress slit to mid-thigh, dark velvet slippers",
+  "kit": "a branched silver candlestick with dark flames, knee-high faceless shadow servants",
+  "look": "very pale skin, straight ash-brown hair side-parted into a loose low tail with a silver ribbon, crimson-brown eyes, dark rose lips",
+  "faces": [
+   "chin high, coolly gracious",
+   "a small, lonely, thawing smile",
+   "an icy stare down the nose",
+   "lips parted, poise slipping"
+  ]
+ },
+ {
+  "id": "dual-wield-3",
+  "plan": "lunging with one rapier, teacup balanced on the other",
+  "kind": "movement",
+  "shape": "thrust",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She lunges with one rapier while balancing a full teacup on the other blade, her blank, courteous face turned to the viewer, eyes on the viewer.",
+  "place": "On a bright, windy morning, in a castle laundry yard hung with white sheets.",
+  "out": "a close-cut black butler's tailcoat with two long tails, white double-buttoned waistcoat, white shirt closed to the neck, tea rose silk cravat, narrow black trousers, white gloves, polished black shoes",
+  "kit": "two slim silver-hilted rapiers, black scabbards at her belt",
+  "look": "smooth porcelain skin, glossy black hair with a straight fringe and a smooth low tail in a tea rose ribbon, cool half-lidded violet eyes",
+  "faces": [
+   "eyes lowered to an unseen teacup",
+   "chin dips, lashes shut, brows pleased",
+   "eyes lifted, icy, brows drawn together",
+   "eyes round, lips still politely shut"
+  ]
+ },
+ {
+  "id": "fae-4",
+  "plan": "leaping over a forest pool, wing-skirt spread",
+  "kind": "movement",
+  "shape": "leap",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She leaps over the water, slashing her glowing sword in a wide arc, gauzy skirt spread like wings, calm face and eyes on the viewer.",
+  "place": "On midsummer evening, above a still forest pool covered in water lilies.",
+  "out": "closed beetle-green shell armour with a gold sheen, shut over chest and belly, rounded wing-case shoulder plates, a fitted pale undersuit, hip plates, green greaves, a gauzy lilac half-skirt behind",
+  "kit": "a slender translucent gold-green sword and a plain gold ring",
+  "look": "porcelain-fair skin, long straight light chestnut hair past the shoulder blades under a thin gold circlet, cool gold-green eyes, level brows",
+  "faces": [
+   "a calm, level gaze",
+   "a faint, warm-eyed softening",
+   "a still, oath-bound glare",
+   "brows lifted, lips just parted"
+  ]
+ },
+ {
+  "id": "firearm-1",
+  "plan": "roaring captain firing both flintlocks in opposite directions",
+  "kind": "movement",
+  "shape": "draw or aim",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She fires her two pistols out to both sides at once, coat flying, roaring with laughter, her face and one eye on the viewer.",
+  "place": "At fiery sunset, on the smoky deck of a wooden warship at sea.",
+  "out": "a ragged sleeveless corsair-red sea coat open over a laced bottle-green leather bodice with a deep neckline, one iron shoulder plate, studded belt, dark green hide breeches, folded boots, battered red tricorne",
+  "kit": "two heavy iron-capped flintlock pistols and a powder horn",
+  "look": "fair wind-flushed skin, dark auburn hair in long wild waves to mid-back, one bold green eye, a black patch over the right eye",
+  "faces": [
+   "a daring grin, brow raised",
+   "a huge, head-back roaring laugh",
+   "bared teeth, one blazing eye",
+   "jaw dropped, eye popping"
+  ]
+ },
+ {
+  "id": "holy-2",
+  "plan": "hanging from the bell rope, flinging arrows of light",
+  "kind": "movement",
+  "shape": "throw",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She swings out on the bell rope by one hand, flinging a fan of light arrows, her unmoved face turned to the viewer, eyes on the viewer.",
+  "place": "In a red dawn, on an open stone gallery beneath a huge bronze bell.",
+  "out": "a sleeveless, close-cut indigo wool dress closed to the neck and falling to mid-calf, pale yellow side lacing over indigo lining, orange bell-rope belt, long indigo gloves, tall indigo boots with orange straps",
+  "kit": "a handful of slender arrows made of pale yellow light",
+  "look": "pale fair skin, light brown hair in a thick braid coiled round her head like a crown, pale gold-hazel eyes, a thin fine mouth",
+  "faces": [
+   "looking down from high above",
+   "eyes closed, hearing the last chime",
+   "one eye shut, aiming, brow low",
+   "one ear cringing, teeth gritted"
+  ]
+ },
+ {
+  "id": "magic-unorthodox-3",
+  "plan": "pointing sentence at you as her scales tip",
+  "kind": "attitude",
+  "shape": "power stance",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She stands straight, pointing at the viewer as the floating scales tip behind her, chains uncoiling, her level, pitiless eyes on the viewer.",
+  "place": "At noon, in a domed marble law court with rows of empty stone benches.",
+  "out": "a close-cut jade-green wool magistrate's robe closed to the neck and falling to the floor, long tight sleeves, brass buttons, high pleated collar, long purple stole edged in brass, purple belt, black shoes",
+  "kit": "floating shoulder-wide brass scales with glowing pans and long chains",
+  "look": "cool ivory skin, black hair in short smooth waves ending at the jaw, pitiless pale grey eyes, high-bridged aquiline nose, small brass earrings",
+  "faces": [
+   "a level, pitiless look",
+   "a dry, satisfied slight nod",
+   "a cold, condemning stare",
+   "one brow broken from line"
+  ]
+ },
+ {
+  "id": "melee-unorthodox-4",
+  "plan": "sweeping her snuffer as the street goes dark",
+  "kind": "movement",
+  "shape": "side swing",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She sweeps her long snuffer in a wide swing that trails darkness and dying sparks, her cool, distant face turned to the viewer, eyes on the viewer.",
+  "place": "On a foggy night, on a cobbled canal street lined with iron oil lamps.",
+  "out": "a close-cut fog-grey coat closed to the neck with two rows of brass buttons, long sleeves, short dark-moss cape lined in yellow, narrow moss trousers, grey gloves, black ankle boots, low grey top hat",
+  "kit": "a shoulder-high brass lamp snuffer pole with a bell-shaped cap",
+  "look": "pale skin, light brown hair centre-parted into two neat low braids over her shoulders, distant grey-blue eyes with long lashes",
+  "faces": [
+   "eyes raised to a high lamp",
+   "lips pursed, softly blowing out",
+   "face half shadowed, one eye lit",
+   "squinting, dazzled, head turned aside"
+  ]
+ },
+ {
+  "id": "single-weapon-1",
+  "plan": "hiding her blush after defending a friend's honour",
+  "kind": "attitude",
+  "shape": "turn",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She turns away in a huff, rapier on her shoulder, tugging her hat low over her blushing pout, her sideways glare on the viewer.",
+  "place": "Just after a morning shower, in a convent's stone cloister with wet paving.",
+  "out": "a short musketeer-blue tabard-coat with silver braid, belted at the waist, over a white shirt with a broad lace collar and cuffs, fitted cherry-red breeches, brown knee boots, wide blue hat with white plume",
+  "kit": "a slim steel cup-hilted rapier and its brown leather scabbard",
+  "look": "fair skin flushed pink over the cheeks, long auburn curls tied at the nape with a blue ribbon, flashing hazel eyes, high arched brows",
+  "faces": [
+   "nose turned away, one eye checking",
+   "scowling brows, traitor smile underneath",
+   "icy white face, lips trembling",
+   "eyes crossed, cheeks blotched pink"
+  ]
+ },
+ {
+  "id": "spirit-unorthodox-2",
+  "plan": "sending two parrot ghosts swooping at somebody rude",
+  "kind": "movement",
+  "shape": "cast",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She flings both arms forward, sending her glowing parrots diving past us, her huge tail of hair whipping, a dazzling grin and eyes on the viewer.",
+  "place": "At bright noon, in a blue-tiled courtyard full of potted orange trees.",
+  "out": "a parrot-green leather strap harness fringed with feathers over a snug flamingo-pink silk band, a short layered green, pink and gold feather skirt over fitted pink shorts, gold bangles, laced gold sandals",
+  "kit": "two glowing parrot ghosts, one green, one pink",
+  "look": "peachy fair skin, black hair in a huge high glossy tail with teal ribbons, sparkling green eyes, gold-dusted lids, large gold hoops",
+  "faces": [
+   "a dazzling grin, brow raised",
+   "a squealing, scrunched-eye laugh",
+   "an offended gasp, narrowed eyes",
+   "glossy mouth in a big O"
+  ]
+ },
+ {
+  "id": "two-handed-graceful-3",
+  "plan": "dipping her greatsword like a dancing partner",
+  "kind": "movement",
+  "shape": "lean",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She sweeps her greatsword into a deep dip like a dancing partner, one leg kicking out, laughing wide, face and eyes on the viewer.",
+  "place": "On a breezy summer evening, among striped tents on a trampled fairground meadow.",
+  "out": "a yellow and blue striped doublet with huge puffed sleeves slashed over scarlet, square neckline over a white linen shirt, short striped breeches, one blue and one yellow hose leg, leather shoes, wide scarlet hat",
+  "kit": "a two-handed greatsword with a wavy flame-shaped blade",
+  "look": "rosy fair skin, dark gold hair in short curls flipping out at the jaw, bright blue eyes, thick golden brows, dimples",
+  "faces": [
+   "head tipped back, dizzy smile",
+   "giggling through her nose, eyes shut",
+   "laughing still, but brows furious",
+   "laugh stopped short, cheeks still round"
+  ]
+ },
+ {
+  "id": "unarmed-4",
+  "plan": "squatting street boss offering you a fist bump",
+  "kind": "attitude",
+  "shape": "kneel or crouch",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "She squats low with her knees wide, holding out one iron-knuckled fist for a bump, a lopsided, daring smirk, eyes on the viewer.",
+  "place": "On a clear night after rain, in a brick dockside lane stacked with barrels.",
+  "out": "a tight dock-grey wool jersey closed to the neck with slanted iron buttons, sleeves pushed to the elbow, signal-yellow neckerchief, studded black belt, close-fitting oxblood leather trousers, heavy iron-toed boots",
+  "kit": "a pair of heavy forged iron knuckles",
+  "look": "fair skin, dark brown hair long and straight to the collarbone on one side, shaved close on the other, smirking grey eyes, iron hoops",
+  "faces": [
+   "a lopsided, daring smirk",
+   "a big, crooked, toothy grin",
+   "chin out, jaw grinding",
+   "smirk gone, brows shot up"
+  ]
+ },
+ {
+  "id": "alchemy-5",
+  "plan": "former fire-maker lost in one small flame",
+  "kind": "quiet",
+  "shape": "sit",
+  "low": true,
+  "eyes": "away",
+  "pose": "She sits on the floor with the heavy mortar in her lap, her grinding forgotten, tired eyes lost in one small candle flame.",
+  "place": "Long after midnight, beside a cold brick furnace in a bare stone workshop.",
+  "out": "a cropped ash-blue cotton hanbok jacket with a low crossed neckline and long ember-orange ribbon, ending above a bare waist, a very full deep-umber skirt falling to the ankles, white socks, umber cloth shoes",
+  "kit": "a stone mortar and pestle, small clay salve jars",
+  "look": "pale skin, long dark brown hair tied loosely at the nape with strands round her face, weary grey eyes, hollow cheeks, faint under-eye shadows",
+  "faces": [
+   "brows raised sadly, sniffing the brew",
+   "eyes lowered, one dimple returning",
+   "weary eyes hardened, jaw tight",
+   "flinching back, one cheek turned"
+  ]
+ },
+ {
+  "id": "artistry-4",
+  "plan": "dying stage queen singing her magnificent last note",
+  "kind": "attitude",
+  "shape": "lie",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "She lies grandly dying across the throne steps, singing her last note, fan lifted high, her proud, satisfied eyes on the viewer.",
+  "place": "In the evening, on a gilded opera house stage with a painted wooden throne.",
+  "out": "a floor-length ruby velvet column gown with a high black lace collar, a keyhole opening below the throat, an open back, long hanging sleeves lined in champagne silk, jet-beaded belt, black satin shoes",
+  "kit": "a large champagne-feathered fan with jet ribs",
+  "look": "smooth ivory skin, raven hair piled in towering curls with a jewelled gold comb, one long loose curl, deep crimson-brown eyes, ruby lips",
+  "faces": [
+   "a lofty, satisfied smile",
+   "basking, eyes closed in triumph",
+   "flared nostrils, thunderous queenly scorn",
+   "a grand, tragic stage gasp"
+  ]
+ },
+ {
+  "id": "cooking-3",
+  "plan": "lifting the tureen lid, already knowing your secret",
+  "kind": "attitude",
+  "shape": "lean",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She leans across the supper table, lifting the tureen lid so steam curls past her small knowing smile, half-lowered eyes on the viewer.",
+  "place": "On a rainy night, in a dim tea room with paper screens and low lamps.",
+  "out": "a long tea-green silk robe-dress crossed into a low ink-blue-edged collar, wide sleeves tied back with cords, a broad ink-blue sash, one side slit to mid-thigh, lacquer-brown wooden sandals",
+  "kit": "a lidded porcelain soup tureen and a slim carving knife",
+  "look": "pale cool skin, black hair in a smooth low chignon held by a lacquer-brown comb, narrow pale grey eyes, thin dark red mouth",
+  "faces": [
+   "head inclined, eyes on your lips",
+   "eyes closed, savouring a secret",
+   "smile gone, eyes narrowed to blades",
+   "lips pressed on a laugh, eyes wide"
+  ]
+ },
+ {
+  "id": "doctor-2",
+  "plan": "showing you her favourite fever slide",
+  "kind": "attitude",
+  "shape": "sit",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "She sits cross-legged among scattered notes, holding a tinted glass slide out to us, chattering eagerly, her huge bright eyes on the viewer.",
+  "place": "Before dawn, by many candles, on the floor of a cluttered infirmary attic study.",
+  "out": "a plum wool waistcoat buttoned snugly to the waist over a pale blue blouse with rolled sleeves, tea-stained linen sleeve covers, loosened blue neck ribbon, fitted plum breeches, tea-brown stockings, buckled shoes",
+  "kit": "a wooden case of tinted glass slides, a brass lens",
+  "look": "pale skin, frizzy light brown hair half pinned up, the rest a soft cloud to the shoulders, hazel eyes huge behind round brass spectacles",
+  "faces": [
+   "a bright-eyed, eager half-smile",
+   "a breathless, spectacles-askew beam",
+   "a muttering, interrupted scowl",
+   "magnified eyes, enormous with wonder"
+  ]
+ },
+ {
+  "id": "intimidation-6",
+  "plan": "circling the empty chair that waits for you",
+  "kind": "attitude",
+  "shape": "walk",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She strolls slowly round an empty iron chair, swinging the garnet bottle beside her goblet, a knowing half-smile, heavy-lidded eyes on the viewer.",
+  "place": "On a hot, still evening, in a round stone tower room hung with chains.",
+  "out": "a deep green velvet gown fitted from chest to ankle, embroidered with climbing pale pink roses, one long tight sleeve, the other shoulder and arm bare, a slim garnet satin girdle, garnet velvet slippers",
+  "kit": "a silver goblet and a small garnet glass bottle",
+  "look": "porcelain skin, ash-brown hair in one heavy loose braid over the shoulder, calm heavy-lidded grey eyes, garnet lips with a beauty spot beside",
+  "faces": [
+   "head tilted, patient, brows gently sorry",
+   "eyes closed, nodding, hearing the truth",
+   "slow, cold glare, unsmiling red lips",
+   "brows knitted, for once without words"
+  ]
+ },
+ {
+  "id": "lore-2",
+  "plan": "pouring wine from overhead while telling scandalous legends",
+  "kind": "movement",
+  "shape": "overhead",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She hoists the big jug overhead, pouring a long red stream into the cup at her hip, flushed and laughing, eyes on the viewer.",
+  "place": "Late on a summer night, behind the bar of a packed, vine-hung brick wine tavern.",
+  "out": "a sleeveless rose linen tunic to the hip with a deep copper-laced neckline and cutouts at the waist, full cream cotton trousers gathered at the ankle, a rose-striped bar cloth, flat copper-buckled shoes",
+  "kit": "a big two-handled painted wine jug and a copper cup",
+  "look": "ivory skin flushed deep pink over cheeks and nose, auburn curls piled high and falling loose at the neck, laughing brown eyes, dimples",
+  "faces": [
+   "flushed, leaning in, checking who's listening",
+   "flushed, wheezing at her own punchline",
+   "flushed, chin out, brows down, snarling",
+   "flushed, a tale she hadn't heard, agog"
+  ]
+ },
+ {
+  "id": "nature-1",
+  "plan": "saving a tipping seedling tray mid-watering",
+  "kind": "movement",
+  "shape": "haul or carry",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She bends far back to catch a tipping seedling tray on one arm, her watering can spraying, an anxious, apologetic smile, eyes on the viewer.",
+  "place": "On a mild spring morning, in a steamy timber greenhouse with long potting benches.",
+  "out": "a roomy periwinkle cotton smock-shirt closed to the neck with yellow smocking, long sleeves, baggy moss-green trousers with padded knees and deep pockets, short brown leather boots, a butter-yellow bonnet tied under the chin",
+  "kit": "a long-spouted tin watering can, a tray of potted seedlings",
+  "look": "rosy fair skin, honey-brown hair in two loose braids to the chest, wisps at the temples, wide-set hazel eyes, a pink flush across the cheeks",
+  "faces": [
+   "worried brows, apologetic smile",
+   "a shy, surprised, rosy beam",
+   "flustered scowl, brows bunched, lips tight",
+   "eyes squeezed, teeth clenched, wincing"
+  ]
+ },
+ {
+  "id": "negotiation-5",
+  "plan": "flinging ribbons round a customer until one matches",
+  "kind": "movement",
+  "shape": "throw",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She flings unrolling silk ribbons out toward us in bright loops, mid-gossip with a sparkling grin, face and wide eyes on the viewer.",
+  "place": "On a sunny morning, at a wooden stall under a town square's stone arcade.",
+  "out": "a hot coral silk bandeau edged with gold tassels, a tiny open peacock bolero patterned in gold, a short coral skirt hung with ribbons over matching shorts, gold anklets, soft slippers",
+  "kit": "a small wooden ribbon rack hung with bright silk rolls",
+  "look": "peachy fair skin, big glossy caramel curls past the shoulders with one bright pink streak, big green eyes, peacock-painted lids, coral lips",
+  "faces": [
+   "a sparkling, gossip-hungry grin",
+   "a giggling, dimpled wink",
+   "coral pout, eyes rolling",
+   "gaping, thrilled by scandal"
+  ]
+ },
+ {
+  "id": "smithing-4",
+  "plan": "armourer yanking tight mail over a stuck soldier",
+  "kind": "movement",
+  "shape": "haul or carry",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She yanks a tight mail shirt down over a flailing soldier's stuck head, grinning crookedly, her face and eyes on the viewer.",
+  "place": "On a bright, cold morning, in a stone armoury hung with mail shirts.",
+  "out": "a forge-slate quilted arming jack buckled shut over chest and belly, ox-red leather edging, riveted black leather shoulder caps, elbow-length sleeves, slate wrist cuffs, a broad ox-red belt, slate leather breeches and iron-capped boots",
+  "kit": "riveting pliers and a small hammer on her belt",
+  "look": "fair skin, pink cheeks, snub nose, dark gold tousled jaw-length crop with a heavy choppy fringe, bright blue eyes, thick straight brows, iron stud earrings",
+  "faces": [
+   "one brow up, half a grin",
+   "crooked, snorting laugh",
+   "blunt scowl, jaw stuck out",
+   "blinking, mouth hanging lopsided"
+  ]
+ },
+ {
+  "id": "tailoring-3",
+  "plan": "biting off the last thread as the wedding begins",
+  "kind": "attitude",
+  "shape": "lean",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She slouches back against a towering stack of cushions, biting the last thread off a finished one, drowsy and smug, eyes on the viewer.",
+  "place": "On a sunny noon, at a plaster villa doorway hung with wedding garlands.",
+  "out": "a slouching saffron-cream knitted wool top fallen off one shoulder, with long loose sleeves, a bare waist, a low-slung dusk-blue skirt in three embroidered tiers falling to the ankles, a rose-clay tasselled cord, soft knitted slippers",
+  "kit": "a round wooden embroidery hoop and a plump rose-clay cushion",
+  "look": "warm fair skin, a high-bridged nose, heavy-lidded brown eyes, thick dark brows, dark brown curls in a half-fallen updo with long loose ringlets, gold hoop earrings",
+  "faces": [
+   "heavy-lidded, half asleep",
+   "a drowsy, contented half-smile",
+   "heavy-lidded glare, mouth pressed flat",
+   "one eye finally wide open"
+  ]
+ }
+]

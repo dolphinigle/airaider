@@ -1,0 +1,96 @@
+{
+ "poses": [
+  {
+   "id": "thrall-spirit-1",
+   "like": [
+    "thrall-mining-4"
+   ],
+   "why": "Lying curled on her side, sheltering a small lamp in darkness"
+  },
+  {
+   "id": "thrall-doctor-2",
+   "like": [
+    "thrall-tailoring-1"
+   ],
+   "why": "Teasingly tending a huge, nervous seated gladiator's arm or shoulder below arena"
+  },
+  {
+   "id": "thrall-doctor-3",
+   "like": [
+    "thrall-survival-2"
+   ],
+   "why": "Kneeling at night, passing a steaming bowl through to caged captives"
+  }
+ ],
+ "mercs": [],
+ "faces": [
+  {
+   "id": "thrall-spirit-2",
+   "like": [
+    "thrall-tailoring-4"
+   ],
+   "why": "Timid look, hunched shy smile, brave wet eyes, squeaking shock"
+  },
+  {
+   "id": "thrall-survival-3",
+   "like": [
+    "thrall-crafting-4"
+   ],
+   "why": "Dreamy drifting smile, sunny beam, puzzled pout, big round eyes"
+  },
+  {
+   "id": "thrall-animal-handling-1",
+   "like": [
+    "thrall-roguery-5"
+   ],
+   "why": "Bright chatty look, open-mouthed grin, loud pout, wide-mouthed gasp"
+  },
+  {
+   "id": "thrall-mining-1",
+   "like": [
+    "thrall-animal-handling-3"
+   ],
+   "why": "Level gaze, slight smile, hard flat stare, barely lifted brows"
+  },
+  {
+   "id": "thrall-doctor-2",
+   "like": [
+    "thrall-cooking-1"
+   ],
+   "why": "Raised-brow smile, teasing grin, sweet smile with cold eyes, pursed lips"
+  },
+  {
+   "id": "thrall-survival-2",
+   "like": [
+    "thrall-negotiation-5"
+   ],
+   "why": "Sideways disdain, sneer betrayed by blush, slant-browed snarl, flustered bristling"
+  },
+  {
+   "id": "thrall-negotiation-1",
+   "like": [
+    "thrall-alchemy-3"
+   ],
+   "why": "Watchful small smile, narrow-eyed smile, icy-eyed politeness, slipping composure"
+  },
+  {
+   "id": "thrall-smithing-3",
+   "like": [
+    "thrall-crafting-3"
+   ],
+   "why": "Blank cool stare, barely warmer, hardened eyes, tiny startled flicker"
+  }
+ ],
+ "sense": [
+  {
+   "id": "thrall-animal-handling-1",
+   "like": [],
+   "why": "Mid-thigh shift, nothing under it, cannot cover her leaping a fence"
+  },
+  {
+   "id": "thrall-intimidation-1",
+   "like": [],
+   "why": "Mid-thigh bodice-dress, no shorts, cannot cover her in a deep lunge"
+  }
+ ]
+}

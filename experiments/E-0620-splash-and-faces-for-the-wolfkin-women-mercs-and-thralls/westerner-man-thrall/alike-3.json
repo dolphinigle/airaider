@@ -1,0 +1,83 @@
+{
+ "poses": [],
+ "mercs": [],
+ "faces": [
+  {
+   "id": "thrall-doctor-1",
+   "like": [
+    "thrall-melee-3"
+   ],
+   "why": "Quiet closed mouth, tired eyes warming, silent hardening, held breath"
+  },
+  {
+   "id": "thrall-athletics-1",
+   "like": [
+    "thrall-melee-3"
+   ],
+   "why": "Still closed-lip stare, barely lifted mouth, set jaw, muted surprise"
+  },
+  {
+   "id": "thrall-crafting-4",
+   "like": [
+    "thrall-nature-4"
+   ],
+   "why": "Wolfish glower, fierce grin, nose-wrinkled snarl, head jerked back"
+  },
+  {
+   "id": "thrall-spirit-5",
+   "like": [
+    "thrall-doctor-5"
+   ],
+   "why": "Glazed look, too-bright smile, smile fixed when angry, dazed shock"
+  },
+  {
+   "id": "thrall-smithing-5",
+   "like": [
+    "thrall-leadership-1"
+   ],
+   "why": "Flat tired stare, tiny dry reaction, cold eyes, barely surprised"
+  },
+  {
+   "id": "thrall-athletics-2",
+   "like": [
+    "thrall-athletics-4"
+   ],
+   "why": "Bright-eyed half-smile, flushed grin, chin-out pout, wide eyes"
+  },
+  {
+   "id": "thrall-magic-4",
+   "like": [
+    "thrall-negotiation-2"
+   ],
+   "why": "Heavy lids, one brow up, dry smirk, withering look, droopy shock"
+  },
+  {
+   "id": "thrall-leadership-2",
+   "like": [
+    "thrall-mining-1"
+   ],
+   "why": "Low scowl, gruff hidden warmth, bared teeth, scowl dropping wide-eyed"
+  },
+  {
+   "id": "thrall-athletics-3",
+   "like": [
+    "thrall-melee-2"
+   ],
+   "why": "Hard defiant glare, sneer for joy, bared teeth, glare interrupted"
+  },
+  {
+   "id": "thrall-tailoring-3",
+   "like": [
+    "thrall-ranged-3"
+   ],
+   "why": "Raised worried brows, timid pink smile, trembling frown, flinching shock"
+  }
+ ],
+ "sense": [
+  {
+   "id": "thrall-intimidation-3",
+   "like": [],
+   "why": "Says no restraint but feet locked; short tunic gapes with legs out."
+  }
+ ]
+}

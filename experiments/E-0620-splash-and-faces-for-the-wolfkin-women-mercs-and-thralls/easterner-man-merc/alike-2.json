@@ -1,0 +1,285 @@
+{
+ "poses": [
+  {
+   "id": "two-handed-heavy-3",
+   "like": [
+    "two-handed-heavy-4",
+    "polearm-2"
+   ],
+   "why": "Huge flat sideways sweep of an oversized two-handed weapon"
+  },
+  {
+   "id": "animal-companion-2",
+   "like": [
+    "animal-handling-4"
+   ],
+   "why": "Heaving backward on a taut line against a stubborn big beast"
+  },
+  {
+   "id": "holy-2",
+   "like": [
+    "frost-1"
+   ],
+   "why": "Both arms flung wide, bare-handed, magic bursting outward around him"
+  },
+  {
+   "id": "artistry-1",
+   "like": [
+    "roguery-1"
+   ],
+   "why": "Turned away, looking over shoulder with open fan by face"
+  },
+  {
+   "id": "melee-unorthodox-3",
+   "like": [
+    "alchemy-1"
+   ],
+   "why": "Pounding a heavy pestle down into a mortar, smiling at viewer"
+  },
+  {
+   "id": "smithing-2",
+   "like": [
+    "smithing-1"
+   ],
+   "why": "Smith hammering glowing metal at the forge, sparks flying"
+  }
+ ],
+ "faces": [
+  {
+   "id": "mining-2",
+   "like": [
+    "smithing-5"
+   ],
+   "why": "Cocky smirk, wild grin, defiant sneer, smirk lost with wide eyes"
+  },
+  {
+   "id": "fire-2",
+   "like": [
+    "dual-wield-3"
+   ],
+   "why": "Bold smirk, wild toothy joy, blazing snarl, delighted dropped jaw"
+  },
+  {
+   "id": "faith-1",
+   "like": [
+    "crafting-5"
+   ],
+   "why": "Crooked smirk, snorting laugh, curled lip, startled brow or eye"
+  },
+  {
+   "id": "negotiation-1",
+   "like": [
+    "melee-natural-or-beast-3"
+   ],
+   "why": "Doubting look, grudging half-smile, scornful glare, brows up"
+  },
+  {
+   "id": "animal-handling-4",
+   "like": [
+    "crossbow-4"
+   ],
+   "why": "Sour scowl, grudging amusement, red-faced outburst, insulted gape"
+  },
+  {
+   "id": "dark-4",
+   "like": [
+    "intimidation-5"
+   ],
+   "why": "Bored stare, dry smirk, slow hard stare, lids lifting"
+  },
+  {
+   "id": "survival-1",
+   "like": [
+    "weapon-and-shield-3"
+   ],
+   "why": "Measuring stare, thin smirk, narrow-eyed sneer, sharp alertness"
+  },
+  {
+   "id": "alchemy-4",
+   "like": [
+    "firearm-2",
+    "cooking-3",
+    "smithing-3"
+   ],
+   "why": "Stern appraisal, tiny nod, thin-lipped glare, stiff shock"
+  },
+  {
+   "id": "athletics-1",
+   "like": [
+    "negotiation-2"
+   ],
+   "why": "Stony stare, one satisfied nod, hard glower, barely visible surprise"
+  },
+  {
+   "id": "leadership-4",
+   "like": [
+    "frost-2"
+   ],
+   "why": "Cool lowered gaze, barely softened mouth, icy stare, cracked composure"
+  },
+  {
+   "id": "faith-2",
+   "like": [
+    "bow-4",
+    "blood-3",
+    "mining-1"
+   ],
+   "why": "Grave look, faint tired smile, grim jaw, haunted pallor"
+  },
+  {
+   "id": "survival-2",
+   "like": [
+    "single-weapon-1"
+   ],
+   "why": "Wistful sorrow, soft sad smile, pained frown, stricken stare"
+  },
+  {
+   "id": "intimidation-4",
+   "like": [
+    "throwing-4",
+    "melee-unorthodox-3"
+   ],
+   "why": "Worried softness, bashful smile, reluctant frown, guilty or gulping alarm"
+  },
+  {
+   "id": "artistry-4",
+   "like": [
+    "crafting-1"
+   ],
+   "why": "Shy eyes, blushing smile, small hurt frown, timid wide eyes"
+  },
+  {
+   "id": "holy-1",
+   "like": [
+    "unarmed-4",
+    "weapon-and-shield-2"
+   ],
+   "why": "Soft smile, round-cheeked beam, heavy frown, small open-mouthed worry"
+  },
+  {
+   "id": "draconic-4",
+   "like": [
+    "nature-4",
+    "smithing-1"
+   ],
+   "why": "Drowsy calm, tender smile, slow sad frown, sleepiness broken"
+  },
+  {
+   "id": "faith-3",
+   "like": [
+    "dark-2"
+   ],
+   "why": "Kind look, warm smile, sad frown, wide worried eyes"
+  },
+  {
+   "id": "spirit-nature-2",
+   "like": [
+    "leadership-2",
+    "firearm-3"
+   ],
+   "why": "Warm look, crinkled hearty laugh, disappointed father's frown, mild alarm"
+  },
+  {
+   "id": "fire-4",
+   "like": [
+    "bow-2"
+   ],
+   "why": "Bright look, rosy beaming joy, puffed-cheek frown, round-eyed gasp"
+  },
+  {
+   "id": "leadership-5",
+   "like": [
+    "tailoring-5"
+   ],
+   "why": "Bright smile, gleeful grin, puffed-up frown, blushing fluster"
+  },
+  {
+   "id": "two-handed-graceful-4",
+   "like": [
+    "animal-handling-5"
+   ],
+   "why": "Hopeful look, relieved smile, determined strain, flushed fluster"
+  },
+  {
+   "id": "artistry-5",
+   "like": [
+    "roguery-4"
+   ],
+   "why": "Same empty-headed smile, wide grin, puzzled pout, round-mouthed surprise"
+  },
+  {
+   "id": "intimidation-7",
+   "like": [
+    "lightning-3"
+   ],
+   "why": "Proud smile, huge laugh, thunderous puffed scowl, round-eyed shock"
+  },
+  {
+   "id": "cooking-4",
+   "like": [
+    "roguery-2"
+   ],
+   "why": "Teasing half-smile, sly grin, smile gone cold, mock-wounded gasp"
+  },
+  {
+   "id": "holy-4",
+   "like": [
+    "polearm-1"
+   ],
+   "why": "Earnest calm, modest smile, stern resolve, sharply caught breath"
+  },
+  {
+   "id": "magic-unorthodox-2",
+   "like": [
+    "elemental-2",
+    "nature-3"
+   ],
+   "why": "Narrowed inspection, small satisfied smile, offended glare, brows shooting up"
+  },
+  {
+   "id": "lore-1",
+   "like": [
+    "fae-2",
+    "cooking-2",
+    "melee-natural-or-beast-2"
+   ],
+   "why": "Gruff scowl, blushing tenderness, fierce snarl, flustered scowl collapse"
+  },
+  {
+   "id": "ranged-unorthodox-3",
+   "like": [
+    "elemental-4"
+   ],
+   "why": "Challenging look, gloating triumph, gritted glare, stung disbelief"
+  },
+  {
+   "id": "animal-handling-2",
+   "like": [
+    "animal-companion-1",
+    "dual-wield-1"
+   ],
+   "why": "Still gaze, eyes barely softening, cold stare, small startle"
+  },
+  {
+   "id": "single-weapon-2",
+   "like": [
+    "throwing-2"
+   ],
+   "why": "Flat stare, one mouth corner lifting, hard focus, single blink"
+  },
+  {
+   "id": "dual-wield-2",
+   "like": [
+    "melee-natural-or-beast-4"
+   ],
+   "why": "Half-lidded calm, one-sided smile, still stare, eyes betraying surprise"
+  }
+ ],
+ "sense": [
+  {
+   "id": "roguery-4",
+   "like": [],
+   "why": "Short side-knotted hip cloth would fly open in an off-balance spin"
+  }
+ ]
+}

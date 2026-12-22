@@ -1,0 +1,193 @@
+{
+ "poses": [
+  {
+   "id": "athletics-1",
+   "like": [
+    "two-handed-heavy-1"
+   ],
+   "why": "Striding under a shoulder yoke, a round vessel swinging each end"
+  },
+  {
+   "id": "negotiation-5",
+   "like": [
+    "lore-2"
+   ],
+   "why": "Lying back over water, drink vessel on body, sleepy smile"
+  },
+  {
+   "id": "two-handed-heavy-4",
+   "like": [
+    "holy-4"
+   ],
+   "why": "Huge sideways sweep of a heavy club, smashing everything aside"
+  },
+  {
+   "id": "mining-5",
+   "like": [
+    "athletics-2"
+   ],
+   "why": "Overhead tool brought down, splitting a block, chips bursting"
+  },
+  {
+   "id": "elemental-2",
+   "like": [
+    "lore-3"
+   ],
+   "why": "One arm sweeps, glowing beasts whirl round her, calm night magic"
+  }
+ ],
+ "faces": [
+  {
+   "id": "ranged-unorthodox-4",
+   "like": [
+    "tailoring-2"
+   ],
+   "why": "Shy blush, tiny pink smile, blushing pout, round-eyed red face"
+  },
+  {
+   "id": "animal-companion-3",
+   "like": [
+    "bow-1"
+   ],
+   "why": "Level gaze, barely curved lips, still stare, silent alertness"
+  },
+  {
+   "id": "unarmed-3",
+   "like": [
+    "athletics-5"
+   ],
+   "why": "Flat stare, minimal approval, hard glare, single blink"
+  },
+  {
+   "id": "holy-3",
+   "like": [
+    "polearm-4"
+   ],
+   "why": "Soft kindness, beaming, wobbling frown, worried open mouth"
+  },
+  {
+   "id": "negotiation-5",
+   "like": [
+    "dark-3"
+   ],
+   "why": "Drowsy lids, slow mirth, tired displeasure, eyes finally open"
+  },
+  {
+   "id": "mining-3",
+   "like": [
+    "dual-wield-4"
+   ],
+   "why": "Cocky smirk, big toothy grin, bared teeth, smirk lost"
+  },
+  {
+   "id": "melee-natural-or-beast-3",
+   "like": [
+    "firearm-4"
+   ],
+   "why": "Toothy smirk, head-back laugh, toothy snarl, wild startled eyes"
+  },
+  {
+   "id": "roguery-3",
+   "like": [
+    "two-handed-graceful-4"
+   ],
+   "why": "Chin-up smirk, gloating laugh, haughty offence, open-mouthed affront"
+  },
+  {
+   "id": "nature-4",
+   "like": [
+    "lore-4"
+   ],
+   "why": "Earnest smile, bright beam, prim scolding frown, dismayed gasp"
+  },
+  {
+   "id": "fire-4",
+   "like": [
+    "weapon-and-shield-4"
+   ],
+   "why": "Bright grin, gleeful laugh, puffed-cheek fury, big gape"
+  },
+  {
+   "id": "ranged-unorthodox-3",
+   "like": [
+    "mining-2"
+   ],
+   "why": "Sun-squinting grin, carefree laugh, bold scowl, wide-eyed surprise"
+  },
+  {
+   "id": "crossbow-4",
+   "like": [
+    "two-handed-graceful-3"
+   ],
+   "why": "Half-lidded calm, slow smile, cold-eyed smile, controlled surprise"
+  },
+  {
+   "id": "melee-natural-or-beast-4",
+   "like": [
+    "alchemy-1"
+   ],
+   "why": "Lidded secret smile, quiet amusement, amber stare, poised alertness"
+  },
+  {
+   "id": "alchemy-4",
+   "like": [
+    "two-handed-graceful-2"
+   ],
+   "why": "Fixed doting gaze, lovestruck melt, wrong-eyed smile, stricken stare"
+  },
+  {
+   "id": "elemental-2",
+   "like": [
+    "tailoring-4"
+   ],
+   "why": "Cool half-smile, restrained pleasure, icy disdain, cracked poise"
+  },
+  {
+   "id": "mining-5",
+   "like": [
+    "doctor-5"
+   ],
+   "why": "Weary scowl, crooked half-smile, grim displeasure, tiredness suddenly gone"
+  },
+  {
+   "id": "intimidation-2",
+   "like": [
+    "animal-handling-3"
+   ],
+   "why": "Hard glare, reluctant softness, thunderous rage, caught-out blush"
+  },
+  {
+   "id": "lore-5",
+   "like": [
+    "polearm-1"
+   ],
+   "why": "Grand knowing smirk, exultant joy, blazing glare, theatrical gape"
+  },
+  {
+   "id": "lightning-4",
+   "like": [
+    "draconic-4"
+   ],
+   "why": "Absorbed half-smile, giddy nerdy grin, awkward scowl, huge bespectacled eyes"
+  },
+  {
+   "id": "weapon-and-shield-2",
+   "like": [
+    "unarmed-2"
+   ],
+   "why": "Knowing half-smile, rich chuckle, calm disapproval, mild blinking surprise"
+  }
+ ],
+ "sense": [
+  {
+   "id": "lore-1",
+   "like": [],
+   "why": "Cannot sight through the quadrant while facing the viewer."
+  },
+  {
+   "id": "tailoring-2",
+   "like": [],
+   "why": "Open upper-thigh tunic, no bottoms, cannot cover her sitting up high."
+  }
+ ]
+}

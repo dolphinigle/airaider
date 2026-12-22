@@ -1,0 +1,62 @@
+{
+ "poses": [
+  {
+   "id": "thrall-negotiation-2",
+   "like": [
+    "thrall-negotiation-4"
+   ],
+   "why": "Both stand immovable, dangling a small cloth sack, cold stare at viewer"
+  }
+ ],
+ "mercs": [
+  {
+   "id": "thrall-nature-1",
+   "like": [
+    "merc:spirit-nature-1"
+   ],
+   "why": "Tree borne across shoulders, small wild creatures in it, same gentle smile"
+  },
+  {
+   "id": "thrall-ranged-3",
+   "like": [
+    "merc:animal-handling-2"
+   ],
+   "why": "Same rodeo ride on a bucking mount, roped yard, showy grin"
+  }
+ ],
+ "faces": [
+  {
+   "id": "thrall-athletics-1",
+   "like": [
+    "thrall-negotiation-2"
+   ],
+   "why": "Level stare, slow blink, set jaw, ears up with mouth barely moving"
+  },
+  {
+   "id": "thrall-tailoring-3",
+   "like": [
+    "thrall-ranged-5"
+   ],
+   "why": "Level gaze, small nod, motionless anger, ears react with breath held"
+  },
+  {
+   "id": "thrall-ranged-3",
+   "like": [
+    "thrall-artistry-2"
+   ],
+   "why": "Raised brow, big showy joy, nose-high insult, grand gasp"
+  }
+ ],
+ "sense": [
+  {
+   "id": "thrall-alchemy-5",
+   "like": [],
+   "why": "Rigid bar fixes wrists apart; both hands can't close on one flask."
+  },
+  {
+   "id": "thrall-smithing-5",
+   "like": [],
+   "why": "Chained forearms and front-held tongs can't hold a huge rim behind him."
+  }
+ ]
+}

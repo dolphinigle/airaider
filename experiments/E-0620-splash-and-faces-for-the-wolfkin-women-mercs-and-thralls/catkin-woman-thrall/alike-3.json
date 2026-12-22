@@ -1,0 +1,35 @@
+{
+ "poses": [],
+ "mercs": [],
+ "faces": [
+  {
+   "id": "thrall-survival-5",
+   "like": [
+    "thrall-lore-5"
+   ],
+   "why": "Same raised brow, fanged grin, grand outrage and theatrical gasp"
+  },
+  {
+   "id": "thrall-smithing-4",
+   "like": [
+    "thrall-doctor-1"
+   ],
+   "why": "Same bright eyes, huge grin, puffed cheeks, ears shooting upright"
+  },
+  {
+   "id": "thrall-survival-1",
+   "like": [
+    "thrall-ranged-2"
+   ],
+   "why": "Same still gaze, eye-only smile, cold stare, wide pupils"
+  },
+  {
+   "id": "thrall-melee-3",
+   "like": [
+    "thrall-crafting-1"
+   ],
+   "why": "Same hostile look, crooked fierce grin, full snarl, startled glare"
+  }
+ ],
+ "sense": []
+}

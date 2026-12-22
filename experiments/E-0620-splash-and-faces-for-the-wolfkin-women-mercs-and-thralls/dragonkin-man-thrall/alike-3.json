@@ -1,0 +1,49 @@
+{
+ "poses": [],
+ "mercs": [],
+ "faces": [
+  {
+   "id": "thrall-nature-2",
+   "like": [
+    "thrall-melee-4"
+   ],
+   "why": "One-fang sneer, mocking sneer, slit glare, jeer cut short"
+  },
+  {
+   "id": "thrall-survival-3",
+   "like": [
+    "thrall-crafting-5"
+   ],
+   "why": "Heavy lids, dry flicker, wrinkled snout, lids finally up"
+  },
+  {
+   "id": "thrall-doctor-3",
+   "like": [
+    "thrall-artistry-5"
+   ],
+   "why": "Icy stare, barely warmer, cold slits, shock with mouth hidden or shut"
+  },
+  {
+   "id": "thrall-melee-2",
+   "like": [
+    "thrall-leadership-1"
+   ],
+   "why": "Level closed-mouth gaze, softened eyes, controlled sternness, barely shaken"
+  },
+  {
+   "id": "thrall-cooking-3",
+   "like": [
+    "thrall-doctor-2"
+   ],
+   "why": "Attentive readiness, big beam, troubled scowl, dropped jaw"
+  },
+  {
+   "id": "thrall-intimidation-2",
+   "like": [
+    "thrall-melee-1"
+   ],
+   "why": "Fierce glare, huge fanged mirth, full bellow, flared-nostril shock"
+  }
+ ],
+ "sense": []
+}

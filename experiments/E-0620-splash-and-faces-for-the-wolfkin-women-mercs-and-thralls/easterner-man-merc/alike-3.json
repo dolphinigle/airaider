@@ -1,0 +1,252 @@
+{
+ "poses": [
+  {
+   "id": "two-handed-heavy-4",
+   "like": [
+    "polearm-2"
+   ],
+   "why": "Huge sideways sweep of a heavy weapon, roaring through a grin"
+  },
+  {
+   "id": "two-handed-heavy-3",
+   "like": [
+    "two-handed-graceful-2"
+   ],
+   "why": "Long weapon across shoulders, lazy smile in a battle's lull"
+  },
+  {
+   "id": "firearm-4",
+   "like": [
+    "crossbow-3"
+   ],
+   "why": "Shooting sideways from a speeding ride, merry face to viewer"
+  },
+  {
+   "id": "doctor-5",
+   "like": [
+    "doctor-3"
+   ],
+   "why": "Tending a sleeping patient in a night infirmary, looking up"
+  },
+  {
+   "id": "negotiation-1",
+   "like": [
+    "mining-5"
+   ],
+   "why": "Appraiser peering at viewer through a lens, thin dry smile"
+  },
+  {
+   "id": "leadership-4",
+   "like": [
+    "negotiation-4"
+   ],
+   "why": "Cool, superior pose toying with a seal in a noble house"
+  },
+  {
+   "id": "roguery-2",
+   "like": [
+    "magic-unorthodox-4"
+   ],
+   "why": "Sweeping an arc of small painted pieces, teasing crooked smile"
+  }
+ ],
+ "faces": [
+  {
+   "id": "spirit-nature-1",
+   "like": [
+    "dual-wield-1"
+   ],
+   "why": "Calm gaze, softening eyes, silent sternness, held breath; keep dual-wield-1"
+  },
+  {
+   "id": "animal-companion-1",
+   "like": [
+    "dual-wield-1"
+   ],
+   "why": "Level gaze, warming eyes, cold stare, slight startle; keep dual-wield-1"
+  },
+  {
+   "id": "elemental-1",
+   "like": [
+    "dual-wield-1"
+   ],
+   "why": "Level gaze, gentle warmth, closed-lip sternness, held breath; keep dual-wield-1"
+  },
+  {
+   "id": "fae-3",
+   "like": [
+    "melee-natural-or-beast-4"
+   ],
+   "why": "Calm, slight half-smile, cold stare, slow surprised blink; keep melee-natural-or-beast-4"
+  },
+  {
+   "id": "dark-2",
+   "like": [
+    "nature-4"
+   ],
+   "why": "Calm warmth, tender smile, heavy frown, startled eyes; keep nature-4"
+  },
+  {
+   "id": "unarmed-4",
+   "like": [
+    "weapon-and-shield-2"
+   ],
+   "why": "Soft smile, round-cheeked beam, stern frown, mild alarm; keep weapon-and-shield-2"
+  },
+  {
+   "id": "animal-companion-2",
+   "like": [
+    "dual-wield-3"
+   ],
+   "why": "Bold grin, head-back laugh, bared teeth, open-mouthed gape; keep dual-wield-3"
+  },
+  {
+   "id": "smithing-2",
+   "like": [
+    "polearm-2"
+   ],
+   "why": "Daring grin, roaring laugh, bellow, bulging eyes, dropped jaw; keep polearm-2"
+  },
+  {
+   "id": "crafting-5",
+   "like": [
+    "dark-3"
+   ],
+   "why": "Crooked smirk, mocking laugh, sneer, smirk dropped, brows up; keep dark-3"
+  },
+  {
+   "id": "athletics-5",
+   "like": [
+    "smithing-5"
+   ],
+   "why": "Lazy daring look, cocky grin, defiance, smirk lost; keep smithing-5"
+  },
+  {
+   "id": "two-handed-heavy-3",
+   "like": [
+    "nature-2"
+   ],
+   "why": "Weary look, grudging crooked half-smile, flat scowl, raised brow; keep nature-2"
+  },
+  {
+   "id": "weapon-and-shield-3",
+   "like": [
+    "animal-companion-4"
+   ],
+   "why": "Flat look, thin smirk, cold stare, narrowed eyes; keep animal-companion-4"
+  },
+  {
+   "id": "smithing-3",
+   "like": [
+    "bow-1"
+   ],
+   "why": "Cool look, slight nod, icy stare, parted lips; keep bow-1"
+  },
+  {
+   "id": "cooking-3",
+   "like": [
+    "firearm-2"
+   ],
+   "why": "Appraising look, tiny nod, pinched lips, scandalised stiffness; keep firearm-2"
+  },
+  {
+   "id": "mining-1",
+   "like": [
+    "bow-4"
+   ],
+   "why": "Sombre look, weary smile, clenched jaw, haunted eyes; keep bow-4"
+  },
+  {
+   "id": "blood-3",
+   "like": [
+    "bow-4"
+   ],
+   "why": "Grim watchfulness, faint smile, low glare, stricken stare; keep bow-4"
+  },
+  {
+   "id": "alchemy-1",
+   "like": [
+    "leadership-2"
+   ],
+   "why": "Caring look, cosy smile, parental scolding, worried brows; keep leadership-2"
+  },
+  {
+   "id": "ranged-unorthodox-2",
+   "like": [
+    "leadership-2"
+   ],
+   "why": "Fatherly look, crinkled smile, father's scolding, parental worry; keep leadership-2"
+  },
+  {
+   "id": "melee-natural-or-beast-2",
+   "like": [
+    "cooking-2"
+   ],
+   "why": "Gentle-eyed scowl, blushing gruffness, fierce scowl, flustered freeze; keep cooking-2"
+  },
+  {
+   "id": "fae-2",
+   "like": [
+    "cooking-2"
+   ],
+   "why": "Soft-eyed frown, shy blush, thunderous scowl, frozen stare; keep cooking-2"
+  },
+  {
+   "id": "mining-4",
+   "like": [
+    "bow-2"
+   ],
+   "why": "Bright look, rosy or dusty grin, pout, round-eyed awe; keep bow-2"
+  },
+  {
+   "id": "athletics-2",
+   "like": [
+    "bow-2"
+   ],
+   "why": "Bright eagerness, huge grin, childish pout, dropped jaw; keep bow-2"
+  },
+  {
+   "id": "artistry-1",
+   "like": [
+    "single-weapon-3"
+   ],
+   "why": "Unreadable calm, slight smile, cold thin lips, parted lips; keep single-weapon-3"
+  },
+  {
+   "id": "doctor-1",
+   "like": [
+    "intimidation-2"
+   ],
+   "why": "Serene knowing look, faint smile, quiet gravity, one brow; keep intimidation-2"
+  },
+  {
+   "id": "two-handed-graceful-2",
+   "like": [
+    "fire-1"
+   ],
+   "why": "Lowered gaze, flattered smile, haughty offence, affronted eyes; keep fire-1"
+  },
+  {
+   "id": "spirit-unorthodox-2",
+   "like": [
+    "frost-1"
+   ],
+   "why": "Unblinking stare, rapt smile, blazing snarl, ecstatic awe; keep frost-1"
+  },
+  {
+   "id": "elemental-2",
+   "like": [
+    "nature-3"
+   ],
+   "why": "Narrowed focus, satisfied smile, offended glare, brows-up gape; keep nature-3"
+  },
+  {
+   "id": "tailoring-4",
+   "like": [
+    "unarmed-2"
+   ],
+   "why": "Sleepy look, lazy smile, groggy displeasure, one eye opening; keep unarmed-2"
+  }
+ ],
+ "sense": []
+}

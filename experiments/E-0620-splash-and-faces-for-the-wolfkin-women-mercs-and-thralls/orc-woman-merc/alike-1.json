@@ -1,0 +1,387 @@
+{
+ "poses": [
+  {
+   "id": "melee-natural-or-beast-4",
+   "like": [
+    "draconic-4"
+   ],
+   "why": "Fist bursts through wall, fiery beast spirit surging behind"
+  },
+  {
+   "id": "elemental-1",
+   "like": [
+    "elemental-2"
+   ],
+   "why": "Arms flung wide, fire, water or frost, and stone whirling round"
+  },
+  {
+   "id": "lore-1",
+   "like": [
+    "leadership-2"
+   ],
+   "why": "Slim stick levelled straight at viewer, case carried, measuring look"
+  },
+  {
+   "id": "two-handed-heavy-3",
+   "like": [
+    "smithing-3",
+    "mining-1"
+   ],
+   "why": "Sideways hammer swing smashes a standing target, cold face"
+  },
+  {
+   "id": "two-handed-graceful-3",
+   "like": [
+    "holy-3",
+    "single-weapon-3"
+   ],
+   "why": "Deep lunge, straight slim blade thrust out, face to viewer"
+  },
+  {
+   "id": "negotiation-3",
+   "like": [
+    "negotiation-1"
+   ],
+   "why": "Brass scales held up to viewer, goods in the pans"
+  },
+  {
+   "id": "firearm-2",
+   "like": [
+    "holy-2"
+   ],
+   "why": "Weapon at shoulder, hand graciously extended, regal air"
+  },
+  {
+   "id": "crafting-3",
+   "like": [
+    "crafting-1"
+   ],
+   "why": "Astride a timber, chopping tool biting, wood chips bursting"
+  },
+  {
+   "id": "crafting-2",
+   "like": [
+    "crafting-4"
+   ],
+   "why": "Long blade drawn through wood, curling shavings, smile, sunny workshop"
+  },
+  {
+   "id": "tailoring-2",
+   "like": [
+    "firearm-1"
+   ],
+   "why": "Swinging on a ship's rope mid-air, grinning at viewer"
+  },
+  {
+   "id": "dark-2",
+   "like": [
+    "doctor-2"
+   ],
+   "why": "Flings a huge billowing sheet out over beds"
+  },
+  {
+   "id": "survival-4",
+   "like": [
+    "frost-3"
+   ],
+   "why": "Pole rammed into ground, water or ice bursting up, grim"
+  },
+  {
+   "id": "roguery-5",
+   "like": [
+    "negotiation-5"
+   ],
+   "why": "On her front amid spilled riches, showing round trinket, delighted"
+  }
+ ],
+ "faces": [
+  {
+   "id": "bow-4",
+   "like": [
+    "single-weapon-2"
+   ],
+   "why": "Blushing grump, bitten-back smile, red tusky scowl, burning blush"
+  },
+  {
+   "id": "frost-1",
+   "like": [
+    "single-weapon-2"
+   ],
+   "why": "Cross look, bitten-back smile, red-faced snarl, burning blush"
+  },
+  {
+   "id": "negotiation-2",
+   "like": [
+    "single-weapon-2"
+   ],
+   "why": "Sideways scowl, suppressed pink-cheeked smile, glare, stammering blush"
+  },
+  {
+   "id": "roguery-2",
+   "like": [
+    "single-weapon-2"
+   ],
+   "why": "Grumpy frown, suppressed smile, hot-cheeked glare, scarlet stammer"
+  },
+  {
+   "id": "single-weapon-4",
+   "like": [
+    "ranged-unorthodox-3"
+   ],
+   "why": "Flat stare, one lip corner up, icy stare, single slow blink"
+  },
+  {
+   "id": "weapon-and-shield-1",
+   "like": [
+    "ranged-unorthodox-3"
+   ],
+   "why": "Blank stare, one lip corner up, narrowed eyes, slow blink"
+  },
+  {
+   "id": "bow-3",
+   "like": [
+    "cooking-2"
+   ],
+   "why": "Blank gaze, barely softened eyes, cold stare, one slow blink"
+  },
+  {
+   "id": "two-handed-heavy-3",
+   "like": [
+    "cooking-2"
+   ],
+   "why": "Unreadable gaze, faintest softening, frosty stare, slow startled blink"
+  },
+  {
+   "id": "intimidation-6",
+   "like": [
+    "dual-wield-4"
+   ],
+   "why": "Level gaze, restrained smile, lowered brows, still face with widened eyes"
+  },
+  {
+   "id": "nature-1",
+   "like": [
+    "artistry-3"
+   ],
+   "why": "Composed gaze, softening eyes, stony stare, slow blink with raised brows"
+  },
+  {
+   "id": "faith-1",
+   "like": [
+    "draconic-2"
+   ],
+   "why": "Grim look, softened eyes, hard stare, stricken held breath"
+  },
+  {
+   "id": "doctor-2",
+   "like": [
+    "cooking-4"
+   ],
+   "why": "Stern raised brow, approving nod, withering glare, stiff disapproving shock"
+  },
+  {
+   "id": "crossbow-3",
+   "like": [
+    "smithing-3"
+   ],
+   "why": "Cool stare, single approving nod, tight fury, stiff raised brows"
+  },
+  {
+   "id": "frost-3",
+   "like": [
+    "polearm-1"
+   ],
+   "why": "Weary stare, faint sad smile, hard glare, haunted shock"
+  },
+  {
+   "id": "firearm-4",
+   "like": [
+    "fire-3"
+   ],
+   "why": "Bouncing grin, whooping laugh, puffed cheeks, delighted wide-eyed gape"
+  },
+  {
+   "id": "dual-wield-3",
+   "like": [
+    "fire-3"
+   ],
+   "why": "Bright grin, huge open laugh, puffed cheeks, delighted wide-eyed gasp"
+  },
+  {
+   "id": "fae-1",
+   "like": [
+    "fire-3"
+   ],
+   "why": "Eager grin, wide beam, puffed cheeks, delighted round-eyed gasp"
+  },
+  {
+   "id": "holy-1",
+   "like": [
+    "fire-3"
+   ],
+   "why": "Bright smile, huge open smile, puffed cheeks, delighted gasp"
+  },
+  {
+   "id": "polearm-3",
+   "like": [
+    "smithing-2"
+   ],
+   "why": "Dreamy wandering gaze, full beam, puzzled pout, blinking 'oh'"
+  },
+  {
+   "id": "lightning-4",
+   "like": [
+    "animal-companion-1"
+   ],
+   "why": "Dreamy smile, blissful beam, wobbly pout, small open-mouthed wonder"
+  },
+  {
+   "id": "bow-2",
+   "like": [
+    "melee-natural-or-beast-3"
+   ],
+   "why": "Smug smirk, gloating grin, spoiled pout, offended gape"
+  },
+  {
+   "id": "smithing-5",
+   "like": [
+    "lightning-3"
+   ],
+   "why": "Smug smirk, nose-up gloating grin, sneer, insulted shock"
+  },
+  {
+   "id": "two-handed-heavy-2",
+   "like": [
+    "animal-handling-4"
+   ],
+   "why": "Gentle look, rosy smile, soft sorrowful frown, worried parted lips"
+  },
+  {
+   "id": "intimidation-7",
+   "like": [
+    "animal-handling-4"
+   ],
+   "why": "Tender look, crinkle-eyed smile, disappointed frown, worried concern"
+  },
+  {
+   "id": "frost-2",
+   "like": [
+    "dark-3"
+   ],
+   "why": "Lowered blushing eyes, tiny smile, hurt pout, deep blush"
+  },
+  {
+   "id": "athletics-3",
+   "like": [
+    "elemental-2"
+   ],
+   "why": "Radiant poise, dazzling smile, flashing glare, dramatic open-mouthed shock"
+  },
+  {
+   "id": "alchemy-3",
+   "like": [
+    "intimidation-5"
+   ],
+   "why": "Warm look, soft teasing smile, sweet-but-chilly anger, amused gasp"
+  },
+  {
+   "id": "melee-unorthodox-4",
+   "like": [
+    "intimidation-5"
+   ],
+   "why": "Warm gaze, teasing smile, sweet smile with cold eyes, amused surprise"
+  },
+  {
+   "id": "lore-5",
+   "like": [
+    "fae-2"
+   ],
+   "why": "Lowered-lid look, slow secret smile, warning stare, lashes lifted, lips parted"
+  },
+  {
+   "id": "animal-companion-3",
+   "like": [
+    "spirit-unorthodox-3"
+   ],
+   "why": "Half-lidded look, slow smile, cold-eyed smile, smile vanishing"
+  },
+  {
+   "id": "elemental-1",
+   "like": [
+    "magic-unorthodox-1"
+   ],
+   "why": "Imperious stare, grand triumph, thunderous rage, dignity lost, mouth open"
+  },
+  {
+   "id": "animal-handling-2",
+   "like": [
+    "single-weapon-1"
+   ],
+   "why": "Daring grin, roaring laugh, fiery glare, loud gape, brows flying"
+  },
+  {
+   "id": "melee-natural-or-beast-4",
+   "like": [
+    "single-weapon-1"
+   ],
+   "why": "Fierce grin, joyful roar, burning-eyed snarl, gaping with brows high"
+  },
+  {
+   "id": "survival-2",
+   "like": [
+    "ranged-unorthodox-2"
+   ],
+   "why": "Drowsy look, lazy smile, sleepy grumpiness, one eye open"
+  },
+  {
+   "id": "leadership-5",
+   "like": [
+    "two-handed-graceful-2"
+   ],
+   "why": "Sleepy half-smile, slow contentment, one unamused eye, finally awake"
+  },
+  {
+   "id": "firearm-2",
+   "like": [
+    "alchemy-4"
+   ],
+   "why": "Lifted chin, gracious smile, icy disdain, refined lips parted"
+  },
+  {
+   "id": "melee-unorthodox-2",
+   "like": [
+    "fae-3"
+   ],
+   "why": "Worried smile, blushing beam, wobbly pout, squeaking with drooped ears"
+  },
+  {
+   "id": "animal-companion-4",
+   "like": [
+    "fae-3"
+   ],
+   "why": "Worried smile, flushed relief, puffed wobbly scowl, squeaking panic"
+  }
+ ],
+ "sense": [
+  {
+   "id": "single-weapon-3",
+   "like": [],
+   "why": "Slim mid-calf skirt has no slit, so she cannot lunge"
+  },
+  {
+   "id": "crafting-1",
+   "like": [],
+   "why": "Kneeling astride a narrow ladder rail is unclear, especially in heavy skirts"
+  },
+  {
+   "id": "crafting-3",
+   "like": [],
+   "why": "Close ankle-length coat-dress, split only behind, cannot straddle a huge post"
+  },
+  {
+   "id": "melee-unorthodox-4",
+   "like": [],
+   "why": "Shouldered ladle would spill hot oil; oil doesn't belong at a bath"
+  }
+ ]
+}

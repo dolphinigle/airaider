@@ -1,0 +1,184 @@
+{
+ "poses": [
+  {
+   "id": "two-handed-graceful-2",
+   "like": [
+    "two-handed-graceful-3"
+   ],
+   "why": "Smiling whirl, long blade drawing a full circle around her"
+  },
+  {
+   "id": "roguery-4",
+   "like": [
+    "lightning-4"
+   ],
+   "why": "One hand offered, slim rod behind her back, faint knowing smile"
+  }
+ ],
+ "faces": [
+  {
+   "id": "elemental-2",
+   "like": [
+    "bow-2"
+   ],
+   "why": "Level look, softened eyes, icy stare, one slow blink"
+  },
+  {
+   "id": "polearm-4",
+   "like": [
+    "firearm-4"
+   ],
+   "why": "Measuring stare, one lifted mouth corner, cold narrow calm, minimal shock"
+  },
+  {
+   "id": "smithing-3",
+   "like": [
+    "single-weapon-4"
+   ],
+   "why": "Unreadable gaze, slow approving nod, narrowed gold eyes, stiff surprise"
+  },
+  {
+   "id": "crafting-4",
+   "like": [
+    "dark-1"
+   ],
+   "why": "Unreadable gaze, faintest smile, shadowy glare, quiet widening surprise"
+  },
+  {
+   "id": "crossbow-3",
+   "like": [
+    "crafting-2"
+   ],
+   "why": "Gentle sorrow, small wet-eyed smile, quiet hurt, wounded shock"
+  },
+  {
+   "id": "survival-2",
+   "like": [
+    "doctor-5"
+   ],
+   "why": "Still gaze, warmth in eyes, stern stare, held breath"
+  },
+  {
+   "id": "negotiation-3",
+   "like": [
+    "faith-4"
+   ],
+   "why": "Set-jawed stare, dry half-grin, teeth-showing glare, braced shock"
+  },
+  {
+   "id": "tailoring-1",
+   "like": [
+    "alchemy-2"
+   ],
+   "why": "Smug look, gloating grin, spoiled pout, vain gasp"
+  },
+  {
+   "id": "roguery-3",
+   "like": [
+    "lightning-2"
+   ],
+   "why": "Lifted chin, gracious smile, haughty glare, scandalised composure"
+  },
+  {
+   "id": "magic-unorthodox-2",
+   "like": [
+    "lightning-3"
+   ],
+   "why": "Worried look, blushing hopeful smile, wobbly pout, panicked shock"
+  },
+  {
+   "id": "dual-wield-1",
+   "like": [
+    "lightning-1"
+   ],
+   "why": "Cocky smirk, huge fanged grin, snarl, fangs-out shock"
+  },
+  {
+   "id": "frost-1",
+   "like": [
+    "animal-companion-3"
+   ],
+   "why": "Lofty pose, triumphant joy, theatrical glare, pose broken"
+  },
+  {
+   "id": "melee-unorthodox-2",
+   "like": [
+    "nature-5"
+   ],
+   "why": "Absorbed look, eager smile, spectacled sulk, slipping spectacles"
+  },
+  {
+   "id": "firearm-3",
+   "like": [
+    "crossbow-4"
+   ],
+   "why": "Bright-eyed, huge open grin, loud scowl, dropped jaw"
+  },
+  {
+   "id": "holy-4",
+   "like": [
+    "bow-4"
+   ],
+   "why": "Attentive look, earnest smile, round-cheeked frown, ears-up surprise"
+  },
+  {
+   "id": "cooking-3",
+   "like": [
+    "smithing-1"
+   ],
+   "why": "Easy grin, broad laugh, jaw-out frown, comic surprise"
+  },
+  {
+   "id": "intimidation-2",
+   "like": [
+    "faith-1"
+   ],
+   "why": "Knowing half-smile, warm smile, motherly warning, raised-brow fading smile"
+  },
+  {
+   "id": "tailoring-3",
+   "like": [
+    "animal-handling-3"
+   ],
+   "why": "Mild calm, warm smile, gentle scolding, hushed shock"
+  },
+  {
+   "id": "fire-2",
+   "like": [
+    "spirit-unorthodox-4"
+   ],
+   "why": "Poised look, dazzling stage smile, proud glare, theatrical gasp"
+  },
+  {
+   "id": "alchemy-4",
+   "like": [
+    "spirit-unorthodox-4"
+   ],
+   "why": "Poised, same curtain-call smile, diva glare, open-mouthed stage shock"
+  },
+  {
+   "id": "cooking-4",
+   "like": [
+    "spirit-unorthodox-4"
+   ],
+   "why": "Poised glamour, dazzling smile, diva's glare, glossy open-mouthed gasp"
+  }
+ ],
+ "sense": [
+  {
+   "id": "blood-4",
+   "like": [],
+   "why": "Mid-thigh kilt, no shorts: sitting on a heap would expose her."
+  },
+  {
+   "id": "melee-unorthodox-4",
+   "like": [],
+   "why": "Full knee-length skirt, nothing underneath, flies up in high leap."
+  },
+  {
+   "id": "nature-4",
+   "like": [],
+   "why": "Straw hives have no wooden frames to lift out."
+  }
+ ]
+}

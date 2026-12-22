@@ -1,0 +1,174 @@
+{
+ "poses": [
+  {
+   "id": "thrall-lore-3",
+   "like": [
+    "thrall-lore-2"
+   ],
+   "why": "Seated in cell straw, sharing a story with rapt listeners, smiling softly"
+  },
+  {
+   "id": "thrall-animal-handling-1",
+   "like": [
+    "thrall-nature-2"
+   ],
+   "why": "Wistful profile leaning at bars, gazing at a far horizon"
+  },
+  {
+   "id": "thrall-roguery-2",
+   "like": [
+    "thrall-alchemy-3"
+   ],
+   "why": "Spinning and singing in a steamy workroom while captives clap"
+  },
+  {
+   "id": "thrall-artistry-3",
+   "like": [
+    "thrall-smithing-4"
+   ],
+   "why": "Curled shyly in barred window, small metal handiwork, little bird"
+  }
+ ],
+ "mercs": [
+  {
+   "id": "thrall-magic-2",
+   "like": [
+    "merc:single-weapon-3"
+   ],
+   "why": "laughing high leap over a steel loop sweeping beneath her"
+  },
+  {
+   "id": "thrall-artistry-4",
+   "like": [
+    "merc:melee-unorthodox-1"
+   ],
+   "why": "soaring dancer's leap at night, small paired props in both hands"
+  },
+  {
+   "id": "thrall-athletics-4",
+   "like": [
+    "merc:doctor-4"
+   ],
+   "why": "stumbling forward, load spilling everywhere, worried eyes on the falling things"
+  },
+  {
+   "id": "thrall-cooking-4",
+   "like": [
+    "merc:animal-handling-4"
+   ],
+   "why": "teasingly holds a treat high above eager beggars' reach"
+  },
+  {
+   "id": "thrall-smithing-4",
+   "like": [
+    "merc:crafting-1"
+   ],
+   "why": "quietly twisting strands by hand, blushing, eyes lowered to her work"
+  }
+ ],
+ "faces": [
+  {
+   "id": "thrall-tailoring-1",
+   "like": [
+    "thrall-intimidation-5"
+   ],
+   "why": "Heavy-lidded slow smile, velvet smile, cold-eyed smile, lips barely parting"
+  },
+  {
+   "id": "thrall-smithing-2",
+   "like": [
+    "thrall-roguery-1"
+   ],
+   "why": "Half-lidded smile, quiet laugh, smile cooling to stare, one brow up"
+  },
+  {
+   "id": "thrall-nature-1",
+   "like": [
+    "thrall-doctor-3"
+   ],
+   "why": "Knowing smile, warm crinkled laugh, motherly frown, mild amused surprise"
+  },
+  {
+   "id": "thrall-nature-2",
+   "like": [
+    "thrall-animal-handling-1"
+   ],
+   "why": "Faraway parted lips, sad-eyed smile, hurt look, roused from dreaming"
+  },
+  {
+   "id": "thrall-lore-1",
+   "like": [
+    "thrall-artistry-3"
+   ],
+   "why": "Sideways glance, blushing smile, trembling hurt mouth, shy held breath"
+  },
+  {
+   "id": "thrall-roguery-2",
+   "like": [
+    "thrall-crafting-4"
+   ],
+   "why": "Posed smile, grand grin, nostril-flared glare, gasp with eyes to heaven"
+  },
+  {
+   "id": "thrall-crafting-2",
+   "like": [
+    "thrall-spirit-1"
+   ],
+   "why": "Soft-eyed smile, glowing cheeks, hurt brave frown, small worried gasp"
+  },
+  {
+   "id": "thrall-alchemy-2",
+   "like": [
+    "thrall-melee-5"
+   ],
+   "why": "Defiant stare, proud sneer, brows slammed down, eyes flaring"
+  },
+  {
+   "id": "thrall-athletics-1",
+   "like": [
+    "thrall-doctor-4"
+   ],
+   "why": "Hard scowl, grudging smile, bared teeth, glare broken open-mouthed"
+  },
+  {
+   "id": "thrall-spirit-2",
+   "like": [
+    "thrall-melee-1"
+   ],
+   "why": "Firm level gaze, small warm smile, set jaw, steady-eyed surprise"
+  },
+  {
+   "id": "thrall-leadership-5",
+   "like": [
+    "thrall-negotiation-4"
+   ],
+   "why": "Ready smile, big crinkled laugh, mock anger, merry rounded mouth"
+  },
+  {
+   "id": "thrall-mining-2",
+   "like": [
+    "thrall-cooking-4"
+   ],
+   "why": "Smug sidelong look, preening smile, cutting eyes, scandalised open mouth"
+  },
+  {
+   "id": "thrall-tailoring-4",
+   "like": [
+    "thrall-melee-4"
+   ],
+   "why": "Half-closed lazy smile, sleepy grin, weary annoyance, eyes finally opening"
+  }
+ ],
+ "sense": [
+  {
+   "id": "thrall-intimidation-2",
+   "like": [],
+   "why": "Upper arms chained to torso; cannot drive staff down across knee."
+  },
+  {
+   "id": "thrall-lore-3",
+   "like": [],
+   "why": "Narrow ankle-length robe cannot cover her sitting cross-legged."
+  }
+ ]
+}
