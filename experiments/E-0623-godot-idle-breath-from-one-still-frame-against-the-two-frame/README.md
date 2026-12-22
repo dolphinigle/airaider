@@ -3,7 +3,7 @@ id: E-0623
 title: Godot idle breath from one still frame against the two-frame swap
 date: 2026-12-22
 status: running           # planned | running | done | abandoned
-type: sim                 # sim | playtest | lab | judge | research
+type: lab                 # sim | playtest | lab | judge | research
 question: Can Godot make a unit breathe well enough from idle A alone, so that the v6 sheet no longer needs a drawn idle B?
 verdict:                  # one line, filled in when done: the answer
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
@@ -12,7 +12,7 @@ commit:                   # the commit or tag of the code it ran on, if any
 
 ## Question
 
-The designer would like a "sad" frame on the v6 sprite sheet, with no fourth row, and the wind-up stays for the blade trails; so idle B is the only cell that could be freed (unit-art.md section 8). The designer: "ok spawn a subagent to demo the godot idle sprite stretching, i wanna look if it looks good first". If the breath from one frame looks as good as the two drawn frames, or better, idle B can go; if it looks cheap, idle B stays and rest serves for sad.
+The v6 sprite sheet has no free cell for a "sad" pose. If one still idle frame, moved by Godot, looks alive enough, the drawn second idle frame (idle B) can go. The designer judges by eye, from three versions side by side; what would keep idle B is the one-picture versions looking dead, rubbery or worse than today's swap. Follows FT-091 options 1 and 2 (no finding speaks for or against it yet).
 
 ## Setup
 

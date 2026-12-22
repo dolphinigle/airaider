@@ -9,6 +9,8 @@ from full import base, tale, told, VARY, D, SPRITES, join
 from trigger_check import check as triggers
 GOODS = {g['name'] for g in json.load(open('../../v5/src/engine/data/ledger.json'))['goods']} | {'gold'}
 KEYS = ('n', 'star', 'size', 'side', 'needs', 'title', 'text', 'effect', 'concept', 'sprites', 'mood')
+GIANT = re.compile(r"\bgiants\b|\bgiantess|\b(frost|fire|stone|sleeping) giant\b|\bgiant(?=[.,;:!?'’]|\s+(who|that|was|is|had|has|sat|sits|came|ran|from|in|on|at|and|with|of|to|as)\b)", re.I)  # the being, not the size (D-1103 point 2052)
+
 def code(e, s, titles):
     if e['effect'] in ('none', None): e['effect'] = ''
     if s['kind'] == 'small': e['effect'] = e['side'] = ''
@@ -17,6 +19,7 @@ def code(e, s, titles):
     if not 15 <= w <= 40: o.append(f'the text is {w} words; 15 to 36 wanted')
     if not 9 <= len(e['concept'].split()) <= 26: o.append('the concept is not 10 to 20 words')
     if m := re.search(r'\d|\b(child|children|kids?|boys?|girls?|baby|babies|Morale|Terror|XP|prestige|favour|favor|lootbox|dwar\w+|gnomes?)\b', x + ' ' + e['title'], re.I): o.append(f'the word "{m[0]}" may not stand in the title or the text')
+    if GIANT.search(e['title'] + '. ' + x + ' ' + e['concept']): o.append('there are no giants in this world (giant rats are fine): tell it with a dragon, a god, a spirit or a great beast')
     if not 2 <= len(e['title'].split()) <= 6: o.append('the title is not two to five words')
     if set(e['sprites'].values()) - set(SPRITES): o.append('a sprite that is not on the list')
     if cast and set(e['sprites']) != cast or not cast and set(e['sprites']) - {'all'}: o.append('the sprites do not name the same units as the text')

@@ -86,12 +86,13 @@ The designer agreed this on 2026-12-22 (point 2029), after a plain sale to a pro
 | 2★ | every four weeks | 6% | **Out of the ordinary.** People talk about it at supper: a good sale to an unusual buyer, a fight in the yard, a day's work ruined, a stranger with a strange request |
 | 3★ | every eight weeks | 12% | **A real adventure or a real loss.** People talk about it for weeks: a cart lost in a river, a bidding war at the market, a merc who goes back into a burning house, bandits outwitted |
 | 4★ | every four months | 25% | **Rare and huge.** Something most companies never see: two kings make peace in our hall, a phoenix rests on our tower, ghosts whom no armour stops, a queen wears our necklace |
-| 5★ | every eight months | 50% | **The biggest thing of the year,** told for the rest of their lives: a giant, a dragon, a god, a city saved, a disaster over the whole land |
+| 5★ | every eight months | 50% | **The biggest thing of the year,** told for the rest of their lives: a dragon, a god, a city saved, a disaster over the whole land |
 
 - **The idea first, then its star.** Think of the event, then ask how big it is, and give it the star of the table. Never think up a big reward to reach a star, and never stretch a small story.
 - **The story earns the star, never the reward.** Test: cover the sentence with the reward. What is left is the size of the event. Selling goods to somebody too proud to buy from an enemy is a good sale, 2★, and "we earned a fortune" does not make it 5★.
 - **Then the effect is as big as the star,** in the words too: a few coins or a little beer at 1★, a good price at 2★, a great deal at 3★; a fortune belongs to 4★ and 5★ alone.
 - **4★ and 5★ need something truly big in the story itself:** a creature of legend, a ruler, a war, a disaster, a wonder.
+- **There are no giants in this world** (the designer, 2026-12-23: "giants dont exist in our game"). For something huge and alive use a dragon, a god, a spirit or a great beast. An animal or a plant may still be giant (giant rats).
 - **Every star is as good an answer as any other.** Most of a year is 1★ and 2★, and a small event that is well told is what the game lives on.
 - **Sometimes the star is given,** because the game fixes it (a building's step, a job's ordinary and bigger days, the raids). Then find a story of that size.
 

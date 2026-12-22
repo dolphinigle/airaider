@@ -5,7 +5,7 @@ E = {e['n']: e for e in map(json.loads, open('table/p100/five.jsonl'))}; W = {s[
 FIX = {
  6: dict(text='A great block of stone lay outside the gate, too heavy to move. {B}, a clever thrall, laid round logs under it. Then {A}, the strongest thrall, pushed it into our store alone.', effect='+ stone'),
  23: dict(sprites={'A': 'surprised'}), 26: dict(sprites={'A': 'talk'}), 40: dict(sprites={'A': 'rest'}),
- 32: dict(effect='- a huge amount of water; everybody works less this week', sprites={'all': 'work'}),
+ 32: dict(title='A Dragon in the River', text='A dragon as big as a hill has lain down in the great river to sleep, and its body holds back the water. Every mill and field below is dry. We have to carry our water from far away.', concept='A dragon as big as a hill sleeps across a great river while the riverbed below it lies dry and cracked', effect='- a huge amount of water; everybody works less this week', sprites={'all': 'work'}),
  34: dict(effect='- a huge amount of medicines'),
  50: dict(text='The Northern Jarldom and the Eastern Empire trade together from this week. The whole eastern court ordered northern furs, far more than the north had. The Jarldom hired our mercs to hunt for the rest, and paid very well.', effect='+ a lot of gold'),
  52: dict(text='One of our mercs bought a crate of fruit from a Southern Isles trader and found a secret letter to the Orc Horde at the bottom. The trader snatched it all back and ran, with the money too.', sprites={'all': 'surprised'}),
@@ -27,6 +27,6 @@ a, b = told('five'); old = {e['title'].lower() for e in a + b}
 for e in E.values():
     if o := K.code(e, W[e['n']], old): print(e['n'], e['title'], o)
 for e in map(json.loads, open('table/p100/ones-final.jsonl')):  # two of the 342 fame events, the one kind the dealer leaves out
-    if e['cat'] == 'We become more famous': E[e['n'] + 86] = dict(e, n=e['n'] + 86)
+    if e['cat'] == 'We become more famous': E[e['n'] + 86] = dict(e, n=e['n'] + 86, **({'title': 'Peace with the Ice Dragon', 'text': 'An ice dragon wanted peace with the people who matter in these mountains. That includes us now, so she flew down and sat outside our gate to talk. We agreed, and she sealed the peace with a relic.', 'concept': 'A huge ice dragon sits politely in the snow outside our gate and talks peace with the captain.'} if 'Frost Giant' in e['title'] else {}))
 open('table/p100/five-final.jsonl', 'w').write(''.join(json.dumps(E[n], ensure_ascii=False) + '\n' for n in sorted(E)))
 d = [e for e in E.values() if e['kind'] == 'drawn']; print(len(E), len({(e['kind'], e['cat']) for e in E.values()}), 'categories; drawn stars', sorted(collections.Counter(e['star'] for e in d).items()), collections.Counter(e['side'] for e in d), 'no trigger:', [e['title'] for e in d if not e['needs']])
