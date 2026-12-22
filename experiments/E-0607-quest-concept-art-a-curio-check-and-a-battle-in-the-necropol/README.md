@@ -75,9 +75,21 @@ Two zero-context Opus readers before drawing: the shield order, forge and axe le
 
 Finals: [curio-work-5](samples/curio-work-5.jpg) (Q16b), [curio-rest-5](samples/curio-rest-5.jpg) (Q17), [melee-rain-5](samples/melee-rain-5.jpg) (Q18b). Page tab "Round 5", with round 4's attack-frame curio beside them.
 
+### Round 6: every curio at a glance; a second quest in fog (pt 1929)
+
+The designer on round 5: the trade curio should be a curio of that trade (a half-finished weapon, a forge); the attack curio was unclear; a rest curio should be a camp; "we want it to be obvious what they were doing"; a second quest beside the crypt, with another weather such as fog. `make-r6.py` composes seven prompts from round 4-5's blocks (G sheets, no foreground, adult face cues, round effects, no lettering), using curios from `locations.json` where they read plainly:
+- **The crypt** (clear dusk, the same squad): Q19 attack frames, a rusted knight stirring on a tomb bench shot in the eye by the catfolk (the Lurker's Ranged act); Q20 work frames, the tomb-smiths' forge with a half-finished bronze blade on the anvil, the orc; Q21 rest frames on all, a gravediggers' camp.
+- **The robbers' woods** (Wilderness x Bandits, fog; a new squad: a wolfkin glaive fighter, an elf fire mage, a Southern human carpenter): Q22 attack, the felled-tree barricade (its Melee act); Q23 work, the plunder cart's wheel (its Crafting act, drawn as a four-wheeled wagon); Q24 rest, the charcoal burner's camp; Q25 a fight, the elf's fire burst on the bandit brute.
+
+Two zero-context Opus readers: a two-wheeled cart given front and back wheels, the carpenter's shield in two places, the barricade's "knocked askew" trunk and the lean-to poles (crosses), tongs under a hammer, a mace across the knight's knees, the brute's face hidden by his arm and the fire, girlish seated poses, garbled "bare a muddy forest track"; all folded in.
+
+- **Reads (Haiku):** every woman an adult in all seven (the crypt camp's catfolk confirmed human-skinned); no text; "obvious what they are doing" 7-8 of 10. Faults: Q22 read as "a wolf chopping logs"; near-crosses from Q21's two shovels, Q24's shelter poles and Q23's bale straps; Q25's brute 0.95 x the wolfkin. Redrawn whole: **Q21b, Q22b** (a wall of trunks a head taller than the wolfkin, the ruts running into it and on beyond: 9/10), **Q23b, Q24b** (casks and sacks; a bedroll under an oak), all clean, 8-9/10. The brute: "half again" gave 0.95 x, "the tallest figure, half again" 0.9 x, head tops pinned to frame heights (**Q25c**) 1.07 x: the model keeps the figures near one height, and the game scales its sprites anyway.
+
+Finals: crypt [curio-attack-6a](samples/curio-attack-6a.jpg) (Q19), [curio-work-6a](samples/curio-work-6a.jpg) (Q20), [curio-rest-6a](samples/curio-rest-6a.jpg) (Q21b); woods [curio-attack-6b](samples/curio-attack-6b.jpg) (Q22b), [curio-work-6b](samples/curio-work-6b.jpg) (Q23b), [curio-rest-6b](samples/curio-rest-6b.jpg) (Q24b), [magic-6b](samples/magic-6b.jpg) (Q25c). Page tabs "Round 6: quest 1, the crypt" (with round 4's melee and round 5's rain beside) and "Round 6: quest 2, the robbers' woods".
+
 ## Verdict
 
-Round 5 shown to the designer; waiting for the verdict.
+Round 6 shown to the designer; waiting for the verdict.
 
 ## Next
 
