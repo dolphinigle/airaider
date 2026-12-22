@@ -1,0 +1,142 @@
+{
+ "poses": [
+  {
+   "id": "athletics-4",
+   "like": [
+    "frost-4"
+   ],
+   "why": "Both brace bodily against falling rock; strength suits the athlete best."
+  },
+  {
+   "id": "lightning-3",
+   "like": [
+    "fire-3"
+   ],
+   "why": "Both airborne magic kicks, grinning; ankle bands make the kick hers."
+  },
+  {
+   "id": "smithing-1",
+   "like": [
+    "smithing-3"
+   ],
+   "why": "Both hammer metal on anvil, sparks flying, mouth open; forge suits smithing-1."
+  },
+  {
+   "id": "holy-3",
+   "like": [
+    "faith-3"
+   ],
+   "why": "Both whirl swinging brass holy objects in rings of light."
+  },
+  {
+   "id": "spirit-nature-2",
+   "like": [
+    "spirit-nature-1"
+   ],
+   "why": "Both kneel quietly with a deer; spirit-nature-2 actually uses her spirit."
+  },
+  {
+   "id": "magic-unorthodox-4",
+   "like": [
+    "blood-4"
+   ],
+   "why": "Both coldly pull one glowing crimson thread; web suits magic-unorthodox-4."
+  },
+  {
+   "id": "two-handed-graceful-4",
+   "like": [
+    "holy-1"
+   ],
+   "why": "Both sweep a long blade in a wide arc, gentle-faced, spray trailing."
+  },
+  {
+   "id": "survival-4",
+   "like": [
+    "animal-companion-2"
+   ],
+   "why": "Both carry a large animal across shoulders in bleak wetland; hunter keeps it."
+  }
+ ],
+ "faces": [
+  {
+   "id": "fire-3",
+   "like": [
+    "melee-unorthodox-4",
+    "throwing-2",
+    "cooking-4"
+   ],
+   "why": "Bright grin, shouting laugh, hot scowl, wide gape; keep cooking-4"
+  },
+  {
+   "id": "melee-unorthodox-4",
+   "like": [
+    "fire-3",
+    "throwing-2",
+    "cooking-4"
+   ],
+   "why": "Bursting grin, roaring laugh, puffed scowl, dropped jaw; keep cooking-4"
+  },
+  {
+   "id": "throwing-2",
+   "like": [
+    "fire-3",
+    "melee-unorthodox-4",
+    "cooking-4"
+   ],
+   "why": "Cheering grin, hollering laugh, scowl, wide-eyed gape; keep cooking-4"
+  },
+  {
+   "id": "two-handed-graceful-2",
+   "like": [
+    "bow-4",
+    "leadership-3"
+   ],
+   "why": "Poised smile, warm laugh, smile turned cold, raised brows; keep bow-4"
+  },
+  {
+   "id": "leadership-3",
+   "like": [
+    "bow-4",
+    "two-handed-graceful-2"
+   ],
+   "why": "Fond smile, warm laugh, scolding smile, raised brows; keep bow-4"
+  },
+  {
+   "id": "dark-2",
+   "like": [
+    "tailoring-4",
+    "spirit-nature-2"
+   ],
+   "why": "Tender gaze, soft smile, quiet frown, round eyes; keep tailoring-4"
+  },
+  {
+   "id": "spirit-nature-2",
+   "like": [
+    "dark-2",
+    "tailoring-4"
+   ],
+   "why": "Soft gaze, glowing smile, let-down frown, wide eyes; keep tailoring-4"
+  },
+  {
+   "id": "roguery-1",
+   "like": [
+    "intimidation-1"
+   ],
+   "why": "Lowered lids, slow smile, icy eyes, parted lips; keep intimidation-1"
+  },
+  {
+   "id": "cooking-5",
+   "like": [
+    "throwing-1"
+   ],
+   "why": "Flat look, slight smile, cold stare, slow blink; keep throwing-1"
+  }
+ ],
+ "sense": [
+  {
+   "id": "leadership-3",
+   "like": [],
+   "why": "Two hands for chair, raised jug and quill; jug isn't listed."
+  }
+ ]
+}

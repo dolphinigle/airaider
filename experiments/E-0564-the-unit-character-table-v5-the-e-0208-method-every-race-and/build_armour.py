@@ -97,5 +97,13 @@ for k in W19 + sorted(i for i in L19 if i not in W19):
     if k in W19 and not pic: print('no picture', k)
     if k in W19: old = {'pic': webp(next(g for g in (f'{S19}/raw/magk/{k}.png', f'{S19}/raw/pics/{k}.png') if os.path.exists(g)), f'splash-wm-{k}'), 'pose': O19[k]['pose'], 'place': O19[k]['place']}
     data['wtsplash'].append({'pic': pic, 'old': old, 'name': r['name'].removesuffix(' thrall'), 'disp': r['disposition'], 'twist': r['twist'], 'job': r['job'].split(' (')[0], 'kind': l['kind'], 'res': l['res'], 'pose': l['pose'], 'place': l['place'], 'faces': l['faces'], 'prompt': open(f'{S19}/prompts-life/{k}.txt').read() if pic else ''})
+# the elf women (E-0620), mercs and thralls: every line, the drawn sample first
+S20 = glob.glob(H + '/../E-0620-*')[0]; R20 = {x['id']: x for g in glob.glob(H + '/tables/elf-woman/rows/*.json') for x in json.load(open(g))}; data['ew'] = {}
+for K in ('merc', 'thrall'):
+    B20 = f'{S20}/elf-woman-{K}'; W20 = json.load(open(B20 + '/sample.json')); L20 = {x['id']: x for g in sorted(glob.glob(B20 + '/batches/*.json')) for x in json.load(open(g))}; data['ew'][K] = []; assert len(L20) == sum(r['kind'] == K for r in R20.values())
+    for k in W20 + [k for k in L20 if k not in W20]:
+        l, r = L20[k], R20[k]; f = f'{S20}/raw/elf-woman-{K}/keyed/{k}.png'; pic = webp(f, f'ew-{k}') if k in W20 and os.path.exists(f) else ''
+        if k in W20 and not pic: print('no picture', k)
+        data['ew'][K].append({'pic': pic, 'name': r['name'].removesuffix(' thrall'), 'disp': r.get('disposition', ''), 'twist': r['twist'], 'job': r['job'].split(' (')[0], 'kind': l['kind'], 'res': l.get('res', ''), 'pose': l['pose'], 'place': l['place'], 'faces': l['faces'], 'prompt': open(f'{B20}/prompts/{k}.txt').read() if pic else ''})
 open(out + '/index.html', 'w').write(open(H + '/armour-template.html').read().replace('__DATA__', json.dumps(data, ensure_ascii=False).replace('</', '<\\/')))
 for t in []: print(t['title'], t['lede'], json.dumps(t['figs'], ensure_ascii=False), json.dumps(t['wolf'][2:], ensure_ascii=False))

@@ -1,0 +1,127 @@
+{
+ "poses": [
+  {
+   "id": "thrall-tailoring-1",
+   "like": [
+    "thrall-survival-3"
+   ],
+   "why": "Both hug a dripping bundle and peek shyly past it at viewer"
+  },
+  {
+   "id": "thrall-leadership-3",
+   "like": [
+    "thrall-ranged-5"
+   ],
+   "why": "Both upright, whistle at lips, sternly commanding a ragged group"
+  }
+ ],
+ "mercs": [
+  {
+   "id": "thrall-lore-4",
+   "like": [
+    "merc:roguery-1"
+   ],
+   "why": "Paper held to candle flame, faint sly smile, eyes on viewer"
+  }
+ ],
+ "faces": [
+  {
+   "id": "thrall-alchemy-3",
+   "like": [
+    "thrall-ranged-1"
+   ],
+   "why": "Flat stare, one lifted mouth corner, narrowed eyes, raised brows"
+  },
+  {
+   "id": "thrall-smithing-1",
+   "like": [
+    "thrall-leadership-4"
+   ],
+   "why": "Level closed-lipped gaze, slow nod, hard stare, blink with parted lips"
+  },
+  {
+   "id": "thrall-mining-4",
+   "like": [
+    "thrall-nature-2"
+   ],
+   "why": "Blank stare, near-invisible pleasure, colder stare, face frozen in shock"
+  },
+  {
+   "id": "thrall-intimidation-2",
+   "like": [
+    "thrall-artistry-5"
+   ],
+   "why": "Easy smile, low chuckle, smile with cold eyes, amused surprise"
+  },
+  {
+   "id": "thrall-ranged-2",
+   "like": [
+    "thrall-athletics-4"
+   ],
+   "why": "Raised-brow smirk, smug grin, big pout, open-mouthed gasp"
+  },
+  {
+   "id": "thrall-athletics-1",
+   "like": [
+    "thrall-alchemy-4"
+   ],
+   "why": "Bright grin, huge cheer, puffed cheeks with bunched brows, wide eyes"
+  },
+  {
+   "id": "thrall-lore-4",
+   "like": [
+    "thrall-crafting-5"
+   ],
+   "why": "Sly narrowed look, sly smile, smile with icy eyes, frozen smile"
+  },
+  {
+   "id": "thrall-lore-3",
+   "like": [
+    "thrall-roguery-3"
+   ],
+   "why": "Kind eyes, adoring smile, gently hurt look, tender gasp"
+  },
+  {
+   "id": "thrall-artistry-4",
+   "like": [
+    "thrall-spirit-3"
+   ],
+   "why": "Faraway gaze, barely a smile, gaze withdrawn, breath caught"
+  },
+  {
+   "id": "thrall-tailoring-1",
+   "like": [
+    "thrall-cooking-4"
+   ],
+   "why": "Averted glance, tiny hidden smile, quiet frown, round startled eyes"
+  },
+  {
+   "id": "thrall-leadership-3",
+   "like": [
+    "thrall-negotiation-5"
+   ],
+   "why": "Steady gaze, proud shining smile, stern frown, fast blinking"
+  },
+  {
+   "id": "thrall-athletics-5",
+   "like": [
+    "thrall-smithing-5"
+   ],
+   "why": "Jutting-jaw glare, crooked sneer, bared teeth, indignant shock"
+  },
+  {
+   "id": "thrall-nature-3",
+   "like": [
+    "thrall-survival-4"
+   ],
+   "why": "Sunny smile, rosy beam, childlike pout, wonderstruck eyes with perked ears"
+  }
+ ],
+ "sense": [
+  {
+   "id": "thrall-lore-3",
+   "like": [],
+   "why": "Two hands for three things: prisoner's hand, open letter, tied letter bundle"
+  }
+ ]
+}

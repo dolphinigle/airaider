@@ -2,7 +2,7 @@
 id: E-0620
 title: "Splash and faces for the elf women, mercs and thralls: the pilot on women"
 date: 2026-12-22
-status: planned           # planned | running | done | abandoned
+status: running           # planned | running | done | abandoned
 type: sim                 # sim | playtest | lab | judge | research
 question: Do the merc and thrall splash methods hold for women, on the elf women (199 mercs, 105 thralls in the table)?
 verdict:                  # one line, filled in when done: the answer
@@ -12,11 +12,38 @@ commit:                   # the commit or tag of the code it ran on, if any
 
 ## Question
 
-The first women written with the agreed splash method. (Opened for the wolfkin women, hence the folder's name; the designer chose the elf women, D-1103 point 2010.) Not started: the designer gives the word after a compaction.
+The first women written with the agreed splash method. (Opened for the wolfkin women, hence the folder's name; the designer chose the elf women, D-1103 point 2010.)
 
-## Setup (the plan)
+## Setup
 
-1. Mercs: E-0614 `write.py` (T = 'elf-woman', 9 batches, 3 at once, each told the plans on disk), its text reads, about ten drawn at random. Thralls: E-0619 `write.py` with the thrall-life brief (T = 'elf-woman', 5 batches), read against the elf women's own mercs too, about ten drawn.
-2. Change for women in both scripts: "wolfkin men" in the briefs and reads; the faces line for a human-skinned race (long ears, eyes, brows, mouth, no muzzle or fangs); the word check adds girl, lass, school, student, doll, tiny, petite; every garment that covers her is named; no bulge filter (women have none).
-3. Faces on magenta through E-0564 `lean()`, `facekey.py`, `frame.py`, `alpha.py`, drawn with `demo.sh`'s steps, five at a time.
-4. The page: E-0564 `build_armour.py` and `armour-template.html`, new first tabs.
+The designer: "compacted. go ahead. make sure you reread the guides etc so the table writing isnt going to waste". Reread first: unit-art.md sections 2, 3 (women), 5, 6, 7, the rulings of D-1103 points 1953 to 2010, and the two wolfkin scripts.
+
+`write.py TABLE merc|thrall ...` is now one script for any table: E-0614's merc brief and E-0619's thrall-life brief, unchanged but for these words.
+- The race and gender; faces use the whole face of that race (an elf's eyes, brows, mouth, blush, long ears, tilt), and mercs too start their faces from the twist (the thralls' lesson of E-0619).
+- `look` names the hair's colour, length and cut, the first thing that tells two women apart.
+- Women: every one a grown woman; a skirt or coat still covers her in a leap; a lusty merc stays flushed in all four faces. Thralls who serve guests are dressed and busy, their charm is wit (a first draft drew a serving thrall too inviting).
+- Thralls are told the plans of their own table's mercs.
+
+`elf-woman-merc/` and `elf-woman-thrall/` hold `batches/` (the lines), `alike-N.json` (the text reads), `notes-N.json` and `faces-N.json` (what was rewritten), `sample.json`, `prompts/`. `sample.py` picks ten at random; `demo.sh` draws, keys and measures them.
+
+## Result
+
+All 304 written.
+
+| | Mercs (199) | Thralls (105) |
+|---|---|---|
+| Big movement / attitude / quiet | 100 / 80 / 19 (guide 50/40/10) | 43 / 37 / 25 (no guide) |
+| Sit, kneel, crouch or lie | 52 | 25 |
+| Look at the viewer | 189 | 73 |
+| Pose words | 19 to 26 | 20 to 26 |
+| Same plan, place or pose twice | 0 | 0 |
+
+The writer chose every pose and kind. Text reads, three rounds: named look-alikes in the table 12, 7, 8 (mercs) and 5, 1, 2 (thralls); thralls near a merc 8, 3, 1; cannot be drawn 1, 0, 1 and 0, 1, 1; similar face sets 55, 25, 9 and 19, 10, 13. Rewritten: 21 merc and 19 thrall pictures, 76 and 24 face sets. The reader names weaker pairs each time and never none, so three rounds are enough; what is left is a loose likeness (two hammers on an anvil, two airborne kicks).
+
+A slip caught by the count: one thrall batch wrote its faces as named fields, so the first face read saw only the field names; `run()` now turns them into a list.
+
+Drawn: ten mercs and ten thralls, at random (`sample.py`), 20 of 20 at the first try, scene to every edge, clear behind every face. The key left dark violet hair a little see-through inside the figure (up to 5,744 pixels, `single-weapon-1`); E-0619 `facekey.py` now puts such pixels back in the drawn colour, and all twenty were keyed again. No vision read; nobody has checked the drawing itself.
+
+Page: claude.ai/artifact/EJSAbCG9azD3oMp97vBnQM, tabs "Elf women mercs" and "Elf women thralls". Fixed there too: the Wolfkin thralls tab had shown the mercs' list and count, since two tabs shared element names.
+
+Waiting for the designer's look.

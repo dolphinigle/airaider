@@ -1,0 +1,115 @@
+{
+ "poses": [
+  {
+   "id": "thrall-athletics-1",
+   "like": [
+    "thrall-artistry-1"
+   ],
+   "why": "Both leap gleefully over a chain held by thralls, eyes on viewer"
+  }
+ ],
+ "mercs": [
+  {
+   "id": "thrall-smithing-1",
+   "like": [
+    "merc:intimidation-2"
+   ],
+   "why": "Standing tall, heavy long-handled weapon laid across both shoulders, facing viewer"
+  },
+  {
+   "id": "thrall-magic-2",
+   "like": [
+    "merc:fire-4"
+   ],
+   "why": "Wand swept round, element arcing in a ring about her, composed"
+  },
+  {
+   "id": "thrall-artistry-5",
+   "like": [
+    "merc:artistry-2"
+   ],
+   "why": "Dancer with long cloth sweeping round her, teasing half-smile at viewer"
+  }
+ ],
+ "faces": [
+  {
+   "id": "thrall-doctor-4",
+   "like": [
+    "thrall-alchemy-3",
+    "thrall-ranged-1"
+   ],
+   "why": "Flat stare, one lip corner lifts, narrowed eyes, brows rise"
+  },
+  {
+   "id": "thrall-alchemy-1",
+   "like": [
+    "thrall-lore-4"
+   ],
+   "why": "Half-lidded smile, slow smile, eyes harden, smile freezes"
+  },
+  {
+   "id": "thrall-survival-5",
+   "like": [
+    "thrall-mining-1"
+   ],
+   "why": "Smouldering glare, sneer, roar, cut-off shout with bulging eyes"
+  },
+  {
+   "id": "thrall-artistry-1",
+   "like": [
+    "thrall-alchemy-4"
+   ],
+   "why": "Bright-eyed grin, huge grin, puffed cheeks, open mouth"
+  },
+  {
+   "id": "thrall-animal-handling-3",
+   "like": [
+    "thrall-melee-3"
+   ],
+   "why": "Easy smile, crinkled-nose laugh, pushed-out lips, blink with grin"
+  },
+  {
+   "id": "thrall-survival-3",
+   "like": [
+    "thrall-cooking-4"
+   ],
+   "why": "Shy glance, tiny hidden smile, tucked lips, one round eye"
+  },
+  {
+   "id": "thrall-cooking-1",
+   "like": [
+    "thrall-leadership-5",
+    "thrall-smithing-1"
+   ],
+   "why": "Steady eyes, warm quiet smile, set jaw, restrained surprise"
+  },
+  {
+   "id": "thrall-magic-3",
+   "like": [
+    "thrall-leadership-1"
+   ],
+   "why": "High chin, gracious smile, icy stare, lips just parting"
+  },
+  {
+   "id": "thrall-doctor-3",
+   "like": [
+    "thrall-spirit-2"
+   ],
+   "why": "Worried brows, timid smile, trembling teary pout, flattened ears"
+  },
+  {
+   "id": "thrall-doctor-5",
+   "like": [
+    "thrall-mining-3"
+   ],
+   "why": "Soft lowered eyes, gentle smile, troubled brow, round-eyed or round-mouthed gasp"
+  }
+ ],
+ "sense": [
+  {
+   "id": "thrall-mining-3",
+   "like": [],
+   "why": "Sleeping man needs both arms; hip basket needs a third hand"
+  }
+ ]
+}
