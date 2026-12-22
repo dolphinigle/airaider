@@ -1,5 +1,5 @@
 """E-0619: splash and faces for the wolfkin men thralls. E-0614's method (batches side by side, told every plan already written, text checks) with E-0618's thrall brief, loosened: the disposition is part of who they are, not something the picture must prove (D-1103 point 2003). The writer chooses pose and kind freely; code only sorts batches and counts.
-  python3 write.py brief | batch N.. | count | alike | redo | prompts ID.."""
+  python3 write.py brief | batch N.. | count | alike | redo | faces alike-N.json | prompts ID.."""
 import collections, concurrent.futures as cf, glob, importlib.util, json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); T = 'wolfkin-man'; NB = 5
 def load(name, f):
@@ -20,6 +20,7 @@ Defiant ones are angry in action, with their own work tool in hand and the restr
     return b + f'''
 - "shape": the body's one main shape, from: {', '.join(SHAPES)}. No shape for more than about one in six of these {n}.
 These {n} are part of one table of {len(ALL)} wolfkin men thralls, so players see them next to each other. Anyone may be shown away from the work.'''
+def mercs(): return {x['id']: x for f in glob.glob(HERE + '/../E-0614-*/batches/*.json') for x in json.load(open(f))}
 def lines(): return {x['id']: x for f in sorted(glob.glob(HERE + '/batches/*.json')) for x in json.load(open(f))}
 def row(r): return json.dumps({'id': r['id'], 'disposition': r['disposition'] + ': ' + D[r['disposition']]} | {k: r[k] for k in ('name', 'before', 'twist', 'personality', 'expression', 'job', 'work', 'face', 'body', 'clothesKind', 'clothes', 'restraint', 'jobPiece', 'kit', 'keepsake', 'mark') if r.get(k) and r[k] != 'none'}, ensure_ascii=False)
 def run(rows, extra, what):
@@ -52,7 +53,7 @@ def ask(sysm, msg, what):
 END = ' Reply with one JSON object per case, each on ONE line: {"id", "like": [ids], "why": under 12 words}. If there are none, reply NONE.'
 def alike():
     """Four text reads at once: poses against each other; poses against the 201 mercs; faces; the restraint and the pose together, with the story."""
-    L = lines(); W = {x['id']: x for f in glob.glob(HERE + '/../E-0614-*/batches/*.json') for x in json.load(open(f))}; pl = '\n'.join(f"{i} | {x['kind']}, {x['shape']} | {x['pose']} | {x['place']} | kit: {x['kit']}" for i, x in L.items())
+    L = lines(); W = mercs(); pl = '\n'.join(f"{i} | {x['kind']}, {x['shape']} | {x['pose']} | {x['place']} | kit: {x['kit']}" for i, x in L.items())
     same = 'the same movement or held pose with the same kind of thing in hand and the same feel, so that a player would say "I have seen this one". The same trade alone is not alike; the same trade caught in the same instant is.'
     Q = {'poses': (f'These are the pose lines of {len(L)} splash pictures of wolfkin men thralls in one game table; players see them side by side. Find the pictures that would look alike: {same} Different words for the same picture count. Read every line against every other. For each group keep the one that suits its owner best and name the others to be rewritten.' + END, pl),
          'mercs': (f'Two lists of splash pictures of wolfkin men in one game: THRALLS, then MERCENARIES. Name each thrall whose picture a player would take for one of the mercenaries\' pictures: {same} Give the mercenary\'s id in "like".' + END, 'THRALLS\n' + pl + '\n\nMERCENARIES\n' + '\n'.join(f"merc:{i} | {x['pose']} | {x['place']}" for i, x in W.items())),
@@ -66,14 +67,28 @@ def alike():
 def redo():
     """notes.json: {id: what to change}; the kind may change too."""
     N = json.load(open(HERE + '/notes.json')); L = lines(); keep = {i: x for i, x in L.items() if i not in N}
-    extra = '\n\nEach of these was written once and needs another picture, of any kind that suits him:\n' + '\n'.join(f'- {i}: it was "{L[i]["pose"]}" {t}' for i, t in N.items()) + told(keep)
+    extra = '\n\nEach of these was written once and needs another picture, of any kind that suits him:\n' + '\n'.join(f'- {i}: it was "{L[i]["pose"]}" {t}' for i, t in N.items()) + told(keep) + '\n\nThe mercenaries of the same race have these pictures; stay away from them too:\n' + '\n'.join(f"- {x['plan']}" for x in mercs().values())
     new = {x['id']: x for x in run([R[i] for i in N], extra, 'redo')}
     for f in glob.glob(HERE + '/batches/*.json'): b = json.load(open(f)); json.dump([new.get(x['id'], x) for x in b], open(f, 'w'), indent=1, ensure_ascii=False)
     for i, x in new.items(): print(i, '|', x['kind'], '|', x['pose'], '|', x['place'], '|', x['res'])
+def faces(f):
+    """Rewrites only the four faces of the men the read named, so that each set is one man's own."""
+    L = lines(); A = [a for a in json.load(open(f'{HERE}/{f}'))['faces']]; ids = [a['id'] for a in A]
+    sysm = f'''You write the four faces (neutral, happy, angry, shocked) of finished characters for a painter of small anime portraits. These {len(ids)} wolfkin men are captives with a trade in one game table, seen side by side; each set of four read too much like another man's. Write each man a set nobody else would have. Start from his twist, his old life and his humour, keep it true to his disposition, and use the whole wolf face: ears, muzzle, fangs, tongue, nose, eyes, the tilt of the head. Neutral is his everyday face; happy, angry and shocked are how that comes out in him, which may be odd or restrained, and each of his four is clearly another face than the other three. 2 to 6 words a face, plain words a painter can draw. Never flirting, never a beaten or bruised face.
+Reply with one JSON object per man, in this order, each on ONE line: {{"id", "faces": [neutral, happy, angry, shocked]}}.'''
+    msg = '\n'.join(json.dumps({k: R[i][k] for k in ('id', 'disposition', 'before', 'twist', 'personality', 'expression')} | {'was': L[i]['faces'], 'tooLike': L[a['like'][0]]['faces'] if a['like'] and a['like'][0] in L else ''}, ensure_ascii=False) for i, a in zip(ids, A)) + '\n\nThe other men\'s sets, taken:\n' + '\n'.join('- ' + '; '.join(x['faces']) for i, x in L.items() if i not in ids)
+    def go():
+        r = P.lastjson(P.ask(sysm, msg, effort='low', writes=False)[0], len(ids)); assert [x['id'] for x in r] == ids and all(len(x['faces']) == 4 for x in r); return {x['id']: x['faces'] for x in r}
+    new = P.tries(go, 'faces')
+    for g in glob.glob(HERE + '/batches/*.json'):
+        b = json.load(open(g))
+        for x in b: x['faces'] = new.get(x['id'], x['faces'])
+        json.dump(b, open(g, 'w'), indent=1, ensure_ascii=False)
+    for i in ids: print(i, '|', R[i]['disposition'], '|', new[i])
 def prompts(ids):
     L = lines(); Q = []; os.makedirs(HERE + '/prompts', exist_ok=True)
     for i in ids: l = L[i]; assert R[i]['bulge'] == 'none', i; Q.append(dict(id=i, out=l['out'], lower='', res=l['res'], kit=l['kit'], look=l['look'], pose='Dynamic action shot: ' + l['pose'] if l['kind'] == 'movement' else l['pose'], place=l['place'], faces=l['faces']))
     M.ask = lambda a, b, effort='low': ('\n'.join(json.dumps(d, ensure_ascii=False) for d in Q), 0); f = HERE + '/raw/tmp'; M.lean(os.path.relpath(f, M.D), ids)
     for i in ids: open(f'{HERE}/prompts/{i}.txt', 'w').write(open(f'{f}/prompts/{i}.txt').read())
 if __name__ == '__main__':
-    c = sys.argv[1]; {'brief': lambda: print(system(21), '\n\n', row(ALL[0])), 'batch': lambda: batch([int(x) for x in sys.argv[2:]]), 'count': count, 'alike': alike, 'redo': redo, 'prompts': lambda: prompts(sys.argv[2:])}[c]()
+    c = sys.argv[1]; {'brief': lambda: print(system(21), '\n\n', row(ALL[0])), 'batch': lambda: batch([int(x) for x in sys.argv[2:]]), 'count': count, 'alike': alike, 'redo': redo, 'faces': lambda: faces(sys.argv[2]), 'prompts': lambda: prompts(sys.argv[2:])}[c]()

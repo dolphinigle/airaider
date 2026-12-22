@@ -1,0 +1,191 @@
+{
+ "poses": [],
+ "mercs": [
+  {
+   "id": "thrall-ranged-2",
+   "like": [
+    "merc:bow-2"
+   ],
+   "why": "Same archery shot, face turned smiling to viewer, bow in hand"
+  },
+  {
+   "id": "thrall-doctor-2",
+   "like": [
+    "merc:throwing-2",
+    "merc:doctor-2"
+   ],
+   "why": "Kneeling, shyly winding linen; kneeling at cot, eyes lowered to work"
+  },
+  {
+   "id": "thrall-melee-5",
+   "like": [
+    "merc:two-handed-heavy-1"
+   ],
+   "why": "Beaming in farmyard, huge weapon shouldered, comic farm animals aboard"
+  },
+  {
+   "id": "thrall-nature-5",
+   "like": [
+    "merc:nature-4"
+   ],
+   "why": "Lying back among the crop with its fruit, grinning lazily"
+  },
+  {
+   "id": "thrall-magic-4",
+   "like": [
+    "merc:magic-unorthodox-4"
+   ],
+   "why": "Sweeping stroke unleashes a conjured beast, same weary look at viewer"
+  },
+  {
+   "id": "thrall-leadership-4",
+   "like": [
+    "merc:leadership-5"
+   ],
+   "why": "Lazy slouch, dangling a big key ring, smirking at viewer"
+  }
+ ],
+ "faces": [
+  {
+   "id": "thrall-ranged-3",
+   "like": [
+    "thrall-spirit-1"
+   ],
+   "why": "Level gaze, warm eyes with closed mouth, heavy brow, contained alarm"
+  },
+  {
+   "id": "thrall-lore-3",
+   "like": [
+    "thrall-spirit-1"
+   ],
+   "why": "Grave stare, smile only in eyes, stern glare, firm wide eyes"
+  },
+  {
+   "id": "thrall-artistry-3",
+   "like": [
+    "thrall-melee-1"
+   ],
+   "why": "Level gaze, small smile, cold stare, barely shown surprise"
+  },
+  {
+   "id": "thrall-negotiation-3",
+   "like": [
+    "thrall-magic-3"
+   ],
+   "why": "Cold stare, trace of amusement, narrowed eyes, minimal surprise"
+  },
+  {
+   "id": "thrall-cooking-5",
+   "like": [
+    "thrall-magic-4"
+   ],
+   "why": "Tired stare, crooked half-smile, grumbling scowl, deadpan shock"
+  },
+  {
+   "id": "thrall-nature-3",
+   "like": [
+    "thrall-intimidation-2"
+   ],
+   "why": "Hard glare, one-fanged sneer, fangs-bared roar, bristling stare"
+  },
+  {
+   "id": "thrall-animal-handling-5",
+   "like": [
+    "thrall-intimidation-2"
+   ],
+   "why": "Hard glare, crooked sneer, bared fangs, outraged stare"
+  },
+  {
+   "id": "thrall-intimidation-1",
+   "like": [
+    "thrall-intimidation-2"
+   ],
+   "why": "Glare, savage sneer, fangs-bared roar, wild-eyed shock"
+  },
+  {
+   "id": "thrall-leadership-4",
+   "like": [
+    "thrall-roguery-1"
+   ],
+   "why": "Assessing look, knowing smile, cold-eyed smile, brows up then recovered"
+  },
+  {
+   "id": "thrall-alchemy-4",
+   "like": [
+    "thrall-lore-2"
+   ],
+   "why": "Half-lidded look, slow sly smile, cold stare, one raised brow"
+  },
+  {
+   "id": "thrall-negotiation-2",
+   "like": [
+    "thrall-melee-3"
+   ],
+   "why": "Smug raised brow, dazzling smile, insulted anger, scandalised gasp"
+  },
+  {
+   "id": "thrall-artistry-2",
+   "like": [
+    "thrall-lore-1"
+   ],
+   "why": "Bright open look, big grin, puffed-cheek frown, open-mouthed wonder"
+  },
+  {
+   "id": "thrall-smithing-4",
+   "like": [
+    "thrall-lore-1"
+   ],
+   "why": "Eager attentive look, big grin, earnest frown, round-eyed gasp"
+  },
+  {
+   "id": "thrall-cooking-1",
+   "like": [
+    "thrall-lore-1"
+   ],
+   "why": "Bright look, huge grin, puffed-cheek scowl, dropped jaw"
+  },
+  {
+   "id": "thrall-lore-5",
+   "like": [
+    "thrall-athletics-1"
+   ],
+   "why": "Mild gentle look, soft smile, small worried frown, round eyes"
+  },
+  {
+   "id": "thrall-spirit-4",
+   "like": [
+    "thrall-magic-5"
+   ],
+   "why": "Kind look, crinkled smile, protective anger, worried raised brows"
+  },
+  {
+   "id": "thrall-lore-4",
+   "like": [
+    "thrall-magic-5"
+   ],
+   "why": "Kind patient look, warm smile, disappointed fatherly frown, raised brows"
+  },
+  {
+   "id": "thrall-athletics-2",
+   "like": [
+    "thrall-magic-2"
+   ],
+   "why": "Weary gentle gaze, faint tired smile, clenched jaw, stricken look"
+  },
+  {
+   "id": "thrall-alchemy-2",
+   "like": [
+    "thrall-tailoring-1"
+   ],
+   "why": "Measuring stare, tight satisfaction, thin-lipped glare, appalled at flaws"
+  },
+  {
+   "id": "thrall-roguery-3",
+   "like": [
+    "thrall-intimidation-5"
+   ],
+   "why": "Vacant smile, dreamy smile, eerie angry smile, lost eyes"
+  }
+ ],
+ "sense": []
+}
