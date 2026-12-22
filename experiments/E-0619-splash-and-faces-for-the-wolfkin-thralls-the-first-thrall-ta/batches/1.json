@@ -141,22 +141,22 @@
  },
  {
   "id": "thrall-intimidation-1",
-  "plan": "lash whipped overhead in the training pit",
+  "plan": "tug-of-war by the teeth against his whole class",
   "kind": "movement",
-  "shape": "overhead",
+  "shape": "lean",
   "low": false,
   "eyes": "viewer",
-  "pose": "He swings the rope lash overhead with both chained arms, snarling with all fangs bared, his face to the viewer, wild eyes on the viewer.",
-  "place": "In harsh noon sun, in a deep sandy training pit walled with logs.",
-  "out": "a one-shouldered cuirass of blackened iron scales over the left shoulder and ribs, half its scales gone, torn dark-madder wool breeches ragged below the knee, a wide scarred hide belt, bare paws",
-  "res": "a rough iron bracer locked on each forearm, joined by a heavy dark chain, and a broad spiked iron collar",
+  "pose": "He leans far back, rope lash clamped in his fangs, out-pulling three straining recruits, chained arms flexed, wild eyes on the viewer.",
+  "place": "On a windy, dusty evening, in a sunken log-walled training pit, collared recruits stumbling.",
+  "out": "a battered one-shouldered cuirass of blackened iron scales over his left shoulder and ribs, right chest bare, torn dark-red wool breeches, wide scarred hide belt, bare paws",
+  "res": "a broad iron collar with short blunt spikes, and rough iron bracers on both forearms joined by a heavy dark chain",
   "kit": "a short, heavy rope lash with thick knots",
-  "look": "blood-bay fur, chest and belly too, solid black face mask, tangled black mane, blazing pale-gold eyes, torn right ear tip, black paws",
+  "look": "blood-bay fur, also on chest and belly, solid black mask over brow and muzzle, wild black mane, blazing pale-gold eyes, torn right ear tip",
   "faces": [
-   "simmering, hungry glare",
-   "savage, bloodthirsty sneer",
-   "roaring, all fangs bared",
-   "wild eyes, teeth clenched"
+   "low simmering snarl, ears forward",
+   "savage fang-baring grin, tongue out",
+   "roaring, muzzle deeply creased, ears flat",
+   "wild eyes wide, fangs parted"
   ]
  },
  {

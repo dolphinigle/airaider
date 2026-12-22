@@ -2,10 +2,10 @@
 id: E-0619
 title: "Splash and faces for the 105 wolfkin men thralls, the first thrall table"
 date: 2026-12-22
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Does the merc splash method, with the thrall brief loosened to full freedom, give a whole thrall table of varied, likeable pictures?
-verdict:                  # one line, filled in when done: the answer
+verdict: Yes, once each picture is a slice of thrall life now, not of the old trade. The designer: "ok yes they look good now" (pt 2010).
 decisions: [D-1103]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -43,8 +43,8 @@ D-1103 point 2003: the pilot (E-0618) is fine, the disposition need not be prova
 
 The designer: "making them show a slice of life in THRALL LIFE is the way", "instead of what they were before becoming a thrall", "go ahead, rewrite them then demo again". The brief's "who they are" part became "a slice of thrall life" (`write.py`): one moment only a thrall has; labour, serving, the arena, the hold, their own hours; swagger and joy kept; the restraints take part and may be fixed to something; `before` no longer sent; what they hold may be the thing of the moment; the four faces start from the twist. The first writing is kept in `batches-3`.
 
-All 105 written again: 43 movements, 36 attitudes, 26 quiet; 29 low; 72 at the viewer. First read (`alike-1`): 3 alike inside, 14 near a merc, 4 impossible poses, 13 face sets; 10 pictures and 11 face sets rewritten. Second read (`alike-2`): 0 impossible, 4 pairs near each other (a lash and a pickaxe overhead; a bowl through bars and a cup in a cell; two servers among tables; two men slumped with a drink or soup), 12 near a merc, 14 face sets of like temperaments. Those four pairs wait for the designer's look at the direction.
+All 105 written again: 43 movements, 36 attitudes, 26 quiet; 29 low; 72 at the viewer. First read (`alike-1`): 3 alike inside, 14 near a merc, 4 impossible poses, 13 face sets; 10 pictures and 11 face sets rewritten. Second read (`alike-2`): 0 impossible, 4 pairs near each other (a lash and a pickaxe overhead; a bowl through bars and a cup in a cell; two servers among tables; two men slumped with a drink or soup), 12 near a merc, 14 face sets of like temperaments. Those four were rewritten after the designer's yes (`alike-3`).
 
 `demo.sh`: the same ten men drawn again, all on magenta (`prompts-life/`, `raw/life`, keyed `raw/lifek`): 10 of 10 first time, scene to every edge, clear behind every face. No vision read. The page shows new and old together.
 
-Waiting for the designer's look.
+**The designer: "ok yes they look good now".** Next: the same pilot on the elf women (E-0620).
