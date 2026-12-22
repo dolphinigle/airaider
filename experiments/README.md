@@ -491,5 +491,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0610](E-0610-combat-and-reward-sound-candidates-on-a-listening-page/) | Combat and reward sound candidates on a listening page | lab | running |  | 2026-12-22 |
 | [E-0611](E-0611-pose-census-of-every-unit-in-live-a-hero-nikke-and-fate-gran/) | Pose census of every unit in Live A Hero, NIKKE and Fate Grand Order, for the splash design | research | done | Standard art is a held pose (2 to 10% in movement); the showpiece art moves (Live A Hero evolved 77%, FGO final 27%); two in three or more look at the viewer | 2026-12-22 |
 | [E-0612](E-0612-fort-raid-concept-art-a-quest-fight-in-a-hold-room-cross-che/) | Fort raid concept art: a quest fight in a hold room, cross-checked with the fort concept | lab | running |  | 2026-12-22 |
-| [E-0613](E-0613-splash-and-faces-demo-ten-mercs-from-the-final-table/) | Splash and faces demo, ten mercs from the final table | lab | running |  | 2026-12-22 |
+| [E-0613](E-0613-splash-and-faces-demo-ten-mercs-from-the-final-table/) | Splash and faces demo, ten mercs from the final table | lab | done | Yes, after two changes: workers in big movement do the trade itself, and most faces turn to the viewer ("yup a lot better"). The method goes to the wolfkin men. | 2026-12-22 |
 <!-- index:end -->

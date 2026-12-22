@@ -2,10 +2,10 @@
 id: E-0613
 title: Splash and faces demo, ten mercs from the final table
 date: 2026-12-22
-status: running           # planned | running | done | abandoned
+status: done           # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Do splashes written to the agreed mix (50% big movement, 40% attitude, 10% quiet), one short pose sentence each, please the designer on ten mercs of the final table?
-verdict:                  # one line, filled in when done: the answer
+verdict: Yes, after two changes: workers in big movement do the trade itself, and most faces turn to the viewer ("yup a lot better"). The method goes to the wolfkin men.
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -42,3 +42,23 @@ The designer (pt 1971): attitude and quiet are good; none of the five big moveme
 All six drawn on the first try, 87 to 194 seconds; scenes solid, the background behind the faces clear (code check only, no vision read). Waiting for the designer's look.
 
 **Faces to the viewer (pt 1973).** The designer wants most of them facing the viewer, naming the smith and the cook. Their pose sentence now ends "face turned to the viewer, eyes on the viewer", nothing else changed, and both are redrawn (the earlier pictures: `raw/pics/round2/`). The writer's text asks for about nine in ten, at work too.
+
+**The designer: "yup a lot better" (pt 1975).** The method goes to a whole table.
+
+## Lessons
+
+1. **Say where the face looks, in the pose sentence.** Without it, a person at work looks at the work.
+2. **"Big movement" alone drifts to fighters and leaps.** The writer has to be told that a worker does the trade itself, and what not to do instead (leap, cheer, pose with the goods).
+3. **Read the lines before drawing.** The bath-salt maker's leap was caught in the text, before any picture was spent.
+4. **Never pipe `splash.py` into `head`:** it stops the script halfway and leaves old prompts behind.
+5. **Parallel draws need their own helper file** (fixed in `draw.sh`).
+
+## Next: the wolfkin men mercs (after /compact)
+
+201 mercs in E-0564 `tables/wolfkin-man/rows` (113 fighters, 88 workers). Work in a new experiment; reuse this `splash.py` (its system text and its use of `lean()`).
+1. Write in batches planned side by side (20 to 25 mercs, mixed jobs), each batch told the plans already written, one batch first to read before the rest.
+2. Count per table: the mix, low poses, eyes, no two plans alike, no place repeated among neighbours; the big movements shared between fighters and workers.
+3. One Opus low reader compares all pose texts for lookalikes; rewrite only those.
+4. Draw a random sample of about ten for the designer (new tab on the same page). Samples so far left large-bulge men out (51 of the 201); their pictures are still untried with this method.
+5. No other table before the designer's look.
+

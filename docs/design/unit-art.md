@@ -8,7 +8,7 @@ Sources in brackets: D-records, D-1103 points ("pt"), experiments (E-). *Claude'
 
 **Status (2026-12-22): the concept table is final** (pts 1949, 1951): 5,482 looks, mercs and thralls, in E-0564 `tables/<race>-<gender>/rows/*.json`; every look is readable at claude.ai/artifact/EJSAbCG9azD3oMp97vBnQM, tab "Final table". It grows as the designer playtests: add a look by section 12. The mix in section 9 is approved (pt 1748), armour raised since (pt 1928).
 
-- **Next: the splash design, with the designer** (pt 1949: "splash prompt hasnt been designed"). Section 6 holds what was learned on quick looks, not a finished design.
+- **The merc splash is designed** (pts 1953 to 1975; section 6, "How a merc splash is written"). Next: the wolfkin men mercs as the pilot table, then the other tables; the thrall splash has its own pilot; then the sprite sheet.
 - **After it:** the faces, the sprite sheet, then the in-game art rules derived from the table (pt 1753). `work` is written again after the camp building concept art (pt 1847).
 - **Kept as they are:** the two fully painted looks promoted from playthroughs, `wolfkin-man/two-handed-heavy-8` and `catkin-man/frost-magic-7`; the other fourteen promoted looks leave the table (pt 1692). Until a new look is drawn and installed, the old art stays in the game.
 - To add entries, section 12.
@@ -129,7 +129,8 @@ Every Claude call runs through the local `claude` CLI on the subscription login 
 | The audit reader and the cross-table reader | Opus at low (pt 1707) |
 | The distributions, the pilot of about ten units with pictures (pt 1748) | the designer reads |
 | The archetype and disposition mapping (code filters by gender and temperament first) | Opus at low (pt 1720) |
-| Later: the sheet poses and splash (14 frames, four faces), one call per group, E-0213's writer brief and the pose rules | Opus at low (pt 1760; was medium, pt 1720) |
+| Splash and faces, 20 to 25 mercs planned side by side a call (section 6; E-0613 `splash.py`) | Opus at low (pt 1760) |
+| Later, after all splashes: the sheet poses (14 frames), E-0213's writer brief and the pose rules | Opus at low (pt 1760; was medium, pt 1720) |
 | Later: the zero-context read of every rendered prompt | Opus at low (pt 1720) |
 | Drawing: splash, then the sheet with the splash as reference | the Codex subscription, `codex exec -m gpt-6.2-sol` driving its image tool (the image model behind it is not ours to pick; pt 1689) |
 | Picture checks (size, separator, crop, face alpha, sprite key) | code |
@@ -157,7 +158,8 @@ Every command is E-0564 `unit_table.py COMMAND TABLE` (`TABLE` = `elf-woman`). M
 
 ### Later stages (after the character table)
 
-- **Poses:** the splash pose, the sheet's 14 frames and the four face lines, written for each finished look with the E-0213 pose survey (`experiments/E-0213-*/research/pose-chart.md`: 57 splash ideas, tagged by build and weapon) and E-0206 `pose-writer-rules.md` in full (pts 1720, 1741).
+- **Splash and faces first,** by section 6, "How a merc splash is written".
+- **Sheet poses after that:** the sheet's 14 frames, written for each finished look with the E-0213 pose survey (`experiments/E-0213-*/research/pose-chart.md`: 57 splash ideas, tagged by build and weapon) and E-0206 `pose-writer-rules.md` in full (pts 1720, 1741).
 - **Places:** chosen by the writer to fit the character and its moment, from [places.md](places.md) (pt 1741: "like say i have a concept for a smith. then i expect the background to be relevant"; D-1254: a smith mid-work at an anvil, a rack of swords behind), with only light variety checks; the hour and weather fit the place.
 - **Pictures:** the splash, then the sheet drawn from it (sections 6 to 8, 10).
 
@@ -396,40 +398,32 @@ Each thrall look gets a weight, pieces, a collar or none and, when heavy, a sign
 
 **The character writer writes none of this section.** The splash is designed after the character table (section 2, "Later stages"): first the pose, then the place, both chosen to fit the finished character; then the picture. The table itself holds no pose: how a splash is posed never changes a table row (the designer, 2026-12-18: "doesnt matter for the table huh since the table is just concpet?").
 
-> **Being designed with the designer (pts 1949, 1953, 1954); no pilot before the key decisions are made.** The quick looks so far used a lean prompt as a tool, not a design. Ruled:
-> - **The model is the first table's splash design** (pt 1953: "the splash design of the first ever table we made was good"): E-0213, the poses of the E-0208 table, planned a whole table at a time from its [pose chart](../../experiments/E-0213-unit-art-full-set-poses-for-all-540-e-0208-rows-variety-pass/research/pose-chart.md) (Live A Hero, NIKKE and others), then compared across tables. It had no painted places, and it looked at the viewer in 529 of 540 lines; the quick looks never say so.
-> - **Thralls:** each one's disposition shows in the face and the pose (pt 1954).
-> - **Dynamic is part of variety:** "some have, some dont" (pt 1954). No stock opening on every pose.
-> - **Format:** the square picture, the splash with its four faces (pt 1954: "square with faces ofc").
-> - **Lookalikes are found by reading the pose TEXTS. No vision read on the first pass;** perhaps one near release for errors such as three arms (pt 1954).
-> - **Clothed men drawn slimmer than written** are left alone (pt 1954).
-> 
-> Also ruled (pt 1958):
-> - **Two phases:** the splash and its four faces first; the sprite sheet is designed after that is finished.
-> - **Most face the viewer, eyes on the viewer, at work and in a fight too** (pt 1973: "i think i want MOST of them to face the viewer, e.g., the anvil and the cook"): the body does the action, the face turns to us. About nine in ten; a rare one looks away because of who they are.
-> - **A short pose text:** what the person is doing, no minute details ("short prompts draw better").
-> 
-> - **The mix: about 50% big movement, 40% attitude, 10% quiet** (pt 1966; a guide, from the census of all 1,088 units of Live A Hero, NIKKE and Fate/Grand Order, [E-0611](../../experiments/E-0611-pose-census-of-every-unit-in-live-a-hero-nikke-and-fate-gran/README.md)). About one in four sits, kneels, crouches or lies.
->   - **Big movement:** he could not hold it for a minute, in a fight or at his trade: a leap into a swing, a smith mid-blow with sparks flying, a cook tossing a pan of flames, a hauler heaving a crate uphill.
->   - **A worker in big movement is doing the trade itself** (pt 1971): hands, tool and the thing being made in one action; never leaping, cheering or posing with the goods.
->   - **Attitude:** a held pose with character: a flex, leaning on the planted sword with a smirk, holding out a ladle with a wink.
->   - **Quiet:** at rest: sharpening the blade by a fire, dozing beside the pot. Small work (stitching, writing) is attitude or quiet.
-> 
-> Open: how thralls show their disposition (its own pilot, after the mercs').
+### How a merc splash is written (agreed, pts 1953 to 1975; E-0613)
 
-> **Splash notes, as settled on the wolfkin pilot (pts 1762 to 1768). Where an older line below differs, this wins.**
-> 1. **Pose:** one sentence. Lean dynamic, for any unit; vary which movement it is; calm only where the person is quiet. Formula: "Dynamic action shot: he <one big movement with his kit>, <what flies with it>, <his face>." Aim for the executioner: "he spins low, the great axe sweeping around him in a wide circle, his cloak and hair flying, eyes cold."
-> 2. **Lean words:** outfit about 20, kit under 10, fur, eyes and hair under 20, each face 2 to 5. No feet, grips or eyebrows: the model composes.
-> 3. **Body type in full, never trimmed,** so a bara does not read as a hunk.
-> 4. **Plain place:** hour, weather, place in common words.
-> 5. **Faces:** head and shoulders, filling their squares, thin cyan lines between.
-> 6. **Who writes it:** Opus low, from the finished row (E-0564 `unit_table.py lean`; first run on twenty looks across all tables, 2026-12-20: Clean Cel B block from `illustration-style.json`, faces turned 15 degrees, 20 of 20 drawn). About 280 words in all. Use [Blidger’s E-0589 prompt](../../experiments/E-0589-current-unit-portraits-compared-with-a-fifteen-degree-turn/prompts/01T.txt) as the approved Clean Cel example with transparent faces (pts 1787, 1793, 1801, 1806).
+The designer on the second round: "yup a lot better". Where an older line below differs, this wins. Working code and the writer's brief word for word: [E-0613 `splash.py`](../../experiments/E-0613-splash-and-faces-demo-ten-mercs-from-the-final-table/splash.py).
+
+1. **Two phases** (pt 1958): the splash and its four faces first, in one square picture (pt 1954: "square with faces ofc"); the sprite sheet is designed after all of them are finished.
+2. **One writer plans many characters side by side,** then writes the lines (Opus low). The model is the first table's splash design (pt 1953), E-0213: start from the person (twist, personality, habit, build, kit), ask what this one would be doing that nobody else would, and make each picture different from its neighbours. Its [pose chart](../../experiments/E-0213-unit-art-full-set-poses-for-all-540-e-0208-rows-variety-pass/research/pose-chart.md) shows the range, never a menu. The writer chooses who gets which kind; code only counts.
+3. **The mix: about 50% big movement, 40% attitude, 10% quiet** (pt 1966; a guide, from the census of all 1,088 units of Live A Hero, NIKKE and Fate/Grand Order, [E-0611](../../experiments/E-0611-pose-census-of-every-unit-in-live-a-hero-nikke-and-fate-gran/README.md)). About one in four sits, kneels, crouches or lies.
+   - **Big movement:** could not be held for a minute, in a fight or at a trade: a leap into a swing, a smith mid-blow with sparks flying, a cook slamming a cleaver through salt meat.
+   - **Attitude:** a held pose with character: a flex, leaning on the planted sword with a smirk, holding out a ladle with a wink.
+   - **Quiet:** at rest, or absorbed in something small: dozing beside the pot, a bear asleep across the lap.
+4. **A worker in big movement is doing the trade itself** (pt 1971): hands, tool and the thing being made in one action; never leaping, cheering or posing with the goods. The big movements are shared between fighters and workers: left alone, the writer gave four of five to fighters and made the one worker leap for joy.
+5. **Most face the viewer, at work and in a fight too** (pt 1973): the body does the action, the face turns to us. About nine in ten; a rare one looks away because of who they are (a blushing one). It has to be said: "his face turned to the viewer, eyes on the viewer". Unsaid, a person at work looks at the work.
+6. **The pose is one sentence, 12 to 22 words:** what they are doing with their own kit, the expression, where they look. One instant, one action. No feet, grips, fingers or eyebrows: "short prompts draw better" (pt 1958). "Dynamic action shot:" opens a big movement only; attitude and quiet have no opening.
+7. **A plain place** (pt 1762), 6 to 14 words: the hour, the weather if outdoors, a common place where this person would be doing this, in old materials (stone, timber, plaster, iron). No two alike among neighbours.
+8. **Lean words** (pts 1764, 1767): outfit about 20, kit under 10, colours of fur or skin, hair and eyes under 25, each face 2 to 5 in this person's own way. The body type is said in full, never trimmed. The whole prompt is 340 to 400 words with its fixed blocks.
+9. **Fixed blocks:** Clean Cel B ([art.md](art.md#2-the-finishes)); faces head and shoulders, turned 15 degrees, thin cyan lines between, clear background (section 7).
+10. **Checks:** lookalikes by reading the pose texts across the table, never the pictures. **No vision read on the first pass**, perhaps one near release for errors such as three arms (pt 1954). Clothed men drawn slimmer than written are left alone (pt 1954).
+11. **Thralls** (pt 1954): the disposition shows in the face and the pose. How is still open; their own pilot comes after the mercs.
+
+### Earlier splash rules that still hold
 
 - **Finish:** the illustration block word for word ([art.md](art.md#2-the-finishes)); the light comes from the place and reflects from its materials onto the figure (pt 1676). Keep the sprite-specific “Ink and paint” instruction off illustrations (pt 1146). Use Clean Cel B (pt 1793).
 - **The prompt is lean** (pt 1764: "the lean prompt one has the best splash art quality"; about 280 words now, from 740): the outfit in about 20 words, the kit in under 10, the subject (fur or skin, eyes, hair, build) in about 30, the pose in one plain sentence ("He swings the greatsword sideways with both hands, smiling brightly at the viewer."), a plain place, each face in two to five words. **The body type is never trimmed** (pt 1767: "right now it looks the same as the hunk one"): it is named with its own musculature: bara "a towering bara build: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs"; musclegut "big muscles with a big round belly, heavy shoulders"; hunk, slender and the others likewise (section 3). The table keeps the full description; the prompt takes only what makes the person recognisable. No feet, grip or brow by brow directions: the model composes. The fixed layout, style and background lines stay (E-0564 `tables/wolfkin-man/pics/prompts-lean`).
 - **Full painted scene, opaque, to every edge and corner** (D-1273, pt 1599); the whole figure, hair or horns to soles, its gear and a readable face inside the painting.
-- **The moment:** work, combat or a quiet moment, mixed in every group (D-1254, pt 1400), as a guide, variety first (next rule): a fighting style leans combat, a work skill work (work 3, combat 1, quiet 2), thralls work 3 and quiet 2 of five, combat classes combat 2, work 2, quiet 1. Work: mid-motion, tool in hand, the work in view, the face showing how they feel about it (pt 1400); the motion is the trade's own (pouring, kneading, hauling, sharpening, tasting, stitching), not the top of a swing. Combat: one readable instant of attack with the actual weapon or casting style (pt 1687); the leaping Wolfkin of E-0558 is the bar for readability (the whole body clear, the result visible), not a pose to copy: a thrust, a low sweep, a parry, an aimed shot or a cast read as well. Quiet: a stolen moment of rest, an interrupted task.
-- **Varied poses, and dynamic ones for anyone** (pt 1768: "just make them VARIED actually", "dynamic also works for non fighters"): lean dynamic ("the dynamic ones are far more striking", above all the executioner spinning low with his axe sweeping in a wide circle, cloak and hair flying), vary which movement it is, and keep a calm pose where the person is quiet, with no fixed share; fighters, workers and thralls can all be caught in full movement (a cook tossing a pan of flames, a smith mid-blow with sparks flying, a thrall hauling a cart uphill). A dynamic pose is one sentence that names one big movement and what flies with it ("Dynamic action shot: he leaps forward through the air in a charge, the greatsword swinging wide behind him, laughing."). The pose fits the person, and no two looks of a group make the same movement.
+- **A fight** shows one readable instant of attack with the actual weapon or casting style (pt 1687): a thrust, a low sweep, a parry, an aimed shot or a cast, the whole body clear and the result visible (E-0558's leaping Wolfkin is the bar for readability, not a pose to copy). **Work** shows the trade's own motion (pouring, kneading, hauling, sharpening), not always the top of a swing, and the face shows how they feel about it (pt 1400).
+- **Vary which movement it is** (pt 1768: "just make them VARIED actually"): name one big movement and what flies with it; no two looks of a group make the same movement.
 - **Write the person, not a pose kit:** start from the character's twist and personality; each splash tells a different story even with the scenery hidden ([splash method](../../v6/tools/merc-looks/splashes.md), E-0555). The pose survey (E-0213 `research/pose-chart.md`) gives ideas by build and weapon (pt 1741); choose the moment and viewpoint for each; no camera quotas.
 - **Pose shapes** (`splash.shape`, tagged by the writer so code can count them; pt 1718): overhead, side swing, thrust or lunge, leap, draw or aim, cast or channel, throw or toss, brace or block, haul, carry or drag, power stance, turn, lean, sit, kneel or crouch, recline or lie, walk or stride. No shape twice in a group, none over 12% of a table, overhead swings and raises at most 8% (the first pilot drew six overhead swings in sixteen looks, E-0562).
 - **The place fits the character** (pt 1741: "like say i have a concept for a smith. then i expect the background to be relevant"): the writer picks it from [places.md](places.md), the one place list shared with event pictures, as inspiration, never a limit (pts 1693, 1703), from the character and its moment: a smith mid-work at an anvil, a rack of swords behind (D-1254); a gladiator in the arena, or at rest in his cell (pt 1649). Places vary lightly (pt 1741). Necessary props stay.

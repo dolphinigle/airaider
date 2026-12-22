@@ -333,6 +333,7 @@ Rules:
 - **Quest concept art in the game's sprite style lands when every brief is held to what the game can draw: figures only in their own sprite poses, effects only laid over unchanged sprites, figure size pinned by a ground line and head-top lines** (E-0607, pts 1925-1959): asking a height ratio ("55% of the frame") changed nothing (0.36-0.45 either way); naming where the feet and head tops sit lifted figures to 0.44-0.51, and the drawn size still varies about ±4 points draw to draw, so the picks are the biggest clean draws. Two zero-context readers before each draw and Haiku reads after (person-by-person age, crosses, facing, a 5% grid for size, side-by-side pairs for close calls) carried 25 finals.
 
 - **Gacha games present a unit in a held pose and keep movement for the showpiece art.** Of all 1,088 units of three games, standard art is caught in big movement in 2 to 10% of pictures, Live A Hero's evolved art in 77% and FGO's final art in 27%; about three in four look at the viewer. (E-0611)
+- **A splash writer has to be told where the face looks and that a worker does the trade itself; unsaid, workers look at their work, and big movement drifts to fighters and leaps.** (E-0613)
 ## Doesn't work
 
 - **A divider position alone cannot set a splash canvas.** The offline worker omitted the square size. All 405 installed paintings from that path used taller originals. Ask for the full 1024 × 1024 square and the 768 × 1024 painted panel explicitly, then check the returned geometry and card crop independently of opacity. (E-0547)
