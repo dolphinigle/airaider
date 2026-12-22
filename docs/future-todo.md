@@ -799,7 +799,7 @@ Today the Infirmary's patient places open only with its tier-1 Patient beds upgr
 
 **Status:** open · **Reported:** 2026-12-09
 
-**The idle is settled (2026-12-23, D-1103 point 2054, E-0623):** option 1, a shader on one picture ("amazing"). Open here: anything else that should move this way.
+**The idle is settled (2026-12-23, D-1103 point 2054, E-0623):** option 1, a shader on one picture ("amazing"). Next, when the v6 sheets are made (point 2055): `tools/fx-read.py` also asks for loose parts, the planted weapon line and the held thing (trial on about twenty sprites), and the same breathing is tried on the other held frames.
 
 The designer asked whether the two-sprite idle can be made smoother without drawing many more frames, then, verbatim: “ok just keep the options for v6 expeirments when we get there then, good poinst.”
 

@@ -3809,3 +3809,8 @@ Fixed on the way: the filler's words are pale tea brown (lightened in the pixels
    - **How it moves** (`godot/breath.gdshader`): chest and shoulders rise, the head rides along, hair, cloth and tail follow late, feet and a weapon on the ground stay still.
    - **What it needs from each sprite:** the body points (head, neck, chest, belt, ground), which Haiku reads for every sheet already (`.fx.json`); and three things not read yet, set by hand in the demo: the loose parts (hair, cape, tail), the weapon line planted on the ground, a thing held in the hand. The plan is to ask for them in the same Haiku read; not tried yet.
    - v5 stays as it is, with its two idle frames. No pose rule for sad is written yet ("sprite pose writing isnt planned yet").
+
+2055. **The breathing is for all sprites, and its three extra marks ride on the Haiku read every sheet gets; idle B is replaced by sad, confirmed (2026-12-23, the designer; E-0623; confirms point 2054).** Verbatim: "ok if it can ride on that haiku check its perfectly fine. good, lets use that, and probably going to use that for all the other sprites too. then we can replace idle-B with sad."
+   - **Haiku read:** `tools/fx-read.py` also asks for the loose parts (hair, cape, tail), the line of a weapon resting on the ground, and a thing held in the hand. No second pass. First a trial on about twenty sprites.
+   - **"All the other sprites" (Claude's reading; "probably"):** every unit, and also the other frames that are held still (sad, rest, leisure, talk, angry), so that none of them stands frozen. The demo showed only the standing idle; the held poses need their own look first, since somebody lying down breathes another way.
+   - v6 only. Built when the v6 sheets are made.
