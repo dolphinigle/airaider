@@ -9,7 +9,9 @@ W19 = load('w19', 'E-0619-*/write.py'); S = W19.H.S; M = S.table(T); P = M.P; D 
 ALL = sorted((x for x in M.rows() if x['kind'] == KIND), key=lambda x: ('(work skill)' in x['job'], x['group'], x['id'])); R = {x['id']: x for x in ALL}
 NB = round(len(ALL) / 22) if KIND == 'merc' else round(len(ALL) / 21); BATCH = {n + 1: ALL[n::NB] for n in range(NB)}
 F = [f for f in W19.F if f != 'res' or KIND == 'thrall']
-FACE = 'ears, muzzle, tongue, fangs, the tilt of the head' if FUR else 'eyes, brows, mouth, a blush, ' + {'elf': 'the long ears, ', 'catkin': 'the cat ears, ', 'wolfkin': 'the wolf ears, ', 'orc': 'the tusks, '}.get(RACE, '') + 'the tilt of the head'
+FACE = 'ears, muzzle, tongue, fangs, the tilt of the head' if FUR else 'eyes, brows, mouth, a blush, ' + {'elf': 'now and then the ears, ', 'catkin': 'the cat ears, ', 'wolfkin': 'the wolf ears, ', 'orc': 'the tusks, '}.get(RACE, '') + 'the tilt of the head'
+EARS = '''under 10 words. Where the hairstyle leaves the ears free (tied back, short, tucked behind them): "pointed ears", with an earring or a droop if the table gives one. Where the hair would fall over them (long and loose, thick curls, a heavy bob): the tips still show, "pointed ear tips peeking out of the hair". Never hidden altogether, and never a word for their length (long, slender, very).'''
+if RACE == 'elf': F.insert(F.index('faces'), 'ears')
 def sub(b, *pairs):
     for a, c in pairs: assert a in b, a; b = b.replace(a, c)
     return b
@@ -24,6 +26,7 @@ These {n} are part of one table of {len(ALL)} {WHO}, so players see them next to
 - In "out", clothes that cover the body say so as the table does: closed to the neck, falling to the ankles, long sleeves.'''
         b = sub(b, ("in this person's own way (", f"in this person's own way: start from the twist and the humour and use the whole face ({FACE}), so no two people share a set ("))
     if not FUR: b = re.sub(r'- "look":.*?\n', f'''- "look": skin, hair (its colour, length and cut{", since hair is the first thing that tells two women apart" if WOMAN else ""}), eyes, and a bold mark if there is one, under 25 words, no build.\n''', b)
+    if RACE == 'elf': b += '\n- "ears": ' + EARS + ' Say nothing of the ears in "look".'
     if WOMAN: b += '\nEvery one is a grown woman with an adult face and an adult life behind her, whatever her manner. In a leap, a kick or a fall her skirt or coat still covers her.' + (' A flushed, lusty one stays flushed in all four faces.' if KIND == 'merc' else ' Those who serve guests do just that: they pour, carry, sing or clear away, dressed and busy, and their charm is wit.')
     return b
 def lines(k=KIND): return {x['id']: x for f in sorted(glob.glob(f'{HERE}/{T}-{k}/batches/*.json')) for x in json.load(open(f))}
@@ -100,8 +103,25 @@ Reply with one JSON object per person, in this order, each on ONE line: {{"id", 
     for i in ids: print(i, '|', R[i].get('disposition') or R[i]['archetypeFamily'], '|', new[i])
 def prompts(ids):
     L = lines(); Q = []; os.makedirs(O + '/prompts', exist_ok=True); k = lambda s: '\x01' + s.strip().rstrip('.') + '\x02' if s else ''  # the marks keep lean() from turning a "he" beside her into "she"
-    for i in ids: l = L[i]; assert R[i].get('bulge') != 'large', i; Q.append(dict(id=i, out=k(l['out']), lower='', res=k(l.get('res', '')), kit=k(l['kit']), look=k(l['look']), pose=k(('Dynamic action shot: ' if l['kind'] == 'movement' else '') + l['pose']), place=k(l['place']), faces=[k(f) for f in l['faces']]))
+    for i in ids: l = L[i]; assert R[i].get('bulge') != 'large', i; Q.append(dict(id=i, out=k(l['out']), lower='', res=k(l.get('res', '')), kit=k(l['kit']), look=k(noears(l['look'])), ears=l.get('ears', ''), pose=k(('Dynamic action shot: ' if l['kind'] == 'movement' else '') + l['pose']), place=k(l['place']), faces=[k(f) for f in l['faces']]))
     M.ask = lambda a, b, effort='low': ('\n'.join(json.dumps(d, ensure_ascii=False) for d in Q), 0); f = f'{HERE}/raw/{T}-{KIND}/tmp'; M.lean(os.path.relpath(f, M.D), ids)
-    for i in ids: open(f'{O}/prompts/{i}.txt', 'w').write(open(f'{f}/prompts/{i}.txt').read())
+    for i in ids:
+        p = open(f'{f}/prompts/{i}.txt').read()
+        if RACE == 'elf': a = f'an elf {GEN}, pointed ears;'; assert p.count(a) == 1 and L[i]['ears'], i; p = p.replace(a, f"an elf {GEN}, {L[i]['ears'].strip().rstrip('.')};"); assert not re.search(r'(?:long|slender|slim)\b[\w ,-]{0,20}\bears', p), i
+        open(f'{O}/prompts/{i}.txt', 'w').write(p)
+def noears(s): return ', '.join(c for c in s.rstrip('.').split(', ') if not re.search(r'\bears\b', c)) if RACE == 'elf' else s
+def ears():
+    """The ears line for looks written before the rule (D-1103 point 2023): one Opus low call reads every hairstyle."""
+    L = lines(); ids = list(L); sysm = f'You write how the ears of {len(ids)} finished elf characters are drawn in their splash pictures, from each one\'s hairstyle. "ears": {EARS}\nReply with one JSON object per character, in this order, each on ONE line: {{"id", "ears"}}.'
+    def go():
+        r = P.lastjson(P.ask(sysm, '\n'.join(f"{i} | {R[i]['face']}" for i in ids), effort='low', writes=False)[0], len(ids)); assert [x['id'] for x in r] == ids
+        for x in r: assert re.search(r'\bears?\b', x['ears']) and not re.search(r'\b(?:long|slender|slim|hidden|very)\b', x['ears']) and len(x['ears'].split()) <= 14, x
+        return {x['id']: x['ears'] for x in r}
+    new = P.tries(go, 'ears')
+    for g in glob.glob(O + '/batches/*.json'):
+        b = json.load(open(g))
+        for x in b: x['ears'] = new[x['id']]; x['look'] = noears(x['look'])
+        json.dump(b, open(g, 'w'), indent=1, ensure_ascii=False)
+    print(sum('tip' in v for v in new.values()), 'show the tips only, of', len(new)); print(collections.Counter(new.values()).most_common(12))
 if __name__ == '__main__':
-    c, a = sys.argv[3], sys.argv[4:]; {'brief': lambda: print(system(22), '\n\n', row(ALL[0])), 'batch': lambda: batch([int(x) for x in a]), 'count': count, 'alike': alike, 'redo': lambda: redo(a[0]), 'faces': lambda: faces(a[0]), 'prompts': lambda: prompts(a)}[c]()
+    c, a = sys.argv[3], sys.argv[4:]; {'brief': lambda: print(system(22), '\n\n', row(ALL[0])), 'batch': lambda: batch([int(x) for x in a]), 'count': count, 'alike': alike, 'ears': ears, 'redo': lambda: redo(a[0]), 'faces': lambda: faces(a[0]), 'prompts': lambda: prompts(a)}[c]()

@@ -108,6 +108,6 @@ for K in ('merc', 'thrall'):
 # the elf ears (E-0620, the designer: "the elf ears are way too long on some lol"): old, then the shorter wordings and ears under the hair
 data['ears'] = []
 for v, i in [('b', i) for i in ('cooking-5', 'smithing-4', 'tailoring-4', 'thrall-nature-3')] + [('c', i) for i in ('lore-1', 'thrall-melee-1', 'weapon-and-shield-1', 'thrall-negotiation-3')]:
-    data['ears'].append({'name': R20[i]['name'].removesuffix(' thrall'), 'set': v, 'pics': [['Before', f'pics/ew-{i}.webp']] + [[t, webp(f'{S20}/raw/ears/k{q}/{i}.png', f'ear{q}-{i}')] for q, t in ([('a', 'A: "pointed ears"'), ('b', 'B: "only a little longer than human ears"')] if v == 'b' else [('c', 'Under the hair')])]})
+    data['ears'].append({'name': R20[i]['name'].removesuffix(' thrall'), 'set': v, 'pics': [['Before', f'pics/ew-{i}.webp']] + [[t, webp(f'{S20}/raw/ears/k{q}/{i}.png', f'ear{q}-{i}')] for q, t in ([('a', 'A: "pointed ears"'), ('b', 'B: "only a little longer than human ears"')] if v == 'b' else [('c', 'First try: ' + ('hidden altogether' if i in ('thrall-melee-1', 'weapon-and-shield-1') else 'only a part shows'))] + ([('d', 'Now: the tips peek out')] if i in ('thrall-melee-1', 'weapon-and-shield-1') else []))]})
 open(out + '/index.html', 'w').write(open(H + '/armour-template.html').read().replace('__DATA__', json.dumps(data, ensure_ascii=False).replace('</', '<\\/')))
 for t in []: print(t['title'], t['lede'], json.dumps(t['figs'], ensure_ascii=False), json.dumps(t['wolf'][2:], ensure_ascii=False))

@@ -59,4 +59,6 @@ The designer: "the elf ears are way too long on some lol, what gives?" and "you 
 
 "Ears hidden under her hair": none seen on 2 of 2; "tips just peeking through" and "partly covered": partly seen on 2 of 2 (`ears-c`). The twenty before: 0.34 to 0.76. Page tab "Elf ears".
 
-Waiting for the designer's pick; then the wording goes into `lean()` and the writer's brief, a call decides from each hairstyle whose ears are covered, and the same for the elf men.
+**The designer: "i think pointed ears one is fine. under the hair is good. but some makes no sense, like the arena champion, it should still hint a little outside."** So wording A, and tips always peeking out. Done: `lean()` says "pointed ears"; the writer gives an `ears` line per look, and `python3 write.py TABLE KIND ears` wrote it for these 304 from their hairstyles (about 120 show the tips only); "long" is out of `face` in all 609 elf rows of the table, men too. The arena champion and the shield knight drawn again (`ears-d`): the tips show on both, 0.28 and 0.29 of the face height. The game's live redraw (`v5/src/unitart/prompts.ts`, `data/pools.json`) still says "long pointed ears"; it changes when the new table goes in.
+
+Waiting for the designer's word on the elf women as a whole.

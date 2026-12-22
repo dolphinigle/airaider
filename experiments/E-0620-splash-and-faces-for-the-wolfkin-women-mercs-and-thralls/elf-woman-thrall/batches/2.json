@@ -11,13 +11,14 @@
   "out": "a loose faded murky-green linen shirt with a deep neckline, a wide smoke-brown cloth waistband, a ragged smoke-brown cloak collar, a long full smoke-brown skirt with acid-yellow stains, cloth foot wraps",
   "res": "rough iron manacles on both wrists joined by a short chain, a hinged iron neck collar with a short broken chain",
   "kit": "a big round glass flask of foaming acid-yellow soap",
-  "look": "fair skin, huge wavy teal hair tumbling past her shoulders, bright yellow-green eyes, heavy dark brows, long pointed ears, a bold arched nose",
+  "look": "fair skin, huge wavy teal hair tumbling past her shoulders, bright yellow-green eyes, heavy dark brows, a bold arched nose",
   "faces": [
    "one brow grandly raised",
    "huge triumphant open grin",
    "thunderous brows, bellowing mouth",
    "stage gasp, eyes blazing wide"
-  ]
+  ],
+  "ears": "pointed ear tips peeking out of the hair"
  },
  {
   "id": "thrall-animal-handling-2",
@@ -31,13 +32,14 @@
   "out": "a loose faded-olive wool coat-dress buttoned down the front to below the knee, a wide cream collar with a rust-orange moth brooch, sagging pockets, darned cream stockings, scuffed brown ankle boots",
   "res": "",
   "kit": "a small domed wicker cage of pale moths and cocoons",
-  "look": "pale skin, frizzy dark-green hair in a loose high knot with stray curls, big bright orange eyes, faint shadows under them, long pointed ears",
+  "look": "pale skin, frizzy dark-green hair in a loose high knot with stray curls, big bright orange eyes, faint shadows under them",
   "faces": [
    "fixed stare, lips slightly parted",
    "enraptured eyes, tiny dreamy smile",
    "unblinking glare, tight little mouth",
    "ears shot up, breath held"
-  ]
+  ],
+  "ears": "pointed ears"
  },
  {
   "id": "thrall-artistry-2",
@@ -51,13 +53,14 @@
   "out": "a sleeveless bone-white linen wrap bodice wound flat from chest to waist, dove-grey cloth strips at the ribs, a calf-length torn dove-grey gauze skirt over an opaque bone-white underskirt, bone-white foot wraps",
   "res": "a thin hammered ring of rough dark iron round her neck, plain and smooth",
   "kit": "a long faded dove-grey silk scarf with frayed ends",
-  "look": "porcelain skin, glossy black hair in a smooth high knot, almond-shaped rose-pink eyes, thin arched brows, long fine pointed ears, a faded rose ribbon on one wrist",
+  "look": "porcelain skin, glossy black hair in a smooth high knot, almond-shaped rose-pink eyes, thin arched brows, a faded rose ribbon on one wrist",
   "faces": [
    "long neck, head turned, critical side-eye",
    "proud streaming tears, wobbling chin",
    "pained wince, eyes shut, teeth clenched",
    "one eye peeking, mouth dragged down"
-  ]
+  ],
+  "ears": "pointed ears"
  },
  {
   "id": "thrall-athletics-2",
@@ -71,13 +74,14 @@
   "out": "a sleeveless stone-grey rough wool tunic with a high frayed neckline, a wide faded indigo cloth belt, long patched indigo trousers bound at the calves with bone-coloured linen strips, matching foot wraps",
   "res": "a rough dark iron manacle on each wrist joined by a short chain, a broad flat iron neck collar",
   "kit": "a squared wooden roof beam on her shoulder",
-  "look": "fair wet skin, straight black hair parted in the middle and tied in a long low tail, narrow steel-grey eyes, straight black brows, long pointed ears",
+  "look": "fair wet skin, straight black hair parted in the middle and tied in a long low tail, narrow steel-grey eyes, straight black brows",
   "faces": [
    "chin tucked, eyes fixed far ahead",
    "eyes shut, long contented exhale",
    "forehead lowered like a ram",
    "ears swing forward, mouth stays shut"
-  ]
+  ],
+  "ears": "pointed ears"
  },
  {
   "id": "thrall-cooking-2",
@@ -91,13 +95,14 @@
   "out": "a loose charcoal sackcloth smock falling to the floor, with long flaring sleeves and a jagged hem, a ragged soot-brown hood with a short shoulder cape, a dull purple cloth belt, soot-brown foot wraps",
   "res": "a thin hammered ring of rough dark iron round her neck, plain and smooth",
   "kit": "a long black iron ladle of steaming stew",
-  "look": "smooth ash-grey skin, long straight violet hair with blunt bangs, bright yellow eyes, dark plum lips, very long pointed ears",
+  "look": "smooth ash-grey skin, long straight violet hair with blunt bangs, bright yellow eyes, dark plum lips",
   "faces": [
    "mysterious smirk, one raised brow",
    "gleaming eyes, grand dark-lipped grin",
    "looming scowl, curled plum lip",
    "yellow eyes round, bangs askew"
-  ]
+  ],
+  "ears": "pointed ear tips peeking out of the hair"
  },
  {
   "id": "thrall-crafting-2",
@@ -111,13 +116,14 @@
   "out": "a sleeveless dull-mustard vest of sackcloth patches, high at the neck and laced down the front, a clay-brown knee-length wrapped skirt, a broad faded-green cloth waistband, faded-green foot wraps",
   "res": "a single plain hemp cord knotted loosely round her left wrist",
   "kit": "a half-bound birch-twig broom trailing loose twine",
-  "look": "golden skin thick with freckles, springy ginger curls cut to the chin, large hazel eyes, a wide dimpled mouth, long pointed ears",
+  "look": "golden skin thick with freckles, springy ginger curls cut to the chin, large hazel eyes, a wide dimpled mouth",
   "faces": [
    "humming, dimples just showing",
    "beaming mid-song, cheeks round",
    "puffed freckled cheeks, pursed lips",
    "song cut short, mouth round"
-  ]
+  ],
+  "ears": "pointed ear tips peeking out of the hair"
  },
  {
   "id": "thrall-doctor-2",
@@ -137,7 +143,8 @@
    "proud little smile, glowing cheeks",
    "prim frown, teacher's stern look",
    "gold eyes round, lip bitten"
-  ]
+  ],
+  "ears": "pointed ears, one tip peeking out of the hair"
  },
  {
   "id": "thrall-intimidation-2",
@@ -151,13 +158,14 @@
   "out": "a faded navy wool wrap coat-dress to mid-calf with a deep crossed neckline, one side slit, broad dove-grey lapels and cuffs, a wide dusty-violet cloth sash, scuffed low navy boots",
   "res": "a thin plain rawhide collar low round her neck",
   "kit": "an unlit iron hand lantern with cloudy glass",
-  "look": "dusky violet-grey skin, long dark-plum hair in a loose low side-parted tail, calm lilac eyes, full lips, long pointed ears with small silver hoops",
+  "look": "dusky violet-grey skin, long dark-plum hair in a loose low side-parted tail, calm lilac eyes, full lips",
   "faces": [
    "soft smile, half-lowered lids",
    "warm low chuckle, crinkled eyes",
    "same smile, eyes gone cold",
    "lashes lifted, amused small 'oh'"
-  ]
+  ],
+  "ears": "pointed ears with small silver hoops"
  },
  {
   "id": "thrall-leadership-2",
@@ -171,13 +179,14 @@
   "out": "a sleeveless tan homespun vest with mismatched wooden buttons and dull navy patches, over a close off-white linen shift with elbow-length sleeves, a straight dull navy sackcloth calf-length skirt, rope-soled shoes",
   "res": "",
   "kit": "a flat wooden roster board of coloured pegs",
-  "look": "warm golden skin, sleek straight jet-black shoulder-length hair tucked behind one ear, bright amber eyes, a slim pointed nose, long pointed ears",
+  "look": "warm golden skin, sleek straight jet-black shoulder-length hair tucked behind one ear, bright amber eyes, a slim pointed nose",
   "faces": [
    "one brow up, eyes measuring",
    "slow smile, plan working",
    "smile thinned, eyes narrowed sharp",
    "quick blink, already recalculating"
-  ]
+  ],
+  "ears": "pointed ears, one tip peeking out of the hair"
  },
  {
   "id": "thrall-lore-2",
@@ -191,13 +200,14 @@
   "out": "a faded umber wool jacket closed to a high standing collar, long sleeves, worn wooden buttons, parchment piping and darned elbows, a narrow matching skirt falling to the ankles, scuffed dark-brown ankle boots",
   "res": "",
   "kit": "four old cloth-bound books with plain blank spines",
-  "look": "fair skin, dark brown hair in a smooth tight French twist with a dull jade hairpin, narrow jade-green eyes, firm rose-brown lips, long pointed ears",
+  "look": "fair skin, dark brown hair in a smooth tight French twist with a dull jade hairpin, narrow jade-green eyes, firm rose-brown lips",
   "faces": [
    "level look, one brow raised",
    "precise nod, corners just lifted",
    "icy squint, lips pressed thin",
    "both brows up, posture perfect"
-  ]
+  ],
+  "ears": "pointed ears"
  },
  {
   "id": "thrall-magic-2",
@@ -217,7 +227,8 @@
    "fixed bright smile, glassy eyes",
    "smile gone, eyes unblinking",
    "head tilted, pupils tiny, blank"
-  ]
+  ],
+  "ears": "pointed ears"
  },
  {
   "id": "thrall-melee-2",
@@ -231,13 +242,14 @@
   "out": "a battered closed cuirass of dull bronze bands, shut over chest and belly, one bronze shoulder guard with a red tassel, a faded-red sleeveless tunic, a dark hide-strip skirt to mid-thigh, knee-strapped sandals",
   "res": "a thin dark iron collar round her neck, plain and smooth",
   "kit": "a broad straight legion short sword",
-  "look": "warm bronzed skin, dark-brown hair in a short wavy crop swept off her forehead, steady grey eyes, thick level brows, a square jaw, long pointed ears",
+  "look": "warm bronzed skin, dark-brown hair in a short wavy crop swept off her forehead, steady grey eyes, thick level brows, a square jaw",
   "faces": [
    "steady eyes, firm closed mouth",
    "respectful nod, small crooked smile",
    "lowered brows, clenched square jaw",
    "sharp inhale, eyes still locked"
-  ]
+  ],
+  "ears": "pointed ears"
  },
  {
   "id": "thrall-mining-2",
@@ -257,7 +269,8 @@
    "small smug smile, lashes lowered",
    "curled lip, one brow arched",
    "scandalised gasp, pink ear tips"
-  ]
+  ],
+  "ears": "pointed ears"
  },
  {
   "id": "thrall-nature-2",
@@ -271,13 +284,14 @@
   "out": "a sleeveless ash-grey sackcloth dress, straight and close to the knee, with a high square neckline, laced down both sides with dull plum cord over a bone linen underlayer, bone foot wraps",
   "res": "a riveted band of rough dark iron locked round her neck, plain and smooth",
   "kit": "a small hooked pruning knife and a grape bunch",
-  "look": "pale fair skin, silver-lilac hair in a sharp straight chin-length bob parted in the middle, cool violet eyes, silver lashes, long slender pointed ears",
+  "look": "pale fair skin, silver-lilac hair in a sharp straight chin-length bob parted in the middle, cool violet eyes, silver lashes",
   "faces": [
    "still mouth, unreadable violet stare",
    "lashes lowered, almost a smile",
    "colder stare, ears drawn back",
    "single ear twitch, frozen face"
-  ]
+  ],
+  "ears": "pointed ear tips peeking out of the hair"
  },
  {
   "id": "thrall-negotiation-2",
@@ -291,13 +305,14 @@
   "out": "a loose sleeveless dull ochre linen shirt unlaced to the breastbone, half tucked into baggy smoke-grey sackcloth trousers with a faded green patch, tied at the knees with cord, flat rope sandals",
   "res": "a rough iron cuff on each wrist joined by a short dark chain, a thin plain iron neck collar",
   "kit": "small brass hand scales and heaped red spice",
-  "look": "fair freckled skin, fox-orange hair in a short tousled bob flicking out at the jaw, narrow bright green eyes, an upturned nose, long pointed ears",
+  "look": "fair freckled skin, fox-orange hair in a short tousled bob flicking out at the jaw, narrow bright green eyes, an upturned nose",
   "faces": [
    "sideways look, crooked half-smile",
    "foxy grin, freckled nose wrinkled",
    "bared teeth, haggler's glare",
    "caught-out blink, sheepish grimace"
-  ]
+  ],
+  "ears": "pointed ear tips peeking out of the hair"
  },
  {
   "id": "thrall-ranged-2",
@@ -311,13 +326,14 @@
   "out": "a faded pink one-shouldered hip-length tunic with a slanting neckline and ragged hem, a high dull cream cloth sash, short frayed dark moss breeches, dull cream cloth foot wraps",
   "res": "a thin hammered ring of dark iron round her neck, plain and smooth",
   "kit": "five slim steel darts with dull cream feathers",
-  "look": "fair skin, golden-orange hair in a short bob with ends flipped outward, bright almond-shaped pink eyes, a wide smirking mouth, long pointed ears",
+  "look": "fair skin, golden-orange hair in a short bob with ends flipped outward, bright almond-shaped pink eyes, a wide smirking mouth",
   "faces": [
    "smug smirk, one raised brow",
    "tongue-out winner's grin",
    "big pout, puffed cheeks",
    "dropped jaw, ears drooping"
-  ]
+  ],
+  "ears": "pointed ear tips peeking out of the hair"
  },
  {
   "id": "thrall-roguery-2",
@@ -331,13 +347,14 @@
   "out": "a ragged grey-violet linen shift with narrow frayed straps, bound snug from hip to breast with dull black ribbon, an uneven torn skirt from knee to calf, dull black cloth foot wraps",
   "res": "a snug rough hide cuff tied with cord round each wrist, the two not joined",
   "kit": "a small porcelain cup of tea on a saucer",
-  "look": "very pale skin, a faint pink blush, long straight lavender hair to the waist, side locks tied with dark red ribbon, deep red eyes, long slim pointed ears",
+  "look": "very pale skin, a faint pink blush, long straight lavender hair to the waist, side locks tied with dark red ribbon, deep red eyes",
   "faces": [
    "sweet smile, never blinking",
    "deep blush, adoring wide eyes",
    "smile stays, red eyes burn",
    "smile cracks, lashes trembling"
-  ]
+  ],
+  "ears": "pointed ear tips peeking out of the hair"
  },
  {
   "id": "thrall-smithing-2",
@@ -351,13 +368,14 @@
   "out": "a snug faded-teal wool waistcoat with mismatched brass buttons, a warm-grey knitted shirt closed to the neck with long darned sleeves, warm-grey breeches buttoned below the knee, faded-teal stockings, scuffed buckled shoes",
   "res": "a thin cord bracelet with a small blank wooden tag round her left wrist",
   "kit": "a palm-sized open brass clockwork with tiny gears",
-  "look": "pale cool skin with a faint blush, tangled seaweed-green shoulder-length hair, large round gold eyes, long pointed ears, a small brass gear on a neck chain",
+  "look": "pale cool skin with a faint blush, tangled seaweed-green shoulder-length hair, large round gold eyes, a small brass gear on a neck chain",
   "faces": [
    "bashful glance through loose hair",
    "pink cheeks, small hopeful smile",
    "trembling pout, eyes turned away",
    "scarlet to the ear tips"
-  ]
+  ],
+  "ears": "pointed ear tips peeking out of the hair"
  },
  {
   "id": "thrall-spirit-2",
@@ -371,13 +389,14 @@
   "out": "a mended chapel-brown wool dress with a cream buttoned front, long sleeves with cream cuffs and a full calf-length skirt, a short cream shoulder cape edged in worn gold braid, scuffed brown laced boots",
   "res": "a single thin rope cord knotted round her left wrist, over the cuff",
   "kit": "a dark wooden candle staff with a glowing flame",
-  "look": "fair warm skin, light auburn hair in a short soft side-parted bob curling under the jaw, large honey-coloured eyes, long pointed ears, a gold sun charm",
+  "look": "fair warm skin, light auburn hair in a short soft side-parted bob curling under the jaw, large honey-coloured eyes, a gold sun charm",
   "faces": [
    "brows drawn up, lips pressed",
    "teary eyes, small brave smile",
    "quivering chin, pleading frown",
    "ears flattened, eyes squeezed shut"
-  ]
+  ],
+  "ears": "pointed ear tips peeking out of the hair"
  },
  {
   "id": "thrall-survival-2",
@@ -391,13 +410,14 @@
   "out": "a honey-brown hip-length linen tunic closed to the neck, long sleeves bound at the wrists with wax-yellow cloth, a wide wax-yellow cloth sash, close bark-brown leggings to the ankles, bark-brown foot wraps",
   "res": "a single thin cord tied round her left wrist, over the cloth binding",
   "kit": "a wooden frame of golden honeycomb dripping honey",
-  "look": "warm golden skin, amber-blonde hair in one thick braid down her back, clear brown eyes, full level brows, a firm jaw, long pointed ears",
+  "look": "warm golden skin, amber-blonde hair in one thick braid down her back, clear brown eyes, full level brows, a firm jaw",
   "faces": [
    "eyes crossed at bee on nose",
    "honey on lip, bashful beam",
    "lips rolled in, face slowly reddening",
    "frozen stiff, only eyes slide sideways"
-  ]
+  ],
+  "ears": "pointed ears"
  },
  {
   "id": "thrall-tailoring-2",
@@ -411,12 +431,13 @@
   "out": "a short bandeau of thick washed linen wrapped double and knotted in front, an uneven thigh-high skirt of patched linen and dull-blue cloth over linen under-shorts, a mud-brown waist cord, bare feet",
   "res": "",
   "kit": "a round wicker basket heaped with wet linen",
-  "look": "warm golden skin, fluffy peach-coloured shoulder-length hair with steam-curled ends, big sky-blue eyes, a soft short nose, long pointed ears tilting outward",
+  "look": "warm golden skin, fluffy peach-coloured shoulder-length hair with steam-curled ends, big sky-blue eyes, a soft short nose",
   "faces": [
    "dreamy eyes following a bubble",
    "sunny open-mouthed laugh",
    "scrunched nose, wobbly frown",
    "ears spread, giggling gasp"
-  ]
+  ],
+  "ears": "pointed ear tips peeking out of the hair"
  }
 ]
