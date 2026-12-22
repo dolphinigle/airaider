@@ -1,11 +1,12 @@
 // The sound set as data (D-1118; E-0405, D-1103 points 294-305): which file a sound name plays, on which bus, with what pitch and
 // volume. Pure: no Web Audio here, so it is tested (test/audio.test.ts). `sounds.json` is ported from E-0405 by scripts/port-sounds.mjs.
+// A `tune` (E-0610: the rarity tunes, Prestige) plays one at a time, over quieter music.
 // The files are outside git (/home/irvan/airaider-assets/sound/picked), served at `sound/` (v5/public/sound, a gitignored link).
 import SOUNDS_JSON from './sounds.json';
 
-export interface Take { file: string; pitch: readonly [number, number]; volume: readonly [number, number]; loop?: boolean }
+export interface Take { file: string; pitch: readonly [number, number]; volume: readonly [number, number]; loop?: boolean; tune?: boolean }
 export const SOUNDS: Readonly<Record<string, Take>> = SOUNDS_JSON as unknown as Record<string, Take>;
-/** A sounds.json event (75: fights, checks, the walk, home and the UI). */
+/** A sounds.json event (fights, checks, the walk, home and the UI). */
 export type SoundEvent = keyof typeof SOUNDS_JSON;
 /** Every name the player takes: an event, or a loop of ambience.json (`amb:<LOCATION dir>`, `wx:<weather kind>`). */
 export type AudioName = SoundEvent | `amb:${string}` | `wx:${string}`;

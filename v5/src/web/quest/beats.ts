@@ -19,7 +19,7 @@ import { holdRoomSpecs } from '../hold/art';
 import type { SheetRef } from '../stage/actor';
 import type { Outcome, Tier } from '../stage/beat';
 import type { WorkMaterial } from '../stage/fx';
-import type { SoundName } from '../stage/sound';
+import { LOOT_SOUND, type SoundName } from '../stage/sound';
 
 /** D-1103 point 954, the designer: "when mercs say something in quests pls add their 'grunts' to it", "the sound effects": a quest line's
  *  face sound (voice.ts): setting out plain, before a node serious, after it pleased. */
@@ -164,7 +164,7 @@ export const pieceHtml = (p: LootPiece): string => (p.good ? `<img class="gi" sr
 export const goldPiece = (n: number): LootPiece => ({ label: `${n} gold`, icon: '🪙', rc: 'gold', tier: 0, gold: n });
 /** The chime a piece lands with (E-0405 loot-*, coins-*): by its rarity word (wordOf), coins by the pile. */
 export const chimeOf = (p: LootPiece): SoundName =>
-  p.gold != null ? (p.gold >= 100 ? 'coins-pile' : 'coins-few') : (['loot-common', 'loot-common', 'loot-rare', 'loot-epic', 'loot-legendary', 'loot-legendary'] as const)[wordOf(p.tier)]!;
+  p.gold != null ? (p.gold >= 100 ? 'coins-pile' : 'coins-few') : LOOT_SOUND[wordOf(p.tier)]!;
 
 /** The work beat's impact by the skill worked (the stage's work materials, E-0399); a person is talked round, no impact. */
 const IMPACT: Record<string, WorkMaterial> = {

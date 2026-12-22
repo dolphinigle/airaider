@@ -1,20 +1,24 @@
-// The audio player's pure parts (D-1118): the sound set as data (web/audio/table.ts) against E-0405's sounds.json and ambience.json,
+// The audio player's pure parts (D-1118): the sound set as data (web/audio/table.ts) against E-0405's sounds.json and ambience.json and E-0610's final.json,
 // the draws inside each event's ranges, the loops' levels and muffle, and the earlier synth names mapped onto the set.
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { busOf, eventsOf, fileOf, isLoop, loopParams, MUFFLE, OPEN_HZ, pickIn, shotParams, sliderGain, SOUNDS, type Sfx } from '../src/web/audio/table';
-import { ambOf, wxOf, HIT_SOUND } from '../src/web/stage/sound';
+import { ambOf, wxOf, HIT_SOUND, LOOT_SOUND } from '../src/web/stage/sound';
 import { LOCATIONS } from '../src/engine/data/locations';
+import { isBack } from '../src/web/sound';
+import { dropSound } from '../src/web/tray/drag';
 
-const E = join(__dirname, '..', '..', 'experiments', 'E-0405-sound-set-for-the-quest-presentation-and-the-ui');
-interface Row { event: string; file: string; loop: boolean; vary: { pitch: [number, number]; volume: [number, number] } }
-const rows = JSON.parse(readFileSync(join(E, 'sounds.json'), 'utf8')) as Row[];
+const X = join(__dirname, '..', '..', 'experiments'), E = join(X, 'E-0405-sound-set-for-the-quest-presentation-and-the-ui');
+interface Row { event: string; file: string; loop: boolean; tune?: boolean; vary: { pitch: [number, number]; volume: [number, number] } }
+const base = JSON.parse(readFileSync(join(E, 'sounds.json'), 'utf8')) as Row[];
+const picks = JSON.parse(readFileSync(join(X, 'E-0610-combat-and-reward-sound-candidates-on-a-listening-page', 'final.json'), 'utf8')) as Row[]; // over E-0405's (point 1968)
+const rows = [...base.filter(r => !picks.some(p => p.event === r.event)), ...picks];
 const amb = JSON.parse(readFileSync(join(E, 'ambience.json'), 'utf8')) as { locations: Record<string, { file: string }>; weather: Record<string, { file: string }> };
 const fixed = (...rs: number[]) => { let i = 0; return () => rs[i++ % rs.length]!; };
 
 describe('the sound table', () => {
-  it('is sounds.json, one take an event (scripts/port-sounds.mjs is current)', () => {
+  it('is sounds.json under the later picks, one take an event (scripts/port-sounds.mjs is current)', () => {
     expect(Object.keys(SOUNDS).sort()).toEqual(rows.map(r => r.event).sort());
     for (const r of rows) {
       const t = SOUNDS[r.event]!;
@@ -23,6 +27,7 @@ describe('the sound table', () => {
       expect(t.pitch).toEqual(r.vary.pitch);
       expect(t.volume).toEqual(r.vary.volume);
       expect(isLoop(r.event)).toBe(r.loop);
+      expect(!!t.tune).toBe(!!r.tune);
     }
   });
   it('finds each LOCATION bed and each weather loop as ambience.json names them', () => {
@@ -35,6 +40,10 @@ describe('the sound table', () => {
     expect(busOf(ambOf('wilderness/greenskins'))).toBe('ambience');
     expect(busOf('fire')).toBe('ambience');
     expect(busOf('hit-flesh')).toBe('effects');
+  });
+  it('has a tune for each rarity word, each louder than the last', () => {
+    expect(LOOT_SOUND.length).toBe(6);
+    LOOT_SOUND.forEach((n, i) => { expect(SOUNDS[n]!.tune).toBe(true); if (i) expect(SOUNDS[n]!.volume[0]).toBeGreaterThan(SOUNDS[LOOT_SOUND[i - 1]!]!.volume[0]); });
   });
   it('has a take for every hit material the stage names', () => {
     for (const n of Object.values(HIT_SOUND)) expect(SOUNDS[n]).toBeTruthy();
@@ -74,6 +83,22 @@ describe('the draws', () => {
   });
   it('maps a slider on a squared curve', () => {
     expect(sliderGain(0)).toBe(0); expect(sliderGain(1)).toBe(1); expect(sliderGain(0.5)).toBeCloseTo(0.25); expect(sliderGain(2)).toBe(1);
+  });
+});
+
+describe('which sound a press or a drop makes', () => {
+  it('knows a Cancel or Back by its words, and leaves Close alone', () => {
+    for (const w of ['Cancel', '✕ Cancel', '← Back', '← Company', 'Back']) expect(isBack(w)).toBe(true);
+    for (const w of ['Close', '✕ Close', '✕', 'Background', 'Hire', 'To the bench', 'Go back to it']) expect(isBack(w)).toBe(false);
+  });
+  it('tells joining the squad, taking off and a Job apart', () => {
+    const c = (...cmds: object[]) => cmds.map(cmd => ({ cmd })) as unknown as Parameters<typeof dropSound>[0];
+    expect(dropSound(c({ t: 'squad', op: 'add' }, { t: 'squad', op: 'up' }))).toBe('squad');
+    expect(dropSound(c({ t: 'squad', op: 'remove' }, { t: 'squad', op: 'add' }))).toBe('squad');
+    expect(dropSound(c({ t: 'squad', op: 'remove' }))).toBe('unassign');
+    expect(dropSound(c({ t: 'unassign' }))).toBe('unassign');
+    expect(dropSound(c({ t: 'unassign' }, { t: 'assign' }))).toBe('drop');
+    expect(dropSound([])).toBe('drop');
   });
 });
 

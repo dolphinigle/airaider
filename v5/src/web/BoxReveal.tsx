@@ -15,6 +15,7 @@ import { GoodIcon } from './GoodIcon';
 import { KIND_ICON } from './look';
 import { StarRow, starNum, tipProps } from './icons';
 import { sfx } from './sound';
+import { LOOT_SOUND } from './stage/sound';
 import './pull.css';
 import './box-reveal.css';
 
@@ -109,9 +110,17 @@ function Reveal({ b, onClose }: { b: Lootbox; onClose: () => void }) {
     });
     return clear;
   }, [stage]); // eslint-disable-line react-hooks/exhaustive-deps
-  // the cue when the best lands
-  const played = useRef(false);
-  useEffect(() => { if (done && !played.current) { played.current = true; sfx(bestFlair >= 4 ? 'levelUp' : 'success'); } }, [done, bestFlair]);
+  // D-1103 point 1968: each find sounds its rarity's tune as it turns, never before (FT-085: no spoiler); of several at once, the rarest
+  const heard = useRef<Set<number>>(new Set());
+  useEffect(() => {
+    if (stage !== 'cards') return;
+    const now = finds.map((_, i) => i).filter(i => flipped[i] && !heard.current.has(i));
+    if (!now.length) return;
+    now.forEach(i => heard.current.add(i));
+    const top = order.filter(i => now.includes(i)).at(-1)!, f = finds[top]!;
+    sfx(f.drop ? LOOT_SOUND[flair(f) - 1]! : 'coins-few');
+  }, [stage, flipped, finds, order]);
+  useEffect(() => { if (b.prestige) sfx('prestige'); }, [b]); // the box a Prestige rung gave opens with its milestone
   // Escape and Enter close once everything is shown; the page under does not scroll
   useEffect(() => {
     // the reveal owns the keyboard: no other screen's shortcut runs under it (capture, stopped); Escape and Enter close once all is shown

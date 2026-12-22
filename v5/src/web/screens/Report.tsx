@@ -606,7 +606,7 @@ function WeekPopups({ s, pb }: { s: GameState; pb: PrestigeBar }) {
     const i = j, g = rungs[i]!, after = rungs[i + 1] ?? (pb.open ? pb.next : null);
     const k = rungsPaid(s) - (rungs.length - 1 - i), st = standingAt(k), fresh = st.index > standingAt(k - 1).index; // D-0629: the standing at this rung
     return (
-      <RewardPopup key={i} open onClose={close} testid="rung-popup" loud={g.prize} sound="success" button={g.prize ? 'Wonderful!' : 'Nice!'}
+      <RewardPopup key={i} open onClose={close} testid="rung-popup" loud={g.prize} sound="prestige" button={g.prize ? 'Wonderful!' : 'Nice!'}
         title={<>{P_ICON} Prestige {num(g.at)} reached</>} art={<RungArt r={g} />} headline={g.reward}
         lines={[<span key="st" className="rwp-line" data-testid="rung-standing">🏅 {fresh ? `Prestige tier ${st.index + 1}: ${st.name}! Quests are now Lv ${st.index + 1}` : st.name}</span>, g.prize ? '🎁 A big prize' : null, g.detail ?? null, g.limit != null ? <span key="mp" className="rwp-line" data-testid="rung-manpower">👥 The manpower limit rises to {mpText(g.limit)}</span> : null, after ? <span className="rwp-line next" data-testid="rung-next">next: {P_ICON} {num(after.at)}: {after.reward}</span> : null]} />
     );

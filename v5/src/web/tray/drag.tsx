@@ -72,6 +72,10 @@ function atOf(el: HTMLElement | null): DropAt | null {
   return { building: d.b ?? '', job: Number(d.k), unit: d.u || undefined };
 }
 
+/** A drop's sound by what it did (D-1103 point 1968): joining the squad, or only taking someone off; a Job keeps the drop. */
+export const dropSound = (steps: readonly { cmd: Command }[]): 'squad' | 'unassign' | 'drop' =>
+  steps.some(c => c.cmd.t === 'squad' && c.cmd.op === 'add') ? 'squad' : steps.length && steps.every(c => c.cmd.t === 'unassign' || (c.cmd.t === 'squad' && c.cmd.op === 'remove')) ? 'unassign' : 'drop';
+
 export function TrayDragProvider({ s, act, toast, children }: {
   s: GameState; act: (cmd: Command) => StepResult | null; toast: (events: GameEvent[]) => void; children?: ReactNode;
 }) {
@@ -118,7 +122,7 @@ export function TrayDragProvider({ s, act, toast, children }: {
       if (p.note) said.push({ t: 'info', text: p.note }); // D-1103 point 816: the worker a drop sent to the bench, named
     }
     if (route.length && r) { const back = choices(r.state).find(c => c.cmd.t === 'back'); if (back) act(back.cmd); }
-    if (p && !p.ok) { toast([{ t: 'error', text: p.why }]); setRefused({ why: p.why, n: Date.now() }); } else { sfx('drop'); toast(said); } // D-1118: a refusal's toast denies
+    if (p && !p.ok) { toast([{ t: 'error', text: p.why }]); setRefused({ why: p.why, n: Date.now() }); } else { sfx(dropSound(p?.steps ?? [])); toast(said); } // D-1118: a refusal's toast denies
   }, [act, toast]);
 
   // a drop reads the state as it is then (a drag's release runs in a closure from its start)

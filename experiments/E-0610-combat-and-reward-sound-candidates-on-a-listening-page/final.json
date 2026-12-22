@@ -1,0 +1,15 @@
+[
+{"event": "loot-common", "file": "v6-loot-common.ogg", "source": ["raw/tunes/loot-A-1.wav"], "loop": false, "vary": {"pitch": [1, 1], "volume": [0.631, 0.631]}, "tune": true},
+{"event": "loot-uncommon", "file": "v6-loot-uncommon.ogg", "source": ["raw/tunes/loot-A-2.wav"], "loop": false, "vary": {"pitch": [1, 1], "volume": [0.708, 0.708]}, "tune": true},
+{"event": "loot-rare", "file": "v6-loot-rare.ogg", "source": ["raw/tunes/loot-A-3.wav"], "loop": false, "vary": {"pitch": [1, 1], "volume": [0.841, 0.841]}, "tune": true},
+{"event": "loot-epic", "file": "v6-loot-epic.ogg", "source": ["raw/tunes/loot-A-4.wav"], "loop": false, "vary": {"pitch": [1, 1], "volume": [1.0, 1.0]}, "tune": true},
+{"event": "loot-legendary", "file": "v6-loot-legendary.ogg", "source": ["raw/tunes/loot-A-5.wav"], "loop": false, "vary": {"pitch": [1, 1], "volume": [1.189, 1.189]}, "tune": true},
+{"event": "loot-mythic", "file": "v6-loot-mythic.ogg", "source": ["raw/tunes/loot-A-6.wav"], "loop": false, "vary": {"pitch": [1, 1], "volume": [1.334, 1.334]}, "tune": true},
+{"event": "prestige", "file": "v6-prestige.ogg", "source": ["raw/tunes/prestige-A.wav"], "loop": false, "vary": {"pitch": [1, 1], "volume": [1.259, 1.259]}, "tune": true},
+{"event": "back", "file": "v6-back.ogg", "source": ["kenney-interface-sounds/Audio/back_001.ogg"], "loop": false, "vary": {"pitch": [0.97, 1.03], "volume": [0.374, 0.422]}},
+{"event": "unassign", "file": "v6-unassign.ogg", "source": ["kenney-rpg-audio/Audio/handleSmallLeather2.ogg"], "loop": false, "vary": {"pitch": [0.96, 1.04], "volume": [0.42, 0.473]}},
+{"event": "squad", "file": "v6-squad.ogg", "source": ["kenney-rpg-audio/Audio/beltHandle1.ogg", "kenney-rpg-audio/Audio/metalLatch.ogg"], "loop": false, "vary": {"pitch": [0.97, 1.03], "volume": [0.529, 0.596]}},
+{"event": "build", "file": "v6-build.ogg", "source": ["kenney-impact-sounds/Audio/impactPlank_medium_000.ogg", "kenney-impact-sounds/Audio/impactPlank_medium_001.ogg"], "loop": false, "vary": {"pitch": [0.97, 1.03], "volume": [0.593, 0.669]}},
+{"event": "decline", "file": "v6-decline.ogg", "source": ["sonniss-gdc2026/Cinematic Sound Design - UI Interaction Elements/Deny Muted.wav"], "loop": false, "vary": {"pitch": [0.98, 1.02], "volume": [0.471, 0.531]}},
+{"event": "spend", "file": "v6-spend.ogg", "source": ["sonniss-lib/2018/Effectsworks - COINAGE/Coins_Pouch_Leather_Drop_Into_Takes_3.wav"], "loop": false, "vary": {"pitch": [0.96, 1.04], "volume": [0.42, 0.473]}}
+]

@@ -7,6 +7,7 @@ import { useEffect, useState } from 'react';
 import type { GameState } from '../engine/types';
 import { P, standingOf } from '../engine/index';
 import { unseenBoxes, useBoxesSeen } from './BoxReveal';
+import { sfx } from './sound';
 import './standing.css';
 
 const KEY = 'airaider.v5.standingSeen';
@@ -18,7 +19,9 @@ export function StandingUp({ s }: { s: GameState }) {
   useBoxesSeen();
   const now = standingOf(s), [seen, setSeen] = useState<Seen | null>(read);
   useEffect(() => { if (!seen || seen.seed !== s.seed) { const v = { seed: s.seed, index: now.index }; save(v); setSeen(v); } }, [s.seed, seen, now.index]);
-  if (!seen || seen.seed !== s.seed || now.index <= seen.index || unseenBoxes(s) > 0) return null;
+  const show = !!seen && seen.seed === s.seed && now.index > seen.index && unseenBoxes(s) === 0;
+  useEffect(() => { if (show) sfx('prestige'); }, [show]);
+  if (!seen || !show) return null;
   const T = P.prestige.standings, was = T[seen.index]?.[1] ?? '', next = T[now.index + 1];
   const close = (): void => { const v = { seed: s.seed, index: now.index }; save(v); setSeen(v); };
   return (

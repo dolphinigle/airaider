@@ -632,7 +632,7 @@ export function stepToasts(events: GameEvent[], before?: GameState | null, after
   const name = (id: string): string => (after && unitById(after, id)?.name) ?? (before && unitById(before, id)?.name) ?? id;
   if (before && after) {
     const d = after.gold - before.gold;
-    if (Math.abs(d) >= 0.05) pushToast({ icon: '🪙', n: Math.round(d * 10) / 10, kind: 'gold', sound: d < 0 ? null : d >= 50 ? 'coins-pile' : 'coins-few' }); // a cost: its press already sounded
+    if (Math.abs(d) >= 0.05) pushToast({ icon: '🪙', n: Math.round(d * 10) / 10, kind: 'gold', sound: d < 0 ? 'spend' : d >= 50 ? 'coins-pile' : 'coins-few' }); // a cost: coins into the pouch (D-1103 point 1968)
   }
   const made = new Map<string, number>();
   for (const e of events) if (e.t === 'produced') made.set(e.good, (made.get(e.good) ?? 0) + e.amount);

@@ -42,11 +42,12 @@ SLOTS = {
  'poison': [now('debuff-poison'), ('A', 'acid sizzle', one('CHEMICAL ACID Sizzle, Burn, Short 02'), .9), ('B', 'slime', one('Borax,Impact,Slime,Gore,Various16'), .7)],
  # ---- interface: short recorded sounds; the loot, prestige and week's end tunes are MUSIC below
  'back': [now('click'), ('A', 'short tick', one('back_001'), .3), ('B', 'softer, lower tick', one('back_002'), .3), ('C', 'two notes falling', one('minimize_009'), .4), ('D', 'low and falling', one('minimize_008'), .4), ('E', 'four notes falling', one('minimize_006'), .5)],
- 'assign': [now('drop'), ('A', 'low and rising', one('maximize_008'), .4), ('B', 'two notes rising', one('maximize_009'), .4), ('C', 'a firm thud', one('bookPlace1'), .4), ('D', 'strap pulled tight, then a thud', [('beltHandle1', 0, -2), ('drop_004', .13, 0)], .5), ('E', 'a soft round note', one('select_006'), .3)],
+ 'assign': [now('drop'), ('A', 'leather, then a wooden tap', [('handleSmallLeather.ogg', 0, -2), ('impactWood_light_000', .13, 0)], .5), ('B', 'a game piece set on a board', [('impactWood_light_001', 0, -3), ('impactGeneric_light_001', .07, 0)], .4), ('C', 'a tool taken up', [('impactMetal_light_000', 0, -5), ('handleSmallLeather2', .06, 0)], .5), ('D', 'a small latch', one('metalLatch'), .4)],
  'unassign': [now('drop'), ('A', 'low and falling', one('minimize_008'), .4), ('B', 'two notes falling', one('minimize_009'), .4), ('C', 'leather let go', one('handleSmallLeather2'), .4), ('D', 'cloth', one('cloth4'), .5)],
  'squad': [now('drop'), ('A', 'a blade drawn', one('drawKnife1'), .5), ('B', 'gear strapped on', one('beltHandle2'), .5), ('C', 'metal clasp', one('metalClick'), .5), ('D', 'strap, then clasp', [('beltHandle1', 0, -2), ('metalLatch', .16, 0)], .5)],
- 'relic': [now('drop'), ('A', 'a small latch', one('metalLatch'), .4), ('B', 'glass chime', one('glass_001'), .5), ('C', 'clasp, then a chime', [('metalLatch', 0, 0), ('glass_006', .12, -4)], .6), ('D', 'kalimba, two notes up', one('Kalimba 3 Up'), .6)],
- 'hire': [now('confirm'), ('A', 'page turned, then a stamp', [('bookFlip2', 0, -2), ('impactWood_heavy_000', .36, -3)], .8), ('B', 'door opens', one('doorOpen_1'), .9), ('C', 'happy two notes', one('Game Entry Happy Short'), .5), ('D', 'notes rising', one('maximize_006'), .5)],
+ 'relic': [now('drop'), ('A', 'strap, then a gem set down', [('beltHandle1', 0, -2), ('impactGlass_light_000', .17, 0)], .5), ('B', 'a coin that rings', one('Ting Coins'), .8), ('E', 'balafon, an octave up', one('BALAFON - NOTIF OCT UP'), .9)],
+ 'hire': [now('confirm'), ('A', 'a pen stroke, then a stamp', [('PAPER PEN CROSS OUT 2', 0, -2), ('impactWood_heavy_000', .3, -2)], .8), ('B', 'gear shouldered', one('LeatherArmor_Rustle_03'), .7), ('E', 'coins, then a pat on the shoulder', [('Coins_Pouch_Leather_Drop_Into_Takes_3', 0, -3), ('cloth2', .4, 0)], .9)],
+ 'spend': [('B', 'coins into a leather pouch', one('Coins_Pouch_Leather_Drop_Into_Takes_3'), .7)],
  'build': [now('confirm'), ('A', 'two hammer blows on wood', [('impactPlank_medium_000', 0, 0), ('impactPlank_medium_001', .2, 0)], .7), ('B', 'three quick wood knocks', [('impactWood_medium_000', 0, -2), ('impactWood_medium_001', .12, -2), ('impactWood_medium_002', .26, 0)], .7), ('C', 'an axe chop', one('kenney-rpg-audio/Audio/chop'), .4), ('D', 'pick on rock', [('impactMining_000', 0, 0), ('impactMining_001', .24, -1)], .7)],
  'decline': [now('click'), ('A', 'four notes falling', one('minimize_006'), .5), ('B', 'a book shut', one('bookClose'), .4), ('C', 'a door shut', one('doorClose_2'), .6), ('D', 'a dull knock', one('Deny Muted'), .5)],
 }
@@ -98,14 +99,14 @@ def make(slot, letter, note, layers, cap):
     S = np.abs(np.fft.rfft(y))**2; cen = (S * np.fft.rfftfreq(len(y), 1 / SR)).sum() / S.sum()
     e = np.sqrt(np.convolve(y**2, np.ones(441) / 441, 'same'))
     env = [round(float(v), 3) for v in np.sqrt(np.add.reduceat(y**2, np.arange(0, len(y), 882)) / 882)]
-    return dict(env=env, slot=slot, letter=letter, note=note, src=[f for *_, f in parts], sec=round(len(y) / SR, 2), full=round(full, 2), runs=runs, vol=round(vol, 3), peak=round(int(e.argmax()) / SR, 3), hz=int(cen), b64=base64.b64encode(r.stdout).decode())
-# music: played whole, in stereo. The A-D ladders and most tunes are ours (tunes.py, run first); the rest are CC0 recordings
+    return dict(env=env, slot=slot, letter=letter, note=note, src=[f for *_, f in parts], sec=round(len(y) / SR, 2), full=round(full, 2), runs=runs, vol=round(vol, 3), peak=round(int(e.argmax()) / SR, 3), hz=int(cen), b64=base64.b64encode(r.stdout).decode(), y=y[:, None])
+# music: played whole, in stereo. All ours (tunes.py, run first); the ladders and tunes the designer passed over are in tunes.py still
 T = HERE + '/raw/tunes/'
-RUNG = ['loot-common', 'loot-common', 'loot-rare', 'loot-epic', 'loot-legendary', 'loot-legendary']
-MUSIC = [(f'loot-{i + 1}', 'Now', '', f'{LIB}picked/{e}-1.ogg', 6) for i, e in enumerate(RUNG)] + [(f'loot-{i}', k, '', f'{T}loot-{k}-{i}.wav', 9) for k in 'ABCD' for i in range(1, 7)] + [
- ('prestige', 'Now', '', LIB + 'picked/pass-1.ogg', 6), ('prestige', 'A', 'brass march, 5 s', T + 'prestige-A.wav', 9), ('prestige', 'B', 'village dance, 6 s', T + 'prestige-B.wav', 9), ('prestige', 'C', 'warm strings and harp, 5 s', T + 'prestige-C.wav', 9),
- ('prestige', 'D', 'found: a short victory tune, 4 s', LIB + 'oga-victory-celestialghost8/Victory.wav', 9), ('prestige', 'E', 'found: horn fanfare, 9 s', LIB + 'oga-fanfares/just-a-random-fanfare.ogg', 9.4),
- ('week-end', 'Now', '', LIB + 'picked/week-end-1.ogg', 6), ('week-end', 'A', 'harp settling down', T + 'week-end-A.wav', 6), ('week-end', 'B', 'flute, an evening phrase', T + 'week-end-B.wav', 6), ('week-end', 'C', 'three soft wooden notes', T + 'week-end-C.wav', 6)]
+MUSIC = [(f'loot-{i}', k, '', f'{T}loot-{k}-{i}.wav', 9) for k in 'A' for i in range(1, 7)] + [
+ ('prestige', 'Now', '', LIB + 'picked/pass-1.ogg', 6), ('prestige', 'A', 'brass march, 5 s', T + 'prestige-A.wav', 9),
+ ('week-end', 'Now', '', LIB + 'picked/week-end-1.ogg', 6), ('week-end', 'A', 'horns calling the day in, 3 s', T + 'week-end-D.wav', 6), ('week-end', 'B', 'strings turning toward the new week, 3 s', T + 'week-end-E.wav', 6), ('week-end', 'C', 'harp sweep into a warm chord, 3 s', T + 'week-end-F.wav', 6), ('week-end', 'D', 'short trumpet call, 1.5 s', T + 'week-end-G.wav', 6),
+ ('assign', 'E', 'two harp notes', T + 'assign-E.wav', 2), ('assign', 'F', 'two wooden notes', T + 'assign-F.wav', 2), ('relic', 'C', 'harp and a small bell', T + 'relic-C.wav', 2), ('relic', 'D', 'two small bells', T + 'relic-D.wav', 2),
+ ('hire', 'C', 'two horn notes, a welcome', T + 'hire-C.wav', 2), ('hire', 'D', 'harp and horn, a welcome', T + 'hire-D.wav', 2)]
 def music(slot, letter, note, f, cap):
     r = subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-ac', '2', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True); y = np.frombuffer(r.stdout, np.float32).reshape(-1, 2).astype(float)
     if letter != 'Now':
@@ -114,11 +115,21 @@ def music(slot, letter, note, f, cap):
     y = y[:int(cap * SR)].copy(); k = min(len(y) // 3, int(.12 * SR)); y[-k:] *= (np.linspace(1, 0, k)**2)[:, None]
     r = subprocess.run(['ffmpeg', '-v', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '2', '-i', '-', '-c:a', 'libmp3lame', '-b:a', '112k', '-f', 'mp3', '-'], input=y.astype(np.float32).tobytes(), capture_output=True)
     vol = sum(V5[os.path.basename(f)[:-6]]['volume']) / 2 if letter == 'Now' else 1; m = y.mean(1)
-    return dict(env=[], slot=slot, letter=letter, note=note, src=[f], sec=round(len(y) / SR, 2), full=round(len(y) / SR, 2), runs=1, vol=round(vol, 3), peak=round(int(np.abs(m).argmax()) / SR, 3), hz=0, b64=base64.b64encode(r.stdout).decode())
+    return dict(env=[], slot=slot, letter=letter, note=note, src=[f], sec=round(len(y) / SR, 2), full=round(len(y) / SR, 2), runs=1, vol=round(vol, 3), peak=round(int(np.abs(m).argmax()) / SR, 3), hz=0, b64=base64.b64encode(r.stdout).decode(), y=y)
 jobs = [(s, *c) for s, cs in SLOTS.items() for c in cs] + [(k, 'Now', '', one(f'picked/{k}-1.ogg'), 3) for k in KEEP] + [('bone-fixed', 'A', '', one('picked/hit-bone-1.ogg'), .5)]
+# the designer's picks (points 1960, 1968) as game files: event -> slot, letter, dB on the page, pitch range, tune (one at a time, over quieter music)
+PICKS = {'loot-common': ('loot-1', 'A', -19, 0, 1), 'loot-uncommon': ('loot-2', 'A', -18, 0, 1), 'loot-rare': ('loot-3', 'A', -16.5, 0, 1), 'loot-epic': ('loot-4', 'A', -15, 0, 1), 'loot-legendary': ('loot-5', 'A', -13.5, 0, 1), 'loot-mythic': ('loot-6', 'A', -12.5, 0, 1),
+ 'prestige': ('prestige', 'A', -13, 0, 1), 'back': ('back', 'A', -23, .03, 0), 'unassign': ('unassign', 'C', -22, .04, 0), 'squad': ('squad', 'D', -20, .03, 0), 'build': ('build', 'A', -19, .03, 0), 'decline': ('decline', 'D', -21, .02, 0), 'spend': ('spend', 'B', -22, .04, 0)}
+def export(out):
+    by = {(o['slot'], o['letter']): o for o in out}; rows = []
+    for ev, (slot, letter, d, vary, tune) in PICKS.items():
+        o = by[slot, letter]; y = o['y']; f = f'v6-{ev}.ogg'; v = 10**((d + 15) / 20); k = .06 if vary else 0
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', str(y.shape[1]), '-i', '-', '-c:a', 'libvorbis', '-q:a', '5', LIB + 'picked/' + f], input=y.astype(np.float32).tobytes(), check=True)
+        rows.append(dict(event=ev, file=f, source=[x.replace(LIB, '').replace(HERE + '/', '') for x in o['src']], loop=False, vary=dict(pitch=[round(1 - vary, 2), round(1 + vary, 2)], volume=[round(v * (1 - k), 3), round(v * (1 + k), 3)]), **({'tune': True} if tune else {})))
+    open(HERE + '/final.json', 'w').write('[\n' + ',\n'.join(json.dumps(x) for x in rows) + '\n]\n'); print(len(rows), 'picked files ->', LIB + 'picked')
 if __name__ == '__main__':
     with ThreadPoolExecutor(3) as ex: out = list(ex.map(lambda j: make(*j), jobs)) + list(ex.map(lambda j: music(*j), MUSIC))
-    os.makedirs(HERE + '/raw', exist_ok=True); json.dump(out, open(HERE + '/raw/clips.json', 'w'))
+    os.makedirs(HERE + '/raw', exist_ok=True); json.dump([{k: v for k, v in o.items() if k != 'y'} for o in out], open(HERE + '/raw/clips.json', 'w')); export(out)
     for o in out: print(f"{o['slot']:15}{o['letter']:4}{o['sec']:5}s of {o['full']:6}  takes {o['runs']:2}  peak {o['peak']*1000:5.0f}ms {o['hz']:6}Hz  {len(o['b64'])//1024:4}K  {o['src'][0].split('/')[-1][:60]}")
     print(len(out), 'clips', sum(len(o['b64']) for o in out) // 1024, 'KB')
     page = open(HERE + '/page.html').read().replace('/*CLIPS*/[]', json.dumps([{k: o[k] for k in ('slot', 'letter', 'note', 'vol', 'peak', 'sec', 'env', 'b64')} for o in out], separators=(',', ':')))

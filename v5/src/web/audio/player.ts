@@ -21,6 +21,8 @@ let levels: Levels = { muted: false, master: 0.5, effects: 1, ambience: 1, music
 const buffers = new Map<string, Promise<AudioBuffer | null>>();
 const lastAt = new Map<string, number>();
 let shots = 0;
+const tunes = new Map<AudioBufferSourceNode, GainNode>(); // the tune sounding (and any fading out under it)
+const TUNE_OUT = 0.12, DUCK = 0.3; // a new tune fades the last one out; the music under a tune, times its level
 const heard: string[] = []; // the last cues that sounded (the GUI check reads them)
 const hear = (n: string): void => { heard.push(n); if (heard.length > 300) heard.shift(); };
 
@@ -34,7 +36,7 @@ const levelOf = (b: Bus | 'master'): number => (b === 'master' ? (levels.muted ?
 function apply(): void {
   if (!ctx || !master) return;
   master.gain.setTargetAtTime(levelOf('master'), ctx.currentTime, 0.03);
-  for (const b of ['effects', 'ambience', 'music'] as const) bus[b]?.gain.setTargetAtTime(levelOf(b), ctx.currentTime, 0.03);
+  for (const b of ['effects', 'ambience', 'music'] as const) bus[b]?.gain.setTargetAtTime(levelOf(b) * (b === 'music' && tunes.size ? DUCK : 1), ctx.currentTime, b === 'music' ? 0.15 : 0.03);
 }
 
 /** The first gesture: make the context (or resume it), start the loops asked for so far, warm the one-shots. */
@@ -100,7 +102,12 @@ function once(cue: CueLike): void {
     if (p.lowpassHz != null) { const lp = c.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = p.lowpassHz; lp.connect(g); head = lp; }
     src.connect(head); g.connect(bus[p.bus]!);
     hear(cue.name);
-    shots++; src.onended = () => { shots--; src.disconnect(); g.disconnect(); };
+    const tune = !!SOUNDS[cue.name]?.tune;
+    if (tune) {
+      for (const [s, sg] of tunes) { const t = c.currentTime; sg.gain.cancelScheduledValues(t); sg.gain.setValueAtTime(sg.gain.value, t); sg.gain.linearRampToValueAtTime(0, t + TUNE_OUT); s.stop(t + TUNE_OUT); }
+      tunes.set(src, g); apply();
+    }
+    shots++; src.onended = () => { shots--; src.disconnect(); g.disconnect(); if (tunes.delete(src)) apply(); };
     src.start();
   });
 }

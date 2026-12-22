@@ -10,7 +10,7 @@ export type SoundName =
   | 'heal' | 'ward' | 'buff' | 'debuff-weaken' | 'debuff-poison' | 'debuff-stun' | 'debuff-mark'
   | 'kill' | 'merc-downed' | 'boss-death' | 'cutin' | 'cry-man' | 'cry-woman' | 'cry-monster'
   | 'check-step' | 'roll-tick' | 'pass' | 'fail' | 'lock-open' | 'chest' | 'door' | 'coins-few' | 'coins-pile'
-  | 'loot-common' | 'loot-rare' | 'loot-epic' | 'loot-legendary' | 'bag'
+  | 'loot-common' | 'loot-uncommon' | 'loot-rare' | 'loot-epic' | 'loot-legendary' | 'loot-mythic' | 'bag'
   | 'step-dirt' | 'step-stone' | 'step-wood' | 'step-snow' | 'step-mud' | 'rustle' | 'thunder' | 'fire'
   // The loops (E-0405 ambience.json, D-1103 points 301-305): one bed per LOCATION and one per weather kind.
   | `amb:${string}` | `wx:${string}`;
@@ -32,5 +32,7 @@ export function stepSound(locationType: string, cover: string, weather: string):
   if (cover !== 'outdoor' || ['Caves / Undercity', 'Ruins', 'Stronghold', 'Sanctum'].includes(locationType)) return 'step-stone';
   return locationType === 'Mountains / Frozen North' ? 'step-snow' : 'step-dirt';
 }
+/** A find's tune by its rarity word, Common to Mythic (E-0610, D-1103 point 1968: one rising call, longer and fuller each step). */
+export const LOOT_SOUND = ['loot-common', 'loot-uncommon', 'loot-rare', 'loot-epic', 'loot-legendary', 'loot-mythic'] as const;
 /** A hit's sound by the target's material (the unit effects' material table). */
 export const HIT_SOUND: Record<string, SoundName> = { flesh: 'hit-flesh', bone: 'hit-bone', stone: 'hit-stone', slime: 'hit-jelly', plant: 'hit-wood', spirit: 'hit-small' };

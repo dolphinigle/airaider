@@ -23,7 +23,7 @@ D-1103 point 1955: free sounds only, the libraries already on disk; v5's sound "
 - Candidates were picked by name and measurement. Nobody has listened to them. All are Kenney (CC0) or Sonniss GDC (royalty-free, commercial use, no credit).
 - Kept from earlier rulings: the crit stays the medium hit (point 294).
 
-- **Interface round (point 1960, the page's first tab; the fight tab waits).** `tunes.py` writes the reward tunes note by note and plays them on VSCO 2 Community Edition (real instrument recordings, CC0; 203 files fetched to the sound library's `vsco2-ce/`). Four rarity sets (harp and flute, brass, village band, wooden bars), each one rising call that grows over six rungs from about 0.7 s (Common) to 3.2 to 6.6 s (Mythic), all in D major. Three prestige tunes and three week's end tunes the same way, plus two found CC0 fanfares (OpenGameArt: celestialghost8's Victory, just-a-random-fanfare). Checked by measurement only: each instrument in its real range, samples retuned, every tune ending on its home chord.
+- **Interface round (point 1960, the page's first tab; the fight tab waits).** `tunes.py` writes the reward tunes note by note and plays them on VSCO 2 Community Edition (real instrument recordings, CC0; 203 files fetched to the sound library's `vsco2-ce/`). Four rarity sets (harp and flute, brass, village band, wooden bars), each one rising call that grows over six rungs from about 0.7 s (Common) to 3.2 to 6.6 s (Mythic), all in D major. Three prestige tunes and three week's end tunes (a fourth to seventh in the third round) the same way, plus two found CC0 fanfares (OpenGameArt: celestialghost8's Victory, just-a-random-fanfare). Checked by measurement only: each instrument in its real range, samples retuned, every tune ending on its home chord.
 - Back, assign, take off, squad, relic, hire, build and decline: Kenney and Sonniss candidates against today's.
 - `check-ui.mjs`: every button of the interface tab plays, picks reach the text box and survive a reload, nothing overflows at 1200, 700 and 390 px.
 
@@ -40,7 +40,13 @@ Faults found in v5 on the way:
 - Opening a box plays no rarity sound at all (`BoxReveal.tsx`): the same chime as a passed check once every card is turned, or the level-up sound when the best find is Epic or better. The four `loot-*` sounds play for quest loot, and each comes from an unrelated pack.
 - Assigning, taking off, joining the squad and giving a relic all play the one `drop` thud; back and cancel have no sound of their own.
 
-The designer's picks, first round (point 1960): level up, main button and new blueprint stay as today; paying gold is B (coins into a leather pouch); prestige: none fits, wants a short celebration tune; rarity sounds all bad, wants more; week's end not great; a back sound and assignment sounds are missing. Second round: waiting.
+The designer's picks, first round (point 1960): level up, main button and new blueprint stay as today; paying gold is B (coins into a leather pouch); prestige: none fits, wants a short celebration tune; rarity sounds all bad, wants more; week's end not great; a back sound and assignment sounds are missing.
+
+Second round (point 1968): rarity set A (harp and flute), prestige A (brass march), back A (short tick), take off C (leather let go), join the squad D (strap, then clasp), build or upgrade A (two hammer blows on wood), decline or dismiss D (dull knock). None fits: end of week, put on a job, give a relic, hire.
+
+The eight settled sounds (these seven and paying gold) are in v5: `cut.py` writes them as new files (`v6-*.ogg` in the sound library's `picked/`) and `final.json`, `v5/scripts/port-sounds.mjs` adds them to the game's table, `v5/test/gui/ui-sounds.mjs` hears them in play. A box now sounds each find's rarity as its card turns; a tune cuts the one before it and lowers the music while it plays.
+
+Third round: 20 new candidates for the four that did not fit, leaning to real hand-made sounds, harp and horn. Waiting.
 
 Sources of the sounds the designer called good: click is Kenney UI Audio; main button, toggle, open and close are Kenney Interface Sounds; blueprint is Cinematic Sound Design's User Interface pack (Sonniss GDC 2026); level up is Epic Stock Media's Anime Game (Sonniss GDC 2026).
 

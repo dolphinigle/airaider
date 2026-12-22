@@ -3,7 +3,7 @@
 // (browsers block audio before one). The stage's cues reach it through the quest player's hook (quest/sound.ts, setStagePlayer) and the
 // presentation's (present/sound.ts: the board, the briefing and send-off, the homecoming; D-1117).
 // The interface sounds are wired once, here and on the shared kit parts, never screen by screen: every button press clicks, a tab or
-// pressed toggle toggles, a primary (go) button confirms, a press on a disabled button denies, the pointer onto a button hovers (very
+// pressed toggle toggles, a primary (go) button confirms, Cancel and Back step back (E-0610), a press on a disabled button denies, the pointer onto a button hovers (very
 // soft); the kit's overlays open and close (kit/frames.tsx); toasts notify (kit/toast.tsx); a drag picks up and drops (tray/drag.tsx).
 // Mute and the levels are a per-browser convenience in localStorage. Cosmetic only: nothing here reads or changes game state.
 import { useEffect, useSyncExternalStore } from 'react';
@@ -54,7 +54,7 @@ export function sfx(name: Sfx, o: SfxOpts = {}): void {
 
 // The generic sounds of a press (click, toggle, confirm, open, close) wait a moment: a named sound of the same moment (a pick-up,
 // a level-up popup's chime) replaces them, and of several generic ones the most telling plays (a press that opens a panel: open).
-const RANK: Partial<Record<SoundEvent, number>> = { click: 0, close: 1, open: 2, toggle: 3, confirm: 3 };
+const RANK: Partial<Record<SoundEvent, number>> = { click: 0, close: 1, open: 2, toggle: 3, confirm: 3, back: 3 };
 const SOFT_MS = 40;
 let soft: { name: SoundEvent; at: number } | null = null, softT = 0;
 export function uiSoft(name: SoundEvent): void {
@@ -119,6 +119,8 @@ export function preloadVoice(urls: readonly string[]): void {
 
 // ------------------------------------------------------------ wiring: the first gesture, presses, hovers
 
+/** A Cancel or Back button by its own words ("✕ Cancel", "← Company"); a plain Close or × keeps the panel's closing sound. */
+export const isBack = (words: string): boolean => /^\s*←/.test(words) || /^[^\p{L}]*(cancel|back)\b/iu.test(words);
 const PRESS = 'button, [role="button"], [role="tab"], select, summary, input[type="checkbox"], input[type="radio"]';
 let installed = false;
 /** once: start audio on the first gesture, plug the player into the stage's hook, and sound every press. A button picks its own
@@ -144,7 +146,7 @@ export function installSound(): void {
     if (want === '') return;
     if (want) { sfx(want as Sfx); return; }
     const toggle = el.getAttribute('role') === 'tab' || el.hasAttribute('aria-pressed') || el.matches('input[type="checkbox"], input[type="radio"]');
-    uiSoft(toggle ? 'toggle' : el.matches('.go, .k-go') ? 'confirm' : 'click');
+    uiSoft(toggle ? 'toggle' : el.matches('.go, .k-go') ? 'confirm' : isBack(el.getAttribute('aria-label') ?? el.textContent ?? '') ? 'back' : 'click');
   }, true);
   let hovered: Element | null = null, hoverAt = 0;
   document.addEventListener('pointerover', e => { // the pointer onto a button (a mouse, no button held): very soft, at most every 80 ms

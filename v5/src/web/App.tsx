@@ -5,7 +5,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { speak } from './voice';
 import { redrawGame } from './redraw';
-import { sfx } from './sound';
+import { sfx, type Sfx } from './sound';
 import { setGameMusic, setVictoryMusic } from './audio/music';
 import { seasonAt } from '../engine/calendar';
 import { aiRequests, atHome, questLocation, choices, newGame, prepPending, reportPending, revealPending, step } from '../engine/index';
@@ -112,6 +112,11 @@ function topPath(s: GameState, screen: 'needs' | 'terror'): Choice[] | null {
 
 /** D-0625, D-0626: how long a merc's line to an action stays up */
 const BARK_MS = 2600;
+/** The commands with a sound of their own, wherever they are pressed (E-0610, D-1103 point 1968): building work hammers, sending someone away knocks. */
+const CMD_SOUND: Partial<Record<Command['t'], Sfx>> = {
+  build: 'build', buy: 'build', buyAndUpgrade: 'build', boost: 'build', goldLevel: 'build', research: 'build', openSlot: 'build',
+  dismiss: 'decline', letGo: 'decline', pass: 'decline',
+};
 
 export function App() {
   const hash = useHash();
@@ -163,6 +168,8 @@ export function App() {
     const said = r.events.filter(e => e.t === 'bark').at(-1);
     setBarkPop(said?.t === 'bark' && said.line ? { unit: said.unit, line: said.line, n: Date.now() } : null);
     if (said?.t === 'bark') speak([...r.state.roster.mercs, ...r.state.roster.thralls].find(x => x.id === said.unit), said.on === 'gift' ? 'thanks' : said.on, true); // D-0785; a thrall too (D-1103 point 1385)
+    const own = CMD_SOUND[cmd.t];
+    if (own && !r.events.some(e => e.t === 'error')) sfx(own);
     if (r.events.some(e => e.t === 'reveal')) setPull(r.events); // the engine has revealed it all; the screen only presents it
     return r;
   }, []);

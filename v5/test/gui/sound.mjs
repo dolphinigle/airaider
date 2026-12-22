@@ -12,7 +12,7 @@ import { fileURLToPath } from 'node:url';
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
 const URL = arg('--url', 'http://localhost:5197/'), SAVE = arg('--save', 'quest-player.json');
 const E = join(dirname(fileURLToPath(import.meta.url)), '..', '..', '..', 'experiments', 'E-0405-sound-set-for-the-quest-presentation-and-the-ui');
-const sounds = JSON.parse(readFileSync(join(E, 'sounds.json'), 'utf8')), amb = JSON.parse(readFileSync(join(E, 'ambience.json'), 'utf8'));
+const sounds = Object.values(JSON.parse(readFileSync(join(dirname(fileURLToPath(import.meta.url)), '..', '..', 'src', 'web', 'audio', 'sounds.json'), 'utf8'))), amb = JSON.parse(readFileSync(join(E, 'ambience.json'), 'utf8'));
 const files = [...new Set([...sounds.map(s => s.file), ...Object.values(amb.locations).map(l => l.file), ...Object.values(amb.weather).map(w => w.file)])];
 const cache = join(homedir(), '.cache', 'ms-playwright');
 const shell = existsSync(cache) ? readdirSync(cache).filter(d => d.startsWith('chromium_headless_shell-')).sort().reverse()
@@ -71,6 +71,7 @@ await page.waitForTimeout(250);
 h = await heardSince(n);
 check(h.includes('deny'), `a press on a disabled button denies (heard: ${h.join(' ')})`);
 await page.evaluate(() => document.getElementById('snd-dis')?.remove());
+if (await page.locator('[data-testid="paper"]').count()) await page.locator('.shead button:has-text("←")').first().click(); // the week's paper opens first (point 1558)
 await page.waitForSelector('[data-testid="squad-send"]');
 n = (await audio()).heard.length;
 await page.locator('[data-testid="squad-send"]').click();

@@ -170,6 +170,17 @@ def others():
     t = Tune().p('harp', 0, ['A5', 'F#5', 'D5', 'A4'], .17, .8).p('harp', .68, 'D3 A3 D4 F#4', roll=.05, v=.8).p('vc', .6, 'D3', 1.1, .5).p('vln', .6, 'F#4 A4', 1.1, .3); r['week-end-A'] = (t, 2.4)
     t = Tune().p('fl', 0, 'A5', .33, .7).p('fl', .35, 'G5', .16, .65).p('fl', .52, 'F#5', .33, .7).p('fl', .87, 'E5', .3, .65).p('fl', 1.2, 'D5', .9, .7).p('harp', 0, 'D4 A4', v=.6).p('harp', .52, 'G3 D4', v=.6).p('harp', .87, 'A3 C#4', v=.55).p('harp', 1.2, 'D3 A3 F#4', roll=.05, v=.7); r['week-end-B'] = (t, 2.6)
     t = Tune().p('marimba', 0, ['F#4', 'E4', 'D4'], .16, .8).p('marimba', .32, 'D3 A3', v=.7); r['week-end-C'] = (t, 1.2)
+    # round 3: the designer picked the harp ladder, the brass march and hand-made sounds; the first week's end tunes did not fit
+    t = Tune().p('horn', 0, 'A3', .32, .75).p('horn', .36, 'D4', .32, .8).p('horn', .72, 'F#4 D4', 1.5, .85).p('horn', .72, 'A3', 1.5, .6).p('vc', .68, 'D3', 1.5, .8).p('tbn', .72, 'D3', 1.4, .45).p('vln', .9, 'A4', 1.2, .3); r['week-end-D'] = (t, 3.0)
+    t = Tune()
+    for k, ch, bass, l in ((0, 'G4 B4 D5', 'G2', .55), (.58, 'G4 A4 E5', 'A2', .55), (1.16, 'F#4 A4 D5', 'D3', 1.3)): t.p('vln', k, ch, l, .6).p('vc', k, bass, l, .85).p('harp', k, bass + ' ' + ch, roll=.05, v=.7)
+    t.p('harp', 1.42, ['A5', 'D6'], .14, .7).p('glock', 1.56, 'D6', v=.4); r['week-end-E'] = (t, 3.0)
+    t = Tune().h('swell', .95, .55).h('cymsoft', .95, .3).p('harp', .25, ['D3', 'A3', 'D4', 'F#4', 'A4', 'D5', 'F#5', 'A5'], .085, .8).p('vln', .92, 'D4 F#4 A4 D5', 1.2, .6).p('vc', .92, 'D3', 1.2, .9).p('horn', .95, 'D4 A3', 1.2, .55); r['week-end-F'] = (t, 2.8)
+    t = Tune().p('tpts', 0, ['A4', 'A4'], .1, .6).p('tpt', .2, 'D5', .6, .75).p('horn', .2, 'F#4 A3', .6, .65).p('tbn', .2, 'D3', .55, .6).h('sn', 0, .3).h('sn', .1, .3).h('snf', .2, .5); r['week-end-G'] = (t, 1.5)
+    r['assign-E'] = (Tune().p('harp', 0, ['D4', 'A4'], .08, .9), .6); r['assign-F'] = (Tune().p('marimba', 0, 'D4', v=.9).p('marimba', .08, 'A4', v=.7), .45)
+    r['relic-C'] = (Tune().p('harp', 0, ['D5', 'A5', 'D6'], .07).p('glock', .14, 'A6', v=.5), 1.0); r['relic-D'] = (Tune().p('glock', 0, 'D6', v=.8).p('glock', .09, 'A6', v=.8), .9)
+    r['hire-C'] = (Tune().p('horns', 0, ['A3', 'D4'], .13, .9).p('horn', .13, 'F#4 D4', .45, .6).p('vcp', .13, 'D3', v=.8).h('snf', .13, .35), 1.0)
+    r['hire-D'] = (Tune().p('harp', 0, ['D4', 'F#4', 'A4', 'D5'], .07).p('horn', .2, 'D4 A3', .6, .5).p('vcp', .21, 'D3', v=.6), 1.2)
     return r
 def write(name, tune, end):
     y = tune.render(end); y *= .82 / max(np.abs(y).max(), 1e-9)
