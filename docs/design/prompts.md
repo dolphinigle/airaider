@@ -95,6 +95,17 @@ The designer agreed this on 2026-12-22 (point 2029), after a plain sale to a pro
 - **Every star is as good an answer as any other.** Most of a year is 1★ and 2★, and a small event that is well told is what the game lives on.
 - **Sometimes the star is given,** because the game fixes it (a building's step, a job's ordinary and bigger days, the raids). Then find a story of that size.
 
+#### The trigger: when an event may come
+
+The designer (2026-12-23), of "The Gold Flew Away" and "Beaten for the First Time": "they seem to need another trigger right? it feels weird any merc / thrall can trigger those". And: "yes events can have extra triggers, the storyteller can suggest".
+
+- **The trigger is part of the event.** It says what must be true of the company, and the story follows from it: the steward's bad day needs a Guild Hall and its steward, the brothers' fight needs two siblings.
+- **An event about {A} or {B} always says which kind of unit it is:** a trait, a past, a people, a mood, a disposition, a job, or what the two are to each other. "Any merc" is never enough. Test: give the story to a merc who is the opposite. If it reads as odd, the trigger is missing.
+- **The writer suggests extra triggers** where the story is better or truer for them: a season, a building, the land, a faction's mood. At most three in all, each easy to fit and each something the game knows ([events.md](events.md), "Every trigger"). Never man or woman, never two people in one place.
+- **The story needs nothing that the trigger does not name.** Snow needs winter in the trigger; the Shrine's priest needs the Shrine. If it is not worth a trigger, tell the story without it.
+- **An event with no trigger** is about nobody in particular, and comes from outside or from chance: a trader at the gate, a find on the road.
+- **All variants of one event share one trigger,** word for word; they differ in the people's sexes and in the story told ("we want all variants of an event to have the same triggers, since theyre split by genders").
+
 #### The agreed events: the bar
 
 The designer on this set: "yup all of those looks good", and with their pictures, "excellent" (point 1947). They show the level; never tell one of them again. All 48 are in `experiments/E-0553-*/table/ideas/pairs.jsonl`.
