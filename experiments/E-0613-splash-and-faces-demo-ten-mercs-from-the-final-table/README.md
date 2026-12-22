@@ -39,4 +39,4 @@ The designer (pt 1971): attitude and quiet are good; none of the five big moveme
 - `splash.py write 2` -> `lines2.json`: the writer's system text now says a worker in big movement does the trade itself. The first try still had the bath-salt maker "leap for joy"; "never leaping, cheering or posing with the goods" was added and all six written again. Five movements, one attitude, one low pose, four of six at the viewer.
 - Page: the "Splash" tab, new five on top, the first five at the bottom.
 
-Waiting for the designer's look.
+All six drawn on the first try, 87 to 194 seconds; scenes solid, the background behind the faces clear (code check only, no vision read). Waiting for the designer's look.
