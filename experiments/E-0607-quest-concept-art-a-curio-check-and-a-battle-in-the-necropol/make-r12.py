@@ -332,3 +332,13 @@ lines_replace('Q44', 'Q44b', [
   (PINNED,
    "a Western human woman in her mid-forties, a trapper: a long, lined, weathered face with deep crow's feet and smile lines, a strong square jaw, narrow tired eyes, no freckles, grey-streaked dark hair tied back; a big, broad, strong build with heavy shoulders; a dark green quilted coat and wool trousers, so she stands out clearly from the elk's brown fur"),
   ("and above her a slim green health bar fading in, like the mercs': she joins the squad.", "and just above her head a slim green health bar fading in, like the mercs': she joins the squad.")])
+
+# round 13 (pt 1957): the capture shows the captive bound and ready for transport; an edit of Q45 round the captive only
+BOUND = ("Edit the attached picture. Keep everything in it exactly as it is (the framing, the snow, the three mercs on the left, their poses and faces, "
+  "the ring of cold blue light on the snow, the health bars, the light, the colours and the art style) and change only the bearded wolf-rider on the right:\n\n"
+  "He has been taken captive and is ready to be hauled away: he kneels on the snow facing LEFT toward the mercs, head bowed, beaten, his wrists bound together "
+  "before him with rope wound round them in plain parallel turns, a soft glow of cold blue light still round the rope; from his bound wrists a single rope lead "
+  "runs down in one smooth curve, crossing nothing, to a small wooden hand-sled on the snow just behind him, packed for the road with a rolled fur and a sack, a "
+  "towing rope coiled flat on it. His long knife lies flat in the snow, out of his reach. He is a grown man, his face and clothes as before, no wound or blood.\n\n"
+  "Nothing else changes. No text, letters or numbers anywhere.\n")
+for n in ('Q45e1', 'Q45e2'): open(f'{here}/prompts/{n}.txt', 'w').write(BOUND)

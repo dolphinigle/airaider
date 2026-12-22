@@ -23,7 +23,11 @@ D-1103 point 1955: free sounds only, the libraries already on disk; v5's sound "
 - Candidates were picked by name and measurement. Nobody has listened to them. All are Kenney (CC0) or Sonniss GDC (royalty-free, commercial use, no credit).
 - Kept from earlier rulings: the crit stays the medium hit (point 294).
 
-Rerun: `python3 cut.py && node check.mjs`.
+- **Interface round (point 1960, the page's first tab; the fight tab waits).** `tunes.py` writes the reward tunes note by note and plays them on VSCO 2 Community Edition (real instrument recordings, CC0; 203 files fetched to the sound library's `vsco2-ce/`). Four rarity sets (harp and flute, brass, village band, wooden bars), each one rising call that grows over six rungs from about 0.7 s (Common) to 3.2 to 6.6 s (Mythic), all in D major. Three prestige tunes and three week's end tunes the same way, plus two found CC0 fanfares (OpenGameArt: celestialghost8's Victory, just-a-random-fanfare). Checked by measurement only: each instrument in its real range, samples retuned, every tune ending on its home chord.
+- Back, assign, take off, squad, relic, hire, build and decline: Kenney and Sonniss candidates against today's.
+- `check-ui.mjs`: every button of the interface tab plays, picks reach the text box and survive a reload, nothing overflows at 1200, 700 and 390 px.
+
+Rerun: `python3 tunes.py && python3 cut.py && node check.mjs && node check-ui.mjs`.
 
 Page: https://claude.ai/artifact/BZM3yjjbYj4iYPnfb9bYpR (slug `557f8b58-b8c4-4c21-8948-e8159986e12a`).
 
@@ -33,7 +37,12 @@ Faults found in v5 on the way:
 - The bow plays an arrow landing at the moment it fires; nothing plays when the arrow lands. Every launcher does, so guns sound like the bow, and `shot-gun` is never played.
 - `hit-bone` reaches its loudest crack about 0.4 s after the blow.
 
-The designer's picks: waiting.
+- Opening a box plays no rarity sound at all (`BoxReveal.tsx`): the same chime as a passed check once every card is turned, or the level-up sound when the best find is Epic or better. The four `loot-*` sounds play for quest loot, and each comes from an unrelated pack.
+- Assigning, taking off, joining the squad and giving a relic all play the one `drop` thud; back and cancel have no sound of their own.
+
+The designer's picks, first round (point 1960): level up, main button and new blueprint stay as today; paying gold is B (coins into a leather pouch); prestige: none fits, wants a short celebration tune; rarity sounds all bad, wants more; week's end not great; a back sound and assignment sounds are missing. Second round: waiting.
+
+Sources of the sounds the designer called good: click is Kenney UI Audio; main button, toggle, open and close are Kenney Interface Sounds; blueprint is Cinematic Sound Design's User Interface pack (Sonniss GDC 2026); level up is Epic Stock Media's Anime Game (Sonniss GDC 2026).
 
 ## Verdict
 
