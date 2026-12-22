@@ -114,6 +114,8 @@ function topPath(s: GameState, screen: 'needs' | 'terror'): Choice[] | null {
 const BARK_MS = 2600;
 /** Buying an upgrade keeps the main button and its notice's chime (the designer, point 1980: "the previuos sound effect was fine"). */
 const UPGRADES: ReadonlySet<Command['t']> = new Set(['buy', 'buyAndUpgrade', 'boost', 'goldLevel', 'research']);
+/** A side quest delivered or something sold pays gold: the same gold sound (point 1981, the designer: "side quest give you money, so it should just play the gold sound"). */
+const PAID: ReadonlySet<Command['t']> = new Set(['offer', 'brokerFill', 'sell', 'sellItem']);
 /** The commands with a sound of their own, wherever they are pressed (E-0610, D-1103 point 1968): a new room hammers, sending someone away knocks. */
 const CMD_SOUND: Partial<Record<Command['t'], Sfx>> = {
   build: 'build', openSlot: 'build',
@@ -173,6 +175,7 @@ export function App() {
     if (said?.t === 'bark') speak([...r.state.roster.mercs, ...r.state.roster.thralls].find(x => x.id === said.unit), said.on === 'gift' ? 'thanks' : said.on, true); // D-0785; a thrall too (D-1103 point 1385)
     const own = cmd.t === 'lesson' && cmd.convert ? (cmd.convert === 'thrall' ? 'thrall' : 'win-over') : cmd.t === 'open' && cmd.screen === 'paper' ? 'paper' : CMD_SOUND[cmd.t]; // a conversion starts at the press; the report sounds its end (news.ts)
     if (own && !r.events.some(e => e.t === 'error')) sfx(own);
+    if (r.state.gold > g.gold && PAID.has(cmd.t)) sfx('spend');
     if (r.state.gold < g.gold && cmd.t !== 'endWeek' && cmd.t !== 'continue' && !UPGRADES.has(cmd.t)) sfx('spend'); // point 1980: gold spent sounds, wherever it is pressed (the week's wages are not a press), over a sound of the press's own
     if (r.events.some(e => e.t === 'reveal')) setPull(r.events); // the engine has revealed it all; the screen only presents it
     return r;

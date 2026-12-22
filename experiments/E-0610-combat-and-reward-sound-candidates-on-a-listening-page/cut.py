@@ -118,16 +118,15 @@ jobs = [(s, *c) for s, cs in SLOTS.items() for c in cs] + [(k, 'Now', '', one(f'
 PICKS = {'loot-common': ('loot-1', 'A', -26, .02, 0), 'loot-uncommon': ('loot-2', 'A', -24, .02, 0), 'loot-rare': ('loot-3', 'A', -16.5, 0, 1), 'loot-epic': ('loot-4', 'A', -15, 0, 1), 'loot-legendary': ('loot-5', 'A', -13.5, 0, 1), 'loot-mythic': ('loot-6', 'A', -12.5, 0, 1),
  'prestige': ('prestige', 'A', -13, 0, 1), 'unassign': ('unassign', 'C', -22, .04, 0), 'squad': ('squad', 'D', -20, .03, 0), 'build': ('build', 'A', -19, .03, 0), 'decline': ('decline', 'D', -21, .02, 0), 'spend': ('spend', 'B', -22, .04, 0), 'assign': ('assign', 'B', -21, .04, 0), 'relic': ('relic', 'C', -19, .0, 0),
  'week-end': ('week-end', 'E', -15, 0, 1), 'hire': ('hire', 'D', -17, 0, 0), 'captive': ('captive', 'D', -18, .03, 0), 'thrall': ('thrall', 'D', -17, 0, 0), 'win-over': ('winover', 'D', -17, 0, 0), 'star-up': ('starup', 'D', -16, 0, 0),
- 'farewell': ('loss', 'C', -16, 0, 1), 'bad-news': ('badnews', 'B', -19, 0, 0), 'poster': ('poster', 'A', -20, .04, 0), 'paper': ('paper', 'B', -20, .04, 0)}
+ 'farewell': ('loss', 'C', -16, 0, 1), 'bad-news': ('badnews', 'B', -19, 0, 0), 'poster': ('poster', 'A', -20, .04, 0), 'paper': ('paper', 'B', -14, .04, 0), 'back': ('back', 'A', -19.5, .03, 0)}
 # a sound changed after it went into the game gets a new file name (the live game reads the same folder)
-NEWER = {'loot-common': 'loot-common-soft', 'loot-uncommon': 'loot-uncommon-soft'}
+NEWER = {'back': 'back-low', 'loot-common': 'loot-common-soft', 'loot-uncommon': 'loot-uncommon-soft'}
 def export(out):
     by = {(o['slot'], o['letter']): o for o in out}; rows = []
     for ev, (slot, letter, d, vary, tune) in PICKS.items():
         o = by[slot, letter]; y = o['y']; f = f'v6-{NEWER.get(ev, ev)}.ogg'; v = 10**((d + 15) / 20); k = .06 if vary else 0
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', str(y.shape[1]), '-i', '-', '-c:a', 'libvorbis', '-q:a', '5', LIB + 'picked/.new-' + f], input=y.astype(np.float32).tobytes(), check=True); os.replace(LIB + 'picked/.new-' + f, LIB + 'picked/' + f)  # whole at once: a game may be loading it
         rows.append(dict(event=ev, file=f, source=[x.replace(LIB, '').replace(HERE + '/', '') for x in o['src']], loop=False, vary=dict(pitch=[round(1 - vary, 2), round(1 + vary, 2)], volume=[round(v * (1 - k), 3), round(v * (1 + k), 3)]), **({'tune': True} if tune else {})))
-    c = V5['click']; rows.append(dict(event='back', file=c['file'], source=['the standard click, until the designer picks a Back'], loop=False, vary=dict(pitch=c['pitch'], volume=c['volume'])))
     open(HERE + '/final.json', 'w').write('[\n' + ',\n'.join(json.dumps(x) for x in rows) + '\n]\n'); print(len(rows), 'picked files ->', LIB + 'picked')
 if __name__ == '__main__':
     with ThreadPoolExecutor(3) as ex: out = list(ex.map(lambda j: make(*j), jobs)) + list(ex.map(lambda j: music(*j), MUSIC))

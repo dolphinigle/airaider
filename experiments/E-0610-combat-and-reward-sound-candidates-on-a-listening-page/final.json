@@ -22,6 +22,6 @@
 {"event": "farewell", "file": "v6-farewell.ogg", "source": ["raw/tunes/m4-loss-C.wav"], "loop": false, "vary": {"pitch": [1, 1], "volume": [0.891, 0.891]}, "tune": true},
 {"event": "bad-news", "file": "v6-bad-news.ogg", "source": ["raw/tunes/m4-badnews-B.wav"], "loop": false, "vary": {"pitch": [1, 1], "volume": [0.631, 0.631]}},
 {"event": "poster", "file": "v6-poster.ogg", "source": ["raw/tunes/m4-poster-A.wav"], "loop": false, "vary": {"pitch": [0.96, 1.04], "volume": [0.529, 0.596]}},
-{"event": "paper", "file": "v6-paper.ogg", "source": ["raw/tunes/m4-paper-B.wav"], "loop": false, "vary": {"pitch": [0.96, 1.04], "volume": [0.529, 0.596]}},
-{"event": "back", "file": "click-1.ogg", "source": ["the standard click, until the designer picks a Back"], "loop": false, "vary": {"pitch": [0.97, 1.03], "volume": [0.35, 0.45]}}
+{"event": "paper", "file": "v6-paper.ogg", "source": ["raw/tunes/m4-paper-B.wav"], "loop": false, "vary": {"pitch": [0.96, 1.04], "volume": [1.055, 1.189]}},
+{"event": "back", "file": "v6-back-low.ogg", "source": ["raw/tunes/m4-back-A.wav"], "loop": false, "vary": {"pitch": [0.97, 1.03], "volume": [0.56, 0.631]}}
 ]

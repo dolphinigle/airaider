@@ -52,7 +52,7 @@ Fourth round (point 1972; `mixes.py`): 46 new candidates. Asked for: end of week
 
 Fourth round's picks (point 1980, all in v5 but the last): end of week E, hire D, into the pens D, made a thrall D, won over D, skill star D, someone leaves C, bad news B, pick a quest A, the week's paper B; deliver a side quest: none fits. Also ruled: the Prestige march only at a new tier, the small rungs' popup removed; Common and Uncommon finds one or two soft harp notes, no longer a tune; Back rejected in play; spending gold always sounds as coins; buying an upgrade keeps its earlier sound, not the hammer.
 
-Fifth round (point 1980; `mixes.py`): six sounds for delivering a side quest, and six for Back made from the standard button's click and its relatives, shown as pairs of buttons (standard, Back) to press one after the other. Waiting. Until a Back is picked, v5 plays the standard click.
+Fifth round (point 1980; `mixes.py`): six sounds for delivering a side quest, and six for Back made from the standard button's click and its relatives, shown as pairs of buttons (standard, Back) to press one after the other. Result (point 1981): Back A, the button sound lower; delivering, none fits: it pays gold, so it plays the gold sound. The interface sounds are settled; fights are next.
 
 Moments that take an already picked sound: a ticket's card turns to its rarity's tune; a relic taken off, a lesson stopped and a thrall sent back to the pens play take off; a lesson started and a room, stair or decoration set down play put on a job. Found on the way: the "rare find" notice played the rare tune before the ticket's cards had turned (silenced then), and the Prestige march could start again when the game state refreshed (fixed).
 
