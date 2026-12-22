@@ -3,7 +3,7 @@ Per card: the code rules, a reader; per event: "are the four really four stories
 import json, re, sys, collections, statistics as st
 from concurrent.futures import ThreadPoolExecutor
 import full_check as F, pilot100 as P
-from full import base, tale, told, VARY, SPRITES, D
+from full import base, tale, told, near, RUN, VARY, SPRITES, D
 from four import sexes, WHAT
 from llm import ask, lines
 J = 'Answer only with JSON lines.'; HE, SHE = r'\b(he|him|his|himself)\b', r'\b(she|her|hers|herself)\b'
@@ -70,9 +70,9 @@ def mend(C, X, S, PL, name):
 OLD = []
 def run(name, passes=2):
     global OLD
-    rd = lambda f: [json.loads(l) for l in open(f'{D}{name}-{f}.jsonl')]; S = json.load(open(f'{D}{name}-deal.json')); W = {s['n']: s for s in S}; PL = {p['n']: p for p in rd('plan')}; E = {(c['n'], c['v']): c for c in rd('raw')}; a, b = told(name); OLD = a + b; titles = {e['title'].lower() for e in OLD}; log = []; best = {}
+    rd = lambda f: [json.loads(l) for l in open(f'{D}{name}-{f}.jsonl')]; S = json.load(open(f'{D}{name}-deal.json')); W = {s['n']: s for s in S}; PL = {p['n']: p for p in rd('plan')}; E = {(c['n'], c['v']): c for c in rd('raw')}; a, b = ([], []) if RUN else told(name); OLD = a + b; titles = {e['title'].lower() for e in OLD}; log = []; best = {}
     for i in range(passes + 1):
-        C = [E[k] for k in sorted(E)]; X, R = faults(C, W, PL, titles)
+        C = [E[k] for k in sorted(E)]; OLD = near(name, C) if RUN else OLD; X, R = faults(C, W, PL, titles)
         for c in C:
             k = (c['n'], c['v']); r = R.get(k[0] * 10 + k[1], {}); sc = (len(X.get(k, [])), -sum(r.get(q, 3) for q in ('clear', 'sense', 'fun')))
             if k not in best or best[k][1] is not c and sc < best[k][0]: best[k] = (sc, c, r, X.get(k, []))
@@ -80,7 +80,7 @@ def run(name, passes=2):
         for k, f in sorted(X.items()): print('  ', *k, E[k]['title'], '|', '; '.join(f)); log.append(dict(p=i, n=k[0], v=k[1], faults=f, card=E[k]))
         if not X or i == passes: break
         for m in mend(C, X, S, PL, name):
-            if (k := (m.get('n'), m.get('v'))) in X: E[k] = {q: m.get(q, E[k].get(q)) for q in ('n', 'v', 'title', 'text', 'concept', 'sprites', 'mood')}
+            if (k := (m.get('n'), m.get('v'))) in X: E[k] = {q: m.get(q, E[k].get(q)) for q in ('n', 'v', 'title', 'text', 'sprites')}
     out = [{**c, 'read': [r.get(q) for q in ('clear', 'sense', 'fun')], 'left': f} for _, (_, c, r, f) in sorted(best.items())]; w = lambda f, x: open(f'{D}{name}-{f}.jsonl', 'w').write(''.join(json.dumps(e, ensure_ascii=False) + '\n' for e in x))
     w('cards', out); w('events', [{**{k: PL[n][k] for k in ('n', 'star', 'side', 'needs', 'general', 'effect')}, **{k: W[n].get(k, '') for k in ('kind', 'cat', 'row', 'pick')}} for n in sorted(PL)]); w('log', log); print(len(out), 'kept,', sum(bool(e['left']) for e in out), 'with a fault left')
 if __name__ == '__main__': run(sys.argv[1], int(sys.argv[2]) if len(sys.argv) > 2 else 2)

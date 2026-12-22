@@ -3829,3 +3829,10 @@ Next: the remaining concept art (concept-art.md section 7).
    - **Next: all 7,368 events, text only,** by the pilot's method (E-0553 README, "START HERE"): tables of about 100 spread over all the categories, one writer a table, all four stories on one trigger. 442 are done already (the 342 fame steps and these 100), 360 need no text (last week's quest, one a location).
    - *Claude's:* each table also sees what earlier tables wrote for the same kind of event; the first two tables are read whole and compared before the rest run.
    - The art prompts and the pictures come after, as their own step (point 2022).
+
+2062. **The full writing of the events starts; what each event holds (2026-12-23, the designer; E-0553; amends points 1994 and 2059).** Asked first "tell me for each event what are you writing?"; then "alright go".
+   - **Once an event:** trigger, star, good or bad, effect, general line. **Each story:** title, text, sprites.
+   - **The picture idea and the mood word move to the art pass** (the designer asked: "do you want to put this now or later during art prompt? same as mood"; Claude: later, both). So the table no longer holds the concept of point 1994; the sprites stay in it.
+   - **Table by table, as in the approved pilot:** one writer plans a whole table and its stories follow at once. Claude's idea to plan every event of the list first and hunt for repeats over all of it is dropped; the designer: "we want to let the ai write in batch so they get creative right? this one will distort it".
+   - **Triggers and effects are written in free words;** putting them into fixed wording is a later pass: "fixed wording is w/e., can just sonnet them into proper order later".
+   - *Correction, Claude's:* the small news has 1,407 stories, not the 1,767 of the README (that counted the 360 quest news, which have no text). The whole list is 23,678 stories, as on the page.

@@ -21,21 +21,32 @@ def cards(S, L, part):
          + '\nWhere nobody is named, this is who our people in the picture are; the text need not say it, and never "he" for one of ours in a variant of women. ' + VARY
          + '\n\nThe text is 15 to 36 words, two or three short sentences of plain words; the last says plainly what came of it (a moment with no story may simply end). Say each step a reader needs to follow it, the cause too: every variant is read alone, by somebody who never saw the others. Vary how the four begin. Then read each card once as a player who knows nothing: would these people do this, for this reason? Is it clear what happened and what came of it?'
          + '\n\nThe sprites: small animated figures of our units stand in front of the picture, and there are only these:\n' + '\n'.join(f'- {k}: {v}' for k, v in SPRITES.items())
-         + '\n\nOne JSON line a card, in order, and nothing else:\n{"n":event number,"v":1-4,"title":"two to five words, what happened","text":"the text","concept":"the picture in one plain sentence of 10 to 20 words: which people of the story (men or women) do what, where, and the one thing to see","sprites":{"A":"walk"} for each unit the text names, {"all":"work"} when our people are in it but unnamed, {} when none of ours are in it,"mood":"one word"}')
+         + '\n\nOne JSON line a card, in order, and nothing else:\n{"n":event number,"v":1-4,"title":"two to five words, what happened","text":"the text","sprites":{"A":"walk"} for each unit the text names, {"all":"work"} when our people are in it but unnamed, {} when none of ours are in it}')
     return ask(P.SYS, q, 'medium')
 def run(name, parts=5):
     S = json.load(open(f'{D}{name}-deal.json')); W = {s['n']: s for s in S}; t0 = time.time(); w = lambda f, x: open(f'{D}{name}-{f}.jsonl', 'w').write(''.join(json.dumps(e, ensure_ascii=False) + '\n' for e in x))
     if os.path.exists(f'{D}{name}-plan.jsonl'): L = [json.loads(l) for l in open(f'{D}{name}-plan.jsonl')]
     else:
-        t, k = plan(S, name); L = lines(t); print('plan', len(L), 'of', len(S), k, 'tokens', round(time.time() - t0), 's', flush=True)
+        for again in range(3):
+            t, k = plan(S, name); L = list({p['n']: p for p in lines(t) if p.get('n') in W and len(p.get('i') or []) >= 4 and all(p.get(q) for q in ('star', 'side', 'general', 'effect'))}.values()); print('plan', len(L), 'of', len(S), k, 'tokens', round(time.time() - t0), 's', flush=True)
+            if len(L) == len(S): break
+        else: raise SystemExit(f'{name}: the plan is not whole')
         for p in L:
-            p['needs'] = join(p['needs'])
+            p['needs'] = join(p.get('needs'))
             if b := W[p['n']].get('keep'): p.update(needs=b['needs'], effect=b['effect'], star=W[p['n']]['star'], side=W[p['n']]['side'])  # the agreed ones, word for word
-        w('plan', L); assert {p['n'] for p in L} == set(W) and all(len(p['i']) >= 4 for p in L)
-    N = list(W)
-    with ThreadPoolExecutor(parts) as ex: R = list(ex.map(lambda i: cards(S, L, N[i::parts]), range(parts)))
-    C = {(c['n'], c['v']): c for t, _ in R for c in lines(t)}
-    for s in S:
-        if b := s.get('keep'): C[s['n'], b['v']] = {'n': s['n'], 'v': b['v'], **{k: b[k] for k in ('title', 'text', 'concept', 'sprites', 'mood')}, 'keep': 1}
-    w('raw', [C[k] for k in sorted(C)]); print('cards', len(C), 'of', 4 * len(S), [k for _, k in R], 'tokens', round(time.time() - t0), 's'); print('missing', {(n, v) for n in N for v in range(1, 5)} - set(C))
+        w('plan', L)
+    N = list(W); C, K, todo = {}, [], N
+    for again in range(3):  # cards that a call left out are asked for again
+        q = parts if again == 0 else 1
+        with ThreadPoolExecutor(q) as ex: R = list(ex.map(lambda i: cards(S, L, todo[i::q]), range(q)))
+        for t, k in R:
+            K.append(k)
+            for c in lines(t):
+                if c.get('n') in W and c.get('v') in (1, 2, 3, 4) and c.get('title') and c.get('text'): c.setdefault('sprites', {}); C[c['n'], c['v']] = c
+        for s in S:
+            if b := s.get('keep'): C[s['n'], b['v']] = {'n': s['n'], 'v': b['v'], **{k: b[k] for k in ('title', 'text', 'sprites')}, 'keep': 1}
+        todo = sorted({n for n in N for v in range(1, 5) if (n, v) not in C})
+        if not todo: break
+    else: raise SystemExit(f'{name}: cards missing for {todo}')
+    w('raw', [C[k] for k in sorted(C)]); print('cards', len(C), 'of', 4 * len(S), K, 'tokens', round(time.time() - t0), 's', flush=True)
 if __name__ == '__main__': run(sys.argv[1])

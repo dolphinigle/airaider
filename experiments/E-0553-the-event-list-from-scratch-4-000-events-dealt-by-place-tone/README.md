@@ -102,7 +102,12 @@ The designer: "just draft the list of alle vents from scratch again, and make th
 
 **NOW (point 2048): THE PILOT OF 100, ONE CARD EACH, IS DONE AGAIN, with the triggers in the writing.** The designer: "discard all these and redo the pilot 100, without variants first, then 10 with images". Run: `full_deal.py 5 five three two`, `full.py five`, `full_check.py five 2` (new: `trigger_check.py`, does the story need more than its trigger, is the trigger too loose), my read, `art_pass.py five 10 SEED`, `table_pics.py th`, `draw.sh`, `plan.py`. Result: 98 written in 13 minutes, 58k tokens for ideas and cards; 20 flagged at the first read, 6 at the second, 1 left at the third; about 20 small mends by hand (`five_fix.py`, which also adds two of the 342 fame events so that all 31 categories are there) -> `five-final.jsonl`; the last read before the mends: clear 97, sense 95, fun 70 of 98. Drawn stars 20 / 18 / 4 / 2 / 3 without a quota. New in `full.py`: `TRIG`, the list of what the game knows, and "needs" is a list of one to three conditions. When it is good: the four variants again, all four under ONE trigger. **The 400 cards below are DISCARDED: not on the page, not counted, never given to a writer as "told already".**
 
-**START HERE (point 2059): ALL PILOTS ARE APPROVED; THE FULL WRITING IS NEXT.** The designer, 2026-12-23: "ok event pilot also all very good. pls saven adn record, then rdy for /compact. afterwards i think its time." After the compact: realign, then start; no further yes is needed for the text. Pictures are NOT part of this go: they come later, with their own look.
+**START HERE (point 2062): THE FULL WRITING IS RUNNING.** The designer: "alright go" (2026-12-23). `run_deal.py` dealt everything not yet approved into `table/run/`: `f01`-`f53` (5,256 events with four stories, `six.py`) and `o01`-`o19` (1,836 cards of the kinds with one, two or four told as single cards, `full.py`). **To go on after a stop: `python3 run_all.py all`** (two tables side by side; finished tables are skipped, a started one goes on, a usage limit waits; `touch raw/run/STOP` ends it after the tables in hand; logs in `raw/run/`). Finished = `fNN-events.jsonl` + `fNN-cards.jsonl`, or `oNN.jsonl`. The deal is fixed once the writing has started: never run `run_deal.py` again.
+- **An event holds:** trigger, star, side, effect, general line; a story: title, text, sprites. No picture idea and no mood word (the art pass writes them). Trigger and effect in free words; a Sonnet pass puts them into fixed wording at the end.
+- **Order:** f01 and f02 first, read whole and compared; then `all`.
+- **At the end:** the wording pass, titles used twice in the whole list, sprites for the 342 fame steps, then the page.
+
+**The plan it follows (point 2059): all pilots are approved.** The designer, 2026-12-23: "ok event pilot also all very good. pls saven adn record, then rdy for /compact. afterwards i think its time." After the compact: realign, then start; no further yes is needed for the text. Pictures are NOT part of this go: they come later, with their own look.
 
 **What to write** (counted from `table/plan.json`; 7,368 events in all):
 
@@ -110,7 +115,7 @@ The designer: "just draft the list of alle vents from scratch again, and make th
 |---|---|---|---|
 | Four stories an event: the 11 drawn categories (5,200) and seven big kinds (156) | 5,356 | 21,424 | 100 events, 400 cards approved (`six-final.jsonl`) |
 | Other big kinds: a faction's first times 90 (225 cards), two factions start a conflict or alliance 216, one ends 54, a faction may raid us 9, the first autumn 1 | 370 | 505 | a few in `five-final.jsonl`, first autumn in the small news samples |
-| Small news, 1, 2 or 4 cards each (the list in `table/plan.json`, `small`) | 940 | 1,767 | 32 in `five-final.jsonl`, 16 samples |
+| Small news, 1, 2 or 4 cards each (the list in `table/plan.json`, `small`) | 940 | 1,407 | 32 in `five-final.jsonl`, 16 samples |
 | Small news "the quest we did last week", one a location | 360 | 0 | no text to write: a room background and the quest's own facts |
 | Fame steps | 342 | 342 | written (`table/tiers/full.jsonl`) |
 
