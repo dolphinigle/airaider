@@ -4,13 +4,13 @@ import json, sys, os
 from PIL import Image
 E15, PG, ROOT = sys.argv[1:4]
 FINALS = [  # (picture, docs name, tab title, caption)
-    ('FPAn2', 'paper-1-quiet-week', 'The paper: a quiet week (autumn)',
+    ('FPAq', 'paper-1-quiet-week', 'The paper: a quiet week (autumn)',
      "The masthead is the company's name with Paper after it: painted over a mural of the season, the edition line at its right; the calendar row prints no season names. A small lead (First Frost, no cast, the quartermaster's comment), two minor news tiles in one column, and the spare space "
      "filled with the paper's own filler: engraved adverts and unrelated news, their words in a pale tea brown."),
-    ('FPBn2', 'paper-2-company-week', 'The paper: a week about the company (winter)',
+    ('FPBq', 'paper-2-company-week', 'The paper: a week about the company (winter)',
      "Week 17 in winter: the masthead over snowy hills and pines, the calendar starting in winter, Midwinter Feast this week and a Blizzard coming. The lead (Brawl in the Mess Hall) with its cast as outlined sprites standing on the picture: an orc, a bearded merc and a thrall "
      "kitchen hand; three minor news tiles with their casts, the third running off the column (it scrolls); no filler, the page is full."),
-    ('FPEn2', 'paper-3-no-events-week', 'The paper: a week with no events (spring)',
+    ('FPEq', 'paper-3-no-events-week', 'The paper: a week with no events (spring)',
      "Week 21 in spring: the masthead over blossoming meadows, the calendar starting in spring, a Planting Fair and Spring Rains this week, a Late Frost coming. The lead slot holds an unrelated story as a brown-ink picture only (the old mill), no title, no comment, grey bars where its text "
      "would go; the empty minor-news column holds the filler."),
     ('FPPf', 'paper-4-news-popup', 'Click a story: the popup',
