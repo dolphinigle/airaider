@@ -334,6 +334,8 @@ Rules:
 
 - **Gacha games present a unit in a held pose and keep movement for the showpiece art.** Of all 1,088 units of three games, standard art is caught in big movement in 2 to 10% of pictures, Live A Hero's evolved art in 77% and FGO's final art in 27%; about three in four look at the viewer. (E-0611)
 - **A splash writer has to be told where the face looks and that a worker does the trade itself; unsaid, workers look at their work, and big movement drifts to fighters and leaps.** (E-0613)
+- **A cross-like detail is fixed by swapping the object, not by reshaping it** (E-0612): an edit asking a sword's crossguard to become a round disc guard left the guard in place (F1b, F2b); an edit swapping the sword for a hand axe (a T shape) took at once, and the later draw gave her the axe from the start. Tongs that read as an X became straight pokers the same way.
+
 ## Doesn't work
 
 - **A divider position alone cannot set a splash canvas.** The offline worker omitted the square size. All 405 installed paintings from that path used taller originals. Ask for the full 1024 × 1024 square and the 768 × 1024 painted panel explicitly, then check the returned geometry and card crop independently of opacity. (E-0547)
@@ -473,6 +475,7 @@ Rules:
 - **A Haiku blind pair read is no judge of style preference: it leaned slightly to F on all three units where the designer chose G; and a sheet drawn with the target figure as its character input copies the target, so it cannot test a style** (E-0608): test a style on a character written in words, drawn from his own splash.
 - **Code dealing each look's archetype, place and moment before the person: forced backgrounds and flat characters; and changing outfits later without rereading the body, gear and keepsake lines leaves old facts behind** (E-0564)
 - **Prompt fixes applied as text replacements can undo each other: a later fix that rewrites a whole sentence from the original block puts back what an earlier fix removed** (E-0607 round 12): the trapper's freckles returned after the face fix and she read near a teen; fix the source block, or check the final prompt for the removed words before drawing. **Two near-colour effects on one figure merge** (orange flames swallowed a red aura): stacked statuses need distinct colours and shapes. **A struck beast drawn side-on often faces away**; "its head at the LEFT end of its body" fixed it. A hard-edged pasted box leaves a visible seam; a 30-40 px feathered box does not (E-0607).
+- **Size lines do not enlarge the fighters against a fort room picture** (E-0612): with the room attached as the place, the model drew the fighters at about 35-47% of the frame whether the lines asked for 54% or about 70% (F2, F3, G1), where the same lines lifted the quest fights to 44-51% (E-0607). The attached room's own scale seems to win; a bigger fighter needs the room shown closer.
 
 ## Open
 

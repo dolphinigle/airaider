@@ -17,6 +17,7 @@ This page lists and points. The rules that the pictures settle live in one home 
 | The layering: the Smithy pulled apart into its eight layers, the same pieces stacked, and the live demo's cut-out pieces, mixed company, T3 | `hold/detail-7-layering-sheet-mixed-T3.jpg`, `hold/detail-7-layers-stacked-mixed-T3.jpg`, `hold/detail-7-layer-pieces/` (21 pieces and `layout.json`) | pt 1899 (pts 1878-1880, 1898) | E-0606 detail 7 (L5, P1-P5) | Detail 7 (with the demo) |
 | Two rooms built from their layers: the Smithy at T3 and the Broker's Hall at T4, each stacked from its own room image, work sprites and room foreground and its tier's facade, walkway, decorations and rail, mixed company | Smithy: `hold/detail-9-smithy-layers-stacked-mixed-T3.jpg`, `hold/detail-9-smithy-foreground-in-room-mixed-T3.jpg`, `hold/detail-8-smithy-layers-full-size/` (facade, stair, walkway with walkers, decorations, rail, the foreground cut out), `hold/detail-9-smithy-layer-pieces/` (pieces and `layout.json`); Broker's Hall: `hold/detail-11-broker-layers-stacked-mixed-T4.jpg`, `hold/detail-11-broker-room-image-mixed.jpg`, `hold/detail-11-broker-work-sprites-mixed.jpg`, `hold/detail-11-broker-foreground-in-room-mixed.jpg`, `hold/detail-11-broker-layer-pieces/` (the T4 sheets, pieces and `layout.json`) | pt 1917 (pts 1900-1916) | E-0606 details 8-11 | Detail 8, 9, 11 (live demos on 9 and 11) |
 | Three quests in the sprite style: the crypt (8), the robbers' woods in fog (8), the snow wastes in snowfall (9): curios by sprite and skill, fights with statuses, a boss, a merc hit, after a fight, a faction envoy, the reward | `quest/crypt/`, `quest/robbers-woods/`, `quest/snow-wastes/` (25) | pt 1959 (pts 1918-1957) | [E-0607](../../experiments/E-0607-quest-concept-art-a-curio-check-and-a-battle-in-the-necropol/README.md) finals | Final: the crypt / the robbers' woods / the snow wastes, on the [Quest concept art](https://claude.ai/artifact/5Wi1xdTFkGcrPEXomZgMrp) page |
+| A fight at the fort: a raid fought in the Smithy, only the room's own layers shown | `quest/fort/fort-raid-smithy.jpg` | pt 1977 (pts 1963, 1974) | [E-0612](../../experiments/E-0612-fort-raid-concept-art-a-quest-fight-in-a-hold-room-cross-che/README.md) round 2 (G1) | A fight at the fort, round 2, on the same page |
 | A quest from first steps to homecoming: The Sky Isles | `quest/sky-isles-A..G-*.jpg` (7) | pt 1829 | [E-0601](../../experiments/E-0601-quest-concept-art-from-the-first-steps-to-the-boss-and-back/README.md) | the [Sky Isles page](https://chatgpt.com/space/page_178235cf0b588191aea8365cabefa4b3) |
 
 The Hold pictures are also on the [Base screen concept art](https://claude.ai/artifact/7wM1UY2H9woDuXdiMBt5d7) page, one tab per set.
@@ -133,15 +134,17 @@ The rules are written out in [scene-art.md](scene-art.md#for-the-rooms-when-they
 
 One squad through seven paintings, from travel to homecoming: A chain bridge, B storm rod, C first fight, D boss entrance, E rimefall, F hoard, G homecoming. Use C and E together for the difference between an ordinary hit and a frost critical, B and G for credit to individual mercs. Character details, route icons and numbers vary between drawings; the exact interface and effects timing remain open. Rules: [presentation.md](presentation.md), [scene-art.md](scene-art.md) "Quest rooms".
 
-## 4. Three quests (25)
+## 4. Three quests (25) and a fight at the fort (1)
 
-Final concept sets for three quests from `locations.json`, in the Shaded Mini G sprite style, three mercs a squad, the particle effects painted in; the files are numbered in the quest's order. The rules they settle are in [presentation.md](presentation.md#quest-staging-from-the-concept-art-pts-1918-1959).
+Final concept sets for three quests from `locations.json`, in the Shaded Mini G sprite style, three mercs a squad, the particle effects painted in; the files are numbered in the quest's order. The rules they settle are in [presentation.md](presentation.md#quest-staging-from-the-concept-art-pts-1918-1977).
 
 | Quest | Squad and foes | Pictures |
 |---|---|---|
 | **The crypt**: the necropolis (Ruins × Skeletons), clear dusk | a priestess, a catfolk huntress, an orc (a frost mage in for the catfolk in the magic and spirit fights); skeletons in three sizes; the boss, the Hollow Marshal | `crypt-1` curio, attack sprite (Ranged: a knight lurker), `-2` curio, work sprite (Smithing: the tomb-smiths' forge), `-3` rest (a gravediggers' camp), `-4` melee, `-5` ranged, `-6` magic (frost), `-7` spirit (holy light), `-8` the boss |
 | **The robbers' woods** (Wilderness × Bandits), fog | an elf fire mage, a carpenter shield-fighter, a wolfkin with a glaive; three bandits | `robbers-woods-1` curio, attack (Melee: a felled-tree barricade), `-2` curio, work (Crafting: the plunder cart), `-3` rest (a charcoal camp), `-4` melee, `-5` a merc hit, `-6` magic that blinks, with two statuses on one figure, `-7` a thrown fireball, `-8` after the fight, the fallen left lying |
 | **The snow wastes** (Mountains / Frozen North × Beasts), snowfall, a Northern Jarldom faction quest | a Northern shieldmaiden, a Western hunter, a Southern storm mage; a dire wolf, a cave bear, a lynx | `snow-wastes-1` the faction's envoy gives the job, `-2` curio, Spirit (a skull pole's blessing), `-3` curio, Doctor (a pinned trapper splinted and recruited), `-4` curio, Intimidation in the serious pose (a wolf-rider captured, bound for transport), `-5` rest (a hot-spring camp), `-6` melee, `-7` ranged, `-8` magic (lightning; two statuses on one merc), `-9` the reward opening |
+
+**A fight at the fort** (`quest/fort/fort-raid-smithy.jpg`, pt 1977): a raid (Bandits, D-1224) fought in the Smithy at T3. Only the room image and its room foreground show (pt 1974): the fighters stand on the room's floor behind the quench trough, no facade, walkway or rail. The squad is the mixed company's: a woman with a hand axe, a guarded Northern spearman, and the Smithy's red dragonkin smith hammering the first bandit's shield. The fighters are about a third of the frame against the room.
 
 ## 5. Not accepted
 
@@ -151,7 +154,7 @@ Final concept sets for three quests from `locations.json`, in the Shaded Mini G 
 
 ## 6. Next
 
-**The interface** of every screen is designed together after all the concept art is done (pt 1961); it takes up pt 1952's note that the skill check needs better than a bare gauge bar over a merc.
+**Quests are done** (pt 1977). **Still to draw** (*Claude's list*, shown to the designer 2026-12-22, none started): a merc moment (two mercs talking in a room, MomentScene); thralls at home (the cells, thralls at work); the reveals (the recruit draw and the box opening, half interface); the Hold items below. Maybe: the world map in the current style, more quest places (a cave or indoors, night, water, a town), key art. **The interface** of every screen is designed together after all the concept art is done (pt 1961); it takes up pt 1952's note that the skill check needs better than a bare gauge bar over a merc.
 
 The Hold, for the mixed company: one picture at a time, each shown to the designer before the next (pt 1868):
 1. **More rooms built from their layers,** the two accepted (pt 1917) as the pattern: their room images as sections with depth where it fits, their own room foregrounds, at varied tiers.
