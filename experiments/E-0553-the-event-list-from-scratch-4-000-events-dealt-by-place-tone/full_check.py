@@ -40,6 +40,7 @@ ONLY = lambda t: [r for r in lines(t) if 'n' in r and 'star' in r]
 def sizes(E, W):
     """Two readers who never see the star say how big each story is (point 2029): the middle of the three is the star; a given star the story is too small or too big for is a fault."""
     E = [e for e in E if W[e['n']]['kind'] == 'drawn']
+    if not E: return {}
     def one(i):
         L = E[::-1] if i else E; q = 'These are events of a fantasy RPG about a mercenary company in a fort. What the stars mean:' + STARS + '\n\nGive every event below the star its story has earned, whatever it pays. Judge each on its own. One JSON line each and nothing else: {"n":1,"star":2}\n\n' + '\n'.join(f'{e["n"]}. {e["title"]}: {e["text"]}' for e in L)
         return {r['n']: int(r['star']) for r in ONLY(ask('You are an honest judge. Answer only with JSON lines.', q, 'low', writes=False)[0])}

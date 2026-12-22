@@ -7,6 +7,8 @@ SYS = '''You check the triggers of events in a fantasy mercenary management game
 2. "loose": the story is about {A} or {B}, and the trigger does not say what kind of unit it is, or the thing it says has nothing to do with what happens, so that it would feel odd for just any merc or thrall.
 Answer with one JSON line for each faulty event and nothing else: {"n":12,"fault":"more","what":"winter","why":"at most 12 words"}. If there are none answer {"none":true}.'''
 def check(E, parts=3):
+    if not E: return {}  # a table of small news and big events has no drawn ones
+    parts = min(parts, len(E))
     def one(k): return lines(ask(SYS, '\n'.join(f"{e['n']}. Trigger: {e['needs'] or 'none, any week'}. {e['title']}: {e['text']}" + (f" Effect: {e['effect']}" if e['effect'] else '') for e in E[k::parts]), effort='low', writes=False)[0])
     with ThreadPoolExecutor(parts) as X: return {x['n']: x for r in X.map(one, range(parts)) for x in r if 'fault' in x and 'n' in x}
 if __name__ == '__main__':
