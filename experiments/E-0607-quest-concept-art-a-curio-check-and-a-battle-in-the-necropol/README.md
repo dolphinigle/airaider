@@ -136,9 +136,20 @@ Two zero-context Opus readers: the snow curios had no ground line (small figures
 
 Page: three tabs "Final: the crypt" (Q19, Q20, Q21d, Q34, Q35, Q30c, Q31c), "Final: the robbers' woods" (Q22b, Q23b, Q24c, Q36, Q32k, Q33g), "Final: the snow wastes" (Q37, Q38, Q39b, Q40c, Q41b, Q42b). Samples: `samples/*-11.jpg`.
 
+### Round 12: every curio a different skill, recruit and capture; a boss, after a fight, the reward, a faction start, a merc hit (pt 1952)
+
+The designer on the finals: the snow curios should use skills no other curio uses, with a recruit and a capture among them; add a boss fight, the field after a fight with the corpses left, opening the reward, a faction quest's start with its representative, and a merc taking damage; a mock-UI picture next (the bare gauge bar over a merc is not good enough). From v5: a battle skill plays attack frames, a work skill work frames (content.ts); recruits come from Hire, Rescue and Save curios, thralls from Capture, Captive and Tend (locations.json holds); the Northern Jarldom's envoy is "A shieldbearer" (factions.ts); bosses from foe-looks.json. `make-r12.py`: **Q43** the Pack-leader skull pole (Spirit, the storm mage's attack frames, a blessing), **Q44** the Hunter pinned by a dead elk (Doctor, the hunter's work frames, a Save that recruits), **Q45** the Wolf-rider at rest (Intimidation, the shieldmaiden's serious pose, a Capture), **Q46** the boss (the crypt's Great mausoleum, the Hollow Marshal), **Q47** after the fight (the woods, the bandits lying still in their corpse frames), **Q48** the reward chest (the snow wastes' Mammoth graveyard), **Q49** the Jarldom's shieldbearer giving the job, **Q50** the woods brute's club on the wolfkin. Across the three quests the curios now use Ranged, Smithing, Melee, Crafting, Spirit, Doctor and Intimidation, and a rest place each.
+
+Two zero-context Opus readers: the trapper's layout impossible to draw (now an antlerless elk cow, her head by the hunter, the splint on her forearm, a health bar fading in above her as the recruit cue); the boss's place never given and a skeleton and a brazier where the axe lands; three bodies too long for the space and one lying arms out (a cross); the first bandit between the brute and the wolfkin (the brute moved to the front); a blessing wolf leaping at the squad; crackling light, runes, stamped coins, tent poles, brambles, antlers, a cairn with arms and a pennant emblem (crosses or text); poses outside the sprite set (the envoy now idle, holding out a letter); the path above the ground line; all folded in.
+
+- **Reads (Haiku):** the blessing 7/10; the recruit 6/10; the capture 7/10; the boss 9/10 (the hit 8); after the fight 8/10, no blood; the reward 9/10; the envoy 8/10 (the pennant plain, the pole with no crosspiece); the merc hit 7/10, one attacker, no wound, every bandit facing left. Every woman adult (7-9/10); no crosses or text.
+- **Fixed:** Q44's trapper read near a teen (6/10): one reader fix rewrote her curio sentence from the original description, putting her freckles back after the face fix. Redrawn as **Q44b**, a woman in her mid-forties with a lined face, in a dark green coat so she stands apart from the elk: 7/10, about 35-45, not under 18. Haiku flagged the human-skinned catfolk in Q46 as a "furry girl"; she is the accepted catfolk (ears and tail only), kept.
+
+Page: the final tabs updated in place: the crypt adds the boss; the woods add the merc hit and after the fight; the snow wastes in quest order (the envoy, the three new curios and the camp, the three fights, the reward). Samples: `samples/*-12.jpg`.
+
 ## Verdict
 
-The finals and the snow wastes shown to the designer; waiting for the verdict. Once accepted, they go into [concept-art.md](../../docs/design/concept-art.md) and `docs/img/concept-art/quest/`.
+The finals with round 12 shown to the designer; waiting for the verdict. The mock-UI picture is next (pt 1952). Once accepted, the finals go into [concept-art.md](../../docs/design/concept-art.md) and `docs/img/concept-art/quest/`.
 
 ## Next
 
