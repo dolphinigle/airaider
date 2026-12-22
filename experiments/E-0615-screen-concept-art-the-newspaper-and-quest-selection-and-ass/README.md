@@ -63,6 +63,14 @@ Round 5 (2026-12-22, pts 2007, 2011): `make-r5.py` + `fix-r5.py` (the readers) +
 - **Checks (Haiku):** every label right, no placeholders, no crosses, everyone adult, faces square.
 - On the page as the tab "Screens, round 5" (`page-r5.py`).
 
+Round 6 (2026-12-22, pt 2014): `make-r6.py` + `fix-r6.py` (the readers), four pictures, first try:
+- **PFA, a quiet week:** a small lead (First Frost, no cast), two minor news in one column, the rest filler (three adverts, two unrelated stories).
+- **PFB, a week about the company:** the lead (Brawl in the Mess Hall) with its cast as outlined sprites on its picture (an orc, a bearded merc, a thrall kitchen hand); the minor news in one column, each with its cast; no filler (page full). The hall's ceiling braces and an overturned table crossed into X shapes: an edit (`prompts/PFBx.txt`) blended in three boxes around the title and the sprites (PFBf), clean on Haiku's read.
+- **QC6, quest selection:** each faction's notice a different object (cream notice with tacks; elven vellum with vines; wolfkin hide on a branch with a fang; isles harbour bill; charred nightmare parchment; torn red threat posters with nails); the raid laid out like every quest. Off: the isles bill reads cream more than saffron.
+- **SQ6, assignment:** full-size tabs scrolling right (the seventh cut off under an arrow); icon filters and one closed sort button. Off: the tabs again only a coloured edge, not their faction's paper.
+- **Checks (Haiku):** every label right, no placeholders, no crosses after the fix, everyone adult.
+- On the page as the tab "Screens, round 6" (`page-r6.py`).
+
 Quest board QS used one built-in Codex image generation with `prompts/QS.txt` verbatim, followed by the quest fight and world map references in that order. The opaque 1672 × 941 PNG is in `raw/pics/QS.png`, verified byte-for-byte against the generated file. The design review is pending.
 
 SQ5 used one built-in Codex generation with `prompts/SQ5.txt` verbatim and the quest fight and Shaded Mini G sheet references in that order. The opaque 1672 × 941 PNG in `raw/pics/SQ5.png` matches the generated file byte-for-byte. The sort menu sits above the first row of portraits. Design review is pending.
