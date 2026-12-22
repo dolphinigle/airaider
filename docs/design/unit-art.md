@@ -396,12 +396,15 @@ Each thrall look gets a weight, pieces, a collar or none and, when heavy, a sign
 
 **The character writer writes none of this section.** The splash is designed after the character table (section 2, "Later stages"): first the pose, then the place, both chosen to fit the finished character; then the picture. The table itself holds no pose: how a splash is posed never changes a table row (the designer, 2026-12-18: "doesnt matter for the table huh since the table is just concpet?").
 
-> **Not designed yet (pt 1949).** The designer and Claude design the splash next. Everything below is input to that: the lean prompt drew good quick looks ("the mercs are great"), and these points are open:
+> **Being designed with the designer (pts 1949, 1953, 1954); no pilot before the key decisions are made.** The quick looks so far used a lean prompt as a tool, not a design. Ruled:
 > - **The model is the first table's splash design** (pt 1953: "the splash design of the first ever table we made was good"): E-0213, the poses of the E-0208 table, planned a whole table at a time from its [pose chart](../../experiments/E-0213-unit-art-full-set-poses-for-all-540-e-0208-rows-variety-pass/research/pose-chart.md) (Live A Hero, NIKKE and others), then compared across tables. It had no painted places, and it looked at the viewer in 529 of 540 lines; the quick looks never say so.
-> - **Thralls look alike in expression** (the designer, on 24 random looks). The lean prompt never states the disposition, so the image model picks the face itself. The splash should show each thrall's own disposition in face and pose.
-> - **Nearly every pose came out as a "Dynamic action shot"**, a resigned or frightened thrall too. Quiet people need quiet poses.
-> - **Clothed men drew slimmer than written:** four of twelve, three hunks and a bara.
-> - **The square splash with a face column or a tall splash alone:** the last samples were tall 2:3, the splash only.
+> - **Thralls:** each one's disposition shows in the face and the pose (pt 1954).
+> - **Dynamic is part of variety:** "some have, some dont" (pt 1954). No stock opening on every pose.
+> - **Format:** the square picture, the splash with its four faces (pt 1954: "square with faces ofc").
+> - **Lookalikes are found by reading the pose TEXTS. No vision read on the first pass;** perhaps one near release for errors such as three arms (pt 1954).
+> - **Clothed men drawn slimmer than written** are left alone (pt 1954).
+> 
+> Open: splash and sprite poses written together (as E-0213 did) or apart; where they look; the mix of big movement, attitude and quiet; how much the pose sentence says.
 
 > **Splash notes, as settled on the wolfkin pilot (pts 1762 to 1768). Where an older line below differs, this wins.**
 > 1. **Pose:** one sentence. Lean dynamic, for any unit; vary which movement it is; calm only where the person is quiet. Formula: "Dynamic action shot: he <one big movement with his kit>, <what flies with it>, <his face>." Aim for the executioner: "he spins low, the great axe sweeping around him in a wide circle, his cloak and hair flying, eyes cold."
