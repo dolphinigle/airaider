@@ -3746,3 +3746,11 @@ Built: in `loot()`, when the pull is a box's contents (`inBox`), a relic Unknown
 2028. **The paper is accepted; the quest card's win chance becomes a big stamp on the right with the injury chance beside it (2026-12-22; E-0615 round 10).** The designer, verbatim: "newspaper good now. for quest selction: the position of the 92% is bad i think. just make them bigger like a stamp on the right, with the heart somewhere nearby. your layout is very inefficient." So:
 - **The week's paper concept is accepted:** the quiet week (round 7), the company week (round 6), the no-events week (round 10).
 - **The quest card's body is split in two.** The win chance is a big round red wax stamp on the right, upright so it reads at a glance, with the injury heart just under it. The name, the foes row (weak, resist, mods), the route and the reward stack on the left beside it.
+
+2031. **The win stamp sits higher, over the picture's corner, and the route gets a full row (2026-12-22; E-0615 round 11).** The designer, verbatim: "raise the stamp a bit higher, slightly overlapping the image, and put the heart underneath it so that the quest progression should occupy an entire row." So on the quest card, the win stamp overlaps the bottom-right corner of the picture and the injury heart sits under it, beside the name and the foes row. The route runs across the card's whole width on its own row, with the rewards under it.
+
+2033. **The screen concepts are accepted: the week's paper, quest selection and assignment (2026-12-22; E-0615 round 12).** The designer, verbatim: "finally. now it looks all good. ready for /compact, then i want you to create the final versions of these: newspaper and quest screens." The accepted set, in E-0615 `samples/`:
+- **The paper:** the quiet week (PFA2, round 7), the company week (PFBf, round 6) and the no-events week (PFE, round 10).
+- **Quest selection:** QC12 (round 12).
+- **Assignment:** SQ6 (round 6).
+The rules they carry are points 1978 to 2031. Next, after the compaction: the final versions of the newspaper and the quest screens.

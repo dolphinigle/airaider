@@ -2,7 +2,7 @@
 id: E-0615
 title: Screen concept art: the newspaper and quest selection and assignment
 date: 2026-12-22
-status: running
+status: running           # accepted (pt 2033); finals next
 type: lab
 question: What do the week's paper and the quest board (selection and assignment) look like as the finished game's screens, painted as concept art?
 verdict:                  # one line, filled in when done: the answer
@@ -96,6 +96,8 @@ Round 11 (2026-12-22, pt 2028; the paper accepted): `make-r11.py`, one picture, 
 - **QC11, the win stamp:** each card's body in two parts, the win chance a big upright red wax stamp at the right with the injury heart under it, the name, foes row, route and rewards stacked at the left; the same on every card, nothing cramped (Haiku). Off: the gate badge (iron door) came out arched like a tombstone; the captive shows three stars.
 - On the page as the tab "Screens, round 11" (`page-r11.py`).
 
+Round 12 (2026-12-22, pt 2031): `make-r12.py`, one picture, first try: **QC12**, the win stamp over the window's bottom-right corner, the injury heart under it beside the name and foes row, the route on its own full-width row, the rewards under it; the same on every card (Haiku). On the page as the tab "Screens, round 12".
+
 Quest board QS used one built-in Codex image generation with `prompts/QS.txt` verbatim, followed by the quest fight and world map references in that order. The opaque 1672 × 941 PNG is in `raw/pics/QS.png`, verified byte-for-byte against the generated file. The design review is pending.
 
 SQ5 used one built-in Codex generation with `prompts/SQ5.txt` verbatim and the quest fight and Shaded Mini G sheet references in that order. The opaque 1672 × 941 PNG in `raw/pics/SQ5.png` matches the generated file byte-for-byte. The sort menu sits above the first row of portraits. Design review is pending.
@@ -104,8 +106,8 @@ QC6 used one built-in Codex generation with `prompts/QC6.txt` verbatim and the q
 
 ## Verdict
 
-What we now believe, in a sentence or two. What it changes, and any decision it proposes.
+Accepted after twelve rounds (pt 2033): the paper's three example weeks (PFA2 quiet, PFBf company, PFE no events), quest selection (QC12) and assignment (SQ6), all in `samples/`. The rules they settle are D-1103 points 1978-2031. Lessons: the image model ignores a stated shape for a picture inside a picture (trim or fill afterwards); concept screens need real text or none (placeholder strokes rejected), each faction's notice as its own object, one fixed card layout, and the odds a player scans (win, injury) side by side and large.
 
 ## Next
 
-Optional. The follow-up it suggests.
+The final versions of the newspaper and the quest screens (the designer, pt 2033), then into `docs/img/concept-art/` and concept-art.md.
