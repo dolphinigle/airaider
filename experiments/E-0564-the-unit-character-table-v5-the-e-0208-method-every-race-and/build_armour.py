@@ -109,5 +109,17 @@ for K in ('merc', 'thrall'):
 data['ears'] = []
 for v, i in [('b', i) for i in ('cooking-5', 'smithing-4', 'tailoring-4', 'thrall-nature-3')] + [('c', i) for i in ('lore-1', 'thrall-melee-1', 'weapon-and-shield-1', 'thrall-negotiation-3')]:
     data['ears'].append({'name': R20[i]['name'].removesuffix(' thrall'), 'set': v, 'pics': [['Before', f'pics/ew-{i}.webp']] + [[t, webp(f'{S20}/raw/ears/k{q}/{i}.png', f'ear{q}-{i}')] for q, t in ([('a', 'A: "pointed ears"'), ('b', 'B: "only a little longer than human ears"')] if v == 'b' else [('c', 'First try: ' + ('hidden altogether' if i in ('thrall-melee-1', 'weapon-and-shield-1') else 'only a part shows'))] + ([('d', 'Now: the tips peek out')] if i in ('thrall-melee-1', 'weapon-and-shield-1') else []))]})
+# every race (E-0621): two mercs and two thralls drawn for each race and gender
+S21 = glob.glob(H + '/../E-0621-*')[0]; sys.path.insert(0, S21); import cross as X21; P21 = json.load(open(S21 + '/sample.json')); data['races'] = []
+for q in X21.RACES:
+    for g in ('man', 'woman'):
+        t = f'{q}-{g}'; R21 = X21.rows(t)
+        for K in ('merc', 'thrall'):
+            L21 = X21.lines(t, K); assert len(L21) == sum(r['kind'] == K for r in R21.values()), t
+            c21 = lambda i: dict(id=i, name=R21[i]['name'].removesuffix(' thrall'), disp=R21[i].get('disposition', ''), twist=R21[i]['twist'], job=R21[i]['job'].split(' (')[0], kind=L21[i]['kind'], res=L21[i].get('res', ''), pose=L21[i]['pose'], place=L21[i]['place'], faces=L21[i]['faces'])
+            for i in P21[t][K]:
+                B = X21.where(t, K); f = next((f for f in (f'{S20}/raw/{t}-{K}/keyed/{i}.png', f'{B}/raw/lifek/{i}.png', f'{B}/raw/picsb/{i}.png', f'{B}/raw/pics/{i}.png') if os.path.exists(f)), None); pr = next((p for p in (f'{B}/prompts-life/{i}.txt', f'{B}/prompts-2/{i}.txt', f'{B}/prompts-1/{i}.txt', f'{B}/prompts/{i}.txt') if os.path.exists(p)), None)
+                if not f: print('no picture', t, i)
+                data['races'].append(c21(i) | dict(race=q, gen=g, th=K == 'thrall', pic=webp(f, f'r-{t}-{i}') if f else '', prompt=open(pr).read() if pr else ''))
 open(out + '/index.html', 'w').write(open(H + '/armour-template.html').read().replace('__DATA__', json.dumps(data, ensure_ascii=False).replace('</', '<\\/')))
 for t in []: print(t['title'], t['lede'], json.dumps(t['figs'], ensure_ascii=False), json.dumps(t['wolf'][2:], ensure_ascii=False))
