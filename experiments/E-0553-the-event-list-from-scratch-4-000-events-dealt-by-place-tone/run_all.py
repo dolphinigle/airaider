@@ -13,7 +13,24 @@ def table(t):
                 if subprocess.run([sys.executable, *cmd], stdout=log, stderr=log, env=ENV).returncode == 0: break
             else: print(time.strftime('%H:%M'), t, 'FAILED at', cmd[0], flush=True); return
     print(time.strftime('%H:%M'), t, 'done in', round((time.time() - t0) / 60), 'min;', open(f'raw/run/{t}.log').read().strip().splitlines()[-1][:120], flush=True)
+def lanes(T, n):
+    """n lanes; the o tables one after the other, so that each sees the one before"""
+    import threading
+    L = threading.Lock(); left = list(T); busy = []
+    def lane(_):
+        while True:
+            with L:
+                t = next((x for x in left if x[0] == 'f' or not busy), None)
+                if t is None:
+                    if not left: return
+                else: left.remove(t); busy.append(t) if t[0] == 'o' else None
+            if t is None: time.sleep(20); continue
+            try: table(t)
+            finally:
+                if t[0] == 'o': busy.remove(t)
+    with ThreadPoolExecutor(n) as ex: list(ex.map(lane, range(n)))
 if __name__ == '__main__':
-    a = sys.argv[1:]; T = [f[len(D):-10] for f in sorted(glob.glob(D + '*-deal.json'))] if a == ['all'] else a
-    with ThreadPoolExecutor(2) as ex: list(ex.map(table, T))
-    print('left:', [t for t in T if not done(t)])
+    a = sys.argv[1:]; T = [f[len(D):-10] for f in sorted(glob.glob(D + '*-deal.json'))]; O = [t for t in T if t[0] == 'o']; F4 = [t for t in T if t[0] == 'f']
+    if a[:1] != ['all']: T, n = a, 2
+    else: T = [t for i in range(len(F4)) for t in (F4[i:i + 1] + (O[i // 2:i // 2 + 1] if i % 2 == 0 else []))]; n = int(a[1]) if a[1:] else 2  # an o table after every second f table
+    T = [t for t in T if not done(t)]; print(len(T), 'tables,', n, 'side by side', flush=True); lanes(T, n); print('left:', [t for t in T if not done(t)])

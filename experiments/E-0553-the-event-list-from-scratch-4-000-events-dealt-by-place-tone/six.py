@@ -1,6 +1,6 @@
 """The writer of the second four-variant pilot (D-1103 points 2048, 2052). One call plans the table: trigger, star, side, effect, general line, six incidents an event (an approved event keeps the first four and gets only new incidents beside its card);
 then the cards in five calls side by side. python3 six.py NAME (table/p100/NAME-deal.json, from six_deal.py) -> NAME-plan.jsonl, NAME-raw.jsonl (a line a card)"""
-import json, os, sys, time
+import fcntl, json, os, re, sys, time
 from concurrent.futures import ThreadPoolExecutor
 import pilot100 as P
 from llm import ask, lines
@@ -27,14 +27,15 @@ def run(name, parts=5):
     S = json.load(open(f'{D}{name}-deal.json')); W = {s['n']: s for s in S}; t0 = time.time(); w = lambda f, x: open(f'{D}{name}-{f}.jsonl', 'w').write(''.join(json.dumps(e, ensure_ascii=False) + '\n' for e in x))
     if os.path.exists(f'{D}{name}-plan.jsonl'): L = [json.loads(l) for l in open(f'{D}{name}-plan.jsonl')]
     else:
+        lock = open(f'{D}.plan-lock', 'w'); fcntl.flock(lock, fcntl.LOCK_EX); t0 = time.time()  # one plan at a time, so that each sees the plans before it
         for again in range(3):
             t, k = plan(S, name); L = list({p['n']: p for p in lines(t) if p.get('n') in W and len(p.get('i') or []) >= 4 and all(p.get(q) for q in ('star', 'side', 'general', 'effect'))}.values()); print('plan', len(L), 'of', len(S), k, 'tokens', round(time.time() - t0), 's', flush=True)
             if len(L) == len(S): break
         else: raise SystemExit(f'{name}: the plan is not whole')
         for p in L:
-            p['needs'] = join(p.get('needs'))
+            p['needs'] = re.sub(r'\b(?:wo)?man merc\b', 'merc', join(p.get('needs')))  # man or woman is never a trigger
             if b := W[p['n']].get('keep'): p.update(needs=b['needs'], effect=b['effect'], star=W[p['n']]['star'], side=W[p['n']]['side'])  # the agreed ones, word for word
-        w('plan', L)
+        w('plan', L); lock.close()
     N = list(W); C, K, todo = {}, [], N
     for again in range(3):  # cards that a call left out are asked for again
         q = parts if again == 0 else 1

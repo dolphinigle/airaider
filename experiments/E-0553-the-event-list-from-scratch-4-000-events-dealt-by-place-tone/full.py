@@ -24,13 +24,13 @@ def base(S):
      + '\n'.join(f"{s['n']}. [{s['cat']}: {s['row']}] ({K[s['kind']].format(**s, size=size(s)).rstrip('; ')}; {s['cast']}). {s['seed']}" for s in S)
      + '\n\nA seed only says where to look and what brings the event; the idea is yours. It is the plain, natural thing such people would really do that day, for a reason that is in the words, so that one read is enough; and it makes a player glad they saw it. The story happens to us and the player sees it: the reason somebody joins, pays or helps is something that happens in the card. Where the seed gives a trait, a past, a people or a feeling, that is the cause of what happens, worked into the sentence. What a seed says of a faction or a place is only background: use one piece of it at most. The feel is a classic fantasy RPG.\n\nThe star: read "What the stars mean" in your guide again. Where a seed says that you give the star, think of the best idea first, whatever its size, and only then ask how big that story is and give it the star it has earned; most natural ideas are 1★ or 2★, and that is right. Where the star is given, find a story of that size. In small news a higher star is only a rarer moment, never a bigger one. The side is a guide: when the best idea wants the other, change it and write what it is.'
      + f"\n\nThis world has only these, never invent another (no giants, no dwarves, no gnomes, no other building of ours):\n- peoples: northerners, westerners, easterners, southerners (humans), wolfkin, catfolk, elves, dragonkin, orcs\n- personalities: {plan.PERS}\n- body and temper: strong, weak, tough, frail, nimble, clumsy, clever, dim, handsome or beautiful, ugly, tall, short, sharp-eyed, scarred, depressive, pessimist, optimist, sanguine\n- pasts: {plan.BACK}\n- a thrall's disposition: {plan.DISP}\n- our buildings: {', '.join(B)}\n\n"
-     + TRIG + '\n\n{A} and {B} are units of ours, used only where the seed names them; everybody else is named by what they are (the cook, a trader). Everyone is an adult; no children anywhere. No merc dies. The thralls live in a hard world; most of their stories are hard, and a kindness is a small relief. Terror up is good for the player. A faction is named once and shows itself in its people and their manners.\n\nWhat an effect can be (as big as the story, and following plainly from it; not for small news):\n' + P.EFFECTS)
+     + TRIG + '\n\n{A} and {B} are units of ours, used only where the seed names them; everybody else is named by what they are (the cook, a trader). A recruit or a captive who comes to us is dealt by the game: the text says only what they were doing (a robber, a young fighter), never he or she, a name, a people or a skill. When our people are unnamed, call them our mercs, the squad, the guards; "our women" or "the men" only where the story turns on it. Everyone is an adult; no children anywhere. No merc dies. The thralls live in a hard world; most of their stories are hard, and a kindness is a small relief. Terror up is good for the player. A faction is named once and shows itself in its people and their manners.\n\nWhat an effect can be (as big as the story, and following plainly from it; not for small news):\n' + P.EFFECTS)
 def before(name):
     """the full run: what earlier tables wrote for the same kinds of event and the same things, a line each, so that a later table tells other stories"""
     S = json.load(open(f'{D}{name}-deal.json')); key = lambda s: (s['row'], s.get('thing', '').split(' / ')[0] if s['row'] not in WIDE else ''); K = {key(s) for s in S}; out = {}
     for f in sorted(glob.glob(f'{D}{name[0]}[0-9][0-9]-deal.json')):
-        t = f[len(D):-10]; done = f'{D}{t}-events.jsonl' if name[0] == 'f' else f'{D}{t}.jsonl'
-        if t == name or not os.path.exists(done): continue
+        t = f[len(D):-10]; done = next((x for x in ([f'{D}{t}-events.jsonl', f'{D}{t}-plan.jsonl'] if name[0] == 'f' else [f'{D}{t}.jsonl', f'{D}{t}-raw.jsonl']) if os.path.exists(x)), None)
+        if t == name or not done: continue
         W = {s['n']: s for s in json.load(open(f))}
         for e in map(json.loads, open(done)):
             if (k := key(W[e['n']])) in K: out.setdefault(k, []).append(f"{e['needs'] or 'any week'}: {e['general']}" if name[0] == 'f' else f"{e['title']}: {e['text']}")
@@ -48,7 +48,7 @@ RUN = os.environ.get('EVD', '') == 'table/run/'
 def near(name, C, top=110):
     """the older cards that share the most rare words with these: only they go to the reader who looks for real copies"""
     import collections, math, re
-    old = [e for f in ('all', 'two-final', 'three-final', 'five-final', 'six-cards', 'favour', 'small') for e in rd(f'p100/{f}')]
+    old = [e for f in ('five-final', 'six-cards', 'favour', 'small') for e in rd(f'p100/{f}')]
     for f in sorted(glob.glob(f'{D}[fo][0-9][0-9]*.jsonl')):
         t = f[len(D):]
         if not t.startswith(name) and (t.endswith('-cards.jsonl') or t[0] == 'o' and '-' not in t): old += map(json.loads, open(f))
@@ -66,7 +66,7 @@ def near(name, C, top=110):
 def tale(name):
     if RUN: return before(name)
     a, b = told(name); return '\n\nTold already, none of these moments comes again:\n' + '; '.join(dict.fromkeys(e['title'] for e in a)) + ('.\n\nThe last tables, whole, so that yours is another one:\n' + '\n'.join(f"- {e['title']}: {e['text']}" for e in b) if b else '')
-VARY = 'A player reads all of these in one game, so vary the stories across the whole table: what happens, why, who does it, who comes, how it turns out, what it brings, the time of day and the mood. When two feel alike, find another idea for one of them; the new one is just as plain and natural.'
+VARY = 'A player reads all of these in one game, so vary the stories across the whole table: what happens, why, who does it, who comes, how it turns out, what it brings and how we come by it (made, found, won, traded, taken, saved, caught, as well as given in thanks), the time of day and the mood. When two feel alike, find another idea for one of them; the new one is just as plain and natural.'
 def ideas(S, name):
     q = base(S) + tale(name) + '\n\nToday you only plan the table; the texts come later. For every seed give two different ideas, a and b, each in one plain sentence of 12 to 30 words: who does what, why, and what comes of it. ' + VARY + ' Read the whole plan through before you answer.\n\nOne JSON line a seed and nothing else:\n{"n":seed number,"a":"the idea","a_needs":["its trigger"],"a_star":1-5,"a_brings":"its effect, a few words, or empty","b":"the idea","b_needs":["its trigger"],"b_star":1-5,"b_brings":"its effect, or empty"}'
     return ask(P.SYS, q, 'medium')
