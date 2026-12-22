@@ -7,8 +7,8 @@ let b; try { b = await chromium.launch(); } catch { b = await chromium.launch({ 
 const errs = [], here = import.meta.dirname, p = await b.newPage({ viewport: { width: 1200, height: 950 } });
 p.on('pageerror', e => errs.push(String(e))); p.on('console', m => m.type() === 'error' && errs.push(m.text()));
 await p.goto('file://' + here + '/raw/page/index.html');
-await p.click('#pnew'); await p.waitForTimeout(250); console.log('playing after Play proposed:', await p.evaluate(() => __bench.live()));
-await p.click('[data-k=w][data-v=haft]'); await p.click('[data-s=level-up][data-l=B]'); await p.click('[data-s=hit-blade][data-l=B]');
+await p.click('#t-fight'); await p.click('#pnew'); await p.waitForTimeout(250); console.log('playing after Play proposed:', await p.evaluate(() => __bench.live()));
+await p.click('[data-k=w][data-v=haft]'); await p.click('[data-s=hit-blade][data-l=B]');
 console.log(await p.evaluate(async () => {
   const B = __bench; let bad = 0, n = 0; for (const s in B.by) for (const l in B.by[s]) { n++; try { await B.buf(B.by[s][l]); } catch { bad++; } }
   const r = [`${n} clips, ${bad} fail to decode`, 'loudest 100 ms of a normal blow on flesh, dB: today / proposed'];

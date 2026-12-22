@@ -40,18 +40,19 @@ SLOTS = {
  # ---- debuffs
  'stun': [now('debuff-stun'), ('A', 'dull bell in the head', one('impactBell_heavy_003'), .9), ('B', 'skull crack', one('HEADBUTT Crack'), .6)],
  'poison': [now('debuff-poison'), ('A', 'acid sizzle', one('CHEMICAL ACID Sizzle, Burn, Short 02'), .9), ('B', 'slime', one('Borax,Impact,Slime,Gore,Various16'), .7)],
- # ---- interface and rewards
- 'level-up': [now('level-up'), ('A', 'drum, then plucked strings rising', [('Baxter Audio - IMPACT/03 Hit Big Drum', 0, -4), ('StartSelect,UI,set1,strings', .07, 0)], 1.9), ('B', 'bell and kalimba', [('Bell_10_b', 0, -2), ('Kalimba 3 Up', .06, 0)], 1.5), ('C', 'mallets sweeping up', one('Piano_MetalMallet_Gliss_Mid_Asc'), 1.5), ('D', 'harp sweep', one('Harp_Glissando_10b'), 1.8)],
- 'confirm': [now('confirm'), ('A', 'a latch closing', one('MECHLtch_Click Deep Mechanism'), .4), ('B', 'a book set down', one('bookPlace1'), .4), ('C', 'a wooden tap', one('impactWood_light_001'), .3)],
- 'blueprint': [now('pass'), ('A', 'pages turning, then a stamp', [('PAPRMisc_Antique Books Slow Page Turns 6', 0, -2), ('impactWood_heavy_000', .55, -3)], 1.2), ('B', 'one large page', one('Encyclopedia Glossy Page Turn Muted'), 1)],
- 'prestige': [now('pass'), ('A', 'big drum and bell', [('Baxter Audio - IMPACT/03 Hit Big Drum', 0, 0), ('BELLHand_Metallic Bell_ 22', .12, -5)], 2), ('B', 'mill bell', one('ANTIQUE_MILL_BELL_RING_01'), 1.8)],
- 'find': [now('pass'), ('A', 'a wine glass struck, as in Diablo', one('Wine Glass Hit Higher Pitch'), 1.1), ('B', 'gold coins on coins', one('sonniss-extra/2020/The Sound Pack Tree - Money/262703'), .9)],
- 'spend': [('A', 'coins slid across wood', one('Coins_Wood_Slide_Gather_Takes_10'), .8), ('B', 'coins into a leather pouch', one('Coins_Pouch_Leather_Drop_Into_Takes_3'), .7)],
- 'week-end': [now('week-end'), ('A', 'mill bell', one('ANTIQUE_MILL_BELL_RING_01'), 2), ('B', 'a ledger closing', one('bookClose'), .6)],
+ # ---- interface: short recorded sounds; the loot, prestige and week's end tunes are MUSIC below
+ 'back': [now('click'), ('A', 'short tick', one('back_001'), .3), ('B', 'softer, lower tick', one('back_002'), .3), ('C', 'two notes falling', one('minimize_009'), .4), ('D', 'low and falling', one('minimize_008'), .4), ('E', 'four notes falling', one('minimize_006'), .5)],
+ 'assign': [now('drop'), ('A', 'low and rising', one('maximize_008'), .4), ('B', 'two notes rising', one('maximize_009'), .4), ('C', 'a firm thud', one('bookPlace1'), .4), ('D', 'strap pulled tight, then a thud', [('beltHandle1', 0, -2), ('drop_004', .13, 0)], .5), ('E', 'a soft round note', one('select_006'), .3)],
+ 'unassign': [now('drop'), ('A', 'low and falling', one('minimize_008'), .4), ('B', 'two notes falling', one('minimize_009'), .4), ('C', 'leather let go', one('handleSmallLeather2'), .4), ('D', 'cloth', one('cloth4'), .5)],
+ 'squad': [now('drop'), ('A', 'a blade drawn', one('drawKnife1'), .5), ('B', 'gear strapped on', one('beltHandle2'), .5), ('C', 'metal clasp', one('metalClick'), .5), ('D', 'strap, then clasp', [('beltHandle1', 0, -2), ('metalLatch', .16, 0)], .5)],
+ 'relic': [now('drop'), ('A', 'a small latch', one('metalLatch'), .4), ('B', 'glass chime', one('glass_001'), .5), ('C', 'clasp, then a chime', [('metalLatch', 0, 0), ('glass_006', .12, -4)], .6), ('D', 'kalimba, two notes up', one('Kalimba 3 Up'), .6)],
+ 'hire': [now('confirm'), ('A', 'page turned, then a stamp', [('bookFlip2', 0, -2), ('impactWood_heavy_000', .36, -3)], .8), ('B', 'door opens', one('doorOpen_1'), .9), ('C', 'happy two notes', one('Game Entry Happy Short'), .5), ('D', 'notes rising', one('maximize_006'), .5)],
+ 'build': [now('confirm'), ('A', 'two hammer blows on wood', [('impactPlank_medium_000', 0, 0), ('impactPlank_medium_001', .2, 0)], .7), ('B', 'three quick wood knocks', [('impactWood_medium_000', 0, -2), ('impactWood_medium_001', .12, -2), ('impactWood_medium_002', .26, 0)], .7), ('C', 'an axe chop', one('kenney-rpg-audio/Audio/chop'), .4), ('D', 'pick on rock', [('impactMining_000', 0, 0), ('impactMining_001', .24, -1)], .7)],
+ 'decline': [now('click'), ('A', 'four notes falling', one('minimize_006'), .5), ('B', 'a book shut', one('bookClose'), .4), ('C', 'a door shut', one('doorClose_2'), .6), ('D', 'a dull knock', one('Deny Muted'), .5)],
 }
 # the layers a blow already has, for the page's mixer
 V5 = json.load(open(HERE + '/../../v5/src/web/audio/sounds.json'))
-KEEP = ['hit-flesh', 'hit-bone', 'hit-stone', 'hit-jelly', 'hit-wood', 'hit-metal', 'hit-small', 'hit-medium', 'hit-big', 'cast-fire', 'cast-frost', 'cast-storm', 'cast-dark', 'cast-spirit', 'cast-physical', 'miss', 'kill']
+KEEP = ['hit-flesh', 'hit-bone', 'hit-stone', 'hit-jelly', 'hit-wood', 'hit-metal', 'hit-small', 'hit-medium', 'hit-big', 'cast-fire', 'cast-frost', 'cast-storm', 'cast-dark', 'cast-spirit', 'cast-physical', 'miss', 'kill', 'level-up']
 db = lambda a: 20 * np.log10(max(float(a), 1e-9))
 def load(f):
     r = subprocess.run(['ffmpeg', '-v', 'error', '-t', '25', '-i', LIB + f, '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True)
@@ -98,11 +99,27 @@ def make(slot, letter, note, layers, cap):
     e = np.sqrt(np.convolve(y**2, np.ones(441) / 441, 'same'))
     env = [round(float(v), 3) for v in np.sqrt(np.add.reduceat(y**2, np.arange(0, len(y), 882)) / 882)]
     return dict(env=env, slot=slot, letter=letter, note=note, src=[f for *_, f in parts], sec=round(len(y) / SR, 2), full=round(full, 2), runs=runs, vol=round(vol, 3), peak=round(int(e.argmax()) / SR, 3), hz=int(cen), b64=base64.b64encode(r.stdout).decode())
+# music: played whole, in stereo. The A-D ladders and most tunes are ours (tunes.py, run first); the rest are CC0 recordings
+T = HERE + '/raw/tunes/'
+RUNG = ['loot-common', 'loot-common', 'loot-rare', 'loot-epic', 'loot-legendary', 'loot-legendary']
+MUSIC = [(f'loot-{i + 1}', 'Now', '', f'{LIB}picked/{e}-1.ogg', 6) for i, e in enumerate(RUNG)] + [(f'loot-{i}', k, '', f'{T}loot-{k}-{i}.wav', 9) for k in 'ABCD' for i in range(1, 7)] + [
+ ('prestige', 'Now', '', LIB + 'picked/pass-1.ogg', 6), ('prestige', 'A', 'brass march, 5 s', T + 'prestige-A.wav', 9), ('prestige', 'B', 'village dance, 6 s', T + 'prestige-B.wav', 9), ('prestige', 'C', 'warm strings and harp, 5 s', T + 'prestige-C.wav', 9),
+ ('prestige', 'D', 'found: a short victory tune, 4 s', LIB + 'oga-victory-celestialghost8/Victory.wav', 9), ('prestige', 'E', 'found: horn fanfare, 9 s', LIB + 'oga-fanfares/just-a-random-fanfare.ogg', 9.4),
+ ('week-end', 'Now', '', LIB + 'picked/week-end-1.ogg', 6), ('week-end', 'A', 'harp settling down', T + 'week-end-A.wav', 6), ('week-end', 'B', 'flute, an evening phrase', T + 'week-end-B.wav', 6), ('week-end', 'C', 'three soft wooden notes', T + 'week-end-C.wav', 6)]
+def music(slot, letter, note, f, cap):
+    r = subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-ac', '2', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True); y = np.frombuffer(r.stdout, np.float32).reshape(-1, 2).astype(float)
+    if letter != 'Now':
+        on = np.abs(y).max(1) > np.abs(y).max() * .01; y = y[int(on.argmax()):len(y) - int(on[::-1].argmax())]; w = 4410; c = np.cumsum(np.r_[0, (y**2).mean(1)]); y = y * 10**(-15 / 20) / np.sqrt(((c[w:] - c[:-w]) / w).max())
+        o = np.abs(y) > .62; y = np.where(o, np.sign(y) * (.62 + .27 * np.tanh((np.abs(y) - .62) / .27)), y)
+    y = y[:int(cap * SR)].copy(); k = min(len(y) // 3, int(.12 * SR)); y[-k:] *= (np.linspace(1, 0, k)**2)[:, None]
+    r = subprocess.run(['ffmpeg', '-v', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '2', '-i', '-', '-c:a', 'libmp3lame', '-b:a', '112k', '-f', 'mp3', '-'], input=y.astype(np.float32).tobytes(), capture_output=True)
+    vol = sum(V5[os.path.basename(f)[:-6]]['volume']) / 2 if letter == 'Now' else 1; m = y.mean(1)
+    return dict(env=[], slot=slot, letter=letter, note=note, src=[f], sec=round(len(y) / SR, 2), full=round(len(y) / SR, 2), runs=1, vol=round(vol, 3), peak=round(int(np.abs(m).argmax()) / SR, 3), hz=0, b64=base64.b64encode(r.stdout).decode())
 jobs = [(s, *c) for s, cs in SLOTS.items() for c in cs] + [(k, 'Now', '', one(f'picked/{k}-1.ogg'), 3) for k in KEEP] + [('bone-fixed', 'A', '', one('picked/hit-bone-1.ogg'), .5)]
 if __name__ == '__main__':
-    with ThreadPoolExecutor(3) as ex: out = list(ex.map(lambda j: make(*j), jobs))
+    with ThreadPoolExecutor(3) as ex: out = list(ex.map(lambda j: make(*j), jobs)) + list(ex.map(lambda j: music(*j), MUSIC))
     os.makedirs(HERE + '/raw', exist_ok=True); json.dump(out, open(HERE + '/raw/clips.json', 'w'))
     for o in out: print(f"{o['slot']:15}{o['letter']:4}{o['sec']:5}s of {o['full']:6}  takes {o['runs']:2}  peak {o['peak']*1000:5.0f}ms {o['hz']:6}Hz  {len(o['b64'])//1024:4}K  {o['src'][0].split('/')[-1][:60]}")
     print(len(out), 'clips', sum(len(o['b64']) for o in out) // 1024, 'KB')
-    page = open(HERE + '/page.html').read().replace('/*CLIPS*/[]', json.dumps([{k: o[k] for k in ('slot', 'letter', 'note', 'vol', 'peak', 'env', 'b64')} for o in out], separators=(',', ':')))
+    page = open(HERE + '/page.html').read().replace('/*CLIPS*/[]', json.dumps([{k: o[k] for k in ('slot', 'letter', 'note', 'vol', 'peak', 'sec', 'env', 'b64')} for o in out], separators=(',', ':')))
     os.makedirs(HERE + '/raw/page', exist_ok=True); open(HERE + '/raw/page/index.html', 'w').write(page)
