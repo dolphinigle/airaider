@@ -8,7 +8,7 @@
 //   phase 'run'    go / go all (quest module; D-0730: no Retreat); when run.result is set, settle() banks it and resolves the week
 //   phase 'reward' → continue → 'report' → continue → startNextWeek (step 8) → next week's board
 
-import type { Choice, GameEvent, GameState, ReportDid, ReportSkillUp, ReportSkillXp, ReportXp, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine, PrestigeDetail } from '../types';
+import type { Choice, GameEvent, GameState, ReportDid, ReportSkillUp, ReportSkillXp, ReportXp, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine, PrestigeDetail, FlowLine } from '../types';
 import { weekNotes } from './notes';
 import { weekTopics } from './topics';
 import { weekStory } from './story';
@@ -62,6 +62,7 @@ export interface WeekPreview {
   grace: string | null;    // D-1103 point 612: the week's grace line as projected ("Prestige short: grace 2 of 3 weeks left ..."); null: not short
   shortages?: string[];    // D-1143: the goods the week's baskets run out of, each unit getting part of its share (the week's work counted first)
   notEnough?: string[];    // D-1103 point 1018: every good this week has not enough of: the needs' and toggles' shortages and the inputs a recipe tile skipped for
+  lines?: FlowLine[];      // D-1103 point 2037: the week's goods lines in the order they run (weekNeed's walk)
 }
 
 /** D-1103 point 770 (the designer: "the "end week?" notice for short should take into acc if its generated no?"): the needs' goods
@@ -124,7 +125,7 @@ export function projectHome(s: GameState): HomeProjection {
 export function previewWeek(s: GameState): WeekPreview {
   const { projected, fed, wages, treatment, treatShort, decay, shortages, notEnough } = projectHome(s);
   return {
-    fed, wages, treatment, treatShort, shortages, notEnough, grace: graceLine(projected), unmet: unmetByNeed(projected), gold: { before: s.gold, after: projected.gold, change: projected.gold - s.gold },
+    fed, wages, treatment, treatShort, shortages, notEnough, lines: projected.base.flowLines ?? [], grace: graceLine(projected), unmet: unmetByNeed(projected), gold: { before: s.gold, after: projected.gold, change: projected.gold - s.gold },
     prestige: { before: s.base.prestige.held, held: projected.base.prestige.held, change: projected.base.prestige.held - s.base.prestige.held, inUse: prestigeInUse(projected), sources: projected.base.prestige.sources, details: projected.base.prestige.sourceDetails ?? {}, dims: projected.base.prestige.entries.filter(e => !e.disabled && e.eff < 1 - 1e-9).map(e => ({ label: e.label, eff: e.eff })) },
     // D-0790: a good's net carries its decay (`decayed`); a good that only decays is listed too
     goods: [...new Set([...Object.keys(projected.base.flows).filter(g => projected.base.flows[g]!.made > 1e-9 || projected.base.flows[g]!.used > 1e-9), ...Object.keys(decay.goods)])].sort((a, b) => a.localeCompare(b)).map(good => {
@@ -653,9 +654,20 @@ export function weekNeed(s: GameState, expected: WeekPreview = previewWeek(s), a
     // D-1103 point 1581 (the designer: boots "clearly noted as out in the end of week screen" but missing from the Market's Running
     // short): a good drawn before the week makes it (the Work Yard, a gatherer, draws boots before the Tailor makes them) is short at the
     // draw though the week's net is up; walking the week's lines in order from the stock held, its lowest point is what the draws lack
-    let run = s.stock[g] ?? 0, low = run;
+    // point 2037 (the designer: "sometimes i only need 20 to avoid the shorttage but it wants 200?"): the 10,000 lent stops the good's own
+    // makers (a tile's limit, Auto's target), so the lent week's lines lack them; walk the real week's lines in their order, its making as
+    // made and each draw at what it wants (the lent week's draw by the same building), a draw only the lent week has first
+    const want = new Map<string, number>(), seen = new Set<string>(), walk: number[] = [];
     // point 1626: never the Decay line, a share of the 10,000 lent above (a fresh game read 50 units of need from it, more as decay grows)
-    for (const l of proj.base.flowLines ?? []) if (l.good === g && l.who !== 'Decay') { run += l.amount; low = Math.min(low, run); }
+    for (const l of proj.base.flowLines ?? []) if (l.good === g && l.who !== 'Decay' && l.amount < 0) want.set(l.who, (want.get(l.who) ?? 0) + l.amount);
+    for (const l of expected.lines ?? []) {
+      if (l.good !== g || l.who === 'Decay') continue;
+      if (l.amount >= 0) { walk.push(l.amount); continue; }
+      if (!seen.has(l.who)) { seen.add(l.who); walk.push(Math.min(l.amount, want.get(l.who) ?? l.amount)); }
+    }
+    for (const [who, a] of want) if (!seen.has(who)) walk.unshift(a);
+    let run = s.stock[g] ?? 0, low = run;
+    for (const a of walk) { run += a; low = Math.min(low, run); }
     const x = by.get(g);
     out[g] = Math.max(out[g] ?? 0, (flows[g]?.used ?? 0) - (x?.made ?? 0) + (x?.decayed ?? 0), atDraw ? (s.stock[g] ?? 0) + Math.max(0, -low) : 0);
   }
