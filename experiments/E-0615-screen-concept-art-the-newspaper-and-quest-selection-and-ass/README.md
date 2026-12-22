@@ -128,6 +128,8 @@ Finals, fourth pass (2026-12-23, pt 2051): the season as the emblem alone (A) or
 - **B:** `FPAb`, `FPBb`, `FPEb` put a painted mural of the season across the masthead band, faded toward cream behind the title (FPAm, FPBm, FPEm). Haiku: titles crisp, no seams, no crosses.
 - On the page: A as the three papers, B as three more pictures on the same tab; the designer picks.
 
+Finals, fifth pass (2026-12-23, pt 2053): the designer picked the mural ("the one with background is very good") and dropped the calendar's season names ("it serve n purpose"). `unlabel.py` erased the names in the pixels (FPAn2, FPBn2, FPEn2): the label strip refilled as paper, a blend between the clean rows above and below with one grey grain at the paper's robust spread, the season rules kept (a rule is a column still dark in the clean rows below the names; testing the strip itself kept tall letter stems). Three passes to clean: a mask of dark letters left pale letter-shaped ghosts; a whole-strip fill with colour noise speckled; the grey robust grain reads as plain paper (Haiku). These are the paper finals in `docs/img/concept-art/screens/`.
+
 ## Verdict
 
 Accepted after twelve rounds (pt 2033): the paper's three example weeks (PFA2 quiet, PFBf company, PFE no events), quest selection (QC12) and assignment (SQ6), all in `samples/`. The rules they settle are D-1103 points 1978-2031. Lessons: the image model ignores a stated shape for a picture inside a picture (trim or fill afterwards); concept screens need real text or none (placeholder strokes rejected), each faction's notice as its own object, one fixed card layout, and the odds a player scans (win, injury) side by side and large.
