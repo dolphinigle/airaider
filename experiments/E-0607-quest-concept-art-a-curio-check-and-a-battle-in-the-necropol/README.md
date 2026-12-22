@@ -87,9 +87,19 @@ Two zero-context Opus readers: a two-wheeled cart given front and back wheels, t
 
 Finals: crypt [curio-attack-6a](samples/curio-attack-6a.jpg) (Q19), [curio-work-6a](samples/curio-work-6a.jpg) (Q20), [curio-rest-6a](samples/curio-rest-6a.jpg) (Q21b); woods [curio-attack-6b](samples/curio-attack-6b.jpg) (Q22b), [curio-work-6b](samples/curio-work-6b.jpg) (Q23b), [curio-rest-6b](samples/curio-rest-6b.jpg) (Q24b), [magic-6b](samples/magic-6b.jpg) (Q25c). Page tabs "Round 6: quest 1, the crypt" (with round 4's melee and round 5's rain beside) and "Round 6: quest 2, the robbers' woods".
 
+### Round 7: pure rest sprites; magic and spirit in the crypt; buffs and debuffs and two magic deliveries in the woods (pt 1931)
+
+The designer on round 6: the rest pictures had mercs leaning on the backdrop (the orc on a tomb, the wolfkin on a root), which rest sprites cannot do; the crypt should get a magic and a spirit attack; the woods fights should show buffs and debuffs, and magic that "teleports" and magic thrown like a fireball. `make-r7.py` (reusing `make-r6.py`'s blocks): **Q21c, Q24c** every merc on bare ground, leaning on, sitting on and holding nothing from the camp, the camp's things behind the fire; **Q26** a frost mage (an Eastern human man) joins the crypt squad and freezes the skeleton brute; **Q27** the priestess's wave of golden light over all three skeletons; **Q28** the elf's flame blinks from her palm onto the front bandit (twin rings of sparks, no trail); **Q29** a fireball thrown in one arc at the brute. Statuses: an effect on the figure plus a small round marker beside its health bar (attack up: orange heat and an up triangle; guarded: a blue bubble; bleeding: red drops and a drop; weakened: grey-purple wisps and a down triangle; slowed: frost on the boots).
+
+Two zero-context Opus readers: the status names written in capitals would be drawn as labels (now lowercase descriptions), chevrons in discs read as letters (solid triangles), the charm raised in a fist is the cleric-holding-a-cross pose (now flat on her open palm), "leaps" asks for an arc (now "blinks"), a brute "already burning" muddles the fireball (now slowed), bedrolls and a stump to sit on, a curio leftover in the fight place line, UI panels from "battle screen"; all folded in.
+
+- **Reads (Haiku):** every woman an adult in all six (the catfolk human-skinned); nobody leans on, sits on or holds a scene object; one actor in each fight; frost and holy light read at a glance; the fireball 8/10, the blink 6/10 (the flame never visibly leaves her palm); all four statuses in each woods fight read, markers with no letters; no UI panels. One cross: a small four-armed cross inside a gold shoulder clasp of the priestess in Q21c, edited to plain discs (`prompts/Q21ce.txt`, merged only inside its box): **Q21d**, read clean; the crypt fights' emblems checked clean (the mage's jade pendant loop too small to call, read as a knot).
+
+Finals: [crypt-rest-7](samples/crypt-rest-7.jpg) (Q21d), [woods-rest-7](samples/woods-rest-7.jpg) (Q24c), [crypt-magic-7](samples/crypt-magic-7.jpg) (Q26), [crypt-spirit-7](samples/crypt-spirit-7.jpg) (Q27), [woods-blink-7](samples/woods-blink-7.jpg) (Q28), [woods-fireball-7](samples/woods-fireball-7.jpg) (Q29). Page tab "Round 7".
+
 ## Verdict
 
-Round 6 shown to the designer; waiting for the verdict.
+Round 7 shown to the designer; waiting for the verdict.
 
 ## Next
 
