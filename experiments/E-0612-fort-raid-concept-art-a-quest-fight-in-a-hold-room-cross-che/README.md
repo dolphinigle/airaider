@@ -28,11 +28,21 @@ The designer, on the list of concept art that remains (pt 1963): "oh right add q
 
 ## Result
 
-The numbers and the key observations. Paste the best samples here, or keep them in `samples/`. Bulk output stays in `raw/` (gitignored).
+**Round 1 (pt 1963).** Two readers before the draw. Their fixes were all taken: the walkway, floor and rail lines; one size source (no "as big as the people"); the brute a head taller and no more; the archer's adult cues; spacing; the mercs in three-quarter view; and every likely cross (window, rack, sword guard, spear lugs, tongs, shield emblem, marker). Drawn first try, 83-96 s each, 1672 × 941.
+- **F1, the whole room** (samples/F1d.jpg). Haiku 7/10. True to the Smithy (forge, tool wall, window, stair, arch, walkway, balustrade, palm). Everyone is on the walkway and no one is in the room. Figures are about 34% of the frame (feet 80%, heads 41-49%), the size of the fort's own people. The fight reads small.
+- **F2, closer** (samples/F2d.jpg). Haiku 8/10. The arch is cropped off and the piers show. Figures are about 40% (feet 84%, heads 36-45%), short of the 54% asked.
+- **F3** (samples/F3.jpg; size lines pushed as E-0607's PIN2 did) came out no bigger, about 40-47%, so it is dropped. Against this room the model holds the figures near 40% of the frame.
+- **The quench trough** (the room's foreground) dropped out of every draw, and in F1 the anvil and bellows too.
+- **The balustrade** covers nothing: the feet stand on the walkway just above its top. This is the same as the accepted fort's walker.
+- **Fixes, each an edit merged back by mask in a feathered box** (`softbox.py`):
+  - The swordswoman's sword kept a curved crossguard after an edit asking for a disc guard (F1b/F2b; F2 also had a second sword at her hip). Swapping the object worked: a hand axe, and a pouch for the hip sword (F1c/F2c).
+  - The tongs' pivots read as X shapes, and the hit burst had rays. Fixed by straight pokers and a round soft burst (F1d/F2d).
+- **Haiku on the finals:** no cross, no text, no seam; all six figures adult.
+- **On the page:** tab "A fight at the fort" on the [Quest concept art](https://claude.ai/artifact/5Wi1xdTFkGcrPEXomZgMrp) page, after the fort reference.
 
 ## Verdict
 
-What we now believe, in a sentence or two. What it changes, and any decision it proposes.
+Waiting on the designer: which framing, and whether the fighters stand on the walkway.
 
 ## Next
 
