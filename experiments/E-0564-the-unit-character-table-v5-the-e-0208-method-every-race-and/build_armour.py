@@ -80,5 +80,12 @@ for i in json.load(open(S14 + '/sample.json')):
     data['wsplash'].append({'kind': l['kind'], 'pic': pic, 'name': u['name'], 'twist': u['twist'], 'job': u['job'].split(' (')[0], 'pose': l['pose'], 'place': l['place'], 'faces': l['faces'], 'new': new, 'prompt': open(f'{S14}/{"prompts-2" if new else "prompts-1"}/{i}.txt').read()})
 data['wlines'] = [[R14[i]['name'], R14[i]['job'].split(' (')[0], l['kind'], l['pose'], l['place']] for i, l in sorted(L14.items(), key=lambda y: (R14[y[0]]['job'], y[0]))]
 data['wcount'] = [[k, sum(l['kind'] == k for l in L14.values())] for k in ('movement', 'attitude', 'quiet')]
+# the thrall pilot (E-0618): one thrall a disposition, 16 drawn, 12 as words only
+S18 = glob.glob(H + '/../E-0618-*')[0]; data['tsplash'] = []; DG = json.load(open(S18 + '/dispositions.json'))
+for x, l in zip(json.load(open(S18 + '/pick.json')), json.load(open(S18 + '/lines.json'))):
+    k = l['id']; f = f'{S18}/raw/picsb/{k}.png'; pic = f'pics/splash-{k}.webp' if os.path.exists(f) else ''; r = x['row']
+    if x['draw'] and not pic: print('no picture', k)
+    if pic: Image.open(f).convert('RGBA').save(f'{out}/{pic}', quality=90)
+    data['tsplash'].append({'new': False, 'pic': pic, 'name': r['disposition'], 'gloss': DG[r['disposition']], 'who': r['name'].removesuffix(' thrall'), 'twist': r['twist'], 'job': r['job'].split(' (')[0], 'res': l['res'], 'pose': l['pose'], 'place': l['place'], 'faces': l['faces'], 'prompt': open(f'{S18}/prompts/{k}.txt').read() if pic else ''})
 open(out + '/index.html', 'w').write(open(H + '/armour-template.html').read().replace('__DATA__', json.dumps(data, ensure_ascii=False).replace('</', '<\\/')))
 for t in []: print(t['title'], t['lede'], json.dumps(t['figs'], ensure_ascii=False), json.dumps(t['wolf'][2:], ensure_ascii=False))
