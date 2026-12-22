@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Unit armour pilot</title>
-<meta name="claude:search" content="Pilot of more armour in a fantasy mercenary game's unit character table, tried on the wolfkin men. Compares the old and new clothing mixes for mercenaries and thralls, men and women, as paired bars, then shows drawn splash pictures and every changed outfit before and after.">
+<meta name="claude:search" content="Pilot of more armour in a fantasy mercenary game's unit character table, tried on the elf women and the wolfkin men. Tabs show drawn splash pictures, counts before and after, every changed outfit, and the old and new clothing mixes as paired bars.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grenze:wght@600;700&family=Alegreya+Sans:wght@400;500;700&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#161011);--ink:light-dark(#21181a,#f3eae6);--mut:light-dark(#6a5c5e,#b9a9a6);--red:light-dark(#7a1626,#7a1626);--hot:light-dark(#a51c33,#f0798a);--old:light-dark(#c9bfbd,#5d4f50);--soft:light-dark(#f6efec,#231a1b);--line:light-dark(#ddd1cd,#3d2f30)}
@@ -24,24 +24,25 @@ details{margin-top:8px}summary{cursor:pointer;min-height:44px;padding:10px 0;fon
 .dot{display:inline-block;width:18px;height:18px;border-radius:3px;border:1px solid var(--line);margin-right:4px}
 @media(max-width:820px){header,.four,.ch{grid-template-columns:minmax(0,1fr)}.r{grid-template-columns:minmax(0,9em) minmax(0,1fr) 6.4em}}
 @media(max-width:520px){.pics{grid-template-columns:minmax(0,1fr)}}
+nav{display:flex;flex-wrap:wrap;gap:4px 22px;padding:6px max(16px,calc((100vw - 1240px)/2))}nav a{color:var(--ink);text-decoration:none;font-weight:700;padding:11px 0;border-bottom:3px solid transparent}nav a[aria-current=true]{border-color:var(--hot);color:var(--hot)}
 </style></head><body>
-<header><div><h1>More armour, tried on the wolfkin men</h1><p>__LEDE__</p><div class="figs" id="figs"></div></div><div class="strip" id="strip"></div></header>
-<section><h2>Clothing mix: old and new</h2>
+<nav id="nav"></nav><main id="tabs"></main>
+<div class="tab" id="clothing-mix"><section><h1>Clothing mix: old and new</h1>
 <p>The guide the writer follows, in percent. Armour goes up, and every other family gives up the same share of itself. Each race keeps its lean, so Western men end near 27% armoured and Southern men near 10%.</p>
-<p class="key"><span><i></i>Old</span><span><i></i>New</span></p><div class="four" id="mix"></div></section>
-<section class="tint"><h2>The wolfkin men table, before and after</h2><p>Counted looks, not percent. The old armoured looks were sorted into heavy and light in the same pass.</p>
-<p class="key"><span><i></i>Before</span><span><i></i>After</span></p><div class="four" id="wolf"></div></section>
-<section><h2>__NPIC__ wolfkin, drawn</h2><p>Quick looks from the lean prompt, drawn on the Codex subscription. Not final art. Seven wear armour from the table. The barbarian is an extra, bare-chested on purpose.</p><div class="pics" id="pics"></div></section>
-<section class="tint"><h2>Every rewritten outfit</h2><p>Only the clothes and, where needed, their colours changed. The person, body and what he carries are the same.</p><div id="chg"></div></section>
-<section><h2>What comes next</h2><p>__NEXT__</p></section>
+<p>Armour covers the chest and belly and is shut. Heavy is plate, mail, scale, lamellar and brigandine. Light is leather and padded armour.</p>
+<p class="key"><span><i></i>Old</span><span><i></i>New</span></p><div class="four" id="mix"></div></section></div>
 <script>{
 const D=__DATA__,$=i=>document.getElementById(i),e=s=>String(s??'').replace(/[&<>"']/g,c=>`&#${c.charCodeAt()};`);
 const row=(m,u)=>([n,a,b,c])=>`<div class="r ${c||''}"><span class="n">${e(n)}</span><span class="b"><i style="width:${100*(a||0)/m}%"></i><i style="width:${100*b/m}%"></i></span><span class="v">${a==null?'none':a+u} → ${b+u}</span></div>`;
 const chart=u=>([t,rs])=>{const m=Math.max(...rs.flatMap(r=>[r[1]||0,r[2]]));return `<div><h3>${e(t)}</h3>${rs.map(row(m,u)).join('')}</div>`};
-$('figs').innerHTML=D.figs.map(([a,b])=>`<div><span class="big">${e(a)}</span>${e(b)}</div>`).join('');
-$('strip').innerHTML=D.pics.slice(0,4).map(p=>`<img src="${e(p.pic)}" alt="${e(p.name)}">`).join('');
-$('mix').innerHTML=D.mix.map(chart('%')).join('');$('wolf').innerHTML=D.wolf.map(chart('')).join('');
-$('pics').innerHTML=D.pics.map(p=>`<article><img src="${e(p.pic)}" alt="${e(p.name)}, full figure" loading="lazy"><h3>${e(p.name)}</h3>${p.note?`<p><b>${e(p.note)}</b></p>`:''}<p>${e(p.twist)}</p><p class="mut">${e(p.body[0].toUpperCase()+p.body.slice(1))}. ${e(p.fam)}: ${e(p.sub)}</p>${p.check?`<p>Check: ${e(p.check)}</p>`:''}<details><summary>Prompt (${p.prompt.split(/\s+/).length} words)</summary><pre>${e(p.prompt)}</pre></details></article>`).join('');
 const dots=p=>p.map(c=>`<i class="dot" title="${e(c[0])}" style="background:${/^#[0-9a-f]{6}$/i.test(c[1])?c[1]:'none'}"></i>`).join('');
-$('chg').innerHTML=D.chg.map(c=>`<div class="ch"><div><b>${e(c.name)}</b><p>${e(c.twist)}</p><p class="mut">${e(c.job)}</p></div><div class="mut"><p>Before: ${e(c.b.fam)}</p><p>${e(c.b.clothes)}</p>${dots(c.b.pal)}</div><div><p class="f">Now: ${e(c.a.fam)}, ${e(c.a.sub)}</p><p>${e(c.a.clothes)}</p>${dots(c.a.pal)}</div></div>`).join('');
+const pic=p=>`<article><img src="${e(p.pic)}" alt="${e(p.name)}, full figure" loading="lazy"><h3>${e(p.name)}</h3>${p.note?`<p><b>${e(p.note)}</b></p>`:''}<p>${e(p.twist)}</p><p class="mut">${e(p.body[0].toUpperCase()+p.body.slice(1))}. ${e(p.fam)}: ${e(p.sub)}</p>${p.check?`<p>Check: ${e(p.check)}</p>`:''}<details><summary>Prompt (${p.prompt.split(/\s+/).length} words)</summary><pre>${e(p.prompt)}</pre></details></article>`;
+const chg=c=>`<div class="ch"><div><b>${e(c.name)}</b><p>${e(c.twist)}</p><p class="mut">${e(c.job)}</p></div><div class="mut"><p>Before: ${e(c.b.fam)}</p><p>${e(c.b.clothes)}</p>${dots(c.b.pal)}</div><div><p class="f">Now: ${e(c.a.fam)}, ${e(c.a.sub)}</p><p>${e(c.a.clothes)}</p>${dots(c.a.pal)}</div></div>`;
+const tab=t=>`<div class="tab" id="${t.id}"><header><div><h1>${e(t.title)}, with more armour</h1><p>${e(t.lede)}</p><div class="figs">${t.figs.map(([a,b])=>`<div><span class="big">${e(a)}</span>${e(b)}</div>`).join('')}</div></div><div class="strip">${t.pics.slice(0,4).map(p=>`<img src="${e(p.pic)}" alt="${e(p.name)}">`).join('')}</div></header>
+<section><h2>Drawn</h2><p>Quick looks from the lean prompt, drawn on the Codex subscription. Not final art.</p><div class="pics">${t.pics.map(pic).join('')}</div></section>
+<section class="tint"><h2>The table, before and after</h2><p>Counted looks, not percent. The writer sorted the old armoured looks into heavy and light in the same pass.</p><p class="key"><span><i></i>Before</span><span><i></i>After</span></p><div class="four">${t.wolf.map(chart('')).join('')}</div></section>
+<section><h2>Every rewritten outfit</h2><p>Only the clothes and, where needed, their colours changed. The person, body and what they carry are the same.</p>${t.chg.map(chg).join('')}</section></div>`;
+$('tabs').innerHTML=D.tabs.map(tab).join('');$('mix').innerHTML=D.mix.map(chart('%')).join('');
+const T=[...D.tabs.map(t=>[t.id,t.title]),['clothing-mix','Clothing mix']];$('nav').innerHTML=T.map(t=>`<a href="#${t[0]}">${e(t[1])}</a>`).join('');
+const show=()=>{const h=location.hash.slice(1),q=T.some(t=>t[0]===h)?h:T[0][0];T.forEach(t=>$(t[0]).hidden=t[0]!==q);document.querySelectorAll('nav a').forEach(a=>a.setAttribute('aria-current',a.hash==='#'+q));scrollTo(0,0)};addEventListener('hashchange',show);show();
 }</script></body></html>

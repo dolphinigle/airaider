@@ -58,7 +58,7 @@
   "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm shoulders and strong legs, warm bronzed skin on the arms and thighs",
   "mark": "",
   "heightCm": 173,
-  "clothingFamily": "armored",
+  "clothingFamily": "armored, heavy",
   "clothingSubtype": "banded legion cuirass over a short tunic",
   "clothes": "a battered cuirass of overlapping bronze bands, dented and dulled, fastened with mended dark hide straps over a short faded-red sleeveless tunic; one layered bronze shoulder guard on the right shoulder, the left arm bare; a skirt of scuffed dark hide strips to mid-thigh over the faded-red tunic hem, with thighs bare; worn dark hide sandals strapped to the knee",
   "palette": [
@@ -146,17 +146,17 @@
   "bodyText": "tall and willowy with long legs, a narrow waist and a dancer's light muscle, fair skin on the bare midriff, arms and shoulders",
   "mark": "",
   "heightCm": 175,
-  "clothingFamily": "revealing",
-  "clothingSubtype": "gown with a cut-out midriff and slits",
-  "clothes": "a frayed soft-white arena gown with a fitted, boned bodice edged in faded gold embroidery, the midriff cut open in a wide diamond; a flowing soft-white skirt split to mid-thigh on both sides over short white under-breeches, its gold hem worn and trailing threads; a faded peacock-blue sash tied at one hip; bare arms and scuffed faded-gold dancing sandals",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "boiled-leather cuirass: arena show armour",
+  "clothes": "a hard boiled-hide cuirass whitened for the arena, cracked and scuffed brown at the edges, moulded to her bust and narrow waist and buckled shut down both sides, with a small cleavage opening at the neckline and tooled feather patterns in flaking faded gold; one curved white hide shoulder guard on the left, the right one missing and its strap hanging loose; a short flared skirt of scalloped white hide plates, two of them lost, over a frayed peacock-blue pleated underskirt to mid-thigh; opaque soft-white stockings, one torn at the knee, under gold-edged hide shin guards, and scuffed faded-gold dancing sandals; arms and upper thighs bare",
   "palette": [
-   [
-    "faded gold",
-    "#cfac55"
-   ],
    [
     "soft white",
     "#ece5d6"
+   ],
+   [
+    "faded gold",
+    "#cfac55"
    ],
    [
     "peacock blue",

@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-1",
+  "name": "Elf tavern-hostess thrall",
+  "archetypeFamily": "lusty",
+  "twist": "A bawdy, blushing elf hostess who flirts with every Salon guest and enjoys each evening openly.",
+  "personality": "bawdy, merry, frank, affectionate",
+  "expression": "flushed cheeks, heavy-lidded eyes and an inviting, open-lipped smile",
+  "face": "a grown elf woman's soft oval face with high cheekbones, long pointed ears, fair skin with a deep blush over the cheeks and ear tips, long tousled rose-red hair falling in loose waves past the shoulders, heavy-lidded pink eyes, full lips and a beauty spot below the left eye",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, fair skin with a warm flush over the shoulders and chest",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder chemise with waist corset and bustled tavern skirt",
+  "clothes": "a faded peach cotton chemise with a wide drawstring neckline pulled low off both shoulders and limp puffed short sleeves; over it a short faded-cherry velvet waist corset laced with fraying black ribbon, rubbed bald at the edges; a cherry ruffled skirt bustled up behind into loose swags and cut short in front to just above the knee over a frayed black lace petticoat; worn black lace fingerless mitts and scuffed cherry heeled shoes; her shoulders, cleavage and calves show",
+  "palette": [
+   [
+    "faded cherry",
+    "#b04055"
+   ],
+   [
+    "peach",
+    "#e3ac8c"
+   ],
+   [
+    "black lace",
+    "#332c30"
+   ]
+  ],
+  "kit": "a dark green glass bottle of sparkling wine with a plain blank label",
+  "variant": "sparkling wine bottle",
+  "work": "Roguery: Salon courtier who pours the wine and keeps the guests flattered and laughing",
+  "disposition": "Charmer",
+  "before": "A hostess at a lively harbour tavern",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "She wears only a thin hide collar, its front smooth and plain all the way round.",
+  "jobPiece": "bottle of sparkling wine",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-2",
+  "name": "Elf lady-in-waiting thrall",
+  "archetypeFamily": "yandere",
+  "twist": "An intense elf lady-in-waiting who serves one favourite guest and watches every rival closely.",
+  "personality": "intense, devoted, jealous, soft-spoken",
+  "expression": "a sweet, fixed smile under wide, unblinking eyes",
+  "face": "a grown elf woman's narrow, fine-boned face with sharp cheekbones, long slim pointed ears, very pale skin with a faint pink blush, long straight lavender hair to the waist, its side locks tied with dark red ribbon, deep red eyes with long lashes, thin arched brows and a small, neat mouth",
+  "body": "slender",
+  "bodyText": "slim and long-limbed, a narrow waist, light muscle and delicate collarbones, very pale smooth skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a ragged grey-violet linen shift bound snug from hip to breast with crossed lengths of dull black ribbon, narrow frayed straps, an uneven torn skirt falling from the knee on one side to the calf on the other, and dull black cloth foot wraps; her shoulders, arms and shins show",
+  "palette": [
+   [
+    "grey violet",
+    "#7f7489"
+   ],
+   [
+    "dull black",
+    "#3d393e"
+   ],
+   [
+    "dark red",
+    "#7b2e36"
+   ]
+  ],
+  "kit": "a small porcelain cup of spiced tea on a matching saucer",
+  "variant": "spiced tea cup",
+  "work": "Roguery: Salon courtier who attends one favoured guest and remembers every wish",
+  "disposition": "Obsessive",
+  "before": "A lady-in-waiting to an elf princess",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "She wears a snug rough hide cuff tied with cord round each wrist, the two cuffs not joined.",
+  "jobPiece": "cup of spiced tea",
+  "keepsake": "a dark red ribbon tied round her ring finger"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-3",
+  "name": "Elf salon companion thrall",
+  "archetypeFamily": "sweetheart",
+  "twist": "A tender elf Salon companion who listens kindly to every guest and serves her household faithfully.",
+  "personality": "tender, attentive, loyal, warm, patient",
+  "expression": "a soft, attentive smile with warm, adoring eyes turned fully on her listener",
+  "face": "a soft, round adult elf face with long pointed ears, smooth warm brown skin, full rounded cheekbones, wide-set gentle sea-green eyes under softly arched dark-gold brows, a small broad nose, full rose-brown lips and a faint dimple in the chin; soft honey-blonde hair in loose glossy waves falling unbound to the waist, a few strands tucked behind one ear",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth warm brown skin over her bare back and shoulders",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "gown with a bare back",
+  "clothes": "a faded rose-silk salon gown with a high rounded neckline under a pearl-grey lace yoke at the front, a firmly boned bodice and a high empire waist, the back cut open to the waist and crossed by thin frayed moss-green ribbons laced in a ladder, long sheer pearl-grey gauze sleeves gathered at the wrists; a full rose-silk underskirt to the ankle under a sheer pearl-grey overskirt worn frayed and torn at the hem, a narrow moss-green ribbon at the waist with nothing hanging from it, worn rose satin slippers; her warm brown back and the line of her spine show",
+  "palette": [
+   [
+    "faded rose",
+    "#c98f96"
+   ],
+   [
+    "pearl grey",
+    "#c9c6c0"
+   ],
+   [
+    "moss green",
+    "#6c7d5a"
+   ]
+  ],
+  "kit": "a small round silver serving tray of sweet honey pastries",
+  "variant": "silver tray of honey pastries",
+  "work": "Roguery: keeps Salon guests company with kind conversation and serves them sweets",
+  "disposition": "Devoted",
+  "before": "A paid companion in a noble elf household",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a small silver tray of honey pastries",
+  "keepsake": "a small honey-amber bead on a thread round her wrist"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-4",
+  "name": "Elf marchioness thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A dignified elf marchioness who lost everything and now receives Salon guests with tired grace.",
+  "personality": "dignified, gracious, weary, reserved",
+  "expression": "a faint, courteous smile with sad, lowered eyes",
+  "face": "an ageless adult elf woman's long, noble face with high cheekbones, long elegant pointed ears, porcelain skin, silver-blonde hair in a half-updo coming loose in long soft strands round the neck, sad blue eyes with pale lashes, a fine high-bridged nose and pale rose lips",
+  "body": "slender",
+  "bodyText": "tall and willowy, a long neck, long legs, a narrow waist and light muscle, smooth porcelain skin",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long ash-blue gown faded bare of its trimming, with a modest straight neckline, a loose waist tied with a strip of dust-coloured cloth, wide sleeves hanging in tatters from the elbow, a full floor-length skirt with a frayed, dust-stained hem and flat cloth shoes; only her neck, forearms and hands show",
+  "palette": [
+   [
+    "ash blue",
+    "#8794a2"
+   ],
+   [
+    "dust",
+    "#b7aa97"
+   ],
+   [
+    "tarnished silver",
+    "#a3a3a6"
+   ]
+  ],
+  "kit": "a single long-stemmed white rose",
+  "variant": "single white rose",
+  "work": "Roguery: Salon courtier who receives the guests with the manners of a great house",
+  "disposition": "Resigned",
+  "before": "A marchioness who lost her lands and title",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "Her wrists are tied in front with a short length of rough rope between them, and she wears a thin hammered iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "single white rose",
+  "keepsake": "a small tarnished silver locket on a fine chain"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-5",
+  "name": "Elf card-dealer thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A distant elf card dealer who unsettles the Salon's gamblers with her calm and silent beauty.",
+  "personality": "distant, calm, silent, exact",
+  "expression": "a cool, level stare with closed, unsmiling lips",
+  "face": "a grown elf woman's angular face with high cheekbones and a defined jaw, long pointed ears with plain silver studs, dusky ash-grey skin, a blunt silver bob with long front locks reaching the collarbones, narrow ice-violet eyes, straight silver brows and dull wine painted lips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips and firm legs, smooth dusky ash-grey skin",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "corset top with short shorts",
+  "clothes": "a strapless corset top of faded midnight satin with pale silver lacing and rubbed seams, short high-waisted midnight shorts closed with two rows of tarnished silver buttons, torn dull wine stockings to mid-thigh and scuffed midnight ankle boots; her shoulders, arms and upper thighs show",
+  "palette": [
+   [
+    "midnight",
+    "#2e3552"
+   ],
+   [
+    "pale silver",
+    "#c6c6ca"
+   ],
+   [
+    "dull wine",
+    "#74404d"
+   ]
+  ],
+  "kit": "a fanned deck of playing cards with plain midnight-blue backs and simple suit pictures",
+  "variant": "fanned card deck",
+  "work": "Roguery: Salon courtier who deals the card table and keeps the gamblers in their seats",
+  "disposition": "Cold",
+  "before": "A card dealer in a nobles' gaming house",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "She wears a dark iron cuff on each wrist, the two joined by a short slack chain, and a broad flat hide collar, its front smooth and plain all the way round.",
+  "jobPiece": "fanned deck of cards",
+  "keepsake": ""
+ }
+]

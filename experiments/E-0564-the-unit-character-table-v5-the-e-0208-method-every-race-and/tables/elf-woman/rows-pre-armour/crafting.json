@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-1",
+  "name": "Elf puzzle-box maker",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A reclusive elf who builds wooden puzzle boxes and would rather stay in her workshop.",
+  "personality": "reclusive, clever, absorbed, awkward, quietly proud",
+  "expression": "absorbed, with a small pleased smile",
+  "face": "pale fair skin with a faint pink at the nose, long pointed ears that tilt slightly down, an ageless adult face with high cheekbones and a narrow chin, round hazel eyes with light shadows under them, straight soft brows, soft mousy brown hair in a messy bun held by a plain wooden peg, with loose strands over her cheeks",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, slim arms with light muscle, pale fair skin, deft long fingers",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder shirt over a bodice with short breeches",
+  "clothes": "an oversized pale-pistachio linen workshop shirt with a wide neck falling off one shoulder and sleeves pushed up, a fitted brick-rose laced bodice showing beneath it, short slate-blue wool breeches ending high on the thigh, bare legs, slouched brick-rose ankle socks and soft slate-blue leather house shoes",
+  "palette": [
+   [
+    "pale pistachio",
+    "#d3e2a8"
+   ],
+   [
+    "brick rose",
+    "#b8566a"
+   ],
+   [
+    "slate blue",
+    "#3f5570"
+   ]
+  ],
+  "kit": "a fine wooden-framed fretsaw, a roll of tiny chisels and a half-finished inlaid wooden puzzle box",
+  "variant": "fretsaw and chisels",
+  "work": "Crafting: cuts and fits wooden puzzle boxes and locking caskets in the workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-2",
+  "name": "Elf shipwright",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A fiery elf shipwright who hammers planks with all her heart and loves a hard challenge.",
+  "personality": "fiery, hearty, stubborn, brave, loud",
+  "expression": "a wide, eager grin with bright eyes",
+  "face": "sun-bronzed skin, long pointed ears with small brass hoops, a strong adult face with high cheekbones and a firm square jaw, blazing orange eyes, thick arched red brows, a straight nose, fire-red hair in a wild high tail with loose spikes at the temples",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm broad shoulders, a strong bare back, a defined waist and strong thighs, sun-bronzed skin all over",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-backed bib top with a short kilt over shorts",
+  "clothes": "a flame-orange sailcloth bib top, thick and firmly stitched, tied at the neck and waist with the back bare and the midriff showing, a short sea-navy canvas kilt tied at one side over fitted tar-black shorts, a tar-black leather tool belt, wrapped tar-black wrist guards, bare legs and sturdy navy canvas deck boots",
+  "palette": [
+   [
+    "flame orange",
+    "#f4601f"
+   ],
+   [
+    "sea navy",
+    "#1c3c5d"
+   ],
+   [
+    "tar black",
+    "#26221f"
+   ]
+  ],
+  "kit": "a long-headed wooden caulking mallet, a set of flat caulking irons and a coil of tarred oakum",
+  "variant": "caulking mallet",
+  "work": "Crafting: planks and caulks boats, wagons and heavy timberwork in the workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-3",
+  "name": "Elf master bowyer",
+  "archetypeFamily": "kuudere",
+  "twist": "A quiet, exact elf who shapes bow staves and accepts praise without a change of face.",
+  "personality": "quiet, exact, composed, patient, loyal",
+  "expression": "cool and level, lips closed, nothing given away",
+  "face": "fair, cool-toned skin, long slender pointed ears held straight back, a fine-boned ageless adult face with high sharp cheekbones, narrow ice-grey eyes with pale lashes, thin level brows, a long straight nose, pale blue hair cut blunt at the shoulders with a clean centre parting",
+  "body": "slender",
+  "bodyText": "very tall and willowy, long legs, a narrow waist, a long neck, lean archer's muscle in the shoulders and arms, smooth fair skin",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "high-necked sheath dress with one sleeve",
+  "clothes": "a sleek ice-blue sheath dress of thick smooth wool, fitted close from its high neck to the calf with one slit to mid-thigh, one long tight graphite leather archer's sleeve buckled at the shoulder and the other arm bare, a narrow yew-gold belt, close graphite stockings and flat graphite ankle boots",
+  "palette": [
+   [
+    "ice blue",
+    "#bcdcec"
+   ],
+   [
+    "graphite",
+    "#43474f"
+   ],
+   [
+    "yew gold",
+    "#cfa356"
+   ]
+  ],
+  "kit": "a two-handled bowyer's drawknife and a half-shaped golden yew bow stave",
+  "variant": "drawknife and stave",
+  "work": "Crafting: shapes and tillers bow staves and tool handles in the workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-4",
+  "name": "Elf barrel cooper",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A nervous but skilled elf cooper whose barrels never leak, however often she drops them.",
+  "personality": "nervous, skilled, kind, conscientious, clumsy",
+  "expression": "a worried, apologetic smile with raised brows",
+  "face": "fair freckled skin with an easy blush, long pointed ears that droop at the tips, a soft heart-shaped adult face with high cheekbones and full lips, large worried violet eyes, dark upturned brows, thick curly black hair tied back with a pale lemon kerchief, curls escaping over her forehead",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, capable forearms, fair freckled skin on the arms and shoulders",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "cooper's smock dress with leather apron",
+  "clothes": "a loose plum wool smock dress to below the knee with a gathered yoke, small round wooden buttons and full sleeves rolled to the elbow, a broad oak-brown leather cooper's apron with deep pockets tied at the waist, thick pale-lemon wool stockings and heavy oak-brown lace-up boots, only the forearms bare",
+  "palette": [
+   [
+    "oak",
+    "#a9773f"
+   ],
+   [
+    "plum",
+    "#6f3f63"
+   ],
+   [
+    "pale lemon",
+    "#f8efb0"
+   ]
+  ],
+  "kit": "a cooper's hoop driver, a short hammer, an iron barrel hoop and a bundle of curved oak staves",
+  "variant": "hoop driver",
+  "work": "Crafting: raises and hoops barrels, buckets and tubs in the workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-5",
+  "name": "Elf wandering ropeweaver",
+  "archetypeFamily": "free spirit",
+  "twist": "A wandering elf who weaves ropes and baskets wherever she stops, humming as she works.",
+  "personality": "carefree, warm, curious, independent",
+  "expression": "a relaxed, sunny half-smile",
+  "face": "deep brown skin with a warm glow, long pointed ears with small copper rings, an ageless adult face with high wide cheekbones, a broad soft nose and full lips, bright sea-green eyes, long dark-teal locks falling past her shoulder blades, tied back loosely with straw and marigold cords",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, a smooth bare back, deep brown skin, strong supple hands",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "backless halter blouse with an open-sided skirt",
+  "clothes": "a turquoise cotton halter blouse, gathered at the neck and tucked in, with the whole back and both shoulders bare, a long swinging patchwork skirt in marigold, straw and turquoise squares, open at both sides from mid-thigh, over fitted straw-coloured shorts, a wide braided straw belt, plaited cord bracelets and flat rope sandals",
+  "palette": [
+   [
+    "turquoise",
+    "#2fb0a8"
+   ],
+   [
+    "marigold",
+    "#f2a71f"
+   ],
+   [
+    "straw",
+    "#e0cc93"
+   ]
+  ],
+  "kit": "a wooden-handled rope hook, a coil of new hemp rope, a bundle of willow rods and a half-woven basket",
+  "variant": "willow and rope hook",
+  "work": "Crafting: twists rope and weaves willow baskets in the workshop"
+ }
+]

@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-1",
+  "name": "Elf enchanted-song stage star",
+  "archetypeFamily": "idol / diva",
+  "twist": "A beloved elf performer whose enchanted songs lift her comrades and knock enemies flat.",
+  "personality": "radiant, generous, confident, hard-working",
+  "expression": "a bright, open stage smile with shining eyes",
+  "face": "an adult elf face with fair, clear skin, high cheekbones and a softly pointed chin; long pointed ears with small gold star earrings; sky-blue hair in two long, high twin tails tied with rose ribbons, wispy bangs swept to one side; large bright magenta eyes with long lashes; glossy rose lips",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and a dancer's light muscle, smooth fair skin",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "costume",
+  "clothingSubtype": "stage star",
+  "clothes": "fitted stage-violet satin stage jacket with short puffed sleeves, closed down the front with gold star buttons and scattered with embroidered starlight-cream stars, a short ruffled rose cape pinned at both shoulders, high-waisted violet shorts under an open starlight-cream ruffled overskirt, a band of bare thigh, tall starlight-cream heeled boots laced with rose ribbon to just above the knee",
+  "palette": [
+   [
+    "stage violet",
+    "#9a4dff"
+   ],
+   [
+    "starlight",
+    "#fff6c9"
+   ],
+   [
+    "rose",
+    "#ff5f7e"
+   ]
+  ],
+  "kit": "her enchanted singing voice, shown as large glowing golden music notes floating around her",
+  "variant": "enchanted song",
+  "work": "Artistry: singer who performs for the company and its guests on the tavern stage"
+ },
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-2",
+  "name": "Elf mirror-magic trickster",
+  "archetypeFamily": "trickster",
+  "twist": "A laughing elf who hides inside her mirrors and leaves opponents striking at nothing.",
+  "personality": "playful, quick-witted, bold, flirtatious",
+  "expression": "a laughing, lopsided grin with one brow raised",
+  "face": "an adult elf face with light tan skin, a heart-shaped outline, a small straight nose and a wide, mobile mouth; long pointed ears with dangling silver mirror earrings; dark magenta hair in a short, springy curly bob that ends at the jaw; gleaming green eyes under arched brows; deep magenta lips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and shapely legs, smooth light tan skin",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "short halter dress with a bare back",
+  "clothes": "short mirror-silver halter dress covered in small mirror sequins, firmly lined and fitted to the waist, with a high halter collar, a wide cutout leaving the whole back bare and a flared hem at mid-thigh over quick-green shorts, a deep-magenta silk sash knotted at one hip, sheer magenta gloves to the elbow, bare legs and silver strapped heeled sandals",
+  "palette": [
+   [
+    "mirror silver",
+    "#d3e3ee"
+   ],
+   [
+    "quick green",
+    "#19c37d"
+   ],
+   [
+    "deep magenta",
+    "#8f1765"
+   ]
+  ],
+  "kit": "a handful of floating mirror shards with bright, smooth silver faces and a green gleam along their edges",
+  "variant": "mirror shards",
+  "work": "Roguery: Salon courtier who charms wealthy guests with banter and flattery"
+ },
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-3",
+  "name": "Elf fortune-teller card mage",
+  "archetypeFamily": "onee-san",
+  "twist": "A soothing elf fortune-teller who reads the cards kindly and fights with the same deck.",
+  "personality": "warm, perceptive, unhurried, gently teasing",
+  "expression": "a soft, knowing smile with half-lowered eyes",
+  "face": "a mature adult elf face with golden-brown skin, an oval outline, high rounded cheekbones and a long, elegant nose; long pointed ears with large gold hoop earrings; wavy black hair falling to the middle of her back beneath a tied spice-orange headscarf; warm gold eyes lined in dark kohl; full lips and a small beauty spot below one corner of the mouth",
+  "body": "voluptuous",
+  "bodyText": "tall and full-figured with a very full bust, a soft waist, wide hips and strong soft thighs, glowing golden-brown skin",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "costume",
+  "clothingSubtype": "fortune-teller",
+  "clothes": "fortune-purple velvet bodice laced at the front over a cream blouse worn off the shoulders, a wide sea-green shawl with long silky fringe around the upper arms, a broad belt of overlapping gold coins, ankle-length layered skirts in purple, spice orange and sea green, stacked gold bangles on both wrists, soft purple slippers",
+  "palette": [
+   [
+    "fortune purple",
+    "#5b3b8c"
+   ],
+   [
+    "spice orange",
+    "#dd7f32"
+   ],
+   [
+    "sea green",
+    "#5fb59b"
+   ]
+  ],
+  "kit": "a deck of large enchanted fortune cards with gilded edges, painted only with pictures of suns, moons, towers and beasts, several floating in a warm orange glow",
+  "variant": "fortune cards",
+  "work": "Lore: barkeep who pours drinks and shares old tales and readings with the guests"
+ },
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-4",
+  "name": "Elf enchanted-thread schemer",
+  "archetypeFamily": "schemer",
+  "twist": "A patient elf plotter who fights with enchanted thread and has already tied every knot.",
+  "personality": "patient, calculating, polite, quietly ruthless",
+  "expression": "a small, closed-lipped smile with cool, narrowed eyes",
+  "face": "a sharp adult elf face with pale fair skin, a long narrow jaw, hollow cheeks and a fine pointed nose; long, slim pointed ears with plain crimson stud earrings; cream-white hair parted in the center, drawn into two long low tails that fall over the front of her shoulders; narrow red eyes with pale lashes; thin, dark-red lips",
+  "body": "slender",
+  "bodyText": "tall and slim with a long neck, a very narrow waist, long legs and elegant long-fingered hands, smooth pale fair skin",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced bodice and leggings",
+  "clothes": "spider-ivory brocade bodice with a high collar and long tight sleeves, laced closely down both sides with crimson cord over strips of bare skin, moth-grey finger-loop gloves that leave the fingertips free, fitted moth-grey leggings wound from thigh to ankle in fine crossing crimson thread, a slim crimson cord belt holding three small wooden spools, pointed ivory ankle boots",
+  "palette": [
+   [
+    "spider ivory",
+    "#efe9d9"
+   ],
+   [
+    "crimson thread",
+    "#cf2036"
+   ],
+   [
+    "moth grey",
+    "#8f8794"
+   ]
+  ],
+  "kit": "razor-fine enchanted crimson threads that glow faintly, running from her gloved fingers, with three small wooden spools at her belt",
+  "variant": "enchanted threads",
+  "work": "Tailoring: weaver and embroiderer who works fine patterned cloth at the loom"
+ }
+]

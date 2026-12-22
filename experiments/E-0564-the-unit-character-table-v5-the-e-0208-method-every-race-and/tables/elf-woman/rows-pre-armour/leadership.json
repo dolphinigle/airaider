@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-1",
+  "name": "Elf company commander",
+  "archetypeFamily": "born leader",
+  "twist": "A confident elf commander who takes charge calmly and is followed without question.",
+  "personality": "confident, calm, decisive, fair",
+  "expression": "a level, assured gaze with a slight smile",
+  "face": "an ageless adult elf face with long pointed ears, fair skin, high cheekbones, a straight nose and a firm chin; clear blue eyes under straight golden brows; golden hair in one thick braid over her shoulder, a few strands loose at the temples; small gold ear studs",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, upright shoulders, smooth fair skin",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted infantry officer's coat",
+  "clothes": "an imperial-blue wool officer's coat tailored close to the waist, two rows of gold buttons, gold-fringed epaulettes and a standing collar open at the throat over a white neckcloth, the skirts cut away at the front; a wide scarlet silk sash knotted at one side, snug buff breeches, white gloves and tall polished black riding boots",
+  "palette": [
+   [
+    "imperial blue",
+    "#1f3f8f"
+   ],
+   [
+    "buff",
+    "#e3c08a"
+   ],
+   [
+    "sash scarlet",
+    "#cf3030"
+   ]
+  ],
+  "kit": "a slim command sabre with a gilded guard in a blue scabbard, and a plain leather map case on a strap",
+  "variant": "command sabre",
+  "work": "Leadership: drill trainer, directing the company's formations on the drill ground"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-2",
+  "name": "Elf house steward",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A stern elf steward who runs the house by the clock and excuses nobody.",
+  "personality": "stern, punctual, exacting, composed",
+  "expression": "a cool, narrow look with one brow raised",
+  "face": "a long, sharp-boned adult elf face with long pointed ears, fair cool-toned skin, a narrow high-bridged nose and thin dark-plum lips; narrow plum eyes under fine arched black brows; black hair scraped back into a tight braided bun, not a strand loose",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, a long neck and very straight back, fair skin",
+  "mark": "",
+  "heightCm": 182,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "steward's dress",
+  "clothes": "a severe aubergine wool dress cut close from shoulder to knee and falling straight to the ankle, a high stiff neck edged in dove grey, a single line of tiny brass buttons from throat to waist, long tight sleeves with dove-grey cuffs; a narrow brass chain belt, sheer dove-grey gloves and pointed black heeled ankle boots; only her face shows",
+  "palette": [
+   [
+    "aubergine",
+    "#3c2240"
+   ],
+   [
+    "dove grey",
+    "#c0c2c6"
+   ],
+   [
+    "brass",
+    "#b8923d"
+   ]
+  ],
+  "kit": "a brass pocket watch on a fine chain, and a large ring of old house keys",
+  "variant": "watch and keys",
+  "work": "Leadership: steward, setting the household's duties and inspecting every room"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-3",
+  "name": "Elf company recruiter",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm elf recruiter who welcomes every newcomer with wine, a chair and gentle teasing.",
+  "personality": "warm, teasing, perceptive, hospitable",
+  "expression": "a slow, fond smile with softly lowered lids",
+  "face": "a soft oval adult elf face with long pointed ears, light tan skin, high round cheekbones and full wine-tinted lips; warm hazel eyes with long lashes; mahogany hair in long soft waves, parted at the side and tucked behind one ear; gold drop earrings",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, a defined waist, rounded shoulders, smooth light tan skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "dress with a cleavage window and slit",
+  "clothes": "a merlot wool-crepe dress with a wide open collar folded back off the shoulders to a deep neckline, lined in warm tan; elbow-length sleeves turned up at the cuff, a broad forest-green leather corset belt laced at the front, a long full skirt with one slit to mid-thigh, sheer dark stockings and heeled tan leather shoes",
+  "palette": [
+   [
+    "merlot",
+    "#7a1f3a"
+   ],
+   [
+    "warm tan",
+    "#d1a77c"
+   ],
+   [
+    "forest",
+    "#24513a"
+   ]
+  ],
+  "kit": "a thick recruiting ledger with a plain green leather cover, and a long dark quill",
+  "variant": "recruiting ledger",
+  "work": "Leadership: recruiter, interviewing newcomers and signing them on at the recruiting office"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-4",
+  "name": "Elf work-crew boss",
+  "archetypeFamily": "delinquent",
+  "twist": "A tough elf former street boss who runs the camp's work crews loudly and always fairly.",
+  "personality": "loud, tough, fair, loyal, blunt",
+  "expression": "a wide, cocky grin with her chin tipped up",
+  "face": "a bold, angular adult elf face with golden tan skin, long pointed ears with a single lime-green stone stud in each lobe, high sharp cheekbones, a slightly crooked straight nose and a wide confident mouth; bright amber eyes under thick, straight copper brows; a thick shaggy copper-red mane, layered and swept back off her face, falling past the shoulders",
+  "body": "slender",
+  "bodyText": "a tall, willowy build with long legs, a narrow waist and light wiry muscle, golden tan skin on her bare hands and throat",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "tight coat-dress",
+  "clothes": "a deep teal-black supple hide coat-dress cut close from a high standing collar to the knee, buttoned diagonally from throat to hip with dull brass buttons and piped in hot lime along every seam, long tight sleeves turned back at the cuff in lime, the skirt split at the front over snug bruised-plum breeches, a wide bruised-plum leather belt with a plain square brass buckle, and tall teal-black boots laced up the front to the knee",
+  "palette": [
+   [
+    "deep teal-black",
+    "#1c2f33"
+   ],
+   [
+    "hot lime",
+    "#c6e53a"
+   ],
+   [
+    "bruised plum",
+    "#6d2f5c"
+   ]
+  ],
+  "kit": "a brass crew whistle on a lime cord and a wooden roster board marked in rows of tally strokes",
+  "variant": "whistle and roster board",
+  "work": "Leadership: steward of the camp's work crews"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-5",
+  "name": "Elf company clerk",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "An anxious elf clerk who worries over every list and somehow keeps the company running.",
+  "personality": "anxious, diligent, clumsy, kind",
+  "expression": "a worried, hopeful half-smile with raised brows and a faint blush",
+  "face": "a slim adult elf face with long pointed ears that tilt slightly downward, fair skin with freckles across the nose and cheeks, high cheekbones and a slightly upturned nose; round green eyes under thin ginger brows; ginger hair in a fluffy, lopsided bob, longer on one side, with a quill tucked into it",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle and slim long-fingered hands, fair skin with freckled shoulders",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "clerk's blouse and pinafore skirt",
+  "clothes": "a loose biscuit linen blouse with full sleeves gathered into ink-stained cuffs and a floppy ink-blue neck bow coming undone; a high-waisted periwinkle wool pinafore skirt with broad shoulder straps, one slipping, falling full to the ankles with two deep pockets; a narrow ink-blue belt, ink-blue stockings and laced brown ankle boots",
+  "palette": [
+   [
+    "periwinkle",
+    "#8fa3e8"
+   ],
+   [
+    "biscuit",
+    "#e5cfa5"
+   ],
+   [
+    "ink blue",
+    "#27345f"
+   ]
+  ],
+  "kit": "an overfull brown leather satchel with blank paper corners sticking out, and a small corked ink bottle hung from its strap",
+  "variant": "paper satchel",
+  "work": "Leadership: steward's clerk, keeping the duty rosters and supply lists in the company office"
+ }
+]

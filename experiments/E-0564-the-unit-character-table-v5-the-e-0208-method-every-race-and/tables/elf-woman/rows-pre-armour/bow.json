@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-1",
+  "name": "Elf ranger captain",
+  "archetypeFamily": "born leader",
+  "twist": "A trusted elf captain who directs her archers calmly and always looses the first arrow.",
+  "personality": "confident, calm, decisive, fair",
+  "expression": "a level, assured gaze with a slight smile",
+  "face": "an adult elf face with long pointed ears, fair skin, high cheekbones, a straight narrow nose and a firm chin; dark brown hair in a neat crown braid, with a clear forehead; confident deep green eyes under straight dark brows",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light archer's muscle in the shoulders and arms, smooth fair skin",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "military",
+  "clothingSubtype": "toggled skirmisher's jacket with regimental kilt",
+  "clothes": "a cropped ranger-green wool skirmisher's jacket closed across the chest by silver toggle loops, with a low turned-down fawn collar open at the throat and short shoulder wings; a fawn half-cape thrown back over the left shoulder on a silver chain; a pleated ranger-green regimental kilt to the knee over fitted fawn breeches, a broad fawn crossbelt from right shoulder to left hip, a fawn leather bracer, a three-fingered shooting glove, fawn knitted hose to the knee and low dark green laced boots",
+  "palette": [
+   [
+    "ranger green",
+    "#3f7a36"
+   ],
+   [
+    "fawn",
+    "#d3b98c"
+   ],
+   [
+    "silver",
+    "#cdd2d1"
+   ]
+  ],
+  "kit": "a silver-tipped recurve bow of pale wood with a green leather grip, and a fawn leather hip quiver of green-fletched arrows",
+  "variant": "silver-tipped recurve",
+  "work": "Leadership: drill trainer who teaches recruits to move and shoot as one line"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-2",
+  "name": "Elf plains hunter",
+  "archetypeFamily": "free spirit",
+  "twist": "A restless elf who hunts across open plains and never camps twice in one place.",
+  "personality": "restless, independent, bold, good-humoured",
+  "expression": "a wide, easy grin with bright, far-looking eyes",
+  "face": "an adult elf face with long pointed ears, golden-brown skin, broad cheekbones, a short straight nose and a wide mouth; wheat-blonde hair, long, windswept and uneven, with a few dusky blue and white feathers tied in behind one ear; sky-blue eyes with sun-paled lashes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm runner's thighs, warm golden-brown skin on her bare shoulders, belly and legs",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "two-piece, fringed hide bandeau and short skirt",
+  "clothes": "a prairie-gold suede bandeau with a long swinging fringe, held by a braided sunset-orange cord round the neck; a short prairie-gold hide skirt with a fringed hem over snug dusky blue shorts, a woven sunset-orange belt hung with small feathers at one hip, a dusky blue cloth wrap on one forearm, a hide bracer on the other and soft fringed ankle boots; shoulders, midriff and legs bare",
+  "palette": [
+   [
+    "prairie gold",
+    "#e2b74c"
+   ],
+   [
+    "sunset",
+    "#e8683f"
+   ],
+   [
+    "dusky blue",
+    "#55709a"
+   ]
+  ],
+  "kit": "a broad-limbed wooden flatbow painted with orange and blue bands, and a fringed hide back quiver of feathered arrows",
+  "variant": "painted flatbow",
+  "work": "Animal Handling: herder who feeds, waters and grooms the company's horses and cattle"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-3",
+  "name": "Elf harp-bow songstress",
+  "archetypeFamily": "idol / diva",
+  "twist": "A gentle elf songstress who plucks music from her bowstring and charms friend and foe.",
+  "personality": "gentle, graceful, charming, devoted to her audience",
+  "expression": "a soft, radiant smile with shining eyes",
+  "face": "an adult elf face with long, slender pointed ears, fair skin with a rosy glow, a heart-shaped outline, a fine nose and full soft lips; pale lilac hair in long soft curls parted to one side, with a small white feather clasp; large luminous blue eyes with long lashes",
+  "body": "curvy",
+  "bodyText": "a soft hourglass figure with a full bust, a slim waist and round hips, smooth fair skin, a graceful bare back and shapely legs",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "backless stage gown with a short front",
+  "clothes": "a swan-white silk stage gown with a fitted, boned bodice, a halter collar of small white feathers and a fully bare back; the layered feather-edged skirt is cut to mid-thigh in front over white silk shorts and falls to the calves behind; a moon-gold waist chain, sheer soft-violet ribbons tied round the upper arms, a moon-gold archer's finger guard, white stockings with violet garters and moon-gold heeled shoes; shoulders, back and upper thighs show",
+  "palette": [
+   [
+    "swan white",
+    "#f9f9fb"
+   ],
+   [
+    "moon gold",
+    "#f0dc9b"
+   ],
+   [
+    "soft violet",
+    "#9b86d6"
+   ]
+  ],
+  "kit": "a moon-gold bow curved like a harp frame, with several fine harp strings set inside its bowstring, and a slim white quiver of white-feathered arrows",
+  "variant": "harp-strung bow",
+  "work": "Artistry: singer and harpist who performs for the company in the evenings"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-4",
+  "name": "Elf longbow mentor",
+  "archetypeFamily": "onee-san",
+  "twist": "A patient, teasing elf who shoots a tall longbow and coaches the younger archers kindly.",
+  "personality": "patient, teasing, warm, capable",
+  "expression": "a knowing half-smile with one brow slightly raised",
+  "face": "an adult elf face with long pointed ears, fair skin thick with freckles over the nose and cheeks, a soft oval outline, a gently curved nose and full lips; light chestnut hair swept over one shoulder in a long thick side braid, with loose strands at the temple; warm brown eyes with relaxed lids",
+  "body": "voluptuous",
+  "bodyText": "tall and full-figured, a very full bust, wide hips and soft strong thighs, firm archer's shoulders, freckled fair skin on her shoulders and upper arms",
+  "mark": "",
+  "heightCm": 183,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-shouldered suede sheath dress",
+  "clothes": "a one-shouldered forest sheath of soft fern-green suede, cut close from chest to knee and slit a hand's width at the back, with chestnut hide leaves stitched in one curving line from the covered shoulder round the waist to the opposite hip; a close pale peach linen sleeve on the covered arm, the other shoulder and upper arm bare above a long chestnut leather bracer; bare calves and soft low chestnut ankle boots",
+  "palette": [
+   [
+    "fern",
+    "#4f8f4a"
+   ],
+   [
+    "chestnut",
+    "#7c3f22"
+   ],
+   [
+    "pale peach",
+    "#fad9bd"
+   ]
+  ],
+  "kit": "a plain yew longbow as tall as she is, with horn tips and a chestnut leather grip, and a belt quiver of long peach-fletched arrows",
+  "variant": "tall yew longbow",
+  "work": "Nature: gardener who tends the herb beds and bean rows and shows new hands how to plant"
+ }
+]

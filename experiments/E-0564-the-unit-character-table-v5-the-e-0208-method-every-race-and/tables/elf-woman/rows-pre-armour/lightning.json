@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-1",
+  "name": "Elf storm herald",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A theatrical elf who names herself the storm's chosen and hurls lightning with grand speeches.",
+  "personality": "theatrical, proud, fearless, earnest, loud",
+  "expression": "a bold, triumphant grin with her chin raised high",
+  "face": "a vivid adult elf face with warm golden tan skin, long pointed ears swept slightly back, sharp winged dark brows, a strong straight nose and a full wide mouth with pale lilac lips; storm-white hair long, thick and wild, tousled in loose windswept waves to the hips, one thin braid at the left temple tied off with a spark-teal cord; bright amber eyes rimmed in dark lashes",
+  "body": "slender",
+  "bodyText": "a tall, willowy build with long legs, a narrow waist and light muscle, smooth golden tan skin on bare shoulders, arms and the sides of the ribs",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "gown with side cutouts under an open mantle",
+  "clothes": "an off-shoulder storm-plum gown with a firm fitted bodice and a sweetheart neckline, open diamond cutouts at both sides of the ribcage showing tan skin, a floor-length skirt of layered plum cloth with a high-low hem that rises to the knee in front, long sheer pale lilac sleeves gathered at the wrists, over it a long open storm-plum mantle with a tall stiff flared collar and a full spark-teal lining, held at the chest by a thin teal cord, pale lilac laced knee boots",
+  "palette": [
+   [
+    "storm plum",
+    "#4a2457"
+   ],
+   [
+    "spark teal",
+    "#2bc6c0"
+   ],
+   [
+    "pale lilac",
+    "#d9c6ee"
+   ]
+  ],
+  "kit": "a long spear of forked teal-white lightning conjured in her hand, its tip split into three crackling prongs",
+  "variant": "conjured lightning spear",
+  "work": "Lore: curator who keeps the archive and copies old weather charts"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-2",
+  "name": "Elf single-bolt mage",
+  "archetypeFamily": "kuudere",
+  "twist": "An unreadable elf mage who releases one perfect bolt and has already turned away.",
+  "personality": "composed, precise, distant, quietly loyal",
+  "expression": "a level, unreadable gaze with closed lips",
+  "face": "pale violet-grey skin, very long slim pointed ears, a narrow fine-boned adult face with a straight nose, high cheekbones and thin silver brows, cool electric-blue eyes under long lashes, perfectly straight silver hair to the waist with a centre parting",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, smooth pale violet-grey skin on her shoulders and upper thighs",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "high-cut leotard with stockings",
+  "clothes": "a high-cut black leotard of thick matte cloth with a high closed neck, firm seamed front panels and bare shoulders, long opaque storm-grey stockings to the upper thigh, a short stiff storm-grey cape that ends at the elbows, lined in electric blue and closed with a plain blue glass clasp, fitted black gloves that leave the first two fingers bare, narrow black ankle boots",
+  "palette": [
+   [
+    "storm grey",
+    "#7a8291"
+   ],
+   [
+    "electric blue",
+    "#20b3ff"
+   ],
+   [
+    "black",
+    "#15171c"
+   ]
+  ],
+  "kit": "no weapon, only a single thin, straight bolt of electric-blue lightning from two fingertips",
+  "variant": "single precise bolt",
+  "work": "Alchemy: potion maker, measuring and distilling the company's healing draughts"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-3",
+  "name": "Elf lightning runner",
+  "archetypeFamily": "tomboy",
+  "twist": "A sporty elf who runs as fast as her lightning and jokes with the whole squad.",
+  "personality": "sporty, friendly, cheeky, dependable",
+  "expression": "an open, lopsided grin",
+  "face": "sun-bronzed skin, long pointed ears with small copper hoops, a lively adult face with a firm jaw, a short straight nose and thick blonde brows, bright teal eyes, short spiky golden-blonde hair swept up off her forehead",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle with firm shoulders, a flat defined stomach and strong runner's thighs, sun-bronzed skin all over",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with short shorts",
+  "clothes": "a short sleeveless spark-lime top of sturdy woven cotton, laced at the front with storm-blue cord and cut off above the bare stomach, fitted storm-blue cloth shorts with lime side stripes and a broad copper-buckled leather belt, bare arms and legs, hammered copper bands on both wrists and heavy copper anklets, light storm-blue leather sandals strapped round the ankles",
+  "palette": [
+   [
+    "spark lime",
+    "#d6f03a"
+   ],
+   [
+    "copper",
+    "#b8683a"
+   ],
+   [
+    "storm blue",
+    "#3d6fa8"
+   ]
+  ],
+  "kit": "copper wrist and ankle bands that send crackling lime-yellow lightning through her kicks",
+  "variant": "lightning kicks",
+  "work": "Athletics: Work Yard hand, hauling logs and water to every corner of the camp"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-4",
+  "name": "Elf storm scholar",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A reclusive elf scholar who studies storms from her tower and casts the lightning she loves.",
+  "personality": "reclusive, brilliant, absent-minded, passionate",
+  "expression": "a tired, dreamy half-smile",
+  "face": "pale fair skin, long pointed ears that tilt slightly downward, a soft oval adult face with full lips, a gently curved nose and faint shadows under her eyes, sleepless sea-grey eyes, very long apricot hair in a big loose knot slipping to one side, with long strands falling down her back",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, smooth pale fair skin, soft rounded arms",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted storm-watcher's uniform",
+  "clothes": "a snug copper-coloured ribbed wool tunic with a high rolled neck and long close sleeves, fastened along one shoulder with four glass-green buttons, glass-green bands at the cuffs and hem, tucked under a wide umber-black leather belt with a small brass spyglass case, over a long narrow umber-black wool skirt that follows the figure to the ankle with a short slit at the back, umber-black laced boots",
+  "palette": [
+   [
+    "copper coil",
+    "#c5713b"
+   ],
+   [
+    "glass green",
+    "#a4dcc0"
+   ],
+   [
+    "umber black",
+    "#2b2320"
+   ]
+  ],
+  "kit": "a shoulder-high copper storm rod with a coiled tip and a green glass knob, pale green lightning running down it",
+  "variant": "copper storm rod",
+  "work": "Lore: scribe, keeping the company's weather records and copying old storm charts as ink drawings"
+ }
+]

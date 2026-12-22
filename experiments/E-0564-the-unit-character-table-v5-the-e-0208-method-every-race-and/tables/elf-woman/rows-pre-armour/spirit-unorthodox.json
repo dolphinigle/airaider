@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-1",
+  "name": "Elf spirit-blade swordkeeper",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A solemn elf swordkeeper who commands the floating blades of her ancestors without speaking.",
+  "personality": "solemn, disciplined, dutiful, quietly proud",
+  "expression": "a level, unblinking gaze with closed lips",
+  "face": "an adult elf face with light tan skin, long pointed ears, high cheekbones, a straight nose, a firm jaw and strong straight brows; dark brown hair in a thick warrior braid looped up at the back of her head, the temples combed smooth; steady teal eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm shoulders, light tan skin",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted long coat, closed to the throat",
+  "clothes": "a long-sleeved ancestor-blue swordkeeper's coat of heavy wool cut skin-close from throat to hip, fastened down one side with old-iron clasps, its knee-length skirt split front and back over skin-tight dark blue breeches, spirit-glow green piping along the seams, a narrow old-iron plate belt, tall close-laced iron-grey leather boots to mid-thigh",
+  "palette": [
+   [
+    "ancestor blue",
+    "#31507e"
+   ],
+   [
+    "spirit glow",
+    "#a8f0e4"
+   ],
+   [
+    "old iron",
+    "#62605e"
+   ]
+  ],
+  "kit": "a ring of six small spectral ancestor blades, each dagger-length and glowing pale green, with an empty old-iron scabbard at her belt",
+  "variant": "spectral ancestor blades",
+  "work": "Smithing: forges and tempers sword blades for the armoury"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-2",
+  "name": "Elf spirit-mask medium",
+  "archetypeFamily": "mysterious",
+  "twist": "A cryptic elf medium who speaks through spirit masks and never explains the voices.",
+  "personality": "cryptic, composed, perceptive, eerie",
+  "expression": "a faint, knowing half-smile under a distant gaze",
+  "face": "an ageless adult elf face with dusky violet-grey skin, long pointed ears, hollow cheeks under high cheekbones, a long elegant nose and full dark plum lips; long white hair in many thin strands threaded with bone-yellow and vermilion beads; misty pale grey eyes with heavy white lashes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a narrow waist and round hips, smooth dusky violet-grey skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "costume",
+  "clothingSubtype": "spirit medium's ritual costume",
+  "clothes": "a layered shrine-plum ritual robe with wide elbow-length sleeves, wrapped in a deep V over a bone-yellow under-robe that covers the chest, drawn in by a broad vermilion sash, palm-sized painted wooden animal masks and long vermilion tassels hung around the hips, the ankle-length skirts parting at one side to mid-thigh, bone-yellow cord wraps on bare forearms, flat plum sandals",
+  "palette": [
+   [
+    "shrine plum",
+    "#5a2350"
+   ],
+   [
+    "bone yellow",
+    "#e6d9a8"
+   ],
+   [
+    "bright vermilion",
+    "#e0522b"
+   ]
+  ],
+  "kit": "three floating painted wooden spirit masks, a fox, an owl and a horned stag, each hand-sized and trailing wisps of vermilion light",
+  "variant": "floating spirit masks",
+  "work": "Lore: curator who sorts and tends the ritual relics in the museum"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-3",
+  "name": "Elf dream-spirit caller",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A sleepy elf who sends dream spirits to fight while she rests on her cushion.",
+  "personality": "sleepy, easy-going, kind, unbothered",
+  "expression": "a drowsy, contented smile with half-closed eyes",
+  "face": "a soft, grown elf woman's face with fair skin, long pointed ears that droop a little, full cheeks, a short rounded nose and a wide, soft mouth; lavender-grey hair, long, loose and rumpled, falling past her shoulders with a stray lock over her brow; heavy-lidded purple eyes",
+  "body": "voluptuous",
+  "bodyText": "a tall, soft figure with a very full bust, wide hips and soft strong thighs, fair skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "loose padded robe",
+  "clothes": "a loose, floor-length dream-blue robe of thick quilted cotton, wrapped across the chest and tied with a soft sleepy-plum cord, wide sleeves falling over her hands, a high-necked pillow-cream shift beneath, a big pillow-cream knitted wool shawl around the shoulders, soft plum felt slippers",
+  "palette": [
+   [
+    "dream blue",
+    "#8c9eea"
+   ],
+   [
+    "pillow cream",
+    "#fbf0dc"
+   ],
+   [
+    "sleepy plum",
+    "#75507f"
+   ]
+  ],
+  "kit": "three drowsy lamb-sized sheep spirits of pale blue mist with curled horns, and a plump plum cushion with cream tassels",
+  "variant": "sheep dream spirits",
+  "work": "Lore: barkeep who pours the evening drinks and tells old tales"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-4",
+  "name": "Elf spirit puppeteer",
+  "archetypeFamily": "brat",
+  "twist": "A smug elf puppeteer whose small spirit marionette fights for her while she sneers at foes.",
+  "personality": "smug, spoiled, sharp-tongued, proud, clever",
+  "expression": "a smug half-lidded smirk with her chin tilted up",
+  "face": "a sharp, pretty adult elf face with smooth golden skin, defined high cheekbones, a narrow straight nose and small glossy cherry lips, long pointed ears each ringed with two small silver hoops, platinum-pink hair in two long braids looped up into rings at the back of her head with a wispy short fringe, cool ice-blue eyes with long dark lashes",
+  "body": "slender",
+  "bodyText": "a tall, willowy slender build with long legs, a narrow waist and light muscle, smooth golden skin on her bare back, sides, arms and legs",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "halter short dress with bare back and laced side cutouts",
+  "clothes": "an apricot-cream satin halter dress with a high frilled collar fastened by a raspberry bow at the throat, a fitted covered bodice, the whole back bare to the waist, open side cutouts laced across with raspberry ribbon, a short bell skirt in three apricot-cream frill tiers over fitted deep-teal shorts, bare arms and legs, deep-teal heeled ankle boots with raspberry laces",
+  "palette": [
+   [
+    "apricot cream",
+    "#f8d3a8"
+   ],
+   [
+    "deep teal",
+    "#0f4c5c"
+   ],
+   [
+    "raspberry",
+    "#c2185b"
+   ]
+  ],
+  "kit": "a forearm-length jointed wooden marionette knight glowing with pale apricot spirit light, hung on fine silver strings from a raspberry-lacquered control bar",
+  "variant": "spirit marionette",
+  "work": "Artistry: puts on puppet shows for the camp"
+ }
+]

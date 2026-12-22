@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-1",
+  "name": "Elf army mess-cook thrall",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned elf army mess cook who teaches new kitchen hands the hard way and feeds everyone well.",
+  "personality": "seasoned, gruff, patient, generous, enduring",
+  "expression": "a wry, knowing half-smile with steady, unhurried eyes",
+  "face": "a handsome, weathered, ageless adult elf face with long pointed ears, smooth deep brown skin, broad high cheekbones, faint laugh lines at the eyes, a strong straight nose, full lips, warm amber eyes under thick level silver brows, short silver-white hair in tight close curls cropped neatly to the head",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, sturdy forearms from years at the kettle, smooth deep brown skin",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "regimental cook's smock-coat",
+  "clothes": "a faded army-blue regimental cook's smock-coat, loose and hip-length, buttoned up one side with dull tin buttons to a low square collar, its sleeves rolled above the elbow and its cuffs frayed, a long patched canvas apron tied high under the bust and reaching the shins, a full faded army-blue wool skirt to the ankle with a mended hem, scuffed low dark hide boots, forearms bare",
+  "palette": [
+   [
+    "faded army blue",
+    "#5a6b86"
+   ],
+   [
+    "patched canvas",
+    "#c8b48e"
+   ],
+   [
+    "tin",
+    "#9fa1a3"
+   ]
+  ],
+  "kit": "a big dented iron camp kettle with a bail handle and a wooden stirring paddle",
+  "variant": "iron camp kettle and stirring paddle",
+  "work": "Cooking: cooks big kettles of stew and porridge for the mess hall",
+  "disposition": "Enduring",
+  "before": "A mess cook for an elven army regiment",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a dented iron camp kettle",
+  "keepsake": "a tin campaign medal on a faded army-blue ribbon pinned to her coat"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-2",
+  "name": "Elf cauldron-cook thrall",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A theatrical elf cauldron cook who presents every plain stew as a dark and ancient feast.",
+  "personality": "theatrical, proud, imaginative, earnest, tireless",
+  "expression": "a grand, knowing smirk with one brow raised and eyes wide with drama",
+  "face": "a long, striking adult elf face with very long pointed ears, smooth ash-grey skin, sharp high cheekbones, a narrow straight nose, bright yellow eyes with dark lashes, dark plum lips, long straight violet hair with blunt bangs falling well past the shoulders",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, smooth ash-grey skin, long elegant hands",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose floor-length charcoal sackcloth smock with long flaring sleeves, its hem torn into jagged points and its front patched in soot brown, a ragged soot-brown hood with a short frayed shoulder cape, a strip of dull purple cloth tied as a belt, soot-brown cloth foot wraps",
+  "palette": [
+   [
+    "charcoal",
+    "#4a474c"
+   ],
+   [
+    "soot brown",
+    "#5d4d42"
+   ],
+   [
+    "dull purple",
+    "#6d5278"
+   ]
+  ],
+  "kit": "a long black iron stew ladle with a deep round bowl",
+  "variant": "long stew ladle",
+  "work": "Cooking: tends the great cauldron and serves the stew in the mess hall",
+  "disposition": "Dramatic",
+  "before": "A cauldron cook for a travelling theatre troupe",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered ring of rough dark iron sits round her neck as a collar, its front smooth and plain all the way round.",
+  "jobPiece": "a long black stew ladle",
+  "keepsake": "a dull purple glass ring on one finger"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-3",
+  "name": "Elf tavern-boss thrall",
+  "archetypeFamily": "delinquent",
+  "twist": "A surly elf tavern boss who chops onions with a scowl and forgets no insult.",
+  "personality": "surly, tough, proud, grudging, fair to her own",
+  "expression": "a hard sideways scowl with a curled lip",
+  "face": "a strong-jawed adult elf face with long pointed ears and small plain iron hoop earrings, bronzed skin, narrow green eyes under dark straight brows, a broad-bridged nose, full lips, bleached blonde hair slicked straight back to the nape with dark roots showing",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, firm shoulders and forearms from kitchen work, smooth bronzed skin",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a faded rust linen shirt with a low unlaced neckline showing cleavage and its sleeves torn off at the shoulder, tucked into rough dark umber trousers rolled to the knee, a stained flour-grey half-apron knotted at the waist, dark umber cloth shin wraps and worn rope-soled shoes",
+  "palette": [
+   [
+    "faded rust",
+    "#96563d"
+   ],
+   [
+    "flour grey",
+    "#bdb5a6"
+   ],
+   [
+    "dark umber",
+    "#4d3b2f"
+   ]
+  ],
+  "kit": "a broad vegetable knife with a worn wooden handle",
+  "variant": "broad vegetable knife",
+  "work": "Cooking: chops the vegetables and meat for the kitchen's daily meals",
+  "disposition": "Resentful",
+  "before": "The boss of a rough harbour tavern",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron manacle is locked on each wrist with a chain joining the two, and a hinged dark iron collar closes round her neck with one short chain hanging loose from its front.",
+  "jobPiece": "a broad vegetable knife",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-4",
+  "name": "Elf dumpling-maker thrall",
+  "archetypeFamily": "dandere",
+  "twist": "A shy elf dumpling maker who speaks little and shows her kindness through her cooking.",
+  "personality": "shy, kind, careful, quiet, observant",
+  "expression": "a small, bashful smile with a faint blush and a lowered gaze",
+  "face": "a delicate heart-shaped adult elf face with slim pointed ears, fair skin with a light blush across refined cheekbones, long light grey eyes, a fine straight nose and small soft lips, short midnight-blue hair cut to the jaw and swept over one eye",
+  "body": "slender",
+  "bodyText": "slim and graceful with long legs, a narrow waist and light muscle, smooth fair skin, slender deft hands",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a dull blue linen wrap tunic crossed at the front and tied snugly at one side, its narrow sleeves frayed at the forearm, a wide rice-white cloth sash wound flat round the waist, a straight ankle-length rice-white skirt with dull blue patches, simple straw sandals",
+  "palette": [
+   [
+    "dull blue",
+    "#68809a"
+   ],
+   [
+    "rice white",
+    "#ded7c5"
+   ],
+   [
+    "faded peach",
+    "#d19a7d"
+   ]
+  ],
+  "kit": "a round lidded bamboo steamer of plump white dumplings",
+  "variant": "bamboo dumpling steamer",
+  "work": "Cooking: folds and steams dumplings for the mess hall",
+  "disposition": "Shy",
+  "before": "A dumpling maker at a quiet riverside stall",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A single thin rawhide cord is tied round her neck as a collar, its front smooth and plain all the way round.",
+  "jobPiece": "a bamboo dumpling steamer",
+  "keepsake": "a faded peach cloth flower tucked in her hair"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-5",
+  "name": "Elf kitchen-maid thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A flawless elf kitchen maid who serves every meal on time without a word or smile.",
+  "personality": "precise, composed, silent, obedient, dependable",
+  "expression": "a cool, perfectly blank look with level eyes",
+  "face": "a fine-boned, symmetrical adult elf face with long straight pointed ears, pale cool-toned skin, high smooth cheekbones, calm almond-shaped teal eyes, thin level brows, a closed neutral mouth, icy mint hair parted in the centre and drawn into a low twisted bun",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a trim waist and round hips, a long neck, smooth pale skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "maid's serving dress",
+  "clothes": "a faded slate wool serving dress fitted closely from shoulder to knee, buttoned down the front from a small off-white stand collar, with long tight sleeves, worn elbows and mended off-white cuffs, a narrow off-white apron with neat darns and muted teal ties, opaque dark slate stockings and scuffed low buttoned shoes",
+  "palette": [
+   [
+    "slate",
+    "#59636f"
+   ],
+   [
+    "off-white",
+    "#e6e2d8"
+   ],
+   [
+    "muted teal",
+    "#5c8582"
+   ]
+  ],
+  "kit": "an oval silver serving dish with a domed cover",
+  "variant": "covered silver dish",
+  "work": "Cooking: plates and serves the meals from the kitchen to the mess hall",
+  "disposition": "Perfectly trained",
+  "before": "A kitchen maid in a grand elven manor",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a covered silver dish",
+  "keepsake": ""
+ }
+]

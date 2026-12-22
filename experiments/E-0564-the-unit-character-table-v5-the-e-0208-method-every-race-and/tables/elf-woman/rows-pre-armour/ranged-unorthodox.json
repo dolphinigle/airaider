@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-1",
+  "name": "Elf smug sling markswoman",
+  "archetypeFamily": "brat",
+  "twist": "A smug elf slinger who aims for helmets and crows happily at every ringing hit.",
+  "personality": "smug, sharp-tongued, competitive, playful, spoiled",
+  "expression": "a gloating half-smile with one eyebrow raised",
+  "face": "an adult elf face with long pointed ears, fair skin freckled across the nose and cheeks, high cheekbones, a pointed chin and a narrow upturned nose, bright orange hair in a short sleek bob with a lime ribbon tied at one side, gloating bright blue eyes under thin arched brows",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle in the shoulders, fair skin with freckles over the shoulders and arms",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced bodice with fitted breeches and stockings",
+  "clothes": "a tight sleeveless bodice in lime and azure vertical stripes, laced up the front with raspberry cord, short tight azure breeches ending high on the thigh, raspberry over-knee stockings held by lime garters, a slim raspberry leather belt with a small shot pouch, one azure leather wrist guard and low azure ankle boots, her shoulders, arms and upper thighs bare",
+  "palette": [
+   [
+    "lime pop",
+    "#c4e538"
+   ],
+   [
+    "azure",
+    "#2e9be0"
+   ],
+   [
+    "raspberry",
+    "#c22f6a"
+   ]
+  ],
+  "kit": "a long braided cord sling with a leather cradle, and a belt pouch of round lead shot",
+  "variant": "braided sling",
+  "work": "Roguery: a courtier in the Salon who flatters, teases and entertains its rich guests"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-2",
+  "name": "Elf glamorous bolas thrower",
+  "archetypeFamily": "gyaru",
+  "twist": "A glamorous elf who hurls jewelled bolas and chats about fashion between throws.",
+  "personality": "chatty, confident, stylish, generous, flirtatious",
+  "expression": "a bright, open smile with a playful sidelong look",
+  "face": "an adult elf face with long pointed ears hung with gold hoops, deeply bronzed skin, full glossy lips, a soft rounded jaw and a small straight nose, white-blonde hair falling long and sleek past her waist with flamingo-pink tips, long-lashed aqua eyes with shimmering gold on the lids",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, a smooth waist, deeply bronzed skin all over",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "two-piece with a short sarong",
+  "clothes": "a firm flamingo-pink silk halter top edged with gold braid and joined by fine gold chains across the bare midriff, matching flamingo silk shorts under a short turquoise sarong knotted at one hip with a gold clasp, stacked gold bracelets on both wrists, a gold band around one upper arm, a turquoise gem collar and flat gold-strapped sandals, her shoulders, waist and legs bare",
+  "palette": [
+   [
+    "flamingo",
+    "#ff7f8f"
+   ],
+   [
+    "turquoise gem",
+    "#14c3c0"
+   ],
+   [
+    "bright gold",
+    "#ffcf4a"
+   ]
+  ],
+  "kit": "bolas of three gold cords, each weighted with a large polished turquoise gem in a gold cage",
+  "variant": "gem-weighted bolas",
+  "work": "Negotiation: a trader who sells silks and jewellery and bargains with the merchants"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-3",
+  "name": "Elf net-launcher inventor",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A fretful elf inventor who fires weighted nets and apologises to everyone caught in them.",
+  "personality": "anxious, clever, kind, clumsy, conscientious",
+  "expression": "a worried, apologetic smile with raised brows",
+  "face": "an adult elf face with long pointed ears that droop slightly, fair skin with a light flush over high cheekbones, a long slim nose and a soft mouth, pale brown hair in a thick fluffy ponytail with wisps loose around the temples, large teary grey eyes under straight soft brows",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, slim arms with light working muscle, fair skin",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "artisan's workshop tunic dress",
+  "clothes": "a knee-length workshop-green linen tunic dress with rows of buttoned pockets, a cream standing collar and cream cuffs, belted at the waist with a copper-brown leather tool belt, thick copper-brown leather gloves to the elbow, cream wool leggings and sturdy brown laced boots, only her face and neck showing",
+  "palette": [
+   [
+    "workshop green",
+    "#6f9b7a"
+   ],
+   [
+    "cream",
+    "#f6edcf"
+   ],
+   [
+    "copper wire",
+    "#c8703a"
+   ]
+  ],
+  "kit": "a stout wooden net launcher with a wide copper mouth and a large coiled spring, and a folded rope net with small lead weights",
+  "variant": "spring net launcher",
+  "work": "Crafting: a rope maker who twists cord and knots strong nets in the workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-4",
+  "name": "Elf nameless blowpipe hunter",
+  "archetypeFamily": "mysterious",
+  "twist": "A soundless elf hunter who uses a blowpipe and lets nobody learn her true name.",
+  "personality": "secretive, patient, quiet, observant, self-possessed",
+  "expression": "a level, unreadable gaze with the faintest smile",
+  "face": "an adult elf face with long pointed ears, deep brown skin, high sculpted cheekbones, a broad soft nose and full lips, dark violet hair hanging in a long straight curtain past her waist and partly shading one cheek, gleaming pale-green eyes with heavy lashes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, a smooth strong back, deep brown skin all over",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "backless wrapped dress under a hooded mantle",
+  "clothes": "a short shade-green mantle with a deep hood, cut in layered leaf shapes and edged in moss yellow, over a closely wrapped jungle-orchid cotton dress with a high crossed front, a fully bare back and one slit to mid-thigh, a wide moss-yellow woven sash at the waist, shade-green cloth wraps on her forearms and soft green hide ankle boots, her arms, back and one leg showing",
+  "palette": [
+   [
+    "shade green",
+    "#1f3a2c"
+   ],
+   [
+    "jungle orchid",
+    "#d65a9a"
+   ],
+   [
+    "moss yellow",
+    "#b8b04a"
+   ]
+  ],
+  "kit": "a long slim blowpipe of carved pale bone, and a small hide quiver of darts tufted with orchid-pink feathers",
+  "variant": "carved bone blowpipe",
+  "work": "Alchemy: a potion maker who brews sleeping draughts and salves from forest plants"
+ }
+]

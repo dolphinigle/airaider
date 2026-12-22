@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-1",
+  "name": "Elf fairground juggler thrall",
+  "archetypeFamily": "genki",
+  "twist": "A bright, tireless elf juggler who performs any trick her master asks with a delighted grin.",
+  "personality": "bright, tireless, eager, loyal, cheerful",
+  "expression": "a wide, delighted grin with sparkling eyes",
+  "face": "a lively, round-cheeked adult elf face with long pointed ears angled up through her curls, sun-bronzed skin, a soft rounded chin, a short straight nose and a broad dimpled smile; bright green eyes under arched copper brows; thick copper-red curls gathered in two high bunches on top of her head, a few loose ringlets at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, sun-bronzed shoulders and arms",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder dress with a split skirt over shorts",
+  "clothes": "a faded saffron tumbler's dress worn off both shoulders, its fitted bodice laced up the front with frayed teal cord and patched at one side, short puffed sleeves slipping down the upper arms, a knee-length skirt split high at both sides to mid-thigh over snug faded teal shorts, a worn cream sash knotted at the waist, scuffed cream cloth slippers with darned toes; shoulders and thighs bare",
+  "palette": [
+   [
+    "faded saffron",
+    "#d0a14e"
+   ],
+   [
+    "faded teal",
+    "#4f8682"
+   ],
+   [
+    "worn cream",
+    "#e7dcc3"
+   ]
+  ],
+  "kit": "three wooden juggling clubs, painted saffron and teal, the paint chipped at the ends",
+  "variant": "wooden juggling clubs",
+  "work": "Artistry: juggles and tumbles to entertain guests in the hall",
+  "disposition": "Blind loyalty",
+  "before": "A juggler and tumbler with a travelling fair",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "three wooden juggling clubs",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-2",
+  "name": "Elf ballet-mistress thrall",
+  "archetypeFamily": "aesthete",
+  "twist": "A refined elf ballet mistress who finds beauty in every gesture and despises careless movement.",
+  "personality": "refined, exacting, passionate, proud",
+  "expression": "chin high, eyes half lowered, a faint critical look",
+  "face": "an elegant, mature elf face with long fine pointed ears, porcelain skin, sharp high cheekbones, a narrow high-bridged nose and thin arched brows; almond-shaped rose-pink eyes; glossy black hair drawn into a smooth high knot, the nape bare",
+  "body": "slender",
+  "bodyText": "very tall and willowy, porcelain skin, a long neck, straight shoulders, a narrow waist, long legs with a dancer's firm light muscle",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless bone-white linen wrap bodice wound flat and tight from chest to waist and bound at the ribs with dove-grey cloth strips, shoulders and arms bare, a calf-length skirt of layered torn dove-grey gauze over an opaque bone-white underskirt, frayed bone-white cloth wraps round the feet",
+  "palette": [
+   [
+    "bone white",
+    "#d9d0c0"
+   ],
+   [
+    "dove grey",
+    "#9c9896"
+   ],
+   [
+    "faded rose",
+    "#b27a80"
+   ]
+  ],
+  "kit": "a long, faded dove-grey silk scarf with frayed ends",
+  "variant": "silk dance scarf",
+  "work": "Artistry: dances solo pieces and arranges the stage dances for guests",
+  "disposition": "Dramatic",
+  "before": "The ballet mistress of a royal theatre",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered ring of rough dark iron sits round her long neck, its front smooth and plain all the way round.",
+  "jobPiece": "a long faded silk dance scarf",
+  "keepsake": "a faded rose satin slipper ribbon tied round one wrist"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-3",
+  "name": "Elf rebel-fiddler thrall",
+  "archetypeFamily": "delinquent",
+  "twist": "A loud elf street fiddler who plays rebel tunes and glares at anyone who claps politely.",
+  "personality": "loud, rebellious, hot-tempered, loyal to her own",
+  "expression": "a hard glare with a mocking sneer, teeth showing",
+  "face": "a bold, sharp-jawed adult elf face with long pointed ears and three small brass hoops in the left one, fair skin, high cheekbones, a short straight nose and thick angled brows; narrow bright yellow eyes; a rough magenta crop, short at the back and sides, with one long forelock falling past her cheek",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, fair skin, a full bust, a clear waist, round hips, firm forearms and strong thighs",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide bodice with tight trousers",
+  "clothes": "a scraped worn-black hide bodice laced up the front with brick-red cord, square-necked and sleeveless with bare shoulders, tight worn-black hide trousers laced down the outer legs with patched brick-red knees, a narrow belt with a dull brass buckle, frayed brick-red fingerless gloves, battered black ankle boots",
+  "palette": [
+   [
+    "worn black",
+    "#353235"
+   ],
+   [
+    "brick red",
+    "#9a4339"
+   ],
+   [
+    "brass",
+    "#ac8a46"
+   ]
+  ],
+  "kit": "a battered dark-wood fiddle with a chipped edge, and its worn bow",
+  "variant": "battered fiddle",
+  "work": "Artistry: plays fast fiddle tunes for the tavern crowd and the dancers",
+  "disposition": "Defiant",
+  "before": "A street fiddler who played at rebel gatherings",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles close round both wrists over the glove cuffs, joined by a slack chain long enough to bow a fiddle, and a riveted iron collar sits round her neck with a short broken chain hanging from its front.",
+  "jobPiece": "a battered fiddle and bow",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-4",
+  "name": "Elf regimental bugler thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A weary elf regimental bugler who plays the old marches and misses the comrades she served with.",
+  "personality": "weary, wistful, quiet, steadfast, gentle",
+  "expression": "a distant, wistful gaze with softly parted lips",
+  "face": "a fine-boned, ageless adult elf face with long pointed ears held slightly back, pale fair skin, high narrow cheekbones, a straight slender nose and a firm, thin-lipped mouth; cool grey eyes with faint shadows beneath; a long healed sabre slash running from her left cheek down to the jaw; ash-blonde hair drawn back smooth from the brow into a long, tight low braid falling to her waist",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, pale fair skin on her hands and throat",
+  "mark": "face scar: a long healed sabre slash across the left cheek to the jaw",
+  "heightCm": 178,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a high-buttoned dun sackcloth smock falling straight to the ankles, its wooden buttons running from the throat to the waist, long narrow sleeves frayed at the cuffs, a torn strip of faded green braid sewn round the standing collar, a plain dun cord tied at the waist, bare ankles above worn sackcloth foot wraps; only her face, hands and ankles show",
+  "palette": [
+   [
+    "dun sackcloth",
+    "#9c8a6c"
+   ],
+   [
+    "faded green",
+    "#5d6e55"
+   ],
+   [
+    "faded red",
+    "#9a4a42"
+   ]
+  ],
+  "kit": "a dented brass bugle with a worn faded green cord",
+  "variant": "dented brass bugle",
+  "work": "Artistry: plays old marches and camp calls on the bugle at gatherings",
+  "disposition": "Longing",
+  "before": "A bugler in an elven border regiment",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle closes on each wrist, the two joined by a short heavy chain, and a riveted rough iron band sits close round her throat.",
+  "jobPiece": "a dented brass bugle",
+  "keepsake": "a faded red regimental cockade on a cord round her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-5",
+  "name": "Elf veil-dancer thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A composed elf veil dancer who teaches the newer performers and teases them when they tire.",
+  "personality": "composed, warm, teasing, confident",
+  "expression": "a slow knowing smile, relaxed eyes, one brow raised",
+  "face": "a striking mature elf face with long pointed ears and small bronze drop earrings, deep brown skin, high wide cheekbones, a softly rounded nose and full lips; heavy-lidded golden eyes; mahogany hair in thick, glossy waves down to the hips, swept back from the forehead",
+  "body": "voluptuous",
+  "bodyText": "tall and voluptuous, deep brown skin, a very full bust, a soft firm midriff, wide hips, soft strong thighs and graceful arms",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "two-piece dancer's halter and skirt",
+  "clothes": "a structured wine-coloured halter top covered in faded dull-bronze beads with a few strands missing, a bare midriff and back, a low sand-rose sash knotted at one side, a short opaque wine dance skirt with a worn bronze-beaded hem over matching shorts, a frayed sand-rose veil pinned behind the sash, flat scuffed bronze sandals",
+  "palette": [
+   [
+    "dull bronze",
+    "#a17a45"
+   ],
+   [
+    "wine",
+    "#783b4b"
+   ],
+   [
+    "sand rose",
+    "#cfa48c"
+   ]
+  ],
+  "kit": "a pair of small dull-bronze finger cymbals on cord loops",
+  "variant": "finger cymbals",
+  "work": "Artistry: performs veil dances and leads the newer dancers on stage",
+  "disposition": "Unruffled",
+  "before": "The lead veil dancer of a travelling troupe",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thin cuff of rough dark iron closes round each bare wrist, the pair unjoined and without a chain.",
+  "jobPiece": "a pair of small finger cymbals",
+  "keepsake": ""
+ }
+]

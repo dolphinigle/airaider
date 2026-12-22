@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-1",
+  "name": "Elf perfume-seller thrall",
+  "archetypeFamily": "gyaru",
+  "twist": "A chatty elf perfume seller who knows every fashion and makes friends with each customer.",
+  "personality": "chatty, friendly, stylish, cheerful",
+  "expression": "a wide, bright smile with lively eyes",
+  "face": "a glamorous adult elf face with sun-bronzed skin, high cheekbones, full glossy lips and a small straight nose; long pointed ears with several hoop earrings; large aqua eyes with long lashes; long straight platinum hair past the waist, its ends dyed pink",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, smooth sun-bronzed skin",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shoulder dress with side cutout",
+  "clothes": "a faded fuchsia cotton dress fastened on one shoulder, the other shoulder bare, one side cut open from ribs to waist and laced across with aqua cord, a worn ivory sash at the waist, a short skirt with a frayed ivory hem and one darned patch, many thin brass hoop earrings, scuffed flat ivory sandals; her arms, one side of her waist and her legs show",
+  "palette": [
+   [
+    "faded fuchsia",
+    "#bd5d86"
+   ],
+   [
+    "ivory",
+    "#ecdfc8"
+   ],
+   [
+    "aqua",
+    "#6fa9a6"
+   ]
+  ],
+  "kit": "a shallow wooden perfume tray with small coloured glass bottles, none of them labelled",
+  "variant": "perfume tray",
+  "work": "Negotiation: trader, sells perfumes and scented oils to visiting buyers",
+  "disposition": "Cheerful survivor",
+  "before": "A perfume seller with a busy market stall",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rawhide collar sits loosely round her neck with one small blank wooden tag hanging at the front.",
+  "jobPiece": "a shallow wooden perfume tray",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-2",
+  "name": "Elf market-swindler thrall",
+  "archetypeFamily": "trickster",
+  "twist": "A quick-witted elf market swindler who sells honestly now, or at least says that she does.",
+  "personality": "quick-witted, sly, playful, persuasive",
+  "expression": "a crooked, knowing grin with one eyebrow raised",
+  "face": "a sharp adult elf face with fair skin freckled over the nose and cheeks, a pointed chin, a narrow upturned nose and a wide mobile mouth; long pointed ears; narrow bright green eyes; fox-orange hair in a short tousled bob that flicks out at the jaw",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, fair skin freckled on the shoulders and arms",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose sleeveless dull ochre linen shirt with frayed armholes, its neck unlaced to the breastbone, half tucked into baggy smoke-grey sackcloth trousers with one faded green patch, tied at each knee with cord, and flat rope sandals; her collarbones, arms and calves show",
+  "palette": [
+   [
+    "dull ochre",
+    "#a98750"
+   ],
+   [
+    "smoke",
+    "#77746f"
+   ],
+   [
+    "faded green",
+    "#5f7a62"
+   ]
+  ],
+  "kit": "a small set of hand-held brass scales with two round pans",
+  "variant": "brass scales",
+  "work": "Negotiation: trader, weighs and sells spices and small goods",
+  "disposition": "Schemer",
+  "before": "A swindler who worked the market crowds",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron cuff on each wrist, the two joined by a short dark chain, and a thin iron collar round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a set of hand-held brass scales",
+  "keepsake": "a pair of faded green dice on a string at her waist"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-3",
+  "name": "Elf innkeeper thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A motherly elf innkeeper who settles every quarrel kindly and is happy to have a place.",
+  "personality": "motherly, warm, patient, tactful, content",
+  "expression": "a soft, welcoming smile with gentle eyes",
+  "face": "a mature, lovely adult elf face with warm golden skin, soft high cheekbones, a rounded chin and full lips; long pointed ears angled slightly down; large warm brown eyes under soft brows; thick caramel hair in a full loose bun with wavy strands framing her cheeks",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, smooth golden skin",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted innkeeper's dress",
+  "clothes": "a faded soft-burgundy wool innkeeper's dress with a narrow ankle-length skirt, under a snug oak-brown waistcoat with a full row of wooden buttons, one of them mismatched, a warm cream collar and cream cuffs turned back to the elbow, neat darning at the skirt's hem, and worn oak-brown ankle boots; only her neck and forearms show",
+  "palette": [
+   [
+    "soft burgundy",
+    "#884a50"
+   ],
+   [
+    "warm cream",
+    "#ead9bb"
+   ],
+   [
+    "oak",
+    "#805c3e"
+   ]
+  ],
+  "kit": "a thick cloth-bound guest ledger with a plain blank cover",
+  "variant": "guest ledger",
+  "work": "Negotiation: broker, agrees prices with guests and settles disputes",
+  "disposition": "Willing",
+  "before": "The keeper of a busy roadside inn",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a thick guest ledger with a plain cover",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-4",
+  "name": "Elf silk-trader thrall",
+  "archetypeFamily": "mysterious",
+  "twist": "An enigmatic elf silk trader from distant lands who speaks little and keeps her past hidden.",
+  "personality": "quiet, guarded, observant, composed, aloof",
+  "expression": "a cool, unreadable stare with lips pressed in a faint line",
+  "face": "a smooth, ageless adult elf face with long pointed ears, ash-grey skin, a small pointed chin, a short straight nose and thin dark lips; narrow, tilted pale silver eyes under fine dark brows, a small dark beauty mark beside the left eye; midnight-blue hair worn straight to the waist with a blunt fringe cut level across the brow",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth ash-grey skin on the throat and calves",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "tight velvet coat-dress",
+  "clothes": "a faded deep-plum velvet coat-dress fitted close from a high collar to the knee, fastened down the front with dusty-gold frogging, two loops of it missing, the velvet rubbed bald at the elbows and hem, a frayed grey fur collar, long tight sleeves, a dull-jade cloth sash knotted at the waist, dark wool stockings and scuffed plum hide ankle boots; only her face, throat and a glimpse of calf show",
+  "palette": [
+   [
+    "faded deep plum",
+    "#5e3d58"
+   ],
+   [
+    "dusty gold",
+    "#b79c63"
+   ],
+   [
+    "dull jade",
+    "#6f9a86"
+   ]
+  ],
+  "kit": "a small folded stack of silk swatches in faded colours",
+  "variant": "folded silk swatches",
+  "work": "Negotiation: trades bolts of silk and fine cloth with visiting merchants",
+  "disposition": "Cold",
+  "before": "A silk trader on the long caravan roads",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A hinged collar of rough dark iron closes round her throat, its front smooth and plain all the way round.",
+  "jobPiece": "a small folded stack of silk swatches",
+  "keepsake": "a single dull jade bead earring in one long ear"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-5",
+  "name": "Elf grain-broker thrall",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A diligent elf grain broker who keeps honest accounts and works until every sack is sold.",
+  "personality": "diligent, honest, earnest, tidy, hopeful",
+  "expression": "a bright, focused look with a small determined smile",
+  "face": "an open adult elf face with long pointed ears, fair skin freckled across the nose and cheeks, a long straight nose, a square jaw with a small cleft chin and wide clear blue eyes under light honey brows; honey-blonde hair pulled smooth into a neat low bun, held with a plain wooden pin",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle in the forearms, fair freckled skin",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug knee-length pinafore sewn from plain unmarked grain sacks, wrapped close to the body and belted at the waist with dull-slate cord, a faded barley-green patch stitched over one hip, its hem frayed at the knee, over a close-fitting undyed linen shirt with long sleeves pushed up to the elbow, flat rope sandals; her forearms and calves show",
+  "palette": [
+   [
+    "grain sack",
+    "#c2ab7e"
+   ],
+   [
+    "faded barley green",
+    "#8a9467"
+   ],
+   [
+    "dull slate",
+    "#69707a"
+   ]
+  ],
+  "kit": "a wooden grain scoop",
+  "variant": "wooden grain scoop",
+  "work": "Negotiation: buys and sells sacks of grain with farmers and millers",
+  "disposition": "Earnest worker",
+  "before": "A grain broker at a busy river market",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a wooden grain scoop",
+  "keepsake": ""
+ }
+]

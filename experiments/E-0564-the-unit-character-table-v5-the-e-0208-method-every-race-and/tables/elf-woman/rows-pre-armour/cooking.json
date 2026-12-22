@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-1",
+  "name": "Elf company baker",
+  "archetypeFamily": "onee-san",
+  "twist": "A motherly elf who bakes the company's bread and fusses over anyone who looks hungry.",
+  "personality": "motherly, warm, generous, gently teasing",
+  "expression": "a soft, fond smile with attentive eyes",
+  "face": "a mature, ageless elf face with fair skin and a warm glow on high cheekbones; long pointed ears; auburn hair pinned in a thick, soft crown braid with a few loose wisps at the temples; gentle green eyes under soft arched brows; full lips and a rounded chin",
+  "body": "voluptuous",
+  "bodyText": "a tall, grown woman's voluptuous figure with a very full bust, wide hips, soft strong thighs and capable forearms; smooth fair skin",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "baker's dress",
+  "clothes": "a wheat-gold linen baker's dress with short puffed sleeves gathered above the elbow, a square neckline edged in white and a full skirt to mid-calf; a wide flour-white apron with broad straps tied in a large bow at the back; a powder-blue headscarf folded behind the crown braid; powder-blue stockings and soft brown leather shoes",
+  "palette": [
+   [
+    "wheat gold",
+    "#dcb45e"
+   ],
+   [
+    "powder blue",
+    "#b4cfe6"
+   ],
+   [
+    "flour white",
+    "#faf6ec"
+   ]
+  ],
+  "kit": "a long wooden bread peel with a round loaf on its blade",
+  "variant": "bread peel",
+  "work": "Cooking: bakes the company's daily bread in the kitchen"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-2",
+  "name": "Elf supper cook",
+  "archetypeFamily": "tsundere",
+  "twist": "A prickly elf who cooks splendid suppers and insists she made far too much by accident.",
+  "personality": "prickly, proud, skilled, secretly caring",
+  "expression": "a cross little frown with pink cheeks",
+  "face": "a sharp, pretty adult elf face with fair skin that flushes easily across the cheeks; long pointed ears; strawberry-blonde hair in two high, straight tails with side-swept bangs; bright blue-green eyes with upturned corners; slim straight brows, a fine narrow nose and a firm chin",
+  "body": "slender",
+  "bodyText": "a willowy grown woman's build with long legs, a narrow waist and light muscle in the arms; clear fair skin",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted cook's jacket",
+  "clothes": "a tomato-red cook's jacket cut close through the waist, with two rows of egg-cream buttons, a short stand collar and sleeves turned back to cream cuffs; a slim basil-green wool skirt to the knee with a short slit at the side; a narrow egg-cream waist apron; a basil-green neckerchief, dark stockings and neat heeled ankle boots",
+  "palette": [
+   [
+    "tomato red",
+    "#d8402f"
+   ],
+   [
+    "basil",
+    "#4f7f45"
+   ],
+   [
+    "egg cream",
+    "#fbe9b5"
+   ]
+  ],
+  "kit": "a polished copper saucepan and a wire whisk",
+  "variant": "saucepan and whisk",
+  "work": "Cooking: cooks the evening suppers in the kitchen"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-3",
+  "name": "Elf soup simmerer",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A drowsy elf who lets her soups simmer for hours and sees no reason to hurry.",
+  "personality": "drowsy, easy-going, patient, quietly charming",
+  "expression": "a slow, sleepy half-smile under heavy eyelids",
+  "face": "a languid adult elf face with smooth golden skin; long pointed ears that tilt slightly downward; dark brown hair, long, loose and tousled, falling over one cheek; sleepy amber eyes with long lashes; a broad soft mouth and a straight nose",
+  "body": "curvy",
+  "bodyText": "a grown woman's hourglass figure with a full bust, a clear waist, round hips and soft arms; warm golden skin on bare shoulders and legs",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder wrap robe",
+  "clothes": "a loose sage-green wrap robe slipped off both shoulders, with wide sleeves and an open front that falls to the calf; under it a short soft-apricot linen shift with a laced, firmly lined bodice and a hem at mid-thigh; a broad aubergine cloth sash wound twice around the waist; bare shoulders and legs, and flat aubergine slippers",
+  "palette": [
+   [
+    "sage",
+    "#9fb08a"
+   ],
+   [
+    "soft apricot",
+    "#f1bf8f"
+   ],
+   [
+    "aubergine",
+    "#5f3a6e"
+   ]
+  ],
+  "kit": "a long-handled wooden soup ladle and a small round iron kettle",
+  "variant": "ladle and kettle",
+  "work": "Cooking: tends the slow soups and broths for the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-4",
+  "name": "Elf noodle fryer",
+  "archetypeFamily": "genki",
+  "twist": "A bouncing elf who fries noodles over high flame and calls the whole camp to eat.",
+  "personality": "lively, loud, friendly, tireless",
+  "expression": "a wide, open grin with bright eyes",
+  "face": "a bright, adult elf face with light tan skin and strong, lifted cheekbones; long pointed ears with small gold hoops; bright orange hair in a spiky short bob that flicks out at the jaw; large golden eyes under thick lively brows; a wide mouth and a short straight nose",
+  "body": "curvy",
+  "bodyText": "a springy grown woman's hourglass figure with a full bust, a trim waist, round hips and firm legs; light tan skin on bare arms, midriff and thighs",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with short shorts",
+  "clothes": "a chilli-red sleeveless festival jacket cropped at the ribs, with wide sunflower-yellow lapels and worn open; under it a thick night-navy cloth chest wrap wound firm and flat; short night-navy cotton shorts tied at the hip with a twisted sunflower-yellow cord; bare arms, midriff and legs; a rolled red-and-yellow cloth headband, navy wrist wraps and laced straw sandals",
+  "palette": [
+   [
+    "chilli red",
+    "#e5322d"
+   ],
+   [
+    "sunflower",
+    "#ffc52e"
+   ],
+   [
+    "night navy",
+    "#20294d"
+   ]
+  ],
+  "kit": "a deep round iron frying pan full of noodles and a pair of long wooden cooking chopsticks",
+  "variant": "pan and chopsticks",
+  "work": "Cooking: fries noodles to order for the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-5",
+  "name": "Elf camp butcher",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A cool, practical elf who butchers every carcass cleanly and lets nothing go to waste.",
+  "personality": "cool, practical, precise, unsentimental",
+  "expression": "a level, appraising look with a closed mouth",
+  "face": "a striking, angular adult elf face with dusky violet-grey skin; very long pointed ears; silver hair combed back into a sleek low knot with a clean centre parting; pale yellow eyes, narrow and steady; sharp high cheekbones, thin straight brows and dark plum lips",
+  "body": "slender",
+  "bodyText": "a tall, willowy grown woman's build with long legs, a narrow waist and lean, wiry muscle in the shoulders and forearms; smooth dusky violet-grey skin",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced leather bodice",
+  "clothes": "a madder-red leather bodice laced tight up the front to a high collar, over a pale-butter wrapped-cloth shirt with long close-fitting sleeves; a narrow steel-blue hide apron to the knee, held by a slim belt with two empty knife loops; tight madder-red hide breeches and tall, plain dark-leather boots",
+  "palette": [
+   [
+    "madder red",
+    "#8c2f2f"
+   ],
+   [
+    "pale butter",
+    "#f6e6a8"
+   ],
+   [
+    "steel blue",
+    "#6f93b8"
+   ]
+  ],
+  "kit": "a slim boning knife and a broad square butcher's cleaver, both clean and polished",
+  "variant": "boning knife, cleaver",
+  "work": "Cooking: butchers and portions the meat for the kitchen"
+ }
+]

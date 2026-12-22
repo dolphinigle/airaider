@@ -1,0 +1,254 @@
+[
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-1",
+  "name": "Elf thrall master in black laced hide",
+  "archetypeFamily": "sadist",
+  "twist": "A cruel elf thrall master who enjoys obedience and never needs to raise her voice.",
+  "personality": "cruel, patient, controlled, sensual",
+  "expression": "a slow, cold half-smile under lowered lids",
+  "face": "a pale, fair-skinned elf face, ageless and adult, with long pointed ears, high sharp cheekbones, a slim straight nose and full wine-dark lips; thin arched brows over cold violet eyes; platinum hair pulled back sleek into a high tail that falls to her waist; small silver ear cuffs",
+  "body": "voluptuous",
+  "bodyText": "a tall adult figure with a very full bust, a narrow waist, wide hips and soft strong thighs, smooth pale skin",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide corset with fitted breeches",
+  "clothes": "a raven-black hide corset laced down the front with silver cord, over a violet-wine silk halter with a high collar, shoulders and upper arms bare, long black hide gloves, tight raven-black breeches laced up the outer sides, and heeled thigh-high black boots with violet-wine turned cuffs and silver buckles",
+  "palette": [
+   [
+    "raven black",
+    "#15131a"
+   ],
+   [
+    "violet wine",
+    "#6a1b52"
+   ],
+   [
+    "silver",
+    "#c4c7cf"
+   ]
+  ],
+  "kit": "a long coiled whip of braided black leather with a silver-capped handle",
+  "variant": "long coiled whip",
+  "work": "Intimidation: thrall master, breaking in new captives and keeping them obedient in the thrall quarters"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-2",
+  "name": "Elf gang captain and pit trainer",
+  "archetypeFamily": "delinquent",
+  "twist": "A brash elf gang captain who trains pit fighters and respects anyone who hits back.",
+  "personality": "brash, bold, fair, loyal, hot-tempered",
+  "expression": "a wide, daring grin with her chin up",
+  "face": "a light-tan elf face, adult and lively, with long pointed ears hung with several small iron hoops, a strong jaw, a short straight nose and a wide mouth; thick dark brows over fierce orange eyes; bleached yellow hair in a shaggy shoulder-length cut with dark roots showing, choppy bangs falling across her forehead",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, a firm bare midriff and light tan skin",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open long coat over a chest wrap",
+  "clothes": "an ankle-length blood-orange coat embroidered with white and black tigers, sleeves pushed to the elbow, hanging fully open over a tight white cloth chest wrap and a bare midriff, with baggy black trousers gathered at the calf, a wide white cloth belt knotted at the side, and wooden-soled black sandals",
+  "palette": [
+   [
+    "blood orange",
+    "#d9431e"
+   ],
+   [
+    "white",
+    "#f3efe6"
+   ],
+   [
+    "black",
+    "#201c1e"
+   ]
+  ],
+  "kit": "a long wooden club set with iron studs, its grip wrapped in white cloth",
+  "variant": "studded wooden club",
+  "work": "Intimidation: Training Pit trainer, toughening new fighters and teaching them to stand up to a bigger opponent"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-3",
+  "name": "Elf gatekeeper in dark half-plate",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent elf gatekeeper whose steady gaze is usually enough to turn troublemakers away.",
+  "personality": "silent, steady, watchful, dutiful",
+  "expression": "a level, unblinking stare with a closed mouth",
+  "face": "a deep-brown-skinned elf face, adult and noble, with long pointed ears, broad high cheekbones, a straight wide-bridged nose and full calm lips; heavy-lidded pale green eyes, bright against her skin; black hair in a thick braided mohawk crest running from her brow to a heavy braid at her nape, the sides braided flat to the scalp; plain bronze ear studs",
+  "body": "athletic",
+  "bodyText": "a very tall adult figure with firm broad shoulders, toned arms, a flat strong waist and powerful thighs, smooth deep brown skin",
+  "mark": "",
+  "heightCm": 183,
+  "clothingFamily": "armored",
+  "clothingSubtype": "half-plate over mail",
+  "clothes": "gunstone-grey half-plate with bronze edges, a shaped breastplate and large layered shoulder plates over a mail shirt ending at mid-thigh, a short pine-green fur collar, upper arms bare between mail sleeve and plated forearms, a broad bronze-buckled belt, fitted pine-green wool leggings and gunstone-grey plated greaves over dark boots",
+  "palette": [
+   [
+    "gunstone grey",
+    "#565b5e"
+   ],
+   [
+    "pine",
+    "#1f4738"
+   ],
+   [
+    "bronze",
+    "#a5793f"
+   ]
+  ],
+  "kit": "a heavy mace with a dark oak shaft and a thick head bound in iron bands",
+  "variant": "iron-bound mace",
+  "work": "Intimidation: gatekeeper of the thrall quarters, deciding who passes and stopping trouble and escapes at the door"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-4",
+  "name": "Elf interrogator in a grey officer's coat",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A cold elf interrogator who wants only the truth and takes the shortest way to it.",
+  "personality": "cold, direct, precise, unsentimental",
+  "expression": "a cool, measuring look with one brow slightly raised",
+  "face": "a fair-skinned elf face, adult and finely cut, with long pointed ears lying close to the head, hollow cheeks, a narrow high-bridged nose and thin pale lips; straight ash-brown brows over pale grey eyes; cool ash-brown hair drawn smoothly back from a high forehead into a tight low bun at the nape",
+  "body": "slender",
+  "bodyText": "a tall, willowy adult figure with long legs, a narrow waist and light muscle, smooth fair skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted officer's coat with flared skirts",
+  "clothes": "a field-grey double-breasted officer's coat with two rows of bone buttons, nipped in by a wide dried-blood leather belt, its knee-length skirts flaring open in front to show a dried-blood lining, broad folded-back bone-white cuffs and a bone-white neckcloth, close bone-white breeches, high dried-blood riding boots and a soft field-grey peaked cap with a plain band",
+  "palette": [
+   [
+    "field grey",
+    "#7b8378"
+   ],
+   [
+    "dried blood",
+    "#6b1a1a"
+   ],
+   [
+    "bone white",
+    "#ebe5d6"
+   ]
+  ],
+  "kit": "a flat leather roll-case holding a neat row of long polished steel needles",
+  "variant": "steel needle case",
+  "work": "Intimidation: interrogator for the thrall master, questioning new captives and learning who is lying or planning to run"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-5",
+  "name": "Elf thrall guard in spiked harness",
+  "archetypeFamily": "scary softie",
+  "twist": "A glaring elf guard who frightens the captives and brings them warm blankets at night.",
+  "personality": "fierce-looking, gruff, kind, easily flustered",
+  "expression": "a fearsome glare with a faint blush across the cheeks",
+  "face": "an ash-grey-skinned elf face, adult and striking, with long pointed ears, a broad brow, a short strong nose and full dark lips showing the tip of one sharp canine; heavy slanted dark violet brows over glaring yellow eyes; dark violet hair in two bushy low tails that bristle out over her shoulders, with rough uneven bangs",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and sturdy thighs, smooth ash-grey skin, bare shoulders and midriff",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "spiked strap harness with a short skirt",
+  "clothes": "a dark-umber leather harness top with short iron spikes along the shoulder straps, buckled over a snug soft-pink wool band that covers the chest, midriff and shoulders bare, a short ragged-edged rust-red hide skirt over fitted dark-umber shorts, a thick studded belt, bare thighs, and rust-red hide ankle boots with soft-pink woollen socks folded over the top",
+  "palette": [
+   [
+    "rust red",
+    "#b04a2a"
+   ],
+   [
+    "soft pink",
+    "#f3bccb"
+   ],
+   [
+    "dark umber",
+    "#3c2a22"
+   ]
+  ],
+  "kit": "one heavy iron gauntlet with spiked knuckles and a short length of thick iron chain",
+  "variant": "spiked gauntlet, chain",
+  "work": "Intimidation: night guard of the thrall quarters, keeping the captives quiet, in line and in good health"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-6",
+  "name": "Elf prison matron with a lantern",
+  "archetypeFamily": "kuudere",
+  "twist": "An expressionless elf prison matron who keeps perfect order with a few quiet words.",
+  "personality": "calm, orderly, quiet, firm, quietly caring",
+  "expression": "perfectly blank, with a still, direct gaze",
+  "face": "a fair-skinned elf face, adult and smooth, with long pointed ears, a soft oval shape, a small straight nose and a neat unsmiling mouth; fine pale brows over still teal eyes with long lashes; pale mint hair in a smooth chin-length cut, parted at the side and tucked behind one ear",
+  "body": "slender",
+  "bodyText": "a slim adult figure with an upright carriage, a narrow waist, long legs and light muscle, smooth fair skin",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "matron's long dress",
+  "clothes": "an ankle-length pewter-grey wool matron's dress with long straight sleeves, a full pleated skirt and a row of small cobalt buttons, a wide milk-white collar and turned-back milk-white cuffs, a short cobalt shoulder cape, a broad cobalt belt with an iron lantern hook, and plain flat black shoes; only her face and hands show",
+  "palette": [
+   [
+    "pewter",
+    "#8a8e99"
+   ],
+   [
+    "milk white",
+    "#f7f7f4"
+   ],
+   [
+    "cobalt",
+    "#2c4f9e"
+   ]
+  ],
+  "kit": "a shoulder-high iron staff whose head is shaped like a large key, and a small iron lantern with a steady flame",
+  "variant": "key staff, lantern",
+  "work": "Intimidation: matron of the thrall quarters, running the cells, the counts and the lights-out with quiet authority"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-7",
+  "name": "Elf queen of the training pit",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A haughty elf queen of the training pit who expects new fighters to kneel first.",
+  "personality": "haughty, commanding, demanding, proud, generous to winners",
+  "expression": "a superior smile, looking down her nose",
+  "face": "a golden-skinned elf face, adult and regal, with long pointed ears hung with gold drops, high rounded cheekbones, a proud aquiline nose and full rose-painted lips; elegant arched brows over imperious gold eyes; long crimson hair falling in heavy glossy waves to her hips beneath a low gold circlet",
+  "body": "voluptuous",
+  "bodyText": "a tall, stately adult figure with a very full bust, a defined waist, wide hips and soft strong thighs, glowing golden skin, bare shoulders",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-front royal gown over a fitted bodice",
+  "clothes": "a regal-purple velvet gown with gold-embroidered edges, cut off the shoulders with long trailing sleeves, its skirt open down the front from a gold belt over a structured rose-white brocade bodice with a low square neckline and fitted rose-white shorts, a broad gold collar around the throat, bare legs and high-heeled gold sandals laced to the knee",
+  "palette": [
+   [
+    "regal purple",
+    "#55208f"
+   ],
+   [
+    "gold",
+    "#e2b33b"
+   ],
+   [
+    "rose white",
+    "#f9e9e6"
+   ]
+  ],
+  "kit": "a slim gilded riding crop with a purple leather tip",
+  "variant": "gilded riding crop",
+  "work": "Intimidation: mistress of the Training Pit, teaching new fighters discipline and deciding who is ready to fight"
+ }
+]

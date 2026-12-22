@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-1",
+  "name": "Elf toymaker thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm elf toymaker who teases her guards and carves little animals for their families.",
+  "personality": "warm, teasing, unhurried, capable, hard to fluster",
+  "expression": "a relaxed, knowing half-smile with one brow slightly raised",
+  "face": "a mature, ageless elf face with long pointed ears, fair skin with a soft warm flush, high cheekbones, full lips, heavy-lashed green eyes, long wavy walnut-brown hair swept over one shoulder",
+  "body": "voluptuous",
+  "bodyText": "tall and soft, a very full bust, a defined waist, wide hips, soft strong thighs, smooth fair skin on her bare shoulders and arms",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare-shouldered blouse with a side-slit skirt",
+  "clothes": "a faded forest-green linen blouse worn off both shoulders, its full elbow sleeves mended with birch-cream stitching, a wide walnut-brown cloth waist-cincher laced firmly up the front, a long birch-cream work skirt with a faded green hem, patched at the knee and slit up one side to mid-thigh, scuffed walnut-brown ankle boots",
+  "palette": [
+   [
+    "faded forest",
+    "#55705a"
+   ],
+   [
+    "birch",
+    "#dccbaa"
+   ],
+   [
+    "walnut",
+    "#6c4a33"
+   ]
+  ],
+  "kit": "a palm-sized carved wooden horse with a smooth unpainted body and a small whittling knife",
+  "variant": "carved wooden horse",
+  "work": "Crafting: carves toys, spoons and bowls in the woodworking shop",
+  "disposition": "Unruffled",
+  "before": "A toymaker with her own market-town shop",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a carved wooden horse",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-2",
+  "name": "Elf broom-maker thrall",
+  "archetypeFamily": "genki",
+  "twist": "A bright, busy elf broom maker who likes her warm workshop and sings through every order.",
+  "personality": "bright, busy, contented, talkative, tireless",
+  "expression": "a wide, beaming smile with shining eyes",
+  "face": "a lively adult elf face with long pointed ears, golden skin thick with freckles over the nose and cheeks, round cheekbones, a wide mouth with dimples, large hazel eyes, springy ginger curls cut to the chin",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, freckled golden skin on her arms, shoulders and calves",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless dull-mustard vest pieced from sackcloth patches, high at the neck and laced snug down the front, a clay-brown knee-length skirt wrapped close and bound at the waist with a broad faded-green cloth strip, frayed along the hem, bare calves, faded-green cloth strips wound round her feet",
+  "palette": [
+   [
+    "dull mustard",
+    "#b0924a"
+   ],
+   [
+    "clay",
+    "#94674c"
+   ],
+   [
+    "faded green",
+    "#73855f"
+   ]
+  ],
+  "kit": "a half-bound birch-twig broom with a pale wooden handle and a loose end of binding twine",
+  "variant": "half-bound broom",
+  "work": "Crafting: binds brooms and brushes and twists twine in the workshop",
+  "disposition": "Content in slavery",
+  "before": "A broom maker who sold from door to door",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A single plain hemp cord is knotted loosely round her left wrist.",
+  "jobPiece": "a half-bound birch-twig broom",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-3",
+  "name": "Elf bowl-turner thrall",
+  "archetypeFamily": "tsundere",
+  "twist": "A prickly elf bowl turner who scorns her captors and still carves the finest bowls in camp.",
+  "personality": "prickly, proud, scornful, skilled, secretly caring",
+  "expression": "an angry glare under lowered brows, a tight scowl, cheeks pink with temper",
+  "face": "a sharp, pretty adult elf face with long pointed ears held stiffly back, fair skin, a defined jaw, a short straight nose, a full lower lip pressed into a scowl, sharp hazel eyes under heavy straight dark brows, glossy chestnut hair cut in a blunt chin-length bob with a straight heavy fringe",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, firm forearms from the lathe, smooth fair skin",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short undyed-linen wrap top twisted and knotted beneath the bust, shoulders and midriff bare, frayed walnut-brown linen shorts ending high on the thigh and tied at the waist with a dull-rose cord, a faded dull-rose cloth strip wound round one forearm, bare legs and bare feet",
+  "palette": [
+   [
+    "undyed linen",
+    "#d4c5a6"
+   ],
+   [
+    "walnut brown",
+    "#6a4b36"
+   ],
+   [
+    "dull rose",
+    "#a9706e"
+   ]
+  ],
+  "kit": "a smooth turned maple bowl and a curved hook knife",
+  "variant": "turned maple bowl and hook knife",
+  "work": "Crafting: turns and carves wooden bowls, cups and spoons",
+  "disposition": "Defiant",
+  "before": "A bowl turner who ran her own village lathe shop",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron wrist bar locks a cuff round each wrist and holds her hands apart, a broad flat iron collar sits snug at her throat, its front smooth and plain all the way round, and rough iron fetters close round both bare ankles on a short chain.",
+  "jobPiece": "a half-carved maple bowl",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-4",
+  "name": "Elf shield-maker thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent elf shield maker who shapes each board with patience and bears captivity with dignity.",
+  "personality": "silent, patient, dignified, steady, enduring",
+  "expression": "a calm, level gaze with closed lips",
+  "face": "a grave, ageless adult elf face with long pointed ears, deep brown skin, sharp high cheekbones, a long straight nose, full closed lips, pale grey eyes, long silver hair braided in tight rows over the scalp and tied back in a long tail",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light firm muscle in the shoulders and forearms, smooth deep brown skin",
+  "mark": "",
+  "heightCm": 182,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "tight laced hides with leggings",
+  "clothes": "a sleeveless dark-brown hide jerkin, cracked and rubbed pale at the seams, fitted to every line and laced up the front to a high neck, its short hem ending at the hips, close smoke-grey wool leggings worn thin and darned at the knees, a narrow muted-bronze waist clasp, scuffed knee-high dark-brown hide boots, arms bare",
+  "palette": [
+   [
+    "dark hide brown",
+    "#4f3c31"
+   ],
+   [
+    "smoke grey",
+    "#8b8a86"
+   ],
+   [
+    "muted bronze",
+    "#94774a"
+   ]
+  ],
+  "kit": "a round, unpainted shield of pale planks with a bare wooden face and no metal rim yet",
+  "variant": "round unpainted shield",
+  "work": "Crafting: shapes and joins wooden shield boards, barrel lids and tabletops",
+  "disposition": "Enduring",
+  "before": "A shield maker for the elven border guard",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A plain cuff of rough dark iron sits on each bare wrist, the two not joined.",
+  "jobPiece": "a round unpainted shield",
+  "keepsake": "a muted bronze shield rivet on a cord round her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-5",
+  "name": "Elf trick-box maker thrall",
+  "archetypeFamily": "trickster",
+  "twist": "A crafty elf locksmith's partner who makes trick boxes and smiles whenever somebody counts the keys.",
+  "personality": "crafty, playful, observant, patient, secretive",
+  "expression": "a sly, closed-lipped smile with narrowed eyes",
+  "face": "a sharp, foxlike adult elf face with long pointed ears, fair skin, a pointed chin, a slim upturned nose, thin arched brows, slanted golden eyes, short raspberry hair cut asymmetrically, cropped close on one side and falling to the jaw on the other",
+  "body": "slender",
+  "bodyText": "slim and long-legged, a narrow waist, light supple muscle, slender quick hands, smooth fair skin",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted doublet with tight hose",
+  "clothes": "a close-cut faded-plum wool doublet buttoned to a small stand collar, its hem short at the hips, its tight sleeves patched in straw-yellow at the elbows, narrow hose in ink and straw vertical stripes, darned at one knee and snug down to the ankle, a thin ink-black cloth belt, worn ink-black soft shoes",
+  "palette": [
+   [
+    "faded plum",
+    "#73506c"
+   ],
+   [
+    "straw",
+    "#cdb476"
+   ],
+   [
+    "ink",
+    "#35333f"
+   ]
+  ],
+  "kit": "a small inlaid wooden trick box with one secret drawer sliding out of its side",
+  "variant": "secret-drawer box",
+  "work": "Crafting: makes small boxes, chests and fitted drawers in the woodworking shop",
+  "disposition": "Schemer",
+  "before": "A locksmith's partner who built hidden compartments",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron cuffs on both wrists are joined by a short chain, and a thin hammered iron collar sits above her doublet with three links of broken chain hanging from its front.",
+  "jobPiece": "a small wooden box with a secret drawer",
+  "keepsake": ""
+ }
+]

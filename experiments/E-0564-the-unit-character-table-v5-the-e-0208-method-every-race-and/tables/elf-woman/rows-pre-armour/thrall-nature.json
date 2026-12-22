@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-1",
+  "name": "Elf ploughwoman thrall",
+  "archetypeFamily": "tomboy",
+  "twist": "An easy-going elf ploughwoman who loves the heaviest field work and jokes with the other hands.",
+  "personality": "easy-going, hardy, cheerful, tireless, friendly",
+  "expression": "a wide, easy grin with eyes creased in good humour",
+  "face": "an open, sun-weathered adult elf face with long pointed ears, warm tanned skin, a square jaw, a short broad nose, heavy straight dark brows and deep dimples in both cheeks, green-gold eyes, dark brown hair in a short shaggy crop with uneven tufts sticking out round the ears",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm broad shoulders, hard forearms, strong thighs and calves, smooth tanned skin across the shoulders and bare midriff",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an old burlap grain sack slit open at the bottom and worn as a short tube dress, pulled snug over the bust with its top hem rolled double on a dull-clay drawcord, the frayed hem hitched up to the upper thigh by a few turns of plain twine knotted at the waist, a torn dull-clay patch on one hip, shoulders, arms and long legs bare, burlap strips wrapped round the feet",
+  "palette": [
+   [
+    "burlap",
+    "#a68b62"
+   ],
+   [
+    "dull clay",
+    "#8e5d47"
+   ],
+   [
+    "faded sunflower",
+    "#d1ae4d"
+   ]
+  ],
+  "kit": "a heavy grub hoe with a broad square iron blade and a long, worn ash-wood handle",
+  "variant": "broad grub hoe",
+  "work": "Nature: breaks new ground and hoes the grain fields into rows",
+  "disposition": "Masochistic",
+  "before": "A ploughwoman on a border farmstead",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "middle",
+  "restraint": "Her bare ankles are roped together with a short slack length of rough hemp, and a plain collar of rough hide sits at her throat, its front smooth and plain all the way round.",
+  "jobPiece": "a heavy grub hoe",
+  "keepsake": "a faded sunflower-yellow kerchief tied as a headband round her shaggy hair"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-2",
+  "name": "Elf vineyard-keeper thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool, silent elf vineyard keeper who prunes every vine exactly and shows no feeling.",
+  "personality": "cool, silent, exact, proud",
+  "expression": "a level, unreadable stare with a closed, still mouth",
+  "face": "a fine-boned adult elf face with pale fair skin, sharp high cheekbones, a narrow chin and thin, elegant lips; long, slender pointed ears showing through the hair; cool violet eyes with long silver lashes; silver-lilac hair in a sharp, perfectly straight chin-length bob parted in the middle",
+  "body": "slender",
+  "bodyText": "tall and slim, a long neck, narrow waist and long legs, lean pale arms with light muscle, smooth pale fair skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless ash-grey sackcloth dress cut straight and close, with a high square neckline, laced down both sides from underarm to knee with dull plum cord over a bone linen underlayer that shows in narrow strips between the lacing, a frayed hem at the knee, bone cloth wraps round her feet",
+  "palette": [
+   [
+    "ash grey",
+    "#8d8c88"
+   ],
+   [
+    "dull plum",
+    "#5f4a5a"
+   ],
+   [
+    "bone",
+    "#d8ceb8"
+   ]
+  ],
+  "kit": "a small hooked pruning knife with a curved iron blade and a worn vinewood handle",
+  "variant": "hooked pruning knife",
+  "work": "Nature: prunes and ties the vines in the farm's vineyard",
+  "disposition": "Cold",
+  "before": "The keeper of an old hillside vineyard",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A riveted band of rough dark iron is locked round her neck as a collar, its front smooth and plain all the way round.",
+  "jobPiece": "a hooked pruning knife",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-3",
+  "name": "Elf strawberry-picker thrall",
+  "archetypeFamily": "airhead",
+  "twist": "A sunny elf strawberry picker who smiles at the rain, the sun and her guards alike.",
+  "personality": "sunny, trusting, carefree, friendly",
+  "expression": "a wide, open smile with bright, untroubled eyes",
+  "face": "a soft oval adult elf face with fair rosy skin, warm pink cheeks, rounded high cheekbones and a full smiling mouth; long pointed ears pink at the tips; large leaf-green eyes under light, arched brows; strawberry-pink hair in two low fluffy tails resting in front of her shoulders, with wispy bangs",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous grown woman's figure, a very full bust, a soft waist, wide hips and soft strong thighs, fair rosy skin with a warm flush on the shoulders",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "a crop top with short shorts",
+  "clothes": "a faded strawberry-and-cream gingham cropped blouse with short puffed sleeves, lined and tied in a firm double knot at the front, its worn cloth mended with leaf-green patches, leaving her midriff bare, with short cream canvas field shorts, high-waisted and frayed at the hems, one leaf-green patch on the hip, and scuffed old ankle boots",
+  "palette": [
+   [
+    "faded strawberry",
+    "#c4636a"
+   ],
+   [
+    "cream",
+    "#eee0c4"
+   ],
+   [
+    "leaf green",
+    "#7c9560"
+   ]
+  ],
+  "kit": "a small woven punnet heaped with ripe red strawberries",
+  "variant": "strawberry punnet",
+  "work": "Nature: tends the strawberry beds and picks the fruit in the garden",
+  "disposition": "Cheerful survivor",
+  "before": "A berry picker on a sunny valley farm",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a punnet of strawberries",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-4",
+  "name": "Elf grove-keeper thrall",
+  "archetypeFamily": "holy saint",
+  "twist": "A serene elf grove keeper who waters the young trees and wishes every living thing well.",
+  "personality": "serene, kind, patient, forgiving",
+  "expression": "a small, peaceful smile with calm, lowered lashes",
+  "face": "a graceful, ageless adult elf face with glowing golden skin, smooth high cheekbones, a long straight nose and gently curved lips; long pointed ears, fully uncovered; almond-shaped pale gold eyes with white-blonde lashes; white-blonde hair in a thick crown braid with a few fine strands loose at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, smooth golden skin on her neck, forearms and hands",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an ankle-long undyed linen smock dress falling in soft, heavy folds, with a drooping cowl neckline that shows her collarbones, loose elbow-length sleeves and lichen-grey patches along the worn hem, drawn in at the waist with several turns of plain twine, bare feet",
+  "palette": [
+   [
+    "undyed linen",
+    "#d6cab0"
+   ],
+   [
+    "lichen grey",
+    "#9a9f8c"
+   ],
+   [
+    "pale gold",
+    "#cdb063"
+   ]
+  ],
+  "kit": "a dented copper watering can with a long curved spout",
+  "variant": "copper watering can",
+  "work": "Nature: waters and raises the young trees on the farm",
+  "disposition": "Serene",
+  "before": "The keeper of a quiet woodland grove",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A single plain cord is knotted round her left wrist.",
+  "jobPiece": "a copper watering can",
+  "keepsake": "a small pale gold leaf pendant on a thread round her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-5",
+  "name": "Elf orchard-owner thrall",
+  "archetypeFamily": "tsundere",
+  "twist": "A prickly elf orchard owner who scolds her captors and secretly cares for every apple tree.",
+  "personality": "prickly, proud, stubborn, secretly caring",
+  "expression": "an angry glare with a scowling mouth and a faint blush",
+  "face": "a striking adult elf face with freckled fair skin, strong high cheekbones, a pointed chin and a firm, full mouth; long pointed ears angled sharply back; fierce upturned amber eyes under sharp copper brows; copper-red hair in a high, thick tail with blunt straight bangs",
+  "body": "curvy",
+  "bodyText": "a firm hourglass figure, a full bust, a tightly drawn waist, round hips and strong thighs, freckles over her fair shoulders",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "a laced bodice with tight breeches",
+  "clothes": "a scuffed russet hide bodice laced tight up the front over a clinging cream shirt with a wide neckline that shows her freckled shoulders, its long close sleeves darned at the elbows, with tight olive breeches patched in russet at the knees and tucked into cracked calf-high brown boots",
+  "palette": [
+   [
+    "faded russet",
+    "#a0533a"
+   ],
+   [
+    "olive",
+    "#6f7042"
+   ],
+   [
+    "cream",
+    "#e6d9ba"
+   ]
+  ],
+  "kit": "a chest-high wooden apple-picking pole with a blunt iron hook and a small cloth catching bag at its end",
+  "variant": "apple-picking hook",
+  "work": "Nature: tends the apple trees and brings in the fruit in the orchard",
+  "disposition": "Defiant",
+  "before": "The owner of a large family apple orchard",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A broad, rough dark iron collar is joined by a taut chain down her front to heavy iron manacles, one on each wrist, and iron fetters on both ankles over her boots are linked by a short chain.",
+  "jobPiece": "an apple-picking hook",
+  "keepsake": ""
+ }
+]

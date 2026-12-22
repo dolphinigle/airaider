@@ -1,0 +1,237 @@
+[
+ {
+  "id": "thrall-melee-2",
+  "name": "Elf legion-swordswoman thrall",
+  "twist": "A disciplined elf legion swordswoman who holds her ground and salutes every honest opponent.",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "banded legion cuirass over a short tunic",
+   "clothes": "a battered cuirass of overlapping bronze bands, dented and dulled, fastened with mended dark hide straps over a short faded-red sleeveless tunic; one layered bronze shoulder guard on the right shoulder, the left arm bare; a skirt of scuffed dark hide strips to mid-thigh over the faded-red tunic hem, with thighs bare; worn dark hide sandals strapped to the knee",
+   "palette": [
+    [
+     "battered bronze",
+     "#9a7544"
+    ],
+    [
+     "faded red",
+     "#994740"
+    ],
+    [
+     "dark hide",
+     "#50392c"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "banded legion cuirass over a short tunic",
+   "clothes": "a battered cuirass of overlapping bronze bands, dented and dulled, fastened with mended dark hide straps over a short faded-red sleeveless tunic; one layered bronze shoulder guard on the right shoulder, the left arm bare; a skirt of scuffed dark hide strips to mid-thigh over the faded-red tunic hem, with thighs bare; worn dark hide sandals strapped to the knee",
+   "palette": [
+    [
+     "battered bronze",
+     "#9a7544"
+    ],
+    [
+     "faded red",
+     "#994740"
+    ],
+    [
+     "dark hide",
+     "#50392c"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "thrall-ranged-3",
+  "name": "Elf stage-beauty thrall",
+  "twist": "A famous elf stage beauty who became an arena archer and still longs for her theatre.",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "half-breastplate over stage silks",
+   "clothes": "a tarnished gilt half-breastplate with scuffed scrollwork, fitted over a faded azure silk stage dress with a mended, uneven knee-length skirt slit to mid-thigh, a frayed pale pink silk sash, ornate dented gilt arm guards, worn azure lace-up sandals, shoulders and one thigh showing",
+   "palette": [
+    [
+     "tarnished gilt",
+     "#b79549"
+    ],
+    [
+     "faded azure",
+     "#5e8fb5"
+    ],
+    [
+     "pale pink",
+     "#e2bdb7"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "half-breastplate over stage silks",
+   "clothes": "a tarnished gilt half-breastplate with scuffed scrollwork, fitted over a faded azure silk stage dress with a mended, uneven knee-length skirt slit to mid-thigh, a frayed pale pink silk sash, ornate dented gilt arm guards, worn azure lace-up sandals, shoulders and one thigh showing",
+   "palette": [
+    [
+     "tarnished gilt",
+     "#b79549"
+    ],
+    [
+     "faded azure",
+     "#5e8fb5"
+    ],
+    [
+     "pale pink",
+     "#e2bdb7"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "thrall-intimidation-3",
+  "name": "Elf rebel-general thrall",
+  "twist": "A fearless elf rebel general who protects the weaker captives and makes the guards lower their eyes.",
+  "job": "Intimidation (top skill of a thrall)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "breastplate over a padded tunic",
+   "clothes": "a dented breastplate of verdigris-green bronze with scraped dented-steel edging, strapped over a sleeveless verdigris padded tunic, its quilting torn and its ragged hem ending at mid-thigh; snug dented-steel-grey breeches to the knee, one battered steel greave on her left shin, worn flat hide boots, her arms bare; a faded scarlet sash tied round her waist",
+   "palette": [
+    [
+     "verdigris",
+     "#5f8576"
+    ],
+    [
+     "dented steel",
+     "#898c8e"
+    ],
+    [
+     "faded scarlet",
+     "#a23f3b"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate: a fallen knight's battered plate",
+   "clothes": "a fallen knight's full plate of dented, scratched steel edged in verdigris-green bronze: a closed breastplate shaped to her bust and waist, layered steel plates over the belly and hips, a ridged shoulder plate on the right and the left one gone, showing a torn verdigris padded sleeve; plated upper arms, elbows and forearms, one gauntlet missing; plated thighs, knees and shins with rust in the joints, the left thigh plate lost over patched verdigris breeches, and scuffed steel-plated shoes; a frayed faded-scarlet sash tied round her waist, her neck and head bare",
+   "palette": [
+    [
+     "dented steel",
+     "#898c8e"
+    ],
+    [
+     "verdigris",
+     "#5f8576"
+    ],
+    [
+     "faded scarlet",
+     "#a23f3b"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "thrall-survival-5",
+  "name": "Elf boar-hunter thrall",
+  "twist": "A fiery elf boar hunter who curses her captors loudly and tracks game better than anyone.",
+  "job": "Survival (top skill of a thrall)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skintight",
+   "clothingSubtype": "tight laced hides",
+   "clothes": "a scuffed sleeveless rust-coloured hide jerkin, faded and scratched by brambles, laced tight with dark moss cord from the waist to the throat and fitted to every line, tight dark moss hide breeches ending at mid-thigh, worn through at one knee-high edge and patched, a narrow cracked rust hide belt, scuffed dark moss hide boots to the knee; arms and the tops of her thighs bare",
+   "palette": [
+    [
+     "faded rust",
+     "#a35a3c"
+    ],
+    [
+     "dark moss",
+     "#4f5a3e"
+    ],
+    [
+     "tusk ivory",
+     "#e2d6b8"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "hooded ranger leathers",
+   "clothes": "a sleeveless ranger's armour coat of thick, layered rust-coloured hide, scratched by brambles and gouged by tusks, fitted to her bust and waist and buckled shut from collarbone to hip with four dark moss straps, one buckle replaced by a knotted cord; overlapping hide plates on the right shoulder, the left ones torn away; a frayed dark moss cloth hood lying back on her shoulders; a short split skirt of stiff rust hide panels with tusk-ivory stitching over snug dark moss shorts, and scuffed dark moss hide boots to just above the knee; arms and upper thighs bare",
+   "palette": [
+    [
+     "faded rust",
+     "#a35a3c"
+    ],
+    [
+     "dark moss",
+     "#4f5a3e"
+    ],
+    [
+     "tusk ivory",
+     "#e2d6b8"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "thrall-melee-4",
+  "name": "Elf sword-dancer thrall",
+  "twist": "A radiant elf sword dancer who plays to the highest seats and makes every fight a show.",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "revealing",
+   "clothingSubtype": "gown with a cut-out midriff and slits",
+   "clothes": "a frayed soft-white arena gown with a fitted, boned bodice edged in faded gold embroidery, the midriff cut open in a wide diamond; a flowing soft-white skirt split to mid-thigh on both sides over short white under-breeches, its gold hem worn and trailing threads; a faded peacock-blue sash tied at one hip; bare arms and scuffed faded-gold dancing sandals",
+   "palette": [
+    [
+     "faded gold",
+     "#cfac55"
+    ],
+    [
+     "soft white",
+     "#ece5d6"
+    ],
+    [
+     "peacock blue",
+     "#35768a"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "boiled-leather cuirass: arena show armour",
+   "clothes": "a hard boiled-hide cuirass whitened for the arena, cracked and scuffed brown at the edges, moulded to her bust and narrow waist and buckled shut down both sides, with a small cleavage opening at the neckline and tooled feather patterns in flaking faded gold; one curved white hide shoulder guard on the left, the right one missing and its strap hanging loose; a short flared skirt of scalloped white hide plates, two of them lost, over a frayed peacock-blue pleated underskirt to mid-thigh; opaque soft-white stockings, one torn at the knee, under gold-edged hide shin guards, and scuffed faded-gold dancing sandals; arms and upper thighs bare",
+   "palette": [
+    [
+     "soft white",
+     "#ece5d6"
+    ],
+    [
+     "faded gold",
+     "#cfac55"
+    ],
+    [
+     "peacock blue",
+     "#35768a"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ }
+]

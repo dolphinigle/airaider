@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-1",
+  "name": "Elf high-fashion dressmaker",
+  "archetypeFamily": "gyaru",
+  "twist": "A chatty, fashionable elf who makes daring dresses and shares all the latest gossip.",
+  "personality": "chatty, stylish, confident, generous",
+  "expression": "a bright, glossy-lipped grin with one brow raised",
+  "face": "an adult elf face with long pointed ears hung with gold hoops, bronzed golden skin, high cheekbones, full glossy pink lips, bleached blonde curls falling thick to the waist, bright pink eyes with long dark lashes",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a clear waist, wide hips and soft strong thighs, bronzed golden skin all over",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "dress with side cutouts",
+  "clothes": "hot pink off-shoulder dress of fitted satin, knee-length with a slit to mid-thigh, oval cutouts down both sides laced with gold cord, a wide white ruffle along the neckline, a leopard-spotted gold sash, stacks of gold bangles on both wrists, white heeled ankle boots",
+  "palette": [
+   [
+    "hot pink",
+    "#ff4f9a"
+   ],
+   [
+    "leopard gold",
+    "#d9a441"
+   ],
+   [
+    "white",
+    "#ffffff"
+   ]
+  ],
+  "kit": "gilded dressmaking shears and a plain ribbon measuring tape",
+  "variant": "gilded dressmaking shears",
+  "work": "Tailoring: designs, cuts and fits gowns in the tailor's shop"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-2",
+  "name": "Elf devoted lacemaker",
+  "archetypeFamily": "yandere",
+  "twist": "A devoted elf who makes exquisite lace for one beloved person and watches them jealously.",
+  "personality": "devoted, jealous, patient, intense",
+  "expression": "a sweet, small smile under a fixed, unblinking stare",
+  "face": "an adult elf face with long slim pointed ears, very fair porcelain skin, a narrow jaw, a fine straight nose, a faint blush under the eyes, dusky pink hair falling perfectly straight to the hips with a centre parting, fixed crimson eyes",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, slim arms and fine long fingers, very fair skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "lacemaker's dress",
+  "clothes": "ankle-length black wool lacemaker's dress with a high closed collar, long straight sleeves and a full pleated skirt, deep white lace cuffs, a blush pink lace-edged apron, a blood red ribbon tied at the throat, black buttoned boots",
+  "palette": [
+   [
+    "blush",
+    "#f2c4cc"
+   ],
+   [
+    "black",
+    "#17151a"
+   ],
+   [
+    "blood red",
+    "#a10f22"
+   ]
+  ],
+  "kit": "a round lace pillow with a half-finished strip of lace, dark wooden bobbins wound with red thread",
+  "variant": "lace pillow and bobbins",
+  "work": "Tailoring: makes bobbin lace for collars, cuffs and veils in the tailor's shop"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-3",
+  "name": "Elf cloak-maker",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A dramatic elf dressmaker who sews dark cloaks and swears each one carries a mighty curse.",
+  "personality": "theatrical, proud, diligent, secretly kind",
+  "expression": "a grand, self-satisfied smile with narrowed eyes, as if sharing a dark secret",
+  "face": "a poised adult elf face with fair, faintly rosy skin, long pointed ears with small black lace bows at the base, a softly pointed chin, a small upturned nose, thick straight dark brows and soft dusty rose lips; jet-black hair in a glossy hime cut with blunt brow-length bangs, long straight sidelocks cut sharp at the jaw and the back falling straight past the shoulder blades; bright crimson eyes with long lashes",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, smooth fair skin on her slim neck and hands",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced velvet bodice with a narrow fitted skirt",
+  "clothes": "a midnight-green velvet bodice laced tight up the front with dusty rose cord, long close sleeves ending in deep black lace cuffs, a tall standing ruffled collar of black lace framing the throat, a narrow ankle-length midnight-green skirt fitted close down the hips and legs with one side slit to mid-thigh, plain dusty rose ribbon tapes looped loosely round her neck and one wrist, black heeled lace-up ankle boots",
+  "palette": [
+   [
+    "midnight green",
+    "#13362e"
+   ],
+   [
+    "dusty rose",
+    "#c78a92"
+   ],
+   [
+    "black lace",
+    "#18151a"
+   ]
+  ],
+  "kit": "a pair of oversized black-iron tailor's shears with dusty rose handles, and a round dusty rose pin cushion strapped to her wrist",
+  "variant": "tailor's shears",
+  "work": "Tailoring: cuts and sews dark cloaks in the loom room"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-4",
+  "name": "Elf blanket weaver",
+  "archetypeFamily": "sweetheart",
+  "twist": "A kind elf weaver who puts patience and good wishes into every blanket she makes.",
+  "personality": "kind, patient, gentle, steadfast",
+  "expression": "a soft, warm smile with relaxed eyes",
+  "face": "an adult elf face with long pointed ears tipped slightly downward, warm golden skin, a smooth oval shape, a gentle rounded nose, light golden hair in two long loose braids with fine strands free at the temples, soft lilac eyes",
+  "body": "slender",
+  "bodyText": "tall and slim with long legs, a narrow waist, a smooth bare back and lightly muscled weaver's arms, golden skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "handwoven dress with an open-weave midriff",
+  "clothes": "a sleeveless handwoven lilac wool dress with a low square neckline, its whole midriff an open ladder weave of wide lilac bands with golden skin showing between them; a straight skirt striped at the border in spring green and pearl, ending in a long knotted fringe at the shins; a narrow pearl blanket shawl with spring green edges looped through both bare arms, and flat pearl cloth slippers",
+  "palette": [
+   [
+    "lilac",
+    "#cdb5e3"
+   ],
+   [
+    "spring green",
+    "#bfe0a4"
+   ],
+   [
+    "pearl",
+    "#f5f3ee"
+   ]
+  ],
+  "kit": "a smooth wooden weaving shuttle wound with spring green thread",
+  "variant": "weaving shuttle",
+  "work": "Tailoring: weaves blankets and warm cloth at the loom"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-5",
+  "name": "Elf corset maker",
+  "archetypeFamily": "lusty",
+  "twist": "A merry, lusty elf corset maker who praises every body she laces and blushes with delight.",
+  "personality": "merry, lusty, frank, admiring",
+  "expression": "deeply flushed cheeks, a parted-lip smile and a heavy-lidded, admiring gaze",
+  "face": "a ripe adult elf face with long pointed ears pink at the tips, fair skin with deeply flushed cheeks, a soft rounded jaw, full wine-red lips, burgundy hair in a tumbling half-up style with loose waves around the neck, heavy-lidded warm brown eyes",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and full strong thighs, fair skin flushed pink over the shoulders",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced corset and fitted breeches",
+  "clothes": "fuchsia satin corset laced tight down the front with copper cord and edged in champagne lace, separate champagne silk sleeves laced from wrist to upper arm, bare shoulders, warm copper silk breeches fitted close to the knee, champagne stockings and fuchsia heeled slippers",
+  "palette": [
+   [
+    "fuchsia",
+    "#c21a86"
+   ],
+   [
+    "warm copper",
+    "#c8743c"
+   ],
+   [
+    "champagne",
+    "#efd9b0"
+   ]
+  ],
+  "kit": "a copper lacing hook and a small bundle of carved wooden corset busks",
+  "variant": "lacing hook and busks",
+  "work": "Tailoring: sews, bones and fits corsets in the tailor's shop"
+ }
+]

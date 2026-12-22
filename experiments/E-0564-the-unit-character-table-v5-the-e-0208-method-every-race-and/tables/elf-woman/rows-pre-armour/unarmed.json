@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-1",
+  "name": "Elf hot-blooded boxer",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A hot-blooded elf boxer who loves a fair fight and gets up every single time.",
+  "personality": "passionate, brave, honest, stubborn",
+  "expression": "a fierce, eager grin with blazing eyes",
+  "face": "an adult elf face with bronzed skin, long pointed ears, high cheekbones, a strong straight nose and a firm jaw; short flame-orange hair, choppy and swept up over an amber cloth headband; thick orange brows and blazing red eyes",
+  "body": "athletic",
+  "bodyText": "toned, sporty build with firm round shoulders, defined arms, a flat muscled stomach and strong thighs; bronzed skin all over",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "two-piece, chest wrap with boxing trunks",
+  "clothes": "a firm fire-red cotton chest wrap wound in broad flat bands with amber edging, short loose fire-red boxer's trunks with deep teal side stripes and a wide amber laced waistband, deep teal leather wraps from knuckles to mid-forearm, and low soft deep teal leather boots with amber laces; shoulders, midriff and legs bare",
+  "palette": [
+   [
+    "fire red",
+    "#f2301f"
+   ],
+   [
+    "amber",
+    "#f5a83a"
+   ],
+   [
+    "deep teal",
+    "#0f6b6b"
+   ]
+  ],
+  "kit": "bare-knuckle fists bound in thick deep teal leather wraps, no other weapon",
+  "variant": "leather-wrapped fists",
+  "work": "Athletics: chops firewood and stacks the logs in the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-2",
+  "name": "Elf elegant grappling wrestler",
+  "archetypeFamily": "onee-san",
+  "twist": "A serene, teasing elf wrestler who pins her opponents gently and asks if they are comfortable.",
+  "personality": "serene, teasing, caring, confident",
+  "expression": "a soft, knowing smile with relaxed eyes",
+  "face": "a mature adult elf face with fair skin, long pointed ears with small gold hoops, high cheekbones, a slim nose and full lips; long dark-pink hair in a loose thick braid over one shoulder, soft strands framing the cheeks; gently drooping, smiling teal eyes",
+  "body": "voluptuous",
+  "bodyText": "tall, full-figured build with a very full bust, a clear waist, wide hips and soft, strong thighs; smooth fair skin, with quiet strength in the shoulders and arms",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "high-cut laced leotard with stockings",
+  "clothes": "a close-fitting sleeveless wrestling leotard of sturdy orchid-pink cotton, cut high at the legs and laced up both sides with gold cord over deep teal panels, a broad gold-buckled deep teal leather belt, thick opaque deep teal stockings to the upper thigh, and flat orchid-pink laced wrestling boots; arms, shoulders and a band of upper thigh bare",
+  "palette": [
+   [
+    "orchid pink",
+    "#d77bb8"
+   ],
+   [
+    "deep teal",
+    "#125a63"
+   ],
+   [
+    "gold",
+    "#e5bd56"
+   ]
+  ],
+  "kit": "bare hands trained for joint locks and holds, no other weapon",
+  "variant": "joint-lock grappling",
+  "work": "Doctor: eases sore backs and sets stiff joints in the bathhouse"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-3",
+  "name": "Elf shy temple palm fighter",
+  "archetypeFamily": "dandere",
+  "twist": "A timid elf temple fighter whose quiet palm strikes are far stronger than her voice.",
+  "personality": "shy, gentle, disciplined, sincere",
+  "expression": "a bashful, lowered gaze with a faint blush and a small smile",
+  "face": "a delicate adult elf face with light tan skin, long pointed ears, high cheekbones, a narrow chin and a small soft mouth; soft chestnut-brown hair in a long low tail tied with a maroon cord, loose wispy bangs over the brow; long-lashed, bashful dark brown eyes",
+  "body": "slender",
+  "bodyText": "slim, willowy build with long legs, a narrow waist, light muscle and graceful, strong hands; light tan skin",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "temple fighter's uniform",
+  "clothes": "a loose temple-saffron cotton tunic crossed over at the front and falling to mid-thigh, with a maroon collar band and wide elbow-length sleeves over a soft grey long-sleeved undershirt, a broad maroon cloth belt knotted at one side, loose soft grey trousers bound at the ankles with maroon cloth strips, and flat black cloth shoes; only the hands, neck and face show",
+  "palette": [
+   [
+    "temple saffron",
+    "#f0a63c"
+   ],
+   [
+    "soft grey",
+    "#b9b7b0"
+   ],
+   [
+    "maroon",
+    "#7a2a2e"
+   ]
+  ],
+  "kit": "bare open hands trained for palm strikes, no other weapon",
+  "variant": "open-palm strikes",
+  "work": "Cooking: kneads dough and steams buns for the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-4",
+  "name": "Elf tattooed street boss",
+  "archetypeFamily": "delinquent",
+  "twist": "A swaggering elf street boss who fights with kicks and keeps her word to her gang.",
+  "personality": "bold, cocky, loyal, tough",
+  "expression": "a crooked, daring smirk with one brow raised",
+  "face": "a striking adult elf face with fair skin, long pointed ears with stacked gold rings, sharp high cheekbones, a straight nose and full lips painted peony pink; black hair with bold gold streaks, pinned up loosely with a plain wooden hairpin, long strands falling at the neck; narrow, bold amber eyes",
+  "body": "curvy",
+  "bodyText": "hourglass build with a full bust, a clear waist, round hips and long, powerful kicking legs; fair skin, with a tattoo of peony-pink flowers and ink-teal waves covering the right arm, right shoulder and upper back",
+  "mark": "tattoo: peonies and waves over her right arm and back",
+  "heightCm": 175,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder robe with a bare back and side slits",
+  "clothes": "an ink-teal cotton robe with a cream lining and a peony-pink flower print along the hem, worn off the right shoulder to bare the tattooed arm and upper back, the left sleeve long and wide; a firm cream cloth chest wrap beneath, a broad peony-pink sash at the waist, the skirt slit to mid-thigh on both sides over fitted ink-teal shorts, and black-strapped wooden clogs with iron heels; lower legs bare",
+  "palette": [
+   [
+    "ink teal",
+    "#155e6b"
+   ],
+   [
+    "peony",
+    "#ee5f86"
+   ],
+   [
+    "cream",
+    "#f6ecd6"
+   ]
+  ],
+  "kit": "heavy wooden clogs with iron heels for high kicks, no other weapon",
+  "variant": "iron-heeled kicks",
+  "work": "Intimidation: toughens new fighters as a trainer in the Training Pit"
+ }
+]

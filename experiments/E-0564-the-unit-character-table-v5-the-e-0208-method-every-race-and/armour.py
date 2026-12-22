@@ -22,14 +22,14 @@ def main():
     R = U.rows(); K = [x for x in R if x['kind'] == KIND and x['clothingFamily']]; by = {x['id']: x for x in K}; keep = drawn() & set(by)
     arm = [x for x in K if x['clothingFamily'].startswith('armored')]; end = round(len(arm) * FACTOR); add = end - len(arm); heavy = round(end * 2 / 3)
     take = U.counts(Counter(x['clothingFamily'] for x in K if x not in arm), add)
-    line = lambda x: f'{x["id"]}{" [KEEP]" if x["id"] in keep else ""} | {x["name"]} | {x["twist"]} | {x["body"]}, bulge {x["bulge"]} | {x["clothingFamily"]}: {x["clothingSubtype"]} | {x["clothes"]} | carries {x["kit"]} | colours {", ".join(a + " " + b for a, b in x["palette"])}' + (f' | restraint: {x["restraint"]}' if x.get('restraint') else '')
+    line = lambda x: f'{x["id"]}{" [KEEP]" if x["id"] in keep else ""} | {x["name"]} | {x["twist"]} | {x["body"]}{", bulge " + x["bulge"] if x.get("bulge") else ""} | {x["clothingFamily"]}: {x["clothingSubtype"]} | {x["clothes"]} | carries {x["kit"]} | colours {", ".join(a + " " + b for a, b in x["palette"])}' + (f' | restraint: {x["restraint"]}' if x.get('restraint') else '')
     msg = (f'THE TABLE IS WRITTEN. The designer wants more armour in it, more like the classic armour of fantasy RPGs. These are {"the mercenaries" if KIND == "merc" else "the thralls in worn-out clothes (the ones in rags stay as they are)"}, one a line:\n' + '\n'.join(map(line, K))
         + f'\n\nARMOUR IS NOW TWO CLOTHING FAMILIES.\n"{HEAVY}": metal armour is the outfit: full plate, mail (a hauberk with a surcoat or tabard), scale, lamellar, brigandine, half-plate, breastplate.\n"{LIGHT}": leather or padded armour is the outfit: studded leather, a boiled-leather cuirass, hooded ranger leathers, a padded gambeson or arming jack.\nBarbarian hide, fur and bone is not armour.\n\nDO THIS:\n'
         f'1. Label each of the {len(arm)} looks now in "armored" as "{HEAVY}" or "{LIGHT}", its clothes unchanged. One that is only hide, fur and bone gets the other family it fits best.\n'
         f'2. Choose {add} people who are not in armour and give each a new outfit that is armour. Choose the ones whose person and trade suit it best; any job can have one. Take about this many from each family, so the others shrink evenly: {U.say(take)}. With these the table ends at about {heavy} heavy and {end - heavy} light. The new heavy ones are full plate and mail first, then scale, lamellar and brigandine, with no new breastplates; full plate covers arms and legs too.\n'
         + (f'3. Choose about {REWRITE} of the breastplate and half-plate looks and write them again as full plate or mail.\n' if KIND == 'merc' else '3. Choose one of the breastplate or half-plate looks and write it again as battered full plate, a fallen knight\'s, arms and legs too, with a piece or two gone.\n')
         + 'Leave everyone marked [KEEP] as they are, apart from the label. A job has at most two looks in one family.\n\n'
-        'THE NEW OUTFITS: plain, recognisable armour, each a different make, cut and silhouette from every other in the table. The face stays bare: a helmet is carried or left out. Armour must read as armour at the first look: metal or leather covers the chest and the belly, buckled shut, never an open coat or jacket over a bare chest. It can still show him off: moulded to the body, sleeveless, bare thick arms, bare thighs, a small opening at the collar. '
+        'THE NEW OUTFITS: plain, recognisable armour, each a different make, cut and silhouette from every other in the table. The face stays bare: a helmet is carried or left out. Armour must read as armour at the first look: metal or leather covers the chest and the belly, buckled shut, never an open coat or jacket over a bare chest. It can still show him off: ' + ('moulded to the body, sleeveless, bare thick arms, bare thighs, a small opening at the collar' if U.GEN == 'man' else 'shaped to her bust and waist, bare shoulders, a small cleavage opening, bare thighs between a short armour skirt and tall boots, stockings; some wholly covered') + '. '
         + ('It is old armour from the life before: dented, torn, rusted, pieces gone, and the restraint still sits where its words say. ' if KIND == 'thrall' else '')
         + 'Keep the person, body, bulge, what he carries, and the colour scheme; one colour may become the metal or leather. Write clothes in the same plain manner and length as the rest. Nothing hangs over the lower garment of a large bulge.\n\n'
         f'Plan it side by side, then reply with one JSON object per person, each on ONE line. For step 1: {{"id", "clothingFamily"}}. For steps 2 and 3: {{"id", "clothingFamily", "clothingSubtype", "clothes", "palette": [["name", "#hex"], ...]}}, and "lowerGarment" for a large bulge (the lower garment\'s words exactly as in "clothes").')
@@ -44,7 +44,7 @@ def main():
     for x in r:
         o = by[x['id']]; b = {k: o.get(k) for k in ('clothingFamily', 'clothingSubtype', 'clothes', 'palette', 'lowerGarment')}
         o.update({k: x[k] for k in b if x.get(k) and (k in o)}); log.append({'id': x['id'], 'name': o['name'], 'twist': o['twist'], 'job': o['job'], 'rewritten': bool(x.get('clothes')), 'before': b, 'after': {k: o.get(k) for k in b}})
-    U.save(R); json.dump(log, open(out, 'w'), indent=1, ensure_ascii=False)
+    U.save([x for x in R if x['kind'] == KIND]); json.dump(log, open(out, 'w'), indent=1, ensure_ascii=False)
     new = [x for x in log if x['rewritten']]; was = Counter(x['before']['clothingFamily'] for x in new)
     print('asked:', add, 'new, end', heavy, 'heavy', end - heavy, 'light, take', take); print('rewritten', len(new), 'taken from', dict(was)); print('now', dict(Counter(x['clothingFamily'] for x in K)))
     for x in new: print(x['id'], '|', x['before']['clothingFamily'], '->', x['after']['clothingFamily'], '|', x['after']['clothingSubtype'], '|', x['after']['clothes'])
@@ -52,6 +52,6 @@ def main():
         if n > 2: print('  three alike', g)
     for x in new:
         y = by[x['id']]
-        if y['bulge'] == 'large' and (y.get('lowerGarment') or '#') not in y['clothes']: print('  lowerGarment not in clothes', y['id'])
+        if y.get('bulge') == 'large' and (y.get('lowerGarment') or '#') not in y['clothes']: print('  lowerGarment not in clothes', y['id'])
     print('schemes under 35:', U.tooNear(U.rows('merc')))
 if __name__ == '__main__': main()

@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-1",
+  "name": "Elf wildwood pixie-caller",
+  "archetypeFamily": "free spirit",
+  "twist": "A wild-hearted elf who follows the fair folk through the woods and answers to no court.",
+  "personality": "free, curious, fearless, playful, stubborn",
+  "expression": "a bright, daring open smile",
+  "face": "an adult elf face with long pointed ears, golden skin freckled across the nose and cheeks, high cheekbones, a wide mouth and a straight fine nose; grass-blonde hair worn long and loose to the waist with several tiny braids running through it; large spring-green eyes under light, straight brows",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle, freckled golden skin on her shoulders, stomach and thighs",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with a short skirt",
+  "clothes": "a thick, closely woven ivy-green cropped top of overlapping leaves tied behind the neck and back, a short wrap skirt of layered foxglove-purple petals with pale honey edges over fitted ivy-green shorts, a braided vine belt, a leaf cuff on one upper arm, pale honey cord wound round both ankles, bare midriff, bare legs and bare feet",
+  "palette": [
+   [
+    "ivy",
+    "#3d8b40"
+   ],
+   [
+    "foxglove",
+    "#c46bc9"
+   ],
+   [
+    "pale honey",
+    "#f8dd8d"
+   ]
+  ],
+  "kit": "a swarm of small dancing pixie lights in honey gold and foxglove purple, and a hollow acorn charm on a cord that calls them",
+  "variant": "pixie light swarm",
+  "work": "Survival: gathers wild herbs, mushrooms and berries for the camp"
+ },
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-2",
+  "name": "Elf moth-spirit keeper",
+  "archetypeFamily": "sweetheart",
+  "twist": "A loving elf who leaves milk for the fairies and is guarded by them in return.",
+  "personality": "loving, gentle, patient, loyal, quietly brave",
+  "expression": "a soft, tender smile",
+  "face": "a gentle adult elf face with long pointed ears, fair skin with a warm tint in the cheeks, a soft oval jaw, high cheekbones and full lips; soft brown hair in a thick crown braid woven with small white and fern-green flowers, a few loose strands at the temples; warm pink-brown eyes with long lashes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, smooth fair skin on her shoulders and back",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "gown with a bare back",
+  "clothes": "a long moth-cream gown with a structured, boned bodice that leaves the shoulders bare and the back open to the waist, wide detached sleeves shaped like folded moth wings and patterned with twilight-blue eyespots, a twilight-blue sash at the waist, an opaque flowing skirt with a soft fern-green embroidered hem, flat cream slippers",
+  "palette": [
+   [
+    "moth cream",
+    "#f1e4c8"
+   ],
+   [
+    "twilight blue",
+    "#4f5fb0"
+   ],
+   [
+    "soft fern",
+    "#8fbf7a"
+   ]
+  ],
+  "kit": "several hand-sized glowing moth spirits with pale cream and blue wings, and a small wooden milk bowl that she sets out for them",
+  "variant": "moth spirits",
+  "work": "Animal Handling: milks the goats and cows and feeds the newborn calves"
+ },
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-3",
+  "name": "Elf fairy-court favourite",
+  "archetypeFamily": "brat",
+  "twist": "A pampered elf favourite of the fairy court who expects her wishes to be granted immediately.",
+  "personality": "spoiled, smug, sharp-tongued, confident, charming",
+  "expression": "a smug half-smile with one raised brow",
+  "face": "an elegant adult elf face with long pointed ears and small pearl earrings, smooth fair skin, sculpted high cheekbones, a slim pointed chin and glossy pink lips; lilac hair in large heavy ringlets falling past the shoulders, tied back at each side with a sugar-pink bow; demanding sky-blue eyes with sharp upturned corners",
+  "body": "slender",
+  "bodyText": "tall and slim with a long neck, a narrow waist, long legs and light muscle, smooth fair skin",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "court gown with a cape",
+  "clothes": "a butterfly-blue satin court gown with a high frilled collar, a covered buttoned bodice and large puffed sleeves, a full ankle-length skirt in puffed layers of blue and sugar pink, a wide sugar-pink butterfly-shaped bow at the back of the waist, a short pale-lime cape with scalloped wing-like edges, white gloves and heeled blue court shoes",
+  "palette": [
+   [
+    "butterfly blue",
+    "#4aa8ff"
+   ],
+   [
+    "sugar pink",
+    "#ffc4e1"
+   ],
+   [
+    "pale lime",
+    "#dcf2a0"
+   ]
+  ],
+  "kit": "a slim silver glamour wand topped with a blue crystal butterfly that sheds glittering pink dust",
+  "variant": "butterfly glamour wand",
+  "work": "Negotiation: bargains with merchants over silks, jewels and perfumes for the company's trade"
+ },
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-4",
+  "name": "Elf bramble-pact witch",
+  "archetypeFamily": "tsundere",
+  "twist": "A thorny elf with a bramble pact who defends her friends and denies any affection.",
+  "personality": "prickly, proud, protective, easily flustered, loyal",
+  "expression": "a sharp frown over a faint blush",
+  "face": "a striking adult elf face with long pointed ears, fair skin with freckles and a faint blush across the cheeks, a firm jaw, a short straight nose and full lips pressed together; dark red hair in a thick high tail pinned with long black thorns, with side-swept bangs; flustered deep-green eyes under strong arched brows",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a cinched waist, round hips and firm thighs, fair skin freckled over the shoulders and arms",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "corset with a tight skirt",
+  "clothes": "a strapless bramble-green brocade corset with raised rose-vine embroidery, laced firmly up the front with briar-red cord, a tight briar-red wool skirt to mid-thigh over dark green shorts, opaque blossom-white stockings patterned with climbing green thorns, a bramble-green choker with one red rose, fingerless green gloves to the elbow, laced dark green ankle boots, bare shoulders",
+  "palette": [
+   [
+    "bramble green",
+    "#27452b"
+   ],
+   [
+    "briar red",
+    "#c92c48"
+   ],
+   [
+    "blossom white",
+    "#fbeff1"
+   ]
+  ],
+  "kit": "living briar vines with red roses and white blossoms that coil from a thorned wooden bracelet on her wrist",
+  "variant": "living briar vines",
+  "work": "Nature: prunes the berry canes and lays the thorn hedges round the farm"
+ }
+]

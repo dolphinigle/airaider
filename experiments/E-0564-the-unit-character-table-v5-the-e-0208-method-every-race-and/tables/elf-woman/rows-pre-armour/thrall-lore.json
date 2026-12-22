@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-1",
+  "name": "Elf bookshop-helper thrall",
+  "archetypeFamily": "airhead",
+  "twist": "A dreamy elf bookshop helper who dusts the shelves and is perfectly happy where she is.",
+  "personality": "dreamy, content, gentle, forgetful",
+  "expression": "a soft, faraway smile with lips slightly parted",
+  "face": "an ageless adult elf face with long pointed ears, fair skin with a light pink flush, high soft cheekbones, a small straight nose and full lips, large drowsy mint-green eyes under pale lashes, bubblegum-pink hair in loose airy waves to the middle of her back, parted off-centre",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, smooth fair skin on her shoulders, arms and legs",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a soft-beige worn cotton shift with a low scooped neckline showing cleavage, frayed cap sleeves and a loose knee-length skirt with two faded-mint patches near the hem, a wide dusty-pink ribbon belt drooping in a limp bow at one side, bare calves and bare feet",
+  "palette": [
+   [
+    "soft beige",
+    "#d2bf9f"
+   ],
+   [
+    "dusty pink",
+    "#bd8f8e"
+   ],
+   [
+    "faded mint",
+    "#8dab97"
+   ]
+  ],
+  "kit": "a large fluffy feather duster with a plain wooden handle",
+  "variant": "feather duster",
+  "work": "Lore: curator's helper, dusting and shelving the books in the library",
+  "disposition": "Content in slavery",
+  "before": "A helper in a quiet town bookshop",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a fluffy feather duster",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-2",
+  "name": "Elf head-librarian thrall",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A precise elf head librarian who returns every book to its place and corrects every mistake.",
+  "personality": "precise, strict, composed, dutiful",
+  "expression": "a cool, level look with one brow slightly raised",
+  "face": "a refined mature elf face with long pointed ears, fair skin, sharp high cheekbones, a narrow high-bridged nose, thin arched brows and firm rose-brown lips, narrow jade-green eyes, dark brown hair in a smooth tight French twist held by a dull jade hairpin",
+  "body": "slender",
+  "bodyText": "tall and willowy with a long neck, long legs, a narrow waist and light muscle, smooth fair skin",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted librarian's jacket",
+  "clothes": "a faded umber wool library jacket closely tailored to the waist, with a high standing collar, a single row of worn wooden buttons, parchment piping and neatly darned elbows, over a narrow matching ankle-length skirt with a short back slit and a thin parchment hem band, scuffed dark-brown hide ankle boots",
+  "palette": [
+   [
+    "umber",
+    "#664c3a"
+   ],
+   [
+    "parchment",
+    "#e3d4ae"
+   ],
+   [
+    "dull jade",
+    "#5d8571"
+   ]
+  ],
+  "kit": "a neat stack of four old cloth-bound books with plain blank spines",
+  "variant": "stacked books",
+  "work": "Lore: curator, sorting, shelving and checking the library's books",
+  "disposition": "Perfectly trained",
+  "before": "The head librarian of a great elven library",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a neat stack of cloth-bound books",
+  "keepsake": "a dull jade hairpin from her old library days"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-3",
+  "name": "Elf letter-writer thrall",
+  "archetypeFamily": "sweetheart",
+  "twist": "A tender elf letter writer who reads to the other captives and gives everyone kind words.",
+  "personality": "tender, devoted, patient, quietly strong",
+  "expression": "a warm, close-lipped smile with kind eyes",
+  "face": "a gentle adult elf face with long pointed ears, golden skin, high rounded cheekbones, a slim softly sloped nose and a wide warm mouth, soft blue eyes with long brown lashes, honey-brown hair in two loose thick braids falling over her shoulders to the waist, with wisps free at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a soft clear waist and round hips, warm golden skin on her neck and forearms",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a grey-rose wool tunic wrapped close to the body and gathered tight at the waist by a twisted linen sash, with a shallow V neckline, snug elbow-length sleeves with frayed cuffs, over a long linen skirt darned in ink-blue thread and worn ragged at the ankle, simple linen foot wraps",
+  "palette": [
+   [
+    "grey rose",
+    "#a98784"
+   ],
+   [
+    "linen",
+    "#d8ccb4"
+   ],
+   [
+    "ink blue",
+    "#465370"
+   ]
+  ],
+  "kit": "a small bundle of folded letters with plain blank outsides, tied with string",
+  "variant": "folded letters",
+  "work": "Lore: scribe, taking down and copying letters for the household",
+  "disposition": "Devoted",
+  "before": "A letter writer for villagers who could not write",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A single thin plain cord is tied loosely round her left wrist.",
+  "jobPiece": "a string-tied bundle of folded letters",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-4",
+  "name": "Elf royal-archivist thrall",
+  "archetypeFamily": "schemer",
+  "twist": "A clever elf royal archivist who knows which page could ruin whom and keeps it quiet.",
+  "personality": "clever, discreet, patient, calculating",
+  "expression": "a faint knowing smile with half-lowered eyes",
+  "face": "an elegant adult elf face with very long pointed ears, smooth ash-grey skin, steep high cheekbones, a slender aquiline nose and dark plum lips, bright almond-shaped turquoise eyes, smooth copper hair falling straight to the waist from a centre part, one side tucked behind her ear",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, even ash-grey skin on her shoulders and throat",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced corset bodice",
+  "clothes": "a faded-peacock silk corset bodice laced down the front with copper cord over an old-ivory silk lining, a square neckline baring her collarbones, separate skin-tight peacock sleeves from upper arm to wrist stained dark with ink at the cuffs, a slender peacock skirt laced closely down one side from hip to mid-thigh over an ivory underskirt, its hem rubbed threadbare, worn copper-brown hide slippers",
+  "palette": [
+   [
+    "faded peacock",
+    "#2f6e78"
+   ],
+   [
+    "old ivory",
+    "#ded1b5"
+   ],
+   [
+    "copper",
+    "#a66a43"
+   ]
+  ],
+  "kit": "a rolled parchment family chart of small ink portraits and branching lines, tied with copper cord",
+  "variant": "rolled family chart",
+  "work": "Lore: curator, keeping the archive's family records and seals in order",
+  "disposition": "Schemer",
+  "before": "A royal archivist who kept the court's secrets",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles close round both wrists, joined by a short chain, and a thin hammered iron collar sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a rolled parchment family chart",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-5",
+  "name": "Elf map-copier thrall",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A hard-working elf map copier who fills her pages neatly and always offers to do more.",
+  "personality": "diligent, eager, honest, cheerful",
+  "expression": "a bright, attentive look with an eager smile",
+  "face": "a lively adult elf face with long pointed ears, fair skin thickly freckled over the nose and high cheekbones, a slightly upturned nose, strong dark-red brows and a broad smile, bright hazel eyes, short curly maroon hair ending above the jaw, with a few curls over her forehead",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, freckled fair skin on her forearms, shoulders and calves",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a broad square poncho of acorn-brown sackcloth with a plain slit neck, falling in long points to the knee at the front and back and shorter over the arms, belted once with buff cord; under it a coarse ink-grey shirt with sleeves shoved up to the elbows and wide buff linen trousers with frayed hems rolled to just below the knee; bare calves and flat rope sandals",
+  "palette": [
+   [
+    "acorn",
+    "#8a6b4a"
+   ],
+   [
+    "ink grey",
+    "#555862"
+   ],
+   [
+    "buff",
+    "#d0ba8c"
+   ]
+  ],
+  "kit": "a rolled map of inked coastlines and mountains, with a grey goose-feather quill",
+  "variant": "map and quill",
+  "work": "Lore: scribe, copying maps for the household's records",
+  "disposition": "Earnest worker",
+  "before": "A map copier in a busy harbour chart house",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "One rough dark iron cuff is locked round her right ankle, with no chain on it.",
+  "jobPiece": "a rolled map and a goose-feather quill",
+  "keepsake": ""
+ }
+]

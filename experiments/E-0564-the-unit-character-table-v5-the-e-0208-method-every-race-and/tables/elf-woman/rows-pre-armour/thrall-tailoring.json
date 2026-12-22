@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-1",
+  "name": "Elf dye-maker thrall",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A reclusive elf dye maker who loves her colour vats and would happily never leave the workshop.",
+  "personality": "shy, absorbed, meticulous, quietly passionate, soft-spoken",
+  "expression": "a shy sideways glance over her spectacles, a faint blush, lips pressed together",
+  "face": "a delicate ageless adult elf face with long pointed ears, fair skin with a faint blush across the cheeks, a small straight nose, fine dark brows and soft pale lips; deep blue eyes behind small oval wire-rimmed spectacles; glossy black hair twisted into two messy buns high on the back of her head, with loose strands falling over her temples and nape",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle in the forearms, smooth fair skin, her fingertips stained deep indigo",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced corset over a clinging shirt with fitted breeches",
+  "clothes": "a worn faded-indigo canvas dyer's corset laced tight up the front with brass-eyeleted cord, rubbed pale and splashed at the edges, over a clinging long-sleeved madder-red linen shirt with a high neck and indigo-stained cuffs, tight faded-indigo breeches buttoned below the knee, mottled with madder stains and darned at the knees, dark wool stockings and scuffed brass-buckled shoes",
+  "palette": [
+   [
+    "faded indigo",
+    "#4b5d88"
+   ],
+   [
+    "stained madder",
+    "#a9584f"
+   ],
+   [
+    "brass",
+    "#b19352"
+   ]
+  ],
+  "kit": "a dripping skein of fresh indigo-dyed yarn",
+  "variant": "indigo yarn skein",
+  "work": "Tailoring: tends the indigo and madder vats and dyes yarn and cloth",
+  "disposition": "Shy",
+  "before": "A dye maker in a weavers' quarter workshop",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin hemp cord is knotted round her right wrist.",
+  "jobPiece": "a dripping skein of indigo yarn",
+  "keepsake": "a small brass thimble on a cord round her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-2",
+  "name": "Elf river-washerwoman thrall",
+  "archetypeFamily": "airhead",
+  "twist": "A cheerful elf washerwoman who splashes through the laundry and smiles at every soap bubble.",
+  "personality": "cheerful, carefree, trusting, easily distracted",
+  "expression": "a wide, sunny, open-mouthed smile",
+  "face": "a bright adult elf face with warm golden skin, long pointed ears that tilt slightly outward, rounded high cheekbones, a soft short nose and full lips; big sky-blue eyes; fluffy peach-coloured hair to the shoulders, its ends curling from the steam",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, golden skin damp with wash water, softly toned arms and bare legs",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short bandeau of thick washed linen wrapped double and knotted firmly in front, the midriff bare, and an uneven thigh-high wash skirt of patched linen and pale dull-blue cloth over short linen under-shorts, the frayed hem splashed mud-brown, a mud-brown cord tied at the waist, bare feet",
+  "palette": [
+   [
+    "washed linen",
+    "#d9d0bd"
+   ],
+   [
+    "pale dull blue",
+    "#93a8b4"
+   ],
+   [
+    "mud",
+    "#7a6550"
+   ]
+  ],
+  "kit": "a round wicker basket heaped with wet linen",
+  "variant": "laundry basket",
+  "work": "Tailoring: washes, wrings and hangs the household's linen in the laundry",
+  "disposition": "Cheerful survivor",
+  "before": "A washerwoman at a busy river ford",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "wicker basket of wet linen",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-3",
+  "name": "Elf regimental banner-maker thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A hollow-eyed elf banner maker who mends old cloth and no longer speaks of her regiment.",
+  "personality": "silent, weary, gentle, withdrawn",
+  "expression": "a tired, distant gaze, lips closed",
+  "face": "a beautiful, careworn adult elf face with pale skin, long pointed ears held low, sharp high cheekbones, slightly hollow cheeks and a fine narrow nose; tired grey eyes with faint shadows beneath; lank dark-teal hair parted in the middle and hanging straight to the ribs",
+  "body": "slender",
+  "bodyText": "tall and lean, long legs, a narrow waist, a soldier's light muscle in the shoulders and forearms, smooth pale skin",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a shapeless threadbare-grey wool tunic hanging straight to the shins, with long loose sleeves, a wide plain neck and darned elbows, under a faded-olive blanket shawl worn thin and fraying, wrapped round the shoulders and tied in front, the ankles bare above flat grey cloth shoes",
+  "palette": [
+   [
+    "threadbare grey",
+    "#918d86"
+   ],
+   [
+    "faded olive",
+    "#6a6a4d"
+   ],
+   [
+    "old crimson",
+    "#85393c"
+   ]
+  ],
+  "kit": "a torn old-crimson banner cloth with no device on it, a threaded needle pinned in its edge",
+  "variant": "torn banner cloth",
+  "work": "Tailoring: patches and darns worn banners, blankets and tent cloth at the tailor's shop",
+  "disposition": "Broken will",
+  "before": "A banner maker who marched with an elf regiment",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A plain dark iron cuff on each ankle, with no chain between them.",
+  "jobPiece": "torn banner cloth with needle and thread",
+  "keepsake": "a narrow strip of old crimson banner tied round her left wrist"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-4",
+  "name": "Elf opera-star costumer thrall",
+  "archetypeFamily": "idol / diva",
+  "twist": "A glamorous elf opera star who sews costumes now and treats every fitting as a performance.",
+  "personality": "dramatic, glamorous, vain, generous",
+  "expression": "a grand stage smile, one brow raised",
+  "face": "a striking adult elf face with fair skin, long elegant pointed ears, high sculpted cheekbones, full dark-rose lips and a small beauty spot under one eye; large emerald eyes with dark winged liner; glossy auburn hair in deep waves, all swept over one shoulder",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a cinched waist, wide hips, soft strong thighs, rounded shoulders and smooth fair skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "corset gown",
+  "clothes": "a boned corset bodice of faded emerald satin, rubbed dull at the seams and laced tight with black cord, a wide square neckline edged in tarnished-gold braid, long emerald sleeves fitted to the wrist with one shoulder seam mended in black thread, a narrow emerald skirt close to the knee and spreading behind into a short, frayed black-lined train, scuffed black heeled shoes",
+  "palette": [
+   [
+    "faded emerald",
+    "#3f7a64"
+   ],
+   [
+    "tarnished gold",
+    "#a98e4e"
+   ],
+   [
+    "black",
+    "#2b292b"
+   ]
+  ],
+  "kit": "a half-sewn stage collar of black and gold feathers, loose threads trailing from one end",
+  "variant": "feather costume collar",
+  "work": "Tailoring: cuts, sews and fits stage costumes and fine dresses at the tailor's shop",
+  "disposition": "Dramatic",
+  "before": "The leading singer of a grand opera house",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A broad rough hide cuff on each wrist, the two joined by a short length of rope, and a flat hide collar, its front smooth and plain all the way round.",
+  "jobPiece": "half-sewn black and gold feather collar",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-5",
+  "name": "Elf quilt-maker thrall",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A drowsy elf quilt maker who works slowly among soft cushions and worries about nothing.",
+  "personality": "drowsy, easygoing, unhurried, kind",
+  "expression": "half-lidded eyes and a small, lazy smile",
+  "face": "a soft-featured adult elf face with fair skin, long pointed ears drooping a little, gentle high cheekbones, a slightly upturned nose and a relaxed full mouth; sleepy lavender eyes under heavy lids; messy cream-blonde hair tumbling to the waist, with stray locks over her brow",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a soft clear waist, round hips, little visible muscle, smooth fair skin with one shoulder bare",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an oversized shirt pieced from dusty-pink, biscuit and faded-lilac patches with coarse visible stitching, its wide open neck slipping off one shoulder over a snug biscuit linen under-bodice with a low neckline, sleeves falling over the hands, half tucked into a loose faded-lilac skirt to mid-calf with a frayed hem, thick biscuit wool socks",
+  "palette": [
+   [
+    "dusty pink",
+    "#b98f8d"
+   ],
+   [
+    "biscuit",
+    "#cdb28a"
+   ],
+   [
+    "faded lilac",
+    "#8f85a0"
+   ]
+  ],
+  "kit": "a thick patchwork quilt in soft pink and lilac, rolled and tied with cord",
+  "variant": "rolled patchwork quilt",
+  "work": "Tailoring: pieces, stuffs and stitches quilts and bedding at the tailor's shop",
+  "disposition": "Unruffled",
+  "before": "A quilt maker in a quiet hill village",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A thin rough hide collar sitting loosely round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "rolled patchwork quilt",
+  "keepsake": ""
+ }
+]

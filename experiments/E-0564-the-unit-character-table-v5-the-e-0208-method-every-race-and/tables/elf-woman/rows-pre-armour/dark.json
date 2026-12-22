@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-1",
+  "name": "Elf shadow-thread sorceress",
+  "archetypeFamily": "schemer",
+  "twist": "A velvet-voiced elf sorceress who rules from the shadows and lets others take the credit.",
+  "personality": "patient, clever, charming, secretive, controlling",
+  "expression": "a small knowing smile under lowered lids",
+  "face": "a mature, elegant adult elf face with fair, cool-toned skin, long pointed ears with small dark-gold cuffs, high cheekbones, a slim straight nose, full plum-pink lips and thin arched brows; narrow purple eyes with long lashes; jet-black hair in a tall, smooth, coiled updo held by two dark-gold pins, one thin curl loose at the nape",
+  "body": "voluptuous",
+  "bodyText": "tall and voluptuous, a very full bust, a narrow waist, wide hips and soft strong thighs, smooth fair skin on her bare shoulders and long neck",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "corseted fitted gown",
+  "clothes": "a floor-length night-purple gown moulded close from chest to knee, its boned corset bodice cut straight across under bare shoulders and laced down the back with poison-pink cord, a thin dark-gold chain belt, separate tight night-purple sleeves from upper arm to wrist, the flared hem fading into trailing wisps of black shadow",
+  "palette": [
+   [
+    "night purple",
+    "#2d1245"
+   ],
+   [
+    "poison pink",
+    "#d93d9c"
+   ],
+   [
+    "dark gold",
+    "#a88434"
+   ]
+  ],
+  "kit": "dark-gold finger rings strung with long glowing poison-pink threads, each ending in a curl of living shadow",
+  "variant": "shadow puppeteer's threads",
+  "work": "Negotiation: brokers the company's contracts and trade deals in the trading house"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-2",
+  "name": "Elf shadow-keeper housekeeper",
+  "archetypeFamily": "sweetheart",
+  "twist": "A kindly elf who befriends lost shadows and sends them out to guard her companions.",
+  "personality": "kind, patient, devoted, quietly brave",
+  "expression": "a soft, welcoming smile",
+  "face": "a gentle adult elf face with deep ash-grey skin, long pointed ears that tilt slightly downward, a long oval shape, soft high cheekbones, a fine nose and pale, smiling lips; mellow honey-coloured eyes with fair lashes; pale blonde hair in a loose low braid over one shoulder, with wispy strands around her temples",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle, smooth deep ash-grey skin on her neck, forearms and hands",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "housekeeper's dress",
+  "clothes": "a simple soft-black wool housekeeper's dress with a buttoned front, a small pale-ash collar, sleeves turned back to the elbow and a full skirt to the mid-calf, a long plain pale-ash apron tied in a wide bow at the back, a warm-honey ribbon at the collar and another tying her braid, black stockings and low laced black shoes",
+  "palette": [
+   [
+    "soft black",
+    "#2e2c38"
+   ],
+   [
+    "pale ash",
+    "#d8d6dd"
+   ],
+   [
+    "warm honey",
+    "#e8b565"
+   ]
+  ],
+  "kit": "three cat-sized, round, soft-edged shadow creatures with glowing honey-coloured eyes that keep close to her, and no weapon",
+  "variant": "friendly shadow creatures",
+  "work": "Cooking: cooks the evening stews and serves them in the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-3",
+  "name": "Elf eclipse witch",
+  "archetypeFamily": "femme fatale",
+  "twist": "A captivating elf witch who steals the light from a room and the breath from rivals.",
+  "personality": "seductive, confident, unhurried, dangerous",
+  "expression": "a slow, inviting half-smile and a direct gaze",
+  "face": "a striking adult elf face with dusky deep brown skin, very long, slender pointed ears with moon-silver drop earrings, wide sculpted cheekbones, a softly rounded nose, a strong jawline and full wine-red lips; large, luminous wine-red eyes lined in black; silver hair in sleek long waves, parted deep on one side and falling past her waist",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, smooth, glowing deep brown skin on her bare back, shoulders and arms",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sheer gown over an opaque layer, open back",
+  "clothes": "a midnight gown of floating eclipse-blue gauze layers over a fitted opaque eclipse-blue slip with a boned bodice, held by a moon-silver halter collar, the back open to the waist, one slit to mid-thigh showing a wine-red lining, a crescent-shaped moon-silver belt clasp, silver bands on both upper arms and strapped silver sandals",
+  "palette": [
+   [
+    "eclipse blue",
+    "#10183a"
+   ],
+   [
+    "moon silver",
+    "#d9dde8"
+   ],
+   [
+    "wine",
+    "#86203f"
+   ]
+  ],
+  "kit": "a floating, plate-sized disc of pure black with a thin, bright moon-silver rim, filled with the light it has swallowed",
+  "variant": "light-swallowing disc",
+  "work": "Roguery: entertains noble guests as a courtier of the Salon"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-4",
+  "name": "Elf black-mist officer",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A shaken elf officer who returned from the dark with its magic and few words.",
+  "personality": "quiet, watchful, dutiful, weary, protective",
+  "expression": "a tired, distant look with closed lips",
+  "face": "a handsome, weary adult elf face with pale fair skin, long pointed ears, hollowed high cheekbones, a straight, high-bridged nose, level dark brows and unpainted lips; shadowed violet eyes with faint dark circles beneath them; thick dark brown hair, straight and shoulder-length, with one broad white lock falling beside her left eye",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm soldier's shoulders, unblemished pale fair skin",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "military",
+  "clothingSubtype": "regimental greatcoat",
+  "clothes": "a heavy faded-indigo regimental greatcoat to the calf, double-breasted with tarnished-brass buttons, wide lapels and frayed, torn brass-fringed epaulettes, belted at the waist and open below it, a dried-rose neckcloth and a fitted dried-rose waistcoat at the collar opening, snug dark-indigo breeches, worn black knee boots and black leather gloves",
+  "palette": [
+   [
+    "faded indigo",
+    "#4b4a78"
+   ],
+   [
+    "tarnished brass",
+    "#8f7a44"
+   ],
+   [
+    "dried rose",
+    "#b58a8f"
+   ]
+  ],
+  "kit": "drifting black mist that seeps from her gloves and coat hem, with an empty brass-tipped sabre scabbard on her belt",
+  "variant": "drifting black mist",
+  "work": "Leadership: serves as steward, setting the company's watches and duty rosters"
+ }
+]

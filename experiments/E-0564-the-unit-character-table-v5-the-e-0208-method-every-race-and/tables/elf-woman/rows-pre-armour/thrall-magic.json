@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-1",
+  "name": "Elf concert singer thrall",
+  "archetypeFamily": "idol / diva",
+  "twist": "A gentle elf singer whose magic voice quiets the arena and leaves even her rivals peaceful.",
+  "personality": "serene, gentle, gracious, forgiving",
+  "expression": "a soft, peaceful smile with calm half-lowered eyes",
+  "face": "an ageless adult elf face with fair, luminous skin, long slender pointed ears, high cheekbones and full soft lips; large pearl-grey eyes under pale violet lashes; amethyst hair to the hips, parted in the centre, its long wavy locks floating lightly as if in water",
+  "body": "voluptuous",
+  "bodyText": "a tall, soft figure with a very full bust, a defined waist, wide hips and soft strong thighs; smooth fair skin over round shoulders and a bare back",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "gown with bare shoulders and bare back",
+  "clothes": "a faded pearl-blue concert gown with a firm boned bodice, off-the-shoulder neckline and moon-white pleated trim, the back open to the waist under loose draped folds, a long flowing skirt with a frayed hem and small mended tears, soft-amethyst ribbon lacing down the sides, worn moon-white slippers",
+  "palette": [
+   [
+    "pearl blue",
+    "#a9bfd0"
+   ],
+   [
+    "moon white",
+    "#ece9e0"
+   ],
+   [
+    "soft amethyst",
+    "#9179ac"
+   ]
+  ],
+  "kit": "a clear glass singing bell the size of a goblet with a slim silver handle, pale violet ripples of sound magic around its rim",
+  "variant": "glass singing bell",
+  "work": "Magic: gladiator, calms and stuns opponents with song magic in arena shows and drills her voice spells with the other fighters",
+  "disposition": "Serene",
+  "before": "A celebrated singer in the elven concert halls",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "glass singing bell",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-2",
+  "name": "Elf court mage thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A blank, obedient elf court mage who freezes her targets on command and waits for another.",
+  "personality": "obedient, quiet, emotionless, precise",
+  "expression": "a blank, distant stare with a still, closed mouth",
+  "face": "a fine-boned adult elf face with pale, cool-toned skin, long straight pointed ears, a narrow straight nose and thin pale lips; blank pale-blue eyes with faint pupils under straight brows; frost-blue hair combed smooth from a side parting into a low bun at the nape",
+  "body": "slender",
+  "bodyText": "a tall, willowy figure with long legs, a narrow waist and light muscle; pale, even skin and slim hands",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "court mage's tailcoat uniform",
+  "clothes": "a faded ice-grey court mage's tailcoat buttoned close from waist to high collar with two rows of dull silver buttons, one button missing, deep navy cuffs and lapels rubbed pale at the edges, short split tails at the back, a slim deep navy knee-length skirt, opaque ice-grey stockings darned at one knee, scuffed navy heeled ankle boots",
+  "palette": [
+   [
+    "ice grey",
+    "#b4c1c8"
+   ],
+   [
+    "deep navy",
+    "#2e3c58"
+   ],
+   [
+    "dull silver",
+    "#90959b"
+   ]
+  ],
+  "kit": "a slender dull-silver wand tipped with a long six-sided frost crystal, cold white mist drifting from it",
+  "variant": "frost crystal wand",
+  "work": "Magic: gladiator, freezes targets at her trainer's signal in arena shows and repeats the same ice drills until told to stop",
+  "disposition": "Brainwashed",
+  "before": "An ice mage in a royal elven court",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "She wears one thin ring of rough dark iron closed round her left wrist, with no chain.",
+  "jobPiece": "frost crystal wand",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-3",
+  "name": "Elf countess gladiator thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A proud elf noblewoman forced into the arena who duels with wind magic and flawless court manners.",
+  "personality": "proud, composed, courteous, unbending, graceful",
+  "expression": "a cool, haughty gaze with her chin raised and a small polite smile",
+  "face": "a poised, ageless adult elf face with golden skin, long pointed ears swept slightly back, a heart-shaped face with a small firm chin, a slim aquiline nose, softly rounded cheekbones and full pale-coral lips; large violet eyes under fine straight platinum brows and long lashes; platinum hair falling in long loose waves to the waist, parted at one side and tucked behind one ear",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth golden skin over soft shoulders and bare arms",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a knee-length oatmeal sackcloth shift with a straight neckline, bound snug to her waist and bust by dull sky-blue cloth strips crossed over the front and tied at the back, a torn scrap of tarnished-silver lace still stitched along the neckline, the hem frayed and split at one side to mid-thigh, arms, shoulders and calves bare, bare feet",
+  "palette": [
+   [
+    "oatmeal sackcloth",
+    "#b6a585"
+   ],
+   [
+    "dull sky blue",
+    "#7f97ab"
+   ],
+   [
+    "tarnished silver",
+    "#a2a1a0"
+   ]
+  ],
+  "kit": "a short, slim willow casting rod with a dull sky-blue ribbon wound round its grip, a faint pale swirl of wind curling round its tip",
+  "variant": "willow casting rod",
+  "work": "Magic: fights show duels in the arena as a gladiator, casting wind magic for the crowd",
+  "disposition": "Captured noble",
+  "before": "A countess who hosted the elven summer court",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "heavy",
+  "restraint": "A heavy stock of rough dark wooden planks locks round her throat and both wrists, framing her bare shoulders, and a rough dark iron fetter closes round each bare ankle, the two joined by a short chain.",
+  "jobPiece": "a short willow casting rod",
+  "keepsake": "a tarnished silver signet ring on a cord round her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-4",
+  "name": "Elf carnival illusionist thrall",
+  "archetypeFamily": "trickster",
+  "twist": "A laughing elf carnival illusionist who fills the arena with coloured smoke and vanishes inside it.",
+  "personality": "playful, quick-witted, cheerful, daring",
+  "expression": "a wide, laughing grin with one brow raised",
+  "face": "a lean, bright adult elf face with golden skin, long pointed ears with small ivory hoop earrings, a slim upturned nose, angular cheekbones and a wide mouth; almond-shaped lime-green eyes; short bouncy curls to the ears, parted in the middle, emerald green on one side and black on the other",
+  "body": "slender",
+  "bodyText": "a tall, limber figure with long legs, a narrow waist and light dancer's muscle; golden skin over a bare flat midriff and slim arms",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with a short skirt over shorts",
+  "clothes": "a faded harlequin cropped bodice, quartered in lime and violet, laced firmly up the front with a worn-ivory ruffle at the straight neckline, bare midriff and arms, a short flared skirt of faded lime and violet diamonds with a frayed hem over snug violet shorts, one violet and one lime thigh-high stocking with ivory patches, scuffed violet ankle boots with curled toes",
+  "palette": [
+   [
+    "faded lime",
+    "#9fae55"
+   ],
+   [
+    "violet",
+    "#6c4f86"
+   ],
+   [
+    "worn ivory",
+    "#e6dcc3"
+   ]
+  ],
+  "kit": "a round corked glass jar filled with swirling lime and violet smoke, held in a net of ivory cord",
+  "variant": "coloured smoke jar",
+  "work": "Magic: gladiator, confuses opponents with coloured smoke and disappearing tricks in arena shows and drills her timing with the other fighters",
+  "disposition": "Cheerful survivor",
+  "before": "The star illusionist of a travelling carnival",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "She wears a rough dark iron cuff on each wrist, joined by a chain long enough to spread her arms, and a narrow rawhide collar tied at the back with cord, its front smooth and plain all the way round.",
+  "jobPiece": "jar of coloured smoke",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-5",
+  "name": "Elf shadow mage thrall",
+  "archetypeFamily": "femme fatale",
+  "twist": "A bewitching elf shadow mage who wins the crowd with a glance before the fight begins.",
+  "personality": "seductive, confident, patient, cunning",
+  "expression": "a slow, knowing smile with a smouldering sidelong look",
+  "face": "a striking adult elf face with dusky deep-brown skin, long elegant pointed ears, high sculpted cheekbones, a straight nose and full dark-rose lips; heavy-lidded smouldering gold eyes with long black lashes; burgundy hair, sleek and straight to the waist, swept back from the forehead and tucked behind one ear",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and long smooth legs; dusky deep-brown skin with a warm sheen on the shoulders and collarbones",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless dusk-grey tunic of heavy draped cloth with a plunging neckline crossed over a firm dried-rose chest band, gathered at the waist by a wide dried-rose sash, an attached ankle-length dusk-grey skirt with a ragged hem and one torn slit to mid-thigh, tallow-coloured cloth strips wound round both forearms, bare feet",
+  "palette": [
+   [
+    "dusk grey",
+    "#57525e"
+   ],
+   [
+    "dried rose",
+    "#93626a"
+   ],
+   [
+    "tallow",
+    "#d6c69c"
+   ]
+  ],
+  "kit": "a thick black candle in a small iron dish, its dark violet flame giving off ribbons of living shadow",
+  "variant": "black shadow candle",
+  "work": "Magic: gladiator, blinds and binds opponents with shadows in arena shows and drills her shadow spells by candle flame",
+  "disposition": "Charmer",
+  "before": "A shadow mage who beguiled nobles for their secrets",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "She wears one broad flat collar of dark rough hide tied at the nape with cord, its front smooth and plain all the way round, with no chain.",
+  "jobPiece": "black shadow candle",
+  "keepsake": ""
+ }
+]

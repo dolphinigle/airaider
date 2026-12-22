@@ -4,37 +4,37 @@
   "group": "two-handed-heavy",
   "job": "Two-handed heavy (Melee fighting style)",
   "id": "two-handed-heavy-5",
-  "name": "Wolfkin great-cleaver barbarian",
-  "archetypeFamily": "wild barbarian",
-  "twist": "A proud wolfkin hunter from the high hills who fights with an enormous cleaver and believes no one alive is stronger.",
-  "personality": "proud, fearless, hearty, competitive",
-  "expression": "chin up, a confident fanged smirk, a steady challenging stare",
-  "face": "a strong, handsome wolf face with coal-black fur, a smoke-silver muzzle and cheeks, deep-set golden-orange eyes under heavy straight brows, a broad black nose, a powerful square jaw, long white fangs, thick cheek ruffs, tall upright ears; short sleek fur over his crown, no head hair",
+  "name": "Wolfkin greatsword smith",
+  "archetypeFamily": "showman",
+  "twist": "A proud wolfkin, once a greatsword smith, who fights with a huge greatsword he forged himself and flexes his arm at every chance.",
+  "personality": "proud, boastful, confident, hearty, always flexing his arm",
+  "expression": "a cocky, lopsided grin, chin up, sure of being admired",
+  "face": "a strong, handsome wolf face with tawny fur, a cream muzzle and cream cheeks, confident warm brown eyes under heavy dark tawny brows, a broad blunt muzzle, a wide black nose, a heavy square jaw, thick cheek ruffs, tall upright ears with dark brown tips; short sleek fur over his crown, no head hair",
   "body": "bara",
-  "bodyText": "towering bara furry build, coal-black fur with a smoke-silver furry chest and belly, massive pecs, sculpted abs, a thick neck, huge rounded shoulders and arms, powerful thighs, a full black tail",
+  "bodyText": "towering bara furry build, tawny fur with a cream furry chest and belly, huge pecs, sculpted abs, a thick neck, very broad shoulders, enormous biceps and heavy smith's forearms, powerful thighs, a thick tawny tail with a dark brown tip",
   "heightCm": 197,
   "bulge": "none",
   "clothingFamily": "skimpy",
-  "clothingSubtype": "bare-chested with trousers, baldric and stacked belts",
-  "clothes": "bare-chested, one wide russet hide baldric running from his right shoulder across his bare furry chest and fastened with two big round bronze clasps, a deep violet-blue wool wrap wound tight around his waist under two stacked russet belts with heavy bronze buckles, a broad bronze band on his left upper arm, russet hide bracers laced to the elbow, fitted russet hide trousers with thick side lacing, heavy russet boots with bronze shin plates",
+  "clothingSubtype": "hide harness over a bare torso, smith's gear",
+  "clothes": "shirtless, a wide soot-brown hide harness crossing his bare furry chest and fastened with big hand-forged blued-steel clasps, upper arms bare, one scorched soot-brown hide smith's bracer on his left forearm, a broad molten-orange cloth sash around his waist under a thick hide belt with a blued-steel buckle, fitted soot-brown wool trousers with small scorch marks at the thighs, heavy soot-brown hide boots with blued-steel toe caps and shin plates",
   "lowerGarment": "",
   "palette": [
    [
-    "russet hide",
-    "#8f4a2b"
+    "molten orange",
+    "#ff5a1f"
    ],
    [
-    "hill violet-blue",
-    "#4b3fc4"
+    "soot brown",
+    "#3a2f2c"
    ],
    [
-    "pale bronze",
-    "#d0a050"
+    "blued steel",
+    "#7f9db8"
    ]
   ],
-  "kit": "an enormous two-handed great cleaver with a thick single-edged dark steel blade, a square tip, a bronze-bound spine and a long grip wrapped in violet-blue cloth",
-  "variant": "great cleaver",
-  "work": "Survival: hunts big game for the company and scrapes and tans the hides",
+  "kit": "an oversized, rugged greatsword he forged himself, with a thick slab blade, rough hammer marks along the flat, a plain heavy crossguard and a soot-brown hide grip",
+  "variant": "rough-forged slab greatsword",
+  "work": "Smithing: hammers out heavy blades at the anvil in the forge",
   "mark": ""
  }
 ]

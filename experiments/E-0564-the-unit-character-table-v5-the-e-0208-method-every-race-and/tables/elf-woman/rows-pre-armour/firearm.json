@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-1",
+  "name": "Elf pirate gunner",
+  "archetypeFamily": "rival",
+  "twist": "A fiercely competitive elf pirate gunner who fires a flintlock carbine and must beat one rival.",
+  "personality": "competitive, proud, bold, restless",
+  "expression": "a sharp, challenging grin with one brow cocked",
+  "face": "a striking adult elf face with deep brown skin, a long elegant jaw, a broad straight nose and full dark lips, long pointed ears with small gold hoop earrings, long silver-white hair pulled into a high ponytail that falls past her shoulder blades with a few loose strands at the brow, bright green eyes under thick straight dark brows",
+  "body": "slender",
+  "bodyText": "a tall willowy build with long legs, a narrow waist and light muscle, smooth deep brown skin on her throat and collarbones",
+  "mark": "",
+  "heightCm": 182,
+  "clothingFamily": "costume",
+  "clothingSubtype": "pirate captain",
+  "clothes": "a long open deep-wine wool captain's coat reaching the calves, with wide bleached-sand cuffs and brass buttons, a low deep-wine tricorne hat, a fitted bleached-sand linen vest laced up the front and open at the throat, a wide gunpowder-teal silk sash knotted at the hip, tight bleached-sand breeches tucked into tall deep-wine leather boots with folded tops",
+  "palette": [
+   [
+    "deep wine",
+    "#6b1f3a"
+   ],
+   [
+    "bleached sand",
+    "#e8d9b5"
+   ],
+   [
+    "gunpowder teal",
+    "#2a7a78"
+   ]
+  ],
+  "kit": "a short brass-bound flintlock carbine with a dark wooden stock and a teal leather sling, and a brass powder flask",
+  "variant": "flintlock carbine",
+  "work": "Crafting: splices rope and makes rigging lines"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-2",
+  "name": "Elf hussar pistol gunslinger",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A dramatic elf gunslinger who names her shots and swears destiny guides every bullet.",
+  "personality": "dramatic, proud, imaginative, sincere, brave",
+  "expression": "a solemn, knowing half-smile with a narrowed eye",
+  "face": "a fine-boned adult elf face with pale fair skin, a narrow chin, a straight slim nose and dark crimson lips; long pointed ears; dark crimson hair in long straight layers to the waist, a heavy sweep of it covering her right eye; the left eye bright gold with long dark lashes",
+  "body": "slender",
+  "bodyText": "a tall and willowy figure with long legs, a narrow waist and light muscle, smooth pale fair skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted hussar cavalry jacket with half cloak",
+  "clothes": "a close-fitted hussar-black jacket buttoned to a high stiff collar, with dense rows of gold braid across the front and gold-trimmed cuffs, a hip-length black half cloak lined in deep crimson and held over the left shoulder by a gold cord, a short black pleated riding skirt with a gold hem, opaque deep crimson stockings, black knee-high boots with gold edging, black gloves",
+  "palette": [
+   [
+    "hussar black",
+    "#1c1a24"
+   ],
+   [
+    "braid gold",
+    "#e8c14b"
+   ],
+   [
+    "deep crimson",
+    "#8a0f28"
+   ]
+  ],
+  "kit": "a matched pair of slim flintlock duelling pistols with gold-engraved barrels and dark wooden grips, and a black belt with two holsters",
+  "variant": "paired duelling pistols",
+  "work": "Artistry: performs dramatic recitals and heroic ballads for the tavern crowd"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-3",
+  "name": "Elf blunderbuss powder gunner",
+  "archetypeFamily": "airhead",
+  "twist": "A cheerful, careless elf who loves the bang of her blunderbuss more than hitting anything.",
+  "personality": "cheerful, careless, friendly, easily distracted",
+  "expression": "a bright open-mouthed smile and a faraway look",
+  "face": "a soft oval adult elf face with golden skin, rounded cheekbones, a small straight nose and full rosy lips; long pointed ears tilted slightly outward; fluffy blonde hair in low twin tails tied with strawberry-pink ribbons, with light wispy bangs; big, vacant green eyes under pale arched brows",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and smooth thighs, warm golden skin",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with short shorts",
+  "clothes": "a short cotton-candy-blue cotton blouse with puffed elbow sleeves, its front tied in a firm knot above a bare midriff, tiny high-waisted strawberry-and-pale-blue striped shorts with brass buttons, two slim tan leather powder belts crossed low at the waist and hung with small brass flasks, bare legs, short tan ankle boots with folded strawberry cuffs",
+  "palette": [
+   [
+    "cotton candy blue",
+    "#9adcf7"
+   ],
+   [
+    "strawberry",
+    "#ff6f91"
+   ],
+   [
+    "brass",
+    "#cfa13f"
+   ]
+  ],
+  "kit": "a stout flintlock blunderbuss with a wide flared brass mouth and a honey-coloured wooden stock, and small brass powder flasks",
+  "variant": "wide-mouthed blunderbuss",
+  "work": "Cooking: fries pancakes and serves breakfast in the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-4",
+  "name": "Elf master gunner",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned elf master gunner who teaches young shooters the hard way and is quietly proud.",
+  "personality": "seasoned, blunt, patient, quietly proud",
+  "expression": "a dry, steady half-smile with narrowed eyes",
+  "face": "an ageless, weathered adult elf face with fair sun-weathered skin, high hard cheekbones, a strong square chin and fine lines at the corners of the eyes, long pointed ears, ash-blonde hair in a thick crown braid wound around her head, steel-grey eyes under level ash brows",
+  "body": "athletic",
+  "bodyText": "a toned, sporty build with firm shoulders and strong thighs, fair sun-weathered skin on bare muscled arms, a long pale burn scar down her bare left upper arm",
+  "mark": "body scar: a long pale burn scar down her bare left upper arm",
+  "heightCm": 174,
+  "clothingFamily": "armored",
+  "clothingSubtype": "breastplate over a sleeveless leather coat",
+  "clothes": "a polished steel breastplate with dark iron rivets and an iron-edged neck, strapped over a sleeveless russet buff leather coat that reaches mid-thigh with split skirts, bare arms, a wide walnut-black leather belt with an iron buckle, fitted smoke-blue wool breeches, tall walnut-black leather riding boots",
+  "palette": [
+   [
+    "russet leather",
+    "#9a4a24"
+   ],
+   [
+    "smoke blue",
+    "#6f8aa8"
+   ],
+   [
+    "walnut black",
+    "#2a211c"
+   ]
+  ],
+  "kit": "a long wheel-lock musket with an iron-inlaid walnut stock and an iron-capped powder horn on a cord",
+  "variant": "wheel-lock musket",
+  "work": "Smithing: mends musket locks in the armoury"
+ }
+]

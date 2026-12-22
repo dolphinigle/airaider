@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-1",
+  "name": "Elf bathhouse-matron thrall",
+  "archetypeFamily": "gruff grump",
+  "twist": "A grumbling elf bathhouse matron who complains about dirty patients and scrubs every one thoroughly.",
+  "personality": "grumpy, blunt, thorough, proud, secretly caring",
+  "expression": "a sour sidelong scowl, lips pressed tight",
+  "face": "a mature adult elf face with full ruddy cheeks, high cheekbones and a strong straight nose; fair skin flushed pink from steam; small sharp green eyes under thick brick-red brows; brick-red hair pulled into a tight topknot with a few damp strands at the nape; long pointed ears",
+  "body": "thick",
+  "bodyText": "heavy-set and soft, a round belly, broad hips and thighs, strong round arms, fair ruddy skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "bath attendant's dress",
+  "clothes": "a washed-blue cotton bath attendant's dress, faded pale at the seams, with a buttoned front, a flat collar and a full mid-calf skirt, its sleeves rolled above the elbows; a broad towel-white apron of rough towelling with frayed edges and a brick-red patch on one pocket, tied with brick-red cloth strings; worn wooden clogs on bare feet; her forearms and lower calves show",
+  "palette": [
+   [
+    "washed blue",
+    "#7796a6"
+   ],
+   [
+    "towel white",
+    "#e4ded0"
+   ],
+   [
+    "brick",
+    "#a3604d"
+   ]
+  ],
+  "kit": "a stiff-bristled wooden scrubbing brush and a small wooden pail of soapy water",
+  "variant": "scrubbing brush",
+  "work": "Doctor: washes and tends patients in the bathhouse",
+  "disposition": "Resentful",
+  "before": "A matron who ran a busy town bathhouse",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron cuff round each bare ankle, the two joined by a short dark iron chain, and a broad flat rawhide collar round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a small wooden pail with a scrubbing brush standing in it",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-2",
+  "name": "Elf surgeon's-aide thrall",
+  "archetypeFamily": "hero worshipper",
+  "twist": "An admiring elf surgeon's aide who copies her famous teacher in every stitch and phrase.",
+  "personality": "admiring, loyal, eager, precise",
+  "expression": "bright, attentive eyes and a small proud smile",
+  "face": "a fine-boned adult elf face with high cheekbones, a slim straight nose and a pointed chin; smooth golden skin; eager gold eyes with light-green lashes and neat arched brows; light-green hair in a tidy short bob, one side tucked behind a long pointed ear",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, slim careful hands, golden skin",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a pale-grey ragged linen apron-dress cut like a surgeon's gown, high-necked and sleeveless, drawn close to the body and fastened down the back with rows of plain pins, its knee-length hem frayed; a dull-green cloth strip wound flat round the waist and dull-green patches at the side seams; thin dull-green cloth wraps round the shins and bare feet; her arms and knees show",
+  "palette": [
+   [
+    "pale grey",
+    "#c2beb4"
+   ],
+   [
+    "dull green",
+    "#6f8573"
+   ],
+   [
+    "faded gold",
+    "#b79a55"
+   ]
+  ],
+  "kit": "a slim wooden suture case, open on curved needles and neat coils of thread",
+  "variant": "suture needle case",
+  "work": "Doctor: stitches wounds and assists at operations in the infirmary",
+  "disposition": "Devoted",
+  "before": "The trusted aide of a famous army surgeon",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A single thin cord tied round her left wrist.",
+  "jobPiece": "a slim wooden case of suture needles and thread",
+  "keepsake": "her teacher's faded gold pin, a plain narrow bar worn at the high collar"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-3",
+  "name": "Elf village-healer thrall",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A nervous elf village healer who trembles at loud voices and still treats every fever well.",
+  "personality": "nervous, gentle, clumsy, skilled, conscientious",
+  "expression": "wide worried eyes, raised brows and a faint blush",
+  "face": "a soft oval adult elf face with high cheekbones, a small rounded nose and full lips; fair skin with freckles across the nose and cheeks; wide violet eyes under thin, worried brows; fluffy light-brown hair in two low tails of uneven length, loose wisps over the forehead; long pointed ears that droop slightly",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, freckled fair shoulders and arms",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an oversized dull-cream sackcloth smock reaching mid-calf, with a wide round neck and long loose sleeves that slide down over her hands, mended with mouse-brown patches at the elbows and hem; a faded-coral cloth belt knotted crookedly at the waist; mouse-brown cloth foot wraps; only her neck, collarbones and lower calves show",
+  "palette": [
+   [
+    "dull cream",
+    "#d8cbaa"
+   ],
+   [
+    "mouse brown",
+    "#8a7765"
+   ],
+   [
+    "faded coral",
+    "#c07c6c"
+   ]
+  ],
+  "kit": "an armful of small corked glass medicine bottles in amber and green, all without labels",
+  "variant": "medicine bottles",
+  "work": "Doctor: treats fevers and gives out medicine in the infirmary",
+  "disposition": "Fearful",
+  "before": "The only healer in a small forest village",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered iron collar round her neck, rough and dark, its front smooth and plain all the way round.",
+  "jobPiece": "an armful of corked medicine bottles",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-4",
+  "name": "Elf plague-healer thrall",
+  "archetypeFamily": "mysterious",
+  "twist": "A secretive elf plague healer who cures what others cannot and never explains her methods.",
+  "personality": "secretive, cold, composed, brilliant",
+  "expression": "a level, unreadable stare with closed lips",
+  "face": "a long, ageless adult elf face with sharp high cheekbones, a narrow high-bridged nose and dark violet lips; smooth deep violet-grey skin; softly glowing sea-green eyes, narrow and heavy-lidded under thin white brows; very long straight white hair parted in the centre, falling forward out of the hood past her waist; long pointed ears",
+  "body": "slender",
+  "bodyText": "very tall and willowy, long limbs, a narrow waist, light muscle, long elegant fingers, deep violet-grey skin",
+  "mark": "",
+  "heightCm": 183,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "hooded robe",
+  "clothes": "a ground-length weathered-black wool robe falling straight from the shoulders, its deep hood set back so the whole face shows, with wide draped sleeves ending above the wrists and a hem worn ragged and dusty; a long bone-coloured linen stole, yellowed and mended, hanging flat down the front; a narrow dull-sea-green cloth sash and matching lining inside the hood and sleeves; only her face, throat and hands show",
+  "palette": [
+   [
+    "weathered black",
+    "#37383c"
+   ],
+   [
+    "bone",
+    "#d3c9b3"
+   ],
+   [
+    "dull sea green",
+    "#5b8478"
+   ]
+  ],
+  "kit": "a shallow dark clay bowl of smouldering herbs giving off a thin pale-green smoke",
+  "variant": "smoking herb bowl",
+  "work": "Doctor: cures plague and stubborn sickness in the infirmary",
+  "disposition": "Cold",
+  "before": "A wandering healer called to plague-struck cities",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle round each wrist, the two joined by a short iron chain, and a thin iron collar round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a shallow clay bowl of smoking herbs",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-5",
+  "name": "Elf midwife thrall",
+  "archetypeFamily": "sweetheart",
+  "twist": "A mild elf midwife who follows every instruction and comforts worried patients with a warm hand.",
+  "personality": "mild, obedient, tender, patient, steady",
+  "expression": "a soft closed-lip smile and lowered, kind eyes",
+  "face": "a warm adult elf face with high rounded cheekbones, a gentle straight nose and full soft lips; glowing golden skin; large gentle green eyes with long brown lashes; long toffee-brown curls tied loosely at the nape with a sage-green cloth, a few ringlets free at the temples; long pointed ears",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, smooth round shoulders, golden skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder dress with a low neckline",
+  "clothes": "a faded-apricot cotton nursing dress with a low square neckline and bare shoulders, short puffed sleeves sitting on the upper arms, a firm laced bodice and a soft ankle-length skirt rubbed thin at the knees; a mended milk-white linen underskirt showing at the hem and milk-white trim along the neckline; a sage-green cloth sash with small darned spots; flat worn cloth shoes; her shoulders, cleavage and forearms show",
+  "palette": [
+   [
+    "faded apricot",
+    "#dba47c"
+   ],
+   [
+    "milk",
+    "#eee4d2"
+   ],
+   [
+    "sage",
+    "#8b9c7c"
+   ]
+  ],
+  "kit": "a small stack of warm folded wool blankets in milk white and sage",
+  "variant": "warm folded blankets",
+  "work": "Doctor: attends births and nurses patients in the infirmary",
+  "disposition": "Docile",
+  "before": "A midwife who served three river towns",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a small stack of warm folded blankets",
+  "keepsake": ""
+ }
+]

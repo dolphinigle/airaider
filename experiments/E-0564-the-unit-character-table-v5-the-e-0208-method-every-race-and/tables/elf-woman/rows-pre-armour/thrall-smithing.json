@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-1",
+  "name": "Elf anvil-striker thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A steadfast elf anvil striker who keeps perfect time and says nothing about the heat.",
+  "personality": "steadfast, quiet, disciplined, dependable",
+  "expression": "level and composed, lips closed, a steady gaze",
+  "face": "deep brown skin with a warm sheen, thick white curls tied up high with a grey cloth band, long pointed ears, steady amber eyes under straight white brows, high sharp cheekbones, a broad straight nose and full lips, an ageless adult face",
+  "body": "athletic",
+  "bodyText": "tall and toned, firm round shoulders, strong defined arms, a flat hard waist and powerful thighs, deep brown skin all over",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a scorched-brown sackcloth kilt wrapped close round the hips to the knee, its stiff waist rising to the ribs, held up by two broad dull-sand cloth straps that cross over the chest and back; under the straps a tight cinder-grey undershirt with the sleeves ripped off at the shoulder, the kilt's edge singed and split at one side; cinder-grey cloth bound round the shins above worn ankle boots, her arms fully bare",
+  "palette": [
+   [
+    "scorched brown",
+    "#65493a"
+   ],
+   [
+    "cinder",
+    "#4a4848"
+   ],
+   [
+    "dull sand",
+    "#bda67d"
+   ]
+  ],
+  "kit": "a long-handled sledgehammer with a blunt square iron head and a worn ash-wood shaft",
+  "variant": "long-handled sledgehammer",
+  "work": "Smithing: strikes the hot iron for the master smith at the forge",
+  "disposition": "Enduring",
+  "before": "A foundry striker who forged great ship anchors",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff sits on each wrist, and a riveted iron collar round her neck has one short broken-off length of chain hanging from its front.",
+  "jobPiece": "a long-handled sledgehammer",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-2",
+  "name": "Elf clockmaker thrall",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A shy elf clockmaker who loves tiny gears and would gladly never leave her bench.",
+  "personality": "shy, absorbed, clever, precise",
+  "expression": "a bashful sideways glance, a faint blush, a small hopeful smile",
+  "face": "pale cool skin with a faint blush across the cheeks, tangled seaweed-green hair falling to her shoulders with loose strands over her brow, long pointed ears poking out through it, large round gold eyes, thin arched green brows, a narrow nose and a fine pointed chin, a delicate adult face",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle and slim deft hands, pale skin all over",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted waistcoat with tight breeches",
+  "clothes": "a snug faded-teal wool waistcoat patched at the side and closed with a row of mismatched brass buttons, over a close-fitting warm-grey knitted shirt with a high neck, darned elbows and long sleeves, tight warm-grey breeches buttoned below the knee, faded-teal stockings and scuffed buckled shoes",
+  "palette": [
+   [
+    "faded teal",
+    "#4a7478"
+   ],
+   [
+    "warm grey",
+    "#a59c8f"
+   ],
+   [
+    "brass",
+    "#b28e48"
+   ]
+  ],
+  "kit": "a palm-sized unfinished brass clockwork with its gears and coiled spring open to view",
+  "variant": "brass clockwork",
+  "work": "Smithing: cuts small gears and fits fine locks and springs at the armoury",
+  "disposition": "Shy",
+  "before": "A clockmaker who tended a city's great tower clock",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin cord bracelet with a small blank wooden tag is tied round her left wrist.",
+  "jobPiece": "an unfinished brass clockwork",
+  "keepsake": "a small brass gear on a fine chain round her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-3",
+  "name": "Elf goldsmith thrall",
+  "archetypeFamily": "brat",
+  "twist": "A smug elf goldsmith who flatters her keepers and considers plain iron far beneath her.",
+  "personality": "smug, charming, vain, sharp-tongued, skilled",
+  "expression": "a smug half-smile, one brow raised, eyes half-lidded",
+  "face": "fair skin with a rosy glow, light-rose hair gathered in a high tail of thick glossy curls with two curled locks framing her face, long pointed ears, almond-shaped garnet eyes with long lashes, high cheekbones, a slim upturned nose and a full curving mouth, a glamorous adult face",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips and smooth long legs, fair rosy skin all over",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "two-piece, halter top with short breeches",
+  "clothes": "a faded rose-gold silk halter top, lined and firmly seamed, tied at the nape with a frayed cream ribbon and ending above a bare midriff, short puffed cream breeches with worn garnet bands gathered at the upper thigh, a tiny scuffed garnet-dyed hide apron tied at the waist, bare arms and legs, and rubbed garnet slippers with ankle ribbons",
+  "palette": [
+   [
+    "rose gold",
+    "#c48e78"
+   ],
+   [
+    "cream",
+    "#ecdcc3"
+   ],
+   [
+    "garnet",
+    "#8a3746"
+   ]
+  ],
+  "kit": "a jeweller's small hammer with a polished steel head and a slim turned handle",
+  "variant": "jeweller's hammer",
+  "work": "Smithing: sets gold inlay and fine fittings on parade armour at the armoury",
+  "disposition": "Charmer",
+  "before": "A court goldsmith who made jewels for duchesses",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered iron collar circles her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a jeweller's small hammer",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-4",
+  "name": "Elf knife-grinder thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A relaxed elf knife grinder who hums at the wheel and calls every apprentice her dear.",
+  "personality": "relaxed, warm, teasing, capable",
+  "expression": "a slow, warm smile and soft, amused eyes",
+  "face": "smooth golden skin, dark navy hair in one thick braid over the shoulder with a long sweep of loose fringe to the side, long pointed ears, warm amber eyes with heavy lashes, soft high cheekbones, a long elegant nose and full smiling lips, a mature beauty's adult face",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs and firm forearms, golden skin all over",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose iron-grey linen shirt with a wide low neckline showing cleavage, its ragged sleeves pushed up above the elbow, tucked into a tan hide waist apron scorched by sparks and held by a broad cloth belt, over a full faded-blue ankle-length skirt with mismatched patches and a frayed hem, with flat rope-soled shoes",
+  "palette": [
+   [
+    "iron grey",
+    "#74757a"
+   ],
+   [
+    "hide tan",
+    "#9d7851"
+   ],
+   [
+    "faded blue",
+    "#6b86a0"
+   ]
+  ],
+  "kit": "a freshly ground, bright-edged long knife blade with a bare tang, not yet fitted with a handle",
+  "variant": "newly ground blade",
+  "work": "Smithing: grinds and sharpens the house's blades at the armoury's wheel",
+  "disposition": "Unruffled",
+  "before": "A knife grinder who travelled between market towns",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a freshly ground knife blade without a handle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-5",
+  "name": "Elf chain-breaker thrall",
+  "archetypeFamily": "delinquent",
+  "twist": "A tough elf chain-breaker who forges with real skill and swears she will walk free.",
+  "personality": "defiant, tough, hot-tempered, loyal, skilled",
+  "expression": "an angry glare from under lowered brows, teeth bared in a mocking sneer",
+  "face": "bronzed skin with a smudge of soot on one cheek, short spiky canary-yellow hair swept up and back from her brow, long pointed ears, fierce narrow dark-brown eyes under thick dark-gold brows, hard high cheekbones, a strong jaw and a wide mouth, a bold adult face",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a tight waist, round hips, strong arms and thighs, bronzed skin with a sheen of sweat",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a burnt-umber top of broad cloth strips wound firmly in overlapping layers and knotted at one shoulder, its ends singed, a short burnt-umber rough hide kilt split at both sides over snug soot-black shorts, held by a twisted dirty-yellow cloth belt, dirty-yellow foot wraps bound to the ankle, with midriff, arms and legs bare",
+  "palette": [
+   [
+    "burnt umber",
+    "#553b30"
+   ],
+   [
+    "soot",
+    "#403d3d"
+   ],
+   [
+    "dirty yellow",
+    "#b5994e"
+   ]
+  ],
+  "kit": "a pair of long iron tongs gripping a glowing orange horseshoe",
+  "variant": "tongs and horseshoe",
+  "work": "Smithing: forges horseshoes, hinges and tools at the forge",
+  "disposition": "Defiant",
+  "before": "A back-alley smith who cut runaways' chains",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A long heavy chain runs from a rough iron shackle on her right ankle to the forge, a broad flat iron collar sits round her neck, its front smooth and plain all the way round, and a thick iron cuff bites into each wrist.",
+  "jobPiece": "a glowing horseshoe held in iron tongs",
+  "keepsake": ""
+ }
+]
