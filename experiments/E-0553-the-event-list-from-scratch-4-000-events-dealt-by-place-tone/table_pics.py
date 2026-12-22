@@ -128,8 +128,33 @@ CARDS.update({
     'tw-10': ('person-10', 1, {'A': 'Borgu', 'B': 'Eirik'}, "a fort's plain thralls' quarters", [('Eirik', 'northerner', 'man', 'muscular', T + 'sitting on a straw bed, holding a steaming bowl of soup, his hard face softening'), ('Borgu', 'orc', 'man', 'burly', 'a merc in leather armour, sitting on the floor beside him, elbows on his knees, listening')],
              'tender', 'evening, lantern light', 'close, the two of them at one height'),
 })
+# Nine of the personality pairs (the designer, 2026-12-22: "pls demo like 5-10 events on an artifact with images again"): table/ideas/pairs.jsonl, by title.
+CARDS.update({
+    'tx-1': ('The Black Stallion', 0, {'A': 'Kaelen'}, "the horse paddock outside a fort's wall", [('Kaelen', 'southerner', 'man', 'muscular', 'thrown off the back of a rearing black stallion toward the wooden fence, shocked'), ('the trader', 'westerner', 'man', 'chubby', 'behind the fence, both hands on his head')],
+             'wild, exciting', 'bright morning, dust in the air', 'from the side, the rearing horse and the man in the air'),
+    'tx-2': ('The Stuck Door', 0, {'A': 'Brokk'}, "a fort's storeroom corridor", [('Brokk', 'orc', 'man', 'burly', 'roaring, his boot smashing through a thick plank door, splinters flying'), ('a merc', 'elf', 'woman', 'curvy', 'behind him with an empty basket, eyebrows raised')],
+             'fierce, a little funny', 'midday, light from a small window', 'from the side, the door and the kick'),
+    'tx-3': ('Somebody to Listen', 0, {'A': 'Ren'}, "a fort's common room", [('a merc', 'northerner', 'woman', 'athletic', 'talking, homesick, tears in her eyes, a cup held in both hands'), ('Ren', 'easterner', 'man', 'lean', 'sitting close beside her, silent, his whole attention on her')],
+             'tender, quiet', 'late evening, firelight', 'close on the two of them on one bench by the fire'),
+    'tx-4': ('Only Colored Water', 0, {'A': 'Sable'}, "a fort's front gate", [('Sable', 'wolfkin', 'woman', 'curvy', 'holding up an open red potion bottle, licking a drop from her lip, one eyebrow raised, unimpressed'), ('the peddler', 'westerner', 'man', 'lean', 'sweating beside his crate of red potion bottles, holding out a coin purse')],
+             'cool, sly', 'late afternoon, long golden light', 'waist up, her in front and him caught beside her'),
+    'tx-5': ('The Stump Came Out', 0, {'A': 'Grusha'}, 'a bean field below a fort', [('Grusha', 'orc', 'woman', 'muscular', T + 'covered in earth, heaving a huge tree stump up out of its hole with a long wooden lever, teeth gritted')],
+             'proud, triumphant', 'sunset, golden light', 'low, her and the stump against the sky'),
+    'tx-6': ('Fire in the Pan', 0, {'A': 'Nima'}, "a fort's big stone kitchen", [('Nima', 'southerner', 'woman', 'slender', T + 'calmly lowering an iron lid onto a pan with tall flames, her face perfectly at ease'), ('a cook', 'northerner', 'man', 'burly', 'behind her, shouting, arms thrown up'), ('a cook', 'catfolk', 'man', 'chubby', 'behind her, backing away in fright')],
+             'tense', 'evening, the kitchen lit orange by the flames', 'her and the burning pan in front, the cooks behind'),
+    'tx-7': ('Back and Forth with the Stones', 0, {'A': 'Vharun'}, "a fort's bare walled yard", [('a thrall', 'westerner', 'man', 'athletic', T + 'bent under a heavy stone in his arms, exhausted, sweating'), ('Vharun', 'dragonkin', 'man', 'muscular', 'in dark leather, lounging on a pile of stones, watching him with a small cruel smile')],
+             'grim', 'dusk, a heavy grey sky, one torch', 'the thrall in front, the merc behind him on the pile'),
+    'tx-8': ('Flirting at the Mill', 0, {'A': 'Lorin'}, 'the doorway of a country watermill', [('Lorin', 'elf', 'man', 'athletic', 'leaning on the doorpost with a charming smile, an open-necked shirt'), ('the miller', 'northerner', 'woman', 'thick', 'a cheerful widow in a floury apron, laughing and blushing, pushing a full sack of grain into his arms')],
+             'flirtatious, warm', 'sunny late morning', 'close, waist up, the two of them in the doorway'),
+    'tx-9': ('Too Fast Downhill', 0, {'A': 'Tika'}, 'a steep country road', [('Tika', 'catfolk', 'woman', 'athletic', 'on the driving seat of a two-horse cart tipping over as a wheel flies off, cabbages spilling behind her, her eyes wide')],
+             'wild, comic', 'windy noon, big white clouds', 'from the side, the tipping cart across the slope'),
+})
 def card(k):
-    ev, n, names, place, ppl, mood, hour, view = CARDS[k]; run = 'person' if k.startswith('tw') else 'slice' if k.startswith('tv') else 'six' if k.startswith('tu') else 'full' if k.startswith(('tq', 'tr', 'ts')) else 'pilot2'
+    ev, n, names, place, ppl, mood, hour, view = CARDS[k]; 
+    if k.startswith('tx'):
+        v = next(e for e in map(json.loads, open(f'{here}/table/ideas/pairs.jsonl')) if e['title'] == ev)
+        return dict(title=v['title'], text=v['text'], names=names, roles={}, people=ppl, mood=mood, hour=hour, view=view, place=place, ev=v)
+    run = 'person' if k.startswith('tw') else 'slice' if k.startswith('tv') else 'six' if k.startswith('tu') else 'full' if k.startswith(('tq', 'tr', 'ts')) else 'pilot2'
     e = next(json.loads(l) for l in open(f'{here}/table/{run}/{ev.split("-")[0]}.jsonl') if json.loads(l)['id'] == ev); v = e['variations'][n - 1]
     return dict(title=v['title'], text=v['text'], names=names, roles={}, people=ppl, mood=mood, hour=hour, view=view, place=place, ev=e)
 # Aligned with art.md (the designer, 2026-12-22: "do realign the arsttyle with the core art document"): the approved E-0585 event frame;
