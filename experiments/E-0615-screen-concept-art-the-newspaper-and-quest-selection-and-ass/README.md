@@ -48,6 +48,14 @@ Round 3 (2026-12-22, pts 1996, 1998-2000): the picks refined with v5's informati
 - **Marked copies (`annotate.py`, `marks/*.json`):** magenta dashes for what clicks, blue with an arrow for what scrolls, numbered; boxes from Haiku's reads on a pixel grid, each checked on the marked copy. The legend on the page says what each click does and whether v5 does it already or it is Claude's proposal. Gold markers were dropped because the game's own seat badges are gold.
 - On the page as the tab "Screens, round 3".
 
+Round 4 (2026-12-22, pt 2001): `make-r4.py` + `fix-r4.py` (the readers' fixes, applied to the rendered prompts), seven pictures, all first try:
+- **PD, the paper fixed:** the caravan without a cast or Go (not about the company's people; Go only where an event's answer has a screen, D-1150); the comment kept; the calendar in four-week seasons with their names; Coming Up "1w" to "5w"; the filler (a turnip story, one advert) in the right column's spare space. Picture drawn at 1.76, trimmed to 3:2.
+- **PP1, PP2, click results:** a news story (New Lovers) as a popup: its picture with its cast, line, the two mercs' faces with Mood and Lovers chips, Close; next week's raid as a popup: picture, line, what is lost if nobody goes, the quest that answers it, To the Quest Board, Close. Pictures drawn at 2.0 and 2.1, trimmed to 3:2; a weathervane in PP2's dimmed background read as a cross and was blurred out.
+- **QA4, QB4, quests at a glance:** rich rows beside the map (five rows, the list scrolls), or seven full posters beside the map; each contract shows the faction (or "Company work"), difficulty and level, weak and resist, mods, route, win chance, injury chance, reward and seats; only the picked quest shows each route stop's odds (the readers: 35 near-identical percentages garble). The threats show their deadline and what is lost. QA4 added column headings on row 1 with Claude's working words ("Seal", "Heart"); QB4's Thrall Escape poster is nearly blank.
+- **SA, SB, the generic selector:** v5's unit tray (filters All / Idle / Hurt / Can level / Thralls, sorts Place / Power / Level, cards with a square face, level, health, name and a fact line of Power with a match arrow), as a side panel or as the bottom tray; no arrow on level chips. SA's work-lost chip came out unlabelled.
+- **Checks (Haiku):** every label right, no placeholders, no crosses, everyone adult, faces square; markers checked on each marked copy (three moved).
+- On the page as the tab "Screens, round 4", clean and marked copies with legends (`page-r4.py`).
+
 Quest board QS used one built-in Codex image generation with `prompts/QS.txt` verbatim, followed by the quest fight and world map references in that order. The opaque 1672 × 941 PNG is in `raw/pics/QS.png`, verified byte-for-byte against the generated file. The design review is pending.
 
 ## Verdict
