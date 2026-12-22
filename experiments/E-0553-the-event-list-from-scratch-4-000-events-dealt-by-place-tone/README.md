@@ -85,6 +85,16 @@ The designer: "just draft the list of alle vents from scratch again, and make th
 
 ## Resume here (2026-12-22)
 
+**DO THIS NEXT (the designer: "yes you want the small news sample. and DO NOT FORGET the principles of writing them"): 16 small news samples, two in each of the eight groups of `small.py`, with pictures, concepts and sprites.**
+1. **Before one word: read prompts.md Part 1 whole** ("The core tenet", "What good writing is", "Writing events" with the agreed events), or `python3 -c "import guide; print(guide.text())"`. Every writer call goes through `llm.py` with the guide (it refuses without).
+2. **The principles, in short (the guide decides):** it makes sense, and everything follows from who these people are; the facts said in words, so a player who reads it once gets it; the personality or trade worked in as the reason, never a label; plain words, no clever last line, no jokes for their own sake; nothing forced in or made up to be unusual; low stakes; two or three short sentences, 15 to 40 words; the title says what happened; no two alike.
+3. **What differs for small news:** it says that the thing happened (the building stands, they are friends now) and shows one small moment of it; no effect and no reward, so never invent a gain, a loss or a number; a wound's text names no body part; last week's quest fits a win and a loss and names the place, never one room; a loan fits a merc and a thrall. The ideas in `small.py` are Claude's drafts, never read closely by the designer: judge each by the guide, do not just copy it.
+4. **Write all 16 in one call side by side** (Opus medium), read every one against the guide, at most three fix passes. A concept (10 to 20 words) and a sprite for each unit (`samples_sprites.py` holds the nine).
+5. **Pictures:** rows like `samples_art.py`, a new prefix in `table_pics.py`, `draw.sh` (5 side by side), one Haiku look. The quest news gets no drawing: a random room background, `v5/public/loc/<dir>/cut/room-<slug>.png`, with sprites of the squad in front.
+6. **On the page:** a card under its group in the small news (`SM.SHOWN` holds the six older ones), `python3 plan.py <scratchpad>/allev/index.html`, then update the artifact (last version 1797949744-747b, sharing owner).
+
+The designer has not yet said yes to the full writing of the 7,367.
+
 **The small news (points 2002, 2005): the designer ruled on every row ("looks good, anything else?").** `small.py` (read by `plan.py`) holds the list: 1,300 events, 1,407 new pictures, eight groups; each row its things x variations each, pictures a variation (2 where one unit is named, 4 where two are, else 1), rarity and ideas. No effect, no reward: a line in the paper, the rarest on top, a click opens the card. The whole is 5,200 drawn + 867 big + 1,300 small = 7,367 events, 23,677 pictures. The 360 quest news (point 2006) use a random room background of the location (`v5/public/loc/<dir>/cut/room-<slug>`), the squad's sprites in front; the text names the place, never one room, and fits a win and a loss.
 - **Side quests (point 2009):** the loan by skill, the goods by maker, the captive handed over. Nothing in the list waits any more; the designer has still to say yes to the samples and the full writing.
 - **Next:** two samples a group with pictures, concepts and sprites, then the writing.
