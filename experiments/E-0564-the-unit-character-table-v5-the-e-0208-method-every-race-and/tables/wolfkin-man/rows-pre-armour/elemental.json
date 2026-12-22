@@ -1,0 +1,152 @@
+[
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-1",
+  "name": "Wolfkin festival element juggler",
+  "archetypeFamily": "showman",
+  "twist": "A jolly wolfkin conjurer who juggles fire, water and stone and loves to hear the crowd gasp.",
+  "personality": "loud, jolly, generous, shameless",
+  "expression": "huge fanged grin, one brow raised",
+  "face": "a handsome wolf face with light cinnamon fur, a white muzzle and white cheek ruffs, a broad black nose, bright amber eyes and thick expressive brows; a small gold hoop in the left ear; a big mane-like head of hair growing out of his crown fur, swept back in three broad streaks of red, blue and gold, the ears standing clear",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, big muscles with a big round belly, thick arms and heavy thighs, light cinnamon fur with a white furry chest and belly, a bushy cinnamon tail with a white tip",
+  "heightCm": 188,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth with festival jewellery",
+  "clothes": "a snug red cotton loincloth trimmed in blue and yellow bands, held by a flat gold belt with nothing hanging from it; wide gold armlets set with red and blue glass jewels, a short collar of yellow beads, blue cloth ankle wraps and bare paws; chest, round belly and thighs all bare",
+  "palette": [
+   [
+    "showman red",
+    "#f5403a"
+   ],
+   [
+    "showman blue",
+    "#1f8fe8"
+   ],
+   [
+    "showman yellow",
+    "#ffdf3d"
+   ]
+  ],
+  "kit": "three melon-sized element orbs: one of living flame, one of swirling water, one of floating cracked stone",
+  "variant": "juggled element orbs",
+  "work": "Cooking: fries flatbreads and skewers on the mess hall griddle",
+  "lowerGarment": "a snug red cotton loincloth trimmed in blue and yellow bands",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-2",
+  "name": "Wolfkin weather-tower archmage",
+  "archetypeFamily": "ancient sage",
+  "twist": "An ancient wolfkin archmage who commands the weather and is always glad of some company.",
+  "personality": "dreamy, courteous, wise, lonely",
+  "expression": "soft, faraway half-smile",
+  "face": "an ageless, beautiful wolf face with cloud-grey fur, a white muzzle and white brow marks, a long elegant snout, and heavy-lidded pale lilac eyes with long white lashes; very long white hair growing out of his crown fur, drifting as if weightless, loosely knotted at the nape with a pink cord, a few strands across one cheek, the ears clear",
+  "body": "bara",
+  "bodyText": "bara furry build, huge shoulders, heavy pecs and sculpted abs, cloud-grey fur with a white furry chest and stomach, a long plumed grey tail",
+  "heightCm": 195,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, scholar's robe",
+  "clothes": "a floor-length pale cloud-blue robe patterned with curling white clouds, wide-sleeved and lined in dawn pink, hanging open from collar to waist over a bare furry chest and abs; a broad weather-grey sash tied at the side, loose weather-grey trousers gathered at the ankle, soft pink slippers",
+  "palette": [
+   [
+    "cloud robe",
+    "#c9d8ee"
+   ],
+   [
+    "dawn pink",
+    "#f2a7b5"
+   ],
+   [
+    "weather grey",
+    "#5c6f88"
+   ]
+  ],
+  "kit": "a small floating glass sphere with a tiny sky inside it: sun, raincloud, snow and a thread of lightning",
+  "variant": "weather sphere",
+  "work": "Alchemy: distils rainwater into salves and scented bath oils",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-3",
+  "name": "Wolfkin rune mason",
+  "archetypeFamily": "craftsman",
+  "twist": "A gruff wolfkin mason who hammers the elements into stone and takes pride in honest work.",
+  "personality": "gruff, patient, proud, hardworking",
+  "expression": "steady, appraising squint, the corner of his mouth lifted",
+  "face": "a rugged, square-jawed wolf face with stone-grey fur, a dusty white muzzle, a blunt snout with an old chip of a scar across the bridge, strong dark brows and clear teal eyes; thick pale cheek ruffs; short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "bara furry build, massive forearms and shoulders, slab pecs and sculpted abs, stone-grey fur with a dusty white furry chest, a thick grey tail",
+  "heightCm": 190,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the arms and chest, mason's workwear",
+  "clothes": "a tight sandstone-coloured linen work shirt, laced at the neck and straining over chest and upper arms, sleeves rolled to the elbow and tucked in at the waist; broad brown leather bracers inlaid with teal stone spirals; fitted brown wool trousers, a plain wide leather belt with nothing hanging from it, and heavy square-toed boots",
+  "palette": [
+   [
+    "sandstone",
+    "#d8b587"
+   ],
+   [
+    "rune teal",
+    "#1cc2b0"
+   ],
+   [
+    "mason brown",
+    "#5d4233"
+   ]
+  ],
+  "kit": "a long-handled stone-headed hammer inlaid with four simple glowing teal emblems: a flame, a wave, a spiral gust and a mountain",
+  "variant": "rune hammer",
+  "work": "Smithing: forges chisels, hinges and hammer heads for the company",
+  "lowerGarment": "fitted brown wool trousers",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-4",
+  "name": "Wolfkin court storm magus",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A stern wolfkin court mage who commands storms and expects everything to be done properly.",
+  "personality": "exacting, dry, unflappable, fair",
+  "expression": "cool, level stare, chin raised",
+  "face": "a sharp, aristocratic wolf face with white-grey fur, a silver muzzle, a narrow straight snout, high cheekbones and piercing golden eyes beneath thin slanted dark brows; tall upright ears; severe short dark-blue hair growing out of his crown fur, side-parted and combed flat, not a strand loose",
+  "body": "hunk",
+  "bodyText": "hunk furry build, broad shoulders, firm chest and a trim waist, white-grey fur with a silver furry chest, a neatly brushed silver-grey tail",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted court doublet and tight hose",
+  "clothes": "a high-collared doublet cut close to chest and waist, its front split into four panels alternating forest green and amber with sky-blue piping, fastened by a straight row of small brass buttons; pressed forest-green hose tight over the thighs, a short sky-blue cape pinned square on both shoulders, white gloves and polished knee boots",
+  "palette": [
+   [
+    "doublet forest",
+    "#215c43"
+   ],
+   [
+    "panel amber",
+    "#f0a51e"
+   ],
+   [
+    "panel sky",
+    "#86c5ee"
+   ]
+  ],
+  "kit": "a hand-sized brass orrery whose rings carry four small orbiting spheres of flame, water, stone and storm cloud",
+  "variant": "four-element orrery",
+  "work": "Leadership: sets the company's duty rota and enforces it",
+  "mark": ""
+ }
+]

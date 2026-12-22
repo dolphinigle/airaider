@@ -1,0 +1,188 @@
+[
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-1",
+  "name": "Wolfkin prize-cow dairyman",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A sweet, innocent wolfkin dairyman who is proud of his cows and takes loving care of them.",
+  "personality": "sweet, innocent, honest, proud",
+  "expression": "soft open smile, bright trusting eyes",
+  "face": "a handsome young adult wolf face with cream fur, a warm brown patch over the left eye and another across the right cheek, a white muzzle, a pink-brown nose, large round hazel eyes, soft floppy-tipped brown ears; a curly fawn mop of hair growing out of his crown fur, falling between the ears and over his brow",
+  "body": "bara",
+  "bodyText": "bara furry build, massive rounded pecs, thick arms and sculpted abs, cream fur with big brown patches on the shoulders and back, fluffy white chest, cream tail with a brown tip",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "side-tied wrap tunic and leggings",
+  "clothes": "a snug baby-blue cotton wrap tunic crossed flat over his pecs and tied down one side with clover-green tapes, its short cap sleeves tight around his biceps and its hem ending at the hip, skin-close oatmeal wool leggings, a small brass cowbell on a clover-green cord at his throat, soft clover-green felt boots to the calf",
+  "palette": [
+   [
+    "baby blue",
+    "#a7d3f2"
+   ],
+   [
+    "oatmeal",
+    "#d9c7a3"
+   ],
+   [
+    "clover",
+    "#4f9a4b"
+   ]
+  ],
+  "kit": "a wooden milking pail with a rope handle and a soft grooming brush",
+  "variant": "milking pail",
+  "work": "Animal Handling: milks and brushes the cows in the dairy barn",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-2",
+  "name": "Wolfkin horse-clan raider",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A wild wolfkin raider from the horse clans who is loud with people and gentle with horses.",
+  "personality": "wild, loud, proud, good-humoured",
+  "expression": "fierce fanged grin, one brow raised in challenge",
+  "face": "a bold, ruggedly handsome wolf face with red-brown fur, a cream muzzle, a strong broad jaw, burning golden eyes, a chalk-white stripe down the bridge of the nose; a tall black mohawk growing out of his crown fur, running into long braids bound with horsehair at the nape",
+  "body": "bara",
+  "bodyText": "bara furry build, enormous shoulders, heavy pecs, carved abs and powerful rider's thighs, red-brown fur, cream furry chest and stomach, blue handprints painted on the chest and one thigh, bushy black-tipped tail",
+  "heightCm": 194,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "breechclout with a bare painted chest",
+  "clothes": "a bare furry chest with bright blue handprint paint, black horsehair tassels on a horsehide shoulder strap, a snug horsehide-brown breechclout wrapped close around the hips under a plain chalk-white braided belt with nothing hanging from it, bare thighs, horsehide riding boots with chalk-white lacing",
+  "palette": [
+   [
+    "horsehide",
+    "#b5713f"
+   ],
+   [
+    "paint blue",
+    "#1e88c9"
+   ],
+   [
+    "chalk",
+    "#eeebe3"
+   ]
+  ],
+  "kit": "a coiled rawhide lasso and a braided horsehair bridle with blue beads",
+  "variant": "lasso and bridle",
+  "work": "Animal Handling: calms and grooms horses in the stables",
+  "lowerGarment": "a snug horsehide-brown breechclout wrapped close around the hips",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-3",
+  "name": "Wolfkin basilisk keeper",
+  "archetypeFamily": "gentle giant",
+  "twist": "A big, gentle wolfkin who looks after a basilisk and other dangerous beasts with endless patience.",
+  "personality": "gentle, slow, warm, fearless",
+  "expression": "calm half-lidded eyes, small patient smile",
+  "face": "a broad, kindly and handsome wolf face with grizzled salt-and-pepper grey fur, a pale grey muzzle, thick fluffy cheek ruffs, sleepy moss-green eyes, a heavy square chin, an old pale bite mark across one ear; short sleek fur over his crown, no head hair",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, big muscles with a big round belly, tree-trunk arms and wide shoulders, grizzled grey fur, pale furry chest and belly, thick grey tail",
+  "heightCm": 197,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "quilted leather keeper's armour",
+  "clothes": "a thick diamond-quilted green leather cuirass buckled around his round belly and marked with old bite scars, a high dusk-purple padded throat guard, quilted green thigh guards over dusk-purple trousers, oversized yellow leather gauntlets up to the elbows, heavy buckled boots",
+  "palette": [
+   [
+    "quilt green",
+    "#4a7a4d"
+   ],
+   [
+    "glove yellow",
+    "#e4b84b"
+   ],
+   [
+    "dusk purple",
+    "#57446e"
+   ]
+  ],
+  "kit": "a dented iron feed bucket and a long blunt-tipped wooden handling hook, no taller than his shoulder",
+  "variant": "bucket and hook",
+  "work": "Animal Handling: feeds the basilisk and strange beasts at the zoo",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-4",
+  "name": "Wolfkin hill shepherd",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sour old wolfkin shepherd who complains about people and cares tenderly for his sheep.",
+  "personality": "sour, tired, sharp-tongued, secretly kind",
+  "expression": "wry sidelong look, faint crooked smirk",
+  "face": "a lean, striking wolf face with pale grey fur, darker charcoal ears, a long elegant white muzzle, narrow amber eyes with dark rims; long untidy ash-coloured hair growing out of his crown fur, falling between the ears and over both shoulders, one loose lock across the brow",
+  "body": "hunk",
+  "bodyText": "hunk furry build, broad shoulders, firm defined chest and a trim waist, pale grey fur, white furry chest, long smoky-tipped tail",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "hooded wool cloak over a long tunic",
+  "clothes": "a heavy hooded cloak of undyed raw wool with the hood down, pinned at the collar with a carved horn clasp, over a loose knee-length thistle-purple tunic with long sleeves, a wide peat-brown leather belt, loose peat-brown trousers, soft boots wrapped in wool strips",
+  "palette": [
+   [
+    "raw wool",
+    "#dcd5c4"
+   ],
+   [
+    "thistle",
+    "#8d6a9f"
+   ],
+   [
+    "peat",
+    "#453528"
+   ]
+  ],
+  "kit": "a shoulder-high ash-wood shepherd's crook with a curled ram's-horn head, and a small pouch of lamb splints",
+  "variant": "shepherd's crook",
+  "work": "Animal Handling: shears the sheep and nurses lame lambs",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-5",
+  "name": "Wolfkin stable novice",
+  "archetypeFamily": "earnest rookie",
+  "twist": "An eager young wolfkin stable hand who is still learning and always gets back on after a fall.",
+  "personality": "eager, stubborn, cheerful, curious",
+  "expression": "determined toothy grin, slight proud blush",
+  "face": "a fresh, good-looking young adult wolf face with light tan fur, a white muzzle, one upright ear and one bent at the tip, wide bright blue eyes, a smudge of dust on the nose, strong brows; tufty hazel hair sticking up out of his crown fur in every direction, with a few stalks of hay caught in it",
+  "body": "hunk",
+  "bodyText": "hunk furry build, athletic shoulders, firm pecs and tight abs, light tan fur, white furry chest and stomach, a fluffy tan tail with a white tip",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sleeveless open jerkin over a bare chest",
+  "clothes": "a sleeveless currant-red leather jerkin worn open over his bare white-furred chest and abs, close-fitted cornflower-blue riding breeches with mismatched hay-yellow patches on the knees and seat, a hay-yellow cord belt, hay-yellow cloth wraps on both wrists, scuffed knee-high riding boots",
+  "palette": [
+   [
+    "currant jerkin",
+    "#7c2348"
+   ],
+   [
+    "hay",
+    "#ecd06a"
+   ],
+   [
+    "cornflower breeches",
+    "#7d9be0"
+   ]
+  ],
+  "kit": "an oval wooden curry brush with stiff bristles and a knotted rope halter",
+  "variant": "brush and halter",
+  "work": "Animal Handling: brushes, waters and feeds mules and cart horses",
+  "mark": ""
+ }
+]

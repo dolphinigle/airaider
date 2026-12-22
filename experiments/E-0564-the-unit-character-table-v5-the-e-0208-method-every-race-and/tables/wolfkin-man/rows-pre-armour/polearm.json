@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-1",
+  "name": "Wolfkin threshold halberdier",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A devoted wolfkin halberdier who has guarded his lady's door faithfully for many years.",
+  "personality": "loyal, formal, patient, shy",
+  "expression": "composed and dutiful, a faint blush over the muzzle",
+  "face": "light grey wolf face with a clean white muzzle and white cheeks, a straight noble snout, a strong square jaw, calm sky-blue eyes under level dark grey brows, tall upright ears with white inner fur, a faint pink blush across the bridge of the nose; short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "bara furry build, light grey fur with a white chest, massive shoulders, heavy pecs, sculpted abs, thick arms and thighs, a neatly brushed grey tail",
+  "heightCm": 195,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "full plate with surcoat",
+  "clothes": "mirror-polished silver full plate shaped to his broad chest, a sleeveless sky-blue surcoat with navy trim belted at the waist and falling to mid-thigh, rounded silver pauldrons edged in navy, silver gauntlets and greaves, an open-faced silver helm with ear openings and a short sky-blue plume, his whole face showing",
+  "palette": [
+   [
+    "polished silver",
+    "#c3cbd3"
+   ],
+   [
+    "sky surcoat",
+    "#5aa7dd"
+   ],
+   [
+    "navy trim",
+    "#1e2a4a"
+   ]
+  ],
+  "kit": "a shoulder-high ceremonial halberd with an engraved silver axe blade, a navy-wrapped shaft and a small sky-blue tassel",
+  "variant": "ceremonial halberd",
+  "work": "Leadership: sets the guard rota and runs the household",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-2",
+  "name": "Wolfkin pitchfork-partisan recruit",
+  "archetypeFamily": "earnest rookie",
+  "twist": "An eager young wolfkin farmhand who trains every day with a partisan made from his old pitchfork.",
+  "personality": "eager, honest, tireless, grateful",
+  "expression": "bright, determined grin, ears pricked",
+  "face": "wheat-tan wolf face with a white muzzle and white brow spots, a short broad snout, big warm hazel eyes, a young adult's firm jaw, one fang showing in his grin; springy light-brown head hair growing out of his crown fur, pushed up by a barn-red cloth headband, the ears clear",
+  "body": "hunk",
+  "bodyText": "hunky furry build, wheat-tan fur with a white chest, farm-built shoulders and forearms, firm pecs, defined abs, strong thighs, a bushy tan tail with a white tip",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted padded gambeson with hose",
+  "clothes": "a snug sand-coloured quilted gambeson laced down the front and tight over his chest and arms, ending at the hip, close-fitting green wool hose, pale leather bracers covered in tiny ink drawings of stances and spear strokes, oversized barn-red leather gloves, a plain leather belt, sturdy brown farm boots",
+  "palette": [
+   [
+    "gambeson sand",
+    "#dfc894"
+   ],
+   [
+    "hose green",
+    "#3e8e41"
+   ],
+   [
+    "barn red",
+    "#a8322a"
+   ]
+  ],
+  "kit": "a shoulder-high partisan reforged from a pitchfork, a broad leaf blade between two shortened outer tines, on a worn hay-polished ash shaft",
+  "variant": "pitchfork partisan",
+  "work": "Nature: ploughs, sows and brings in hay on the farm",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-3",
+  "name": "Wolfkin last-of-the-regiment pikeman",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A gentle wolfkin pikeman, the last of his regiment, who quietly watches over his new comrades.",
+  "personality": "quiet, gentle, watchful, mournful",
+  "expression": "soft, faraway gaze, a tired half-smile",
+  "face": "grey-brown wolf face with a paler muzzle, a long handsome snout, heavy-lidded amber eyes with dark fur shadows beneath them, a torn tip on the right ear; overgrown near-black head hair growing out of his crown fur, tied in a loose low tail with strands falling beside one eye, the ears clear",
+  "body": "bara",
+  "bodyText": "bara furry build, grey-brown fur with a paler chest streaked by white scars, wide heavy shoulders, thick pecs, sculpted abs, powerful forearms, a full dark-tipped tail",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "worn infantry coat",
+  "clothes": "a knee-length faded green regimental coat fitted close over his big chest and shoulders, the high collar and top buttons undone to show the pale scarred chest fur, tarnished gold epaulettes patched with green thread, a wide black mourning sash round the waist, straight black trousers, old black marching boots with water-stained tops",
+  "palette": [
+   [
+    "faded regiment",
+    "#6c8a72"
+   ],
+   [
+    "tarnished epaulette",
+    "#b39b57"
+   ],
+   [
+    "mourning black",
+    "#222225"
+   ]
+  ],
+  "kit": "an ash pike cut down to shoulder height, with a narrow steel point, long iron cheek straps and a strip of faded green regimental cloth tied below the head",
+  "variant": "cut-down ash pike",
+  "work": "Crafting: twists ropes and planes planks for boats and bridges",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-4",
+  "name": "Wolfkin boar-hunting warlord",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A loud wolfkin warlord who hunts with a boar spear and falls in love with anyone strong.",
+  "personality": "loud, generous, shameless, passionate",
+  "expression": "huge fanged grin, eyes alight with challenge",
+  "face": "dark rust wolf face with a cream muzzle and cream cheek ruffs, a thick blunt snout, fierce golden-yellow eyes, bushy dark brows, big lower fangs, one orange paint stripe under each eye; a wild auburn mane of head hair growing out of his crown fur down past his shoulders, locks threaded through carved tusk rings, the ears clear",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, dark rust fur with a cream chest and belly, big muscles with a big round belly, bold orange tribal tattoos in swirling bands round the belly and upper arms, boulder shoulders, huge arms, tree-trunk thighs, a thick shaggy rust tail",
+  "heightCm": 192,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "barbarian loincloth",
+  "clothes": "a short fitted boar-hide loincloth in dark bristled brown on a thick hide belt with nothing hanging from it, a broad collar of curved ivory boar tusks resting on his bare chest, boar-hide wrist guards, hide-wrapped shins and bare paws",
+  "palette": [
+   [
+    "boar hide",
+    "#6a4a3c"
+   ],
+   [
+    "warpaint orange",
+    "#ff7a1c"
+   ],
+   [
+    "tusk",
+    "#f1e7cb"
+   ]
+  ],
+  "kit": "a heavy shoulder-high boar spear with a wide leaf blade, two iron stopping lugs and a thick shaft bound in boar hide",
+  "variant": "lugged boar spear",
+  "work": "Survival: hunts boar for meat and cures the hides",
+  "lowerGarment": "a short fitted boar-hide loincloth in dark bristled brown",
+  "mark": "tattoo: swirling orange tribal bands round belly and upper arms"
+ }
+]

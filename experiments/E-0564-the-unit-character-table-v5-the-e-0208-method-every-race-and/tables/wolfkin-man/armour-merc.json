@@ -1,0 +1,2023 @@
+[
+ {
+  "id": "crafting-5",
+  "name": "Wolfkin siege-veteran ropemaker",
+  "twist": "A quiet wolfkin veteran who once built siege engines and now makes rope with steady care.",
+  "job": "Crafting (work skill)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "leather half-armour",
+   "clothes": "battered saddle-brown leather half-armour, a fitted breastplate with a single layered pauldron on the left shoulder and scuffed bracers, buckled over a faded-teal linen ropemaker's shirt open at the throat with sleeves rolled above the bracers, leather tool loops along a wide hip belt, bone-grey wool breeches, worn knee boots",
+   "palette": [
+    [
+     "faded teal",
+     "#5d8583"
+    ],
+    [
+     "saddle",
+     "#9a6238"
+    ],
+    [
+     "bone grey",
+     "#c9c5ba"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "leather half-armour",
+   "clothes": "battered saddle-brown leather half-armour, a fitted breastplate with a single layered pauldron on the left shoulder and scuffed bracers, buckled over a faded-teal linen ropemaker's shirt open at the throat with sleeves rolled above the bracers, leather tool loops along a wide hip belt, bone-grey wool breeches, worn knee boots",
+   "palette": [
+    [
+     "faded teal",
+     "#5d8583"
+    ],
+    [
+     "saddle",
+     "#9a6238"
+    ],
+    [
+     "bone grey",
+     "#c9c5ba"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "negotiation-4",
+  "name": "Wolfkin mercenary contract broker",
+  "twist": "A cold wolfkin broker who puts a price on every fight and always keeps his bargains.",
+  "job": "Negotiation (work skill)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "brigandine with half-cloak",
+   "clothes": "a fitted gunmetal blue brigandine with rows of dull copper rivets over a dark padded arming coat, an ash grey half-cloak with a thick fur collar hung from the left shoulder, a wide leather belt studded with old copper coins, copper-edged steel bracers, dark gunmetal trousers and heavy buckled boots; only his head, hands and tail show",
+   "palette": [
+    [
+     "gunmetal blue",
+     "#3d4a5c"
+    ],
+    [
+     "dull copper",
+     "#b06c46"
+    ],
+    [
+     "ash",
+     "#cfcfcb"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "brigandine with half-cloak",
+   "clothes": "a fitted gunmetal blue brigandine with rows of dull copper rivets over a dark padded arming coat, an ash grey half-cloak with a thick fur collar hung from the left shoulder, a wide leather belt studded with old copper coins, copper-edged steel bracers, dark gunmetal trousers and heavy buckled boots; only his head, hands and tail show",
+   "palette": [
+    [
+     "gunmetal blue",
+     "#3d4a5c"
+    ],
+    [
+     "dull copper",
+     "#b06c46"
+    ],
+    [
+     "ash",
+     "#cfcfcb"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "lore-4",
+  "name": "Wolfkin tin-armoured ballad collector",
+  "twist": "An excitable wolfkin in homemade tin armour who collects heroes' ballads and dreams of being a hero himself.",
+  "job": "Lore (work skill)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "home-made tourney half-plate over a tunic",
+   "clothes": "a home-made tourney half-plate of hammered grey-green kitchen tin, with a rounded breastplate, pot-lid shoulder guards and baking-tin shin guards, strapped over a thigh-length quilted tourney-green tunic and green hose, bright pink favour ribbons tied at both arms and the belt; his soft belly rounds out the tunic below the breastplate",
+   "palette": [
+    [
+     "kitchen tin",
+     "#a9b0a0"
+    ],
+    [
+     "favour pink",
+     "#ff6f91"
+    ],
+    [
+     "tourney green",
+     "#2faa4f"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "home-made tourney half-plate over a tunic",
+   "clothes": "a home-made tourney half-plate of hammered grey-green kitchen tin, with a rounded breastplate, pot-lid shoulder guards and baking-tin shin guards, strapped over a thigh-length quilted tourney-green tunic and green hose, bright pink favour ribbons tied at both arms and the belt; his soft belly rounds out the tunic below the breastplate",
+   "palette": [
+    [
+     "kitchen tin",
+     "#a9b0a0"
+    ],
+    [
+     "favour pink",
+     "#ff6f91"
+    ],
+    [
+     "tourney green",
+     "#2faa4f"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "animal-handling-3",
+  "name": "Wolfkin basilisk keeper",
+  "twist": "A big, gentle wolfkin who looks after a basilisk and other dangerous beasts with endless patience.",
+  "job": "Animal Handling (work skill)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "quilted leather keeper's armour",
+   "clothes": "a thick diamond-quilted green leather cuirass buckled around his round belly and marked with old bite scars, a high dusk-purple padded throat guard, quilted green thigh guards over dusk-purple trousers, oversized yellow leather gauntlets up to the elbows, heavy buckled boots",
+   "palette": [
+    [
+     "quilt green",
+     "#4a7a4d"
+    ],
+    [
+     "glove yellow",
+     "#e4b84b"
+    ],
+    [
+     "dusk purple",
+     "#57446e"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "quilted leather keeper's armour",
+   "clothes": "a thick diamond-quilted green leather cuirass buckled around his round belly and marked with old bite scars, a high dusk-purple padded throat guard, quilted green thigh guards over dusk-purple trousers, oversized yellow leather gauntlets up to the elbows, heavy buckled boots",
+   "palette": [
+    [
+     "quilt green",
+     "#4a7a4d"
+    ],
+    [
+     "glove yellow",
+     "#e4b84b"
+    ],
+    [
+     "dusk purple",
+     "#57446e"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "survival-3",
+  "name": "Wolfkin marsh ranger",
+  "twist": "A scornful wolfkin ranger who sells his maps to anyone and quietly keeps the marsh villagers safe.",
+  "job": "Survival (work skill)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "leather ranger armour with bark-scaled shoulders",
+   "clothes": "a scuffed swamp-olive leather cuirass shaped close to his broad chest, large layered bark-brown shoulder scales cut like tree bark, matching bracers and thigh guards, dark bark-brown trousers, tall mud-stained boots, a torn marsh-mist grey-green cloak with a frayed hem falling to his calves",
+   "palette": [
+    [
+     "swamp olive",
+     "#5b6130"
+    ],
+    [
+     "bark",
+     "#6e4f3a"
+    ],
+    [
+     "marsh mist",
+     "#b8c9b4"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "leather ranger armour with bark-scaled shoulders",
+   "clothes": "a scuffed swamp-olive leather cuirass shaped close to his broad chest, large layered bark-brown shoulder scales cut like tree bark, matching bracers and thigh guards, dark bark-brown trousers, tall mud-stained boots, a torn marsh-mist grey-green cloak with a frayed hem falling to his calves",
+   "palette": [
+    [
+     "swamp olive",
+     "#5b6130"
+    ],
+    [
+     "bark",
+     "#6e4f3a"
+    ],
+    [
+     "marsh mist",
+     "#b8c9b4"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "two-handed-heavy-2",
+  "name": "Wolfkin iron-maul berserker",
+  "twist": "A placid wolfkin mule-driver who fights with a huge iron maul and goes wild at the sight of blood.",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "black iron plate over mail",
+   "clothes": "dented black iron chest plates strapped over a sleeveless mail shirt, a great domed belly-plate curving over his round belly, a wide rage-red wool sash under the plate, thick upper arms bare above tarnished brass-edged iron vambraces, loose rage-red padded trousers under iron knee plates, heavy black boots, an open-faced black iron helm with two short curved horns",
+   "palette": [
+    [
+     "black iron",
+     "#2f3136"
+    ],
+    [
+     "rage red",
+     "#c21f1f"
+    ],
+    [
+     "tarnish",
+     "#8f8456"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "black iron plate over mail",
+   "clothes": "dented black iron chest plates strapped over a sleeveless mail shirt, a great domed belly-plate curving over his round belly, a wide rage-red wool sash under the plate, thick upper arms bare above tarnished brass-edged iron vambraces, loose rage-red padded trousers under iron knee plates, heavy black boots, an open-faced black iron helm with two short curved horns",
+   "palette": [
+    [
+     "black iron",
+     "#2f3136"
+    ],
+    [
+     "rage red",
+     "#c21f1f"
+    ],
+    [
+     "tarnish",
+     "#8f8456"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "two-handed-heavy-3",
+  "name": "Wolfkin great-axe executioner",
+  "twist": "A cold wolfkin executioner who takes any job with his great axe as long as he is paid.",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "half-plate with a hooded mantle",
+   "clothes": "deep blue enamelled half-plate with a sculpted breastplate and steel edges, a torn-hemmed executioner-blue hooded mantle over the shoulders with the hood framing his open face, cold steel clawed gauntlets to the elbow, a dried-ochre leather belt with a fat coin purse, fitted dark blue padded trousers, steel greaves over ochre leather boots",
+   "palette": [
+    [
+     "executioner blue",
+     "#26407c"
+    ],
+    [
+     "cold steel",
+     "#aab4bf"
+    ],
+    [
+     "dried ochre",
+     "#a8783a"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "half-plate with a hooded mantle",
+   "clothes": "deep blue enamelled half-plate with a sculpted breastplate and steel edges, a torn-hemmed executioner-blue hooded mantle over the shoulders with the hood framing his open face, cold steel clawed gauntlets to the elbow, a dried-ochre leather belt with a fat coin purse, fitted dark blue padded trousers, steel greaves over ochre leather boots",
+   "palette": [
+    [
+     "executioner blue",
+     "#26407c"
+    ],
+    [
+     "cold steel",
+     "#aab4bf"
+    ],
+    [
+     "dried ochre",
+     "#a8783a"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "polearm-1",
+  "name": "Wolfkin threshold halberdier",
+  "twist": "A devoted wolfkin halberdier who has guarded his lady's door faithfully for many years.",
+  "job": "Polearm (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "full plate with surcoat",
+   "clothes": "mirror-polished silver full plate shaped to his broad chest, a sleeveless sky-blue surcoat with navy trim belted at the waist and falling to mid-thigh, rounded silver pauldrons edged in navy, silver gauntlets and greaves, an open-faced silver helm with ear openings and a short sky-blue plume, his whole face showing",
+   "palette": [
+    [
+     "polished silver",
+     "#c3cbd3"
+    ],
+    [
+     "sky surcoat",
+     "#5aa7dd"
+    ],
+    [
+     "navy trim",
+     "#1e2a4a"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate with surcoat",
+   "clothes": "mirror-polished silver full plate shaped to his broad chest, a sleeveless sky-blue surcoat with navy trim belted at the waist and falling to mid-thigh, rounded silver pauldrons edged in navy, silver gauntlets and greaves, an open-faced silver helm with ear openings and a short sky-blue plume, his whole face showing",
+   "palette": [
+    [
+     "polished silver",
+     "#c3cbd3"
+    ],
+    [
+     "sky surcoat",
+     "#5aa7dd"
+    ],
+    [
+     "navy trim",
+     "#1e2a4a"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "weapon-and-shield-1",
+  "name": "Wolfkin tower-shield guardian",
+  "twist": "A gentle, timid wolfkin giant who protects everyone around him with a shield as big as a door.",
+  "job": "Weapon and shield (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "full plate, enamelled guardian",
+   "clothes": "broad rounded full plate enamelled moss green with warm brass rims, a deep breastplate shaped to his big chest, oversized tower pauldrons, an open-faced green helm, a thick quilted rose-pink scarf wrapped at the neck, brass-buckled plate greaves over dark padded trousers",
+   "palette": [
+    [
+     "moss enamel",
+     "#5e7f4a"
+    ],
+    [
+     "warm brass",
+     "#c79b4b"
+    ],
+    [
+     "scarf rose",
+     "#d67f86"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, enamelled guardian",
+   "clothes": "broad rounded full plate enamelled moss green with warm brass rims, a deep breastplate shaped to his big chest, oversized tower pauldrons, an open-faced green helm, a thick quilted rose-pink scarf wrapped at the neck, brass-buckled plate greaves over dark padded trousers",
+   "palette": [
+    [
+     "moss enamel",
+     "#5e7f4a"
+    ],
+    [
+     "warm brass",
+     "#c79b4b"
+    ],
+    [
+     "scarf rose",
+     "#d67f86"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "weapon-and-shield-2",
+  "name": "Wolfkin shield-wall sergeant",
+  "twist": "A steady wolfkin sergeant who leads from the front with his axe and shield and knows everyone by name.",
+  "job": "Weapon and shield (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "lamellar, sleeveless with fur mantle",
+   "clothes": "a sleeveless red lamellar cuirass laced with birch-gold cord and belted tight at the waist, two small round gold bosses on the chest, a thick grey fur mantle over the shoulders, bare furry upper arms with gold arm rings, red lamellar thigh guards over charcoal wool trousers, fur-topped boots",
+   "palette": [
+    [
+     "lamellar red",
+     "#a92a20"
+    ],
+    [
+     "mantle grey",
+     "#7c7f80"
+    ],
+    [
+     "birch gold",
+     "#e7c77a"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "lamellar, sleeveless with fur mantle",
+   "clothes": "a sleeveless red lamellar cuirass laced with birch-gold cord and belted tight at the waist, two small round gold bosses on the chest, a thick grey fur mantle over the shoulders, bare furry upper arms with gold arm rings, red lamellar thigh guards over charcoal wool trousers, fur-topped boots",
+   "palette": [
+    [
+     "lamellar red",
+     "#a92a20"
+    ],
+    [
+     "mantle grey",
+     "#7c7f80"
+    ],
+    [
+     "birch gold",
+     "#e7c77a"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "dual-wield-4",
+  "name": "Wolfkin sword-and-dagger sellsword",
+  "twist": "A cold wolfkin sellsword who fights with sword and dagger and keeps his distance from everyone.",
+  "job": "Dual wield (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "black mail with a single pauldron",
+   "clothes": "a close-fitting matte black mail hauberk to mid-thigh, belted tight at the waist, its collar split to show pale chest fur, one plain steel pauldron on the left shoulder, wrap-grey cloth bindings from wrist to elbow and around the shins, narrow black trousers, black boots, a thin venom-green cord with two knots tied around the belt",
+   "palette": [
+    [
+     "matte mail",
+     "#2a2d33"
+    ],
+    [
+     "wrap grey",
+     "#8c9298"
+    ],
+    [
+     "venom",
+     "#5fbf4a"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "black mail with a single pauldron",
+   "clothes": "a close-fitting matte black mail hauberk to mid-thigh, belted tight at the waist, its collar split to show pale chest fur, one plain steel pauldron on the left shoulder, wrap-grey cloth bindings from wrist to elbow and around the shins, narrow black trousers, black boots, a thin venom-green cord with two knots tied around the belt",
+   "palette": [
+    [
+     "matte mail",
+     "#2a2d33"
+    ],
+    [
+     "wrap grey",
+     "#8c9298"
+    ],
+    [
+     "venom",
+     "#5fbf4a"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "single-weapon-4",
+  "name": "Wolfkin battlefield surgeon swordsman",
+  "twist": "A blunt wolfkin surgeon who treats the wounded and cuts down enemies with the same steady hand.",
+  "job": "Single weapon (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "brigandine",
+   "clothes": "a plain sand-coloured brigandine with rows of small dull rivets, strapped close over his broad chest and ending at the hip, over a cold-blue padded shirt with sleeves rolled to the elbow, long brick-red leather gloves, a brick-red chest strap and belt fitted with buckled sand pouches, fitted cold-blue trousers, and sturdy brick-red boots with steel knee guards",
+   "palette": [
+    [
+     "brigandine sand",
+     "#c9b48a"
+    ],
+    [
+     "glove brick",
+     "#94402c"
+    ],
+    [
+     "cold blue",
+     "#4d7fa3"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "brigandine",
+   "clothes": "a plain sand-coloured brigandine with rows of small dull rivets, strapped close over his broad chest and ending at the hip, over a cold-blue padded shirt with sleeves rolled to the elbow, long brick-red leather gloves, a brick-red chest strap and belt fitted with buckled sand pouches, fitted cold-blue trousers, and sturdy brick-red boots with steel knee guards",
+   "palette": [
+    [
+     "brigandine sand",
+     "#c9b48a"
+    ],
+    [
+     "glove brick",
+     "#94402c"
+    ],
+    [
+     "cold blue",
+     "#4d7fa3"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "melee-natural-or-beast-3",
+  "name": "Wolfkin iron-mantled berserker",
+  "twist": "A calm wolfkin berserker who lost his fear to a witch and walks into any fight with bare claws.",
+  "job": "Natural weapons (Melee fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "barbarian plate, fur and chain",
+   "clothes": "a pair of huge cracked plum-iron shoulder plates with ember-orange enamel along the cracks, a shaggy moonlight-blue wolf-pelt mantle held by two heavy iron chains across his bare blood-brown chest, a broad plum-iron waist guard over fitted charcoal wool trousers, ember-orange cloth wound around both forearms above the bare clawed hands, plum-iron knee plates and heavy steel boots with hooked steel claws at the toes",
+   "palette": [
+    [
+     "plum iron",
+     "#5c3a5e"
+    ],
+    [
+     "forge ember",
+     "#d9752a"
+    ],
+    [
+     "moonlight blue",
+     "#a9c1e6"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "barbarian plate, fur and chain",
+   "clothes": "a pair of huge cracked plum-iron shoulder plates with ember-orange enamel along the cracks, a shaggy moonlight-blue wolf-pelt mantle held by two heavy iron chains across his bare blood-brown chest, a broad plum-iron waist guard over fitted charcoal wool trousers, ember-orange cloth wound around both forearms above the bare clawed hands, plum-iron knee plates and heavy steel boots with hooked steel claws at the toes",
+   "palette": [
+    [
+     "plum iron",
+     "#5c3a5e"
+    ],
+    [
+     "forge ember",
+     "#d9752a"
+    ],
+    [
+     "moonlight blue",
+     "#a9c1e6"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "melee-unorthodox-4",
+  "name": "Wolfkin war-scythe gravedigger",
+  "twist": "A silent wolfkin gravedigger who fights with a war scythe and buries every fallen enemy with respect.",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "scale armour",
+   "clothes": "a knee-length coat of overlapping earth-brown iron scales, fitted close over his great chest and belly, a wide lichen-silver iron collar, a tattered funeral-violet hood with a short ragged shoulder cape, a broad dark leather belt, dark brown padded trousers, silver-grey iron gauntlets and heavy mud-brown boots; only his face shows",
+   "palette": [
+    [
+     "grave earth",
+     "#4d3b2c"
+    ],
+    [
+     "lichen silver",
+     "#b7bda9"
+    ],
+    [
+     "funeral violet",
+     "#4e3b6b"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "scale armour",
+   "clothes": "a knee-length coat of overlapping earth-brown iron scales, fitted close over his great chest and belly, a wide lichen-silver iron collar, a tattered funeral-violet hood with a short ragged shoulder cape, a broad dark leather belt, dark brown padded trousers, silver-grey iron gauntlets and heavy mud-brown boots; only his face shows",
+   "palette": [
+    [
+     "grave earth",
+     "#4d3b2c"
+    ],
+    [
+     "lichen silver",
+     "#b7bda9"
+    ],
+    [
+     "funeral violet",
+     "#4e3b6b"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "bow-4",
+  "name": "Wolfkin forest-warden flatbow archer",
+  "twist": "A friendly wolfkin forest warden who guards the woods with his bow and helps lost travellers.",
+  "job": "Bow (Ranged fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "sleeveless leather armour",
+   "clothes": "a sleeveless warden-green leather cuirass shaped to his chest and waist, its low neckline showing a tuft of cream chest fur, layered oak-brown leather pauldrons cut like oak leaves, a short primrose-yellow cloak to the mid-back, a skirt of green leather strips over oak-brown trousers, brown bracers and sturdy knee boots; his thick upper arms bare",
+   "palette": [
+    [
+     "warden green",
+     "#3c9a5f"
+    ],
+    [
+     "oak brown",
+     "#81552f"
+    ],
+    [
+     "primrose",
+     "#f6e58d"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "sleeveless leather armour",
+   "clothes": "a sleeveless warden-green leather cuirass shaped to his chest and waist, its low neckline showing a tuft of cream chest fur, layered oak-brown leather pauldrons cut like oak leaves, a short primrose-yellow cloak to the mid-back, a skirt of green leather strips over oak-brown trousers, brown bracers and sturdy knee boots; his thick upper arms bare",
+   "palette": [
+    [
+     "warden green",
+     "#3c9a5f"
+    ],
+    [
+     "oak brown",
+     "#81552f"
+    ],
+    [
+     "primrose",
+     "#f6e58d"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "crossbow-4",
+  "name": "Wolfkin noble's bodyguard arbalester",
+  "twist": "A devoted wolfkin bodyguard who stays at his lord's side with a crossbow and trusts no stranger.",
+  "job": "Crossbow (Ranged fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "enamelled half-plate with a cape",
+   "clothes": "cream enamelled half-plate edged in gold, its breastplate moulded to his broad chest with a raised gold hound's-head crest, rounded pauldrons and cream gauntlets, a raspberry cape falling from both shoulders to the knee, a worn brown leather hound's collar with a gold ring at his throat, fitted raspberry breeches and cream greaves",
+   "palette": [
+    [
+     "enamel cream",
+     "#f0ead8"
+    ],
+    [
+     "cape raspberry",
+     "#b0337a"
+    ],
+    [
+     "crest gold",
+     "#d7ae45"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "enamelled half-plate with a cape",
+   "clothes": "cream enamelled half-plate edged in gold, its breastplate moulded to his broad chest with a raised gold hound's-head crest, rounded pauldrons and cream gauntlets, a raspberry cape falling from both shoulders to the knee, a worn brown leather hound's collar with a gold ring at his throat, fitted raspberry breeches and cream greaves",
+   "palette": [
+    [
+     "enamel cream",
+     "#f0ead8"
+    ],
+    [
+     "cape raspberry",
+     "#b0337a"
+    ],
+    [
+     "crest gold",
+     "#d7ae45"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "fire-4",
+  "name": "Wolfkin volcano sentinel",
+  "twist": "A quiet wolfkin sentinel from the volcano who guards the last burning coal of his lost village.",
+  "job": "Fire (Magic fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "scale",
+   "clothes": "a fitted knee-length coat of glossy black obsidian scales with lava-red light glowing along the seams, broad layered obsidian pauldrons, a heavy pumice-grey wool mantle pinned at the throat with a raw lava-stone brooch, black scaled gauntlets, dark padded trousers and iron-shod black boots",
+   "palette": [
+    [
+     "obsidian",
+     "#1b1a20"
+    ],
+    [
+     "lava",
+     "#d93a10"
+    ],
+    [
+     "pumice",
+     "#a79c94"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "scale",
+   "clothes": "a fitted knee-length coat of glossy black obsidian scales with lava-red light glowing along the seams, broad layered obsidian pauldrons, a heavy pumice-grey wool mantle pinned at the throat with a raw lava-stone brooch, black scaled gauntlets, dark padded trousers and iron-shod black boots",
+   "palette": [
+    [
+     "obsidian",
+     "#1b1a20"
+    ],
+    [
+     "lava",
+     "#d93a10"
+    ],
+    [
+     "pumice",
+     "#a79c94"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "dark-1",
+  "name": "Wolfkin shadow-bound black knight",
+  "twist": "A devoted wolfkin black knight who fights with living shadows and obeys his master without question.",
+  "job": "Dark (Magic fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "full plate, black knight",
+   "clothes": "full void-black plate armour moulded to a huge chest, broad layered pauldrons, heavy clawed gauntlets and plated boots, a soft cyan glow showing through the seams, a high gorget hung with old-copper chains, a short black cloak pinned at both shoulders, his head bare",
+   "palette": [
+    [
+     "void plate",
+     "#16141c"
+    ],
+    [
+     "glow cyan",
+     "#3fd0d8"
+    ],
+    [
+     "old copper",
+     "#a8603a"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, black knight",
+   "clothes": "full void-black plate armour moulded to a huge chest, broad layered pauldrons, heavy clawed gauntlets and plated boots, a soft cyan glow showing through the seams, a high gorget hung with old-copper chains, a short black cloak pinned at both shoulders, his head bare",
+   "palette": [
+    [
+     "void plate",
+     "#16141c"
+    ],
+    [
+     "glow cyan",
+     "#3fd0d8"
+    ],
+    [
+     "old copper",
+     "#a8603a"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "holy-2",
+  "name": "Wolfkin white-plate judge-paladin",
+  "twist": "A solemn wolfkin paladin who carries a great hammer and judges everyone fairly.",
+  "job": "Holy (Spirit fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "white full plate, paladin",
+   "clothes": "full plate enamelled cool white from a fitted gorget to pointed sabatons, the breastplate shaped to his chest and narrow at the waist, slim layered pauldrons with thin gold edges, a deep blue knee-length tabard with a plain gold pair of scales on the breast, a white sword belt, a plain gold circlet on his brow; only his head and tail show",
+   "palette": [
+    [
+     "judge plate",
+     "#e4e9ee"
+    ],
+    [
+     "tabard blue",
+     "#1d4ea5"
+    ],
+    [
+     "circlet gold",
+     "#e0b94f"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "white full plate, paladin",
+   "clothes": "full plate enamelled cool white from a fitted gorget to pointed sabatons, the breastplate shaped to his chest and narrow at the waist, slim layered pauldrons with thin gold edges, a deep blue knee-length tabard with a plain gold pair of scales on the breast, a white sword belt, a plain gold circlet on his brow; only his head and tail show",
+   "palette": [
+    [
+     "judge plate",
+     "#e4e9ee"
+    ],
+    [
+     "tabard blue",
+     "#1d4ea5"
+    ],
+    [
+     "circlet gold",
+     "#e0b94f"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "blood-4",
+  "name": "Wolfkin samurai blood-shield warden",
+  "twist": "A silent wolfkin samurai who turned his family's blood curse into a shield to protect others.",
+  "job": "Blood (Magic fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "samurai armour, lacquered",
+   "clothes": "sea-blue lacquered samurai armour laced with bright vermilion cords: a fitted chest plate moulded close to his broad torso, wide layered shoulder guards, plated sleeves and a short split skirt of lacquered plates, the neckline open enough to show white chest fur, sea-blue trousers tucked into lacquered shin guards, a vermilion waist cord with a bone-white fanged half-mask hanging at one hip",
+   "palette": [
+    [
+     "lacquer sea blue",
+     "#2f5d86"
+    ],
+    [
+     "cord vermilion",
+     "#d8432e"
+    ],
+    [
+     "mask bone",
+     "#e8dcc0"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "samurai armour, lacquered",
+   "clothes": "sea-blue lacquered samurai armour laced with bright vermilion cords: a fitted chest plate moulded close to his broad torso, wide layered shoulder guards, plated sleeves and a short split skirt of lacquered plates, the neckline open enough to show white chest fur, sea-blue trousers tucked into lacquered shin guards, a vermilion waist cord with a bone-white fanged half-mask hanging at one hip",
+   "palette": [
+    [
+     "lacquer sea blue",
+     "#2f5d86"
+    ],
+    [
+     "cord vermilion",
+     "#d8432e"
+    ],
+    [
+     "mask bone",
+     "#e8dcc0"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "faith-3",
+  "name": "Wolfkin battle-worn field chaplain",
+  "twist": "A weary wolfkin chaplain who has lost his faith but still prays for every wounded soldier.",
+  "job": "Faith (Spirit fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "half-plate over a robe",
+   "clothes": "scarred blue-grey steel half-plate, a dented breastplate, one large round pauldron and plated gauntlets, strapped over a deep violet wool robe split at the sides for riding; a pale flame-orange silk stole, frayed at the ends, under the pauldron; a broken silver relic chain with an empty setting across the breastplate; dark steel greaves and leather boots",
+   "palette": [
+    [
+     "chaplain slate",
+     "#6d8299"
+    ],
+    [
+     "vesper violet",
+     "#4a2a6a"
+    ],
+    [
+     "prayer flame",
+     "#f0a860"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "half-plate over a robe",
+   "clothes": "scarred blue-grey steel half-plate, a dented breastplate, one large round pauldron and plated gauntlets, strapped over a deep violet wool robe split at the sides for riding; a pale flame-orange silk stole, frayed at the ends, under the pauldron; a broken silver relic chain with an empty setting across the breastplate; dark steel greaves and leather boots",
+   "palette": [
+    [
+     "chaplain slate",
+     "#6d8299"
+    ],
+    [
+     "vesper violet",
+     "#4a2a6a"
+    ],
+    [
+     "prayer flame",
+     "#f0a860"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "draconic-1",
+  "name": "Wolfkin dragon-oath sentinel",
+  "twist": "A grave wolfkin sentinel who keeps his oath to a dying dragon and never tells a lie.",
+  "job": "Draconic (Spirit fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "dragon-scale armour",
+   "clothes": "a fitted cuirass of overlapping dragon-green scales moulded to his broad chest, matching scale pauldrons and thigh guards, a low bronze-edged collar set with short curved horn-coloured spikes, a heavy pitch-black mantle over the shoulders, black padded sleeves and trousers, horn-buckled boots",
+   "palette": [
+    [
+     "dragon green",
+     "#1e8a4c"
+    ],
+    [
+     "mantle pitch",
+     "#262b28"
+    ],
+    [
+     "horn",
+     "#cbb994"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "dragon-scale armour",
+   "clothes": "a fitted cuirass of overlapping dragon-green scales moulded to his broad chest, matching scale pauldrons and thigh guards, a low bronze-edged collar set with short curved horn-coloured spikes, a heavy pitch-black mantle over the shoulders, black padded sleeves and trousers, horn-buckled boots",
+   "palette": [
+    [
+     "dragon green",
+     "#1e8a4c"
+    ],
+    [
+     "mantle pitch",
+     "#262b28"
+    ],
+    [
+     "horn",
+     "#cbb994"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "animal-companion-2",
+  "name": "Wolfkin hawk falconer",
+  "twist": "A dry wolfkin falconer who talks only of money but loves his scarred hawk dearly.",
+  "job": "Animal companion (Spirit fighting style)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "sleeveless leather lamellar",
+   "clothes": "a fitted sleeveless cuirass of chestnut leather lamellar laced with hawk-eye yellow cord, open at the throat over white chest fur, bare silver upper arms, one long chestnut falconry gauntlet on the left arm, a hip-length jade wool cloak with a yellow clasp, slim dark chestnut trousers and laced boots",
+   "palette": [
+    [
+     "cloak jade",
+     "#3f8a78"
+    ],
+    [
+     "lamellar chestnut",
+     "#7a3e22"
+    ],
+    [
+     "hawk-eye yellow",
+     "#edc531"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "sleeveless leather lamellar",
+   "clothes": "a fitted sleeveless cuirass of chestnut leather lamellar laced with hawk-eye yellow cord, open at the throat over white chest fur, bare silver upper arms, one long chestnut falconry gauntlet on the left arm, a hip-length jade wool cloak with a yellow clasp, slim dark chestnut trousers and laced boots",
+   "palette": [
+    [
+     "cloak jade",
+     "#3f8a78"
+    ],
+    [
+     "lamellar chestnut",
+     "#7a3e22"
+    ],
+    [
+     "hawk-eye yellow",
+     "#edc531"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "spirit-unorthodox-4",
+  "name": "Wolfkin ghost-court marshal",
+  "twist": "A strict wolfkin marshal who commands the ghosts of dead soldiers and expects perfect order from them.",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "full plate, ceremonial marshal",
+   "clothes": "spotless antique-green full plate with a sculpted breastplate moulded to his broad chest, layered pauldrons and thin white enamel edging, ghost-blue gems set in the gorget, gauntlets and belt, a crisp marshal-white sash from shoulder to hip, white cloth at the collar, polished green greaves, head bare",
+   "palette": [
+    [
+     "antique green",
+     "#4f7566"
+    ],
+    [
+     "marshal white",
+     "#eff3ee"
+    ],
+    [
+     "ghost blue",
+     "#6fe0f5"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, ceremonial marshal",
+   "clothes": "spotless antique-green full plate with a sculpted breastplate moulded to his broad chest, layered pauldrons and thin white enamel edging, ghost-blue gems set in the gorget, gauntlets and belt, a crisp marshal-white sash from shoulder to hip, white cloth at the collar, polished green greaves, head bare",
+   "palette": [
+    [
+     "antique green",
+     "#4f7566"
+    ],
+    [
+     "marshal white",
+     "#eff3ee"
+    ],
+    [
+     "ghost blue",
+     "#6fe0f5"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "intimidation-4",
+  "name": "Wolfkin white-furred gatekeeper",
+  "twist": "A silent white-furred wolfkin who guards the gate with a heavy staff and never loses his calm.",
+  "job": "Intimidation (work skill)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "non-revealing, plain",
+   "clothingSubtype": "long greatcoat",
+   "clothes": "a floor-length abyss-black wool greatcoat buttoned to the throat, with a tall stiff collar, huge square shoulders and cold-moss green lining and cuffs, a gunsmoke-grey iron gorget over the collar, black leather gloves and iron-toed boots, only his head showing",
+   "palette": [
+    [
+     "abyss black",
+     "#101216"
+    ],
+    [
+     "cold moss",
+     "#56694f"
+    ],
+    [
+     "gunsmoke",
+     "#a2a6a3"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, massive gatekeeper's plate",
+   "clothes": "massive plain full plate in gunsmoke-grey iron with flat, slab-like surfaces, huge square pauldrons, a tall gorget standing round his neck below the jaw, thick plated arms and gauntlets, a skirt of broad iron plates, heavy square-toed greaves, cold-moss green padding showing at the elbows and knees, and a floor-length abyss-black wool cloak hanging behind his shoulders; only his head shows",
+   "palette": [
+    [
+     "abyss black",
+     "#101216"
+    ],
+    [
+     "cold moss",
+     "#56694f"
+    ],
+    [
+     "gunsmoke iron",
+     "#a2a6a3"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "two-handed-graceful-1",
+  "name": "Wolfkin exiled moon-glaive prince",
+  "twist": "A proud wolfkin prince in exile who fights with a glaive as gracefully as he was taught at court.",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "non-revealing, plain",
+   "clothingSubtype": "hanfu robes",
+   "clothes": "layered hanfu robes in white with a wisteria-purple outer robe, long trailing sleeves and hem, a crossed collar closed high at the throat, a wide wisteria sash tied flat at his narrow waist with a jade ring, white cloth boots; only his hands and face show",
+   "palette": [
+    [
+     "wisteria",
+     "#9c8fe0"
+    ],
+    [
+     "robe white",
+     "#fbfaff"
+    ],
+    [
+     "jade pin",
+     "#2fa58a"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "lamellar, long courtly coat over silk",
+   "clothes": "a slim ankle-length coat of small white-lacquered steel lamellar plates laced in rows with wisteria-purple silk cord, split at the sides, with narrow layered shoulder guards and a round polished mirror plate on the chest, over a wisteria silk robe whose long wide sleeves flow out from under the shoulder guards, a wide wisteria sash tied flat at his narrow waist with a jade ring, white cloth boots",
+   "palette": [
+    [
+     "wisteria",
+     "#9c8fe0"
+    ],
+    [
+     "lacquer white",
+     "#fbfaff"
+    ],
+    [
+     "jade ring",
+     "#2fa58a"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "two-handed-graceful-4",
+  "name": "Wolfkin longsword night commander",
+  "twist": "A calm wolfkin commander who leads and fights with a longsword without ever raising his voice.",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "revealing",
+   "clothingSubtype": "open chest, long coat",
+   "clothes": "a long tailored black coat with a vivid violet lining and moon-silver edging, worn fully open over his bare charcoal chest and abs, slim high-waisted black trousers with a moon-silver buckle, black gloves and tall polished boots",
+   "palette": [
+    [
+     "coat black",
+     "#18171f"
+    ],
+    [
+     "lining violet",
+     "#6a35b5"
+    ],
+    [
+     "moon silver",
+     "#d5d9e2"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, slim fluted plate",
+   "clothes": "slim moon-silver full plate with fine fluted ridges fanning over the chest, a sharply narrow waist, small pointed pauldrons, pointed elbow guards, slender fingered gauntlets, fluted thigh plates, greaves and long pointed steel shoes, black padding at the joints, a black sword belt, and a long black cape with a vivid violet lining falling from both shoulders",
+   "palette": [
+    [
+     "cape black",
+     "#18171f"
+    ],
+    [
+     "lining violet",
+     "#6a35b5"
+    ],
+    [
+     "moon silver",
+     "#d5d9e2"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "polearm-3",
+  "name": "Wolfkin last-of-the-regiment pikeman",
+  "twist": "A gentle wolfkin pikeman, the last of his regiment, who quietly watches over his new comrades.",
+  "job": "Polearm (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "military",
+   "clothingSubtype": "worn infantry coat",
+   "clothes": "a knee-length faded green regimental coat fitted close over his big chest and shoulders, the high collar and top buttons undone to show the pale scarred chest fur, tarnished gold epaulettes patched with green thread, a wide black mourning sash round the waist, straight black trousers, old black marching boots with water-stained tops",
+   "palette": [
+    [
+     "faded regiment",
+     "#6c8a72"
+    ],
+    [
+     "tarnished epaulette",
+     "#b39b57"
+    ],
+    [
+     "mourning black",
+     "#222225"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "mail, short-sleeved hauberk with a regimental surcoat",
+   "clothes": "a knee-length hauberk of dull iron mail with wide sleeves ending at the elbow, its split collar open on pale scarred chest fur, under a sleeveless faded green regimental surcoat patched with darker green thread and slit at the front for marching, a wide black mourning sash round the waist, bare furry forearms with plain black leather bracers, black trousers, old black marching boots with water-stained tops",
+   "palette": [
+    [
+     "faded regiment",
+     "#6c8a72"
+    ],
+    [
+     "dull iron mail",
+     "#8f918c"
+    ],
+    [
+     "mourning black",
+     "#222225"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "dark-4",
+  "name": "Wolfkin entombed sun-king",
+  "twist": "A haughty wolfkin king who woke from his tomb and still expects everyone to bow to him.",
+  "job": "Dark (Magic fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "revealing",
+   "clothingSubtype": "open chest, royal mantle",
+   "clothes": "a long tomb-black linen mantle with wide gold borders, worn fully open over a bare gold-dusted furry chest and abs, a broad jewelled collar of gold and lapis, gold bands on both upper arms, a knee-length pleated black linen kilt with a wide gold belt and a lapis sash, gold-strapped sandals",
+   "palette": [
+    [
+     "tomb gold",
+     "#d4a72c"
+    ],
+    [
+     "tomb black",
+     "#191613"
+    ],
+    [
+     "lapis",
+     "#1f48a8"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "scale, sleeveless royal scale open at the chest",
+   "clothes": "a sleeveless knee-length coat of small leaf-shaped golden scales sewn on tomb-black linen, fitted to his body and cut in a deep open neckline that bares his gold-dusted furry chest down to the breastbone, a broad jewelled collar of gold and lapis, gold bands on his bare upper arms, a wide gold belt with a lapis sash, golden scaled bracers, gold shin guards and gold-strapped sandals",
+   "palette": [
+    [
+     "tomb gold",
+     "#d4a72c"
+    ],
+    [
+     "tomb black",
+     "#191613"
+    ],
+    [
+     "lapis",
+     "#1f48a8"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "fire-2",
+  "name": "Wolfkin ballad-hero fire mage",
+  "twist": "An eager wolfkin fire mage who loves hero ballads and fights as if he were in one.",
+  "job": "Fire (Magic fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "non-revealing, body-hugging",
+   "clothingSubtype": "fitted tunic with tight leggings",
+   "clothes": "a tight hero-red wool tunic moulded to his chest and arms, with a high collar, yellow piping and singed cuffs, a long bright yellow scarf knotted at the throat, a wide brown leather belt with a brass sunburst buckle, tight navy leggings, and red knee boots with folded yellow tops",
+   "palette": [
+    [
+     "hero tunic red",
+     "#e8352b"
+    ],
+    [
+     "scarf yellow",
+     "#ffe14a"
+    ],
+    [
+     "legging navy",
+     "#283a78"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "mail, sleeveless mail shirt with a hero's tabard",
+   "clothes": "a bright steel mail shirt fitted close over his chest and ending at mid-thigh, cut sleeveless to bare his furry arms, under a narrow hero-red tabard with yellow piping and a plain yellow sunburst on the breast, a long bright yellow scarf knotted at the throat, a wide brown leather belt with a brass buckle, tight navy leggings, steel knee guards, and red knee boots with folded yellow tops",
+   "palette": [
+    [
+     "hero tabard red",
+     "#e8352b"
+    ],
+    [
+     "scarf yellow",
+     "#ffe14a"
+    ],
+    [
+     "legging navy",
+     "#283a78"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "bow-1",
+  "name": "Wolfkin mountain-pass longbow archer",
+  "twist": "A quiet wolfkin archer who has spent years watching over a mountain pass with his longbow.",
+  "job": "Bow (Ranged fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "non-revealing, body-hugging",
+   "clothingSubtype": "fitted wool tunic with tight leggings",
+   "clothes": "a pass-pine green wool tunic fitted close over his chest and arms and ending at the hip, a thick pale fur collar, a broad stone-grey leather belt, tight stone-grey wool leggings that show his thighs, a grey leather bracer and pine-green boots with pale fur cuffs; covered to the neck, his build clear under the wool",
+   "palette": [
+    [
+     "pass pine",
+     "#2f6248"
+    ],
+    [
+     "fur collar",
+     "#d2c3ad"
+    ],
+    [
+     "stone",
+     "#7b8187"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "hooded ranger leathers",
+   "clothes": "a stone-grey leather ranger's jerkin with long fitted sleeves, buckled down the left side and shaped close to his chest and waist, its short split skirts ending at the upper thigh, a stitched double layer of leather over the shoulders, a pass-pine green wool hood and shoulder cape edged in thick pale fur with the hood lying back, a broad grey belt, tight pine-green wool leggings, a long grey leather bracer on the bow arm, and laced grey boots with pale fur cuffs",
+   "palette": [
+    [
+     "pass pine",
+     "#2f6248"
+    ],
+    [
+     "fur trim",
+     "#d2c3ad"
+    ],
+    [
+     "stone leather",
+     "#7b8187"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "firearm-2",
+  "name": "Wolfkin blunderbuss night watchman",
+  "twist": "A weary wolfkin night watchman who grumbles on every round but always comes when there is trouble.",
+  "job": "Firearm (Ranged fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "non-revealing, body-hugging",
+   "clothingSubtype": "buttoned coat straining over the belly",
+   "clothes": "a snug hip-length watch-brown wool coat, its brass buttons straining over his chest and round belly, with a lantern-yellow shirt peeking through the gaps, a chunky muffler-green knitted scarf wound around his neck, old dark brown trousers tight over thick thighs, a wide leather belt, scuffed ankle boots",
+   "palette": [
+    [
+     "watch brown",
+     "#6a5140"
+    ],
+    [
+     "lantern",
+     "#f4c25b"
+    ],
+    [
+     "muffler green",
+     "#5f8f86"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "studded leather, town watch coat",
+   "clothes": "a heavy watch-brown leather watchman's coat to mid-thigh, set all over with even rows of round brass studs, buckled down the front with four straps that strain over his chest and round belly, sleeveless with short studded shoulder caps, a lantern-yellow wool shirt with sleeves rolled to the elbow beneath, a chunky muffler-green knitted scarf wound around his neck, a wide leather belt, dark brown trousers tight over thick thighs, scuffed ankle boots",
+   "palette": [
+    [
+     "watch brown",
+     "#6a5140"
+    ],
+    [
+     "lantern",
+     "#f4c25b"
+    ],
+    [
+     "muffler green",
+     "#5f8f86"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "blood-1",
+  "name": "Wolfkin blood-needle bounty mage",
+  "twist": "A cold wolfkin bounty hunter who fights with needles of blood magic and cares only for his pay.",
+  "job": "Blood (Magic fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "revealing",
+   "clothingSubtype": "cutouts, high-collared sleeveless tunic",
+   "clothes": "a sleeveless pale blue wool tunic with a tall stiff collar closed by two horn buttons, one large teardrop cutout baring his white-furred chest and abs from collarbone to navel, clove-brown piping round the opening, the hem split at both hips, bare upper arms, fitted elbow-length pulse-red leather gloves, slim clove-brown wool trousers and soft clove-brown ankle boots",
+   "palette": [
+    [
+     "clinical blue",
+     "#8fb0cc"
+    ],
+    [
+     "pulse red",
+     "#c9102e"
+    ],
+    [
+     "clove brown",
+     "#4a3030"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "boiled-leather cuirass with a chest cutout",
+   "clothes": "a sleeveless clove-brown boiled-leather cuirass, smooth and hard and moulded to his chest and waist, with a tall stiff collar closed by two horn buttons and one large teardrop opening baring his white-furred chest, short overlapping leather plates at the hips, bare upper arms, fitted elbow-length pulse-red leather gloves, slim clinical-blue wool trousers, clove-brown leather shin guards over soft ankle boots",
+   "palette": [
+    [
+     "clinical blue",
+     "#8fb0cc"
+    ],
+    [
+     "pulse red",
+     "#c9102e"
+    ],
+    [
+     "clove leather",
+     "#4a3030"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "single-weapon-3",
+  "name": "Wolfkin easygoing sword teacher",
+  "twist": "An easygoing wolfkin sword teacher who trains recruits patiently and makes sure they are well fed.",
+  "job": "Single weapon (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "revealing",
+   "clothingSubtype": "open chest robe",
+   "clothes": "a loose sea-green linen robe with wide elbow-length sleeves and crust-gold hems, hanging open over his bare cream chest and round belly, held low by a wide umber leather belt with a plain brass buckle, over roomy umber trousers tucked into soft crust-tan ankle boots",
+   "palette": [
+    [
+     "sea robe",
+     "#4fa08b"
+    ],
+    [
+     "sandwich crust",
+     "#d7a35f"
+    ],
+    [
+     "umber belt",
+     "#52301f"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "padded gambeson, worn open",
+   "clothes": "a thick knee-length sea-green gambeson quilted in broad vertical rolls, with short wide sleeves ending above the elbow and crust-gold cord ties left undone, hanging open over his bare cream chest and round belly, a wide umber leather belt with a plain brass buckle slung under the belly beneath the open coat, bare furry forearms, roomy umber trousers tucked into soft crust-tan ankle boots",
+   "palette": [
+    [
+     "sea gambeson",
+     "#4fa08b"
+    ],
+    [
+     "sandwich crust",
+     "#d7a35f"
+    ],
+    [
+     "umber belt",
+     "#52301f"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "intimidation-8",
+  "name": "Wolfkin braided pit trainer",
+  "twist": "A big, gentle wolfkin trainer who roars at new fighters in the pit and looks after them kindly.",
+  "job": "Intimidation (work skill)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skimpy",
+   "clothingSubtype": "padded training harness with short breeches",
+   "clothes": "two fat quilted pudding-yellow shoulder pads joined by cocoa leather straps that meet at one ring high on his bare furry chest, pecs, abs and arms otherwise bare, snug champion-blue wool breeches cut short at mid-thigh, a narrow cocoa belt with nothing hanging from it, quilted yellow knee pads buckled over bare legs, soft cocoa hide ankle boots",
+   "palette": [
+    [
+     "champion blue",
+     "#2f8fd0"
+    ],
+    [
+     "cocoa",
+     "#5a3a28"
+    ],
+    [
+     "pudding yellow",
+     "#f3d77a"
+    ]
+   ],
+   "lowerGarment": "snug champion-blue wool breeches cut short at mid-thigh"
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "padded arming jack, sleeveless and cropped",
+   "clothes": "a sleeveless pudding-yellow arming jack thickly quilted in small diamonds, ending at the waist, its deep round neckline showing his furry chest, fat padded rolls at the armholes and three cocoa leather buckles down the front, bare arms with cocoa leather bracers, snug champion-blue wool breeches cut short at mid-thigh, a narrow cocoa belt with nothing hanging from it, quilted yellow knee pads buckled over bare legs, soft cocoa hide ankle boots",
+   "palette": [
+    [
+     "champion blue",
+     "#2f8fd0"
+    ],
+    [
+     "cocoa",
+     "#5a3a28"
+    ],
+    [
+     "pudding yellow",
+     "#f3d77a"
+    ]
+   ],
+   "lowerGarment": "snug champion-blue wool breeches cut short at mid-thigh"
+  }
+ },
+ {
+  "id": "weapon-and-shield-3",
+  "name": "Wolfkin gladiator devotee",
+  "twist": "A starry-eyed wolfkin who fights with gladius and buckler, just like the gladiator he worships.",
+  "job": "Weapon and shield (Melee fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skimpy",
+   "clothingSubtype": "gladiator harness with leather skirt",
+   "clothes": "a purple leather strap harness crossing his bare furry chest at a round bronze medallion, a wide bronze-studded belt, a short purple pleated leather skirt to mid-thigh over dark fitted shorts, one segmented bronze armguard from shoulder to wrist, a laurel-green cloth tied around the other bicep, strapped sandals with bronze shin guards",
+   "palette": [
+    [
+     "arena bronze",
+     "#b87a3a"
+    ],
+    [
+     "laurel",
+     "#4c8c3c"
+    ],
+    [
+     "imperial purple",
+     "#6a1f7a"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "boiled-leather muscle cuirass, gladiator",
+   "clothes": "a sleeveless imperial-purple boiled-leather cuirass sculpted with the lines of his chest and abs and edged in bronze, cut low at the neck to show his chest fur, short purple leather strips at the shoulders and a skirt of bronze-tipped leather strips to mid-thigh over dark fitted shorts, one segmented bronze armguard from shoulder to wrist, a laurel-green cloth tied around the other bare bicep, strapped sandals with bronze shin guards",
+   "palette": [
+    [
+     "arena bronze",
+     "#b87a3a"
+    ],
+    [
+     "laurel",
+     "#4c8c3c"
+    ],
+    [
+     "imperial purple",
+     "#6a1f7a"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "throwing-2",
+  "name": "Wolfkin forest axe-thrower",
+  "twist": "A scary-looking wolfkin axe-thrower with a soft heart who takes good care of the forest.",
+  "job": "Throwing (Ranged fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skimpy",
+   "clothingSubtype": "bare-chested with trousers, axe bandolier",
+   "clothes": "bare furry chest crossed by one wide pitch-brown leather bandolier with steel axe loops, a strip of lilac cloth knotted round one thick upper arm, snug pitch-brown wool trousers with neat lilac patches on the knees and thighs, a plain leather belt with nothing hanging from it, heavy laced forester's boots",
+   "palette": [
+    [
+     "patch lilac",
+     "#b99ae0"
+    ],
+    [
+     "trouser pitch",
+     "#3a3332"
+    ],
+    [
+     "axe silver",
+     "#c9cdd0"
+    ]
+   ],
+   "lowerGarment": "snug pitch-brown wool trousers with neat lilac patches on the knees and thighs"
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "banded leather, sleeveless and open at the chest",
+   "clothes": "a sleeveless cuirass of wide overlapping pitch-brown boiled-leather bands wrapped round his ribs and abs and ending at the waist, held by two broad shoulder straps with silver buckles that leave his upper chest bare, steel axe loops along both sides, a strip of lilac cloth knotted round one thick bare upper arm, pitch-brown leather bracers, snug pitch-brown wool trousers with neat lilac patches on the knees and thighs, a plain leather belt with nothing hanging from it, heavy laced forester's boots",
+   "palette": [
+    [
+     "patch lilac",
+     "#b99ae0"
+    ],
+    [
+     "pitch leather",
+     "#3a3332"
+    ],
+    [
+     "axe silver",
+     "#c9cdd0"
+    ]
+   ],
+   "lowerGarment": "snug pitch-brown wool trousers with neat lilac patches on the knees and thighs"
+  }
+ },
+ {
+  "id": "crossbow-3",
+  "name": "Wolfkin bounty-hunter crossbowman",
+  "twist": "A sharp-tongued wolfkin bounty hunter with two hand crossbows who treats his captives better than he admits.",
+  "job": "Crossbow (Ranged fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skintight",
+   "clothingSubtype": "laced tight hides under an open long coat",
+   "clothes": "a dark teal-blue hide jerkin laced tight from navel to collarbone so a strip of cream chest fur shows, matching skin-tight hide breeches laced down the outer thighs, crossed bolt straps with brass buckles, a long weathered teal-black coat hanging open, a rolled rose wool blanket strapped at the back of his belt, and heavy black boots",
+   "palette": [
+    [
+     "hunter blue",
+     "#1f4a63"
+    ],
+    [
+     "bolt brass",
+     "#bb8d32"
+    ],
+    [
+     "blanket rose",
+     "#d8696f"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "studded leather under an open long coat",
+   "clothes": "a dark teal-blue leather jerkin fitted tight to his chest and waist, its front divided into tall narrow panels each edged with small brass studs, laced at the open collar over a patch of cream chest fur, matching studded thigh guards strapped over skin-tight teal hide breeches, crossed bolt straps with brass buckles, a long weathered teal-black coat hanging open, a rolled rose wool blanket strapped at the back of his belt, and heavy black boots",
+   "palette": [
+    [
+     "hunter blue",
+     "#1f4a63"
+    ],
+    [
+     "stud brass",
+     "#bb8d32"
+    ],
+    [
+     "blanket rose",
+     "#d8696f"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "throwing-3",
+  "name": "Wolfkin poison-dart contractor",
+  "twist": "A cold wolfkin killer for hire who works with poisoned darts and never asks questions.",
+  "job": "Throwing (Ranged fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skintight",
+   "clothingSubtype": "wrapped cloth, assassin",
+   "clothes": "sage-grey cloth bound tightly round his torso, arms and legs so every muscle shows, a short half hood of the same cloth with his ears through it, poison-purple cord bindings at the forearms and shins, a wide purple belt lined with bone-capped darts, soft split-toed boots",
+   "palette": [
+    [
+     "wrap sage grey",
+     "#6d7d74"
+    ],
+    [
+     "poison purple",
+     "#7a2e9e"
+    ],
+    [
+     "dull bone",
+     "#d9d2bd"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "assassin's leather armour with a half hood",
+   "clothes": "close-fitting sage-grey leather armour of thin panels crossing diagonally over his chest and abs, a short pointed shoulder guard on each side, a sage-grey half hood with his ears through it and his face open, sleeves of tight sage-grey cloth bound with poison-purple cord, long leather bracers, a wide purple belt lined with bone-capped darts, skintight grey leggings with slim leather thigh and shin guards, soft split-toed boots",
+   "palette": [
+    [
+     "leather sage grey",
+     "#6d7d74"
+    ],
+    [
+     "poison purple",
+     "#7a2e9e"
+    ],
+    [
+     "dull bone",
+     "#d9d2bd"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "mining-5",
+  "name": "Wolfkin deep-shaft guardian",
+  "twist": "A silent wolfkin miner who works the deepest shafts and watches over his crew.",
+  "job": "Mining (work skill)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "riveted half-plate over a padded coat",
+   "clothes": "a riveted bronze breastplate shaped to his broad chest with heavy domed bronze shoulder plates, worn over a knee-length verdigris-green padded coat with a high closed collar, bronze mail sleeves, deep umber leather gauntlets, umber trousers, and bronze-plated boots",
+   "palette": [
+    [
+     "verdigris",
+     "#5aa391"
+    ],
+    [
+     "bronze",
+     "#96683a"
+    ],
+    [
+     "deep umber",
+     "#3b2a20"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, round deep-shaft plate",
+   "clothes": "thick rounded full plate of riveted bronze, with a barrel-shaped chest, big domed shoulder plates, a wide round collar standing clear of his jaw, banded bronze plates down the arms and legs, broad bronze gauntlets and blunt plated boots, streaks of verdigris green along the rivets and verdigris-green padding showing at the joints, a deep umber leather belt",
+   "palette": [
+    [
+     "verdigris",
+     "#5aa391"
+    ],
+    [
+     "bronze",
+     "#96683a"
+    ],
+    [
+     "deep umber",
+     "#3b2a20"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "leadership-3",
+  "name": "Silver wolfkin shield-line captain",
+  "twist": "A grave silver wolfkin captain who speaks little and always puts his soldiers before himself.",
+  "job": "Leadership (work skill)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "breastplate and mail with a campaign cloak",
+   "clothes": "a weathered steel breastplate shaped to his broad chest, scratched and plainly mended, over a forest-green quilted gambeson with sleeves pushed to the elbow, a knee-length steel mail skirt, old brown leather belts and bracers, brown leather trousers and worn marching boots, a heavy wolf-grey wool cloak lined in forest green pinned at one shoulder, a leather cord of many plain finger rings hanging on the breastplate",
+   "palette": [
+    [
+     "weathered steel",
+     "#8e979e"
+    ],
+    [
+     "forest",
+     "#2c4a35"
+    ],
+    [
+     "old leather",
+     "#7a5233"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "mail, long-sleeved hauberk with a campaign cloak",
+   "clothes": "a heavy knee-length hauberk of weathered steel mail with long sleeves, plainly mended in places and drawn in over his broad chest by a wide old-brown leather belt and one diagonal sword strap, a mail coif pushed back in folds around his neck, a forest-green quilted collar and hem showing beneath, brown leather bracers, brown leather trousers and worn marching boots, a heavy wolf-grey wool cloak lined in forest green pinned at one shoulder, a leather cord of many plain finger rings hanging on his chest",
+   "palette": [
+    [
+     "weathered steel",
+     "#8e979e"
+    ],
+    [
+     "forest",
+     "#2c4a35"
+    ],
+    [
+     "old leather",
+     "#7a5233"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "frost-3",
+  "name": "Wolfkin frostbound veteran",
+  "twist": "A haunted wolfkin veteran who survived a deadly winter retreat and now commands the frost himself.",
+  "job": "Frost (Magic fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "battered half-plate with a ragged cloak",
+   "clothes": "dented rime-grey half-plate with frost crusting its edges, a broad breastplate shaped to his chest, one large pauldron and heavy gauntlets, a dark grey fur gorget, a ragged blue cloak torn at the hem, a faded frozen-rose regimental sash knotted at the waist, blue padded trousers and steel greaves",
+   "palette": [
+    [
+     "rime grey",
+     "#9eabb8"
+    ],
+    [
+     "ragged blue",
+     "#34547a"
+    ],
+    [
+     "frozen rose",
+     "#b87a8a"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, battered, with a ragged cloak",
+   "clothes": "battered rime-grey full plate covering him from neck to foot, its broad chest scored with old sword cuts, one shoulder plate larger than the other, dented arm and thigh plates, heavy gauntlets and greaves with white frost crusting every edge, a dark grey fur collar, a ragged blue cloak torn at the hem, a faded frozen-rose regimental sash knotted at the waist",
+   "palette": [
+    [
+     "rime grey",
+     "#9eabb8"
+    ],
+    [
+     "ragged blue",
+     "#34547a"
+    ],
+    [
+     "frozen rose",
+     "#b87a8a"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "holy-3",
+  "name": "Wolfkin lantern-bearing pilgrim guardian",
+  "twist": "A fatherly wolfkin guardian who lights the road for pilgrims and takes care of every traveller.",
+  "job": "Holy (Spirit fighting style)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "breastplate over robes",
+   "clothes": "a rounded pilgrim-bronze breastplate curved over his chest and belly with a hammered lantern-flame emblem, worn over calf-length apricot wool robes with the sleeves rolled above thick furry forearms, a wide brown leather belt, a heavy plum travel cloak pinned at one shoulder with a bronze brooch, sturdy laced walking boots",
+   "palette": [
+    [
+     "pilgrim bronze",
+     "#a9743b"
+    ],
+    [
+     "robe apricot",
+     "#f2b78a"
+    ],
+    [
+     "cloak plum",
+     "#6a3f7a"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "mail, wide bronze mail over pilgrim's robes",
+   "clothes": "a roomy thigh-length shirt of large bronze mail rings curving over his chest and belly, with wide bell sleeves to the elbow and a pointed hem, worn over calf-length apricot wool robes with the sleeves rolled above thick furry forearms, a round bronze lantern-flame badge at the collar, a wide brown leather belt, a heavy plum travel cloak pinned at one shoulder with a bronze brooch, sturdy laced walking boots",
+   "palette": [
+    [
+     "pilgrim bronze",
+     "#a9743b"
+    ],
+    [
+     "robe apricot",
+     "#f2b78a"
+    ],
+    [
+     "cloak plum",
+     "#6a3f7a"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ }
+]

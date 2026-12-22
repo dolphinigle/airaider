@@ -1,0 +1,230 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-1",
+  "name": "Wolfkin duelling-master thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A calm wolfkin duelling master who fights with a longsword and never wastes a move.",
+  "personality": "calm, patient, quiet, disciplined",
+  "expression": "calm, level gaze, jaw set, mouth closed",
+  "face": "a handsome adult wolf face with sepia-brown fur, a pale gold muzzle and cheeks, steady slate-blue eyes under straight dark brows, a thin old duelling scar across the bridge of the nose, upright ears; near-black hair growing out of his crown fur, pulled into a tight, neat topknot behind the ears",
+  "body": "bara",
+  "bodyText": "bara furry build, sepia fur with a pale gold furry chest and sculpted abs, broad shoulders, thick sword-arms, powerful thighs, a long sepia tail",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "breastplate over bare skin, gladiator",
+  "clothes": "a battered bronze gladiator breastplate cut short above bare abs, its edges dented and one shoulder strap replaced with cord, a faded blue pleated gladiator skirt to mid-thigh with a frayed hem, one cracked bronze greave on the left shin, the right shin wrapped in faded blue cloth, arms and thighs bare",
+  "palette": [
+   [
+    "battered bronze",
+    "#9a7543"
+   ],
+   [
+    "faded blue",
+    "#4f6484"
+   ],
+   [
+    "fur sepia",
+    "#5c4737"
+   ]
+  ],
+  "kit": "a notched steel longsword with a plain crossguard and a worn cord-wrapped grip",
+  "variant": "notched longsword",
+  "work": "Melee: teaches the arena's fighters clean guards and footwork",
+  "disposition": "Enduring",
+  "before": "A duelling master who sacrificed his freedom for his student",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A broad rough-iron manacle on each thick wrist, the two joined by a long dark chain that hangs in a deep curve before his bare abs, and a flat rawhide collar tied with cord round his neck, its front smooth and plain.",
+  "jobPiece": "notched longsword",
+  "keepsake": "",
+  "mark": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-2",
+  "name": "Wolfkin river-ferryman berserker thrall",
+  "archetypeFamily": "berserker",
+  "twist": "A quiet wolfkin ferryman who turns into a raging berserker once the fight begins.",
+  "personality": "silent, gentle at rest, furious in battle, grieving",
+  "expression": "furious snarl, fangs bared, wide burning eyes",
+  "face": "a fierce, striking adult wolf face with white fur, a paler snow-white muzzle, blood-red ear tips, blazing amber eyes with dark rims, a heavy brow and long fangs; a ragged long white mane growing out of his crown fur, falling wild between and behind the ears to his shoulder blades",
+  "body": "bara",
+  "bodyText": "bara furry build, enormous and hard-cut, white fur over a huge furry chest and sculpted abs, natural blood-red fur from the elbows down to the claws, oar-thick forearms, a shaggy white tail",
+  "heightCm": 195,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "very short, tight trousers cut from shredded grey sailcloth, open at both outer hips and cross-laced there with thick dried-red cord so the white fur shows through, the front smooth and plain, with long dried-red cloth bindings wound from ankle to knee on both legs; chest, back, abs, arms and thighs bare, bare paws",
+  "palette": [
+   [
+    "shredded grey",
+    "#7d7973"
+   ],
+   [
+    "dried red",
+    "#86332d"
+   ],
+   [
+    "white fur",
+    "#f0ece4"
+   ]
+  ],
+  "kit": "a massive two-handed cleaver with a broad chipped blade and a long handle bound in dried-red cloth",
+  "variant": "two-handed cleaver",
+  "work": "Melee: splits practice posts with heavy two-handed cuts",
+  "disposition": "Violent",
+  "before": "A river ferryman whose boat was burned by raiders",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark chain loops round each shoulder and through each armpit, pulling taut against his swelling chest and crossing at an iron ring between his shoulder blades, with a thick iron manacle on each wrist joined by a short chain and a riveted iron collar round his neck, its front smooth and plain.",
+  "jobPiece": "two-handed cleaver",
+  "keepsake": "",
+  "lowerGarment": "very short, tight trousers cut from shredded grey sailcloth",
+  "mark": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-3",
+  "name": "Wolfkin arena-star thrall",
+  "archetypeFamily": "showman",
+  "twist": "A vain wolfkin gladiator who fights with a golden trident and lives for the crowd's cheers.",
+  "personality": "vain, dramatic, generous, shameless",
+  "expression": "dazzling fanged grin, one brow raised, theatrical sparkle",
+  "face": "a gorgeous adult wolf face with orange-brown fur, dark tiger-like stripes on the brow and cheeks, a cream muzzle, bright violet eyes with dark natural lining, a small beauty spot under the left eye, one fang showing; a voluminous black mane with broad gold streaks growing out of his crown fur, swept up and back behind the ears to his shoulders",
+  "body": "hunk",
+  "bodyText": "hunk furry build, polished and athletic, orange-brown fur with dark brindle stripes over the arms and flanks, a cream furry chest, crisp abs, a narrow waist, a full striped tail",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "harness over a bare torso, wrestling trunks",
+  "clothes": "a scuffed gold-studded hide chest harness of two crossing straps over a bare torso, several studs missing, fitted faded purple hide trunks with a matte scuffed finish and worn gold piping at the sides, a tarnished gold armband on the right arm, scuffed purple ankle boots, abs and thighs bare",
+  "palette": [
+   [
+    "scuffed gold",
+    "#b8933f"
+   ],
+   [
+    "faded purple",
+    "#664a7c"
+   ],
+   [
+    "tiger-orange fur",
+    "#cf7b2e"
+   ]
+  ],
+  "kit": "a shoulder-high trident with scuffed gold prongs and a purple-wrapped grip",
+  "variant": "showy arena trident",
+  "work": "Melee: rehearses trident flourishes and staged falls for big bouts",
+  "disposition": "Dramatic",
+  "before": "A famous gladiator who could not leave the arena",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A single thin hammered-iron collar sits round his neck, covered in scuffed, flaking gilt with dark iron showing through, its front smooth and plain all the way round.",
+  "jobPiece": "shoulder-high trident",
+  "keepsake": "",
+  "lowerGarment": "fitted faded purple hide trunks with a matte scuffed finish",
+  "mark": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-4",
+  "name": "Wolfkin bridge-sergeant thrall",
+  "archetypeFamily": "blind loyalist",
+  "twist": "A dutiful wolfkin sergeant who holds his ground with a halberd and never questions an order.",
+  "personality": "loyal, dutiful, literal, proud",
+  "expression": "proud, earnest stare, chin up, faint satisfied smile",
+  "face": "a sturdy, good-looking adult wolf face with dark brown fur, a grey-white muzzle and throat, round hazel-green eyes, thick level brows, a broad square muzzle, ears held stiffly upright; regulation-short dark hair growing out of his crown fur, cropped flat and squared at the sides",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, big muscles with a big round belly, dark brown fur with a grey-white furry chest, a barrel chest, heavy shoulders, thick legs, a brushed dark brown tail",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted infantry jacket",
+  "clothes": "a patched faded-ochre infantry jacket with a standing collar, buttoned to the neck and straining tight over the big round belly, darned elbows, two mismatched buttons and frayed army-grey cuffs, sturdy army-grey trousers with patched knees tucked into cracked black marching boots",
+  "palette": [
+   [
+    "faded ochre",
+    "#b48c44"
+   ],
+   [
+    "army grey",
+    "#6c6f70"
+   ],
+   [
+    "medal red",
+    "#b8323a"
+   ]
+  ],
+  "kit": "a shoulder-high halberd with a worn ash shaft and a dented axe blade",
+  "variant": "short infantry halberd",
+  "work": "Melee: holds the line and drills the arena's polearm fighters",
+  "disposition": "Blind loyalty",
+  "before": "An infantry sergeant who was left guarding a bridge",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "shoulder-high halberd",
+  "keepsake": "a small tin service medal on a bright red ribbon, pinned to the left breast",
+  "mark": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-5",
+  "name": "Wolfkin festival-wrangler thrall",
+  "archetypeFamily": "golden himbo",
+  "twist": "A sweet, simple wolfkin wrestler who swings a huge club and means no harm to anyone.",
+  "personality": "sweet, trusting, cheerful, slow-witted",
+  "expression": "big open-mouthed friendly smile, soft trusting eyes",
+  "face": "a warm, handsome adult wolf face with copper fur, a cream muzzle and cream brow spots, big honey-gold eyes, a broad pink-brown nose, a strong wide jaw, one ear standing and the other flopped at the tip; short sleek copper fur over his crown, no head hair, thick fluffy cheek ruffs",
+  "body": "bara",
+  "bodyText": "bara furry build, towering and farm-strong, copper fur with a wide cream furry chest running down over sculpted abs, massive rounded shoulders, huge paws, a big fluffy copper tail",
+  "heightCm": 197,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a one-shouldered wrestler's top of sun-faded yellow homespun knotted over his left shoulder, leaving the right half of his cream chest and his whole right side bare, its ragged hem ending above the abs; snug dirt-brown homespun trousers with a big yellow patch on one knee, bound round both calves with twisted straw rope, the waistband flat with nothing hanging from it; bare paws",
+  "palette": [
+   [
+    "sun-faded yellow",
+    "#d2b666"
+   ],
+   [
+    "dirt brown",
+    "#7b6249"
+   ],
+   [
+    "copper fur",
+    "#c96f38"
+   ]
+  ],
+  "kit": "a huge knobbly wooden club cut from one tree limb, its grip wound with yellow rag",
+  "variant": "huge wooden club",
+  "work": "Melee: wrestles with the fighters and swings at straw bales",
+  "disposition": "Docile",
+  "before": "A champion piglet-catcher at harvest festivals",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A single thin hemp cord is knotted loosely round his thick left wrist, with nothing attached to it.",
+  "jobPiece": "huge wooden club",
+  "keepsake": "",
+  "lowerGarment": "snug dirt-brown homespun trousers",
+  "mark": ""
+ }
+]

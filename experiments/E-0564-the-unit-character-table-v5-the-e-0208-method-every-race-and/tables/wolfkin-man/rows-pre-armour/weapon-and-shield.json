@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-1",
+  "name": "Wolfkin tower-shield guardian",
+  "archetypeFamily": "gentle giant",
+  "twist": "A gentle, timid wolfkin giant who protects everyone around him with a shield as big as a door.",
+  "personality": "gentle, shy, protective, caring",
+  "expression": "shy, warm half-smile, brows slightly worried",
+  "face": "a broad wolf face with tan-grey fur, a cream muzzle and cream cheeks, a soft brown mop of hair growing out of his crown fur and tumbling over his forehead from under an open-faced helm, rounded ears standing clear through the helm's ear slots, large gentle hazel eyes, a wide dark nose",
+  "body": "bara",
+  "bodyText": "towering bara furry build, massive shoulders and heavy pecs, sculpted abs, thick arms, tan-grey fur with a cream furry chest",
+  "heightCm": 197,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "full plate, enamelled guardian",
+  "clothes": "broad rounded full plate enamelled moss green with warm brass rims, a deep breastplate shaped to his big chest, oversized tower pauldrons, an open-faced green helm, a thick quilted rose-pink scarf wrapped at the neck, brass-buckled plate greaves over dark padded trousers",
+  "palette": [
+   [
+    "moss enamel",
+    "#5e7f4a"
+   ],
+   [
+    "warm brass",
+    "#c79b4b"
+   ],
+   [
+    "scarf rose",
+    "#d67f86"
+   ]
+  ],
+  "kit": "a door-sized moss-green tower shield with a brass rim and a short round-headed brass mace",
+  "variant": "tower shield, mace",
+  "work": "Cooking: serves stew and carries cauldrons in the mess hall",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-2",
+  "name": "Wolfkin shield-wall sergeant",
+  "archetypeFamily": "born leader",
+  "twist": "A steady wolfkin sergeant who leads from the front with his axe and shield and knows everyone by name.",
+  "personality": "loud, steady, encouraging, brave",
+  "expression": "bold, fanged grin, steady eyes",
+  "face": "a strong-jawed wolf face with smoke-grey fur and a white muzzle, long red-blond hair growing out of his crown fur in tight warrior braids bound with gold rings, the sides shaved short, tall alert ears, piercing amber eyes under heavy brows, a pale scar across the bridge of the nose",
+  "body": "bara",
+  "bodyText": "powerful bara furry build, wide V-shaped back, thick neck, bulging arms, hard sculpted abs, smoke-grey fur with a white furry chest",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "lamellar, sleeveless with fur mantle",
+  "clothes": "a sleeveless red lamellar cuirass laced with birch-gold cord and belted tight at the waist, two small round gold bosses on the chest, a thick grey fur mantle over the shoulders, bare furry upper arms with gold arm rings, red lamellar thigh guards over charcoal wool trousers, fur-topped boots",
+  "palette": [
+   [
+    "lamellar red",
+    "#a92a20"
+   ],
+   [
+    "mantle grey",
+    "#7c7f80"
+   ],
+   [
+    "birch gold",
+    "#e7c77a"
+   ]
+  ],
+  "kit": "a red-and-gold painted round wooden shield with an iron boss and a broad-bladed one-handed axe",
+  "variant": "round shield, axe",
+  "work": "Leadership: drills recruits to hold a line and keep step",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-3",
+  "name": "Wolfkin gladiator devotee",
+  "archetypeFamily": "hero worshipper",
+  "twist": "A starry-eyed wolfkin who fights with gladius and buckler, just like the gladiator he worships.",
+  "personality": "cocky, starstruck, enthusiastic, talkative",
+  "expression": "borrowed cocky smirk, bright starstruck eyes",
+  "face": "a sleek, handsome young adult wolf face with dark tan fur, a crisp white muzzle and white brow spots, short sleek fur over his crown, no head hair, a slim laurel-green circlet of leaves, long pointed ears with a bronze hoop in the right one, vivid violet eyes, a narrow straight muzzle with one fang showing",
+  "body": "hunk",
+  "bodyText": "athletic hunk furry build, defined pecs and cut abs, narrow waist, strong bare thighs, dark tan fur with a white furry chest and stomach",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "gladiator harness with leather skirt",
+  "clothes": "a purple leather strap harness crossing his bare furry chest at a round bronze medallion, a wide bronze-studded belt, a short purple pleated leather skirt to mid-thigh over dark fitted shorts, one segmented bronze armguard from shoulder to wrist, a laurel-green cloth tied around the other bicep, strapped sandals with bronze shin guards",
+  "palette": [
+   [
+    "arena bronze",
+    "#b87a3a"
+   ],
+   [
+    "laurel",
+    "#4c8c3c"
+   ],
+   [
+    "imperial purple",
+    "#6a1f7a"
+   ]
+  ],
+  "kit": "a short broad-bladed gladius and a small polished bronze buckler with an embossed laurel wreath",
+  "variant": "gladius, buckler",
+  "work": "Lore: cares for arena trophies and guides visitors at the museum",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-4",
+  "name": "Wolfkin dented-shield veteran",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A gruff old wolfkin veteran who complains about everyone and still shields them from every arrow.",
+  "personality": "gruff, cynical, dry, dependable",
+  "expression": "flat, unimpressed stare, one brow raised",
+  "face": "a blunt, heavy wolf face with black-grey fur and a grizzled salt-and-pepper muzzle, short coarse fur over his crown, no head hair, thick cheek ruffs, the left eye scarred shut under one straight pale slash, the right eye half-lidded and pale yellow-green, a crooked once-broken nose bridge",
+  "body": "musclegut",
+  "bodyText": "burly musclegut furry build, big muscles with a big round belly, barrel chest, thick forearms, black-grey fur with a grizzled grey belly",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight arming jacket over the belly",
+  "clothes": "a tight quilted brown arming jacket buttoned to the neck and straining over his broad chest and round belly, sleeves pushed up to thick forearms, a wide worn belt with a dull grey steel buckle slung under the belly, snug sour-green wool hose, scuffed brown knee boots, plain grey steel elbow cups",
+  "palette": [
+   [
+    "arming brown",
+    "#7b4b2a"
+   ],
+   [
+    "dent grey",
+    "#a9a9a4"
+   ],
+   [
+    "sour green",
+    "#a3a83a"
+   ]
+  ],
+  "kit": "a battered grey steel kite shield covered in arrow dents and a one-handed flail with a ridged iron ball",
+  "variant": "kite shield, flail",
+  "work": "Athletics: splits firewood and stacks logs in the Work Yard",
+  "mark": "eye: left eye scarred shut under a straight slash"
+ }
+]

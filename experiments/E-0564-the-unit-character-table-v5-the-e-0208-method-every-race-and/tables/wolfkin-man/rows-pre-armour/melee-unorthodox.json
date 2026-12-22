@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-1",
+  "name": "Wolfkin frying-pan recipe hunter",
+  "archetypeFamily": "foodie",
+  "twist": "A cheerful wolfkin cook who travels from war to war with his frying pan, collecting new recipes.",
+  "personality": "curious, cheerful, hungry, friendly",
+  "expression": "hungry, delighted grin, one brow raised",
+  "face": "a broad wolf face with golden brown fur, a white muzzle and white cheek ruffs, full cheeks, a wide black nose, warm amber eyes under thick dark brows; curly dark brown hair growing out of his crown fur, gathered into a springy topknot behind upright ears, two loose curls at the temple",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, big muscles with a big round belly, thick forearms and heavy shoulders, golden brown fur with a white furry chest and belly",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "cook's coat",
+  "clothes": "a loose blue-and-cream striped cook's coat with cloth buttons, roomy over the round belly, its wide sleeves rolled to the elbow, a chilli-red scarf knotted at the throat, wide broth-tan trousers gathered at the ankle and sturdy brown leather clogs; only the throat and furry forearms show",
+  "palette": [
+   [
+    "cook stripe blue",
+    "#5b8fd0"
+   ],
+   [
+    "broth",
+    "#e9c98a"
+   ],
+   [
+    "chilli",
+    "#d8341f"
+   ]
+  ],
+  "kit": "a huge, long-handled cast-iron frying pan, its black rim dented from battle, and a fat little recipe book with a plain leather cover strapped shut at his belt",
+  "variant": "cast-iron frying pan",
+  "work": "Cooking: fries foreign dishes for the mess hall",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-2",
+  "name": "Wolfkin anchor-swinging whaler",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A quiet wolfkin whaler who lost his ship and crew and now fights with its anchor.",
+  "personality": "quiet, gentle, wary, sorrowful",
+  "expression": "distant, tender eyes and a faint tired smile",
+  "face": "a strong, handsome wolf face with sea-grey fur and a white muzzle, a long straight snout, deep-set sea-green eyes with dark rims, a small silver ring in one ear; long blue-black hair with a wet sheen growing out of his crown fur, falling behind the ears to his chest, with three thin braids bound in tarred rope",
+  "body": "bara",
+  "bodyText": "bara furry build, towering and broad-shouldered with huge pecs, sculpted abs and rope-thick arms, sea-grey fur with a white furry chest and stomach",
+  "heightCm": 195,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "mesh panels, naval",
+  "clothes": "a sleeveless shirt of knotted salt-white fishing net, its wide diamond mesh showing his whole furry chest and abs, under a short yellow oilskin shoulder cape that ends above the pecs and closes with one wooden toggle, bare arms with salt-white rope wound round one forearm, tight deep-grey wool sailor breeches, a plain rope belt with nothing hanging from it, tall yellow oilskin sea boots",
+  "palette": [
+   [
+    "oilskin",
+    "#d2a73a"
+   ],
+   [
+    "deep sea grey",
+    "#465a63"
+   ],
+   [
+    "salt",
+    "#eef1ec"
+   ]
+  ],
+  "kit": "a barnacled iron ship's anchor, as long as his arm, on a short heavy chain",
+  "variant": "chained ship's anchor",
+  "work": "Survival: nets and smokes fish and cures sealskins",
+  "lowerGarment": "tight deep-grey wool sailor breeches",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-3",
+  "name": "Wolfkin carnival-mallet builder",
+  "archetypeFamily": "genki",
+  "twist": "A lively wolfkin carnival builder who swings a giant mallet and has a kind word for everyone.",
+  "personality": "energetic, loud, generous, sincere",
+  "expression": "huge open-mouthed grin, sparkling eyes",
+  "face": "a lively, handsome wolf face with strawberry-tan fur, a white muzzle and white brow spots, a short neat snout, bright teal eyes, a dusting of darker freckle spots across the cheeks, one ear tipped forward; a swept-up tuft of hair growing out of his crown fur between the ears, warm brown at the roots and carnival pink at the ends",
+  "body": "hunk",
+  "bodyText": "hunk furry build, athletic and V-shaped with round firm pecs, strong carpenter's arms and a narrow waist, strawberry-tan fur with a white furry chest",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the chest and arms",
+  "clothes": "a tight pink-and-white striped cotton shirt buttoned to the neck and straining over his pecs, short sleeves snug around the biceps, white leather suspenders with brass buckles, fitted teal trousers, a small pink bow tie and white ankle boots with teal laces",
+  "palette": [
+   [
+    "carnival pink",
+    "#f7609a"
+   ],
+   [
+    "stripe white",
+    "#fff7fb"
+   ],
+   [
+    "carnival teal",
+    "#12a594"
+   ]
+  ],
+  "kit": "a giant wooden carnival mallet with a barrel-sized head painted in pink and white stripes, bound with brass bands",
+  "variant": "giant carnival mallet",
+  "work": "Crafting: saws planks and turns wheels and bowls in the workshop",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-4",
+  "name": "Wolfkin war-scythe gravedigger",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent wolfkin gravedigger who fights with a war scythe and buries every fallen enemy with respect.",
+  "personality": "silent, courteous, unhurried, comforting",
+  "expression": "calm, steady gaze, mouth closed",
+  "face": "a heavy, noble wolf face with black fur and a silver-tipped muzzle, a broad blunt snout, pale violet eyes under a strong brow, thick silver-tipped cheek ruffs, upright black ears through slits in his hood; short sleek black fur over his crown, no head hair",
+  "body": "bear",
+  "bodyText": "bear furry build, massive and barrel-bodied with a thick waist, a heavy solid belly and enormous shoulders, dense black fur with a silver-tipped furry chest",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "scale armour",
+  "clothes": "a knee-length coat of overlapping earth-brown iron scales, fitted close over his great chest and belly, a wide lichen-silver iron collar, a tattered funeral-violet hood with a short ragged shoulder cape, a broad dark leather belt, dark brown padded trousers, silver-grey iron gauntlets and heavy mud-brown boots; only his face shows",
+  "palette": [
+   [
+    "grave earth",
+    "#4d3b2c"
+   ],
+   [
+    "lichen silver",
+    "#b7bda9"
+   ],
+   [
+    "funeral violet",
+    "#4e3b6b"
+   ]
+  ],
+  "kit": "a shoulder-high war scythe with a dark ash shaft and a broad silver-grey blade, and a short iron grave spade strapped at his belt",
+  "variant": "war scythe",
+  "work": "Mining: cuts stone blocks and hauls coal from deep seams",
+  "mark": ""
+ }
+]

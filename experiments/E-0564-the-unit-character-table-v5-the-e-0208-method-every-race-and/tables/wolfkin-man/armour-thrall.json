@@ -1,0 +1,519 @@
+[
+ {
+  "id": "thrall-mining-5",
+  "name": "Wolfkin siege-sapper thrall",
+  "twist": "A quiet wolfkin veteran who props up the deepest tunnels and keeps the other miners safe.",
+  "job": "Mining (top skill of a thrall)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "half-plate, one shoulder missing",
+   "clothes": "A sapper's dented iron half-plate, its breastplate scraped and its left shoulder plate gone, over a worn grey quilted arming jacket with padded sleeves straining at the arms; sturdy dark-olive trousers patched at the knees; scuffed iron knee guards and heavy old boots",
+   "palette": [
+    [
+     "dented iron",
+     "#6f747a"
+    ],
+    [
+     "padding grey",
+     "#9a968b"
+    ],
+    [
+     "dark olive",
+     "#4d5238"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "half-plate, one shoulder missing",
+   "clothes": "A sapper's dented iron half-plate, its breastplate scraped and its left shoulder plate gone, over a worn grey quilted arming jacket with padded sleeves straining at the arms; sturdy dark-olive trousers patched at the knees; scuffed iron knee guards and heavy old boots",
+   "palette": [
+    [
+     "dented iron",
+     "#6f747a"
+    ],
+    [
+     "padding grey",
+     "#9a968b"
+    ],
+    [
+     "dark olive",
+     "#4d5238"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "thrall-intimidation-1",
+  "name": "Wolfkin pit champion thrall",
+  "twist": "A savage wolfkin pit champion who trains new fighters and loses himself in every bout.",
+  "job": "Intimidation (top skill of a thrall)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "one-shouldered scale armour",
+   "clothes": "a one-shouldered cuirass of blackened iron scales strapped over his left shoulder and ribs, half the scales gone and the scuffed hide backing showing, his right shoulder, right pec and lower abs bare, dark-madder wool breeches torn open at both thighs and ragged below the knee, a wide scarred hide belt, bare black paws",
+   "palette": [
+    [
+     "blackened scale",
+     "#3b3a3d"
+    ],
+    [
+     "dark madder",
+     "#7c3431"
+    ],
+    [
+     "blood-bay fur",
+     "#82402a"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "one-shouldered scale armour",
+   "clothes": "a one-shouldered cuirass of blackened iron scales strapped over his left shoulder and ribs, half the scales gone and the scuffed hide backing showing, his right shoulder, right pec and lower abs bare, dark-madder wool breeches torn open at both thighs and ragged below the knee, a wide scarred hide belt, bare black paws",
+   "palette": [
+    [
+     "blackened scale",
+     "#3b3a3d"
+    ],
+    [
+     "dark madder",
+     "#7c3431"
+    ],
+    [
+     "blood-bay fur",
+     "#82402a"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "thrall-doctor-5",
+  "name": "Wolfkin stretcher-bearer thrall",
+  "twist": "A kind wolfkin stretcher-bearer who looks after the wounded and never leaves anyone behind.",
+  "job": "Doctor (top skill of a thrall)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "brigandine over clothes",
+   "clothes": "a battered, sleeveless cloth brigandine in faded lavender blue, fitted close to his chest and waist and ending at the hips, with gaps in its rows of dull rivets and one patched side, over a canvas-sand linen shirt with short frayed sleeves tight round his biceps, straight canvas-sand trousers with scuffed lavender-blue quilted knee guards, worn brown hide ankle boots, his furry forearms bare",
+   "palette": [
+    [
+     "faded lavender blue",
+     "#8088ad"
+    ],
+    [
+     "canvas sand",
+     "#c4ae84"
+    ],
+    [
+     "caramel fur",
+     "#bf8350"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "brigandine over clothes",
+   "clothes": "a battered, sleeveless cloth brigandine in faded lavender blue, fitted close to his chest and waist and ending at the hips, with gaps in its rows of dull rivets and one patched side, over a canvas-sand linen shirt with short frayed sleeves tight round his biceps, straight canvas-sand trousers with scuffed lavender-blue quilted knee guards, worn brown hide ankle boots, his furry forearms bare",
+   "palette": [
+    [
+     "faded lavender blue",
+     "#8088ad"
+    ],
+    [
+     "canvas sand",
+     "#c4ae84"
+    ],
+    [
+     "caramel fur",
+     "#bf8350"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "thrall-melee-1",
+  "name": "Wolfkin duelling-master thrall",
+  "twist": "A calm wolfkin duelling master who fights with a longsword and never wastes a move.",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "breastplate over bare skin, gladiator",
+   "clothes": "a battered bronze gladiator breastplate cut short above bare abs, its edges dented and one shoulder strap replaced with cord, a faded blue pleated gladiator skirt to mid-thigh with a frayed hem, one cracked bronze greave on the left shin, the right shin wrapped in faded blue cloth, arms and thighs bare",
+   "palette": [
+    [
+     "battered bronze",
+     "#9a7543"
+    ],
+    [
+     "faded blue",
+     "#4f6484"
+    ],
+    [
+     "fur sepia",
+     "#5c4737"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "breastplate over bare skin, gladiator",
+   "clothes": "a battered bronze gladiator breastplate cut short above bare abs, its edges dented and one shoulder strap replaced with cord, a faded blue pleated gladiator skirt to mid-thigh with a frayed hem, one cracked bronze greave on the left shin, the right shin wrapped in faded blue cloth, arms and thighs bare",
+   "palette": [
+    [
+     "battered bronze",
+     "#9a7543"
+    ],
+    [
+     "faded blue",
+     "#4f6484"
+    ],
+    [
+     "fur sepia",
+     "#5c4737"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "thrall-ranged-3",
+  "name": "Wolfkin fortress-crossbowman thrall",
+  "twist": "A steadfast wolfkin crossbowman who stands his ground and protects the men behind him.",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "mail over quilted padding",
+   "clothes": "a rusted short-sleeved mail shirt with broken links at the hem, worn over a faded-green quilted gambeson with stuffing showing at the elbows, a dented wide-brimmed iron kettle helmet with his ears standing through two cut notches, patched faded-green padded trousers and worn rough-hide boots",
+   "palette": [
+    [
+     "rusted mail",
+     "#7e6a5c"
+    ],
+    [
+     "faded green",
+     "#66775a"
+    ],
+    [
+     "dark slate fur",
+     "#3e4852"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "mail over quilted padding",
+   "clothes": "a rusted short-sleeved mail shirt with broken links at the hem, worn over a faded-green quilted gambeson with stuffing showing at the elbows, a dented wide-brimmed iron kettle helmet with his ears standing through two cut notches, patched faded-green padded trousers and worn rough-hide boots",
+   "palette": [
+    [
+     "rusted mail",
+     "#7e6a5c"
+    ],
+    [
+     "faded green",
+     "#66775a"
+    ],
+    [
+     "dark slate fur",
+     "#3e4852"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "thrall-spirit-5",
+  "name": "Wolfkin temple exorcist thrall",
+  "twist": "A disciplined wolfkin exorcist who follows every order and ends his fights as quickly as possible.",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": false,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "sleeveless lamellar",
+   "clothes": "a fitted sleeveless cuirass of chipped black lamellar laced with faded vermilion cords, several plates missing at the ribs, two short rows of lamellar over the hips, slim faded-grey trousers bound with grey cloth wraps from knee to ankle, and matching grey wraps on the forearms; shoulders and upper arms bare",
+   "palette": [
+    [
+     "chipped black",
+     "#37373c"
+    ],
+    [
+     "faded vermilion",
+     "#b5503a"
+    ],
+    [
+     "silver-white fur",
+     "#dcdfe2"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "sleeveless lamellar",
+   "clothes": "a fitted sleeveless cuirass of chipped black lamellar laced with faded vermilion cords, several plates missing at the ribs, two short rows of lamellar over the hips, slim faded-grey trousers bound with grey cloth wraps from knee to ankle, and matching grey wraps on the forearms; shoulders and upper arms bare",
+   "palette": [
+    [
+     "chipped black",
+     "#37373c"
+    ],
+    [
+     "faded vermilion",
+     "#b5503a"
+    ],
+    [
+     "silver-white fur",
+     "#dcdfe2"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "thrall-melee-3",
+  "name": "Wolfkin arena-star thrall",
+  "twist": "A vain wolfkin gladiator who fights with a golden trident and lives for the crowd's cheers.",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "skimpy",
+   "clothingSubtype": "harness over a bare torso, wrestling trunks",
+   "clothes": "a scuffed gold-studded hide chest harness of two crossing straps over a bare torso, several studs missing, fitted faded purple hide trunks with a matte scuffed finish and worn gold piping at the sides, a tarnished gold armband on the right arm, scuffed purple ankle boots, abs and thighs bare",
+   "palette": [
+    [
+     "scuffed gold",
+     "#b8933f"
+    ],
+    [
+     "faded purple",
+     "#664a7c"
+    ],
+    [
+     "tiger-orange fur",
+     "#cf7b2e"
+    ]
+   ],
+   "lowerGarment": "fitted faded purple hide trunks with a matte scuffed finish"
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "studded hide jerkin, open over the chest, gladiator",
+   "clothes": "a sleeveless faded-purple studded hide jerkin cut short at the waist and worn wide open over his bare chest and abs, its close rows of scuffed gold studs broken by gaps where many have fallen out, a small round studded guard on the left shoulder and the right one torn away, a tarnished gold armband on the bare right arm, fitted faded-purple hide trunks with worn gold piping at the sides, a flat waistband with nothing hanging from it, scuffed purple ankle boots, his thighs bare",
+   "palette": [
+    [
+     "scuffed gold",
+     "#b8933f"
+    ],
+    [
+     "faded purple",
+     "#664a7c"
+    ],
+    [
+     "tiger-orange fur",
+     "#cf7b2e"
+    ]
+   ],
+   "lowerGarment": "fitted faded-purple hide trunks with worn gold piping at the sides"
+  }
+ },
+ {
+  "id": "thrall-athletics-4",
+  "name": "Wolfkin highwayman thrall",
+  "twist": "A tough wolfkin highwayman who saws timber with a scowl and dares anyone to cross him.",
+  "job": "Athletics (top skill of a thrall)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "revealing",
+   "clothingSubtype": "open chest",
+   "clothes": "a yellowed linen shirt with limp, frayed ruffles at the collar and cuffs, ripped open to the waist over his cream furry chest and upper abs, its full sleeves torn at one elbow and its hem tucked in, tight faded wine-red wool riding breeches patched at the inner knees, a plain dark hide belt with nothing hanging from it, cracked tall black hide riding boots with scuffed turned-down tops",
+   "palette": [
+    [
+     "yellowed linen",
+     "#d8c9a0"
+    ],
+    [
+     "faded wine red",
+     "#7a3540"
+    ],
+    [
+     "silver-gold fur",
+     "#c9bb94"
+    ]
+   ],
+   "lowerGarment": "tight faded wine-red wool riding breeches patched at the inner knees"
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "boiled-hide cuirass, sleeveless, unlaced at the chest",
+   "clothes": "a sleeveless cuirass of thick boiled buff hide, moulded to his chest and abs and ending at the waist, its front lacing snapped down to the breastbone so it gapes over his cream furry chest, the yellowed surface cracked and scored by old sword cuts, one side buckle replaced with cord, his arms bare, tight faded wine-red wool riding breeches patched at the inner knees, a plain dark hide belt with nothing hanging from it, cracked tall black hide riding boots with scuffed turned-down tops",
+   "palette": [
+    [
+     "yellowed buff hide",
+     "#cfb282"
+    ],
+    [
+     "faded wine red",
+     "#7a3540"
+    ],
+    [
+     "silver-gold fur",
+     "#c9bb94"
+    ]
+   ],
+   "lowerGarment": "tight faded wine-red wool riding breeches patched at the inner knees"
+  }
+ },
+ {
+  "id": "thrall-tailoring-3",
+  "name": "Wolfkin mercenary launderer thrall",
+  "twist": "A detached wolfkin mercenary who scrubs the laundry as coolly as he once went to war.",
+  "job": "Tailoring (top skill of a thrall)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "non-revealing, body-hugging",
+   "clothingSubtype": "tight quilted arming shirt",
+   "clothes": "a faded-khaki quilted arming shirt with a short standing collar, shrunken tight over his chest, shoulders and upper arms, laced down the front with half its laces gone so the seam strains but stays closed, scuffed elbows and long close sleeves damp at the cuffs, the hem ending at the hips, close-fitting soapy-grey wool hose splashed with pale suds marks and patched at one knee, worn low grey ankle boots",
+   "palette": [
+    [
+     "faded khaki",
+     "#9c8f63"
+    ],
+    [
+     "soapy grey",
+     "#9ba3a8"
+    ],
+    [
+     "ash fur",
+     "#77757a"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "padded arming jack, one sleeve gone",
+   "clothes": "a thick faded-khaki padded arming jack quilted in deep vertical rolls, fitted close to his chest and waist and flaring to a short skirt at the upper thigh, buckled down the front with three worn hide straps, a low round neckline, one long padded sleeve still tied on at the left shoulder and the right one gone to leave his thick furry arm bare, tufts of stuffing showing at the torn armhole, close-fitting soapy-grey wool hose splashed with pale suds marks and patched at one knee, worn low grey ankle boots",
+   "palette": [
+    [
+     "faded khaki",
+     "#9c8f63"
+    ],
+    [
+     "soapy grey",
+     "#9ba3a8"
+    ],
+    [
+     "ash fur",
+     "#77757a"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "thrall-survival-2",
+  "name": "Wolfkin runaway-tracker thrall",
+  "twist": "A cold wolfkin tracker who hunts down anyone or anything he is paid to find.",
+  "job": "Survival (top skill of a thrall)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "non-revealing, plain",
+   "clothingSubtype": "pull-on hunting frock with a shoulder capelet",
+   "clothes": "a loose pull-on hunting frock of mud-green wool falling to mid-thigh, with a fringed two-layer capelet over the shoulders, a laced slit at the throat and full sleeves tied at the wrists, gathered by a wide scuffed hide belt; loose storm-grey trousers under tall storm-grey canvas gaiters buttoned up to the knee, several buttons gone, and cracked low hide shoes",
+   "palette": [
+    [
+     "mud green",
+     "#656b50"
+    ],
+    [
+     "storm grey",
+     "#62676b"
+    ],
+    [
+     "isabelline fur",
+     "#cbb08a"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "hooded ranger leathers",
+   "clothes": "a scuffed mud-green hide ranger's coat to mid-thigh, shaped to his chest and split at both sides for running, its deep hood lying down on his back, two overlapping layers of stiff hide over each shoulder with one torn half away, laced at the breast and open at the throat, short sleeves that leave his furry forearms bare, a wide scarred hide belt, close storm-grey trousers with a mud-green hide guard strapped round the right thigh and the left one missing, cracked storm-grey hide boots to the knee",
+   "palette": [
+    [
+     "mud green",
+     "#656b50"
+    ],
+    [
+     "storm grey",
+     "#62676b"
+    ],
+    [
+     "isabelline fur",
+     "#cbb08a"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ },
+ {
+  "id": "thrall-magic-5",
+  "name": "Wolfkin ward-mage bodyguard thrall",
+  "twist": "A devoted wolfkin bodyguard who uses shield magic to protect anyone weaker than himself.",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "rewritten": true,
+  "before": {
+   "clothingFamily": "armored",
+   "clothingSubtype": "half-plate, paladin",
+   "clothes": "a dented white steel breastplate and rounded belly plate with worn engraved ward lines, one matching white shoulder plate with the other shoulder bare, torn faded-rose tabard scraps hanging from the plate's lower edge, patched off-white quilted breeches, scuffed white greaves",
+   "palette": [
+    [
+     "dented white",
+     "#cfcdc6"
+    ],
+    [
+     "faded rose",
+     "#b87f88"
+    ],
+    [
+     "queen's violet",
+     "#7a4fb0"
+    ]
+   ],
+   "lowerGarment": null
+  },
+  "after": {
+   "clothingFamily": "armored, heavy",
+   "clothingSubtype": "full plate, fallen paladin",
+   "clothes": "a fallen paladin's battered full plate in dented white steel, a broad breastplate and rounded belly plate with worn engraved ward lines, a large rounded shoulder plate and full arm plates on the right, the left shoulder and upper-arm plates gone to leave his thick furry arm bare above a scratched forearm guard, short hip plates over torn faded-rose tabard scraps, full plate on the thighs, shins and feet with rust in the joints and one knee plate missing over patched off-white quilted breeches",
+   "palette": [
+    [
+     "dented white",
+     "#cfcdc6"
+    ],
+    [
+     "faded rose",
+     "#b87f88"
+    ],
+    [
+     "queen's violet",
+     "#7a4fb0"
+    ]
+   ],
+   "lowerGarment": null
+  }
+ }
+]

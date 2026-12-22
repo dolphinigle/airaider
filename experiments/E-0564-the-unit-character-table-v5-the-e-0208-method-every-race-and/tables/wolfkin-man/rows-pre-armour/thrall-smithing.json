@@ -1,0 +1,228 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-1",
+  "name": "Wolfkin bell founder thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A giant, soft-hearted wolfkin bell founder who handles hot metal and people with equal care.",
+  "personality": "gentle, careful, obedient, kind",
+  "expression": "soft closed-mouth smile, calm lowered eyes",
+  "face": "a broad, handsome adult wolf face with warm tan fur, a clean white muzzle and a white blaze running up between the brows, a long straight nose bridge, a strong square jaw, soft slate-blue eyes with pale lashes, thick white cheek ruffs, tall tan ears with one rounded tip folded forward; short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "towering bara furry build, warm tan fur with a white furry chest and white forearms, very broad shoulders, heavy pecs, sculpted abs, thick arms and big careful hands",
+  "heightCm": 197,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a full, bell-shaped tunic of heavy soot-grey wool, hanging in deep pleats from a round burnt-orange yoke across his broad shoulders and flaring out to the knee, with a wide burnt-orange band round the singed hem, loose flared sleeves ending at the elbow and a plain round neck showing a little white fur, his white forearms, shins and paws bare",
+  "palette": [
+   [
+    "soot grey",
+    "#67625e"
+   ],
+   [
+    "burnt orange",
+    "#b56a3a"
+   ],
+   [
+    "tan fur",
+    "#c79e6b"
+   ]
+  ],
+  "kit": "a small bronze handbell with a plain turned wooden handle",
+  "variant": "bronze handbell",
+  "work": "Smithing: melts bronze and casts bells and fittings at the forge",
+  "disposition": "Docile",
+  "before": "A bell founder who cast bells for mountain villages",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A single heavy cuff of rough dark iron sits closed round his right wrist, broad and plain, with no chain on it.",
+  "jobPiece": "small bronze handbell",
+  "keepsake": "",
+  "mark": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-2",
+  "name": "Wolfkin champion's armourer thrall",
+  "archetypeFamily": "hero worshipper",
+  "twist": "A devoted young wolfkin armourer who polishes his champion's armour and copies him in everything.",
+  "personality": "devoted, admiring, eager, diligent",
+  "expression": "bright admiring gaze, proud small smile",
+  "face": "a clean-cut, handsome young adult wolf face with light grey fur, a white muzzle and white cheeks, a slim tapered muzzle, a firm chin, bright golden eyes under straight dark-grey brows, upright ears with dark-grey tips; glossy blue-black hair growing out of his crown fur, swept back in thick layers to the nape like a champion's, ears clear",
+  "body": "hunk",
+  "bodyText": "athletic hunk furry build, light grey fur with a white furry chest and stomach, firm round pecs, defined abs, strong shoulders, lean waist and toned arms",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a dingy-ecru quilted linen arming shirt hacked off at the ribs with a ragged edge, its front unlaced and hanging open over his white furry chest, the short sleeves frayed above the elbow, his abs and waist bare, close-fitting dull-blue wool trousers with a darned knee and a plain cord waistband, worn cloth ankle wraps over bare paws",
+  "palette": [
+   [
+    "dingy ecru",
+    "#cdbf9f"
+   ],
+   [
+    "dull blue",
+    "#5d7391"
+   ],
+   [
+    "champion crimson",
+    "#c22f3c"
+   ]
+  ],
+  "kit": "a polished steel helmet with a plain raised crest and an open face",
+  "variant": "polished steel helmet",
+  "work": "Smithing: cleans, mends and polishes armour in the armoury",
+  "disposition": "Devoted",
+  "before": "An armourer who served a famous tournament champion",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "polished steel helmet",
+  "keepsake": "his champion's crimson ribbon tied round one bicep",
+  "mark": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-3",
+  "name": "Wolfkin chain maker thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "A fearsome, scarred wolfkin chain maker who softens at once when he is shown kindness.",
+  "personality": "gruff, intimidating, guarded, tender-hearted",
+  "expression": "heavy threatening scowl, fangs just showing",
+  "face": "a fierce, ruggedly handsome adult wolf face with charred black fur and a vivid ember-red muzzle, the red rising in two points beneath the eyes, piercing pale-green eyes under a hard low brow, a heavy angular jaw, jagged black cheek ruffs, tall black ears; short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "hulking bara furry build, charred black fur with an ember-red furry chest, a big pale burn scar splashed over the right pec and ribs, huge pecs, deep-cut abs, bull neck, massive forearms and thick thighs",
+  "heightCm": 191,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with breeches",
+  "clothes": "tight dark-olive wool breeches singed at the thighs and torn off below the knee, sitting low on the hips under a plain cord waistband with nothing hanging from it, one long scorched-brown hide sleeve covering his left arm from shoulder to wrist and held by a narrow hide strap under the other arm, his scarred chest, abs, right arm and lower legs bare",
+  "palette": [
+   [
+    "singed olive",
+    "#5b5c3c"
+   ],
+   [
+    "scorched hide",
+    "#7d563a"
+   ],
+   [
+    "ember fur",
+    "#a0472b"
+   ]
+  ],
+  "kit": "a pair of heavy long-handled iron forge tongs with broad flat jaws",
+  "variant": "heavy forge tongs",
+  "work": "Smithing: forges and joins iron chain links at the forge",
+  "disposition": "Menacing",
+  "before": "A harbour chain maker who forged ships' anchor chains",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A thick riveted band collar of rough dark iron sits round his neck, its front smooth and plain all the way round, with a heavy iron cuff tight on his left wrist, a matching iron cuff tight on his right wrist, and an iron shackle round his right ankle from which a heavy chain runs to the forge.",
+  "jobPiece": "heavy forge tongs",
+  "keepsake": "",
+  "lowerGarment": "tight dark-olive wool breeches singed at the thighs and torn off below the knee",
+  "mark": "body scar: big splashed burn scar over the right pec and ribs"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-4",
+  "name": "Wolfkin nailmaker thrall",
+  "archetypeFamily": "earnest rookie",
+  "twist": "An eager young wolfkin who makes nails at the forge and is happy to learn.",
+  "personality": "eager, warm, willing, curious",
+  "expression": "a bright open grin, ears pricked, eyes shining",
+  "face": "a friendly, handsome young adult wolf face, butter-yellow fur with a creamy white muzzle and white cheeks, big sky-blue eyes, a firm jaw, a smudge of soot across the nose, one ear tip flopping over; tousled dark-brown hair growing out of his crown fur with a stubborn cowlick standing up at the front",
+  "body": "hunk",
+  "bodyText": "compact hunk furry build, firm chest, round biceps and strong thighs, butter-yellow fur with a creamy white chest, white-socked paws and a full fluffy tail",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a singed-beige short-sleeved tunic ending at the hips, laced snug down both sides with thin cord so it hugs his chest and waist, a faded-rust patch on one shoulder, close-fitting faded-rust knee trousers with frayed hems, white-socked paws bare",
+  "palette": [
+   [
+    "singed beige",
+    "#bfa981"
+   ],
+   [
+    "faded rust",
+    "#a1583c"
+   ],
+   [
+    "butter fur",
+    "#eed08c"
+   ]
+  ],
+  "kit": "a small wooden bucket of horseshoe nails",
+  "variant": "bucket of nails",
+  "work": "Smithing: makes nails and horseshoes at the forge",
+  "disposition": "Willing",
+  "before": "A novice nailmaker who paid his master's debt",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A single rough rope belt is knotted loosely round his hips over the tunic, with one small blank wooden tag hanging at his side.",
+  "jobPiece": "bucket of horseshoe nails",
+  "keepsake": "",
+  "mark": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-5",
+  "name": "Wolfkin cannon-founder thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sour wolfkin cannon founder who works the iron with skill and curses his guards.",
+  "personality": "sour, sharp-tongued, defiant, secretly good-hearted",
+  "expression": "an angry sidelong glare over a mocking sneer",
+  "face": "a roguish, weathered wolf face, pewter-grey fur with a black muzzle, a pale silver chin and throat, narrow ice-blue eyes with tired shadows beneath, a crooked scar through one brow; greasy grey-blue hair growing out of his crown fur, slicked straight back with a loose strand falling forward",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, big muscles with a big round belly, thick arms and a heavy chest, pewter-grey fur with a pale silver chest and belly, old rope-worn bands in the fur of both wrists",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "quilted vest laced at the sides, tight trousers",
+  "clothes": "a sleeveless faded-navy quilted founder's vest stitched in close vertical channels, laced so tight down both flanks that it follows every curve of his heavy chest and round belly, powder-scorched at the hem, his thick arms bare; tight faded-navy wool trousers with broad singed-brown hide panels sewn down the fronts of both thighs, and singed-brown buckled gaiters over battered boots",
+  "palette": [
+   [
+    "faded navy",
+    "#3d4a63"
+   ],
+   [
+    "singed brown",
+    "#735740"
+   ],
+   [
+    "pewter fur",
+    "#8d8b86"
+   ]
+  ],
+  "kit": "a red-hot iron bar gripped in heavy iron pincers",
+  "variant": "pincers and hot bar",
+  "work": "Smithing: draws out and welds bar iron for the armoury",
+  "disposition": "Defiant",
+  "before": "A royal cannon founder who spiked his king's guns",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A riveted band of rough dark iron circles his neck, and a heavy iron manacle is clamped tight over each thick wrist, a short length of snapped chain hanging from each one.",
+  "jobPiece": "iron pincers holding a red-hot bar",
+  "keepsake": "",
+  "mark": "restraint: rope-worn fur round both wrists"
+ }
+]

@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-1",
+  "name": "Wolfkin blood-needle bounty mage",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold wolfkin bounty hunter who fights with needles of blood magic and cares only for his pay.",
+  "personality": "cold, businesslike, precise, detached",
+  "expression": "cool half-lidded stare, mouth flat and unimpressed",
+  "face": "a handsome adult wolf face with pale grey fur, a clean white muzzle and white cheeks, a long narrow muzzle with a black nose, thin dark grey brow marks, piercing light crimson eyes with dark rims, tall sharp ears; short sleek fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "tall hunk furry build, defined pecs and a tight cut waist, pale grey fur with a white furry chest and stomach, long grey tail with a white tip",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutouts, high-collared sleeveless tunic",
+  "clothes": "a sleeveless pale blue wool tunic with a tall stiff collar closed by two horn buttons, one large teardrop cutout baring his white-furred chest and abs from collarbone to navel, clove-brown piping round the opening, the hem split at both hips, bare upper arms, fitted elbow-length pulse-red leather gloves, slim clove-brown wool trousers and soft clove-brown ankle boots",
+  "palette": [
+   [
+    "clinical blue",
+    "#8fb0cc"
+   ],
+   [
+    "pulse red",
+    "#c9102e"
+   ],
+   [
+    "clove brown",
+    "#4a3030"
+   ]
+  ],
+  "kit": "a set of long floating needles made of glowing crimson light, and a slim brown leather needle case at his belt",
+  "variant": "floating crimson needles",
+  "work": "Doctor: takes pulses and finds hidden fevers at the infirmary",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-2",
+  "name": "Wolfkin blood-bound bodyguard",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A devoted wolfkin bodyguard, bound to his master by blood, who worries over his every step.",
+  "personality": "gruff, devoted, fussy, fearless",
+  "expression": "worried scowl, brows drawn together, ears alert",
+  "face": "a rugged adult wolf face with dark brown fur, a natural black fur marking over his muzzle and around his eyes, a broad heavy muzzle, a strong square jaw with thick cheek ruffs, warm amber-gold eyes; short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "massive bara furry build, huge shoulders and thick arms, sculpted pecs and abs, dark brown fur with a lighter warm brown furry chest, thick dark brown tail",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth and laced hide",
+  "clothes": "dark garnet-red cloth wrapped tightly around his torso and upper arms so every muscle shows, a narrow gap at the breastbone baring warm brown chest fur, a black laced hide waist-cincher, a stiff blue-grey standing collar embossed with a plain wolf-head crest, black hide leggings laced up the outer thighs, black bracers, garnet cloth wraps over his shins and flat black boots",
+  "palette": [
+   [
+    "bound garnet",
+    "#8c1526"
+   ],
+   [
+    "laced black",
+    "#201b1f"
+   ],
+   [
+    "crest blue-grey",
+    "#93a4b5"
+   ]
+  ],
+  "kit": "a web of thin glowing crimson threads spun from his fingertips, strong enough to bind a blade, and a blue-grey iron thread spool at his belt",
+  "variant": "glowing binding threads",
+  "work": "Tailoring: sews padded linings and strong seams at the loom house",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-3",
+  "name": "Wolfkin decadent blood-mage sleuth",
+  "archetypeFamily": "lecher",
+  "twist": "A lustful wolfkin sleuth who reads heartbeats with blood magic and flirts with a straight face.",
+  "personality": "lustful, deadpan, observant, respectful",
+  "expression": "deadpan bedroom eyes, one brow raised, the barest smirk",
+  "face": "a roguish adult wolf face with reddish-black fur, a tan muzzle and tan spots above the eyes, a broad soft muzzle, full cheeks, heavy-lidded rose-red eyes, a gold-rimmed monocle over the left eye, two gold hoops in one ear; a tousled chin-length mop of dark wine-red hair growing out of his crown fur, falling behind his ears and loosely over his brow",
+  "body": "musclegut",
+  "bodyText": "heavy musclegut furry build, big muscles with a big round belly, thick arms and broad pecs, reddish-black fur with a tan furry chest and belly, bushy dark tail",
+  "heightCm": 188,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "silk shirt knotted under the chest, belly bare",
+  "clothes": "a rose brocade-silk shirt with full gathered sleeves and old-gold cuffs, its plunging front showing his tan chest and its tails knotted high under his pecs, his whole round belly bare with one fine old-gold chain around it, fitted maroon wool knee breeches sitting low under the belly, a narrow belt with a gold buckle and nothing hanging from it, rose silk stockings and maroon court shoes with gold buckles",
+  "palette": [
+   [
+    "brocade rose",
+    "#b8506a"
+   ],
+   [
+    "trouser maroon",
+    "#4e101c"
+   ],
+   [
+    "old gold",
+    "#c9a75a"
+   ]
+  ],
+  "kit": "a palm-sized orb of glowing red light that throbs in time with the nearest heartbeat",
+  "variant": "heartbeat orb",
+  "work": "Roguery: entertains the Salon's guests by guessing their secret admirers",
+  "lowerGarment": "fitted maroon wool knee breeches",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-4",
+  "name": "Wolfkin samurai blood-shield warden",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent wolfkin samurai who turned his family's blood curse into a shield to protect others.",
+  "personality": "silent, patient, steadfast, protective",
+  "expression": "grave steady gaze, jaw set, a trace of sorrow",
+  "face": "a noble adult wolf face with mid-grey fur, a white muzzle and white brow spots, a long straight muzzle, high strong cheeks with swept white ruffs, calm deep-set garnet eyes; long straight black hair growing out of his crown fur, tied in a high warrior's tail with a vermilion cord, his ears clear",
+  "body": "bara",
+  "bodyText": "towering bara furry build, broad chest, powerful thighs and sculpted abs, grey fur with a white furry chest, long full grey tail",
+  "heightCm": 196,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "samurai armour, lacquered",
+  "clothes": "sea-blue lacquered samurai armour laced with bright vermilion cords: a fitted chest plate moulded close to his broad torso, wide layered shoulder guards, plated sleeves and a short split skirt of lacquered plates, the neckline open enough to show white chest fur, sea-blue trousers tucked into lacquered shin guards, a vermilion waist cord with a bone-white fanged half-mask hanging at one hip",
+  "palette": [
+   [
+    "lacquer sea blue",
+    "#2f5d86"
+   ],
+   [
+    "cord vermilion",
+    "#d8432e"
+   ],
+   [
+    "mask bone",
+    "#e8dcc0"
+   ]
+  ],
+  "kit": "a broad hexagonal shield of hardened translucent crimson light, projected from a bone-white bracer on his forearm",
+  "variant": "crimson light shield",
+  "work": "Alchemy: brews calming tonics and healing salves",
+  "mark": ""
+ }
+]

@@ -1,0 +1,228 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-1",
+  "name": "Wolfkin village wheelwright thrall",
+  "archetypeFamily": "daddy",
+  "twist": "A fatherly wolfkin wheelwright who teaches the younger thralls and shares his tools with everyone.",
+  "personality": "fatherly, patient, generous, steadfast",
+  "expression": "warm, tired half-smile with steady eyes",
+  "face": "a handsome, weathered adult wolf face with bark-brown fur, a broad cream muzzle and cream fur under the jaw; calm moss-green eyes with deep smile creases, thick dark brows, a wide black nose, a heavy square jaw and large upright ears with cream inner fur; a thick swept-back mane of dark brown hair streaked with grey growing out of his crown fur, falling behind the ears to the nape",
+  "body": "musclegut",
+  "bodyText": "heavy musclegut furry build, bark-brown fur with a cream furry chest and belly, big muscles with a big round belly, wide sloping shoulders, very thick forearms and strong broad hands",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a dull moss-green wool tunic darned at the elbows and shoulders, its long sleeves pushed up over thick forearms, held snug round his big belly by a wide wrap of sackcloth wound in flat layers, close-fitting sackcloth trousers patched at both knees and frayed at the ankles, bare paws",
+  "palette": [
+   [
+    "dull moss",
+    "#74794f"
+   ],
+   [
+    "sackcloth",
+    "#b59f78"
+   ],
+   [
+    "bead red",
+    "#b83a35"
+   ]
+  ],
+  "kit": "a spoked wooden cart wheel with a pale new ash rim and a dark old oak hub",
+  "variant": "spoked cart wheel",
+  "work": "Crafting: shapes spokes and rims and builds wooden cart wheels",
+  "disposition": "Enduring",
+  "before": "A village wheelwright who trained many apprentices",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A single broad cuff of rough dark iron is closed round his left ankle, with no chain on it.",
+  "jobPiece": "spoked cart wheel",
+  "keepsake": "a round red wooden bead on a thin cord round his neck",
+  "mark": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-2",
+  "name": "Wolfkin gatewright thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent, broken wolfkin who lost his city and now carves wood without ever looking up.",
+  "personality": "silent, obedient, sorrowful, gentle",
+  "expression": "lowered, distant eyes, still mouth, quiet sorrow",
+  "face": "a noble, sombre wolfkin face with frost-white fur and a soft grey mask around the eyes, a white muzzle, long ash-grey hair growing from his crown fur and falling loose behind his ears, heavy-lidded pale blue eyes, a long straight muzzle and a thin old burn line across one cheek",
+  "body": "bara",
+  "bodyText": "bara furry build, massive shoulders, a deep chest and sculpted abs, thick arms, frost-white fur with a paler white furry chest and grey along the back",
+  "heightCm": 195,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long dirt-brown sackcloth smock falling loose to mid-shin, its wide sleeves frayed at the wrists, bone-coloured linen patches at the elbows and hem, a frayed hood lying down on his back, and bone-coloured cloth strips bound round his feet and ankles",
+  "palette": [
+   [
+    "dirt brown",
+    "#6a5949"
+   ],
+   [
+    "bone",
+    "#cdbf9f"
+   ],
+   [
+    "frost fur",
+    "#c4cad0"
+   ]
+  ],
+  "kit": "a carving gouge with a curved steel blade and a pear-wood handle",
+  "variant": "carving gouge",
+  "work": "Crafting: carves bowls, spoons and cupboard doors",
+  "disposition": "Broken will",
+  "before": "A master gatewright whose city gates fell to the enemy",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A single hemp cord is knotted round his left wrist, its short frayed end hanging loose.",
+  "jobPiece": "a carving gouge",
+  "keepsake": "",
+  "mark": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-3",
+  "name": "Wolfkin trick-chest maker thrall",
+  "archetypeFamily": "sly rogue",
+  "twist": "A sly wolfkin chest maker who smiles, helps everyone and always has a plan of his own.",
+  "personality": "sly, smooth, helpful, scheming",
+  "expression": "sly half-smile, one eye narrowed, a fang just showing",
+  "face": "a sharp, foxlike wolfkin face with bright fox-red fur, a white muzzle and throat, dark green-black bangs growing out of his crown fur and sweeping over his right eye, a narrow gold-green eye with a dark rim, a slim pointed muzzle and tall black-tipped ears",
+  "body": "lean",
+  "bodyText": "lean furry build, wiry arms, a tight waist and light defined abs, fox-red fur with a white furry chest and belly, black paws and forearms, a full tail tipped in white",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, waistcoat over bare skin",
+  "clothes": "a threadbare bottle-green wool waistcoat hanging open over his bare furry chest and flat stomach, two brass buttons left and the lining showing at the seams, slim threadbare-tan trousers sitting low on the hips with neat bottle-green patches on the thighs, and bare black paws",
+  "palette": [
+   [
+    "bottle green",
+    "#3f6650"
+   ],
+   [
+    "threadbare tan",
+    "#a98f68"
+   ],
+   [
+    "red-fox fur",
+    "#c8622c"
+   ]
+  ],
+  "kit": "a small wooden brace drill with a cranked handle and a fine steel bit",
+  "variant": "wooden brace drill",
+  "work": "Crafting: builds benches, boxes and lidded chests",
+  "disposition": "Schemer",
+  "before": "A maker of false-bottomed chests for smugglers and spies",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rawhide cuff on each wrist, the two joined by a short rough iron chain, and a thin hammered band of dark iron round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a small wooden brace drill",
+  "keepsake": "",
+  "mark": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-4",
+  "name": "Wolfkin raft-brawler thrall",
+  "archetypeFamily": "bad boy",
+  "twist": "A reckless wolfkin brawler who laughs at his guards and is always ready for a fight.",
+  "personality": "reckless, loud, defiant, shameless",
+  "expression": "hot glare, mocking fanged sneer",
+  "face": "a rugged wolfkin face with storm-grey fur and black brindle stripes over the brow and cheeks, a pale ash-grey muzzle, a tall crimson-dyed mohawk crest growing out of his crown fur, fierce yellow eyes, a heavy square jaw and one long fang showing",
+  "body": "bara",
+  "bodyText": "bara furry build, huge shoulders, thick pecs, sculpted abs and massive arms, storm-grey fur with black brindle stripes on the flanks and arms and a pale ash-grey furry chest, long healed lash marks across the back",
+  "heightCm": 191,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "fitted river-mud-brown trousers ripped lopsided, the left leg torn clean off at the top of the thigh and the right leg left whole to the ankle and slashed across the shin, a wide washed-red cloth waistband tied flat at the back with nothing hanging from it, a strip of the same washed-red cloth bound tight round his bare left thigh; his chest, back, arms and paws bare",
+  "palette": [
+   [
+    "river mud",
+    "#6d6250"
+   ],
+   [
+    "washed red",
+    "#9a4b43"
+   ],
+   [
+    "storm fur",
+    "#56616e"
+   ]
+  ],
+  "kit": "a half-sawn pine plank, rough and splintered at one end",
+  "variant": "half-sawn plank",
+  "work": "Crafting: saws and splits planks for benches and carts",
+  "disposition": "Defiant",
+  "before": "A river raftsman who ran with a brawling gang",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "Thick hemp rope is wound in tight coils round his bare chest and upper back, the muscle swelling between the coils, more rope binds his two wrists together, and a broad rawhide collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a half-sawn plank",
+  "keepsake": "",
+  "lowerGarment": "fitted river-mud-brown trousers",
+  "mark": "restraint: old healed lash marks across the back"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-5",
+  "name": "Wolfkin stage carpenter thrall",
+  "archetypeFamily": "hero otaku",
+  "twist": "An enthusiastic wolfkin stage carpenter who builds theatre swords and dreams of playing the hero.",
+  "personality": "enthusiastic, dramatic, imaginative, good-hearted",
+  "expression": "bright, theatrical grin with shining eyes",
+  "face": "a dashing young adult wolf face with bright russet fur, a clean white muzzle and white cheeks; large vivid violet eyes, slim expressive brows, a straight tapered muzzle, a strong chin and tall pointed ears with dark brown tips; tall spiky blond hair growing out of his crown fur, swept up and back between the ears",
+  "body": "hunk",
+  "bodyText": "athletic hunk furry build, bright russet fur with a white furry chest, broad shoulders, firm full pecs, defined abs, a narrow waist and long muscular legs",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced stage doublet and hose",
+  "clothes": "a faded-cobalt stage doublet laced skintight down the front from collar to waist, moulded to his pecs and abs, its long sleeves split open at the elbows, matching faded-cobalt hose tight over the thighs and calves with worn knees, a torn stage-cream cape falling only to the shoulder blades, scuffed soft cream ankle boots",
+  "palette": [
+   [
+    "faded cobalt",
+    "#476aa3"
+   ],
+   [
+    "stage cream",
+    "#dccfae"
+   ],
+   [
+    "gilt",
+    "#dcb342"
+   ]
+  ],
+  "kit": "a half-carved wooden stage sword of pale limewood, its crossguard finished and its blade still rough with chisel marks",
+  "variant": "half-carved stage sword",
+  "work": "Crafting: saws, carves and joins planks into wooden furniture and household woodenware",
+  "disposition": "Dramatic",
+  "before": "A stage carpenter for a travelling theatre troupe",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "half-carved wooden sword",
+  "keepsake": "a small gilt star pin from his old theatre, fastened at the collar of the cape",
+  "mark": ""
+ }
+]

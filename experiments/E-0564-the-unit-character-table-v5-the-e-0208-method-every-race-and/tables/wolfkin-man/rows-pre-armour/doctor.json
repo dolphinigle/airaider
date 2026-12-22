@@ -1,0 +1,187 @@
+[
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-1",
+  "name": "Wolfkin madcap surgeon",
+  "archetypeFamily": "genius scientist",
+  "twist": "A brilliant, reckless wolfkin surgeon who takes on the hardest operations with great delight.",
+  "personality": "brilliant, reckless, talkative, devoted",
+  "expression": "wide thrilled grin, fangs showing, eyes alight",
+  "face": "ash-blond wolf face with a white muzzle and white cheek ruffs, a long narrow snout, bright seafoam-green eyes with one brow cocked high, tall ears with one tip bent over; a frizzy, wild head of darker ash-blond hair streaked with seafoam, bursting up from his crown fur between the ears and held back by a lens headband",
+  "body": "hunk",
+  "bodyText": "tall athletic furry build, ash-blond fur with a white chest, broad shoulders, defined pecs and abs, long quick-fingered paws",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "surgeon's robe",
+  "clothes": "long loose surgeon-white linen robe closed down one side with iodine-brown leather buckles, full sleeves strapped tight at the forearms by three buckles each, a seafoam sash at the waist, white trousers, brown ankle boots, a brown leather headband fitted with hinged brass-rimmed glass lenses",
+  "palette": [
+   [
+    "surgeon white",
+    "#f2f6f6"
+   ],
+   [
+    "iodine",
+    "#a5521d"
+   ],
+   [
+    "seafoam",
+    "#62c6a8"
+   ]
+  ],
+  "kit": "a polished surgical bow saw with a wooden grip and a leather case of round glass lenses",
+  "variant": "surgical saw",
+  "work": "Doctor: performs difficult operations at the infirmary",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-2",
+  "name": "Wolfkin repentant poisoner",
+  "archetypeFamily": "penitent",
+  "twist": "A remorseful wolfkin who was once a poisoner and now heals the poor for free.",
+  "personality": "remorseful, soft-voiced, patient, humble",
+  "expression": "lowered gaze, gentle sorrowful half-smile",
+  "face": "dark grey wolf face with a white-flecked muzzle, a strong square jaw, heavy brows over deep-set pale violet eyes, a thin pale streak of fur running down from each eye like a tear track; short sleek fur over his crown, no head hair, both ears showing through slits in his hood",
+  "body": "bara",
+  "bodyText": "massive bara furry build, dark grey fur with a white-flecked chest, huge shoulders and thick arms, heavy pecs, sculpted abs, large careful paws",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "hooded robe",
+  "clothes": "heavy ash-grey wool robe falling loose from his great shoulders to the ankles, a deep hood lined in faded violet, wide sleeves turned back over violet cuffs, a thick rope belt hung with small herb-green cloth pouches, a frayed hem, bare furry feet",
+  "palette": [
+   [
+    "penance ash",
+    "#8f8b86"
+   ],
+   [
+    "herb green",
+    "#6b8f5a"
+   ],
+   [
+    "faded violet",
+    "#75658c"
+   ]
+  ],
+  "kit": "a worn green herb satchel and a dark stone antidote bowl with its pestle",
+  "variant": "antidote bowl",
+  "work": "Doctor: gives antidotes and treats fevers at the infirmary",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-3",
+  "name": "Wolfkin bathhouse bonesetter",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, gentle wolfkin who sets bones and eases sore muscles with a very soft touch.",
+  "personality": "gentle, warm, unhurried, reassuring",
+  "expression": "sleepy warm smile, eyes half closed",
+  "face": "dark brown wolf face with a broad cream muzzle and full cream cheek ruffs, a wide blunt snout, a big dark nose, soft amber eyes under round cream brow spots, small rounded ears with fluffy cream insides; short sleek fur over his crown, no head hair",
+  "body": "bear",
+  "bodyText": "enormous bear furry build, plush dark brown fur with a thick cream furry chest and belly, wide sloping shoulders, heavy arms, a solid soft middle, gigantic padded paws",
+  "heightCm": 198,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "pale aqua cotton bath robe hanging wide open over his bare fluffy cream chest and belly, sleeves pushed up past thick forearms, a white towel around his neck, loose cedar-brown trousers rolled to the knee and tied with a white cord, wooden bath sandals",
+  "palette": [
+   [
+    "bath aqua",
+    "#a6dcdc"
+   ],
+   [
+    "towel white",
+    "#fdfdf9"
+   ],
+   [
+    "cedar",
+    "#a3603b"
+   ]
+  ],
+  "kit": "a cedar bucket of rolled white bandages and a stoppered clay flask of warm oil",
+  "variant": "bandages and oil",
+  "work": "Doctor: sets bones and kneads sore muscles at the bathhouse",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-4",
+  "name": "Wolfkin infirmary chief",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A strict wolfkin doctor who runs a spotless infirmary and expects his patients to do as they are told.",
+  "personality": "strict, exact, stern, quietly proud",
+  "expression": "cool appraising stare, one brow raised",
+  "face": "silver wolf face with a clean white muzzle, a slim straight snout, sharp high cheek lines, narrow ice-blue eyes with dark rims like drawn liner, a small black beauty mark beside the muzzle, upright pointed ears; short black hair growing from his crown fur, combed into a precise side parting with not a strand loose",
+  "body": "hunk",
+  "bodyText": "trim muscular furry build, sleek silver fur with a white chest, square shoulders, firm pecs, a narrow waist, long strong legs",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "short-sleeved surgeon's tunic with a leather waist-cincher",
+  "clothes": "a smooth-fronted mint cotton surgeon's tunic with a shallow round neck, fastened only along the left shoulder by three small brass buttons, tight over his pecs with short sleeves hugging his biceps, a wide plum leather waist-cincher with neat instrument loops and brass buckles, long plum gloves to above the elbow, close-cut mint trousers, flat plum leather shoes",
+  "palette": [
+   [
+    "clinic mint",
+    "#9edcc0"
+   ],
+   [
+    "seal plum",
+    "#5b2a55"
+   ],
+   [
+    "lamp brass",
+    "#c9a24a"
+   ]
+  ],
+  "kit": "a slim plum leather case of matched scalpels and a brass pocket watch",
+  "variant": "scalpel case",
+  "work": "Doctor: runs the infirmary ward and its daily rounds",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-5",
+  "name": "Wolfkin battlefield bonesetter",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A gruff wolfkin war veteran who mends broken bones and sits up with the wounded at night.",
+  "personality": "gruff, steady, haunted, caring",
+  "expression": "tired kind eyes, crooked half-smile",
+  "face": "grizzled brown wolf face with an early-greying muzzle, a thick rugged snout crossed by an old pale scar, steady hazel eyes with soft shadows beneath, shaggy brown cheek ruffs; short rough fur over his crown, no head hair",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, musclegut furry build, grizzled brown fur with a greying chest and belly, thick neck, powerful forearms, broad steady paws",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "slant-buttoned field jacket with leg wraps",
+  "clothes": "a hip-length khaki wool field jacket with a low standing collar, closed by a slanting flap of horn buttons from left shoulder to right hip and pulled taut over his heavy chest and round belly, long sleeves tight on his arms, a broad band of old-bandage cream linen wound firmly around his middle below the belly, close dark maroon knee breeches, cream linen strips wound from knee to ankle, scuffed dark maroon marching shoes",
+  "palette": [
+   [
+    "field khaki",
+    "#a8985f"
+   ],
+   [
+    "old bandage",
+    "#e7dcc8"
+   ],
+   [
+    "dark maroon",
+    "#5b2327"
+   ]
+  ],
+  "kit": "a bundle of wooden splints tied with linen strips and a battered leather field kit",
+  "variant": "splints",
+  "work": "Doctor: splints broken limbs and keeps the infirmary night watch",
+  "mark": ""
+ }
+]

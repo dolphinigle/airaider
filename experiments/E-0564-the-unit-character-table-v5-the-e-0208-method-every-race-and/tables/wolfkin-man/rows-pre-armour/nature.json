@@ -1,0 +1,189 @@
+[
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-1",
+  "name": "Wolfkin gentle orchard keeper",
+  "archetypeFamily": "gentle giant",
+  "twist": "A gentle wolfkin who looks after the fruit trees with slow and careful hands.",
+  "personality": "gentle, soft-spoken, careful, shy",
+  "expression": "a small bashful smile, eyes lowered",
+  "face": "a broad wolf face with chocolate-brown fur and a cream muzzle, a wide dark nose, rounded cheeks with thick cheek ruffs, warm hazel eyes under heavy soft brows, large ears that tip outward; a shaggy near-black mop of head hair growing out of his crown fur, bangs falling over one eye, ears clear",
+  "body": "bear",
+  "bodyText": "a huge, heavy bear furry build, thick arms and shoulders, a deep cream furry chest over a solid round belly, chocolate-brown fur on the back and limbs, a big bushy tail",
+  "heightCm": 197,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "work shirt straining over arms and belly",
+  "clothes": "a moss-green wool work shirt straining over his chest, belly and upper arms, the top button undone on a tuft of cream fur, sleeves pushed to the elbow, wide plum braces, tight oat corduroy work trousers tucked into sturdy brown boots",
+  "palette": [
+   [
+    "moss green",
+    "#6f8a3c"
+   ],
+   [
+    "oat",
+    "#e6d5ae"
+   ],
+   [
+    "plum",
+    "#6a3450"
+   ]
+  ],
+  "kit": "a long-handled pruning hook no taller than his shoulder and a woven basket of red apples",
+  "variant": "pruning hook",
+  "work": "Nature: prunes and picks the fruit trees and raises saplings",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-2",
+  "name": "Wolfkin sunny beekeeper",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A sunny wolfkin beekeeper who loves his bees and shares his honey with everyone.",
+  "personality": "cheerful, trusting, open, innocent",
+  "expression": "a bright, guileless open smile",
+  "face": "a handsome young adult wolf face with golden-tan fur and a clean white muzzle, a neat black nose with a smear of honey beside it, round sky-blue eyes with pale lashes, upright ears with white tufts; a fluffy caramel head tuft swept up and to one side out of his crown fur",
+  "body": "hunk",
+  "bodyText": "an athletic hunk furry build, defined chest and abs under short golden-tan fur, a soft white furry chest with a glossy drip of honey on it, strong forearms, a fluffy white-tipped tail",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open shirt over a bare chest",
+  "clothes": "a light honey-yellow linen shirt hanging fully open over his bare white-furred chest and abs, sleeves rolled, a sky-blue sash knotted at the waist, cream linen trousers rolled to the calf, bare paws, a low woven sun hat with ear holes and a sky-blue ribbon",
+  "palette": [
+   [
+    "honey yellow",
+    "#f2b632"
+   ],
+   [
+    "cream",
+    "#fbf1d6"
+   ],
+   [
+    "sky blue",
+    "#7db9de"
+   ]
+  ],
+  "kit": "a small round clay bee smoker and a carved wooden honey dipper, with a few friendly honeybees around him",
+  "variant": "bee smoker",
+  "work": "Nature: tends the beehives and gathers the honeycomb",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-3",
+  "name": "Wolfkin rice-terrace ploughman",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent wolfkin warrior who now ploughs the rice fields and guards them with the same patience.",
+  "personality": "silent, patient, steady, protective",
+  "expression": "a level, steady stare, mouth closed",
+  "face": "a strong square-jawed wolf face with iron-grey fur and a pale grey muzzle, narrow pale amber eyes under stern dark brow markings; short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "a massive bara furry build, a huge pale grey furry chest, sculpted abs, boulder shoulders and thick ploughman's thighs, iron-grey fur with old sword scars along the forearms, a heavy straight tail",
+  "heightCm": 189,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "fundoshi with a straw shoulder cape",
+  "clothes": "a short layered straw cape over the shoulders only, tied at the collarbone with a rust cord, leaving his furry chest and abs bare, a snug indigo cotton fundoshi with a twisted waistband and no front flap, rust cloth wraps from ankle to knee, plain straw sandals",
+  "lowerGarment": "a snug indigo cotton fundoshi with a twisted waistband and no front flap",
+  "palette": [
+   [
+    "indigo",
+    "#2e3f7a"
+   ],
+   [
+    "straw",
+    "#d8bf72"
+   ],
+   [
+    "rust",
+    "#a1492a"
+   ]
+  ],
+  "kit": "a wooden ox-plough handle fitted with a broad steel blade reforged from his sword, the old sword guard still set at its base",
+  "variant": "sword-blade plough",
+  "work": "Nature: ploughs and floods the grain fields and rebuilds terrace banks",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-4",
+  "name": "Wolfkin drowsy vineyard hand",
+  "archetypeFamily": "lazy slacker",
+  "twist": "A lazy wolfkin who grows wonderful grapes and naps among the vines whenever he can.",
+  "personality": "lazy, warm, easygoing, shameless",
+  "expression": "half-lidded eyes and a lazy, lopsided grin",
+  "face": "a full-cheeked wolf face with sandy-brown fur and a cream muzzle faintly stained purple at the lips, a blunt brown nose, drowsy leaf-green eyes with heavy lids, one ear flopped over; a messy umber mop of bed hair sticking out in all directions from his crown fur, a small vine leaf caught in it",
+  "body": "musclegut",
+  "bodyText": "a musclegut furry build, big muscles with a big round belly, thick arms and a heavy chest, cream fur down the chest and over the belly, sandy-brown sides and back, a ruffled, unbrushed tail",
+  "heightCm": 182,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "short toga drape, half the chest and the belly bare",
+  "clothes": "a short parchment linen drape splashed with grape stains, pinned on the left shoulder with a wooden peg and slung across one pec to the opposite ribs, its loose end falling down his back, leaving the other half of his chest, both arms and his round belly bare, a loose garland of leaf-green vine leaves round his neck, snug grape-purple wool knee breeches under a plain leather belt with nothing hanging from it, bare calves and bare paws",
+  "lowerGarment": "snug grape-purple wool knee breeches",
+  "palette": [
+   [
+    "grape purple",
+    "#6b3a82"
+   ],
+   [
+    "leaf green",
+    "#86ab4a"
+   ],
+   [
+    "parchment",
+    "#eadfc4"
+   ]
+  ],
+  "kit": "a small hooked grape knife and a wicker back-basket heaped with dark grapes",
+  "variant": "grape knife",
+  "work": "Nature: trains, trims and harvests the grapevines",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-5",
+  "name": "Wolfkin forgotten harvest god",
+  "archetypeFamily": "divine entity",
+  "twist": "A forgotten wolfkin harvest god who tends the garden beds with grand and generous care.",
+  "personality": "grand, generous, kind, puzzled by mortals",
+  "expression": "a serene, regal half-smile with a curious tilt of the brows",
+  "face": "a noble long-muzzled wolf face with pale gold fur and a white muzzle, a dark bronze nose, softly glowing gold eyes with green rims, fine leaf-shaped green markings beneath them, tall elegant ears; a long flowing mane of leaf-green hair growing from his crown fur, ripe wheat ears braided into it",
+  "body": "bara",
+  "bodyText": "a towering bara furry build like a temple statue, a broad white furry chest, sculpted abs, powerful arms and thighs, pale gold fur with a faint sheen, a long plumed tail tipped leaf green",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "leaf loincloth with harvest regalia",
+  "clothes": "a loincloth of layered spring-green leaves with a gold-embroidered hem on a braided wheat-gold belt, a wide collar of plaited golden wheat resting on his bare chest, terracotta clay-bead armlets and anklets, bare paws, a slim gold circlet with two short antler tines",
+  "palette": [
+   [
+    "wheat gold",
+    "#e0b84a"
+   ],
+   [
+    "spring green",
+    "#5fae57"
+   ],
+   [
+    "terracotta",
+    "#c8643e"
+   ]
+  ],
+  "kit": "a curved sickle of living wood, its handle sprouting small green leaves",
+  "variant": "living-wood sickle",
+  "work": "Nature: sows and reaps the garden beds and revives failing crops",
+  "mark": ""
+ }
+]

@@ -1,0 +1,188 @@
+[
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-1",
+  "name": "Wolfkin silk couturier",
+  "archetypeFamily": "aesthete",
+  "twist": "A passionate wolfkin tailor who lives for beauty and loves dressing people in fine silk.",
+  "personality": "passionate, dramatic, picky, affectionate",
+  "expression": "heavy-lidded, rapt admiring smile",
+  "face": "elegant wolf face with pearl-white fur, a long fine muzzle, faint lilac-grey ears, a small dark plum nose, almond-shaped peacock-teal eyes with long pale lashes, and sleek long violet hair growing out of his crown fur and falling over one shoulder, ears clear",
+  "body": "slender",
+  "bodyText": "slender furry build, long neck and narrow waist, lightly toned furry chest and flat stomach in silky pearl-white fur, graceful long-fingered paws, a plumed white tail",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, silk robe",
+  "clothes": "flowing apricot silk robe open to the waist over his bare furry chest, its wide sleeves edged with violet ink embroidery, a long pearl chain looped across the chest, a narrow violet sash, slim peacock-teal silk trousers and soft pointed slippers",
+  "palette": [
+   [
+    "apricot silk",
+    "#f4a97f"
+   ],
+   [
+    "peacock",
+    "#0f7f86"
+   ],
+   [
+    "violet ink",
+    "#5a3fa0"
+   ]
+  ],
+  "kit": "long silver tailor's shears with swan-shaped handles and a loose coil of violet and teal silk ribbons",
+  "variant": "silver shears, ribbons",
+  "work": "Tailoring: cuts and drapes fine garments from silk",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-2",
+  "name": "Wolfkin scar-faced embroiderer",
+  "archetypeFamily": "scary softie",
+  "twist": "A scarred, gruff wolfkin who embroiders small flowers with a surprisingly gentle touch.",
+  "personality": "gruff, protective, shy, soft-hearted",
+  "expression": "menacing scowl, ears shyly tilted back",
+  "face": "rugged wolf face with coal-black fur and a broad dark grey muzzle, a thin pale scar through the left brow, heavy brows over soft forget-me-not blue eyes, one lower fang showing; short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "bara furry build, massive shoulders and thick arms, heavy pecs and sculpted abs, coal-black fur with a dark grey furry chest, a thick black tail",
+  "heightCm": 193,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "harness over a bare torso",
+  "clothes": "bare furry chest under a crossed iron-grey leather harness studded with small spools of blue and blush thread, a blush-pink neckerchief with one embroidered blue flower, iron-grey leather wristbands, fitted forget-me-not blue wool breeches, a plain iron-buckled belt with nothing hanging from it, heavy grey boots",
+  "palette": [
+   [
+    "forget-me-not",
+    "#6d9be8"
+   ],
+   [
+    "iron",
+    "#55585f"
+   ],
+   [
+    "blush",
+    "#f3c3c6"
+   ]
+  ],
+  "kit": "a round wooden embroidery hoop holding blush cloth with half-stitched blue flowers, and a fine steel embroidery needle trailing blue thread",
+  "variant": "embroidery hoop, needle",
+  "work": "Tailoring: embroiders linens, collars and cuffs by hand",
+  "lowerGarment": "fitted forget-me-not blue wool breeches",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-3",
+  "name": "Wolfkin captain's valet",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A loyal wolfkin valet who keeps his captain's clothes spotless and serves him with quiet pride.",
+  "personality": "polite, loyal, neat, sharp-tongued",
+  "expression": "composed, one brow raised in faint disapproval",
+  "face": "handsome, clean-lined wolf face with blue-grey fur, a crisp white muzzle and white brow spots, upright dark-tipped ears, a straight narrow nose bridge, cool amber eyes, and a brass-rimmed monocle over the right eye; short sleek fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "hunk furry build, square shoulders, firm full pecs and a trim waist, smooth blue-grey fur with a white furry chest, a neatly brushed blue-grey tail with a white tip",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "butler's tailcoat",
+  "clothes": "forest-green wool tailcoat cut tight over the shoulders and nipped at the waist, a fitted lilac waistcoat straining across his pecs with two rows of silver buttons, a rose silk cravat with a small silver pin, white gloves, close-cut forest-green trousers and polished black shoes",
+  "palette": [
+   [
+    "tailcoat forest",
+    "#1f3d2f"
+   ],
+   [
+    "waistcoat lilac",
+    "#b7a2d6"
+   ],
+   [
+    "cravat rose",
+    "#e08aa0"
+   ]
+  ],
+  "kit": "a silver-backed clothes brush, a slim leather needle case, and a plain unmarked cloth measuring tape",
+  "variant": "clothes brush, needle case",
+  "work": "Tailoring: mends, presses and launders the officers' coats",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-4",
+  "name": "Wolfkin giant knitter",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, gentle wolfkin who knits warm clothes so that nobody in the company goes cold.",
+  "personality": "gentle, warm, patient, thoughtful",
+  "expression": "sleepy, tender closed-mouth smile",
+  "face": "broad, friendly wolf face with honey-brown fur, a wide cream muzzle and cream cheek ruffs, rounded soft-tipped ears, a big dark nose, gentle droopy hazel eyes, and a fluffy blond-brown mop of hair growing out of his crown fur, with three small braids tied in green yarn beside one ear",
+  "body": "bear",
+  "bodyText": "bear furry build, huge sloping shoulders, thick strong arms and a broad solid belly, plush honey-brown fur with a deep cream furry chest, enormous gentle paws, a bushy brown tail",
+  "heightCm": 198,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "winter knits, long cardigan",
+  "clothes": "huge berry-red cable-knit sweater with a thick rolled collar and sleeves falling over his paws, a knee-long porridge-coloured wool cardigan with carved wooden toggles, roomy pine-green wool trousers, thick porridge knitted socks and wooden clogs",
+  "palette": [
+   [
+    "berry",
+    "#a83a5e"
+   ],
+   [
+    "porridge",
+    "#ddceb2"
+   ],
+   [
+    "pine green",
+    "#2f5d4a"
+   ]
+  ],
+  "kit": "a pair of long wooden knitting needles with a half-finished pine-green sleeve, and a round wicker basket of wool balls",
+  "variant": "knitting needles, wool basket",
+  "work": "Tailoring: spins yarn and knits warm jumpers, socks and blankets",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-5",
+  "name": "Wolfkin costume forger",
+  "archetypeFamily": "sly rogue",
+  "twist": "A sly wolfkin tailor who can disguise anyone as a noble, for the right price.",
+  "personality": "sly, charming, quick, shameless",
+  "expression": "lopsided fanged grin, one eye narrowed",
+  "face": "sharp, roguish wolf face with fox-red fur, a tapered white muzzle and white cheeks, tall dark-tipped ears, a gold ring in the left ear, a thin dark stripe under each eye, bright marigold eyes, and dark-red hair swept back from his crown fur, with one thin lock carrying a single gold bead",
+  "body": "hunk",
+  "bodyText": "hunk furry build, athletic shoulders, defined pecs and a tight stomach, fox-red fur with a white furry chest running down to the navel, nimble dark-furred paws, a full red tail with a white tip",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, patchwork costume coat",
+  "clothes": "flared knee-length patchwork velvet coat, mostly emerald with marigold and violet patches and a tall turned-up collar, worn open over his bare furry chest, mismatched gold buttons, a marigold silk sash, narrow violet trousers with marigold stripes, and cuffed brown boots",
+  "palette": [
+   [
+    "emerald velvet",
+    "#1d7a52"
+   ],
+   [
+    "marigold",
+    "#f0a028"
+   ],
+   [
+    "violet",
+    "#6746a5"
+   ]
+  ],
+  "kit": "a leather bracer topped with a plump violet pin-cushion full of pearl-headed pins, and a fan of false noble crests in embroidered cloth showing a stag, a tower and a swan",
+  "variant": "pin-cushion bracer, crests",
+  "work": "Tailoring: sews costumes, disguises and copied court dress",
+  "mark": ""
+ }
+]

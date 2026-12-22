@@ -1,0 +1,230 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-1",
+  "name": "Wolfkin gallant knight thrall",
+  "archetypeFamily": "gentleman",
+  "twist": "A gallant wolfkin knight who bows to everyone and makes each Salon guest feel honoured.",
+  "personality": "gallant, attentive, charming, gracious",
+  "expression": "warm, courtly half-smile, eyes fixed kindly on the guest",
+  "face": "a handsome adult wolf face, rich chestnut fur with a white muzzle and a narrow white blaze running up between the eyes, a long straight snout with a neat black nose, soft moss-green eyes under smooth dark brows, a thin old sword scar along the left cheek, tall chestnut ears with white inner fur; neat wavy dark-brown hair growing out of his crown fur, side-parted and brushed back between his clear ears to the nape",
+  "body": "hunk",
+  "bodyText": "tall, athletic hunk furry build, chestnut fur over the back, shoulders and arms with a white furry chest and belly, square shoulders, firm pecs, defined abs, strong swordsman's forearms",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long coat",
+  "clothes": "a long, loose court coat of faded powder-blue wool falling to mid-calf, its silver-thread cuffs rubbed thin and one elbow neatly patched, worn closed over a threadbare white linen shirt with a limp, yellowing lace cravat, full-cut threadbare white trousers with frayed hems, scuffed powder-blue buckled shoes; only his head and hands show",
+  "palette": [
+   [
+    "faded powder blue",
+    "#9db4cf"
+   ],
+   [
+    "threadbare white",
+    "#e2ded2"
+   ],
+   [
+    "pin silver",
+    "#bcc3cc"
+   ]
+  ],
+  "kit": "a round-bellied white porcelain teapot with a small painted blue flower",
+  "variant": "porcelain teapot",
+  "work": "Roguery: receives the Salon's guests, pours their tea and charms them with courtly conversation",
+  "disposition": "Charmer",
+  "before": "A knight who served at a duke's court",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A narrow hinged collar of rough dark iron sits round his neck just above the cravat, its front smooth and plain all the way round.",
+  "jobPiece": "porcelain teapot",
+  "keepsake": "a small silver cravat pin shaped like a knight's shield",
+  "lowerGarment": "",
+  "mark": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-2",
+  "name": "Wolfkin friendly porter thrall",
+  "archetypeFamily": "golden himbo",
+  "twist": "A friendly, trusting wolfkin porter who welcomes every Salon guest with a wide smile.",
+  "personality": "friendly, trusting, cheerful, eager to please",
+  "expression": "wide, open smile with bright, happy eyes",
+  "face": "a good-looking adult wolf face, strawberry-blond fur with a broad white muzzle and white cheeks, large warm copper-brown eyes, a strong rounded jaw, a wide rosy-brown nose, short pale brows, thick soft ears tipped in deeper red-gold; tousled honey-blond hair growing out of his crown fur, falling loosely between his clear ears and down to his jaw",
+  "body": "bara",
+  "bodyText": "huge bara furry build, strawberry-blond fur with a white furry chest and white abs, very broad shoulders, heavy round pecs, sharply sculpted abs, thick arms and powerful thighs from years of carrying loads",
+  "heightCm": 194,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug washed-coral linen loincloth wrapped close round his hips, its edges frayed and a small knot tied at each hip, nothing hanging over the front, a torn strip of dingy white gauze tied round his right bicep, bare paws; his chest, abs, back and thighs all bare",
+  "palette": [
+   [
+    "washed coral",
+    "#d98a78"
+   ],
+   [
+    "dingy gauze",
+    "#d8cfbd"
+   ],
+   [
+    "strawberry fur",
+    "#dda16c"
+   ]
+  ],
+  "kit": "a wide pewter platter heaped with red and green grapes",
+  "variant": "grape platter",
+  "work": "Roguery: welcomes the Salon's guests, serves them fruit and keeps them happy company",
+  "disposition": "Willing",
+  "before": "A porter who carried bags at a travellers' inn",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "very light",
+  "restraint": "A thin, soft hide collar is tied round his neck with a short cord knotted at the nape, its front smooth and plain all the way round.",
+  "jobPiece": "platter of grapes",
+  "keepsake": "",
+  "lowerGarment": "a snug washed-coral linen loincloth wrapped close round his hips",
+  "mark": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-3",
+  "name": "Wolfkin masquerade-dancer thrall",
+  "archetypeFamily": "masked mystery",
+  "twist": "A silent masked wolfkin who dances with lonely guests, graceful and always obedient.",
+  "personality": "silent, graceful, obedient, mysterious",
+  "expression": "serene, exquisite fixed smile, unfocused dreamy gaze",
+  "face": "an elegant grown wolf face with plum-grey fur, a pale lilac-grey muzzle, a slim tapered snout, large pale silver eyes with a distant look, fine dark fur lines at the eye corners; the cracked white half-mask covers only the left half of his face, its eye hole open; smooth silver-blue hair growing out of his crown fur, cut straight at the chin, falling behind his slender ears",
+  "body": "slender",
+  "bodyText": "slender furry build, long dancer's legs, a supple waist and lightly toned arms, plum-grey fur with a pale lilac-grey furry chest and black paws, a long fine tail",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "waist-corset and fitted breeches, masquerade dancer",
+  "clothes": "a faded ink-blue brocade waist-corset laced tight up the back, its embroidery rubbed bare, over a skin-close cracked-white silk shirt with a high ruffled throat and one split shoulder seam; skintight faded ink-blue knee breeches with a tarnished button at each cuff, laddered cracked-white stockings and worn-through ink-blue dancing slippers; a cracked white porcelain half-mask",
+  "palette": [
+   [
+    "faded ink blue",
+    "#374567"
+   ],
+   [
+    "cracked white",
+    "#e0dcd2"
+   ],
+   [
+    "plum-grey fur",
+    "#6c5d6b"
+   ]
+  ],
+  "kit": "a closed folding fan with dark wooden ribs",
+  "variant": "folding fan",
+  "work": "Roguery: dances with lonely guests in the Salon",
+  "disposition": "Brainwashed",
+  "before": "A dancer at a masked court, trained to obey",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a closed folding fan",
+  "keepsake": "",
+  "mark": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-4",
+  "name": "Wolfkin dock stevedore thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A plain-spoken wolfkin stevedore who never asked for silk and compliments but bears both politely.",
+  "personality": "plain-spoken, modest, patient, polite",
+  "expression": "resigned, crooked little smile under a slightly furrowed brow",
+  "face": "a rugged adult wolf face, ochre-brown fur with a white muzzle and white throat, a thick blunt snout with a wide black nose, steady deep-blue eyes with weathered creases at the corners, heavy dark-ochre brows, a split old scar on the chin, short sturdy ears; short dense fur over his crown, no head hair, rough full cheek ruffs",
+  "body": "musclegut",
+  "bodyText": "heavy musclegut furry build, ochre-brown fur with a white furry chest and a big round white belly, massive sloping shoulders, thick pecs, great hauling arms and broad thighs",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "belly window",
+  "clothes": "a faded-peach silk lounging jacket far too small for him, ending at the waist and gaping wide open over his bare furry chest and round belly, its shoulder seams split and its worn sleeves stopping at mid-forearm, snug dock-brown wool breeches patched at one knee with a flat waistband and nothing hanging from it, bare shins and paws",
+  "palette": [
+   [
+    "faded peach",
+    "#e0aa85"
+   ],
+   [
+    "dock brown",
+    "#65503d"
+   ],
+   [
+    "anchor blue",
+    "#3c6ea0"
+   ]
+  ],
+  "kit": "a big-bellied brown clay wine jug with a single thick handle",
+  "variant": "clay wine jug",
+  "work": "Roguery: pours wine for the Salon's guests and wins them over with honest talk",
+  "disposition": "Resigned",
+  "before": "A stevedore who unloaded ships at a harbour",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough hemp rope is bound round his left wrist and round his right wrist, the two joined by a long slack line, with a thick rawhide collar round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "clay wine jug",
+  "keepsake": "a knotted blue sailor's cord tied round his left upper arm",
+  "lowerGarment": "snug dock-brown wool breeches patched at one knee with a flat waistband and nothing hanging from it",
+  "mark": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-5",
+  "name": "Wolfkin prizefighter-gallant thrall",
+  "archetypeFamily": "bad boy",
+  "twist": "A cocky wolfkin prizefighter who runs the card table with a rough and dangerous charm.",
+  "personality": "cocky, short-tempered, defiant, kind to servants",
+  "expression": "mocking one-sided sneer, hard glare, fangs bared",
+  "face": "a rugged grown wolf face with silver fur tipped in black, a white muzzle, a heavy square jaw, a once-broken nose bridge, fierce ice-blue eyes, a notch torn in the left ear; a spiky bleached-blond undercut growing out of his crown fur, dark at the roots and cropped close at the sides",
+  "body": "bara",
+  "bodyText": "bara furry build, a boxer's huge shoulders and slab pecs, hard sculpted abs, thick scarred knuckles, fur worn thin by rope round both wrists, black-tipped silver fur with a white furry chest, a bristling dark tail",
+  "heightCm": 195,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless washed-red shirt ripped open from neck to hem, hanging in tatters off his shoulders and baring his whole chest and abs; low-slung rough trousers of dirty linen, torn at one thigh and held by a knotted strip of washed-red cloth; dirty linen boxing wraps round both palms; bare paws",
+  "palette": [
+   [
+    "washed red",
+    "#a5524a"
+   ],
+   [
+    "dirty linen",
+    "#bfb090"
+   ],
+   [
+    "black-silver fur",
+    "#4a4c54"
+   ]
+  ],
+  "kit": "a worn deck of playing cards with plain red backs and painted picture faces",
+  "variant": "playing cards",
+  "work": "Roguery: runs the Salon's card table and entertains guests",
+  "disposition": "Defiant",
+  "before": "A prizefighter and paid escort who struck a marquis",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "One rough dark iron chain runs over his left shoulder and under his right arm, pulled taut across his bare chest, a heavy iron manacle on his left wrist and another on his right wrist are joined by a short chain, and a riveted iron collar holds a short broken chain hanging from its front.",
+  "jobPiece": "a worn deck of playing cards",
+  "keepsake": "",
+  "mark": "restraint: fur worn thin by rope round both wrists"
+ }
+]

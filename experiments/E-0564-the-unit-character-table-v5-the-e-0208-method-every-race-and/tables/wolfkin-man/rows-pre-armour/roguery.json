@@ -1,0 +1,187 @@
+[
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-1",
+  "name": "Wolfkin salon libertine",
+  "archetypeFamily": "lecher",
+  "twist": "A shameless wolfkin flirt who charms the Salon's guests with wine, compliments and good humour.",
+  "personality": "lustful, shameless, warm, respectful",
+  "expression": "flushed, hungry half-lidded grin, one fang on his lip",
+  "face": "a handsome adult wolf's face with warm brown fur, a broad cream muzzle and cream brows; heavy-lidded amber eyes, a faint flush over the cheeks, a gold hoop in the left ear; wavy auburn hair to the shoulders growing out of his crown fur, falling behind upright ears",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, musclegut furry build, warm brown fur with a cream furry chest and belly, thick arms and heavy shoulders, a full brown tail",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, dressing robe",
+  "clothes": "a wine-red silk dressing robe lined in hot pink, slipped off both shoulders and hanging open over his bare furry chest and round belly, a loose hot pink cord at the hips, full-length candle-cream silk lounging trousers, a thin gold chain around his neck, bare paws",
+  "palette": [
+   [
+    "wine silk",
+    "#8e1b3e"
+   ],
+   [
+    "hot pink",
+    "#f0609e"
+   ],
+   [
+    "candle cream",
+    "#fbe7c4"
+   ]
+  ],
+  "kit": "a wide gilt wine goblet and one long hot pink ostrich feather",
+  "variant": "goblet and feather",
+  "work": "Roguery: warms up shy guests at the Salon",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-2",
+  "name": "Wolfkin pampered salon beauty",
+  "archetypeFamily": "narcissist",
+  "twist": "A vain, pampered wolfkin beauty who loves to be admired and is paid well for it.",
+  "personality": "vain, languid, spoiled, charming",
+  "expression": "smug, bored pout with one raised brow",
+  "face": "a flawless young adult wolf's face with snow-white fur, champagne-coloured ears and a slim white muzzle with a rose-pink nose; long pale lashes over clear rose-pink eyes, a tiny beauty mark under the right eye; perfect platinum hair cascading from his crown fur to the middle of his back, swept behind the ears",
+  "body": "hunk",
+  "bodyText": "sculpted hunk furry build, snow-white fur brushed to a shine, defined furry chest and abs, trim waist, a huge fluffy white tail with a champagne tip",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open shirt to the navel",
+  "clothes": "a white satin shirt with full billowing sleeves, open to the navel over his bare furry chest and abs, tucked into a wide rose silk sash, slim platinum-gold brocade trousers, white heeled court shoes with rose bows, a teardrop pearl earring",
+  "palette": [
+   [
+    "satin white",
+    "#faf7f9"
+   ],
+   [
+    "rose",
+    "#e77a93"
+   ],
+   [
+    "platinum gold",
+    "#dccb96"
+   ]
+  ],
+  "kit": "a jewelled platinum-gold hand mirror, with three small round mirrors on a fine chain at his sash",
+  "variant": "jewelled hand mirror",
+  "work": "Roguery: sits with paying admirers at the Salon",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-3",
+  "name": "Wolfkin card-table rogue",
+  "archetypeFamily": "sly rogue",
+  "twist": "A sly wolfkin card player who keeps his guests laughing while he draws out their secrets.",
+  "personality": "sly, quick, teasing, likeable",
+  "expression": "crooked one-sided smirk, eyes narrowed in amusement",
+  "face": "a sharp, foxy adult wolf's face with copper fur, tall black ears and a narrow white muzzle; slanted bright green eyes with black fur lining them like kohl; sharp black hair swept back from his crown fur to pointed ends at the nape, one loose strand over the brow",
+  "body": "lean",
+  "bodyText": "lean, wiry furry build, copper fur with a white furry chest, long limbs, narrow hips, black-furred hands, a slim copper tail with a black tip",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced doublet with a half-cape",
+  "clothes": "a skintight waist-length doublet in card-green and black panels, laced up the front with lucky-red cord to a small open collar, black fitted breeches, thigh-high black leather boots with red-lined cuffs, a short black half-cape lined in red over one shoulder, black fingerless gloves",
+  "palette": [
+   [
+    "card green",
+    "#0e6b3a"
+   ],
+   [
+    "sly black",
+    "#1b1f1c"
+   ],
+   [
+    "lucky red",
+    "#d32f2f"
+   ]
+  ],
+  "kit": "a deck of marked playing cards with plain red backs and a pair of ivory dice",
+  "variant": "cards and dice",
+  "work": "Roguery: plays cards with guests and gathers court gossip",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-4",
+  "name": "Wolfkin grand salon host",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A gracious wolfkin host who greets every guest with a smile and knows all of their secrets.",
+  "personality": "gracious, scheming, unhurried, protective",
+  "expression": "serene closed-eyed smile that gives nothing away",
+  "face": "a broad, noble adult wolf's face with light taupe fur, a heavy white muzzle and white cheek ruffs; calm crescent-shaped eyes, mulberry-violet when they open, darker taupe streaks running from their corners; short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "massive bara furry build, light taupe fur with a white furry chest, huge pecs and sculpted abs, very wide shoulders, thick neck, a heavy well-groomed tail",
+  "heightCm": 195,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "host's long coat",
+  "clothes": "a long, straight-cut teal host's coat to the ankles, buttoned to the throat with rose-gold buttons and edged in rose-gold braid, a high folded mulberry collar, wide mulberry cuffs, loose teal trousers, polished dark shoes, a rose-gold key brooch on the breast",
+  "palette": [
+   [
+    "host teal",
+    "#1f6f78"
+   ],
+   [
+    "rose gold",
+    "#d99a86"
+   ],
+   [
+    "mulberry",
+    "#7b2f52"
+   ]
+  ],
+  "kit": "a thick guest book with a blank mulberry cover and a rose-gold clasp, and a small glass perfume vial",
+  "variant": "guest book, perfume",
+  "work": "Roguery: hosts the Salon and pairs guests with courtiers",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-5",
+  "name": "Wolfkin quiet court charmer",
+  "archetypeFamily": "cool guy",
+  "twist": "A cool, quiet wolfkin courtier who says little and wins people over by listening to them.",
+  "personality": "cool, quiet, attentive, dry",
+  "expression": "cool half-lidded gaze, barest hint of a smile",
+  "face": "a striking adult wolf's face with blue-black fur and a long slate-grey muzzle; steady pale amber eyes, a slate-grey fleck under each one; smooth steel-blue hair growing out of his crown fur, long bangs falling over one eye, cropped short at the back",
+  "body": "hunk",
+  "bodyText": "athletic hunk furry build, blue-black fur with a slate-grey furry chest, firm pecs, broad shoulders tapering to a narrow waist, a long smooth tail",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight high-neck shirt and jacket",
+  "clothes": "a tight bright-mulberry fine-knit shirt with a high neck, stretched over his chest and abs, under a cropped deep-indigo wool jacket worn unbuttoned with the sleeves pushed up, narrow deep-indigo trousers, a black belt with an amber buckle, soft black ankle boots",
+  "palette": [
+   [
+    "bright mulberry",
+    "#b03a78"
+   ],
+   [
+    "deep indigo",
+    "#32307a"
+   ],
+   [
+    "pipe amber",
+    "#e0a458"
+   ]
+  ],
+  "kit": "a long, thin smoking pipe with an amber mouthpiece and a small brass bowl",
+  "variant": "slim amber pipe",
+  "work": "Roguery: keeps company with nobles at the Salon",
+  "mark": ""
+ }
+]

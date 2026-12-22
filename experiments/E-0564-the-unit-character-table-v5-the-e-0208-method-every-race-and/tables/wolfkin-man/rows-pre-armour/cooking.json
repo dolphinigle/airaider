@@ -1,0 +1,189 @@
+[
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-1",
+  "name": "Wolfkin master baker",
+  "archetypeFamily": "foodie",
+  "twist": "A happy wolfkin baker who loves good food and loves sharing it even more.",
+  "personality": "cheerful, generous, greedy, serious about bread",
+  "expression": "blissful, teary-eyed smile, cheeks full",
+  "face": "an adult wolf face with soft fawn fur, a short white muzzle and very full, round white cheeks; warm honey-brown eyes under heavy, contented lids; thick, expressive brows; a broad brown nose; big fawn ears with folded tips; a mane-like mop of floppy toffee-brown curls growing out of his crown fur, falling between the ears and onto his forehead",
+  "body": "chubby",
+  "bodyText": "chubby furry build with a big soft belly, round shoulders, plump arms and little visible muscle; fawn fur with a fluffy white chest and belly, and a thick fawn tail with a white tip",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "baker's coat",
+  "clothes": "a roomy butter-yellow wool baker's coat with wide turned-back cuffs and big cloth-covered buttons, rounded out by his belly; a jam-red neckerchief in a fat knot; a warm white half apron tied under the belly; loose warm white trousers, soft brown shoes and a floppy butter-yellow cap set between his ears",
+  "palette": [
+   [
+    "butter",
+    "#f6e08f"
+   ],
+   [
+    "jam red",
+    "#c2304a"
+   ],
+   [
+    "warm white",
+    "#fffaf0"
+   ]
+  ],
+  "kit": "a long wooden rolling pin and a round wicker proofing basket holding a plump loaf",
+  "variant": "rolling pin, proofing basket",
+  "work": "Cooking: bakes the company's bread, pies and butter buns",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-2",
+  "name": "Wolfkin stewpot boss",
+  "archetypeFamily": "daddy",
+  "twist": "A fatherly wolfkin cook who runs the mess hall with a gentle hand and feeds everyone well.",
+  "personality": "warm, unhurried, caring, quietly in charge",
+  "expression": "warm half-lidded smile, one brow raised",
+  "face": "a handsome, broad wolf face with rich dark brown fur, a strong tan muzzle and tan brow spots; deep amber eyes with laughing creases; a square jaw with a thick tan chin tuft like a short beard; a small nick in the left ear; long, glossy chestnut-brown hair swept back from his crown fur between the ears and tied in a low tail",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, big muscles with a big round belly; heavy shoulders, thick forearms and a deep chest; dark brown fur with a furry tan chest and belly, and a full dark brown tail",
+  "heightCm": 190,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open shirt, belly window",
+  "clothes": "a turmeric-yellow linen shirt unbuttoned all the way to the belt over his bare furry chest and round belly, sleeves rolled tight above thick forearms; a celery-green kerchief loose around his neck; fitted aubergine wool trousers under a wide brown leather belt with nothing hanging from it; sturdy brown boots",
+  "palette": [
+   [
+    "turmeric",
+    "#d9a21b"
+   ],
+   [
+    "aubergine",
+    "#4a2545"
+   ],
+   [
+    "celery",
+    "#b9cf8a"
+   ]
+  ],
+  "kit": "a long-handled iron ladle and a round-bellied black iron stewpot with a carrying handle",
+  "variant": "ladle and stewpot",
+  "work": "Cooking: runs the mess hall's stewpots and keeps everyone fed",
+  "lowerGarment": "fitted aubergine wool trousers",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-3",
+  "name": "Wolfkin sauce master",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A strict wolfkin cook who makes fine sauces and accepts nothing less than perfect.",
+  "personality": "strict, exacting, curt, sharp-eyed",
+  "expression": "cool, appraising stare, lips pressed thin",
+  "face": "a sleek, sharp-cut wolf face with pure white fur, a long, narrow pale grey muzzle and upright pale grey ears; piercing emerald-green eyes, narrow and dark-rimmed; thin, slanted grey brow marks; a neat black nose; crisply groomed cheek fur; short sleek fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "hunk furry build, broad-shouldered and narrow-waisted with a firm, defined chest and flat stomach; immaculate white fur with a pale grey chest, and a smooth white tail with a grey tip",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted cook's coat",
+  "clothes": "a spotless porcelain-white cook's coat cut tight over his chest and waist, closed to a stiff high collar with two rows of jet buttons and edged in fine emerald piping; a slim emerald sash at the waist; sharply pressed, close-fitted jet-black trousers and polished black boots",
+  "palette": [
+   [
+    "porcelain",
+    "#f7f8fa"
+   ],
+   [
+    "jet",
+    "#17181c"
+   ],
+   [
+    "emerald",
+    "#14804f"
+   ]
+  ],
+  "kit": "a matched set of slim carving knives with black handles in an emerald-lined leather roll, and a small silver tasting spoon",
+  "variant": "fine carving knives",
+  "work": "Cooking: makes the sauces, carves the meat and tastes every dish",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-4",
+  "name": "Wolfkin one-eyed butcher",
+  "archetypeFamily": "scary softie",
+  "twist": "A scary-looking one-eyed wolfkin butcher who makes sweets for anyone feeling sad.",
+  "personality": "gruff, quiet, caring, easily embarrassed",
+  "expression": "menacing scowl, ears betraying embarrassment",
+  "face": "a rugged, heavy-browed wolf face with dark grey fur and a lighter ash-grey muzzle; a black leather patch over the left eye, the right eye a pale ice-blue; a heavy jaw with one lower fang showing; upright dark grey ears; a short black mohawk crest growing out of his crown fur between the ears",
+  "body": "bara",
+  "bodyText": "bara furry build, massive shoulders and chest, sculpted abs and enormous forearms; dark grey fur with a scarred, lighter ash-grey chest, and a bristly dark grey tail",
+  "heightCm": 196,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the arms",
+  "clothes": "a butcher-pink and sugar-white striped cotton shirt stretched tight over his chest and arms, buttoned to the neck, sleeves rolled above the elbow; a heavy gunpowder-grey leather butcher's apron with thick crossed straps and iron buckles, reaching the knee; close-fitting gunpowder-grey trousers and heavy black boots",
+  "palette": [
+   [
+    "butcher pink",
+    "#e58fa0"
+   ],
+   [
+    "gunpowder grey",
+    "#4a4d52"
+   ],
+   [
+    "sugar white",
+    "#fbf6f4"
+   ]
+  ],
+  "kit": "a broad steel meat cleaver and a tiny cloth piping bag with a brass tip",
+  "variant": "cleaver, piping bag",
+  "work": "Cooking: cuts and cures the meat and makes marzipan sweets",
+  "mark": "eye: black leather patch over the left eye"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-5",
+  "name": "Wolfkin festival grill star",
+  "archetypeFamily": "showman",
+  "twist": "A flashy wolfkin grill cook who turns every supper into a show for the crowd.",
+  "personality": "loud, flirtatious, confident, tireless",
+  "expression": "dazzling fanged grin, one eye winking",
+  "face": "a bold, striking wolf face with orange-brown fur brindled in dark brown stripes, a cream muzzle and cream cheeks; bright golden eyes with dark, flared outer corners like stage paint; a strong, straight muzzle with gleaming fangs; a gold ring in the right ear; long, bright red hair growing out of his crown fur, pulled up between the ears into a thick, high topknot with a few loose strands",
+  "body": "bara",
+  "bodyText": "bara furry build, huge round shoulders, a deep, heavy chest and sculpted abs, with powerful bare thighs; brindled orange-brown fur with a furry cream chest and stomach, and a bushy striped tail",
+  "heightCm": 188,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "fundoshi with short happi",
+  "clothes": "a short night-blue festival happi with broad saffron trim and a saffron flame pattern, worn wide open and slipped off both shoulders, ending at the waist; bare furry chest and abs; a snugly wrapped scarlet cotton fundoshi with a twisted waistband and bare thighs; a saffron cord around the topknot, saffron wrist wraps and straw sandals",
+  "palette": [
+   [
+    "scarlet",
+    "#e3261f"
+   ],
+   [
+    "saffron",
+    "#f9a51a"
+   ],
+   [
+    "night blue",
+    "#1c2450"
+   ]
+  ],
+  "kit": "a pair of long iron grill tongs and a wide iron pan licked by tall orange flames",
+  "variant": "grill tongs, flaming pan",
+  "work": "Cooking: works the open grill for the mess hall",
+  "lowerGarment": "a snugly wrapped scarlet cotton fundoshi",
+  "mark": ""
+ }
+]

@@ -1,0 +1,188 @@
+[
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-1",
+  "name": "Wolfkin master shipwright",
+  "archetypeFamily": "craftsman",
+  "twist": "A proud wolfkin shipwright who loves good timber and builds everything to last.",
+  "personality": "proud, hearty, stubborn, skilled",
+  "expression": "proud, easy grin with one fang showing",
+  "face": "a handsome wolf face with umber fur, a tan muzzle and tan brow spots; a strong square muzzle, bright sea-green eyes under thick dark brows; sun-bleached straw-blond hair growing out of his crown fur, tied back in a rough knot behind upright ears",
+  "body": "bara",
+  "bodyText": "massive bara furry build, umber fur with a tan furry chest, heavy pecs, sculpted abs, thick shoulders and rope-strong forearms",
+  "heightCm": 190,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with trousers",
+  "clothes": "bare furry chest and arms, a harbour-green cloth band knotted round one thick bicep, a broad varnish-brown leather tool belt with flat pouches at the back of the hips and nothing hanging from it, snug pine-resin-yellow sailcloth trousers fitted over the thighs and cut off at the calf, bare paws",
+  "palette": [
+   [
+    "varnish",
+    "#a85a24"
+   ],
+   [
+    "pine resin",
+    "#f0c25e"
+   ],
+   [
+    "harbour green",
+    "#3f7f5c"
+   ]
+  ],
+  "kit": "a broad-bladed shipwright's adze with a long ash handle and a round wooden mallet branded with a plain pawprint",
+  "variant": "adze and mallet",
+  "work": "Crafting: shapes and joins planks and ship timbers with wooden pegs",
+  "lowerGarment": "snug pine-resin-yellow sailcloth trousers",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-2",
+  "name": "Wolfkin gentle toymaker",
+  "archetypeFamily": "gentle giant",
+  "twist": "A big, shy wolfkin toymaker who carves each wooden toy with great patience.",
+  "personality": "gentle, shy, bookish, patient",
+  "expression": "bashful small smile, faint blush, eyes glancing aside",
+  "face": "a gentle, handsome wolf face with silver-grey fur, a white muzzle and white cheeks; a long soft muzzle, big ears that tip outward, warm honey-brown eyes behind small round brass spectacles; short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "towering bara furry build, silver-grey fur with a white furry chest, enormous shoulders, deep pecs and sculpted abs, very large careful paws",
+  "heightCm": 198,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "loose craftsman's smock",
+  "clothes": "a loose lavender linen smock to mid-thigh with gathered shoulders and full sleeves pushed up to the elbows, a very long chunky cherry-red knitted scarf wound twice round the neck, baggy birch-cream trousers tucked into soft felt boots, only the forearms bare",
+  "palette": [
+   [
+    "lavender",
+    "#a99bd0"
+   ],
+   [
+    "birch",
+    "#efe2c6"
+   ],
+   [
+    "cherry",
+    "#b8323f"
+   ]
+  ],
+  "kit": "a small hooked carving knife and a half-finished wooden toy horse with a cherry-red saddle",
+  "variant": "carving knife",
+  "work": "Crafting: carves wooden toys, spoons and bowls",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-3",
+  "name": "Wolfkin village handyman",
+  "archetypeFamily": "nice guy",
+  "twist": "A kind wolfkin handyman who is always glad to fix whatever is broken.",
+  "personality": "easygoing, helpful, observant, modest",
+  "expression": "warm, open smile with relaxed ears",
+  "face": "a fresh, friendly wolf face with tawny fur, a white muzzle and a white blaze between the brows; a neat medium muzzle, perky dark-tipped ears, clear sky-blue eyes with light laugh creases; a neat short nut-brown crop growing out of his crown fur, brushed forward",
+  "body": "hunk",
+  "bodyText": "fit hunk furry build, tawny fur with a white furry chest and stomach, firm pecs, defined abs, trim waist and capable arms",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, sleeveless vest",
+  "clothes": "a sleeveless apple-green and cream checked wool vest worn unbuttoned over a bare furry chest and abs, a pale sky-blue neckerchief tied loosely, acorn-brown canvas work trousers rolled to mid-calf with one pale sky-blue knee patch, a plain leather belt, sturdy ankle boots",
+  "palette": [
+   [
+    "apple green",
+    "#7cb342"
+   ],
+   [
+    "acorn",
+    "#8c5a2e"
+   ],
+   [
+    "pale sky",
+    "#cfe6f0"
+   ]
+  ],
+  "kit": "a wooden brace drill with a steel bit and a small wooden smoothing plane",
+  "variant": "brace drill, plane",
+  "work": "Crafting: makes and mends doors, shutters, stools and roof shingles",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-4",
+  "name": "Wolfkin coffin carpenter",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A weary wolfkin coffin maker who has seen it all and does his work calmly and well.",
+  "personality": "deadpan, calm, jaded, thorough",
+  "expression": "half-lidded eyes, one brow raised, dry crooked smirk",
+  "face": "a rugged, handsome wolf face with ashen-grey fur, an off-white muzzle and dark smudges around the eyes; a broad blunt muzzle, thick cheek ruffs, heavy-lidded pale violet eyes; short sleek fur over his crown, no head hair",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, ashen-grey fur with an off-white furry belly, big muscles with a big round belly, thick neck and heavy arms",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the belly",
+  "clothes": "a coffin-black fine-knit wool shirt with a high neck and long sleeves, stretched tight over the pecs, arms and round belly, pine-coloured leather suspenders curving over the belly, narrow dusty-mauve wool trousers close on the thighs, polished black buckled shoes",
+  "palette": [
+   [
+    "coffin black",
+    "#24211f"
+   ],
+   [
+    "dusty mauve",
+    "#927080"
+   ],
+   [
+    "pine",
+    "#d9b376"
+   ]
+  ],
+  "kit": "a folding wooden measuring rule marked only with plain notches and a long wooden jointer plane",
+  "variant": "folding rule, plane",
+  "work": "Crafting: builds coffins, chests and crates from pine planks",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-5",
+  "name": "Wolfkin siege-veteran ropemaker",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A quiet wolfkin veteran who once built siege engines and now makes rope with steady care.",
+  "personality": "quiet, careful, kind, haunted",
+  "expression": "tired, watchful gaze with a faint soft smile",
+  "face": "a lean, handsome wolf face with dun fur and a paler muzzle flecked with grey; a long straight muzzle, an old pale rope-burn scar across the bridge of the nose, deep-set amber eyes; tousled ash-brown hair growing out of his crown fur, long bangs falling over the right eye, ears clear",
+  "body": "hunk",
+  "bodyText": "hard-worked hunk furry build, dun fur with a grey-flecked paler chest, broad shoulders, defined arms and abs, old pale scars through the fur of both forearms",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "leather half-armour",
+  "clothes": "battered saddle-brown leather half-armour, a fitted breastplate with a single layered pauldron on the left shoulder and scuffed bracers, buckled over a faded-teal linen ropemaker's shirt open at the throat with sleeves rolled above the bracers, leather tool loops along a wide hip belt, bone-grey wool breeches, worn knee boots",
+  "palette": [
+   [
+    "faded teal",
+    "#5d8583"
+   ],
+   [
+    "saddle",
+    "#9a6238"
+   ],
+   [
+    "bone grey",
+    "#c9c5ba"
+   ]
+  ],
+  "kit": "an iron rope hook with a wooden grip, a polished steel marlinspike and a neat coil of hemp rope",
+  "variant": "rope hook, marlinspike",
+  "work": "Crafting: makes rope and fits it to footbridges, hoists and cradles",
+  "mark": ""
+ }
+]

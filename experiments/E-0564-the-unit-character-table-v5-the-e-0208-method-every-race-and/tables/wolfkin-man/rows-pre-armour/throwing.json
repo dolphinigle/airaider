@@ -1,0 +1,152 @@
+[
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-1",
+  "name": "Wolfkin blindfold knife-thrower",
+  "archetypeFamily": "showman",
+  "twist": "A charming wolfkin showman who throws knives blindfolded and loves to please a crowd.",
+  "personality": "showy, flirtatious, confident, playful",
+  "expression": "cocky half-grin, one brow raised, one eye winking",
+  "face": "sleek silver wolf face with a white muzzle and white brows, a narrow dark stripe down the bridge of the nose, bright cyan eyes with dark-rimmed lids, a small silver hoop in the left ear; glossy blue-black hair growing out of his crown fur, swept back and to one side between clear ears",
+  "body": "hunk",
+  "bodyText": "athletic hunk furry build, broad shoulders and a tight waist, short silver fur, white furry chest and defined white abs, long silver tail with a white tip",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, stage performer",
+  "clothes": "a cropped cyan sequinned bolero with short sleeves and black piping, worn wide open over a bare furry chest, a sheer apple-red silk blindfold tied loosely round his neck, black fingerless gloves, tight high-waisted black wool trousers with a flat red-stitched waistband and nothing hanging from it, polished black ankle boots",
+  "palette": [
+   [
+    "sequin cyan",
+    "#18c7e0"
+   ],
+   [
+    "show black",
+    "#1c1724"
+   ],
+   [
+    "apple red",
+    "#e0323c"
+   ]
+  ],
+  "kit": "a matched set of slim balanced steel throwing knives with red-wrapped grips, spares in a black forearm sheath",
+  "variant": "balanced throwing knives",
+  "work": "Artistry: performs knife juggling and throwing tricks in the tavern",
+  "lowerGarment": "tight high-waisted black wool trousers",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-2",
+  "name": "Wolfkin forest axe-thrower",
+  "archetypeFamily": "scary softie",
+  "twist": "A scary-looking wolfkin axe-thrower with a soft heart who takes good care of the forest.",
+  "personality": "gruff, quiet, shy, gentle",
+  "expression": "heavy murderous glare, ears tipped shyly back",
+  "face": "broad dark brown wolf face with a blunt square muzzle, a nick in the right ear, thick low brows over small amber eyes, full dark cheek ruffs; short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "massive bara furry build, huge shoulders and thick arms, dark brown fur, heavy tan furry chest and sculpted tan abs, thick bushy dark tail",
+  "heightCm": 195,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with trousers, axe bandolier",
+  "clothes": "bare furry chest crossed by one wide pitch-brown leather bandolier with steel axe loops, a strip of lilac cloth knotted round one thick upper arm, snug pitch-brown wool trousers with neat lilac patches on the knees and thighs, a plain leather belt with nothing hanging from it, heavy laced forester's boots",
+  "palette": [
+   [
+    "patch lilac",
+    "#b99ae0"
+   ],
+   [
+    "trouser pitch",
+    "#3a3332"
+   ],
+   [
+    "axe silver",
+    "#c9cdd0"
+   ]
+  ],
+  "kit": "six light one-handed throwing axes with silver heads and pale ash handles, and a roll of clean linen for the trees",
+  "variant": "light throwing axes",
+  "work": "Tailoring: mends torn blankets and work clothes with patches",
+  "lowerGarment": "snug pitch-brown wool trousers with neat lilac patches on the knees and thighs",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-3",
+  "name": "Wolfkin poison-dart contractor",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold wolfkin killer for hire who works with poisoned darts and never asks questions.",
+  "personality": "cold, quiet, exact, unbothered",
+  "expression": "flat, half-lidded, coolly appraising",
+  "face": "lean greenish-grey wolf face with a long narrow ashy muzzle, a dark smudge under each eye, pale violet eyes with thin pupils, tall sharp ears with charcoal tips; short sleek fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "taut hunk furry build, wide back and hard narrow waist, short greenish-grey fur, ashy chest, slim smooth-furred tail with a charcoal tip",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth, assassin",
+  "clothes": "sage-grey cloth bound tightly round his torso, arms and legs so every muscle shows, a short half hood of the same cloth with his ears through it, poison-purple cord bindings at the forearms and shins, a wide purple belt lined with bone-capped darts, soft split-toed boots",
+  "palette": [
+   [
+    "wrap sage grey",
+    "#6d7d74"
+   ],
+   [
+    "poison purple",
+    "#7a2e9e"
+   ],
+   [
+    "dull bone",
+    "#d9d2bd"
+   ]
+  ],
+  "kit": "weighted steel hand darts with bone flights and purple-stained tips, and a tiny stoppered poison vial",
+  "variant": "weighted poison darts",
+  "work": "Alchemy: brews antidotes and numbing salves in the alchemy workshop",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-4",
+  "name": "Wolfkin harbour-festival javelin champion",
+  "archetypeFamily": "genki",
+  "twist": "A cheerful wolfkin javelin champion who throws with all his heart and cheers for everyone.",
+  "personality": "loud, warm, tireless, generous",
+  "expression": "huge open-mouthed grin, eyes bright",
+  "face": "round friendly light brown wolf face with a short broad white muzzle, white cheek fluff, sea-blue eyes, a pink-brown nose and one snaggly fang; springy brown hair bouncing up from his crown fur over a twisted blue headband, ears clear",
+  "body": "bear",
+  "bodyText": "big burly bear furry build, heavy round shoulders, thick arms and a solid soft middle, plush light brown fur, deep fluffy white chest and belly, big fluffy tail",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, festival happi",
+  "clothes": "a tangerine-orange festival happi with a bold blue wave pattern along the hem, sleeves pushed up, hanging open over a bare fluffy chest and belly, a wide blue cloth sash at the waist, loose white cotton trousers rolled to the knee, straw sandals",
+  "palette": [
+   [
+    "festival tangerine",
+    "#ff8c2e"
+   ],
+   [
+    "wave blue",
+    "#2276c9"
+   ],
+   [
+    "foam",
+    "#f4fbfa"
+   ]
+  ],
+  "kit": "a bundle of short shoulder-high javelins with blue-corded grips, tied with orange rope",
+  "variant": "corded javelins",
+  "work": "Athletics: hauls water barrels and stacks logs in the Work Yard",
+  "mark": ""
+ }
+]

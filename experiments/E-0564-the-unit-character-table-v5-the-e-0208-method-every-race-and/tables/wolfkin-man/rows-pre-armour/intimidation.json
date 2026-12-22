@@ -1,0 +1,302 @@
+[
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-1",
+  "name": "Wolfkin orchid-growing overseer",
+  "archetypeFamily": "sadistic villain",
+  "twist": "A cruel wolfkin overseer who grows orchids and breaks in new captives with slow, quiet patience.",
+  "personality": "cruel, patient, fastidious, soft-spoken",
+  "expression": "half-lidded, dreamy, cruel smile",
+  "face": "silvery white fur with a paler white muzzle, pink-toned inner ears, a long refined muzzle, narrow rose-pink eyes with dark lashes, one fang showing at the corner of his smile; sleek black hair growing out of his crown fur, falling smoothly over one eye, ears clear",
+  "body": "hunk",
+  "bodyText": "hunk furry build, silvery white fur with a white chest, broad shoulders, firm pecs, a tight trained waist and a sleek white tail",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide corset-vest",
+  "clothes": "a sleeveless peacock-teal hide corset-vest laced tight down the front, cut low to show his white furry chest, with champagne cord and piping, a fresh orchid-rose bloom pinned at the neckline, elbow-high orchid-rose gloves, fitted peacock-teal trousers and slim heeled riding boots",
+  "palette": [
+   [
+    "peacock hide",
+    "#0f5f6b"
+   ],
+   [
+    "orchid rose",
+    "#d873a8"
+   ],
+   [
+    "cold champagne",
+    "#e3d3a8"
+   ]
+  ],
+  "kit": "a coiled braided leather riding whip with an orchid-rose grip, and small silver flower shears in a belt sheath",
+  "variant": "coiled riding whip",
+  "work": "Intimidation: trains new captives to obey the thrall master",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-2",
+  "name": "Wolfkin pot-bellied pit jailer",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A grumpy, pot-bellied wolfkin jailer who growls at his captives and secretly feels sorry for them.",
+  "personality": "grumpy, cynical, gruff, secretly kind",
+  "expression": "flat, sceptical stare, one brow raised",
+  "face": "wolf-grey fur with an off-white muzzle and bushy cheek ruffs, a blunt heavy muzzle, thick dark brows over weary amber eyes; short rough fur over his crown, no head hair",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, wolf-grey fur with an off-white chest and belly, big muscles with a big round belly, thick forearms and heavy shoulders",
+  "heightCm": 181,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "harness over a bare torso",
+  "clothes": "a coal-black harness of iron chain and leather crossed high over his bare chest, small iron keys strung along the chest chains, his round furry belly fully bare, rust-orange leather wrist cuffs, fitted rough grey wool breeches under a plain rust-orange belt with nothing hanging from it, heavy coal-black boots",
+  "palette": [
+   [
+    "prison grey",
+    "#777a7c"
+   ],
+   [
+    "rust orange",
+    "#bd5a24"
+   ],
+   [
+    "coal",
+    "#262628"
+   ]
+  ],
+  "kit": "a big iron ring of cell keys and a short iron-banded wooden cudgel",
+  "variant": "key ring, cudgel",
+  "work": "Intimidation: guards the captives in the Training Pit cells",
+  "lowerGarment": "fitted rough grey wool breeches",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-3",
+  "name": "Wolfkin black-maned debt collector",
+  "archetypeFamily": "scary softie",
+  "twist": "A frightening wolfkin debt collector with a soft heart who carries a kitten in his coat.",
+  "personality": "frightening, quiet, gentle, soft-hearted",
+  "expression": "fearsome scowl with worried, gentle eyes",
+  "face": "black fur with a grey muzzle, a thin pale scar through one brow, a massive square muzzle, large lower fangs, round soft teal eyes; a thick shaggy black mane growing out of his crown fur down to his shoulders, ears clear",
+  "body": "bear",
+  "bodyText": "bear furry build, black fur with a thick grey furry chest, huge rounded shoulders, a heavy solid middle and enormous paws",
+  "heightCm": 195,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, fur-lined coat",
+  "clothes": "a hip-length cream sheepskin coat with a fluffy turned-out collar, worn wide open over his bare furry chest, a dried-blood red scarf loose around his neck, storm-teal knitted wrist warmers, fitted tan wool trousers under a plain dark belt with nothing hanging from it, laced hide boots",
+  "palette": [
+   [
+    "sheepskin",
+    "#ecdcbf"
+   ],
+   [
+    "dried blood",
+    "#8a2c20"
+   ],
+   [
+    "storm teal",
+    "#35606a"
+   ]
+  ],
+  "kit": "a spiked wooden club with a dried-blood red grip, and a tiny grey kitten asleep in the fold of his coat collar",
+  "variant": "spiked club",
+  "work": "Intimidation: collects unpaid debts for the thrall master",
+  "lowerGarment": "fitted tan wool trousers",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-4",
+  "name": "Wolfkin white-furred gatekeeper",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent white-furred wolfkin who guards the gate with a heavy staff and never loses his calm.",
+  "personality": "silent, calm, courteous, immovable",
+  "expression": "calm, unblinking, unreadable",
+  "face": "ash-white fur with grey ears and a grey blaze running back from the brow, a long straight noble muzzle, strong jaw, thick white cheek ruffs, pale ice-grey eyes rimmed in black; short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "bara furry build, ash-white fur with a grey back and a white chest, immense shoulders, thick pecs, sculpted abs and a heavy grey tail",
+  "heightCm": 198,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long greatcoat",
+  "clothes": "a floor-length abyss-black wool greatcoat buttoned to the throat, with a tall stiff collar, huge square shoulders and cold-moss green lining and cuffs, a gunsmoke-grey iron gorget over the collar, black leather gloves and iron-toed boots, only his head showing",
+  "palette": [
+   [
+    "abyss black",
+    "#101216"
+   ],
+   [
+    "cold moss",
+    "#56694f"
+   ],
+   [
+    "gunsmoke",
+    "#a2a6a3"
+   ]
+  ],
+  "kit": "a thick dark-wood staff shod in iron at both ends, shoulder high",
+  "variant": "iron-shod staff",
+  "work": "Intimidation: guards the gate of the thrall master's house",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-5",
+  "name": "Wolfkin gold-toothed dockland enforcer",
+  "archetypeFamily": "bad boy",
+  "twist": "A cheeky wolfkin enforcer who roughs up bullies on the docks and buys drinks for everyone else.",
+  "personality": "cheeky, loud, flirtatious, generous",
+  "expression": "lopsided gold-toothed grin",
+  "face": "brown fur with a tan muzzle, a short broad muzzle with a crooked, once-broken nose, a small gold hoop in one ear, heavy-lidded green eyes full of mischief; greasy black hair slicked straight back from his crown fur, ears clear",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, brown fur with a tan chest and belly, a bold blue-black tattoo of sea waves rolling across the chest, big muscles with a big round belly, a thick neck and brawler's arms",
+  "heightCm": 175,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "belly window, open shirt",
+  "clothes": "a gaudy gang-teal silk shirt with gold wave embroidery, sleeves rolled, hanging fully unbuttoned to frame his bare chest and round belly, a thick gold neck chain, tight dark-plum wool breeches under a gold-buckled belt with nothing hanging from it, scuffed plum-brown dock boots",
+  "palette": [
+   [
+    "gang teal",
+    "#0f9c94"
+   ],
+   [
+    "dark plum",
+    "#4d1f48"
+   ],
+   [
+    "gold tooth",
+    "#e6b93d"
+   ]
+  ],
+  "kit": "a pair of polished brass knuckles",
+  "variant": "brass knuckles",
+  "work": "Intimidation: makes crooked dealers on the docks pay up",
+  "lowerGarment": "tight dark-plum wool breeches",
+  "mark": "tattoo: blue-black sea waves rolling across the chest"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-6",
+  "name": "Wolfkin grey-coated interrogator",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A cold wolfkin interrogator who gets his answers calmly, without ever raising his voice.",
+  "personality": "cold, precise, calm, ruthless",
+  "expression": "cool, level, faintly bored gaze",
+  "face": "taupe fur with a pale cream muzzle, a lean angular muzzle, dark lines running down from the inner eyes, sharp upright ears, narrow sulphur-yellow eyes with faint shadows beneath; short sleek fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "hunk furry build, taupe fur with a pale cream chest, square shoulders, defined pecs and a trim hard waist",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "plain fitted infantry coat",
+  "clothes": "an ash-grey knee-length infantry coat, fitted at the waist and buttoned to a tight high collar, with sulphur-yellow piping and a single sulphur armband, no medals, a black belt, snug black leather gloves, straight ash-grey trousers and polished black boots",
+  "palette": [
+   [
+    "ash coat",
+    "#a3a39b"
+   ],
+   [
+    "black glove",
+    "#26272b"
+   ],
+   [
+    "sulphur",
+    "#d8cf4a"
+   ]
+  ],
+  "kit": "a small brass hourglass with sulphur-yellow sand and a thin, plain-hilted dagger",
+  "variant": "hourglass, thin dagger",
+  "work": "Intimidation: questions new captives for the thrall master",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-7",
+  "name": "Wolfkin white-gloved bodyguard",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A devoted wolfkin bodyguard in white gloves who stands silently by his master and watches for liars.",
+  "personality": "loyal, silent, spotless, watchful",
+  "expression": "composed, lowered gaze, jaw set",
+  "face": "deep brown fur darkening to near-black on the muzzle, a smooth heavy muzzle with a broad black nose, neat close-lying cheek fur, tall upright ears, deep-set bright cyan eyes; short brushed fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "bara furry build, deep brown fur with a darker chest, massive pecs, sculpted abs, thick arms and powerful thighs",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "steward's jacket",
+  "clothes": "a waist-length midnight-blue steward's jacket with silver buttons, stretched tight across his chest and upper arms, a crisp white high collar, a broad cyan silk sash wound flat around his waist, spotless white gloves, pressed midnight-blue trousers close over his thighs, and polished black shoes",
+  "palette": [
+   [
+    "midnight",
+    "#1f2552"
+   ],
+   [
+    "glove white",
+    "#f3f3f5"
+   ],
+   [
+    "cyan sash",
+    "#39b3d7"
+   ]
+  ],
+  "kit": "a small silver hand bell, and otherwise only his bare strength in white gloves",
+  "variant": "silver bell, fists",
+  "work": "Intimidation: guards the thrall master and keeps buyers honest",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-8",
+  "name": "Wolfkin braided pit trainer",
+  "archetypeFamily": "gentle giant",
+  "twist": "A big, gentle wolfkin trainer who roars at new fighters in the pit and looks after them kindly.",
+  "personality": "gentle, booming, caring, encouraging",
+  "expression": "warm, slightly sheepish smile",
+  "face": "light grey fur with a white muzzle and white brow spots, a wide friendly muzzle, soft rounded ear tips, big honey-brown eyes, a small nick on the nose; long ash-blond hair growing out of his crown fur in thick braids with wooden beads, falling behind his ears",
+  "body": "bara",
+  "bodyText": "bara furry build, light grey fur with a fluffy white chest, towering and broad, huge pecs, sculpted abs and great rounded arms",
+  "heightCm": 197,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "padded training harness with short breeches",
+  "clothes": "two fat quilted pudding-yellow shoulder pads joined by cocoa leather straps that meet at one ring high on his bare furry chest, pecs, abs and arms otherwise bare, snug champion-blue wool breeches cut short at mid-thigh, a narrow cocoa belt with nothing hanging from it, quilted yellow knee pads buckled over bare legs, soft cocoa hide ankle boots",
+  "palette": [
+   [
+    "champion blue",
+    "#2f8fd0"
+   ],
+   [
+    "cocoa",
+    "#5a3a28"
+   ],
+   [
+    "pudding yellow",
+    "#f3d77a"
+   ]
+  ],
+  "kit": "a big two-handed training maul, its head padded in stitched blue and yellow cloth",
+  "variant": "padded training maul",
+  "work": "Intimidation: teaches new fighters to stand firm in the pit",
+  "lowerGarment": "snug champion-blue wool breeches cut short at mid-thigh",
+  "mark": ""
+ }
+]

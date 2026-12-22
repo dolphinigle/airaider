@@ -1,0 +1,189 @@
+[
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-1",
+  "name": "Wolfkin explosive alchemist",
+  "archetypeFamily": "genius scientist",
+  "twist": "A boastful wolfkin alchemist who blows things up often and is proud of it every time.",
+  "personality": "boastful, brilliant, excitable, reckless",
+  "expression": "wild fanged grin, one bare brow cocked",
+  "face": "light grey wolf face with a paler muzzle singed sooty at the tip, two smooth bare patches where his eyebrows burned off, bright teal eyes with pinpoint pupils, a long sharp muzzle; a wild upswept shock of white hair with acid-green tips growing out of his crown fur, ears clear",
+  "body": "hunk",
+  "bodyText": "athletic muscular furry build, light grey fur, paler grey chest with a few singed smudges, defined pecs and abs, quick wiry forearms",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, scorched long coat",
+  "clothes": "a knee-length acid-yellow alchemist's coat with scorched, ragged hems and rolled sleeves, hanging wide open over his bare furry chest; round brass goggles with teal glass pushed up on his forehead; fitted burnt-umber breeches buckled down the thighs, one long umber glove, heavy buckled boots",
+  "palette": [
+   [
+    "acid yellow",
+    "#e2e03a"
+   ],
+   [
+    "burnt umber",
+    "#5a3622"
+   ],
+   [
+    "glass teal",
+    "#49b7b0"
+   ]
+  ],
+  "kit": "a leather bandolier of round corked flasks bubbling with teal and yellow brews",
+  "variant": "flask bandolier",
+  "work": "Alchemy: invents and brews new potions at the laboratory",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-2",
+  "name": "Wolfkin court perfumer",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A smooth wolfkin perfumer who uses his scents and his smile to get his way at court.",
+  "personality": "smooth, scheming, patient, soft-spoken",
+  "expression": "serene closed-lip smile, eyes half shut",
+  "face": "cream wolf face with a slim, elegant muzzle and pale gold ears, narrow honey-gold eyes under long lashes, a faint gold smudge of fur at each outer eye corner, a fine gold chain linking two rings in the right ear; long straight rose-gold hair growing out of his crown fur and falling to his waist, the upper half tied back behind the ears",
+  "body": "slender",
+  "bodyText": "slender, graceful furry build, silky cream fur, long neck, narrow waist, fine long-fingered hands",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "trailing wide-sleeved robe",
+  "clothes": "a floor-length orchid robe closed to a high folded collar, with a trailing hem and very wide sleeves lined in pale jade; a broad pale-jade sash under a dark-honey leather belt set with small crystal perfume bottles in loops; soft dark-honey slippers",
+  "palette": [
+   [
+    "orchid",
+    "#c76fc9"
+   ],
+   [
+    "pale jade",
+    "#bfe3cb"
+   ],
+   [
+    "dark honey",
+    "#8d5a17"
+   ]
+  ],
+  "kit": "a faceted crystal perfume bottle with a silk-tasselled stopper, and a belt of smaller scent bottles",
+  "variant": "crystal perfume bottles",
+  "work": "Alchemy: distils flower oils and blends perfumes",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-3",
+  "name": "Wolfkin festival soap-maker",
+  "archetypeFamily": "genki",
+  "twist": "A cheerful wolfkin soap-maker who sings while he works and shares his soap with everyone he meets.",
+  "personality": "cheerful, loud, tireless, generous",
+  "expression": "huge open-mouthed laugh, sparkling eyes",
+  "face": "honey-blond wolf face with a white muzzle and fluffy white cheeks, big round sky-blue eyes, a broad blunt muzzle with a pink nose, thick cheerful brows, one ear flopping at the tip; a bouncy wet-look tuft of brighter blond hair springing from his crown fur, a few damp strands over his forehead",
+  "body": "bara",
+  "bodyText": "massive bara furry build, honey-blond fur, white chest dotted with soap suds, huge pecs, sculpted abs, thick arms and thighs",
+  "heightCm": 189,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "fundoshi, bare-chested",
+  "clothes": "a snug bubblegum-pink cotton fundoshi with a smooth wrapped front and no hanging flap, under a twisted soap-cream rope belt with nothing hanging from it; bare sudsy chest and bare thighs; a short bubble-blue towel rolled around his neck, soap-cream cloth wraps on his forearms, wooden sandals",
+  "palette": [
+   [
+    "bubblegum",
+    "#ff8fc0"
+   ],
+   [
+    "bubble blue",
+    "#8fdcf7"
+   ],
+   [
+    "soap cream",
+    "#fff8e6"
+   ]
+  ],
+  "kit": "a long wooden soap-stirring paddle and a small clay bubble pipe",
+  "variant": "soap paddle",
+  "work": "Alchemy: boils, stirs and cuts scented soap",
+  "lowerGarment": "a snug bubblegum-pink cotton fundoshi",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-4",
+  "name": "Wolfkin copper-beaked apothecary",
+  "archetypeFamily": "masked mystery",
+  "twist": "A mysterious wolfkin apothecary in a copper beak mask who brews his remedies and says very little.",
+  "personality": "mysterious, silent, watchful, helpful",
+  "expression": "unreadable behind the mask, calm glowing amber stare",
+  "face": "a polished copper beaked mask covering his whole muzzle and brow, long and curved with riveted seams, steady amber eyes glowing through its round open eyeholes; black wolf fur around it, tall black ears standing clear above the mask, thick dark grey ruff at the jaw and throat; short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "towering bara furry build, sleek black fur, dark grey chest, very broad shoulders, heavy pecs and sculpted abs, powerful bare arms",
+  "heightCm": 196,
+  "bulge": "large",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide vest, fitted trousers",
+  "clothes": "a sleeveless oil-green hide vest laced tight down both sides, moulded to his pecs and abs and ending at the waist, with a deep collar notch showing dark grey chest fur; fitted fog-grey wool trousers under a plain copper-buckled belt with nothing hanging from it; elbow-length oil-green gloves, tall dark boots, a copper beaked mask",
+  "palette": [
+   [
+    "mask copper",
+    "#c26a3a"
+   ],
+   [
+    "oil green",
+    "#1f3a30"
+   ],
+   [
+    "fog",
+    "#b9c2bd"
+   ]
+  ],
+  "kit": "a slim copper carrying case of wax-sealed remedy vials with plain blank labels",
+  "variant": "sealed remedy vials",
+  "work": "Alchemy: brews and seals fever remedies at the laboratory",
+  "lowerGarment": "fitted fog-grey wool trousers",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-5",
+  "name": "Wolfkin cauldron salve maker",
+  "archetypeFamily": "craftsman",
+  "twist": "A steady wolfkin salve maker who learned the family trade and does everything the proper, slow way.",
+  "personality": "steady, blunt, proud, hard-working",
+  "expression": "level stare, small stubborn smirk",
+  "face": "tan wolf face with a cream muzzle and cream brow spots, steady moss-green eyes, a wide square muzzle, heavy straight brows, a shiny old burn mark across the bridge of the nose, strong jaw with thick cheek ruffs; short sleek fur over his crown, no head hair",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, musclegut furry build, tan fur, cream chest and belly, rounded heavy shoulders, enormous stirring forearms",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "strained work shirt with waxed apron",
+  "clothes": "a salve-olive linen work shirt buttoned to the neck and stretched tight over his chest, arms and round belly, cuffs rolled above the elbow; a long waxed beeswax-yellow apron tied snugly under the belly curve; a knotted kiln-red neckerchief, close-fitting dark olive trousers, kiln-red leather clogs",
+  "palette": [
+   [
+    "salve olive",
+    "#7e8238"
+   ],
+   [
+    "beeswax",
+    "#f0cf7c"
+   ],
+   [
+    "kiln red",
+    "#9c3d2e"
+   ]
+  ],
+  "kit": "a hand-hammered copper cauldron of golden salve and a long, worn beechwood paddle",
+  "variant": "cauldron and paddle",
+  "work": "Alchemy: cooks and pots healing salves at the laboratory",
+  "mark": ""
+ }
+]

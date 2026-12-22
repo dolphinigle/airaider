@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-1",
+  "name": "Wolfkin sunburst strongman healer",
+  "archetypeFamily": "golden himbo",
+  "twist": "A cheerful, simple-hearted wolfkin strongman who heals his friends with the holy light of his muscles.",
+  "personality": "cheerful, proud, sincere, simple-hearted",
+  "expression": "huge open grin, bright trusting eyes",
+  "face": "a wolf's face with cream-gold fur, a white muzzle and white cheeks, a broad strong jaw, a honey-brown nose, round amber eyes under thick golden brows; a luminous golden head of hair growing out of his crown fur, swept up and back between his clear upright ears",
+  "body": "bara",
+  "bodyText": "bara furry build, enormous rounded shoulders and arms, heavy white-furred chest, sculpted abs, thick thighs, cream-gold fur with white down the front, a full golden tail",
+  "heightCm": 193,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth with a chest harness",
+  "clothes": "a single broad gold-plated strap crossing his bare furry chest to a round sunburst clasp, sunburst armlets of gold and dawn-orange enamel tight on his upper arms, a snug holy-white wool loincloth wrapped close around his hips, a narrow gold belt with nothing hanging from it, white-wrapped shins and bare paws; arms, abs and thighs all show",
+  "palette": [
+   [
+    "sunburst gold",
+    "#ffc93c"
+   ],
+   [
+    "holy white",
+    "#fffef6"
+   ],
+   [
+    "dawn orange",
+    "#ff9a56"
+   ]
+  ],
+  "kit": "no weapon: warm golden light shining from his bare forearms and fists",
+  "variant": "radiant bare arms",
+  "work": "Athletics: splits firewood and hauls water in the Work Yard",
+  "lowerGarment": "a snug holy-white wool loincloth wrapped close around his hips",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-2",
+  "name": "Wolfkin white-plate judge-paladin",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A solemn wolfkin paladin who carries a great hammer and judges everyone fairly.",
+  "personality": "solemn, fair, patient, honourable",
+  "expression": "calm level stare, mouth closed and firm",
+  "face": "a wolf's face with cool blue-silver fur, a clean white muzzle, a darker slate stripe running from brow to nose, a long straight muzzle, narrow ice-blue eyes, tall pointed ears; short sleek fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "hunk furry build, broad square shoulders, firm white-furred chest, flat defined stomach, long strong legs, blue-silver fur over the back and arms, a sleek straight tail",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "white full plate, paladin",
+  "clothes": "full plate enamelled cool white from a fitted gorget to pointed sabatons, the breastplate shaped to his chest and narrow at the waist, slim layered pauldrons with thin gold edges, a deep blue knee-length tabard with a plain gold pair of scales on the breast, a white sword belt, a plain gold circlet on his brow; only his head and tail show",
+  "palette": [
+   [
+    "judge plate",
+    "#e4e9ee"
+   ],
+   [
+    "tabard blue",
+    "#1d4ea5"
+   ],
+   [
+    "circlet gold",
+    "#e0b94f"
+   ]
+  ],
+  "kit": "a long-hafted steel judgment hammer with a square head, white light burning in its seams",
+  "variant": "radiant judgment hammer",
+  "work": "Leadership: settles company quarrels over pay, bunks and duties",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-3",
+  "name": "Wolfkin lantern-bearing pilgrim guardian",
+  "archetypeFamily": "daddy",
+  "twist": "A fatherly wolfkin guardian who lights the road for pilgrims and takes care of every traveller.",
+  "personality": "fatherly, warm, teasing, protective",
+  "expression": "warm crooked smile, soft half-lidded eyes",
+  "face": "a wolf's face with rich brown fur, a broad white muzzle and white brow spots, full cheek ruffs, a wide dark nose, deep-set hazel eyes with laughing creases, one ear tipped slightly forward; a wavy blond-brown mane growing out of his crown fur, gathered behind his ears into a low tail with a few loose strands at the cheek",
+  "body": "bear",
+  "bodyText": "bear furry build, massive sloping shoulders, thick heavy arms, deep white-furred chest over a solid round belly, big broad paws, dense brown fur, a bushy brown tail",
+  "heightCm": 196,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "breastplate over robes",
+  "clothes": "a rounded pilgrim-bronze breastplate curved over his chest and belly with a hammered lantern-flame emblem, worn over calf-length apricot wool robes with the sleeves rolled above thick furry forearms, a wide brown leather belt, a heavy plum travel cloak pinned at one shoulder with a bronze brooch, sturdy laced walking boots",
+  "palette": [
+   [
+    "pilgrim bronze",
+    "#a9743b"
+   ],
+   [
+    "robe apricot",
+    "#f2b78a"
+   ],
+   [
+    "cloak plum",
+    "#6a3f7a"
+   ]
+  ],
+  "kit": "a stout bronze mace whose caged head is a lantern glowing with steady golden light",
+  "variant": "glowing lantern mace",
+  "work": "Doctor: tends the infirmary's long-stay beds and soaks sore feet",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-4",
+  "name": "Wolfkin village-chosen novice paladin",
+  "archetypeFamily": "earnest rookie",
+  "twist": "An honest young wolfkin paladin who trains hard to make his village proud.",
+  "personality": "earnest, honest, hardworking, easily flustered",
+  "expression": "eager, slightly flustered smile, ears pricked",
+  "face": "a young adult wolf's face with warm fawn fur, a white muzzle, a russet smudge across the bridge of the nose, a sturdy square jaw, wide leaf-green eyes, straight earnest brows, large upright ears with cream insides; short upswept golden-brown hair growing out of his crown fur, one stubborn lock falling forward",
+  "body": "bara",
+  "bodyText": "bara furry build, thick neck, wide farm-strong shoulders, full white-furred chest, sculpted abs, heavy arms and thighs, warm fawn fur, a fluffy white-tipped tail",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight quilted tunic, light greaves",
+  "clothes": "a tight ivory quilted tunic with short sleeves straining over his chest and upper arms, laced at the collar and ending at the hip, a sprout-green knitted scarf wrapped once around his neck, fitted cream wool leggings, a plain tan belt, polished copper greaves strapped over brown boots, one copper bracer on the left forearm",
+  "palette": [
+   [
+    "quilt ivory",
+    "#faf3e3"
+   ],
+   [
+    "sprout green",
+    "#7ac74f"
+   ],
+   [
+    "greave copper",
+    "#c4713b"
+   ]
+  ],
+  "kit": "a blunt steel training sword with a worn leather grip, its edges lined with pale golden light",
+  "variant": "light-edged training sword",
+  "work": "Smithing: pumps the bellows, hammers nails and polishes plate",
+  "mark": ""
+ }
+]

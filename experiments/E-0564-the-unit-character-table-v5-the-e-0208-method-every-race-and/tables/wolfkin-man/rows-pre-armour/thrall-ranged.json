@@ -1,0 +1,228 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-1",
+  "name": "Wolfkin smuggler-gunner thrall",
+  "archetypeFamily": "bad boy",
+  "twist": "A rowdy wolfkin smuggler who loves a good fight and the roar of his hand cannon.",
+  "personality": "violent, rebellious, reckless, loud",
+  "expression": "a wild fanged grin under a furious glare",
+  "face": "ice-grey wolf face with a paler frost-white muzzle, black jagged lightning-like stripes across both cheeks, scarlet hair swept back hard from his brow and growing out of his crown fur, burning amber eyes, a powder-burn nick in his left ear, one long fang showing over his lip",
+  "body": "bara",
+  "bodyText": "massive bara furry build, ice-grey fur with a frost-white furry chest, heavy pecs, sculpted abs, thick neck and huge arms",
+  "heightCm": 195,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, slashed sea-coat",
+  "clothes": "a slashed black sea-coat with salt-stained cuffs and two tarnished buttons left, hanging wide open over his bare furry chest and abs, tight rust-coloured trousers patched at the thigh, scuffed black sea boots split at the toes",
+  "palette": [
+   [
+    "slashed black",
+    "#34343a"
+   ],
+   [
+    "rust",
+    "#99512f"
+   ],
+   [
+    "ice-grey fur",
+    "#b3bfc6"
+   ]
+  ],
+  "kit": "a battered flintlock hand cannon with a flared iron muzzle and a cord-wrapped wooden grip",
+  "variant": "flintlock hand cannon",
+  "work": "Ranged: loads quickly and blasts swinging shields for the show",
+  "disposition": "Violent",
+  "before": "A gunner on a smuggling ship",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A buckled rough-hide harness with dark iron rings is strapped tight over his shoulders and under his pecs, framing his bare chest, with a thick spiked iron collar round his neck and a heavy iron manacle on each wrist joined by a short chain.",
+  "jobPiece": "flintlock hand cannon",
+  "keepsake": "",
+  "mark": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-2",
+  "name": "Wolfkin caravan-sharpshooter thrall",
+  "archetypeFamily": "cool guy",
+  "twist": "A laid-back wolfkin archer who hits his mark every time without seeming to try.",
+  "personality": "relaxed, dry, quiet, unruffled",
+  "expression": "heavy-lidded calm with a faint lopsided smile",
+  "face": "sand-grey wolf face with a pale cream muzzle and throat, black-tipped ears, long loose wine-red hair growing out of his crown fur and tied in a low tail with strands slipping free along his jaw, sleepy pale-green eyes with dark lids, a long straight muzzle, a small notch through one eyebrow",
+  "body": "hunk",
+  "bodyText": "tall hunk furry build, sand-grey fur with a pale cream furry chest, broad archer's shoulders, defined pecs and abs, long strong arms, narrow waist",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose frayed dusk-blue shirt unlaced to the waist and slipping off one shoulder, his furry chest and abs showing, sleeves pushed up past the elbows, low-slung dust-coloured trousers tied with cord and torn at one knee, bare paws",
+  "palette": [
+   [
+    "dusk blue",
+    "#5a6680"
+   ],
+   [
+    "dust",
+    "#b09a78"
+   ],
+   [
+    "sand-grey fur",
+    "#b7a68f"
+   ]
+  ],
+  "kit": "a long plain yew hunting bow with a worn cord grip, and a slim rough-hide hip quiver of grey-feathered arrows",
+  "variant": "long hunting bow",
+  "work": "Ranged: shoots moving targets at long range for the show",
+  "disposition": "Unruffled",
+  "before": "A night guard on the desert caravans",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "A single collar of rough hide sits loose at the base of his neck, its band closed with a row of dull rivets, its front smooth and plain all the way round.",
+  "jobPiece": "long hunting bow",
+  "keepsake": "",
+  "mark": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-3",
+  "name": "Wolfkin fortress-crossbowman thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A steadfast wolfkin crossbowman who stands his ground and protects the men behind him.",
+  "personality": "stoic, patient, quiet, protective",
+  "expression": "level, steady stare with a closed mouth",
+  "face": "dark slate wolf face with a white chin and throat, no head hair, short sleek fur over his crown, thick cheek ruffs, deep-set steel-blue eyes under a heavy brow, a broad blunt muzzle, an old pale scar running down the bridge of his nose",
+  "body": "bear",
+  "bodyText": "huge bear furry build, dark slate fur with a thick white furry chest, barrel torso, solid round belly, massive shoulders and forearms",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "mail over quilted padding",
+  "clothes": "a rusted short-sleeved mail shirt with broken links at the hem, worn over a faded-green quilted gambeson with stuffing showing at the elbows, a dented wide-brimmed iron kettle helmet with his ears standing through two cut notches, patched faded-green padded trousers and worn rough-hide boots",
+  "palette": [
+   [
+    "rusted mail",
+    "#7e6a5c"
+   ],
+   [
+    "faded green",
+    "#66775a"
+   ],
+   [
+    "dark slate fur",
+    "#3e4852"
+   ]
+  ],
+  "kit": "a heavy siege crossbow with a thick steel bow and scarred oak stock, and a squat hip case of bolts with one black-feathered bolt among the grey",
+  "variant": "heavy siege crossbow",
+  "work": "Ranged: shoots the heavy crossbow against charging shield-bearers",
+  "disposition": "Enduring",
+  "before": "The last crossbowman of a fallen border fortress",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff is locked round each ankle over his boots, the two joined by a short heavy chain, and one broad iron cuff with no chain sits on his left wrist.",
+  "jobPiece": "heavy siege crossbow",
+  "keepsake": "",
+  "mark": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-4",
+  "name": "Wolfkin fairground-slinger thrall",
+  "archetypeFamily": "earnest rookie",
+  "twist": "An earnest young wolfkin slinger who trains hard every day and always tries his best.",
+  "personality": "earnest, hardworking, kind, eager to please",
+  "expression": "a bright, determined smile with ears pricked up",
+  "face": "light-brown wolf face of a young adult man with a clean white blaze from brow to nose and a white muzzle, a messy ash-blond head tuft growing out of his crown fur and falling forward between his ears, wide honey-gold eyes, strong square jaw, one ear tip that folds over",
+  "body": "hunk",
+  "bodyText": "compact hunk furry build, light-brown fur with a white furry chest, belly line and paws, firm pecs, tight abs, one throwing shoulder a little thicker, strong thighs",
+  "heightCm": 179,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a cropped undyed linen tunic with frayed short sleeves, laced snug across his chest and ending above his bare abs, tight mended faded-rust wool breeches with neat darned knees, a narrow cord belt with nothing hanging from it, linen-wrapped shins and bare white paws",
+  "palette": [
+   [
+    "undyed linen",
+    "#cbbd9a"
+   ],
+   [
+    "faded rust",
+    "#a8684a"
+   ],
+   [
+    "bell blue",
+    "#4a90c2"
+   ]
+  ],
+  "kit": "a braided rough-hide sling and a small round pouch of smooth river stones",
+  "variant": "hide sling",
+  "work": "Ranged: slings stones at bells and shields for the show",
+  "disposition": "Earnest worker",
+  "before": "A stone-slinger at a travelling fair",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A thin collar of soft rough hide is tied with cord round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "braided hide sling",
+  "keepsake": "a bright blue fairground prize ribbon knotted round his upper arm",
+  "lowerGarment": "tight mended faded-rust wool breeches with neat darned knees",
+  "mark": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-5",
+  "name": "Wolfkin outlaw knife-thrower thrall",
+  "archetypeFamily": "sly rogue",
+  "twist": "A sly wolfkin outlaw who throws knives with skill and feels quite at home in the arena.",
+  "personality": "sly, easygoing, amused, dishonest",
+  "expression": "a sly, contented smirk with one eye narrowed",
+  "face": "grey wolf face with two bold badger-like white stripes running from nose to ears, scruffy black hair growing out of his crown fur and falling over his right eye, one visible sharp copper-orange eye, full cheek ruffs, a wide mobile mouth, a small empty piercing hole in one ear",
+  "body": "musclegut",
+  "bodyText": "big musclegut furry build, badger-grey fur with a white furry chest, big muscles with a big round belly, thick arms and nimble broad paws",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a shapeless patched brown wool poncho with a frayed hem and its hood down, draped wide over his shoulders and round belly to the hips, loose moss-grey trousers bunched at the ankles, strips of brown cloth wrapped round his forearms and paws",
+  "palette": [
+   [
+    "patched brown",
+    "#846a50"
+   ],
+   [
+    "moss grey",
+    "#7c8270"
+   ],
+   [
+    "badger fur",
+    "#6a6a6e"
+   ]
+  ],
+  "kit": "a brace of slim, mismatched steel throwing knives with cord-wound handles in a rough-hide roll",
+  "variant": "throwing knives",
+  "work": "Ranged: throws knives at spinning boards for the show",
+  "disposition": "Content in slavery",
+  "before": "A wanted highwayman who hid among the thralls",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "brace of throwing knives",
+  "keepsake": "",
+  "mark": ""
+ }
+]

@@ -1,0 +1,189 @@
+[
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-1",
+  "name": "Wolfkin golden-maned tavern singer",
+  "archetypeFamily": "showman",
+  "twist": "A big-hearted wolfkin singer who fills the tavern with love songs and enjoys every bit of applause.",
+  "personality": "big-hearted, vain, warm, showy",
+  "expression": "broad dazzling grin, one brow raised",
+  "face": "a handsome wolf face with cream fur, a white muzzle and white cheek ruffs, a strong square jaw, warm amber eyes with dark rims, thick golden brows and a small gold hoop in the left ear; a huge swept-back golden mane of hair growing out of his crown fur, falling behind upright cream ears to his shoulders",
+  "body": "bara",
+  "bodyText": "massive bara furry build, huge rounded pecs and sculpted abs under cream fur, white furry chest, thick arms, a full cream tail",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, velvet stage coat",
+  "clothes": "a knee-length magenta velvet coat with wide gold-embroidered lapels worn fully open over his bare furry chest and abs, high-waisted midnight-blue trousers laced with gold cord down the outer seams, a broad gold sash belt, polished midnight-blue boots",
+  "palette": [
+   [
+    "magenta",
+    "#c9247e"
+   ],
+   [
+    "stage gold",
+    "#f2c14e"
+   ],
+   [
+    "midnight",
+    "#20183e"
+   ]
+  ],
+  "kit": "a gilded round-backed lute with a carved rose sound hole and a magenta ribbon tied at its neck",
+  "variant": "gilded lute",
+  "work": "Artistry: sings love ballads to his own lute",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-2",
+  "name": "Wolfkin moonrise fan dancer",
+  "archetypeFamily": "aloof prince",
+  "twist": "A proud, distant wolfkin who dances with silk fans beneath the rising moon.",
+  "personality": "proud, aloof, graceful, quiet",
+  "expression": "cool half-lidded gaze, chin slightly lifted",
+  "face": "an elegant narrow wolf face with white fur shading to blue-grey over the brow and ears, a long slim white muzzle, pale ice-blue eyes with long silver lashes, a small dark blue-grey crescent marking under each eye; waist-long straight silver hair growing out of his crown fur, loosely tied low with an ink-blue cord, two long strands framing his cheeks",
+  "body": "slender",
+  "bodyText": "slender long-limbed furry build, narrow waist and toned dancer's legs, white chest and belly, blue-grey fur down the back, a long silky blue-grey tail tipped white",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth, sheer open over-robe",
+  "clothes": "moon-blue silk bands wrapped tightly around his torso and arms with slim diagonal gaps showing white fur at the waist, opaque ink-blue fitted leggings bound with silver cord from knee to ankle, an ankle-length sheer silver over-robe worn open, soft ink-blue dancing slippers",
+  "palette": [
+   [
+    "moon blue",
+    "#a9c4e8"
+   ],
+   [
+    "silver",
+    "#dfe3ea"
+   ],
+   [
+    "ink",
+    "#262a44"
+   ]
+  ],
+  "kit": "a pair of silver-ribbed folding fans, each trailing long moon-blue silk ribbons",
+  "variant": "ribbon fans",
+  "work": "Artistry: dances the moonrise fan dance that closes the evening",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-3",
+  "name": "Wolfkin big-bellied motley jester",
+  "archetypeFamily": "joker",
+  "twist": "A jolly, big-bellied wolfkin jester who keeps everyone laughing even in the worst of times.",
+  "personality": "funny, warm, quick-witted, shameless",
+  "expression": "lopsided toothy smirk, one eye winking",
+  "face": "a broad, roguishly handsome wolf face in piebald brown and white fur, a brown patch over the right eye and a white blaze running down into a wide white muzzle, one brown ear and one white ear, bright hazel-green eyes with deep laugh creases, a short gap in one eyebrow; short sleek fur over his crown, no head hair",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, big muscles with a big round belly, heavy shoulders and powerful tumbler's thighs, brown patches over white fur, a white chest and belly, a bushy brown tail with a white tip",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "jester's motley, straining doublet",
+  "clothes": "a waist-length doublet quartered in lime and purple motley, its custard buttons straining over his round belly, a short scalloped custard collar with small brass bells, fitted two-tone wool hose with one lime leg and one purple leg, a narrow brown belt at the waist with nothing hanging from it, soft purple ankle shoes with curled toes",
+  "palette": [
+   [
+    "motley lime",
+    "#a8d22d"
+   ],
+   [
+    "motley purple",
+    "#7c2fa0"
+   ],
+   [
+    "custard",
+    "#ffe58a"
+   ]
+  ],
+  "kit": "three lime-and-purple wooden juggling clubs and a jester's short stick with an inflated bladder tied to its end",
+  "variant": "juggling clubs",
+  "work": "Artistry: juggles, tumbles and tells jokes between the main acts",
+  "lowerGarment": "fitted two-tone wool hose with one lime leg and one purple leg",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-4",
+  "name": "Wolfkin caravan flute player",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A sweet, wide-eyed wolfkin who plays the flute and is happy to meet everyone who listens.",
+  "personality": "sweet, trusting, affectionate, easily delighted",
+  "expression": "soft open-mouthed smile, faint blush, bright eyes",
+  "face": "a friendly young adult wolf face with light brown fur, a white muzzle and white brow spots, a clean strong jawline, large warm honey-brown eyes, a pink-brown nose, softly tilted ears with cream tufts; a fluffy strawberry-blond swept tuft of hair growing out of his crown fur between the ears, one lock falling across his forehead",
+  "body": "hunk",
+  "bodyText": "hunk furry build, broad shoulders, firm pecs and a flat defined stomach under light brown fur, soft white furry chest, a big fluffy tail",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, short vest with loose trousers",
+  "clothes": "a short sleeveless mint vest with chestnut braid edging, open over his bare furry chest and stomach, loose peach cotton trousers gathered at the ankles, a wide woven chestnut waist sash knotted at the hip, brass bells on chestnut cords around both ankles, bare paws",
+  "palette": [
+   [
+    "mint",
+    "#9fe0c0"
+   ],
+   [
+    "peach",
+    "#ffc09a"
+   ],
+   [
+    "chestnut",
+    "#7d4428"
+   ]
+  ],
+  "kit": "a long reed flute bound with mint thread, and a pair of ankle bells",
+  "variant": "reed flute",
+  "work": "Artistry: plays cheerful caravan tunes for the crowd",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-5",
+  "name": "Wolfkin violet-mohawk war drummer",
+  "archetypeFamily": "bad boy",
+  "twist": "A rebellious wolfkin who plays his war drums loudly and never says sorry to anyone.",
+  "personality": "insolent, bold, proud, magnetic",
+  "expression": "cocky fanged sneer, heavy-lidded stare",
+  "face": "a sharp, rakish wolf face with dark grey fur and a pale grey muzzle, vivid violet eyes rimmed in black, three pewter rings in the right ear, one long fang showing; a jagged violet mohawk of hair growing out of his crown fur, sides cropped close",
+  "body": "hunk",
+  "bodyText": "hunk furry build, hard-cut pecs and abs, corded drummer's forearms and round shoulders, dark grey fur with a pale furry chest, a rough dark grey tail",
+  "heightCm": 187,
+  "bulge": "large",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "tight laced hide, studded vest",
+  "clothes": "a tight sleeveless black hide vest with pewter studs along the shoulders, its deep open neck baring his pale furry chest, violet cord lacing down both sides, close-fitted matte black hide trousers laced with violet cord down the outer legs, a studded belt with nothing hanging from it, pewter-buckled wrist cuffs, heavy black boots",
+  "palette": [
+   [
+    "hide black",
+    "#1a181d"
+   ],
+   [
+    "electric violet",
+    "#8b3df0"
+   ],
+   [
+    "pewter",
+    "#9a9ca3"
+   ]
+  ],
+  "kit": "a pair of squat black war drums with violet rope lacing and pewter rims, and two carved bone drumsticks",
+  "variant": "war drums",
+  "work": "Artistry: drums loud, mocking rhythms for feasts and shows",
+  "lowerGarment": "close-fitted matte black hide trousers laced with violet cord down the outer legs",
+  "mark": ""
+ }
+]

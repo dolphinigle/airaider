@@ -1,0 +1,152 @@
+[
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-1",
+  "name": "Wolfkin sunny greatsword champion",
+  "archetypeFamily": "golden himbo",
+  "twist": "A cheerful wolfkin who fights with a greatsword as big as himself with a smile.",
+  "personality": "warm, loud, sincere, friendly",
+  "expression": "a huge open grin, bright trusting eyes",
+  "face": "a broad, handsome wolf face with apricot fur, a white muzzle and white cheeks, big round sky-blue eyes under thick blond brows, a wide pink-brown nose, a small nick in the left ear; a big sunny blond mane growing out of his crown fur, swept back and falling thickly behind his upright ears to his shoulders",
+  "body": "bara",
+  "bodyText": "towering bara furry build, apricot fur with a white furry chest, massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, a bushy apricot tail with a white tip",
+  "heightCm": 193,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with trousers, one-shouldered armour",
+  "clothes": "bare-chested, one rounded buttercup-gold pauldron on his left shoulder held by a single grass-green leather strap across his bare furry chest, grass-green cloth wraps on both forearms, tight white wool breeches, a plain grass-green belt with nothing hanging from it, sturdy buttercup-yellow leather boots with turned-down cuffs",
+  "lowerGarment": "tight white wool breeches",
+  "palette": [
+   [
+    "buttercup",
+    "#ffd93b"
+   ],
+   [
+    "breeches white",
+    "#f5f3ea"
+   ],
+   [
+    "grass green",
+    "#39a845"
+   ]
+  ],
+  "kit": "a huge broad-bladed greatsword with a golden hilt, a flower-shaped pommel and a green leather grip",
+  "variant": "broad greatsword",
+  "work": "Athletics: splits and stacks the heaviest logs in the Work Yard",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-2",
+  "name": "Wolfkin iron-maul berserker",
+  "archetypeFamily": "berserker",
+  "twist": "A placid wolfkin mule-driver who fights with a huge iron maul and goes wild at the sight of blood.",
+  "personality": "placid, patient, helpful, savage when roused",
+  "expression": "calm, heavy-lidded, a faint ember in the eyes",
+  "face": "a wide, square-jawed wolf face with dark brindle fur striped in black and umber, a brown muzzle, heavy-lidded amber eyes with a thin red ring around the iris, a broad black nose, one lower fang showing over the lip, thick cheek ruffs; short sleek fur over his crown, no head hair; his rounded ears stand clear through gaps in an open-faced helm",
+  "body": "musclegut",
+  "bodyText": "heavy musclegut furry build, big muscles with a big round belly, dark brindle fur with a brown furry chest and belly, enormous rounded shoulders, thick bare upper arms, tree-trunk legs, a short thick brindle tail",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "black iron plate over mail",
+  "clothes": "dented black iron chest plates strapped over a sleeveless mail shirt, a great domed belly-plate curving over his round belly, a wide rage-red wool sash under the plate, thick upper arms bare above tarnished brass-edged iron vambraces, loose rage-red padded trousers under iron knee plates, heavy black boots, an open-faced black iron helm with two short curved horns",
+  "palette": [
+   [
+    "black iron",
+    "#2f3136"
+   ],
+   [
+    "rage red",
+    "#c21f1f"
+   ],
+   [
+    "tarnish",
+    "#8f8456"
+   ]
+  ],
+  "kit": "a massive iron siege maul with a blunt block head and a thick red-wrapped haft, a small brass mule bell tied to his belt",
+  "variant": "siege maul",
+  "work": "Mining: breaks stone and drives the quarry's mule carts",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-3",
+  "name": "Wolfkin great-axe executioner",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold wolfkin executioner who takes any job with his great axe as long as he is paid.",
+  "personality": "courteous, unhurried, pitiless, businesslike",
+  "expression": "cold, level stare, the faintest bored smirk",
+  "face": "a long, narrow, elegant wolf face with cool grey fur, a white muzzle, pale ice-grey eyes rimmed in black fur, a straight high-bridged muzzle, sharp cheekbones, a thin clean scar through the right brow; long straight pale ash-white hair growing from his crown fur and falling out of his hood past his collarbones on both sides, his tall pointed ears standing up through slits in the hood",
+  "body": "bara",
+  "bodyText": "imposing bara furry build, cool grey fur with a white furry chest, broad armoured shoulders, huge pecs, sculpted hard abs, thick neck and powerful arms, a long sleek grey tail",
+  "heightCm": 196,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "half-plate with a hooded mantle",
+  "clothes": "deep blue enamelled half-plate with a sculpted breastplate and steel edges, a torn-hemmed executioner-blue hooded mantle over the shoulders with the hood framing his open face, cold steel clawed gauntlets to the elbow, a dried-ochre leather belt with a fat coin purse, fitted dark blue padded trousers, steel greaves over ochre leather boots",
+  "palette": [
+   [
+    "executioner blue",
+    "#26407c"
+   ],
+   [
+    "cold steel",
+    "#aab4bf"
+   ],
+   [
+    "dried ochre",
+    "#a8783a"
+   ]
+  ],
+  "kit": "a crescent-bladed executioner's great axe with a long ochre-wrapped haft, a grey whetstone in a belt pouch",
+  "variant": "crescent great axe",
+  "work": "Negotiation: settles the company's contract fees at the trading house",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-4",
+  "name": "Wolfkin warhammer troublemaker",
+  "archetypeFamily": "bad boy",
+  "twist": "A cocky wolfkin troublemaker who swings a long warhammer and loves to smash things.",
+  "personality": "cocky, restless, rebellious, rowdy",
+  "expression": "a crooked fanged grin, one brow raised",
+  "face": "a lean, rakish wolf face with reddish brown fur, a tan muzzle, narrow bright green eyes with a wicked slant, a dark slash of fur across the bridge of the nose, long fangs, a notched right ear with two iron rings; bleached straw-white hair growing out of his crown fur in messy upright spikes, the sides shaved short below his ears",
+  "body": "hunk",
+  "bodyText": "hard-cut hunk furry build, reddish brown fur with a tan furry chest, defined pecs and abs, corded forearms and strong shoulders from quarry work, narrow waist, a scruffy reddish tail",
+  "heightCm": 181,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "belly window, ragged cropped shirt",
+  "clothes": "a ragged scuffed-grey linen shirt hacked off just below the pecs, one sleeve torn away at the shoulder and the collar ripped down to the breastbone, his abs and waist bare, smears of toxic-lime chalk across the front, a toxic-lime cloth knotted at his throat, tight dark brown hide breeches split at one knee and laced at the calves with lime cord, a studded brown belt with nothing hanging from it, battered brown shoes",
+  "lowerGarment": "tight dark brown hide breeches split at one knee",
+  "palette": [
+   [
+    "toxic lime",
+    "#9be01f"
+   ],
+   [
+    "vest brown",
+    "#4b2e24"
+   ],
+   [
+    "scuffed grey",
+    "#93908b"
+   ]
+  ],
+  "kit": "a long two-handed warhammer with a spiked steel head and a lime-daubed haft, and a stub of green chalk tucked behind one ear",
+  "variant": "spiked warhammer",
+  "work": "Artistry: sings bawdy songs and juggles hammers in the tavern",
+  "mark": ""
+ }
+]

@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-1",
+  "name": "Wolfkin siege-crossbow officer",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A ruthless wolfkin officer who picks his targets coolly with a siege crossbow to end battles quickly.",
+  "personality": "crisp, unhurried, ruthless, dryly funny",
+  "expression": "cool level stare, one brow slightly raised",
+  "face": "a handsome grey wolf's face with steel-grey fur, a pale ash muzzle and pale brows, a long straight muzzle, narrow pale-yellow eyes with dark rims, tall sharp ears; short sleek fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "hunk furry build, wide square shoulders, a firm chest and a trim waist, steel-grey fur with a pale ash chest and stomach, a thick grey tail",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted artillery officer's coat",
+  "clothes": "a deep olive double-breasted artillery coat buttoned to a stand collar and cut close over his chest and waist, two wide pipeclay-white cross-belts with bolt pouches, a signal-violet armband on the left sleeve, pipeclay-white breeches, dark brown gauntlets and tall brown boots",
+  "palette": [
+   [
+    "artillery olive",
+    "#4a5220"
+   ],
+   [
+    "pipeclay white",
+    "#f4f1e6"
+   ],
+   [
+    "signal violet",
+    "#8a4fd0"
+   ]
+  ],
+  "kit": "a heavy siege crossbow with a steel bow and a two-handled windlass, a case of thick iron-headed bolts and a small brass spyglass on his belt",
+  "variant": "windlass siege crossbow",
+  "work": "Leadership: assigns work crews and shares out the stores",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-2",
+  "name": "Wolfkin innkeeper crossbowman",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A grumbling wolfkin innkeeper who never wanted to be a soldier but shoots a crossbow very well.",
+  "personality": "grumbling, warm, modest, anxious",
+  "expression": "sleepy half-lidded eyes, a put-upon crooked smile",
+  "face": "a broad friendly wolf's face with warm tan fur, a white muzzle and full white cheeks, drowsy honey-brown eyes, a wide dark nose and soft ears that tip outward; a thick shaggy mop of chocolate-brown hair growing out of his crown fur, falling between his ears and over his brows",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, big muscles with a big round belly, heavy arms and thick thighs, warm tan fur with a white chest and belly, a bushy tan tail",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug hooded tunic and fitted hose",
+  "clothes": "a snug chestnut wool hooded tunic with the hood down, pulled smooth and tight over his chest and round belly and ending at the hip, its elbow-length sleeves over tight sky-blue knitted undersleeves, soup-gold cord at the hood, a wide soup-gold woven girdle wound flat under the belly with a wooden soup spoon tucked into it, fitted sky-blue wool hose tight over thick thighs, chestnut leather clogs",
+  "palette": [
+   [
+    "shirt sky",
+    "#b5dcea"
+   ],
+   [
+    "waistcoat chestnut",
+    "#8a4b2c"
+   ],
+   [
+    "soup gold",
+    "#e8b03f"
+   ]
+  ],
+  "kit": "a plain borrowed hunting crossbow with a worn walnut stock and a goat's-foot lever, and a lidded soup tin full of bolts",
+  "variant": "light hunting crossbow",
+  "work": "Cooking: simmers soups and serves them in the mess hall",
+  "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-3",
+  "name": "Wolfkin bounty-hunter crossbowman",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sharp-tongued wolfkin bounty hunter with two hand crossbows who treats his captives better than he admits.",
+  "personality": "sharp-tongued, cynical, shameless, secretly kind",
+  "expression": "lopsided sneer with one fang showing, tired amused eyes",
+  "face": "a rugged, roguish wolf's face with dark red-brown fur, a cream muzzle, a heavy jaw, sharp amber-orange eyes under thick dark brows and a bold, cross-shaped pale scar on the left cheek; coarse black hair growing out of his crown fur and tied back in a rough tail between his ears, a few loose strands along the right cheek",
+  "body": "bara",
+  "bodyText": "bara furry build, massive chest and shoulders, sculpted abs and thick arms, dark red-brown fur with a cream chest and stomach, a rough dark-tipped tail",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced tight hides under an open long coat",
+  "clothes": "a dark teal-blue hide jerkin laced tight from navel to collarbone so a strip of cream chest fur shows, matching skin-tight hide breeches laced down the outer thighs, crossed bolt straps with brass buckles, a long weathered teal-black coat hanging open, a rolled rose wool blanket strapped at the back of his belt, and heavy black boots",
+  "palette": [
+   [
+    "hunter blue",
+    "#1f4a63"
+   ],
+   [
+    "bolt brass",
+    "#bb8d32"
+   ],
+   [
+    "blanket rose",
+    "#d8696f"
+   ]
+  ],
+  "kit": "a matched pair of brass-fitted hand crossbows, short bolts in the chest straps and a coil of captive's rope at his hip",
+  "variant": "paired hand crossbows",
+  "work": "Negotiation: haggles bounties, ransoms and contract fees",
+  "mark": "face scar: bold cross-shaped scar on the left cheek"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-4",
+  "name": "Wolfkin noble's bodyguard arbalester",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A devoted wolfkin bodyguard who stays at his lord's side with a crossbow and trusts no stranger.",
+  "personality": "solemn, watchful, devoted, suspicious",
+  "expression": "grave, steady gaze with ears pricked, softening at praise",
+  "face": "a noble, strong-boned wolf's face with glossy black fur, a rich tan muzzle and cheeks, two round tan spots above deep brown eyes, a broad square muzzle and large upright black ears; short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "bara furry build, towering and deep-chested, huge shoulders, sculpted abs and powerful thighs, glossy black fur with a tan chest and tan forearms, a sleek black tail",
+  "heightCm": 195,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "enamelled half-plate with a cape",
+  "clothes": "cream enamelled half-plate edged in gold, its breastplate moulded to his broad chest with a raised gold hound's-head crest, rounded pauldrons and cream gauntlets, a raspberry cape falling from both shoulders to the knee, a worn brown leather hound's collar with a gold ring at his throat, fitted raspberry breeches and cream greaves",
+  "palette": [
+   [
+    "enamel cream",
+    "#f0ead8"
+   ],
+   [
+    "cape raspberry",
+    "#b0337a"
+   ],
+   [
+    "crest gold",
+    "#d7ae45"
+   ]
+  ],
+  "kit": "an ornate all-steel crossbow with gold-inlaid hounds along the stock, a gilt cranequin to span it, a cream bolt case and a small silver tasting cup on his belt",
+  "variant": "ornate steel arbalest",
+  "work": "Animal Handling: feeds, brushes and beds down hounds and livestock",
+  "mark": ""
+ }
+]

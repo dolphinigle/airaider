@@ -1,0 +1,227 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-1",
+  "name": "Wolfkin plague doctor thrall",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A tired wolfkin plague doctor who has seen every sickness and still makes his rounds.",
+  "personality": "weary, dry, dutiful, unshockable",
+  "expression": "flat, tired gaze, mouth set in a faint wry line",
+  "face": "a gaunt, handsome adult wolf face with ash-brown fur and a pale grey muzzle, a long straight snout, hollow cheeks under sharp cheekbones, heavy-lidded moss-green eyes with dark shadows beneath, tall ears drooping a little at the tips; limp dark-brown hair growing out of his crown fur, its long bangs falling over one eye, the ears clear",
+  "body": "hunk",
+  "bodyText": "tall, broad-shouldered hunk furry build, ash-brown fur with a pale grey furry chest, firm pecs, flat hard abs, long strong arms",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a tallow-grey linen gown falling straight and loose to his ankles, stiff with old wax stains down the front, its long sleeves frayed at the cuffs, a frayed faded-black wool shawl crossed over his chest and knotted behind his back, bare paws; only his head, throat, hands and tail show",
+  "palette": [
+   [
+    "tallow grey",
+    "#b3ad9c"
+   ],
+   [
+    "faded black",
+    "#424145"
+   ],
+   [
+    "ash-brown fur",
+    "#7d6c5e"
+   ]
+  ],
+  "kit": "a dented tin medicine case with a wire handle and a plain lid",
+  "variant": "tin medicine case",
+  "work": "Doctor: makes the infirmary rounds and gives the sick their medicine",
+  "disposition": "Resigned",
+  "before": "A plague doctor who served the quarantined towns",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "Rough rope is tied round his left wrist and his right wrist with a long slack line hanging between them, and a broad flat rawhide collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "tin medicine case",
+  "keepsake": "",
+  "mark": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-2",
+  "name": "Wolfkin bedside nurse thrall",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A bashful wolfkin nurse who holds his patients' hands and speaks to them softly.",
+  "personality": "bashful, tender, attentive, sincere",
+  "expression": "shy little smile, blushing cheeks, eyes lowered",
+  "face": "a soft-featured, handsome adult wolf face with peach-cream fur and a white muzzle, a strong rounded jaw, a pink nose, a warm blush across the cheeks, large periwinkle eyes with long pale lashes, broad ears folded shyly back; fluffy white hair growing out of his crown fur like a soft cloud, parted loosely over the brow, the ears clear",
+  "body": "bara",
+  "bodyText": "massive bara furry build, peach-cream fur with a fluffy white furry chest, huge round pecs, sculpted abs, very thick arms and thighs",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "straining shirt",
+  "clothes": "a washed-primrose knit wool jersey shrunken by many washes, stretched tight over his huge chest and biceps and tracing his abs, with a round neck and long sleeves that stop short of the wrists, close-fitting mended-white linen trousers with small neat patches at the knees, flat white cloth shoes worn thin",
+  "palette": [
+   [
+    "washed primrose",
+    "#dcc980"
+   ],
+   [
+    "mended white",
+    "#dfdbd0"
+   ],
+   [
+    "ribbon blue",
+    "#5b93c9"
+   ]
+  ],
+  "kit": "a thick roll of clean white linen bandage",
+  "variant": "linen bandage roll",
+  "work": "Doctor: changes dressings and sits with the sick in the infirmary",
+  "disposition": "Shy",
+  "before": "A nurse in a small village sickhouse",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "roll of clean linen bandage",
+  "keepsake": "a blue ribbon tied in a small bow round his left wrist",
+  "mark": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-3",
+  "name": "Wolfkin army bonesetter thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "A scarred wolfkin bonesetter who growls at his patients and secretly worries about every one.",
+  "personality": "gruff, intimidating, protective, secretly caring",
+  "expression": "menacing scowl, teeth bared in a low growl",
+  "face": "a fierce, rugged adult wolf face with jet-black fur, a broad black muzzle crossed by one thin pale scar, a massive square jaw with both lower fangs showing, narrow blood-orange eyes under a heavy brow, upright ears; a thick white mohawk crest growing out of his crown fur and running down to his nape, the ears clear",
+  "body": "bara",
+  "bodyText": "towering bara furry build, jet-black fur with a stark white furry chest, enormous pecs, deeply cut abs, bull-thick shoulders and heavily muscled bare arms marked with old scars",
+  "heightCm": 196,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a moss-black wool robe with the sleeves ripped away and the hem hacked off ragged at the knee, its front torn open to the navel over his bare white-furred chest and upper abs, held shut below by a knotted strip of dull-bone cloth, dull-bone cloth wraps wound round both shins, bare paws",
+  "palette": [
+   [
+    "moss black",
+    "#3f443a"
+   ],
+   [
+    "dull bone",
+    "#c4b797"
+   ],
+   [
+    "jet fur",
+    "#26262b"
+   ]
+  ],
+  "kit": "a pair of smooth flat wooden splints with linen ties",
+  "variant": "wooden splints",
+  "work": "Doctor: sets broken bones and splints limbs in the infirmary",
+  "disposition": "Menacing",
+  "before": "A bonesetter who followed a border army",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A harness of rough hide straps joined by dark iron rings runs over both shoulders and tight beneath his pecs, framing his bare chest, with a thick riveted iron collar round his neck, its front smooth and plain all the way round, a heavy iron cuff on his left wrist and a matching iron cuff on his right wrist, the two cuffs not joined.",
+  "jobPiece": "pair of wooden splints",
+  "keepsake": "",
+  "mark": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-4",
+  "name": "Wolfkin barber-surgeon thrall",
+  "archetypeFamily": "joker",
+  "twist": "A jolly wolfkin barber who trims fur, pulls teeth and keeps every patient laughing.",
+  "personality": "jolly, talkative, easygoing, contented",
+  "expression": "broad laughing grin, eyes crinkled",
+  "face": "a full-cheeked, handsome adult wolf face with honey-brown fur and a wide white muzzle, a short broad snout, bright turquoise eyes with laughter lines, thick lively black brows, neatly trimmed cheek ruffs, perky rounded ears; glossy black hair growing out of his crown fur, combed into a smooth side parting with one curl on the brow, the ears clear",
+  "body": "musclegut",
+  "bodyText": "big musclegut furry build, honey-brown fur with a white furry chest and belly, heavy pecs, a big round firm belly, thick powerful arms and sturdy legs",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a short waist-length cotton barber's jacket in faded red and yellowed-white stripes, hanging open over his bare white-furred chest and round belly, its small stand-up collar frayed and its elbow-length sleeves snug on his arms, straight grey wool trousers rubbed shiny at the knees and seat, scuffed black ankle shoes",
+  "palette": [
+   [
+    "faded barber red",
+    "#c26661"
+   ],
+   [
+    "yellowed white",
+    "#e3dac4"
+   ],
+   [
+    "honey fur",
+    "#c08a48"
+   ]
+  ],
+  "kit": "a pair of long steel barber's scissors and a horn comb",
+  "variant": "barber's scissors and comb",
+  "work": "Doctor: trims fur and pulls bad teeth in the bathhouse",
+  "disposition": "Content in slavery",
+  "before": "A market-town barber who also pulled teeth",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A simple rope belt is tied round his waist below the belly, with one small blank wooden tag hanging at his left hip.",
+  "jobPiece": "barber's scissors and comb",
+  "keepsake": "",
+  "mark": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-5",
+  "name": "Wolfkin stretcher-bearer thrall",
+  "archetypeFamily": "nice guy",
+  "twist": "A kind wolfkin stretcher-bearer who looks after the wounded and never leaves anyone behind.",
+  "personality": "kind, loyal, brave, dependable",
+  "expression": "warm, steady smile with devoted eyes",
+  "face": "a handsome, open adult wolf face, white fur with one big caramel patch over the left eye and ear and a smaller one on the right cheek, a clean white muzzle of medium length with a dark brown nose, a firm jaw, bright cornflower-blue eyes under straight caramel brows, tall upright ears, one caramel and one white; a short chestnut tuft of head hair growing out of his crown fur, swept to one side, the ears clear",
+  "body": "hunk",
+  "bodyText": "tall, athletic hunk furry build, white fur with big caramel patches over the shoulders, back and left thigh, a white furry chest, firm pecs, defined abs, strong forearms and broad carrying shoulders, a thick caramel tail with a white tip",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "brigandine over clothes",
+  "clothes": "a battered, sleeveless cloth brigandine in faded lavender blue, fitted close to his chest and waist and ending at the hips, with gaps in its rows of dull rivets and one patched side, over a canvas-sand linen shirt with short frayed sleeves tight round his biceps, straight canvas-sand trousers with scuffed lavender-blue quilted knee guards, worn brown hide ankle boots, his furry forearms bare",
+  "palette": [
+   [
+    "faded lavender blue",
+    "#8088ad"
+   ],
+   [
+    "canvas sand",
+    "#c4ae84"
+   ],
+   [
+    "caramel fur",
+    "#bf8350"
+   ]
+  ],
+  "kit": "a rolled canvas stretcher with two short ash-wood poles, tied with cord",
+  "variant": "rolled canvas stretcher",
+  "work": "Doctor: carries the sick and wounded into the infirmary and settles them in their beds",
+  "disposition": "Devoted",
+  "before": "A stretcher-bearer who carried wounded soldiers off battlefields",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A rough hide cuff tied with cord sits snug round his left wrist and a matching rough hide cuff tied with cord round his right wrist, the two not joined.",
+  "jobPiece": "rolled canvas stretcher",
+  "keepsake": "",
+  "mark": ""
+ }
+]

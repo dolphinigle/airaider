@@ -1,0 +1,228 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-1",
+  "name": "Wolfkin regimental-tailor thrall",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A strict wolfkin tailor who cannot rest until every seam is perfectly straight.",
+  "personality": "strict, exacting, obsessive, dry",
+  "expression": "an unblinking, narrowed stare, one brow raised, lips pressed thin",
+  "face": "a handsome narrow wolf face, silver fur with a paler white-silver muzzle and cheeks, crisp dark lines round the eyes like drawn kohl, sharp pale-gold eyes, a long elegant muzzle, tall upright ears; sleek white hair growing out of his crown fur, combed straight back between the ears to the nape",
+  "body": "slender",
+  "bodyText": "slender furry build, long-limbed and narrow-waisted, sleek silver fur with a white-silver chest, fine long-fingered paws",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted regimental tailor's jacket",
+  "clothes": "a threadbare dove-grey regimental tailor's jacket cut tight to his narrow waist, high collar, lapels scarred with pinholes, a neat row of silver pins down one breast, elbows darned in perfect tiny stitches; narrow worn-black trousers with a frayed side stripe, scuffed black ankle boots",
+  "palette": [
+   [
+    "dove grey",
+    "#9ea2a8"
+   ],
+   [
+    "worn black",
+    "#3a3a3f"
+   ],
+   [
+    "pin silver",
+    "#c8ccd4"
+   ]
+  ],
+  "kit": "a pair of long steel tailor's shears with black handles",
+  "variant": "long tailor's shears",
+  "work": "Tailoring: cuts and fits the company's coats and uniforms",
+  "disposition": "Obsessive",
+  "before": "A master tailor to a royal regiment",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Slim dark iron manacles close round both wrists, joined by a thin iron chain long enough to sew with, and no collar.",
+  "jobPiece": "long steel tailor's shears",
+  "keepsake": "",
+  "mark": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-2",
+  "name": "Wolfkin clan warrior thrall",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A fierce wolfkin clan warrior who weaves his people's patterns and glares at anyone who interrupts.",
+  "personality": "fierce, proud, short-tempered, devoted to his clan",
+  "expression": "a dark warning glare from under lowered brows, lip curled off one fang",
+  "face": "a fierce, handsome adult wolf face, red-black fur with a rust-red muzzle and rust cheeks, a long heavy muzzle, deep-set bright leaf-green eyes under thick slanting brows, tall upright ears; many thin red-black braids growing out of his crown fur and falling behind his ears to the shoulders, tied off with small dark horn rings, one braid holding a carved bone ring",
+  "body": "bara",
+  "bodyText": "massive bara furry build, red-black fur with a lighter rust-red furry chest tattooed with a broad band of black zigzag clan patterns, huge square pecs, deeply sculpted abs, thick veined forearms and powerful thighs",
+  "heightCm": 192,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a rough handwoven sleeveless vest in dull madder-red and peat-brown stripes, cut short at the waist with ragged fringed edges and hanging wide open over his bare furry chest and abs, snug peat-brown wool trousers fitted close over the hips and thighs, a plain cord waistband with nothing hanging from it, shins wrapped in strips of undyed cloth, bare paws",
+  "palette": [
+   [
+    "dull madder",
+    "#9c4a3c"
+   ],
+   [
+    "peat",
+    "#5b4a3b"
+   ],
+   [
+    "bone ring",
+    "#e0d3b4"
+   ]
+  ],
+  "kit": "a long wooden drop spindle wound thick with madder-red wool",
+  "variant": "drop spindle",
+  "work": "Tailoring: spins dyed wool and weaves patterned cloth on the loom",
+  "disposition": "Menacing",
+  "before": "A clan warrior who fought to defend his valley",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "One rough dark iron chain runs over his left shoulder and under his right arm, pulled taut across his bare chest between the pecs, with a broad flat iron collar round his neck, its front smooth and plain all the way round, a heavy iron manacle on his left wrist and a matching iron manacle on his right wrist, the two not joined.",
+  "jobPiece": "wooden spindle of red wool",
+  "keepsake": "a carved bone ring from his clan, worn in one braid",
+  "lowerGarment": "snug peat-brown wool trousers fitted close over the hips and thighs",
+  "mark": "tattoo: broad band of black zigzag clan patterns across the chest"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-3",
+  "name": "Wolfkin mercenary launderer thrall",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A detached wolfkin mercenary who scrubs the laundry as coolly as he once went to war.",
+  "personality": "detached, cool, practical, quiet",
+  "expression": "flat, level stare with heavy lids and a closed mouth",
+  "face": "a cool, good-looking adult wolf face, dark ash fur with solid black ears and a pale ash-white muzzle, a straight, strong muzzle, half-lidded deep slate-blue eyes, low level black brows, a short old scar along the right side of the jaw, close-lying cheek fur; short sleek fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "muscular hunk furry build, dark ash fur with a pale ash-white furry chest, broad shoulders, firm full pecs, a flat hard stomach, narrow hips and long strong legs",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight quilted arming shirt",
+  "clothes": "a faded-khaki quilted arming shirt with a short standing collar, shrunken tight over his chest, shoulders and upper arms, laced down the front with half its laces gone so the seam strains but stays closed, scuffed elbows and long close sleeves damp at the cuffs, the hem ending at the hips, close-fitting soapy-grey wool hose splashed with pale suds marks and patched at one knee, worn low grey ankle boots",
+  "palette": [
+   [
+    "faded khaki",
+    "#9c8f63"
+   ],
+   [
+    "soapy grey",
+    "#9ba3a8"
+   ],
+   [
+    "ash fur",
+    "#77757a"
+   ]
+  ],
+  "kit": "a ridged wooden washboard with a worn frame",
+  "variant": "wooden washboard",
+  "work": "Tailoring: scrubs, rinses and wrings out the company's laundry",
+  "disposition": "Resigned",
+  "before": "A mercenary who fought for whichever side paid",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered dark iron collar sits close round his neck above the shirt, its front smooth and plain all the way round.",
+  "jobPiece": "wooden washboard",
+  "keepsake": "",
+  "mark": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-4",
+  "name": "Wolfkin carpet weaver thrall",
+  "archetypeFamily": "craftsman",
+  "twist": "A patient wolfkin carpet weaver who ties every knot by hand and takes great pride in it.",
+  "personality": "patient, proud of his work, careful, good-natured",
+  "expression": "a small, satisfied smile with calm, attentive eyes",
+  "face": "a warm, handsome adult wolf face, caramel fur with dark brown ears and a cream muzzle, a short broad muzzle with a wide dark nose, kind chestnut-brown eyes with faint creases at the corners, thick rounded brows, full cream cheek ruffs; thick dark-brown hair growing out of his crown fur, gathered into a topknot between clear upright ears",
+  "body": "musclegut",
+  "bodyText": "heavy musclegut furry build, caramel fur with a lighter cream furry chest and belly, big muscles with a big round belly, wide shoulders, thick forearms and large, deft hands",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a wide, boxy knee-length smock pieced together from faded carpet scraps in dull red and dusty blue with worn geometric patterns, coarse visible stitching and frayed fringe along the hem, a plain round neck and broad elbow-length sleeves, hanging loose over his round belly, over baggy undyed linen trousers with ragged cuffs, flat woven straw sandals",
+  "palette": [
+   [
+    "carpet red",
+    "#94483f"
+   ],
+   [
+    "carpet blue",
+    "#4e6482"
+   ],
+   [
+    "thimble copper",
+    "#c77b45"
+   ]
+  ],
+  "kit": "a heavy iron weaving comb with thick blunt teeth and a worn wooden handle",
+  "variant": "iron weaving comb",
+  "work": "Tailoring: knots wool carpets and beats the rows tight on the loom",
+  "disposition": "Earnest worker",
+  "before": "A carpet weaver with his own small workshop",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "heavy iron weaving comb",
+  "keepsake": "a copper thimble on a cord round his neck",
+  "mark": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-5",
+  "name": "Wolfkin silk-smuggler thrall",
+  "archetypeFamily": "cool guy",
+  "twist": "An easygoing wolfkin weaver who works at his loom without ever losing his calm.",
+  "personality": "calm, unhurried, wry, friendly",
+  "expression": "a calm, half-lidded look, the corner of his mouth lifted in a faint smirk",
+  "face": "a sleek, good-looking wolf face, ash-cream fur with smoky grey points on the ears and nose bridge, a pale cream muzzle, cool violet-grey eyes, a lean tapered muzzle; long straight indigo hair growing from his crown, falling in bangs over one eye and to the jaw, clear of the ears",
+  "body": "hunk",
+  "bodyText": "hunk furry build, athletic and cleanly cut, smooth ash-cream fur with a pale cream furry chest, smoky grey forearms and paws, a long V-shaped back",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth",
+  "clothes": "a sleeveless top of smoke-violet cloth wound in overlapping bands tight to his chest and abs, a few threads pulled loose and one band slipped to bare a strip of cream fur at the waist; fitted dusk-grey woven leggings with snags and a darned thigh, grey cloth wraps from ankle to shin, worn soft shoes",
+  "palette": [
+   [
+    "smoke violet",
+    "#6d5f80"
+   ],
+   [
+    "dusk grey",
+    "#56565f"
+   ],
+   [
+    "ash-cream",
+    "#d2c6b4"
+   ]
+  ],
+  "kit": "a smooth wooden loom shuttle wound with violet thread",
+  "variant": "loom shuttle",
+  "work": "Tailoring: weaves cloth, sashes and patterned scarves at the loom",
+  "disposition": "Unruffled",
+  "before": "A silk smuggler who carried secret maps",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "His wrists are bound together in front with several turns of rough hemp rope, leaving his fingers free, and he wears a rawhide collar tied with cord, its front smooth and plain.",
+  "jobPiece": "a wooden loom shuttle",
+  "keepsake": "",
+  "mark": ""
+ }
+]
