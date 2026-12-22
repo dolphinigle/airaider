@@ -4,6 +4,7 @@
   extras        one Opus medium call a kind: who is a predator dinosaur, which odd heads turn cool, who has wings; the women's wings too  -> extras-KIND.json, wings-woman-KIND.json
   rewrite       write again for the men whose head changed
   trex          the other dinosaurs become dragons again
+  horns, lines  every odd pair of horns made natural, then the lines written again
   save          into the table's rows and E-0620's batches
   count         the shares, from the plan"""
 import collections, concurrent.futures as cf, glob, json, os, re, sys
@@ -13,7 +14,7 @@ R = {x['id']: x for f in ROWS for x in json.load(open(f))}; L = {k: {x['id']: x 
 hair = lambda x: not re.search(r'no (?:head )?hair', x['face'], re.I)
 ONLY = set()
 GUIDE = '''A guide, close to it rather than exact, out of every 100 men:
-- Horns: everyone has horns, and they are the first thing that tells two dragons apart. Swept back in a plain curve: at most 20. The others share many shapes: ram curls, straight up like spears, forward like a bull's, wide like an ox's, branched like a stag's, corkscrewed, thin and needle-like, one single horn on the nose, a pair on the brow and a pair behind, a ring of small horns like a crown, thick stubs, one broken short, a heavy ridged pair hugging the skull. Invent more.
+- Horns: one matched pair of a natural shape in ONE clean curve, never weird: swept back (about half, from short to very long), ram curls, ibex or gazelle horns rising and arching back, bull horns curving out and up, a few stag antlers, a few with one tip snapped. They differ by thickness, length, ridges, polish, colour and tips.
 - Crown: about half bare and smooth. The others: a row of spines, a tall sail, overlapping bony plates, a knobbly ridge, a soft feathery crest (two or three). A man marked HAIR keeps his hair, and nothing else goes on his crown.
 - Sides of the head: about 75 bare and smooth, with no ears at all. About 10 small pointed scaled ears, about 10 spikes or a bony guard on the cheeks, at most 5 fins or frills, only for a man of water, wind or soft manners.
 - Snout: short and broad, long and narrow, wedge-shaped like a viper's, heavy and square like a crocodile's, hooked at the tip like a hawk's beak, straight and noble like a horse's. None for more than 30.
@@ -48,7 +49,7 @@ Reply with one JSON object per man, in this order, each on one line: {{"id", "fa
         def go():
             r = P.lastjson(P.ask(s, '\n'.join(json.dumps(dict(id=z['id'], name=R[z['id']]['name'], head={f: v for f, v in z.items() if f != 'id'}, face=R[z['id']]['face'], look=L[k][z['id']]['look'], faces=L[k][z['id']]['faces']), ensure_ascii=False) for z in b), effort='low', writes=False)[0], len(b)); assert [x['id'] for x in r] == [z['id'] for z in b], 'ids'
             for x, z in zip(r, b):
-                none = 'no ears' in z['sides']; assert re.search('horn|antler', x['face']) and re.search('horn|antler', x['look']) and len(x['look'].split()) <= 36 and len(x['faces']) == 4, (x['id'], len(x['look'].split()))
+                none = 'no ears' in z['sides']; assert re.search('horn|antler', x['face']) and re.search('horn|antler', x['look']) and len(x['look'].split()) <= 50 and len(x['faces']) == 4, (x['id'], len(x['look'].split()))
                 assert hair(x) == hair(R[z['id']]), (x['id'], 'hair'); t = (x['face'] + x['look']).replace('no ears', '').replace('without ears', '').replace('ear holes', ''); assert not (none and re.search(r'\bfins?\b|frill|\bears?\b(?! ring)', t)), (x['id'], 'ears', re.findall(r'.{0,30}(?:fin|frill|ears?)\b.{0,20}', t)); assert not (none and re.search(r'\bfins?\b|frill|\bears?\b', ' '.join(x['faces']))), (x['id'], x['faces'])
             return r
         f = f'{H}/raw/w{tag}-{k}-{len(ONLY)}-{b[0]["id"]}.json'
@@ -105,6 +106,41 @@ Reply with one JSON object per man, in this order, each on one line: {{"id", "ho
     for k in E_:
         global ONLY; ONLY = {x['id'] for x in E_[k] if x['id'] in n}; write(k, 'trex')
     for i, h in n.items(): print(i, '|', R[i]['name'], '|', ' | '.join(h.values()))
+ODD = r"forward|sideways|cross|fork|prong|zigzag|crown|\\bring of|fan\\b|fanned|halo|\\bS-|double|hook|droop|down\\b|downward|inward|corkscrew|twist|spiral up|spire|spike|torch|blade|needle|coral|hang|two pairs|three pairs|four|five|smaller pair|nose|brow horn|stub|sawn|filed|wav|flame|sun rays|wide open|flat|like (?!a? ?(?:ram|bull|ibex|gazelle|stag|ox|bison|buffalo|mouflon|kudu|oryx|aurochs|antelope)|(?:a )?bull's)"
+KEEP = ('single-weapon-2', 'frost-1', 'thrall-artistry-3')  # seen and liked
+def horns():
+    """the designer, 2026-12-23: "in general dont make them have weird horns", "like the tonic brewer horns is also weird": one Opus medium call a kind gives every odd pair a clean natural one; then the lines are written again"""
+    global ONLY
+    def one(k):
+        Z = json.load(open(f'{H}/plan-{k}.json')); D = [z for z in Z if z['horns'] != 'no horns']; bad = [z['id'] for z in D if z['id'] not in KEEP and re.search(ODD, z['horns'], re.I)]
+        s = f'''You are the character designer of {P.WORLD}. Below are the horns of {len(D)} grown dragonkin men, handsome anthro dragons. The players find many of these horns weird, and a handsome head is spoiled by weird horns. Give every man marked CHANGE a pair that looks natural and strong at first sight; and any other man too, if his horns are odd.
+A good pair: two matching horns growing from the top of the head, of ONE natural shape in ONE clean curve:
+- swept back, short, long, thin or heavy (about half of all men);
+- ram horns, one curl beside the head (about 15 in 100);
+- ibex, gazelle or antelope horns rising and arching back (about 15);
+- bull or bison horns curving out and up (about 12);
+- stag antlers (about 4); one horn of a plain pair snapped short (about 4, for a veteran).
+Never: pointing forward, sideways or down; changing direction; hooked, forked, crossing, wavy, zigzag, twisted or drooping; more than one pair; a crown, fan, ring or halo; stubs; the shape of a thing (no "like ...", except an animal's own horns).
+Men differ by thickness, length, ridges or smoothness, matt, polished or stone-like, the colour, dark or pale tips, a gold cap or band on a few. Keep his horn colour, and decoration that suits him.
+Reply with one JSON object per man who changes, each on one line: {{"id", "horns": 4 to 9 words}}.'''
+        m = '\n'.join(f"{z['id']} | {R[z['id']]['name']} | {R[z['id']]['body']} | {z['horns']}{' | CHANGE' if z['id'] in bad else ''}" for z in D if z['id'] not in KEEP)
+        def go():
+            r = P.lastjson(P.ask(s, m, effort='medium', writes=False)[0], None) if False else [json.loads(q.rstrip(',')) for q in re.findall(r'^\s*(\{.*\},?)\s*$', P.ask(s, m, effort='medium', writes=False)[0], re.M)]
+            n = {x['id']: x['horns'] for x in r}; assert set(bad) <= set(n), len(set(bad) - set(n)); w_ = [(i, h) for i, h in n.items() if re.search(ODD, h, re.I)]; assert len(w_) <= 3, w_[:6]; return {i: h for i, h in n.items() if i in {z['id'] for z in D}}
+        n = P.tries(go, f'horns {k} {len(bad)}')
+        for z in Z:
+            if z['id'] in n: z['horns'] = n[z['id']]
+        json.dump(Z, open(f'{H}/plan-{k}.json', 'w'), indent=0, ensure_ascii=False); E_ = json.load(open(f'{H}/extras-{k}.json'))
+        for x in E_:
+            if x['id'] in n and x['head']: x['head']['horns'] = n[x['id']]
+        json.dump(E_, open(f'{H}/extras-{k}.json', 'w'), indent=0, ensure_ascii=False)
+        json.dump(sorted(n), open(f'{H}/raw/horns-changed-{k}.json', 'w')); print(k, 'changed', len(n), 'of', len(D), '| still odd', [(z['id'], z['horns']) for z in Z if z['id'] not in KEEP and re.search(ODD, z['horns'].replace('no horns', ''), re.I)], flush=True)
+        # what stands now is the start, so nothing fixed since goes back
+        json.dump([dict(id=z['id'], face=R[z['id']]['face'], look=L[k][z['id']]['look'].split('; wings: ')[0], faces=L[k][z['id']]['faces']) for z in Z], open(f'{H}/written-{k}.json', 'w'), indent=0, ensure_ascii=False)
+    with cf.ThreadPoolExecutor(2) as e: list(e.map(one, ('merc', 'thrall')))
+def lines():
+    global ONLY
+    for k in A[2:] or ('merc', 'thrall'): ONLY = set(json.load(open(f'{H}/raw/horns-changed-{k}.json'))); write(k, 'horns')
 def rewrite():
     global ONLY
     for k in ('merc', 'thrall'):

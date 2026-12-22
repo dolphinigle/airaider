@@ -35,4 +35,6 @@ Page: claude.ai/artifact/EJSAbCG9azD3oMp97vBnQM, tab "Dragonkin men".
 
 **After the designer's look** ("the thrallmaster one has weird horns", the broadsword knight "extremely hot", the frost officer good, "stick with just trex"): `heads.py trex` gave the 24 other dinosaurs dragon heads again (one Opus medium call; nine horns set by the session in `horns-by-hand.json`, since the call still gave a nose horn, padlock shackles and a double pair). 6 T-rex men stay. Six more drawn (`pilot-2.json`): two arms on all, no fin ears, the map seller's plank right.
 
-Waiting for the designer's look at the six.
+**Then** ("the wall gun artilleryman has very weird horns, good otherwise", "in general dont make them have weird horns", "like the tonic brewer horns is also weird"): `heads.py horns|lines` gave 198 of 299 dragon men one natural matched pair (swept back, ram, ibex, bull, antlers, one snapped); `check.py` finds no odd pair left. Three drawn (`pilot-3.json`), horns as asked, two arms each. The artilleryman was refused by the image filter ("violence") and is held; the same pose had drawn before.
+
+Waiting for the designer's look at the three.
