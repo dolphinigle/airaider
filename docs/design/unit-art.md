@@ -8,7 +8,7 @@ Sources in brackets: D-records, D-1103 points ("pt"), experiments (E-). *Claude'
 
 **Status (2026-12-22): the concept table is final** (pts 1949, 1951): 5,482 looks, mercs and thralls, in E-0564 `tables/<race>-<gender>/rows/*.json`; every look is readable at claude.ai/artifact/EJSAbCG9azD3oMp97vBnQM, tab "Final table". It grows as the designer playtests: add a look by section 12. The mix in section 9 is approved (pt 1748), armour raised since (pt 1928).
 
-- **The merc splash is designed** (pts 1953 to 1975; section 6, "How a merc splash is written"). Next: the wolfkin men mercs as the pilot table, then the other tables; the thrall splash has its own pilot; then the sprite sheet.
+- **The splashes are designed, mercs and thralls** (pts 1953 to 2023; section 6, "How a merc splash is written"). Written and approved: the wolfkin men (E-0614, E-0619) and the elf women (E-0620). Next: a pilot over all races (E-0621), then the other 16 tables in full; then the sprite sheet.
 - **After it:** the faces, the sprite sheet, then the in-game art rules derived from the table (pt 1753). `work` is written again after the camp building concept art (pt 1847).
 - **Kept as they are:** the two fully painted looks promoted from playthroughs, `wolfkin-man/two-handed-heavy-8` and `catkin-man/frost-magic-7`; the other fourteen promoted looks leave the table (pt 1692). Until a new look is drawn and installed, the old art stays in the game.
 - To add entries, section 12.

@@ -2,10 +2,10 @@
 id: E-0620
 title: "Splash and faces for the elf women, mercs and thralls: the pilot on women"
 date: 2026-12-22
-status: running           # planned | running | done | abandoned
+status: done           # planned | running | done | abandoned
 type: sim                 # sim | playtest | lab | judge | research
 question: Do the merc and thrall splash methods hold for women, on the elf women (199 mercs, 105 thralls in the table)?
-verdict:                  # one line, filled in when done: the answer
+verdict: Yes, the same two briefs hold for women. The designer: "yup good" (pt 2023); elf ears shortened on the way.
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -61,4 +61,4 @@ The designer: "the elf ears are way too long on some lol, what gives?" and "you 
 
 **The designer: "i think pointed ears one is fine. under the hair is good. but some makes no sense, like the arena champion, it should still hint a little outside."** So wording A, and tips always peeking out. Done: `lean()` says "pointed ears"; the writer gives an `ears` line per look, and `python3 write.py TABLE KIND ears` wrote it for these 304 from their hairstyles (about 120 show the tips only); "long" is out of `face` in all 609 elf rows of the table, men too. The arena champion and the shield knight drawn again (`ears-d`): the tips show on both, 0.28 and 0.29 of the face height. The game's live redraw (`v5/src/unitart/prompts.ts`, `data/pools.json`) still says "long pointed ears"; it changes when the new table goes in.
 
-Waiting for the designer's word on the elf women as a whole.
+**The designer on the elf women, mercs and thralls: "yup good. save and record, ready for /compact. then next is a pilot across all races."** Next: E-0621.

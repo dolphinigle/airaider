@@ -9,7 +9,7 @@ W19 = load('w19', 'E-0619-*/write.py'); S = W19.H.S; M = S.table(T); P = M.P; D 
 ALL = sorted((x for x in M.rows() if x['kind'] == KIND), key=lambda x: ('(work skill)' in x['job'], x['group'], x['id'])); R = {x['id']: x for x in ALL}
 NB = round(len(ALL) / 22) if KIND == 'merc' else round(len(ALL) / 21); BATCH = {n + 1: ALL[n::NB] for n in range(NB)}
 F = [f for f in W19.F if f != 'res' or KIND == 'thrall']
-FACE = 'ears, muzzle, tongue, fangs, the tilt of the head' if FUR else 'eyes, brows, mouth, a blush, ' + {'elf': 'now and then the ears, ', 'catkin': 'the cat ears, ', 'wolfkin': 'the wolf ears, ', 'orc': 'the tusks, '}.get(RACE, '') + 'the tilt of the head'
+FACE = 'snout, fangs, nostrils, tongue, horns, the tilt of the head' if FUR and RACE == 'dragonkin' else 'ears, muzzle, tongue, fangs, the tilt of the head' if FUR else 'eyes, brows, mouth, a blush, ' + {'elf': 'now and then the ears, ', 'catkin': 'the cat ears, ', 'wolfkin': 'the wolf ears, ', 'orc': 'the tusks, ', 'dragonkin': 'the horns, '}.get(RACE, '') + 'the tilt of the head'
 EARS = '''under 10 words. Where the hairstyle leaves the ears free (tied back, short, tucked behind them): "pointed ears", with an earring or a droop if the table gives one. Where the hair would fall over them (long and loose, thick curls, a heavy bob): the tips still show, "pointed ear tips peeking out of the hair". Never hidden altogether, and never a word for their length (long, slender, very).'''
 if RACE == 'elf': F.insert(F.index('faces'), 'ears')
 def sub(b, *pairs):
