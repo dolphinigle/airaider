@@ -151,7 +151,7 @@ Final concept sets for three quests from `locations.json`, in the Shaded Mini G 
 
 ## 6. Next
 
-**Quests:** a mock-UI picture of a quest, its information taken from v5, the skill check shown better than a bare gauge bar over a merc (pt 1952).
+**The interface** of every screen is designed together after all the concept art is done (pt 1961); it takes up pt 1952's note that the skill check needs better than a bare gauge bar over a merc.
 
 The Hold, for the mixed company: one picture at a time, each shown to the designer before the next (pt 1868):
 1. **More rooms built from their layers,** the two accepted (pt 1917) as the pattern: their room images as sections with depth where it fits, their own room foregrounds, at varied tiers.
