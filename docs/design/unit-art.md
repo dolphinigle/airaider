@@ -448,7 +448,7 @@ For people to look at; the image worker gets the words alone (pts 1650, 1676, 16
 
 The four face lines are written with the poses, after the character table, from the character's `expression`.
 
-- Four, in order: **neutral**; **happy**, a confident grin; **angry**, anger that reads at a glance, in this person's own way (pt 2050, v6 only: v5 keeps its "serious" face); **shocked**, flustered, comic allowed (D-0565, pt 646). Each in this character's own way (a small smirk for a stoic's happy face); a lusty woman's flush stays in all four. The shocked faces vary across the set: about a third cartoonish (white-circle eyes, a squiggle mouth, a sweat drop), the rest flustered, indignant or frozen stiff (E-0206, E-0213).
+- Four, in order: **neutral**; **happy**, a confident grin; **angry**, in this person's own way; on a calm person simply serious, a hard stare and a set jaw (pt 2050, v6 only); **shocked**, flustered, comic allowed (D-0565, pt 646). Each in this character's own way (a small smirk for a stoic's happy face); a lusty woman's flush stays in all four. The shocked faces vary across the set: about a third cartoonish (white-circle eyes, a squiggle mouth, a sweat drop), the rest flustered, indignant or frozen stiff (E-0206, E-0213).
 - **Portrait angle** (pt 1806, E-0589). Keep the same turn across the four expressions, with eyes toward the viewer. Use the following line in the portrait layout for both mercs and thralls. The full-body splash and sprite poses keep their own directions. Keep tails, feet and hands below the chest out of frame.
 
   > In all four portraits, keep the head level and turned 15° toward the left edge of the image, both eyes visible.

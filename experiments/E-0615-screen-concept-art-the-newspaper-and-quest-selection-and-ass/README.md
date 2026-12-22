@@ -5,7 +5,7 @@ date: 2026-12-22
 status: done
 type: lab
 question: What do the week's paper and the quest board (selection and assignment) look like as the finished game's screens, painted as concept art?
-verdict: works: the paper (three weeks and the story popup), quest selection and assignment accepted (pt 2033); finals pt 2038 in docs/img/concept-art/screens/
+verdict: works: the paper (three weeks and the story popup), quest selection (full and early) and assignment accepted (pt 2033); finals pts 2038-2040 in docs/img/concept-art/screens/
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -113,6 +113,11 @@ Finals (2026-12-22, pt 2038): `make-final.py` builds six prompts from the accept
 - **FASf, assignment:** an edit (`FASx`) gave Odo and Tamsin the popup's faces and the raid tab three skulls, merged at those spots.
 - **Checks (Haiku, full picture plus six enlarged tiles, then zooms at each fix):** every label right, no placeholder print except the no-events bars, no crosses left, everyone adult.
 Filed by `page-final.py`: `docs/img/concept-art/screens/` (six JPEGs), `samples/`, and the tab "Screens, final" on the Quest concept art page.
+
+Finals, second pass (2026-12-22/23, pts 2039, 2040; the six accepted with these changes): `make-early.py`.
+- **FQE, the early board:** Week 2, three quests (Robbers' Woods, Wolf Den, Old Barrow) in one row of the same grid, the board's planks bare below, three points on the map, the pointer on Old Barrow's Thorns icon with its tooltip ("Thorns" / "Foes hurt whoever hits them.", v5's words). One reader; its fixes (only this board's papers and badges, no timer chip) folded in. First try; Haiku: every label right, no extra print, no crosses.
+- **FQBg, FASg, mods as icons:** edits (`FQBm`, `FASm`) turned the "Thorns", "Regenerating" and "Elite" chips into round icons (a thorny stem on red, a leaf on green, a crown on purple), merged at the chips. Off: Ember Lair's crown icon sits close to its heart's "70%".
+- **FPAg, FPBg, FPEg, the masthead:** edits (`FPAn`, `FPBn`, `FPEn`) set "The Grey Lanterns Paper" and replaced the brass plaque with the edition line printed on the paper ("EDITION" over "WEEK 14"), merged across the masthead band (FPB's merge reached the band's bottom and right edge to drop the old plaque's last pixels). The rule breaks for the edition text, as on an old paper.
 
 ## Verdict
 

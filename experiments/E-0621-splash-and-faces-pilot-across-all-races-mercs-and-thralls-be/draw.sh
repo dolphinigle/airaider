@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # draws the 64 of sample.json (the approved tables' own pictures are not drawn again): prompts, eight at once on the Codex subscription, keyed, measured. Resumes.
 cd "$(dirname "$0")"; H=$PWD; W=$(ls -d "$H"/../E-0620-*); E19=$(ls -d "$H"/../E-0619-*); E64=$(ls -d "$H"/../E-0564-*); cd "$W"
-sed "s#^cd .*#cd '$W'; id=\$1; here=\$(pwd)#" "$E64/pilot-draw.sh" > "$H/raw/draw1.sh"
+sed "s#^cd .*#cd '$W'; id=\$1; here=\$(pwd)#" "$E64/pilot-draw.sh" | sed 's#^timeout -k#cd "$(mktemp -d)"; timeout -k#; s# > "raw/$O/$id-worker.txt" 2> "raw/$O/$id-worker.log"# > "$here/raw/$O/$id-worker.txt" 2> "$here/raw/$O/$id-worker.log"#; s#^echo "\$id#cd "$here"; echo "$id#' > "$H/raw/draw1.sh"  # from an empty folder: inside the repo Codex follows AGENTS.md and pulls (E-0622)
 python3 - "$H" > "$H/raw/list.txt" <<'P'
 import json, sys
 for t, v in json.load(open(sys.argv[1] + '/sample.json')).items():
