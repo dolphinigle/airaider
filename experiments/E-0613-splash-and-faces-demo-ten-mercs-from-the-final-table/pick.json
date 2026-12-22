@@ -1,0 +1,419 @@
+[
+ {
+  "table": "orc-man",
+  "id": "fire-3",
+  "row": {
+   "kind": "merc",
+   "group": "fire",
+   "job": "Fire (Magic fighting style)",
+   "id": "fire-3",
+   "name": "Orc stove-lighter fire mage",
+   "archetypeFamily": "bishop cynic",
+   "twist": "A sarcastic orc who insults the freezing villagers while he lights all their stoves.",
+   "personality": "sarcastic, grumpy, dependable, secretly generous",
+   "expression": "one brow raised, scornful crooked smirk",
+   "face": "a broad orc face with moss-green skin, short thick black hair singed grey at the ends, a dense black beard with grey-singed edges, scornful orange eyes under heavy brows, a wide flat nose, full cheeks and thick blunt tusks, the left one ringed in copper",
+   "body": "musclegut",
+   "bodyText": "big heavy muscles with a big round belly, thick arms, a deep broad chest, moss-green skin",
+   "mark": "",
+   "heightCm": 190,
+   "bulge": "none",
+   "clothingFamily": "revealing",
+   "clothingSubtype": "belly window, cropped quilted pullover",
+   "clothes": "a thick quilted soot-blue wool pullover cropped just under the chest, with very wide sleeves turned back to show an ember-red lining, his big round belly and lower back bare, an ember-red knitted scarf loose around the neck, loose mustard wool trousers on a broad soot-blue belt, soot-blue felt boots",
+   "palette": [
+    [
+     "soot blue",
+     "#34465e"
+    ],
+    [
+     "ember red",
+     "#ff5a3c"
+    ],
+    [
+     "mustard",
+     "#c9a227"
+    ]
+   ],
+   "kit": "a swarm of floating glowing stove embers, a short iron stove poker",
+   "variant": "floating stove embers",
+   "work": "smithing: keeps the forge fires at the right heat and hammers out iron stove doors and grates"
+  }
+ },
+ {
+  "table": "southerner-woman",
+  "id": "animal-handling-2",
+  "row": {
+   "kind": "merc",
+   "group": "animal-handling",
+   "job": "Animal Handling (work skill)",
+   "id": "animal-handling-2",
+   "name": "Island turtle keeper",
+   "archetypeFamily": "genki",
+   "twist": "A cheerful Island turtle keeper who tends the hatchlings on the sand with bright energy.",
+   "personality": "bright, tireless, loud, caring",
+   "expression": "wide open grin, sparkling eyes",
+   "face": "a Polynesian islander face, sun-tanned golden skin, hazel eyes, a broad soft nose, round full cheeks, light freckles over the nose, messy short sun-streaked brown curls",
+   "body": "slender",
+   "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, sun-tanned golden shoulders and long bare legs",
+   "mark": "",
+   "heightCm": 163,
+   "clothingFamily": "skimpy",
+   "clothingSubtype": "cropped vest with short kilt",
+   "clothes": "sea-green laced leather vest cropped at the ribs over a bare midriff, short sunshine-yellow pleated linen kilt over shorts, shell anklets, barefoot",
+   "palette": [
+    [
+     "sea green",
+     "#2e9b80"
+    ],
+    [
+     "sunshine",
+     "#f6d046"
+    ],
+    [
+     "sand",
+     "#e8d6b0"
+    ]
+   ],
+   "kit": "shallow woven palm basket holding baby sea turtles, and a small wooden sand scoop",
+   "variant": "hatchling basket",
+   "work": "Animal Handling: tending the zoo's sea turtles and their hatchlings",
+   "heritage": "beach",
+   "skin": "tanned",
+   "dress": "southern"
+  }
+ },
+ {
+  "table": "easterner-man",
+  "id": "fae-3",
+  "row": {
+   "kind": "merc",
+   "group": "fae",
+   "job": "Fae (Spirit fighting style)",
+   "id": "fae-3",
+   "name": "Korean moon-court messenger",
+   "archetypeFamily": "cool guy",
+   "twist": "A cool Korean moon-court messenger who steps between mirrors of water without wetting his boots.",
+   "personality": "cool, composed, reliable, quietly confident",
+   "expression": "a calm gaze with a faint half-smile",
+   "face": "a Korean face with fair, clear skin, a long oval shape, a slim straight nose, smooth high cheekbones, a sharp clean jaw and narrow, single-lidded cool lavender eyes under straight brows; short silver-lilac hair swept back from the forehead; clean-shaven",
+   "body": "lean",
+   "bodyText": "a lean, long-legged build with defined light muscle, a narrow waist and straight shoulders, fair skin",
+   "mark": "",
+   "heightCm": 181,
+   "bulge": "none",
+   "clothingFamily": "skintight",
+   "clothingSubtype": "laced silk doublet-suit with split tails",
+   "clothes": "a close-fitted moon-pearl grey silk doublet with a high collar, laced down the front and along both sleeves with silver-green vine cord, short split tails behind lined in deep indigo; matching skintight pearl-grey trousers; a slim indigo sash; soft knee-high indigo boots with silver vine stitching",
+   "palette": [
+    [
+     "moon pearl",
+     "#c6cbd6"
+    ],
+    [
+     "pool indigo",
+     "#3b3f8f"
+    ],
+    [
+     "silver vine",
+     "#8fa7a3"
+    ]
+   ],
+   "kit": "a slim silver message tube with a plain moon clasp, and floating round mirrors of moonlit water",
+   "variant": "moonlit water mirrors",
+   "work": "Negotiation: carries offers between buyers and sellers for the trade office and settles the terms",
+   "heritage": "korean",
+   "skin": "fair",
+   "dress": "elven"
+  }
+ },
+ {
+  "table": "wolfkin-woman",
+  "id": "throwing-4",
+  "row": {
+   "kind": "merc",
+   "group": "throwing",
+   "job": "Throwing (Ranged fighting style)",
+   "id": "throwing-4",
+   "name": "Wolfkin throwing-spear hunter",
+   "archetypeFamily": "stoic warrior",
+   "twist": "A taciturn wolfkin who hunts with heavy throwing spears and needs only one per target.",
+   "personality": "taciturn, focused, self-reliant, steady",
+   "expression": "a calm, level gaze with closed lips",
+   "face": "an adult woman's face with deep dark brown skin, a long, strong shape, sharp high cheekbones, a broad straight nose and firm full lips; composed light-brown eyes under straight brows; long black locs drawn back from a high forehead and tied behind with a pale sage cord; upright black wolf ears",
+   "body": "athletic",
+   "bodyText": "tall and toned with sporty muscle, firm broad shoulders, a strong throwing arm, a flat stomach and powerful thighs; deep dark brown skin; a thick black wolf tail",
+   "mark": "",
+   "heightCm": 179,
+   "clothingFamily": "non-revealing, body-hugging",
+   "clothingSubtype": "close wool hunting shirt and leggings",
+   "clothes": "a close-fitting dun wool hunting shirt with a short laced neck and long sleeves snug over the arms, a black-brown leather spear harness buckled across the chest and waist, fitted pale sage wool leggings, black-brown hide knee guards and soft laced hunting boots",
+   "palette": [
+    [
+     "dun",
+     "#a08c6c"
+    ],
+    [
+     "black-brown",
+     "#332823"
+    ],
+    [
+     "pale sage",
+     "#b7c2a0"
+    ]
+   ],
+   "kit": "three heavy throwing spears, no taller than her shoulder, with thick ash shafts and broad barbed iron heads, and a leather spear harness",
+   "variant": "heavy barbed spears",
+   "work": "survival: a hunter who brings in large game and dresses the hides for the camp"
+  }
+ },
+ {
+  "table": "dragonkin-man",
+  "id": "animal-handling-5",
+  "row": {
+   "kind": "merc",
+   "group": "animal-handling",
+   "job": "Animal Handling (work skill)",
+   "id": "animal-handling-5",
+   "name": "Dragonkin fighting-bear handler",
+   "archetypeFamily": "berserker",
+   "twist": "A soft-spoken dragonkin who handles the fighting bears and is more feared than any of them.",
+   "personality": "quiet, patient, intense, ferocious when roused",
+   "expression": "a still, heavy stare with his fangs just showing",
+   "face": "an imposing dragon face with dark brown scales, a red-tan lower jaw and throat, a short massive snout, a deep brow, blunt heavy horns, thick spines down the back of his neck and small red eyes; no head hair: rough scales over his crown between the horns",
+   "body": "bear",
+   "bodyText": "a massive, thickset scaled build with sloping shoulders, huge arms and a broad solid belly, dark brown scales, a red-tan chest and belly, thick spines running from his neck down to a heavy tail",
+   "mark": "",
+   "heightCm": 193,
+   "bulge": "none",
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "leather armour, beast handler",
+   "clothes": "thick raw-umber leather plates scored by bear claws over his chest and belly, blue-steel chains linking the heavy shoulder guards, bare upper arms, oversized umber leather gauntlets with warning-yellow straps, padded umber hide trousers and iron-toed boots",
+   "palette": [
+    [
+     "raw umber",
+     "#5f4632"
+    ],
+    [
+     "chain blue-steel",
+     "#4f86b8"
+    ],
+    [
+     "warning yellow",
+     "#f2c230"
+    ]
+   ],
+   "kit": "a heavy blue-steel chain lead with a wide padded leather bear collar",
+   "variant": "chain lead and collar",
+   "work": "animal handling: feeds, grooms and calms the fighting bears at the zoo"
+  }
+ },
+ {
+  "table": "northerner-woman",
+  "id": "two-handed-graceful-4",
+  "row": {
+   "kind": "merc",
+   "group": "two-handed-graceful",
+   "job": "Two-handed graceful (Melee fighting style)",
+   "id": "two-handed-graceful-4",
+   "name": "Nordic odachi gang leader",
+   "archetypeFamily": "delinquent",
+   "twist": "A swaggering Nordic gang leader who handles a stolen odachi with surprising elegance and a grin.",
+   "personality": "cocky, bold, rowdy, loyal to her own",
+   "expression": "insolent, lopsided grin with a lifted chin",
+   "face": "a Nordic face, adult and boldly handsome, fair skin with freckles across the nose and cheeks, a strong square jaw, a short straight nose, a wide mouth, insolent bright blue eyes under thick blond brows, long golden-blond hair swept over to one side with the other side shaved short, small gold hoop earrings",
+   "body": "athletic",
+   "bodyText": "toned, sporty muscle, firm shoulders, defined arms, a flat hard stomach, strong thighs, fair freckled skin",
+   "mark": "",
+   "heightCm": 173,
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "lacquered leather scales laced with silk cord, catfolk dress",
+   "clothes": "a sleeveless cuirass of small, glossy electric-purple lacquered leather scales laced in rows with marigold silk cord, covering her from chest to hip and tied shut down the right side, a low square neckline showing the edge of a white cotton chest wrap, bare shoulders and arms, four stiff purple scale panels hanging to mid-thigh over baggy white silk trousers gathered at the ankle, purple lacquered wrist guards, a broad marigold sash with two small brass bells knotted at one hip and flat black cloth shoes",
+   "palette": [
+    [
+     "electric purple",
+     "#7b35d0"
+    ],
+    [
+     "marigold",
+     "#f3a52b"
+    ],
+    [
+     "white",
+     "#f7f2ea"
+    ]
+   ],
+   "kit": "a very long odachi with a sweeping curved blade, a brass guard and a white-wrapped grip, with a long purple-lacquered scabbard",
+   "variant": "very long odachi",
+   "work": "Intimidation: trains fighters and keeps them in line at the Training Pit",
+   "heritage": "nordic",
+   "skin": "fair",
+   "dress": "catfolk"
+  }
+ },
+ {
+  "table": "catkin-man",
+  "id": "leadership-5",
+  "row": {
+   "kind": "merc",
+   "group": "leadership",
+   "job": "Leadership (work skill)",
+   "id": "leadership-5",
+   "name": "Catkin court chamberlain",
+   "archetypeFamily": "smiling schemer",
+   "twist": "A smiling catkin chamberlain who thanks everyone warmly and knows exactly who owes him favours.",
+   "personality": "polite, observant, calculating, charming",
+   "expression": "a smooth closed-mouth smile with narrowed eyes",
+   "face": "a sleek, wedge-shaped pointed cat's face with pale fawn fur and a lilac-grey mask over the muzzle and around the eyes, a slender nose and fine high cheekbones; narrow, slanted blue eyes; large lilac-grey ears; smooth ash-blond hair growing out of his crown fur, side-parted and combed neatly to the jaw behind the ears",
+   "body": "lean",
+   "bodyText": "lean furry build, long limbs, light tight muscle and a narrow waist, short pale fawn fur with a lilac-grey muzzle, a cream chest, lilac-grey paws and a long slim lilac-grey tail",
+   "mark": "",
+   "heightCm": 174,
+   "bulge": "none",
+   "clothingFamily": "uniform, body-hugging",
+   "clothingSubtype": "chamberlain's tailcoat",
+   "clothes": "a narrow black chamberlain's tailcoat with old-gold buttons and gold-edged lapels, worn open over a close-fitting lavender silk waistcoat, a white high-collared shirt with a small black neck bow, spotless white gloves, slim black trousers and polished black buckled shoes; fully covered and cut tight to the slim waist and long legs",
+   "palette": [
+    [
+     "black",
+     "#1d1b22"
+    ],
+    [
+     "lavender",
+     "#b9a0dc"
+    ],
+    [
+     "old gold",
+     "#b8923c"
+    ]
+   ],
+   "kit": "a heavy gold seal ring and a small bundle of folded letters closed with plain lavender wax",
+   "variant": "seal ring, letters",
+   "work": "Leadership: steward, runs the household staff, appointments and guest lists in the great hall"
+  }
+ },
+ {
+  "table": "elf-woman",
+  "id": "ranged-unorthodox-3",
+  "row": {
+   "kind": "merc",
+   "group": "ranged-unorthodox",
+   "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+   "id": "ranged-unorthodox-3",
+   "name": "Elf net-launcher inventor",
+   "archetypeFamily": "dojikko / anxious klutz",
+   "twist": "A fretful elf inventor who fires weighted nets and apologises to everyone caught in them.",
+   "personality": "anxious, clever, kind, clumsy, conscientious",
+   "expression": "a worried, apologetic smile with raised brows",
+   "face": "an adult elf face with long pointed ears that droop slightly, fair skin with a light flush over high cheekbones, a long slim nose and a soft mouth, pale brown hair in a thick fluffy ponytail with wisps loose around the temples, large teary grey eyes under straight soft brows",
+   "body": "slender",
+   "bodyText": "tall and willowy, long legs, a narrow waist, slim arms with light working muscle, fair skin",
+   "mark": "",
+   "heightCm": 167,
+   "clothingFamily": "uniform, plain",
+   "clothingSubtype": "artisan's workshop tunic dress",
+   "clothes": "a knee-length workshop-green linen tunic dress with rows of buttoned pockets, a cream standing collar and cream cuffs, belted at the waist with a copper-brown leather tool belt, thick copper-brown leather gloves to the elbow, cream wool leggings and sturdy brown laced boots, only her face and neck showing",
+   "palette": [
+    [
+     "workshop green",
+     "#6f9b7a"
+    ],
+    [
+     "cream",
+     "#f6edcf"
+    ],
+    [
+     "copper wire",
+     "#c8703a"
+    ]
+   ],
+   "kit": "a stout wooden net launcher with a wide copper mouth and a large coiled spring, and a folded rope net with small lead weights",
+   "variant": "spring net launcher",
+   "work": "Crafting: a rope maker who twists cord and knots strong nets in the workshop"
+  }
+ },
+ {
+  "table": "westerner-man",
+  "id": "ranged-unorthodox-4",
+  "row": {
+   "kind": "merc",
+   "group": "ranged-unorthodox",
+   "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+   "id": "ranged-unorthodox-4",
+   "name": "European grappling-hook smuggler",
+   "archetypeFamily": "jaded cynic",
+   "twist": "A weary European smuggler who fights with a grappling-hook thrower and expects the rope to snap.",
+   "personality": "weary, dry, wary, dependable",
+   "expression": "a heavy-lidded, sceptical look with one corner of the mouth lifted",
+   "face": "a ruggedly handsome European face with weathered fair skin, a broad, slightly crooked nose and deep smile lines; one hazel eye and a black patch over the right eye; greying black hair in thick, wet-looking waves to the jaw, and a full black beard streaked with grey",
+   "body": "bear",
+   "bodyText": "a wide, heavy bear build with a solid round belly, a barrel chest and thick forearms, weathered fair skin",
+   "mark": "eye: black patch over the right eye",
+   "heightCm": 178,
+   "bulge": "none",
+   "clothingFamily": "armored, light",
+   "clothingSubtype": "boiled-leather sea armour, knee-length with a layered shoulder cape, western dress",
+   "clothes": "a heavy knee-length armour coat of stiff tar-black boiled leather, smooth and waxed against the sea, its wide front flap folded across his thick chest and belly and buckled shut with two rows of iron buckles, a short hardened-leather cape in two layers over the shoulders, kelp-green wool sleeves showing below it, a thick faded-salmon knitted scarf wound around the neck, loose dark brown trousers stuffed into tall, scuffed, folded sea boots",
+   "palette": [
+    [
+     "tar black",
+     "#2b2a2e"
+    ],
+    [
+     "kelp green",
+     "#4f8030"
+    ],
+    [
+     "faded salmon",
+     "#e0917a"
+    ]
+   ],
+   "kit": "a spring-loaded wooden grappling-hook thrower with an iron crank, a three-pronged iron hook and a thick coil of tarred rope",
+   "variant": "grappling-hook thrower",
+   "work": "survival: sets nets and crab pots, then guts and smokes the catch for the company's stores",
+   "heritage": "european",
+   "skin": "fair",
+   "dress": "western"
+  }
+ },
+ {
+  "table": "orc-woman",
+  "id": "negotiation-2",
+  "row": {
+   "kind": "merc",
+   "group": "negotiation",
+   "job": "Negotiation (work skill)",
+   "id": "negotiation-2",
+   "name": "Orc honest-steel arms trader",
+   "archetypeFamily": "tsundere",
+   "twist": "A prickly orc arms trader who sells honest steel and hates being thanked for discounts.",
+   "personality": "prickly, honest, proud, secretly generous",
+   "expression": "a sharp sideways scowl with a faint blush",
+   "face": "jade green skin with darker green freckles over the nose, a pointed chin, a short straight nose, thick slanted scarlet brows, sharp orange eyes, neat small tusks pressing a pouting lower lip, scarlet hair in two low tails with a choppy parted fringe",
+   "body": "curvy",
+   "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, firm forearms, freckled jade green shoulders",
+   "mark": "",
+   "heightCm": 171,
+   "clothingFamily": "skintight",
+   "clothingSubtype": "one-shouldered wrapped leather sheath",
+   "clothes": "a one-shouldered dark aubergine leather sheath, wrapped diagonally across the body from the left shoulder and buckled at the right side with two large steel buckles, one long tight sleeve and one bare arm, the slanted overlap edged in glacier cyan and ending just above the knee, a short scarlet leather glove on the bare arm's hand, dark aubergine stockings and scarlet-laced ankle boots",
+   "palette": [
+    [
+     "scarlet",
+     "#d8281f"
+    ],
+    [
+     "glacier cyan",
+     "#9fd9e6"
+    ],
+    [
+     "dark aubergine",
+     "#3a1f4a"
+    ]
+   ],
+   "kit": "a flat leather sample case lined in cyan cloth, holding a short sword, a dagger and a sabre blade",
+   "variant": "sample sword case",
+   "work": "Negotiation: arms trader, buys and sells blades for the company at the trading house"
+  }
+ }
+]

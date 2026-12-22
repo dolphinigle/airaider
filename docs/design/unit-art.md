@@ -409,7 +409,12 @@ Each thrall look gets a weight, pieces, a collar or none and, when heavy, a sign
 > - **Eyes on the viewer** in general.
 > - **A short pose text:** what the person is doing, no minute details ("short prompts draw better").
 > 
-> Open: the mix of movement, proposed from the pose census of all 1,088 units of Live A Hero, NIKKE and Fate/Grand Order ([E-0611](../../experiments/E-0611-pose-census-of-every-unit-in-live-a-hero-nikke-and-fate-gran/README.md)): about half big movement, 40% a held pose with attitude, 10% quiet, one in four in a low pose; waiting for the designer; how thralls show their disposition (its own pilot, later).
+> - **The mix: about 50% big movement, 40% attitude, 10% quiet** (pt 1966; a guide, from the census of all 1,088 units of Live A Hero, NIKKE and Fate/Grand Order, [E-0611](../../experiments/E-0611-pose-census-of-every-unit-in-live-a-hero-nikke-and-fate-gran/README.md)). About one in four sits, kneels, crouches or lies.
+>   - **Big movement:** he could not hold it for a minute, in a fight or at his trade: a leap into a swing, a smith mid-blow with sparks flying, a cook tossing a pan of flames, a hauler heaving a crate uphill.
+>   - **Attitude:** a held pose with character: a flex, leaning on the planted sword with a smirk, holding out a ladle with a wink.
+>   - **Quiet:** at rest: sharpening the blade by a fire, dozing beside the pot. Small work (stitching, writing) is attitude or quiet.
+> 
+> Open: how thralls show their disposition (its own pilot, after the mercs').
 
 > **Splash notes, as settled on the wolfkin pilot (pts 1762 to 1768). Where an older line below differs, this wins.**
 > 1. **Pose:** one sentence. Lean dynamic, for any unit; vary which movement it is; calm only where the person is quiet. Formula: "Dynamic action shot: he <one big movement with his kit>, <what flies with it>, <his face>." Aim for the executioner: "he spins low, the great axe sweeping around him in a wide circle, his cloak and hair flying, eyes cold."
