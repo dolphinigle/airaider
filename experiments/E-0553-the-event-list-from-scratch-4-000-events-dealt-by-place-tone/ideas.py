@@ -1,0 +1,24 @@
+# The idea table (the designer, 2026-12-22: "IDEA FIRST. you CAN suggest seeds for the idea ... but nothing that forces the event to be weird"; "the event writer should write in batch / the entire table yea so it is varied").
+# One Opus medium call plans every idea of a group side by side, one line each; cards are written from it later. -> table/ideas/personality.jsonl
+import json, os, collections as C
+from llm import ask, lines
+from mix import MIX
+PAIRS = 'Brave–Craven, Calm–Wrathful, Humble–Proud, Patient–Reckless, Gregarious–Quiet, Kind–Cruel, Stubborn–Fickle, Zealous–Cynical, Chaste–Lustful, Honest–Deceitful, Temperate–Greedy, Diligent–Lazy'
+SYS = '''You plan the events of a fantasy mercenary-company game. The player runs a fort, hires mercs, keeps thralls and sends a squad on a quest each week. About one event comes a week and simply happens; it shows as a card with a painted picture and two short sentences. This is the idea table: one line an event, no card texts yet.
+
+Start from the idea: a moment worth seeing between these people in this world, something a player would tell a friend about, that belongs to exactly these people. It is plain, believable and makes sense at once; interest comes from who they are, never from odd props or strange coincidences. The seed (a personality, or two) says where to look. If a seed only gives you something bent or weird, write fewer events for it.
+
+Then read off the rest from the idea: its star (how much is at stake), whether it is good or bad news, what it changes for the company, and last what it feels like. A 1★ event is a slice of life: low stakes, an everyday moment, in any mood, warm or cold (a cruel merc watching a thrall scrub all evening is one). 2★ and 3★ have more at stake. Thralls live in a hard world: their ordinary days are mostly hard. Realistic cruelty is fine, never gore, never sexual. Everyone is an adult.
+
+You see the whole table as you write it, so make it varied: read back over it, and never use the same kind of moment twice (being watched, a bet, a card game, a supper joke, a prank, a kind gift each belong to one event at most). Vary who else is there (alone, a friend, a thrall, the squad, a stranger, a townsman, an enemy), where life happens (in the fort, on the road, on a quest, in town) and what the moment is about.'''
+def q():
+    return ('The personalities, in opposite pairs: ' + PAIRS + '.\n\nWrite, in this order:\n1. group "one": for each of the 24 personalities, two events about a merc or thrall {A} with it (one to three, as the ideas are good).\n'
+            '2. group "clash": for each of the 12 opposite pairs, one event about {A} with the first and {B} with the second: what happens because they are opposites.\n'
+            '3. group "two": 12 events about {A} and {B} with two different personalities that are not opposites, the twelve pairings that give the best ideas.\n\n'
+            'One JSON line an event and nothing else:\n{"group":"one","seed":"Patient","idea":"15 to 30 plain words: what happens","star":1,"side":"good","effect":"what it changes, a few words","atmosphere":"one word from the list"}\n\nAtmosphere words, chosen after the idea:\n'
+            + '\n'.join(f'- {k}: {v[1]}' for k, v in MIX.items()))
+if __name__ == '__main__':
+    os.makedirs('table/ideas', exist_ok=True); E = lines(ask(SYS, q(), 'medium')[0])
+    open('table/ideas/personality.jsonl', 'w').write(''.join(json.dumps(e, ensure_ascii=False) + '\n' for e in E))
+    print(len(E), C.Counter(e['group'] for e in E), C.Counter(e['star'] for e in E), C.Counter(e['side'] for e in E)); print(C.Counter(e['atmosphere'] for e in E).most_common())
+    for e in E: print(f'{e["group"]} | {e["seed"]} | {e["star"]}{e["side"][0]} {e["atmosphere"]} | {e["idea"]} | {e["effect"]}')
