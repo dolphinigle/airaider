@@ -44,4 +44,6 @@ Haiku on enlarged frames of C: no distorted face, no bent weapon, no doubled or 
 
 The designer, 2026-12-23, on version C: "the breathing one is amazing. ok godot can do it then, pls record that." v6 needs no drawn idle B; its cell becomes sad (D-1103 point 2054).
 
+**Second round, how fast and how big** (the designer: "can you try making the animation either faster or larger movement?"): `./run.sh try SPEED MOVE` and `./encode.sh try` made the five line-ups 1 / 1, 1.5 / 1, 1 / 1.7, 1.5 / 1.7, 1.8 / 2.2 (speed / movement). The designer: ""bigger" is generaly the best." So **speed 1, movement 1.7** (D-1103 point 2058); `units.json` keeps the first round's numbers, multiply them by 1.7.
+
 **Still to do for all sprites:** the loose parts, planted weapon and held thing were set by hand on these five. Add them to the Haiku read that every sheet already gets (`tools/fx-read.py`, about $0.007 a set) and try it on about twenty sprites before trusting it.
