@@ -41,7 +41,6 @@ SLOTS = {
  'stun': [now('debuff-stun'), ('A', 'dull bell in the head', one('impactBell_heavy_003'), .9), ('B', 'skull crack', one('HEADBUTT Crack'), .6)],
  'poison': [now('debuff-poison'), ('A', 'acid sizzle', one('CHEMICAL ACID Sizzle, Burn, Short 02'), .9), ('B', 'slime', one('Borax,Impact,Slime,Gore,Various16'), .7)],
  # ---- interface: short recorded sounds; the loot, prestige and week's end tunes are MUSIC below
- 'back': [now('click'), ('A', 'short tick', one('back_001'), .3), ('B', 'softer, lower tick', one('back_002'), .3), ('C', 'two notes falling', one('minimize_009'), .4), ('D', 'low and falling', one('minimize_008'), .4), ('E', 'four notes falling', one('minimize_006'), .5)],
  'assign': [now('drop'), ('A', 'leather, then a wooden tap', [('handleSmallLeather.ogg', 0, -2), ('impactWood_light_000', .13, 0)], .5), ('B', 'a game piece set on a board', [('impactWood_light_001', 0, -3), ('impactGeneric_light_001', .07, 0)], .4), ('C', 'a tool taken up', [('impactMetal_light_000', 0, -5), ('handleSmallLeather2', .06, 0)], .5), ('D', 'a small latch', one('metalLatch'), .4)],
  'unassign': [now('drop'), ('A', 'low and falling', one('minimize_008'), .4), ('B', 'two notes falling', one('minimize_009'), .4), ('C', 'leather let go', one('handleSmallLeather2'), .4), ('D', 'cloth', one('cloth4'), .5)],
  'squad': [now('drop'), ('A', 'a blade drawn', one('drawKnife1'), .5), ('B', 'gear strapped on', one('beltHandle2'), .5), ('C', 'metal clasp', one('metalClick'), .5), ('D', 'strap, then clasp', [('beltHandle1', 0, -2), ('metalLatch', .16, 0)], .5)],
@@ -103,26 +102,30 @@ def make(slot, letter, note, layers, cap):
 T = HERE + '/raw/tunes/'
 MUSIC = [(f'loot-{i}', k, '', f'{T}loot-{k}-{i}.wav', 9) for k in 'A' for i in range(1, 7)] + [
  ('prestige', 'Now', '', LIB + 'picked/pass-1.ogg', 6), ('prestige', 'A', 'brass march, 5 s', T + 'prestige-A.wav', 9),
- ('relic', 'C', 'harp and a small bell', T + 'relic-C.wav', 2)] + [(k, 'Now', '', f'{LIB}picked/{e}-1.ogg', 6) for k, e in dict(hire='confirm', captive='confirm', thrall='click', winover='click', starup='click', deliver='confirm', loss='notify', badnews='notify', poster='click', paper='open').items()] + [
+ ('relic', 'C', 'harp and a small bell', T + 'relic-C.wav', 2)] + [(k, 'Now', '', f'{LIB}picked/{e}-1.ogg', 6) for k, e in dict(back='click', hire='confirm', captive='confirm', thrall='click', winover='click', starup='click', deliver='confirm', loss='notify', badnews='notify', poster='click', paper='open').items()] + [
  ('week-end', 'Now', '', LIB + 'picked/week-end-1.ogg', 6)] + [(k, l, note, f'{T}m4-{k}-{l}.wav', end) for k, l, note, end in json.load(open(HERE + '/raw/mixes.json'))]
 def music(slot, letter, note, f, cap):
     r = subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-ac', '2', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True); y = np.frombuffer(r.stdout, np.float32).reshape(-1, 2).astype(float)
     if letter != 'Now':
-        on = np.abs(y).max(1) > np.abs(y).max() * .01; y = y[int(on.argmax()):len(y) - int(on[::-1].argmax())]; y = np.pad(y, ((0, max(0, 4500 - len(y))), (0, 0))); w = 4410; c = np.cumsum(np.r_[0, (y**2).mean(1)]); y = y * 10**(-15 / 20) / max(np.sqrt(((c[w:] - c[:-w]) / w).max(initial=0)), np.abs(y).max() / 9)
+        on = np.abs(y).max(1) > np.abs(y).max() * .01; y = y[int(on.argmax()):len(y) - int(on[::-1].argmax())]; y = np.pad(y, ((0, max(0, 4500 - len(y))), (0, 0))); w = 4410; c = np.cumsum(np.r_[0, (y**2).mean(1)]); y = y * 10**(-15 / 20) / max(np.sqrt(((c[w:] - c[:-w]) / w).max(initial=0)), np.abs(y).max() / (3.4 if slot == 'back' else 9))  # a click this short keeps its shape
         o = np.abs(y) > .62; y = np.where(o, np.sign(y) * (.62 + .27 * np.tanh((np.abs(y) - .62) / .27)), y)
     y = y[:int(cap * SR)].copy(); k = min(len(y) // 3, int(.12 * SR)); y[-k:] *= (np.linspace(1, 0, k)**2)[:, None]
     r = subprocess.run(['ffmpeg', '-v', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '2', '-i', '-', '-c:a', 'libmp3lame', '-b:a', '112k', '-f', 'mp3', '-'], input=y.astype(np.float32).tobytes(), capture_output=True)
     vol = sum(V5[os.path.basename(f)[:-6]]['volume']) / 2 if letter == 'Now' else 1; m = y.mean(1)
     return dict(env=[], slot=slot, letter=letter, note=note, src=[f], sec=round(len(y) / SR, 2), full=round(len(y) / SR, 2), runs=1, vol=round(vol, 3), peak=round(int(np.abs(m).argmax()) / SR, 3), hz=0, b64=base64.b64encode(r.stdout).decode(), y=y)
 jobs = [(s, *c) for s, cs in SLOTS.items() for c in cs] + [(k, 'Now', '', one(f'picked/{k}-1.ogg'), 3) for k in KEEP] + [('bone-fixed', 'A', '', one('picked/hit-bone-1.ogg'), .5)]
-# the designer's picks (points 1960, 1968, 1972) as game files: event -> slot, letter, dB on the page, pitch range, tune (one at a time, over quieter music)
-PICKS = {'loot-common': ('loot-1', 'A', -19, 0, 1), 'loot-uncommon': ('loot-2', 'A', -18, 0, 1), 'loot-rare': ('loot-3', 'A', -16.5, 0, 1), 'loot-epic': ('loot-4', 'A', -15, 0, 1), 'loot-legendary': ('loot-5', 'A', -13.5, 0, 1), 'loot-mythic': ('loot-6', 'A', -12.5, 0, 1),
- 'prestige': ('prestige', 'A', -13, 0, 1), 'back': ('back', 'A', -23, .03, 0), 'unassign': ('unassign', 'C', -22, .04, 0), 'squad': ('squad', 'D', -20, .03, 0), 'build': ('build', 'A', -19, .03, 0), 'decline': ('decline', 'D', -21, .02, 0), 'spend': ('spend', 'B', -22, .04, 0), 'assign': ('assign', 'B', -21, .04, 0), 'relic': ('relic', 'C', -19, .0, 0)}
+# the designer's picks (points 1960, 1968, 1972, 1980) as game files: event -> slot, letter, dB on the page, pitch range, tune (one at a time, over quieter music)
+PICKS = {'loot-common': ('loot-1', 'A', -26, .02, 0), 'loot-uncommon': ('loot-2', 'A', -24, .02, 0), 'loot-rare': ('loot-3', 'A', -16.5, 0, 1), 'loot-epic': ('loot-4', 'A', -15, 0, 1), 'loot-legendary': ('loot-5', 'A', -13.5, 0, 1), 'loot-mythic': ('loot-6', 'A', -12.5, 0, 1),
+ 'prestige': ('prestige', 'A', -13, 0, 1), 'unassign': ('unassign', 'C', -22, .04, 0), 'squad': ('squad', 'D', -20, .03, 0), 'build': ('build', 'A', -19, .03, 0), 'decline': ('decline', 'D', -21, .02, 0), 'spend': ('spend', 'B', -22, .04, 0), 'assign': ('assign', 'B', -21, .04, 0), 'relic': ('relic', 'C', -19, .0, 0),
+ 'week-end': ('week-end', 'E', -15, 0, 1), 'hire': ('hire', 'D', -17, 0, 0), 'captive': ('captive', 'D', -18, .03, 0), 'thrall': ('thrall', 'D', -17, 0, 0), 'win-over': ('winover', 'D', -17, 0, 0), 'star-up': ('starup', 'D', -16, 0, 0),
+ 'farewell': ('loss', 'C', -16, 0, 1), 'bad-news': ('badnews', 'B', -19, 0, 0), 'poster': ('poster', 'A', -20, .04, 0), 'paper': ('paper', 'B', -14, .04, 0), 'back': ('back', 'A', -19.5, .03, 0)}
+# a sound changed after it went into the game gets a new file name (the live game reads the same folder)
+NEWER = {'back': 'back-low', 'loot-common': 'loot-common-soft', 'loot-uncommon': 'loot-uncommon-soft'}
 def export(out):
     by = {(o['slot'], o['letter']): o for o in out}; rows = []
     for ev, (slot, letter, d, vary, tune) in PICKS.items():
-        o = by[slot, letter]; y = o['y']; f = f'v6-{ev}.ogg'; v = 10**((d + 15) / 20); k = .06 if vary else 0
-        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', str(y.shape[1]), '-i', '-', '-c:a', 'libvorbis', '-q:a', '5', LIB + 'picked/' + f], input=y.astype(np.float32).tobytes(), check=True)
+        o = by[slot, letter]; y = o['y']; f = f'v6-{NEWER.get(ev, ev)}.ogg'; v = 10**((d + 15) / 20); k = .06 if vary else 0
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', str(y.shape[1]), '-i', '-', '-c:a', 'libvorbis', '-q:a', '5', LIB + 'picked/.new-' + f], input=y.astype(np.float32).tobytes(), check=True); os.replace(LIB + 'picked/.new-' + f, LIB + 'picked/' + f)  # whole at once: a game may be loading it
         rows.append(dict(event=ev, file=f, source=[x.replace(LIB, '').replace(HERE + '/', '') for x in o['src']], loop=False, vary=dict(pitch=[round(1 - vary, 2), round(1 + vary, 2)], volume=[round(v * (1 - k), 3), round(v * (1 + k), 3)]), **({'tune': True} if tune else {})))
     open(HERE + '/final.json', 'w').write('[\n' + ',\n'.join(json.dumps(x) for x in rows) + '\n]\n'); print(len(rows), 'picked files ->', LIB + 'picked')
 if __name__ == '__main__':

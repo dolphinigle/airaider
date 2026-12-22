@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Airaider sound bench</title>
-<meta name="claude:search" content="A sound board for a fantasy mercenary game: candidates for the week's end, hiring, captives and six other moments, the rarity tunes and other sounds already picked, and a second tab for fights. Pick a weapon and a target, then play the blow as it sounds today and as proposed, or a whole ten-blow fight. Below it, each sound has two to four candidates to play and pick, for combat, rewards and the interface. Deep red header with drawn waveforms.">
+<meta name="claude:search" content="A sound board for a fantasy mercenary game: candidates for Back and for delivering a side quest, the rarity tunes and other sounds already picked, and a second tab for fights. Pick a weapon and a target, then play the blow as it sounds today and as proposed, or a whole ten-blow fight. Below it, each sound has two to four candidates to play and pick, for combat, rewards and the interface. Deep red header with drawn waveforms.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Grenze:wght@600;700&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#1d1114);--ink:light-dark(#24161a,#f6ecec);--soft:light-dark(#6a5358,#c9b3b7);--line:light-dark(#e3d6d8,#46303a);--card:light-dark(#f8f1f2,#2a191e);--red:#6d1a2a;--deep:#4f101d;--pick:light-dark(#6d1a2a,#f0b9c1);--pickink:light-dark(#fff,#2a0d14)}
@@ -34,16 +34,17 @@ label.vol{display:flex;align-items:center;gap:8px;margin-left:auto}input[type=ra
 .end{background:var(--card)}.copy{background:var(--pick);color:var(--pickink);border-color:var(--pick);font-weight:700}
 textarea{width:100%;font:15px/1.4 ui-monospace,monospace;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:10px;margin-top:10px;min-height:120px}
 @media(max-width:640px){.rungs{grid-template-columns:repeat(3,minmax(0,1fr))}.lanes,.row{grid-template-columns:minmax(0,1fr)}label.vol{margin-left:0}}
+.pairs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px 28px;margin:6px 0 20px}.pair p{margin:0 0 8px}
 </style></head><body>
 <nav class="band tabs" role="tablist" aria-label="Pages"><div class="in"><button type="button" role="tab" id="t-ui" aria-controls="p-ui" aria-selected="true">Interface</button><button type="button" role="tab" id="t-fight" aria-controls="p-fight" aria-selected="false">Fight sounds, for later</button><label class="vol" for="vol">Volume <input id="vol" type="range" min="0" max="100" value="60"></label></div></nav>
 <div id="p-ui" role="tabpanel" aria-labelledby="t-ui">
 <section class="band red"><div class="in">
-<h1>Gongs, clocks and captives</h1>
-<p>Everything here is new. The gongs, clocks, cuffs and chains are real recordings. Tap to hear a sound and pick it.</p>
+<h1>Back, and delivering</h1>
+<p>Two sounds are open. The old Back tick is gone: v5 plays the standard button until you pick a new one. The last sound you tap is your pick.</p>
 </div></section>
-<section class="band"><div class="in"><h2>You asked for these</h2><div id="open"></div></div></section>
-<section class="band"><div class="in"><h2>I found these in v5</h2><p>They share a plain click or a general notice today, and I think each deserves its own sound. Pick "Today" where you disagree.</p><div id="found"></div></div></section>
-<section class="band end"><div class="in"><h2>Tell me what you picked</h2><p>Copy this into the chat, or just write "gong C, hire A".</p>
+<section class="band"><div class="in"><h2>Back and cancel, next to the standard button</h2><p>Press the two buttons of a pair one after the other, as you would in the game. Pressing Back picks that pair.</p><div id="backs"></div></div></section>
+<section class="band"><div class="in"><div id="open"></div></div></section>
+<section class="band end"><div class="in"><h2>Tell me what you picked</h2><p>Copy this into the chat, or just write "back B, deliver C".</p>
 <button class="copy" data-out="outui" type="button">Copy my picks</button><textarea id="outui" readonly aria-label="Your interface picks"></textarea></div></section>
 <section class="band"><div class="in"><h2>Already picked</h2><p>Tap to hear any of them again. Level up, the main button and new blueprint keep today's sounds.</p>
 <div id="done"></div>
@@ -87,22 +88,9 @@ const COMBAT={
 'swing-shield':['Shield: shove','',-20],'hit-shield':['Shield: landing','New',-13],
 'hit-fire':['Fire spell: landing','New. The casting sounds stay',-13],'hit-frost':['Frost spell: landing','New',-14],'hit-storm':['Storm spell: landing','New',-14],'hit-dark':['Dark spell: landing','New',-13],'hit-spirit':['Spirit spell: landing','New',-14],
 'stun':['Stunned','Today is a cartoon dizzy sound',-17],'poison':['Poisoned','Today is cartoon bubbles',-18]};
-const ASKED={
-'week-end':['End the week','A gong, a clock, or both',-15],
-'hire':['Hire someone','Today the main button',-17],
-'captive':['Take a captive into the pens','Today the main button',-18],
-'thrall':['Make a captive a thrall','Today a plain click',-17],
-'winover':['Win a captive over','They join as a merc. Today a plain click',-17]};
-const FOUND={
-'starup':["Raise a skill's star",'A big, lasting purchase. Today a plain click',-16],
-'loss':['Someone dies or leaves','Today the general notice',-16],
-'badnews':['Bad news','A good runs short, someone is hurt. Today the general notice',-19],
-'deliver':['Deliver a side quest','Today the main button',-18],
-'poster':['Pick a quest from the board','Today a plain click',-20],
-'paper':["The week's paper opens",'Today the sound every panel makes',-20]};
-const UI={...ASKED,...FOUND};
-const DONE=[['Rarity, box finds and quest loot',null],['Prestige rung reached','prestige','A',-13],['Back and cancel','back','A',-23],['Take someone off','unassign','C',-22],['Join the quest squad','squad','D',-20],['Start a building or upgrade','build','A',-19],['Decline or dismiss','decline','D',-21],['Paying gold','spend','B',-22],['Put someone on a job','assign','B',-21],['Give a relic','relic','C',-19]];
-const RAR=['Common','Uncommon','Rare','Epic','Legendary','Mythic'],RDB=[-19,-18,-16.5,-15,-13.5,-12.5];
+const UI={'back':['Back and cancel','',-19.5],'deliver':['Deliver a side quest','Today the main button',-18]};
+const DONE=[['Rarity, box finds and quest loot',null],['Prestige rung reached','prestige','A',-13],['Take someone off','unassign','C',-22],['Join the quest squad','squad','D',-20],['Start a building or upgrade','build','A',-19],['Decline or dismiss','decline','D',-21],['Paying gold','spend','B',-22],['Put someone on a job','assign','B',-21],['Give a relic','relic','C',-19],['End the week','week-end','E',-15],['Hire someone','hire','D',-17],['Take a captive into the pens','captive','D',-18],['Make a captive a thrall','thrall','D',-17],['Win a captive over','winover','D',-17],["Raise a skill's star",'starup','D',-16],['Someone leaves','loss','C',-16],['Bad news','badnews','B',-19],['Pick a quest from the board','poster','A',-20],["The week's paper opens",'paper','B',-14]];
+const RAR=['Common','Uncommon','Rare','Epic','Legendary','Mythic'],RDB=[-26,-24,-16.5,-15,-13.5,-12.5];
 const ALL={...COMBAT,...UI};
 const W=[['blade','Sword'],['haft','Axe or hammer'],['point','Spear'],['unarmed','Fists'],['natural','Teeth and claws'],['flexible','Whip'],['bow','Bow'],['gun','Gun'],['shield','Shield'],['fire','Fire spell'],['frost','Frost spell'],['storm','Storm spell'],['dark','Dark spell'],['spirit','Spirit spell']];
 const T=[['flesh','Flesh'],['bone','Bone'],['stone','Stone'],['jelly','Slime'],['wood','Wood'],['metal','Blocked by a shield']];
@@ -112,7 +100,7 @@ const $=i=>document.getElementById(i),name=(l,k)=>l.find(x=>x[0]===k)[1],gain=d=
 const by={};for(const c of CLIPS)(by[c.slot]??={})[c.letter]=c;
 const letters=s=>Object.keys(by[s]).sort((a,b)=>(b==='Now')-(a==='Now')||a.localeCompare(b));
 const pick={};for(const s in COMBAT)pick[s]='A';
-try{const o=JSON.parse(localStorage.getItem('airaider-sound-picks-4')||'{}');for(const s in o)if(s in ALL&&(o[s]==='None'||by[s][o[s]]))pick[s]=o[s]}catch{}
+try{const o=JSON.parse(localStorage.getItem('airaider-sound-picks-6')||'{}');for(const s in o)if(s in ALL&&(o[s]==='None'||by[s][o[s]]))pick[s]=o[s]}catch{}
 let sel={w:'blade',t:'flesh',s:'medium'},ctx,master,live=[],timers=[],vol=.6;
 async function on(){
   if(!ctx){ctx=new (window.AudioContext||window.webkitAudioContext)();const k=ctx.createDynamicsCompressor();k.threshold.value=-12;k.knee.value=12;k.ratio.value=3;master=ctx.createGain();master.gain.value=vol;master.connect(k).connect(ctx.destination)}
@@ -162,12 +150,14 @@ function lanes(){draw('snow',blow(sel.w,sel.t,sel.s,false));draw('snew',blow(sel
 function rows(id,set){
   $(id).innerHTML=Object.entries(set).map(([s,[t,d]])=>`<div class="row"><div><h3>${t}</h3>${d?`<p>${d}</p>`:''}</div><div class="chips" role="group" aria-label="${t}">${letters(s).map(l=>`<button type="button" data-s="${s}" data-l="${l}" aria-pressed="${pick[s]===l}"><b>${l==='Now'?'Today':l}</b>${l==='Now'?'':by[s][l].note}</button>`).join('')}<button type="button" class="no" data-s="${s}" data-l="None" aria-pressed="${pick[s]==='None'}">None fits</button></div></div>`).join('');
 }
+function backs(){$('backs').innerHTML=`<div class="pairs">${letters('back').filter(l=>l!=='Now').map(l=>`<div class="pair" role="group" aria-label="Pair ${l}"><p><b>${l}</b> ${by.back[l].note}</p><div class="chips"><button type="button" data-std>Button</button><button type="button" data-back="${l}" aria-pressed="${pick.back===l}">← Back</button></div></div>`).join('')}</div><div class="chips"><button type="button" class="no" data-back="None" aria-pressed="${pick.back==='None'}">None fits</button></div>`}
+$('backs').addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const l=b.dataset.back;if(l){pick.back=l;for(const x of $('backs').querySelectorAll('[data-back]'))x.setAttribute('aria-pressed',x===b);out()}await on();if(l!=='None')playAll([l?{c:by.back[l],t:0,v:gain(-19.5)}:{c:by.back.Now,t:0,v:by.back.Now.vol}])});
 const said=p=>!p?'not picked yet':p==='Now'?'Today':p==='None'?'none fits':p;
-function out(){$('outui').value=Object.entries(UI).map(([s,[t]])=>`${t}: ${said(pick[s])}`).join('\n');$('out').value=Object.entries(COMBAT).map(([s,[t]])=>`${t}: ${pick[s]==='Now'?'Today':pick[s]}`).join('\n');try{localStorage.setItem('airaider-sound-picks-4',JSON.stringify(pick))}catch{}}
+function out(){$('outui').value=Object.entries(UI).map(([s,[t]])=>`${t}: ${said(pick[s])}`).join('\n');$('out').value=Object.entries(COMBAT).map(([s,[t]])=>`${t}: ${pick[s]==='Now'?'Today':pick[s]}`).join('\n');try{localStorage.setItem('airaider-sound-picks-6',JSON.stringify(pick))}catch{}}
 const one=async proposed=>{stop();await on();playAll(blow(sel.w,sel.t,sel.s,proposed))};
 const whole=async proposed=>{stop();await on();FIGHT.forEach((f,i)=>timers.push(setTimeout(()=>{$('say').textContent=`${proposed?'Proposed':'Today'}: ${name(W,f[0])} on ${name(T,f[1]).toLowerCase()}, ${name(S,f[2]).toLowerCase()}`;playAll(blow(...f,proposed))},i*1250)));timers.push(setTimeout(()=>$('say').textContent='',FIGHT.length*1250+600))};
 $('fight').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(!b)return;sel[b.dataset.k]=b.dataset.v;for(const x of b.parentNode.children)x.setAttribute('aria-pressed',x===b);lanes();one(true)});
-for(const m of [$('combatmain'),$('open'),$('found')])m.addEventListener('click',async e=>{const b=e.target.closest('[data-s]');if(!b)return;const {s,l}=b.dataset;pick[s]=l;for(const x of b.parentNode.children)x.setAttribute('aria-pressed',x===b);out();lanes();stop();if(l==='None')return;await on();playAll([{c:by[s][l],t:0,v:l==='Now'?by[s].Now.vol:gain(ALL[s][2])}])});
+for(const m of [$('combatmain'),$('open')])m.addEventListener('click',async e=>{const b=e.target.closest('[data-s]');if(!b)return;const {s,l}=b.dataset;pick[s]=l;for(const x of b.parentNode.children)x.setAttribute('aria-pressed',x===b);out();lanes();stop();if(l==='None')return;await on();playAll([{c:by[s][l],t:0,v:l==='Now'?by[s].Now.vol:gain(ALL[s][2])}])});
 $('pnow').onclick=()=>one(false);$('pnew').onclick=()=>one(true);$('fnow').onclick=()=>whole(false);$('fnew').onclick=()=>whole(true);$('stop').onclick=stop;
 $('vol').oninput=e=>{vol=(e.target.value/100)**2*1.7;if(master)master.gain.value=vol};
 for(const c of document.querySelectorAll('.copy'))c.onclick=async()=>{const t=$(c.dataset.out);try{await navigator.clipboard.writeText(t.value);c.textContent='Copied'}catch{t.select();c.textContent='Select the text and copy it'}setTimeout(()=>c.textContent='Copy my picks',2000)};
@@ -183,7 +173,7 @@ for(const b of document.querySelectorAll('[data-box]'))b.onclick=async()=>{stop(
 for(const b of document.querySelectorAll('.stopb'))b.onclick=()=>{stop();$('boxsay').textContent=''};
 const tab=w=>{stop();for(const t of ['ui','fight']){$('t-'+t).setAttribute('aria-selected',t===w);$('p-'+t).hidden=t!==w}if(w==='fight')lanes()};
 $('t-ui').onclick=()=>tab('ui');$('t-fight').onclick=()=>tab('fight');
-show();rows('combat',COMBAT);rows('open',ASKED);rows('found',FOUND);out();
+show();rows('combat',COMBAT);rows('open',{deliver:UI.deliver});backs();out();
 window.__bench={blow,W,T,S,by,on,buf,live:()=>live.length};
 }
 </script></body></html>

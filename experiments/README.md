@@ -493,4 +493,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0612](E-0612-fort-raid-concept-art-a-quest-fight-in-a-hold-room-cross-che/) | Fort raid concept art: a quest fight in a hold room, cross-checked with the fort concept | lab | done | works: the raid in the Smithy, only the room's own layers shown, accepted (pt 1977); docs/img/concept-art/quest/fort/fort-raid-smithy.jpg | 2026-12-22 |
 | [E-0613](E-0613-splash-and-faces-demo-ten-mercs-from-the-final-table/) | Splash and faces demo, ten mercs from the final table | lab | done | Yes, after two changes: workers in big movement do the trade itself, and most faces turn to the viewer ("yup a lot better"). The method goes to the wolfkin men. | 2026-12-22 |
 | [E-0614](E-0614-splash-and-faces-for-the-201-wolfkin-men-mercs-the-pilot-tab/) | Splash and faces for the 201 wolfkin men mercs, the pilot table | lab | running |  | 2026-12-22 |
+| [E-0615](E-0615-screen-concept-art-the-newspaper-and-quest-selection-and-ass/) | Screen concept art: the newspaper and quest selection and assignment | lab | running |  | 2026-12-22 |
 <!-- index:end -->

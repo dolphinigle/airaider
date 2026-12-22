@@ -7,6 +7,7 @@ import { busOf, eventsOf, fileOf, isLoop, loopParams, MUFFLE, OPEN_HZ, pickIn, s
 import { ambOf, wxOf, HIT_SOUND, LOOT_SOUND } from '../src/web/stage/sound';
 import { LOCATIONS } from '../src/engine/data/locations';
 import { isBack } from '../src/web/sound';
+import { newsSound } from '../src/web/news';
 import { dropSound } from '../src/web/tray/drag';
 
 const X = join(__dirname, '..', '..', 'experiments'), E = join(X, 'E-0405-sound-set-for-the-quest-presentation-and-the-ui');
@@ -41,9 +42,9 @@ describe('the sound table', () => {
     expect(busOf('fire')).toBe('ambience');
     expect(busOf('hit-flesh')).toBe('effects');
   });
-  it('has a tune for each rarity word, each louder than the last', () => {
+  it('has a sound for each rarity word, each louder than the last, a tune from Rare up', () => {
     expect(LOOT_SOUND.length).toBe(6);
-    LOOT_SOUND.forEach((n, i) => { expect(SOUNDS[n]!.tune).toBe(true); if (i) expect(SOUNDS[n]!.volume[0]).toBeGreaterThan(SOUNDS[LOOT_SOUND[i - 1]!]!.volume[0]); });
+    LOOT_SOUND.forEach((n, i) => { expect(!!SOUNDS[n]!.tune).toBe(i >= 2); if (i) expect(SOUNDS[n]!.volume[0]).toBeGreaterThan(SOUNDS[LOOT_SOUND[i - 1]!]!.volume[0]); });
   });
   it('has a take for every hit material the stage names', () => {
     for (const n of Object.values(HIT_SOUND)) expect(SOUNDS[n]).toBeTruthy();
@@ -99,6 +100,17 @@ describe('which sound a press or a drop makes', () => {
     expect(dropSound(c({ t: 'unassign' }))).toBe('unassign');
     expect(dropSound(c({ t: 'unassign' }, { t: 'assign' }))).toBe('assign');
     expect(dropSound([])).toBe('drop');
+  });
+});
+
+describe('the week report\'s news', () => {
+  const g = (...es: [string, string?, number?][]) => ({ report: { week: 5 }, chronicle: es.map(([kind, ref, week]) => ({ kind, week: week ?? 5, people: [], rarity: 0, ...(ref ? { about: { ref } } : {}) })) }) as unknown as Parameters<typeof newsSound>[0];
+  it('sounds the gravest thing of its week, and nothing the player did themselves', () => {
+    expect(newsSound(g(['enthralled']))).toBe('thrall');
+    expect(newsSound(g(['enthralled'], ['joined', 'pens']))).toBe('win-over');
+    expect(newsSound(g(['joined', 'pens'], ['left', 'hunger']))).toBe('farewell');
+    expect(newsSound(g(['escaped', 'escaped']))).toBe('farewell');
+    expect(newsSound(g(['left', 'dismissed'], ['joined', 'quest'], ['enthralled', undefined, 4]))).toBe(null);
   });
 });
 

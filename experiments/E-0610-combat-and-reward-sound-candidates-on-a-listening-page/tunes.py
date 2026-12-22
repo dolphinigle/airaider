@@ -80,8 +80,8 @@ class Tune:
         n = 1 << int(np.ceil(np.log2(N + L))); wet = np.fft.irfft(np.fft.rfft(y, n, axis=0) * np.fft.rfft(ir, n, axis=0), n, axis=0)[:N]
         y = y + wet * .3; k = int(end * SR); y = y[:k]; q = int(min(.6, end * .4) * SR); y[-q:] *= (np.linspace(1, 0, q)**1.5)[:, None]; return y
 def ladder_harp():
-    a = Tune().p('harp', 0, ['A4', 'D5'], .12)
-    b = Tune().p('harp', 0, ['A4', 'D5', 'F#5'], .11).p('harp', .22, 'D4', v=.6).p('glock', .22, 'F#6', v=.6)
+    a = Tune().p('harp', 0, 'D4')  # point 1980: under Rare a find is a small thing: one soft note, then two; the call starts at Rare
+    b = Tune().p('harp', 0, ['A3', 'D4'], .11)
     c = Tune().p('harp', 0, ['A4', 'D5', 'F#5', 'A5', 'D6'], .09).p('harp', .36, 'D3 A3 D4', v=.7).p('glock', .36, 'D6', v=.8).p('vln', .3, 'D4 F#4 A4', .8, .45)
     d = Tune().p('harp', 0, 'G3 D4 G4 B4', roll=.05, v=.8).p('harp', .5, 'A3 E4 A4 C#5', roll=.05, v=.85).p('harp', 1, 'D3 A3 D4 F#4 A4 D5 F#5', roll=.045)
     d.p('fl', 0, 'B5', .45, .8).p('fl', .5, 'C#6', .45, .85).p('fl', 1, 'D6', 1, .9).p('glock', 0, 'B5', v=.6).p('glock', .5, 'C#6', v=.6).p('glock', 1, 'D6 F#6', v=.8, roll=.06)
@@ -97,7 +97,7 @@ def ladder_harp():
     u = t + 1.05
     for i, (dt, ch, bass, l) in enumerate(((0, 'G4 B4 D5', 'G2', .42), (.44, 'A4 C#5 E5', 'A2', .42), (.88, 'A4 D5 F#5 A5', 'D3', 1.8))): f.p('vln', u + dt, ch, l, .7).p('vc', u + dt, bass, l, .85).p('horn', u + dt, ch.split()[0], l, .7).p('tpt', u + dt, ch.split()[2 if i < 2 else 1], l, .45).p('harp', u + dt, ch + ' ' + 'D6', roll=.04, v=.9)
     f.p('glock', u, ['B5', 'D6', 'C#6', 'E6'], .22, .7).p('glock', u + .88, 'F#6 A6 D7', roll=.09, v=.8).p('fl', u, ['B5', 'C#6'], .44, .9).p('fl', u + .88, 'D6', 1.6, 1).h('swell', u + .88, .9).h('cym', u + .88, .55).h('belltree', u + 1.1, .32)
-    return [(a, .9), (b, 1.1), (c, 1.7), (d, 2.7), (e, 3.7), (f, 5.4)]
+    return [(a, .6), (b, .7), (c, 1.7), (d, 2.7), (e, 3.7), (f, 5.4)]
 def ladder_brass():
     q = .115
     a = Tune().p('horns', 0, ['A3', 'D4'], .13, .9).p('vcp', .13, 'D3', v=.7)
