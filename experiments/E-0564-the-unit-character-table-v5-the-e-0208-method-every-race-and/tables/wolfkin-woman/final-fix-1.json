@@ -1,0 +1,93 @@
+[
+ {
+  "id": "intimidation-1",
+  "why": [
+   "Kit hangs the net \"at her belt\", but the outfit has no belt, only a cuirass and a wrap skirt knotted at the hip."
+  ],
+  "changed": {
+   "kit": [
+    "a worn iron arena trident with a leather-wrapped shaft and a weighted fighter's net at her belt",
+    "a worn iron arena trident with a leather-wrapped shaft and a weighted fighter's net hung at her hip on a cord"
+   ]
+  }
+ },
+ {
+  "id": "polearm-4",
+  "why": [
+   "Body text says \"defined bare arms\", but the outfit has banded steel sleeves and gauntlets, with only her face and throat showing.",
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {
+   "bodyText": [
+    "toned, hard muscle, firm shoulders, defined bare arms and strong thighs, dark brown skin, a short-furred black wolf tail",
+    "toned, hard muscle, firm shoulders, defined arms and strong thighs, dark brown skin, a short-furred black wolf tail"
+   ]
+  }
+ },
+ {
+  "id": "draconic-2",
+  "why": [
+   "Kit gives her bare fists, but the outfit puts bronze-brown leather fingerless gloves on her hands."
+  ],
+  "changed": {
+   "kit": [
+    "bare fists wreathed in golden dragon fire; a stocky, translucent golden dragon spirit the size of a large hound, with curled horns and hot glowing breath",
+    "gloved fists wreathed in golden dragon fire; a stocky, translucent golden dragon spirit the size of a large hound, with curled horns and hot glowing breath"
+   ]
+  }
+ },
+ {
+  "id": "thrall-roguery-1",
+  "why": [
+   "She wears a feather-edged violet shrug, a garment that covers the shoulders, yet the same outfit says her shoulders are bare."
+  ],
+  "changed": {
+   "bodyText": [
+    "an hourglass figure with a full bust, a clear waist and round hips; rosy ivory skin on bare shoulders and long legs; a fluffy pink-white wolf tail",
+    "an hourglass figure with a full bust, a clear waist and round hips; rosy ivory skin on shoulders and long legs; a fluffy pink-white wolf tail"
+   ],
+   "clothes": [
+    "a faded flamingo-pink satin bustier with worn pearl piping and a large drooping bow at the back, short ruffled pearl-white tap shorts with a frayed hem, a small faded violet shrug edged with thinning feathers, scuffed pink heeled slippers; shoulders and legs bare",
+    "a faded flamingo-pink satin bustier with worn pearl piping and a large drooping bow at the back, short ruffled pearl-white tap shorts with a frayed hem, a small faded violet shrug edged with thinning feathers, scuffed pink heeled slippers; legs bare"
+   ]
+  }
+ },
+ {
+  "id": "thrall-animal-handling-3",
+  "why": [
+   "The subtype calls the riding bodice laced, but the clothes text says it is buttoned right up to the throat, with no lacing."
+  ],
+  "changed": {
+   "clothingSubtype": [
+    "laced hide riding bodice with fitted breeches",
+    "buttoned hide riding bodice with fitted breeches"
+   ]
+  }
+ },
+ {
+  "id": "mining-5",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {}
+ },
+ {
+  "id": "spirit-nature-4",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {}
+ },
+ {
+  "id": "thrall-intimidation-2",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {
+   "bodyText": [
+    "a big, strong figure with broad shoulders, a very full bust, wide hips and soft strong thighs, olive skin on the bare arms and throat; a thick russet wolf tail with a black saddle along its top",
+    "a big, strong figure with broad shoulders, a very full bust, wide hips and soft strong thighs, olive skin on the bare forearms and throat; a thick russet wolf tail with a black saddle along its top"
+   ]
+  }
+ }
+]

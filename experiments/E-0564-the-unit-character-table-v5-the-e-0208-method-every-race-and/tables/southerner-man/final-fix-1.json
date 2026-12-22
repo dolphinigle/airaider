@@ -1,0 +1,135 @@
+[
+ {
+  "id": "mining-2",
+  "why": [
+   "Sulphur yellow leads the palette, but the clothes are only ash-grey and brown; yellow appears only as skin dust and in the basket."
+  ],
+  "changed": {
+   "clothes": [
+    "a loose ash-grey linen shirt hanging fully open and knotted at the waist behind, bare chest, dusty volcanic-brown work trousers, worn leather boots",
+    "a loose sulphur-yellow linen shirt hanging fully open and knotted at the waist behind, bare chest, dusty volcanic-brown work trousers, worn ash-grey leather boots"
+   ]
+  }
+ },
+ {
+  "id": "mining-3",
+  "why": [
+   "Salt pink leads the palette, but no garment is pink; the clothes are only dune and brick red."
+  ],
+  "changed": {
+   "clothes": [
+    "a tight short-sleeved dune-sand wool undershirt straining over his chest and belly, a broad brick-red waist wrap tucked flat with nothing hanging from it, fitted dune-tan wool trousers, low boots",
+    "a tight short-sleeved salt-pink wool undershirt straining over his chest and belly, a broad brick-red waist wrap tucked flat with nothing hanging from it, fitted dune-tan wool trousers, low boots"
+   ]
+  }
+ },
+ {
+  "id": "lore-3",
+  "why": [
+   "Only palm green is worn; coconut milk and guava are both missing, and the trousers are an off-palette tan."
+  ],
+  "changed": {
+   "lowerGarment": [
+    "snug tan cotton trousers",
+    "snug coconut-milk white cotton trousers"
+   ],
+   "clothes": [
+    "woven palm-green pandanus wrap-shirt tied loosely high on the chest, round brown belly showing, snug tan cotton trousers, plain belt with nothing hanging from it",
+    "woven palm-green pandanus wrap-shirt tied loosely high on the chest, round brown belly showing, snug coconut-milk white cotton trousers, plain guava-pink belt with nothing hanging from it"
+   ]
+  }
+ },
+ {
+  "id": "two-handed-heavy-4",
+  "why": [
+   "Body text shows a bare shoulder and half-bare chest, but the brigandine coat is buckled shut over his chest with steel shoulder guards.",
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {
+   "bodyText": [
+    "tall sculpted bara build, broad brown shoulder and half-bare chest, heavy arms",
+    "tall sculpted bara build, broad shoulders and a huge chest, heavy arms"
+   ]
+  }
+ },
+ {
+  "id": "weapon-and-shield-1",
+  "why": [
+   "Body text gives a bare, oiled chest and arms, but the full plate covers him from neck to foot, including plated arms.",
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {
+   "bodyText": [
+    "tall sculpted hunk build, broad shoulders and defined abs, bare light olive chest and arms with an oiled sheen",
+    "tall sculpted hunk build, broad shoulders and defined abs, light olive skin, strong chest and arms"
+   ]
+  }
+ },
+ {
+  "id": "dark-4",
+  "why": [
+   "Body text shows warm brown hands, but the outfit and kit put white gloves on them."
+  ],
+  "changed": {
+   "bodyText": [
+    "trim mature build, upright and broad-shouldered, warm brown hands and throat",
+    "trim mature build, upright and broad-shouldered, warm brown skin"
+   ]
+  }
+ },
+ {
+  "id": "thrall-tailoring-2",
+  "why": [
+   "The face text gives an indigo-stained mask, while the clothes give the same mask as plain undyed cloth."
+  ],
+  "changed": {
+   "face": [
+    "a Desert face, fair skin, a plain indigo-stained cloth mask over his nose and mouth, long black hair tied back at the nape, dark almond eyes lined by heavy black lashes, sharp straight brows, a narrow high-bridged nose under the cloth",
+    "a Desert face, fair skin, a plain undyed cloth mask over his nose and mouth, long black hair tied back at the nape, dark almond eyes lined by heavy black lashes, sharp straight brows, a narrow high-bridged nose under the cloth"
+   ]
+  }
+ },
+ {
+  "id": "thrall-survival-3",
+  "why": [
+   "Kit puts a skinning knife on the belt, but the clothes give a plain cord belt with nothing hanging from it."
+  ],
+  "changed": {
+   "kit": [
+    "a hide game bag stuffed full, a horn-handled skinning knife on the belt",
+    "a hide game bag stuffed full, a horn-handled skinning knife at the hip on a cord"
+   ]
+  }
+ },
+ {
+  "id": "thrall-roguery-2",
+  "why": [
+   "A beach resort's pool attendant is a modern holiday job, absurd in a fantasy world; an island bathhouse or chief's bathing pool would fit."
+  ],
+  "changed": {
+   "before": [
+    "A beach resort's pool and bath attendant",
+    "An island chief's bathing-pool attendant"
+   ]
+  }
+ },
+ {
+  "id": "thrall-alchemy-3",
+  "why": [
+   "\"Swim trunks\" are modern swimwear, so an artist would draw beach shorts; a short cloth wrap or plain cloth trunks would fit."
+  ],
+  "changed": {
+   "clothes": [
+    "faded turquoise swim trunks worn thin at the hems, a frayed belt of strung white shells, chest and legs bare",
+    "faded turquoise cloth trunks worn thin at the hems, a frayed belt of strung white shells, chest and legs bare"
+   ]
+  }
+ },
+ {
+  "id": "survival-4",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {}
+ }
+]

@@ -1,0 +1,148 @@
+[
+ {
+  "id": "smithing-2",
+  "why": [
+   "Brass yellow leads the palette, but the clothes show it only on a belt buckle; the metal accents are copper, which is not in the palette."
+  ],
+  "changed": {
+   "clothes": [
+    "coral-pink halter crop top studded with small copper rivets, short slate-blue wrap skirt over shorts, a brass-buckled pouch belt, stacks of copper bangles on both wrists",
+    "coral-pink halter crop top studded with small brass rivets, short slate-blue wrap skirt over brass-yellow shorts, a brass-buckled pouch belt, stacks of brass bangles on both wrists"
+   ]
+  }
+ },
+ {
+  "id": "two-handed-heavy-4",
+  "why": [
+   "Body text shows bare arms and midriff, but she wears closed full plate with jointed belly plates, full plate arms and gauntlets."
+  ],
+  "changed": {
+   "bodyText": [
+    "a very full bust, wide hips, soft strong thighs, fair warm arms and midriff",
+    "a very full bust, wide hips, soft strong thighs, fair warm skin"
+   ]
+  }
+ },
+ {
+  "id": "fire-2",
+  "why": [
+   "Body text shows a bare midriff, but the one-piece gown's fitted bodice and wide brocade waistband cover it."
+  ],
+  "changed": {
+   "bodyText": [
+    "a very full bust, wide hips, soft strong thighs; warm tanned midriff, arms and back",
+    "a very full bust, wide hips, soft strong thighs; warm tanned arms"
+   ]
+  }
+ },
+ {
+  "id": "draconic-3",
+  "why": [
+   "The twist calls her dragon spirit azure, but the kit makes the same dragon emerald, so an artist cannot tell which colour to paint."
+  ],
+  "changed": {
+   "twist": [
+    "A cool Indian court astrologer who reads the stars beside her azure dragon spirit.",
+    "A cool Indian court astrologer who reads the stars beside her emerald dragon spirit."
+   ]
+  }
+ },
+ {
+  "id": "thrall-roguery-4",
+  "why": [
+   "Body text shows a bare midriff and back, but the knee-length kameez, slit only at the sides, covers the belly."
+  ],
+  "changed": {
+   "bodyText": [
+    "tall and willowy, long legs, a narrow waist, light muscle; fair bare back and midriff",
+    "tall and willowy, long legs, a narrow waist, light muscle; fair skin"
+   ]
+  }
+ },
+ {
+  "id": "thrall-ranged-1",
+  "why": [
+   "Expression gives a faint closed smile, while the face text says full unsmiling lips; the mouth cannot be both."
+  ],
+  "changed": {
+   "face": [
+    "a Desert face, smooth warm brown skin, long straight black hair falling loose past the shoulders, kohl-dark lashes around half-lidded amber eyes, a fine high-bridged nose, high sharp cheekbones, full unsmiling lips",
+    "a Desert face, smooth warm brown skin, long straight black hair falling loose past the shoulders, kohl-dark lashes around half-lidded amber eyes, a fine high-bridged nose, high sharp cheekbones, full lips"
+   ]
+  }
+ },
+ {
+  "id": "intimidation-2",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {}
+ },
+ {
+  "id": "two-handed-heavy-2",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {
+   "bodyText": [
+    "an hourglass figure, a full bust, a clear waist, round hips; warm tanned bare shoulders and arms, tanned skin showing at the laced sides",
+    "an hourglass figure, a full bust, a clear waist, round hips; warm tanned bare shoulders and upper arms"
+   ]
+  }
+ },
+ {
+  "id": "polearm-4",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {
+   "bodyText": [
+    "a very full bust, wide hips, soft strong thighs, deep brown skin on her bare shoulder and arms",
+    "a very full bust, wide hips, soft strong thighs, deep brown skin on her bare arms"
+   ]
+  }
+ },
+ {
+  "id": "lightning-3",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {}
+ },
+ {
+  "id": "holy-4",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {
+   "bodyText": [
+    "toned, sporty muscle, firm shoulders, strong thighs, bare deep brown arms",
+    "toned, sporty muscle, firm shoulders, strong thighs, bare deep brown upper arms"
+   ]
+  }
+ },
+ {
+  "id": "animal-companion-4",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {
+   "bodyText": [
+    "an hourglass figure, a full bust, a clear waist, round hips, golden-tanned bare arms and collarbones",
+    "an hourglass figure, a full bust, a clear waist, round hips, golden-tanned skin"
+   ]
+  }
+ },
+ {
+  "id": "thrall-magic-3",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {
+   "bodyText": [
+    "a very full bust, wide hips, soft strong thighs, a bare deep brown back and shoulders",
+    "a very full bust, wide hips, soft strong thighs, bare deep brown arms"
+   ]
+  }
+ }
+]

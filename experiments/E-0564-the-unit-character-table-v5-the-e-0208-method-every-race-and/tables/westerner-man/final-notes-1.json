@@ -1,0 +1,66 @@
+[
+ {
+  "id": "athletics-5",
+  "what": "contradiction",
+  "fields": [
+   "bodyText"
+  ],
+  "why": "Body text says bare upper arms, but the outfit is a long-sleeved ribbed top drawn skintight over the shoulders and arms."
+ },
+ {
+  "id": "artistry-2",
+  "what": "contradiction",
+  "fields": [
+   "kit"
+  ],
+  "why": "Spare masks hang from his belt, but the outfit has no belt, only high-waisted breeches, shirt and cloak."
+ },
+ {
+  "id": "leadership-4",
+  "what": "rule",
+  "fields": [
+   "clothes"
+  ],
+  "why": "\"Running shoes\" are modern footwear; an artist would draw sneakers under the breeches and stockings. Plain low leather shoes would fit."
+ },
+ {
+  "id": "two-handed-graceful-1",
+  "what": "contradiction",
+  "fields": [
+   "bodyText"
+  ],
+  "why": "Body text shows fair skin on bare upper arms, but the outfit covers the arms with black cloth sleeves set with iron strips."
+ },
+ {
+  "id": "thrall-intimidation-4",
+  "what": "contradiction",
+  "fields": [
+   "keepsake"
+  ],
+  "why": "The cufflink sits on \"his one whole cuff\", but he wears full plate over a padded sleeve; the outfit has no shirt or cuffs."
+ },
+ {
+  "id": "thrall-intimidation-4",
+  "what": "rule",
+  "fields": [
+   "restraint"
+  ],
+  "why": "The barred iron muzzle hanging below the collar is gag gear, even when worn loose."
+ },
+ {
+  "id": "thrall-doctor-4",
+  "what": "rule",
+  "fields": [
+   "restraint"
+  ],
+  "why": "A pulled-down cloth gag hangs round his neck; gags are not allowed."
+ },
+ {
+  "id": "thrall-ranged-2",
+  "what": "contradiction",
+  "fields": [
+   "kit"
+  ],
+  "why": "The powder horn hangs \"at the belt\", but the outfit of coat, neckcloth, trousers and shoes has no belt."
+ }
+]

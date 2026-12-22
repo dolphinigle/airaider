@@ -50,6 +50,11 @@ for g in ('man', 'woman'):  # every table: a line each, its outfits in data/TABL
         t = f'{r}-{g}'; d = page(t, f'{NM[r]} {"men" if g == "man" else "women"}', [], ''); json.dump({'wolf': d['wolf'], 'chg': d['chg']}, open(f'{out}/data/{t}.json', 'w'), ensure_ascii=False)
         m, h = d['wolf'][0][1], d['wolf'][1][1]; nm = int(re.search(r'\d+', d['wolf'][0][0]).group()); data['all'].append([t, d['title'], m[0][1], m[0][2], m[1][2], m[2][2], round(100 * m[0][2] / nm), h[0][1], h[0][2], len(d['chg'])])
 for g in ('man', 'woman'): L = [x for x in data['all'] if x[0].endswith('-' + g)]; print(g, 'mercs', sum(x[2] for x in L), '->', sum(x[3] for x in L), '| thralls', sum(x[7] for x in L), '->', sum(x[8] for x in L), '| outfits', sum(x[9] for x in L))
+# the final table: every look, a file a table
+for t in [f'{r}-{g}' for r in NM for g in ('man', 'woman')]:
+    G = {}
+    for x in load(f'{H}/tables/{t}', 'rows').values(): G.setdefault((x['kind'], x['job'].split(' (')[0]), []).append({'n': x['name'], 't': x['twist'], 'a': x['archetypeFamily'], 'd': x.get('disposition', ''), 'b': x['body'], 'h': x['heightCm'], 'f': name(x['clothingFamily'] or 'rags').capitalize(), 's': x['clothingSubtype'] or x.get('ragsCut', ''), 'c': x['clothes'], 'p': x['palette'], 'k': x['kit'], 'r': x.get('restraint', ''), 'm': x['mark'] or '', 'w': x['face']})
+    json.dump([[k[0], k[1], v] for k, v in sorted(G.items(), key=lambda y: y[0])], open(f'{out}/data/full-{t}.json', 'w'), ensure_ascii=False, separators=(',', ':'))
 # the random sample (demo_pick.py): a merc from every table, then the thralls; notes in demo24-checks.json
 S = json.load(open(H + '/demo24.json')); DC = json.load(open(H + '/demo24-checks.json')) if os.path.exists(H + '/demo24-checks.json') else {}; data['demo'] = {'merc': [], 'thrall': []}
 for t in [f'{r}-{g}' for r in NM for g in ('man', 'woman')]:

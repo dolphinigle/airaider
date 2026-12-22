@@ -1,0 +1,42 @@
+[
+ {
+  "id": "intimidation-1",
+  "what": "contradiction",
+  "fields": [
+   "kit"
+  ],
+  "why": "Kit hangs the net \"at her belt\", but the outfit has no belt, only a cuirass and a wrap skirt knotted at the hip."
+ },
+ {
+  "id": "polearm-4",
+  "what": "contradiction",
+  "fields": [
+   "bodyText"
+  ],
+  "why": "Body text says \"defined bare arms\", but the outfit has banded steel sleeves and gauntlets, with only her face and throat showing."
+ },
+ {
+  "id": "draconic-2",
+  "what": "contradiction",
+  "fields": [
+   "kit"
+  ],
+  "why": "Kit gives her bare fists, but the outfit puts bronze-brown leather fingerless gloves on her hands."
+ },
+ {
+  "id": "thrall-roguery-1",
+  "what": "contradiction",
+  "fields": [
+   "clothes"
+  ],
+  "why": "She wears a feather-edged violet shrug, a garment that covers the shoulders, yet the same outfit says her shoulders are bare."
+ },
+ {
+  "id": "thrall-animal-handling-3",
+  "what": "contradiction",
+  "fields": [
+   "clothingSubtype"
+  ],
+  "why": "The subtype calls the riding bodice laced, but the clothes text says it is buttoned right up to the throat, with no lacing."
+ }
+]

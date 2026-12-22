@@ -1,0 +1,74 @@
+[
+ {
+  "id": "crossbow-2",
+  "what": "contradiction",
+  "fields": [
+   "kit"
+  ],
+  "why": "Kit puts spare bolts in \"the crossed belts\", but the outfit has no crossed belts, only level bolt loops stitched across the jerkin's chest."
+ },
+ {
+  "id": "ranged-unorthodox-2",
+  "what": "contradiction",
+  "fields": [
+   "bodyText"
+  ],
+  "why": "Body text says \"bare defined arms\", but the outfit covers the right arm with a long fitted black sleeve; only the left arm is bare."
+ },
+ {
+  "id": "blood-3",
+  "what": "contradiction",
+  "fields": [
+   "clothingSubtype"
+  ],
+  "why": "Subtype says verdigris (green) mail, but the clothes and palette make the mail midnight blue."
+ },
+ {
+  "id": "draconic-1",
+  "what": "contradiction",
+  "fields": [
+   "kit"
+  ],
+  "why": "Kit has flames around his bare claws, but the clothes cover his hands with brass-clawed gauntlets."
+ },
+ {
+  "id": "thrall-nature-4",
+  "what": "contradiction",
+  "fields": [
+   "keepsake"
+  ],
+  "why": "The pin holds a mantle at his shoulder, but the outfit has no mantle, only a hauberk with a silver plate collar."
+ },
+ {
+  "id": "thrall-mining-4",
+  "what": "rule",
+  "fields": [
+   "restraint"
+  ],
+  "why": "A hide muzzle hanging at his neck is gag gear, which is not allowed even when unfastened."
+ },
+ {
+  "id": "thrall-survival-2",
+  "what": "contradiction",
+  "fields": [
+   "restraint"
+  ],
+  "why": "Rope burns show across both forearms, but one arm still wears a long mud-brown sleeve that covers its forearm."
+ },
+ {
+  "id": "thrall-survival-2",
+  "what": "contradiction",
+  "fields": [
+   "keepsake"
+  ],
+  "why": "The compass hangs on a cord at the belt, but the outfit of brigandine and trousers has no belt."
+ },
+ {
+  "id": "thrall-magic-5",
+  "what": "contradiction",
+  "fields": [
+   "keepsake"
+  ],
+  "why": "The stove-door charm hangs on a cord at the belt, but the roomy robe and shawl have no belt."
+ }
+]

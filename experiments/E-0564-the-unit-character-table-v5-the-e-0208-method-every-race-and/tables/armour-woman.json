@@ -1,14 +1,20 @@
 [
  {
-  "id": "westerner/thrall-melee-1",
+  "id": "westerner/crossbow-4",
   "what": "repeat",
-  "like": "elf/thrall-intimidation-3",
-  "why": "Same fallen knight's dented steel full plate, one shoulder plate gone over a torn padded sleeve, gauntlet loss, rust; only embossing differs."
+  "like": "elf/crossbow-4",
+  "why": "Same knee-length gambeson strapped throat to waist, full sleeves with leather elbows, front-split skirt; only quilting and fur collar differ."
  },
  {
-  "id": "northerner/leadership-3",
+  "id": "orc/thrall-melee-3",
   "what": "repeat",
-  "like": "dragonkin/intimidation-1",
-  "why": "Same trainer's sleeveless quilted jack, broad straps down the front, padded shoulder cap, forearm wraps, short skirt, bare thighs, heavy boots."
+  "like": "easterner/thrall-spirit-3",
+  "why": "Same fallen knight's chipped enamel plate: one shoulder plate gone over a quilted sleeve, torn split cloth skirt over plated thighs."
+ },
+ {
+  "id": "northerner/animal-handling-2",
+  "what": "open",
+  "like": "",
+  "why": "Loose calf-length padded coat with pouches, neckerchief and gloves; only forearm plates, so it reads as a winter work coat."
  }
 ]

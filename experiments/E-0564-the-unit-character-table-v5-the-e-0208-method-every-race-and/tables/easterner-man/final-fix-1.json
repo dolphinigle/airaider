@@ -1,0 +1,107 @@
+[
+ {
+  "id": "polearm-2",
+  "why": [
+   "Body and mark show claw scars on a bare belly, but the armour and broad belly band cover the whole belly.",
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {
+   "bodyText": [
+    "a massive musclegut build, big muscles with a big round belly, heavy chest and thick arms; light tan skin, with old healed claw marks raked across the bare belly and bands of sky-blue paint around the upper arms",
+    "a massive musclegut build, big muscles with a big round belly, heavy chest and thick arms; light tan skin, with old healed claw marks raked across the belly and bands of sky-blue paint around the upper arms"
+   ],
+   "mark": [
+    "body scar: old healed claw marks raked across the bare belly",
+    "body scar: old healed claw marks raked across the belly"
+   ]
+  }
+ },
+ {
+  "id": "bow-2",
+  "why": [
+   "Body text says bare chest and shoulder, but the padded jack is crossed over the chest, strapped shut and has shoulder wings.",
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {
+   "bodyText": [
+    "a fit, muscular build with a firm broad chest, clear abs, round shoulders and strong legs; fair skin across the bare chest and shoulder",
+    "a fit, muscular build with a firm broad chest, clear abs, round shoulders and strong legs; fair skin across the chest and shoulder"
+   ]
+  }
+ },
+ {
+  "id": "melee-natural-or-beast-3",
+  "why": [
+   "Beast form wears an ash mantle, but the outfit has a raven-black feather-cut leather cape; ash-grey is only on sleeves and leggings."
+  ],
+  "changed": {
+   "transform": [
+    "a powerful, upright raven beast with glossy blue-black feathers, a strong dark beak, red-brown eyes, hooked talons and broad black wings folded close behind him, the ash mantle and orange cords stretched over his feathered chest",
+    "a powerful, upright raven beast with glossy blue-black feathers, a strong dark beak, red-brown eyes, hooked talons and broad black wings folded close behind him, the raven-black feather-cut leather cape and orange straps stretched over his feathered chest"
+   ]
+  }
+ },
+ {
+  "id": "fire-3",
+  "why": [
+   "Kit hangs a tinderbox on his belt, but the outfit of jacket, cape and breeches has no belt."
+  ],
+  "changed": {
+   "kit": [
+    "thin, ruler-straight streams of white-hot fire from his gloved fingertips, and a small steel tinderbox on his belt",
+    "thin, ruler-straight streams of white-hot fire from his gloved fingertips, and a small steel tinderbox hung at his hip on a cord"
+   ]
+  }
+ },
+ {
+  "id": "lightning-2",
+  "why": [
+   "Kit gives him violet gloves and a belt pouch, but the outfit has neither gloves nor belt, and the body text shows bare hands."
+  ],
+  "changed": {
+   "kit": [
+    "bright lime-white thunderbolts shaped like throwing javelins, crackling between violet-gloved fingers, and a small illustrated hero storybook in a belt pouch, its cover a plain painted lightning bolt",
+    "bright lime-white thunderbolts shaped like throwing javelins, crackling between his bare fingers, and a small illustrated hero storybook in a pouch hung at his hip on a cord, its cover a plain painted lightning bolt"
+   ]
+  }
+ },
+ {
+  "id": "thrall-nature-3",
+  "why": [
+   "Body text says skin is bare from neck to waist, but the hide cuirass covers chest and belly; only right shoulder and arms are bare.",
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {
+   "bodyText": [
+    "tall, hard-muscled hunk build, defined chest and abs, broad back, light tan skin bare from neck to waist",
+    "tall, hard-muscled hunk build, defined chest and abs, broad back, light tan skin bare at the right shoulder and both arms"
+   ]
+  }
+ },
+ {
+  "id": "thrall-alchemy-5",
+  "why": [
+   "Body text says \"huge bare arms\", but the tunic has long flared sleeves with teal cuffs; only shoulders and flanks are bare."
+  ],
+  "changed": {
+   "bodyText": [
+    "towering, heavily muscled build with a massive chest, sculpted abs and huge bare arms, smooth-toned light tan skin",
+    "towering, heavily muscled build with a massive chest, sculpted abs and huge arms, smooth-toned light tan skin"
+   ]
+  }
+ },
+ {
+  "id": "intimidation-6",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {}
+ },
+ {
+  "id": "lightning-1",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {}
+ }
+]

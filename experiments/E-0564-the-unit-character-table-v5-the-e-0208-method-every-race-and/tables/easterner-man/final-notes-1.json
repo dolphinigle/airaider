@@ -1,0 +1,59 @@
+[
+ {
+  "id": "polearm-2",
+  "what": "contradiction",
+  "fields": [
+   "bodyText",
+   "mark"
+  ],
+  "why": "Body and mark show claw scars on a bare belly, but the armour and broad belly band cover the whole belly."
+ },
+ {
+  "id": "bow-2",
+  "what": "contradiction",
+  "fields": [
+   "bodyText"
+  ],
+  "why": "Body text says bare chest and shoulder, but the padded jack is crossed over the chest, strapped shut and has shoulder wings."
+ },
+ {
+  "id": "melee-natural-or-beast-3",
+  "what": "contradiction",
+  "fields": [
+   "transform"
+  ],
+  "why": "Beast form wears an ash mantle, but the outfit has a raven-black feather-cut leather cape; ash-grey is only on sleeves and leggings."
+ },
+ {
+  "id": "fire-3",
+  "what": "contradiction",
+  "fields": [
+   "kit"
+  ],
+  "why": "Kit hangs a tinderbox on his belt, but the outfit of jacket, cape and breeches has no belt."
+ },
+ {
+  "id": "lightning-2",
+  "what": "contradiction",
+  "fields": [
+   "kit"
+  ],
+  "why": "Kit gives him violet gloves and a belt pouch, but the outfit has neither gloves nor belt, and the body text shows bare hands."
+ },
+ {
+  "id": "thrall-nature-3",
+  "what": "contradiction",
+  "fields": [
+   "bodyText"
+  ],
+  "why": "Body text says skin is bare from neck to waist, but the hide cuirass covers chest and belly; only right shoulder and arms are bare."
+ },
+ {
+  "id": "thrall-alchemy-5",
+  "what": "contradiction",
+  "fields": [
+   "bodyText"
+  ],
+  "why": "Body text says \"huge bare arms\", but the tunic has long flared sleeves with teal cuffs; only shoulders and flanks are bare."
+ }
+]

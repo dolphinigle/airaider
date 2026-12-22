@@ -1,0 +1,66 @@
+[
+ {
+  "id": "roguery-5",
+  "what": "contradiction",
+  "fields": [
+   "bodyText"
+  ],
+  "why": "Body text shows bare arms, but the blouse has full sleeves gathered into long tight cuffs; only the shoulders and one leg are bare."
+ },
+ {
+  "id": "alchemy-5",
+  "what": "contradiction",
+  "fields": [
+   "bodyText"
+  ],
+  "why": "Body text gives bare shoulders, but the sleeved hanbok jacket covers them; the outfit leaves only waist and collarbones bare."
+ },
+ {
+  "id": "melee-natural-or-beast-3",
+  "what": "contradiction",
+  "fields": [
+   "transform"
+  ],
+  "why": "Beast form wears a \"draped gown\" with trailing panels, but her outfit is a short-fronted halter tunic with two tails over silk shorts."
+ },
+ {
+  "id": "fire-2",
+  "what": "contradiction",
+  "fields": [
+   "bodyText"
+  ],
+  "why": "Body text gives a \"firm bare midriff\", but she wears closed full plate with belly bands and only her face bare."
+ },
+ {
+  "id": "animal-companion-3",
+  "what": "contradiction",
+  "fields": [
+   "bodyText"
+  ],
+  "why": "Body text gives her bare thighs, but the outfit covers them with a knee-length hide kilt over short breeches."
+ },
+ {
+  "id": "thrall-tailoring-3",
+  "what": "contradiction",
+  "fields": [
+   "bodyText"
+  ],
+  "why": "Body text gives her a bare midriff, but the high-bibbed apron-front, tied at the waist and falling to the thigh, covers her belly."
+ },
+ {
+  "id": "thrall-survival-5",
+  "what": "contradiction",
+  "fields": [
+   "bodyText"
+  ],
+  "why": "Body text shows a bare midriff, but the cuirass covers her from collarbone to hip; an artist could wrongly open the armour at the belly."
+ },
+ {
+  "id": "thrall-intimidation-1",
+  "what": "rule",
+  "fields": [
+   "restraint"
+  ],
+  "why": "A strap-and-ring body harness crossing between the breasts restrains nothing and reads as fetish gear; the manacles and collar are enough."
+ }
+]

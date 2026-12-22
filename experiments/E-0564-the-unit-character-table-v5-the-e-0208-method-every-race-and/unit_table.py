@@ -37,7 +37,7 @@ class Dry(BaseException): pass
 def ask(sysm, msg, effort):
     sysm, msg = fem(sysm), fem(msg)
     if os.environ.get('DRY'): open(os.environ['DRY'], 'w').write('SYSTEM\n' + sysm + '\n\nUSER\n' + msg); raise Dry
-    return P.ask(sysm, msg, effort=effort)
+    return P.ask(sysm, msg, effort=effort, writes=False)  # characters, never events: the event guide guard of E-0553 llm.py does not apply
 KEEP = {('wolfkin-man', 'melee-natural-or-beast'): 'the designer likes him, keep this very person, outfit and colours: ' + json.dumps(next(x for x in json.load(open(HERE + '/pilot/table.json')) if x['id'] == 'wolfkin-man-natural-weapons'), ensure_ascii=False),
         ('wolfkin-man', 'thrall-mining'): 'the designer: "wolfkin fallen tollmaster coal hauler is great". Keep this person, his look, clothes and restraints (the collar sits snug, not hanging low), as a heavy quiet grudge (Resentful): ' + json.dumps({k: v for k, v in next(x for x in json.load(open(glob.glob(X + 'E-0562-*/rows2/wolfkin-man-thrall-mining.json')[0]))['rows'] if 'tollmaster' in x['name']).items() if k in ('name', 'twist', 'personality', 'face', 'bodyText', 'heightCm', 'clothes', 'kit', 'palette', 'before', 'keepsake', 'restraint')}, ensure_ascii=False)}
 NOTE = {('wolfkin-man', 'two-handed-heavy'): ' [a fifth look already exists: a steady charcoal-black greatsword medic, hunk, gold-edged harness; do not repeat him]', ('catkin-man', 'frost-magic'): ' [a fifth look already exists: a drowsy-browed orange tiger frost sentinel, bara; do not repeat him]'}

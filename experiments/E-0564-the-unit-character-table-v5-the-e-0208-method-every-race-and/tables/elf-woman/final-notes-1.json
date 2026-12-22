@@ -1,0 +1,46 @@
+[
+ {
+  "id": "doctor-5",
+  "what": "contradiction",
+  "fields": [
+   "clothes",
+   "bodyText"
+  ],
+  "why": "The outfit has short pale gold kid gloves, yet both clothes and bodyText say her bare hands show."
+ },
+ {
+  "id": "survival-4",
+  "what": "contradiction",
+  "fields": [
+   "bodyText"
+  ],
+  "why": "Body text gives her a bare back, but the closed leather jerkin from collar to waist and the long cloak cover it completely."
+ },
+ {
+  "id": "melee-natural-or-beast-3",
+  "what": "contradiction",
+  "fields": [
+   "transform"
+  ],
+  "why": "The transform calls the smock's collar rose-beige, but the outfit gives the same collar as pale-mist, a light blue-grey."
+ },
+ {
+  "id": "spirit-nature-4",
+  "what": "armour",
+  "fields": [
+   "clothes",
+   "bodyText",
+   "mark"
+  ],
+  "why": "Family is \"armored, light\", but the chest guard ends at the ribs and leaves the midriff fully bare; the belly scars rely on that opening."
+ },
+ {
+  "id": "thrall-negotiation-4",
+  "what": "contradiction",
+  "fields": [
+   "clothes",
+   "bodyText"
+  ],
+  "why": "Dark wool stockings under a knee-length coat cover the legs, yet the text says bare ash-grey calf shows; artist cannot draw both."
+ }
+]

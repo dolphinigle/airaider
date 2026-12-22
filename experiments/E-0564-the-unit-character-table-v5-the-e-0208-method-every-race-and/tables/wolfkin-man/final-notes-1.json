@@ -1,0 +1,98 @@
+[
+ {
+  "id": "intimidation-1",
+  "what": "contradiction",
+  "fields": [
+   "kit"
+  ],
+  "why": "Kit puts the flower shears in a belt sheath, but the outfit has no belt, only a corset-vest, gloves, trousers and boots."
+ },
+ {
+  "id": "intimidation-8",
+  "what": "armour",
+  "fields": [
+   "clothes"
+  ],
+  "why": "Family is armored, but the jack's deep round neckline leaves his furry chest open; the quilting should close over the chest."
+ },
+ {
+  "id": "melee-natural-or-beast-3",
+  "what": "armour",
+  "fields": [
+   "clothes"
+  ],
+  "why": "Family is \"armored, heavy\", but only two chains cross his bare chest; the shoulder plates and waist guard leave the chest unarmoured."
+ },
+ {
+  "id": "throwing-2",
+  "what": "armour",
+  "fields": [
+   "clothingSubtype",
+   "clothes"
+  ],
+  "why": "Family is \"armored, light\", but the cuirass is described as open at the chest and leaves his whole upper chest bare."
+ },
+ {
+  "id": "dark-3",
+  "what": "contradiction",
+  "fields": [
+   "kit",
+   "clothes"
+  ],
+  "why": "Kit puts a trowel in his belt, but the outfit is a loose coat, shirt, trousers, boots and hat with no belt."
+ },
+ {
+  "id": "blood-1",
+  "what": "armour",
+  "fields": [
+   "clothes",
+   "clothingSubtype"
+  ],
+  "why": "Armoured family, but the cuirass has one large teardrop opening that bares his chest."
+ },
+ {
+  "id": "blood-1",
+  "what": "contradiction",
+  "fields": [
+   "kit",
+   "clothes"
+  ],
+  "why": "Kit hangs a needle case at his belt, but the outfit has no belt, only cuirass, hip plates and trousers."
+ },
+ {
+  "id": "animal-companion-2",
+  "what": "contradiction",
+  "fields": [
+   "kit",
+   "clothes"
+  ],
+  "why": "Kit hangs a meat pouch at the belt, but the outfit of cuirass, cloak, gauntlet, trousers and boots has no belt."
+ },
+ {
+  "id": "animal-companion-4",
+  "what": "contradiction",
+  "fields": [
+   "kit",
+   "clothes"
+  ],
+  "why": "Kit gives him a belt pouch, but the skintight one-piece suit is described with no belt to carry it."
+ },
+ {
+  "id": "thrall-intimidation-1",
+  "what": "armour",
+  "fields": [
+   "clothes"
+  ],
+  "why": "Family is \"armored, heavy\", but the one-shouldered cuirass leaves the right pec and lower abs bare, so chest and belly are exposed."
+ },
+ {
+  "id": "thrall-melee-1",
+  "what": "armour",
+  "fields": [
+   "clothes",
+   "clothingSubtype",
+   "restraint"
+  ],
+  "why": "Family is \"armored, heavy\", but the breastplate is cut short above bare abs; the subtype says bare skin and the restraint repeats \"bare abs\"."
+ }
+]

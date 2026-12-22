@@ -1,14 +1,50 @@
 [
  {
-  "id": "southerner/melee-natural-or-beast-3",
+  "id": "westerner/two-handed-graceful-1",
   "what": "repeat",
-  "like": "elf/intimidation-8",
-  "why": "Same long hunter's leather coat: two hard front panels buckled down the middle, long sleeves, split skirts, hooded shoulder cape."
+  "like": "wolfkin/blood-4",
+  "why": "Same blue-green lacquered samurai armour with orange-red lacing, wide shoulder guards, armoured sleeves, short skirt and lacquered shin guards."
  },
  {
-  "id": "easterner/holy-4",
+  "id": "southerner/two-handed-heavy-4",
   "what": "repeat",
-  "like": "westerner/holy-1",
-  "why": "Same paladin full plate with raised sun on the breastplate, rounded shoulders and long cape; mainly the colour changes."
+  "like": "easterner/polearm-1",
+  "why": "Same knee-length palace guard brigandine coat with rows of gilt rivets, metal shoulder guards, broad cloth sash, black boots."
+ },
+ {
+  "id": "orc/polearm-3",
+  "what": "repeat",
+  "like": "northerner/dark-4",
+  "why": "Same rusted knee-length long-sleeved mail hauberk with ragged hem and a single dented steel shoulder plate."
+ },
+ {
+  "id": "northerner/two-handed-heavy-1",
+  "what": "repeat",
+  "like": "wolfkin/weapon-and-shield-2",
+  "why": "Same sleeveless red lamellar cuirass with pale lacing, shaggy fur mantle on the shoulder and thick bare arms."
+ },
+ {
+  "id": "southerner/animal-handling-2",
+  "what": "repeat",
+  "like": "orc/survival-1",
+  "why": "Same fitted green crocodile-hide cuirass with ridged scales, ridged shoulder guard, bare upper arms and leather forearm guards."
+ },
+ {
+  "id": "westerner/thrall-athletics-3",
+  "what": "repeat",
+  "like": "catkin/athletics-3",
+  "why": "Same battered sleeveless cloth-faced brigandine with dull rivets, both arms bare, worn trousers with patched knees."
+ },
+ {
+  "id": "westerner/tailoring-2",
+  "what": "open",
+  "like": "",
+  "why": "Knee-length tailored coat with linen cuffs, collar, neckcloth and plain trousers reads as ordinary quilted clothing, not armour."
+ },
+ {
+  "id": "southerner/survival-4",
+  "what": "open",
+  "like": "",
+  "why": "Light mail vest mostly hidden under a desert wrap and sash; reads as desert clothing at first look."
  }
 ]

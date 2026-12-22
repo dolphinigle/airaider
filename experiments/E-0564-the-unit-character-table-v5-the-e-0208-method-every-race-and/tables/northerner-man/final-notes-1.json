@@ -1,0 +1,68 @@
+[
+ {
+  "id": "intimidation-1",
+  "what": "contradiction",
+  "fields": [
+   "bodyText"
+  ],
+  "why": "Body text gives him \"very pale bare arms\", but the hide coat is long-sleeved and skintight over the arms, so no bare arms can show."
+ },
+ {
+  "id": "melee-natural-or-beast-4",
+  "what": "contradiction",
+  "fields": [
+   "transform"
+  ],
+  "why": "Transform names a \"tan shirt\", but he wears a buttoned double-breasted oak-tan leather cooper's jacket and no shirt is mentioned."
+ },
+ {
+  "id": "crossbow-4",
+  "what": "contradiction",
+  "fields": [
+   "clothes",
+   "kit"
+  ],
+  "why": "Clothes say the plain belt has nothing hanging from it, but the kit puts a leather case of thick bolts at his hip."
+ },
+ {
+  "id": "holy-4",
+  "what": "contradiction",
+  "fields": [
+   "kit",
+   "clothes"
+  ],
+  "why": "The kit casts the barrier from a golden gauntlet, but the outfit has bare forearms and no gauntlet."
+ },
+ {
+  "id": "thrall-smithing-2",
+  "what": "rule",
+  "fields": [
+   "restraint"
+  ],
+  "why": "The restraint includes a wooden bit gag hanging at his neck; gags are not allowed, even when worn loose."
+ },
+ {
+  "id": "thrall-survival-3",
+  "what": "rule",
+  "fields": [
+   "restraint"
+  ],
+  "why": "The restraint includes a rawhide muzzle hanging at his neck; this is gag or fetish gear, even when unfastened."
+ },
+ {
+  "id": "thrall-intimidation-3",
+  "what": "contradiction",
+  "fields": [
+   "keepsake"
+  ],
+  "why": "The sweets sit in \"his coat's breast pocket\", but he wears a sleeveless studded hide jerkin, with no coat or pocket."
+ },
+ {
+  "id": "thrall-alchemy-2",
+  "what": "contradiction",
+  "fields": [
+   "keepsake"
+  ],
+  "why": "The vial hangs \"at the belt\", but the outfit has only wrapped cloth, a laced corselet and breeches, with no belt."
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "id": "mining-2",
+  "what": "colour",
+  "fields": [
+   "clothes"
+  ],
+  "why": "Sulphur yellow leads the palette, but the clothes are only ash-grey and brown; yellow appears only as skin dust and in the basket."
+ },
+ {
+  "id": "mining-3",
+  "what": "colour",
+  "fields": [
+   "clothes"
+  ],
+  "why": "Salt pink leads the palette, but no garment is pink; the clothes are only dune and brick red."
+ },
+ {
+  "id": "lore-3",
+  "what": "colour",
+  "fields": [
+   "clothes"
+  ],
+  "why": "Only palm green is worn; coconut milk and guava are both missing, and the trousers are an off-palette tan."
+ },
+ {
+  "id": "two-handed-heavy-4",
+  "what": "contradiction",
+  "fields": [
+   "bodyText"
+  ],
+  "why": "Body text shows a bare shoulder and half-bare chest, but the brigandine coat is buckled shut over his chest with steel shoulder guards."
+ },
+ {
+  "id": "weapon-and-shield-1",
+  "what": "contradiction",
+  "fields": [
+   "bodyText"
+  ],
+  "why": "Body text gives a bare, oiled chest and arms, but the full plate covers him from neck to foot, including plated arms."
+ },
+ {
+  "id": "dark-4",
+  "what": "contradiction",
+  "fields": [
+   "bodyText"
+  ],
+  "why": "Body text shows warm brown hands, but the outfit and kit put white gloves on them."
+ },
+ {
+  "id": "draconic-2",
+  "what": "armour",
+  "fields": [
+   "clothes"
+  ],
+  "why": "Heavy armour, but the feather guard covers only the upper chest; nothing closes the belly between it and the war belt."
+ },
+ {
+  "id": "thrall-tailoring-2",
+  "what": "contradiction",
+  "fields": [
+   "face",
+   "clothes"
+  ],
+  "why": "The face text gives an indigo-stained mask, while the clothes give the same mask as plain undyed cloth."
+ },
+ {
+  "id": "thrall-survival-3",
+  "what": "contradiction",
+  "fields": [
+   "kit",
+   "clothes"
+  ],
+  "why": "Kit puts a skinning knife on the belt, but the clothes give a plain cord belt with nothing hanging from it."
+ },
+ {
+  "id": "thrall-roguery-2",
+  "what": "rule",
+  "fields": [
+   "before"
+  ],
+  "why": "A beach resort's pool attendant is a modern holiday job, absurd in a fantasy world; an island bathhouse or chief's bathing pool would fit."
+ },
+ {
+  "id": "thrall-alchemy-3",
+  "what": "rule",
+  "fields": [
+   "clothes"
+  ],
+  "why": "\"Swim trunks\" are modern swimwear, so an artist would draw beach shorts; a short cloth wrap or plain cloth trunks would fit."
+ }
+]

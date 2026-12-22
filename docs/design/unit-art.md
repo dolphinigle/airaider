@@ -6,6 +6,8 @@ The one page for merc and thrall art: the concept table (mercs and thralls in on
 
 Sources in brackets: D-records, D-1103 points ("pt"), experiments (E-). *Claude's* marks a reading or number the designer has not ruled on.
 
+**The concept table is written and checked (2026-12-22, pt 1949): 5,481 looks in E-0564 `tables/*/rows`, waiting for the designer to call it final. The splash is not designed yet; it comes next.**
+
 **Status (2026-12-17): the complete regeneration** (pts 1687, 1689, 1691, 1692). Sections 2 to 7 and 9 are rewritten from the first table's briefs for E-0564, the character first (2026-12-18, pts 1741, 1743-1748), and wait for the designer's read; the mix in section 9 is approved (pt 1748) and section 5's restraint table is ruled (pts 1718, 1719). To add entries, section 12. The merc and thrall concept tables are rewritten as one table and every look is drawn again on these rules. Kept as they are: the two fully painted looks promoted from playthroughs, `wolfkin-man/two-handed-heavy-8` and `catkin-man/frost-magic-7`; the other fourteen promoted looks leave the table (pt 1692). Until a new look is drawn and installed, the old art stays in the game.
 
 > **The order of work (pts 1749, 1751, 1752, 1753). Read this before building anything here.**

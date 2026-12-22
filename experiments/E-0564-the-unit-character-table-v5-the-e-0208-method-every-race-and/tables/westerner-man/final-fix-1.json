@@ -1,0 +1,122 @@
+[
+ {
+  "id": "athletics-5",
+  "why": [
+   "Body text says bare upper arms, but the outfit is a long-sleeved ribbed top drawn skintight over the shoulders and arms."
+  ],
+  "changed": {
+   "bodyText": [
+    "weathered fair skin, trim and hard-muscled older build, wide shoulders, firm chest, sinewy bare upper arms",
+    "weathered fair skin, trim and hard-muscled older build, wide shoulders, firm chest, sinewy upper arms"
+   ]
+  }
+ },
+ {
+  "id": "artistry-2",
+  "why": [
+   "Spare masks hang from his belt, but the outfit has no belt, only high-waisted breeches, shirt and cloak."
+  ],
+  "changed": {
+   "kit": [
+    "a blunt stage dagger with a glass-jewelled hilt, and two spare painted masks, one laughing and one raging, hung from his belt",
+    "a blunt stage dagger with a glass-jewelled hilt, and two spare painted masks, one laughing and one raging, hung at his hip on a cord"
+   ]
+  }
+ },
+ {
+  "id": "leadership-4",
+  "why": [
+   "\"Running shoes\" are modern footwear; an artist would draw sneakers under the breeches and stockings. Plain low leather shoes would fit."
+  ],
+  "changed": {
+   "clothes": [
+    "sleeveless forest-green leather jerkin fitted close to his chest and waist, fastened with brass buttons and piped in sunflower yellow, a white linen shirt beneath with its sleeves pulled tight over the upper arms and rolled to the elbow, collar open at the throat, a sunflower cloth band around one wrist, fitted dark brown buckskin breeches, white stockings and low brown running shoes",
+    "sleeveless forest-green leather jerkin fitted close to his chest and waist, fastened with brass buttons and piped in sunflower yellow, a white linen shirt beneath with its sleeves pulled tight over the upper arms and rolled to the elbow, collar open at the throat, a sunflower cloth band around one wrist, fitted dark brown buckskin breeches, white stockings and low brown leather shoes"
+   ]
+  }
+ },
+ {
+  "id": "two-handed-graceful-1",
+  "why": [
+   "Body text shows fair skin on bare upper arms, but the outfit covers the arms with black cloth sleeves set with iron strips.",
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {
+   "bodyText": [
+    "tall, well-cut hunk build, broad shoulders, defined chest and abs, narrow waist, fair skin on his bare upper arms",
+    "tall, well-cut hunk build, broad shoulders, defined chest and abs, narrow waist, fair skin, firm upper arms"
+   ]
+  }
+ },
+ {
+  "id": "thrall-intimidation-4",
+  "why": [
+   "The cufflink sits on \"his one whole cuff\", but he wears full plate over a padded sleeve; the outfit has no shirt or cuffs."
+  ],
+  "changed": {
+   "keepsake": [
+    "a dull ruby cufflink on his one whole cuff",
+    "a dull ruby cufflink pinned to his black padded sleeve"
+   ]
+  }
+ },
+ {
+  "id": "thrall-ranged-2",
+  "why": [
+   "The powder horn hangs \"at the belt\", but the outfit of coat, neckcloth, trousers and shoes has no belt."
+  ],
+  "changed": {
+   "kit": [
+    "a short flintlock carbine with a brass-bound stock and a small powder horn at the belt",
+    "a short flintlock carbine with a brass-bound stock and a small powder horn at the hip on a cord"
+   ]
+  }
+ },
+ {
+  "id": "intimidation-6",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {}
+ },
+ {
+  "id": "animal-handling-5",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {}
+ },
+ {
+  "id": "dual-wield-4",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {}
+ },
+ {
+  "id": "melee-natural-or-beast-2",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {}
+ },
+ {
+  "id": "fae-3",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {}
+ },
+ {
+  "id": "spirit-nature-4",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {
+   "bodyText": [
+    "broad, heavy bear build, a thick chest and solid belly, massive shoulders, strong bare forearms and calves, fair skin",
+    "broad, heavy bear build, a thick chest and solid belly, massive shoulders, strong bare forearms and sturdy calves, fair skin"
+   ]
+  }
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "id": "doctor-5",
+  "why": [
+   "The outfit has short pale gold kid gloves, yet both clothes and bodyText say her bare hands show."
+  ],
+  "changed": {
+   "bodyText": [
+    "an hourglass figure with a full bust, a clear waist and round hips, fair skin on her face, throat and hands",
+    "an hourglass figure with a full bust, a clear waist and round hips, fair skin on her face and throat"
+   ],
+   "clothes": [
+    "a long wine wool physician's coat-dress fastened from throat to hem with a single row of gold buttons, fitted through the bodice and flaring to a full ankle-length skirt, long sleeves puffed at the shoulder and narrowing to the wrist with turned-back slate lavender cuffs, a tall standing collar of pale gold lace at the throat, a slate lavender silk sash tied flat at the waist, short pale gold kid gloves and wine heeled ankle boots; only her face, throat and hands show",
+    "a long wine wool physician's coat-dress fastened from throat to hem with a single row of gold buttons, fitted through the bodice and flaring to a full ankle-length skirt, long sleeves puffed at the shoulder and narrowing to the wrist with turned-back slate lavender cuffs, a tall standing collar of pale gold lace at the throat, a slate lavender silk sash tied flat at the waist, short pale gold kid gloves and wine heeled ankle boots; only her face and throat show"
+   ]
+  }
+ },
+ {
+  "id": "survival-4",
+  "why": [
+   "Body text gives her a bare back, but the closed leather jerkin from collar to waist and the long cloak cover it completely.",
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {
+   "bodyText": [
+    "tall and lean with long legs, a narrow waist, a graceful bare back and light, wiry muscle in the arms; deep brown skin all over",
+    "tall and lean with long legs, a narrow waist, a graceful back and light, wiry muscle in the arms; deep brown skin all over"
+   ]
+  }
+ },
+ {
+  "id": "melee-natural-or-beast-3",
+  "why": [
+   "The transform calls the smock's collar rose-beige, but the outfit gives the same collar as pale-mist, a light blue-grey."
+  ],
+  "changed": {
+   "transform": [
+    "a very tall, broad-shouldered black wolf woman with deep glossy charcoal fur, a thick ruff, a long elegant muzzle, upright ears, a great brushy tail, strong dark claws and bright silver eyes, the loose smock now filled out across her shoulders and ending at the knee, its rose-beige collar lying over the ruff",
+    "a very tall, broad-shouldered black wolf woman with deep glossy charcoal fur, a thick ruff, a long elegant muzzle, upright ears, a great brushy tail, strong dark claws and bright silver eyes, the loose smock now filled out across her shoulders and ending at the knee, its pale-mist collar lying over the ruff"
+   ]
+  }
+ },
+ {
+  "id": "thrall-negotiation-4",
+  "why": [
+   "Dark wool stockings under a knee-length coat cover the legs, yet the text says bare ash-grey calf shows; artist cannot draw both."
+  ],
+  "changed": {
+   "bodyText": [
+    "an hourglass figure, a full bust, a clear waist, round hips, smooth ash-grey skin on the throat and calves",
+    "an hourglass figure, a full bust, a clear waist, round hips, smooth ash-grey skin on the throat and hands"
+   ],
+   "clothes": [
+    "a faded deep-plum velvet coat-dress fitted close from a high collar to the knee, fastened down the front with dusty-gold frogging, two loops of it missing, the velvet rubbed bald at the elbows and hem, a frayed grey fur collar, long tight sleeves, a dull-jade cloth sash knotted at the waist, dark wool stockings and scuffed plum hide ankle boots; only her face, throat and a glimpse of calf show",
+    "a faded deep-plum velvet coat-dress fitted close from a high collar to the knee, fastened down the front with dusty-gold frogging, two loops of it missing, the velvet rubbed bald at the elbows and hem, a frayed grey fur collar, long tight sleeves, a dull-jade cloth sash knotted at the waist, dark wool stockings and scuffed plum hide ankle boots; only her face, throat and hands show"
+   ]
+  }
+ },
+ {
+  "id": "two-handed-graceful-4",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {
+   "bodyText": [
+    "tall and lean, long limbs, a narrow waist, fine wiry muscle along bare arms and shoulders, smooth ash-grey skin",
+    "tall and lean, long limbs, a narrow waist, fine wiry muscle along bare upper arms and a bare right shoulder, smooth ash-grey skin"
+   ]
+  }
+ },
+ {
+  "id": "throwing-3",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {
+   "bodyText": [
+    "a curvy build with an hourglass figure, a full bust, a clear waist and round hips, smooth tanned skin on a bare midriff, shoulders and thighs",
+    "a curvy build with an hourglass figure, a full bust, a clear waist and round hips, smooth tanned skin on a bare right shoulder and thighs"
+   ]
+  }
+ },
+ {
+  "id": "firearm-4",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {}
+ },
+ {
+  "id": "thrall-melee-4",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {
+   "bodyText": [
+    "tall and willowy with long legs, a narrow waist and a dancer's light muscle, fair skin on the bare midriff, arms and shoulders",
+    "tall and willowy with long legs, a narrow waist and a dancer's light muscle, fair skin on the bare arms and right shoulder"
+   ]
+  }
+ }
+]

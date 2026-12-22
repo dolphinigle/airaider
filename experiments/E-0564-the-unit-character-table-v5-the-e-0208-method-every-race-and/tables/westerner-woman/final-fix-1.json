@@ -1,0 +1,121 @@
+[
+ {
+  "id": "roguery-5",
+  "why": [
+   "Body text shows bare arms, but the blouse has full sleeves gathered into long tight cuffs; only the shoulders and one leg are bare."
+  ],
+  "changed": {
+   "bodyText": [
+    "a stately figure with a very full bust, a defined waist and wide hips, ivory skin on the bare shoulders, arms and one leg",
+    "a stately figure with a very full bust, a defined waist and wide hips, ivory skin on the bare shoulders and one leg"
+   ]
+  }
+ },
+ {
+  "id": "alchemy-5",
+  "why": [
+   "Body text gives bare shoulders, but the sleeved hanbok jacket covers them; the outfit leaves only waist and collarbones bare."
+  ],
+  "changed": {
+   "bodyText": [
+    "tall and willowy, with long legs, a narrow waist and light muscle, pale skin on the bare shoulders and collarbones",
+    "tall and willowy, with long legs, a narrow waist and light muscle, pale skin on the bare waist and collarbones"
+   ]
+  }
+ },
+ {
+  "id": "melee-natural-or-beast-3",
+  "why": [
+   "Beast form wears a \"draped gown\" with trailing panels, but her outfit is a short-fronted halter tunic with two tails over silk shorts."
+  ],
+  "changed": {
+   "transform": [
+    "a tall, graceful white doe woman with short moon-white fur, slender branching silver antlers, long soft ears, dark polished hooves and shining grey eyes, the draped gown drawn close over her larger frame and its panels trailing behind",
+    "a tall, graceful white doe woman with short moon-white fur, slender branching silver antlers, long soft ears, dark polished hooves and shining grey eyes, the halter tunic drawn close over her larger frame and its two long tails trailing behind"
+   ]
+  }
+ },
+ {
+  "id": "fire-2",
+  "why": [
+   "Body text gives a \"firm bare midriff\", but she wears closed full plate with belly bands and only her face bare.",
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {
+   "bodyText": [
+    "a compact hourglass figure, a full bust, a clear waist with a firm bare midriff, round hips, strong shoulders, flushed fair skin",
+    "a compact hourglass figure, a full bust, a clear waist with a firm midriff, round hips, strong shoulders, flushed fair skin"
+   ]
+  }
+ },
+ {
+  "id": "animal-companion-3",
+  "why": [
+   "Body text gives her bare thighs, but the outfit covers them with a knee-length hide kilt over short breeches."
+  ],
+  "changed": {
+   "bodyText": [
+    "an hourglass figure with a full bust, a firm waist, round hips and toned arms; fair skin on her bare midriff and thighs",
+    "an hourglass figure with a full bust, a firm waist, round hips and toned arms; fair skin on her bare midriff"
+   ]
+  }
+ },
+ {
+  "id": "thrall-tailoring-3",
+  "why": [
+   "Body text gives her a bare midriff, but the high-bibbed apron-front, tied at the waist and falling to the thigh, covers her belly."
+  ],
+  "changed": {
+   "bodyText": [
+    "an hourglass figure, a full bust, a clear waist, round hips and firm legs, warm fair skin across a bare midriff and arms",
+    "an hourglass figure, a full bust, a clear waist, round hips and firm legs, warm fair skin across a bare back, arms and legs"
+   ]
+  }
+ },
+ {
+  "id": "thrall-survival-5",
+  "why": [
+   "Body text shows a bare midriff, but the cuirass covers her from collarbone to hip; an artist could wrongly open the armour at the belly.",
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {
+   "bodyText": [
+    "tall and lean with long legs, a narrow waist and light wiry muscle, pale skin across the bare midriff",
+    "tall and lean with long legs, a narrow waist and light wiry muscle, pale skin across the bare arms"
+   ]
+  }
+ },
+ {
+  "id": "two-handed-heavy-3",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {
+   "bodyText": [
+    "lean, sporty muscle, defined bare midriff, firm shoulders, strong thighs, fair skin",
+    "lean, sporty muscle, defined midriff, firm shoulders, strong thighs, fair skin"
+   ]
+  }
+ },
+ {
+  "id": "melee-unorthodox-3",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {}
+ },
+ {
+  "id": "lightning-4",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {}
+ },
+ {
+  "id": "thrall-athletics-1",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {}
+ }
+]

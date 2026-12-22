@@ -1,0 +1,71 @@
+[
+ {
+  "id": "intimidation-4",
+  "why": [
+   "Body text says \"defined bare arms\", but the outfit is a long-sleeved, skin-close coat-tunic with seams down the arms and cuffs."
+  ],
+  "changed": {
+   "bodyText": [
+    "sleek, hard-muscled furry build in black with faint rosettes, a slightly lighter charcoal chest, wide shoulders, defined bare arms, long legs",
+    "sleek, hard-muscled furry build in black with faint rosettes, a slightly lighter charcoal chest, wide shoulders, defined arms, long legs"
+   ]
+  }
+ },
+ {
+  "id": "spirit-unorthodox-2",
+  "why": [
+   "The mark puts the burn on a \"bare belly\", but the knee-length mail hauberk fully covers his chest and round belly."
+  ],
+  "changed": {
+   "mark": [
+    "body scar: a wide healed burn over the bare belly",
+    "body scar: a wide healed burn over the belly"
+   ]
+  }
+ },
+ {
+  "id": "thrall-roguery-1",
+  "why": [
+   "The tunic has short puffed sleeves, yet they are patched at both elbows; short sleeves end above the elbow, so the patches have no cloth there."
+  ],
+  "changed": {
+   "clothes": [
+    "a snug washed-blue page's tunic with short puffed sleeves patched at both elbows, stretched over his chest and round belly and cinched tight with a dun cord at the waist, its hem frayed at the hip; close dun breeches darned at one knee; bare feet",
+    "a snug washed-blue page's tunic with short puffed sleeves patched at both shoulders, stretched over his chest and round belly and cinched tight with a dun cord at the waist, its hem frayed at the hip; close dun breeches darned at one knee; bare feet"
+   ]
+  }
+ },
+ {
+  "id": "athletics-3",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {}
+ },
+ {
+  "id": "single-weapon-3",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {}
+ },
+ {
+  "id": "thrall-doctor-4",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {}
+ },
+ {
+  "id": "thrall-spirit-2",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {
+   "bodyText": [
+    "hunk furry build, broad shoulders, firm chest and a trim waist, short light tan fur with a white furry chest, strong bare arms and thighs",
+    "hunk furry build, broad shoulders, firm chest and a trim waist, short light tan fur with a white furry chest, strong bare arms and bare lower thighs"
+   ]
+  }
+ }
+]

@@ -1,0 +1,59 @@
+[
+ {
+  "id": "melee-natural-or-beast-4",
+  "what": "contradiction",
+  "fields": [
+   "bodyText"
+  ],
+  "why": "Body text gives a bare back and upper arms, but the feathered bolero covers them and the gown is only cut out at the waist sides."
+ },
+ {
+  "id": "dark-2",
+  "what": "contradiction",
+  "fields": [
+   "bodyText"
+  ],
+  "why": "Body text gives a bare midriff and upper arms, but the outfit is closed full plate with belly plates and fully plated arms."
+ },
+ {
+  "id": "spirit-nature-2",
+  "what": "contradiction",
+  "fields": [
+   "bodyText"
+  ],
+  "why": "Body text shows a bare back and arms, but the hooded, wide-sleeved robe covers both; the outfit says only cleavage and calves show."
+ },
+ {
+  "id": "thrall-mining-5",
+  "what": "contradiction",
+  "fields": [
+   "bodyText"
+  ],
+  "why": "Body text shows a bare back and shoulders, but she wears a blouse under a bolero with puffed sleeves and a standing collar."
+ },
+ {
+  "id": "thrall-animal-handling-2",
+  "what": "rule",
+  "fields": [
+   "restraint"
+  ],
+  "why": "A wooden bit gag hangs at her neck; gags are not allowed, even when unworn."
+ },
+ {
+  "id": "thrall-melee-2",
+  "what": "rule",
+  "fields": [
+   "restraint"
+  ],
+  "why": "A rawhide muzzle hangs below her collar; a muzzle on a person is gag gear, even when unfastened."
+ },
+ {
+  "id": "thrall-roguery-5",
+  "what": "colour",
+  "fields": [
+   "clothes",
+   "palette"
+  ],
+  "why": "Faded coral is the second palette colour, but the dress, corset and boots are only ivory and taupe; coral appears only on the keepsake ribbon."
+ }
+]

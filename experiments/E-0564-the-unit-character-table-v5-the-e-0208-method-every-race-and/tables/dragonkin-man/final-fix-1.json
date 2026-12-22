@@ -1,0 +1,91 @@
+[
+ {
+  "id": "crossbow-2",
+  "why": [
+   "Kit puts spare bolts in \"the crossed belts\", but the outfit has no crossed belts, only level bolt loops stitched across the jerkin's chest."
+  ],
+  "changed": {
+   "kit": [
+    "a stocky crossbow with two steel bows stacked one above the other and a pair of bolts loaded, spare red-feathered bolts in the crossed belts",
+    "a stocky crossbow with two steel bows stacked one above the other and a pair of bolts loaded, spare red-feathered bolts in the bolt loops across his chest"
+   ]
+  }
+ },
+ {
+  "id": "ranged-unorthodox-2",
+  "why": [
+   "Body text says \"bare defined arms\", but the outfit covers the right arm with a long fitted black sleeve; only the left arm is bare."
+  ],
+  "changed": {
+   "bodyText": [
+    "a tall, cut, muscular build with a hard chest, narrow waist and long legs, glossy toxic-green scales with a smooth black chest and belly, bare defined arms, a long whip-slim tail",
+    "a tall, cut, muscular build with a hard chest, narrow waist and long legs, glossy toxic-green scales with a smooth black chest and belly, defined arms, a long whip-slim tail"
+   ]
+  }
+ },
+ {
+  "id": "blood-3",
+  "why": [
+   "Subtype says verdigris (green) mail, but the clothes and palette make the mail midnight blue."
+  ],
+  "changed": {
+   "clothingSubtype": [
+    "dark plate over verdigris mail",
+    "dark plate over midnight-blue mail"
+   ]
+  }
+ },
+ {
+  "id": "draconic-1",
+  "why": [
+   "Kit has flames around his bare claws, but the clothes cover his hands with brass-clawed gauntlets."
+  ],
+  "changed": {
+   "kit": [
+    "red-and-gold pact flames of the first dragon burning around his bare claws",
+    "red-and-gold pact flames of the first dragon burning around his brass-clawed gauntlets"
+   ]
+  }
+ },
+ {
+  "id": "thrall-nature-4",
+  "why": [
+   "The pin holds a mantle at his shoulder, but the outfit has no mantle, only a hauberk with a silver plate collar."
+  ],
+  "changed": {
+   "keepsake": [
+    "a silver mantle pin shaped like a vine leaf, holding the mantle at his shoulder",
+    "a silver pin shaped like a vine leaf, fastened to the silver plate collar at his shoulder"
+   ]
+  }
+ },
+ {
+  "id": "thrall-survival-2",
+  "why": [
+   "Rope burns show across both forearms, but one arm still wears a long mud-brown sleeve that covers its forearm.",
+   "The compass hangs on a cord at the belt, but the outfit of brigandine and trousers has no belt."
+  ],
+  "changed": {
+   "restraint": [
+    "A rough dark iron cuff on each wrist with a short rigid iron bar joining the two cuffs, a riveted iron band collar with its front smooth and plain all the way round, and rope burns across both flexed forearms.",
+    "A rough dark iron cuff on each wrist with a short rigid iron bar joining the two cuffs, a riveted iron band collar with its front smooth and plain all the way round, and rope burns across his bare flexed forearm."
+   ],
+   "keepsake": [
+    "a small brass expedition compass on a cord at the belt, its dial blank and its needle still",
+    "a small brass expedition compass on a cord at the hip, its dial blank and its needle still"
+   ]
+  }
+ },
+ {
+  "id": "thrall-magic-5",
+  "why": [
+   "The stove-door charm hangs on a cord at the belt, but the roomy robe and shawl have no belt."
+  ],
+  "changed": {
+   "keepsake": [
+    "a little dark iron stove-door charm on a cord at the belt",
+    "a little dark iron stove-door charm on a cord at the hip"
+   ]
+  }
+ }
+]

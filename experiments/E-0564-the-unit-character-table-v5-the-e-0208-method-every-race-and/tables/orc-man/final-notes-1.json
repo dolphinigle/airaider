@@ -1,0 +1,58 @@
+[
+ {
+  "id": "artistry-3",
+  "what": "armour",
+  "fields": [
+   "clothes"
+  ],
+  "why": "Family is \"armored, heavy\", but the lamellar vest is cut short at the ribs and the sash sits at the waist, leaving the belly bare."
+ },
+ {
+  "id": "dark-4",
+  "what": "contradiction",
+  "fields": [
+   "bodyText"
+  ],
+  "why": "Body text says full bare chest and bare arms, but full black plate covers him from neck to foot, including the arms."
+ },
+ {
+  "id": "spirit-unorthodox-3",
+  "what": "rule",
+  "fields": [
+   "face"
+  ],
+  "why": "\"Boyishly handsome\" is a childlike word and may push the artist toward a childlike face; use \"ruggedly\" or \"gently handsome\"."
+ },
+ {
+  "id": "thrall-nature-5",
+  "what": "contradiction",
+  "fields": [
+   "twist"
+  ],
+  "why": "Sentence says he forgets his chains, but his only restraint is a thin wrist cord with a wooden tag; there are no chains."
+ },
+ {
+  "id": "thrall-cooking-5",
+  "what": "contradiction",
+  "fields": [
+   "bodyText"
+  ],
+  "why": "Body text says a broad bare chest, but the hard hide cuirass covers his chest and abs down to the waist."
+ },
+ {
+  "id": "thrall-survival-5",
+  "what": "rule",
+  "fields": [
+   "restraint"
+  ],
+  "why": "The restraint includes an iron bit gag hanging at his neck; gags are not allowed, even unfastened."
+ },
+ {
+  "id": "thrall-melee-5",
+  "what": "contradiction",
+  "fields": [
+   "keepsake"
+  ],
+  "why": "The badge is pinned to \"one sword belt\", but the outfit has no sword belts, only a buckled arming jack and trunks with a flat waistband."
+ }
+]

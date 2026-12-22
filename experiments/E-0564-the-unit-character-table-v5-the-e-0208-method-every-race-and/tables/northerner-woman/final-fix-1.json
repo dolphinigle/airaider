@@ -1,0 +1,134 @@
+[
+ {
+  "id": "melee-natural-or-beast-4",
+  "why": [
+   "Body text gives a bare back and upper arms, but the feathered bolero covers them and the gown is only cut out at the waist sides."
+  ],
+  "changed": {
+   "bodyText": [
+    "a very full bust, wide hips, soft strong thighs, a long straight back; smooth snow-pale skin, bare back and upper arms",
+    "a very full bust, wide hips, soft strong thighs, a long straight back; smooth snow-pale skin, bare at the sides of the waist"
+   ]
+  }
+ },
+ {
+  "id": "dark-2",
+  "why": [
+   "Body text gives a bare midriff and upper arms, but the outfit is closed full plate with belly plates and fully plated arms.",
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {
+   "bodyText": [
+    "tall and powerful, with a very full bust, wide hips, strong heavy thighs and firm shoulders; pale skin on the bare midriff and upper arms",
+    "tall and powerful, with a very full bust, wide hips, strong heavy thighs and firm shoulders; pale skin"
+   ]
+  }
+ },
+ {
+  "id": "spirit-nature-2",
+  "why": [
+   "Body text shows a bare back and arms, but the hooded, wide-sleeved robe covers both; the outfit says only cleavage and calves show."
+  ],
+  "changed": {
+   "bodyText": [
+    "a very full bust, a narrow waist, wide hips and soft strong thighs; fair skin across her bare back and arms",
+    "a very full bust, a narrow waist, wide hips and soft strong thighs; fair skin across her cleavage and bare calves"
+   ]
+  }
+ },
+ {
+  "id": "thrall-mining-5",
+  "why": [
+   "Body text shows a bare back and shoulders, but she wears a blouse under a bolero with puffed sleeves and a standing collar."
+  ],
+  "changed": {
+   "bodyText": [
+    "a very full bust, a defined waist, wide hips, soft strong thighs, fair smooth skin across a bare back and shoulders",
+    "a very full bust, a defined waist, wide hips, soft strong thighs, fair smooth skin across her cleavage"
+   ]
+  }
+ },
+ {
+  "id": "thrall-roguery-5",
+  "why": [
+   "Faded coral is the second palette colour, but the dress, corset and boots are only ivory and taupe; coral appears only on the keepsake ribbon."
+  ],
+  "changed": {
+   "clothes": [
+    "a torn wedding dress of yellowed ivory lace over opaque satin, off the shoulders, with a structured taupe-laced corset bodice coming loose at the top, the skirt ripped short above the knee in front and trailing ragged behind, scuffed taupe heeled ankle boots; shoulders, cleavage and legs show",
+    "a torn wedding dress of yellowed ivory lace over opaque satin, off the shoulders, with a structured taupe-laced faded coral corset bodice coming loose at the top, the skirt ripped short above the knee in front and trailing ragged behind, scuffed taupe heeled ankle boots; shoulders, cleavage and legs show"
+   ]
+  }
+ },
+ {
+  "id": "intimidation-5",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {}
+ },
+ {
+  "id": "doctor-3",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {}
+ },
+ {
+  "id": "single-weapon-1",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {
+   "bodyText": [
+    "an hourglass figure, a full bust, a clear waist, round hips and firm legs; fair skin with freckles over the bare shoulders and arms",
+    "an hourglass figure, a full bust, a clear waist, round hips and firm legs; fair skin with freckles over the bare shoulders"
+   ]
+  }
+ },
+ {
+  "id": "lightning-4",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {}
+ },
+ {
+  "id": "thrall-leadership-2",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {}
+ },
+ {
+  "id": "thrall-smithing-5",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {
+   "bodyText": [
+    "tall and willowy with long legs, a narrow waist and lean wiry arms, pale cool skin on the throat and bare upper arm",
+    "tall and willowy with long legs, a narrow waist and lean wiry arms, pale cool skin on the bare right upper arm"
+   ]
+  }
+ },
+ {
+  "id": "thrall-ranged-3",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {
+   "bodyText": [
+    "a very full bust, a soft waist, wide hips and soft strong thighs, fair sun-warmed skin on the bare shoulders, midriff and legs",
+    "a very full bust, a soft waist, wide hips and soft strong thighs, fair sun-warmed skin on the bare shoulders and lower legs"
+   ]
+  }
+ },
+ {
+  "id": "thrall-ranged-4",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {}
+ }
+]

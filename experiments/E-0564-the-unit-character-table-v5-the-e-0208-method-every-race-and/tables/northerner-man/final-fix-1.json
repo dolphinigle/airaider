@@ -1,0 +1,119 @@
+[
+ {
+  "id": "intimidation-1",
+  "why": [
+   "Body text gives him \"very pale bare arms\", but the hide coat is long-sleeved and skintight over the arms, so no bare arms can show."
+  ],
+  "changed": {
+   "bodyText": [
+    "tall, defined hunk build, broad shoulders, firm chest, narrow waist, very pale bare arms",
+    "tall, defined hunk build, broad shoulders, firm chest, narrow waist, very pale skin"
+   ]
+  }
+ },
+ {
+  "id": "melee-natural-or-beast-4",
+  "why": [
+   "Transform names a \"tan shirt\", but he wears a buttoned double-breasted oak-tan leather cooper's jacket and no shirt is mentioned."
+  ],
+  "changed": {
+   "transform": [
+    "a burly black boar-man with huge shoulders and a big round belly, coarse glossy black bristles rising in a crest down the back, curved ivory tusks, heavy hooved feet and gentle blue eyes, the tan shirt and red trousers stretched to fit",
+    "a burly black boar-man with huge shoulders and a big round belly, coarse glossy black bristles rising in a crest down the back, curved ivory tusks, heavy hooved feet and gentle blue eyes, the oak-tan leather jacket and red trousers stretched to fit"
+   ]
+  }
+ },
+ {
+  "id": "crossbow-4",
+  "why": [
+   "Clothes say the plain belt has nothing hanging from it, but the kit puts a leather case of thick bolts at his hip."
+  ],
+  "changed": {
+   "kit": [
+    "a massive steel-limbed crossbow with a two-handled windlass, a leather case of thick bolts at his hip",
+    "a massive steel-limbed crossbow with a two-handled windlass, a leather case of thick bolts slung at his hip on a shoulder strap"
+   ]
+  }
+ },
+ {
+  "id": "holy-4",
+  "why": [
+   "The kit casts the barrier from a golden gauntlet, but the outfit has bare forearms and no gauntlet."
+  ],
+  "changed": {
+   "kit": [
+    "a round, see-through barrier of golden light cast from a plain golden gauntlet",
+    "a round, see-through barrier of golden light cast from his open bare hand"
+   ]
+  }
+ },
+ {
+  "id": "thrall-intimidation-3",
+  "why": [
+   "The sweets sit in \"his coat's breast pocket\", but he wears a sleeveless studded hide jerkin, with no coat or pocket."
+  ],
+  "changed": {
+   "keepsake": [
+    "a paper twist of pink sweets tucked in his coat's breast pocket",
+    "a paper twist of pink sweets tucked inside the front of his jerkin"
+   ]
+  }
+ },
+ {
+  "id": "thrall-alchemy-2",
+  "why": [
+   "The vial hangs \"at the belt\", but the outfit has only wrapped cloth, a laced corselet and breeches, with no belt."
+  ],
+  "changed": {
+   "keepsake": [
+    "a small amethyst glass vial on a cord at the belt",
+    "a small amethyst glass vial on a cord at the hip"
+   ]
+  }
+ },
+ {
+  "id": "two-handed-graceful-1",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {
+   "bodyText": [
+    "tall, athletic hunk build with a defined chest, firm abs and sculpted bare arms, very pale skin",
+    "tall, athletic hunk build with a defined chest, firm abs and sculpted arms, very pale skin"
+   ]
+  }
+ },
+ {
+  "id": "dark-1",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {
+   "mark": [
+    "body scar: a pale claw scar raked down the bare left shoulder and upper arm",
+    "body scar: a pale claw scar raked down the left shoulder and upper arm"
+   ]
+  }
+ },
+ {
+  "id": "thrall-smithing-4",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {}
+ },
+ {
+  "id": "thrall-doctor-2",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {}
+ },
+ {
+  "id": "thrall-spirit-5",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {}
+ }
+]

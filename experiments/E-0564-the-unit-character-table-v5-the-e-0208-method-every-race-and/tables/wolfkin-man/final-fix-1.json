@@ -1,0 +1,98 @@
+[
+ {
+  "id": "intimidation-1",
+  "why": [
+   "Kit puts the flower shears in a belt sheath, but the outfit has no belt, only a corset-vest, gloves, trousers and boots."
+  ],
+  "changed": {
+   "kit": [
+    "a coiled braided leather riding whip with an orchid-rose grip, and small silver flower shears in a belt sheath",
+    "a coiled braided leather riding whip with an orchid-rose grip, and small silver flower shears in a sheath hung at his hip on a cord"
+   ]
+  }
+ },
+ {
+  "id": "dark-3",
+  "why": [
+   "Kit puts a trowel in his belt, but the outfit is a loose coat, shirt, trousers, boots and hat with no belt."
+  ],
+  "changed": {
+   "kit": [
+    "a pair of huge ragged claws of dim violet shadow rising from his own shadow, a small garden trowel in his belt",
+    "a pair of huge ragged claws of dim violet shadow rising from his own shadow, a small garden trowel hung at his hip on a cord"
+   ]
+  }
+ },
+ {
+  "id": "blood-1",
+  "why": [
+   "Kit hangs a needle case at his belt, but the outfit has no belt, only cuirass, hip plates and trousers."
+  ],
+  "changed": {
+   "kit": [
+    "a set of long floating needles made of glowing crimson light, and a slim brown leather needle case at his belt",
+    "a set of long floating needles made of glowing crimson light, and a slim brown leather needle case hung at his hip on a strap"
+   ]
+  }
+ },
+ {
+  "id": "animal-companion-2",
+  "why": [
+   "Kit hangs a meat pouch at the belt, but the outfit of cuirass, cloak, gauntlet, trousers and boots has no belt."
+  ],
+  "changed": {
+   "kit": [
+    "a scarred grey hawk with bright yellow eyes and jade leather leg straps, and a small chestnut meat pouch at the belt",
+    "a scarred grey hawk with bright yellow eyes and jade leather leg straps, and a small chestnut meat pouch hung at his hip on a strap"
+   ]
+  }
+ },
+ {
+  "id": "animal-companion-4",
+  "why": [
+   "Kit gives him a belt pouch, but the skintight one-piece suit is described with no belt to carry it."
+  ],
+  "changed": {
+   "kit": [
+    "a small bright yellow wyvern with oversized wings and a wisp of smoke at its nostrils, sized to perch on the padded arm guard, and a tan belt pouch of dried fish",
+    "a small bright yellow wyvern with oversized wings and a wisp of smoke at its nostrils, sized to perch on the padded arm guard, and a tan pouch of dried fish hung at his hip on a strap"
+   ]
+  }
+ },
+ {
+  "id": "two-handed-heavy-2",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {
+   "kit": [
+    "a massive iron siege maul with a blunt block head and a thick red-wrapped haft, a small brass mule bell tied to his belt",
+    "a massive iron siege maul with a blunt block head and a thick red-wrapped haft, a small brass mule bell hung at his hip on a cord"
+   ]
+  }
+ },
+ {
+  "id": "weapon-and-shield-3",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {
+   "bodyText": [
+    "athletic hunk furry build, defined pecs and cut abs, narrow waist, strong bare thighs, dark tan fur with a white furry chest and stomach",
+    "athletic hunk furry build, defined pecs and cut abs, narrow waist, strong thighs, dark tan fur with a white furry chest and stomach"
+   ]
+  }
+ },
+ {
+  "id": "thrall-spirit-5",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {
+   "bodyText": [
+    "trim muscular hunk furry build, defined bare shoulders and arms, narrow waist, firm chest and flat abs, silver-white fur with a pure white chest, a smooth black tail",
+    "trim muscular hunk furry build, defined bare shoulders and upper arms, narrow waist, firm chest and flat abs, silver-white fur with a pure white chest, a smooth black tail"
+   ]
+  }
+ }
+]

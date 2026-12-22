@@ -1,0 +1,116 @@
+[
+ {
+  "id": "dark-4",
+  "why": [
+   "Body text says full bare chest and bare arms, but full black plate covers him from neck to foot, including the arms.",
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {
+   "bodyText": [
+    "tall, defined muscular build with a full bare chest, cut abs and strong bare arms, smooth ash-green skin",
+    "tall, defined muscular build with a full chest, cut abs and strong arms, smooth ash-green skin"
+   ]
+  }
+ },
+ {
+  "id": "spirit-unorthodox-3",
+  "why": [
+   "\"Boyishly handsome\" is a childlike word and may push the artist toward a childlike face; use \"ruggedly\" or \"gently handsome\"."
+  ],
+  "changed": {
+   "face": [
+    "a broad, boyishly handsome adult orc face with pale sage skin, shaggy light-brown hair falling over his brow and ears, soft green eyes under gentle sloping brows, dimpled cheeks, a light dusting of freckles across a wide rounded nose, a strong square jaw with short light-brown stubble, two small blunt tusks, pointed ears",
+    "a broad, gently handsome adult orc face with pale sage skin, shaggy light-brown hair falling over his brow and ears, soft green eyes under gentle sloping brows, dimpled cheeks, a light dusting of freckles across a wide rounded nose, a strong square jaw with short light-brown stubble, two small blunt tusks, pointed ears"
+   ]
+  }
+ },
+ {
+  "id": "thrall-nature-5",
+  "why": [
+   "Sentence says he forgets his chains, but his only restraint is a thin wrist cord with a wooden tag; there are no chains."
+  ],
+  "changed": {
+   "twist": [
+    "A brilliant orc seed breeder who studies every sprout and forgets his chains while he works.",
+    "A brilliant orc seed breeder who studies every sprout and forgets his wrist cord while he works."
+   ]
+  }
+ },
+ {
+  "id": "thrall-cooking-5",
+  "why": [
+   "Body text says a broad bare chest, but the hard hide cuirass covers his chest and abs down to the waist.",
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {
+   "bodyText": [
+    "massive and hard, a broad bare chest, sculpted abs, thick bare arms, heavy shoulders, grey-olive skin",
+    "massive and hard, a broad chest, sculpted abs, thick bare arms, heavy shoulders, grey-olive skin"
+   ]
+  }
+ },
+ {
+  "id": "thrall-melee-5",
+  "why": [
+   "The badge is pinned to \"one sword belt\", but the outfit has no sword belts, only a buckled arming jack and trunks with a flat waistband."
+  ],
+  "changed": {
+   "keepsake": [
+    "a small brass duelling-school badge with a plain crossed-swords picture, pinned to one sword belt",
+    "a small brass duelling-school badge with a plain crossed-swords picture, pinned to the chest of his arming jack"
+   ]
+  }
+ },
+ {
+  "id": "two-handed-heavy-1",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {}
+ },
+ {
+  "id": "two-handed-heavy-2",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {
+   "bodyText": [
+    "athletic, hard-muscled build with a defined chest, cut abs and strong thighs, bare moss-green skin",
+    "athletic, hard-muscled build with a defined chest, cut abs and strong thighs, moss-green skin"
+   ]
+  }
+ },
+ {
+  "id": "polearm-4",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {
+   "bodyText": [
+    "powerful bara build, huge bare pecs, sculpted abs, thick arms and heavy thighs, bright green skin",
+    "powerful bara build, huge pecs, sculpted abs, thick arms and heavy thighs, bright green skin"
+   ]
+  }
+ },
+ {
+  "id": "ranged-unorthodox-4",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {}
+ },
+ {
+  "id": "fae-4",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {}
+ },
+ {
+  "id": "animal-companion-1",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {}
+ }
+]

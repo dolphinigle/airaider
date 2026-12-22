@@ -249,7 +249,7 @@
   "name": "Desert dune guide",
   "twist": "A cold Desert guide who leads anyone across the dunes and leaves once the coin stops.",
   "job": "Survival (work skill)",
-  "rewritten": false,
+  "rewritten": true,
   "before": {
    "clothingFamily": "armored",
    "clothingSubtype": "mail under wraps",
@@ -273,15 +273,15 @@
   },
   "after": {
    "clothingFamily": "armored, heavy",
-   "clothingSubtype": "mail under wraps",
-   "clothes": "a close cold-grey light mail vest showing under a sun-bleached russet desert wrap crossed over one shoulder, lichen-yellow sash, fitted dark wrapped trousers, bound sandals, bare forearms",
+   "clothingSubtype": "half-plate, slim sleeveless cuirass hammered in wind-rippled sand ridges, southern dress",
+   "clothes": "a slim sleeveless half-plate of sand-scoured cold-grey steel, its breastplate and narrow belly plate hammered all over in soft slanting wave ridges like wind-blown sand, fitted close to his lean chest and hard waist and buckled shut at both sides with russet leather straps, ending at the waist in a plain rolled rim, a short-sleeved russet padded shirt under it showing only at the neck and upper arms, a thin lichen-yellow scarf wound once round the neck, bare forearms, a narrow russet belt, close-fitting russet trousers bound from knee to ankle with lichen-yellow cloth strips, worn leather sandals",
    "palette": [
     [
      "russet",
      "#8a4a34"
     ],
     [
-     "cold mail",
+     "cold steel",
      "#8b96a3"
     ],
     [
@@ -518,8 +518,8 @@
   },
   "after": {
    "clothingFamily": "armored, heavy",
-   "clothingSubtype": "brigandine, knee-length palace guard's coat with steel shoulder guards",
-   "clothes": "a knee-length palace guard's brigandine coat of night-indigo cloth over steel plates, set all over with rows of round gilt rivets, close over his huge chest and abs and buckled shut down the middle, wide palace-ochre borders along the collar, front and hem, layered steel shoulder guards, plated forearm guards, a wide white-jade sash, loose indigo trousers tucked into black cloth boots",
+   "clothingSubtype": "half-plate, sleeveless lacquered palace cuirass with an inlaid crescent moon and crescent shoulder plates, eastern dress",
+   "clothes": "a sleeveless half-plate in smooth night-indigo lacquered steel, a deep breastplate and one broad belly plate moulded to his huge chest and abs, buckled shut at both sides and ending at the waist, one great palace-ochre crescent moon inlaid across the chest with its points turned up, a wide crescent-shaped ochre-rimmed steel plate over each shoulder, thick arms bare down to plain indigo steel forearm guards, a flat white-jade cloth belt, very full white-jade trousers gathered into tall night-indigo boots with ochre soles",
    "palette": [
     [
      "night indigo",
@@ -567,8 +567,8 @@
   },
   "after": {
    "clothingFamily": "armored, light",
-   "clothingSubtype": "boiled-leather cuirass, sleeveless, of ridged crocodile leather",
-   "clothes": "a sleeveless bite-proof cuirass of thick boiled crocodile leather in swamp olive, big square ridged plates in level rows moulded to his chest and abs and ending at the waist, buckled shut at both sides with blackwater straps, its edges bound in alarm-yellow cord, one stiff ridged guard on the left shoulder, long hardened-leather forearm guards, a short blackwater hide loincloth, bare thighs, bare feet",
+   "clothingSubtype": "braided-leather cuirass, sleeveless, thick upright plaits with a flat zigzag-edged collar, southern dress",
+   "clothes": "a sleeveless bite-proof cuirass of fat swamp-olive leather braids, each as thick as his wrist, sewn tightly side by side and running upright from the shoulders to the waist, stiff and solid with no gaps, fitted over his chest and abs and laced shut down the left side with blackwater cord, a broad flat alarm-yellow leather collar lying over the collarbones and shoulders with a zigzag lower edge, bare upper arms, one long braided olive leather guard covering the right arm from elbow to knuckles, a short blackwater hide loincloth on an alarm-yellow cord belt, bare thighs, braided leather shin guards, bare feet",
    "palette": [
     [
      "swamp olive",

@@ -1,0 +1,64 @@
+[
+ {
+  "id": "tailoring-2",
+  "why": [
+   "Body text shows a bare midriff, but the one-piece romper's broad bib and waistband cover the front; only the sides and back are open."
+  ],
+  "changed": {
+   "bodyText": [
+    "an hourglass figure, a full bust, a clear waist, round hips, strong legs, warm brown skin with a bare midriff and shoulders, a calico cat tail",
+    "an hourglass figure, a full bust, a clear waist, round hips, strong legs, warm brown skin with a bare back and shoulders, a calico cat tail"
+   ]
+  }
+ },
+ {
+  "id": "animal-companion-4",
+  "why": [
+   "\"Cares for both their farms\" gives the mastiff its own farm; no second farm or owner exists in the row, so players would find it absurd."
+  ],
+  "changed": {
+   "twist": [
+    "A steady catkin farmhand who fights beside her great mastiff and cares for both their farms.",
+    "A steady catkin farmhand who fights beside her great mastiff and cares for both the dog and the farm."
+   ]
+  }
+ },
+ {
+  "id": "thrall-melee-3",
+  "why": [
+   "Work says she fights bare-knuckle bouts, but the kit, jobPiece and twist give her spiked iron knuckles on both fists."
+  ],
+  "changed": {
+   "work": [
+    "Melee: fights bare-knuckle bouts for show as a gladiator in the arena",
+    "Melee: fights iron-knuckle bouts for show as a gladiator in the arena"
+   ]
+  }
+ },
+ {
+  "id": "blood-2",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {}
+ },
+ {
+  "id": "thrall-animal-handling-2",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {
+   "bodyText": [
+    "an hourglass figure, a full bust, a clear waist and round hips, smooth pale ivory skin on bare arms and shoulders; a long sleek black tail",
+    "an hourglass figure, a full bust, a clear waist and round hips, smooth pale ivory skin on bare arms; a long sleek black tail"
+   ]
+  }
+ },
+ {
+  "id": "thrall-ranged-2",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {}
+ }
+]

@@ -1,0 +1,63 @@
+[
+ {
+  "id": "intimidation-5",
+  "why": [
+   "A leather leash with a gold-buckled collar, meant for people, reads as fetish gear; swap for a plain overseer's tool."
+  ],
+  "changed": {
+   "kit": [
+    "a long wine-red leather leash with a plain gold-buckled collar",
+    "a long plain wooden overseer's staff with a wine-red leather grip"
+   ]
+  }
+ },
+ {
+  "id": "melee-natural-or-beast-3",
+  "why": [
+   "Transform names a bolero, band top and skirt stretched to fit, but she wears a one-piece strapless black satin playsuit with short puffed legs."
+  ],
+  "changed": {
+   "transform": [
+    "a compact, curvy badger-woman with thick silver-grey fur, a white face with two bold black stripes, long white digging claws, small round ears, a bushy tail and bright pink eyes, her bolero, band top and skirt stretched to fit",
+    "a compact, curvy badger-woman with thick silver-grey fur, a white face with two bold black stripes, long white digging claws, small round ears, a bushy tail and bright pink eyes, her strapless black satin playsuit stretched to fit"
+   ]
+  }
+ },
+ {
+  "id": "draconic-2",
+  "why": [
+   "Close wool breeches are worn under the skirt, yet the text says one bare thigh shows through the slit."
+  ],
+  "changed": {
+   "clothes": [
+    "a sleeveless charcoal-teal robe-dress with a high standing collar edged in old gold and a diamond-shaped cleavage window, fitted through the waist and falling to the ankle, slit up one side to mid-thigh; a wide dragon-rose cloth sash wound twice around the waist, close dragon-rose wool breeches under the skirt, soft old-gold leather boots to the knee; bare arms, the cleavage window and one thigh show",
+    "a sleeveless charcoal-teal robe-dress with a high standing collar edged in old gold and a diamond-shaped cleavage window, fitted through the waist and falling to the ankle, slit up one side to mid-thigh; a wide dragon-rose cloth sash wound twice around the waist, close dragon-rose wool breeches under the skirt, soft old-gold leather boots to the knee; bare arms, the cleavage window and one breeches-clad thigh show"
+   ]
+  }
+ },
+ {
+  "id": "draconic-4",
+  "why": [
+   "Body text gives a bare midriff, but the cuirass covers chest and belly, buckled shut from collarbone to hip.",
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {
+   "bodyText": [
+    "toned, powerful muscle, broad firm shoulders, a hard defined stomach and strong thighs; deep green skin with a warm sheen over bare arms and midriff",
+    "toned, powerful muscle, broad firm shoulders, a hard defined stomach and strong thighs; deep green skin with a warm sheen over bare shoulders and upper arms"
+   ]
+  }
+ },
+ {
+  "id": "thrall-crafting-5",
+  "why": [
+   "Body text gives a bare midriff, but the one-piece halter slip with opaque lining covers her front down to the upper thigh."
+  ],
+  "changed": {
+   "bodyText": [
+    "tall and willowy, long legs, a narrow waist, a lightly toned bare midriff, smooth golden-green skin",
+    "tall and willowy, long legs, a narrow waist, a lightly toned midriff, smooth golden-green skin"
+   ]
+  }
+ }
+]

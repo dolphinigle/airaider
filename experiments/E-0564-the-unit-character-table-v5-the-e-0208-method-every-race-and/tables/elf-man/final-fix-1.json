@@ -1,0 +1,101 @@
+[
+ {
+  "id": "weapon-and-shield-4",
+  "why": [
+   "Body text says huge bare chest and bare thighs, but the outfit is a closed leather jerkin and wool breeches covering both.",
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {
+   "bodyText": [
+    "massively muscled, a huge bare chest, sculpted abs, thick arms and powerful bare thighs, tanned skin",
+    "massively muscled, a huge chest, sculpted abs, thick arms and powerful thighs, tanned skin"
+   ]
+  }
+ },
+ {
+  "id": "throwing-2",
+  "why": [
+   "Body text gives him bare throwing arms, plural, but the coat has a long padded sleeve on the left; only the right arm is bare.",
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {
+   "bodyText": [
+    "athletic hunk build, broad shoulders, big bare throwing arms, firm chest and tight waist, golden-tan skin",
+    "athletic hunk build, broad shoulders, big arms, the right throwing arm bare, firm chest and tight waist, golden-tan skin"
+   ]
+  }
+ },
+ {
+  "id": "draconic-1",
+  "why": [
+   "Body text shows a bare back, arms and flanks, but the full plate covers him from neck to foot.",
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {
+   "bodyText": [
+    "broad shoulders, firm chest and a tight waist, dusky deep brown skin over a muscular bare back, arms and flanks",
+    "broad shoulders, firm chest and a tight waist, dusky deep brown skin over a muscular back, arms and flanks"
+   ]
+  }
+ },
+ {
+  "id": "spirit-unorthodox-4",
+  "why": [
+   "Body text gives him bare arms, but the full plate covers him from neck to foot, with plated arms and gauntlets.",
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {
+   "bodyText": [
+    "tall and well built with broad shoulders, firm muscular bare arms, a strong chest and a trim waist, smooth brown skin",
+    "tall and well built with broad shoulders, firm muscular arms, a strong chest and a trim waist, smooth brown skin"
+   ]
+  }
+ },
+ {
+  "id": "smithing-4",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {}
+ },
+ {
+  "id": "survival-5",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {}
+ },
+ {
+  "id": "weapon-and-shield-2",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {
+   "bodyText": [
+    "athletic and powerful, wide shoulders, thick bare arms with strong forearms, a solid chest and trim waist, sun-bronzed skin",
+    "athletic and powerful, wide shoulders, thick arms with strong forearms, a solid chest and trim waist, sun-bronzed skin"
+   ]
+  }
+ },
+ {
+  "id": "bow-4",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {}
+ },
+ {
+  "id": "dark-2",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {}
+ },
+ {
+  "id": "blood-4",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {}
+ }
+]

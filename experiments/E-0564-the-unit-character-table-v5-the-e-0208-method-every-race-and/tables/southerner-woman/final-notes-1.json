@@ -1,0 +1,52 @@
+[
+ {
+  "id": "smithing-2",
+  "what": "colour",
+  "fields": [
+   "clothes"
+  ],
+  "why": "Brass yellow leads the palette, but the clothes show it only on a belt buckle; the metal accents are copper, which is not in the palette."
+ },
+ {
+  "id": "two-handed-heavy-4",
+  "what": "contradiction",
+  "fields": [
+   "bodyText"
+  ],
+  "why": "Body text shows bare arms and midriff, but she wears closed full plate with jointed belly plates, full plate arms and gauntlets."
+ },
+ {
+  "id": "fire-2",
+  "what": "contradiction",
+  "fields": [
+   "bodyText"
+  ],
+  "why": "Body text shows a bare midriff, but the one-piece gown's fitted bodice and wide brocade waistband cover it."
+ },
+ {
+  "id": "draconic-3",
+  "what": "contradiction",
+  "fields": [
+   "twist",
+   "kit"
+  ],
+  "why": "The twist calls her dragon spirit azure, but the kit makes the same dragon emerald, so an artist cannot tell which colour to paint."
+ },
+ {
+  "id": "thrall-roguery-4",
+  "what": "contradiction",
+  "fields": [
+   "bodyText"
+  ],
+  "why": "Body text shows a bare midriff and back, but the knee-length kameez, slit only at the sides, covers the belly."
+ },
+ {
+  "id": "thrall-ranged-1",
+  "what": "contradiction",
+  "fields": [
+   "face",
+   "expression"
+  ],
+  "why": "Expression gives a faint closed smile, while the face text says full unsmiling lips; the mouth cannot be both."
+ }
+]

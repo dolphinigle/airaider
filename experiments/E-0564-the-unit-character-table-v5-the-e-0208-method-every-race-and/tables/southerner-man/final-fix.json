@@ -1,0 +1,54 @@
+[
+ {
+  "id": "leadership-5",
+  "why": [
+   "Main tunic is cream, which is not in the palette; rope yellow is missing from the clothes and sea lavender, the first colour, is only trim."
+  ],
+  "changed": {
+   "clothes": [
+    "short waist-length fitted cream steward's tunic straining over the chest, sea-lavender trim, a warm-brown sash knotted at the side hip and tucked, snug fitted warm-brown cotton trousers on a plain belt with nothing hanging from it",
+    "short waist-length fitted sea-lavender steward's tunic straining over the chest, rope-yellow trim, a rope-yellow sash knotted at the side hip and tucked, snug fitted warm-brown cotton trousers on a plain belt with nothing hanging from it"
+   ]
+  }
+ },
+ {
+  "id": "animal-handling-3",
+  "why": [
+   "The only main garment is sand-white, not in the palette; donkey brown is missing and sea blue is only a thin hat cord."
+  ],
+  "changed": {
+   "lowerGarment": [
+    "snug rolled sand-white knee breeches on a plain rope belt with nothing hanging from it",
+    "snug rolled donkey-brown knee breeches on a plain sea-blue rope belt with nothing hanging from it"
+   ],
+   "clothes": [
+    "bare chest, snug rolled sand-white knee breeches on a plain rope belt with nothing hanging from it, a wide straw hat hanging behind his back on a sea-blue cord, bare feet",
+    "bare chest, snug rolled donkey-brown knee breeches on a plain sea-blue rope belt with nothing hanging from it, a wide straw hat hanging behind his back on a sea-blue cord, bare feet"
+   ]
+  }
+ },
+ {
+  "id": "ranged-unorthodox-1",
+  "why": [
+   "Red desert, the first palette colour, is on no garment; the clothes are only grey fur, uncoloured hide and plum beads."
+  ],
+  "changed": {
+   "clothes": [
+    "short grey fur hip wrap over a hide loincloth, plum-dyed bone-bead belt, bare chest, ochre paint stripes on the arms, wolf-fur shin wraps",
+    "short grey fur hip wrap over a desert-red hide loincloth, plum-dyed bone-bead belt, bare chest, ochre paint stripes on the arms, wolf-fur shin wraps"
+   ]
+  }
+ },
+ {
+  "id": "survival-4",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {
+   "bodyText": [
+    "a lean, wiry build, long ropy arms and a hard narrow torso, sun-tanned skin on the bare forearms and throat",
+    "a lean, wiry build, long ropy arms and a hard narrow torso, sun-tanned skin on the bare forearms"
+   ]
+  }
+ }
+]

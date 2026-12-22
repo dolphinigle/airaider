@@ -1,0 +1,26 @@
+[
+ {
+  "id": "artistry-1",
+  "why": [
+   "Knee-length under-tunic cannot show at the hem of a himation reaching the shins, and wearing a tunic conflicts with the bare right half of chest."
+  ],
+  "changed": {
+   "clothes": [
+    "a wide pearl-white wool himation draped from the left shoulder and wrapped round the hips to the shins, leaving the right half of his chest and the right arm bare, edged with a pale gold meander border and pinned at the shoulder with a round gold brooch, worn over a knee-length midnight-teal under-tunic that shows at the hem, a pale gold armband on the bare upper arm, sandals with pale gold straps laced to mid-calf",
+    "a wide pearl-white wool himation draped from the left shoulder and wrapped round the hips to the shins, leaving the right half of his chest and the right arm bare, edged with a pale gold meander border and pinned at the shoulder with a round gold brooch, worn over a slightly longer midnight-teal waist wrap that shows at the hem, a pale gold armband on the bare upper arm, sandals with pale gold straps laced to mid-calf"
+   ]
+  }
+ },
+ {
+  "id": "thrall-smithing-1",
+  "why": [
+   "bodyText says \"defined bare arms\" and flushed shoulders, but the outfit has long tight sleeves to the cuffs, so the arms are fully covered."
+  ],
+  "changed": {
+   "bodyText": [
+    "a fit, broad-shouldered build with a narrow waist, fair skin flushed pink at the neck and shoulders, defined bare arms",
+    "a fit, broad-shouldered build with a narrow waist, fair skin quick to flush pink, defined arms"
+   ]
+  }
+ }
+]
