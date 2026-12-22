@@ -1,0 +1,1679 @@
+{
+ "random": [
+  {
+   "cat": "Anybody, any week",
+   "what": "One person on an ordinary day",
+   "names": null,
+   "unit": "",
+   "count": 1,
+   "each": 170,
+   "stars": [
+    110,
+    34,
+    18,
+    6,
+    2
+   ],
+   "note": "",
+   "total": 170
+  },
+  {
+   "cat": "Anybody, any week",
+   "what": "Two people together",
+   "names": null,
+   "unit": "",
+   "count": 1,
+   "each": 140,
+   "stars": [
+    100,
+    28,
+    10,
+    2,
+    0
+   ],
+   "note": "",
+   "total": 140
+  },
+  {
+   "cat": "Anybody, any week",
+   "what": "The whole company together: meals, games, evenings",
+   "names": null,
+   "unit": "",
+   "count": 1,
+   "each": 100,
+   "stars": [
+    60,
+    20,
+    12,
+    5,
+    3
+   ],
+   "note": "",
+   "total": 100
+  },
+  {
+   "cat": "Anybody, any week",
+   "what": "A moment with no story: snow, light, a view",
+   "names": null,
+   "unit": "",
+   "count": 1,
+   "each": 80,
+   "stars": [
+    80,
+    0,
+    0,
+    0,
+    0
+   ],
+   "note": "",
+   "total": 80
+  },
+  {
+   "cat": "Anybody, any week",
+   "what": "Animals at the fort",
+   "names": null,
+   "unit": "",
+   "count": 1,
+   "each": 60,
+   "stars": [
+    42,
+    10,
+    6,
+    2,
+    0
+   ],
+   "note": "",
+   "total": 60
+  },
+  {
+   "cat": "Anybody, any week",
+   "what": "Small mishaps and losses",
+   "names": null,
+   "unit": "",
+   "count": 1,
+   "each": 60,
+   "stars": [
+    40,
+    14,
+    6,
+    0,
+    0
+   ],
+   "note": "",
+   "total": 60
+  },
+  {
+   "cat": "Anybody, any week",
+   "what": "Visitors: pedlars, singers, strangers",
+   "names": null,
+   "unit": "",
+   "count": 1,
+   "each": 85,
+   "stars": [
+    36,
+    20,
+    16,
+    9,
+    4
+   ],
+   "note": "",
+   "total": 85
+  },
+  {
+   "cat": "Anybody, any week",
+   "what": "Somebody asks us for help",
+   "names": null,
+   "unit": "",
+   "count": 1,
+   "each": 45,
+   "stars": [
+    8,
+    10,
+    14,
+    9,
+    4
+   ],
+   "note": "",
+   "total": 45
+  },
+  {
+   "cat": "Anybody, any week",
+   "what": "Something found",
+   "names": null,
+   "unit": "",
+   "count": 1,
+   "each": 41,
+   "stars": [
+    8,
+    8,
+    12,
+    9,
+    4
+   ],
+   "note": "",
+   "total": 41
+  },
+  {
+   "cat": "Anybody, any week",
+   "what": "Thieves, cheats and trouble",
+   "names": null,
+   "unit": "",
+   "count": 1,
+   "each": 36,
+   "stars": [
+    4,
+    8,
+    13,
+    8,
+    3
+   ],
+   "note": "",
+   "total": 36
+  },
+  {
+   "cat": "A merc's own nature",
+   "what": "Personality",
+   "names": [
+    "Brave",
+    "Craven",
+    "Calm",
+    "Wrathful",
+    "Humble",
+    "Proud",
+    "Patient",
+    "Reckless",
+    "Gregarious",
+    "Quiet",
+    "Kind",
+    "Cruel",
+    "Stubborn",
+    "Fickle",
+    "Zealous",
+    "Cynical",
+    "Chaste",
+    "Lustful",
+    "Temperate",
+    "Greedy",
+    "Honest",
+    "Deceitful",
+    "Diligent",
+    "Lazy"
+   ],
+   "unit": "personalities",
+   "count": 24,
+   "each": 3,
+   "stars": [
+    48,
+    16,
+    8,
+    0,
+    0
+   ],
+   "note": "Each gets two small ones (1★), one good and one bad, and one bigger.",
+   "total": 72
+  },
+  {
+   "cat": "A merc's own nature",
+   "what": "What they were before",
+   "names": [
+    "Soldier",
+    "Officer",
+    "Knight",
+    "Mercenary",
+    "Fighter",
+    "Jailer",
+    "Thug",
+    "Bandit",
+    "Thief",
+    "Assassin",
+    "Farmer",
+    "Hunter",
+    "Nomad",
+    "Wanderer",
+    "Sailor",
+    "Laborer",
+    "Freed Thrall",
+    "Smith",
+    "Craftsman",
+    "Engineer",
+    "Tailor",
+    "Cook",
+    "Attendant",
+    "Merchant",
+    "Scholar",
+    "Scientist",
+    "Healer",
+    "Apprentice",
+    "Wizard",
+    "Witch",
+    "Priest",
+    "Monk",
+    "Shaman",
+    "Noble",
+    "Official",
+    "Courtier",
+    "Entertainer",
+    "Artist"
+   ],
+   "unit": "backgrounds",
+   "count": 38,
+   "each": 5,
+   "stars": [
+    114,
+    38,
+    30,
+    6,
+    2
+   ],
+   "note": "",
+   "total": 190
+  },
+  {
+   "cat": "A merc's own nature",
+   "what": "Body and looks",
+   "names": [
+    "strong",
+    "weak",
+    "tough",
+    "frail",
+    "nimble",
+    "clumsy",
+    "clever",
+    "dim",
+    "handsome or beautiful",
+    "ugly",
+    "tall",
+    "short",
+    "sharp-eyed",
+    "scarred"
+   ],
+   "unit": "traits",
+   "count": 14,
+   "each": 4,
+   "stars": [
+    28,
+    21,
+    7,
+    0,
+    0
+   ],
+   "note": "",
+   "total": 56
+  },
+  {
+   "cat": "A merc's own nature",
+   "what": "Build",
+   "names": [
+    "Hunk",
+    "Muscular",
+    "Beefy",
+    "Burly",
+    "Chubby",
+    "Lean",
+    "Mature",
+    "Slender",
+    "Curvy",
+    "Voluptuous",
+    "Athletic",
+    "Thick"
+   ],
+   "unit": "builds",
+   "count": 12,
+   "each": 2,
+   "stars": [
+    12,
+    12,
+    0,
+    0,
+    0
+   ],
+   "note": "",
+   "total": 24
+  },
+  {
+   "cat": "A merc's own nature",
+   "what": "Temper",
+   "names": [
+    "Depressive",
+    "Pessimist",
+    "Optimist",
+    "Sanguine"
+   ],
+   "unit": "tempers",
+   "count": 4,
+   "each": 4,
+   "stars": [
+    8,
+    8,
+    0,
+    0,
+    0
+   ],
+   "note": "",
+   "total": 16
+  },
+  {
+   "cat": "A merc's own nature",
+   "what": "Where they are in life",
+   "names": [
+    "new to the company",
+    "a year with us",
+    "the only one of their people",
+    "just levelled up",
+    "first kill",
+    "a master of their skill",
+    "in high spirits",
+    "in low spirits",
+    "away on a loan",
+    "in a lesson",
+    "no work this week",
+    "a 5★ merc"
+   ],
+   "unit": "situations",
+   "count": 12,
+   "each": 5,
+   "stars": [
+    24,
+    24,
+    8,
+    4,
+    0
+   ],
+   "note": "",
+   "total": 60
+  },
+  {
+   "cat": "Two of our people",
+   "what": "What they are to each other",
+   "names": [
+    "friends",
+    "best friends",
+    "rivals",
+    "sworn enemies",
+    "lovers",
+    "engaged",
+    "married",
+    "exes"
+   ],
+   "unit": "relationships",
+   "count": 8,
+   "each": 10,
+   "stars": [
+    40,
+    28,
+    8,
+    4,
+    0
+   ],
+   "note": "",
+   "total": 80
+  },
+  {
+   "cat": "Two of our people",
+   "what": "Family",
+   "names": [
+    "parent and grown child",
+    "brothers and sisters"
+   ],
+   "unit": "kinds",
+   "count": 2,
+   "each": 15,
+   "stars": [
+    16,
+    8,
+    4,
+    2,
+    0
+   ],
+   "note": "",
+   "total": 30
+  },
+  {
+   "cat": "Two of our people",
+   "what": "Opposite personalities",
+   "names": [
+    "Brave and Craven",
+    "Calm and Wrathful",
+    "Humble and Proud",
+    "Patient and Reckless",
+    "Gregarious and Quiet",
+    "Kind and Cruel",
+    "Stubborn and Fickle",
+    "Zealous and Cynical",
+    "Chaste and Lustful",
+    "Temperate and Greedy",
+    "Honest and Deceitful",
+    "Diligent and Lazy"
+   ],
+   "unit": "pairs",
+   "count": 12,
+   "each": 5,
+   "stars": [
+    36,
+    18,
+    6,
+    0,
+    0
+   ],
+   "note": "",
+   "total": 60
+  },
+  {
+   "cat": "Two of our people",
+   "what": "Two of the same personality",
+   "names": [
+    "Brave",
+    "Craven",
+    "Calm",
+    "Wrathful",
+    "Humble",
+    "Proud",
+    "Patient",
+    "Reckless",
+    "Gregarious",
+    "Quiet",
+    "Kind",
+    "Cruel",
+    "Stubborn",
+    "Fickle",
+    "Zealous",
+    "Cynical",
+    "Chaste",
+    "Lustful",
+    "Temperate",
+    "Greedy",
+    "Honest",
+    "Deceitful",
+    "Diligent",
+    "Lazy"
+   ],
+   "unit": "personalities",
+   "count": 24,
+   "each": 1,
+   "stars": [
+    16,
+    8,
+    0,
+    0,
+    0
+   ],
+   "note": "",
+   "total": 24
+  },
+  {
+   "cat": "Two of our people",
+   "what": "Other mixes of two personalities",
+   "names": null,
+   "unit": "mixes",
+   "count": 60,
+   "each": 1,
+   "stars": [
+    36,
+    18,
+    6,
+    0,
+    0
+   ],
+   "note": "Only the mixes that give a good story, such as a proud merc and a kind one. There are 264 possible.",
+   "total": 60
+  },
+  {
+   "cat": "Two of our people",
+   "what": "Two different peoples",
+   "names": null,
+   "unit": "pairs",
+   "count": 36,
+   "each": 1,
+   "stars": [
+    24,
+    12,
+    0,
+    0,
+    0
+   ],
+   "note": "Every pair of the nine peoples once: an orc and an elf, a wolfkin and a catfolk.",
+   "total": 36
+  },
+  {
+   "cat": "A merc and a thrall",
+   "what": "By the merc's personality",
+   "names": [
+    "Brave",
+    "Craven",
+    "Calm",
+    "Wrathful",
+    "Humble",
+    "Proud",
+    "Patient",
+    "Reckless",
+    "Gregarious",
+    "Quiet",
+    "Kind",
+    "Cruel",
+    "Stubborn",
+    "Fickle",
+    "Zealous",
+    "Cynical",
+    "Chaste",
+    "Lustful",
+    "Temperate",
+    "Greedy",
+    "Honest",
+    "Deceitful",
+    "Diligent",
+    "Lazy"
+   ],
+   "unit": "personalities",
+   "count": 24,
+   "each": 4,
+   "stars": [
+    48,
+    32,
+    12,
+    4,
+    0
+   ],
+   "note": "",
+   "total": 96
+  },
+  {
+   "cat": "A merc and a thrall",
+   "what": "By the thrall's disposition",
+   "names": [
+    "Brainwashed",
+    "Captured noble",
+    "Charmer",
+    "Cheerful survivor",
+    "Cold",
+    "Defiant",
+    "Devoted",
+    "Docile",
+    "Dramatic",
+    "Earnest worker",
+    "Enduring",
+    "Fearful",
+    "Masochistic",
+    "Menacing",
+    "Obsessive",
+    "Resentful",
+    "Resigned",
+    "Schemer",
+    "Serene",
+    "Shy",
+    "Unruffled",
+    "Broken will",
+    "Perfectly trained",
+    "Content in slavery",
+    "Longing",
+    "Willing",
+    "Blind loyalty",
+    "Violent",
+    "Gagged defiant",
+    "Gagged obedient"
+   ],
+   "unit": "dispositions",
+   "count": 30,
+   "each": 3,
+   "stars": [
+    60,
+    24,
+    6,
+    0,
+    0
+   ],
+   "note": "",
+   "total": 90
+  },
+  {
+   "cat": "A merc and a thrall",
+   "what": "By what is between them",
+   "names": [
+    "a guard and a thrall",
+    "a healer and a sick thrall",
+    "working side by side",
+    "a merc who was once a thrall",
+    "the same people",
+    "old enemies",
+    "a master and the thrall who serves them",
+    "a teacher and a learner"
+   ],
+   "unit": "situations",
+   "count": 8,
+   "each": 8,
+   "stars": [
+    32,
+    16,
+    12,
+    4,
+    0
+   ],
+   "note": "",
+   "total": 64
+  },
+  {
+   "cat": "The thralls",
+   "what": "One thrall, by disposition",
+   "names": [
+    "Brainwashed",
+    "Captured noble",
+    "Charmer",
+    "Cheerful survivor",
+    "Cold",
+    "Defiant",
+    "Devoted",
+    "Docile",
+    "Dramatic",
+    "Earnest worker",
+    "Enduring",
+    "Fearful",
+    "Masochistic",
+    "Menacing",
+    "Obsessive",
+    "Resentful",
+    "Resigned",
+    "Schemer",
+    "Serene",
+    "Shy",
+    "Unruffled",
+    "Broken will",
+    "Perfectly trained",
+    "Content in slavery",
+    "Longing",
+    "Willing",
+    "Blind loyalty",
+    "Violent",
+    "Gagged defiant",
+    "Gagged obedient"
+   ],
+   "unit": "dispositions",
+   "count": 30,
+   "each": 5,
+   "stars": [
+    90,
+    45,
+    12,
+    3,
+    0
+   ],
+   "note": "",
+   "total": 150
+  },
+  {
+   "cat": "The thralls",
+   "what": "One thrall, by people",
+   "names": [
+    "northerners",
+    "westerners",
+    "easterners",
+    "southerners",
+    "wolfkin",
+    "catfolk",
+    "elves",
+    "dragonkin",
+    "orcs"
+   ],
+   "unit": "peoples",
+   "count": 9,
+   "each": 3,
+   "stars": [
+    18,
+    9,
+    0,
+    0,
+    0
+   ],
+   "note": "",
+   "total": 27
+  },
+  {
+   "cat": "The thralls",
+   "what": "All the thralls",
+   "names": [
+    "at work",
+    "at night",
+    "at meals",
+    "being punished",
+    "a new one arrives",
+    "sick or hurt",
+    "the weather",
+    "plotting or hoping"
+   ],
+   "unit": "moments",
+   "count": 8,
+   "each": 9,
+   "stars": [
+    40,
+    16,
+    12,
+    2,
+    2
+   ],
+   "note": "",
+   "total": 72
+  },
+  {
+   "cat": "Work at a building",
+   "what": "Ordinary and bigger days at a job",
+   "names": [
+    "Farm",
+    "Pasture",
+    "Hunter's Lodge",
+    "Work Yard",
+    "Mine",
+    "Workshop",
+    "Tailor",
+    "Smithy",
+    "Alchemy Lab",
+    "Apothecary",
+    "Kitchen",
+    "Brewery",
+    "Shrine",
+    "Mage Tower",
+    "Scriptorium",
+    "Atelier",
+    "Mess Hall",
+    "Tavern",
+    "Bathhouse",
+    "Laundry",
+    "Infirmary",
+    "Common Room",
+    "Dormitory",
+    "Library",
+    "Colosseum",
+    "Salon",
+    "Tournament Grounds",
+    "Museum",
+    "Garden",
+    "Zoo",
+    "Guild Hall",
+    "Armory",
+    "Port",
+    "Torture Chamber",
+    "Pillory Hall",
+    "Watchtower",
+    "Captive Market",
+    "Broker's Hall",
+    "Inn",
+    "Training Ground",
+    "Training Pit",
+    "Embassy"
+   ],
+   "unit": "buildings with a job",
+   "count": 42,
+   "each": 9,
+   "stars": [
+    210,
+    126,
+    42,
+    0,
+    0
+   ],
+   "note": "Each building gets five 1★, three 2★ and one 3★.",
+   "total": 378
+  },
+  {
+   "cat": "Work at a building",
+   "what": "Huge days at a job",
+   "names": null,
+   "unit": "picked buildings",
+   "count": 32,
+   "each": 1,
+   "stars": [
+    0,
+    0,
+    0,
+    27,
+    5
+   ],
+   "note": "Masterpieces, disasters and discoveries, where the building suits one.",
+   "total": 32
+  },
+  {
+   "cat": "A need or a comfort in use",
+   "what": "Each thing the mercs' needs use",
+   "names": null,
+   "unit": "things",
+   "count": 67,
+   "each": 1,
+   "stars": [
+    67,
+    0,
+    0,
+    0,
+    0
+   ],
+   "note": "10 each for food, drink, washing, clothing, medicine and leisure, and 7 for the bedrooms.",
+   "total": 67
+  },
+  {
+   "cat": "A need or a comfort in use",
+   "what": "Each thing the thralls' needs use",
+   "names": null,
+   "unit": "things",
+   "count": 42,
+   "each": 1,
+   "stars": [
+    42,
+    0,
+    0,
+    0,
+    0
+   ],
+   "note": "14 each for food, discipline and care.",
+   "total": 42
+  },
+  {
+   "cat": "A need or a comfort in use",
+   "what": "Each switch on a building",
+   "names": null,
+   "unit": "switches",
+   "count": 99,
+   "each": 1,
+   "stars": [
+    99,
+    0,
+    0,
+    0,
+    0
+   ],
+   "note": "33 buildings with 3 each, such as Copying at the Library.",
+   "total": 99
+  },
+  {
+   "cat": "A need or a comfort in use",
+   "what": "A need going very well or badly",
+   "names": [
+    "mercs' food",
+    "drink",
+    "washing",
+    "clothing",
+    "medicine",
+    "leisure",
+    "bedrooms",
+    "thralls' food",
+    "thralls' discipline",
+    "thralls' care"
+   ],
+   "unit": "needs",
+   "count": 10,
+   "each": 4,
+   "stars": [
+    0,
+    40,
+    0,
+    0,
+    0
+   ],
+   "note": "",
+   "total": 40
+  },
+  {
+   "cat": "One of the nine peoples",
+   "what": "In each season (4 seasons × 2)",
+   "names": [
+    "northerners",
+    "westerners",
+    "easterners",
+    "southerners",
+    "wolfkin",
+    "catfolk",
+    "elves",
+    "dragonkin",
+    "orcs"
+   ],
+   "unit": "peoples",
+   "count": 9,
+   "each": 8,
+   "stars": [
+    54,
+    18,
+    0,
+    0,
+    0
+   ],
+   "note": "",
+   "total": 72
+  },
+  {
+   "cat": "One of the nine peoples",
+   "what": "Their customs, food and home",
+   "names": [
+    "northerners",
+    "westerners",
+    "easterners",
+    "southerners",
+    "wolfkin",
+    "catfolk",
+    "elves",
+    "dragonkin",
+    "orcs"
+   ],
+   "unit": "peoples",
+   "count": 9,
+   "each": 8,
+   "stars": [
+    45,
+    18,
+    9,
+    0,
+    0
+   ],
+   "note": "",
+   "total": 72
+  },
+  {
+   "cat": "On the quest",
+   "what": "The kind of place",
+   "names": [
+    "wilderness",
+    "frozen mountains",
+    "caves",
+    "waterside",
+    "wastes",
+    "ruins",
+    "settlement",
+    "stronghold",
+    "sanctum",
+    "otherworld"
+   ],
+   "unit": "kinds of place",
+   "count": 10,
+   "each": 12,
+   "stars": [
+    40,
+    40,
+    30,
+    10,
+    0
+   ],
+   "note": "",
+   "total": 120
+  },
+  {
+   "cat": "On the quest",
+   "what": "The enemy they met",
+   "names": [
+    "Insects",
+    "Slimes",
+    "Ghosts",
+    "Cultists",
+    "Demons",
+    "Devils",
+    "Greenskins",
+    "Mermen",
+    "Zombies",
+    "Gargoyles",
+    "Plants",
+    "Dragons",
+    "Skeletons",
+    "Eldritch",
+    "Vampires",
+    "Inquisitors",
+    "Ensorcelled thralls",
+    "Spirits",
+    "Golems",
+    "Constructs",
+    "Celestials",
+    "Bandits",
+    "Slavers",
+    "Soldiers",
+    "Tribesmen",
+    "Beasts"
+   ],
+   "unit": "enemies",
+   "count": 26,
+   "each": 3,
+   "stars": [
+    13,
+    26,
+    26,
+    13,
+    0
+   ],
+   "note": "",
+   "total": 78
+  },
+  {
+   "cat": "On the quest",
+   "what": "The weather there",
+   "names": [
+    "clear",
+    "rain",
+    "storm",
+    "snowfall",
+    "fog",
+    "sandstorm",
+    "ashfall",
+    "gloom",
+    "dust",
+    "smoke",
+    "cold snap"
+   ],
+   "unit": "weathers",
+   "count": 11,
+   "each": 4,
+   "stars": [
+    22,
+    11,
+    11,
+    0,
+    0
+   ],
+   "note": "",
+   "total": 44
+  },
+  {
+   "cat": "On the quest",
+   "what": "How it went",
+   "names": [
+    "won",
+    "lost",
+    "somebody went down",
+    "somebody shone"
+   ],
+   "unit": "outcomes",
+   "count": 4,
+   "each": 10,
+   "stars": [
+    12,
+    12,
+    12,
+    4,
+    0
+   ],
+   "note": "",
+   "total": 40
+  },
+  {
+   "cat": "On the quest",
+   "what": "On the road",
+   "names": [
+    "setting out",
+    "the campfire",
+    "a night at an inn",
+    "people they met",
+    "a detour",
+    "the way home"
+   ],
+   "unit": "moments",
+   "count": 6,
+   "each": 13,
+   "stars": [
+    40,
+    24,
+    8,
+    3,
+    3
+   ],
+   "note": "",
+   "total": 78
+  },
+  {
+   "cat": "The whole company",
+   "what": "The seasons",
+   "names": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+   ],
+   "unit": "seasons",
+   "count": 4,
+   "each": 10,
+   "stars": [
+    16,
+    12,
+    8,
+    2,
+    2
+   ],
+   "note": "",
+   "total": 40
+  },
+  {
+   "cat": "The whole company",
+   "what": "The land around the fort",
+   "names": [
+    "plains",
+    "forest",
+    "jungle",
+    "riverlands",
+    "savanna",
+    "hills",
+    "mountains",
+    "waterside",
+    "marsh",
+    "taiga",
+    "tundra",
+    "desert",
+    "volcanic"
+   ],
+   "unit": "lands",
+   "count": 13,
+   "each": 4,
+   "stars": [
+    26,
+    13,
+    13,
+    0,
+    0
+   ],
+   "note": "",
+   "total": 52
+  },
+  {
+   "cat": "The whole company",
+   "what": "Buildings where nobody works",
+   "names": [
+    "Gate",
+    "War Room",
+    "Arsenal",
+    "Reliquary",
+    "Market",
+    "Contracts Office",
+    "Warehouse",
+    "Prison",
+    "Thrall Mess",
+    "Discipline Yard",
+    "Captive Yard"
+   ],
+   "unit": "buildings",
+   "count": 11,
+   "each": 4,
+   "stars": [
+    22,
+    22,
+    0,
+    0,
+    0
+   ],
+   "note": "",
+   "total": 44
+  },
+  {
+   "cat": "The whole company",
+   "what": "Our stores",
+   "names": [
+    "far too much of something",
+    "almost out of something"
+   ],
+   "unit": "states",
+   "count": 2,
+   "each": 20,
+   "stars": [
+    10,
+    14,
+    12,
+    4,
+    0
+   ],
+   "note": "",
+   "total": 40
+  },
+  {
+   "cat": "The whole company",
+   "what": "Our gold",
+   "names": [
+    "rich",
+    "nearly broke"
+   ],
+   "unit": "states",
+   "count": 2,
+   "each": 12,
+   "stars": [
+    4,
+    4,
+    8,
+    4,
+    4
+   ],
+   "note": "",
+   "total": 24
+  },
+  {
+   "cat": "The whole company",
+   "what": "Holy days, feasts and fight nights",
+   "names": null,
+   "unit": "",
+   "count": 1,
+   "each": 25,
+   "stars": [
+    10,
+    8,
+    3,
+    2,
+    2
+   ],
+   "note": "",
+   "total": 25
+  },
+  {
+   "cat": "The whole company",
+   "what": "Being well known",
+   "names": null,
+   "unit": "",
+   "count": 1,
+   "each": 25,
+   "stars": [
+    0,
+    5,
+    8,
+    8,
+    4
+   ],
+   "note": "Any time after we are famous; the fame steps themselves are in part 2.",
+   "total": 25
+  },
+  {
+   "cat": "The captives",
+   "what": "A captive, by disposition",
+   "names": [
+    "Brainwashed",
+    "Captured noble",
+    "Charmer",
+    "Cheerful survivor",
+    "Cold",
+    "Defiant",
+    "Devoted",
+    "Docile",
+    "Dramatic",
+    "Earnest worker",
+    "Enduring",
+    "Fearful",
+    "Masochistic",
+    "Menacing",
+    "Obsessive",
+    "Resentful",
+    "Resigned",
+    "Schemer",
+    "Serene",
+    "Shy",
+    "Unruffled",
+    "Broken will",
+    "Perfectly trained",
+    "Content in slavery",
+    "Longing",
+    "Willing",
+    "Blind loyalty",
+    "Violent",
+    "Gagged defiant",
+    "Gagged obedient"
+   ],
+   "unit": "dispositions",
+   "count": 30,
+   "each": 2,
+   "stars": [
+    24,
+    24,
+    12,
+    0,
+    0
+   ],
+   "note": "",
+   "total": 60
+  },
+  {
+   "cat": "The captives",
+   "what": "What is happening to them",
+   "names": [
+    "just brought in",
+    "in the cells",
+    "in training",
+    "a buyer looks",
+    "family offers a ransom",
+    "sold"
+   ],
+   "unit": "moments",
+   "count": 6,
+   "each": 15,
+   "stars": [
+    36,
+    36,
+    18,
+    0,
+    0
+   ],
+   "note": "",
+   "total": 90
+  },
+  {
+   "cat": "The factions",
+   "what": "How much a faction likes us (5 levels × 2)",
+   "names": [
+    "Northern Jarldom",
+    "Western Kingdom",
+    "Eastern Empire",
+    "Southern Isles",
+    "Wolfkin Tribes",
+    "Catfolk Bazaar",
+    "Elven Woods",
+    "Dragon Throne",
+    "Orc Horde"
+   ],
+   "unit": "factions",
+   "count": 9,
+   "each": 10,
+   "stars": [
+    18,
+    27,
+    27,
+    12,
+    6
+   ],
+   "note": "Hates us, cold, friendly, trusts us, honours us.",
+   "total": 90
+  },
+  {
+   "cat": "The factions",
+   "what": "What two factions are doing",
+   "names": [
+    "war",
+    "military alliance",
+    "trade war",
+    "trade alliance",
+    "cold war",
+    "spy alliance"
+   ],
+   "unit": "kinds",
+   "count": 6,
+   "each": 10,
+   "stars": [
+    12,
+    15,
+    15,
+    12,
+    6
+   ],
+   "note": "",
+   "total": 60
+  },
+  {
+   "cat": "Rare and huge (4★ and 5★ only)",
+   "what": "By theme",
+   "names": [
+    "dragons and great beasts",
+    "gods and spirits",
+    "old magic",
+    "disasters",
+    "treasure",
+    "armies and sieges",
+    "legends who come to us",
+    "plagues and curses",
+    "the walking dead",
+    "kings and queens",
+    "monsters from the deep",
+    "wonders of the sky"
+   ],
+   "unit": "themes",
+   "count": 12,
+   "each": 22,
+   "stars": [
+    0,
+    0,
+    0,
+    120,
+    144
+   ],
+   "note": "",
+   "total": 264
+  }
+ ],
+ "fixed": [
+  {
+   "what": "We become more famous",
+   "names": null,
+   "unit": "fame steps",
+   "count": 19,
+   "each": 18,
+   "total": 342,
+   "texts": 342,
+   "versions": 1,
+   "when": "We reach a new fame step",
+   "note": "19 steps × 9 lands × 2: one from the faction there and one not about it.",
+   "done": "written"
+  },
+  {
+   "what": "A faction does something for us for the first time",
+   "names": [
+    "Northern Jarldom",
+    "Western Kingdom",
+    "Eastern Empire",
+    "Southern Isles",
+    "Wolfkin Tribes",
+    "Catfolk Bazaar",
+    "Elven Woods",
+    "Dragon Throne",
+    "Orc Horde"
+   ],
+   "unit": "factions",
+   "count": 9,
+   "each": 10,
+   "total": 90,
+   "texts": 225,
+   "versions": null,
+   "when": "Favour 10, 20, 40, 80, 160, 320, 640 or 1000",
+   "note": "First work, two blueprints, four recruits, three gifts. The early ones are told 3 or 4 ways and the late ones 2, because most games reach the early ones.",
+   "done": "22 in the pilot"
+  },
+  {
+   "what": "A building opens",
+   "names": [
+    "Inn",
+    "Warehouse",
+    "Prison"
+   ],
+   "unit": "buildings",
+   "count": 3,
+   "each": 1,
+   "total": 3,
+   "texts": 12,
+   "versions": 4,
+   "when": "The week after we build it",
+   "note": "",
+   "done": ""
+  },
+  {
+   "what": "The Embassy opens",
+   "names": [
+    "Northern Jarldom",
+    "Western Kingdom",
+    "Eastern Empire",
+    "Southern Isles",
+    "Wolfkin Tribes",
+    "Catfolk Bazaar",
+    "Elven Woods",
+    "Dragon Throne",
+    "Orc Horde"
+   ],
+   "unit": "factions",
+   "count": 9,
+   "each": 1,
+   "total": 9,
+   "texts": 36,
+   "versions": 4,
+   "when": "The week after we build it",
+   "note": "The faction most of our mercs come from sends its envoy.",
+   "done": ""
+  },
+  {
+   "what": "The calendar",
+   "names": [
+    "winter comes",
+    "spring returns",
+    "the new year"
+   ],
+   "unit": "days",
+   "count": 3,
+   "each": 8,
+   "total": 24,
+   "texts": 24,
+   "versions": 1,
+   "when": "Every year",
+   "note": "Eight stories each, so eight years pass before one repeats.",
+   "done": ""
+  },
+  {
+   "what": "Raiders are coming",
+   "names": [
+    "bandits",
+    "slavers",
+    "rogue soldiers",
+    "tribal raiders",
+    "wild beasts"
+   ],
+   "unit": "raiders",
+   "count": 5,
+   "each": 5,
+   "total": 25,
+   "texts": 100,
+   "versions": 4,
+   "when": "The raid is sighted",
+   "note": "",
+   "done": ""
+  },
+  {
+   "what": "The raid hit us",
+   "names": [
+    "bandits",
+    "slavers",
+    "rogue soldiers",
+    "tribal raiders",
+    "wild beasts"
+   ],
+   "unit": "raiders",
+   "count": 5,
+   "each": 2,
+   "total": 10,
+   "texts": 40,
+   "versions": 4,
+   "when": "We did not stop it in time",
+   "note": "",
+   "done": ""
+  },
+  {
+   "what": "We owe a faction",
+   "names": [
+    "Northern Jarldom",
+    "Western Kingdom",
+    "Eastern Empire",
+    "Southern Isles",
+    "Wolfkin Tribes",
+    "Catfolk Bazaar",
+    "Elven Woods",
+    "Dragon Throne",
+    "Orc Horde"
+   ],
+   "unit": "factions",
+   "count": 9,
+   "each": 3,
+   "total": 27,
+   "texts": 108,
+   "versions": 4,
+   "when": "Favour falls too low",
+   "note": "We fall into debt, the collectors come, the debt is settled.",
+   "done": ""
+  },
+  {
+   "what": "A captive or thrall escapes",
+   "names": null,
+   "unit": "",
+   "count": 1,
+   "each": 10,
+   "total": 10,
+   "texts": 40,
+   "versions": 4,
+   "when": "Now and then, while we hold any",
+   "note": "Ten ways to get out. Each puts the hunt on the quest board.",
+   "done": ""
+  },
+  {
+   "what": "Two factions start or stop something",
+   "names": [
+    "Northern Jarldom",
+    "Western Kingdom",
+    "Eastern Empire",
+    "Southern Isles",
+    "Wolfkin Tribes",
+    "Catfolk Bazaar",
+    "Elven Woods",
+    "Dragon Throne",
+    "Orc Horde"
+   ],
+   "unit": "factions",
+   "count": 9,
+   "each": 12,
+   "total": 108,
+   "texts": 108,
+   "versions": 1,
+   "when": "It begins or it ends",
+   "note": "6 kinds (war, alliances, trade war, cold war) × 2 (begins, ends).",
+   "done": ""
+  },
+  {
+   "what": "Something changes between two of us",
+   "names": [
+    "friends",
+    "good friends",
+    "best friends",
+    "rivals",
+    "sworn enemies",
+    "drifting apart",
+    "making peace",
+    "falling in love",
+    "engaged",
+    "the wedding",
+    "trouble",
+    "breaking up",
+    "divorced",
+    "back together",
+    "lost family found",
+    "family in chains"
+   ],
+   "unit": "turns",
+   "count": 16,
+   "each": 4,
+   "total": 64,
+   "texts": 256,
+   "versions": 4,
+   "when": "It happens between them",
+   "note": "",
+   "done": ""
+  },
+  {
+   "what": "News from home",
+   "names": [
+    "northerners",
+    "westerners",
+    "easterners",
+    "southerners",
+    "wolfkin",
+    "catfolk",
+    "elves",
+    "dragonkin",
+    "orcs"
+   ],
+   "unit": "peoples",
+   "count": 9,
+   "each": 5,
+   "total": 45,
+   "texts": 90,
+   "versions": 2,
+   "when": "Now and then",
+   "note": "A good letter, a bad letter, homesick, an old comrade, worried for home. One version for a man, one for a woman.",
+   "done": ""
+  },
+  {
+   "what": "A year with the company",
+   "names": null,
+   "unit": "",
+   "count": 1,
+   "each": 4,
+   "total": 4,
+   "texts": 16,
+   "versions": 4,
+   "when": "A merc's anniversary",
+   "note": "",
+   "done": ""
+  }
+ ]
+}
