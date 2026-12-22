@@ -40,6 +40,14 @@ Round 2 (2026-12-22, pt 1984): several layouts each, `make-r2.py` (the readers' 
 - **Off from the prompts, left as drawn:** the grid printed made-up levels (Lv 51-58, the game's soft cap is 20); the list and groups print invented scores and room names; roster faces repeat across the three; board labels all spelled right.
 - On the page as the tab "Screens, round 2", for the designer's picks.
 
+Round 3 (2026-12-22, pts 1996, 1998-2000): the picks refined with v5's information, `make-r3.py` (+ `fix-r3.py`, `fix-r3b.py`, the readers' and the designer's fixes). A first draw (`raw/pics/*-v0.png`) still had placeholder strokes and round faces and was set aside; the redraw:
+- **PC, the paper (layout C):** the lead's mercs as sprites on its picture in event-picked poses (work, celebrate), as v5's EventCast; the left column's notices and news with sprites in their poses (leisure, hurt, sitting together, work, celebrate); Coming Up as "1w" to "7w"; real text everywhere; a square face; decoration under Coming Up (an unrelated turnip story and two adverts). Its picture came out at 1.72 and was trimmed to 3:2 keeping the cast's side, centred (`fit32.py`, now `left>centre`).
+- **QS, quest selection:** the list (five rows, the rest scrolls), the map with seven pins and the lit route, the picked quest's card with v5's poster facts (requester and their words, difficulty and level, win odds and verdict, injury chance, weak / resist and mods, the route's odds, gold and loot, the squad size, Choose Squad).
+- **QB3, assignment (layout B):** the stage with the seats in order (seat 1 at the front), the route with odds and who takes the check, v5's slot under each seat (face, HP, place bonus, item, Power, injuries, matchups, the check skill), the summary (win ring, injury chance, gold with the charm bonus, work lost at home, Clear, Auto-Pick, Send), the roster sorted by fit with real names and levels.
+- **Checks (Haiku):** every label right on all three, no placeholders, no crosses (the hourglass reads as a timer), everyone adult, faces square. The model added "Seat 1/2/3" labels (kept) and drew the farm tool as an axe.
+- **Marked copies (`annotate.py`, `marks/*.json`):** magenta dashes for what clicks, blue with an arrow for what scrolls, numbered; boxes from Haiku's reads on a pixel grid, each checked on the marked copy. The legend on the page says what each click does and whether v5 does it already or it is Claude's proposal. Gold markers were dropped because the game's own seat badges are gold.
+- On the page as the tab "Screens, round 3".
+
 Quest board QS used one built-in Codex image generation with `prompts/QS.txt` verbatim, followed by the quest fight and world map references in that order. The opaque 1672 × 941 PNG is in `raw/pics/QS.png`, verified byte-for-byte against the generated file. The design review is pending.
 
 ## Verdict

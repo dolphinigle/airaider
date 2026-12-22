@@ -1,5 +1,5 @@
 # E-0615 round 3 (pt 1996, the designer: "do indicate things that are scrollable / clickable, and what happens if you click it"): a copy of
-# a screen with each clickable part outlined in gold dashes and each scrollable part in blue dashes with an arrow, a numbered marker on
+# a screen with each clickable part outlined in magenta dashes (the game's own badges are gold) and each scrollable part in blue dashes with an arrow, a numbered marker on
 # each; the page lists what each number does. Drawn by code, never by the image model, so every mark sits exactly on its part.
 # Usage: annotate.py IN OUT marks.json   marks: [{"n": 1, "box": [x0, y0, x1, y1], "kind": "click" | "scroll"}]
 import json, sys
@@ -8,7 +8,7 @@ im = Image.open(sys.argv[1]).convert('RGB'); marks = json.load(open(sys.argv[3])
 ov = Image.new('RGBA', im.size, (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
 try: font = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', 17)
 except OSError: font = ImageFont.load_default()
-COL = {'click': (255, 196, 40, 255), 'scroll': (60, 170, 255, 255)}
+COL = {'click': (255, 60, 200, 255), 'scroll': (60, 170, 255, 255)}
 def dashed(box, col, w=3, dash=10, gap=6):
     x0, y0, x1, y1 = box
     for (ax, ay, bx, by) in [(x0, y0, x1, y0), (x1, y0, x1, y1), (x1, y1, x0, y1), (x0, y1, x0, y0)]:
