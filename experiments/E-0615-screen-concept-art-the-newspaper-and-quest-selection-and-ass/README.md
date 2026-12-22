@@ -71,6 +71,12 @@ Round 6 (2026-12-22, pt 2014): `make-r6.py` + `fix-r6.py` (the readers), four pi
 - **Checks (Haiku):** every label right, no placeholders, no crosses after the fix, everyone adult.
 - On the page as the tab "Screens, round 6" (`page-r6.py`).
 
+Round 7 (2026-12-22, pt 2017): `make-r7.py` + `fix-r7.py`, two pictures, first try:
+- **PFA2, the quiet week fixed:** the lead ends with a merc's comment; all filler as small ink engravings (parallel shading, no cross-hatching), its words in a small brown serif (came out darker than asked).
+- **QC7, quest selection:** round 6's papers with a brass pin on every notice; no row labels; each check carries one outcome badge (recruit, heal, injure, gate seen; the coin on Robbers' Woods' key missing); candle timers in place of hourglasses (an X silhouette).
+- **Checks (Haiku):** every label right, no crosses, everyone adult.
+- On the page as the tab "Screens, round 7" (`page-r7.py`). The company-week paper (PFBf) and assignment (SQ6) stand from round 6.
+
 Quest board QS used one built-in Codex image generation with `prompts/QS.txt` verbatim, followed by the quest fight and world map references in that order. The opaque 1672 × 941 PNG is in `raw/pics/QS.png`, verified byte-for-byte against the generated file. The design review is pending.
 
 SQ5 used one built-in Codex generation with `prompts/SQ5.txt` verbatim and the quest fight and Shaded Mini G sheet references in that order. The opaque 1672 × 941 PNG in `raw/pics/SQ5.png` matches the generated file byte-for-byte. The sort menu sits above the first row of portraits. Design review is pending.
