@@ -2,10 +2,10 @@
 id: E-0618
 title: "Thrall splash pilot: does the disposition show in the pose and face"
 date: 2026-12-22
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: With the merc splash method and the disposition leading, does a player read each thrall's disposition from the pose and the face?
-verdict:                  # one line, filled in when done: the answer
+verdict: Fine as drawn. The designer: "looks fine"; showing the disposition is not a strict need, the writer's freedom is best (pt 2003).
 decisions: [D-1103]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -29,4 +29,4 @@ D-1103 point 1954: a thrall's disposition must show in the face and pose; how is
 
 **The pictures.** 16 drawn. The first try (`prompts-1/`, `raw/pics/`), with point 1988's last line, had clear faces but the scene shrunk inside a clear frame of 1 to 28 px. With both halves said in the last line (pt 1997), all 16 redraws and two mercs of E-0614 have the scene to every edge (`frame.py`) and clear space behind every face (`alpha.py`). No vision read. The nine merc redraws of E-0614 (`raw/picsb`) keep that thin frame; they are samples, and the full run draws them with the new line.
 
-Waiting for the designer's look.
+**The designer: "looks fine. \"telling disposition from picture\" isnt a strict necessity ... igving them freedom is best" (pt 2003).** The brief's "the disposition leads" part goes; next is E-0619.
