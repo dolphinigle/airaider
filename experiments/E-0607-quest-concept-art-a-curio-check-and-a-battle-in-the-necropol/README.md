@@ -147,9 +147,13 @@ Two zero-context Opus readers: the trapper's layout impossible to draw (now an a
 
 Page: the final tabs updated in place: the crypt adds the boss; the woods add the merc hit and after the fight; the snow wastes in quest order (the envoy, the three new curios and the camp, the three fights, the reward). Samples: `samples/*-12.jpg`.
 
+### Round 13: the captive bound for transport (pt 1957)
+
+The designer on round 12: the capture should show the captive bound and ready for "transport"; the rest accepted. Two edits of Q45 round the captive only (`make-r12.py`, Q45e1/2, merged by `merge.py` and blended in a feathered box): he kneels facing the mercs, wrists bound before him in rope in parallel turns, a rope lead in one curve to a small hand-sled packed for the road (no merc holds it: sprites hold nothing from the scene). **Q45b** picked (Haiku 7/10, bound and ready to haul, no crosses, no seam; Q45c 6/10, smaller).
+
 ## Verdict
 
-The finals with round 12 shown to the designer; waiting for the verdict. The mock-UI picture is next (pt 1952). Once accepted, the finals go into [concept-art.md](../../docs/design/concept-art.md) and `docs/img/concept-art/quest/`.
+The finals with rounds 12 and 13 shown to the designer; waiting for the verdict. The mock-UI picture is next (pt 1952). Once accepted, the finals go into [concept-art.md](../../docs/design/concept-art.md) and `docs/img/concept-art/quest/`.
 
 ## Next
 
