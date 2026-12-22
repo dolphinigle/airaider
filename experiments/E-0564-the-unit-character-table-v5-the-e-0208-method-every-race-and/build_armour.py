@@ -69,7 +69,7 @@ S13 = glob.glob(H + '/../E-0613-*')[0]; data['splash'] = []
 for x, l in zip(json.load(open(S13 + '/pick.json')), json.load(open(S13 + '/lines.json'))):
     k = x['table'] + '-' + x['id']; f = f'{S13}/raw/pics/{k}.png'; pic = f'pics/splash-{k}.webp'
     if not os.path.exists(f): print('no picture', k); continue
-    Image.open(f).save(f'{out}/{pic}', quality=90)
+    im = Image.open(f).convert('RGBA'); bg = Image.new('RGBA', im.size, (238, 234, 232, 255)); bg.alpha_composite(im); bg.convert('RGB').save(f'{out}/{pic}', quality=90)  # the faces' clear background shown on light grey
     data['splash'].append({'kind': l['kind'], 'pic': pic, 'name': x['row']['name'], 'twist': x['row']['twist'], 'pose': l['pose'], 'place': l['place'], 'faces': l['faces'], 'prompt': open(f'{S13}/prompts/{k}.txt').read()})
 open(out + '/index.html', 'w').write(open(H + '/armour-template.html').read().replace('__DATA__', json.dumps(data, ensure_ascii=False).replace('</', '<\\/')))
 for t in []: print(t['title'], t['lede'], json.dumps(t['figs'], ensure_ascii=False), json.dumps(t['wolf'][2:], ensure_ascii=False))

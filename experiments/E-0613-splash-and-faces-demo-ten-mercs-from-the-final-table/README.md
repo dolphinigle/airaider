@@ -25,4 +25,10 @@ Page: the "Splash" tab of claude.ai/artifact/EJSAbCG9azD3oMp97vBnQM (built by E-
 
 ## Result
 
-Running.
+**The words.** The writer chose 5 big movements, 4 attitudes and 1 quiet; 2 of 10 in a low pose, 7 of 10 looking at the viewer. The moments came from the person: the net-launcher inventor knocked over by her own shot, the arms trader thrusting out a sword while looking away, the bear handler with the bear asleep on his lap. Prompts are 341 to 396 words with the faces and the fixed blocks.
+
+**The pictures.** 10 of 10 drawn on the first try, 83 to 200 seconds each. By code only: 1254 px square, the painted scene solid (alpha 220 or more everywhere); two of ten (the dragonkin and the elf) have a pale, half-clear background behind the faces where it should be fully clear. No vision read, so nobody but the designer has looked at them.
+
+**Draw script fault, fixed:** parallel `draw.sh` calls rewrote one shared helper file, so one picture was never asked for.
+
+Waiting for the designer's look.
