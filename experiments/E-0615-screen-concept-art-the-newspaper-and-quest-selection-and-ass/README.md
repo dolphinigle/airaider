@@ -5,7 +5,7 @@ date: 2026-12-22
 status: done
 type: lab
 question: What do the week's paper and the quest board (selection and assignment) look like as the finished game's screens, painted as concept art?
-verdict: works: the paper (three weeks and the story popup), quest selection (full, early, complications) and assignment accepted (pt 2033); finals pts 2038-2049 in docs/img/concept-art/screens/
+verdict: works: the paper (three weeks and the story popup), quest selection (full, early, complications) and assignment accepted (pt 2033); final concept art pt 2056 (finals pts 2038-2053) in docs/img/concept-art/screens/
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -136,4 +136,4 @@ Accepted after twelve rounds (pt 2033): the paper's three example weeks (PFA2 qu
 
 ## Next
 
-Done: the finals are in `docs/img/concept-art/screens/` and concept-art.md section 5 (pt 2038). The interface pass after all the concept art (pt 1961) takes them up.
+Done: the finals are THE final concept art for the paper and the quest screens (pt 2056), in `docs/img/concept-art/screens/` and concept-art.md section 5. The interface pass after all the concept art (pt 1961) takes them up.
