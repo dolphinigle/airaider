@@ -89,10 +89,30 @@ CARDS.update({
     'tu-6': ('trait-1', 3, {'A': 'Pell'}, "the front step of a building in a fort's yard", [('Pell', 'southerner', 'man', 'muscular', 'an old sailor carving a small wooden ship'), ('a merc', 'elf', 'woman', 'curvy', 'sitting with a mug, watching'),
              ('a merc', 'catfolk', 'man', 'lean', 'sitting, watching'), ('a merc', 'easterner', 'woman', 'athletic', 'leaning on the doorpost, watching')], 'peaceful', 'evening sun', 'the step and the group around him'),
 })
+# The 1-star pilot (point 1782): table/slice, six cards.
+CARDS.update({
+    'tv-1': ('none-2', 2, {'A': 'Ragna', 'B': 'Lian'}, "the top of a fort's wall above open hills", [('Ragna', 'orc', 'woman', 'muscular', 'sitting on the edge of the wall, legs hanging over, holding out a bag of nuts'), ('Lian', 'easterner', 'woman', 'curvy', 'sitting beside her, legs hanging over, taking a nut')],
+             'peaceful', 'sunset, golden light', 'from the side, both of them and the hills beyond'),
+    'tv-2': ('thrall-4', 1, {}, "a plain timber sleeping room with an iron stove", [('a thrall', 'northerner', 'man', 'burly', 'fast asleep on his back in bed under a thick blanket, snoring, mouth open'), ('a thrall', 'catfolk', 'man', 'lean', 'awake in the next bed in a wool shirt, pillow pressed over his ears'),
+             ('a thrall', 'dragonkin', 'man', 'chubby', 'asleep under a blanket')], 'cosy, funny', 'deep winter night, glow from the stove', 'over the ring of beds round the stove'),
+    'tv-3': ('company-3', 1, {}, "the shady side of a fort's smithy", [('a smith', 'orc', 'man', 'burly', 'snoring on the grass, hammer beside him'), ('a smith', 'westerner', 'man', 'beefy', 'asleep against the wall in his apron'), ('a smith', 'wolfkin', 'man', 'hunk', 'asleep on his back, arms spread')],
+             'lazy, funny', 'afternoon, blazing summer sun beyond the shade', 'full figures in the shade'),
+    'tv-4': ('people-3', 1, {'A': 'Varg'}, "a fort's workshop", [('Varg', 'wolfkin', 'man', 'hunk', 'sitting on a stool, brushing out his big fluffy tail, loose fur drifting everywhere'), ('a merc', 'easterner', 'man', 'lean', 'picking fur off his work, annoyed')],
+             'funny', 'midday, hot summer light', 'full figures'),
+    'tv-5': ('captives-4', 3, {'A': 'Tobin'}, "the stone front steps of a hall in a fort's yard", [('Tobin', 'westerner', 'man', 'athletic', 'sitting on the steps playing a fiddle'), ('a merc', 'elf', 'woman', 'thick', 'sitting on the grass, boots off, listening'),
+             ('a captive', 'southerner', 'woman', 'slender', 'in a plain tunic, listening at the window behind')], 'peaceful', 'dusk, warm light in the window', 'wide, the steps and the grass'),
+    'tv-6': ('need-4', 4, {}, 'the timbered entrance of a mine in a hillside', [('a miner', 'catfolk', 'woman', 'athletic', 'sitting on an upturned bucket, dusty, sipping from a cup'), ('a miner', 'northerner', 'man', 'chubby', 'sitting on an upturned bucket, dusty, laughing'), ('a miner', 'orc', 'woman', 'curvy', 'sitting on an upturned bucket, dusty, face turned to the sun')],
+             'content', 'midday sun', 'the group in front of the entrance'),
+})
 def card(k):
-    ev, n, names, place, ppl, mood, hour, view = CARDS[k]; run = 'six' if k.startswith('tu') else 'full' if k.startswith(('tq', 'tr', 'ts')) else 'pilot2'
+    ev, n, names, place, ppl, mood, hour, view = CARDS[k]; run = 'slice' if k.startswith('tv') else 'six' if k.startswith('tu') else 'full' if k.startswith(('tq', 'tr', 'ts')) else 'pilot2'
     e = next(json.loads(l) for l in open(f'{here}/table/{run}/{ev.split("-")[0]}.jsonl') if json.loads(l)['id'] == ev); v = e['variations'][n - 1]
     return dict(title=v['title'], text=v['text'], names=names, roles={}, people=ppl, mood=mood, hour=hour, view=view, place=place, ev=e)
+# Aligned with art.md (the designer, 2026-12-22: "do realign the arsttyle with the core art document"): the approved E-0585 event frame;
+# beastfolk in each person's own words, never the "real wolf's head" paragraph (pt 1696); at most three people. The style block already loads the shared file.
+AP.FRAME = "A wide landscape event illustration, 1536 × 1024 pixels (3:2, wider than tall), for a fantasy mercenary-company management game, shown on the event's card: one clear moment, read at a glance, the main action in the middle third."
+AP.BEASTS = ''
+for sex, words in {'man': {'wolfkin': 'a furry wolfman, fur all over', 'catfolk': 'a furry catman, fur all over', 'dragonkin': 'a scaled dragonman, scales all over'}, 'woman': {'wolfkin': 'a woman with wolf ears and a tail', 'catfolk': 'a woman with cat ears and a tail', 'dragonkin': 'a woman with small horns'}}.items(): AP.BEAST[sex].update(words)
 if __name__ == '__main__':
     for k in [k for k in CARDS if k.startswith(ARGS[0] if ARGS else 'tp')]:
         c = card(k)

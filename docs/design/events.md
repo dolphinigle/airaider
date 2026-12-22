@@ -350,6 +350,7 @@ No picture is looked at in this phase. The bulk's pictures (phase 3) are never c
 - **Pilot 1:** 39 events.
 - **Pilot 2:** 39 events, with the brief fixed after pilot 1.
 - **Pictures:** five cards drawn, which the designer called "all excellent!" (point 1765).
+- **The 1★ pilot** (point 1782): 52 light events, 1 card of 208 still failing after the fix passes; six drawn with the prompts aligned to [art.md](art.md): its style file, the E-0585 event frame, beastfolk in words, at most three people.
 - **Pilot 3:** 104 events, written in batches with the earlier events shown. One fix pass took the failed cards from 12.5% to 7%. The designer: "ok i think its fine". Then the bulk.
 
 
