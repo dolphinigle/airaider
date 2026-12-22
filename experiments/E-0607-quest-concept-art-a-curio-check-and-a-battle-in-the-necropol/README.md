@@ -125,9 +125,20 @@ The designer on round 9: add an example of someone with two statuses at once, e.
 
 Finals: [two-statuses-10](samples/two-statuses-10.jpg) (Q32k). Page tab "Round 10".
 
+### Round 11: the final sets, and a third place, the snow wastes (pt 1939)
+
+The designer on round 10: "create the final concept arts for the quests, then add one more location". `make-r11.py`. A final set is a curio for each sprite (attack, work, rest) and the fights its squad can show, each held to every ruling since (one attack at a time; three bigger mercs per fight, pinned by the ground and head lines; effects laid over unchanged sprites; statuses shown; no foreground pieces). Accepted pictures are reused; three fights are new: **Q34** the crypt's melee and **Q35** its ranged (round 4's fights from before those rulings, redrawn with statuses), **Q36** a woods melee. The third place, from locations.json: **the snow wastes** (Mountains / Frozen North × Beasts, tundra) in snowfall; a new squad (a Northern shieldmaiden with spear and shield, a Western hunter with a longbow, a Southern storm mage); foes from foe-looks.json's Beasts (a dire wolf, a cave bear, an evil-eye lynx): **Q37** attack curio (the White wolf in the drift, Ranged), **Q38** work curio (the Giant ram's horn, Crafting: sawn out of the ice), **Q39** rest (the Hot spring rocks), **Q40** melee (spear), **Q41** ranged (bow), **Q42** magic (one lightning bolt; the bear stunned; the shieldmaiden carrying two statuses).
+
+Two zero-context Opus readers: the snow curios had no ground line (small figures); "the brute's" head line in fights with no brute; foe heights not adding up (62% vs the 26%-90% lines); the rightmost foe's marker off the frame (moved in to 84%); the aura over the health bars; arrow arcs with no room; a bow arm and a spear and shield that could cross; two braids reading young (one braid); a bow saw read as the longbow; branching cracks, sparkles and a sled's slats; sitting "on the bare rock"; crossed legs; a crowded camp centre; the bleed and the hit flash cancelling on one wolf (the bleed moved to the lynx); the bolt crossing the bear's bar and the stun orbs crowding its head; all folded in.
+
+- **Reads (Haiku):** three mercs in every fight; every woman adult (7-9/10, the catfolk human-skinned); one attacker each, attacks 7-8/10; statuses 6-9/10, all laid over or around the figures, nothing stuck in a body; the curios 8-9/10 at a glance (the saw on the horn 6/10: the horn still inside the block). Mercs 0.40-0.45 of the frame's height in fights.
+- **Fixed:** Q39's campfire logs crossed in an X and the pack touched the mage's robe (edit Q39e, merged in a soft box: **Q39b**); Q40's wolf and Q41's lynx faced away and their hit flashes came out as starbursts (redrawn with each beast "in side view, its head at the LEFT end of its body": **Q40b**, **Q41b**; Q40b's flash still had streaks, edited to a soft ball: **Q40c**, the hit 6/10, white on the white wolf); Q42's bolt touched the bear's bar (edit: **Q42b**, a clear gap). The priestess's charm read close-up in Q34 and Q35: a plain round disc.
+
+Page: three tabs "Final: the crypt" (Q19, Q20, Q21d, Q34, Q35, Q30c, Q31c), "Final: the robbers' woods" (Q22b, Q23b, Q24c, Q36, Q32k, Q33g), "Final: the snow wastes" (Q37, Q38, Q39b, Q40c, Q41b, Q42b). Samples: `samples/*-11.jpg`.
+
 ## Verdict
 
-Round 10 shown to the designer; waiting for the verdict.
+The finals and the snow wastes shown to the designer; waiting for the verdict. Once accepted, they go into [concept-art.md](../../docs/design/concept-art.md) and `docs/img/concept-art/quest/`.
 
 ## Next
 
