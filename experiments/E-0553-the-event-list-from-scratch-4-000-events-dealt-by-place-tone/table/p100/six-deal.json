@@ -1,0 +1,1971 @@
+[
+{
+"kind": "drawn",
+"cat": "Two units",
+"row": "A merc and a thrall, by the merc's personality",
+"star": 2,
+"side": "bad",
+"cast": "{A} a merc, {B} a thrall",
+"seed": "A deceitful merc, and a thrall. That the merc is deceitful is the cause.",
+"pick": "",
+"own": "",
+"n": 1,
+"five": 1,
+"keep": {
+"needs": "{A} is a deceitful merc; {B} is a thrall",
+"effect": "{B} works less this week",
+"title": "Blamed for the Lost Key",
+"text": "{A} lost the storeroom key and said that {B}, a thrall, had taken it. She lies so easily that the overseer believed her. Now {B} sits in chains, and her work is left undone.",
+"concept": "A merc woman points at a chained thrall woman beside a locked storeroom door while the overseer scowls",
+"sprites": {
+"A": "talk",
+"B": "rest"
+},
+"mood": "unfair",
+"v": 2
+}
+},
+{
+"kind": "drawn",
+"cat": "Two units",
+"row": "Opposite personalities",
+"star": 2,
+"side": "good",
+"cast": "{A} a merc, {B} a merc",
+"seed": "Two mercs: one is kind, the other is cruel. That they are so different is the cause.",
+"pick": "",
+"own": "",
+"n": 2,
+"five": 2,
+"keep": {
+"needs": "{A} is a cruel merc; {B} is a kind merc",
+"effect": "+ gold",
+"title": "He Paid After All",
+"text": "A client refused to pay us. Cruel {A} told him what he would enjoy doing to him, and kind {B} begged him to pay before {A} stood up. He paid everything, and extra.",
+"concept": "A sweating client pushes a full purse across his table toward two mercs, one grinning and one pleading",
+"sprites": {
+"A": "angry",
+"B": "talk"
+},
+"mood": "menacing",
+"v": 1
+}
+},
+{
+"kind": "drawn",
+"cat": "Two units",
+"row": "What two units are to each other",
+"star": 1,
+"side": "good",
+"cast": "{A} a merc, {B} a merc",
+"seed": "Two mercs of ours who are rivals. That is the cause.",
+"pick": "",
+"own": "",
+"n": 3,
+"five": 3,
+"keep": {
+"needs": "{A} and {B} are mercs and rivals",
+"effect": "+ gold",
+"title": "Twice His Price",
+"text": "{B} sold some of our old saddles in town, and boasted about the price all evening. {A} is his rival, and could not bear it. The next day she sold the rest for twice as much.",
+"concept": "{A} proudly holds up a full purse beside an empty cart in the yard, while {B} stares at it.",
+"sprites": {
+"A": "celebrate",
+"B": "surprised"
+},
+"mood": "smug",
+"v": 4
+}
+},
+{
+"kind": "drawn",
+"cat": "Two units",
+"row": "A merc and a thrall, by the thrall's disposition",
+"star": 1,
+"side": "bad",
+"cast": "{A} a merc, {B} a thrall",
+"seed": "A thrall whose disposition is \"cheerful survivor\", and a merc. That the thrall is like this is the cause.",
+"pick": "",
+"own": "",
+"n": 4,
+"five": 4,
+"keep": {
+"needs": "{B} is a thrall, a cheerful survivor; {A} is a merc in high spirits",
+"effect": "Terror down",
+"title": "The Guard Sang Along",
+"text": "{B}, a thrall who stays cheerful through anything, sang while he hauled stones. {A}, his guard, was in a good mood and sang along. Now the thralls are much less afraid of her.",
+"concept": "A ragged thrall man hauls stones and sings while his guard, a merc woman, sings beside him",
+"sprites": {
+"A": "celebrate",
+"B": "work"
+},
+"mood": "cheerful",
+"v": 4
+}
+},
+{
+"kind": "drawn",
+"cat": "Two units",
+"row": "Family",
+"star": 1,
+"side": "bad",
+"cast": "{A} a merc, {B} a merc",
+"seed": "A parent and their grown child, both mercs here.",
+"pick": "",
+"own": "",
+"n": 5,
+"five": 5,
+"keep": {
+"needs": "{A} is the parent of {B}, both mercs",
+"effect": "{B} works less this week",
+"title": "She Hid His Boots",
+"text": "{A} was so worried about her grown son {B} that she hid his boots on the morning of a dangerous patrol. It left without him, and he spent the day searching for them.",
+"concept": "A barefoot merc searches under his bunk while his mother hides a pair of boots behind her back",
+"sprites": {
+"A": "idle",
+"B": "angry"
+},
+"mood": "tender",
+"v": 4
+}
+},
+{
+"kind": "drawn",
+"cat": "Two units",
+"row": "Two thralls, any mix",
+"star": 2,
+"side": "good",
+"cast": "{A} a thrall, {B} a thrall",
+"seed": "Two thralls; choose one thing about each from the lists that make a story when these two meet.",
+"pick": "",
+"own": "",
+"n": 6,
+"five": 6,
+"keep": {
+"needs": "{A} is a strong thrall; {B} is a clever thrall",
+"effect": "+ stone",
+"title": "The Block Nobody Could Move",
+"text": "A great block of stone lay outside the gate, too heavy to move. {B}, a clever thrall, laid round logs under it. Then {A}, the strongest thrall, pushed it into our store alone.",
+"concept": "A strong thrall pushes a huge stone block over rolling logs while another thrall lays the next log",
+"sprites": {
+"A": "work",
+"B": "talk"
+},
+"mood": "proud",
+"v": 1
+}
+},
+{
+"kind": "drawn",
+"cat": "Two units",
+"row": "Two mercs, any mix that makes a good story",
+"star": 1,
+"side": "good",
+"cast": "{A} a merc, {B} a merc",
+"seed": "Two mercs; choose one thing about each from the lists (a personality, a past, a people, a body) that make a story when these two meet.",
+"pick": "",
+"own": "",
+"n": 7,
+"five": 7,
+"keep": {
+"needs": "{A} is a quiet merc; {B} is a gregarious merc",
+"effect": "+ gold",
+"title": "She Never Told Anyone",
+"text": "{A} carves lovely little figures, but she is too quiet to tell anyone. {B}, who talks to everybody, found out and took them to town for her. She came back with a full purse.",
+"concept": "A lively merc woman sells small carved wooden figures to a crowd while the shy carver watches",
+"sprites": {
+"A": "idle",
+"B": "talk"
+},
+"mood": "warm",
+"v": 2
+}
+},
+{
+"kind": "drawn",
+"cat": "Two units",
+"row": "A merc and a thrall, any mix",
+"star": 1,
+"side": "bad",
+"cast": "{A} a merc, {B} a thrall",
+"seed": "A merc and a thrall; choose one thing about each from the lists that make a story when these two meet.",
+"pick": "",
+"own": "",
+"n": 8,
+"five": 8,
+"keep": {
+"needs": "{A} is a dim merc; {B} is a thrall, a schemer",
+"effect": "- meat",
+"title": "Perfectly Good Meat",
+"text": "{B}, a scheming thrall, told {A} that the meat in the storeroom had gone bad. {A}, who is not very bright, threw it all out. The thralls ate it that night.",
+"concept": "A merc woman tips good joints of meat out of a barrel while a thrall woman smiles behind her",
+"sprites": {
+"A": "work",
+"B": "talk"
+},
+"mood": "sly",
+"v": 2
+}
+},
+{
+"kind": "drawn",
+"cat": "On the quest",
+"row": "Each location",
+"star": 2,
+"side": "bad",
+"cast": "our squad, nobody named",
+"seed": "This week's quest was at the heraldry inside the shield (huge cutaway shield surrounding enameled fields and six bright towers; hills). It holds, among other places: herald hawk shelter, under embossed paws, three fixed crowns, divided field, heraldic wing court, slant green field.",
+"pick": "",
+"own": "",
+"n": 9,
+"five": 9,
+"keep": {
+"needs": "this week's quest was at the heraldry inside the shield",
+"effect": "- iron tools",
+"title": "The Crowns Would Not Move",
+"text": "On the quest, our squad found three golden crowns set deep into a stone wall. They tried all night to pry one loose, and broke every tool they had. The crowns are still there.",
+"concept": "Tired mercs pull with bent iron bars at three golden crowns set in a huge enameled stone wall, broken tools around them.",
+"sprites": {
+"all": "work"
+},
+"mood": "frustrated",
+"v": 3
+}
+},
+{
+"kind": "drawn",
+"cat": "On the quest",
+"row": "The weather there",
+"star": 2,
+"side": "good",
+"cast": "our squad, nobody named",
+"seed": "The weather where the quest was: rain.",
+"pick": "",
+"own": "",
+"n": 10,
+"five": 10,
+"keep": {
+"needs": "it rained at this week's quest; the quest was against bandits; the quest was won",
+"effect": "a captive comes to us",
+"title": "Their Bowstrings Were Wet",
+"text": "It rained all through the quest, and the bandits' bowstrings were soaked. Not one of them could shoot. Most of them ran away, and one surrendered to our squad and is now our captive.",
+"concept": "In pouring rain, our squad charges at bandits with limp bows, while one bandit kneels with raised hands.",
+"sprites": {
+"all": "attack"
+},
+"mood": "triumphant",
+"v": 3
+}
+},
+{
+"kind": "drawn",
+"cat": "On the quest",
+"row": "How it went",
+"star": 3,
+"side": "bad",
+"cast": "{A} a merc of the squad",
+"seed": "In the fight {A} was knocked down, badly hurt but alive.",
+"pick": "",
+"own": "",
+"n": 11,
+"five": 11,
+"keep": {
+"needs": "{A} is in this week's squad; {A} was badly hurt in the fight",
+"effect": "this week's quest pays less",
+"title": "They Carried Her Instead",
+"text": "{A} was knocked down in the fight and hurt too badly to walk. The squad left the heavy loot behind and carried her home instead. She will live, but we earned less.",
+"concept": "Mercs carry a wounded woman on a stretcher away from chests of loot left lying on the ground",
+"sprites": {
+"A": "rest"
+},
+"mood": "loyal",
+"v": 2
+}
+},
+{
+"kind": "drawn",
+"cat": "On the quest",
+"row": "On the road",
+"star": 1,
+"side": "good",
+"cast": "our squad, nobody named",
+"seed": "The squad on the road, to its quest or home from it: the way home.",
+"pick": "",
+"own": "",
+"n": 12,
+"five": 12,
+"keep": {
+"needs": "our squad went on a quest this week",
+"effect": "+ pottery",
+"title": "The Potter's Lame Donkey",
+"text": "On the way home our squad met an old potter whose donkey had gone lame. They carried her load to town for her, and she thanked them with a stack of good pots.",
+"concept": "Mercs carry baskets of clay pots down a country road beside an old potter and her limping donkey",
+"sprites": {
+"all": "walk"
+},
+"mood": "kindly",
+"v": 3
+}
+},
+{
+"kind": "drawn",
+"cat": "On the quest",
+"row": "The enemy they met",
+"star": 3,
+"side": "bad",
+"cast": "our squad, nobody named",
+"seed": "This week's quest was against zombies.",
+"pick": "",
+"own": "",
+"n": 13,
+"five": 13,
+"keep": {
+"needs": "this week's quest was against zombies",
+"effect": "the squad works less this week",
+"title": "Zombies Never Get Tired",
+"text": "Zombies do not need rest, and they kept coming at our squad from dusk until dawn. Our mercs came home so worn out that they can do little else this week.",
+"concept": "Exhausted mercs lean on their swords at dawn as still more zombies shuffle out of the mist",
+"sprites": {
+"all": "rest"
+},
+"mood": "grim",
+"v": 3
+}
+},
+{
+"kind": "drawn",
+"cat": "Anybody, any week",
+"row": "The quest gets better or harder",
+"star": 2,
+"side": "good",
+"cast": "our squad, nobody named",
+"seed": "This week's quest turns out to pay more than was agreed.",
+"pick": "",
+"own": "",
+"n": 14,
+"five": 14,
+"keep": {
+"needs": "our squad went on a quest this week",
+"effect": "this week's quest pays more",
+"title": "The Neighbour Pays Too",
+"text": "The client's neighbour heard where our squad was going and came running after them. The same enemy had been robbing him for months. He added his own purse to our pay.",
+"concept": "A breathless farmer runs up to our departing squad on the road, holding out a full purse",
+"sprites": {
+"all": "surprised"
+},
+"mood": "hopeful",
+"v": 3
+}
+},
+{
+"kind": "drawn",
+"cat": "Anybody, any week",
+"row": "Gold lost",
+"star": 2,
+"side": "bad",
+"cast": "nobody named",
+"seed": "Any week. We lose or must pay gold in a way that fits a mercenary company.",
+"pick": "",
+"own": "",
+"n": 15,
+"five": 15,
+"keep": {
+"needs": "summer",
+"effect": "- gold",
+"title": "Straight Through the Wheat",
+"text": "Our mercs were practising marching in a straight line, and the captain forgot to call the turn. They marched right through a field of ripe wheat. We had to pay the farmer for all of it.",
+"concept": "A neat column of mercs tramples a path through golden wheat while the farmer waves his arms",
+"sprites": {
+"all": "walk"
+},
+"mood": "embarrassing",
+"v": 3
+}
+},
+{
+"kind": "drawn",
+"cat": "Anybody, any week",
+"row": "Somebody comes to us",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "Any week. A recruit comes to join us for a reason the player sees happen (no name, no people, sex or trade told: the game deals who it is).",
+"pick": "",
+"own": "",
+"n": 16,
+"five": 16,
+"keep": {
+"needs": "",
+"effect": "a recruit",
+"title": "Help From the Next Table",
+"text": "Three drunks attacked our mercs at a roadside inn. A stranger at the next table got up, threw all three out of the door, and enjoyed it. We offered a place with us, and the stranger took it.",
+"concept": "Three drunks tumble out of an inn door, thrown by a hooded stranger, while our mercs stare",
+"sprites": {
+"all": "celebrate"
+},
+"mood": "rowdy",
+"v": 3
+}
+},
+{
+"kind": "drawn",
+"cat": "Anybody, any week",
+"row": "Goods lost",
+"star": 1,
+"side": "bad",
+"cast": "{A} a merc",
+"seed": "Any week. We lose some of one good; how is the story.",
+"pick": "",
+"own": "",
+"n": 17,
+"five": 17,
+"keep": {
+"needs": "{A} is a merc and a newcomer",
+"effect": "- cheese",
+"title": "He Tidied the Cellar",
+"text": "{A} is new here and wanted to be useful, so he tidied the cellar. He threw out all the old cheese because it smelled terrible. It was the best cheese we had.",
+"concept": "A proud new merc holds a broom in a spotless cellar while the cook stares at empty cheese shelves",
+"sprites": {
+"A": "work"
+},
+"mood": "awkward",
+"v": 1
+}
+},
+{
+"kind": "drawn",
+"cat": "Anybody, any week",
+"row": "An item: a healing potion, or one that teaches or improves a skill",
+"star": 1,
+"side": "good",
+"cast": "{A} a merc",
+"seed": "Any week. We come by an old book or scroll that teaches one of our units a skill (never say which skill); how we come by it is the story.",
+"pick": "",
+"own": "",
+"n": 18,
+"five": 18,
+"keep": {
+"needs": "{A} is a merc who was a craftsman",
+"effect": "an old book that teaches one of our units a skill",
+"title": "The Book Under the Table",
+"text": "At an inn, an old book was holding up a table with a short leg. {A}, once a craftsman, could not leave it like that and mended the leg. The innkeeper gave him the book.",
+"concept": "A merc kneels by a mended inn table while the innkeeper hands him a thick, dusty old book",
+"sprites": {
+"A": "work"
+},
+"mood": "content",
+"v": 1
+}
+},
+{
+"kind": "drawn",
+"cat": "One unit's own nature",
+"row": "Personality",
+"star": 1,
+"side": "good",
+"cast": "{A} a merc",
+"seed": "A zealous merc. That is the cause.",
+"pick": "",
+"own": "",
+"n": 19,
+"five": 19,
+"keep": {
+"needs": "{A} is a zealous merc",
+"effect": "+ incense",
+"title": "The Broken Roadside Shrine",
+"text": "{A} is so devout that he could not walk past a ruined shrine by the road. He spent his whole free day repairing it. The monks who pray there thanked him with incense.",
+"concept": "A merc sets the last stone on a small roadside shrine as two monks bring him bundles of incense",
+"sprites": {
+"A": "work"
+},
+"mood": "peaceful",
+"v": 1
+}
+},
+{
+"kind": "drawn",
+"cat": "One unit's own nature",
+"row": "Build",
+"star": 2,
+"side": "good",
+"cast": "{A} a merc",
+"seed": "A merc whose body is athletic.",
+"pick": "",
+"own": "",
+"n": 20,
+"five": 20,
+"keep": {
+"needs": "{A} is an athletic merc",
+"effect": "+ wine",
+"title": "First Down the Hill",
+"text": "A village held its yearly race up the hill and back. {A}, the best athlete we have, was down again before the others had reached the top. She won a cask of wine.",
+"concept": "A merc woman runs through the finish ribbon in a village while tiny runners still climb the hill",
+"sprites": {
+"A": "celebrate"
+},
+"mood": "joyful",
+"v": 2
+}
+},
+{
+"kind": "drawn",
+"cat": "One unit's own nature",
+"row": "Two traits together",
+"star": 2,
+"side": "good",
+"cast": "{A} a merc",
+"seed": "One merc who is two things at once (choose two from the lists: a personality, a past, a people, a body), and the two together make the story.",
+"pick": "",
+"own": "",
+"n": 21,
+"five": 21,
+"keep": {
+"needs": "{A} is a craven merc; {A} is sharp-eyed",
+"effect": "+ armaments",
+"title": "Something in the Ditch",
+"text": "{A} is so easily scared that he watches every bush, and his eyes are very sharp. He spotted robbers hiding in a ditch ahead. Our patrol surprised them, and they fled without their weapons.",
+"concept": "A nervous merc points at robbers crouching in a roadside ditch as the patrol creeps up behind them",
+"sprites": {
+"A": "surprised"
+},
+"mood": "tense",
+"v": 1
+}
+},
+{
+"kind": "drawn",
+"cat": "One unit's own nature",
+"row": "Body and looks",
+"star": 2,
+"side": "good",
+"cast": "{A} a merc",
+"seed": "A very handsome or beautiful merc.",
+"pick": "",
+"own": "",
+"n": 22,
+"five": 22,
+"keep": {
+"needs": "{A} is a beautiful merc",
+"effect": "+ fragrance",
+"title": "Everyone Wanted Her Perfume",
+"text": "A perfume seller asked {A}, the most beautiful woman in town that day, to wear her scent and stand by the stall. Every bottle was sold by evening, and we got a crate as thanks.",
+"concept": "A beautiful merc woman stands by a perfume stall as a crowd of buyers reaches for the bottles",
+"sprites": {
+"A": "idle"
+},
+"mood": "charming",
+"v": 2
+}
+},
+{
+"kind": "drawn",
+"cat": "One unit's own nature",
+"row": "Temper",
+"star": 1,
+"side": "bad",
+"cast": "{A} a merc",
+"seed": "A merc whose temper is sanguine.",
+"pick": "",
+"own": "",
+"n": 23,
+"five": 23,
+"keep": {
+"needs": "{A} is a sanguine merc",
+"effect": "- gold",
+"title": "The Slowest Horse",
+"text": "{A} is always sure that everything will turn out well. At the races she bet some of the company's money on the slowest horse there. It came last.",
+"concept": "A merc woman still waves hopefully at the racetrack fence as one fat horse trots far behind the others",
+"sprites": {
+"A": "surprised"
+},
+"mood": "funny",
+"v": 2
+}
+},
+{
+"kind": "drawn",
+"cat": "Work at a building",
+"row": "Ordinary and bigger days at a job",
+"star": 1,
+"side": "bad",
+"cast": "{A} a merc or a thrall",
+"seed": "The scribe who works at our Scriptorium (it makes parchment, ink, books, tomes), at that job.",
+"pick": "",
+"own": "",
+"n": 24,
+"five": 24,
+"keep": {
+"needs": "our Scriptorium has a scribe: {A}",
+"effect": "- parchment",
+"title": "Ink All Over the Parchment",
+"text": "{A}, our scribe, was so deep in his copying that he did not notice he had knocked over the ink jar. The ink ran over a whole stack of clean parchment. Now nobody will buy it.",
+"concept": "{A} jumps back from his writing desk as black ink spreads from a fallen jar over a stack of clean parchment.",
+"sprites": {
+"A": "surprised"
+},
+"mood": "dismayed",
+"v": 1
+}
+},
+{
+"kind": "drawn",
+"cat": "Work at a building",
+"row": "Huge days at a job",
+"star": 4,
+"side": "bad",
+"cast": "{A} a merc or a thrall",
+"seed": "The gardener at our Garden, on the worst day of a working life.",
+"pick": "",
+"own": "",
+"n": 25,
+"five": 25,
+"keep": {
+"needs": "our Garden has a gardener: {A}",
+"effect": "everybody works far less this week",
+"title": "The Vine Over the Fort",
+"text": "{A}, our gardener, planted a strange seed he had bought from a trader. Overnight it grew into a giant thorn vine that covered the whole fort. Everybody is busy cutting a way out.",
+"concept": "A giant thorn vine covers the fort's towers and gate while a gardener hacks at it with an axe",
+"sprites": {
+"A": "work"
+},
+"mood": "overwhelming",
+"v": 1
+}
+},
+{
+"kind": "drawn",
+"cat": "Work at a building",
+"row": "Ordinary and bigger days at a job",
+"star": 1,
+"side": "good",
+"cast": "{A} a merc or a thrall",
+"seed": "The trainer who works at our Training Pit, at that job.",
+"pick": "",
+"own": "",
+"n": 26,
+"five": 26,
+"keep": {
+"needs": "our Training Pit has a trainer: {A}",
+"effect": "a merc gains XP",
+"title": "The Trainer's Supper",
+"text": "{A}, our trainer, promised his own supper to anyone who could touch him with a practice sword. The mercs tried until dark. At last a very hungry one did it, and learned a lot on the way.",
+"concept": "In a training pit at dusk a tired merc touches the trainer with a wooden sword beside a steaming bowl",
+"sprites": {
+"A": "talk"
+},
+"mood": "playful",
+"v": 1
+}
+},
+{
+"kind": "drawn",
+"cat": "Work at a building",
+"row": "Huge days at a job",
+"star": 4,
+"side": "good",
+"cast": "{A} a merc",
+"seed": "The recruiter at our Inn, on the greatest day of a working life.",
+"pick": "",
+"own": "",
+"n": 27,
+"five": 27,
+"keep": {
+"needs": "our Inn has a recruiter: {A}",
+"effect": "several very strong recruits",
+"title": "The Greatest Company Breaks Up",
+"text": "The greatest mercenary company in the land quarrelled at our Inn and broke up on the spot. {A}, our recruiter, went from table to table all night. By morning, its best fighters had joined us.",
+"concept": "A recruiter woman shakes hands with a mighty warrior at an inn while a torn company banner lies on the floor",
+"sprites": {
+"A": "talk"
+},
+"mood": "thrilling",
+"v": 2
+}
+},
+{
+"kind": "drawn",
+"cat": "The factions",
+"row": "Only while a conflict or alliance runs (6 kinds × 3)",
+"star": 2,
+"side": "bad",
+"cast": "nobody named",
+"seed": "Only while the Northern Jarldom is in a spy alliance (they share their secrets and their spies) with another faction (\"their allies\" or \"their enemies\": the game prints who). A cold mountain city ruled by its Jarl from a great timber hall. Its people are sailors, soldiers and fighters who settle quarrels with steel and keep their word. The Jarl sends a shieldbearer with each request, and pays in silver and in young fighters who want to see the world.",
+"pick": "",
+"own": "",
+"n": 28,
+"five": 28,
+"keep": {
+"needs": "the Northern Jarldom is in a spy alliance",
+"effect": "- gold",
+"title": "He Knew Our Lowest Price",
+"text": "The Northern Jarldom and their allies share their spies now, and somebody had listened to us. Their buyer already knew the lowest price we would take. He paid that, and not a coin more.",
+"concept": "A fur-cloaked northern buyer calmly lays a few coins on a table before our disappointed mercs",
+"sprites": {
+"all": "angry"
+},
+"mood": "suspicious",
+"v": 3
+}
+},
+{
+"kind": "drawn",
+"cat": "The factions",
+"row": "How much a faction likes us (5 levels × 2)",
+"star": 2,
+"side": "bad",
+"cast": "nobody named",
+"seed": "Only while the Catfolk Bazaar hates us. A huge market at a desert oasis, where caravans stop and anything can be bought. The Bazaar Master takes a cut of every deal and knows every secret in it. A fence brings the jobs, quietly, usually after dark.",
+"pick": "",
+"own": "",
+"n": 29,
+"five": 29,
+"keep": {
+"needs": "the Catfolk Bazaar hates us",
+"effect": "- beer",
+"title": "No Water for Us",
+"text": "The Catfolk Bazaar hates us so much that its guards turned our drivers away from the desert well. The drivers had nothing to drink but the beer they were taking to be sold.",
+"concept": "Catfolk guards block a desert well while our thirsty drivers open a beer barrel on their wagon",
+"sprites": {
+"all": "rest"
+},
+"mood": "hostile",
+"v": 3
+}
+},
+{
+"kind": "drawn",
+"cat": "The factions",
+"row": "Only while a conflict or alliance runs (6 kinds × 3)",
+"star": 2,
+"side": "bad",
+"cast": "nobody named",
+"seed": "Only while the Eastern Empire is in a trade war (each tries to ruin the trade of the other) with another faction (\"their allies\" or \"their enemies\": the game prints who). A vast and very old empire, ruled by the Empress from the imperial palace. Its court is full of scholars, physicians and mages, and nothing happens there without a letter. Her requests come through a court scribe, written out with great care.",
+"pick": "",
+"own": "",
+"n": 30,
+"five": 30,
+"keep": {
+"needs": "the Eastern Empire is in a trade war",
+"effect": "- fruit",
+"title": "Every Paper, Three Times",
+"text": "The Eastern Empire is in a trade war, and its officials search every load for their enemies' goods. They read our driver's papers three times, very slowly. By then the fruit had rotted on the wagon.",
+"concept": "An eastern official slowly reads a long scroll at a border gate beside a wagon of rotting fruit",
+"sprites": {
+"all": "angry"
+},
+"mood": "frustrating",
+"v": 3
+}
+},
+{
+"kind": "drawn",
+"cat": "The factions",
+"row": "How much a faction likes us (5 levels × 2)",
+"star": 3,
+"side": "good",
+"cast": "nobody named",
+"seed": "Only while the Eastern Empire trusts us. A vast and very old empire, ruled by the Empress from the imperial palace. Its court is full of scholars, physicians and mages, and nothing happens there without a letter. Her requests come through a court scribe, written out with great care.",
+"pick": "",
+"own": "",
+"n": 31,
+"five": 31,
+"keep": {
+"needs": "the Eastern Empire trusts us",
+"effect": "+ medicines",
+"title": "The Physician's Chests",
+"text": "A court physician of the Eastern Empire had to cross dangerous hills with her medicine chests. She trusted nobody but us to guard them. We brought her through safely, and she left us one.",
+"concept": "An eastern physician in fine robes hands a lacquered medicine chest to mercs at the end of a hill road",
+"sprites": {
+"all": "walk"
+},
+"mood": "grateful",
+"v": 3
+}
+},
+{
+"kind": "drawn",
+"cat": "Rare and huge (4★ and 5★ only)",
+"row": "Anything huge",
+"star": 5,
+"side": "bad",
+"cast": "nobody named",
+"seed": "Any week. A huge misfortune, for us or for the whole land. Your own big idea.",
+"pick": "",
+"own": "",
+"n": 32,
+"five": 32,
+"keep": {
+"needs": "",
+"effect": "- a huge amount of water; everybody works less this week",
+"title": "A Dragon in the River",
+"text": "A dragon as big as a hill has lain down in the great river to sleep, and its body holds back the water. Every mill and field below is dry. We have to carry our water from far away.",
+"concept": "A dragon as big as a hill sleeps across a great river while the riverbed below it lies dry and cracked",
+"sprites": {
+"all": "work"
+},
+"mood": "awesome",
+"v": 3
+}
+},
+{
+"kind": "drawn",
+"cat": "Rare and huge (4★ and 5★ only)",
+"row": "Anything huge",
+"star": 5,
+"side": "bad",
+"cast": "nobody named",
+"seed": "Any week. A huge misfortune, for us or for the whole land. Your own big idea.",
+"pick": "",
+"own": "",
+"n": 33,
+"five": 33,
+"keep": {
+"needs": "we are rich",
+"effect": "- a fortune in gold",
+"title": "The Great Bank Is Empty",
+"text": "The greatest bank in the land had lent all its gold to a king, and he has lost his war. Today it closed its doors for good. Half the land is ruined, and our savings are gone.",
+"concept": "A huge desperate crowd beats on the closed bronze doors of a grand marble bank",
+"sprites": {},
+"mood": "desperate",
+"v": 3
+}
+},
+{
+"kind": "drawn",
+"cat": "Rare and huge (4★ and 5★ only)",
+"row": "Anything huge",
+"star": 5,
+"side": "bad",
+"cast": "nobody named",
+"seed": "Any week. A huge misfortune, for us or for the whole land. Your own big idea.",
+"pick": "",
+"own": "",
+"n": 34,
+"five": 34,
+"keep": {
+"needs": "",
+"effect": "- a huge amount of medicines",
+"title": "The Great Fever",
+"text": "A terrible fever swept across the whole land, and town after town shut its gates. Half of our people fell sick too. The healer saved them all, but it took nearly all our medicines.",
+"concept": "The healer walks with a lamp between long rows of sick mercs on mattresses in the hall, empty medicine bottles beside her.",
+"sprites": {
+"all": "rest"
+},
+"mood": "grim",
+"v": 3
+}
+},
+{
+"kind": "drawn",
+"cat": "The whole company",
+"row": "The seasons",
+"star": 1,
+"side": "good",
+"cast": "nobody named",
+"seed": "It is winter, any week of it, in any land.",
+"pick": "",
+"own": "",
+"n": 35,
+"five": 35,
+"keep": {
+"needs": "winter",
+"effect": "Morale up",
+"title": "Everyone Around One Fire",
+"text": "On the coldest night of the winter, the mercs dragged their mattresses into the hall and lay down around the big fire. They told each other stories until late, and nobody was cold.",
+"concept": "Mercs lie under blankets on mattresses around a great hall fire, with snow at the dark windows",
+"sprites": {
+"all": "rest"
+},
+"mood": "cosy",
+"v": 3
+}
+},
+{
+"kind": "drawn",
+"cat": "The whole company",
+"row": "The land around the fort",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "Our fort stands in this land: waterside.",
+"pick": "",
+"own": "",
+"n": 36,
+"five": 36,
+"keep": {
+"needs": "our fort stands by the water",
+"effect": "+ fruit",
+"title": "Oranges on the Shore",
+"text": "A ship in last night's storm threw part of its cargo overboard to stay afloat. This morning, crates of oranges came floating to our shore. We pulled out as many as we could.",
+"concept": "Mercs wade into shallow morning water to pull in floating crates and bobbing oranges below the fort",
+"sprites": {
+"all": "celebrate"
+},
+"mood": "lucky",
+"v": 3
+}
+},
+{
+"kind": "drawn",
+"cat": "The whole company",
+"row": "Buildings where nobody works",
+"star": 3,
+"side": "good",
+"cast": "nobody named",
+"seed": "Our War Room: Pins, string and tired scouts. Nobody has a job there; people come and go.",
+"pick": "",
+"own": "",
+"n": 37,
+"five": 37,
+"keep": {
+"needs": "our War Room stands",
+"effect": "an extra quest that brings gold",
+"title": "A Ring of Pins",
+"text": "In our War Room, the scouts put a pin in the map for every robbery on the roads. The pins made a ring around one old mill. Now we know where the robbers keep their gold.",
+"concept": "Tired scouts lean over a big map where red pins form a ring around a tiny drawn mill",
+"sprites": {
+"all": "surprised"
+},
+"mood": "clever",
+"v": 3
+}
+},
+{
+"kind": "drawn",
+"cat": "The thralls",
+"row": "All the thralls",
+"star": 1,
+"side": "good",
+"cast": "nobody named",
+"seed": "All our thralls together: sick or hurt.",
+"pick": "",
+"own": "",
+"n": 38,
+"five": 38,
+"keep": {
+"needs": "many thralls",
+"effect": "the thralls work more this week",
+"title": "The Worst Tonic of All",
+"text": "Half the thralls said that they were too sick to work. The healer came with a bucket of her worst-tasting tonic and a big spoon. Most of them felt better at once and went back to work.",
+"concept": "A stern healer holds a big spoon over a bucket of green tonic as ragged thralls hurry away",
+"sprites": {
+"all": "surprised"
+},
+"mood": "wry",
+"v": 3
+}
+},
+{
+"kind": "drawn",
+"cat": "The thralls",
+"row": "One thrall, by disposition",
+"star": 2,
+"side": "good",
+"cast": "{A} a thrall",
+"seed": "A thrall whose disposition is \"violent\". That is the cause.",
+"pick": "",
+"own": "",
+"n": 39,
+"five": 39,
+"keep": {
+"needs": "{A} is a violent thrall",
+"effect": "a captive",
+"title": "The Wrong Place to Hide",
+"text": "A thief climbed into the fort at night and hid from the guards among the sleeping thralls. He woke {A}, who is violent at the best of times, and she beat him flat. He is our captive now.",
+"concept": "A thrall woman with raised fists stands over a beaten thief on the straw as guards arrive with lanterns",
+"sprites": {
+"A": "attack"
+},
+"mood": "brutal",
+"v": 2
+}
+},
+{
+"kind": "drawn",
+"cat": "The thralls",
+"row": "One thrall, by people",
+"star": 1,
+"side": "bad",
+"cast": "{A} a thrall",
+"seed": "A thrall who is a wolfkin. Wolfkin follow the hunt through the deep forest with their pack; the men have fur all over, the women only ears and a tail.",
+"pick": "",
+"own": "",
+"n": 40,
+"five": 40,
+"keep": {
+"needs": "{A} is a wolfkin thrall",
+"effect": "the mercs work less this week",
+"title": "She Howled Back",
+"text": "{A}, a wolfkin thrall, heard wolves howling far away in the night. She misses her pack, and she howled back until dawn. Nobody in the fort got any sleep.",
+"concept": "A collared wolfkin thrall woman howls at a barred window under the moon, with distant hills beyond",
+"sprites": {
+"A": "rest"
+},
+"mood": "lonely",
+"v": 2
+}
+},
+{
+"kind": "drawn",
+"cat": "The thralls",
+"row": "All the thralls",
+"star": 1,
+"side": "good",
+"cast": "nobody named",
+"seed": "All our thralls together: at meals.",
+"pick": "",
+"own": "",
+"n": 41,
+"five": 41,
+"keep": {
+"needs": "many thralls",
+"effect": "Terror up",
+"title": "Not a Word at Supper",
+"text": "The thralls are forbidden to talk while they eat. Tonight one of them whispered, and the guard poured his soup on the floor. Since then, nobody has dared to make a sound.",
+"concept": "A guard tips a thrall's soup bowl onto the floor while a long table of thralls stares down silently",
+"sprites": {
+"all": "rest"
+},
+"mood": "oppressive",
+"v": 3
+}
+},
+{
+"kind": "drawn",
+"cat": "A need or a comfort in use",
+"row": "Each thing the mercs' needs use",
+"star": 1,
+"side": "bad",
+"cast": "nobody named",
+"seed": "The mercs have \"Mead\" (mead) for their drink. A random day with it, not its first.",
+"pick": "",
+"own": "",
+"n": 42,
+"five": 42,
+"keep": {
+"needs": "the mercs have mead for their drink",
+"effect": "- mead",
+"title": "The Tap Was Left Open",
+"text": "The last merc to fill a cup with mead did not close the tap properly. It dripped on the cellar floor all night. By morning, the barrel was half empty.",
+"concept": "Golden mead drips from a barrel tap into a wide puddle on a cellar floor as mercs look on",
+"sprites": {
+"all": "surprised"
+},
+"mood": "annoying",
+"v": 3
+}
+},
+{
+"kind": "drawn",
+"cat": "A need or a comfort in use",
+"row": "Each thing the thralls' needs use",
+"star": 1,
+"side": "good",
+"cast": "nobody named",
+"seed": "The thralls get \"Potion\" (potion), for their care. A random day with it, not its first.",
+"pick": "",
+"own": "",
+"n": 43,
+"five": 43,
+"keep": {
+"needs": "the thralls get potion for their care",
+"effect": "a thrall works more this week",
+"title": "The Guard Drank First",
+"text": "A thrall with a fever was sure that the potion was poison and would not touch it. The guard sighed and took a sip himself. Then she drank it, and by noon she was back at work.",
+"concept": "A guard sips from a small potion bottle while a feverish thrall woman watches him from her straw bed",
+"sprites": {
+"all": "rest"
+},
+"mood": "relieved",
+"v": 3
+}
+},
+{
+"kind": "drawn",
+"cat": "A need or a comfort in use",
+"row": "Each switch on a building",
+"star": 1,
+"side": "good",
+"cast": "nobody named",
+"seed": "Our Hunter's Lodge has \"Snares\", which uses up rope. A random day with it, not its first.",
+"pick": "",
+"own": "",
+"n": 44,
+"five": 44,
+"keep": {
+"needs": "our Hunter's Lodge has its snares switched on",
+"effect": "+ hides",
+"title": "The Poacher in the Snare",
+"text": "A poacher came at night to steal the rabbits from our hunters' snares, and stepped into one himself. In the morning he gave the hunters his bundle of hides to let him go.",
+"concept": "A poacher with his foot in a rope snare holds up a bundle of hides to a hunter at dawn",
+"sprites": {
+"all": "talk"
+},
+"mood": "amusing",
+"v": 3
+}
+},
+{
+"kind": "drawn",
+"cat": "One of the nine peoples",
+"row": "Their customs, food and home",
+"star": 2,
+"side": "bad",
+"cast": "nobody named",
+"seed": "A northerner merc, or our mercs of that people, living as at home. Northerners are sailors and fighters from a cold mountain city; they settle quarrels with steel and keep their word.",
+"pick": "",
+"own": "",
+"n": 45,
+"five": 45,
+"keep": {
+"needs": "we have northerner mercs",
+"effect": "two northerner mercs work less this week",
+"title": "The Bed by the Window",
+"text": "Northerners settle every quarrel with swords. Two of ours both wanted the bed by the window, so they fought for it in the yard. Now both of them are lying in the healer's beds instead.",
+"concept": "Two bandaged northerner mercs lie side by side in the healer's beds and glare at each other, their swords against the wall.",
+"sprites": {
+"all": "rest"
+},
+"mood": "wry",
+"v": 1
+}
+},
+{
+"kind": "drawn",
+"cat": "One of the nine peoples",
+"row": "In each season (4 seasons × 2)",
+"star": 1,
+"side": "good",
+"cast": "{A} a merc",
+"seed": "A southerner merc in summer. Southerners come from sunny islands with busy harbours, big markets and bigger feasts.",
+"pick": "",
+"own": "",
+"n": 46,
+"five": 46,
+"keep": {
+"needs": "{A} is a southerner merc; summer",
+"effect": "the mercs work more this week",
+"title": "Asleep at Noon",
+"text": "The summer heat made everybody slow. {A}, a southerner, showed the mercs what people do on her islands: sleep at noon and work in the cool evening. They got far more done.",
+"concept": "Mercs nap in the shade of the yard wall at blazing noon, with their tools laid down beside them",
+"sprites": {
+"A": "rest"
+},
+"mood": "lazy",
+"v": 2
+}
+},
+{
+"kind": "drawn",
+"cat": "One of the nine peoples",
+"row": "Their customs, food and home",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "An orc merc, or our mercs of that people, living as at home. Orcs roam in warbands, are big and loud, and respect whoever fights well.",
+"pick": "",
+"own": "",
+"n": 47,
+"five": 47,
+"keep": {
+"needs": "we have orc mercs; our Farm stands; summer",
+"effect": "+ grain",
+"title": "They Roared at the Crows",
+"text": "A great flock of crows was eating the grain in our fields. Our orc mercs ran out and roared all together, as orcs do before a battle. The crows fled, and the harvest is saved.",
+"concept": "A row of big orc mercs roars in a golden grain field, while a huge flock of crows flies up in fright.",
+"sprites": {
+"all": "angry"
+},
+"mood": "rowdy",
+"v": 3
+}
+},
+{
+"kind": "big",
+"cat": "Something is brewing between two factions",
+"row": "Something is brewing between two factions",
+"star": 1,
+"side": "bad",
+"cast": "one or more of our mercs, nobody named",
+"seed": "A spy alliance (they share their secrets and their spies) may soon start between the Southern Isles and the Orc Horde. One of our mercs sees or hears a sign of it.",
+"pick": "",
+"own": "",
+"n": 48,
+"five": 52,
+"keep": {
+"needs": "a spy alliance may soon start between the Southern Isles and the Orc Horde",
+"effect": "- a little gold",
+"title": "A Letter Under the Fruit",
+"text": "One of our mercs bought a crate of fruit from a Southern Isles trader and found a secret letter to the Orc Horde at the bottom. The trader snatched it all back and ran, with the money too.",
+"concept": "An island trader runs off clutching a fruit crate and a sealed letter while a merc stands empty-handed",
+"sprites": {
+"all": "surprised"
+},
+"mood": "secretive",
+"v": 3
+}
+},
+{
+"kind": "big",
+"cat": "Something is brewing between two factions",
+"row": "Something is brewing between two factions",
+"star": 1,
+"side": "bad",
+"cast": "one or more of our mercs, nobody named",
+"seed": "A military alliance (their armies fight side by side) may soon start between the Western Kingdom and the Dragon Throne. One of our mercs sees or hears a sign of it.",
+"pick": "",
+"own": "",
+"n": 49,
+"five": 53,
+"keep": {
+"needs": "a military alliance may soon start between the Western Kingdom and the Dragon Throne",
+"effect": "a merc works less this week",
+"title": "Horses Beside Dragons",
+"text": "Western Kingdom knights were getting their horses used to the Dragon Throne's dragons, and our mercs stopped to watch. The two armies may soon fight side by side. One horse bolted and knocked a merc down.",
+"concept": "In a meadow, knights lead nervous horses past a calm dragon with a dragonkin rider, while one horse bolts straight at {A}.",
+"sprites": {
+"all": "surprised"
+},
+"mood": "uneasy",
+"v": 3
+}
+},
+{
+"kind": "big",
+"cat": "A building opens",
+"row": "A building opens",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "Our new Warehouse opens this week. A long dry shed for all our stores, where nothing spoils so fast any more.",
+"pick": "",
+"own": "",
+"n": 50,
+"five": 54,
+"keep": {
+"needs": "our new Warehouse opens",
+"effect": "the mercs' need for quarters is met for free this week",
+"title": "Room to Sleep Again",
+"text": "Until now, the mercs had to sleep between sacks and crates. Today our new Warehouse opened, and they carried everything over. Tonight they found out how big their own rooms really are.",
+"concept": "Mercs carry sacks and crates across the yard into a long new wooden warehouse with open doors",
+"sprites": {
+"all": "work"
+},
+"mood": "satisfied",
+"v": 3
+}
+},
+{
+"kind": "big",
+"cat": "A building opens",
+"row": "A building opens",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "Our new Prison opens this week. Real cells for our captives, with locks and guards.",
+"pick": "",
+"own": "",
+"n": 51,
+"five": 55,
+"keep": {
+"needs": "our new Prison opens; we hold captives",
+"effect": "the captives in training obey sooner",
+"title": "No Lock Could Hold Him",
+"text": "A captive boasted that no lock could hold him, so he was the first in our new Prison. He tried all night. In the morning he gave up, and the other captives had seen it.",
+"concept": "A tired captive slumps against the bars of a new cell, bent wires on the floor, watched by guards",
+"sprites": {
+"all": "idle"
+},
+"mood": "stern",
+"v": 3
+}
+},
+{
+"kind": "big",
+"cat": "The Embassy opens",
+"row": "The Embassy opens",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "Our new Embassy opens, and the Northern Jarldom sends its envoy first. A cold mountain city ruled by its Jarl from a great timber hall. Its people are sailors, soldiers and fighters who settle quarrels with steel and keep their word. The Jarl sends a shieldbearer with each request, and pays in silver and in young fighters who want to see the world.",
+"pick": "",
+"own": "",
+"n": 52,
+"five": 56,
+"keep": {
+"needs": "our new Embassy opens; the Northern Jarldom comes first",
+"effect": "+ gold",
+"title": "Swords on the Doorstep",
+"text": "The Northern Jarldom's envoy was the first to visit our new Embassy, and drew a sword on the doorstep to see how well our captain fights. The envoy lost, laughed, and gave us a chest of silver.",
+"concept": "A laughing northern envoy in furs crosses swords with our captain on the steps of a new embassy",
+"sprites": {
+"all": "celebrate"
+},
+"mood": "spirited",
+"v": 3
+}
+},
+{
+"kind": "big",
+"cat": "Raiders are coming",
+"row": "Raiders are coming",
+"star": 3,
+"side": "bad",
+"cast": "nobody named",
+"seed": "Wild beasts are coming to raid our fort. Show what they do out in the country on their way, never at our gate. The fight is on our quest board now.",
+"pick": "",
+"own": "",
+"n": 53,
+"five": 57,
+"keep": {
+"needs": "wild beasts are coming to raid our fort",
+"effect": "the raid is on our quest board: fight them off this week",
+"title": "They Swam Across",
+"text": "Villagers pulled down their only bridge to keep the wild beasts away. The bears and wolves swam across the river instead, one after another. Now they are on their way to our fort, and we must fight.",
+"concept": "Bears and wolves swim across a wide river beside a broken bridge while frightened villagers watch from the bank",
+"sprites": {},
+"mood": "menacing",
+"v": 3
+}
+},
+{
+"kind": "big",
+"cat": "Raiders are coming",
+"row": "Raiders are coming",
+"star": 3,
+"side": "bad",
+"cast": "nobody named",
+"seed": "Bandits are coming to raid our fort. Show what they do out in the country on their way, never at our gate. The fight is on our quest board now.",
+"pick": "",
+"own": "",
+"n": 54,
+"five": 58,
+"keep": {
+"needs": "bandits are coming to raid us",
+"effect": "the raid is on our quest board: fight them off this week",
+"title": "They Only Take the Ladders",
+"text": "Bandits are going from farm to farm, and they take nothing but the ladders. The farmers can guess whose wall they want to climb. They sent us a warning: the bandits are coming here.",
+"concept": "A line of bandits carries many long ladders away from a farm while the farmer watches from his door",
+"sprites": {},
+"mood": "foreboding",
+"v": 3
+}
+},
+{
+"kind": "big",
+"cat": "The raid hit us",
+"row": "The raid hit us",
+"star": 3,
+"side": "bad",
+"cast": "nobody named",
+"seed": "Slavers, who catch people to sell raided our fort and we did not stop them. They took gold.",
+"pick": "",
+"own": "",
+"n": 55,
+"five": 59,
+"keep": {
+"needs": "slavers raided our fort and we lost",
+"effect": "- a lot of gold",
+"title": "They Were No Cloth Traders",
+"text": "Slavers came to our gate dressed as cloth traders, and we let their wagon in. Then they pulled swords out from under the cloth. We fought and lost, and they drove off with our gold.",
+"concept": "Slavers in traders' robes draw swords from under rolls of cloth on a wagon inside the fort's yard",
+"sprites": {
+"all": "surprised"
+},
+"mood": "treacherous",
+"v": 3
+}
+},
+{
+"kind": "big",
+"cat": "The raid hit us",
+"row": "The raid hit us",
+"star": 3,
+"side": "bad",
+"cast": "nobody named",
+"seed": "Wild beasts raided our fort and we did not stop them. They ate and spoiled part of our food.",
+"pick": "",
+"own": "",
+"n": 56,
+"five": 60,
+"keep": {
+"needs": "wild beasts raided our fort and we did not stop them",
+"effect": "- preserved food",
+"title": "The Torches Went Out",
+"text": "Wild beasts are afraid of fire, so our mercs met them with torches. Then heavy rain put out every flame. Bears and boars broke into our storerooms, and ate or spoiled much of the food.",
+"concept": "In heavy rain at night, mercs hold smoking dead torches while bears and boars charge past them into the storerooms.",
+"sprites": {
+"all": "surprised"
+},
+"mood": "desperate",
+"v": 3
+}
+},
+{
+"kind": "big",
+"cat": "A faction comes to collect",
+"row": "A faction comes to collect",
+"star": 3,
+"side": "bad",
+"cast": "nobody named",
+"seed": "The Western Kingdom sends its people to our fort to collect what we owe it. If we do not fight them off, they take it: the fight is on our quest board now. An old kingdom of castles, knights and noble houses. The King rules from the royal castle with a court that loves fine clothes, good manners and long talks. A knight of the court carries his requests, always politely and always under seal.",
+"pick": "",
+"own": "",
+"n": 57,
+"five": 64,
+"keep": {
+"needs": "the Western Kingdom comes to collect what we owe",
+"effect": "the fight is on our quest board: fight them off or they take what we owe",
+"title": "Empty Wagons at the Gate",
+"text": "The Western Kingdom has sent soldiers and a row of empty wagons to collect what we owe. The knight in front politely apologized for the trouble. If we do not fight, they will take it all.",
+"concept": "A bowing knight in shining armour stands before soldiers and a long row of empty wagons at our gate",
+"sprites": {
+"all": "angry"
+},
+"mood": "polite",
+"v": 3
+}
+},
+{
+"kind": "big",
+"cat": "A captive or thrall escapes",
+"row": "A captive or thrall escapes",
+"star": 3,
+"side": "bad",
+"cast": "{A} a thrall",
+"seed": "They break out of our fort. The hunt for them is on our quest board now. The way out is plain and believable, every step of it said.",
+"pick": "",
+"own": "",
+"n": 58,
+"five": 65,
+"keep": {
+"needs": "{A} is a thrall and escapes",
+"effect": "{A} is gone; the hunt is on our quest board",
+"title": "The Hole Behind His Bed",
+"text": "{A}, a thrall, slept beside the outer wall. Every night he scraped the mortar with a spoon, until a stone came loose. Last night he crawled out through the hole, and we must hunt him down.",
+"concept": "At night {A}, in rags and an iron collar, hurries away from a small hole at the foot of the fort wall.",
+"sprites": {
+"A": "walk"
+},
+"mood": "tense",
+"v": 1
+}
+},
+{
+"kind": "big",
+"cat": "A captive or thrall escapes",
+"row": "A captive or thrall escapes",
+"star": 3,
+"side": "bad",
+"cast": "{A} a captive from our cells",
+"seed": "They break out of our fort. The hunt for them is on our quest board now. The way out is plain and believable, every step of it said.",
+"pick": "",
+"own": "",
+"n": 59,
+"five": 66,
+"keep": {
+"needs": "{A}, a captive, escapes",
+"effect": "{A} is gone; the hunt is on our quest board",
+"title": "The Guard Fell Asleep",
+"text": "The guard fell asleep against the bars, and {A}, our captive, reached through and took his keys. He unlocked the cell, climbed the woodpile and jumped over the wall. Now we must hunt him down.",
+"concept": "A captive's hand reaches through cell bars and lifts a key ring from the belt of a sleeping guard",
+"sprites": {
+"A": "walk"
+},
+"mood": "stealthy",
+"v": 1
+}
+},
+{
+"kind": "drawn",
+"cat": "Two units",
+"row": "What two units are to each other",
+"star": 2,
+"side": "bad",
+"cast": "{A} a merc, {B} a merc",
+"seed": "Two mercs of ours who are married. That is the cause.",
+"pick": "any star",
+"own": "",
+"n": 60
+},
+{
+"kind": "drawn",
+"cat": "Two units",
+"row": "A merc and a thrall, by the merc's personality",
+"star": 1,
+"side": "good",
+"cast": "{A} a merc, {B} a thrall",
+"seed": "A lazy merc, and a thrall. That the merc is lazy is the cause.",
+"pick": "any star",
+"own": "",
+"n": 61
+},
+{
+"kind": "drawn",
+"cat": "Two units",
+"row": "A merc and a thrall, by the thrall's disposition",
+"star": 1,
+"side": "good",
+"cast": "{A} a merc, {B} a thrall",
+"seed": "A thrall whose disposition is \"resentful\", and a merc. That the thrall is like this is the cause.",
+"pick": "any star",
+"own": "",
+"n": 62
+},
+{
+"kind": "drawn",
+"cat": "Two units",
+"row": "A merc and a thrall, any mix",
+"star": 2,
+"side": "bad",
+"cast": "{A} a merc, {B} a thrall",
+"seed": "A merc and a thrall; choose one thing about each from the lists that make a story when these two meet.",
+"pick": "any star",
+"own": "",
+"n": 63
+},
+{
+"kind": "drawn",
+"cat": "Two units",
+"row": "Two mercs, any mix that makes a good story",
+"star": 2,
+"side": "bad",
+"cast": "{A} a merc, {B} a merc",
+"seed": "Two mercs; choose one thing about each from the lists (a personality, a past, a people, a body) that make a story when these two meet.",
+"pick": "any star",
+"own": "",
+"n": 64
+},
+{
+"kind": "drawn",
+"cat": "Two units",
+"row": "Two thralls, any mix",
+"star": 1,
+"side": "good",
+"cast": "{A} a thrall, {B} a thrall",
+"seed": "Two thralls; choose one thing about each from the lists that make a story when these two meet.",
+"pick": "any star",
+"own": "",
+"n": 65
+},
+{
+"kind": "drawn",
+"cat": "Two units",
+"row": "Family",
+"star": 3,
+"side": "bad",
+"cast": "{A} a merc, {B} a merc",
+"seed": "Two grown-up siblings, both mercs here.",
+"pick": "any star",
+"own": "",
+"n": 66
+},
+{
+"kind": "drawn",
+"cat": "Two units",
+"row": "Opposite personalities",
+"star": 1,
+"side": "good",
+"cast": "{A} a merc, {B} a merc",
+"seed": "Two mercs: one is zealous, the other is cynical. That they are so different is the cause.",
+"pick": "any star",
+"own": "",
+"n": 67
+},
+{
+"kind": "drawn",
+"cat": "Two units",
+"row": "What two units are to each other",
+"star": 1,
+"side": "bad",
+"cast": "{A} a merc, {B} a merc",
+"seed": "Two mercs of ours who are exes (they were lovers once). That is the cause.",
+"pick": "any star",
+"own": "",
+"n": 68
+},
+{
+"kind": "drawn",
+"cat": "Two units",
+"row": "A merc and a thrall, by the merc's personality",
+"star": 2,
+"side": "good",
+"cast": "{A} a merc, {B} a thrall",
+"seed": "A temperate merc, and a thrall. That the merc is temperate is the cause.",
+"pick": "any star",
+"own": "",
+"n": 69
+},
+{
+"kind": "drawn",
+"cat": "On the quest",
+"row": "Each location",
+"star": 2,
+"side": "bad",
+"cast": "our squad, nobody named",
+"seed": "This week's quest was at the howl breaks (a hide-lined wolfkin cirque in steep snowy rock; mountains). It holds, among other places: downwind shoulder, antler notch rest, quartermile pocket, howl ladder thicket, howl cirque, grey uphill hide.",
+"pick": "any star",
+"own": "",
+"n": 70
+},
+{
+"kind": "drawn",
+"cat": "On the quest",
+"row": "On the road",
+"star": 4,
+"side": "good",
+"cast": "our squad, nobody named",
+"seed": "The squad on the road, to its quest or home from it: setting out.",
+"pick": "any star",
+"own": "",
+"n": 71
+},
+{
+"kind": "drawn",
+"cat": "On the quest",
+"row": "The weather there",
+"star": 1,
+"side": "bad",
+"cast": "our squad, nobody named",
+"seed": "The weather where the quest was: gloom.",
+"pick": "any star",
+"own": "",
+"n": 72
+},
+{
+"kind": "drawn",
+"cat": "On the quest",
+"row": "How it went",
+"star": 2,
+"side": "bad",
+"cast": "our squad, nobody named",
+"seed": "The quest was lost, and everybody is alive.",
+"pick": "any star",
+"own": "",
+"n": 73
+},
+{
+"kind": "drawn",
+"cat": "On the quest",
+"row": "The enemy they met",
+"star": 2,
+"side": "good",
+"cast": "our squad, nobody named",
+"seed": "This week's quest was against eldritch.",
+"pick": "any star",
+"own": "",
+"n": 74
+},
+{
+"kind": "drawn",
+"cat": "Anybody, any week",
+"row": "The quest gets better or harder",
+"star": 2,
+"side": "bad",
+"cast": "our squad, nobody named",
+"seed": "This week's quest turns out to pay less than was agreed.",
+"pick": "any star",
+"own": "",
+"n": 75
+},
+{
+"kind": "drawn",
+"cat": "Anybody, any week",
+"row": "Gold lost",
+"star": 2,
+"side": "bad",
+"cast": "nobody named",
+"seed": "Any week. We lose or must pay gold in a way that fits a mercenary company.",
+"pick": "any star",
+"own": "",
+"n": 76
+},
+{
+"kind": "drawn",
+"cat": "Anybody, any week",
+"row": "A need gets easier or harder",
+"star": 1,
+"side": "good",
+"cast": "nobody named",
+"seed": "Any week. One need of the mercs (bedrooms) is met for free or lasts longer this week.",
+"pick": "any star",
+"own": "",
+"n": 77
+},
+{
+"kind": "drawn",
+"cat": "Anybody, any week",
+"row": "Gold gained",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "Any week. We earn or gain gold in a way that fits a mercenary company.",
+"pick": "any star",
+"own": "",
+"n": 78
+},
+{
+"kind": "drawn",
+"cat": "Anybody, any week",
+"row": "News from home",
+"star": 1,
+"side": "good",
+"cast": "{A} a merc",
+"seed": "Any week. {A} hears from home: people of their own, far away.",
+"pick": "",
+"own": "",
+"n": 79
+},
+{
+"kind": "drawn",
+"cat": "One unit's own nature",
+"row": "Where they are in life",
+"star": 2,
+"side": "good",
+"cast": "{A} a merc",
+"seed": "A merc, and where they are in life: a year with us.",
+"pick": "any star",
+"own": "",
+"n": 80
+},
+{
+"kind": "drawn",
+"cat": "One unit's own nature",
+"row": "Build",
+"star": 2,
+"side": "bad",
+"cast": "{A} a woman merc",
+"seed": "A merc whose body is slender.",
+"pick": "any star",
+"own": "",
+"n": 81
+},
+{
+"kind": "drawn",
+"cat": "One unit's own nature",
+"row": "What they were before",
+"star": 1,
+"side": "bad",
+"cast": "{A} a merc",
+"seed": "A merc who was a smith before they joined us.",
+"pick": "any star",
+"own": "",
+"n": 82
+},
+{
+"kind": "drawn",
+"cat": "One unit's own nature",
+"row": "Two traits together",
+"star": 1,
+"side": "good",
+"cast": "{A} a merc",
+"seed": "One merc who is two things at once (choose two from the lists: a personality, a past, a people, a body), and the two together make the story.",
+"pick": "any star",
+"own": "",
+"n": 83
+},
+{
+"kind": "drawn",
+"cat": "One unit's own nature",
+"row": "Body and looks",
+"star": 1,
+"side": "good",
+"cast": "{A} a merc",
+"seed": "A very short merc.",
+"pick": "any star",
+"own": "",
+"n": 84
+},
+{
+"kind": "drawn",
+"cat": "Work at a building",
+"row": "Ordinary and bigger days at a job",
+"star": 1,
+"side": "good",
+"cast": "{A} a merc or a thrall",
+"seed": "The artist who works at our Atelier (it makes games, rugs, art, pottery, figurines, jewelry, fine art), at that job.",
+"pick": "",
+"own": "",
+"n": 85
+},
+{
+"kind": "drawn",
+"cat": "Work at a building",
+"row": "Huge days at a job",
+"star": 4,
+"side": "good",
+"cast": "{A} a merc or a thrall",
+"seed": "The barkeep at our Tavern (it makes water), on the greatest day of a working life.",
+"pick": "4★ or 5★",
+"own": "",
+"n": 86
+},
+{
+"kind": "drawn",
+"cat": "Work at a building",
+"row": "Ordinary and bigger days at a job",
+"star": 2,
+"side": "bad",
+"cast": "{A} a merc or a thrall",
+"seed": "The launderer who works at our Laundry (it makes linen), at that job.",
+"pick": "",
+"own": "",
+"n": 87
+},
+{
+"kind": "drawn",
+"cat": "Work at a building",
+"row": "Huge days at a job",
+"star": 5,
+"side": "good",
+"cast": "{A} a merc",
+"seed": "The trafficker at our Captive Market, on the greatest day of a working life.",
+"pick": "4★ or 5★",
+"own": "",
+"n": 88
+},
+{
+"kind": "drawn",
+"cat": "The factions",
+"row": "Only while a conflict or alliance runs (6 kinds × 3)",
+"star": 3,
+"side": "good",
+"cast": "nobody named",
+"seed": "Only while the Southern Isles is in a trade war (each tries to ruin the trade of the other) with another faction (\"their allies\" or \"their enemies\": the game prints who). Sunny island cities with busy harbours, big markets and bigger feasts. The Prince of the Isles rules from the largest port, and the island ships carry fruit, grain and pottery up and down the coast. A trade captain brings the requests, usually with something to eat.",
+"pick": "any star",
+"own": "",
+"n": 89
+},
+{
+"kind": "drawn",
+"cat": "The factions",
+"row": "How much a faction likes us (5 levels × 2)",
+"star": 3,
+"side": "bad",
+"cast": "nobody named",
+"seed": "Only while the Orc Horde hates us. Orc warbands that raid and roam under one Warchief, who keeps the title by winning. They sell what they take, people included, and respect anyone who fights well. A slave trader brings their offers, with a wagon of cages behind.",
+"pick": "any star",
+"own": "",
+"n": 90
+},
+{
+"kind": "drawn",
+"cat": "Rare and huge (4★ and 5★ only)",
+"row": "Anything huge",
+"star": 5,
+"side": "good",
+"cast": "{A} a merc",
+"seed": "Any week. The kind of day a company talks about for the rest of its life. Your own big idea.",
+"pick": "4★ or 5★",
+"own": "",
+"n": 91
+},
+{
+"kind": "drawn",
+"cat": "Rare and huge (4★ and 5★ only)",
+"row": "Anything huge",
+"star": 4,
+"side": "bad",
+"cast": "nobody named",
+"seed": "Any week. A huge misfortune, for us or for the whole land. Your own big idea.",
+"pick": "4★ or 5★",
+"own": "",
+"n": 92
+},
+{
+"kind": "drawn",
+"cat": "Rare and huge (4★ and 5★ only)",
+"row": "Anything huge",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "Any week. The kind of day a company talks about for the rest of its life. Your own big idea.",
+"pick": "4★ or 5★",
+"own": "",
+"n": 93
+},
+{
+"kind": "drawn",
+"cat": "The whole company",
+"row": "Our gold",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "Our vault is full of gold; we are rich.",
+"pick": "any star",
+"own": "",
+"n": 94
+},
+{
+"kind": "drawn",
+"cat": "The whole company",
+"row": "Our stores",
+"star": 3,
+"side": "bad",
+"cast": "nobody named",
+"seed": "We are almost out of one good that people use every day.",
+"pick": "any star",
+"own": "",
+"n": 95
+},
+{
+"kind": "drawn",
+"cat": "The whole company",
+"row": "Being well known",
+"star": 3,
+"side": "bad",
+"cast": "nobody named",
+"seed": "We are famous in the whole land, and this comes of it. Without the fame it could not happen.",
+"pick": "any star",
+"own": "",
+"n": 96
+},
+{
+"kind": "drawn",
+"cat": "The thralls",
+"row": "One thrall, by disposition",
+"star": 2,
+"side": "good",
+"cast": "{A} a thrall",
+"seed": "A thrall whose disposition is \"cheerful survivor\". That is the cause.",
+"pick": "any star",
+"own": "",
+"n": 97
+},
+{
+"kind": "drawn",
+"cat": "A need or a comfort in use",
+"row": "A need going very well or badly",
+"star": 2,
+"side": "bad",
+"cast": "nobody named",
+"seed": "For weeks now, this has been going very badly here: bedrooms.",
+"pick": "",
+"own": "",
+"n": 98
+},
+{
+"kind": "big",
+"cat": "The Embassy opens",
+"row": "The Embassy opens",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "Our new Embassy opens, and the Dragon Throne sends its envoy first. Proud dragonkin houses carved into a mountain, full of forges, fire shrines and vaults. The Hoardlord rules because that vault is the deepest. Requests come through an appraiser, who writes down the price of everything.",
+"pick": "",
+"own": "",
+"n": 99
+},
+{
+"kind": "big",
+"cat": "A faction comes to collect",
+"row": "A faction comes to collect",
+"star": 3,
+"side": "bad",
+"cast": "nobody named",
+"seed": "The Elven Woods sends its people to our fort to collect what we owe it. If we do not fight them off, they take it: the fight is on our quest board now. An elven city built high in the branches of great trees. The Elder has led it for longer than anyone remembers, and its archers and sages keep the old lore. An emissary of the woods brings their requests, which start small.",
+"pick": "",
+"own": "",
+"n": 100
+}
+]

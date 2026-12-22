@@ -350,6 +350,7 @@ Rules:
 - **Closed word lists make AI sound labels steady.** Two separate labellers chose the same word for 88% of room grounds, 96% of curio actions, 93% of curio objects and 99% of weapons; a rule by location type and roof got the ground wrong in 69 of 107 rooms (E-0616)
 - **A label made in play comes from the call that already writes the thing.** Two closed-list fields added to the redraw's look and pose prompts gave the right weapon and body sound in 8 of 8 trials on a cheap model, at no extra call; a small trial of offline labels overstated agreement (weapons 99% on the sample, 87% to 91% on the whole set) (E-0617)
 - **When a cheap writer makes one unit a call, the engine deals what a batch would have spread.** Left free, five of six scenes were at dusk; with the kinds always in one order the first took 9 of 12; naming the parts of thrall life in a dealt order, with one sign of it in the place line, turned free tradesmen into thralls (4 of 4). (E-0622)
+- **One still sprite breathes well in Godot.** A shader that lifts chest, shoulders and head, lets hair and cloth follow late and keeps the feet and a planted weapon still beat both the two-frame swap and a plain stretch for the designer (five units) (E-0623)
 
 ## Doesn't work
 

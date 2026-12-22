@@ -461,7 +461,7 @@ The four face lines are written with the poses, after the character table, from 
 
 - **Finish** follows [Shaded Mini G and the shared Idle B instruction](art.md#prompt-lines) (pts 1797, 1802, 1923, E-0586, E-0608). Keep the sheet opaque on flat magenta with a bold near-black outline around every figure. Keep magenta off the character and put the Background line last (D-1245).
 - **No drawn effects:** attacks are the pose and the weapon alone; the game adds effects (`NO_FX`; D-1245).
-- **14 frames, for v6 (points 2043, 2045):** idle A, idle B (visible breath, pt 1805), leisure, rest, **talk** | **angry**, **surprised**, **celebrate**, work A, work B | walk A (mid-stride), walk B (passing), wind-up, attack (the wide cell). What changed from D-0565's fourteen:
+- **14 frames, for v6 (points 2043, 2045, 2054):** idle, **sad**, leisure, rest, **talk** | **angry**, **surprised**, **celebrate**, work A, work B | walk A (mid-stride), walk B (passing), wind-up, attack (the wide cell). What changed from D-0565's fourteen:
 
   | v5 | v6 | What it shows |
   |---|---|---|
@@ -470,8 +470,10 @@ The four face lines are written with the poses, after the character table, from 
   | serious | **angry** | anger that reads at a glance, in their own way |
   | hurt | **surprised** | **one pose that reads as both startled and taking damage** (the designer: "the surprised should be drawn that it also works as "taking damage / recoil""): the body thrown back from the right, weight on the back foot, arms flung up, eyes wide, mouth open; never a calm "oh" with a hand on the cheek. In battle it is the frame for being hit. Torn clothes |
   | victory | **celebrate** | joy of any kind, not only a won fight |
+  | idle B | **sad** (point 2054) | low spirits; the pose rule is not written yet. Godot makes the one idle picture breathe |
 
-- **Open: a "sad" frame** (the designer, 2026-12-23: "i kinda want to add Sad too if possible"). It can only take the place of an existing frame: **no fourth row** (the designer: "no fourth row"). The candidate is idle B, if Godot can make idle A breathe well enough by itself (a demo is being made for the designer to judge). **The wind-up stays:** the blade trails sweep the weapon from its wind-up pose to its attack pose (the designer's worry; `sweepBand` in v5's `stage/actor.ts`). Sad would stand, shoulders and head down, so that it does not look like rest.
+- **The idle breathes in Godot, from one picture** (point 2054; the designer on the demo: "the breathing one is amazing. ok godot can do it then"; E-0623, `godot/breath.gdshader`). Chest and shoulders rise, the head rides along, hair, cloth and tail follow late, feet and a planted weapon stay still. It needs, for each sprite, the body points that Haiku already reads for every sheet (`.fx.json`), plus the loose parts, the planted weapon line and the held thing; these three are to be asked for in the same read (not tried yet).
+- **Sad has idle B's cell** (the designer: "i kinda want to add Sad too if possible"; "no fourth row"). **The wind-up stays:** the blade trails sweep the weapon from its wind-up pose to its attack pose (`sweepBand` in v5's `stage/actor.ts`). When its pose is written: sad stands, shoulders and head down, so that it does not look like rest.
 - **v5 stays as it is** (the designer: "the sprite is for v6 only"): its sheets, prompts and frame names keep rest A and B, serious, hurt and victory. The faces do not change in either (neutral, happy, serious, shocked).
 - **Pose rules:** [E-0206 pose-writer-rules.md](../../experiments/E-0206-sprite-art-style-test-animatable-sprites-walk-frames-work-on/pose-writer-rules.md), read in full before writing or judging a pose. The core:
   - every pose fits its one narrow cell, weapon and companion included; only the attack spans two cells, reaching right (D-0569);
@@ -483,7 +485,7 @@ The four face lines are written with the poses, after the character table, from 
   - work A and B: the same work and tool at the two ends of its motion, clearly moved (E-0213);
   - one small object at most in leisure and rest cells; the game places furniture. Work cells get the building's props: the in-game generator since D-1276 (the designer 2026-12-20, a hotfix: mid-job in the trade's building, its props at full size, e.g. an anvil or a water trough for smithing, a sand heap, a chopping stump or a large crate for athletics; each prop named in A and B, on the ground or held, inside the cell); the E-0564 table's `work` lines, "sitting on a table working", after the concept art (pt 1847);
   - the same clothes in every frame, except surprised, which adds damage (pt 2045): men's tops burst open bare-chested, women's rips stay off bust and hips; it is "sexy but SFW" (memory, D-0565);
-  - Work and walk pairs differ in silhouette (D-1266; in v5 the rest pair too). Idle B shows a breath with the head angle and gaze of Idle A (pt 1805).
+  - Work and walk pairs differ in silhouette (D-1266; in v5 the rest pair too). In v5, Idle B shows a breath with the head angle and gaze of Idle A (pt 1805); v6 has none (pt 2054).
 - **Walk:** stock step and passing, or a written walk line (pt 1371).
 - **Combat thralls** do gladiator drills in their work cells (pt 1518).
 

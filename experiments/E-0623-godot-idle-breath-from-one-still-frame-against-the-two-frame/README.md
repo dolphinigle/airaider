@@ -2,11 +2,11 @@
 id: E-0623
 title: Godot idle breath from one still frame against the two-frame swap
 date: 2026-12-22
-status: running           # planned | running | done | abandoned
+status: done
 type: lab                 # sim | playtest | lab | judge | research
 question: Can Godot make a unit breathe well enough from idle A alone, so that the v6 sheet no longer needs a drawn idle B?
-verdict:                  # one line, filled in when done: the answer
-decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+verdict: "Yes: one still frame and a breathing shader in Godot; the designer calls it amazing. v6 drops idle B and gives its cell to sad"
+decisions: [D-1103]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
@@ -42,4 +42,6 @@ Haiku on enlarged frames of C: no distorted face, no bent weapon, no doubled or 
 
 ## Verdict
 
-Open until the designer has judged.
+The designer, 2026-12-23, on version C: "the breathing one is amazing. ok godot can do it then, pls record that." v6 needs no drawn idle B; its cell becomes sad (D-1103 point 2054).
+
+**Still to do for all sprites:** the loose parts, planted weapon and held thing were set by hand on these five. Add them to the Haiku read that every sheet already gets (`tools/fx-read.py`, about $0.007 a set) and try it on about twenty sprites before trusting it.
