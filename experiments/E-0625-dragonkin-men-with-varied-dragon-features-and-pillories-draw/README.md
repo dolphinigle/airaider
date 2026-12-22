@@ -33,4 +33,6 @@ The designer on the 72 samples of E-0621 (D-1103 point 2060): "pillories are oft
 
 Page: claude.ai/artifact/EJSAbCG9azD3oMp97vBnQM, tab "Dragonkin men".
 
-Waiting for the designer's look.
+**After the designer's look** ("the thrallmaster one has weird horns", the broadsword knight "extremely hot", the frost officer good, "stick with just trex"): `heads.py trex` gave the 24 other dinosaurs dragon heads again (one Opus medium call; nine horns set by the session in `horns-by-hand.json`, since the call still gave a nose horn, padlock shackles and a double pair). 6 T-rex men stay. Six more drawn (`pilot-2.json`): two arms on all, no fin ears, the map seller's plank right.
+
+Waiting for the designer's look at the six.

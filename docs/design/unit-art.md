@@ -217,7 +217,8 @@ Three hundred people of one race must be told apart at a glance, so each table s
 - **Horns first:** they tell two dragons apart. Many cool shapes (ram, ibex, bison, antler, spear, crystal), a plain swept-back curve for no more than about a quarter. Never a household or joke shape.
 - **Sides of the head:** smooth, with no ears, on about four in five, and the prompt says so ("smooth head with no ears"): left unsaid, the image model gives every dragon fin ears. Fins or frills on at most one in twenty.
 - **The rest:** crown bare on about half (else spines, a sail, bony plates, hair on 20%), snouts of six kinds, a jaw feature on under half, a scale pattern on over a third. One or two strong features a man, always handsome.
-- **Dinosaurs** ("you can also add dinosaurs", "but only the cool ones like trex", "no weird headed ones"): about 1 man in 10 has the head of a tyrannosaurus, raptor, allosaurus, giganotosaurus, carnotaurus or spinosaurus. No other kind.
+- **T-rex is the only dinosaur** ("only the trex one looks good. stick with just trex"): 6 men in the table; no other kind, "no weird headed ones".
+- **The bar** (the designer): the broadsword knight ("extremely hot"; charcoal horns, one snapped, a scarred eye, short jaw spines, a blunt square snout, crackled scales) and the river-freezing frost officer (flat blade-like horns rimmed in frost, a long hooked snout). Clear, simple shapes with weight; horns a matched pair, or one broken, never two different pairs ("weird horns").
 - **Wings** ("you can let some of them have wings too", "same for the dragon girls"): about 1 in 6, men and women, in the table's `wings` field: kind, colour, spread or folded.
 
 ### Women: the rules of their tables (pt 1774)

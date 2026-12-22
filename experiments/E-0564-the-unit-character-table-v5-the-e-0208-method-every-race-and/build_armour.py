@@ -125,10 +125,10 @@ for q in X21.RACES:
                 data['races'].append(o | dict(race=q, gen=g, th=K == 'thrall', pic=webp(f, f'r-{t}-{i}') if f else '', prompt=open(pr).read() if pr else ''))
 # the dragonkin men with their own heads (E-0625), two winged women, and the four pictures drawn again
 S25 = glob.glob(H + '/../E-0625-*')[0]; data['drag'] = []; E25 = {(k, x['id']): x for k in ('merc', 'thrall') for x in json.load(open(f'{S25}/extras-{k}.json'))}
-for t, K, i in json.load(open(S25 + '/pilot.json')):
+N25 = json.load(open(S25 + '/pilot-2.json'))
+for t, K, i in N25 + [z for z in json.load(open(S25 + '/pilot.json')) if z not in N25]:
     r, l = X21.rows(t)[i], X21.lines(t, K)[i]; k = f'{S25}/raw/pilot/keyed/{t}-{i}.png'; e_ = E25.get((K, i), {}) if t == 'dragonkin-man' else {}
-    data['drag'].append(dict(name=r['name'].removesuffix(' thrall'), g='men' if t == 'dragonkin-man' else 'women' if t == 'dragonkin-woman' else 'again', th=K == 'thrall', tag=' · '.join(z for z in (e_.get('dino', ''), 'wings' if r.get('wings') else '', 'pillory' if 'plank' in l.get('res', '') else '') if z), look=l['look'], pose=l['pose'], faces=l['faces'], pic=webp(k, f'd-{t}-{i}') if os.path.exists(k) else '', prompt=open(f'{S25}/raw/pilot/prompts/{t}-{i}.txt').read()))
-for i in ('animal-handling-5', 'intimidation-2', 'thrall-lore-3'): data['drag'].append(next(x for x in data['drag'] if x['pic'] == f'pics/d-dragonkin-man-{i}.webp') | dict(g='first', pic=webp(f'{S25}/raw/pilot/keyed/first-{i}.png', f'd-first-{i}'), prompt=open(f'{S25}/raw/pilot/prompts/first-{i}.txt').read()))
+    data['drag'].append(dict(name=r['name'].removesuffix(' thrall'), g='new' if [t, K, i] in N25 else 'men' if t == 'dragonkin-man' else 'women' if t == 'dragonkin-woman' else 'again', th=K == 'thrall', tag=' · '.join(z for z in (e_.get('dino', ''), 'wings' if r.get('wings') else '', 'pillory' if 'plank' in l.get('res', '') else '') if z), look=l['look'], pose=l['pose'], faces=l['faces'], pic=webp(k, f'd-{t}-{i}') if os.path.exists(k) else '', prompt=open(f'{S25}/raw/pilot/prompts/{t}-{i}.txt').read()))
 # the v5 in-game redraw on the new rules (E-0622): its five test pictures
 S22 = glob.glob(H + '/../E-0622-*')[0]; data['v5'] = []
 for i, n in (('02-westerner-woman', 'Westerner woman, merc'), ('05-elf-woman', 'Elf woman, merc'), ('08-dragonkin-man', 'Dragonkin man, merc'), ('09-wolfkin-man-thrall', 'Wolfkin man, thrall, first try'), ('r5-09-wolfkin-man-thrall', 'Wolfkin man, thrall, after the thrall-life fix')):

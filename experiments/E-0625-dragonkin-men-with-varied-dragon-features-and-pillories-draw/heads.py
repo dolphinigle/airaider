@@ -3,6 +3,7 @@
   write         Opus low, 26 a call: the table's "face", the splash "look" and any portrait that named a changed part  -> written-KIND.json
   extras        one Opus medium call a kind: who is a predator dinosaur, which odd heads turn cool, who has wings; the women's wings too  -> extras-KIND.json, wings-woman-KIND.json
   rewrite       write again for the men whose head changed
+  trex          the other dinosaurs become dragons again
   save          into the table's rows and E-0620's batches
   count         the shares, from the plan"""
 import collections, concurrent.futures as cf, glob, json, os, re, sys
@@ -35,7 +36,7 @@ def count():
         print(k, n, '| swept back', q('horns', r'swept|back'), '| same horns twice', [z for z in collections.Counter(x['horns'].lower() for x in r).most_common(4) if z[1] > 1], '| crown smooth', q('crown', '^smooth'), 'hair', q('crown', 'hair'), 'was', sum(hair(R[x['id']]) for x in r), '| sides none', q('sides', 'no ears'), 'fins', q('sides', 'fin|frill|web'), 'ears', q('sides', r'\bears?\b') - q('sides', 'no ears'), '| jaw plain', q('jaw', '^plain'), '| pattern', n - q('scales', '^plain'))
         print('  snouts', collections.Counter(next((p for p in ('short', 'long', 'wedge', 'square', 'hook', 'straight') if p in x['snout'].lower()), 'other') for x in r).most_common()); print('  horn words', collections.Counter(z for x in r for z in set(re.findall(r'[a-z]{4,}', x['horns'].lower()))).most_common(25))
         t = collections.Counter((x['horns'].split()[-1], x['snout'], x['sides'], x['crown']) for x in r); print('  most repeated head', t.most_common(2))
-def write(k):
+def write(k, tag=''):
     Z = [z for z in json.load(open(f'{H}/plan-{k}.json')) if not ONLY or z['id'] in ONLY]; B = [Z[n::-(-len(Z) // 26)] for n in range(-(-len(Z) // 26))]
     s = f'''You edit the finished characters of {P.WORLD}: dragonkin men, fully scaled anthro dragons, all grown and handsome. Each was given a new dragon head ("head"). Write it into his lines; everything else about him stays as it is.
 - "face": his table line, the same kind of sentence and length as the old one. The same scale colours, eyes, age, brow, expression, hair and marks, word for word where you can, with the horns, crown, sides, snout, jaw and scale pattern of the new head. Old horns, crests, fins, frills, ears, whiskers, spines and snout shapes that are not in the new head go. Without hair it still says "no head hair". A man whose sides are "smooth, no ears" has "smooth sides to his head, no ears".
@@ -50,7 +51,7 @@ Reply with one JSON object per man, in this order, each on one line: {{"id", "fa
                 none = 'no ears' in z['sides']; assert re.search('horn|antler', x['face']) and re.search('horn|antler', x['look']) and len(x['look'].split()) <= 36 and len(x['faces']) == 4, (x['id'], len(x['look'].split()))
                 assert hair(x) == hair(R[z['id']]), (x['id'], 'hair'); t = (x['face'] + x['look']).replace('no ears', '').replace('without ears', '').replace('ear holes', ''); assert not (none and re.search(r'\bfins?\b|frill|\bears?\b(?! ring)', t)), (x['id'], 'ears', re.findall(r'.{0,30}(?:fin|frill|ears?)\b.{0,20}', t)); assert not (none and re.search(r'\bfins?\b|frill|\bears?\b', ' '.join(x['faces']))), (x['id'], x['faces'])
             return r
-        f = f'{H}/raw/w-{k}-{len(ONLY)}-{b[0]["id"]}.json'
+        f = f'{H}/raw/w{tag}-{k}-{len(ONLY)}-{b[0]["id"]}.json'
         if os.path.exists(f): return json.load(open(f))
         r = P.tries(go, f'write {k}'); json.dump(r, open(f, 'w'), ensure_ascii=False); return r
     with cf.ThreadPoolExecutor(5) as e: r = [x for b in e.map(one, B) for x in b]
@@ -82,6 +83,28 @@ Reply with one JSON object per man who changes, each on one line, and nothing fo
     if man:
         print(k, 'dinosaurs', collections.Counter(x['dino'] for x in r if x['dino']), '| odd heads', [(Z[x['id']]['horns'], x['head']['horns']) for x in r if x['head'] and not x['dino']][:12])
     print(g, k, 'wings', sum(bool(x['wings']) for x in r), 'of', n, [x['wings'] for x in r if x['wings']][:8], flush=True)
+def trex():
+    """the designer, 2026-12-23: "only the trex one looks good. stick with just trex": every other dinosaur gets a dragon head again (one Opus medium call), written into the plan and the extras; then `rewrite` and `save`"""
+    E_ = {k: json.load(open(f'{H}/extras-{k}.json')) for k in ('merc', 'thrall')}; Z = {k: json.load(open(f'{H}/plan-{k}.json')) for k in E_}
+    X = [x['id'] for k in E_ for x in E_[k] if x['dino'] and not re.search('tyranno|t-rex', x['dino'], re.I)]; taken = [z['horns'] for k in Z for z in Z[k] if z['id'] not in X and z['horns'] != 'no horns']
+    s = f'''You are the character designer of {P.WORLD}. These {len(X)} grown dragonkin men, fully scaled anthro dragons, had odd heads and each needs a new dragon head: handsome, strong, masculine, a head that players find cool and hot at first sight.
+Two that the designer loves: a charcoal knight with heavy horns, the right one snapped halfway, one eye scarred shut, short jaw spines, a blunt square snout and scales crackled grey; a frost officer with flat blade-like dark horns rimmed in frost and a long hooked snout. Clear, simple, bold shapes that suit who the man is. The horns are a matched pair (or a pair with one broken), a natural shape with weight and a clean line. Nothing odd, small or comical.
+{GUIDE}
+No dinosaurs. None of these men has hair, so "crown" is never hair. Horns unlike each other's and unlike those already taken: {"; ".join(taken)}.
+Reply with one JSON object per man, in this order, each on one line: {{"id", "horns": 3 to 8 words, "crown": 1 to 7 words or "smooth", "sides": "smooth, no ears" or 2 to 6 words, "snout": 2 to 6 words, "jaw": "plain" or 2 to 6 words, "scales": "plain" or 2 to 7 words}}.'''
+    def old(x): return re.sub(r'(?i)tyrannosaurus|raptor|allosaurus|giganotosaurus|carnotaurus|spinosaurus|dinosaur', '', x)
+    m = '\n'.join(f"{i} | {R[i]['name']} | {R[i]['twist']} | {R[i]['personality']} | {R[i]['body']} | colours, eyes and marks: {old(R[i]['face'])}" for i in X)
+    def go():
+        r = P.lastjson(P.ask(s, m, effort='medium', writes=False)[0], len(X)); assert [x['id'] for x in r] == X and all(set(x) == {'id', 'horns', 'crown', 'sides', 'snout', 'jaw', 'scales'} and 'hair' not in x['crown'] and 'saur' not in json.dumps(x) and 'raptor' not in json.dumps(x) for x in r); return {x['id']: {f: v for f, v in x.items() if f != 'id'} for x in r}
+    n = P.tries(go, f'trex {len(X)}')
+    for k in E_:
+        for x in E_[k]:
+            if x['id'] in n: x['dino'], x['head'] = '', n[x['id']]
+        json.dump(E_[k], open(f'{H}/extras-{k}.json', 'w'), indent=0, ensure_ascii=False)
+        Z[k] = [{'id': z['id']} | n.get(z['id'], {f: v for f, v in z.items() if f != 'id'}) for z in Z[k]]; json.dump(Z[k], open(f'{H}/plan-{k}.json', 'w'), indent=0, ensure_ascii=False)
+    for k in E_:
+        global ONLY; ONLY = {x['id'] for x in E_[k] if x['id'] in n}; write(k, 'trex')
+    for i, h in n.items(): print(i, '|', R[i]['name'], '|', ' | '.join(h.values()))
 def rewrite():
     global ONLY
     for k in ('merc', 'thrall'):
