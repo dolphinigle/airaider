@@ -100,11 +100,17 @@ The designer: "just draft the list of alle vents from scratch again, and make th
   - The effect is as small as the star: "Two Spies in One Tree" is 1★ and costs the whole company work.
   - Name the game's own facts in the seed (what the step of a building is called, what the faction's paper does); every weak card came from a thin seed.
 
-**DO THIS NEXT, after the compact: the full writing of the 7,368.** (The designer has said the pilot is fine and "ready for /compact first"; start when they resume.)
+**THE SECOND PILOT OF 100 IS WRITTEN AND ON THE PAGE (2026-12-22; the designer: "go ahead and pilot another 100 since you didnt do well there right since it has repetitions and stuffs?"). WAITING: their look; then the full writing with the same scripts.**
+- **What changed: ONE writer does the whole table.** The first pilot's four writers could not see each other's tables. `full_deal.py SEED` deals ~100 seeds from any row of `plan.json` x any of its things, with the game's own facts in words -> `table/p100/two-deal.json`; `full.py NAME` (Opus medium with the guide, two calls: two one-sentence ideas for every seed side by side, then the best one of each as a card, told to vary; 7.5 min, 54k tokens a table); `full_check.py NAME [PASSES]` (code rules, four readers, a twins reader, the writer mends with the whole table in front of it, the best version kept; ~6 min).
+- **Result:** the raw table had 25 faulty of 98 (half of them twins of OLDER events, none inside the table), 3 left after two passes. My read (`two_fix.py`) wrote ten more new or anew: twins of the first pilot, and cards that did not quite follow. Final `two-final.jsonl`: clear 100 of 100, sense 98, 31 of 31 categories. Night or dawn 14 (27 by the wider count before, 20 by this one), one "the others saw it" (six before), XP, items, chests and recruits all in it.
+- **For the full run:** give the writer the TEXTS of the older events of the same categories (titles alone do not stop a retelling); the mend prompt lost the "all" sprites and changed how an effect is written (fixed since). About 74 tables. Of the 342 fame events "Gnomes Through the Cellar Floor" has gnomes, which the game does not: rewrite it.
+
+**After their yes: the full writing of the 7,368.**
 1. Read the writing guide whole (`python3 -c "import guide; print(guide.text())"`).
-2. Turn `pilot_all.py` into the full writer: tables of about 25 a call, mixed over the categories, Opus medium, two ideas an event. Add to its prompt one plain line: vary the stories across the table, what happens, why, who comes, what it brings (no caps, point 2020); 15 to 36 words; the picture's concept shows the people of the story; the list of buildings. The 100 of `all.jsonl` count toward the total and are told titles.
-3. Checks as in the pilot: `pilot_all_pick.py`'s code rules, `pilot_all_read.py`'s fresh readers and twins reader (texts, not titles), at most three fix passes.
+2. `full_deal.py`, `full.py`, `full_check.py` table after table (no caps, point 2020), the things used so far passed on; both pilots count toward the total.
+3. Read a table in ten myself.
 4. Show a few of each category as they come; no pictures until the designer has seen the texts.
+5. **The art prompts are a second pass (point 2022):** the table stops at the one-sentence concept and the sprites; only when all of it is done does another pass give each event its art prompt (cast, place, light, view).
 
 **How:** kind by kind by `plan.py` and `small.py`, the same scripts with more seeds, then the versions (4 each for the drawn ones). No bulk pictures until the designer has seen the texts.
 

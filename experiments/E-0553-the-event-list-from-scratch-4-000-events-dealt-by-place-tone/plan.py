@@ -142,11 +142,15 @@ if __name__ == '__main__':
     def one100(e, big=False):  # a card of the pilot: the picture if it has one, the event, and what it needs behind a click
         sp = ', '.join(f"{ {'all': 'our people', 'A': '{A}', 'B': '{B}'}[k]}: {v}" for k, v in e['sprites'].items()); m = ' · '.join(h(x) for x in ('★' * e['star'], e['side'], e['effect']) if x)
         return f'<article>{pic(e["title"]) if big else ""}<h3>{h(e["title"])}</h3><p>{h(e["text"])}</p><small>{m}</small><details><summary>When it comes, concept, sprites</summary><p>Comes when: {h(e["news"] or e["needs"])}</p><p>Concept: {h(e["concept"])}</p><p>Sprites: {h(sp or "none, no unit of ours is in it")}</p></details></article>'
-    SIX = [e for e in A100 if PIC.get(e['title'], '').startswith('ta-')]; hundred = f'<section id=hundred><h2>The pilot of 100 <em>{len(A100)}</em></h2><p>These are new, and every one of the {len(dict.fromkeys((e["kind"], e["cat"]) for e in A100))} categories is in it. Six picked at random have a picture. {{A}} and {{B}} are your units.</p><div class=cards>{"".join(one100(e, True) for e in SIX)}</div>'
-    for k, name in KIND.items():
-        hundred += f'<h3 class=k>{name}: {sum(e["kind"] == k for e in A100)}</h3>'
-        for c in dict.fromkeys(e['cat'] for e in A100 if e['kind'] == k): P = [e for e in A100 if e['kind'] == k and e['cat'] == c]; hundred += f'<h3 class=g><span>{h(c)}</span><em>{len(P)}</em></h3><div class=cards>{"".join(one100(e) for e in P)}</div>'
-    hundred += '</section>'
+    def table100(X, id, head, intro, top=''):
+        o = f'<section id={id}><h2>{head} <em>{len(X)}</em></h2><p>{intro} {{A}} and {{B}} are your units.</p>{top}'
+        for k, name in KIND.items():
+            o += f'<h3 class=k>{name}: {sum(e["kind"] == k for e in X)}</h3>'
+            for c in dict.fromkeys(e['cat'] for e in X if e['kind'] == k): P = [e for e in X if e['kind'] == k and e['cat'] == c]; o += f'<h3 class=g><span>{h(c)}</span><em>{len(P)}</em></h3><div class=cards>{"".join(one100(e) for e in P)}</div>'
+        return o + '</section>'
+    SIX = [e for e in A100 if PIC.get(e['title'], '').startswith('ta-')]; B100 = [json.loads(l) for l in open('table/p100/two-final.jsonl')]; ncat = lambda X: len(dict.fromkeys((e["kind"], e["cat"]) for e in X))
+    hundred = table100(B100, 'hundred', 'The second pilot of 100', f'All new, over all {ncat(B100)} categories. One writer planned and wrote the whole table at once, so that the stories differ. No pictures: the art prompts are a later pass.')
+    hundred += f'<details class=old><summary>The first pilot of 100, with six pictures</summary>{table100(A100, "first", "The first pilot of 100", "The one you have already read.", "<div class=cards>" + "".join(one100(e, True) for e in SIX) + "</div>")}</details>'
     bars = f'<a href="#small"><span>{N3}</span><i style="width:{n3 / top * 100:.1f}%"></i><b>{n3}</b></a>' + ''.join(f'<a href="#{key(i)}"><span>{h(c)}</span><i style="width:{n / top * 100:.1f}%"></i><b>{n}</b></a>' for i, (c, n) in enumerate([*W.items(), (F, n2)]) )
     o = ''
     for i, c in enumerate(CATS):
@@ -159,7 +163,7 @@ if __name__ == '__main__':
     stars = '<section id=stars><h2>By stars, drawn events only <em>' + f'{n1:,}' + '</em></h2><table class=grid><thead><tr><th>Category' + ''.join(f'<th>{i}★' for i in range(1, 6)) + '<th>All</thead><tbody>' + ''.join(f'<tr><td>{h(c)}</td>' + cell([sum(r['stars'][k] for r in P1 if r['cat'] == c) for k in range(5)] + [W[c]]) + '</tr>' for c in CATS) + '<tr class=sum><td>Together</td>' + cell(tot1 + [n1]) + '</tr></tbody></table></section>'
     page = f"""<!DOCTYPE html><html lang=en><head><meta charset=utf-8><title>All the events</title><meta name="claude:search" content="The full list of event kinds for a fantasy mercenary-company game, with how many events each kind gets and the sums behind every number. A bar for each kind on top, then one table a kind."><meta name=viewport content="width=device-width">
 <link rel=stylesheet href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&family=Sofia+Sans+Condensed:wght@800&display=swap"><style>
-:root{{color-scheme:light dark;--bg:light-dark(#fff,#120d0b);--ink:light-dark(#111,#f6efec);--dim:light-dark(#5c5552,#b5a9a4);--line:light-dark(#ddd6d3,#3a2f2b);--hot:#ff4a1c;--soft:light-dark(#fff0eb,#2a1610)}}
+:root{{color-scheme:light dark;--bg:light-dark(#fff,#120d0b);--ink:light-dark(#111,#f6efec);--dim:light-dark(#3f3936,#d0c6c1);--line:light-dark(#ddd6d3,#3a2f2b);--hot:#ff4a1c;--soft:light-dark(#fff0eb,#2a1610)}}
 :root[data-theme=light]{{color-scheme:light}}:root[data-theme=dark]{{color-scheme:dark}}
 *{{box-sizing:border-box;min-width:0}}body{{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 'Instrument Sans',system-ui,sans-serif;overflow-x:clip}}main{{max-width:1160px;margin:auto;padding:36px 20px 80px}}
 h1,h2,.bars b,.t{{font-family:'Sofia Sans Condensed',Impact,'Arial Narrow',sans-serif;font-weight:800;line-height:1.05}}h1{{font-size:clamp(38px,6vw,52px);margin:0 0 10px}}h2{{font-size:34px;margin:56px 0 10px;display:flex;justify-content:space-between;gap:16px;border-bottom:3px solid var(--ink);padding-bottom:8px}}h2 em{{font-style:normal;color:var(--hot)}}
@@ -170,5 +174,5 @@ table{{width:100%;border-collapse:collapse}}th{{text-align:left;font-size:14px;c
 <p>{n1:,} are drawn by chance, at most one a week. Another {n2} are big events that come when something happens, such as a war. The last {n3} are small news.</p>
 <p>Of the {n1:,}, about 60% are good and 40% bad. Each has four versions, so the people in it can be men, women or both. A unit is a merc or a thrall.</p>
 <p>A number such as 9 for each building means the building is always part of it. One or two of the 9 need only the building. The rest can also need something more, such as a second building or a lazy worker.</p>
-<p><a class=jump href="#hundred">Read the pilot of 100</a></p>{hundred}<h2>The whole list</h2><nav class=bars>{bars}</nav>{sm}{stars}{o}</main></body></html>"""
+<p><a class=jump href="#hundred">Read the second pilot of 100</a></p>{hundred}<h2>The whole list</h2><nav class=bars>{bars}</nav>{sm}{stars}{o}</main></body></html>"""
     open(sys.argv[1], 'w').write(page)

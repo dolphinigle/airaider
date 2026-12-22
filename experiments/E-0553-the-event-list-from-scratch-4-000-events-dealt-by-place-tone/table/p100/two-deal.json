@@ -1,0 +1,982 @@
+[
+{
+"kind": "drawn",
+"cat": "Two units",
+"row": "Two thralls, any mix",
+"star": 1,
+"side": "bad",
+"cast": "{A} a man thrall, {B} a man thrall",
+"seed": "Two thralls; choose one thing about each from the lists that make a story when these two meet.",
+"n": 1
+},
+{
+"kind": "drawn",
+"cat": "Two units",
+"row": "Family",
+"star": 1,
+"side": "good",
+"cast": "{A} a woman merc, {B} a woman merc",
+"seed": "A parent and their grown child, both mercs here.",
+"n": 2
+},
+{
+"kind": "drawn",
+"cat": "Two units",
+"row": "Opposite personalities",
+"star": 2,
+"side": "good",
+"cast": "{A} a woman merc, {B} a man merc",
+"seed": "Two mercs: one is humble, the other is proud. That they are so different is the cause.",
+"n": 3
+},
+{
+"kind": "drawn",
+"cat": "Two units",
+"row": "A merc and a thrall, by the merc's personality",
+"star": 1,
+"side": "bad",
+"cast": "{A} a man merc, {B} a woman thrall",
+"seed": "A proud merc, and a thrall. That the merc is proud is the cause.",
+"n": 4
+},
+{
+"kind": "drawn",
+"cat": "Two units",
+"row": "A merc and a thrall, by the thrall's disposition",
+"star": 1,
+"side": "good",
+"cast": "{A} a woman merc, {B} a woman thrall",
+"seed": "A thrall whose disposition is \"defiant\", and a merc. That the thrall is like this is the cause.",
+"n": 5
+},
+{
+"kind": "drawn",
+"cat": "Two units",
+"row": "A merc and a thrall, any mix",
+"star": 1,
+"side": "good",
+"cast": "{A} a woman merc, {B} a man thrall",
+"seed": "A merc and a thrall; choose one thing about each from the lists that make a story when these two meet.",
+"n": 6
+},
+{
+"kind": "drawn",
+"cat": "Two units",
+"row": "What two units are to each other",
+"star": 3,
+"side": "bad",
+"cast": "{A} a woman merc, {B} a woman merc",
+"seed": "Two mercs of ours who are lovers. That is the cause.",
+"n": 7
+},
+{
+"kind": "drawn",
+"cat": "Two units",
+"row": "Two mercs, any mix that makes a good story",
+"star": 1,
+"side": "good",
+"cast": "{A} a woman merc, {B} a man merc",
+"seed": "Two mercs; choose one thing about each from the lists (a personality, a past, a people, a body) that make a story when these two meet.",
+"n": 8
+},
+{
+"kind": "drawn",
+"cat": "On the quest",
+"row": "How it went",
+"star": 2,
+"side": "good",
+"cast": "our squad, nobody named",
+"seed": "The quest was won.",
+"n": 9
+},
+{
+"kind": "drawn",
+"cat": "On the quest",
+"row": "On the road",
+"star": 2,
+"side": "good",
+"cast": "our squad, nobody named",
+"seed": "The squad on the road, to its quest or home from it: the way home.",
+"n": 10
+},
+{
+"kind": "drawn",
+"cat": "On the quest",
+"row": "The enemy they met",
+"star": 4,
+"side": "bad",
+"cast": "our squad, nobody named",
+"seed": "This week's quest was against ghosts.",
+"n": 11
+},
+{
+"kind": "drawn",
+"cat": "On the quest",
+"row": "The weather there",
+"star": 2,
+"side": "good",
+"cast": "our squad, nobody named",
+"seed": "The weather where the quest was: ashfall.",
+"n": 12
+},
+{
+"kind": "drawn",
+"cat": "On the quest",
+"row": "Each location",
+"star": 2,
+"side": "good",
+"cast": "our squad, nobody named",
+"seed": "This week's quest was at the ancestral hillfort (ancient spirit-haunted hillfort; hills). It holds, among other places: hill path, smithy hollow, burned longhouse, barrow field, chieftain's mound, roundhouse ring.",
+"n": 13
+},
+{
+"kind": "drawn",
+"cat": "Anybody, any week",
+"row": "News from home",
+"star": 1,
+"side": "good",
+"cast": "{A} a woman merc",
+"seed": "Any week. {A} hears from home: people of her own, far away.",
+"n": 14
+},
+{
+"kind": "drawn",
+"cat": "Anybody, any week",
+"row": "An item: a healing potion, or one that teaches or improves a skill",
+"star": 1,
+"side": "good",
+"cast": "{A} a woman merc",
+"seed": "Any week. We come by a healing potion; how we come by it is the story.",
+"n": 15
+},
+{
+"kind": "drawn",
+"cat": "Anybody, any week",
+"row": "Work goes better or worse",
+"star": 1,
+"side": "bad",
+"cast": "nobody named",
+"seed": "Any week. The work of a group of ours, or of one building, goes worse than usual this week, for a plain reason.",
+"n": 16
+},
+{
+"kind": "drawn",
+"cat": "Anybody, any week",
+"row": "A lootbox or an unknown relic",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "Any week. We come by a sealed chest, still closed (a lootbox); how we come by it is the story.",
+"n": 17
+},
+{
+"kind": "drawn",
+"cat": "Anybody, any week",
+"row": "The quest gets better or harder",
+"star": 1,
+"side": "bad",
+"cast": "our squad, nobody named",
+"seed": "This week's quest turns out to have stronger foes, and it pays more for it.",
+"n": 18
+},
+{
+"kind": "drawn",
+"cat": "One unit's own nature",
+"row": "Temper",
+"star": 2,
+"side": "bad",
+"cast": "{A} a man merc",
+"seed": "A merc whose temper is depressive.",
+"n": 19
+},
+{
+"kind": "drawn",
+"cat": "One unit's own nature",
+"row": "Personality",
+"star": 1,
+"side": "good",
+"cast": "{A} a woman merc",
+"seed": "A quiet merc. That is the cause.",
+"n": 20
+},
+{
+"kind": "drawn",
+"cat": "One unit's own nature",
+"row": "Body and looks",
+"star": 1,
+"side": "good",
+"cast": "{A} a woman merc",
+"seed": "A very weak merc.",
+"n": 21
+},
+{
+"kind": "drawn",
+"cat": "One unit's own nature",
+"row": "Build",
+"star": 2,
+"side": "good",
+"cast": "{A} a man merc",
+"seed": "A hunk of a merc: handsome, with a powerful body.",
+"n": 22
+},
+{
+"kind": "drawn",
+"cat": "One unit's own nature",
+"row": "Where they are in life",
+"star": 2,
+"side": "good",
+"cast": "{A} a man merc",
+"seed": "A merc, and where he is in life: first kill.",
+"n": 23
+},
+{
+"kind": "drawn",
+"cat": "Work at a building",
+"row": "Huge days at a job",
+"star": 5,
+"side": "good",
+"cast": "{A} a man, a merc or a thrall",
+"seed": "The artist at our Atelier (it makes games, rugs, art, pottery, figurines, jewelry, fine art), on the greatest day of a working life.",
+"n": 24
+},
+{
+"kind": "drawn",
+"cat": "Work at a building",
+"row": "Ordinary and bigger days at a job",
+"star": 1,
+"side": "bad",
+"cast": "{A} a man, a merc or a thrall",
+"seed": "The farmer who works at our Farm (it makes vegetables, grain, flax, fruit, flowers, smokeleaf, mandrake), at that job.",
+"n": 25
+},
+{
+"kind": "drawn",
+"cat": "Work at a building",
+"row": "Huge days at a job",
+"star": 5,
+"side": "good",
+"cast": "{A} a woman merc",
+"seed": "The trafficker at our Captive Market, on the greatest day of a working life.",
+"n": 26
+},
+{
+"kind": "drawn",
+"cat": "Work at a building",
+"row": "Ordinary and bigger days at a job",
+"star": 2,
+"side": "bad",
+"cast": "{A} a woman merc",
+"seed": "The torturer who works at our Torture Chamber, at that job.",
+"n": 27
+},
+{
+"kind": "drawn",
+"cat": "The factions",
+"row": "Only while a conflict or alliance runs (6 kinds × 3)",
+"star": 1,
+"side": "bad",
+"cast": "nobody named",
+"seed": "Only while the Northern Jarldom is in a war with another faction (\"their allies\" or \"their enemies\": the game prints who). A cold mountain city ruled by its Jarl from a great timber hall. Its people are sailors, soldiers and fighters who settle quarrels with steel and keep their word. The Jarl sends a shieldbearer with each request, and pays in silver and in young fighters who want to see the world.",
+"n": 28
+},
+{
+"kind": "drawn",
+"cat": "The factions",
+"row": "How much a faction likes us (5 levels × 2)",
+"star": 5,
+"side": "bad",
+"cast": "nobody named",
+"seed": "Only while the Southern Isles is cold to us. Sunny island cities with busy harbours, big markets and bigger feasts. The Prince of the Isles rules from the largest port, and the island ships carry fruit, grain and pottery up and down the coast. A trade captain brings the requests, usually with something to eat.",
+"n": 29
+},
+{
+"kind": "drawn",
+"cat": "The factions",
+"row": "Only while a conflict or alliance runs (6 kinds × 3)",
+"star": 5,
+"side": "good",
+"cast": "nobody named",
+"seed": "Only while the Dragon Throne is in a trade war (each tries to ruin the trade of the other) with another faction (\"their allies\" or \"their enemies\": the game prints who). Proud dragonkin houses carved into a mountain, full of forges, fire shrines and vaults. The Hoardlord rules because that vault is the deepest. Requests come through an appraiser, who writes down the price of everything.",
+"n": 30
+},
+{
+"kind": "drawn",
+"cat": "The factions",
+"row": "How much a faction likes us (5 levels × 2)",
+"star": 1,
+"side": "bad",
+"cast": "nobody named",
+"seed": "Only while the Elven Woods is cold to us. An elven city built high in the branches of great trees. The Elder has led it for longer than anyone remembers, and its archers and sages keep the old lore. An emissary of the woods brings their requests, which start small.",
+"n": 31
+},
+{
+"kind": "drawn",
+"cat": "Rare and huge (4★ and 5★ only)",
+"row": "Anything huge",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "Any week. The kind of day a company talks about for the rest of its life. Your own big idea.",
+"n": 32
+},
+{
+"kind": "drawn",
+"cat": "Rare and huge (4★ and 5★ only)",
+"row": "Anything huge",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "Any week. The kind of day a company talks about for the rest of its life. Your own big idea.",
+"n": 33
+},
+{
+"kind": "drawn",
+"cat": "Rare and huge (4★ and 5★ only)",
+"row": "Anything huge",
+"star": 5,
+"side": "good",
+"cast": "{A} a woman merc",
+"seed": "Any week. The kind of day a company talks about for the rest of its life. Your own big idea.",
+"n": 34
+},
+{
+"kind": "drawn",
+"cat": "The whole company",
+"row": "Our gold",
+"star": 4,
+"side": "good",
+"cast": "nobody named",
+"seed": "We are nearly broke.",
+"n": 35
+},
+{
+"kind": "drawn",
+"cat": "The whole company",
+"row": "The seasons",
+"star": 1,
+"side": "good",
+"cast": "nobody named",
+"seed": "It is winter, any week of it, in any land.",
+"n": 36
+},
+{
+"kind": "drawn",
+"cat": "The whole company",
+"row": "Holy days, feasts and fight nights",
+"star": 3,
+"side": "good",
+"cast": "nobody named",
+"seed": "A holy day at our Shrine.",
+"n": 37
+},
+{
+"kind": "drawn",
+"cat": "The thralls",
+"row": "All the thralls",
+"star": 1,
+"side": "bad",
+"cast": "nobody named",
+"seed": "All our thralls together: being punished.",
+"n": 38
+},
+{
+"kind": "drawn",
+"cat": "The thralls",
+"row": "One thrall, by disposition",
+"star": 1,
+"side": "good",
+"cast": "{A} a woman thrall",
+"seed": "A thrall whose disposition is \"shy\". That is the cause.",
+"n": 39
+},
+{
+"kind": "drawn",
+"cat": "The thralls",
+"row": "One thrall, by people",
+"star": 1,
+"side": "good",
+"cast": "{A} a woman thrall",
+"seed": "A thrall who is an easterner. Easterners come from a very old empire of scholars, letters, tea and good manners.",
+"n": 40
+},
+{
+"kind": "drawn",
+"cat": "The thralls",
+"row": "All the thralls",
+"star": 2,
+"side": "bad",
+"cast": "nobody named",
+"seed": "All our thralls together: at work.",
+"n": 41
+},
+{
+"kind": "drawn",
+"cat": "A need or a comfort in use",
+"row": "Each thing the mercs' needs use",
+"star": 1,
+"side": "good",
+"cast": "nobody named",
+"seed": "The mercs have \"Buckles\" (buckles) for their clothing. A random day with it, not its first.",
+"n": 42
+},
+{
+"kind": "drawn",
+"cat": "A need or a comfort in use",
+"row": "Each thing the thralls' needs use",
+"star": 1,
+"side": "good",
+"cast": "nobody named",
+"seed": "The thralls get \"Herbs\" (herbs), for their care. A random day with it, not its first.",
+"n": 43
+},
+{
+"kind": "drawn",
+"cat": "A need or a comfort in use",
+"row": "Each switch on a building",
+"star": 1,
+"side": "bad",
+"cast": "nobody named",
+"seed": "Our Apothecary has \"Tinctures\", which uses up moonshine. A random day with it, not its first.",
+"n": 44
+},
+{
+"kind": "drawn",
+"cat": "One of the nine peoples",
+"row": "Their customs, food and home",
+"star": 1,
+"side": "bad",
+"cast": "{A} a woman merc",
+"seed": "A catfolk merc, or our mercs of that people, living as at home. Catfolk come from a huge desert market, and are sly, friendly and good at a bargain; the men have fur all over, the women only ears and a tail.",
+"n": 45
+},
+{
+"kind": "drawn",
+"cat": "One of the nine peoples",
+"row": "In each season (4 seasons × 2)",
+"star": 1,
+"side": "bad",
+"cast": "{A} a man merc",
+"seed": "An elf merc in winter. Elves live for hundreds of years, in a city high in the trees.",
+"n": 46
+},
+{
+"kind": "drawn",
+"cat": "One of the nine peoples",
+"row": "Their customs, food and home",
+"star": 1,
+"side": "good",
+"cast": "nobody named",
+"seed": "A southerner merc, or our mercs of that people, living as at home. Southerners come from sunny islands with busy harbours, big markets and bigger feasts.",
+"n": 47
+},
+{
+"kind": "big",
+"cat": "A faction does something for us for the first time",
+"row": "A faction does something for us for the first time",
+"star": 2,
+"side": "good",
+"cast": "nobody named, \"we\"",
+"seed": "The Northern Jarldom likes us, and sends us its first gift, a small sealed chest. A cold mountain city ruled by its Jarl from a great timber hall. Its people are sailors, soldiers and fighters who settle quarrels with steel and keep their word. The Jarl sends a shieldbearer with each request, and pays in silver and in young fighters who want to see the world.",
+"n": 48
+},
+{
+"kind": "big",
+"cat": "A faction does something for us for the first time",
+"row": "A faction does something for us for the first time",
+"star": 3,
+"side": "good",
+"cast": "nobody named, \"we\"",
+"seed": "The Western Kingdom likes us, and one of its people, not yet a great fighter, joins us. An old kingdom of castles, knights and noble houses. The King rules from the royal castle with a court that loves fine clothes, good manners and long talks. A knight of the court carries his requests, always politely and always under seal.",
+"n": 49
+},
+{
+"kind": "big",
+"cat": "Two factions start a conflict or an alliance",
+"row": "Two factions start a conflict or an alliance",
+"star": 3,
+"side": "good",
+"cast": "nobody named",
+"seed": "This week a military alliance (their armies fight side by side) starts between the Eastern Empire and the Orc Horde. The Eastern Empire: A vast and very old empire, ruled by the Empress from the imperial palace. Its court is full of scholars, physicians and mages, and nothing happens there without a letter. Her requests come through a court scribe, written out with great care. The Orc Horde: Orc warbands that raid and roam under one Warchief, who keeps the title by winning. They sell what they take, people included, and respect anyone who fights well. A slave trader brings their offers, with a wagon of cages behind.",
+"n": 50
+},
+{
+"kind": "big",
+"cat": "Two factions start a conflict or an alliance",
+"row": "Two factions start a conflict or an alliance",
+"star": 3,
+"side": "good",
+"cast": "nobody named",
+"seed": "This week a trade alliance starts between the Wolfkin Tribes and the Catfolk Bazaar. The Wolfkin Tribes: Wolfkin tribes who follow the hunt through the deep forest, moving camp with the seasons. The Chieftain leads because nobody hunts better. A warrior brings each request, and the tribes trust only those who have bled beside them. The Catfolk Bazaar: A huge market at a desert oasis, where caravans stop and anything can be bought. The Bazaar Master takes a cut of every deal and knows every secret in it. A fence brings the jobs, quietly, usually after dark.",
+"n": 51
+},
+{
+"kind": "big",
+"cat": "Something is brewing between two factions",
+"row": "Something is brewing between two factions",
+"star": 1,
+"side": "bad",
+"cast": "{A} a man merc",
+"seed": "A military alliance (their armies fight side by side) may soon start between the Dragon Throne and the Orc Horde. {A} sees or hears a sign of it.",
+"n": 52
+},
+{
+"kind": "big",
+"cat": "Something is brewing between two factions",
+"row": "Something is brewing between two factions",
+"star": 1,
+"side": "good",
+"cast": "{A} a man merc",
+"seed": "A war may soon start between the Catfolk Bazaar and the Southern Isles. {A} sees or hears a sign of it.",
+"n": 53
+},
+{
+"kind": "big",
+"cat": "A building opens",
+"row": "A building opens",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "Our new Inn opens this week. Travellers can now sleep and drink beside our fort, and mercs who look for work come there too.",
+"n": 54
+},
+{
+"kind": "big",
+"cat": "A building opens",
+"row": "A building opens",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "Our new Warehouse opens this week. A long dry shed for all our stores, where nothing spoils so fast any more.",
+"n": 55
+},
+{
+"kind": "big",
+"cat": "The Embassy opens",
+"row": "The Embassy opens",
+"star": 2,
+"side": "good",
+"cast": "nobody named",
+"seed": "Our new Embassy opens, and the Catfolk Bazaar sends its envoy first. A huge market at a desert oasis, where caravans stop and anything can be bought. The Bazaar Master takes a cut of every deal and knows every secret in it. A fence brings the jobs, quietly, usually after dark.",
+"n": 56
+},
+{
+"kind": "big",
+"cat": "Raiders are coming",
+"row": "Raiders are coming",
+"star": 3,
+"side": "bad",
+"cast": "nobody named",
+"seed": "Bandits are coming to raid our fort. Show what they do out in the country on their way, never at our gate. The fight is on our quest board now.",
+"n": 57
+},
+{
+"kind": "big",
+"cat": "Raiders are coming",
+"row": "Raiders are coming",
+"star": 3,
+"side": "bad",
+"cast": "nobody named",
+"seed": "Wild beasts are coming to raid our fort. Show what they do out in the country on their way, never at our gate. The fight is on our quest board now.",
+"n": 58
+},
+{
+"kind": "big",
+"cat": "The raid hit us",
+"row": "The raid hit us",
+"star": 3,
+"side": "bad",
+"cast": "nobody named",
+"seed": "Tribal raiders raided our fort and we did not stop them. They took gold.",
+"n": 59
+},
+{
+"kind": "big",
+"cat": "The raid hit us",
+"row": "The raid hit us",
+"star": 3,
+"side": "bad",
+"cast": "nobody named",
+"seed": "Bandits raided our fort and we did not stop them. They took gold.",
+"n": 60
+},
+{
+"kind": "big",
+"cat": "A conflict or an alliance ends",
+"row": "A conflict or an alliance ends",
+"star": 1,
+"side": "",
+"cast": "nobody named",
+"seed": "A war is over, and the Dragon Throne has won it (say \"their enemies\": the game prints who). No effect; the text says it is over. Proud dragonkin houses carved into a mountain, full of forges, fire shrines and vaults. The Hoardlord rules because that vault is the deepest. Requests come through an appraiser, who writes down the price of everything.",
+"n": 61
+},
+{
+"kind": "big",
+"cat": "A conflict or an alliance ends",
+"row": "A conflict or an alliance ends",
+"star": 1,
+"side": "",
+"cast": "nobody named",
+"seed": "A trade war (each tries to ruin the trade of the other) is over, and the Eastern Empire has won it (say \"their enemies\": the game prints who). No effect; the text says it is over. A vast and very old empire, ruled by the Empress from the imperial palace. Its court is full of scholars, physicians and mages, and nothing happens there without a letter. Her requests come through a court scribe, written out with great care.",
+"n": 62
+},
+{
+"kind": "big",
+"cat": "A faction may start raiding us",
+"row": "A faction may start raiding us",
+"star": 3,
+"side": "bad",
+"cast": "nobody named",
+"seed": "The Catfolk Bazaar has turned against us for the first time: we owe it more than we ever paid back, and from now on it may send raiders. A warning; no fight yet. A huge market at a desert oasis, where caravans stop and anything can be bought. The Bazaar Master takes a cut of every deal and knows every secret in it. A fence brings the jobs, quietly, usually after dark.",
+"n": 63
+},
+{
+"kind": "big",
+"cat": "A faction comes to collect",
+"row": "A faction comes to collect",
+"star": 3,
+"side": "bad",
+"cast": "nobody named",
+"seed": "The Orc Horde sends its people to our fort to collect what we owe it. If we do not fight them off, they take it: the fight is on our quest board now. Orc warbands that raid and roam under one Warchief, who keeps the title by winning. They sell what they take, people included, and respect anyone who fights well. A slave trader brings their offers, with a wagon of cages behind.",
+"n": 64
+},
+{
+"kind": "big",
+"cat": "A captive or thrall escapes",
+"row": "A captive or thrall escapes",
+"star": 3,
+"side": "bad",
+"cast": "{A} a woman, a thrall",
+"seed": "She breaks out of our fort. The hunt for her is on our quest board now. The way out is plain and believable, every step of it said.",
+"n": 65
+},
+{
+"kind": "big",
+"cat": "A captive or thrall escapes",
+"row": "A captive or thrall escapes",
+"star": 3,
+"side": "bad",
+"cast": "{A} a woman, a thrall",
+"seed": "She breaks out of our fort. The hunt for her is on our quest board now. The way out is plain and believable, every step of it said.",
+"n": 66
+},
+{
+"kind": "small",
+"cat": "The fort grows",
+"row": "We make something for the first time",
+"star": 1,
+"side": "",
+"cast": "nobody named",
+"seed": "Our people have made books for the first time.",
+"n": 67
+},
+{
+"kind": "small",
+"cat": "The fort grows",
+"row": "A building grows a step",
+"star": 1,
+"side": "",
+"cast": "nobody named",
+"seed": "Our Roadside Inn has grown into a Coaching Inn: Coaches stop here every day.",
+"n": 68
+},
+{
+"kind": "small",
+"cat": "The fort grows",
+"row": "A new building stands",
+"star": 3,
+"side": "",
+"cast": "nobody named",
+"seed": "Our Smithy is built: Bellows and a quench tub. The smith works there; it makes iron, iron tools, chains, cages, armaments, steel, steel tools, armour, machinery, fine armaments.",
+"n": 69
+},
+{
+"kind": "small",
+"cat": "The fort grows",
+"row": "We make something for the first time",
+"star": 1,
+"side": "",
+"cast": "nobody named",
+"seed": "Our people have made fine armaments for the first time.",
+"n": 70
+},
+{
+"kind": "small",
+"cat": "Between two units",
+"row": "The other ties",
+"star": 4,
+"side": "",
+"cast": "{A} a woman merc, {B} a woman merc",
+"seed": "{A} and {B} are lovers, and get engaged this week. The game says nothing of their traits or trades.",
+"n": 71
+},
+{
+"kind": "small",
+"cat": "Between two units",
+"row": "The rare ones",
+"star": 2,
+"side": "",
+"cast": "{A} a woman merc, {B} a woman merc",
+"seed": "{A} and {B} were married, and are divorced now. The game says nothing of their traits or trades.",
+"n": 72
+},
+{
+"kind": "small",
+"cat": "Between two units",
+"row": "The two that happen most",
+"star": 2,
+"side": "",
+"cast": "{A} a woman merc, {B} a woman merc",
+"seed": "{A} and {B} have become rivals. The game says nothing of their traits or trades.",
+"n": 73
+},
+{
+"kind": "small",
+"cat": "Between two units",
+"row": "The other ties",
+"star": 3,
+"side": "",
+"cast": "{A} a woman merc, {B} a woman merc",
+"seed": "{A} and {B} have become good friends. The game says nothing of their traits or trades.",
+"n": 74
+},
+{
+"kind": "small",
+"cat": "People come and go",
+"row": "A merc walks out",
+"star": 2,
+"side": "",
+"cast": "{A} a man merc",
+"seed": "There has been no food for the mercs for weeks, and {A} has left the company for good because of it.",
+"n": 75
+},
+{
+"kind": "small",
+"cat": "People come and go",
+"row": "A merc joins, by what they were before",
+"star": 2,
+"side": "",
+"cast": "{A} a man merc",
+"seed": "{A}, who was a fighter before, has joined us as a merc.",
+"n": 76
+},
+{
+"kind": "small",
+"cat": "People come and go",
+"row": "Somebody rare joins (4★ or 5★)",
+"star": 4,
+"side": "",
+"cast": "{A} a man merc",
+"seed": "{A} has joined us as a merc: one of the best there are, plainly far above the rest of us. The game says nothing of what at.",
+"n": 77
+},
+{
+"kind": "small",
+"cat": "People come and go",
+"row": "A captive becomes a thrall, by disposition",
+"star": 3,
+"side": "",
+"cast": "{A} a man, our captive until today",
+"seed": "{A} was our captive and is a thrall of ours from today. His disposition: menacing.",
+"n": 78
+},
+{
+"kind": "small",
+"cat": "One unit",
+"row": "Somebody comes home hurt",
+"star": 4,
+"side": "",
+"cast": "{A} a woman merc",
+"seed": "{A} came home from the quest with a wound, a very bad one. Never say which part of the body.",
+"n": 79
+},
+{
+"kind": "small",
+"cat": "One unit",
+"row": "A wound has healed",
+"star": 1,
+"side": "",
+"cast": "{A} a man; the text must fit a merc and a thrall",
+"seed": "{A}'s hurt head has healed.",
+"n": 80
+},
+{
+"kind": "small",
+"cat": "One unit",
+"row": "A nickname for a 5★ skill",
+"star": 4,
+"side": "",
+"cast": "{A} a man; the text must fit a merc and a thrall",
+"seed": "{A} is so gifted at Alchemy that people have given him a nickname. Never say the name; the game prints it.",
+"n": 81
+},
+{
+"kind": "small",
+"cat": "One unit",
+"row": "A nickname for 20 years with us",
+"star": 5,
+"side": "",
+"cast": "{A} a woman merc",
+"seed": "{A} has been with our company for twenty years, longer than almost anyone, and has earned a nickname. Never say the name; the game prints it.",
+"n": 82
+},
+{
+"kind": "small",
+"cat": "Quests and raids",
+"row": "The first time we beat each enemy",
+"star": 3,
+"side": "",
+"cast": "our squad, nobody named",
+"seed": "The squad has beaten bandits for the first time.",
+"n": 83
+},
+{
+"kind": "small",
+"cat": "Quests and raids",
+"row": "The quest we did last week, by location",
+"star": 1,
+"side": "",
+"cast": "our squad, nobody named",
+"seed": "Last week our squad's quest was at the mulberry relay (black eaves and indigo poles among mulberries; forest; enemies there: eastern empire, soldiers, bandits). Name the place, never one room of it. The game adds whether we won or lost: the text fits both, and says neither.",
+"n": 84
+},
+{
+"kind": "small",
+"cat": "Quests and raids",
+"row": "The first win at each difficulty",
+"star": 4,
+"side": "",
+"cast": "our squad, nobody named",
+"seed": "The squad has won a quest of the kind called hard for the first time: a really hard one.",
+"n": 85
+},
+{
+"kind": "small",
+"cat": "Quests and raids",
+"row": "We beat the raiders",
+"star": 3,
+"side": "",
+"cast": "our mercs, nobody named",
+"seed": "Tribal raiders came to raid our fort, and we have beaten them.",
+"n": 86
+},
+{
+"kind": "small",
+"cat": "Side quests done",
+"row": "A captive is handed over to a buyer",
+"star": 2,
+"side": "",
+"cast": "{A} a woman, our captive",
+"seed": "A buyer asked us for a captive like {A}, and takes her along today. The game prints the buyer and the pay.",
+"n": 87
+},
+{
+"kind": "small",
+"cat": "Side quests done",
+"row": "We deliver the goods somebody needed, by who made them",
+"star": 2,
+"side": "",
+"cast": "our people, nobody named",
+"seed": "Somebody asked for goods of the kind our Tailor makes (linen, rags, leather, hats, basic clothes, boots, buckles, cloak, gloves, winterwear, velvet, fine clothes, fine boots: do not say which), and we have delivered them. The game prints the buyer, the goods and the pay.",
+"n": 88
+},
+{
+"kind": "small",
+"cat": "Side quests done",
+"row": "A merc or a thrall comes home from a loan, by the skill they were asked for",
+"star": 2,
+"side": "",
+"cast": "{A} ours, a man; the text must fit a merc and a thrall",
+"seed": "Somebody outside borrowed {A} for a week because they needed somebody good at Athletics. He is home again. The game prints who it was and the pay.",
+"n": 89
+},
+{
+"kind": "small",
+"cat": "Side quests done",
+"row": "A captive is handed over to a buyer",
+"star": 2,
+"side": "",
+"cast": "{A} a woman, our captive",
+"seed": "A buyer asked us for a captive like {A}, and takes her along today. The game prints the buyer and the pay.",
+"n": 90
+},
+{
+"kind": "small",
+"cat": "Our name and the factions",
+"row": "Our fame drops a step (no grace left)",
+"star": 4,
+"side": "",
+"cast": "nobody named",
+"seed": "We are less famous than we were: people have found others to talk about. One plain sign of it.",
+"n": 91
+},
+{
+"kind": "small",
+"cat": "Our name and the factions",
+"row": "Favour is back over 10: they give us work again",
+"star": 2,
+"side": "",
+"cast": "nobody named",
+"seed": "The Catfolk Bazaar likes us again, and will give us work again. A huge market at a desert oasis, where caravans stop and anything can be bought. The Bazaar Master takes a cut of every deal and knows every secret in it. A fence brings the jobs, quietly, usually after dark.",
+"n": 92
+},
+{
+"kind": "small",
+"cat": "Our name and the factions",
+"row": "Favour falls under 10: no more work from them",
+"star": 2,
+"side": "",
+"cast": "nobody named",
+"seed": "The Western Kingdom no longer likes us enough to give us work. Nobody is angry. An old kingdom of castles, knights and noble houses. The King rules from the royal castle with a court that loves fine clothes, good manners and long talks. A knight of the court carries his requests, always politely and always under seal.",
+"n": 93
+},
+{
+"kind": "small",
+"cat": "Our name and the factions",
+"row": "Our fame slips, but our name still holds (grace left)",
+"star": 2,
+"side": "",
+"cast": "nobody named",
+"seed": "We are talked about a little less than before. Our name still holds, but one small sign shows that it is starting to fade.",
+"n": 94
+},
+{
+"kind": "small",
+"cat": "The year and the stores",
+"row": "The new year",
+"star": 2,
+"side": "",
+"cast": "nobody named",
+"seed": "The first day of the new year, in our fort: winter is just over and spring begins.",
+"n": 95
+},
+{
+"kind": "small",
+"cat": "The year and the stores",
+"row": "Summer and autumn begin",
+"star": 1,
+"side": "",
+"cast": "nobody named",
+"seed": "Summer begins, in any land. An ordinary day in the fort.",
+"n": 96
+},
+{
+"kind": "small",
+"cat": "The year and the stores",
+"row": "A week without food or drink",
+"star": 3,
+"side": "",
+"cast": "nobody named",
+"seed": "There was no drink in our stores this week but a little water from the well.",
+"n": 97
+},
+{
+"kind": "small",
+"cat": "The year and the stores",
+"row": "Winter arrives, spring arrives",
+"star": 2,
+"side": "",
+"cast": "nobody named",
+"seed": "Spring arrives, in any land. The Farm can grow food again and the Market is open again.",
+"n": 98
+}
+]
