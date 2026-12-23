@@ -25,3 +25,6 @@ Five buildings: the farm in week 2 and week 25, a week 80 smithy, a tavern (Mora
 3. **A shelf per good:** no painting: each good is a row with its inputs, − and + for its tiles, what it makes and its stock; a locked good is a shelf with its price.
 4. **The big field:** the tiles are the screen, the goods a hand of cards to lay on them.
 
+Page: https://claude.ai/artifact/NbPG2x5Vwpq4koMXVjFXqn (slug `aedceaf2-4647-41a6-9940-76ed8a70db15`).
+
+**Round 1 checked** (code and Haiku): fixed prices running into the bonus on the upgrade board, the fort's labels showing through the window, a covered word on a toggle, half-empty museum and tavern screens. Waits for the designer's pick; Claude leans to 3 for production (goods, tiles and stock on one line, still readable at 36 tiles).
