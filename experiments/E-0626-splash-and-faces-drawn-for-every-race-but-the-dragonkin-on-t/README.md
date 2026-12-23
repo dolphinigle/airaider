@@ -67,3 +67,4 @@ Then message the folder 3 session (E-0627) with what is done and what is still o
 - **Pillories:** Haiku read all 34 captives in a pillory, stock or wrist board (three reads each): two arms and two hands on every one. In doubt: easterner-man/thrall-melee-1, whose neck may not go through the board (all three reads).
 - **Page for the designer:** three random ones a race and gender and the refused (`page.py`): https://claude.ai/artifact/Bw2srccn4HpA2tfV99Doc3
 - No other picture was looked at (the designer: no vision on the first pass; a check for three arms and the like comes nearer the release).
+- **Merged by folder 3 (E-0627, `merge.py`):** all v6 splashes are in `/mnt/work/airaider-splash-v6/` (pics, keyed, prompts; `merged.json` names each source), 5,469 of 5,482. A later redraw goes into this run's `pics/` and `keyed/`, then `merge.py` runs again.
