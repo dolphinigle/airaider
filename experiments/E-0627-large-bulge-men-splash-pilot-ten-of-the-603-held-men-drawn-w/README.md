@@ -5,7 +5,7 @@ date: 2026-12-23
 status: done
 type: lab
 question: Do the 603 large-bulge men held out of E-0626 draw well with the agreed bulge line, the bulge clear but not sexual?
-verdict: "Yes: all 602 large-bulge men drawn with the agreed bulge line, one refusal drawn on a second try; the merge with E-0626 waits for folder 4."
+verdict: "Yes: all 603 large-bulge men drawn with the agreed bulge line, one refusal drawn on a second try; the merge with E-0626 waits for folder 4."
 decisions: [D-0838, D-1103]
 commit:
 ---
@@ -62,6 +62,8 @@ The designer: "all good. go ahead and generate them all then" (2026-12-23); no v
 **One refusal, then drawn:** southerner-man/thrall-spirit-4 was blocked at the output stage ("other") at 18:14; the designer: "its probably misdraw by their part. try again for the refusal with the same prompt". Tried once more, unchanged: drawn at 18:34.
 
 **Done at 20:16: all 602 drawn, every face cut, none refused** (679 pictures made in all, counting the pilot, the redraws and the tight trial's 20 in their own folder; one usage limit, one refusal drawn on a second try). Pictures in `/mnt/work/airaider-bulge/pics/TABLE/ID.png`, faces in `keyed/`, old versions in `redo/`. The merge with E-0626 waits for folder 4's word that its run is finished.
+
+**The 603rd, the stone-axe warlord** (dragonkin-man/two-handed-heavy-4): left out at first, since E-0626 had drawn him without the line; folder 4 found no picture of him in its run any more (after the dragonkin rewrite), so he is drawn here too, with the line, from the E-0632 text (20:19). All 603 drawn.
 
 ## Verdict
 
