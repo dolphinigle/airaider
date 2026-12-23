@@ -59,6 +59,15 @@ The designer picked A; gold, Prestige and the level-ups are good, "has no job" i
 
 In the mock: B and C removed (in git before this round), falling gold is a line in the gold panel, the better-beds fix sits under Held back, the right column is only what is running out. `shot.cjs`: 100 weeks, nothing overflows, no page errors, none of the paper's words found on the screen.
 
+### Round 5: no suggestions, comments, a thrall company (pt 2146)
+
+Out: the fix buttons, "Your changes" and its verdicts ("Solved"), "Enough again". "Close to level up" (three quarters of the way, with a small bar) replaces next week's list. A stand-in player runs the company between the weeks.
+
+- **Thrall company** (`sim.js`, kind `thrall`): 20 thralls, 3 Thrall masters, a Handler, 3 on quests. Rules as in base.md "Terror" and captives.md: Control is 4 x the masters' work, Defiance by the thrall's level (`P.captives.defiance`), short Control scales every thrall's Terror; captives trained least work left first, sold trained at the price of their star. The stores and the rest are made up.
+- **Comments** (`lines.js`): at most four a week, each under its fact, never two by one unit; six merc voices and four thrall dispositions, written by hand after prompts.md Part 3 (Claude's; in the game the AI writes them, as v5's report does). The Newspaper view puts two comments on each of E-0553's finished small news.
+
+Measured (`shot.cjs`, 100 weeks each): nothing overflows, no page errors; 2.8 (mercs) and 3.1 (thralls) comments a week, about 260 different ones, the most repeated 3 to 4 times. `try.cjs`: four companies of each kind.
+
 ## Verdict
 
 ## Next
